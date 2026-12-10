@@ -45,11 +45,49 @@ def _partes(lado: str) -> list[str]:
     return [s.strip() for s in saida if s.strip()]
 
 
+def _limpa(item: str) -> str:
+    """Anotações das páginas antigas no nome do autor (MEX1-008): minuto com apóstrofo curvo ("69’") ou com parêntese aberto
+    ("(65’"); o tempo do jogo ("2t", "1T", "(1p": fica sem minuto); "45+"; "before 5’"; autogol ("25ag", "(ag", "aog": gol
+    contra); "(olímpico" e "(James or John ?" (notas); nome em dúvida ("¿Butlin?", "Carlos Iturralde ?": o nome fica);
+    "*" e "}" soltos no fim."""
+    item = item.replace("’", "'").replace("´", "'").rstrip("}*").strip()
+    # marcas de gol contra e pênalti no fim ("Legorreta (1t og)", "Joel Sanchez 49 og", "¿Butlin? (p)"): saem e voltam no fim
+    suf = ""
+    if re.fullmatch(r"¿\s*\?.*", item):   # "¿?pen": autor desconhecido; o lado do jogo fica sem autores
+        return ""
+    if m := re.search(r"\s+\(?(\d{1,3}|[12]t)?'?\s*\bog\)?$", item):   # (também "(52'og)", mex1915)
+        if m.group(1) and m.group(1).isdigit():   # "49 og" -> "49og" (o minuto fica)
+            item = item[:m.start()] + f" {m.group(1)}og"
+        else:
+            item, suf = item[:m.start()], " og"
+    elif m := re.search(r"\s*\((p|pen)\)$", item):
+        item, suf = item[:m.start()], " (pen)"
+    item = re.sub(r"\s+[A-Z][a-z]{2} \d{1,2}\]?$", "", item)          # "Osvaldo Castro 88 Mar 13]": a data do jogo de baixo
+    item = re.sub(r"(\d)(o?en)$", r"\1pen", item)                       # "50en", "49oen": erro de "pen"
+    item = re.sub(r"\s(\d{1,2})seg$", " 1", item)                       # "45seg": 45 segundos (minuto 1)
+    item = re.sub(r'\s(\d{1,3})\s+("[^"]+"|“[^”]+”)$', r" \2 \1", item)  # 'Benatto 89 "Marquinho"': o apelido antes
+    item = re.sub(r'(["”])(\d{1,3})$', r"\1 \2", item)                  # '"Guto"48'
+    item = re.sub(r"\s*\(?\bolímpico\)?", "", item, flags=re.I)
+    item = re.sub(r"\s*\((James or John)\b[^)]*\)?", "", item, flags=re.I)
+    item = re.sub(r"^¿\s*([^?¿]+?)\s*\?$", r"\1", item)
+    item = re.sub(r"\s*¿?\?$", "", item)   # "Carlos Iturralde ?", "Alfredo García Besné (2)?"
+    item = re.sub(r"(\d)\s*a?ag$|(\d)\s*aog$", lambda m: f"{m.group(1) or m.group(2)}og", item)
+    item = re.sub(r"\s*\(\s*a?ag\)?$", " og", item)
+    item = re.sub(r"\s*\(?\bbefore\s+\d{1,3}'?\)?$", "", item)
+    item = re.sub(r"(\d)\+(?=\s*(pen)?$)", r"\1", item)
+    item = re.sub(r"\s*\((pen)\s+[12]\s?[tTpP]\)?$", r" (pen)", item)
+    item = re.sub(r"\b([12][tT])pen$", r"\1 pen", item)
+    item = re.sub(r"\s*\(?\s*\b[12]\s?[tTpP]\b\s*(pen)?\)?$", lambda m: " (pen)" if m.group(1) else "", item)
+    # "(65'" ou "(65')": o minuto; "(2)" (dois gols) fica para a leitura de baixo
+    item = re.sub(r"\s\((\d{1,3})'\)?$|\s\((\d{1,3})$", lambda m: f" {m.group(1) or m.group(2)}", item)
+    return (item.strip() + suf).strip()
+
+
 def _lado(lado: str) -> list[dict] | None:
     gols: list[dict] = []
     ultimo: dict | None = None
     for item in _partes(lado):
-        item = item.strip(" .;")
+        item = _limpa(item.strip(" .;"))
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
         if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:

@@ -44,6 +44,9 @@ APELIDOS = {
     "gua-1": {"Halcones FC": "Halcones La Mesilla", "Xinabajul Huehue": "Xinabajul"},
     # slv-1 (10/12/2026): conferidos com os clubes do pacote nos mesmos anos
     "slv-1": {"CD Vencedor": "El Vencedor", "Inter Santa Tecla": "Inter FA", "Platense Municipal": "Platense"},
+    # mex-1 (10/12/2026): conferidos com os clubes do pacote nos mesmos anos
+    "mex-1": {"At. Celaya": "Atlético Celaya", "Deportivo Irapuato": "Irapuato", "Reboceros": "La Piedad"},
+    "usa-1": {"New York": "MetroStars"},   # 1996-1998: o NY/NJ MetroStars (hoje New York Red Bulls)
     "sur-1": {"Nishaan 42": "Nishan Forty-Two", "Surinaams Leger": "SNL", "Bintang Lair": "Bintang Lahir",
               "Botopasie": "Botopasi", "Excelsior Meerzorg": "Excelsior"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},

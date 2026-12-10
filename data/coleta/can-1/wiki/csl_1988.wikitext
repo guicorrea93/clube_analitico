@@ -1,0 +1,382 @@
+{{Use Canadian English|date=April 2021}}
+{{Use mdy dates|date=April 2021}}
+{{Infobox football league season
+|image             =           
+|competition       = [[Canadian Soccer League (1987–1992)|Canadian Soccer League]]
+|season            = 1988
+|winners           = [[Vancouver 86ers]]
+|shield            = [[Hamilton Steelers (1981–1992)|Hamilton Steelers]] (East)<br>[[Vancouver 86ers]] (West)
+|shieldtitle       = Division Leaders
+|matches           = 126         
+|total goals       = 405     
+|league topscorer  = {{flagicon|CAN}} [[John Catliff]] (22)
+|best goalkeeper   =  
+|highest scoring   =  
+|prevseason        = [[1987 Canadian Soccer League season|1987]]      
+|nextseason        = [[1989 Canadian Soccer League season|1989]]
+}}
+
+The '''1988 Canadian Soccer League season''' was the second season of play for the [[Canadian Soccer League (1987–1992)|Canadian Soccer League]], a Division 1 men's soccer league in the [[Canadian soccer league system|Canadian soccer pyramid]].
+
+==Format and changes from previous season==
+[[Montreal Supra]] joined the league as an expansion franchise, entering the East Division.<ref name=sover>{{Cite web|archive-url=https://web.archive.org/web/20090410042832/http://www.sover.net/~spectrum/year/1988.html#CSL|url=http://www.sover.net/~spectrum/year/1988.html#CSL|title=The Year in American Soccer - 1988|first=Dave|last=Litterer|work=Sover|archive-date=April 10, 2009|url-status=dead}}</ref>
+
+The National Capitals Pioneers went bankrupt in their inaugural season, but the club was re-structured and renamed as the '''Ottawa Intrepid'''.<ref name=memories>{{Cite web|url=https://www.csl1987.ca/ottawa-intrepid-national-capital-pi|work=CSL Memories|title=National Capital Pioneers/Ottawa Intrepid (1987-90)}}</ref> They also moved their home stadium to Ottawa, after playing the previous year in [[Aylmer, Quebec]]<ref>{{cite web|url=https://funwhileitlasted.net/2015/08/29/1988-1989-ottawa-intrepid/|title=1988-1989 Ottawa Intrepid|work=Fun While it Lasted|date=August 29, 2015|first=Andrew|last=Crossley}}</ref>
+
+Similar to the previous season, the teams played an unbalanced schedule with two-thirds of a team's matches coming against teams in their own division. Following the season, the top three teams in each division would advance to the playoffs, with the division leaders earning a first round bye, to designate a national champion club.<ref name="rebirth">{{Cite news|last=MacDonald |first=Archie |date=February 26, 1987 |title=Soccer rebirth |page=F3 |work=[[The Vancouver Sun]] |url=https://news.google.com/newspapers?id=lKNlAAAAIBAJ&pg=1152%2C2829592 }}</ref>
+
+==Regular season==
+===East Division===
+{{#invoke:Sports table|main|style=WDL
+|team1=HAM |team2=TOR |team3=NYR |team4=OTT |team5=MON
+|result1=SEM |result2=QUA |result3=QUA
+
+|win_HAM=18 |draw_HAM=6  |loss_HAM=4  |gf_HAM=64 |ga_HAM=28 |status_HAM= |name_HAM=[[Hamilton Steelers (1981–92)|Hamilton Steelers]]
+|win_TOR=8  |draw_TOR=13 |loss_TOR=7  |gf_TOR=44 |ga_TOR=31 |status_TOR= |name_TOR=[[Toronto Blizzard (1986–1993)|Toronto Blizzard]]
+|win_NYR=10 |draw_NYR=8  |loss_NYR=10 |gf_NYR=40 |ga_NYR=39 |status_NYR= |name_NYR=[[North York Rockets]]
+|win_OTT=8  |draw_OTT=9  |loss_OTT=11 |gf_OTT=32 |ga_OTT=43 |status_OTT= |name_OTT=[[Ottawa Intrepid]]
+|win_MON=8  |draw_MON=8  |loss_MON=12 |gf_MON=36 |ga_MON=44 |status_MON= |name_MON=[[Montreal Supra]]
+
+|winpoints=2 |drawpoints=1 |res_col_header=Q
+|col_SEM=green1   |text_SEM=Playoff semifinals
+|col_QUA=blue1    |text_QUA=Playoff quarterfinals
+|update=complete |source=[http://cansha.coffeecup.com/csl8792.html Canadian Soccer History Archives] [https://pdfhost.io/v/0Wbs9qFwL0_1988_CSL_Statspdf.pdf 1988 CSL Stats]
+}}
+
+===West Division===
+{{#invoke:Sports table|main|style=WDL
+|team1=VAN |team2=WIN |team3=CAL |team4=EDM
+|result1=SEM |result2=QUA |result3=QUA 
+|win_VAN=21 |draw_VAN=6  |loss_VAN=1  |gf_VAN=84 |ga_VAN=30 |status_VAN=O |name_VAN=[[Vancouver 86ers]]
+|win_WIN=9  |draw_WIN=7  |loss_WIN=12 |gf_WIN=33 |ga_WIN=46 |status_WIN=  |name_WIN=[[Winnipeg Fury]]
+|win_CAL=6  |draw_CAL=6  |loss_CAL=16 |gf_CAL=39 |ga_CAL=70 |status_CAL=  |name_CAL=[[Calgary Kickers]]
+|win_EDM=4  |draw_EDM=5  |loss_EDM=19 |gf_EDM=33 |ga_EDM=74 |status_EDM=  |name_EDM=[[Edmonton Brick Men]]
+
+|winpoints=2 |drawpoints=1 |res_col_header=Q
+|col_SEM=green1   |text_SEM=Playoff semifinals
+|col_QUA=blue1    |text_QUA=Playoff quarterfinals
+|update=complete |source=[http://cansha.coffeecup.com/csl8792.html Canadian Soccer History Archives] [https://pdfhost.io/v/0Wbs9qFwL0_1988_CSL_Statspdf.pdf 1988 CSL Stats]
+}}
+
+==Playoffs==
+{{8TeamBracket 
+| RD1= Quarter-finals
+| RD2= Semi-finals
+| RD3= Final
+| byes=1
+| RD1-group1= West
+| RD1-group2= East
+| RD1-seed3= 2W
+| RD1-team3= '''Winnipeg Fury''' ([[Overtime (sports)#Association football|a.e.t.]])
+| RD1-score3= 2
+| RD1-seed4= 3W
+| RD1-team4= Calgary Kickers
+| RD1-score4= 1
+| RD1-seed7= 2E
+| RD1-team7= '''Toronto Blizzard''' 
+| RD1-score7= 2
+| RD1-seed8= 3E
+| RD1-team8= North York Rockets
+| RD1-score8= 1
+| RD2-seed1= 1W
+| RD2-team1= '''Vancouver 86ers'''
+| RD2-score1= 3
+| RD2-seed2= 2W
+| RD2-team2= Winnipeg Fury
+| RD2-score2= 1
+| RD2-seed3= 1E
+| RD2-team3= '''Hamilton Steelers'''
+| RD2-score3= 1
+| RD2-seed4= 3E
+| RD2-team4= Toronto Blizzard
+| RD2-score4= 0
+| RD3-seed1= 1W
+| RD3-team1= '''Vancouver 86ers'''
+| RD3-score1= 4
+| RD3-seed2= 1E
+| RD3-team2= Hamilton Steelers
+| RD3-score2= 1
+}} 
+
+=== Quarterfinal ===
+{{Football box collapsible
+|date=September 14, 1988
+|time= 
+|team1= [[Toronto Blizzard (1986–1993)|Toronto Blizzard]]
+|score= 2–1
+|aet=
+|report= [<ref>{{Cite news|date=September 15, 1988|title=Blizzard grounds Rockets|page=49|work=[[Calgary Herald]]}}</ref> Report]
+|team2= [[North York Rockets]] 
+|goals1= [[Nick Gilbert|Gilbert]] {{goal|78}} <br> [[Branko Šegota|Šegota]] {{goal|86}}
+|goals2= John Coyle {{goal}}
+|stadium= [[Varsity Stadium]]
+|location=[[Toronto, Ontario]]
+|attendance= 3,179
+|referee= 
+}}
+{{Football box collapsible
+|date=September 15, 1988
+|time= 19:30
+|team1= [[Winnipeg Fury]]  
+|score= 2–1
+|aet= yes
+|report= [<ref>{{Cite news|date=September 16, 1988|title=September 16, 1988|page=20|work=[[Times Colonist]]}}</ref> Report]
+|team2= [[Calgary Kickers]]
+|goals1= [[Jeff Cambridge|Cambridge]] {{goal|17}} <br> Wade Gibson {{goal|119}}
+|goals2= [[David Phillips (soccer)|Phillips]] {{goal|44}} 
+|stadium= [[Winnipeg Stadium]]
+|location=[[Winnipeg, Manitoba]]
+|attendance= 3,606
+|referee= 
+}}
+
+=== Semifinal ===
+{{Football box collapsible
+|date=September 17, 1988
+|time= 13:00
+|team1= [[Hamilton Steelers (1981–1992)|Hamilton Steelers]]
+|score= 1–0
+|aet=
+|report= [<ref>{{Cite news|last=Campbell|first=Neil A.|date=September 19, 1988|title=Rebuilt Steelers follow same old script|page=D8|work=[[The Globe and Mail]]}}</ref> Report]
+|team2= [[Toronto Blizzard (1986–1993)|Toronto Blizzard]] 
+|goals1= [[Alex Bunbury|Bunbury]] {{goal|13}}
+|goals2= 
+|stadium= [[Brian Timmis Stadium]]
+|location=[[Hamilton, Ontario]]
+|attendance= 2,102
+|referee= 
+}}
+{{Football box collapsible
+|date=September 18, 1988
+|time= 16:00
+|team1= [[Vancouver 86ers]]
+|score= 3–1
+|aet= 
+|report= [<ref>{{Cite news|date=September 19, 1988|title=86ers win CSL West|page=7|work=[[Nanaimo Daily News]]}}</ref> Report]
+|team2= [[Winnipeg Fury]]
+|goals1= [[Domenic Mobilio|Mobilio]] {{goal|10||59}} <br> [[Dale Mitchell (soccer)|Mitchell]] {{goal|86}}
+|goals2= Doug Leeis {{goal|29}} 
+|stadium= [[Swangard Stadium]]
+|location=[[Vancouver, British Columbia]]
+|attendance= 4,226
+|referee= 
+}}
+
+=== Final ===
+{{Football box collapsible
+|date= September 25, 1988
+|time= 13:00
+|team1= [[Vancouver 86ers]]
+|score= 4–1
+|aet=
+|report= [<ref>{{Cite news|last=Stinson|first=Dan|date=September 26, 1988|title=86ers cap magical season with victory over Steelers|page=29|work=[[Vancouver Sun]]}}</ref><ref name=":1">{{Cite book|last=Jose|first=Colin|title=On-Side - 125 Years of Soccer in Ontario|publisher=Ontario Soccer Association and Soccer Hall of Fame and Museum|year=2001|location=Vaughan, Ontario|pages=130, 131}}</ref> Report]
+|team2= [[Hamilton Steelers (1981–1992)|Hamilton Steelers]]
+|goals1= [[Carl Valentine|Valentine]] {{goal|9}} <br> [[Greg Ion|Ion]] {{goal|18}} <br> [[John Catliff|Catliff]] {{goal|21}} <br> [[Dale Mitchell (soccer)|Mitchell]] {{goal|76}} 
+|goals2= [[Amadeo Gasparini|Gasparini]] {{goal|52}} 
+|stadium= [[Swangard Stadium]]
+|location=[[Vancouver, British Columbia]]
+|attendance= 6,443
+|referee= [[Gord Arrowsmith]]
+}}
+
+==Statistics==
+===Top scorers===
+{| class="wikitable"
+|-
+! Rank
+! Player
+! Club
+! Goals
+|-
+|align=center|1
+| {{flagicon|CAN}} [[John Catliff]]
+| [[Vancouver Whitecaps (1986–2010)|Vancouver 86ers]]
+|align=center| 22
+|-
+|align=center|2
+| {{flagicon|CAN}} [[Domenic Mobilio]]
+| [[Vancouver Whitecaps (1986–2010)|Vancouver 86ers]]
+|align=center| 20
+|-
+|align=center|3
+| {{flagicon|ARG}} [[Amadeo Gasparini]]
+| [[North York Rockets]] / [[Hamilton Steelers (1981–92)|Hamilton Steelers]]
+|align=center| 18
+|-
+|align=center|4
+| {{flagicon|YUG}} [[Željko Adžić]]
+| [[Hamilton Steelers (1981–92)|Hamilton Steelers]]
+|align=center| 14
+|-
+|align=center|5
+| {{flagicon|CAN}} [[Eddy Berdusco]]
+| [[North York Rockets]]
+|align=center| 12
+|-
+|rowspan="2" align=center|6
+| {{flagicon|CAN}} [[Nick Gilbert]]
+| [[Toronto Blizzard (1986–1993)|Toronto Blizzard]] / [[Calgary Kickers]]
+|rowspan="2" align=center| 11
+|-
+| {{flagicon|CAN}} [[Geoff Aunger]]
+| [[Winnipeg Fury]]
+|-
+|rowspan="4" align=center|8
+| {{flagicon|CAN}} [[Arthur Calixte]]
+| [[Montreal Supra]]
+|rowspan="4" align=center| 10
+|-
+| {{flagicon|ENG}} [[John Rich (soccer)|John Rich]]
+| [[Calgary Kickers]]
+|-
+| {{flagicon|CAN}} [[Dallas Moen]]
+| [[Ottawa Intrepid]]
+|-
+| {{flagicon|CAN}} [[Dale Mitchell (soccer)|Dale Mitchell]]
+| [[Vancouver 86ers]]
+|-
+|rowspan="3" align=center|12
+| {{flagicon|CAN}} [[Alex Bunbury]]
+| [[Hamilton Steelers (CSL)|Hamilton Steelers]]
+|rowspan="3" align=center| 9
+|-
+| {{flagicon|FIJ}} [[Ivor Evans (footballer, born 1966)|Ivor Evans]]
+| [[Vancouver 86ers]]
+|-
+| {{flagicon|CAN}} [[Lucio Ianiero]]
+| [[Hamilton Steelers (CSL)|Hamilton Steelers]]
+|-
+|colspan=4 align=center|Reference:<ref name=1988stats>{{cite web|url=https://pdfhost.io/v/0Wbs9qFwL0_1988_CSL_Statspdf.pdf|title=1988 CSL Stats|work=Canadian Soccer League}}</ref>
+|}
+
+==Honours==
+The following awards and nominations were awarded for the 1988 season.<ref name=1988stats/>
+
+===Most Valuable Player===
+{| class="wikitable"
+! Player !! Team
+|-
+|{{flagicon|CAN}}  [[John Catliff]] ||[[Vancouver 86ers]]
+|}
+
+===League All-Stars===
+{| class="wikitable"
+! Player !! Position
+|-
+|{{flagicon|CAN}}  [[Paul Dolan (soccer)|Paul Dolan]] <small>(Vancouver 86ers)</small> ||[[Goalkeeper (association football)|Goalkeeper]]
+|-
+|{{flagicon|ARG}}  [[Diego Castello]] <small>(Toronto Blizzard)</small> ||[[Defender (association football)|Defender]]
+|-
+|{{flagicon|CAN}}  [[Burke Kaiser]] <small>(Calgary Strikers)</small> ||[[Defender (association football)|Defender]]
+|-
+|{{flagicon|CAN}}  [[Bob Lenarduzzi]] <small>(Vancouver 86ers)</small> ||[[Defender (association football)|Defender]]
+|-
+|{{flagicon|CAN}}  [[Paul James (soccer)|Paul James]] <small>(Hamilton Steelers)</small> ||[[Defender (association football)|Defender]]
+|-
+|{{flagicon|CAN}}  [[Gerry Gray (soccer)|Gerry Gray]] <small>(Ottawa Intrepid)</small> ||[[Midfielder]]
+|-
+|{{flagicon|CAN}}  [[Lyndon Hooper]] <small>(Montreal Supra)</small> ||[[Midfielder]]
+|-
+|{{flagicon|CAN}}  [[Mike Sweeney (soccer)|Mike Sweeney]] <small>(Toronto Blizzard)</small> ||[[Midfielder]]
+|-
+|{{flagicon|CAN}}  [[John Catliff]] <small>(Vancouver 86ers)</small> ||[[Forward (association football)|Forward]]
+|-
+|{{flagicon|ARG}}  [[Amadeo Gasparini]] <small>(Hamilton Steelers)</small> ||[[Forward (association football)|Forward]]
+|-
+|{{flagicon|CAN}}  [[Domenic Mobilio]] <small>(Vancouver 86ers)</small> ||[[Forward (association football)|Forward]]
+|}
+
+'''Reserves'''
+{| class="wikitable"
+! Player !! Position
+|-
+|{{flagicon|CAN}}  [[Pat Harrington (soccer)|Pat Harrington]] <small>(Toronto Blizzard)</small> ||[[Goalkeeper (association football)|Goalkeeper]]
+|-
+|{{flagicon|CAN}}  [[Peter Sarantopoulos]] <small>(North York Rockets)</small> ||[[Defender (association football)|Defender]]
+|-
+|{{flagicon|CRO}}  [[Željko Adžić]] <small>(Winnipeg Fury)</small> ||[[Midfielder]]
+|-
+|{{flagicon|CAN}}  [[Alex Bunbury]] <small>(Hamilton Steelers)</small> ||[[Forward (association football)|Forward]]
+|}
+
+'''Front office'''
+{| class="wikitable"
+! Person !! Role
+|-
+|{{flagicon|CAN}} [[Bob Lenarduzzi]] <small>(Vancouver 86ers)</small> ||[[Head Coach]]
+|-
+|{{flagicon|CAN}} [[Alan Errington]] <small>(Vancouver 86ers)</small> ||[[Assistant Coach]]
+|-
+|{{flagicon|CAN}} [[John McGrane]] <small>(Hamilton Steelers)</small> ||[[General Manager]]
+|}
+
+== Average home attendances ==
+{| class="wikitable"
+! width="25" |{{Tooltip|Pos.|Position}}
+! width="170" |Team
+!{{Tooltip|GP|Home games played}}
+! width="45" |{{Tooltip|Average Attendance|Statistical mean season attendance}}
+|-
+| align="center" |1
+|[[Vancouver 86ers]]
+| align="center" |28
+| align="center" |4,919
+|-
+| align="center" |2
+|[[Winnipeg Fury]]
+| align="center" |28
+| align="center" |3,207
+|-
+| align="center" |3
+|[[Montreal Supra]]
+| align="center" |28
+| align="center" |2,993
+|-
+| align="center" |4
+|[[Toronto Blizzard (1986–1993)|Toronto Blizzard]]
+| align="center" |28
+| align="center" |2,757
+|-
+| align="center" |5
+|[[Hamilton Steelers (1981–1992)|Hamilton Steelers]]
+| align="center" |28
+| align="center" |2,750
+|-
+| align="center" |6
+|[[Edmonton Brick Men]]
+| align="center" |28
+| align="center" |2,638
+|-
+| align="center" |7
+|[[Calgary Kickers]]
+| align="center" |28
+| align="center" |2,387
+|-
+| align="center" |8
+|[[North York Rockets]]
+| align="center" |28
+| align="center" |1,655
+|-
+| align="center" |9
+|[[Ottawa Intrepid]]
+| align="center"  |28
+| align="center"   |1,546
+|-
+| colspan="2" align="center" |Total Attendance
+| align="center" |252
+| align="center" |2,761
+|-
+| colspan="4" align="center" |Reference:<ref name=":1" />
+|}
+
+== References ==
+{{reflist}}
+
+==External links==
+* [https://drive.google.com/file/d/1vVcaiqoaufxngges_8tVFa_YWyJQ3APl/view Canadian Soccer League 1991 Media Guide and Statistics]
+* [https://pdfhost.io/v/0Wbs9qFwL0_1988_CSL_Statspdf.pdf 1988 CSL Stats]
+
+{{Canadian Soccer League (1987–1992)}}
+
+[[Category:1988 in Canadian soccer|1988 Canadian Soccer League season]]
+[[Category:Canadian Soccer League (1987–1992) seasons]]

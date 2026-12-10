@@ -29,6 +29,14 @@ PASTA = PASTA_DADOS / "rsssf"
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
 FASES = [
     (r"^(Conference )?Wild ?Card( Games| Round)?( \[.*\])?" + _FIM, "Repescagem"),
+    # 2020: "Preliminary Round [Nov 20]" (o play-in de 18 clubes; USA1-016)
+    (r"^Preliminary Round( \[.*\])?" + _FIM, "Repescagem"),
+    # 1996: o título com o resumo da série ("Quarterfinals:   DC United defeated MetroStars, ...", "MLS CUP '96:  ..."; USA1-016)
+    (r"^Quarterfinals:$", "Quartas de final"),
+    (r"^Semifinals:$", "Semifinal de conferência"),
+    (r"^MLS CUP '96:$", "Final"),
+    # a MLS Cup como "MLS Cup Final" (2001) ou "Final" sozinho (2002, 2010): antes do padrão da final de conferência (USA1-007)
+    (r"^(MLS Cup Final|Final)( \[.*\])?" + _FIM, "Final"),
     (r"^(Playoff First Round|Round One|First Round( Series)?|Knockout Round)( \[.*\])?" + _FIM, "Primeira fase dos playoffs"),
     (r"^(Eastern |Western )?(Conference )?Quarter-?finals?( \[.*\])?" + _FIM, "Quartas de final"),
     (r"^(Eastern |Western )?(Conference )?Semi-?finals?( \[.*\])?" + _FIM, "Semifinal de conferência"),
@@ -61,6 +69,19 @@ def linhas(pagina: str) -> tuple[str, ...]:
     from explicacoes import CONSERTA_TEXTO
     # travessão no placar ("2–0") em parte das páginas: vira hífen
     ls = [l.replace("–", "-").replace("—", "-") for l in rsssf_concacaf.texto(PASTA / f"{pagina}.html")]
+    # 1996: o título da série com o resumo ao lado ("Quarterfinals:   DC United defeated MetroStars, 2-3 (SO), 1-0, 2-1" e as
+    # linhas seguintes do resumo): fica só o título (o resumo era lido como jogo; USA1-016)
+    ls = [re.sub(r"^((Quarterfinals|Semifinals|MLS CUP '96):)\s+\S.*\bdefeated\b.*$", r"\1", l) for l in ls]
+    ls = ["" if re.match(r"^\s{10,}\S.*\bdefeated\b", l) else l for l in ls]
+    # tabelas de 1999 ("32 17  6/ 3  6 65-43 57": V, vitórias/derrotas no shootout, D; as do shootout somam aos empates, como
+    # nos outros anos) e de 2002 ("28 12/0  2 13/1  49-49  38": V/V na prorrogação, E, D/D na prorrogação): o formato de
+    # sempre, J V E D GP-GC Pts (USA1-008)
+    ls = [re.sub(r"^(\s*\d{1,2}\.\s?\S.*?)\s+(\d{1,2})\s+(\d{1,2})\s+(\d{1,2})/\s*(\d{1,2})\s+(\d{1,2})\s+(\d{1,3}-\d{1,3})\s+(\d{1,3})\b",
+                 lambda m: f"{m.group(1)}  {m.group(2)}  {m.group(3)}  {int(m.group(4)) + int(m.group(5))}  {m.group(6)}  "
+                           f"{m.group(7)}  {m.group(8)}", l) for l in ls]
+    ls = [re.sub(r"^(\s*\d{1,2}\.\s?\S.*?)\s+(\d{1,2})\s+(\d{1,2})/(\d{1,2})\s+(\d{1,2})\s+(\d{1,2})/(\d{1,2})\s+(\d{1,3}-\d{1,3})\s+(\d{1,3})\b",
+                 lambda m: f"{m.group(1)}  {m.group(2)}  {int(m.group(3)) + int(m.group(4))}  {m.group(5)}  "
+                           f"{int(m.group(6)) + int(m.group(7))}  {m.group(8)}  {m.group(9)}", l) for l in ls]
     # páginas com acentos da página de código 437 ("Am‚rica", "Cat¢lica"): voltam ao acento
     ls = [l.translate(_CP437) for l in ls]
     # a página de 2011/12 está em UTF-16: cada letra vem com um caractere nulo
@@ -310,6 +331,31 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
     return saida
 
 
+# páginas que escrevem o visitante primeiro (USA1-004: usa96, "DC United 0-1 San Jose (31,683)" foi no Spartan Stadium, a
+# estreia do San Jose; o transfermarkt dá os 160 jogos da fase regular com o mando ao contrário)
+VISITANTE_PRIMEIRO = {"usa96"}
+_PUBLICO = re.compile(r"\s*\((\d{1,3}(?:,\d{3})+)\)")
+
+
+def _visitante_primeiro(x: rsssf_concacaf.Jogo) -> None:
+    """Troca mandante e visitante (gols, pênaltis e os lados dos autores) e tira o público e o "(aet)" grudados no nome do
+    visitante ou na nota ("Los Angeles 1-1 Kansas City (11,041) [3-1 pen]"). A final (MLS Cup, campo neutro) fica como está."""
+    pub = _PUBLICO.search(f"{x.visitante} {x.nota}")
+    if pub:
+        x.publico = int(pub.group(1).replace(",", ""))
+    if re.search(r"\(aet\)", x.visitante):
+        x.prorrogacao = True
+    x.visitante = re.sub(r"\s*\((aet|\d{1,3}(?:,\d{3})+)\)", "", x.visitante).strip()
+    x.nota = _PUBLICO.sub("", x.nota).strip()
+    if x.fase == "Final":
+        return
+    x.mandante, x.visitante = x.visitante, x.mandante
+    x.gm, x.gv, x.pen_m, x.pen_v, x.gm_of, x.gv_of = x.gv, x.gm, x.pen_v, x.pen_m, x.gv_of, x.gm_of
+    if ";" in x.gols_texto:
+        a, b = x.gols_texto.split(";", 1)
+        x.gols_texto = f"{b.strip()}; {a.strip()}"
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabela]]:
     jogos, tabelas = [], []
     externos = espn_jogos(*e.espn) if e.espn is not None else []
@@ -361,6 +407,9 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
+        if pagina in VISITANTE_PRIMEIRO:
+            for x in j:
+                _visitante_primeiro(x)
         jogos += j
         tabelas += tabelas_texto(pagina, ini, fim)
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final

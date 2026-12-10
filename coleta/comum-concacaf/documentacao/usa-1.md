@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 63, de 1921/22 a 2025; 35 sem jogos.
-- **Jogos:** 8708 (8688 com placar); **gols:** 24858; **gols com autor:** 22417 (90%); **cartões:** 30214.
-- **Clubes:** 135; **artilheiros:** 22 edições com artilheiro (28 linhas, com empates).
-- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 949 linhas.
+- **Jogos:** 8710 (8690 com placar); **gols:** 24865; **gols com autor:** 22417 (90%); **cartões:** 30214.
+- **Clubes:** 135; **artilheiros:** 22 edições com artilheiro (27 linhas, com empates).
+- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 981 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
 
@@ -43,9 +43,9 @@ ligas de 2º nível de 1985-1995 (APSL, A-League), a US Open Cup e a Leagues Cup
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 25.
-- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2004.
-- **Edições sem tabela para conferir** (37): 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929, 1929/30, 1930, 1931, 1932, 1932/33, 1967 USA, 1967 NPSL, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1997, 1998, 1999, 2002.
+- **Edições em que todas as tabelas fecham com os jogos:** 28.
+- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
+- **Edições sem tabela para conferir** (35): 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929, 1929/30, 1930, 1931, 1932, 1932/33, 1967 USA, 1967 NPSL, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1997, 1998.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -59,8 +59,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 5 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 4 | 385 | 100% | 0% | 54% | 0% | 0% | 0% | 48% | 0.0 |
-| 2000s | 10 | 1943 | 100% | 77% | 26% | 65% | 53% | 23% | 69% | 2.8 |
+| 1990s | 4 | 385 | 100% | 0% | 54% | 0% | 0% | 46% | 48% | 0.0 |
+| 2000s | 10 | 1945 | 100% | 77% | 26% | 65% | 53% | 23% | 68% | 2.8 |
 | 2010s | 10 | 3518 | 100% | 100% | 0% | 100% | 96% | 84% | 100% | 3.6 |
 | 2020s | 6 | 2862 | 100% | 100% | 27% | 100% | 100% | 88% | 99% | 4.2 |
 
@@ -138,11 +138,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 1996: Primeira fase (liga); Playoffs (mata_mata, ida_volta)
+- 1996: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 1999: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2000: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
-- 2001: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, ida_volta)
-- 2002: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico)
+- 2001: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2002: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2003: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2004: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2005: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
@@ -150,7 +150,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2008: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2009: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2010: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico)
+- 2010: Primeira fase (liga); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2011: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2012: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2013: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
@@ -160,7 +160,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2017: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2018: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, ida_volta); Final de conferência (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2019: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, jogo_unico); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2020: Primeira fase (liga); Playoffs (mata_mata, jogo_unico); Primeira fase dos playoffs (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2020: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Primeira fase dos playoffs (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2021: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, jogo_unico); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2022: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal de conferência (mata_mata, jogo_unico); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2023: Primeira fase (liga); Repescagem (mata_mata, jogo_unico); Quartas de final (mata_mata, ida_volta); Semifinal de conferência (mata_mata, jogo_unico); Final de conferência (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
@@ -169,8 +169,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 61 edições
-- calculada: 2 edições
+- RSSSF: 63 edições
 
 **Observações das edições:**
 
@@ -233,9 +232,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Seattle Sounders: 2
 - J&P Coats: 1
 - Boston Wonder Workers: 1
-- New York Giants: 1
+- New York Nationals: 1
 - New Bedford Whalers: 1
-- Fall River FC: 1
+- Fall River FC (1932): 1
 - Los Angeles Wolves: 1
 - Oakland Clippers: 1
 - Atlanta Chiefs: 1
@@ -245,7 +244,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Philadelphia Atoms: 1
 - Los Angeles Aztecs: 1
 - Tampa Bay Rowdies: 1
-- Toronto Metros-Croatia: 1
+- Toronto Blizzard: 1
 - Vancouver Whitecaps (NASL): 1
 - Tulsa Roughnecks: 1
 - Chicago Fire: 1
@@ -273,9 +272,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1929 | Fall River Marksmen | Providence Gold Bugs |
 | 1929/30 | Fall River Marksmen | New Bedford Whalers |
 | 1930 | Fall River Marksmen | New Bedford Whalers |
-| 1931 | New York Giants | New Bedford Whalers |
+| 1931 | New York Nationals | New Bedford Whalers |
 | 1932 | New Bedford Whalers | Hakoah All-Stars |
-| 1932/33 | Fall River FC | J&P Coats |
+| 1932/33 | Fall River FC (1932) | J&P Coats |
 | 1967 USA | Los Angeles Wolves | Washington Whips |
 | 1967 NPSL | Oakland Clippers | Baltimore Bays |
 | 1968 | Atlanta Chiefs | San Diego Toros |
@@ -286,7 +285,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1973 | Philadelphia Atoms | Dallas Tornado |
 | 1974 | Los Angeles Aztecs | Miami Toros |
 | 1975 | Tampa Bay Rowdies | Portland Timbers (NASL) |
-| 1976 | Toronto Metros-Croatia | Minnesota Kicks |
+| 1976 | Toronto Blizzard | Minnesota Kicks |
 | 1977 | New York Cosmos | Seattle Sounders (NASL) |
 | 1978 | New York Cosmos | Tampa Bay Rowdies |
 | 1979 | Vancouver Whitecaps (NASL) | Tampa Bay Rowdies |
@@ -333,30 +332,44 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1924/25: Philadelphia Field Club -2
 - 1925/26: Newark Skeeters -1
 - 1928/29: Newark Skeeters -1
-- 1930: New York Giants +2
+- 1930: New York Nationals +2
 - 1930: J&P Coats +18
 - 1932: Boston Wonder Workers -1
 - 1932/33: New York Americans -1
 - 1932/33: Queens Bohemians -2
-- 2001: Colorado Rapids -2
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/usa-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 5)
 
 - **asli · 169:** «90  59   55  .648» → «90  59   57  .648»: Boston 1926/27: 57 pontos (25V 7E), não 55
 - **asli · 97:** «59  19   14» → «59  19   44»: Fall River 1923/24: 44 pontos (19V 6E), não 14
+- **nasl · 151:** «65  40   88» → «48  65   88»: Detroit Cougars 1968: gols 48-65 (Wikipédia en), não 65-40
+- **usa01 · 32:** «36-47  21» → «36-47  23»: Colorado Rapids 2001: 23 pontos (5V 8E), não 21
+- **usa01 · 317:** «36-47  21» → «36-47  23»: Colorado Rapids 2001: 23 pontos (5V 8E), não 21
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
+
+- **2004:** New York Red Bulls 0-1 DC United (, transfermarkt:MLS1/2003) jogo que a ESPN não tem: MetroStars 0-1 D.C. United (transfermarkt, gesamtspielplan MLS1 2004; a data no fuso do site)
+- **2004:** DC United 3-3 New England Revolution (Final de conferência, wikipedia:2004_Major_League_Soccer_season) final do Leste que a ESPN não tem (Wikipédia en, 2004 Major League Soccer season: New England 3-3 D.C. United, 3-4 nos pênaltis, RFK Stadium)
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
 
 - **2020 · usa2020:107:** tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)
 - **2020 · usa2020:124:** tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 8)
 
 - **2020:** a temporada parou em março (pandemia) e voltou com o torneio MLS is Back (Flórida, julho e agosto), cuja fase de grupos contou para a fase regular; o mata-mata do torneio não é da liga e fica fora; a classificação foi por pontos por jogo, e 7 jogos do Oeste não foram disputados
+- **1921/22:** Jersey City Celtics: deixou a liga depois de 5 jogos ("Early in the season, Jersey City folded", RSSSF); a Wikipédia en o tira da tabela oficial; aqui fica em 8º, como a tabela da RSSSF (USA1-003)
+- **1924/25:** Philadelphia Field Club: 8 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- **1925/26:** Newark Skeeters: 15 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003); a Wikipédia lista os W.O. da temporada
+- **1928/29:** Newark Skeeters (7 jogos, 0 V, 1 E, 6 D, 0 pontos; deixou a liga no 1º turno): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- **1930:** New York Giants (27) e Pawtucket Rangers (J&P Coats: 31 jogos, 0 V, 8 E, 14 D, 26 pontos, a linha não fecha): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- **1932:** Boston Bears: 5 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- **1932/33:** New York Americans (14) e Queens Bohemians (5): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 
 ### Identidade dos clubes
 
@@ -375,10 +388,15 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 24/
   = Fall River Marksmen; Philadelphia Field Club de 1921/22 = Bethlehem Steel (a RSSSF: "Philadelphia changed their name to
   Bethlehem Steel"; o Philadelphia Field Club de 1922 em diante é outro clube);
 - New York Giants da ASL: o de 1923-1929 virou New York Soccer Club em 1930; o New York Nationals (1927-1929) passou a se chamar
-  New York Giants em 1930-1932 (RSSSF). Cada um com o último nome: "New York Soccer Club" e "New York Giants" (o campeão de 1931);
+  New York Giants em 1930-1932 (RSSSF). Nomes de exibição pela D-65 b (09/12/2026): "New York Giants (1923)" e "New York
+  Nationals" (o campeão de 1931);
+- Toronto Metros-Croatia (1971-1978) = Toronto Blizzard (1979-1984): a mesma franquia, sempre em Toronto, vendida e renomeada
+  (D-65 a, 09/12/2026; USA1-012);
+- Fall River FC: o de 1931 (o Providence Gold Bugs comprado e levado a Fall River, fechou no meio de 1931) e o de 1932/33 (time
+  novo montado por Tec White; Wikipédia en "Fall River F.C. (1932)") são clubes diferentes: "Fall River FC" e "Fall River FC
+  (1932)" (USA1-013); o Boston Bears (1931-1932) é o Boston Soccer Club / Wonder Workers relançado (Wikipédia en): o mesmo;
 - clubes diferentes: o que mudou de cidade (Los Angeles Toros -> San Diego Toros, Denver Dynamos -> Minnesota Kicks, Miami Toros
-  -> Fort Lauderdale Strikers -> Minnesota Strikers, Hartford Bicentennials -> Oakland Stompers -> Edmonton Drillers, Toronto
-  Metros-Croatia -> Toronto Blizzard...); os da NASL e os da MLS com o mesmo nome (Seattle Sounders, Portland Timbers, Vancouver
+  -> Fort Lauderdale Strikers -> Minnesota Strikers, Hartford Bicentennials -> Oakland Stompers -> Edmonton Drillers, ...); os da NASL e os da MLS com o mesmo nome (Seattle Sounders, Portland Timbers, Vancouver
   Whitecaps, San Jose Earthquakes: os da NASL levam "(NASL)"; o Vancouver Whitecaps da MLS conta 1974 como fundação, mas a
   franquia da NASL acabou em 1984); Atlanta Chiefs de 1967-1973 e o de 1979-1981 (ex-Colorado Caribous);
 - os times de 1967 da United Soccer Association eram clubes europeus e sul-americanos com nome de cidade americana (Wolves =
@@ -442,7 +460,7 @@ Código em `coleta/usa-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol não é usado nos EUA; o código fica para as outras ligas). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/usa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/usa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-usa-1/`.
 - Pacote: `data/coleta/usa-1/pacote/`; relatório: `docs/coleta/usa-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

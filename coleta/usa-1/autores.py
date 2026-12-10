@@ -50,6 +50,12 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        # 1996 (usa96, USA1-011): "Lassiter (Pittman) 25" (os assistentes entre parênteses saem); "OG (Lee) 18" (gol contra
+        # do Lee); "Cienfuegos (pk) 36" (pênalti, a leitura de baixo trata)
+        if mo := re.match(r"^OG\s*\(([^)]+)\)\s*(.*)$", item):
+            item = f"{mo.group(1).strip()} {mo.group(2).strip()} og".replace("  ", " ")
+        item = re.sub(r"\s*\((?!(pk|pen|p|penalty)\.?\))[^)\d]*\)", "", item, flags=re.I).strip()
+        item = re.sub(r"\s+(\d{1,3})\s+og$", r" \1og", item)
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
         if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:

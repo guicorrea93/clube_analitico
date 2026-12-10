@@ -27,8 +27,8 @@ PASTA = PASTA_DADOS / "rsssf"
 # fim de título de fase: a linha inteira (a nota que quebra a linha não vale)
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
 FASES = [
-    (r"^(Relegation [Pp]lay-?offs?( series)?|Relegation Playoff|Playoff Descenso|Relegation (Final|Semi-?finals?|Second Legs?))" + _FIM,
-     "Playoff do rebaixamento"),
+    (r"^(Relegation [Pp]lay-?offs?( series)?|Relegation Playoff|Playoff Descenso|Relegation (Final|Semi-?finals?|Second Legs?|Playoff))" + _FIM,
+     "Desempate do rebaixamento"),   # fora da tabela: o nome começa por "Desempate" (plano 2.2; MEX1-004)
     (r"^Championship [Pp]layoffs?\s+Semi-?finals?" + _FIM, "Semifinal"),
     (r"^Playoff match for the second place" + _FIM, "Desempate do 2º lugar"),
     (r"^(Reclasificaci[oó]n( \(over one leg\))?|Repechaje( Round| \(Qualifying Playoffs?\))?|Qualifying (Round|Playoff) \((Repechaje|Repesca)\)|"
@@ -63,6 +63,26 @@ COLUNAS: dict[str, tuple[int, int]] = {}
 _CP437 = str.maketrans({"‚": "é", "¢": "ó", "¡": "í", "£": "ú", "¤": "ñ", "": "é", "¢": "ó"})
 
 
+_NUM = re.compile(r"(?<!\S)-?\d+(?:\.\d+)?(?!\S)")
+
+
+def _sem_media_saldo(l: str) -> str:
+    """Linha de tabela com a média de gols ("GAVG", "58  17  41  3.41", mex62) ou o saldo em coluna própria ("26  33  -7  10",
+    mex38; "DIF" na mexhist) depois de J V E D GP GC: a coluna sai (o leitor comum pegava a média ou o saldo como os pontos;
+    MEX1-002). Saldo: com 8 números, o 7º é GP - GC."""
+    nums = list(_NUM.finditer(l))
+    if len(nums) < 7 or not re.match(r"^\s*(\d{1,2}\.\s*)?[A-Za-zÀ-ÿ]", l):
+        return l
+    tira = [m for m in nums[6:] if "." in m.group()]   # média: o número com casa decimal
+    ints = [m for m in nums if "." not in m.group()]
+    # (o saldo negativo pode já ter perdido o sinal: compara pelo valor)
+    if not tira and len(ints) == 8 and abs(int(ints[6].group())) == abs(int(ints[4].group()) - int(ints[5].group())):
+        tira = [ints[6]]
+    for m in sorted(tira, key=lambda m: -m.start()):
+        l = l[:m.start()] + " " * (m.end() - m.start()) + l[m.end():]
+    return l
+
+
 @lru_cache(maxsize=None)
 def linhas(pagina: str) -> tuple[str, ...]:
     """Texto puro da página, com os erros de digitação corrigidos (explicacoes.CONSERTA_TEXTO, cada um com o motivo)."""
@@ -94,10 +114,11 @@ def linhas(pagina: str) -> tuple[str, ...]:
         s = l.strip()
         if re.match(r"^Relegation [Pp]lay-?offs?\b", s):
             rebaix = True
+        elif rebaix and re.fullmatch(r"(Semi-?finals?|Finals?|Second Legs?|Playoff)(\s*\[.*\])?:?", s):
+            # (o "Playoff" de desempate dentro do rebaixamento, mex73, também: MEX1-004)
+            ls[k] = "Relegation " + s
         elif re.match(r"^(Championship|Liguilla|Playoffs?\b|Copa |Changes|Campe)", s):
             rebaix = False
-        elif rebaix and re.fullmatch(r"(Semi-?finals?|Finals?|Second Legs?)(\s*\[.*\])?:?", s):
-            ls[k] = "Relegation " + s
     # "[suspended at 87' by pitch invasion; result stood]": o placar valeu; não é jogo suspenso que se repetiu depois (o leitor
     # comum marcaria como abandonado ao achar o mesmo par mais adiante, na liguilla)
     ls = [l.replace("suspended", "stopped").replace("abandoned at", "stopped at")
@@ -116,6 +137,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
     # "Championship Group" / "Consolation Group" (México 70): grupos da segunda fase
     ls = [re.sub(r"^(Championship|Consolation) Group\b", lambda m: f"Group {'Campeonato' if m.group(1) == 'Championship' else 'Consolação'}", l)
           for l in ls]
+    ls = [_sem_media_saldo(l) for l in ls]
     if pagina in COLUNAS:
         a, b = COLUNAS[pagina]
         for k, l in enumerate(ls):

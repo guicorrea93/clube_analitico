@@ -8,12 +8,29 @@
 """
 from __future__ import annotations
 
-EXTRAS: dict[str, list[dict]] = {}
+# jogos que a página e a ESPN não têm (USA1-009)
+EXTRAS: dict[str, list[dict]] = {
+    "2004": [
+        {"mandante": "New York Red Bulls", "visitante": "DC United", "gm": 0, "gv": 1, "fase": "", "data": "2004-10-01",
+         "fonte_id": "transfermarkt:MLS1/2003", "obs": "jogo que a ESPN não tem: MetroStars 0-1 D.C. United (transfermarkt, "
+                                                      "gesamtspielplan MLS1 2004; a data no fuso do site)"},
+        {"mandante": "DC United", "visitante": "New England Revolution", "gm": 3, "gv": 3, "pen_m": 4, "pen_v": 3,
+         "fase": "Final de conferência", "data": "2004-11-06", "estadio": "RFK Stadium", "cidade": "Washington",
+         "fonte_id": "wikipedia:2004_Major_League_Soccer_season",
+         "obs": "final do Leste que a ESPN não tem (Wikipédia en, 2004 Major League Soccer season: New England 3-3 D.C. "
+                "United, 3-4 nos pênaltis, RFK Stadium)"},
+    ],
+}
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # USA1-001: 25 V e 7 E dão 57 pontos (o .648 da página confere); o "55" é erro de digitação (Wikipédia en: 57, 2º lugar)
     ("asli", 169): ("  90  59   55  .648", "  90  59   57  .648", "Boston 1926/27: 57 pontos (25V 7E), não 55"),
     # USA1-003: 19 V e 6 E dão 44 pontos; o "14" é erro de digitação (Wikipédia en: Fall River 44)
     ("asli", 97): ("  59  19   14", "  59  19   44", "Fall River 1923/24: 44 pontos (19V 6E), não 14"),
+    # USA1-014: o último colocado com saldo positivo; a Wikipédia en (1968 North American Soccer League season) dá 48-65
+    ("nasl", 151): ("  65  40   88", "  48  65   88", "Detroit Cougars 1968: gols 48-65 (Wikipédia en), não 65-40"),
+    # USA1-003: 5 V e 8 E dão 23 pontos; a Wikipédia en (2001 Major League Soccer season table) também, sem punição
+    ("usa01", 32): ("36-47  21", "36-47  23", "Colorado Rapids 2001: 23 pontos (5V 8E), não 21"),
+    ("usa01", 317): ("36-47  21", "36-47  23", "Colorado Rapids 2001: 23 pontos (5V 8E), não 21"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {
@@ -23,4 +40,17 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
 EXPLICACOES_2020 = ("a temporada parou em março (pandemia) e voltou com o torneio MLS is Back (Flórida, julho e agosto), cuja "
                     "fase de grupos contou para a fase regular; o mata-mata do torneio não é da liga e fica fora; a "
                     "classificação foi por pontos por jogo, e 7 jogos do Oeste não foram disputados")
-EXPLICACOES: dict[str, list[str]] = {"2020": [EXPLICACOES_2020]}
+_PTS_IGUAIS = ("pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; "
+               "a punição não está explicada): o \"ajuste de pontos\" é a diferença (USA1-003)")
+EXPLICACOES: dict[str, list[str]] = {
+    "2020": [EXPLICACOES_2020],
+    "1921/22": ["Jersey City Celtics: deixou a liga depois de 5 jogos (\"Early in the season, Jersey City folded\", RSSSF); a "
+                "Wikipédia en o tira da tabela oficial; aqui fica em 8º, como a tabela da RSSSF (USA1-003)"],
+    "1924/25": [f"Philadelphia Field Club: 8 {_PTS_IGUAIS}"],
+    "1925/26": [f"Newark Skeeters: 15 {_PTS_IGUAIS}; a Wikipédia lista os W.O. da temporada"],
+    "1928/29": [f"Newark Skeeters (7 jogos, 0 V, 1 E, 6 D, 0 pontos; deixou a liga no 1º turno): {_PTS_IGUAIS}"],
+    "1930": [f"New York Giants (27) e Pawtucket Rangers (J&P Coats: 31 jogos, 0 V, 8 E, 14 D, 26 pontos, a linha não fecha): "
+             f"{_PTS_IGUAIS}"],
+    "1932": [f"Boston Bears: 5 {_PTS_IGUAIS}"],
+    "1932/33": [f"New York Americans (14) e Queens Bohemians (5): {_PTS_IGUAIS}"],
+}

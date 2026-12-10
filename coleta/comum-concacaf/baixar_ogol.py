@@ -36,6 +36,8 @@ EDICAO_ATUAL = {
     "gua-1": "/edicao/liga-guatemala-apertura-2026-27/224526",   # GUA1-010 (10/12/2026)
     "slv-1": "/edicao/liga-el-salvador-apertura-2026/221184",   # SLV1-011 (10/12/2026)
     "hon-1": "/edicao/liga-honduras-apertura-2026-27/220960",   # HON1-007 (10/12/2026)
+    "mex-1": "/edicao/liga-mexicana-apertura-2026-27/219765",   # MEX1-009 (10/12/2026)
+    "usa-1": "/edicao/major-league-soccer-2026/210285",   # USA1-015 (10/12/2026; só a MLS: a NASL e a ASL não estão no ogol)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)
 

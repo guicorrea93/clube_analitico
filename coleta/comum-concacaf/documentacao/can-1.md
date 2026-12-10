@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 15, de 1983 a 2026; 0 sem jogos.
 - **Jogos:** 922 (922 com placar); **gols:** 2525; **gols com autor:** 3 (0%); **cartões:** 0.
-- **Clubes:** 28; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 28; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 15 edições; **tabelas publicadas guardadas para conferência:** 111 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** As três ligas profissionais nacionais do Canadá, como a lista da RSSSF: Canadian Professional Soccer League (1983), Canadian Soccer League (1987-1992) e Canadian Premier League (2019-2026). Ficam fora a National Soccer League e as que a seguiram (regionais, de Toronto) e os clubes canadenses da MLS (no usa-1).
@@ -163,18 +163,25 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1987: Edmonton Brickmen -1
-- 1987: Toronto Blizzard (CSL) +2
-- 1988: Toronto Blizzard (CSL) +2
-- 1990: Vancouver Whitecaps +3
-- 1990: Winnipeg Fury -3
-- 1990: Edmonton Brickmen -8
 - 1992: London Lasers -3
 - 1992: Toronto Blizzard (CSL) -3
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/can-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+
+- **csl · 39:** «20   6   6   8» → «20   6   8   6»: V/E/D como a Wikipédia en (fecham com os pontos publicados): Toronto Blizzard 1987, 6-8-6
+- **csl · 45:** «20   7   7   6» → «20   7   6   7»: V/E/D como a Wikipédia en (fecham com os pontos publicados): Edmonton Brickmen 1987, 7-6-7
+- **csl · 62:** «28   7  13   7» → «28   8  13   7»: V/E/D como a Wikipédia en (fecham com os pontos publicados): Toronto Blizzard 1988, 8-13-7
+- **csl · 128:** «26  17   3   6» → «26  17   6   3»: V/E/D como a Wikipédia en (fecham com os pontos publicados): Vancouver 86ers 1990, 17-6-3
+- **csl · 130:** «26   7  11   8» → «26   7   8  11»: V/E/D como a Wikipédia en (fecham com os pontos publicados): Winnipeg Fury 1990, 7-8-11
+- **csl · 131:** «26   6  14   6» → «26   6   6  14»: V/E/D como a Wikipédia en (fecham com os pontos publicados): Edmonton Brick Men 1990, 6-6-14
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+
+- **2026:** 4 jogos com a data do ogol 2 dias depois da do transfermarkt (placares iguais): Vancouver FC x HFX Wanderers (05/04; transfermarkt 03/04), Vancouver FC x Forge (13/04; 11/04), Inter Toronto x Atlético Ottawa (02/05; 30/04) e Forge x Vancouver FC (08/08; 06/08); fica a do ogol
 
 ### Identidade dos clubes
 

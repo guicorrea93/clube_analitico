@@ -10,10 +10,15 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 24/
   = Fall River Marksmen; Philadelphia Field Club de 1921/22 = Bethlehem Steel (a RSSSF: "Philadelphia changed their name to
   Bethlehem Steel"; o Philadelphia Field Club de 1922 em diante é outro clube);
 - New York Giants da ASL: o de 1923-1929 virou New York Soccer Club em 1930; o New York Nationals (1927-1929) passou a se chamar
-  New York Giants em 1930-1932 (RSSSF). Cada um com o último nome: "New York Soccer Club" e "New York Giants" (o campeão de 1931);
+  New York Giants em 1930-1932 (RSSSF). Nomes de exibição pela D-65 b (09/12/2026): "New York Giants (1923)" e "New York
+  Nationals" (o campeão de 1931);
+- Toronto Metros-Croatia (1971-1978) = Toronto Blizzard (1979-1984): a mesma franquia, sempre em Toronto, vendida e renomeada
+  (D-65 a, 09/12/2026; USA1-012);
+- Fall River FC: o de 1931 (o Providence Gold Bugs comprado e levado a Fall River, fechou no meio de 1931) e o de 1932/33 (time
+  novo montado por Tec White; Wikipédia en "Fall River F.C. (1932)") são clubes diferentes: "Fall River FC" e "Fall River FC
+  (1932)" (USA1-013); o Boston Bears (1931-1932) é o Boston Soccer Club / Wonder Workers relançado (Wikipédia en): o mesmo;
 - clubes diferentes: o que mudou de cidade (Los Angeles Toros -> San Diego Toros, Denver Dynamos -> Minnesota Kicks, Miami Toros
-  -> Fort Lauderdale Strikers -> Minnesota Strikers, Hartford Bicentennials -> Oakland Stompers -> Edmonton Drillers, Toronto
-  Metros-Croatia -> Toronto Blizzard...); os da NASL e os da MLS com o mesmo nome (Seattle Sounders, Portland Timbers, Vancouver
+  -> Fort Lauderdale Strikers -> Minnesota Strikers, Hartford Bicentennials -> Oakland Stompers -> Edmonton Drillers, ...); os da NASL e os da MLS com o mesmo nome (Seattle Sounders, Portland Timbers, Vancouver
   Whitecaps, San Jose Earthquakes: os da NASL levam "(NASL)"; o Vancouver Whitecaps da MLS conta 1974 como fundação, mas a
   franquia da NASL acabou em 1984); Atlanta Chiefs de 1967-1973 e o de 1979-1981 (ex-Colorado Caribous);
 - os times de 1967 da United Soccer Association eram clubes europeus e sul-americanos com nome de cidade americana (Wolves =
@@ -41,16 +46,16 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "J&P Coats": _U("Pawtucket", "Rhode Island"), "Fall River Marksmen": _U("Fall River", "Massachusetts"),
     "Holyoke Falcos": _U("Holyoke", "Massachusetts"), "Jersey City Celtics": _U("Jersey City", "Nova Jersey"),
     "Philadelphia Field Club": _U("Filadélfia", "Pensilvânia"), "Paterson Silk Sox": _U("Paterson", "Nova Jersey"),
-    "Brooklyn Wanderers": _U("Brooklyn", "Nova York"), "New York Soccer Club": _U("Nova York", "Nova York"),
+    "Brooklyn Wanderers": _U("Brooklyn", "Nova York"), "New York Giants (1923)": _U("Nova York", "Nova York"),
     "Newark Skeeters": _U("Newark", "Nova Jersey"), "Boston Wonder Workers": _U("Boston", "Massachusetts"),
     "New Bedford Whalers": _U("New Bedford", "Massachusetts"), "Providence Gold Bugs": _U("Providence", "Rhode Island"),
     "Indiana Flooring": _U("Nova York", "Nova York"), "Fleisher Yarn": _U("Filadélfia", "Pensilvânia"),
     "Shawsheen Indians": _U("Andover", "Massachusetts"), "Springfield Babes": _U("Springfield", "Massachusetts"),
-    "New York Giants": _U("Nova York", "Nova York"), "Hartford Americans": _U("Hartford", "Connecticut"),
+    "New York Nationals": _U("Nova York", "Nova York"), "Hartford Americans": _U("Hartford", "Connecticut"),
     "Philadelphia Celtic": _U("Filadélfia", "Pensilvânia"), "Jersey City": _U("Jersey City", "Nova Jersey"),
     "Brooklyn Hakoah": _U("Brooklyn", "Nova York"), "Hakoah All-Stars": _U("Nova York", "Nova York"),
     "Newark Americans": _U("Newark", "Nova Jersey"), "New York Yankees": _U("Nova York", "Nova York"),
-    "Fall River FC": _U("Fall River", "Massachusetts"), "New York Americans": _U("Nova York", "Nova York"),
+    "Fall River FC": _U("Fall River", "Massachusetts"), "Fall River FC (1932)": _U("Fall River", "Massachusetts"), "New York Americans": _U("Nova York", "Nova York"),
     "Queens Bohemians": _U("Nova York", "Nova York"), "Brookhattan": _U("Nova York", "Nova York"),
     "Prague Americans": _U("Nova York", "Nova York"),
     # 1967 e NASL
@@ -68,7 +73,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Boston Beacons": _U("Boston", "Massachusetts"), "Kansas City Spurs": _U("Kansas City", "Missouri"),
     "San Diego Toros": _U("San Diego", "Califórnia"), "Rochester Lancers": _U("Rochester", "Nova York"),
     "Washington Darts": _U("Washington", "Distrito de Colúmbia"), "Montreal Olympique": _C("Montreal", "Quebec"),
-    "Toronto Metros-Croatia": _C("Toronto", "Ontário"), "New York Cosmos": _U("Nova York", "Nova York"),
+    "New York Cosmos": _U("Nova York", "Nova York"),
     "Miami Toros": _U("Miami", "Flórida"), "Philadelphia Atoms": _U("Filadélfia", "Pensilvânia"),
     "Los Angeles Aztecs": _U("Los Angeles", "Califórnia"), "Baltimore Comets": _U("Baltimore", "Maryland"),
     "Boston Minutemen": _U("Boston", "Massachusetts"), "Denver Dynamos": _U("Denver", "Colorado"),
@@ -117,15 +122,16 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"harrison (soccer|field) club|harrison", "Harrison Field Club", 1921, 1923),
     (r"j ?(and )?p coats( pawtucket)?|j p coates|pawtucket( rangers)?", "J&P Coats", 1921, 1935),
     (r"fall river (united|marksmen)|fall river", "Fall River Marksmen", 1921, 1930),
-    (r"fall river (football club|fc)|fall river", "Fall River FC", 1931, 1935),
+    (r"fall river (football club|fc)|fall river", "Fall River FC", 1931, 1931),
+    (r"fall river (football club|fc)|fall river", "Fall River FC (1932)", 1932, 1935),
     (r"holyoke falcos", "Holyoke Falcos", 1921, 1922),
     (r"jersey city celtics", "Jersey City Celtics", 1921, 1922),
     (r"philadelphia (field|football) club", "Philadelphia Field Club", 1922, 1935),
     (r"paterson( silk sox)?", "Paterson Silk Sox", 1921, 1925),
     (r"brooklyn wanderers|brooklyn", "Brooklyn Wanderers", 1921, 1935),
-    (r"new york (giants|soccer club)|new york", "New York Soccer Club", 1923, 1929),
-    (r"new york soccer club", "New York Soccer Club", 1930, 1930),
-    (r"new york (nationals|giants)", "New York Giants", 1927, 1935),
+    (r"new york (giants|soccer club)|new york", "New York Giants (1923)", 1923, 1929),
+    (r"new york soccer club", "New York Giants (1923)", 1930, 1930),
+    (r"new york (nationals|giants)", "New York Nationals", 1927, 1935),
     (r"newark skeeters", "Newark Skeeters", 1922, 1929),
     (r"newark( americans)?", "Newark Americans", 1929, 1935),
     (r"boston ?(wonder ?workers| bears)?", "Boston Wonder Workers", 1924, 1935),
@@ -175,7 +181,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"rochester( lancers)?", "Rochester Lancers", 1970, 1980),
     (r"washington( darts)?", "Washington Darts", 1970, 1971),
     (r"montreal( olympique)?", "Montreal Olympique", 1971, 1973),
-    (r"toronto( metros( croatia)?)?", "Toronto Metros-Croatia", 1971, 1978),
+    (r"toronto( metros( croatia)?)?", "Toronto Blizzard", 1971, 1978),
     (r"(new york )?cosmos|new york", "New York Cosmos", 1971, 1984),
     (r"miami( gatos| toros)?", "Miami Toros", 1972, 1976),
     (r"philadelphia( atoms)?", "Philadelphia Atoms", 1973, 1976),

@@ -818,3 +818,76 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
      o calendário do ogol desses anos não tem os jogos, e só com o transfermarkt são duas fontes contra uma.
 7. **O que falta:** o bloco de cada liga, na ordem do plano: México, EUA, Canadá; o CL4-006 do Suriname (baixo) no fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — blocos do México, EUA, Canadá e o CL4-006 do Suriname — 10/12/2026
+
+1. **O que foi feito:** o resto do plano, de uma vez (o Guilherme pediu para corrigir tudo o que faltava): México (MEX1-002,
+   004, 007, 008, 009, 010, 011), EUA (USA1-003, 004, 007 a 016), Canadá (CAN1-004, 006, 007) e o CL4-006 do Suriname. Com isso
+   os 117 ids do plano estão tratados.
+2. **Commit:** o deste registro.
+3. **Teste de carga:** OK em `mex-1` (158 edições, 26.598 jogos), `usa-1` (63 edições, 8.710 jogos: +2 de 2004), `can-1` (15
+   edições, 922 jogos) e `sur-1` (89 edições, 4.873 jogos: -1, a final da JPF Trofee de 1962); conferência: 0 clubes fora
+   da classificação nas quatro. Varreduras do revisor nas 13 ligas: 802 achados (eram 826; "fase em inglês" 16 -> 0,
+   "semifinalista fora do top 4" 16 -> 13, "fase fora de ordem" 18 -> 16).
+4. **Pedidos ao banco e ao painel:**
+   - recarregar `mex-1`, `usa-1`, `can-1` e `sur-1`;
+   - **clubes renomeados ou juntados:** "Nautico" -> "Nautico de Paramaribo" (sur-1); Toronto Metros-Croatia -> Toronto
+     Blizzard (junta); "New York Soccer Club" -> "New York Giants (1923)"; "New York Giants" (da ASL) -> "New York Nationals";
+     novo "Fall River FC (1932)";
+   - **coluna nova `observacao` no `clubes.csv` do mex-1** (a cidade de cada época do Atlante e do Necaxa, D-29 d): o
+     carregador hoje lê só nome, região e cidade; pedido ao agente 1 levá-la ao `clube.observacao` (e usá-la em "Títulos
+     por estado");
+   - **fase nova "Desempate do rebaixamento"** (mex-1, era "Playoff do rebaixamento"; fora da tabela) e "Repescagem" (play-in
+     de 2020 da MLS);
+   - **escudos:** calendários do ogol em `data/cache/ogol-mex-1/` (1996 a 2026, 32 clubes com nome do ogol) e
+     `data/cache/ogol-usa-1/` (só a MLS, 33 clubes com nome do ogol); os clubes antigos (México antes de 1996, NASL, ASL, CSL) ficam para o
+     `baixar_escudos.py` (PAGINAS), que é do agente 1 (MEX1-009, USA1-015).
+5. **Ids corrigidos:**
+   - **MEX1-002:** colunas de média ("GAVG") e de saldo ("DIF" ou sem título) saem da linha: 1961/62 Guadalajara 41, 1924/25
+     América 22..., 1937/38 Marte 10, 1910/11 Reforma 9, 1912/13, Clausura 2020 (Pachuca 14...): ajuste 0. Ficam os ajustes
+     com nota de punição na página (Veracruz 2018 e 2019: "deducted 6 points"; ADO 1945/46 "[*]"; Aurrerá 1926/27).
+   - **MEX1-004:** fase "Desempate do rebaixamento" (39 jogos, 14 edições); os 3 jogos de 1972/73 que estavam em fases do
+     título (Laguna 3-0 Zacatepec, Pachuca 0-0 Zacatepec, Zacatepec 1-0 Pachuca) também. Os clubes do rebaixamento deixam de
+     subir na classificação (1970/71: Pachuca e Atlas eram 3º e 4º).
+   - **MEX1-007:** "Joao Paulo Diaz" -> "Paulinho" e "Uros Durdevic" -> "Uros Djurdjevic" na artilharia (o nome dos gols, da
+     ESPN).
+   - **MEX1-008:** 368 autores com anotação no nome, todos limpos (minuto com apóstrofo curvo, tempo do jogo, autogol "ag",
+     "(olímpico", nome em dúvida, "50en"/"49oen" = pênalti, "45seg" = minuto 1...); mesmo total de gols (72.142).
+   - **MEX1-010:** a divergência com a Wikipédia es em 1902/03 fica no relatório; os 3 jogos seguem a RSSSF (ver item 6).
+   - **MEX1-011 (D-29 d):** Atlante e Necaxa um clube só cada, com a cidade de cada época na observação do clube.
+   - **USA1-003:** Colorado 2001 = 23 pontos (5V 8E; a Wikipédia en também) e o Jersey City Celtics de 1921/22 com nota; os
+     outros "ajustes" (1924/25 Philadelphia, 1925/26 e 1928/29 Newark, 1930 New York Nationals e J&P Coats, 1932 Boston,
+     1932/33 NY Americans e Queens) são os pontos que a Wikipédia en também dá: ficam, com nota.
+   - **USA1-004:** 1996 com o mando certo (a página põe o visitante primeiro): 160 jogos da fase regular e 16 de playoff,
+     com o público de cada jogo; a final (campo neutro) como a página.
+   - **USA1-007:** MLS Cup como "Final" em 2001, 2002 e 2010.
+   - **USA1-008:** tabelas de 1999 (shootout) e 2002 (prorrogação) lidas; a classificação é a tabela publicada + os jogos
+     dos playoffs (D-02, como as outras edições).
+   - **USA1-009:** os 2 jogos de 2004 (MetroStars 0-1 DC United, 01/10; final do Leste DC United 3-3 New England, 4-3 nos
+     pênaltis, 06/11).
+   - **USA1-010 (D-33 A):** artilheiro só da fase regular, somando os clubes: 2025 Messi 29, 2019 Vela 34, 2018 Martínez 31,
+     2014 Wright-Phillips 27, 2010 Wondolowski 18, 2011 Wondolowski e De Rosario 16 (bate com a Chuteira de Ouro nesses anos).
+   - **USA1-011:** os 417 autores de 1996 sem os assistentes no nome.
+   - **USA1-012 (D-65 a), USA1-013 (D-65 b):** ver item 4.
+   - **USA1-014:** Detroit Cougars 1968 com 48-65.
+   - **USA1-016:** 1996 em quartas, semifinais e final; 2020 com o play-in em "Repescagem".
+   - **CAN1-004:** CSL 1987 (Edmonton 7-6-7, Toronto 6-8-6), 1988 (Toronto 8-13-7) e 1990 (Vancouver 17-6-3, Winnipeg
+     7-8-11, Edmonton 6-6-14) pela Wikipédia en: sem ajuste (ficam só as punições verdadeiras de 1992).
+   - **CAN1-006:** artilheiro da CPL de 2019 a 2026 pela Wikipédia en.
+   - **CAN1-007:** os playoffs de 2025 já tinham data (bloco "Antes"); as 4 datas de 2026 ficam com nota.
+   - **CL4-006:** "Nautico de Paramaribo".
+   - **De quebra (Suriname 1962):** sai a final da JPF Trofee (Leo Victor 4-2 N.A.K.S.), outra competição.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **MEX1-007, artilharia:** "Uros Djurdjevic" (o nome dos gols da ESPN), não "Uroš Đurđević".
+   - **MEX1-010:** a Wikipédia es inverte dois mandos e muda uma data, mas a RSSSF dá o campo de cada jogo (coerente com o
+     mandante dela) e a nota do jornal citada para 01/01/1903 é a lista de jogos marcados: fica a RSSSF.
+   - **USA1-003:** os ajustes que a Wikipédia en confirma ficam (o revisor pedia tirar os "inventados"; não são).
+   - **USA1-008:** a classificação de 1999 e 2002 soma os jogos dos playoffs, como todas as edições depois da D-02 (o revisor
+     pedia a fase regular, como era antes da D-02).
+   - **CAN1-007:** as 4 datas de 2026 ficam (sem 3ª fonte: o canpl.ca monta o calendário por JavaScript).
+7. **O que falta (fora da lista de ids):**
+   - quem perde a repescagem do rebaixamento só fica marcado com "Relegated" na página;
+   - Suriname 1961: o De Ster com -1 ponto (o leitor comum não lê ponto negativo);
+   - os escudos dos clubes antigos (agente 1).
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

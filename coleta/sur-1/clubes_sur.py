@@ -36,7 +36,7 @@ _N = {  # nome de exibição -> (cidade, distrito)
     "Spes Patriae": PB, "Atlas de Paramaribo": PB, "H.V.V.": PB, "Hindelaya": PB, "K.L.M.": PB, "Mata Hari": PB, "Orkaan": PB,
     "Paranam": ("Paranam", "Para"), "W.I.K.": PB, "Mariniers": PB, "Sonny Boys": PB, "Billiton": ("Moengo", "Marowijne"),
     "Bintang Merah": PB, "Coronie Boys": ("Totness", "Coronie"), "Rio Boys": PB, "De Ster": PB, "Uruguay": PB,
-    "Nautico": PB, "Hercules de Paramaribo": PB, "Barcelona de Paramaribo": PB, "Funmakers": PB, "Tuna": PB,
+    "Nautico de Paramaribo": PB, "Hercules de Paramaribo": PB, "Barcelona de Paramaribo": PB, "Funmakers": PB, "Tuna": PB,
     "Jai Hind": ("Nieuw Nickerie", "Nickerie"), "Amarjoti": PB, "Indramaju": PB, "Shanti Del": PB,
     "Santos de Nickerie": ("Nieuw Nickerie", "Nickerie"), "Paloeloe": PB, "Fortuna": PB, "Takdier Boys": PB,
     "Boxel": PB, "Paraguay": PB, "Producers": PB, "Real Moengotapoe": ("Moengo", "Marowijne"), "Kamal Dewaker": ("Livorno", "Paramaribo"),
@@ -74,7 +74,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"paranam", "Paranam", 1945, 1950), (r"w ?i ?k", "W.I.K.", 1945, 1950), (r"mariniers", "Mariniers", 1950, 1955),
     (r"sonny boys", "Sonny Boys", 1950, 1975), (r"billiton( s ?c)?", "Billiton", 1950, 1960), (r"bintang merah", "Bintang Merah", 1950, 1960),
     (r"co(r|t)onie ?-?boys", "Coronie Boys", 1955, 1980), (r"rio boys", "Rio Boys", 1955, 1960), (r"de ster", "De Ster", 1960, 1965),
-    (r"uruguay", "Uruguay", 1960, 1965), (r"nautico", "Nautico", 1960, 1970), (r"hercules", "Hercules de Paramaribo", 1960, 1970),
+    (r"uruguay", "Uruguay", 1960, 1965), (r"nautico", "Nautico de Paramaribo", 1960, 1970),   # homônimo do Náutico do Recife: CL4-006
+    (r"hercules", "Hercules de Paramaribo", 1960, 1970),
     (r"barcelona", "Barcelona de Paramaribo", 1960, 1970), (r"funmakers", "Funmakers", 1965, 1980), (r"tuna", "Tuna", 1965, 1995),
     (r"jai hind( ?92| ninety ?two| nickerie)?", "Jai Hind", 1965, 2005), (r"amarjoti", "Amarjoti", 1970, 1980), (r"indramaju", "Indramaju", 1970, 1985),
     (r"shanti del", "Shanti Del", 1970, 1980), (r"santos", "Santos de Nickerie", 1970, 2100), (r"paloeloe", "Paloeloe", 1970, 1995),

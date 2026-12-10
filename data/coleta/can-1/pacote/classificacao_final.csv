@@ -9,13 +9,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,2,Hamilton Steelers,20,10,6,4,32,22,26,0,vice,RSSSF (csl),
 1987,3,Ottawa Intrepid,20,7,9,4,15,23,23,0,,RSSSF (csl),
 1987,4,Vancouver Whitecaps,20,9,3,8,37,27,21,0,,RSSSF (csl),
-1987,5,Edmonton Brickmen,20,7,7,6,27,24,20,-1,,RSSSF (csl),punição/bônus de pontos (tabela publicada)
-1987,6,Toronto Blizzard (CSL),20,6,6,8,22,27,20,2,,RSSSF (csl),punição/bônus de pontos (tabela publicada)
+1987,5,Edmonton Brickmen,20,7,6,7,27,24,20,0,,RSSSF (csl),
+1987,6,Toronto Blizzard (CSL),20,6,8,6,22,27,20,0,,RSSSF (csl),
 1987,7,Winnipeg Fury,20,5,4,11,25,36,14,0,,RSSSF (csl),
 1987,8,North York Rockets,20,1,7,12,15,39,9,0,,RSSSF (csl),
 1988,1,Vancouver Whitecaps,28,21,6,1,84,30,48,0,campeao,RSSSF (csl),
 1988,2,Hamilton Steelers,28,18,6,4,64,28,42,0,vice,RSSSF (csl),
-1988,3,Toronto Blizzard (CSL),28,7,13,7,44,31,29,2,,RSSSF (csl),punição/bônus de pontos (tabela publicada)
+1988,3,Toronto Blizzard (CSL),28,8,13,7,44,31,29,0,,RSSSF (csl),
 1988,4,North York Rockets,28,10,8,10,40,39,28,0,,RSSSF (csl),
 1988,5,Ottawa Intrepid,28,8,9,11,32,43,25,0,,RSSSF (csl),
 1988,6,Winnipeg Fury,28,9,7,12,33,46,25,0,,RSSSF (csl),
@@ -32,15 +32,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1989,8,Calgary Kickers,26,8,3,15,36,56,19,0,,RSSSF (csl),
 1989,9,Montreal Supra,26,3,9,14,26,46,15,0,,RSSSF (csl),
 1989,10,Victoria Vistas,26,4,6,16,32,53,14,0,,RSSSF (csl),
-1990,1,Vancouver Whitecaps,26,17,3,6,69,26,40,3,campeao,RSSSF (csl),punição/bônus de pontos (tabela publicada)
+1990,1,Vancouver Whitecaps,26,17,6,3,69,26,40,0,campeao,RSSSF (csl),
 1990,2,Hamilton Steelers,26,10,9,7,44,35,29,0,vice,RSSSF (csl),
 1990,3,Toronto Blizzard (CSL),26,18,3,5,52,15,39,0,,RSSSF (csl),
 1990,4,Montreal Supra,26,13,11,2,30,12,37,0,,RSSSF (csl),
 1990,5,Victoria Vistas,26,12,7,7,42,32,31,0,,RSSSF (csl),
 1990,6,North York Rockets,26,7,9,10,34,36,23,0,,RSSSF (csl),
 1990,7,Kitchener Kickers,26,8,7,11,30,36,23,0,,RSSSF (csl),
-1990,8,Winnipeg Fury,26,7,11,8,22,37,22,-3,,RSSSF (csl),punição/bônus de pontos (tabela publicada)
-1990,9,Edmonton Brickmen,26,6,14,6,20,44,18,-8,,RSSSF (csl),punição/bônus de pontos (tabela publicada)
+1990,8,Winnipeg Fury,26,7,8,11,22,37,22,0,,RSSSF (csl),
+1990,9,Edmonton Brickmen,26,6,6,14,20,44,18,0,,RSSSF (csl),
 1990,10,Ottawa Intrepid,26,2,9,15,21,49,13,0,,RSSSF (csl),
 1990,11,London Lasers,26,2,7,17,26,68,11,0,,RSSSF (csl),
 1991,1,Vancouver Whitecaps,28,20,4,4,69,31,64,0,campeao,RSSSF (csl),

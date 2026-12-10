@@ -30,16 +30,26 @@ from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
+import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
-NIVEL_FASE = {"": 0, "Playoff do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1, "Repescagem": 1,
+NIVEL_FASE = {"": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1, "Segunda fase": 1, "Repescagem": 1,
               "Liguilla": 1, "Quadrangulares das quartas": 3, "Quartas de final": 3, "Grupos semifinais": 4, "Semifinal": 5,
               "Grupo final": 6, "Final": 6, "Desempate do título": 6}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
 TOPS: dict[str, list] = {}
+# mesmo clube que mudou de cidade (D-29 a e d, MEX1-011): a cidade de cada época vai na observação do clube; a cidade do
+# cadastro fica a da maior parte da história na 1ª divisão
+CIDADES_DA_EPOCA = {
+    "Atlante": "cidade de cada época: Ciudad de México até o Clausura 2007; Cancún (Quintana Roo) do Apertura 2007 a 2020 "
+               "(o título do Apertura 2007 e a última 1ª divisão, 2014, em Cancún); Ciudad de México de novo desde 2020",
+    "Necaxa": "cidade de cada época: Ciudad de México até o Clausura 2003; Aguascalientes desde o Apertura 2003",
+}
+# o mesmo jogador com o nome dos gols (ESPN), não o da lista da RSSSF (MEX1-007): os gols e a artilharia somam juntos
+NOMES_ARTILHEIROS = {"Joao Paulo Diaz": "Paulinho", "Uros Durdevic": "Uros Djurdjevic"}
 TOPS_FONTE: dict[str, str] = {}
 
 
@@ -394,6 +404,7 @@ def gravar(eds: list[dict]) -> None:
                     partes = [x.strip() for x in ctxt.split("/")]
                     ctxt = partes[-1] if clube(partes[-1], e.ano_inicio) else ctxt
                     fonte += f"; jogou por {' e '.join(partes)}"
+                jog = NOMES_ARTILHEIROS.get(jog, jog)
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, fonte])
                 if (ca := clube(ctxt, e.ano_inicio)) in CLUBES:   # clube só da lista de artilheiros também entra no clubes.csv
                     so_tabela[ca][f"rsssf:{ctxt}"].append(e.ano_inicio)
@@ -423,14 +434,16 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # nomes do ogol (escudos; revisão de 03/12, CL4-035 e MEX1-009): só quando há calendários em data/cache/ogol-mex-1/
+    nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
     for c in sorted(usados):
         cid, prov = CLUBES[c]
         partes = []
         for nf, anos in sorted(nomes_fonte[c].items()):
             a = sorted(set(anos))
             partes.append(f"{nf}:{a[0]}" + (f"-{a[-1]}" if a[-1] != a[0] else ""))
-        L["clubes"].append([c, prov or None, cid or None, "MEX", "|".join(partes)])
-    _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], L["clubes"])
+        L["clubes"].append([c, prov or None, cid or None, "MEX", "|".join(partes), CIDADES_DA_EPOCA.get(c)])
+    _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte", "observacao"], L["clubes"])
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato", "campeao", "vice",
                          "fontes", "observacao"], L["edicoes"])
     _csv("fases.csv", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], L["fases"])

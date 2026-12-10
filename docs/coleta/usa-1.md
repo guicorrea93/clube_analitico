@@ -29,9 +29,9 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 | 1929 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
 | 1929/30 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
 | 1930 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Fall River Marksmen | RSSSF (asli) |
-| 1931 | 10 | 0 (0) | 0 | 0 | 0 / 0 | New York Giants | RSSSF (asli) |
+| 1931 | 10 | 0 (0) | 0 | 0 | 0 / 0 | New York Nationals | RSSSF (asli) |
 | 1932 | 7 | 0 (0) | 0 | 0 | 0 / 0 | New Bedford Whalers | RSSSF (asli) |
-| 1932/33 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Fall River FC | RSSSF (asli) |
+| 1932/33 | 11 | 0 (0) | 0 | 0 | 0 / 0 | Fall River FC (1932) | RSSSF (asli) |
 | 1967 USA | 12 | 0 (0) | 0 | 0 | 0 / 0 | Los Angeles Wolves | RSSSF (nasl) |
 | 1967 NPSL | 10 | 0 (0) | 0 | 0 | 0 / 0 | Oakland Clippers | RSSSF (nasl) |
 | 1968 | 17 | 0 (0) | 0 | 0 | 0 / 0 | Atlanta Chiefs | RSSSF (nasl) |
@@ -42,7 +42,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 | 1973 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Philadelphia Atoms | RSSSF (nasl) |
 | 1974 | 15 | 0 (0) | 0 | 0 | 0 / 0 | Los Angeles Aztecs | RSSSF (nasl) |
 | 1975 | 20 | 0 (0) | 0 | 0 | 0 / 0 | Tampa Bay Rowdies | RSSSF (nasl) |
-| 1976 | 20 | 0 (0) | 0 | 0 | 0 / 0 | Toronto Metros-Croatia | RSSSF (nasl) |
+| 1976 | 20 | 0 (0) | 0 | 0 | 0 / 0 | Toronto Blizzard | RSSSF (nasl) |
 | 1977 | 18 | 0 (0) | 0 | 0 | 0 / 0 | New York Cosmos | RSSSF (nasl) |
 | 1978 | 24 | 0 (0) | 0 | 0 | 0 / 0 | New York Cosmos | RSSSF (nasl) |
 | 1979 | 24 | 0 (0) | 0 | 0 | 0 / 0 | Vancouver Whitecaps (NASL) | RSSSF (nasl) |
@@ -54,12 +54,12 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 | 1996 | 10 | 177 (177) | 592 | 570 | 2 / 0 | DC United | RSSSF (usa96 + jogos da fase final) |
 | 1997 | 10 | 0 (0) | 0 | 0 | 0 / 0 | DC United | RSSSF (usa97) |
 | 1998 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Chicago Fire | RSSSF (usa98) |
-| 1999 | 12 | 208 (208) | 598 | 2 | 0 / 0 | DC United | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1999 | 12 | 208 (208) | 598 | 2 | 2 / 0 | DC United | RSSSF (usa99 + jogos da fase final) |
 | 2000 | 12 | 210 (210) | 660 | 147 | 3 / 0 | Sporting Kansas City | RSSSF (usa00 + jogos da fase final) |
 | 2001 | 12 | 186 (186) | 567 | 0 | 3 / 0 | San Jose Earthquakes | RSSSF (usa01 + jogos da fase final) |
-| 2002 | 10 | 157 (157) | 472 | 0 | 0 / 0 | Los Angeles Galaxy | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2002 | 10 | 157 (157) | 472 | 0 | 3 / 0 | Los Angeles Galaxy | RSSSF (usa02 + jogos da fase final) |
 | 2003 | 10 | 161 (161) | 466 | 457 | 2 / 0 | San Jose Earthquakes | RSSSF (usa03 + jogos da fase final) |
-| 2004 | 10 | 159 (159) | 413 | 405 | 1 / 1 | DC United | RSSSF (usa04 + jogos da fase final) |
+| 2004 | 10 | 161 (161) | 420 | 405 | 2 / 0 | DC United | RSSSF (usa04 + jogos da fase final) |
 | 2005 | 12 | 203 (203) | 574 | 574 | 2 / 0 | Los Angeles Galaxy | RSSSF (usa05 + jogos da fase final) |
 | 2006 | 12 | 203 (203) | 530 | 439 | 2 / 0 | Houston Dynamo | RSSSF (usa06 + jogos da fase final) |
 | 2007 | 13 | 206 (206) | 537 | 500 | 2 / 0 | Houston Dynamo | RSSSF (usa07 + jogos da fase final) |
@@ -86,6 +86,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1921/22
 
+- Jersey City Celtics: deixou a liga depois de 5 jogos ("Early in the season, Jersey City folded", RSSSF); a Wikipédia en o tira da tabela oficial; aqui fica em 8º, como a tabela da RSSSF (USA1-003)
 - só a tabela: a RSSSF não tem os jogos da ASL I
 
 ### 1922/23
@@ -98,10 +99,12 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1924/25
 
+- Philadelphia Field Club: 8 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - só a tabela: a RSSSF não tem os jogos da ASL I
 
 ### 1925/26
 
+- Newark Skeeters: 15 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003); a Wikipédia lista os W.O. da temporada
 - só a tabela: a RSSSF não tem os jogos da ASL I
 
 ### 1926/27
@@ -114,6 +117,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1928/29
 
+- Newark Skeeters (7 jogos, 0 V, 1 E, 6 D, 0 pontos; deixou a liga no 1º turno): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - só a tabela: a RSSSF não tem os jogos da ASL I; dois turnos; a classificação é por aproveitamento
 
 ### 1929
@@ -126,6 +130,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1930
 
+- New York Giants (27) e Pawtucket Rangers (J&P Coats: 31 jogos, 0 V, 8 E, 14 D, 26 pontos, a linha não fecha): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - só a tabela: a RSSSF não tem os jogos da ASL I; meia-temporada de outono
 
 ### 1931
@@ -134,10 +139,12 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1932
 
+- Boston Bears: 5 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - só a tabela: a RSSSF não tem os jogos da ASL I; meia-temporada de primavera, talvez incompleta ("may be an incomplete set of standings", RSSSF); sem gols na tabela
 
 ### 1932/33
 
+- New York Americans (14) e Queens Bohemians (5): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - só a tabela: a RSSSF não tem os jogos da ASL I; só o 1º turno (outono de 1932) tem tabela; a liga foi refeita no verão de 1933 como a ASL II
 
 ### 1967 USA
@@ -218,8 +225,7 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1996
 
-- linha lida como jogo e descartada (clube não reconhecido): usa96:616 «DC United defeated MetroStars x (SO), 1-0, 2-1»
-- linha lida como jogo e descartada (clube não reconhecido): usa96:665 «Los Angeles defeated Kansas City 2-1 x (SO)»
+- sem ocorrências
 
 ### 1997
 
@@ -262,8 +268,6 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 - jogos da ESPN (a página da RSSSF só tem as tabelas)
 - ESPN: 159 jogos casados
-- tabela publicada x jogos — usa04:29: DC United tabela [30, 11, 9, 10, 43, 42] jogos [29, 10, 9, 10, 42, 42] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — usa04:29: New York Red Bulls tabela [30, 11, 7, 12, 47, 49] jogos [29, 11, 7, 11, 47, 48] — faltam 1 jogo(s) do clube na página
 - linha lida como jogo e descartada (clube não reconhecido): espn:152312 «East All-Stars x West All-Stars»
 
 ### 2005

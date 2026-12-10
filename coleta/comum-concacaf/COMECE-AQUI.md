@@ -139,9 +139,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
    GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76), o da Costa Rica (CRC1-009, 010, 011, 013, 014,
    015; no GitHub, c2a177d9), o da Guatemala (GUA1-006, 008, 009, 010; no GitHub, 62e5a6ba) e o de El Salvador
-   (SLV1-007 a 011; no GitHub, 5b3f586d), o de Honduras (HON1-003 a 007; no GitHub, 5061a012) e o do Panamá (PAN1-003,
-   006, 007, 008); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e
-   Suriname já não têm id aberto; México, EUA, Canadá), o que sobrou de cada id.
+   (SLV1-007 a 011; no GitHub, 5b3f586d), o de Honduras (HON1-003 a 007; no GitHub, 5061a012), o do Panamá (PAN1-003,
+   006, 007, 008; no GitHub, d3098e40) e, em 10/12 à noite, os do México, EUA, Canadá e o CL4-006 do Suriname: o plano
+   inteiro (lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`). Ficam pendentes só os itens fora da lista de ids
+   (ver o registro de 10/12).
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -221,6 +222,8 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   [Dec 25]" de 1965) são fases.
 - **Linhas curtas como grupo**: o leitor de tabelas tomava "Final Table", "Known results" ou "[dates?]" por título de grupo;
   no Suriname só "Group/Groep/Poule X" é grupo.
+- **Revisão de 03/12 (10/12):** "Nautico de Paramaribo" (CL4-006, homônimo do Náutico do Recife); 1962: o trecho para na
+  "JPF Trofee" (outra competição). Pendente: 1961, De Ster com -1 ponto (o leitor comum não lê ponto negativo e lê 1).
 
 **Vistas em Trinidad e Tobago (02/12):**
 - **Liga sem título até 2003** (no alto da página) e na seção "Professional League" depois (o último título antes do
@@ -287,6 +290,9 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   "Primavera" e "Outono"; a classificação sai do cálculo com todos os jogos.
 - **Lista de campeões ainda sem o último ano** (a CPL 2026, final em 21/11): entra à mão em `edicoes.lista()`, com o ogol e a
   imprensa como as duas fontes.
+- **Revisão de 03/12, bloco do Canadá (10/12):** CSL 1987, 1988 e 1990 com V/E/D da Wikipédia en (`CONSERTA_TEXTO`, CAN1-004;
+  fecham sem ajuste); artilheiro da CPL pela Wikipédia en (`explicacoes.ARTILHEIROS_CPL`, CAN1-006); 4 datas de 2026 do ogol
+  divergentes do transfermarkt ficam com nota (CAN1-007).
 
 **Vistas no Panamá (25/11):**
 - **A ESPN não tem a liga do Panamá** (não há `pan.1` na lista de ligas dela): só a RSSSF.
@@ -389,6 +395,19 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Páginas da MLS com outras competições** (US Open Cup, USL, MLS is Back 2020, jogos de exibição na ESPN): `FIM_PADRAO` e
   `clubes_usa._NAO_CLUBE`.
 - **"Round 1" depois do título dos playoffs** é fase, não rodada (`linhas()` troca por "Playoff First Round").
+- **Revisão de 03/12, bloco dos EUA (10/12):**
+  - **1996 com o visitante primeiro** (USA1-004): `ler_rsssf.VISITANTE_PRIMEIRO` troca mando, gols, pênaltis e os lados dos
+    autores (menos a final, campo neutro) e tira o público do nome/nota; o resumo das séries ("defeated") sai do texto.
+  - **Fases** (USA1-007, USA1-016): "MLS Cup Final"/"Final" = Final (antes do padrão de conferência); 1996 "Quarterfinals:",
+    "Semifinals:", "MLS CUP '96:"; 2020 "Preliminary Round" = Repescagem.
+  - **Tabelas de 1999 e 2002** (USA1-008): "W SOW/SOL L" e "W/ETW D L/ETL" viram J V E D na leitura (`linhas()`).
+  - **Autores de 1996** (USA1-011): assistentes entre parênteses saem; "OG (Lee)" = gol contra do Lee.
+  - **Artilheiro** (USA1-010, D-33 A): só a fase regular, somando os clubes do jogador.
+  - **Identidades** (D-65 a e b, USA1-012/013): Toronto Metros-Croatia = Toronto Blizzard; "New York Giants (1923)" e "New
+    York Nationals"; "Fall River FC (1932)" separado do de 1931; Boston Bears = Boston Wonder Workers (Wikipédia en).
+  - **Ajustes** (USA1-003): os que a Wikipédia en confirma ficam, com nota em `explicacoes.EXPLICACOES`; Colorado 2001 e Detroit
+    1968 corrigidos em `CONSERTA_TEXTO`; os 2 jogos de 2004 em `EXTRAS` (o importar lê `pen_m`/`pen_v` do EXTRAS).
+  - **Escudos** (USA1-015): ogol só da MLS (1996 a 2026) em `data/cache/ogol-usa-1/`.
 
 **Vistas no México (23/11):**
 - **Fim de linha `\r` sozinho** (1956/57, 1958/59, 1959/60, 1976/77, 1983/84): a página inteira virava poucas linhas e o leitor
@@ -406,6 +425,19 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Coluna de hora e de canal de TV** antes do mandante (1983/84: "20:45   Televisa 4 (D) Necaxa"): limpo em `clubes_mex._LIXO`.
 - **ESPN junto com a página** (Apertura 2025 e Clausura 2026: a página só tem as tabelas e a liguilla): limitar a janela da ESPN
   à fase regular, senão a liguilla entra em dobro.
+- **Revisão de 03/12, bloco do México (10/12):**
+  - **Média e saldo em coluna própria** (MEX1-002): "GAVG" ("58  17  41  3.41") e o saldo ("26  33  -7  10", "DIF" na
+    `mexhist`) saem da linha antes da leitura (`ler_rsssf._sem_media_saldo`); com isso a `mexhist` repete as tabelas das
+    páginas do ano e o `tabelas_publicadas.csv` guarda uma vez só (as "linhas não lidas" da `mexhist` são essas).
+  - **"Desempate do rebaixamento"** (MEX1-004): a fase dos jogos extras de rebaixamento (fora da tabela); o "Playoff" dentro do
+    rebaixamento (mex73) também.
+  - **Autores** (MEX1-008): `autores._limpa` (minuto com apóstrofo curvo, "2t"/"1T"/"(1p", "ag"/"aog", "(olímpico", "¿Butlin?",
+    "50en"/"49oen" = pen, "45seg" = minuto 1, apelido depois do minuto, "¿?" = autor desconhecido).
+  - **Artilharia** (MEX1-007): `importar.NOMES_ARTILHEIROS` (o nome dos gols da ESPN).
+  - **1902/03** (MEX1-010): a divergência com a Wikipédia es fica no relatório; vale a RSSSF.
+  - **Atlante e Necaxa** (MEX1-011, D-29 d): um clube só cada; a cidade de cada época na coluna `observacao` do `clubes.csv`
+    (`importar.CIDADES_DA_EPOCA`).
+  - **Escudos** (MEX1-009): ogol (1996 a 2026) em `data/cache/ogol-mex-1/`.
 
 ## 6. Decisões do Guilherme já tomadas
 

@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Edições:** 158, de 1902/03 a 2026 Clausura; 2 sem jogos.
 - **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72142 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 152 edições com artilheiro (185 linhas, com empates).
-- **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 3340 linhas.
+- **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
@@ -52,8 +52,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 116.
-- **Edições com alguma tabela divergente** (33; motivo no relatório, na edição): 1904/05, 1905/06, 1913/14, 1918/19, 1925/26, 1927/28, 1933/34, 1936/37, 1940/41, 1945/46, 1955/56, 1956/57, 1960/61, 1965/66, 1969/70, 1973/74, 1975/76, 1978/79, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93, 1993/94, 1995/96, 1996 Invierno, 2000 Verano, 2000 Invierno, 2001 Verano, 2002 Apertura, 2003 Apertura, 2004 Clausura, 2005 Clausura.
+- **Edições em que todas as tabelas fecham com os jogos:** 119.
+- **Edições com alguma tabela divergente** (30; motivo no relatório, na edição): 1904/05, 1905/06, 1913/14, 1918/19, 1925/26, 1927/28, 1933/34, 1936/37, 1940/41, 1945/46, 1955/56, 1956/57, 1960/61, 1965/66, 1969/70, 1973/74, 1975/76, 1978/79, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93, 1993/94, 1995/96, 1996 Invierno, 2000 Verano, 2000 Invierno, 2001 Verano, 2003 Apertura.
 - **Edições sem tabela para conferir** (9): 1911/12, 1915/16, 1916/17, 1920/21 Liga Mexicana, 1920/21 Liga Nacional, 1921/22 Liga Mexicana, 1921/22 Liga Nacional, 1924/25, 1985 Prode 85.
 - **Edições com menos jogos que o esperado:** 1904/05 (19 de 20), 1925/26 (47 de 46), 1927/28 (55 de 56), 1928/29 (37 de 36), 1929/30 (57 de 56), 1933/34 (32 de 33), 1995/96 (323 de 324).
 
@@ -64,14 +64,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1900s | 8 | 115 | 100% | 0% | 57% | 0% | 0% | 0% | 26% | 0.0 |
-| 1910s | 10 | 190 | 100% | 0% | 83% | 0% | 0% | 0% | 44% | 0.0 |
+| 1910s | 10 | 190 | 100% | 0% | 83% | 0% | 0% | 0% | 45% | 0.0 |
 | 1920s | 12 | 450 | 100% | 0% | 100% | 0% | 0% | 0% | 28% | 0.0 |
-| 1930s | 10 | 342 | 100% | 0% | 100% | 0% | 0% | 0% | 42% | 0.0 |
+| 1930s | 10 | 342 | 100% | 0% | 99% | 0% | 0% | 0% | 42% | 0.0 |
 | 1940s | 10 | 1470 | 100% | 0% | 100% | 0% | 0% | 0% | 95% | 0.0 |
 | 1950s | 10 | 1545 | 100% | 0% | 100% | 0% | 0% | 0% | 97% | 0.0 |
 | 1960s | 10 | 2179 | 100% | 0% | 100% | 0% | 0% | 0% | 97% | 0.0 |
 | 1970s | 11 | 3893 | 100% | 0% | 98% | 0% | 0% | 0% | 92% | 0.0 |
-| 1980s | 11 | 3908 | 100% | 0% | 97% | 0% | 0% | 0% | 98% | 0.0 |
+| 1980s | 11 | 3908 | 100% | 0% | 96% | 0% | 0% | 0% | 98% | 0.0 |
 | 1990s | 13 | 3454 | 100% | 0% | 95% | 0% | 0% | 0% | 98% | 0.0 |
 | 2000s | 20 | 3561 | 100% | 79% | 92% | 79% | 36% | 5% | 100% | 4.5 |
 | 2010s | 20 | 3358 | 100% | 100% | 92% | 95% | 90% | 40% | 100% | 5.0 |
@@ -234,8 +234,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1925/26: pontos corridos + desempate
 - 1926/27 a 1930/31: pontos corridos
 - 1931/32: pontos corridos + mata-mata
-- 1932/33: pontos corridos
-- 1933/34: pontos corridos + desempate
+- 1932/33 a 1933/34: pontos corridos + desempate
 - 1934/35 a 1940/41: pontos corridos
 - 1941/42: pontos corridos + desempate
 - 1942/43: pontos corridos
@@ -250,18 +249,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1968/69 a 1969/70: pontos corridos + desempate
 - 1970 México 70: 2 grupos
 - 1970/71: pontos corridos + desempate + mata-mata
-- 1971/72 a 1972/73: pontos corridos + mata-mata + desempate + mata-mata
-- 1973/74: pontos corridos + mata-mata
+- 1971/72 a 1972/73: pontos corridos + desempate + mata-mata + desempate + mata-mata
+- 1973/74: pontos corridos + desempate + mata-mata
 - 1974/75: pontos corridos
-- 1975/76: pontos corridos + mata-mata
-- 1976/77: pontos corridos + 2 grupos + mata-mata
-- 1977/78 a 1978/79: pontos corridos + mata-mata
-- 1979/80: pontos corridos + 2 grupos + mata-mata
-- 1980/81: pontos corridos + mata-mata
-- 1981/82: pontos corridos + mata-mata + desempate
-- 1982/83: pontos corridos + mata-mata + desempate + mata-mata
+- 1975/76: pontos corridos + desempate + mata-mata
+- 1976/77: pontos corridos + desempate + 2 grupos + mata-mata
+- 1977/78: pontos corridos + desempate + mata-mata
+- 1978/79: pontos corridos + mata-mata
+- 1979/80: pontos corridos + desempate + 2 grupos + mata-mata
+- 1980/81: pontos corridos + desempate + pontos corridos + mata-mata
+- 1981/82 a 1982/83: pontos corridos + desempate + mata-mata
 - 1983/84: pontos corridos + mata-mata
-- 1984/85: pontos corridos + mata-mata + desempate
+- 1984/85: pontos corridos + desempate + mata-mata + desempate
 - 1985 Prode 85: 4 grupos + mata-mata
 - 1986 México 86: 2 grupos + mata-mata
 - 1986/87 a 1987/88: pontos corridos + mata-mata
@@ -276,31 +275,31 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1923/24: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1925/26: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
 - 1931/32: Primeira fase (liga); Liguilla (mata_mata, ida_volta)
-- 1932/33: Primeira fase (liga); Playoff do rebaixamento (liga)
+- 1932/33: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta)
 - 1933/34: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1941/42: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1943/44: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1947/48: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
 - 1955/56: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1963/64: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
-- 1968/69: Primeira fase (liga); Playoff do rebaixamento (liga); Desempate do título (mata_mata, jogo_unico)
+- 1968/69: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
 - 1969/70: Primeira fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
 - 1970 México 70: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos)
-- 1970/71: Primeira fase (liga); Playoff do rebaixamento (liga); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
-- 1971/72: Primeira fase (liga); Playoff do rebaixamento (liga); Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1972/73: Primeira fase (liga); Playoff do rebaixamento (liga); Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
-- 1973/74: Primeira fase (liga); Playoff do rebaixamento (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1970/71: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1971/72: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1972/73: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 1973/74: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1974/75: Primeira fase (liga); Grupo final (liga)
-- 1975/76: Primeira fase (liga); Playoff do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1976/77: Primeira fase (liga); Playoff do rebaixamento (liga); Liguilla (grupos, 2 grupos); Final (mata_mata, ida_volta)
-- 1977/78: Primeira fase (liga); Playoff do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1975/76: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1976/77: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Liguilla (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 1977/78: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1978/79: Primeira fase (liga); Liguilla (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1979/80: Primeira fase (liga); Playoff do rebaixamento (liga); Liguilla (grupos, 2 grupos); Final (mata_mata, ida_volta)
-- 1980/81: Primeira fase (liga); Playoff do rebaixamento (liga); Grupos semifinais (liga); Final (mata_mata, ida_volta)
-- 1981/82: Primeira fase (liga); Playoff do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
-- 1982/83: Primeira fase (liga); Playoff do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 1979/80: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Liguilla (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 1980/81: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Grupos semifinais (liga); Final (mata_mata, ida_volta)
+- 1981/82: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1982/83: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1983/84: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1984/85: Primeira fase (liga); Playoff do rebaixamento (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
+- 1984/85: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
 - 1985 Prode 85: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1986 México 86: Primeira fase (grupos, 2 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1986/87: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -598,37 +597,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1910/11: Reforma AC -5
-- 1910/11: Pachuca -4
-- 1910/11: British-Popo -5
-- 1910/11: Club México -3
-- 1912/13: Club México -10
-- 1912/13: Pachuca -8
-- 1912/13: Rovers FC -8
-- 1912/13: Reforma AC -6
-- 1912/13: Real Club España -3
-- 1924/25: América do México -17
-- 1924/25: Necaxa -14
-- 1924/25: Real Club España -11
-- 1924/25: Asturias -10
-- 1924/25: Aurrerá -9
-- 1924/25: Club México -9
-- 1924/25: Germania FV -6
 - 1926/27: Aurrerá +3
-- 1937/38: Marte -3
-- 1937/38: América do México +6
-- 1937/38: Atlante +7
 - 1945/46: ADO Orizaba -2
-- 1961/62: Guadalajara -38
 - 2018 Apertura: Veracruz -2
 - 2019 Clausura: Veracruz -4
-- 2020 Clausura: Pachuca -13
-- 2020 Clausura: Querétaro -12
-- 2020 Clausura: Atlético de San Luis -9
-- 2020 Clausura: Toluca -8
-- 2020 Clausura: Tijuana -3
-- 2020 Clausura: Atlas -2
-- 2020 Clausura: Monterrey +2
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -648,6 +620,10 @@ Registradas em `coleta/mex-1/explicacoes.py`; cada uma também aparece no relat�
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
 
 - **1940/41 · mex41:283:** tabela de campo, de antes da decisão de 5/2/1941 que deu ao Selección Jalisco, ao Atlante e ao América os jogos contra o Asturias (jogador irregular); vale a tabela oficial logo abaixo
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+
+- **1902/03:** divergência com a Wikipédia es (notas do The Mexican Herald): ela põe Reforma 5-0 México CC (a RSSSF: México CC 0-5 Reforma, no campo do México Cricket Club), Pachuca 0-1 Orizaba em 01/01/1903 (a RSSSF: Orizaba 1-0 Pachuca, no Campo Santa Gertrudis de Orizaba; a nota do jornal citada é a lista de jogos marcados) e British x Pachuca em 08/12/1902 (a RSSSF: 07/12). Fica a RSSSF.
 
 ### Identidade dos clubes
 
@@ -733,7 +709,7 @@ Código em `coleta/mex-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol e com a ESPN. |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/mex-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/mex-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-mex-1/`.
 - Pacote: `data/coleta/mex-1/pacote/`; relatório: `docs/coleta/mex-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

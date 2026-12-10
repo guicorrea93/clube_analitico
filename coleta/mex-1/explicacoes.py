@@ -25,4 +25,11 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
     ("1940/41", "mex41:283"): "tabela de campo, de antes da decisão de 5/2/1941 que deu ao Selección Jalisco, ao Atlante e ao "
                               "América os jogos contra o Asturias (jogador irregular); vale a tabela oficial logo abaixo",
 }
-EXPLICACOES: dict[str, list[str]] = {}
+EXPLICACOES: dict[str, list[str]] = {
+    # MEX1-010: a Wikipédia es (Liga Mexicana de Football Amateur Association 1902-03, com notas do The Mexican Herald; texto
+    # em data/coleta/mex-1/wiki/) diverge em 3 jogos; a RSSSF dá o campo de cada um, coerente com o mandante dela
+    "1902/03": ["divergência com a Wikipédia es (notas do The Mexican Herald): ela põe Reforma 5-0 México CC (a RSSSF: México "
+                "CC 0-5 Reforma, no campo do México Cricket Club), Pachuca 0-1 Orizaba em 01/01/1903 (a RSSSF: Orizaba 1-0 "
+                "Pachuca, no Campo Santa Gertrudis de Orizaba; a nota do jornal citada é a lista de jogos marcados) e British x "
+                "Pachuca em 08/12/1902 (a RSSSF: 07/12). Fica a RSSSF."],
+}

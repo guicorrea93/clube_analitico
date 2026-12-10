@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1923/24 a 2025/26; 8 sem jogos.
-- **Jogos:** 4874 (4759 com placar); **gols:** 16560; **gols com autor:** 1477 (9%); **cartões:** 0.
+- **Jogos:** 4873 (4758 com placar); **gols:** 16554; **gols com autor:** 1477 (9%); **cartões:** 0.
 - **Clubes:** 103; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 597 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 8 | 178 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 4 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1950s | 10 | 227 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 337 | 100% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 336 | 100% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 330 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 196 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 523 | 2% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
@@ -144,8 +144,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1959: jogos incompletos; pontos corridos
 - 1960: pontos corridos
 - 1961: jogos incompletos; pontos corridos
-- 1962: pontos corridos + mata-mata
-- 1963/64: pontos corridos
+- 1962 a 1963/64: pontos corridos
 - 1964 a 1966: jogos incompletos; pontos corridos
 - 1967: jogos incompletos; pontos corridos + desempate
 - 1968 a 1973/74: jogos incompletos; pontos corridos
@@ -181,7 +180,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1955/56: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 1958: Primeira fase (liga); Final (mata_mata, ida_volta)
 - 1961: Primeira fase (liga); Fase final (liga)
-- 1962: Primeira fase (liga); Final (mata_mata, jogo_unico)
 - 1963/64: Primeira fase (liga); Fase final (liga)
 - 1967: Primeira fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
 - 1968: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga)

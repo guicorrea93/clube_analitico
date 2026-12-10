@@ -43,7 +43,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1959 | 7 | 24 (24) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri59) |
 | 1960 | 7 | 15 (15) | 57 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1961 | 9 | 58 (58) | 223 | 0 | 0 / 0 | Leo Victor | RSSSF (suri61) |
-| 1962 | 8 | 56 (56) | 181 | 0 | 0 / 0 | Transvaal de Paramaribo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1962 | 8 | 55 (55) | 175 | 0 | 0 / 0 | Transvaal de Paramaribo | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1963/64 | 9 | 73 (73) | 293 | 1 | 1 / 0 | Leo Victor | RSSSF (suri63 + jogos da fase final) |
 | 1964 | 9 | 23 (23) | 101 | 0 | 0 / 0 | Robinhood | RSSSF (suri64) |
 | 1965 | 9 | 16 (16) | 68 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |

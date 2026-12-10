@@ -37,6 +37,10 @@ WIKI: dict[str, str] = {}
 VICES: dict[str, str] = vices()   # vice da lista de campeões da RSSSF (canchamp.html)
 TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}
+# artilheiros da CPL (CAN1-006): a lista da Wikipédia en de cada temporada
+from explicacoes import ARTILHEIROS_CPL  # noqa: E402
+for _t, _l in ARTILHEIROS_CPL.items():
+    TOPS[_t], TOPS_FONTE[_t] = _l, "Wikipédia en (temporada da CPL, Top scorers; canpl.ca)"
 
 
 def nome_fase(f: str, fases: set[str]) -> str:

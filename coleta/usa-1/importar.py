@@ -28,6 +28,7 @@ from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
+import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
@@ -286,7 +287,7 @@ def gravar(eds: list[dict]) -> None:
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
-            publico = autores.publico(texto_autores) if texto_autores else None
+            publico = (autores.publico(texto_autores) if texto_autores else None) or getattr(x, "publico", None)
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
                 sep = autores.separar(texto_autores, gm, gv)
@@ -342,7 +343,7 @@ def gravar(eds: list[dict]) -> None:
                                              c["cor"], "ESPN"])
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
-                                  x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
+                                  x.pen_m if x else ex.get("pen_m"), x.pen_v if x else ex.get("pen_v"), esp, estadio, cidade, publico,
                                   {"espn": "ESPN", "wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
@@ -380,12 +381,21 @@ def gravar(eds: list[dict]) -> None:
                 if (ca := clube(ctxt, e.ano_inicio)) in CLUBES:   # clube só da lista de artilheiros também entra no clubes.csv
                     so_tabela[ca][f"rsssf:{ctxt}"].append(e.ano_inicio)
         elif gols_ed and autor_ed >= 0.95 * gols_ed:
-            cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
+            # só a fase regular (D-33 A: a Chuteira de Ouro da MLS; USA1-010), somando os clubes do jogador na temporada
+            regular = {r[0] for r in L["partidas"] if r[1] == e.temporada and r[2] in ("Primeira fase", "Fase única")}
+            cont, clubes_jog = Counter(), defaultdict(list)
+            for r in L["gols"]:
+                if r[0] in regular and r[5] != "contra":
+                    cont[r[2]] += 1
+                    if r[1] not in clubes_jog[r[2]]:
+                        clubes_jog[r[2]].append(r[1])
             if cont:
                 topo = max(cont.values())
-                for (jog, c), ng in sorted(cont.items()):
+                for jog, ng in sorted(cont.items()):
                     if ng == topo:
-                        L["artilheiros"].append([e.temporada, jog, c, ng, "contagem dos gols com autor"])
+                        cs = clubes_jog[jog]
+                        L["artilheiros"].append([e.temporada, jog, cs[-1], ng, "contagem dos gols com autor, só a fase regular" +
+                                                 (f"; jogou por {' e '.join(cs)}" if len(cs) > 1 else "")])
         # edição
         final = d["final"]
         vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
@@ -407,6 +417,8 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # nomes do ogol (escudos; revisão de 03/12, CL4-035 e USA1-015): só quando há calendários em data/cache/ogol-usa-1/
+    nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
     for c in sorted(usados):
         cid, prov, pais_c = CLUBES[c]
         partes = []
