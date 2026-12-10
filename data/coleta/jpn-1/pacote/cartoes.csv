@@ -31271,3 +31271,521 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0378,Tokyo Verdy,Yuta Arai,20,,vermelho,J.League Data Site
 2025-0379,Cerezo Osaka,Kyohei Noborizato,56,,amarelo,J.League Data Site
 2025-0380,Sanfrecce Hiroshima,Ryo Germain,33,,amarelo,J.League Data Site
+2026-0001,Yokohama F. Marinos,Miyaichi Ryo,47,,amarelo,J.League Data Site
+2026-0001,Machida Zelvia,Soma Yuki,63,,amarelo,J.League Data Site
+2026-0002,Kyoto Sanga,Suzuki Yoshinori,2,,amarelo,J.League Data Site
+2026-0002,Kyoto Sanga,Joao Pedro,61,,amarelo,J.League Data Site
+2026-0002,Vissel Kobe,Ohgihara Takahiro,90,5,amarelo,J.League Data Site
+2026-0004,JEF United Chiba,Takahashi Issei,77,,amarelo,J.League Data Site
+2026-0004,JEF United Chiba,Iwai Takuro,90,,amarelo,J.League Data Site
+2026-0005,FC Tokyo,Inamura Hayato,34,,amarelo,J.League Data Site
+2026-0005,Kashima Antlers,Suzuki Yuma,58,,amarelo,J.League Data Site
+2026-0005,Kashima Antlers,Chinen Kei,60,,amarelo,J.League Data Site
+2026-0005,Kashima Antlers,Misao Kento,41,,vermelho,J.League Data Site
+2026-0006,Cerezo Osaka,Thiago Andrade,1,,amarelo,J.League Data Site
+2026-0006,Gamba Osaka,Suzuki Tokuma,3,,amarelo,J.League Data Site
+2026-0006,Gamba Osaka,Kishimoto Takeru,8,,amarelo,J.League Data Site
+2026-0006,Gamba Osaka,Kishimoto Takeru,84,,amarelo,J.League Data Site
+2026-0006,Cerezo Osaka,Tanaka Hayato,41,,vermelho,J.League Data Site
+2026-0006,Gamba Osaka,Kishimoto Takeru,84,,vermelho,J.League Data Site
+2026-0008,Mito Hollyhock,Itakura Kenta,42,,amarelo,J.League Data Site
+2026-0008,Mito Hollyhock,Gokita Kishin,50,,amarelo,J.League Data Site
+2026-0009,Avispa Fukuoka,Nago Shintaro,40,,amarelo,J.League Data Site
+2026-0009,Fagiano Okayama,Kimura Takaya,45,2,amarelo,J.League Data Site
+2026-0009,Fagiano Okayama,Ichimi Kazunari,54,,amarelo,J.League Data Site
+2026-0009,Fagiano Okayama,Fujita Ibuki,76,,amarelo,J.League Data Site
+2026-0010,Nagoya Grampus,Hara Teruki,28,,amarelo,J.League Data Site
+2026-0010,Nagoya Grampus,Marcus Vinicius,41,,amarelo,J.League Data Site
+2026-0010,Nagoya Grampus,Koda Hidemasa,90,8,amarelo,J.League Data Site
+2026-0010,Shimizu S-Pulse,Sumiyoshi Jelani Reshaun,64,,amarelo,J.League Data Site
+2026-0010,Shimizu S-Pulse,Kozuka Kazuki,90,8,amarelo,J.League Data Site
+2026-0011,Vissel Kobe,Ideguchi Yosuke,53,,amarelo,J.League Data Site
+2026-0011,V-Varen Nagasaki,Yamaguchi Hotaru,13,,amarelo,J.League Data Site
+2026-0011,V-Varen Nagasaki,Shindo Ryosuke,51,,amarelo,J.League Data Site
+2026-0011,V-Varen Nagasaki,Egawa Yusei,55,,amarelo,J.League Data Site
+2026-0013,Kashima Antlers,Chinen Kei,61,,amarelo,J.League Data Site
+2026-0013,Yokohama F. Marinos,Jeisson Quinones,19,,amarelo,J.League Data Site
+2026-0014,FC Tokyo,Tokiwa Kyota,48,,amarelo,J.League Data Site
+2026-0014,FC Tokyo,Sato Kein,77,,amarelo,J.League Data Site
+2026-0014,FC Tokyo,Marcelo Ryan,82,,amarelo,J.League Data Site
+2026-0014,FC Tokyo,Alexander Scholz,90,,amarelo,J.League Data Site
+2026-0015,Shimizu S-Pulse,Kozuka Kazuki,49,,amarelo,J.League Data Site
+2026-0015,Kyoto Sanga,Fukuda Shinnosuke,63,,amarelo,J.League Data Site
+2026-0016,Fagiano Okayama,Omori Hiroshi,42,,amarelo,J.League Data Site
+2026-0016,Fagiano Okayama,Ogura Kosei,46,,amarelo,J.League Data Site
+2026-0016,Fagiano Okayama,Ogura Kosei,71,,amarelo,J.League Data Site
+2026-0016,Fagiano Okayama,Ogura Kosei,71,,vermelho,J.League Data Site
+2026-0017,JEF United Chiba,Kuboniwa Ryota,56,,amarelo,J.League Data Site
+2026-0017,JEF United Chiba,Mae Takayuki,64,,amarelo,J.League Data Site
+2026-0017,JEF United Chiba,Carlinhos Junior,71,,amarelo,J.League Data Site
+2026-0018,Kashiwa Reysol,Toshima Sachiro,18,,amarelo,J.League Data Site
+2026-0018,Tokyo Verdy,Hirakawa Rei,40,,amarelo,J.League Data Site
+2026-0018,Tokyo Verdy,Uchida Yosuke,89,,amarelo,J.League Data Site
+2026-0018,Kashiwa Reysol,Harada Wataru,90,3,vermelho,J.League Data Site
+2026-0019,Avispa Fukuoka,Okuno Kohei,14,,amarelo,J.League Data Site
+2026-0019,Avispa Fukuoka,Nara Tatsuki,29,,amarelo,J.League Data Site
+2026-0019,Avispa Fukuoka,Shigemi Masato,60,,amarelo,J.League Data Site
+2026-0019,Cerezo Osaka,Kida Hinata,41,,amarelo,J.League Data Site
+2026-0019,Cerezo Osaka,Ohata Ayumu,56,,amarelo,J.League Data Site
+2026-0019,Cerezo Osaka,Dion Cools,81,,amarelo,J.League Data Site
+2026-0020,Gamba Osaka,Yamashita Ryoya,30,,amarelo,J.League Data Site
+2026-0020,Nagoya Grampus,Inagaki Sho,32,,amarelo,J.League Data Site
+2026-0021,Machida Zelvia,Erik,74,,amarelo,J.League Data Site
+2026-0022,Yokohama F. Marinos,Yamane Riku,33,,amarelo,J.League Data Site
+2026-0022,Urawa Reds,Sekine Takahiro,10,,amarelo,J.League Data Site
+2026-0022,Urawa Reds,Matheus Savio,63,,amarelo,J.League Data Site
+2026-0023,Kawasaki Frontale,Ito Tatsuya,33,,amarelo,J.League Data Site
+2026-0023,Kawasaki Frontale,Wakizaka Yasuto,59,,amarelo,J.League Data Site
+2026-0023,Kawasaki Frontale,Taniguchi Hiroto,90,,amarelo,J.League Data Site
+2026-0023,FC Tokyo,Otani Divine Chinedu,90,3,amarelo,J.League Data Site
+2026-0023,FC Tokyo,Nagatomo Yuto,90,4,amarelo,J.League Data Site
+2026-0024,Kashiwa Reysol,Nakagawa Nobuteru,35,,amarelo,J.League Data Site
+2026-0024,Kashiwa Reysol,Komi Yota,69,,amarelo,J.League Data Site
+2026-0025,Shimizu S-Pulse,Hidaka Haruto,24,,amarelo,J.League Data Site
+2026-0025,Shimizu S-Pulse,Yoshida Yutaka,74,,amarelo,J.League Data Site
+2026-0025,Shimizu S-Pulse,Takahashi Toshiki,89,,amarelo,J.League Data Site
+2026-0025,Vissel Kobe,Ideguchi Yosuke,31,,amarelo,J.League Data Site
+2026-0025,Vissel Kobe,Matheus Thuler,76,,amarelo,J.League Data Site
+2026-0025,Vissel Kobe,Yamakawa Tetsushi,19,,vermelho,J.League Data Site
+2026-0026,Nagoya Grampus,Kimura Yudai,21,,amarelo,J.League Data Site
+2026-0026,V-Varen Nagasaki,Hasegawa Motoki,26,,amarelo,J.League Data Site
+2026-0027,Mito Hollyhock,Torikai Yoshiki,40,,amarelo,J.League Data Site
+2026-0027,Mito Hollyhock,Nishikawa Konosuke,47,,amarelo,J.League Data Site
+2026-0027,Mito Hollyhock,Kato Chihiro,60,,amarelo,J.League Data Site
+2026-0027,Mito Hollyhock,Omori Sho,72,,amarelo,J.League Data Site
+2026-0027,Mito Hollyhock,Torikai Yoshiki,76,,amarelo,J.League Data Site
+2026-0027,JEF United Chiba,Amagasa Taiki,15,,amarelo,J.League Data Site
+2026-0027,JEF United Chiba,Himeno Makoto,25,,amarelo,J.League Data Site
+2026-0027,JEF United Chiba,Kawano Takashi,74,,amarelo,J.League Data Site
+2026-0027,Mito Hollyhock,Torikai Yoshiki,76,,vermelho,J.League Data Site
+2026-0028,Kyoto Sanga,Henrique Trevisan,30,,amarelo,J.League Data Site
+2026-0028,Kyoto Sanga,Joao Pedro,89,,amarelo,J.League Data Site
+2026-0028,Kyoto Sanga,Sugai Hidehiro,90,8,amarelo,J.League Data Site
+2026-0028,Avispa Fukuoka,Maejima Yota,48,,amarelo,J.League Data Site
+2026-0028,Avispa Fukuoka,Nago Shintaro,61,,amarelo,J.League Data Site
+2026-0029,Fagiano Okayama,Yamane Towa,57,,amarelo,J.League Data Site
+2026-0029,Gamba Osaka,Nakatani Shinnosuke,12,,amarelo,J.League Data Site
+2026-0030,Cerezo Osaka,Nakajima Motohiko,79,,amarelo,J.League Data Site
+2026-0030,Cerezo Osaka,Kagawa Shinji,90,10,amarelo,J.League Data Site
+2026-0031,Machida Zelvia,Okamura Daihachi,51,,amarelo,J.League Data Site
+2026-0031,Machida Zelvia,Nakamura Hotaka,90,2,amarelo,J.League Data Site
+2026-0031,JEF United Chiba,Igari Yuma,87,,amarelo,J.League Data Site
+2026-0032,Avispa Fukuoka,Shahab Zahedi,48,,amarelo,J.League Data Site
+2026-0032,Avispa Fukuoka,Shigemi Masato,87,,amarelo,J.League Data Site
+2026-0032,Avispa Fukuoka,Tashiro Masaya,90,1,amarelo,J.League Data Site
+2026-0032,Avispa Fukuoka,Miki Tomoya,31,,vermelho,J.League Data Site
+2026-0033,Kyoto Sanga,Sugai Hidehiro,36,,amarelo,J.League Data Site
+2026-0033,Kyoto Sanga,Rafael Elias,38,,amarelo,J.League Data Site
+2026-0033,Kyoto Sanga,Fukuda Shinnosuke,41,,amarelo,J.League Data Site
+2026-0033,Kyoto Sanga,Hiraoka Taiyo,87,,amarelo,J.League Data Site
+2026-0033,Kyoto Sanga,Henrique Trevisan,90,8,amarelo,J.League Data Site
+2026-0034,Yokohama F. Marinos,Yamane Riku,58,,amarelo,J.League Data Site
+2026-0034,Tokyo Verdy,Uchida Yosuke,26,,amarelo,J.League Data Site
+2026-0034,Tokyo Verdy,Arai Yuta,62,,amarelo,J.League Data Site
+2026-0034,Tokyo Verdy,Someno Itsuki,73,,amarelo,J.League Data Site
+2026-0035,Urawa Reds,Matheus Savio,47,,amarelo,J.League Data Site
+2026-0035,Kashima Antlers,Higuchi Yuta,74,,amarelo,J.League Data Site
+2026-0036,FC Tokyo,Hashimoto Kento,33,,amarelo,J.League Data Site
+2026-0036,FC Tokyo,Sato Ryunosuke,72,,amarelo,J.League Data Site
+2026-0036,Kashiwa Reysol,Yamauchi Hinata,65,,amarelo,J.League Data Site
+2026-0036,Kashiwa Reysol,Koizumi Yoshio,88,,amarelo,J.League Data Site
+2026-0038,V-Varen Nagasaki,Diego Pituca,89,,amarelo,J.League Data Site
+2026-0038,Cerezo Osaka,Dion Cools,26,,amarelo,J.League Data Site
+2026-0038,Cerezo Osaka,Hatanaka Shinnosuke,66,,amarelo,J.League Data Site
+2026-0039,Mito Hollyhock,Yamamoto Hayata,9,,amarelo,J.League Data Site
+2026-0039,Mito Hollyhock,Mase Takumi,30,,amarelo,J.League Data Site
+2026-0039,Mito Hollyhock,Yamashita Yuto,77,,amarelo,J.League Data Site
+2026-0040,Nagoya Grampus,Asano Yuya,89,,amarelo,J.League Data Site
+2026-0041,Kashiwa Reysol,Nakagawa Nobuteru,42,,amarelo,J.League Data Site
+2026-0042,Yokohama F. Marinos,Kida Takuya,38,,amarelo,J.League Data Site
+2026-0042,Yokohama F. Marinos,Kimura Takuto,65,,amarelo,J.League Data Site
+2026-0043,Mito Hollyhock,Fofana Malick,28,,amarelo,J.League Data Site
+2026-0043,Mito Hollyhock,Semba Taishi,58,,amarelo,J.League Data Site
+2026-0043,Mito Hollyhock,Fofana Malick,73,,amarelo,J.League Data Site
+2026-0043,Mito Hollyhock,Fofana Malick,73,,vermelho,J.League Data Site
+2026-0044,Tokyo Verdy,Miyahara Kazuya,66,,amarelo,J.League Data Site
+2026-0045,Cerezo Osaka,Tanaka Shunta,45,2,amarelo,J.League Data Site
+2026-0045,Cerezo Osaka,Homma Shion,79,,amarelo,J.League Data Site
+2026-0045,Shimizu S-Pulse,Park Seung Wook,8,,amarelo,J.League Data Site
+2026-0045,Shimizu S-Pulse,Matheus Bueno,43,,amarelo,J.League Data Site
+2026-0045,Shimizu S-Pulse,Sumiyoshi Jelani Reshaun,90,3,amarelo,J.League Data Site
+2026-0046,Avispa Fukuoka,Tashiro Masaya,53,,amarelo,J.League Data Site
+2026-0046,Avispa Fukuoka,Tsujioka Yuma,61,,amarelo,J.League Data Site
+2026-0046,Avispa Fukuoka,Oka Teppei,68,,amarelo,J.League Data Site
+2026-0046,Avispa Fukuoka,Maejima Yota,81,,amarelo,J.League Data Site
+2026-0046,Avispa Fukuoka,Tsujioka Yuma,83,,amarelo,J.League Data Site
+2026-0046,Avispa Fukuoka,Tsujioka Yuma,83,,vermelho,J.League Data Site
+2026-0047,Fagiano Okayama,Yamane Towa,45,1,amarelo,J.League Data Site
+2026-0047,Kyoto Sanga,Hiraoka Taiyo,90,,amarelo,J.League Data Site
+2026-0049,Yokohama F. Marinos,Jeisson Quinones,40,,amarelo,J.League Data Site
+2026-0049,Yokohama F. Marinos,Watanabe Kota,72,,amarelo,J.League Data Site
+2026-0050,Mito Hollyhock,Danilo,90,1,amarelo,J.League Data Site
+2026-0050,FC Tokyo,Sato Ryunosuke,34,,amarelo,J.League Data Site
+2026-0050,FC Tokyo,Omori Rio,39,,amarelo,J.League Data Site
+2026-0050,FC Tokyo,Hashimoto Kento,42,,amarelo,J.League Data Site
+2026-0051,Kashiwa Reysol,Baba Seiya,73,,amarelo,J.League Data Site
+2026-0051,Machida Zelvia,Hayashi Kotaro,83,,amarelo,J.League Data Site
+2026-0052,Kashima Antlers,Tagawa Kyosuke,90,1,amarelo,J.League Data Site
+2026-0053,Tokyo Verdy,Inoue Ryota,52,,amarelo,J.League Data Site
+2026-0053,Urawa Reds,Yasui Kaito,77,,amarelo,J.League Data Site
+2026-0053,Urawa Reds,Onaiwu Ado,90,,amarelo,J.League Data Site
+2026-0054,Fagiano Okayama,Ogura Kosei,51,,amarelo,J.League Data Site
+2026-0055,Nagoya Grampus,Morishima Tsukasa,43,,amarelo,J.League Data Site
+2026-0055,Nagoya Grampus,Marcus Vinicius,81,,amarelo,J.League Data Site
+2026-0056,Kyoto Sanga,Matsuda Temma,75,,amarelo,J.League Data Site
+2026-0056,Cerezo Osaka,Ohata Ayumu,28,,amarelo,J.League Data Site
+2026-0056,Cerezo Osaka,Ishiwatari Nelson,35,,amarelo,J.League Data Site
+2026-0056,Cerezo Osaka,Homma Shion,90,1,amarelo,J.League Data Site
+2026-0057,Sanfrecce Hiroshima,Matsumoto Taishi,32,,amarelo,J.League Data Site
+2026-0057,Sanfrecce Hiroshima,Yamasaki Taichi,90,2,amarelo,J.League Data Site
+2026-0057,Gamba Osaka,Abe Shuto,49,,amarelo,J.League Data Site
+2026-0057,Gamba Osaka,Kishimoto Takeru,66,,amarelo,J.League Data Site
+2026-0057,Gamba Osaka,Kishimoto Takeru,85,,amarelo,J.League Data Site
+2026-0057,Gamba Osaka,Handa Riku,89,,amarelo,J.League Data Site
+2026-0057,Gamba Osaka,Kishimoto Takeru,85,,vermelho,J.League Data Site
+2026-0058,V-Varen Nagasaki,Teruyama Hayato,66,,amarelo,J.League Data Site
+2026-0059,Mito Hollyhock,Omori Sho,48,,amarelo,J.League Data Site
+2026-0060,JEF United Chiba,Goya Hiroto,48,,amarelo,J.League Data Site
+2026-0060,FC Tokyo,Muroya Sei,90,1,amarelo,J.League Data Site
+2026-0061,Tokyo Verdy,Arai Yuta,20,,amarelo,J.League Data Site
+2026-0061,Tokyo Verdy,Matsuda Riku,47,,amarelo,J.League Data Site
+2026-0061,Kawasaki Frontale,Tachibanada Kento,51,,amarelo,J.League Data Site
+2026-0061,Kawasaki Frontale,Matsunagane Yuto,64,,amarelo,J.League Data Site
+2026-0062,Kashiwa Reysol,Koizumi Yoshio,25,,amarelo,J.League Data Site
+2026-0063,Machida Zelvia,Nakayama Yuta,42,,amarelo,J.League Data Site
+2026-0063,Machida Zelvia,Na Sangho,45,1,amarelo,J.League Data Site
+2026-0064,Fagiano Okayama,Kudo Kota,30,,amarelo,J.League Data Site
+2026-0064,Fagiano Okayama,Omori Hiroshi,51,,amarelo,J.League Data Site
+2026-0065,Nagoya Grampus,Yamagishi Yuya,19,,amarelo,J.League Data Site
+2026-0065,Sanfrecce Hiroshima,Arai Naoto,25,,amarelo,J.League Data Site
+2026-0065,Sanfrecce Hiroshima,Germain Ryo,30,,amarelo,J.League Data Site
+2026-0066,Vissel Kobe,Ideguchi Yosuke,46,,amarelo,J.League Data Site
+2026-0066,Gamba Osaka,Hatsuse Ryo,80,,amarelo,J.League Data Site
+2026-0067,Avispa Fukuoka,Sani Brown Hanan,66,,amarelo,J.League Data Site
+2026-0067,Avispa Fukuoka,Nara Tatsuki,90,7,amarelo,J.League Data Site
+2026-0067,Shimizu S-Pulse,Kozuka Kazuki,14,,amarelo,J.League Data Site
+2026-0068,Kyoto Sanga,Yoon Sungjun,35,,amarelo,J.League Data Site
+2026-0068,Kyoto Sanga,Joao Pedro,77,,amarelo,J.League Data Site
+2026-0069,Fagiano Okayama,Omori Hiroshi,77,,amarelo,J.League Data Site
+2026-0070,Avispa Fukuoka,Maeda Kokoro,72,,amarelo,J.League Data Site
+2026-0070,Gamba Osaka,Meshino Ryotaro,90,1,amarelo,J.League Data Site
+2026-0071,Tokyo Verdy,Someno Itsuki,10,,amarelo,J.League Data Site
+2026-0071,Tokyo Verdy,Miyahara Kazuya,50,,amarelo,J.League Data Site
+2026-0071,FC Tokyo,Endo Keita,76,,amarelo,J.League Data Site
+2026-0072,Kashima Antlers,Sekigawa Ikuma,35,,amarelo,J.League Data Site
+2026-0072,JEF United Chiba,Kobayashi Yusuke,64,,amarelo,J.League Data Site
+2026-0073,Yokohama F. Marinos,Tono Daiya,45,2,amarelo,J.League Data Site
+2026-0074,Urawa Reds,Ogiwara Takuya,8,,amarelo,J.League Data Site
+2026-0074,Urawa Reds,Isaac Kiese Thelin,90,4,amarelo,J.League Data Site
+2026-0074,Machida Zelvia,Hayashi Kotaro,9,,amarelo,J.League Data Site
+2026-0074,Machida Zelvia,Okamura Daihachi,89,,amarelo,J.League Data Site
+2026-0075,Mito Hollyhock,Gokita Kishin,19,,amarelo,J.League Data Site
+2026-0075,Mito Hollyhock,Omori Sho,45,,amarelo,J.League Data Site
+2026-0075,Mito Hollyhock,Arai Mizuki,90,4,amarelo,J.League Data Site
+2026-0076,Sanfrecce Hiroshima,Araki Hayato,90,1,amarelo,J.League Data Site
+2026-0077,Kyoto Sanga,Hirato Taiki,65,,amarelo,J.League Data Site
+2026-0077,Kyoto Sanga,Alex Souza,81,,amarelo,J.League Data Site
+2026-0077,Kyoto Sanga,Honda Fuchi,90,1,amarelo,J.League Data Site
+2026-0078,Cerezo Osaka,Sakuragawa Solomon,80,,amarelo,J.League Data Site
+2026-0078,Vissel Kobe,Caetano,32,,amarelo,J.League Data Site
+2026-0078,Vissel Kobe,Ohgihara Takahiro,56,,amarelo,J.League Data Site
+2026-0079,Vissel Kobe,Hidaka Mitsuki,9,,amarelo,J.League Data Site
+2026-0079,Vissel Kobe,Matheus Thuler,52,,amarelo,J.League Data Site
+2026-0079,Vissel Kobe,Diego,90,2,amarelo,J.League Data Site
+2026-0080,Machida Zelvia,Mae Hiroyuki,90,4,amarelo,J.League Data Site
+2026-0080,Machida Zelvia,Erik,78,,vermelho,J.League Data Site
+2026-0081,Machida Zelvia,Shoji Gen,23,,amarelo,J.League Data Site
+2026-0081,FC Tokyo,Hashimoto Kento,56,,amarelo,J.League Data Site
+2026-0082,Vissel Kobe,Matheus Thuler,90,5,amarelo,J.League Data Site
+2026-0082,Shimizu S-Pulse,Inoue Kenta,74,,amarelo,J.League Data Site
+2026-0083,JEF United Chiba,Tsukui Takumi,44,,amarelo,J.League Data Site
+2026-0083,JEF United Chiba,Mae Takayuki,90,,amarelo,J.League Data Site
+2026-0083,JEF United Chiba,Kawano Takashi,90,6,amarelo,J.League Data Site
+2026-0083,Tokyo Verdy,Matsuda Riku,75,,amarelo,J.League Data Site
+2026-0084,Mito Hollyhock,Danilo,29,,amarelo,J.League Data Site
+2026-0084,Mito Hollyhock,Danilo,59,,amarelo,J.League Data Site
+2026-0084,Mito Hollyhock,Nemoto Ryo,77,,amarelo,J.League Data Site
+2026-0084,Kashima Antlers,Mizoguchi Shuhei,74,,amarelo,J.League Data Site
+2026-0084,Kashima Antlers,Nono Kimito,89,,amarelo,J.League Data Site
+2026-0084,Mito Hollyhock,Danilo,59,,vermelho,J.League Data Site
+2026-0085,Nagoya Grampus,Kimura Yudai,90,7,amarelo,J.League Data Site
+2026-0085,Cerezo Osaka,Inoue Rikito,49,,amarelo,J.League Data Site
+2026-0085,Cerezo Osaka,Nakajima Motohiko,63,,amarelo,J.League Data Site
+2026-0085,Cerezo Osaka,Homma Shion,84,,amarelo,J.League Data Site
+2026-0086,Gamba Osaka,Welton,11,,amarelo,J.League Data Site
+2026-0086,Kyoto Sanga,Sugai Hidehiro,18,,amarelo,J.League Data Site
+2026-0086,Kyoto Sanga,Matsuda Temma,37,,amarelo,J.League Data Site
+2026-0086,Kyoto Sanga,Alex Souza,84,,amarelo,J.League Data Site
+2026-0087,Kashiwa Reysol,Okubo Tomoaki,87,,amarelo,J.League Data Site
+2026-0087,Yokohama F. Marinos,Jeisson Quinones,12,,vermelho,J.League Data Site
+2026-0088,Machida Zelvia,Okamura Daihachi,40,,amarelo,J.League Data Site
+2026-0089,Kawasaki Frontale,Wakizaka Yasuto,43,,amarelo,J.League Data Site
+2026-0089,Kawasaki Frontale,Erison,45,4,amarelo,J.League Data Site
+2026-0089,Urawa Reds,Shibato Kai,86,,amarelo,J.League Data Site
+2026-0090,Shimizu S-Pulse,Sumiyoshi Jelani Reshaun,90,6,amarelo,J.League Data Site
+2026-0091,Fagiano Okayama,Matsumoto Masaya,24,,amarelo,J.League Data Site
+2026-0091,Vissel Kobe,Goke Yuta,2,,amarelo,J.League Data Site
+2026-0091,Vissel Kobe,Nduka Boniface,82,,amarelo,J.League Data Site
+2026-0092,Sanfrecce Hiroshima,Tolgay Arslan,74,,amarelo,J.League Data Site
+2026-0092,Sanfrecce Hiroshima,Arai Naoto,90,4,amarelo,J.League Data Site
+2026-0092,Avispa Fukuoka,Usui Shosei,50,,amarelo,J.League Data Site
+2026-0092,Avispa Fukuoka,Tashiro Masaya,63,,amarelo,J.League Data Site
+2026-0092,Avispa Fukuoka,Fujita Kazuki,90,3,amarelo,J.League Data Site
+2026-0093,JEF United Chiba,Kobayashi Yusuke,66,,amarelo,J.League Data Site
+2026-0093,JEF United Chiba,Takahashi Issei,74,,amarelo,J.League Data Site
+2026-0093,Mito Hollyhock,Osaki Koshi,90,8,amarelo,J.League Data Site
+2026-0095,FC Tokyo,Muroya Sei,49,,amarelo,J.League Data Site
+2026-0095,FC Tokyo,Koizumi Kei,82,,amarelo,J.League Data Site
+2026-0096,Sanfrecce Hiroshima,Nakajima Yotaro,85,,amarelo,J.League Data Site
+2026-0097,V-Varen Nagasaki,Arai Ikki,1,,amarelo,J.League Data Site
+2026-0097,V-Varen Nagasaki,Shindo Ryosuke,54,,amarelo,J.League Data Site
+2026-0098,Vissel Kobe,Yamakawa Tetsushi,77,,amarelo,J.League Data Site
+2026-0098,Nagoya Grampus,Takamine Tomoki,18,,amarelo,J.League Data Site
+2026-0099,Kyoto Sanga,Alex Souza,13,,amarelo,J.League Data Site
+2026-0099,Kyoto Sanga,Yoon Sungjun,64,,amarelo,J.League Data Site
+2026-0099,Kyoto Sanga,Asada Shogo,85,,amarelo,J.League Data Site
+2026-0100,Gamba Osaka,Kurata Shu,29,,amarelo,J.League Data Site
+2026-0100,Gamba Osaka,Kishimoto Takeru,54,,amarelo,J.League Data Site
+2026-0100,Gamba Osaka,Minamino Harumi,84,,amarelo,J.League Data Site
+2026-0100,Cerezo Osaka,Okuda Hayato,6,,amarelo,J.League Data Site
+2026-0100,Cerezo Osaka,Thiago Andrade,13,,amarelo,J.League Data Site
+2026-0101,Urawa Reds,Nemoto Kenta,76,,amarelo,J.League Data Site
+2026-0101,Urawa Reds,Ishihara Hirokazu,90,1,amarelo,J.League Data Site
+2026-0101,Tokyo Verdy,Miyahara Kazuya,22,,amarelo,J.League Data Site
+2026-0101,Tokyo Verdy,Arai Yuta,26,,amarelo,J.League Data Site
+2026-0101,Tokyo Verdy,Someno Itsuki,83,,amarelo,J.League Data Site
+2026-0102,Kawasaki Frontale,Miura Sota,63,,amarelo,J.League Data Site
+2026-0102,Kashima Antlers,Matsumura Yuta,68,,amarelo,J.League Data Site
+2026-0102,Kashima Antlers,Hayashi Haruki,90,5,amarelo,J.League Data Site
+2026-0103,Yokohama F. Marinos,Jordy Croux,17,,amarelo,J.League Data Site
+2026-0103,Kawasaki Frontale,Erison,90,9,amarelo,J.League Data Site
+2026-0104,Urawa Reds,Shibato Kai,61,,amarelo,J.League Data Site
+2026-0104,Urawa Reds,Matheus Savio,72,,amarelo,J.League Data Site
+2026-0105,JEF United Chiba,Kuboniwa Ryota,44,,amarelo,J.League Data Site
+2026-0105,JEF United Chiba,Mae Takayuki,48,,amarelo,J.League Data Site
+2026-0106,Kyoto Sanga,Hirato Taiki,13,,amarelo,J.League Data Site
+2026-0106,Kyoto Sanga,Sato Kyo,50,,amarelo,J.League Data Site
+2026-0106,Kyoto Sanga,Henrique Trevisan,88,,amarelo,J.League Data Site
+2026-0106,Kyoto Sanga,Sugai Hidehiro,90,5,amarelo,J.League Data Site
+2026-0107,V-Varen Nagasaki,Diego Pituca,29,,amarelo,J.League Data Site
+2026-0107,V-Varen Nagasaki,Thiago Santana,38,,amarelo,J.League Data Site
+2026-0107,V-Varen Nagasaki,Diego Pituca,90,2,amarelo,J.League Data Site
+2026-0107,V-Varen Nagasaki,Diego Pituca,90,2,vermelho,J.League Data Site
+2026-0108,Mito Hollyhock,Danilo,45,1,amarelo,J.League Data Site
+2026-0108,Mito Hollyhock,Yamazaki Kiichi,75,,amarelo,J.League Data Site
+2026-0108,Kashiwa Reysol,Kubo Tojiro,33,,vermelho,J.League Data Site
+2026-0109,Gamba Osaka,Miura Genta,74,,amarelo,J.League Data Site
+2026-0109,Fagiano Okayama,Browne Noah Kenshin,42,,amarelo,J.League Data Site
+2026-0110,Nagoya Grampus,Takamine Tomoki,90,10,amarelo,J.League Data Site
+2026-0110,Avispa Fukuoka,Oka Teppei,33,,amarelo,J.League Data Site
+2026-0110,Avispa Fukuoka,Shigemi Masato,41,,amarelo,J.League Data Site
+2026-0110,Avispa Fukuoka,Nara Tatsuki,67,,amarelo,J.League Data Site
+2026-0110,Avispa Fukuoka,Michiwaki Yutaka,71,,amarelo,J.League Data Site
+2026-0111,Gamba Osaka,Okunuki Kanji,80,,amarelo,J.League Data Site
+2026-0111,Avispa Fukuoka,Miya Daiki,23,,amarelo,J.League Data Site
+2026-0111,Avispa Fukuoka,Michiwaki Yutaka,56,,amarelo,J.League Data Site
+2026-0111,Avispa Fukuoka,Kitajima Yuji,61,,amarelo,J.League Data Site
+2026-0111,Avispa Fukuoka,Fujimoto Kazuki,79,,amarelo,J.League Data Site
+2026-0112,Kashiwa Reysol,Mitsumaru Hiromu,32,,amarelo,J.League Data Site
+2026-0112,Kashiwa Reysol,Koizumi Yoshio,69,,amarelo,J.League Data Site
+2026-0112,Kashima Antlers,Anzai Koki,49,,amarelo,J.League Data Site
+2026-0112,Kashima Antlers,Nono Kimito,68,,amarelo,J.League Data Site
+2026-0112,Kashima Antlers,Tsukui Keisuke,89,,vermelho,J.League Data Site
+2026-0113,Mito Hollyhock,Mase Takumi,40,,amarelo,J.League Data Site
+2026-0113,Mito Hollyhock,Danilo,45,3,amarelo,J.League Data Site
+2026-0114,Urawa Reds,Shibato Kai,90,2,amarelo,J.League Data Site
+2026-0114,Yokohama F. Marinos,Tanimura Kaina,4,,amarelo,J.League Data Site
+2026-0115,Kawasaki Frontale,Miyagi Ten,90,,amarelo,J.League Data Site
+2026-0115,Kawasaki Frontale,Marcinho,90,,amarelo,J.League Data Site
+2026-0115,JEF United Chiba,Issaka Zain,8,,amarelo,J.League Data Site
+2026-0117,Avispa Fukuoka,Tsujioka Yuma,24,,amarelo,J.League Data Site
+2026-0117,Avispa Fukuoka,Shiihashi Keiya,45,1,amarelo,J.League Data Site
+2026-0118,V-Varen Nagasaki,Eduardo,85,,amarelo,J.League Data Site
+2026-0119,Sanfrecce Hiroshima,Shiotani Tsukasa,63,,amarelo,J.League Data Site
+2026-0119,Cerezo Osaka,Ohata Ayumu,53,,amarelo,J.League Data Site
+2026-0120,Tokyo Verdy,Arai Yuta,75,,amarelo,J.League Data Site
+2026-0120,Kashima Antlers,Misao Kento,42,,amarelo,J.League Data Site
+2026-0120,Kashima Antlers,Misao Kento,70,,amarelo,J.League Data Site
+2026-0120,Kashima Antlers,Misao Kento,70,,vermelho,J.League Data Site
+2026-0122,Urawa Reds,Matheus Savio,79,,amarelo,J.League Data Site
+2026-0123,Machida Zelvia,Kuwayama Kanji,88,,amarelo,J.League Data Site
+2026-0124,Kashiwa Reysol,Sugioka Daiki,13,,amarelo,J.League Data Site
+2026-0125,V-Varen Nagasaki,Yamada Riku,27,,amarelo,J.League Data Site
+2026-0125,V-Varen Nagasaki,Onaga Hijiri,36,,amarelo,J.League Data Site
+2026-0125,Shimizu S-Pulse,Sumiyoshi Jelani Reshaun,8,,vermelho,J.League Data Site
+2026-0126,Vissel Kobe,Ideguchi Yosuke,77,,amarelo,J.League Data Site
+2026-0126,Vissel Kobe,Hidaka Mitsuki,90,4,amarelo,J.League Data Site
+2026-0126,Cerezo Osaka,Yokoyama Yumeki,49,,amarelo,J.League Data Site
+2026-0127,Avispa Fukuoka,Kamijima Takumi,63,,amarelo,J.League Data Site
+2026-0127,Avispa Fukuoka,Tsujioka Yuma,88,,amarelo,J.League Data Site
+2026-0127,Sanfrecce Hiroshima,Nakajima Yotaro,18,,amarelo,J.League Data Site
+2026-0127,Sanfrecce Hiroshima,Ohara Motoki,90,7,amarelo,J.League Data Site
+2026-0127,Avispa Fukuoka,Nago Shintaro,79,,vermelho,J.League Data Site
+2026-0128,Nagoya Grampus,Schmidt Daniel,,,amarelo,J.League Data Site
+2026-0128,Fagiano Okayama,Esaka Ataru,83,,amarelo,J.League Data Site
+2026-0128,Fagiano Okayama,Ogura Kosei,85,,amarelo,J.League Data Site
+2026-0129,Gamba Osaka,Usami Takashi,51,,amarelo,J.League Data Site
+2026-0130,FC Tokyo,Marcelo Ryan,88,,amarelo,J.League Data Site
+2026-0130,Kawasaki Frontale,Erison,66,,amarelo,J.League Data Site
+2026-0131,Yokohama F. Marinos,Suwama Kosei,73,,amarelo,J.League Data Site
+2026-0131,Mito Hollyhock,Danilo,34,,amarelo,J.League Data Site
+2026-0132,JEF United Chiba,Goya Hiroto,24,,amarelo,J.League Data Site
+2026-0132,JEF United Chiba,Yasui Takuya,45,3,amarelo,J.League Data Site
+2026-0133,Fagiano Okayama,Kimura Takaya,28,,amarelo,J.League Data Site
+2026-0133,Fagiano Okayama,Ichimi Kazunari,75,,amarelo,J.League Data Site
+2026-0133,Fagiano Okayama,Leo Gaucho,90,1,amarelo,J.League Data Site
+2026-0133,Sanfrecce Hiroshima,Arai Naoto,58,,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Appiah Tawiah Hisashi,1,,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Gustavo Barreto,8,,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Gustavo Barreto,45,2,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Arai Haruki,48,,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Rafael Elias,90,6,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Joao Pedro,90,8,amarelo,J.League Data Site
+2026-0134,Shimizu S-Pulse,Takahashi Toshiki,44,,amarelo,J.League Data Site
+2026-0134,Kyoto Sanga,Gustavo Barreto,45,2,vermelho,J.League Data Site
+2026-0135,Vissel Kobe,Muto Yoshinori,45,1,amarelo,J.League Data Site
+2026-0136,Tokyo Verdy,Someno Itsuki,73,,amarelo,J.League Data Site
+2026-0137,Machida Zelvia,Tete Yengi,41,,amarelo,J.League Data Site
+2026-0137,Machida Zelvia,Neta Lavi,48,,amarelo,J.League Data Site
+2026-0137,Machida Zelvia,Hayashi Kotaro,57,,amarelo,J.League Data Site
+2026-0137,Machida Zelvia,Mae Hiroyuki,90,3,amarelo,J.League Data Site
+2026-0138,Cerezo Osaka,Ishiwatari Nelson,35,,amarelo,J.League Data Site
+2026-0138,Cerezo Osaka,Tanaka Shunta,40,,amarelo,J.League Data Site
+2026-0139,V-Varen Nagasaki,Matheus Jesus,80,,amarelo,J.League Data Site
+2026-0140,FC Tokyo,Omori Rio,18,,amarelo,J.League Data Site
+2026-0140,JEF United Chiba,Hidaka Masaru,51,,amarelo,J.League Data Site
+2026-0141,Kashima Antlers,Kim Tae Hyeon,19,,amarelo,J.League Data Site
+2026-0141,Mito Hollyhock,Ushizawa Takeshi,30,,vermelho,J.League Data Site
+2026-0142,Machida Zelvia,Okamura Daihachi,40,,amarelo,J.League Data Site
+2026-0144,Urawa Reds,Watanabe Ryoma,63,,amarelo,J.League Data Site
+2026-0145,Shimizu S-Pulse,Ahmed Ahmedov,90,1,amarelo,J.League Data Site
+2026-0145,Cerezo Osaka,Hatanaka Shinnosuke,88,,amarelo,J.League Data Site
+2026-0146,V-Varen Nagasaki,Hasegawa Motoki,90,2,amarelo,J.League Data Site
+2026-0146,Fagiano Okayama,Browne Noah Kenshin,37,,amarelo,J.League Data Site
+2026-0146,Fagiano Okayama,Lucao,90,4,amarelo,J.League Data Site
+2026-0147,Gamba Osaka,Abe Shuto,12,,amarelo,J.League Data Site
+2026-0147,Gamba Osaka,Meshino Ryotaro,80,,amarelo,J.League Data Site
+2026-0148,Avispa Fukuoka,Miki Tomoya,35,,amarelo,J.League Data Site
+2026-0148,Avispa Fukuoka,Oka Teppei,45,2,amarelo,J.League Data Site
+2026-0148,Kyoto Sanga,Arai Haruki,67,,amarelo,J.League Data Site
+2026-0148,Kyoto Sanga,Henrique Trevisan,80,,amarelo,J.League Data Site
+2026-0149,Sanfrecce Hiroshima,Nakamura Sota,75,,amarelo,J.League Data Site
+2026-0149,Sanfrecce Hiroshima,Yamasaki Taichi,77,,amarelo,J.League Data Site
+2026-0149,Vissel Kobe,Ideguchi Yosuke,53,,amarelo,J.League Data Site
+2026-0149,Vissel Kobe,Matheus Thuler,71,,amarelo,J.League Data Site
+2026-0150,Mito Hollyhock,Omori Sho,26,,amarelo,J.League Data Site
+2026-0150,Mito Hollyhock,Patryck,81,,amarelo,J.League Data Site
+2026-0150,Mito Hollyhock,Sasaki Kirato,49,,vermelho,J.League Data Site
+2026-0151,Cerezo Osaka,Nakamura Kosuke,90,11,amarelo,J.League Data Site
+2026-0151,V-Varen Nagasaki,Yamada Riku,86,,amarelo,J.League Data Site
+2026-0151,V-Varen Nagasaki,Thiago Santana,86,,amarelo,J.League Data Site
+2026-0153,FC Tokyo,Hashimoto Kento,21,,amarelo,J.League Data Site
+2026-0153,FC Tokyo,Endo Keita,56,,amarelo,J.League Data Site
+2026-0153,FC Tokyo,Alexander Scholz,79,,amarelo,J.League Data Site
+2026-0155,JEF United Chiba,Himeno Makoto,65,,amarelo,J.League Data Site
+2026-0156,Shimizu S-Pulse,Yoshida Yutaka,87,,amarelo,J.League Data Site
+2026-0156,Shimizu S-Pulse,Chiba Kanta,88,,amarelo,J.League Data Site
+2026-0156,Avispa Fukuoka,Okuno Kohei,53,,amarelo,J.League Data Site
+2026-0156,Avispa Fukuoka,Shigemi Masato,63,,amarelo,J.League Data Site
+2026-0156,Avispa Fukuoka,Nago Shintaro,87,,amarelo,J.League Data Site
+2026-0157,Fagiano Okayama,Werik Popo,44,,amarelo,J.League Data Site
+2026-0158,Sanfrecce Hiroshima,Kawabe Hayao,49,,amarelo,J.League Data Site
+2026-0158,Sanfrecce Hiroshima,Arai Naoto,61,,amarelo,J.League Data Site
+2026-0159,Nagoya Grampus,Izumi Ryuji,36,,amarelo,J.League Data Site
+2026-0159,Kyoto Sanga,Henrique Trevisan,28,,amarelo,J.League Data Site
+2026-0159,Kyoto Sanga,Gustavo Barreto,44,,amarelo,J.League Data Site
+2026-0160,Tokyo Verdy,Uchida Yosuke,63,,amarelo,J.League Data Site
+2026-0161,Vissel Kobe,Mitsuta Makoto,90,5,amarelo,J.League Data Site
+2026-0161,Kyoto Sanga,Joao Pedro,41,,amarelo,J.League Data Site
+2026-0162,Mito Hollyhock,Nemoto Ryo,45,,amarelo,J.League Data Site
+2026-0162,Mito Hollyhock,Ando Koki,87,,amarelo,J.League Data Site
+2026-0162,Tokyo Verdy,Suzuki Kaito,77,,amarelo,J.League Data Site
+2026-0162,Tokyo Verdy,Matsuhashi Yuan,90,3,amarelo,J.League Data Site
+2026-0164,Yokohama F. Marinos,Tsunoda Ryotaro,47,,amarelo,J.League Data Site
+2026-0164,Yokohama F. Marinos,Kato Ren,84,,amarelo,J.League Data Site
+2026-0164,Kashiwa Reysol,Mitsumaru Hiromu,80,,amarelo,J.League Data Site
+2026-0165,JEF United Chiba,Carlinhos Junior,45,4,amarelo,J.League Data Site
+2026-0165,JEF United Chiba,Issaka Zain,53,,amarelo,J.League Data Site
+2026-0165,JEF United Chiba,Carlinhos Junior,61,,amarelo,J.League Data Site
+2026-0165,JEF United Chiba,Carlinhos Junior,61,,vermelho,J.League Data Site
+2026-0166,Kawasaki Frontale,Lazar Romanic,28,,amarelo,J.League Data Site
+2026-0166,Machida Zelvia,Neta Lavi,90,7,amarelo,J.League Data Site
+2026-0167,V-Varen Nagasaki,Onaga Hijiri,65,,amarelo,J.League Data Site
+2026-0167,V-Varen Nagasaki,Diego Pituca,90,2,amarelo,J.League Data Site
+2026-0167,Vissel Kobe,Caetano,37,,amarelo,J.League Data Site
+2026-0168,Shimizu S-Pulse,Sumiyoshi Jelani Reshaun,63,,amarelo,J.League Data Site
+2026-0169,Kyoto Sanga,Henrique Trevisan,36,,amarelo,J.League Data Site
+2026-0169,Kyoto Sanga,Joao Pedro,66,,amarelo,J.League Data Site
+2026-0169,Sanfrecce Hiroshima,Arai Naoto,61,,amarelo,J.League Data Site
+2026-0170,Cerezo Osaka,Ohata Ayumu,79,,amarelo,J.League Data Site
+2026-0171,Urawa Reds,Naganuma Yoichi,45,2,amarelo,J.League Data Site
+2026-0172,Kashima Antlers,Suzuki Yuma,89,,amarelo,J.League Data Site
+2026-0172,FC Tokyo,Muroya Sei,40,,amarelo,J.League Data Site
+2026-0173,JEF United Chiba,Kuboniwa Ryota,67,,amarelo,J.League Data Site
+2026-0173,JEF United Chiba,Eduardo,87,,amarelo,J.League Data Site
+2026-0173,JEF United Chiba,Matsumura Takumi,90,1,amarelo,J.League Data Site
+2026-0174,Sanfrecce Hiroshima,Kawabe Hayao,43,,amarelo,J.League Data Site
+2026-0175,Avispa Fukuoka,Yamawaki Kaoru,22,,amarelo,J.League Data Site
+2026-0175,Avispa Fukuoka,Oka Teppei,39,,amarelo,J.League Data Site
+2026-0175,Avispa Fukuoka,Sani Brown Hanan,90,,amarelo,J.League Data Site
+2026-0175,Avispa Fukuoka,Kitajima Yuji,,,amarelo,J.League Data Site
+2026-0176,Kyoto Sanga,Arai Haruki,28,,amarelo,J.League Data Site
+2026-0176,Kyoto Sanga,Appiah Tawiah Hisashi,84,,amarelo,J.League Data Site
+2026-0176,V-Varen Nagasaki,Thiago Santana,9,,amarelo,J.League Data Site
+2026-0178,Yokohama F. Marinos,Tanimura Kaina,67,,amarelo,J.League Data Site
+2026-0178,Yokohama F. Marinos,Tevis,90,2,amarelo,J.League Data Site
+2026-0179,Fagiano Okayama,Suzuki Yoshitake,77,,amarelo,J.League Data Site
+2026-0179,Fagiano Okayama,Omori Hiroshi,85,,amarelo,J.League Data Site
+2026-0179,Cerezo Osaka,Ohata Ayumu,37,,amarelo,J.League Data Site
+2026-0179,Cerezo Osaka,Thiago Andrade,62,,amarelo,J.League Data Site
+2026-0180,Shimizu S-Pulse,Sumiyoshi Jelani Reshaun,64,,amarelo,J.League Data Site
+2026-0180,Gamba Osaka,Mito Rin,15,,amarelo,J.League Data Site
+2026-0180,Gamba Osaka,Nawata Gaku,79,,amarelo,J.League Data Site
+2026-0180,Gamba Osaka,Yamamoto Takato,90,2,amarelo,J.League Data Site
+2026-0181,Kawasaki Frontale,Marcinho,35,,amarelo,J.League Data Site
+2026-0182,Cerezo Osaka,Inoue Rikito,90,2,amarelo,J.League Data Site
+2026-0182,FC Tokyo,Hashimoto Kento,7,,amarelo,J.League Data Site
+2026-0182,FC Tokyo,Endo Keita,40,,amarelo,J.League Data Site
+2026-0183,Vissel Kobe,Sakai Gotoku,45,2,amarelo,J.League Data Site
+2026-0183,Kashima Antlers,Shibasaki Gaku,55,,amarelo,J.League Data Site
+2026-0185,Avispa Fukuoka,Nago Shintaro,17,,amarelo,J.League Data Site
+2026-0185,Avispa Fukuoka,Oka Teppei,39,,amarelo,J.League Data Site
+2026-0185,JEF United Chiba,Toriumi Koji,33,,amarelo,J.League Data Site
+2026-0187,Kyoto Sanga,Nakano Ryuma,14,,amarelo,J.League Data Site
+2026-0187,Kyoto Sanga,Joao Pedro,71,,amarelo,J.League Data Site
+2026-0187,Kashiwa Reysol,Yamauchi Hinata,29,,amarelo,J.League Data Site
+2026-0188,Machida Zelvia,Nakamura Hotaka,21,,amarelo,J.League Data Site
+2026-0188,Machida Zelvia,Mae Hiroyuki,31,,amarelo,J.League Data Site
+2026-0188,Machida Zelvia,Erik,79,,amarelo,J.League Data Site
+2026-0188,Machida Zelvia,Shoji Gen,90,,amarelo,J.League Data Site
+2026-0189,Shimizu S-Pulse,Mateus Brunetti,61,,amarelo,J.League Data Site
+2026-0192,FC Tokyo,Hashimoto Kento,73,,amarelo,J.League Data Site
+2026-0192,Cerezo Osaka,Shibayama Masaya,69,,amarelo,J.League Data Site
+2026-0192,Cerezo Osaka,Dion Cools,90,,amarelo,J.League Data Site
+2026-0193,Kashima Antlers,Chinen Kei,50,,amarelo,J.League Data Site
+2026-0193,Kashima Antlers,Higuchi Yuta,87,,amarelo,J.League Data Site
+2026-0193,Kashima Antlers,Sekigawa Ikuma,90,2,amarelo,J.League Data Site
+2026-0195,Machida Zelvia,Shoji Gen,1,,amarelo,J.League Data Site
+2026-0195,Machida Zelvia,Erik,55,,amarelo,J.League Data Site
+2026-0195,Machida Zelvia,Mae Hiroyuki,59,,amarelo,J.League Data Site
+2026-0195,Nagoya Grampus,Kimura Yudai,17,,amarelo,J.League Data Site
+2026-0195,Nagoya Grampus,Takamine Tomoki,82,,amarelo,J.League Data Site
+2026-0195,Nagoya Grampus,Takamine Tomoki,90,8,amarelo,J.League Data Site
+2026-0195,Nagoya Grampus,Takamine Tomoki,90,8,vermelho,J.League Data Site
+2026-0196,Urawa Reds,Isaac Kiese Thelin,64,,amarelo,J.League Data Site
+2026-0196,Fagiano Okayama,Suzuki Yoshitake,78,,amarelo,J.League Data Site
+2026-0197,Tokyo Verdy,Hirakawa Rei,16,,amarelo,J.League Data Site
+2026-0197,Gamba Osaka,Yoshihara Yuki,38,,amarelo,J.League Data Site
+2026-0197,Gamba Osaka,Sasaki Shogo,58,,amarelo,J.League Data Site
+2026-0197,Gamba Osaka,Nakano Shinya,61,,amarelo,J.League Data Site
+2026-0198,Shimizu S-Pulse,Honda Yuki,45,5,amarelo,J.League Data Site
+2026-0198,Shimizu S-Pulse,Capixaba,76,,amarelo,J.League Data Site
+2026-0199,Kashiwa Reysol,Harada Wataru,55,,amarelo,J.League Data Site
+2026-0199,Kashiwa Reysol,Harakawa Riki,64,,amarelo,J.League Data Site
+2026-0199,Kyoto Sanga,Joao Pedro,37,,amarelo,J.League Data Site
+2026-0199,Kyoto Sanga,Yoon Sungjun,45,1,amarelo,J.League Data Site
+2026-0199,Kyoto Sanga,Suzuki Yoshinori,87,,amarelo,J.League Data Site
+2026-0199,Kyoto Sanga,Rafael Elias,90,3,amarelo,J.League Data Site
+2026-0200,Kawasaki Frontale,Maruyama Yuichi,24,,amarelo,J.League Data Site
+2026-0200,Kawasaki Frontale,Ito Tatsuya,65,,amarelo,J.League Data Site
+2026-0200,Sanfrecce Hiroshima,Kawabe Hayao,38,,amarelo,J.League Data Site

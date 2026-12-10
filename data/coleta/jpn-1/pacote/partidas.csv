@@ -12189,3 +12189,203 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0378,2025,Liga,,38,2025-12-06,14:03,Gamba Osaka,Tokyo Verdy,4,1,,,,Panasonic Stadium Suita,,33627,J.League Data Site,32528,,árbitro: Yudai Yamamoto
 2025-0379,2025,Liga,,38,2025-12-06,14:03,Cerezo Osaka,Yokohama FC,1,3,,,,YODOKO SAKURA STADIUM,,19070,J.League Data Site,32529,,árbitro: Yoshiro Imamura
 2025-0380,2025,Liga,,38,2025-12-06,14:03,Sanfrecce Hiroshima,Shonan Bellmare,2,1,,,,EDION PEACE WING HIROSHIMA,,26373,J.League Data Site,32530,,árbitro: Akihiko Ikeuchi
+2026-0001,2026,Fase regional,EAST,1,2026-02-06,19:03,Yokohama F. Marinos,Machida Zelvia,2,3,,,,Nissan Stadium,,30529,J.League Data Site,32923,,árbitro: Araki Yusuke
+2026-0002,2026,Fase regional,WEST,1,2026-02-06,19:03,Kyoto Sanga,Vissel Kobe,1,1,1,4,,SANGA STADIUM by KYOCERA,,15083,J.League Data Site,32933,,Vissel Kobe venceu nos pênaltis por 4-1; árbitro: Fukushima Koichiro
+2026-0003,2026,Fase regional,WEST,1,2026-02-06,19:06,V-Varen Nagasaki,Sanfrecce Hiroshima,1,3,,,,PEACE STADIUM Connected by SoftBank,,20134,J.League Data Site,32934,,árbitro: Mikuriya Takafumi
+2026-0004,2026,Fase regional,EAST,1,2026-02-07,13:04,JEF United Chiba,Urawa Reds,0,2,,,,Fukuda Denshi Arena,,16338,J.League Data Site,32924,,árbitro: Kimura Hiroyuki
+2026-0005,2026,Fase regional,EAST,1,2026-02-07,13:35,FC Tokyo,Kashima Antlers,1,1,5,4,,Ajinomoto Stadium,,32180,J.League Data Site,32925,,FC Tokyo venceu nos pênaltis por 5-4; árbitro: Nakamura Futoshi
+2026-0006,2026,Fase regional,WEST,1,2026-02-07,16:03,Cerezo Osaka,Gamba Osaka,0,0,4,5,,YANMAR STADIUM NAGAI,,42101,J.League Data Site,32935,,Gamba Osaka venceu nos pênaltis por 5-4; árbitro: Koya Koei
+2026-0007,2026,Fase regional,EAST,1,2026-02-08,15:03,Kawasaki Frontale,Kashiwa Reysol,5,3,,,,Uvance Todoroki Stadium by Fujitsu,,22226,J.League Data Site,32926,,árbitro: Ikeuchi Akihiko
+2026-0008,2026,Fase regional,EAST,1,2026-02-08,16:03,Tokyo Verdy,Mito Hollyhock,3,1,,,,Ajinomoto Stadium,,17941,J.League Data Site,32927,,árbitro: Ueda Masuya
+2026-0009,2026,Fase regional,WEST,1,2026-02-08,13:08,Avispa Fukuoka,Fagiano Okayama,1,1,6,5,,BEST DENKI STADIUM,,10849,J.League Data Site,32936,,Avispa Fukuoka venceu nos pênaltis por 6-5; árbitro: Kamimura Atsushi
+2026-0010,2026,Fase regional,WEST,1,2026-02-08,14:03,Nagoya Grampus,Shimizu S-Pulse,1,0,,,,Toyota Stadium,,38120,J.League Data Site,32937,,árbitro: Takasaki Koji
+2026-0011,2026,Fase regional,WEST,2,2026-02-13,19:03,Vissel Kobe,V-Varen Nagasaki,2,0,,,,NOEVIR Stadium Kobe,,18633,J.League Data Site,32938,,árbitro: Kimura Hiroyuki
+2026-0012,2026,Fase regional,EAST,2,2026-02-14,14:03,Machida Zelvia,Mito Hollyhock,2,2,4,2,,Machida GION Stadium,,10442,J.League Data Site,32928,,Machida Zelvia venceu nos pênaltis por 4-2; árbitro: Fukushima Koichiro
+2026-0013,2026,Fase regional,EAST,2,2026-02-14,15:03,Kashima Antlers,Yokohama F. Marinos,1,0,,,,Mercari Stadium,,31091,J.League Data Site,32929,,árbitro: Ikeuchi Akihiko
+2026-0014,2026,Fase regional,EAST,2,2026-02-14,15:03,FC Tokyo,Urawa Reds,1,1,5,3,,Ajinomoto Stadium,,32365,J.League Data Site,32930,,FC Tokyo venceu nos pênaltis por 5-3; árbitro: Kamimura Atsushi
+2026-0015,2026,Fase regional,WEST,2,2026-02-14,14:03,Shimizu S-Pulse,Kyoto Sanga,1,1,1,3,,IAI Stadium Nihondaira,,15416,J.League Data Site,32939,,Kyoto Sanga venceu nos pênaltis por 3-1; árbitro: Sutani Yuzo
+2026-0016,2026,Fase regional,WEST,2,2026-02-14,14:03,Sanfrecce Hiroshima,Fagiano Okayama,1,1,5,4,,EDION PEACE WING HIROSHIMA,,27179,J.League Data Site,32940,,Sanfrecce Hiroshima venceu nos pênaltis por 5-4; árbitro: Nakamura Futoshi
+2026-0017,2026,Fase regional,EAST,2,2026-02-15,13:03,JEF United Chiba,Kawasaki Frontale,0,0,8,9,,Fukuda Denshi Arena,,16389,J.League Data Site,32931,,Kawasaki Frontale venceu nos pênaltis por 9-8; árbitro: Nagamine Koki
+2026-0018,2026,Fase regional,EAST,2,2026-02-15,14:03,Kashiwa Reysol,Tokyo Verdy,1,2,,,,SANKYO FRONTIER Kashiwa Stadium,,13643,J.League Data Site,32932,,árbitro: Kasahara Hiroki
+2026-0019,2026,Fase regional,WEST,2,2026-02-15,15:03,Avispa Fukuoka,Cerezo Osaka,0,2,,,,BEST DENKI STADIUM,,6617,J.League Data Site,32941,,árbitro: Takasaki Koji
+2026-0020,2026,Fase regional,WEST,2,2026-02-15,16:03,Gamba Osaka,Nagoya Grampus,0,0,2,3,,Panasonic Stadium Suita,,34964,J.League Data Site,32942,,Nagoya Grampus venceu nos pênaltis por 3-2; árbitro: Sendachi Keigo
+2026-0021,2026,Fase regional,EAST,3,2026-02-21,14:03,Tokyo Verdy,Machida Zelvia,2,2,4,3,,Ajinomoto Stadium,,15956,J.League Data Site,33023,,Tokyo Verdy venceu nos pênaltis por 4-3; árbitro: Ikeuchi Akihiko
+2026-0022,2026,Fase regional,EAST,3,2026-02-21,14:03,Yokohama F. Marinos,Urawa Reds,0,2,,,,Nissan Stadium,,27391,J.League Data Site,33024,,árbitro: Ueda Masuya
+2026-0023,2026,Fase regional,EAST,3,2026-02-21,15:03,Kawasaki Frontale,FC Tokyo,1,2,,,,Uvance Todoroki Stadium by Fujitsu,,22672,J.League Data Site,33025,,árbitro: Takasaki Koji
+2026-0024,2026,Fase regional,EAST,3,2026-02-21,16:03,Kashima Antlers,Kashiwa Reysol,2,0,,,,Mercari Stadium,,25993,J.League Data Site,33026,,árbitro: Kimura Hiroyuki
+2026-0025,2026,Fase regional,WEST,3,2026-02-21,14:33,Shimizu S-Pulse,Vissel Kobe,1,0,,,,IAI Stadium Nihondaira,,16584,J.League Data Site,33103,,árbitro: Koya Koei
+2026-0026,2026,Fase regional,WEST,3,2026-02-21,15:03,Nagoya Grampus,V-Varen Nagasaki,1,3,,,,Toyota Stadium,,28581,J.League Data Site,33104,,árbitro: Sutani Yuzo
+2026-0027,2026,Fase regional,EAST,3,2026-02-22,14:03,Mito Hollyhock,JEF United Chiba,1,1,5,3,,K's denki Stadium Mito,,9675,J.League Data Site,33027,,Mito Hollyhock venceu nos pênaltis por 5-3; árbitro: Sendachi Keigo
+2026-0028,2026,Fase regional,WEST,3,2026-02-22,14:03,Kyoto Sanga,Avispa Fukuoka,2,0,,,,SANGA STADIUM by KYOCERA,,15322,J.League Data Site,33105,,árbitro: Shimizu Hayato
+2026-0029,2026,Fase regional,WEST,3,2026-02-22,14:03,Fagiano Okayama,Gamba Osaka,1,2,,,,JFE Harenokuni Stadium,,14412,J.League Data Site,33106,,árbitro: Shiino Daichi
+2026-0030,2026,Fase regional,WEST,3,2026-02-22,15:03,Cerezo Osaka,Sanfrecce Hiroshima,1,2,,,,YODOKO SAKURA STADIUM,,21013,J.League Data Site,33107,,árbitro: Ohashi Yusuke
+2026-0031,2026,Fase regional,EAST,4,2026-02-27,19:03,Machida Zelvia,JEF United Chiba,2,1,,,,Machida GION Stadium,,8015,J.League Data Site,33028,,árbitro: Shimizu Hayato
+2026-0032,2026,Fase regional,WEST,4,2026-02-27,19:03,Vissel Kobe,Avispa Fukuoka,2,1,,,,NOEVIR Stadium Kobe,,11556,J.League Data Site,33108,,árbitro: Nakamura Futoshi
+2026-0033,2026,Fase regional,WEST,4,2026-02-27,19:03,Sanfrecce Hiroshima,Kyoto Sanga,1,2,,,,EDION PEACE WING HIROSHIMA,,26042,J.League Data Site,33109,,árbitro: Kimura Hiroyuki
+2026-0034,2026,Fase regional,EAST,4,2026-02-28,13:03,Yokohama F. Marinos,Tokyo Verdy,3,2,,,,Nissan Stadium,,21122,J.League Data Site,33029,,árbitro: Fukushima Koichiro
+2026-0035,2026,Fase regional,EAST,4,2026-02-28,14:03,Urawa Reds,Kashima Antlers,2,3,,,,Saitama Stadium 2002,,52841,J.League Data Site,33030,,árbitro: Koya Koei
+2026-0036,2026,Fase regional,EAST,4,2026-02-28,15:03,FC Tokyo,Kashiwa Reysol,0,2,,,,Ajinomoto Stadium,,21869,J.League Data Site,33031,,árbitro: Nagamine Koki
+2026-0037,2026,Fase regional,WEST,4,2026-02-28,15:03,Gamba Osaka,Shimizu S-Pulse,2,2,5,4,,Panasonic Stadium Suita,,26522,J.League Data Site,33110,,Gamba Osaka venceu nos pênaltis por 5-4; árbitro: Kamimura Atsushi
+2026-0038,2026,Fase regional,WEST,4,2026-02-28,17:03,V-Varen Nagasaki,Cerezo Osaka,1,0,,,,PEACE STADIUM Connected by SoftBank,,19941,J.League Data Site,33111,,árbitro: Kasahara Hiroki
+2026-0039,2026,Fase regional,EAST,4,2026-03-01,16:03,Kawasaki Frontale,Mito Hollyhock,2,2,4,2,,Uvance Todoroki Stadium by Fujitsu,,22779,J.League Data Site,33032,,Kawasaki Frontale venceu nos pênaltis por 4-2; árbitro: Shiino Daichi
+2026-0040,2026,Fase regional,WEST,4,2026-03-01,14:03,Fagiano Okayama,Nagoya Grampus,1,1,5,4,,JFE Harenokuni Stadium,,14415,J.League Data Site,33112,,Fagiano Okayama venceu nos pênaltis por 5-4; árbitro: Ohashi Yusuke
+2026-0041,2026,Fase regional,EAST,5,2026-03-07,13:03,JEF United Chiba,Kashiwa Reysol,2,1,,,,Fukuda Denshi Arena,,14646,J.League Data Site,33033,,árbitro: Kamimura Atsushi
+2026-0042,2026,Fase regional,EAST,5,2026-03-07,14:03,FC Tokyo,Yokohama F. Marinos,3,0,,,,MUFG Stadium,,52934,J.League Data Site,33034,,árbitro: Koya Koei
+2026-0043,2026,Fase regional,EAST,5,2026-03-07,15:03,Urawa Reds,Mito Hollyhock,2,0,,,,Saitama Stadium 2002,,27571,J.League Data Site,33035,,árbitro: Sutani Yuzo
+2026-0044,2026,Fase regional,EAST,5,2026-03-07,16:03,Kashima Antlers,Tokyo Verdy,2,0,,,,Mercari Stadium,,19298,J.League Data Site,33036,,árbitro: Nakamura Futoshi
+2026-0045,2026,Fase regional,WEST,5,2026-03-07,15:03,Cerezo Osaka,Shimizu S-Pulse,0,0,4,2,,YODOKO SAKURA STADIUM,,15503,J.League Data Site,33113,,Cerezo Osaka venceu nos pênaltis por 4-2; árbitro: Shimizu Hayato
+2026-0046,2026,Fase regional,WEST,5,2026-03-07,16:03,Avispa Fukuoka,Nagoya Grampus,1,5,,,,BEST DENKI STADIUM,,6695,J.League Data Site,33114,,árbitro: Kimura Hiroyuki
+2026-0047,2026,Fase regional,WEST,5,2026-03-08,13:00,Fagiano Okayama,Kyoto Sanga,1,0,,,,JFE Harenokuni Stadium,,14089,J.League Data Site,33115,,árbitro: Takasaki Koji
+2026-0048,2026,Fase regional,WEST,5,2026-03-08,15:03,Gamba Osaka,V-Varen Nagasaki,3,2,,,,Panasonic Stadium Suita,,27965,J.League Data Site,33116,,árbitro: Ikeuchi Akihiko
+2026-0049,2026,Fase regional,EAST,6,2026-03-14,13:03,Yokohama F. Marinos,JEF United Chiba,2,0,,,,Nissan Stadium,,24596,J.League Data Site,33038,,árbitro: Shiino Daichi
+2026-0050,2026,Fase regional,EAST,6,2026-03-14,14:03,Mito Hollyhock,FC Tokyo,1,1,5,6,,K's denki Stadium Mito,,7439,J.League Data Site,33039,,FC Tokyo venceu nos pênaltis por 6-5; árbitro: Ohashi Yusuke
+2026-0051,2026,Fase regional,EAST,6,2026-03-14,14:03,Kashiwa Reysol,Machida Zelvia,0,1,,,,SANKYO FRONTIER Kashiwa Stadium,,12538,J.League Data Site,33040,,árbitro: Koya Koei
+2026-0052,2026,Fase regional,EAST,6,2026-03-14,15:03,Kashima Antlers,Kawasaki Frontale,1,0,,,,Mercari Stadium,,24916,J.League Data Site,33041,,árbitro: Kamimura Atsushi
+2026-0053,2026,Fase regional,EAST,6,2026-03-14,16:03,Tokyo Verdy,Urawa Reds,1,0,,,,MUFG Stadium,,43725,J.League Data Site,33042,,árbitro: Kimura Hiroyuki
+2026-0054,2026,Fase regional,WEST,6,2026-03-14,14:03,Shimizu S-Pulse,Fagiano Okayama,1,1,4,2,,IAI Stadium Nihondaira,,13582,J.League Data Site,33118,,Shimizu S-Pulse venceu nos pênaltis por 4-2; árbitro: Ikeuchi Akihiko
+2026-0055,2026,Fase regional,WEST,6,2026-03-14,14:03,Nagoya Grampus,Vissel Kobe,0,3,,,,Toyota Stadium,,35041,J.League Data Site,33119,,árbitro: Ueda Masuya
+2026-0056,2026,Fase regional,WEST,6,2026-03-14,14:03,Kyoto Sanga,Cerezo Osaka,1,2,,,,SANGA STADIUM by KYOCERA,,17009,J.League Data Site,33120,,árbitro: Nakamura Futoshi
+2026-0057,2026,Fase regional,WEST,6,2026-03-14,15:01,Sanfrecce Hiroshima,Gamba Osaka,2,0,,,,EDION PEACE WING HIROSHIMA,,26671,J.League Data Site,33121,,árbitro: Kasahara Hiroki
+2026-0058,2026,Fase regional,WEST,6,2026-03-15,14:04,V-Varen Nagasaki,Avispa Fukuoka,1,0,,,,PEACE STADIUM Connected by SoftBank,,20061,J.League Data Site,33122,,árbitro: Fukushima Koichiro
+2026-0059,2026,Fase regional,EAST,7,2026-03-18,19:03,Mito Hollyhock,Yokohama F. Marinos,1,0,,,,K's denki Stadium Mito,,7122,J.League Data Site,33043,,árbitro: Shimizu Hayato
+2026-0060,2026,Fase regional,EAST,7,2026-03-18,19:03,JEF United Chiba,FC Tokyo,1,2,,,,Fukuda Denshi Arena,,13046,J.League Data Site,33044,,árbitro: Ueda Masuya
+2026-0061,2026,Fase regional,EAST,7,2026-03-18,19:03,Tokyo Verdy,Kawasaki Frontale,0,2,,,,Ajinomoto Stadium,,15215,J.League Data Site,33045,,árbitro: Nagamine Koki
+2026-0062,2026,Fase regional,EAST,7,2026-03-18,19:33,Urawa Reds,Kashiwa Reysol,1,1,2,4,,Saitama Stadium 2002,,27106,J.League Data Site,33046,,Kashiwa Reysol venceu nos pênaltis por 4-2; árbitro: Ikeuchi Akihiko
+2026-0063,2026,Fase regional,EAST,7,2026-03-18,19:33,Machida Zelvia,Kashima Antlers,0,3,,,,MUFG Stadium,,42218,J.League Data Site,33047,,árbitro: Fukushima Koichiro
+2026-0064,2026,Fase regional,WEST,7,2026-03-18,18:33,Cerezo Osaka,Fagiano Okayama,1,2,,,,YODOKO SAKURA STADIUM,,13230,J.League Data Site,33123,,árbitro: Sutani Yuzo
+2026-0065,2026,Fase regional,WEST,7,2026-03-18,19:03,Nagoya Grampus,Sanfrecce Hiroshima,2,1,,,,Toyota Stadium,,18242,J.League Data Site,33124,,árbitro: Shiino Daichi
+2026-0066,2026,Fase regional,WEST,7,2026-03-18,19:03,Vissel Kobe,Gamba Osaka,2,2,3,5,,NOEVIR Stadium Kobe,,21690,J.League Data Site,33125,,Gamba Osaka venceu nos pênaltis por 5-3; árbitro: Takasaki Koji
+2026-0067,2026,Fase regional,WEST,7,2026-03-18,19:03,Avispa Fukuoka,Shimizu S-Pulse,1,1,4,5,,BEST DENKI STADIUM,,4126,J.League Data Site,33126,,Shimizu S-Pulse venceu nos pênaltis por 5-4; árbitro: Ohashi Yusuke
+2026-0068,2026,Fase regional,WEST,7,2026-03-18,19:03,V-Varen Nagasaki,Kyoto Sanga,1,2,,,,PEACE STADIUM Connected by SoftBank,,18678,J.League Data Site,33127,,árbitro: Tanimoto Ryo
+2026-0069,2026,Fase regional,WEST,8,2026-03-21,14:03,Fagiano Okayama,V-Varen Nagasaki,0,1,,,,JFE Harenokuni Stadium,,14150,J.League Data Site,33128,,árbitro: Kimura Hiroyuki
+2026-0070,2026,Fase regional,WEST,8,2026-03-21,14:35,Avispa Fukuoka,Gamba Osaka,2,2,14,13,,BEST DENKI STADIUM,,7631,J.League Data Site,33129,,Avispa Fukuoka venceu nos pênaltis por 14-13; árbitro: Nagamine Koki
+2026-0071,2026,Fase regional,EAST,8,2026-03-22,14:03,Tokyo Verdy,FC Tokyo,0,0,4,2,,Ajinomoto Stadium,,29777,J.League Data Site,33048,,Tokyo Verdy venceu nos pênaltis por 4-2; árbitro: Kamimura Atsushi
+2026-0072,2026,Fase regional,EAST,8,2026-03-22,15:03,Kashima Antlers,JEF United Chiba,2,1,,,,Mercari Stadium,,27758,J.League Data Site,33049,,árbitro: Kasahara Hiroki
+2026-0073,2026,Fase regional,EAST,8,2026-03-22,15:03,Kawasaki Frontale,Yokohama F. Marinos,0,5,,,,MUFG Stadium,,50275,J.League Data Site,33050,,árbitro: Ikeuchi Akihiko
+2026-0074,2026,Fase regional,EAST,8,2026-03-22,16:03,Urawa Reds,Machida Zelvia,1,2,,,,Saitama Stadium 2002,,34782,J.League Data Site,33051,,árbitro: Nakamura Futoshi
+2026-0075,2026,Fase regional,EAST,8,2026-03-22,16:03,Kashiwa Reysol,Mito Hollyhock,3,0,,,,SANKYO FRONTIER Kashiwa Stadium,,12733,J.League Data Site,33052,,árbitro: Ueda Masuya
+2026-0076,2026,Fase regional,WEST,8,2026-03-22,13:04,Shimizu S-Pulse,Sanfrecce Hiroshima,3,1,,,,IAI Stadium Nihondaira,,16012,J.League Data Site,33130,,árbitro: Tanimoto Ryo
+2026-0077,2026,Fase regional,WEST,8,2026-03-22,14:03,Kyoto Sanga,Nagoya Grampus,1,1,5,4,,SANGA STADIUM by KYOCERA,,18841,J.League Data Site,33131,,Kyoto Sanga venceu nos pênaltis por 5-4; árbitro: Takasaki Koji
+2026-0078,2026,Fase regional,WEST,8,2026-03-22,15:03,Cerezo Osaka,Vissel Kobe,1,1,6,5,,YODOKO SAKURA STADIUM,,20496,J.League Data Site,33132,,Cerezo Osaka venceu nos pênaltis por 6-5; árbitro: Koya Koei
+2026-0079,2026,Fase regional,WEST,5,2026-03-27,19:03,Vissel Kobe,Sanfrecce Hiroshima,2,1,,,,NOEVIR Stadium Kobe,,19200,J.League Data Site,33117,,árbitro: Fukushima Koichiro
+2026-0080,2026,Fase regional,EAST,5,2026-03-28,14:03,Machida Zelvia,Kawasaki Frontale,1,1,3,1,,Machida GION Stadium,,11316,J.League Data Site,33037,,Machida Zelvia venceu nos pênaltis por 3-1; árbitro: Ueda Masuya
+2026-0081,2026,Fase regional,EAST,11,2026-04-01,19:03,Machida Zelvia,FC Tokyo,0,3,,,,Machida GION Stadium,,5851,J.League Data Site,33067,,árbitro: Takasaki Koji
+2026-0082,2026,Fase regional,WEST,11,2026-04-01,19:03,Vissel Kobe,Shimizu S-Pulse,2,0,,,,NOEVIR Stadium Kobe,,10069,J.League Data Site,33147,,árbitro: Kimura Hiroyuki
+2026-0083,2026,Fase regional,EAST,9,2026-04-04,13:03,JEF United Chiba,Tokyo Verdy,3,2,,,,Fukuda Denshi Arena,,13024,J.League Data Site,33053,,árbitro: Tanimoto Ryo
+2026-0084,2026,Fase regional,EAST,9,2026-04-04,14:03,Mito Hollyhock,Kashima Antlers,1,1,4,2,,K's denki Stadium Mito,,10570,J.League Data Site,33054,,Mito Hollyhock venceu nos pênaltis por 4-2; árbitro: Koya Koei
+2026-0085,2026,Fase regional,WEST,9,2026-04-04,15:03,Nagoya Grampus,Cerezo Osaka,3,0,,,,Toyota Stadium,,27248,J.League Data Site,33133,,árbitro: Ikeuchi Akihiko
+2026-0086,2026,Fase regional,WEST,9,2026-04-04,16:03,Gamba Osaka,Kyoto Sanga,2,0,,,,Panasonic Stadium Suita,,27863,J.League Data Site,33134,,árbitro: Ueda Masuya
+2026-0087,2026,Fase regional,EAST,9,2026-04-05,14:03,Kashiwa Reysol,Yokohama F. Marinos,3,0,,,,SANKYO FRONTIER Kashiwa Stadium,,13515,J.League Data Site,33055,,árbitro: Ohashi Yusuke
+2026-0088,2026,Fase regional,EAST,9,2026-04-05,15:03,FC Tokyo,Machida Zelvia,0,0,2,4,,Ajinomoto Stadium,,28760,J.League Data Site,33056,,Machida Zelvia venceu nos pênaltis por 4-2; árbitro: Kasahara Hiroki
+2026-0089,2026,Fase regional,EAST,9,2026-04-05,16:03,Kawasaki Frontale,Urawa Reds,3,2,,,,Uvance Todoroki Stadium by Fujitsu,,21735,J.League Data Site,33057,,árbitro: Fukushima Koichiro
+2026-0090,2026,Fase regional,WEST,9,2026-04-05,13:03,V-Varen Nagasaki,Shimizu S-Pulse,0,3,,,,PEACE STADIUM Connected by SoftBank,,19706,J.League Data Site,33135,,árbitro: Sutani Yuzo
+2026-0091,2026,Fase regional,WEST,9,2026-04-05,14:03,Fagiano Okayama,Vissel Kobe,1,4,,,,JFE Harenokuni Stadium,,14633,J.League Data Site,33136,,árbitro: Kamimura Atsushi
+2026-0092,2026,Fase regional,WEST,9,2026-04-05,14:03,Sanfrecce Hiroshima,Avispa Fukuoka,0,1,,,,EDION PEACE WING HIROSHIMA,,26050,J.League Data Site,33137,,árbitro: Takasaki Koji
+2026-0093,2026,Fase regional,EAST,10,2026-04-11,13:03,JEF United Chiba,Mito Hollyhock,1,1,2,3,,Fukuda Denshi Arena,,11529,J.League Data Site,33058,,Mito Hollyhock venceu nos pênaltis por 3-2; árbitro: Ikeuchi Akihiko
+2026-0094,2026,Fase regional,EAST,10,2026-04-11,14:03,Machida Zelvia,Kashiwa Reysol,1,0,,,,Machida GION Stadium,,11325,J.League Data Site,33059,,árbitro: Kamimura Atsushi
+2026-0095,2026,Fase regional,EAST,10,2026-04-11,15:04,Yokohama F. Marinos,FC Tokyo,1,3,,,,Nissan Stadium,,23570,J.League Data Site,33060,,árbitro: Fukushima Koichiro
+2026-0096,2026,Fase regional,WEST,10,2026-04-11,14:03,Sanfrecce Hiroshima,Shimizu S-Pulse,1,1,5,4,,EDION PEACE WING HIROSHIMA,,26488,J.League Data Site,33138,,Sanfrecce Hiroshima venceu nos pênaltis por 5-4; árbitro: Koya Koei
+2026-0097,2026,Fase regional,WEST,10,2026-04-11,14:03,Avispa Fukuoka,V-Varen Nagasaki,1,0,,,,BEST DENKI STADIUM,,13935,J.League Data Site,33139,,árbitro: Ueda Masuya
+2026-0098,2026,Fase regional,WEST,10,2026-04-11,15:03,Vissel Kobe,Nagoya Grampus,3,2,,,,NOEVIR Stadium Kobe,,19847,J.League Data Site,33140,,árbitro: Tanimoto Ryo
+2026-0099,2026,Fase regional,WEST,10,2026-04-11,16:03,Kyoto Sanga,Fagiano Okayama,5,1,,,,SANGA STADIUM by KYOCERA,,13711,J.League Data Site,33141,,árbitro: Shimizu Hayato
+2026-0100,2026,Fase regional,WEST,10,2026-04-11,16:03,Gamba Osaka,Cerezo Osaka,0,1,,,,Panasonic Stadium Suita,,35137,J.League Data Site,33142,,árbitro: Kimura Hiroyuki
+2026-0101,2026,Fase regional,EAST,10,2026-04-12,14:03,Urawa Reds,Tokyo Verdy,1,1,1,3,,Saitama Stadium 2002,,29530,J.League Data Site,33061,,Tokyo Verdy venceu nos pênaltis por 3-1; árbitro: Kasahara Hiroki
+2026-0102,2026,Fase regional,EAST,10,2026-04-12,16:03,Kawasaki Frontale,Kashima Antlers,0,2,,,,Uvance Todoroki Stadium by Fujitsu,,23094,J.League Data Site,33062,,árbitro: Sutani Yuzo
+2026-0103,2026,Fase regional,EAST,11,2026-04-18,13:03,Yokohama F. Marinos,Kawasaki Frontale,1,2,,,,Nissan Stadium,,26084,J.League Data Site,33063,,árbitro: Kamimura Atsushi
+2026-0104,2026,Fase regional,EAST,11,2026-04-18,14:03,Kashima Antlers,Urawa Reds,1,0,,,,Mercari Stadium,,28777,J.League Data Site,33064,,árbitro: Ueda Masuya
+2026-0105,2026,Fase regional,EAST,11,2026-04-18,15:03,Tokyo Verdy,JEF United Chiba,1,0,,,,Ajinomoto Stadium,,18239,J.League Data Site,33065,,árbitro: Fukushima Koichiro
+2026-0106,2026,Fase regional,WEST,11,2026-04-18,16:03,Cerezo Osaka,Kyoto Sanga,3,0,,,,YANMAR HANASAKA STADIUM,,18835,J.League Data Site,33143,,árbitro: Shiino Daichi
+2026-0107,2026,Fase regional,WEST,11,2026-04-18,14:04,Sanfrecce Hiroshima,V-Varen Nagasaki,2,0,,,,EDION PEACE WING HIROSHIMA,,25623,J.League Data Site,33146,,árbitro: Shimizu Hayato
+2026-0108,2026,Fase regional,EAST,11,2026-04-19,13:03,Mito Hollyhock,Kashiwa Reysol,2,0,,,,K's denki Stadium Mito,,8831,J.League Data Site,33066,,árbitro: Tanimoto Ryo
+2026-0109,2026,Fase regional,WEST,11,2026-04-19,15:03,Gamba Osaka,Fagiano Okayama,2,2,5,3,,Panasonic Stadium Suita,,27661,J.League Data Site,33144,,Gamba Osaka venceu nos pênaltis por 5-3; árbitro: Sutani Yuzo
+2026-0110,2026,Fase regional,WEST,11,2026-04-19,16:03,Nagoya Grampus,Avispa Fukuoka,2,2,5,4,,Paloma Mizuho Stadium,,28924,J.League Data Site,33145,,Nagoya Grampus venceu nos pênaltis por 5-4; árbitro: Nakamura Futoshi
+2026-0111,2026,Fase regional,WEST,17,2026-04-22,19:03,Gamba Osaka,Avispa Fukuoka,1,2,,,,Panasonic Stadium Suita,,15003,J.League Data Site,33177,,árbitro: Shimizu Hayato
+2026-0112,2026,Fase regional,EAST,12,2026-04-24,19:03,Kashiwa Reysol,Kashima Antlers,0,1,,,,SANKYO FRONTIER Kashiwa Stadium,,13132,J.League Data Site,33068,,árbitro: Mikuriya Takafumi
+2026-0113,2026,Fase regional,EAST,12,2026-04-24,19:03,FC Tokyo,Mito Hollyhock,5,2,,,,Ajinomoto Stadium,,18098,J.League Data Site,33069,,árbitro: Kamimura Atsushi
+2026-0114,2026,Fase regional,EAST,12,2026-04-25,14:03,Urawa Reds,Yokohama F. Marinos,2,3,,,,Saitama Stadium 2002,,32797,J.League Data Site,33070,,árbitro: Koya Koei
+2026-0115,2026,Fase regional,EAST,12,2026-04-25,15:03,Kawasaki Frontale,JEF United Chiba,2,1,,,,Uvance Todoroki Stadium by Fujitsu,,21492,J.League Data Site,33071,,árbitro: Kimura Hiroyuki
+2026-0116,2026,Fase regional,WEST,12,2026-04-25,14:03,Shimizu S-Pulse,Nagoya Grampus,0,2,,,,IAI Stadium Nihondaira,,16687,J.League Data Site,33148,,árbitro: Fukushima Koichiro
+2026-0117,2026,Fase regional,WEST,12,2026-04-25,14:04,Fagiano Okayama,Avispa Fukuoka,2,0,,,,JFE Harenokuni Stadium,,12819,J.League Data Site,33149,,árbitro: Yamashita Yoshimi
+2026-0118,2026,Fase regional,WEST,12,2026-04-25,18:33,V-Varen Nagasaki,Gamba Osaka,1,1,5,6,,PEACE STADIUM Connected by SoftBank,,20267,J.League Data Site,33150,,Gamba Osaka venceu nos pênaltis por 6-5; árbitro: Tanimoto Ryo
+2026-0119,2026,Fase regional,WEST,12,2026-04-25,16:03,Sanfrecce Hiroshima,Cerezo Osaka,2,1,,,,EDION PEACE WING HIROSHIMA,,25547,J.League Data Site,33151,,árbitro: Sutani Yuzo
+2026-0120,2026,Fase regional,EAST,13,2026-04-29,13:03,Tokyo Verdy,Kashima Antlers,2,1,,,,Ajinomoto Stadium,,28105,J.League Data Site,33073,,árbitro: Ohashi Yusuke
+2026-0121,2026,Fase regional,EAST,13,2026-04-29,14:03,JEF United Chiba,Yokohama F. Marinos,2,3,,,,Fukuda Denshi Arena,,16168,J.League Data Site,33074,,árbitro: Takasaki Koji
+2026-0122,2026,Fase regional,EAST,13,2026-04-29,15:03,Urawa Reds,Kawasaki Frontale,2,0,,,,Saitama Stadium 2002,,30780,J.League Data Site,33075,,árbitro: Mikuriya Takafumi
+2026-0123,2026,Fase regional,EAST,13,2026-04-29,16:03,Mito Hollyhock,Machida Zelvia,2,2,3,4,,K's denki Stadium Mito,,7229,J.League Data Site,33076,,Machida Zelvia venceu nos pênaltis por 4-3; árbitro: Fu Ming
+2026-0124,2026,Fase regional,EAST,13,2026-04-29,16:03,Kashiwa Reysol,FC Tokyo,1,3,,,,SANKYO FRONTIER Kashiwa Stadium,,13073,J.League Data Site,33077,,árbitro: Nakamura Futoshi
+2026-0125,2026,Fase regional,WEST,13,2026-04-29,13:03,Shimizu S-Pulse,V-Varen Nagasaki,1,2,,,,IAI Stadium Nihondaira,,14571,J.League Data Site,33153,,árbitro: Yamashita Yoshimi
+2026-0126,2026,Fase regional,WEST,13,2026-04-29,14:03,Vissel Kobe,Cerezo Osaka,0,0,2,4,,NOEVIR Stadium Kobe,,25724,J.League Data Site,33154,,Cerezo Osaka venceu nos pênaltis por 4-2; árbitro: Fukushima Koichiro
+2026-0127,2026,Fase regional,WEST,13,2026-04-29,14:03,Avispa Fukuoka,Sanfrecce Hiroshima,2,2,4,3,,BEST DENKI STADIUM,,11200,J.League Data Site,33155,,Avispa Fukuoka venceu nos pênaltis por 4-3; árbitro: Iida Jumpei
+2026-0128,2026,Fase regional,WEST,13,2026-04-29,15:03,Nagoya Grampus,Fagiano Okayama,1,1,4,5,,Paloma Mizuho Stadium,,27673,J.League Data Site,33156,,Fagiano Okayama venceu nos pênaltis por 5-4; árbitro: Shiino Daichi
+2026-0129,2026,Fase regional,WEST,13,2026-04-29,15:03,Kyoto Sanga,Gamba Osaka,1,1,5,4,,SANGA STADIUM by KYOCERA,,19891,J.League Data Site,33157,,Kyoto Sanga venceu nos pênaltis por 5-4; árbitro: Kamimura Atsushi
+2026-0130,2026,Fase regional,EAST,14,2026-05-02,14:04,FC Tokyo,Kawasaki Frontale,2,0,,,,Ajinomoto Stadium,,33991,J.League Data Site,33078,,árbitro: Ueda Masuya
+2026-0131,2026,Fase regional,EAST,14,2026-05-02,14:03,Yokohama F. Marinos,Mito Hollyhock,1,1,1,3,,Nissan Stadium,,23997,J.League Data Site,33079,,Mito Hollyhock venceu nos pênaltis por 3-1; árbitro: Shimizu Hayato
+2026-0132,2026,Fase regional,EAST,14,2026-05-02,16:03,Urawa Reds,JEF United Chiba,2,0,,,,Saitama Stadium 2002,,41561,J.League Data Site,33080,,árbitro: Ohashi Yusuke
+2026-0133,2026,Fase regional,WEST,14,2026-05-02,13:00,Fagiano Okayama,Sanfrecce Hiroshima,1,0,,,,JFE Harenokuni Stadium,,14255,J.League Data Site,33158,,árbitro: Tanimoto Ryo
+2026-0134,2026,Fase regional,WEST,14,2026-05-02,14:03,Kyoto Sanga,Shimizu S-Pulse,1,2,,,,SANGA STADIUM by KYOCERA,,16191,J.League Data Site,33159,,árbitro: Kasahara Hiroki
+2026-0135,2026,Fase regional,WEST,14,2026-05-02,15:03,Gamba Osaka,Vissel Kobe,5,0,,,,Panasonic Stadium Suita,,33314,J.League Data Site,33160,,árbitro: Nagamine Koki
+2026-0136,2026,Fase regional,EAST,14,2026-05-03,14:03,Tokyo Verdy,Kashiwa Reysol,1,0,,,,Ajinomoto Stadium,,21569,J.League Data Site,33081,,árbitro: Sutani Yuzo
+2026-0137,2026,Fase regional,EAST,14,2026-05-03,16:03,Kashima Antlers,Machida Zelvia,1,1,4,2,,Mercari Stadium,,31742,J.League Data Site,33082,,Kashima Antlers venceu nos pênaltis por 4-2; árbitro: Ikeuchi Akihiko
+2026-0138,2026,Fase regional,WEST,14,2026-05-03,15:03,Cerezo Osaka,Avispa Fukuoka,1,1,4,3,,YANMAR HANASAKA STADIUM,,17310,J.League Data Site,33161,,Cerezo Osaka venceu nos pênaltis por 4-3; árbitro: Kamimura Atsushi
+2026-0139,2026,Fase regional,WEST,14,2026-05-03,17:03,V-Varen Nagasaki,Nagoya Grampus,1,2,,,,PEACE STADIUM Connected by SoftBank,,19630,J.League Data Site,33162,,árbitro: Koya Koei
+2026-0140,2026,Fase regional,EAST,15,2026-05-06,15:03,FC Tokyo,JEF United Chiba,0,3,,,,Ajinomoto Stadium,,29953,J.League Data Site,33083,,árbitro: Shiino Daichi
+2026-0141,2026,Fase regional,EAST,15,2026-05-06,16:03,Kashima Antlers,Mito Hollyhock,3,0,,,,Mercari Stadium,,32274,J.League Data Site,33084,,árbitro: Iida Jumpei
+2026-0142,2026,Fase regional,EAST,15,2026-05-06,16:03,Machida Zelvia,Yokohama F. Marinos,2,0,,,,Machida GION Stadium,,13616,J.League Data Site,33085,,árbitro: Kimura Hiroyuki
+2026-0143,2026,Fase regional,EAST,15,2026-05-06,17:03,Kawasaki Frontale,Tokyo Verdy,1,0,,,,Uvance Todoroki Stadium by Fujitsu,,21743,J.League Data Site,33086,,árbitro: Damian Kos
+2026-0144,2026,Fase regional,EAST,15,2026-05-06,19:03,Kashiwa Reysol,Urawa Reds,0,1,,,,SANKYO FRONTIER Kashiwa Stadium,,13258,J.League Data Site,33087,,árbitro: Araki Yusuke
+2026-0145,2026,Fase regional,WEST,15,2026-05-06,13:03,Shimizu S-Pulse,Cerezo Osaka,1,1,5,3,,IAI Stadium Nihondaira,,14668,J.League Data Site,33163,,Shimizu S-Pulse venceu nos pênaltis por 5-3; árbitro: Mikuriya Takafumi
+2026-0146,2026,Fase regional,WEST,15,2026-05-06,13:04,V-Varen Nagasaki,Fagiano Okayama,2,1,,,,PEACE STADIUM Connected by SoftBank,,19802,J.League Data Site,33164,,árbitro: Fu Ming
+2026-0147,2026,Fase regional,WEST,15,2026-05-06,14:03,Nagoya Grampus,Gamba Osaka,2,1,,,,Toyota Stadium,,38880,J.League Data Site,33165,,árbitro: Takasaki Koji
+2026-0148,2026,Fase regional,WEST,15,2026-05-06,14:03,Avispa Fukuoka,Kyoto Sanga,1,1,5,4,,BEST DENKI STADIUM,,10407,J.League Data Site,33166,,Avispa Fukuoka venceu nos pênaltis por 5-4; árbitro: Tanimoto Ryo
+2026-0149,2026,Fase regional,WEST,15,2026-05-06,15:03,Sanfrecce Hiroshima,Vissel Kobe,1,1,4,5,,EDION PEACE WING HIROSHIMA,,27028,J.League Data Site,33167,,Vissel Kobe venceu nos pênaltis por 5-4; árbitro: Nakamura Futoshi
+2026-0150,2026,Fase regional,EAST,16,2026-05-09,14:03,Mito Hollyhock,Urawa Reds,1,4,,,,K's denki Stadium Mito,,8788,J.League Data Site,33088,,árbitro: Ueda Masuya
+2026-0151,2026,Fase regional,WEST,16,2026-05-09,16:03,Cerezo Osaka,V-Varen Nagasaki,3,2,,,,YANMAR HANASAKA STADIUM,,17227,J.League Data Site,33168,,árbitro: Nagamine Koki
+2026-0152,2026,Fase regional,EAST,16,2026-05-10,14:03,Yokohama F. Marinos,Kashima Antlers,1,1,4,5,,Nissan Stadium,,32182,J.League Data Site,33089,,Kashima Antlers venceu nos pênaltis por 5-4; árbitro: Sutani Yuzo
+2026-0153,2026,Fase regional,EAST,16,2026-05-10,15:03,FC Tokyo,Tokyo Verdy,2,1,,,,Ajinomoto Stadium,,37538,J.League Data Site,33090,,árbitro: Kamimura Atsushi
+2026-0154,2026,Fase regional,EAST,16,2026-05-10,16:03,Kashiwa Reysol,Kawasaki Frontale,1,0,,,,SANKYO FRONTIER Kashiwa Stadium,,13045,J.League Data Site,33091,,árbitro: Ohashi Yusuke
+2026-0155,2026,Fase regional,EAST,16,2026-05-10,17:03,JEF United Chiba,Machida Zelvia,0,2,,,,Fukuda Denshi Arena,,12495,J.League Data Site,33092,,árbitro: Yamashita Yoshimi
+2026-0156,2026,Fase regional,WEST,16,2026-05-10,14:03,Shimizu S-Pulse,Avispa Fukuoka,1,1,4,3,,IAI Stadium Nihondaira,,15616,J.League Data Site,33169,,Shimizu S-Pulse venceu nos pênaltis por 4-3; árbitro: Koya Koei
+2026-0157,2026,Fase regional,WEST,16,2026-05-10,14:03,Vissel Kobe,Fagiano Okayama,0,3,,,,NOEVIR Stadium Kobe,,20713,J.League Data Site,33170,,árbitro: Takasaki Koji
+2026-0158,2026,Fase regional,WEST,16,2026-05-10,15:03,Gamba Osaka,Sanfrecce Hiroshima,0,1,,,,Panasonic Stadium Suita,,28360,J.League Data Site,33171,,árbitro: Damian Kos
+2026-0159,2026,Fase regional,WEST,16,2026-05-10,16:03,Nagoya Grampus,Kyoto Sanga,3,0,,,,Toyota Stadium,,36461,J.League Data Site,33172,,árbitro: Fukushima Koichiro
+2026-0160,2026,Fase regional,EAST,12,2026-05-13,19:03,Machida Zelvia,Tokyo Verdy,0,0,4,2,,Machida GION Stadium,,7624,J.League Data Site,33072,,Machida Zelvia venceu nos pênaltis por 4-2; árbitro: Shimizu Hayato
+2026-0161,2026,Fase regional,WEST,12,2026-05-13,19:03,Vissel Kobe,Kyoto Sanga,1,0,,,,NOEVIR Stadium Kobe,,14587,J.League Data Site,33152,,árbitro: Mikuriya Takafumi
+2026-0162,2026,Fase regional,EAST,17,2026-05-16,14:03,Mito Hollyhock,Tokyo Verdy,0,1,,,,K's denki Stadium Mito,,7123,J.League Data Site,33093,,árbitro: Shiino Daichi
+2026-0163,2026,Fase regional,EAST,17,2026-05-16,16:03,Urawa Reds,FC Tokyo,0,0,9,10,,Saitama Stadium 2002,,43064,J.League Data Site,33094,,FC Tokyo venceu nos pênaltis por 10-9; árbitro: Nagamine Koki
+2026-0164,2026,Fase regional,EAST,17,2026-05-16,17:03,Yokohama F. Marinos,Kashiwa Reysol,0,1,,,,Nissan Stadium,,26122,J.League Data Site,33095,,árbitro: Kamimura Atsushi
+2026-0165,2026,Fase regional,EAST,17,2026-05-17,14:03,JEF United Chiba,Kashima Antlers,0,2,,,,Fukuda Denshi Arena,,17754,J.League Data Site,33096,,árbitro: Tanimoto Ryo
+2026-0166,2026,Fase regional,EAST,17,2026-05-17,19:03,Kawasaki Frontale,Machida Zelvia,1,1,5,4,,Uvance Todoroki Stadium by Fujitsu,,20889,J.League Data Site,33097,,Kawasaki Frontale venceu nos pênaltis por 5-4; árbitro: Araki Yusuke
+2026-0167,2026,Fase regional,WEST,17,2026-05-17,13:04,V-Varen Nagasaki,Vissel Kobe,2,2,3,2,,PEACE STADIUM Connected by SoftBank,,20361,J.League Data Site,33173,,V-Varen Nagasaki venceu nos pênaltis por 3-2; árbitro: Damian Kos
+2026-0168,2026,Fase regional,WEST,17,2026-05-17,14:03,Fagiano Okayama,Shimizu S-Pulse,2,0,,,,JFE Harenokuni Stadium,,13758,J.League Data Site,33174,,árbitro: Fukushima Koichiro
+2026-0169,2026,Fase regional,WEST,17,2026-05-17,15:03,Kyoto Sanga,Sanfrecce Hiroshima,0,4,,,,SANGA STADIUM by KYOCERA,,16040,J.League Data Site,33175,,árbitro: Iida Jumpei
+2026-0170,2026,Fase regional,WEST,17,2026-05-17,15:03,Cerezo Osaka,Nagoya Grampus,6,1,,,,YANMAR HANASAKA STADIUM,,19001,J.League Data Site,33176,,árbitro: Ohashi Yusuke
+2026-0171,2026,Fase regional,EAST,18,2026-05-22,19:33,Machida Zelvia,Urawa Reds,1,0,,,,MUFG Stadium,,44871,J.League Data Site,33098,,árbitro: Nakamura Futoshi
+2026-0172,2026,Fase regional,EAST,18,2026-05-23,17:33,Kashima Antlers,FC Tokyo,1,0,,,,Mercari Stadium,,28073,J.League Data Site,33099,,árbitro: Kimura Hiroyuki
+2026-0173,2026,Fase regional,EAST,18,2026-05-23,18:05,Kashiwa Reysol,JEF United Chiba,4,2,,,,SANKYO FRONTIER Kashiwa Stadium,,13506,J.League Data Site,33100,,árbitro: Damian Kos
+2026-0174,2026,Fase regional,WEST,18,2026-05-23,14:03,Sanfrecce Hiroshima,Nagoya Grampus,4,2,,,,EDION PEACE WING HIROSHIMA,,26884,J.League Data Site,33178,,árbitro: Sutani Yuzo
+2026-0175,2026,Fase regional,WEST,18,2026-05-23,14:04,Avispa Fukuoka,Vissel Kobe,0,1,,,,BEST DENKI STADIUM,,9573,J.League Data Site,33179,,árbitro: Shiino Daichi
+2026-0176,2026,Fase regional,WEST,18,2026-05-23,19:03,Kyoto Sanga,V-Varen Nagasaki,1,0,,,,SANGA STADIUM by KYOCERA,,14491,J.League Data Site,33180,,árbitro: Takasaki Koji
+2026-0177,2026,Fase regional,EAST,18,2026-05-24,14:03,Mito Hollyhock,Kawasaki Frontale,1,3,,,,K's denki Stadium Mito,,8524,J.League Data Site,33101,,árbitro: Yamashita Yoshimi
+2026-0178,2026,Fase regional,EAST,18,2026-05-24,14:03,Tokyo Verdy,Yokohama F. Marinos,0,6,,,,Ajinomoto Stadium,,20736,J.League Data Site,33102,,árbitro: Araki Yusuke
+2026-0179,2026,Fase regional,WEST,18,2026-05-24,13:01,Fagiano Okayama,Cerezo Osaka,2,3,,,,JFE Harenokuni Stadium,,13980,J.League Data Site,33181,,árbitro: Tanimoto Ryo
+2026-0180,2026,Fase regional,WEST,18,2026-05-24,17:03,Shimizu S-Pulse,Gamba Osaka,1,2,,,,MUFG Stadium,,53439,J.League Data Site,33182,,árbitro: Ikeuchi Akihiko
+2026-0181,2026,Disputa do 7º lugar,,,2026-05-30,14:03,Sanfrecce Hiroshima,Kawasaki Frontale,2,1,,,,EDION PEACE WING HIROSHIMA,,25885,J.League Data Site,32983,,jogo de ida; árbitro: Takasaki Koji
+2026-0182,2026,Disputa do 3º lugar,,,2026-05-30,15:03,Cerezo Osaka,FC Tokyo,2,2,,,,YANMAR HANASAKA STADIUM,,18466,J.League Data Site,32984,,jogo de ida; árbitro: Nakamura Futoshi
+2026-0183,2026,Final,,,2026-05-30,14:03,Vissel Kobe,Kashima Antlers,5,0,,,,NOEVIR Stadium Kobe,,24431,J.League Data Site,32986,,jogo de ida; árbitro: Ikeuchi Akihiko
+2026-0184,2026,Disputa do 9º lugar,,,2026-05-30,16:03,Gamba Osaka,Tokyo Verdy,1,1,,,,Panasonic Stadium Suita,,29924,J.League Data Site,32988,,jogo de ida; árbitro: Ohashi Yusuke
+2026-0185,2026,Disputa do 19º lugar,,,2026-05-30,16:03,Avispa Fukuoka,JEF United Chiba,2,2,,,,BEST DENKI STADIUM,,7317,J.League Data Site,32990,,jogo de ida; árbitro: Shimizu Hayato
+2026-0186,2026,Disputa do 17º lugar,,,2026-05-30,17:03,V-Varen Nagasaki,Mito Hollyhock,1,0,,,,PEACE STADIUM Connected by SoftBank,,17237,J.League Data Site,32992,,jogo de ida; árbitro: Ueda Masuya
+2026-0187,2026,Disputa do 15º lugar,,,2026-05-30,19:03,Kyoto Sanga,Kashiwa Reysol,2,6,,,,SANGA STADIUM by KYOCERA,,12503,J.League Data Site,32995,,jogo de ida; árbitro: Kamimura Atsushi
+2026-0188,2026,Disputa do 5º lugar,,,2026-05-30,14:03,Nagoya Grampus,Machida Zelvia,2,2,,,,Paloma Mizuho Stadium,,26656,J.League Data Site,33000,,jogo de ida; árbitro: Kimura Hiroyuki
+2026-0189,2026,Disputa do 13º lugar,,,2026-05-31,14:03,Shimizu S-Pulse,Yokohama F. Marinos,1,1,,,,IAI Stadium Nihondaira,,13948,J.League Data Site,32997,,jogo de ida; árbitro: Koya Koei
+2026-0190,2026,Disputa do 11º lugar,,,2026-05-31,14:03,Fagiano Okayama,Urawa Reds,1,1,,,,JFE Harenokuni Stadium,,13695,J.League Data Site,33003,,jogo de ida; árbitro: Kasahara Hiroki
+2026-0191,2026,Disputa do 19º lugar,,,2026-06-06,14:03,JEF United Chiba,Avispa Fukuoka,1,2,,,,Fukuda Denshi Arena,,9460,J.League Data Site,33006,,jogo de volta; árbitro: Koya Koei
+2026-0192,2026,Disputa do 3º lugar,,,2026-06-06,14:04,FC Tokyo,Cerezo Osaka,1,3,,,,MUFG Stadium,,49693,J.League Data Site,33011,,jogo de volta; árbitro: Ueda Masuya
+2026-0193,2026,Final,,,2026-06-06,14:03,Kashima Antlers,Vissel Kobe,2,0,,,,Mercari Stadium,,29826,J.League Data Site,33015,,jogo de volta; árbitro: Fukushima Koichiro
+2026-0194,2026,Disputa do 17º lugar,,,2026-06-06,15:03,Mito Hollyhock,V-Varen Nagasaki,0,1,,,,K's denki Stadium Mito,,7435,J.League Data Site,33016,,jogo de volta; árbitro: Kamimura Atsushi
+2026-0195,2026,Disputa do 5º lugar,,,2026-06-06,15:03,Machida Zelvia,Nagoya Grampus,2,1,,,,Machida GION Stadium,,10230,J.League Data Site,33017,,jogo de volta; prorrogação; árbitro: Takasaki Koji
+2026-0196,2026,Disputa do 11º lugar,,,2026-06-06,16:03,Urawa Reds,Fagiano Okayama,0,2,,,,Saitama Stadium 2002,,28174,J.League Data Site,33018,,jogo de volta; árbitro: Mikuriya Takafumi
+2026-0197,2026,Disputa do 9º lugar,,,2026-06-06,16:03,Tokyo Verdy,Gamba Osaka,2,4,,,,Ajinomoto Stadium,,20361,J.League Data Site,33019,,jogo de volta; árbitro: Nakamura Futoshi
+2026-0198,2026,Disputa do 13º lugar,,,2026-06-06,17:03,Yokohama F. Marinos,Shimizu S-Pulse,3,0,,,,Nissan Stadium,,27856,J.League Data Site,33020,,jogo de volta; árbitro: Sutani Yuzo
+2026-0199,2026,Disputa do 15º lugar,,,2026-06-06,18:03,Kashiwa Reysol,Kyoto Sanga,0,1,,,,SANKYO FRONTIER Kashiwa Stadium,,12245,J.League Data Site,33021,,jogo de volta; árbitro: Kimura Hiroyuki
+2026-0200,2026,Disputa do 7º lugar,,,2026-06-06,19:03,Kawasaki Frontale,Sanfrecce Hiroshima,0,1,,,,Uvance Todoroki Stadium by Fujitsu,,23692,J.League Data Site,33022,,jogo de volta; árbitro: Kasahara Hiroki

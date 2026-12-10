@@ -134,8 +134,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1979,9,NKK,18,1,5,12,17,43,10,1,rebaixado,RSSSF (jap79.html),"vitórias nos pênaltis: 1, derrotas nos pênaltis: 4"
 1979,10,Yokohama F. Marinos,18,1,3,14,9,39,9,2,,RSSSF (jap79.html),"vitórias nos pênaltis: 2, derrotas nos pênaltis: 1"
 1980,1,Cerezo Osaka,18,13,4,1,29,13,30,,campeao,RSSSF (jap80.html),
-1980,2,Shonan Bellmare,18,10,3,5,34,20,23,,,RSSSF (jap80.html),
-1980,3,JEF United Chiba,18,9,4,5,27,22,22,,,RSSSF (jap80.html),
+1980,2,Shonan Bellmare,18,10,3,5,33,19,23,,,RSSSF (jap80.html); gols do livro oficial da JSL (日本サッカーリーグ全史),gols do livro oficial da JSL; a tabela da RSSSF dá 34-20
+1980,3,JEF United Chiba,18,9,4,5,26,21,22,,,RSSSF (jap80.html); gols do livro oficial da JSL (日本サッカーリーグ全史),gols do livro oficial da JSL; a tabela da RSSSF dá 27-22
 1980,4,Urawa Reds,18,7,6,5,24,20,20,,,RSSSF (jap80.html),
 1980,5,Kashiwa Reysol,18,8,3,7,32,28,19,,,RSSSF (jap80.html),
 1980,6,Tokyo Verdy,18,8,1,9,37,29,17,,,RSSSF (jap80.html),
@@ -149,8 +149,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,4,Cerezo Osaka,18,7,8,3,21,15,22,,,RSSSF (jap81.html),
 1981,5,JEF United Chiba,18,7,7,4,28,23,21,,,RSSSF (jap81.html),
 1981,6,Honda FC,18,5,4,9,23,28,14,,,RSSSF (jap81.html),
-1981,7,Kashiwa Reysol,18,5,3,10,23,27,13,,,RSSSF (jap81.html),
-1981,8,Sanfrecce Hiroshima,18,4,5,9,15,28,13,,,RSSSF (jap81.html),
+1981,7,Kashiwa Reysol,18,5,3,10,22,27,13,,,RSSSF (jap81.html); gols do livro oficial da JSL (日本サッカーリーグ全史),gols do livro oficial da JSL; a tabela da RSSSF dá 23-27
+1981,8,Sanfrecce Hiroshima,18,4,5,9,15,27,13,,,RSSSF (jap81.html); gols do livro oficial da JSL (日本サッカーリーグ全史),gols do livro oficial da JSL; a tabela da RSSSF dá 15-28
 1981,9,Nippon Steel Yawata,18,3,5,10,14,27,11,,rebaixado,RSSSF (jap81.html),
 1981,10,Júbilo Iwata,18,2,6,10,11,28,10,,rebaixado,RSSSF (jap81.html),
 1982,1,Urawa Reds,18,10,3,5,27,16,23,,campeao,RSSSF (jap82.html),
@@ -834,3 +834,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025,18,Yokohama FC,38,9,8,21,27,45,35,,rebaixado,J.League Data Site (tabela oficial: MEIJI YASUDA J1 LEAGUE),
 2025,19,Shonan Bellmare,38,8,8,22,36,63,32,,rebaixado,J.League Data Site (tabela oficial: MEIJI YASUDA J1 LEAGUE),
 2025,20,Albirex Niigata,38,4,12,22,36,67,24,,rebaixado,J.League Data Site (tabela oficial: MEIJI YASUDA J1 LEAGUE),
+2026,1,Vissel Kobe,18,9,6,3,27,21,35,2,campeao,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"1º do grupo WEST; números da fase regional (vitórias nos pênaltis: 2, derrotas nos pênaltis: 4; os empates são os jogos decididos nos pênaltis)"
+2026,2,Kashima Antlers,18,13,4,1,29,9,45,2,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"1º do grupo EAST; números da fase regional (vitórias nos pênaltis: 2, derrotas nos pênaltis: 2; os empates são os jogos decididos nos pênaltis)"
+2026,3,Cerezo Osaka,18,7,6,5,26,19,31,4,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"2º do grupo WEST; números da fase regional (vitórias nos pênaltis: 4, derrotas nos pênaltis: 2; os empates são os jogos decididos nos pênaltis)"
+2026,4,FC Tokyo,18,9,6,3,28,16,37,4,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"2º do grupo EAST; números da fase regional (vitórias nos pênaltis: 4, derrotas nos pênaltis: 2; os empates são os jogos decididos nos pênaltis)"
+2026,5,Machida Zelvia,18,8,8,2,23,19,37,5,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"3º do grupo EAST; números da fase regional (vitórias nos pênaltis: 5, derrotas nos pênaltis: 3; os empates são os jogos decididos nos pênaltis)"
+2026,6,Nagoya Grampus,18,8,5,5,31,28,31,2,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"3º do grupo WEST; números da fase regional (vitórias nos pênaltis: 2, derrotas nos pênaltis: 3; os empates são os jogos decididos nos pênaltis)"
+2026,7,Sanfrecce Hiroshima,18,8,4,6,29,21,30,2,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"4º do grupo WEST; números da fase regional (vitórias nos pênaltis: 2, derrotas nos pênaltis: 2; os empates são os jogos decididos nos pênaltis)"
+2026,8,Kawasaki Frontale,18,7,4,7,23,27,28,3,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"4º do grupo EAST; números da fase regional (vitórias nos pênaltis: 3, derrotas nos pênaltis: 1; os empates são os jogos decididos nos pênaltis)"
+2026,9,Gamba Osaka,18,5,8,5,26,22,28,5,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"5º do grupo WEST; números da fase regional (vitórias nos pênaltis: 5, derrotas nos pênaltis: 3; os empates são os jogos decididos nos pênaltis)"
+2026,10,Tokyo Verdy,18,7,4,7,19,25,28,3,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"5º do grupo EAST; números da fase regional (vitórias nos pênaltis: 3, derrotas nos pênaltis: 1; os empates são os jogos decididos nos pênaltis)"
+2026,11,Fagiano Okayama,18,6,6,6,24,25,26,2,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"6º do grupo WEST; números da fase regional (vitórias nos pênaltis: 2, derrotas nos pênaltis: 4; os empates são os jogos decididos nos pênaltis)"
+2026,12,Urawa Reds,18,7,4,7,25,18,25,0,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"6º do grupo EAST; números da fase regional (vitórias nos pênaltis: 0, derrotas nos pênaltis: 4; os empates são os jogos decididos nos pênaltis)"
+2026,13,Yokohama F. Marinos,18,6,2,10,28,29,20,0,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"7º do grupo EAST; números da fase regional (vitórias nos pênaltis: 0, derrotas nos pênaltis: 2; os empates são os jogos decididos nos pênaltis)"
+2026,14,Shimizu S-Pulse,18,4,8,6,19,21,24,4,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"7º do grupo WEST; números da fase regional (vitórias nos pênaltis: 4, derrotas nos pênaltis: 4; os empates são os jogos decididos nos pênaltis)"
+2026,15,Kashiwa Reysol,18,6,1,11,21,24,20,1,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"8º do grupo EAST; números da fase regional (vitórias nos pênaltis: 1, derrotas nos pênaltis: 0; os empates são os jogos decididos nos pênaltis)"
+2026,16,Kyoto Sanga,18,5,5,8,19,26,23,3,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"8º do grupo WEST; números da fase regional (vitórias nos pênaltis: 3, derrotas nos pênaltis: 2; os empates são os jogos decididos nos pênaltis)"
+2026,17,V-Varen Nagasaki,18,6,2,10,20,28,21,1,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"9º do grupo WEST; números da fase regional (vitórias nos pênaltis: 1, derrotas nos pênaltis: 1; os empates são os jogos decididos nos pênaltis)"
+2026,18,Mito Hollyhock,18,2,8,8,19,35,18,4,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"9º do grupo EAST; números da fase regional (vitórias nos pênaltis: 4, derrotas nos pênaltis: 4; os empates são os jogos decididos nos pênaltis)"
+2026,19,Avispa Fukuoka,18,3,8,7,17,27,21,4,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo WEST),"10º do grupo WEST; números da fase regional (vitórias nos pênaltis: 4, derrotas nos pênaltis: 4; os empates são os jogos decididos nos pênaltis)"
+2026,20,JEF United Chiba,18,3,3,12,18,31,12,0,,J.League Data Site (posição pelo playoff; números da tabela oficial do grupo EAST),"10º do grupo EAST; números da fase regional (vitórias nos pênaltis: 0, derrotas nos pênaltis: 3; os empates são os jogos decididos nos pênaltis)"

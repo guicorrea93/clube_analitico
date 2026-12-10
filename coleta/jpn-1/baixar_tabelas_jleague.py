@@ -7,6 +7,8 @@
 As colunas mudam com a época: "W 90W VW PKW L 90L VL PKL" (vitórias no tempo normal, na prorrogação e nos pênaltis,
 1993-1998), "W D L" com "VW" (1999-2002) ou só "W D L" (2003 em diante).
 
+2026: as tabelas dos dois grupos (EAST e WEST) do torneio especial do 1º semestre (ano "20261" do site).
+
 Saída: data/coleta/jpn-1/jleague/tabelas_<ano>.json = [{"torneio", "fonte", "colunas", "linhas": [[...], ...]}].
 Páginas brutas em data/cache/jleague-asia/tabelas/.
 
@@ -21,7 +23,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
-from baixar_jleague import BASE, CACHE, PASTA, _celula, pegar  # noqa: E402
+from baixar_jleague import BASE, CACHE, ESPECIAL, PASTA, _celula, pegar  # noqa: E402
 
 TAB = CACHE / "tabelas"
 
@@ -58,14 +60,16 @@ def _sem_cache(url: str, arq: Path) -> str:
 
 def ano(a: int) -> list[dict]:
     saida = []
-    comps = _opcoes(_sem_cache(f"{BASE}/SFRT01/competition?yearId={a}", TAB / f"comp_{a}.html.gz"))
+    codigo = ESPECIAL[a][0] if a in ESPECIAL else str(a)
+    comps = _opcoes(_sem_cache(f"{BASE}/SFRT01/competition?yearId={codigo}", TAB / f"comp_{codigo}.html.gz"))
     for cid, nome in comps:
         if not re.search(r"J1|J\.LEAGUE (Suntory|NICOS|Division 1)|J\.LEAGUE$|J\.LEAGUE (1st|2nd)|Suntory|NICOS", nome, re.I) \
                 or re.search(r"Cup|J2|J3|Play-?Off|Youth|Division 2", nome, re.I):
             continue
         secs = [v for v, _ in _opcoes(_sem_cache(f"{BASE}/SFRT01/competitionSection?competitionId={cid}", TAB / f"sec_{cid}.html.gz")) if v != "0"]
         sec = max(secs, key=int)
-        t = pegar(f"{BASE}/SFRT01/search?yearId={a}&competitionId={cid}&competitionSectionId={sec}", TAB / f"tab_{a}_{cid}_{sec}.html.gz")
+        t = pegar(f"{BASE}/SFRT01/search?yearId={codigo}&competitionId={cid}&competitionSectionId={sec}",
+                  TAB / f"tab_{codigo}_{cid}_{sec}.html.gz")
         cab, linhas = _tabela(t)
         saida.append({"torneio": nome, "fonte": f"SFRT01 {cid}/{sec}", "colunas": cab, "linhas": linhas})
     if a in (1999, 2000, 2001, 2002, 2003, 2004, 2015, 2016):
@@ -81,7 +85,7 @@ def ano(a: int) -> list[dict]:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    for a in [int(x) for x in sys.argv[1:]] or range(1993, 2026):
+    for a in [int(x) for x in sys.argv[1:]] or range(1993, 2027):
         tabs = ano(a)
         (PASTA / f"tabelas_{a}.json").write_text(json.dumps(tabs, ensure_ascii=False, indent=0), encoding="utf-8")
         print(a, [(t["torneio"], len(t["linhas"])) for t in tabs], flush=True)

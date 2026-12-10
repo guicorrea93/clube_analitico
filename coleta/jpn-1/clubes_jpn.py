@@ -59,6 +59,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Tokushima Vortis": ("Tokushima", "Tokushima"),
     "V-Varen Nagasaki": ("Nagasaki", "Nagasaki"),
     "Fagiano Okayama": ("Okayama", "Okayama"),
+    "Mito Hollyhock": ("Mito", "Ibaraki"),   # na J1 desde 2026 (o torneio especial do 1º semestre)
     "Nippon Steel Yawata": ("Kitakyushu", "Fukuoka"),
     "NKK": ("Kawasaki", "Kanagawa"),
     "Honda FC": ("Hamamatsu", "Shizuoka"),
@@ -126,6 +127,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(tokushima(vortis)?)$", "Tokushima Vortis"),
     (r"^v?varennagasaki$|^nagasaki$", "V-Varen Nagasaki"),
     (r"^(fagiano)?okayama$|^fagianookayama$", "Fagiano Okayama"),
+    (r"^mito(hollyhock)?$", "Mito Hollyhock"),
 ]
 
 

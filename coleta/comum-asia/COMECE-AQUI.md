@@ -49,7 +49,7 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
-| `jpn-1` Japonês | 60 (1965–2025) | 12.190 | 40 | 71d5006 (no GitHub) | sim |
+| `jpn-1` Japonês | 61 (1965–2026; 2026 não oficial) | 12.390 | 41 | revisão de 03/12 (no GitHub) | 2026 falta carregar |
 | `kor-1` Sul-Coreano | 43 (1983–2025) | 7.163 | 25 | e04507f (no GitHub) | sim |
 | `ksa-1` Saudita | 69 (1957/58–2025/26) | 5.965 | 43 | 204e7d6d (no GitHub) | sim |
 | `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | sem commit (espera o ok) | não |
@@ -196,8 +196,9 @@ dado; o `tabelas_publicadas.csv` fica com o número da RSSSF).
 
 **Decisões de escopo já conhecidas (perguntar antes da liga):**
 - **China:** o campeonato nacional desde 1951 ou só desde a Jia-A (1994)?
-- **Japão, 2026:** a J.League passou ao calendário europeu (2026/27) e jogou um torneio especial no 1º semestre de 2026
-  ("100 Year Vision League"): ver se conta como título antes de pôr 2026 no `jpn-1`.
+- **Japão, 2026:** decidido (D-53 B, 09/12): o torneio especial do 1º semestre de 2026 ("100 Year Vision League") está no
+  `jpn-1` como edição "2026" não oficial (`oficial` = "não"), com aviso e sem contar título; a J1 de 2026/27 entra quando
+  acabar, como edição "2026/27".
 - **Irã:** Takht Jamshid (1973-1978), Azadegan e IPL; os anos sem campeonato entram como edição sem campeão.
 - **Austrália:** o campeão é o da Grand Final (o oficial) e o 1º da fase de liga fica na observação? NSL (1977-2004)
   mais A-League?

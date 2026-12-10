@@ -40,8 +40,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "duas células possíveis; explicado na edição). A mesma fonte acima resolveria.",
         "1977 a 1979: os empates foram decididos nos pênaltis e a página não diz quem ganhou cada disputa.",
         "J1: a J.League não marca os gols de pênalti (ficam como 'normal') nem dá o nome de quem fez gol contra.",
-        "Artilheiro de 1986/87: a lista de campeões da Wikipédia dá 17 gols a Toshio Matsuura (NKK), a RSSSF dá 14; ficou o "
-        "da Wikipédia. Fonte que resolveria: o livro oficial da JSL.",
     ],
     "kor-1": [
         "23 jogos sem os autores dos gols (o boletim do portal não fecha com o placar; os autores que ele tem estão no "

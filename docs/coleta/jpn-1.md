@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/jpn-1/importar.py`. Pacote em `data/coleta/jpn-1/pacote/`.
 
-**Edições:** 60, uma por título, de 1965 a 2025, como na lista de campeões da RSSSF (`japchamp.html`, 60 títulos) e da
+**Edições:** 61, uma por título, de 1965 a 2025, como na lista de campeões da RSSSF (`japchamp.html`, 60 títulos) e da
 Wikipédia em inglês (List of Japanese football champions). Japan Soccer League (JSL, amadora: 1965 a 1984 em ano fechado,
 1985/86 a 1991/92 no calendário europeu) e J.League (J1, profissional, de 1993 em diante). Em 1992 não houve liga (só a
 Copa da J.League). Nos anos de dois turnos (1993-1995, 1997-2004, 2015 e 2016), o campeão é o vencedor da final entre os
@@ -21,7 +21,7 @@ Wikipédia em inglês (lista de campeões: campeão, vice e 3º, segunda fonte);
 `data/coleta/jpn-1/espn/`: conferência dos placares); ogol (calendário da J1, 1993-2025, para os escudos:
 `data/cache/ogol-jpn-1/`).
 
-**Clubes:** 40. Nome pelo qual o clube é conhecido hoje (o do ogol, quase sempre). Os clubes de empresa da JSL que viraram
+**Clubes:** 41. Nome pelo qual o clube é conhecido hoje (o do ogol, quase sempre). Os clubes de empresa da JSL que viraram
 clubes da J.League são o mesmo clube, como a J.League, os clubes e a lista de campeões da RSSSF contam: Toyo Industries/Mazda =
 Sanfrecce Hiroshima, Mitsubishi = Urawa Reds, Furukawa = JEF United Chiba, Hitachi = Kashiwa Reysol, Yanmar = Cerezo Osaka,
 Towa Estate/Fujita = Shonan Bellmare, Toyota = Nagoya Grampus, Fujitsu = Kawasaki Frontale, Nissan = Yokohama F. Marinos,
@@ -58,7 +58,7 @@ tabela oficial. Um jogo decidido fora de campo (2021, Urawa Reds x Shonan Bellma
 (menos 1988/89, que tem rodada e data); de 1977 a 1979 os empates eram decididos nos pênaltis e a página não diz quem
 ganhou cada disputa (os jogos ficam como empate; as vitórias e derrotas nos pênaltis de cada clube estão na classificação).
 
-**Resumo:** 12190 jogos, 27554 gols com autor, 31272 cartões.
+**Resumo:** 12390 jogos, 28086 gols com autor, 31790 cartões.
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
@@ -122,6 +122,7 @@ ganhou cada disputa (os jogos ficam como empate; as vitórias e derrotas nos pê
 | 2023 | 18 | 306 (306) | 777 | 777 | 1 / 0 | Vissel Kobe | J.League Data Site (tabela oficial: MEIJI YASUDA J1 LEAGUE) |
 | 2024 | 20 | 380 (380) | 1013 | 1013 | 1 / 0 | Vissel Kobe | J.League Data Site (tabela oficial: MEIJI YASUDA J1 LEAGUE) |
 | 2025 | 20 | 380 (380) | 911 | 911 | 1 / 0 | Kashima Antlers | J.League Data Site (tabela oficial: MEIJI YASUDA J1 LEAGUE) |
+| 2026 | 20 | 200 (200) | 532 | 532 | 2 / 0 | Vissel Kobe | playoff |
 
 ## Conferência e correções, edição a edição
 
@@ -593,3 +594,10 @@ ganhou cada disputa (os jogos ficam como empate; as vitórias e derrotas nos pê
 - ogol: 380 placares iguais.
 - Rebaixados: Yokohama FC, Shonan Bellmare, Albirex Niigata.
 - Artilheiro: Léo Ceará (Kashima Antlers), 21.
+
+### 2026
+
+- campeão Vissel Kobe e vice Kashima Antlers pelo playoff (Wikipédia ja, J1百年構想リーグ: os mesmos).
+- Formato: dois grupos regionais de 10 (turno e returno, empate decidido nos pênaltis: 3, 2 e 1 pontos) e playoff de ida e volta entre os clubes da mesma posição, que dá a classificação de 1 a 20.
+- torneio especial do 1º semestre de 2026, entre a J1 de 2025 e a de 2026/27 (a liga passou ao calendário europeu): edição não oficial, com aviso e sem contar título até a J.League dizer se conta (decisão D-53 do Guilherme); sem rebaixamento; a classificação vem do playoff, com os números da fase regional.
+- Artilheiro: Leo Ceara (Kashima Antlers), 10; Tanimura Kaina (Yokohama F. Marinos), 10; Yamagishi Yuya (Nagoya Grampus), 10.

@@ -6,11 +6,13 @@ Competições ("competition_frame_ids") baixadas:
 - 12: Championship (final entre os campeões dos turnos, 1993-2004);
 - 30: MEIJI YASUDA CHAMPIONSHIP (mata-mata do título de 2015 e 2016);
 - 13 e 28: J1/J2 Play Off e Play-Offs (repescagem entre J1 e J2/JFL: 1998, 2004-2008, 2018-2021).
+- 2026: só o torneio especial do 1º semestre (35: MEIJI YASUDA J1 100 YEAR VISION LEAGUE, no ano "2026 SPECIAL", código
+  20261 do site; decisão D-53 do Guilherme: entra com aviso, sem contar título).
 
 As páginas brutas ficam comprimidas em data/cache/jleague-asia/ (fora do git; rodar de novo não baixa outra vez).
 Cada ano vira data/coleta/jpn-1/jleague/lista_<ano>.json (a lista, uma linha por jogo, com o id do jogo).
 
-Uso: python coleta/jpn-1/baixar_jleague.py [ano ...] [--sem-jogos] [--reverso]
+Uso: python coleta/jpn-1/baixar_jleague.py [ano ...] [--sem-jogos] [--reverso]   (sem ano: 1993 a 2026)
 """
 from __future__ import annotations
 
@@ -31,6 +33,7 @@ CACHE = RAIZ / "data" / "cache" / "jleague-asia"
 PASTA = RAIZ / "data" / "coleta" / "jpn-1" / "jleague"
 BASE = "https://data.j-league.or.jp"
 FRAMES = {1: "J1", 12: "Championship", 30: "Championship", 13: "Playoff", 28: "Playoff"}
+ESPECIAL = {2026: ("20261", {35: "Especial"})}   # ano -> (código do ano no site, competições)
 ESPERA = 1.3
 
 _op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
@@ -85,8 +88,9 @@ def _celula(v: str) -> str:
 
 def lista(ano: int) -> list[dict]:
     jogos = []
-    for frame, tipo in FRAMES.items():
-        url = f"{BASE}/SFMS01/search?competition_years={ano}&competition_frame_ids={frame}"
+    codigo, frames = ESPECIAL.get(ano, (str(ano), FRAMES))
+    for frame, tipo in frames.items():
+        url = f"{BASE}/SFMS01/search?competition_years={codigo}&competition_frame_ids={frame}"
         t = pegar(url, CACHE / f"lista_{ano}_{frame}.html.gz")
         for linha in re.findall(r"<tr>\s*<td class=\"bl-non nowrap\">.*?</tr>", t, flags=re.S):
             cel = [_celula(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", linha, flags=re.S)]
@@ -103,11 +107,11 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     PASTA.mkdir(parents=True, exist_ok=True)
-    anos = [int(a) for a in args] or list(range(1993, 2026))
+    anos = [int(a) for a in args] or list(range(1993, 2027))
     for ano in (reversed(anos) if "--reverso" in sys.argv else anos):
         js = lista(ano)
         (PASTA / f"lista_{ano}.json").write_text(json.dumps(js, ensure_ascii=False, indent=0), encoding="utf-8")
-        print(ano, len(js), "jogos na lista", {k: sum(1 for j in js if j["tipo"] == k) for k in set(FRAMES.values())}, flush=True)
+        print(ano, len(js), "jogos na lista", {k: sum(1 for j in js if j["tipo"] == k) for k in {j["tipo"] for j in js}}, flush=True)
         if "--sem-jogos" in sys.argv:
             continue
         for j in (reversed(js) if "--reverso" in sys.argv else js):   # --reverso: outra fila, do fim para o começo

@@ -8,6 +8,12 @@ Wikipédia em inglês (List of Japanese football champions): 60 edições.
   da final entre os campeões dos turnos ("Championship"); em 2002 e 2003 o mesmo clube ganhou os dois turnos e não houve
   final; em 2015 e 2016 a final teve semifinal. Os turnos entram como fases; a repescagem contra a J2 (1998, 2004-2008,
   2018, 2019, 2022) fica de fora, como no Alemão (entra com a 2ª divisão).
+- 2026: o torneio especial do 1º semestre, entre a J1 de 2025 e a de 2026/27 (a liga passa ao calendário europeu): o
+  "Meiji Yasuda J1 100 Year Vision League" (J1百年構想リーグ), com os 20 clubes da J1 de 2026/27 em dois grupos regionais
+  (EAST e WEST, turno e returno; empate decidido nos pênaltis: 3 pontos na vitória no tempo normal, 2 na vitória nos
+  pênaltis, 1 na derrota nos pênaltis) e um playoff de ida e volta entre os clubes da mesma posição nos dois grupos, que
+  dá a classificação final de 1 a 20. Sem rebaixamento. Entra como edição não oficial (`oficial` = "não"), com aviso e
+  sem contar título, até a J.League dizer se conta (decisão D-53 do Guilherme, 09/12/2026; revisão JPN1-003).
 
 Pontos por vitória (a classificação vem sempre da tabela publicada):
 - JSL: 2 até 1976, 4 de 1977 a 1979 (empate decidido nos pênaltis: 2 para quem ganha, 1 para quem perde), 2 de 1980 a
@@ -29,7 +35,7 @@ class Edicao:
     temporada: str
     ano_inicio: int
     ano_fim: int
-    era: str            # "jsl" ou "j1"
+    era: str            # "jsl", "j1" ou "especial" (2026)
     pagina: int | None  # ano da página da RSSSF da JSL (jap<ano>.html)
     nome_oficial: str
 
@@ -53,4 +59,6 @@ def _j1() -> list[Edicao]:
     return eds
 
 
-EDICOES: list[Edicao] = _jsl() + _j1()
+ESPECIAL_2026 = Edicao("2026", 2026, 2026, "especial", None, "Meiji Yasuda J1 100 Year Vision League 2026")
+
+EDICOES: list[Edicao] = _jsl() + _j1() + [ESPECIAL_2026]

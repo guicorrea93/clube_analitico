@@ -6,11 +6,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Japonês | 60 (1965–2025) | 0 | 12190 | 27554 | 31272 | 40 | 57 / 3 | não | 71d50064 | 2 | [jpn-1](jpn-1.md) |
+| Campeonato Japonês | 61 (1965–2026) | 0 | 12390 | 28086 | 31790 | 41 | 58 / 3 | não | 71d50064 | 2 | [jpn-1](jpn-1.md) |
 | Campeonato Sul-Coreano | 43 (1983–2025) | 0 | 7163 | 17984 | 24627 | 25 | 37 / 6 | não | e04507f1 | 2 | [kor-1](kor-1.md) |
 | Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 5a88e4fb | 7 | [ksa-1](ksa-1.md) |
 | Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | acad6911 | 6 | [uae-1](uae-1.md) |
-| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | 7dd2abb3 | 8 | [irn-1](irn-1.md) |
+| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | b495999e | 8 | [irn-1](irn-1.md) |
 
 ## Pendências de todas as competições
 
@@ -18,7 +18,6 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **jpn-1:** 1966, 1971 e 1973: a tabela de confrontos da RSSSF não fecha com a tabela final por 1 a 4 gols num confronto (há duas células possíveis; explicado na edição). A mesma fonte acima resolveria.
 - **jpn-1:** 1977 a 1979: os empates foram decididos nos pênaltis e a página não diz quem ganhou cada disputa.
 - **jpn-1:** J1: a J.League não marca os gols de pênalti (ficam como 'normal') nem dá o nome de quem fez gol contra.
-- **jpn-1:** Artilheiro de 1986/87: a lista de campeões da Wikipédia dá 17 gols a Toshio Matsuura (NKK), a RSSSF dá 14; ficou o da Wikipédia. Fonte que resolveria: o livro oficial da JSL.
 - **kor-1:** 23 jogos sem os autores dos gols (o boletim do portal não fecha com o placar; os autores que ele tem estão no gols_texto). Fonte que resolveria: as páginas 'NNNN년 K리그의 경기 결과' da Wikipédia em coreano (têm os autores de cada jogo; serviram para 1987 e 1990).
 - **kor-1:** 197 estrangeiros de antes de 2013 com o nome romanizado do hangul (aproximação; a maioria só com cartões): sem nome em inglês no site oficial nem autor na RSSSF. Lista no relatório. Fonte que resolveria: a página de jogador do site da K League (não achei a chamada de dados) ou a Wikipédia em coreano.
 - **kor-1:** Coreanos: grafia oficial em inglês do site da K League para quem jogou de 2013 em diante, romanização revisada para os outros (Park Yun-gi, e não Park Yoon-ki, como a Wikipédia escreve). Uns poucos cortes de sílaba esquisitos vêm da grafia do próprio site ("Jeewong").

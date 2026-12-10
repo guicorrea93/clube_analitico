@@ -8,6 +8,8 @@
 - ARTILHEIRO_GOLS: gols do artilheiro corrigidos na lista da Wikipédia: {temporada: (gols, motivo)}.
 - EXPLICACOES: divergências e casos especiais de cada edição, já explicados (vão para a observação da edição e para o
   relatório): {temporada: texto}.
+- TABELA_JSL: números da classificação que vêm do livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês)
+  e não da tabela da RSSSF: {temporada: {clube: {coluna: valor}}}. O tabelas_publicadas.csv fica com a da RSSSF.
 """
 from __future__ import annotations
 
@@ -27,6 +29,21 @@ EXPLICACOES: dict[str, str] = {
             "United Chiba) do que a tabela final: um dos jogos entre os dois (Furukawa 0-0 Yanmar ou Yanmar 1-2 Furukawa) deveria "
             "ter um gol a mais de cada lado, sem mudar o resultado. Nenhuma fonte pública tem o placar; os jogos ficam como a "
             "RSSSF escreve e a classificação é a tabela final",
+    "1980": "a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais de cada lado num jogo entre a Fujita "
+            "(Shonan Bellmare) e o Furukawa (JEF United Chiba): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia "
+            "em japonês) dá 33-19 e 26-21, e a média de 2,92 gols por jogo (263 em 90) que ele publica só fecha assim. "
+            "Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro "
+            "(revisão de 03/12/2026, JPN1-001)",
+    "1981": "a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais do Hitachi (Kashiwa Reysol) contra a "
+            "Mazda (Sanfrecce Hiroshima): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 22-27 e "
+            "15-27, e a média de 2,38 gols por jogo (214 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o "
+            "placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, "
+            "JPN1-001)",
+}
+
+TABELA_JSL: dict[str, dict[str, dict[str, int]]] = {
+    "1980": {"Shonan Bellmare": {"gols_pro": 33, "gols_contra": 19}, "JEF United Chiba": {"gols_pro": 26, "gols_contra": 21}},
+    "1981": {"Kashiwa Reysol": {"gols_pro": 22}, "Sanfrecce Hiroshima": {"gols_contra": 27}},
 }
 
 AWD: dict[str, str] = {

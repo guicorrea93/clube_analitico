@@ -335,3 +335,26 @@ regionais aparecem em "na classificação sem jogar" (o pacote tem só a tabela 
 jogos); os 7 "clube com 2 jogos no mesmo dia" já existiam.
 
 **Ao agente 1:** recarregar `irn-1` (clube renomeado: "IrSotter" -> "Irsotter Noshahr"; cidade do Paykan: Qods).
+
+## Correções da revisão de 03/12 — bloco Japão (`jpn-1`) — 10/12/2026
+
+Plano: `docs/revisao/plano-coleta-asia.md`.
+
+- **JPN1-001:** a classificação de 1980 e 1981 usa os gols do livro oficial da JSL (日本サッカーリーグ全史, pela
+  Wikipédia ja): 1980 Shonan Bellmare 33-19 e JEF United Chiba 26-21; 1981 Kashiwa Reysol 22-27 e Sanfrecce Hiroshima
+  15-27 (`TABELA_JSL` e `EXPLICACOES` no `coleta/jpn-1/explicacoes.py`). Os jogos ficam como a RSSSF escreve (sem fonte
+  para o placar errado); o `tabelas_publicadas.csv` continua com a tabela da RSSSF.
+- **JPN1-003 (D-53 B):** edição nova "2026", o torneio especial do 1º semestre (Meiji Yasuda J1 100 Year Vision League),
+  com `oficial` = "não" e o aviso na observação. Coluna nova `oficial` no `edicoes.csv` do `jpn-1` (vazia nas outras
+  edições). 200 jogos do J.League Data Site (180 da fase regional, grupos EAST e WEST, e 20 do playoff) com autores,
+  cartões, árbitro e público; grupos conferidos com as tabelas oficiais (sem diferença). Fases novas: "Fase regional"
+  (grupos "EAST" e "WEST"), "Final", "Disputa do 3º lugar" ... "Disputa do 19º lugar" (ida e volta). Classificação de 1
+  a 20 pelo playoff (Vissel Kobe 1º, Kashima 2º, como a Wikipédia ja), com os números da fase regional; os jogos
+  decididos nos pênaltis contam como empate e a vitória nos pênaltis vai no `ajuste_pontos` (pontos 3, 2, 1 e 0, como
+  1977-1979). Artilheiros: Leo Ceara, Tanimura Kaina e Yamagishi Yuya, 10 gols. Clube novo: Mito Hollyhock.
+- **Sem id:** saiu da ficha a pendência do artilheiro de 1986/87 (JPN1-002 é "não é erro").
+
+Teste de carga OK (`jpn-1: 61 edições, 12390 jogos, 41 clubes novos`). Varreduras sem nenhum aviso.
+
+**Ao agente 1:** recarregar `jpn-1`. Edição "2026" não oficial: o painel não deve contar o título do Vissel Kobe (coluna
+`oficial`); a J1 de 2026/27 entra depois como "2026/27". Escudo novo: Mito Hollyhock.

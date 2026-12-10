@@ -4,10 +4,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 60, de 1965 a 2025; 0 sem jogos.
-- **Jogos:** 12190 (12190 com placar); **gols:** 34082; **gols com autor:** 27554 (81%); **cartões:** 31272.
-- **Clubes:** 40; **artilheiros:** 60 edições com artilheiro (69 linhas, com empates).
-- **Classificação final:** 60 edições; **tabelas publicadas guardadas para conferência:** 1038 linhas.
+- **Edições:** 61, de 1965 a 2026; 0 sem jogos.
+- **Jogos:** 12390 (12390 com placar); **gols:** 34614; **gols com autor:** 28086 (81%); **cartões:** 31790.
+- **Clubes:** 41; **artilheiros:** 61 edições com artilheiro (72 linhas, com empates).
+- **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 1058 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 71d50064.
 - **Observação da competição:** Japan Soccer League (JSL, amadora, 1965 a 1991/92) e J.League/J1 (1993 em diante); 1992 sem liga
 
@@ -26,6 +26,12 @@ Wikipédia em inglês (List of Japanese football champions): 60 edições.
   da final entre os campeões dos turnos ("Championship"); em 2002 e 2003 o mesmo clube ganhou os dois turnos e não houve
   final; em 2015 e 2016 a final teve semifinal. Os turnos entram como fases; a repescagem contra a J2 (1998, 2004-2008,
   2018, 2019, 2022) fica de fora, como no Alemão (entra com a 2ª divisão).
+- 2026: o torneio especial do 1º semestre, entre a J1 de 2025 e a de 2026/27 (a liga passa ao calendário europeu): o
+  "Meiji Yasuda J1 100 Year Vision League" (J1百年構想リーグ), com os 20 clubes da J1 de 2026/27 em dois grupos regionais
+  (EAST e WEST, turno e returno; empate decidido nos pênaltis: 3 pontos na vitória no tempo normal, 2 na vitória nos
+  pênaltis, 1 na derrota nos pênaltis) e um playoff de ida e volta entre os clubes da mesma posição nos dois grupos, que
+  dá a classificação final de 1 a 20. Sem rebaixamento. Entra como edição não oficial (`oficial` = "não"), com aviso e
+  sem contar título, até a J.League dizer se conta (decisão D-53 do Guilherme, 09/12/2026; revisão JPN1-003).
 
 Pontos por vitória (a classificação vem sempre da tabela publicada):
 - JSL: 2 até 1976, 4 de 1977 a 1979 (empate decidido nos pênaltis: 2 para quem ganha, 1 para quem perde), 2 de 1980 a
@@ -36,11 +42,11 @@ Pontos por vitória (a classificação vem sempre da tabela publicada):
   2003 em diante: 3, 1 e 0, sem prorrogação.
 ```
 
-**Edições:** 60, uma por título, de 1965 a 2025, como na lista de campeões da RSSSF (`japchamp.html`, 60 títulos) e da Wikipédia em inglês (List of Japanese football champions). Japan Soccer League (JSL, amadora: 1965 a 1984 em ano fechado, 1985/86 a 1991/92 no calendário europeu) e J.League (J1, profissional, de 1993 em diante). Em 1992 não houve liga (só a Copa da J.League). Nos anos de dois turnos (1993-1995, 1997-2004, 2015 e 2016), o campeão é o vencedor da final entre os campeões dos turnos (o campeão oficial); os turnos entram como fases.
+**Edições:** 61, uma por título, de 1965 a 2025, como na lista de campeões da RSSSF (`japchamp.html`, 60 títulos) e da Wikipédia em inglês (List of Japanese football champions). Japan Soccer League (JSL, amadora: 1965 a 1984 em ano fechado, 1985/86 a 1991/92 no calendário europeu) e J.League (J1, profissional, de 1993 em diante). Em 1992 não houve liga (só a Copa da J.League). Nos anos de dois turnos (1993-1995, 1997-2004, 2015 e 2016), o campeão é o vencedor da final entre os campeões dos turnos (o campeão oficial); os turnos entram como fases.
 
 **Fontes:** RSSSF (uma página por temporada da JSL, `jap65.html` a `jap92.html`, em `data/coleta/jpn-1/rsssf/`: tabela final, tabela de confrontos com todos os jogos, rodadas com data em 1988/89 e artilheiros); J.League Data Site (data.j-league.or.jp, o site oficial de dados da J.League, em inglês: lista de jogos de cada ano em `data/coleta/jpn-1/jleague/lista_<ano>.json`, página de cada jogo, com autores dos gols e minuto, cartões, árbitro, estádio e público, no cache `data/cache/jleague-asia/`, e as tabelas oficiais de cada turno e anual em `tabelas_<ano>.json`); Wikipédia em inglês (lista de campeões: campeão, vice e 3º, segunda fonte); ESPN (liga `jpn.1`, 2006 em diante, `data/coleta/jpn-1/espn/`: conferência dos placares); ogol (calendário da J1, 1993-2025, para os escudos: `data/cache/ogol-jpn-1/`).
 
-**Clubes:** 40. Nome pelo qual o clube é conhecido hoje (o do ogol, quase sempre). Os clubes de empresa da JSL que viraram clubes da J.League são o mesmo clube, como a J.League, os clubes e a lista de campeões da RSSSF contam: Toyo Industries/Mazda = Sanfrecce Hiroshima, Mitsubishi = Urawa Reds, Furukawa = JEF United Chiba, Hitachi = Kashiwa Reysol, Yanmar = Cerezo Osaka, Towa Estate/Fujita = Shonan Bellmare, Toyota = Nagoya Grampus, Fujitsu = Kawasaki Frontale, Nissan = Yokohama F. Marinos, Yomiuri = Tokyo Verdy, Sumitomo = Kashima Antlers, All Nippon Airways = Yokohama Flügels, Matsushita = Gamba Osaka, Yamaha = Júbilo Iwata, Toshiba = Consadole Sapporo. O Yokohama Flügels (fechado em 1998, fundido ao Marinos) é um clube separado do Yokohama F. Marinos. Os nomes de cada fonte estão no `nomes_fonte` do `clubes.csv` (regras em `coleta/jpn-1/clubes_jpn.py`).
+**Clubes:** 41. Nome pelo qual o clube é conhecido hoje (o do ogol, quase sempre). Os clubes de empresa da JSL que viraram clubes da J.League são o mesmo clube, como a J.League, os clubes e a lista de campeões da RSSSF contam: Toyo Industries/Mazda = Sanfrecce Hiroshima, Mitsubishi = Urawa Reds, Furukawa = JEF United Chiba, Hitachi = Kashiwa Reysol, Yanmar = Cerezo Osaka, Towa Estate/Fujita = Shonan Bellmare, Toyota = Nagoya Grampus, Fujitsu = Kawasaki Frontale, Nissan = Yokohama F. Marinos, Yomiuri = Tokyo Verdy, Sumitomo = Kashima Antlers, All Nippon Airways = Yokohama Flügels, Matsushita = Gamba Osaka, Yamaha = Júbilo Iwata, Toshiba = Consadole Sapporo. O Yokohama Flügels (fechado em 1998, fundido ao Marinos) é um clube separado do Yokohama F. Marinos. Os nomes de cada fonte estão no `nomes_fonte` do `clubes.csv` (regras em `coleta/jpn-1/clubes_jpn.py`).
 
 **Regras:** placar oficial, com a prorrogação. De 1993 a 1998 não havia empate: prorrogação com gol de ouro e, empatado, pênaltis (`penaltis_mandante`/`penaltis_visitante`); de 1999 a 2002, prorrogação com gol de ouro e empate se ela terminasse sem gol. Pontos por vitória: JSL 2 (1965-1976 e 1980-1987/88), 4 (1977-1979, com 2 para a vitória nos pênaltis e 1 para a derrota nos pênaltis) e 3 (1988/89 em diante); J1 sem pontos em 1993-1994 (ordem por vitórias), 3 por vitória (também nos pênaltis) e 1 pela derrota nos pênaltis em 1995-1996, 3/2/1 (tempo normal, prorrogação, pênaltis) em 1997-1998, 3/2/1 (tempo normal, prorrogação, empate) em 1999-2002, 3/1/0 de 2003 em diante. A classificação final é a tabela oficial (J1: J.League; JSL: RSSSF); nos anos de turnos, a tabela anual oficial (1999-2004, 2015, 2016) ou a soma das tabelas dos turnos (1993-1998), com o campeão e o vice da final em 1º e 2º. Rebaixado: o clube que não está na edição seguinte (fora os que fecharam: Eidai Industries em 1976, Yokohama Flügels em 1998) e, na J1, o marcado "J2" na tabela oficial. Em 1991/92 ninguém caiu: a JSL acabou e os clubes foram para a J.League ou para a nova JFL. Gol contra: a J.League escreve "Own-Goal" sem o nome do jogador (`jogador` vazio, `tipo` `contra`). A J.League não marca os gols de pênalti (ficam como `normal`). Artilheiro: o da lista de campeões da Wikipédia em inglês (a contagem oficial), conferido com a RSSSF (JSL) e com a soma dos gols da J.League (J1).
 
@@ -48,7 +54,7 @@ Pontos por vitória (a classificação vem sempre da tabela publicada):
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 57.
+- **Edições em que todas as tabelas fecham com os jogos:** 58.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1966, 1971, 1973.
 - **Edições sem tabela para conferir** (0): nenhuma.
 - **Edições com menos jogos que o esperado:** nenhuma.
@@ -65,7 +71,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 9 | 2142 | 88% | 88% | 87% | 88% | 0% | 88% | 91% | 2.9 |
 | 2000s | 10 | 2736 | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 4.1 |
 | 2010s | 10 | 3066 | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 2.9 |
-| 2020s | 6 | 2058 | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 2.4 |
+| 2020s | 7 | 2258 | 100% | 100% | 99% | 100% | 0% | 100% | 100% | 2.5 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -86,7 +92,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005 a 2020: 18 clubes
 - 2021: 20 clubes
 - 2022 a 2023: 18 clubes
-- 2024 a 2025: 20 clubes
+- 2024 a 2026: 20 clubes
 
 **Pontos por vitória:**
 
@@ -95,7 +101,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1980 a 1987/88: 2
 - 1988/89 a 1991/92: 3
 - 1993 a 1994: 
-- 1995 a 2025: 3
+- 1995 a 2026: 3
 
 **Nome oficial:**
 
@@ -104,6 +110,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993 a 1998: J.League <ano>
 - 1999 a 2014: J.League Division 1 <ano>
 - 2015 a 2025: J1 League <ano>
+- 2026: Meiji Yasuda J1 100 Year Vision League <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -125,6 +132,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: pontos corridos, 20 clubes, turno e returno
 - 2022 a 2023: pontos corridos, 18 clubes, turno e returno
 - 2024 a 2025: pontos corridos, 20 clubes, turno e returno
+- 2026: dois grupos regionais de 10 (turno e returno, empate decidido nos pênaltis: 3, 2 e 1 pontos) e playoff de ida e volta entre os clubes da mesma posição, que dá a classificação de 1 a 20
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -141,10 +149,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004: 1º turno (liga); 2º turno (liga); Final (mata_mata, ida_volta)
 - 2015: 1º turno (liga); 2º turno (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 2016: 1º turno (liga); 2º turno (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
+- 2026: Fase regional (grupos, 2 grupos); Final (mata_mata, ida_volta); Disputa do 3º lugar (mata_mata, ida_volta); Disputa do 5º lugar (mata_mata, ida_volta); Disputa do 7º lugar (mata_mata, ida_volta); Disputa do 9º lugar (mata_mata, ida_volta); Disputa do 11º lugar (mata_mata, ida_volta); Disputa do 13º lugar (mata_mata, ida_volta); Disputa do 15º lugar (mata_mata, ida_volta); Disputa do 17º lugar (mata_mata, ida_volta); Disputa do 19º lugar (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- J.League Data Site: 28 edições
+- J.League Data Site: 29 edições
 - RSSSF: 27 edições
 - soma das tabelas oficiais dos dois turnos: 5 edições
 
@@ -156,6 +165,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977: empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate
 - 1978: empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate
 - 1979: empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate
+- 1980: a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais de cada lado num jogo entre a Fujita (Shonan Bellmare) e o Furukawa (JEF United Chiba): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 33-19 e 26-21, e a média de 2,92 gols por jogo (263 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, JPN1-001)
+- 1981: a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais do Hitachi (Kashiwa Reysol) contra a Mazda (Sanfrecce Hiroshima): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 22-27 e 15-27, e a média de 2,38 gols por jogo (214 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, JPN1-001)
 - 1988/89: rodada e data dos 132 jogos pela lista de rodadas da página; mando invertido na lista de rodadas, vale o da tabela de confrontos (que fecha com a tabela final): Yomiuri Nippon 2-0 Honda (rodada 9): na tabela de confrontos o mandante é o Honda FC
 - 2004: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2005: fora do pacote: 2 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
@@ -165,6 +176,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018: fora do pacote: 3 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2019: fora do pacote: 4 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
 - 2022: fora do pacote: 4 jogo(s) da repescagem J1/J2 (entram com a 2ª divisão)
+- 2026: torneio especial do 1º semestre de 2026, entre a J1 de 2025 e a de 2026/27 (a liga passou ao calendário europeu): edição não oficial, com aviso e sem contar título até a J.League dizer se conta (decisão D-53 do Guilherme); sem rebaixamento; a classificação vem do playoff, com os números da fase regional
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -179,10 +191,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Júbilo Iwata: 4
 - Kawasaki Frontale: 4
 - Shonan Bellmare: 3
+- Vissel Kobe: 3
 - Kashiwa Reysol: 2
 - JEF United Chiba: 2
 - Gamba Osaka: 2
-- Vissel Kobe: 2
 - Nagoya Grampus: 1
 
 **Campeão e vice de cada edição:**
@@ -249,6 +261,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023 | Vissel Kobe | Yokohama F. Marinos |
 | 2024 | Vissel Kobe | Sanfrecce Hiroshima |
 | 2025 | Kashima Antlers | Kashiwa Reysol |
+| 2026 | Vissel Kobe | Kashima Antlers |
 
 **Rebaixados marcados na classificação:** 90 em 43 edições (só onde a tabela publicada marca a queda); quem mais caiu: Shonan Bellmare (6), Júbilo Iwata (5), Kashiwa Reysol (5), Consadole Sapporo (5), Sanfrecce Hiroshima (4).
 
@@ -281,16 +294,35 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979: Nippon Steel Yawata +2
 - 1979: NKK +1
 - 1979: Yokohama F. Marinos +2
+- 2026: Vissel Kobe +2
+- 2026: Kashima Antlers +2
+- 2026: Cerezo Osaka +4
+- 2026: FC Tokyo +4
+- 2026: Machida Zelvia +5
+- 2026: Nagoya Grampus +2
+- 2026: Sanfrecce Hiroshima +2
+- 2026: Kawasaki Frontale +3
+- 2026: Gamba Osaka +5
+- 2026: Tokyo Verdy +3
+- 2026: Fagiano Okayama +2
+- 2026: Shimizu S-Pulse +4
+- 2026: Kashiwa Reysol +1
+- 2026: Kyoto Sanga +3
+- 2026: V-Varen Nagasaki +1
+- 2026: Mito Hollyhock +4
+- 2026: Avispa Fukuoka +4
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/jpn-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
 
 - **1966:** a tabela de confrontos da RSSSF dá 4 gols a menos ao Yawata (Nippon Steel Yawata) contra o Hitachi (Kashiwa Reysol) do que a tabela final (33-16 e 24-28, iguais na Wikipédia em japonês, que cita o livro oficial da JSL): um dos dois jogos entre eles (Yawata 2-1 Hitachi ou Hitachi 1-2 Yawata) deveria ter 4 gols a mais do Yawata, sem mudar o vencedor. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação é a tabela final
 - **1971:** a tabela de confrontos da RSSSF tem 2 gols a menos que a tabela final: um do Furukawa (JEF United Chiba) e um do Nippon Kokan (NKK), sofridos pelo Yanmar (Cerezo Osaka) e pelo Hitachi (Kashiwa Reysol), um cada. Há dois jeitos de encaixar (Furukawa x Yanmar e Nippon Kokan x Hitachi, ou Furukawa x Hitachi e Nippon Kokan x Yanmar), sem mudar vencedor; nenhuma fonte pública tem o placar. Os jogos ficam como a RSSSF escreve e a classificação é a tabela final
 - **1973:** a tabela de confrontos da RSSSF tem 1 gol a menos para o Yanmar (Cerezo Osaka) e 1 a menos para o Furukawa (JEF United Chiba) do que a tabela final: um dos jogos entre os dois (Furukawa 0-0 Yanmar ou Yanmar 1-2 Furukawa) deveria ter um gol a mais de cada lado, sem mudar o resultado. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação é a tabela final
+- **1980:** a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais de cada lado num jogo entre a Fujita (Shonan Bellmare) e o Furukawa (JEF United Chiba): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 33-19 e 26-21, e a média de 2,92 gols por jogo (263 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, JPN1-001)
+- **1981:** a tabela da RSSSF (igual à soma da tabela de confrontos) tem 1 gol a mais do Hitachi (Kashiwa Reysol) contra a Mazda (Sanfrecce Hiroshima): o livro oficial da JSL (日本サッカーリーグ全史, pela Wikipédia em japonês) dá 22-27 e 15-27, e a média de 2,38 gols por jogo (214 em 90) que ele publica só fecha assim. Nenhuma fonte pública tem o placar; os jogos ficam como a RSSSF escreve e a classificação usa os gols do livro (revisão de 03/12/2026, JPN1-001)
 
 ### Jogos decididos fora de campo (placar oficial; o de campo no gols_texto) (`AWD`, 1)
 
@@ -339,7 +371,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição). A chave é o nome em 
 - 1966, 1971 e 1973: a tabela de confrontos da RSSSF não fecha com a tabela final por 1 a 4 gols num confronto (há duas células possíveis; explicado na edição). A mesma fonte acima resolveria.
 - 1977 a 1979: os empates foram decididos nos pênaltis e a página não diz quem ganhou cada disputa.
 - J1: a J.League não marca os gols de pênalti (ficam como 'normal') nem dá o nome de quem fez gol contra.
-- Artilheiro de 1986/87: a lista de campeões da Wikipédia dá 17 gols a Toshio Matsuura (NKK), a RSSSF dá 14; ficou o da Wikipédia. Fonte que resolveria: o livro oficial da JSL.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jpn-1.md`):
 
