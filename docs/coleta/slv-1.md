@@ -8,7 +8,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 **Fontes:** RSSSF (`data/coleta/slv-1/rsssf/`: a lista de campeões, a página de tabelas finais e as páginas das temporadas, casadas pelo título) e ESPN (liga `slv.1`).
 
-**Clubes:** nomes e identidades no começo de `coleta/slv-1/clubes_slv.py`. Homônimos de clubes de outros países levam o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador, España de El Salvador, Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de Zacatecoluca, Independiente de San Vicente, Alianza, Leones, Once Deportivo, San Luis, Santa Clara e Tiburones "de El Salvador".
+**Clubes:** nomes e identidades no começo de `coleta/slv-1/clubes_slv.py`. Homônimos de clubes de outros países levam o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador, España de El Salvador, Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de Zacatecoluca, Independiente de San Vicente, Ferrocarril de Santa Ana, Alianza, Leones, Once Deportivo, San Luis, Santa Clara e Tiburones "de El Salvador". O Hércules de 2025 (vaga do Once Deportivo) é o "CD Hércules", outro clube que o campeão de 1927 a 1929/30 (D-29 g).
 
 **Pontos:** 2 ou 3 por vitória conforme a tabela publicada de cada temporada.
 
@@ -70,7 +70,7 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 | 1995/96 | 10 | 0 (0) | 0 | 0 | 0 / 0 | FAS | RSSSF (elsal96) |
 | 1996/97 | 10 | 193 (193) | 602 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal97 + jogos da fase final) |
 | 1997/98 | 10 | 132 (132) | 360 | 0 | 3 / 0 | Luis Ángel Firpo | RSSSF (elsal98 + jogos da fase final) |
-| 1998/99 | 10 | 95 (95) | 245 | 3 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal99 + jogos da fase final) |
+| 1998/99 | 10 | 95 (95) | 245 | 2 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal99 + jogos da fase final) |
 | 1999 Apertura | 10 | 95 (95) | 216 | 6 | 1 / 0 | Águila | RSSSF (elsal00 + jogos da fase final) |
 | 2000 Clausura | 10 | 95 (95) | 249 | 12 | 1 / 0 | Luis Ángel Firpo | RSSSF (elsal00 + jogos da fase final) |
 | 2000 Apertura | 10 | 96 (95) | 306 | 5 | 1 / 0 | Águila | RSSSF (elsal01 + jogos da fase final) |
@@ -79,8 +79,8 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 | 2002 Clausura | 10 | 96 (96) | 285 | 4 | 0 / 1 | FAS | RSSSF (elsal02 + jogos da fase final) |
 | 2002 Apertura | 10 | 96 (96) | 252 | 4 | 1 / 0 | FAS | RSSSF (elsal03 + jogos da fase final) |
 | 2003 Clausura | 10 | 95 (95) | 258 | 7 | 1 / 0 | San Salvador FC | RSSSF (elsal03 + jogos da fase final) |
-| 2003 Apertura | 10 | 96 (96) | 257 | 7 | 1 / 0 | FAS | RSSSF (elsal04 + jogos da fase final) |
-| 2004 Clausura | 10 | 95 (95) | 257 | 0 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal04 + jogos da fase final) |
+| 2003 Apertura | 10 | 96 (96) | 257 | 11 | 1 / 0 | FAS | RSSSF (elsal04 + jogos da fase final) |
+| 2004 Clausura | 10 | 95 (95) | 257 | 2 | 1 / 0 | Alianza de El Salvador | RSSSF (elsal04 + jogos da fase final) |
 | 2004 Apertura | 10 | 96 (96) | 239 | 14 | 1 / 0 | FAS | RSSSF (elsal05 + jogos da fase final) |
 | 2005 Clausura | 10 | 95 (95) | 259 | 15 | 1 / 0 | FAS | RSSSF (elsal05 + jogos da fase final) |
 | 2005 Apertura | 10 | 95 (95) | 241 | 59 | 1 / 0 | Vista Hermosa | RSSSF (elsal06 + jogos da fase final) |

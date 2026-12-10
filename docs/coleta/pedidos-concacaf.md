@@ -717,3 +717,39 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: El Salvador, Honduras, Panamá, México, EUA, Canadá; o CL4-006
    do Suriname (baixo) no fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco de El Salvador (`slv-1`) — 10/12/2026
+
+1. **O que foi feito:** os 5 ids de El Salvador que sobraram (SLV1-007 a 011); os outros 6 do bloco já estavam feitos
+   (SLV1-001 a 006).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `slv-1` 111 edições, 6.026 jogos, 73 clubes (+1: CD Hércules), OK; conferência: 0 clubes fora da
+   classificação (as 17 linhas de tabela não lidas já estavam no pacote anterior). Gols: 2.796 (eram 2.791: jogos cujos
+   autores agora fecham com o placar). Varreduras do revisor nas 13 ligas: 826 achados (eram 827; sai o "'Grupo Grupo'").
+4. **Pedidos ao banco e ao painel:**
+   - recarregar `slv-1`;
+   - **CD Hércules** (D-29 g): clube novo, o de 2025 e 2026; o "Hércules de El Salvador" fica só com 1927 a 1929/30 e o
+     escudo de 1904 (o `clubes.csv` do CD Hércules traz o nome da ESPN "C.D. Hércules" e o do ogol);
+   - **Ferrocarril -> Ferrocarril de Santa Ana** (nome de exibição);
+   - **escudos (SLV1-011):** os calendários do ogol dos Aperturas de 1998 a 2026 (o ogol põe o Clausura em outra
+     competição) estão em `data/cache/ogol-slv-1/` e o `clubes.csv` traz "ogol:<nome>:<anos>" de 29 clubes. Os clubes
+     antigos (Once Municipal, Juventud Olímpica, ADET, Vista Hermosa, Sonsonate FC, San Salvador FC, Atlante, Santa Anita,
+     Once Lobos, Quequeisque...) ficam para a Wikipédia es no `baixar_escudos.py` (PAGINAS), que é do agente 1.
+5. **Ids corrigidos:**
+   - **SLV1-007:** sem os autores "Estadio Juan Torres (Usulutan" (estádio numa linha própria, elsal99), "... penalties:"
+     (a lista da disputa de pênaltis, elsal99 e elsal09: Mauricio Do Santos e Manuel Martínez com o nome certo), "2nd half"
+     (elsal03: o 3º gol do William Reyes, de pênalti, sem minuto) e "Victor Vel?uez" (a ESPN traz assim; vira "Victor
+     Velasquez", como nos outros jogos dela).
+   - **SLV1-008:** 2022 Apertura com os grupos "A" e "B" (eram "Grupo A" e "Grupo B").
+   - **SLV1-009 (D-29 g):** o Hércules de 2025 é o "CD Hércules", separado do campeão de 1927 a 1929/30.
+   - **SLV1-010:** "Ferrocarril de Santa Ana" (1938 a 1950/51).
+   - **SLV1-011:** a parte da coleta (calendários e nomes do ogol); o resto é do agente 1 (item 4). O `baixar_ogol.py` aceita
+     o menu `name="id_edicao"`; o `nomes_ogol.py` casa "CD Vencedor" (El Vencedor), "Inter Santa Tecla" (Inter FA) e
+     "Platense Municipal" (Platense de Zacatecoluca), conferidos com os clubes do pacote nos mesmos anos. "Inca Aruba" é do
+     Apertura 2026, ainda em andamento.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **SLV1-007:** "Victor Velasquez" sem acento (o revisor sugeria "Velásquez"): é como a ESPN escreve os outros gols dele.
+7. **O que falta:** o bloco de cada liga, na ordem do plano: Honduras, Panamá, México, EUA, Canadá; o CL4-006 do Suriname
+   (baixo) no fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

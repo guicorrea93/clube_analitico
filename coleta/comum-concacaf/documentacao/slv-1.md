@@ -5,8 +5,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 111, de 1926 a 2026 Clausura; 52 sem jogos.
-- **Jogos:** 6026 (6015 com placar); **gols:** 15505; **gols com autor:** 2791 (18%); **cartões:** 0.
-- **Clubes:** 72; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Jogos:** 6026 (6015 com placar); **gols:** 15505; **gols com autor:** 2796 (18%); **cartões:** 0.
+- **Clubes:** 73; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 111 edições; **tabelas publicadas guardadas para conferência:** 1209 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** Primera División de El Salvador de 1926 ao Clausura 2026, uma edição por título, como a lista da RSSSF (110 títulos): de 1926 a 1946 o campeonato nacional entre os campeões das zonas (final ou quadrangular); um campeão por temporada de 1948/49 a 1998/99; Apertura e Clausura de 1999/00 em diante (Clausura 2023 sem campeão). Até 1995/96 só as tabelas e as finais. Ficam fora 1924-25 (não oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45) e a Copa Pilsener 1998/99.
@@ -36,7 +36,7 @@ tabelas quando o trecho tem menos de 90% dos jogos.
 
 **Fontes:** RSSSF (`data/coleta/slv-1/rsssf/`: a lista de campeões, a página de tabelas finais e as páginas das temporadas, casadas pelo título) e ESPN (liga `slv.1`).
 
-**Clubes:** nomes e identidades no começo de `coleta/slv-1/clubes_slv.py`. Homônimos de clubes de outros países levam o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador, España de El Salvador, Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de Zacatecoluca, Independiente de San Vicente, Alianza, Leones, Once Deportivo, San Luis, Santa Clara e Tiburones "de El Salvador".
+**Clubes:** nomes e identidades no começo de `coleta/slv-1/clubes_slv.py`. Homônimos de clubes de outros países levam o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador, España de El Salvador, Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de Zacatecoluca, Independiente de San Vicente, Ferrocarril de Santa Ana, Alianza, Leones, Once Deportivo, San Luis, Santa Clara e Tiburones "de El Salvador". O Hércules de 2025 (vaga do Once Deportivo) é o "CD Hércules", outro clube que o campeão de 1927 a 1929/30 (D-29 g).
 
 ## 3. Conferência
 
@@ -357,7 +357,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1937 | CD 33 | Alacranes |
 | 1938 | CD 33 | Maya |
 | 1942 | Quequeisque | Juventud Olímpica |
-| 1943 | Quequeisque | Ferrocarril |
+| 1943 | Quequeisque | Ferrocarril de Santa Ana |
 | 1946 | Libertad de El Salvador | Once Municipal |
 | 1948/49 | Once Municipal | Libertad de El Salvador |
 | 1950/51 | Dragón | FAS |
@@ -527,10 +527,11 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 24/
   em diante); Once Municipal, Once Lobos e Once Deportivo; Juventud Olímpica, Santa Anita e Juventud Independiente;
   Quequeisque (Nueva San Salvador, até 1965) e Santa Tecla FC (2007);
 - vaga comprada: Inter FA (comprou a vaga do Dragón em 2025) e Hércules (ficou com a vaga do Once Deportivo em 2025) entram
-  como clubes próprios; o Hércules de 2025 é tratado como o histórico Hércules renascido (campeão de 1927 a 1929/30);
+  como clubes próprios; o Hércules de 2025 ("CD Hércules") é outro clube que o histórico Hércules campeão de 1927 a 1929/30
+  ("Hércules de El Salvador"): D-29 g (09/12/2026), pela regra do plano (compra de vaga = outro clube);
 - Tapachulteca (1975): clube mexicano de Tapachula que jogou a liga salvadorenha naquele ano;
 - homônimo de clube do banco ou de outro pacote leva o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador,
-  España de El Salvador, Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de
+  España de El Salvador, Ferrocarril de Santa Ana (o Ferro Carril do bra-rs-1), Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de
   Zacatecoluca, Independiente de San Vicente, Alianza de El Salvador, Leones de El Salvador, Once Deportivo de El
   Salvador, San Luis de El Salvador, Santa Clara de El Salvador, Tiburones de El Salvador (conferido com o teste de carga).
 
@@ -585,7 +586,7 @@ Código em `coleta/slv-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol não é usado em El Salvador). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/slv-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/slv-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-slv-1/`.
 - Pacote: `data/coleta/slv-1/pacote/`; relatório: `docs/coleta/slv-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

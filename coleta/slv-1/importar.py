@@ -26,6 +26,7 @@ from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, VICES_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes, vices  # noqa: E402
 import classificacao_comum  # noqa: E402
+import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
@@ -401,6 +402,8 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # nomes do ogol (escudos; revisão de 03/12, CL4-035 e SLV1-011): só quando há calendários em data/cache/ogol-slv-1/
+    nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
     for c in sorted(usados):
         cid, prov, pais_c = CLUBES[c]
         partes = []
@@ -517,7 +520,9 @@ def relatorio(eds: list[dict]) -> None:
               "**Clubes:** nomes e identidades no começo de `coleta/slv-1/clubes_slv.py`. Homônimos de clubes de outros países "
               "levam o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador, España de El Salvador, Atlante de "
               "El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de Zacatecoluca, Independiente de "
-              "San Vicente, Alianza, Leones, Once Deportivo, San Luis, Santa Clara e Tiburones \"de El Salvador\".", "",
+              "San Vicente, Ferrocarril de Santa Ana, Alianza, Leones, Once Deportivo, San Luis, Santa Clara e Tiburones \"de El "
+              "Salvador\". O Hércules de 2025 (vaga do Once Deportivo) é o \"CD Hércules\", outro clube que o campeão de 1927 a "
+              "1929/30 (D-29 g).", "",
               "**Pontos:** 2 ou 3 por vitória conforme a tabela publicada de cada temporada.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",
               "|---|---|---|---|---|---|---|---|"]

@@ -25,7 +25,9 @@ def publico(texto: str) -> int | None:
 
 
 def eh_autores(texto: str) -> bool:
-    return not re.match(r"^\s*(ref\.?|referee|árbitro)\b", texto, re.I) and not re.search(r"tickets|attendance", texto, re.I)
+    # "[Estadio Juan Torres (Usulutan)]" numa linha própria (elsal99, SLV1-007): o estádio, não os autores
+    return (not re.match(r"^\s*\[?\s*(ref\.?|referee|árbitro|estadio|stadium)\b", texto, re.I)
+            and not re.search(r"tickets|attendance", texto, re.I))
 
 
 def _partes(lado: str) -> list[str]:
@@ -52,6 +54,13 @@ def _lado(lado: str) -> list[dict] | None:
         item = item.strip(" .;")
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
+        # "William Reyes 6, 15, 2nd half (pen)" (elsal03, SLV1-007): outro gol do mesmo jogador, sem o minuto
+        if (mh := re.fullmatch(r"(1st|2nd) half( \(pen\))?", item, re.I)) and ultimo:
+            g = dict(ultimo)
+            g["minuto"], g["acrescimo"] = None, None
+            g["tipo"] = "penalti" if mh.group(2) else ultimo["tipo"]
+            gols.append(g)
+            continue
         if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(ms.group(1))
@@ -105,7 +114,9 @@ def _minuto(s: str) -> tuple[int | None, int | None]:
 def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], list[dict]] | None:
     if gm is None or gv is None or not texto or not eh_autores(texto):
         return None
-    t = texto.strip()
+    # a lista da disputa de pênaltis logo depois dos autores ("...; Mauricio Do Santos 12] [penalties: Firpo: ...", elsal99 e
+    # elsal09, SLV1-007): fica de fora
+    t = re.split(r"\]?\s*\[?\s*\bpenalties\s*:", texto, maxsplit=1, flags=re.I)[0].strip()
     if re.search(r"\]\s*\[", t):
         casa, fora = re.split(r"\]\s*\[", t, maxsplit=1)
     elif ";" in t:

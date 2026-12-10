@@ -1,7 +1,6 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1998-99-0093,FAS,Estadio Juan Torres (Usulutan,,,normal,RSSSF
 1998-99-0095,FAS,Jorge Wagner,54,,penalti,RSSSF
-1998-99-0095,Luis Ángel Firpo,Mauricio Do Santos 12 penalties:,,,normal,RSSSF
+1998-99-0095,Luis Ángel Firpo,Mauricio Do Santos,12,,normal,RSSSF
 1999-apertura-0092,Águila,Marcio Sampaio,35,,normal,RSSSF
 1999-apertura-0092,Águila,Roberto Hernandez,55,,normal,RSSSF
 1999-apertura-0092,Águila,Hector Baloyes,58,,normal,RSSSF
@@ -34,7 +33,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-clausura-0096,FAS,Alejandro la Cruz,55,,normal,RSSSF
 2002-apertura-0096,FAS,William Reyes,6,,normal,RSSSF
 2002-apertura-0096,FAS,William Reyes,15,,normal,RSSSF
-2002-apertura-0096,FAS,2nd half,,,penalti,RSSSF
+2002-apertura-0096,FAS,William Reyes,,,penalti,RSSSF
 2002-apertura-0096,San Salvador FC,Orlando Garces,5,,normal,RSSSF
 2003-clausura-0094,San Salvador FC,Garcés,19,,normal,RSSSF
 2003-clausura-0094,San Salvador FC,Pedrozo,74,,normal,RSSSF
@@ -50,6 +49,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-apertura-0093,Águila,Alexander Amaya del Cid,51,,normal,RSSSF
 2003-apertura-0095,Águila,Alexander Campos,15,,normal,RSSSF
 2003-apertura-0095,Águila,Darío Larrosa,42,,normal,RSSSF
+2003-apertura-0096,FAS,William Reyes,13,,normal,RSSSF
+2003-apertura-0096,FAS,William Reyes,123,,normal,RSSSF
+2003-apertura-0096,Águila,Ludwin Meraz,86,,normal,RSSSF
+2003-apertura-0096,Águila,Alexander Campos,92,,normal,RSSSF
+2004-clausura-0095,FAS,Velásquez,110,,normal,RSSSF
+2004-clausura-0095,Alianza de El Salvador,Espíndola,115,,normal,RSSSF
 2004-apertura-0091,Isidro Metapán,Descollines,6,,normal,RSSSF
 2004-apertura-0091,Isidro Metapán,Banderas,8,,normal,RSSSF
 2004-apertura-0092,Atlético Balboa,Webster,20,,normal,RSSSF
@@ -439,7 +444,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-apertura-0053,FAS,Gabriel Garcete,87,,normal,ESPN
 2006-apertura-0054,Independiente de San Vicente,Alexander Obregon,13,,normal,ESPN
 2006-apertura-0054,Alianza de El Salvador,Anel Alejandro Canales,59,,normal,ESPN
-2006-apertura-0054,Alianza de El Salvador,Victor Vel?uez,74,,normal,ESPN
+2006-apertura-0054,Alianza de El Salvador,Victor Velasquez,74,,normal,ESPN
 2006-apertura-0055,Once Municipal,Juan Carlos Carlos Reyes,14,,normal,ESPN
 2006-apertura-0055,Luis Ángel Firpo,Emerson Leopoldo Veliz,20,,normal,ESPN
 2006-apertura-0055,Once Municipal,Juan Carlos Carlos Reyes,47,,normal,ESPN
@@ -481,7 +486,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-apertura-0073,Independiente de San Vicente,Elias Montes,4,,normal,ESPN
 2006-apertura-0073,Independiente de San Vicente,Elias Montes,25,,normal,ESPN
 2006-apertura-0074,Alianza de El Salvador,Francisco Alvarez Jovel,47,,normal,ESPN
-2006-apertura-0074,Alianza de El Salvador,Victor Vel?uez,52,,normal,ESPN
+2006-apertura-0074,Alianza de El Salvador,Victor Velasquez,52,,normal,ESPN
 2006-apertura-0074,Alianza de El Salvador,Anel Alejandro Canales,63,,normal,ESPN
 2006-apertura-0074,FAS,Nestor Villagra Ayala,83,,normal,ESPN
 2006-apertura-0075,Águila,Nicolas Munoz,6,,normal,ESPN
@@ -620,7 +625,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-apertura-0037,Alianza de El Salvador,Eduardo Retana,2,,normal,ESPN
 2007-apertura-0037,San Salvador FC,Ernesto Gochez,28,,normal,ESPN
 2007-apertura-0037,Alianza de El Salvador,Eduardo Retana,48,,normal,ESPN
-2007-apertura-0037,Alianza de El Salvador,Victor Vel?uez,67,,normal,ESPN
+2007-apertura-0037,Alianza de El Salvador,Victor Velasquez,67,,normal,ESPN
 2007-apertura-0037,Alianza de El Salvador,Dagoberto Portillo,70,,penalti,ESPN
 2007-apertura-0037,San Salvador FC,Dennis Jonathan Morales Alas,73,,penalti,ESPN
 2007-apertura-0039,Nejapa FC,Mario Deras,1,,normal,ESPN
@@ -703,7 +708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-apertura-0082,Águila,Deris Ariel Umanzor,7,,normal,ESPN
 2007-apertura-0082,Luis Ángel Firpo,Francisco Medrano,48,,normal,ESPN
 2007-apertura-0083,San Salvador FC,Ernesto Gochez,9,,normal,ESPN
-2007-apertura-0083,Alianza de El Salvador,Victor Vel?uez,72,,normal,ESPN
+2007-apertura-0083,Alianza de El Salvador,Victor Velasquez,72,,normal,ESPN
 2007-apertura-0084,Nejapa FC,Emiliano Pedrozo,11,,normal,ESPN
 2007-apertura-0084,FAS,Orlando Rodriguez,27,,normal,ESPN
 2007-apertura-0086,Luis Ángel Firpo,Francisco Medrano,36,,normal,ESPN
@@ -1004,7 +1009,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-apertura-0095,Chalatenango,Amílcar Ramírez,100,,normal,RSSSF
 2008-apertura-0095,Isidro Metapán,Dagoberto Portillo,47,,penalti,RSSSF
 2008-apertura-0095,Isidro Metapán,Dagoberto Portillo,115,,penalti,RSSSF
-2008-apertura-0095,Isidro Metapán,Manuel Martínez 65 penalties:,,,normal,RSSSF
+2008-apertura-0095,Isidro Metapán,Manuel Martínez,65,,normal,RSSSF
 2009-clausura-0006,Luis Ángel Firpo,Emerson Leopoldo Veliz,90,,normal,ESPN
 2009-clausura-0006,Atlético Balboa,Franklin Vinosis Webster,90,,penalti,ESPN
 2009-clausura-0007,Águila,Leandro Franco,81,,normal,ESPN
@@ -1330,7 +1335,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0065,FAS,Alejandro de la Cruz Bentos,67,,normal,ESPN
 2009-apertura-0070,Águila,Deris Ariel Umanzor,64,,normal,ESPN
 2009-apertura-0071,Nejapa FC,Cristian Lopez,86,,normal,ESPN
-2009-apertura-0072,Municipal Limeño,Victor Velsquez,3,,normal,ESPN
+2009-apertura-0072,Municipal Limeño,Victor Velasquez,3,,normal,ESPN
 2009-apertura-0072,Luis Ángel Firpo,Leandro Franco,49,,normal,ESPN
 2009-apertura-0074,Atlético Balboa,Rusvel Saravia,49,,normal,ESPN
 2009-apertura-0074,FAS,Roberto Pena,53,,normal,ESPN

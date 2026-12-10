@@ -12,10 +12,11 @@ Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 24/
   em diante); Once Municipal, Once Lobos e Once Deportivo; Juventud Olímpica, Santa Anita e Juventud Independiente;
   Quequeisque (Nueva San Salvador, até 1965) e Santa Tecla FC (2007);
 - vaga comprada: Inter FA (comprou a vaga do Dragón em 2025) e Hércules (ficou com a vaga do Once Deportivo em 2025) entram
-  como clubes próprios; o Hércules de 2025 é tratado como o histórico Hércules renascido (campeão de 1927 a 1929/30);
+  como clubes próprios; o Hércules de 2025 ("CD Hércules") é outro clube que o histórico Hércules campeão de 1927 a 1929/30
+  ("Hércules de El Salvador"): D-29 g (09/12/2026), pela regra do plano (compra de vaga = outro clube);
 - Tapachulteca (1975): clube mexicano de Tapachula que jogou a liga salvadorenha naquele ano;
 - homônimo de clube do banco ou de outro pacote leva o país ou a cidade: Hércules de El Salvador, Libertad de El Salvador,
-  España de El Salvador, Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de
+  España de El Salvador, Ferrocarril de Santa Ana (o Ferro Carril do bra-rs-1), Atlante de El Salvador, Internacional de El Salvador, Excélsior de Santa Ana, Platense de
   Zacatecoluca, Independiente de San Vicente, Alianza de El Salvador, Leones de El Salvador, Once Deportivo de El
   Salvador, San Luis de El Salvador, Santa Clara de El Salvador, Tiburones de El Salvador (conferido com o teste de carga).
 
@@ -36,7 +37,7 @@ SM = ("San Miguel", "San Miguel")
 _N = {  # nome de exibição -> (cidade, departamento)
     "FAS": SA, "Alianza de El Salvador": SS, "Águila": SM, "Luis Ángel Firpo": ("Usulután", "Usulután"),
     "Isidro Metapán": ("Metapán", "Santa Ana"), "Atlético Marte": SS, "Santa Tecla FC": ("Santa Tecla", "La Libertad"),
-    "Dragón": SM, "Hércules de El Salvador": SS, "CD 33": SS, "Juventud Olímpica": SS,
+    "Dragón": SM, "Hércules de El Salvador": SS, "CD Hércules": SS, "CD 33": SS, "Juventud Olímpica": SS,
     "Once Deportivo de El Salvador": ("Ahuachapán", "Ahuachapán"), "Once Municipal": ("Ahuachapán", "Ahuachapán"),
     "Quequeisque": ("Santa Tecla", "La Libertad"), "Chinameca": ("Chinameca", "San Miguel"), "Libertad de El Salvador": SS,
     "Platense de Zacatecoluca": ("Zacatecoluca", "La Paz"), "San Salvador FC": SS,
@@ -44,7 +45,7 @@ _N = {  # nome de exibição -> (cidade, departamento)
     "Municipal Limeño": ("Santa Rosa de Lima", "La Unión"), "Chalatenango": ("Chalatenango", "Chalatenango"),
     "ADET": ("El Tránsito", "San Miguel"), "Atlético Balboa": ("La Unión", "La Unión"), "Nequepio": SS,
     "Excélsior de Santa Ana": SA, "Alacranes": SS, "Maya": SS, "Los 44": SA, "Internacional de El Salvador": SM,
-    "Ferrocarril": SA, "Cuscatleco": SS, "España de El Salvador": SS, "Santa Anita": SS, "Leones de El Salvador": SS,
+    "Ferrocarril de Santa Ana": SA, "Cuscatleco": SS, "España de El Salvador": SS, "Santa Anita": SS, "Leones de El Salvador": SS,
     "Atlante de El Salvador": SS, "Olímpic": SA, "Asturias Municipal": SS, "Adler": SS,
     "Universidad de El Salvador": SS, "UCA": ("Antiguo Cuscatlán", "La Libertad"), "Telecomunicaciones": SS,
     "Gatos de Monterrey": SS, "Sonsonate FC": ("Sonsonate", "Sonsonate"), "CD Sonsonate": ("Sonsonate", "Sonsonate"),
@@ -67,7 +68,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(c ?d )?aguila", "Águila", 1945, 2100), (r"(luis angel |l ?a )?firpo", "Luis Ángel Firpo", 1940, 2100),
     (r"(a ?d |c ?d )?isidro( metapan| metapan)?|isidro metap ?an", "Isidro Metapán", 2000, 2100),
     (r"((atl(etico)?|a) )?(arabe )?marte", "Atlético Marte", 1945, 2100), (r"santa tecla( f ?c)?", "Santa Tecla FC", 2005, 2100),
-    (r"(c ?d )?dragon", "Dragón", 1940, 2100), (r"(c ?d )?hercules", "Hércules de El Salvador", 1920, 2100),
+    (r"(c ?d )?dragon", "Dragón", 1940, 2100), (r"(c ?d )?hercules", "Hércules de El Salvador", 1920, 1950),
+    (r"(c ?d )?hercules", "CD Hércules", 2020, 2100),   # vaga do Once Deportivo em 2025: outro clube (D-29 g, SLV1-009)
     (r"(c ?d )?33", "CD 33", 1930, 1945), (r"(j(uventud)? ?)?ol(impica)?|juventud", "Juventud Olímpica", 1940, 2005),
     (r"once deportivo", "Once Deportivo de El Salvador", 2015, 2100), (r"once munic?i?pal", "Once Municipal", 1940, 2100),
     (r"quequeisque", "Quequeisque", 1940, 1970), (r"chinameca( s ?c)?", "Chinameca", 1920, 1930),
@@ -80,7 +82,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(atletico )?balb(o|oa|ao)", "Atlético Balboa", 2000, 2015), (r"nequepio", "Nequepio", 1920, 1930),
     (r"excelsior", "Excélsior de Santa Ana", 1920, 1980), (r"alacranes", "Alacranes", 1930, 1950),
     (r"(c ?d )?maya", "Maya", 1930, 1945), (r"los 44", "Los 44", 1930, 1945),
-    (r"internacional", "Internacional de El Salvador", 1930, 1945), (r"ferrocarril", "Ferrocarril", 1930, 1955),
+    (r"internacional", "Internacional de El Salvador", 1930, 1945), (r"ferrocarril", "Ferrocarril de Santa Ana", 1930, 1955),   # homônimo do Ferro Carril (bra-rs-1): SLV1-010
     (r"cuscatleco", "Cuscatleco", 1945, 1950), (r"espana", "España de El Salvador", 1945, 1950),
     (r"santa anita", "Santa Anita", 1945, 1965), (r"leones", "Leones de El Salvador", 1950, 1965), (r"atlante", "Atlante de El Salvador", 1950, 1975),
     (r"olimpic", "Olímpic", 1945, 1955), (r"asturias municipal", "Asturias Municipal", 1950, 1960), (r"adler", "Adler", 1960, 1975),

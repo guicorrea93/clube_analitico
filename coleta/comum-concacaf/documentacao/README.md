@@ -10,8 +10,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8708 | 22417 | 30214 | 135 | 25 / 1 | não | 95bc8581 | 15 | [usa-1](usa-1.md) |
 | Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | não | c2a177d9 | 14 | [crc-1](crc-1.md) |
 | Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2584 | 0 | 55 | 47 / 5 | não | 95bc8581 | 6 | [hon-1](hon-1.md) |
-| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 3003 | 0 | 72 | 48 / 3 | não | 95bc8581 | 9 | [gua-1](gua-1.md) |
-| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2791 | 0 | 72 | 51 / 1 | não | 95bc8581 | 10 | [slv-1](slv-1.md) |
+| Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6836 | 3003 | 0 | 72 | 48 / 3 | não | 62e5a6ba | 9 | [gua-1](gua-1.md) |
+| Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2796 | 0 | 73 | 51 / 1 | não | 95bc8581 | 10 | [slv-1](slv-1.md) |
 | Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1667 | 0 | 34 | 44 / 3 | não | 95bc8581 | 8 | [pan-1](pan-1.md) |
 | Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | não | 95bc8581 | 7 | [can-1](can-1.md) |
 | Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5672 | 2461 | 0 | 55 | 19 / 8 | não | 74715107 | 10 | [jam-1](jam-1.md) |

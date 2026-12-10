@@ -138,9 +138,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581), o bloco de
    Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
    GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76), o da Costa Rica (CRC1-009, 010, 011, 013, 014,
-   015; no GitHub, c2a177d9) e o da Guatemala (GUA1-006, 008, 009, 010); lista dos ids no fim de
-   `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já não têm id aberto; El Salvador,
-   Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
+   015; no GitHub, c2a177d9), o da Guatemala (GUA1-006, 008, 009, 010; no GitHub, 62e5a6ba) e o de El Salvador
+   (SLV1-007 a 011); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e
+   Suriname já não têm id aberto; Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -307,9 +307,19 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Jogo extra pela 4ª vaga** ("Fourth Place Match", "Qualifying Playoff", 2002-2013): fase "Desempate do 4º lugar", fora da
   conta da fase regular.
 - **Linha de jogo com inicial minúscula** ("once Municipal 0-3 Alianza"): o leitor comum não lê; `CONSERTA_TEXTO`.
-- **Vaga comprada** (Inter FA ficou com a do Dragón, Hércules com a do Once Deportivo, 2025): clube próprio.
+- **Vaga comprada** (Inter FA ficou com a do Dragón, Hércules com a do Once Deportivo, 2025): clube próprio. Desde 10/12
+  (D-29 g, SLV1-009) o Hércules de 2025 é o "CD Hércules", separado do campeão de 1927 a 1929/30 ("Hércules de El
+  Salvador").
 - **ESPN (`slv.1`) que não fecha com a RSSSF** nos Aperturas de 2010 e 2011 (as edições só com tabela): não usada para completar;
   serve só para hora, estádio e lances (2006 em diante; sem lances de 2018 a 2025).
+- **Revisão de 03/12, bloco de El Salvador (10/12):**
+  - **Autores** (SLV1-007): estádio numa linha própria ("[Estadio Juan Torres (Usulutan)]") não é autor
+    (`autores.eh_autores`); a lista da disputa de pênaltis ("[penalties: ...") sai do texto (`autores.separar`); "2nd half
+    (pen)" é outro gol do mesmo jogador, sem minuto; nomes estragados da ESPN em `outras_fontes.NOMES_ESPN`.
+  - **Grupo** (SLV1-008): o subtítulo "Grupo A" da tabela vira o grupo "A" (`ler_rsssf.tabelas_texto`).
+  - **Ferrocarril de Santa Ana** (SLV1-010): homônimo do Ferro Carril do `bra-rs-1`.
+  - **Escudos** (SLV1-011): calendários do ogol (só os Aperturas, 1998 a 2026: o ogol põe o Clausura em outra competição)
+    em `data/cache/ogol-slv-1/` e os nomes no `clubes.csv`. O `baixar_ogol.py` aceita o menu `name="id_edicao"`.
 
 **Vistas na Guatemala (24/11):**
 - **Nomes de arquivo irregulares** (`guat71a.html` = 1970/71): `edicoes.paginas_por_temporada()` casa pelo título da página.

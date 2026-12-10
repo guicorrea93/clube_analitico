@@ -299,7 +299,8 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
             if not re.match(r"^[-=_\s]+$", st):
                 tab = None
                 if len(st) < 45 and not re.search(r"\d", st):
-                    grupo = re.sub(r"\s*:$", "", st)
+                    # "Grupo A" (elsal2023): o grupo é "A" (o painel escreve "Grupo A"; SLV1-008)
+                    grupo = re.sub(r"^(Grupo|Group)\s+(?=\S{1,2}$)", "", re.sub(r"\s*:$", "", st))
             continue
         nums = [int(x) for x in m.group(2).split()]
         cs = cols
