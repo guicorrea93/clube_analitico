@@ -22,16 +22,18 @@ Decisões aprovadas pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (RS
   Wawens); "Oro FC" (NC Civil Works Oro em 2013; "Oro" sozinho é o clube do México); "Tavur" (West New Britain Tavur em 2013); "Lahi" (Lahi Snax em 2019);
   "Greengold" (NBPOL Greengold Liners em 2019); "Rabaul Radazz"; "FC Kutubu"; "NCD" (National Capital District FC);
 - separados: Morobe Wawens, Besta PNG United, Besta Madang Fighters ("Madang Besta" na RSSSF, 2007/08), Gigira Laitepo United (2015/16, zona
-  sul: franquia nova "com nome parecido", Gigira Amoana em 2017; Wikipédia), Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026), Goroka Gosiha (2015/16) e Goroka FC (2022), Mount Hagen FC (2019) e
+  sul: franquia nova "com nome parecido", Gigira Amoana em 2017; Wikipédia), Goroka Gosiha (2015/16) e Goroka FC (2022), Mount Hagen FC (2019) e
   Hagen FC (2022), Markham FC (2019) e Radza FC (Markham, 2022), Aporro Mai (Kutubu, 2019) e FC Kutubu (2019/20); Blue Kumuls
   (Mount Hagen, 2019; não confundir com o Blue Kumuls de Lae, hoje Morobe United) e Ape Aporo (2022: fusão dele com o Aporro Mai);
 - "Central United Port Moresby": o Central United de 2019 (a NZ tem o Central United de Auckland).
-- Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) seguem separados (decisão D-66 f do Guilherme, 09/12/2026:
-  até achar fonte; revisão de 03/12, PNG1-003). Pesquisa de 09/12: as fontes tratam os dois como o mesmo clube de Manus, que
+- "Admiralty Island": o Admiralty Palaiau (2014-2015/16) e o Admiralty Island (2024-2026) são um clube só (decisão do
+  Guilherme, 10/12/2026, pela pesquisa abaixo e pela regra D-29 a; antes, D-66 f os mantinha separados até achar fonte;
+  revisão de 03/12, PNG1-003). Cidade vazia: a RSSSF põe o clube em Port Moresby (2014-2015) e em Lae (2015/16), e desde 2024
+  ele é da província de Manus. Pesquisa de 09/12: as fontes tratam os dois como o mesmo clube de Manus, que
   voltou: The National (26/06/2024): "Admiralty FC, returning to the national league", "last competed in the then National
   Soccer League in 2015"; Wikipédia en: um artigo só ("Admiralty F.C. (Papua New Guinea)", fundado em 2013, dono a Admiralty
   Peliau Limited, do governo provincial; a PSL 2024 diz "After a nine-year absence, Admiralty Islands return"); ogol: um
-  cadastro só (97876) para 2015, 2015/16 e 2026. Nenhuma fonte fala em clube novo. Levado ao Guilherme para juntar.
+  cadastro só (97876) para 2015, 2015/16 e 2026. Nenhuma fonte fala em clube novo.
 
 Uso: clube(nome, ano) -> nome de exibição (ou None).
 """
@@ -54,7 +56,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "University Inter": (POM, NCD), "Eastern Stars": ("Alotau", "Milne Bay"), "Nabasa United": ("Madang", MAD),
     "Sepik": ("Wewak", "East Sepik"), "Tukoko University": ("Lae", MOR), "Besta PNG United": ("Lae", MOR), "Petro Souths": ("Mendi", SHI), "Bulolo United": ("Bulolo", MOR),
     "FC Port Moresby": (POM, NCD), "Oro FC": (POM, "Oro"), "Tavur": ("Kimbe", "West New Britain"),
-    "Admiralty Palaiau": (POM, "Manus"), "Lae City": ("Lae", MOR), "PS United": (POM, NCD), "Gulf Komara": ("Kerema", "Gulf"),
+    "Lae City": ("Lae", MOR), "PS United": (POM, NCD), "Gulf Komara": ("Kerema", "Gulf"),
     "Gigira Laitepo United": (POM, CEN), "Goroka Gosiha": ("Goroka", EHI), "Buang": ("Mount Hagen", WHI),
     "Vitis Yamaros": (POM, NCD), "Morobe Wawens": ("Lae", MOR), "FC Momase": ("", MOR),
     "Port Moresby United": (POM, NCD), "FC Bougainville": (POM, "Bougainville"), "Central United Port Moresby": (POM, NCD),
@@ -118,9 +120,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^ncd$|^national capital district$", "NCD", 2022, 2100),
     (r"^star mountain$", "Star Mountain", 2019, 2100),
     (r"^blue kumuls$", "Blue Kumuls", 2019, 2019),
+    (r"^admiralty palaiau$", "Admiralty Island", 2014, 2016),   # o mesmo clube (Guilherme, 10/12/2026)
     # grafias do ogol
-    (r"^admiralty$", "Admiralty Palaiau", 2014, 2016),
-    (r"^admiralty$", "Admiralty Island", 2024, 2100),
+    (r"^admiralty$", "Admiralty Island", 2014, 2100),
     (r"^bavarians$", "Finschhafen Bavarians", 2026, 2100),
     (r"^erema gulf$", "Gulf Komara", 2015, 2100),
     (r"^kimbe eagles$", "Kimbe Eagle", 2022, 2100),

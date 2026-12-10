@@ -28,6 +28,18 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     ("nz97", 406): ({"data": "1997-04-06"}, "data da final no título (\"6 April 1997 - Grand Final\")"),
     ("nz01", 326): ({"data": "2001-09-08"}, "data da final no título (\"Final [8 Sep, 2:45 pm]\")"),
     ("nz03", 349): ({"data": "2003-06-15"}, "data da final na linha de cima (\"(June 15, 14:00, North Harbour Stadium...)\")"),
+    # mata-matas com a data no título da seção, que o leitor não pega (pesquisa de 09/12; Guilherme, 10/12/2026)
+    ("nz96", 248): ({"data": "1996-05-05"}, "data das semifinais no título (\"Semi Finals - 5 May 1996\")"),
+    ("nz96", 255): ({"data": "1996-05-05", "nota": "9-8 pens.; o ultimatenzsoccer dá 2-2 (também 9-8 nos pênaltis); vale "
+                     "o 0-0 da RSSSF e da Wikipédia en"}, "data das semifinais no título (\"Semi Finals - 5 May 1996\")"),
+    ("nz96", 263): ({"data": "1996-05-12"}, "data no título (\"Preliminary Final - 12 May 1996\")"),
+    ("nz97", 387): ({"data": "1997-03-22"}, "data no título (\"22 March 1997 - Major Semi Final\")"),
+    ("nz97", 394): ({"data": "1997-03-22", "nota": "data aproximada (Wikipédia en)"},
+                    "a página não dá a data; a Wikipédia en (\"1996–97 National Summer Soccer League\", que só cita a RSSSF) "
+                    "põe 22/03/1997, o dia da outra semifinal"),
+    ("nz97", 399): ({"data": "1997-03-28"}, "data no título (\"28 March 1997 - Preliminary Final\")"),
+    ("nz03", 342): ({"data": "2003-06-08"}, "data na linha \"[Jun 8]\", acima do título do jogo; o ultimatenzsoccer também "
+                    "dá 8/6"),
     ("nz00", 137): ({"visitante": "Miramar"}, "a página põe \"Metro 0-4 Manawatu\", mas os quatro autores (Patrick, George, "
                     "Longley, Bernard) são do Miramar Rangers, e assim Manawatu e Miramar ficam com os 18 jogos da tabela"),
     ("nz97", 224): ({"gv": 0}, "Napier City Rovers 3-2 Waitakere City na página, sem autor dos gols do Waitakere; a tabela da "

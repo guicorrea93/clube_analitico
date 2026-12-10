@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 817 (815 com placar); **gols:** 3679; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 11; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 129 linhas.
-- **No banco:** ainda não; **último commit do pacote:** edda2b6a.
+- **No banco:** ainda não; **último commit do pacote:** cb624823.
 - **Observação da competição:** 1ª divisão das Ilhas Cook: a Round Cup, a liga de clubes de Rarotonga (a ilha principal; as outras ilhas têm ligas próprias), uma edição por título, como na lista de campeões da RSSSF. A federação reconhece os títulos de 1992 em diante; 1950-1991 entram como não oficiais, só com o campeão (1984 com a tabela e o mata-mata). Jogos completos de 2009 a 2026; de 1998/99 a 2008, só parte.
 
 ## 2. Edições, fontes e regras

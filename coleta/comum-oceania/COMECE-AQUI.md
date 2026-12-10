@@ -35,7 +35,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `tah-1` Taitiano | 79 (1948–2025/26; 31 com jogos) | 2.647 | 35 | 82549d6 | não |
 | `ncl-1` Neocaledônio | 76 (1950–2026, sem 1955 e 2024; 36 com jogos) | 2.473 | 63 | 8f154e1 | não |
 | `fij-1` Fijiano | 50 (1977–2026; 28 com jogos) | 2.175 | 17 | 8fa059a | não |
-| `png-1` Papua-Nova-Guineense | 19 (2006–2026, sem 2021) | 1.337 | 77 | 60aaa017 | não |
+| `png-1` Papua-Nova-Guineense | 19 (2006–2026, sem 2021) | 1.337 | 76 | 60aaa017 | não |
 | `sol-1` Salomonense | 25 (2000–2025, sem 2012/13; 21 com jogos) | 1.464 | 62 | "Campeonato Salomonense (sol-1)", no GitHub | não |
 | `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
 | `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
@@ -103,8 +103,16 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
    reimportadas (mesmos jogos, salvo os ids) e testadas; varreduras da revisão rodadas nos bancos de teste (389 -> 361
    alertas); ids e o que ficou aberto no fim de `docs/coleta/pedidos-oceania.md`. Os pacotes publicados de 6 ligas eram de
    uma versão anterior do leitor comum: a reimportação trouxe as datas de título e os autores em duas linhas que o commit
-   "correções do plano único" já tinha no código. **Esperando o Guilherme:** juntar Admiralty Palaiau e Admiralty Island
-   (as fontes dizem que é o mesmo clube; D-66 f mandou separar até achar fonte). Depois: `asa-1` (escopo antes).
+   "correções do plano único" já tinha no código.
+13. **10/12 — pendências que sobraram da revisão** (pesquisa a fundo de 09/12; o Guilherme aprovou as recomendações):
+   - Admiralty Palaiau e Admiralty Island juntos em "Admiralty Island" (png-1, 76 clubes);
+   - nzl-1: os 30 jogos regionais de 2025 sem data ganharam a do soccerassociation.com (`coleta/nzl-1/baixar_soccerassociation.py`,
+     ligado em `ler._wiki_regional` por `SA_TEMPORADAS`); datas de título da RSSSF que o leitor não pegava (semifinais e
+     final preliminar de 1996, de 1996/97 e a final preliminar de 2003) pelo `CORRIGE`; 1996, North Shore x Wellington
+     United: o ultimatenzsoccer dá 2-2, vale o 0-0 da RSSSF (na observação);
+   - **próximo passo combinado:** ligar o soccerassociation em 2022, 2023 e 2024 (ligas regionais sem data; páginas já
+     baixadas em `data/coleta/nzl-1/soccerassociation/`); conferir ali os 9 jogos de 2025 em que ele e o ogol diferem em um
+     dia. Depois: `asa-1` (escopo antes).
 
 ### Decisões do Guilherme (23/11)
 
@@ -221,7 +229,7 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
 
 | Arquivo (`coleta/nzl-1/`) | O que faz |
 |---|---|
-| `baixar_rsssf.py`, `baixar_wikipedia.py`, `baixar_ogol.py` | fontes para `data/coleta/nzl-1/<fonte>/` (ogol também em `data/cache/ogol-nzl-1/`) |
+| `baixar_rsssf.py`, `baixar_wikipedia.py`, `baixar_ogol.py`, `baixar_soccerassociation.py` | fontes para `data/coleta/nzl-1/<fonte>/` (ogol também em `data/cache/ogol-nzl-1/`; soccerassociation, só 2022-2025, em `data/cache/soccerassociation-nzl-1/`) |
 | `edicoes.py` | uma `Edicao` por título; `trechos` = (página, linha inicial, final, fase, grupo) |
 | `ler.py` | matriz de resultados (`matrizes`, `casar_matriz`), rodadas (leitor comum), ogol e Wikipédia; `campeoes()` |
 | `clubes_nzl.py` | `CLUBES` (nome -> cidade, região) e `REGRAS` (regex, nome, anos); decisões de identidade na docstring |

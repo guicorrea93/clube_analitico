@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1451 (1440 com placar); **gols:** 7306; **gols com autor:** 23 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 249 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 50978005.
+- **No banco:** ainda não; **último commit do pacote:** cb624823.
 - **Observação da competição:** 1ª divisão de Samoa: a Samoa National League (a liga de Upolu, a ilha da capital; Upolu Premier League desde 2014/15), de 1979 a 2026, uma edição por título, como na lista de campeões da RSSSF (1986-1996 sem campeão conhecido). Até 2008 quase só o campeão ou parte dos jogos; jogos completos em 2004, 2009/10, 2010/11 e de 2018 em diante.
 
 ## 2. Edições, fontes e regras

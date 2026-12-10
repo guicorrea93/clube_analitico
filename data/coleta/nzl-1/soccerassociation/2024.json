@@ -1,0 +1,3206 @@
+[
+ {
+  "data": "2024-03-22",
+  "rodada": "1",
+  "mandante": "Auckland United",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-23",
+  "rodada": "1",
+  "mandante": "Bay Olympic",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-23",
+  "rodada": "1",
+  "mandante": "East Coast Bays",
+  "visitante": "Manurewa",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-23",
+  "rodada": "1",
+  "mandante": "Tauranga City",
+  "visitante": "Melville United",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-23",
+  "rodada": "1",
+  "mandante": "West Coast Rangers",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-23",
+  "rodada": "1",
+  "mandante": "Western Springs",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-28",
+  "rodada": "1",
+  "mandante": "Christchurch United",
+  "visitante": "Nomads United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-28",
+  "rodada": "1",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Universities",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-28",
+  "rodada": "2",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240322.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "2",
+  "mandante": "Auckland City",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "2",
+  "mandante": "Bay Olympic",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "2",
+  "mandante": "Birkenhead United",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "1",
+  "mandante": "Coastal Spirit",
+  "visitante": "Selwyn United",
+  "gols_mandante": 7,
+  "gols_visitante": 0,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "1",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "1",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 9,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "2",
+  "mandante": "Manurewa",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "1",
+  "mandante": "North Wellington",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-29",
+  "rodada": "2",
+  "mandante": "Tauranga City",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-30",
+  "rodada": "1",
+  "mandante": "Island Bay United",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 7,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-30",
+  "rodada": "1",
+  "mandante": "Miramar Rangers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-30",
+  "rodada": "1",
+  "mandante": "Petone",
+  "visitante": "Stop Out",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-03-31",
+  "rodada": "1",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240329.htm"
+ },
+ {
+  "data": "2024-04-01",
+  "rodada": "3",
+  "mandante": "Auckland City",
+  "visitante": "Tauranga City",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240401.htm"
+ },
+ {
+  "data": "2024-04-01",
+  "rodada": "3",
+  "mandante": "Auckland United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240401.htm"
+ },
+ {
+  "data": "2024-04-01",
+  "rodada": "3",
+  "mandante": "East Coast Bays",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240401.htm"
+ },
+ {
+  "data": "2024-04-01",
+  "rodada": "3",
+  "mandante": "Melville United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240401.htm"
+ },
+ {
+  "data": "2024-04-01",
+  "rodada": "3",
+  "mandante": "West Coast Rangers",
+  "visitante": "Manurewa",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240401.htm"
+ },
+ {
+  "data": "2024-04-01",
+  "rodada": "3",
+  "mandante": "Western Springs",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240401.htm"
+ },
+ {
+  "data": "2024-04-05",
+  "rodada": "4",
+  "mandante": "Birkenhead United",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "4",
+  "mandante": "Bay Olympic",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Cashmere Technical",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 12,
+  "gols_visitante": 0,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "4",
+  "mandante": "East Coast Bays",
+  "visitante": "Western Springs",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "4",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Tauranga City",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Christchurch United",
+  "gols_mandante": 3,
+  "gols_visitante": 4,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "4",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Auckland City",
+  "gols_mandante": 2,
+  "gols_visitante": 5,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Island Bay United",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "4",
+  "mandante": "Manurewa",
+  "visitante": "Melville United",
+  "gols_mandante": 7,
+  "gols_visitante": 1,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Nomads United",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Stop Out",
+  "visitante": "North Wellington",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Universities",
+  "visitante": "Selwyn United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Waterside Karori",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-06",
+  "rodada": "2",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Petone",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-07",
+  "rodada": "2",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-07",
+  "rodada": "2",
+  "mandante": "Wellington Olympic",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 3,
+  "gols_visitante": 5,
+  "pagina": "A20240405.htm"
+ },
+ {
+  "data": "2024-04-12",
+  "rodada": "3",
+  "mandante": "North Wellington",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-12",
+  "rodada": "5",
+  "mandante": "West Coast Rangers",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "5",
+  "mandante": "Bay Olympic",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "Christchurch United",
+  "visitante": "Universities",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 4,
+  "gols_visitante": 4,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "5",
+  "mandante": "East Coast Bays",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "5",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Manurewa",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Nomads United",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "5",
+  "mandante": "Melville United",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "Miramar Rangers",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "Petone",
+  "visitante": "Island Bay United",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "Selwyn United",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "3",
+  "mandante": "Wellington Olympic",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-13",
+  "rodada": "5",
+  "mandante": "Western Springs",
+  "visitante": "Tauranga City",
+  "gols_mandante": 7,
+  "gols_visitante": 1,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-14",
+  "rodada": "3",
+  "mandante": "Coastal Spirit",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 4,
+  "gols_visitante": 4,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-14",
+  "rodada": "3",
+  "mandante": "Napier City Rovers",
+  "visitante": "Stop Out",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240412.htm"
+ },
+ {
+  "data": "2024-04-17",
+  "rodada": "17",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-19",
+  "rodada": "6",
+  "mandante": "Birkenhead United",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "6",
+  "mandante": "Auckland City",
+  "visitante": "Melville United",
+  "gols_mandante": 7,
+  "gols_visitante": 3,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "6",
+  "mandante": "Auckland United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Cashmere Technical",
+  "visitante": "Selwyn United",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Christchurch United",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Ferrymead Bays",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "6",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Western Springs",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Island Bay United",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "6",
+  "mandante": "Manurewa",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Miramar Rangers",
+  "visitante": "Petone",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Nomads United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Stop Out",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 6,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "6",
+  "mandante": "Tauranga City",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Universities",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 6,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-20",
+  "rodada": "4",
+  "mandante": "Western Suburbs",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240417.htm"
+ },
+ {
+  "data": "2024-04-24",
+  "rodada": "9",
+  "mandante": "Auckland City",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-26",
+  "rodada": "5",
+  "mandante": "North Wellington",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 0,
+  "gols_visitante": 6,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "7",
+  "mandante": "Auckland City",
+  "visitante": "Western Springs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "7",
+  "mandante": "Auckland United",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 6,
+  "gols_visitante": 1,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "7",
+  "mandante": "Birkenhead United",
+  "visitante": "Manurewa",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "5",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Universities",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "5",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "7",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "7",
+  "mandante": "Melville United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "5",
+  "mandante": "Petone",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "5",
+  "mandante": "Selwyn United",
+  "visitante": "Nomads United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "7",
+  "mandante": "Tauranga City",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "5",
+  "mandante": "Waterside Karori",
+  "visitante": "Stop Out",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-27",
+  "rodada": "5",
+  "mandante": "Wellington Olympic",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-28",
+  "rodada": "5",
+  "mandante": "Coastal Spirit",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-28",
+  "rodada": "5",
+  "mandante": "Napier City Rovers",
+  "visitante": "Island Bay United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-04-28",
+  "rodada": "5",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240424.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "8",
+  "mandante": "Bay Olympic",
+  "visitante": "Tauranga City",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Christchurch United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Dunedin City Royals",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "8",
+  "mandante": "East Coast Bays",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "8",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Selwyn United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Island Bay United",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 6,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "8",
+  "mandante": "Manurewa",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Miramar Rangers",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Nomads United",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Petone",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Universities",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 7,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "6",
+  "mandante": "Waterside Karori",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "8",
+  "mandante": "West Coast Rangers",
+  "visitante": "Melville United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-04",
+  "rodada": "8",
+  "mandante": "Western Springs",
+  "visitante": "Auckland United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-05",
+  "rodada": "6",
+  "mandante": "Western Suburbs",
+  "visitante": "Stop Out",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20240504.htm"
+ },
+ {
+  "data": "2024-05-08",
+  "rodada": "18",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Island Bay United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-10",
+  "rodada": "9",
+  "mandante": "West Coast Rangers",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "9",
+  "mandante": "Auckland United",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "9",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "9",
+  "mandante": "Melville United",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "7",
+  "mandante": "North Wellington",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "7",
+  "mandante": "Stop Out",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "9",
+  "mandante": "Tauranga City",
+  "visitante": "Manurewa",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "7",
+  "mandante": "Waterside Karori",
+  "visitante": "Island Bay United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-11",
+  "rodada": "7",
+  "mandante": "Wellington Olympic",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-12",
+  "rodada": "7",
+  "mandante": "Napier City Rovers",
+  "visitante": "Petone",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240508.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "10",
+  "mandante": "Auckland United",
+  "visitante": "Manurewa",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "7",
+  "mandante": "Cashmere Technical",
+  "visitante": "Nomads United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "7",
+  "mandante": "Coastal Spirit",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "7",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Universities",
+  "gols_mandante": 1,
+  "gols_visitante": 6,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "8",
+  "mandante": "Island Bay United",
+  "visitante": "Stop Out",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "10",
+  "mandante": "Melville United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "8",
+  "mandante": "Miramar Rangers",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "8",
+  "mandante": "North Wellington",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "8",
+  "mandante": "Petone",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "7",
+  "mandante": "Selwyn United",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "10",
+  "mandante": "Tauranga City",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "10",
+  "mandante": "West Coast Rangers",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "10",
+  "mandante": "Western Springs",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-18",
+  "rodada": "8",
+  "mandante": "Western Suburbs",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-19",
+  "rodada": "7",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "11",
+  "mandante": "Bay Olympic",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "8",
+  "mandante": "Christchurch United",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "8",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Selwyn United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "11",
+  "mandante": "East Coast Bays",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "11",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "8",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 7,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "8",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "9",
+  "mandante": "Island Bay United",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "9",
+  "mandante": "Stop Out",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "8",
+  "mandante": "Universities",
+  "visitante": "Nomads United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "9",
+  "mandante": "Waterside Karori",
+  "visitante": "Petone",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "9",
+  "mandante": "Wellington Olympic",
+  "visitante": "North Wellington",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-25",
+  "rodada": "11",
+  "mandante": "Western Springs",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-26",
+  "rodada": "9",
+  "mandante": "Napier City Rovers",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240518.htm"
+ },
+ {
+  "data": "2024-05-29",
+  "rodada": "15",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-03",
+  "rodada": "11",
+  "mandante": "Birkenhead United",
+  "visitante": "Tauranga City",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-07",
+  "rodada": "12",
+  "mandante": "Birkenhead United",
+  "visitante": "Western Springs",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "12",
+  "mandante": "Auckland City",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "9",
+  "mandante": "Cashmere Technical",
+  "visitante": "Christchurch United",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "12",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "12",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "12",
+  "mandante": "Manurewa",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "12",
+  "mandante": "Melville United",
+  "visitante": "Tauranga City",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "9",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 6,
+  "gols_visitante": 2,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "9",
+  "mandante": "Nomads United",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "9",
+  "mandante": "Selwyn United",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "10",
+  "mandante": "Stop Out",
+  "visitante": "Petone",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "10",
+  "mandante": "Waterside Karori",
+  "visitante": "North Wellington",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "10",
+  "mandante": "Wellington Olympic",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-08",
+  "rodada": "10",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-09",
+  "rodada": "9",
+  "mandante": "Coastal Spirit",
+  "visitante": "Universities",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-09",
+  "rodada": "10",
+  "mandante": "Western Suburbs",
+  "visitante": "Island Bay United",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20240529.htm"
+ },
+ {
+  "data": "2024-06-19",
+  "rodada": "14",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 3,
+  "gols_visitante": 5,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-21",
+  "rodada": "13",
+  "mandante": "West Coast Rangers",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "13",
+  "mandante": "Auckland United",
+  "visitante": "Tauranga City",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "10",
+  "mandante": "Cashmere Technical",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "13",
+  "mandante": "East Coast Bays",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "13",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "13",
+  "mandante": "Melville United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "11",
+  "mandante": "Miramar Rangers",
+  "visitante": "Island Bay United",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "10",
+  "mandante": "Nomads United",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "11",
+  "mandante": "North Wellington",
+  "visitante": "Stop Out",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "11",
+  "mandante": "Petone",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "10",
+  "mandante": "Selwyn United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 2,
+  "gols_visitante": 5,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "10",
+  "mandante": "Universities",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "13",
+  "mandante": "Western Springs",
+  "visitante": "Manurewa",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-22",
+  "rodada": "11",
+  "mandante": "Western Suburbs",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-23",
+  "rodada": "11",
+  "mandante": "Napier City Rovers",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 7,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-23",
+  "rodada": "10",
+  "mandante": "Nelson Suburbs",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-27",
+  "rodada": "11",
+  "mandante": "Christchurch United",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-28",
+  "rodada": "14",
+  "mandante": "Bay Olympic",
+  "visitante": "Western Springs",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-28",
+  "rodada": "11",
+  "mandante": "Coastal Spirit",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-28",
+  "rodada": "11",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Nomads United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-28",
+  "rodada": "11",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 10,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-28",
+  "rodada": "14",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-28",
+  "rodada": "11",
+  "mandante": "Selwyn United",
+  "visitante": "Universities",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "14",
+  "mandante": "Birkenhead United",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "14",
+  "mandante": "Eastern Suburbs",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "12",
+  "mandante": "Island Bay United",
+  "visitante": "Petone",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "14",
+  "mandante": "Manurewa",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "12",
+  "mandante": "Stop Out",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "14",
+  "mandante": "Tauranga City",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "12",
+  "mandante": "Waterside Karori",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "12",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-06-29",
+  "rodada": "12",
+  "mandante": "Western Suburbs",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-07-03",
+  "rodada": "11",
+  "mandante": "Auckland City",
+  "visitante": "Manurewa",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240619.htm"
+ },
+ {
+  "data": "2024-07-12",
+  "rodada": "13",
+  "mandante": "North Wellington",
+  "visitante": "Island Bay United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "15",
+  "mandante": "Auckland City",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "15",
+  "mandante": "Auckland United",
+  "visitante": "Western Springs",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "15",
+  "mandante": "Birkenhead United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "12",
+  "mandante": "Cashmere Technical",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "12",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "15",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Manurewa",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "15",
+  "mandante": "Melville United",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "12",
+  "mandante": "Nomads United",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "13",
+  "mandante": "Petone",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 0,
+  "gols_visitante": 9,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "15",
+  "mandante": "Tauranga City",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "13",
+  "mandante": "Waterside Karori",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-13",
+  "rodada": "13",
+  "mandante": "Wellington Olympic",
+  "visitante": "Stop Out",
+  "gols_mandante": 8,
+  "gols_visitante": 0,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-14",
+  "rodada": "13",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-14",
+  "rodada": "12",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Selwyn United",
+  "gols_mandante": 4,
+  "gols_visitante": 4,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-14",
+  "rodada": "12",
+  "mandante": "Universities",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-17",
+  "rodada": "10",
+  "mandante": "Auckland City",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240712.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "16",
+  "mandante": "Bay Olympic",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "13",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "16",
+  "mandante": "East Coast Bays",
+  "visitante": "Tauranga City",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "16",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "13",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "14",
+  "mandante": "Island Bay United",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "16",
+  "mandante": "Manurewa",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "14",
+  "mandante": "Miramar Rangers",
+  "visitante": "North Wellington",
+  "gols_mandante": 8,
+  "gols_visitante": 1,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "13",
+  "mandante": "Selwyn United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 8,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "14",
+  "mandante": "Stop Out",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "16",
+  "mandante": "West Coast Rangers",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-20",
+  "rodada": "16",
+  "mandante": "Western Springs",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-21",
+  "rodada": "13",
+  "mandante": "Coastal Spirit",
+  "visitante": "Nomads United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-21",
+  "rodada": "13",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Universities",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-21",
+  "rodada": "14",
+  "mandante": "Western Suburbs",
+  "visitante": "Petone",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240720.htm"
+ },
+ {
+  "data": "2024-07-24",
+  "rodada": "21",
+  "mandante": "Auckland City",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240724.htm"
+ },
+ {
+  "data": "2024-07-27",
+  "rodada": "21",
+  "mandante": "Auckland United",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240724.htm"
+ },
+ {
+  "data": "2024-07-27",
+  "rodada": "21",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240724.htm"
+ },
+ {
+  "data": "2024-07-27",
+  "rodada": "21",
+  "mandante": "Tauranga City",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20240724.htm"
+ },
+ {
+  "data": "2024-07-31",
+  "rodada": "21",
+  "mandante": "Birkenhead United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240724.htm"
+ },
+ {
+  "data": "2024-08-02",
+  "rodada": "14",
+  "mandante": "Christchurch United",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 11,
+  "gols_visitante": 0,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-02",
+  "rodada": "14",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "18",
+  "mandante": "Bay Olympic",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "18",
+  "mandante": "Birkenhead United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "14",
+  "mandante": "Cashmere Technical",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 6,
+  "gols_visitante": 2,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "18",
+  "mandante": "East Coast Bays",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "18",
+  "mandante": "Eastern Suburbs",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "18",
+  "mandante": "Manurewa",
+  "visitante": "Tauranga City",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "14",
+  "mandante": "Nomads United",
+  "visitante": "Selwyn United",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "15",
+  "mandante": "North Wellington",
+  "visitante": "Petone",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "15",
+  "mandante": "Stop Out",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "15",
+  "mandante": "Wellington Olympic",
+  "visitante": "Island Bay United",
+  "gols_mandante": 8,
+  "gols_visitante": 0,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-03",
+  "rodada": "18",
+  "mandante": "Western Springs",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-04",
+  "rodada": "15",
+  "mandante": "Napier City Rovers",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240802.htm"
+ },
+ {
+  "data": "2024-08-07",
+  "rodada": "20",
+  "mandante": "Birkenhead United",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240807.htm"
+ },
+ {
+  "data": "2024-08-07",
+  "rodada": "21",
+  "mandante": "Manurewa",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20240807.htm"
+ },
+ {
+  "data": "2024-08-09",
+  "rodada": "19",
+  "mandante": "West Coast Rangers",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240807.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "19",
+  "mandante": "Auckland City",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "19",
+  "mandante": "Auckland United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "15",
+  "mandante": "Cashmere Technical",
+  "visitante": "Universities",
+  "gols_mandante": 6,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "15",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "16",
+  "mandante": "Island Bay United",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "19",
+  "mandante": "Melville United",
+  "visitante": "Manurewa",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "16",
+  "mandante": "Miramar Rangers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "16",
+  "mandante": "Petone",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "15",
+  "mandante": "Selwyn United",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "19",
+  "mandante": "Tauranga City",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "16",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Stop Out",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-10",
+  "rodada": "19",
+  "mandante": "Western Springs",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-11",
+  "rodada": "15",
+  "mandante": "Coastal Spirit",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-11",
+  "rodada": "15",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Nomads United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-11",
+  "rodada": "16",
+  "mandante": "Western Suburbs",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "20",
+  "mandante": "Bay Olympic",
+  "visitante": "Melville United",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "16",
+  "mandante": "Christchurch United",
+  "visitante": "Selwyn United",
+  "gols_mandante": 9,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "20",
+  "mandante": "East Coast Bays",
+  "visitante": "West Coast Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "20",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "16",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "20",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Tauranga City",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "20",
+  "mandante": "Manurewa",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "16",
+  "mandante": "Nomads United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 6,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-17",
+  "rodada": "14",
+  "mandante": "Universities",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-21",
+  "rodada": "16",
+  "mandante": "Universities",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Auckland United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Cashmere Technical",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Manurewa",
+  "visitante": "Auckland City",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Melville United",
+  "visitante": "East Coast Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Nomads United",
+  "visitante": "Universities",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Stop Out",
+  "visitante": "Island Bay United",
+  "gols_mandante": 3,
+  "gols_visitante": 4,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Tauranga City",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Waterside Karori",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "Wellington Olympic",
+  "visitante": "Petone",
+  "gols_mandante": 6,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-24",
+  "rodada": "17",
+  "mandante": "West Coast Rangers",
+  "visitante": "Western Springs",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-25",
+  "rodada": "16",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-25",
+  "rodada": "17",
+  "mandante": "Napier City Rovers",
+  "visitante": "North Wellington",
+  "gols_mandante": 6,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-25",
+  "rodada": "17",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-28",
+  "rodada": "17",
+  "mandante": "Coastal Spirit",
+  "visitante": "FC Twenty Eleven",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "22",
+  "mandante": "Bay Olympic",
+  "visitante": "Manurewa",
+  "gols_mandante": 7,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "22",
+  "mandante": "East Coast Bays",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "22",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "22",
+  "mandante": "Melville United",
+  "visitante": "Auckland City",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "18",
+  "mandante": "Miramar Rangers",
+  "visitante": "Stop Out",
+  "gols_mandante": 10,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "18",
+  "mandante": "North Wellington",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "18",
+  "mandante": "Petone",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "22",
+  "mandante": "West Coast Rangers",
+  "visitante": "Tauranga City",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "22",
+  "mandante": "Western Springs",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-08-31",
+  "rodada": "18",
+  "mandante": "Western Suburbs",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-09-01",
+  "rodada": "18",
+  "mandante": "Christchurch United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-09-01",
+  "rodada": "18",
+  "mandante": "FC Twenty Eleven",
+  "visitante": "Selwyn United",
+  "gols_mandante": 2,
+  "gols_visitante": 5,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-09-01",
+  "rodada": "18",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Nomads United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-09-01",
+  "rodada": "18",
+  "mandante": "Universities",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-09-07",
+  "rodada": "17",
+  "mandante": "Selwyn United",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20240810.htm"
+ },
+ {
+  "data": "2024-09-28",
+  "rodada": "1",
+  "mandante": "Coastal Spirit",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20240928.htm"
+ },
+ {
+  "data": "2024-09-28",
+  "rodada": "1",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20240928.htm"
+ },
+ {
+  "data": "2024-09-29",
+  "rodada": "1",
+  "mandante": "Auckland City",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20240929.htm"
+ },
+ {
+  "data": "2024-09-29",
+  "rodada": "1",
+  "mandante": "Napier City Rovers",
+  "visitante": "Western Springs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20240929.htm"
+ },
+ {
+  "data": "2024-09-29",
+  "rodada": "1",
+  "mandante": "Western Suburbs",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20240929.htm"
+ },
+ {
+  "data": "2024-10-05",
+  "rodada": "2",
+  "mandante": "Birkenhead United",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20241005.htm"
+ },
+ {
+  "data": "2024-10-05",
+  "rodada": "2",
+  "mandante": "Wellington Olympic",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20241005.htm"
+ },
+ {
+  "data": "2024-10-05",
+  "rodada": "2",
+  "mandante": "Western Springs",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 6,
+  "gols_visitante": 2,
+  "pagina": "A20241005.htm"
+ },
+ {
+  "data": "2024-10-06",
+  "rodada": "2",
+  "mandante": "Cashmere Technical",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20241006.htm"
+ },
+ {
+  "data": "2024-10-06",
+  "rodada": "2",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20241006.htm"
+ },
+ {
+  "data": "2024-10-12",
+  "rodada": "3",
+  "mandante": "Wellington Olympic",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20241006.htm"
+ },
+ {
+  "data": "2024-10-12",
+  "rodada": "3",
+  "mandante": "Western Springs",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20241006.htm"
+ },
+ {
+  "data": "2024-10-13",
+  "rodada": "3",
+  "mandante": "Auckland City",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20241013.htm"
+ },
+ {
+  "data": "2024-10-13",
+  "rodada": "3",
+  "mandante": "Coastal Spirit",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20241013.htm"
+ },
+ {
+  "data": "2024-10-13",
+  "rodada": "3",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20241013.htm"
+ },
+ {
+  "data": "2024-10-19",
+  "rodada": "4",
+  "mandante": "Birkenhead United",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20241019.htm"
+ },
+ {
+  "data": "2024-10-19",
+  "rodada": "4",
+  "mandante": "Cashmere Technical",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20241019.htm"
+ },
+ {
+  "data": "2024-10-19",
+  "rodada": "4",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20241019.htm"
+ },
+ {
+  "data": "2024-10-20",
+  "rodada": "4",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Western Springs",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20241020.htm"
+ },
+ {
+  "data": "2024-10-20",
+  "rodada": "4",
+  "mandante": "Western Suburbs",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20241020.htm"
+ },
+ {
+  "data": "2024-10-26",
+  "rodada": "5",
+  "mandante": "Western Springs",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20241020.htm"
+ },
+ {
+  "data": "2024-10-27",
+  "rodada": "5",
+  "mandante": "Birkenhead United",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20241027.htm"
+ },
+ {
+  "data": "2024-10-27",
+  "rodada": "5",
+  "mandante": "Cashmere Technical",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20241027.htm"
+ },
+ {
+  "data": "2024-10-27",
+  "rodada": "5",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20241027.htm"
+ },
+ {
+  "data": "2024-10-27",
+  "rodada": "5",
+  "mandante": "Western Suburbs",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20241027.htm"
+ },
+ {
+  "data": "2024-11-02",
+  "rodada": "6",
+  "mandante": "Coastal Spirit",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20241102.htm"
+ },
+ {
+  "data": "2024-11-02",
+  "rodada": "6",
+  "mandante": "Napier City Rovers",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20241102.htm"
+ },
+ {
+  "data": "2024-11-02",
+  "rodada": "6",
+  "mandante": "Wellington Olympic",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20241102.htm"
+ },
+ {
+  "data": "2024-11-03",
+  "rodada": "6",
+  "mandante": "Auckland City",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20241103.htm"
+ },
+ {
+  "data": "2024-11-03",
+  "rodada": "6",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20241103.htm"
+ },
+ {
+  "data": "2024-11-08",
+  "rodada": "7",
+  "mandante": "Wellington Olympic",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20241103.htm"
+ },
+ {
+  "data": "2024-11-09",
+  "rodada": "7",
+  "mandante": "Western Springs",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20241109.htm"
+ },
+ {
+  "data": "2024-11-10",
+  "rodada": "7",
+  "mandante": "Auckland City",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 3,
+  "gols_visitante": 4,
+  "pagina": "A20241109.htm"
+ },
+ {
+  "data": "2024-11-10",
+  "rodada": "7",
+  "mandante": "Coastal Spirit",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20241109.htm"
+ },
+ {
+  "data": "2024-11-10",
+  "rodada": "7",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20241109.htm"
+ },
+ {
+  "data": "2024-11-16",
+  "rodada": "8",
+  "mandante": "Cashmere Technical",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20241116.htm"
+ },
+ {
+  "data": "2024-11-17",
+  "rodada": "8",
+  "mandante": "Birkenhead United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20241116.htm"
+ },
+ {
+  "data": "2024-11-17",
+  "rodada": "8",
+  "mandante": "Napier City Rovers",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20241116.htm"
+ },
+ {
+  "data": "2024-11-17",
+  "rodada": "8",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20241116.htm"
+ },
+ {
+  "data": "2024-11-17",
+  "rodada": "8",
+  "mandante": "Western Suburbs",
+  "visitante": "Western Springs",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20241116.htm"
+ },
+ {
+  "data": "2024-11-23",
+  "rodada": "9",
+  "mandante": "Cashmere Technical",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20241123.htm"
+ },
+ {
+  "data": "2024-11-23",
+  "rodada": "9",
+  "mandante": "Wellington Olympic",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20241123.htm"
+ },
+ {
+  "data": "2024-11-23",
+  "rodada": "9",
+  "mandante": "Western Springs",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20241123.htm"
+ },
+ {
+  "data": "2024-11-24",
+  "rodada": "9",
+  "mandante": "Auckland City",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20241123.htm"
+ },
+ {
+  "data": "2024-11-24",
+  "rodada": "9",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20241123.htm"
+ }
+]

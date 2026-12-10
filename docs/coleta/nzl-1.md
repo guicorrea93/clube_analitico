@@ -24,6 +24,13 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - `nz97 / 406`: data da final no título ("6 April 1997 - Grand Final").
 - `nz01 / 326`: data da final no título ("Final [8 Sep, 2:45 pm]").
 - `nz03 / 349`: data da final na linha de cima ("(June 15, 14:00, North Harbour Stadium...)").
+- `nz96 / 248`: data das semifinais no título ("Semi Finals - 5 May 1996").
+- `nz96 / 255`: data das semifinais no título ("Semi Finals - 5 May 1996").
+- `nz96 / 263`: data no título ("Preliminary Final - 12 May 1996").
+- `nz97 / 387`: data no título ("22 March 1997 - Major Semi Final").
+- `nz97 / 394`: a página não dá a data; a Wikipédia en ("1996–97 National Summer Soccer League", que só cita a RSSSF) põe 22/03/1997, o dia da outra semifinal.
+- `nz97 / 399`: data no título ("28 March 1997 - Preliminary Final").
+- `nz03 / 342`: data na linha "[Jun 8]", acima do título do jogo; o ultimatenzsoccer também dá 8/6.
 - `nz00 / 137`: a página põe "Metro 0-4 Manawatu", mas os quatro autores (Patrick, George, Longley, Bernard) são do Miramar Rangers, e assim Manawatu e Miramar ficam com os 18 jogos da tabela.
 - `nz97 / 224`: Napier City Rovers 3-2 Waitakere City na página, sem autor dos gols do Waitakere; a tabela da mesma página conta 3-0 (gols do Waitakere e sofridos do Napier 2 a menos).
 - `nz78 / 34 / Hamilton / Woolston`: a matriz traz Hamilton 3-3 Woolston, mas a tabela da página (igual à da Wikipédia) dá derrota do Hamilton e vitória do Woolston, com um gol a menos do Hamilton: 2-3 (o outro jogo entre os dois, 0-3, não explica a diferença).

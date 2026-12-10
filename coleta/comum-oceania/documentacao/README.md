@@ -6,15 +6,15 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7480 | 2888 | 0 | 99 | 45 / 10 | não | be5a77d6 | 4 | [nzl-1](nzl-1.md) |
-| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 113 | 0 | 35 | 23 / 0 | não | be5a77d6 | 1 | [tah-1](tah-1.md) |
-| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | não | be5a77d6 | 2 | [ncl-1](ncl-1.md) |
-| Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 194 | 0 | 17 | 20 / 1 | não | be5a77d6 | 1 | [fij-1](fij-1.md) |
-| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 77 | 15 / 3 | não | be5a77d6 | 3 | [png-1](png-1.md) |
-| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | não | be5a77d6 | 0 | [sol-1](sol-1.md) |
-| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | ee9a12f0 | 0 | [van-1](van-1.md) |
-| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | não | edda2b6a | 0 | [cok-1](cok-1.md) |
-| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | não | 50978005 | 2 | [sam-1](sam-1.md) |
+| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7480 | 2888 | 0 | 99 | 45 / 10 | não | cb624823 | 4 | [nzl-1](nzl-1.md) |
+| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 113 | 0 | 35 | 23 / 0 | não | cb624823 | 1 | [tah-1](tah-1.md) |
+| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | não | cb624823 | 2 | [ncl-1](ncl-1.md) |
+| Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 194 | 0 | 17 | 20 / 1 | não | cb624823 | 1 | [fij-1](fij-1.md) |
+| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | não | cb624823 | 3 | [png-1](png-1.md) |
+| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | não | cb624823 | 0 | [sol-1](sol-1.md) |
+| Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | cb624823 | 0 | [van-1](van-1.md) |
+| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | não | cb624823 | 0 | [cok-1](cok-1.md) |
+| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | não | cb624823 | 2 | [sam-1](sam-1.md) |
 
 ## Pendências de todas as competições
 
@@ -22,7 +22,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **nzl-1:** Autores dos gols só de 1993-2007/08 (parte); de 2008/09 em diante só a página de cada jogo do ogol tem (não baixada).
 - **nzl-1:** Ligas regionais de 2023-2025 com divergências entre as fontes (Wikipédia, ogol e RSSSF): explicadas na conferência; a Central League 2025 tem 89 dos 90 jogos.
 - **nzl-1:** Artilheiros: não coletados (a RSSSF lista só em algumas temporadas; a Wikipédia tem nas temporadas recentes).
-- **nzl-1:** Datas: sem data em 1970-1995 (matrizes), nas ligas regionais de 2022-2024 (matriz da Wikipédia) e em 30 jogos regionais de 2025 (o ogol não tem); a final de 1994 sem data (nenhuma fonte achada).
+- **nzl-1:** Datas: sem data em 1970-1995 (matrizes) e nas ligas regionais de 2022-2024 (matriz da Wikipédia; o soccerassociation.com tem as datas, já baixadas: falta ligar, passo combinado com o Guilherme em 10/12); o mata-mata de 1994 (semifinais, final preliminar e final), uma semifinal de 1997/98 e 2 jogos de 1999 (a RSSSF dá só "[May ?]" e "[Aug ?]") sem data (nenhuma fonte achada; o Papers Past, com o The Press até 1995, só à mão).
+- **nzl-1:** Datas das ligas regionais de 2025: do ogol quando o jogo é único lá, senão do soccerassociation.com (30 jogos); os dois batem em 313 jogos e diferem em um dia em 9 (a conferir no passo de 2022-2024).
+- **nzl-1:** Fase nacional de 1994: o ultimatenzsoccer tem os 28 placares numa matriz sem mando de campo e sem data (só Central 1-8 Napier, 24/07/1994): ficam de fora.
 - **tah-1:** 1948-1967 e 1972-1998 só com o campeão (e o vice em 8 anos): nenhuma fonte aberta tem jogos ou tabelas.
 - **tah-1:** 1956, 1957 e 1961: a Wikipédia dá outro campeão (copia uma versão antiga da RSSSF); vale a RSSSF (decisão do Guilherme, 24/11/2026). Uma fonte da época (Journal de Tahiti) resolveria.
 - **tah-1:** 1998/99 a 2004/05 com parte dos jogos; 2010/11 (playoff) e 2011/12 só com as tabelas.
@@ -40,8 +42,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **png-1:** 2021 fora (abandonada, sem campeão); o campeonato amador de clubes (1976-2005) e a National Premier League rebelde (2017-2018) não entram: podem virar competições à parte.
 - **png-1:** Autores dos gols em poucas temporadas (a RSSSF quase não traz); artilheiros, cartões, estádio e público não coletados.
 - **png-1:** Cidade desconhecida de alguns clubes regionais de 2019 e 2022 (fica só a província).
-- **png-1:** 2014: o replay de Admiralty Palaiau x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.
-- **png-1:** Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) separados até decisão: as fontes achadas em 09/12 apontam o mesmo clube (ver coleta/png-1/clubes_png.py).
+- **png-1:** 2014: o replay de Admiralty Island (então Admiralty Palaiau) x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.
+- **png-1:** Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) são um clube só, "Admiralty Island" (Guilherme, 10/12/2026; fontes em coleta/png-1/clubes_png.py).
 - **sol-1:** 2000-2002 só com o campeão; 2004 só com a final (W.O.); 2011/12 só a tabela final; 2012/13 não houve.
 - **sol-1:** 2026 fora até o título sair (depende de punições pendentes na federação: Green Shield ou Central Coast).
 - **sol-1:** 2015/16: campeão Western United pela RSSSF (playoff final); a Wikipédia dá o Solomon Warriors (1º da fase regular).

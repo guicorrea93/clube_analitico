@@ -341,16 +341,31 @@ def _wiki_regional(e: Edicao) -> list[J]:
         if x["data"] < corte:
             k = (clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio), x["gols_mandante"], x["gols_visitante"])
             ogol.setdefault(k, []).append(x["data"])
+    # quando o ogol não resolve: a data do soccerassociation.com (baixar_soccerassociation.py), também só para jogo único
+    sa: dict[tuple, list[str]] = {}
+    arq_sa = PASTA_DADOS / "soccerassociation" / f"{e.temporada}.json"
+    if e.temporada in SA_TEMPORADAS and arq_sa.exists():
+        for x in json.loads(arq_sa.read_text(encoding="utf-8")):
+            k = (clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio), x["gols_mandante"], x["gols_visitante"])
+            sa.setdefault(k, []).append(x["data"])
     out = []
     for b in blocos:
         reg = next((v for k, v in _REGIAO_WIKI.items() if b["secao"].startswith(k)), None)
         if reg is None or (e.temporada, reg) in WIKI_FORA:
             continue
         for k, (a, c, gm, gv, cel) in enumerate(b["jogos"]):
-            datas = ogol.get((clube(a, e.ano_inicio), clube(c, e.ano_inicio), gm, gv), [])
-            out.append(J("wikipedia", k, "Fase regional", reg, a, c, gm, gv, data=datas[0] if len(datas) == 1 else None,
+            chave = (clube(a, e.ano_inicio), clube(c, e.ano_inicio), gm, gv)
+            datas = ogol.get(chave, [])
+            data = datas[0] if len(datas) == 1 else None
+            if data is None and len(sa.get(chave, [])) == 1:
+                data = sa[chave][0]
+            out.append(J("wikipedia", k, "Fase regional", reg, a, c, gm, gv, data=data,
                          nota=cel if re.search(r"[a-zA-Z]", cel) else "", origem="wikipedia"))
     return out
+
+
+# temporadas em que a data do soccerassociation.com completa a do ogol (Guilherme, 10/12/2026: 2025 agora; 2022-2024 depois)
+SA_TEMPORADAS = {"2025"}
 
 
 # ------------------------------------------------------------------------------------------------ campeões

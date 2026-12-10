@@ -383,3 +383,22 @@ Tefana com 2 jogos em 03/06/2006 (a página dá "[Jun 3]" e "[Jun 3?]"). Datas r
 **Para o agente 1:** recarregar as 9 ligas (nzl-1, tah-1, ncl-1, fij-1, png-1, sol-1, van-1, cok-1, sam-1); clubes que somem:
 "Takapuna City", "Tauranga City United" e "Lae FC" (PNG); fonte nova numa partida: "Wikipédia (en) + ogol" (png-1 2014).
 Escudos (NZL1-005, SOL1-001, VAN1-001, SAM1-004) são do agente 1.
+
+## Pendências que sobraram da revisão de 03/12 — 10/12/2026
+
+Pesquisa a fundo de 09/12 (2 agentes web); o Guilherme aprovou as recomendações em 10/12.
+- **PNG1-003:** Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) juntos em **"Admiralty Island"** (as fontes
+  tratam como o mesmo clube, que voltou em 2024; regra D-29 a). png-1: 76 clubes.
+- **NZL1-003 (resto):** os 30 jogos regionais de 2025 que ficaram sem data ganharam a do soccerassociation.com (fonte nova,
+  `coleta/nzl-1/baixar_soccerassociation.py`); 22 deles (os do Auckland City) batem também com a Wikipédia en do clube;
+  Auckland United 2-2 Auckland City em 23/08 (o FIFA+ dá 23/08; a Wikipédia, 22/08). Nenhum jogo regional de 2025 sem data.
+- **NZL1-004 (resto):** datas de título da RSSSF que o leitor não pegava: semifinais de 1996 (05/05) e final preliminar
+  (12/05); semifinal Napier x Central de 1996/97 (22/03) e final preliminar (28/03); final preliminar de 2003 (08/06, RSSSF e
+  ultimatenzsoccer); a outra semifinal de 1996/97 em 22/03 como "data aproximada (Wikipédia en)". 1996, North Shore x
+  Wellington United: o ultimatenzsoccer dá 2-2 (9-8 nos pênaltis); fica o 0-0 da RSSSF, com a nota.
+- **Continuam sem data (nenhuma fonte):** o mata-mata de 1994 (a Wikipédia en dá 17/10/1993 para a final, cópia da final de
+  1993), a semifinal de 1997/98 e 2 jogos de 1999 ("[May ?]", "[Aug ?]"). A fase nacional de 1994 (28 jogos) segue fora: o
+  ultimatenzsoccer tem os placares, mas sem mando nem data.
+- **Próximo passo combinado:** as datas das ligas regionais de 2022-2024 pelo soccerassociation.com (uns 950 jogos).
+
+**Para o agente 1:** recarregar nzl-1 e png-1; o clube "Admiralty Palaiau" some (os jogos passam ao "Admiralty Island").

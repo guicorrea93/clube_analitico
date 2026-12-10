@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 7480 (7478 com placar); **gols:** 26352; **gols com autor:** 2888 (11%); **cartões:** 0.
 - **Clubes:** 99; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 792 linhas.
-- **No banco:** ainda não; **último commit do pacote:** be5a77d6.
+- **No banco:** ainda não; **último commit do pacote:** cb624823.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2025, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2025: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 1933 | 27% | 0% | 28% | 0% | 0% | 0% | 8% | 0.0 |
 | 2000s | 10 | 846 | 100% | 0% | 96% | 0% | 0% | 0% | 80% | 0.0 |
 | 2010s | 10 | 740 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 5 | 1499 | 36% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 5 | 1499 | 38% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -309,7 +309,7 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **nz89 · 35:** «4-0*2-1» → «3-0 2-1»: Christchurch United x Manurewa: a matriz traz 4-0 com a nota "other sources give Christchurch vs Manurewa as 3-0"; a tabela da página (e a da Wikipédia) conta 3-0 (o asterisco colado também impedia a leitura da matriz)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 21)
 
 - **nz01 · 322:** None
 - **nz93 · 224:** ({'data': '1993-10-17'}, 'data da final na linha de cima ("Oct 17, McKinlay Park, Auckland")')
@@ -318,6 +318,13 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 - **nz97 · 406:** ({'data': '1997-04-06'}, 'data da final no título ("6 April 1997 - Grand Final")')
 - **nz01 · 326:** ({'data': '2001-09-08'}, 'data da final no título ("Final [8 Sep, 2:45 pm]")')
 - **nz03 · 349:** ({'data': '2003-06-15'}, 'data da final na linha de cima ("(June 15, 14:00, North Harbour Stadium...)")')
+- **nz96 · 248:** ({'data': '1996-05-05'}, 'data das semifinais no título ("Semi Finals - 5 May 1996")')
+- **nz96 · 255:** ({'data': '1996-05-05', 'nota': '9-8 pens.; o ultimatenzsoccer dá 2-2 (também 9-8 nos pênaltis); vale o 0-0 da RSSSF e da Wikipédia en'}, 'data das semifinais no título ("Semi Finals - 5 May 1996")')
+- **nz96 · 263:** ({'data': '1996-05-12'}, 'data no título ("Preliminary Final - 12 May 1996")')
+- **nz97 · 387:** ({'data': '1997-03-22'}, 'data no título ("22 March 1997 - Major Semi Final")')
+- **nz97 · 394:** ({'data': '1997-03-22', 'nota': 'data aproximada (Wikipédia en)'}, 'a página não dá a data; a Wikipédia en ("1996–97 National Summer Soccer League", que só cita a RSSSF) põe 22/03/1997, o dia da outra semifinal')
+- **nz97 · 399:** ({'data': '1997-03-28'}, 'data no título ("28 March 1997 - Preliminary Final")')
+- **nz03 · 342:** ({'data': '2003-06-08'}, 'data na linha "[Jun 8]", acima do título do jogo; o ultimatenzsoccer também dá 8/6')
 - **nz00 · 137:** ({'visitante': 'Miramar'}, 'a página põe "Metro 0-4 Manawatu", mas os quatro autores (Patrick, George, Longley, Bernard) são do Miramar Rangers, e assim Manawatu e Miramar ficam com os 18 jogos da tabela')
 - **nz97 · 224:** ({'gv': 0}, 'Napier City Rovers 3-2 Waitakere City na página, sem autor dos gols do Waitakere; a tabela da mesma página conta 3-0 (gols do Waitakere e sofridos do Napier 2 a menos)')
 - **nz78 · 34 · Hamilton · Woolston:** ({'gm': 2}, 'a matriz traz Hamilton 3-3 Woolston, mas a tabela da página (igual à da Wikipédia) dá derrota do Hamilton e vitória do Woolston, com um gol a menos do Hamilton: 2-3 (o outro jogo entre os dois, 0-3, não explica a diferença)')
@@ -388,7 +395,9 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - Autores dos gols só de 1993-2007/08 (parte); de 2008/09 em diante só a página de cada jogo do ogol tem (não baixada).
 - Ligas regionais de 2023-2025 com divergências entre as fontes (Wikipédia, ogol e RSSSF): explicadas na conferência; a Central League 2025 tem 89 dos 90 jogos.
 - Artilheiros: não coletados (a RSSSF lista só em algumas temporadas; a Wikipédia tem nas temporadas recentes).
-- Datas: sem data em 1970-1995 (matrizes), nas ligas regionais de 2022-2024 (matriz da Wikipédia) e em 30 jogos regionais de 2025 (o ogol não tem); a final de 1994 sem data (nenhuma fonte achada).
+- Datas: sem data em 1970-1995 (matrizes) e nas ligas regionais de 2022-2024 (matriz da Wikipédia; o soccerassociation.com tem as datas, já baixadas: falta ligar, passo combinado com o Guilherme em 10/12); o mata-mata de 1994 (semifinais, final preliminar e final), uma semifinal de 1997/98 e 2 jogos de 1999 (a RSSSF dá só "[May ?]" e "[Aug ?]") sem data (nenhuma fonte achada; o Papers Past, com o The Press até 1995, só à mão).
+- Datas das ligas regionais de 2025: do ogol quando o jogo é único lá, senão do soccerassociation.com (30 jogos); os dois batem em 313 jogos e diferem em um dia em 9 (a conferir no passo de 2022-2024).
+- Fase nacional de 1994: o ultimatenzsoccer tem os 28 placares numa matriz sem mando de campo e sem data (só Central 1-8 Napier, 24/07/1994): ficam de fora.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-1.md`):
 
@@ -406,6 +415,7 @@ Código em `coleta/nzl-1/`:
 | `autores.py` | Separa os autores dos gols do texto da RSSSF ("Mark Elrick 78', 95' - Jeremy Seales 1'") em gols, um por linha. |
 | `baixar_ogol.py` | Baixa os calendários do ogol da liga neozelandesa (2004/05 a 2025) para data/cache/ogol-nzl-1/ e grava o resumo dos jogos |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF da Nova Zelândia para data/coleta/nzl-1/rsssf/ (lista de campeões, histórico e uma página |
+| `baixar_soccerassociation.py` | Baixa do soccerassociation.com os resultados da liga neozelandesa de 2022 a 2025 (ligas regionais e fase nacional), com a |
 | `baixar_wikipedia.py` | Baixa o wikitexto das páginas da Wikipédia em inglês das temporadas da liga neozelandesa para data/coleta/nzl-1/wikipedia/. |
 | `clubes_nzl.py` | Identidade dos clubes da Nova Zelândia (nzl-1): cada grafia da RSSSF e do ogol vira um clube, com cidade e região. |
 | `conferir.py` | Confere a soma dos jogos de cada fase (e grupo) com as tabelas publicadas pela RSSSF no mesmo trecho. |
@@ -422,6 +432,7 @@ Código em `coleta/nzl-1/`:
 ```
 python coleta/nzl-1/baixar_ogol.py
 python coleta/nzl-1/baixar_rsssf.py
+python coleta/nzl-1/baixar_soccerassociation.py
 python coleta/nzl-1/baixar_wikipedia.py
 python coleta/nzl-1/importar.py
 python coleta/nzl-1/conferir.py [-v temporada]   # divergências

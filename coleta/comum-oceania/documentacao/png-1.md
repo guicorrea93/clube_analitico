@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 19, de 2006 a 2026; 0 sem jogos.
 - **Jogos:** 1337 (1330 com placar); **gols:** 4704; **gols com autor:** 541 (12%); **cartões:** 0.
-- **Clubes:** 77; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 76; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** ainda não; **último commit do pacote:** be5a77d6.
+- **No banco:** ainda não; **último commit do pacote:** cb624823.
 - **Observação da competição:** 1ª divisão de Papua-Nova Guiné desde 2006: a National Soccer League, semiprofissional, rebatizada Premier Soccer League em 2023, uma edição por título, como na lista de campeões da RSSSF (2021, abandonada, fica de fora). Fase regular (ou conferências regionais) e o mata-mata dos primeiros. O campeonato amador de clubes (1976-2005) não entra.
 
 ## 2. Edições, fontes e regras
@@ -248,16 +248,18 @@ Decisões aprovadas pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (RS
   Wawens); "Oro FC" (NC Civil Works Oro em 2013; "Oro" sozinho é o clube do México); "Tavur" (West New Britain Tavur em 2013); "Lahi" (Lahi Snax em 2019);
   "Greengold" (NBPOL Greengold Liners em 2019); "Rabaul Radazz"; "FC Kutubu"; "NCD" (National Capital District FC);
 - separados: Morobe Wawens, Besta PNG United, Besta Madang Fighters ("Madang Besta" na RSSSF, 2007/08), Gigira Laitepo United (2015/16, zona
-  sul: franquia nova "com nome parecido", Gigira Amoana em 2017; Wikipédia), Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026), Goroka Gosiha (2015/16) e Goroka FC (2022), Mount Hagen FC (2019) e
+  sul: franquia nova "com nome parecido", Gigira Amoana em 2017; Wikipédia), Goroka Gosiha (2015/16) e Goroka FC (2022), Mount Hagen FC (2019) e
   Hagen FC (2022), Markham FC (2019) e Radza FC (Markham, 2022), Aporro Mai (Kutubu, 2019) e FC Kutubu (2019/20); Blue Kumuls
   (Mount Hagen, 2019; não confundir com o Blue Kumuls de Lae, hoje Morobe United) e Ape Aporo (2022: fusão dele com o Aporro Mai);
 - "Central United Port Moresby": o Central United de 2019 (a NZ tem o Central United de Auckland).
-- Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) seguem separados (decisão D-66 f do Guilherme, 09/12/2026:
-  até achar fonte; revisão de 03/12, PNG1-003). Pesquisa de 09/12: as fontes tratam os dois como o mesmo clube de Manus, que
+- "Admiralty Island": o Admiralty Palaiau (2014-2015/16) e o Admiralty Island (2024-2026) são um clube só (decisão do
+  Guilherme, 10/12/2026, pela pesquisa abaixo e pela regra D-29 a; antes, D-66 f os mantinha separados até achar fonte;
+  revisão de 03/12, PNG1-003). Cidade vazia: a RSSSF põe o clube em Port Moresby (2014-2015) e em Lae (2015/16), e desde 2024
+  ele é da província de Manus. Pesquisa de 09/12: as fontes tratam os dois como o mesmo clube de Manus, que
   voltou: The National (26/06/2024): "Admiralty FC, returning to the national league", "last competed in the then National
   Soccer League in 2015"; Wikipédia en: um artigo só ("Admiralty F.C. (Papua New Guinea)", fundado em 2013, dono a Admiralty
   Peliau Limited, do governo provincial; a PSL 2024 diz "After a nine-year absence, Admiralty Islands return"); ogol: um
-  cadastro só (97876) para 2015, 2015/16 e 2026. Nenhuma fonte fala em clube novo. Levado ao Guilherme para juntar.
+  cadastro só (97876) para 2015, 2015/16 e 2026. Nenhuma fonte fala em clube novo.
 
 Uso: clube(nome, ano) -> nome de exibição (ou None).
 ```
@@ -276,8 +278,8 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2021 fora (abandonada, sem campeão); o campeonato amador de clubes (1976-2005) e a National Premier League rebelde (2017-2018) não entram: podem virar competições à parte.
 - Autores dos gols em poucas temporadas (a RSSSF quase não traz); artilheiros, cartões, estádio e público não coletados.
 - Cidade desconhecida de alguns clubes regionais de 2019 e 2022 (fica só a província).
-- 2014: o replay de Admiralty Palaiau x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.
-- Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) separados até decisão: as fontes achadas em 09/12 apontam o mesmo clube (ver coleta/png-1/clubes_png.py).
+- 2014: o replay de Admiralty Island (então Admiralty Palaiau) x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.
+- Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) são um clube só, "Admiralty Island" (Guilherme, 10/12/2026; fontes em coleta/png-1/clubes_png.py).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/png-1.md`):
 

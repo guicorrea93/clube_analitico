@@ -1,0 +1,3206 @@
+[
+ {
+  "data": "2022-03-25",
+  "rodada": "1",
+  "mandante": "North Wellington",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Auckland City",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Auckland United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Christchurch United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Mosgiel",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "North Shore United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Petone",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Takapuna",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Waiheke United",
+  "visitante": "Manukau United",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-26",
+  "rodada": "1",
+  "mandante": "Wellington United",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-27",
+  "rodada": "1",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Green Island",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-03-27",
+  "rodada": "1",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220325.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Auckland City",
+  "visitante": "Takapuna",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Christchurch United",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Green Island",
+  "visitante": "Nomads United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Manukau United",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Melville United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Mosgiel",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "North Shore United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Wellington Olympic",
+  "visitante": "Wellington United",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Petone",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-02",
+  "rodada": "2",
+  "mandante": "Western Springs",
+  "visitante": "Waiheke United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-03",
+  "rodada": "2",
+  "mandante": "Waterside Karori",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-03",
+  "rodada": "2",
+  "mandante": "Western Suburbs",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 0,
+  "gols_visitante": 8,
+  "pagina": "A20220402.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Auckland United",
+  "visitante": "Western Springs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Bay Olympic",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Christchurch United",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Nomads United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 6,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "North Shore United",
+  "visitante": "Manukau United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "North Wellington",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Selwyn United",
+  "visitante": "Green Island",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Takapuna",
+  "visitante": "Melville United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Waiheke United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Waterside Karori",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-09",
+  "rodada": "3",
+  "mandante": "Wellington United",
+  "visitante": "Petone",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-10",
+  "rodada": "3",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-10",
+  "rodada": "3",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Mosgiel",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-10",
+  "rodada": "3",
+  "mandante": "Western Suburbs",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-12",
+  "rodada": "1",
+  "mandante": "Nomads United",
+  "visitante": "Selwyn United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220409.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Auckland City",
+  "visitante": "Waiheke United",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Auckland United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Birkenhead United",
+  "visitante": "Melville United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Manukau United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Miramar Rangers",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Napier City Rovers",
+  "visitante": "Petone",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Takapuna",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Waterside Karori",
+  "visitante": "Wellington United",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Western Springs",
+  "visitante": "North Shore United",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-15",
+  "rodada": "4",
+  "mandante": "Western Suburbs",
+  "visitante": "North Wellington",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-16",
+  "rodada": "4",
+  "mandante": "Cashmere Technical",
+  "visitante": "Selwyn United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-16",
+  "rodada": "4",
+  "mandante": "Christchurch United",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-16",
+  "rodada": "4",
+  "mandante": "Coastal Spirit",
+  "visitante": "Green Island",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-16",
+  "rodada": "4",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-16",
+  "rodada": "4",
+  "mandante": "Mosgiel",
+  "visitante": "Nomads United",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220415.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "5",
+  "mandante": "Bay Olympic",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "5",
+  "mandante": "Birkenhead United",
+  "visitante": "Western Springs",
+  "gols_mandante": 5,
+  "gols_visitante": 2,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "5",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Waiheke United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "1",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "5",
+  "mandante": "Melville United",
+  "visitante": "Manukau United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "2",
+  "mandante": "Napier City Rovers",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "5",
+  "mandante": "North Shore United",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 7,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-18",
+  "rodada": "5",
+  "mandante": "Takapuna",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220418.htm"
+ },
+ {
+  "data": "2022-04-22",
+  "rodada": "5",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "6",
+  "mandante": "Auckland United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "6",
+  "mandante": "Bay Olympic",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "6",
+  "mandante": "Birkenhead United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "6",
+  "mandante": "Manukau United",
+  "visitante": "Western Springs",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "5",
+  "mandante": "Nomads United",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 8,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "6",
+  "mandante": "North Shore United",
+  "visitante": "Takapuna",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "5",
+  "mandante": "North Wellington",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "5",
+  "mandante": "Petone",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "5",
+  "mandante": "Selwyn United",
+  "visitante": "Mosgiel",
+  "gols_mandante": 4,
+  "gols_visitante": 4,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "6",
+  "mandante": "Waiheke United",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 6,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "5",
+  "mandante": "Wellington Olympic",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-23",
+  "rodada": "5",
+  "mandante": "Wellington United",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-24",
+  "rodada": "5",
+  "mandante": "Green Island",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-24",
+  "rodada": "5",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-24",
+  "rodada": "5",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-25",
+  "rodada": "2",
+  "mandante": "Coastal Spirit",
+  "visitante": "Selwyn United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-29",
+  "rodada": "6",
+  "mandante": "Christchurch United",
+  "visitante": "Selwyn United",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220422.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "7",
+  "mandante": "Auckland City",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Coastal Spirit",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Nomads United",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "7",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Manukau United",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "7",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "North Shore United",
+  "gols_mandante": 6,
+  "gols_visitante": 0,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "7",
+  "mandante": "Melville United",
+  "visitante": "Western Springs",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Miramar Rangers",
+  "visitante": "Wellington United",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Mosgiel",
+  "visitante": "Green Island",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "7",
+  "mandante": "Takapuna",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Waterside Karori",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-04-30",
+  "rodada": "6",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-01",
+  "rodada": "6",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-01",
+  "rodada": "7",
+  "mandante": "Waiheke United",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-01",
+  "rodada": "6",
+  "mandante": "Western Suburbs",
+  "visitante": "Petone",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "8",
+  "mandante": "Bay Olympic",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "8",
+  "mandante": "Birkenhead United",
+  "visitante": "Takapuna",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Cashmere Technical",
+  "visitante": "Mosgiel",
+  "gols_mandante": 11,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Green Island",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "8",
+  "mandante": "Manukau United",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "8",
+  "mandante": "Melville United",
+  "visitante": "Auckland United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Nomads United",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "8",
+  "mandante": "North Shore United",
+  "visitante": "Waiheke United",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "North Wellington",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Petone",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Selwyn United",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "7",
+  "mandante": "Wellington United",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-07",
+  "rodada": "8",
+  "mandante": "Western Springs",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-08",
+  "rodada": "7",
+  "mandante": "Napier City Rovers",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-08",
+  "rodada": "7",
+  "mandante": "Wellington Olympic",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220430.htm"
+ },
+ {
+  "data": "2022-05-14",
+  "rodada": "9",
+  "mandante": "Auckland City",
+  "visitante": "Western Springs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220514.htm"
+ },
+ {
+  "data": "2022-05-14",
+  "rodada": "9",
+  "mandante": "Auckland United",
+  "visitante": "North Shore United",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20220514.htm"
+ },
+ {
+  "data": "2022-05-14",
+  "rodada": "9",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220514.htm"
+ },
+ {
+  "data": "2022-05-14",
+  "rodada": "9",
+  "mandante": "Melville United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220514.htm"
+ },
+ {
+  "data": "2022-05-14",
+  "rodada": "9",
+  "mandante": "Takapuna",
+  "visitante": "Manukau United",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220514.htm"
+ },
+ {
+  "data": "2022-05-14",
+  "rodada": "9",
+  "mandante": "Waiheke United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220514.htm"
+ },
+ {
+  "data": "2022-05-20",
+  "rodada": "8",
+  "mandante": "Christchurch United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "10",
+  "mandante": "Bay Olympic",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "10",
+  "mandante": "Birkenhead United",
+  "visitante": "Waiheke United",
+  "gols_mandante": 5,
+  "gols_visitante": 3,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "Coastal Spirit",
+  "visitante": "Mosgiel",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Green Island",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "10",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Selwyn United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "Miramar Rangers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Nomads United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "10",
+  "mandante": "North Shore United",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 7,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "North Wellington",
+  "visitante": "Wellington United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "8",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-21",
+  "rodada": "10",
+  "mandante": "Western Springs",
+  "visitante": "Takapuna",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-22",
+  "rodada": "8",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Petone",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-22",
+  "rodada": "8",
+  "mandante": "Western Suburbs",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220520.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "11",
+  "mandante": "Auckland City",
+  "visitante": "Auckland United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "11",
+  "mandante": "Bay Olympic",
+  "visitante": "Western Springs",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Cashmere Technical",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "11",
+  "mandante": "Eastern Suburbs",
+  "visitante": "North Shore United",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Green Island",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "11",
+  "mandante": "Manukau United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "11",
+  "mandante": "Melville United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Nomads United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Petone",
+  "visitante": "North Wellington",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Selwyn United",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "11",
+  "mandante": "Takapuna",
+  "visitante": "Waiheke United",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Waterside Karori",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Wellington Olympic",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 10,
+  "gols_visitante": 0,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-28",
+  "rodada": "9",
+  "mandante": "Wellington United",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-29",
+  "rodada": "9",
+  "mandante": "Mosgiel",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-05-29",
+  "rodada": "9",
+  "mandante": "Napier City Rovers",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220528.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "12",
+  "mandante": "Bay Olympic",
+  "visitante": "North Shore United",
+  "gols_mandante": 7,
+  "gols_visitante": 0,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "12",
+  "mandante": "Birkenhead United",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "2",
+  "mandante": "Cashmere Technical",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "12",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Takapuna",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "12",
+  "mandante": "Manukau United",
+  "visitante": "Waiheke United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "12",
+  "mandante": "Melville United",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-04",
+  "rodada": "12",
+  "mandante": "Western Springs",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 5,
+  "pagina": "A20220604.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "13",
+  "mandante": "Auckland United",
+  "visitante": "Manukau United",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "13",
+  "mandante": "Bay Olympic",
+  "visitante": "Melville United",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "13",
+  "mandante": "Birkenhead United",
+  "visitante": "North Shore United",
+  "gols_mandante": 6,
+  "gols_visitante": 0,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Cashmere Technical",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Green Island",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "13",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Mosgiel",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Petone",
+  "visitante": "Wellington United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Selwyn United",
+  "visitante": "Nomads United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "13",
+  "mandante": "Takapuna",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "13",
+  "mandante": "Waiheke United",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Wellington Olympic",
+  "visitante": "North Wellington",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-11",
+  "rodada": "10",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-12",
+  "rodada": "10",
+  "mandante": "Coastal Spirit",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-12",
+  "rodada": "10",
+  "mandante": "Napier City Rovers",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-21",
+  "rodada": "10",
+  "mandante": "Manukau United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220611.htm"
+ },
+ {
+  "data": "2022-06-24",
+  "rodada": "14",
+  "mandante": "Melville United",
+  "visitante": "Takapuna",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-24",
+  "rodada": "14",
+  "mandante": "Western Springs",
+  "visitante": "Auckland United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "14",
+  "mandante": "Auckland City",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "14",
+  "mandante": "Birkenhead United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Christchurch United",
+  "gols_mandante": 3,
+  "gols_visitante": 4,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "14",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Waiheke United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Mosgiel",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "14",
+  "mandante": "Manukau United",
+  "visitante": "North Shore United",
+  "gols_mandante": 6,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Miramar Rangers",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 9,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Nomads United",
+  "visitante": "Green Island",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "North Wellington",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Petone",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Selwyn United",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-25",
+  "rodada": "11",
+  "mandante": "Wellington United",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-26",
+  "rodada": "11",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220624.htm"
+ },
+ {
+  "data": "2022-06-29",
+  "rodada": "21",
+  "mandante": "Auckland City",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-01",
+  "rodada": "12",
+  "mandante": "Christchurch United",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "15",
+  "mandante": "Bay Olympic",
+  "visitante": "Manukau United",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Cashmere Technical",
+  "visitante": "Nomads United",
+  "gols_mandante": 9,
+  "gols_visitante": 1,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Coastal Spirit",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "15",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Green Island",
+  "visitante": "Selwyn United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "15",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Takapuna",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "15",
+  "mandante": "Melville United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Miramar Rangers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Mosgiel",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "15",
+  "mandante": "North Shore United",
+  "visitante": "Western Springs",
+  "gols_mandante": 1,
+  "gols_visitante": 6,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "15",
+  "mandante": "Waiheke United",
+  "visitante": "Auckland City",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Waterside Karori",
+  "visitante": "North Wellington",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-02",
+  "rodada": "12",
+  "mandante": "Wellington Olympic",
+  "visitante": "Petone",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-03",
+  "rodada": "12",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington United",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-03",
+  "rodada": "12",
+  "mandante": "Western Suburbs",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220629.htm"
+ },
+ {
+  "data": "2022-07-13",
+  "rodada": "18",
+  "mandante": "Birkenhead United",
+  "visitante": "Auckland City",
+  "gols_mandante": 3,
+  "gols_visitante": 5,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "16",
+  "mandante": "Auckland City",
+  "visitante": "North Shore United",
+  "gols_mandante": 6,
+  "gols_visitante": 0,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "16",
+  "mandante": "Auckland United",
+  "visitante": "Takapuna",
+  "gols_mandante": 3,
+  "gols_visitante": 3,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "16",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Green Island",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "16",
+  "mandante": "Manukau United",
+  "visitante": "Melville United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Nomads United",
+  "visitante": "Mosgiel",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "North Wellington",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Petone",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Selwyn United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "16",
+  "mandante": "Waiheke United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Wellington Olympic",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "13",
+  "mandante": "Wellington United",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-16",
+  "rodada": "16",
+  "mandante": "Western Springs",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-17",
+  "rodada": "13",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-17",
+  "rodada": "13",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20220713.htm"
+ },
+ {
+  "data": "2022-07-19",
+  "rodada": "19",
+  "mandante": "Auckland City",
+  "visitante": "Manukau United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "17",
+  "mandante": "Auckland City",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "14",
+  "mandante": "Cashmere Technical",
+  "visitante": "Green Island",
+  "gols_mandante": 8,
+  "gols_visitante": 0,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "14",
+  "mandante": "Coastal Spirit",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "17",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "17",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Auckland United",
+  "gols_mandante": 3,
+  "gols_visitante": 5,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "17",
+  "mandante": "Melville United",
+  "visitante": "Waiheke United",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "14",
+  "mandante": "Miramar Rangers",
+  "visitante": "North Wellington",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "14",
+  "mandante": "Mosgiel",
+  "visitante": "Selwyn United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "17",
+  "mandante": "Takapuna",
+  "visitante": "North Shore United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "14",
+  "mandante": "Waterside Karori",
+  "visitante": "Petone",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-23",
+  "rodada": "14",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-24",
+  "rodada": "14",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 5,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-24",
+  "rodada": "14",
+  "mandante": "Western Suburbs",
+  "visitante": "Wellington United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220719.htm"
+ },
+ {
+  "data": "2022-07-30",
+  "rodada": "17",
+  "mandante": "Western Springs",
+  "visitante": "Manukau United",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "18",
+  "mandante": "Auckland United",
+  "visitante": "Waiheke United",
+  "gols_mandante": 7,
+  "gols_visitante": 0,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "18",
+  "mandante": "Bay Olympic",
+  "visitante": "Takapuna",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Cashmere Technical",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Green Island",
+  "visitante": "Mosgiel",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "18",
+  "mandante": "Manukau United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Nomads United",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "18",
+  "mandante": "North Shore United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "North Wellington",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Petone",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Selwyn United",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Wellington Olympic",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "15",
+  "mandante": "Wellington United",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-06",
+  "rodada": "18",
+  "mandante": "Western Springs",
+  "visitante": "Melville United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-07",
+  "rodada": "15",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-07",
+  "rodada": "15",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-09",
+  "rodada": "14",
+  "mandante": "Christchurch United",
+  "visitante": "Nomads United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220730.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "19",
+  "mandante": "Auckland United",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Christchurch United",
+  "visitante": "Green Island",
+  "gols_mandante": 9,
+  "gols_visitante": 1,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Coastal Spirit",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Selwyn United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "19",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Western Springs",
+  "gols_mandante": 0,
+  "gols_visitante": 0,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Nomads United",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "19",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Miramar Rangers",
+  "visitante": "Petone",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Mosgiel",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 0,
+  "gols_visitante": 8,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "19",
+  "mandante": "Takapuna",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "19",
+  "mandante": "Waiheke United",
+  "visitante": "North Shore United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Waterside Karori",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-13",
+  "rodada": "16",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "North Wellington",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-14",
+  "rodada": "16",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Wellington United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-14",
+  "rodada": "16",
+  "mandante": "Western Suburbs",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 11,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-17",
+  "rodada": "10",
+  "mandante": "Miramar Rangers",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220813.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "20",
+  "mandante": "Bay Olympic",
+  "visitante": "Waiheke United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Cashmere Technical",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Green Island",
+  "visitante": "Dunedin City Royals",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "20",
+  "mandante": "Manukau United",
+  "visitante": "Takapuna",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Mosgiel",
+  "visitante": "Coastal Spirit",
+  "gols_mandante": 0,
+  "gols_visitante": 5,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Napier City Rovers",
+  "visitante": "Western Suburbs",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Nomads United",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 3,
+  "gols_visitante": 5,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "20",
+  "mandante": "North Shore United",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 6,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Petone",
+  "visitante": "Havelock North Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Selwyn United",
+  "visitante": "Ferrymead Bays",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Waterside Karori",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "17",
+  "mandante": "Wellington United",
+  "visitante": "North Wellington",
+  "gols_mandante": 5,
+  "gols_visitante": 1,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-20",
+  "rodada": "20",
+  "mandante": "Western Springs",
+  "visitante": "Auckland City",
+  "gols_mandante": 3,
+  "gols_visitante": 5,
+  "pagina": "A20220820.htm"
+ },
+ {
+  "data": "2022-08-23",
+  "rodada": "20",
+  "mandante": "Birkenhead United",
+  "visitante": "Hamilton Wanderers",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-24",
+  "rodada": "20",
+  "mandante": "Eastern Suburbs",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "21",
+  "mandante": "Auckland United",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 5,
+  "gols_visitante": 0,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "18",
+  "mandante": "Christchurch United",
+  "visitante": "Mosgiel",
+  "gols_mandante": 10,
+  "gols_visitante": 0,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "18",
+  "mandante": "Coastal Spirit",
+  "visitante": "Nomads United",
+  "gols_mandante": 0,
+  "gols_visitante": 2,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "18",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 4,
+  "gols_visitante": 5,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "18",
+  "mandante": "Ferrymead Bays",
+  "visitante": "Green Island",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "21",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Manukau United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "21",
+  "mandante": "Melville United",
+  "visitante": "North Shore United",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "21",
+  "mandante": "Takapuna",
+  "visitante": "Western Springs",
+  "gols_mandante": 4,
+  "gols_visitante": 4,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-27",
+  "rodada": "21",
+  "mandante": "Waiheke United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-28",
+  "rodada": "18",
+  "mandante": "Havelock North Wanderers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 7,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-28",
+  "rodada": "18",
+  "mandante": "Miramar Rangers",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-28",
+  "rodada": "18",
+  "mandante": "Nelson Suburbs",
+  "visitante": "Selwyn United",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-28",
+  "rodada": "18",
+  "mandante": "North Wellington",
+  "visitante": "Petone",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-28",
+  "rodada": "18",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Wellington United",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-08-28",
+  "rodada": "18",
+  "mandante": "Western Suburbs",
+  "visitante": "Waterside Karori",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20220823.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "22",
+  "mandante": "Auckland United",
+  "visitante": "Auckland City",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "22",
+  "mandante": "Birkenhead United",
+  "visitante": "Manukau United",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "14",
+  "mandante": "Dunedin City Royals",
+  "visitante": "Nelson Suburbs",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "22",
+  "mandante": "Hamilton Wanderers",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "22",
+  "mandante": "North Shore United",
+  "visitante": "Eastern Suburbs",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "22",
+  "mandante": "Waiheke United",
+  "visitante": "Takapuna",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-03",
+  "rodada": "22",
+  "mandante": "Western Springs",
+  "visitante": "Bay Olympic",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-09-23",
+  "rodada": "17",
+  "mandante": "Wellington Olympic",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20220903.htm"
+ },
+ {
+  "data": "2022-10-01",
+  "rodada": "1",
+  "mandante": "Cashmere Technical",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 4,
+  "gols_visitante": 0,
+  "pagina": "A20221001.htm"
+ },
+ {
+  "data": "2022-10-01",
+  "rodada": "1",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20221001.htm"
+ },
+ {
+  "data": "2022-10-01",
+  "rodada": "1",
+  "mandante": "Wellington Olympic",
+  "visitante": "Auckland City",
+  "gols_mandante": 1,
+  "gols_visitante": 2,
+  "pagina": "A20221001.htm"
+ },
+ {
+  "data": "2022-10-02",
+  "rodada": "1",
+  "mandante": "Auckland United",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 0,
+  "pagina": "A20221002.htm"
+ },
+ {
+  "data": "2022-10-02",
+  "rodada": "1",
+  "mandante": "Birkenhead United",
+  "visitante": "Christchurch United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20221002.htm"
+ },
+ {
+  "data": "2022-10-08",
+  "rodada": "2",
+  "mandante": "Auckland City",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20221002.htm"
+ },
+ {
+  "data": "2022-10-08",
+  "rodada": "2",
+  "mandante": "Christchurch United",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20221002.htm"
+ },
+ {
+  "data": "2022-10-08",
+  "rodada": "2",
+  "mandante": "Miramar Rangers",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 4,
+  "pagina": "A20221002.htm"
+ },
+ {
+  "data": "2022-10-09",
+  "rodada": "2",
+  "mandante": "Melville United",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 4,
+  "pagina": "A20221009.htm"
+ },
+ {
+  "data": "2022-10-09",
+  "rodada": "2",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Auckland United",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20221009.htm"
+ },
+ {
+  "data": "2022-10-15",
+  "rodada": "3",
+  "mandante": "Auckland United",
+  "visitante": "Christchurch United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20221009.htm"
+ },
+ {
+  "data": "2022-10-15",
+  "rodada": "3",
+  "mandante": "Birkenhead United",
+  "visitante": "Auckland City",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20221009.htm"
+ },
+ {
+  "data": "2022-10-15",
+  "rodada": "3",
+  "mandante": "Napier City Rovers",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 2,
+  "pagina": "A20221009.htm"
+ },
+ {
+  "data": "2022-10-16",
+  "rodada": "3",
+  "mandante": "Cashmere Technical",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20221016.htm"
+ },
+ {
+  "data": "2022-10-16",
+  "rodada": "3",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Melville United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20221016.htm"
+ },
+ {
+  "data": "2022-10-22",
+  "rodada": "4",
+  "mandante": "Christchurch United",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20221016.htm"
+ },
+ {
+  "data": "2022-10-22",
+  "rodada": "4",
+  "mandante": "Melville United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20221016.htm"
+ },
+ {
+  "data": "2022-10-22",
+  "rodada": "4",
+  "mandante": "Wellington Olympic",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20221016.htm"
+ },
+ {
+  "data": "2022-10-23",
+  "rodada": "4",
+  "mandante": "Auckland City",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 3,
+  "gols_visitante": 0,
+  "pagina": "A20221023.htm"
+ },
+ {
+  "data": "2022-10-23",
+  "rodada": "4",
+  "mandante": "Miramar Rangers",
+  "visitante": "Auckland United",
+  "gols_mandante": 0,
+  "gols_visitante": 1,
+  "pagina": "A20221023.htm"
+ },
+ {
+  "data": "2022-10-29",
+  "rodada": "5",
+  "mandante": "Auckland United",
+  "visitante": "Auckland City",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20221023.htm"
+ },
+ {
+  "data": "2022-10-29",
+  "rodada": "5",
+  "mandante": "Napier City Rovers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 2,
+  "gols_visitante": 5,
+  "pagina": "A20221023.htm"
+ },
+ {
+  "data": "2022-10-29",
+  "rodada": "5",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20221023.htm"
+ },
+ {
+  "data": "2022-10-30",
+  "rodada": "5",
+  "mandante": "Birkenhead United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 5,
+  "gols_visitante": 3,
+  "pagina": "A20221030.htm"
+ },
+ {
+  "data": "2022-10-30",
+  "rodada": "5",
+  "mandante": "Christchurch United",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 5,
+  "pagina": "A20221030.htm"
+ },
+ {
+  "data": "2022-11-05",
+  "rodada": "6",
+  "mandante": "Auckland City",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20221030.htm"
+ },
+ {
+  "data": "2022-11-05",
+  "rodada": "6",
+  "mandante": "Cashmere Technical",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 4,
+  "gols_visitante": 2,
+  "pagina": "A20221030.htm"
+ },
+ {
+  "data": "2022-11-05",
+  "rodada": "6",
+  "mandante": "Wellington Olympic",
+  "visitante": "Auckland United",
+  "gols_mandante": 3,
+  "gols_visitante": 1,
+  "pagina": "A20221030.htm"
+ },
+ {
+  "data": "2022-11-06",
+  "rodada": "6",
+  "mandante": "Melville United",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20221106.htm"
+ },
+ {
+  "data": "2022-11-06",
+  "rodada": "6",
+  "mandante": "Miramar Rangers",
+  "visitante": "Christchurch United",
+  "gols_mandante": 0,
+  "gols_visitante": 3,
+  "pagina": "A20221106.htm"
+ },
+ {
+  "data": "2022-11-12",
+  "rodada": "7",
+  "mandante": "Auckland United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20221106.htm"
+ },
+ {
+  "data": "2022-11-12",
+  "rodada": "7",
+  "mandante": "Christchurch United",
+  "visitante": "Auckland City",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20221106.htm"
+ },
+ {
+  "data": "2022-11-12",
+  "rodada": "7",
+  "mandante": "Miramar Rangers",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 3,
+  "pagina": "A20221106.htm"
+ },
+ {
+  "data": "2022-11-13",
+  "rodada": "7",
+  "mandante": "Napier City Rovers",
+  "visitante": "Birkenhead United",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20221113.htm"
+ },
+ {
+  "data": "2022-11-13",
+  "rodada": "7",
+  "mandante": "Wellington Phoenix Reserves",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 1,
+  "pagina": "A20221113.htm"
+ },
+ {
+  "data": "2022-11-19",
+  "rodada": "8",
+  "mandante": "Birkenhead United",
+  "visitante": "Auckland United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20221113.htm"
+ },
+ {
+  "data": "2022-11-19",
+  "rodada": "8",
+  "mandante": "Melville United",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 4,
+  "gols_visitante": 3,
+  "pagina": "A20221113.htm"
+ },
+ {
+  "data": "2022-11-19",
+  "rodada": "8",
+  "mandante": "Wellington Olympic",
+  "visitante": "Christchurch United",
+  "gols_mandante": 7,
+  "gols_visitante": 1,
+  "pagina": "A20221113.htm"
+ },
+ {
+  "data": "2022-11-20",
+  "rodada": "8",
+  "mandante": "Auckland City",
+  "visitante": "Miramar Rangers",
+  "gols_mandante": 2,
+  "gols_visitante": 1,
+  "pagina": "A20221120.htm"
+ },
+ {
+  "data": "2022-11-20",
+  "rodada": "8",
+  "mandante": "Cashmere Technical",
+  "visitante": "Wellington Phoenix Reserves",
+  "gols_mandante": 1,
+  "gols_visitante": 3,
+  "pagina": "A20221120.htm"
+ },
+ {
+  "data": "2022-11-25",
+  "rodada": "9",
+  "mandante": "Christchurch United",
+  "visitante": "Cashmere Technical",
+  "gols_mandante": 4,
+  "gols_visitante": 1,
+  "pagina": "A20221120.htm"
+ },
+ {
+  "data": "2022-11-26",
+  "rodada": "9",
+  "mandante": "Auckland City",
+  "visitante": "Melville United",
+  "gols_mandante": 2,
+  "gols_visitante": 0,
+  "pagina": "A20221126.htm"
+ },
+ {
+  "data": "2022-11-26",
+  "rodada": "9",
+  "mandante": "Auckland United",
+  "visitante": "Napier City Rovers",
+  "gols_mandante": 3,
+  "gols_visitante": 2,
+  "pagina": "A20221126.htm"
+ },
+ {
+  "data": "2022-11-27",
+  "rodada": "9",
+  "mandante": "Miramar Rangers",
+  "visitante": "Wellington Olympic",
+  "gols_mandante": 1,
+  "gols_visitante": 4,
+  "pagina": "A20221126.htm"
+ }
+]
