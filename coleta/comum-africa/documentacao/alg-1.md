@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 15226 (15212 com placar); **gols:** 33901; **gols com autor:** 3802 (11%); **cartões:** 0.
 - **Clubes:** 81; **artilheiros:** 58 edições com artilheiro (65 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 1033 linhas.
-- **No banco:** sim; **último commit do pacote:** af7cf25f.
+- **No banco:** sim; **último commit do pacote:** c473fc96.
 - **Observação da competição:** 1ª divisão argelina (hoje Ligue Professionnelle 1) desde a independência, de 1962/63 a 2025/26. 1962/63 e 1963/64: ligas regionais e fase final. 2019/20 parado pela Covid-19, com o campeão declarado pela federação. Pontos 3-2-1 (vitória, empate, derrota) até 1985/86, 2-1-0 de 1986/87 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -56,7 +56,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1960s | 8 | 1482 | 98% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 8 | 1482 | 98% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 2116 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2858 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 2292 | 100% | 0% | 100% | 0% | 0% | 0% | 20% | 0.0 |

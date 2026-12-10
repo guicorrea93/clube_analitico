@@ -2220,8 +2220,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0148,2007,Primeira fase,B,15,2007-03-25,,Zamfara United,Dolphin,1,0,,,,,,,RSSSF,rsssf:nig07:309,,
 2007-0149,2007,Primeira fase,B,15,2007-03-25,,Akwa United,Enyimba,,,,,abd,,,,RSSSF,rsssf:nig07:310,,"abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to crowd trouble,"
 2007-0150,2007,Primeira fase,B,15,2007-03-25,,Lobi Stars,Bayelsa United,1,0,,,,,,,RSSSF,rsssf:nig07:311,,killing 2 people]
-2007-0151,2007,Primeira fase,B,15,2007-05-13,,Akwa United,Enyimba,,,,,abd,,,,RSSSF,rsssf:nig07:313,,abandonado ou suspenso; não vale na tabela; abandoned after 30' due to torrential rain; jogo repetido (o primeiro foi suspenso)
-2007-0152,2007,Primeira fase,B,15,2007-05-14,,Akwa United,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig07:315,,jogo repetido (o primeiro foi suspenso)
+2007-0151,2007,Primeira fase,B,,2007-05-13,,Akwa United,Enyimba,,,,,abd,,,,RSSSF,rsssf:nig07:313,,abandonado ou suspenso; não vale na tabela; abandoned after 30' due to torrential rain; jogo repetido (o primeiro foi suspenso)
+2007-0152,2007,Primeira fase,B,,2007-05-14,,Akwa United,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig07:315,,jogo repetido (o primeiro foi suspenso)
 2007-0153,2007,Primeira fase,A,16,2007-04-07,,Niger Tornadoes,Ocean Boys,0,1,,,,,,,RSSSF,rsssf:nig07:320,,
 2007-0154,2007,Primeira fase,A,16,2007-04-07,,Heartland,Adamawa United,1,0,,,,,,,RSSSF,rsssf:nig07:321,,
 2007-0155,2007,Primeira fase,A,16,2007-04-08,,Enugu Rangers,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig07:323,,
@@ -6002,17 +6002,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0349,2017,Fase única,,35,2017-08-20,,Shooting Stars,Nasarawa United,2,0,,,,,,,RSSSF,rsssf:nig2017:544 ogol:5267783,,
 2017-0350,2017,Fase única,,35,2017-08-20,,Sunshine Stars,Niger Tornadoes,2,1,,,,,,,RSSSF,rsssf:nig2017:545 ogol:5267786,,
 2017-0351,2017,Fase única,,35,2017-08-20,,Wikki Tourists,Remo Stars,2,0,,,,,,,RSSSF,rsssf:nig2017:546 ogol:5267778,,
-2017-0352,2017,Fase única,,3,2017-08-25,,Akwa United,Lobi Stars,2,1,,,,,,,RSSSF,rsssf:nig2017:550 ogol:5267794,,
-2017-0353,2017,Fase única,,3,2017-08-27,,Abia Warriors,MFM,1,0,,,,,,,RSSSF,rsssf:nig2017:552 ogol:5267791,,
-2017-0354,2017,Fase única,,3,2017-08-27,,El-Kanemi Warriors,Shooting Stars,1,1,,,,,,,RSSSF,rsssf:nig2017:553 ogol:5267793,,
-2017-0355,2017,Fase única,,3,2017-08-27,,Enyimba,Wikki Tourists,4,0,,,,,,,RSSSF,rsssf:nig2017:554 ogol:5267788,,
-2017-0356,2017,Fase única,,3,2017-08-27,,Gombe United,ABS,2,1,,,,,,,RSSSF,rsssf:nig2017:555 ogol:5267790,,
-2017-0357,2017,Fase única,,3,2017-08-27,,Katsina United,Sunshine Stars,2,0,,,,,,,RSSSF,rsssf:nig2017:556 ogol:5267796,,
-2017-0358,2017,Fase única,,3,2017-08-27,,Nasarawa United,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig2017:557 ogol:5267792,,
-2017-0359,2017,Fase única,,3,2017-08-27,,Niger Tornadoes,Ifeanyi Ubah,,,,,abd,,,,RSSSF,rsssf:nig2017:558,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 at half-time due to heavy rain
-2017-0360,2017,Fase única,,3,2017-08-27,,Plateau United,Rivers United,1,1,,,,,,,RSSSF,rsssf:nig2017:559 ogol:5267789,,
-2017-0361,2017,Fase única,,3,2017-08-27,,Remo Stars,Enugu Rangers,1,2,,,,,,,RSSSF,rsssf:nig2017:560 ogol:5267787,,
-2017-0362,2017,Fase única,,3,2017-08-28,,Niger Tornadoes,Ifeanyi Ubah,2,1,,,,,,,RSSSF,rsssf:nig2017:562 ogol:5267795,,second half; jogo repetido (o primeiro foi suspenso)
+2017-0352,2017,Fase única,,36,2017-08-25,,Akwa United,Lobi Stars,2,1,,,,,,,RSSSF,rsssf:nig2017:550 ogol:5267794,,
+2017-0353,2017,Fase única,,36,2017-08-27,,Abia Warriors,MFM,1,0,,,,,,,RSSSF,rsssf:nig2017:552 ogol:5267791,,
+2017-0354,2017,Fase única,,36,2017-08-27,,El-Kanemi Warriors,Shooting Stars,1,1,,,,,,,RSSSF,rsssf:nig2017:553 ogol:5267793,,
+2017-0355,2017,Fase única,,36,2017-08-27,,Enyimba,Wikki Tourists,4,0,,,,,,,RSSSF,rsssf:nig2017:554 ogol:5267788,,
+2017-0356,2017,Fase única,,36,2017-08-27,,Gombe United,ABS,2,1,,,,,,,RSSSF,rsssf:nig2017:555 ogol:5267790,,
+2017-0357,2017,Fase única,,36,2017-08-27,,Katsina United,Sunshine Stars,2,0,,,,,,,RSSSF,rsssf:nig2017:556 ogol:5267796,,
+2017-0358,2017,Fase única,,36,2017-08-27,,Nasarawa United,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig2017:557 ogol:5267792,,
+2017-0359,2017,Fase única,,,2017-08-27,,Niger Tornadoes,Ifeanyi Ubah,,,,,abd,,,,RSSSF,rsssf:nig2017:558,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 at half-time due to heavy rain
+2017-0360,2017,Fase única,,36,2017-08-27,,Plateau United,Rivers United,1,1,,,,,,,RSSSF,rsssf:nig2017:559 ogol:5267789,,
+2017-0361,2017,Fase única,,36,2017-08-27,,Remo Stars,Enugu Rangers,1,2,,,,,,,RSSSF,rsssf:nig2017:560 ogol:5267787,,
+2017-0362,2017,Fase única,,36,2017-08-28,,Niger Tornadoes,Ifeanyi Ubah,2,1,,,,,,,RSSSF,rsssf:nig2017:562 ogol:5267795,,second half; jogo repetido (o primeiro foi suspenso)
 2017-0363,2017,Fase única,,37,2017-09-03,,ABS,Abia Warriors,2,1,,,,,,,RSSSF,rsssf:nig2017:565,,
 2017-0364,2017,Fase única,,37,2017-09-03,,Enugu Rangers,Enyimba,1,1,,,,,,,RSSSF,rsssf:nig2017:566,,
 2017-0365,2017,Fase única,,37,2017-09-03,,Kano Pillars,El-Kanemi Warriors,2,0,,,,,,,RSSSF,rsssf:nig2017:567,,

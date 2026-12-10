@@ -169,8 +169,8 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     com o ok do Guilherme.
 13. **Coleta parada (09/12):** plano da revisão de 03/12 (`docs/revisao/plano-coleta-africa.md`). Blocos "Antes da
     próxima coleta" e "Errado no ar" feitos em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia feitos em 09/12
-    (registro de cada bloco no fim de `docs/coleta/pedidos-africa.md`); falta seguir de cima para baixo (África do Sul,
-    Camarões, RD Congo, Angola, Sudão, Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+    e África do Sul em 10/12 (registro de cada bloco no fim de `docs/coleta/pedidos-africa.md`); falta seguir de cima
+    para baixo (Camarões, RD Congo, Angola, Sudão, Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
     edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -232,6 +232,12 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
 - **Nota do jogo que é só uma data** ("Sporting Salé 2-3 Raja Casablanca [Apr 12]", jogo refeito ou adiado): é a data
   do jogo (no `ler()`). Um jogo sem placar com data ("Jasper United  -  Rangers  [May 24]") não é rótulo: a data não passa
   para os jogos de baixo.
+- **Rodada parada** (página que para de numerar as rodadas e lista o resto por data): numa rodada o clube joga uma vez;
+  quando um clube aparece 3 vezes ou mais na mesma rodada, ela vai até o primeiro clube repetido e o resto fica sem
+  rodada (`_solta_rodada_parada`, no fim do `ler()`); o ogol preenche quando tem. Com 2 vezes (jogo refeito) fica.
+  Rodada do ogol que não fecha (mais jogos do que cabem) não vale (África do Sul 2005/06, no `importar.py` da rsa-1).
+- **Clube excluído com os resultados anulados** (`ANULA_CLUBE`): fica no fim da classificação com 0 jogos, a fonte "fora
+  da tabela publicada: resultados anulados" e o motivo na observação (`anulados()`, no `importar.py` das 13 ligas).
 - **Jogos de outra fonte** (D-61, Wikipédia fr só onde o artigo cita a fonte): em `EXTRAS` com `"fonte"`, `"base"` e
   `"fonte_id"` (Argélia 1974/75 e 1975/76), ou pela tabela de resultados da fr (`Edicao.fr_matriz`, Tunísia 1962/63); a
   coluna `fonte` do jogo diz a fonte, a edição ganha a fonte na lista e um aviso no formato.

@@ -24,6 +24,13 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("zaf93", 356): ("38  13  10  13", "38  13  10  15", "Witbank Aces (a tabela repetida no fim da temporada): o mesmo erro"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
+    # 2008/09: a página repete o mando do 1º turno (Moroka Swallows x Platinum Stars nas duas); a Wikipédia en (matriz de
+    # resultados) e o transfermarkt dão Platinum Stars 2-1 Moroka Swallows no 2º turno (RSA1-005)
+    ("2008/09", "zaf09:524"): {"m": "Platinum Stars", "v": "Moroka Swallows", "gm": 2, "gv": 1,
+                               "gols_texto": "Luis Renteria 46, Bradley Grobler 72; Shaun Haschick 58",
+                               "nota": "a página da RSSSF dá Moroka Swallows 1-2 Platinum Stars (o mando do 1º turno); a "
+                                       "Wikipédia en e o transfermarkt dão Platinum Stars 2-1 Moroka Swallows",
+                               "motivo": "mando invertido na página (Wikipédia en e transfermarkt: Platinum Stars 2-1)"},
     # a nota do resultado dado continua na linha de baixo ("... attacked the referee, awarded 1-0]") e o leitor não a pega
     ("2001/02", "zaf02:49"): {"oficial": (1, 0), "nota": "abandonado aos 85' com 1-0 (jogadores do Orlando Pirates "
                                                         "agrediram o árbitro); 1-0 dado ao Ajax Cape Town",

@@ -58,6 +58,16 @@ SITUACAO_FIXA: dict[str, dict[str, str]] = {
 }
 
 
+def anulados(temporada: str) -> dict[str, str]:
+    """Clubes excluídos com os resultados anulados na edição (explicacoes.ANULA_CLUBE: (clube, motivo) ou lista deles):
+    {clube: motivo}."""
+    import explicacoes
+    v = getattr(explicacoes, "ANULA_CLUBE", {}).get(temporada)
+    if not v:
+        return {}
+    return {v[0]: v[1]} if isinstance(v[0], str) else {q: m for q, m in v}
+
+
 def nome_fase(f: str, fases: set[str]) -> str:
     if f:
         return f
@@ -179,12 +189,16 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 vistos.add(r["clube"])
     for *_, r, tb in sorted(resto, key=lambda x: (-x[0], x[1], -x[2], -x[3], -x[4], x[5]["clube"])):
         linhas.append(da_tabela(r, tb))
-    # clubes sem tabela: calculados
+    # clubes sem tabela: calculados; o clube excluído com os resultados anulados (explicacoes.ANULA_CLUBE) fica no fim,
+    # com o motivo na observação (RSA1-006)
+    anul = anulados(e.temporada)
     pts_c = lambda c: pontos_de(e, *calc.get(c, [0] * 6)[1:4])
     for c in sorted(set(clubes) - vistos, key=lambda c: (-nivel[c], -pts_c(c), c)):
         x = calc.get(c, [0] * 6)
         linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pts_c(c),
-                       "ajuste": 0, "obs": "", "fonte": "calculada (fora das tabelas publicadas)" if p["tabelas"] else
+                       "ajuste": 0, "obs": "", "anulado": anul.get(c, ""),
+                       "fonte": ("fora da tabela publicada: resultados anulados" if c in anul else
+                                 "calculada (fora das tabelas publicadas)") if p["tabelas"] else
                        "calculada com os jogos que a página traz (fase alcançada, pontos)"})
     # mata-mata decidido depois da liga (final, desempate do título): campeão e finalista em cima
     # (só quando a final decide o título: a "final" do grupo do rebaixamento não sobe ninguém)
@@ -295,6 +309,13 @@ def gravar(eds: list[dict]) -> None:
         n = 0
         gols_ed = autor_ed = 0
         og = outras_fontes.ogol(e, p["jogos"])
+        # rodada do ogol só quando ela fecha: nenhuma rodada com mais jogos do que os clubes cabem (2005/06 tem rodadas
+        # 11, 41 e 60, com 40 jogos na 11: fica sem rodada onde a página não numera; RSA1-007)
+        _rods = Counter(g.get("rodada") for g in og["ligado"].values() if g.get("rodada"))
+        _clubes = {c for jg in p["jogos"] for c in (jg["m"], jg["v"])}
+        rodada_ogol_ok = not _rods or max(_rods.values()) <= len(_clubes) // 2 + 2
+        if not rodada_ogol_ok:
+            d["log"].append("rodada do ogol ignorada: não fecha (rodada com mais jogos do que cabem)")
         d["ogol"] = og
         idx = {id(j): k for k, j in enumerate(p["jogos"])}
         for k, g in og["ligado"].items():
@@ -367,7 +388,7 @@ def gravar(eds: list[dict]) -> None:
             go = og["ligado"].get(idx[id(j)])
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
-                rodada = rodada or go.get("rodada")
+                rodada = rodada or (go.get("rodada") if rodada_ogol_ok else None)
                 data = data or (go["data"] if go["data"][:4] != "0000" else None)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
@@ -382,7 +403,7 @@ def gravar(eds: list[dict]) -> None:
                                              r["pts"], r["ajuste"],
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],
                                                  situacao(r, d["campeao"], r["pos"], bool(e.cancelada))),
-                                             r["fonte"], "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             r["fonte"], r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:

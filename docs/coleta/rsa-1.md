@@ -231,6 +231,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 ### 2005/06
 
 - ogol: 240 jogos casados (edição 51062 do ogol, 240 jogos)
+- rodada do ogol ignorada: não fecha (rodada com mais jogos do que cabem)
 - placar diferente no ogol — Free State Stars x Golden Arrows (2005-08-06): RSSSF 2-2, ogol 2-1; fica o da RSSSF
 - abandonado/suspenso, sem valer — Free State Stars Dynamos (África do Sul) (2005-11-26): abandoned at 1-0 in 2nd
 - abandonado/suspenso, sem valer — Black Leopards Jomo Cosmos (2005-12-07): abandoned at 1-0 at half
@@ -252,8 +253,8 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 ### 2008/09
 
-- ogol: 239 jogos casados (edição 4371 do ogol, 240 jogos)
-- placar diferente no ogol — Moroka Swallows x Platinum Stars (2009-03-15): RSSSF 1-2, ogol 0-0; fica o da RSSSF
+- ogol: 238 jogos casados (edição 4371 do ogol, 240 jogos)
+- corrigido — Platinum Stars x Moroka Swallows (2009-03-15): mando invertido na página (Wikipédia en e transfermarkt: Platinum Stars 2-1)
 - abandonado/suspenso, sem valer — Platinum Stars Santos (África do Sul) (2008-11-05): abandoned at 0-0 in 25' due
 - abandonado/suspenso, sem valer — Platinum Stars Golden Arrows (2009-01-31): abandoned in 13' due
 

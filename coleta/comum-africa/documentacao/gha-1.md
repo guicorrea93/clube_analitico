@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6069 (6038 com placar); **gols:** 12631; **gols com autor:** 292 (2%); **cartões:** 0.
 - **Clubes:** 137; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1069 linhas.
-- **No banco:** ainda não; **último commit do pacote:** af7cf25f.
+- **No banco:** ainda não; **último commit do pacote:** c473fc96.
 - **Observação da competição:** 1ª divisão ganesa (hoje Ghana Premier League) de 1958 a 2025/26, como a lista de campeões da RSSSF, sem o campeonato não oficial de 1956 e sem a competição especial de 2019 (não foi liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1993/94 (fora 1989/90) e 3-1-0 desde 1994/95.
 
 ## 2. Edições, fontes e regras

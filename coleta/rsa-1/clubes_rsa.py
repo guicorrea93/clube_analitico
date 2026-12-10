@@ -7,19 +7,25 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   de fundação do antigo ("Durban City (1959)", "Cape Town City (1962)", "Highlands Park (1959)");
 - o mesmo clube com outro nome é um só, com o nome atual; os nomes antigos ficam no nomes_fonte:
   - AmaZulu = Zulu Royals; Bloemfontein Celtic = Frasers Celtic; SuperSport United = Pretoria City (comprado e renomeado
-    em 1994); Jomo Cosmos = Dion Cosmos; Free State Stars = Qwa Qwa Stars; Platinum Stars = Silver Stars; Mpumalanga Black
+    em 1994); Jomo Cosmos = Dion Cosmos; Free State Stars = Qwa Qwa Stars = Fairway Stars (Witsieshoek, 1991-1992: "Qwa
+    Qwa Stars apparently also known as Fairway Stars", RSSSF zaf90; decisão D-66 b); Platinum Stars = Silver Stars; Mpumalanga Black
     Aces = Witbank (Black) Aces; Wits University = Bidvest Wits; Tembisa Classic = Thembisa Classic;
   - Cape Town Spurs = Ajax Cape Town (fusão do Cape Town Spurs com o Seven Stars em 1999; voltou ao nome Cape Town Spurs
     em 2020);
   - 1993 (notas da página): Score Stars = Qwa Qwa Stars (Free State Stars); Ratanang (Mahlosians) = "Rangers" =
-    Chatsworth Rangers; Albany City = Pretoria City (SuperSport United); Welkom Eagles = Highlands Park (1959), que mudou de
-    dono e foi para Welkom no meio da temporada;
+    Chatsworth Rangers; Albany City = Pretoria City (SuperSport United);
+  - PUBS de 1990 = Rangers (África do Sul): "Rangers changed name to PUBS" (RSSSF zaf89; D-66 b); fica separado do
+    Pimville United Brothers da NPSL de 1971-1974;
   - Thanda Royal Zulu = Benoni Premier United (mudou de nome no meio de 2007/08); "Rangers" nos jogos de 1996/97 em
     diante é o Manning Rangers (o Rangers de Joanesburgo, campeão de 1986, só até 1995);
   - Bush Bucks: o "Bush Bucks" de Durban (campeão de 1985) até 1987 é o Durban Bush Bucks; de 1988 em diante, o Bush Bucks
     de Umtata ("Umtata Bucks").
 - clubes que compraram a vaga de outro (Marumo Gallants, Royal AM, TS Galaxy, Cape Town City de 2016, Siwelele) são clubes
   próprios, com o nome deles.
+- Highlands Park (decisão D-66 b, 09/12/2026): o Highlands Park (1959) vai até 1982 (a franquia foi vendida a Jomo Sono
+  em 1983); o Highlands Park (1990) é outro clube, na NSL em 1991 e 1992; em 1993 a licença foi comprada e o clube foi
+  para Welkom no meio da temporada ("Highland Park changed owners and were relocated to Welkom", RSSSF zaf93): 1993 é o
+  Welkom Eagles, outro clube. O Highlands Park de 2016-2019 é o atual.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.
@@ -47,7 +53,7 @@ CPT = ("Cidade do Cabo", WC)
 # nome de exibição -> (cidade, província)
 CLUBES: dict[str, tuple[str, str]] = {
     "Kaizer Chiefs": JNB, "Orlando Pirates": SOW, "Moroka Swallows": SOW, "Wits University": JNB,
-    "Jomo Cosmos": JNB, "Highlands Park (1959)": JNB, "Highlands Park": JNB, "Rangers (África do Sul)": JNB,
+    "Jomo Cosmos": JNB, "Highlands Park (1959)": JNB, "Highlands Park (1990)": JNB, "Highlands Park": JNB, "Rangers (África do Sul)": JNB,
     "Dynamos (África do Sul)": JNB, "African Wanderers": DBN, "Pimville United Brothers": SOW,
     "Pilkington United Brothers": JNB, "Moroka Lions": SOW, "Real Katlehong City": ("Katlehong", GAU),
     "Vaal Professionals": ("Vereeniging", GAU), "Benoni United": ("Benoni", GAU),
@@ -65,7 +71,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Stellenbosch": ("Stellenbosch", WC), "Bosmont Chelsea": JNB,
     "Bloemfontein Celtic": ("Bloemfontein", FS), "Free State Stars": ("Bethlehem", FS), "Welkom Real Hearts": ("Welkom", FS),
     "Welkom Hungry Lions": ("Welkom", FS), "Mangaung United": ("Bloemfontein", FS),
-    "Fairway Stars": ("Witsieshoek", FS), "Royal Tigers": ("Bloemfontein", FS),
+    "Welkom Eagles": ("Welkom", FS), "Royal Tigers": ("Bloemfontein", FS),
     "Bush Bucks": ("Mthatha", EC), "Chippa United": ("Gqeberha", EC), "Bay United": ("Gqeberha", EC),
     "Giant Blackpool": ("Gqeberha", EC), "Michau Warriors": ("Gqeberha", EC), "Albany City": ("Makhanda", EC),
     "Albany Celtic": ("Makhanda", EC),
@@ -99,7 +105,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"cape town city", "Cape Town City", 2001, 2100),
     (r"durban city", "Durban City (1959)", 1971, 2000),
     (r"durban city", "Durban City", 2001, 2100),
-    (r"highlands park", "Highlands Park (1959)", 1971, 2000),
+    (r"highlands park", "Highlands Park (1959)", 1971, 1982),
+    (r"highlands park", "Highlands Park (1990)", 1990, 1992),
+    (r"highlands park", "Welkom Eagles", 1993, 1993),   # comprado e levado a Welkom no meio de 1993 (D-66 b)
     (r"highlands park", "Highlands Park", 2001, 2100),
     (r"(lightbodys |cape town )?santos", "Santos (África do Sul)", 1971, 2100),
     (r"^rangers( jo ?burg)?$", "Rangers (África do Sul)", 1971, 1995),
@@ -126,10 +134,10 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"benoni premier united", "Thanda Royal Zulu", 1971, 2100),
     (r"benoni( united)?$|kwikot benoni", "Benoni United", 1971, 2100),
     (r"welkom real hearts", "Welkom Real Hearts", 1971, 2100),
-    (r"welkom eagles", "Highlands Park (1959)", 1971, 2100),
+    (r"welkom eagles", "Welkom Eagles", 1971, 2100),
     (r"welkom hungry lions", "Welkom Hungry Lions", 1971, 2100),
     (r"crusade?r?s( united)?", "Crusaders United", 1971, 2100),
-    (r"fairways? stars", "Fairway Stars", 1971, 2100),
+    (r"fairways? stars", "Free State Stars", 1971, 2100),   # D-66 b
     (r"dangerous darkies", "Dangerous Darkies", 1971, 2100),
     (r"dalberton callies", "D'Alberton Callies", 1971, 2100),
     (r"score stars", "Free State Stars", 1971, 2100),
@@ -143,6 +151,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"kimberl[e]?y dalton bros", "Kimberley Dalton Brothers", 1971, 2100),
     (r"mamelodi united", "Mamelodi United", 1971, 2100),
     (r"mamelodi xi", "Mamelodi XI", 1971, 2100),
+    (r"^pubs$", "Rangers (África do Sul)", 1990, 1995),   # "Rangers changed name to PUBS" (zaf89; D-66 b)
     (r"pimville united bros|^pubs$", "Pimville United Brothers", 1971, 2100),
     (r"pilkington united bros", "Pilkington United Brothers", 1971, 2100),
     (r"lusitano( club)?", "Lusitano", 1971, 2100),

@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 55, de 1971 a 2025/26; 22 sem jogos.
 - **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4696 (25%); **cartões:** 0.
-- **Clubes:** 89; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
+- **Clubes:** 90; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 878 linhas.
-- **No banco:** ainda não; **último commit do pacote:** af7cf25f.
+- **No banco:** ainda não; **último commit do pacote:** c473fc96.
 - **Observação da competição:** 1ª divisão sul-africana na linha que a RSSSF e a imprensa contam: NPSL (1971 a 1984), NSL (1985 a 1995) e Premier Soccer League (desde 1996/97). Sem as ligas separadas por raça do apartheid (NFL dos brancos, SASL/FPL), a NPSL paralela depois de 1985 e o torneio de transição de 1996. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -57,9 +57,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
-| 1980s | 10 | 196 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1519 | 65% | 0% | 87% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2548 | 100% | 0% | 64% | 0% | 0% | 0% | 68% | 0.0 |
+| 1980s | 10 | 196 | 0% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 1519 | 65% | 0% | 86% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 2548 | 100% | 0% | 50% | 0% | 0% | 0% | 68% | 0.0 |
 | 2010s | 10 | 2402 | 100% | 0% | 100% | 0% | 0% | 0% | 13% | 0.0 |
 | 2020s | 6 | 1443 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -232,7 +232,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Mamelodi Sundowns | Orlando Pirates |
 | 2025/26 | Orlando Pirates | Mamelodi Sundowns |
 
-**Rebaixados marcados na classificação:** 105 em 48 edições (só onde a tabela publicada marca a queda); quem mais caiu: African Wanderers (8), AmaZulu (5), Jomo Cosmos (5), Bloemfontein Celtic (4), Cape Town Spurs (4).
+**Rebaixados marcados na classificação:** 104 em 48 edições (só onde a tabela publicada marca a queda); quem mais caiu: African Wanderers (8), AmaZulu (5), Jomo Cosmos (5), Bloemfontein Celtic (4), Cape Town Spurs (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -261,8 +261,9 @@ Registradas em `coleta/rsa-1/explicacoes.py`; cada uma também aparece no relat�
 - **zaf93 · 29:** «38  13 10 13» → «38  13 10 15»: Witbank Aces: 13+10+13 não dá 38 jogos; 36 pontos = 13 vitórias e 10 empates, logo 15 derrotas
 - **zaf93 · 356:** «38  13  10  13» → «38  13  10  15»: Witbank Aces (a tabela repetida no fim da temporada): o mesmo erro
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
 
+- **2008/09 · zaf09:524:** [m = Platinum Stars, v = Moroka Swallows, gm = 2, gv = 1, gols_texto = Luis Renteria 46, Bradley Grobler 72; Shaun Haschick 58, nota = a página da RSSSF dá Moroka Swallows 1-2 Platinum Stars (o mando do 1º turno); a Wikipédia en e o transfermarkt dão Platinum Stars 2-1 Moroka Swallows] mando invertido na página (Wikipédia en e transfermarkt: Platinum Stars 2-1)
 - **2001/02 · zaf02:49:** [oficial = (1, 0), nota = abandonado aos 85' com 1-0 (jogadores do Orlando Pirates agrediram o árbitro); 1-0 dado ao Ajax Cape Town] 1-0 dado ao Ajax Cape Town (nota da página, na linha de baixo)
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
@@ -296,19 +297,25 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   de fundação do antigo ("Durban City (1959)", "Cape Town City (1962)", "Highlands Park (1959)");
 - o mesmo clube com outro nome é um só, com o nome atual; os nomes antigos ficam no nomes_fonte:
   - AmaZulu = Zulu Royals; Bloemfontein Celtic = Frasers Celtic; SuperSport United = Pretoria City (comprado e renomeado
-    em 1994); Jomo Cosmos = Dion Cosmos; Free State Stars = Qwa Qwa Stars; Platinum Stars = Silver Stars; Mpumalanga Black
+    em 1994); Jomo Cosmos = Dion Cosmos; Free State Stars = Qwa Qwa Stars = Fairway Stars (Witsieshoek, 1991-1992: "Qwa
+    Qwa Stars apparently also known as Fairway Stars", RSSSF zaf90; decisão D-66 b); Platinum Stars = Silver Stars; Mpumalanga Black
     Aces = Witbank (Black) Aces; Wits University = Bidvest Wits; Tembisa Classic = Thembisa Classic;
   - Cape Town Spurs = Ajax Cape Town (fusão do Cape Town Spurs com o Seven Stars em 1999; voltou ao nome Cape Town Spurs
     em 2020);
   - 1993 (notas da página): Score Stars = Qwa Qwa Stars (Free State Stars); Ratanang (Mahlosians) = "Rangers" =
-    Chatsworth Rangers; Albany City = Pretoria City (SuperSport United); Welkom Eagles = Highlands Park (1959), que mudou de
-    dono e foi para Welkom no meio da temporada;
+    Chatsworth Rangers; Albany City = Pretoria City (SuperSport United);
+  - PUBS de 1990 = Rangers (África do Sul): "Rangers changed name to PUBS" (RSSSF zaf89; D-66 b); fica separado do
+    Pimville United Brothers da NPSL de 1971-1974;
   - Thanda Royal Zulu = Benoni Premier United (mudou de nome no meio de 2007/08); "Rangers" nos jogos de 1996/97 em
     diante é o Manning Rangers (o Rangers de Joanesburgo, campeão de 1986, só até 1995);
   - Bush Bucks: o "Bush Bucks" de Durban (campeão de 1985) até 1987 é o Durban Bush Bucks; de 1988 em diante, o Bush Bucks
     de Umtata ("Umtata Bucks").
 - clubes que compraram a vaga de outro (Marumo Gallants, Royal AM, TS Galaxy, Cape Town City de 2016, Siwelele) são clubes
   próprios, com o nome deles.
+- Highlands Park (decisão D-66 b, 09/12/2026): o Highlands Park (1959) vai até 1982 (a franquia foi vendida a Jomo Sono
+  em 1983); o Highlands Park (1990) é outro clube, na NSL em 1991 e 1992; em 1993 a licença foi comprada e o clube foi
+  para Welkom no meio da temporada ("Highland Park changed owners and were relocated to Welkom", RSSSF zaf93): 1993 é o
+  Welkom Eagles, outro clube. O Highlands Park de 2016-2019 é o atual.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.
@@ -325,9 +332,10 @@ ano_inicio da temporada.
 ## 9. Pendências e próximos passos
 
 - 1971 a 1995: só a tabela final (a RSSSF não tem os jogos), fora 1987, 1992 e 1993 (parte dos jogos); 1972, 1973, 1975 e 1977: só o campeão (a página do ano é da NFL). 1996/97: parte dos jogos. O ogol só tem jogos de 2005/06 em diante. Fonte que resolveria: jornais sul-africanos (The World, Sowetan, Rand Daily Mail) ou o arquivo da PSL.
+- Sem rodada: 2001/02, 2002/03 e 2004/05 (a página só dá as datas), 2003/04 da 14ª rodada em diante, 2005/06 da 4ª em diante (a rodada do ogol não fecha) e metade de 2006/07 (o ogol só tem a rodada de metade dos jogos).
 - Rebaixamento pelos desempates de acesso (2004/05 a 2025/26) marcado à mão (o 15º que não está na 1ª divisão do ano seguinte); clubes que saíram por venda da vaga, fusão ou redução da liga ficam sem marca.
 - Autores dos gols só onde a RSSSF traz; artilheiros de poucas temporadas (contagem dos gols com autor). Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
-- Identidade a conferir: Cape Town Spurs = Ajax Cape Town (fusão de 1999 e volta ao nome em 2020); SuperSport United = Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars; Highlands Park (1959) = Welkom Eagles (1993); Durban Bush Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank Aces = Total Aces.
+- Identidade a conferir: Cape Town Spurs = Ajax Cape Town (fusão de 1999 e volta ao nome em 2020); SuperSport United = Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars = Fairway Stars (D-66 b); Durban Bush Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank Aces = Total Aces.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/rsa-1.md`):
 

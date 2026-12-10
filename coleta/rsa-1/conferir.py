@@ -74,7 +74,9 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial", "gols_texto")})
+            if "gols_texto" in c:   # autores na ordem do mando corrigido
+                jg["j"].gols_texto = c["gols_texto"]
             if "oficial" in c:   # resultado dado fora de campo: placar oficial, o de campo fica na observação
                 jg["j"].gm_of, jg["j"].gv_of = c["oficial"]
                 jg["j"].especial = jg["esp"] = "awd"

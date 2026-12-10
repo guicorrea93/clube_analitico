@@ -437,7 +437,33 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     for j in jogos:
         oficial(j)
     _continuados(jogos)
+    _solta_rodada_parada(jogos)
     return [j for j in jogos if j.especial != "duplicado"], tabelas
+
+
+def _solta_rodada_parada(jogos: list[Jogo]) -> None:
+    """Página que para de numerar as rodadas ("Round 13" e depois só datas, com os jogos atrasados: África do Sul 2003/04,
+    Argélia 2008/09): a rodada ficava parada para o resto da temporada. Numa rodada o clube joga uma vez; quando um clube
+    aparece 3 vezes ou mais, a rodada vai até o primeiro clube repetido (na ordem da página) e os jogos de depois ficam
+    sem rodada (o ogol preenche quando tem). Com 2 vezes pode ser o jogo refeito: fica. RSA1-007."""
+    por: dict[tuple[str, str, int], list[Jogo]] = {}
+    for j in jogos:
+        if j.rodada is not None:
+            por.setdefault((j.fase, j.grupo, j.rodada), []).append(j)
+    for js in por.values():
+        vezes: dict[str, int] = {}
+        for j in js:
+            for c in (j.mandante, j.visitante):
+                vezes[c] = vezes.get(c, 0) + 1
+        if max(vezes.values()) < 3:
+            continue
+        vistos: set[str] = set()
+        for k, j in enumerate(js):
+            if j.mandante in vistos or j.visitante in vistos:
+                for x in js[k:]:
+                    x.rodada = None
+                break
+            vistos |= {j.mandante, j.visitante}
 
 
 def _dia_do_ano(mes: int, dia: int) -> int:

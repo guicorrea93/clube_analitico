@@ -44,10 +44,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-0017,1968,Eliminatórias,,,,,Standard de Mbandaka,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire68:35:volta,,
 1968-0018,1968,Fase final,,3,,,AS Vita Club,TP Mazembe,3,1,,,,,,,RSSSF,rsssf:zaire68:50,,
 1968-0019,1968,Fase final,,3,,,TS Malekesa,FC Saint-Eloi Lupopo,1,5,,,,,,,RSSSF,rsssf:zaire68:51,20-Sep-68,
-1968-0020,1968,Fase final,,3,,,TS Malekesa,TP Mazembe,3,2,,,,,,,RSSSF,rsssf:zaire68:53,,
-1968-0021,1968,Fase final,,3,,,AS Vita Club,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire68:54,22-Sep-68,
-1968-0022,1968,Fase final,,3,,,TS Malekesa,AS Vita Club,3,3,,,,,,,RSSSF,rsssf:zaire68:56,,
-1968-0023,1968,Fase final,,3,,,FC Saint-Eloi Lupopo,TP Mazembe,2,1,,,,,,,RSSSF,rsssf:zaire68:57,,
+1968-0020,1968,Fase final,,,,,TS Malekesa,TP Mazembe,3,2,,,,,,,RSSSF,rsssf:zaire68:53,,
+1968-0021,1968,Fase final,,,,,AS Vita Club,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire68:54,22-Sep-68,
+1968-0022,1968,Fase final,,,,,TS Malekesa,AS Vita Club,3,3,,,,,,,RSSSF,rsssf:zaire68:56,,
+1968-0023,1968,Fase final,,,,,FC Saint-Eloi Lupopo,TP Mazembe,2,1,,,,,,,RSSSF,rsssf:zaire68:57,,
 1969-0001,1969,Final,,,,,DC Motema Pembe,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire69:19,,
 1969-0002,1969,Final,,,,,TP Mazembe,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire69:22,,
 1970-0001,1970,Semifinal,,,,,AS Vita Club,Union Sud-Kasaïenne,1,0,,,,,,,RSSSF,rsssf:zaire70:23,,
@@ -143,8 +143,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0025,2000,Fase final,,6,,,TP Mazembe,DC Motema Pembe,2,0,,,awd,,,,RSSSF,rsssf:zaire00:211,,decidido fora de campo; awarded 2-0; abd at 0-0 when DCMP
 2000-0026,2000,Fase final,,6,,,AS Vita Club,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire00:212,,refused to continue following injury
 2001-0001,2001,Primeira fase,,1,2001-06-19,,DC Motema Pembe,FC Lumière,,,,,abd,,,,RSSSF,rsssf:zaire01:39,,abandonado ou suspenso; não vale na tabela; abd at 1-0 in 76'; annulled?
-2001-0002,2001,Primeira fase,,1,2001-07-29,,AS Vita Club,FC Lumière,,,,,n/p,,,,RSSSF,rsssf:zaire01:41,,
-2001-0003,2001,Primeira fase,,1,,,DC Motema Pembe,FC Lumière,5,0,,,,,,,RSSSF,rsssf:zaire01:43,,
+2001-0002,2001,Primeira fase,,,2001-07-29,,AS Vita Club,FC Lumière,,,,,n/p,,,,RSSSF,rsssf:zaire01:41,,
+2001-0003,2001,Primeira fase,,,,,DC Motema Pembe,FC Lumière,5,0,,,,,,,RSSSF,rsssf:zaire01:43,,
 2001-0004,2001,Primeira fase,,2,2001-07-03,,AS Ndombe,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire01:47,,jogo anulado (0-1); temporarily annulled
 2001-0005,2001,Primeira fase,,2,2001-07-08,,IC Onatra,FC Lumière,2,1,,,,,,,RSSSF,rsssf:zaire01:49,,
 2001-0006,2001,Primeira fase,,2,2001-07-19,,AS Vita Club,AS Ndombe,,,,,n/p,,,,RSSSF,rsssf:zaire01:51,,
@@ -156,9 +156,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0012,2001,Primeira fase,,5,2001-09-09,,AS Ndombe,AS Vita Club,,,,,n/p,,,,RSSSF,rsssf:zaire01:73,,
 2001-0013,2001,Primeira fase,,6,2001-09-16,,AS Vita Club,IC Onatra,,,,,n/p,,,,RSSSF,rsssf:zaire01:79,,
 2001-0014,2001,Primeira fase,,6,2001-09-10,,IC Onatra,DC Motema Pembe,0,0,,,,,,,RSSSF,rsssf:zaire01:81,,
-2001-0015,2001,Primeira fase,,1,2001-06-24,,FC Saint-Eloi Lupopo,AS Bantous,3,0,,,,,,,RSSSF,rsssf:zaire01:94,,
-2001-0016,2001,Primeira fase,,1,2001-08-19,,AS Saint-Luc,SM Sanga Balende,,,,,n/p,,,,RSSSF,rsssf:zaire01:98,,
-2001-0017,2001,Primeira fase,,1,2001-09-20,,AS Saint-Luc,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire01:100,,
+2001-0015,2001,Primeira fase,,,2001-06-24,,FC Saint-Eloi Lupopo,AS Bantous,3,0,,,,,,,RSSSF,rsssf:zaire01:94,,
+2001-0016,2001,Primeira fase,,,2001-08-19,,AS Saint-Luc,SM Sanga Balende,,,,,n/p,,,,RSSSF,rsssf:zaire01:98,,
+2001-0017,2001,Primeira fase,,,2001-09-20,,AS Saint-Luc,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire01:100,,
 2001-0018,2001,Primeira fase,,2,2001-06-27,,TP Mazembe,AS Bantous,,,,,n/p,,,,RSSSF,rsssf:zaire01:104,,jogo anulado (2-0); temporarily annulled
 2001-0019,2001,Primeira fase,,2,2001-08-05,,SM Sanga Balende,AS Bantous,,,,,n/p,,,,RSSSF,rsssf:zaire01:107,,
 2001-0020,2001,Primeira fase,,2,2001-08-20,,AS Saint-Luc,FC Saint-Eloi Lupopo,1,3,,,,,,,RSSSF,rsssf:zaire01:109,,
@@ -180,34 +180,34 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0036,2001,Final,,6,2001-10-28,,TP Mazembe,FC Saint-Eloi Lupopo,3,1,,,,,,,RSSSF,rsssf:zaire01:180,,
 2002-0001,2002,Fase final,,1,2002-06-16,,AS Makinku,AS Saint-Luc,,,,,wo,,,,RSSSF,rsssf:zaire02:64,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
 2002-0002,2002,Fase final,,1,2002-06-24,,SC Cilu,AS Vita Club,1,4,,,,,,,RSSSF,rsssf:zaire02:66,,
-2002-0003,2002,Fase final,,1,2002-06-26,,AS Saint-Luc,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire02:68,,
-2002-0004,2002,Fase final,,1,2002-06-30,,AS Vita Club,AS Makinku,6,2,,,,,,,RSSSF,rsssf:zaire02:70,,
-2002-0005,2002,Fase final,,1,2002-07-07,,AS Vita Club,AS Saint-Luc,1,1,,,,,,,RSSSF,rsssf:zaire02:72,,
-2002-0006,2002,Fase final,,1,2002-07-10,,TP Mazembe,AS Makinku,8,0,,,,,,,RSSSF,rsssf:zaire02:74,,
-2002-0007,2002,Fase final,,1,2002-07-10,,AS Saint-Luc,SC Cilu,0,2,,,awd,,,,RSSSF,rsssf:zaire02:75,,"decidido fora de campo; awarded 0-2 on Jul 25, originally drawn"
-2002-0008,2002,Fase final,,1,2002-07-14,,AS Vita Club,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire02:77,played before Jul 14,
-2002-0009,2002,Fase final,,1,2002-07-14,,SC Cilu,AS Makinku,,,,,wo,,,,RSSSF,rsssf:zaire02:80,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)
-2002-0010,2002,Fase final,,1,2002-07-14,,TP Mazembe,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire02:81,,
+2002-0003,2002,Fase final,,,2002-06-26,,AS Saint-Luc,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire02:68,,
+2002-0004,2002,Fase final,,,2002-06-30,,AS Vita Club,AS Makinku,6,2,,,,,,,RSSSF,rsssf:zaire02:70,,
+2002-0005,2002,Fase final,,,2002-07-07,,AS Vita Club,AS Saint-Luc,1,1,,,,,,,RSSSF,rsssf:zaire02:72,,
+2002-0006,2002,Fase final,,,2002-07-10,,TP Mazembe,AS Makinku,8,0,,,,,,,RSSSF,rsssf:zaire02:74,,
+2002-0007,2002,Fase final,,,2002-07-10,,AS Saint-Luc,SC Cilu,0,2,,,awd,,,,RSSSF,rsssf:zaire02:75,,"decidido fora de campo; awarded 0-2 on Jul 25, originally drawn"
+2002-0008,2002,Fase final,,,2002-07-14,,AS Vita Club,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire02:77,played before Jul 14,
+2002-0009,2002,Fase final,,,2002-07-14,,SC Cilu,AS Makinku,,,,,wo,,,,RSSSF,rsssf:zaire02:80,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)
+2002-0010,2002,Fase final,,,2002-07-14,,TP Mazembe,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire02:81,,
 2002-0011,2002,Fase final,,5,2002-07-21,,FC Saint-Eloi Lupopo,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire02:85,,
 2002-0012,2002,Fase final,,5,2002-07-21,,SC Cilu,TP Mazembe,1,3,,,,,,,RSSSF,rsssf:zaire02:86,,
-2002-0013,2002,Fase final,,5,2002-07-28,,FC Saint-Eloi Lupopo,AS Saint-Luc,4,1,,,,,,,RSSSF,rsssf:zaire02:89,,
-2002-0014,2002,Fase final,,5,2002-07-28,,AS Makinku,FC Saint-Eloi Lupopo,,,,,wo,,,,RSSSF,rsssf:zaire02:95,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
-2002-0015,2002,Fase final,,5,2002-07-28,,SC Cilu,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire02:96,,
+2002-0013,2002,Fase final,,,2002-07-28,,FC Saint-Eloi Lupopo,AS Saint-Luc,4,1,,,,,,,RSSSF,rsssf:zaire02:89,,
+2002-0014,2002,Fase final,,,2002-07-28,,AS Makinku,FC Saint-Eloi Lupopo,,,,,wo,,,,RSSSF,rsssf:zaire02:95,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
+2002-0015,2002,Fase final,,,2002-07-28,,SC Cilu,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire02:96,,
 2002-0016,2002,Fase final,,6,2002-08-11,,FC Saint-Eloi Lupopo,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire02:99,,
 2002-0017,2002,Fase final,,6,2002-08-11,,AS Saint-Luc,AS Makinku,0,2,,,awd,,,,RSSSF,rsssf:zaire02:100,,decidido fora de campo; awarded 0-2 due to suspension St. Luc
 2002-0018,2002,Fase final,,6,2002-08-11,,AS Vita Club,SC Cilu,2,0,,,,,,,RSSSF,rsssf:zaire02:101,,
 2002-0019,2002,Fase final,,7,2002-08-18,,AS Saint-Luc,FC Saint-Eloi Lupopo,0,2,,,awd,,,,RSSSF,rsssf:zaire02:105,,decidido fora de campo; awarded 0-2 due to suspension St. Luc
 2002-0020,2002,Fase final,,7,2002-08-25,,TP Mazembe,SC Cilu,3,0,,,,,,,RSSSF,rsssf:zaire02:108,,
-2002-0021,2002,Fase final,,7,2002-09-01,,FC Saint-Eloi Lupopo,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:111,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
-2002-0022,2002,Fase final,,7,2002-09-05,,AS Makinku,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:113,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)
-2002-0023,2002,Fase final,,7,2002-09-08,,AS Saint-Luc,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:115,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
-2002-0024,2002,Fase final,,7,2002-09-15,,AS Makinku,FC Saint-Eloi Lupopo,0,5,,,,,,,RSSSF,rsssf:zaire02:117,,
-2002-0025,2002,Fase final,,7,2002-09-25,,TP Mazembe,AS Makinku,3,0,,,,,,,RSSSF,rsssf:zaire02:119,,
-2002-0026,2002,Fase final,,7,2002-09-29,,TP Mazembe,AS Vita Club,3,1,,,,,,,RSSSF,rsssf:zaire02:121,,
-2002-0027,2002,Fase final,,7,2002-10-02,,AS Makinku,AS Vita Club,1,7,,,,,,,RSSSF,rsssf:zaire02:123,,
-2002-0028,2002,Fase final,,7,2002-10-08,,AS Saint-Luc,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire02:125,,
-2002-0029,2002,Fase final,,7,2002-10-22,,AS Vita Club,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire02:127,,
-2002-0030,2002,Fase final,,7,2002-10-26,,TP Mazembe,AS Saint-Luc,2,0,,,awd,,,,RSSSF,rsssf:zaire02:129,,placar em campo 4-0; originally awarded 2-0 on Oct 23 as
+2002-0021,2002,Fase final,,,2002-09-01,,FC Saint-Eloi Lupopo,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:111,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
+2002-0022,2002,Fase final,,,2002-09-05,,AS Makinku,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:113,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)
+2002-0023,2002,Fase final,,,2002-09-08,,AS Saint-Luc,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:115,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
+2002-0024,2002,Fase final,,,2002-09-15,,AS Makinku,FC Saint-Eloi Lupopo,0,5,,,,,,,RSSSF,rsssf:zaire02:117,,
+2002-0025,2002,Fase final,,,2002-09-25,,TP Mazembe,AS Makinku,3,0,,,,,,,RSSSF,rsssf:zaire02:119,,
+2002-0026,2002,Fase final,,,2002-09-29,,TP Mazembe,AS Vita Club,3,1,,,,,,,RSSSF,rsssf:zaire02:121,,
+2002-0027,2002,Fase final,,,2002-10-02,,AS Makinku,AS Vita Club,1,7,,,,,,,RSSSF,rsssf:zaire02:123,,
+2002-0028,2002,Fase final,,,2002-10-08,,AS Saint-Luc,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire02:125,,
+2002-0029,2002,Fase final,,,2002-10-22,,AS Vita Club,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire02:127,,
+2002-0030,2002,Fase final,,,2002-10-26,,TP Mazembe,AS Saint-Luc,2,0,,,awd,,,,RSSSF,rsssf:zaire02:129,,placar em campo 4-0; originally awarded 2-0 on Oct 23 as
 2003-0001,2003,Primeira fase,,,2003-07-13,,SC Cilu,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire03:21,,
 2003-0002,2003,Primeira fase,,,2003-07-15,,AS Vita Club,CS Matiti Mabe,6,0,,,,,,,RSSSF,rsssf:zaire03:23,,
 2003-0003,2003,Primeira fase,,,2003-07-18,,SC Cilu,CS Matiti Mabe,5,1,,,,,,,RSSSF,rsssf:zaire03:25,,

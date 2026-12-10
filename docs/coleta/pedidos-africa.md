@@ -726,3 +726,56 @@ Tunísia +230 (1962/63 e 1986/87).
 
 **Próximo:** África do Sul (RSA1-007, 006, 005, 002/003/004), depois Camarões, RD Congo, Angola, Sudão, Mali e
 Tanzânia.
+
+## Correções da revisão de 03/12 — África do Sul — 10/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar as 13 ligas (`egy-1`, `mar-1`, `tun-1`, `alg-1`, `rsa-1`, `nga-1`, `gha-1`, `cmr-1`,
+`tan-1`, `ang-1`, `cod-1`, `sdn-1`, `mli-1`): duas regras novas do código comum mexem em rodadas e classificações de
+várias ligas. Teste de carga das 13 juntas numa cópia do banco: todas "-> OK".
+
+**Ids corrigidos:**
+- RSA1-007 (rodadas):
+  - Regra comum nova: numa rodada o clube joga uma vez. Quando um clube aparece 3 vezes ou mais na mesma rodada, a página
+    parou de numerar e listou o resto por data. A rodada vai até o primeiro clube repetido e o resto fica sem rodada; o
+    ogol preenche quando tem. Com 2 vezes (jogo refeito) fica.
+  - África do Sul 2003/04: a página só numera até a rodada 13; 138 jogos ficam sem rodada.
+  - África do Sul 2005/06: a página só numera até a 3ª. A rodada do ogol não fecha (rodadas 11, 41, 60; 40 jogos na 11)
+    e não vale; 219 jogos ficam sem rodada.
+  - 2001/02, 2002/03 e 2004/05: a página só dá as datas. 2006/07: o ogol só tem a rodada de metade dos jogos. Ficam como
+    estão, anotados nas pendências da liga.
+  - A mesma regra soltou a rodada parada em outras ligas: 957 jogos ao todo.
+    - Tanzânia (486: 2001, 2003 a 2007).
+    - RD Congo (30: 1968, 2001, 2002).
+    - Camarões 2022 (18).
+    - Argélia (17: 1962/63, 2008/09).
+    - Marrocos (13: 1932/33, 1933/34).
+    - Nigéria (13: 2007, 2017).
+    - Angola (5).
+    - África do Sul 1987 e 1996/97 (18).
+    - Conferido por amostra: Argélia 2008/09 rodada 15 (8 jogos e depois os atrasados do RC Kouba), Camarões 2022 grupo A
+      rodada 22 (6 jogos e depois os atrasados), Marrocos 1933/34 rodada 14 (4 jogos e depois os desempates).
+- RSA1-006 (clube excluído): regra comum. O clube com os resultados anulados (`ANULA_CLUBE`) fica no fim da
+  classificação com 0 jogos, a fonte "fora da tabela publicada: resultados anulados" e o motivo na observação. Antes
+  ficava como "calculada", sem explicação. Casos:
+  - Royal AM 2024/25.
+  - Hassania Agadir (Marrocos 1959/60).
+  - Giwa (Nigéria 2016).
+  - Kagera Stars (Tanzânia 2001); Kariakoo, Pallsons e Reli Kigoma (Tanzânia 2004).
+  - Angola: Kabuscorp (1998), JGM (2018), 1º de Maio (2019/20), Cuando Cubango (2022/23).
+  - Mali 2014/15: os 4 clubes desclassificados.
+- RSA1-005: 2008/09, Platinum Stars 2-1 Moroka Swallows em 15/03/2009 (a página e o ogol repetem o mando do 1º turno; a
+  matriz da Wikipédia en e o transfermarkt dão Platinum Stars 2-1 e 0-0 no 1º turno), com os autores na ordem certa.
+- RSA1-002, 003, 004 (D-66 b):
+  - Highlands Park (1959) só de 1978 a 1982.
+  - Highlands Park (1990) em 1991 e 1992.
+  - 1993: Welkom Eagles.
+  - Fairway Stars (1991, 1992) = Free State Stars.
+  - PUBS de 1990 = Rangers (África do Sul), separado do Pimville United Brothers de 1971-1974.
+
+**Varreduras** (cópia do banco com as 13 ligas): `revisao/tela/varredura.py` 735 achados e
+`revisao/tela/datas_repetidas.py` 65 edições, os mesmos do bloco anterior (nenhuma das duas olha rodadas).
+`revisao/AFA/datas_fora.py`: as mesmas 4 temporadas. `revisao/AFC/datas_antes_r1.py`: só a RD Congo 2005/06 (COD1-003).
+
+**Próximo:** Camarões (CMR1-002, 003, 004, 001), depois RD Congo, Angola, Sudão, Mali e Tanzânia.

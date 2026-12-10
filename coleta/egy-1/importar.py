@@ -49,6 +49,16 @@ TABELAS_CLASS: dict[str, list[str]] = {
 }
 
 
+def anulados(temporada: str) -> dict[str, str]:
+    """Clubes excluídos com os resultados anulados na edição (explicacoes.ANULA_CLUBE: (clube, motivo) ou lista deles):
+    {clube: motivo}."""
+    import explicacoes
+    v = getattr(explicacoes, "ANULA_CLUBE", {}).get(temporada)
+    if not v:
+        return {}
+    return {v[0]: v[1]} if isinstance(v[0], str) else {q: m for q, m in v}
+
+
 def nome_fase(f: str, fases: set[str]) -> str:
     if f:
         return f
@@ -160,11 +170,15 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 vistos.add(r["clube"])
     for *_, r, tb in sorted(resto, key=lambda x: (-x[0], x[1], -x[2], -x[3], -x[4], x[5]["clube"])):
         linhas.append(da_tabela(r, tb))
-    # clubes sem tabela: calculados
+    # clubes sem tabela: calculados; o clube excluído com os resultados anulados (explicacoes.ANULA_CLUBE) fica no fim,
+    # com o motivo na observação (RSA1-006)
+    anul = anulados(e.temporada)
     for c in sorted(set(clubes) - vistos, key=lambda c: (-nivel[c], -(calc.get(c, [0] * 6)[1] * pv + calc.get(c, [0] * 6)[2]), c)):
         x = calc.get(c, [0] * 6)
         linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                       "ajuste": 0, "obs": "", "fonte": "calculada (fora das tabelas publicadas)"})
+                       "ajuste": 0, "obs": "", "anulado": anul.get(c, ""),
+                       "fonte": ("fora da tabela publicada: resultados anulados" if c in anul else
+                                 "calculada (fora das tabelas publicadas)")})
     # mata-mata decidido depois da liga (final, desempate do título): campeão e finalista em cima
     finalistas = [c for c in clubes if nivel[c] >= 6]
     for c in sorted(finalistas, key=lambda c: c != campeao):
@@ -313,7 +327,7 @@ def gravar(eds: list[dict]) -> None:
             usados.add(r["clube"])
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], bool(e.cancelada)),
-                                             r["fonte"], "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             r["fonte"], r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:

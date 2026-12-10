@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6804 (6751 com placar); **gols:** 13633; **gols com autor:** 1136 (8%); **cartões:** 0.
 - **Clubes:** 85; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 675 linhas.
-- **No banco:** ainda não; **último commit do pacote:** af7cf25f.
+- **No banco:** ainda não; **último commit do pacote:** c473fc96.
 - **Observação da competição:** 1ª divisão camaronesa (hoje Elite One) de 1961 a 2026, como a lista de campeões da RSSSF, sem o campeonato territorial da era colonial e sem as ligas do Camarões anglófono até 1972. Pontos 2-1-0 (vitória, empate, derrota) até 1987/88 e de 1991 a 1994; 3-1-0 em 1988/89, 1989/90 e desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 9 | 194 | 71% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 11 | 2673 | 95% | 0% | 100% | 0% | 0% | 0% | 21% | 0.0 |
 | 2010s | 10 | 2495 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 1399 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 1399 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
 

@@ -106,13 +106,15 @@ PENDENCIAS: dict[str, list[str]] = {
         "1971 a 1995: só a tabela final (a RSSSF não tem os jogos), fora 1987, 1992 e 1993 (parte dos jogos); 1972, 1973, "
         "1975 e 1977: só o campeão (a página do ano é da NFL). 1996/97: parte dos jogos. O ogol só tem jogos de 2005/06 em "
         "diante. Fonte que resolveria: jornais sul-africanos (The World, Sowetan, Rand Daily Mail) ou o arquivo da PSL.",
+        "Sem rodada: 2001/02, 2002/03 e 2004/05 (a página só dá as datas), 2003/04 da 14ª rodada em diante, 2005/06 da 4ª "
+        "em diante (a rodada do ogol não fecha) e metade de 2006/07 (o ogol só tem a rodada de metade dos jogos).",
         "Rebaixamento pelos desempates de acesso (2004/05 a 2025/26) marcado à mão (o 15º que não está na 1ª divisão do ano "
         "seguinte); clubes que saíram por venda da vaga, fusão ou redução da liga ficam sem marca.",
         "Autores dos gols só onde a RSSSF traz; artilheiros de poucas temporadas (contagem dos gols com autor). Fonte que "
         "resolveria: o ogol jogo a jogo (2005/06 em diante).",
         "Identidade a conferir: Cape Town Spurs = Ajax Cape Town (fusão de 1999 e volta ao nome em 2020); SuperSport United "
-        "= Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars; Highlands Park (1959) = Welkom "
-        "Eagles (1993); Durban Bush Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank "
+        "= Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars = Fairway Stars (D-66 b); Durban Bush "
+        "Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank "
         "Aces = Total Aces.",
     ],
     "nga-1": [

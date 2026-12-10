@@ -287,7 +287,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,13,Sporting de Cabinda,28,9,7,12,37,38,34,0,,"RSSSF (ango98, linha 51)",
 1998,14,Sécil Marítima,28,5,9,14,26,41,24,0,rebaixado,"RSSSF (ango98, linha 51)",
 1998,15,Chicoil,28,5,5,18,28,62,23,3,rebaixado,"RSSSF (ango98, linha 51)",punição/bônus de pontos (tabela publicada)
-1998,16,Kabuscorp,0,0,0,0,0,0,0,0,rebaixado,calculada (fora das tabelas publicadas),
+1998,16,Kabuscorp,0,0,0,0,0,0,0,0,rebaixado,fora da tabela publicada: resultados anulados,"o Kabuscorp foi desclassificado; os jogos dele foram anulados (""anulled"" na página)"
 1999,1,1º de Agosto,28,16,11,1,33,13,59,0,campeao,"RSSSF (ango99, linha 49)",
 1999,2,Académica do Lobito,28,14,9,5,30,17,51,0,vice,"RSSSF (ango99, linha 49)",
 1999,3,Interclube,28,13,10,5,35,23,49,0,,"RSSSF (ango99, linha 49)",
@@ -586,7 +586,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018,13,Progresso do Sambizanga,28,7,15,6,26,23,30,-6,,"RSSSF (ango2018, linha 47)",punição/bônus de pontos (tabela publicada)
 2018,14,Domant,28,5,10,13,24,38,25,0,rebaixado,"RSSSF (ango2018, linha 47)",
 2018,15,1º de Maio,28,4,10,14,23,38,22,0,rebaixado,"RSSSF (ango2018, linha 47)",
-2018,16,JGM,0,0,0,0,0,0,0,0,,calculada (fora das tabelas publicadas),
+2018,16,JGM,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,o JGM/Académica do Huambo desistiu por razões financeiras; os resultados foram anulados
 2018/19,1,1º de Agosto,30,20,10,0,51,9,67,-3,campeao,"RSSSF (ango2019, linha 48)",punição/bônus de pontos (tabela publicada)
 2018/19,2,Petro de Luanda,30,19,7,4,40,15,64,0,vice,"RSSSF (ango2019, linha 48)",
 2018/19,3,Desportivo da Huíla,30,15,8,7,36,25,50,-3,,"RSSSF (ango2019, linha 48)",punição/bônus de pontos (tabela publicada)
@@ -618,7 +618,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20,13,Cuando Cubango,23,4,8,11,17,27,20,0,,"RSSSF (ango2020, linha 52)",
 2019/20,14,Ferrovia do Huambo,23,4,8,11,9,25,20,0,,"RSSSF (ango2020, linha 52)",
 2019/20,15,Santa Rita de Cássia,23,3,7,13,16,37,16,0,,"RSSSF (ango2020, linha 52)",
-2019/20,16,1º de Maio,0,0,0,0,0,0,0,0,,calculada (fora das tabelas publicadas),
+2019/20,16,1º de Maio,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,o 1º de Maio de Benguela foi excluído; todos os seus resultados foram anulados
 2020/21,1,Sagrada Esperança,30,21,7,2,44,10,70,0,campeao,"RSSSF (ango2021, linha 48)",
 2020/21,2,Petro de Luanda,30,21,4,5,48,17,67,0,vice,"RSSSF (ango2021, linha 48)",
 2020/21,3,1º de Agosto,30,19,7,4,54,23,64,0,,"RSSSF (ango2021, linha 48)",
@@ -666,7 +666,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,13,Escolinha Isaac,28,5,7,16,18,36,22,0,,"RSSSF (ango2023, linha 51)",
 2022/23,14,Sporting de Benguela,28,5,5,18,18,52,20,0,rebaixado,"RSSSF (ango2023, linha 51)",
 2022/23,15,ASK Dragão,28,1,10,17,13,48,13,0,rebaixado,"RSSSF (ango2023, linha 51)",
-2022/23,16,Cuando Cubango,0,0,0,0,0,0,0,0,,calculada (fora das tabelas publicadas),
+2022/23,16,Cuando Cubango,0,0,0,0,0,0,0,0,,fora da tabela publicada: resultados anulados,o Cuando Cubango desistiu; todos os seus resultados foram anulados
 2023/24,1,Petro de Luanda,28,20,7,1,58,11,67,0,campeao,"RSSSF (ango2024, linha 50)",
 2023/24,2,Sagrada Esperança,28,18,7,3,45,15,61,0,vice,"RSSSF (ango2024, linha 50)",
 2023/24,3,Desportivo da Lunda Sul,28,13,11,4,35,19,50,0,,"RSSSF (ango2024, linha 50)",

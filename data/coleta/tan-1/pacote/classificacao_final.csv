@@ -174,7 +174,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,21,Maji Maji,22,6,6,10,17,26,24,0,rebaixado,"RSSSF (tanz01, linha 40)",
 2001,22,Lipuli,18,1,6,11,6,30,9,0,rebaixado,"RSSSF (tanz01, linha 20)",
 2001,23,Milambo,22,2,1,19,13,55,7,0,rebaixado,"RSSSF (tanz01, linha 40)",
-2001,24,Kagera Stars,0,0,0,0,0,0,0,0,rebaixado,calculada (fora das tabelas publicadas),
+2001,24,Kagera Stars,0,0,0,0,0,0,0,0,rebaixado,fora da tabela publicada: resultados anulados,o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 2002,1,Young Africans,14,7,5,2,20,10,26,0,campeao,"RSSSF (tanz02, linha 332)",
 2002,2,Simba,14,6,7,1,17,7,25,0,vice,"RSSSF (tanz02, linha 332)",
 2002,3,Tanzania Prisons,14,6,5,3,15,11,23,0,,"RSSSF (tanz02, linha 332)",
@@ -240,9 +240,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,15,Vijana,15,2,8,5,7,11,14,0,rebaixado,"RSSSF (tanz04, linha 19)",
 2004,16,Tukuyu Stars,14,1,5,8,6,23,8,0,rebaixado,"RSSSF (tanz04, linha 40)",
 2004,17,Bandari,15,3,5,7,9,19,14,0,,"RSSSF (tanz04, linha 19)",
-2004,18,Kariakoo,0,0,0,0,0,0,0,0,rebaixado,calculada (fora das tabelas publicadas),
-2004,19,Pallsons,0,0,0,0,0,0,0,0,rebaixado,calculada (fora das tabelas publicadas),
-2004,20,Reli Kigoma,0,0,0,0,0,0,0,0,rebaixado,calculada (fora das tabelas publicadas),
+2004,18,Kariakoo,0,0,0,0,0,0,0,0,rebaixado,fora da tabela publicada: resultados anulados,o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
+2004,19,Pallsons,0,0,0,0,0,0,0,0,rebaixado,fora da tabela publicada: resultados anulados,o Pallsons desistiu em 3/6; a campanha foi anulada
+2004,20,Reli Kigoma,0,0,0,0,0,0,0,0,rebaixado,fora da tabela publicada: resultados anulados,o Reli foi desclassificado em 5/7; a campanha foi anulada
 2005,1,Young Africans,28,18,7,3,43,16,61,0,campeao,"RSSSF (tanz05, linha 16)",
 2005,2,Moro United,28,17,7,4,38,15,58,0,vice,"RSSSF (tanz05, linha 16)",
 2005,3,Simba,28,16,8,4,36,20,56,0,,"RSSSF (tanz05, linha 16)",

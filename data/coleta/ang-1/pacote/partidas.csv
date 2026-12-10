@@ -121,9 +121,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0120,1979,Primeira fase,D,10,1980-02-10,,Desportivo da TAAG,Estrela Vermelha,3,0,,,,,,,RSSSF,rsssf:ango79:366,,
 1979-0121,1979,Fase final,,10,1980-03-02,,Palancas do Huambo,Nacional de Benguela,3,1,,,,,,,RSSSF,rsssf:ango79:385,,
 1979-0122,1979,Fase final,,10,1980-03-02,,Desportivo da TAAG,1º de Agosto,2,1,,,,,,,RSSSF,rsssf:ango79:387,,
-1979-0123,1979,Fase final,,10,1980-03-09,,Nacional de Benguela,Palancas do Huambo,5,0,,,,,,,RSSSF,rsssf:ango79:391,,6-3 agg
-1979-0124,1979,Fase final,,10,1980-03-09,,1º de Agosto,Desportivo da TAAG,1,0,,,,,,,RSSSF,rsssf:ango79:392,,2-2 agg; to play new match
-1979-0125,1979,Fase final,,10,1980-03-16,,1º de Agosto,Desportivo da TAAG,2,0,,,,,,,RSSSF,rsssf:ango79:396,,
+1979-0123,1979,Fase final,,,1980-03-09,,Nacional de Benguela,Palancas do Huambo,5,0,,,,,,,RSSSF,rsssf:ango79:391,,6-3 agg
+1979-0124,1979,Fase final,,,1980-03-09,,1º de Agosto,Desportivo da TAAG,1,0,,,,,,,RSSSF,rsssf:ango79:392,,2-2 agg; to play new match
+1979-0125,1979,Fase final,,,1980-03-16,,1º de Agosto,Desportivo da TAAG,2,0,,,,,,,RSSSF,rsssf:ango79:396,,
 1979-0126,1979,Final,,10,1980-03-23,,1º de Agosto,Nacional de Benguela,2,1,,,,,,,RSSSF,rsssf:ango79:400,,
 1980-0001,1980,Fase única,,1,,,1º de Agosto,Construção e Habitação,5,0,,,,,,,RSSSF,rsssf:ango80:68,,
 1980-0002,1980,Fase única,,1,,,Académica do Lobito,Sassamba,0,0,,,,,,,RSSSF,rsssf:ango80:69,,
@@ -4852,7 +4852,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0203,2018/19,Fase única,,26,2019-04-20,,ASA de Luanda,Recreativo do Libolo,1,1,,,,,,,RSSSF,rsssf:ango2019:433 ogol:6382259,,
 2018-19-0204,2018/19,Fase única,,26,2019-04-20,,1º de Agosto,Recreativo da Caála,1,0,,,,,,,RSSSF,rsssf:ango2019:434 ogol:6382265,,
 2018-19-0205,2018/19,Fase única,,26,2019-04-20,,Interclube,Saurimo,,,,,n/p,,,,RSSSF,rsssf:ango2019:435,,Saurimo dns due to breakdown bus
-2018-19-0206,2018/19,Fase única,,26,2019-04-21,,Interclube,Saurimo,,,,,n/p,,,,RSSSF,rsssf:ango2019:437,,Interclube dns
+2018-19-0206,2018/19,Fase única,,,2019-04-21,,Interclube,Saurimo,,,,,n/p,,,,RSSSF,rsssf:ango2019:437,,Interclube dns
 2018-19-0207,2018/19,Fase única,,26,2019-04-21,,Bravos do Maqui,Sagrada Esperança,1,0,,,,,,,RSSSF,rsssf:ango2019:438 ogol:6382264,,
 2018-19-0208,2018/19,Fase única,,26,2019-04-21,,Académica do Lobito,Cuando Cubango,4,0,,,,,,,RSSSF,rsssf:ango2019:439 ogol:6382263,,
 2018-19-0209,2018/19,Fase única,,26,2019-04-21,,Santa Rita de Cássia,Progresso do Sambizanga,2,0,,,,,,,RSSSF,rsssf:ango2019:440 ogol:6382266,,
@@ -5878,7 +5878,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0090,2023/24,Fase única,,13,2024-02-18,,Desportivo da Lunda Sul,Kabuscorp,3,1,,,,,,,RSSSF,rsssf:ango2024:245 ogol:9747865,,
 2023-24-0091,2023/24,Fase única,,13,2024-02-18,,São Salvador,1º de Agosto,1,1,,,,,,,RSSSF,rsssf:ango2024:246 ogol:9747869,,
 2023-24-0092,2023/24,Fase única,,13,2024-02-18,,Petro de Luanda,Desportivo da Huíla,1,0,,,,,,,RSSSF,rsssf:ango2024:247 ogol:9747866,,
-2023-24-0093,2023/24,Fase única,,13,2024-02-20,,Interclube,Sporting de Cabinda,,,,,n/p,,,,RSSSF,rsssf:ango2024:249,,Sporting Cabinda dns
+2023-24-0093,2023/24,Fase única,,,2024-02-20,,Interclube,Sporting de Cabinda,,,,,n/p,,,,RSSSF,rsssf:ango2024:249,,Sporting Cabinda dns
 2023-24-0094,2023/24,Fase única,,13,2024-03-17,,Interclube,Sporting de Cabinda,0,1,,,,,,,RSSSF,rsssf:ango2024:251 ogol:9747863,,
 2023-24-0095,2023/24,Fase única,,14,2024-02-23,,Kabuscorp,Recreativo do Libolo,4,0,,,,,,,RSSSF,rsssf:ango2024:256 ogol:9747873,,
 2023-24-0096,2023/24,Fase única,,14,2024-02-25,,Santa Rita de Cássia,São Salvador,3,0,,,,,,,RSSSF,rsssf:ango2024:258 ogol:9747878,,
