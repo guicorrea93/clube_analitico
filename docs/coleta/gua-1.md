@@ -110,7 +110,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 | 2022 Apertura | 12 | 146 (146) | 359 | 0 | 1 / 0 | Cobán Imperial | RSSSF (guat2023 + jogos da fase final) |
 | 2023 Clausura | 12 | 146 (146) | 360 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat2023 + jogos da fase final) |
 | 2023 Apertura | 12 | 110 (110) | 280 | 0 | 1 / 0 | Comunicaciones | RSSSF (guat2024 + jogos da fase final) |
-| 2024 Clausura | 12 | 110 (110) | 262 | 1 | 1 / 0 | Municipal | RSSSF (guat2024 + jogos da fase final) |
+| 2024 Clausura | 12 | 110 (110) | 262 | 0 | 1 / 0 | Municipal | RSSSF (guat2024 + jogos da fase final) |
 | 2024 Apertura | 12 | 110 (110) | 254 | 0 | 1 / 0 | Xelajú MC | RSSSF (guat2025 + jogos da fase final) |
 | 2025 Clausura | 11 | 124 (124) | 297 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2025 + jogos da fase final) |
 | 2025 Apertura | 12 | 146 (146) | 351 | 0 | 1 / 0 | Antigua GFC | RSSSF (guat2026 + jogos da fase final) |
@@ -522,7 +522,7 @@ Gerado por `python coleta/gua-1/importar.py`. Pacote em `data/coleta/gua-1/pacot
 ### 2024 Clausura
 
 - ESPN: 110 jogos casados
-- decidido fora de campo — Municipal Mixco (2024-02-03): awarded 0-3; originally 0-0,
+- decidido fora de campo — Municipal Mixco (2024-02-03): awarded 0-3; originally 0-0, Municipal fielded five foreign players simultaneously
 
 ### 2024 Apertura
 

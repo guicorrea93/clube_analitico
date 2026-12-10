@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 101, de 1942/43 a 2026 Clausura; 48 sem jogos.
-- **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 3004 (17%); **cartões:** 0.
+- **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 3003 (17%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
@@ -73,23 +73,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1947 a 1952/53: 8 clubes
 - 1954/55 a 1957/58: 10 clubes
 - 1959/60: 15 clubes
-- 1961/62: 24 clubes
-- 1963/64 a 1964: 12 clubes
-- 1965/66: 14 clubes
-- 1966 a 1968/69: 10 clubes
-- 1969/70: 12 clubes
-- 1970/71: 14 clubes
-- 1971: 12 clubes
-- 1972 a 1974: 10 clubes
+- 1961/62 a 1965/66: 12 clubes
+- 1966 a 1974: 10 clubes
 - 1975: 12 clubes
 - 1976: 14 clubes
 - 1977: 16 clubes
-- 1978: 19 clubes
-- 1979/80 a 1987: 12 clubes
-- 1988/89: 13 clubes
-- 1989/90 a 1997/98: 12 clubes
-- 1998/99: 15 clubes
-- 1999 Apertura a 2001 Reordenamiento: 12 clubes
+- 1978 a 2001 Reordenamiento: 12 clubes
 - 2002 Clausura a 2009 Clausura: 10 clubes
 - 2009 Apertura a 2024 Apertura: 12 clubes
 - 2025 Clausura: 11 clubes
@@ -161,7 +150,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1942/43 a 1995/96: sem jogos (só a tabela final)
-- 1996/97 a 1997/98: pontos corridos + mata-mata
+- 1996/97: pontos corridos + mata-mata
+- 1997/98: pontos corridos
 - 1998/99: pontos corridos + desempate + pontos corridos + mata-mata
 - 1999 Apertura a 2010 Clausura: pontos corridos + mata-mata
 - 2010 Apertura a 2012 Clausura: sem jogos (só a tabela final)
@@ -172,7 +162,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1996/97: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
-- 1997/98: Primeira fase (liga); Final (mata_mata, ida_volta)
+- 1997/98: Primeira fase (liga); Fase final (liga)
 - 1998/99: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Fase final (liga); Semifinal (mata_mata, jogo_unico)
 - 1999 Apertura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2000 Clausura: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
@@ -418,6 +408,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/gua-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 3)
+
+- **guat2024 · 333:** «originally 0-0,» → «originally 0-0, Municipal fielded five foreign players simultaneously]»: nota do W.O. de Municipal x Mixco partida em três linhas: junta na linha do jogo (GUA1-008)
+- **guat2024 · 334:** «Zacapa                 Municipal fielded five foreign» → «Zacapa»: nota do W.O. de Municipal x Mixco partida em três linhas: junta na linha do jogo (GUA1-008)
+- **guat2024 · 335:** «[Feb 4]                                          players simultaneously]» → «[Feb 4]»: nota do W.O. de Municipal x Mixco partida em três linhas: junta na linha do jogo (GUA1-008)
+
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
 
 - **1998/99 · guat99:319:** tabela acumulada (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do rebaixamento só com o resultado ("home win", "draw"), sem placar
@@ -489,7 +485,7 @@ Código em `coleta/gua-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol não é usado na Guatemala). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/gua-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/gua-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-gua-1/`.
 - Pacote: `data/coleta/gua-1/pacote/`; relatório: `docs/coleta/gua-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -686,3 +686,34 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: Guatemala, El Salvador, Honduras, Panamá, México, EUA,
    Canadá; o CL4-006 do Suriname (baixo) no fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco da Guatemala (`gua-1`) — 10/12/2026
+
+1. **O que foi feito:** os 4 ids da Guatemala que sobraram (GUA1-006, 008, 009 e 010); os outros 5 do bloco já estavam
+   feitos (GUA1-001 a 005 e 007).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `gua-1` 101 edições, 6.836 jogos, OK; conferência: 0 clubes fora da classificação (as 32 linhas de
+   tabela não lidas já estavam no pacote anterior). Varreduras do revisor nas 13 ligas: 827 achados (eram 828).
+4. **Pedidos ao banco e ao painel:** recarregar `gua-1`. **Escudos (GUA1-010):** os calendários do ogol de 2006/07 a 2025/26
+   estão em `data/cache/ogol-gua-1/` e o `clubes.csv` traz "ogol:<nome>:<anos>" de 30 clubes (`baixar_escudos.py
+   --ogol`). Os clubes antigos (Tipografía Nacional, Juventud Retalteca, Escuintla, Galcasa, IRCA, Tally Juca, Finanzas...)
+   não estão no ogol desses anos: ficam para a Wikipédia es no `baixar_escudos.py` (PAGINAS), que é do agente 1.
+5. **Ids corrigidos:**
+   - **GUA1-006:** 1997/98, o "Championship Playoff" (hexagonal, 30 jogos) na "Fase final" (era "Final").
+   - **GUA1-008:** "Tr?ito Montepe" e "Miguel Fern?ez" (a própria ESPN de 2006-2009 traz assim) viram "Transito
+     Montepeque" e "Miguel Fernandez", a grafia da ESPN nos outros jogos (sem acento: o mesmo jogador soma os gols); a nota
+     do W.O. de Municipal x Mixco (2024 Clausura) junta na linha do jogo: sai o autor "Feb 4] players simultaneously" do
+     Antigua x Zacapa e a observação "Municipal fielded five foreign" desse jogo.
+   - **GUA1-009:** `num_clubes` = clubes da classificação: 1961/62 12, 1965/66 12, 1969/70 10, 1970/71 10, 1971 10, 1978
+     12, 1988/89 12, 1998/99 12 (os da 2ª divisão na repescagem não contam). O 1996/97 da lista do revisor já estava
+     com 12.
+   - **GUA1-010:** a parte da coleta (calendários e nomes do ogol); o resto é do agente 1 (item 4). O `baixar_ogol.py` agora
+     lê o menu `name="id"` (a página da Guatemala tem também o menu das rodadas); o `nomes_ogol.py` tira o "Dep." e casa
+     "Halcones FC" (2009-2014) com o Peñarol La Mesilla e "Xinabajul Huehue" com o Xinabajul.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **GUA1-008:** "Transito Montepeque" e "Miguel Fernandez" sem acento (o revisor sugeria "Tránsito", "Fernández"): é como a
+     ESPN escreve os outros gols deles, e assim os gols do mesmo jogador ficam juntos.
+7. **O que falta:** o bloco de cada liga, na ordem do plano: El Salvador, Honduras, Panamá, México, EUA, Canadá; o CL4-006
+   do Suriname (baixo) no fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

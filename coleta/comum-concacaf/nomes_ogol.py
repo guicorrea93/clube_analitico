@@ -39,6 +39,9 @@ APELIDOS = {
     # crc-1 (10/12/2026): o Guadalupe se chama "S. Miguel Guadalupe" no ogol em 2017 e 2018 (os anos em que o do pacote
     # jogou sem nome do ogol)
     "crc-1": {"Municipal Grecia": "Grecia", "Municipal Santa Ana": "Santa Ana", "S. Miguel Guadalupe": "Guadalupe"},
+    # gua-1 (10/12/2026): "Halcones FC" no ogol de 2009 a 2014 = o Peñarol La Mesilla (Halcones La Mesilla), que jogou
+    # esses anos sem nome do ogol
+    "gua-1": {"Halcones FC": "Halcones La Mesilla", "Xinabajul Huehue": "Xinabajul"},
     "sur-1": {"Nishaan 42": "Nishan Forty-Two", "Surinaams Leger": "SNL", "Bintang Lair": "Bintang Lahir",
               "Botopasie": "Botopasi", "Excelsior Meerzorg": "Excelsior"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
@@ -46,10 +49,10 @@ APELIDOS = {
 
 
 def _variantes(slug: str, nome: str) -> list[str]:
-    """O nome do ogol e as formas sem o prefixo ("SV Broki", "SCVS Takdier Boys"), sem o sufixo ("... FC") e sem a cidade
+    """O nome do ogol e as formas sem o prefixo ("SV Broki", "SCVS Takdier Boys", "Dep. Petapa"), sem o sufixo ("... FC") e sem a cidade
     ("Triomphe De Liancourt")."""
     vs = [APELIDOS.get(slug, {}).get(nome, nome), nome]
-    sem = re.sub(r"^(SV|SCVS|RKSV|CSD|CA|AS|FC|CD|SC)\s+", "", nome)
+    sem = re.sub(r"^(SV|SCVS|RKSV|CSD|CA|AS|FC|CD|SC|Dep\.)\s+", "", nome)   # "Dep. Marquense" (Guatemala)
     sem = re.sub(r"\s+(FC|SC|AC|Sa|FA)$", "", sem)
     vs += [sem, re.sub(r"\s+[Dd]e\s+\S.*$", "", sem)]
     return list(dict.fromkeys(vs))

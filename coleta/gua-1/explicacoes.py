@@ -9,7 +9,12 @@
 from __future__ import annotations
 
 EXTRAS: dict[str, list[dict]] = {}
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+_NOTA24 = "nota do W.O. de Municipal x Mixco partida em três linhas: junta na linha do jogo (GUA1-008)"
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("guat2024", 333): ("originally 0-0,", "originally 0-0, Municipal fielded five foreign players simultaneously]", _NOTA24),
+    ("guat2024", 334): ("Zacapa                 Municipal fielded five foreign", "Zacapa", _NOTA24),
+    ("guat2024", 335): ("[Feb 4]                                          players simultaneously]", "[Feb 4]", _NOTA24),
+}
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("1998/99", "guat99:319"): "tabela acumulada (fase regular + grupo do rebaixamento); a página dá parte dos jogos do grupo do "

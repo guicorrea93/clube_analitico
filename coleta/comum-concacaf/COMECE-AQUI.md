@@ -137,9 +137,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    de cada id no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", "Errado no ar",
    depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581), o bloco de
    Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
-   GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76) e o da Costa Rica (CRC1-009, 010, 011, 013,
-   014, 015); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já
-   não têm id aberto; Guatemala, El Salvador, Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
+   GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76), o da Costa Rica (CRC1-009, 010, 011, 013, 014,
+   015; no GitHub, c2a177d9) e o da Guatemala (GUA1-006, 008, 009, 010); lista dos ids no fim de
+   `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já não têm id aberto; El Salvador,
+   Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -314,6 +315,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Nomes de arquivo irregulares** (`guat71a.html` = 1970/71): `edicoes.paginas_por_temporada()` casa pelo título da página.
 - **Pontos por vitória sem data certa da mudança:** `edicoes._pv()` decide pela tabela publicada de cada temporada.
 - **Lista de campeões sem vice:** o vice é o 2º da classificação.
+- **Revisão de 03/12, bloco da Guatemala (10/12):**
+  - **1997/98** (GUA1-006): o "Championship Playoff" é um hexagonal em pontos corridos: `Edicao.fases` da edição o põe em
+    "Fase final".
+  - **Nomes estragados na ESPN** de 2006-2009 ("Tr?ito Montepe", "Miguel Fern?ez"; GUA1-008): `outras_fontes.NOMES_ESPN`.
+    Nota da RSSSF partida em linhas (guat2024, W.O. de Municipal x Mixco): `explicacoes.CONSERTA_TEXTO` junta na linha do jogo.
+  - **Número de clubes** (GUA1-009): o da classificação (os da 2ª divisão na repescagem não contam).
+  - **Escudos** (GUA1-010): calendários do ogol (2006/07 a 2025/26) em `data/cache/ogol-gua-1/` e os nomes no `clubes.csv`.
+    O `baixar_ogol.py` lê o menu de temporadas `name="id"` (a página da Guatemala tem também o das rodadas, maior).
 
 **Vistas em Honduras (24/11):**
 - **Nome com a cidade entre parênteses** ("Marathón (San Pedro Sula)", 2002 em diante): `clubes_hon._LIXO` tira.

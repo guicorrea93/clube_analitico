@@ -130,7 +130,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-apertura-0028,Xelajú MC,Sergio Morales,51,,normal,ESPN
 2006-apertura-0029,Zacapa,Edwin Ortiz,80,,normal,ESPN
 2006-apertura-0030,Comunicaciones,Elmer Ponciano,10,,normal,ESPN
-2006-apertura-0030,Comunicaciones,Tr?ito Montepe,12,,normal,ESPN
+2006-apertura-0030,Comunicaciones,Transito Montepeque,12,,normal,ESPN
 2006-apertura-0030,Petapa,Eduardo Barrios,48,,penalti,ESPN
 2006-apertura-0030,Petapa,Carlos Fernando Mosquera Asprilla,83,,normal,ESPN
 2006-apertura-0032,Marquense,Cesar Alegria,32,,normal,ESPN
@@ -256,7 +256,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-apertura-0078,Heredia,Juan Arriaza,65,,normal,ESPN
 2006-apertura-0078,Heredia,Sebastain Viera,72,,normal,ESPN
 2006-apertura-0078,Xelajú MC,Johny Cubero,73,,normal,ESPN
-2006-apertura-0079,Zacapa,Miguel Fern?ez,31,,normal,ESPN
+2006-apertura-0079,Zacapa,Miguel Fernandez,31,,normal,ESPN
 2006-apertura-0079,Zacapa,Fabian David Hurtado Munoz,41,,normal,ESPN
 2006-apertura-0080,Suchitepéquez,Marvin Avila,31,,normal,ESPN
 2006-apertura-0080,Petapa,Edgar Meda,35,,normal,ESPN
@@ -599,7 +599,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0073,Municipal,Fredy Garcia,34,,penalti,ESPN
 2008-clausura-0073,Municipal,Cristian Chaparro,68,,normal,ESPN
 2008-clausura-0073,Municipal,Fredy Garcia,90,,normal,ESPN
-2008-clausura-0074,Xelajú MC,Miguel Fern?ez,31,,normal,ESPN
+2008-clausura-0074,Xelajú MC,Miguel Fernandez,31,,normal,ESPN
 2008-clausura-0075,Comunicaciones,Rolando Fonseca,0,,normal,ESPN
 2008-clausura-0075,Comunicaciones,Jose Contreras,13,,normal,ESPN
 2008-clausura-0075,Suchitepéquez,Sergio Morales,52,,normal,ESPN
@@ -892,8 +892,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-apertura-0093,Marquense,Israel Donis,24,,normal,ESPN
 2008-apertura-0093,Marquense,Jorge Estrada,36,,normal,ESPN
 2008-apertura-0093,Marquense,Jonathan Lopez,47,,normal,ESPN
-2008-apertura-0093,Xelajú MC,Miguel Fern?ez,68,,normal,ESPN
-2008-apertura-0093,Xelajú MC,Miguel Fern?ez,84,,normal,ESPN
+2008-apertura-0093,Xelajú MC,Miguel Fernandez,68,,normal,ESPN
+2008-apertura-0093,Xelajú MC,Miguel Fernandez,84,,normal,ESPN
 2008-apertura-0094,Xinabajul,Leonidas Palacios,74,,normal,ESPN
 2008-apertura-0095,Xelajú MC,Mynor Lopez,67,,normal,ESPN
 2008-apertura-0096,Municipal,Juan Leguizamon,11,,normal,ESPN
@@ -1109,14 +1109,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-clausura-0086,Heredia,Fernando Patterson,67,,penalti,ESPN
 2009-clausura-0088,Petapa,Ricardo Trigueño,54,,normal,ESPN
 2009-clausura-0088,Petapa,Carlos Asprilla,87,,normal,ESPN
-2009-clausura-0089,Xelajú MC,Miguel Fern?ez,43,,normal,ESPN
+2009-clausura-0089,Xelajú MC,Miguel Fernandez,43,,normal,ESPN
 2009-clausura-0090,Xinabajul,Walter Estrada,9,,normal,ESPN
 2009-clausura-0090,Marquense,Jorge Estrada,19,,normal,ESPN
 2009-clausura-0090,Xinabajul,Edwin Sosa,44,,normal,ESPN
 2009-clausura-0090,Marquense,Johny Flores,54,,normal,ESPN
 2009-clausura-0090,Xinabajul,Walter Estrada,70,,normal,ESPN
 2009-clausura-0091,Jalapa,Fernando Gallo,47,,normal,ESPN
-2009-clausura-0092,Xelajú MC,Miguel Fern?ez,9,,normal,ESPN
+2009-clausura-0092,Xelajú MC,Miguel Fernandez,9,,normal,ESPN
 2009-clausura-0092,Suchitepéquez,Josue Garcia,22,,normal,ESPN
 2009-clausura-0092,Xelajú MC,Francisco Pavon,87,,normal,ESPN
 2009-clausura-0092,Xelajú MC,Mynor Lopez,90,,normal,ESPN
@@ -3002,4 +3002,3 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-clausura-0111,Comunicaciones,Nicolás Royón,47,,normal,RSSSF
 2021-clausura-0111,Santa Lucía Cotzumalguapa,Thales Possas,90,2,normal,RSSSF
 2021-clausura-0111,Santa Lucía Cotzumalguapa,Nelson Miranda,90,4,normal,RSSSF
-2024-clausura-0020,Antigua GFC,Feb 4] players simultaneously,,,normal,RSSSF

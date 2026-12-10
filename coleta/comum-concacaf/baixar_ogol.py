@@ -33,6 +33,7 @@ EDICAO_ATUAL = {
     "cuw-1": "/edicao/liga-curacau-2026-2027/227512",
     "can-1": "/edicao/canadian-premier-league-2026/213365",
     "crc-1": "/edicao/liga-costa-rica-apertura-2026/219606",   # CRC1-015 (10/12/2026)
+    "gua-1": "/edicao/liga-guatemala-apertura-2026-27/224526",   # GUA1-010 (10/12/2026)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)
 
@@ -43,7 +44,9 @@ def temporadas(slug: str) -> list[tuple[int, str, int]]:
     pasta.mkdir(parents=True, exist_ok=True)
     t = pegar(BASE + EDICAO_ATUAL[slug], pasta / "edicao_atual.html", espera=2.5).decode("utf-8", "ignore")
     ops: list[tuple[str, str]] = []
-    for sel in re.findall(r"<select\b.*?</select>", t, flags=re.S):
+    sels = re.findall(r"<select\b.*?</select>", t, flags=re.S)
+    # o menu de temporadas é o name="id" (a Guatemala tem também o das rodadas, maior); sem ele, o maior
+    for sel in [x for x in sels if re.match(r'<select[^>]*name="id"', x)] or sels:
         o = re.findall(r'<option value="(\d+)"[^>]*>\s*([^<]+?)\s*</option>', sel)
         if len(o) > len(ops):
             ops = o

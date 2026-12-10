@@ -14,6 +14,11 @@ from clubes_gua import clube
 from edicoes import PASTA_DADOS, Edicao
 
 
+# nomes que a ESPN de 2006-2009 traz estragados (letras trocadas por "?" e cortadas; GUA1-008): a grafia que a própria ESPN
+# usa nos outros jogos (sem acento)
+NOMES_ESPN = {"Tr?ito Montepe": "Transito Montepeque", "Miguel Fern?ez": "Miguel Fernandez"}
+
+
 def _dia(s: str | None) -> int | None:
     try:
         return date.fromisoformat(s[:10]).toordinal() if s and s[:4] != "0000" else None
@@ -137,6 +142,7 @@ def lances_espn(g: dict) -> tuple[list[dict], list[dict]]:
             mi = int(p[0]) if p[0].isdigit() else None
             ac = int(p[1]) if len(p) > 1 and p[1].isdigit() else None
         jog = (l["jogadores"] or [None])[0]
+        jog = NOMES_ESPN.get(jog, jog)
         if l["gol"]:
             # gol contra: a ESPN marca o time que ganhou o gol
             gols.append({"lado": l["lado"], "jogador": jog, "minuto": mi, "acrescimo": ac,

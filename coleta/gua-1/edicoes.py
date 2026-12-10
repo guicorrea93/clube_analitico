@@ -181,3 +181,6 @@ for _t in lista_temporadas():
         EDICOES.append(_da_pagina(_tt, _ano, _ano, _pg, _ini, _f, f"Liga Nacional de Guatemala {_tor} {_ano}",
                                   sem_campeao="torneio abandonado pela pandemia de covid-19, sem título; a classificação é a "
                                               "tabela do momento" if _tt == "2020 Clausura" else ""))
+
+# 1997/98 (GUA1-006): o "Championship Playoff" é um hexagonal em pontos corridos (10 rodadas), não a final
+next(x for x in EDICOES if x.temporada == "1997/98").fases = [(r"^Championship Playoff$", "Fase final")]
