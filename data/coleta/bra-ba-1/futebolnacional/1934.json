@@ -1,0 +1,348 @@
+{
+ "jogos_registrados": "42",
+ "jogos_com_resultado": "42",
+ "gols": "205",
+ "completude": "58.50",
+ "campeao": "Bahia",
+ "artilheiro": "Vareta (Galícia) 16 gols",
+ "observacoes": "Fontes: RSSSF Brasil, Almanaque Esportivo da Bahia (ed. 1944)",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1934-06-17",
+   "mandante": "Energia Circular",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-06-21",
+   "mandante": "Victoria",
+   "placar": "4-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-06-29",
+   "mandante": "Botafogo",
+   "placar": "5-4",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-01",
+   "mandante": "Fluminense(S)",
+   "placar": "4-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-05",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-08",
+   "mandante": "Victoria",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-12",
+   "mandante": "Galícia",
+   "placar": "5-3",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-15",
+   "mandante": "Bahia",
+   "placar": "4-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-19",
+   "mandante": "Victoria",
+   "placar": "2-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-22",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-25",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-07-29",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-02",
+   "mandante": "Fluminense(S)",
+   "placar": "3-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-05",
+   "mandante": "Galícia",
+   "placar": "4-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-09",
+   "mandante": "Energia Circular",
+   "placar": "5-3",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-12",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-16",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-19",
+   "mandante": "Ypiranga",
+   "placar": "6-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-23",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-26",
+   "mandante": "Fluminense(S)",
+   "placar": "5-4",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-08-30",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-02",
+   "mandante": "Energia Circular",
+   "placar": "4-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-27",
+   "mandante": "Botafogo",
+   "placar": "3-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-09-30",
+   "mandante": "Victoria",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-04",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-07",
+   "mandante": "Botafogo",
+   "placar": "5-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-11",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-18",
+   "mandante": "Bahia",
+   "placar": "3-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-25",
+   "mandante": "Victoria",
+   "placar": "6-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-10-28",
+   "mandante": "Fluminense(S)",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-01",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-04",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-07",
+   "mandante": "Energia Circular",
+   "placar": "2-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-11",
+   "mandante": "Botafogo",
+   "placar": "6-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-15",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-18",
+   "mandante": "Victoria",
+   "placar": "7-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-22",
+   "mandante": "Energia Circular",
+   "placar": "3-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-11-25",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-12-02",
+   "mandante": "Energia Circular",
+   "placar": "6-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-12-06",
+   "mandante": "Galícia",
+   "placar": "3-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-12-09",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-12-16",
+   "mandante": "Victoria",
+   "placar": "11-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B4492AC744B40391E62F1B2A6E7F2D96&lang=pt-br"
+}

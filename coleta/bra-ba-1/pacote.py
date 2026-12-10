@@ -10,6 +10,7 @@ import sqlite3
 from collections import Counter, defaultdict
 
 import clubes_ba1
+import edicoes as edicoes_fn
 from edicoes import NAO_OFICIAIS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RAIZ, RELATORIO, SLUG
 from importar import (CAMPEOES_DIVIDIDOS, OBS_EDICAO, ORDEM, PODIO_SEM_JOGOS, SEM_VICE, VICES_MANUAIS, codigo_podio,
                       fonte_rsssf, nome,
@@ -86,8 +87,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     artilheiros_rsssf = artilheiros()
     for ano, e in edicoes.items():
         ps = e["partidas"]
+        pref = "fn" if str(ano) in edicoes_fn.FUTEBOL_NACIONAL else "rsssf"   # D-60: nomes do Futebol Nacional
         for n, cid in e["mapa"].items():
-            nomes_fonte[cid][f"rsssf:{n[0] if isinstance(n, tuple) else n}"].append(ano)
+            nomes_fonte[cid][f"{pref}:{n[0] if isinstance(n, tuple) else n}"].append(ano)
         for o in e["og"]:
             for lado in ("mandante", "visitante"):
                 if o.get(f"{lado}_id"):
@@ -178,7 +180,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             vice = VICES_MANUAIS[str(ano)][0]
         if str(ano) in SEM_VICE:
             vice = ""
-        fontes = " + ".join(x for x, ok in (("RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
+        fontes = " + ".join(x for x, ok in (("Futebol Nacional" if pref == "fn" else "RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
                                                ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e["ajustes"]))) if ok)
         obs = list(OBS_EDICAO.get(str(ano), []))
         nome_campeao = nome(campeao) if campeao else ""
@@ -290,7 +292,7 @@ def normalizar_especial(e: str) -> str:
 
 
 def fonte_curta(f: str) -> str:
-    return "RSSSF Brasil" if "rsssf" in (f or "") else f
+    return "RSSSF Brasil" if "rsssf" in (f or "") else "Futebol Nacional" if "futebolnacional" in (f or "") else f
 
 
 def formato(desenho: list[str]) -> str:

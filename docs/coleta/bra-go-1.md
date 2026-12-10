@@ -8,7 +8,7 @@ amadora (o campeonato de Goiânia, que a FGF conta como Goiano); profissional de
 Goiânia de 1940 e 1943 e o "Campeonato Estadual de Goiás" amador, que a FGF não reconhece. Edições sem página da RSSSF
 e sem jogos no ogol entram só com campeão e vice.
 
-**Fontes:** RSSSF Brasil (`tablesfq/go{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1945 e 1995, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesfq/go{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
 edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo "Campeonato Goiano de
 Futebol Masculino": campeão e vice de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`gotops.htm`).
 
@@ -20,7 +20,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1944 | RSSSF | 5 | 10 (0) | 60 | 0 | 2 / 0 | Atlético-GO | RSSSF (classificação geral publicada) |
-| 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1945 | RSSSF | 4 | 11 (0) | 35 | 0 | 0 / 0 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1947 | RSSSF | 8 | 42 (0) | 168 | 0 | 0 / 2 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 7 | 40 (0) | 215 | 49 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -70,7 +70,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 | RSSSF | 16 | 276 (0) | 626 | 0 | 3 / 2 | Goiatuba EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 18 | 337 (0) | 771 | 0 | 1 / 3 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 18 | 351 (0) | 826 | 2 | 12 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 14 | 212 (0) | 512 | 0 | 3 / 4 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 17 | 256 (0) | 616 | 0 | 0 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 167 (0) | 424 | 0 | 2 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 13 | 187 (0) | 506 | 0 | 5 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 147 (0) | 452 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -118,7 +118,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1945
 
-- sem ocorrências
+- jogos do Futebol Nacional (14): a RSSSF Brasil não tem os jogos (a página só traz a tabela); o Futebol Nacional tem 14
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Goiânia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vila Nova
+- Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
+- Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- campeão pela lista oficial, Goiânia; o 1º pela soma dos jogos da última fase é Goiás (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1946
 
@@ -1266,33 +1271,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
-- tabela publicada x jogos — Primeira fase / Grupo 2: Rio Verde-GO tabela [12, 7, 2, 3, 16, 17] jogos [12, 7, 2, 3, 18, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo 2: Caldas tabela [12, 6, 2, 4, 12, 8] jogos [12, 6, 2, 4, 12, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Vila Nova-GO tabela [18, 7, 6, 5, 23, 19] jogos [18, 6, 6, 6, 22, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: América-GO tabela [18, 2, 5, 11, 13, 30] jogos [18, 3, 5, 10, 14, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / Grupo A: Goiatuba EC tabela [6, 2, 0, 4, 4, 7] jogos [6, 2, 0, 4, 7, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Vila Nova-GO tabela [44, 17, 15, 12, 62, 47] jogos [44, 16, 15, 13, 60, 48] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Anápolis tabela [44, 22, 12, 10, 63, 48] jogos [44, 22, 12, 10, 63, 47] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Rio Verde-GO tabela [42, 17, 16, 9, 51, 49] jogos [42, 17, 16, 9, 53, 47] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Goiás tabela [38, 16, 17, 5, 59, 34] jogos [36, 15, 16, 5, 57, 33] — a tabela conta 38 jogos e as fontes trazem 36
-- tabela publicada x jogos — Fase final / -: Anapolina tabela [30, 9, 9, 12, 42, 46] jogos [18, 3, 5, 10, 21, 36] — a tabela conta 30 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase final / -: Goiatuba EC tabela [31, 11, 7, 13, 35, 37] jogos [18, 3, 4, 11, 15, 28] — a tabela conta 31 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase final / -: Caldas tabela [30, 8, 6, 16, 22, 36] jogos [30, 8, 6, 16, 22, 35] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: América-GO tabela [30, 5, 10, 15, 26, 44] jogos [30, 6, 10, 14, 27, 43] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Santa Helena tabela [24, 8, 6, 10, 19, 28] jogos [12, 2, 4, 6, 8, 14] — a tabela conta 24 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Inhumas tabela [24, 3, 6, 15, 17, 39] jogos [12, 1, 3, 8, 8, 22] — a tabela conta 24 jogos e as fontes trazem 12
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRAC
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caldas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Goiatuba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Goiás
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Inhumas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itumbiara
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jataiense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Helena
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vila Nova
+- jogos do Futebol Nacional (256): a página do Futebol Nacional tem 212 dos 256 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Anapolina
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Anápolis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): CRAC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caldas
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Goiatuba
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Goiás
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Inhumas SC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itapuranga
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itumbiara
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Jataiense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Helena
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Uruaçu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vila Nova
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-GO)
 - Anapolina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Anapolina)
 - Anápolis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Anápolis)
@@ -1300,10 +1293,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Caldas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caldas)
 - Goiatuba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiatuba EC)
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
-- Inhumas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Inhumas)
+- Inhumas SC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Inhumas)
+- Itapuranga — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Itumbiara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itumbiara)
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
+- Uruaçu — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Vila Nova-GO
 

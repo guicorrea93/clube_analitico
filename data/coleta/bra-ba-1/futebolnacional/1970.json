@@ -1,0 +1,1052 @@
+{
+ "jogos_registrados": "130",
+ "jogos_com_resultado": "129",
+ "gols": "305",
+ "completude": "56.68",
+ "campeao": "Bahia",
+ "artilheiro": "Tanajura (Jequié) 22 gols",
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Guillermo Alexander Rivera Fonte: Livro \"História do Campeonato Baiano 1905-2019\"",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-18",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-18",
+   "mandante": "Monte Líbano",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-18",
+   "mandante": "Ilhéus FR",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-18",
+   "mandante": "Ideal",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-18",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-21",
+   "mandante": "Itabuna",
+   "placar": "3-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-21",
+   "mandante": "Feira EC",
+   "placar": "2-4",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-25",
+   "mandante": "Jequié",
+   "placar": "5-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-25",
+   "mandante": "Ideal",
+   "placar": "2-3",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-25",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-28",
+   "mandante": "Redenção",
+   "placar": "1-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-01-28",
+   "mandante": "Itabuna",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-01",
+   "mandante": "Jequié",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-01",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-01",
+   "mandante": "Ideal",
+   "placar": "2-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-01",
+   "mandante": "Ilhéus FR",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-01",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-15",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Redenção",
+   "nota": "[Vitor 73 | Dadá 57]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-15",
+   "mandante": "Feira EC",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": "[San Filippo 14]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-15",
+   "mandante": "Jequié",
+   "placar": "4-2",
+   "visitante": "Monte Líbano",
+   "nota": "[Marcos 10p, Tanajura (3) 48, 79, 87 | Brígido 25, Vadinho 59]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-15",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Ilhéus FR",
+   "nota": "[Miltinho 13]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-15",
+   "mandante": "Ideal",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "nota": "[Afonsinho 41p | Coelho 65, Ventilador 83]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-18",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-18",
+   "mandante": "Ilhéus FR",
+   "placar": "2-2",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-18",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-22",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-22",
+   "mandante": "Ideal",
+   "placar": "0-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-22",
+   "mandante": "Jequié",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-22",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-22",
+   "mandante": "Itabuna",
+   "placar": "2-2",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-22",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-02-25",
+   "mandante": "Itabuna",
+   "placar": "3-1",
+   "visitante": "São Cristóvão",
+   "nota": "[Ronaldo 40, Miltinho (2) 52, 2T]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-01",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Carlinhos 85 | Ventilador 48]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-01",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-01",
+   "mandante": "Conquista EC",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": "[Celso 29p, Vitor 30]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-01",
+   "mandante": "Ideal",
+   "placar": "0-2",
+   "visitante": "Galícia",
+   "nota": "[André (2) 40, 44]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-01",
+   "mandante": "Ilhéus FR",
+   "placar": "2-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Rena 36, Parará 40]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-04",
+   "mandante": "Feira EC",
+   "placar": "1-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-08",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-08",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-08",
+   "mandante": "Conquista EC",
+   "placar": "5-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-08",
+   "mandante": "Jequié",
+   "placar": "2-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-08",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-08",
+   "mandante": "Ideal",
+   "placar": "1-1",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-10",
+   "mandante": "Ilhéus FR",
+   "placar": "2-2",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-11",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-12",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-15",
+   "mandante": "Feira EC",
+   "placar": "1-0",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-15",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-15",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-15",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-15",
+   "mandante": "Ideal",
+   "placar": "1-3",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-19",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-19",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-22",
+   "mandante": "Ideal",
+   "placar": "1-3",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-22",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-22",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-22",
+   "mandante": "Jequié",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-22",
+   "mandante": "Ilhéus FR",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-25",
+   "mandante": "Monte Líbano",
+   "placar": "1-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-25",
+   "mandante": "Leônico",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-28",
+   "mandante": "Galícia",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-29",
+   "mandante": "Fluminense",
+   "placar": "4-0",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-29",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-29",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-03-29",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-01",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-01",
+   "mandante": "Leônico",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-01",
+   "mandante": "Feira EC",
+   "placar": "0-3",
+   "visitante": "Jequié",
+   "nota": "[Dúvida] [01/04/ou 05/04?]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-05",
+   "mandante": "Ilhéus FR",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-05",
+   "mandante": "Feira EC",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "nota": "[Dúvida] [05/04 ou 01/04?]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-05",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-05",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-08",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Dúvida] [3-0 ou 3-1?]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-08",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-10",
+   "mandante": "Leônico",
+   "placar": "3-1",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-10",
+   "mandante": "Galícia",
+   "placar": "2-2",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-12",
+   "mandante": "Jequié",
+   "placar": "0-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-12",
+   "mandante": "Feira EC",
+   "placar": "2-3",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-12",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-12",
+   "mandante": "Ideal",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-15",
+   "mandante": "Feira EC",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-15",
+   "mandante": "Redenção",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-15",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-17",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-19",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-19",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Ilhéus FR",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-19",
+   "mandante": "Feira EC",
+   "placar": "0-1",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-21",
+   "mandante": "Galícia",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-21",
+   "mandante": "Redenção",
+   "placar": "3-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-24",
+   "mandante": "São Cristóvão",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-24",
+   "mandante": "Leônico",
+   "placar": "2-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-26",
+   "mandante": "Ilhéus FR",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-26",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-26",
+   "mandante": "Feira EC",
+   "placar": "2-4",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-26",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-29",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-04-29",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-01",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-01",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-01",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-03",
+   "mandante": "Fluminense",
+   "placar": "4-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-03",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-03",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-03",
+   "mandante": "Ilhéus FR",
+   "placar": "3-1",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-06",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-06",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-08",
+   "mandante": "Ypiranga",
+   "placar": "5-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-10",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-10",
+   "mandante": "Jequié",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-10",
+   "mandante": "Ilhéus FR",
+   "placar": "0-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-12",
+   "mandante": "Vitória",
+   "placar": "3-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-12",
+   "mandante": "Monte Líbano",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-15",
+   "mandante": "Redenção",
+   "placar": "1-0",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-15",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-17",
+   "mandante": "Galícia",
+   "placar": "1-2",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-17",
+   "mandante": "Conquista EC",
+   "placar": "3-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-19",
+   "mandante": "Vitória",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-19",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1970-05-19",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-13",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Jequié",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-13",
+   "mandante": "Bahia",
+   "placar": "5-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-13",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-13",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-13",
+   "mandante": "Conquista EC",
+   "placar": "0-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-13",
+   "mandante": "Ilhéus FR",
+   "placar": "2-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-20",
+   "mandante": "Conquista EC",
+   "placar": "-",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1970-09-20",
+   "mandante": "Feira EC",
+   "placar": "0-0",
+   "visitante": "Monte Líbano",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1970-12-13",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Itabuna",
+   "nota": "[Carlinhos (2) 12, 75, Manezinho 79]"
+  },
+  {
+   "fase": "Final",
+   "data": "1970-12-16",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "Itabuna",
+   "nota": "[Sanfilippo (3) 04, 58, 82, Carlinhos 09, Zé Eduardo 57, Baiaco 80]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D003A5CE3F43CDC1F10FB1BE14DBBE6C&lang=pt-br"
+}

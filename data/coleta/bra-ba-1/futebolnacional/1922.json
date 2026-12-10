@@ -1,0 +1,348 @@
+{
+ "jogos_registrados": "42",
+ "jogos_com_resultado": "42",
+ "gols": "154",
+ "completude": "66.87",
+ "campeao": "Botafogo",
+ "artilheiro": "Astério (Botafogo) 10 gols",
+ "observacoes": "Botafogo campeão e Bahiano de Tênis vice-campeão. No Almanaque temos 3 placares invertidos (03/05, 07/05 e 18/06 e os jogos de agosto foram em setembro. Os jogos do dia 12 e 26/03 também estavam com data diferente no almanaque).",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1922-03-12",
+   "mandante": "São Bento",
+   "placar": "1-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": "[Nadinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-03-19",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "nota": "[Vivi, Sandoval | Seabrinha]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-03-26",
+   "mandante": "Associação",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Liberato, Todd, Scott]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-04-02",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "São Bento",
+   "nota": "[Armindo (2), Pinto (contra) | Piedade]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-04-09",
+   "mandante": "Bahiano de Tênis",
+   "placar": "1-0",
+   "visitante": "Victoria",
+   "nota": "[Carlinhos]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-04-21",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Associação",
+   "nota": "[Sandoval, Coelho | Liberatinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-04-23",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "nota": "[Irundy (2) | Astério (contra)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-05-03",
+   "mandante": "Victoria",
+   "placar": "2-3",
+   "visitante": "São Bento",
+   "nota": "[Aloysio | Piedade, Popó, Nadinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-05-07",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Bahiano de Tênis",
+   "nota": "[Joaquim | Müller, Dórea]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-05-14",
+   "mandante": "Associação",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": "[Liberato, Scott]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-05-21",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "São Bento",
+   "nota": "[Gaspar | Popó]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-05-28",
+   "mandante": "Bahiano de Tênis",
+   "placar": "1-1",
+   "visitante": "Associação",
+   "nota": "[Carlinhos | Todd]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-06-04",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Victoria",
+   "nota": "[Garcia, Irundy]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-06-11",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Joaquim]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-06-18",
+   "mandante": "Associação",
+   "placar": "1-5",
+   "visitante": "São Bento",
+   "nota": "[Nadinho (2), Lili, Costa, Piedade]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-06-24",
+   "mandante": "Bahiano de Tênis",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-06-25",
+   "mandante": "Victoria",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Pinima (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-06-29",
+   "mandante": "Ypiranga",
+   "placar": "5-0",
+   "visitante": "São Bento",
+   "nota": "[Fernando (2), Joaquim, Vivi, Sandoval]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-07-02",
+   "mandante": "Associação",
+   "placar": "2-2",
+   "visitante": "Victoria",
+   "nota": "[Velloso | Oscar Nova, Pinima ?p]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-07-09",
+   "mandante": "Bahiano de Tênis",
+   "placar": "8-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Antoninho (3), Chico Costa (2), Carlinhos (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-07-14",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": "[Zequinha (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-07-16",
+   "mandante": "Bahiano de Tênis",
+   "placar": "1-1",
+   "visitante": "São Bento",
+   "nota": "[Antoninho | Nadinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-07-23",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "nota": "[Fernando, Vivi | Pinima]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-09-03",
+   "mandante": "Associação",
+   "placar": "8-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Ojeda (4), Perez (2), Todd, Santinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-09-08",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "São Bento",
+   "nota": "[Manteiga, Lacerdinha, Miranda | Nadinho]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-09-09",
+   "mandante": "Bahiano de Tênis",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "nota": "[Petiot, Antoninho, Chico, Dórea | Oscar Nova]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-09-17",
+   "mandante": "Associação",
+   "placar": "4-3",
+   "visitante": "Ypiranga",
+   "nota": "[Perez (2), Todd, Liberato | Vivi]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-09-24",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Lacerdinha, Astério]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-10-01",
+   "mandante": "Victoria",
+   "placar": "2-1",
+   "visitante": "São Bento",
+   "nota": "[Lago (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-10-08",
+   "mandante": "Bahiano de Tênis",
+   "placar": "7-1",
+   "visitante": "Ypiranga",
+   "nota": "[Petiot (3), Chico Costa (2), Carlinhos, Sandoval]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-10-12",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Associação",
+   "nota": "[Manteiga (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-10-15",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-10-22",
+   "mandante": "Associação",
+   "placar": "1-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-10-29",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "nota": "[Astério (3), Miranda | Lago, Pinima]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-11-01",
+   "mandante": "Santa Cruz",
+   "placar": "4-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-11-07",
+   "mandante": "Associação",
+   "placar": "3-0",
+   "visitante": "São Bento",
+   "nota": "[Perez]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-11-12",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": "[Astério (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-11-15",
+   "mandante": "Victoria",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Lago, Pinima]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-11-19",
+   "mandante": "Ypiranga",
+   "placar": "6-0",
+   "visitante": "São Bento",
+   "nota": "[Dois Lados (2)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-11-26",
+   "mandante": "Associação",
+   "placar": "3-1",
+   "visitante": "Victoria",
+   "nota": "[Perez (2), Liberato | Pinima]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-12-03",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": "[Osvaldinho (contra)]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1922-12-08",
+   "mandante": "Botafogo",
+   "placar": "7-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5C4BB48D250EC263F299F06865D95438&lang=pt-br"
+}

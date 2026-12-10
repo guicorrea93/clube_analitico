@@ -1,0 +1,172 @@
+{
+ "jogos_registrados": "20",
+ "jogos_com_resultado": "20",
+ "gols": "125",
+ "completude": "59.50",
+ "campeao": "Botafogo",
+ "artilheiro": "Manteiga (Botafogo) 9 gols",
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1930-04-13",
+   "mandante": "Botafogo",
+   "placar": "8-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-05-01",
+   "mandante": "Ypiranga",
+   "placar": "16-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-05-13",
+   "mandante": "Botafogo",
+   "placar": "3-3",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-05-18",
+   "mandante": "Ypiranga",
+   "placar": "7-2",
+   "visitante": "Royal",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-05-25",
+   "mandante": "Fluminense(S)",
+   "placar": "4-4",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-06-01",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-06-08",
+   "mandante": "Royal",
+   "placar": "6-2",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-06-15",
+   "mandante": "Fluminense(S)",
+   "placar": "6-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-06-20",
+   "mandante": "Fluminense(S)",
+   "placar": "2-1",
+   "visitante": "Royal",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-06-22",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Royal",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-07-06",
+   "mandante": "Botafogo",
+   "placar": "5-2",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-07-27",
+   "mandante": "Ypiranga",
+   "placar": "8-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-08-03",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-08-10",
+   "mandante": "Ypiranga",
+   "placar": "5-2",
+   "visitante": "Royal",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-08-15",
+   "mandante": "Fluminense(S)",
+   "placar": "7-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-08-17",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-08-24",
+   "mandante": "Royal",
+   "placar": "4-3",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-08-31",
+   "mandante": "Fluminense(S)",
+   "placar": "4-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-09-07",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Royal",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1930-09-10",
+   "mandante": "Fluminense(S)",
+   "placar": "WO-0",
+   "visitante": "Royal",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DA691050962F647E44DDD92631D3463F&lang=pt-br"
+}

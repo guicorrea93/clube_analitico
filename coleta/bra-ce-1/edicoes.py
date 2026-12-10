@@ -23,6 +23,15 @@ NAO_OFICIAIS: dict[str, str] = {}
 # Wikipédia não têm os jogos): entram só com campeão e vice (decisão do Guilherme, 25/11/2026)
 SEM_JOGOS = {"1916", "1917", "1918", "1919", "1924", "1925", "1926", "1927", "1929", "1930", "1931", "1932", "1934", "1935",
              "1936", "1937", "1938"}
+# edições cujos jogos vêm do Futebol Nacional (D-60, decisão do Guilherme em 09/12/2026), no lugar da página da RSSSF:
+# temporada -> motivo. Páginas em data/coleta/bra-ce-1/futebolnacional/ (coleta/comum/futebol_nacional.py). Critério: a
+# RSSSF tem menos de 90% dos jogos do Futebol Nacional (onde tem quase todos, fica a RSSSF, que traz as tabelas)
+FUTEBOL_NACIONAL: dict[str, str] = {
+    "1974": "a página da RSSSF tem 94 dos 132 jogos do Futebol Nacional",
+    "1995": "a página da RSSSF tem 133 dos 193 jogos do Futebol Nacional",
+}
+# título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
+FASES_FN: dict[str, dict[str, str]] = {}
 
 
 def ano_de(temporada: str) -> int:

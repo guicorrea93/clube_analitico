@@ -1,120 +1,131 @@
 clube,regiao,cidade,pais,nomes_fonte
+14 de Julho-SC,SC,,BRA,fn:14 de Julho:1964
 Acaraí,SC,Jaraguá do Sul,BRA,rsssf:Acaraí:1957
 Adolpho Konder,SC,Florianópolis,BRA,rsssf:Adolpho Konder:1927-1929
 Aliados,SC,Lages,BRA,rsssf:Aliados:1951
-Almirante Barroso,SC,Itajaí (sc),BRA,ogol:Almirante Barroso:2017|rsssf:Almirante Barroso:1962-1971|rsssf:NEC-Almirante Barroso:2017
-América-SC,SC,Joinville,BRA,rsssf:América:1942-1975
+Almirante Barroso,SC,Itajaí (sc),BRA,fn:Almirante Barroso:1964-1970|ogol:Almirante Barroso:2017|rsssf:Almirante Barroso:1962-1971|rsssf:NEC-Almirante Barroso:2017
+Alvorada-SC,SC,,BRA,fn:Alvorada:1964
+América-SC,SC,Joinville,BRA,fn:América:1964-1974|rsssf:América:1942-1975
 América/MAF,SC,,BRA,rsssf:América/MAF:1936
-Araranguá,SC,Araranguá,BRA,rsssf:ARARANGUÁ:1990|rsssf:Araranguá:1989-1995
+Araranguá,SC,Araranguá,BRA,fn:Araranguá:1989-1993|rsssf:Araranguá:1991-1995
+Atlético (C),SC,,BRA,fn:Atlético(C):1964-1966
 Atlético Alto Vale,SC,Rio do Sul,BRA,ogol:Atlético Alto Vale:2001-2003|rsssf:Alto Vale:2000-2003|rsssf:Atl. Alto Vale:2001-2002|rsssf:Atl.Alto Vale:2001|rsssf:Atletico:1998|rsssf:Atletico Alto Vale:1998|rsssf:Atlético:1995-1999|rsssf:Atlético Alto Vale:2001-2002
 Atlético Catarinense,SC,Criciúma,BRA,ogol:Atlético Catarinense:2023|rsssf:Atlético Catarinense:2023
-Atlético Catarinense de Florianópolis,SC,Florianópolis,BRA,rsssf:Atlético:1931-1935|rsssf:Atlético Catarinense:1935-1936
-Atlético Chapecoense,SC,Chapecó,BRA,rsssf:Atlético Chapecoense:1966
+Atlético Catarinense de Florianópolis,SC,Florianópolis,BRA,fn:Atlético Catarinense:1965|rsssf:Atlético:1931-1935|rsssf:Atlético Catarinense:1935-1936
 Atlético Chapecó,SC,,BRA,rsssf:Atlético Chapecó:2002
-Atlético Mineiro de Barro Branco,SC,Lauro Müller,BRA,rsssf:Atl. Mineiro de Barro Branco:1965|rsssf:Barro Branco:1965
-Atlético Operário,SC,Criciúma,BRA,rsssf:Atl. Operário:1969|rsssf:Atlético Operário:1959-1968|rsssf:Operário:1954-1967
+Atlético Mineiro de Barro Branco,SC,Lauro Müller,BRA,fn:Atlético Mineiro:1965
+Atlético Operário,SC,Criciúma,BRA,fn:Atlético Operário:1964-1969|rsssf:Atlético Operário:1959-1962|rsssf:Operário:1954
 Atlético Tubarão,SC,Tubarão,BRA,ogol:Atlético Tubarão:2008-2020|rsssf:Atlético Tubarão:2009-2020|rsssf:Cidade Azul:2008
-Atlético-SC,SC,São Francisco do Sul,BRA,rsssf:Atlético:1938-1969|rsssf:Atlético (SF):1949
-Avaí,SC,Florianópolis,BRA,ogol:Avaí:2001-2026|rsssf:AVAI:1980-1981|rsssf:AVAÍ:1979-2025|rsssf:Avahy:1927-1937|rsssf:Avai:1981-1998|rsssf:AvaÍ:1974|rsssf:Avaí:1924-2026|rsssf:Avaí����������:1951|rsssf:Avaí�����������������������:1951|rsssf:�� Avaí:1954|rsssf:�������������Avaí:1951
+Atlético-SC,SC,São Francisco do Sul,BRA,fn:Atlético(SF):1964-1965|rsssf:Atlético:1938-1957|rsssf:Atlético (SF):1949
+Avaí,SC,Florianópolis,BRA,fn:Avaí:1964-1993|ogol:Avaí:2001-2026|rsssf:AVAÍ:1988-2025|rsssf:Avahy:1927-1937|rsssf:Avai:1987-1998|rsssf:Avaí:1924-2026|rsssf:Avaí����������:1951|rsssf:Avaí�����������������������:1951|rsssf:�� Avaí:1954|rsssf:�������������Avaí:1951
 Avaí/Kindermann,SC,Caçador,BRA,ogol:Kindermann:2001-2002|rsssf:Kindermann:1977-2002
-Baependi,SC,Jaraguá do Sul,BRA,rsssf:Baependi:1954-1965
+Baependi,SC,Jaraguá do Sul,BRA,fn:Baependi:1964-1965|rsssf:Baependi:1954-1962
 Barra-SC,SC,Balneário Camboriú,BRA,ogol:Barra-SC:2022-2026|rsssf:BARRA:2025|rsssf:Barra:2022-2026
-Blumenau,SC,Blumenau,BRA,rsssf:BLUMENAU:1980-1990|rsssf:Blumenau:1981-1998|rsssf:Brasil:1927-1941|rsssf:Brasil/B:1932|rsssf:Palmeiras:1944-1979|rsssf:Plameiras:1966
+Blumenau,SC,Blumenau,BRA,fn:Blumenau EC:1980-1990|fn:Palmeiras:1964-1980|rsssf:BLUMENAU:1988|rsssf:Blumenau:1982-1998|rsssf:Brasil:1927-1941|rsssf:Brasil/B:1932|rsssf:Palmeiras:1944-1978
 Bom Retiro,SC,,BRA,rsssf:Bom Retiro:1932
+Botafogo (Canoinhas),SC,Canoinhas,BRA,fn:Botafogo(C):1964
 Botafogo-SC,SC,,BRA,rsssf:Botafogo:1999
 Brasil de Tijucas,SC,,BRA,rsssf:Brasil:1930|rsssf:Brasil/T:1932
-Brusque,SC,Brusque,BRA,ogol:Brusque:2006-2026|rsssf:BRUSQUE:1988-2025|rsssf:Brusque:1989-2026
+Brusque,SC,Brusque,BRA,fn:Brusque:1989-1993|ogol:Brusque:2006-2026|rsssf:BRUSQUE:1988-2025|rsssf:Brusque:1991-2026
 Brusquense,SC,Brusque,BRA,rsssf:Brusquense:1930-1942
 CIP,SC,Itajaí,BRA,rsssf:CIP:1938
 Camboriú,SC,Camboriú,BRA,ogol:Camboriú:2012-2026|rsssf:Camboriú:2012-2026
 Caravaggio,SC,Nova Veneza,BRA,ogol:Caravaggio:2025|rsssf:CARAVAGGIO:2025
-Carlos Renaux,SC,Brusque,BRA,ogol:Carlos Renaux:2026|rsssf:CARLOS RENAUX:1979-1983|rsssf:Carlos Renaux:1950-2026
-Caxias-SC,SC,Joinville,BRA,ogol:Caxias-SC:2003-2006|rsssf:Caxias:1929-2006
-Caçadorense,SC,Caçador,BRA,rsssf:CACADORENSE:1981|rsssf:CAÇADORENSE:1979-1990|rsssf:Caçadorense:1978-1995
-Chapecoense,SC,Chapecó,BRA,ogol:Chapecoense:2001-2026|rsssf:CHAPECOENSE:1979-2025|rsssf:Chapecoense:1975-2026
+Carlos Renaux,SC,Brusque,BRA,fn:Carlos Renaux:1964-1984|ogol:Carlos Renaux:2026|rsssf:Carlos Renaux:1950-2026
+Caxias-SC,SC,Joinville,BRA,fn:Caxias:1964-1974|ogol:Caxias-SC:2003-2006|rsssf:Caxias:1929-2006
+Caçadorense,SC,Caçador,BRA,fn:Caçadorense:1979-1993|rsssf:Caçadorense:1978-1995
+Chapecoense,SC,Chapecó,BRA,fn:Chapecoense:1974-1993|ogol:Chapecoense:2001-2026|rsssf:CHAPECOENSE:1988-2025|rsssf:Chapecoense:1975-2026
 Combinado de Laguna,SC,,BRA,rsssf:Combinado de Laguna:1935
-Comercial-SC,SC,Joaçaba,BRA,rsssf:Comercial:1959-1968
+Comercial-SC,SC,Joaçaba,BRA,fn:Comercial:1964-1969|rsssf:Comercial:1959-1960
 Concordiense,SC,Concórdia,BRA,rsssf:Concordiense:1978
-Concórdia,SC,Concórdia,BRA,ogol:Concórdia:2011-2026|rsssf:CONCÓRDIA:2025|rsssf:Concordia:1994|rsssf:Concórdia:1992-2026
+Concórdia,SC,Concórdia,BRA,fn:Concórdia EC:1993|ogol:Concórdia:2011-2026|rsssf:CONCÓRDIA:2025|rsssf:Concordia:1994|rsssf:Concórdia:1992-2026
 Concórdia/RSU,SC,,BRA,rsssf:Concórdia/RSU:1944
 Continental,SC,,BRA,rsssf:Continental:1924
-Criciúma,SC,Criciúma,BRA,ogol:Criciúma:2001-2026|rsssf:CRICIUMA:1980-1981|rsssf:CRICIÚMA:1979-2025|rsssf:Comerciario:1969|rsssf:Comerciário:1958-1977|rsssf:Criciuma:1981-1998|rsssf:Criciúma:1978-2026
-Cruzeiro-SC,SC,Joaçaba,BRA,rsssf:Cruzeiro:1951-1965
+Criciúma,SC,Criciúma,BRA,fn:Comerciário:1964-1969|fn:Criciúma:1979-1993|ogol:Criciúma:2001-2026|rsssf:CRICIÚMA:1988-2025|rsssf:Comerciário:1958-1977|rsssf:Criciuma:1982-1998|rsssf:Criciúma:1978-2026
+Cruzeiro-SC,SC,Joaçaba,BRA,fn:Cruzeiro:1964-1967|rsssf:Cruzeiro:1951-1954
 Deodoro,SC,,BRA,rsssf:Deodoro:1924
 Duque de Caxias-SC,SC,Rio do Sul,BRA,rsssf:Duque de Caxias:1950-1951
 Estivadores,SC,,BRA,rsssf:Estivadores:1951
 Estrela-SC,SC,Nereu Ramos,BRA,rsssf:Estrela:1962
+Estrella,SC,,BRA,fn:Estrella:1964
 Externato,SC,Florianópolis,BRA,rsssf:Externato:1924-1927
-Ferroviário-SC,SC,Tubarão,BRA,rsssf:FERROVIÁRIO:1988-1990|rsssf:Ferroviario:1987-1989|rsssf:Ferroviário:1950-1991
-Figueirense,SC,Florianópolis,BRA,ogol:Figueirense:2001-2026|rsssf:FIGUEIRENSE:1979-2025|rsssf:Figueirense:1924-2026
+Ferroviário-SC,SC,Tubarão,BRA,fn:Ferroviário:1964-1990|rsssf:FERROVIÁRIO:1988|rsssf:Ferroviario:1987|rsssf:Ferroviário:1950-1991
+Figueirense,SC,Florianópolis,BRA,fn:Figueirense:1964-1993|ogol:Figueirense:2001-2026|rsssf:FIGUEIRENSE:1988-2025|rsssf:Figueirense:1924-2026
 Flamengo-SC,SC,Curitibanos,BRA,rsssf:Flamengo:1962
 Florianópolis,SC,,BRA,rsssf:Florianópolis:1924
 Fraiburgo,SC,Fraiburgo,BRA,rsssf:Fraiburgo:1999-2002
+Grêmio Caçadorense,SC,,BRA,fn:Grêmio Caçadorense:1964
 Grêmio-SC,SC,Araranguá,BRA,rsssf:Grêmio:1953
+Guarani (Blumenau),SC,Blumenau,BRA,fn:Guarani(B):1964-1966
+Guarani (Lages),SC,Lages,BRA,fn:Guarany(L):1965-1970
+Guarani (São Miguel do Oeste),SC,São Miguel do Oeste,BRA,fn:Guarani(SMO):1974-1976
 Guarani-SC,SC,Palhoça,BRA,ogol:Guarani-SC:2004-2016|rsssf:Guarani:1962-2016
-Guarani/BLU,SC,,BRA,rsssf:Guarani/BLU:1966
-Guarani/LAG,SC,,BRA,rsssf:Guarani/LAG:1966
-Guarany-SC,SC,Florianópolis,BRA,rsssf:Guarany:1965
-Guatá,SC,,BRA,rsssf:Guatá:1965
-Guaycurus,SC,Concórdia,BRA,rsssf:Guaycurus:1965-1966
+Guarany (Xaxim),SC,Xaxim,BRA,fn:Guarany(X):1966
+Guarany-SC,SC,Florianópolis,BRA,fn:Guarany(F):1965
+Guatá,SC,,BRA,fn:Guatá:1964-1965
+Guaycurus,SC,Concórdia,BRA,fn:Guaycurus:1965-1966
 Henrique Lage,SC,,BRA,rsssf:Henrique Lage:1954
-Hercílio Luz,SC,Tubarão,BRA,ogol:Hercílio Luz:2018-2025|rsssf:HERCÍLIO LUZ:1988-2025|rsssf:Hercilio Luz:1989|rsssf:Hercílio Luz:1935-2023
+Hercílio Luz,SC,Tubarão,BRA,fn:Hercílio Luz:1964-1990|ogol:Hercílio Luz:2018-2025|rsssf:HERCÍLIO LUZ:1988-2025|rsssf:Hercílio Luz:1935-2023
 Hermann Aichinger,SC,Ibirama,BRA,ogol:Hermann Aichinger:2002-2015|rsssf:H. Aichinger:2012|rsssf:Hermann Aichinger:1994-2015
-Hervalense,SC,Herval do Oeste,BRA,rsssf:Hervalense:1965
-Imbituba,SC,Imbituba,BRA,ogol:Imbituba:2010-2011|rsssf:CFZ Imbituba:2010|rsssf:Imbituba:1965-2011
+Hervalense,SC,Herval do Oeste,BRA,fn:Hervalense:1964-1965
+Imbituba,SC,Imbituba,BRA,fn:Imbituba AC:1964-1966|ogol:Imbituba:2010-2011|rsssf:CFZ Imbituba:2010|rsssf:Imbituba:1995-2011
 Independente-SC,SC,Curitibanos,BRA,rsssf:Independente:1959
-Internacional-SC,SC,Lages,BRA,ogol:Inter de Lages:2001-2024|rsssf:INTERNACIONAL:1979-1988|rsssf:Internacional:1964-2018|rsssf:Lages:2001
+Internacional-SC,SC,Lages,BRA,fn:Internacional:1964-1993|ogol:Inter de Lages:2001-2024|rsssf:INTERNACIONAL:1988|rsssf:Internacional:1971-2018|rsssf:Lages:2001
 Internato,SC,Florianópolis,BRA,rsssf:Internato:1924
 Ipiranga-SC,SC,Canoinhas,BRA,rsssf:Ipiranga:1948-1949
 Iris,SC,Florianópolis,BRA,rsssf:Iris:1934-1937
-Itaúna,SC,Siderópolis,BRA,rsssf:Itaúna:1965
+Itaúna,SC,Siderópolis,BRA,fn:Itaúna:1965
 Jaraguá-SC,SC,,BRA,rsssf:Jaraguá:1996-1997
-Joaçaba EC,SC,Joaçaba,BRA,rsssf:JOACABA:1980-1981|rsssf:JOAÇABA:1979-1983|rsssf:Joaçaba:1977-2001
-Joinville,SC,Joinville,BRA,ogol:Joinville:2001-2026|rsssf:JOINVILLE:1979-2025|rsssf:Joinville:1976-2026
-Juventus (Porto União),SC,Porto União,BRA,rsssf:Juventus (PU):1949
-Juventus Jaraguá,SC,Jaraguá do Sul,BRA,ogol:Juventus Jaraguá:2006-2022|rsssf:JUVENTUS:1979-1980|rsssf:Juventus:1979-2022|rsssf:Juventus/JGA:1976-1977|rsssf:Juventus/JGS:1978
-Juventus de Rio do Sul,SC,Rio do Sul,BRA,rsssf:Juventus:1957-1985|rsssf:Juventus/RSL:1978|rsssf:Juventus/RSU:1976-1977
+Joaçaba EC,SC,Joaçaba,BRA,fn:AD Joaçaba:1993|fn:Joaçaba EC:1979-1983|rsssf:Joaçaba:1977-2001
+Joinville,SC,Joinville,BRA,fn:Joinville:1976-1993|ogol:Joinville:2001-2026|rsssf:JOINVILLE:1988-2025|rsssf:Joinville:1977-2026
+Juventus (Porto União),SC,Porto União,BRA,fn:Juventus(PU):1964|rsssf:Juventus (PU):1949
+Juventus Jaraguá,SC,Jaraguá do Sul,BRA,fn:Juventus:1976-1993|ogol:Juventus Jaraguá:2006-2022|rsssf:Juventus:1991-2022|rsssf:Juventus/JGA:1977|rsssf:Juventus/JGS:1978
+Juventus de Rio do Sul,SC,Rio do Sul,BRA,fn:Juventus(RS):1969-1976|rsssf:Juventus:1957-1985|rsssf:Juventus/RSL:1978|rsssf:Juventus/RSU:1977
 Lages,SC,Lages,BRA,ogol:Lages:2003-2005|rsssf:Lages:1977-2005
 Lauro Müller,SC,Itajaí,BRA,rsssf:Lauro Müller:1931
-Marcílio Dias,SC,Itajaí,BRA,ogol:Marcílio Dias:2001-2026|rsssf:MARCILIO DIAS:1980-1983|rsssf:MARCÍLIO DIAS:1983-2025|rsssf:Marcilio Dias:1981-2009|rsssf:Marcílio Dias:1930-2026
-Metropol,SC,Criciúma,BRA,rsssf:Metropol:1960-1969
+Mafra,SC,,BRA,fn:Mafra:1980
+Marcílio Dias,SC,Itajaí,BRA,fn:Marcílio Dias:1964-1993|ogol:Marcílio Dias:2001-2026|rsssf:MARCÍLIO DIAS:1988-2025|rsssf:Marcilio Dias:1998-2009|rsssf:Marcílio Dias:1930-2026
+Metropol,SC,Criciúma,BRA,fn:Metropol:1964-1969|rsssf:Metropol:1960-1962
 Metropolitano,SC,Blumenau,BRA,ogol:Metropolitano:2005-2021|rsssf:Metropolitano:2005-2021
-Nacional-SC,SC,Capivari de Baixo,BRA,rsssf:Nacional:1965
+Minerasil,SC,,BRA,fn:Minerasil:1964
+Nacional-SC,SC,Capivari de Baixo,BRA,fn:Nacional:1965
 Nação,SC,Joinville,BRA,ogol:Nação:2024
-Nevada,SC,São Joaquim,BRA,rsssf:Nevada:1965
-Olímpico-SC,SC,Blumenau,BRA,rsssf:Olímpico:1949-1970
-Operário (Criciúma),SC,Criciúma,BRA,rsssf:Operário:1969
+Nevada,SC,São Joaquim,BRA,fn:Nevada:1965
+Olinkraft,SC,,BRA,fn:Olinkraft:1964
+Olímpico-SC,SC,Blumenau,BRA,fn:Olímpico:1964-1970|rsssf:Olímpico:1949-1963
 Operário (Joinville),SC,Joinville,BRA,rsssf:Operário:1956
-Operário-SC,SC,Mafra,BRA,rsssf:Operário:1947-1978
+Operário-SC,SC,Mafra,BRA,fn:Operário(M):1964|rsssf:Operário:1947-1978
 Palestra,SC,,BRA,rsssf:Palestra:1924
-Palmitos,SC,Palmitos,BRA,rsssf:Palmitos:1976-1977
-Paula Ramos-SC,SC,Florianópolis,BRA,rsssf:Paula Ramos:1947-1965
-Paysandu-SC,SC,Brusque,BRA,rsssf:PAYSANDU:1979-1983|rsssf:PAYSANDÚ:1983|rsssf:Paysandu:1940-1987|rsssf:Paysandú:1987
-Perdigão,SC,Videira,BRA,rsssf:Perdigão:1965-1968
-Pery Ferroviário,SC,Mafra,BRA,rsssf:Pery:1936-1939|rsssf:Pery Ferroviário:1939-1941
-Postal Telegráfico,SC,Florianópolis,BRA,rsssf:Postal Telegráfico:1965
-Próspera,SC,Criciúma,BRA,ogol:Próspera:2007-2022|rsssf:PRÓSPERA:1988|rsssf:Prospera:1987-1989|rsssf:Próspera:1965-2022
-Rio do Sul,SC,Rio do Sul,BRA,rsssf:RIO DO SUL:1981-1983|rsssf:Rio do Sul:1979-1984
-Sadia,SC,Concórdia,BRA,rsssf:Sadia:1957-1966
+Palmitos,SC,Palmitos,BRA,fn:ECR Palmitos:1976|rsssf:Palmitos:1977
+Paula Ramos-SC,SC,Florianópolis,BRA,fn:Paula Ramos:1965|rsssf:Paula Ramos:1947-1960
+Paysandu-SC,SC,Brusque,BRA,fn:Paysandu:1964-1984|rsssf:Paysandu:1940-1987|rsssf:Paysandú:1987
+Perdigão,SC,Videira,BRA,fn:Perdigão:1965-1969
+Pery Ferroviário,SC,Mafra,BRA,fn:Peri Ferroviário:1964-1965|rsssf:Pery:1936-1939|rsssf:Pery Ferroviário:1939-1941
+Postal Telegráfico,SC,Florianópolis,BRA,fn:Postal Telegráfico:1964-1965
+Próspera,SC,Criciúma,BRA,fn:Próspera:1965-1989|ogol:Próspera:2007-2022|rsssf:PRÓSPERA:1988|rsssf:Prospera:1987|rsssf:Próspera:1971-2022
+Rio do Sul,SC,Rio do Sul,BRA,fn:Rio do Sul:1979-1984|rsssf:Rio do Sul:1982
+Sadia,SC,Concórdia,BRA,fn:Sadia:1964-1966|rsssf:Sadia:1957
 Santa Catarina,SC,Rio do Sul,BRA,ogol:Santa Catarina:2025-2026|rsssf:SANTA CATARINA:2025|rsssf:Santa Catarina:2026
-Santa Cruz-SC,SC,Canoinhas,BRA,rsssf:Santa Cruz:1964-1965
+Santa Cruz-SC,SC,Canoinhas,BRA,fn:Santa Cruz(C):1964-1965
 Seleto-SC,SC,Guaramirim,BRA,rsssf:Seleto:1959
 Sombrio,SC,,BRA,rsssf:Sombrio:1995
 Sport Catharinense,SC,,BRA,rsssf:Sport Catharinense:1924
 São Luiz-SC,SC,Joinville,BRA,rsssf:São Luiz:1936
-São Paulo-SC,SC,Florianópolis,BRA,rsssf:São Paulo:1965
-Tamandaré,SC,Florianópolis,BRA,rsssf:Tamandaré:1935-1965
+São Paulo-SC,SC,Florianópolis,BRA,fn:São Paulo:1965
+Tamandaré,SC,Florianópolis,BRA,fn:Tamandaré:1965|rsssf:Tamandaré:1935-1937
+Tamandaré (Porto União),SC,Porto União,BRA,fn:Tamandaré(PU):1964
 Tiradentes-SC,SC,Tijucas,BRA,ogol:Tiradentes-SC:2003-2004|rsssf:Tiradentes:2002-2004
+Torino,SC,,BRA,fn:Torino:1964
 Trabalhista,SC,Florianópolis,BRA,rsssf:Trabalhista:1924-1927
-Tubarão FC,SC,Tubarão,BRA,ogol:Tubarão FC:2001-2005|rsssf:Tubarao:1998|rsssf:Tubarão:1992-2005
-Tupy-SC,SC,Joinville,BRA,rsssf:Tupy:1964-1995
-União (Timbó),SC,Timbó,BRA,rsssf:União:1966
-União Timbó,SC,Timbó,BRA,ogol:União Timbó:2005|rsssf:União:2005
+Tubarão FC,SC,Tubarão,BRA,fn:Tubarão FC:1993|ogol:Tubarão FC:2001-2005|rsssf:Tubarao:1998|rsssf:Tubarão:1992-2005
+Tupy-SC,SC,Joinville,BRA,fn:Tupy(J):1964-1965|rsssf:Tupy:1995
+USATI,SC,,BRA,fn:USATI:1964
+União Timbó,SC,Timbó,BRA,fn:União Timbó:1966|ogol:União Timbó:2005|rsssf:União:2005
 União-SC,SC,Ibirama,BRA,rsssf:União:1953
-Urussanga,SC,Urussanga,BRA,rsssf:Urussanga:1965
-Vasco da Gama-SC,SC,Caçador,BRA,rsssf:Vasco da Gama:1966
-Vasco-SC,SC,Caçador,BRA,rsssf:Vasco:1965
+Urussanga,SC,Urussanga,BRA,fn:Urussanga:1964-1965
+Vasco da Gama-SC,SC,Caçador,BRA,fn:Vasco da Gama(C):1964-1969
 Vasto Verde,SC,Blumenau,BRA,rsssf:Vasto Verde:1959
+Videirense,SC,,BRA,fn:Videirense:1964
 Xanxerense,SC,Xanxerê,BRA,rsssf:Xanxerense:1977
-Ypiranga-SC,SC,São Francisco do Sul,BRA,rsssf:Ypiranga:1936-1962
+Ypiranga-SC,SC,São Francisco do Sul,BRA,fn:Ypiranga:1964|rsssf:Ypiranga:1936-1962
 Águia do Vale,SC,Timbó,BRA,rsssf:Águia do Vale:2002

@@ -1,0 +1,468 @@
+{
+ "jogos_registrados": "57",
+ "jogos_com_resultado": "57",
+ "gols": "169",
+ "completude": "60.43",
+ "campeao": "Botafogo",
+ "artilheiro": "Astério (Botafogo) 15 gols",
+ "observacoes": "Botafogo campeão e Yankee vice-campeão. O Ypiranga, o Bahiano e o Auto Bahia romperam com a liga porque seus jogadores foram cortados do time que representaria a Seleção Estadual contra o Distrito Federal.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1923-04-21",
+   "mandante": "Associação",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-04-21",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-04-22",
+   "mandante": "Yankee",
+   "placar": "3-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-04-22",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-06",
+   "mandante": "Yankee",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-06",
+   "mandante": "São Bento",
+   "placar": "1-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-13",
+   "mandante": "Fluminense(S)",
+   "placar": "2-3",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-13",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-0",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-20",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-20",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-27",
+   "mandante": "Democrata",
+   "placar": "0-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-05-27",
+   "mandante": "Auto Bahia",
+   "placar": "1-0",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-03",
+   "mandante": "Democrata",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-03",
+   "mandante": "Victoria",
+   "placar": "0-4",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-10",
+   "mandante": "Associação",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-10",
+   "mandante": "Fluminense(S)",
+   "placar": "0-3",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-17",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-17",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-24",
+   "mandante": "Democrata",
+   "placar": "4-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-24",
+   "mandante": "São Bento",
+   "placar": "0-3",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-06-29",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-01",
+   "mandante": "Fluminense(S)",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-08",
+   "mandante": "Yankee",
+   "placar": "1-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-08",
+   "mandante": "Ypiranga",
+   "placar": "6-1",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-14",
+   "mandante": "Bahiano de Tênis",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-15",
+   "mandante": "Victoria",
+   "placar": "5-2",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-22",
+   "mandante": "Associação",
+   "placar": "3-0",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-07-29",
+   "mandante": "Bahiano de Tênis",
+   "placar": "4-4",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-08-05",
+   "mandante": "Associação",
+   "placar": "5-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-08-12",
+   "mandante": "Botafogo",
+   "placar": "7-3",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-08-15",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-08-19",
+   "mandante": "Auto Bahia",
+   "placar": "0-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-08-26",
+   "mandante": "Ypiranga",
+   "placar": "3-4",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-09-02",
+   "mandante": "Auto Bahia",
+   "placar": "0-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-09-07",
+   "mandante": "Victoria",
+   "placar": "1-1",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-09-09",
+   "mandante": "Associação",
+   "placar": "2-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-09-16",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-09-23",
+   "mandante": "São Bento",
+   "placar": "1-1",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-04",
+   "mandante": "Bahiano de Tênis",
+   "placar": "0-WO",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-04",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-07",
+   "mandante": "Ypiranga",
+   "placar": "0-WO",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-07",
+   "mandante": "Bahiano de Tênis",
+   "placar": "0-WO",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-11",
+   "mandante": "Victoria",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-15",
+   "mandante": "Associação",
+   "placar": "WO-0",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-15",
+   "mandante": "São Bento",
+   "placar": "WO-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-18",
+   "mandante": "Botafogo",
+   "placar": "WO-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-11-18",
+   "mandante": "Auto Bahia",
+   "placar": "1-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-02",
+   "mandante": "São Bento",
+   "placar": "1-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-08",
+   "mandante": "Ypiranga",
+   "placar": "0-WO",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-09",
+   "mandante": "Victoria",
+   "placar": "1-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-16",
+   "mandante": "São Bento",
+   "placar": "0-5",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-16",
+   "mandante": "Victoria",
+   "placar": "WO-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-16",
+   "mandante": "Bahiano de Tênis",
+   "placar": "0-WO",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1923-12-16",
+   "mandante": "Auto Bahia",
+   "placar": "0-WO",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Jogo Desempate da Série A",
+   "data": "1923-12-23",
+   "mandante": "Associação",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "nota": "[Botafogo campeão da Série A]"
+  },
+  {
+   "fase": "Jogo Classificatório para a Série A",
+   "data": "1923-12-23",
+   "mandante": "Yankee",
+   "placar": "5-2",
+   "visitante": "São Bento",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1923-12-30",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Yankee",
+   "nota": "[Botafogo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AEFDAC8E3DD4BA8D3F38CE5E6E6E4403&lang=pt-br"
+}

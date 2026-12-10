@@ -7,7 +7,7 @@ Gerado por `python coleta/bra-sc-1/importar.py`. Pacote em `data/coleta/bra-sc-1
 disputado. 1924-1926 e 1934-1936 eram os campeonatos da capital, homologados como estaduais pela FCF. 1933 não terminou
 e fica sem campeão. Em 1935 só entra o campeonato da FCD (o da ACD, de Joinville, a FCF não reconhece).
 
-**Fontes:** RSSSF Brasil (`tablessz/sc{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1964-1970, 1974, 1976, 1979-1981, 1983, 1984, 1989, 1990 e 1993, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablessz/sc{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
 edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo "Campeonato Catarinense
 de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
 
@@ -57,36 +57,36 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1961 | RSSSF | 6 | 13 (0) | 52 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 13 | 23 (0) | 87 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF | 10 | 88 (0) | 328 | 0 | 0 / 0 | Marcílio Dias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 12 | 24 (0) | 74 | 0 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 40 | 161 (0) | 571 | 3 | 0 / 0 | Internacional-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 25 | 54 (0) | 164 | 0 | 0 / 0 | Perdigão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 9 | 9 (0) | 21 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 12 | 18 (0) | 44 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1969 | RSSSF | 13 | 23 (0) | 56 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1970 | RSSSF | 15 | 120 (0) | 322 | 0 | 0 / 0 | Ferroviário-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 44 | 172 (0) | 657 | 36 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF | 44 | 214 (0) | 762 | 3 | 0 / 0 | Internacional-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 27 | 63 (0) | 197 | 0 | 0 / 0 | Perdigão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 20 | 65 (0) | 170 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 12 | 24 (0) | 59 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF | 22 | 39 (0) | 88 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 15 | 210 (0) | 501 | 0 | 0 / 0 | Ferroviário-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 13 | 147 (0) | 300 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 10 | 102 (0) | 220 | 0 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 10 | 134 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 7 | 17 (0) | 35 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 12 | 95 (0) | 207 | 158 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 14 | 152 (0) | 301 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 14 | 208 (0) | 413 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 6 / 12 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 14 | 47 (0) | 100 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 11 | 51 (0) | 110 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 13 | 125 (0) | 326 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 14 | 298 (0) | 619 | 245 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 15 | 365 (0) | 790 | 4 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 13 | 237 (0) | 552 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 12 | 307 (0) | 676 | 9 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 12 | 188 (0) | 210 | 0 | 0 / 3 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 12 | 217 (0) | 437 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 12 | 301 (0) | 580 | 151 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 12 | 293 (0) | 585 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 13 | 354 (0) | 673 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 10 | 166 (0) | 327 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 195 (0) | 404 | 0 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 12 | 173 (0) | 372 | 12 | 0 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 12 | 206 (0) | 372 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 12 | 117 (0) | 127 | 0 | 0 / 5 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 12 | 258 (0) | 508 | 34 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 12 | 206 (0) | 408 | 96 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 8 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 14 | 196 (0) | 389 | 0 | 0 / 0 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 14 | 185 (0) | 410 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 14 | 251 (0) | 555 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 14 | 263 (0) | 701 | 0 | 4 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -597,70 +597,123 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1964
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tupy
+- jogos do Futebol Nacional (186): a página do Futebol Nacional tem 24 dos 186 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): 14 de Julho
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Alvorada
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético(SF)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Baependi
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cruzeiro
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Estrella
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Grêmio Caçadorense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guatá
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hervalense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Imaribo
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Imbituba AC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Metropol
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Minerasil
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olinkraft
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olímpico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Operário(M)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Postal Telegráfico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sadia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz(C)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Torino
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Tupy(J)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): USATI
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Urussanga
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vasco da Gama(C)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Videirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ypiranga
+- 14 de Julho — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
+- Alvorada — clube que o ogol não tem; entra só pelo Futebol Nacional
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
+- Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
+- Atlético(SF) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
+- Baependi — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Baependi)
+- Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
+- Comercial — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-SC)
+- Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
+- Estrella — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
+- Grêmio Caçadorense — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Guatá — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- Hervalense — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Imaribo — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Imbituba AC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
+- Minerasil — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Olinkraft — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
-- Santa Cruz — clube que o ogol não tem; entra só pela RSSSF
-- Tupy — clube que o ogol não tem; entra só pela RSSSF
+- Operário(M) — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- Postal Telegráfico — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Sadia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sadia)
+- Santa Cruz(C) — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Torino — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Tupy(J) — clube que o ogol não tem; entra só pelo Futebol Nacional
+- USATI — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Urussanga — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Vasco da Gama(C) — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Videirense — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Ypiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ypiranga-SC)
 
 ### 1965
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Operário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Baependi
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarany
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guatá
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guaycurus
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hervalense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Imbituba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itaúna
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Nacional
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Nevada
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paula Ramos
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Perdigão
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Postal Telegráfico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tamandaré
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tupy
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Urussanga
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco
+- jogos do Futebol Nacional (218): a página do Futebol Nacional tem 161 dos 218 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético(SF)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Baependi
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cruzeiro
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany(F)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guatá
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guaycurus
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hervalense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Imbituba AC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itaúna
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Metropol
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Nevada
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olímpico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paula Ramos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Perdigão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Postal Telegráfico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz(C)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Paulo
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Tamandaré
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Tupy(J)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Urussanga
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vasco da Gama(C)
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
+- Atlético(SF) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
 - Baependi — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Baependi)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
@@ -668,163 +721,188 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
-- Guarany — clube que o ogol não tem; entra só pela RSSSF
-- Guatá — clube que o ogol não tem; entra só pela RSSSF
-- Guaycurus — clube que o ogol não tem; entra só pela RSSSF
+- Guarany(F) — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Guatá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guatá)
+- Guaycurus — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Hervalense — clube que o ogol não tem; entra só pela RSSSF
-- Imbituba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)
-- Itaúna — clube que o ogol não tem; entra só pela RSSSF
+- Hervalense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hervalense)
+- Imbituba AC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)
+- Itaúna — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
-- Nacional — clube que o ogol não tem; entra só pela RSSSF
-- Nevada — clube que o ogol não tem; entra só pela RSSSF
+- Nacional — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Nevada — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Paula Ramos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paula Ramos-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- Perdigão — clube que o ogol não tem; entra só pela RSSSF
-- Postal Telegráfico — clube que o ogol não tem; entra só pela RSSSF
+- Perdigão — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Postal Telegráfico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Postal Telegráfico)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz-SC)
-- São Paulo — clube que o ogol não tem; entra só pela RSSSF
+- Santa Cruz(C) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz-SC)
+- São Paulo — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Tamandaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamandaré)
-- Tupy — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tupy-SC)
-- Urussanga — clube que o ogol não tem; entra só pela RSSSF
-- Vasco — clube que o ogol não tem; entra só pela RSSSF
-- vencedor da final pelos jogos (Metropol) diferente do campeão oficial (Internacional-SC); fica o oficial
+- Tupy(J) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tupy-SC)
+- Urussanga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Urussanga)
+- Vasco da Gama(C) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco da Gama-SC)
 
 ### 1966
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Operário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani/BLU
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani/LAG
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guaycurus
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Imbituba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Perdigão
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sadia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco da Gama
+- jogos do Futebol Nacional (63): a página do Futebol Nacional tem 54 dos 63 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cruzeiro
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guaycurus
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Imbituba AC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Metropol
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olímpico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Perdigão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sadia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): União Timbó
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vasco da Gama(C)
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
-- Atlético Chapecoense — clube que o ogol não tem; entra só pela RSSSF
 - Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Comercial — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-SC)
+- Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Guarani/BLU — clube que o ogol não tem; entra só pela RSSSF
-- Guarani/LAG — clube que o ogol não tem; entra só pela RSSSF
 - Guaycurus — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guaycurus)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- Imbituba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)
+- Imbituba AC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Imbituba)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Perdigão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Perdigão)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - Sadia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sadia)
-- Vasco da Gama — clube que o ogol não tem; entra só pela RSSSF
-- campeão pela lista oficial, Perdigão; o 1º pela soma dos jogos da última fase é Metropol (desempate, jogo extra ou pontos tirados fora de campo)
+- União Timbó — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Timbó)
+- Vasco da Gama(C) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco da Gama-SC)
 
 ### 1967
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Perdigão
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
+- jogos do Futebol Nacional (65): a página do Futebol Nacional tem 9 dos 65 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Cruzeiro
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Metropol
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olímpico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Perdigão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
+- Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
+- Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
+- Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Comercial — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-SC)
-- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
+- Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
+- Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
+- Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
+- Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
+- Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Perdigão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Perdigão)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- vencedor da final pelos jogos (Guarani-SC) diferente do campeão oficial (Metropol); fica o oficial
-- vice de VICES_MANUAIS (Marcílio Dias) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1968
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Operário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Perdigão
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
+- jogos do Futebol Nacional (24): a página do Futebol Nacional tem 18 dos 24 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Metropol
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Perdigão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Comercial — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
 - Perdigão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Perdigão)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Criciúma
 
 ### 1969
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Metropol
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
+- jogos do Futebol Nacional (39): a página do Futebol Nacional tem 23 dos 39 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Atlético Operário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Comercial
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Metropol
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olímpico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Perdigão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vasco da Gama(C)
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
-- Atlético — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético-SC)
+- América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
+- Atlético Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Operário)
+- Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
+- Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
+- Comercial — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Comercial-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Metropol — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Metropol)
+- Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
+- Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- Perdigão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Perdigão)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- vice de VICES_MANUAIS (América-SC) não está nos jogos; ninguém leva "vice" na classificação
+- Vasco da Gama(C) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco da Gama-SC)
 
 ### 1970
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
+- jogos do Futebol Nacional (210): a página do Futebol Nacional tem 120 dos 210 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Almirante Barroso
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Olímpico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
 - Almirante Barroso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Almirante Barroso)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- campeão pela lista oficial, Ferroviário-SC; o 1º pela soma dos jogos da última fase é América-SC (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia: Olímpico-SC (Futebol Nacional (Olímpico) e Wikipédia (Olímpico); o 2º da tabela é o Internacional-SC)
+- campeão pela lista oficial, Ferroviário-SC; o 1º pela soma dos jogos da última fase é Olímpico-SC (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1971
 
@@ -893,11 +971,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1974
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
+- jogos do Futebol Nacional (95): a página do Futebol Nacional tem 17 dos 95 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): América
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Caxias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
+- América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
+- Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
+- Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
@@ -925,23 +1010,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1976
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmitos
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
+- jogos do Futebol Nacional (208): a página do Futebol Nacional tem 152 dos 210 jogos do Futebol Nacional
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Joinville 1-0 Figueirense (1976-08-19) [Cancelado] [Fontan 54]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Figueirense 0-0 Joinville (1976-08-22) [Cancelado]
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-SC)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- Palmitos — clube que o ogol não tem; entra só pela RSSSF
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 
 ### 1977
@@ -980,7 +1064,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Lages — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lages)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Operário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Operário-SC)
-- Palmitos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmitos)
+- Palmitos — clube que o ogol não tem; entra só pela RSSSF
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Xanxerense — clube que o ogol não tem; entra só pela RSSSF
 
@@ -1053,89 +1137,74 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1979
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CARLOS RENAUX
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CHAPECOENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIÚMA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDU
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio do Sul
-- CARLOS RENAUX — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
-- CHAPECOENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- CRICIÚMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
+- jogos do Futebol Nacional (298): a página do Futebol Nacional tem 47 dos 298 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joaçaba EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio do Sul
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
+- Joaçaba EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joaçaba EC)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- PAYSANDU — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- Rio do Sul — clube que o ogol não tem; entra só pela RSSSF
+- Rio do Sul — clube que o ogol não tem; entra só pelo Futebol Nacional
 
 ### 1980
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CHAPECOENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIUMA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): MARCILIO DIAS
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDU
-- CHAPECOENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- CRICIUMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
+- jogos do Futebol Nacional (365): a página do Futebol Nacional tem 51 dos 365 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Blumenau EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joaçaba EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Mafra
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio do Sul
+- Blumenau EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Blumenau)
+- Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
+- Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- MARCILIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- PAYSANDU — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
+- Joaçaba EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joaçaba EC)
+- Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
+- Mafra — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
+- Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- Rio do Sul — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
 
 ### 1981
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CARLOS RENAUX
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CHAPECOENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIUMA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIÚMA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciuma
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): MARCILIO DIAS
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcilio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDU
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIO DO SUL
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio do Sul
-- CARLOS RENAUX — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
-- CHAPECOENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- CRICIUMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- CRICIÚMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
+- jogos do Futebol Nacional (237): a página do Futebol Nacional tem 125 dos 237 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Blumenau EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joaçaba EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio do Sul
+- Blumenau EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Blumenau)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- Criciuma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
+- Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
+- Joaçaba EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joaçaba EC)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- MARCILIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- Marcilio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- PAYSANDU — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- RIO DO SUL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
 - Rio do Sul — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
 - vice pela Wikipédia: Criciúma (Futebol Nacional (Criciúma) e Wikipédia (Criciúma); o 2º da tabela é o Figueirense)
 
@@ -1163,51 +1232,42 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1983
 
-- tabela publicada x jogos — 1º Turno / -: Joinville tabela [10, 6, 1, 3, 12, 7] jogos [38, 18, 11, 9, 31, 12] — a tabela conta 10 jogos e as fontes trazem 38
-- tabela publicada x jogos — 1º Turno / -: Avaí tabela [10, 4, 3, 3, 13, 9] jogos [34, 12, 14, 8, 24, 15] — a tabela conta 10 jogos e as fontes trazem 34
-- tabela publicada x jogos — 1º Turno / -: Figueirense tabela [10, 4, 2, 4, 12, 11] jogos [38, 17, 14, 7, 23, 12] — a tabela conta 10 jogos e as fontes trazem 38
-- tabela publicada x jogos — 1º Turno / -: Blumenau tabela [10, 4, 2, 4, 12, 16] jogos [28, 13, 4, 11, 17, 15] — a tabela conta 10 jogos e as fontes trazem 28
-- tabela publicada x jogos — 1º Turno / -: Rio do Sul tabela [10, 2, 2, 6, 9, 15] jogos [24, 8, 1, 15, 10, 26] — a tabela conta 10 jogos e as fontes trazem 24
-- tabela publicada x jogos — 1º Turno / GRUPO DOS PERDEDORES: Internacional-SC tabela [10, 7, 1, 2, 17, 8] jogos [7, 6, 0, 1, 8, 1] — a tabela conta 10 jogos e as fontes trazem 7
-- tabela publicada x jogos — 1º Turno / GRUPO DOS PERDEDORES: Paysandu-SC tabela [10, 5, 4, 1, 9, 6] jogos [8, 5, 1, 2, 5, 3] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / GRUPO DOS PERDEDORES: Carlos Renaux tabela [10, 3, 3, 4, 10, 9] jogos [8, 2, 2, 4, 3, 5] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / GRUPO DOS PERDEDORES: Criciúma tabela [9, 2, 1, 6, 8, 11] jogos [8, 2, 2, 4, 4, 5] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / GRUPO DOS PERDEDORES: Joaçaba EC tabela [9, 1, 3, 5, 4, 13] jogos [5, 0, 1, 4, 0, 6] — a tabela conta 9 jogos e as fontes trazem 5
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CARLOS RENAUX
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CHAPECOENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIÚMA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): MARCILIO DIAS
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): MARCÍLIO DIAS
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDU
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PAYSANDÚ
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIO DO SUL
-- CARLOS RENAUX — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
-- CHAPECOENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- CRICIÚMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
+- jogos do Futebol Nacional (301): a página do Futebol Nacional tem 188 dos 301 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Blumenau EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joaçaba EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio do Sul
+- Blumenau EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Blumenau)
+- Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
+- Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
+- Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
+- Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
+- Joaçaba EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joaçaba EC)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- MARCILIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- MARCÍLIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- PAYSANDU — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- PAYSANDÚ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
-- RIO DO SUL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
-- vencedor da final pelos jogos (Figueirense) diferente do campeão oficial (Joinville); fica o oficial
+- Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
+- Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- Rio do Sul — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
 
 ### 1984
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio do Sul
+- jogos do Futebol Nacional (293): a página do Futebol Nacional tem 217 dos 293 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Blumenau EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paysandu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio do Sul
+- Blumenau EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Blumenau)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
@@ -1217,7 +1277,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Rio do Sul — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio do Sul)
-- vice pela Wikipédia: Figueirense (Futebol Nacional (Figueirense) e Wikipédia (Figueirense); o 2º da tabela é o Blumenau)
 
 ### 1985
 
@@ -1333,110 +1392,53 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1989
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Araranguá
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviario
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercilio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcilio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Prospera
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Próspera
-- Araranguá — clube que o ogol não tem; entra só pela RSSSF
+- jogos do Futebol Nacional (258): a página do Futebol Nacional tem 206 dos 258 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Araranguá
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Blumenau EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Brusque
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Próspera
+- Araranguá — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Blumenau EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Blumenau)
 - Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- Ferroviario — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- Hercilio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- Marcilio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- Prospera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
-- 10 datas corrigidas (datas_corrigidas.csv; ex.: Marcílio Dias x Joinville 1989-05-14 -> 1989-05-31, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
-- vencedor da final pelos jogos (Joinville) diferente do campeão oficial (Criciúma); fica o oficial
 
 ### 1990
 
-- tabela publicada x jogos — 1º Turno / -: Criciúma tabela [11, 8, 1, 2, 22, 14] jogos [20, 9, 10, 1, 14, 1] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — 1º Turno / -: Blumenau tabela [11, 6, 3, 2, 14, 8] jogos [17, 6, 4, 7, 8, 11] — a tabela conta 11 jogos e as fontes trazem 17
-- tabela publicada x jogos — 1º Turno / -: Chapecoense tabela [11, 6, 2, 3, 13, 9] jogos [22, 9, 8, 5, 14, 6] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — 1º Turno / -: Figueirense tabela [11, 5, 4, 2, 11, 6] jogos [20, 7, 6, 7, 9, 10] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — 1º Turno / -: Joinville tabela [11, 5, 3, 3, 11, 7] jogos [25, 14, 5, 6, 23, 6] — a tabela conta 11 jogos e as fontes trazem 25
-- tabela publicada x jogos — 1º Turno / -: Hercílio Luz tabela [11, 3, 4, 4, 13, 10] jogos [14, 3, 4, 7, 8, 11] — a tabela conta 11 jogos e as fontes trazem 14
-- tabela publicada x jogos — 1º Turno / -: Araranguá tabela [11, 3, 3, 5, 10, 13] jogos [18, 7, 5, 6, 14, 11] — a tabela conta 11 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno / -: Avaí tabela [11, 2, 5, 4, 5, 9] jogos [19, 4, 5, 10, 4, 14] — a tabela conta 11 jogos e as fontes trazem 19
-- tabela publicada x jogos — 1º Turno / -: Ferroviário-SC tabela [11, 2, 5, 4, 9, 15] jogos [20, 5, 9, 6, 6, 13] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — 1º Turno / -: Brusque tabela [11, 2, 4, 5, 5, 8] jogos [22, 8, 6, 8, 12, 12] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — 1º Turno / -: Caçadorense tabela [11, 2, 3, 6, 9, 17] jogos [18, 4, 4, 10, 7, 17] — a tabela conta 11 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno / -: Marcílio Dias tabela [11, 1, 5, 5, 6, 13] jogos [19, 6, 4, 9, 8, 15] — a tabela conta 11 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / -: Joinville tabela [11, 9, 0, 2, 22, 4] jogos [25, 14, 5, 6, 23, 6] — a tabela conta 11 jogos e as fontes trazem 25
-- tabela publicada x jogos — 2º Turno / -: Criciúma tabela [11, 5, 5, 1, 14, 6] jogos [20, 9, 10, 1, 14, 1] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Araranguá tabela [11, 5, 4, 2, 13, 6] jogos [18, 7, 5, 6, 14, 11] — a tabela conta 11 jogos e as fontes trazem 18
-- tabela publicada x jogos — 2º Turno / -: Figueirense tabela [11, 4, 4, 3, 12, 9] jogos [20, 7, 6, 7, 9, 10] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Brusque tabela [11, 4, 4, 3, 10, 11] jogos [22, 8, 6, 8, 12, 12] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Chapecoense tabela [11, 5, 1, 5, 11, 12] jogos [22, 9, 8, 5, 14, 6] — a tabela conta 11 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Ferroviário-SC tabela [11, 2, 7, 2, 7, 8] jogos [20, 5, 9, 6, 6, 13] — a tabela conta 11 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Blumenau tabela [11, 3, 3, 5, 12, 15] jogos [17, 6, 4, 7, 8, 11] — a tabela conta 11 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: Marcílio Dias tabela [11, 3, 3, 5, 8, 15] jogos [19, 6, 4, 9, 8, 15] — a tabela conta 11 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / -: Caçadorense tabela [11, 2, 4, 5, 9, 19] jogos [18, 4, 4, 10, 7, 17] — a tabela conta 11 jogos e as fontes trazem 18
-- tabela publicada x jogos — 2º Turno / -: Hercílio Luz tabela [11, 1, 5, 5, 8, 14] jogos [14, 3, 4, 7, 8, 11] — a tabela conta 11 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2º Turno / -: Avaí tabela [11, 1, 4, 6, 6, 13] jogos [19, 4, 5, 10, 4, 14] — a tabela conta 11 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / -: Criciúma tabela [22, 13, 6, 3, 36, 20] jogos [20, 9, 10, 1, 14, 1] — a tabela conta 22 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Joinville tabela [22, 14, 3, 5, 33, 11] jogos [25, 14, 5, 6, 23, 6] — a tabela conta 22 jogos e as fontes trazem 25
-- tabela publicada x jogos — 2º Turno / -: Figueirense tabela [22, 9, 8, 5, 23, 15] jogos [20, 7, 6, 7, 9, 10] — a tabela conta 22 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Chapecoense tabela [22, 11, 3, 8, 24, 21] jogos [22, 9, 8, 5, 14, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Blumenau tabela [22, 9, 6, 7, 26, 23] jogos [17, 6, 4, 7, 8, 11] — a tabela conta 22 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: Araranguá tabela [22, 8, 7, 7, 22, 20] jogos [18, 7, 5, 6, 14, 11] — a tabela conta 22 jogos e as fontes trazem 18
-- tabela publicada x jogos — 2º Turno / -: Brusque tabela [22, 6, 8, 8, 15, 19] jogos [22, 8, 6, 8, 12, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Ferroviário-SC tabela [22, 4, 12, 6, 16, 23] jogos [20, 5, 9, 6, 6, 13] — a tabela conta 22 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Hercílio Luz tabela [22, 4, 9, 9, 21, 24] jogos [14, 3, 4, 7, 8, 11] — a tabela conta 22 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2º Turno / -: Marcílio Dias tabela [22, 4, 8, 10, 15, 27] jogos [19, 6, 4, 9, 8, 15] — a tabela conta 22 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / -: Caçadorense tabela [22, 4, 7, 11, 17, 36] jogos [18, 4, 4, 10, 7, 17] — a tabela conta 22 jogos e as fontes trazem 18
-- tabela publicada x jogos — 2º Turno / -: Avaí tabela [22, 3, 9, 10, 11, 22] jogos [19, 4, 5, 10, 4, 14] — a tabela conta 22 jogos e as fontes trazem 19
-- tabela publicada x jogos — 1º Turno - Final / -: Criciúma tabela [10, 4, 6, 0, 11, 3] jogos [20, 9, 10, 1, 14, 1] — a tabela conta 10 jogos e as fontes trazem 20
-- tabela publicada x jogos — 1º Turno - Final / -: Chapecoense tabela [10, 3, 6, 1, 10, 6] jogos [22, 9, 8, 5, 14, 6] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 1º Turno - Final / -: Joinville tabela [10, 4, 3, 3, 12, 10] jogos [25, 14, 5, 6, 23, 6] — a tabela conta 10 jogos e as fontes trazem 25
-- tabela publicada x jogos — 1º Turno - Final / -: Figueirense tabela [10, 2, 5, 3, 6, 8] jogos [20, 7, 6, 7, 9, 10] — a tabela conta 10 jogos e as fontes trazem 20
-- tabela publicada x jogos — 1º Turno - Final / -: Araranguá tabela [10, 3, 2, 5, 11, 15] jogos [18, 7, 5, 6, 14, 11] — a tabela conta 10 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno - Final / -: Blumenau tabela [10, 1, 4, 5, 7, 15] jogos [17, 6, 4, 7, 8, 11] — a tabela conta 10 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: Ferroviário-SC tabela [10, 5, 3, 2, 11, 7] jogos [20, 5, 9, 6, 6, 13] — a tabela conta 10 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Marcílio Dias tabela [10, 4, 3, 3, 10, 10] jogos [19, 6, 4, 9, 8, 15] — a tabela conta 10 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / -: Avaí tabela [10, 5, 1, 4, 13, 9] jogos [19, 4, 5, 10, 4, 14] — a tabela conta 10 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / -: Brusque tabela [10, 4, 2, 4, 9, 9] jogos [22, 8, 6, 8, 12, 12] — a tabela conta 10 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Hercílio Luz tabela [10, 3, 2, 5, 13, 16] jogos [14, 3, 4, 7, 8, 11] — a tabela conta 10 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2º Turno / -: Caçadorense tabela [10, 3, 1, 6, 8, 13] jogos [18, 4, 4, 10, 7, 17] — a tabela conta 10 jogos e as fontes trazem 18
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ARARANGUÁ
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): BRUSQUE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CHAPECOENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRICIÚMA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FERROVIÁRIO
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FIGUEIRENSE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): HERCÍLIO LUZ
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JOINVILLE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): MARCÍLIO DIAS
-- ARARANGUÁ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
-- BRUSQUE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
-- CHAPECOENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- CRICIÚMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
-- FERROVIÁRIO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
-- FIGUEIRENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
-- HERCÍLIO LUZ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- jogos do Futebol Nacional (206): a página do Futebol Nacional tem 117 dos 206 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Araranguá
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Blumenau EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Brusque
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ferroviário
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
+- Blumenau EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Blumenau)
+- Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
+- Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
+- Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
+- Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-SC)
+- Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
-- JOINVILLE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
-- MARCÍLIO DIAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- vencedor da final pelos jogos (Chapecoense) diferente do campeão oficial (Criciúma); fica o oficial
-- vice pela Wikipédia: Joinville (Futebol Nacional (Joinville) e Wikipédia (Joinville); o 2º da tabela é o Chapecoense)
+- Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
+- Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 
 ### 1991
 
@@ -1486,24 +1488,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1993
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Araranguá
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Concórdia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Joinville
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tubarão
+- jogos do Futebol Nacional (251): a página do Futebol Nacional tem 185 dos 251 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Araranguá
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Brusque
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Chapecoense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Concórdia EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Criciúma
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Figueirense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Joinville
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Marcílio Dias
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Tubarão FC
 - Araranguá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Araranguá)
 - Brusque — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusque)
 - Chapecoense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Chapecoense)
-- Concórdia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Concórdia)
+- Concórdia EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Concórdia)
 - Criciúma — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Criciúma)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
-- Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- Tubarão FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 
 ### 1994
 
@@ -1575,7 +1578,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Sombrio — clube que o ogol não tem; entra só pela RSSSF
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
-- Tupy — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tupy-SC)
+- Tupy — clube que o ogol não tem; entra só pela RSSSF
 - vencedor da final pelos jogos (Joaçaba EC) diferente do campeão oficial (Criciúma); fica o oficial
 - vice pela Wikipédia: Chapecoense (Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Joaçaba EC)
 

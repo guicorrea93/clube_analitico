@@ -1,0 +1,1660 @@
+{
+ "jogos_registrados": "206",
+ "jogos_com_resultado": "206",
+ "gols": "408",
+ "completude": "64.28",
+ "campeao": "Criciúma",
+ "artilheiro": "Soares (Criciúma) 14 gols",
+ "observacoes": "Turno: Taça Governador do Estado",
+ "jogos": [
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-04",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Tião]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-04",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Araranguá",
+   "nota": "[Neilor]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-04",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Edinho]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-04",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": "[Marcelo Vita, Newmar, Wilsinho | Jair Bala]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-04",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Soares (2) | René]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-07",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Bolé, Weber]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-07",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Nina]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-07",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": "[João Carlos Maringá]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-07",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Ernani | Toninho Camarão]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-07",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Itamar Gaúcho]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-08",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Ferroviário",
+   "nota": "[Soares, Sarandi, Adílson Gomes, Áureo | Anderson]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-11",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-11",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Everaldo, Soares]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-11",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-11",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": "[Lúcio, Chicão]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-11",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Zeca | Adenir]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-11",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-14",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "nota": "[Maurício, Sandro | Altair, Anderson]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-14",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-14",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": "[Grizzo, Soares | Nina, Chulapa]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-14",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Capanema]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-14",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Chiquinho]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-15",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Adenir]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-17",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Claudinho, Paulo Santos]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-17",
+   "mandante": "Hercílio Luz",
+   "placar": "2-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-17",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": "[Bolé | Adílson Gomes, Soares]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-17",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-18",
+   "mandante": "Caçadorense",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": "[Zeca | Ademir, João Carlos Maringá]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-18",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Joel | Villas]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-21",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-21",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": "[Ludo]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-21",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Alves]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-21",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": "[Adílson Gomes, Vilmar | Caio]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-21",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-02-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Claudinho | Ronaldo]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-03",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-04",
+   "mandante": "Hercílio Luz",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": "[Nilson, Índio Souza, René | Luís Carlos]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-04",
+   "mandante": "Brusque",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Washington, Jorge Luiz, Betinho]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-04",
+   "mandante": "Joinville",
+   "placar": "2-3",
+   "visitante": "Criciúma",
+   "nota": "[Nardela (2) | Soares, Evandro, Adílson Gomes]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-04",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Osvaldo, Zelito | Gilmar Madeira]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-04",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Marcelo Vita | Agnaldo]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-07",
+   "mandante": "Hercílio Luz",
+   "placar": "2-0",
+   "visitante": "Brusque",
+   "nota": "[Ernani (2)]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-07",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": "[Newmar, Gassem | Sílvio Laguma]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-07",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Zeca, César]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-07",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[Vanderlei | Chicão, Sérgio Oliveira]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-07",
+   "mandante": "Marcílio Dias",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": "[Vandick, Evandro, Gílson]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-08",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": "[Weber (2)]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-11",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Zé Antônio]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-11",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": "[Soares]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-11",
+   "mandante": "Araranguá",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Chicão]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-11",
+   "mandante": "Chapecoense",
+   "placar": "4-1",
+   "visitante": "Caçadorense",
+   "nota": "[Ludo (2), Chicão, Miltão | Adenir]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-11",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Anderson, Márcio Marral, Luís Carlos | Claudinho]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-11",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Edinho]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-14",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": "[Tião | Pereira]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-14",
+   "mandante": "Brusque",
+   "placar": "0-2",
+   "visitante": "Blumenau EC",
+   "nota": "[César Paulista, Celso Luiz]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-14",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Ludo, Chicão | William]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-14",
+   "mandante": "Caçadorense",
+   "placar": "4-1",
+   "visitante": "Criciúma",
+   "nota": "[Altair, Rudinei, Zeca (2) | Soares]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-14",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Gílson]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-15",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-17",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-18",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Grizzo (2)]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-18",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Chicão]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-18",
+   "mandante": "Hercílio Luz",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Flávio, René, Nilson]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-18",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Nardela | Almir]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1990-03-18",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": "[Walbert, Celso Luiz]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-24",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": "[Adílson, Julinho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-25",
+   "mandante": "Araranguá",
+   "placar": "3-0",
+   "visitante": "Brusque",
+   "nota": "[Osvaldo, Pereira, Gílson Pastor]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-25",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[William (contra)]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-25",
+   "mandante": "Chapecoense",
+   "placar": "4-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Ludo (2), Chicão, Sérgio Oliveira | Daniel Frasson]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-25",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Norberto, Zeca | Mário]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-25",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Ernani]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-28",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-28",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-28",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-28",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-28",
+   "mandante": "Blumenau EC",
+   "placar": "2-2",
+   "visitante": "Caçadorense",
+   "nota": "[Marcelo Vita, Chulapa | Adenir, Zeca]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-28",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-31",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Índio Paraná | Marcelo Vita]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-31",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Evandro | Jair]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-03-31",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Sílvio Laguna, Itamar Gaúcho | Fernando Gaúcho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-01",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-01",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": "[Gilberto, Vandick, João Carlos Maringá]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-01",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": "[Osmar Bueno, Sandro | Zeca]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-04",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Nivaldo | Sandro]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": "[Neilor]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-04",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Vandick]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-04",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-04",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Hercílio Luz",
+   "nota": "[Agnaldo, Osmar Bueno | Índio, Vanderlei]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-05",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-07",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Otávio, Altair | Carlos Roberto]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-08",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Jair (2) | Celso Luiz]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-08",
+   "mandante": "Joinville",
+   "placar": "6-0",
+   "visitante": "Caçadorense",
+   "nota": "[Sidnei, Gilberto, Julinho (2), Nardela, Vandick]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-08",
+   "mandante": "Araranguá",
+   "placar": "2-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Pereira, Itamar Gaúcho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-08",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Adílson Gomes]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-08",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Brusque",
+   "nota": "[Neilor, Clésio]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-10",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Cláudio Batata]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-11",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": "[Reginaldo]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-11",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[André Luís]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-11",
+   "mandante": "Figueirense",
+   "placar": "5-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Sandro, Osmar Bueno, Chicão, Rodrigo, Adenir | Jair]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-12",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-12",
+   "mandante": "Hercílio Luz",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Ademir, Julinho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-15",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Carlos Roberto]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-15",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Luís Carlos | Gaúcho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-15",
+   "mandante": "Caçadorense",
+   "placar": "2-2",
+   "visitante": "Brusque",
+   "nota": "[Pedrinho, Jorge Antônio | Bim, Mané]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-15",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Joinville",
+   "nota": "[Roberto Cavalo, Vanderlei, Jaisson | João Carlos Maringá, Ademir]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-15",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Araranguá",
+   "nota": "[Gilmar Madeira]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-15",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Adenir]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-18",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Toninho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-18",
+   "mandante": "Araranguá",
+   "placar": "3-2",
+   "visitante": "Blumenau EC",
+   "nota": "[Itamar Gaúcho, Osvaldo, Pereira | Celso Luiz, Chulapa]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-18",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": "[Sandro (2)]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-18",
+   "mandante": "Chapecoense",
+   "placar": "0-4",
+   "visitante": "Criciúma",
+   "nota": "[Jairo (2), Alaércio, Grizzo]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-18",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Julinho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-19",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-22",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Newmar]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-22",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Cláudio Batata | Jairo]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-22",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Araranguá",
+   "nota": "[Osvaldo]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-22",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Chicão]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": "[Claudinho | Luís Carlos]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-22",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Ernani | Solano]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-25",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": "[Pereira | Otávio]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-25",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": "[Walbert, Marcelo Vita, Celso Luiz | Claudecir]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-25",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[René | Miltão, Chicão]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-25",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": "[Soares, Roberto Cavalo]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-25",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Jair | Solano]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-26",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[João Carlos Maringá, Machado]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-29",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Fábio | Gaúcho]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-29",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": "[Biguaçú | Soares, Vanderlei]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-29",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Palmito]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-29",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Altair | Índio Paraná]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-29",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": "[Ademir, Sidnei]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1990-04-29",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Luís Carlos]"
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1990-05-02",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[João Carlos Maringá | Vilmar]"
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1990-05-06",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Vanderlei] [Criciúma campeão da 1ª Fase (ganhou 2 pontos extras para o hexagonal)]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-13",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-13",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-13",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Araranguá",
+   "nota": "[Grizzo (2), Evandro]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-16",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Celso Luiz | Sarandi]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-16",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Sérgio Oliveira, Washington]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-16",
+   "mandante": "Araranguá",
+   "placar": "4-0",
+   "visitante": "Joinville",
+   "nota": "[Jorge Luiz (2), Itamar Gaúcho, Pereira]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-20",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Fernando Gaúcho, Palmito]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-20",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": "[Marcelo, Bolé]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-20",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Grizzo]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-23",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Osvaldo | Sérgio Oliveira]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-23",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-24",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Vandick, Edinho, Nardela | Zé Antônio]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-27",
+   "mandante": "Blumenau EC",
+   "placar": "4-1",
+   "visitante": "Araranguá",
+   "nota": "[Nina (2), Walbert, André Luís | Pereira]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-27",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-05-27",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Evandro]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-03",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[André Luís | Rodrigo]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-03",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": "[Sérgio Oliveira (2) | Nardela, Gílson]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-03",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-06",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-06",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Araranguá",
+   "nota": "[Vandick (2), Gílson]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-07",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Soares (2), Adílson Gomes]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-11",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-11",
+   "mandante": "Araranguá",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Jorge Luís, Itamar Gaúcho]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-11",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-14",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Sidnei, Nardela]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-14",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": "[Palmito (2) | Pereira]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-14",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Adenir | Vanderlei]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-17",
+   "mandante": "Araranguá",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Geraldo, Pereira]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-17",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Áureo, Soares | Ludo]"
+  },
+  {
+   "fase": "Hexagonal principal",
+   "data": "1990-06-17",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": "[Nardela | Osmar Bueno, Agnaldo]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-13",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-13",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": "[Tião]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-13",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Mané, Neilor | Edson Borges]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-16",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": "[Cláudio Batata]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-16",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-16",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": "[Sandro | René (2)]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-20",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Altair]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-20",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Tavinho]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-20",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-23",
+   "mandante": "Hercílio Luz",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Zé Roberto (2), Katinha]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-23",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": "[Sandro]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-23",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge Luís, Joel]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-27",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Adão]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-27",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": "[César, Otávio | Bim]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-05-27",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Jair (2), Toninho | Zé Roberto]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-03",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Ademir, Zeca]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-03",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": "[Anderson, César, Otávio | Careca]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-03",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": "[Edson Borges, Solano | Fábio]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-06",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-06",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": "[Jair | Altair]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-06",
+   "mandante": "Hercílio Luz",
+   "placar": "1-4",
+   "visitante": "Avaí",
+   "nota": "[William | Edson Borges (2), Sandro (2)]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-10",
+   "mandante": "Caçadorense",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": "[Zeca (2), Rodnei | Altair]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-10",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Villas]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-10",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Brusque",
+   "nota": "[Zé Roberto | Cláudio Batata, Washington]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-13",
+   "mandante": "Caçadorense",
+   "placar": "0-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-13",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-13",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": "[Paulo Santos]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-17",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": "[Solano, Edinho, Luís Cláudio | Flávio]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-17",
+   "mandante": "Brusque",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "nota": "[Altair, Ivaldo]"
+  },
+  {
+   "fase": "Hexagonal secundário",
+   "data": "1990-06-17",
+   "mandante": "Hercílio Luz",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Índio Paraná, Zé Roberto | Rogério Uberaba, Gilmar Madeira]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-06-22",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": "[Raul (2), Joel, Vandick]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-06-23",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-01",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": "[Grizzo, Roberto Cavalo, Jairo, Vanderlei]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-01",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Raul | Miltão]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-08",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Pacal, Altair | Palmito]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-09",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-15",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Adílson Gomes]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-15",
+   "mandante": "Ferroviário",
+   "placar": "0-4",
+   "visitante": "Joinville",
+   "nota": "[Gílson, Nardela, Sidnei (2)]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-18",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-18",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Capanema | Miltão]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-22",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": "[Palmito, Sérgio Oliveira, Washington]"
+  },
+  {
+   "fase": "Quadrangular final",
+   "data": "1990-07-22",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Vanderlei]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=57103D8059759FCDC94C0C3169338B8C&lang=pt-br"
+}

@@ -1,7 +1,202 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1965-0121,Internacional-SC,Ancleto,,,normal,RSSSF
-1965-0121,Internacional-SC,Ancleto,,,normal,RSSSF
-1965-0121,Metropol,Nenê,,,normal,RSSSF
+1964-0058,Carlos Renaux,Paulista,19,,normal,RSSSF
+1964-0058,Olímpico-SC,Joca,76,,normal,RSSSF
+1964-0059,Guarani (Blumenau),Dino,43,,normal,RSSSF
+1964-0059,Guarani (Blumenau),Nilo,44,,normal,RSSSF
+1964-0059,Guarani (Blumenau),Carlinhos,65,,normal,RSSSF
+1964-0059,Atlético-SC,Emílio,49,,normal,RSSSF
+1964-0059,Atlético-SC,Emílio,78,,normal,RSSSF
+1964-0059,Atlético-SC,Emílio,80,,normal,RSSSF
+1964-0060,Baependi,Hamilton,75,,normal,RSSSF
+1964-0060,Baependi,Horst,79,,normal,RSSSF
+1964-0060,Blumenau,Quengo,33,,normal,RSSSF
+1964-0074,Carlos Renaux,Schatz,,,normal,RSSSF
+1964-0074,Carlos Renaux,Schatz,,,normal,RSSSF
+1964-0074,Carlos Renaux,Badinho,,,normal,RSSSF
+1964-0074,Carlos Renaux,Jango,,,normal,RSSSF
+1964-0084,Estrella,Ivo,,,normal,RSSSF
+1964-0084,Olímpico-SC,Rodrigues,,,normal,RSSSF
+1964-0084,Olímpico-SC,Rodrigues,,,normal,RSSSF
+1964-0084,Olímpico-SC,Paraná,,,normal,RSSSF
+1964-0084,Olímpico-SC,Paraná,,,normal,RSSSF
+1964-0084,Olímpico-SC,Joca,,,normal,RSSSF
+1964-0084,Olímpico-SC,Joca,,,normal,RSSSF
+1964-0084,Olímpico-SC,Maqui,,,normal,RSSSF
+1964-0084,Olímpico-SC,Lila,,,normal,RSSSF
+1964-0136,Hercílio Luz,Ivan,8,,normal,RSSSF
+1964-0136,Hercílio Luz,Ivan,22,,normal,RSSSF
+1964-0136,Hercílio Luz,Rudimar,17,,normal,RSSSF
+1964-0136,Hercílio Luz,Luiz Carlos,,,normal,RSSSF
+1964-0136,Caxias-SC,Osmar,79,,normal,RSSSF
+1964-0149,Olímpico-SC,Joca,48,,penalti,RSSSF
+1964-0149,Olímpico-SC,Joca,81,,normal,RSSSF
+1964-0149,Santa Cruz-SC,Villo,89,,normal,RSSSF
+1964-0151,Olímpico-SC,Rodrigues,26,,normal,RSSSF
+1964-0151,Olímpico-SC,Rodrigues,58,,normal,RSSSF
+1964-0151,Olímpico-SC,Rodrigues,83,,normal,RSSSF
+1964-0151,Internacional-SC,Jóia,55,,normal,RSSSF
+1965-0213,Internacional-SC,Anacleto,,,normal,RSSSF
+1965-0213,Internacional-SC,Anacleto,,,normal,RSSSF
+1965-0213,Metropol,Nenê,,,normal,RSSSF
+1974-0001,Avaí,Paulo Roberto,21,,normal,RSSSF
+1974-0001,Avaí,Veneza,70,,normal,RSSSF
+1974-0001,Avaí,Juty,89,,normal,RSSSF
+1974-0003,Figueirense,Marcos Cavalo,,,normal,RSSSF
+1974-0003,Figueirense,Marcos Cavalo,,,normal,RSSSF
+1974-0005,Avaí,Toninho,7,,normal,RSSSF
+1974-0006,Carlos Renaux,Portela,62,,normal,RSSSF
+1974-0007,Blumenau,Gomes,62,,normal,RSSSF
+1974-0007,Blumenau,Vado,70,,normal,RSSSF
+1974-0008,Avaí,Lourival,50,,penalti,RSSSF
+1974-0009,Figueirense,Luís Éverton,42,,normal,RSSSF
+1974-0009,Figueirense,Luís Éverton,50,,normal,RSSSF
+1974-0009,Figueirense,Jaci,44,,normal,RSSSF
+1974-0009,Figueirense,Moacir,60,,normal,RSSSF
+1974-0009,Figueirense,Moacir,83,,normal,RSSSF
+1974-0010,Figueirense,Marcos Cavalo,90,,normal,RSSSF
+1974-0011,Carlos Renaux,Juquinha,87,,normal,RSSSF
+1974-0013,Figueirense,Adãozinho,33,,contra,RSSSF
+1974-0014,Carlos Renaux,Reni,9,,normal,RSSSF
+1974-0014,Carlos Renaux,Portela,44,,normal,RSSSF
+1974-0014,Próspera,Nelson Laranja,82,,normal,RSSSF
+1974-0015,Avaí,Zenon,5,,normal,RSSSF
+1974-0015,Avaí,Zenon,71,,normal,RSSSF
+1974-0015,Avaí,Juty,48,,normal,RSSSF
+1974-0015,Avaí,Juty,82,,normal,RSSSF
+1974-0015,Avaí,Paulo Roberto,89,,normal,RSSSF
+1974-0015,Marcílio Dias,Rubinho,13,,normal,RSSSF
+1974-0016,Marcílio Dias,Sérgio Mafra,70,,normal,RSSSF
+1974-0016,Figueirense,Marcos Cavalo,30,,normal,RSSSF
+1974-0016,Figueirense,Caco,42,,normal,RSSSF
+1974-0017,Próspera,Nelson Laranja,16,,normal,RSSSF
+1974-0017,Próspera,Nelson Laranja,30,,normal,RSSSF
+1974-0017,Blumenau,Sérgio,71,,normal,RSSSF
+1974-0018,Avaí,Lourival,35,,normal,RSSSF
+1974-0018,Avaí,Lourival,41,,normal,RSSSF
+1974-0018,Avaí,Sabará,64,,normal,RSSSF
+1974-0018,Avaí,Zenon,73,,normal,RSSSF
+1974-0019,Blumenau,Ademar,15,,normal,RSSSF
+1974-0020,Carlos Renaux,Édson,71,,normal,RSSSF
+1974-0020,Marcílio Dias,França,22,,normal,RSSSF
+1974-0020,Marcílio Dias,Milton,85,,normal,RSSSF
+1974-0020,Marcílio Dias,Milton,88,,normal,RSSSF
+1974-0021,Figueirense,Moacir,51,,normal,RSSSF
+1974-0021,Figueirense,Marcos Cavalo,63,,normal,RSSSF
+1974-0021,Figueirense,Zé Carlos,74,,normal,RSSSF
+1974-0021,Figueirense,Zé Carlos,87,,normal,RSSSF
+1974-0022,Figueirense,Marcos Cavalo,86,,normal,RSSSF
+1974-0023,Blumenau,Gomes,21,,normal,RSSSF
+1974-0023,Blumenau,Ademir,50,,normal,RSSSF
+1974-0025,Marcílio Dias,Rubens,52,,contra,RSSSF
+1974-0026,Figueirense,Caco,61,,normal,RSSSF
+1974-0026,Avaí,Vilela,35,,normal,RSSSF
+1974-0027,Blumenau,Sérgio,,,normal,RSSSF
+1974-0031,Juventus de Rio do Sul,Toninho,70,,normal,RSSSF
+1974-0032,Internacional-SC,Jorge Parraga,5,,normal,RSSSF
+1974-0033,Guarani (São Miguel do Oeste),Flávio,,,normal,RSSSF
+1974-0033,Caxias-SC,Dirmael,,,normal,RSSSF
+1974-0033,Caxias-SC,Dirmael,,,normal,RSSSF
+1974-0033,Caxias-SC,Dirmael,,,normal,RSSSF
+1974-0033,Caxias-SC,Romualdo,,,normal,RSSSF
+1974-0036,América-SC,Tonho,85,,normal,RSSSF
+1974-0037,Internacional-SC,João Carlos,75,,normal,RSSSF
+1974-0038,Chapecoense,Beiço,5,,falta,RSSSF
+1974-0038,Chapecoense,Tadeu,26,,normal,RSSSF
+1974-0038,Chapecoense,Alberi,71,,normal,RSSSF
+1974-0039,América-SC,Alberto,88,,contra,RSSSF
+1974-0040,Chapecoense,Volmir,41,,normal,RSSSF
+1974-0040,América-SC,Linha,87,,normal,RSSSF
+1974-0042,Juventus de Rio do Sul,Toninho,44,,normal,RSSSF
+1974-0042,Caxias-SC,Fontan,25,,normal,RSSSF
+1974-0043,Guarani (São Miguel do Oeste),Agenor,69,,normal,RSSSF
+1974-0043,América-SC,Ademir,17,,normal,RSSSF
+1974-0043,América-SC,Pedrinho,76,,normal,RSSSF
+1974-0047,Chapecoense,Volmir,36,,normal,RSSSF
+1974-0050,Juventus de Rio do Sul,Bráulio,74,,normal,RSSSF
+1974-0050,Guarani (São Miguel do Oeste),Tião,66,,normal,RSSSF
+1974-0051,Internacional-SC,Parraga,49,,normal,RSSSF
+1974-0051,Internacional-SC,Parraga,85,,normal,RSSSF
+1974-0051,Internacional-SC,Ademir,52,,normal,RSSSF
+1974-0051,América-SC,Tonho,3,,normal,RSSSF
+1974-0055,Internacional-SC,Parraga,4,,normal,RSSSF
+1974-0055,Internacional-SC,Gaspar,30,,normal,RSSSF
+1974-0055,Internacional-SC,Zequinha,55,,normal,RSSSF
+1974-0056,Caxias-SC,Zé Carlos,59,,normal,RSSSF
+1974-0056,Juventus de Rio do Sul,Vavá,84,,normal,RSSSF
+1974-0058,América-SC,Chico Samara,74,,normal,RSSSF
+1974-0058,América-SC,Lico p,,,normal,RSSSF
+1974-0061,Figueirense,Marcos Cavalo,1,,normal,RSSSF
+1974-0061,Figueirense,Jaci,35,,normal,RSSSF
+1974-0065,América-SC,Jair,60,,normal,RSSSF
+1974-0065,América-SC,Jair,75,,normal,RSSSF
+1974-0065,América-SC,Paulo César,82,,normal,RSSSF
+1974-0065,Internacional-SC,Zequinha,2,,normal,RSSSF
+1974-0066,Avaí,Toninho,52,,normal,RSSSF
+1974-0066,Chapecoense,Xaxim,90,,normal,RSSSF
+1974-0067,Blumenau,Sérgio,7,,normal,RSSSF
+1974-0067,Blumenau,Toninho,36,,normal,RSSSF
+1974-0067,Figueirense,Moacir,33,,normal,RSSSF
+1974-0067,Figueirense,Luís Éverton,50,,normal,RSSSF
+1974-0068,Marcílio Dias,Miltinho,35,,normal,RSSSF
+1974-0068,Marcílio Dias,Nilton,93,,penalti,RSSSF
+1974-0068,Caxias-SC,Romualdo,44,,normal,RSSSF
+1974-0069,Figueirense,Jaci,14,,normal,RSSSF
+1974-0069,Figueirense,Marcos Cavalo,20,,normal,RSSSF
+1974-0069,Figueirense,Luís Éverton,55,,normal,RSSSF
+1974-0069,Avaí,João Carlos,31,,normal,RSSSF
+1974-0070,Caxias-SC,Fontan,12,,penalti,RSSSF
+1974-0070,Caxias-SC,Fontan,79,,normal,RSSSF
+1974-0070,Caxias-SC,Dirmael,41,,normal,RSSSF
+1974-0070,América-SC,Chicão,85,,normal,RSSSF
+1974-0071,Internacional-SC,Gaspar,40,,normal,RSSSF
+1974-0071,Internacional-SC,Parraga,79,,normal,RSSSF
+1974-0072,Blumenau,Sérgio,39,,normal,RSSSF
+1974-0072,Blumenau,Vado,88,,normal,RSSSF
+1974-0073,Figueirense,Jorge Luís,85,,normal,RSSSF
+1974-0073,Internacional-SC,Luís Carlos,10,,normal,RSSSF
+1974-0075,Chapecoense,Volmir,48,,normal,RSSSF
+1974-0075,Chapecoense,Volmir,75,,normal,RSSSF
+1974-0076,Blumenau,Toninho,90,3,normal,RSSSF
+1974-0076,América-SC,Linha,37,,normal,RSSSF
+1974-0077,Figueirense,Jaci,73,,normal,RSSSF
+1974-0077,Figueirense,Marcos Cavalo,80,,normal,RSSSF
+1974-0079,Avaí,Balduíno,79,,normal,RSSSF
+1974-0080,Blumenau,Ademar,85,,normal,RSSSF
+1974-0080,Chapecoense,Xaxim,29,,normal,RSSSF
+1974-0081,Caxias-SC,Romualdo,9,,normal,RSSSF
+1974-0081,Caxias-SC,Romualdo,51,,normal,RSSSF
+1974-0081,Caxias-SC,Castor,62,,normal,RSSSF
+1974-0082,Figueirense,Marcos Cavalo,55,,normal,RSSSF
+1974-0082,Figueirense,Marcos Cavalo,75,,normal,RSSSF
+1974-0083,Chapecoense,Sidnei,3,,normal,RSSSF
+1974-0083,Avaí,Pacasso,34,,normal,RSSSF
+1974-0084,Internacional-SC,Gaspar,42,,normal,RSSSF
+1974-0084,Internacional-SC,Gaspar,54,,normal,RSSSF
+1974-0089,Internacional-SC,Luís Carlos,53,,normal,RSSSF
+1974-0090,Avaí,Lourival,37,,normal,RSSSF
+1974-0090,Avaí,Lourival,89,,normal,RSSSF
+1974-0090,Avaí,Orivaldo,75,,normal,RSSSF
+1974-0090,Avaí,Juty,80,,normal,RSSSF
+1974-0090,Marcílio Dias,Nilton,18,,normal,RSSSF
+1974-0091,Caxias-SC,Romualdo,6,,normal,RSSSF
+1974-0091,Caxias-SC,Romualdo,89,,normal,RSSSF
+1974-0091,Caxias-SC,Fontan,12,,normal,RSSSF
+1974-0091,Chapecoense,Sidnei,5,,normal,RSSSF
+1974-0091,Chapecoense,Volmir,60,,normal,RSSSF
+1974-0092,América-SC,Chico Samara,17,,normal,RSSSF
+1974-0092,América-SC,Chico Samara,88,,normal,RSSSF
+1974-0092,América-SC,Paulista,73,,normal,RSSSF
+1974-0092,Blumenau,Luís Lopes,26,,normal,RSSSF
+1974-0092,Blumenau,Britinho,56,,normal,RSSSF
+1974-0094,Figueirense,Moacir,32,,normal,RSSSF
+1974-0094,Figueirense,Marcos Cavalo,44,,normal,RSSSF
+1974-0095,Figueirense,Sérgio Lopes,13,,normal,RSSSF
+1974-0095,Figueirense,Marcos Cavalo,34,,normal,RSSSF
+1974-0095,Figueirense,Luís Éverton,49,,normal,RSSSF
+1974-0095,Figueirense,Luís Éverton,65,,normal,RSSSF
+1974-0095,Internacional-SC,Luís Carlos,16,,normal,RSSSF
+1974-0095,Internacional-SC,Gaspar,32,,normal,RSSSF
+1976-0207,Joinville,Linha,88,,normal,RSSSF
 1978-0003,Joaçaba EC,Sidnei,,,normal,RSSSF
 1978-0003,Juventus Jaraguá,Zequinha,,,normal,RSSSF
 1978-0005,Avaí,Zé Paulo,,,normal,RSSSF
@@ -655,6 +850,270 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0347,Chapecoense,Eluzardo,,,normal,RSSSF
 1978-0347,Chapecoense,Marco Antônio,,,normal,RSSSF
 1978-0347,Criciúma,Ademir,,,normal,RSSSF
+1979-0002,Joinville,Gildásio,,,normal,RSSSF
+1979-0002,Joinville,Gildásio,,,normal,RSSSF
+1979-0003,Carlos Renaux,Mário,,,normal,RSSSF
+1979-0003,Carlos Renaux,Mário,,,normal,RSSSF
+1979-0009,Figueirense,Sebinho,,,normal,RSSSF
+1979-0009,Figueirense,Sebinho,,,normal,RSSSF
+1979-0009,Figueirense,Cabral,,,normal,RSSSF
+1979-0009,Internacional-SC,Tonho,,,normal,RSSSF
+1979-0011,Caçadorense,Zeca,,,normal,RSSSF
+1979-0011,Caçadorense,Zeca,,,normal,RSSSF
+1979-0011,Avaí,Linha,,,normal,RSSSF
+1979-0011,Avaí,Lourival,,,normal,RSSSF
+1979-0014,Juventus Jaraguá,Newton Gomes,84,,normal,RSSSF
+1979-0021,Juventus Jaraguá,Luiz,,,normal,RSSSF
+1979-0021,Caçadorense,Décio,,,normal,RSSSF
+1979-0023,Figueirense,Marquinhos,23,,normal,RSSSF
+1979-0023,Criciúma,Ademir Patrício,29,,normal,RSSSF
+1979-0026,Caçadorense,Cabinho,,,normal,RSSSF
+1979-0026,Caçadorense,Cabinho,,,normal,RSSSF
+1979-0030,Figueirense,Cabral,,,normal,RSSSF
+1979-0030,Figueirense,Cabral,,,normal,RSSSF
+1979-0030,Figueirense,Cabral,,,normal,RSSSF
+1979-0030,Chapecoense,Nilo,,,normal,RSSSF
+1979-0032,Marcílio Dias,Léo,,,normal,RSSSF
+1979-0032,Marcílio Dias,Léo,,,normal,RSSSF
+1979-0032,Marcílio Dias,Rinaldo,,,normal,RSSSF
+1979-0032,Carlos Renaux,Mário,,,normal,RSSSF
+1979-0037,Avaí,Zé Paulo,32,,normal,RSSSF
+1979-0039,Caçadorense,Cabinho,55,,normal,RSSSF
+1979-0040,Carlos Renaux,Paulo Sérgio,,,normal,RSSSF
+1979-0040,Carlos Renaux,Paulo Sérgio,,,normal,RSSSF
+1979-0040,Paysandu-SC,Luiz Carlos,,,normal,RSSSF
+1979-0040,Paysandu-SC,Luiz Carlos,,,normal,RSSSF
+1979-0042,Criciúma,Ademir Patrício,30,,normal,RSSSF
+1979-0042,Criciúma,Ademir Patrício,37,,normal,RSSSF
+1979-0043,Joinville,João Paulo,,,normal,RSSSF
+1979-0043,Joinville,João Paulo,,,normal,RSSSF
+1979-0043,Joinville,João Paulo,,,normal,RSSSF
+1979-0043,Joinville,Lico,,,normal,RSSSF
+1979-0043,Internacional-SC,Jones,,,normal,RSSSF
+1979-0045,Blumenau,Adelmo,17,,normal,RSSSF
+1979-0045,Blumenau,Adelmo,33,,falta,RSSSF
+1979-0045,Blumenau,Marílton,23,,normal,RSSSF
+1979-0046,Caçadorense,Cabinho,72,,normal,RSSSF
+1979-0046,Caçadorense,Zeca,90,2,normal,RSSSF
+1979-0047,Joaçaba EC,Paulo Roberto,44,,penalti,RSSSF
+1979-0047,Joaçaba EC,Jaime,58,,normal,RSSSF
+1979-0047,Joaçaba EC,Jaime,70,,normal,RSSSF
+1979-0048,Carlos Renaux,Paulo Sérgio,27,,normal,RSSSF
+1979-0048,Criciúma,Naldo,12,,normal,RSSSF
+1979-0049,Chapecoense,Jorge Santos,9,,normal,RSSSF
+1979-0052,Blumenau,Lenílson,,,normal,RSSSF
+1979-0052,Blumenau,Lenílson,,,normal,RSSSF
+1979-0052,Caçadorense,Cabinho,,,normal,RSSSF
+1979-0053,Paysandu-SC,Angioletti,,,normal,RSSSF
+1979-0053,Paysandu-SC,Angioletti,,,normal,RSSSF
+1979-0053,Paysandu-SC,João Carlos,,,normal,RSSSF
+1979-0053,Paysandu-SC,Luiz Carlos,,,normal,RSSSF
+1979-0053,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0057,Joinville,Veiga,38,,normal,RSSSF
+1979-0061,Chapecoense,Nilo,,,normal,RSSSF
+1979-0061,Chapecoense,Nilo,,,normal,RSSSF
+1979-0061,Chapecoense,Cosme,,,normal,RSSSF
+1979-0061,Chapecoense,Jorge Santos,,,normal,RSSSF
+1979-0061,Carlos Renaux,Gérson,,,normal,RSSSF
+1979-0061,Carlos Renaux,Gérson,,,normal,RSSSF
+1979-0062,Internacional-SC,Eduardo,,,normal,RSSSF
+1979-0062,Juventus Jaraguá,Tonho,,,normal,RSSSF
+1979-0062,Juventus Jaraguá,Tonho,,,normal,RSSSF
+1979-0069,Marcílio Dias,Rinaldo,,,normal,RSSSF
+1979-0069,Marcílio Dias,Rinaldo,,,normal,RSSSF
+1979-0069,Juventus Jaraguá,Tonho,,,normal,RSSSF
+1979-0073,Blumenau,Edney,,,normal,RSSSF
+1979-0073,Blumenau,Marílton,,,normal,RSSSF
+1979-0073,Rio do Sul,Valdeci,,,normal,RSSSF
+1979-0073,Rio do Sul,Valdeci,,,normal,RSSSF
+1979-0073,Rio do Sul,Jadir,,,normal,RSSSF
+1979-0074,Internacional-SC,Renato,,,normal,RSSSF
+1979-0074,Internacional-SC,Renato,,,normal,RSSSF
+1979-0074,Internacional-SC,Vanuza,,,normal,RSSSF
+1979-0075,Caçadorense,Jorginho,,,normal,RSSSF
+1979-0075,Marcílio Dias,Bira Lopes,,,normal,RSSSF
+1979-0075,Marcílio Dias,Bira Lopes,,,normal,RSSSF
+1979-0084,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0084,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0084,Figueirense,Cabral,,,normal,RSSSF
+1979-0084,Figueirense,Balduíno,,,normal,RSSSF
+1979-0085,Juventus Jaraguá,Chico Samara,,,normal,RSSSF
+1979-0085,Joinville,Lico,,,normal,RSSSF
+1979-0085,Joinville,Lico,,,normal,RSSSF
+1979-0085,Joinville,Gomes,,,contra,RSSSF
+1979-0086,Avaí,Lourival,,,normal,RSSSF
+1979-0086,Avaí,Lourival,,,normal,RSSSF
+1979-0086,Avaí,Mickey,,,normal,RSSSF
+1979-0086,Avaí,Zé Paulo,,,normal,RSSSF
+1979-0086,Carlos Renaux,Pepê,,,normal,RSSSF
+1979-0095,Juventus Jaraguá,Tonho,,,normal,RSSSF
+1979-0095,Juventus Jaraguá,Tonho,,,normal,RSSSF
+1979-0095,Juventus Jaraguá,Newton Gomes,,,normal,RSSSF
+1979-0096,Figueirense,Edson,,,normal,RSSSF
+1979-0096,Figueirense,Edson,,,normal,RSSSF
+1979-0096,Carlos Renaux,Ademir Toto,,,normal,RSSSF
+1979-0096,Carlos Renaux,Jair,,,normal,RSSSF
+1979-0099,Joinville,João Paulo,,,normal,RSSSF
+1979-0099,Joinville,João Paulo,,,normal,RSSSF
+1979-0099,Joinville,João Paulo,,,normal,RSSSF
+1979-0099,Joinville,João Paulo,,,normal,RSSSF
+1979-0099,Joinville,Britinho,,,normal,RSSSF
+1979-0099,Joinville,Wagner,,,normal,RSSSF
+1979-0100,Avaí,Katinha,,,normal,RSSSF
+1979-0100,Avaí,Katinha,,,normal,RSSSF
+1979-0100,Avaí,Orivaldo,,,normal,RSSSF
+1979-0104,Blumenau,Lenílson,,,normal,RSSSF
+1979-0104,Blumenau,Lenílson,,,normal,RSSSF
+1979-0104,Blumenau,Adelmo,,,normal,RSSSF
+1979-0104,Blumenau,Kituta,,,normal,RSSSF
+1979-0115,Avaí,Katinha,65,,normal,RSSSF
+1979-0115,Joaçaba EC,Parazinho,40,,normal,RSSSF
+1979-0115,Joaçaba EC,Júlio César,68,,normal,RSSSF
+1979-0115,Joaçaba EC,Geraldo,76,,normal,RSSSF
+1979-0116,Juventus Jaraguá,Danilo,44,,contra,RSSSF
+1979-0117,Carlos Renaux,Ademir Toto,24,,normal,RSSSF
+1979-0119,Chapecoense,Jorge Santos,14,,normal,RSSSF
+1979-0126,Internacional-SC,Jones,,,normal,RSSSF
+1979-0126,Internacional-SC,Jones,,,normal,RSSSF
+1979-0126,Criciúma,Laerte,,,normal,RSSSF
+1979-0127,Figueirense,Cabral,,,normal,RSSSF
+1979-0127,Figueirense,Cabral,,,normal,RSSSF
+1979-0130,Criciúma,Laerte,62,,normal,RSSSF
+1979-0130,Criciúma,Careca,66,,normal,RSSSF
+1979-0130,Marcílio Dias,Rinaldo,10,,normal,RSSSF
+1979-0131,Caçadorense,Tuíco,,,normal,RSSSF
+1979-0133,Paysandu-SC,Sérgio,44,,penalti,RSSSF
+1979-0133,Paysandu-SC,Angioletti,53,,normal,RSSSF
+1979-0133,Carlos Renaux,Carlos,8,,contra,RSSSF
+1979-0133,Carlos Renaux,Mário,13,,normal,RSSSF
+1979-0139,Criciúma,Careca,,,normal,RSSSF
+1979-0139,Criciúma,Ademir Patrício,,,normal,RSSSF
+1979-0139,Criciúma,Ademir Patrício,,,normal,RSSSF
+1979-0139,Criciúma,Ademir Patrício,,,normal,RSSSF
+1979-0139,Criciúma,Laerte,,,normal,RSSSF
+1979-0139,Carlos Renaux,Paulo Sérgio,,,normal,RSSSF
+1979-0143,Chapecoense,Nilo,,,normal,RSSSF
+1979-0143,Chapecoense,Claudinho,,,normal,RSSSF
+1979-0143,Chapecoense,Jorge Santos,89,,normal,RSSSF
+1979-0143,Criciúma,Ademir Patrício,41,,normal,RSSSF
+1979-0143,Criciúma,Ademir Patrício,50,,normal,RSSSF
+1979-0145,Rio do Sul,Jair,,,normal,RSSSF
+1979-0145,Rio do Sul,Jair,,,normal,RSSSF
+1979-0145,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0145,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0145,Paysandu-SC,Arnaldo,,,normal,RSSSF
+1979-0154,Criciúma,Laerte,19,,normal,RSSSF
+1979-0156,Figueirense,Cabral,,,normal,RSSSF
+1979-0156,Figueirense,Cabral,,,normal,RSSSF
+1979-0156,Figueirense,Sebinho,,,normal,RSSSF
+1979-0160,Rio do Sul,Jair,,,normal,RSSSF
+1979-0160,Rio do Sul,Jair,,,normal,RSSSF
+1979-0163,Figueirense,Cabral,60,,normal,RSSSF
+1979-0167,Criciúma,Naldo,56,,normal,RSSSF
+1979-0167,Criciúma,Ademir Patrício,,,normal,RSSSF
+1979-0167,Criciúma,Laerte,70,,falta,RSSSF
+1979-0167,Juventus Jaraguá,Tato,25,,normal,RSSSF
+1979-0167,Juventus Jaraguá,Chicão,,,normal,RSSSF
+1979-0168,Chapecoense,Bagé,,,normal,RSSSF
+1979-0168,Avaí,Jorge Luiz,,,normal,RSSSF
+1979-0168,Avaí,Jorge Luiz,,,normal,RSSSF
+1979-0171,Joinville,Maneca,24,,contra,RSSSF
+1979-0171,Joinville,Vargas,54,,normal,RSSSF
+1979-0171,Avaí,Jorge Luiz,42,,normal,RSSSF
+1979-0172,Joaçaba EC,Parazinho,52,,normal,RSSSF
+1979-0172,Joaçaba EC,Geraldo,75,,normal,RSSSF
+1979-0172,Internacional-SC,Jones,24,,normal,RSSSF
+1979-0173,Paysandu-SC,Angioletti,55,,normal,RSSSF
+1979-0173,Marcílio Dias,Peninha,39,,normal,RSSSF
+1979-0173,Marcílio Dias,Leleco,57,,normal,RSSSF
+1979-0175,Juventus Jaraguá,Tonho,25,,normal,RSSSF
+1979-0175,Chapecoense,Cosme,55,,normal,RSSSF
+1979-0176,Joinville,Vargas,10,,normal,RSSSF
+1979-0176,Joinville,João Carlos,69,,normal,RSSSF
+1979-0176,Joinville,João Carlos,88,,normal,RSSSF
+1979-0191,Joinville,Lico,3,,normal,RSSSF
+1979-0191,Criciúma,Laerte,36,,normal,RSSSF
+1979-0194,Chapecoense,Jorge Santos,,,normal,RSSSF
+1979-0194,Chapecoense,Jorge Santos,,,normal,RSSSF
+1979-0194,Blumenau,Edney,,,normal,RSSSF
+1979-0196,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0196,Rio do Sul,Sávio,,,normal,RSSSF
+1979-0198,Blumenau,Lenílson,,,normal,RSSSF
+1979-0198,Blumenau,Lenílson,,,normal,RSSSF
+1979-0198,Blumenau,Edney,,,normal,RSSSF
+1979-0198,Blumenau,Márcio,,,normal,RSSSF
+1979-0198,Avaí,Jorge Luiz,,,normal,RSSSF
+1979-0200,Rio do Sul,Jair,72,,normal,RSSSF
+1979-0204,Figueirense,Sebinho,3,,normal,RSSSF
+1979-0204,Figueirense,Sebinho,22,,normal,RSSSF
+1979-0204,Criciúma,Careca,80,,normal,RSSSF
+1979-0206,Rio do Sul,Fico,,,normal,RSSSF
+1979-0206,Avaí,Zé Paulo,,,normal,RSSSF
+1979-0206,Avaí,Zé Paulo,,,normal,RSSSF
+1979-0206,Avaí,Arlindo,,,normal,RSSSF
+1979-0206,Avaí,Jorge Luiz,,,normal,RSSSF
+1979-0213,Criciúma,Ademir Patrício,,,normal,RSSSF
+1979-0213,Criciúma,Naldo,,,normal,RSSSF
+1979-0213,Criciúma,Naldo,,,normal,RSSSF
+1979-0219,Criciúma,Ademir Patrício,,,normal,RSSSF
+1979-0219,Joinville,Nana,3,,normal,RSSSF
+1979-0226,Avaí,Katinha,,,normal,RSSSF
+1979-0226,Avaí,Katinha,,,normal,RSSSF
+1979-0226,Blumenau,Lenílson,,,normal,RSSSF
+1979-0226,Blumenau,Renato,,,normal,RSSSF
+1979-0226,Blumenau,Sony,,,normal,RSSSF
+1979-0234,Avaí,Katinha,,,normal,RSSSF
+1979-0234,Avaí,Katinha,,,normal,RSSSF
+1979-0234,Avaí,Zé Paulo,,,normal,RSSSF
+1979-0234,Rio do Sul,Fico,,,normal,RSSSF
+1979-0234,Rio do Sul,Fico,,,normal,RSSSF
+1979-0244,Paysandu-SC,Angioletti,,,normal,RSSSF
+1979-0244,Paysandu-SC,Angioletti,,,normal,RSSSF
+1979-0247,Joaçaba EC,Júlio César,12,,normal,RSSSF
+1979-0247,Joaçaba EC,Júlio César,46,,normal,RSSSF
+1979-0247,Joaçaba EC,Júlio César,87,,normal,RSSSF
+1979-0252,Joaçaba EC,Wilsinho,,,normal,RSSSF
+1979-0252,Joaçaba EC,Wilsinho,,,normal,RSSSF
+1979-0252,Internacional-SC,Jones,,,normal,RSSSF
+1979-0259,Internacional-SC,Jones,,,normal,RSSSF
+1979-0259,Internacional-SC,Jones,,,normal,RSSSF
+1979-0259,Internacional-SC,Vanuza,,,normal,RSSSF
+1979-0263,Paysandu-SC,Angioletti,,,normal,RSSSF
+1979-0263,Paysandu-SC,Angioletti,,,normal,RSSSF
+1979-0263,Paysandu-SC,Toninho,,,normal,RSSSF
+1979-0266,Caçadorense,Ademir,26,,normal,RSSSF
+1979-0269,Caçadorense,Rivera,,,normal,RSSSF
+1979-0269,Figueirense,Cabral,,,normal,RSSSF
+1979-0269,Figueirense,Cabral,,,normal,RSSSF
+1979-0269,Figueirense,Sebinho,,,normal,RSSSF
+1979-0285,Joinville,Néia,43,,normal,RSSSF
+1979-0285,Joinville,Francisco,59,,normal,RSSSF
+1979-0285,Joinville,Francisco,78,,normal,RSSSF
+1979-0295,Chapecoense,Jorge Santos,,,normal,RSSSF
+1979-0295,Chapecoense,Jorge Santos,,,normal,RSSSF
+1979-0295,Chapecoense,Jorge Santos,,,normal,RSSSF
+1979-0297,Criciúma,Careca,5,,normal,RSSSF
+1979-0298,Joinville,Francisco,58,,normal,RSSSF
+1979-0298,Chapecoense,Jorge Santos,33,,normal,RSSSF
+1980-0009,Carlos Renaux,Pepê,8,,normal,RSSSF
+1980-0009,Rio do Sul,Valdeci,69,,normal,RSSSF
+1980-0169,Joinville,Lico,60,,normal,RSSSF
+1980-0193,Blumenau,Cabinho,,,normal,RSSSF
+1981-0042,Avaí,Vargas,18,,normal,RSSSF
+1981-0042,Avaí,Vargas,32,,normal,RSSSF
+1981-0059,Joaçaba EC,Geraldo,4,,normal,RSSSF
+1981-0061,Joinville,Haerton,38,,normal,RSSSF
+1981-0061,Joinville,Nardela,72,,normal,RSSSF
+1981-0061,Joinville,João Paulo,88,,normal,RSSSF
+1981-0079,Chapecoense,Paco,76,,normal,RSSSF
+1981-0092,Marcílio Dias,Careca,37,,falta,RSSSF
+1981-0092,Marcílio Dias,Careca,50,,normal,RSSSF
+1981-0173,Criciúma,Luís Müller,75,,normal,RSSSF
+1981-0221,Figueirense,Alcione,,,normal,RSSSF
+1981-0221,Figueirense,Alcione,,,normal,RSSSF
+1981-0221,Figueirense,Sebinho,,,normal,RSSSF
+1981-0223,Joinville,Adílson,14,,normal,RSSSF
+1981-0223,Joinville,Barbieri,77,,normal,RSSSF
 1982-0004,Figueirense,Vacaria,,,normal,RSSSF
 1982-0006,Figueirense,Jorge Carraro,,,normal,RSSSF
 1982-0006,Figueirense,Édson,,,normal,RSSSF
@@ -664,6 +1123,172 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0295,Marcílio Dias,Jorge,,,normal,RSSSF
 1982-0304,Criciúma,Paulinho Cascavel,81,,normal,RSSSF
 1982-0306,Joinville,Zé Carlos Paulista,12,,penalti,RSSSF
+1983-0002,Figueirense,Dedê,,,contra,RSSSF
+1983-0002,Criciúma,Treze,,,normal,RSSSF
+1983-0002,Criciúma,Paulinho Cascavel,,,normal,RSSSF
+1983-0002,Criciúma,Paulinho Cascavel,,,normal,RSSSF
+1983-0002,Criciúma,Marquinhos,,,normal,RSSSF
+1983-0003,Marcílio Dias,Leleco,,,normal,RSSSF
+1983-0003,Marcílio Dias,Leleco,,,normal,RSSSF
+1983-0031,Internacional-SC,Toninho Caju,,,normal,RSSSF
+1983-0031,Internacional-SC,Toninho Caju,,,normal,RSSSF
+1983-0031,Internacional-SC,Bim,,,normal,RSSSF
+1983-0031,Chapecoense,Ademir,,,normal,RSSSF
+1983-0031,Chapecoense,Nunes,,,normal,RSSSF
+1983-0044,Rio do Sul,Branco,,,normal,RSSSF
+1983-0044,Rio do Sul,Branco,,,normal,RSSSF
+1983-0044,Rio do Sul,Jorge,,,normal,RSSSF
+1983-0044,Rio do Sul,Jorge,,,normal,RSSSF
+1983-0044,Rio do Sul,Baianinho,,,normal,RSSSF
+1983-0058,Blumenau,Pitico,,,normal,RSSSF
+1983-0058,Blumenau,Antônio Carlos,,,normal,RSSSF
+1983-0058,Blumenau,Antônio Carlos,,,normal,RSSSF
+1983-0062,Avaí,Zé Carlos,,,normal,RSSSF
+1983-0062,Avaí,Passos,,,normal,RSSSF
+1983-0062,Avaí,Passos,,,normal,RSSSF
+1983-0062,Avaí,Maurício,,,normal,RSSSF
+1983-0073,Joinville,João Renato,,,normal,RSSSF
+1983-0073,Joinville,João Paulo,,,normal,RSSSF
+1983-0073,Joinville,Nardela,,,normal,RSSSF
+1983-0073,Rio do Sul,Branco,,,normal,RSSSF
+1983-0073,Rio do Sul,Branco,,,normal,RSSSF
+1983-0080,Figueirense,Bugrão,,,normal,RSSSF
+1983-0080,Figueirense,Bugrão,,,normal,RSSSF
+1983-0080,Figueirense,Edison,,,normal,RSSSF
+1983-0080,Blumenau,Pitico,,,normal,RSSSF
+1983-0086,Blumenau,Osmari,,,normal,RSSSF
+1983-0086,Blumenau,Osmari,,,normal,RSSSF
+1983-0086,Blumenau,Antônio Carlos,,,normal,RSSSF
+1983-0086,Avaí,Flávio,,,normal,RSSSF
+1983-0086,Avaí,Amarildo,,,normal,RSSSF
+1983-0088,Joinville,João Paulo,40,,normal,RSSSF
+1983-0098,Internacional-SC,Zé Melo,,,normal,RSSSF
+1983-0098,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0098,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0098,Internacional-SC,Cidão,,,normal,RSSSF
+1983-0098,Joaçaba EC,Jorge,,,normal,RSSSF
+1983-0108,Carlos Renaux,Zeca,,,normal,RSSSF
+1983-0108,Carlos Renaux,Zeca,,,normal,RSSSF
+1983-0108,Carlos Renaux,Alencar,,,normal,RSSSF
+1983-0116,Carlos Renaux,Alencar,,,normal,RSSSF
+1983-0116,Carlos Renaux,Alencar,,,normal,RSSSF
+1983-0116,Paysandu-SC,Marcos,,,normal,RSSSF
+1983-0116,Paysandu-SC,Claudinho,,,normal,RSSSF
+1983-0117,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0117,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0117,Internacional-SC,Bim,,,normal,RSSSF
+1983-0117,Internacional-SC,Bugre,,,normal,RSSSF
+1983-0117,Chapecoense,Adãozinho,,,normal,RSSSF
+1983-0117,Chapecoense,Wilsinho,,,normal,RSSSF
+1983-0122,Internacional-SC,Vacaria,,,normal,RSSSF
+1983-0122,Internacional-SC,Toninho Caju,,,normal,RSSSF
+1983-0122,Avaí,Passos,,,normal,RSSSF
+1983-0122,Avaí,Passos,,,normal,RSSSF
+1983-0122,Avaí,Bizú,,,normal,RSSSF
+1983-0139,Internacional-SC,Vacaria,,,normal,RSSSF
+1983-0139,Internacional-SC,Vacaria,,,normal,RSSSF
+1983-0139,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0139,Internacional-SC,Toninho Caju,,,normal,RSSSF
+1983-0139,Avaí,Gilberto,,,normal,RSSSF
+1983-0139,Avaí,Flávio,,,normal,RSSSF
+1983-0145,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0145,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0145,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0145,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0145,Internacional-SC,Nestor,,,normal,RSSSF
+1983-0145,Joaçaba EC,Tinga,,,normal,RSSSF
+1983-0160,Joinville,Palmito,40,,normal,RSSSF
+1983-0160,Joinville,Palmito,82,,penalti,RSSSF
+1983-0162,Chapecoense,Linha,2,,normal,RSSSF
+1983-0162,Chapecoense,Itá,60,,normal,RSSSF
+1983-0162,Blumenau,Luizinho,75,,normal,RSSSF
+1983-0164,Figueirense,Albeneir,54,,normal,RSSSF
+1983-0165,Criciúma,Toninho,26,,normal,RSSSF
+1983-0165,Criciúma,Barbieri,78,,normal,RSSSF
+1983-0165,Rio do Sul,Jair,41,,normal,RSSSF
+1983-0185,Carlos Renaux,Zeca,,,normal,RSSSF
+1983-0185,Carlos Renaux,Zeca,,,normal,RSSSF
+1983-0185,Carlos Renaux,Borges,,,normal,RSSSF
+1983-0185,Carlos Renaux,Valmor,,,normal,RSSSF
+1983-0185,Figueirense,Vanusa,,,normal,RSSSF
+1983-0201,Figueirense,Albeneir,,,normal,RSSSF
+1983-0201,Figueirense,Albeneir,,,normal,RSSSF
+1983-0201,Figueirense,Vanusa,,,normal,RSSSF
+1983-0214,Avaí,Flávio,,,normal,RSSSF
+1983-0214,Avaí,Amarildo,,,normal,RSSSF
+1983-0214,Internacional-SC,Calada,,,normal,RSSSF
+1983-0214,Internacional-SC,Calada,,,normal,RSSSF
+1983-0218,Criciúma,Nei,,,normal,RSSSF
+1983-0218,Criciúma,Nei,,,normal,RSSSF
+1983-0223,Internacional-SC,Bugre,,,normal,RSSSF
+1983-0223,Internacional-SC,Bugre,,,normal,RSSSF
+1983-0224,Rio do Sul,Branco,,,normal,RSSSF
+1983-0224,Rio do Sul,Branco,,,normal,RSSSF
+1983-0230,Figueirense,Hamilton,,,normal,RSSSF
+1983-0230,Figueirense,Hamilton,,,normal,RSSSF
+1983-0230,Figueirense,Albeneir,,,normal,RSSSF
+1983-0230,Figueirense,Nelson,,,contra,RSSSF
+1983-0241,Carlos Renaux,Ricardo Reis,,,normal,RSSSF
+1983-0241,Carlos Renaux,Alencar,,,normal,RSSSF
+1983-0241,Carlos Renaux,Alencar,,,normal,RSSSF
+1983-0242,Marcílio Dias,Antoninho,,,normal,RSSSF
+1983-0242,Marcílio Dias,Antoninho,,,normal,RSSSF
+1983-0242,Marcílio Dias,Veiga,,,normal,RSSSF
+1983-0242,Marcílio Dias,Veiga,,,normal,RSSSF
+1983-0242,Paysandu-SC,Milton,,,normal,RSSSF
+1983-0251,Rio do Sul,Branco,,,normal,RSSSF
+1983-0251,Rio do Sul,Branco,,,normal,RSSSF
+1983-0251,Rio do Sul,Baianinho,,,normal,RSSSF
+1983-0251,Blumenau,Ribamar,,,normal,RSSSF
+1983-0251,Blumenau,Ribamar,,,normal,RSSSF
+1983-0251,Blumenau,Ribamar,,,normal,RSSSF
+1983-0251,Blumenau,Pitico,,,normal,RSSSF
+1983-0257,Chapecoense,Anselmo,,,normal,RSSSF
+1983-0257,Chapecoense,Linha,,,normal,RSSSF
+1983-0257,Chapecoense,Linha,,,normal,RSSSF
+1983-0257,Chapecoense,Elpídio,,,normal,RSSSF
+1983-0257,Chapecoense,Serrano,,,normal,RSSSF
+1983-0257,Chapecoense,Adãozinho,,,normal,RSSSF
+1983-0262,Internacional-SC,Zé Melo,,,normal,RSSSF
+1983-0262,Internacional-SC,Zé Melo,,,normal,RSSSF
+1983-0276,Avaí,Décio Antônio,,,normal,RSSSF
+1983-0276,Avaí,Décio Antônio,,,normal,RSSSF
+1983-0276,Criciúma,Barbieri,,,normal,RSSSF
+1983-0277,Figueirense,Albeneir,,,normal,RSSSF
+1983-0277,Figueirense,Albeneir,,,normal,RSSSF
+1983-0287,Figueirense,Mica,,,normal,RSSSF
+1983-0287,Figueirense,Albeneir,,,normal,RSSSF
+1983-0287,Figueirense,Albeneir,,,normal,RSSSF
+1983-0287,Figueirense,Bugrão,,,normal,RSSSF
+1983-0287,Chapecoense,Elpídio,,,normal,RSSSF
+1983-0291,Figueirense,Albeneir,,,normal,RSSSF
+1983-0291,Figueirense,Albeneir,,,normal,RSSSF
+1983-0291,Criciúma,Barbieri,,,normal,RSSSF
+1983-0298,Avaí,Décio Antônio,,,normal,RSSSF
+1983-0298,Avaí,Décio Antônio,,,normal,RSSSF
+1983-0298,Joinville,João Carlos,,,normal,RSSSF
+1983-0298,Joinville,João Carlos,,,normal,RSSSF
+1983-0298,Joinville,Wagner,,,normal,RSSSF
+1983-0298,Joinville,Ademir,,,normal,RSSSF
+1983-0300,Avaí,Assis,,,normal,RSSSF
+1983-0300,Avaí,Bizú,,,normal,RSSSF
+1983-0300,Avaí,Bizú,,,normal,RSSSF
+1983-0300,Avaí,Décio Antônio,,,normal,RSSSF
+1984-0040,Avaí,Branco,25,,normal,RSSSF
+1984-0040,Avaí,Branco,52,,normal,RSSSF
+1984-0040,Avaí,Lima,37,,penalti,RSSSF
+1984-0040,Avaí,Toninho,70,,normal,RSSSF
+1984-0040,Avaí,Toninho,82,,normal,RSSSF
+1984-0040,Carlos Renaux,Britinho,89,,normal,RSSSF
+1984-0130,Joinville,Nardela,13,,normal,RSSSF
+1984-0210,Figueirense,Aírton,38,,normal,RSSSF
+1984-0210,Figueirense,Albeneir,41,,normal,RSSSF
+1984-0211,Blumenau,Piter,19,,normal,RSSSF
+1984-0211,Joinville,Paulinho Cascavel,48,,normal,RSSSF
+1984-0212,Joinville,João Carlos,47,,normal,RSSSF
+1984-0212,Joinville,Laércio,54,,normal,RSSSF
+1984-0212,Joinville,Silvinho,75,,normal,RSSSF
+1984-0212,Blumenau,Manuel,45,,normal,RSSSF
 1988-0091,Brusque,Feb,24,,normal,RSSSF
 1988-0091,Brusque,Feb,988,,normal,RSSSF
 1988-0091,Brusque,Feb,2,,normal,RSSSF
@@ -676,6 +1301,136 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1988-0131,Joinville,May,1,,normal,RSSSF
 1988-0131,Joinville,May,988,,normal,RSSSF
 1988-0131,Joinville,May,5,,normal,RSSSF
+1989-0055,Araranguá,Zé Guimarães,,,normal,RSSSF
+1989-0055,Araranguá,Zé Guimarães,,,normal,RSSSF
+1989-0055,Criciúma,Edevilson,,,normal,RSSSF
+1989-0066,Marcílio Dias,Rogério Uberaba,,,normal,RSSSF
+1989-0085,Criciúma,Vilmar,,,normal,RSSSF
+1989-0085,Criciúma,Vilmar,,,normal,RSSSF
+1989-0085,Blumenau,Cid,,,normal,RSSSF
+1989-0115,Criciúma,Grizzo,,,normal,RSSSF
+1989-0115,Criciúma,Grizzo,,,normal,RSSSF
+1989-0115,Chapecoense,Miltão,,,normal,RSSSF
+1989-0133,Avaí,Rached,,,normal,RSSSF
+1989-0133,Avaí,Rached,,,normal,RSSSF
+1989-0133,Avaí,Toninho Cajuru,,,normal,RSSSF
+1989-0133,Criciúma,Adilson Heleno,,,normal,RSSSF
+1989-0133,Criciúma,Adilson Heleno,,,normal,RSSSF
+1989-0137,Joinville,Nardela,48,,normal,RSSSF
+1989-0189,Próspera,Caio,,,normal,RSSSF
+1989-0189,Próspera,Paulo,,,normal,RSSSF
+1989-0189,Criciúma,Jorge Veras,,,normal,RSSSF
+1989-0189,Criciúma,Jorge Veras,,,normal,RSSSF
+1989-0211,Figueirense,Ademar,,,normal,RSSSF
+1989-0211,Figueirense,Zé Humberto,,,normal,RSSSF
+1989-0211,Figueirense,Paulinho,,,normal,RSSSF
+1989-0211,Figueirense,Paulinho,,,normal,RSSSF
+1989-0223,Figueirense,Kraemer,,,normal,RSSSF
+1989-0223,Figueirense,Kraemer,,,normal,RSSSF
+1989-0236,Chapecoense,Milton,51,,normal,RSSSF
+1989-0237,Avaí,Falcão,49,,normal,RSSSF
+1989-0253,Joinville,Pingo,26,,normal,RSSSF
+1989-0253,Joinville,Nardela,56,,normal,RSSSF
+1989-0254,Criciúma,Wilson,,,normal,RSSSF
+1989-0254,Criciúma,Evandro,,,normal,RSSSF
+1989-0254,Criciúma,Soares,,,normal,RSSSF
+1989-0254,Criciúma,Soares,,,normal,RSSSF
+1990-0006,Criciúma,Soares,,,normal,RSSSF
+1990-0006,Criciúma,Soares,,,normal,RSSSF
+1990-0006,Hercílio Luz,René,,,normal,RSSSF
+1990-0040,Joinville,Nardela,,,normal,RSSSF
+1990-0040,Joinville,Nardela,,,normal,RSSSF
+1990-0040,Criciúma,Soares,,,normal,RSSSF
+1990-0040,Criciúma,Evandro,,,normal,RSSSF
+1990-0040,Criciúma,Adílson Gomes,,,normal,RSSSF
+1990-0043,Hercílio Luz,Ernani,,,normal,RSSSF
+1990-0043,Hercílio Luz,Ernani,,,normal,RSSSF
+1990-0048,Figueirense,Weber,,,normal,RSSSF
+1990-0048,Figueirense,Weber,,,normal,RSSSF
+1990-0052,Chapecoense,Ludo,,,normal,RSSSF
+1990-0052,Chapecoense,Ludo,,,normal,RSSSF
+1990-0052,Chapecoense,Chicão,,,normal,RSSSF
+1990-0052,Chapecoense,Miltão,,,normal,RSSSF
+1990-0052,Caçadorense,Adenir,,,normal,RSSSF
+1990-0058,Caçadorense,Altair,,,normal,RSSSF
+1990-0058,Caçadorense,Rudinei,,,normal,RSSSF
+1990-0058,Caçadorense,Zeca,,,normal,RSSSF
+1990-0058,Caçadorense,Zeca,,,normal,RSSSF
+1990-0058,Criciúma,Soares,,,normal,RSSSF
+1990-0062,Criciúma,Grizzo,,,normal,RSSSF
+1990-0062,Criciúma,Grizzo,,,normal,RSSSF
+1990-0070,Chapecoense,Ludo,,,normal,RSSSF
+1990-0070,Chapecoense,Ludo,,,normal,RSSSF
+1990-0070,Chapecoense,Chicão,,,normal,RSSSF
+1990-0070,Chapecoense,Sérgio Oliveira,,,normal,RSSSF
+1990-0070,Blumenau,Daniel Frasson,,,normal,RSSSF
+1990-0092,Marcílio Dias,Jair,,,normal,RSSSF
+1990-0092,Marcílio Dias,Jair,,,normal,RSSSF
+1990-0092,Blumenau,Celso Luiz,,,normal,RSSSF
+1990-0093,Joinville,Sidnei,,,normal,RSSSF
+1990-0093,Joinville,Gilberto,,,normal,RSSSF
+1990-0093,Joinville,Julinho,,,normal,RSSSF
+1990-0093,Joinville,Julinho,,,normal,RSSSF
+1990-0093,Joinville,Nardela,,,normal,RSSSF
+1990-0093,Joinville,Vandick,,,normal,RSSSF
+1990-0111,Avaí,Sandro,,,normal,RSSSF
+1990-0111,Avaí,Sandro,,,normal,RSSSF
+1990-0112,Criciúma,Jairo,,,normal,RSSSF
+1990-0112,Criciúma,Jairo,,,normal,RSSSF
+1990-0112,Criciúma,Alaércio,,,normal,RSSSF
+1990-0112,Criciúma,Grizzo,,,normal,RSSSF
+1990-0135,Criciúma,Grizzo,,,normal,RSSSF
+1990-0135,Criciúma,Grizzo,,,normal,RSSSF
+1990-0135,Criciúma,Evandro,,,normal,RSSSF
+1990-0138,Araranguá,Jorge Luiz,,,normal,RSSSF
+1990-0138,Araranguá,Jorge Luiz,,,normal,RSSSF
+1990-0138,Araranguá,Itamar Gaúcho,,,normal,RSSSF
+1990-0138,Araranguá,Pereira,,,normal,RSSSF
+1990-0145,Blumenau,Nina,,,normal,RSSSF
+1990-0145,Blumenau,Nina,,,normal,RSSSF
+1990-0145,Blumenau,Walbert,,,normal,RSSSF
+1990-0145,Blumenau,André Luís,,,normal,RSSSF
+1990-0145,Araranguá,Pereira,,,normal,RSSSF
+1990-0149,Chapecoense,Sérgio Oliveira,,,normal,RSSSF
+1990-0149,Chapecoense,Sérgio Oliveira,,,normal,RSSSF
+1990-0149,Joinville,Nardela,,,normal,RSSSF
+1990-0149,Joinville,Gílson,,,normal,RSSSF
+1990-0152,Joinville,Vandick,,,normal,RSSSF
+1990-0152,Joinville,Vandick,,,normal,RSSSF
+1990-0152,Joinville,Gílson,,,normal,RSSSF
+1990-0153,Criciúma,Soares,,,normal,RSSSF
+1990-0153,Criciúma,Soares,,,normal,RSSSF
+1990-0153,Criciúma,Adílson Gomes,,,normal,RSSSF
+1990-0158,Chapecoense,Palmito,,,normal,RSSSF
+1990-0158,Chapecoense,Palmito,,,normal,RSSSF
+1990-0158,Araranguá,Pereira,,,normal,RSSSF
+1990-0168,Avaí,Sandro,,,normal,RSSSF
+1990-0168,Hercílio Luz,René,,,normal,RSSSF
+1990-0168,Hercílio Luz,René,,,normal,RSSSF
+1990-0172,Hercílio Luz,Zé Roberto,,,normal,RSSSF
+1990-0172,Hercílio Luz,Zé Roberto,,,normal,RSSSF
+1990-0172,Hercílio Luz,Katinha,,,normal,RSSSF
+1990-0177,Marcílio Dias,Jair,,,normal,RSSSF
+1990-0177,Marcílio Dias,Jair,,,normal,RSSSF
+1990-0177,Marcílio Dias,Toninho,,,normal,RSSSF
+1990-0177,Hercílio Luz,Zé Roberto,,,normal,RSSSF
+1990-0183,Hercílio Luz,William,,,normal,RSSSF
+1990-0183,Avaí,Edson Borges,,,normal,RSSSF
+1990-0183,Avaí,Edson Borges,,,normal,RSSSF
+1990-0183,Avaí,Sandro,,,normal,RSSSF
+1990-0183,Avaí,Sandro,,,normal,RSSSF
+1990-0184,Caçadorense,Zeca,,,normal,RSSSF
+1990-0184,Caçadorense,Zeca,,,normal,RSSSF
+1990-0184,Caçadorense,Rodnei,,,normal,RSSSF
+1990-0184,Ferroviário-SC,Altair,,,normal,RSSSF
+1990-0195,Joinville,Raul,,,normal,RSSSF
+1990-0195,Joinville,Raul,,,normal,RSSSF
+1990-0195,Joinville,Joel,,,normal,RSSSF
+1990-0195,Joinville,Vandick,,,normal,RSSSF
+1990-0202,Joinville,Gílson,,,normal,RSSSF
+1990-0202,Joinville,Nardela,,,normal,RSSSF
+1990-0202,Joinville,Sidnei,,,normal,RSSSF
+1990-0202,Joinville,Sidnei,,,normal,RSSSF
 1998-0058,Brusque,Jairo,,,normal,RSSSF
 1998-0058,Brusque,Viton,,,normal,RSSSF
 2003-0001,Joinville,Leonardo,38,,normal,RSSSF

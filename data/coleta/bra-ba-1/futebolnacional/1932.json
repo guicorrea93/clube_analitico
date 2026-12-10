@@ -1,0 +1,412 @@
+{
+ "jogos_registrados": "50",
+ "jogos_com_resultado": "50",
+ "gols": "265",
+ "completude": "58.50",
+ "campeao": "Ypiranga",
+ "artilheiro": "Nezinho (Democrata) 11 gols",
+ "observacoes": "O campeonato foi interrompido no início do 2º Turno e as partidas restantes foram canceladas. A classificação final oficial computou apenas os jogos disputados.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1932-04-17",
+   "mandante": "Antárctica",
+   "placar": "4-0",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-04-24",
+   "mandante": "São Cristóvão Auto",
+   "placar": "4-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-05-15",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-05-22",
+   "mandante": "Democrata",
+   "placar": "3-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-05-29",
+   "mandante": "Ypiranga",
+   "placar": "4-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-05-29",
+   "mandante": "Energia Circular",
+   "placar": "8-0",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-05-29",
+   "mandante": "Botafogo",
+   "placar": "4-3",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-05-29",
+   "mandante": "São Cristóvão Auto",
+   "placar": "3-1",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-12",
+   "mandante": "Victoria",
+   "placar": "3-2",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-16",
+   "mandante": "Bahia",
+   "placar": "5-2",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-19",
+   "mandante": "Ypiranga",
+   "placar": "11-0",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-26",
+   "mandante": "Botafogo",
+   "placar": "4-3",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-29",
+   "mandante": "Victoria",
+   "placar": "2-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-29",
+   "mandante": "Ypiranga",
+   "placar": "7-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-06-29",
+   "mandante": "Democrata",
+   "placar": "3-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-10",
+   "mandante": "Energia Circular",
+   "placar": "3-1",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-14",
+   "mandante": "São Cristóvão Auto",
+   "placar": "5-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-17",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-21",
+   "mandante": "Victoria",
+   "placar": "4-4",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-24",
+   "mandante": "Bahia",
+   "placar": "5-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-28",
+   "mandante": "Ypiranga",
+   "placar": "7-2",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-31",
+   "mandante": "Energia Circular",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-31",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-07-31",
+   "mandante": "São Cristóvão Auto",
+   "placar": "3-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-11",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-14",
+   "mandante": "Victoria",
+   "placar": "3-2",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-18",
+   "mandante": "Botafogo",
+   "placar": "7-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-21",
+   "mandante": "Democrata",
+   "placar": "4-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-25",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-28",
+   "mandante": "Fluminense(S)",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-28",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-28",
+   "mandante": "Victoria",
+   "placar": "8-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-08-28",
+   "mandante": "São Cristóvão Auto",
+   "placar": "1-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-11",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-15",
+   "mandante": "Fluminense(S)",
+   "placar": "1-1",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-18",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-22",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-25",
+   "mandante": "Democrata",
+   "placar": "4-2",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-28",
+   "mandante": "Fluminense(S)",
+   "placar": "3-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-28",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-28",
+   "mandante": "Democrata",
+   "placar": "7-0",
+   "visitante": "Antárctica",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-09-28",
+   "mandante": "Ypiranga",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-10-13",
+   "mandante": "Fluminense(S)",
+   "placar": "7-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-10-20",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-10-23",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-11-27",
+   "mandante": "Fluminense(S)",
+   "placar": "3-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-11-27",
+   "mandante": "Ypiranga",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-12-11",
+   "mandante": "Fluminense(S)",
+   "placar": "5-3",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-12-18",
+   "mandante": "Democrata",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1932-12-21",
+   "mandante": "Victoria",
+   "placar": "2-2",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AD9238F2CE672D31C5E8D89F805B9CC1&lang=pt-br"
+}

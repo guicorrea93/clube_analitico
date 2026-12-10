@@ -9,7 +9,8 @@ INTRO = [
     "campeonato oficial (o da liga rival, a LSB, ninguém reconhece). Títulos divididos: 1938 (o cisma; Bahia e Botafogo) e",
     "1999 (Bahia e Vitória). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.",
     "",
-    "**Fontes:** RSSSF Brasil (`tablesae/ba{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
+    "**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1922-1935, 1961-1963, 1969, 1970 e 1991, no lugar da página da "
+    "RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesae/ba{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
     "edição e o código de cada clube; jogos a partir de 1999); Wikipédia em português (artigo \"Campeonato Baiano de Futebol",
     "Masculino\": campeão e vice de cada ano, segunda fonte).",
     "",

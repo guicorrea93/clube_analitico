@@ -10,7 +10,8 @@ INTRO = [
     "Goiânia de 1940 e 1943 e o \"Campeonato Estadual de Goiás\" amador, que a FGF não reconhece. Edições sem página da RSSSF",
     "e sem jogos no ogol entram só com campeão e vice.",
     "",
-    "**Fontes:** RSSSF Brasil (`tablesfq/go{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
+    "**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1945 e 1995, no lugar da página da "
+    "RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesfq/go{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
     "edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo \"Campeonato Goiano de",
     "Futebol Masculino\": campeão e vice de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`gotops.htm`).",
     "",

@@ -1,0 +1,1756 @@
+{
+ "jogos_registrados": "218",
+ "jogos_com_resultado": "214",
+ "gols": "762",
+ "completude": "58.11",
+ "campeao": "Internacional",
+ "artilheiro": "Idézio (Metropol) 24 gols",
+ "observacoes": "Zonas: 1ª Zona: Capital: Figueirense (campeão) e Avaí classificados 2ª Zona: Sul: Metropol (campeão), Comerciário (2º) e Hercílio Luz (3º) classificados 3ª Zona: Norte: Marcílio DIas, Olímpico e Caxias classificados 4ª Zona: Planalto: Internacional e Santa Cruz classificados 5ª Zona: Oeste: Perdigão e Comercial classificados Pesquisa: Marcos Lacerda Queiroz, Lisandro Pavan Fontes (parcial): Jornal \"O Estado\" de Florianópolis, 1965, Livro \"Histórias que a Bola esqueceu - a trajetória do E.C.Metropol\" de José da Silva Junior, Livro \"Show de Bola - A História do Futebol em Joinville e Santa Catarina\" de Edson dos Santos",
+ "jogos": [
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-29",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Guatá",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-30",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-30",
+   "mandante": "Tamandaré",
+   "placar": "1-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-30",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-30",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-30",
+   "mandante": "Palmeiras",
+   "placar": "5-0",
+   "visitante": "Atlético(SF)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-05-30",
+   "mandante": "Almirante Barroso",
+   "placar": "5-1",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-03",
+   "mandante": "Nacional",
+   "placar": "0-4",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "São Paulo",
+   "placar": "2-0",
+   "visitante": "Atlético Catarinense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Figueirense",
+   "placar": "3-2",
+   "visitante": "Guarany(F)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Imbituba AC",
+   "placar": "1-2",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "Guatá",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Urussanga",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Atlético Mineiro",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Atlético(SF)",
+   "placar": "3-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Baependi",
+   "placar": "3-3",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Vasco da Gama(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Santa Cruz(C)",
+   "placar": "4-2",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-06",
+   "mandante": "Nevada",
+   "placar": "3-2",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-09",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-13",
+   "mandante": "Paula Ramos",
+   "placar": "3-3",
+   "visitante": "São Paulo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-13",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Tamandaré",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Figueirense",
+   "placar": "5-0",
+   "visitante": "Atlético Catarinense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Guarany(F)",
+   "placar": "2-2",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Comerciário",
+   "placar": "0-4",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Itaúna",
+   "placar": "1-1",
+   "visitante": "Atlético Mineiro",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Imbituba AC",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Baependi",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Carlos Renaux",
+   "placar": "3-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Atlético(SF)",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Vasco da Gama(C)",
+   "placar": "1-1",
+   "visitante": "Nevada",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-14",
+   "mandante": "Guarany(L)",
+   "placar": "0-1",
+   "visitante": "Santa Cruz(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-17",
+   "mandante": "Hercílio Luz",
+   "placar": "2-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-19",
+   "mandante": "Avaí",
+   "placar": "9-0",
+   "visitante": "São Paulo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-19",
+   "mandante": "Guarany(F)",
+   "placar": "8-0",
+   "visitante": "Tamandaré",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-20",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Urussanga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-22",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-22",
+   "mandante": "Atlético Catarinense",
+   "placar": "4-2",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-23",
+   "mandante": "Itaúna",
+   "placar": "0-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-25",
+   "mandante": "Postal Telegráfico",
+   "placar": "4-3",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-25",
+   "mandante": "Guarany(F)",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-27",
+   "mandante": "Atlético Catarinense",
+   "placar": "4-1",
+   "visitante": "Tamandaré",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-06-27",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-01",
+   "mandante": "Ferroviário",
+   "placar": "1-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-02",
+   "mandante": "Avaí",
+   "placar": "6-3",
+   "visitante": "Atlético Catarinense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-02",
+   "mandante": "Postal Telegráfico",
+   "placar": "2-1",
+   "visitante": "São Paulo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-04",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-04",
+   "mandante": "Imbituba AC",
+   "placar": "3-5",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-09",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Tamandaré",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-09",
+   "mandante": "Paula Ramos",
+   "placar": "1-1",
+   "visitante": "Guarany(F)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-11",
+   "mandante": "Tamandaré",
+   "placar": "4-2",
+   "visitante": "São Paulo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-11",
+   "mandante": "Figueirense",
+   "placar": "3-3",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-11",
+   "mandante": "Guatá",
+   "placar": "0-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-13",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Guarany(F)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-13",
+   "mandante": "Paula Ramos",
+   "placar": "1-0",
+   "visitante": "Atlético Catarinense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-14",
+   "mandante": "Metropol",
+   "placar": "7-0",
+   "visitante": "Nacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-18",
+   "mandante": "Atlético Mineiro",
+   "placar": "0-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-21",
+   "mandante": "Postal Telegráfico",
+   "placar": "0-0",
+   "visitante": "Tamandaré",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-21",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-24",
+   "mandante": "Atlético Catarinense",
+   "placar": "2-1",
+   "visitante": "Guarany(F)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-24",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-25",
+   "mandante": "Metropol",
+   "placar": "2-3",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-07-29",
+   "mandante": "Atlético Operário",
+   "placar": "1-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Atlético Mineiro",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Dúvida] [3-1?]"
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Imbituba AC",
+   "placar": "5-0",
+   "visitante": "Nacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Itaúna",
+   "placar": "3-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "América",
+   "placar": "5-0",
+   "visitante": "Atlético(SF)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Tupy(J)",
+   "placar": "3-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Almirante Barroso",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Guarani(B)",
+   "placar": "3-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Paysandu",
+   "placar": "5-0",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Vasco da Gama(C)",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Peri Ferroviário",
+   "placar": "1-1",
+   "visitante": "Santa Cruz(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Guarany(L)",
+   "placar": "5-0",
+   "visitante": "Nevada",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-08",
+   "mandante": "Urussanga",
+   "placar": "1-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-08-14",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Itaúna",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-09-12",
+   "mandante": "Comerciário",
+   "placar": "2-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-09-16",
+   "mandante": "Metropol",
+   "placar": "7-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 1ª Fase",
+   "data": "1965-09-19",
+   "mandante": "Metropol",
+   "placar": "5-0",
+   "visitante": "Imbituba AC",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Carlos Renaux",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético(SF)",
+   "placar": "0-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Vasco da Gama(C)",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cruzeiro",
+   "placar": "10-2",
+   "visitante": "Hervalense",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Atlético(C)",
+   "placar": "2-0",
+   "visitante": "Guaycurus",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-07-30",
+   "mandante": "Figueirense",
+   "placar": "7-0",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-01",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-03",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-04",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-08",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-11",
+   "mandante": "Postal Telegráfico",
+   "placar": "2-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-15",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-15",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-24",
+   "mandante": "Avaí",
+   "placar": "5-2",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-24",
+   "mandante": "Figueirense",
+   "placar": "5-1",
+   "visitante": "Paula Ramos",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-29",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Regional - 2ª Fase",
+   "data": "1965-08-29",
+   "mandante": "Paula Ramos",
+   "placar": "-",
+   "visitante": "Postal Telegráfico",
+   "nota": "[Dúvida] [Talvez esta pardida tenha sido cancelada]"
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-26",
+   "mandante": "Comerciário",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-26",
+   "mandante": "Olímpico",
+   "placar": "4-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-26",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-26",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-30",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-30",
+   "mandante": "Caxias",
+   "placar": "5-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-30",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-09-30",
+   "mandante": "Hercílio Luz",
+   "placar": "3-2",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-10",
+   "mandante": "Olímpico",
+   "placar": "1-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-10",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-10",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-10",
+   "mandante": "Comerciário",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-10",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-10",
+   "mandante": "Perdigão",
+   "placar": "6-0",
+   "visitante": "Santa Cruz(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-17",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-17",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-17",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-17",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-17",
+   "mandante": "Santa Cruz(C)",
+   "placar": "5-1",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-17",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-24",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-24",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-24",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-24",
+   "mandante": "Santa Cruz(C)",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-24",
+   "mandante": "Perdigão",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-31",
+   "mandante": "Comerciário",
+   "placar": "4-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-31",
+   "mandante": "Olímpico",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-31",
+   "mandante": "Avaí",
+   "placar": "1-4",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-31",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-31",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-10-31",
+   "mandante": "Santa Cruz(C)",
+   "placar": "-",
+   "visitante": "Perdigão",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-07",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-07",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-07",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-07",
+   "mandante": "Metropol",
+   "placar": "4-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-07",
+   "mandante": "Comercial",
+   "placar": "3-2",
+   "visitante": "Santa Cruz(C)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-07",
+   "mandante": "Perdigão",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-12",
+   "mandante": "Caxias",
+   "placar": "5-2",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-12",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-12",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-12",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-12",
+   "mandante": "Comercial",
+   "placar": "-",
+   "visitante": "Perdigão",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-14",
+   "mandante": "Internacional",
+   "placar": "-",
+   "visitante": "Santa Cruz(C)",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-18",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-18",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-18",
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": "[Dúvida] [1-0? 0-0?]"
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-18",
+   "mandante": "Comerciário",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-21",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-21",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-21",
+   "mandante": "Hercílio Luz",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-21",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-28",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-28",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-28",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-11-28",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-05",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-05",
+   "mandante": "Hercílio Luz",
+   "placar": "2-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-05",
+   "mandante": "Avaí",
+   "placar": "4-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-05",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-08",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-08",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-08",
+   "mandante": "Metropol",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-08",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-12",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-12",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-12",
+   "mandante": "Hercílio Luz",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase",
+   "data": "1965-12-12",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-12",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-12",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-17",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-17",
+   "mandante": "Caxias",
+   "placar": "6-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-21",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-21",
+   "mandante": "Caxias",
+   "placar": "4-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-23",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-23",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-26",
+   "mandante": "Olímpico",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-26",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-31",
+   "mandante": "Olímpico",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 1ª Fase - Desempate",
+   "data": "1966-01-31",
+   "mandante": "Marcílio Dias",
+   "placar": "5-3",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-06",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-06",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-06",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-09",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-09",
+   "mandante": "Perdigão",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-09",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-12",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-13",
+   "mandante": "Perdigão",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-13",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-16",
+   "mandante": "Metropol",
+   "placar": "9-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-16",
+   "mandante": "Internacional",
+   "placar": "3-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-16",
+   "mandante": "Caxias",
+   "placar": "4-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-27",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-27",
+   "mandante": "Metropol",
+   "placar": "5-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-02-27",
+   "mandante": "Marcílio Dias",
+   "placar": "3-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-06",
+   "mandante": "Perdigão",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-06",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-06",
+   "mandante": "Metropol",
+   "placar": "7-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-12",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-12",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-12",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-16",
+   "mandante": "Metropol",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-16",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-16",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-20",
+   "mandante": "Perdigão",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-20",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-20",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-27",
+   "mandante": "Perdigão",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-27",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": "[Anacleto (2) | Nenê] [Internacional campeão]"
+  },
+  {
+   "fase": "Fase Estadual - 2ª Fase - Hexagonal Final",
+   "data": "1966-03-27",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=E7CD2FF17DE61B7DCE78FE653FAD79BB&lang=pt-br"
+}

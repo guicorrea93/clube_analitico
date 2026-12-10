@@ -1,0 +1,740 @@
+{
+ "jogos_registrados": "91",
+ "jogos_com_resultado": "91",
+ "gols": "286",
+ "completude": "56.09",
+ "campeao": "Sport",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Santa Cruz",
+   "placar": "10-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Sport",
+   "placar": "5-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-16",
+   "mandante": "Náutico",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-19",
+   "mandante": "Náutico",
+   "placar": "5-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-19",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Paulistano",
+   "placar": "2-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-23",
+   "mandante": "Central",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-23",
+   "mandante": "AD Vitória",
+   "placar": "2-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Paulistano",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Estudantes",
+   "placar": "2-3",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Santo Amaro",
+   "placar": "2-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Náutico",
+   "placar": "5-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Íbis",
+   "placar": "0-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Santo Amaro",
+   "placar": "1-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Central",
+   "placar": "3-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "AD Vitória",
+   "placar": "3-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Estudantes",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-16",
+   "mandante": "Sport",
+   "placar": "8-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-16",
+   "mandante": "Santa Cruz",
+   "placar": "8-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-20",
+   "mandante": "Santa Cruz",
+   "placar": "1-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-20",
+   "mandante": "Náutico",
+   "placar": "5-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-21",
+   "mandante": "Paulistano",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Semifinal",
+   "data": "1991-07-24",
+   "mandante": "AD Vitória",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Semifinal",
+   "data": "1991-07-24",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Final",
+   "data": "1991-07-28",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-07-31",
+   "mandante": "Náutico",
+   "placar": "11-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-07-31",
+   "mandante": "Sport",
+   "placar": "7-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-04",
+   "mandante": "Sport",
+   "placar": "7-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-04",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-04",
+   "mandante": "Paulistano",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-11",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-11",
+   "mandante": "Estudantes",
+   "placar": "1-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-11",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-18",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-18",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-25",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-25",
+   "mandante": "Santa Cruz",
+   "placar": "5-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-25",
+   "mandante": "AD Vitória",
+   "placar": "3-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-28",
+   "mandante": "Estudantes",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-08-28",
+   "mandante": "Santa Cruz",
+   "placar": "0-2",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-09-01",
+   "mandante": "Central",
+   "placar": "0-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-09-01",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1991-09-01",
+   "mandante": "Sport",
+   "placar": "6-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase - Semifinal",
+   "data": "1991-09-04",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase - Semifinal",
+   "data": "1991-09-04",
+   "mandante": "AD Vitória",
+   "placar": "0-4",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase - Final",
+   "data": "1991-09-08",
+   "mandante": "Sport",
+   "placar": "3-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Santa Cruz",
+   "placar": "5-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-18",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-22",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-22",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-29",
+   "mandante": "AD Vitória",
+   "placar": "0-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-09-29",
+   "mandante": "Sport",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-02",
+   "mandante": "Náutico",
+   "placar": "0-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-02",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-02",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-06",
+   "mandante": "Santa Cruz",
+   "placar": "5-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-06",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-13",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-13",
+   "mandante": "Paulistano",
+   "placar": "2-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-13",
+   "mandante": "Náutico",
+   "placar": "4-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-20",
+   "mandante": "Náutico",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-10-20",
+   "mandante": "AD Vitória",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-10-27",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-10-27",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-10-27",
+   "mandante": "Sport",
+   "placar": "8-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-10-30",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-10-30",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-10-30",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-03",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-03",
+   "mandante": "AD Vitória",
+   "placar": "2-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-17",
+   "mandante": "Sport",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-17",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-20",
+   "mandante": "Náutico",
+   "placar": "3-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-20",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-20",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-24",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1991-11-24",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase - Extra",
+   "data": "1991-12-01",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-08",
+   "mandante": "Náutico",
+   "placar": "3-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-15",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Náutico",
+   "nota": "[Sport campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3B0381C7AADAA9E9D2B9CA87FDD15F78&lang=pt-br"
+}

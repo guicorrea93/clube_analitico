@@ -1,0 +1,268 @@
+{
+ "jogos_registrados": "74",
+ "jogos_com_resultado": "32",
+ "gols": "78",
+ "completude": "33.75",
+ "campeao": "Bahia",
+ "artilheiro": "Alencar (Bahia) 14 gols",
+ "observacoes": "Bahia campeão e Botafogo vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1961-08-13",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-08-13",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": "[Didico, Alencar]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-10-08",
+   "mandante": "São Cristóvão",
+   "placar": "0-5",
+   "visitante": "Bahia",
+   "nota": "[Agnaldo (2), Marito, Pinguela, Matos]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-10-15",
+   "mandante": "São Cristóvão",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-11-01",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Bahia",
+   "nota": "[Marito (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-11-19",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-11-26",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-06",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Guarany",
+   "nota": "[Mário, Biriba, Florisvaldo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-06",
+   "mandante": "Leônico",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-10",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": "[Mário]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-10",
+   "mandante": "Guarany",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-17",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-17",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-31",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "nota": "[Alencar (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1961-12-31",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-01-21",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-01-28",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-02-04",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "Galícia",
+   "nota": "[Agnaldo, Alencar, Vadu, Biriba, Vicente]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-02-04",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Guarany",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-02-21",
+   "mandante": "São Cristóvão",
+   "placar": "1-4",
+   "visitante": "Bahia",
+   "nota": "[Vicente, Agnaldo, Matos, Didico]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-03-18",
+   "mandante": "Guarany",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": "[Agnaldo, Alencar]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-03-18",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-04-22",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": "[Alencar (2)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-04-22",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-04-29",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Leônico",
+   "nota": "[Didico (2), Alencar]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-04-29",
+   "mandante": "Galícia",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-05-06",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "Fluminense",
+   "nota": "[Alencar (3), Agnaldo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-05-13",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-05-20",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Didico]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-05-20",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1962-05-27",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1962-06-03",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": "[Alencar]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EEFAAC61344EDBCA0AA0B06C587BB463&lang=pt-br"
+}

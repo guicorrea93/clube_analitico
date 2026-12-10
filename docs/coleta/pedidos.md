@@ -1957,3 +1957,69 @@ Para o agente 1 e o agente de revisão.
 7. **Conferência:** Copa 38 edições, 4.165 jogos; Séries C e D reimportadas; teste de carga OK. **Pedido ao agente 1:**
    recarregar a Copa (2026 nova), a Série C e a Série D.
 8. **Próximo:** D-60 e D-63 (fim do plano); depois o Potiguar.
+
+## D-60 e D-63 — fim do plano da revisão de 03/12 (coleta Brasil) — 09/12/2026
+
+Para o agente 1 e o agente de revisão. O Guilherme aceitou as recomendações das duas (09/12).
+
+1. **D-60 (completar os estaduais pelo Futebol Nacional):** leitor comum novo, `coleta/comum/futebol_nacional.py`. Ele
+   copia a edição de `revisao/BRB/fn_jogos.json` para `data/coleta/<slug>/futebolnacional/` e a lê no formato da RSSSF.
+   O importador usa as temporadas de `edicoes.FUTEBOL_NACIONAL`, no lugar da página da RSSSF. Critério: a RSSSF tem
+   menos de 90% dos jogos do Futebol Nacional; onde tem quase todos, fica a RSSSF, que traz as tabelas.
+   - **PE:** 1990-1993. Eram 39 jogos (37 de 1990 e a final de 1991), hoje são 424. Pernambucano com 9.111 jogos.
+   - **BA:** 1922-1935, 1961-1963, 1969, 1970 e 1991. Baiano com 8.512 jogos.
+   - **SC:** 1964-1970, 1974, 1976, 1979-1981, 1983, 1984, 1989, 1990 e 1993. Catarinense com 10.322 jogos.
+   - **GO:** 1945 e 1995. Goiano com 8.745 jogos.
+   - **CE:** 1974 e 1995. Cearense com 8.598 jogos.
+   - **Gols com autor a mais:** SC +755, BA +265, CE +59.
+2. **Pódios:** os campeões não mudaram. Mudaram só dois vices, os dois na Bahia:
+   - **1922:** Bahiano de Tênis, pela tabela e pelo Futebol Nacional.
+   - **1923:** Yankee, que perdeu a final para o Botafogo (4-1). Nos dois anos a Wikipédia dá a AA da Bahia, e a nota
+     da edição diz isso.
+   - **Ficam sem jogos:** BA 1938 (o Futebol Nacional tem os jogos de um só dos dois campeonatos do cisma; o título
+     dividido da D-07 fica como está), BA 1971 e 1974 (sem jogos lá) e BA 1982 (6 jogos soltos).
+3. **O que o leitor resolve sozinho:**
+   - **Grupo:** sai dos clubes que jogam entre si, porque a página erra o rótulo.
+   - **"__/__/____":** é rodada sem data; o jogo fica na fase de cima.
+   - **"[Cancelado]":** o jogo sai e vai para o relatório (BA 1924, 1925, 1928, 1931; SC 1976).
+   - **"0-WO":** W.O. do visitante.
+   - **"X ganhou os pontos":** vitória sem gols, com o placar de campo na observação (PE 1990, Sport 2-1 Santa Cruz).
+   - **Data que não existe:** fica sem data (SC 1993, "29/02").
+   - **Fases do Catarinense** que a leitura geral não acerta: `edicoes.FASES_FN`.
+   - **Ogol nesses anos:** só dá a identidade dos clubes. O calendário parcial dele casou a final do Pernambucano de
+     1991 com outro jogo e mudou a data.
+   - **`datas_corrigidas.csv` nesses anos:** não vale, porque as correções vieram do próprio Futebol Nacional.
+4. **Grafias do Futebol Nacional casadas em `NOME_CODIGO`/`NOME_ANO`:**
+   - **BA:** "Victoria" = Vitória, "CF Ypiranga" = Ypiranga, "Associação" = AA da Bahia, "Fluminense(S)" = Fluminense
+     de Salvador, "AE Catuense" = Catuense, "Conquista EC" = Conquista 1967, "Cruzeiro(I)" = Vitória de Ilhéus (que
+     mudou de nome, pela observação do Futebol Nacional).
+   - **PE:** "AD Vitória" = Vitória-PE (16927).
+   - **SC:** "Juventus(RS)" = Rio do Sul, "Juventus(PU)" = Porto União, "Juventus" = Jaraguá (a separação da CL4-022
+     continua), "Peri Ferroviário", "Atlético Mineiro" (Barro Branco), "ECR Palmitos", "AD Joaçaba". A sigla da
+     cidade separa clubes de mesmo nome, com a cidade pelo cabeçalho de participantes da RSSSF ou pela sigla:
+     Guarani (Blumenau), Guarani (Lages) (o "Guarany(L)"), Guarany (Xaxim), Botafogo (Canoinhas), Tamandaré (Porto
+     União), Guarani (São Miguel do Oeste). O "Atlético(C)" (1964-1966) fica à parte, sem cidade.
+   - **GO:** "Goiaz" = Goiás.
+   - **Clubes novos:**
+     - BA: Auto Bahia, Democrata, Royal, São Cristóvão Auto, Antárctica-BA, Feira EC, Ilhéus FR, Monte Líbano.
+     - SC: os das zonas de 1964 (14 de Julho, Alvorada, Estrella, Grêmio Caçadorense, Minerasil, Olinkraft, Torino,
+       USATI, Videirense) e Mafra (1980).
+     - GO: Itapuranga, Uruaçu.
+5. **D-63:**
+   - **a) Baiano:** Internacional de Cricket = SC Internacional e Guarany SC = AD Guarany ficam juntos (como estava).
+   - **b) Catarinense:** Juventus de Rio do Sul e Atlético Alto Vale separados (já feito na CL4-022; os vices de 1973 e
+     1976 são do Juventus de Rio do Sul).
+   - **c) Mato-Grossense:** 1994, 1995 e 1997 como estão (CEOV, CEOV, EC Operário), com nota nas três edições.
+6. **Fica (a conferir):**
+   - **Datas do Futebol Nacional com clube jogando duas vezes no mesmo dia:** PE 1991 e 1993 (Náutico); SC 1964
+     (Guarani), 1965 (Guarany) e 1981 (Chapecoense). Os W.O. dos clubes que desistiram (BA 1923, 1924, 1926) ficam no
+     dia da desistência.
+   - **Ilhéus FR (1970):** separado do Ilhéus de 1972-1973 até haver prova. O "Atlético(C)" de SC: Caçador ou
+     Concórdia?
+   - **Guarani-SC (Palhoça):** ainda junta o "Guarani" da RSSSF de 1962 a 2016. Nos anos do Futebol Nacional ele é
+     três clubes diferentes (Blumenau, Lages, São Miguel do Oeste); os anos da RSSSF precisam da mesma separação.
+   - **SC 1925, 1926 e 1934:** sem jogos no pacote; o Futebol Nacional tem 14, 19 e 20 jogos, fora da lista da D-60.
+     Precisam do ok do Guilherme.
+7. **Conferência:** os 5 estaduais e o Mato-Grossense reimportados. Teste de carga OK; as varreduras não acham nada
+   além do item 6. **Pedido ao agente 1:** recarregar bra-pe-1, bra-ba-1, bra-sc-1, bra-go-1, bra-ce-1 e bra-mt-1.
+8. **Plano da revisão de 03/12 da coleta Brasil concluído.** Próximo: o Potiguar (`bra-rn-1`), só com o ok do Guilherme.

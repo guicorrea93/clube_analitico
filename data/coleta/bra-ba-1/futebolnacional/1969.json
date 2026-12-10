@@ -1,0 +1,1628 @@
+{
+ "jogos_registrados": "203",
+ "jogos_com_resultado": "202",
+ "gols": "533",
+ "completude": "64.78",
+ "campeao": "Fluminense Foto do Campeão",
+ "artilheiro": "Freitas (Fluminense de Feira) 24 gols",
+ "observacoes": "Fluminense campeão e Bahia vice-campeão. O Vitória de Ilhéus passou a se chamar Cruzeiro da Vitória de Ilhéus, ou simplesmente Cruzeiro.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-12",
+   "mandante": "Feira EC",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-12",
+   "mandante": "Leônico",
+   "placar": "2-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-12",
+   "mandante": "CF Ypiranga",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-12",
+   "mandante": "Conquista EC",
+   "placar": "2-1",
+   "visitante": "Colo Colo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-12",
+   "mandante": "Flamengo(I)",
+   "placar": "3-1",
+   "visitante": "Cruzeiro(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-15",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-15",
+   "mandante": "Redenção",
+   "placar": "0-3",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-15",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Delorme]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-15",
+   "mandante": "Flamengo(I)",
+   "placar": "1-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-19",
+   "mandante": "Feira EC",
+   "placar": "5-3",
+   "visitante": "Galícia",
+   "nota": "[Maromba 1T, Cipó (2) 1T, 2T, Gilson Porto 2T, Manezinho 2T | Telê 1T, Nélson 1T, Carlinhos 2T]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-19",
+   "mandante": "Ideal",
+   "placar": "1-1",
+   "visitante": "CF Ypiranga",
+   "nota": "[Jorge de Pinho 26 | Jorge 05]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-19",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": "[Milano 19, Mário Braga 2T (contra) | Freitas 54]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-19",
+   "mandante": "Conquista EC",
+   "placar": "6-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Piolho (4), Nininho, Duda]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-23",
+   "mandante": "São Cristóvão",
+   "placar": "1-4",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-23",
+   "mandante": "Botafogo",
+   "placar": "1-3",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-23",
+   "mandante": "Feira EC",
+   "placar": "4-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-23",
+   "mandante": "Colo Colo",
+   "placar": "1-3",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-26",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Feira EC",
+   "nota": "[Olívio 75]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-26",
+   "mandante": "São Cristóvão",
+   "placar": "3-4",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-26",
+   "mandante": "Fluminense",
+   "placar": "5-3",
+   "visitante": "CF Ypiranga",
+   "nota": "[Freitas (3), E. Abacate, Messias | Ouri (2), Jorge]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-26",
+   "mandante": "Cruzeiro(I)",
+   "placar": "0-1",
+   "visitante": "Redenção",
+   "nota": "[Alfredo 12]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-26",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Colo Colo",
+   "nota": "[Élcio 10 | Vavá 2T]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-29",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-29",
+   "mandante": "Flamengo(I)",
+   "placar": "1-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-01-30",
+   "mandante": "Fluminense",
+   "placar": "7-0",
+   "visitante": "Ideal",
+   "nota": "[Freitas (4), Messias, Chumbinho, Marcos Chinês]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-02",
+   "mandante": "Feira EC",
+   "placar": "2-0",
+   "visitante": "Cruzeiro(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-02",
+   "mandante": "Colo Colo",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": "[Marcos Chinês]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-05",
+   "mandante": "Flamengo(I)",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-05",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-09",
+   "mandante": "São Cristóvão",
+   "placar": "1-4",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-09",
+   "mandante": "Leônico",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-09",
+   "mandante": "Conquista EC",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-09",
+   "mandante": "Itabuna",
+   "placar": "4-0",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-09",
+   "mandante": "Cruzeiro(I)",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-11",
+   "mandante": "Flamengo(I)",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-12",
+   "mandante": "Redenção",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-12",
+   "mandante": "Itabuna",
+   "placar": "4-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-13",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-16",
+   "mandante": "Feira EC",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Bahia",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": "[Freitas, Chumbinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Ideal",
+   "placar": "1-2",
+   "visitante": "Colo Colo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Flamengo(I)",
+   "placar": "1-3",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Galícia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Conquista EC",
+   "placar": "2-1",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Itabuna",
+   "placar": "4-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-26",
+   "mandante": "CF Ypiranga",
+   "placar": "3-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-26",
+   "mandante": "Colo Colo",
+   "placar": "0-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-02",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Cruzeiro(I)",
+   "nota": "[Ronaldo 56]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-02",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-02",
+   "mandante": "Ideal",
+   "placar": "1-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-02",
+   "mandante": "Flamengo(I)",
+   "placar": "1-2",
+   "visitante": "Galícia",
+   "nota": "[Gildacy 1T | Deco 1T, Carlinhos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-05",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-05",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Cruzeiro(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-09",
+   "mandante": "Redenção",
+   "placar": "1-4",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-09",
+   "mandante": "Galícia",
+   "placar": "4-1",
+   "visitante": "Cruzeiro(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-09",
+   "mandante": "Colo Colo",
+   "placar": "2-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-12",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-12",
+   "mandante": "CF Ypiranga",
+   "placar": "0-1",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-16",
+   "mandante": "Vitória",
+   "placar": "3-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-16",
+   "mandante": "Galícia",
+   "placar": "2-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-16",
+   "mandante": "Feira EC",
+   "placar": "1-1",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-16",
+   "mandante": "Ideal",
+   "placar": "1-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-20",
+   "mandante": "Galícia",
+   "placar": "4-2",
+   "visitante": "Flamengo(I)",
+   "nota": "[Carlinhos (3)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-23",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-23",
+   "mandante": "Galícia",
+   "placar": "2-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-23",
+   "mandante": "Conquista EC",
+   "placar": "2-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-23",
+   "mandante": "Ideal",
+   "placar": "1-5",
+   "visitante": "Fluminense",
+   "nota": "[Freitas (4), Mário Braga]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-26",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Colo Colo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-30",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": "[Cléber]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-30",
+   "mandante": "Bahia",
+   "placar": "4-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-30",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Colo Colo",
+   "nota": "[Freitas, Adílson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-30",
+   "mandante": "Ideal",
+   "placar": "0-6",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-30",
+   "mandante": "Cruzeiro(I)",
+   "placar": "1-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-02",
+   "mandante": "Redenção",
+   "placar": "0-3",
+   "visitante": "Cruzeiro(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-06",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-06",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-06",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Bahia",
+   "nota": "[Freitas]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-06",
+   "mandante": "Colo Colo",
+   "placar": "2-3",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-06",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-09",
+   "mandante": "CF Ypiranga",
+   "placar": "0-2",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-13",
+   "mandante": "CF Ypiranga",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": "[Freitas (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-13",
+   "mandante": "Galícia",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-13",
+   "mandante": "Ideal",
+   "placar": "0-3",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-13",
+   "mandante": "Colo Colo",
+   "placar": "0-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-16",
+   "mandante": "Leônico",
+   "placar": "0-2",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-17",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Itabuna",
+   "nota": "[Paulada 86p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-20",
+   "mandante": "São Cristóvão",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": "[João Daniel (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-20",
+   "mandante": "Redenção",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-20",
+   "mandante": "Feira EC",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-20",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-20",
+   "mandante": "Itabuna",
+   "placar": "2-0",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-24",
+   "mandante": "São Cristóvão",
+   "placar": "1-1",
+   "visitante": "Colo Colo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-27",
+   "mandante": "Leônico",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-27",
+   "mandante": "Cruzeiro(I)",
+   "placar": "0-3",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-29",
+   "mandante": "Redenção",
+   "placar": "1-3",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-01",
+   "mandante": "CF Ypiranga",
+   "placar": "2-0",
+   "visitante": "Colo Colo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-04",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-04",
+   "mandante": "Cruzeiro(I)",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-04",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Conquista EC",
+   "nota": "[João Daniel]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-07",
+   "mandante": "São Cristóvão",
+   "placar": "0-2",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-07",
+   "mandante": "Galícia",
+   "placar": "5-0",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-07",
+   "mandante": "Cruzeiro(I)",
+   "placar": "0-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-11",
+   "mandante": "Leônico",
+   "placar": "3-2",
+   "visitante": "Redenção",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-11",
+   "mandante": "Cruzeiro(I)",
+   "placar": "2-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-15",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-18",
+   "mandante": "Redenção",
+   "placar": "1-2",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-18",
+   "mandante": "Colo Colo",
+   "placar": "1-1",
+   "visitante": "Ideal",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-21",
+   "mandante": "São Cristóvão",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-25",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": "[Gonçalves (2) | Oton]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-25",
+   "mandante": "CF Ypiranga",
+   "placar": "3-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-25",
+   "mandante": "Leônico",
+   "placar": "2-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-28",
+   "mandante": "Botafogo",
+   "placar": "WO-0",
+   "visitante": "Cruzeiro(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Itabuna",
+   "placar": "2-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Conquista EC",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Feira EC",
+   "placar": "0-0",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-05",
+   "mandante": "Fluminense",
+   "placar": "4-1",
+   "visitante": "Leônico",
+   "nota": "[Freitas (2), Quincas, Mário Braga]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-05",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-08",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-08",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Itabuna",
+   "nota": "[João Daniel, Delorme, Jurinha]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-08",
+   "mandante": "Flamengo(I)",
+   "placar": "0-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-11",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-15",
+   "mandante": "CF Ypiranga",
+   "placar": "0-3",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-15",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Vitória",
+   "nota": "[Freitas (2), João Daniel]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-15",
+   "mandante": "Conquista EC",
+   "placar": "2-1",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-15",
+   "mandante": "Flamengo(I)",
+   "placar": "1-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-18",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-18",
+   "mandante": "Feira EC",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-22",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-22",
+   "mandante": "Flamengo(I)",
+   "placar": "3-2",
+   "visitante": "Fluminense",
+   "nota": "[Merrinho (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-22",
+   "mandante": "Feira EC",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-22",
+   "mandante": "Conquista EC",
+   "placar": "1-2",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-25",
+   "mandante": "Leônico",
+   "placar": "2-1",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-28",
+   "mandante": "Flamengo(I)",
+   "placar": "0-3",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-29",
+   "mandante": "Conquista EC",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-29",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Feira EC",
+   "nota": "[João Daniel | Sapatão (contra)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-06-29",
+   "mandante": "Itabuna",
+   "placar": "2-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-02",
+   "mandante": "Flamengo(I)",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-02",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-02",
+   "mandante": "Conquista EC",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "nota": "[Quincas, Jurinha]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-09",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-10",
+   "mandante": "Flamengo(I)",
+   "placar": "1-2",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-13",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-13",
+   "mandante": "Feira EC",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-13",
+   "mandante": "Flamengo(I)",
+   "placar": "3-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-13",
+   "mandante": "Itabuna",
+   "placar": "4-2",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-16",
+   "mandante": "Vitória",
+   "placar": "2-3",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-20",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": "[Robertinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-20",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-20",
+   "mandante": "Conquista EC",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-20",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-23",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": "[Bahia ganhou os pontos da partida]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-27",
+   "mandante": "Fluminense",
+   "placar": "4-1",
+   "visitante": "Galícia",
+   "nota": "[Merrinho, Robertinho, Nico, Mário Braga]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-27",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Bahia",
+   "nota": "[O Bahia tentou mas não conseguiu ganhar os pontos do jogo no TJD]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-27",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-07-30",
+   "mandante": "Feira EC",
+   "placar": "1-2",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-03",
+   "mandante": "Vitória",
+   "placar": "3-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-03",
+   "mandante": "CF Ypiranga",
+   "placar": "1-3",
+   "visitante": "Fluminense",
+   "nota": "[João Daniel, Robertinho, Jurinha] [Ypiranga vendeu o mando de campo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-03",
+   "mandante": "Flamengo(I)",
+   "placar": "0-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-03",
+   "mandante": "Conquista EC",
+   "placar": "1-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-10",
+   "mandante": "Bahia",
+   "placar": "5-3",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-10",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": "[Robertinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-10",
+   "mandante": "Feira EC",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-10",
+   "mandante": "Conquista EC",
+   "placar": "4-1",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-15",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-17",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-17",
+   "mandante": "Feira EC",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": "[Freitas]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-17",
+   "mandante": "Itabuna",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-20",
+   "mandante": "Feira EC",
+   "placar": "5-1",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-20",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-24",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-24",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Flamengo(I)",
+   "nota": "[João Daniel]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-24",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-27",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-27",
+   "mandante": "Itabuna",
+   "placar": "3-1",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-31",
+   "mandante": "CF Ypiranga",
+   "placar": "0-3",
+   "visitante": "Fluminense",
+   "nota": "[Freitas, João Daniel (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-08-31",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-03",
+   "mandante": "Feira EC",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-04",
+   "mandante": "Galícia",
+   "placar": "3-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-04",
+   "mandante": "Vitória",
+   "placar": "1-2",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-07",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-07",
+   "mandante": "Conquista EC",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-07",
+   "mandante": "Feira EC",
+   "placar": "0-1",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-14",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-14",
+   "mandante": "Flamengo(I)",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-14",
+   "mandante": "Feira EC",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-21",
+   "mandante": "Conquista EC",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-21",
+   "mandante": "Feira EC",
+   "placar": "0-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-24",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-28",
+   "mandante": "Conquista EC",
+   "placar": "3-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-09-29",
+   "mandante": "Itabuna",
+   "placar": "3-2",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-10-05",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": "[Freitas 72c]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-10-19",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": "[Freitas]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-10-19",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-10-22",
+   "mandante": "Galícia",
+   "placar": "5-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-23",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-23",
+   "mandante": "CF Ypiranga",
+   "placar": "0-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-28",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Feira EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-28",
+   "mandante": "CF Ypiranga",
+   "placar": "3-2",
+   "visitante": "Conquista EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-28",
+   "mandante": "Leônico",
+   "placar": "0-0",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-29",
+   "mandante": "CF Ypiranga",
+   "placar": "1-2",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-11-30",
+   "mandante": "Bahia",
+   "placar": "3-3",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1969-12-05",
+   "mandante": "CF Ypiranga",
+   "placar": "3-2",
+   "visitante": "Flamengo(I)",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3BE62CFCE72D65785D52E529BF8336F3&lang=pt-br"
+}

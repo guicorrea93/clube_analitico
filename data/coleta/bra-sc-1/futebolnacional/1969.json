@@ -1,0 +1,324 @@
+{
+ "jogos_registrados": "39",
+ "jogos_com_resultado": "39",
+ "gols": "88",
+ "completude": "57.42",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Lisandro Pavan, Gerson Rodrigues",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1969-02-23",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-01",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-08",
+   "mandante": "Metropol",
+   "placar": "0-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-16",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-23",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-03-30",
+   "mandante": "Metropol",
+   "placar": "8-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-06",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-20",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-04-27",
+   "mandante": "Atlético Operário",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-04",
+   "mandante": "Comerciário",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-10",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-17",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-25",
+   "mandante": "Comerciário",
+   "placar": "WO-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-25",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-05-31",
+   "mandante": "Atlético Operário",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Guarany(L)",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Comercial",
+   "placar": "1-3",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Vasco da Gama(C)",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Paysandu",
+   "placar": "0-4",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Olímpico",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-01",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-06-15",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1969-07-06",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-07",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-14",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-21",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-09-28",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-05",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-10-12",
+   "mandante": "Metropol",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-11-01",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-11-16",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-11-23",
+   "mandante": "Comerciário",
+   "placar": "0-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-11-29",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": "[Joel (contra) | João Carlos, Ladinho (contra)] [Metropol campeão]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-07",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1969-12-14",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Metropol",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=EAA2EC1FED9344F3D4214D14EBAA2F0C&lang=pt-br"
+}

@@ -1,0 +1,356 @@
+{
+ "jogos_registrados": "43",
+ "jogos_com_resultado": "42",
+ "gols": "174",
+ "completude": "58.73",
+ "campeao": "Ypiranga",
+ "artilheiro": "Astério (Botafogo) 12 gols",
+ "observacoes": "Participaram do segundo turno as 6 melhores equipes do primeiro turno.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1925-04-05",
+   "mandante": "Democrata",
+   "placar": "8-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-04-19",
+   "mandante": "Ypiranga",
+   "placar": "4-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-04-21",
+   "mandante": "Botafogo",
+   "placar": "6-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-04-26",
+   "mandante": "Victoria",
+   "placar": "3-2",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-05-01",
+   "mandante": "Associação",
+   "placar": "2-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-05-03",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-05-13",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-05-17",
+   "mandante": "Fluminense(S)",
+   "placar": "3-2",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-05-21",
+   "mandante": "Ypiranga",
+   "placar": "6-2",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-05-31",
+   "mandante": "Associação",
+   "placar": "1-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-06-07",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-06-14",
+   "mandante": "Victoria",
+   "placar": "2-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-06-21",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-06-24",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-06-28",
+   "mandante": "Associação",
+   "placar": "3-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-06-29",
+   "mandante": "Fluminense(S)",
+   "placar": "4-3",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-07-02",
+   "mandante": "Victoria",
+   "placar": "3-2",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-07-05",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-09-13",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-09-20",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-09-27",
+   "mandante": "Fluminense(S)",
+   "placar": "2-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-10-04",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-10-11",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-10-12",
+   "mandante": "Associação",
+   "placar": "4-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-10-18",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-10-25",
+   "mandante": "Ypiranga",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-10-30",
+   "mandante": "Democrata",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-02",
+   "mandante": "Associação",
+   "placar": "6-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-07",
+   "mandante": "Victoria",
+   "placar": "3-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-08",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-15",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-19",
+   "mandante": "Victoria",
+   "placar": "1-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-22",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-11-29",
+   "mandante": "Ypiranga",
+   "placar": "6-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-12-02",
+   "mandante": "Associação",
+   "placar": "2-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-12-08",
+   "mandante": "Ypiranga",
+   "placar": "5-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-12-13",
+   "mandante": "Associação",
+   "placar": "6-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-12-25",
+   "mandante": "Democrata",
+   "placar": "3-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-12-27",
+   "mandante": "Associação",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-01-01",
+   "mandante": "Victoria",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-01-06",
+   "mandante": "Associação",
+   "placar": "2-1",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-01-10",
+   "mandante": "Victoria",
+   "placar": "3-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-01-10",
+   "mandante": "Fluminense(S)",
+   "placar": "-",
+   "visitante": "Democrata",
+   "nota": "[Cancelado] [A Federação cancelou a partida]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=125FE3D6332A2E931FF2CBEE1524913C&lang=pt-br"
+}

@@ -11,7 +11,8 @@ INTRO = [
     "só com campeão e vice. 1992 teve título dividido entre Fortaleza, Ceará, Tiradentes e Icasa; em 2004 não houve final",
     "(o STJD deu o título ao Fortaleza).",
     "",
-    "**Fontes:** RSSSF Brasil (`tablesae/ce{ano}.htm`: jogos, fases, datas, autores e tabelas; quando o site não respondeu,",
+    "**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1974 e 1995, no lugar da página da "
+    "RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesae/ce{ano}.htm`: jogos, fases, datas, autores e tabelas; quando o site não respondeu,",
     "a cópia do Internet Archive, listada em `data/coleta/bra-ce-1/rsssfbrasil/origem.json`); ogol (calendário de cada edição",
     "e o código de cada clube); Wikipédia em português (artigo \"Campeonato Cearense de Futebol Masculino\": campeão e vice",
     "de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`cetops.htm`).",

@@ -1,0 +1,1908 @@
+{
+ "jogos_registrados": "237",
+ "jogos_com_resultado": "237",
+ "gols": "552",
+ "completude": "56.23",
+ "campeao": "Joinville",
+ "artilheiro": "Zé Carlos Paulista (Joinville) 18 gols",
+ "observacoes": "1ª Fase : Copa Governador do Estado",
+ "jogos": [
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-12",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-12",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-12",
+   "mandante": "Blumenau EC",
+   "placar": "2-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-12",
+   "mandante": "Paysandu",
+   "placar": "0-3",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-12",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-12",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-15",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-15",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-15",
+   "mandante": "Rio do Sul",
+   "placar": "0-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-15",
+   "mandante": "Chapecoense",
+   "placar": "5-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-15",
+   "mandante": "Joaçaba EC",
+   "placar": "WO-0",
+   "visitante": "Avaí",
+   "nota": "[Jogo seria disputado na cidade de Luzerna. O Avaí, alegando que o estádio nao teria condições, não compareceu]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-15",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-19",
+   "mandante": "Joaçaba EC",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-19",
+   "mandante": "Figueirense",
+   "placar": "0-4",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-19",
+   "mandante": "Marcílio Dias",
+   "placar": "1-4",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-19",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-19",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-19",
+   "mandante": "Paysandu",
+   "placar": "1-3",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-23",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-23",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-23",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-23",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-23",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-23",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-25",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-25",
+   "mandante": "Rio do Sul",
+   "placar": "1-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-25",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-25",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-26",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-27",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-29",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-29",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-29",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-29",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-29",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-04-29",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-01",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-01",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-02",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-02",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-02",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-02",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": "[Vargas (2) 18, 32]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-06",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-06",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-06",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-06",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-06",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-06",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-08",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-10",
+   "mandante": "Caçadorense",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-10",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-10",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-10",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-10",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-13",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-13",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-13",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-13",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-13",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Geraldo 04]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-14",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-17",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Haerton 38, Nardela 72, João Paulo 88]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-17",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-17",
+   "mandante": "Avaí",
+   "placar": "4-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-17",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-17",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-20",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-24",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-24",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-24",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-24",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-24",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-24",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Jogo encerrado aos 62 pois o Joaçaba ficou sem jogadores suficientes em campo]"
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-31",
+   "mandante": "Rio do Sul",
+   "placar": "1-5",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-31",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-31",
+   "mandante": "Carlos Renaux",
+   "placar": "4-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-31",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-31",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Turno",
+   "data": "1981-05-31",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-03",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Paco 76c]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-03",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-03",
+   "mandante": "Carlos Renaux",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-03",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-03",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-03",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-07",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-07",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-07",
+   "mandante": "Avaí",
+   "placar": "3-3",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-07",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-07",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-10",
+   "mandante": "Joinville",
+   "placar": "6-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-10",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-14",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": "[Careca (2) 37f, 50]"
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-14",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-14",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-17",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-17",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-21",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-21",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-24",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-24",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-28",
+   "mandante": "Joinville",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-06-28",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-01",
+   "mandante": "Criciúma",
+   "placar": "5-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-04",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-05",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-05",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-05",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-05",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-05",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-09",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-09",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-09",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-09",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-09",
+   "mandante": "Rio do Sul",
+   "placar": "2-2",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-09",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-12",
+   "mandante": "Blumenau EC",
+   "placar": "3-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-12",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-12",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-12",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-12",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-12",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-15",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-15",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-15",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-15",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-15",
+   "mandante": "Caçadorense",
+   "placar": "3-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-16",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-19",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-19",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-19",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-19",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-19",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Returno",
+   "data": "1981-07-19",
+   "mandante": "Paysandu",
+   "placar": "4-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-07-26",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-07-26",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-07-29",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-07-29",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-02",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-02",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-05",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": "[O árbitro Alvir Renzi marcou pênalti em favor do Joinville, aos 68 e um grande tumulto aconteceu, causando a suspensão da partida] [Joinville ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-05",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-09",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-09",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-12",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": "[Joinville campeão da Taça Governador de SC (1a Fase)]"
+  },
+  {
+   "fase": "1ª Fase - Quadrangular",
+   "data": "1981-08-12",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-16",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-16",
+   "mandante": "Joaçaba EC",
+   "placar": "0-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-16",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-16",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-16",
+   "mandante": "Paysandu",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-16",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-19",
+   "mandante": "Joinville",
+   "placar": "6-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-19",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-19",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-19",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-19",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-19",
+   "mandante": "Blumenau EC",
+   "placar": "3-2",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-23",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-23",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-23",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-23",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-23",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-23",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-27",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-27",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-30",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-30",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-08-30",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-02",
+   "mandante": "Caçadorense",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-02",
+   "mandante": "Blumenau EC",
+   "placar": "3-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-02",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-02",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-02",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-02",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-06",
+   "mandante": "Joinville",
+   "placar": "4-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-06",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-06",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-06",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-06",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-06",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-09",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-09",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-09",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-13",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Luís Müller 75]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-13",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-16",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-16",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-17",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-20",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-20",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-23",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-24",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-24",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-27",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-27",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-09-27",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-04",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-04",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-04",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-07",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-07",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-07",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-11",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-11",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-11",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-14",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-14",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-18",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-18",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-21",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-21",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-21",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-21",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-22",
+   "mandante": "Rio do Sul",
+   "placar": "0-4",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-22",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-25",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-25",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-25",
+   "mandante": "Internacional",
+   "placar": "3-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-25",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-25",
+   "mandante": "Joaçaba EC",
+   "placar": "5-3",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-29",
+   "mandante": "Blumenau EC",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-29",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-10-29",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-01",
+   "mandante": "Criciúma",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-01",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-04",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-04",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-04",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-08",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-08",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-11",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-11",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Alcione (2), Sebinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-11",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-15",
+   "mandante": "Carlos Renaux",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Adílson 14, Barbieri 77] [Joinville campeão da 2ª Fase e Catarinense]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-15",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1981-11-15",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=73026E75E169B0A8EDA2C13CCEAC0BA5&lang=pt-br"
+}

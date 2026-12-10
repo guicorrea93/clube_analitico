@@ -1,0 +1,225 @@
+"""Futebol Nacional (futebolnacional.com.br): jogos das edições que a RSSSF Brasil não tem ou tem pela metade (D-60,
+decisão do Guilherme em 09/12/2026: completar os estaduais pelo Futebol Nacional).
+
+As páginas foram baixadas pela revisão (revisao/BRB/fn_jogos.py -> revisao/BRB/fn_jogos.json). `copiar` leva as edições
+de uma coleta para data/coleta/<slug>/futebolnacional/<temporada>.json (a coleta não depende da pasta da revisão), e
+`jogos` as lê no formato da RSSSF (rsssf.Jogo), para o importador seguir o caminho de sempre (casamento dos nomes,
+fases, classificação, conferência).
+
+Fases: a página escreve "1º Turno - 2ª Fase - Grupo B", "2° Turno - Final", "1º Turno - 1ª Fase - Extra"; saem como os
+importadores dos estaduais já entendem ("1º Turno - Segunda fase", "2º Turno - Final", "1º Turno - Desempate"). O grupo
+sai dos jogos (os clubes que jogam entre si na mesma fase), porque a página às vezes põe um jogo sob o grupo errado e
+não escreve o nome do outro grupo.
+
+Uso: python coleta/comum/futebol_nacional.py <slug> <UF> <temporada> [...]     (copia as edições)
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import rsssf  # noqa: E402
+
+RAIZ = AQUI.parent.parent
+ORIGEM = RAIZ / "revisao" / "BRB" / "fn_jogos.json"
+FONTE = "Futebol Nacional"
+ORDINAL_FASE = {1: "", 2: "Segunda fase", 3: "Terceira fase", 4: "Quarta fase"}
+NOME_FASE = {1: "Primeira fase", 2: "Segunda fase", 3: "Terceira fase", 4: "Quarta fase"}
+# notas que não são autores de gols (o resto entre colchetes é a lista de autores, como na RSSSF)
+NAO_AUTORES = re.compile(r"campe[ãaõo]|\bpro\b|prorroga|\bp[êe]n(?:altis|altys|\.|\s*\d)|\bjogos?\b|\bw\.?o\b|interromp|"
+                         r"anulad|\bturno|\bfase\b|\bvit[óo]ria\b|\bperde|\bpontos\b|rebaix|classific|suspens|abandon|"
+                         r"desist|tribunal|\bsem\b|\bn[ãa]o\b|adiad|\bdia\b|regulament|placar|agregad|realizad|"
+                         r"est[áa]dio|\bcampo\b|\bem \d", re.I)
+
+
+def pasta(pasta_dados: Path) -> Path:
+    return pasta_dados / "futebolnacional"
+
+
+def copiar(pasta_dados: Path, uf: str, temporadas: list[str]) -> None:
+    origem = json.loads(ORIGEM.read_text(encoding="utf-8"))[uf]
+    destino = pasta(pasta_dados)
+    destino.mkdir(parents=True, exist_ok=True)
+    for t in temporadas:
+        (destino / f"{t}.json").write_text(json.dumps(origem[t], ensure_ascii=False, indent=1), encoding="utf-8")
+        print(uf, t, len(origem[t]["jogos"]), "jogos")
+
+
+def tem(pasta_dados: Path, temporada: str) -> bool:
+    return (pasta(pasta_dados) / f"{temporada}.json").exists()
+
+
+def info(pasta_dados: Path, temporada: str) -> dict:
+    return json.loads((pasta(pasta_dados) / f"{temporada}.json").read_text(encoding="utf-8"))
+
+
+def url(pasta_dados: Path, temporada: str) -> str:
+    return info(pasta_dados, temporada).get("url", "")
+
+
+def fase_e_grupo(fase_fn: str) -> tuple[str, str]:
+    """"1° Turno - 2ª Fase - Grupo B" -> ("1º Turno - Segunda fase", "Grupo B")."""
+    partes = [p.strip() for p in re.sub(r"(\d)\s*[°o]", r"\1º", fase_fn or "").split(" - ") if p.strip()]
+    turno = num_fase = None
+    grupo, resto, regional = "", [], False
+    for p in partes:
+        if m := re.fullmatch(r"(\d)º\s*Turno", p, re.I):
+            turno = int(m[1])
+        elif re.fullmatch(r"Turno|Returno", p, re.I):   # Catarinense 1967, 1981, 1990
+            turno = 2 if p.lower() == "returno" else 1
+        elif m := re.fullmatch(r"(\d)[ªaº]\s*Fase", p, re.I):
+            num_fase = int(m[1])
+        elif re.fullmatch(r"Fase Regional", p, re.I):   # Catarinense 1965: as zonas antes da fase estadual
+            regional = True
+        elif re.fullmatch(r"Fase Estadual", p, re.I):
+            continue
+        elif re.fullmatch(r"(Quadrangular|Hexagonal|Octogonal|Pentagonal|Triangular)\s+(Final|Decisivo)|Fase Final", p, re.I):
+            resto.append("Fase final")
+        elif re.fullmatch(r"Decis[ãa]o do 3º Lugar", p, re.I):
+            resto.append("Disputa do 3º lugar")
+        elif re.fullmatch(r"Quartas de Final", p, re.I):
+            resto.append("Quartas de final")
+        elif re.fullmatch(r"Decis[ãa]o (do )?Ponto Extra", p, re.I):
+            return "Desempate do ponto extra", grupo
+        elif re.fullmatch(r"Decis[ãa]o (da )?\d[ªa] Vaga", p, re.I):
+            return "Desempate da vaga", grupo
+        elif re.match(r"Grupo\b", p, re.I):
+            grupo = p
+        elif re.fullmatch(r"Extra|Jogo extra|Desempate", p, re.I) or re.match(r"Jogo (de )?desempate", p, re.I):
+            resto.append("Desempate")   # "Jogo Desempate da Série A" (Baiano 1923): desempate fora da tabela
+        elif re.match(r"Jogo classificat", p, re.I):
+            resto.append("Repescagem")   # "Jogo Classificatório para a Série A" (Baiano 1923): vaga contra a 2ª divisão
+        elif re.fullmatch(r"Semi-?finais?|Semifinal", p, re.I):
+            resto.append("Semifinal")
+        elif re.fullmatch(r"Finais|Final", p, re.I):
+            resto.append("Final")
+        else:
+            resto.append(p)
+    if regional:
+        nomes = ["Fase regional"] + ([ORDINAL_FASE.get(num_fase, f"{num_fase}ª fase")] if num_fase and num_fase > 1 else [])
+    elif turno:
+        nomes = [f"{turno}º Turno"] + ([ORDINAL_FASE.get(num_fase, f"{num_fase}ª fase")] if num_fase and num_fase > 1 else [])
+    elif resto == ["Fase final"]:   # "2ª Fase - Quadrangular Final": a fase final do campeonato
+        nomes = []
+    elif num_fase:
+        nomes = [NOME_FASE.get(num_fase, f"{num_fase}ª fase")]
+    else:
+        nomes = []
+    nomes += resto
+    return " - ".join(n for n in nomes if n) or "Fase única", grupo
+
+
+def _grupos(jogos: list[rsssf.Jogo], rotulos: list[str]) -> None:
+    """Grupo de cada jogo pelos clubes que jogam entre si na mesma fase; o nome vem do rótulo que a maioria dos jogos
+    do grupo tem na página (o grupo sem rótulo ganha a primeira letra livre). Fase com um grupo só fica sem grupo."""
+    por_fase: dict[str, list[int]] = {}
+    for k, j in enumerate(jogos):
+        por_fase.setdefault(j.fase, []).append(k)
+    for fase, ks in por_fase.items():
+        pai: dict[str, str] = {}
+
+        def raiz(x):
+            while pai.setdefault(x, x) != x:
+                x = pai[x]
+            return x
+        for k in ks:
+            pai[raiz(jogos[k].mandante)] = raiz(jogos[k].visitante)
+        comp: dict[str, list[int]] = {}
+        for k in ks:
+            comp.setdefault(raiz(jogos[k].mandante), []).append(k)
+        # um confronto (dois clubes) não é grupo: as semifinais em jogos separados ficam sem grupo
+        if len(comp) == 1 or any(len({x for k in kk for x in (jogos[k].mandante, jogos[k].visitante)}) < 3
+                                 for kk in comp.values()):
+            for k in ks:
+                jogos[k].grupo = ""
+            continue
+        nomes: dict[str, str] = {}
+        for r, kk in comp.items():
+            votos = Counter(rotulos[k] for k in kk if rotulos[k])
+            if votos and votos.most_common(1)[0][1] * 2 > len(kk):
+                nomes[r] = votos.most_common(1)[0][0]
+        livres = (f"Grupo {c}" for c in "ABCDEFGHIJKLMNOP" if f"Grupo {c}" not in nomes.values())
+        for r in sorted(comp, key=lambda r: min(comp[r])):
+            if r not in nomes:
+                nomes[r] = next(livres)
+            for k in comp[r]:
+                jogos[k].grupo = nomes[r]
+
+
+def _placar(s: str) -> tuple[int | None, int | None, str]:
+    m = re.match(r"^\s*(\d+)\s*[-xX]\s*(\d+)\s*$", s or "")
+    if m:
+        return int(m[1]), int(m[2]), ""
+    # W.O.: "0-WO" (vitória do visitante), "WO-0" (do mandante); sem gols (D-15)
+    if m := re.match(r"^\s*(\d+|w\.?o\.?)\s*[-xX]\s*(\d+|w\.?o\.?)\s*$", s or "", re.I):
+        wo_m, wo_v = (bool(re.match(r"w", x, re.I)) for x in (m[1], m[2]))
+        if wo_m != wo_v:
+            return None, None, "wo-m" if wo_m else "wo-v"
+    return None, None, ("awd" if re.search(r"w\.?o", s or "", re.I) else "")
+
+
+CANCELADO = re.compile(r"\[\s*(cancelad|anulad)", re.I)
+
+
+def tirados(pasta_dados: Path, temporada: str) -> list[str]:
+    """Jogos que a página marca "[Cancelado]" ou "[Anulado]" (clube que desistiu, partida cancelada pela federação):
+    ficam fora da edição, como os cancelados da RSSSF; a lista vai para o relatório."""
+    return [f"{j['mandante']} {j['placar']} {j['visitante']} ({j.get('data')}) {j.get('nota') or ''}".strip()
+            for j in info(pasta_dados, temporada)["jogos"] if CANCELADO.search(j.get("nota") or "")]
+
+
+def jogos(pasta_dados: Path, temporada: str, fases: dict[str, str] | None = None) -> list[rsssf.Jogo]:
+    """Jogos da edição no formato da RSSSF. `fases`: título da página -> nome da fase, para os anos em que a leitura
+    geral não basta (edicoes.FASES_FN de cada estadual)."""
+    saida, rotulos = [], []
+    titulo = ""
+    for n, j in enumerate(info(pasta_dados, temporada)["jogos"], 1):
+        # "__/__/____ - Returno": a rodada sem data (a página escreve a data no lugar do título); o jogo fica na fase de cima
+        if not (j["fase"] or "").startswith("__/__/____"):
+            titulo = j["fase"] or ""
+        if CANCELADO.search(j.get("nota") or ""):   # fora (tirados)
+            continue
+        fase, grupo = (fases[titulo], "") if fases and titulo in fases else fase_e_grupo(titulo)
+        gm, gv, especial = _placar(j["placar"])
+        autores, notas = [], []
+        for pedaco in re.findall(r"\[[^\]]*\]", j.get("nota") or ""):
+            (notas if NAO_AUTORES.search(pedaco) or not re.search(r"\d", pedaco) else autores).append(pedaco)
+        sobra = re.sub(r"\[[^\]]*\]", "", j.get("nota") or "").strip()
+        if sobra:
+            notas.append(sobra)
+        if especial in ("wo-m", "wo-v"):   # na forma da RSSSF: o importador escreve "W.O.: vitória do <nome do clube>"
+            notas.insert(0, f"[W.O.: victory awarded to {j['mandante' if especial == 'wo-m' else 'visitante'].strip()}]")
+            especial = "awd"
+        # pontos dados fora de campo ("[Santa Cruz ganhou os pontos da partida]", PE 1990): vitória sem gols, como o W.O.
+        # (plano de coleta, "Decidido fora de campo"); o placar de campo vai para a nota
+        mp = re.search(r"([^\[\].]+?) ganhou os pontos", j.get("nota") or "")
+        if mp and gm is not None and mp[1].strip() in (j["mandante"].strip(), j["visitante"].strip()):
+            notas.append(f"[placar de campo {gm}-{gv}]")
+            especial = "wo-m" if mp[1].strip() == j["mandante"].strip() else "wo-v"
+            gm = gv = None
+        data = j.get("data")
+        if data:   # data que não existe na página ("1993-02-29", Catarinense): fica sem data, com a da página na nota
+            try:
+                date.fromisoformat(data)
+            except ValueError:
+                notas.append(f"[data na página: {data[8:10]}/{data[5:7]}/{data[:4]}, que não existe]")
+                data = None
+        # autores: "[Amaro | Mesquita, Mozart (2)]" (mandante | visitante) -> o ";" da RSSSF (coleta/comum/gols.py)
+        gols = autores[0].replace("|", ";") if len(autores) == 1 else ""
+        saida.append(rsssf.Jogo(fase, grupo, None, data, j["mandante"].strip(), j["visitante"].strip(), gm, gv,
+                                nota=" ".join(notas), gols=gols, especial=especial,
+                                linha=n))
+        rotulos.append(grupo)
+    _grupos(saida, rotulos)
+    return saida
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    copiar(RAIZ / "data" / "coleta" / sys.argv[1], sys.argv[2], sys.argv[3:])

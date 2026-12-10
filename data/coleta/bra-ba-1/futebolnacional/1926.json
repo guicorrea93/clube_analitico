@@ -1,0 +1,356 @@
+{
+ "jogos_registrados": "43",
+ "jogos_com_resultado": "43",
+ "gols": "195",
+ "completude": "59.20",
+ "campeao": "Botafogo",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1926-03-07",
+   "mandante": "Ypiranga",
+   "placar": "5-3",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-03-14",
+   "mandante": "Victoria",
+   "placar": "4-1",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-03-21",
+   "mandante": "Bahiano de Tênis",
+   "placar": "6-3",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-03-29",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-04-04",
+   "mandante": "Associação",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-04-18",
+   "mandante": "Victoria",
+   "placar": "6-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-04-21",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-01",
+   "mandante": "Fluminense(S)",
+   "placar": "3-0",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-02",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-03",
+   "mandante": "Botafogo",
+   "placar": "5-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-09",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-13",
+   "mandante": "Botafogo",
+   "placar": "7-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-16",
+   "mandante": "Associação",
+   "placar": "4-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-23",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-05-30",
+   "mandante": "Fluminense(S)",
+   "placar": "2-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-03",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-06",
+   "mandante": "Victoria",
+   "placar": "6-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-13",
+   "mandante": "Associação",
+   "placar": "7-3",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-20",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-24",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-27",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-06-29",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-02",
+   "mandante": "Victoria",
+   "placar": "4-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-04",
+   "mandante": "Bahiano de Tênis",
+   "placar": "6-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-11",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-14",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-07-18",
+   "mandante": "Victoria",
+   "placar": "7-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-14",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-15",
+   "mandante": "Associação",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-19",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-21",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-11-28",
+   "mandante": "Bahiano de Tênis",
+   "placar": "9-4",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-12-05",
+   "mandante": "Victoria",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-12-12",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-12-19",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-12-25",
+   "mandante": "Fluminense(S)",
+   "placar": "4-3",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1926-12-25",
+   "mandante": "Bahiano de Tênis",
+   "placar": "6-2",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-01-01",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-01-02",
+   "mandante": "Botafogo",
+   "placar": "5-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-01-02",
+   "mandante": "Associação",
+   "placar": "WO-0",
+   "visitante": "Yankee",
+   "nota": "[O Yankee desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-01-02",
+   "mandante": "Fluminense(S)",
+   "placar": "WO-0",
+   "visitante": "Yankee",
+   "nota": "[O Yankee desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1927-01-02",
+   "mandante": "Ypiranga",
+   "placar": "WO-0",
+   "visitante": "Yankee",
+   "nota": "[O Yankee desistiu da competição]"
+  },
+  {
+   "fase": "Jogo Desempate",
+   "data": "1927-01-09",
+   "mandante": "Botafogo",
+   "placar": "7-2",
+   "visitante": "Ypiranga",
+   "nota": "[Botafogo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=497961F7F56F93DE86A1DD820C95A3CF&lang=pt-br"
+}

@@ -1,0 +1,2396 @@
+{
+ "jogos_registrados": "298",
+ "jogos_com_resultado": "298",
+ "gols": "620",
+ "completude": "69.81",
+ "campeao": "Joinville",
+ "artilheiro": "Jorge Santos (Chapecoense) 23 gols",
+ "observacoes": "1ª Fase: Taça Santa Catarina conquistada pela Chapecoense 2ª Fase: Dividida em 2 Grupos (C: Vencedores; D: Perdedores) Joinville campeão e Figueirense vice",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-21",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Linha]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-22",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": "[Gildásio (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-22",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Mário (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-22",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Valdir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-22",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Sabiá, Careca]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-22",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Vacaria | Kituta]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Rinaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Sebinho (2), Cabral | Tonho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Eluzardo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Caçadorense",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": "[Zeca (2) | Linha, Lourival]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Kituta, Márcio | Rinaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Jair, Toninho | Ricardo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-25",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Newton Gomes 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Celso Silva, Vítor Ivo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": "[Zé Paulo | Aloísio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Sebinho, Cabral]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Careca]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Egon Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-03-28",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": "[Luiz 1T | Décio 1T]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Jair | Lico]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Marquinhos 23 | Ademir Patrício 29]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Jorge Santos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Cabinho (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Vacaria, Jones | Léo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-01",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Palmeiras",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": "[Kituta | Gildásio, Lico, Veiga]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": "[Cabral (3) | Nilo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Sávio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Léo (2), Rinaldo | Mário]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": "[Betinho, Lili | Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-04",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Gomes]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Joinville",
+   "placar": "2-3",
+   "visitante": "Figueirense",
+   "nota": "[João Paulo, Britinho | Reginaldo, Balduíno, Edson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Zé Paulo 32]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Juventus",
+   "placar": "2-3",
+   "visitante": "Rio do Sul",
+   "nota": "[Tato, Tonho | Jair, Sávio, Valdeci]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cabinho 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Carlos Renaux",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": "[Paulo Sérgio (2) | Luiz Carlos (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Jorge Santos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-08",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Ademir Patrício (2) 30, 37] [Confirmar autores dos gols]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Internacional",
+   "nota": "[João Paulo (3), Lico | Jones]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Sebinho | Walter]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Palmeiras",
+   "placar": "3-0",
+   "visitante": "Juventus",
+   "nota": "[Adelmo (2) 17c, 33f, Marílton 23c]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Cabinho 72, Zeca 90+2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Joaçaba EC",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": "[Paulo Roberto 44p, Jaime (2) 58, 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Paulo Sérgio 27 | Naldo 12]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-11",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge Santos 09]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Veiga | Maurício, Rinaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Juventus",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Edson, Sebinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": "[Lenílson (2) | Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Paysandu",
+   "placar": "4-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Angioletti (2), João Carlos, Luiz Carlos | Sávio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Mário José]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Zé Paulo | Daniel]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-15",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Sabiá | Nilo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Veiga 38]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Cabral]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Valdeci]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Chapecoense",
+   "placar": "4-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Nilo (2), Cosme, Jorge Santos | Gérson (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Juventus",
+   "nota": "[Eduardo | Tonho (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-18",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Edson, Leleco]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Jorge Santos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Paysandu",
+   "nota": "[Balduíno, Edson, Marquinhos, Danilo (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Ademir Toto]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": "[Jones, Vacaria, Vanuza | Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": "[Rinaldo (2) | Tonho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-22",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Carlos Renaux",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Britinho, João Paulo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Joaçaba EC",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": "[Júlio César, Tonho | Cabral, Betico (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Palmeiras",
+   "placar": "2-3",
+   "visitante": "Rio do Sul",
+   "nota": "[Edney, Marílton | Valdeci (2), Jadir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": "[Renato (2), Vanuza]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Caçadorense",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorginho | Bira Lopes (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Marco Antônio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-25",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[Zé Paulo | Jorge Santos, Nilo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-28",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Britinho, Gildásio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-28",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-28",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Jones]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-28",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": "[Edson | Luiz Carlos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-28",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": "[Laerte | Zeca]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-28",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": "[Claudinho, Jorge Santos | Tonho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-04-29",
+   "mandante": "Rio do Sul",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": "[Sávio (2) | Cabral, Balduíno]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-01",
+   "mandante": "Juventus",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": "[Chico Samara | Lico (2), Gomes (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-01",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Lourival (2), Mickey, Zé Paulo | Pepê]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-01",
+   "mandante": "Rio do Sul",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": "[Buca, Jadir, Valdeci]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-01",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Júlio César]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-01",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Careca, Laerte]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-01",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Jorge Santos]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-04",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Edney, Lenílson | Sebinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-06",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Cabinho, Tuíco | João Paulo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-06",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Laerte, Naldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-06",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Eusébio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-06",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Juventus",
+   "nota": "[Tonho (2), Newton Gomes]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-06",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Edson (2) | Ademir Toto, Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-06",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Sávio | Alcir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-07",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": "[Lenílson, Márcio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-09",
+   "mandante": "Joinville",
+   "placar": "6-0",
+   "visitante": "Paysandu",
+   "nota": "[João Paulo (4), Britinho, Wagner]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-09",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Katinha (2), Orivaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-09",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-09",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Claudinho, Coutinho, Décio | Júlio César]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-10",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": "[Vacaria, Wilson | Raul, Tomé]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-10",
+   "mandante": "Marcílio Dias",
+   "placar": "0-4",
+   "visitante": "Palmeiras",
+   "nota": "[Lenílson (2), Adelmo, Kituta]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-10",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Rio do Sul",
+   "nota": "[Zezinho, Careca | Sávio, Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Jorge Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Marquinhos, Reginaldo, Sebinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Lenílson, Kituta]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Sávio | Valdir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Tuíco]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-13",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Jorge Guilherme | Ademir Toto]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Britinho, Vargas | Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": "[Laerte | Cabral, Sebinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Avaí",
+   "placar": "1-3",
+   "visitante": "Joaçaba EC",
+   "nota": "[Katinha 65 | Parazinho 40, Júlio César 68, Geraldo 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Danilo 44 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Ademir Toto 24]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Renato]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-16",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Jorge Santos 14]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Katinha | Jair]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Paulo Roberto | Newton Gomes] [Em Capinzal]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Bira Lopes | Mário]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-20",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Jones (2) | Laerte]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-23",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": "[Cabral (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-23",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Edney]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-23",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Claudinho, Jorge Santos | Daniel]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-23",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Laerte 62, Careca 66 | Rinaldo 10]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-23",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Caçadorense",
+   "nota": "[Tuíco 1Tc] [Em Capinzal]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-23",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": "[Vieira | Chico Samara]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-24",
+   "mandante": "Paysandu",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Sérgio 44p, Angioletti 53 | Carlos 08 (contra), Mário 13]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Juarez] [Gol de tiro de meta do goleiro Juarez]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Gildásio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Avaí",
+   "placar": "2-3",
+   "visitante": "Figueirense",
+   "nota": "[Jorge Luiz, Lourival | Cabral, Serginho, Adaírton (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Juventus",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": "[Lara, Tonho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Rio do Sul",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": "[Moura, Sávio, Valdeci | Cabinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Criciúma",
+   "placar": "5-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Careca, Ademir Patrício (3), Laerte | Paulo Sérgio]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-27",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Léo | Vítor Ivo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": "[Edson, Cizo (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Jones | Jorge Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Criciúma",
+   "nota": "[Nilo, Claudinho, Jorge Santos 89 | Ademir Patrício (2) 41, 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Rio do Sul",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": "[Jair (2), Sávio (2) | Arnaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Valmor, Tuíco | Lenílson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-05-30",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Chico Samara | Vanuza]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Orivaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Palmeiras",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": "[Adelmo, Kituta, Lenílson]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Júlio César, Tonho] [Em Capinzal]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-03",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Laerte 19]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-06",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-06",
+   "mandante": "Paysandu",
+   "placar": "0-3",
+   "visitante": "Figueirense",
+   "nota": "[Cabral (2), Sebinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-06",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Lenílson | Parazinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-06",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-06",
+   "mandante": "Juventus",
+   "placar": "2-3",
+   "visitante": "Marcílio Dias",
+   "nota": "[Odilon, Tonho | Alcir, Jean, Leleco]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-07",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Jair (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-07",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Katinha, Zé Paulo | Laerte]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cabral 60]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Sávio | Dito Cola]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Paysandu",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "nota": "[Jorge Guilherme, Jones, Daniel]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Rinaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Juventus",
+   "nota": "[Naldo 56, Ademir Patrício 2T, Laerte 70f | Tato 25, Chicão 2Tc]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-10",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": "[Bagé | Jorge Luiz (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-13",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Chiquinho | Jadir]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-13",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Edney, Kituta | Ademir Toto, Niltinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-14",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Maneca 24 (contra), Vargas 54 | Jorge Luiz 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-14",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Parazinho 52, Geraldo 75 | Jones 24]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-14",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Angioletti 55 | Peninha 39, Leleco 57]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-14",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-14",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Tonho 25 | Cosme 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Juventus",
+   "nota": "[Vargas 10, João Carlos (2) 69, 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Reginaldo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": "[Paulo Sérgio | Lourival, Jorge Luiz]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Vacaria]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": "[Laerte, Ademir Patrício | Angioletti]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1979-06-17",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Eusébio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Claudinho, Jorge Santos]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Edney | Peninha]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Tonho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": "[Ademir Toto, Edson]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-24",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": "[Jones, Vacaria, Betinho (contra), Nico (contra) | Arnaldo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-27",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-27",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Marquinhos]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-27",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Léo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-06-27",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Marco Antônio, Ricardo | Jadir]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Lico 03 | Laerte 36]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Cabral, Lourival (contra)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Sávio | Peninha]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Jorge Santos (2) | Edney]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Caçadorense",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Cabinho, Miúdo, Tuíco | Jones]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-01",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Angioletti (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": "[Lico, Nana, Néia]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-04",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Rio do Sul",
+   "nota": "[Sávio (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-04",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Serrano]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-04",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": "[Lenílson (2), Edney, Márcio | Jorge Luiz]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Müller, Ademir Patrício, Laerte]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Jair 72]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[Orivaldo | Claudinho, Maneca (contra)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": "[Vanuza]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Paysandu",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": "[Aloísio, Lili, Vilmar | Zeca]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Jorge Luiz]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-09",
+   "mandante": "Joaçaba EC",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Júlio César (3) 12, 46, 87]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-11",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": "[Enéas | Lico, Wagner]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-11",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Sebinho (2) 03, 22 | Careca 80]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-11",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Bagé | Nico]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-11",
+   "mandante": "Rio do Sul",
+   "placar": "1-4",
+   "visitante": "Avaí",
+   "nota": "[Fico | Zé Paulo (2), Arlindo, Jorge Luiz]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-11",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Gomes]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-12",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Pepê | Wilson]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-12",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Alcir | Cabral]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": "[Laerte, Naldo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Claudinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Wilsinho (2) | Jones]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-15",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Néia | Nunes]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Pinga]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": "[Ademir Patrício, Naldo (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Claudine | Lenílson]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Décio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-22",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-25",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Bagé | Nana]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-25",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-25",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Katinha | Carlinhos]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-25",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Ademir Patrício | Nana 03]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Avaí",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": "[Juti | Cabral, Edson, Sebinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Rio do Sul",
+   "nota": "[Bira Lopes | Otávio, Sávio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Paulo Roberto]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Lenílson]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Juventus",
+   "nota": "[Tonho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-07-29",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Jones (2), Vanuza]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-01",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Vanil | Nico]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-01",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-01",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Vítor Ivo, Eluzardo]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-01",
+   "mandante": "Avaí",
+   "placar": "2-3",
+   "visitante": "Palmeiras",
+   "nota": "[Katinha (2) | Lenílson, Renato, Sony]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Sebinho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Nico | Ademir Patrício]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Bráulio, Lenílson | Sávio]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Jorge Santos]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Juventus",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Caetano, Cancelier, Tonho | Bim]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Caçadorense",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": "[Ademir, Ernani, Tuíco]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-05",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Paulo Taborda]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": "[Fontan | Edney]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Marrom]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Rio do Sul",
+   "nota": "[Katinha (2), Zé Paulo | Fico (2)]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Paysandu",
+   "placar": "3-0",
+   "visitante": "Juventus",
+   "nota": "[Angioletti (2), Toninho]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Paulo Roberto]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-08",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Eduardo, Vanuza | Niltinho, Pepê]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Lico, Nana]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Balduíno, Serginho | Bira Lopes]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": "[Lenílson, Marílton | Müller, Careca]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Décio, Sávio | Jorge Santos]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Caçadorense",
+   "nota": "[Ademir 26]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": "[Pepê | Galego]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-19",
+   "mandante": "Caçadorense",
+   "placar": "1-3",
+   "visitante": "Figueirense",
+   "nota": "[Rivera | Cabral (2), Sebinho]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-19",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": "[Gildásio, Sidnei | Helinho, Isidoro]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-19",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Jorge Santos, Vítor Ivo]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-22",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Lico]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-22",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Criciúma",
+   "nota": "[Vítor Ivo, Jorge Santos, Bagé]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-22",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": "[Júlio César, Miúdo | Celsinho]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-25",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Ademir Patrício, Careca]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-26",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Balduíno, Edson]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-26",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": "[Paulinho | Miúdo]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-29",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-29",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-08-29",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Décio 02 | Claudinho]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-02",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Edson]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-02",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Paulinho]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-02",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-05",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Pinga]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-05",
+   "mandante": "Criciúma",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": "[Néia 43, Francisco (2) 59, 78]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-05",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Paulo Roberto | Eluzardo]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-09",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": "[Francisco, Mateus, Néia | Cabral]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-09",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Ademir Patrício, Müller]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-09",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-12",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Eluzardo, Jorge Santos]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-12",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Nana]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-12",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Paulo Taborda, Edson]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-16",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Helinho]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-16",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Edson] [Após um pênalti contra o Joaçaba EC aos 78', seus jogadores abandonaram a partida] [Joinville ganhou os pontos da partida] [Placar atribuído: 0-1]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-16",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": "[Jorge Santos (3)]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-19",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cabral, Pinga]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-19",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[Careca 05]"
+  },
+  {
+   "fase": "Hexagonal Final",
+   "data": "1979-09-20",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Francisco 58 | Jorge Santos 33]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=59262AA01B2F508A1431B90AF405AE2C&lang=pt-br"
+}

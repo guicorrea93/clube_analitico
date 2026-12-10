@@ -1,0 +1,1692 @@
+{
+ "jogos_registrados": "210",
+ "jogos_com_resultado": "210",
+ "gols": "509",
+ "completude": "53.76",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Primeiro critério de desempate era o menor número de derrotas. Pesquisa: Marcos Lacerda Queiroz, Lisandro Pavan",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "América",
+   "placar": "3-3",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "Paysandu",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-04-26",
+   "mandante": "Guarany(L)",
+   "placar": "0-WO",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-01",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-03",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-03",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-03",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-03",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-05",
+   "mandante": "Avaí",
+   "placar": "4-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-05",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Guarany(L)",
+   "nota": "[Hercílio Luz ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-10",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-17",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-17",
+   "mandante": "Próspera",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-17",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-17",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-17",
+   "mandante": "Juventus(RS)",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-20",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "Ferroviário",
+   "placar": "2-4",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "Guarany(L)",
+   "placar": "1-4",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "Paysandu",
+   "placar": "1-3",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-24",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-05-30",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "Guarany(L)",
+   "placar": "0-3",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "Almirante Barroso",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-06",
+   "mandante": "América",
+   "placar": "5-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-13",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-13",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-14",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-14",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-14",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-14",
+   "mandante": "Internacional",
+   "placar": "6-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-14",
+   "mandante": "Olímpico",
+   "placar": "5-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-20",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-21",
+   "mandante": "Almirante Barroso",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-21",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-21",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-21",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-21",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-21",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Olímpico",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Guarany(L)",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-06-28",
+   "mandante": "Carlos Renaux",
+   "placar": "3-3",
+   "visitante": "Palmeiras",
+   "nota": "[Palmeiras ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Guarany(L)",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Carlos Renaux",
+   "placar": "2-4",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-05",
+   "mandante": "Próspera",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Almirante Barroso",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Caxias",
+   "placar": "2-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Guarany(L)",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": "[América ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Juventus(RS)",
+   "placar": "5-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-12",
+   "mandante": "Palmeiras",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-19",
+   "mandante": "Próspera",
+   "placar": "5-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-19",
+   "mandante": "Internacional",
+   "placar": "3-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-19",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-19",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-19",
+   "mandante": "Olímpico",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-19",
+   "mandante": "Carlos Renaux",
+   "placar": "1-3",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Próspera",
+   "placar": "3-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Juventus(RS)",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-07-26",
+   "mandante": "Olímpico",
+   "placar": "5-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Paysandu",
+   "placar": "4-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Almirante Barroso",
+   "placar": "0-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-02",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-09",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": "[Partida adiada de 09/08/1970]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Próspera",
+   "placar": "2-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Internacional",
+   "placar": "2-4",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Almirante Barroso",
+   "placar": "4-1",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-16",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-23",
+   "mandante": "Juventus(RS)",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-23",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-23",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-23",
+   "mandante": "Guarany(L)",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-23",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-23",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-25",
+   "mandante": "Almirante Barroso",
+   "placar": "0-3",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-30",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-30",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-30",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-30",
+   "mandante": "Juventus(RS)",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-30",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-08-30",
+   "mandante": "Hercílio Luz",
+   "placar": "4-1",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-07",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-07",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-07",
+   "mandante": "Paysandu",
+   "placar": "2-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-07",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-07",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-07",
+   "mandante": "Guarany(L)",
+   "placar": "2-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-12",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-13",
+   "mandante": "Olímpico",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-13",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-13",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-13",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-13",
+   "mandante": "Juventus(RS)",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-13",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "Avaí",
+   "placar": "5-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "Ferroviário",
+   "placar": "6-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "Guarany(L)",
+   "placar": "1-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "Almirante Barroso",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-20",
+   "mandante": "América",
+   "placar": "4-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-23",
+   "mandante": "Olímpico",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": "[Partida adiada de 30/08/1970]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-23",
+   "mandante": "Caxias",
+   "placar": "2-3",
+   "visitante": "Próspera",
+   "nota": "[Partida adiada de 06/09/1970 devido Ã s chuvas]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Caxias",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Juventus(RS)",
+   "placar": "WO-0",
+   "visitante": "Guarany(L)",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-09-27",
+   "mandante": "Palmeiras",
+   "placar": "4-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Paysandu",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Almirante Barroso",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Caxias",
+   "placar": "0-5",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Figueirense",
+   "placar": "4-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-04",
+   "mandante": "Guarany(L)",
+   "placar": "0-WO",
+   "visitante": "Olímpico",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "América",
+   "placar": "4-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "Olímpico",
+   "placar": "3-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-11",
+   "mandante": "Guarany(L)",
+   "placar": "0-WO",
+   "visitante": "Paysandu",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Figueirense",
+   "placar": "1-3",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Paysandu",
+   "placar": "2-3",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Palmeiras",
+   "placar": "5-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Caxias",
+   "placar": "0-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-18",
+   "mandante": "Ferroviário",
+   "placar": "WO-0",
+   "visitante": "Guarany(L)",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-25",
+   "mandante": "Olímpico",
+   "placar": "4-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-25",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-25",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-25",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-10-25",
+   "mandante": "Avaí",
+   "placar": "WO-0",
+   "visitante": "Guarany(L)",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "Próspera",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": "[Avaí ganhou os pontos da partida]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "Internacional",
+   "placar": "3-4",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "Carlos Renaux",
+   "placar": "0-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-01",
+   "mandante": "América",
+   "placar": "WO-0",
+   "visitante": "Guarany(L)",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-07",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-14",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-14",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-14",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-14",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-14",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-14",
+   "mandante": "Guarany(L)",
+   "placar": "0-WO",
+   "visitante": "Próspera",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "Palmeiras",
+   "placar": "0-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "Carlos Renaux",
+   "placar": "1-3",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "Almirante Barroso",
+   "placar": "0-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "Internacional",
+   "placar": "3-3",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-22",
+   "mandante": "Hercílio Luz",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-25",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": "[Partida adiada de 25/10/1970]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-25",
+   "mandante": "América",
+   "placar": "4-0",
+   "visitante": "Próspera",
+   "nota": "[Partida adiada de 25/10/1970]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-29",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-29",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-29",
+   "mandante": "Próspera",
+   "placar": "WO-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-29",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-29",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-11-29",
+   "mandante": "Guarany(L)",
+   "placar": "0-WO",
+   "visitante": "Internacional",
+   "nota": "[Guarany desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1970-12-06",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FFA88D725479C039529B12723CDB1279&lang=pt-br"
+}

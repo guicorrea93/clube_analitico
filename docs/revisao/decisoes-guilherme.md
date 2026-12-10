@@ -116,7 +116,7 @@ Aceitas também as recomendações das decisões da coleta Oceania:
 - **D-66 e:** A. Nova Zelândia: Tauranga City United = Tauranga City; Takapuna City = Takapuna.
 - **D-66 f:** A. Papua-Nova Guiné: Admiralty Palaiau e Admiralty Island separados até achar fonte; a coleta pesquisa.
 
-Continuam esperando resposta: D-34, D-38 e D-39 (agente 1) e D-60 e D-63 (coleta Brasil, para o fim do plano).
+Continuam esperando resposta: D-34, D-38 e D-39 (agente 1). D-60 e D-63 respondidas em 09/12 (recomendação; feitas pela coleta Brasil, registro "D-60 e D-63" no fim de docs/coleta/pedidos.md).
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -401,10 +401,10 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-57 | Várias | 3 vices em dúvida (COL2, NGA, Copa VEN) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-58 | Alagoano | 1984 com jogos copiados de 1983 | A: tirar os copiados (**respondida 04/12: A**) |
 | D-59 | Estaduais | W.O. com placar 3-0 | A: sem gols (D-15) (**respondida 04/12: A**) |
-| D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções |
+| D-60 | Estaduais | Completar pelo Futebol Nacional? | A: sim, depois das correções (**respondida 09/12: A**) |
 | D-61 | Norte da África | Wikipédia fr para buracos? | C Tunísia; B Argélia (**respondida 09/12: recomendação**) |
 | D-62 | Escocês | Rebaixados de 1938/39 | B: Queen's Park e Raith (**respondida 04/12: B**) |
-| D-63 | Brasil | Identidade de clubes (3 casos) | ver partes |
+| D-63 | Brasil | Identidade de clubes (3 casos) | ver partes (**respondida 09/12: recomendação em todas**) |
 | D-64 | Europa | Identidade de clubes (7 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-65 | Américas | Identidade de clubes (4 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes (**respondida 09/12: recomendação em todas**) |

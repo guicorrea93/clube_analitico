@@ -152,7 +152,11 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    `docs/coleta/pedidos.md`); de 04/12 a 08/12 os estaduais do plano, do Carioca ao Mineiro (registro "Correções da
    revisão de 03/12 — coleta Brasil, estaduais" no fim de `pedidos.md`; o que espera o Guilherme ou a 3ª fonte está no
    item 3 dele). CL4-022 feito em 08/12 (registro "CL4-022" no fim de `pedidos.md`). Paulista, A2, Série C e Copa do plano feitos em 09/12,
-   e a Copa do Brasil 2026 incluída (registros no fim de `pedidos.md`). Próximo: D-60 e D-63; depois o Potiguar. O Potiguar (`bra-rn-1`, 15º do RNF) só depois, com pesquisa e escopo antes.
+   e a Copa do Brasil 2026 incluída (registros no fim de `pedidos.md`). D-60 e D-63 feitas em 09/12 (o Guilherme
+   aceitou as recomendações; registro "D-60 e D-63" no fim de `pedidos.md`): PE 1990-1993, BA (as edições sem jogos que o
+   Futebol Nacional tem e 1991), SC (17 anos de 1964 a 1993), GO 1945 e 1995 e CE 1974 e 1995 vêm do Futebol Nacional
+   (`coleta/comum/futebol_nacional.py`, `edicoes.FUTEBOL_NACIONAL`). **Plano da revisão de 03/12 concluído.** Próximo: o
+   Potiguar (`bra-rn-1`, 15º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
    - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
      RSSSF e a Wikipédia em todos os anos.
@@ -635,6 +639,17 @@ herdada do jogo de cima).
   Linha da página quebrada no meio do sufixo ("Juventus \n(RSU)", Catarinense 1976) perde o jogo: `rsssf.CORRECOES`.
 - **Na pesquisa de um estado novo:** conferir a página da RSSSF que repete outro ano (Alagoano 1984 = 1983, Paraense
   1971 = 1970) e a que traz a 2ª divisão junto (Gaúcho 1986-1987, "Second Level").
+- **Futebol Nacional no lugar da RSSSF (D-60, 09/12):** `coleta/comum/futebol_nacional.py` copia a edição de
+  `revisao/BRB/fn_jogos.json` para `data/coleta/<slug>/futebolnacional/<temporada>.json` (`python
+  coleta/comum/futebol_nacional.py <slug> <UF> <temporada>...`) e a lê no formato da RSSSF; o importador usa a edição
+  quando ela está em `edicoes.FUTEBOL_NACIONAL` (temporada -> motivo). Critério: a RSSSF tem menos de 90% dos jogos dele.
+  O que o leitor já resolve: grupo pelos clubes que jogam entre si (a página erra o rótulo), "__/__/____" (rodada sem
+  data, fica na fase de cima), "[Cancelado]" (sai, vai para o relatório), "0-WO" (W.O. do visitante), "X ganhou os
+  pontos" (vitória sem gols, placar de campo na nota), data que não existe, autores "[A | B]". Fases que a leitura
+  geral não acerta: `edicoes.FASES_FN` (título -> fase, por temporada; Catarinense). Nesses anos o ogol só dá a
+  identidade (o calendário parcial dele casou a final do Pernambucano de 1991 com outro jogo) e o `datas_corrigidas.csv`
+  não vale (as correções desses anos vieram do próprio Futebol Nacional). As grafias dele mudam ("Victoria", "CF
+  Ypiranga", "Juventus(RS)", "Goiaz"): conferir os clubes novos contra o pacote anterior e casar em `NOME_CODIGO`.
 
 **Amazonense (o que valeu aprender)**
 - **A RSSSF Brasil pode sair do ar no meio do download** (02/12): o baixador vai para a cópia do Internet Archive e anota

@@ -5,9 +5,9 @@ Gerado por `python coleta/bra-pe-1/importar.py`. Pacote em `data/coleta/bra-pe-1
 
 **Temporadas:** 1915 a 2026, 112 edições (escopo aprovado pelo Guilherme em 27/11/2026). Nenhum título dividido. A
 edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar. Edições sem página da RSSSF e sem
-jogos no ogol (1991-1993) entram só com campeão e vice.
+jogos no ogol entram só com campeão e vice (nenhuma desde 09/12/2026: 1991-1993 vêm do Futebol Nacional).
 
-**Fontes:** RSSSF Brasil (`tablesfq/pe{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1990-1993, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesfq/pe{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
 edição e o código de cada clube); Wikipédia em português (artigo "Campeonato Pernambucano de Futebol Masculino":
 campeão e vice de cada ano, segunda fonte).
 
@@ -94,10 +94,10 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1987 | RSSSF | 11 | 83 (0) | 186 | 0 | 4 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 12 | 142 (0) | 370 | 2 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 12 | 37 (0) | 93 | 0 | 2 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | ogol | 2 | 2 (2) | 9 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1990 | RSSSF | 12 | 139 (0) | 357 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF + ogol | 13 | 91 (2) | 286 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 9 | 101 (0) | 255 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 9 | 93 (0) | 273 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 16 | 177 (0) | 512 | 0 | 3 / 6 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 10 | 184 (0) | 571 | 0 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 124 (0) | 322 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1523,44 +1523,66 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1990
 
-- tabela publicada x jogos — Segunda fase / Grupo A: Santa Cruz tabela [7, 7, 0, 0, 16, 1] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Náutico tabela [7, 5, 1, 1, 12, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Sport tabela [7, 4, 2, 1, 21, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Paulistano-PE tabela [7, 2, 2, 3, 6, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Estudantes tabela [7, 1, 2, 4, 2, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Santo Amaro-PE tabela [7, 1, 2, 4, 1, 11] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Sete de Setembro-PE tabela [7, 1, 2, 4, 7, 18] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo A: Central tabela [7, 0, 3, 4, 3, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: América-PE tabela [3, 3, 0, 0, 9, 1] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Atlético Caruaru tabela [3, 1, 1, 1, 2, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Íbis tabela [3, 0, 2, 1, 1, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Grupo B: Ferroviário do Recife tabela [3, 0, 1, 2, 1, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estudantes
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Cruz
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sport
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Íbis
+- jogos do Futebol Nacional (139): a página do Futebol Nacional tem só 37 dos 139 jogos (o 1º turno pela metade, sem o 2º turno)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Estudantes
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Íbis
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
 - Estudantes — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estudantes)
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
-- vencedor da final pelos jogos (Sport) diferente do campeão oficial (Santa Cruz); fica o oficial
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
 
 ### 1991
 
-- jogo só no ogol, incluído em Final: Náutico 3-3 Sport (1991-12-08)
-- jogo só no ogol, incluído em Final: Sport 3-0 Náutico (1991-12-15)
+- jogos do Futebol Nacional (91): a RSSSF Brasil não tem a página; o ogol só tem a final
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Estudantes
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Íbis
+- Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
+- Estudantes — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estudantes)
+- Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
+- Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
 
 ### 1992
 
-- sem ocorrências
+- jogos do Futebol Nacional (101): a RSSSF Brasil não tem a página (404 no site e no Internet Archive) e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Destilaria
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Estudantes
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
+- Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
+- Destilaria — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Estudantes — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estudantes)
+- Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
+- Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
+- Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sport
 
 ### 1993
 
-- sem ocorrências
+- jogos do Futebol Nacional (93): a RSSSF Brasil não tem a página (404 no site e no Internet Archive) e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Central
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Destilaria
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Estudantes
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Náutico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Sport
+- Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
+- Destilaria — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Destilaria)
+- Estudantes — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estudantes)
+- Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
+- Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
+- Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
 
 ### 1994
 
@@ -1586,7 +1608,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Casa Caiada — clube que o ogol não tem; entra só pela RSSSF
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central)
 - Centro Limoeirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Centro Limoeirense)
-- Destilaria — clube que o ogol não tem; entra só pela RSSSF
+- Destilaria — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Destilaria)
 - Estudantes — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estudantes)
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)

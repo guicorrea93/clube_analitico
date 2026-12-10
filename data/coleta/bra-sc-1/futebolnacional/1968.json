@@ -1,0 +1,204 @@
+{
+ "jogos_registrados": "24",
+ "jogos_com_resultado": "24",
+ "gols": "59",
+ "completude": "59.32",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Lisandro Pavan",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1968-01-28",
+   "mandante": "Almirante Barroso",
+   "placar": "3-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-02-03",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-02-11",
+   "mandante": "Ferroviário",
+   "placar": "2-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-02-18",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-02",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-10",
+   "mandante": "Guarany(L)",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-17",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-24",
+   "mandante": "Metropol",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-31",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-03-31",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-07",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-14",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-21",
+   "mandante": "Figueirense",
+   "placar": "3-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-04-28",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-01",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-05",
+   "mandante": "Comerciário",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-11",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-15",
+   "mandante": "Perdigão",
+   "placar": "2-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-19",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-05-26",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1968-06-01",
+   "mandante": "Metropol",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1968-06-08",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1968-06-15",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1968-06-29",
+   "mandante": "Comerciário",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": "[Darlan, Jair]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FE37E5A418B3FA534133CC6ED87395B1&lang=pt-br"
+}

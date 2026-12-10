@@ -9,7 +9,7 @@ FCF em 2008 (Ato nº 11/2008). 17 edições sem jogos em nenhuma fonte (1916-191
 só com campeão e vice. 1992 teve título dividido entre Fortaleza, Ceará, Tiradentes e Icasa; em 2004 não houve final
 (o STJD deu o título ao Fortaleza).
 
-**Fontes:** RSSSF Brasil (`tablesae/ce{ano}.htm`: jogos, fases, datas, autores e tabelas; quando o site não respondeu,
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1974 e 1995, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesae/ce{ano}.htm`: jogos, fases, datas, autores e tabelas; quando o site não respondeu,
 a cópia do Internet Archive, listada em `data/coleta/bra-ce-1/rsssfbrasil/origem.json`); ogol (calendário de cada edição
 e o código de cada clube); Wikipédia em português (artigo "Campeonato Cearense de Futebol Masculino": campeão e vice
 de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`cetops.htm`).
@@ -80,7 +80,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 | RSSSF | 8 | 89 (0) | 279 | 0 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 9 | 109 (0) | 289 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 11 | 124 (0) | 299 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 11 | 94 (0) | 272 | 0 | 3 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 11 | 132 (0) | 408 | 59 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 11 | 78 (0) | 189 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 10 | 133 (0) | 358 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 10 | 177 (0) | 433 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,7 +101,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 | RSSSF | 10 | 112 (0) | 279 | 0 | 11 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 132 (0) | 365 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 11 | 169 (168) | 410 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 12 | 133 (0) | 337 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 12 | 193 (0) | 496 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 16 | 187 (0) | 550 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -750,39 +750,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1974
 
-- tabela publicada x jogos — 2. turno - classificatória / -: Ceará tabela [10, 9, 1, 0, 39, 7] jogos [23, 16, 3, 4, 52, 22] — a tabela conta 10 jogos e as fontes trazem 23
-- tabela publicada x jogos — 2. turno - classificatória / -: Fortaleza tabela [10, 8, 1, 1, 36, 6] jogos [24, 17, 4, 3, 61, 20] — a tabela conta 10 jogos e as fontes trazem 24
-- tabela publicada x jogos — 2. turno - classificatória / -: Ferroviário-CE tabela [10, 7, 0, 3, 29, 12] jogos [21, 12, 4, 5, 45, 20] — a tabela conta 10 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2. turno - classificatória / -: Tiradentes-CE tabela [10, 5, 3, 2, 15, 10] jogos [21, 7, 4, 10, 21, 27] — a tabela conta 10 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2. turno - classificatória / -: Icasa tabela [10, 3, 3, 4, 11, 11] jogos [18, 7, 5, 6, 22, 24] — a tabela conta 10 jogos e as fontes trazem 18
-- tabela publicada x jogos — 2. turno - classificatória / -: Guarani de Juazeiro tabela [10, 3, 3, 4, 11, 16] jogos [15, 5, 4, 6, 17, 23] — a tabela conta 10 jogos e as fontes trazem 15
-- tabela publicada x jogos — 2. turno - classificatória / -: Maguari tabela [10, 4, 0, 6, 13, 21] jogos [12, 3, 3, 6, 13, 15] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — 2. turno - classificatória / -: Calouros do Ar tabela [10, 3, 1, 6, 10, 25] jogos [13, 2, 3, 8, 9, 22] — a tabela conta 10 jogos e as fontes trazem 13
-- tabela publicada x jogos — 2. turno - classificatória / -: América-CE tabela [10, 2, 1, 7, 10, 26] jogos [14, 1, 3, 10, 13, 44] — a tabela conta 10 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2. turno - classificatória / -: Guarany tabela [10, 1, 3, 6, 9, 30] jogos [14, 3, 2, 9, 15, 34] — a tabela conta 10 jogos e as fontes trazem 14
-- tabela publicada x jogos — 2. turno - classificatória / -: Quixadá tabela [10, 1, 2, 7, 8, 27] jogos [13, 2, 3, 8, 4, 21] — a tabela conta 10 jogos e as fontes trazem 13
-- tabela publicada x jogos — Final / -: Fortaleza tabela [30, 23, 4, 3, 87, 22] jogos [24, 17, 4, 3, 61, 20] — a tabela conta 30 jogos e as fontes trazem 24
-- tabela publicada x jogos — Final / -: Ceará tabela [30, 22, 4, 4, 82, 26] jogos [23, 16, 3, 4, 52, 22] — a tabela conta 30 jogos e as fontes trazem 23
-- tabela publicada x jogos — Final / -: Ferroviário-CE tabela [28, 16, 4, 8, 60, 30] jogos [21, 12, 4, 5, 45, 20] — a tabela conta 28 jogos e as fontes trazem 21
-- tabela publicada x jogos — Final / -: Tiradentes-CE tabela [28, 11, 6, 11, 34, 35] jogos [21, 7, 4, 10, 21, 27] — a tabela conta 28 jogos e as fontes trazem 21
-- tabela publicada x jogos — Final / -: Icasa tabela [24, 8, 7, 9, 27, 31] jogos [18, 7, 5, 6, 22, 24] — a tabela conta 24 jogos e as fontes trazem 18
-- tabela publicada x jogos — Final / -: Guarani de Juazeiro tabela [24, 8, 7, 9, 27, 36] jogos [15, 5, 4, 6, 17, 23] — a tabela conta 24 jogos e as fontes trazem 15
-- tabela publicada x jogos — Final / -: Maguari tabela [20, 6, 3, 11, 21, 29] jogos [12, 3, 3, 6, 13, 15] — a tabela conta 20 jogos e as fontes trazem 12
-- tabela publicada x jogos — Final / -: Guarany tabela [20, 4, 5, 11, 22, 49] jogos [14, 3, 2, 9, 15, 34] — a tabela conta 20 jogos e as fontes trazem 14
-- tabela publicada x jogos — Final / -: Calouros do Ar tabela [20, 4, 4, 12, 16, 42] jogos [13, 2, 3, 8, 9, 22] — a tabela conta 20 jogos e as fontes trazem 13
-- tabela publicada x jogos — Final / -: Quixadá tabela [20, 2, 4, 14, 11, 45] jogos [13, 2, 3, 8, 4, 21] — a tabela conta 20 jogos e as fontes trazem 13
-- tabela publicada x jogos — Final / -: América-CE tabela [20, 2, 4, 14, 17, 59] jogos [14, 1, 3, 10, 13, 44] — a tabela conta 20 jogos e as fontes trazem 14
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Calouros do Ar
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Icasa
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Maguari
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Quixadá
+- jogos do Futebol Nacional (132): a página do Futebol Nacional tem 94 dos 132 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Calouros do Ar
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ceará
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Fortaleza
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Icasa EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Maguary EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Quixadá
 - Calouros do Ar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Calouros do Ar)
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
-- Maguari — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Maguari)
+- Icasa EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
+- Maguary EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Maguari)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 
 ### 1975
@@ -1261,20 +1240,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Calouros do Ar
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Icasa
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itapipoca
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Quixadá
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Uruburetama
+- jogos do Futebol Nacional (193): a página do Futebol Nacional tem 133 dos 193 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Calouros do Ar
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ceará
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Fortaleza
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Icasa EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itapipoca
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Quixadá
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Uruburetama
 - Calouros do Ar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Calouros do Ar)
 - Ceará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ceará)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
-- Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
+- Icasa EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Itapipoca — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itapipoca)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
-- Uruburetama — clube que o ogol não tem; entra só pela RSSSF
+- Uruburetama — clube que o ogol não tem; entra só pelo Futebol Nacional
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ferroviário-CE
 
 ### 1996

@@ -1,0 +1,948 @@
+{
+ "jogos_registrados": "117",
+ "jogos_com_resultado": "117",
+ "gols": "256",
+ "completude": "67.03",
+ "campeao": "Bahia",
+ "artilheiro": "Vandick (Bahia) 21 gols",
+ "observacoes": "Campeonato disputado em 4 turnos. Cada turno era formado por 2 grupos de 5 clubes (2 turnos eram disputados dentro do grupo e 2 turnos um grupo contra o outro). Cada turno vencido garantia 2 pontos ao vencedor na fase final. Na final, quem fizesse 8 pontos seria o campeão Pesquisa: Pedro Nunes, Gerson Rodrigues",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Galícia",
+   "nota": "[Gedeon (contra), Augusto, Ronaldo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "nota": "[Marcos Jorge]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-06-30",
+   "mandante": "AE Catuense",
+   "placar": "3-0",
+   "visitante": "Jacuipense",
+   "nota": "[Coutinho (3)]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-04",
+   "mandante": "Bahia",
+   "placar": "4-0",
+   "visitante": "Itabuna",
+   "nota": "[Vandick (3), Marcelo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-04",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": "[Marcos Jorge | Robertinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-04",
+   "mandante": "AE Catuense",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": "[Coutinho, Édson Almeida]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Galícia",
+   "placar": "1-3",
+   "visitante": "Bahia",
+   "nota": "[Samarone | Jorginho, Gedeon (contra), Marcelo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Itabuna",
+   "nota": "[Osmar (2), Mário Carlos]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-07",
+   "mandante": "Vitória",
+   "placar": "2-0",
+   "visitante": "Ypiranga",
+   "nota": "[Tarcísio, Wagner]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-10",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": "[Vandick]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-10",
+   "mandante": "Galícia",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": "[Wilton, Samarone]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-10",
+   "mandante": "Ypiranga",
+   "placar": "1-0",
+   "visitante": "Jacuipense",
+   "nota": "[Acácio]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-10",
+   "mandante": "Serrano",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": "[Roberto Gaúcho, Wilton]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-12",
+   "mandante": "Vitória",
+   "placar": "3-0",
+   "visitante": "Jacuipense",
+   "nota": "[Badu, André Carpes, Yêdo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "AE Catuense",
+   "nota": "[Agnaldo | Coutinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-14",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": "[Murrah]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-16",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": "[Marcelo, Jorginho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1991-07-16",
+   "mandante": "Serrano",
+   "placar": "1-4",
+   "visitante": "AE Catuense",
+   "nota": "[Coutinho (2), Luís Carlos (2)]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1991-07-20",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1991-07-20",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "AE Catuense",
+   "nota": "[Edmilson | Adnaildo]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1991-07-28",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": "[Gil, Naldinho]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1991-07-28",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": "[Ronaldo]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1991-07-31",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1991-08-04",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": "[Marcelo, Luís Henrique | Ronaldo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-07",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "nota": "[Marcelo, Luís Henrique, Jorginho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-07",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-07",
+   "mandante": "Jacuipense",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-07",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "AE Catuense",
+   "nota": "[Coutinho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-11",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-11",
+   "mandante": "Galícia",
+   "placar": "1-0",
+   "visitante": "Serrano",
+   "nota": "[Wilton]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-11",
+   "mandante": "AE Catuense",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "nota": "[Márcio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-11",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": "[Alcino | Acácio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-14",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "Serrano",
+   "nota": "[Vandick (3), Naldinho, Marcelo, Jorginho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-14",
+   "mandante": "Itabuna",
+   "placar": "0-3",
+   "visitante": "Vitória",
+   "nota": "[Roberto Gaúcho (3)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-14",
+   "mandante": "Jacuipense",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-14",
+   "mandante": "Ypiranga",
+   "placar": "1-2",
+   "visitante": "Galícia",
+   "nota": "[Ademir | Samarone, Marco Antônio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-14",
+   "mandante": "AE Catuense",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "nota": "[Coutinho (2), Márcio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-18",
+   "mandante": "Jacuipense",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": "[Vandick, Jorginho]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-18",
+   "mandante": "Fluminense",
+   "placar": "1-2",
+   "visitante": "Vitória",
+   "nota": "[Márcio | Célio, Sidney]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-18",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Itabuna",
+   "nota": "[Beto | Da Costa]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-22",
+   "mandante": "AE Catuense",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-22",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-22",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Itabuna",
+   "nota": "[Renilson (2)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-22",
+   "mandante": "Jacuipense",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-22",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-25",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "AE Catuense",
+   "nota": "[Souza | Dito]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-25",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "nota": "[Renilson]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-25",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Serrano",
+   "nota": "[Alcino]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1991-08-25",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "Jacuipense",
+   "nota": "[Biro-Biro]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1991-08-28",
+   "mandante": "Vitória",
+   "placar": "0-3",
+   "visitante": "Bahia",
+   "nota": "[Luís Henrique, Lima, Gil]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1991-08-28",
+   "mandante": "Galícia",
+   "placar": "0-1",
+   "visitante": "AE Catuense",
+   "nota": "[Luís Carlos]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1991-09-01",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Luís Henrique | André Carpes]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1991-09-01",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": "[Wilton]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1991-09-08",
+   "mandante": "AE Catuense",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1991-09-11",
+   "mandante": "Bahia",
+   "placar": "3-2",
+   "visitante": "AE Catuense",
+   "nota": "[Vandick (2), Jorginho | Márcio, César]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Itabuna",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": "[Vandick]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Galícia",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": "[Paulo Juruna, Gildo | Charles]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Vitória",
+   "placar": "4-0",
+   "visitante": "Serrano",
+   "nota": "[Wagner, Badu, Marques (contra), André Carpes]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-15",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-18",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Atlético",
+   "nota": "[Osmar, Neto, Carlinhos Feirense]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-18",
+   "mandante": "Itabuna",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-18",
+   "mandante": "Ypiranga",
+   "placar": "0-0",
+   "visitante": "Serrano",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-18",
+   "mandante": "Jacuipense",
+   "placar": "3-0",
+   "visitante": "AE Catuense",
+   "nota": "[Dão (2), Ieiê]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-22",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-22",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Itabuna",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-22",
+   "mandante": "Jacuipense",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Biro-Biro | Agnaldo]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-22",
+   "mandante": "AE Catuense",
+   "placar": "1-0",
+   "visitante": "Serrano",
+   "nota": "[Coutinho]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-25",
+   "mandante": "AE Catuense",
+   "placar": "2-2",
+   "visitante": "Vitória",
+   "nota": "[Coutinho, César | Wagner]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-25",
+   "mandante": "Jacuipense",
+   "placar": "0-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-26",
+   "mandante": "Bahia",
+   "placar": "4-1",
+   "visitante": "Atlético",
+   "nota": "[Luís Henrique (2), Gil (2) | Alcino]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-26",
+   "mandante": "Galícia",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": "[Souza | Ronaldo, Edmilson]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-29",
+   "mandante": "Galícia",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": "[Lima, Luís Henrique]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-29",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": "[Pedro Matonha, Osvaldinho]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-29",
+   "mandante": "Jacuipense",
+   "placar": "3-2",
+   "visitante": "Serrano",
+   "nota": "[Biro-Biro (2), Dão | Bernardo, Toninho]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1991-09-29",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Vitória",
+   "nota": "[Beto]"
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1991-10-02",
+   "mandante": "Jacuipense",
+   "placar": "3-1",
+   "visitante": "Bahia",
+   "nota": "[Dão, Edinho, Biro-Biro | Dico]"
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1991-10-02",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Vitória",
+   "nota": "[Baiano, Edmilson]"
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1991-10-05",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "nota": "[Célio Lino, André Carpes | Osmar]"
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1991-10-06",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Jacuipense",
+   "nota": "[Gil, Vandick | Dão]"
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1991-10-09",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Jacuipense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1991-10-13",
+   "mandante": "Jacuipense",
+   "placar": "1-3",
+   "visitante": "Fluminense",
+   "nota": "[Dão | Osmar (2), Ronaldo]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-19",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": "[André Carpes (2) | Alcino]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-20",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Jacuipense",
+   "nota": "[Ueslei, Luís Henrique]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-20",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": "[Dú]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-20",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": "[Júnior]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-20",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "AE Catuense",
+   "nota": "[Osmar, Edmilson | Márcio (2)]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-23",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": "[Luís Henrique, Vandick]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-23",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": "[Júnior]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-24",
+   "mandante": "Galícia",
+   "placar": "1-2",
+   "visitante": "Jacuipense",
+   "nota": "[Paulo Juruna | Dão, Biro-Biro]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-26",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Itabuna",
+   "nota": "[Agnaldo]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-27",
+   "mandante": "Bahia",
+   "placar": "4-2",
+   "visitante": "AE Catuense",
+   "nota": "[Vandick (2), Gil, Luís Henrique | Dito, Márcio]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-27",
+   "mandante": "Serrano",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": "[Bernardo | Ronaldo]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-27",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Jacuipense",
+   "nota": "[Biro-Biro]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-30",
+   "mandante": "Galícia",
+   "placar": "0-6",
+   "visitante": "Vitória",
+   "nota": "[Vitor (2), Wagner, André Carpes, Alex Alves, Gil]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-10-31",
+   "mandante": "AE Catuense",
+   "placar": "0-1",
+   "visitante": "Itabuna",
+   "nota": "[Zé Berola]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-02",
+   "mandante": "Galícia",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": "[Índio | Senegal]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-03",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-03",
+   "mandante": "Itabuna",
+   "placar": "2-1",
+   "visitante": "Serrano",
+   "nota": "[Osvaldinho, Toninho Carlos | Caçapa]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-03",
+   "mandante": "Fluminense",
+   "placar": "3-2",
+   "visitante": "Jacuipense",
+   "nota": "[Osmar (2), Ronaldo | Biro-Biro (2)]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-03",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "AE Catuense",
+   "nota": ""
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-06",
+   "mandante": "Ypiranga",
+   "placar": "3-2",
+   "visitante": "Fluminense",
+   "nota": "[Júnior (2), Piti | Edmilson, Ronaldo]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-06",
+   "mandante": "AE Catuense",
+   "placar": "0-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Serrano",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": "[Vandick]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Vitória",
+   "placar": "4-2",
+   "visitante": "Fluminense",
+   "nota": "[Marcos Severo (2), Vitor, Roberto Gaúcho | Ronaldo (2)]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Ypiranga",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": "[Zanon, Alcino]"
+  },
+  {
+   "fase": "4º Turno - 1ª Fase",
+   "data": "1991-11-10",
+   "mandante": "Jacuipense",
+   "placar": "2-2",
+   "visitante": "Itabuna",
+   "nota": "[Olveira, João Almeida | Zé Renatinho, Badon]"
+  },
+  {
+   "fase": "4º Turno - Semifinal",
+   "data": "1991-11-13",
+   "mandante": "Serrano",
+   "placar": "0-1",
+   "visitante": "Bahia",
+   "nota": "[Naldinho 73]"
+  },
+  {
+   "fase": "4º Turno - Semifinal",
+   "data": "1991-11-13",
+   "mandante": "Itabuna",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Zé Ratinho]"
+  },
+  {
+   "fase": "4º Turno - Semifinal",
+   "data": "1991-11-17",
+   "mandante": "Bahia",
+   "placar": "3-3",
+   "visitante": "Serrano",
+   "nota": "[Vandick, Luís Henrique, Marcelo | Júnior (3)]"
+  },
+  {
+   "fase": "4º Turno - Semifinal",
+   "data": "1991-11-17",
+   "mandante": "Vitória",
+   "placar": "3-2",
+   "visitante": "Itabuna",
+   "nota": "[Roberto Gaúcho (2), André Carpes | Pedro Matonha (2)]"
+  },
+  {
+   "fase": "4º Turno - Final",
+   "data": "1991-11-20",
+   "mandante": "Vitória",
+   "placar": "1-3",
+   "visitante": "Bahia",
+   "nota": "[Wagner | Vandick, Gil, Lima]"
+  },
+  {
+   "fase": "4º Turno - Final",
+   "data": "1991-11-24",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Jorginho]"
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-01",
+   "mandante": "Bahia",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "nota": "[Vandick (2) | Osmar, Ronaldo, Zelito]"
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-08",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": "[Edmilson | Wagner Basílio]"
+  },
+  {
+   "fase": "Final",
+   "data": "1991-12-12",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "nota": "[Naldinho 54, Luís Henrique 61, Vandick 83]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F95A0EF726F7F33D56B321DE22B00ED1&lang=pt-br"
+}

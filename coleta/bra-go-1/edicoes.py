@@ -21,7 +21,16 @@ NAO_OFICIAIS: dict[str, str] = {}
 
 # edições sem página da RSSSF e sem jogos no ogol: entram só com campeão e vice (decisão do Guilherme, 25/11/2026); 1945 tem
 # página, mas só com a tabela final, sem os jogos
-SEM_JOGOS = {"1945", "1946", "1950", "1951", "1960", "1963", "1965", "1966"}
+SEM_JOGOS = {"1946", "1950", "1951", "1960", "1963", "1965", "1966"}   # 1945 saiu em 09/12/2026 (D-60)
+# edições cujos jogos vêm do Futebol Nacional (D-60, decisão do Guilherme em 09/12/2026), no lugar da página da RSSSF:
+# temporada -> motivo. Páginas em data/coleta/bra-go-1/futebolnacional/ (coleta/comum/futebol_nacional.py). Critério: a
+# RSSSF tem menos de 90% dos jogos do Futebol Nacional (onde tem quase todos, fica a RSSSF, que traz as tabelas)
+FUTEBOL_NACIONAL: dict[str, str] = {
+    "1945": "a RSSSF Brasil não tem os jogos (a página só traz a tabela); o Futebol Nacional tem 14",
+    "1995": "a página da RSSSF tem 212 dos 256 jogos do Futebol Nacional",
+}
+# título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
+FASES_FN: dict[str, dict[str, str]] = {}
 
 
 def ano_de(temporada: str) -> int:

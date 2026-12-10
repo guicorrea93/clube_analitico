@@ -4,11 +4,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 1. O que temos
 
-- **Edições:** 83, de 1944 a 2026; sem nenhum jogo: 1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966.
-- **Jogos:** 8690; **gols:** 22381; **gols com autor:** 2965 (13%); **cartões:** 0.
-- **Clubes:** 61; **artilheiros:** 82 temporadas com artilheiro (89 linhas, com empates).
-- **Classificação final:** 75 temporadas; **rodada a rodada:** 18 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2250 linhas.
+- **Edições:** 83, de 1944 a 2026; sem nenhum jogo: 1946, 1950, 1951, 1960, 1963, 1965, 1966.
+- **Jogos:** 8745; **gols:** 22520; **gols com autor:** 2965 (13%); **cartões:** 0.
+- **Clubes:** 63; **artilheiros:** 82 temporadas com artilheiro (89 linhas, com empates).
+- **Classificação final:** 76 temporadas; **rodada a rodada:** 18 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 2196 linhas.
 - **No banco (`db/futebol.db`):** sim (83 edições, 8678 jogos).
 - **Observação da competição:** 1ª divisão de Goiás, de 1944 a 2026 (1944-1962: era amadora, o campeonato de Goiânia que a FGF conta como Goiano). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -16,15 +16,15 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 **Temporadas:** 1944 a 2026, 83 edições (escopo aprovado pelo Guilherme em 25/11/2026; a conta da FGF). 1944-1962 é a era amadora (o campeonato de Goiânia, que a FGF conta como Goiano); profissional desde 1963. Ficam fora os campeonatos de Goiânia de 1940 e 1943 e o "Campeonato Estadual de Goiás" amador, que a FGF não reconhece. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
-**Fontes:** RSSSF Brasil (`tablesfq/go{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo "Campeonato Goiano de Futebol Masculino": campeão e vice de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`gotops.htm`).
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1945 e 1995, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesfq/go{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo "Campeonato Goiano de Futebol Masculino": campeão e vice de cada ano, segunda fonte). Artilheiros pela lista da RSSSF (`gotops.htm`).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela, fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória sem gols (decisão D-15). Autores dos gols só entram quando a soma bate com o placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 179 tabelas fecham com os jogos e 100 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1947, 1948, 1953, 1954, 1956, 1959, 1962, 1964, 1967, 1968, 1969, 1972, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2020, 2021, 2024.
-- Temporadas sem tabela para conferir: 1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 176 tabelas fecham com os jogos e 96 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1947, 1948, 1953, 1954, 1956, 1959, 1962, 1964, 1967, 1968, 1969, 1972, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1994, 1996, 1998, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2020, 2021, 2024.
+- Temporadas sem tabela para conferir: 1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966, 1995, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -33,24 +33,25 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
-| 1940s | 122 | 76% | 0% | 0% | 0% | 0% | 0% | 8% | 0.0 |
+| 1940s | 133 | 78% | 0% | 0% | 0% | 0% | 0% | 8% | 0.0 |
 | 1950s | 454 | 100% | 0% | 2% | 0% | 0% | 0% | 3% | 0.0 |
 | 1960s | 493 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1154 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1775 | 100% | 0% | 10% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2150 | 81% | 6% | 62% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2194 | 91% | 6% | 61% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1155 | 100% | 29% | 93% | 0% | 0% | 0% | 35% | 0.0 |
 | 2010s | 850 | 100% | 100% | 87% | 0% | 0% | 0% | 26% | 0.0 |
 | 2020s | 537 | 100% | 100% | 73% | 0% | 0% | 0% | 84% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8574; ogol: 116.
+**Fonte de cada jogo:** RSSSF Brasil: 8362; Futebol Nacional: 267; ogol: 116.
 
 ## 5. Formato ao longo do tempo
 
 **Número de clubes:**
 
 - 1944: 5 clubes
-- 1945 a 1946:  clubes
+- 1945: 4 clubes
+- 1946:  clubes
 - 1947: 8 clubes
 - 1948: 7 clubes
 - 1949: 6 clubes
@@ -87,7 +88,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988 a 1991: 14 clubes
 - 1992: 16 clubes
 - 1993 a 1994: 18 clubes
-- 1995: 14 clubes
+- 1995: 17 clubes
 - 1996: 12 clubes
 - 1997: 13 clubes
 - 1998 a 1999: 12 clubes
@@ -107,8 +108,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato de cada edição** (fases na ordem; grupos; mata-mata):
 
-- 1944: pontos corridos
-- 1945 a 1946: 
+- 1944 a 1945: pontos corridos
+- 1946: 
 - 1947 a 1949: pontos corridos
 - 1950 a 1951: 
 - 1952 a 1959: pontos corridos
@@ -129,7 +130,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1991: pontos corridos
 - 1992: pontos corridos + 2 grupos + pontos corridos
 - 1993 a 1994: pontos corridos + 2 grupos + mata-mata
-- 1995: 2 grupos + pontos corridos + 2 grupos + pontos corridos + mata-mata
+- 1995: 2 grupos + pontos corridos + mata-mata + 2 grupos + pontos corridos + mata-mata
 - 1996: pontos corridos
 - 1997: pontos corridos + mata-mata + 2 grupos
 - 1998: pontos corridos + mata-mata
@@ -143,11 +144,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2023 a 2025: pontos corridos + mata-mata
 - 2026: 2 grupos + pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (56); Final (38); Segunda fase (30); Semifinal (29); Fase única (18); Fase final (15); Quartas de final (8); Terceira fase (3); Torneio de rebaixamento (2); 1º Turno (1); 1º Turno - Semifinal (1); 1º Turno - Final (1); 2º Turno (1); 2º Turno - Semifinal (1); 2º Turno - Final (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (56); Final (38); Segunda fase (30); Semifinal (28); Fase única (19); Fase final (16); Quartas de final (9); Terceira fase (2); Torneio de rebaixamento (2); 1º Turno (1); 1º Turno - Semifinal (1); 1º Turno - Final (1); 2º Turno (1); 2º Turno - Semifinal (1); 2º Turno - Final (1); Primeira fase - Final (1).
 
 **Observações das edições:**
 
-- 1945: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1946: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1950: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1951: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
@@ -218,6 +218,7 @@ Registradas nos módulos de `coleta/bra-go-1/`; cada uma também aparece no rela
 - **Atlético:** atletico-goianiense
 - **Atletico:** atletico-goianiense
 - **Araguaia:** 3532
+- **Goiaz:** 2244
 - **Rio Verde:** 35090
 - **Luziânia:** 3330
 - **Luziânia FC:** 3330
@@ -341,7 +342,8 @@ Registradas nos módulos de `coleta/bra-go-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
-- 8 edições sem jogos (1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966) entram só com campeão e vice (importar.PODIO_SEM_JOGOS). Ficam fora os campeonatos de Goiânia de 1940 e 1943 e o "Campeonato Estadual de Goiás" amador, que a FGF não reconhece.
+- D-60 (09/12): 1945 (14 jogos; o vice Goiás é o "Goiaz" da página) e 1995 (a RSSSF tinha 212 de 256 jogos) vêm do Futebol Nacional (edicoes.FUTEBOL_NACIONAL); nesses anos não há tabela publicada para conferir.
+- 7 edições sem jogos (1946, 1950, 1951, 1960, 1963, 1965, 1966) entram só com campeão e vice (importar.PODIO_SEM_JOGOS). Ficam fora os campeonatos de Goiânia de 1940 e 1943 e o "Campeonato Estadual de Goiás" amador, que a FGF não reconhece.
 - Vices diferentes da Wikipédia: 1958 (pacote Vila Nova, pela tabela; Wikipédia Atlético) e 2000 (pacote Vila Nova, que perdeu as duas finais de turno para o Goiás; Wikipédia Anapolina, talvez pela campanha geral).
 - Jogos corrigidos pela tabela de confrontos (a página dá o mesmo clube aos dois lados): 1978 Anápolis 1-0 Anapolina e 1993 Mineiros 2-1 Anapolina. Outros confrontos trocados na 1ª fase de 1993 (CRAC x Goiânia duas vezes, Itumbiara x Mineiros duas vezes) ficam como a página traz.
 - Fora do pacote: os dois amistosos de 1995 e a repetição sem data da final de 2021. Tabelas divergentes a explicar no relatório (99, contra 180 que batem). Autores dos gols: 13%. Cartões: só jogo a jogo, pela ficha do ogol.
@@ -360,7 +362,7 @@ Registradas nos módulos de `coleta/bra-go-1/`; cada uma também aparece no rela
 | `coleta/bra-go-1/pacote.py` | Grava o pacote do Campeonato Goiano (data/coleta/bra-go-1/pacote/) e o relatório (docs/coleta/bra-go-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-go-1/rsssf_go1.py` | Leitura das páginas do Campeonato Goiano da RSSSF Brasil (data/coleta/bra-go-1/rsssfbrasil/go{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-go-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-go-1/pacote/`. Relatório: `docs/coleta/bra-go-1.md`.
+- Fontes baixadas: `data/coleta/bra-go-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-go-1/pacote/`. Relatório: `docs/coleta/bra-go-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

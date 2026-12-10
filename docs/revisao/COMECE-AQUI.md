@@ -69,7 +69,7 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
   Europa (D-29 a, c, h, i, D-32 b, D-40, D-62, D-64; a D-29 a é a regra nova de identidade para todas). Em 09/12, as
   da coleta Ásia (D-29 b, D-53) da coleta CONCACAF (D-29 d e g, D-32 a, D-33, D-41 a D-43, D-65 a a c) da coleta
   África (D-28, D-29 e, D-44 a D-46, D-57 b, D-61, D-66 a a c) e da coleta Oceania (D-32 c, D-66 d a f). Abertas só
-  D-34, D-38, D-39 (agente 1) e D-60, D-63 (coleta Brasil, fim do plano). A lista do que falta está no fim de "Respostas do Guilherme (09/12/2026)".
+  D-34, D-38, D-39 (agente 1); D-60 e D-63 respondidas e feitas em 09/12 (coleta Brasil). A lista do que falta está no fim de "Respostas do Guilherme (09/12/2026)".
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 

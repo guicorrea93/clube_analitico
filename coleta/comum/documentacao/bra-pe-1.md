@@ -4,27 +4,27 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 1. O que temos
 
-- **Edições:** 112, de 1915 a 2026; sem nenhum jogo: 1992, 1993.
-- **Jogos:** 8726; **gols:** 27639; **gols com autor:** 2273 (8%); **cartões:** 0.
+- **Edições:** 112, de 1915 a 2026.
+- **Jogos:** 9111; **gols:** 28708; **gols com autor:** 2273 (8%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 89 temporadas com artilheiro (95 linhas, com empates).
-- **Classificação final:** 110 temporadas; **rodada a rodada:** 30 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2328 linhas.
+- **Classificação final:** 112 temporadas; **rodada a rodada:** 30 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 2304 linhas.
 - **No banco (`db/futebol.db`):** sim (112 edições, 8727 jogos).
 - **Observação da competição:** 1ª divisão de Pernambuco, de 1915 a 2026, disputada sem interrupção. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
 
-**Temporadas:** 1915 a 2026, 112 edições (escopo aprovado pelo Guilherme em 27/11/2026). Nenhum título dividido. A edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar. Edições sem página da RSSSF e sem jogos no ogol (1991-1993) entram só com campeão e vice.
+**Temporadas:** 1915 a 2026, 112 edições (escopo aprovado pelo Guilherme em 27/11/2026). Nenhum título dividido. A edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice (nenhuma desde 09/12/2026: 1991-1993 vêm do Futebol Nacional).
 
-**Fontes:** RSSSF Brasil (`tablesfq/pe{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube); Wikipédia em português (artigo "Campeonato Pernambucano de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1990-1993, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesfq/pe{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube); Wikipédia em português (artigo "Campeonato Pernambucano de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela, fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória sem gols (decisão D-15); vitória sem placar conhecido também (como no Mineiro), com o vencedor na observação. Autores dos gols só entram quando a soma bate com o placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 248 tabelas fecham com os jogos e 125 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1921, 1923, 1924, 1925, 1926, 1929, 1935, 1936, 1937, 1938, 1940, 1941, 1944, 1946, 1947, 1949, 1950, 1952, 1953, 1954, 1955, 1961, 1964, 1968, 1971, 1972, 1975, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1994, 1997, 1998, 1999, 2000, 2003, 2004, 2007, 2008, 2012, 2013, 2016, 2021, 2022.
-- Temporadas sem tabela para conferir: 1974, 1976, 1982, 1991, 1992, 1993, 1996.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 246 tabelas fecham com os jogos e 123 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1921, 1923, 1924, 1925, 1926, 1929, 1935, 1936, 1937, 1938, 1940, 1941, 1944, 1946, 1947, 1949, 1950, 1952, 1953, 1954, 1955, 1961, 1964, 1968, 1971, 1972, 1975, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1986, 1987, 1989, 1994, 1997, 1998, 1999, 2000, 2003, 2004, 2007, 2008, 2012, 2013, 2016, 2021, 2022.
+- Temporadas sem tabela para conferir: 1974, 1976, 1982, 1990, 1991, 1992, 1993, 1996.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -41,12 +41,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 733 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 974 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1311 | 100% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 867 | 97% | 0% | 69% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1252 | 98% | 0% | 47% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1090 | 100% | 51% | 96% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 1133 | 100% | 95% | 92% | 0% | 0% | 0% | 57% | 0.0 |
 | 2020s | 399 | 100% | 100% | 72% | 0% | 0% | 0% | 38% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8622; ogol: 104.
+**Fonte de cada jogo:** RSSSF Brasil: 8585; Futebol Nacional: 424; ogol: 102.
 
 ## 5. Formato ao longo do tempo
 
@@ -97,8 +97,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983 a 1987: 11 clubes
 - 1988: 10 clubes
 - 1989 a 1990: 12 clubes
-- 1991: 2 clubes
-- 1992 a 1993:  clubes
+- 1991: 13 clubes
+- 1992 a 1993: 9 clubes
 - 1994: 16 clubes
 - 1995: 10 clubes
 - 1996: 9 clubes
@@ -164,9 +164,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986: 2 grupos + mata-mata + 2 grupos + pontos corridos + mata-mata
 - 1987 a 1988: pontos corridos + mata-mata
 - 1989: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1990: pontos corridos + mata-mata
-- 1991: mata-mata
-- 1992 a 1993: 
+- 1990: 2 grupos + mata-mata
+- 1991: 2 grupos + pontos corridos + mata-mata + pontos corridos + mata-mata
+- 1992 a 1993: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 1994: pontos corridos + 2 grupos + pontos corridos + mata-mata + pontos corridos + mata-mata
 - 1995: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 1996: pontos corridos + mata-mata
@@ -187,15 +187,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016: 2 grupos + pontos corridos + mata-mata
 - 2017 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (59); 1º Turno (48); 2º Turno (47); Primeira fase (38); Segunda fase (30); Fase única (23); Desempate (17); 3º Turno (16); Semifinal (15); 1º Turno - Segunda fase (14); 2º Turno - Segunda fase (11); Terceira fase (10); 1º Turno - Final (10); Fase final (8); Quarta fase (7); 2º Turno - Final (7); 3º Turno - Final (7); Fase preliminar (5); 3º Turno - Segunda fase (5); Quartas de final (4); 2º Turno - Desempate (3); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); 1º Turno - Desempate (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
+**Fases que aparecem** (número de temporadas): Final (62); 1º Turno (52); 2º Turno (51); Primeira fase (37); Segunda fase (30); Fase única (22); 1º Turno - Segunda fase (18); Desempate (17); 3º Turno (16); 2º Turno - Segunda fase (15); Semifinal (15); 1º Turno - Final (11); Terceira fase (10); 2º Turno - Final (10); Fase final (8); Quarta fase (7); 3º Turno - Final (7); Fase preliminar (5); 3º Turno - Segunda fase (5); 1º Turno - Desempate (4); Quartas de final (4); 2º Turno - Desempate (3); 2º Turno - Segunda fase - Desempate (3); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); 1º Turno - Semifinal (1); 1º Turno - Segunda fase - Semifinal (1); 1º Turno - Segunda fase - Final (1); 1º Turno - Segunda fase - Desempate (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
 
 **Observações das edições:**
 
 - 1915: cinco jogos só com o vencedor (placar desconhecido); o empate América x Peres de 17/10, sem placar na RSSSF, entra com o 0-0 do ogol, que fecha com a tabela publicada
 - 1976: a página da RSSSF traz o turno e o returno lado a lado, com as datas misturadas; as datas vêm do ogol
-- 1991: a RSSSF Brasil não tem a página: só a final (Sport x Náutico), pelo ogol
-- 1992: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1993: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1990: jogos do Futebol Nacional (D-60): a página da RSSSF tem só 37 dos 139 jogos
+- 1991: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final
+- 1992: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- 1993: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -226,7 +227,10 @@ Registradas nos módulos de `coleta/bra-pe-1/`; cada uma também aparece no rela
 
 - **1915:** cinco jogos só com o vencedor (placar desconhecido); o empate América x Peres de 17/10, sem placar na RSSSF, entra com o 0-0 do ogol, que fecha com a tabela publicada
 - **1976:** a página da RSSSF traz o turno e o returno lado a lado, com as datas misturadas; as datas vêm do ogol
-- **1991:** a RSSSF Brasil não tem a página: só a final (Sport x Náutico), pelo ogol
+- **1990:** jogos do Futebol Nacional (D-60): a página da RSSSF tem só 37 dos 139 jogos
+- **1991:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final
+- **1992:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- **1993:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
 
 ### Clube do ogol casado à mão com o nome do banco (`clubes_pe1.MANUAL_DB`)
 
@@ -261,6 +265,7 @@ Registradas nos módulos de `coleta/bra-pe-1/`; cada uma também aparece no rela
 - **S. de Setembro:** 15173
 - **Paulistano:** 66985
 - **Tramways:** rs:Tramways-PE
+- **AD Vitória:** 16927
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
@@ -408,7 +413,7 @@ Registradas nos módulos de `coleta/bra-pe-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
-- 2 edições sem jogos (1992 e 1993: a RSSSF Brasil nunca teve a página e o ogol não tem os jogos) entram só com campeão e vice (importar.PODIO_SEM_JOGOS). 1991 também não tem página, mas o ogol tem a final (Sport x Náutico): entra com ela. A edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar.
+- D-60 (09/12): 1990-1993 vêm do Futebol Nacional (a RSSSF tinha 37 dos 139 jogos de 1990 e não tem 1991-1993; o ogol só a final de 1991). 1990: Sport 2-1 Santa Cruz interrompido aos 88 min, pontos ao Santa Cruz (vitória sem gols; o placar de campo na observação). "AD Vitória" = Vitória-PE (16927). Datas a conferir: o Náutico com dois jogos no mesmo dia em 1991 (13/10) e 1993 (14/02 e 30/06). A edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar.
 - 1915: cinco jogos só com o vencedor ("awd", placar desconhecido, como no Mineiro); o empate América x Peres, sem placar na RSSSF, entra com o 0-0 do ogol, que fecha com a tabela. 1976: a página traz turno e returno lado a lado, com as datas misturadas; as datas vêm do ogol.
 - Identidade, pelo ogol: a AA Santo Amaro, o "Recife" da RSSSF (1997-2004) e o Manchete são o mesmo clube (ficha 3422). A revisar: "Vitória" até 1998 é o Vitória de Santo Antão do cadastro (16927) e depois o Vitória das Tabocas (18691, que o ogol diz fundado em 2008); o Varzeano FC (1919-1921) e o Varzeano SC (1933) ficam juntos.
 - Páginas da RSSSF incompletas: 2023 para na 4ª rodada e 2025 não tem a final (o resto vem do ogol). Formatos de um ano só, cada um com o seu conversor (rsssf_pe1): 1974, 1976, 1981, 2022, 2024 e 2025. 1978-1997: turnos com fases dentro (rsssf_pe1.ANOS_TURNOS).
@@ -428,7 +433,7 @@ Registradas nos módulos de `coleta/bra-pe-1/`; cada uma também aparece no rela
 | `coleta/bra-pe-1/pacote.py` | Grava o pacote do Campeonato Pernambucano (data/coleta/bra-pe-1/pacote/) e o relatório (docs/coleta/bra-pe-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-pe-1/rsssf_pe1.py` | Leitura das páginas do Campeonato Pernambucano da RSSSF Brasil (data/coleta/bra-pe-1/rsssfbrasil/pe{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-pe-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-pe-1/pacote/`. Relatório: `docs/coleta/bra-pe-1.md`.
+- Fontes baixadas: `data/coleta/bra-pe-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-pe-1/pacote/`. Relatório: `docs/coleta/bra-pe-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

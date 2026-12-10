@@ -1,0 +1,188 @@
+{
+ "jogos_registrados": "22",
+ "jogos_com_resultado": "20",
+ "gols": "96",
+ "completude": "58.50",
+ "campeao": "Bahia Foto do Campeão",
+ "artilheiro": "Marinheiro (Fluminense(S)) 8 gols",
+ "observacoes": "O Royal desistiu da competição após a sua segunda partida.",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1931-03-08",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-03-15",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Royal",
+   "nota": "[Cancelado] [Royal desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-03-22",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-03-29",
+   "mandante": "Fluminense(S)",
+   "placar": "5-4",
+   "visitante": "Royal",
+   "nota": "[Cancelado] [Royal desistiu da competição]"
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-05-10",
+   "mandante": "Bahia",
+   "placar": "6-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-05-17",
+   "mandante": "Botafogo",
+   "placar": "5-3",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-05-24",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-06-05",
+   "mandante": "São Cristóvão Auto",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-06-21",
+   "mandante": "Fluminense(S)",
+   "placar": "1-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-06-27",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-07-22",
+   "mandante": "Botafogo",
+   "placar": "5-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-07-29",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-09-03",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-09-20",
+   "mandante": "Fluminense(S)",
+   "placar": "5-4",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-09-27",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-10-04",
+   "mandante": "Ypiranga",
+   "placar": "4-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-10-18",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-10-25",
+   "mandante": "Ypiranga",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-11-01",
+   "mandante": "Bahia",
+   "placar": "5-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-11-08",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-11-15",
+   "mandante": "Bahia",
+   "placar": "2-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1931-11-22",
+   "mandante": "Fluminense(S)",
+   "placar": "10-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FAAEB44CC0389D29777D49AD9D31C9B8&lang=pt-br"
+}

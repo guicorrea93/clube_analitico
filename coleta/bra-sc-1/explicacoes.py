@@ -9,7 +9,8 @@ INTRO = [
     "disputado. 1924-1926 e 1934-1936 eram os campeonatos da capital, homologados como estaduais pela FCF. 1933 não terminou",
     "e fica sem campeão. Em 1935 só entra o campeonato da FCD (o da ACD, de Joinville, a FCF não reconhece).",
     "",
-    "**Fontes:** RSSSF Brasil (`tablessz/sc{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
+    "**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1964-1970, 1974, 1976, 1979-1981, 1983, 1984, 1989, 1990 e 1993, no lugar da página da "
+    "RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablessz/sc{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
     "edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo \"Campeonato Catarinense",
     "de Futebol Masculino\": campeão e vice de cada ano, segunda fonte).",
     "",

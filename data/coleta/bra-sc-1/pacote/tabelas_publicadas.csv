@@ -223,17 +223,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1982,1º Turno - Fase final,,2,Marcílio D,Marcílio Dias,6,2,4,0,8,6,8,https://rsssfbrasil.com/tablessz/sc1982.htm
 1982,1º Turno - Fase final,,3,Criciúma,Criciúma,6,2,1,3,8,9,5,https://rsssfbrasil.com/tablessz/sc1982.htm
 1982,1º Turno - Fase final,,4,Avaí,Avaí,6,0,2,4,4,9,2,https://rsssfbrasil.com/tablessz/sc1982.htm
-1983,1º Turno,,1,Joinville,Joinville,10,6,1,3,12,7,13,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,,2,Avaí,Avaí,10,4,3,3,13,9,11,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,,3,Figueirense,Figueirense,10,4,2,4,12,11,10,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,,4,Marcílio Dias,,10,4,2,4,8,8,10,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,,5,Blumenau,Blumenau,10,4,2,4,12,16,10,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,,6,Rio do Sul,Rio do Sul,10,2,2,6,9,15,6,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,GRUPO DOS PERDEDORES,1,Internacional,Internacional-SC,10,7,1,2,17,8,15,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,GRUPO DOS PERDEDORES,2,Paysandú,Paysandu-SC,10,5,4,1,9,6,14,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,GRUPO DOS PERDEDORES,4,Carlos Renaux,Carlos Renaux,10,3,3,4,10,9,9,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,GRUPO DOS PERDEDORES,5,Criciúma,Criciúma,9,2,1,6,8,11,5,https://rsssfbrasil.com/tablessz/sc1983.htm
-1983,1º Turno,GRUPO DOS PERDEDORES,6,Joaçaba,Joaçaba EC,9,1,3,5,4,13,5,https://rsssfbrasil.com/tablessz/sc1983.htm
 1987,Fase final,,1,Joinville,Joinville,6,4,2,0,8,2,10,https://rsssfbrasil.com/tablessz/sc1987.htm
 1987,Fase final,,2,Criciúma,Criciúma,6,2,2,2,4,5,6,https://rsssfbrasil.com/tablessz/sc1987.htm
 1987,Fase final,,3,Chapecoense,Chapecoense,6,1,2,3,2,4,4,https://rsssfbrasil.com/tablessz/sc1987.htm
@@ -262,54 +251,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1988,2º Turno,,10,INTERNACIONAL,Internacional-SC,10,2,3,5,11,17,6,https://rsssfbrasil.com/tablessz/sc1988.htm
 1988,2º Turno,,11,HERCÍLIO LUZ,Hercílio Luz,10,0,6,4,7,13,6,https://rsssfbrasil.com/tablessz/sc1988.htm
 1988,2º Turno,,12,FERROVIÁRIO,Ferroviário-SC,10,0,5,5,3,13,10,https://rsssfbrasil.com/tablessz/sc1988.htm
-1990,1º Turno,,1,CRICIÚMA,Criciúma,11,8,1,2,22,14,8,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,2,BLUMENAU,Blumenau,11,6,3,2,14,8,6,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,3,CHAPECOENSE,Chapecoense,11,6,2,3,13,9,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,4,FIGUEIRENSE,Figueirense,11,5,4,2,11,6,5,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,5,JOINVILLE,Joinville,11,5,3,3,11,7,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,6,HERCÍLIO LUZ,Hercílio Luz,11,3,4,4,13,10,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,7,ARARANGUÁ,Araranguá,11,3,3,5,10,13,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,8,AVAÍ,Avaí,11,2,5,4,5,9,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,9,FERROVIÁRIO,Ferroviário-SC,11,2,5,4,9,15,6,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,10,BRUSQUE,Brusque,11,2,4,5,5,8,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,11,CAÇADORENSE,Caçadorense,11,2,3,6,9,17,8,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno,,12,MARCÍLIO DIAS,Marcílio Dias,11,1,5,5,6,13,7,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,1,JOINVILLE,Joinville,11,9,0,2,22,4,18,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,2,CRICIÚMA,Criciúma,11,5,5,1,14,6,8,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,3,ARARANGUÁ,Araranguá,11,5,4,2,13,6,7,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,4,FIGUEIRENSE,Figueirense,11,4,4,3,12,9,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,5,BRUSQUE,Brusque,11,4,4,3,10,11,1,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,6,CHAPECOENSE,Chapecoense,11,5,1,5,11,12,1,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,7,FERROVIÁRIO,Ferroviário-SC,11,2,7,2,7,8,1,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,8,BLUMENAU,Blumenau,11,3,3,5,12,15,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,9,MARCÍLIO DIAS,Marcílio Dias,11,3,3,5,8,15,7,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,10,CAÇADORENSE,Caçadorense,11,2,4,5,9,19,10,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,11,HERCÍLIO LUZ,Hercílio Luz,11,1,5,5,8,14,6,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,12,AVAÍ,Avaí,11,1,4,6,6,13,7,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,1,CRICIÚMA,Criciúma,22,13,6,3,36,20,16,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,2,JOINVILLE,Joinville,22,14,3,5,33,11,22,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,3,FIGUEIRENSE,Figueirense,22,9,8,5,23,15,8,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,4,CHAPECOENSE,Chapecoense,22,11,3,8,24,21,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,5,BLUMENAU,Blumenau,22,9,6,7,26,23,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,6,ARARANGUÁ,Araranguá,22,8,7,7,22,20,2,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,7,BRUSQUE,Brusque,22,6,8,8,15,19,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,8,FERROVIÁRIO,Ferroviário-SC,22,4,12,6,16,23,7,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,9,HERCÍLIO LUZ,Hercílio Luz,22,4,9,9,21,24,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,10,MARCÍLIO DIAS,Marcílio Dias,22,4,8,10,15,27,12,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,11,CAÇADORENSE,Caçadorense,22,4,7,11,17,36,19,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,12,AVAÍ,Avaí,22,3,9,10,11,22,11,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno - Final,,1,CRICIÚMA,Criciúma,10,4,6,0,11,3,8,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno - Final,,2,CHAPECOENSE,Chapecoense,10,3,6,1,10,6,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno - Final,,3,JOINVILLE,Joinville,10,4,3,3,12,10,2,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno - Final,,4,FIGUEIRENSE,Figueirense,10,2,5,3,6,8,2,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno - Final,,5,ARARANGUÁ,Araranguá,10,3,2,5,11,15,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,1º Turno - Final,,6,BLUMENAU,Blumenau,10,1,4,5,7,15,8,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,1,FERROVIÁRIO,Ferroviário-SC,10,5,3,2,11,7,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,2,MARCÍLIO DIAS,Marcílio Dias,10,4,3,3,10,10,0,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,3,AVAÍ,Avaí,10,5,1,4,13,9,4,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,4,BRUSQUE,Brusque,10,4,2,4,9,9,0,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,5,HERCÍLIO LUZ,Hercílio Luz,10,3,2,5,13,16,3,https://rsssfbrasil.com/tablessz/sc1990.htm
-1990,2º Turno,,6,CAÇADORENSE,Caçadorense,10,3,1,6,8,13,5,https://rsssfbrasil.com/tablessz/sc1990.htm
 1991,Primeira fase,,1,Brusque,Brusque,10,5,3,2,11,7,13,https://rsssfbrasil.com/tablessz/sc1991.htm
 1991,Primeira fase,,2,Caçadorense,Caçadorense,10,3,2,5,11,13,8,https://rsssfbrasil.com/tablessz/sc1991.htm
 1991,Primeira fase,,3,Araranguá,Araranguá,10,3,2,5,7,11,8,https://rsssfbrasil.com/tablessz/sc1991.htm

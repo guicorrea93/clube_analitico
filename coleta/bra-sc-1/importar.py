@@ -29,6 +29,7 @@ import clubes_sc1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_sc1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import futebol_nacional  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_sc1 import rsssf  # noqa: E402
@@ -40,7 +41,9 @@ FONTE_RSSSF = "https://rsssfbrasil.com/tablessz/{pagina}"
 
 
 def fonte_rsssf(temporada) -> str:
-    from edicoes import pagina_rsssf
+    from edicoes import FUTEBOL_NACIONAL, pagina_rsssf
+    if str(temporada) in FUTEBOL_NACIONAL:   # D-60: os jogos vêm do Futebol Nacional
+        return futebol_nacional.url(PASTA_DADOS, str(temporada))
     return FONTE_RSSSF.format(pagina=pagina_rsssf(str(temporada)))
 
 
@@ -168,6 +171,19 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("3122", "Alto Vale", "Atl. Alto Vale", "Atl.Alto Vale"),   # Clube Atlético Alto Vale, Rio do Sul
     **_nomes("4237", "Juventus/JGA", "Juventus/JGS"),   # GE Juventus, de Jaraguá do Sul
     **_nomes("rs:Juventus de Rio do Sul", "Juventus/RSU", "Juventus/RSL"),
+    # grafias do Futebol Nacional (D-60): "Juventus(RS)" (Rio do Sul, 1969-1976), "Juventus(PU)" (Porto União, 1964); o
+    # "Juventus" dele é o de Jaraguá do Sul (1976 em NOME_ANO; 1979-1993 pelo ogol). Os outros, os mesmos participantes que
+    # a RSSSF dava nesses anos com outro nome
+    **_nomes("rs:Juventus (Porto União)", "Juventus(PU)"), **_nomes("rs:Juventus de Rio do Sul", "Juventus(RS)"),
+    **_nomes("rs:Pery Ferroviário", "Peri Ferroviário"), **_nomes("rs:Atlético Mineiro de Barro Branco", "Atlético Mineiro"),
+    **_nomes("rs:Palmitos", "ECR Palmitos"), **_nomes("238972", "AD Joaçaba"),
+    # a sigla da cidade entre parênteses separa clubes de mesmo nome: a cidade pelo cabeçalho de participantes da RSSSF
+    # (1964-1966, 1970) ou pela própria sigla (PU, SMO); "Atlético(C)" (1964-1966, zona de Caçador e Videira) fica à
+    # parte, sem cidade, até achar qual é
+    **_nomes("rs:Guarani (Blumenau)", "Guarani(B)"), **_nomes("rs:Guarani (Lages)", "Guarany(L)"),
+    **_nomes("rs:Guarany (Xaxim)", "Guarany(X)"), **_nomes("rs:Botafogo (Canoinhas)", "Botafogo(C)"),
+    **_nomes("rs:Tamandaré (Porto União)", "Tamandaré(PU)"), **_nomes("rs:Guarani (São Miguel do Oeste)", "Guarani(SMO)"),
+    **_nomes("rs:Atlético (C)", "Atlético(C)"),
     **_nomes("rs:Pery Ferroviário", "Pery"),   # Pery Ferroviário EC, de Mafra
     **_nomes("rs:Atlético Operário", "Atl. Operário"),
     **_nomes("rs:Atlético Mineiro de Barro Branco", "Atl. Mineiro de Barro Branco", "Barro Branco"),
@@ -197,7 +213,8 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     **_anos("rs:Juventus de Rio do Sul", "Juventus Atlético Clube, de Rio do Sul (páginas de 1957, 1969, 1971, 1972 e 1985)",
             (1957, 1970, 1971, 1972, 1975, 1985), "Juventus"),
     **_anos("4237", "Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma "
-            "sequência)", (1979, 1980, 1991, 1992, 1993, 1994, 1995), "Juventus"),
+            "sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de \"Juventus(RS)\")",
+            (1976, 1979, 1980, 1991, 1992, 1993, 1994, 1995), "Juventus"),
     **_anos("rs:Operário (Joinville)", "Clube Atlético Operário, de Joinville, campeão de 1956 (\"Champion: Operário (Joinville)\")",
             (1956,), "Operário"),
     **_anos("rs:Atlético Operário", "Atlético Operário, de Criciúma (1954: \"Feroviário 1-1 Atlético Operário\"; 1967: \"4º) "
@@ -1094,7 +1111,16 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
          "4º Turno - Fase final": 4.5, "4º Turno - Final": 4.6, "Turnos - Segunda fase": 4.7, "Turnos - Semifinal": 4.8,
          "Turnos - Fase final": 4.85, "Turnos - Final": 4.9,
          # Catarinense 1991: a final entre os vencedores das duas etapas da 3ª fase (BRASC1-007)
-         "Terceira fase - Final": 3.6}
+         "Terceira fase - Final": 3.6,
+         # Futebol Nacional (D-60): a 2ª fase das zonas de 1965
+         "Fase regional - Segunda fase": 0.45}
+# turnos com fases dentro (jogos do Futebol Nacional, D-60): "3º Turno - Segunda fase", "1º Turno - Segunda fase - Final"
+for _n in range(1, 6):
+    for _suf, _d in (("", 0), (" - Segunda fase", 0.1), (" - Terceira fase", 0.12), (" - Desempate", 0.15),
+                     (" - Segunda fase - Desempate", 0.16), (" - Quartas de final", 0.2), (" - Semifinal", 0.3),
+                     (" - Segunda fase - Semifinal", 0.31), (" - Fase final", 0.5), (" - Disputa do 3º lugar", 0.55), (" - Final", 0.6),
+                     (" - Segunda fase - Final", 0.61)):
+        ORDEM.setdefault(f"{_n}º Turno{_suf}", _n + _d)
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento)
 FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "Desempate do rebaixamento",
                    "Desempate da vaga em 1982"}
@@ -1102,13 +1128,16 @@ FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "De
 TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final": 1, "2º Turno": 1, "2º Turno - Semifinal": 1,
                  "2º Turno - Final": 1, "3º Turno": 1, "Primeira fase - Desempate": 1,
                  "Fase classificatória - Desempate": 0.5, "Segunda fase - Desempate": 2, "Primeira fase - Final": 1,
-                 "Fase regional": 0.4, "1º Turno - Quartas de final": 1, "2º Turno - Quartas de final": 1,
+                 "Fase regional": 0.4, "Fase regional - Segunda fase": 0.45, "1º Turno - Quartas de final": 1, "2º Turno - Quartas de final": 1,
                  "Terceira fase - Desempate": 3, "Desempate do vice": 9, "Desempate da vaga": 1,
                  "4º Turno": 1, "Desempate do 7º lugar": 1, "Desempate do 2º turno": 1, "Desempate": 2,
                  "Desempate do ponto extra": 1, "1º Turno - Fase final": 1, "2º Turno - Fase final": 1,
                  "3º Turno - Fase final": 1, "3º Turno - Final": 1, "4º Turno - Fase final": 1, "4º Turno - Final": 1,
                  "Turnos - Segunda fase": 1, "Turnos - Semifinal": 1, "Turnos - Fase final": 1, "Turnos - Final": 1,
                  "Terceira fase - Final": 3}
+for _f in ORDEM:   # os turnos e as fases de dentro deles valem como a 1ª fase
+    if re.match(r"[1-5]º Turno", _f):
+        TURNO_ALCANCE.setdefault(_f, 1)
 
 
 # --------------------------------------------------------------------------------------------- uma edição
@@ -1256,7 +1285,16 @@ def campeoes() -> tuple[dict[str, str], dict[str, str]]:
 
 
 def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict) -> dict:
-    rs, tabelas = rsssf_sc1.ler(ano) if rsssf_sc1.tem_pagina(ano) else ([], [])
+    from edicoes import FASES_FN, FUTEBOL_NACIONAL
+    fn = str(ano) in FUTEBOL_NACIONAL
+    inicio_log = len(log)
+    if fn:   # D-60: os jogos vêm do Futebol Nacional, no formato da RSSSF (sem tabelas)
+        rs, tabelas = futebol_nacional.jogos(PASTA_DADOS, str(ano), FASES_FN.get(str(ano))), []
+        log.append(f"{ano}: jogos do Futebol Nacional ({len(rs)}): {FUTEBOL_NACIONAL[str(ano)]}")
+        for x in futebol_nacional.tirados(PASTA_DADOS, str(ano)):
+            log.append(f"{ano}: jogo cancelado ou anulado fica de fora (Futebol Nacional): {x}")
+    else:
+        rs, tabelas = rsssf_sc1.ler(ano) if rsssf_sc1.tem_pagina(ano) else ([], [])
     fora_total = []   # tirados aqui também saem do ogol (mesmo_jogo_tirado)
     for (a, n), motivo in RSSSF_FORA.items():
         if a == ano:
@@ -1319,8 +1357,10 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         cod = lambda n: mapa.get(n) or JA_CASADOS.get(clubes_sc1.norm(n))
         TROFEU[str(ano)] = ({frozenset((cod(j.mandante), cod(j.visitante))) for j in tj},
                             {c for j in tj for c in (cod(j.mandante), cod(j.visitante)) if c})
-    partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
-    wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
+    # nos anos do Futebol Nacional o ogol só dá a identidade dos clubes (o calendário dele, quando existe, é parcial e
+    # casa jogos errados: no Pernambucano de 1991, a final de 15/12 com o jogo de 17/11)
+    partidas = juntar_ogol(ano, partidas, [] if fn else og, tabs, rs_ok, log)
+    wo_do_ogol(ano, partidas, [] if fn else og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
     for p in partidas:
@@ -1349,7 +1389,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
-    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
+    if not fn:
+        datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
@@ -1380,6 +1422,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
     conf = conferir(ano, partidas, tabs)
+    if fn:   # as mensagens do caminho da RSSSF falam da página; aqui a fonte dos jogos é o Futebol Nacional
+        log[inicio_log:] = [re.sub(r"\b(da|na|pela) RSSSF\b", lambda m: {"da": "do", "na": "no", "pela": "pelo"}[m[1]] + " Futebol Nacional", l)
+                            for l in log[inicio_log:]]
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}
 

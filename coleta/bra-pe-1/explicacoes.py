@@ -7,9 +7,10 @@ INTRO = [
     "",
     "**Temporadas:** 1915 a 2026, 112 edições (escopo aprovado pelo Guilherme em 27/11/2026). Nenhum título dividido. A",
     "edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar. Edições sem página da RSSSF e sem",
-    "jogos no ogol (1991-1993) entram só com campeão e vice.",
+    "jogos no ogol entram só com campeão e vice (nenhuma desde 09/12/2026: 1991-1993 vêm do Futebol Nacional).",
     "",
-    "**Fontes:** RSSSF Brasil (`tablesfq/pe{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
+    "**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1990-1993, no lugar da página da "
+    "RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesfq/pe{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada",
     "edição e o código de cada clube); Wikipédia em português (artigo \"Campeonato Pernambucano de Futebol Masculino\":",
     "campeão e vice de cada ano, segunda fonte).",
     "",

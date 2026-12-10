@@ -9,10 +9,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1944,Fase única,,3,Goiás,Goiás,4,2,0,2,14,6,4,https://rsssfbrasil.com/tablesfq/go1944.htm
 1944,Fase única,,4,Vila Nova,Vila Nova-GO,4,1,0,3,5,19,2,https://rsssfbrasil.com/tablesfq/go1944.htm
 1944,Fase única,,5,Campinas,Campinas,4,0,0,4,3,25,0,https://rsssfbrasil.com/tablesfq/go1944.htm
-1945,Fase única,,1,Goiânia,,9,6,1,2,18,9,13,https://rsssfbrasil.com/tablesfq/go1945.htm
-1945,Fase única,,2,Goiás,,9,5,2,2,15,11,12,https://rsssfbrasil.com/tablesfq/go1945.htm
-1945,Fase única,,3,Atlético,,9,4,0,5,14,16,8,https://rsssfbrasil.com/tablesfq/go1945.htm
-1945,Fase única,,4,Vila Nova,,9,1,1,7,13,24,3,https://rsssfbrasil.com/tablesfq/go1945.htm
 1947,Fase única,,1,Atlético,Atlético-GO,12,10,1,1,36,10,21,https://rsssfbrasil.com/tablesfq/go1947.htm
 1947,Fase única,,2,Goiânia,Goiânia,12,8,2,2,28,13,19,https://rsssfbrasil.com/tablesfq/go1947.htm
 1947,Fase única,,3,Anápolis,Anápolis,12,5,2,5,26,26,12,https://rsssfbrasil.com/tablesfq/go1947.htm
@@ -1260,56 +1256,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,Quartas de final,Grupo 2,3,Rio Verde,Rio Verde-GO,8,3,2,3,9,6,11,https://rsssfbrasil.com/tablesfq/go1994.htm
 1994,Quartas de final,Grupo 2,4,América,América-GO,8,1,2,5,5,19,5,https://rsssfbrasil.com/tablesfq/go1994.htm
 1994,Quartas de final,Grupo 2,5,Jataiense,Jataiense,8,0,2,6,6,13,2,https://rsssfbrasil.com/tablesfq/go1994.htm
-1995,Primeira fase,Grupo 1,1,Goiás,Goiás,12,7,4,1,21,9,1,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 1,2,Anápolis,Anápolis,12,7,2,3,18,17,1,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 1,3,Atlético,Atlético-GO,12,5,5,2,19,8,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 1,4,Vila Nova,Vila Nova-GO,12,4,5,3,16,10,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 1,5,C.R.A.C,CRAC,12,2,6,4,14,17,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 1,6,Anapolina,Anapolina,12,2,3,7,14,27,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 1,7,Inhumas,Inhumas,12,1,3,8,8,22,0,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,1,Jataiense,Jataiense,12,7,2,3,26,15,0,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,2,Rio Verde,Rio Verde-GO,12,7,2,3,16,17,0,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,3,Caldas,Caldas,12,6,2,4,12,8,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,4,Itumbiara,Itumbiara,12,3,7,2,12,12,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,5,América,América-GO,12,3,5,4,13,14,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,6,Santa Helena,Santa Helena,12,2,4,6,8,14,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Primeira fase,Grupo 2,7,Goiatuba,Goiatuba EC,12,1,4,7,8,20,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,1,Goiás,Goiás,18,6,10,2,27,16,7,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,2,Anápolis,Anápolis,18,8,6,4,28,18,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,3,Rio Verde,Rio Verde-GO,18,7,9,2,23,15,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,4,C.R.A.C,CRAC,18,7,7,4,22,16,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,5,Vila Nova,Vila Nova-GO,18,7,6,5,23,19,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,6,Itumbiara,Itumbiara,18,7,6,5,23,20,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,7,Jataiense,Jataiense,18,6,7,5,16,18,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,8,Atlético,Atlético-GO,18,6,4,8,19,24,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,9,América,América-GO,18,2,5,11,13,30,1,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Segunda fase,,10,Caldas,Caldas,18,2,4,12,10,28,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo A,1,C.R.A.C,CRAC,6,3,1,2,10,11,10,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo A,2,Vila Nova,Vila Nova-GO,6,2,3,1,9,8,9,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo A,3,Goiás,Goiás,6,2,2,2,9,8,8,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo A,4,Goiatuba,Goiatuba EC,6,2,0,4,4,7,6,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo B,1,Rio Verde,Rio Verde-GO,6,2,3,1,7,7,9,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo B,2,Anápolis,Anápolis,6,2,3,1,7,7,9,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo B,3,Itumbiara,Itumbiara,6,2,2,2,7,5,8,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Terceira fase,Grupo B,4,Anapolina,Anapolina,6,1,2,3,7,9,5,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Semifinal,,1,Anápolis,Anápolis,6,4,1,1,8,3,13,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Semifinal,,2,Vila Nova,Vila Nova-GO,6,3,1,2,11,8,10,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Semifinal,,3,C.R.A.C,CRAC,6,2,0,4,10,13,6,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Semifinal,,4,Rio Verde,Rio Verde-GO,6,1,2,3,5,10,5,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,1,Vila Nova,Vila Nova-GO,44,17,15,12,62,47,8,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,2,Anápolis,Anápolis,44,22,12,10,63,48,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,3,Rio Verde,Rio Verde-GO,42,17,16,9,51,49,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,4,CRAC,CRAC,42,14,14,14,56,57,7,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,5,Goiás,Goiás,38,16,17,5,59,34,9,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,6,Itumbiara,Itumbiara,36,12,15,9,42,37,8,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,7,Anapolina,Anapolina,30,9,9,12,42,46,6,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,8,Goiatuba,Goiatuba EC,31,11,7,13,35,37,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,9,Jataiense,Jataiense,30,13,9,8,42,33,2,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,10,Atlético,Atlético-GO,30,11,9,10,38,32,5,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,11,Caldas,Caldas,30,8,6,16,22,36,4,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,12,América,América-GO,30,5,10,15,26,44,3,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,13,Santa Helena,Santa Helena,24,8,6,10,19,28,5,https://rsssfbrasil.com/tablesfq/go1995.htm
-1995,Fase final,,14,Inhumas,Inhumas,24,3,6,15,17,39,1,https://rsssfbrasil.com/tablesfq/go1995.htm
 1996,Primeira fase,,1,Goiás,Goiás,12,7,4,1,16,8,25,https://rsssfbrasil.com/tablesfq/go1996.htm
 1996,Primeira fase,,2,Vila Nova,Vila Nova-GO,12,7,1,4,26,13,22,https://rsssfbrasil.com/tablesfq/go1996.htm
 1996,Primeira fase,,3,Atlético,Atlético-GO,11,5,4,2,14,9,19,https://rsssfbrasil.com/tablesfq/go1996.htm

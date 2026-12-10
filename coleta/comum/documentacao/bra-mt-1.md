@@ -177,6 +177,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1989: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1992: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1993: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1994: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
+- 1995: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
+- 1997: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -219,6 +222,9 @@ Registradas nos módulos de `coleta/bra-mt-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
+- **1994:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
+- **1995:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
+- **1997:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
 - **1944:** o jogo Dom Bosco x Mixto (20/08) foi abandonado pelo árbitro e ninguém foi proclamado campeão (RSSSF); a Wikipédia diz "Americano ou não concluído"
 - **1945:** vice pela tabela da RSSSF (Dom Bosco); a Wikipédia dá o Atlético, que não está na página
 - **1949:** vice pela tabela da RSSSF (Americano); a Wikipédia dá o Palmeiras, que não está na página
@@ -430,7 +436,7 @@ Registradas nos módulos de `coleta/bra-mt-1/`; cada uma também aparece no rela
 
 - 26 edições sem jogos (16 anos sem página da RSSSF, de 1955 a 1993, e 10 páginas com uns poucos jogos soltos), só com campeão (lista da RSSSF) e vice (Wikipédia) (importar.PODIO_SEM_JOGOS). 1944 sem campeão (importar.SEM_CAMPEAO). 1936-1942 entram como oficiais (a Wikipédia começa em 1943).
 - Campeão: 1950 e 1960 pela RSSSF Brasil (a Wikipédia põe "ou"); 2002 "Esporte Clube Operário" (RSSSF), a Wikipédia dá o CEOV. Vice: 2001 dado à mão (o Mixto não foi à final); 1945, 1949 e 1979 pelas páginas (a Wikipédia dá outro); 1960 o Dom Bosco, o outro clube da disputa.
-- Identidade: o Operário de Várzea Grande pela lista de participantes de cada página e pela revisão CL-007 (CEOV até 1995 e em 2004; EC Operário 1996-2003; Operário FC Ltda, hoje Várzea Grande, 2005-2013). O Palmeiras de Cuiabá é o Mato Grosso EC (página de 1979). Operário, Comercial e Ubiratan de 1974-1978 com as fichas do MS. A revisar: o EC Operário em 2002-2003 (a CL-007 dizia 1996-2001) e o Atlético de 1984-1987 junto com o de 1949-1953.
+- Identidade: o Operário de Várzea Grande pela lista de participantes de cada página e pela revisão CL-007 (CEOV até 1995 e em 2004; EC Operário 1996-2003; Operário FC Ltda, hoje Várzea Grande, 2005-2013). O Palmeiras de Cuiabá é o Mato Grosso EC (página de 1979). Operário, Comercial e Ubiratan de 1974-1978 com as fichas do MS. A revisar: o EC Operário em 2002-2003 (a CL-007 dizia 1996-2001) e o Atlético de 1984-1987 junto com o de 1949-1953. 1994, 1995 e 1997: fica a página de cada ano (CEOV, CEOV, EC Operário), com nota na edição (D-63 c, 09/12).
 - Páginas: 1988 com data "03/04" e jogos só com "won"/"drew" (rsssf_mt1._al1988; os empates sem placar saem); 2024 só com o calendário (os jogos vêm do ogol); 2025 sem página. O ogol tem jogos de 2003 em diante.
 - Tabelas divergentes a explicar (78, contra 183 que batem; 2004 e 2007, com repescagem, e 1994). Autores dos gols: 21%. Cartões: só jogo a jogo, pela ficha do ogol.
 

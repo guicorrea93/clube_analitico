@@ -1,0 +1,2932 @@
+{
+ "jogos_registrados": "365",
+ "jogos_com_resultado": "365",
+ "gols": "790",
+ "completude": "55.42",
+ "campeao": "Joinville",
+ "artilheiro": "Nunes (Rio do Sul) 25 gols",
+ "observacoes": "1ª Fase: Torneio Incentivo - 1979 2ª Fase: Torneio Incentivo - 1980 3ª Fase: Taça Santa Catarina (os 4 primeiros de cada grupo farão parte da Divisão Especial em 1981). O Palmeiras mudou de nome durante o campeonato em 18/07 (primeiro jogo em 31/08) para Blumenau (no meio da competição). Falta inserir as 2 primeiras fases que foram os Torneios Incentivo. Fonte: Relatório de Competições da FCF",
+ "jogos": [
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Joaçaba EC",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-25",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Pepê 08 | Valdeci 69]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-28",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-28",
+   "mandante": "Mafra",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-29",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-29",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-29",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-29",
+   "mandante": "Palmeiras",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-05-29",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-01",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Mafra",
+   "placar": "1-2",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Juventus",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Rio do Sul",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-07",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-11",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-14",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-14",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Carlos Renaux",
+   "placar": "4-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Mafra",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Rio do Sul",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Caçadorense",
+   "placar": "2-3",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Joaçaba EC",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Mafra",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-26",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-26",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-26",
+   "mandante": "Paysandu",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Mafra",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Rio do Sul",
+   "placar": "2-3",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Chapecoense",
+   "placar": "6-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Mafra",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Juventus",
+   "placar": "0-2",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Rio do Sul",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Carlos Renaux",
+   "placar": "3-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-10",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Caçadorense",
+   "nota": "[Paulo Roberto, Eduardo | Natalino, Délcio]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Palmeiras",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[O Blumenau ainda se chamava Palmeiras neste dia]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Marcílio Dias",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Mafra",
+   "placar": "1-3",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Figueirense",
+   "placar": "5-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Mafra",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[O Mafra perdeu os pontos deste jogo]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Juventus",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Chapecoense",
+   "placar": "5-0",
+   "visitante": "Palmeiras",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Mafra",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Paysandu",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Mafra",
+   "placar": "1-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Juventus",
+   "placar": "2-3",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Palmeiras",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Juventus",
+   "placar": "0-4",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Mafra",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Lico 60]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-20",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-20",
+   "mandante": "Rio do Sul",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-21",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-21",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-21",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-21",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-21",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-24",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-24",
+   "mandante": "Chapecoense",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-24",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-24",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-24",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-24",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-25",
+   "mandante": "Joaçaba EC",
+   "placar": "4-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Juventus",
+   "placar": "2-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Palmeiras",
+   "placar": "3-0",
+   "visitante": "Mafra",
+   "nota": "[Oficialmente o Palmeiras mudou de nome no dia 18/07 para Blumenau, mas no campeonato o nome foi homologado apenas em 31/08]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-28",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cabinho 2T] [Primeiro jogo do Palmeiras com o novo nome. No primeiro tempo ainda foi usado a camisa do Palmeiras. Após o intervalo, houve a mudança]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-08-31",
+   "mandante": "Mafra",
+   "placar": "4-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-04",
+   "mandante": "Mafra",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Joinville campeão da Taça Santa Catarina. Ganhou um ponto extra para o octogonal final]"
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Paysandu",
+   "placar": "5-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase",
+   "data": "1980-09-07",
+   "mandante": "Mafra",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Carlos Renaux",
+   "placar": "2-3",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-14",
+   "mandante": "Mafra",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-17",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-17",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-17",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-17",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-17",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-17",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-18",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Juventus",
+   "placar": "1-5",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Joaçaba EC",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Mafra",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-21",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Blumenau EC",
+   "placar": "1-3",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-09-28",
+   "mandante": "Mafra",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Rio do Sul",
+   "placar": "2-3",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-01",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Mafra",
+   "nota": "[O Mafra foi punido com inversão de campo]"
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Blumenau EC",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-05",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Rio do Sul",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Joaçaba EC",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-07",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-09",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-09",
+   "mandante": "Caçadorense",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-09",
+   "mandante": "Juventus",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-09",
+   "mandante": "Criciúma",
+   "placar": "5-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-09",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-09",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-10",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Chapecoense",
+   "placar": "4-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-12",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Chapecoense",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Mafra",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-15",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-19",
+   "mandante": "Juventus",
+   "placar": "3-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Joaçaba EC",
+   "placar": "3-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-21",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Mafra",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Figueirense",
+   "placar": "2-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Juventus",
+   "placar": "1-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase",
+   "data": "1980-10-23",
+   "mandante": "Rio do Sul",
+   "placar": "1-4",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Decisão Ponto Extra",
+   "data": "1980-10-26",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Decisão Ponto Extra",
+   "data": "1980-10-28",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "Criciúma",
+   "nota": "[Joinville campeão da 2ª Fase. Ganhou um ponto extra no octogonal (dois ao todo, pois havia ganho a Taça SC ou 1a Fase)]"
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-02",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-02",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-02",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-02",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-04",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-04",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-04",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-06",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-06",
+   "mandante": "Joaçaba EC",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-06",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-06",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-09",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-09",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-09",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-09",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Mug, Anchieta]"
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-11",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-11",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-11",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Jorge Carraro]"
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-11",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-13",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-13",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-13",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-13",
+   "mandante": "Blumenau EC",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-16",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-16",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-16",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-16",
+   "mandante": "Blumenau EC",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-18",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-18",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-18",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-18",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-20",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-20",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-20",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-20",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-23",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-23",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-23",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-23",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-25",
+   "mandante": "Joinville",
+   "placar": "5-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-25",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-25",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-25",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-27",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-27",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-27",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-27",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-29",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-30",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-30",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1980-11-30",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1981-03-21",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Criciúma",
+   "nota": "[Joinville campeão]"
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1981-03-22",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1981-04-01",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Octogonal Final",
+   "data": "1981-05-28",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=57743E69BA9D489770FDA31402E67AB7&lang=pt-br"
+}

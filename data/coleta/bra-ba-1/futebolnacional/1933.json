@@ -1,0 +1,356 @@
+{
+ "jogos_registrados": "43",
+ "jogos_com_resultado": "43",
+ "gols": "232",
+ "completude": "58.50",
+ "campeao": "Bahia",
+ "artilheiro": "Pelágio (Bahia) 15 gols",
+ "observacoes": "O Guarany SC não se classificou para o returno. Fontes: RSSSF Brasil, Almanaque Esportivo da Bahia (ed. 1944)",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1933-03-26",
+   "mandante": "Ypiranga",
+   "placar": "4-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-03-30",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-02",
+   "mandante": "Energia Circular",
+   "placar": "6-4",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-06",
+   "mandante": "Bahia",
+   "placar": "9-0",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-09",
+   "mandante": "São Cristóvão Auto",
+   "placar": "4-3",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-20",
+   "mandante": "Bahia",
+   "placar": "6-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-23",
+   "mandante": "Fluminense(S)",
+   "placar": "3-0",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-27",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-04-30",
+   "mandante": "Bahia",
+   "placar": "6-1",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-04",
+   "mandante": "Guarany FC",
+   "placar": "3-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-07",
+   "mandante": "Fluminense(S)",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-11",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-14",
+   "mandante": "Bahia",
+   "placar": "3-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-18",
+   "mandante": "Ypiranga",
+   "placar": "5-2",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-21",
+   "mandante": "Fluminense(S)",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-25",
+   "mandante": "Energia Circular",
+   "placar": "11-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-05-28",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-01",
+   "mandante": "Victoria",
+   "placar": "4-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-04",
+   "mandante": "São Cristóvão Auto",
+   "placar": "12-0",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-08",
+   "mandante": "Energia Circular",
+   "placar": "3-2",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-11",
+   "mandante": "Botafogo",
+   "placar": "6-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-18",
+   "mandante": "Energia Circular",
+   "placar": "2-2",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-06-22",
+   "mandante": "Bahia",
+   "placar": "5-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-06",
+   "mandante": "Victoria",
+   "placar": "4-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-13",
+   "mandante": "Fluminense(S)",
+   "placar": "3-2",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-16",
+   "mandante": "Ypiranga",
+   "placar": "4-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-20",
+   "mandante": "Ypiranga",
+   "placar": "8-4",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-07-27",
+   "mandante": "Botafogo",
+   "placar": "7-1",
+   "visitante": "Guarany FC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-08-20",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-08-24",
+   "mandante": "Victoria",
+   "placar": "2-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-08-27",
+   "mandante": "Bahia",
+   "placar": "3-2",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-09-17",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-09-20",
+   "mandante": "Victoria",
+   "placar": "3-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-09-24",
+   "mandante": "São Cristóvão Auto",
+   "placar": "1-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-09-28",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-01",
+   "mandante": "Energia Circular",
+   "placar": "2-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-05",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-08",
+   "mandante": "Bahia",
+   "placar": "4-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-12",
+   "mandante": "Victoria",
+   "placar": "2-0",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-15",
+   "mandante": "Fluminense(S)",
+   "placar": "6-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-19",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "São Cristóvão Auto",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1933-10-26",
+   "mandante": "Ypiranga",
+   "placar": "4-1",
+   "visitante": "Energia Circular",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1934-01-01",
+   "mandante": "Bahia",
+   "placar": "4-1",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A43774964888311016ABFCE86AF5CFA2&lang=pt-br"
+}

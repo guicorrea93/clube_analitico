@@ -1,0 +1,2020 @@
+{
+ "jogos_registrados": "251",
+ "jogos_com_resultado": "251",
+ "gols": "555",
+ "completude": "55.31",
+ "campeao": "Criciúma",
+ "artilheiro": "Severino Barbosa (Concórdia) 23 gols",
+ "observacoes": "1ª Fase: Taça Governador do Estado Definir os 14 clubes em 3 grupos para Segunda Fase (B, C, D) Classificam para a 3ª Fase, os 3 primeios do grupo B, os 2 primeiros do C e o primeiro do D Os 2 últimos do grupo D serão rebaixados Para as semifinais, classifcam os vencedores da 3a fase e o melhor dos perdedores. Para a final vão os vencedores das semifinais.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-15",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-17",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-17",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-17",
+   "mandante": "AD Joaçaba",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-17",
+   "mandante": "Tubarão FC",
+   "placar": "2-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-17",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-17",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-18",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Chapecoense",
+   "placar": "0-3",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Tubarão FC",
+   "placar": "4-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Marcílio Dias",
+   "placar": "3-3",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-02-29",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "AD Joaçaba",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Concórdia EC",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-04",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-04",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Marcílio Dias",
+   "placar": "5-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-09",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Juventus",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-11",
+   "mandante": "Chapecoense",
+   "placar": "4-1",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Araranguá",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "AD Joaçaba",
+   "placar": "3-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Caçadorense",
+   "placar": "0-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-15",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-17",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-17",
+   "mandante": "Concórdia EC",
+   "placar": "0-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-17",
+   "mandante": "Araranguá",
+   "placar": "0-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-17",
+   "mandante": "Caçadorense",
+   "placar": "0-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-17",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-17",
+   "mandante": "AD Joaçaba",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Criciúma",
+   "placar": "2-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Juventus",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Concórdia EC",
+   "placar": "2-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Figueirense",
+   "placar": "5-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "AD Joaçaba",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Brusque",
+   "placar": "4-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Tubarão FC",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Araranguá",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Concórdia EC",
+   "placar": "2-4",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Araranguá",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Caçadorense",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-03-31",
+   "mandante": "AD Joaçaba",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Concórdia EC",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Juventus",
+   "placar": "3-1",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Tubarão FC",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-07",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-10",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-11",
+   "mandante": "AD Joaçaba",
+   "placar": "0-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Avaí",
+   "placar": "2-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Tubarão FC",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Araranguá",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-14",
+   "mandante": "Concórdia EC",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "AD Joaçaba",
+   "placar": "1-2",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-17",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Juventus",
+   "placar": "1-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Brusque",
+   "placar": "2-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-25",
+   "mandante": "AD Joaçaba",
+   "placar": "1-2",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "AD Joaçaba",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "Concórdia EC",
+   "placar": "2-4",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-04-29",
+   "mandante": "Caçadorense",
+   "placar": "1-2",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Brusque",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Concórdia EC",
+   "placar": "2-3",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-05",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-06",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-06",
+   "mandante": "Tubarão FC",
+   "placar": "4-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-06",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-06",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-06",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-06",
+   "mandante": "Avaí",
+   "placar": "5-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Internacional",
+   "placar": "1-5",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Araranguá",
+   "placar": "3-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "AD Joaçaba",
+   "placar": "0-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-11",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-11",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-11",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-12",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-12",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-12",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Juventus",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "AD Joaçaba",
+   "placar": "1-4",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Tubarão FC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Concórdia EC",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": "[Criciúma campeão da Taça Governador do Estado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "AD Joaçaba",
+   "placar": "1-2",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Araranguá",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1993-05-26",
+   "mandante": "Caçadorense",
+   "placar": "1-4",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Caçadorense",
+   "placar": "0-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-02",
+   "mandante": "AD Joaçaba",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-02",
+   "mandante": "Concórdia EC",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-02",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Tubarão FC",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Araranguá",
+   "placar": "2-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Caçadorense",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Concórdia EC",
+   "placar": "1-0",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-09",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-09",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Concórdia EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "AD Joaçaba",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-13",
+   "mandante": "Caçadorense",
+   "placar": "4-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-16",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-19",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Figueirense",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Tubarão FC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Concórdia EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "AD Joaçaba",
+   "placar": "1-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-23",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-23",
+   "mandante": "Caçadorense",
+   "placar": "1-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-23",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Tubarão FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Brusque",
+   "placar": "0-2",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "AD Joaçaba",
+   "placar": "2-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Caçadorense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Concórdia EC",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-06-30",
+   "mandante": "AD Joaçaba",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-01",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-08",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-08",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-08",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Concórdia EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-08",
+   "mandante": "Brusque",
+   "placar": "3-1",
+   "visitante": "AD Joaçaba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-08",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1993-07-08",
+   "mandante": "Tubarão FC",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-11",
+   "mandante": "Caçadorense",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-11",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-11",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-14",
+   "mandante": "Criciúma",
+   "placar": "4-1",
+   "visitante": "Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-14",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-14",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-18",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas de final",
+   "data": "1993-07-18",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Semifinal",
+   "data": "1993-07-21",
+   "mandante": "Marcílio Dias",
+   "placar": "0-3",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Semifinal",
+   "data": "1993-07-22",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Semifinal",
+   "data": "1993-07-24",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Semifinal",
+   "data": "1993-07-25",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Semifinal",
+   "data": "1993-07-30",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Final",
+   "data": "1993-08-02",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Final",
+   "data": "1993-08-04",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Criciúma campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DC2DE6F12CF3859E95AE7894A91A1106&lang=pt-br"
+}

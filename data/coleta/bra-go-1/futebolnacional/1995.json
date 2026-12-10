@@ -1,0 +1,2060 @@
+{
+ "jogos_registrados": "256",
+ "jogos_com_resultado": "256",
+ "gols": "617",
+ "completude": "54.84",
+ "campeao": "Vila Nova",
+ "artilheiro": "Luciano (Vila Nova) 25 gols",
+ "observacoes": "Vila Nova campeão e Anápolis vice-campeão. Fórmula de pontuação: 3 pontos por vitória, caso ocorra empate, 01 ponto para cada time e um ponto extra disputado nos pênaltis. 1ª Fase: Copa Araguaia 2ª Fase: Copa Bandeirantes",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-05",
+   "mandante": "Goiás",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-05",
+   "mandante": "Inhumas SC",
+   "placar": "0-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-05",
+   "mandante": "Anapolina",
+   "placar": "3-3",
+   "visitante": "CRAC",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-05",
+   "mandante": "Jataiense",
+   "placar": "2-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-05",
+   "mandante": "Itumbiara",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-05",
+   "mandante": "Santa Helena",
+   "placar": "0-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-09",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-09",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-09",
+   "mandante": "Inhumas SC",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": "[Pen 3-5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-09",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-09",
+   "mandante": "Caldas",
+   "placar": "2-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-09",
+   "mandante": "Rio Verde",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": "[Pen 4-3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Vila Nova",
+   "placar": "3-0",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Anapolina",
+   "placar": "2-3",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Caldas",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Jataiense",
+   "placar": "3-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-12",
+   "mandante": "Goiatuba",
+   "placar": "2-2",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 1-3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-15",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-15",
+   "mandante": "Vila Nova",
+   "placar": "2-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-15",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-15",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": "[Pen 3-0]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-15",
+   "mandante": "Santa Helena",
+   "placar": "2-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-18",
+   "mandante": "Goiatuba",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Anápolis",
+   "placar": "1-3",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Inhumas SC",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": "[Pen 0-3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Rio Verde",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-19",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 4-3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Goiás",
+   "placar": "3-1",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Jataiense",
+   "placar": "4-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-23",
+   "mandante": "Rio Verde",
+   "placar": "1-3",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-02-24",
+   "mandante": "Santa Helena",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Vila Nova",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Anapolina",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": "[Pen 3-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "CRAC",
+   "placar": "0-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "América",
+   "placar": "2-4",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Caldas",
+   "placar": "1-1",
+   "visitante": "Santa Helena",
+   "nota": "[Pen 3-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Goiatuba",
+   "placar": "0-2",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Anapolina",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": "[Pen 3-1]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Anápolis",
+   "placar": "1-0",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "CRAC",
+   "placar": "4-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Caldas",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 3-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Rio Verde",
+   "placar": "1-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Vila Nova",
+   "placar": "3-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Atlético",
+   "placar": "3-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Anapolina",
+   "placar": "2-1",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Santa Helena",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": "[Pen 6-5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Goiatuba",
+   "placar": "0-0",
+   "visitante": "Caldas",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Itumbiara",
+   "placar": "3-2",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Goiás",
+   "placar": "3-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Inhumas SC",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 4-5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Santa Helena",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": "[Pen 6-5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Goiatuba",
+   "nota": "[Pen 4-5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Goiás",
+   "placar": "2-2",
+   "visitante": "Anápolis",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Inhumas SC",
+   "placar": "0-6",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Anapolina",
+   "placar": "3-2",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Rio Verde",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Jataiense",
+   "placar": "4-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-22",
+   "mandante": "Goiatuba",
+   "placar": "1-3",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Vila Nova",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Goiás",
+   "placar": "3-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "CRAC",
+   "placar": "0-2",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Jataiense",
+   "placar": "5-2",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Goiatuba",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Caldas",
+   "placar": "1-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "Vila Nova",
+   "placar": "1-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "Inhumas SC",
+   "placar": "0-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "CRAC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "nota": "[Pen 2-3]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "Goiatuba",
+   "placar": "0-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "Caldas",
+   "placar": "0-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 4-5]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Anápolis",
+   "placar": "1-3",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Jataiense",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Santa Helena",
+   "placar": "0-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Rio Verde",
+   "placar": "1-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1995-04-05",
+   "mandante": "Goiás",
+   "placar": "1-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-08",
+   "mandante": "Rio Verde",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": "[Pen 5-6]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-09",
+   "mandante": "CRAC",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Vila Nova",
+   "placar": "5-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-12",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": "[Pen 3-0]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-12",
+   "mandante": "Caldas",
+   "placar": "0-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-12",
+   "mandante": "Anápolis",
+   "placar": "3-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-12",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-12",
+   "mandante": "América",
+   "placar": "2-3",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Vila Nova",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "nota": "[Pen 4-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Itumbiara",
+   "placar": "0-2",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Rio Verde",
+   "placar": "2-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Anápolis",
+   "placar": "3-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Itumbiara",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-19",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Anápolis",
+   "nota": "[Pen 5-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-19",
+   "mandante": "Caldas",
+   "placar": "0-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Goiás",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-23",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Caldas",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Jataiense",
+   "placar": "2-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-26",
+   "mandante": "Rio Verde",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-26",
+   "mandante": "Vila Nova",
+   "placar": "0-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-26",
+   "mandante": "Itumbiara",
+   "placar": "4-1",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-26",
+   "mandante": "CRAC",
+   "placar": "4-1",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-26",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Goiás",
+   "nota": "[Pen 4-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Goiás",
+   "placar": "0-0",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 4-5]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Jataiense",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Caldas",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Itumbiara",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-01",
+   "mandante": "Anápolis",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "nota": "[Pen 5-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-03",
+   "mandante": "CRAC",
+   "placar": "0-0",
+   "visitante": "Goiás",
+   "nota": "[Pen 1-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Rio Verde",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": "[Pen 6-7]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Anápolis",
+   "placar": "3-2",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-03",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-06",
+   "mandante": "Itumbiara",
+   "placar": "0-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Caldas",
+   "placar": "2-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Vila Nova",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Rio Verde",
+   "placar": "1-0",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-13",
+   "mandante": "Itumbiara",
+   "placar": "2-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-13",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": "[Pen 6-7]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Caldas",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "Jataiense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Jataiense",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": "[Pen 1-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Vila Nova",
+   "placar": "0-0",
+   "visitante": "Caldas",
+   "nota": "[Pen 3-2]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Rio Verde",
+   "placar": "0-0",
+   "visitante": "Anápolis",
+   "nota": "[Pen 1-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Atlético",
+   "placar": "0-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Caldas",
+   "placar": "1-1",
+   "visitante": "Jataiense",
+   "nota": "[Pen 8-7]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Anápolis",
+   "nota": "[Pen 2-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-21",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Vila Nova",
+   "placar": "2-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-24",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Anápolis",
+   "placar": "2-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-24",
+   "mandante": "Rio Verde",
+   "placar": "3-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Atlético",
+   "placar": "1-4",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Itumbiara",
+   "placar": "2-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Rio Verde",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Vila Nova",
+   "placar": "0-0",
+   "visitante": "Jataiense",
+   "nota": "[Pen 3-5]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-28",
+   "mandante": "CRAC",
+   "placar": "1-1",
+   "visitante": "Anápolis",
+   "nota": "[Pen 6-5]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Jataiense",
+   "placar": "1-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Anápolis",
+   "placar": "3-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 3-1]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-05-31",
+   "mandante": "Caldas",
+   "placar": "0-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-01",
+   "mandante": "Goiás",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-03",
+   "mandante": "CRAC",
+   "placar": "0-0",
+   "visitante": "Jataiense",
+   "nota": "[Pen 3-2]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Vila Nova",
+   "placar": "2-3",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-04",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Caldas",
+   "nota": "[Pen 4-5]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Rio Verde",
+   "placar": "1-2",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Goiás",
+   "placar": "1-1",
+   "visitante": "CRAC",
+   "nota": "[Pen 5-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Vila Nova",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 1-3]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Itumbiara",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Caldas",
+   "placar": "0-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Jataiense",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Caldas",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Anápolis",
+   "placar": "3-3",
+   "visitante": "Itumbiara",
+   "nota": "[Pen 3-4]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Jataiense",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": "[Pen 5-4]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-09",
+   "mandante": "Itapuranga",
+   "placar": "1-0",
+   "visitante": "Luziânia FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-09",
+   "mandante": "Anapolina",
+   "placar": "3-0",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-09",
+   "mandante": "Uruaçu",
+   "placar": "0-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-16",
+   "mandante": "Goiatuba",
+   "placar": "4-0",
+   "visitante": "Itapuranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-16",
+   "mandante": "Inhumas SC",
+   "placar": "2-1",
+   "visitante": "Uruaçu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-16",
+   "mandante": "Santa Helena",
+   "placar": "3-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-19",
+   "mandante": "Inhumas SC",
+   "placar": "0-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-19",
+   "mandante": "Luziânia FC",
+   "placar": "0-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-19",
+   "mandante": "Uruaçu",
+   "placar": "2-1",
+   "visitante": "Itapuranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-23",
+   "mandante": "Itapuranga",
+   "placar": "1-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-23",
+   "mandante": "Goiatuba",
+   "placar": "1-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-23",
+   "mandante": "Luziânia FC",
+   "placar": "3-0",
+   "visitante": "Uruaçu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-26",
+   "mandante": "Anapolina",
+   "placar": "1-1",
+   "visitante": "Goiatuba",
+   "nota": "[Pen 4-2]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-26",
+   "mandante": "Inhumas SC",
+   "placar": "1-1",
+   "visitante": "Luziânia FC",
+   "nota": "[Pen 5-4]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-26",
+   "mandante": "Santa Helena",
+   "placar": "0-0",
+   "visitante": "Itapuranga",
+   "nota": "[Pen 4-3]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-30",
+   "mandante": "Itapuranga",
+   "placar": "0-0",
+   "visitante": "Inhumas SC",
+   "nota": "[Pen 8-7]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-30",
+   "mandante": "Luziânia FC",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": "[Pen 2-3]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-04-30",
+   "mandante": "Uruaçu",
+   "placar": "1-2",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-06",
+   "mandante": "Goiatuba",
+   "placar": "2-1",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-07",
+   "mandante": "Anapolina",
+   "placar": "4-2",
+   "visitante": "Uruaçu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-07",
+   "mandante": "Santa Helena",
+   "placar": "1-1",
+   "visitante": "Luziânia FC",
+   "nota": "[Pen 6-5]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-13",
+   "mandante": "Inhumas SC",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": "[Pen 6-7]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-14",
+   "mandante": "Luziânia FC",
+   "placar": "1-0",
+   "visitante": "Itapuranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-14",
+   "mandante": "Santa Helena",
+   "placar": "2-1",
+   "visitante": "Uruaçu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-20",
+   "mandante": "Uruaçu",
+   "placar": "2-1",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-21",
+   "mandante": "Anapolina",
+   "placar": "1-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-21",
+   "mandante": "Itapuranga",
+   "placar": "3-2",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-24",
+   "mandante": "Inhumas SC",
+   "placar": "1-4",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-24",
+   "mandante": "Luziânia FC",
+   "placar": "5-1",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-24",
+   "mandante": "Uruaçu",
+   "placar": "0-3",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-28",
+   "mandante": "Goiatuba",
+   "placar": "2-0",
+   "visitante": "Luziânia FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-28",
+   "mandante": "Santa Helena",
+   "placar": "1-0",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-28",
+   "mandante": "Itapuranga",
+   "placar": "2-0",
+   "visitante": "Uruaçu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-31",
+   "mandante": "Santa Helena",
+   "placar": "1-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-05-31",
+   "mandante": "Uruaçu",
+   "placar": "1-1",
+   "visitante": "Luziânia FC",
+   "nota": "[Pen 3-0]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-01",
+   "mandante": "Anapolina",
+   "placar": "4-0",
+   "visitante": "Itapuranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-04",
+   "mandante": "Itapuranga",
+   "placar": "4-0",
+   "visitante": "Santa Helena",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-04",
+   "mandante": "Goiatuba",
+   "placar": "0-0",
+   "visitante": "Anapolina",
+   "nota": "[Pen 5-6]"
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-04",
+   "mandante": "Luziânia FC",
+   "placar": "1-0",
+   "visitante": "Inhumas SC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-07",
+   "mandante": "Anapolina",
+   "placar": "2-1",
+   "visitante": "Luziânia FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-07",
+   "mandante": "Inhumas SC",
+   "placar": "2-0",
+   "visitante": "Itapuranga",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Repescagem",
+   "data": "1995-06-08",
+   "mandante": "Goiatuba",
+   "placar": "3-1",
+   "visitante": "Uruaçu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Final",
+   "data": "1995-06-15",
+   "mandante": "Goiatuba",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": "[Pen 6-7]"
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-18",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-18",
+   "mandante": "Vila Nova",
+   "placar": "1-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-18",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-18",
+   "mandante": "Rio Verde",
+   "placar": "0-0",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-22",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-22",
+   "mandante": "CRAC",
+   "placar": "2-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-22",
+   "mandante": "Itumbiara",
+   "placar": "1-0",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-22",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-25",
+   "mandante": "Goiatuba",
+   "placar": "4-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-26",
+   "mandante": "Anapolina",
+   "placar": "1-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-26",
+   "mandante": "Itumbiara",
+   "placar": "0-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-06-27",
+   "mandante": "Vila Nova",
+   "placar": "1-1",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-02",
+   "mandante": "Goiatuba",
+   "placar": "2-0",
+   "visitante": "Goiás",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-02",
+   "mandante": "Vila Nova",
+   "placar": "2-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-02",
+   "mandante": "Anapolina",
+   "placar": "2-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-02",
+   "mandante": "Rio Verde",
+   "placar": "2-0",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-05",
+   "mandante": "Goiatuba",
+   "placar": "0-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-05",
+   "mandante": "Goiás",
+   "placar": "2-0",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-05",
+   "mandante": "Anápolis",
+   "placar": "1-1",
+   "visitante": "Itumbiara",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-05",
+   "mandante": "Rio Verde",
+   "placar": "2-1",
+   "visitante": "Anapolina",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-09",
+   "mandante": "CRAC",
+   "placar": "3-1",
+   "visitante": "Goiatuba",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-09",
+   "mandante": "Goiás",
+   "placar": "3-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-09",
+   "mandante": "Anapolina",
+   "placar": "2-3",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quartas-de-final",
+   "data": "1995-07-09",
+   "mandante": "Itumbiara",
+   "placar": "4-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-16",
+   "mandante": "Anápolis",
+   "placar": "1-2",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-16",
+   "mandante": "Vila Nova",
+   "placar": "3-0",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-19",
+   "mandante": "CRAC",
+   "placar": "2-3",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-19",
+   "mandante": "Rio Verde",
+   "placar": "0-1",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-23",
+   "mandante": "Anápolis",
+   "placar": "2-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-23",
+   "mandante": "CRAC",
+   "placar": "4-1",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-26",
+   "mandante": "Vila Nova",
+   "placar": "3-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-26",
+   "mandante": "Anápolis",
+   "placar": "0-0",
+   "visitante": "Rio Verde",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-30",
+   "mandante": "Vila Nova",
+   "placar": "1-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-07-30",
+   "mandante": "Rio Verde",
+   "placar": "3-1",
+   "visitante": "CRAC",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-08-02",
+   "mandante": "Rio Verde",
+   "placar": "1-1",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "4ª Fase - Quadrangular Final",
+   "data": "1995-08-02",
+   "mandante": "CRAC",
+   "placar": "0-2",
+   "visitante": "Anápolis",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Final",
+   "data": "1995-08-06",
+   "mandante": "Anápolis",
+   "placar": "1-0",
+   "visitante": "Vila Nova",
+   "nota": ""
+  },
+  {
+   "fase": "5ª Fase - Final",
+   "data": "1995-08-13",
+   "mandante": "Vila Nova",
+   "placar": "2-1",
+   "visitante": "Anápolis",
+   "nota": "[Pro 1-0]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5CB38D2B05958F7E8F0C2078FCF4F296&lang=pt-br"
+}

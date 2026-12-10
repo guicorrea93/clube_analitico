@@ -6,6 +6,46 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1908-0003,Vitória,Oscar Alves,,,normal,RSSSF
 1908-0004,Vitória,Álvaro Tarquínio,,,normal,RSSSF
 1908-0004,Vitória,Fernando Alves,,,normal,RSSSF
+1922-0007,Botafogo-BA,Irundy,,,normal,RSSSF
+1922-0007,Botafogo-BA,Irundy,,,normal,RSSSF
+1922-0007,Santa Cruz-BA,Astério,,,contra,RSSSF
+1922-0017,Vitória,Pinima,,,normal,RSSSF
+1922-0017,Vitória,Pinima,,,normal,RSSSF
+1922-0018,Ypiranga-BA,Fernando,,,normal,RSSSF
+1922-0018,Ypiranga-BA,Fernando,,,normal,RSSSF
+1922-0018,Ypiranga-BA,Joaquim,,,normal,RSSSF
+1922-0018,Ypiranga-BA,Vivi,,,normal,RSSSF
+1922-0018,Ypiranga-BA,Sandoval,,,normal,RSSSF
+1922-0021,Botafogo-BA,Zequinha,,,normal,RSSSF
+1922-0021,Botafogo-BA,Zequinha,,,normal,RSSSF
+1922-0024,AA da Bahia,Ojeda,,,normal,RSSSF
+1922-0024,AA da Bahia,Ojeda,,,normal,RSSSF
+1922-0024,AA da Bahia,Ojeda,,,normal,RSSSF
+1922-0024,AA da Bahia,Ojeda,,,normal,RSSSF
+1922-0024,AA da Bahia,Perez,,,normal,RSSSF
+1922-0024,AA da Bahia,Perez,,,normal,RSSSF
+1922-0024,AA da Bahia,Todd,,,normal,RSSSF
+1922-0024,AA da Bahia,Santinho,,,normal,RSSSF
+1922-0031,Botafogo-BA,Manteiga,,,normal,RSSSF
+1922-0031,Botafogo-BA,Manteiga,,,normal,RSSSF
+1922-0034,Botafogo-BA,Astério,,,normal,RSSSF
+1922-0034,Botafogo-BA,Astério,,,normal,RSSSF
+1922-0034,Botafogo-BA,Astério,,,normal,RSSSF
+1922-0034,Botafogo-BA,Miranda,,,normal,RSSSF
+1922-0034,Vitória,Lago,,,normal,RSSSF
+1922-0034,Vitória,Pinima,,,normal,RSSSF
+1922-0037,Botafogo-BA,Astério,,,normal,RSSSF
+1922-0037,Botafogo-BA,Astério,,,normal,RSSSF
+1922-0040,AA da Bahia,Perez,,,normal,RSSSF
+1922-0040,AA da Bahia,Perez,,,normal,RSSSF
+1922-0040,AA da Bahia,Liberato,,,normal,RSSSF
+1922-0040,Vitória,Pinima,,,normal,RSSSF
+1924-0011,Yankee,Raul,,,normal,RSSSF
+1924-0011,Auto Bahia,Peixoto,,,normal,RSSSF
+1924-0011,Auto Bahia,Peixoto,,,normal,RSSSF
+1924-0051,Auto Bahia,Piedade,,,normal,RSSSF
+1924-0051,Auto Bahia,Piedade,,,normal,RSSSF
+1924-0051,Auto Bahia,Popó,,,normal,RSSSF
 1939-0001,Galícia,Cacuá,,,normal,RSSSF
 1939-0001,Galícia,Cacuá,,,normal,RSSSF
 1939-0001,Galícia,Nestor,,,normal,RSSSF
@@ -173,6 +213,231 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1959-0044,Ypiranga-BA,Dec,12,,normal,RSSSF
 1959-0044,Ypiranga-BA,Dec,959,,normal,RSSSF
 1959-0044,Ypiranga-BA,Dec,0,,normal,RSSSF
+1961-0003,Bahia,Agnaldo,,,normal,RSSSF
+1961-0003,Bahia,Agnaldo,,,normal,RSSSF
+1961-0003,Bahia,Marito,,,normal,RSSSF
+1961-0003,Bahia,Pinguela,,,normal,RSSSF
+1961-0003,Bahia,Matos,,,normal,RSSSF
+1961-0014,Bahia,Alencar,,,normal,RSSSF
+1961-0014,Bahia,Alencar,,,normal,RSSSF
+1961-0027,Bahia,Alencar,,,normal,RSSSF
+1961-0027,Bahia,Alencar,,,normal,RSSSF
+1961-0027,Bahia,Alencar,,,normal,RSSSF
+1961-0027,Bahia,Agnaldo,,,normal,RSSSF
+1962-0001,Bahia,Alencar,,,normal,RSSSF
+1962-0001,Bahia,Alencar,,,normal,RSSSF
+1962-0001,Bahia,Alencar,,,normal,RSSSF
+1962-0001,Bahia,Didico,,,normal,RSSSF
+1962-0001,Bahia,Didico,,,normal,RSSSF
+1962-0001,Bahia,Agnaldo,,,normal,RSSSF
+1962-0002,Vitória,Durvalino,,,normal,RSSSF
+1962-0002,Vitória,Durvalino,,,normal,RSSSF
+1962-0010,Bahia,Vadu,,,normal,RSSSF
+1962-0010,Bahia,Vadu,,,normal,RSSSF
+1962-0010,Bahia,Agnaldo,,,normal,RSSSF
+1962-0010,Bahia,Agnaldo,,,normal,RSSSF
+1962-0010,Bahia,Biriba,,,normal,RSSSF
+1962-0010,Bahia,Biriba,,,normal,RSSSF
+1962-0012,Vitória,Durvalino,,,normal,RSSSF
+1962-0012,Vitória,Durvalino,,,normal,RSSSF
+1962-0012,Vitória,Durvalino,,,normal,RSSSF
+1962-0012,Vitória,Artur Lima,,,normal,RSSSF
+1962-0014,Bahia,Agnaldo,,,normal,RSSSF
+1962-0014,Bahia,Agnaldo,,,normal,RSSSF
+1962-0014,Bahia,Djair,,,contra,RSSSF
+1962-0014,Bahia,Hamilton,,,normal,RSSSF
+1962-0015,Ypiranga-BA,Enaldo,,,normal,RSSSF
+1962-0015,Ypiranga-BA,Enaldo,,,normal,RSSSF
+1962-0015,Vitória,Roberto,,,normal,RSSSF
+1962-0030,Bahia,Hamilton,,,normal,RSSSF
+1962-0030,Bahia,Hamilton,,,normal,RSSSF
+1962-0030,Bahia,Vadu,,,normal,RSSSF
+1962-0030,Bahia,Nilsinho,,,normal,RSSSF
+1962-0030,Bahia,Vermelho,,,normal,RSSSF
+1962-0035,Bahia,Hamilton,,,normal,RSSSF
+1962-0035,Bahia,Hamilton,,,normal,RSSSF
+1962-0035,Bahia,Biriba,,,normal,RSSSF
+1963-0019,Galícia,Silvio Mário,,,normal,RSSSF
+1963-0019,Bahia,Raimundinho,,,normal,RSSSF
+1963-0019,Bahia,Raimundinho,,,normal,RSSSF
+1963-0020,Bahia,Miro,,,normal,RSSSF
+1963-0020,Bahia,Miro,,,normal,RSSSF
+1969-0010,Vitória,Olívio,75,,normal,RSSSF
+1969-0011,Redenção,Alfredo,12,,normal,RSSSF
+1969-0022,Vitória de Ilhéus,Ronaldo,56,,normal,RSSSF
+1969-0024,Flamengo-BA,Gildacy,,,normal,RSSSF
+1969-0024,Galícia,Deco,,,normal,RSSSF
+1969-0024,Galícia,Carlinhos,,,normal,RSSSF
+1969-0060,Ideal,Jorge de Pinho,26,,normal,RSSSF
+1969-0060,Ypiranga-BA,Jorge,5,,normal,RSSSF
+1969-0061,Itabuna-BA,Milano,19,,normal,RSSSF
+1969-0061,Itabuna-BA,Mário Braga,,,contra,RSSSF
+1969-0061,Fluminense-BA,Freitas,54,,normal,RSSSF
+1969-0062,Conquista 1967,Piolho,,,normal,RSSSF
+1969-0062,Conquista 1967,Piolho,,,normal,RSSSF
+1969-0062,Conquista 1967,Piolho,,,normal,RSSSF
+1969-0062,Conquista 1967,Piolho,,,normal,RSSSF
+1969-0062,Conquista 1967,Nininho,,,normal,RSSSF
+1969-0062,Conquista 1967,Duda,,,normal,RSSSF
+1969-0066,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0066,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0066,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0066,Fluminense-BA,E. Abacate,,,normal,RSSSF
+1969-0066,Fluminense-BA,Messias,,,normal,RSSSF
+1969-0066,Ypiranga-BA,Ouri,,,normal,RSSSF
+1969-0066,Ypiranga-BA,Ouri,,,normal,RSSSF
+1969-0066,Ypiranga-BA,Jorge,,,normal,RSSSF
+1969-0067,Itabuna-BA,Élcio,10,,normal,RSSSF
+1969-0067,Colo Colo-BA,Vavá,,,normal,RSSSF
+1969-0069,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0069,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0069,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0069,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0069,Fluminense-BA,Messias,,,normal,RSSSF
+1969-0069,Fluminense-BA,Chumbinho,,,normal,RSSSF
+1969-0069,Fluminense-BA,Marcos Chinês,,,normal,RSSSF
+1969-0101,Itabuna-BA,Paulada,86,,penalti,RSSSF
+1969-0111,Itabuna-BA,Gonçalves,,,normal,RSSSF
+1969-0111,Itabuna-BA,Gonçalves,,,normal,RSSSF
+1969-0111,Bahia,Oton,,,normal,RSSSF
+1969-0123,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0123,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0123,Fluminense-BA,João Daniel,,,normal,RSSSF
+1969-0175,Fluminense-BA,Freitas,,,normal,RSSSF
+1969-0175,Fluminense-BA,João Daniel,,,normal,RSSSF
+1969-0175,Fluminense-BA,João Daniel,,,normal,RSSSF
+1969-0191,Fluminense-BA,Freitas,72,,normal,RSSSF
+1970-0018,Conquista 1967,Vitor,73,,normal,RSSSF
+1970-0018,Redenção,Dadá,57,,normal,RSSSF
+1970-0019,Bahia,San Filippo,14,,normal,RSSSF
+1970-0020,Jequié,Marcos,10,,penalti,RSSSF
+1970-0020,Jequié,Tanajura,48,,normal,RSSSF
+1970-0020,Jequié,Tanajura,79,,normal,RSSSF
+1970-0020,Jequié,Tanajura,87,,normal,RSSSF
+1970-0020,Monte Líbano,Brígido,25,,normal,RSSSF
+1970-0020,Monte Líbano,Vadinho,59,,normal,RSSSF
+1970-0021,Itabuna-BA,Miltinho,13,,normal,RSSSF
+1970-0022,Ideal,Afonsinho,41,,penalti,RSSSF
+1970-0022,Vitória,Coelho,65,,normal,RSSSF
+1970-0022,Vitória,Ventilador,83,,normal,RSSSF
+1970-0033,Bahia,Carlinhos,85,,normal,RSSSF
+1970-0033,Vitória,Ventilador,48,,normal,RSSSF
+1970-0035,Conquista 1967,Celso,29,,penalti,RSSSF
+1970-0035,Conquista 1967,Vitor,30,,normal,RSSSF
+1970-0036,Galícia,André,40,,normal,RSSSF
+1970-0036,Galícia,André,44,,normal,RSSSF
+1970-0037,Ilhéus FR,Rena,36,,normal,RSSSF
+1970-0037,Ilhéus FR,Parará,40,,normal,RSSSF
+1970-0128,Bahia,Carlinhos,12,,normal,RSSSF
+1970-0128,Bahia,Carlinhos,75,,normal,RSSSF
+1970-0128,Bahia,Manezinho,79,,normal,RSSSF
+1970-0129,Bahia,Sanfilippo,4,,normal,RSSSF
+1970-0129,Bahia,Sanfilippo,58,,normal,RSSSF
+1970-0129,Bahia,Sanfilippo,82,,normal,RSSSF
+1970-0129,Bahia,Carlinhos,9,,normal,RSSSF
+1970-0129,Bahia,Zé Eduardo,57,,normal,RSSSF
+1970-0129,Bahia,Baiaco,80,,normal,RSSSF
+1991-0003,Bahia,Vandick,,,normal,RSSSF
+1991-0003,Bahia,Vandick,,,normal,RSSSF
+1991-0003,Bahia,Vandick,,,normal,RSSSF
+1991-0003,Bahia,Marcelo,,,normal,RSSSF
+1991-0006,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0006,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0006,Fluminense-BA,Mário Carlos,,,normal,RSSSF
+1991-0012,Catuense,Coutinho,,,normal,RSSSF
+1991-0012,Catuense,Coutinho,,,normal,RSSSF
+1991-0012,Catuense,Coutinho,,,normal,RSSSF
+1991-0035,Bahia,Vandick,,,normal,RSSSF
+1991-0035,Bahia,Vandick,,,normal,RSSSF
+1991-0035,Bahia,Vandick,,,normal,RSSSF
+1991-0035,Bahia,Naldinho,,,normal,RSSSF
+1991-0035,Bahia,Marcelo,,,normal,RSSSF
+1991-0035,Bahia,Jorginho,,,normal,RSSSF
+1991-0036,Vitória,Roberto Gaúcho,,,normal,RSSSF
+1991-0036,Vitória,Roberto Gaúcho,,,normal,RSSSF
+1991-0036,Vitória,Roberto Gaúcho,,,normal,RSSSF
+1991-0039,Catuense,Coutinho,,,normal,RSSSF
+1991-0039,Catuense,Coutinho,,,normal,RSSSF
+1991-0039,Catuense,Márcio,,,normal,RSSSF
+1991-0045,Ypiranga-BA,Renilson,,,normal,RSSSF
+1991-0045,Ypiranga-BA,Renilson,,,normal,RSSSF
+1991-0057,Bahia,Vandick,,,normal,RSSSF
+1991-0057,Bahia,Vandick,,,normal,RSSSF
+1991-0057,Bahia,Jorginho,,,normal,RSSSF
+1991-0057,Catuense,Márcio,,,normal,RSSSF
+1991-0057,Catuense,César,,,normal,RSSSF
+1991-0064,Bahia,Luís Henrique,,,normal,RSSSF
+1991-0064,Bahia,Luís Henrique,,,normal,RSSSF
+1991-0064,Bahia,Gil,,,normal,RSSSF
+1991-0064,Bahia,Gil,,,normal,RSSSF
+1991-0064,Atlético-BA,Alcino,,,normal,RSSSF
+1991-0071,Jacuipense,Dão,,,normal,RSSSF
+1991-0071,Jacuipense,Dão,,,normal,RSSSF
+1991-0071,Jacuipense,Ieiê,,,normal,RSSSF
+1991-0076,Jacuipense,Biro-Biro,,,normal,RSSSF
+1991-0076,Jacuipense,Biro-Biro,,,normal,RSSSF
+1991-0076,Jacuipense,Dão,,,normal,RSSSF
+1991-0076,Serrano-BA,Bernardo,,,normal,RSSSF
+1991-0076,Serrano-BA,Toninho,,,normal,RSSSF
+1991-0083,Jacuipense,Dão,,,normal,RSSSF
+1991-0083,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0083,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0083,Fluminense-BA,Ronaldo,,,normal,RSSSF
+1991-0084,Vitória,André Carpes,,,normal,RSSSF
+1991-0084,Vitória,André Carpes,,,normal,RSSSF
+1991-0084,Atlético-BA,Alcino,,,normal,RSSSF
+1991-0088,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0088,Fluminense-BA,Edmilson,,,normal,RSSSF
+1991-0088,Catuense,Márcio,,,normal,RSSSF
+1991-0088,Catuense,Márcio,,,normal,RSSSF
+1991-0093,Bahia,Vandick,,,normal,RSSSF
+1991-0093,Bahia,Vandick,,,normal,RSSSF
+1991-0093,Bahia,Gil,,,normal,RSSSF
+1991-0093,Bahia,Luís Henrique,,,normal,RSSSF
+1991-0093,Catuense,Dito,,,normal,RSSSF
+1991-0093,Catuense,Márcio,,,normal,RSSSF
+1991-0096,Vitória,Vitor,,,normal,RSSSF
+1991-0096,Vitória,Vitor,,,normal,RSSSF
+1991-0096,Vitória,Wagner,,,normal,RSSSF
+1991-0096,Vitória,André Carpes,,,normal,RSSSF
+1991-0096,Vitória,Alex Alves,,,normal,RSSSF
+1991-0096,Vitória,Gil,,,normal,RSSSF
+1991-0101,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0101,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0101,Fluminense-BA,Ronaldo,,,normal,RSSSF
+1991-0101,Jacuipense,Biro-Biro,,,normal,RSSSF
+1991-0101,Jacuipense,Biro-Biro,,,normal,RSSSF
+1991-0103,Ypiranga-BA,Júnior,,,normal,RSSSF
+1991-0103,Ypiranga-BA,Júnior,,,normal,RSSSF
+1991-0103,Ypiranga-BA,Piti,,,normal,RSSSF
+1991-0103,Fluminense-BA,Edmilson,,,normal,RSSSF
+1991-0103,Fluminense-BA,Ronaldo,,,normal,RSSSF
+1991-0106,Vitória,Marcos Severo,,,normal,RSSSF
+1991-0106,Vitória,Marcos Severo,,,normal,RSSSF
+1991-0106,Vitória,Vitor,,,normal,RSSSF
+1991-0106,Vitória,Roberto Gaúcho,,,normal,RSSSF
+1991-0106,Fluminense-BA,Ronaldo,,,normal,RSSSF
+1991-0106,Fluminense-BA,Ronaldo,,,normal,RSSSF
+1991-0109,Bahia,Naldinho,73,,normal,RSSSF
+1991-0111,Bahia,Vandick,,,normal,RSSSF
+1991-0111,Bahia,Luís Henrique,,,normal,RSSSF
+1991-0111,Bahia,Marcelo,,,normal,RSSSF
+1991-0111,Serrano-BA,Júnior,,,normal,RSSSF
+1991-0111,Serrano-BA,Júnior,,,normal,RSSSF
+1991-0111,Serrano-BA,Júnior,,,normal,RSSSF
+1991-0112,Vitória,Roberto Gaúcho,,,normal,RSSSF
+1991-0112,Vitória,Roberto Gaúcho,,,normal,RSSSF
+1991-0112,Vitória,André Carpes,,,normal,RSSSF
+1991-0112,Itabuna-BA,Pedro Matonha,,,normal,RSSSF
+1991-0112,Itabuna-BA,Pedro Matonha,,,normal,RSSSF
+1991-0115,Bahia,Vandick,,,normal,RSSSF
+1991-0115,Bahia,Vandick,,,normal,RSSSF
+1991-0115,Fluminense-BA,Osmar,,,normal,RSSSF
+1991-0115,Fluminense-BA,Ronaldo,,,normal,RSSSF
+1991-0115,Fluminense-BA,Zelito,,,normal,RSSSF
+1991-0117,Bahia,Naldinho,54,,normal,RSSSF
+1991-0117,Bahia,Luís Henrique,61,,normal,RSSSF
+1991-0117,Bahia,Vandick,83,,normal,RSSSF
 1994-0006,Vitória,?,,,normal,RSSSF
 1994-0006,Bahia,Raudinei,90,1,normal,RSSSF
 2001-0094,Bahia,Ramos,38,,normal,RSSSF

@@ -29,6 +29,7 @@ import clubes_pe1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_pe1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import futebol_nacional  # noqa: E402
 import placares_corrigidos  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
@@ -41,7 +42,9 @@ FONTE_RSSSF = "https://rsssfbrasil.com/tablesfq/{pagina}"
 
 
 def fonte_rsssf(temporada) -> str:
-    from edicoes import pagina_rsssf
+    from edicoes import FUTEBOL_NACIONAL, pagina_rsssf
+    if str(temporada) in FUTEBOL_NACIONAL:   # D-60: os jogos vêm do Futebol Nacional
+        return futebol_nacional.url(PASTA_DADOS, str(temporada))
     return FONTE_RSSSF.format(pagina=pagina_rsssf(str(temporada)))
 
 
@@ -167,7 +170,8 @@ NOME_CODIGO: dict[str, str] = {
     # fichas que o cadastro comum já tem (Séries C e D): os nomes curtos da página
     **_nomes("18913", "América"), **_nomes("3243", "Flamengo"), **_nomes("3405", "Porto"), **_nomes("3540", "Ypiranga"),
     **_nomes("15173", "Sete de Setembro", "S. de Setembro"), **_nomes("66985", "Paulistano"),
-    **_nomes("rs:Tramways-PE", "Tramways"),   # Comercial EC de Serra Talhada: "Comercial" (1980, 1982), "Comercial-ST" (1981)
+    **_nomes("rs:Tramways-PE", "Tramways"),
+    **_nomes("16927", "AD Vitória"),   # Associação Desportiva Vitória, de Vitória de Santo Antão (Futebol Nacional, 1991-1993)   # Comercial EC de Serra Talhada: "Comercial" (1980, 1982), "Comercial-ST" (1981)
 }
 NOME_ANO_SEPARADOS: dict = {}
 
@@ -1113,7 +1117,10 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
 # 1975-1996: as fases de dentro de cada turno (rsssf_pe1._turno_nos_titulos)
 for _n in range(1, 6):
     for _suf, _d in (("", 0), (" - Segunda fase", 0.1), (" - Terceira fase", 0.12), (" - Desempate", 0.15), (" - Quartas de final", 0.2),
-                     (" - Semifinal", 0.3), (" - Fase final", 0.5), (" - Final", 0.6)):
+                     (" - Semifinal", 0.3), (" - Fase final", 0.5), (" - Final", 0.6),
+                     # Futebol Nacional (1991-1993): semifinal, final e jogo extra da 2ª fase de cada turno
+                     (" - Segunda fase - Desempate", 0.16), (" - Segunda fase - Semifinal", 0.31),
+                     (" - Segunda fase - Final", 0.61)):
         ORDEM.setdefault(f"{_n}º Turno{_suf}", _n + _d)
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento)
 FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "Desempate do rebaixamento",
@@ -1147,10 +1154,7 @@ CAMPEOES_MANUAIS: dict[str, tuple[str, str]] = {}
 CAMPEOES_DIVIDIDOS: dict[str, list[str]] = {}
 # edições sem jogos (edicoes.SEM_JOGOS): temporada -> (campeão, vice), cada um o código do ogol ou "rs:<nome>" (como em
 # NOME_CODIGO; vice vazio: indefinido). Campeão pela lista da RSSSF (pecamp.htm) e pela Wikipédia; vice pela Wikipédia
-PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
-    "1992": ("2257", "2247"),   # Sport campeão, Náutico vice
-    "1993": ("2253", "2247"),   # Santa Cruz campeão, Náutico vice
-}
+PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {}   # 1992 e 1993 saíram em 09/12/2026: jogos do Futebol Nacional (D-60)
 
 
 def codigo_podio(c: str) -> str:
@@ -1186,7 +1190,10 @@ OBS_EDICAO: dict[str, list[str]] = {
     "1915": ["cinco jogos só com o vencedor (placar desconhecido); o empate América x Peres de 17/10, sem placar na RSSSF, "
              "entra com o 0-0 do ogol, que fecha com a tabela publicada"],
     "1976": ["a página da RSSSF traz o turno e o returno lado a lado, com as datas misturadas; as datas vêm do ogol"],
-    "1991": ["a RSSSF Brasil não tem a página: só a final (Sport x Náutico), pelo ogol"],
+    "1990": ["jogos do Futebol Nacional (D-60): a página da RSSSF tem só 37 dos 139 jogos"],
+    "1991": ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final"],
+    "1992": ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos"],
+    "1993": ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos"],
 }
 
 
@@ -1252,7 +1259,16 @@ def campeoes() -> tuple[dict[str, str], dict[str, str]]:
 
 
 def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict) -> dict:
-    rs, tabelas = rsssf_pe1.ler(ano) if rsssf_pe1.tem_pagina(ano) else ([], [])
+    from edicoes import FASES_FN, FUTEBOL_NACIONAL
+    fn = str(ano) in FUTEBOL_NACIONAL
+    inicio_log = len(log)
+    if fn:   # D-60: os jogos vêm do Futebol Nacional, no formato da RSSSF (sem tabelas)
+        rs, tabelas = futebol_nacional.jogos(PASTA_DADOS, str(ano), FASES_FN.get(str(ano))), []
+        log.append(f"{ano}: jogos do Futebol Nacional ({len(rs)}): {FUTEBOL_NACIONAL[str(ano)]}")
+        for x in futebol_nacional.tirados(PASTA_DADOS, str(ano)):
+            log.append(f"{ano}: jogo cancelado ou anulado fica de fora (Futebol Nacional): {x}")
+    else:
+        rs, tabelas = rsssf_pe1.ler(ano) if rsssf_pe1.tem_pagina(ano) else ([], [])
     fora_total = []   # tirados aqui também saem do ogol (mesmo_jogo_tirado)
     for (a, n), motivo in RSSSF_FORA.items():
         if a == ano:
@@ -1315,8 +1331,10 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         cod = lambda n: mapa.get(n) or JA_CASADOS.get(clubes_pe1.norm(n))
         TROFEU[str(ano)] = ({frozenset((cod(j.mandante), cod(j.visitante))) for j in tj},
                             {c for j in tj for c in (cod(j.mandante), cod(j.visitante)) if c})
-    partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
-    wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
+    # nos anos do Futebol Nacional o ogol só dá a identidade dos clubes (o calendário dele, quando existe, é parcial: em
+    # 1991 casou a final de 15/12 com o jogo de 17/11 da 2ª fase e mudou a data)
+    partidas = juntar_ogol(ano, partidas, [] if fn else og, tabs, rs_ok, log)
+    wo_do_ogol(ano, partidas, [] if fn else og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
     for p in partidas:
@@ -1345,7 +1363,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
-    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
+    if not fn:
+        datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 1976 e 2024 (BRAPE1-006)
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
@@ -1378,6 +1398,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
     conf = conferir(ano, partidas, tabs)
+    if fn:   # as mensagens do caminho da RSSSF falam da página; aqui a fonte dos jogos é o Futebol Nacional
+        log[inicio_log:] = [re.sub(r"\b(da|na|pela) RSSSF\b", lambda m: {"da": "do", "na": "no", "pela": "pelo"}[m[1]] + " Futebol Nacional", l)
+                            for l in log[inicio_log:]]
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}
 

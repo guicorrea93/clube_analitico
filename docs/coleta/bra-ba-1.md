@@ -7,7 +7,7 @@ Gerado por `python coleta/bra-ba-1/importar.py`. Pacote em `data/coleta/bra-ba-1
 campeonato oficial (o da liga rival, a LSB, ninguém reconhece). Títulos divididos: 1938 (o cisma; Bahia e Botafogo) e
 1999 (Bahia e Vitória). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
-**Fontes:** RSSSF Brasil (`tablesae/ba{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1922-1935, 1961-1963, 1969, 1970 e 1991, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesae/ba{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada
 edição e o código de cada clube; jogos a partir de 1999); Wikipédia em português (artigo "Campeonato Baiano de Futebol
 Masculino": campeão e vice de cada ano, segunda fonte).
 
@@ -35,20 +35,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1919 | RSSSF | 6 | 31 (0) | 90 | 0 | 0 / 1 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1920 | RSSSF | 12 | 65 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF | 12 | 64 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1922 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1923 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1927 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1929 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1931 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1932 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1922 | RSSSF | 7 | 42 (0) | 154 | 34 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 11 | 57 (0) | 169 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 | RSSSF | 9 | 76 (0) | 303 | 6 | 0 / 0 | AA da Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1925 | RSSSF | 8 | 42 (0) | 174 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1926 | RSSSF | 7 | 43 (0) | 195 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 9 | 46 (0) | 244 | 0 | 0 / 0 | Bahiano de Tênis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1928 | RSSSF | 7 | 31 (0) | 197 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF | 7 | 31 (0) | 159 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1930 | RSSSF | 5 | 20 (0) | 125 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF | 5 | 20 (0) | 96 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1932 | RSSSF | 10 | 50 (0) | 265 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF | 8 | 43 (0) | 232 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF | 7 | 42 (0) | 205 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 8 | 56 (0) | 277 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 7 | 39 (0) | 205 | 0 | 0 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 5 | 29 (0) | 126 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -74,16 +74,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1958 | RSSSF | 7 | 65 (0) | 195 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1959 | RSSSF | 8 | 87 (0) | 261 | 3 | 3 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 9 | 73 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1962 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1963 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1961 | RSSSF | 9 | 32 (0) | 78 | 11 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 9 | 43 (0) | 115 | 33 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 9 | 66 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1967 | RSSSF | 14 | 186 (0) | 445 | 0 | 0 / 4 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF | 14 | 137 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
+| 1969 | RSSSF | 16 | 202 (0) | 533 | 45 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 16 | 129 (0) | 305 | 30 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 | RSSSF | 13 | 161 (0) | 340 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 13 | 146 (0) | 299 | 0 | 5 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -104,7 +104,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1988 | RSSSF | 10 | 127 (0) | 283 | 0 | 7 / 7 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 127 (0) | 262 | 0 | 13 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 10 | 59 (0) | 95 | 0 | 3 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 10 | 117 (0) | 256 | 101 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 2 | 1 (0) | 6 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 114 (0) | 237 | 0 | 13 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 3 | 6 (0) | 17 | 2 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -363,59 +363,161 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1922
 
-- sem ocorrências
+- jogos do Futebol Nacional (42): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Santa Cruz
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Bento
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz-BA)
+- São Bento — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Bento-BA)
 
 ### 1923
 
-- sem ocorrências
+- jogos do Futebol Nacional (57): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Auto Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Democrata
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Internacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Bento
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Yankee
+- Auto Bahia — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Democrata — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
+- São Bento — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Bento-BA)
+- Yankee — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Yankee)
 
 ### 1924
 
-- sem ocorrências
+- jogos do Futebol Nacional (76): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Yankee - Victoria (1925-02-01) [Cancelado] [A Federação cancelou a partida]
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Auto Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Democrata
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Yankee
+- Auto Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Auto Bahia)
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Democrata — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Democrata)
+- Yankee — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Yankee)
 
 ### 1925
 
-- sem ocorrências
+- jogos do Futebol Nacional (42): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Fluminense(S) - Democrata (1926-01-10) [Cancelado] [A Federação cancelou a partida]
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Democrata
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Yankee
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Democrata — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Democrata)
+- Yankee — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Yankee)
 
 ### 1926
 
-- sem ocorrências
+- jogos do Futebol Nacional (43): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Yankee
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Yankee — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Yankee)
 
 ### 1927
 
-- sem ocorrências
+- jogos do Futebol Nacional (46): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Democrata
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany FC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Yankee
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Democrata — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Democrata)
+- Guarany FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- Yankee — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Yankee)
 
 ### 1928
 
-- sem ocorrências
+- jogos do Futebol Nacional (31): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Botafogo 2-1 Associação (1928-04-22) [Cancelado]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Victoria 1-0 Associação (1928-05-03) [Cancelado]
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany FC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Yankee
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Guarany FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- Yankee — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Yankee)
 
 ### 1929
 
-- sem ocorrências
+- jogos do Futebol Nacional (31): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany FC
+- Bahiano de Tênis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahiano de Tênis)
+- Guarany FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 
 ### 1930
 
-- sem ocorrências
+- jogos do Futebol Nacional (20): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Democrata
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Royal
+- Democrata — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Democrata)
+- Royal — clube que o ogol não tem; entra só pelo Futebol Nacional
 
 ### 1931
 
-- sem ocorrências
+- jogos do Futebol Nacional (20): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Botafogo 1-1 Royal (1931-03-15) [Cancelado] [Royal desistiu da competição]
+- jogo cancelado ou anulado fica de fora (Futebol Nacional): Fluminense(S) 5-4 Royal (1931-03-29) [Cancelado] [Royal desistiu da competição]
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão Auto
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- São Cristóvão Auto — clube que o ogol não tem; entra só pelo Futebol Nacional
 
 ### 1932
 
-- sem ocorrências
+- jogos do Futebol Nacional (50): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Antárctica
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Democrata
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Energia Circular
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany FC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão Auto
+- Antárctica — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Democrata — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Democrata)
+- Energia Circular — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Guarany FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- São Cristóvão Auto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão Auto)
 
 ### 1933
 
-- sem ocorrências
+- jogos do Futebol Nacional (43): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Energia Circular
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany FC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão Auto
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Energia Circular — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Energia Circular)
+- Guarany FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- São Cristóvão Auto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão Auto)
 
 ### 1934
 
-- sem ocorrências
+- jogos do Futebol Nacional (42): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Energia Circular
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Energia Circular — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Energia Circular)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 
 ### 1935
 
-- sem ocorrências
+- jogos do Futebol Nacional (56): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Brasil
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Energia Circular
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Brasil — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Energia Circular — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Energia Circular)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 
 ### 1936
 
@@ -428,7 +530,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
-- Brasil — clube que o ogol não tem; entra só pela RSSSF
+- Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil-BA)
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 
@@ -776,15 +878,51 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1961
 
-- sem ocorrências
+- jogos do Futebol Nacional (32): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Leônico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vitória
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
+- Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
+- São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
+- Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 
 ### 1962
 
-- sem ocorrências
+- jogos do Futebol Nacional (43): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Leônico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vitória
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
+- Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
+- São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
+- Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 
 ### 1963
 
-- sem ocorrências
+- jogos do Futebol Nacional (37): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarany
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Leônico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vitória
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
+- Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
+- Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
+- São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
+- Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 
 ### 1964
 
@@ -896,11 +1034,56 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1969
 
-- sem ocorrências
+- jogos do Futebol Nacional (202): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Feira EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Flamengo(I)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ideal
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itabuna
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Leônico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Redenção
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vitória
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Feira EC — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Flamengo(I) — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
+- Ideal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ideal)
+- Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
+- Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
+- Redenção — clube que o ogol não tem; entra só pelo Futebol Nacional
+- São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
+- Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- campeão pela lista oficial, Fluminense-BA; o 1º pela soma dos jogos da última fase é Bahia (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1970
 
-- sem ocorrências
+- jogos do Futebol Nacional (130): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Feira EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ideal
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ilhéus FR
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itabuna
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Jequié
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Leônico
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Monte Líbano
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Redenção
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vitória
+- Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Feira EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Feira EC)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
+- Ideal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ideal)
+- Ilhéus FR — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
+- Jequié — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jequié)
+- Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
+- Monte Líbano — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
+- São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
+- Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 
 ### 1971
 
@@ -1016,7 +1199,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
 - Jequié — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jequié)
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
-- Redenção — clube que o ogol não tem; entra só pela RSSSF
+- Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitoria — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - 101 datas corrigidas (datas_corrigidas.csv; ex.: Vitória x Jequié 1977-03-17 -> 1976-03-17, Futebol Nacional (ano a mais na leitura da página; a edição foi de fevereiro a agosto de 1976; BRABA1-002))
@@ -1342,11 +1525,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1991
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória
+- jogos do Futebol Nacional (117): a página do Futebol Nacional tem só 1 jogo
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bahia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Galícia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Itabuna
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Jacuipense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Vitória
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
+- Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
+- Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
+- Jacuipense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacuipense)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- vice de VICES_MANUAIS (Fluminense-BA) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1992
 

@@ -1,0 +1,1068 @@
+{
+ "jogos_registrados": "132",
+ "jogos_com_resultado": "132",
+ "gols": "408",
+ "completude": "65.59",
+ "campeao": "Fortaleza",
+ "artilheiro": "Beijoca (Fortaleza) 26 gols",
+ "observacoes": "Pesquisa: Gerson Rodrigues Fonte: Revista Placar, Livro \"História do Campeonato Cearense de Futebol\" de Nirez de Azevedo",
+ "jogos": [
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-07-28",
+   "mandante": "Guarany(S)",
+   "placar": "3-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-07-28",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-07-28",
+   "mandante": "Guarani(J)",
+   "placar": "1-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-02",
+   "mandante": "Maguary EC",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-02",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Calouros do Ar",
+   "nota": "[Ivanildo]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-04",
+   "mandante": "Fortaleza",
+   "placar": "6-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-04",
+   "mandante": "Icasa EC",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-07",
+   "mandante": "Calouros do Ar",
+   "placar": "1-1",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-07",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-11",
+   "mandante": "Guarany(S)",
+   "placar": "0-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-11",
+   "mandante": "Ceará",
+   "placar": "7-1",
+   "visitante": "América",
+   "nota": "[Ivanildo (2), Zé Eduardo, Reinaldo (3), Sidnei]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-11",
+   "mandante": "Guarani(J)",
+   "placar": "2-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-14",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-14",
+   "mandante": "Fortaleza",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-18",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-18",
+   "mandante": "Icasa EC",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-21",
+   "mandante": "Quixadá",
+   "placar": "1-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-21",
+   "mandante": "Ceará",
+   "placar": "2-1",
+   "visitante": "Tiradentes",
+   "nota": "[Reinaldo (2) 10, 89 | Ramos 71]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-25",
+   "mandante": "Guarany(S)",
+   "placar": "5-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-25",
+   "mandante": "Fortaleza",
+   "placar": "3-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-25",
+   "mandante": "Icasa EC",
+   "placar": "1-1",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-28",
+   "mandante": "Calouros do Ar",
+   "placar": "2-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-08-28",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-01",
+   "mandante": "Guarany(S)",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-01",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Maguary EC",
+   "nota": "[Zé Eduardo]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-01",
+   "mandante": "Guarani(J)",
+   "placar": "1-3",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-04",
+   "mandante": "Tiradentes",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-04",
+   "mandante": "Fortaleza",
+   "placar": "5-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-08",
+   "mandante": "Guarany(S)",
+   "placar": "0-2",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-08",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-08",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-11",
+   "mandante": "Calouros do Ar",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-11",
+   "mandante": "Ceará",
+   "placar": "3-1",
+   "visitante": "Guarani(J)",
+   "nota": "[Ivanildo, Erandi, Da Costa]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-14",
+   "mandante": "Icasa EC",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-15",
+   "mandante": "Guarany(S)",
+   "placar": "0-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-15",
+   "mandante": "Fortaleza",
+   "placar": "1-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-18",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-18",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-22",
+   "mandante": "Ceará",
+   "placar": "3-0",
+   "visitante": "Quixadá",
+   "nota": "[Zé Eduardo, Edmar, Ivanildo]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-22",
+   "mandante": "Guarani(J)",
+   "placar": "0-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-25",
+   "mandante": "Icasa EC",
+   "placar": "5-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-26",
+   "mandante": "Tiradentes",
+   "placar": "1-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-26",
+   "mandante": "Fortaleza",
+   "placar": "2-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-29",
+   "mandante": "Guarany(S)",
+   "placar": "1-5",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-29",
+   "mandante": "Fortaleza",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-09-29",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-02",
+   "mandante": "Fortaleza",
+   "placar": "0-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-02",
+   "mandante": "Guarani(J)",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-06",
+   "mandante": "Guarany(S)",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-06",
+   "mandante": "Ceará",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "nota": "[Dimas, Ivanildo]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-06",
+   "mandante": "Guarani(J)",
+   "placar": "4-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-09",
+   "mandante": "Maguary EC",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-09",
+   "mandante": "Guarani(J)",
+   "placar": "2-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-13",
+   "mandante": "Ceará",
+   "placar": "1-3",
+   "visitante": "Fortaleza",
+   "nota": "[Paulo Maurício 78 | Lucinho 57, Geraldino 67, Haroldo 72]"
+  },
+  {
+   "fase": "1º Turno - Fase Preliminar",
+   "data": "1974-10-13",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-10-16",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Guarani(J)",
+   "nota": "[Noé 41]"
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-10-20",
+   "mandante": "Ceará",
+   "placar": "4-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-10-23",
+   "mandante": "Fortaleza",
+   "placar": "5-1",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-10-27",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-10-30",
+   "mandante": "Ceará",
+   "placar": "5-1",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-11-03",
+   "mandante": "Fortaleza",
+   "placar": "3-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-11-06",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-11-10",
+   "mandante": "Fortaleza",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-11-17",
+   "mandante": "Ceará",
+   "placar": "3-1",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Pentagonal Final",
+   "data": "1974-11-17",
+   "mandante": "Tiradentes",
+   "placar": "WO-0",
+   "visitante": "Guarani(J)",
+   "nota": "[Guarani(J) não compareceu]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-24",
+   "mandante": "Guarany(S)",
+   "placar": "1-6",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-24",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-24",
+   "mandante": "Ceará",
+   "placar": "5-2",
+   "visitante": "Maguary EC",
+   "nota": "[Da Costa (2) 27, 58, Ivanildo 37, Mano 71, Zé Eduardo 83 | Valdeci 16, Facó 60]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-27",
+   "mandante": "Tiradentes",
+   "placar": "0-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-27",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-30",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-11-30",
+   "mandante": "Fortaleza",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-01",
+   "mandante": "Quixadá",
+   "placar": "1-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-01",
+   "mandante": "Guarani(J)",
+   "placar": "2-2",
+   "visitante": "Ceará",
+   "nota": "[Zé Eduardo, Ivanildo]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-01",
+   "mandante": "Ferroviário",
+   "placar": "1-3",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-04",
+   "mandante": "Ceará",
+   "placar": "6-1",
+   "visitante": "Guarany(S)",
+   "nota": "[Da Costa (2) 11, 89, Ivanildo 17, Artur 74, Dimas 85, Clóvis 86 | Brito 82]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-04",
+   "mandante": "Maguary EC",
+   "placar": "1-0",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-07",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-07",
+   "mandante": "Ferroviário",
+   "placar": "6-2",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-08",
+   "mandante": "Fortaleza",
+   "placar": "5-0",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-08",
+   "mandante": "Maguary EC",
+   "placar": "1-2",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-08",
+   "mandante": "Icasa EC",
+   "placar": "1-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-11",
+   "mandante": "Quixadá",
+   "placar": "0-1",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-11",
+   "mandante": "Fortaleza",
+   "placar": "6-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-15",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": "[Artur 57, Ivanildo 65]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1974-12-15",
+   "mandante": "Tiradentes",
+   "placar": "3-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-12",
+   "mandante": "Fortaleza",
+   "placar": "4-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-12",
+   "mandante": "Maguary EC",
+   "placar": "0-2",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-12",
+   "mandante": "Guarany(S)",
+   "placar": "2-2",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-15",
+   "mandante": "Ceará",
+   "placar": "3-0",
+   "visitante": "Icasa EC",
+   "nota": "[Artur, Zé Eduardo (2)]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-15",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-18",
+   "mandante": "Calouros do Ar",
+   "placar": "1-0",
+   "visitante": "Icasa EC",
+   "nota": "[Edvaldo 70]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-18",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-19",
+   "mandante": "Fortaleza",
+   "placar": "3-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-19",
+   "mandante": "Tiradentes",
+   "placar": "1-1",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-22",
+   "mandante": "Calouros do Ar",
+   "placar": "2-2",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-22",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-25",
+   "mandante": "Maguary EC",
+   "placar": "0-3",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-25",
+   "mandante": "Fortaleza",
+   "placar": "4-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-26",
+   "mandante": "Ceará",
+   "placar": "10-0",
+   "visitante": "América",
+   "nota": "[Artur, Zé Eduardo (3), Ivanildo (3), Da Costa (2), Edmar]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-26",
+   "mandante": "Calouros do Ar",
+   "placar": "1-3",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-26",
+   "mandante": "Guarani(J)",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": "[Jorge Costa 23]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-29",
+   "mandante": "Tiradentes",
+   "placar": "1-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-01-29",
+   "mandante": "Fortaleza",
+   "placar": "4-0",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-01",
+   "mandante": "Ceará",
+   "placar": "5-0",
+   "visitante": "Quixadá",
+   "nota": "[Artur, Zé Eduardo (2), Da Costa, Clóvis]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-01",
+   "mandante": "América",
+   "placar": "0-1",
+   "visitante": "Guarani(J)",
+   "nota": "[Nicássio 90+1]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-02",
+   "mandante": "Maguary EC",
+   "placar": "5-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-02",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-05",
+   "mandante": "Ceará",
+   "placar": "7-0",
+   "visitante": "Calouros do Ar",
+   "nota": "[Zé Eduardo (2), Clóvis (2), Da Costa (2), Mano]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-05",
+   "mandante": "Quixadá",
+   "placar": "1-3",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-09",
+   "mandante": "Icasa EC",
+   "placar": "0-1",
+   "visitante": "Guarani(J)",
+   "nota": "[Adiado de 15/12/1974]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-16",
+   "mandante": "América",
+   "placar": "2-3",
+   "visitante": "Maguary EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-16",
+   "mandante": "Icasa EC",
+   "placar": "1-1",
+   "visitante": "Fortaleza",
+   "nota": "[Zé Roberto 59 | Hamilton Melo 85]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-16",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Tiradentes",
+   "nota": "[Zé Eduardo 36, Ivanildo 52]"
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-19",
+   "mandante": "Calouros do Ar",
+   "placar": "3-1",
+   "visitante": "Guarani(J)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-19",
+   "mandante": "Ferroviário",
+   "placar": "6-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-22",
+   "mandante": "Quixadá",
+   "placar": "0-3",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-22",
+   "mandante": "Ferroviário",
+   "placar": "6-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-23",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Fase Preliminar",
+   "data": "1975-02-23",
+   "mandante": "Fortaleza",
+   "placar": "1-2",
+   "visitante": "Ceará",
+   "nota": "[Geraldo 29 (contra) | Ivanildo (2) 52, 82]"
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-02-26",
+   "mandante": "Ferroviário",
+   "placar": "3-4",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-01",
+   "mandante": "Fortaleza",
+   "placar": "2-2",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-02",
+   "mandante": "Ceará",
+   "placar": "6-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-06",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-08",
+   "mandante": "Tiradentes",
+   "placar": "0-2",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-09",
+   "mandante": "Fortaleza",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-12",
+   "mandante": "Ceará",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-15",
+   "mandante": "Fortaleza",
+   "placar": "2-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-16",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Pentagonal Final",
+   "data": "1975-03-19",
+   "mandante": "Fortaleza",
+   "placar": "4-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1975-03-23",
+   "mandante": "Fortaleza",
+   "placar": "1-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1975-03-26",
+   "mandante": "Fortaleza",
+   "placar": "3-1",
+   "visitante": "Ceará",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=66C3361057B3704F037477728A3FC5FF&lang=pt-br"
+}

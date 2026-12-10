@@ -1,0 +1,532 @@
+{
+ "jogos_registrados": "65",
+ "jogos_com_resultado": "65",
+ "gols": "170",
+ "completude": "62.27",
+ "campeao": "Metropol",
+ "artilheiro": "Valdomiro (Comerciário) 18 gols",
+ "observacoes": "Pesquisa: Lisandro Pavan, Cícero Urbanski Fonte: Livro \"Histórias que a Bola esqueceu - a trajetória do E.C.Metropol\" de José da Silva, Tabela de bolso distribuída pela Caloi",
+ "jogos": [
+  {
+   "fase": "Turno",
+   "data": "1967-06-03",
+   "mandante": "Atlético Operário",
+   "placar": "4-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Comercial",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-04",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-10",
+   "mandante": "Próspera",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Guarany(L)",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Perdigão",
+   "placar": "4-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Comerciário",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-11",
+   "mandante": "Cruzeiro",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-17",
+   "mandante": "Metropol",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Comercial",
+   "placar": "2-4",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Almirante Barroso",
+   "placar": "1-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Atlético Operário",
+   "placar": "2-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Caxias",
+   "placar": "5-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-18",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-24",
+   "mandante": "Comerciário",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Perdigão",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Guarany(L)",
+   "placar": "2-1",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Figueirense",
+   "placar": "0-4",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Cruzeiro",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-06-25",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-01",
+   "mandante": "Próspera",
+   "placar": "0-2",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-02",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-02",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-02",
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-09",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-23",
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-07-29",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-08-06",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Turno",
+   "data": "1967-08-13",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-08-20",
+   "mandante": "Olímpico",
+   "placar": "4-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-08-28",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-09-03",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-09-10",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-09-16",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-09-24",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-10-01",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-10-08",
+   "mandante": "Almirante Barroso",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-10-14",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Returno",
+   "data": "1967-10-22",
+   "mandante": "Comercial",
+   "placar": "5-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1967-10-29",
+   "mandante": "Metropol",
+   "placar": "4-3",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1967-11-05",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1967-11-12",
+   "mandante": "Guarany(L)",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1967-11-19",
+   "mandante": "Atlético Operário",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1967-11-26",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1967-12-03",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=184E7E8AF07D7419696AA3F718ED6DDD&lang=pt-br"
+}

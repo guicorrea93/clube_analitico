@@ -1,0 +1,756 @@
+{
+ "jogos_registrados": "93",
+ "jogos_com_resultado": "93",
+ "gols": "273",
+ "completude": "54.97",
+ "campeao": "Santa Cruz",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Náutico",
+   "placar": "3-1",
+   "visitante": "Destilaria",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-01-31",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-03",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-03",
+   "mandante": "Náutico",
+   "placar": "5-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-07",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-10",
+   "mandante": "Destilaria",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-10",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "AD Vitória",
+   "placar": "3-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-14",
+   "mandante": "Central",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-21",
+   "mandante": "Estudantes",
+   "placar": "2-5",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Destilaria",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-02-28",
+   "mandante": "Sport",
+   "placar": "2-2",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-03-03",
+   "mandante": "Santa Cruz",
+   "placar": "3-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-03-07",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-03-10",
+   "mandante": "Náutico",
+   "placar": "2-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1993-03-14",
+   "mandante": "Sport",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Extra",
+   "data": "1993-03-19",
+   "mandante": "AD Vitória",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Sport",
+   "placar": "5-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Destilaria",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-21",
+   "mandante": "Náutico",
+   "placar": "4-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-24",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-25",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-28",
+   "mandante": "Náutico",
+   "placar": "4-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-28",
+   "mandante": "AD Vitória",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Estudantes",
+   "placar": "2-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-03-31",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-04",
+   "mandante": "Central",
+   "placar": "3-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-07",
+   "mandante": "Santa Cruz",
+   "placar": "4-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-08",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-08",
+   "mandante": "Estudantes",
+   "placar": "3-4",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Sport",
+   "placar": "6-0",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-11",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-15",
+   "mandante": "Sport",
+   "placar": "3-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-15",
+   "mandante": "AD Vitória",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-15",
+   "mandante": "Central",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Santa Cruz",
+   "placar": "5-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-18",
+   "mandante": "Náutico",
+   "placar": "1-5",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Sport",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1993-04-22",
+   "mandante": "Náutico",
+   "placar": "2-3",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase - Extra",
+   "data": "1993-04-25",
+   "mandante": "Sport",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Santa Cruz",
+   "placar": "4-1",
+   "visitante": "Destilaria",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-02",
+   "mandante": "Estudantes",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-05",
+   "mandante": "Estudantes",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-05",
+   "mandante": "Náutico",
+   "placar": "4-1",
+   "visitante": "AD Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-05",
+   "mandante": "América",
+   "placar": "0-3",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-09",
+   "mandante": "Central",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-16",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Destilaria",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "Destilaria",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-20",
+   "mandante": "América",
+   "placar": "0-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Destilaria",
+   "placar": "2-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-23",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-26",
+   "mandante": "Náutico",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1993-05-27",
+   "mandante": "AD Vitória",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-05-30",
+   "mandante": "Destilaria",
+   "placar": "1-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-02",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-03",
+   "mandante": "Santa Cruz",
+   "placar": "6-0",
+   "visitante": "Destilaria",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-03",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-06",
+   "mandante": "Estudantes",
+   "placar": "1-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-10",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-10",
+   "mandante": "Náutico",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-14",
+   "mandante": "Sport",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-16",
+   "mandante": "Destilaria",
+   "placar": "3-3",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-20",
+   "mandante": "Sport",
+   "placar": "4-1",
+   "visitante": "Destilaria",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-23",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Destilaria",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Náutico",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-27",
+   "mandante": "Estudantes",
+   "placar": "0-6",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Náutico",
+   "placar": "6-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-06-30",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-07-04",
+   "mandante": "Santa Cruz",
+   "placar": "6-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-07-04",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-07-11",
+   "mandante": "Náutico",
+   "placar": "3-1",
+   "visitante": "Destilaria",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1993-07-11",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase - Extra",
+   "data": "1993-07-14",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1993-08-18",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1993-08-22",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1993-08-28",
+   "mandante": "Santa Cruz",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C0A9CCF9C5A733B40C657CC11B4208D6&lang=pt-br"
+}

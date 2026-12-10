@@ -1,0 +1,1556 @@
+{
+ "jogos_registrados": "193",
+ "jogos_com_resultado": "193",
+ "gols": "496",
+ "completude": "56.69",
+ "campeao": "Ferroviário",
+ "artilheiro": "Robério Martins (Ferroviário) 26 gols",
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Ceará",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Uruburetama",
+   "placar": "0-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Icasa EC",
+   "placar": "3-0",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-05",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-08",
+   "mandante": "Fortaleza",
+   "placar": "4-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-11",
+   "mandante": "América",
+   "placar": "2-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Itapipoca",
+   "placar": "1-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Guarany(S)",
+   "placar": "2-2",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-12",
+   "mandante": "Ceará",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-15",
+   "mandante": "Quixadá",
+   "placar": "0-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-18",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Fortaleza",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Uruburetama",
+   "placar": "3-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Itapipoca",
+   "placar": "0-2",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-19",
+   "mandante": "Icasa EC",
+   "placar": "3-2",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-25",
+   "mandante": "Tiradentes",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Fortaleza",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Guarany(S)",
+   "placar": "1-2",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Esporte",
+   "placar": "3-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-26",
+   "mandante": "Itapipoca",
+   "placar": "0-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-03-30",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-01",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Quixadá",
+   "placar": "4-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Esporte",
+   "placar": "2-3",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-02",
+   "mandante": "Icasa EC",
+   "placar": "1-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-08",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-08",
+   "mandante": "Tiradentes",
+   "placar": "10-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Quixadá",
+   "placar": "0-0",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Guarany(S)",
+   "placar": "2-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-09",
+   "mandante": "Itapipoca",
+   "placar": "1-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-12",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-13",
+   "mandante": "Fortaleza",
+   "placar": "2-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Esporte",
+   "placar": "1-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Uruburetama",
+   "placar": "1-2",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-16",
+   "mandante": "Icasa EC",
+   "placar": "2-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-21",
+   "mandante": "Tiradentes",
+   "placar": "6-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-21",
+   "mandante": "Fortaleza",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Fortaleza",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Esporte",
+   "placar": "2-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Quixadá",
+   "placar": "3-2",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-23",
+   "mandante": "Guarany(S)",
+   "placar": "4-1",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-26",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-29",
+   "mandante": "Tiradentes",
+   "placar": "3-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-29",
+   "mandante": "Fortaleza",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Uruburetama",
+   "placar": "3-0",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-04-30",
+   "mandante": "Quixadá",
+   "placar": "1-0",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-01",
+   "mandante": "Ceará",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-01",
+   "mandante": "Icasa EC",
+   "placar": "2-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Ceará",
+   "placar": "2-2",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-03",
+   "mandante": "Fortaleza",
+   "placar": "1-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-04",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-06",
+   "mandante": "Calouros do Ar",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Fortaleza",
+   "placar": "2-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Uruburetama",
+   "placar": "1-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Guarany(S)",
+   "placar": "4-2",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-07",
+   "mandante": "Itapipoca",
+   "placar": "0-2",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1995-05-09",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Fortaleza",
+   "placar": "1-2",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Esporte",
+   "placar": "0-3",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1995-05-14",
+   "mandante": "Quixadá",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Icasa EC",
+   "placar": "3-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1995-05-17",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1995-05-18",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Triangular Final",
+   "data": "1995-05-21",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Triangular Final",
+   "data": "1995-05-24",
+   "mandante": "Ceará",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Triangular Final",
+   "data": "1995-05-28",
+   "mandante": "Icasa EC",
+   "placar": "2-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Triangular Final",
+   "data": "1995-06-01",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Triangular Final",
+   "data": "1995-06-04",
+   "mandante": "Ceará",
+   "placar": "1-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Triangular Final",
+   "data": "1995-06-07",
+   "mandante": "Icasa EC",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "nota": "[Icasa campeão do 1o Turno]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-05-27",
+   "mandante": "Tiradentes",
+   "placar": "5-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Uruburetama",
+   "placar": "0-4",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-05-28",
+   "mandante": "Esporte",
+   "placar": "3-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-01",
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-03",
+   "mandante": "Fortaleza",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Itapipoca",
+   "placar": "0-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-04",
+   "mandante": "Guarany(S)",
+   "placar": "1-1",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-07",
+   "mandante": "Tiradentes",
+   "placar": "2-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-10",
+   "mandante": "Ceará",
+   "placar": "2-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Fortaleza",
+   "placar": "0-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Uruburetama",
+   "placar": "2-5",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Icasa EC",
+   "placar": "1-2",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-11",
+   "mandante": "Quixadá",
+   "placar": "1-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-14",
+   "mandante": "Ceará",
+   "placar": "3-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Fortaleza",
+   "placar": "2-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Esporte",
+   "placar": "0-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Itapipoca",
+   "placar": "1-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-15",
+   "mandante": "Quixadá",
+   "placar": "1-2",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-17",
+   "mandante": "Fortaleza",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Guarany(S)",
+   "placar": "1-1",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Itapipoca",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-18",
+   "mandante": "Icasa EC",
+   "placar": "2-3",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-21",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-22",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-22",
+   "mandante": "Icasa EC",
+   "placar": "4-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-23",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-25",
+   "mandante": "Fortaleza",
+   "placar": "4-1",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-25",
+   "mandante": "Guarany(S)",
+   "placar": "0-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-25",
+   "mandante": "Esporte",
+   "placar": "3-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-27",
+   "mandante": "Fortaleza",
+   "placar": "2-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-28",
+   "mandante": "Ceará",
+   "placar": "4-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-06-28",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-01",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-02",
+   "mandante": "Tiradentes",
+   "placar": "1-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-02",
+   "mandante": "Ceará",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-02",
+   "mandante": "Guarany(S)",
+   "placar": "0-1",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-02",
+   "mandante": "Uruburetama",
+   "placar": "4-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Fortaleza",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Ferroviário",
+   "placar": "3-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Quixadá",
+   "placar": "1-1",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Itapipoca",
+   "placar": "2-1",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-05",
+   "mandante": "Icasa EC",
+   "placar": "2-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-07",
+   "mandante": "Ceará",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Ferroviário",
+   "placar": "4-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Tiradentes",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Quixadá",
+   "placar": "1-0",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Esporte",
+   "placar": "0-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-09",
+   "mandante": "Uruburetama",
+   "placar": "0-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-11",
+   "mandante": "Fortaleza",
+   "placar": "3-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-12",
+   "mandante": "Guarany(S)",
+   "placar": "1-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-14",
+   "mandante": "Itapipoca",
+   "placar": "3-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-16",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-16",
+   "mandante": "Fortaleza",
+   "placar": "1-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-16",
+   "mandante": "Uruburetama",
+   "placar": "0-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-16",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1995-07-16",
+   "mandante": "Quixadá",
+   "placar": "2-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1995-07-19",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1995-07-19",
+   "mandante": "Quixadá",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1995-07-19",
+   "mandante": "Ceará",
+   "placar": "0-1",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1995-07-22",
+   "mandante": "Fortaleza",
+   "placar": "0-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1995-07-22",
+   "mandante": "Itapipoca",
+   "placar": "3-3",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase",
+   "data": "1995-07-23",
+   "mandante": "Ferroviário",
+   "placar": "6-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Triangular Final",
+   "data": "1995-07-26",
+   "mandante": "Itapipoca",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Triangular Final",
+   "data": "1995-07-30",
+   "mandante": "Icasa EC",
+   "placar": "0-1",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Triangular Final",
+   "data": "1995-08-02",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Triangular Final",
+   "data": "1995-08-06",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Triangular Final",
+   "data": "1995-08-09",
+   "mandante": "Itapipoca",
+   "placar": "1-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Triangular Final",
+   "data": "1995-08-13",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Itapipoca",
+   "nota": "[Ferroviário campeão do 2° Turno]"
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-16",
+   "mandante": "Tiradentes",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-16",
+   "mandante": "Fortaleza",
+   "placar": "3-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-20",
+   "mandante": "Fortaleza",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-20",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-20",
+   "mandante": "Esporte",
+   "placar": "1-1",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-20",
+   "mandante": "Uruburetama",
+   "placar": "2-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-24",
+   "mandante": "Tiradentes",
+   "placar": "4-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-24",
+   "mandante": "Ceará",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-27",
+   "mandante": "Quixadá",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-08-27",
+   "mandante": "Guarany(S)",
+   "placar": "2-0",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-03",
+   "mandante": "Icasa EC",
+   "placar": "0-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-03",
+   "mandante": "Itapipoca",
+   "placar": "0-0",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-06",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-07",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-09",
+   "mandante": "Ceará",
+   "placar": "5-0",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-10",
+   "mandante": "Esporte",
+   "placar": "1-1",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-10",
+   "mandante": "Guarany(S)",
+   "placar": "3-2",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-14",
+   "mandante": "Icasa EC",
+   "placar": "2-3",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-17",
+   "mandante": "Uruburetama",
+   "placar": "0-0",
+   "visitante": "Itapipoca",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-20",
+   "mandante": "Fortaleza",
+   "placar": "2-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-20",
+   "mandante": "América",
+   "placar": "4-3",
+   "visitante": "Calouros do Ar",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-23",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-28",
+   "mandante": "Ferroviário",
+   "placar": "6-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-09-28",
+   "mandante": "Quixadá",
+   "placar": "0-0",
+   "visitante": "Icasa EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-10-01",
+   "mandante": "Itapipoca",
+   "placar": "2-2",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-10-03",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Tiradentes",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1995-10-05",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-10-10",
+   "mandante": "Fortaleza",
+   "placar": "2-0",
+   "visitante": "Quixadá",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-10-14",
+   "mandante": "Tiradentes",
+   "placar": "2-4",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-10-15",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "Uruburetama",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-10-19",
+   "mandante": "Quixadá",
+   "placar": "0-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-10-22",
+   "mandante": "Guarany(S)",
+   "placar": "0-2",
+   "visitante": "Tiradentes",
+   "nota": "[Pen 7-6]"
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-10-24",
+   "mandante": "Uruburetama",
+   "placar": "2-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-11-03",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 2ª Fase",
+   "data": "1995-11-07",
+   "mandante": "Ceará",
+   "placar": "1-0",
+   "visitante": "Esporte",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-10-29",
+   "mandante": "Guarany(S)",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-01",
+   "mandante": "Fortaleza",
+   "placar": "7-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-05",
+   "mandante": "Ferroviário",
+   "placar": "4-3",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-11",
+   "mandante": "Guarany(S)",
+   "placar": "0-1",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-15",
+   "mandante": "Ferroviário",
+   "placar": "5-0",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-22",
+   "mandante": "Ceará",
+   "placar": "1-1",
+   "visitante": "Guarany(S)",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-26",
+   "mandante": "Ceará",
+   "placar": "2-0",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-28",
+   "mandante": "Ceará",
+   "placar": "2-2",
+   "visitante": "Ferroviário",
+   "nota": "[Ferroviário campeão do 3° Turno]"
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-30",
+   "mandante": "Ferroviário",
+   "placar": "2-2",
+   "visitante": "Fortaleza",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-11-30",
+   "mandante": "Guarany(S)",
+   "placar": "3-1",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-12-03",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quadrangular Final",
+   "data": "1995-12-05",
+   "mandante": "Fortaleza",
+   "placar": "3-0",
+   "visitante": "Ceará",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Final",
+   "data": "1995-12-08",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Fortaleza",
+   "nota": "[Ferroviário campeão do 3o Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1995-12-10",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Icasa EC",
+   "nota": "[Ferroviário campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=11F10B1D51ED20DEB25D0A240EB6F946&lang=pt-br"
+}

@@ -151,6 +151,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "trazem (6% dos gols; 2021-2026 sem autor). Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
     "bra-ce-1": [
+        "D-60 (09/12): 1974 e 1995 vêm do Futebol Nacional (a RSSSF tinha 94 de 132 e 133 de 193 jogos; "
+        "edicoes.FUTEBOL_NACIONAL, coleta/comum/futebol_nacional.py); nesses anos não há tabela publicada para conferir.",
         "17 edições sem jogos em nenhuma fonte (1916-1919, 1924-1927, 1929-1932, 1934-1938) entram só com campeão e vice "
         "(importar.PODIO_SEM_JOGOS; decisão do Guilherme em 25/11). 1915 tem só a final. O Orion, campeão de 1930, só "
         "aparece nessas edições.",
@@ -165,7 +167,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "185 que batem). Autores dos gols: 11% (as páginas quase não trazem). Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
     "bra-go-1": [
-        "8 edições sem jogos (1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966) entram só com campeão e vice "
+        "D-60 (09/12): 1945 (14 jogos; o vice Goiás é o \"Goiaz\" da página) e 1995 (a RSSSF tinha 212 de 256 jogos) vêm do "
+        "Futebol Nacional (edicoes.FUTEBOL_NACIONAL); nesses anos não há tabela publicada para conferir.",
+        "7 edições sem jogos (1946, 1950, 1951, 1960, 1963, 1965, 1966) entram só com campeão e vice "
         "(importar.PODIO_SEM_JOGOS). Ficam fora os campeonatos de Goiânia de 1940 e 1943 e o \"Campeonato Estadual de "
         "Goiás\" amador, que a FGF não reconhece.",
         "Vices diferentes da Wikipédia: 1958 (pacote Vila Nova, pela tabela; Wikipédia Atlético) e 2000 (pacote Vila Nova, "
@@ -177,13 +181,21 @@ PENDENCIAS: dict[str, list[str]] = {
         "no relatório (99, contra 180 que batem). Autores dos gols: 13%. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
     "bra-sc-1": [
+        "D-60 (09/12): 17 edições vêm do Futebol Nacional, onde a RSSSF tinha menos de 90% dos jogos dele (1964-1970, 1974, "
+        "1976, 1979-1981, 1983, 1984, 1989, 1990, 1993; edicoes.FUTEBOL_NACIONAL, fases pelo edicoes.FASES_FN). Campeões e "
+        "vices não mudaram. 1980 começa na 3ª fase (a página não tem as duas primeiras). Grafias: \"Juventus(RS)\" (Rio do "
+        "Sul), \"Juventus(PU)\" (Porto União), \"Juventus\" (Jaraguá). Datas a conferir (clube com dois jogos no mesmo "
+        "dia): 1964 Guarani, 1965 Guarany, 1981 Chapecoense. 1925, 1926 e 1934 (sem jogos) têm 14, 19 e 20 jogos no Futebol "
+        "Nacional, fora do pedido da D-60. A sigla da cidade do Futebol Nacional separa os de mesmo nome (Guarani de "
+        "Blumenau, de Lages e de São Miguel do Oeste; Guarany de Xaxim; Botafogo de Canoinhas; Tamandaré de Porto União); "
+        "o \"Atlético(C)\" (1964-1966) fica sem cidade. A revisar: o Guarani-SC (Palhoça) ainda junta o \"Guarani\" da "
+        "RSSSF de 1962 a 2016, que nesses anos é mais de um clube.",
         "CL4-022 (08/12): o Atlético de 1969 (um jogo, contra o Metropol) pode ser o de Joaçaba ou o de Rio do Sul (a página "
         "lista os dois) e fica no Atlético-SC, de São Francisco do Sul. 1976: o \"1º Turno\" do pacote tem de 13 a 22 jogos "
         "por clube; a rever.",
         "7 edições sem jogos (1925, 1926, 1928, 1933, 1934, 1943, 1945): a página só traz participantes, campeão e um ou outro "
         "jogo solto; entram com o pódio (importar.PODIO_SEM_JOGOS). 1933 não terminou: sem campeão nem vice. Muitas edições "
-        "antigas (até os anos 1970) só trazem a fase estadual e as decisões de zona; 1980 só traz da 1ª fase os jogos do "
-        "Joinville.",
+        "antigas (até os anos 1970) só trazem a fase estadual e as decisões de zona.",
         "Identidade a revisar: o EC Ferroviário de Tubarão (campeão de 1970) aparece na Wikipédia como \"Tubarão\"; fica "
         "separado do Tubarão FC (ficha de 1992). O Atlético Catarinense de Florianópolis (campeão de 1934) é outro clube que o "
         "de Criciúma (2020). Blumenau EC = Brasil FC e Palmeiras EC.",
@@ -194,18 +206,24 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores dos gols: 16%. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
     "bra-ba-1": [
-        "23 edições sem jogos entram só com campeão e vice (importar.PODIO_SEM_JOGOS): 1922-1935, 1970 e 1982 (a lista da "
-        "RSSSF Brasil tem o link, mas a página nunca foi criada: 404 no site e no Internet Archive), 1938, 1961-1963, 1969, "
-        "1971 e 1974 (sem página). 1991 só tem o jogo final (Bahia 1x1 Vitória).",
+        "D-60 (09/12): 1922-1935, 1961-1963, 1969, 1970 e 1991 vêm do Futebol Nacional (a RSSSF Brasil não tem as páginas; "
+        "1991 tinha só um jogo). Vices pelo Futebol Nacional: 1922 Bahiano de Tênis (com a tabela) e 1923 Yankee (perdeu a "
+        "final); a Wikipédia dá a AA da Bahia nos dois. Grafias: \"Victoria\" = Vitória, \"CF Ypiranga\" = Ypiranga, "
+        "\"Associação\" = AA da Bahia, \"Fluminense(S)\" = de Salvador, \"Cruzeiro(I)\" = Vitória de Ilhéus. Clubes novos dos anos 1920-1930 (Auto Bahia, "
+        "Democrata, Royal, São Cristóvão Auto, Antárctica) e de 1969-1970 (Feira EC, Ilhéus FR, Monte Líbano); o Ilhéus FR "
+        "fica separado do Ilhéus de 1972-1973 até haver prova. Os W.O. dos clubes que desistiram ficam no dia da desistência.",
+        "4 edições sem jogos entram só com campeão e vice (importar.PODIO_SEM_JOGOS): 1938 (o Futebol Nacional tem os jogos "
+        "de um dos dois campeonatos do cisma; o título dividido da D-07 continua sem jogos), 1971 e 1974 (o Futebol "
+        "Nacional não tem jogos) e 1982 (só 6 jogos soltos).",
         "Títulos divididos (D-07): 1938 (Bahia e Botafogo, sem jogos) e 1999 (Bahia e Vitória; vice o Conquista, pela "
-        "tabela; a Wikipédia dá o Poções). 1991: vice o Vitória, pela final da RSSSF; a Wikipédia dá o Fluminense de Feira. "
+        "tabela; a Wikipédia dá o Poções). 1991: vice o Fluminense de Feira (a final pelo Futebol Nacional). "
         "1946: campeão (Guarany) e vice (Ypiranga) à mão, como a página dá.",
         "Mesmo nome, clubes diferentes, separados por ano (importar.NOME_ANO): \"Atlético\" (Atlético FC de Salvador, o "
         "ex-Santos Dumont, até 1969; o Alagoinhas Atlético Clube depois), \"Fluminense\" (de Salvador até 1940; o de Feira "
         "depois), \"Conquista\" (1960-1977, antes do Conquista FC do ogol) e \"São Francisco\" (1996-1998). O Vitória de "
-        "Ilhéus (1967-1968) é outro clube que o Vitória. A revisar: o Guarany SC de 1915 e o de 1942-1943 ficam juntos com "
-        "a AD Guarany (1944-1966; \"Guarani\" em 1944 e 1964-1966), e o Internacional de Cricket (1905) com o SC "
-        "Internacional (campeão de 1914), só pelo nome.",
+        "Ilhéus (1967-1968) é outro clube que o Vitória. Juntos até aparecer fundação diferente (D-63 a, 09/12): o Guarany SC "
+        "de 1915 e o de 1942-1943 com a AD Guarany (1944-1966; \"Guarani\" em 1944 e 1964-1966), e o Internacional de "
+        "Cricket (1905) com o SC Internacional (campeão de 1914).",
         "A RSSSF Brasil parou de responder: 43 páginas vieram do Internet Archive (rsssfbrasil/origem.json). As páginas de "
         "1951 a 1994 perderam os acentos (rsssf_ba1._acentos). 1975-1996: turnos com fases dentro; o turno vai na frente "
         "do título (rsssf_ba1._turno_nos_titulos).",
@@ -214,9 +232,11 @@ PENDENCIAS: dict[str, list[str]] = {
         "jogo, pela ficha do ogol.",
     ],
     "bra-pe-1": [
-        "2 edições sem jogos (1992 e 1993: a RSSSF Brasil nunca teve a página e o ogol não tem os jogos) entram só com "
-        "campeão e vice (importar.PODIO_SEM_JOGOS). 1991 também não tem página, mas o ogol tem a final (Sport x Náutico): "
-        "entra com ela. A edição 2026/27 (Turno Forró em 2026, Turno Frevo em 2027) fica de fora até terminar.",
+        "D-60 (09/12): 1990-1993 vêm do Futebol Nacional (a RSSSF tinha 37 dos 139 jogos de 1990 e não tem 1991-1993; o "
+        "ogol só a final de 1991). 1990: Sport 2-1 Santa Cruz interrompido aos 88 min, pontos ao Santa Cruz (vitória sem "
+        "gols; o placar de campo na observação). \"AD Vitória\" = Vitória-PE (16927). Datas a conferir: o Náutico com dois "
+        "jogos no mesmo dia em 1991 (13/10) e 1993 (14/02 e 30/06). A edição 2026/27 (Turno Forró em 2026, Turno Frevo em "
+        "2027) fica de fora até terminar.",
         "1915: cinco jogos só com o vencedor (\"awd\", placar desconhecido, como no Mineiro); o empate América x Peres, "
         "sem placar na RSSSF, entra com o 0-0 do ogol, que fecha com a tabela. 1976: a página traz turno e returno lado a "
         "lado, com as datas misturadas; as datas vêm do ogol.",
@@ -265,7 +285,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade: o Operário de Várzea Grande pela lista de participantes de cada página e pela revisão CL-007 (CEOV até "
         "1995 e em 2004; EC Operário 1996-2003; Operário FC Ltda, hoje Várzea Grande, 2005-2013). O Palmeiras de Cuiabá é "
         "o Mato Grosso EC (página de 1979). Operário, Comercial e Ubiratan de 1974-1978 com as fichas do MS. A revisar: o "
-        "EC Operário em 2002-2003 (a CL-007 dizia 1996-2001) e o Atlético de 1984-1987 junto com o de 1949-1953.",
+        "EC Operário em 2002-2003 (a CL-007 dizia 1996-2001) e o Atlético de 1984-1987 junto com o de 1949-1953. 1994, 1995 e "
+        "1997: fica a página de cada ano (CEOV, CEOV, EC Operário), com nota na edição (D-63 c, 09/12).",
         "Páginas: 1988 com data \"03/04\" e jogos só com \"won\"/\"drew\" (rsssf_mt1._al1988; os empates sem placar saem); "
         "2024 só com o calendário (os jogos vêm do ogol); 2025 sem página. O ogol tem jogos de 2003 em diante.",
         "Tabelas divergentes a explicar (78, contra 183 que batem; 2004 e 2007, com repescagem, e 1994). Autores dos gols: "

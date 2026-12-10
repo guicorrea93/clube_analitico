@@ -29,6 +29,7 @@ import clubes_ba1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_ba1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import futebol_nacional  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_ba1 import rsssf  # noqa: E402
@@ -40,7 +41,9 @@ FONTE_RSSSF = "https://rsssfbrasil.com/tablesae/{pagina}"
 
 
 def fonte_rsssf(temporada) -> str:
-    from edicoes import pagina_rsssf
+    from edicoes import FUTEBOL_NACIONAL, pagina_rsssf
+    if str(temporada) in FUTEBOL_NACIONAL:   # D-60: os jogos vêm do Futebol Nacional
+        return futebol_nacional.url(PASTA_DADOS, str(temporada))
     return FONTE_RSSSF.format(pagina=pagina_rsssf(str(temporada)))
 
 
@@ -165,6 +168,13 @@ NOME_CODIGO: dict[str, str] = {
     **_nomes("3199", "Colo-Colo", "Colo Colo"),   # Colo Colo de Futebol e Regatas, Ilhéus (1949)
     **_nomes("288442", "River", "River Ilheense", "River Ilheeense"),   # River Ilheense EC, Ilhéus (1977)
     **_nomes("3247", "Fluminense Feira", "Fluminense de Feira"),   # Fluminense de Feira FC (1941)
+    # grafias do Futebol Nacional (D-60), nunca no mesmo ano que a grafia de sempre: "Victoria" (1922-1938) e "Vitória"
+    # (1961-1991); "CF Ypiranga" (1962-1969) e "Ypiranga"; "AE Catuense" (1991); "Conquista EC" (1969-1970, o Conquista
+    # dos anos 1960)
+    **_nomes("2259", "Victoria"), **_nomes("41930", "CF Ypiranga"), **_nomes("3180", "AE Catuense"),
+    **_nomes("rs:Conquista 1967", "Conquista EC"),
+    # "Cruzeiro(I)" (1969): o Vitória de Ilhéus, que passou a se chamar Cruzeiro da Vitória (observação do Futebol Nacional)
+    **_nomes("rs:Vitória de Ilhéus", "Cruzeiro(I)"),
 }
 NOME_ANO_SEPARADOS: dict = {}
 
@@ -181,7 +191,10 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     **_anos("214695", "Atlético FC, de Salvador (ex-Santos Dumont; RSSSF, lista de campeões)", range(1905, 1970), "Atlético"),
     **_anos("3128", "Alagoinhas Atlético Clube (1970)", range(1970, 2027), "Atlético"),
     # "Fluminense": o Fluminense FC de Salvador (campeão de 1913 e 1915) até 1940; depois, o Fluminense de Feira (1941)
-    **_anos("rs:Fluminense de Salvador", "Fluminense FC, de Salvador (campeão de 1913 e 1915)", range(1905, 1941), "Fluminense"),
+    **_anos("rs:Fluminense de Salvador", "Fluminense FC, de Salvador (campeão de 1913 e 1915)", range(1905, 1941), "Fluminense",
+            "Fluminense(S)"),
+    # "Associação": a AA da Bahia nas páginas do Futebol Nacional (1922-1935, D-60)
+    **_anos("rs:AA da Bahia", "Associação Atlética da Bahia (Futebol Nacional)", range(1919, 1936), "Associação"),
     **_anos("3247", "Fluminense de Feira FC (1941)", range(1941, 2027), "Fluminense"),
     # fichas do ogol mais novas que o jogo: o Conquista FC é de 1978 e o São Francisco do Conde EC, de 2001
     **_anos("rs:Conquista 1967", "o Conquista dos anos 1960-1970 (o Conquista FC do ogol é de 1978)", range(1960, 1978),
@@ -1144,15 +1157,10 @@ CAMPEOES_MANUAIS: dict[str, tuple[str, str]] = {
 CAMPEOES_DIVIDIDOS: dict[str, list[str]] = {"1938": ["Bahia", "Botafogo-BA"], "1999": ["Bahia", "Vitória"]}   # escopo (27/11)
 # edições sem jogos (edicoes.SEM_JOGOS): temporada -> (campeão, vice), cada um o código do ogol ou "rs:<nome>" (como em
 # NOME_CODIGO; vice vazio: indefinido). Campeão pela lista da RSSSF (bacamp.htm) e pela Wikipédia; vice pela Wikipédia
+# (1922-1935, 1961-1963, 1969 e 1970 saíram em 09/12/2026: jogos do Futebol Nacional, D-60)
 PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
-    "1922": ("42259", "rs:AA da Bahia"), "1923": ("42259", "rs:AA da Bahia"),
-    "1924": ("rs:AA da Bahia", "rs:Bahiano de Tênis"), "1925": ("41930", "rs:AA da Bahia"), "1926": ("42259", "41930"),
-    "1927": ("rs:Bahiano de Tênis", "41930"), "1928": ("41930", "rs:Bahiano de Tênis"), "1929": ("41930", "42259"),
-    "1930": ("42259", "rs:Fluminense de Salvador"), "1931": ("2231", "41930"), "1932": ("41930", "42259"),
-    "1933": ("2231", "41930"), "1934": ("2231", "rs:Energia Circular"), "1935": ("42259", "8988"),
     "1938": ("2231", "8988"),   # título dividido com o Botafogo (CAMPEOES_DIVIDIDOS); vice o Galícia
-    "1961": ("2231", "42259"), "1962": ("2231", "2259"), "1963": ("3247", "2231"), "1969": ("3247", "2231"),
-    "1970": ("2231", "3302"), "1971": ("2231", "2259"), "1974": ("2231", "2259"), "1982": ("2231", "8988"),
+    "1971": ("2231", "2259"), "1974": ("2231", "2259"), "1982": ("2231", "8988"),
 }
 
 
@@ -1176,6 +1184,8 @@ VICE_PELA_TABELA: dict[str, str] = {
     "1910": "tabela e Wikipédia: o mesmo clube (São Paulo Club)",
     "1916": "tabela (Internacional de Cricket); a Wikipédia dá o Fluminense e o Futebol Nacional não traz o vice",
     "1921": "tabela e Wikipédia: o mesmo clube (AA da Bahia)",
+    "1922": "tabela e Futebol Nacional (Bahiano de Tênis); a Wikipédia dá a AA da Bahia",
+    "1925": "tabela e Wikipédia: o mesmo clube (AA da Bahia; a Wikipédia escreve AAB)",
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
     "1991": ('Fluminense-BA', 'Wikipédia pt e en e Futebol Nacional: a final Bahia x Fluminense não está na página (BRABA1-001)'),
@@ -1189,7 +1199,9 @@ NO_FIM: dict[str, dict[str, str]] = {}
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
-    "1991": ["a RSSSF Brasil só tem o jogo final (Bahia 1x1 Vitória, vice o Vitória); a Wikipédia dá vice o Fluminense de Feira"],
+    "1991": ["jogos do Futebol Nacional (D-60): a página da RSSSF só tem um jogo (Bahia 1x1 Vitória)"],
+    "1923": ["jogos do Futebol Nacional (D-60): a final foi Botafogo 4-1 Yankee (o Futebol Nacional dá vice o Yankee); a "
+             "Wikipédia dá vice a AA da Bahia, que perdeu o desempate da Série A para o Botafogo"],
     "1915": ["só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeã a AA da Bahia) não é reconhecido"],
     "1916": ["só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeão o SC Palmeiras) não é reconhecido"],
     "1938": ["título dividido entre Bahia e Botafogo: o cisma do futebol baiano deu dois campeonatos (D-07)"],
@@ -1259,7 +1271,16 @@ def campeoes() -> tuple[dict[str, str], dict[str, str]]:
 
 
 def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict) -> dict:
-    rs, tabelas = rsssf_ba1.ler(ano) if rsssf_ba1.tem_pagina(ano) else ([], [])
+    from edicoes import FASES_FN, FUTEBOL_NACIONAL
+    fn = str(ano) in FUTEBOL_NACIONAL
+    inicio_log = len(log)
+    if fn:   # D-60: os jogos vêm do Futebol Nacional, no formato da RSSSF (sem tabelas)
+        rs, tabelas = futebol_nacional.jogos(PASTA_DADOS, str(ano), FASES_FN.get(str(ano))), []
+        log.append(f"{ano}: jogos do Futebol Nacional ({len(rs)}): {FUTEBOL_NACIONAL[str(ano)]}")
+        for x in futebol_nacional.tirados(PASTA_DADOS, str(ano)):
+            log.append(f"{ano}: jogo cancelado ou anulado fica de fora (Futebol Nacional): {x}")
+    else:
+        rs, tabelas = rsssf_ba1.ler(ano) if rsssf_ba1.tem_pagina(ano) else ([], [])
     fora_total = []   # tirados aqui também saem do ogol (mesmo_jogo_tirado)
     for (a, n), motivo in RSSSF_FORA.items():
         if a == ano:
@@ -1322,8 +1343,10 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         cod = lambda n: mapa.get(n) or JA_CASADOS.get(clubes_ba1.norm(n))
         TROFEU[str(ano)] = ({frozenset((cod(j.mandante), cod(j.visitante))) for j in tj},
                             {c for j in tj for c in (cod(j.mandante), cod(j.visitante)) if c})
-    partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
-    wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
+    # nos anos do Futebol Nacional o ogol só dá a identidade dos clubes (o calendário dele, quando existe, é parcial e
+    # casa jogos errados: no Pernambucano de 1991, a final de 15/12 com o jogo de 17/11)
+    partidas = juntar_ogol(ano, partidas, [] if fn else og, tabs, rs_ok, log)
+    wo_do_ogol(ano, partidas, [] if fn else og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
     for p in partidas:
@@ -1352,7 +1375,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
-    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
+    if not fn:
+        datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
@@ -1383,6 +1408,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
     conf = conferir(ano, partidas, tabs)
+    if fn:   # as mensagens do caminho da RSSSF falam da página; aqui a fonte dos jogos é o Futebol Nacional
+        log[inicio_log:] = [re.sub(r"\b(da|na|pela) RSSSF\b", lambda m: {"da": "do", "na": "no", "pela": "pelo"}[m[1]] + " Futebol Nacional", l)
+                            for l in log[inicio_log:]]
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}
 

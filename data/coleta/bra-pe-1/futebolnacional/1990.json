@@ -1,0 +1,1124 @@
+{
+ "jogos_registrados": "139",
+ "jogos_com_resultado": "139",
+ "gols": "361",
+ "completude": "54.58",
+ "campeao": "Santa Cruz",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-24",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-24",
+   "mandante": "Central",
+   "placar": "3-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-24",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-24",
+   "mandante": "Estudantes",
+   "placar": "0-3",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Náutico",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Sete de Setembro",
+   "placar": "1-5",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-28",
+   "mandante": "Estudantes",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-31",
+   "mandante": "Santa Cruz",
+   "placar": "6-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-31",
+   "mandante": "Santo Amaro",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-31",
+   "mandante": "Central",
+   "placar": "2-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-01-31",
+   "mandante": "Estudantes",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Sport",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Sete de Setembro",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-04",
+   "mandante": "Estudantes",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-08",
+   "mandante": "Central",
+   "placar": "2-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-08",
+   "mandante": "Santo Amaro",
+   "placar": "0-4",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-08",
+   "mandante": "Sport",
+   "placar": "4-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-08",
+   "mandante": "Estudantes",
+   "placar": "1-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Central",
+   "placar": "3-2",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Sete de Setembro",
+   "placar": "1-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-11",
+   "mandante": "Santo Amaro",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-14",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": "[Santa Cruz campeão da 1a fase do 1o turno]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-14",
+   "mandante": "Santo Amaro",
+   "placar": "1-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-14",
+   "mandante": "Central",
+   "placar": "1-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1990-02-14",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-04",
+   "mandante": "Íbis",
+   "placar": "0-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-04",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-08",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-08",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-11",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-11",
+   "mandante": "Íbis",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase - Grupo B",
+   "data": "1990-02-17",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Paulistano",
+   "placar": "0-4",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Sete de Setembro",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-18",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-21",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-21",
+   "mandante": "Sport",
+   "placar": "6-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-21",
+   "mandante": "Estudantes",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-02-22",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Sport",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Sete de Setembro",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-04",
+   "mandante": "Santo Amaro",
+   "placar": "0-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-08",
+   "mandante": "Santa Cruz",
+   "placar": "6-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-08",
+   "mandante": "Sport",
+   "placar": "6-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-08",
+   "mandante": "Náutico",
+   "placar": "4-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-08",
+   "mandante": "Paulistano",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Paulistano",
+   "placar": "0-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Sete de Setembro",
+   "placar": "1-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-11",
+   "mandante": "Sport",
+   "placar": "3-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Sport",
+   "placar": "0-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Náutico",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-14",
+   "mandante": "Paulistano",
+   "placar": "4-2",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "nota": "[O jogo foi interrompido as 88min quando estava 2-1 e um pênalti foi marcado para o Santa Cruz. Santa Cruz campeão da 2ª Fase e do 1º Turno] [Santa Cruz ganhou os pontos da partida] [Placar atribuído: 0-2]"
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Santo Amaro",
+   "placar": "1-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 2ª Fase",
+   "data": "1990-03-18",
+   "mandante": "Sete de Setembro",
+   "placar": "1-1",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Grupo B",
+   "data": "1990-03-04",
+   "mandante": "América",
+   "placar": "4-0",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Grupo B",
+   "data": "1990-03-04",
+   "mandante": "Íbis",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Grupo B",
+   "data": "1990-03-11",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Grupo B",
+   "data": "1990-03-11",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Grupo B",
+   "data": "1990-03-18",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase - Grupo B",
+   "data": "1990-03-18",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Santo Amaro",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-25",
+   "mandante": "Estudantes",
+   "placar": "2-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "América",
+   "placar": "6-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-03-28",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Náutico",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "América",
+   "placar": "1-2",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Sete de Setembro",
+   "placar": "0-4",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-01",
+   "mandante": "Estudantes",
+   "placar": "0-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-04",
+   "mandante": "Estudantes",
+   "placar": "0-4",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-04",
+   "mandante": "Santo Amaro",
+   "placar": "0-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-04",
+   "mandante": "Paulistano",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-04",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Náutico",
+   "placar": "2-0",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "América",
+   "placar": "0-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Estudantes",
+   "placar": "2-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-08",
+   "mandante": "Sete de Setembro",
+   "placar": "0-3",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "Estudantes",
+   "placar": "0-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-11",
+   "mandante": "Santo Amaro",
+   "placar": "3-0",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Santa Cruz",
+   "placar": "3-0",
+   "visitante": "Sport",
+   "nota": "[Santa Cruz campeão da 1a fase do 2o turno]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Santo Amaro",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "Sete de Setembro",
+   "placar": "0-6",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1990-04-15",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase - Grupo B",
+   "data": "1990-03-25",
+   "mandante": "Atlético",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase - Grupo B",
+   "data": "1990-03-28",
+   "mandante": "Íbis",
+   "placar": "0-6",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase - Grupo B",
+   "data": "1990-04-01",
+   "mandante": "Central",
+   "placar": "2-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase - Grupo B",
+   "data": "1990-04-04",
+   "mandante": "Íbis",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase - Grupo B",
+   "data": "1990-04-08",
+   "mandante": "Íbis",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase - Grupo B",
+   "data": "1990-04-08",
+   "mandante": "Central",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-18",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-18",
+   "mandante": "Náutico",
+   "placar": "4-0",
+   "visitante": "Paulistano",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-18",
+   "mandante": "Sport",
+   "placar": "3-2",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-18",
+   "mandante": "Central",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Central",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Sport",
+   "placar": "3-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-22",
+   "mandante": "Paulistano",
+   "placar": "2-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-24",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-24",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-24",
+   "mandante": "Náutico",
+   "placar": "5-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-24",
+   "mandante": "Paulistano",
+   "placar": "2-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Estudantes",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Paulistano",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-04-29",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-01",
+   "mandante": "Sport",
+   "placar": "1-1",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Santa Cruz",
+   "placar": "2-2",
+   "visitante": "Náutico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Paulistano",
+   "placar": "2-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Central",
+   "placar": "2-0",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-06",
+   "mandante": "Santo Amaro",
+   "placar": "0-2",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Náutico",
+   "placar": "1-0",
+   "visitante": "Central",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-12",
+   "mandante": "Santo Amaro",
+   "placar": "2-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Sport",
+   "placar": "2-1",
+   "visitante": "Central",
+   "nota": "[Sport campeão da 2a fase do 2o turno]"
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Santa Cruz",
+   "placar": "7-1",
+   "visitante": "Estudantes",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Paulistano",
+   "placar": "1-1",
+   "visitante": "Santo Amaro",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 2ª Fase",
+   "data": "1990-05-16",
+   "mandante": "Náutico",
+   "placar": "3-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1990-05-20",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Sport",
+   "nota": "[Pro 0-1] [Sport campeão do 2o turno]"
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Grupo B",
+   "data": "1990-04-18",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Grupo B",
+   "data": "1990-04-22",
+   "mandante": "Atlético",
+   "placar": "1-3",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Grupo B",
+   "data": "1990-04-29",
+   "mandante": "Sete de Setembro",
+   "placar": "2-1",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Grupo B",
+   "data": "1990-05-01",
+   "mandante": "Ferroviário",
+   "placar": "3-1",
+   "visitante": "Atlético",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Grupo B",
+   "data": "1990-05-06",
+   "mandante": "Atlético",
+   "placar": "2-4",
+   "visitante": "Íbis",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 2ª Fase - Grupo B",
+   "data": "1990-05-06",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Sete de Setembro",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1990-05-23",
+   "mandante": "Sport",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1990-05-27",
+   "mandante": "Santa Cruz",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "nota": "[Pro 0-0] [Santa Cruz campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=758CC887B09AC2F7F9E9560F27DB73B3&lang=pt-br"
+}

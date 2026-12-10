@@ -4,10 +4,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 1. O que temos
 
-- **Edições:** 122, de 1905 a 2026; sem nenhum jogo: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1938, 1961, 1962, 1963, 1969, 1970, 1971, 1974, 1982.
-- **Jogos:** 7354; **gols:** 20007; **gols com autor:** 2897 (14%); **cartões:** 0.
-- **Clubes:** 74; **artilheiros:** 61 temporadas com artilheiro (69 linhas, com empates).
-- **Classificação final:** 99 temporadas; **rodada a rodada:** 18 temporadas.
+- **Edições:** 122, de 1905 a 2026; sem nenhum jogo: 1938, 1971, 1974, 1982.
+- **Jogos:** 8512; **gols:** 24170; **gols com autor:** 3162 (13%); **cartões:** 0.
+- **Clubes:** 82; **artilheiros:** 61 temporadas com artilheiro (69 linhas, com empates).
+- **Classificação final:** 118 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2007 linhas.
 - **No banco (`db/futebol.db`):** sim (122 edições, 7354 jogos).
 - **Observação da competição:** 1ª divisão da Bahia, de 1905 a 2026. Títulos divididos em 1938 (Bahia e Botafogo) e 1999 (Bahia e Vitória). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
@@ -16,7 +16,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 **Temporadas:** 1905 a 2026, 122 edições (escopo aprovado pelo Guilherme em 27/11/2026). Em 1915 e 1916 só entra o campeonato oficial (o da liga rival, a LSB, ninguém reconhece). Títulos divididos: 1938 (o cisma; Bahia e Botafogo) e 1999 (Bahia e Vitória). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
-**Fontes:** RSSSF Brasil (`tablesae/ba{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; jogos a partir de 1999); Wikipédia em português (artigo "Campeonato Baiano de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1922-1935, 1961-1963, 1969, 1970 e 1991, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablesae/ba{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; jogos a partir de 1999); Wikipédia em português (artigo "Campeonato Baiano de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela, fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória sem gols (decisão D-15). Autores dos gols só entram quando a soma bate com o placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
@@ -35,19 +35,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1900s | 51 | 100% | 0% | 47% | 0% | 0% | 0% | 5% | 0.0 |
 | 1910s | 187 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 129 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 98 | 100% | 0% | 0% | 0% | 0% | 0% | 33% | 0.0 |
+| 1920s | 497 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
+| 1930s | 329 | 100% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
 | 1940s | 415 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 554 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 605 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 976 | 60% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 919 | 100% | 0% | 0% | 0% | 0% | 0% | 4% | 0.0 |
+| 1970s | 1105 | 64% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1980s | 1407 | 97% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 717 | 84% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 833 | 86% | 0% | 36% | 0% | 0% | 0% | 5% | 0.0 |
 | 2000s | 1068 | 100% | 28% | 82% | 0% | 0% | 0% | 19% | 0.0 |
 | 2010s | 794 | 100% | 99% | 88% | 0% | 0% | 0% | 75% | 0.0 |
 | 2020s | 353 | 100% | 100% | 64% | 14% | 0% | 0% | 62% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 7210; ogol: 144.
+**Fonte de cada jogo:** RSSSF Brasil: 7209; Futebol Nacional: 1159; ogol: 144.
 
 ## 5. Formato ao longo do tempo
 
@@ -65,7 +65,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1918: 5 clubes
 - 1919: 6 clubes
 - 1920 a 1921: 12 clubes
-- 1922 a 1935:  clubes
+- 1922: 7 clubes
+- 1923: 11 clubes
+- 1924: 9 clubes
+- 1925: 8 clubes
+- 1926: 7 clubes
+- 1927: 9 clubes
+- 1928 a 1929: 7 clubes
+- 1930 a 1931: 5 clubes
+- 1932: 10 clubes
+- 1933: 8 clubes
+- 1934: 7 clubes
+- 1935: 8 clubes
 - 1936: 7 clubes
 - 1937: 5 clubes
 - 1938:  clubes
@@ -75,12 +86,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1954: 3 clubes
 - 1955 a 1958: 7 clubes
 - 1959: 8 clubes
-- 1960: 9 clubes
-- 1961 a 1963:  clubes
-- 1964 a 1965: 9 clubes
+- 1960 a 1965: 9 clubes
 - 1966: 11 clubes
 - 1967 a 1968: 14 clubes
-- 1969 a 1971:  clubes
+- 1969 a 1970: 16 clubes
+- 1971:  clubes
 - 1972 a 1973: 13 clubes
 - 1974:  clubes
 - 1975: 10 clubes
@@ -93,8 +103,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983: 12 clubes
 - 1984: 10 clubes
 - 1985 a 1987: 12 clubes
-- 1988 a 1990: 10 clubes
-- 1991 a 1992: 2 clubes
+- 1988 a 1991: 10 clubes
+- 1992: 2 clubes
 - 1993: 10 clubes
 - 1994: 3 clubes
 - 1995: 13 clubes
@@ -121,9 +131,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1905 a 1918: pontos corridos
 - 1919: pontos corridos + mata-mata
-- 1920 a 1921: pontos corridos
-- 1922 a 1935: 
-- 1936 a 1937: pontos corridos
+- 1920 a 1922: pontos corridos
+- 1923: 2 grupos + mata-mata
+- 1924: pontos corridos + mata-mata
+- 1925: pontos corridos
+- 1926: pontos corridos + mata-mata
+- 1927 a 1937: pontos corridos
 - 1938: 
 - 1939 a 1945: pontos corridos
 - 1946 a 1947: pontos corridos + mata-mata
@@ -133,11 +146,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1952: pontos corridos
 - 1953 a 1955: pontos corridos + mata-mata
 - 1956: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1957 a 1960: pontos corridos + mata-mata
-- 1961 a 1963: 
-- 1964 a 1967: pontos corridos + mata-mata
-- 1968: 2 grupos + pontos corridos
-- 1969 a 1971: 
+- 1957 a 1961: pontos corridos + mata-mata
+- 1962: pontos corridos
+- 1963 a 1967: pontos corridos + mata-mata
+- 1968 a 1969: 2 grupos + pontos corridos
+- 1970: pontos corridos + mata-mata
+- 1971: 
 - 1972: pontos corridos + 2 grupos + mata-mata + pontos corridos + mata-mata
 - 1973: pontos corridos + 2 grupos + pontos corridos
 - 1974: 
@@ -155,7 +169,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: pontos corridos + 2 grupos + pontos corridos + 2 grupos + pontos corridos
 - 1989: pontos corridos + mata-mata + pontos corridos + 2 grupos + pontos corridos + 2 grupos + pontos corridos
 - 1990: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos
-- 1991 a 1992: mata-mata
+- 1991: 2 grupos + mata-mata + pontos corridos + mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata
+- 1992: mata-mata
 - 1993: pontos corridos + 2 grupos + pontos corridos + 2 grupos + pontos corridos
 - 1994: pontos corridos
 - 1995: pontos corridos + mata-mata + 2 grupos + pontos corridos
@@ -171,36 +186,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010: pontos corridos + 2 grupos + pontos corridos + mata-mata
 - 2011 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (51); 1º Turno (39); 2º Turno (39); Primeira fase (34); Fase única (22); Semifinal (22); Segunda fase (18); 3º Turno (17); Fase final (13); 2º Turno - Final (11); 1º Turno - Final (8); Quartas de final (8); 1º Turno - Fase final (7); 2º Turno - Fase final (7); 1º Turno - Segunda fase (7); 2º Turno - Segunda fase (7); 2º Turno - Semifinal (5); 4º Turno (4); 1º Turno - Semifinal (4); 3º Turno - Fase final (3); 1º Turno - Desempate (3); Torneio de rebaixamento (3); Fase classificatória (3); Disputa do 3º lugar (3); 4º Turno - Fase final (2); Desempate do 2º turno (1); Desempate (1); 3º Turno - Segunda fase (1); 4º Turno - Segunda fase (1); 1º Turno - Quartas de final (1); 2º Turno - Quartas de final (1); 3º Turno - Quartas de final (1); 3º Turno - Semifinal (1); 3º Turno - Final (1); 4º Turno - Quartas de final (1); 4º Turno - Semifinal (1); 4º Turno - Final (1).
+**Fases que aparecem** (número de temporadas): Final (57); 1º Turno (44); 2º Turno (44); Primeira fase (38); Fase única (32); Semifinal (23); Segunda fase (19); 3º Turno (18); Fase final (13); 2º Turno - Final (12); 1º Turno - Final (9); Quartas de final (8); 1º Turno - Fase final (7); 2º Turno - Fase final (7); 1º Turno - Segunda fase (7); 2º Turno - Segunda fase (7); 2º Turno - Semifinal (6); 4º Turno (5); 1º Turno - Semifinal (5); Desempate (3); 3º Turno - Fase final (3); 1º Turno - Desempate (3); Torneio de rebaixamento (3); Fase classificatória (3); Disputa do 3º lugar (3); 3º Turno - Semifinal (2); 3º Turno - Final (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 4º Turno - Fase final (2); Repescagem (1); Desempate do 2º turno (1); 3º Turno - Segunda fase (1); 4º Turno - Segunda fase (1); 1º Turno - Quartas de final (1); 2º Turno - Quartas de final (1); 3º Turno - Quartas de final (1); 4º Turno - Quartas de final (1).
 
 **Observações das edições:**
 
 - 1915: só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeã a AA da Bahia) não é reconhecido
 - 1916: só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeão o SC Palmeiras) não é reconhecido
-- 1922: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1923: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1924: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1925: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1926: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1927: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1928: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1929: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1930: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1931: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1932: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1933: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1934: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1935: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1923: jogos do Futebol Nacional (D-60): a final foi Botafogo 4-1 Yankee (o Futebol Nacional dá vice o Yankee); a Wikipédia dá vice a AA da Bahia, que perdeu o desempate da Série A para o Botafogo
 - 1938: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre Bahia e Botafogo: o cisma do futebol baiano deu dois campeonatos (D-07)
-- 1961: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1962: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1963: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1969: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1970: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1971: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1974: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1982: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
-- 1991: a RSSSF Brasil só tem o jogo final (Bahia 1x1 Vitória, vice o Vitória); a Wikipédia dá vice o Fluminense de Feira
+- 1991: jogos do Futebol Nacional (D-60): a página da RSSSF só tem um jogo (Bahia 1x1 Vitória)
 - 1999: título dividido entre Bahia e Vitória (D-07)
 
 ## 6. Campeões, acessos, rebaixados e punições
@@ -241,7 +238,8 @@ Registradas nos módulos de `coleta/bra-ba-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
-- **1991:** a RSSSF Brasil só tem o jogo final (Bahia 1x1 Vitória, vice o Vitória); a Wikipédia dá vice o Fluminense de Feira
+- **1991:** jogos do Futebol Nacional (D-60): a página da RSSSF só tem um jogo (Bahia 1x1 Vitória)
+- **1923:** jogos do Futebol Nacional (D-60): a final foi Botafogo 4-1 Yankee (o Futebol Nacional dá vice o Yankee); a Wikipédia dá vice a AA da Bahia, que perdeu o desempate da Série A para o Botafogo
 - **1915:** só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeã a AA da Bahia) não é reconhecido
 - **1916:** só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeão o SC Palmeiras) não é reconhecido
 - **1938:** título dividido entre Bahia e Botafogo: o cisma do futebol baiano deu dois campeonatos (D-07)
@@ -281,12 +279,19 @@ Registradas nos módulos de `coleta/bra-ba-1/`; cada uma também aparece no rela
 - **River Ilheeense:** 288442
 - **Fluminense Feira:** 3247
 - **Fluminense de Feira:** 3247
+- **Victoria:** 2259
+- **CF Ypiranga:** 41930
+- **AE Catuense:** 3180
+- **Conquista EC:** rs:Conquista 1967
+- **Cruzeiro(I):** rs:Vitória de Ilhéus
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
 - **1905-1969 · Atlético:** [214695] Atlético FC, de Salvador (ex-Santos Dumont; RSSSF, lista de campeões)
 - **1970-2026 · Atlético:** [3128] Alagoinhas Atlético Clube (1970)
 - **1905-1940 · Fluminense:** [rs:Fluminense de Salvador] Fluminense FC, de Salvador (campeão de 1913 e 1915)
+- **1905-1940 · Fluminense(S):** [rs:Fluminense de Salvador] Fluminense FC, de Salvador (campeão de 1913 e 1915)
+- **1919-1935 · Associação:** [rs:AA da Bahia] Associação Atlética da Bahia (Futebol Nacional)
 - **1941-2026 · Fluminense:** [3247] Fluminense de Feira FC (1941)
 - **1960-1977 · Conquista:** [rs:Conquista 1967] o Conquista dos anos 1960-1970 (o Conquista FC do ogol é de 1978)
 - **1978-2026 · Conquista:** [8737] Conquista FC (1978)
@@ -443,9 +448,10 @@ Registradas nos módulos de `coleta/bra-ba-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
-- 23 edições sem jogos entram só com campeão e vice (importar.PODIO_SEM_JOGOS): 1922-1935, 1970 e 1982 (a lista da RSSSF Brasil tem o link, mas a página nunca foi criada: 404 no site e no Internet Archive), 1938, 1961-1963, 1969, 1971 e 1974 (sem página). 1991 só tem o jogo final (Bahia 1x1 Vitória).
-- Títulos divididos (D-07): 1938 (Bahia e Botafogo, sem jogos) e 1999 (Bahia e Vitória; vice o Conquista, pela tabela; a Wikipédia dá o Poções). 1991: vice o Vitória, pela final da RSSSF; a Wikipédia dá o Fluminense de Feira. 1946: campeão (Guarany) e vice (Ypiranga) à mão, como a página dá.
-- Mesmo nome, clubes diferentes, separados por ano (importar.NOME_ANO): "Atlético" (Atlético FC de Salvador, o ex-Santos Dumont, até 1969; o Alagoinhas Atlético Clube depois), "Fluminense" (de Salvador até 1940; o de Feira depois), "Conquista" (1960-1977, antes do Conquista FC do ogol) e "São Francisco" (1996-1998). O Vitória de Ilhéus (1967-1968) é outro clube que o Vitória. A revisar: o Guarany SC de 1915 e o de 1942-1943 ficam juntos com a AD Guarany (1944-1966; "Guarani" em 1944 e 1964-1966), e o Internacional de Cricket (1905) com o SC Internacional (campeão de 1914), só pelo nome.
+- D-60 (09/12): 1922-1935, 1961-1963, 1969, 1970 e 1991 vêm do Futebol Nacional (a RSSSF Brasil não tem as páginas; 1991 tinha só um jogo). Vices pelo Futebol Nacional: 1922 Bahiano de Tênis (com a tabela) e 1923 Yankee (perdeu a final); a Wikipédia dá a AA da Bahia nos dois. Grafias: "Victoria" = Vitória, "CF Ypiranga" = Ypiranga, "Associação" = AA da Bahia, "Fluminense(S)" = de Salvador, "Cruzeiro(I)" = Vitória de Ilhéus. Clubes novos dos anos 1920-1930 (Auto Bahia, Democrata, Royal, São Cristóvão Auto, Antárctica) e de 1969-1970 (Feira EC, Ilhéus FR, Monte Líbano); o Ilhéus FR fica separado do Ilhéus de 1972-1973 até haver prova. Os W.O. dos clubes que desistiram ficam no dia da desistência.
+- 4 edições sem jogos entram só com campeão e vice (importar.PODIO_SEM_JOGOS): 1938 (o Futebol Nacional tem os jogos de um dos dois campeonatos do cisma; o título dividido da D-07 continua sem jogos), 1971 e 1974 (o Futebol Nacional não tem jogos) e 1982 (só 6 jogos soltos).
+- Títulos divididos (D-07): 1938 (Bahia e Botafogo, sem jogos) e 1999 (Bahia e Vitória; vice o Conquista, pela tabela; a Wikipédia dá o Poções). 1991: vice o Fluminense de Feira (a final pelo Futebol Nacional). 1946: campeão (Guarany) e vice (Ypiranga) à mão, como a página dá.
+- Mesmo nome, clubes diferentes, separados por ano (importar.NOME_ANO): "Atlético" (Atlético FC de Salvador, o ex-Santos Dumont, até 1969; o Alagoinhas Atlético Clube depois), "Fluminense" (de Salvador até 1940; o de Feira depois), "Conquista" (1960-1977, antes do Conquista FC do ogol) e "São Francisco" (1996-1998). O Vitória de Ilhéus (1967-1968) é outro clube que o Vitória. Juntos até aparecer fundação diferente (D-63 a, 09/12): o Guarany SC de 1915 e o de 1942-1943 com a AD Guarany (1944-1966; "Guarani" em 1944 e 1964-1966), e o Internacional de Cricket (1905) com o SC Internacional (campeão de 1914).
 - A RSSSF Brasil parou de responder: 43 páginas vieram do Internet Archive (rsssfbrasil/origem.json). As páginas de 1951 a 1994 perderam os acentos (rsssf_ba1._acentos). 1975-1996: turnos com fases dentro; o turno vai na frente do título (rsssf_ba1._turno_nos_titulos).
 - Fora do pacote: o Torneio Início e as preliminares. Tabelas divergentes a explicar (121, contra 241 que batem; a maioria em 1976-1977, 1984-1988 e 1996, turnos com mais de uma fase). Autores dos gols: 14%. Cartões: só jogo a jogo, pela ficha do ogol.
 
@@ -463,7 +469,7 @@ Registradas nos módulos de `coleta/bra-ba-1/`; cada uma também aparece no rela
 | `coleta/bra-ba-1/pacote.py` | Grava o pacote do Campeonato Baiano (data/coleta/bra-ba-1/pacote/) e o relatório (docs/coleta/bra-ba-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-ba-1/rsssf_ba1.py` | Leitura das páginas do Campeonato Baiano da RSSSF Brasil (data/coleta/bra-ba-1/rsssfbrasil/ba{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-ba-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-ba-1/pacote/`. Relatório: `docs/coleta/bra-ba-1.md`.
+- Fontes baixadas: `data/coleta/bra-ba-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-ba-1/pacote/`. Relatório: `docs/coleta/bra-ba-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

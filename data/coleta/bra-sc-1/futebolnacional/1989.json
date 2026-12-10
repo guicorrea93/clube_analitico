@@ -1,0 +1,2076 @@
+{
+ "jogos_registrados": "258",
+ "jogos_com_resultado": "258",
+ "gols": "509",
+ "completude": "59.77",
+ "campeao": "Criciúma",
+ "artilheiro": "Nardela (Joinville) 19 gols",
+ "observacoes": "Criciúma campeão e Joinville vice-campeão. Próspera foi rebaixado. 1º Turno: Taça Governador de Santa Catarina (Taça Governador Pedro Ivo) 2º Turno: Taça RCE TV 3º Turno: Taça RBS TV 10 anos 4º Turno: Taça João Hansen Júnior (taça dada ao campeão)",
+ "jogos": [
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-18",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-18",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Gelson, Mário | Vilmar]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-19",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Washington]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-19",
+   "mandante": "Próspera",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-19",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-19",
+   "mandante": "Ferroviário",
+   "placar": "3-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-21",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Chicão]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-21",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-21",
+   "mandante": "Próspera",
+   "placar": "1-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-21",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-21",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-21",
+   "mandante": "Araranguá",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-23",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": "[Vanderlei]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-23",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-23",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-23",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-23",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-23",
+   "mandante": "Hercílio Luz",
+   "placar": "4-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-26",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": "[Roberto Cavalo, Adilson Heleno ?p | Gilson]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-26",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Nazarildo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-26",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-26",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-26",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-02-26",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-01",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Maurício | Chicão]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-01",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-01",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-01",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-01",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-01",
+   "mandante": "Ferroviário",
+   "placar": "1-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-05",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-05",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": "[Alemão, Daniel Frasson]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-05",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-05",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-05",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-05",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-07",
+   "mandante": "Criciúma",
+   "placar": "5-2",
+   "visitante": "Ferroviário",
+   "nota": "[Chicão, Grizzo (4) | Betinho]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-07",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Daniel Frasson]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-07",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-07",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-07",
+   "mandante": "Blumenau EC",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-07",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-09",
+   "mandante": "Próspera",
+   "placar": "0-4",
+   "visitante": "Criciúma",
+   "nota": "[Chicão, Itá, Grizzo, Roberto Cavalo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-09",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-09",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-09",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-09",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-09",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-12",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Zé Guimarães (2) | Edevilson]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-12",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Ivo]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-12",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-12",
+   "mandante": "Brusque",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-12",
+   "mandante": "Hercílio Luz",
+   "placar": "0-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-12",
+   "mandante": "Próspera",
+   "placar": "0-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-14",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Chicão, Vanderlei, Adilson Gomes]"
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-15",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-16",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-16",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-16",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - 1ª Fase",
+   "data": "1989-03-16",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1989-03-19",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1989-03-19",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Grizzo | Moreno]"
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1989-03-21",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Semifinal",
+   "data": "1989-03-21",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Pen 4-3] [Nardela | Vanderlei]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1989-03-23",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Nardela]"
+  },
+  {
+   "fase": "1º Turno - Final",
+   "data": "1989-03-26",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Pro 0-0] [Pen 5-3] [Rogério Uberaba 61o]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-03-29",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-03-29",
+   "mandante": "Hercílio Luz",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-03-29",
+   "mandante": "Araranguá",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-03-29",
+   "mandante": "Brusque",
+   "placar": "1-3",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-03-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-03-30",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Vanderlei | Alemão]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-02",
+   "mandante": "Ferroviário",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Jorge Veras, Grizzo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-02",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": "[Nazarildo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-02",
+   "mandante": "Próspera",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-02",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-02",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-02",
+   "mandante": "Blumenau EC",
+   "placar": "3-3",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-05",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-05",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-05",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-05",
+   "mandante": "Brusque",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-05",
+   "mandante": "Próspera",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": "[Bigú, Dias]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-06",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Adilson Heleno ?p]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-09",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Vilmar (2) | Cid]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-09",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-09",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-09",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-09",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-09",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Araranguá",
+   "nota": "[Bigú]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-12",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-12",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-12",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-13",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Chicão]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-13",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-13",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-16",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Chicão, Grizzo]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-16",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-16",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-16",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-16",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-16",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-19",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-20",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Albeneir | Chicão]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-20",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-20",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-20",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-20",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-23",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Ferroviário",
+   "nota": "[Adilson Heleno, Roberto Cavalo | Laércio]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-23",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-23",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-23",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-23",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-23",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-25",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Grizzo (2) | Miltão]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-26",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-26",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-26",
+   "mandante": "Marcílio Dias",
+   "placar": "3-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-26",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-27",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": "[Osmar Volpato, Albeneir]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-30",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-30",
+   "mandante": "Araranguá",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Dias, Albeneir]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-30",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-30",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-30",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-04-30",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-03",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Edevilson, Gilson]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-03",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-03",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-03",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-03",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-04",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-07",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Criciúma",
+   "nota": "[Rached (2), Toninho Cajuru | Adilson Heleno (2)]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-07",
+   "mandante": "Brusque",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": "[Alamir, Albeneir]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-07",
+   "mandante": "Araranguá",
+   "placar": "0-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-07",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-07",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Nardela 48]"
+  },
+  {
+   "fase": "2º Turno - 1ª Fase",
+   "data": "1989-05-07",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1989-05-09",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Douglas Onça, Sidney | Chicão]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1989-05-09",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1989-05-11",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1989-05-11",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Sidney]"
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1989-05-14",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1989-05-18",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Joinville",
+   "nota": "[Pro 0-0] [Pen 3-0]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-21",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Brusque",
+   "nota": "[Chicão, Grizzo]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-21",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Ferroviário",
+   "nota": "[Ademar, Zé Humberto, Paulinho (2)]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-21",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-21",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-21",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-21",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-24",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-24",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-24",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-25",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Nardela ?p | Edevilson]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-25",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Zé Humberto]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-27",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-28",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-28",
+   "mandante": "Brusque",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-28",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-28",
+   "mandante": "Próspera",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": "[Caio, Paulo | Jorge Veras (2)]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-28",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-31",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Araranguá",
+   "nota": "[Jorge Veras, Chicão, Adilson Gomes | Osvaldo]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-31",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Paulinho, Albeneir]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-31",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-31",
+   "mandante": "Brusque",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-31",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-05-31",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-04",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge Veras | Sidney]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-04",
+   "mandante": "Hercílio Luz",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Kraemer (2)]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-04",
+   "mandante": "Araranguá",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-04",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-04",
+   "mandante": "Chapecoense",
+   "placar": "4-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-04",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-10",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-11",
+   "mandante": "Brusque",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Reinaldo]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-11",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-11",
+   "mandante": "Araranguá",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-11",
+   "mandante": "Blumenau EC",
+   "placar": "5-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-11",
+   "mandante": "Próspera",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-14",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-14",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Jorge Veras, Grizzo | Pingo]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-14",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-14",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-14",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-15",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-18",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-18",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Próspera",
+   "nota": "[Itá, Soares]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-18",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-18",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-18",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-18",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-21",
+   "mandante": "Araranguá",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Soares]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-21",
+   "mandante": "Próspera",
+   "placar": "1-1",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-21",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-22",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Milton 51]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-22",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Falcão 49]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-22",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-25",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Grizzo, Paulo César (contra)]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-25",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Zé Humberto]"
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-25",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-25",
+   "mandante": "Blumenau EC",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-25",
+   "mandante": "Brusque",
+   "placar": "1-2",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - 1ª Fase",
+   "data": "1989-06-25",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1989-06-27",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1989-06-27",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Carlinhos, Zé Humberto]"
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1989-06-29",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Jorge Veras]"
+  },
+  {
+   "fase": "3º Turno - Semifinal",
+   "data": "1989-06-29",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1989-07-02",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": "[Wilson, Palmito, Adilson Gomes]"
+  },
+  {
+   "fase": "3º Turno - Final",
+   "data": "1989-07-05",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Pro 0-1] [Zé Humberto, Palmito | Edevilson]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-07-09",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Douglas Onça, Gelson]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-07-09",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Paulinho]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-07-13",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Evandro (contra) | Grizzo]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-07-13",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Olavo, Carlinhos, Dias]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-07-16",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Grizzo, Soares]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-07-16",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-08-03",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge Veras, Soares]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-08-03",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Paulinho, Osmar Volpato]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-08-06",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-08-06",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-08-09",
+   "mandante": "Figueirense",
+   "placar": "0-3",
+   "visitante": "Criciúma",
+   "nota": "[Jorge Veras, Vanderlei, Grizzo]"
+  },
+  {
+   "fase": "Quadrangular Principal",
+   "data": "1989-08-09",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-09",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-09",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-13",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-13",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-16",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-16",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-27",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-07-27",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-08-02",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-08-02",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-08-05",
+   "mandante": "Ferroviário",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Repescagem",
+   "data": "1989-08-06",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-09",
+   "mandante": "Próspera",
+   "placar": "1-3",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-09",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-15",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-15",
+   "mandante": "Próspera",
+   "placar": "0-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-22",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-23",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-30",
+   "mandante": "Araranguá",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-07-30",
+   "mandante": "Brusque",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-08-06",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Araranguá",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-08-06",
+   "mandante": "Brusque",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-08-13",
+   "mandante": "Araranguá",
+   "placar": "1-0",
+   "visitante": "Brusque",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Descenso",
+   "data": "1989-08-13",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-13",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": "[Grizzo, Roberto Cavalo | Douglas Onça]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-13",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-17",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Jorge Veras]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-17",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-20",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Moreno, Nardela ?p | Vanderlei]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-20",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-23",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Pingo 26, Nardela 56]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-24",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Wilson, Evandro, Soares (2)]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-27",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": "[Mirandinha | Evandro, Grizzo]"
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-27",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Final",
+   "data": "1989-08-30",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Adilson Gomes | Moreno]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2675FDF226488CC8372ACFD199D323E9&lang=pt-br"
+}

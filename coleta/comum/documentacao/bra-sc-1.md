@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 102, de 1924 a 2026; sem nenhum jogo: 1925, 1926, 1928, 1933, 1934, 1943, 1945.
-- **Jogos:** 8737; **gols:** 21751; **gols com autor:** 3434 (16%); **cartões:** 0.
-- **Clubes:** 119; **artilheiros:** 79 temporadas com artilheiro (95 linhas, com empates).
-- **Classificação final:** 95 temporadas; **rodada a rodada:** 24 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1494 linhas.
+- **Jogos:** 10322; **gols:** 25722; **gols com autor:** 4189 (16%); **cartões:** 0.
+- **Clubes:** 130; **artilheiros:** 79 temporadas com artilheiro (95 linhas, com empates).
+- **Classificação final:** 95 temporadas; **rodada a rodada:** 22 temporadas.
+- **Tabelas publicadas guardadas para conferência:** 1435 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão de Santa Catarina, de 1924 a 2026 (sem 1946, não disputado). 1924-1926 e 1934-1936: campeonatos da capital homologados como estaduais pela FCF. 1933 não terminou e fica sem campeão.
 
@@ -16,15 +16,15 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 **Temporadas:** 1924 a 2026, 102 edições (escopo aprovado pelo Guilherme em 27/11/2026). Fica fora 1946, que não foi disputado. 1924-1926 e 1934-1936 eram os campeonatos da capital, homologados como estaduais pela FCF. 1933 não terminou e fica sem campeão. Em 1935 só entra o campeonato da FCD (o da ACD, de Joinville, a FCF não reconhece).
 
-**Fontes:** RSSSF Brasil (`tablessz/sc{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo "Campeonato Catarinense de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
+**Fontes:** Futebol Nacional (futebolnacional.com.br; D-60, 09/12/2026) nos anos 1964-1970, 1974, 1976, 1979-1981, 1983, 1984, 1989, 1990 e 1993, no lugar da página da RSSSF (edicoes.FUTEBOL_NACIONAL); RSSSF Brasil (`tablessz/sc{ano}.htm`: jogos, fases, datas, autores e tabelas); ogol (calendário de cada edição e o código de cada clube; jogos a partir dos anos 2000); Wikipédia em português (artigo "Campeonato Catarinense de Futebol Masculino": campeão e vice de cada ano, segunda fonte).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela, fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória sem gols (decisão D-15). Autores dos gols só entram quando a soma bate com o placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 116 tabelas fecham com os jogos e 88 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1972, 1973, 1977, 1978, 1982, 1983, 1987, 1988, 1990, 1991, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2006, 2007, 2008, 2010, 2011, 2013, 2016, 2022, 2026.
-- Temporadas sem tabela para conferir: 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1974, 1975, 1976, 1979, 1980, 1981, 1984, 1985, 1986, 1989, 1992, 1993, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 116 tabelas fecham com os jogos e 80 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1972, 1973, 1977, 1978, 1982, 1987, 1988, 1991, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2006, 2007, 2008, 2010, 2011, 2013, 2016, 2022, 2026.
+- Temporadas sem tabela para conferir: 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1974, 1975, 1976, 1979, 1980, 1981, 1983, 1984, 1985, 1986, 1989, 1990, 1992, 1993, 2024.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -37,15 +37,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 46 | 46% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 52 | 87% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 106 | 78% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 433 | 47% | 0% | 20% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1652 | 91% | 0% | 58% | 0% | 0% | 0% | 18% | 0.0 |
-| 1980s | 1982 | 66% | 0% | 12% | 0% | 0% | 0% | 1% | 0.0 |
-| 1990s | 1874 | 84% | 0% | 38% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 721 | 87% | 0% | 12% | 0% | 0% | 0% | 2% | 0.0 |
+| 1970s | 2127 | 93% | 0% | 44% | 0% | 0% | 0% | 23% | 0.0 |
+| 1980s | 2649 | 88% | 0% | 3% | 0% | 0% | 0% | 4% | 0.0 |
+| 1990s | 2029 | 85% | 0% | 30% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 1116 | 100% | 15% | 96% | 0% | 0% | 11% | 25% | 0.0 |
 | 2010s | 934 | 100% | 99% | 94% | 0% | 0% | 0% | 53% | 0.0 |
 | 2020s | 526 | 100% | 100% | 64% | 14% | 14% | 0% | 44% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 8599; ogol: 138.
+**Fonte de cada jogo:** RSSSF Brasil: 6885; Futebol Nacional: 3299; ogol: 138.
 
 ## 5. Formato ao longo do tempo
 
@@ -86,22 +86,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961: 6 clubes
 - 1962: 13 clubes
 - 1963: 10 clubes
-- 1964: 12 clubes
-- 1965: 40 clubes
-- 1966: 25 clubes
-- 1967: 9 clubes
+- 1964 a 1965: 44 clubes
+- 1966: 27 clubes
+- 1967: 20 clubes
 - 1968: 12 clubes
-- 1969: 13 clubes
+- 1969: 22 clubes
 - 1970: 15 clubes
 - 1971: 13 clubes
 - 1972 a 1973: 10 clubes
-- 1974: 7 clubes
+- 1974: 12 clubes
 - 1975: 13 clubes
 - 1976: 14 clubes
 - 1977: 20 clubes
 - 1978: 17 clubes
 - 1979: 14 clubes
-- 1980: 11 clubes
+- 1980: 15 clubes
 - 1981: 13 clubes
 - 1982 a 1984: 12 clubes
 - 1985: 13 clubes
@@ -157,24 +156,32 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1958: mata-mata
 - 1959: mata-mata + pontos corridos
 - 1960 a 1961: pontos corridos + mata-mata
-- 1962 a 1964: pontos corridos
-- 1965: pontos corridos + 3 grupos + pontos corridos
-- 1966 a 1967: pontos corridos
+- 1962 a 1963: pontos corridos
+- 1964: 3 grupos + pontos corridos
+- 1965: pontos corridos + 2 grupos + pontos corridos
+- 1966: 2 grupos + pontos corridos
+- 1967: pontos corridos
 - 1968: pontos corridos + mata-mata
-- 1969 a 1974: pontos corridos
-- 1975 a 1976: pontos corridos + mata-mata
+- 1969 a 1973: pontos corridos
+- 1974: 2 grupos + pontos corridos + mata-mata
+- 1975: pontos corridos + mata-mata
+- 1976: pontos corridos + 2 grupos + mata-mata
 - 1977: 3 grupos + 2 grupos + pontos corridos + mata-mata
 - 1978: 3 grupos + 2 grupos + pontos corridos
-- 1979 a 1981: pontos corridos
+- 1979: pontos corridos + 2 grupos + pontos corridos
+- 1980: mata-mata + pontos corridos + 2 grupos + pontos corridos
+- 1981: pontos corridos
 - 1982: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1983: 2 grupos + pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos
-- 1984: pontos corridos + mata-mata + pontos corridos
+- 1983 a 1984: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos
 - 1985 a 1986: 2 grupos + pontos corridos + mata-mata + pontos corridos
 - 1987: pontos corridos
-- 1988 a 1990: pontos corridos + mata-mata + pontos corridos
+- 1988: pontos corridos + mata-mata + pontos corridos
+- 1989: 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos + 2 grupos + mata-mata + pontos corridos
+- 1990: pontos corridos + mata-mata + pontos corridos
 - 1991: pontos corridos + 3 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata
 - 1992: pontos corridos + mata-mata + pontos corridos
-- 1993 a 1994: pontos corridos + mata-mata
+- 1993: pontos corridos + 3 grupos + mata-mata
+- 1994: pontos corridos + mata-mata
 - 1995: pontos corridos + 3 grupos + 2 grupos + pontos corridos
 - 1996: pontos corridos + mata-mata
 - 1997 a 1999: pontos corridos
@@ -187,7 +194,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010 a 2011: pontos corridos
 - 2012 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (45); Primeira fase (44); Fase final (34); Semifinal (33); Segunda fase (32); 1º Turno (30); 2º Turno (28); Fase única (11); Fase preliminar (11); Quartas de final (10); 3º Turno (6); Terceira fase (6); 1º Turno - Fase final (5); 2º Turno - Final (4); Fase regional (4); Turnos - Semifinal (4); Turnos - Final (4); Repescagem (3); Torneio de rebaixamento (3); Torneio extra (3); 1º Turno - Semifinal (2); 2º Turno - Semifinal (2); Turnos - Segunda fase (2); 1º Turno - Final (2); Desempate do vice (1); Desempate da vaga (1); Segunda fase - Desempate (1); Terceira fase - Final (1); Fase classificatória (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (47); Final (46); Fase final (35); Segunda fase (33); Semifinal (32); 1º Turno (24); 2º Turno (23); Fase única (12); Fase preliminar (11); Quartas de final (10); 3º Turno (7); Terceira fase (7); 2º Turno - Final (6); Fase regional (5); 2º Turno - Semifinal (5); 1º Turno - Semifinal (4); 1º Turno - Fase final (3); Repescagem (3); Turnos - Semifinal (3); Turnos - Final (3); 1º Turno - Final (3); 3º Turno - Semifinal (3); 3º Turno - Final (3); Torneio de rebaixamento (3); Torneio extra (3); Primeira fase - Final (2); 1º Turno - Segunda fase (2); 2º Turno - Quartas de final (2); 3º Turno - Quartas de final (2); Fase regional - Segunda fase (1); Primeira fase - Desempate (1); Desempate do ponto extra (1); Quarta fase (1); Turnos - Segunda fase (1); Desempate da vaga (1); 1º Turno - Disputa do 3º lugar (1); 2º Turno - Disputa do 3º lugar (1); Segunda fase - Desempate (1); Terceira fase - Final (1); Fase classificatória (1).
 
 **Observações das edições:**
 
@@ -318,6 +325,19 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 - **Juventus/JGS:** 4237
 - **Juventus/RSU:** rs:Juventus de Rio do Sul
 - **Juventus/RSL:** rs:Juventus de Rio do Sul
+- **Juventus(PU):** rs:Juventus (Porto União)
+- **Juventus(RS):** rs:Juventus de Rio do Sul
+- **Peri Ferroviário:** rs:Pery Ferroviário
+- **Atlético Mineiro:** rs:Atlético Mineiro de Barro Branco
+- **ECR Palmitos:** rs:Palmitos
+- **AD Joaçaba:** 238972
+- **Guarani(B):** rs:Guarani (Blumenau)
+- **Guarany(L):** rs:Guarani (Lages)
+- **Guarany(X):** rs:Guarany (Xaxim)
+- **Botafogo(C):** rs:Botafogo (Canoinhas)
+- **Tamandaré(PU):** rs:Tamandaré (Porto União)
+- **Guarani(SMO):** rs:Guarani (São Miguel do Oeste)
+- **Atlético(C):** rs:Atlético (C)
 - **Pery:** rs:Pery Ferroviário
 - **Atl. Operário:** rs:Atlético Operário
 - **Atl. Mineiro de Barro Branco:** rs:Atlético Mineiro de Barro Branco
@@ -349,13 +369,14 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 - **1972 · Juventus:** [rs:Juventus de Rio do Sul] Juventus Atlético Clube, de Rio do Sul (páginas de 1957, 1969, 1971, 1972 e 1985)
 - **1975 · Juventus:** [rs:Juventus de Rio do Sul] Juventus Atlético Clube, de Rio do Sul (páginas de 1957, 1969, 1971, 1972 e 1985)
 - **1985 · Juventus:** [rs:Juventus de Rio do Sul] Juventus Atlético Clube, de Rio do Sul (páginas de 1957, 1969, 1971, 1972 e 1985)
-- **1979 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
-- **1980 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
-- **1991 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
-- **1992 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
-- **1993 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
-- **1994 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
-- **1995 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência)
+- **1976 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1979 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1980 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1991 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1992 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1993 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1994 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
+- **1995 · Juventus:** [4237] Grêmio Esportivo Juventus, de Jaraguá do Sul (páginas de 1979, 1980 e 1991 a 1994; 1995 na mesma sequência; 1976 no Futebol Nacional, que chama o de Rio do Sul de "Juventus(RS)")
 - **1956 · Operário:** [rs:Operário (Joinville)] Clube Atlético Operário, de Joinville, campeão de 1956 ("Champion: Operário (Joinville)")
 - **1954 · Operário:** [rs:Atlético Operário] Atlético Operário, de Criciúma (1954: "Feroviário 1-1 Atlético Operário"; 1967: "4º) Atlético Operário (Criciúma)")
 - **1967 · Operário:** [rs:Atlético Operário] Atlético Operário, de Criciúma (1954: "Feroviário 1-1 Atlético Operário"; 1967: "4º) Atlético Operário (Criciúma)")
@@ -507,8 +528,9 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 
 ## 9. Pendências e próximos passos
 
+- D-60 (09/12): 17 edições vêm do Futebol Nacional, onde a RSSSF tinha menos de 90% dos jogos dele (1964-1970, 1974, 1976, 1979-1981, 1983, 1984, 1989, 1990, 1993; edicoes.FUTEBOL_NACIONAL, fases pelo edicoes.FASES_FN). Campeões e vices não mudaram. 1980 começa na 3ª fase (a página não tem as duas primeiras). Grafias: "Juventus(RS)" (Rio do Sul), "Juventus(PU)" (Porto União), "Juventus" (Jaraguá). Datas a conferir (clube com dois jogos no mesmo dia): 1964 Guarani, 1965 Guarany, 1981 Chapecoense. 1925, 1926 e 1934 (sem jogos) têm 14, 19 e 20 jogos no Futebol Nacional, fora do pedido da D-60. A sigla da cidade do Futebol Nacional separa os de mesmo nome (Guarani de Blumenau, de Lages e de São Miguel do Oeste; Guarany de Xaxim; Botafogo de Canoinhas; Tamandaré de Porto União); o "Atlético(C)" (1964-1966) fica sem cidade. A revisar: o Guarani-SC (Palhoça) ainda junta o "Guarani" da RSSSF de 1962 a 2016, que nesses anos é mais de um clube.
 - CL4-022 (08/12): o Atlético de 1969 (um jogo, contra o Metropol) pode ser o de Joaçaba ou o de Rio do Sul (a página lista os dois) e fica no Atlético-SC, de São Francisco do Sul. 1976: o "1º Turno" do pacote tem de 13 a 22 jogos por clube; a rever.
-- 7 edições sem jogos (1925, 1926, 1928, 1933, 1934, 1943, 1945): a página só traz participantes, campeão e um ou outro jogo solto; entram com o pódio (importar.PODIO_SEM_JOGOS). 1933 não terminou: sem campeão nem vice. Muitas edições antigas (até os anos 1970) só trazem a fase estadual e as decisões de zona; 1980 só traz da 1ª fase os jogos do Joinville.
+- 7 edições sem jogos (1925, 1926, 1928, 1933, 1934, 1943, 1945): a página só traz participantes, campeão e um ou outro jogo solto; entram com o pódio (importar.PODIO_SEM_JOGOS). 1933 não terminou: sem campeão nem vice. Muitas edições antigas (até os anos 1970) só trazem a fase estadual e as decisões de zona.
 - Identidade a revisar: o EC Ferroviário de Tubarão (campeão de 1970) aparece na Wikipédia como "Tubarão"; fica separado do Tubarão FC (ficha de 1992). O Atlético Catarinense de Florianópolis (campeão de 1934) é outro clube que o de Criciúma (2020). Blumenau EC = Brasil FC e Palmeiras EC.
 - Vices: 1967, 1969 e 2004 dados à mão (importar.VICES_MANUAIS). Diferentes da Wikipédia: 1960 (a final da página é Metropol x Avaí; a Wikipédia dá o Marcílio Dias) e 1973 e 1976 (a Wikipédia dá o Atlético Alto Vale, fundado em 1995).
 - Fora do pacote: o Torneio Início, os amistosos com clubes de outros estados (1941), as linhas de classificação lidas como jogo e as notas lidas como jogo (1938, 1963, 1998). Tabelas divergentes a explicar (90, contra 114 que batem). Autores dos gols: 16%. Cartões: só jogo a jogo, pela ficha do ogol.
@@ -527,7 +549,7 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 | `coleta/bra-sc-1/pacote.py` | Grava o pacote do Campeonato Catarinense (data/coleta/bra-sc-1/pacote/) e o relatório (docs/coleta/bra-sc-1.md), no formato de docs/agente-coleta-COMECE-AQUI.md, seção 4. Chamado por importar.py. |
 | `coleta/bra-sc-1/rsssf_sc1.py` | Leitura das páginas do Campeonato Catarinense da RSSSF Brasil (data/coleta/bra-sc-1/rsssfbrasil/sc{ano}.htm). |
 
-- Fontes baixadas: `data/coleta/bra-sc-1/` (ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-sc-1/pacote/`. Relatório: `docs/coleta/bra-sc-1.md`.
+- Fontes baixadas: `data/coleta/bra-sc-1/` (futebolnacional, ogol, rsssfbrasil, wikipedia). Pacote: `data/coleta/bra-sc-1/pacote/`. Relatório: `docs/coleta/bra-sc-1.md`.
 - Código comum: `coleta/comum/` (`rsssf.py` leitor das páginas da RSSSF Brasil, `ogol.py` calendários e fichas, `gols.py` autores dos gols, `registro.py` cadastro comum de nomes `data/coleta/comum/clubes_ogol.json`, `baixar.py` download educado).
 - Refazer do zero (da raiz do `clube_analitico`, logs no scratchpad):
 

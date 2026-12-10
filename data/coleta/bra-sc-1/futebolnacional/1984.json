@@ -1,0 +1,2356 @@
+{
+ "jogos_registrados": "293",
+ "jogos_com_resultado": "293",
+ "gols": null,
+ "completude": "56.98",
+ "campeao": null,
+ "artilheiro": "Paulinho Cascavel (Joinville) 27 gols ObservaÃ§Ãµes Joinville campeÃ£o e Figueirense vice-campeÃ£o 1Âº",
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-18",
+   "mandante": "Criciúma",
+   "placar": "5-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-18",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-18",
+   "mandante": "Chapecoense",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-18",
+   "mandante": "Internacional",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-18",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-18",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-22",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-22",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-22",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-22",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-22",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-22",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-25",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-25",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-25",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-25",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-25",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-25",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-29",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-29",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-29",
+   "mandante": "Avaí",
+   "placar": "5-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Branco (2) 25, 52, Lima 37p, Toninho (2) 70, 82 | Britinho 89]"
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-29",
+   "mandante": "Internacional",
+   "placar": "3-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-04-29",
+   "mandante": "Hercílio Luz",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-03",
+   "mandante": "Rio do Sul",
+   "placar": "4-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-03",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-03",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-03",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-03",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-03",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-06",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-06",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-06",
+   "mandante": "Paysandu",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-06",
+   "mandante": "Avaí",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-06",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-06",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-13",
+   "mandante": "Criciúma",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-13",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-13",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-13",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-13",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-13",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-16",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-16",
+   "mandante": "Paysandu",
+   "placar": "3-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-16",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-16",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-16",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-16",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-20",
+   "mandante": "Criciúma",
+   "placar": "3-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-20",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-20",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-20",
+   "mandante": "Carlos Renaux",
+   "placar": "0-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-20",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-20",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-23",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-23",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-23",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-23",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-23",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 1ª Fase",
+   "data": "1984-05-23",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-27",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-27",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-27",
+   "mandante": "Criciúma",
+   "placar": "5-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-27",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-27",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-27",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-31",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-31",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-31",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-31",
+   "mandante": "Blumenau EC",
+   "placar": "0-3",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-31",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-05-31",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-03",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Hercílio Luz",
+   "placar": "1-4",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-06",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-10",
+   "mandante": "Chapecoense",
+   "placar": "5-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-13",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-14",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Hercílio Luz",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-17",
+   "mandante": "Blumenau EC",
+   "placar": "4-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Hercílio Luz",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-21",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-24",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-27",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-27",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-27",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-28",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-28",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - 2ª Fase",
+   "data": "1984-06-28",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1984-07-01",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1984-07-01",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1984-07-05",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Semifinal",
+   "data": "1984-07-05",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Decisão do 3º Lugar",
+   "data": "1984-07-08",
+   "mandante": "Blumenau EC",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Decisão do 3º Lugar",
+   "data": "1984-07-11",
+   "mandante": "Criciúma",
+   "placar": "1-3",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Decisão do 3º Lugar",
+   "data": "1984-07-14",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1984-07-08",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1984-07-11",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno - Final",
+   "data": "1984-07-15",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Nardela 13]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Carlos Renaux",
+   "placar": "2-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-22",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Hercílio Luz",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-25",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Hercílio Luz",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Paysandu",
+   "placar": "3-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-07-29",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-01",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-05",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-05",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-05",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-05",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-05",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Hercílio Luz",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-16",
+   "mandante": "Rio do Sul",
+   "placar": "WO-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Devido Ã s enchentes o Carlos Renaux pediu licenÃ§a da competiÃ§Ã£o]"
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Criciúma",
+   "placar": "3-3",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-19",
+   "mandante": "Chapecoense",
+   "placar": "WO-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Marcílio Dias",
+   "placar": "0-4",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-23",
+   "mandante": "Internacional",
+   "placar": "WO-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Avaí",
+   "placar": "1-3",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-26",
+   "mandante": "Marcílio Dias",
+   "placar": "WO-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-29",
+   "mandante": "Criciúma",
+   "placar": "WO-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-31",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-08-31",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - 1ª Fase",
+   "data": "1984-09-02",
+   "mandante": "Paysandu",
+   "placar": "WO-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-06",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-06",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-06",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-06",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-09",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Pro 0-0] [Pen 1-3]"
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-09",
+   "mandante": "Criciúma",
+   "placar": "4-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Pro 0-0] [Pen 4-6]"
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-09",
+   "mandante": "Figueirense",
+   "placar": "4-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Quartas de final",
+   "data": "1984-09-09",
+   "mandante": "Chapecoense",
+   "placar": "1-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1984-09-12",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1984-09-12",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1984-09-16",
+   "mandante": "Blumenau EC",
+   "placar": "2-2",
+   "visitante": "Hercílio Luz",
+   "nota": "[Pro 0-0] [Pen 4-3]"
+  },
+  {
+   "fase": "2° Turno - Semifinal",
+   "data": "1984-09-16",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Decisão do 3º Lugar",
+   "data": "1984-09-20",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno - Decisão do 3º Lugar",
+   "data": "1984-09-22",
+   "mandante": "Hercílio Luz",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Aírton 38, Albeneir 41]"
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1984-09-19",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Piter 19 | Paulinho Cascavel 48]"
+  },
+  {
+   "fase": "2° Turno - Final",
+   "data": "1984-09-23",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Blumenau EC",
+   "nota": "[João Carlos 47, Laércio 54, Silvinho 75 | Manuel 45]"
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Joinville",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-09-30",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-03",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-03",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-03",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-03",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-03",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-07",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-12",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-12",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-12",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-12",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-12",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Rio do Sul",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-14",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Internacional",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-17",
+   "mandante": "Rio do Sul",
+   "placar": "0-3",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Hercílio Luz",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Criciúma",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-21",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Marcílio Dias",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-24",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-28",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Chapecoense",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-10-31",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Criciúma",
+   "placar": "2-3",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - 1ª Fase",
+   "data": "1984-11-04",
+   "mandante": "Rio do Sul",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-07",
+   "mandante": "Blumenau EC",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-07",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-07",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-08",
+   "mandante": "Hercílio Luz",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-11",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Pro 0-0] [Pen 5-4]"
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-11",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-11",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Hercílio Luz",
+   "nota": "[Pro 1-0]"
+  },
+  {
+   "fase": "3° Turno - Quartas de final",
+   "data": "1984-11-11",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Semifinal",
+   "data": "1984-11-14",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Semifinal",
+   "data": "1984-11-15",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Semifinal",
+   "data": "1984-11-18",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Semifinal",
+   "data": "1984-11-18",
+   "mandante": "Avaí",
+   "placar": "3-2",
+   "visitante": "Criciúma",
+   "nota": "[Pro 0-0] [Pen 5-3]"
+  },
+  {
+   "fase": "3° Turno - Final",
+   "data": "1984-11-21",
+   "mandante": "Avaí",
+   "placar": "4-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3° Turno - Final",
+   "data": "1984-11-25",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-11-29",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-11-29",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-02",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-02",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-04",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-04",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-06",
+   "mandante": "Joinville",
+   "placar": "4-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-06",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-09",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-09",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-11",
+   "mandante": "Blumenau EC",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1984-12-11",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BA00021539BC78EBB5CDEB81556F3838&lang=pt-br"
+}

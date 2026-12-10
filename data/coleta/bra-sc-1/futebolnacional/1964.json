@@ -1,0 +1,1500 @@
+{
+ "jogos_registrados": "186",
+ "jogos_com_resultado": "172",
+ "gols": "657",
+ "completude": "56.54",
+ "campeao": null,
+ "artilheiro": null,
+ "observacoes": "1ª Fase: Zona Sul (1ª Zona): Avaí, Almirante Barroso, Marcílio Dias, Comerciário, Ferroviário, Metropol, Figueirense, Guatá, Hercílio Luz, Imbituba AC, Postal Telegráfico, Urussunga, Altético Operário e Minerasil (este último provavelmente desistiu) Classificados: Metropol, Figueirense, Hercílio Luz, Almirante Barroso e Marcílio Dias Zona Norte (2ª Zona): América, Tupy de Joinville, Caxias, Atlético de SFS, Ypiranga, Baependi, Estrela de Nereu Ramos, Carlos Renaux, Paysandu, Olímpico, Palmeiras, Guarani de Blumenau e USATI. Classificados: América, Caxias, Tupy, Olímpico, Guarani de Blumenau Zona Central (3ª Zona): Internacional, Olinkraft, Guarani de Lages, Santa Cruz, Pery Ferroviário, Botafogo de Canoinhas, Operário de Mafra e Juventus de Porto União Classificados: Santa Cruz, Guarani de Lages e Internacional de Lages Zona Oeste (4ª Zona): Atlético Chapecó, Grêmio Caçadorense, Cruzeiro de Joaçaba, Comercial de Joaçaba, Alvorada, Imaribo, Sadi, Torino, Vasco da Gama, Hervalense, 14 de Julho, Videirense Classificados: Atlético Chapeconse, Comercial, Cruzeiro e Sadia.",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-15",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Guatá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-15",
+   "mandante": "Vasco da Gama(C)",
+   "placar": "WO-0",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-15",
+   "mandante": "USATI",
+   "placar": "1-0",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-17",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "nota": "[Paulista 19 | Joca 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-17",
+   "mandante": "Guarani(B)",
+   "placar": "3-3",
+   "visitante": "Atlético(SF)",
+   "nota": "[Dino 43, Nilo 44, Carlinhos 65 | Emílio (3) 49, 78, 80]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-17",
+   "mandante": "Baependi",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Hamilton 75, Horst 79 | Quengo 33]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-17",
+   "mandante": "Minerasil",
+   "placar": "0-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "Imbituba AC",
+   "placar": "2-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "Postal Telegráfico",
+   "placar": "3-0",
+   "visitante": "Minerasil",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "Guatá",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Imaribo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "Estrella",
+   "placar": "5-3",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-22",
+   "mandante": "Palmeiras",
+   "placar": "7-1",
+   "visitante": "USATI",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-24",
+   "mandante": "Olímpico",
+   "placar": "4-0",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Atlético(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Ypiranga",
+   "placar": "2-3",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Baependi",
+   "placar": "2-4",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Atlético(SF)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "USATI",
+   "placar": "2-4",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Figueirense",
+   "placar": "0-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Imbituba AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Comerciário",
+   "placar": "3-0",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Minerasil",
+   "placar": "0-3",
+   "visitante": "Guatá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Operário(M)",
+   "placar": "7-1",
+   "visitante": "Botafogo(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Olinkraft",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Santa Cruz(C)",
+   "placar": "4-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Vasco da Gama(C)",
+   "placar": "2-2",
+   "visitante": "Grêmio Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-03-29",
+   "mandante": "Juventus(PU)",
+   "placar": "4-1",
+   "visitante": "Tamandaré(PU)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-01",
+   "mandante": "América",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-05",
+   "mandante": "Hercílio Luz",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-05",
+   "mandante": "Alvorada",
+   "placar": "0-2",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-05",
+   "mandante": "Carlos Renaux",
+   "placar": "4-0",
+   "visitante": "Estrella",
+   "nota": "[Schatz (2), Badinho, Jango]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-06",
+   "mandante": "Olímpico",
+   "placar": "5-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-09",
+   "mandante": "Metropol",
+   "placar": "4-2",
+   "visitante": "Urussanga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Grêmio Caçadorense",
+   "placar": "2-0",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Carlos Renaux",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Atlético(SF)",
+   "placar": "6-0",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Urussanga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Almirante Barroso",
+   "placar": "2-1",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-12",
+   "mandante": "Guatá",
+   "placar": "2-1",
+   "visitante": "Imbituba AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-15",
+   "mandante": "Metropol",
+   "placar": "7-0",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-19",
+   "mandante": "Metropol",
+   "placar": "5-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-19",
+   "mandante": "14 de Julho",
+   "placar": "2-5",
+   "visitante": "Videirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-19",
+   "mandante": "Estrella",
+   "placar": "0-1",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-26",
+   "mandante": "Palmeiras",
+   "placar": "4-3",
+   "visitante": "Estrella",
+   "nota": "[Amaury]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-26",
+   "mandante": "Tupy(J)",
+   "placar": "2-4",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-04-26",
+   "mandante": "Ypiranga",
+   "placar": "0-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-03",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-03",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Torino",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-03",
+   "mandante": "Estrella",
+   "placar": "1-0",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-10",
+   "mandante": "Comerciário",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-10",
+   "mandante": "Estrella",
+   "placar": "1-8",
+   "visitante": "Olímpico",
+   "nota": "[Ivo | Rodrigues (2), Paraná (2), Joca (2), Maqui, Lila]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-10",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-17",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-18",
+   "mandante": "América",
+   "placar": "7-0",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-24",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-24",
+   "mandante": "Sadia",
+   "placar": "1-0",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-24",
+   "mandante": "Estrella",
+   "placar": "0-2",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-31",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-31",
+   "mandante": "14 de Julho",
+   "placar": "1-3",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-05-31",
+   "mandante": "Paysandu",
+   "placar": "7-1",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Postal Telegráfico",
+   "placar": "1-5",
+   "visitante": "Guatá",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Minerasil",
+   "placar": "4-4",
+   "visitante": "Imbituba AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Ferroviário",
+   "placar": "2-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Estrella",
+   "placar": "1-5",
+   "visitante": "Atlético(SF)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Tupy(J)",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Operário(M)",
+   "placar": "-",
+   "visitante": "Olinkraft",
+   "nota": "[Adiado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Juventus(PU)",
+   "placar": "5-2",
+   "visitante": "Peri Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Internacional",
+   "placar": "-",
+   "visitante": "Santa Cruz(C)",
+   "nota": "[Adiado]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-07",
+   "mandante": "Hervalense",
+   "placar": "0-1",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-14",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Vasco da Gama(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-14",
+   "mandante": "Estrella",
+   "placar": "1-1",
+   "visitante": "USATI",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-21",
+   "mandante": "Guatá",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-21",
+   "mandante": "Imaribo",
+   "placar": "-",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-24",
+   "mandante": "Tupy(J)",
+   "placar": "4-2",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-06-28",
+   "mandante": "Metropol",
+   "placar": "5-1",
+   "visitante": "Imbituba AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-05",
+   "mandante": "Urussanga",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-12",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-12",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Atlético(C)",
+   "nota": "[Adiado do dia 12/07/1964]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-12",
+   "mandante": "Estrella",
+   "placar": "1-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-19",
+   "mandante": "14 de Julho",
+   "placar": "3-0",
+   "visitante": "Grêmio Caçadorense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-19",
+   "mandante": "Estrella",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "nota": "[Nike]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-24",
+   "mandante": "14 de Julho",
+   "placar": "1-1",
+   "visitante": "Hervalense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-26",
+   "mandante": "Postal Telegráfico",
+   "placar": "3-4",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-26",
+   "mandante": "Videirense",
+   "placar": "5-1",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-07-26",
+   "mandante": "Baependi",
+   "placar": "1-2",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-02",
+   "mandante": "Avaí",
+   "placar": "1-4",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-02",
+   "mandante": "Guarani(B)",
+   "placar": "3-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-02",
+   "mandante": "Estrella",
+   "placar": "1-3",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-02",
+   "mandante": "14 de Julho",
+   "placar": "-",
+   "visitante": "Sadia",
+   "nota": "[Adiado do dia 02/08/1964]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Imbituba AC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Almirante Barroso",
+   "placar": "8-2",
+   "visitante": "Postal Telegráfico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Guatá",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "USATI",
+   "placar": "0-0",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Atlético(SF)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "Botafogo(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Santa Cruz(C)",
+   "placar": "1-0",
+   "visitante": "Olinkraft",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-03",
+   "mandante": "Peri Ferroviário",
+   "placar": "2-2",
+   "visitante": "Operário(M)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-06",
+   "mandante": "Hercílio Luz",
+   "placar": "-",
+   "visitante": "Minerasil",
+   "nota": "[Adiado do dia 03/08 devido ao mau tempo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-09",
+   "mandante": "Torino",
+   "placar": "4-3",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-09",
+   "mandante": "Ypiranga",
+   "placar": "3-1",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-22",
+   "mandante": "América",
+   "placar": "10-0",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-23",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-23",
+   "mandante": "14 de Julho",
+   "placar": "2-0",
+   "visitante": "Alvorada",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-08-30",
+   "mandante": "Estrella",
+   "placar": "3-0",
+   "visitante": "Ypiranga",
+   "nota": "[Há uma dúvida sobre quem foi o árbitro do jogo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-09-06",
+   "mandante": "Atlético Operário",
+   "placar": "1-4",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-09-06",
+   "mandante": "Comercial",
+   "placar": "2-0",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-09-06",
+   "mandante": "Atlético(SF)",
+   "placar": "2-3",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-09-20",
+   "mandante": "Cruzeiro",
+   "placar": "-",
+   "visitante": "14 de Julho",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-09-30",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-10-04",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-10-07",
+   "mandante": "Metropol",
+   "placar": "5-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1964-10-11",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-1",
+   "visitante": "USATI",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "1-0",
+   "visitante": "Atlético(SF)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "América",
+   "placar": "3-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "6-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "4-1",
+   "visitante": "Baependi",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "5-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "4-0",
+   "visitante": "USATI",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Atlético(SF)",
+   "placar": "3-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "6-2",
+   "visitante": "Estrella",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "6-2",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-2",
+   "visitante": "Palmeiras",
+   "nota": "[Lila (3)]"
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1964-12-06",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1964-12-13",
+   "mandante": "Marcílio Dias",
+   "placar": "2-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1964-12-16",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Caxias",
+   "placar": "4-4",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "3-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "6-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "7-2",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Metropol",
+   "placar": "2-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "2-3",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Almirante Barroso",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-10",
+   "mandante": "Tupy(J)",
+   "placar": "2-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-10",
+   "mandante": "Hercílio Luz",
+   "placar": "3-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-13",
+   "mandante": "Metropol",
+   "placar": "1-2",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-17",
+   "mandante": "Metropol",
+   "placar": "1-2",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-21",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-24",
+   "mandante": "Metropol",
+   "placar": "3-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-24",
+   "mandante": "Hercílio Luz",
+   "placar": "4-1",
+   "visitante": "Caxias",
+   "nota": "[Ivan (2) 08, 22, Rudimar 17, Luiz Carlos 2T | Osmar 79]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-01-27",
+   "mandante": "Caxias",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-02-07",
+   "mandante": "Guarani(B)",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-02-14",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-02-17",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Tupy(J)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-02-21",
+   "mandante": "Hercílio Luz",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-02-24",
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-03-07",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-03-10",
+   "mandante": "Almirante Barroso",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-03-14",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": "1965-03-28",
+   "mandante": "Metropol",
+   "placar": "0-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Santa Cruz(C)",
+   "placar": "1-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Hercílio Luz",
+   "placar": "4-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Olímpico",
+   "placar": "4-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": null,
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Santa Cruz(C)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": "1965-04-04",
+   "mandante": "Internacional",
+   "placar": "2-3",
+   "visitante": "Olímpico",
+   "nota": "[Joca, Rodrigues]"
+  },
+  {
+   "fase": "__/__/____ - Turno",
+   "data": "1965-04-04",
+   "mandante": "Hercílio Luz",
+   "placar": "4-0",
+   "visitante": "Santa Cruz(C)",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Hercílio Luz",
+   "placar": "2-1",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": null,
+   "mandante": "Santa Cruz(C)",
+   "placar": "-",
+   "visitante": "Internacional",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": "1965-04-11",
+   "mandante": "Olímpico",
+   "placar": "2-1",
+   "visitante": "Santa Cruz(C)",
+   "nota": "[Joca (2) 48p, 81 | Villo 89] [Olímpico campeão]"
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": "1965-04-11",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": "1965-04-25",
+   "mandante": "Olímpico",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Rodrigues (3) 26, 58, 83 | Jóia 55] [Olímpico campeão]"
+  },
+  {
+   "fase": "__/__/____ - Returno",
+   "data": "1965-04-25",
+   "mandante": "Santa Cruz(C)",
+   "placar": "-",
+   "visitante": "Hercílio Luz",
+   "nota": "[Dúvida]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=19C0FA7EA38FC8C878ABC88CDA5C9183&lang=pt-br"
+}

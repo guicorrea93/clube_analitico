@@ -1,0 +1,308 @@
+{
+ "jogos_registrados": "37",
+ "jogos_com_resultado": "37",
+ "gols": "83",
+ "completude": "61.76",
+ "campeao": "Fluminense",
+ "artilheiro": "Mascote (Ypiranga) 14 gols",
+ "observacoes": "Bahia campeão e Fluminense vice-campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1963-05-08",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-05-08",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Biriba]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-06-16",
+   "mandante": "Guarany",
+   "placar": "2-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-06-19",
+   "mandante": "Fluminense",
+   "placar": "3-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-06-26",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-02",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Leônico",
+   "nota": "[Biriba (2), Agnaldo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-02",
+   "mandante": "Vitória",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-07",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-14",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": "[Vermelho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-14",
+   "mandante": "CF Ypiranga",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-20",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-28",
+   "mandante": "CF Ypiranga",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": "[Vermelho, Orlando]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-07-28",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Guarany",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-08-04",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-08-11",
+   "mandante": "CF Ypiranga",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-08-18",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": "[Vermelho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-08-18",
+   "mandante": "Fluminense",
+   "placar": "0-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-09-22",
+   "mandante": "Guarany",
+   "placar": "0-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-09-22",
+   "mandante": "Galícia",
+   "placar": "1-2",
+   "visitante": "Bahia",
+   "nota": "[Silvio Mário | Raimundinho (2)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-10-02",
+   "mandante": "São Cristóvão",
+   "placar": "0-2",
+   "visitante": "Bahia",
+   "nota": "[Miro (2)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-10-02",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-10-06",
+   "mandante": "CF Ypiranga",
+   "placar": "3-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-10-13",
+   "mandante": "Botafogo",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-10-20",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "CF Ypiranga",
+   "nota": "[Valença]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-10-27",
+   "mandante": "Fluminense",
+   "placar": "0-5",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-11-10",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": "[Daniel (contra)]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-11-10",
+   "mandante": "Leônico",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-08",
+   "mandante": "Bahia",
+   "placar": "4-2",
+   "visitante": "Guarany",
+   "nota": "[Chicão (contra), Hamilton, Valença, Biriba]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-08",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-16",
+   "mandante": "Vitória",
+   "placar": "1-1",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-19",
+   "mandante": "Leônico",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": "[Biriba]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-26",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-02-05",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "nota": "[Hamilton]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-02-16",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Vitória",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1964-02-23",
+   "mandante": "Bahia",
+   "placar": "0-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1964-03-01",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Bahia",
+   "nota": "[Hamilton]"
+  },
+  {
+   "fase": "Final",
+   "data": "1964-03-08",
+   "mandante": "Bahia",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "nota": "[Biriba] [Fluminense campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=864F58545228B72506519F9AA789C804&lang=pt-br"
+}

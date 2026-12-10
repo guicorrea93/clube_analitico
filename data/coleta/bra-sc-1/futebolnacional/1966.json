@@ -1,0 +1,516 @@
+{
+ "jogos_registrados": "63",
+ "jogos_com_resultado": "63",
+ "gols": "197",
+ "completude": "63.06",
+ "campeao": "Perdigão",
+ "artilheiro": "Norberto Hoppe (Caxias) 33 gols",
+ "observacoes": "Pesquisa: Adalberto Jorge Kluser, Marcos Lacerda Queiroz, Lisandro Pavan, Gerson Rodrigues Fontes: Livro \"Histórias que a Bola Esqueceu - A Trajetória do E.C. Metropol\" de José da Silva Jr., Livro \"Show de Bola - A História do Futebol em Joinville e Santa Catarina\" de Edson dos Santos, Site http://botecodopardal.zip.net/",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1966-06-11",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-06-19",
+   "mandante": "Atlético Operário",
+   "placar": "0-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-06-26",
+   "mandante": "Metropol",
+   "placar": "4-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-06-29",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "Guarany(L)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-10",
+   "mandante": "Próspera",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-17",
+   "mandante": "Metropol",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-24",
+   "mandante": "Figueirense",
+   "placar": "1-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-24",
+   "mandante": "Comercial",
+   "placar": "3-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-28",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "Olímpico",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-31",
+   "mandante": "Comerciário",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-07-31",
+   "mandante": "Perdigão",
+   "placar": "3-0",
+   "visitante": "Sadia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-03",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-07",
+   "mandante": "Avaí",
+   "placar": "0-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-07",
+   "mandante": "Guarany(X)",
+   "placar": "2-4",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-11",
+   "mandante": "Metropol",
+   "placar": "1-2",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-14",
+   "mandante": "Metropol",
+   "placar": "5-0",
+   "visitante": "Imbituba AC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-14",
+   "mandante": "Perdigão",
+   "placar": "1-0",
+   "visitante": "Vasco da Gama(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-21",
+   "mandante": "Metropol",
+   "placar": "4-1",
+   "visitante": "Guarani(B)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-21",
+   "mandante": "Guaycurus",
+   "placar": "0-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-28",
+   "mandante": "Hercílio Luz",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-08-28",
+   "mandante": "Perdigão",
+   "placar": "1-0",
+   "visitante": "Cruzeiro",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-09-04",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-09-04",
+   "mandante": "Atlético(C)",
+   "placar": "5-0",
+   "visitante": "Perdigão",
+   "nota": "[Dúvida] [5-0 ou 5-1?]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-09-08",
+   "mandante": "Metropol",
+   "placar": "8-1",
+   "visitante": "União Timbó",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-09-11",
+   "mandante": "Metropol",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-09-18",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-09-24",
+   "mandante": "Metropol",
+   "placar": "1-0",
+   "visitante": "Atlético Operário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-02",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-02",
+   "mandante": "Perdigão",
+   "placar": "3-2",
+   "visitante": "Comercial",
+   "nota": "[Dúvida] [2-0 ou 3-2?]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-09",
+   "mandante": "Guarany(L)",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-09",
+   "mandante": "Sadia",
+   "placar": "0-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-16",
+   "mandante": "Metropol",
+   "placar": "2-2",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-16",
+   "mandante": "Perdigão",
+   "placar": "2-1",
+   "visitante": "Guarany(X)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-23",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-23",
+   "mandante": "Vasco da Gama(C)",
+   "placar": "3-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-27",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-30",
+   "mandante": "Olímpico",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-10-30",
+   "mandante": "Perdigão",
+   "placar": "9-2",
+   "visitante": "Guaycurus",
+   "nota": "[Dúvida] [9-2 ou 2-2?]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-06",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-06",
+   "mandante": "Metropol",
+   "placar": "2-0",
+   "visitante": "Comerciário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-06",
+   "mandante": "Cruzeiro",
+   "placar": "0-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-09",
+   "mandante": "Metropol",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-13",
+   "mandante": "Metropol",
+   "placar": "4-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-13",
+   "mandante": "Perdigão",
+   "placar": "6-0",
+   "visitante": "Atlético(C)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-20",
+   "mandante": "Almirante Barroso",
+   "placar": "1-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-27",
+   "mandante": "Imbituba AC",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-11-30",
+   "mandante": "Guarani(B)",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-12-03",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Hercílio Luz",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-12-07",
+   "mandante": "Metropol",
+   "placar": "3-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-12-11",
+   "mandante": "União Timbó",
+   "placar": "0-3",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1966-12-18",
+   "mandante": "América",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-03-12",
+   "mandante": "Metropol",
+   "placar": "3-1",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-03-12",
+   "mandante": "Perdigão",
+   "placar": "3-0",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-03-19",
+   "mandante": "Metropol",
+   "placar": "0-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-03-19",
+   "mandante": "Comercial",
+   "placar": "3-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-03-26",
+   "mandante": "Perdigão",
+   "placar": "3-0",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-03-26",
+   "mandante": "Almirante Barroso",
+   "placar": "1-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-04-02",
+   "mandante": "Comercial",
+   "placar": "4-1",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-04-02",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-04-09",
+   "mandante": "Perdigão",
+   "placar": "2-0",
+   "visitante": "Metropol",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-04-09",
+   "mandante": "Almirante Barroso",
+   "placar": "2-0",
+   "visitante": "Comercial",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-04-16",
+   "mandante": "Comercial",
+   "placar": "2-1",
+   "visitante": "Perdigão",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - Quadrangular Final",
+   "data": "1967-04-16",
+   "mandante": "Metropol",
+   "placar": "2-1",
+   "visitante": "Almirante Barroso",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=CFAB53AFD72CE416C13453A9C63D5CD2&lang=pt-br"
+}

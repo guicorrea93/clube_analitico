@@ -1,0 +1,628 @@
+{
+ "jogos_registrados": "77",
+ "jogos_com_resultado": "76",
+ "gols": "303",
+ "completude": "59.41",
+ "campeao": "Associação",
+ "artilheiro": "Astério (Botafogo) 23 gols",
+ "observacoes": "Fontes: RSSSF Brasil, Almanaque Esportivo da Bahia (ed. 1944)",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1924-03-23",
+   "mandante": "Auto Bahia",
+   "placar": "1-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-03-30",
+   "mandante": "Yankee",
+   "placar": "3-4",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-04-06",
+   "mandante": "Botafogo",
+   "placar": "7-1",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-04-06",
+   "mandante": "Associação",
+   "placar": "WO-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-04-13",
+   "mandante": "Yankee",
+   "placar": "1-4",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-04-27",
+   "mandante": "Fluminense(S)",
+   "placar": "5-3",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-04-27",
+   "mandante": "Bahiano de Tênis",
+   "placar": "0-2",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-01",
+   "mandante": "Fluminense(S)",
+   "placar": "2-5",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-03",
+   "mandante": "Victoria",
+   "placar": "3-5",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-04",
+   "mandante": "Democrata",
+   "placar": "1-7",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-04",
+   "mandante": "Yankee",
+   "placar": "1-2",
+   "visitante": "Auto Bahia",
+   "nota": "[Raul | Peixoto (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-11",
+   "mandante": "Fluminense(S)",
+   "placar": "4-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-11",
+   "mandante": "Ypiranga",
+   "placar": "1-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-13",
+   "mandante": "Democrata",
+   "placar": "2-3",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-13",
+   "mandante": "Associação",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-25",
+   "mandante": "Fluminense(S)",
+   "placar": "0-8",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-25",
+   "mandante": "Yankee",
+   "placar": "2-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-05-29",
+   "mandante": "Auto Bahia",
+   "placar": "1-2",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-01",
+   "mandante": "Democrata",
+   "placar": "1-4",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-01",
+   "mandante": "Ypiranga",
+   "placar": "3-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-08",
+   "mandante": "Fluminense(S)",
+   "placar": "0-3",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-08",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-15",
+   "mandante": "Democrata",
+   "placar": "0-6",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-15",
+   "mandante": "Victoria",
+   "placar": "1-2",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-19",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-22",
+   "mandante": "Fluminense(S)",
+   "placar": "3-0",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-22",
+   "mandante": "Victoria",
+   "placar": "0-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-24",
+   "mandante": "Associação",
+   "placar": "3-1",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-29",
+   "mandante": "Democrata",
+   "placar": "0-5",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-06-29",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-06",
+   "mandante": "Fluminense(S)",
+   "placar": "2-3",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-06",
+   "mandante": "Yankee",
+   "placar": "0-4",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-13",
+   "mandante": "Bahiano de Tênis",
+   "placar": "1-1",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-13",
+   "mandante": "Democrata",
+   "placar": "1-5",
+   "visitante": "Yankee",
+   "nota": "[Jayme (2), Tosta, Pileco, Zibem]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-14",
+   "mandante": "Ypiranga",
+   "placar": "2-1",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-20",
+   "mandante": "Bahiano de Tênis",
+   "placar": "2-2",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-20",
+   "mandante": "Democrata",
+   "placar": "0-4",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-27",
+   "mandante": "Fluminense(S)",
+   "placar": "1-0",
+   "visitante": "Democrata",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-07-27",
+   "mandante": "Victoria",
+   "placar": "1-4",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-03",
+   "mandante": "Auto Bahia",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-03",
+   "mandante": "Democrata",
+   "placar": "1-5",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-10",
+   "mandante": "Yankee",
+   "placar": "1-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-10",
+   "mandante": "Fluminense(S)",
+   "placar": "2-5",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-15",
+   "mandante": "Democrata",
+   "placar": "0-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-15",
+   "mandante": "Associação",
+   "placar": "1-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-17",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-17",
+   "mandante": "Fluminense(S)",
+   "placar": "1-4",
+   "visitante": "Auto Bahia",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-24",
+   "mandante": "Democrata",
+   "placar": "3-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-31",
+   "mandante": "Fluminense(S)",
+   "placar": "3-3",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-08-31",
+   "mandante": "Bahiano de Tênis",
+   "placar": "3-2",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-09-07",
+   "mandante": "Democrata",
+   "placar": "0-3",
+   "visitante": "Auto Bahia",
+   "nota": "[Piedade (2), Popó]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-09-17",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-09-21",
+   "mandante": "Democrata",
+   "placar": "0-3",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-09-21",
+   "mandante": "Auto Bahia",
+   "placar": "1-2",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-09-28",
+   "mandante": "Associação",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-09-28",
+   "mandante": "Fluminense(S)",
+   "placar": "0-1",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-05",
+   "mandante": "Yankee",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-05",
+   "mandante": "Democrata",
+   "placar": "1-4",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-19",
+   "mandante": "Democrata",
+   "placar": "0-3",
+   "visitante": "Yankee",
+   "nota": "[Pileco, Ruy, Zibem]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-19",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-26",
+   "mandante": "Fluminense(S)",
+   "placar": "1-1",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-26",
+   "mandante": "Ypiranga",
+   "placar": "2-0",
+   "visitante": "Victoria",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-26",
+   "mandante": "Auto Bahia",
+   "placar": "0-WO",
+   "visitante": "Victoria",
+   "nota": "[Dúvida] [Provavelmente foi computado WO para o Vitória pois o Auto desistiu da competição. Outras fontes informam que o jogo foi cancelado.]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-26",
+   "mandante": "Auto Bahia",
+   "placar": "0-WO",
+   "visitante": "Associação",
+   "nota": "[Auto Bahia desistiu da competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1924-10-26",
+   "mandante": "Auto Bahia",
+   "placar": "0-WO",
+   "visitante": "Yankee",
+   "nota": "[Auto Bahia desistiu da competição]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-01-18",
+   "mandante": "Fluminense(S)",
+   "placar": "1-3",
+   "visitante": "Associação",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-01-18",
+   "mandante": "Botafogo",
+   "placar": "0-3",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-01-25",
+   "mandante": "Associação",
+   "placar": "4-2",
+   "visitante": "Yankee",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-01-25",
+   "mandante": "Fluminense(S)",
+   "placar": "0-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-02-01",
+   "mandante": "Associação",
+   "placar": "7-0",
+   "visitante": "Fluminense(S)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-02-01",
+   "mandante": "Victoria",
+   "placar": "0-4",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1925-02-01",
+   "mandante": "Yankee",
+   "placar": "-",
+   "visitante": "Victoria",
+   "nota": "[Cancelado] [A Federação cancelou a partida]"
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1925-02-08",
+   "mandante": "Bahiano de Tênis",
+   "placar": "4-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1925-02-15",
+   "mandante": "Associação",
+   "placar": "1-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Semifinal",
+   "data": "1925-03-01",
+   "mandante": "Associação",
+   "placar": "5-1",
+   "visitante": "Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1925-03-08",
+   "mandante": "Associação",
+   "placar": "3-3",
+   "visitante": "Bahiano de Tênis",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1925-03-15",
+   "mandante": "Associação",
+   "placar": "4-2",
+   "visitante": "Bahiano de Tênis",
+   "nota": "[Associação Atlética da Bahia campeã]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C08909C648FDE7AA856721DF4C84B53F&lang=pt-br"
+}

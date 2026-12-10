@@ -1,0 +1,356 @@
+{
+ "jogos_registrados": "43",
+ "jogos_com_resultado": "43",
+ "gols": "115",
+ "completude": "71.17",
+ "campeao": "Bahia",
+ "artilheiro": "Hamilton (Bahia) 15 (ou 14) gols",
+ "observacoes": "Bahia campeão",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1962-07-07",
+   "mandante": "Bahia",
+   "placar": "6-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Alencar (3), Didico (2), Agnaldo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-07-14",
+   "mandante": "Fluminense",
+   "placar": "0-2",
+   "visitante": "Vitória",
+   "nota": "[Durvalino (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-07-29",
+   "mandante": "Vitória",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": "[Léo, Otoney]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-05",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "CF Ypiranga",
+   "nota": "[Hamilton, Vadu]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-05",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "São Cristóvão",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-12",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-12",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "Galícia",
+   "nota": "[Durvalino (2), Carlinhos]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-26",
+   "mandante": "Bahia",
+   "placar": "2-0",
+   "visitante": "Fluminense",
+   "nota": "[Didico, Vadu]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-29",
+   "mandante": "Vitória",
+   "placar": "0-0",
+   "visitante": "Guarany",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-01",
+   "mandante": "Guarany",
+   "placar": "0-6",
+   "visitante": "Bahia",
+   "nota": "[Vadu (2), Agnaldo (2), Biriba (2)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-08",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-09",
+   "mandante": "Vitória",
+   "placar": "4-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Durvalino (3), Artur Lima]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-23",
+   "mandante": "Fluminense",
+   "placar": "6-0",
+   "visitante": "Guarany",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-23",
+   "mandante": "Galícia",
+   "placar": "0-4",
+   "visitante": "Bahia",
+   "nota": "[Agnaldo (2), Djair (contra), Hamilton]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-30",
+   "mandante": "CF Ypiranga",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": "[Enaldo (2) | Roberto]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-14",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-21",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": "[Vicente]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-28",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-28",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "nota": "[Vicente]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-11-04",
+   "mandante": "Galícia",
+   "placar": "2-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-11-04",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "Vitória",
+   "nota": "[Florisvaldo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-02-03",
+   "mandante": "Vitória",
+   "placar": "0-1",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-11-25",
+   "mandante": "Bahia",
+   "placar": "1-1",
+   "visitante": "Guarany",
+   "nota": "[Florisvaldo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-11-28",
+   "mandante": "Vitória",
+   "placar": "3-1",
+   "visitante": "São Cristóvão",
+   "nota": "[Fontoura (2), Roberto]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-12-01",
+   "mandante": "Galícia",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-12-12",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Guarany",
+   "nota": "[Roberto Rebouças]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-12-30",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Bahia",
+   "nota": "[Florisvaldo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-13",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Leônico",
+   "nota": "[Durvalino]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-20",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "nota": "[Durvalino]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-27",
+   "mandante": "Bahia",
+   "placar": "5-0",
+   "visitante": "São Cristóvão",
+   "nota": "[Hamilton (2), Vadu, Nilsinho, Vermelho]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-31",
+   "mandante": "São Cristóvão",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-10",
+   "mandante": "Leônico",
+   "placar": "1-3",
+   "visitante": "Bahia",
+   "nota": "[Biriba (2), Mário]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-17",
+   "mandante": "Vitória",
+   "placar": "1-0",
+   "visitante": "CF Ypiranga",
+   "nota": "[Léo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-03",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "Leônico",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-03",
+   "mandante": "Bahia",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "nota": "[Hamilton (2), Biriba]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-10",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Fluminense",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-10",
+   "mandante": "Bahia",
+   "placar": "3-1",
+   "visitante": "Galícia",
+   "nota": "[Mário, Vadu, Nilsinho | Lai]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-13",
+   "mandante": "Fluminense",
+   "placar": "2-1",
+   "visitante": "CF Ypiranga",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-17",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Guarany",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-17",
+   "mandante": "Bahia",
+   "placar": "1-0",
+   "visitante": "CF Ypiranga",
+   "nota": "[Vadu]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-24",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Galícia",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-31",
+   "mandante": "Bahia",
+   "placar": "2-1",
+   "visitante": "Vitória",
+   "nota": "[Hamilton, Nilsinho | Touro]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-04-07",
+   "mandante": "Vitória",
+   "placar": "3-0",
+   "visitante": "Fluminense",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=4378FB34D9D2A583F74644010C7D0ED5&lang=pt-br"
+}

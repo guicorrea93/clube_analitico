@@ -8868,8 +8868,24 @@
    "bra-ba-1"
   ]
  },
+ "rs-ba1-antarctica": {
+  "clube": "Antárctica-BA",
+  "uf": "BA",
+  "cidade": null,
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
  "rs-ba1-atlanta": {
   "clube": "Atlanta-BA",
+  "uf": "BA",
+  "cidade": null,
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
+ "rs-ba1-auto-bahia": {
+  "clube": "Auto Bahia",
   "uf": "BA",
   "cidade": null,
   "competicoes": [
@@ -8908,6 +8924,14 @@
    "bra-ba-1"
   ]
  },
+ "rs-ba1-democrata": {
+  "clube": "Democrata",
+  "uf": "BA",
+  "cidade": null,
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
  "rs-ba1-energia-circular": {
   "clube": "Energia Circular",
   "uf": "BA",
@@ -8920,6 +8944,14 @@
   "clube": "Estrela de Março",
   "uf": "BA",
   "cidade": "Salvador",
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
+ "rs-ba1-feira-ec": {
+  "clube": "Feira EC",
+  "uf": "BA",
+  "cidade": null,
   "competicoes": [
    "bra-ba-1"
   ]
@@ -8972,6 +9004,14 @@
    "bra-ba-1"
   ]
  },
+ "rs-ba1-ilheus-fr": {
+  "clube": "Ilhéus FR",
+  "uf": "BA",
+  "cidade": null,
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
  "rs-ba1-itapagipe": {
   "clube": "Itapagipe",
   "uf": "BA",
@@ -8984,6 +9024,14 @@
   "clube": "Leônico-BA",
   "uf": "BA",
   "cidade": "Salvador",
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
+ "rs-ba1-monte-libano": {
+  "clube": "Monte Líbano",
+  "uf": "BA",
+  "cidade": null,
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9028,6 +9076,14 @@
    "bra-ba-1"
   ]
  },
+ "rs-ba1-royal": {
+  "clube": "Royal",
+  "uf": "BA",
+  "cidade": null,
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
  "rs-ba1-santa-cruz": {
   "clube": "Santa Cruz-BA",
   "uf": "BA",
@@ -9048,6 +9104,14 @@
   "clube": "São Cristóvão-BA",
   "uf": "BA",
   "cidade": "Salvador",
+  "competicoes": [
+   "bra-ba-1"
+  ]
+ },
+ "rs-ba1-sao-cristovao-auto": {
+  "clube": "São Cristóvão Auto",
+  "uf": "BA",
+  "cidade": null,
   "competicoes": [
    "bra-ba-1"
   ]
@@ -9644,6 +9708,14 @@
    "bra-go-1"
   ]
  },
+ "rs-go1-itapuranga": {
+  "clube": "Itapuranga",
+  "uf": "GO",
+  "cidade": null,
+  "competicoes": [
+   "bra-go-1"
+  ]
+ },
  "rs-go1-minacu": {
   "clube": "Minaçu",
   "uf": "GO",
@@ -9752,6 +9824,14 @@
   "clube": "União-GO",
   "uf": "GO",
   "cidade": "Goiânia",
+  "competicoes": [
+   "bra-go-1"
+  ]
+ },
+ "rs-go1-uruacu": {
+  "clube": "Uruaçu",
+  "uf": "GO",
+  "cidade": null,
   "competicoes": [
    "bra-go-1"
   ]
@@ -12285,6 +12365,14 @@
    "bra-rj-1"
   ]
  },
+ "rs-sc1-14-de-julho": {
+  "clube": "14 de Julho-SC",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-acarai": {
   "clube": "Acaraí",
   "uf": "SC",
@@ -12317,6 +12405,14 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-alvorada": {
+  "clube": "Alvorada-SC",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-america": {
   "clube": "América-SC",
   "uf": "SC",
@@ -12345,6 +12441,14 @@
   "clube": "Atlético-SC",
   "uf": "SC",
   "cidade": "São Francisco do Sul",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-atletico-c": {
+  "clube": "Atlético (C)",
+  "uf": "SC",
+  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12409,6 +12513,14 @@
   "clube": "Botafogo-SC",
   "uf": "SC",
   "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-botafogo-canoinhas": {
+  "clube": "Botafogo (Canoinhas)",
+  "uf": "SC",
+  "cidade": "Canoinhas",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12517,6 +12629,14 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-estrella": {
+  "clube": "Estrella",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-externato": {
   "clube": "Externato",
   "uf": "SC",
@@ -12565,10 +12685,26 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-gremio-cacadorense": {
+  "clube": "Grêmio Caçadorense",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-guarani-blu": {
   "clube": "Guarani/BLU",
   "uf": "SC",
   "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-guarani-blumenau": {
+  "clube": "Guarani (Blumenau)",
+  "uf": "SC",
+  "cidade": "Blumenau",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12581,10 +12717,34 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-guarani-lages": {
+  "clube": "Guarani (Lages)",
+  "uf": "SC",
+  "cidade": "Lages",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-guarani-sao-miguel-do-oeste": {
+  "clube": "Guarani (São Miguel do Oeste)",
+  "uf": "SC",
+  "cidade": "São Miguel do Oeste",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-guarany": {
   "clube": "Guarany-SC",
   "uf": "SC",
   "cidade": "Florianópolis",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-guarany-xaxim": {
+  "clube": "Guarany (Xaxim)",
+  "uf": "SC",
+  "cidade": "Xaxim",
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12693,10 +12853,26 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-mafra": {
+  "clube": "Mafra",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-metropol": {
   "clube": "Metropol",
   "uf": "SC",
   "cidade": "Criciúma",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-minerasil": {
+  "clube": "Minerasil",
+  "uf": "SC",
+  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12721,6 +12897,14 @@
   "clube": "Olímpico-SC",
   "uf": "SC",
   "cidade": "Blumenau",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-olinkraft": {
+  "clube": "Olinkraft",
+  "uf": "SC",
+  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]
@@ -12877,6 +13061,22 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-tamandare-porto-uniao": {
+  "clube": "Tamandaré (Porto União)",
+  "uf": "SC",
+  "cidade": "Porto União",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-torino": {
+  "clube": "Torino",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-trabalhista": {
   "clube": "Trabalhista",
   "uf": "SC",
@@ -12917,6 +13117,14 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-usati": {
+  "clube": "USATI",
+  "uf": "SC",
+  "cidade": null,
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-vasco": {
   "clube": "Vasco-SC",
   "uf": "SC",
@@ -12937,6 +13145,14 @@
   "clube": "Vasto Verde",
   "uf": "SC",
   "cidade": "Blumenau",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-videirense": {
+  "clube": "Videirense",
+  "uf": "SC",
+  "cidade": null,
   "competicoes": [
    "bra-sc-1"
   ]

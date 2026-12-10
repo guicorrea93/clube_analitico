@@ -1,0 +1,2420 @@
+{
+ "jogos_registrados": "301",
+ "jogos_com_resultado": "301",
+ "gols": "580",
+ "completude": "65.58",
+ "campeao": "Joinville",
+ "artilheiro": "Albeneir (Figueirense) 23 (24?) gols",
+ "observacoes": "Joinville campeão e Figueirense vice 1ª Fase: Copa Governador do Estado 2ª Fase: Taça Mané Garrincha 3ª Fase: Taça José Elias Giuliari",
+ "jogos": [
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-27",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Zeca | Maurício]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-27",
+   "mandante": "Figueirense",
+   "placar": "1-4",
+   "visitante": "Criciúma",
+   "nota": "[Dedê (contra) | Treze, Paulinho Cascavel (2), Marquinhos]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-27",
+   "mandante": "Internacional",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": "[Toninho Caju (2), Bim | Ademir, Nunes]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-27",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Marcos]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-27",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": "[Leleco (2)]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-31",
+   "mandante": "Blumenau EC",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[João Renato | Osni]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-03-31",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": "[Marcos]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-03",
+   "mandante": "Avaí",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Adauto, Bira Lopes, Passos | Ivã]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-03",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Osni]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-03",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-03",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Baio, Marcos]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-06",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Reginaldo, Ademir]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-10",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Toninho Caju]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-10",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Ademir]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-10",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-10",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Bugrão | Dario]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-10",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Da Silva, Mafezzolli | Bizú]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-13",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-17",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Daniel]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-17",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Osmari]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-17",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Leleco | Zeca]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-17",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Criciúma",
+   "nota": "[Dirceu, Silva]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-17",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Albeneir, Bugrão]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-20",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Baianinho | Ademir]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-24",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[João Paulo, Bugrão]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-24",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Silva]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-24",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-24",
+   "mandante": "Rio do Sul",
+   "placar": "5-0",
+   "visitante": "Chapecoense",
+   "nota": "[Branco (2), Jorge (2), Baianinho]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-24",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Leleco]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-24",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Reginaldo, Valdo, Ademir | Daniel]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-27",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Reginaldo, Adilço, Osni]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-27",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Edison]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-27",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Veiga]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-27",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Cidão, Bim]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-27",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Édson, Paulinho Cascavel | Flávio]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-04-27",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Nonda]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-01",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Osni]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-01",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Flávio, Adauto]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-01",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Renato (contra) | Balduíno]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-01",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Mafezzolli | Dario]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-01",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Baianinho, Branco | Eduardo]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-01",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Maurício | Janga]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-04",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": "[Adauto | Mafezzolli]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-04",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-04",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Antônio Carlos, Rubenval]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-04",
+   "mandante": "Carlos Renaux",
+   "placar": "1-3",
+   "visitante": "Criciúma",
+   "nota": "[Zeca | Édson, Nivaldo (contra), Paulinho Cascavel]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-05",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Reginaldo]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-07",
+   "mandante": "Figueirense",
+   "placar": "4-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Albeneir, Balduíno, Larri, Edison | Zeca]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-08",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Reginaldo]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-08",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-08",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Blumenau EC",
+   "nota": "[Valdir Lima | Osni, Antônio Carlos]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-08",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Baio]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-08",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Queca | Paulinho Cascavel]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-13",
+   "mandante": "Blumenau EC",
+   "placar": "3-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Pitico, Antônio Carlos (2)]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-15",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Cláudio Radar]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-15",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Wilsinho, Adãozinho]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-15",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Mikimba]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-15",
+   "mandante": "Figueirense",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": "[Maurício]"
+  },
+  {
+   "fase": "1ª Fase - 1ª Etapa",
+   "data": "1983-05-15",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-18",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Antoninho]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-18",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Zé Carlos, Passos (2), Maurício]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-18",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-18",
+   "mandante": "Joaçaba EC",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Toninho, Treze]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-19",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Figueirense",
+   "nota": "[Marcos Batista, Branco]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-19",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Nestor | Zeca, Alencar]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-22",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": "[João Paulo, Adilço | Osni]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-22",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-22",
+   "mandante": "Rio do Sul",
+   "placar": "1-3",
+   "visitante": "Avaí",
+   "nota": "[Marcos Batista | Bizú, Bira Lopes, Passos]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-22",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Criciúma",
+   "nota": "[Dandão, Ciro, Tequinha | Nei, Edison]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-22",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": "[Nestor, Cláudio Radar]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-22",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-25",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-25",
+   "mandante": "Blumenau EC",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Antônio Carlos, Osmari | Oliveira]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-25",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Rio do Sul",
+   "nota": "[Antoninho | Sérgio Luís, Jorge]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-25",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Nonda]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-25",
+   "mandante": "Internacional",
+   "placar": "4-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Zé Melo, Nestor (2), Cidão | Jorge]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-26",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Paysandu",
+   "nota": "[Edmílson | Marcos, Silva]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-29",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Balduíno, Vanusa | Nardela]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Fagundes]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-29",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Geraldo | Pitico]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-29",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Otávio]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-29",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Paysandu",
+   "nota": "[Queca]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-05-29",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-01",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Rio do Sul",
+   "nota": "[João Renato, João Paulo, Nardela | Branco (2)]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-01",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": "[Bizú, Maurício | Mundinho, Edison]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-01",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Marcos]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-01",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Eliseu]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-02",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": "[Ciro | Nestor, Vacaria]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-02",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Zeca, Júlio César | Treze]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-05",
+   "mandante": "Blumenau EC",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[João Paulo, Sidnei]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-05",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Gilberto]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-05",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[Almir, Anderson | Bugrão]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-05",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Nestor]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-05",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Carlos Alberto]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-05",
+   "mandante": "Carlos Renaux",
+   "placar": "3-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Zeca (2), Alencar]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-08",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[João Carlos, Jorge Silva]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-08",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Bugrão (2), Edison | Pitico]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-08",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Nivaldo | Linha]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-08",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Aílton | Nestor]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-09",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-09",
+   "mandante": "Rio do Sul",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Jorge | Antoninho]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-12",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[João Paulo]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-12",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Gilberto]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-12",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Pitico, Toninho]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-12",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Toninho Vanusa]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-12",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Wilsinho]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-16",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Fagundes]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-16",
+   "mandante": "Blumenau EC",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": "[Osmari (2), Antônio Carlos | Flávio, Amarildo]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-16",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Albeneir, Edison]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-16",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Almir | Bráulio]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-16",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Nei]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-19",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[João Paulo 40]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-19",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-19",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Antoninho | Antônio Carlos]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-19",
+   "mandante": "Carlos Renaux",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": "[Alencar (2) | Marcos, Claudinho]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-19",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Chapecoense",
+   "nota": "[Nestor (2), Bim, Bugre | Adãozinho, Wilsinho]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-21",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": "[Toninho Caju]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-21",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[Larry | Ciro, Tequinha]"
+  },
+  {
+   "fase": "1ª Fase - 2ª Etapa",
+   "data": "1983-06-24",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Joaçaba EC",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1983-06-22",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1983-06-24",
+   "mandante": "Internacional",
+   "placar": "2-3",
+   "visitante": "Avaí",
+   "nota": "[Vacaria, Toninho Caju | Passos (2), Bizú]"
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1983-06-26",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": "[João Paulo, João Renato, Ademir]"
+  },
+  {
+   "fase": "1ª Fase - Semifinal",
+   "data": "1983-06-27",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1983-06-30",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Nardela | Passos]"
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1983-07-03",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Gilberto | João Renato]"
+  },
+  {
+   "fase": "1ª Fase - Final",
+   "data": "1983-07-06",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Gilberto]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-07-31",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Pintinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-07-31",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Bizú]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-07-31",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-07-31",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Almir]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-07-31",
+   "mandante": "Paysandu",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Toninho Silva, Narciso | Carlos Alberto]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-07-31",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Celso Alonso]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-03",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Rogério]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-03",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-03",
+   "mandante": "Joaçaba EC",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": "[Tinga, Itamar | Marcos]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-03",
+   "mandante": "Internacional",
+   "placar": "4-2",
+   "visitante": "Avaí",
+   "nota": "[Vacaria (2), Nestor, Toninho Caju | Gilberto, Flávio]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-04",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Reginaldo]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-04",
+   "mandante": "Carlos Renaux",
+   "placar": "1-3",
+   "visitante": "Criciúma",
+   "nota": "[Toninho, Barbieri, Rogério]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-07",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-07",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Luizinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-07",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Vanusa, Bugrão]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-07",
+   "mandante": "Internacional",
+   "placar": "5-1",
+   "visitante": "Joaçaba EC",
+   "nota": "[Nestor (5) | Tinga]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-07",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Bizú | Nilton]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-07",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Nardela, João Paulo]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-10",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-10",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Antoninho, Almir | Branco]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-10",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Wilsinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-10",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": "[Nei | Ciro, Elpídio]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-11",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Nardela]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-11",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-14",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-14",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Branco]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-14",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-14",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-14",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Silva, Passos]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-14",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Nei]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-18",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Avaí",
+   "nota": "[Palmito (2) 40, 82p]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-18",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-18",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Linha 02c, Itá 60 | Luizinho 75]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-18",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-18",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Albeneir 54]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-18",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Toninho 26c, Barbieri 78 | Jair 41]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-21",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Edison]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-21",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Flávio, Passos]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-21",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-21",
+   "mandante": "Joaçaba EC",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[César]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-21",
+   "mandante": "Rio do Sul",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": "[Branco, Marcos Batista | Wilsinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-21",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Pedro Paulo | Treze]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-25",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Rogério, Adilço (contra) | Ricardo]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-25",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Carlos Alberto, Pitico]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-25",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Mikimba]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-25",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-25",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Elpídio]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-25",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-28",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-28",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Silva]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-28",
+   "mandante": "Internacional",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": "[Eduardo, Vacaria, Toninho Caju | Nonda, Serrano]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-28",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-28",
+   "mandante": "Rio do Sul",
+   "placar": "0-3",
+   "visitante": "Avaí",
+   "nota": "[Amarildo, Bizú, Osmarzinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-28",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-31",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Bizú | Rogério]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-31",
+   "mandante": "Carlos Renaux",
+   "placar": "4-1",
+   "visitante": "Figueirense",
+   "nota": "[Zeca (2), Borges, Valmor | Vanusa]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-31",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Itá]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-31",
+   "mandante": "Blumenau EC",
+   "placar": "4-1",
+   "visitante": "Internacional",
+   "nota": "[Antônio Augusto, Pintinho, Edson Magalhães, Osmari | Valdir Lima]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-31",
+   "mandante": "Rio do Sul",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Marcos Batista]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-08-31",
+   "mandante": "Criciúma",
+   "placar": "3-1",
+   "visitante": "Joinville",
+   "nota": "[Treze, Moisés, Nei | Aerton]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-09-04",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Chapecoense",
+   "nota": "[Wilsinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-09-04",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Criciúma",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-09-04",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-09-04",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Rio do Sul",
+   "nota": "[Otávio | Branco, Savinho]"
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-09-04",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Blumenau EC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1ª Etapa",
+   "data": "1983-09-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-07",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Wagner | Bizú]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-07",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Zé Melo | Bruno]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-07",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Barbieri | Osmari]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-07",
+   "mandante": "Chapecoense",
+   "placar": "0-2",
+   "visitante": "Marcílio Dias",
+   "nota": "[Linha (contra), Mário Jorge]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-11",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Bizú | Jorge Silva]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-11",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "Internacional",
+   "nota": "[Albeneir (2), Vanusa]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-11",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Blumenau EC",
+   "nota": "[Nevio, Nei | Evans]"
+  },
+  {
+   "fase": "2° Fase - Quartas de Final",
+   "data": "1983-09-11",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": "[Rogério, Veiga, Antoninho | César (contra)]"
+  },
+  {
+   "fase": "2° Fase - Semifinal",
+   "data": "1983-09-15",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Carlos Roberto, Albeneir]"
+  },
+  {
+   "fase": "2° Fase - Semifinal",
+   "data": "1983-09-15",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "2° Fase - Semifinal",
+   "data": "1983-09-18",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": "[Albeneir | Décio Antônio, Passos]"
+  },
+  {
+   "fase": "2° Fase - Semifinal",
+   "data": "1983-09-18",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": "[Antoninho, Rogério, Jorge | Moisés]"
+  },
+  {
+   "fase": "2° Fase - Final",
+   "data": "1983-09-21",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2° Fase - Final",
+   "data": "1983-09-25",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[William]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-09-29",
+   "mandante": "Rio do Sul",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": "[Wilson, João Paulo]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-09-29",
+   "mandante": "Criciúma",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Larry, Nei | Sebinho]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-09-29",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Anselmo]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-09-29",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Dunga]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-09-29",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": "[Flávio, Amarildo | Calada (2)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-02",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Zé Augusto, Ademir]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-02",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Mundinho, Albeneir]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-02",
+   "mandante": "Carlos Renaux",
+   "placar": "2-2",
+   "visitante": "Avaí",
+   "nota": "[Zeca, Alencar | Britinho, Flávio]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-02",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Nei (2)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-02",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Paysandu",
+   "nota": "[Calada, Paulinho | César]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-02",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Rio do Sul",
+   "nota": "[Branco]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-04",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Osmari]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-04",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-05",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Joinville",
+   "nota": "[Bugre (2)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-05",
+   "mandante": "Rio do Sul",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Branco (2)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-05",
+   "mandante": "Avaí",
+   "placar": "3-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Aílton (contra), Bizú, Passos]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-05",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Linha, Moacir Cascavel | Rubens Galaxie]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-06",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Osmari]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-09",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": "[Sebinho, Ricardo Reis, Zeca | Elpídio]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-09",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Eliseu (contra), Antônio Augusto (contra)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-09",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Hamilton (2), Albeneir, Nelson (contra)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-09",
+   "mandante": "Joaçaba EC",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Jorginho | Gaúcho]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-09",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-09",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[João Carlos]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-12",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": "[Último jogo do Estádio Adolpho Konder que foi demolido]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-12",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-12",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Calada, Bugre]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-12",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-12",
+   "mandante": "Rio do Sul",
+   "placar": "0-1",
+   "visitante": "Criciúma",
+   "nota": "[Larry]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-12",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Ribamar]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-16",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Palmito]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-16",
+   "mandante": "Carlos Renaux",
+   "placar": "3-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Ricardo Reis, Alencar (2)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-16",
+   "mandante": "Marcílio Dias",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": "[Antoninho (2), Veiga (2) | Milton]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-16",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Internacional",
+   "nota": "[Albeneir, William | Zé Melo]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-16",
+   "mandante": "Chapecoense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Linha, Elpídio | Passos]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-16",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Manoel]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-19",
+   "mandante": "Joinville",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Adilço, Léo]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-19",
+   "mandante": "Joaçaba EC",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Aílton (contra)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-19",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": "[Bizú | Bugrão]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-19",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Criciúma",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-19",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Cosme (contra)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-19",
+   "mandante": "Rio do Sul",
+   "placar": "3-4",
+   "visitante": "Blumenau EC",
+   "nota": "[Branco (2), Baianinho | Ribamar (3), Pitico]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-23",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-23",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Valmor]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-23",
+   "mandante": "Marcílio Dias",
+   "placar": "4-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Zé Roberto, Almir, Tarso, Rogério]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-23",
+   "mandante": "Blumenau EC",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-23",
+   "mandante": "Criciúma",
+   "placar": "1-2",
+   "visitante": "Paysandu",
+   "nota": "[Barbieri | Dunga, Mafezzolli]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-23",
+   "mandante": "Chapecoense",
+   "placar": "6-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Anselmo, Linha (2), Elpídio, Serrano, Adãozinho]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-26",
+   "mandante": "Joinville",
+   "placar": "0-2",
+   "visitante": "Criciúma",
+   "nota": "[Nei, Toninho]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-26",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[William | Hamilton (contra)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-26",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": "[Antoninho, Rogério, Leleco | Bizú]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-26",
+   "mandante": "Joaçaba EC",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-26",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Zé Melo (2)]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-26",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Rio do Sul",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-30",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": "[Alencar | Wilson, Zé Augusto]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-30",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Veiga]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-30",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Rio do Sul",
+   "nota": "[Silva]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-30",
+   "mandante": "Criciúma",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Luís Freire, Manoel]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-30",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Ciro]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-10-30",
+   "mandante": "Blumenau EC",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": "[Antônio Augusto]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-11-03",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": "[Adãozinho | Wilson]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-11-03",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-11-03",
+   "mandante": "Criciúma",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-11-03",
+   "mandante": "Rio do Sul",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": "[Branco | Calada, Vacaria]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-11-03",
+   "mandante": "Blumenau EC",
+   "placar": "2-0",
+   "visitante": "Joaçaba EC",
+   "nota": "[Evans, Osmari]"
+  },
+  {
+   "fase": "3ª Fase - 1ª Etapa",
+   "data": "1983-11-05",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Borges]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-05",
+   "mandante": "Avaí",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Décio Antônio (2) | Barbieri]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-06",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Blumenau EC",
+   "nota": "[Albeneir (2)]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-07",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Elpídio, Ciro, Linha]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-07",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Wagner]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-10",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Carlinhos, Wilson, Nardela | Fagundes]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-10",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Barbieri]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-10",
+   "mandante": "Blumenau EC",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Albeneir]"
+  },
+  {
+   "fase": "3ª Fase - Quartas de Final",
+   "data": "1983-11-10",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1983-11-13",
+   "mandante": "Criciúma",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1983-11-13",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1983-11-16",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Nardela | Dedê]"
+  },
+  {
+   "fase": "3ª Fase - Semifinal",
+   "data": "1983-11-16",
+   "mandante": "Figueirense",
+   "placar": "4-1",
+   "visitante": "Chapecoense",
+   "nota": "[Mica, Albeneir (2), Bugrão | Elpídio]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1983-11-20",
+   "mandante": "Joinville",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": "[João Carlos, Wagner | Albeneir]"
+  },
+  {
+   "fase": "3ª Fase - Final",
+   "data": "1983-11-23",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": "[Pro 0-0] [Pen 0-3] [Albeneir, Balduíno | Nardela]"
+  },
+  {
+   "fase": "Decisão 4ª Vaga",
+   "data": "1983-11-30",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Luís Freire]"
+  },
+  {
+   "fase": "Decisão 4ª Vaga",
+   "data": "1983-12-03",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Criciúma",
+   "nota": "[Wilsinho | Nei]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-04",
+   "mandante": "Joinville",
+   "placar": "3-2",
+   "visitante": "Avaí",
+   "nota": "[Nardela, Léo, João Carlos | Silva, Bizú]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-04",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Criciúma",
+   "nota": "[Albeneir (2) | Barbieri]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-08",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Moisés]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-08",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Oliveira]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-11",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Zé Augusto]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-11",
+   "mandante": "Criciúma",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Marquinhos]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-13",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Criciúma",
+   "nota": "[Zé Augusto, Palmito, Nardela | Barbieri]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-13",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Avaí",
+   "nota": "[Bugrão, Hamilton | Bizú]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-15",
+   "mandante": "Avaí",
+   "placar": "2-4",
+   "visitante": "Joinville",
+   "nota": "[Décio Antônio (2) | João Carlos (2), Wagner, Ademir]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-15",
+   "mandante": "Criciúma",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Tadeu]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-18",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Criciúma",
+   "nota": "[Assis, Bizú (2), Décio Antônio]"
+  },
+  {
+   "fase": "Quadrangular Decisivo",
+   "data": "1983-12-18",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=9A50BA59851715BD794F826930C735D0&lang=pt-br"
+}

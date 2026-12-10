@@ -1,0 +1,1692 @@
+{
+ "jogos_registrados": "210",
+ "jogos_com_resultado": "208",
+ "gols": "419",
+ "completude": "56.88",
+ "campeao": "Joinville Foto do Campeão",
+ "artilheiro": "Fontan (Joinville) e Tonho (Joinville) 14 gols",
+ "observacoes": "Joinville campeão e Juventus vice-campeão",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-03",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-03",
+   "mandante": "Ferroviário",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Carlos Renaux",
+   "placar": "5-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Juventus(RS)",
+   "placar": "2-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-04",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Guarani(SMO)",
+   "placar": "2-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "ECR Palmitos",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": "[Internacional ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-08",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-11",
+   "mandante": "Juventus(RS)",
+   "placar": "2-1",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-12",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "ECR Palmitos",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Não houve decisão pelo TJD]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "Paysandu",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "Juventus",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-14",
+   "mandante": "Chapecoense",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Juventus(RS)",
+   "placar": "3-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Carlos Renaux",
+   "placar": "3-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Joinville",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-18",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "ECR Palmitos",
+   "placar": "2-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-21",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "ECR Palmitos",
+   "placar": "3-3",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-25",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-28",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-28",
+   "mandante": "Chapecoense",
+   "placar": "3-2",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-28",
+   "mandante": "Ferroviário",
+   "placar": "1-2",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-28",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-29",
+   "mandante": "Figueirense",
+   "placar": "3-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-29",
+   "mandante": "Marcílio Dias",
+   "placar": "1-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-04-29",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Joinville",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "ECR Palmitos",
+   "placar": "3-0",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-02",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Paysandu",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Juventus",
+   "placar": "2-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-05",
+   "mandante": "Internacional",
+   "placar": "2-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Juventus",
+   "placar": "0-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "ECR Palmitos",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-09",
+   "mandante": "Joinville",
+   "placar": "8-0",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-12",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-12",
+   "mandante": "Joinville",
+   "placar": "4-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-12",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-4",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-12",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-12",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-12",
+   "mandante": "Paysandu",
+   "placar": "4-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Ferroviário",
+   "placar": "4-1",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "ECR Palmitos",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": "[Palmeiras utilizou o jogador Reinaldo de forma irregular] [Internacional ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Marcílio Dias",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-16",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-19",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "Figueirense",
+   "placar": "4-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "ECR Palmitos",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-22",
+   "mandante": "Juventus",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Carlos Renaux",
+   "placar": "3-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Juventus(RS)",
+   "placar": "3-2",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Ferroviário",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-26",
+   "mandante": "Joinville",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Marcílio Dias",
+   "placar": "3-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "ECR Palmitos",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Paysandu",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-05-30",
+   "mandante": "Juventus",
+   "placar": "3-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-02",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-02",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-02",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-02",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-03",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-03",
+   "mandante": "Joinville",
+   "placar": "0-1",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-03",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Figueirense",
+   "placar": "5-0",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Juventus",
+   "placar": "0-4",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Paysandu",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "ECR Palmitos",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-06",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Joinville",
+   "nota": "[Joinville ganhou os pontos da partida]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-09",
+   "mandante": "Juventus(RS)",
+   "placar": "3-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-09",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-09",
+   "mandante": "Guarani(SMO)",
+   "placar": "3-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-09",
+   "mandante": "Marcílio Dias",
+   "placar": "5-1",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-10",
+   "mandante": "Avaí",
+   "placar": "2-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-10",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Figueirense",
+   "placar": "1-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Carlos Renaux",
+   "placar": "1-1",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Juventus",
+   "placar": "3-4",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-13",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Juventus",
+   "placar": "1-0",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Joinville",
+   "placar": "3-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "ECR Palmitos",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Juventus(RS)",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-16",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Avaí",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Marcílio Dias",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Carlos Renaux",
+   "placar": "1-2",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Guarani(SMO)",
+   "placar": "2-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Juventus",
+   "placar": "2-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-20",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Ferroviário",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-23",
+   "mandante": "ECR Palmitos",
+   "placar": "1-2",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Paysandu",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Ferroviário",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Juventus(RS)",
+   "placar": "4-2",
+   "visitante": "Juventus",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-27",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Figueirense",
+   "placar": "1-0",
+   "visitante": "Paysandu",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "ECR Palmitos",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Juventus",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-06-30",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Chapecoense",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Paysandu",
+   "placar": "1-0",
+   "visitante": "ECR Palmitos",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Juventus",
+   "placar": "1-2",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Joinville",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-04",
+   "mandante": "Guarani(SMO)",
+   "placar": "2-0",
+   "visitante": "Ferroviário",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1976-07-08",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-25",
+   "mandante": "Palmeiras",
+   "placar": "0-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-28",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-28",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-07-29",
+   "mandante": "Juventus(RS)",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-01",
+   "mandante": "Internacional",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-01",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-01",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-01",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-04",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-08",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-08",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-08",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Joinville",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-08",
+   "mandante": "Carlos Renaux",
+   "placar": "0-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-11",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-11",
+   "mandante": "Figueirense",
+   "placar": "2-1",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-11",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-11",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-15",
+   "mandante": "Avaí",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-15",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-15",
+   "mandante": "Juventus(RS)",
+   "placar": "2-2",
+   "visitante": "Carlos Renaux",
+   "nota": "[Carlos Renaux atuou com o atleta Paulo Sérgio de forma irregular] [Juventus(RS) ganhou os pontos da partida]"
+  },
+  {
+   "fase": "2ª Fase",
+   "data": "1976-08-15",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1976-08-19",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Cancelado] [Fontan 54]"
+  },
+  {
+   "fase": "Final",
+   "data": "1976-08-22",
+   "mandante": "Figueirense",
+   "placar": "0-0",
+   "visitante": "Joinville",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Final",
+   "data": "1976-10-03",
+   "mandante": "Juventus(RS)",
+   "placar": "0-1",
+   "visitante": "Joinville",
+   "nota": "[Linha 88]"
+  },
+  {
+   "fase": "Final",
+   "data": "1976-10-10",
+   "mandante": "Joinville",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1177C10EEDCDF7CC3B2C8E843B5AF107&lang=pt-br"
+}

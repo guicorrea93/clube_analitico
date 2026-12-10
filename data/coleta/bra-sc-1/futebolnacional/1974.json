@@ -1,0 +1,772 @@
+{
+ "jogos_registrados": "95",
+ "jogos_com_resultado": "95",
+ "gols": "207",
+ "completude": "72.49",
+ "campeao": "Figueirense",
+ "artilheiro": "Marcos Cavalo (Figueirense) 13 gols",
+ "observacoes": "Pesquisa: Jair Aguiar Luchtenberg, Lisandro Pavan, Gerson Rodrigues Fonte: Livro \"85 Anos de Bola - A Memória do Futebol Catarinense\" de Maury Dal Grande Borges, Revista Placar, Jornal \"O Estado\"",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-08",
+   "mandante": "Carlos Renaux",
+   "placar": "0-3",
+   "visitante": "Avaí",
+   "nota": "[Paulo Roberto 21, Veneza 70, Juty 89]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-08",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": "[Vado, Beto | Chiquinho]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-08",
+   "mandante": "Juventus(RS)",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": "[Toninho 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-08",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": "[Jorge Parraga 05]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-08",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-4",
+   "visitante": "Caxias",
+   "nota": "[Flávio | Dirmael (3), Romualdo]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-08",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Marcos Cavalo (2)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-15",
+   "mandante": "Próspera",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-15",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Toninho 07]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-15",
+   "mandante": "Marcílio Dias",
+   "placar": "0-1",
+   "visitante": "Carlos Renaux",
+   "nota": "[Portela 62]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-15",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-15",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-15",
+   "mandante": "América",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Tonho 85]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-22",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Gomes 62, Vado 70]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-22",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Juventus(RS)",
+   "nota": "[João Carlos 75c]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-22",
+   "mandante": "Chapecoense",
+   "placar": "3-0",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Beiço 05f, Tadeu 26, Alberi 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-22",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "América",
+   "nota": "[Alberto 88 (contra)] [Revista Placar dá o gol para Linha]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-22",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Avaí",
+   "nota": "[Lourival 50p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-22",
+   "mandante": "Figueirense",
+   "placar": "5-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Luís Éverton (2) 42, 50, Jaci 44, Moacir (2) 60, 83]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-29",
+   "mandante": "Avaí",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Marcos Cavalo 90]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-29",
+   "mandante": "Carlos Renaux",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": "[Juquinha 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-29",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-29",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": "[Volmir 41 | Linha 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-29",
+   "mandante": "Guarani(SMO)",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-09-29",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "nota": "[Toninho 44 | Fontan 25]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-06",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Adãozinho 33 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-06",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-2",
+   "visitante": "América",
+   "nota": "[Agenor 69 | Ademir 17, Pedrinho 76]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-06",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-06",
+   "mandante": "Carlos Renaux",
+   "placar": "2-1",
+   "visitante": "Próspera",
+   "nota": "[Reni 09, Portela 44 | Nelson Laranja 82]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-06",
+   "mandante": "Avaí",
+   "placar": "5-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Zenon (2) 05, 71, Juty (2) 48, 82, Paulo Roberto 89 | Rubinho 13]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-06",
+   "mandante": "Juventus(RS)",
+   "placar": "2-2",
+   "visitante": "Chapecoense",
+   "nota": "[Bento (2) 26, 61 | Valdeci 46'30, Valadares 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-13",
+   "mandante": "Marcílio Dias",
+   "placar": "1-2",
+   "visitante": "Figueirense",
+   "nota": "[Sérgio Mafra 70 | Marcos Cavalo 30, Caco 42]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-13",
+   "mandante": "Próspera",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "nota": "[Nelson Laranja (2) 16, 30 | Sérgio 71]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-13",
+   "mandante": "Avaí",
+   "placar": "4-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Lourival (2) 35, 41, Sabará 64, Zenon 73]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-13",
+   "mandante": "América",
+   "placar": "4-2",
+   "visitante": "Juventus(RS)",
+   "nota": "[Chico Samara 25, Jairizinho (2) 1T, 89c, Jorge Concelier 76 | Valdarares (2) 15, 78]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-13",
+   "mandante": "Chapecoense",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Volmir 36]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-17",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Guarani(SMO)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-20",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Avaí",
+   "nota": "[Ademar 15]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-20",
+   "mandante": "Carlos Renaux",
+   "placar": "1-3",
+   "visitante": "Marcílio Dias",
+   "nota": "[Édson 71 | França 22, Milton (2) 85, 88]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-20",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-20",
+   "mandante": "Juventus(RS)",
+   "placar": "1-1",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Bráulio 74 | Tião 66]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-20",
+   "mandante": "Internacional",
+   "placar": "3-1",
+   "visitante": "América",
+   "nota": "[Parraga (2) 49, 85, Ademir 52 | Tonho 03]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-20",
+   "mandante": "Figueirense",
+   "placar": "4-0",
+   "visitante": "Próspera",
+   "nota": "[Moacir 51, Marcos Cavalo 63, Zé Carlos (2) 74, 87]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-27",
+   "mandante": "Carlos Renaux",
+   "placar": "0-1",
+   "visitante": "Figueirense",
+   "nota": "[Marcos Cavalo 86]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-27",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Palmeiras",
+   "nota": "[Gomes 21, Ademir 50]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-27",
+   "mandante": "Juventus(RS)",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Tonho 30, Bráulio (2) 50, 65]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-27",
+   "mandante": "Guarani(SMO)",
+   "placar": "1-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-30",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "América",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-10-30",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "Próspera",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-03",
+   "mandante": "Próspera",
+   "placar": "0-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Rubens 52 (contra)]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-03",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Parraga 04, Gaspar 30, Zequinha 55]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-03",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Caco 61 | Vilela 35]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-03",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": "[Sérgio 2T]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-03",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Juventus(RS)",
+   "nota": "[Zé Carlos 59 | Vavá 84]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-06",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Chapecoense",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-10",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-10",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Guarani(SMO)",
+   "nota": "[Chico Samara 74, Lico p]"
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-10",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-10",
+   "mandante": "Chapecoense",
+   "placar": "0-0",
+   "visitante": "Juventus(RS)",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-10",
+   "mandante": "Próspera",
+   "placar": "1-0",
+   "visitante": "Carlos Renaux",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1974-11-10",
+   "mandante": "Marcílio Dias",
+   "placar": "0-2",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-24",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "nota": "[Marcos Cavalo 01, Jaci 35]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-24",
+   "mandante": "América",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-24",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-24",
+   "mandante": "Chapecoense",
+   "placar": "4-1",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-27",
+   "mandante": "América",
+   "placar": "3-1",
+   "visitante": "Internacional",
+   "nota": "[Jair (2) 60, 75, Paulo César 82 | Zequinha 02]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-27",
+   "mandante": "Avaí",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Toninho 52 | Xaxim 90]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-27",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Figueirense",
+   "nota": "[Sérgio 07, Toninho 36 | Moacir 33, Luís Éverton 50]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-11-27",
+   "mandante": "Marcílio Dias",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "nota": "[Miltinho 35, Nilton 93p | Romualdo 44]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-01",
+   "mandante": "Figueirense",
+   "placar": "3-1",
+   "visitante": "Avaí",
+   "nota": "[Jaci 14, Marcos Cavalo 20, Luís Éverton 55 | João Carlos 31]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-01",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "América",
+   "nota": "[Fontan (2) 12p, 79, Dirmael 41 | Chicão 85]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-01",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Chapecoense",
+   "nota": "[Gaspar 40, Parraga 79]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-01",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Sérgio 39, Vado 88]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-04",
+   "mandante": "Figueirense",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": "[Jorge Luís 85 | Luís Carlos 10]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-04",
+   "mandante": "Marcílio Dias",
+   "placar": "0-0",
+   "visitante": "Avaí",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-04",
+   "mandante": "Chapecoense",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "nota": "[Volmir (2) 48, 75]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-04",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "América",
+   "nota": "[Toninho 90+3 | Linha 37]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-08",
+   "mandante": "Caxias",
+   "placar": "0-2",
+   "visitante": "Figueirense",
+   "nota": "[Jaci 73, Marcos Cavalo 80]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-08",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "nota": "[Rubinho]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-08",
+   "mandante": "Avaí",
+   "placar": "1-0",
+   "visitante": "América",
+   "nota": "[Balduíno 79]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-08",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Chapecoense",
+   "nota": "[Ademar 85 | Xaxim 29]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-11",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Marcílio Dias",
+   "nota": "[Romualdo (2) 09, 51, Castor 62]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-11",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Palmeiras",
+   "nota": "[Marcos Cavalo (2) 55, 75]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-11",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Avaí",
+   "nota": "[Sidnei 03 | Pacasso 34]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-11",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "América",
+   "nota": "[Gaspar (2) 42, 54]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-15",
+   "mandante": "Marcílio Dias",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-15",
+   "mandante": "América",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-15",
+   "mandante": "Avaí",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-15",
+   "mandante": "Chapecoense",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "nota": ""
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-18",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Figueirense",
+   "nota": "[Luís Carlos 53]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-18",
+   "mandante": "Avaí",
+   "placar": "4-1",
+   "visitante": "Marcílio Dias",
+   "nota": "[Lourival (2) 37, 89, Orivaldo 75, Juty 80 | Nilton 18]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-18",
+   "mandante": "Caxias",
+   "placar": "3-2",
+   "visitante": "Chapecoense",
+   "nota": "[Romualdo (2) 06, 89, Fontan 12 | Sidnei 05, Volmir 60]"
+  },
+  {
+   "fase": "Octogonal Final",
+   "data": "1974-12-19",
+   "mandante": "América",
+   "placar": "3-2",
+   "visitante": "Palmeiras",
+   "nota": "[Chico Samara (2) 17, 88, Paulista 73 | Luís Lopes 26, Britinho 56]"
+  },
+  {
+   "fase": "Final",
+   "data": "1975-01-25",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Figueirense",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1975-01-30",
+   "mandante": "Figueirense",
+   "placar": "2-0",
+   "visitante": "Internacional",
+   "nota": "[Moacir 32, Marcos Cavalo 44]"
+  },
+  {
+   "fase": "Final",
+   "data": "1975-02-03",
+   "mandante": "Figueirense",
+   "placar": "4-2",
+   "visitante": "Internacional",
+   "nota": "[Sérgio Lopes 13, Marcos Cavalo 34, Luís Éverton (2) 49, 65 | Luís Carlos 16, Gaspar 32]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=AD45150E71AF03AD7C537143D8B3165E&lang=pt-br"
+}

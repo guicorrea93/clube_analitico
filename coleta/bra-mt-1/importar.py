@@ -1213,7 +1213,11 @@ SEM_VICE: dict[str, str] = {}
 # edição sem campeão (com os jogos; campeão e vice vazios em edicoes.csv): temporada -> motivo
 SEM_CAMPEAO: dict[str, str] = {"1944": "jogo Dom Bosco x Mixto abandonado pelo árbitro; ninguém foi proclamado campeão (RSSSF)"}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+_OPERARIO_VG = ("qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol "
+                "Nacional dá o EC Operário nos três e a página de 1995 já escreve \"EC Operário\"; fica a página de cada ano "
+                "(CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)")
 OBS_EDICAO: dict[str, list[str]] = {
+    "1994": [_OPERARIO_VG], "1995": [_OPERARIO_VG], "1997": [_OPERARIO_VG],
     "1944": ["o jogo Dom Bosco x Mixto (20/08) foi abandonado pelo árbitro e ninguém foi proclamado campeão (RSSSF); a "
              "Wikipédia diz \"Americano ou não concluído\""],
     "1945": ["vice pela tabela da RSSSF (Dom Bosco); a Wikipédia dá o Atlético, que não está na página"],
