@@ -388,3 +388,209 @@ Corrigidos no `gerar_dashboard_v2.py` (gerador e o JavaScript do painel). Não m
   D-10/SB-026 (Série B não oficiais) e as Séries A e B de 2026.
 - **Teste:** `futebol/testar_telas.py` em todas as abas das 100 competições; `revisao/tela/varredura.py` (saíram as 20
   linhas da Copa do Brasil) e `datas_repetidas.py` (de 248 para 224 linhas; as que restam são da coleta).
+
+## Resposta do agente 1 (08/12/2026): decisões já tomadas (D-03, D-12, D-08/SA-031, D-10)
+
+- **D-03 (ES-013, e o lado do painel de SP-028, AUT1-008, QC-009, CL-023, A2-025):** nome da época nas telas de uma
+  edição (Pódio, Classificação, Resumo, Participantes, Jogos, Duelo, Corrida, Artilharia), pelo campo `ep` de cada
+  edição. "Por clube", as contagens, o escudo e o link seguem com o nome atual. O nome vem só de uma entrada
+  `epoca:Nome:período` no `nomes_fonte` do `clubes.csv`; o contrato e os casos de cada coleta estão na seção 4 do
+  `avisos-do-painel.md`. Testado com três nomes temporários (tirados do banco depois); no ar, nenhum clube muda até as
+  coletas porem os seus.
+- **D-12 (SA-016):** Série A 1986 com os 80 clubes que a CBF conta (`historico/edicoes.py`): primeira fase com os grupos
+  A a H (363 jogos; Uberlândia x Ubiratan não foi disputado e fica fora; Mixto x Internacional-SP é W.O. 0-2), 681 jogos
+  na edição; posições 49 a 80 pela Wikipédia pt, conferidas com as tabelas da RSSSF (o Mixto tem 4 pontos, a RSSSF
+  escreve 5). Joinville x Sergipe 1x1, com o W.O. na observação. Criciúma com 26 jogos, como a Wikipédia en.
+  - Corrigido junto: a RSSSF escreve "Fluminense" num jogo do Fluminense de Feira (Goytacaz 2-1, grupo F); o leitor o
+    dava ao Fluminense do Rio.
+- **D-08 / SA-031:** Série A 1987 com o Módulo Amarelo inteiro (113 jogos: 1º turno, 2º turno, dois desempates,
+  semifinal e final de 11-11 nos pênaltis): 31 clubes e 241 jogos. Nenhuma fonte (RSSSF, Wikipédia pt, Bola n@ Área)
+  junta as duas tabelas; a classificação fica Sport e Guarani (1º e 2º, Final CBF), os 16 do Verde (3º a 18º) e os
+  outros 13 do Amarelo (19º a 31º) na ordem da tabela dele na Wikipédia pt. O América-RJ desistiu sem jogar e fica fora.
+  A nota da edição explica isso. **Escolha do agente 1, a confirmar pelo Guilherme.**
+- **D-10 (SB-026):** 1986 (Torneio Paralelo = grupos E a H) já está na Série A pela D-12; 1987 (Módulo Amarelo) está na
+  Série A pelo SA-031, e os Módulos Azul e Branco vão para a Série C (decisão de 24/11, `docs/coleta/pedidos.md`).
+  - **2000 entrou** (`serie_b/`): Série B 2000 não oficial = Módulo Amarelo da Copa João Havelange, lido do trecho
+    "Yellow Module" da página da Copa na RSSSF Brasil (`rsssf.RECORTES`): 36 clubes e 338 jogos (grupos A e B, 2ª e 3ª
+    fases, semifinal, disputa de 3º e final). Sem campeão nem vice no banco; `edicao.oficial = 0` e o aviso da edição
+    ("Edição não oficial: ..."). A ordem é Paraná, São Caetano e Remo (final e disputa de 3º do módulo), Paysandu e, abaixo,
+    a classificação oficial da Copa (posições 30 a 62 da RSSSF). O Bandeirante de Brasília entra como "Bandeirante-DF",
+    o nome das coletas.
+  - **Para a revisão:** Náutico 1-0 Desportiva (grupo B, 14/09) fecha com os jogos, mas a tabela do grupo na RSSSF conta
+    vitória da Desportiva; a página não tem nota. Fica o placar do jogo.
+  - **1979:** as páginas já baixadas não têm um 2º nível de 1979, e não pesquisei outras fontes; fica de fora até
+    alguma fonte mostrar uma disputa com jogos (a sugestão do SB-026 já dizia isso).
+- **Teste:** numa cópia do banco refeita do zero com os pacotes do HEAD de 09/12 (7dd2abb3), fora do `db/futebol.db`;
+  `futebol/testar_telas.py` em todas as abas das 100 competições (1.900 telas, 0 com erro). O `db/futebol.db` só é
+  refeito quando as outras coletas terminarem as correções da revisão (combinado com o Guilherme em 09/12).
+  - **Corrigido no teste:** a correção antiga SA-011 (final da CBF de 1987) pegava o primeiro Guarani x Sport da
+    edição, que desde o SA-031 é a final do Módulo Amarelo (virava 1-1). Agora filtra a fase "Final CBF", e a busca de
+    jogo das correções da Série A exige um jogo só.
+
+## Resposta do agente 1 (09/12/2026): painel (seções 2 e 3 do plano), Série A e Série B
+
+Tudo sem publicar: entra no ar com a próxima recarga, quando as outras coletas terminarem as correções.
+
+**Painel, dados e telas** (`gerar_dashboard_v2.py`):
+- **PN4-006 e PY-023:** linha da fonte sem V, E ou D (só J e pontos) é parcial: "—" nos números, fora dos destaques do
+  Resumo e de melhor/pior campanha; na tabela de campanhas do clube, só os pontos publicados.
+- **PN4-005:** sem "nullº", "NaN" e "null": pontos por vitória "—" quando a fonte não dá; clube sem posição com "—" em
+  Participantes; destaques do Resumo só com linhas completas.
+- **PN4-004:** "subiu" e "caiu" pela edição vizinha da própria competição (a Série A 2025 não olha a Série C 2026); "não
+  jogou nenhuma série" só quando o banco tem o ano de todas as divisões do sistema.
+- **IT-013, ES-011, EN-010:** o ajuste de pontos ao lado dos pontos, "58 (−30)", com a dica "punição, bônus ou regra do
+  regulamento" (vale também para os pontos divididos ao meio da Bélgica e da Áustria). A observação da edição vira a nota
+  da tela; saem os trechos que falam das fontes (RSSSF, Wikipédia, ogol, "banco SQLite"...) e o nome da coluna
+  `ajuste_pontos`. Fecham junto **BEL1-007** e **NOR1-007**.
+- **BEL1-003:** a coluna Pts volta nas edições com fases quando a fonte dá os pontos de todos (play-offs belgas e turcos).
+- **UY-025:** Jogos e Gols dizem "nas N edições com jogos" quando há edições só com a tabela.
+- **PN4-009:** "1ª divisão", "2ª divisão" fora do Brasil. **PN4-010:** competição extinta termina na última temporada
+  ("de 1948 a 1990/91"), não "a hoje".
+- **EC-019 e PY-024:** participações contadas por temporada; aviso quando as tabelas antigas são parciais.
+- **PN4-011 (fecha AR-041):** dois títulos no mesmo ano ganham a inicial do torneio ("2024 A", "2024 C") no Pódio e nos
+  selos do clube.
+- **ES-014:** a temporada ("2012/13") nos cartões das Curiosidades (clubes e campeões: recordes, invictos, jejum,
+  títulos seguidos, maior tempo fora) e no ano grande da Corrida dos títulos. Os eixos seguem com o ano de início.
+- **UY-027:** marcas do eixo na 1ª edição de cada década. **EN-013:** cartões com muitos escudos quebram a linha.
+  **RV-005:** nome longo cortado no fim, no celular.
+
+**Série A** (`futebol/migrar_brasileirao.py`, função nova `corrigir_serie_a_rev4` e `datas_revisadas_serie_a`):
+- **QA-001:** 2001 Bahia 3x2 Ponte Preta (rodada 18) e Fluminense 3x2 Ponte Preta (quartas, com prorrogação).
+- **QA-002:** Taça Brasil 1959: Atlético-MG 2x1 Rio Branco-ES; 3º jogo da final em 29/03/1960; Ceará x ABC em 01/09;
+  mando dos jogos Ferroviário-MA x Tuna, Hercílio Luz x Athletico-PR e Sport x Tuna (com as datas 24 e 27/09).
+- **SA-017:** 1979 Central 0x1 Vasco e 1984 Portuguesa 0x1 Botafogo. O River-PI de 1979 fica como está (as tabelas dão
+  1V 4E 4D com os mesmos jogos do banco: deve ser tribunal; falta a fonte da época).
+- **SA-024:** 2005 Brasiliense 0x1 Vasco como resultado do STJD ("em campo, 2-2").
+- **QA-004:** os pênaltis da observação ("Penaltis: 5-3.") vão para as colunas: 102 jogos (96 de 1988).
+- **SA-023:** Josiel, Fernandão, André Felipe, Luciano, Alerrandro; "Kleber" vira Kléber Pereira só no Santos (o
+  painel junta os gols por clube e nome). Os 21 gols do Josiel em 2007 (oficial 20) não foram conferidos.
+- **QA-003, TL-002, SA-025:** `data/serie_a/datas_revisadas.csv`, as 227 linhas das listas da revisão em que a Bola na
+  Área e o Transfermarkt concordam (1988, 1991, 1993-1999), aplicadas depois do ogol; 227 de 227 entram (uma em cadeia:
+  1997 Vasco x São Paulo). 1974 (só a Bola na Área) ficou de fora, como pede o QA-003. Datas repetidas: 1991 e 1997
+  zeram; 1999 cai de 12 para 7; 1963, 1989 e 1994 ficam (as fontes divergem).
+- **CL-025:** "Brasília EC" vira "Brasília" (o nome antigo fica no `clube_nome`; escudo `data/escudos/brasilia.png`).
+- **CL-029:** cidade dos 16 clubes que ainda não tinham (os outros da lista já ganham pelos pacotes); estado do Foz do
+  Iguaçu EC, AA Cabofriense e Lagarto EC. Comercial-PR, Nacional-GO e Santo Antônio-ES esperam a conferência no ogol.
+
+**Série B** (`serie_b/`, `db/brasileirao.db`, `data/serie_b/csv/`):
+- **QA-006:** 1972 Atlético-BA 3x1 Central. **QA-010:** 1994 Democrata-GV 0x0 Sergipe. **QA-009:** 1992 Ceará 2x1
+  Fortaleza e Fortaleza 0x0 Ceará (mando trocado; `MANDO_INVERTIDO`).
+- **SB-017, QA-012, RC-001, RV-003, TL-003:** `data/serie_b/datas_revisadas.csv` (624 linhas): sempre "Bola na Área =
+  Wikipédia pt ou Transfermarkt"; "só Bola na Área" só nos anos que o SB-017 libera (1971, 1985, 1997, 1998; 1994 só
+  os sem data). Entram todas de uma vez e saem as que deixam um clube com 2 jogos no dia. O ogol não troca mais para
+  uma data com conflito (RC-001), menos nos anos da lista (a lista foi feita sobre as datas do ogol: em 1990, com a
+  recusa, sobravam 14 conflitos; sem ela, 0). 1989: "Esportivo Passense" do ogol casa com o Esportivo-MG (as datas do
+  grupo J). Datas repetidas: 1990 de 34 linhas para 0, 1991 de 46 para 15, 1989 de 9 para 2, 1998 de 6 para 2, 1997
+  zera; 1991 tem ainda 55 jogos sem data (eram 344).
+- **SB-013:** artilheiros de 1971 (Robilotta, Remo, 4), 1988 (Machado, Inter de Limeira, 11), 1989 (Bugrão,
+  Anapolina, 7), 1990 (Rivelino, Catuense, 11); 2004 Rinaldo (Fortaleza) 14 sozinho; 2016 "Bill".
+- **SB-026 (D-10):** fechado com a resposta de 08/12 (1986 e 1987 na Série A, 2000 não oficial); 1979 segue sem fonte.
+
+**Teste:** a migração das Séries A e B num banco à parte (sem os pacotes): conferência OK nas duas (jogos, gols, autores
+e classificação). O painel com essas mudanças do Brasil só aparece na recarga completa.
+
+## Resposta do agente 1 (10/12/2026): escudos (seção 6 do plano)
+
+Feito no código (`baixar_escudos.py`, `data/escudos/`); o `futebol.db` e o site só mudam na recarga combinada.
+
+**Causa (CL4-030, CL4-031):** a busca automática (`--ogol`) agora só lê os calendários do ogol e os placares da ESPN da
+competição do próprio clube (`ogol-<slug>`; as pastas sem slug, `ogol`, `ogol_sp1`..., contam como Brasil). Teste a seco
+com o cache inteiro: nenhum escudo bom se perde, e 7 nomes antes ambíguos passam a ter dono. O script aceita página de
+outra Wikipédia (`"en:Título"`, `"es:"`, `"fr:"`, `"nl:"`, `"da:"`, `"no:"`, `"sk:"`...). Tiradas 27 entradas sem clube
+no banco (20 do `ogol_auto.json`, 7 do `paginas_auto.json`) e os arquivos que nenhum clube usa.
+
+**Escudo errado, agora sem escudo** (lista `ERRADOS`, a busca não traz de volta): Sanjoanense de SP (CL4-030),
+Universidad de Honduras (CL4-031), São Caetano EC (CL4-034), EC Operário-MT (RC-002), Huracán de Medellín (CO-023),
+Deportivo Colonia (UY-021; a Wikipédia es não tem imagem), Espírito Santo FC (CL-023; o `ERRADOS` tinha "Rive A.C."),
+Fluminense-BH e Grêmio Calafate (BRAMG1-009), Central United de Samoa e Moaula United (SAM1-004; o Moaula ganhou o da
+Wikipédia en), Spirit 11 (VAN1-001).
+**Trocados pelo certo:** Operário-MT com o do Várzea Grande (RC-002, BRMT1-010), USAC (o "U" da ESPN 13541),
+Eskişehirspor (TUR1-010), Pierikos e Fostiras (GRE1-008).
+
+**D-34 (resposta do Guilherme em 10/12: a recomendação, clube separado fica sem o escudo do sucessor e ganha o da
+época quando houver):**
+- escudo da época: Dukla Praga (CL4-032), AO Kerkyra (GRE1-008), Bay United, Bloemfontein Celtic, Sandefjord BK (NOR1-008);
+- sem escudo: Green Cross de Santiago (RC4-024; a Wikipédia es só tem uma cruz genérica), CD Málaga e AD Almería (ES-012;
+  o BDFutbol recusa download automático e a Wikipédia es não tem imagem), Şekerspor e Adalet (TUR1-010), Port Glasgow
+  Athletic (SCO1-008), CO Roubaix-Tourcoing, Wa All Stars, Atlético Tetuán, RAA Louviéroise, AE Santo Ângelo, Atlético
+  Choloma, Americana de 1976-78 (tinha o do Guaratinguetá);
+- mantidos, por ser o mesmo clube com outro nome: AZ/Alkmaar '54, Groningen/GVAV, Roda JC/Rapid JC, Montpellier, Troyes,
+  Oostende (matrícula 31 do AS), Ostbahn/Reichsbahn, FC Wien/Nicholson (nome da época, aviso 4), Radenthein, Sangmu,
+  Benfica de Luanda/Rangol, WaiBOP/Waikato (a página do Waikato redireciona para a do WaiBOP);
+- fica: Admiralty Island x Admiralty Palaiau (a coleta da Oceania decide se junta).
+CL4-033 e PN4-008: dos 37 grupos de arquivo igual sobram esses 13, todos de mesmo clube (mais o Admiralty).
+
+**Faltando (campeões primeiro):** 192 campeões sem escudo nas competições da lista; a página de cada um foi procurada na
+Wikipédia da língua do país e conferida à vista. Entraram 73 (lista no `PAGINAS`, "campeões sem escudo"), entre eles
+Slovan Bratislava (TCH1-003), KB (DEN1-005), Real Club España, Reforma, Marte, Zacatepec (MEX1-009), New York Cosmos,
+Tampa Bay Rowdies, Chicago Sting e os da NASL com o escudo da época (USA1-015), US Marocaine, Stade Marocain, RS Settat
+(MAR1-008), Racing Club de Tunis, US Tunisienne, Sfax Railways (TUN1-004), Hamra Annaba (ALG1-006), Atlético Chalaco,
+Unión Huaral, Defensor Lima (PE-020), Presidente Hayes (PY-016), Chaco Petrolero (BOL1-011), Everest (EC-018), Britânia
+(BRAPR1-011), Pezoporikos, Çetinkaya (CYP1-006), Étoile-Sporting (SUI1-009), Lomas, Belgrano Athletic, Dock Sud
+(AR-035), Central United, North Shore, Waitakere (NZL1-005), Manning Rangers, Oryx Douala, Eleven Wise, BCC Lions,
+Stationery Stores (RSA1-010). Os outros 119 ficam com a bolinha: a busca caiu em cidade, estádio, foto do time ou outro
+clube (o Rangers escocês, o Cruz Azul mexicano, o New York Giants da NFL), ou a página não tem imagem.
+Esses ids seguem abertos para os que não são campeões.
+
+**Sem fonte segura (ficam abertos):** Central-RJ (CL-024: o ogol tem um escudo "UCFC", o clube é o Central Sport Club de
+Barra do Piraí); Kula x Kula FC (SOL1-001: o mesmo desenho nos dois, não achei de quem é); Uripiv e Torba United
+(VAN1-001: imagens do ogol com o nome do clube, mantidas). Do CL-024, Oeste, União Bandeirante, Rodoviária, Serrano e
+Ferroviário do Recife já tinham escudo.
+
+**Teste:** painel gerado com a cópia de teste do banco: 3441 escudos, os retirados somem de `painel/escudos/`, os novos
+aparecem; varredura igual à de antes (202 linhas).
+
+## Resposta do agente 1 (10/12/2026): cadastro (seção 7 do plano) e CL4-028
+
+- **CL4-028:** `futebol/carregar_pacotes.py` grava Mônaco sem confederação (`SEM_CONFEDERACAO`), mesmo com "UEFA" no
+  `paises.csv` do `fra-1`. Teste: `fra-1` recarregado numa cópia do banco, Mônaco com confederação vazia, França com
+  UEFA, conferência OK.
+- **PY-017 e SP-028:** o que falta está nos pacotes do agente 2 (o nome do clube e a cidade vêm do `clubes.csv`): recado
+  em `avisos-do-painel.md`, aviso 6. Do lado do agente 1 não há erro: os nomes "Internacional-SP" do Inter de Limeira
+  (Séries A e B, 1980-2000) casam pelo ano e não pegam o SC Internacional de 1902-1912; o "Ponte Preta" do Juventus-SP
+  já não aparece no banco.
+
+## Agente 1 (10/12/2026): Séries A e B de 2026
+
+Temporadas novas, combinadas com o Guilherme em 10/12. Entram no `db/brasileirao.db`; no `futebol.db` e no site, só com a
+recarga geral. Fontes: a RSSSF ainda não tem a Série B 2026 e a página da Série A parou em 28/09; o conjunto do adaoduque
+(Série A 2003-2025) não tem 2026. Quando a RSSSF publicar, conferir de novo.
+- **Série B** (`serie_b/importar.py`): ESPN (384 jogos) + ogol (rodada oficial de 380 de 380; placar igual em todos) +
+  Wikipédia en (tabela final, sem punição; igual aos jogos nos 20 clubes). Novorizontino campeão, Juventude vice.
+  Novidade de 2026: o "Playoff de acesso" (3º x 6º e 4º x 5º, ida e volta; Vila Nova e Fortaleza subiram), fase própria,
+  fora da tabela e da classificação por rodada. Artilheiro: Mikael (CRB), 18 (Wikipédia pt; a ESPN dá 19, com um lance
+  repetido). São Bernardo (SP) estreia (`nomes.NOVOS`). `serie_b/espn.py` passa a guardar a etapa e a nota de cada jogo.
+- **Série A** (`futebol/serie_a_espn.py`, novo): ESPN (380 jogos, 1.011 gols todos com autor, 1.818 cartões) + ogol
+  (rodada e placar, iguais em todos) + Wikipédia en (tabela oficial, `oficial_serie_a.py`; igual aos jogos). Flamengo
+  campeão, Palmeiras vice; caem Botafogo, Internacional, Remo e Chapecoense. O artilheiro oficial depende do agente 2
+  (aviso 8).
+- **Teste:** migração do Brasil num banco à parte: Série A 22.105 jogos, Série B 13.815, gols, autores e classificação
+  conferem; telas de 2026 (Pódio, fases) certas.
+
+## Agente 1 (10/12/2026): cidade de cada época (pedido da CONCACAF, D-29 a e d)
+
+Pedido do recado de fim da CONCACAF (item 4): a coluna nova `observacao` do `clubes.csv` (no `mex-1`, a cidade de cada
+época do Atlante e do Necaxa). Combinado com o Guilherme em 10/12: o título continua contando no estado de hoje e a
+cidade de cada época vai numa nota.
+- `futebol/carregar_pacotes.py` grava a coluna em `clube.observacao` (mesma regra da cidade: o pacote do país do clube
+  manda). Teste: `mex-1` (HEAD) recarregado numa cópia do banco: OK, 0 clubes novos, Atlante e Necaxa com a observação.
+- `gerar_dashboard_v2.py`: em "Títulos por estado", abaixo das linhas, uma nota para cada clube campeão cuja observação
+  começa com "cidade de cada época:" (no México, o Atlante, que ganhou o Apertura 2007 em Cancún, e o Necaxa). Outros
+  pacotes que adotarem a coluna com esse começo entram sozinhos.
+- Defeito achado no caminho: o nome por extenso do estado (México: "Hidalgo", "Baja California") saía cortado na coluna
+  de 44px. A coluna passa a 118px quando algum rótulo tem mais de 5 letras; as siglas do Brasil ficam como estavam.
+- **Teste:** painel de teste (cópia do banco + `mex-1`) no computador e a 400px: nota e nomes inteiros no México; Série A
+  sem mudança. As varreduras leem só o banco, que este bloco não mudou.
+
+## Agente 1 (10/12/2026): recarga geral depois do parecer da 5ª rodada
+
+Combinado com o Guilherme em 10/12: as 7 coletas terminaram o plano de 03/12 e a revisão deu o parecer (6d541579,
+233238f8), que conferiu só os pacotes. O `db/futebol.db` foi refeito do zero com os 100 pacotes do HEAD (sem `cro-1`,
+`civ-1` e `qat-1`, que não têm commit) e com o Brasil migrado (Séries A e B até 2026; conferência OK).
+- A `ita-1` ficou de fora na 1ª passada ("Torino" de SC no `bra-sc-1`, aviso 9). O agente 2 trocou para "Torino-SC"
+  (907e6cd4); `bra-sc-1` e `ita-1` recarregados: OK.
+- Escudos: `baixar_escudos.py --ogol` achou 224 novos (CONCACAF e os clubes novos das outras coletas); 41 são da `cro-1`
+  e ficam fora do commit até ela entrar. Falhou só o Libertas Viena (404).
+- Painel: 100 competições, 7.428 clubes. `futebol/testar_telas.py` (13 competições a fundo + 2 telas de cada outra):
+  423 telas, 0 com erro. Varreduras: `varredura.py` 144 linhas (eram 202), `datas_repetidas.py` 197.
+- Agora a revisão pode conferir o banco e o site (os 140 ids do agente 1 e as notas "banco/site: falta recarga").

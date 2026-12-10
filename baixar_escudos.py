@@ -5,7 +5,7 @@ Fonte: a imagem principal da página do clube na Wikipédia em português
 --pequenos baixa de novo os que estão menores que isso (de quando eram 120 px); --todos baixa tudo outra vez.
 A Wikipédia limita o ritmo (429): o script espera, tenta de novo e segue para o próximo se não der.
 
-Páginas: PAGINAS (escritas à mão, nome de exibição -> título na Wikipédia) e
+Páginas: PAGINAS (escritas à mão, nome de exibição -> título na Wikipédia; "en:Título" lê a inglesa, "es:" a espanhola...) e
 data/escudos/paginas_auto.json (achadas por --descobrir: para cada clube do
 banco sem página, busca "nome + clube de futebol + estado" e fica com o
 primeiro resultado que a Wikipédia descreve como clube/time de futebol).
@@ -43,7 +43,28 @@ CACHE = ROOT / "data" / "cache"   # páginas guardadas pelos agentes de coleta (
 ESPN_AUTO = PASTA / "espn_auto.json"   # clube -> escudo na ESPN, achado por --ogol quando o ogol não tem o clube
 OGOL_IMG = "https://cdn-img.staticzz.com/img/"
 # escudo achado que não é do clube na época em que jogou (revisão CL-023): o --ogol não volta a pô-lo
-ERRADOS = {"Rive A.C."}
+# escudo de outro clube que a busca automática (--ogol) achava: fica sem escudo (melhor que o errado) até achar o próprio
+ERRADOS = {"Espírito Santo FC",            # era "Rive A.C.": escudo do Gálatas/Rive, nomes posteriores (CL-023)
+           "Sanjoanense",                  # a de SP, com o da AD Sanjoanense de Portugal (CL4-030)
+           "Universidad",                  # Honduras, com o do UCR da Costa Rica (CL4-031)
+           "São Caetano EC",               # escudo do São Caetano futsal (CL4-034)
+           "EC Operário-MT",               # escudo do Várzea Grande, que é o do Operário-MT (RC-002)
+           "Huracán de Medellín",          # escudo do Huracán argentino (CO-023)
+           "Deportivo Colonia",            # escudo do Deportivo Italiano (UY-021)
+           "Fluminense-BH", "Grêmio Calafate",   # o do Fluminense do Rio e o do Grêmio do Calafate do Acre (BRAMG1-009)
+           "Central United (Samoa)", "Moaula United",   # o do Cádiz e o do Tottenham (SAM1-004)
+           "Spirit 11",                    # o desenho do Spirit 08 (VAN1-001)
+           # D-34: clube separado (refundação, compra de vaga, sucessor) não usa o escudo do sucessor (CL4-033, PN4-008)
+           "Şekerspor", "Adalet",          # o do Ankaraspor e o do Alibeyköy (TUR1-010)
+           "CO Roubaix-Tourcoing",         # o do Excelsior Roubaix
+           "Wa All Stars",                 # o do Legon Cities, que comprou a vaga
+           "Atlético Tetuán",              # o do Moghreb Tétouan
+           "RAA Louviéroise",              # o do RAAL La Louvière (2009)
+           "AE Santo Ângelo",              # o do Santo Ângelo dos anos 1990
+           "Green Cross de Santiago",      # o do Deportes Temuco (RC4-024)
+           "AD Almería", "CD Málaga",      # os da UD Almería e do Málaga CF (ES-012)
+           "Port Glasgow Athletic",        # o do clube refundado em 2016 (SCO1-008)
+           "Atlético Choloma"}             # o do Choloma de 2025
 DB = ROOT / "db" / "futebol.db"   # todas as competições do banco genérico
 API = "https://pt.wikipedia.org/w/api.php"
 UA = {"User-Agent": "clube-analitico/1.0 (projeto pessoal; dashboard de futebol)"}
@@ -94,7 +115,7 @@ PAGINAS = {
     "ASA": "Agremiação Sportiva Arapiraquense",
     "América-SP": "América Futebol Clube (São José do Rio Preto)",
     "Botafogo-SP": "Botafogo Futebol Clube (Ribeirão Preto)",
-    "Brasília EC": "Brasília Futebol Clube",
+    "Brasília": "Brasília Futebol Clube",   # era "Brasília EC" (CL-025)
     "CRB": "Clube de Regatas Brasil",
     "Campo Grande-RJ": "Campo Grande Atlético Clube",
     "Caxias": "Sociedade Esportiva e Recreativa Caxias do Sul",
@@ -114,7 +135,7 @@ PAGINAS = {
     "Leônico-BA": "Associação Desportiva Leônico",
     "Olaria": "Olaria Atlético Clube",
     "Olímpico-AM": "Olímpico Clube",
-    "Operário-MT": "Clube Esportivo Operário Várzea-Grandense",
+    "Operário-MT": "Várzea Grande Esporte Clube",   # Operário FC Ltda, hoje Várzea Grande; o CEOV é outro clube (RC-002)
     "Paula Ramos-SC": "Paula Ramos Esporte Clube",
     "Santa Cruz-SE": "Sport Clube Santa Cruz (Estância)",
     "Santo André": "Esporte Clube Santo André",
@@ -127,7 +148,6 @@ PAGINAS = {
     "XV de Piracicaba": "Esporte Clube XV de Novembro (Piracicaba)",
     # Série B (20/11/2026): a busca automática tinha achado o clube errado
     "Amazonas": "Amazonas Futebol Clube",
-    "Americana": "Guaratinguetá Futebol Ltda.",
     "Baraúnas": "Associação Cultural Esporte Clube Baraúnas",
     "Botafogo-BA": "Botafogo Sport Club",
     "Cascavel": "Cascavel Esporte Clube",
@@ -149,12 +169,124 @@ PAGINAS = {
     "Ubiratan": "Ubiratan Esporte Clube",
     "Valeriodoce": "Valeriodoce Esporte Clube",
     "Ferroviário do Recife": "Clube Ferroviário do Recife",   # era "Ferroviário-PE" (CL-016)
+    # outras Wikipédias (o ogol dava outro clube ou nada)
+    "Eskişehirspor": "en:Eskişehirspor",   # o ogol dava o do Eskişehir Demirspor (TUR1-010)
+    "Pierikos": "en:Pierikos F.C.",        # GRE1-008
+    "Fostiras": "en:Fostiras F.C.",        # GRE1-008
+    # D-34: escudo da época de clube separado, no lugar do escudo do sucessor (CL4-032, CL4-033)
+    "Dukla Praga": "en:FK Dukla Prague",               # tinha o do Příbram
+    "AO Kerkyra": "en:A.O. Kerkyra",                   # tinha o do PAE Kerkyra (GRE1-008)
+    "Bay United": "en:Bay United F.C.",                # tinha o do Polokwane City
+    "Bloemfontein Celtic": "en:Bloemfontein Celtic F.C.",   # tinha o do Royal AM
+    "Sandefjord BK": "no:Sandefjord Ballklubb",        # tinha o do Sandefjord Fotball (NOR1-008)
+    # campeões sem escudo (seção 6 do plano, "Faltando"; conferidos à vista em 10/12/2026)
+    # alg-1
+    "Hamra Annaba": "fr:Hamra Annaba",
+    # arg-1
+    "Lomas Athletic": "es:Lomas Athletic Club",
+    "Belgrano Athletic": "es:Belgrano Athletic Club",
+    "Porteño": "es:Club Atlético Porteño",
+    "Estudiantil Porteño": "es:Club Atlético Estudiantil Porteño",
+    "Sportivo Barracas": "es:Club Sportivo Barracas",
+    "Sportivo Dock Sud": "es:Club Sportivo Dock Sud",
+    # bol-1
+    "Chaco Petrolero": "es:Club Deportivo Chaco Petrolero",
+    # bra-pr-1
+    "Britânia": "Britânia Sport Club",
+    # cmr-1
+    "Oryx Douala": "en:Oryx Douala",
+    # cyp-1
+    "Pezoporikos Larnaca": "en:Pezoporikos Larnaca FC",
+    "Enosis Neon Trust": "en:Enosis Neon Trust",
+    "Çetinkaya": "en:Çetinkaya Türk S.K.",
+    # den-1
+    "KB": "da:KB Fodbold",
+    # ecu-1
+    "Everest": "es:Club Deportivo Everest",
+    # gha-1
+    "Eleven Wise": "en:Sekondi Eleven Wise F.C.",
+    # gua-1
+    "Tipografía Nacional": "en:CSD Tipografía Nacional",
+    "Jalapa": "en:ART Municipal Jalapa",
+    # mar-1
+    "US Marocaine": "fr:Union sportive marocaine",
+    "Stade Marocain": "fr:Club Stade Marocain (football)",
+    "US Fès": "fr:Union sportive de Fès",
+    "RS Settat": "fr:Renaissance sportive de Settat",
+    "Olympique de Casablanca": "fr:Club Olympique de Casablanca (Omnisports)",
+    "EJS Casablanca": "fr:Étoile jeunesse sportive de Casablanca (football)",
+    "CA Marocain": "fr:Club Athlétique Marocain",
+    # mex-1
+    "Real Club España": "en:Real Club España",
+    "Reforma AC": "en:Reforma AC",
+    "Marte": "en:C.D. Marte",
+    "Zacatepec": "es:Zacatepec F. C.",
+    "Germania FV": "es:Germania FV",
+    # nga-1
+    "BCC Lions": "en:BCC Lions F.C.",
+    "Stationery Stores": "en:Stationery Stores F.C.",
+    "Mighty Jets": "en:Tudu Mighty Jets F.C.",
+    # nor-1
+    "Fram Larvik": "no:Fram Larvik",
+    "Freidig": "en:SK Freidig",
+    # nzl-1
+    "Waitakere City": "en:Waitakere City FC",
+    "North Shore United": "en:North Shore United AFC",
+    "Central United": "en:Central United F.C.",
+    # par-1
+    "Presidente Hayes": "es:Club Presidente Hayes",
+    # per-1
+    "Atlético Chalaco": "es:Club Atlético Chalaco",
+    "Unión Huaral": "es:Club Sport Unión Huaral",
+    "Lima Cricket": "en:Lima Cricket and Football Club",
+    "Jorge Chávez N°1": "es:Club Jorge Chávez Nr. 1",
+    "Centro Iqueño": "es:Club Centro Iqueño",
+    "Defensor Lima": "es:Club Atlético Defensor Lima",
+    "Sport Juan Bielovucic": "es:Sport Juan Bielovucic",
+    # rsa-1
+    "Manning Rangers": "en:Manning Rangers F.C.",
+    # sam-1
+    "Moaula United": "en:Moaula United FC",
+    # slv-1
+    "Vista Hermosa": "en:CD Vista Hermosa",
+    # sui-1
+    "Étoile-Sporting": "fr:Football Club Étoile-Sporting",
+    # tah-1
+    "AS Arue": "en:A.S. Arue",
+    # tch-1
+    "Slovan Bratislava": "sk:ŠK Slovan Bratislava",
+    # tun-1
+    "Racing Club de Tunis": "fr:Racing Club de Tunis",
+    "Sfax Railways Sports": "fr:Sfax railway sport (football)",
+    "US Tunisienne": "fr:Union sportive tunisienne",
+    # uru-1
+    "River Plate FC": "es:Club River Plate",
+    # usa-1
+    "Bethlehem Steel": "en:Bethlehem Steel F.C. (1907–1930)",
+    "Chicago Sting": "en:Chicago Sting",
+    "Atlanta Chiefs": "en:Atlanta Chiefs",
+    "Dallas Tornado": "en:Dallas Tornado",
+    "Los Angeles Aztecs": "en:Los Angeles Aztecs",
+    "Tulsa Roughnecks": "en:Tulsa Roughnecks (1978–1984)",
+    "Philadelphia Atoms": "en:Philadelphia Atoms",
+    "Kansas City Spurs": "en:Kansas City Spurs",
+    "Los Angeles Wolves": "en:Los Angeles Wolves",
+    "Oakland Clippers": "en:Oakland Clippers",
+    "Tampa Bay Rowdies": "en:Tampa Bay Rowdies (1975–1993)",
+    "Vancouver Whitecaps (NASL)": "en:Vancouver Whitecaps (1974–1984)",
+    "New York Cosmos": "en:New York Cosmos (1970–1985)",
+    "Rochester Lancers": "en:Rochester Lancers (1967–1980)",
+    # ven-1
+    "Unión SC": "en:Unión SC",
+    "Unión Atlético Maracaibo": "en:Unión Atlético Maracaibo",
+    "Atlético San Cristóbal": "es:Club Atlético San Cristóbal (Venezuela)",
 }
 # sem página (ou sem escudo) na Wikipédia: a busca automática não procura (o escudo vem de OUTRAS_FONTES)
 SEM_ESCUDO = {"Eletrovapo-RJ", "Guanabara-DF", "Perdigão", "Rio Branco-RJ", "Liga da Marinha", "CEUB", "Colatina", "Inter de Santa Maria", "Manufatora",
               # Série B: escudo do ogol (abaixo) ou nenhuma fonte segura (ficam com a bolinha de cor)
               # revisão de 20/11/2026 (CL-017 a CL-023): a busca automática tinha posto o escudo de outro clube
-              "Potiguar", "América-CE", "Desportiva-ES", "Estrela do Mar-PB", "Tiradentes-PI", "Água Verde", "Rive A.C.",
+              "Potiguar", "América-CE", "Desportiva-ES", "Estrela do Mar-PB", "Tiradentes-PI", "Água Verde", "Espírito Santo FC",
+              "Americana",   # o de 1976-78; a página era a do Guaratinguetá (que foi Americana em 2011), outro clube (D-34)
               "Atlético-BA", "Estudantes", "Maguari", "Nacional-GO", "Nacional-PB", "Santa Cruz-RS", "São Domingos", "Tiradentes-CE", "Oeste", "Central-RJ", "Douradense", "Esportivo-MG", "Ferroviário-PE", "Rio Branco-MG", "Rodoviária", "Serrano", "Tiradentes-DF"}
 # escudo achado fora da Wikipédia (conferido em 19/11/2026): ogol.com.br, Wikimedia Commons e SeekLogo
 OUTRAS_FONTES = {
@@ -243,10 +375,17 @@ def pegar(url: str) -> bytes:
     raise RuntimeError("não deveria chegar aqui")
 
 
+LINGUA = re.compile(r"^(en|es|fr|de|it|nl|da|no|sv|el|tr|cs|sk):")   # "en:Eskişehirspor": página de outra Wikipédia
+
+
 def miniatura(titulo: str) -> str | None:
-    q = urllib.parse.urlencode({"action": "query", "titles": titulo, "prop": "pageimages", "pithumbsize": TAMANHO,
-                                "redirects": 1, "format": "json"})
-    paginas = json.loads(pegar(f"{API}?{q}"))["query"]["pages"]
+    """Imagem principal da página; "en:Título" (ou es, fr...) lê outra Wikipédia, onde o escudo costuma ser imagem não livre
+    (logotipo), que a API só devolve com pilicense=any."""
+    m = LINGUA.match(titulo)
+    api, extra = (API.replace("//pt.", f"//{m[1]}."), {"pilicense": "any"}) if m else (API, {})
+    q = urllib.parse.urlencode({"action": "query", "titles": titulo[m.end():] if m else titulo, "prop": "pageimages",
+                                "pithumbsize": TAMANHO, "redirects": 1, "format": "json", **extra})
+    paginas = json.loads(pegar(f"{api}?{q}"))["query"]["pages"]
     return next((p["thumbnail"]["source"] for p in paginas.values() if "thumbnail" in p), None)
 
 
@@ -341,12 +480,28 @@ def logos_espn(f: Path) -> list[tuple[str, str]]:
             for t in comp.get("competitors", []) if t.get("team", {}).get("logo")]
 
 
+def da_competicao(pasta: str, comps: set[str], com_pasta: set[str]) -> bool:
+    """O calendário (ou placar) da pasta pasta vale para o clube só se for de uma competição dele: a Sanjoanense de SP
+    pegava o escudo da portuguesa nos calendários do por-1 (CL4-030), o USAC e o Universidad, o do UCR nos placares do
+    crc-1 (CL4-031). Clube sem nenhuma competição com pasta no cache: vale qualquer pasta, como antes."""
+    return pasta in comps or not (comps & com_pasta)
+
+
+def competicoes(f: Path, r: dict, comps: dict[str, set]) -> None:
+    """Guarda a competição do clubes.csv (data/coleta/<slug>/pacote/) do clube; "bra" junta as do Brasil (as pastas
+    data/cache/ogol/, ogol_sp1/, ogol_serie_a/... não têm o slug)."""
+    slug = f.parent.parent.name
+    comps.setdefault(r["clube"], set()).update({slug, "bra"} if slug.startswith("bra-") else {slug})
+
+
 def descobrir_ogol() -> None:
     """Escudo do ogol para os clubes dos pacotes de coleta que não têm escudo (nem página na lista à mão)."""
     import csv
     ogol: dict[str, list] = {}   # nome no ogol -> [(ano inicial, ano final, clube)]
+    comps: dict[str, set] = {}
     for f in sorted((ROOT / "data" / "coleta").glob("*/pacote/clubes.csv")):
         for r in csv.DictReader(f.open(encoding="utf-8")):
+            competicoes(f, r, comps)
             for item in filter(None, (r.get("nomes_fonte") or "").split("|")):
                 fonte, resto = item.split(":", 1)
                 if fonte == "ogol":
@@ -355,10 +510,13 @@ def descobrir_ogol() -> None:
                     if ns:
                         ogol.setdefault(nome_o, []).append((int(ns[0]), int(ns[-1]), r["clube"]))
     achados: dict[str, dict] = {}
-    for f, pares in lidos("ogol", varrer("ogol*", 0, "calendario_", ".html"), imgs_ogol).items():
+    pasta = lambda f: n[5:] if (n := Path(f).parent.name).startswith("ogol-") else "bra"   # ogol, ogol_sp1, ogol_serie_a...: Brasil
+    arquivos = lidos("ogol", varrer("ogol*", 0, "calendario_", ".html"), imgs_ogol)
+    com_pasta = {pasta(f) for f in arquivos}
+    for f, pares in arquivos.items():
         ano = int(Path(f).name.split("_")[1])
         for nome_o, img in pares:
-            donos = {c for a1, a2, c in ogol.get(nome_o, []) if a1 <= ano <= a2}
+            donos = {c for a1, a2, c in ogol.get(nome_o, []) if a1 <= ano <= a2 and da_competicao(pasta(f), comps.get(c, set()), com_pasta)}
             if len(donos) == 1:
                 cont = achados.setdefault(donos.pop(), {})
                 cont[img] = cont.get(img, 0) + 1
@@ -376,8 +534,10 @@ def descobrir_espn() -> None:
     placares diários guardados em data/cache/espn-*/ (a Colômbia não está no ogol; os ids vêm da ESPN)."""
     import csv
     espn: dict[str, list] = {}
+    comps: dict[str, set] = {}
     for f in sorted((ROOT / "data" / "coleta").glob("*/pacote/clubes.csv")):
         for r in csv.DictReader(f.open(encoding="utf-8")):
+            competicoes(f, r, comps)
             for item in filter(None, (r.get("nomes_fonte") or "").split("|")):
                 fonte, _, resto = item.partition(":")
                 if fonte == "espn" and ":" in resto:
@@ -386,11 +546,14 @@ def descobrir_espn() -> None:
                     if ns:
                         espn.setdefault(nome_e, []).append((int(ns[0]), int(ns[-1]), r["clube"]))
     achados: dict[str, dict] = {}
-    for f, pares in lidos("espn", varrer("espn-*", 1, "", ".json"), logos_espn).items():
+    pasta = lambda f: Path(f).parent.name.split("_")[0].replace(".", "-")   # "chi.copa_chi" -> "chi-copa"
+    arquivos = lidos("espn", varrer("espn-*", 1, "", ".json"), logos_espn)
+    com_pasta = {pasta(f) for f in arquivos}
+    for f, pares in arquivos.items():
         stem = Path(f).stem
         ano = int(stem[:4]) if stem[:4].isdigit() else 0
         for nome_e, logo in pares:
-            donos = {c for a1, a2, c in espn.get(nome_e, []) if a1 <= ano <= a2}
+            donos = {c for a1, a2, c in espn.get(nome_e, []) if a1 <= ano <= a2 and da_competicao(pasta(f), comps.get(c, set()), com_pasta)}
             if len(donos) == 1:
                 cont = achados.setdefault(donos.pop(), {})
                 cont[logo] = cont.get(logo, 0) + 1

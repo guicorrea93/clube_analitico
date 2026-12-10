@@ -101,7 +101,7 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import rsssf
-    for a in sorted(int(p.name[2:6]) for p in rsssf.PASTA.glob("br*l2.htm")):
+    for a in rsssf.anos():
         jogos, _ = rsssf.ler(a)
         com_gol = [j for j in jogos if j.gm and (j.gm or j.gv) or (j.gv)]
         com_texto = [j for j in com_gol if j.gols]

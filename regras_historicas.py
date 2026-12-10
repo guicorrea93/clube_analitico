@@ -331,9 +331,9 @@ FASE_META: dict[tuple[int, str], dict] = {
     (1985, "Final"): {"num_grupos": 1, "formato_serie": JOGO_UNICO,
         "criterio": "Jogo unico no Maracana; Coritiba campeao nos penaltis (1-1, 6-5) contra o Bangu."},
 
-    # ---------------- 1986 (48 clubes no recorte oficial local) ----------------
-    (1986, "Primeira fase"): {"num_grupos": 1, "formato_serie": GRUPOS,
-        "criterio": "Recorte local de 48 clubes: grupos A-D completos e vencedores dos grupos E-H que entram depois. A RSSSF lista outros grupos inferiores, que nao sao misturados nesta edicao."},
+    # ---------------- 1986 (80 clubes, como a CBF conta; D-12) ----------------
+    (1986, "Primeira fase"): {"num_grupos": 8, "formato_serie": GRUPOS,
+        "criterio": "Grupos A-D (44 clubes) e E-H (36 clubes), turno unico. Dos grupos E-H so o vencedor de cada um (Treze, Central, Internacional-SP e Criciuma) segue para a segunda fase."},
     (1986, "Segunda fase"): {"num_grupos": 1, "formato_serie": GRUPOS,
         "criterio": "Quatro grupos em turno e returno; classificados avancam ao mata-mata."},
     (1986, "Terceira fase"): {"num_grupos": 1, "formato_serie": IDA_VOLTA,
@@ -345,7 +345,7 @@ FASE_META: dict[tuple[int, str], dict] = {
     (1986, "Final"): {"num_grupos": 1, "formato_serie": IDA_VOLTA,
         "criterio": "Sao Paulo e Guarani empataram no agregado; Sao Paulo campeao nos penaltis."},
 
-    # ---------------- 1987 (Copa Uniao/Modulo Verde + final CBF) ----------------
+    # ---------------- 1987 (Modulo Verde/Copa Uniao + Modulo Amarelo + final CBF; D-08, SA-031) ----------------
     (1987, "Primeira fase"): {"num_grupos": 1, "formato_serie": PONTOS_CORRIDOS,
         "criterio": "Modulo Verde/Copa Uniao: dois grupos de 8 em dois estagios. Vencedores dos grupos/estagios avancaram as semifinais. Mantido como liga unica no dashboard para preservar a corrida agregada do modulo."},
     (1987, "Semifinal"): {"num_grupos": 1, "formato_serie": IDA_VOLTA,
@@ -354,6 +354,18 @@ FASE_META: dict[tuple[int, str], dict] = {
         "criterio": "Final do Modulo Verde/Copa Uniao; Flamengo venceu o Internacional."},
     (1987, "Final CBF"): {"num_grupos": 1, "formato_serie": IDA_VOLTA,
         "criterio": "Cruzamento CBF nao disputado por Flamengo e Internacional. Sport e Guarani jogaram a decisao oficial; Sport campeao pela CBF."},
+    (1987, "Módulo Amarelo: 1º turno"): {"num_grupos": 1, "formato_serie": GRUPOS,
+        "criterio": "Modulo Amarelo (Taca Roberto Gomes Pedrosa): no 1o turno os clubes do grupo A enfrentam os do grupo B; o 1o de cada grupo vai a semifinal."},
+    (1987, "Desempate do Módulo Amarelo (1º turno)"): {"num_grupos": 1, "formato_serie": JOGO_UNICO,
+        "criterio": "Desempate do 1o lugar do grupo A (Athletico-PR e Guarani)."},
+    (1987, "Módulo Amarelo: 2º turno"): {"num_grupos": 2, "formato_serie": GRUPOS,
+        "criterio": "No 2o turno cada clube enfrenta os do proprio grupo; o 1o de cada grupo vai a semifinal (o Sport ja tinha vaga, e o Bangu, 2o, entrou no lugar dele)."},
+    (1987, "Desempate do Módulo Amarelo (2º turno)"): {"num_grupos": 1, "formato_serie": JOGO_UNICO,
+        "criterio": "Desempate do 2o lugar do grupo B: Bangu 1-1 Vitoria, Bangu nos penaltis."},
+    (1987, "Módulo Amarelo: semifinal"): {"num_grupos": 1, "formato_serie": IDA_VOLTA,
+        "criterio": "Semifinais do Modulo Amarelo em ida e volta; Guarani decidiu na prorrogacao contra o Athletico-PR."},
+    (1987, "Módulo Amarelo: final"): {"num_grupos": 1, "formato_serie": IDA_VOLTA,
+        "criterio": "Final do Modulo Amarelo; a cobranca de penaltis parou em 11-11 e Sport e Guarani dividiram o titulo do modulo."},
 
     # ---------------- 1988 (24 clubes, regra 3/2/1 em empates) ----------------
     (1988, "Primeira fase"): {"num_grupos": 1, "formato_serie": PONTOS_CORRIDOS,

@@ -1,0 +1,625 @@
+ano,fase,rodada,mandante,gols_mandante,gols_visitante,visitante,data_antiga,data,fonte
+1971,Primeira fase,,Campinense,3,3,ABC,1971-10-10,1971-09-12,Bola na Área
+1971,Primeira fase,,Ferroviário-PE,1,1,ABC,1971-10-20,1971-10-10,Bola na Área
+1971,Semifinal,,Remo,2,0,Itabaiana,1971-12-08,1971-12-09,Bola na Área
+1971,Final,,Villa Nova-MG,3,0,Remo,1971-12-19,1971-12-18,Bola na Área
+1981,Segunda fase,,Bahia,1,0,Botafogo-PB,1981-02-10,1981-02-11,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Náutico,0,0,Tuna Luso,1981-02-10,1981-02-12,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Palmeiras,2,1,Americano-RJ,1981-02-10,1981-02-12,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Uberaba,0,0,Coritiba,1981-02-10,1981-02-11,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Anapolina,2,2,Náutico,1981-02-14,1981-02-15,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Guarani,2,1,Palmeiras,1981-02-14,1981-02-15,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Remo,5,1,Botafogo-PB,1981-02-17,1981-02-18,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Anapolina,2,0,Tuna Luso,1981-02-17,1981-02-18,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Guarani,4,1,Americano-RJ,1981-02-17,1981-02-18,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Bahia,2,0,Remo,1981-02-24,1981-02-25,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Náutico,2,1,Anapolina,1981-02-24,1981-02-25,Bola na Área e Wikipédia pt
+1981,Segunda fase,,Palmeiras,2,0,Guarani,1981-02-24,1981-02-25,Bola na Área e Wikipédia pt
+1982,Primeira fase,2,Sampaio Corrêa,2,0,Tiradentes-PI,1982-01-28,1982-01-24,Bola na Área e Wikipédia pt
+1982,Primeira fase,5,Tiradentes-PI,4,2,Fast-AM,1982-02-07,1982-01-27,Bola na Área e Wikipédia pt
+1982,Segunda fase,,Athletico-PR,2,1,Campo Grande-RJ,1982-02-20,1981-02-20,Bola na Área e Wikipédia pt
+1985,Primeira fase,,Tuna Luso,3,0,Moto Club,,1985-02-09,Bola na Área
+1985,Primeira fase,,Fortaleza,2,0,River-PI,,1985-02-10,Bola na Área
+1985,Primeira fase,,Vitória-ES,2,0,América-MG,,1985-02-10,Bola na Área
+1985,Primeira fase,,América-RN,1,1,Treze,,1985-02-09,Bola na Área
+1985,Primeira fase,,Goytacaz,1,0,América-SP,,1985-02-09,Bola na Área
+1985,Primeira fase,,CRB,0,0,Central,,1985-02-09,Bola na Área
+1985,Primeira fase,,Colorado-PR,0,3,Marília,,1985-02-09,Bola na Área
+1985,Primeira fase,,Rio Negro-AM,2,0,União-MT,,1985-02-10,Bola na Área
+1985,Primeira fase,,Catuense,1,0,Confiança,,1985-02-10,Bola na Área
+1985,Primeira fase,,Americano-RJ,3,1,Sobradinho,,1985-02-10,Bola na Área
+1985,Primeira fase,,Figueirense,2,1,Novo Hamburgo,,1985-02-10,Bola na Área
+1985,Primeira fase,,Goiânia,1,2,Operário-MS,,1985-02-10,Bola na Área
+1985,Segunda fase,,Rio Negro-AM,1,2,Tuna Luso,,1985-03-02,Bola na Área
+1985,Segunda fase,,Goytacaz,1,0,América-MG,,1985-03-03,Bola na Área
+1985,Segunda fase,,Fortaleza,3,0,Treze,,1985-03-02,Bola na Área
+1985,Segunda fase,,Americano-RJ,0,0,Operário-MS,,1985-03-02,Bola na Área
+1985,Segunda fase,,Figueirense,3,1,Marília,,1985-03-03,Bola na Área
+1985,Segunda fase,,Catuense,0,0,Central,,1985-03-03,Bola na Área
+1985,Terceira fase,,Goytacaz,3,1,Catuense,,1985-03-13,Bola na Área
+1985,Terceira fase,,Figueirense,3,0,Operário-MS,,1985-03-13,Bola na Área
+1985,Terceira fase,,Tuna Luso,5,1,Fortaleza,,1985-03-13,Bola na Área
+1990,Primeira fase,1,Criciúma,2,1,Joinville,,1990-08-18,Bola na Área e Wikipédia pt
+1990,Primeira fase,4,Moto Club,3,0,Treze,1990-08-04,1990-09-04,Bola na Área e Wikipédia pt
+1990,Primeira fase,4,Remo,2,0,Ceará,1990-08-08,1990-09-08,Bola na Área e Wikipédia pt
+1990,Primeira fase,4,Sport,1,1,Santa Cruz,1990-08-08,1990-09-08,Bola na Área e Wikipédia pt
+1990,Primeira fase,2,Guarani,2,0,Rio Branco-AC,1990-08-18,1990-08-21,Bola na Área e Wikipédia pt
+1990,Primeira fase,3,Rio Branco-AC,1,1,XV de Piracicaba,1990-08-25,1990-09-01,Bola na Área e Wikipédia pt
+1990,Primeira fase,3,Itaperuna,1,1,Juventus-SP,1990-08-25,1990-09-01,Bola na Área e Wikipédia pt
+1990,Primeira fase,4,Rio Branco-AC,1,1,Botafogo-SP,1990-09-01,1990-09-04,Bola na Área e Wikipédia pt
+1990,Primeira fase,4,Catuense,2,1,Itaperuna,1990-09-01,1990-09-08,Bola na Área e Wikipédia pt
+1990,Primeira fase,5,Botafogo-SP,0,0,Guarani,1990-09-08,1990-09-15,Bola na Área e Wikipédia pt
+1990,Primeira fase,5,Juventus-SP,1,0,Catuense,1990-09-08,1990-09-15,Bola na Área e Wikipédia pt
+1990,Primeira fase,1,Operário-PR,3,0,Juventus-SP,1990-09-12,1990-08-18,Bola na Área e Wikipédia pt
+1990,Primeira fase,2,Itaperuna,1,0,Central,1990-09-12,1990-08-21,Bola na Área e Wikipédia pt
+1990,Primeira fase,6,Guarani,0,2,Botafogo-SP,1990-09-15,1990-09-22,Bola na Área e Wikipédia pt
+1990,Primeira fase,5,Central,1,1,Americano-RJ,1990-09-16,1990-09-15,Bola na Área e Wikipédia pt
+1990,Primeira fase,6,Rio Branco-AC,3,2,Anapolina,1990-09-22,1990-08-18,Bola na Área e Wikipédia pt
+1990,Primeira fase,7,Botafogo-SP,4,0,Rio Branco-AC,1990-09-22,1990-09-29,Bola na Área e Wikipédia pt
+1990,Primeira fase,6,Itaperuna,1,0,Americano-RJ,1990-09-22,1990-08-18,Bola na Área e Wikipédia pt
+1990,Primeira fase,7,Americano-RJ,0,0,Central,1990-09-22,1990-09-29,Bola na Área e Wikipédia pt
+1990,Primeira fase,8,XV de Piracicaba,2,0,Rio Branco-AC,1990-09-29,1990-10-02,Bola na Área e Wikipédia pt
+1990,Primeira fase,8,Americano-RJ,0,3,Catuense,1990-09-29,1990-10-06,Bola na Área e Wikipédia pt
+1990,Primeira fase,9,Itaperuna,1,1,Catuense,1990-10-02,1990-10-09,Bola na Área e Wikipédia pt
+1990,Primeira fase,8,Sport,0,0,Remo,1990-10-02,1990-09-01,Bola na Área e Wikipédia pt
+1990,Primeira fase,8,Athletico-PR,0,0,Coritiba,1990-10-06,1990-10-07,Bola na Área e Wikipédia pt
+1990,Primeira fase,10,Anapolina,1,1,XV de Piracicaba,1990-10-06,1990-10-20,Bola na Área e Wikipédia pt
+1990,Primeira fase,9,XV de Piracicaba,1,0,Botafogo-SP,1990-10-10,1990-10-13,Bola na Área e Wikipédia pt
+1990,Primeira fase,1,Americano-RJ,0,1,Itaperuna,1990-10-20,1990-09-22,Bola na Área e Wikipédia pt
+1990,Primeira fase,1,Anapolina,0,0,Rio Branco-AC,1990-10-21,1990-09-22,Bola na Área e Wikipédia pt
+1990,Primeira fase,10,Central,1,1,Itaperuna,1990-10-21,1990-10-20,Bola na Área e Wikipédia pt
+1990,Primeira fase,3,Remo,0,0,Sport,1990-10-21,1990-10-02,Bola na Área e Wikipédia pt
+1990,Primeira fase,10,Remo,1,1,Treze,1990-10-21,1990-10-20,Bola na Área e Wikipédia pt
+1990,Primeira fase,10,Sport,2,0,Ceará,1990-10-21,1990-10-20,Bola na Área e Wikipédia pt
+1990,Primeira fase,10,Moto Club,0,0,Santa Cruz,1990-10-21,1990-10-20,Bola na Área e Wikipédia pt
+1990,Segunda fase,1,Remo,0,0,Sport,1990-11-18,1990-10-28,Bola na Área e Wikipédia pt
+1990,Terceira fase,5,Sport,2,1,Juventude,1990-12-06,1990-12-05,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Maranhão,0,1,Tuna Luso,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Remo,0,1,Sampaio Corrêa,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paysandu,5,1,Rio Branco-AC,,1991-02-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,0,0,Rio Negro-AM,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Sampaio Corrêa,3,2,Maranhão,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Negro-AM,1,3,Remo,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paysandu,2,1,Tuna Luso,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-AC,1,1,Independência,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Maranhão,0,0,Rio Branco-AC,,1991-02-23,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Sampaio Corrêa,2,1,Rio Negro-AM,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Remo,0,0,Tuna Luso,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,0,3,Paysandu,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Maranhão,4,1,Independência,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Tuna Luso,0,1,Sampaio Corrêa,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paysandu,3,0,Remo,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-AC,2,1,Rio Negro-AM,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Remo,2,0,Rio Branco-AC,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Maranhão,1,0,Paysandu,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Negro-AM,1,2,Tuna Luso,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,0,1,Sampaio Corrêa,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,0,0,Remo,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Tuna Luso,1,1,Rio Branco-AC,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Maranhão,2,0,Rio Negro-AM,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paysandu,1,0,Sampaio Corrêa,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,0,1,Tuna Luso,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Sampaio Corrêa,1,0,Rio Branco-AC,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Remo,2,0,Maranhão,,1991-03-25,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paysandu,3,1,Rio Negro-AM,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,0,0,Rio Branco-AC,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Maranhão,0,2,Sampaio Corrêa,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Remo,3,0,Rio Negro-AM,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Tuna Luso,1,1,Paysandu,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Independência,2,1,Maranhão,,1991-04-04,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Negro-AM,1,1,Rio Branco-AC,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Remo,1,1,Paysandu,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Sampaio Corrêa,1,0,Tuna Luso,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-AC,0,2,Maranhão,,1991-04-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Negro-AM,0,2,Sampaio Corrêa,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Tuna Luso,0,2,Remo,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paysandu,2,0,Independência,,1991-04-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Tuna Luso,2,1,Maranhão,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Sampaio Corrêa,1,0,Remo,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-AC,0,1,Paysandu,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,1,1,Ferroviário-CE,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,1,1,América-RN,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,3,0,Parnaíba,,1991-01-26,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,4,0,Moto Club,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,4,2,Moto Club,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,1,1,América-RN,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,0,0,Fortaleza,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,1,0,Auto Esporte-PI,,1991-01-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,0,1,Ceará,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,2,0,Auto Esporte-PI,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,0,0,Ferroviário-CE,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,3,1,América-RN,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,3,1,Auto Esporte-PI,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,2,0,Ferroviário-CE,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,0,1,Fortaleza,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,1,1,ABC,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,1,1,Ferroviário-CE,,1991-02-16,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,3,0,Parnaíba,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,0,0,Ceará,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,2,4,ABC,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,1,0,Ferroviário-CE,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,5,1,Parnaíba,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,0,0,Ceará,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,2,1,Moto Club,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,2,0,Parnaíba,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,0,0,Ceará,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,1,1,Moto Club,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,3,2,Fortaleza,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,2,1,Moto Club,,1991-03-09,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,1,2,Auto Esporte-PI,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,3,3,Fortaleza,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,1,1,América-RN,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,0,2,Ceará,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,0,0,ABC,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,1,0,Ferroviário-CE,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,4,0,Parnaíba,,1991-03-16,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,1,6,ABC,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,2,0,Moto Club,,1991-03-23,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,0,1,Fortaleza,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,1,1,Parnaíba,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte-PI,2,0,América-RN,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,0,0,Ceará,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,2,1,Moto Club,,1991-03-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,ABC,1,1,Parnaíba,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,0,0,Ceará,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RN,2,1,Fortaleza,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,0,0,ABC,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,1,0,Auto Esporte-PI,,1991-04-04,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,0,0,Fortaleza,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,0,1,América-RN,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,2,2,ABC,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ferroviário-CE,0,1,Auto Esporte-PI,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ceará,0,0,ABC,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Parnaíba,1,3,Ferroviário-CE,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Moto Club,1,1,América-RN,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fortaleza,1,0,Auto Esporte-PI,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,0,0,Central,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,1,0,CSA,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,2,1,Auto Esporte,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,0,1,América-PE,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,1,1,Auto Esporte,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,0,0,Santa Cruz,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,1,1,Central,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,0,0,CRB,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,2,2,Auto Esporte,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,2,0,CSA,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,2,0,Estudantes,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Central,2,0,América-PE,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,1,1,Treze,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,3,1,Estudantes,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Central,0,0,CSA,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,1,3,Santa Cruz,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,0,0,Auto Esporte,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,0,2,CSA,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Central,0,0,Santa Cruz,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,0,1,Estudantes,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,0,0,América-PE,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,0,0,Central,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,2,1,Treze,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,6,0,CRB,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,0,0,América-PE,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Central,0,0,Treze,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,1,0,Santa Cruz,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,1,1,CRB,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,0,0,Santa Cruz,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,0,0,Treze,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,0,0,Estudantes,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,1,0,CSA,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Central,0,0,Estudantes,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,1,0,América-PE,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,2,0,Treze,,1991-03-21,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,1,1,CRB,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,3,0,Treze,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,1,3,Santa Cruz,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,1,1,Central,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Auto Esporte,1,1,Treze,,1991-04-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,1,0,Central,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,1,1,América-PE,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,2,1,CRB,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Estudantes,1,0,Auto Esporte,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,1,0,América-PE,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CSA,2,1,Central,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,2,0,CRB,,1991-04-04,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,2,0,Estudantes,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,0,1,CSA,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Central,2,1,Auto Esporte,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,1,1,Santa Cruz,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-PE,0,2,Auto Esporte,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Treze,1,2,Central,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Santa Cruz,1,1,CSA,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,CRB,2,1,Estudantes,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Confiança,0,0,Americano-RJ,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Catuense,3,1,América-RJ,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Colatina,2,0,Itaperuna,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Colatina,3,2,Fluminense-BA,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Catuense,1,1,Americano-RJ,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Confiança,1,1,América-RJ,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fluminense-BA,4,1,Confiança,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Itaperuna,2,1,Catuense,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RJ,2,0,Colatina,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Catuense,1,0,Confiança,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Americano-RJ,2,1,Colatina,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Itaperuna,2,0,Confiança,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fluminense-BA,1,0,Catuense,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Americano-RJ,1,1,América-RJ,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Americano-RJ,3,0,Fluminense-BA,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RJ,0,1,Itaperuna,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Confiança,1,1,Colatina,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Itaperuna,0,2,Americano-RJ,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Colatina,0,0,Catuense,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Itaperuna,4,2,Colatina,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Americano-RJ,1,0,Confiança,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fluminense-BA,1,1,Colatina,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Americano-RJ,2,1,Catuense,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RJ,1,0,Confiança,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Confiança,2,0,Itaperuna,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Catuense,3,1,Fluminense-BA,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-RJ,0,1,Americano-RJ,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Fluminense-BA,1,2,Americano-RJ,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Colatina,2,1,Confiança,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Itaperuna,2,0,América-RJ,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Catuense,0,2,Colatina,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Confiança,0,0,Catuense,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Confiança,0,0,Fluminense-BA,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Colatina,1,1,América-RJ,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,0,1,Taguatinga,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,0,0,Guarani,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,2,2,Anapolina,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,2,1,Vila Nova-GO,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,0,0,Atlético-GO,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,2,2,Guarani,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,0,0,Taguatinga,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,1,0,Anapolina,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,2,0,Goiânia,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,1,3,Atlético-GO,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,0,1,Guarani,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,1,0,Taguatinga,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,0,1,Atlético-GO,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,2,2,Gama,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,0,2,Novorizontino,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,0,0,Anapolina,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,1,2,Novorizontino,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,0,3,Gama,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,0,1,Anapolina,,1991-02-16,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,1,1,Vila Nova-GO,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,2,2,Gama,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,1,0,Novorizontino,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,1,0,Vila Nova-GO,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,1,1,Goiânia,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,2,1,Novorizontino,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,2,1,Taguatinga,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,2,1,Goiânia,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,1,1,Vila Nova-GO,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,2,1,Guarani,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,1,2,Taguatinga,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,3,2,Atlético-GO,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,1,1,Goiânia,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,1,1,Vila Nova-GO,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,1,1,Guarani,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,1,1,Taguatinga,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,1,1,Goiânia,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,7,0,Taguatinga,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Gama,0,1,Guarani,,1991-04-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,0,0,Anapolina,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,2,0,Atlético-GO,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Novorizontino,3,1,Gama,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,1,1,Guarani,,1991-03-20,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,5,2,Anapolina,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,0,0,Atlético-GO,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,3,0,Atlético-GO,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,3,4,Goiânia,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Vila Nova-GO,1,0,Gama,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,2,2,Novorizontino,,1991-04-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,2,0,Goiânia,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,3,0,Vila Nova-GO,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Anapolina,1,1,Gama,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,1,2,Novorizontino,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Goiânia,0,0,Novorizontino,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Atlético-GO,2,1,Gama,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Guarani,2,0,Vila Nova-GO,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Taguatinga,1,1,Anapolina,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,3,0,Inter de Limeira,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,1,4,Noroeste,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,1,1,Rio Branco-MG,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Esportivo-MG,1,1,América-MG,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,0,1,Botafogo-SP,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,2,1,XV de Piracicaba,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,1,1,Esportivo-MG,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,2,1,Ponte Preta,,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,0,0,Botafogo-SP,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Esportivo-MG,0,0,Inter de Limeira,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,1,0,Rio Branco-MG,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,2,1,América-MG,,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,1,1,América-MG,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,3,2,Noroeste,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,1,1,XV de Piracicaba,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,2,0,Esportivo-MG,,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Esportivo-MG,1,0,Botafogo-SP,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,1,0,Ponte Preta,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,2,1,Inter de Limeira,,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,1,1,Rio Branco-MG,,1991-02-16,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,4,1,Rio Branco-MG,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,1,1,América-MG,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,2,0,Noroeste,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Esportivo-MG,0,0,XV de Piracicaba,,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,1,1,Botafogo-SP,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,1,0,Esportivo-MG,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,1,1,Ponte Preta,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,1,1,Inter de Limeira,,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,0,0,Botafogo-SP,,1991-03-09,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,2,0,Esportivo-MG,,1991-03-09,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,1,1,Ponte Preta,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,3,0,XV de Piracicaba,,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,3,2,Noroeste,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,1,0,América-MG,,1991-03-16,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Esportivo-MG,1,0,Rio Branco-MG,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,1,0,Inter de Limeira,,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,0,0,Ponte Preta,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,2,1,Esportivo-MG,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,1,0,XV de Piracicaba,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,2,2,Noroeste,,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,0,2,Botafogo-SP,,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,2,0,Rio Branco-MG,,1991-03-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,2,2,Inter de Limeira,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,0,1,América-MG,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,1,0,XV de Piracicaba,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,0,1,Noroeste,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,1,0,Esportivo-MG,,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Rio Branco-MG,0,1,Botafogo-SP,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,América-MG,1,1,Inter de Limeira,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Noroeste,2,1,Ponte Preta,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,XV de Piracicaba,1,1,Esportivo-MG,,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Botafogo-SP,1,0,XV de Piracicaba,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Esportivo-MG,0,0,Noroeste,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ponte Preta,2,0,América-MG,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Inter de Limeira,1,0,Rio Branco-MG,,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,São José-SP,2,0,Campo Grande-RJ,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventus-SP,1,1,Ubiratan,,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,0,0,Joinville,1991-01-27,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Criciúma,4,0,Blumenau,1991-01-27,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Londrina,2,0,Campo Grande-RJ,1991-01-29,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Operário-PR,4,1,Juventus-SP,1991-01-30,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Campo Grande-RJ,1,0,Grêmio Maringá,1991-01-30,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,São José-SP,2,0,Ubiratan,1991-01-31,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Operário-PR,1,1,Bangu,1991-01-31,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Grêmio Maringá,0,0,Juventus-SP,1991-01-31,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Coritiba,4,0,Caxias,1991-01-31,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventude,0,0,Paraná,1991-01-31,1991-01-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Bangu,2,0,São José-SP,1991-02-03,1991-02-02,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Grêmio Maringá,0,0,Ubiratan,1991-02-03,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Coritiba,2,0,Figueirense,1991-02-03,1991-02-02,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Joinville,3,2,Caxias,1991-02-03,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Blumenau,0,0,Juventude,1991-02-03,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Grêmio Maringá,2,2,Operário-PR,1991-02-06,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Joinville,1,0,Blumenau,1991-02-06,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Caxias,2,1,Juventude,1991-02-06,1991-02-18,Bola na Área e Wikipédia pt
+1991,Primeira fase,,São José-SP,1,1,Juventus-SP,1991-02-09,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ubiratan,1,2,Londrina,1991-02-09,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,1,0,Criciúma,1991-02-09,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Coritiba,0,0,Paraná,1991-02-09,1991-02-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Criciúma,4,4,Caxias,1991-02-09,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventude,1,0,Figueirense,1991-02-09,1991-02-25,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Operário-PR,2,1,Ubiratan,1991-02-10,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Campo Grande-RJ,4,2,Ubiratan,1991-02-17,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Grêmio Maringá,2,2,Londrina,1991-02-17,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,São José-SP,0,2,Operário-PR,1991-02-17,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Blumenau,1,4,Coritiba,1991-02-17,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paraná,1,1,Joinville,1991-02-17,1991-02-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Criciúma,0,0,Juventude,1991-02-17,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Caxias,0,0,Figueirense,1991-02-17,1991-03-04,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Londrina,3,1,São José-SP,1991-02-24,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paraná,3,0,Blumenau,1991-02-24,1991-03-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Campo Grande-RJ,2,0,São José-SP,1991-03-03,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ubiratan,0,1,Juventus-SP,1991-03-03,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Joinville,2,1,Juventude,1991-03-03,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Caxias,1,1,Blumenau,1991-03-03,1991-03-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,1,1,Coritiba,1991-03-03,1991-03-10,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paraná,2,1,Criciúma,1991-03-03,1991-03-13,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Caxias,0,0,Joinville,1991-03-03,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventude,0,0,Blumenau,1991-03-03,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ubiratan,1,1,São José-SP,1991-03-06,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Bangu,1,0,Operário-PR,1991-03-06,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventus-SP,0,0,Grêmio Maringá,1991-03-06,1991-03-16,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Grêmio Maringá,1,1,Campo Grande-RJ,1991-03-06,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventus-SP,2,1,Operário-PR,1991-03-06,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Coritiba,2,1,Criciúma,1991-03-06,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,0,0,Paraná,1991-03-06,1991-03-17,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Londrina,0,0,Juventus-SP,1991-03-07,1991-02-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventus-SP,0,0,Campo Grande-RJ,1991-03-10,1991-02-06,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventus-SP,2,2,Londrina,1991-03-10,1991-03-25,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Criciúma,1,0,Joinville,1991-03-10,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Blumenau,0,0,Figueirense,1991-03-10,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventude,1,1,Coritiba,1991-03-10,1991-03-28,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paraná,1,0,Caxias,1991-03-10,1991-03-24,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Joinville,1,1,Figueirense,1991-03-10,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Blumenau,2,1,Criciúma,1991-03-10,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Campo Grande-RJ,1,1,Juventus-SP,1991-03-13,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Operário-PR,2,3,Grêmio Maringá,1991-03-13,1991-04-04,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Caxias,0,2,Coritiba,1991-03-13,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paraná,2,0,Juventude,1991-03-13,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Londrina,3,2,Ubiratan,1991-03-17,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,3,1,Juventude,1991-03-17,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Caxias,1,0,Criciúma,1991-03-17,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Coritiba,3,2,Blumenau,1991-03-17,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Joinville,0,4,Paraná,1991-03-17,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Criciúma,3,0,Figueirense,1991-03-17,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventude,2,1,Caxias,1991-03-17,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,São José-SP,0,3,Grêmio Maringá,1991-03-24,1991-03-30,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Ubiratan,2,3,Campo Grande-RJ,1991-03-24,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Operário-PR,3,1,São José-SP,1991-03-24,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Blumenau,1,3,Joinville,1991-03-24,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Paraná,1,0,Coritiba,1991-03-24,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventude,2,1,Criciúma,1991-03-24,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,1,1,Caxias,1991-03-24,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Londrina,3,1,Bangu,1991-03-30,1991-03-31,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Juventus-SP,3,2,São José-SP,1991-03-31,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Campo Grande-RJ,0,1,Bangu,1991-03-31,1991-04-03,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Londrina,3,1,Grêmio Maringá,1991-03-31,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Bangu,2,0,Ubiratan,1991-03-31,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Blumenau,1,1,Paraná,1991-03-31,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Coritiba,1,1,Joinville,1991-03-31,1991-04-14,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Bangu,0,0,Juventus-SP,1991-04-03,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,São José-SP,1,1,Londrina,1991-04-14,1991-04-07,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Joinville,2,2,Criciúma,1991-04-14,1991-01-27,Bola na Área e Wikipédia pt
+1991,Primeira fase,,Figueirense,0,0,Blumenau,1991-04-14,1991-01-27,Bola na Área e Wikipédia pt
+1994,Segunda fase,,Moto Club,1,1,América-RN,,1994-10-30,Bola na Área
+1994,Segunda fase,,América-RN,1,0,Moto Club,,1994-11-02,Bola na Área
+1994,Segunda fase,,Tuna Luso,2,0,Ceará,,1994-10-09,Bola na Área
+1994,Segunda fase,,Sergipe,1,0,Americano-RJ,,1994-10-09,Bola na Área
+1994,Segunda fase,,Ceará,1,1,Americano-RJ,,1994-10-19,Bola na Área
+1994,Segunda fase,,Tuna Luso,0,1,Sergipe,,1994-10-19,Bola na Área
+1994,Segunda fase,,Tuna Luso,0,0,Americano-RJ,,1994-10-30,Bola na Área
+1994,Segunda fase,,Ceará,3,1,Sergipe,,1994-10-30,Bola na Área
+1994,Segunda fase,,Americano-RJ,3,0,Tuna Luso,,1994-10-23,Bola na Área
+1994,Segunda fase,,Sergipe,1,2,Ceará,,1994-10-23,Bola na Área
+1994,Segunda fase,,Sergipe,1,0,Tuna Luso,,1994-11-02,Bola na Área
+1994,Segunda fase,,Americano-RJ,3,1,Ceará,,1994-11-02,Bola na Área
+1994,Segunda fase,,Americano-RJ,1,0,Sergipe,,1994-11-06,Bola na Área
+1994,Segunda fase,,Ceará,6,1,Tuna Luso,,1994-11-06,Bola na Área
+1994,Segunda fase,,Mogi Mirim,1,1,Goiás,,1994-11-02,Bola na Área
+1994,Segunda fase,,Goiás,2,0,Mogi Mirim,,1994-10-30,Bola na Área
+1994,Segunda fase,,Ponte Preta,0,1,Juventude,,1994-10-16,Bola na Área
+1994,Segunda fase,,Goiatuba,1,1,Juventude,,1994-10-19,Bola na Área
+1994,Segunda fase,,Goiatuba,1,0,Ponte Preta,,1994-10-23,Bola na Área
+1994,Segunda fase,,Ponte Preta,2,2,Goiatuba,,1994-10-30,Bola na Área
+1994,Segunda fase,,Juventude,2,0,Goiatuba,,1994-11-03,Bola na Área
+1994,Segunda fase,,Juventude,5,3,Ponte Preta,,1994-11-06,Bola na Área
+1997,Segunda fase,,Gama,3,0,ABC,,1997-10-02,Bola na Área
+1997,Segunda fase,,Gama,3,1,ABC,,1997-10-07,Bola na Área
+1997,Segunda fase,,Ceará,1,1,Vila Nova-GO,,1997-10-02,Bola na Área
+1997,Segunda fase,,Ceará,1,0,Vila Nova-GO,,1997-10-07,Bola na Área
+1997,Segunda fase,,CRB,2,0,Americano-RJ,,1997-10-02,Bola na Área
+1997,Segunda fase,,CRB,5,1,Americano-RJ,,1997-10-07,Bola na Área
+1997,Segunda fase,,Ponte Preta,2,1,XV de Piracicaba,,1997-10-02,Bola na Área
+1997,Segunda fase,,Ponte Preta,1,0,XV de Piracicaba,,1997-10-07,Bola na Área
+1997,Segunda fase,,Londrina,1,0,Náutico,,1997-10-02,Bola na Área
+1997,Segunda fase,,Londrina,1,1,Náutico,,1997-10-07,Bola na Área
+1997,Segunda fase,,Tuna Luso,0,0,Paysandu,,1997-10-06,Bola na Área
+1997,Segunda fase,,Tuna Luso,4,0,Paysandu,,1997-10-08,Bola na Área
+1997,Segunda fase,,Joinville,2,1,Atlético-GO,,1997-10-02,Bola na Área
+1997,Fase final,6,América-MG,1,0,Vila Nova-GO,1997-09-21,1997-12-07,Bola na Área
+1997,Segunda fase,,Vila Nova-GO,2,0,Ceará,1997-09-28,1997-09-29,Bola na Área
+1997,Segunda fase,,XV de Piracicaba,1,1,Ponte Preta,1997-09-28,1997-09-26,Bola na Área
+1997,Segunda fase,,Náutico,2,1,Londrina,1997-09-28,1997-09-29,Bola na Área
+1997,Terceira fase,1,Náutico,2,1,Gama,1997-10-13,1997-10-17,Bola na Área
+1997,Terceira fase,1,Vila Nova-GO,1,0,Joinville,1997-10-20,1997-10-19,Bola na Área
+1997,Terceira fase,2,Gama,0,1,CRB,1997-10-24,1997-10-23,Bola na Área
+1997,Terceira fase,2,América-MG,2,0,Vila Nova-GO,1997-10-25,1997-10-23,Bola na Área
+1997,Terceira fase,2,Joinville,1,1,Tuna Luso,1997-10-25,1997-10-23,Bola na Área
+1997,Terceira fase,3,CRB,2,0,Náutico,1997-10-26,1997-10-27,Bola na Área
+1997,Terceira fase,3,Gama,0,0,Ponte Preta,1997-10-26,1997-10-27,Bola na Área
+1997,Terceira fase,3,Vila Nova-GO,2,1,Tuna Luso,1997-10-27,1997-10-26,Bola na Área
+1997,Terceira fase,4,Náutico,4,0,CRB,1997-11-01,1997-11-02,Bola na Área
+1997,Terceira fase,6,Ponte Preta,4,2,CRB,1997-11-08,1997-11-09,Bola na Área
+1997,Terceira fase,6,Gama,2,2,Náutico,1997-11-08,1997-11-09,Bola na Área
+1997,Terceira fase,6,Joinville,1,2,Vila Nova-GO,1997-11-09,1997-11-08,Bola na Área
+1997,Terceira fase,6,América-MG,5,0,Tuna Luso,1997-11-09,1997-11-08,Bola na Área
+1997,Fase final,2,América-MG,2,0,Náutico,1997-11-18,1997-11-19,Bola na Área
+1998,Primeira fase,2,Remo,0,1,Náutico,1998-08-08,1998-08-09,Bola na Área
+1998,Primeira fase,2,Criciúma,4,2,Vila Nova-GO,1998-08-08,1998-08-09,Bola na Área
+1998,Primeira fase,2,Botafogo-SP,2,1,Volta Redonda,1998-08-08,1998-08-09,Bola na Área
+1998,Primeira fase,3,Náutico,0,1,Atlético-GO,1998-08-12,1998-08-16,Bola na Área
+1998,Primeira fase,3,Vila Nova-GO,0,0,Santa Cruz,1998-08-17,1998-08-16,Bola na Área
+1998,Primeira fase,3,XV de Piracicaba,2,1,Gama,1998-08-17,1998-08-12,Bola na Área
+1998,Primeira fase,3,Tuna Luso,3,0,Americano-RJ,1998-08-17,1998-08-16,Bola na Área
+1998,Primeira fase,3,Fluminense-BA,1,1,Paysandu,1998-08-17,1998-08-12,Bola na Área
+1998,Primeira fase,3,CRB,3,2,ABC,1998-08-17,1998-08-16,Bola na Área
+1998,Primeira fase,3,Joinville,2,1,Juventus-SP,1998-08-17,1998-08-16,Bola na Área
+1998,Primeira fase,4,União São João,1,1,Remo,1998-08-19,1998-08-23,Bola na Área
+1998,Primeira fase,4,Sampaio Corrêa,0,2,Botafogo-SP,1998-08-22,1998-08-23,Bola na Área
+1998,Primeira fase,4,Santa Cruz,1,0,Criciúma,1998-08-22,1998-08-23,Bola na Área
+1998,Primeira fase,4,XV de Piracicaba,3,2,Tuna Luso,1998-08-22,1998-08-23,Bola na Área
+1998,Primeira fase,4,Gama,1,2,Ceará,1998-08-22,1998-08-23,Bola na Área
+1998,Primeira fase,4,Americano-RJ,1,1,Bahia,1998-08-22,1998-08-23,Bola na Área
+1998,Primeira fase,4,Paysandu,2,0,Juventus-SP,1998-08-22,1998-08-23,Bola na Área
+1998,Primeira fase,4,CRB,2,2,Fluminense-BA,1998-08-22,1998-08-24,Bola na Área
+1998,Primeira fase,5,Náutico,1,2,União São João,1998-08-26,1998-08-31,Bola na Área
+1998,Primeira fase,5,Sampaio Corrêa,1,0,Vila Nova-GO,1998-08-26,1998-08-30,Bola na Área
+1998,Primeira fase,5,Botafogo-SP,2,0,Santa Cruz,1998-08-26,1998-08-30,Bola na Área
+1998,Primeira fase,5,Ceará,0,1,XV de Piracicaba,1998-08-26,1998-08-30,Bola na Área
+1998,Primeira fase,5,Gama,3,0,Americano-RJ,1998-08-26,1998-08-30,Bola na Área
+1998,Primeira fase,5,Fluminense-BA,2,2,Joinville,1998-08-26,1998-08-27,Bola na Área
+1998,Primeira fase,5,Paysandu,0,0,CRB,1998-08-26,1998-08-30,Bola na Área
+1998,Primeira fase,5,Juventus-SP,2,2,ABC,1998-08-26,1998-08-30,Bola na Área
+1998,Primeira fase,6,Remo,3,2,Atlético-GO,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,União São João,0,0,Náutico,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,Vila Nova-GO,2,0,Sampaio Corrêa,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,Santa Cruz,1,0,Botafogo-SP,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,Tuna Luso,3,0,Bahia,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,XV de Piracicaba,6,0,Ceará,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,Americano-RJ,1,2,Gama,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,6,CRB,0,0,Paysandu,1998-09-05,1998-09-06,Bola na Área
+1998,Primeira fase,7,Remo,1,1,União São João,1998-09-09,1998-09-13,Bola na Área
+1998,Primeira fase,7,Botafogo-SP,2,0,Sampaio Corrêa,1998-09-09,1998-09-12,Bola na Área
+1998,Primeira fase,7,Volta Redonda,0,3,Vila Nova-GO,1998-09-09,1998-09-13,Bola na Área
+1998,Primeira fase,7,Ceará,1,0,Gama,1998-09-09,1998-09-13,Bola na Área
+1998,Primeira fase,7,Tuna Luso,1,2,XV de Piracicaba,1998-09-09,1998-09-13,Bola na Área
+1998,Primeira fase,7,Bahia,4,0,Americano-RJ,1998-09-09,1998-09-14,Bola na Área
+1998,Primeira fase,7,Fluminense-BA,0,0,CRB,1998-09-09,1998-09-13,Bola na Área
+1998,Primeira fase,7,Joinville,1,0,ABC,1998-09-09,1998-09-14,Bola na Área
+1998,Primeira fase,8,Atlético-GO,1,1,Náutico,1998-09-16,1998-09-20,Bola na Área
+1998,Primeira fase,8,Sampaio Corrêa,2,0,Volta Redonda,1998-09-16,1998-09-20,Bola na Área
+1998,Primeira fase,8,Santa Cruz,2,2,Vila Nova-GO,1998-09-16,1998-09-21,Bola na Área
+1998,Primeira fase,8,Bahia,1,2,Ceará,1998-09-16,1998-09-24,Bola na Área
+1998,Primeira fase,8,Americano-RJ,2,0,Tuna Luso,1998-09-16,1998-09-24,Bola na Área
+1998,Primeira fase,8,Paysandu,2,0,Fluminense-BA,1998-09-16,1998-09-20,Bola na Área
+1998,Primeira fase,8,ABC,3,1,CRB,1998-09-16,1998-09-20,Bola na Área
+1998,Primeira fase,8,Juventus-SP,1,1,Joinville,1998-09-16,1998-09-24,Bola na Área
+1998,Primeira fase,9,Náutico,1,2,Remo,1998-09-27,1998-09-28,Bola na Área
+1998,Primeira fase,9,Fluminense-BA,2,0,Juventus-SP,1998-09-27,1998-09-28,Bola na Área
+1998,Primeira fase,1,Sampaio Corrêa,1,0,Criciúma,1998-10-06,1998-08-02,Bola na Área
+1998,Primeira fase,1,Vila Nova-GO,3,1,Botafogo-SP,1998-10-06,1998-08-03,Bola na Área
+2009,Fase única,11,Juventude,2,0,Figueirense,2009-07-11,2009-07-14,Bola na Área e Transfermarkt
+2009,Fase única,10,Atlético-GO,5,0,Paraná,2009-07-12,2009-07-11,Bola na Área e Transfermarkt
+2009,Fase única,11,Duque de Caxias,1,1,Guarani,2009-07-15,2009-07-14,Bola na Área e Transfermarkt
+2009,Fase única,11,Vila Nova-GO,0,2,Vasco,2009-07-15,2009-07-14,Bola na Área e Transfermarkt
+2009,Fase única,11,Bahia,1,1,Bragantino,2009-07-15,2009-07-14,Bola na Área e Transfermarkt
+2009,Fase única,11,ABC,0,4,São Caetano,2009-07-15,2009-07-14,Bola na Área e Transfermarkt
+2009,Fase única,11,Portuguesa,2,1,Atlético-GO,2009-07-15,2009-07-14,Bola na Área e Transfermarkt
+2009,Fase única,14,Paraná,1,3,ABC,2009-07-25,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,14,Ceará,2,0,Ipatinga,2009-07-25,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,13,Brasiliense,0,1,Atlético-GO,2009-07-26,2009-07-25,Bola na Área e Transfermarkt
+2009,Fase única,14,Portuguesa,4,3,Guarani,2009-07-29,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,14,Vasco,2,1,Fortaleza,2009-07-29,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,14,Bahia,2,2,Juventude,2009-07-29,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,14,América-RN,1,4,Bragantino,2009-07-29,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,14,Atlético-GO,3,0,Duque de Caxias,2009-07-29,2009-07-28,Bola na Área e Transfermarkt
+2009,Fase única,17,Juventude,1,2,São Caetano,2009-08-08,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,16,ABC,1,2,Duque de Caxias,2009-08-09,2009-08-08,Bola na Área e Transfermarkt
+2009,Fase única,17,Bahia,2,2,Ponte Preta,2009-08-12,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,17,América-RN,2,2,Vasco,2009-08-12,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,17,Duque de Caxias,2,1,Portuguesa,2009-08-12,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,17,Campinense,2,2,Paraná,2009-08-12,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,17,Brasiliense,1,1,ABC,2009-08-12,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,17,Fortaleza,2,2,Vila Nova-GO,2009-08-12,2009-08-11,Bola na Área e Transfermarkt
+2009,Fase única,19,Bragantino,3,0,ABC,2009-08-23,2009-08-22,Bola na Área e Transfermarkt
+2009,Fase única,20,ABC,2,1,Ponte Preta,2009-08-26,2009-08-25,Bola na Área e Transfermarkt
+2009,Fase única,20,Duque de Caxias,1,4,Campinense,2009-08-26,2009-08-25,Bola na Área e Transfermarkt
+2009,Fase única,20,São Caetano,3,0,Bragantino,2009-08-26,2009-08-25,Bola na Área e Transfermarkt
+2009,Fase única,20,Brasiliense,0,1,Vasco,2009-08-26,2009-08-25,Bola na Área e Transfermarkt
+2009,Fase única,20,Atlético-GO,4,1,América-RN,2009-08-26,2009-08-25,Bola na Área e Transfermarkt
+2009,Fase única,20,Ceará,1,1,Juventude,2009-08-26,2009-08-25,Bola na Área e Transfermarkt
+2009,Fase única,24,Paraná,1,1,Juventude,2009-09-12,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,24,Ipatinga,2,0,Bragantino,2009-09-12,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,24,Atlético-GO,1,0,Campinense,2009-09-12,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,23,América-RN,0,0,São Caetano,2009-09-13,2009-09-12,Bola na Área e Transfermarkt
+2009,Fase única,24,São Caetano,0,1,Vasco,2009-09-16,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,24,ABC,3,0,Bahia,2009-09-16,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,24,Duque de Caxias,4,3,Fortaleza,2009-09-16,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,24,Brasiliense,0,0,América-RN,2009-09-16,2009-09-15,Bola na Área e Transfermarkt
+2009,Fase única,27,Portuguesa,2,0,Bragantino,2009-09-26,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,27,Campinense,1,3,Ceará,2009-09-26,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,27,Fortaleza,1,0,Ipatinga,2009-09-26,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,26,ABC,1,0,América-RN,2009-09-27,2009-09-26,Bola na Área e Transfermarkt
+2009,Fase única,27,Vasco,1,2,Figueirense,2009-09-30,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,27,São Caetano,1,2,Guarani,2009-09-30,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,27,Bahia,1,2,Duque de Caxias,2009-09-30,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,27,Vila Nova-GO,1,0,Juventude,2009-09-30,2009-09-29,Bola na Área e Transfermarkt
+2009,Fase única,31,ABC,2,3,Vasco,2009-10-17,2009-10-20,Bola na Área e Transfermarkt
+2009,Fase única,31,Duque de Caxias,2,1,São Caetano,2009-10-17,2009-10-20,Bola na Área e Transfermarkt
+2009,Fase única,31,Vila Nova-GO,2,1,Figueirense,2009-10-17,2009-10-20,Bola na Área e Transfermarkt
+2009,Fase única,30,Ipatinga,1,1,Paraná,2009-10-18,2009-10-17,Bola na Área e Transfermarkt
+2009,Fase única,31,Paraná,2,0,Guarani,2009-10-21,2009-10-20,Bola na Área e Transfermarkt
+2009,Fase única,31,Brasiliense,2,0,Ipatinga,2009-10-21,2009-10-20,Bola na Área e Transfermarkt
+2009,Fase única,31,Fortaleza,0,1,Atlético-GO,2009-10-21,2009-10-20,Bola na Área e Transfermarkt
+2009,Fase única,37,Vasco,0,1,Portuguesa,2009-11-14,2009-11-21,Bola na Área e Transfermarkt

@@ -77,8 +77,27 @@ class Tabela:
     linha: int = 0
 
 
+# 2º nível sem página própria: (página, início do trecho, fim do trecho). D-10: a Série B 2000 não oficial é o Módulo
+# Amarelo da Copa João Havelange, que está na página da Copa inteira
+RECORTES = {2000: ("br2000.htm", "Yellow Module\n", "Green")}
+
+
+def anos() -> list[int]:
+    """Anos com página da 2ª divisão (br{ano}l2.htm) ou trecho de outra página (RECORTES)."""
+    return sorted({int(p.name[2:6]) for p in PASTA.glob("br*l2.htm")} | set(RECORTES))
+
+
+def existe(ano: int) -> bool:
+    return ano in RECORTES or (PASTA / f"br{ano}l2.htm").exists()
+
+
 def texto(ano: int, arquivo: str | None = None) -> str:
     """Texto puro da página (tira as tags e as entidades; tabulação vira espaços)."""
+    if arquivo is None and ano in RECORTES:
+        pagina, ini, fim = RECORTES[ano]
+        t = texto(ano, pagina)
+        i = t.index(ini)
+        return t[i:t.index(fim, i + len(ini))]
     bruto = (PASTA / (arquivo or f"br{ano}l2.htm")).read_bytes()
     try:
         t = bruto.decode("utf-8")
@@ -375,7 +394,7 @@ def resumo(ano: int) -> tuple[int, int, int, list[str]]:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    anos = [int(a) for a in sys.argv[1:]] or sorted(int(p.name[2:6]) for p in PASTA.glob("br*l2.htm"))
+    anos = [int(a) for a in sys.argv[1:]] or anos()   # (a lista toma o nome da função só aqui, no fim)
     for a in anos:
         nj, nt, nl, erros = resumo(a)
         print(f"{a}: {nj} jogos, {nt} tabelas ({nl} linhas), {len(erros)} divergências")

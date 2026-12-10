@@ -41,6 +41,10 @@ CSV = RAIZ / "data" / "serie_b" / "csv"
 RELATORIO = RAIZ / "docs" / "serie_b_coleta.md"
 FONTE_RSSSF = "https://rsssfbrasil.com/tablesae/br{ano}l2.htm"
 
+
+def fonte_rsssf(ano: int) -> str:
+    return "https://rsssfbrasil.com/tablesae/" + rsssf.RECORTES[ano][0] if ano in rsssf.RECORTES else FONTE_RSSSF.format(ano=ano)
+
 # campeões (RSSSF, lista de campeões da 2ª divisão) — conferência da classificação final
 CAMPEOES = {
     1971: "Villa Nova-MG", 1972: "Sampaio Corrêa", 1980: "Londrina", 1981: "Guarani", 1982: "Campo Grande-RJ", 1983: "Juventus-SP",
@@ -49,9 +53,26 @@ CAMPEOES = {
     2002: "Criciúma", 2003: "Palmeiras", 2004: "Brasiliense", 2005: "Grêmio", 2006: "Atlético-MG", 2007: "Coritiba", 2008: "Corinthians",
     2009: "Vasco", 2010: "Coritiba", 2011: "Portuguesa", 2012: "Goiás", 2013: "Palmeiras", 2014: "Joinville", 2015: "Botafogo",
     2016: "Atlético-GO", 2017: "América-MG", 2018: "Fortaleza", 2019: "Bragantino", 2020: "Chapecoense", 2021: "Botafogo",
-    2022: "Cruzeiro", 2023: "Vitória", 2024: "Santos", 2025: "Coritiba",
+    2022: "Cruzeiro", 2023: "Vitória", 2024: "Santos", 2025: "Coritiba", 2026: "Novorizontino",
 }
-ANOS = sorted(CAMPEOES)
+# 2026 em diante: o 3º ao 6º jogam um mata-mata pelas outras duas vagas (a ESPN marca a etapa "promotion-playoffs";
+# o campeão continua o 1º dos pontos corridos)
+PLAYOFF = "Playoff de acesso"
+# edições não oficiais (D-10): jogos e participações, sem título; a observação vira o aviso da edição no painel
+NAO_OFICIAIS = {
+    2000: "Edição não oficial: Módulo Amarelo da Copa João Havelange, o 2º nível de 2000 (a CBF não organizou a Série B). "
+          "Os três primeiros (Paraná, São Caetano e Remo) seguiram para a fase final da Copa, na Série A; não conta título",
+}
+ANOS = sorted(set(CAMPEOES) | set(NAO_OFICIAIS))
+# ordem final publicada, quando a página não tem a tabela da edição: 2000 pelo Módulo Amarelo (final, disputa de 3º) e,
+# abaixo, a classificação oficial da Copa João Havelange (posições 30 a 62 da RSSSF)
+ORDEM_FINAL = {
+    2000: ("Paraná", "São Caetano", "Remo", "Paysandu", "Caxias", "Náutico", "Fortaleza", "Bangu", "Figueirense", "Botafogo-SP",
+           "Avaí", "São Raimundo", "Criciúma", "Sampaio Corrêa", "CRB", "Anapolina", "Serra", "ABC", "River-PI", "Joinville",
+           "América-RN", "Ceará", "América-RJ", "CSA", "Americano-RJ", "União São João", "Nacional-AM", "XV de Piracicaba",
+           "Marcílio Dias", "Bragantino", "Desportiva-ES", "Brasil de Pelotas", "Villa Nova-MG", "Vila Nova-GO", "Londrina",
+           "Bandeirante-DF"),
+}
 
 FASES_PT = [  # nome da fase na RSSSF -> português
     (r"^fase única$", "Fase única"), (r"^(first|1st) (phase|stage)", "Primeira fase"), (r"^(second|2nd) (phase|stage)", "Segunda fase"),
@@ -131,7 +152,12 @@ CORRECOES = {
     (1982, "América-MG", "Uberaba"): (0, 1, "awd", "Vitória dada ao Uberaba (Bola na Área e ogol: 0-1). Achado QA-011."),
     (1982, "Criciúma", "Athletico-PR"): (0, 1, "awd", "Em campo 4-0; vitória dada ao Atlético-PR, o Criciúma escalou jogador irregular "
                                          "(Bola na Área e ogol: 0-1). Achado QA-011."),
+    (1972, "Atlético-BA", "Central"): (3, 1, "", "Placar 3-1 (ogol, Wikipédia pt e Bola na Área; a RSSSF dá 0-0). Achado QA-006."),
+    (1994, "Democrata-GV", "Sergipe"): (0, 0, "", "Placar 0-0 (ogol e Bola na Área; a RSSSF dá 1-1). Achado QA-010."),
 }
+# mando trocado na fonte (os gols de cada clube estão certos): (ano, mandante, visitante, data) como vêm; achado QA-009
+MANDO_INVERTIDO = {(1992, "Fortaleza", "Ceará", "1992-02-23"),   # Ceará 2-1 Fortaleza (ogol 2178921 e Bola na Área)
+                   (1992, "Ceará", "Fortaleza", "1992-03-15")}   # Fortaleza 0-0 Ceará (ogol 2178932 e Bola na Área)
 # pontos na tabela da RSSSF que não são punição (erro de soma da página): (ano, clube); achados SB-005 e SB-015
 AJUSTE_FALSO = {(2008, "Juventude"), (2009, "Juventude"),
                 # o Pleno do STJD devolveu os 3 pontos do Brusque em 18/11/2021 (a Wikipédia en mantém a punição); SB-016
@@ -142,7 +168,14 @@ FASE_DE_BAIXO = re.compile(r"relega|rebaix|repescagem|descenso", re.I)
 
 def corrigir(ano: int, partidas: list[Partida], log: list[str]) -> list[Partida]:
     """Aplica CORRECOES e tira o jogo repetido (mesma fase, mandante, visitante e placar: a página o lista duas
-    vezes; fica o de data mais nova). Achado SB-006."""
+    vezes; fica o de data mais nova). Achado SB-006. Antes, MANDO_INVERTIDO."""
+    for p in partidas:
+        if (ano, p.mandante, p.visitante, p.data) in MANDO_INVERTIDO:
+            p.mandante, p.visitante, p.gm, p.gv = p.visitante, p.mandante, p.gv, p.gm
+            troca_lado = {"mandante": "visitante", "visitante": "mandante"}
+            for g in p.gols + p.cartoes:
+                g["lado"] = troca_lado.get(g.get("lado"), g.get("lado"))
+            log.append(f"{ano}: mando invertido {p.visitante} x {p.mandante} -> {p.mandante} {p.gm}-{p.gv} {p.visitante} ({p.data})")
     for p in partidas:
         c = CORRECOES.get((ano, p.mandante, p.visitante, p.fase)) or CORRECOES.get((ano, p.mandante, p.visitante))
         if c:
@@ -165,6 +198,40 @@ def corrigir(ano: int, partidas: list[Partida], log: list[str]) -> list[Partida]
     return sorted(saida, key=lambda x: partidas.index(x))
 
 
+DATAS_REVISADAS = RAIZ / "data" / "serie_b" / "datas_revisadas.csv"
+
+
+def datas_revisadas(ano: int, partidas: list[Partida], log: list[str]) -> None:
+    """Datas da revisão (SB-017, QA-012, RC-001, RV-003, TL-003): a Bola na Área com a Wikipédia pt ou o Transfermarkt, ou
+    só a Bola na Área nos anos liberados (data/serie_b/datas_revisadas.csv). O jogo é o do mesmo mando e placar (a data de
+    antes desempata). Troca todas de uma vez (as datas velhas que ainda não mudaram não atrapalham) e desfaz as que deixam
+    um clube com 2 jogos no mesmo dia, até não sobrar nenhuma (RC-001)."""
+    with open(DATAS_REVISADAS, encoding="utf-8", newline="") as f:
+        linhas = [r for r in csv.DictReader(f) if int(r["ano"]) == ano]
+    if not linhas:
+        return
+    trocas = []   # (jogo, data de antes)
+    for r in linhas:
+        cands = [p for p in partidas if (p.mandante, p.visitante, p.gm, p.gv) == (r["mandante"], r["visitante"], int(r["gols_mandante"]), int(r["gols_visitante"]))]
+        if len(cands) > 1:
+            cands = [p for p in cands if (p.data or "") == r["data_antiga"]]
+        if len(cands) != 1:
+            log.append(f"{ano}: data revisada sem jogo único ({r['mandante']} {r['gols_mandante']}x{r['gols_visitante']} {r['visitante']}, {r['data_antiga']})")
+        elif cands[0].data != r["data"]:
+            trocas.append((cands[0], cands[0].data))
+            cands[0].data = r["data"]
+    while True:
+        no_dia = Counter((p.data, c) for p in partidas if p.data for c in (p.mandante, p.visitante))
+        ruins = [(p, d) for p, d in trocas if no_dia[(p.data, p.mandante)] > 1 or no_dia[(p.data, p.visitante)] > 1]
+        if not ruins:
+            break
+        for p, d in ruins:
+            log.append(f"{ano}: data revisada desfeita, {p.mandante} x {p.visitante} fica em {d} (em {p.data} um dos dois já joga)")
+            p.data = d
+            trocas.remove((p, d))
+    log.append(f"{ano}: {len(trocas)} datas revisadas aplicadas ({len(linhas)} na lista)")
+
+
 def aplicar_ogol(ano: int, partidas: list[Partida], log: list[str]) -> list[Partida]:
     """ogol: rodada oficial dos jogos de turno único (vale sobre a da RSSSF, que às vezes põe o jogo adiado
     na rodada em que foi jogado) e jogo que faltou nas outras fontes. Nas edições com fases, só confere placar."""
@@ -181,7 +248,7 @@ def aplicar_ogol(ano: int, partidas: list[Partida], log: list[str]) -> list[Part
     por_par = defaultdict(list)
     for p in partidas:
         por_par[(p.mandante, p.visitante)].append(p)
-    turno_unico = all(p.fase == "Fase única" for p in partidas)
+    turno_unico = all(p.fase in ("Fase única", PLAYOFF) for p in partidas)   # o mata-mata de acesso (2026) não muda a rodada dos pontos corridos
     mudou_rodada = placar_dif = mudou_data = 0
     data_ogol: dict[int, str] = {}
     novos = []
@@ -230,14 +297,28 @@ def aplicar_ogol(ano: int, partidas: list[Partida], log: list[str]) -> list[Part
         # Só troca onde há conflito (abaixo): fora disso a data do ogol às vezes é a pior (RV-003)
         elif o["data"] and p.data != o["data"] and not p.espn_id:
             data_ogol[id(p)] = o["data"]
-        if turno_unico and o["rodada"] and p.rodada != o["rodada"]:
+        if turno_unico and p.fase == "Fase única" and o["rodada"] and p.rodada != o["rodada"]:
             mudou_rodada += p.rodada is not None
             p.rodada = o["rodada"]
     no_dia = Counter((p.data, c) for p in partidas if p.data for c in (p.mandante, p.visitante))
+    recusou = 0
+    with open(DATAS_REVISADAS, encoding="utf-8", newline="") as arq:
+        revisado = any(int(r["ano"]) == ano for r in csv.DictReader(arq))
     for p in partidas:
         if id(p) in data_ogol and (no_dia[(p.data, p.mandante)] > 1 or no_dia[(p.data, p.visitante)] > 1):
-            p.data = data_ogol[id(p)]
+            novo = data_ogol[id(p)]
+            # trocaria um conflito por outro (RC-001); no ano com datas revisadas, não: a lista foi feita sobre as datas do ogol
+            # e acerta depois (em 1990 os conflitos zeram assim; com a recusa, sobravam 14)
+            if not revisado and (no_dia[(novo, p.mandante)] or no_dia[(novo, p.visitante)]):
+                recusou += 1
+                continue
+            for c in (p.mandante, p.visitante):
+                no_dia[(p.data, c)] -= 1
+                no_dia[(novo, c)] += 1
+            p.data = novo
             mudou_data += 1
+    if recusou:
+        log.append(f"{ano}: {recusou} datas do ogol recusadas (o clube já jogava no dia novo)")
     if mudou_rodada:
         log.append(f"{ano}: rodada do ogol diferente da RSSSF em {mudou_rodada} jogos (fica a do ogol, a oficial)")
     if mudou_data:
@@ -258,9 +339,15 @@ def ler_espn(ano: int) -> list[Partida]:
         m, v = nomes.casar(j["mandante"], ano), nomes.casar(j["visitante"], ano)
         utc = datetime.strptime(j["data_hora"][:16], "%Y-%m-%dT%H:%M")
         local = utc - timedelta(hours=3)
-        p = Partida(ano, "Fase única", "", None, local.strftime("%Y-%m-%d"), m or j["mandante"], v or j["visitante"],
+        fase, obs = "Fase única", ""
+        if j.get("etapa") == "promotion-playoffs":   # "1st Leg"; "2nd Leg - Vila Nova win 3-1 on aggregate"
+            fase = PLAYOFF
+            ag = re.search(r"- (.+?) win (\d+)-(\d+) on aggregate", j.get("nota") or "")
+            obs = "Jogo de volta" + (f"; {nomes.casar(ag[1], ano) or ag[1]} venceu por {ag[2]}-{ag[3]} no agregado" if ag else "") \
+                if "2nd" in (j.get("nota") or "") else "Jogo de ida"
+        p = Partida(ano, fase, "", None, local.strftime("%Y-%m-%d"), m or j["mandante"], v or j["visitante"],
                     int(j["gols_mandante"]), int(j["gols_visitante"]), hora=local.strftime("%H:%M"), estadio=j["estadio"],
-                    cidade=j["cidade"], publico=j["publico"], espn_id=j["id"], fonte="ESPN")
+                    cidade=j["cidade"], publico=j["publico"], espn_id=j["id"], fonte="ESPN", obs=obs)
         for l in j["lances"]:
             lado = {"home": "mandante", "away": "visitante"}.get(l["lado"])
             mi, ac = _minuto(l["minuto"])
@@ -290,7 +377,7 @@ def clube_de(base: str, uf: str, can: dict) -> str:
 
 
 def ler_rsssf(ano: int, can: dict) -> tuple[list[Partida], list[rsssf.Tabela], list[rsssf.Jogo]]:
-    if not (rsssf.PASTA / f"br{ano}l2.htm").exists():
+    if not rsssf.existe(ano):
         return [], [], []
     jogos, tabelas = rsssf.ler(ano)
     # o mesmo nome curto pode ser de dois clubes no mesmo ano, em grupos diferentes ("Nacional" de Manaus no grupo A
@@ -309,7 +396,7 @@ def ler_rsssf(ano: int, can: dict) -> tuple[list[Partida], list[rsssf.Tabela], l
     for j in jogos:
         m, v = clube(j, j.mandante), clube(j, j.visitante)
         p = Partida(ano, fase_pt(j.fase), grupo_pt(j.grupo), j.rodada, j.data, m, v, j.gm, j.gv, especial=j.especial,
-                    obs=j.nota, gols_texto=j.gols, fonte=FONTE_RSSSF.format(ano=ano), linha=j.linha)
+                    obs=j.nota, gols_texto=j.gols, fonte=fonte_rsssf(ano), linha=j.linha)
         lidos = gols_rsssf.ler(j.gols, j.gm, j.gv, j.mandante, j.visitante)
         if lidos:
             p.gols = [{**g, "fonte": "RSSSF"} for g in lidos]
@@ -547,7 +634,7 @@ def pontos_vitoria(ano: int) -> int:
 def classificacao_final(ano: int, partidas: list[Partida], tabelas: list[rsssf.Tabela], rs_jogos: list[rsssf.Jogo],
                         can: dict, log: list[str]) -> list[dict]:
     """[{pos, clube, j, v, e, d, gp, gc, pts, ajuste, fonte}]."""
-    camp = campanha(partidas)
+    camp = campanha([p for p in partidas if p.fase != PLAYOFF])   # a tabela é a dos pontos corridos; o mata-mata de acesso fica fora
     pv = pontos_vitoria(ano)
     # 1. Wikipédia (tabela oficial, com punições)
     tw = wiki.tabela(ano)
@@ -641,6 +728,18 @@ def classificacao_final(ano: int, partidas: list[Partida], tabelas: list[rsssf.T
     return saida
 
 
+# artilheiro que a lista da RSSSF não tem ou traz diferente (SB-013): ano -> [(jogador, clube, gols, fonte)]
+ARTILHEIROS_REVISADOS = {
+    1971: [("Robilotta", "Remo", 4, "Campeões do Futebol e Wikipédia en e pt")],   # a Bola na Área põe o Horácio (Itabaiana) empatado
+    1988: [("Machado", "Inter de Limeira", 11, "Wikipédia en e Bola na Área")],
+    1989: [("Bugrão", "Anapolina", 7, "Wikipédia en e Bola na Área")],
+    1990: [("Rivelino", "Catuense", 11, "Wikipédia en e Bola na Área")],
+    2004: [("Rinaldo", "Fortaleza", 14, "Wikipédia pt e en, Bola na Área e Campeões do Futebol")],   # a RSSSF: 13, empatado com o Kuki
+    2016: [("Bill", "Ceará", 15, "RSSSF (lista de artilheiros), com o nome da Bola na Área")],
+    2026: [("Mikael", "CRB", 18, "Wikipédia pt (a ESPN dá 19, com um lance repetido; a RSSSF ainda não tem a lista)")],
+}
+
+
 def artilheiros_rsssf() -> dict[int, list[tuple[str, str, int | None]]]:
     """Lista de artilheiros da RSSSF (br2tops.htm): ano -> [(jogador, clube como está na página, gols)].
     Empate: os nomes ficam em linhas seguidas e o número de gols só na última."""
@@ -659,7 +758,7 @@ def artilheiros_rsssf() -> dict[int, list[tuple[str, str, int | None]]]:
         grupo.append((x.group(1).strip(), x.group(2).strip()))
         if x.group(3):
             saida[ano] = [(j, c, int(x.group(3))) for j, c in grupo]
-    return saida
+    return saida | ARTILHEIROS_REVISADOS
 
 
 def classificacao_rodadas(partidas: list[Partida], ajustes: dict[str, int]) -> list[tuple]:
@@ -771,6 +870,7 @@ def montar() -> tuple[dict, list[str]]:
                 partidas.append(jm)
                 log.append(f"{ano}: jogo incluído à mão (resultado do tribunal): {jm.mandante} {jm.gm}-{jm.gv} {jm.visitante}")
         partidas = corrigir(ano, partidas, log)
+        datas_revisadas(ano, partidas, log)
         inferir_rodadas(partidas, log)
         # autores só quando fecham com o placar, lado a lado (a ESPN às vezes repete ou deixa de fora um lance, ou grava o
         # gol contra como gol do time de quem chutou; achado SB-011)
@@ -790,6 +890,13 @@ def montar() -> tuple[dict, list[str]]:
         if sem_fechar:
             log.append(f"{ano}: autores dos gols descartados em {len(sem_fechar)} jogos (os lances não fecham com o placar)")
         final = classificacao_final(ano, partidas, tabelas, rs_jogos, can, log)
+        if ano in ORDEM_FINAL:   # a ordem publicada vale sobre a calculada (os números continuam os dos jogos)
+            ordem = list(ORDEM_FINAL[ano])
+            if sorted(ordem) != sorted(f["clube"] for f in final):
+                raise SystemExit(f"{ano}: ORDEM_FINAL não bate com os clubes: {sorted(set(ordem) ^ {f['clube'] for f in final})}")
+            final.sort(key=lambda f: ordem.index(f["clube"]))
+            for i, f in enumerate(final, 1):
+                f["pos"], f["fonte"] = i, "RSSSF (classificação oficial da Copa João Havelange)"
         if final and CAMPEOES.get(ano) and final[0]["clube"] != CAMPEOES[ano]:
             log.append(f"{ano}: 1º da classificação ({final[0]['clube']}) não é o campeão oficial ({CAMPEOES[ano]})")
         ajustes = {f["clube"]: f["ajuste"] for f in final if f["ajuste"]}
@@ -808,7 +915,7 @@ def gravar(dados: dict) -> None:
     info = {}
     for c in dados["can"].values():
         info[c["clube"]] = (c["uf"], c["clube_id"])
-    for nome_x, uf_x in EXTRAS.items():
+    for nome_x, uf_x in list(EXTRAS.items()) + list(nomes.NOVOS.values()):
         info.setdefault(nome_x, (uf_x, None))
     usados = {p.mandante for e in dados["edicoes"].values() for p in e["partidas"]} | \
              {p.visitante for e in dados["edicoes"].values() for p in e["partidas"]} | \
@@ -825,7 +932,8 @@ def gravar(dados: dict) -> None:
         final = e["final"]
         con.execute("INSERT INTO dim_edicao_serie_b VALUES (?,?,?,?,?,?,?,?,?,?)",
                     (ano, ano, len(final), len(ps), sum((p.gm or 0) + (p.gv or 0) for p in ps), pontos_vitoria(ano),
-                     ids.get(final[0]["clube"]) if final else None, ids.get(final[1]["clube"]) if len(final) > 1 else None, e["fontes"].strip(" +"), None))
+                     ids.get(final[0]["clube"]) if final and ano not in NAO_OFICIAIS else None,
+                     ids.get(final[1]["clube"]) if len(final) > 1 and ano not in NAO_OFICIAIS else None, e["fontes"].strip(" +"), NAO_OFICIAIS.get(ano)))
         fases = {}
         for p in ps:
             fases.setdefault(p.fase, []).append(p)
@@ -866,9 +974,10 @@ def gravar(dados: dict) -> None:
                             (ano, fase_pt(tb.fase), grupo_pt(tb.grupo) or None, r["pos"], ids.get(c), r["nome"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"], r["pts"]))
         lista = dados["artilheiros"].get(ano)
         if lista:
-            for jog, clube_txt, n in lista:
+            for jog, clube_txt, n, *fonte in lista:
                 c = nomes.casar(clube_txt, ano)
-                con.execute("INSERT INTO fato_artilheiro_serie_b VALUES (?,?,?,?,?,?)", (ano, jog, ids.get(c), clube_txt, n, "RSSSF (lista de artilheiros)"))
+                con.execute("INSERT INTO fato_artilheiro_serie_b VALUES (?,?,?,?,?,?)",
+                            (ano, jog, ids.get(c), clube_txt, n, fonte[0] if fonte else "RSSSF (lista de artilheiros)"))
         else:
             cont = Counter((g["jogador"], p.mandante if g["lado"] == "mandante" else p.visitante) for p in ps for g in p.gols
                            if g["tipo"] != "contra" and g["jogador"])

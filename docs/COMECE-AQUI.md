@@ -20,8 +20,8 @@ Nas palavras dele: "estou apenas começando".
 
 | Competição | Edições | Jogos | Onde |
 |---|---|---|---|
-| Brasileirão Série A (com Taça Brasil, Robertão e 1937) | 70 (1937–2025) | 21.468 | `db/futebol.db` (`bra-serie-a`) |
-| Brasileirão Série B (com Taça de Prata) | 44 (1971–2025) | 13.100 | `db/futebol.db` (`bra-serie-b`) |
+| Brasileirão Série A (com Taça Brasil, Robertão e 1937) | 71 (1937–2026) | 21.468 | `db/futebol.db` (`bra-serie-a`) |
+| Brasileirão Série B (com Taça de Prata) | 45 (1971–2026) | 13.100 | `db/futebol.db` (`bra-serie-b`) |
 | Brasileirão Série C (com Taça de Bronze) | 35 (1981–2025) | 7.912 | `db/futebol.db` (`bra-serie-c`), via pacote do agente de coleta |
 | Copa do Brasil | 37 (1989–2025) | 4.011 | `db/futebol.db` (`bra-copa-do-brasil`), via pacote |
 | Campeonato Argentino (1ª divisão) | 196 torneios (1891–2025) | 43.235 | `db/futebol.db` (`arg-1`), via pacote do agente América do Sul |
@@ -67,6 +67,7 @@ painel/            ── painel novo (index.html + dados/<competição>.js + es
 | `baixar_escudos.py` | Escudos em `data/escudos/` (Wikipédia pt). `PAGINAS` é a lista escrita à mão e prevalece; `paginas_auto.json` é a lista achada pela busca. |
 | `serie_b/` | Coleta da Série B, o modelo a seguir para uma competição nova. Tem leitor da RSSSF com conferência, ESPN, ogol, Wikipédia, identidade de clubes e casamento de nomes entre fontes. |
 | `historico/` | Importador da Série A antiga (1937–2002, RSSSF). |
+| `futebol/serie_a_espn.py` | Temporada nova da Série A (2026 em diante) no `brasileirao.db`, pela ESPN (jogos, gols, cartões) com a rodada do ogol, enquanto o conjunto do adaoduque (`data/jogos.csv`, 2003–2025) não tem o ano. Rodar de novo depois de um `criar_banco_brasileirao.py --reset`. A tabela oficial vem de `futebol/oficial_serie_a.py` (Wikipédia en). |
 | `importar_*.py`, `criar_banco_brasileirao.py`, `build.py` | Pipeline do banco antigo e do painel v1. |
 | `data/serie_b/` | Fontes guardadas da Série B: `rsssfbrasil/`, `espn/`, `ogol/`, `wikipedia/` e `csv/` (saída). |
 | `data/cache/` | Cache bruto de download. Fica fora do git (`.gitignore`). |

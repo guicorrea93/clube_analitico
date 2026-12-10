@@ -77,6 +77,6 @@ def resultados(ano: int) -> list[tuple[str, str, int, int]]:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    for ano in [int(a) for a in sys.argv[1:]] or range(2003, 2026):
+    for ano in [int(a) for a in sys.argv[1:]] or range(2003, 2027):
         tb = tabela(ano)
         print(ano, len(tb), "na tabela,", len(resultados(ano)), "resultados", [(r["pos"], r["nome"], r["ajuste"]) for r in tb[:3]])

@@ -17,7 +17,9 @@ Uso: python futebol/migrar_brasileirao.py
 """
 from __future__ import annotations
 
+import csv
 import json
+import re
 import sqlite3
 import sys
 import unicodedata
@@ -35,7 +37,9 @@ UFS = set("AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS 
 # estado de clubes antigos da Série A que o banco antigo não tinha (os da Série B vêm de serie_b/clubes.py)
 UF_MANUAL = {"Aliança": "RJ", "CEUB": "DF", "Corumbaense": "MS", "Francana": "SP", "GE Maringá": "PR", "Hercílio Luz": "SC",
              "J.Malucelli": "PR", "Liga da Marinha": "RJ", "Manufatora": "RJ", "Metropol": "SC", "Olaria": "RJ", "Perdigão": "SC",
-             "Potiguar": "RN", "Siderúrgica": "MG", "XV de Jaú": "SP", "Água Verde": "PR"}
+             "Potiguar": "RN", "Siderúrgica": "MG", "XV de Jaú": "SP", "Água Verde": "PR",
+             "Foz do Iguaçu EC": "PR", "AA Cabofriense": "RJ", "Lagarto EC": "SE",   # os três da Série B 1989 (CL-029)
+             "São Bernardo": "SP"}   # São Bernardo FC (Série B 2026; o dim_clube já o tinha sem estado)
 # mesmo clube com dois nomes de exibição no banco antigo -> nome que fica (o outro vai para clube_nome)
 MESCLAR = {"Comercial-SP": "Comercial-RP",   # Comercial de Ribeirão Preto (Série B o chama de Comercial-SP)
            "Grêmio Prudente": "Barueri",      # Grêmio Barueri, que jogou como Grêmio Prudente em 2010-2011
@@ -54,7 +58,13 @@ FASES_PT = {"Playoff": "Repescagem", "Final Match": "Jogo final", "Relegation Pl
             'Losers qualified to third phase of "Taça de Prata"': "Repescagem da Taça de Prata", "Semifinal -finals": "Semifinal"}
 # grupo com nome em inglês (SB-018)
 GRUPOS_PT = {"North-Northeastern Group": "Grupo Norte-Nordeste", "South-Southeastern Group": "Grupo Sul-Sudeste"}
-CIDADES = {"Ferroviário do Recife": "Recife"}
+CIDADES = {"Ferroviário do Recife": "Recife",
+           # CL-029: clubes antigos das Séries A e B sem cidade (páginas pt de cada clube e fichas do ogol); os outros da lista
+           # da revisão já ganham a cidade pelos pacotes. Comercial-PR, Nacional-GO e Santo Antônio-ES esperam conferência no ogol
+           "Aliança": "Campos dos Goytacazes", "Auto Esporte-PI": "Teresina", "CEUB": "Brasília", "Central-RJ": "Barra do Piraí",
+           "Cruzeiro do Sul-DF": "Brasília", "Defelê-DF": "Brasília", "Eletrovapo-RJ": "Niterói", "Estrela do Mar-PB": "João Pessoa",
+           "Ferroviário-MA": "São Luís", "Fonseca-RJ": "Niterói", "Guanabara-DF": "Brasília", "Guarapari": "Guarapari",
+           "Liga da Marinha": "Rio de Janeiro", "Manufatora": "Niterói", "Rabello-DF": "Brasília", "Santa Cruz-SE": "Estância"}
 # um nome de exibição que junta dois clubes no banco antigo: (nome, nome do clube antigo, estado, último ano do antigo)
 SEPARAR = [("Novorizontino", "GE Novorizontino", "SP", 1999)]   # GE Novorizontino (1973-1999) x Grêmio Novorizontino (2010+)
 TIPO_GOL = {"gol contra": "contra", "penalti": "penalti", "penalty": "penalti", "falta": "falta", "normal": "normal"}
@@ -204,10 +214,11 @@ def migrar() -> None:
     ed_b = {}
     for ano, n, pv, campeao, vice, fontes, obs in a.execute(
             "SELECT edicao_serie_b_id, num_clubes, pontos_vitoria, campeao_id, vice_id, fontes, observacao FROM dim_edicao_serie_b"):
+        nao_oficial = (obs or "").lower().startswith("edição não oficial")   # D-10 (Série B 2000): sem título
         ed_b[ano] = b.execute("""INSERT INTO edicao (competicao_id, temporada, ano_inicio, ano_fim, nome_oficial, chave, num_clubes, pontos_vitoria,
-                                                     campeao_id, vice_id, fontes, observacao) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
-                              (serie_b, str(ano), ano, ano, "Taça de Prata" if 1980 <= ano <= 1984 else None, str(ano), n, pv,
-                               novo_id.get(campeao), novo_id.get(vice), fontes, obs)).lastrowid
+                                                     campeao_id, vice_id, fontes, observacao, oficial) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                              (serie_b, str(ano), ano, ano, "Taça de Prata" if 1980 <= ano <= 1984 else "Copa João Havelange (Módulo Amarelo)" if ano == 2000 else None,
+                               str(ano), n, pv, novo_id.get(campeao), novo_id.get(vice), fontes, obs, 0 if nao_oficial else None)).lastrowid
     fase_b = {}
     for fid, ano, ordem, nome_f, ng in a.execute("SELECT fase_serie_b_id, edicao_serie_b_id, fase_ordem, fase_nome, num_grupos FROM dim_fase_serie_b"):
         tipo_f = "liga" if nome_f == "Fase única" else "grupos" if ng else "mata_mata" if any(
@@ -245,7 +256,9 @@ def migrar() -> None:
         b.execute("INSERT INTO artilheiro VALUES (?,?,?,?,?)", (ed_b[ano], jog, novo_id.get(c), n, fonte))
 
     corrigir_serie_a(b, serie_a)
+    corrigir_serie_a_rev4(b, serie_a)
     datas_serie_a(b, serie_a)
+    datas_revisadas_serie_a(b, serie_a)
     artilheiros_serie_a(b, serie_a)
     # ---- números da classificação final da Série A (somados dos jogos; pontos da última rodada quando há)
     for (ed,) in b.execute("SELECT edicao_id FROM edicao WHERE competicao_id = ?", (serie_a,)).fetchall():
@@ -291,19 +304,22 @@ def migrar() -> None:
 def corrigir_serie_a(b: sqlite3.Connection, serie_a: int) -> None:
     """Erros do banco antigo achados pela revisão (docs/revisao/bra-serie-a.md), com a fonte de cada um."""
     def jogo(chave_ed: str, mandante: str, visitante: str, extra: str = "", *args) -> int:
-        (pid,) = b.execute(f"""SELECT p.partida_id FROM partida p JOIN edicao e USING (edicao_id) JOIN clube m ON m.clube_id = p.mandante_id
-                               JOIN clube v ON v.clube_id = p.visitante_id JOIN fase f USING (fase_id)
-                               WHERE e.competicao_id = ? AND e.chave = ? AND m.nome = ? AND v.nome = ? {extra}""",
-                           (serie_a, chave_ed, mandante, visitante, *args)).fetchone()
-        return pid
+        rs = b.execute(f"""SELECT p.partida_id FROM partida p JOIN edicao e USING (edicao_id) JOIN clube m ON m.clube_id = p.mandante_id
+                           JOIN clube v ON v.clube_id = p.visitante_id JOIN fase f USING (fase_id)
+                           WHERE e.competicao_id = ? AND e.chave = ? AND m.nome = ? AND v.nome = ? {extra}""",
+                       (serie_a, chave_ed, mandante, visitante, *args)).fetchall()
+        if len(rs) != 1:   # um jogo só: o primeiro de dois já trocou o placar errado (a final de 1987, depois do SA-031)
+            raise SystemExit(f"Série A {chave_ed}: {len(rs)} jogos {mandante} x {visitante} {extra}")
+        return rs[0][0]
     cid = lambda nome: b.execute("SELECT clube_id FROM clube WHERE nome = ?", (nome,)).fetchone()[0]
     # SA-010: rodada 12 de 2009 foi Flamengo 2-2 Botafogo (mando do Flamengo); o returno, Botafogo 0-1 Flamengo
     b.execute("UPDATE partida SET mandante_id = visitante_id, visitante_id = mandante_id WHERE partida_id = ?",
               (jogo("2009", "Botafogo", "Flamengo", "AND p.rodada = 12"),))
     # SA-011: final da CBF de 1987, ida Guarani 1-1 Sport em 30/01/1988 e volta Sport 1-0 Guarani em 07/02/1988 (Wikipédia en e pt)
     b.execute("UPDATE partida SET gols_mandante = 1, gols_visitante = 1, data = '1988-01-30', observacao = ? WHERE partida_id = ?",
-              ("Final da CBF, ida: 1-1 (Catatau; Betão, de pênalti). Wikipédia en e pt.", jogo("1987", "Guarani", "Sport")))
-    b.execute("UPDATE partida SET data = '1988-02-07' WHERE partida_id = ?", (jogo("1987", "Sport", "Guarani"),))
+              ("Final da CBF, ida: 1-1 (Catatau; Betão, de pênalti). Wikipédia en e pt.", jogo("1987", "Guarani", "Sport", "AND f.nome = 'Final CBF'")))
+    # (a fase no filtro: desde o SA-031, Sport e Guarani também se enfrentam no Módulo Amarelo)
+    b.execute("UPDATE partida SET data = '1988-02-07' WHERE partida_id = ?", (jogo("1987", "Sport", "Guarani", "AND f.nome = 'Final CBF'"),))
     # SA-012: quartas de 2001, Fluminense 2-1 Ponte Preta na prorrogação (o placar guarda a prorrogação)
     b.execute("UPDATE partida SET gols_mandante = 2, gols_visitante = 1 WHERE partida_id = ?",
               (jogo("2001", "Fluminense", "Ponte Preta", "AND f.nome = 'Quartas de final'"),))
@@ -348,6 +364,61 @@ def artilheiros_serie_a(b: sqlite3.Connection, serie_a: int) -> None:
         print("  artilheiros da Série A sem edição:", sem)
 
 
+def corrigir_serie_a_rev4(b: sqlite3.Connection, serie_a: int) -> None:
+    """Achados da 4ª revisão (03/12/2026; docs/revisao/plano-banco-painel.md, seção 4), cada um com a fonte."""
+    def jogo(chave_ed: str, mandante: str, visitante: str, extra: str = "") -> int:
+        rs = b.execute(f"""SELECT p.partida_id FROM partida p JOIN edicao e USING (edicao_id) JOIN clube m ON m.clube_id = p.mandante_id
+                           JOIN clube v ON v.clube_id = p.visitante_id JOIN fase f USING (fase_id)
+                           WHERE e.competicao_id = ? AND e.chave = ? AND m.nome = ? AND v.nome = ? {extra}""",
+                       (serie_a, chave_ed, mandante, visitante)).fetchall()
+        if len(rs) != 1:
+            raise SystemExit(f"Série A {chave_ed}: {len(rs)} jogos {mandante} x {visitante} {extra}")
+        return rs[0][0]
+    placar = lambda pid, gm, gv, obs=None: b.execute(
+        "UPDATE partida SET gols_mandante = ?, gols_visitante = ?, observacao = coalesce(?, observacao) WHERE partida_id = ?", (gm, gv, obs, pid))
+    # mando invertido (com os gols), e a data quando vem
+    inverte = lambda pid, data=None: b.execute(
+        """UPDATE partida SET mandante_id = visitante_id, visitante_id = mandante_id, gols_mandante = gols_visitante,
+           gols_visitante = gols_mandante, data = coalesce(?, data) WHERE partida_id = ?""", (data, pid))
+
+    # QA-001: 2001, Bahia 3-2 Ponte Preta (rodada 18) e Fluminense 3-2 Ponte Preta nas quartas, com prorrogação; com os dois a
+    # classificação fecha com a Wikipédia en. Transfermarkt (jogos 3687306 e 4414464) e Bola na Área
+    placar(jogo("2001", "Bahia", "Ponte Preta", "AND p.rodada = 18"), 3, 2)
+    placar(jogo("2001", "Fluminense", "Ponte Preta", "AND f.nome = 'Quartas de final'"), 3, 2, "aet 3-2")
+    # QA-002: Taça Brasil 1959 (Wikipédia pt, um footballbox por jogo, e Bola na Área, que concordam)
+    placar(jogo("1959", "Atlético-MG", "Rio Branco-ES"), 2, 1)
+    b.execute("UPDATE partida SET data = '1960-03-29' WHERE partida_id = ?", (jogo("1959", "Bahia", "Santos", "AND p.data LIKE '1960%'"),))
+    b.execute("UPDATE partida SET data = '1959-09-01' WHERE partida_id = ?", (jogo("1959", "Ceará", "ABC", "AND p.data IS NULL"),))
+    inverte(jogo("1959", "Tuna Luso", "Ferroviário-MA", "AND p.data = '1959-08-23'"))        # Ferroviário-MA 1-3 Tuna
+    inverte(jogo("1959", "Ferroviário-MA", "Tuna Luso", "AND p.data = '1959-08-30'"))        # Tuna 1-3 Ferroviário-MA
+    inverte(jogo("1959", "Athletico-PR", "Hercílio Luz", "AND p.data = '1959-08-23'"))       # Hercílio Luz 1-2 Athletico-PR
+    inverte(jogo("1959", "Hercílio Luz", "Athletico-PR", "AND p.data = '1959-08-30'"))       # Athletico-PR 1-0 Hercílio Luz
+    inverte(jogo("1959", "Tuna Luso", "Sport", "AND p.data = '1959-09-13'"), "1959-09-24")   # Sport 2-2 Tuna
+    inverte(jogo("1959", "Sport", "Tuna Luso", "AND p.data = '1959-09-20'"), "1959-09-27")   # Tuna 1-3 Sport
+    # SA-017: 1979, Central 0-1 Vasco (2ª fase, 15/11/1979) e 1984, Portuguesa 0-1 Botafogo (1ª fase, 01/02/1984): a lista de
+    # jogos da Bola na Área e as tabelas finais (en, pt) dão a vitória; o banco tinha 0-0. O River-PI de 1979 (1V 4E 4D nas
+    # tabelas, com os mesmos jogos do banco) fica como está até alguém achar a decisão no jornal da época
+    placar(jogo("1979", "Central", "Vasco"), 0, 1)
+    placar(jogo("1984", "Portuguesa", "Botafogo", "AND p.data = '1984-02-01'"), 0, 1)
+    # SA-024: 2005, Brasiliense 0-1 Vasco foi resultado do STJD; em campo, 2-2 (RSSSF braz05)
+    b.execute("UPDATE partida SET resultado_especial = 'awd', observacao = ? WHERE partida_id = ?",
+              ("Em campo, 2-2. O resultado de 0-1 foi dado pelo STJD.", jogo("2005", "Brasiliense", "Vasco", "AND p.rodada = 1")))
+    # QA-004: pênaltis que só estavam na observação ("Penaltis: 5-3.", na ordem mandante-visitante) vão para as colunas
+    for pid, obs in b.execute("""SELECT p.partida_id, p.observacao FROM partida p JOIN edicao e USING (edicao_id)
+                                 WHERE e.competicao_id = ? AND p.observacao LIKE '%Penaltis: %' AND p.penaltis_mandante IS NULL""",
+                              (serie_a,)).fetchall():
+        if m := re.search(r"Penaltis: (\d+)-(\d+)", obs):
+            b.execute("UPDATE partida SET penaltis_mandante = ?, penaltis_visitante = ? WHERE partida_id = ?", (int(m[1]), int(m[2]), pid))
+    # SA-023: nomes de jogo dos artilheiros (data/coleta/bra-serie-a-artilheiros/artilheiros.csv). O painel junta os gols por
+    # clube e nome, então o "Kleber" só vira Kléber Pereira no Santos
+    for antes, depois, clube in (("Josiel Da Rocha", "Josiel", None), ("Fernandao", "Fernandão", None), ("Andre Felipe", "André Felipe", None),
+                                 ("Luciano da Rocha Neves", "Luciano", None), ("Alerrandro Barra Mansa Realino de Souza", "Alerrandro", None),
+                                 ("Kleber", "Kléber Pereira", "Santos")):
+        b.execute("""UPDATE gol SET jogador = ? WHERE jogador = ? AND partida_id IN (SELECT partida_id FROM partida JOIN edicao USING (edicao_id)
+                     WHERE competicao_id = ?) AND (? IS NULL OR clube_id = (SELECT clube_id FROM clube WHERE nome = ?))""",
+                  (depois, antes, serie_a, clube, clube))
+
+
 def datas_serie_a(b: sqlite3.Connection, serie_a: int) -> None:
     """Datas impossíveis (o mesmo clube com dois jogos no mesmo dia; achados TL-002 e SA-025): a fonte antiga põe às vezes a
     data da rodada ou a marcada antes do adiamento. Quando o calendário do ogol (data/serie_a/ogol/serie_a_{ano}.json) tem
@@ -378,6 +449,50 @@ def datas_serie_a(b: sqlite3.Connection, serie_a: int) -> None:
                 mudou += 1
     if mudou:
         print(f"  Série A: {mudou} datas trocadas pela do ogol (o mesmo clube tinha dois jogos no mesmo dia)")
+
+
+def datas_revisadas_serie_a(b: sqlite3.Connection, serie_a: int) -> None:
+    """Datas revisadas (QA-003, TL-002, SA-025): data/serie_a/datas_revisadas.csv, jogos em que a Bola na Área e o
+    Transfermarkt dão a mesma data e o banco não tinha data ou tinha outra (a de antes vem na linha e tem de bater; a lista
+    foi feita sobre as datas que o ogol já tinha trocado, por isso vem depois de datas_serie_a)."""
+    revisadas = trocadas = 0
+    with open(RAIZ / "data" / "serie_a" / "datas_revisadas.csv", encoding="utf-8", newline="") as f:
+        linhas = list(csv.DictReader(f))
+    for ano in sorted({int(r["ano"]) for r in linhas}):
+        jogos = b.execute("""SELECT p.partida_id, p.data, m.nome, v.nome, p.gols_mandante, p.gols_visitante, p.mandante_id, p.visitante_id
+                             FROM partida p JOIN edicao e USING (edicao_id) JOIN clube m ON m.clube_id = p.mandante_id
+                             JOIN clube v ON v.clube_id = p.visitante_id WHERE e.competicao_id = ? AND e.ano_inicio = ?""",
+                          (serie_a, ano)).fetchall()
+        no_dia = Counter((d, c) for _, d, _, _, _, _, m, v in jogos if d for c in (m, v))
+        falta = []   # (linha, jogo) ainda por trocar
+        for r in (r for r in linhas if int(r["ano"]) == ano):
+            revisadas += 1
+            achados = [j for j in jogos if (j[2], j[3], j[4], j[5]) == (r["mandante"], r["visitante"], int(r["gols_mandante"]), int(r["gols_visitante"]))
+                       and (j[1] or "") == r["data_antiga"]]
+            if len(achados) != 1:
+                print(f"  Série A {ano}: data revisada sem jogo único ({r['mandante']} {r['gols_mandante']}x{r['gols_visitante']} {r['visitante']}, {r['data_antiga']})")
+                continue
+            falta.append((r, achados[0]))
+        # recusa a troca que deixa um clube com 2 jogos no dia; repete enquanto alguma passa (troca em cadeia: em 1997 o
+        # Vasco x São Paulo só vai para 23/07 depois que o Vasco x Goiás sai desse dia)
+        while falta:
+            antes = len(falta)
+            for item in list(falta):
+                r, (pid, d, *_, m, v) = item
+                if no_dia[(r["data"], m)] or no_dia[(r["data"], v)]:
+                    continue
+                b.execute("UPDATE partida SET data = ? WHERE partida_id = ?", (r["data"], pid))
+                for c in (m, v):
+                    no_dia[(r["data"], c)] += 1
+                    if d:
+                        no_dia[(d, c)] -= 1
+                trocadas += 1
+                falta.remove(item)
+            if len(falta) == antes:
+                for r, (_, d, *_) in falta:
+                    print(f"  Série A {ano}: {r['mandante']} x {r['visitante']} fica em {d}: em {r['data']} um dos dois já joga")
+                break
+    print(f"  Série A: {trocadas} de {revisadas} datas revisadas aplicadas (Bola na Área e Transfermarkt)")
 
 
 def oficial_serie_a(b: sqlite3.Connection, serie_a: int) -> None:
@@ -465,9 +580,10 @@ def conferir(a: sqlite3.Connection, b: sqlite3.Connection, conflitos: list) -> N
                     a.execute("SELECT count(*) FROM fato_gol_serie_b").fetchone()[0], a.execute("SELECT count(*) FROM fato_classificacao_final_serie_b").fetchone()[0]),
     }
     # corrigir_serie_a: +1 jogo (desempate de 1959), +6 gols (3 do desempate, 2 da final de 1987, 1 da prorrogação de 2001),
-    # -9 gols (Sandro Hiroshi: 6-1 e 2-2 viram 0-1 e 0-1), +3 autores
+    # -9 gols (Sandro Hiroshi: 6-1 e 2-2 viram 0-1 e 0-1), +3 autores; corrigir_serie_a_rev4: +6 gols (Bahia 3-2 e
+    # Fluminense 3-2 em 2001, Atlético-MG 2-1 em 1959, Central 0-1 em 1979, Portuguesa 0-1 em 1984)
     j, g, au, f = origem["Série A"]
-    origem["Série A"] = (j + 1, g + 6 - 9, au + 3, f)
+    origem["Série A"] = (j + 1, g + 6 - 9 + 6, au + 3, f)
     for nome_c, (jogos, gols, autores, final) in origem.items():
         n = b.execute("""SELECT count(*), sum(coalesce(gols_mandante,0) + coalesce(gols_visitante,0)) FROM partida p JOIN edicao e USING (edicao_id)
                          JOIN competicao c USING (competicao_id) WHERE c.nome_curto = ?""", (nome_c,)).fetchone()

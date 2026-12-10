@@ -30,6 +30,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 BANCO = RAIZ / "db" / "futebol.db"
 COLETA = RAIZ / "data" / "coleta"
 PAISES = {"BRA": ("Brasil", "CONMEBOL")}   # código FIFA -> (nome, confederação); o pacote completa com competicao.json e paises.csv
+SEM_CONFEDERACAO = {"MON"}   # Mônaco não é membro da UEFA nem da FIFA: o AS Monaco joga pela federação francesa (CL4-028)
 
 
 class NomeRepetido(Exception):
@@ -105,11 +106,15 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
         paises[comp["pais"]] = (comp["pais_nome"], comp.get("confederacao"))
     for r in ler(pasta, "paises.csv"):   # países dos clubes de fora (ex.: galeses na liga inglesa): codigo,nome,confederacao
         paises[r["codigo"]] = (r["nome"], r.get("confederacao") or None)
+    for codigo in SEM_CONFEDERACAO & set(paises):
+        paises[codigo] = (paises[codigo][0], None)
     def pais(codigo: str | None) -> int | None:
         if not codigo:
             return None
         r = b.execute("SELECT pais_id FROM pais WHERE codigo = ?", (codigo,)).fetchone()
         if r:
+            if codigo in SEM_CONFEDERACAO:   # vale também para o país gravado antes por outro pacote
+                b.execute("UPDATE pais SET confederacao = NULL WHERE pais_id = ?", (r[0],))
             if codigo in paises:   # país criado antes só com o código (por um clube de outro pacote): o pacote dá o nome
                 nome, conf = paises[codigo]
                 b.execute("UPDATE pais SET nome = ?, confederacao = coalesce(confederacao, ?) WHERE pais_id = ? AND nome = codigo",
@@ -137,14 +142,14 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
         if achou:
             clube[r["clube"]] = achou[0]
             if p is not None and p == pais(comp.get("pais")):   # pacote do país do clube: vale a cidade e a região dele (RC4-020)
-                b.execute("UPDATE clube SET regiao = coalesce(?, regiao), cidade = coalesce(?, cidade) WHERE clube_id = ?",
-                          (r.get("regiao") or None, r.get("cidade") or None, achou[0]))
+                b.execute("UPDATE clube SET regiao = coalesce(?, regiao), cidade = coalesce(?, cidade), observacao = coalesce(?, observacao) WHERE clube_id = ?",
+                          (r.get("regiao") or None, r.get("cidade") or None, r.get("observacao") or None, achou[0]))
             else:
-                b.execute("UPDATE clube SET regiao = coalesce(regiao, ?), cidade = coalesce(cidade, ?) WHERE clube_id = ?",
-                          (r.get("regiao") or None, r.get("cidade") or None, achou[0]))
+                b.execute("UPDATE clube SET regiao = coalesce(regiao, ?), cidade = coalesce(cidade, ?), observacao = coalesce(observacao, ?) WHERE clube_id = ?",
+                          (r.get("regiao") or None, r.get("cidade") or None, r.get("observacao") or None, achou[0]))
         else:
-            clube[r["clube"]] = b.execute("INSERT INTO clube (nome, pais_id, regiao, cidade) VALUES (?,?,?,?)",
-                                          (r["clube"], p, r.get("regiao") or None, r.get("cidade") or None)).lastrowid
+            clube[r["clube"]] = b.execute("INSERT INTO clube (nome, pais_id, regiao, cidade, observacao) VALUES (?,?,?,?,?)",   # observacao: a cidade de cada época (D-29 a)
+                                          (r["clube"], p, r.get("regiao") or None, r.get("cidade") or None, r.get("observacao") or None)).lastrowid
             novos += 1
         for item in filter(None, (r.get("nomes_fonte") or "").split("|")):
             fonte, resto = item.split(":", 1)

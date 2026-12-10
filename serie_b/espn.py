@@ -5,7 +5,7 @@ percorre a janela de cada temporada dia a dia. De cada jogo guarda: data e hora,
 mandante e visitante (nome e id da ESPN), placar, situação, estádio, público e os
 lances (gols e cartões com minuto, jogador e clube).
 
-Uso: python serie_b/espn.py [ano ...]     (sem ano: 2010 a 2025; ano já baixado é pulado, --de-novo baixa outra vez)
+Uso: python serie_b/espn.py [ano ...]     (sem ano: 2010 a 2026; ano já baixado é pulado, --de-novo baixa outra vez)
 """
 from __future__ import annotations
 
@@ -56,6 +56,8 @@ def resumir(ev: dict) -> dict:
         "gols_mandante": times["home"].get("score"), "gols_visitante": times["away"].get("score"),
         "estadio": c.get("venue", {}).get("fullName"), "cidade": c.get("venue", {}).get("address", {}).get("city"),
         "publico": c.get("attendance"), "lances": lances,
+        # etapa da temporada ("promotion-playoffs" no mata-mata de acesso de 2026) e a nota do jogo ("1st Leg")
+        "etapa": ev.get("season", {}).get("slug"), "nota": (c.get("notes") or [{}])[0].get("headline"),
     }
 
 
@@ -74,7 +76,7 @@ def baixar(ano: int) -> list[dict]:
 if __name__ == "__main__":
     PASTA.mkdir(parents=True, exist_ok=True)
     de_novo = "--de-novo" in sys.argv
-    anos = [int(a) for a in sys.argv[1:] if a.isdigit()] or list(range(2010, 2026))
+    anos = [int(a) for a in sys.argv[1:] if a.isdigit()] or list(range(2010, 2027))
     for ano in anos:
         destino = PASTA / f"serie_b_{ano}.json"
         if destino.exists() and not de_novo:

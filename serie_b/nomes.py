@@ -43,9 +43,11 @@ EXTERNO = {
     "santa cruz": ("santa cruz", "PE"),          # desde 2010 só o do Recife jogou a Série B
 }
 # nome externo que depende do ano (ano, nome sem acento) -> nome-base da RSSSF
-EXTERNO_ANO = {(2011, "guaratingueta"): "americana", (2010, "americana"): "guaratingueta"}   # o ogol usa o nome de 2011 em 2010   # em 2011 o Guaratinguetá jogou em Americana, com esse nome
+EXTERNO_ANO = {(2011, "guaratingueta"): "americana", (2010, "americana"): "guaratingueta",
+               (1989, "esportivo passense"): ("esportivo", "MG")}   # o Esportivo de Passos (QA-012: as datas do grupo J)   # o ogol usa o nome de 2011 em 2010   # em 2011 o Guaratinguetá jogou em Americana, com esse nome
 # clubes que nunca aparecem nas páginas da RSSSF (temporadas em que a página parou no meio): nome externo -> (nome, estado)
-NOVOS: dict[str, tuple[str, str]] = {"nacional pb": ("Nacional-PB", "PB")}   # Nacional de Patos (1989), achado pela tabela de grupo
+NOVOS: dict[str, tuple[str, str]] = {"nacional pb": ("Nacional-PB", "PB"),   # Nacional de Patos (1989), achado pela tabela de grupo
+                                     "sao bernardo": ("São Bernardo", "SP")}  # São Bernardo FC, estreia em 2026 (a RSSSF ainda não tem a página)
 
 
 @lru_cache(maxsize=1)

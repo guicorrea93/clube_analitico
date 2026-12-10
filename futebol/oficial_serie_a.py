@@ -19,7 +19,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "data" / "serie_a" / "wikipedia"
-ANOS = range(2003, 2026)
+ANOS = range(2003, 2027)
 sys.path.insert(0, str(RAIZ / "serie_b"))
 import wiki  # noqa: E402  (leitor do módulo "Sports table", o mesmo da Série B)
 from wikipedia import wikitexto  # noqa: E402

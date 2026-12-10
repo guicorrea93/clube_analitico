@@ -7,7 +7,7 @@ em diante, punições de pontos e matriz de resultados).
 | Ano | Fontes | Clubes | Jogos | Gols | Gols c/ autor | Rodada | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1971 | RSSSF Brasil + ogol | 23 | 76 | 179 | 28 | 6 | Villa Nova-MG | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
-| 1972 | RSSSF Brasil + ogol | 23 | 135 | 299 | 0 | 0 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
+| 1972 | RSSSF Brasil + ogol | 23 | 135 | 303 | 0 | 0 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1980 | RSSSF Brasil + ogol | 64 | 278 | 677 | 56 | 261 | Londrina | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1981 | RSSSF Brasil + ogol | 48 | 199 | 489 | 0 | 168 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1982 | RSSSF Brasil + ogol + Wikipédia | 48 | 134 | 357 | 0 | 90 | Campo Grande-RJ | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
@@ -19,12 +19,13 @@ em diante, punições de pontos e matriz de resultados).
 | 1990 | RSSSF Brasil + ogol | 24 | 195 | 352 | 76 | 193 | Sport | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1991 | RSSSF Brasil + ogol + Wikipédia | 64 | 478 | 997 | 0 | 0 | Paysandu | RSSSF (tabela final) |
 | 1992 | RSSSF Brasil + ogol + Wikipédia | 32 | 290 | 583 | 253 | 60 | Paraná | RSSSF (tabela final) |
-| 1994 | RSSSF Brasil + ogol + Wikipédia | 24 | 174 | 421 | 0 | 0 | Juventude | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
+| 1994 | RSSSF Brasil + ogol + Wikipédia | 24 | 174 | 419 | 0 | 0 | Juventude | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1995 | RSSSF Brasil + ogol + Wikipédia | 24 | 204 | 451 | 41 | 36 | Athletico-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1996 | RSSSF Brasil + ogol | 25 | 136 | 350 | 0 | 12 | União São João | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1997 | RSSSF Brasil + ogol + Wikipédia | 25 | 159 | 391 | 0 | 36 | América-MG | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1998 | RSSSF Brasil + ogol | 24 | 179 | 420 | 0 | 156 | Gama | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1999 | RSSSF Brasil + ogol | 22 | 254 | 652 | 257 | 211 | Goiás | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
+| 2000 | RSSSF Brasil | 36 | 338 | 913 | 0 | 0 | Paraná | RSSSF (classificação oficial da Copa João Havelange) |
 | 2001 | RSSSF Brasil + ogol + Wikipédia | 28 | 388 | 1131 | 0 | 12 | Paysandu | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 2002 | RSSSF Brasil + ogol | 26 | 339 | 970 | 316 | 322 | Criciúma | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 2003 | RSSSF Brasil + ogol + Wikipédia | 24 | 312 | 930 | 897 | 303 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
@@ -50,79 +51,127 @@ em diante, punições de pontos e matriz de resultados).
 | 2023 | RSSSF Brasil + ESPN + ogol + Wikipédia | 20 | 380 | 796 | 796 | 380 | Vitória | Wikipédia (tabela oficial) |
 | 2024 | RSSSF Brasil + ESPN + ogol + Wikipédia | 20 | 380 | 832 | 826 | 380 | Santos | Wikipédia (tabela oficial) |
 | 2025 | RSSSF Brasil + ESPN + ogol + Wikipédia | 20 | 380 | 843 | 838 | 380 | Coritiba | Wikipédia (tabela oficial) |
+| 2026 | ESPN + ogol + Wikipédia | 20 | 384 | 899 | 879 | 380 | Novorizontino | Wikipédia (tabela oficial) |
 
 ## Ocorrências
 
 - 1971: placar diferente no ogol — Itabaiana x Remo: aqui 0-0, ogol 0-2
 - 1971: placar diferente no ogol — Villa Nova-MG x Ponte Preta: aqui 1-1, ogol 0-0
-- 1971: data do ogol diferente em 6 jogos (fica a do ogol, jogo a jogo)
+- 1971: data do ogol diferente em 5 jogos (fica a do ogol, jogo a jogo)
 - 1971: jogo repetido retirado: Final Remo 1-0 Villa Nova-MG (1971-12-15)
 - 1971: jogo repetido retirado: Final Villa Nova-MG 3-0 Remo (1971-12-15)
+- 1971: 4 datas revisadas aplicadas (4 na lista)
 - 1972: placar diferente no ogol — Atlético-BA x Central: aqui 0-0, ogol 3-1
+- 1972: placar corrigido Atlético-BA 0-0 -> 3-1 Central
 - 1980: jogo só no ogol, sem fase conhecida (fora): Operário-MT 0-0 Vila Nova-GO (1980-02-23, D)
 - 1980: jogo só no ogol, incluído em Primeira fase / Grupo F: Inter de Limeira 0-1 Noroeste (1980-02-24)
 - 1980: jogo só no ogol, sem fase conhecida (fora): Itumbiara 2-1 Vila Nova-GO (1980-03-02, D)
 - 1980: jogo só no ogol, sem fase conhecida (fora): Vila Nova-GO 2-0 Guará (1980-03-05, D)
 - 1980: jogo só no ogol, sem fase conhecida (fora): União-MT 1-0 Vila Nova-GO (1980-03-09, D)
 - 1980: jogo só no ogol, sem fase conhecida (fora): Vila Nova-GO 1-1 Anapolina (1980-03-13, D)
-- 1980: jogo só no ogol, sem fase conhecida (fora): Vila Nova-GO 0-1 Brasília EC (1980-03-16, D)
+- 1980: jogo só no ogol, sem fase conhecida (fora): Vila Nova-GO 0-1 Brasília (1980-03-16, D)
 - 1980: jogo só no ogol, sem fase conhecida (fora): Uberaba 0-0 Vila Nova-GO (1980-03-23, D)
 - 1981: jogo só no ogol, incluído em Primeira fase / Grupo E: América-RJ 1-1 Comercial-SP (1981-02-02)
 - 1981: placar corrigido Flamengo-PI None-None -> 2-2 Remo
 - 1981: jogo repetido retirado: Final Guarani 1-1 Anapolina (1981-03-21)
+- 1981: 12 datas revisadas aplicadas (12 na lista)
 - 1982: placar diferente no ogol — América-MG x Uberaba: aqui None-None, ogol 0-1
 - 1982: placar diferente no ogol — Criciúma x Athletico-PR: aqui None-None, ogol 0-1
 - 1982: placar diferente no ogol — Palmeiras x Operário-MT: aqui 1-0, ogol 2-0
 - 1982: data do ogol diferente em 1 jogos (fica a do ogol, jogo a jogo)
 - 1982: placar corrigido América-MG None-None -> 0-1 Uberaba
 - 1982: placar corrigido Criciúma None-None -> 0-1 Athletico-PR
+- 1982: data revisada desfeita, Sampaio Corrêa x Tiradentes-PI fica em 1982-01-28 (em 1982-01-24 um dos dois já joga)
+- 1982: data revisada desfeita, Tiradentes-PI x Fast-AM fica em 1982-02-07 (em 1982-01-27 um dos dois já joga)
+- 1982: 1 datas revisadas aplicadas (3 na lista)
 - 1983: placar diferente no ogol — Londrina x Ferroviário-CE: aqui 3-1, ogol 1-3
 - 1983: placar diferente no ogol — Joinville x Moto Club: aqui 4-2, ogol 2-4
 - 1983: placar diferente no ogol — Central x Paysandu: aqui 2-1, ogol 1-2
-- 1983: placar diferente no ogol — Brasília EC x Treze: aqui 3-0, ogol 0-3
+- 1983: placar diferente no ogol — Brasília x Treze: aqui 3-0, ogol 0-3
 - 1983: placar diferente no ogol — Fortaleza x Galícia: aqui 1-0, ogol 0-1
 - 1983: placar diferente no ogol — Mixto x Rio Branco-ES: aqui 2-1, ogol 1-2
+- 1985: 21 datas revisadas aplicadas (21 na lista)
 - 1985: classificação calculada; última fase com 3 clubes (posições abaixo do campeão são aproximadas)
 - 1988: data do ogol diferente em 1 jogos (fica a do ogol, jogo a jogo)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Santo André 2-0 Esportivo-MT (1989-09-09, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Juventude 2-0 Esportivo-MT (1989-09-09, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): São José-SP 1-0 Esportivo-MT (1989-09-13, J)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 0-1 Bragantino (1989-09-16, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 0-1 Marcílio Dias (1989-09-16, O)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 0-1 Blumenau (1989-09-20, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Volta Redonda 0-0 Esportivo-MT (1989-09-23, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Brusque 3-2 Esportivo-MT (1989-09-23, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 1-0 Novorizontino (1989-09-30, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 0-1 Glória (1989-09-30, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 1-0 Santo André (1989-10-07, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 1-1 Juventude (1989-10-07, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 0-0 Volta Redonda (1989-10-11, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Blumenau 0-0 Esportivo-MT (1989-10-11, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Bragantino 2-0 Esportivo-MT (1989-10-14, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Marcílio Dias 3-1 Esportivo-MT (1989-10-14, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 0-1 São José-SP (1989-10-21, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Esportivo-MT 1-2 Brusque (1989-10-25, O)
-- 1989: jogo só no ogol, sem fase conhecida (fora): Novorizontino 0-0 Esportivo-MT (1989-10-28, J)
 - 1989: jogo só no ogol, sem fase conhecida (fora): Glória 2-0 Esportivo-MT (1989-10-28, O)
-- 1989: data do ogol diferente em 9 jogos (fica a do ogol, jogo a jogo)
-- 1990: data do ogol diferente em 69 jogos (fica a do ogol, jogo a jogo)
+- 1989: data do ogol diferente em 14 jogos (fica a do ogol, jogo a jogo)
+- 1990: data do ogol diferente em 79 jogos (fica a do ogol, jogo a jogo)
 - 1990: jogo repetido retirado: Final Athletico-PR 1-1 Sport (1990-12-12)
 - 1990: jogo repetido retirado: Final Sport 0-0 Athletico-PR (1990-12-12)
+- 1990: 22 datas revisadas aplicadas (35 na lista)
 - 1991: placar diferente no ogol — Independência x Paysandu: aqui 0-3, ogol 3-0
-- 1991: data do ogol diferente em 38 jogos (fica a do ogol, jogo a jogo)
+- 1991: data do ogol diferente em 50 jogos (fica a do ogol, jogo a jogo)
+- 1991: data revisada desfeita, Maranhão x Sampaio Corrêa fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Tuna Luso x Paysandu fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Ferroviário-CE x Ceará fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, ABC x Parnaíba fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Santa Cruz x Central fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, CSA x CRB fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Fluminense-BA x Americano-RJ fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Novorizontino x Gama fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, América-MG x Botafogo-SP fica em None (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, XV de Piracicaba x Inter de Limeira fica em None (em 1991-04-03 um dos dois já joga)
+- 1991: data revisada desfeita, Ponte Preta x XV de Piracicaba fica em None (em 1991-04-03 um dos dois já joga)
+- 1991: data revisada desfeita, Inter de Limeira x Noroeste fica em None (em 1991-04-03 um dos dois já joga)
+- 1991: data revisada desfeita, São José-SP x Juventus-SP fica em 1991-02-24 (em 1991-02-17 um dos dois já joga)
+- 1991: data revisada desfeita, Campo Grande-RJ x Ubiratan fica em 1991-02-17 (em 1991-02-24 um dos dois já joga)
+- 1991: data revisada desfeita, Ubiratan x São José-SP fica em 1991-03-10 (em 1991-03-17 um dos dois já joga)
+- 1991: data revisada desfeita, Bangu x Operário-PR fica em 1991-03-06 (em 1991-03-17 um dos dois já joga)
+- 1991: data revisada desfeita, Grêmio Maringá x Campo Grande-RJ fica em 1991-03-06 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Juventus-SP x Operário-PR fica em 1991-03-31 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Ubiratan x Campo Grande-RJ fica em 1991-04-03 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Operário-PR x São José-SP fica em 1991-03-24 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Londrina x Grêmio Maringá fica em 1991-03-31 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Bangu x Ubiratan fica em 1991-03-31 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Bangu x Juventus-SP fica em 1991-04-03 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, São José-SP x Londrina fica em 1991-04-14 (em 1991-04-07 um dos dois já joga)
+- 1991: data revisada desfeita, Ubiratan x Londrina fica em 1991-02-09 (em 1991-02-17 um dos dois já joga)
+- 1991: data revisada desfeita, São José-SP x Operário-PR fica em 1991-02-17 (em 1991-02-24 um dos dois já joga)
+- 1991: data revisada desfeita, Campo Grande-RJ x São José-SP fica em 1991-03-03 (em 1991-03-10 um dos dois já joga)
+- 1991: data revisada desfeita, Ubiratan x Juventus-SP fica em 1991-03-03 (em 1991-03-10 um dos dois já joga)
+- 1991: data revisada desfeita, Campo Grande-RJ x Juventus-SP fica em 1991-03-25 (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Londrina x Ubiratan fica em 1991-03-17 (em 1991-04-03 um dos dois já joga)
+- 1991: data revisada desfeita, Londrina x Bangu fica em 1991-03-30 (em 1991-03-31 um dos dois já joga)
+- 1991: data revisada desfeita, Juventus-SP x São José-SP fica em 1991-03-31 (em 1991-04-03 um dos dois já joga)
+- 1991: data revisada desfeita, Campo Grande-RJ x Bangu fica em 1991-03-31 (em 1991-04-03 um dos dois já joga)
+- 1991: data revisada desfeita, Operário-PR x Juventus-SP fica em 1991-01-30 (em 1991-03-03 um dos dois já joga)
+- 1991: data revisada desfeita, Campo Grande-RJ x Grêmio Maringá fica em 1991-01-30 (em 1991-03-03 um dos dois já joga)
+- 1991: data revisada desfeita, Grêmio Maringá x Operário-PR fica em 1991-02-09 (em 1991-02-17 um dos dois já joga)
+- 1991: data revisada desfeita, Londrina x São José-SP fica em 1991-02-24 (em 1991-03-03 um dos dois já joga)
+- 1991: data revisada desfeita, Juventus-SP x Londrina fica em 1991-03-10 (em 1991-03-25 um dos dois já joga)
+- 1991: data revisada desfeita, Londrina x Campo Grande-RJ fica em 1991-01-29 (em 1991-01-30 um dos dois já joga)
+- 1991: data revisada desfeita, Operário-PR x Bangu fica em 1991-01-31 (em 1991-01-30 um dos dois já joga)
+- 1991: data revisada desfeita, Grêmio Maringá x Juventus-SP fica em 1991-01-31 (em 1991-01-30 um dos dois já joga)
+- 1991: data revisada desfeita, Grêmio Maringá x Londrina fica em 1991-02-10 (em 1991-02-24 um dos dois já joga)
+- 1991: 342 datas revisadas aplicadas (388 na lista)
 - 1991: tabela final da RSSSF x jogos — Central: tabela [14, 4, 8, 2, 10, 6] jogos [14, 4, 8, 2, 10, 7]
+- 1992: mando invertido Fortaleza x Ceará -> Ceará 2-1 Fortaleza (1992-02-23)
+- 1992: mando invertido Ceará x Fortaleza -> Fortaleza 0-0 Ceará (1992-03-15)
 - 1992: jogo repetido retirado: Final Paraná 2-1 Vitória (1992-07-05)
 - 1992: tabela final da RSSSF x jogos — Itaperuna: tabela [14, 4, 5, 5, 18, 23] jogos [14, 4, 5, 5, 17, 22]
 - 1994: placar diferente no ogol — Democrata-GV x Sergipe: aqui 1-1, ogol 0-0
 - 1994: placar diferente no ogol — Desportiva-ES x CRB: aqui 0-1, ogol 1-0
 - 1994: placar corrigido Desportiva-ES 0-1 -> 1-0 CRB
+- 1994: placar corrigido Democrata-GV 1-1 -> 0-0 Sergipe
 - 1994: jogo repetido retirado: Primeira fase Desportiva-ES 0-1 Americano-RJ (1994-09-18)
+- 1994: 22 datas revisadas aplicadas (22 na lista)
 - 1995: classificação calculada; última fase com 4 clubes (posições abaixo do campeão são aproximadas)
 - 1996: classificação calculada; última fase com 4 clubes (posições abaixo do campeão são aproximadas)
 - 1997: data do ogol diferente em 43 jogos (fica a do ogol, jogo a jogo)
+- 1997: 31 datas revisadas aplicadas (31 na lista)
 - 1997: classificação calculada; última fase com 4 clubes (posições abaixo do campeão são aproximadas)
-- 1998: data do ogol diferente em 88 jogos (fica a do ogol, jogo a jogo)
+- 1998: data do ogol diferente em 81 jogos (fica a do ogol, jogo a jogo)
 - 1998: placar corrigido Volta Redonda 2-0 -> 0-2 Santa Cruz
+- 1998: 54 datas revisadas aplicadas (54 na lista)
 - 1998: classificação calculada; última fase com 4 clubes (posições abaixo do campeão são aproximadas)
 - 1999: data do ogol diferente em 4 jogos (fica a do ogol, jogo a jogo)
 - 1999: classificação calculada; última fase com 4 clubes (posições abaixo do campeão são aproximadas)
@@ -138,7 +187,8 @@ em diante, punições de pontos e matriz de resultados).
 - 2008: placar diferente no ogol — Fortaleza x Criciúma: aqui 1-0, ogol 2-1
 - 2008: placar corrigido Fortaleza 1-0 -> 2-1 Criciúma
 - 2008: tabela final da RSSSF x jogos — Juventude: tabela [38, 16, 8, 14, 49, 46] jogos [38, 16, 8, 14, 51, 48]
-- 2009: data do ogol diferente em 73 jogos (fica a do ogol, jogo a jogo)
+- 2009: data do ogol diferente em 65 jogos (fica a do ogol, jogo a jogo)
+- 2009: 54 datas revisadas aplicadas (54 na lista)
 - 2009: tabela final da RSSSF x jogos — Duque de Caxias: tabela [38, 15, 9, 14, 55, 53] jogos [38, 15, 9, 14, 55, 55]
 - 2010: Santo André x Bragantino — RSSSF 1-3, ESPN 1-4, Wikipédia 1-3 → fica RSSSF
 - 2010: ASA x Ipatinga — RSSSF 2-1, ESPN 2-0, Wikipédia 2-1 → fica RSSSF
@@ -153,3 +203,4 @@ em diante, punições de pontos e matriz de resultados).
 - 2020: autores dos gols descartados em 6 jogos (os lances não fecham com o placar)
 - 2024: autores dos gols descartados em 3 jogos (os lances não fecham com o placar)
 - 2025: autores dos gols descartados em 2 jogos (os lances não fecham com o placar)
+- 2026: autores dos gols descartados em 5 jogos (os lances não fecham com o placar)

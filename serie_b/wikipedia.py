@@ -17,7 +17,7 @@ from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent.parent / "data" / "serie_b" / "wikipedia"
 UA = {"User-Agent": "clube-analitico/1.0 (projeto pessoal; dashboard de futebol)"}
-ANOS = [1971, 1972] + list(range(1980, 1986)) + list(range(1988, 1993)) + list(range(1994, 2000)) + list(range(2001, 2026))
+ANOS = [1971, 1972] + list(range(1980, 1986)) + list(range(1988, 1993)) + list(range(1994, 2000)) + list(range(2001, 2027))
 TITULOS = {
     "pt": ["Campeonato Brasileiro de Futebol de {a} - Série B", "Campeonato Brasileiro de Futebol de {a} – Série B",
            "Campeonato Brasileiro de Futebol - Série B de {a}", "Taça de Prata de {a}"],

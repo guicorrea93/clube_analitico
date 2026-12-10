@@ -17,6 +17,7 @@ Depois de importar, rode `python -u build.py` (enriquece e gera o dashboard).
 from __future__ import annotations
 
 import re
+import sqlite3
 import sys
 from dataclasses import dataclass, field, replace
 from pathlib import Path
@@ -26,11 +27,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from base import (  # noqa: E402
     CANONICAL,
+    DATE_RE,
+    DB,
     ROOT,
     SCORE_RE,
     Fase,
     Game,
     canonical_name,
+    clean_team,
     corrigir_placar,
     gravar,
     key,
@@ -41,6 +45,7 @@ from base import (  # noqa: E402
     renomear_clube,
     separar_jogo,
     trocar_clube,
+    ymd,
 )
 
 
@@ -60,6 +65,8 @@ class Edicao:
     ajustar: Callable | None = None  # correcoes de erros da fonte
     jogos: list | None = None        # edicoes sem pagina de texto (1937): jogos escritos aqui
     ler: Callable | None = None      # leitor proprio quando o texto foge do padrao (1994): devolve os jogos
+    classificacao: list | None = None  # [(posicao, clube na grafia da fonte)] a acrescentar a classificacao final (1986)
+    fonte_classificacao: str = ""
 
 
 EDICOES: dict[str, Edicao] = {}
@@ -943,16 +950,21 @@ EDICOES["1985"] = Edicao(
 
 # ----------------------------------------------------------------------
 # 1986
-# Copa Brasil 1986 no recorte de 48 clubes usado no projeto. A RSSSF lista
-# tambem grupos inferiores/regionais; o banco e a classificacao final usam 48
-# clubes: os grupos A-D da primeira fase e os quatro vencedores dos grupos E-H
-# que entram na segunda fase (Treze, Central, Internacional-SP e Criciuma).
+# Copa Brasil 1986 com os 80 clubes que a CBF conta (D-12, 08/12/2026): na
+# primeira fase, os grupos A-D (44 clubes) e os grupos E-H (36), dos quais so
+# os vencedores (Treze, Central, Internacional-SP e Criciuma) seguem para a
+# segunda fase. Uberlandia x Ubiratan (grupo G) nao foi disputado e fica fora.
+# As posicoes 49 a 80 sao as da classificacao final da Wikipedia pt, que fecham
+# com as tabelas dos grupos E-H da RSSSF (o Mixto tem 4 pontos: a RSSSF escreve 5).
 
 def _ajustar_1986(games):
-    # Joinville x Sergipe: vitoria dada ao Joinville no tribunal (doping), sem
-    # placar atribuido na fonte.
-    return corrigir_placar(games, "Primeira fase", "Joinville", "Sergipe", 1, 0,
-                           "Resultado atribuido por W.O.; placar tratado como 1-0 para fechar a tabela oficial.")
+    # Joinville x Sergipe: 1-1 em campo; a vitoria foi dada ao Joinville no
+    # tribunal (doping), mas a tabela final conta o empate (D-12).
+    games = corrigir_placar(games, "Primeira fase", "Joinville", "Sergipe", 1, 1,
+                            "Vitoria dada ao Joinville no tribunal (doping); a tabela final conta o 1-1 de campo.")
+    # grupo F: a fonte escreve "Fluminense" num jogo do Fluminense de Feira (o do Rio estava no grupo A)
+    return trocar_clube(games, "Primeira fase", "Goytacaz", "2-1", "Fluminense", "Fluminense", "Fluminense-BA",
+                        "A fonte escreve 'Fluminense'; e o Fluminense de Feira (grupo F).")
 
 EDICOES["1986"] = Edicao(
     ano=1986,
@@ -976,35 +988,95 @@ EDICOES["1986"] = Edicao(
         "vasco da gama": "Vasco",
     },
     fases=[
-        Fase("Primeira fase", "First Phase", "Group E", "grupo", 220),
+        Fase("Primeira fase", "First Phase", "Second Phase", "grupo", 363),
         Fase("Segunda fase", "Second Phase", "Third Phase", "grupo", 288),
         Fase("Terceira fase", "Third Phase", "Quarterfinals", "mata_mata", 16, ida_volta=True),
         Fase("Quartas de final", "Quarterfinals", "Semifinals", "mata_mata", 8, ida_volta=True),
         Fase("Semifinal", "Semifinals", "Final\n", "mata_mata", 4, ida_volta=True),
         Fase("Final", "Final\n", "", "mata_mata", 2, ida_volta=True),
     ],
-    total=538,
+    total=681,
     ajustar=_ajustar_1986,
+    classificacao=list(enumerate((
+        "Juventus", "Americano", "Maranhão", "Marcílio Dias", "Rio Negro", "Goytacaz", "Moto Clube", "América-RN",
+        "Pinheiros", "Londrina", "Santo André", "Desportiva", "Guarany", "Anápolis", "CRB", "Juventude", "Catuense",
+        "Itumbiara", "Taguatinga", "Avaí", "Novo Hamburgo", "América-MG", "Ferroviário", "Ubiratan", "Fluminense-BA",
+        "Brasil (Pelotas)", "Sport Belém", "Confiança", "Mixto", "Cascavel", "River", "Uberlândia"), start=49)),
+    fonte_classificacao="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1986 (Classificação final)",
 )
 
 
 # ----------------------------------------------------------------------
 # 1987
-# Modelagem: Modulo Verde/Copa Uniao completo (16 clubes, primeira fase,
-# semifinais e final) mais a Final CBF entre os dois classificados do Modulo
-# Amarelo (Guarani e Sport). A propria RSSSF registra esses dois jogos como
-# provaveis e explica que Flamengo e Internacional nao disputaram o cruzamento
-# imposto pela CBF. Isso preserva a classificacao final do banco: Sport,
-# Guarani, Flamengo, Internacional e os demais 14 clubes do Modulo Verde.
-# Formato da fonte: "PALMEIRAS 2 x CRUZEIRO 0", datas "11/sep/87".
+# Modelagem: os dois modulos da 1a divisao da CBF (D-08 e SA-031, 08/12/2026):
+# Modulo Verde/Copa Uniao completo (16 clubes, primeira fase, semifinais e
+# final), Modulo Amarelo completo (Taca Roberto Gomes Pedrosa: 1o e 2o turnos,
+# desempates, semifinal e final) e a Final CBF entre os dois classificados do
+# Modulo Amarelo (Guarani e Sport). A propria RSSSF registra esses dois jogos
+# como provaveis e explica que Flamengo e Internacional nao disputaram o
+# cruzamento imposto pela CBF.
+# Formato da fonte: Verde "PALMEIRAS 2 x CRUZEIRO 0", datas "11/sep/87";
+# Amarelo "Bangu           1-1Joinville", datas "[Sep 13]".
+
+# Modulo Amarelo: (fase, tipo, marcador de inicio, marcador de fim, jogos)
+_AMARELO_1987 = [
+    ("Módulo Amarelo: 1º turno", "grupo", "1st Stage", "TIE-BRAKING GAME FOR FIRST PLACE", 56),
+    ("Desempate do Módulo Amarelo (1º turno)", "mata_mata", "TIE-BRAKING GAME FOR FIRST PLACE", "FINAL TABLE - 1st Stage", 1),
+    ("Módulo Amarelo: 2º turno", "grupo", "2nd Stage", "TIE-BRAKING GAME FOR SECOND PLACE", 49),
+    ("Desempate do Módulo Amarelo (2º turno)", "mata_mata", "TIE-BRAKING GAME FOR SECOND PLACE", "FINAL TABLE - 2nd Stage", 1),
+    ("Módulo Amarelo: semifinal", "mata_mata", "SEMIFINALS", "FINALS", 4),
+    ("Módulo Amarelo: final", "mata_mata", "FINALS", "Sport Recife and Guarani FC were", 2),
+]
+_JOGO_1987 = re.compile(r"^(.+?)\s+(\d+)-(\d+)\s*(\S.*?)\s*$")       # "Bangu           1-1Joinville"
+_EXTRA_1987 = re.compile(r"^(.+?)\s+(\d+)\s*[-x]\s*(\d+)\s+(.+?)$")     # "Guarani 1-0 Atlético-PR", "Sport 0x0 Guarani"
+
+
+def _ler_amarelo_1987():
+    texto = read_pre(ROOT / "data" / "rsssf_braz87.html").replace("\t", "")
+    texto = texto[texto.find("Yellow Module\n"):]
+    nomes = {"internacional": "Inter de Limeira", "rio branco": "Rio Branco-ES"}   # so no Modulo Amarelo
+    time = lambda s: nomes.get(key(s), None) or clean_team(s)
+    games, pos = [], 0
+    for ordem, (fase, tipo, ini, fim, esperado) in enumerate(_AMARELO_1987, start=4):
+        i = texto.index(ini, pos)
+        j = texto.index(fim, i + len(ini))
+        lidos, data = [], None
+        for s in (l.strip() for l in texto[i + len(ini):j].split("\n")):
+            dm = DATE_RE.match(s)
+            if dm:
+                data = ymd(1987, dm.group(1), dm.group(2))
+                continue
+            low = s.lower()
+            if low.startswith(("overtime", "penalties")):
+                x = _EXTRA_1987.match(s.split(":", 1)[1].strip())
+                g = lidos[-1]
+                if low.startswith("overtime"):   # o placar gravado inclui a prorrogacao (como nos outros anos)
+                    lidos[-1] = replace(g, gm=g.gm + int(x.group(2)), gv=g.gv + int(x.group(3)),
+                                        observacao=f"{g.observacao} Tempo normal {g.gm}-{g.gv}; prorrogacao {x.group(2)}-{x.group(3)}.".strip())
+                else:
+                    lidos[-1] = replace(g, observacao=f"{g.observacao} Penaltis: {x.group(2)}-{x.group(3)}.".strip())
+                continue
+            m = _JOGO_1987.match(s)
+            if not m or s[0].isdigit() or s.startswith(("TEAM", "GROUP")):
+                continue
+            lidos.append(Game(1987, fase, ordem, tipo, None, len(lidos) + 1, data, time(m.group(1)), time(m.group(4)),
+                              int(m.group(2)), int(m.group(3)), "https://www.rsssf.org/tablesb/braz87.html", "Módulo Amarelo."))
+        if len(lidos) != esperado:
+            raise SystemExit(f"1987 {fase}: esperava {esperado} jogos, encontrei {len(lidos)}")
+        games += lidos
+        pos = j
+    final = games[-1]   # 11 x 11 nos penaltis: os dois clubes encerraram a cobranca e dividiram o titulo do modulo
+    games[-1] = replace(final, observacao=final.observacao + " A cobranca parou em 11-11 e Sport e Guarani dividiram o titulo do Modulo Amarelo.")
+    return games
+
 
 def _ajustar_1987(games):
-    # a Final CBF nao tem jogos na pagina: os dois sao acrescentados aqui
-    return games + [
-        Game(1987, "Final CBF", 4, "mata_mata", None, 1, None, "Guarani", "Sport", 0, 0,
+    # o Modulo Amarelo vem de outro trecho da pagina; a Final CBF nao tem jogos na pagina: os dois sao acrescentados aqui
+    return games + _ler_amarelo_1987() + [
+        Game(1987, "Final CBF", 10, "mata_mata", None, 1, None, "Guarani", "Sport", 0, 0,
              "https://www.rsssf.org/tablesb/braz87.html",
              "Final CBF entre campeoes do Modulo Amarelo; RSSSF registra placar como provavel."),
-        Game(1987, "Final CBF", 4, "mata_mata", None, 1, None, "Sport", "Guarani", 1, 0,
+        Game(1987, "Final CBF", 10, "mata_mata", None, 1, None, "Sport", "Guarani", 1, 0,
              "https://www.rsssf.org/tablesb/braz87.html",
              "Final CBF entre campeoes do Modulo Amarelo; Sport campeao oficial pela CBF."),
     ]
@@ -1025,8 +1097,15 @@ EDICOES["1987"] = Edicao(
         Fase("Semifinal", "SEMIFINALS", "FINAL\n", "mata_mata", 4, obs="Módulo Verde/Copa União."),
         Fase("Final Copa Uniao", "FINAL\n", "", "mata_mata", 2, obs="Módulo Verde/Copa União."),
     ],
-    total=128,
+    total=241,
     ajustar=_ajustar_1987,
+    # nenhuma fonte junta os dois modulos: Sport e Guarani (1o e 2o, da Final CBF), o Modulo Verde (3o a 18o, como ja
+    # estava) e os outros 13 do Modulo Amarelo na ordem da tabela final dele na Wikipedia pt (que conta os desempates);
+    # o America-RJ desistiu antes de jogar e fica fora
+    classificacao=list(enumerate((
+        "Athletico-PR", "Bangu", "Vitoria", "Criciuma", "Portuguesa", "Inter de Limeira", "Treze", "Rio Branco-ES",
+        "Atletico-GO", "Ceará", "Nautico", "Joinville", "CSA"), start=19)),
+    fonte_classificacao="https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_1987 (Módulo Amarelo, Classificação final)",
 )
 
 
@@ -1971,11 +2050,41 @@ def montar(ed: Edicao) -> list[Game]:
         CANONICAL.update(antes)
 
 
+def acrescentar_classificacao(ed: Edicao) -> None:
+    """Linhas da classificacao final que o banco antigo nao tinha (1986: posicoes 49 a 80). Idempotente."""
+    con = sqlite3.connect(DB)
+    try:
+        filtro = ("edicao_id = ?", ed.edicao) if ed.edicao else ("competicao_nome = 'Campeonato Brasileiro'", None)
+        eid = con.execute(f"SELECT edicao_nacional_id FROM dim_edicao_nacional WHERE temporada_id = ? AND {filtro[0]}",
+                          (ed.ano,) + ((filtro[1],) if filtro[1] else ())).fetchone()[0]
+        clubes = con.execute("SELECT clube_id, nome FROM dim_clube").fetchall()
+        por_nome, por_chave = {n: (cid, n) for cid, n in clubes}, {key(n): (cid, n) for cid, n in clubes}
+        linhas = []
+        for pos, nome in ed.classificacao:   # como import_year: o nome exato antes da chave ("Avai" e "Avaí")
+            c = canonical_name(nome)
+            achou = por_nome.get(c) or por_chave.get(key(c))
+            if not achou:
+                raise SystemExit(f"{ed.ano}: clube da classificacao nao encontrado em dim_clube: {nome}")
+            linhas.append((eid, ed.ano, achou[0], pos, ed.fonte_classificacao, ""))
+        posicoes = [x[3] for x in linhas]
+        con.execute(f"DELETE FROM fato_classificacao_final_nacional WHERE edicao_nacional_id = ? AND posicao IN ({','.join('?' * len(posicoes))})",
+                    (eid, *posicoes))
+        con.executemany("INSERT INTO fato_classificacao_final_nacional (edicao_nacional_id, temporada_id, clube_id, posicao, fonte, observacao) "
+                        "VALUES (?, ?, ?, ?, ?, ?)", linhas)
+        n = con.execute("SELECT count(*) FROM fato_classificacao_final_nacional WHERE edicao_nacional_id = ?", (eid,)).fetchone()[0]
+        con.execute("UPDATE dim_edicao_nacional SET num_clubes = ? WHERE edicao_nacional_id = ?", (n, eid))
+        con.commit()
+    finally:
+        con.close()
+
+
 def importar(chave: str) -> None:
     ed = EDICOES[chave]
     antes = dict(CANONICAL)
     CANONICAL.update(ed.nomes)  # import_year tambem resolve nomes
     try:
+        if ed.classificacao:
+            acrescentar_classificacao(ed)
         gravar(ed.ano, ed.fonte, montar(ed), total=ed.total, edicao=ed.edicao)
     finally:
         CANONICAL.clear()

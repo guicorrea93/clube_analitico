@@ -56,7 +56,8 @@ ALIAS = {
     "jundiai": "paulista",   # o Paulista de Jundiaí jogou como Etti Jundiaí de 1999 a 2002 (mesmo clube)
 }
 # nome de exibição de clube só da Série B, quando o nome sozinho confunde
-EXIBIR = {("brasil", "AL"): "Brasil-AL", ("uniao", "MT"): "União-MT"}
+EXIBIR = {("brasil", "AL"): "Brasil-AL", ("uniao", "MT"): "União-MT",
+          ("bandeirante", "DF"): "Bandeirante-DF"}   # 2000; o mesmo nome das coletas (Série C, D e Copa do Brasil)
 # grafias que dependem do estado (nome-base, estado) -> nome-base do mesmo clube na Série A
 ALIAS_UF = {
     ("brasil", "RS"): "brasil de pelotas", ("brasilia", "DF"): "brasilia ec", ("internacional", "SP"): "inter de limeira",
@@ -143,7 +144,7 @@ def resolver_ano(ano: int) -> dict[str, tuple[str, str | None, str]]:
 
 
 def resolver_todos() -> dict[int, dict[str, tuple[str, str | None, str]]]:
-    anos = sorted(int(p.name[2:6]) for p in rsssf.PASTA.glob("br*l2.htm"))
+    anos = rsssf.anos()
     por_ano = {a: resolver_ano(a) for a in anos}
     # 5. o mesmo nome em outros anos, quando sempre foi do mesmo estado
     visto: dict[str, set] = defaultdict(set)

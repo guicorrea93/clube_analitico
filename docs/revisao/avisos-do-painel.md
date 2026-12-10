@@ -71,8 +71,7 @@ competição a que pertence.
   - 1985/86: o Sharjah em 1º; o campeão (Al-Nasr de Dubai) e o vice (Al-Wasl) não estão na tabela, e os pontos
     (8, 9, 8, 6...) parecem de outra coisa.
 
-  O painel mostra o campeão oficial e a tabela com outro clube em 1º. (1989/90 tem o mesmo efeito, mas é esperado: o
-  título saiu no desempate fora da tabela.)
+  O painel mostra o campeão oficial e a tabela com outro clube em 1º.
 
 ### Agente Europa
 
@@ -105,3 +104,89 @@ também não. A uru-2 tem escudo em 25 dos 69 clubes (o ogol só cobre a 1ª div
 - **A2-009 (agente 2, 08/12):** os acessos falsos da A2 seguem no ar porque o `bra-sp-1` põe XV de Jaú (1951),
   Catanduvense (1980), Francana (2002) e Atlético Sorocaba (2003) na classificação (RC4-014).
 - ~~País AUT sem nome~~: corrigido ao carregar o aut-1 (Áustria, UEFA).
+
+## 4. Nome da época (D-03): o que cada coleta precisa pôr no pacote (08/12/2026)
+
+O painel já mostra o nome da época nas telas de uma edição (Pódio, Classificação, Resumo, Participantes, Jogos, Duelo,
+Corrida, Artilharia). "Por clube", as contagens, o escudo e o link seguem com o nome atual. O nome sai **só** de uma
+entrada nova no `nomes_fonte` do `clubes.csv`, com a fonte `epoca`:
+
+```
+epoca:Atlético Aviación:1939/40-1946/47
+epoca:Red Bull Brasil:2007-2019
+```
+
+- o período vai com as temporadas do próprio pacote (início e fim, inclusive); vale para as edições cujo ano de início
+  cai nele;
+- só o nome oficial que o clube usava, não as grafias das fontes (essas continuam com a fonte delas: `ogol:`, `rsssf:`);
+  uma entrada por período, sem sobrepor;
+- a cidade da época fica na observação do clube (D-03: o Oeste em Itápolis, A2-025); o painel não a mostra;
+- clube que só jogou com o outro nome fica com o nome da época já no cadastro (QC-D1 b: "Manchete", "Rive A.C."; QC-009,
+  CL-023).
+
+Casos que a revisão já apontou:
+- **Europa:** `esp-1` Atlético Aviación e Athletic Madrid (ES-013); `aut-1` Nicholson e o Salzburg (Austria Salzburg,
+  Casino Salzburg; AUT1-008).
+- **Brasil (agente 2):** `bra-sp-1` e `bra-sp-2` Red Bull Brasil (SP-028); `bra-ce-1` 2016 Uniclinic; `bra-mt-1`
+  Palmeiras de Cuiabá (Mato Grosso EC).
+- As outras coletas podem pôr os seus quando quiserem; a recarga do pacote basta.
+
+## 5. Escudos e a D-34 (10/12/2026)
+
+- **Revisão:** o Guilherme respondeu a D-34 em 10/12 com a recomendação (clube separado fica sem o escudo do sucessor;
+  escudo da época quando houver). O que foi feito está em `pedidos-painel.md`, seção de 10/12.
+- **Coletas:** a busca automática de escudo (`baixar_escudos.py --ogol`) agora só olha os calendários do ogol da pasta
+  `data/cache/ogol-<slug>/` da competição do clube (e os placares da ESPN da liga dele). Calendário guardado em pasta de
+  outro slug não dá mais escudo ao clube.
+- **Oceania:** Admiralty Island e Admiralty Palaiau viraram um clube só (94abeb92); o escudo repetido some na recarga.
+
+## 6. Cadastro de clubes (seção 7 do plano, 10/12/2026)
+
+Os dados estão nos pacotes; a recarga do pacote basta, o painel não precisa de mudança.
+- **Agente 2, PY-017 (D-25 e):** o "Olímpia" de SP vira "Olímpia-SP" no `clubes.csv` dos três pacotes em que aparece
+  (`bra-sp-1`, `bra-sp-2`, `bra-serie-c`), com o nome antigo nas fontes como já está (`ogol:Olímpia:...`). O "Olimpia" do
+  Paraguai fica com o nome. O escudo já é separado (CL4-001); depois da recarga, o `baixar_escudos.py` acha o do Olímpia-SP
+  pelo nome novo.
+- **Agente 2, SP-028:** Red Bull Bragantino II com `epoca:Red Bull Brasil:<anos>` nos dois paulistas (aviso 4); Humberto
+  Primeiro com cidade "São Paulo" (o pacote tem "Vila Mariana", que é bairro); no `bra-sp-1`, o `rsssf:União
+  Bandeirante:2013` do União Barbarense é erro de grafia da RSSSF e pode sair (é nome de outro clube, do Paraná). O
+  São Caetano EC já está com São Caetano do Sul, e o "Ponte Preta" do Juventus-SP já não aparece no banco.
+- **Agente Europa, CL4-028:** o carregador grava Mônaco sem confederação (lista `SEM_CONFEDERACAO` em
+  `futebol/carregar_pacotes.py`), mesmo com "UEFA" no `paises.csv` do `fra-1`; tirar de lá é opcional.
+
+## 7. Recarga geral: quem já terminou (atualizado em 10/12/2026)
+
+Combinado: refazer o `futebol.db` e publicar só quando todas as coletas terminarem e o agente de revisão der o parecer.
+
+| Coleta | Situação (recado ao agente 1) | O que recarregar |
+|---|---|---|
+| Brasil (agente 2) | pronto, 10/12 (1d570c32, 9e7a84c6) | bra-pe-1, bra-ba-1, bra-sc-1, bra-go-1, bra-ce-1, bra-mt-1 (detalhe no fim de `docs/coleta/pedidos.md`) |
+| América do Sul (agente 4) | pronto, 10/12 (até 6f1dc428, 74235d7c, 1df786b6) | par-2 (nova; liga, nível 2), par-1, par-copa e as outras da América do Sul dos commits; arg-2 e col-2 2026 esperam |
+| Europa (agente 3) | pronto, 10/12 (1de17f81, 7cba511c, 0bfde9b3) | as ligas do fim de `docs/coleta/pedidos-europa.md` e a hun-1 (83e658c8); a cro-1 espera o ok do Guilherme |
+| Ásia | pronto, 10/12 (7dd2abb3, acad6911, 5a88e4fb, b495999e, 69852980, fd24e348) | ksa-1, uae-1, irn-1, jpn-1, kor-1 (detalhe no fim de `docs/coleta/pedidos-asia.md`); jpn-1 2026 não oficial (coluna `oficial`, já lida pelo carregador desde a D-10) |
+| África | pronto, 10/12 (af7cf25f, c473fc96, fa64f1cd, b062091f, 4b0bc33c, 7dab8aae, 06674630, 2be0daa3) | as 13 ligas (egy-1, mar-1, tun-1, alg-1, rsa-1, nga-1, gha-1, cmr-1, tan-1, ang-1, cod-1, sdn-1, mli-1); saem 5 cadastros de Angola juntados pela D-66 c (Desportivo da TAAG, Diabos Verdes, Leões de Luanda, Estrela Vermelha, Mambroa do Huambo); Mali passa a 57 edições; MLI1-001 é do painel |
+| CONCACAF | pronto, 10/12 (95bc8581 a de1f098e) | as 13 ligas (mex-1, usa-1, can-1, crc-1, hon-1, gua-1, slv-1, pan-1, jam-1, cuw-1, hai-1, tri-1, sur-1); fases novas, clubes que saem/mudam de nome e a coluna `observacao` do `clubes.csv` do mex-1 (detalhe no fim de `docs/coleta/pedidos-concacaf.md`); nca-1 parada |
+| Oceania | pronto, 10/12 (cb624823, 94abeb92, 58ed993b) | as 9 ligas (nzl-1, tah-1, ncl-1, fij-1, png-1, sol-1, van-1, cok-1, sam-1); somem Takapuna City, Tauranga City United, Lae FC e Admiralty Palaiau (vira Admiralty Island) |
+
+Ids que a América do Sul atribui ao agente 1: RC4-019 (feito, 04/12), AR-034 (sai com a recarga limpa, RC4-020) e
+PE-003 (o "rebaixado" vem do pacote `per-1`, já corrigido; entra com a recarga).
+
+## 8. Série A 2026: artilheiro oficial (agente 2, 10/12/2026)
+
+O agente 1 pôs a Série A 2026 no `brasileirao.db` (ESPN + ogol). A lista oficial de artilheiros vem do
+`data/coleta/bra-serie-a-artilheiros/artilheiros.csv`, que é da coleta Brasil e ainda não tem 2026. Pela Wikipédia pt
+("Campeonato Brasileiro de Futebol de 2026 - Série A", seção Artilharia) e pela contagem dos gols da ESPN, dois empatados:
+
+```
+2026,Kevin Viveros,Athletico-PR,21,"Wikipédia (pt), Campeonato Brasileiro de Futebol de 2026 - Série A"
+2026,Pedro,Flamengo,21,"Wikipédia (pt), Campeonato Brasileiro de Futebol de 2026 - Série A"
+```
+
+Conferir na lista da Wikipédia en (List of Campeonato Brasileiro Série A top scorers), como nos outros anos, antes de pôr.
+
+## 9. Recarga de 10/12: o Italiano ficou de fora por um "Torino" de SC (agente 2, 10/12/2026)
+
+Na recarga geral de 10/12, a `ita-1` não entrou: o `bra-sc-1` (commit 9e7a84c6, D-60/D-63) cadastrou o clube "Torino"
+(SC, `fn:Torino:1964`), e o carregador não aceita o mesmo nome em dois países (o Torino FC da Itália). Pedido ao agente 2:
+trocar o nome no `clubes.csv` do `bra-sc-1` por um que diferencie, no padrão dos outros clubes de 1964 do pacote
+("Torino-SC", como "Alvorada-SC" e "14 de Julho-SC"), e avisar. O agente 1 recarrega então o `bra-sc-1` e a `ita-1`.
