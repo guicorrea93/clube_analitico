@@ -23,9 +23,10 @@ import outras_fontes  # noqa: E402
 from clubes_hon import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, REBAIXADOS_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
+import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
@@ -163,6 +164,12 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
+    if e.temporada in REBAIXADOS_OUTRAS_FONTES:   # rebaixado que a página não marca (HON1-003)
+        nome, fonte = REBAIXADOS_OUTRAS_FONTES[e.temporada]
+        r = next(r for r in linhas if r["clube"] == clube(nome, e.ano_inicio))
+        if not classificacao_comum.REBAIXADO.search(r.get("obs") or ""):
+            r["obs"] = f"{r.get('obs') or ''} relegated".strip()
+            r["nota"] = f"rebaixado: {fonte}"
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     if e.sem_jogos or e.incompleta:   # só a tabela da página: a posição publicada, com os buracos dela (SUR1-001)
@@ -342,7 +349,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                                                   r.get("nota", "")) if x)])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)
@@ -399,6 +407,8 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # nomes do ogol (escudos; revisão de 03/12, CL4-035 e HON1-007): só quando há calendários em data/cache/ogol-hon-1/
+    nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
     for c in sorted(usados):
         cid, prov, pais_c = CLUBES[c]
         partes = []
@@ -511,7 +521,7 @@ def relatorio(eds: list[dict]) -> None:
               "**Clubes:** nomes e identidades no começo de `coleta/hon-1/clubes_hon.py` (La Salle = San Pedro; Honduras = "
               "Honduras Progreso; Atlético Olanchano e Olancho FC separados). Homônimos de clubes de outros países levam a "
               "cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real Sociedad de Tocoa, Palestino de Honduras, "
-              "Independiente de Honduras, Progreso de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés, San "
+              "Independiente de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés, San "
               "Pedro de Honduras, Atlántida de La Ceiba.", "",
               "**Pontos:** 2 por vitória até 1993/94 e 3 a partir de 1994/95.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",

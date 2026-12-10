@@ -8,7 +8,7 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 
 **Fontes:** RSSSF (`data/coleta/hon-1/rsssf/`) e ESPN (liga `hon.1`: hora, estádio, público, gols com minuto e cartões, casados com os jogos da RSSSF).
 
-**Clubes:** nomes e identidades no começo de `coleta/hon-1/clubes_hon.py` (La Salle = San Pedro; Honduras = Honduras Progreso; Atlético Olanchano e Olancho FC separados). Homônimos de clubes de outros países levam a cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Progreso de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés, San Pedro de Honduras, Atlántida de La Ceiba.
+**Clubes:** nomes e identidades no começo de `coleta/hon-1/clubes_hon.py` (La Salle = San Pedro; Honduras = Honduras Progreso; Atlético Olanchano e Olancho FC separados). Homônimos de clubes de outros países levam a cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés, San Pedro de Honduras, Atlántida de La Ceiba.
 
 **Pontos:** 2 por vitória até 1993/94 e 3 a partir de 1994/95.
 

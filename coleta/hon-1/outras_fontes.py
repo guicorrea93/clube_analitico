@@ -13,6 +13,9 @@ from pathlib import Path
 from clubes_hon import clube
 from edicoes import PASTA_DADOS, Edicao
 
+# nome que a ESPN traz estragado (HON1-006): sem acento, como ela escreve os outros "Hernandez" de 2006
+NOMES_ESPN = {"Yerbi Hern?ez": "Yerbi Hernandez"}
+
 
 def _dia(s: str | None) -> int | None:
     try:
@@ -137,6 +140,7 @@ def lances_espn(g: dict) -> tuple[list[dict], list[dict]]:
             mi = int(p[0]) if p[0].isdigit() else None
             ac = int(p[1]) if len(p) > 1 and p[1].isdigit() else None
         jog = (l["jogadores"] or [None])[0]
+        jog = NOMES_ESPN.get(jog, jog)
         if l["gol"]:
             # gol contra: a ESPN marca o time que ganhou o gol
             gols.append({"lado": l["lado"], "jogador": jog, "minuto": mi, "acrescimo": ac,

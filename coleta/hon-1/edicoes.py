@@ -57,8 +57,8 @@ class Edicao:
 
     @property
     def pontos_vitoria(self) -> int:
-        """2 por vitória até 1993/94; 3 a partir de 1994/95."""
-        return 3 if self.ano_inicio >= 1994 else 2
+        """2 por vitória até 1993/94; 3 a partir de 1994/95; 1974 também 3 (HON1-005, `pontos_fora`)."""
+        return 3 if self.ano_inicio >= 1994 or self.temporada == "1974" else 2
 
     @property
     def sem_jogos(self) -> bool:
@@ -169,3 +169,9 @@ for _a in [1997] + list(range(1999, 2026)):
                                               "tabela do momento" if _t == "2020 Clausura" else ""))
     if _a == 1997:   # 1999: torneio único de transição
         EDICOES.append(_da_pagina("1999", 1999, 1999, "hond99", 0, None, "Liga Nacional de Fútbol de Honduras 1999"))
+
+# 1974 (HON1-005): RSSSF hondhist "NB: 3 points per win"; empate decidido nos pênaltis, que davam 1 ponto ao vencedor e 0 ao
+# perdedor nas rodadas 1 a 9, 2 e 1 nas rodadas 10 a 36: a classificação é a tabela publicada, sem "ajuste de pontos"
+next(x for x in EDICOES if x.temporada == "1974").pontos_fora = (
+    "3 por vitória; empate decidido nos pênaltis: 1 ponto ao vencedor e 0 ao perdedor nas rodadas 1 a 9, 2 e 1 nas rodadas "
+    "10 a 36 (RSSSF hondhist)")

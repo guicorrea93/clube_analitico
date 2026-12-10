@@ -35,6 +35,7 @@ EDICAO_ATUAL = {
     "crc-1": "/edicao/liga-costa-rica-apertura-2026/219606",   # CRC1-015 (10/12/2026)
     "gua-1": "/edicao/liga-guatemala-apertura-2026-27/224526",   # GUA1-010 (10/12/2026)
     "slv-1": "/edicao/liga-el-salvador-apertura-2026/221184",   # SLV1-011 (10/12/2026)
+    "hon-1": "/edicao/liga-honduras-apertura-2026-27/220960",   # HON1-007 (10/12/2026)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)
 

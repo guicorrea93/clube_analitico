@@ -35,7 +35,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-apertura-0094,Motagua,José Pacini,39,,normal,RSSSF
 2001-apertura-0094,Motagua,Elmer Mejía,87,,normal,RSSSF
 2001-apertura-0094,Olimpia de Tegucigalpa,Wílmer Velásquez,5,,normal,RSSSF
-2001-apertura-0094,Olimpia de Tegucigalpa,Denilson Costa (37,,,normal,RSSSF
+2001-apertura-0094,Olimpia de Tegucigalpa,Denilson Costa,37,,normal,RSSSF
 2002-clausura-0095,Marathón,Nigel de Zúniga,44,,penalti,RSSSF
 2002-clausura-0095,Marathón,Enrique Renau,49,,normal,RSSSF
 2002-clausura-0095,Marathón,Enrique Renau,52,,normal,RSSSF
@@ -86,7 +86,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-clausura-0013,Marathón,Carlos Oliva,25,,normal,RSSSF
 2006-clausura-0013,Marathón,Francisco Ramirez,74,,penalti,RSSSF
 2006-clausura-0013,Marathón,Oscar Zepeda,84,,normal,RSSSF
-2006-clausura-0013,Marathón,Pompilio Cacho 90+,,,normal,RSSSF
+2006-clausura-0013,Marathón,Pompilio Cacho,90,,normal,RSSSF
 2006-clausura-0014,Universidad,Jose Burgos,28,,penalti,RSSSF
 2006-clausura-0014,Platense de Puerto Cortés,Jose Pascini,16,,normal,RSSSF
 2006-clausura-0015,Olimpia de Tegucigalpa,Reynaldo Tilguath,12,,normal,RSSSF
@@ -161,7 +161,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-clausura-0052,Platense de Puerto Cortés,José Mauricio Pascini,61,,normal,RSSSF
 2006-clausura-0053,Olimpia de Tegucigalpa,Wilmer Velásquez,5,,normal,RSSSF
 2006-clausura-0053,Olimpia de Tegucigalpa,Wilson Palacios,15,,normal,RSSSF
-2006-clausura-0053,Olimpia de Tegucigalpa,80 pen,,,normal,RSSSF
+2006-clausura-0053,Olimpia de Tegucigalpa,Wilson Palacios,80,,penalti,RSSSF
 2006-clausura-0054,Municipal Valencia,Sebastián Martínez,72,,normal,RSSSF
 2006-clausura-0055,Motagua,Marcelo Ferreira,8,,normal,RSSSF
 2006-clausura-0055,Motagua,Víctor Bernárdez,80,,normal,RSSSF
@@ -254,7 +254,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-apertura-0034,Universidad,Harold Yepes,83,,normal,ESPN
 2006-apertura-0035,Motagua,Padro Fernandez,63,,normal,ESPN
 2006-apertura-0035,Motagua,Oscar Torlacof,81,,normal,ESPN
-2006-apertura-0036,Real España,Yerbi Hern?ez,6,,normal,ESPN
+2006-apertura-0036,Real España,Yerbi Hernandez,6,,normal,ESPN
 2006-apertura-0036,Platense de Puerto Cortés,Carlos Costly,53,,normal,ESPN
 2006-apertura-0036,Real España,Everaldo Ferreira,69,,normal,ESPN
 2006-apertura-0036,Platense de Puerto Cortés,Cristian Chaparro,90,,normal,ESPN

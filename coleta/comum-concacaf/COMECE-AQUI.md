@@ -139,8 +139,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
    GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76), o da Costa Rica (CRC1-009, 010, 011, 013, 014,
    015; no GitHub, c2a177d9), o da Guatemala (GUA1-006, 008, 009, 010; no GitHub, 62e5a6ba) e o de El Salvador
-   (SLV1-007 a 011); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e
-   Suriname já não têm id aberto; Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
+   (SLV1-007 a 011; no GitHub, 5b3f586d) e o de Honduras (HON1-003 a 007); lista dos ids no fim de
+   `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já não têm id aberto; Panamá, México,
+   EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -339,6 +340,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **"Grupo A" depois de uma fase chamada "Fase final"** volta à fase regular no leitor comum: dar à fase um nome próprio
   ("Triangulares").
 - **Tabelas de 1965/66 a 1994/95 numa página só** (`hondhist.html`): uma seção por temporada, lida como `Edicao.tabelas`.
+- **Revisão de 03/12, bloco de Honduras (10/12):**
+  - **Rebaixados que a página não marca** (HON1-003): `explicacoes.REBAIXADOS_OUTRAS_FONTES`, pela coluna "Descendido" da
+    Wikipédia es (texto em `data/coleta/hon-1/wiki/`), na última edição da temporada; a fonte vai na observação da
+    classificação. Real Patepluma (excluído por dívidas depois do Apertura 2003) marcado no Apertura 2003.
+  - **Progreso 1969/70 = Honduras Progreso** (D-65 c, HON1-004).
+  - **1974** (HON1-005): 3 por vitória, empate decidido nos pênaltis: `Edicao.pontos_fora` (sem ajuste de pontos).
+  - **Autores** (HON1-006): "(37", "90+" e "80 pen" em `autores._lado`; nome estragado da ESPN em `outras_fontes.NOMES_ESPN`.
+  - **Escudos** (HON1-007): calendários do ogol (1997/98 a 2025/26) em `data/cache/ogol-hon-1/` e os nomes no `clubes.csv`.
 
 **Vistas na Costa Rica (24/11):**
 - **Apertura e Clausura como fases do ano** (1997/98 a 2006/07): `ler_rsssf.TORNEIOS` e `FECHA` (do `ven-1`); a fase da final do

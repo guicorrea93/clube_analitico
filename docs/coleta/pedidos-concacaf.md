@@ -753,3 +753,44 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: Honduras, Panamá, México, EUA, Canadá; o CL4-006 do Suriname
    (baixo) no fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco de Honduras (`hon-1`) — 10/12/2026
+
+1. **O que foi feito:** os 4 ids de Honduras que sobraram (HON1-004 a 007) e o resto do HON1-003 (estava em parte); os
+   outros do bloco já estavam feitos (HON1-001 e 002).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `hon-1` 89 edições, 5.389 jogos, 54 clubes (-1: o Progreso de Honduras juntou no Honduras
+   Progreso), OK; conferência: 0 clubes fora da classificação (as 15 linhas de tabela não lidas já estavam no pacote
+   anterior). Varreduras do revisor nas 13 ligas: 826 achados (os mesmos; a varredura não olha os rebaixados).
+4. **Pedidos ao banco e ao painel:**
+   - recarregar `hon-1`;
+   - **rebaixados novos** (situação "rebaixado"; a fonte na observação da linha da classificação), ver item 5;
+   - **Progreso de Honduras** sai do cadastro (1969/70 vai para o Honduras Progreso);
+   - **escudos (HON1-007):** os calendários do ogol de 1997/98 a 2025/26 estão em `data/cache/ogol-hon-1/` e o
+     `clubes.csv` traz "ogol:<nome>:<anos>" de 22 clubes. Os clubes antigos que o ogol não tem ficam para a Wikipédia es no
+     `baixar_escudos.py` (PAGINAS), que é do agente 1.
+5. **Ids corrigidos:**
+   - **HON1-003:** os 14 rebaixados que faltavam, pela coluna "Descendido" da Wikipédia es (texto em
+     `data/coleta/hon-1/wiki/liga_nacional.wikitext`): 1967/68 San Pedro (perdeu a repescagem), 1982 Independiente
+     (Atlético Independiente), 1985 Universidad (a RSSSF também: "NB: Universidad relegated"), 1989/90 Curaçao, 1995/96
+     Broncos, 1999 Real Maya, 2001 Clausura Broncos, 2003 Apertura Real Patepluma, 2006 Clausura Hispano, 2011 Clausura
+     Hispano, 2012 Clausura Platense, 2023 Clausura Honduras Progreso, 2024 Clausura Vida e 2026 Clausura Victoria. Os 1967/68
+     Atlético Español e 1985 Tela Timsa (ganharam a repescagem) já não estavam marcados.
+   - **HON1-004 (D-65 c):** o "Progreso" de 1969/70 é o Honduras Progreso.
+   - **HON1-005:** 1974 com 3 pontos por vitória; a regra dos pênaltis na observação da edição (`pontos_fora`) e sem o
+     "ajuste de pontos" (era de +11 a +23 em todos os clubes).
+   - **HON1-006:** autores "Denilson Costa (37" (minuto 37), "Pompilio Cacho 90+" (90), "80 pen" (o 3º gol do Wilson
+     Palacios, de pênalti, minuto 80) e "Yerbi Hern?ez" (a ESPN traz assim; vira "Yerbi Hernandez", como ela escreve os
+     outros "Hernandez").
+   - **HON1-007:** a parte da coleta (calendários e nomes do ogol); o resto é do agente 1 (item 4).
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **HON1-003, Real Patepluma:** a Wikipédia o põe como descendido no Clausura 2004, mas ele foi excluído por dívidas
+     depois do Apertura 2003 (RSSSF hond04) e não jogou o Clausura: o rebaixamento fica no Apertura 2003.
+   - **HON1-003, Palestino:** a Wikipédia o põe no Apertura 1997, mas ele jogou o Clausura 1998 (9º): fica como está, no
+     Clausura 1998 (junto do Independiente), como a página.
+   - **HON1-005:** sem "ajuste de pontos" (o revisor sugeria os pontos dos pênaltis ali): a classificação é a tabela
+     publicada e a regra fica na observação, como nas ligas antigas dos EUA (D-17).
+7. **O que falta:** o bloco de cada liga, na ordem do plano: Panamá, México, EUA, Canadá; o CL4-006 do Suriname (baixo) no
+   fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

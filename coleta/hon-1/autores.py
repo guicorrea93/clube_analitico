@@ -52,6 +52,8 @@ def _lado(lado: str) -> list[dict] | None:
         item = item.strip(" .;")
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
+        # "80 pen" (hond06, HON1-006): outro gol do mesmo jogador, de pênalti
+        item = re.sub(r"^(\d{1,3}) pen$", r"\1pen", item)
         if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(ms.group(1))
@@ -69,7 +71,8 @@ def _lado(lado: str) -> list[dict] | None:
         m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)
-        m = re.search(r"\s(\d{1,3})(?:\+(\d))?['m]?$", item)       # "Tolosa 78"
+        # "Tolosa 78"; "Denilson Costa (37" e "Pompilio Cacho 90+" (hond02, hond06; HON1-006): o minuto
+        m = re.search(r"\s\(?(\d{1,3})(?:\+(\d))?\+?['m]?$", item)
         if m and minuto is None:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, item[:m.start()]
         tipo = "contra" if suf == "og" else "normal"

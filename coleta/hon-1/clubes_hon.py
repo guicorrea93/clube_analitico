@@ -3,14 +3,14 @@
 Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 24/11/2026:
 - nome pelo qual o clube é conhecido (Motagua, Marathón, Real España, Platense, Vida, Victoria), com as grafias de cada fonte
   ("Marathon", "Real Espana", "España" nos anos 2000, "Real España (San Pedro Sula)");
-- o mesmo clube com outro nome: La Salle (1965/66) = San Pedro (o nome mudou para 1966/67, RSSSF); Honduras (El Progreso) =
-  Honduras Progreso; Juventud (2008/09) = Real Juventud; Patepluma = Real Patepluma; Valencia = Municipal Valencia;
+- o mesmo clube com outro nome: La Salle (1965/66) = San Pedro (o nome mudou para 1966/67, RSSSF); Honduras (El Progreso) e Progreso
+  (1969/70: "NB: Honduras changed name to Progreso for 1969/70", RSSSF hondhist; D-65 c, 09/12/2026) = Honduras Progreso; Juventud (2008/09) = Real Juventud; Patepluma = Real Patepluma; Valencia = Municipal Valencia;
   Atlético Olanchano / Olanchano; Dep. Savio / Savio = Deportes Savio; Comayagua = Real Comayagua; UPNFM = Lobos UPNFM;
   Atl. Choloma / Atlético Cholomeño (2011-2013);
 - clubes diferentes: Atlético Olanchano (2003-2008) e Olancho FC (2022 em diante); Atlético Choloma (2011-2013) e Choloma
   (2025 em diante); Broncos e Universidad (a página escreve os dois na mesma temporada);
 - homônimo de clube do banco ou de outro pacote leva a cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real
-  Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Progreso de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés,
+  Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés,
   San Pedro de Honduras, Atlántida de La Ceiba.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
@@ -32,7 +32,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Platense de Puerto Cortés": _H("Puerto Cortés", "Cortés"), "Vida": _H("La Ceiba", "Atlántida"), "Victoria": _H("La Ceiba", "Atlántida"),
     "Universidad": _H(*TGU), "Broncos": _H("Choluteca", "Choluteca"), "Honduras Progreso": _H("El Progreso", "Yoro"),
     "Atlético Español de Honduras": _H(*TGU), "San Pedro de Honduras": _H(*SPS), "Troya": _H(*TGU), "Atlético Indio": _H(*TGU),
-    "Lempira": _H(*TGU), "Progreso de Honduras": _H("El Progreso", "Yoro"), "Verdún": _H(*TGU), "Federal": _H(*TGU),
+    "Lempira": _H(*TGU), "Verdún": _H(*TGU), "Federal": _H(*TGU),
     "Atlántida de La Ceiba": _H("La Ceiba", "Atlántida"), "Campamento": _H("Campamento", "Olancho"), "Tiburones": _H("Puerto Cortés", "Cortés"),
     "Atlético Portuario": _H("Puerto Cortés", "Cortés"), "Atlético Morazán": _H(*TGU), "Independiente de Honduras": _H(*SPS),
     "Dandy": _H(*TGU), "Juventud Morazánica": _H(*TGU), "Sula": _H("La Lima", "Cortés"), "Juventud de Sula": _H(*SPS),
@@ -56,7 +56,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"broncos( unah)?", "Broncos", 1960, 2100), (r"honduras( el progreso| p| progreso)?", "Honduras Progreso", 1960, 2100),
     (r"atletico espanol", "Atlético Español de Honduras", 1960, 1980), (r"la salle|san pedro", "San Pedro de Honduras", 1960, 1975),
     (r"troya", "Troya", 1960, 1980), (r"atletico indio", "Atlético Indio", 1960, 2000), (r"lempira", "Lempira", 1960, 1980),
-    (r"progreso", "Progreso de Honduras", 1960, 1980), (r"verdun", "Verdún", 1960, 1980), (r"federal", "Federal", 1960, 2100),
+    (r"progreso", "Honduras Progreso", 1960, 1980),   # 1969/70: "Honduras changed name to Progreso" (D-65 c, HON1-004)
+    (r"verdun", "Verdún", 1960, 1980), (r"federal", "Federal", 1960, 2100),
     (r"atlantida", "Atlántida de La Ceiba", 1970, 1985), (r"campamento", "Campamento", 1970, 1985), (r"tiburones", "Tiburones", 1970, 1985),
     (r"atletico portuario", "Atlético Portuario", 1970, 1990), (r"atletico morazan", "Atlético Morazán", 1975, 1990),
     (r"independiente", "Independiente de Honduras", 1975, 2000), (r"dandy", "Dandy", 1975, 1990),

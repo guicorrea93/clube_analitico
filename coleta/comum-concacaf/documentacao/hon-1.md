@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 89, de 1965/66 a 2026 Clausura; 35 sem jogos.
 - **Jogos:** 5389 (5383 com placar); **gols:** 13981; **gols com autor:** 2584 (18%); **cartões:** 0.
-- **Clubes:** 55; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Clubes:** 54; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 89 edições; **tabelas publicadas guardadas para conferência:** 992 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** Liga Nacional de Honduras de 1965/66 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF: um campeão por temporada até 1996/97 (1972/73 abandonada, sem campeão), Apertura e Clausura de 1997/98 em diante (1999, torneio único; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Amateur de 1947-1964 fica fora (não é reconhecida pela liga).
@@ -36,7 +36,7 @@ tabelas quando a página tem menos de 90% dos jogos.
 
 **Fontes:** RSSSF (`data/coleta/hon-1/rsssf/`) e ESPN (liga `hon.1`: hora, estádio, público, gols com minuto e cartões, casados com os jogos da RSSSF).
 
-**Clubes:** nomes e identidades no começo de `coleta/hon-1/clubes_hon.py` (La Salle = San Pedro; Honduras = Honduras Progreso; Atlético Olanchano e Olancho FC separados). Homônimos de clubes de outros países levam a cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Progreso de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés, San Pedro de Honduras, Atlántida de La Ceiba.
+**Clubes:** nomes e identidades no começo de `coleta/hon-1/clubes_hon.py` (La Salle = San Pedro; Honduras = Honduras Progreso; Atlético Olanchano e Olancho FC separados). Homônimos de clubes de outros países levam a cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés, San Pedro de Honduras, Atlántida de La Ceiba.
 
 ## 3. Conferência
 
@@ -78,7 +78,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1965/66 a 1993/94: 2
+- 1965/66 a 1973: 2
+- 1974: 3
+- 1975 a 1993/94: 2
 - 1994/95 a 2026 Clausura: 3
 
 **Nome oficial:**
@@ -224,7 +226,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1971/72: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época
 - 1972/73: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época; temporada abandonada, sem título; a classificação é a tabela do momento
 - 1973: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época
-- 1974: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época
+- 1974: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época; pontuação: 3 por vitória; empate decidido nos pênaltis: 1 ponto ao vencedor e 0 ao perdedor nas rodadas 1 a 9, 2 e 1 nas rodadas 10 a 36 (RSSSF hondhist) (a classificação é a tabela publicada)
 - 1975: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época
 - 1976: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época
 - 1977: só a tabela final (RSSSF, hondhist.html): a RSSSF não tem os jogos desta época
@@ -360,20 +362,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Olimpia de Tegucigalpa | Marathón |
 | 2026 Clausura | Motagua | Marathón |
 
-**Rebaixados marcados na classificação:** 45 em 43 edições (só onde a tabela publicada marca a queda); quem mais caiu: Victoria (3), Universidad (3), Troya (2), Atlético Indio (2), Federal (2).
+**Rebaixados marcados na classificação:** 59 em 57 edições (só onde a tabela publicada marca a queda); quem mais caiu: Victoria (4), Universidad (4), Platense de Puerto Cortés (3), Independiente de Honduras (3), Troya (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
-- 1974: Real España +19
-- 1974: Motagua +20
-- 1974: Olimpia de Tegucigalpa +23
-- 1974: Marathón +15
-- 1974: Platense de Puerto Cortés +15
-- 1974: Broncos +14
-- 1974: Federal +13
-- 1974: Vida +17
-- 1974: Universidad +14
-- 1974: Atlético Indio +11
 - 2002 Clausura: Platense de Puerto Cortés -3
 - 2008 Apertura: Real España +2
 - 2008 Apertura: Deportes Savio -1
@@ -393,14 +385,14 @@ Identidade dos clubes da 1ª divisão de Honduras: cada grafia -> nome de exibi�
 Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 24/11/2026:
 - nome pelo qual o clube é conhecido (Motagua, Marathón, Real España, Platense, Vida, Victoria), com as grafias de cada fonte
   ("Marathon", "Real Espana", "España" nos anos 2000, "Real España (San Pedro Sula)");
-- o mesmo clube com outro nome: La Salle (1965/66) = San Pedro (o nome mudou para 1966/67, RSSSF); Honduras (El Progreso) =
-  Honduras Progreso; Juventud (2008/09) = Real Juventud; Patepluma = Real Patepluma; Valencia = Municipal Valencia;
+- o mesmo clube com outro nome: La Salle (1965/66) = San Pedro (o nome mudou para 1966/67, RSSSF); Honduras (El Progreso) e Progreso
+  (1969/70: "NB: Honduras changed name to Progreso for 1969/70", RSSSF hondhist; D-65 c, 09/12/2026) = Honduras Progreso; Juventud (2008/09) = Real Juventud; Patepluma = Real Patepluma; Valencia = Municipal Valencia;
   Atlético Olanchano / Olanchano; Dep. Savio / Savio = Deportes Savio; Comayagua = Real Comayagua; UPNFM = Lobos UPNFM;
   Atl. Choloma / Atlético Cholomeño (2011-2013);
 - clubes diferentes: Atlético Olanchano (2003-2008) e Olancho FC (2022 em diante); Atlético Choloma (2011-2013) e Choloma
   (2025 em diante); Broncos e Universidad (a página escreve os dois na mesma temporada);
 - homônimo de clube do banco ou de outro pacote leva a cidade ou o país: Olimpia de Tegucigalpa, Necaxa de Tegucigalpa, Real
-  Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Progreso de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés,
+  Sociedad de Tocoa, Palestino de Honduras, Independiente de Honduras, Atlético Español de Honduras, Platense de Puerto Cortés,
   San Pedro de Honduras, Atlántida de La Ceiba.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
@@ -449,7 +441,7 @@ Código em `coleta/hon-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol não é usado em Honduras). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/hon-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/hon-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-hon-1/`.
 - Pacote: `data/coleta/hon-1/pacote/`; relatório: `docs/coleta/hon-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 
