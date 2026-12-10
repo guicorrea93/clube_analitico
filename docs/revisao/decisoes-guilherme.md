@@ -126,7 +126,15 @@ Confirmadas nesta conversa (algumas foram dadas direto aos agentes):
 - **D-34:** recomendação (C). Clube separado fica sem o escudo do sucessor até achar o da época; buscar já o dos mais
   vistos (o agente 1 está aplicando).
 
-Continuam esperando resposta: D-38 e D-39 (agente 1) e as novas D-67 a D-74 ("Decisões novas (10/12/2026)").
+Respondidas depois, no mesmo dia ("segue as recomendações"):
+- **D-67 a D-74:** recomendação em todas (seção "Decisões novas (10/12/2026)"): D-67 A; D-68 A; D-69 a A e b A;
+  D-70 B nos jogos e A na classificação; D-71 a A e b A; D-72 A; D-73 A; D-74 A.
+- **TUN1-002 (D-61 C, leitura estrita):** confirmada a leitura da coleta África: onde a Wikipédia fr cita páginas da RSSSF
+  que dão 404 (1981/82, 1983/84 a 1985/86 e rodadas 1 a 12 de 1986/87), a fonte não é conferível e as edições ficam só com
+  a tabela final; 1955/56 e 1956/57 (sem fonte) também. Pedido junto: procurar a cópia dessas páginas da RSSSF no
+  archive.org; se existir, importar pela própria RSSSF.
+
+Continuam esperando resposta: D-38 e D-39 (agente 1).
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -918,18 +926,18 @@ estão na D-29.
 
 ## Decisões novas (10/12/2026)
 
-5ª rodada (reconferência das coletas e revisão de `par-2` e `hun-1`). Como responder: "D-70: ok" ou "D-70: A".
+5ª rodada (reconferência das coletas e revisão de `par-2` e `hun-1`). **Todas respondidas em 10/12: recomendação** (ver "Respostas do Guilherme (10/12/2026)").
 
 | D | Competição | Pergunta | Recomendação |
 |---|---|---|---|
-| D-67 | Carioca, Gaúcho, Paranaense, Mineiro | Completar pelo Futebol Nacional, como a D-60? | A: sim, depois das correções |
-| D-68 | 2ª paraguaia | Campeões de 1929-1932 e 1937: listas ou página histórica da RSSSF? | A: listas, com nota |
-| D-69 | 2ª paraguaia | Vices de 1917, 1940, 1954, 1967 e 1977 | 1917 Cerro Porteño (reservas); os outros sem vice, com nota |
-| D-70 | Húngaro | 1999/00: de quem são os 17 jogos do Gázszer (vaga vendida ao Pécsi MFC)? | jogos do Gázszer; tabela oficial |
-| D-71 | Húngaro | Zugló: VII. Kerületi SC, Zuglói AC e Zuglói MADISZ | A nas duas partes |
-| D-72 | Húngaro | Fase nacional da era amadora: dentro ou fora dos números da liga? | A: fora (fases à parte) |
-| D-73 | Húngaro | 2003/04: Siófok fundido com o Diósgyőr | A: "não caiu: fusão"; Diósgyőr segue DVTK |
-| D-74 | Húngaro | 1945/46 e 2000/01: tabela final em temporada com fases | A: tabela publicada da última fase |
+| D-67 | Carioca, Gaúcho, Paranaense, Mineiro | Completar pelo Futebol Nacional, como a D-60? | A: sim, depois das correções (**respondida 10/12: recomendação**) |
+| D-68 | 2ª paraguaia | Campeões de 1929-1932 e 1937: listas ou página histórica da RSSSF? | A: listas, com nota (**respondida 10/12: recomendação**) |
+| D-69 | 2ª paraguaia | Vices de 1917, 1940, 1954, 1967 e 1977 | 1917 Cerro Porteño (reservas); os outros sem vice, com nota (**respondida 10/12: recomendação**) |
+| D-70 | Húngaro | 1999/00: de quem são os 17 jogos do Gázszer (vaga vendida ao Pécsi MFC)? | jogos do Gázszer; tabela oficial (**respondida 10/12: recomendação**) |
+| D-71 | Húngaro | Zugló: VII. Kerületi SC, Zuglói AC e Zuglói MADISZ | A nas duas partes (**respondida 10/12: recomendação**) |
+| D-72 | Húngaro | Fase nacional da era amadora: dentro ou fora dos números da liga? | A: fora (fases à parte) (**respondida 10/12: recomendação**) |
+| D-73 | Húngaro | 2003/04: Siófok fundido com o Diósgyőr | A: "não caiu: fusão"; Diósgyőr segue DVTK (**respondida 10/12: recomendação**) |
+| D-74 | Húngaro | 1945/46 e 2000/01: tabela final em temporada com fases | A: tabela publicada da última fase (**respondida 10/12: recomendação**) |
 
 #### D-67 Completar o Carioca, o Gaúcho, o Paranaense e o Mineiro pelo Futebol Nacional?
 - **Hoje:** a coleta Brasil tratou BRARJ1-012, BRARS1-009 e BRAPR1-006 como D-60, mas a D-60 só lista PE, BA, SC, GO e CE.

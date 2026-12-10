@@ -82,7 +82,7 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
   da coleta Ásia (D-29 b, D-53) da coleta CONCACAF (D-29 d e g, D-32 a, D-33, D-41 a D-43, D-65 a a c) da coleta
   África (D-28, D-29 e, D-44 a D-46, D-57 b, D-61, D-66 a a c) e da coleta Oceania (D-32 c, D-66 d a f). Abertas só
   D-34, D-38, D-39 (agente 1); D-60 e D-63 respondidas e feitas em 09/12 (coleta Brasil). A lista do que falta está no fim de "Respostas do Guilherme (09/12/2026)".
-- Decisões novas de 10/12: D-67 a D-74 (estender a D-60 a RJ, RS, PR e MG; 2ª paraguaia; Húngaro). Em 10/12 o
+- Decisões novas de 10/12: D-67 a D-74 (estender a D-60 a RJ, RS, PR e MG; 2ª paraguaia; Húngaro), respondidas no mesmo dia: recomendação em todas. Em 10/12 o
   Guilherme confirmou D-60, D-63 e D-34 (recomendação) e mudou a D-66 f (Admiralty juntos).
 - `revisao/RC5/brief-reconf5.md`: roteiro da reconferência NO PACOTE com regressão contra o pacote de uma data
   (`git show <commit>:data/coleta/<slug>/pacote/...`). `revisao/RC5/consolidar.py` (etapa 1) e `consolidar2.py` (etapa 2, continua a numeração): aplica `reconf_<G>.csv` (a nota vai
@@ -133,7 +133,7 @@ Números de 03/12 (4ª rodada):
 ## 6. Fila
 
 0. **Etapa 2 da 5ª rodada:** CONCACAF e África feitas em 10/12. Falta o agente 1: quando terminar, reconferir do mesmo
-   jeito (roteiro `revisao/RC5/brief-reconf5.md`). TUN1-002 espera o Guilherme confirmar a "leitura estrita da D-61". **Etapa 3:** depois da recarga do banco e da publicação, conferir banco e site de todos
+   jeito (roteiro `revisao/RC5/brief-reconf5.md`). TUN1-002 fechado (D-61 estrita, confirmada pelo Guilherme). **Etapa 3:** depois da recarga do banco e da publicação, conferir banco e site de todos
    os "corrigido" com "banco/site: falta recarga" e rodar a varredura de tela. E reconferir de novo Brasil, América do Sul,
    Europa, Oceania, Ásia, CONCACAF e África quando mandarem os consertos do `recado-rc5-2026-12-10.md`.
 

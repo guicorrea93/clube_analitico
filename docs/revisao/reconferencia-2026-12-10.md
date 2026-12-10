@@ -138,8 +138,8 @@ do Haiti confirmado pelo HaitiLibre (D-30); varreduras das ligas da CONCACAF de 
 tri 304→31, sur 655→37, hai 179→9. Na África, os altos todos no pacote, COD1-007 com 3ª fonte (Wikipédia fr 1971), nenhum
 campeão ou vice trocado sem prova.
 
-**Pendente do Guilherme:** TUN1-002. A coleta diz que a "leitura estrita da D-61" foi combinada com o Guilherme; não há
-registro em `decisoes-guilherme.md`. Fica aberto até ele confirmar.
+**TUN1-002:** a coleta disse que a "leitura estrita da D-61" foi combinada com o Guilherme; ele confirmou em 10/12 e o id
+fechou como `nao-e-erro` (pedido: procurar as páginas da RSSSF no archive.org).
 
 **Parecer:**
 - CONCACAF: pode voltar a coletar (nca-1, que espera o Guilherme) depois de consertar `rebaixados_do_ano()`, `d02()`
