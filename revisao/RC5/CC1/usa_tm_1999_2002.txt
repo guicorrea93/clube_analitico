@@ -1,0 +1,7 @@
+usa-1 1999: TM 192; data igual 0; ±1 191; diferente 0; sem par 1
+   sem par {'data': '1999-07-10', 'm': 'New England Revolution', 'v': 'Los Angeles Galaxy', 'res': '2:5', 'g': (2, 5)}
+usa-1 2000: TM 192; data igual 0; ±1 190; diferente 1; sem par 1
+   dif ('2000-03-24', '2000-03-26', 'Miami Fusion', 'New York Red Bulls', 'Primeira fase')
+   sem par {'data': '2000-08-04', 'm': 'Miami Fusion (1997 - 2002)', 'v': 'D.C. United', 'res': '3:1', 'g': (3, 1)}
+usa-1 2001: TM 158; data igual 158; ±1 0; diferente 0; sem par 0
+usa-1 2002: TM 140; data igual 50; ±1 90; diferente 0; sem par 0

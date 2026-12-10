@@ -1,0 +1,48 @@
+# bra-ba-1: 03/12 (fd10782e) x atual
+edições: 122 -> 122; jogos: 7359 -> 8512; gols: 20027 -> 24170; clubes.csv: 74 -> 82
+clubes novos no clubes.csv: ['Antárctica-BA', 'Auto Bahia', 'Democrata', 'Feira EC', 'Ilhéus FR', 'Monte Líbano', 'Royal', 'São Cristóvão Auto']
+clubes sumidos do clubes.csv: []
+1908: gols 16->10
+1914: vazias 15->0; fora 3->0; fora_larga 3->0
+1915: vazias 17->0
+1916: vice 'Fluminense de Salvador'->'Internacional de Cricket'; terceiro 'Internacional de Cricket'->'Botafogo-BA'; vazias 20->0
+1917: vazias 22->0; fora 4->0; fora_larga 4->0
+1918: vazias 15->0; fora 3->0; fora_larga 3->0
+1921: vazias 0->2
+1922: vice 'AA da Bahia'->'Bahiano de Tênis'; terceiro ''->'AA da Bahia'; jogos 0->42; gols 0->154; nclf 0->7; clubes nos jogos +['AA da Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Santa Cruz-BA', 'São Bento-BA', 'Vitória', 'Ypiranga-BA']
+1923: vice 'AA da Bahia'->'Yankee'; terceiro ''->'AA da Bahia'; jogos 0->57; gols 0->169; nclf 0->11; clubes nos jogos +['AA da Bahia', 'Auto Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Democrata', 'Fluminense de Salvador', 'Internacional de Cricket', 'São Bento-BA', 'Vitória', 'Yankee', 'Ypiranga-BA']
+1924: terceiro ''->'Ypiranga-BA'; jogos 0->76; gols 0->303; nclf 0->9; fora 0->11; clubes nos jogos +['AA da Bahia', 'Auto Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Democrata', 'Fluminense de Salvador', 'Vitória', 'Yankee', 'Ypiranga-BA']
+1925: terceiro ''->'Botafogo-BA'; jogos 0->42; gols 0->174; nclf 0->8; fora 0->3; clubes nos jogos +['AA da Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Democrata', 'Fluminense de Salvador', 'Vitória', 'Yankee', 'Ypiranga-BA']
+1926: terceiro ''->'Bahiano de Tênis'; jogos 0->43; gols 0->195; nclf 0->7; fora 0->6; clubes nos jogos +['AA da Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Fluminense de Salvador', 'Vitória', 'Yankee', 'Ypiranga-BA']
+1927: terceiro ''->'Botafogo-BA'; jogos 0->46; gols 0->244; nclf 0->9; fora 0->9; clubes nos jogos +['AA da Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Democrata', 'Fluminense de Salvador', 'Guarany-BA', 'Vitória', 'Yankee', 'Ypiranga-BA']
+1928: terceiro ''->'Fluminense de Salvador'; jogos 0->31; gols 0->197; nclf 0->7; fora 0->8; clubes nos jogos +['Bahiano de Tênis', 'Botafogo-BA', 'Fluminense de Salvador', 'Guarany-BA', 'Vitória', 'Yankee', 'Ypiranga-BA']
+1929: terceiro ''->'AA da Bahia'; jogos 0->31; gols 0->159; nclf 0->7; fora 0->6; clubes nos jogos +['AA da Bahia', 'Bahiano de Tênis', 'Botafogo-BA', 'Fluminense de Salvador', 'Guarany-BA', 'Vitória', 'Ypiranga-BA']
+1930: terceiro ''->'Ypiranga-BA'; jogos 0->20; gols 0->125; nclf 0->5; clubes nos jogos +['Botafogo-BA', 'Democrata', 'Fluminense de Salvador', 'Royal', 'Ypiranga-BA']
+1931: terceiro ''->'Botafogo-BA'; jogos 0->20; gols 0->96; nclf 0->5; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Fluminense de Salvador', 'São Cristóvão Auto', 'Ypiranga-BA']
+1932: terceiro ''->'Bahia'; jogos 0->50; gols 0->265; nclf 0->10; clubes nos jogos +['Antárctica-BA', 'Bahia', 'Botafogo-BA', 'Democrata', 'Energia Circular', 'Fluminense de Salvador', 'Guarany-BA', 'São Cristóvão Auto', 'Vitória', 'Ypiranga-BA']
+1933: terceiro ''->'Botafogo-BA'; jogos 0->43; gols 0->232; nclf 0->8; fora 0->1; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Energia Circular', 'Fluminense de Salvador', 'Guarany-BA', 'São Cristóvão Auto', 'Vitória', 'Ypiranga-BA']
+1934: terceiro ''->'Vitória'; jogos 0->42; gols 0->205; nclf 0->7; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Energia Circular', 'Fluminense de Salvador', 'Galícia', 'Vitória', 'Ypiranga-BA']
+1935: terceiro ''->'Vitória'; jogos 0->56; gols 0->277; nclf 0->8; fora 0->10; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Brasil-BA', 'Energia Circular', 'Fluminense de Salvador', 'Galícia', 'Vitória', 'Ypiranga-BA']
+1949: jogos 46->45; gols 167->165
+1959: fora 39->36; fora_larga 4->0
+1961: terceiro ''->'Fluminense-BA'; jogos 0->32; gols 0->78; nclf 0->9; fora 0->17; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Fluminense-BA', 'Galícia', 'Guarany-BA', 'Leônico-BA', 'São Cristóvão-BA', 'Vitória', 'Ypiranga-BA']
+1962: terceiro ''->'Fluminense-BA'; jogos 0->43; gols 0->115; nclf 0->9; fora 0->16; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Fluminense-BA', 'Galícia', 'Guarany-BA', 'Leônico-BA', 'São Cristóvão-BA', 'Vitória', 'Ypiranga-BA']
+1963: terceiro ''->'Ypiranga-BA'; jogos 0->37; gols 0->83; nclf 0->9; fora 0->8; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Fluminense-BA', 'Galícia', 'Guarany-BA', 'Leônico-BA', 'São Cristóvão-BA', 'Vitória', 'Ypiranga-BA']
+1967: fora 35->34; fora_larga 1->0
+1969: terceiro ''->'Galícia'; jogos 0->202; gols 0->533; nclf 0->16; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Colo Colo-BA', 'Conquista 1967', 'Feira EC', 'Flamengo-BA', 'Fluminense-BA', 'Galícia', 'Ideal', 'Itabuna-BA', 'Leônico-BA', 'Redenção', 'São Cristóvão-BA', 'Vitória', 'Vitória de Ilhéus', 'Ypiranga-BA']
+1970: terceiro ''->'Jequié'; jogos 0->129; gols 0->305; nclf 0->16; clubes nos jogos +['Bahia', 'Botafogo-BA', 'Conquista 1967', 'Feira EC', 'Fluminense-BA', 'Galícia', 'Ideal', 'Ilhéus FR', 'Itabuna-BA', 'Jequié', 'Leônico-BA', 'Monte Líbano', 'Redenção', 'São Cristóvão-BA', 'Vitória', 'Ypiranga-BA']
+1976: fora 134->0; fora_larga 35->0
+1980: jogos 193->191; gols 416->410
+1981: terceiro 'Catuense'->'Leônico-BA'
+1991: vice 'Vitória'->'Fluminense-BA'; terceiro ''->'Vitória'; jogos 1->117; gols 2->256; nclf 2->10; clubes nos jogos +['Atlético-BA', 'Catuense', 'Fluminense-BA', 'Galícia', 'Itabuna-BA', 'Jacuipense', 'Serrano-BA', 'Ypiranga-BA']
+1997: terceiro 'São Francisco 1996'->'Juazeiro'
+2000: terceiro 'Juazeiro'->'Camaçari'
+2004: terceiro 'Poções'->'Catuense'
+2005: terceiro 'Ipitanga'->'Juazeiro'
+2011: jogos 116->114; gols 322->316; fora 2->0; fora_larga 2->0
+2017: terceiro 'Fluminense-BA'->'Vitória da Conquista'
+2019: terceiro 'Atlético-BA'->'Vitória da Conquista'
+2022: terceiro 'Bahia de Feira'->'Barcelona de Ilhéus'
+edições com mudança: 41
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{}

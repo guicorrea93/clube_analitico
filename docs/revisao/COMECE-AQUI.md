@@ -1,6 +1,6 @@
 # Revisão: comece aqui
 
-Estado da revisão do Clube Analítico para a próxima sessão. Atualizado em 03/12/2026 (4ª rodada).
+Estado da revisão do Clube Analítico para a próxima sessão. Atualizado em 10/12/2026 (5ª rodada).
 Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.md` (o que conferir e como registrar).
 
 ## 1. O que já foi revisado
@@ -15,6 +15,16 @@ Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.m
 | 4ª | 03/12 | Reconferência dos 406 abertos e das decisões D-01 a D-25 | RC4 |
 | 4ª | 03/12 | Transversais: clubes e países; site e painel nas 100 competições | CL4, PN4 |
 | 4ª | 03/12 | As 80 competições novas: 13 estaduais, 14 da Europa, 13 da América do Sul (inclui 2ªs divisões e copas), 13 da CONCACAF, 5 da Ásia, 9 da Oceania, 13 da África | slug em maiúsculas sem hífen (BRARJ1, NED1, ARGCOPA, USA1...; no Pará e no MT: BRPA1, BRMT1, BRAM1, BRAL1) |
+| 5ª | 10/12 | Reconferência no PACOTE das coletas que terminaram o plano de 03/12 (Brasil, América do Sul, Europa, Oceania, Ásia) + regressão contra o pacote de 03/12 (`fd10782e`) | RC5 (achados novos RC5-001 a 054) |
+| 5ª (etapa 2) | 10/12 | Mesma reconferência para CONCACAF e África | RC5 (achados novos RC5-055 a 087) |
+| 5ª | 10/12 | Revisão nova: 2ª divisão paraguaia e Húngaro | PAR2, HUN1 |
+
+A 5ª rodada (10/12) reconferiu 445 ids de 5 coletas no pacote (o banco estava incompleto e o site antigo): 333
+corrigidos, 102 abertos, 10 `nao-e-erro`, e 54 achados novos, muitos deles regressões das próprias correções. Ficaram para a
+próxima etapa CONCACAF, África e o agente 1 (ainda corrigindo) e a conferência do banco e do site (depois da recarga).
+Na etapa 2 (mesmo dia) CONCACAF e África: 184 ids, 151 corrigidos, 26 abertos, 7 `nao-e-erro`, 33 novos (RC5-055 a 087;
+seção 8 do relatório). Falta o agente 1 e a conferência do banco e do site.
+Relatório: `reconferencia-2026-12-10.md`; recado por agente: `recado-rc5-2026-12-10.md`.
 
 A 4ª rodada (03/12) revisou as 100 competições do painel. Os planos agora são 8, um por agente dono, cada um com o
 bloco "Antes da próxima coleta" (consertos de código comum que se repetiriam). Ficaram de fora `qat-1` e `civ-1`, que
@@ -35,6 +45,8 @@ ele mandar.
 | `plano-coleta-sulamerica.md` | Ids da coleta América do Sul. |
 | `plano-banco-painel.md` | Ids do agente 1 (banco, painel, escudos, Séries A e B). |
 | `plano-coleta-concacaf.md`, `-asia.md`, `-oceania.md`, `-africa.md` | Ids das coletas novas (4ª rodada). |
+| `reconferencia-2026-12-10.md`, `recado-rc5-2026-12-10.md` | 5ª rodada: reconferência no pacote e recado por agente (o que falta antes de voltar a coletar). |
+| `par-2.md`, `hun-1.md` | Revisões novas da 5ª rodada. |
 | `recado-final-2026-12-03.md` | Recado da 4ª rodada ao Guilherme, uma seção por agente, para colar na conversa de cada um. |
 | `clubes-e-paises.md`, `painel-100-competicoes.md` | Revisões transversais da 4ª rodada (homônimos, cadastros, países, escudos; telas do site). |
 | `avisos-do-painel.md` | Escrito pelo agente 1: clubes fora da tabela e pendências do painel (ponto de partida da 4ª rodada). |
@@ -70,10 +82,22 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
   da coleta Ásia (D-29 b, D-53) da coleta CONCACAF (D-29 d e g, D-32 a, D-33, D-41 a D-43, D-65 a a c) da coleta
   África (D-28, D-29 e, D-44 a D-46, D-57 b, D-61, D-66 a a c) e da coleta Oceania (D-32 c, D-66 d a f). Abertas só
   D-34, D-38, D-39 (agente 1); D-60 e D-63 respondidas e feitas em 09/12 (coleta Brasil). A lista do que falta está no fim de "Respostas do Guilherme (09/12/2026)".
+- Decisões novas de 10/12: D-67 a D-74 (estender a D-60 a RJ, RS, PR e MG; 2ª paraguaia; Húngaro). Em 10/12 o
+  Guilherme confirmou D-60, D-63 e D-34 (recomendação) e mudou a D-66 f (Admiralty juntos).
+- `revisao/RC5/brief-reconf5.md`: roteiro da reconferência NO PACOTE com regressão contra o pacote de uma data
+  (`git show <commit>:data/coleta/<slug>/pacote/...`). `revisao/RC5/consolidar.py` (etapa 1) e `consolidar2.py` (etapa 2, continua a numeração): aplica `reconf_<G>.csv` (a nota vai
+  para o fim de `o_que_a_fonte_diz`, "RECONF dd/mm: ...") e `novos_<G>.csv` (ids provisórios viram RC5-xxx).
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (03/12/2026)
+## 4. Números do `achados.csv` (10/12/2026)
+
+- 1.429 achados: 398 abertos (46 altos, 163 médios, 189 baixos), 900 corrigidos, 131 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 140 (ainda não reconferido), América do Sul 75, Brasil 66,
+  Europa 46, CONCACAF 33, África 26, Ásia 7, Oceania 5.
+- "Corrigido" das coletas reconferidas em 10/12 = certo no pacote; banco e site ainda dependem da recarga do agente 1.
+
+Números de 03/12 (4ª rodada):
 
 - 1.296 achados: 769 abertos, 416 corrigidos, 111 `nao-e-erro`. Os 8 planos cobrem os 769.
 - Abertos por gravidade: 138 altos, 326 médios, 305 baixos. Altos no ar: 114 (lista em `decisoes-guilherme.md`).
@@ -101,9 +125,17 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - **O site só mostra jogos com placar** (PN4-014): W.O. sem gols, não disputados e abandonados ficam fora da lista.
 - **Futebol Nacional** (futebolnacional.com.br) tem todos os estaduais brasileiros; **transfermarkt** `gesamtspielplan`
   é a terceira fonte mais útil fora do Brasil (códigos em `fontes.md`).
+- **Correção cria regressão:** na 5ª rodada, quase todo conserto de código comum piorou algo que estava certo (datas que
+  passaram de ano, jogos de volta apagados como repetidos, vices trocados por regra nova). Sempre compare o pacote atual
+  com o da rodada anterior, edição por edição, e exija explicação para cada mudança.
 - **Não reabrir** decisão do Guilherme sem prova nova (as já tomadas estão no fim de `decisoes-guilherme.md`).
 
 ## 6. Fila
+
+0. **Etapa 2 da 5ª rodada:** CONCACAF e África feitas em 10/12. Falta o agente 1: quando terminar, reconferir do mesmo
+   jeito (roteiro `revisao/RC5/brief-reconf5.md`). TUN1-002 espera o Guilherme confirmar a "leitura estrita da D-61". **Etapa 3:** depois da recarga do banco e da publicação, conferir banco e site de todos
+   os "corrigido" com "banco/site: falta recarga" e rodar a varredura de tela. E reconferir de novo Brasil, América do Sul,
+   Europa, Oceania, Ásia, CONCACAF e África quando mandarem os consertos do `recado-rc5-2026-12-10.md`.
 
 1. **Quando o Guilherme responder** a D-26 a D-66: registrar em "Respostas do Guilherme" e liberar os ids nos planos.
 2. **Quando um agente corrigir:** reconferir pelos ids que ele citar (pacote, banco e site) com o roteiro

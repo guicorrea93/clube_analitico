@@ -1,0 +1,425 @@
+
+######## tur-1: edições antes 97, agora 97
+  1933 (Şampiyonası): artilheiros [] -> ['Zeki Rıza (Fenerbahçe) 10']
+  1934 (Şampiyonası): artilheiros [] -> ['Hakkı Yeten (Beşiktaş) 9']
+  1937 (Millî Küme): artilheiros [] -> ['Sait Altınordu (Üçok) 13']
+  1938 (Millî Küme): artilheiros [] -> ['Şeref Görkey (Beşiktaş) 13']
+  1939 (Millî Küme): artilheiros [] -> ['Cemil Erlertürk (Galatasaray) 13', 'Hakkı Yeten (Beşiktaş) 13']
+  1940 (Millî Küme): artilheiros [] -> ['Melih Kotanca (Fenerbahçe) 23']
+  1941 (Millî Küme): artilheiros [] -> ['Hakkı Yeten (Beşiktaş) 18']
+  1943 (Millî Küme): artilheiros [] -> ['Şeref Görkey (Beşiktaş) 13']
+  1944 (Millî Küme): artilheiros [] -> ['Hakkı Yeten (Beşiktaş) 15', 'Kemal Gülçelik (Beşiktaş) 15']
+  1945 (Millî Küme): artilheiros [] -> ['Melih Kotanca (Fenerbahçe) 17']
+  1946 (Millî Küme): terceiro Vefa -> Kayagücü | n_class 8 -> 6 | clubes +[] -['Galatasaray', 'Vefa'] | artilheiros [] -> ['Melih Kotanca (Fenerbahçe) 12']
+  1947 (Millî Küme): artilheiros [] -> ['İsmet Artun (Vefa) 12', 'Şükrü Gülesin (Beşiktaş) 12']
+  1950 (Millî Küme): artilheiros [] -> ['Lefter Küçükandonyadis (Fenerbahçe) 14']
+  1956/57 (Federasyon Kupası): artilheiros [] -> ['Nazmi Bilge (Beşiktaş) 8']
+  1957/58 (Federasyon Kupası): artilheiros [] -> ['Lefter Küçükandonyadis (Fenerbahçe) 10', 'Metin Oktay (Galatasaray) 10']
+  1962/63: rebaixados +['Karagümrük', 'Vefa', 'Yeşildirek', 'Şekerspor'] -[]
+  1998/99: artilheiros ['Hakan Şükür (Galatasaray) 18'] -> ['Hakan Şükür (Galatasaray) 19']
+  2011/12: gols 860 -> 859
+  TOTAL mudanças por campo: {'art': 16, 'terceiro': 1, 'n_class': 1, 'clubes': 1, 'rebaixados': 1, 'gols': 1}
+  cadastro clubes.csv: novos []; sumidos []
+  VARREDURAS (pacote atual):
+  VARREDURAS (pacote de 03/12, para comparar):
+   - clube com 2 jogos no mesmo dia: 3 casos; ex.: 2003-01-28 Denizlispor; 2011-12-14 Gençlerbirliği; 2011-12-14 Trabzonspor
+
+######## gre-1: edições antes 90, agora 90
+  1932/33: vice AEK Atenas -> Aris Salônica | terceiro Aris Salônica -> AEK Atenas | awd 0 -> 1
+  2004/05: rebaixados +[] -['Chalkidona']
+  2007/08: vice AEK Atenas -> Panathinaikos | terceiro Panathinaikos -> AEK Atenas
+  2008/09: vice PAOK -> Panathinaikos | terceiro Panathinaikos -> AEK Atenas
+  2009/10: vice Olympiacos -> PAOK | terceiro PAOK -> AEK Atenas
+  2010/11: terceiro AEK Atenas -> PAOK
+  2011/12: terceiro PAOK -> AEK Atenas
+  2012/13: terceiro Asteras Tripolis -> Atromitos
+  2013/14: vice PAOK -> Panathinaikos | terceiro Atromitos -> PAOK
+  2014/15: terceiro PAOK -> Asteras Tripolis | artilheiros ['Jeronimo Barrales (Asteras Tripolis) 17'] -> ['Jerónimo Barrales (Asteras Tripolis) 17']
+  2015/16: vice Panathinaikos -> PAOK | terceiro AEK Atenas -> Panathinaikos
+  2016/17: vice PAOK -> AEK Atenas
+  2022/23: artilheiros ['Cedric Bakambu (Olympiacos) 18'] -> ['Cédric Bakambu (Olympiacos) 18']
+  TOTAL mudanças por campo: {'vice': 7, 'terceiro': 10, 'awd': 1, 'rebaixados': 1, 'art': 2}
+  cadastro clubes.csv: novos []; sumidos []
+  VARREDURAS (pacote atual):
+  VARREDURAS (pacote de 03/12, para comparar):
+   - clube com 2 jogos no mesmo dia: 3 casos; ex.: 1946-06-02 AEK Atenas; 2024-02-03 Aris Salônica; 2024-02-03 Panserraikos
+
+######## cyp-1: edições antes 86, agora 86
+  1935/36: rebaixados +[] -['EPA Larnaca']
+  1936/37: rebaixados +[] -['Anorthosis', 'Olympiakos Nicosia']
+  1937/38: rebaixados +[] -['Enosis Neon Trust']
+  1938/39: rebaixados +[] -['Aris Limassol']
+  1939/40: rebaixados +[] -['Pezoporikos Larnaca']
+  1946/47: rebaixados +[] -['Anorthosis', 'EPA Larnaca', 'Pezoporikos Larnaca']
+  1953/54: clubes +['Omonia Nicosia'] -['Omonia']
+  1954/55: clubes +['Omonia Nicosia'] -['Omonia'] | rebaixados +[] -['Çetinkaya']
+  1955/56: clubes +['Omonia Nicosia'] -['Omonia']
+  1956/57: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1957/58: clubes +['Omonia Nicosia'] -['Omonia']
+  1959/60: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1960/61: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1961/62: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1962/63: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1964/65: clubes +['Omonia Nicosia'] -['Omonia']
+  1965/66: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1966/67: clubes +['Omonia Nicosia'] -['Omonia']
+  1967/68: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1968/69: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1969/70: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1970/71: clubes +['Omonia Nicosia'] -['Omonia']
+  1971/72: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 12'] -> ['Sotiris Kaiafas (Omonia Nicosia) 12']
+  1973/74: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 20'] -> ['Sotiris Kaiafas (Omonia Nicosia) 20']
+  1974/75: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Savva Andros (Omonia) 21'] -> ['Savva Andros (Omonia Nicosia) 21']
+  1975/76: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 39'] -> ['Sotiris Kaiafas (Omonia Nicosia) 39']
+  1976/77: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 44'] -> ['Sotiris Kaiafas (Omonia Nicosia) 44']
+  1977/78: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Andreas Kanaris (Omonia) 20'] -> ['Andreas Kanaris (Omonia Nicosia) 20']
+  1978/79: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 28'] -> ['Sotiris Kaiafas (Omonia Nicosia) 28']
+  1979/80: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 23'] -> ['Sotiris Kaiafas (Omonia Nicosia) 23']
+  1980/81: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 14'] -> ['Sotiris Kaiafas (Omonia Nicosia) 14']
+  1981/82: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Sotiris Kaiafas (Omonia) 19'] -> ['Sotiris Kaiafas (Omonia Nicosia) 19']
+  1982/83: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1983/84: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1984/85: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Giorgos Savvidis (Omonia) 24'] -> ['Giorgos Savvidis (Omonia Nicosia) 24']
+  1985/86: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1986/87: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Spas Djevizov (Omonia) 32'] -> ['Spas Djevizov (Omonia Nicosia) 32']
+  1987/88: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1988/89: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1989/90: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1990/91: clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Panikos Xiourouppas (Omonia) 19', 'Suat Besirevic (Apollon Limassol) 19'] -> ['Panikos Xiourouppas (Omonia Nicosia) 19', 'Suat Besirevic (Apollon Limassol) 19']
+  1991/92: clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Jozsef Dzurjak (Omonia) 21'] -> ['Jozsef Dzurjak (Omonia Nicosia) 21']
+  1992/93: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1993/94: clubes +['Omonia Nicosia'] -['Omonia'] | rebaixados +[] -['Pezoporikos Larnaca']
+  1994/95: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1995/96: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1996/97: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  1997/98: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Rainer Rauffmann (Omonia) 42'] -> ['Rainer Rauffmann (Omonia Nicosia) 42']
+  1998/99: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Rainer Rauffmann (Omonia) 35'] -> ['Rainer Rauffmann (Omonia Nicosia) 35']
+  1999/00: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | rebaixados +[] -['APOP Paphos'] | artilheiros ['Rainer Rauffmann (Omonia) 34'] -> ['Rainer Rauffmann (Omonia Nicosia) 34']
+  2000/01: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Rainer Rauffmann (Omonia) 30'] -> ['Rainer Rauffmann (Omonia Nicosia) 30']
+  2001/02: clubes +['Omonia Nicosia'] -['Omonia']
+  2002/03: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2003/04: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Jozef Kozlej (Omonia) 21', 'Lukasz Sosin (Apollon Limassol) 21'] -> ['Jozef Kozlej (Omonia Nicosia) 21', 'Lukasz Sosin (Apollon Limassol) 21']
+  2004/05: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2005/06: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2006/07: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2007/08: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2008/09: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2009/10: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2010/11: vice Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2011/12: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Frederico Castro Roque Freddy (Omonia) 17'] -> ['Frederico Castro Roque Freddy (Omonia Nicosia) 17']
+  2012/13: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2013/14: clubes +['Omonia Nicosia'] -['Omonia']
+  2014/15: clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Mickael Poté (Omonia) 17'] -> ['Mickael Poté (Omonia Nicosia) 17']
+  2015/16: clubes +['Omonia Nicosia'] -['Omonia']
+  2016/17: clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Matt Derbyshire (Omonia) 24'] -> ['Matt Derbyshire (Omonia Nicosia) 24']
+  2017/18: clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Matt Derbyshire (Omonia) 23'] -> ['Matt Derbyshire (Omonia Nicosia) 23']
+  2018/19: clubes +['Omonia Nicosia'] -['Omonia']
+  2020/21: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Berat (Group B) Sadik (Doxa Katokopias) 18', 'Nicolas Diguiny (Group A) (Apollon Limassol) 17'] -> ['Berat Sadik (Doxa Katokopias) 18']
+  2021/22: clubes +['Omonia Nicosia'] -['Omonia']
+  2022/23: clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Ioannis Pittas (Apollon Limassol) 18', 'Macedo da Silva Jairo (Pafos FC) 18'] -> ['Ioannis Pittas (Apollon Limassol) 18', 'Jairo (Pafos FC) 18']
+  2023/24: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Marios Ilia (Ethnikos Achna) 19'] -> ['Andreas Katsantonis (Karmiotissa) 19', 'Marios Ilia (Ethnikos Achna) 19']
+  2024/25: terceiro Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia']
+  2025/26: campeao Omonia -> Omonia Nicosia | clubes +['Omonia Nicosia'] -['Omonia'] | artilheiros ['Ryan Mmaee (Omonia) 25'] -> ['Ryan Mmaee (Omonia Nicosia) 25']
+  TOTAL mudanças por campo: {'rebaixados': 9, 'clubes': 69, 'terceiro': 12, 'vice': 16, 'campeao': 22, 'art': 27}
+  cadastro clubes.csv: novos ['Omonia Nicosia']; sumidos ['Omonia']
+  VARREDURAS (pacote atual):
+  VARREDURAS (pacote de 03/12, para comparar):
+   - clube contra ele mesmo: 1978/79  Apollon Limassol
+   - clube contra ele mesmo: 1978/79  Apollon Limassol
+
+######## pol-1: edições antes 98, agora 98
+  1922: terceiro Cracovia -> Cracovia/ŁKS Łódź
+  1923: terceiro Polonia Varsóvia -> Polonia Varsóvia/Warta Poznań
+  1927: datas_vazias 182 -> 5
+  1928: datas_vazias 210 -> 6
+  1929: datas_vazias 156 -> 2
+  1930: datas_vazias 132 -> 6
+  1931: datas_vazias 132 -> 0
+  1932: datas_vazias 132 -> 0
+  1933: datas_vazias 120 -> 1
+  1934: datas_vazias 132 -> 5 | artilheiros ['Ernest Wilimowski (Ruch Chorzów) 33'] -> ['Ernest Wilimowski (Ruch Chorzów) 34']
+  1935: datas_vazias 110 -> 1
+  1936: datas_vazias 90 -> 0
+  1937: datas_vazias 72 -> 2
+  1938: datas_vazias 90 -> 0
+  1948: datas_vazias 182 -> 2
+  1949: datas_vazias 132 -> 0
+  1950: datas_vazias 132 -> 2 | artilheiros ['Teodor Anioła (Lech Poznań) 20'] -> ['Teodor Anioła (Lech Poznań) 21']
+  1951: datas_vazias 132 -> 0
+  1952: terceiro Wisła Cracóvia -> Cracovia | datas_vazias 60 -> 0
+  1953: datas_vazias 132 -> 0
+  1954: datas_vazias 110 -> 0
+  1955: datas_vazias 132 -> 0
+  1956: datas_vazias 132 -> 0
+  1957: datas_vazias 132 -> 0
+  1958: datas_vazias 132 -> 0
+  1959: datas_vazias 132 -> 0
+  1960: datas_vazias 132 -> 0
+  1961: datas_vazias 182 -> 0
+  1962: datas_vazias 98 -> 14
+  1964/65: datas_vazias 5 -> 0
+  1973/74: fora_janela 16 -> 0
+  1978/79: fora_janela 8 -> 0
+  1981/82: artilheiros ['Grzegorz Kapica (Szombierki Bytom) 16'] -> ['Grzegorz Kapica (Szombierki Bytom) 15']
+  2002/03: fora_janela 240 -> 1
+  2003/04: artilheiros ['Maciej Zurawski (Wisła Cracóvia) 20'] -> ['Maciej Żurawski (Wisła Cracóvia) 20']
+  TOTAL mudanças por campo: {'terceiro': 3, 'datas_vazias': 28, 'art': 4, 'fora_janela': 3}
+  cadastro clubes.csv: novos []; sumidos []
+  VARREDURAS (pacote atual):
+   - clube com 2 jogos no mesmo dia: 2 casos; ex.: 1927-10-30 Warszawianka; 1928-10-21 Hasmonea Lwów
+  VARREDURAS (pacote de 03/12, para comparar):
+   - jogo repetido: 2001-11-17 ['Dyskobolia', 'Zagłębie Lubin'] 1-2 (2x)
+   - clube com 2 jogos no mesmo dia: 79 casos; ex.: 1967-04-08 Cracovia; 1967-04-08 GKS Katowice; 1967-04-08 Górnik Zabrze; 1967-04-08 Legia Varsóvia; 1967-04-08 Pogoń Szczecin; 1967-04-08 Polonia Bytom; 1967-04-08 Ruch Chorzów; 1967-04-08 Stal Rzeszów; 1967-04-08 Szombierki Bytom; 1967-04-08 Wisła Cracóvia; 1967-04-08 Zagłębie Sosnowiec; 1967-04-08 Zawisza Bydgoszcz; 1967-04-08 ŁKS Łódź; 1967-04-08 Śląsk Wrocław; 2001-08-03 Legia Varsóvia; 2001-08-03 Ruch Chorzów; 2001-08-04 Wisła Cracóvia; 2001-08-11 GKS Katowice; 2001-08-11 Widzew Łódź; 2001-08-17 Odra Wodzisław; 2001-08-18 Amica Wronki; 2001-08-18 Polonia Varsóvia; 2001-08-18 Widzew Łódź; 2001-08-18 Zagłębie Lubin; 2001-09-14 GKS Katowice; 2001-09-14 Odra Wodzisław; 2001-09-22 Odra Wodzisław; 2001-09-23 Polonia Varsóvia; 2001-09-23 Wisła Cracóvia; 2001-09-28 Górnik Zabrze; 2001-09-28 Odra Wodzisław; 2001-10-19 Dyskobolia; 2001-10-19 Ruch Chorzów; 2001-10-26 GKS Katowice; 2001-10-26 Wisła Cracóvia; 2001-10-27 Polonia Varsóvia; 2001-11-03 GKS Katowice; 2001-11-03 Górnik Zabrze; 2001-11-03 KSZO Ostrowiec; 2001-11-03 Odra Wodzisław; 2001-11-03 Polonia Varsóvia; 2001-11-03 Widzew Łódź; 2001-11-03 Wisła Cracóvia; 2001-11-03 Zagłębie Lubin; 2001-11-16 Polonia Varsóvia; 2001-11-17 Dyskobolia; 2001-11-17 Widzew Łódź; 2001-11-17 Zagłębie Lubin; 2001-11-23 GKS Katowice; 2001-11-23 Ruch Chorzów; 2001-11-23 Zagłębie Lubin; 2001-11-24 Amica Wronki; 2001-11-24 Dyskobolia; 2002-03-16 Górnik Zabrze; 2002-03-16 Ruch Chorzów; 2002-03-19 Amica Wronki; 2002-03-19 GKS Katowice; 2002-03-19 Polonia Varsóvia; 2002-03-19 Wisła Cracóvia; 2002-03-22 Amica Wronki; 2002-03-22 Wisła Cracóvia; 2002-03-23 Dyskobolia; 2002-04-05 Legia Varsóvia; 2002-04-06 KSZO Ostrowiec; 2002-04-06 Zagłębie Lubin; 2002-04-12 Amica Wronki; 2002-04-12 Legia Varsóvia; 2002-04-13 Dyskobolia; 2002-04-13 GKS Katowice; 2002-04-13 Odra Wodzisław; 2002-04-13 Zagłębie Lubin; 2002-04-19 Polonia Varsóvia; 2002-04-19 Wisła Cracóvia; 2002-04-27 Dyskobolia; 2002-05-04 Legia Varsóvia; 2002-05-04 Polonia Varsóvia; 2005-05-01 Górnik Zabrze; 2006-04-04 Lech Poznań; 2006-04-04 Wisła Płock
+
+######## sui-1: edições antes 127, agora 127
+  1898/99: clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1899/00: clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1900/01: clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1901/02: clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1902/03: terceiro Neuchâtel Xamax -> FC Neuchâtel | clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1903/04: clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1904/05: clubes +['FC Neuchâtel'] -['Neuchâtel Xamax']
+  1918/19: datas_vazias 0 -> 9
+  1936/37: artilheiros ['Alessandro Frigerio (Young Fellows Juventus) 22'] -> ['Alessandro Frigerio (Young Fellows Juventus) 23']
+  1939/40: artilheiros ['Georges Aeby (Servette) 23'] -> ['Georges Aeby (Servette) 22']
+  1941/42: artilheiros ['Alessandro Frigerio (Lugano) 25'] -> ['Alessandro Frigerio (Lugano) 23']
+  1943/44: rebaixados +['Luzern'] -[] | artilheiros ['Erich Andres (Young Fellows Juventus) 24'] -> ['Erich Andres (Young Fellows Juventus) 23']
+  1944/45: rebaixados +['Basel', 'St. Gallen'] -[] | artilheiros ['Hans-Peter Friedländer (Grasshopper) 25'] -> ['Hans-Peter Friedländer (Grasshopper) 26']
+  1945/46: rebaixados +['La Chaux-de-Fonds', 'Zürich'] -[]
+  1946/47: rebaixados +['Urania Genève', 'Young Boys'] -[] | artilheiros ['Lauro Amadò (Grasshopper) 18'] -> ['Lauro Amadò (Grasshopper) 19']
+  1947/48: rebaixados +['FC Bern', 'Neuchâtel Xamax'] -[]
+  1948/49: rebaixados +['Grasshopper', 'Urania Genève'] -[]
+  1949/50: rebaixados +['FC Bern', 'St. Gallen'] -[]
+  1950/51: rebaixados +['Grenchen', 'Neuchâtel Xamax'] -[]
+  1951/52: rebaixados +['Biel-Bienne', 'Young Fellows Juventus'] -[]
+  1952/53: rebaixados +['Locarno', 'Lugano'] -[]
+  1953/54: rebaixados +['Biel-Bienne', 'FC Bern'] -[] | artilheiros ['Josef Hügi II (Basel) 30'] -> ['Josef Hügi II (Basel) 29']
+  1954/55: rebaixados +['Luzern', 'Thun'] -[]
+  1955/56: rebaixados +['Fribourg', 'Grenchen'] -[] | artilheiros ['Branislav Vukosalijevic (Grasshopper) 32'] -> ['Branislav Vukosavljević (Grasshopper) 33']
+  1956/57: rebaixados +['Schaffhausen', 'Zürich'] -[] | artilheiros ['Adrien Kauer (La Chaux-de-Fonds) 30'] -> ['Adrien Kauer (La Chaux-de-Fonds) 29']
+  1957/58: rebaixados +['Biel-Bienne', 'Winterthur'] -[]
+  1958/59: rebaixados +['Urania Genève', 'Young Fellows Juventus'] -[] | artilheiros ['Eugen Meier (Young Boys) 23'] -> ['Eugen Meier (Young Boys) 24']
+  1959/60: rebaixados +['Bellinzona', 'Lugano'] -[] | artilheiros ['Willy Schneider (Young Boys) 26'] -> ['Willy Schneider (Young Boys) 25']
+  1960/61: rebaixados +['Chiasso', 'Winterthur'] -[]
+  1961/62: rebaixados +['Fribourg', 'Schaffhausen'] -[]
+  1962/63: rebaixados +['Lugano', 'Young Fellows Juventus'] -[]
+  1963/64: rebaixados +['Neuchâtel Xamax', 'Schaffhausen'] -[]
+  1964/65: rebaixados +['Bellinzona', 'Chiasso'] -[]
+  1965/66: rebaixados +['Luzern', 'Urania Genève'] -[]
+  1966/67: rebaixados +['Winterthur'] -[]
+  1967/68: rebaixados +['Grenchen', 'Young Fellows Juventus'] -[]
+  1968/69: rebaixados +['Luzern', 'Sion'] -[]
+  1969/70: rebaixados +['St. Gallen', 'Wettingen'] -[]
+  1970/71: rebaixados +['Bellinzona', 'Fribourg'] -[]
+  1971/72: rebaixados +['Biel-Bienne', 'Luzern'] -[]
+  1972/73: rebaixados +['Fribourg', 'Grenchen'] -[]
+  1973/74: rebaixados +['Chiasso', 'La Chaux-de-Fonds'] -[]
+  1974/75: rebaixados +['Luzern', 'Vevey-Sports'] -[]
+  1975/76: rebaixados +['Biel-Bienne', 'La Chaux-de-Fonds', 'Lugano'] -[]
+  1976/77: rebaixados +['Bellinzona', 'Winterthur'] -[]
+  1977/78: rebaixados +['Young Fellows Juventus', 'Étoile Carouge'] -[] | artilheiros ['Fritz Künzli (Zürich) 20'] -> ['Fritz Künzli (Lausanne-Sport) 21']
+  1978/79: rebaixados +['Nordstern Basel'] -[]
+  1979/80: rebaixados +['La Chaux-de-Fonds', 'Lugano'] -[]
+  1980/81: rebaixados +['Chênois'] -[]
+  1981/82: rebaixados +['Chiasso', 'Nordstern Basel'] -[] | artilheiros ['Claudio Sulser (Grasshopper) 22'] -> ['Claudio Sulser (Grasshopper) 23']
+  1982/83: rebaixados +['Bulle', 'Winterthur'] -[]
+  1983/84: rebaixados +['Bellinzona', 'Chiasso'] -[]
+  1984/85: rebaixados +['Winterthur', 'Zug 94'] -[]
+  1985/86: rebaixados +['Baden', 'Grenchen'] -[]
+  1986/87: rebaixados +['La Chaux-de-Fonds', 'Locarno', 'Vevey-Sports', 'Wettingen'] -[]
+  1987/88: rebaixados +['Basel', 'Zürich'] -[]
+  1989/90: rebaixados +['Bellinzona'] -[]
+  1991/92: rebaixados +['Luzern', 'Wettingen'] -[]
+  1992/93: rebaixados +['Bulle', 'Chiasso', 'St. Gallen'] -[]
+  1993/94: rebaixados +['Kriens', 'Yverdon-Sport'] -[]
+  1996/97: rebaixados +['Lugano', 'Young Boys'] -[]
+  1997/98: rebaixados +['Kriens', 'Étoile Carouge'] -[]
+  1998/99: rebaixados +['Sion', 'Young Boys'] -[]
+  1999/00: rebaixados +['Delémont'] -[]
+  2000/01: rebaixados +['Yverdon-Sport'] -[]
+  2001/02: rebaixados +['Lausanne-Sport', 'Lugano', 'Sion'] -[]
+  TOTAL mudanças por campo: {'clubes': 7, 'terceiro': 1, 'datas_vazias': 1, 'art': 13, 'rebaixados': 55}
+  cadastro clubes.csv: novos ['FC Neuchâtel']; sumidos []
+  VARREDURAS (pacote atual):
+   - clube com 2 jogos no mesmo dia: 76 casos; ex.: 1901-02-24 FC Neuchâtel; 1901-02-24 Servette; 1901-03-17 Fire Flies Zürich; 1901-03-17 Grasshopper; 1905-04-02 St. Gallen; 1914-01-25 Baden; 1914-04-26 Neuchâtel Xamax; 1914-04-26 Young Boys; 1919-06-22 Brühl St. Gallen; 1919-11-23 Blue Stars Zürich; 1919-11-23 Grasshopper; 1923-12-09 Blue Stars Zürich; 1923-12-09 Brühl St. Gallen; 1929-04-07 Urania Genève; 1952-12-14 Basel; 1952-12-14 Bellinzona; 1952-12-14 Chiasso; 1952-12-14 FC Bern; 1952-12-14 Fribourg; 1952-12-14 Grasshopper; 1952-12-14 Grenchen; 1952-12-14 La Chaux-de-Fonds; 1952-12-14 Lausanne-Sport; 1952-12-14 Locarno; 1952-12-14 Lugano; 1952-12-14 Servette; 1952-12-14 Young Boys; 1952-12-14 Zürich; 1953-05-10 Basel; 1953-05-10 Bellinzona; 1953-05-10 Chiasso; 1953-05-10 FC Bern; 1953-05-10 Fribourg; 1953-05-10 Grasshopper; 1953-05-10 Grenchen; 1953-05-10 La Chaux-de-Fonds; 1953-05-10 Lausanne-Sport; 1953-05-10 Locarno; 1953-05-10 Lugano; 1953-05-10 Servette; 1953-05-10 Young Boys; 1953-05-10 Zürich; 1953-12-27 Basel; 1953-12-27 Bellinzona; 1953-12-27 Biel-Bienne; 1953-12-27 Chiasso; 1953-12-27 FC Bern; 1953-12-27 Fribourg; 1953-12-27 Grenchen; 1953-12-27 La Chaux-de-Fonds; 1953-12-27 Lausanne-Sport; 1953-12-27 Luzern; 1953-12-27 Servette; 1953-12-27 Zürich; 1955-05-22 Bellinzona; 1955-05-22 Chiasso; 1955-05-22 Fribourg; 1955-05-22 Grenchen; 1955-05-22 La Chaux-de-Fonds; 1955-05-22 Lugano; 1955-05-22 Luzern; 1955-05-22 Thun; 1958-11-23 Basel; 1958-11-23 Bellinzona; 1958-11-23 Chiasso; 1958-11-23 Grasshopper; 1958-11-23 Grenchen; 1958-11-23 La Chaux-de-Fonds; 1958-11-23 Lausanne-Sport; 1958-11-23 Lugano; 1958-11-23 Luzern; 1958-11-23 Servette; 1958-11-23 Urania Genève; 1958-11-23 Young Boys; 1958-11-23 Young Fellows Juventus; 1958-11-23 Zürich
+  VARREDURAS (pacote de 03/12, para comparar):
+   - jogo repetido: 1907-04-07 ['Basel', 'Old Boys Basel'] 1-1 (2x)
+   - clube com 2 jogos no mesmo dia: 86 casos; ex.: 1901-02-24 Neuchâtel Xamax; 1901-02-24 Servette; 1901-03-17 Fire Flies Zürich; 1901-03-17 Grasshopper; 1905-04-02 St. Gallen; 1907-04-07 Basel; 1907-04-07 Old Boys Basel; 1914-01-25 Baden; 1914-04-26 Neuchâtel Xamax; 1914-04-26 Young Boys; 1919-06-22 Aarau; 1919-06-22 Biel-Bienne; 1919-06-22 Brühl St. Gallen; 1919-06-22 La Chaux-de-Fonds; 1919-06-22 Luzern; 1919-06-22 Old Boys Basel; 1919-06-22 Étoile-Sporting; 1919-11-23 Blue Stars Zürich; 1919-11-23 Grasshopper; 1923-12-09 Blue Stars Zürich; 1923-12-09 Brühl St. Gallen; 1929-04-07 Urania Genève; 1952-12-14 Basel; 1952-12-14 Bellinzona; 1952-12-14 Chiasso; 1952-12-14 FC Bern; 1952-12-14 Fribourg; 1952-12-14 Grasshopper; 1952-12-14 Grenchen; 1952-12-14 La Chaux-de-Fonds; 1952-12-14 Lausanne-Sport; 1952-12-14 Locarno; 1952-12-14 Lugano; 1952-12-14 Servette; 1952-12-14 Young Boys; 1952-12-14 Zürich; 1953-05-10 Basel; 1953-05-10 Bellinzona; 1953-05-10 Chiasso; 1953-05-10 FC Bern; 1953-05-10 Fribourg; 1953-05-10 Grasshopper; 1953-05-10 Grenchen; 1953-05-10 La Chaux-de-Fonds; 1953-05-10 Lausanne-Sport; 1953-05-10 Locarno; 1953-05-10 Lugano; 1953-05-10 Servette; 1953-05-10 Young Boys; 1953-05-10 Zürich; 1953-12-27 Basel; 1953-12-27 Bellinzona; 1953-12-27 Biel-Bienne; 1953-12-27 Chiasso; 1953-12-27 FC Bern; 1953-12-27 Fribourg; 1953-12-27 Grenchen; 1953-12-27 La Chaux-de-Fonds; 1953-12-27 Lausanne-Sport; 1953-12-27 Luzern; 1953-12-27 Servette; 1953-12-27 Zürich; 1955-05-22 Bellinzona; 1955-05-22 Chiasso; 1955-05-22 Fribourg; 1955-05-22 Grenchen; 1955-05-22 La Chaux-de-Fonds; 1955-05-22 Lugano; 1955-05-22 Luzern; 1955-05-22 Thun; 1958-11-23 Basel; 1958-11-23 Bellinzona; 1958-11-23 Chiasso; 1958-11-23 Grasshopper; 1958-11-23 Grenchen; 1958-11-23 La Chaux-de-Fonds; 1958-11-23 Lausanne-Sport; 1958-11-23 Lugano; 1958-11-23 Luzern; 1958-11-23 Servette
+
+######## nor-1: edições antes 80, agora 80
+  1980: rebaixados +['Molde'] -[]
+  1983: rebaixados +['HamKam'] -[]
+  1987: rebaixados +['HamKam', 'Start'] -[]
+  1988: rebaixados +['Djerv 1919'] -[]
+  1996: gols 638 -> 641 | awd 0 -> 1
+  TOTAL mudanças por campo: {'rebaixados': 4, 'gols': 1, 'awd': 1}
+  cadastro clubes.csv: novos []; sumidos []
+  VARREDURAS (pacote atual):
+  VARREDURAS (pacote de 03/12, para comparar):
+
+######## den-1: edições antes 112, agora 112
+  1912/13: vice Nykøbing FC -> B 1901 | clubes +['B 1901'] -['Nykøbing FC']
+  1913/14: clubes +['B 1901'] -['Nykøbing FC']
+  1915/16: clubes +['B 1901'] -['Nykøbing FC']
+  1916/17: terceiro Nykøbing FC -> B 1901 | clubes +['B 1901'] -['Nykøbing FC']
+  1917/18: clubes +['B 1901'] -['Nykøbing FC']
+  1918/19: vice Nykøbing FC -> B 1901 | clubes +['B 1901'] -['Nykøbing FC']
+  1919/20: vice Nykøbing FC -> B 1901 | clubes +['B 1901'] -['Nykøbing FC']
+  1920/21: clubes +['B 1901', 'Helsingør IF'] -['Helsingør', 'Nykøbing FC']
+  1921/22: vice Nykøbing FC -> B 1901 | clubes +['B 1901'] -['Nykøbing FC']
+  1922/23: clubes +['B 1901'] -['Nykøbing FC']
+  1923/24: clubes +['B 1901'] -['Nykøbing FC']
+  1924/25: clubes +['B 1901'] -['Nykøbing FC']
+  1925/26: vice Nykøbing FC -> B 1901 | clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC']
+  1926/27: clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC']
+  1928/29: clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC']
+  1929/30: clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC']
+  1930/31: clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC'] | rebaixados +['B 1901'] -['Nykøbing FC']
+  1931/32: clubes +['Horsens fS'] -['AC Horsens'] | rebaixados +['Horsens fS'] -['AC Horsens'] | artilheiros [] -> ['Wilhelm Nielsen (KB) 19']
+  1932/33: artilheiros [] -> ['Søren Andersen (AaB) 11']
+  1933/34: artilheiros [] -> ['Kaj Andersen (B 1903) 19']
+  1934/35: clubes +['Helsingør IF'] -['Helsingør'] | artilheiros [] -> ['Kaj Nielsen (AGF) 18']
+  1935/36: clubes +['Helsingør IF'] -['Helsingør'] | artilheiros [] -> ['Pauli Jørgensen (Frem) 17']
+  1936/37: clubes +['Helsingør IF'] -['Helsingør'] | rebaixados +['Helsingør IF'] -['Helsingør'] | artilheiros ['Pauli Jorgensen (Copenhague) 19'] -> ['Pauli Jørgensen (Frem) 19']
+  1937/38: artilheiros ['Knud Andersen (Copenhague) 23'] -> ['Knud Andersen (B 1903) 23']
+  1938/39: artilheiros ['Erik Petersen (Copenhague) 27'] -> ['Erik Petersen (B.93) 27']
+  1939/40: artilheiros ['Frede Jensen (Køge) 12', 'Kaj Hansen (Copenhague) 12'] -> ['Frede Jensen (Køge) 12', 'Kaj Hansen (B.93) 12']
+  1940/41: clubes +['B 1901', 'Helsingør IF'] -['Helsingør', 'Nykøbing FC'] | artilheiros [] -> ['Helge Bronée (Østerbro BK) 25']
+  1941/42: clubes +['B 1901', 'Helsingør IF'] -['Helsingør', 'Nykøbing FC'] | artilheiros [] -> ['Helge Bronée (Østerbro BK) 31']
+  1942/43: clubes +['B 1901', 'Helsingør IF'] -['Helsingør', 'Nykøbing FC'] | artilheiros [] -> ['Jørgen Leschly Sørensen (OB) 17']
+  1943/44: clubes +['B 1901', 'Helsingør IF'] -['Helsingør', 'Nykøbing FC'] | artilheiros [] -> ['Knud V. Rasmussen (B 1901) 23']
+  1944/45: clubes +['B 1901', 'Helsingør IF'] -['Helsingør', 'Nykøbing FC'] | artilheiros [] -> ['Harry Jacobsen (Slagelse) 24']
+  1945/46: datas_vazias 90 -> 0 | artilheiros ['Jorgen L. Sorensen (Copenhague) 16'] -> ['Jørgen Leschly Sørensen (B.93) 16']
+  1946/47: datas_vazias 90 -> 0 | artilheiros ['Helge Bronee () 21'] -> ['Helge Bronée (Østerbro BK) 21']
+  1947/48: datas_vazias 90 -> 0 | artilheiros ['John Hansen (Copenhague) 20'] -> ['John Hansen (Frem) 20']
+  1948/49: datas_vazias 90 -> 0 | artilheiros ['Jorgen L. Sorensen (OB) 16'] -> ['Jørgen Leschly Sørensen (OB) 16']
+  1949/50: datas_vazias 90 -> 0 | artilheiros ['James Ronvang (Copenhague) 15'] -> ['James Rønvang (AB) 15']
+  1950/51: datas_vazias 90 -> 0 | artilheiros ['Henning Bjerregaard (Copenhague) 11', 'James Ronvang (Copenhague) 11', 'Jens Peder Hansen (Esbjerg) 11'] -> ['Henning Bjerregaard (B.93) 11', 'James Rønvang (AB) 11', 'Jens Peder Hansen (Esbjerg) 11']
+  1951/52: gols 301 -> 299 | datas_vazias 90 -> 0 | awd 0 -> 2
+  1952/53: datas_vazias 90 -> 0
+  1953/54: datas_vazias 90 -> 0 | artilheiros [] -> ['Jens-Carl Kristensen (AB) 12']
+  1954/55: datas_vazias 90 -> 0 | artilheiros ['Henning Jensen (Copenhague) 17'] -> ['Henning Jensen (Frem) 17']
+  1955/56: datas_vazias 90 -> 0
+  1956/57: datas_vazias 135 -> 1 | artilheiros ['Soren Andersen (Copenhague) 27'] -> ['Søren Andersen (Frem) 27']
+  1958: datas_vazias 132 -> 0
+  1959: datas_vazias 132 -> 0 | artilheiros ['Per Jensen (Copenhague) 20'] -> ['Per Jensen (KB) 20']
+  1960: datas_vazias 132 -> 0
+  1961: datas_vazias 132 -> 0 | artilheiros ['Jorgen Ravn (Copenhague) 26'] -> ['Jørgen Ravn (KB) 26']
+  1962: datas_vazias 132 -> 0 | artilheiros ['Carl E. Christiansen (Esbjerg) 24', 'Henning Enoksen (AGF) 24'] -> ['Carl Emil Christiansen (Esbjerg) 24', 'Henning Enoksen (AGF) 24']
+  1963: datas_vazias 132 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | artilheiros ['Mogens Haastrup (OB) 21'] -> ['Mogens Haastrup (B 1909) 21']
+  1964: datas_vazias 132 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | artilheiros ['Jorgen Ravn (Copenhague) 21'] -> ['Jørgen Ravn (KB) 21']
+  1965: gols 434 -> 431 | datas_vazias 132 -> 0 | awd 0 -> 1 | clubes +['B 1901'] -['Nykøbing FC'] | rebaixados +['B 1901'] -['Nykøbing FC'] | artilheiros ['Per Petersen (Copenhague) 18'] -> ['Per Petersen (B 1903) 18']
+  1966: datas_vazias 132 -> 0
+  1967: terceiro AC Horsens -> Horsens fS | datas_vazias 132 -> 0 | clubes +['Horsens fS'] -['AC Horsens'] | artilheiros ['Leif Nielsen (Copenhague) 15'] -> ['Leif Nielsen (Frem) 15']
+  1968: datas_vazias 132 -> 0 | clubes +['Horsens fS'] -['AC Horsens'] | artilheiros ['Niels C. Holmstrom (Copenhague) 23'] -> ['Niels-Christian Holmstrøm (KB) 23']
+  1969: datas_vazias 132 -> 0 | clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC'] | artilheiros ['Steen Romer Larsen (Copenhague) 15'] -> ['Steen Rømer Larsen (B 1903) 15']
+  1970: datas_vazias 132 -> 0 | clubes +['B 1901', 'Horsens fS'] -['AC Horsens', 'Nykøbing FC'] | rebaixados +['Horsens fS'] -['AC Horsens'] | artilheiros ['Ole Forsing (Copenhague) 18'] -> ['Ole Forsing (B 1903) 18']
+  1971: datas_vazias 132 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | artilheiros ['John Nielsen () 19', 'Uffe Brage (Copenhague) 19'] -> ['John Nielsen (B 1901) 19', 'Uffe Brage (KB) 19']
+  1972: datas_vazias 132 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | artilheiros ['John Nielsen () 16', 'Karsten Lund (Vejle) 16'] -> ['John Nielsen (B 1901) 16', 'Karsten Lund (Vejle) 16']
+  1973: datas_vazias 132 -> 0 | clubes +['B 1901'] -['Nykøbing FC']
+  1974: datas_vazias 132 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | artilheiros ['Niels C. Holmstrom (Copenhague) 24'] -> ['Niels-Christian Holmstrøm (KB) 24']
+  1975: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | artilheiros ['Bjarne Petersen (Copenhague) 25'] -> ['Bjarne Petersen (KB) 25']
+  1976: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC']
+  1977: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC']
+  1978: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC']
+  1979: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | rebaixados +['B 1901'] -['Nykøbing FC']
+  1980: datas_vazias 240 -> 0 | artilheiros ['Hans Aabech (Copenhague) 19'] -> ['Hans Aabech (KB) 19']
+  1981: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC']
+  1982: datas_vazias 240 -> 0 | clubes +['B 1901'] -['Nykøbing FC'] | rebaixados +['B 1901'] -['Nykøbing FC']
+  1983: datas_vazias 240 -> 0 | artilheiros ['Vilhelm M. Nielsen (OB) 20'] -> ['Vilhelm Munk Nielsen (OB) 20']
+  1984: datas_vazias 240 -> 0
+  1985: datas_vazias 240 -> 0
+  1986: datas_vazias 182 -> 0
+  1987: datas_vazias 182 -> 0
+  1988: datas_vazias 182 -> 0
+  1989: datas_vazias 182 -> 0 | artilheiros ['Flemming Christensen (Lyngby) 14', 'Lars Jacobsen (OB) 14', 'Miklos Molnar (Copenhague) 14'] -> ['Flemming Christensen (Lyngby) 14', 'Lars Jacobsen (OB) 14', 'Miklos Molnar (Frem) 14']
+  1990: datas_vazias 182 -> 26
+  1991/92: artilheiros ['Peter Moller (AaB) 17'] -> ['Peter Møller (AaB) 17']
+  1992/93: artilheiros ['Peter Moller (AaB) 20'] -> ['Peter Møller (AaB) 20']
+  1993/94: artilheiros ['Soren Frederiksen (Silkeborg) 18'] -> ['Søren Frederiksen (Silkeborg) 18']
+  2000/01: clubes +['Haderslev FK'] -['SønderjyskE'] | rebaixados +['Haderslev FK'] -['SønderjyskE']
+  2001/02: artilheiros ['Kaspar Dalgas (OB) 22', 'Peter Madsen (Brøndby) 22'] -> ['Kasper Dalgas (OB) 22', 'Peter Madsen (Brøndby) 22']
+  2002/03: artilheiros ['Jan Kristiansen (Esbjerg) 18', 'Soren Frederiksen (Viborg) 18'] -> ['Jan Kristiansen (Esbjerg) 18', 'Søren Frederiksen (Viborg) 18']
+  2003/04: artilheiros ['Mohammed Zidan (Midtjylland) 19', 'Mwape Miti (OB) 19', 'Steffen Hojer (OB) 19', 'Tommy Bechmann (Esbjerg) 19'] -> ['Mohamed Zidan (Midtjylland) 19', 'Mwape Miti (OB) 19', 'Steffen Hojer (OB) 19', 'Tommy Bechmann (Esbjerg) 19']
+  2004/05: artilheiros ['Steffen Hojer (OB) 20'] -> ['Steffen Højer (OB) 20']
+  2005/06: artilheiros ['Steffen Hojer (Viborg) 16'] -> ['Steffen Højer (Viborg) 16']
+  2014/15: artilheiros ['Martin Pusic () 17'] -> ['Martin Pusic (Esbjerg) 17']
+  2017/18: artilheiros ['Pal Alex. Kirkevold (Hobro) 22'] -> ['Pål Alexander Kirkevold (Hobro) 22']
+  TOTAL mudanças por campo: {'vice': 5, 'clubes': 45, 'terceiro': 2, 'rebaixados': 8, 'art': 50, 'datas_vazias': 45, 'gols': 2, 'awd': 2}
+  cadastro clubes.csv: novos ['B 1901', 'Haderslev FK', 'Helsingør IF', 'Horsens fS']; sumidos ['Nykøbing FC']
+  VARREDURAS (pacote atual):
+   - clube com 2 jogos no mesmo dia: 11 casos; ex.: 1956-08-25 KB; 1956-09-08 Frem; 1956-09-08 Skovshoved; 1959-11-08 B.93; 1959-11-08 Skovshoved; 1969-09-28 KB; 1970-06-22 AB; 1972-08-20 Frem; 1973-08-25 Frem; 1979-08-08 OB; 1980-04-10 Kastrup
+  VARREDURAS (pacote de 03/12, para comparar):
+
+######## bel-1: edições antes 123, agora 123
+  1895/96: artilheiros [] -> ['Samuel Hickson (RFC Liège) ']
+  1896/97: artilheiros [] -> ['Samuel Hickson (RFC Liège) ']
+  1897/98: artilheiros [] -> ['Frank König (Racing Club de Bruxelles) ']
+  1898/99: artilheiros [] -> ['Frank König (Racing Club de Bruxelles) ']
+  1899/00: artilheiros [] -> ['Charles Atkinson (Racing Club de Bruxelles) ']
+  1900/01: artilheiros [] -> ['Herbert Potts (Beerschot VAC) 26']
+  1901/02: artilheiros [] -> ['Herbert Potts (Beerschot VAC) 16']
+  1902/03: artilheiros [] -> ['Gustave Vanderstappen (Union Saint-Gilloise) ']
+  1903/04: artilheiros [] -> ['Gustave Vanderstappen (Union Saint-Gilloise) 30']
+  1904/05: artilheiros [] -> ['Robert De Veen (Club Brugge) ']
+  1905/06: artilheiros [] -> ['Robert De Veen (Club Brugge) 26']
+  1906/07: artilheiros [] -> ['Maurice Vertongen (Racing Club de Bruxelles) 29']
+  1907/08: artilheiros [] -> ['Maurice Vertongen (Racing Club de Bruxelles) 23']
+  1908/09: artilheiros [] -> ['Vahram Kevorkian (Racing Club de Bruxelles) 30']
+  1909/10: artilheiros [] -> ['Maurice Vertongen (Union Saint-Gilloise) 36']
+  1910/11: artilheiros [] -> ['Alphonse Six (Cercle Brugge) 40']
+  1911/12: artilheiros [] -> ['Maurice Bunyan (Racing Club de Bruxelles) 35']
+  1912/13: artilheiros [] -> ['Sylva Brébart (Daring Club de Bruxelles) 31']
+  1913/14: artilheiros [] -> ['Maurice Bunyan (Racing Club de Bruxelles) 28']
+  1919/20: artilheiros [] -> ['Honoré Vlamynck (Daring Club de Bruxelles) 26']
+  1920/21: artilheiros [] -> ['Ivan Thys (Beerschot VAC) 23']
+  1921/22: artilheiros [] -> ['Ivan Thys (Beerschot VAC) 21']
+  1922/23: artilheiros [] -> ['Achille Meyskens (Union Saint-Gilloise) 24']
+  1923/24: artilheiros [] -> ['Charles Jooris (Racing Club de Bruxelles) 18']
+  1924/25: artilheiros [] -> ['Joseph Taeymans (Berchem Sport) 20']
+  1925/26: artilheiros [] -> ['Laurent Grimmonprez (Racing Gent) 28']
+  1926/27: artilheiros [] -> ['Lucien Fabry (Standard Liège) 28']
+  1927/28: artilheiros [] -> ['Raymond Braine (Beerschot VAC) 35']
+  1928/29: artilheiros [] -> ['Raymond Braine (Beerschot VAC) 30']
+  1929/30: artilheiros [] -> ['Pierre De Vidts (Daring Club de Bruxelles) 26']
+  1930/31: artilheiros [] -> ['Jacques Secretin (Montegnée) 21', 'Joseph Van Beeck (Antwerp) 21']
+  1931/32: artilheiros [] -> ['Bernard Delmez (Lierse) 26']
+  1932/33: artilheiros [] -> ['Willy Ulens (Antwerp) 26']
+  1933/34: artilheiros [] -> ['Vital Van Landeghem (Union Saint-Gilloise) 29']
+  1934/35: artilheiros [] -> ['Marius Mondelé (Daring Club de Bruxelles) 28']
+  1935/36: artilheiros [] -> ['Flor Lambrechts (Antwerp) 37']
+  1936/37: artilheiros [] -> ['Jean Collet (RWD Molenbeek) 22']
+  1937/38: artilheiros [] -> ['Marius Mondelé (Daring Club de Bruxelles) 32']
+  1938/39: artilheiros [] -> ['Jozef Wagner (Antwerp) 31']
+  1941/42: artilheiros [] -> ['Bert De Cleyn (Antwerp) 34']
+  1942/43: artilheiros [] -> ['Arthur Ceuleers (Beerschot VAC) 41', 'Jules Van Craen (Lierse) 41']
+  1943/44: artilheiros [] -> ['Jan Goossens (Olympic Charleroi) 34']
+  1950/51: artilheiros ['Albert De Hert (Berchem Sport) 27'] -> ['Albert Dehert (Berchem Sport) 27']
+  1951/52: artilheiros ['Rik Coppens (Beerschot VAC) 23'] -> ['Jozef Mannaerts (Racing Mechelen) 25']
+  1953/54: artilheiros ['Pol Van Den Bosch (Anderlecht) 29'] -> ['Hippolyte Van Den Bosch (Anderlecht) 29']
+  1961/62: artilheiros ['Jacques Stockman (Anderlecht) 29'] -> ['Jacky Stockman (Anderlecht) 29']
+  1967/68: artilheiros ['Paul Van Himst (Anderlecht) 20', 'Roger Claessens (Standard Liège) 20'] -> ['Paul Van Himst (Anderlecht) 20', 'Roger Claessen (Standard Liège) 20']
+  1972/73: artilheiros ['Alfred Riedl (Sint-Truiden) 16', 'Robbie Rensenbrink (Anderlecht) 16'] -> ['Alfred Riedl (Sint-Truiden) 16', 'Rob Rensenbrink (Anderlecht) 16']
+  1973/74: artilheiros ['Attila Ladinsky (Anderlecht) 22'] -> ['Attila Ladinszky (Anderlecht) 22']
+  1975/76: artilheiros ['Hans Postumus (Lierse) 26'] -> ['Hans Posthumus (Lierse) 26']
+  1976/77: artilheiros [] -> ['François Van der Elst (Anderlecht) 21']
+  1986/87: artilheiros ['Arnor Gudjohson (Anderlecht) 19'] -> ['Arnór Guðjohnsen (Anderlecht) 19']
+  1988/89: artilheiros ['Adi Krncevic (Anderlecht) 23'] -> ['Eddie Krncevic (Anderlecht) 23']
+  1995/96: artilheiros ['Mario Stanic (Club Brugge) 20'] -> ['Mario Stanić (Club Brugge) 20']
+  1996/97: artilheiros ['Robert Spehar (Club Brugge) 26'] -> ['Robert Špehar (Club Brugge) 26']
+  1999/00: artilheiros ['Ole Martin Aarst (Gent) 30', 'Toni Brogno (Westerlo) 30'] -> ['Ole Martin Årst (Gent) 30', 'Toni Brogno (Westerlo) 30']
+  2001/02: rebaixados +[] -['KFC Lommel SK']
+  2002/03: artilheiros ['Cedric Roussel (Mons) 22', 'Wesley Sonck (Genk) 22'] -> ['Cédric Roussel (Mons) 22', 'Wesley Sonck (Genk) 22']
+  2004/05: artilheiros ['Nenad Jestrovic (Anderlecht) 18'] -> ['Nenad Jestrović (Anderlecht) 18']
+  2006/07: artilheiros ['Francois Sterchele (Germinal Beerschot) 21'] -> ['François Sterchele (Germinal Beerschot) 21']
+  2008/09: rebaixados +[] -['Excelsior Mouscron'] | artilheiros ['Alfonso Ruiz (Westerlo) 18'] -> ['Jaime Alfonso Ruiz (Westerlo) 18']
+  2010/11: artilheiros ['Ivan Perisic (Club Brugge) 22'] -> ['Ivan Perišić (Club Brugge) 22']
+  2011/12: artilheiros ['Jeremy Perbet (Mons) 25'] -> ['Jérémy Perbet (Mons) 25']
+  2014/15: artilheiros [] -> ['Aleksandar Mitrović (Anderlecht) 20']
+  2015/16: artilheiros ['Jeremy Perbet (Charleroi) 20'] -> ['Jérémy Perbet (Charleroi) 20']
+  2016/17: artilheiros ['Lukasz Teodorczyk (Anderlecht) 22'] -> ['Łukasz Teodorczyk (Anderlecht) 22']
+  2023/24: artilheiros ['Kevin Denkey (Cercle Brugge) 27'] -> ['Kévin Denkey (Cercle Brugge) 27']
+  TOTAL mudanças por campo: {'art': 66, 'rebaixados': 2}
+  cadastro clubes.csv: novos []; sumidos []
+  VARREDURAS (pacote atual):
+  VARREDURAS (pacote de 03/12, para comparar):

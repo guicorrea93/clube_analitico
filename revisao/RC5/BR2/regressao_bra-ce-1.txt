@@ -1,0 +1,31 @@
+# bra-ce-1: 03/12 (fd10782e) x atual
+edições: 112 -> 112; jogos: 8501 -> 8598; gols: 24598 -> 24889; clubes.csv: 57 -> 57
+clubes novos no clubes.csv: []
+clubes sumidos do clubes.csv: []
+1923: gols 118->115
+1928: fora 19->0; fora_larga 19->0
+1946: vice 'Ferroviário-CE'->'Ceará'; terceiro 'Ceará'->'Ferroviário-CE'
+1948: terceiro 'Fortaleza'->'Gentilândia'
+1961: terceiro 'Fortaleza'->'Calouros do Ar'; jogos 91->90; gols 267->266
+1974: jogos 94->132; gols 272->408; fora 18->46
+1977: terceiro 'Ferroviário-CE'->'Icasa'
+1978: vazias 78->0
+1979: vice 'Fortaleza'->'Ceará'; terceiro 'Ceará'->'Fortaleza'; jogos 209->210
+1984: vazias 100->0
+1991: vazias 128->0; fora 39->75; fora_larga 0->34
+1993: vice 'Icasa'->'Fortaleza'; terceiro 'Fortaleza'->'Icasa'
+1994: terceiro 'Guarany'->'Fortaleza'
+1995: jogos 133->193; gols 337->496
+1997: vazias 266->0
+2002: terceiro 'Ferroviário-CE'->'Limoeiro'
+2004: terceiro 'Limoeiro'->'Atlético Cearense'
+2007: terceiro 'Ceará'->'Itapipoca'
+2009: terceiro 'Ferroviário-CE'->'Guarany'
+2011: terceiro 'Fortaleza'->'Horizonte'; gols 455->456
+2018: terceiro 'Floresta-CE'->'Atlético Cearense'
+2019: terceiro 'Guarany'->'Floresta-CE'
+2020: jogos 61->60; gols 140->139
+2025: terceiro 'Maracanã'->'Ferroviário-CE'
+edições com mudança: 24
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{'1991': 34}

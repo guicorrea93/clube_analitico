@@ -1,0 +1,108 @@
+######## tan-1: edições 62 -> 62; jogos 5929 -> 5929; clubes 82 -> 82
+  2002: gols: 302 -> 300; autores: 1 -> 0
+  2003: sem_data: 2 -> 0; autores: 4 -> 0; sem_rodada: 0 -> 75
+  2005: autores: 212 -> 209; artilheiros: 0 -> 1; sem_rodada: 0 -> 135
+  2006: sem_data: 0 -> 1; autores: 4 -> 2; sem_rodada: 0 -> 142
+  2008/09: autores: 128 -> 126; artilheiros: 0 -> 1
+  2020/21: artilheiros: 0 -> 1
+  2021/22: artilheiros: 0 -> 2
+  2022/23: artilheiros: 0 -> 2
+  2023/24: artilheiros: 0 -> 1
+  edições com mudança por campo: {'autores': 9, 'sem_rodada': 6, 'gols': 1, 'sem_data': 2, 'artilheiros': 6}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 0 (lista no detalhe)
+  pares com nº de jogos diferente: 0; mando trocado: 0; placar diferente: 1; data diferente: 73
+    placar/mando 2002 ['Bandari', 'Polisi Morogoro']: [('Bandari', '2', '0', 'awd'), ('Polisi Morogoro', '', '', 'wo')] -> [('Bandari', '', '', 'awd'), ('Polisi Morogoro', '', '', 'wo')]
+  pares com data que existia e sumiu: 1
+    2006 ['Ruvu Shooting', 'Young Africans']: ['2006-06-17', '2006-09-24'] -> ['2006-06-17'] | obs: ['']
+  jogos com data mudada: 77 em 13 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 2, 'mesmo dia': 70, 'autor com lixo': 13}
+  -- varreduras no pacote atual (tan-1)
+    contagem: {'repetido': 1, 'mesmo dia': 66}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 49
+    2 jogos no mesmo dia: 2001 2001-04-28 KJ44 Karume Rangers: KJ44 Karume Rangers 0-1 Mji Mpwapwa (Primeira fase ) | KJ44 Karume Rangers 1-0 Nazareth (Primeira fase ) | Tukuyu Stars 2-0 KJ44 Karume Rangers (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Maji Maji: Nazareth 1-0 Maji Maji (Primeira fase ) | Mji Mpwapwa 1-0 Maji Maji (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Mji Mpwapwa: KJ44 Karume Rangers 0-1 Mji Mpwapwa (Primeira fase ) | Mji Mpwapwa 1-0 Maji Maji (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Mtibwa Sugar: Mtibwa Sugar 2-0 Toto Africans (Primeira fase ) | Mtibwa Sugar 5-0 Milambo (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Nazareth: Nazareth 1-0 Maji Maji (Primeira fase ) | KJ44 Karume Rangers 1-0 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Simba: Simba 6-0 Tukuyu Stars (Primeira fase ) | Simba 2-0 Toto Africans (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Toto Africans: Mtibwa Sugar 2-0 Toto Africans (Primeira fase ) | Simba 2-0 Toto Africans (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Tukuyu Stars: Simba 6-0 Tukuyu Stars (Primeira fase ) | Tukuyu Stars 2-0 KJ44 Karume Rangers (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-04 Mtibwa Sugar: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-04 Nazareth: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-10 Coastal Union: KJ44 Karume Rangers 0-0 Coastal Union (Primeira fase ) | Maji Maji 1-1 Coastal Union (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-10 Mji Mpwapwa: Mji Mpwapwa 1-0 Tukuyu Stars (Primeira fase ) | Mji Mpwapwa 2-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-10 Nazareth: Mji Mpwapwa 2-1 Nazareth (Primeira fase ) | Nazareth 0-2 Bandari (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-06-16 Arusha FC: Maji Maji 0-2 Arusha FC (Primeira fase ) | Nazareth 2-1 Arusha FC (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-07-04 Arusha FC: KJ44 Karume Rangers 0-0 Arusha FC (Primeira fase ) | Arusha FC 0-2 Coastal Union (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-07-04 Coastal Union: Coastal Union 2-0 Mtibwa Sugar (Primeira fase ) | Arusha FC 0-2 Coastal Union (Primeira fase )
+    2 jogos no mesmo dia: 2002 2002-05-08 Bandari: Simba 1-1 Bandari (Primeira fase 3) | Polisi Morogoro - Bandari (Primeira fase 4)
+    2 jogos no mesmo dia: 2002 2002-05-11 KJ44 Karume Rangers: KJ44 Karume Rangers 2-0 Singida United (Primeira fase 3) | KJ44 Karume Rangers 2-1 Kahama United (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Kahama United: Kahama United 2-0 Vijana (Primeira fase 3) | KJ44 Karume Rangers 2-1 Kahama United (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Kariakoo: Kariakoo 1-0 Nazareth (Primeira fase 3) | Arusha FC 2-0 Kariakoo (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Mmbanga: Mmbanga 0-2 Mtibwa Sugar (Primeira fase 3) | Singida United 0-0 Mmbanga (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Moro United: Msimbazi Rovers 1-0 Moro United (Primeira fase 3) | Moro United 2-0 Tukuyu Stars (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Msimbazi Rovers: Msimbazi Rovers 1-0 Moro United (Primeira fase 3) | Msimbazi Rovers 0-2 Pallsons (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Mtibwa Sugar: Mmbanga 0-2 Mtibwa Sugar (Primeira fase 3) | Vijana 0-1 Mtibwa Sugar (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Nazareth: Kariakoo 1-0 Nazareth (Primeira fase 3) | Nazareth 0-3 Reli Morogoro (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Pallsons: JKT Tanzania 2-2 Pallsons (Primeira fase 3) | Msimbazi Rovers 0-2 Pallsons (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Singida United: KJ44 Karume Rangers 2-0 Singida United (Primeira fase 3) | Singida United 0-0 Mmbanga (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Tukuyu Stars: Coastal Union 0-0 Tukuyu Stars (Primeira fase 3) | Moro United 2-0 Tukuyu Stars (Primeira fase 5)
+    2 jogos no mesmo dia: 2002 2002-05-11 Vijana: Kahama United 2-0 Vijana (Primeira fase 3) | Vijana 0-1 Mtibwa Sugar (Primeira fase 5)
+    2 jogos no mesmo dia: 2003 2003-06-25 Young Africans: KJ977 Meru Warriors 0-2 Young Africans (Primeira fase ) | Pallsons 0-3 Young Africans (Primeira fase )
+    2 jogos no mesmo dia: 2003 2003-11-02 Arusha FC: Tanzania Prisons - Arusha FC (Fase final ) | Arusha FC - Twiga Sports (Fase final ) | Pallsons - Arusha FC (Fase final )
+    2 jogos no mesmo dia: 2003 2003-11-02 Kahama United: Kahama United - Mtibwa Sugar (Fase final ) | Tanzania Prisons - Kahama United (Fase final ) | Kahama United - Twiga Sports (Fase final )
+    2 jogos no mesmo dia: 2003 2003-11-02 Mtibwa Sugar: Kahama United - Mtibwa Sugar (Fase final ) | Mtibwa Sugar - Pallsons (Fase final )
+    2 jogos no mesmo dia: 2003 2003-11-02 Pallsons: Pallsons - Tanzania Prisons (Fase final ) | Pallsons - Twiga Sports (Fase final ) | Mtibwa Sugar - Pallsons (Fase final ) | Pallsons - Arusha FC (Fase final )
+    2 jogos no mesmo dia: 2003 2003-11-02 Tanzania Prisons: Tanzania Prisons - Kahama United (Fase final ) | Pallsons - Tanzania Prisons (Fase final ) | Twiga Sports - Tanzania Prisons (Fase final ) | Tanzania Prisons - Arusha FC (Fase final )
+    2 jogos no mesmo dia: 2003 2003-11-02 Twiga Sports: Twiga Sports - Tanzania Prisons (Fase final ) | Kahama United - Twiga Sports (Fase final ) | Arusha FC - Twiga Sports (Fase final ) | Pallsons - Twiga Sports (Fase final )
+    2 jogos no mesmo dia: 2004 2004-07-03 Polisi Dodoma: Maji Maji 1-0 Polisi Dodoma (Fase única ) | Transit Camp 2-3 Polisi Dodoma (Fase única )
+    2 jogos no mesmo dia: 2004 2004-07-03 Transit Camp: Transit Camp 2-3 Polisi Dodoma (Fase única ) | Vijana 0-0 Transit Camp (Fase única )
+    2 jogos no mesmo dia: 2004 2004-07-03 Vijana: Vijana - Reli Kigoma (Fase única ) | Vijana 0-0 Transit Camp (Fase única )
+    2 jogos no mesmo dia: 2005 2005-04-17 Ashanti United: Ashanti United 1-0 Kagera Sugar (Fase única ) | Ashanti United 2-1 Mji Mpwapwa (Fase única ) | Tanzania Prisons 1-1 Ashanti United (Fase única ) | Ashanti United 1-1 Kahama United (Fase única )
+    2 jogos no mesmo dia: 2005 2005-04-17 Kagera Sugar: Kagera Sugar 1-1 Maji Maji (Fase única ) | Ashanti United 1-0 Kagera Sugar (Fase única ) | Tanzania Prisons 0-0 Kagera Sugar (Fase única ) | Kagera Sugar 2-1 Kahama United (Fase única )
+    2 jogos no mesmo dia: 2005 2005-04-17 Kahama United: Moro United 2-0 Kahama United (Fase única ) | Ashanti United 1-1 Kahama United (Fase única ) | Kagera Sugar 2-1 Kahama United (Fase única )
+    2 jogos no mesmo dia: 2005 2005-04-17 Maji Maji: Bandari 3-0 Maji Maji (Fase única 6) | Kagera Sugar 1-1 Maji Maji (Fase única )
+    2 jogos no mesmo dia: 2005 2005-04-17 Tanzania Prisons: Tanzania Prisons 1-1 Ashanti United (Fase única ) | Tanzania Prisons 0-0 Kagera Sugar (Fase única )
+    2 jogos no mesmo dia: 2005 2005-10-19 Ashanti United: Young Africans 3-1 Ashanti United (Fase única ) | Tanzania Prisons 1-1 Ashanti United (Fase única )
+    excluído/anulado: 2001 24º Kagera Stars J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulad'
+    excluído/anulado: 2004 18º Kariakoo J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kariakoo foi desclassificado em 5/7; a campanha foi anulada'
+    excluído/anulado: 2004 19º Pallsons J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Pallsons desistiu em 3/6; a campanha foi anulada'
+    excluído/anulado: 2004 20º Reli Kigoma J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Reli foi desclassificado em 5/7; a campanha foi anulada'
+    jogo repetido: ('2001', '2001-05-04', 'Mtibwa Sugar', 'Nazareth') x2
+    excluído/anulado: 2001 24º Kagera Stars J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulad'
+    excluído/anulado: 2004 18º Kariakoo J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kariakoo foi desclassificado em 5/7; a campanha foi anulada'
+    excluído/anulado: 2004 19º Pallsons J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Pallsons desistiu em 3/6; a campanha foi anulada'
+    excluído/anulado: 2004 20º Reli Kigoma J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Reli foi desclassificado em 5/7; a campanha foi anulada'
+    2 jogos no mesmo dia: 1999 1999-08-04 Maji Maji: Pamba 0-0 Maji Maji (Fase única ) | Maji Maji 3-0 Tukuyu Stars (Fase única )
+    2 jogos no mesmo dia: 1999 1999-08-04 Tukuyu Stars: Maji Maji 3-0 Tukuyu Stars (Fase única ) | Tukuyu Stars 2-0 Milambo (Fase única )
+    2 jogos no mesmo dia: 1999 1999-09-18 Arusha FC: Coastal Union 3-0 Arusha FC (Fase única ) | Mtibwa Sugar 2-0 Arusha FC (Fase única )
+    2 jogos no mesmo dia: 1999 1999-09-18 Milambo: Tanzania Prisons 2-0 Milambo (Fase única ) | Milambo 1-1 Lipuli (Fase única )
+    2 jogos no mesmo dia: 1999 1999-09-18 Mtibwa Sugar: Young Africans 2-1 Mtibwa Sugar (Fase única ) | Mtibwa Sugar 2-0 Arusha FC (Fase única )
+    2 jogos no mesmo dia: 1999 1999-09-18 Tanzania Prisons: Tanzania Prisons 1-0 Reli Morogoro (Fase única ) | Tanzania Prisons 2-0 Milambo (Fase única )
+    2 jogos no mesmo dia: 1999 1999-09-18 Toto Africans: Pamba 3-2 Toto Africans (Fase única ) | Toto Africans 0-0 Tukuyu Stars (Fase única )
+    2 jogos no mesmo dia: 1999 1999-09-18 Tukuyu Stars: CDA Dodoma 0-2 Tukuyu Stars (Fase única ) | Toto Africans 0-0 Tukuyu Stars (Fase única )
+    2 jogos no mesmo dia: 2001 2001-04-04 CDA Dodoma: Moro United 1-0 CDA Dodoma (Primeira fase 10) | CDA Dodoma 2-1 Tanzania Prisons (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Kagera Stars: Kagera Stars - Pamba (Primeira fase 10) | Kariakoo - Kagera Stars (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Kariakoo: Singida United 1-0 Kariakoo (Primeira fase 10) | Kariakoo - Kagera Stars (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Lipuli: Tanzania Prisons 3-0 Lipuli (Primeira fase 10) | Reli Morogoro 2-0 Lipuli (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Maji Maji: Toto Africans 2-0 Maji Maji (Primeira fase 10) | Milambo 2-0 Maji Maji (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Milambo: Milambo 2-0 Maji Maji (Primeira fase 10) | Milambo 1-1 Nazareth (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Pamba: Kagera Stars - Pamba (Primeira fase 10) | Singida United 1-0 Pamba (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Reli Morogoro: Reli Morogoro 2-0 Lipuli (Primeira fase 10) | KJ977 Meru Warriors 1-0 Reli Morogoro (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Singida United: Singida United 1-0 Pamba (Primeira fase 10) | Singida United 1-0 Kariakoo (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-04 Tanzania Prisons: Tanzania Prisons 3-0 Lipuli (Primeira fase 10) | CDA Dodoma 2-1 Tanzania Prisons (Primeira fase 10)
+    2 jogos no mesmo dia: 2001 2001-04-28 KJ44 Karume Rangers: KJ44 Karume Rangers 0-1 Mji Mpwapwa (Primeira fase ) | KJ44 Karume Rangers 1-0 Nazareth (Primeira fase ) | Tukuyu Stars 2-0 KJ44 Karume Rangers (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Maji Maji: Nazareth 1-0 Maji Maji (Primeira fase ) | Mji Mpwapwa 1-0 Maji Maji (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Mji Mpwapwa: KJ44 Karume Rangers 0-1 Mji Mpwapwa (Primeira fase ) | Mji Mpwapwa 1-0 Maji Maji (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Mtibwa Sugar: Mtibwa Sugar 2-0 Toto Africans (Primeira fase ) | Mtibwa Sugar 5-0 Milambo (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Nazareth: Nazareth 1-0 Maji Maji (Primeira fase ) | KJ44 Karume Rangers 1-0 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Simba: Simba 6-0 Tukuyu Stars (Primeira fase ) | Simba 2-0 Toto Africans (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Toto Africans: Mtibwa Sugar 2-0 Toto Africans (Primeira fase ) | Simba 2-0 Toto Africans (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-04-28 Tukuyu Stars: Simba 6-0 Tukuyu Stars (Primeira fase ) | Tukuyu Stars 2-0 KJ44 Karume Rangers (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-04 Mtibwa Sugar: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-04 Nazareth: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-10 Coastal Union: KJ44 Karume Rangers 0-0 Coastal Union (Primeira fase ) | Maji Maji 1-1 Coastal Union (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-10 Mji Mpwapwa: Mji Mpwapwa 1-0 Tukuyu Stars (Primeira fase ) | Mji Mpwapwa 2-1 Nazareth (Primeira fase )
+    ... +36 mesmo dia

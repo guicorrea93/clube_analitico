@@ -1,0 +1,91 @@
+
+######## bra-sp-1: edições 135 -> 135; jogos 21849 -> 21849; gols.csv 6405 -> 6405
+1927 LAF: terceiro AA São Bento->Paulista
+1928 LAF: terceiro Ponte Preta->Jabaquara
+1930: terceiro Santos->Palmeiras
+1951: ncf 16->15 | num_clubes 16->15
+1978: ncf 21->20 | num_clubes 21->20
+1979: ncf 21->20 | num_clubes 21->20
+1980: ncf 21->20 | num_clubes 21->20
+2002: ncf 13->12 | num_clubes 13->12
+2003: ncf 22->21 | num_clubes 22->21
+clubes.csv: 112 -> 112; novos: []; sumidos: []
+--- varreduras bra-sp-1
+jogo repetido (mesmo dia, mesmos clubes) x2: 1906-09-09 AA das Palmeiras x Mackenzie-SP
+clube com 2 jogos (adversários diferentes) no mesmo dia: 35 casos
+   1906-08-09 São Paulo Athletic: Mackenzie-SP - São Paulo Athletic [Fase única]; São Paulo Athletic - Paulistano-SP [Fase única]; São Paulo Athletic - AA das Palmeiras [Fase única]
+   1906-09-09 Mackenzie-SP: AA das Palmeiras - Mackenzie-SP [Fase única]; Mackenzie-SP - AA das Palmeiras [Fase única]; Mackenzie-SP - Paulistano-SP [Fase única]; Mackenzie-SP - Germânia [Fase única]
+   1907-11-15 São Paulo Athletic: São Paulo Athletic 1-1 SC Internacional-SP [Fase única]; São Paulo Athletic - CA Internacional-SP [Fase única]
+   1912-10-27 Americano-SP: Germânia 0-3 Americano-SP [Fase única]; SC Internacional-SP - Americano-SP [Fase única]
+   1912-10-27 Mackenzie-SP: Mackenzie-SP - Paulistano-SP [Fase única]; SC Internacional-SP - Mackenzie-SP [Fase única]
+   1912-10-27 Paulistano-SP: Mackenzie-SP - Paulistano-SP [Fase única]; São Paulo Athletic - Paulistano-SP [Fase única]
+   1912-10-27 SC Internacional-SP: SC Internacional-SP - Americano-SP [Fase única]; SC Internacional-SP - Mackenzie-SP [Fase única]
+   1921-07-03 AA São Bento: AA São Bento 1-3 Palmeiras [Fase única]; Minas Gerais FC 2-1 AA São Bento [Fase única]
+   1943-05-23 Palmeiras: Palmeiras 1-2 SPRAC [Fase única]; Corinthians 0-2 Palmeiras [Fase única]
+   1943-05-23 Santos: Portuguesa Santista 0-3 Santos [Fase única]; Santos 1-2 Portuguesa [Fase única]
+   1948-05-16 Juventus-SP: Comercial Paulistano 2-2 Juventus-SP [Fase única]; Ypiranga-SP 6-1 Juventus-SP [Fase única]
+   1949-08-28 Portuguesa Santista: Portuguesa Santista 3-4 Palmeiras [Fase única]; Ypiranga-SP 0-2 Portuguesa Santista [Fase única]
+   1949-08-28 Ypiranga-SP: Ypiranga-SP 0-2 Portuguesa Santista [Fase única]; Juventus-SP 0-2 Ypiranga-SP [Fase única]
+   1949-09-25 Portuguesa Santista: Portuguesa 4-1 Portuguesa Santista [Fase única]; Santos 2-1 Portuguesa Santista [Fase única]
+   1949-09-25 Santos: Santos 1-1 Palmeiras [Fase única]; Santos 2-1 Portuguesa Santista [Fase única]
+   1951-10-21 Guarani: Guarani 8-2 Nacional-SP [Primeira fase]; Ypiranga-SP 1-3 Guarani [Primeira fase]
+   1955-10-12 Jabaquara: São Paulo 5-3 Jabaquara [Fase única]; Ponte Preta 3-0 Jabaquara [Fase única]
+   1958-11-05 Jabaquara: Noroeste 3-1 Jabaquara [Fase única]; Jabaquara 2-1 XV de Jaú [Fase única]
+   1958-11-05 Nacional-SP: Juventus-SP 3-2 Nacional-SP [Fase única]; Portuguesa Santista 4-2 Nacional-SP [Fase única]
+   1959-08-23 Taubaté: Ferroviária-SP 4-2 Taubaté [Fase única]; Taubaté 1-1 Nacional-SP [Fase única]
+   1960-12-11 Comercial-RP: Comercial-RP 2-1 América-SP [Fase única]; Corinthians Prudente 1-0 Comercial-RP [Fase única]
+   1961-12-07 Palmeiras: Esportiva Guaratinguetá 0-3 Palmeiras [Fase única]; Palmeiras 3-1 XV de Piracicaba [Fase única]
+   1963-11-24 Esportiva Guaratinguetá: São Paulo 3-1 Esportiva Guaratinguetá [Fase única]; Esportiva Guaratinguetá 0-0 Portuguesa [Fase única]
+   1964-12-06 Esportiva Guaratinguetá: Esportiva Guaratinguetá 2-3 São Paulo [Fase única]; São Bento 0-0 Esportiva Guaratinguetá [Fase única]
+   1965-10-23 São Paulo: Palmeiras 2-1 São Paulo [Fase única]; São Paulo 2-1 Botafogo-SP [Fase única]
+   1965-10-24 Guarani: Ferroviária-SP 1-2 Guarani [Fase única]; Guarani 0-1 Juventus-SP [Fase única]
+   1969-06-08 Corinthians: Corinthians 2-2 Portuguesa [2º Turno]; Corinthians 1-3 Santos [Final]
+   1971-03-14 Santos: Portuguesa 0-1 Santos [Fase única]; Santos 3-1 São Bento [Fase única]
+   1971-03-14 São Bento: São Bento 2-2 Botafogo-SP [Fase única]; Santos 3-1 São Bento [Fase única]
+   1978-12-06 Francana: Francana 1-0 XV de Piracicaba [Primeira fase]; Comercial-RP 0-0 Francana [Primeira fase]
+   1978-12-06 Paulista: Paulista 1-0 Portuguesa [Primeira fase]; Palmeiras 3-0 Paulista [Primeira fase]
+   1979-11-21 Botafogo-SP: Corinthians 2-0 Botafogo-SP [Segunda fase]; Ferroviária-SP 1-1 Botafogo-SP [Segunda fase]
+   1981-07-26 Ferroviária-SP: XV de Jaú 2-2 Ferroviária-SP [2º Turno - Classificatória]; Ferroviária-SP 1-1 Palmeiras [2º Turno - Classificatória]
+   1981-07-26 XV de Jaú: XV de Jaú 2-2 Ferroviária-SP [2º Turno - Classificatória]; São Bento 1-0 XV de Jaú [2º Turno - Classificatória]
+   1983-09-25 América-SP: São José-SP 3-1 América-SP [2º Turno]; América-SP 0-3 São Paulo [2º Turno]
+
+######## bra-sp-2: edições 80 -> 80; jogos 9214 -> 9214; gols.csv 4526 -> 4526
+1993: terceiro Bandeirante-SP/Barretos/Capivariano/Central Brasileira/Fernandópolis/Francana/Mirassol/Paulista/Radium/São Bento/Tanabi/Taubaté/União Barbarense/União Mogi->Bandeirante-SP/Barretos/Central Brasileira/Francana/Mirassol/Paulista/São Bento/Tanabi/Taubaté/União Barbarense/União Mogi/Capivariano/Fernandópolis/Radium
+2005: gols 564->561
+2018: gols 336->333
+clubes.csv: 184 -> 184; novos: []; sumidos: []
+--- varreduras bra-sp-2
+clube com 2 jogos (adversários diferentes) no mesmo dia: 16 casos
+   1985-09-08 Palmeiras (São João da Boa Vista): Velo Clube 0-0 Palmeiras (São João da Boa Vista) [Primeira fase]; São José-SP 1-0 Palmeiras (São João da Boa Vista) [Primeira fase]
+   1986-08-17 Esportiva Guaratinguetá: Radium 3-0 Esportiva Guaratinguetá [Primeira fase]; EC São Bernardo 4-0 Esportiva Guaratinguetá [Primeira fase]
+   1986-12-07 Bandeirante-SP: Bandeirante-SP 1-0 Corinthians Prudente [Segunda fase]; Tanabi 1-1 Bandeirante-SP [Mata-mata]
+   1986-12-07 Bragantino: Portuguesa Santista 0-0 Bragantino [Segunda fase]; Bragantino 1-0 EC São Bernardo [Mata-mata]
+   1986-12-07 EC São Bernardo: Taubaté 0-0 EC São Bernardo [Segunda fase]; Bragantino 1-0 EC São Bernardo [Mata-mata]
+   1986-12-07 Noroeste: Catanduvense 0-0 Noroeste [Segunda fase]; Noroeste 1-0 Sertãozinho [Mata-mata]
+   1986-12-07 Sertãozinho: Sertãozinho 2-0 Barretos [Segunda fase]; Noroeste 1-0 Sertãozinho [Mata-mata]
+   1986-12-07 Tanabi: Tanabi 1-0 Santa Fé [Segunda fase]; Tanabi 1-1 Bandeirante-SP [Mata-mata]
+   1986-12-07 União Barbarense: Radium 0-2 União Barbarense [Segunda fase]; União Barbarense 2-1 União São João [Mata-mata]
+   1986-12-07 União São João: União São João 0-0 Palmeiras (São João da Boa Vista) [Segunda fase]; União Barbarense 2-1 União São João [Mata-mata]
+   1987-05-10 Ituano: Palmeiras (São João da Boa Vista) 0-0 Ituano [Primeira fase]; Araçatuba 0-0 Ituano [Primeira fase]
+   1987-05-17 Independente de Limeira: Velo Clube 0-0 Independente de Limeira [Primeira fase]; Linense 3-2 Independente de Limeira [Primeira fase]
+   1987-05-17 Velo Clube: Velo Clube 0-0 Independente de Limeira [Primeira fase]; Candidomotense 0-2 Velo Clube [Primeira fase]
+   1987-05-20 Bragantino: União Mogi 2-0 Bragantino [Primeira fase]; Aparecida 1-0 Bragantino [Primeira fase]
+   1987-05-20 União Mogi: União Mogi 2-0 Bragantino [Primeira fase]; Ginásio Pinhalense 0-3 União Mogi [Primeira fase]
+   1988-05-29 EC Lemense: EC Lemense 0-0 EC São Bernardo [Primeira fase]; EC Lemense 0-0 Rio Preto [Primeira fase]
+
+######## bra-serie-c: edições 39 -> 39; jogos 8705 -> 8703; gols.csv 6051 -> 6051
+1987 Branco: clubes novos: CEOV Operário | clubes sumidos: Operário-MT
+1999: jogos 226->224 | gols 618->615
+2017: gols 418->415
+clubes.csv: 379 -> 379; novos: []; sumidos: []
+--- varreduras bra-serie-c
+clube com 2 jogos (adversários diferentes) no mesmo dia: 3 casos
+   1987-10-25 Sobradinho: Operário-MS 4-0 Sobradinho [Primeira fase]; Mixto 0-0 Sobradinho [Primeira fase]
+   1988-11-23 Anápolis: Comercial-MS 0-1 Anápolis [Segunda fase]; Tiradentes-PI 3-2 Anápolis [Segunda fase]
+   1988-11-23 Comercial-MS: Comercial-MS 0-1 Anápolis [Segunda fase]; Comercial-MS 0-0 Ubiratan [Segunda fase]
+
+######## bra-copa-do-brasil: edições 37 -> 38; jogos 4010 -> 4165; gols.csv 5764 -> 6006
+2026: EDIÇÃO NOVA campeão=Palmeiras vice=Grêmio jogos=155 gols=330 cf=126 vazias=0 fora=0
+clubes.csv: 399 -> 416; novos: ['Barra-SC', 'Betim Futebol', 'FC Pantanal', 'Guaporé', 'Laguna', 'Maguary-PE', 'Monte Roraima', 'Penedense', 'Porto Vitória', 'Porto-BA', 'Primavera AC', 'Primavera-SP', 'Sampaio Corrêa-RJ', 'Santa Catarina', 'Serra Branca-PB', 'Tirol', 'Velo Clube']; sumidos: []
+--- varreduras bra-copa-do-brasil
+clube com 2 jogos (adversários diferentes) no mesmo dia: 0 casos

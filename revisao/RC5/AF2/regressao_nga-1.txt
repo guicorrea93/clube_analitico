@@ -1,0 +1,47 @@
+######## nga-1: edições 55 -> 55; jogos 8906 -> 8905; clubes 82 -> 82
+  1985: campeao: '' -> 'New Nigerian Bank'; cla: 0 -> 1; num_clubes: '0' -> '1'
+  1995: campeao: '' -> 'Shooting Stars'; vice: '' -> 'Gombe United'; pos3: 'Gombe United' -> 'BCC Lions'; cla: 15 -> 16; num_clubes: '15' -> '16'
+  1998: campeao: '' -> 'Shooting Stars'; vice: '' -> 'Kwara United'; jogos: 116 -> 115; gols: 250 -> 246; cla: 20 -> 18; num_clubes: '20' -> '18'
+  2010/11: fora_janela: 6 -> 4
+  edições com mudança por campo: {'campeao': 3, 'cla': 3, 'num_clubes': 3, 'vice': 2, 'pos3': 1, 'jogos': 1, 'gols': 1, 'sem_rodada': 2, 'fora_janela': 1}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 19 (lista no detalhe)
+  pares com nº de jogos diferente: 1; mando trocado: 0; placar diferente: 0; data diferente: 37
+    nº jogos do par 1998 ['Kwara Stars', 'Wikki Tourists']: 1 -> 0
+  pares com data que existia e sumiu: 0
+  jogos com data mudada: 38 em 13 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 7, 'mesmo dia': 33, 'vice sem campeão': 2, 'fora da janela': 6}
+  -- varreduras no pacote atual (nga-1)
+    contagem: {'repetido': 2, 'mesmo dia': 19, 'fora da janela': 4}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 4
+    2 jogos no mesmo dia: 2001 2001-12-05 Bendel United: Jasper United 2-1 Bendel United (Fase única 30) | Plateau United 1-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2001 2001-12-05 Jasper United: Plateau United - Jasper United (Fase única 30) | Jasper United 2-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2001 2001-12-05 Plateau United: Plateau United - Jasper United (Fase única 30) | Plateau United 1-1 Bendel United (Fase única 30)
+    excluído/anulado: 2016 20º Giwa J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados'
+    jogo repetido: ('1999', '1999-03-17', 'Gombe United', 'Julius Berger') x2
+    jogo repetido: ('2001', '2001-02-03', 'Plateau United', 'El-Kanemi Warriors') x2
+    excluído/anulado: 2016 20º Giwa J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados'
+    data fora da janela: 2010/11 2011-10-23 Gombe United x Niger Tornadoes (Fase única)
+    data fora da janela: 2010/11 2011-11-02 Crown x Sharks (Fase única)
+    data fora da janela: 2010/11 2011-11-09 Crown x Plateau United (Fase única)
+    data fora da janela: 2010/11 2011-11-13 Gombe United x Kaduna United (Fase única)
+    2 jogos no mesmo dia: 1998 1998-04-04 Bendel Insurance: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Plateau United 2-1 Bendel Insurance (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-04-04 Enugu Rangers: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Enugu Rangers 2-1 El-Kanemi Warriors (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-05-02 Heartland: Heartland 2-1 Sharks (Fase única 16) | BCC Lions 1-1 Heartland (Fase única 16)
+    2 jogos no mesmo dia: 1999 1999-03-17 Gombe United: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 1999 1999-03-17 Julius Berger: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 2001 2001-02-03 El-Kanemi Warriors: Plateau United 0-3 El-Kanemi Warriors (Fase única 13) | Plateau United 1-1 El-Kanemi Warriors (Fase única 13)
+    2 jogos no mesmo dia: 2001 2001-02-03 Plateau United: Plateau United 0-3 El-Kanemi Warriors (Fase única 13) | Plateau United 1-1 El-Kanemi Warriors (Fase única 13)
+    2 jogos no mesmo dia: 2001 2001-12-05 Bendel United: Jasper United 2-1 Bendel United (Fase única 30) | Plateau United 1-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2001 2001-12-05 Jasper United: Plateau United - Jasper United (Fase única 30) | Jasper United 2-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2001 2001-12-05 Plateau United: Plateau United - Jasper United (Fase única 30) | Plateau United 1-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2005 2005-02-13 El-Kanemi Warriors: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Gombe United: Gombe United 2-1 Wikki Tourists (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Ifeanyi Ubah: Ifeanyi Ubah 1-1 Enugu Rangers (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Lobi Stars: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Nasarawa United: Shooting Stars 3-1 Nasarawa United (Fase única 1) | Nasarawa United 2-0 Gateway (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Zamfara United: Zamfara United 1-0 Sharks (Fase única 1) | Zamfara United 0-0 Bendel Insurance (Fase única 5)
+    2 jogos no mesmo dia: 2009/10 2010-03-13 Heartland: Heartland 2-0 Warri Wolves (Fase única 22) | Gateway 0-0 Heartland (Fase única 23)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Crown: Dolphin 2-0 Crown (Fase única 29) | Enugu Rangers 2-1 Crown (Fase única 37)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Dolphin: Dolphin 2-0 Crown (Fase única 29) | ABS 0-1 Dolphin (Fase única 37)

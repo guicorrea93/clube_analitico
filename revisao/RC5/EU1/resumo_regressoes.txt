@@ -1,0 +1,20 @@
+RC5 / EU1 — regressões (pacote fd10782e x pacote atual em disco, 10/12/2026)
+Script: revisao/RC5/EU1/regressoes.py (saída completa: regressoes_saida_completa.txt); rebaixados: revisao/EUD/rebaixados.py
+(saída: rebaixados_saida.txt).
+
+tur-1: 16 artilheiros (TUR1-008, TUR1-009), 1946 Millî Küme 8->6 clubes (TUR1-001), 1962/63 +4 rebaixados (TUR1-002),
+  2011/12 gols 860->859 (TUR1-007). Varreduras: limpo (os 3 clubes com 2 jogos no dia de 03/12 sumiram).
+gre-1: 7 vices (D-32 b + GRE1-002), 10 terceiros (D-32 b), 1932/33 awd (GRE1-002), Chalkidona sem marca (GRE1-003),
+  2 grafias. Varreduras: limpo.
+cyp-1: "Omonia" -> "Omonia Nicosia" em 69 edições (CL4-014: campeão/vice/3º mudam só de nome); 12 rebaixados tirados
+  (CYP1-004); artilheiros (CYP1-005). Varreduras: limpo (o "clube contra ele mesmo" de 1978/79 sumiu).
+pol-1: 3º dividido 1922/1923 (POL1-007), 1952 (POL1-001), datas 1927-1962 (POL1-004), 1973/74, 1978/79, 2002/03 fora
+  da janela corrigidos (POL1-003), artilheiros (POL1-006). Sobra: 2002/03 Legia x Wisła Płock 2002-05-11 (EU1-N02);
+  1927 e 1928 um clube com 2 jogos no dia (um dos jogos é W.O. não disputado; aceitável).
+sui-1: FC Neuchâtel (D-64 d), 1918/19 9 datas vazias (SUI1-002), 13 artilheiros (SUI1-006), +109 rebaixados
+  1943/44-2001/02 (SUI1-001). Varreduras: 76 clubes com 2 jogos no dia (eram 86; os que restam são os do SUI1-004).
+nor-1: +5 rebaixados (NOR1-002), 1996 awd e gols +3 (NOR1-001; ver EU1-N04). Varreduras: limpo.
+den-1: B 1901/Horsens fS/Haderslev FK/Helsingør IF (D-64 c), 5 vices B 1901 (D-64 c), 1951/52 e 1965 awd (DEN1-001),
+  datas 1945/46-1990 (DEN1-004), artilheiros (DEN1-002/003). Novo: 11 clubes com 2 jogos no dia (EU1-N01).
+bel-1: 66 artilheiros (BEL1-005), Lommel e Mouscron sem marca (BEL1-001). Varreduras: limpo.
+Nenhum campeão/vice trocado sem prova, nenhum jogo sumido, nenhuma data que existia e sumiu sem explicação, nenhum ano 0000.

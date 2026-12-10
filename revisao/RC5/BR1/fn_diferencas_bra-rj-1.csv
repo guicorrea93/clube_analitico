@@ -1,0 +1,757 @@
+temporada,tipo,data,fn,nosso,fase_fn,nota
+1906,placar,17/06/1906,Rio Cricket WO-0 Paysandu,1906-06-17 Rio Cricket 1-0 Paysandu-RJ awd,Fase Única,[O Paysandu não compareceu]
+1906,placar,16/09/1906,Paysandu WO-0 Bangu,1906-09-16 Paysandu-RJ 1-0 Bangu awd,Fase Única,[Bangu não compareceu]
+1906,placar,28/10/1906,Foot-Ball and Athletic WO-0 Rio Cricket,1906-10-28 Football and Athletic 1-0 Rio Cricket awd,Fase Única,[Rio Cricket não compareceu]
+1907,data (7 d),23/06/1907,Paysandu 1-3 Fluminense,1907-06-16 Paysandu-RJ 1-3 Fluminense,Fase Única,
+1907,placar,29/09/1907,Botafogo FC WO-0 AA Internacional,1907-09-29 Botafogo 1-0 Football and Athletic ,Fase Única,
+1907,placar,06/10/1907,Fluminense WO-0 AA Internacional,1907-10-06 Fluminense 1-0 Football and Athletic awd,Fase Única,
+1908,placar,19/07/1908,Rio Cricket WO-0 Riachuelo FC,1908-07-19 Rio Cricket None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,26/07/1908,Paysandu WO-0 Riachuelo FC,1908-07-26 Paysandu-RJ None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,09/08/1908,Paysandu 0-WO Botafogo FC,1908-08-09 Paysandu-RJ None-None Botafogo awd,Fase Única,[Paysandu não compareceu]
+1908,placar,09/08/1908,America WO-0 Riachuelo FC,1908-08-09 América-RJ None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,16/08/1908,Fluminense WO-0 Riachuelo FC,1908-08-16 Fluminense None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,13/09/1908,Paysandu WO-0 Riachuelo FC,1908-09-13 Paysandu-RJ None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,13/09/1908,Botafogo FC WO-0 Rio Cricket,1908-09-13 Botafogo None-None Rio Cricket awd,Fase Única,"[O Rio Cricket não compareceu ao jogo, sendo considerado perdedor por WO.]"
+1908,placar,27/09/1908,Rio Cricket 0-WO America,1908-09-27 Rio Cricket None-None América-RJ awd,Fase Única,[Rio Cricket foi incapaz de montar uma equipe com 11 jogadores e foi considerado
+1908,placar,27/09/1908,Botafogo FC WO-0 Riachuelo FC,1908-09-27 Botafogo None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,04/10/1908,Fluminense WO-0 Paysandu,1908-10-04 Fluminense 6-1 Paysandu-RJ ,Fase Única,"[Segundo o Jornal Gazeta de Notícias, de 04/10, o Paysandu não vai enfrentar o F"
+1908,placar,18/10/1908,Rio Cricket WO-0 Riachuelo FC,1908-10-18 Rio Cricket None-None Riachuelo-RJ awd,Fase Única,
+1908,placar,18/10/1908,Paysandu 0-WO America,1908-10-18 Paysandu-RJ None-None América-RJ awd,Fase Única,[O Paissandu não compareceu ao jogo.]
+1909,placar,11/07/1909,Botafogo FC 14-0 Haddock Lobo,1909-07-11 Botafogo 13-0 Haddock Lobo ,Fase Única,"[Dúvida] [Flávio Ramos (6), Dinorah (6), Lulú Rocha] [13x0 ou 14x0? No jornal O "
+1909,placar,22/08/1909,Riachuelo FC WO-0 Mangueira,1909-08-22 Riachuelo-RJ None-None Mangueira awd,Fase Única,
+1909,placar,12/09/1909,Botafogo FC WO-0 Mangueira,1909-09-12 Botafogo None-None Mangueira awd,Fase Única,[O Botafogo venceu por WO pelo não comparecimento do Sport Club Mangueira. Consi
+1909,placar,26/09/1909,Riachuelo FC 2-7 Fluminense,1909-09-26 Riachuelo-RJ 2-8 Fluminense ,Fase Única,"[Pedro Reis 18, Francisco Barroso | Emile Etchegaray (2) 02, 28, Albert Victor B"
+1909,só no FN,03/10/1909,America WO-0 Mangueira,,Fase Única,
+1909,só no FN,10/10/1909,Fluminense WO-0 Mangueira,,Fase Única,
+1909,placar,10/10/1909,Haddock Lobo 0-WO Botafogo FC,1909-10-10 Haddock Lobo 0-1 Botafogo ,Fase Única,[O Haddock Lobo não compareceu]
+1910,só no FN,24/07/1910,Riachuelo FC WO-0 Rio Cricket,,Fase Única,[Rio Cricket não compareceu]
+1910,placar,18/09/1910,America WO-0 Riachuelo FC,1910-09-18 América-RJ 1-0 Riachuelo-RJ ,Fase Única,[O Riachuelo não compareceu]
+1910,placar,09/10/1910,Riachuelo FC 0-WO Fluminense,1910-10-09 Riachuelo-RJ None-None Fluminense awd,Fase Única,[O Riachuelo não compareceu]
+1910,placar,20/10/1910,Fluminense WO-0 Haddock Lobo,1910-10-20 Fluminense None-None Haddock Lobo awd,Fase Única,[O Haddock Lobo não compareceu]
+1910,só no FN,30/10/1910,Rio Cricket WO-0 Riachuelo FC,,Fase Única,[O Riachuelo não compareceu]
+1911,só no FN,14/05/1911,Botafogo FC 3-0 Rio Cricket,,Fase Única,"[Cancelado] [Décio Viccari, Lefévre, Abelardo de Lamare]"
+1911,só no FN,21/05/1911,Riachuelo FC - Paysandu,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,28/05/1911,Fluminense - Riachuelo FC,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,04/06/1911,Paysandu 0-4 Botafogo FC,,Fase Única,[Cancelado] [Abelardo de Lamare (4)]
+1911,só no FN,11/06/1911,Riachuelo FC - America,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,25/06/1911,Botafogo FC 1-1 America,,Fase Única,[Cancelado] [Abelardo de Lamare 35'2T | Dell Nero 36'1T] [No intervalo houve agr
+1911,só no FN,02/07/1911,Rio Cricket - Riachuelo FC,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,placar,09/07/1911,America 0-4 Fluminense,1911-07-09 Fluminense 2-0 América-RJ ,Fase Única,"[James Calvert (3), Belfort Duarte (contra)]"
+1911,só no FN,16/07/1911,Riachuelo FC - Botafogo FC,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,30/07/1911,Botafogo FC - Fluminense,,Fase Única,[Cancelado] [Botafogo desistiu]
+1911,só no FN,20/08/1911,Paysandu - Riachuelo FC,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,20/08/1911,Rio Cricket - Botafogo FC,,Fase Única,[Cancelado] [Botafogo desistiu]
+1911,só no FN,27/08/1911,Riachuelo FC - Fluminense,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,03/09/1911,Botafogo FC - Paysandu,,Fase Única,[Cancelado] [Botafogo desistiu]
+1911,só no FN,10/09/1911,America - Riachuelo FC,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,17/09/1911,America - Botafogo FC,,Fase Única,[Cancelado] [Botafogo desistiu]
+1911,só no FN,24/09/1911,Riachuelo FC - Rio Cricket,,Fase Única,[Cancelado] [Riachuelo desistiu]
+1911,só no FN,08/10/1911,Botafogo FC - Riachuelo FC,,Fase Única,[Cancelado] [Botafogo e Riachuelo desistiram]
+1911,só no FN,29/10/1911,Fluminense - Botafogo FC,,Fase Única,[Cancelado] [Botafogo desistiu]
+1912 AFRJ,só no FN,09/06/1912,Paulistano 1-1 SC Americano,,Fase Única,[Cancelado] [Jogo anulado pela Associação (confusão generalizada em campo)]
+1912 AFRJ,só no FN,14/07/1912,Petropolitano - Botafogo FC,,Fase Única,[Cancelado] [A diretoria do Petropolitano nÃ£o se conformou com a transferÃªncia
+1912 AFRJ,placar,11/08/1912,Paulistano 1-3 SC Americano,1912-08-11 Paulistano-RJ 0-0 SC Americano-RJ ,Fase Única,"[Flores (contra) | Bebeto, Barroso, Couto]"
+1912 AFRJ,placar,18/08/1912,Internacional FC WO-0 Cattete,1912-09-07 Cattete FC 0-0 Internacional-RJ ,Fase Única,
+1912 AFRJ,só no FN,07/09/1912,Cattete 2-1 Internacional FC,,Fase Única,
+1912 AFRJ,placar,15/09/1912,Cattete 1-6 SC Americano,1912-09-15 Cattete FC 1-2 SC Americano-RJ ,Fase Única,"[Amorim | João Pereira (2), Barroso (2), Pinho, Rello]"
+1912 AFRJ,só no FN,29/09/1912,Internacional FC 0-3 Paulistano,,Fase Única,
+1912 AFRJ,só no FN,06/10/1912,SC Americano 2-1 Germânia,,Fase Única,[João Pereira (2) | Medina]
+1912 AFRJ,só no FN,13/10/1912,Botafogo FC WO-0 Cattete,,Fase Única,
+1912 AFRJ,só no FN,20/10/1912,Botafogo FC WO-0 Internacional FC,,Fase Única,
+1912 AFRJ,placar,20/10/1912,SC Americano 2-2 Paulistano,1912-10-27 SC Americano-RJ 0-0 Paulistano-RJ ,Fase Única,"[Cancelado] [Couto, Pinho | Mesquita, Margarido] [Este jogo foi anulado pela AFR"
+1912 AFRJ,só no FN,27/10/1912,Germânia WO-0 Cattete,,Fase Única,
+1912 AFRJ,só no FN,27/10/1912,SC Americano 0-0 Paulistano,,Fase Única,
+1912 LMSA,placar,19/05/1912,Rio Cricket WO-0 Mangueira,1912-05-19 Rio Cricket None-None Mangueira awd,Fase Única,
+1912 LMSA,placar,22/09/1912,Flamengo WO-0 Bangu,1912-09-22 Flamengo None-None Bangu awd,Fase Única,
+1912 LMSA,só no FN,29/09/1912,São Christovão AC 0-WO Rio Cricket,,Fase Única,
+1913,placar,29/06/1913,Rio Cricket WO-0 SC Americano,1913-06-29 Rio Cricket 1-0 SC Americano-RJ ,Fase Única,
+1913,placar,17/08/1913,Flamengo WO-0 SC Americano,1913-08-17 Flamengo 1-0 SC Americano-RJ ,Fase Única,
+1913,placar,07/09/1913,Paysandu WO-0 SC Americano,1913-09-07 Paysandu-RJ 1-0 SC Americano-RJ ,Fase Única,
+1913,placar,13/09/1913,Mangueira WO-0 SC Americano,1913-09-13 Mangueira 1-0 SC Americano-RJ ,Fase Única,
+1913,placar,01/11/1913,America WO-0 Paysandu,1913-11-01 América-RJ 1-0 Paysandu-RJ ,Fase Única,
+1913,data (7 d),23/11/1913,São Christovão AC 1-0 America,1913-11-30 São Cristóvão 1-0 América-RJ,Fase Única,
+1913,placar,07/12/1913,São Christovão AC WO-0 Rio Cricket,1913-12-07 São Cristóvão 1-0 Rio Cricket ,Fase Única,
+1914,placar,31/05/1914,America WO-0 Botafogo FC,1914-05-31 América-RJ None-None Botafogo awd,Fase Única,
+1915,só no FN,02/05/1915,Flamengo 2-2 Rio Cricket,,Fase Única,"[Paulo Buarque, Sidney Pullen | Mason, Challies] [O Rio Cricket utilizou irregul"
+1915,placar,11/07/1915,São Christovão AC 0-WO Rio Cricket,1915-07-11 São Cristóvão 0-1 Rio Cricket ,Fase Única,[O São Cristóvão deixou de comparecer a este jogo por estar com seu elenco compl
+1915,só no FN,18/07/1915,America 2-2 Fluminense,,Fase Única,"[Cancelado] [Álvaro Cardozo, Haroldo, Ojeda, Gabriel (2) | João Baptista, Couto,"
+1915,placar,19/09/1915,America 6-0 Rio Cricket,1915-09-19 América-RJ 7-0 Rio Cricket ,Fase Única,"[Haroldo (3), Ojeda (2), Álvaro Cardozo]"
+1915,só no banco,None,,Andarahy 2-2 Rio Cricket [Fase preliminar] ,,
+1915,só no banco,None,,Rio Cricket 2-2 Andarahy [Fase preliminar] ,,
+1915,só no banco,None,,Andarahy 4-2 Rio Cricket [Fase preliminar] ,,
+1916,só no banco,1916-12-17,,São Cristóvão 5-3 Carioca FC [Fase única] ,,
+1917,placar,18/11/1917,Andarahy WO-0 Bangu,1917-11-18 Andarahy 1-0 Bangu ,Fase Única,[O Bangu não compareceu]
+1917,placar,16/12/1917,Bangu 0-WO Flamengo,1917-12-16 Bangu 0-1 Flamengo ,Fase Única,"[O campo do Bangu estava interditado pela Liga, e a diretoria do Bangu não indic"
+1917,só no banco,1918-02-24,,Villa Isabel 5-0 Cattete FC [Fase única] ,,
+1918,placar,30/06/1918,Mangueira 0-WO Botafogo FC,1918-06-30 Mangueira 0-1 Botafogo ,Fase Única,[O Mangueira não compareceu]
+1918,placar,22/12/1918,Fluminense 0-WO Carioca,1918-12-22 Fluminense 0-1 Carioca FC ,Fase Única,[O Fluminense não compareceu]
+1918,só no banco,1919-04-06,,Mangueira 2-1 Americano FC Rio [Fase única] ,,
+1919,placar,25/12/1919,Bangu WO-0 Andarahy,1919-12-25 Bangu 1-0 Andarahy ,Fase Única,[O Andarahy não compareceu]
+1919,placar,28/12/1919,Bangu WO-0 Flamengo,1919-12-28 Bangu None-None Flamengo awd,Fase Única,[O Flamengo não compareceu]
+1919,placar,06/01/1920,Andarahy - Mangueira,1920-01-06 Andarahy 3-2 Mangueira ,Fase Única,"[Jogo remarcado para o dia 04/01, depois para o dia 06/01. Porém na terceira rem"
+1919,só no banco,1920-01-06,,Carioca FC 4-1 Palmeiras-RJ [Fase única] ,,
+1919,só no banco,1920-01-06,,Palmeiras-RJ 4-2 Carioca FC [Fase única] ,,
+1920,placar,12/12/1920,Bangu WO-0 São Christovão AC,1920-12-12 Bangu None-None São Cristóvão awd,Fase Única,[O São Christóvão AC não compareceu]
+1921,placar,04/09/1921,Flamengo 1-1 America,1921-09-04 Flamengo 2-1 América-RJ ,Jogo Desempate da Série A,"[Pro 1-0] [Nonô 62, Candiota 87 | Chiquinho 43] [Flamengo campeão da Série A]"
+1922,placar,01/09/1922,Fluminense WO-0 America,1922-09-01 Fluminense None-None América-RJ awd,Fase Única,[América avisou antecipadamente e não compareceu por entender que o jogo anterio
+1923,placar,15/04/1923,Vasco da Gama 1-1 Andarahy,1923-04-15 Vasco None-None Andarahy awd,Fase Única,[O Andarahy perdeu os pontos da partida por utilizar o jogador João Martins irre
+1923,placar,22/04/1923,Andarahy 0-0 São Christovão AC,1923-04-22 Andarahy None-None São Cristóvão awd,Fase Única,[O Andarahy perdeu os pontos da partida por utilizar o jogador João Martins irre
+1923,só no FN,29/04/1923,Andarahy 0-0 America,,Fase Única,
+1923,só no FN,22/07/1923,Andarahy 2-2 Fluminense,,Fase Única,
+1923,placar,26/08/1923,Andarahy WO-0 Botafogo FC,1923-08-26 Andarahy None-None Botafogo awd,Fase Única,[O Botafogo não compareceu]
+1923,placar,20/09/1923,Villa Isabel 2-2 Mangueira,1923-09-20 Villa Isabel 3-2 Mangueira ,Jogo Desempate da Série B,[Pro 1-0] [Villa Isabel conquistou a Série B]
+1924 LMDT,placar,27/07/1924,Engenho de Dentro WO-0 Independência,1924-07-27 Engenho de Dentro None-None Independência-RJ awd,1ª Fase,
+1924 LMDT,placar,12/10/1924,Modesto WO-0 Olaria,1924-10-12 Modesto None-None Olaria awd,1ª Fase,
+1924 LMDT,placar,19/10/1924,SC Everest WO-0 Olaria,1924-10-19 SC Everest-RJ None-None Olaria awd,1ª Fase,
+1924 LMDT,só no FN,26/10/1924,Confiança WO-0 Americano FC,,1ª Fase,
+1924 LMDT,placar,26/10/1924,Campo Grande AC WO-0 Independência,1924-10-26 Campo Grande-RJ None-None Independência-RJ awd,1ª Fase,
+1924 LMDT,só no FN,02/11/1924,Carioca WO-0 Villa Isabel,,1ª Fase,
+1924 LMDT,só no FN,02/11/1924,Progresso 0-WO São Paulo-Rio,,1ª Fase,
+1924 AMEA,só no banco,1924-10-19,,Fluminense 7-0 SC Brasil-RJ [Fase única] ,,
+1925,placar,01/11/1925,Fluminense WO-0 America,1925-11-01 Fluminense 2-0 América-RJ ,Fase Única,[América não compareceu devido a morte de seu presidente (em acidente de trem)]
+1925,placar,20/12/1925,Botafogo FC WO-0 Bangu,1925-12-20 Botafogo 2-0 Bangu ,Fase Única,[Bangu não compareceu]
+1925,só no banco,1925-12-20,,Engenho de Dentro 5-0 Americano FC Rio [Fase única] ,,
+1926,data (92 d),12/09/1926,Vasco da Gama 2-1 Flamengo,1926-06-12 Vasco 2-1 Flamengo,Fase Única,
+1926,data (92 d),12/09/1926,Syrio e Libanez 1-1 Villa Isabel,1926-06-12 Syrio e Libanez 1-1 Villa Isabel,Fase Única,
+1926,data (92 d),12/09/1926,America 1-3 Brasil,1926-06-12 América-RJ 1-3 SC Brasil-RJ,Fase Única,
+1928,placar,12/08/1928,Fluminense WO-0 Brasil,1928-08-12 Fluminense 1-0 SC Brasil-RJ ,Fase Única,
+1928,data (7 d),30/09/1928,Flamengo 1-2 Vasco da Gama,1928-09-23 Flamengo 1-2 Vasco,Fase Única,
+1928,data (7 d),30/09/1928,Andarahy 4-6 São Christovão AC,1928-09-23 Andarahy 4-6 São Cristóvão,Fase Única,
+1928,data (7 d),30/09/1928,Bangu 5-0 Brasil,1928-09-23 Bangu 5-0 SC Brasil-RJ,Fase Única,
+1928,data (7 d),30/09/1928,Fluminense 1-3 Syrio e Libanez,1928-09-23 Fluminense 1-3 Syrio e Libanez,Fase Única,
+1929,só no FN,03/11/1929,Bomsuccesso WO-0 Brasil,,Fase Única,
+1931,placar,29/11/1931,São Christovão AC 0-WO America,1931-11-29 São Cristóvão None-None América-RJ awd,Fase Única,
+1931,só no FN,27/12/1931,Brasil 0-WO Flamengo,,Fase Única,"[Em 22.11, houve conflito generalizado após o 3º gol do Flamengo. O jogo foi rei"
+1931,só no banco,1930-12-27,,Carioca FC 1-0 Andarahy [Fase única] ,,
+1931,só no banco,1932-01-03,,Carioca FC 3-1 Andarahy [Fase única] ,,
+1933 AMEA,só no FN,30/04/1933,Cocotá 2-3 São Christovão AC,,Fase Única,[Cancelado] [O São Christóvão AC desfiliou-se da AMEA]
+1933 AMEA,placar,29/10/1933,Olaria 5-0 Confiança,1933-10-29 Olaria 6-0 Confiança-RJ ,Fase Única,[Dúvida] [5x0 ou 6x0? Algumas fontes afirmam que foi 6-0 erroneamente]
+1933 AMEA,só no FN,12/11/1933,River WO-0 Cocotá,,Fase Única,
+1933 AMEA,só no FN,19/11/1933,Brasil WO-0 River,,Fase Única,
+1933 AMEA,só no FN,03/12/1933,Cocotá WO-0 Mavilis,,Fase Única,
+1933 LCF,placar,05/11/1933,Flamengo 2-2 Bomsuccesso,1933-11-05 Flamengo None-None Bonsucesso awd,Fase Única,[O Flamengo perdeu os pontos do jogo ao utilizar o jogador Vanni irregularmente]
+1934 AMEA,só no FN,15/04/1934,Brasil WO-0 Cocotá,,Fase Única,[Cancelado]
+1934 AMEA,só no FN,10/06/1934,Mavilis WO-0 River,,Fase Única,
+1934 AMEA,só no FN,17/06/1934,Olaria WO-0 Brasil,,Fase Única,[O Brasil desistiu do certame]
+1934 AMEA,só no FN,24/06/1934,Olaria WO-0 River,,Fase Única,[O River desistiu do certame]
+1934 AMEA,só no FN,24/06/1934,Brasil 0-WO Mavilis,,Fase Única,[O Brasil desistiu do certame]
+1934 AMEA,placar,09/09/1934,Andarahy WO-0 Portuguesa,1934-09-09 Andarahy None-None Portuguesa-RJ awd,Fase Única,[Portuguesa desistiu]
+1935 FMD,placar,29/12/1935,Madureira AC WO-0 Carioca,1935-12-29 Madureira None-None Carioca FC awd,Fase Única,[Carioca abandonou a competição]
+1935 FMD,placar,12/01/1936,Olaria WO-0 Carioca,1936-01-12 Olaria None-None Carioca FC awd,Fase Única,[Carioca abandonou a competição]
+1935 FMD,só no FN,23/01/1936,Vasco da Gama WO-0 Carioca,,Fase Única,[Carioca abandonou a competição]
+1935 FMD,placar,26/01/1936,São Christovão AC WO-0 Carioca,1936-01-26 São Cristóvão None-None Carioca FC awd,Fase Única,[Carioca abandonou a competição]
+1949,data (61 d),11/11/1949,São Cristóvão 2-2 Botafogo,1949-09-11 São Cristóvão 2-2 Botafogo,Fase Única,
+1952,placar,24/08/1952,Fluminense 6-1 Bonsucesso,1952-08-24 Fluminense 3-1 Bonsucesso ,Fase Única,"[Marinho (2), Orlando (2), Quincas, Urubatão (contra) | Wassil]"
+1952,placar,24/08/1952,Botafogo 3-2 Olaria,1952-08-24 Botafogo 4-1 Olaria ,Fase Única,"[Vinícius, Braguinha, Dino | Maxwell, Cidinho]"
+1952,placar,31/08/1952,Olaria 2-1 Flamengo,1952-08-31 Olaria 0-0 Flamengo ,Fase Única,"[Cidinho, Lima | Rubens]"
+1952,placar,06/09/1952,Bonsucesso 4-2 America,1952-09-06 América-RJ 4-0 Bonsucesso ,Fase Única,"[Gringo (3), Malinho | Jorginho, Valdir (contra)]"
+1952,data (1 d),06/09/1952,Bangu 2-6 Vasco da Gama,1952-09-07 Vasco 6-2 Bangu,Fase Única,
+1952,placar,07/09/1952,Fluminense 3-1 Madureira AC,1952-09-07 Madureira 2-1 Fluminense ,Fase Única,[Orlando (3) | Pedro Bala]
+1952,data (5 d),14/09/1952,Fluminense 2-0 America,1952-09-19 Fluminense 2-0 América-RJ,Fase Única,
+1952,placar,05/10/1952,Olaria 1-2 Vasco da Gama,1952-10-05 Vasco 1-0 Olaria ,Fase Única,"[Cidinho | Ademir Menezes, Edmur]"
+1952,placar,05/10/1952,Bangu 4-0 Bonsucesso,1952-10-05 Bangu 3-1 Bonsucesso ,Fase Única,"[Nívio, Vermelho, Menezes, Zizinho]"
+1952,placar,12/10/1952,Flamengo 9-0 São Cristóvão,1952-10-12 Flamengo 4-2 São Cristóvão ,Fase Única,"[Benítez (4), Rubens (2), Adãozinho, Joel, Esquerdinha]"
+1952,data (1 d),18/10/1952,São Cristóvão 2-2 Canto do Rio,1952-10-19 São Cristóvão 2-2 Canto do Rio,Fase Única,
+1952,placar,19/10/1952,Fluminense 3-1 Olaria,1952-10-19 Fluminense 3-0 Olaria ,Fase Única,"[Orlando (2), Didi | Washington]"
+1952,placar,19/10/1952,Botafogo 3-0 Bonsucesso,1952-10-19 Botafogo 1-1 Bonsucesso ,Fase Única,"[Bravo (2), Geraldo]"
+1952,placar,26/10/1952,Madureira AC 6-1 Bonsucesso,1952-10-26 Madureira 2-1 Bonsucesso ,Fase Única,"[Evaristo (3), Pedro Bala (2), Paulinho | Gringo]"
+1952,placar,26/10/1952,São Cristóvão 1-2 Vasco da Gama,1952-10-26 Vasco 3-1 São Cristóvão ,Fase Única,"[Humberto | Edmur, Chico]"
+1952,data (999 d),09/11/1952,Flamengo 2-0 Madureira AC,None Flamengo 2-0 Madureira,Fase Única,
+1952,data (999 d),09/11/1952,America 5-2 Olaria,None América-RJ 5-2 Olaria,Fase Única,
+1952,placar,09/11/1952,Bangu 3-1 Bonsucesso,1952-11-09 Bangu 4-0 Bonsucesso ,Fase Única,"[Menezes (2), Zizinho | Wassil]"
+1952,placar,09/11/1952,Vasco da Gama 3-1 São Cristóvão,1952-11-09 Vasco 2-1 São Cristóvão ,Fase Única,"[Ipojucan, Maneca, Ademir Menezes | Humberto Tozzi]"
+1952,placar,16/11/1952,Fluminense 3-1 Bonsucesso,1952-11-16 Fluminense 6-1 Bonsucesso ,Fase Única,"[Didi, Telê, Orlando | Soca]"
+1952,placar,16/11/1952,Olaria 0-0 Flamengo,1952-11-16 Olaria 2-1 Flamengo ,Fase Única,
+1952,data (999 d),16/11/1952,Bangu 7-1 Canto do Rio,None Bangu 7-1 Canto do Rio,Fase Única,
+1952,data (1 d),16/11/1952,São Cristóvão 2-1 Botafogo,1952-11-15 São Cristóvão 2-1 Botafogo,Fase Única,
+1952,placar,22/11/1952,Botafogo 1-1 Bonsucesso,1952-11-22 Botafogo 3-0 Bonsucesso ,Fase Única,[Paraguaio | Tião]
+1952,data (999 d),22/11/1952,Canto do Rio 0-1 Vasco da Gama,None Vasco 1-0 Canto do Rio,Fase Única,
+1952,placar,23/11/1952,Madureira AC 2-1 Fluminense,1952-11-23 Fluminense 3-1 Madureira ,Fase Única,"[Osvaldinho, Paulinho | Orlando]"
+1952,placar,29/11/1952,Flamengo 4-2 São Cristóvão,1952-11-29 Flamengo 9-0 São Cristóvão ,Fase Única,"[Adãozinho (2), Benítez, Joel | Cabo Frio, Carlinhos]"
+1952,data (1 d),29/11/1952,Botafogo 0-1 Vasco da Gama,1952-11-30 Botafogo 0-1 Vasco,Fase Única,
+1952,data (999 d),30/11/1952,Olaria 2-1 Madureira AC,None Olaria 2-1 Madureira,Fase Única,
+1952,data (999 d),30/11/1952,Fluminense 3-0 Canto do Rio,None Fluminense 3-0 Canto do Rio,Fase Única,
+1952,placar,30/11/1952,America 4-0 Bonsucesso,1952-11-30 Bonsucesso 4-2 América-RJ ,Fase Única,"[Ivan, Leônidas, Guilherme, Jorginho]"
+1952,data (999 d),06/12/1952,Madureira AC 0-3 Vasco da Gama,None Vasco 3-0 Madureira,Fase Única,
+1952,data (999 d),07/12/1952,Flamengo 3-0 Bangu,None Flamengo 3-0 Bangu,Fase Única,
+1952,data (999 d),13/12/1952,Fluminense 3-1 Botafogo,None Fluminense 3-1 Botafogo,Fase Única,
+1952,data (999 d),13/12/1952,Bangu 4-2 São Cristóvão,None Bangu 4-2 São Cristóvão,Fase Única,
+1952,data (999 d),13/12/1952,Madureira AC 4-3 Canto do Rio,None Madureira 4-3 Canto do Rio,Fase Única,
+1952,data (999 d),13/12/1952,Flamengo 0-1 Vasco da Gama,None Vasco 1-0 Flamengo,Fase Única,
+1952,data (999 d),21/12/1952,Fluminense 5-2 São Cristóvão,None Fluminense 5-2 São Cristóvão,Fase Única,
+1952,placar,21/12/1952,Madureira AC 2-1 Bonsucesso,1952-12-21 Madureira 6-1 Bonsucesso ,Fase Única,"[Mundica, Osvaldinho | Wassil]"
+1952,data (999 d),21/12/1952,Flamengo 2-0 Canto do Rio,None Flamengo 2-0 Canto do Rio,Fase Única,
+1952,data (1 d),28/12/1952,Botafogo 2-1 Bangu,1952-12-27 Botafogo 2-1 Bangu,Fase Única,
+1952,data (999 d),29/12/1952,Vasco da Gama 2-0 America,None Vasco 2-0 América-RJ,Fase Única,
+1952,data (999 d),03/01/1953,Bonsucesso 1-4 Vasco da Gama,None Vasco 4-1 Bonsucesso,Fase Única,
+1952,placar,04/01/1953,Botafogo 4-1 Olaria,1953-01-04 Botafogo 3-2 Olaria ,Fase Única,"[Zezinho (2), Bravo (2) | Lima]"
+1952,data (999 d),10/01/1953,Flamengo 6-3 Botafogo,None Flamengo 6-3 Botafogo,Fase Única,
+1952,data (999 d),10/01/1953,Bangu 3-2 Madureira AC,None Bangu 3-2 Madureira,Fase Única,
+1952,data (999 d),11/01/1953,America 4-1 Canto do Rio,None América-RJ 4-1 Canto do Rio,Fase Única,
+1952,data (999 d),12/01/1953,Flamengo 5-2 Bonsucesso,None Flamengo 5-2 Bonsucesso,Fase Única,
+1952,placar,17/01/1953,Fluminense 3-0 Olaria,1953-01-17 Fluminense 3-1 Olaria ,Fase Única,"[Orlando, Villalobos, Didi]"
+1952,data (999 d),17/01/1953,Botafogo 3-0 America,None Botafogo 3-0 América-RJ,Fase Única,
+1952,data (999 d),18/01/1953,Vasco da Gama 2-1 Bangu,None Vasco 2-1 Bangu,Fase Única,
+1952,placar,20/01/1953,Vasco da Gama 1-0 Olaria,1953-01-20 Vasco 2-1 Olaria ,Fase Única,[Sabará]
+1952,data (999 d),20/01/1953,Botafogo 5-3 Madureira AC,None Botafogo 5-3 Madureira,Fase Única,
+1952,data (999 d),20/01/1953,Flamengo 3-1 Fluminense,None Flamengo 3-1 Fluminense,Fase Única,
+1952,data (999 d),22/01/1953,Bangu 2-1 America,None Bangu 2-1 América-RJ,Fase Única,
+1953,data (112 d),19/07/1953,Bangu 2-0 São Cristóvão,1953-11-08 Bangu 2-0 São Cristóvão,Fase Única,
+1953,placar,19/07/1953,Vasco da Gama 6-0 Canto do Rio,1953-07-19 Vasco 6-1 Canto do Rio ,Fase Única,"[Vavá (3), Pinga (2), Sabará]"
+1953,placar,02/08/1953,America 2-0 Canto do Rio,1953-08-02 América-RJ 4-1 Canto do Rio ,Fase Única,"[João Carlos, Leônidas]"
+1953,placar,02/08/1953,Vasco da Gama 3-0 São Cristóvão,1953-08-02 Vasco 3-3 São Cristóvão ,Fase Única,"[Pinga, Ipojucan, Sabará]"
+1953,placar,09/08/1953,Bonsucesso 3-2 Canto do Rio,1953-08-09 Bonsucesso 5-1 Canto do Rio ,Fase Única,"[Simões (3) | Tuta, Jaime]"
+1953,placar,16/08/1953,America 4-2 Portuguesa,1953-08-16 América-RJ 3-0 Portuguesa-RJ ,Fase Única,"[Ferreira (2), Leônidas, Wassil | Colângelo, Neca]"
+1953,placar,16/08/1953,Olaria 4-0 Canto do Rio,1953-08-16 Canto do Rio 3-1 Olaria ,Fase Única,"[Lima (2), Washington (2)]"
+1953,placar,30/08/1953,Botafogo 2-1 Olaria,1953-08-30 Botafogo 4-3 Olaria ,Fase Única,[Vinícius (2) | Maxwell]
+1953,placar,30/08/1953,Madureira AC 1-0 Portuguesa,1953-08-30 Portuguesa-RJ 2-1 Madureira ,Fase Única,[Osvaldo]
+1953,placar,06/09/1953,Bonsucesso 3-2 Olaria,1953-09-06 Bonsucesso 0-0 Olaria ,Fase Única,"[Simões, Benedito, Soca | Esquerdinha, Washington]"
+1953,placar,13/09/1953,Canto do Rio 0-1 Flamengo,1953-09-13 Flamengo 2-1 Canto do Rio ,Fase Única,[Rubens]
+1953,placar,13/09/1953,São Cristóvão 2-1 Portuguesa,1953-09-13 São Cristóvão 1-0 Portuguesa-RJ ,Fase Única,[Sarcinelli (2) | Neca]
+1953,placar,26/09/1953,Vasco da Gama 3-3 São Cristóvão,1953-09-26 Vasco 3-0 São Cristóvão ,Fase Única,"[Alvinho, Sabará, Vavá | Sarcinelli (2), Cosme]"
+1953,data (999 d),27/09/1953,Fluminense 2-1 Canto do Rio,None Fluminense 2-1 Canto do Rio,Fase Única,
+1953,placar,27/09/1953,Portuguesa 2-1 Madureira AC,1953-09-27 Madureira 1-0 Portuguesa-RJ ,Fase Única,"[Otávio, Aristóbulo | Osvaldo]"
+1953,data (999 d),27/09/1953,Botafogo 2-0 Bonsucesso,None Botafogo 2-0 Bonsucesso,Fase Única,
+1953,placar,27/09/1953,Bangu 2-7 Flamengo,1953-09-27 Flamengo 2-0 Bangu ,Fase Única,"[Nívio (2) | Índio (3), Rubens (2), Esquerdinha, Joel]"
+1953,data (999 d),27/09/1953,America 2-1 Olaria,None América-RJ 2-1 Olaria,Fase Única,
+1953,data (999 d),04/10/1953,Botafogo 4-0 Canto do Rio,None Botafogo 4-0 Canto do Rio,Fase Única,
+1953,data (999 d),04/10/1953,Madureira AC 1-0 Bonsucesso,None Madureira 1-0 Bonsucesso,Fase Única,
+1953,data (999 d),04/10/1953,Fluminense 3-0 São Cristóvão,None Fluminense 3-0 São Cristóvão,Fase Única,
+1953,data (999 d),04/10/1953,Vasco da Gama 5-0 Portuguesa,None Vasco 5-0 Portuguesa-RJ,Fase Única,
+1953,data (999 d),04/10/1953,Olaria 1-3 Flamengo,None Flamengo 3-1 Olaria,Fase Única,
+1953,placar,10/10/1953,Flamengo 2-1 Canto do Rio,1953-10-10 Flamengo 1-0 Canto do Rio ,Fase Única,"[Esquerdinha, Benítez | Roberto]"
+1953,data (999 d),11/10/1953,Botafogo 3-0 Portuguesa,None Botafogo 3-0 Portuguesa-RJ,Fase Única,
+1953,data (999 d),11/10/1953,America 3-0 Bonsucesso,None América-RJ 3-0 Bonsucesso,Fase Única,
+1953,placar,11/10/1953,Fluminense 2-1 Bangu,1953-10-11 Bangu 3-1 Fluminense ,Fase Única,"[Robson, Telê | Nívio]"
+1953,data (999 d),18/10/1953,Bonsucesso 1-3 Flamengo,None Flamengo 3-1 Bonsucesso,Fase Única,
+1953,data (999 d),18/10/1953,Bangu 1-0 Olaria,None Bangu 1-0 Olaria,Fase Única,
+1953,placar,18/10/1953,Vasco da Gama 6-1 Canto do Rio,1953-10-18 Vasco 6-0 Canto do Rio ,Fase Única,"[Pinga (3), Vavá (2), Alvinho | Haroldo (contra)]"
+1953,data (999 d),25/10/1953,Madureira AC 2-0 Canto do Rio,None Madureira 2-0 Canto do Rio,Fase Única,
+1953,data (999 d),25/10/1953,Olaria 2-1 Portuguesa,None Olaria 2-1 Portuguesa-RJ,Fase Única,
+1953,placar,25/10/1953,Fluminense 6-1 America,1953-10-25 Fluminense 2-0 América-RJ ,Fase Única,"[Marinho (3), Didi (2), Robson | Ferreira]"
+1953,placar,31/10/1953,America 4-1 Canto do Rio,1953-10-31 América-RJ 2-0 Canto do Rio ,Fase Única,"[Leônidas, Ferreira, Rubens, Wassil | Miltinho]"
+1953,data (999 d),01/11/1953,Vasco da Gama 2-0 Bonsucesso,None Vasco 2-0 Bonsucesso,Fase Única,
+1953,placar,07/11/1953,Canto do Rio 3-1 Olaria,1953-11-07 Olaria 4-0 Canto do Rio ,Fase Única,"[Miltinho (2), Edésio | Lima]"
+1953,data (999 d),08/11/1953,Vasco da Gama 2-0 Madureira AC,None Vasco 2-0 Madureira,Fase Única,
+1953,data (999 d),08/11/1953,Fluminense 2-1 Bonsucesso,None Fluminense 2-1 Bonsucesso,Fase Única,
+1953,data (999 d),08/11/1953,Bangu 2-0 São Cristóvão,None Bangu 2-0 São Cristóvão,Fase Única,
+1953,data (999 d),11/11/1953,Portuguesa 0-5 Flamengo,None Flamengo 5-0 Portuguesa-RJ,Fase Única,
+1953,placar,14/11/1953,America 2-3 Flamengo,1953-11-14 Flamengo 2-0 América-RJ ,Fase Única,"[João Carlos, Leônidas | Benítez, Rubens, Índio]"
+1953,data (999 d),15/11/1953,Bangu 3-2 Canto do Rio,None Bangu 3-2 Canto do Rio,Fase Única,
+1953,data (999 d),17/11/1953,Botafogo 1-0 São Cristóvão,None Botafogo 1-0 São Cristóvão,Fase Única,
+1953,data (999 d),22/11/1953,Madureira AC 0-5 Flamengo,None Flamengo 5-0 Madureira,Fase Única,
+1953,placar,22/11/1953,Bonsucesso 0-0 Olaria,1953-11-22 Bonsucesso 3-2 Olaria ,Fase Única,
+1953,placar,22/11/1953,America 3-0 Portuguesa,1953-11-22 América-RJ 4-2 Portuguesa-RJ ,Fase Única,"[João Carlos, Wassil, Ferreira]"
+1953,data (999 d),29/11/1953,São Cristóvão 0-4 Flamengo,None Flamengo 4-0 São Cristóvão,Fase Única,
+1953,data (999 d),29/11/1953,Fluminense 3-1 Olaria,None Fluminense 3-1 Olaria,Fase Única,
+1953,placar,29/11/1953,Vasco da Gama 2-1 Botafogo,1953-11-29 Vasco 1-1 Botafogo ,Fase Única,"[Alvinho, Pinga | Garrincha]"
+1953,data (999 d),29/11/1953,Bangu 2-0 Bonsucesso,None Bangu 2-0 Bonsucesso,Fase Única,
+1953,placar,05/12/1953,São Cristóvão 1-0 Portuguesa,1953-12-05 São Cristóvão 2-1 Portuguesa-RJ ,Fase Única,[Sarcinelli]
+1953,placar,05/12/1953,Botafogo 4-3 Olaria,1953-12-05 Botafogo 2-1 Olaria ,Fase Única,"[Vinícius, Zezinho, Juvenal, Jorge (contra) | Lima, Esquerdinha, Washington]"
+1953,placar,05/12/1953,Bonsucesso 5-1 Canto do Rio,1953-12-05 Bonsucesso 3-2 Canto do Rio ,Fase Única,"[Benedito, Simões (2), Soca (2) | Jaime]"
+1953,placar,13/12/1953,Fluminense 2-0 America,1953-12-13 Fluminense 6-1 América-RJ ,Fase Única,"[Paraguaio, Telê]"
+1953,data (1 d),20/12/1953,Botafogo 1-1 Bangu,1953-12-21 Botafogo 1-1 Bangu,Fase Única,
+1953,data (999 d),22/12/1953,Fluminense 1-2 Flamengo,None Flamengo 2-1 Fluminense,Fase Única,
+1953,placar,27/12/1953,Vasco da Gama 1-1 Botafogo,1953-12-27 Vasco 2-1 Botafogo ,Fase Única,[Alvinho | Carlyle]
+1953,placar,28/12/1953,Flamengo 2-0 America,1953-12-28 Flamengo 3-2 América-RJ ,Fase Única,"[João Carlos (contra), Benítez]"
+1953,placar,03/01/1954,Flamengo 2-0 Bangu,1954-01-03 Flamengo 7-2 Bangu ,Fase Única,"[Benítez, Joel]"
+1953,placar,06/01/1954,Bangu 3-1 Fluminense,1954-01-06 Fluminense 2-1 Bangu ,Fase Única,"[Xavier, Menezes (2) | Paraguaio] [ Flamengo campeão]"
+1953,data (999 d),09/01/1954,America 1-0 Botafogo,None América-RJ 1-0 Botafogo,Fase Única,
+1953,data (999 d),10/01/1954,Vasco da Gama 1-4 Flamengo,None Flamengo 4-1 Vasco,Fase Única,
+1953,data (999 d),14/01/1954,Fluminense 3-2 Vasco da Gama,None Fluminense 3-2 Vasco,Fase Única,
+1953,data (4 d),20/01/1954,Flamengo 1-0 Botafogo,1954-01-16 Flamengo 1-0 Botafogo,Fase Única,
+1955,placar,07/08/1955,Flamengo 2-0 Canto do Rio,1955-08-07 Flamengo 3-0 Canto do Rio ,1ª e 2ª Turno,"[Rubens, Paulinho]"
+1959,placar,23/12/1959,Botafogo 4-1 Bangu,1959-12-20 Botafogo 2-0 Bangu ,Decisão do 2º Lugar,"[Quarentinha 14, Garrincha 20, Pampolini 71, Paulinho Valentim 74 | Beto 21] [Jo"
+1964,data (20 d),24/10/1964,Olaria 1-1 America,1964-10-04 Olaria 1-1 América-RJ,Fase Única,
+1967,data (4 d),21/10/1967,Campo Grande 0-3 Bangu,1967-10-25 Campo Grande-RJ 0-3 Bangu,1º Turno,
+1970,data (1 d),05/07/1970,Bonsucesso 0-0 Portuguesa,1970-07-04 Bonsucesso 0-0 Portuguesa-RJ,1º Turno,
+1971,data (11 d),26/03/1971,Vasco da Gama 2-4 Botafogo,1971-04-06 Vasco 2-4 Botafogo,1ª Fase,
+1971,data (11 d),26/03/1971,Portuguesa 0-2 Olaria,1971-04-06 Portuguesa-RJ 0-2 Olaria,1ª Fase,
+1971,data (61 d),13/04/1971,Vasco da Gama 1-1 Bonsucesso,1971-06-13 Vasco 1-1 Bonsucesso,Fase Final,
+1971,placar,27/06/1971,Bangu - America,1971-06-27 Bangu 0-0 América-RJ ,Fase Final,"[O jogo não foi realizado porque ambos os times protestaram contra o Olaria, o q"
+1972,data (1 d),24/04/1972,America 4-0 Campo Grande,1972-04-23 América-RJ 4-0 Campo Grande-RJ,1º Turno,
+1972,data (6 d),20/08/1972,Olaria 0-0 São Cristóvão,1972-08-26 Olaria 0-0 São Cristóvão,3º Turno,
+1973,data (2 d),25/07/1973,Fluminense 1-0 Vasco da Gama,1973-07-27 Fluminense 1-0 Vasco,2º Turno - Jogo Extra,
+1973,placar,15/08/1973,Olaria - America,1973-08-15 Olaria 0-0 América-RJ ,3º Turno,[Cancelado]
+1974,data (19 d),21/09/1974,Botafogo 2-0 Bangu,1974-09-02 Botafogo 2-0 Bangu,1º Turno,
+1974,data (1 d),20/10/1974,Campo Grande 0-3 Madureira,1974-10-19 Campo Grande-RJ 0-3 Madureira,2º Turno,
+1974,só no banco,1974-09-19,,Olaria 0-1 América-RJ [Primeira fase] ,,
+1975,data (1 d),15/03/1975,America 2-0 Campo Grande,1975-03-16 América-RJ 2-0 Campo Grande-RJ,1º Turno,
+1975,placar,21/04/1975,Vasco da Gama WO-0 Bangu,1975-04-21 Vasco 1-0 Bangu awd,1º Turno,
+1975,data (1 d),09/07/1975,Flamengo 3-0 Portuguesa,1975-07-10 Flamengo 3-0 Portuguesa-RJ,3º Turno,
+1976,data (31 d),14/03/1976,Vasco da Gama 2-0 São Cristóvão,1976-04-14 Vasco 2-0 São Cristóvão,1º Turno,
+1976,data (1 d),18/07/1976,Madureira 2-1 São Cristóvão,1976-07-17 Madureira 2-1 São Cristóvão,2º Turno,
+1976,data (1 d),31/07/1976,America 2-0 São Cristóvão,1976-07-30 América-RJ 2-0 São Cristóvão,3º Turno,
+1976,data (31 d),25/08/1976,Fluminense 0-0 Botafogo,1976-09-25 Fluminense 0-0 Botafogo,Fase Final,
+1976,placar,03/10/1976,Fluminense 0-0 Vasco da Gama,1976-10-03 Fluminense 1-0 Vasco ,Fase Final - Jogo Extra,[Pro 1-0] [Doval 119]
+1976,só no banco,1976-09-04,,Olaria 1-1 Goytacaz [Fase final] ,,
+1977,data (1 d),28/05/1977,Olaria 0-3 Fluminense,1977-05-29 Olaria 0-3 Fluminense,1º Turno,
+1977,data (28 d),27/07/1977,Bonsucesso 0-3 Vasco da Gama,1977-08-24 Bonsucesso 0-3 Vasco,2º Turno,
+1978,data (1 d),07/10/1978,Bonsucesso 1-1 Campo Grande,1978-10-08 Bonsucesso 1-1 Campo Grande-RJ,1º Turno,
+1978,data (1 d),28/10/1978,America 3-0 Olaria,1978-10-29 América-RJ 3-0 Olaria,2º Turno,
+1978,data (999 d),29/10/1978,Madureira 1-2 Bangu,None Madureira 1-2 Bangu,2º Turno,
+1978,data (999 d),29/10/1978,Campo Grande 2-5 Flamengo,None Campo Grande-RJ 2-5 Flamengo,2º Turno,
+1978,data (1 d),04/11/1978,Bonsucesso 3-3 Portuguesa,1978-11-05 Bonsucesso 3-3 Portuguesa-RJ,2º Turno,
+1978,data (1 d),18/11/1978,Fluminense 2-0 America,1978-11-19 Fluminense 2-0 América-RJ,2º Turno,
+1980,só no FN,17/08/1980,Portuguesa 0-0 Olaria,,Turno de Classificação,
+1980,só no FN,17/08/1980,Volta Redonda 2-1 São Cristóvão,,Turno de Classificação,
+1980,só no FN,17/08/1980,Friburguense 0-4 Niterói,,Turno de Classificação,
+1980,só no FN,20/08/1980,Portuguesa 1-1 Volta Redonda,,Turno de Classificação,
+1980,só no FN,20/08/1980,Madureira 0-0 São Cristóvão,,Turno de Classificação,
+1980,só no FN,20/08/1980,Olaria 0-1 Friburguense,,Turno de Classificação,
+1980,só no FN,24/08/1980,Olaria 1-0 Madureira,,Turno de Classificação,
+1980,só no FN,24/08/1980,Friburguense 3-0 Portuguesa,,Turno de Classificação,
+1980,só no FN,24/08/1980,Niterói 3-3 Volta Redonda,,Turno de Classificação,
+1980,só no FN,27/08/1980,São Cristóvão 0-1 Portuguesa,,Turno de Classificação,
+1980,placar,27/08/1980,Niterói 0-2 Olaria,1980-09-14 Olaria 0-1 AD Niterói ,Turno de Classificação,
+1980,só no FN,27/08/1980,Friburguense 1-1 Madureira,,Turno de Classificação,
+1980,só no FN,31/08/1980,Olaria 1-0 São Cristóvão,,Turno de Classificação,
+1980,só no FN,31/08/1980,Madureira 0-0 Niterói,,Turno de Classificação,
+1980,só no FN,31/08/1980,Volta Redonda 0-0 Friburguense,,Turno de Classificação,
+1980,só no FN,03/09/1980,São Cristóvão 3-0 Friburguense,,Turno de Classificação,
+1980,só no FN,03/09/1980,Madureira 1-1 Volta Redonda,,Turno de Classificação,
+1980,só no FN,03/09/1980,Portuguesa 0-1 Niterói,,Turno de Classificação,
+1980,só no FN,07/09/1980,Olaria 1-0 Volta Redonda,,Turno de Classificação,
+1980,só no FN,07/09/1980,Portuguesa 0-0 Madureira,,Turno de Classificação,
+1980,só no FN,07/09/1980,São Cristóvão 0-0 Niterói,,Turno de Classificação,
+1980,só no FN,14/09/1980,Olaria 0-1 Niterói,,1º Turno,
+1980,data (1 d),02/10/1980,Vasco da Gama 0-0 Volta Redonda,1980-10-01 Vasco 0-0 Volta Redonda,1º Turno,
+1980,data (1 d),01/11/1980,Volta Redonda 2-3 Campo Grande,1980-11-02 Volta Redonda 2-3 Campo Grande-RJ,2º Turno,
+1980,data (10 d),23/11/1980,Volta Redonda 0-1 America,1980-11-13 América-RJ 1-0 Volta Redonda,2º Turno,
+1981,data (4 d),27/09/1981,Volta Redonda 1-2 America,1981-09-23 Volta Redonda 1-2 América-RJ,2º Turno,
+1981,data (6 d),27/09/1981,Olaria 3-2 Americano,1981-09-21 Olaria 3-2 Americano-RJ,2º Turno,
+1981,placar,22/11/1981,Vasco da Gama - Flamengo,1981-11-29 Flamengo 0-2 Vasco ,3º Turno,[Cancelado]
+1981,placar,29/11/1981,Vasco da Gama 2-0 Flamengo,1981-12-02 Vasco 1-0 Flamengo ,Fase Final,
+1981,placar,02/12/1981,Vasco da Gama 1-0 Flamengo,1981-12-06 Flamengo 2-1 Vasco ,Fase Final,[Roberto Dinamite]
+1981,só no FN,06/12/1981,Flamengo 2-1 Vasco da Gama,,Fase Final,"[Adílio, Nunes | Ticão] [Flamengo campeão]"
+1981,só no banco,1981-07-08,,Bangu 1-1 Americano-RJ [1º Turno] ,,
+1982,data (1 d),24/07/1982,Vasco da Gama 0-0 Madureira,1982-07-25 Vasco 0-0 Madureira,1º Turno,
+1982,data (30 d),01/08/1982,Vasco da Gama 5-0 Portuguesa,1982-08-31 Vasco 5-0 Portuguesa-RJ,1º Turno,
+1982,data (1 d),22/08/1982,America 1-2 Vasco da Gama,1982-08-21 América-RJ 1-2 Vasco,1º Turno,
+1982,data (4 d),03/10/1982,Americano 2-5 Vasco da Gama,1982-09-29 Americano-RJ 2-5 Vasco,2º Turno,
+1983,data (1 d),17/07/1983,Flamengo 0-0 Fluminense,1983-07-16 Flamengo 0-0 Fluminense,1º Turno,
+1983,placar,18/09/1983,Volta Redonda 2-2 Goytacaz,1983-10-26 Volta Redonda 1-2 Goytacaz ,2º Turno,[Cancelado] [Jogo interrompido aos 75min em função das chuvas e da falta de ilum
+1983,só no FN,26/10/1983,Volta Redonda 1-2 Goytacaz,,2º Turno,
+1983,data (1 d),26/11/1983,São Cristóvão 0-1 Bonsucesso,1983-11-27 São Cristóvão 0-1 Bonsucesso,2º Turno,
+1983,só no banco,1983-08-25,,Bangu 2-2 Vasco [1º Turno] ,,
+1984,placar,01/07/1984,Campo Grande 2-1 Vasco da Gama,1984-07-01 Vasco 2-0 Campo Grande-RJ ,1º Turno,
+1984,placar,07/07/1984,Fluminense 2-0 Olaria,1984-07-07 Fluminense 1-0 Olaria ,1º Turno,
+1984,placar,08/07/1984,Bangu 4-0 Vasco da Gama,1984-07-08 Bangu 2-1 Vasco ,1º Turno,
+1984,placar,15/07/1984,Olaria 2-4 Bangu,1984-07-15 Bangu 1-0 Olaria ,1º Turno,
+1984,data (999 d),22/07/1984,Friburguense 1-3 Botafogo,None Friburguense 1-3 Botafogo,1º Turno,
+1984,placar,12/08/1984,America 1-0 Campo Grande,1984-08-12 América-RJ 0-0 Campo Grande-RJ ,1º Turno,
+1984,placar,19/08/1984,Botafogo 1-0 Campo Grande,1984-08-19 Botafogo 2-1 Campo Grande-RJ ,1º Turno,
+1984,placar,05/09/1984,Vasco da Gama 2-1 Olaria,1984-09-05 Vasco 0-0 Olaria ,1º Turno,
+1984,placar,16/09/1984,Flamengo 1-0 Campo Grande,1984-09-16 Flamengo 1-1 Campo Grande-RJ ,1º Turno,
+1984,data (999 d),22/09/1984,America 1-0 Vasco da Gama,None América-RJ 1-0 Vasco,1º Turno,
+1984,data (999 d),23/09/1984,Flamengo 1-0 Fluminense,None Flamengo 1-0 Fluminense,1º Turno,
+1984,data (1 d),23/09/1984,Goytacaz 5-0 Campo Grande,1984-09-22 Goytacaz 5-0 Campo Grande-RJ,1º Turno,
+1984,placar,23/09/1984,Volta Redonda 0-1 Americano,1984-09-23 Volta Redonda 0-0 Americano-RJ ,1º Turno,
+1984,placar,30/09/1984,Vasco da Gama 2-0 Campo Grande,1984-09-30 Campo Grande-RJ 2-1 Vasco ,2º Turno,
+1984,data (999 d),30/09/1984,Botafogo 1-1 Olaria,None Botafogo 1-1 Olaria,2º Turno,
+1984,data (999 d),30/09/1984,Friburguense 0-1 Bangu,None Friburguense 0-1 Bangu,2º Turno,
+1984,placar,06/10/1984,America 0-0 Campo Grande,1984-10-06 América-RJ 1-0 Campo Grande-RJ ,2º Turno,
+1984,placar,07/10/1984,Bangu 2-1 Vasco da Gama,1984-10-07 Bangu 4-0 Vasco ,2º Turno,
+1984,data (999 d),14/10/1984,Flamengo 3-2 Botafogo,None Flamengo 3-2 Botafogo,2º Turno,
+1984,placar,14/10/1984,Bangu 1-0 Olaria,1984-10-14 Bangu 4-2 Olaria ,2º Turno,
+1984,placar,17/10/1984,Fluminense 1-0 Olaria,1984-10-17 Fluminense 2-0 Olaria ,2º Turno,
+1984,data (1 d),21/10/1984,Fluminense 1-1 Bangu,1984-10-20 Fluminense 1-1 Bangu,2º Turno,
+1984,data (999 d),28/10/1984,Botafogo 2-0 America,None Botafogo 2-0 América-RJ,2º Turno,
+1984,data (999 d),28/10/1984,Bangu 2-1 Campo Grande,None Bangu 2-1 Campo Grande-RJ,2º Turno,
+1984,data (999 d),28/10/1984,Flamengo 1-1 Olaria,None Flamengo 1-1 Olaria,2º Turno,
+1984,placar,04/11/1984,Botafogo 2-1 Campo Grande,1984-11-04 Botafogo 1-0 Campo Grande-RJ ,2º Turno,
+1984,placar,10/11/1984,Vasco da Gama 0-0 Olaria,1984-11-10 Vasco 2-1 Olaria ,2º Turno,
+1984,data (999 d),11/11/1984,Flamengo 1-1 Bangu,None Flamengo 1-1 Bangu,2º Turno,
+1984,data (999 d),11/11/1984,Fluminense 1-0 Campo Grande,None Fluminense 1-0 Campo Grande-RJ,2º Turno,
+1984,data (999 d),15/11/1984,Vasco da Gama 2-1 Fluminense,None Vasco 2-1 Fluminense,2º Turno,
+1984,data (999 d),17/11/1984,Flamengo 1-0 America,None Flamengo 1-0 América-RJ,2º Turno,
+1984,data (999 d),18/11/1984,Botafogo 4-2 Fluminense,None Botafogo 4-2 Fluminense,2º Turno,
+1984,placar,23/11/1984,Flamengo 1-1 Campo Grande,1984-11-23 Flamengo 1-0 Campo Grande-RJ ,2º Turno,
+1984,data (999 d),25/11/1984,Vasco da Gama 2-1 Botafogo,None Vasco 2-1 Botafogo,2º Turno,
+1984,data (999 d),25/11/1984,America 0-0 Bangu,None América-RJ 0-0 Bangu,2º Turno,
+1984,data (1 d),25/11/1984,Goytacaz 0-0 Olaria,1984-11-24 Goytacaz 0-0 Olaria,2º Turno,
+1984,data (999 d),02/12/1984,Botafogo 2-2 Bangu,None Botafogo 2-2 Bangu,2º Turno,
+1984,placar,02/12/1984,Volta Redonda 0-0 Americano,1984-12-02 Volta Redonda 0-1 Americano-RJ ,2º Turno,
+1985,data (1 d),30/11/1985,Vasco da Gama 0-2 Flamengo,1985-11-29 Vasco 0-2 Flamengo,2º Turno,
+1986,data (1 d),19/03/1986,Olaria 0-2 Flamengo,1986-03-20 Olaria 0-2 Flamengo,1º Turno,
+1986,só no FN,18/05/1986,Americano WO-0 Fluminense,,2º Turno,
+1986,só no banco,1986-06-01,,Bangu 4-0 Americano-RJ [2º Turno] ,,
+1987,data (1 d),11/03/1987,Mesquita 0-1 Bangu,1987-03-12 Mesquita 0-1 Bangu,1º Turno,
+1987,data (1 d),01/04/1987,AA Cabofriense 2-5 Bangu,1987-04-02 AA Cabofriense 2-5 Bangu,1º Turno,
+1987,data (1 d),19/07/1987,Flamengo 0-0 Vasco da Gama,1987-07-18 Flamengo 0-0 Vasco,3º Turno,
+1988,placar,20/03/1988,Botafogo 1-0 Goytacaz,1988-03-20 Botafogo 1-1 Goytacaz ,1º Turno,[Goytacaz abandonou o jogo aos 79 quando o mesmo estava 1-1 e um pênalti foi mar
+1989,data (4 d),16/02/1989,Flamengo 0-0 Porto Alegre,1989-02-12 Flamengo 0-0 Porto Alegre-RJ,1º Turno,
+1991,data (1 d),03/08/1991,Volta Redonda 0-1 Portuguesa,1991-08-04 Volta Redonda 0-1 Portuguesa-RJ,1º Turno,
+1991,data (1 d),03/08/1991,Vasco da Gama 1-0 Campo Grande,1991-08-04 Vasco 1-0 Campo Grande-RJ,1º Turno,
+1991,só no FN,04/08/1991,Miguel Couto 0-1 Bonsucesso,,1º Turno,
+1991,data (999 d),04/08/1991,Madureira 1-0 Goytacaz,None Madureira 1-0 Goytacaz,1º Turno,
+1991,data (999 d),04/08/1991,Paduano 1-1 Mesquita,None Paduano 1-1 Mesquita,1º Turno,
+1991,data (999 d),04/08/1991,Olaria 2-1 Friburguense,None Olaria 2-1 Friburguense,1º Turno,
+1991,data (999 d),04/08/1991,AA Cabofriense 0-2 União Nacional,None AA Cabofriense 0-2 União Nacional,1º Turno,
+1991,data (999 d),04/08/1991,Nova Cidade 0-1 São Cristóvão,None Nova Cidade 0-1 São Cristóvão,1º Turno,
+1991,data (999 d),07/08/1991,Vasco da Gama 0-0 Portuguesa,None Vasco 0-0 Portuguesa-RJ,1º Turno,
+1991,data (999 d),10/08/1991,São Cristóvão 4-1 Paduano,None São Cristóvão 4-1 Paduano,1º Turno,
+1991,data (999 d),11/08/1991,Bonsucesso 0-0 Madureira,None Bonsucesso 0-0 Madureira,1º Turno,
+1991,só no FN,11/08/1991,Mesquita 1-0 Miguel Couto,,1º Turno,
+1991,data (999 d),11/08/1991,União Nacional 0-0 Nova Cidade,None União Nacional 0-0 Nova Cidade,1º Turno,
+1991,data (999 d),11/08/1991,Goytacaz 2-1 Olaria,None Goytacaz 2-1 Olaria,1º Turno,
+1991,data (999 d),11/08/1991,Friburguense 1-0 AA Cabofriense,None Friburguense 1-0 AA Cabofriense,1º Turno,
+1991,só no FN,14/08/1991,Miguel Couto 1-1 Madureira,,1º Turno,
+1991,data (999 d),14/08/1991,Paduano 1-1 União Nacional,None Paduano 1-1 União Nacional,1º Turno,
+1991,data (999 d),14/08/1991,Olaria 0-0 Bonsucesso,None Olaria 0-0 Bonsucesso,1º Turno,
+1991,data (999 d),14/08/1991,Mesquita 1-0 São Cristóvão,None Mesquita 1-0 São Cristóvão,1º Turno,
+1991,data (999 d),15/08/1991,Nova Cidade 0-1 Friburguense,None Nova Cidade 0-1 Friburguense,1º Turno,
+1991,data (999 d),15/08/1991,AA Cabofriense 1-2 Goytacaz,None AA Cabofriense 1-2 Goytacaz,1º Turno,
+1991,só no FN,17/08/1991,São Cristóvão 3-1 Miguel Couto,,1º Turno,
+1991,data (999 d),18/08/1991,União Nacional 0-1 Mesquita,None União Nacional 0-1 Mesquita,1º Turno,
+1991,data (999 d),18/08/1991,Madureira 0-0 Olaria,None Madureira 0-0 Olaria,1º Turno,
+1991,data (999 d),18/08/1991,Friburguense 2-0 Paduano,None Friburguense 2-0 Paduano,1º Turno,
+1991,data (999 d),18/08/1991,Bonsucesso 1-0 AA Cabofriense,None Bonsucesso 1-0 AA Cabofriense,1º Turno,
+1991,data (999 d),18/08/1991,Goytacaz 1-0 Nova Cidade,None Goytacaz 1-0 Nova Cidade,1º Turno,
+1991,placar,24/08/1991,Fluminense 3-1 Campo Grande,1991-08-24 Fluminense 1-1 Campo Grande-RJ ,1º Turno,
+1991,data (999 d),24/08/1991,Bangu 0-0 Portuguesa,None Bangu 0-0 Portuguesa-RJ,1º Turno,
+1991,data (999 d),24/08/1991,Nova Cidade 2-0 Bonsucesso,None Nova Cidade 2-0 Bonsucesso,1º Turno,
+1991,data (999 d),24/08/1991,São Cristóvão 2-0 União Nacional,None São Cristóvão 2-0 União Nacional,1º Turno,
+1991,só no FN,25/08/1991,Miguel Couto 1-0 Olaria,,1º Turno,
+1991,data (999 d),25/08/1991,Paduano 1-2 Goytacaz,None Paduano 1-2 Goytacaz,1º Turno,
+1991,data (999 d),25/08/1991,AA Cabofriense 1-0 Madureira,None AA Cabofriense 1-0 Madureira,1º Turno,
+1991,data (999 d),25/08/1991,Mesquita 2-0 Friburguense,None Mesquita 2-0 Friburguense,1º Turno,
+1991,data (1 d),28/08/1991,Itaperuna 0-0 Botafogo,1991-08-29 Itaperuna 0-0 Botafogo,1º Turno,
+1991,placar,28/08/1991,Flamengo 1-0 Bangu,1991-08-29 Flamengo 2-1 Bangu ,1º Turno,
+1991,data (999 d),28/08/1991,Goytacaz 1-0 Mesquita,None Goytacaz 1-0 Mesquita,1º Turno,
+1991,só no FN,28/08/1991,União Nacional 0-0 Miguel Couto,,1º Turno,
+1991,data (999 d),28/08/1991,Bonsucesso 1-0 Paduano,None Bonsucesso 1-0 Paduano,1º Turno,
+1991,data (999 d),28/08/1991,Madureira 1-1 Nova Cidade,None Madureira 1-1 Nova Cidade,1º Turno,
+1991,data (999 d),28/08/1991,Olaria 3-2 AA Cabofriense,None Olaria 3-2 AA Cabofriense,1º Turno,
+1991,data (999 d),28/08/1991,Friburguense 0-1 São Cristóvão,None Friburguense 0-1 São Cristóvão,1º Turno,
+1991,data (999 d),31/08/1991,Nova Cidade 4-1 Olaria,None Nova Cidade 4-1 Olaria,1º Turno,
+1991,data (36 d),31/08/1991,São Cristóvão 1-0 Goytacaz,1991-10-06 São Cristóvão 1-0 Goytacaz,1º Turno,
+1991,placar,01/09/1991,America 1-1 Campo Grande,1991-09-01 América-RJ 4-2 Campo Grande-RJ ,1º Turno,
+1991,data (999 d),01/09/1991,Fluminense 2-1 Flamengo,None Fluminense 2-1 Flamengo,1º Turno,
+1991,só no FN,01/09/1991,Miguel Couto 0-1 AA Cabofriense,,1º Turno,
+1991,data (999 d),01/09/1991,Paduano 0-1 Madureira,None Paduano 0-1 Madureira,1º Turno,
+1991,data (999 d),01/09/1991,Mesquita 0-0 Bonsucesso,None Mesquita 0-0 Bonsucesso,1º Turno,
+1991,data (999 d),01/09/1991,União Nacional 0-1 Friburguense,None União Nacional 0-1 Friburguense,1º Turno,
+1991,placar,08/09/1991,Botafogo 2-1 Fluminense,1991-09-08 Fluminense 2-2 Botafogo ,1º Turno,
+1991,data (999 d),08/09/1991,Goytacaz 2-0 União Nacional,None Goytacaz 2-0 União Nacional,1º Turno,
+1991,só no FN,08/09/1991,Friburguense 1-0 Miguel Couto,,1º Turno,
+1991,data (999 d),08/09/1991,Olaria 2-0 Paduano,None Olaria 2-0 Paduano,1º Turno,
+1991,data (999 d),08/09/1991,AA Cabofriense 1-0 Nova Cidade,None AA Cabofriense 1-0 Nova Cidade,1º Turno,
+1991,data (999 d),08/09/1991,Madureira 2-2 Mesquita,None Madureira 2-2 Mesquita,1º Turno,
+1991,data (999 d),08/09/1991,Bonsucesso 1-1 São Cristóvão,None Bonsucesso 1-1 São Cristóvão,1º Turno,
+1991,placar,14/09/1991,Fluminense 0-0 Bangu,1991-09-14 Fluminense 3-1 Bangu ,1º Turno,
+1991,só no FN,15/09/1991,Miguel Couto 0-0 Nova Cidade,,1º Turno,
+1991,data (999 d),15/09/1991,Paduano 1-1 AA Cabofriense,None Paduano 1-1 AA Cabofriense,1º Turno,
+1991,data (999 d),15/09/1991,Mesquita 1-0 Olaria,None Mesquita 1-0 Olaria,1º Turno,
+1991,data (999 d),15/09/1991,São Cristóvão 2-1 Madureira,None São Cristóvão 2-1 Madureira,1º Turno,
+1991,data (999 d),15/09/1991,União Nacional 1-0 Bonsucesso,None União Nacional 1-0 Bonsucesso,1º Turno,
+1991,data (999 d),15/09/1991,Friburguense 0-0 Goytacaz,None Friburguense 0-0 Goytacaz,1º Turno,
+1991,data (999 d),18/09/1991,Botafogo 1-0 Portuguesa,None Botafogo 1-0 Portuguesa-RJ,1º Turno,
+1991,data (999 d),18/09/1991,Fluminense 3-0 Itaperuna,None Fluminense 3-0 Itaperuna,1º Turno,
+1991,placar,22/09/1991,Flamengo 1-1 Campo Grande,1991-09-22 Flamengo 1-0 Campo Grande-RJ ,1º Turno,
+1991,só no FN,22/09/1991,Goytacaz 3-1 Miguel Couto,,1º Turno,
+1991,data (999 d),22/09/1991,Nova Cidade 1-1 Paduano,None Nova Cidade 1-1 Paduano,1º Turno,
+1991,data (999 d),22/09/1991,AA Cabofriense 0-1 Mesquita,None AA Cabofriense 0-1 Mesquita,1º Turno,
+1991,data (999 d),22/09/1991,Olaria 0-0 São Cristóvão,None Olaria 0-0 São Cristóvão,1º Turno,
+1991,data (999 d),22/09/1991,Madureira 2-1 União Nacional,None Madureira 2-1 União Nacional,1º Turno,
+1991,data (999 d),22/09/1991,Bonsucesso 1-0 Friburguense,None Bonsucesso 1-0 Friburguense,1º Turno,
+1991,data (2 d),23/09/1991,Botafogo 2-0 America,1991-09-21 Botafogo 2-0 América-RJ,1º Turno,
+1991,só no FN,29/09/1991,Miguel Couto 0-1 Paduano,,1º Turno,
+1991,data (999 d),29/09/1991,Mesquita 1-0 Nova Cidade,None Mesquita 1-0 Nova Cidade,1º Turno,
+1991,data (999 d),29/09/1991,São Cristóvão 1-0 AA Cabofriense,None São Cristóvão 1-0 AA Cabofriense,1º Turno,
+1991,data (999 d),29/09/1991,União Nacional 1-0 Olaria,None União Nacional 1-0 Olaria,1º Turno,
+1991,data (999 d),29/09/1991,Friburguense 1-0 Madureira,None Friburguense 1-0 Madureira,1º Turno,
+1991,data (999 d),29/09/1991,Goytacaz 1-0 Bonsucesso,None Goytacaz 1-0 Bonsucesso,1º Turno,
+1991,data (999 d),02/10/1991,Goytacaz 0-0 Mesquita,None Goytacaz 0-0 Mesquita,1º Turno - Decisão 2º Lugar,
+1991,só no FN,05/10/1991,Bonsucesso 1-1 Miguel Couto,,2º Turno,[Cancelado] [Miguel Couto desistiu da competição]
+1991,data (999 d),05/10/1991,Madureira 1-0 Portuguesa,None Madureira 1-0 Portuguesa-RJ,2º Turno,
+1991,placar,06/10/1991,Flamengo 2-1 Bangu,1991-10-06 Flamengo 1-0 Bangu ,2º Turno,
+1991,data (999 d),06/10/1991,São Cristóvão 1-0 Goytacaz,None São Cristóvão 1-0 Goytacaz,2º Turno,
+1991,data (999 d),06/10/1991,Mesquita 0-0 Paduano,None Mesquita 0-0 Paduano,2º Turno,
+1991,data (999 d),06/10/1991,Volta Redonda 1-0 Nova Cidade,None Volta Redonda 1-0 Nova Cidade,2º Turno,
+1991,data (999 d),06/10/1991,União Nacional 3-2 AA Cabofriense,None União Nacional 3-2 AA Cabofriense,2º Turno,
+1991,data (999 d),06/10/1991,Friburguense 1-0 Olaria,None Friburguense 1-0 Olaria,2º Turno,
+1991,data (999 d),13/10/1991,Nova Cidade 1-2 União Nacional,None Nova Cidade 1-2 União Nacional,2º Turno,
+1991,data (999 d),13/10/1991,AA Cabofriense 1-1 Friburguense,None AA Cabofriense 1-1 Friburguense,2º Turno,
+1991,data (999 d),13/10/1991,Olaria 3-0 Portuguesa,None Olaria 3-0 Portuguesa-RJ,2º Turno,
+1991,data (999 d),13/10/1991,Madureira 3-1 Bonsucesso,None Madureira 3-1 Bonsucesso,2º Turno,
+1991,data (999 d),15/10/1991,Paduano 3-2 Volta Redonda,None Paduano 3-2 Volta Redonda,2º Turno,
+1991,data (999 d),19/10/1991,Portuguesa 0-0 AA Cabofriense,None Portuguesa-RJ 0-0 AA Cabofriense,2º Turno,
+1991,data (999 d),19/10/1991,Bonsucesso 1-0 Olaria,None Bonsucesso 1-0 Olaria,2º Turno,
+1991,data (999 d),20/10/1991,Fluminense 3-1 São Cristóvão,None Fluminense 3-1 São Cristóvão,2º Turno,
+1991,data (999 d),20/10/1991,Bangu 0-0 Itaperuna,None Bangu 0-0 Itaperuna,2º Turno,
+1991,data (1 d),20/10/1991,Campo Grande 3-2 Americano,1991-10-19 Campo Grande-RJ 3-2 Americano-RJ,2º Turno,
+1991,data (1 d),20/10/1991,Vasco da Gama 3-0 America,1991-10-19 Vasco 3-0 América-RJ,2º Turno,
+1991,só no FN,20/10/1991,Madureira 1-0 Miguel Couto,,2º Turno,[Cancelado] [Miguel Couto desistiu da competição]
+1991,data (999 d),20/10/1991,União Nacional 1-1 Paduano,None União Nacional 1-1 Paduano,2º Turno,
+1991,data (999 d),20/10/1991,Friburguense 1-1 Nova Cidade,None Friburguense 1-1 Nova Cidade,2º Turno,
+1991,data (999 d),20/10/1991,Volta Redonda 3-2 Mesquita,None Volta Redonda 3-2 Mesquita,2º Turno,
+1991,data (999 d),26/10/1991,Nova Cidade 0-0 Portuguesa,None Nova Cidade 0-0 Portuguesa-RJ,2º Turno,
+1991,data (999 d),27/10/1991,Paduano 0-1 Friburguense,None Paduano 0-1 Friburguense,2º Turno,
+1991,data (999 d),27/10/1991,AA Cabofriense 1-1 Bonsucesso,None AA Cabofriense 1-1 Bonsucesso,2º Turno,
+1991,data (999 d),27/10/1991,Madureira 2-0 Olaria,None Madureira 2-0 Olaria,2º Turno,
+1991,data (999 d),27/10/1991,Mesquita 1-0 União Nacional,None Mesquita 1-0 União Nacional,2º Turno,
+1991,data (999 d),30/10/1991,America 2-1 São Cristóvão,None América-RJ 2-1 São Cristóvão,2º Turno,
+1991,data (1 d),01/11/1991,Vasco da Gama 7-1 Goytacaz,1991-10-31 Vasco 7-1 Goytacaz,2º Turno,
+1991,data (999 d),03/11/1991,Botafogo 3-3 Vasco da Gama,None Botafogo 3-3 Vasco,2º Turno,
+1991,só no FN,03/11/1991,Olaria 4-1 Miguel Couto,,2º Turno,[Cancelado] [Miguel Couto desistiu da competição]
+1991,data (999 d),03/11/1991,Portuguesa 2-1 Paduano,None Portuguesa-RJ 2-1 Paduano,2º Turno,
+1991,data (999 d),03/11/1991,Bonsucesso 1-0 Nova Cidade,None Bonsucesso 1-0 Nova Cidade,2º Turno,
+1991,data (999 d),03/11/1991,Madureira 1-0 AA Cabofriense,None Madureira 1-0 AA Cabofriense,2º Turno,
+1991,data (999 d),03/11/1991,Friburguense 1-1 Mesquita,None Friburguense 1-1 Mesquita,2º Turno,
+1991,data (999 d),03/11/1991,União Nacional 0-2 Volta Redonda,None União Nacional 0-2 Volta Redonda,2º Turno,
+1991,placar,04/11/1991,Fluminense 1-1 Campo Grande,1991-11-04 Fluminense 3-1 Campo Grande-RJ ,2º Turno,
+1991,data (999 d),09/11/1991,Nova Cidade 0-0 Madureira,None Nova Cidade 0-0 Madureira,2º Turno,
+1991,placar,10/11/1991,America 4-2 Campo Grande,1991-11-10 América-RJ 1-1 Campo Grande-RJ ,2º Turno,
+1991,data (999 d),10/11/1991,Goytacaz 1-1 Itaperuna,None Goytacaz 1-1 Itaperuna,2º Turno,
+1991,data (999 d),10/11/1991,Mesquita 1-0 Portuguesa,None Mesquita 1-0 Portuguesa-RJ,2º Turno,
+1991,data (999 d),10/11/1991,Paduano 2-0 Bonsucesso,None Paduano 2-0 Bonsucesso,2º Turno,
+1991,data (999 d),10/11/1991,AA Cabofriense 0-1 Olaria,None AA Cabofriense 0-1 Olaria,2º Turno,
+1991,data (999 d),10/11/1991,Volta Redonda 0-0 Friburguense,None Volta Redonda 0-0 Friburguense,2º Turno,
+1991,placar,17/11/1991,Fluminense 2-2 Botafogo,1991-11-17 Botafogo 2-1 Fluminense ,2º Turno,
+1991,data (999 d),17/11/1991,Itaperuna 0-3 Vasco da Gama,None Itaperuna 0-3 Vasco,2º Turno,
+1991,data (999 d),17/11/1991,Madureira 2-1 Paduano,None Madureira 2-1 Paduano,2º Turno,
+1991,data (999 d),17/11/1991,Olaria 0-0 Nova Cidade,None Olaria 0-0 Nova Cidade,2º Turno,
+1991,data (999 d),17/11/1991,Bonsucesso 1-0 Mesquita,None Bonsucesso 1-0 Mesquita,2º Turno,
+1991,data (999 d),17/11/1991,Portuguesa 0-1 Volta Redonda,None Portuguesa-RJ 0-1 Volta Redonda,2º Turno,
+1991,data (999 d),17/11/1991,Friburguense 1-1 União Nacional,None Friburguense 1-1 União Nacional,2º Turno,
+1991,data (1 d),23/11/1991,America 2-0 Americano,1991-11-24 América-RJ 2-0 Americano-RJ,2º Turno,
+1991,data (999 d),24/11/1991,União Nacional 1-0 Portuguesa,None União Nacional 1-0 Portuguesa-RJ,2º Turno,
+1991,data (999 d),24/11/1991,Paduano 1-0 Olaria,None Paduano 1-0 Olaria,2º Turno,
+1991,data (999 d),24/11/1991,Nova Cidade 0-1 AA Cabofriense,None Nova Cidade 0-1 AA Cabofriense,2º Turno,
+1991,data (999 d),24/11/1991,Mesquita 0-0 Madureira,None Mesquita 0-0 Madureira,2º Turno,
+1991,data (999 d),24/11/1991,Volta Redonda 5-0 Bonsucesso,None Volta Redonda 5-0 Bonsucesso,2º Turno,
+1991,placar,25/11/1991,Fluminense 3-1 Bangu,1991-11-25 Fluminense 0-0 Bangu ,2º Turno,
+1991,data (999 d),01/12/1991,Vasco da Gama 4-0 Fluminense,None Vasco 4-0 Fluminense,2º Turno,
+1991,data (999 d),01/12/1991,AA Cabofriense 0-0 Paduano,None AA Cabofriense 0-0 Paduano,2º Turno,
+1991,data (999 d),01/12/1991,Olaria 0-1 Mesquita,None Olaria 0-1 Mesquita,2º Turno,
+1991,data (999 d),01/12/1991,Madureira 0-1 Volta Redonda,None Madureira 0-1 Volta Redonda,2º Turno,
+1991,data (999 d),01/12/1991,Bonsucesso 1-0 União Nacional,None Bonsucesso 1-0 União Nacional,2º Turno,
+1991,data (999 d),01/12/1991,Portuguesa 0-1 Friburguense,None Portuguesa-RJ 0-1 Friburguense,2º Turno,
+1991,placar,02/12/1991,Flamengo 1-0 Campo Grande,1991-12-02 Flamengo 1-1 Campo Grande-RJ ,2º Turno,
+1991,data (999 d),04/12/1991,Paduano 3-1 Nova Cidade,None Paduano 3-1 Nova Cidade,2º Turno,
+1991,data (999 d),04/12/1991,Mesquita 1-1 AA Cabofriense,None Mesquita 1-1 AA Cabofriense,2º Turno,
+1991,data (999 d),04/12/1991,Volta Redonda 2-0 Olaria,None Volta Redonda 2-0 Olaria,2º Turno,
+1991,data (999 d),04/12/1991,União Nacional 0-1 Madureira,None União Nacional 0-1 Madureira,2º Turno,
+1991,data (999 d),04/12/1991,Friburguense 1-1 Bonsucesso,None Friburguense 1-1 Bonsucesso,2º Turno,
+1991,data (999 d),07/12/1991,Itaperuna 0-1 Campo Grande,None Campo Grande-RJ 1-0 Itaperuna,2º Turno,
+1991,data (999 d),07/12/1991,Fluminense 1-1 America,None Fluminense 1-1 América-RJ,2º Turno,
+1991,data (999 d),08/12/1991,Nova Cidade 0-1 Mesquita,None Nova Cidade 0-1 Mesquita,2º Turno,
+1991,data (999 d),08/12/1991,Olaria 0-0 União Nacional,None Olaria 0-0 União Nacional,2º Turno,
+1991,data (999 d),08/12/1991,Madureira 2-2 Friburguense,None Madureira 2-2 Friburguense,2º Turno,
+1991,data (999 d),08/12/1991,Portuguesa 3-0 Bonsucesso,None Portuguesa-RJ 3-0 Bonsucesso,2º Turno,
+1991,data (999 d),08/12/1991,AA Cabofriense 0-0 Volta Redonda,None AA Cabofriense 0-0 Volta Redonda,2º Turno,
+1991,só no banco,None,,Miguel Couto 0-1 Bonsucesso [1º Turno] ,,
+1991,só no banco,None,,Mesquita 1-0 Miguel Couto [1º Turno] ,,
+1991,só no banco,None,,Miguel Couto 1-1 Madureira [1º Turno] ,,
+1991,só no banco,None,,São Cristóvão 3-1 Miguel Couto [1º Turno] ,,
+1991,só no banco,None,,Miguel Couto 1-0 Olaria [1º Turno] ,,
+1991,só no banco,None,,União Nacional 0-0 Miguel Couto [1º Turno] ,,
+1991,só no banco,None,,Miguel Couto 0-1 AA Cabofriense [1º Turno] ,,
+1991,só no banco,None,,Friburguense 1-0 Miguel Couto [1º Turno] ,,
+1991,só no banco,None,,Miguel Couto 0-0 Nova Cidade [1º Turno] ,,
+1991,só no banco,None,,Goytacaz 3-1 Miguel Couto [1º Turno] ,,
+1991,só no banco,None,,Miguel Couto 0-1 Paduano [1º Turno] ,,
+1991,só no banco,None,,Bonsucesso 1-1 Miguel Couto [2º Turno] ,,
+1991,só no banco,None,,Madureira 1-0 Miguel Couto [2º Turno] ,,
+1991,só no banco,None,,Olaria 4-1 Miguel Couto [2º Turno] ,,
+1992,data (31 d),30/08/1992,Volta Redonda 1-0 Americano,1992-09-30 Volta Redonda 1-0 Americano-RJ,1º Turno,
+1992,data (1 d),25/10/1992,Fluminense 2-2 Botafogo,1992-10-24 Fluminense 2-2 Botafogo,2º Turno,
+1992,data (6 d),11/11/1992,Fluminense 1-0 America,1992-11-05 Fluminense 1-0 América-RJ,2º Turno,
+1992,só no banco,1992-11-30,,Campo Grande-RJ 1-1 Madureira [2º Turno] ,,
+1993,data (30 d),26/04/1993,Vasco da Gama 1-0 America,1993-05-26 Vasco 1-0 América-RJ,2º Turno,
+1993,só no FN,27/06/1993,Barreira 0-1 Mesquita,,2º Turno,[O jogo foi suspenso e o Mesquita ganhou os pontos no TJD]
+1994,data (28 d),20/02/1994,Americano 0-0 Olaria,1994-03-20 Americano-RJ 0-0 Olaria,1ª Fase,
+1995,data (32 d),29/01/1995,Itaperuna 0-1 Entrerriense,1995-03-02 Itaperuna 0-1 Entrerriense,1ª Fase - 1º Turno,
+1995,data (5 d),08/02/1995,Americano 1-1 Bangu,1995-02-13 Americano-RJ 1-1 Bangu,1ª Fase - 1º Turno,
+1995,data (6 d),24/02/1995,São Cristóvão 2-3 Vasco da Gama,1995-03-02 São Cristóvão 2-3 Vasco,1ª Fase - 2º Turno,
+1995,data (4 d),24/02/1995,Fluminense 3-0 Madureira,1995-02-28 Fluminense 3-0 Madureira,1ª Fase - 2º Turno,
+1995,data (5 d),25/02/1995,Barreira 0-4 Botafogo,1995-03-02 Barreira 0-4 Botafogo,1ª Fase - 2º Turno,
+1995,data (4 d),08/03/1995,Entrerriense 3-2 Barreira,1995-03-12 Entrerriense 3-2 Barreira,1ª Fase - 2º Turno,
+1995,só no FN,23/03/1995,Entrerriense 3-2 Barra,,Repescagem,[Entrerriense classificado para a Fase Final]
+1995,só no FN,26/03/1995,Olaria 0-0 São Cristóvão,,Torneio da Morte,
+1995,só no FN,26/03/1995,Americano 3-1 Campo Grande,,Torneio da Morte,
+1995,só no FN,01/04/1995,Olaria 5-1 Americano,,Torneio da Morte,
+1995,só no FN,01/04/1995,São Cristóvão 3-0 Campo Grande,,Torneio da Morte,
+1995,só no FN,09/04/1995,São Cristóvão 2-0 Americano,,Torneio da Morte,
+1995,só no FN,09/04/1995,Campo Grande 0-3 Olaria,,Torneio da Morte,
+1995,só no FN,15/04/1995,São Cristóvão 0-2 Olaria,,Torneio da Morte,
+1995,só no FN,15/04/1995,Campo Grande 1-4 Americano,,Torneio da Morte,
+1995,só no FN,23/04/1995,Campo Grande 3-1 São Cristóvão,,Torneio da Morte,
+1995,só no FN,23/04/1995,Americano 3-0 Olaria,,Torneio da Morte,
+1995,só no FN,30/04/1995,Americano 2-0 São Cristóvão,,Torneio da Morte,
+1995,só no FN,30/04/1995,Olaria 1-1 Campo Grande,,Torneio da Morte,
+1995,só no banco,1995-03-23,,Entrerriense 3-2 Barra FC [Primeira fase] ,,
+1996,data (1 d),14/04/1996,Madureira 0-3 Flamengo,1996-04-13 Madureira 0-3 Flamengo,1º Turno,
+1996,data (1 d),08/06/1996,America 1-1 Itaperuna,1996-06-07 América-RJ 1-1 Itaperuna,2º Turno,
+1997,data (3 d),19/01/1997,Vasco da Gama 1-1 Volta Redonda,1997-01-22 Vasco 1-1 Volta Redonda,1º Turno,
+1997,data (1 d),01/03/1997,Madureira 2-0 Volta Redonda,1997-03-02 Madureira 2-0 Volta Redonda,1º Turno,
+1997,data (1 d),06/03/1997,Flamengo 7-0 Madureira,1997-03-05 Flamengo 7-0 Madureira,1º Turno,
+1997,data (1 d),18/03/1997,Fluminense 0-0 Barreira,1997-03-19 Fluminense 0-0 Barreira,1º Turno,
+1997,data (3 d),22/03/1997,Madureira 2-4 Bangu,1997-03-19 Madureira 2-4 Bangu,1º Turno,
+1997,data (1 d),22/04/1997,Volta Redonda 1-3 Flamengo,1997-04-23 Volta Redonda 1-3 Flamengo,2º Turno,
+1997,data (4 d),27/04/1997,Volta Redonda 2-1 Madureira,1997-04-23 Volta Redonda 2-1 Madureira,2º Turno,
+1997,data (3 d),10/05/1997,Flamengo 1-1 Botafogo,1997-05-07 Flamengo 1-1 Botafogo,3º Turno,
+1997,data (1 d),18/05/1997,Flamengo 0-2 Fluminense,1997-05-17 Flamengo 0-2 Fluminense,3º Turno,
+1997,data (7 d),18/05/1997,Fluminense 1-1 Americano,1997-05-25 Fluminense 1-1 Americano-RJ,3º Turno,
+1997,data (7 d),18/05/1997,Bangu 0-1 Flamengo,1997-05-25 Bangu 0-1 Flamengo,3º Turno,
+1997,data (7 d),18/05/1997,Botafogo 0-2 Vasco da Gama,1997-05-25 Botafogo 0-2 Vasco,3º Turno,
+1997,só no FN,01/07/1997,Americano WO-0 Flamengo,,3º Turno,[Flamengo não compareceu]
+1997,placar,03/07/1997,Flamengo 0-WO Vasco da Gama,1997-07-02 Flamengo 1-0 Vasco awd,3º Turno,[Flamengo não compareceu. Vasco campeão do 3o turno.]
+1997,só no banco,1997-02-02,,Fluminense 1-4 Botafogo [1º Turno] ,,
+1997,só no banco,1997-05-14,,Americano-RJ 1-0 Flamengo [Terceira fase] awd,,
+1998,data (1 d),24/01/1998,Madureira 0-0 Friburguense,1998-01-25 Madureira 0-0 Friburguense,1ª Fase,
+1998,placar,25/01/1998,America 1-1 Itaperuna,1998-01-25 América-RJ 1-0 Itaperuna awd,1ª Fase,[Dúvida] [Há fontes que informam que o América ganhou os pontos do jogo (2-0)]
+1998,placar,28/01/1998,Itaperuna 1-0 Madureira,1998-01-28 Itaperuna 0-1 Madureira awd,1ª Fase,[O Madureira ganhou os pontos do jogo] [Madureira ganhou os pontos da partida] [
+1998,data (1 d),31/01/1998,Madureira 3-1 America,1998-02-01 Madureira 3-1 América-RJ,1ª Fase,
+1998,data (1 d),15/02/1998,America 2-0 Volta Redonda,1998-02-14 América-RJ 2-0 Volta Redonda,1ª Fase,
+1998,data (3 d),07/03/1998,Madureira 3-2 Botafogo,1998-03-10 Madureira 3-2 Botafogo,2ª Fase - 1º Turno,
+1998,data (2 d),08/03/1998,Vasco da Gama 4-3 Fluminense,1998-03-10 Vasco 4-3 Fluminense,2ª Fase - 1º Turno,
+1998,data (2 d),24/03/1998,Botafogo 0-2 Friburguense,1998-03-22 Botafogo 0-2 Friburguense,2ª Fase - 1º Turno,
+1998,data (4 d),01/04/1998,Botafogo 1-1 Fluminense,1998-04-05 Botafogo 1-1 Fluminense,2ª Fase - 1º Turno,
+1998,data (1 d),02/04/1998,Madureira 2-2 Americano,1998-04-01 Madureira 2-2 Americano-RJ,2ª Fase - 1º Turno,
+1998,data (3 d),05/04/1998,Bangu 2-1 Fluminense,1998-04-08 Bangu 2-1 Fluminense,2ª Fase - 1º Turno,
+1998,data (1 d),21/04/1998,Fluminense 1-0 Friburguense,1998-04-22 Fluminense 1-0 Friburguense,2ª Fase - 2º Turno,
+1998,data (1 d),29/04/1998,Vasco da Gama 2-0 Madureira,1998-04-30 Vasco 2-0 Madureira,2ª Fase - 2º Turno,
+1998,data (1 d),07/05/1998,Americano 1-0 Madureira,1998-05-06 Americano-RJ 1-0 Madureira,2ª Fase - 2º Turno,
+1998,só no FN,10/05/1998,Vasco da Gama WO-0 Botafogo,,2ª Fase - 2º Turno,
+1998,data (1 d),12/05/1998,Bangu 0-0 Americano,1998-05-13 Bangu 0-0 Americano-RJ,2ª Fase - 2º Turno,
+1998,placar,13/05/1998,Flamengo WO-WO Fluminense,1998-05-13 Flamengo 0-2 Fluminense awd,2ª Fase - 2º Turno,[Nenhum dos dois clubes compareceu]
+1998,data (1 d),16/05/1998,Botafogo 2-0 Americano,1998-05-17 Botafogo 2-0 Americano-RJ,2ª Fase - 2º Turno,
+1998,placar,17/05/1998,Vasco da Gama WO-0 Flamengo,1998-05-17 Vasco 2-0 Flamengo awd,2ª Fase - 2º Turno,
+1999,placar,31/01/1999,Volta Redonda WO-0 America,1999-01-31 Volta Redonda 2-0 América-RJ awd,Seletiva,
+1999,só no FN,03/02/1999,Cabofriense 1-1 Olaria,,Seletiva,
+1999,só no FN,07/02/1999,Cabofriense WO-0 America,,Seletiva,
+1999,só no FN,10/02/1999,Volta Redonda 1-0 Cabofriense,,Seletiva,
+1999,placar,10/02/1999,America 0-WO Itaperuna,1999-02-10 América-RJ 0-2 Itaperuna awd,Seletiva,
+1999,só no FN,13/02/1999,Itaperuna 2-1 Cabofriense,,Seletiva,
+1999,placar,13/02/1999,America 0-WO Olaria,1999-02-13 América-RJ 0-2 Olaria awd,Seletiva,
+1999,placar,18/02/1999,America 0-WO Volta Redonda,1999-02-18 América-RJ 0-2 Volta Redonda awd,Seletiva,
+1999,só no FN,21/02/1999,Olaria 3-0 Cabofriense,,Seletiva,
+1999,só no FN,24/02/1999,Cabofriense WO-0 America,,Seletiva,
+1999,só no FN,28/02/1999,Cabofriense 3-2 Volta Redonda,,Seletiva,
+1999,placar,28/02/1999,Itaperuna WO-0 America,1999-02-28 Itaperuna 2-0 América-RJ awd,Seletiva,
+1999,só no FN,03/03/1999,Cabofriense 1-1 Itaperuna,,Seletiva,
+1999,placar,03/03/1999,Olaria WO-0 America,1999-03-03 Olaria 2-0 América-RJ awd,Seletiva,
+1999,só no banco,1999-02-03,,AA Cabofriense 1-1 Olaria [Fase preliminar] ,,
+1999,só no banco,1999-02-07,,AA Cabofriense 2-0 América-RJ [Fase preliminar] awd,,
+1999,só no banco,1999-02-10,,Volta Redonda 1-0 AA Cabofriense [Fase preliminar] ,,
+1999,só no banco,1999-02-13,,Itaperuna 2-1 AA Cabofriense [Fase preliminar] ,,
+1999,só no banco,1999-02-21,,Olaria 3-0 AA Cabofriense [Fase preliminar] ,,
+1999,só no banco,1999-02-24,,AA Cabofriense 2-0 América-RJ [Fase preliminar] awd,,
+1999,só no banco,1999-02-28,,AA Cabofriense 3-2 Volta Redonda [Fase preliminar] ,,
+1999,só no banco,1999-03-03,,AA Cabofriense 1-1 Itaperuna [Fase preliminar] ,,
+2000,data (74 d),29/01/2000,Madureira 1-1 America,2000-04-12 Madureira 1-1 América-RJ,1ª Fase - Seletiva,
+2000,data (39 d),09/02/2000,Volta Redonda 0-1 Americano,2000-03-19 Volta Redonda 0-1 Americano-RJ,1ª Fase - Seletiva,
+2000,placar,09/02/2000,Serrano 0-0 Cabo Frio,2000-02-09 Serrano 1-0 Cabofriense awd,1ª Fase - Seletiva,[Serrano ganhou os pontos da partida] [Placar atribuído: 1-0]
+2000,placar,12/02/2000,Cabo Frio 3-2 Volta Redonda,2000-02-12 Cabofriense 0-1 Volta Redonda awd,1ª Fase - Seletiva,[Volta Redonda ganhou os pontos da partida] [Placar atribuído: 0-1]
+2000,data (52 d),01/03/2000,Madureira 2-1 Bangu,2000-04-22 Madureira 2-1 Bangu,1ª Fase - Seletiva,
+2000,data (1 d),22/03/2000,Americano 1-1 Madureira,2000-03-21 Americano-RJ 1-1 Madureira,2ª Fase - 1º Turno,
+2000,data (1 d),22/03/2000,Bangu 2-0 Cabo Frio,2000-03-21 Bangu 2-0 Cabofriense,2ª Fase - 1º Turno,
+2000,data (1 d),22/03/2000,Flamengo 1-0 Volta Redonda,2000-03-21 Flamengo 1-0 Volta Redonda,2ª Fase - 1º Turno,
+2000,data (1 d),22/03/2000,Friburguense 0-1 Vasco da Gama,2000-03-21 Friburguense 0-1 Vasco,2ª Fase - 1º Turno,
+2000,data (1 d),23/03/2000,America 0-1 Fluminense,2000-03-22 América-RJ 0-1 Fluminense,2ª Fase - 1º Turno,
+2000,data (1 d),23/03/2000,Botafogo 2-1 Olaria,2000-03-22 Botafogo 2-1 Olaria,2ª Fase - 1º Turno,
+2000,data (35 d),12/04/2000,Madureira 1-1 America,2000-05-17 América-RJ 1-1 Madureira,2ª Fase - 1º Turno,
+2000,placar,22/04/2000,Madureira 2-1 Bangu,2000-05-07 Bangu 2-0 Madureira ,2ª Fase - 1º Turno,
+2000,só no FN,07/05/2000,Bangu 2-0 Madureira,,2ª Fase - 2º Turno,
+2000,só no FN,17/05/2000,America 1-1 Madureira,,2ª Fase - 2º Turno,
+2001,data (365 d),15/11/2001,Portuguesa 3-1 São Cristóvão,2000-11-15 Portuguesa-RJ 3-1 São Cristóvão,Fase Classificatória,
+2001,data (365 d),15/11/2001,Serrano 1-0 Itaperuna,2000-11-15 Serrano 1-0 Itaperuna,Fase Classificatória,
+2001,data (365 d),15/11/2001,Cabofriense 1-0 Volta Redonda,2000-11-15 Cabofriense 1-0 Volta Redonda,Fase Classificatória,
+2001,data (365 d),18/11/2001,Itaperuna 1-0 Cabofriense,2000-11-18 Itaperuna 1-0 Cabofriense,Fase Classificatória,
+2001,data (365 d),18/11/2001,São Cristóvão 1-0 Volta Redonda,2000-11-18 São Cristóvão 1-0 Volta Redonda,Fase Classificatória,
+2001,data (365 d),19/11/2001,Serrano 1-0 Portuguesa,2000-11-19 Serrano 1-0 Portuguesa-RJ,Fase Classificatória,
+2001,data (365 d),22/11/2001,Cabofriense 1-0 São Cristóvão,2000-11-22 Cabofriense 1-0 São Cristóvão,Fase Classificatória,
+2001,data (365 d),22/11/2001,Itaperuna 1-2 Portuguesa,2000-11-22 Itaperuna 1-2 Portuguesa-RJ,Fase Classificatória,
+2001,data (365 d),22/11/2001,Volta Redonda 2-0 Serrano,2000-11-22 Volta Redonda 2-0 Serrano,Fase Classificatória,
+2001,data (365 d),25/11/2001,Portuguesa 0-3 Cabofriense,2000-11-25 Portuguesa-RJ 0-3 Cabofriense,Fase Classificatória,
+2001,data (365 d),25/11/2001,Volta Redonda 1-1 Itaperuna,2000-11-25 Volta Redonda 1-1 Itaperuna,Fase Classificatória,
+2001,data (365 d),26/11/2001,Serrano 3-1 São Cristóvão,2000-11-26 Serrano 3-1 São Cristóvão,Fase Classificatória,
+2001,data (365 d),29/11/2001,Cabofriense 4-1 Serrano,2000-11-29 Cabofriense 4-1 Serrano,Fase Classificatória,
+2001,data (365 d),29/11/2001,Portuguesa 2-2 Volta Redonda,2000-11-29 Portuguesa-RJ 2-2 Volta Redonda,Fase Classificatória,
+2001,data (365 d),29/11/2001,São Cristóvão 1-1 Itaperuna,2000-11-29 São Cristóvão 1-1 Itaperuna,Fase Classificatória,
+2001,data (365 d),02/12/2001,São Cristóvão 2-0 Portuguesa,2000-12-02 São Cristóvão 2-0 Portuguesa-RJ,Fase Classificatória,
+2001,data (365 d),02/12/2001,Itaperuna 4-2 Serrano,2000-12-02 Itaperuna 4-2 Serrano,Fase Classificatória,
+2001,data (365 d),02/12/2001,Volta Redonda 1-1 Cabofriense,2000-12-02 Volta Redonda 1-1 Cabofriense,Fase Classificatória,
+2001,data (365 d),06/12/2001,Portuguesa 0-1 Serrano,2000-12-06 Portuguesa-RJ 0-1 Serrano,Fase Classificatória,
+2001,data (365 d),06/12/2001,Volta Redonda 1-0 São Cristóvão,2000-12-06 Volta Redonda 1-0 São Cristóvão,Fase Classificatória,
+2001,data (365 d),06/12/2001,Cabofriense 1-0 Itaperuna,2000-12-06 Cabofriense 1-0 Itaperuna,Fase Classificatória,
+2001,data (365 d),09/12/2001,São Cristóvão 0-0 Cabofriense,2000-12-09 São Cristóvão 0-0 Cabofriense,Fase Classificatória,
+2001,data (365 d),09/12/2001,Portuguesa 3-0 Itaperuna,2000-12-09 Portuguesa-RJ 3-0 Itaperuna,Fase Classificatória,
+2001,data (365 d),10/12/2001,Serrano 0-1 Volta Redonda,2000-12-10 Serrano 0-1 Volta Redonda,Fase Classificatória,
+2001,data (365 d),13/12/2001,Cabofriense 3-3 Portuguesa,2000-12-13 Cabofriense 3-3 Portuguesa-RJ,Fase Classificatória,
+2001,data (365 d),13/12/2001,Itaperuna 1-2 Volta Redonda,2000-12-13 Itaperuna 1-2 Volta Redonda,Fase Classificatória,
+2001,data (365 d),13/12/2001,São Cristóvão 0-1 Serrano,2000-12-13 São Cristóvão 0-1 Serrano,Fase Classificatória,
+2001,data (365 d),16/12/2001,Serrano 0-1 Cabofriense,2000-12-16 Serrano 0-1 Cabofriense,Fase Classificatória,
+2001,data (365 d),16/12/2001,Volta Redonda 2-1 Portuguesa,2000-12-16 Volta Redonda 2-1 Portuguesa-RJ,Fase Classificatória,
+2001,data (365 d),16/12/2001,Itaperuna 6-2 São Cristóvão,2000-12-16 Itaperuna 6-2 São Cristóvão,Fase Classificatória,
+2002,data (30 d),21/04/2002,Americano 1-1 Friburguense,2002-05-21 Americano-RJ 1-1 Friburguense,1ª Fase - 2º Turno,
+2003,placar,01/03/2003,Bangu 1-0 Olaria,2003-03-01 Bangu None-None Olaria awd,1ª Fase,[Olaria abandonou o jogo aos 81min e perdeu os pontos do jogo]
+2004,data (1 d),15/02/2004,Vasco da Gama 0-2 Flamengo,2004-02-14 Vasco 0-2 Flamengo,1º Turno - Semifinal,
+2005,data (11 d),25/01/2005,Friburguense 1-0 Botafogo,2005-02-05 Friburguense 1-0 Botafogo,1º Turno - 1ª Fase,
+2006,data (1 d),29/03/2006,Madureira 1-0 Americano,2006-03-30 Madureira 1-0 Americano-RJ,2º Turno - Final,
+2007,data (1 d),10/02/2007,Cabofriense 3-3 Boavista,2007-02-11 Cabofriense 3-3 Boavista-RJ,1º Turno - 1ª Fase,
+2007,data (1 d),07/03/2007,Flamengo 4-1 Madureira,2007-03-08 Madureira 1-4 Flamengo,1º Turno - Final,
+2007,data (1 d),11/03/2007,Boavista 1-5 Volta Redonda,2007-03-10 Boavista-RJ 1-5 Volta Redonda,2º Turno - 1ª Fase,
+2007,data (1 d),11/04/2007,Botafogo 4-4 Vasco da Gama,2007-04-12 Botafogo 4-4 Vasco,2º Turno - Semifinal,
+2007,data (1 d),12/04/2007,Volta Redonda 1-1 Cabofriense,2007-04-13 Volta Redonda 1-1 Cabofriense,2º Turno - Semifinal,
+2007,só no banco,2007-03-04,,Madureira 1-0 Vasco [1º Turno - Final] ,,
+2009,data (1 d),29/01/2009,Bangu 1-2 Flamengo,2009-01-28 Bangu 1-2 Flamengo,1º Turno - 1ª Fase,
+2009,placar,21/02/2009,Macaé 0-0 Americano,2009-03-21 Macaé 1-1 Americano-RJ ,Taça Moisés Mathias de Andrade - Semifinal,[Pen 4-5]
+2009,placar,25/02/2009,Cabofriense 1-2 Mesquita,2009-04-05 Mesquita 1-2 Cabofriense ,Taça Moisés Mathias de Andrade - Semifinal,"[Valdir 22 | Nil (2) 21, 27]"
+2009,placar,01/03/2009,Americano 1-0 Mesquita,2009-03-12 Americano-RJ 5-1 Mesquita ,Taça Moisés Mathias de Andrade - Final,[Kieza 88] [Americano campeão da Taça Moisés Mathias de Andrade]
+2009,só no FN,12/03/2009,Americano 5-1 Mesquita,,2º Turno - 1ª Fase,
+2009,só no FN,21/03/2009,Macaé 1-1 Americano,,2º Turno - 1ª Fase,[Otávio 60c | Paulo Henrique 61]
+2009,placar,25/03/2009,Resende 3-1 Boavista,2009-03-25 Resende 3-0 Boavista-RJ ,2º Turno - 1ª Fase,"[Bruno Meneghel (2) 08, 77, Viola 23 | Leandro Cruz 79]"
+2009,só no FN,05/04/2009,Mesquita 1-2 Cabofriense,,2º Turno - 1ª Fase,"[Cleiton 78 | Martinez, Roberto 32]"
+2009,só no FN,11/04/2009,Tigres do Brasil 2-1 Boavista,,Taça João Ellis Filho - Semifinal,"[Zé Carlos 03, Clayton 07p | Roberto Santos 64p]"
+2009,só no FN,12/04/2009,Friburguense 2-2 Madureira,,Taça João Ellis Filho - Semifinal,"[Pen 5-4] [Victor Hugo 35p, Crispin 62 | Jones 27p, Alex Alves 48]"
+2009,só no FN,19/04/2009,Tigres do Brasil 2-2 Friburguense,,Taça João Ellis Filho - Final,"[Pen 7-8] [Gilcimar 53, Sorato 77 | Gilcimar 38 (contra), Alex Faria 68] [Fribur"
+2010,placar,13/02/2010,Olaria 2-1 America,2010-03-07 Olaria 0-1 América-RJ ,T. Moisés Andrade - Semifinal,"[Ivan, Aleílson | Gerson 05f]"
+2010,placar,17/02/2010,Madureira 1-3 Boavista,2010-02-27 Madureira 1-2 Boavista-RJ ,T. Moisés Andrade - Semifinal,"[Fábio 69 | Marlon (2) 32, 42, Léo Faria 61]"
+2010,só no FN,20/02/2010,Olaria 4-1 Boavista,,T. Moisés Andrade - Final,"[Ivan 11, Cacá 27, Aleílson 33, Araruama 85 | Édson 29] [Olaria campeão da Taça "
+2010,só no FN,27/02/2010,Madureira 1-2 Boavista,,2º Turno - 1ª Fase,
+2010,só no FN,07/03/2010,Olaria 0-1 America,,2º Turno - 1ª Fase,
+2010,data (1 d),25/03/2010,Volta Redonda 0-1 Botafogo,2010-03-24 Volta Redonda 0-1 Botafogo,2º Turno - 1ª Fase,
+2010,só no FN,10/04/2010,America 3-1 Boavista,,T. João E. Filho - Semifinal,"[Bruno Reis, Daniel Morais, Felipe | Léo Faria]"
+2010,só no FN,10/04/2010,Bangu 0-1 Macaé,,T. João E. Filho - Semifinal,[Norton 48]
+2010,só no FN,18/04/2010,America 4-2 Macaé,,T. João E. Filho - Final,"[Gerson 17, Claudemir 36p, Felipe 58, Jhonny 71 | Rafael Aguiar 49c, André Gomes"
+2011,placar,19/02/2011,Resende 1-1 Bangu,2011-03-20 Bangu 0-1 Resende ,T. W. Rodrigues - Semifinal,[Pen 5-4]
+2011,placar,20/02/2011,Nova Iguaçu 1-3 Olaria,2011-03-26 Olaria 2-0 Nova Iguaçu ,T. W. Rodrigues - Semifinal,
+2011,placar,27/02/2011,Resende 1-1 Olaria,2011-03-12 Resende 1-2 Olaria ,T. W. Rodrigues - Final,[Pen 1-3] [Olaria campeão da Taça Washington Rodrigues]
+2011,só no FN,12/03/2011,Resende 1-2 Olaria,,2º Turno - 1ª Fase,
+2011,só no FN,20/03/2011,Bangu 0-1 Resende,,2º Turno - 1ª Fase,
+2011,só no FN,26/03/2011,Olaria 2-0 Nova Iguaçu,,2º Turno - 1ª Fase,
+2011,placar,27/03/2011,America 1-2 Duque de Caxias,2011-03-27 América-RJ 0-1 Duque de Caxias ,2º Turno - 1ª Fase,
+2011,placar,27/03/2011,Resende 5-2 Macaé,2011-03-27 Resende 4-2 Macaé ,2º Turno - 1ª Fase,
+2011,só no FN,23/04/2011,Americano 1-2 Madureira,,T. C. A. Torres - Semifinal,
+2011,só no FN,23/04/2011,Botafogo 2-5 Boavista,,T. C. A. Torres - Semifinal,
+2011,só no FN,01/05/2011,Boavista 1-3 Madureira,,T. C. A. Torres - Final,[Madureira conquistou a Taça Carlos Alberto Torres]
+2012,placar,23/02/2012,Resende 0-1 Friburguense,2012-03-03 Friburguense 0-0 Resende ,Taça Edilson Silva - Semifinal,[Marquinhos 57]
+2012,placar,23/02/2012,Boavista 1-3 Nova Iguaçu,2012-03-18 Boavista-RJ 1-2 Nova Iguaçu ,Taça Edilson Silva - Semifinal,"[Ernani 27 | Leandrão 23, Dirceu 47, Bruno Costa 79 (contra)]"
+2012,placar,26/02/2012,Friburguense 2-2 Nova Iguaçu,2012-02-29 Nova Iguaçu 2-1 Friburguense ,Taça Edilson Silva - Final,"[Pen 2-4] [Diego Guerra 64p, Marcelo 84 | Jones 12, Zambi 71] [Nova Iguaçu conqu"
+2012,só no FN,29/02/2012,Nova Iguaçu 2-1 Friburguense,,2º Turno - 1ª Fase,"[Leandrão 20, Jones 90+1 | Lucas 45]"
+2012,só no FN,03/03/2012,Friburguense 0-0 Resende,,2º Turno - 1ª Fase,
+2012,só no FN,18/03/2012,Boavista 1-2 Nova Iguaçu,,2º Turno - 1ª Fase,"[Somália 42 | Jones 53, Uallace 80]"
+2012,só no FN,20/04/2012,Resende 0-2 Volta Redonda,,Taça Luiz Penido - Semifinal,
+2012,só no FN,21/04/2012,Fluminense 2-1 Macaé,,Taça Luiz Penido - Semifinal,
+2012,só no FN,28/04/2012,Fluminense 2-0 Volta Redonda,,Taça Luiz Penido - Final,[Fluminense campeão da Taça Luiz Penido]
+2013,data (1 d),16/03/2013,Botafogo 4-0 Quissamã,2013-03-17 Botafogo 4-0 Quissamã,2º Turno - 1ª Fase,
+2013,data (3 d),03/04/2013,Vasco da Gama 0-3 Botafogo,2013-03-31 Vasco 0-3 Botafogo,2º Turno - 1ª Fase,
+2018,data (1 d),06/03/2018,Botafogo 1-0 Bangu,2018-03-07 Botafogo 1-0 Bangu,2ª Fase - 2º Turno - Taça Rio,
+2018,data (1 d),07/03/2018,Boavista 0-3 Flamengo,2018-03-08 Boavista-RJ 0-3 Flamengo,2ª Fase - 2º Turno - Taça Rio,
+2018,data (1 d),21/03/2018,Vasco da Gama 2-3 Botafogo,2018-03-22 Vasco 2-3 Botafogo,2ª Fase - Semifinal - Taça Rio,
+2018,data (1 d),28/03/2018,Flamengo 0-1 Botafogo,2018-03-29 Flamengo 0-1 Botafogo,3º Fase - Semfinal,
+2018,data (1 d),29/03/2018,Fluminense 2-3 Vasco da Gama,2018-03-30 Fluminense 2-3 Vasco,3º Fase - Semfinal,
+2019,placar,15/03/2019,Bangu 2-0 Portuguesa,2019-03-15 Bangu 3-0 Portuguesa-RJ ,2ª Fase - 2º Turno - Taça Rio,"[Anderson Lessa (2) 72p, 87]"
+2020,data (1 d),18/06/2020,Bangu 0-3 Flamengo,2020-06-19 Bangu 0-3 Flamengo,2ª Fase - 2º Turno - Taça Rio,
+2020,data (1 d),01/07/2020,Flamengo 2-0 Boavista,2020-07-02 Flamengo 2-0 Boavista-RJ,2ª Fase - 2º Turno - Taça Rio,
+2020,data (1 d),01/07/2020,Portuguesa 0-0 Botafogo,2020-07-02 Portuguesa-RJ 0-0 Botafogo,2ª Fase - 2º Turno - Taça Rio,
+2020,data (1 d),02/07/2020,Vasco da Gama 1-0 Madureira,2020-07-03 Vasco 1-0 Madureira,2ª Fase - 2º Turno - Taça Rio,
+2020,data (1 d),02/07/2020,Volta Redonda 2-1 Resende,2020-07-03 Volta Redonda 2-1 Resende,2ª Fase - 2º Turno - Taça Rio,
+2020,data (1 d),08/07/2020,Fluminense 1-1 Flamengo,2020-07-09 Fluminense 1-1 Flamengo,2ª Fase - 2º Turno - Final - Taça Rio,
+2020,data (1 d),15/07/2020,Flamengo 1-0 Fluminense,2020-07-16 Flamengo 1-0 Fluminense,3ª Fase - Final,
+2021,data (1 d),31/03/2021,Macaé 1-3 Nova Iguaçu,2021-03-30 Macaé 1-3 Nova Iguaçu,2ª Fase - Taça Guanabara,
+2021,data (1 d),15/04/2021,Flamengo 1-3 Vasco da Gama,2021-04-14 Flamengo 1-3 Vasco,2ª Fase - Taça Guanabara,
+2022,data (1 d),27/01/2022,Madureira 1-0 Resende,2022-01-26 Madureira 1-0 Resende,1º Turno - Taça Guanabara,

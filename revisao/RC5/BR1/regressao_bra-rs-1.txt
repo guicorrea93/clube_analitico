@@ -1,0 +1,232 @@
+# bra-rs-1: fd10782e x atual
+edições 107 -> 107; jogos 13393 -> 12626; linhas cf 1515 -> 1445
+clubes.csv: 136 -> 119; sumiram: ['14 de Julho/L', '15 de Novembro - D. Pedrito', 'Armour (Particulares)', 'Aurora-RS', 'BRASfL/FAR', 'Botafogo/FV', 'Botafogo/TM', 'Brasil - Júlio de Castilhos', 'Cruzeiro do Sul - Jaguarão', 'Dalban', 'Dínamo', 'Gen. Osório - Rio Grande', 'General Osório', 'Grêmio E. 7º RI - SM', 'Igrejinha', 'Italo-Brasileiro -', 'Juventude-gup', 'Oriental-RS', 'Osório(???) - D. Pedrito', 'Rio Branco - STV', 'Rio-Grandense', 'Rosário-RS', 'Santa Bárbara-RS', 'Santoangelense', 'SÃ\x81O PAULO-RS', 'Tabajara - Erechim', 'Tabajara Guaíba', 'Três Passos', 'Veranense']; novos: ['15 de Novembro (Dom Pedrito)', 'Armour', 'Brasil (Júlio de Castilhos)', 'Cruzeiro do Sul (Jaguarão)', 'General Osório (Jaguarão)', 'General Osório (Rio Grande)', 'Grêmio 7º RI (Santa Maria)', 'Italo-Brasileiro', 'Juventude (Guaporé)', 'Osório de Dom Pedrito', 'Rio Branco (Santa Vitória do Palmar)', 'Tabajara (Erechim)']
+1918: oficial ''->'não'
+1921: vice 'FC Riograndense'->'Riograndense' | cf_vice 'FC Riograndense'->'Riograndense' | jogos 7->6 | gols 18->13 | ncf 5->4 | clubes nos jogos -['FC Riograndense'] +[]
+1925: vazias 5->1 | clubes nos jogos -['Gen. Osório - Rio Grande'] +['General Osório (Rio Grande)']
+1926: gols 107->104 | clubes nos jogos -['Tabajara - Erechim'] +['Tabajara (Erechim)']
+1927: vazias 3->2 | clubes nos jogos -['15 de Novembro - D. Pedrito', 'Italo-Brasileiro -', 'SÃ\x81O PAULO-RS'] +['15 de Novembro (Dom Pedrito)', 'Italo-Brasileiro', 'São Paulo-RS']
+1928: gols 69->66 | vazias 1->0 | clubes nos jogos -['Brasil - Júlio de Castilhos', 'SÃ\x81O PAULO-RS'] +['Brasil (Júlio de Castilhos)', 'São Paulo-RS']
+1930: vazias 1->0 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1931: vazias 8->6 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1932: vazias 5->3 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1933: campeao 'SÃ\x81O PAULO-RS'->'São Paulo-RS' | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1934: clubes nos jogos -['Cruzeiro do Sul - Jaguarão', 'Grêmio E. 7º RI - SM'] +['Cruzeiro do Sul (Jaguarão)', 'Grêmio 7º RI (Santa Maria)']
+1935: vazias 15->3 | clubes nos jogos -['General Osório', 'Osório(???) - D. Pedrito', 'SÃ\x81O PAULO-RS'] +['General Osório (Jaguarão)', 'Osório de Dom Pedrito', 'São Paulo-RS']
+1936: terceiro 'Novo Hamburgo'->'FC Riograndense'
+1939: vazias 10->5 | clubes nos jogos -['Rio Branco - STV'] +['Rio Branco (Santa Vitória do Palmar)']
+1940: vazias 6->4
+1941: vazias 6->5
+1942: clubes nos jogos -['Armour (Particulares)'] +['Armour']
+1949: fora 1->0
+1950: vazias 6->3
+1960: ncf 6->5 | clubes nos jogos -['14 de Julho/L'] +[]
+1962: vazias 119->46
+1963: vazias 130->24
+1964: vazias 129->27
+1966: vazias 131->31
+1967: vazias 132->31
+1968: vazias 168->9 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1969: gols 489->486 | vazias 199->23 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1970: vazias 190->39
+1971: vazias 352->46 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1972: terceiro 'Caxias'->'Brasil de Pelotas' | vazias 200->21 | clubes nos jogos -['SÃ\x81O PAULO-RS'] +['São Paulo-RS']
+1973: terceiro 'Caxias'->'Inter de Santa Maria' | vazias 322->83 | fora 0->55
+1974: terceiro 'Caxias'->'Atlético-RS' | vazias 177->64 | clubes nos jogos -['Armour (Particulares)'] +['Armour']
+1975: clubes nos jogos -['Rio-Grandense', 'SÃ\x81O PAULO-RS'] +['FC Riograndense', 'São Paulo-RS']
+1976: vazias 13->2 | clubes nos jogos -['Armour (Particulares)', 'Juventude-gup'] +['Armour', 'Juventude (Guaporé)']
+1978: jogos 248->245 | gols 501->490 | vazias 42->8 | fora 1->0
+1979: vazias 37->3
+1980: terceiro 'Novo Hamburgo'->'Inter de Santa Maria' | jogos 270->269 | vazias 1->0
+1981: clubes nos jogos -['Armour (Particulares)'] +['Armour']
+1982: jogos 163->162 | gols 328->326 | vazias 1->0
+1986: vice 'Passo Fundo'->'Internacional' | cf_vice 'Passo Fundo'->'Internacional' | terceiro 'Internacional'->'Juventude' | jogos 487->194 | gols 983->425 | ncf 43->14 | vazias 1->0 | clubes nos jogos -['14 de Julho', 'Avenida', 'Botafogo-RS', 'Cruzeiro-RS', 'Dínamo', 'Elite', 'Estrela-RS', 'FC Riograndense', 'Farroupilha', 'Glória', 'Grêmio Santanense', 'Guarany de Bagé', 'Guarany-RS', 'Igrejinha', 'Lajeadense', 'Oriental-RS', 'Passo Fundo', 'Pradense', 'Pratense', 'Rio Grande', 'Rio-Grandense', 'Rosário-RS', 'Santa Bárbara-RS', 'Santoangelense', 'São Gabriel', 'São José-RS', 'São Luiz', 'Veranense', 'Ypiranga-RS'] +[]
+1987: terceiro 'Elite'->'Esportivo-RS' | jogos 696->237 | gols 1381->457 | ncf 52->14 | vazias 1->0 | clubes nos jogos -['14 de Julho', 'Aimoré', 'Aurora-RS', 'Avenida', 'Bagé', 'Botafogo/FV', 'Botafogo/TM', 'Brasil de Farroupilha', 'Cruzeiro-RS', 'Dalban', 'Dínamo', 'Elite', 'Encantado', 'Estrela-RS', 'Farroupilha', 'Gaúcho', 'Glória', 'Grêmio Santanense', 'Guarany de Bagé', 'Guarany-RS', 'Igrejinha', 'Oriental-RS', 'Pradense', 'Pratense', 'Rio Grande', 'Rio-Grandense', 'Rosário-RS', 'Santa Bárbara-RS', 'Santoangelense', 'São Gabriel', 'São José-RS', 'São Luiz', 'Tabajara Guaíba', 'Três Passos', 'Tupy', 'Uruguaiana', 'Veranense', 'Ypiranga-RS'] +[]
+1988: terceiro 'Caxias'->'Pelotas' | jogos 184->183 | vazias 58->17
+1989: jogos 190->189 | gols 394->392
+1990: jogos 198->197 | gols 406->404 | vazias 5->1
+1991: jogos 218->217 | gols 453->449 | vazias 1->0
+1992: vazias 1->0
+1993: vice 'Juventude'->'Internacional' | cf_vice 'Juventude'->'Internacional' | terceiro 'Pelotas'->'Juventude' | jogos 336->335 | gols 718->713
+1994: jogos 507->506 | ncf 24->23 | vazias 1->0 | clubes nos jogos -['BRASfL/FAR'] +[]
+1995: jogos 321->319 | gols 771->769 | vazias 112->47
+1996: vazias 100->18
+1997: terceiro 'Brasil de Pelotas'->'Veranópolis' | vazias 30->6 | fora 17->0
+2000: terceiro '15 de Novembro'->'Internacional'
+2001: terceiro 'Pelotas'->'Caxias'
+2002: terceiro 'São Gabriel'->'Juventude'
+2003: terceiro 'São Gabriel'->'Juventude'
+2008: terceiro 'Grêmio'->'Inter de Santa Maria'
+2013: vice 'Juventude'->'Lajeadense' | cf_vice 'Juventude'->'Lajeadense'
+2019: terceiro 'Caxias'->'São Luiz'
+2021: jogos 73->72 | gols 182->180 | vazias 1->0
+edições com mudança: 59
+
+## Varreduras no pacote atual
+contagem: {'data fora da temporada': 61, 'jogo repetido (mesmo dia, mesmos clubes) x2': 2, 'clube 2 jogos no mesmo dia': 103}
+data fora da temporada: 1959 1960-05-01 Grêmio 4-0 Cruzeiro (São Gabriel) [Fase única]
+data fora da temporada: 1959 1960-05-01 Farroupilha 1-0 Santa Cruz-RS [Fase única]
+data fora da temporada: 1959 1960-05-08 Cruzeiro (São Gabriel) 0-1 Farroupilha [Fase única]
+data fora da temporada: 1959 1960-05-08 Santa Cruz-RS 0-1 Grêmio [Fase única]
+data fora da temporada: 1959 1960-05-15 Santa Cruz-RS 3-2 Cruzeiro (São Gabriel) [Fase única]
+data fora da temporada: 1959 1960-05-15 Farroupilha 2-3 Grêmio [Fase única]
+data fora da temporada: 1973 1972-08-13 Gaúcho 2-1 Riograndense [Primeira fase]
+data fora da temporada: 1973 1972-08-13 Guarany de Bagé 0-0 Ypiranga-RS [Primeira fase]
+data fora da temporada: 1973 1972-08-13 Fluminense-RS 0-0 Novo Hamburgo [Primeira fase]
+data fora da temporada: 1973 1972-08-13 AE Santo Ângelo 0-0 Caxias [Primeira fase]
+data fora da temporada: 1973 1972-08-13 Esportivo-RS 1-1 Brasil de Pelotas [Primeira fase]
+data fora da temporada: 1973 1972-08-13 Aimoré 2-1 Cachoeira [Primeira fase]
+data fora da temporada: 1973 1972-08-20 Riograndense 3-0 Fluminense-RS [Primeira fase]
+data fora da temporada: 1973 1972-08-20 Avenida 0-2 Esportivo-RS [Primeira fase]
+data fora da temporada: 1973 1972-08-20 Caxias 2-1 Aimoré [Primeira fase]
+data fora da temporada: 1973 1972-08-23 Cruzeiro-RS 1-0 Santa Cruz-RS [Primeira fase]
+data fora da temporada: 1973 1972-08-23 Cachoeira 0-1 São José-RS [Primeira fase]
+data fora da temporada: 1973 1972-08-27 Santa Cruz-RS 1-0 Riograndense [Primeira fase]
+data fora da temporada: 1973 1972-08-27 Gaúcho 4-1 Novo Hamburgo [Primeira fase]
+data fora da temporada: 1973 1972-09-03 Ypiranga-RS 0-1 Fluminense-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-03 Novo Hamburgo 2-1 Santa Cruz-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-03 Guarany de Bagé 2-4 Gaúcho [Primeira fase]
+data fora da temporada: 1973 1972-09-07 Santa Cruz-RS 1-0 Guarany de Bagé [Primeira fase]
+data fora da temporada: 1973 1972-09-07 Novo Hamburgo 0-2 Cruzeiro-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-07 Pelotas 3-0 Fluminense-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-07 Riograndense 0-0 Ypiranga-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-07 Cachoeira 1-1 Bagé [Primeira fase]
+data fora da temporada: 1973 1972-09-07 São José-RS 0-2 Aimoré [Primeira fase]
+data fora da temporada: 1973 1972-09-07 AE Santo Ângelo 2-0 Avenida [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Ypiranga-RS 1-1 Cruzeiro-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Gaúcho 1-1 Pelotas [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Guarany de Bagé 1-1 Novo Hamburgo [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Fluminense-RS 3-1 Santa Cruz-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Brasil de Pelotas 2-0 Bagé [Primeira fase]
+data fora da temporada: 1973 1972-09-10 AE Santo Ângelo 2-0 São José-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Avenida 1-3 Caxias [Primeira fase]
+data fora da temporada: 1973 1972-09-10 Esportivo-RS 4-1 Cachoeira [Primeira fase]
+data fora da temporada: 1973 1972-09-13 Ypiranga-RS 1-2 Gaúcho [Primeira fase]
+data fora da temporada: 1973 1972-09-13 Pelotas 1-0 Cruzeiro-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-13 São José-RS 1-0 Bagé [Primeira fase]
+data fora da temporada: 1973 1972-09-16 Santa Cruz-RS 2-1 Gaúcho [Primeira fase]
+data fora da temporada: 1973 1972-09-16 Cruzeiro-RS 0-0 Fluminense-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-16 São José-RS 0-1 Esportivo-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-17 Pelotas 1-1 Guarany de Bagé [Primeira fase]
+data fora da temporada: 1973 1972-09-17 Riograndense 1-2 Novo Hamburgo [Primeira fase]
+data fora da temporada: 1973 1972-09-17 Bagé 2-1 Aimoré [Primeira fase]
+data fora da temporada: 1973 1972-09-17 Caxias 2-0 Cachoeira [Primeira fase]
+data fora da temporada: 1973 1972-09-20 Guarany de Bagé 1-1 Cruzeiro-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-20 AE Santo Ângelo 2-0 Cachoeira [Primeira fase]
+data fora da temporada: 1973 1972-09-20 Aimoré 2-0 Avenida [Primeira fase]
+data fora da temporada: 1973 1972-09-20 São José-RS 0-2 Brasil de Pelotas [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Ypiranga-RS 1-0 Santa Cruz-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Cruzeiro-RS 1-1 Gaúcho [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Riograndense 1-2 Pelotas [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Fluminense-RS 2-0 Guarany de Bagé [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Cachoeira 0-0 Avenida [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Bagé 0-1 AE Santo Ângelo [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Caxias 0-0 São José-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-24 Aimoré 3-1 Esportivo-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-27 Avenida 1-1 São José-RS [Primeira fase]
+data fora da temporada: 1973 1972-09-30 Novo Hamburgo 1-0 Pelotas [Primeira fase]
+jogo repetido (mesmo dia, mesmos clubes) x2: 1978 1978-11-19 Esportivo-RS x Internacional
+jogo repetido (mesmo dia, mesmos clubes) x2: 1995 1995-07-08 Brasil de Farroupilha x Grêmio
+clube 2 jogos no mesmo dia: 1927 1927-08-14 Gaúcho: Gaúcho 7-1 Italo-Brasileiro; Gaúcho 3-1 Guarani de Alegrete
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Grêmio Ijuhyense: Grêmio Ijuhyense 4-3 Grêmio Santoangelense; Grêmio Ijuhyense 1-4 Arranca
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Arranca: Grêmio Ijuhyense 1-4 Arranca; Gaúcho 4-2 Arranca
+clube 2 jogos no mesmo dia: 1953 1953-11-01 Guarany de Bagé: Brasil de Pelotas 6-1 Guarany de Bagé; Guarany de Bagé 2-1 Uruguaiana
+clube 2 jogos no mesmo dia: 1977 1977-05-01 São Paulo-RS: São Paulo-RS 0-2 Inter de Santa Maria; São Luiz 1-1 São Paulo-RS
+clube 2 jogos no mesmo dia: 1977 1977-05-01 14 de Julho: Atlético-RS 1-0 14 de Julho; 14 de Julho 1-0 Cachoeira
+clube 2 jogos no mesmo dia: 1977 1977-05-04 São Luiz: São Luiz 1-0 Atlético-RS; Bagé 1-0 São Luiz
+clube 2 jogos no mesmo dia: 1977 1977-05-04 Cachoeira: Cachoeira 0-1 Inter de Santa Maria; São Paulo-RS 1-0 Cachoeira
+clube 2 jogos no mesmo dia: 1977 1977-08-25 Santa Cruz-RS: Cruzeiro-RS 1-1 Santa Cruz-RS; Internacional 1-1 Santa Cruz-RS
+clube 2 jogos no mesmo dia: 1979 1979-03-07 Estrela-RS: Estrela-RS 0-0 14 de Julho-PF; Estrela-RS 0-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-03-10 São Paulo-RS: 14 de Julho-PF 2-0 São Paulo-RS; 14 de Julho 2-0 São Paulo-RS
+clube 2 jogos no mesmo dia: 1979 1979-03-14 Avenida: Avenida 1-2 14 de Julho-PF; Avenida 1-2 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-03-21 Guarany de Bagé: Guarany de Bagé 2-1 14 de Julho-PF; Guarany de Bagé 2-1 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-03-25 Internacional: 14 de Julho-PF 0-0 Internacional; 14 de Julho 0-0 Internacional
+clube 2 jogos no mesmo dia: 1979 1979-04-01 Juventude: Juventude 1-0 14 de Julho-PF; Juventude 1-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-04-01 Novo Hamburgo: Novo Hamburgo 1-0 Farroupilha; Novo Hamburgo 1-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-04-01 14 de Julho: Juventude 1-0 14 de Julho; Novo Hamburgo 1-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-04-08 Pelotas: 14 de Julho-PF 0-1 Pelotas; 14 de Julho 0-1 Pelotas
+clube 2 jogos no mesmo dia: 1979 1979-04-12 Bagé: 14 de Julho-PF 5-0 Bagé; 14 de Julho 5-0 Bagé
+clube 2 jogos no mesmo dia: 1979 1979-04-15 Riograndense: Riograndense 0-2 14 de Julho-PF; Riograndense 0-2 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-04-18 Farroupilha: 14 de Julho-PF 2-0 Farroupilha; 14 de Julho 2-0 Farroupilha
+clube 2 jogos no mesmo dia: 1979 1979-04-22 Gaúcho: Gaúcho 1-1 14 de Julho-PF; Gaúcho 1-1 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-04-25 Grêmio: Grêmio 1-0 14 de Julho-PF; Grêmio 1-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-04-28 Brasil de Pelotas: 14 de Julho-PF 1-0 Brasil de Pelotas; 14 de Julho 1-0 Brasil de Pelotas
+clube 2 jogos no mesmo dia: 1979 1979-05-02 Caxias: 14 de Julho-PF 2-0 Caxias; 14 de Julho 2-0 Caxias
+clube 2 jogos no mesmo dia: 1979 1979-05-12 SE São Borja: 14 de Julho-PF 2-1 SE São Borja; 14 de Julho 2-1 SE São Borja
+clube 2 jogos no mesmo dia: 1979 1979-05-16 Guarany de Bagé: 14 de Julho-PF 1-0 Guarany de Bagé; 14 de Julho 1-0 Guarany de Bagé
+clube 2 jogos no mesmo dia: 1979 1979-05-19 Estrela-RS: 14 de Julho-PF 0-2 Estrela-RS; 14 de Julho 0-2 Estrela-RS
+clube 2 jogos no mesmo dia: 1979 1979-05-23 São Paulo-RS: São Paulo-RS 3-1 14 de Julho-PF; São Paulo-RS 3-1 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-05-27 Avenida: 14 de Julho-PF 3-1 Avenida; 14 de Julho 3-1 Avenida
+clube 2 jogos no mesmo dia: 1979 1979-06-03 Novo Hamburgo: 14 de Julho-PF 2-0 Novo Hamburgo; 14 de Julho 2-0 Novo Hamburgo
+clube 2 jogos no mesmo dia: 1979 1979-06-06 SE São Borja: SE São Borja 1-1 14 de Julho-PF; SE São Borja 1-1 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-06-10 Esportivo-RS: Esportivo-RS 1-0 14 de Julho-PF; Esportivo-RS 1-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-06-13 Juventude: 14 de Julho-PF 1-1 Juventude; 14 de Julho 1-1 Juventude
+clube 2 jogos no mesmo dia: 1979 1979-06-17 Caxias: Caxias 0-0 14 de Julho-PF; Caxias 0-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-06-20 Brasil de Pelotas: Brasil de Pelotas 1-2 14 de Julho-PF; Brasil de Pelotas 1-2 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-06-24 Gaúcho: Gaúcho 2-0 14 de Julho-PF; Gaúcho 2-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-06-28 Cachoeira: 14 de Julho-PF 3-1 Cachoeira; 14 de Julho 3-1 Cachoeira
+clube 2 jogos no mesmo dia: 1979 1979-07-01 Farroupilha: Farroupilha 2-1 14 de Julho-PF; Farroupilha 2-1 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-07-04 Riograndense: 14 de Julho-PF 2-0 Riograndense; 14 de Julho 2-0 Riograndense
+clube 2 jogos no mesmo dia: 1979 1979-07-11 Pelotas: Pelotas 2-2 14 de Julho-PF; Pelotas 2-2 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-07-15 Internacional: Internacional 3-0 14 de Julho-PF; Internacional 3-0 14 de Julho
+clube 2 jogos no mesmo dia: 1979 1979-07-18 Grêmio: 14 de Julho-PF 0-0 Grêmio; 14 de Julho 0-0 Grêmio
+clube 2 jogos no mesmo dia: 1979 1979-07-22 Bagé: Bagé 0-0 14 de Julho-PF; Bagé 0-0 14 de Julho
+clube 2 jogos no mesmo dia: 1980 1980-07-16 Juventude: Juventude 0-1 Grêmio; Brasil de Pelotas 0-0 Juventude
+clube 2 jogos no mesmo dia: 1980 1980-07-16 Brasil de Pelotas: Inter de Santa Maria 0-0 Brasil de Pelotas; Brasil de Pelotas 0-0 Juventude
+clube 2 jogos no mesmo dia: 1980 1980-11-06 Novo Hamburgo: Novo Hamburgo 1-1 Juventude; Internacional 2-0 Novo Hamburgo
+clube 2 jogos no mesmo dia: 1980 1980-11-06 Juventude: Novo Hamburgo 1-1 Juventude; Juventude 1-1 Inter de Santa Maria
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Glória: Glória 0-1 Grêmio; Novo Hamburgo 2-0 Glória
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Grêmio: Glória 0-1 Grêmio; Grêmio 3-0 Esportivo-RS
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Caxias: Caxias 1-0 Lajeadense; Aimoré 0-1 Caxias
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Lajeadense: Caxias 1-0 Lajeadense; Pelotas 0-0 Lajeadense
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Passo Fundo: Passo Fundo 1-3 Pelotas; Ypiranga-RS 1-0 Passo Fundo; Passo Fundo 1-0 Juventude
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Pelotas: Passo Fundo 1-3 Pelotas; Pelotas 0-0 Lajeadense
+clube 2 jogos no mesmo dia: 1990 1990-02-19 Juventude: Juventude 1-1 Guarany-RS; Passo Fundo 1-0 Juventude
+clube 2 jogos no mesmo dia: 1990 1990-06-11 Santa Cruz-RS: Grêmio 3-1 Santa Cruz-RS; Santa Cruz-RS 0-0 Juventude
+clube 2 jogos no mesmo dia: 1990 1990-06-11 Juventude: Novo Hamburgo 1-2 Juventude; Santa Cruz-RS 0-0 Juventude
+clube 2 jogos no mesmo dia: 1991 1991-08-28 Ypiranga-RS: Ypiranga-RS 1-0 Novo Hamburgo; Taguá 1-1 Ypiranga-RS
+clube 2 jogos no mesmo dia: 1991 1991-08-28 Novo Hamburgo: Ypiranga-RS 1-0 Novo Hamburgo; Novo Hamburgo 0-0 Santa Cruz-RS
+clube 2 jogos no mesmo dia: 1993 1993-03-03 Guarany-RS: Guarany-RS 1-1 Lajeadense; Dínamo de Santa Rosa 2-3 Guarany-RS
+clube 2 jogos no mesmo dia: 1993 1993-03-28 Santa Cruz-RS: Santa Cruz-RS 2-2 Brasil de Pelotas; Santa Cruz-RS 1-1 Ypiranga-RS
+clube 2 jogos no mesmo dia: 1994 1994-09-11 Grêmio Santanense: Santa Cruz-RS 0-0 Grêmio Santanense; Grêmio Santanense 0-0 Internacional
+clube 2 jogos no mesmo dia: 1994 1994-11-12 Passo Fundo: Lajeadense 1-2 Passo Fundo; Passo Fundo 5-0 Veranópolis
+clube 2 jogos no mesmo dia: 1994 1994-12-06 Juventude: Juventude 4-1 GA Guarany; Juventude 1-0 Ypiranga-RS
+clube 2 jogos no mesmo dia: 1994 1994-12-11 Grêmio: Grêmio 0-0 Aimoré; Grêmio 4-3 Santa Cruz-RS; Grêmio 1-0 Brasil de Pelotas
+clube 2 jogos no mesmo dia: 1994 1994-12-16 Juventude: Internacional 0-1 Juventude; Glória 1-1 Juventude
+clube 2 jogos no mesmo dia: 1994 1994-12-17 Juventude: Juventude 2-2 Veranópolis; Juventude 5-1 Santa Cruz-RS
+clube 2 jogos no mesmo dia: 1995 1995-03-12 Ypiranga-RS: Ypiranga-RS 4-1 Pelotas; Grêmio 4-3 Ypiranga-RS
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Pelotas: Pelotas 0-2 Internacional; Pelotas 2-2 São Luiz
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Guarani V. Aires: Guarani V. Aires 1-0 Veranópolis; Grêmio Santanense 1-1 Guarani V. Aires
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Glória: Ypiranga-RS 2-2 Glória; Glória 0-1 Brasil de Farroupilha
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Caxias: Caxias 4-1 Brasil de Pelotas; Brasil de Farroupilha 3-1 Caxias
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Brasil de Pelotas: Caxias 4-1 Brasil de Pelotas; Juventude 3-2 Brasil de Pelotas
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Grêmio Santanense: Grêmio Santanense 1-1 Guarani V. Aires; São Luiz 2-0 Grêmio Santanense
+clube 2 jogos no mesmo dia: 1995 1995-03-15 São Luiz: São Luiz 2-0 Grêmio Santanense; Pelotas 2-2 São Luiz
+clube 2 jogos no mesmo dia: 1995 1995-03-15 Brasil de Farroupilha: Brasil de Farroupilha 3-1 Caxias; Glória 0-1 Brasil de Farroupilha
+clube 2 jogos no mesmo dia: 1995 1995-04-12 Pelotas: Glória 1-1 Pelotas; Santa Cruz-RS 2-2 Pelotas
+clube 2 jogos no mesmo dia: 1995 1995-06-18 Veranópolis: Veranópolis 1-1 Brasil de Farroupilha; Santa Cruz-RS 0-0 Veranópolis
+clube 2 jogos no mesmo dia: 1995 1995-06-18 Brasil de Farroupilha: Veranópolis 1-1 Brasil de Farroupilha; Ypiranga-RS 2-0 Brasil de Farroupilha; Grêmio Santanense 0-0 Brasil de Farroupilha
+clube 2 jogos no mesmo dia: 1997 1997-05-25 Pelotas: Grêmio 3-3 Pelotas; Pelotas 4-2 Santa Cruz-RS
+clube 2 jogos no mesmo dia: 1997 1997-05-25 Santa Cruz-RS: Santa Cruz-RS 1-4 Veranópolis; Pelotas 4-2 Santa Cruz-RS
+clube 2 jogos no mesmo dia: 1997 1997-04-20 Inter de Santa Maria: Inter de Santa Maria 0-1 Guarani V. Aires; Taquariense 2-2 Inter de Santa Maria
+clube 2 jogos no mesmo dia: 1997 1997-04-20 Guarani V. Aires: Inter de Santa Maria 0-1 Guarani V. Aires; Guarani V. Aires 5-1 Farroupilha
+clube 2 jogos no mesmo dia: 2003 2003-05-04 São Gabriel: São Gabriel 2-1 São Luiz; São José-RS 2-1 São Gabriel
+clube 2 jogos no mesmo dia: 2003 2003-05-04 São Luiz: São Gabriel 2-1 São Luiz; São Luiz 4-0 Palmeirense
+clube 2 jogos no mesmo dia: 2003 2003-05-04 Esportivo-RS: Esportivo-RS 3-3 Pelotas; Guarani V. Aires 2-1 Esportivo-RS
+clube 2 jogos no mesmo dia: 2003 2003-05-04 Pelotas: Esportivo-RS 3-3 Pelotas; Pelotas 1-3 Santo Ângelo
+clube 2 jogos no mesmo dia: 2003 2003-05-04 Passo Fundo: Passo Fundo 1-1 Glória; Santa Cruz-RS 3-0 Passo Fundo
+clube 2 jogos no mesmo dia: 2003 2003-05-04 Glória: Passo Fundo 1-1 Glória; Glória 2-1 15 de Novembro
+clube 2 jogos no mesmo dia: 2003 2003-05-04 Veranópolis: Veranópolis 3-1 15 de Novembro; Veranópolis 1-2 Grêmio São José
+clube 2 jogos no mesmo dia: 2003 2003-05-04 15 de Novembro: Veranópolis 3-1 15 de Novembro; Glória 2-1 15 de Novembro
+clube 2 jogos no mesmo dia: 2003 2003-05-04 São José-RS: São José-RS 2-2 Palmeirense; São José-RS 2-1 São Gabriel
+clube 2 jogos no mesmo dia: 2003 2003-05-04 Palmeirense: São José-RS 2-2 Palmeirense; São Luiz 4-0 Palmeirense
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Novo Hamburgo: Novo Hamburgo 1-2 Internacional; Novo Hamburgo 2-3 Glória
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Glória: Glória 4-0 Guarany de Bagé; Novo Hamburgo 2-3 Glória
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Juventude: Juventude 2-0 Veranópolis; Gaúcho 1-1 Juventude
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Canoas: Canoas 3-0 Gaúcho; Santa Cruz-RS 0-1 Canoas
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Gaúcho: Canoas 3-0 Gaúcho; Gaúcho 1-1 Juventude
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Esportivo-RS: Guarani V. Aires 1-1 Esportivo-RS; Esportivo-RS 3-1 São José-RS
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Grêmio São José: Grêmio São José 1-0 Caxias; Grêmio 4-1 Grêmio São José
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Caxias: Grêmio São José 1-0 Caxias; Caxias 2-3 Brasil de Pelotas
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Brasil de Pelotas: Brasil de Pelotas 0-4 15 de Novembro; Caxias 2-3 Brasil de Pelotas
+clube 2 jogos no mesmo dia: 2007 2007-03-04 15 de Novembro: Brasil de Pelotas 0-4 15 de Novembro; 15 de Novembro 2-0 São Luiz

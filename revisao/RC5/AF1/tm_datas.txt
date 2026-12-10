@@ -1,0 +1,438 @@
+egy-1 2000/01: tm 182; casados 152; placar igual 149; data igual 127; só o ANO diferente 0; outra data 25; sem data no pacote 0
+egy-1 2005/06: tm 182; casados 156; placar igual 156; data igual 155; só o ANO diferente 0; outra data 1; sem data no pacote 0
+egy-1 2010/11: tm 240; casados 240; placar igual 240; data igual 237; só o ANO diferente 0; outra data 3; sem data no pacote 0
+egy-1 2015/16: tm 306; casados 306; placar igual 304; data igual 303; só o ANO diferente 0; outra data 3; sem data no pacote 0
+egy-1 2019/20: tm 306; casados 272; placar igual 272; data igual 178; só o ANO diferente 91; outra data 3; sem data no pacote 0
+egy-1 2020/21: tm 306; casados 306; placar igual 304; data igual 303; só o ANO diferente 0; outra data 3; sem data no pacote 0
+egy-1 2023/24: tm 306; casados 272; placar igual 272; data igual 269; só o ANO diferente 0; outra data 3; sem data no pacote 0
+egy-1 2024/25: tm 153; casados 153; placar igual 153; data igual 153; só o ANO diferente 0; outra data 0; sem data no pacote 0
+tun-1 2000/01: tm 131; casados 131; placar igual 126; data igual 125; só o ANO diferente 3; outra data 3; sem data no pacote 0
+tun-1 2005/06: tm 182; casados 182; placar igual 181; data igual 181; só o ANO diferente 0; outra data 1; sem data no pacote 0
+tun-1 2010/11: tm 182; casados 182; placar igual 181; data igual 153; só o ANO diferente 21; outra data 8; sem data no pacote 0
+tun-1 2015/16: tm 240; casados 240; placar igual 236; data igual 240; só o ANO diferente 0; outra data 0; sem data no pacote 0
+tun-1 2019/20: tm 182; casados 156; placar igual 154; data igual 97; só o ANO diferente 54; outra data 5; sem data no pacote 0
+tun-1 2020/21: tm 182; casados 156; placar igual 155; data igual 154; só o ANO diferente 1; outra data 1; sem data no pacote 0
+tun-1 2024/25: tm 240; casados 210; placar igual 208; data igual 208; só o ANO diferente 0; outra data 2; sem data no pacote 0
+alg-1 2000/01: sem jogos no tm ou no pacote
+alg-1 2005/06: tm 240; casados 210; placar igual 185; data igual 178; só o ANO diferente 0; outra data 32; sem data no pacote 0
+alg-1 2010/11: tm 240; casados 210; placar igual 183; data igual 179; só o ANO diferente 0; outra data 31; sem data no pacote 0
+alg-1 2015/16: tm 240; casados 210; placar igual 184; data igual 179; só o ANO diferente 0; outra data 31; sem data no pacote 0
+alg-1 2019/20: tm 173; casados 149; placar igual 132; data igual 132; só o ANO diferente 0; outra data 17; sem data no pacote 0
+alg-1 2020/21: tm 380; casados 342; placar igual 304; data igual 303; só o ANO diferente 0; outra data 39; sem data no pacote 0
+alg-1 2024/25: tm 240; casados 210; placar igual 186; data igual 179; só o ANO diferente 0; outra data 31; sem data no pacote 0
+
+DETALHES (só ANO)
+egy-1 2019/20 ANO r18 Haras El-Hodoud x Al-Masry: tm 2020-09-14 | pacote 2019-09-14
+egy-1 2019/20 ANO r19 Al-Masry x Ismaily: tm 2020-10-09 | pacote 2019-10-09
+egy-1 2019/20 ANO r20 Al-Ittihad de Alexandria x Al-Masry: tm 2020-10-12 | pacote 2019-10-12
+egy-1 2019/20 ANO r24 El-Gaish x Aswan: tm 2020-09-02 | pacote 2019-09-02
+egy-1 2019/20 ANO r24 ENPPI x El-Gouna: tm 2020-09-02 | pacote 2019-09-02
+egy-1 2019/20 ANO r24 Smouha x El-Entag El-Harby: tm 2020-09-02 | pacote 2019-09-02
+egy-1 2019/20 ANO r24 Tanta x Al-Ittihad de Alexandria: tm 2020-09-03 | pacote 2019-09-03
+egy-1 2019/20 ANO r24 Al-Mokawloon Al-Arab x Al-Masry: tm 2020-09-03 | pacote 2019-09-03
+egy-1 2019/20 ANO r24 Pyramids x Zamalek: tm 2020-09-03 | pacote 2019-09-03
+egy-1 2019/20 ANO r24 Misr Lel Makkasa x Ismaily: tm 2020-09-04 | pacote 2019-09-04
+egy-1 2019/20 ANO r24 Al-Ahly x Wadi Degla: tm 2020-09-04 | pacote 2019-09-04
+egy-1 2019/20 ANO r25 Aswan x Smouha: tm 2020-09-05 | pacote 2019-09-05
+egy-1 2019/20 ANO r25 El-Entag El-Harby x Tanta: tm 2020-09-06 | pacote 2019-09-06
+egy-1 2019/20 ANO r25 El-Gouna x Pyramids: tm 2020-09-06 | pacote 2019-09-06
+egy-1 2019/20 ANO r25 Al-Masry x ENPPI: tm 2020-09-06 | pacote 2019-09-06
+egy-1 2019/20 ANO r25 Zamalek x El-Gaish: tm 2020-09-06 | pacote 2019-09-06
+egy-1 2019/20 ANO r25 Al-Ittihad de Alexandria x Misr Lel Makkasa: tm 2020-09-07 | pacote 2019-09-07
+egy-1 2019/20 ANO r25 Wadi Degla x Al-Mokawloon Al-Arab: tm 2020-09-07 | pacote 2019-09-07
+egy-1 2019/20 ANO r25 Haras El-Hodoud x Al-Ahly: tm 2020-09-07 | pacote 2019-09-07
+egy-1 2019/20 ANO r26 Pyramids x Al-Masry: tm 2020-09-10 | pacote 2019-09-10
+egy-1 2019/20 ANO r26 El-Entag El-Harby x Aswan: tm 2020-09-10 | pacote 2019-09-10
+egy-1 2019/20 ANO r26 Al-Mokawloon Al-Arab x Haras El-Hodoud: tm 2020-09-10 | pacote 2019-09-10
+egy-1 2019/20 ANO r26 Smouha x Zamalek: tm 2020-09-10 | pacote 2019-09-10
+egy-1 2019/20 ANO r26 Tanta x Misr Lel Makkasa: tm 2020-09-11 | pacote 2019-09-11
+egy-1 2019/20 ANO r26 El-Gaish x El-Gouna: tm 2020-09-11 | pacote 2019-09-11
+egy-1 2019/20 ANO r26 Al-Ahly x Ismaily: tm 2020-09-11 | pacote 2019-09-11
+egy-1 2019/20 ANO r26 ENPPI x Wadi Degla: tm 2020-09-12 | pacote 2019-09-12
+egy-1 2019/20 ANO r27 Zamalek x El-Entag El-Harby: tm 2020-09-13 | pacote 2019-09-13
+egy-1 2019/20 ANO r27 Aswan x Tanta: tm 2020-09-14 | pacote 2019-09-14
+egy-1 2019/20 ANO r27 Al-Ittihad de Alexandria x Al-Ahly: tm 2020-09-14 | pacote 2019-09-14
+egy-1 2019/20 ANO r27 Ismaily x Al-Mokawloon Al-Arab: tm 2020-09-15 | pacote 2019-09-15
+egy-1 2019/20 ANO r27 El-Gouna x Smouha: tm 2020-09-16 | pacote 2019-09-16
+egy-1 2019/20 ANO r27 Wadi Degla x Pyramids: tm 2020-09-16 | pacote 2019-09-16
+egy-1 2019/20 ANO r27 Al-Masry x El-Gaish: tm 2020-09-17 | pacote 2019-09-17
+egy-1 2019/20 ANO r27 Haras El-Hodoud x ENPPI: tm 2020-09-18 | pacote 2019-09-18
+egy-1 2019/20 ANO r28 Aswan x Zamalek: tm 2020-09-18 | pacote 2019-09-18
+egy-1 2019/20 ANO r28 Al-Ahly x Misr Lel Makkasa: tm 2020-09-19 | pacote 2019-09-19
+egy-1 2019/20 ANO r28 El-Entag El-Harby x El-Gouna: tm 2020-09-20 | pacote 2019-09-20
+egy-1 2019/20 ANO r28 Al-Mokawloon Al-Arab x Al-Ittihad de Alexandria: tm 2020-09-20 | pacote 2019-09-20
+egy-1 2019/20 ANO r28 ENPPI x Ismaily: tm 2020-09-21 | pacote 2019-09-21
+egy-1 2019/20 ANO r28 Smouha x Al-Masry: tm 2020-09-21 | pacote 2019-09-21
+egy-1 2019/20 ANO r28 El-Gaish x Wadi Degla: tm 2020-09-21 | pacote 2019-09-21
+egy-1 2019/20 ANO r28 Pyramids x Haras El-Hodoud: tm 2020-09-21 | pacote 2019-09-21
+egy-1 2019/20 ANO r29 Zamalek x Tanta: tm 2020-09-22 | pacote 2019-09-22
+egy-1 2019/20 ANO r29 Wadi Degla x Smouha: tm 2020-09-24 | pacote 2019-09-24
+egy-1 2019/20 ANO r29 Al-Masry x El-Entag El-Harby: tm 2020-09-24 | pacote 2019-09-24
+egy-1 2019/20 ANO r29 El-Gouna x Aswan: tm 2020-09-24 | pacote 2019-09-24
+egy-1 2019/20 ANO r29 Ismaily x Pyramids: tm 2020-09-24 | pacote 2019-09-24
+egy-1 2019/20 ANO r29 Haras El-Hodoud x El-Gaish: tm 2020-09-25 | pacote 2019-09-25
+egy-1 2019/20 ANO r29 Misr Lel Makkasa x Al-Mokawloon Al-Arab: tm 2020-09-25 | pacote 2019-09-25
+egy-1 2019/20 ANO r29 Al-Ittihad de Alexandria x ENPPI: tm 2020-09-25 | pacote 2019-09-25
+egy-1 2019/20 ANO r30 Tanta x Al-Ahly: tm 2020-09-26 | pacote 2019-09-26
+egy-1 2019/20 ANO r30 Zamalek x El-Gouna: tm 2020-09-27 | pacote 2019-09-27
+egy-1 2019/20 ANO r30 Smouha x Haras El-Hodoud: tm 2020-09-28 | pacote 2019-09-28
+egy-1 2019/20 ANO r30 El-Gaish x Ismaily: tm 2020-09-28 | pacote 2019-09-28
+egy-1 2019/20 ANO r30 El-Entag El-Harby x Wadi Degla: tm 2020-09-28 | pacote 2019-09-28
+egy-1 2019/20 ANO r30 Aswan x Al-Masry: tm 2020-09-28 | pacote 2019-09-28
+egy-1 2019/20 ANO r30 ENPPI x Misr Lel Makkasa: tm 2020-09-29 | pacote 2019-09-29
+egy-1 2019/20 ANO r30 Pyramids x Al-Ittihad de Alexandria: tm 2020-09-29 | pacote 2019-09-29
+egy-1 2019/20 ANO r31 El-Gouna x Tanta: tm 2020-10-01 | pacote 2019-10-01
+egy-1 2019/20 ANO r31 Al-Masry x Zamalek: tm 2020-10-01 | pacote 2019-10-01
+egy-1 2019/20 ANO r31 Haras El-Hodoud x El-Entag El-Harby: tm 2020-10-02 | pacote 2019-10-02
+egy-1 2019/20 ANO r31 Ismaily x Smouha: tm 2020-10-02 | pacote 2019-10-02
+egy-1 2019/20 ANO r31 Wadi Degla x Aswan: tm 2020-10-03 | pacote 2019-10-03
+egy-1 2019/20 ANO r31 Misr Lel Makkasa x Pyramids: tm 2020-10-03 | pacote 2019-10-03
+egy-1 2019/20 ANO r31 Al-Ittihad de Alexandria x El-Gaish: tm 2020-10-04 | pacote 2019-10-04
+egy-1 2019/20 ANO r31 Al-Ahly x Al-Mokawloon Al-Arab: tm 2020-10-04 | pacote 2019-10-04
+egy-1 2019/20 ANO r32 El-Gouna x Al-Masry: tm 2020-10-05 | pacote 2019-10-05
+egy-1 2019/20 ANO r32 El-Entag El-Harby x Ismaily: tm 2020-10-06 | pacote 2019-10-06
+egy-1 2019/20 ANO r32 ENPPI x Al-Ahly: tm 2020-10-07 | pacote 2019-10-07
+egy-1 2019/20 ANO r32 Aswan x Haras El-Hodoud: tm 2020-10-08 | pacote 2019-10-08
+egy-1 2019/20 ANO r32 Zamalek x Wadi Degla: tm 2020-10-08 | pacote 2019-10-08
+egy-1 2019/20 ANO r32 Tanta x Al-Mokawloon Al-Arab: tm 2020-10-09 | pacote 2019-10-09
+egy-1 2019/20 ANO r32 Smouha x Al-Ittihad de Alexandria: tm 2020-10-09 | pacote 2019-10-09
+egy-1 2019/20 ANO r32 El-Gaish x Misr Lel Makkasa: tm 2020-10-10 | pacote 2019-10-10
+egy-1 2019/20 ANO r33 Al-Ahly x Pyramids: tm 2020-10-11 | pacote 2019-10-11
+egy-1 2019/20 ANO r33 Haras El-Hodoud x Zamalek: tm 2020-10-12 | pacote 2019-10-12
+egy-1 2019/20 ANO r33 Wadi Degla x El-Gouna: tm 2020-10-14 | pacote 2019-10-14
+egy-1 2019/20 ANO r33 Ismaily x Aswan: tm 2020-10-15 | pacote 2019-10-15
+egy-1 2019/20 ANO r33 Al-Mokawloon Al-Arab x ENPPI: tm 2020-10-15 | pacote 2019-10-15
+egy-1 2019/20 ANO r33 Misr Lel Makkasa x Smouha: tm 2020-10-16 | pacote 2019-10-16
+egy-1 2019/20 ANO r33 Al-Ittihad de Alexandria x El-Entag El-Harby: tm 2020-10-17 | pacote 2019-10-17
+egy-1 2019/20 ANO r33 Tanta x Al-Masry: tm 2020-10-18 | pacote 2019-10-18
+egy-1 2019/20 ANO r34 Zamalek x Ismaily: tm 2020-10-26 | pacote 2019-10-26
+egy-1 2019/20 ANO r34 Aswan x Al-Ittihad de Alexandria: tm 2020-10-29 | pacote 2019-10-29
+egy-1 2019/20 ANO r34 El-Entag El-Harby x Misr Lel Makkasa: tm 2020-10-29 | pacote 2019-10-29
+egy-1 2019/20 ANO r34 ENPPI x Tanta: tm 2020-10-30 | pacote 2019-10-30
+egy-1 2019/20 ANO r34 El-Gouna x Haras El-Hodoud: tm 2020-10-30 | pacote 2019-10-30
+egy-1 2019/20 ANO r34 Al-Masry x Wadi Degla: tm 2020-10-30 | pacote 2019-10-30
+egy-1 2019/20 ANO r34 Pyramids x Al-Mokawloon Al-Arab: tm 2020-10-31 | pacote 2019-10-31
+egy-1 2019/20 ANO r34 El-Gaish x Al-Ahly: tm 2020-10-31 | pacote 2019-10-31
+tun-1 2000/01 ANO r12 Espérance de Tunis x CS Hammam-Lif: tm 2000-01-06 | pacote 2001-01-06
+tun-1 2000/01 ANO r12 CA Bizertin x Olympique Béja: tm 2000-01-06 | pacote 2001-01-06
+tun-1 2000/01 ANO r12 ES Zarzis x US Monastir: tm 2000-01-06 | pacote 2001-01-06
+tun-1 2010/11 ANO r24 CA Bizertin x CS Hammam-Lif: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r24 Stade Tunisien x Club Africain: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r24 ES Hammam-Sousse x AS Marsa: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r24 EGS Gafsa x Olympique Béja: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r24 Espérance de Tunis x AS Gabès: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r24 ES Zarzis x Étoile du Sahel: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r24 CS Sfaxien x JS Kairouan: tm 2011-07-03 | pacote 2010-07-03
+tun-1 2010/11 ANO r25 Étoile du Sahel x Stade Tunisien: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r25 Olympique Béja x ES Hammam-Sousse: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r25 AS Gabès x CA Bizertin: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r25 JS Kairouan x ES Zarzis: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r25 Club Africain x EGS Gafsa: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r25 AS Marsa x Espérance de Tunis: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r25 CS Hammam-Lif x CS Sfaxien: tm 2011-07-06 | pacote 2010-07-06
+tun-1 2010/11 ANO r26 Espérance de Tunis x CS Hammam-Lif: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2010/11 ANO r26 Stade Tunisien x Olympique Béja: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2010/11 ANO r26 CS Sfaxien x Étoile du Sahel: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2010/11 ANO r26 ES Hammam-Sousse x AS Gabès: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2010/11 ANO r26 CA Bizertin x JS Kairouan: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2010/11 ANO r26 ES Zarzis x Club Africain: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2010/11 ANO r26 EGS Gafsa x AS Marsa: tm 2011-07-10 | pacote 2010-07-10
+tun-1 2019/20 ANO r18 Stade Tunisien x JS Kairouan: tm 2020-08-08 | pacote 2019-08-08
+tun-1 2019/20 ANO r18 CS Chebba x US Monastir: tm 2020-08-08 | pacote 2019-08-08
+tun-1 2019/20 ANO r18 US Ben Guerdane x Espérance de Tunis: tm 2020-08-08 | pacote 2019-08-08
+tun-1 2019/20 ANO r18 CS Sfaxien x CA Bizertin: tm 2020-08-09 | pacote 2019-08-09
+tun-1 2019/20 ANO r18 Étoile du Sahel x US Tataouine: tm 2020-08-09 | pacote 2019-08-09
+tun-1 2019/20 ANO r18 Club Africain x ES Métlaoui: tm 2020-08-09 | pacote 2019-08-09
+tun-1 2019/20 ANO r19 US Monastir x CS Hammam-Lif: tm 2020-08-11 | pacote 2019-08-11
+tun-1 2019/20 ANO r19 JS Kairouan x Club Africain: tm 2020-08-12 | pacote 2019-08-12
+tun-1 2019/20 ANO r19 ES Métlaoui x CS Chebba: tm 2020-08-12 | pacote 2019-08-12
+tun-1 2019/20 ANO r19 CA Bizertin x Étoile du Sahel: tm 2020-08-12 | pacote 2019-08-12
+tun-1 2019/20 ANO r19 US Tataouine x Stade Tunisien: tm 2020-08-12 | pacote 2019-08-12
+tun-1 2019/20 ANO r19 Espérance de Tunis x CS Sfaxien: tm 2020-08-12 | pacote 2019-08-12
+tun-1 2019/20 ANO r20 CS Hammam-Lif x US Ben Guerdane: tm 2020-08-15 | pacote 2019-08-15
+tun-1 2019/20 ANO r20 Étoile du Sahel x Espérance de Tunis: tm 2020-08-15 | pacote 2019-08-15
+tun-1 2019/20 ANO r20 Stade Tunisien x CA Bizertin: tm 2020-08-16 | pacote 2019-08-16
+tun-1 2019/20 ANO r20 CS Chebba x JS Kairouan: tm 2020-08-16 | pacote 2019-08-16
+tun-1 2019/20 ANO r20 Club Africain x US Tataouine: tm 2020-08-16 | pacote 2019-08-16
+tun-1 2019/20 ANO r20 US Monastir x ES Métlaoui: tm 2020-08-16 | pacote 2019-08-16
+tun-1 2019/20 ANO r21 US Ben Guerdane x CS Sfaxien: tm 2020-08-22 | pacote 2019-08-22
+tun-1 2019/20 ANO r21 ES Métlaoui x CS Hammam-Lif: tm 2020-08-22 | pacote 2019-08-22
+tun-1 2019/20 ANO r21 CA Bizertin x Club Africain: tm 2020-08-22 | pacote 2019-08-22
+tun-1 2019/20 ANO r21 Espérance de Tunis x Stade Tunisien: tm 2020-08-22 | pacote 2019-08-22
+tun-1 2019/20 ANO r21 JS Kairouan x US Monastir: tm 2020-08-23 | pacote 2019-08-23
+tun-1 2019/20 ANO r21 US Tataouine x CS Chebba: tm 2020-08-23 | pacote 2019-08-23
+tun-1 2019/20 ANO r22 CS Hammam-Lif x CS Sfaxien: tm 2020-08-25 | pacote 2019-08-25
+tun-1 2019/20 ANO r22 Étoile du Sahel x US Ben Guerdane: tm 2020-08-25 | pacote 2019-08-25
+tun-1 2019/20 ANO r22 US Monastir x US Tataouine: tm 2020-08-26 | pacote 2019-08-26
+tun-1 2019/20 ANO r22 CS Chebba x CA Bizertin: tm 2020-08-26 | pacote 2019-08-26
+tun-1 2019/20 ANO r22 ES Métlaoui x JS Kairouan: tm 2020-08-26 | pacote 2019-08-26
+tun-1 2019/20 ANO r22 Club Africain x Espérance de Tunis: tm 2020-08-26 | pacote 2019-08-26
+tun-1 2019/20 ANO r23 US Tataouine x ES Métlaoui: tm 2020-08-29 | pacote 2019-08-29
+tun-1 2019/20 ANO r23 JS Kairouan x CS Hammam-Lif: tm 2020-08-29 | pacote 2019-08-29
+tun-1 2019/20 ANO r23 CA Bizertin x US Monastir: tm 2020-08-29 | pacote 2019-08-29
+tun-1 2019/20 ANO r23 US Ben Guerdane x Stade Tunisien: tm 2020-08-30 | pacote 2019-08-30
+tun-1 2019/20 ANO r23 Espérance de Tunis x CS Chebba: tm 2020-08-30 | pacote 2019-08-30
+tun-1 2019/20 ANO r23 CS Sfaxien x Étoile du Sahel: tm 2020-08-30 | pacote 2019-08-30
+tun-1 2019/20 ANO r24 ES Métlaoui x CA Bizertin: tm 2020-09-05 | pacote 2019-09-05
+tun-1 2019/20 ANO r24 Club Africain x US Ben Guerdane: tm 2020-09-05 | pacote 2019-09-05
+tun-1 2019/20 ANO r24 JS Kairouan x US Tataouine: tm 2020-09-05 | pacote 2019-09-05
+tun-1 2019/20 ANO r24 CS Hammam-Lif x Étoile du Sahel: tm 2020-09-05 | pacote 2019-09-05
+tun-1 2019/20 ANO r24 Stade Tunisien x CS Sfaxien: tm 2020-09-06 | pacote 2019-09-06
+tun-1 2019/20 ANO r24 US Monastir x Espérance de Tunis: tm 2020-09-07 | pacote 2019-09-07
+tun-1 2019/20 ANO r25 US Tataouine x CS Hammam-Lif: tm 2020-09-10 | pacote 2019-09-10
+tun-1 2019/20 ANO r25 US Ben Guerdane x CS Chebba: tm 2020-09-10 | pacote 2019-09-10
+tun-1 2019/20 ANO r25 CA Bizertin x JS Kairouan: tm 2020-09-10 | pacote 2019-09-10
+tun-1 2019/20 ANO r25 Étoile du Sahel x Stade Tunisien: tm 2020-09-10 | pacote 2019-09-10
+tun-1 2019/20 ANO r25 CS Sfaxien x Club Africain: tm 2020-09-10 | pacote 2019-09-10
+tun-1 2019/20 ANO r25 Espérance de Tunis x ES Métlaoui: tm 2020-09-10 | pacote 2019-09-10
+tun-1 2019/20 ANO r26 US Tataouine x CA Bizertin: tm 2020-09-13 | pacote 2019-09-13
+tun-1 2019/20 ANO r26 CS Hammam-Lif x Stade Tunisien: tm 2020-09-13 | pacote 2019-09-13
+tun-1 2019/20 ANO r26 CS Chebba x CS Sfaxien: tm 2020-09-13 | pacote 2019-09-13
+tun-1 2019/20 ANO r26 JS Kairouan x Espérance de Tunis: tm 2020-09-13 | pacote 2019-09-13
+tun-1 2019/20 ANO r26 US Monastir x US Ben Guerdane: tm 2020-09-13 | pacote 2019-09-13
+tun-1 2019/20 ANO r26 Club Africain x Étoile du Sahel: tm 2020-09-13 | pacote 2019-09-13
+tun-1 2020/21 ANO r4 Olympique Béja x CS Sfaxien: tm 2020-02-16 | pacote 2021-02-16
+
+DETALHES (outra data)
+egy-1 2000/01 DATA r3 Ghazl El-Mahalla x Al-Ahly: tm 2000-09-27 | pacote 2000-09-28
+egy-1 2000/01 DATA r3 Tersana x Ismaily: tm 2000-09-27 | pacote 2000-09-28
+egy-1 2000/01 DATA r3 El-Qanah x El-Mansoura: tm 2000-09-27 | pacote 2000-09-28
+egy-1 2000/01 DATA r3 El-Koroum x Al-Mokawloon Al-Arab: tm 2000-09-27 | pacote 2000-09-28
+egy-1 2000/01 DATA r6 Al-Mokawloon Al-Arab x Sohag: tm 2000-10-28 | pacote 2000-10-30
+egy-1 2000/01 DATA r9 El-Mansoura x Al-Masry: tm 2000-11-17 | pacote 2000-11-18
+egy-1 2000/01 DATA r9 Sohag x El-Koroum: tm 2000-11-17 | pacote 2000-11-18
+egy-1 2000/01 DATA r9 Dina Farms x Ghazl El-Mahalla: tm 2000-11-17 | pacote 2000-11-18
+egy-1 2000/01 DATA r9 Ismaily x El-Qanah: tm 2000-11-21 | pacote 2000-11-18
+egy-1 2000/01 DATA r11 Ismaily x Al-Ittihad de Alexandria: tm 2000-12-11 | pacote 2000-12-04
+egy-1 2000/01 DATA r12 Zamalek x Al-Ittihad de Alexandria: tm 2000-12-04 | pacote 2000-12-07
+egy-1 2000/01 DATA r1 Al-Mokawloon Al-Arab x El-Qanah: tm 2000-12-24 | pacote 2000-09-15
+egy-1 2000/01 DATA r16 Al-Ahly x Ghazl El-Mahalla: tm 2001-02-01 | pacote 2001-01-18
+egy-1 2000/01 DATA r16 Ismaily x Tersana: tm 2001-02-01 | pacote 2001-01-18
+egy-1 2000/01 DATA r16 El-Mansoura x El-Qanah: tm 2001-02-01 | pacote 2001-01-18
+egy-1 2000/01 DATA r16 Al-Mokawloon Al-Arab x El-Koroum: tm 2001-02-01 | pacote 2001-01-18
+egy-1 2000/01 DATA r3 Al-Ittihad de Alexandria x Sohag: tm 2001-02-01 | pacote 2000-09-28
+egy-1 2000/01 DATA r3 Al-Masry x Dina Farms: tm 2001-02-01 | pacote 2000-09-28
+egy-1 2000/01 DATA r20 El-Koroum x Tersana: tm 2001-02-18 | pacote 2001-02-19
+egy-1 2000/01 DATA r20 Al-Ittihad de Alexandria x Al-Masry: tm 2001-02-19 | pacote 2001-02-18
+egy-1 2000/01 DATA r9 Zamalek x Al-Mokawloon Al-Arab: tm 2001-03-16 | pacote 2000-12-30
+egy-1 2000/01 DATA r23 Al-Mokawloon Al-Arab x Al-Ittihad de Alexandria: tm 2001-04-08 | pacote 2001-04-09
+egy-1 2000/01 DATA r23 Sohag x Tersana: tm 2001-04-08 | pacote 2001-04-09
+egy-1 2000/01 DATA r23 El-Qanah x Ghazl El-Mahalla: tm 2001-04-08 | pacote 2001-04-09
+egy-1 2000/01 DATA r25 El-Qanah x Tersana: tm 2001-04-29 | pacote 2001-04-30
+egy-1 2005/06 DATA r12 Haras El-Hodoud x Al-Ahly: tm 2005-12-13 | pacote 2006-03-13
+egy-1 2010/11 DATA r2 Al-Mokawloon Al-Arab x El-Entag El-Harby: tm 2010-08-14 | pacote 2010-08-15
+egy-1 2010/11 DATA r9 Petrojet x Al-Ahly: tm 2010-10-27 | pacote 2010-10-30
+egy-1 2010/11 DATA r20 El-Gouna x Zamalek: tm 2011-05-10 | pacote 2011-05-11
+egy-1 2015/16 DATA r1 El-Gaish x Al-Ahly: tm 2016-02-13 | pacote 2015-10-22
+egy-1 2015/16 DATA r4 Al-Ahly x Misr Lel Makkasa: tm 2016-03-05 | pacote 2015-11-05
+egy-1 2015/16 DATA r34 Al-Ittihad de Alexandria x Wadi Degla: tm 2016-07-08 | pacote 2016-07-09
+egy-1 2019/20 DATA r4 Tanta x El-Gaish: tm 2019-11-23 | pacote 2019-10-18
+egy-1 2019/20 DATA r4 Al-Mokawloon Al-Arab x Aswan: tm 2019-11-23 | pacote 2019-10-18
+egy-1 2019/20 DATA r14 Tanta x El-Gouna: tm 2020-01-21 | pacote 2020-01-20
+egy-1 2020/21 DATA r19 Zamalek x Pyramids: tm 2020-12-17 | pacote 2021-05-02
+egy-1 2020/21 DATA r5 Zamalek x El-Gaish: tm 2021-05-20 | pacote 2021-01-09
+egy-1 2020/21 DATA r7 Aswan x Ghazl El-Mahalla: tm 2021-05-25 | pacote 2021-01-14
+egy-1 2023/24 DATA r2 Ceramica Cleopatra x Al-Ahly: tm 2023-09-27 | pacote 2023-11-08
+egy-1 2023/24 DATA r23 Al-Ittihad de Alexandria x Smouha: tm 2024-05-14 | pacote 2024-05-11
+egy-1 2023/24 DATA r23 El-Gaish x Ismaily: tm 2024-05-14 | pacote 2024-05-11
+tun-1 2000/01 DATA r10 US Monastir x Espérance de Tunis: tm 2000-11-19 | pacote 2000-12-24
+tun-1 2000/01 DATA r17 CS Sfaxien x AS Djerba: tm 2001-03-10 | pacote 2001-03-11
+tun-1 2000/01 DATA r21 CS Sfaxien x Étoile du Sahel: tm 2001-04-21 | pacote 2001-04-22
+tun-1 2005/06 DATA r4 US Monastir x Jendouba Sport: tm 2005-08-31 | pacote 2005-08-28
+tun-1 2010/11 DATA r8 AS Gabès x JS Kairouan: tm 2010-11-06 | pacote 2010-11-07
+tun-1 2010/11 DATA r9 JS Kairouan x EGS Gafsa: tm 2010-11-20 | pacote 2010-11-21
+tun-1 2010/11 DATA r17 ES Hammam-Sousse x Club Africain: tm 2011-05-01 | pacote 2011-04-30
+tun-1 2010/11 DATA r17 Olympique Béja x Étoile du Sahel: tm 2011-05-01 | pacote 2011-04-30
+tun-1 2010/11 DATA r17 Stade Tunisien x CA Bizertin: tm 2011-05-01 | pacote 2011-04-30
+tun-1 2010/11 DATA r17 CS Sfaxien x ES Zarzis: tm 2011-05-01 | pacote 2011-04-30
+tun-1 2010/11 DATA r17 JS Kairouan x AS Marsa: tm 2011-05-01 | pacote 2011-04-30
+tun-1 2010/11 DATA r18 ES Zarzis x Stade Tunisien: tm 2011-05-08 | pacote 2011-05-12
+tun-1 2019/20 DATA r5 US Monastir x CS Chebba: tm 2019-10-24 | pacote 2019-10-23
+tun-1 2019/20 DATA r6 CS Chebba x ES Métlaoui: tm 2019-11-01 | pacote 2019-10-27
+tun-1 2019/20 DATA r8 Stade Tunisien x Espérance de Tunis: tm 2019-11-09 | pacote 2019-11-10
+tun-1 2019/20 DATA r2 US Ben Guerdane x JS Kairouan: tm 2020-02-16 | pacote 2019-08-29
+tun-1 2019/20 DATA r3 CS Chebba x Club Africain: tm 2020-02-22 | pacote 2019-09-24
+tun-1 2020/21 DATA r26 US Ben Guerdane x CA Bizertin: tm 2021-02-07 | pacote 2021-05-19
+tun-1 2024/25 DATA r13 EGS Gafsa x Étoile du Sahel: tm 2025-04-23 | pacote 2024-12-29
+tun-1 2024/25 DATA r23 Club Africain x US Tataouine: tm 2025-03-01 | pacote 2025-03-02
+alg-1 2005/06 DATA r8 CA Batna x MC Alger: tm 2005-08-25 | pacote 2005-10-27
+alg-1 2005/06 DATA r11 MC Alger x CS Constantine: tm 2005-09-08 | pacote 2005-11-28
+alg-1 2005/06 DATA r10 JS Kabylie x MC Alger: tm 2005-10-03 | pacote 2005-12-05
+alg-1 2005/06 DATA r15 MC Alger x Paradou AC: tm 2005-09-22 | pacote 2005-12-23
+alg-1 2005/06 DATA r28 CR Belouizdad x MC Alger: tm 2005-11-21 | pacote 2006-05-15
+alg-1 2005/06 DATA r27 MC Alger x USM Annaba: tm 2005-10-13 | pacote 2006-04-20
+alg-1 2005/06 DATA r1 MC Alger x ASO Chlef: tm 2005-10-27 | pacote 2005-08-25
+alg-1 2005/06 DATA r18 CA Bordj Bou Arréridj x MC Alger: tm 2005-11-10 | pacote 2006-01-30
+alg-1 2005/06 DATA r5 MC Alger x ES Sétif: tm 2005-11-17 | pacote 2005-11-14
+alg-1 2005/06 DATA r14 WA Tlemcen x MC Alger: tm 2005-11-24 | pacote 2005-12-15
+alg-1 2005/06 DATA r11 US Biskra x CA Batna: tm 2005-11-24 | pacote 2005-11-28
+alg-1 2005/06 DATA r11 CA Bordj Bou Arréridj x USM Blida: tm 2005-11-24 | pacote 2005-11-28
+alg-1 2005/06 DATA r11 ES Sétif x NA Hussein Dey: tm 2005-11-24 | pacote 2005-11-28
+alg-1 2005/06 DATA r9 MC Alger x US Biskra: tm 2005-12-01 | pacote 2005-11-10
+alg-1 2005/06 DATA r4 USM Blida x MC Alger: tm 2005-12-08 | pacote 2005-09-22
+alg-1 2005/06 DATA r21 MC Alger x NA Hussein Dey: tm 2005-12-15 | pacote 2006-02-24
+alg-1 2005/06 DATA r2 MC Oran x MC Alger: tm 2005-12-19 | pacote 2005-09-19
+alg-1 2005/06 DATA r23 MC Alger x CA Batna: tm 2006-01-19 | pacote 2006-03-16
+alg-1 2005/06 DATA r26 CS Constantine x MC Alger: tm 2006-01-26 | pacote 2006-04-13
+alg-1 2005/06 DATA r25 MC Alger x JS Kabylie: tm 2006-01-30 | pacote 2006-05-08
+alg-1 2005/06 DATA r30 Paradou AC x MC Alger: tm 2006-02-02 | pacote 2006-05-25
+alg-1 2005/06 DATA r20 CS Constantine x JS Kabylie: tm 2006-03-06 | pacote 2006-03-13
+alg-1 2005/06 DATA r13 MC Alger x CR Belouizdad: tm 2006-03-06 | pacote 2005-12-08
+alg-1 2005/06 DATA r12 USM Annaba x MC Alger: tm 2006-02-24 | pacote 2005-12-01
+alg-1 2005/06 DATA r16 ASO Chlef x MC Alger: tm 2006-04-10 | pacote 2006-01-19
+alg-1 2005/06 DATA r3 MC Alger x CA Bordj Bou Arréridj: tm 2006-03-23 | pacote 2005-10-03
+alg-1 2005/06 DATA r20 ES Sétif x MC Alger: tm 2006-05-08 | pacote 2006-03-06
+alg-1 2005/06 DATA r29 MC Alger x WA Tlemcen: tm 2006-04-13 | pacote 2006-05-18
+alg-1 2005/06 DATA r24 US Biskra x MC Alger: tm 2006-04-20 | pacote 2006-03-23
+alg-1 2005/06 DATA r19 MC Alger x USM Blida: tm 2006-05-15 | pacote 2006-02-02
+alg-1 2005/06 DATA r6 NA Hussein Dey x MC Alger: tm 2006-05-18 | pacote 2005-10-13
+alg-1 2005/06 DATA r17 MC Alger x MC Oran: tm 2006-05-25 | pacote 2006-01-26
+alg-1 2010/11 DATA r23 MC Alger x ES Sétif: tm 2010-09-25 | pacote 2011-05-21
+alg-1 2010/11 DATA r13 MC Alger x MC Saïda: tm 2010-10-02 | pacote 2011-02-22
+alg-1 2010/11 DATA r2 MC Oran x JS Kabylie: tm 2010-11-02 | pacote 2010-10-02
+alg-1 2010/11 DATA r10 WA Tlemcen x MC Alger: tm 2010-10-15 | pacote 2010-12-03
+alg-1 2010/11 DATA r3 JSM Béjaïa x ES Sétif: tm 2010-10-15 | pacote 2010-10-16
+alg-1 2010/11 DATA r3 JS Kabylie x CR Belouizdad: tm 2010-11-23 | pacote 2010-10-16
+alg-1 2010/11 DATA r11 MC Alger x JSM Béjaïa: tm 2010-10-23 | pacote 2011-01-04
+alg-1 2010/11 DATA r12 USM El Harrach x MC Alger: tm 2010-10-26 | pacote 2011-02-15
+alg-1 2010/11 DATA r29 MC Alger x USM Blida: tm 2010-10-30 | pacote 2011-07-01
+alg-1 2010/11 DATA r16 MC Alger x MC El Eulma: tm 2010-11-13 | pacote 2011-04-18
+alg-1 2010/11 DATA r18 MC Oran x MC Alger: tm 2010-11-27 | pacote 2011-04-30
+alg-1 2010/11 DATA r17 MC Alger x AS Khroub: tm 2010-12-03 | pacote 2011-03-29
+alg-1 2010/11 DATA r20 CA Bordj Bou Arréridj x MC Alger: tm 2010-12-10 | pacote 2011-05-10
+alg-1 2010/11 DATA r19 MC Alger x CR Belouizdad: tm 2011-01-04 | pacote 2011-04-13
+alg-1 2010/11 DATA r30 JS Kabylie x MC Alger: tm 2010-12-25 | pacote 2011-07-08
+alg-1 2010/11 DATA r21 MC Alger x ASO Chlef: tm 2011-03-08 | pacote 2011-06-06
+alg-1 2010/11 DATA r24 USM Annaba x MC Alger: tm 2011-02-26 | pacote 2011-05-28
+alg-1 2010/11 DATA r8 ES Sétif x MC Alger: tm 2011-04-30 | pacote 2010-12-31
+alg-1 2010/11 DATA r28 MC Saïda x MC Alger: tm 2011-03-29 | pacote 2011-06-28
+alg-1 2010/11 DATA r25 MC Alger x WA Tlemcen: tm 2011-04-01 | pacote 2011-06-18
+alg-1 2010/11 DATA r26 JSM Béjaïa x MC Alger: tm 2011-04-15 | pacote 2011-06-11
+alg-1 2010/11 DATA r27 MC Alger x USM El Harrach: tm 2011-04-25 | pacote 2011-06-25
+alg-1 2010/11 DATA r14 USM Blida x MC Alger: tm 2011-05-07 | pacote 2011-03-08
+alg-1 2010/11 DATA r1 MC El Eulma x MC Alger: tm 2011-05-21 | pacote 2010-09-25
+alg-1 2010/11 DATA r3 MC Alger x MC Oran: tm 2011-05-27 | pacote 2010-10-16
+alg-1 2010/11 DATA r2 AS Khroub x MC Alger: tm 2011-05-31 | pacote 2010-10-02
+alg-1 2010/11 DATA r5 MC Alger x CA Bordj Bou Arréridj: tm 2011-06-11 | pacote 2010-10-26
+alg-1 2010/11 DATA r4 CR Belouizdad x MC Alger: tm 2011-06-25 | pacote 2010-10-23
+alg-1 2010/11 DATA r15 MC Alger x JS Kabylie: tm 2011-06-28 | pacote 2011-02-26
+alg-1 2010/11 DATA r6 ASO Chlef x MC Alger: tm 2011-07-01 | pacote 2010-10-29
+alg-1 2010/11 DATA r9 MC Alger x USM Annaba: tm 2011-07-08 | pacote 2010-11-26
+alg-1 2015/16 DATA r9 NA Hussein Dey x MC Alger: tm 2015-08-15 | pacote 2015-10-24
+alg-1 2015/16 DATA r30 MC Alger x ES Sétif: tm 2015-08-25 | pacote 2016-05-27
+alg-1 2015/16 DATA r23 JS Kabylie x MC Alger: tm 2015-08-29 | pacote 2016-03-19
+alg-1 2015/16 DATA r12 MC Alger x MC Oran: tm 2015-09-15 | pacote 2015-11-21
+alg-1 2015/16 DATA r13 CS Constantine x MC Alger: tm 2015-09-19 | pacote 2015-11-28
+alg-1 2015/16 DATA r14 MC Alger x MO Béjaïa: tm 2015-10-12 | pacote 2015-12-12
+alg-1 2015/16 DATA r25 RC Arbaâ x MC Alger: tm 2015-10-20 | pacote 2016-04-09
+alg-1 2015/16 DATA r16 CR Belouizdad x MC Alger: tm 2015-10-17 | pacote 2016-01-16
+alg-1 2015/16 DATA r17 MC Alger x RC Relizane: tm 2015-10-24 | pacote 2016-01-23
+alg-1 2015/16 DATA r18 JS Saoura x MC Alger: tm 2015-11-24 | pacote 2016-01-30
+alg-1 2015/16 DATA r20 ASM Oran x MC Alger: tm 2015-11-20 | pacote 2016-02-12
+alg-1 2015/16 DATA r21 MC Alger x USM El Harrach: tm 2015-11-28 | pacote 2016-02-26
+alg-1 2015/16 DATA r22 DRB Tadjenant x MC Alger: tm 2015-12-12 | pacote 2016-03-12
+alg-1 2015/16 DATA r19 MC Alger x USM Blida: tm 2015-12-26 | pacote 2016-02-05
+alg-1 2015/16 DATA r24 MC Alger x NA Hussein Dey: tm 2016-01-14 | pacote 2016-04-01
+alg-1 2015/16 DATA r16 RC Relizane x DRB Tadjenant: tm 2016-01-15 | pacote 2016-01-14
+alg-1 2015/16 DATA r16 MC Oran x ES Sétif: tm 2016-01-15 | pacote 2016-01-14
+alg-1 2015/16 DATA r16 JS Saoura x USM El Harrach: tm 2016-01-15 | pacote 2016-01-14
+alg-1 2015/16 DATA r15 ES Sétif x MC Alger: tm 2016-01-23 | pacote 2015-12-26
+alg-1 2015/16 DATA r8 MC Alger x JS Kabylie: tm 2016-01-30 | pacote 2015-10-16
+alg-1 2015/16 DATA r27 MC Oran x MC Alger: tm 2016-02-06 | pacote 2016-04-26
+alg-1 2015/16 DATA r28 MC Alger x CS Constantine: tm 2016-02-12 | pacote 2016-05-13
+alg-1 2015/16 DATA r29 MO Béjaïa x MC Alger: tm 2016-02-23 | pacote 2016-05-20
+alg-1 2015/16 DATA r10 MC Alger x RC Arbaâ: tm 2016-03-12 | pacote 2015-10-29
+alg-1 2015/16 DATA r1 MC Alger x CR Belouizdad: tm 2016-03-18 | pacote 2015-08-13
+alg-1 2015/16 DATA r2 RC Relizane x MC Alger: tm 2016-04-01 | pacote 2015-08-22
+alg-1 2015/16 DATA r3 MC Alger x JS Saoura: tm 2016-04-09 | pacote 2015-08-29
+alg-1 2015/16 DATA r5 MC Alger x ASM Oran: tm 2016-04-30 | pacote 2015-09-17
+alg-1 2015/16 DATA r6 USM El Harrach x MC Alger: tm 2016-05-13 | pacote 2015-09-28
+alg-1 2015/16 DATA r7 MC Alger x DRB Tadjenant: tm 2016-05-20 | pacote 2015-10-04
+alg-1 2015/16 DATA r4 USM Blida x MC Alger: tm 2016-05-27 | pacote 2015-09-12
+alg-1 2019/20 DATA r14 MC Alger x ES Sétif: tm 2019-08-15 | pacote 2020-01-09
+alg-1 2019/20 DATA r15 CS Constantine x MC Alger: tm 2019-08-19 | pacote 2019-12-21
+alg-1 2019/20 DATA r1 MC Alger x AS Aïn M'lila: tm 2019-09-01 | pacote 2019-08-16
+alg-1 2019/20 DATA r18 MC Alger x JS Saoura: tm 2019-11-04 | pacote 2020-02-15
+alg-1 2019/20 DATA r5 MC Oran x MC Alger: tm 2019-10-05 | pacote 2019-09-15
+alg-1 2019/20 DATA r6 MC Alger x CA Bordj Bou Arréridj: tm 2019-10-23 | pacote 2019-11-17
+alg-1 2019/20 DATA r7 NC Magra x MC Alger: tm 2019-10-30 | pacote 2019-10-05
+alg-1 2019/20 DATA r8 MC Alger x NA Hussein Dey: tm 2019-11-09 | pacote 2019-10-23
+alg-1 2019/20 DATA r9 US Biskra x MC Alger: tm 2019-11-23 | pacote 2019-10-30
+alg-1 2019/20 DATA r10 MC Alger x JS Kabylie: tm 2020-01-16 | pacote 2019-11-13
+alg-1 2019/20 DATA r11 ASO Chlef x MC Alger: tm 2020-01-20 | pacote 2019-11-23
+alg-1 2019/20 DATA r12 MC Alger x CR Belouizdad: tm 2019-12-16 | pacote 2019-11-30
+alg-1 2019/20 DATA r13 USM Bel-Abbès x MC Alger: tm 2019-12-21 | pacote 2019-12-07
+alg-1 2019/20 DATA r16 AS Aïn M'lila x MC Alger: tm 2020-02-17 | pacote 2020-02-01
+alg-1 2019/20 DATA r3 JS Saoura x MC Alger: tm 2020-02-29 | pacote 2019-08-31
+alg-1 2019/20 DATA r2 Paradou AC x MC Alger: tm 2020-03-07 | pacote 2019-08-19
+alg-1 2019/20 DATA r20 MC Alger x MC Oran: tm 2020-03-14 | pacote 2020-02-29
+alg-1 2020/21 DATA r27 MC Alger x ES Sétif: tm 2020-11-28 | pacote 2021-06-28
+alg-1 2020/21 DATA r6 JS Saoura x MC Alger: tm 2020-12-05 | pacote 2021-02-03
+alg-1 2020/21 DATA r10 WA Tlemcen x MC Alger: tm 2020-12-12 | pacote 2021-01-26
+alg-1 2020/21 DATA r2 MC Alger x Olympique Médéa: tm 2020-12-19 | pacote 2020-12-15
+alg-1 2020/21 DATA r23 CS Constantine x MC Alger: tm 2020-12-23 | pacote 2021-05-26
+alg-1 2020/21 DATA r38 MC Alger x NA Hussein Dey: tm 2020-12-27 | pacote 2021-08-24
+alg-1 2020/21 DATA r34 JS Kabylie x MC Alger: tm 2021-01-11 | pacote 2021-07-27
+alg-1 2020/21 DATA r24 MC Alger x RC Relizane: tm 2021-01-16 | pacote 2021-05-30
+alg-1 2020/21 DATA r16 CA Bordj Bou Arréridj x MC Alger: tm 2021-01-22 | pacote 2021-04-25
+alg-1 2020/21 DATA r7 MC Alger x MC Oran: tm 2021-01-26 | pacote 2021-01-11
+alg-1 2020/21 DATA r1 USM Bel-Abbès x MC Alger: tm 2021-01-30 | pacote 2020-12-08
+alg-1 2020/21 DATA r9 MC Alger x AS Aïn M'lila: tm 2021-02-12 | pacote 2021-01-22
+alg-1 2020/21 DATA r30 US Biskra x MC Alger: tm 2021-02-19 | pacote 2021-07-08
+alg-1 2020/21 DATA r18 MC Alger x NC Magra: tm 2021-02-26 | pacote 2021-04-30
+alg-1 2020/21 DATA r3 Paradou AC x MC Alger: tm 2021-03-06 | pacote 2020-12-11
+alg-1 2020/21 DATA r13 MC Alger x ASO Chlef: tm 2021-03-13 | pacote 2021-03-30
+alg-1 2020/21 DATA r36 CR Belouizdad x MC Alger: tm 2021-04-30 | pacote 2021-08-16
+alg-1 2020/21 DATA r33 MC Alger x JSM Skikda: tm 2021-03-20 | pacote 2021-07-23
+alg-1 2020/21 DATA r8 ES Sétif x MC Alger: tm 2021-05-04 | pacote 2021-01-16
+alg-1 2020/21 DATA r21 JS Kabylie x MC Oran: tm 2021-05-12 | pacote 2021-05-11
+alg-1 2020/21 DATA r25 MC Alger x JS Saoura: tm 2021-05-16 | pacote 2021-06-13
+alg-1 2020/21 DATA r29 MC Alger x WA Tlemcen: tm 2021-05-22 | pacote 2021-07-04
+alg-1 2020/21 DATA r21 Olympique Médéa x MC Alger: tm 2021-05-26 | pacote 2021-06-08
+alg-1 2020/21 DATA r4 MC Alger x CS Constantine: tm 2021-05-30 | pacote 2021-01-01
+alg-1 2020/21 DATA r19 NA Hussein Dey x MC Alger: tm 2021-06-23 | pacote 2021-03-21
+alg-1 2020/21 DATA r15 MC Alger x JS Kabylie: tm 2021-08-03 | pacote 2021-02-27
+alg-1 2020/21 DATA r5 RC Relizane x MC Alger: tm 2021-06-27 | pacote 2020-12-23
+alg-1 2020/21 DATA r35 MC Alger x CA Bordj Bou Arréridj: tm 2021-07-01 | pacote 2021-08-09
+alg-1 2020/21 DATA r26 MC Oran x MC Alger: tm 2021-07-04 | pacote 2021-06-19
+alg-1 2020/21 DATA r20 MC Alger x USM Bel-Abbès: tm 2021-07-08 | pacote 2021-05-04
+alg-1 2020/21 DATA r28 AS Aïn M'lila x MC Alger: tm 2021-07-17 | pacote 2021-07-01
+alg-1 2020/21 DATA r11 MC Alger x US Biskra: tm 2021-07-23 | pacote 2021-01-30
+alg-1 2020/21 DATA r37 NC Magra x MC Alger: tm 2021-07-27 | pacote 2021-08-21
+alg-1 2020/21 DATA r22 MC Alger x Paradou AC: tm 2021-08-09 | pacote 2021-06-23
+alg-1 2020/21 DATA r35 NC Magra x WA Tlemcen: tm 2021-08-15 | pacote 2021-08-14
+alg-1 2020/21 DATA r35 Olympique Médéa x JS Kabylie: tm 2021-08-15 | pacote 2021-08-14
+alg-1 2020/21 DATA r32 ASO Chlef x MC Alger: tm 2021-08-16 | pacote 2021-07-17
+alg-1 2020/21 DATA r17 MC Alger x CR Belouizdad: tm 2021-08-21 | pacote 2021-03-12
+alg-1 2020/21 DATA r14 JSM Skikda x MC Alger: tm 2021-08-24 | pacote 2021-04-16
+alg-1 2024/25 DATA r8 MC Alger x US Biskra: tm 2024-10-02 | pacote 2024-11-09
+alg-1 2024/25 DATA r15 NC Magra x MC Alger: tm 2024-09-28 | pacote 2024-12-26
+alg-1 2024/25 DATA r24 MC Alger x MC El Bayadh: tm 2024-10-06 | pacote 2025-04-26
+alg-1 2024/25 DATA r13 ES Mostaganem x MC Alger: tm 2024-10-22 | pacote 2025-02-02
+alg-1 2024/25 DATA r10 MC Alger x CR Belouizdad: tm 2024-10-18 | pacote 2024-11-20
+alg-1 2024/25 DATA r29 ASO Chlef x MC Alger: tm 2024-10-26 | pacote 2025-06-17
+alg-1 2024/25 DATA r1 JS Kabylie x MC Alger: tm 2024-11-09 | pacote 2024-10-01
+alg-1 2024/25 DATA r9 NC Magra x ES Mostaganem: tm 2024-11-16 | pacote 2024-11-15
+alg-1 2024/25 DATA r9 US Biskra x ASO Chlef: tm 2024-11-16 | pacote 2024-11-15
+alg-1 2024/25 DATA r12 MC Alger x JS Saoura: tm 2024-11-16 | pacote 2025-01-29
+alg-1 2024/25 DATA r3 CS Constantine x MC Alger: tm 2024-11-21 | pacote 2024-10-06
+alg-1 2024/25 DATA r11 JS Saoura x JS Kabylie: tm 2024-12-02 | pacote 2024-12-01
+alg-1 2024/25 DATA r2 MC Alger x Paradou AC: tm 2025-01-28 | pacote 2024-09-27
+alg-1 2024/25 DATA r21 Olympique Akbou x MC Alger: tm 2025-02-01 | pacote 2025-04-15
+alg-1 2024/25 DATA r20 MC Alger x USM Khenchela: tm 2025-02-05 | pacote 2025-03-15
+alg-1 2024/25 DATA r11 ES Sétif x MC Alger: tm 2024-12-21 | pacote 2024-12-01
+alg-1 2024/25 DATA r4 MC Alger x MC Oran: tm 2024-12-26 | pacote 2024-10-11
+alg-1 2024/25 DATA r23 US Biskra x MC Alger: tm 2025-02-14 | pacote 2025-04-19
+alg-1 2024/25 DATA r30 MC Alger x NC Magra: tm 2025-02-18 | pacote 2025-06-21
+alg-1 2024/25 DATA r9 MC El Bayadh x MC Alger: tm 2025-02-27 | pacote 2024-11-15
+alg-1 2024/25 DATA r28 MC Alger x ES Mostaganem: tm 2025-03-06 | pacote 2025-06-12
+alg-1 2024/25 DATA r25 CR Belouizdad x MC Alger: tm 2025-03-16 | pacote 2025-05-12
+alg-1 2024/25 DATA r14 MC Alger x ASO Chlef: tm 2025-04-30 | pacote 2024-12-20
+alg-1 2024/25 DATA r16 MC Alger x JS Kabylie: tm 2025-04-19 | pacote 2025-02-13
+alg-1 2024/25 DATA r27 JS Saoura x MC Alger: tm 2025-04-26 | pacote 2025-05-27
+alg-1 2024/25 DATA r18 MC Alger x CS Constantine: tm 2025-05-11 | pacote 2025-02-28
+alg-1 2024/25 DATA r17 Paradou AC x MC Alger: tm 2025-05-17 | pacote 2025-02-23
+alg-1 2024/25 DATA r6 MC Alger x Olympique Akbou: tm 2025-05-26 | pacote 2024-10-24
+alg-1 2024/25 DATA r5 USM Khenchela x MC Alger: tm 2025-06-11 | pacote 2024-10-18
+alg-1 2024/25 DATA r26 MC Alger x ES Sétif: tm 2025-06-16 | pacote 2025-05-19
+alg-1 2024/25 DATA r19 MC Oran x MC Alger: tm 2025-06-20 | pacote 2025-03-06

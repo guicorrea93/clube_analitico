@@ -1,0 +1,93 @@
+######## cmr-1: edições 66 -> 66; jogos 6804 -> 6804; clubes 85 -> 86
+  1967: vice: '' -> 'Caïman Douala'; cla: 1 -> 2; num_clubes: '1' -> '2'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1975/76: vice: '' -> 'Racing Bafoussam'; cla: 1 -> 2; num_clubes: '1' -> '2'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1976/77: vice: '' -> 'Caïman Douala'; cla: 1 -> 2; num_clubes: '1' -> '2'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  2000: sem_data: 111 -> 110
+  2001: sem_data: 22 -> 16
+  edições com mudança por campo: {'vice': 3, 'cla': 3, 'num_clubes': 3, 'formato': 5, 'sem_data': 2, 'autores': 2, 'sem_rodada': 1}
+  clubes sumidos: ['Botafogo (Camarões)']
+  clubes novos: ['Botafogo de Buéa', 'Botafogo de Douala']
+  linhas de classificação que mudaram: 15 (lista no detalhe)
+  pares com nº de jogos diferente: 92; mando trocado: 0; placar diferente: 0; data diferente: 44
+    nº jogos do par 2004 ['Bamboutos Mbouda', 'Botafogo (Camarões)']: 2 -> 0
+    nº jogos do par 2004 ['Bamboutos Mbouda', 'Botafogo de Buéa']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Canon Yaoundé']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Espérance Guider']: 4 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Kadji Sport Academy']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Mount Cameroon']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'PWD Bamenda']: 4 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Racing Bafoussam']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Renaissance Ngoumou']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Union Douala']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Unisport du Haut-Nkam']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'University FC Ngaoundéré']: 2 -> 0
+    nº jogos do par 2004 ['Botafogo (Camarões)', 'Victoria United']: 4 -> 0
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Canon Yaoundé']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Espérance Guider']: 0 -> 4
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Kadji Sport Academy']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Mount Cameroon']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'PWD Bamenda']: 0 -> 4
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Racing Bafoussam']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Renaissance Ngoumou']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Union Douala']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Unisport du Haut-Nkam']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'University FC Ngaoundéré']: 0 -> 2
+    nº jogos do par 2004 ['Botafogo de Buéa', 'Victoria United']: 0 -> 4
+    nº jogos do par 2015 ['APEJES Academy', 'Botafogo (Camarões)']: 2 -> 0
+    nº jogos do par 2015 ['APEJES Academy', 'Botafogo de Douala']: 0 -> 2
+    nº jogos do par 2015 ['Bamboutos Mbouda', 'Botafogo (Camarões)']: 2 -> 0
+    nº jogos do par 2015 ['Bamboutos Mbouda', 'Botafogo de Douala']: 0 -> 2
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Canon Yaoundé']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Cosmos Bafia']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Coton Sport']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Dragon Yaoundé']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Fovu Baham']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Les Astres']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Lion Blessé']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'New Star Douala']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Njalla Quan']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Panthère du Ndé']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'Tonnerre Yaoundé']: 2 -> 0
+    nº jogos do par 2015 ['Botafogo (Camarões)', 'UMS de Loum']: 2 -> 0
+    ... +52 (detalhe)
+  pares com data que existia e sumiu: 0
+  jogos com data mudada: 56 em 12 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 4, 'mesmo dia': 67, 'fora da janela': 7, 'autor com lixo': 2}
+  -- varreduras no pacote atual (cmr-1)
+    contagem: {'repetido': 2, 'mesmo dia': 26, 'fora da janela': 7}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 0
+    jogo repetido: ('2001', '2001-02-28', 'Unisport du Haut-Nkam', 'Union Douala') x2
+    jogo repetido: ('2015', '2015-08-03', 'Cosmos Bafia', 'YOSA Bamenda') x2
+    data fora da janela: 2011/12 2012-10-07 Aigle Royal de la Menoua x Les Astres (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Scorpion Bey x New Star Douala (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Coton Sport x Njalla Quan (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Union Douala x Panthère du Ndé (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Canon Yaoundé x Sable Batié (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Renaissance Ngoumou x Tiko United (Fase única)
+    data fora da janela: 2011/12 2012-10-07 YOSA Bamenda x Unisport du Haut-Nkam (Fase única)
+    2 jogos no mesmo dia: 2000 2000-02-29 Kumbo Strikers: Panthère du Ndé 1-0 Kumbo Strikers (Fase única 11) | Port FC Douala 1-2 Kumbo Strikers (Fase única 11)
+    2 jogos no mesmo dia: 2001 2001-02-28 Union Douala: Unisport du Haut-Nkam - Union Douala (Fase única 4) | Unisport du Haut-Nkam 3-2 Union Douala (Fase única 4)
+    2 jogos no mesmo dia: 2001 2001-02-28 Unisport du Haut-Nkam: Unisport du Haut-Nkam - Union Douala (Fase única 4) | Unisport du Haut-Nkam 3-2 Union Douala (Fase única 4)
+    2 jogos no mesmo dia: 2005 2005-10-06 Fovu Baham: University FC Ngaoundéré 2-2 Fovu Baham (Fase única 29) | Unisport du Haut-Nkam 1-2 Fovu Baham (Fase única 31)
+    2 jogos no mesmo dia: 2007 2007-05-23 Coton Sport: Les Astres 1-0 Coton Sport (Fase única 15) | Coton Sport 2-1 Bamboutos Mbouda (Fase única 16)
+    2 jogos no mesmo dia: 2007 2007-05-23 Les Astres: Les Astres 1-0 Coton Sport (Fase única 15) | Canon Yaoundé 0-1 Les Astres (Fase única 16)
+    2 jogos no mesmo dia: 2015 2015-08-03 Cosmos Bafia: Cosmos Bafia - YOSA Bamenda (Fase única 28) | Cosmos Bafia 2-0 YOSA Bamenda (Fase única 28)
+    2 jogos no mesmo dia: 2015 2015-08-03 YOSA Bamenda: Cosmos Bafia - YOSA Bamenda (Fase única 28) | Cosmos Bafia 2-0 YOSA Bamenda (Fase única 28)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 APEJES Academy: Union Douala 2-1 APEJES Academy (Fase única 8) | APEJES Academy 0-0 Colombe Sportive (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 AS Fortuna: AS Fortuna 0-2 UMS de Loum (Fase única 8) | YOSA Bamenda 0-0 AS Fortuna (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Avion du Nkam: Djiko FC 0-1 Avion du Nkam (Fase única 8) | Avion du Nkam 1-0 Panthère du Ndé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Bamboutos Mbouda: Bamboutos Mbouda 1-2 Tonnerre Yaoundé (Fase única 8) | Bamboutos Mbouda 0-1 Eding Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Canon Yaoundé: Canon Yaoundé 0-1 YOSA Bamenda (Fase única 8) | UMS de Loum 0-1 Canon Yaoundé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Colombe Sportive: Colombe Sportive 1-1 Fovu Baham (Fase única 8) | APEJES Academy 0-0 Colombe Sportive (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Coton Sport: Coton Sport 0-1 Dragon Yaoundé (Fase única 8) | Fovu Baham 0-2 Coton Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Djiko FC: Djiko FC 0-1 Avion du Nkam (Fase única 8) | Tonnerre Yaoundé 0-0 Djiko FC (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Dragon Yaoundé: Coton Sport 0-1 Dragon Yaoundé (Fase única 8) | Dragon Yaoundé 2-3 PWD Bamenda (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Eding Sport: Eding Sport 2-1 PWD Bamenda (Fase única 8) | Bamboutos Mbouda 0-1 Eding Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Fovu Baham: Colombe Sportive 1-1 Fovu Baham (Fase única 8) | Fovu Baham 0-2 Coton Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 PWD Bamenda: Eding Sport 2-1 PWD Bamenda (Fase única 8) | Dragon Yaoundé 2-3 PWD Bamenda (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Panthère du Ndé: Panthère du Ndé 0-0 Stade Renard (Fase única 8) | Avion du Nkam 1-0 Panthère du Ndé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Stade Renard: Panthère du Ndé 0-0 Stade Renard (Fase única 8) | Stade Renard 1-0 Union Douala (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Tonnerre Yaoundé: Bamboutos Mbouda 1-2 Tonnerre Yaoundé (Fase única 8) | Tonnerre Yaoundé 0-0 Djiko FC (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 UMS de Loum: AS Fortuna 0-2 UMS de Loum (Fase única 8) | UMS de Loum 0-1 Canon Yaoundé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Union Douala: Union Douala 2-1 APEJES Academy (Fase única 8) | Stade Renard 1-0 Union Douala (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 YOSA Bamenda: Canon Yaoundé 0-1 YOSA Bamenda (Fase única 8) | YOSA Bamenda 0-0 AS Fortuna (Fase única 9)

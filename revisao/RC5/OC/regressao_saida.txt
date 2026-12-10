@@ -1,0 +1,88 @@
+===== fij-1 =====
+total: jogos 2177 -> 2175; gols 6722 -> 6719; datas vazias 13 -> 10; fora da janela 0 -> 0; clubes.csv 17 -> 17
+  1999: datas mudadas 7: Fiji Olympians x Lautoka 1999-05-15->1999-07-03, Labasa x Nadi 1999-05-15->1999-05-18, Navua x Nasinu 1999-05-15->1999-05-18, Nasinu x Suva 1999-05-15->1999-07-03, Ba FC x Tavua 1999-05-15->1999-03-06/1999-07-03/1999-08-15, Fiji Olympians x Ba FC 1999-05-15->1999-05-18, Labasa x Navua 1999-05-15->1999-07-03
+  2001: datas mudadas 1: Navua x Ba FC 2001-08-11->2001-07-01/2001-08-04
+  2004: jogos 83->81; gols 232->229
+  2005: vazias 2->0; datas mudadas 2: Tavua x Lautoka 2005-09-23->2005-04-02/2005-09-24, Nasinu x Ba FC 2005-09-02->2005-09-03
+  2006: vazias 1->0; datas mudadas 1: Rewa x Labasa 2006-04-09->2006-09-08
+  varreduras: 58 em 03/12 -> 47 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Ba FC: Ba FC 2-0 Lautoka (Fase única); Fiji Olympians 1-1 Ba FC (Fase única); Ba FC 3-1 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Fiji Olympians: Nadi 1-0 Fiji Olympians (Fase única); Fiji Olympians 1-1 Ba FC (Fase única); Fiji Olympians 1-1 Lautoka (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Labasa: Labasa 2-2 Nadi (Fase única); Labasa 2-2 Navua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Lautoka: Ba FC 2-0 Lautoka (Fase única); Fiji Olympians 1-1 Lautoka (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Nadi: Nadi 1-0 Fiji Olympians (Fase única); Labasa 2-2 Nadi (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Nasinu: Navua 1-0 Nasinu (Fase única); Nasinu 0-0 Suva (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Navua: Suva 2-0 Navua (Fase única); Navua 1-0 Nasinu (Fase única); Labasa 2-2 Navua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Suva: Suva 2-0 Navua (Fase única); Nasinu 0-0 Suva (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-08-11 Ba FC: Ba FC 1-0 Nadroga (Fase única); Navua 0-1 Ba FC (Fase única)
+    (saiu) jogo repetido: 2004 2004-09-19 Lautoka x Tavua (2x)
+    (saiu) jogo repetido: 2004 2004-09-19 Nadi x Nadroga (2x)
+===== ncl-1 =====
+total: jogos 2472 -> 2473; gols 9956 -> 9960; datas vazias 24 -> 18; fora da janela 0 -> 0; clubes.csv 63 -> 63
+  1998: terceiro 'JS Baco'->'Wé-Luécilla'; jogos 4->5; gols 10->16; vazias 4->5
+  2001: gols 32->30; vazias 1->0
+  2003/04: vazias 6->1
+  2004/05: vazias 1->0
+  varreduras: 5 em 03/12 -> 4 hoje; novos 0:
+    (saiu) jogo repetido: 2001 2001-10-27 ACB Poya x JS Baco (2x)
+===== nzl-1 =====
+total: jogos 7480 -> 7481; gols 26352 -> 26367; datas vazias 4953 -> 3875; fora da janela 0 -> 0; clubes.csv 101 -> 99
+  clubes.csv sumidos: ['Takapuna City', 'Tauranga City United']
+  1981: clubes -['Takapuna City'] +[]
+  1993: vazias 271->270
+  1996: vazias 4->0
+  1996/97: vazias 4->0
+  1997/98: vazias 2->1
+  2001: vazias 1->0; clubes -['Tauranga City United'] +[]
+  2002: clubes -['Tauranga City United'] +[]
+  2003: vazias 2->0; clubes -['Tauranga City United'] +[]
+  2022: vazias 312->0
+  2023: gols 1468->1480; vazias 312->2
+  2024: gols 1471->1470; vazias 311->0
+  2025: jogos 367->368; gols 1424->1428; vazias 132->0; datas mudadas 7: Wellington Phoenix Reserves x Upper Hutt City 2025-03-28->2025-03-29, Western Suburbs x Napier City Rovers 2025-03-28->2025-03-29, Coastal Spirit x Dunedin City Royals 2025-03-29->2025-03-30, Dunedin City Royals x Coastal Spirit 2025-06-21->2025-07-26, Nelson Suburbs x Ferrymead Bays 2025-03-29->2025-03-30, Wellington Olympic x Petone 2025-06-20->2025-06-21, University of Canterbury x Selwyn United 2025-08-09->2025-08-08
+  varreduras: 9 em 03/12 -> 9 hoje; novos 0:
+===== png-1 =====
+total: jogos 1336 -> 1337; gols 4701 -> 4704; datas vazias 0 -> 1; fora da janela 0 -> 0; clubes.csv 78 -> 76
+  clubes.csv sumidos: ['Admiralty Palaiau', 'Lae FC']
+  2014: vice 'Lae FC'->'Lae City'; jogos 45->46; gols 145->148; vazias 0->1; clubes -['Admiralty Palaiau', 'Lae FC'] +[]
+  2015: clubes -['Admiralty Palaiau'] +[]
+  2015/16: clubes -['Admiralty Palaiau'] +[]
+  2022: datas mudadas 1: Hagen FC x Kuri 2022-10-22->2022-11-26
+  varreduras: 5 em 03/12 -> 5 hoje; novos 0:
+===== sam-1 =====
+total: jogos 1451 -> 1451; gols 7306 -> 7306; datas vazias 37 -> 37; fora da janela 0 -> 0; clubes.csv 41 -> 41
+  2009/10: nclas 10->12
+  2018: nclas 11->12
+  2024: terceiro 'Vaivase-Tai'->'Lupe ole Soaga'; nclas 9->12
+  varreduras: 1 em 03/12 -> 1 hoje; novos 0:
+===== tah-1 =====
+total: jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 133 -> 115; fora da janela 0 -> 0; clubes.csv 35 -> 35
+  1970: datas mudadas 1: AS Vénus x AS Tamarii Punaruu 1970-04-19->1970-04-07/1970-04-21
+  1998/99: vazias 6->0
+  1999/00: vazias 18->16
+  2000/01: vazias 18->17
+  2002/03: datas mudadas 1: AS Fei Pi x AS Pirae 2002-11-14->2002-12-10
+  2003/04: vazias 40->36
+  2004/05: datas mudadas 2: AS Pirae x AS Manu-Ura 2004-10-09->2005-01-29, AS Tamarii Faa'a x AS Vairao 2004-10-09->2005-01-29/2005-03-31
+  2005/06: vazias 4->0; datas mudadas 1: AS Manu-Ura x AS Pirae 2006-04-21->2005-10-20/2006-04-22
+  2006/07: vazias 15->14; datas mudadas 1: AS Tamarii Temanava x AS Taravao AC 2007-01-27->2007-02-11
+  varreduras: 10 em 03/12 -> 7 hoje; novos 1:
+    2 jogos no mesmo dia: 2005/06 2006-06-03 AS Tefana: AS Tefana 2-2 AS Pirae (Playoff do título); AS Tamarii Temanava 2-2 AS Tefana (Playoff do título)
+    (saiu) 2 jogos no mesmo dia: 2004/05 2004-10-09 AS Pirae: AS Pirae 6-0 Central Sport (Fase regular); AS Pirae 2-1 AS Manu-Ura (Fase regular)
+    (saiu) 2 jogos no mesmo dia: 2004/05 2004-10-09 AS Vairao: AS Vénus 6-0 AS Vairao (Fase regular); AS Tamarii Faa'a 6-2 AS Vairao (Fase regular)
+    (saiu) 2 jogos no mesmo dia: 2006/07 2007-01-27 AS Tamarii Temanava: AS Tamarii Temanava 2-2 AS Dragon (Fase regular); AS Tamarii Temanava 4-0 AS Taravao AC (Fase regular)
+    (saiu) jogo repetido: 1971 1971-06-13 AS Manu-Ura x AS Tamarii Punaruu (2x)
+===== sol-1 =====
+total: jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 5 -> 3; fora da janela 0 -> 0; clubes.csv 62 -> 62
+  2015/16: datas mudadas 1: Solomon Warriors x Koloale 2015-10-11->2015-10-21/2016-03-11
+  2016: vazias 2->0; datas mudadas 3: Koloale x Solomon Warriors 2016-10-26->2016-11-15, Malaita Kingz x West Honiara 2016-08-13->2016-08-17, Western United x Koloale 2016-08-13->2016-09-14
+  varreduras: 11 em 03/12 -> 11 hoje; novos 0:
+===== van-1 =====
+total: jogos 259 -> 259; gols 1230 -> 1230; datas vazias 1 -> 0; fora da janela 1 -> 1; clubes.csv 78 -> 78
+  2010: vazias 1->0
+  varreduras: 0 em 03/12 -> 0 hoje; novos 0:
+===== cok-1 =====
+total: jogos 817 -> 817; gols 3679 -> 3679; datas vazias 18 -> 18; fora da janela 0 -> 0; clubes.csv 11 -> 11
+  2001: datas mudadas 3: Matavera x Takuvaine 2001-09-28->2001-10-09, Puaikura x Avatiu 2001-09-28->2001-10-09/2001-11-08, Nikao Sokattak x Tupapa Maraerenga 2001-09-28->2001-10-09
+  2023: datas mudadas 1: Matavera x Avatiu 2023-09-09->2023-09-18
+  varreduras: 0 em 03/12 -> 0 hoje; novos 0:

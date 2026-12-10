@@ -711,6 +711,34 @@ seção América do Sul).
 - **Como baixar e custo:** página a página; a FIFA+ deu 503 (só o resultado de busca).
 - **Serve a:** AF (D-28, D-44, D-45). Buscar: contagem oficial para testar escopos.
 
+## Novas da 5ª rodada (10/12/2026)
+
+Detalhes completos (endereço, cobertura, amostra, cuidados) em `revisao/rodada5/fontes_HUN1.md` e `fontes_PAR2.md`.
+
+### magyarfutball.hu (Hungria)
+- https://www.magyarfutball.hu/hu/bajnoki-vegeredmeny/<id> (tabela final; lista por temporada em /hu/tabellak/szezon/<aaaa-aaaa>).
+- Tabela final oficial de 1901 a 2025/26 com notas (punições, fusões, vagas vendidas) e a fonte da época. Bateu campeão e
+  vice nas 124 temporadas. Recusou a conexão depois de ~250 páginas: espaçar 5 s.
+
+### transfermarkt UNG1 e PAR2
+- UNG1 (`/nemzeti-bajnoksag/gesamtspielplan/wettbewerb/UNG1/saison_id/<ano>`): datas de 1980/81 a 2025/26 (10.268 jogos
+  casados; 46 placares diferentes, quase todos erro dele). PAR2: só 2025 e 2026.
+
+### Soccerway, feed da página de resultados (Paraguai 2ª divisão)
+- https://int.soccerway.com/paraguay/division-intermedia-<ano>/results/ : 2010-2024, 2º turno, placar, data e rodada no
+  feed embutido (formato Flashscore; leitor em `revisao/PAR2/sw_ler.py`). 1.613 de 1.644 placares iguais ao pacote.
+
+### Wikipédia húngara (temporadas)
+- API `action=parse&prop=wikitext` da página da temporada: matriz, tabela, artilharia. 1.596 de 1.614 jogos iguais;
+  resolve placares em que a matriz da en não fecha.
+
+### Outras achadas na reconferência (3ª fonte)
+- O Povo (jornal, Ceará), 15/05/2021: Icasa 3x2 Caucaia (BRACE1-005).
+- Wikipédia en "1996–97 Saudi Premier League": jogos finais com autores e árbitros (KSA1-007).
+- Wikipédia en "FC Basel season" (do Basler Fussballarchiv): datas suíças de 1952-1958 (SUI1-004).
+- StatsCrew: artilharia boliviana (BOL1-012).
+- soccerassociation.com (Nova Zelândia): confirmou as 937 datas regionais 2022-2025 da coleta Oceania.
+
 ## A testar outro dia
 
 - footballdatabase.eu para Uruguai e Equador antigos (quando o limite diário voltar).

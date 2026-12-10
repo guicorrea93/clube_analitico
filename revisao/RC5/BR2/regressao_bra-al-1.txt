@@ -1,0 +1,20 @@
+# bra-al-1: 03/12 (fd10782e) x atual
+edições: 105 -> 105; jogos: 4029 -> 3929; gols: 10882 -> 10583; clubes.csv: 52 -> 52
+clubes novos no clubes.csv: []
+clubes sumidos do clubes.csv: []
+1940: gols 135->132
+1942: gols 100->94
+1980: terceiro 'ASA'->'CSE'
+1984: jogos 117->33; gols 308->66; nclf 9->8; clubes nos jogos -['São Sebastião']
+1987: gols 318->315
+1988: terceiro 'ASA'->'CSE'
+2005: terceiro 'Penedense'->'CRB'
+2008: jogos 95->94; gols 294->295
+2009: terceiro 'Coruripe'->'CRB'; jogos 116->102; gols 332->295; fora 14->0; fora_larga 14->0
+2013: terceiro 'CEO'->'ASA'; fora 1->0; fora_larga 1->0
+2016: terceiro 'Murici'->'Coruripe'
+2021: gols 107->104
+2022: jogos 39->38; gols 99->93
+edições com mudança: 13
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{}

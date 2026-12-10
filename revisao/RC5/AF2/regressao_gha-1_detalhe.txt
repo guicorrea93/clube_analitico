@@ -1,0 +1,56 @@
+  1969: vice: 'Tano Bofoakwa' -> 'Susu Biribi'; pos3: 'Great Olympics' -> 'Ebusua Dwarfs'
+  1970: pos3: 'Cornerstones' -> 'Brong Ahafo United'
+  1997/98: fora_janela: 0 -> 7
+  2002: autores: 1 -> 0
+  2004/05: fora_janela: 0 -> 1
+  2008/09: autores: 1 -> 0
+  -- classificação (posição/pontos/jogos/situação) que mudou
+    1969 Asante Kotoko: jogos: '10' -> '22'; pontos: '15' -> '30'; gols_pro: '19' -> '51'; gols_contra: '6' -> '29'
+    1969 Brong Ahafo United: posicao: '7' -> '6'; jogos: '10' -> '22'; pontos: '18' -> '23'; gols_pro: '34' -> '25'; gols_contra: '5' -> '23'
+    1969 Cornerstones: posicao: '12' -> '11'; jogos: '10' -> '22'; pontos: '13' -> '18'; gols_pro: '13' -> '20'; gols_contra: '7' -> '28'
+    1969 Eastern Rovers: posicao: '8' -> '9'; jogos: '10' -> '22'; pontos: '15' -> '19'; gols_pro: '22' -> '29'; gols_contra: '7' -> '46'
+    1969 Ebusua Dwarfs: posicao: '4' -> '3'; jogos: '10' -> '22'; pontos: '18' -> '28'; gols_pro: '22' -> '35'; gols_contra: '7' -> '18'
+    1969 Eleven Wise: posicao: '5' -> '4'; jogos: '10' -> '22'; pontos: '16' -> '24'; gols_pro: '24' -> '36'; gols_contra: '4' -> '27'
+    1969 Great Olympics: posicao: '3' -> '7'; jogos: '10' -> '22'; pontos: '18' -> '22'; gols_pro: '25' -> '30'; gols_contra: '4' -> '30'
+    1969 Hasaacas: jogos: '10' -> '22'; pontos: '15' -> '18'; gols_pro: '22' -> '26'; gols_contra: '9' -> '35'
+    1969 Hearts of Oak: posicao: '11' -> '5'; jogos: '10' -> '22'; pontos: '14' -> '23'; gols_pro: '27' -> '30'; gols_contra: '9' -> '25'
+    1969 Susu Biribi: posicao: '6' -> '2'; jogos: '10' -> '22'; pontos: '15' -> '29'; gols_pro: '29' -> '37'; gols_contra: '7' -> '27'; situacao: '' -> 'vice'
+    1969 Tano Bofoakwa: posicao: '2' -> '12'; jogos: '10' -> '22'; pontos: '18' -> '11'; gols_pro: '37' -> '27'; gols_contra: '2' -> '50'; situacao: 'vice' -> ''
+    1969 Venomous Vipers: posicao: '9' -> '8'; jogos: '10' -> '22'; pontos: '15' -> '19'; gols_pro: '28' -> '30'; gols_contra: '14' -> '37'
+    1970 Asante Kotoko: posicao: '10' -> '11'; jogos: '11' -> '8'; pontos: '16' -> '8'; gols_pro: '32' -> '13'; gols_contra: '16' -> '11'
+    1970 Brong Ahafo United: posicao: '5' -> '3'; jogos: '10' -> '13'; pontos: '19' -> '20'; gols_pro: '33' -> '26'; gols_contra: '7' -> '8'
+    1970 Cornerstones: posicao: '3' -> '9'; pontos: '22' -> '12'; gols_pro: '27' -> '15'; gols_contra: '4' -> '18'
+    1970 Eastern Rovers: posicao: '16' -> '10'; jogos: '10' -> '13'; pontos: '12' -> '11'; gols_pro: '13' -> '18'; gols_contra: '9' -> '20'
+    1970 Ebusua Dwarfs: posicao: '8' -> '7'; jogos: '9' -> '13'; pontos: '13' -> '15'; gols_pro: '32' -> '18'; gols_contra: '7' -> '16'
+    1970 Eleven Wise: jogos: '10' -> '14'; pontos: '19' -> '17'; gols_pro: '29' -> '20'; gols_contra: '2' -> '14'
+    1970 Gbewaa: posicao: '9' -> '15'; jogos: '10' -> '14'; pontos: '13' -> '2'; gols_pro: '11' -> '8'; gols_contra: '5' -> '37'
+    1970 Great Olympics: pontos: '24' -> '23'; gols_pro: '41' -> '31'; gols_contra: '12' -> '10'
+    1970 Hasaacas: posicao: '13' -> '8'; jogos: '10' -> '14'; pontos: '13' -> '14'; gols_pro: '16' -> '22'; gols_contra: '5' -> '17'
+    1970 Hearts of Oak: pontos: '26' -> '22'; gols_pro: '35' -> '29'; gols_contra: '6' -> '5'
+    1970 Ho Sunset: posicao: '12' -> '14'; jogos: '10' -> '12'; pontos: '14' -> '5'; gols_pro: '26' -> '8'; gols_contra: '13' -> '24'
+    1970 Mighty Eagles: posicao: '6' -> '13'; jogos: '10' -> '13'; pontos: '18' -> '6'; gols_pro: '25' -> '10'; gols_contra: '8' -> '30'
+    1970 Real Sportive: posicao: '15' -> '16'
+    1970 Susu Biribi: posicao: '7' -> '5'; jogos: '10' -> '14'; pontos: '15' -> '16'; gols_pro: '19' -> '29'; gols_contra: '8' -> '23'
+    1970 Swedru All Blacks: posicao: '14' -> '12'; jogos: '9' -> '10'; pontos: '13' -> '6'; gols_pro: '18' -> '12'; gols_contra: '10' -> '29'
+    1970 Tano Bofoakwa: posicao: '11' -> '6'; jogos: '10' -> '14'; pontos: '14' -> '16'; gols_pro: '27' -> '19'; gols_contra: '7' -> '16'
+  -- pares com nº de jogos diferente
+  -- placar/mando
+  -- jogos com data mudada, por edição
+    1997/98: 13
+    1999: 25
+    2000: 24
+    2001: 1
+    2003: 1
+    2004/05: 3
+    2006/07: 6
+    2008/09: 1
+    2023/24: 1
+  -- varreduras (todas as linhas)
+    data fora da janela: 1997/98 1998-10-04 Asante Kotoko x Hearts of Oak (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Ashanti Gold x Dawu Youngstars (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Hasaacas x Eleven Wise (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Great Olympics x King Faisal Babes (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Swedru All Blacks x Afienya United (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Real Tamale United x Okwahu United (Fase única)
+    data fora da janela: 1997/98 1998-10-04 GHAPOHA Readers x Ebusua Dwarfs (Fase única)
+    data fora da janela: 2004/05 2005-12-19 Okwahu United x Hasaacas (Desempate do rebaixamento)

@@ -1,0 +1,69 @@
+######## mar-1: edições 110 -> 110; jogos 11736 -> 11736; clubes 100 -> 99
+  1922/23: vice: 'Racing Club Marocain' -> 'Racing Casablanca'; sem_data: 3 -> 0
+  1924/25: sem_data: 1 -> 0
+  1930/31: sem_data: 6 -> 0
+  1931/32: fora_janela: 6 -> 0
+  1934/35: fora_janela: 31 -> 0
+  1937/38: sem_data: 0 -> 4; fora_janela: 4 -> 0
+  1938/39: fora_janela: 54 -> 0
+  1939/40: sem_data: 7 -> 0
+  1943/44: fora_janela: 18 -> 0
+  1944/45: fora_janela: 30 -> 0
+  1945/46: sem_data: 15 -> 0
+  1972/73: vice: 'FUS Rabat' -> 'MAS Fès'; pos3: 'MAS Fès' -> 'Raja Casablanca'
+  1973/74: vice: 'FUS Rabat' -> 'Raja Casablanca'; pos3: '' -> 'DH El Jadida'; cla: 2 -> 16; num_clubes: '2' -> '16'; formato: 'sem jogos (só o campeão e o vice)' -> 'sem jogos (só a tabela final, da Wikipédia fr)'
+  2002/03: fora_janela: 224 -> 0; autores: 1 -> 0
+  2003/04: fora_janela: 192 -> 0; autores: 16 -> 12
+  2005/06: fora_janela: 136 -> 0
+  2006/07: fora_janela: 160 -> 0
+  2007/08: fora_janela: 200 -> 0
+  2008/09: fora_janela: 128 -> 0
+  2013/14: fora_janela: 144 -> 0
+  2017/18: fora_janela: 184 -> 0
+  2018/19: fora_janela: 208 -> 0
+  2019/20: fora_janela: 177 -> 0
+  2021/22: fora_janela: 128 -> 0
+  2023/24: fora_janela: 144 -> 0
+  edições com mudança por campo: {'vice': 3, 'sem_data': 6, 'fora_janela': 18, 'sem_rodada': 2, 'pos3': 2, 'cla': 1, 'num_clubes': 1, 'formato': 1, 'autores': 2}
+  clubes sumidos: ['Racing Club Marocain']
+  clubes novos: []
+  linhas de classificação que mudaram: 30 (lista no detalhe)
+  pares com nº de jogos diferente: 8; mando trocado: 0; placar diferente: 0; data diferente: 1658
+    nº jogos do par 1916/17 ['CA Marocain', 'Racing Casablanca']: 0 -> 1
+    nº jogos do par 1916/17 ['CA Marocain', 'Racing Club Marocain']: 1 -> 0
+    nº jogos do par 1916/17 ['Racing Casablanca', 'US Marocaine']: 0 -> 1
+    nº jogos do par 1916/17 ['Racing Club Marocain', 'US Marocaine']: 1 -> 0
+    nº jogos do par 1922/23 ['AS Marrakech', 'Racing Casablanca']: 0 -> 1
+    nº jogos do par 1922/23 ['AS Marrakech', 'Racing Club Marocain']: 1 -> 0
+    nº jogos do par 1922/23 ['Olympique Marocain', 'Racing Casablanca']: 0 -> 1
+    nº jogos do par 1922/23 ['Olympique Marocain', 'Racing Club Marocain']: 1 -> 0
+  pares com data que existia e sumiu: 4
+    1937/38 ['AS Tanger-Fès', 'Stade Marocain']: ['1937-10-24', '1938-02-29'] -> ['1937-10-24'] | obs: ['a página da RSSSF dá a data 29/02/1938, que não existe']
+    1937/38 ['ASPTT Casablanca', 'SA Marrakech']: ['1937-10-24', '1938-02-29'] -> ['1937-10-24'] | obs: ['a página da RSSSF dá a data 29/02/1938, que não existe']
+    1937/38 ['Olympique Marocain', 'USA Casablanca']: ['1937-10-24', '1938-02-29'] -> ['1937-10-24'] | obs: ['a página da RSSSF dá a data 29/02/1938, que não existe']
+    1937/38 ['Racing Casablanca', 'US Marocaine']: ['1937-10-24', '1938-02-29'] -> ['1937-10-24'] | obs: ['a página da RSSSF dá a data 29/02/1938, que não existe']
+  jogos com data mudada: 2258 em 29 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 4, 'mesmo dia': 198, 'fora da janela': 2155, 'data inválida': 13, 'autor com lixo': 2}
+  -- varreduras no pacote atual (mar-1)
+    contagem: {'mesmo dia': 9}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 10
+    2 jogos no mesmo dia: 1930/31 1931-05-24 Stade Marocain: US Marocaine 2-2 Stade Marocain (Final ) | Stade Marocain - US Marocaine (Final )
+    2 jogos no mesmo dia: 1930/31 1931-05-24 US Marocaine: US Marocaine 2-2 Stade Marocain (Final ) | Stade Marocain - US Marocaine (Final )
+    2 jogos no mesmo dia: 1939/40 1940-04-14 AS Tanger-Fès: US Marocaine 1-0 AS Tanger-Fès (Quartas de final ) | AS Tanger-Fès 3-2 ASPTT Rabat (Quartas de final )
+    2 jogos no mesmo dia: 1939/40 1940-04-21 Roches Noires: Roches Noires 2-1 SA Marrakech (Quartas de final ) | US Marocaine 5-1 Roches Noires (Semifinal )
+    2 jogos no mesmo dia: 1943/44 1944-04-23 Olympique Meknès: Olympique Meknès 2-1 US Oujda (Desempate do 2º lugar ) | US Oujda 0-1 Olympique Meknès (Desempate do 2º lugar )
+    2 jogos no mesmo dia: 1943/44 1944-04-23 US Oujda: Olympique Meknès 2-1 US Oujda (Desempate do 2º lugar ) | US Oujda 0-1 Olympique Meknès (Desempate do 2º lugar )
+    2 jogos no mesmo dia: 2019/20 2019-09-21 FUS Rabat: MC Oujda 2-1 FUS Rabat (Fase única 2) | FUS Rabat 5-2 Olympic Safi (Fase única 25)
+    2 jogos no mesmo dia: 2019/20 2019-09-27 MC Oujda: DH El Jadida 0-0 MC Oujda (Fase única 3) | RCA Zemamra 1-0 MC Oujda (Fase única 26)
+    2 jogos no mesmo dia: 2019/20 2019-10-06 DH El Jadida: DH El Jadida 0-1 Wydad Casablanca (Fase única 1) | DH El Jadida 1-2 FUS Rabat (Fase única 29)
+    excluído/anulado: 1959/60 14º Hassania Agadir J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='o Hassania Agadir desistiu depois do terremoto que destruiu Agadir em 29/02/1960; os resul'
+    excluído/anulado: 1959/60 14º Hassania Agadir J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='o Hassania Agadir desistiu depois do terremoto que destruiu Agadir em 29/02/1960; os resul'
+    2 jogos no mesmo dia: 1930/31 1931-05-24 Stade Marocain: US Marocaine 2-2 Stade Marocain (Final ) | Stade Marocain - US Marocaine (Final )
+    2 jogos no mesmo dia: 1930/31 1931-05-24 US Marocaine: US Marocaine 2-2 Stade Marocain (Final ) | Stade Marocain - US Marocaine (Final )
+    2 jogos no mesmo dia: 1939/40 1940-04-14 AS Tanger-Fès: US Marocaine 1-0 AS Tanger-Fès (Quartas de final ) | AS Tanger-Fès 3-2 ASPTT Rabat (Quartas de final )
+    2 jogos no mesmo dia: 1939/40 1940-04-21 Roches Noires: Roches Noires 2-1 SA Marrakech (Quartas de final ) | US Marocaine 5-1 Roches Noires (Semifinal )
+    2 jogos no mesmo dia: 1943/44 1944-04-23 Olympique Meknès: Olympique Meknès 2-1 US Oujda (Desempate do 2º lugar ) | US Oujda 0-1 Olympique Meknès (Desempate do 2º lugar )
+    2 jogos no mesmo dia: 1943/44 1944-04-23 US Oujda: Olympique Meknès 2-1 US Oujda (Desempate do 2º lugar ) | US Oujda 0-1 Olympique Meknès (Desempate do 2º lugar )
+    2 jogos no mesmo dia: 2019/20 2019-09-21 FUS Rabat: MC Oujda 2-1 FUS Rabat (Fase única 2) | FUS Rabat 5-2 Olympic Safi (Fase única 25)
+    2 jogos no mesmo dia: 2019/20 2019-09-27 MC Oujda: DH El Jadida 0-0 MC Oujda (Fase única 3) | RCA Zemamra 1-0 MC Oujda (Fase única 26)
+    2 jogos no mesmo dia: 2019/20 2019-10-06 DH El Jadida: DH El Jadida 0-1 Wydad Casablanca (Fase única 1) | DH El Jadida 1-2 FUS Rabat (Fase única 29)

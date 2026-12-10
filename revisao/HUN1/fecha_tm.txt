@@ -1,0 +1,260 @@
+### 1980/81 tm 306 pacote 306 :: {'par': 305, 'placar diferente': 3, 'sem par no pacote': 1, 'pacote sem tm': 1}
+  placar: 1980-09-06 Vasas x Ferencváros: pacote 2-1 ( ) | tm 0:1
+  placar: 1980-10-25 Vasas x Csepel: pacote 3-2 ( ) | tm 3:0
+  placar: 1981-03-21 Ferencváros x Vasas: pacote 1-0 ( ) | tm 1:2
+  sem par: tm 1981-06-17 Csepel x Debrecen 1:1; pacote invertido: []
+  só no pacote:  Liga Csepel 1-1 MTK 
+### 1981/82 tm 306 pacote 306 :: {'par': 306, 'placar diferente': 4}
+  placar: 1981-09-02 Békéscsaba x Honvéd: pacote 0-0 ( ) | tm 3:3
+  placar: 1981-09-02 Debrecen x Pécsi MFC: pacote 0-2 ( ) | tm 1:1
+  placar: 1982-02-27 Honvéd x Békéscsaba: pacote 3-3 ( ) | tm 0:0
+  placar: 1982-02-27 Pécsi MFC x Debrecen: pacote 1-1 ( ) | tm 2:0
+### 1982/83 tm 240 pacote 240 :: {'par': 240}
+### 1983/84 tm 240 pacote 238 :: {'par': 238, 'sem par no pacote': 2}
+  sem par: tm 1984-06-03 Volán x Honvéd 0:0; pacote invertido: []
+  sem par: tm 1984-06-03 Diósgyőr x Nyíregyháza 0:0; pacote invertido: []
+### 1984/85 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 3}
+  placar: 1984-09-29 Ferencváros x Honvéd: pacote 0-3 ( ) | tm 1:2
+  placar: 1985-04-06 Honvéd x Ferencváros: pacote 2-1 ( ) | tm 3:0
+  placar: 1985-04-06 Zalaegerszeg x Csepel: pacote 0-0 ( ) | tm 1:0
+### 1985/86 tm 240 pacote 240 :: {'par': 239, 'placar diferente': 14, 'sem par no pacote': 1, 'pacote sem tm': 1}
+  placar: 1985-08-14 Csepel x Videoton: pacote 0-1 ( ) | tm 0:2
+  placar: 1985-08-14 Újpest x MTK: pacote 2-1 ( ) | tm 1:3
+  placar: 1985-08-14 Zalaegerszeg x Haladás: pacote 2-0 ( ) | tm 2:2
+  placar: 1985-08-24 Videoton x Vasas: pacote 0-1 ( ) | tm 2:2
+  placar: 1985-08-31 Újpest x Csepel: pacote 0-0 ( ) | tm 1:2
+  placar: 1985-08-31 Győri ETO x Honvéd: pacote 0-1 ( ) | tm 1:1
+  placar: 1985-09-11 Zalaegerszeg x Újpest: pacote 1-0 ( ) | tm 1:1
+  placar: 1985-11-09 MTK x Újpest: pacote 3-1 ( ) | tm 1:2
+  placar: 1985-11-09 Haladás x Zalaegerszeg: pacote 2-2 ( ) | tm 0:2
+  placar: 1985-11-10 Videoton x Csepel: pacote 2-0 ( ) | tm 1:0
+  placar: 1986-03-01 Csepel x Újpest: pacote 2-1 ( ) | tm 0:0
+  placar: 1986-03-01 Honvéd x Győri ETO: pacote 1-1 ( ) | tm 1:0
+  placar: 1986-03-22 Újpest x Zalaegerszeg: pacote 1-1 ( ) | tm 0:1
+  sem par: tm 1986-03-22 Videoton x Vasas 0:1; pacote invertido: []
+  placar: 1986-04-19 Újpest x Győri ETO: pacote 2-3 ( ) | tm 1:3
+  só no pacote:  Liga Videoton 2-2 Győri ETO 
+### 1986/87 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 2}
+  placar: 1986-11-01 Siófok x Dunaújváros FC: pacote 1-0 ( ) | tm 0:0
+  placar: 1987-05-06 Dunaújváros FC x Siófok: pacote 0-0 ( ) | tm 0:1
+### 1987/88 tm 240 pacote 240 :: {'par': 240}
+### 1989/90 tm 240 pacote 240 :: {'par': 240}
+### 1990/91 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 1}
+  placar: 1990-11-18 Debrecen x Győri ETO: pacote 2-0 ( ) | tm 2:1
+### 1991/92 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 1}
+  placar: 1992-05-17 BVSC x Honvéd: pacote 1-0 ( ) | tm 1:4
+### 1992/93 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 1}
+  placar: 1993-05-01 BVSC x Békéscsaba: pacote 1-1 ( ) | tm 1:3
+### 1993/94 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 1}
+  placar: 1993-11-13 SFAC Sopron x Pécsi MFC: pacote 2-0 ( ) | tm 2:1
+### 1994/95 tm 240 pacote 240 :: {'par': 240, 'placar diferente': 1}
+  placar: 1994-10-01 Debrecen x Vasas: pacote 0-3 ( ) | tm 0:0
+### 1995/96 tm 240 pacote 240 :: {'par': 240}
+### 1996/97 tm 306 pacote 306 :: {'par': 306, 'placar diferente': 1}
+  placar: 1996-08-17 Békéscsaba x Győri ETO: pacote 5-0 ( ) | tm 4:0
+### 1997/98 tm 306 pacote 306 :: {'par': 306}
+### 1998/99 tm 306 pacote 306 :: {'par': 306, 'placar diferente': 2}
+  placar: 1998-08-29 Vasas x III. Kerületi TVE: pacote 0-3 ( ) | tm 6:0
+  placar: 1998-10-24 BVSC x Haladás: pacote 0-3 ( ) | tm 2:1
+### 1999/00 tm 293 pacote 291 :: {'par': 273, 'sem par no pacote': 20, 'placar diferente': 5, 'pacote sem tm': 18}
+  sem par: tm 1999-08-07 Siófok x Gázszer 0:1; pacote invertido: []
+  sem par: tm 1999-08-15 Gázszer x Ferencváros 3:2; pacote invertido: []
+  sem par: tm 1999-08-20 Honvéd x Gázszer 0:0; pacote invertido: []
+  placar: 1999-08-28 MTK x Siófok: pacote 3-1 ( ) | tm 2:1
+  sem par: tm 1999-08-28 Gázszer x Szeged LC 4:1; pacote invertido: []
+  sem par: tm 1999-09-11 Haladás x Gázszer 1:3; pacote invertido: []
+  sem par: tm 1999-09-18 Gázszer x Vasas 3:2; pacote invertido: []
+  sem par: tm 1999-09-24 Győri ETO x Gázszer 0:1; pacote invertido: []
+  sem par: tm 1999-10-02 Zalaegerszeg x Gázszer 5:0; pacote invertido: []
+  sem par: tm 1999-10-16 Gázszer x Vác 0:0; pacote invertido: []
+  sem par: tm 1999-10-25 MTK x Gázszer 1:1; pacote invertido: []
+  sem par: tm 1999-10-30 Gázszer x Dunaújváros FC 1:2; pacote invertido: []
+  sem par: tm 1999-11-06 Nyíregyháza x Gázszer 1:1; pacote invertido: []
+  placar: 1999-11-13 Haladás x Újpest: pacote 3-0 ( ) | tm 0:1
+  sem par: tm 1999-11-15 Gázszer x Diósgyőr 2:2; pacote invertido: []
+  sem par: tm 1999-12-01 Debrecen x Gázszer 1:1; pacote invertido: []
+  sem par: tm 1999-12-16 Gázszer x Újpest 1:4; pacote invertido: []
+  sem par: tm 1999-12-04 Tatabánya x Gázszer 0:0; pacote invertido: []
+  sem par: tm 1999-12-13 Gázszer x Nagykanizsa 1:0; pacote invertido: []
+  placar: 2000-03-03 Újpest x Dunaújváros FC: pacote 0-3 ( ) | tm 0:1
+  placar: 2000-03-04 Diósgyőr x Győri ETO: pacote 0-1 ( ) | tm 2:0
+  sem par: tm 2000-03-07 Vasas x Szeged LC 3:0; pacote invertido: []
+  placar: 2000-03-08 MTK x Nagykanizsa: pacote 2-1 ( ) | tm 3:1
+  sem par: tm 2000-03-11 Szeged LC x Pécsi MFC 0:3; pacote invertido: [('', '4-1')]
+  sem par: tm 2000-03-25 Nyíregyháza x Siófok 3:0; pacote invertido: [('', '0-2')]
+  só no pacote:  Liga Debrecen 1-1 Pécsi MFC 
+  só no pacote:  Liga Győri ETO 0-1 Pécsi MFC 
+  só no pacote:  Liga Haladás 1-3 Pécsi MFC 
+  só no pacote:  Liga Honvéd 0-0 Pécsi MFC 
+  só no pacote:  Liga MTK 1-1 Pécsi MFC 
+  só no pacote:  Liga Nyíregyháza 1-1 Pécsi MFC 
+  só no pacote:  Liga Pécsi MFC 2-2 Diósgyőr 
+  só no pacote:  Liga Pécsi MFC 1-2 Dunaújváros FC 
+  só no pacote:  Liga Pécsi MFC 3-2 Ferencváros 
+  só no pacote:  Liga Pécsi MFC 1-0 Nagykanizsa 
+  só no pacote:  Liga Pécsi MFC 4-1 Szeged LC 
+  só no pacote:  Liga Pécsi MFC 3-2 Vasas 
+  só no pacote:  Liga Pécsi MFC 0-0 Vác 
+  só no pacote:  Liga Pécsi MFC 1-4 Újpest 
+  só no pacote:  Liga Siófok 0-2 Nyíregyháza 
+  ... +3
+### 2001/02 tm 228 pacote 213 :: {'par': 212, 'com data': 202, 'sem par no pacote': 16, 'pacote sem tm': 1}
+  sem par: tm 2002-05-03 Sopron x Vasas 2:2; pacote invertido: []
+  sem par: tm 2002-05-04 Győri ETO x Honvéd 2:2; pacote invertido: []
+  sem par: tm 2002-05-04 Debrecen x Haladás 2:2; pacote invertido: []
+  sem par: tm 2002-05-10 Haladás x Győri ETO 0:3; pacote invertido: []
+  sem par: tm 2002-05-11 Sopron x Honvéd 3:3; pacote invertido: []
+  sem par: tm 2002-05-11 Debrecen x Vasas 6:3; pacote invertido: []
+  sem par: tm 2002-05-18 Vasas x Győri ETO 1:1; pacote invertido: []
+  sem par: tm 2002-05-18 Sopron x Debrecen 1:1; pacote invertido: []
+  sem par: tm 2002-05-18 Honvéd x Haladás 1:1; pacote invertido: []
+  sem par: tm 2002-05-22 Vasas x Haladás 2:1; pacote invertido: []
+  sem par: tm 2002-05-22 Honvéd x Debrecen 2:0; pacote invertido: []
+  sem par: tm 2002-05-22 Győri ETO x Sopron 0:0; pacote invertido: []
+  sem par: tm 2002-05-25 Videoton x Zalaegerszeg 2:1; pacote invertido: [('2002-05-25', '1-2')]
+  sem par: tm 2002-05-25 Honvéd x Vasas 3:1; pacote invertido: []
+  sem par: tm 2002-05-25 Debrecen x Győri ETO 4:0; pacote invertido: []
+  sem par: tm 2002-05-25 Sopron x Haladás 1:3; pacote invertido: []
+  só no pacote: 2002-05-25 Grupo do título Zalaegerszeg 1-2 Videoton 
+### 2002/03 tm 192 pacote 162 :: {'par': 162, 'com data': 162, 'sem par no pacote': 30}
+  sem par: tm 2003-04-12 Sopron x Dunaújváros FC 1:1; pacote invertido: []
+  sem par: tm 2003-04-12 Békéscsaba x Honvéd 3:1; pacote invertido: []
+  sem par: tm 2003-04-12 Videoton x Zalaegerszeg 2:0; pacote invertido: []
+  sem par: tm 2003-04-19 Honvéd x Videoton 1:0; pacote invertido: []
+  sem par: tm 2003-04-19 Dunaújváros FC x Békéscsaba 0:4; pacote invertido: []
+  sem par: tm 2003-04-19 Zalaegerszeg x Sopron 4:1; pacote invertido: []
+  sem par: tm 2003-04-23 Dunaújváros FC x Zalaegerszeg 2:3; pacote invertido: []
+  sem par: tm 2003-04-23 Sopron x Honvéd 3:2; pacote invertido: []
+  sem par: tm 2003-04-23 Videoton x Békéscsaba 3:0; pacote invertido: []
+  sem par: tm 2003-04-26 Honvéd x Zalaegerszeg 1:2; pacote invertido: []
+  sem par: tm 2003-04-26 Békéscsaba x Sopron 2:2; pacote invertido: []
+  sem par: tm 2003-04-26 Videoton x Dunaújváros FC 4:0; pacote invertido: []
+  sem par: tm 2003-04-16 Dunaújváros FC x Honvéd 1:3; pacote invertido: []
+  sem par: tm 2003-05-03 Sopron x Videoton 0:2; pacote invertido: []
+  sem par: tm 2003-05-03 Zalaegerszeg x Békéscsaba 3:0; pacote invertido: []
+  sem par: tm 2003-05-09 Honvéd x Békéscsaba 1:1; pacote invertido: []
+  sem par: tm 2003-05-10 Dunaújváros FC x Sopron 1:2; pacote invertido: []
+  sem par: tm 2003-05-10 Zalaegerszeg x Videoton 3:2; pacote invertido: []
+  sem par: tm 2003-05-14 Sopron x Zalaegerszeg 2:2; pacote invertido: []
+  sem par: tm 2003-05-14 Békéscsaba x Dunaújváros FC 2:0; pacote invertido: []
+  sem par: tm 2003-05-14 Videoton x Honvéd 1:2; pacote invertido: []
+  sem par: tm 2003-05-17 Békéscsaba x Videoton 1:0; pacote invertido: []
+  sem par: tm 2003-05-17 Zalaegerszeg x Dunaújváros FC 4:1; pacote invertido: []
+  sem par: tm 2003-05-17 Honvéd x Sopron 0:0; pacote invertido: []
+  sem par: tm 2003-05-23 Sopron x Békéscsaba 1:3; pacote invertido: []
+  sem par: tm 2003-05-23 Zalaegerszeg x Honvéd 3:1; pacote invertido: []
+  sem par: tm 2003-05-24 Dunaújváros FC x Videoton 2:2; pacote invertido: []
+  sem par: tm 2003-05-31 Honvéd x Dunaújváros FC 4:1; pacote invertido: []
+  sem par: tm 2003-05-31 Videoton x Sopron 1:2; pacote invertido: []
+  sem par: tm 2003-05-31 Békéscsaba x Zalaegerszeg 1:1; pacote invertido: []
+### 2003/04 tm 192 pacote 162 :: {'par': 162, 'com data': 162, 'data diferente': 1, 'data dif 1 dia': 1, 'sem par no pacote': 30}
+  sem par: tm 2004-04-10 Pécsi MFC x Zalaegerszeg 1:3; pacote invertido: []
+  sem par: tm 2004-04-10 Békéscsaba x Haladás 2:0; pacote invertido: []
+  sem par: tm 2004-04-10 Győri ETO x Videoton 0:4; pacote invertido: []
+  sem par: tm 2004-04-17 Videoton x Pécsi MFC 3:3; pacote invertido: []
+  sem par: tm 2004-04-17 Zalaegerszeg x Békéscsaba 3:0; pacote invertido: []
+  sem par: tm 2004-04-17 Haladás x Győri ETO 0:0; pacote invertido: []
+  sem par: tm 2004-04-21 Győri ETO x Békéscsaba 3:0; pacote invertido: []
+  sem par: tm 2004-04-21 Zalaegerszeg x Videoton 1:0; pacote invertido: []
+  sem par: tm 2004-04-21 Pécsi MFC x Haladás 2:0; pacote invertido: []
+  sem par: tm 2004-05-01 Békéscsaba x Pécsi MFC 1:1; pacote invertido: []
+  sem par: tm 2004-05-01 Győri ETO x Zalaegerszeg 2:1; pacote invertido: []
+  sem par: tm 2004-05-01 Haladás x Videoton 0:2; pacote invertido: []
+  sem par: tm 2004-05-08 Zalaegerszeg x Haladás 7:0; pacote invertido: []
+  sem par: tm 2004-05-08 Pécsi MFC x Győri ETO 0:2; pacote invertido: []
+  sem par: tm 2004-05-08 Videoton x Békéscsaba 1:3; pacote invertido: []
+  sem par: tm 2004-05-12 Zalaegerszeg x Pécsi MFC 2:0; pacote invertido: []
+  sem par: tm 2004-05-12 Videoton x Győri ETO 4:1; pacote invertido: []
+  sem par: tm 2004-05-12 Haladás x Békéscsaba 2:1; pacote invertido: []
+  sem par: tm 2004-05-15 Pécsi MFC x Videoton 3:3; pacote invertido: []
+  sem par: tm 2004-05-15 Békéscsaba x Zalaegerszeg 2:3; pacote invertido: []
+  sem par: tm 2004-05-15 Győri ETO x Haladás 3:2; pacote invertido: []
+  sem par: tm 2004-05-19 Videoton x Zalaegerszeg 5:0; pacote invertido: []
+  sem par: tm 2004-05-19 Haladás x Pécsi MFC 1:1; pacote invertido: []
+  sem par: tm 2004-05-19 Békéscsaba x Győri ETO 2:0; pacote invertido: []
+  sem par: tm 2004-05-22 Zalaegerszeg x Győri ETO 0:1; pacote invertido: []
+  sem par: tm 2004-05-22 Videoton x Haladás 6:1; pacote invertido: []
+  sem par: tm 2004-05-22 Pécsi MFC x Békéscsaba 3:0; pacote invertido: []
+  sem par: tm 2004-05-26 Győri ETO x Pécsi MFC 1:3; pacote invertido: []
+  sem par: tm 2004-05-26 Békéscsaba x Videoton 2:0; pacote invertido: []
+  sem par: tm 2004-05-26 Haladás x Zalaegerszeg 1:1; pacote invertido: []
+### 2004/05 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 10, 'data dif 1 dia': 7, 'data dif >1 dia': 3}
+  data: Újpest x MTK 2-0: pacote 2004-10-20 | tm 2004-08-20 (rodada tm 2)
+  data: Diósgyőr x Zalaegerszeg 2-1: pacote 2004-10-20 | tm 2004-09-19 (rodada tm 5)
+  data: Békéscsaba x Nyíregyháza 2-3: pacote 2005-03-12 | tm 2005-04-20 (rodada tm 16)
+### 2005/06 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 2, 'data dif 1 dia': 1, 'data dif >1 dia': 1}
+  data: Honvéd x Videoton 1-1: pacote 2006-04-20 | tm 2006-03-11 (rodada tm 18)
+### 2006/07 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 7, 'data dif 1 dia': 4, 'placar diferente': 2, 'data dif >1 dia': 3}
+  placar: 2006-09-10 REAC x Honvéd: pacote 1-2 ( 2007-03-10) | tm 3:4
+  data: REAC x Honvéd 1-2: pacote 2007-03-10 | tm 2006-09-10 (rodada tm 5)
+  data: Újpest x Honvéd 4-2: pacote 2007-02-26 | tm 2007-02-24 (rodada tm 18)
+  placar: 2007-03-10 Honvéd x REAC: pacote 4-3 ( 2006-09-10) | tm 2:1
+  data: Honvéd x REAC 4-3: pacote 2006-09-10 | tm 2007-03-10 (rodada tm 20)
+### 2007/08 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 5, 'data dif >1 dia': 2, 'data dif 1 dia': 3}
+  data: Nyíregyháza x Győri ETO 1-0: pacote 2007-08-29 | tm 2007-07-29 (rodada tm 1)
+  data: Honvéd x Sopron 3-0: pacote 2008-03-03 | tm 2008-03-01 (rodada tm 17)
+### 2008/09 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 3, 'data dif >1 dia': 1, 'data dif 1 dia': 2}
+  data: Győri ETO x Haladás 3-3: pacote 2009-04-29 | tm 2009-05-13 (rodada tm 16)
+### 2009/10 tm 240 pacote 240 :: {'par': 239, 'com data': 239, 'sem par no pacote': 1, 'data diferente': 4, 'data dif 1 dia': 4, 'pacote sem tm': 1}
+  sem par: tm 2009-11-29 Debrecen x Zalaegerszeg 5:3; pacote invertido: [('2009-11-29', '3-5'), ('2010-03-27', '4-1')]
+  só no pacote: 2009-11-29 Liga Zalaegerszeg 3-5 Debrecen 
+### 2010/11 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 3, 'data dif 1 dia': 1, 'placar diferente': 2, 'data dif >1 dia': 2}
+  placar: 2010-11-07 Debrecen x Szolnoki MÁV: pacote 2-1 ( 2011-05-10) | tm 4:0
+  data: Debrecen x Szolnoki MÁV 2-1: pacote 2011-05-10 | tm 2010-11-07 (rodada tm 13)
+  placar: 2011-05-10 Szolnoki MÁV x Debrecen: pacote 0-4 ( 2010-11-07) | tm 1:2
+  data: Szolnoki MÁV x Debrecen 0-4: pacote 2010-11-07 | tm 2011-05-10 (rodada tm 28)
+### 2011/12 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 2, 'data dif 1 dia': 2, 'placar diferente': 1}
+  placar: 2012-04-21 Ferencváros x Kecskemét: pacote 3-0 (awd 2012-04-21) | tm 2:1
+### 2012/13 tm 240 pacote 240 :: {'par': 240, 'com data': 240}
+### 2013/14 tm 240 pacote 240 :: {'par': 240, 'com data': 240, 'data diferente': 4, 'data dif >1 dia': 4}
+  data: Pécsi MFC x MTK 1-0: pacote 2014-07-26 | tm 2014-03-16 (rodada tm 20)
+  data: Kecskemét x Ferencváros 0-0: pacote 2014-07-26 | tm 2014-03-23 (rodada tm 21)
+  data: Diósgyőr x Puskás Akadémia 2-3: pacote 2014-07-26 | tm 2014-03-29 (rodada tm 22)
+  data: Haladás x Újpest 1-0: pacote 2014-07-26 | tm 2014-03-30 (rodada tm 22)
+### 2014/15 tm 240 pacote 240 :: {'par': 237, 'com data': 237, 'sem par no pacote': 3, 'data diferente': 2, 'data dif 1 dia': 2, 'pacote sem tm': 3}
+  sem par: tm 2014-08-09 Pápa x Kecskemét 3:2; pacote invertido: [('2014-08-09', '2-3'), ('2015-02-28', '3-2')]
+  sem par: tm 2014-08-30 Videoton x Puskás Akadémia 3:0; pacote invertido: [('2014-08-30', '0-3'), ('2015-03-21', '0-0')]
+  sem par: tm 2014-09-13 Nyíregyháza x Dunaújváros PASE 0:0; pacote invertido: [('2014-09-13', '0-0'), ('2015-04-04', '3-0')]
+  só no pacote: 2014-08-09 Liga Kecskemét 2-3 Pápa 
+  só no pacote: 2014-08-30 Liga Puskás Akadémia 0-3 Videoton 
+  só no pacote: 2014-09-13 Liga Dunaújváros PASE 0-0 Nyíregyháza 
+### 2015/16 tm 198 pacote 198 :: {'par': 198, 'com data': 198, 'data diferente': 4, 'data dif >1 dia': 3, 'data dif 1 dia': 1}
+  data: Békéscsaba x MTK 1-1: pacote 2015-10-27 | tm 2015-10-03 (rodada tm 11)
+  data: Haladás x Videoton 1-0: pacote 2015-10-28 | tm 2015-10-24 (rodada tm 13)
+  data: Békéscsaba x Újpest 1-0: pacote 2016-04-12 | tm 2016-03-19 (rodada tm 26)
+### 2016/17 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+### 2017/18 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+### 2018/19 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+### 2019/20 tm 198 pacote 198 :: {'par': 198, 'com data': 198, 'placar diferente': 1}
+  placar: 2020-02-22 Mezőkövesd x Ferencváros: pacote 3-0 ( 2020-02-22) | tm 1:6
+### 2020/21 tm 198 pacote 198 :: {'par': 198, 'com data': 198, 'data diferente': 1, 'data dif >1 dia': 1}
+  data: Videoton x Diósgyőr 1-3: pacote 2021-02-20 | tm 2021-05-09 (rodada tm 22)
+### 2021/22 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+### 2022/23 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+### 2023/24 tm 198 pacote 198 :: {'par': 197, 'com data': 197, 'placar diferente': 1, 'data diferente': 1, 'data dif >1 dia': 1, 'sem par no pacote': 1, 'pacote sem tm': 1}
+  placar: 2024-02-07 Kisvárda x Videoton: pacote 1-0 ( 2024-04-28) | tm 1:2
+  data: Kisvárda x Videoton 1-0: pacote 2024-04-28 | tm 2024-02-07 (rodada tm 19)
+  sem par: tm 2024-04-28 Kisvárda x Videoton 1:0; pacote invertido: [('2024-02-07', '1-2')]
+  só no pacote: 2024-02-07 Liga Videoton 1-2 Kisvárda 
+### 2024/25 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+### 2025/26 tm 198 pacote 198 :: {'par': 198, 'com data': 198}
+TOTAL {'par': 10268, 'placar diferente': 46, 'sem par no pacote': 105, 'pacote sem tm': 26, 'com data': 5339, 'data diferente': 49, 'data dif 1 dia': 28, 'data dif >1 dia': 21}
+1980/81 clubes 18: fecham tm 14 | fecham jogos do pacote 18 tm não fecha: ['Vasas', 'Debrecen', 'Csepel', 'MTK']
+1981/82 clubes 18: fecham tm 18 | fecham jogos do pacote 18 tm não fecha: []
+1982/83 clubes 16: fecham tm 16 | fecham jogos do pacote 16 tm não fecha: []
+1983/84 clubes 16: fecham tm 12 | fecham jogos do pacote 12 tm não fecha: ['Honvéd', 'Volán', 'Nyíregyháza', 'Diósgyőr']
+1984/85 clubes 16: fecham tm 14 | fecham jogos do pacote 16 tm não fecha: ['Zalaegerszeg', 'Csepel']
+1985/86 clubes 16: fecham tm 14 | fecham jogos do pacote 14 tm não fecha: ['Győri ETO', 'Vasas']
+1986/87 clubes 16: fecham tm 16 | fecham jogos do pacote 16 tm não fecha: []
+1987/88 clubes 16: fecham tm 16 | fecham jogos do pacote 16 tm não fecha: []
+1989/90 clubes 16: fecham tm 16 | fecham jogos do pacote 16 tm não fecha: []
+1990/91 clubes 16: fecham tm 14 | fecham jogos do pacote 16 tm não fecha: ['Győri ETO', 'Debrecen']
+1991/92 clubes 16: fecham tm 16 | fecham jogos do pacote 14 tm não fecha: []
+1992/93 clubes 16: fecham tm 16 | fecham jogos do pacote 14 tm não fecha: []
+1993/94 clubes 16: fecham tm 16 | fecham jogos do pacote 14 tm não fecha: []
+1994/95 clubes 16: fecham tm 14 | fecham jogos do pacote 16 tm não fecha: ['Debrecen', 'Vasas']
+1995/96 clubes 16: fecham tm 16 | fecham jogos do pacote 16 tm não fecha: []
+1996/97 clubes 18: fecham tm 18 | fecham jogos do pacote 16 tm não fecha: []
+1997/98 clubes 18: fecham tm 18 | fecham jogos do pacote 18 tm não fecha: []
+1998/99 clubes 18: fecham tm 14 | fecham jogos do pacote 18 tm não fecha: ['Vasas', 'Haladás', 'BVSC', 'III. Kerületi TVE']
+1999/00 clubes 18: fecham tm 0 | fecham jogos do pacote 0 tm não fecha: ['Dunaújváros FC', 'MTK', 'Vasas', 'Tatabánya', 'Ferencváros', 'Debrecen', 'Pécsi MFC', 'Győri ETO']

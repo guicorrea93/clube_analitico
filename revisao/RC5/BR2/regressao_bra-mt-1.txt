@@ -1,0 +1,30 @@
+# bra-mt-1: 03/12 (fd10782e) x atual
+edições: 88 -> 88; jogos: 4024 -> 4019; gols: 11039 -> 10981; clubes.csv: 71 -> 71
+clubes novos no clubes.csv: []
+clubes sumidos do clubes.csv: []
+1937: gols 205->190
+1943: vice 'Dom Bosco-MT'->'Mixto'; terceiro 'Mixto'->'Dom Bosco-MT'
+1945: gols 42->39
+1947: vice 'Dom Bosco-MT'->'Americano-MT'; terceiro 'Americano-MT'->'Paulistano-MT'
+1950: vice 'Dom Bosco-MT'->'Mixto'; terceiro 'Mixto'->'Dom Bosco-MT'; gols 165->159
+1951: vice 'Americano-MT'->'Dom Bosco-MT'; terceiro 'Dom Bosco-MT'->'Atlético-MT'
+1953: vice 'Americano-MT'->'Mato Grosso EC'; terceiro 'Mato Grosso EC'->'Dom Bosco-MT'
+1976: jogos 17->16; gols 44->39
+1978: vazias 52->0; fora 0->30
+1979: terceiro 'União-MT'->'Dom Bosco-MT'
+1984: vazias 29->0
+1991: vazias 117->0
+1994: gols 273->270
+1999: terceiro 'Mato Grosso EC'->'Diamantino'; gols 280->277
+2000: terceiro 'Berga'->'Mixto'
+2001: terceiro 'Sinop'->'Mixto'
+2004: jogos 143->142; gols 433->430
+2006: jogos 117->116; gols 325->323
+2009: terceiro 'Sorriso EC'->'Vila Aurora'; gols 389->386
+2011: jogos 76->74; gols 213->207
+2013: gols 179->176
+2018: gols 157->154
+2019: gols 143->140
+edições com mudança: 23
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{}

@@ -1,0 +1,64 @@
+######## rsa-1: edições 55 -> 55; jogos 8108 -> 8108; clubes 89 -> 90
+  1991: pos3: 'Fairway Stars' -> 'Free State Stars'
+  edições com mudança por campo: {'sem_rodada': 4, 'pos3': 1, 'autores': 5}
+  clubes sumidos: ['Fairway Stars']
+  clubes novos: ['Highlands Park (1990)', 'Welkom Eagles']
+  linhas de classificação que mudaram: 12 (lista no detalhe)
+  pares com nº de jogos diferente: 102; mando trocado: 1; placar diferente: 0; data diferente: 108
+    nº jogos do par 1992 ['AmaZulu', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['AmaZulu', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['AmaZulu', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['AmaZulu', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Bloemfontein Celtic', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Bloemfontein Celtic', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Bush Bucks', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Bush Bucks', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Bush Bucks', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Bush Bucks', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Cape Town Spurs', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Cape Town Spurs', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Cape Town Spurs', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Cape Town Spurs', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Chatsworth Rangers', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Chatsworth Rangers', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Chatsworth Rangers', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Chatsworth Rangers', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Crusaders United', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Crusaders United', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Crusaders United', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Crusaders United', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Dangerous Darkies', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Dangerous Darkies', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Dangerous Darkies', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Dangerous Darkies', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Dynamos (África do Sul)', 'Fairway Stars']: 1 -> 0
+    nº jogos do par 1992 ['Dynamos (África do Sul)', 'Free State Stars']: 0 -> 1
+    nº jogos do par 1992 ['Dynamos (África do Sul)', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Dynamos (África do Sul)', 'Highlands Park (1990)']: 0 -> 1
+    nº jogos do par 1992 ['Fairway Stars', 'Highlands Park (1959)']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Jomo Cosmos']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Kaizer Chiefs']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Mamelodi Sundowns']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Moroka Swallows']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Orlando Pirates']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Santos (África do Sul)']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Vaal Reef Stars']: 1 -> 0
+    nº jogos do par 1992 ['Fairway Stars', 'Wits University']: 1 -> 0
+    nº jogos do par 1992 ['Free State Stars', 'Highlands Park (1990)']: 0 -> 1
+    ... +62 (detalhe)
+    placar/mando 2008/09 ['Moroka Swallows', 'Platinum Stars']: [('Moroka Swallows', '0', '0', ''), ('Moroka Swallows', '1', '2', '')] -> [('Moroka Swallows', '0', '0', ''), ('Platinum Stars', '2', '1', '')]
+  pares com data que existia e sumiu: 0
+  jogos com data mudada: 154 em 9 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 1, 'mesmo dia': 20, 'autor com lixo': 9}
+  -- varreduras no pacote atual (rsa-1)
+    contagem: {'mesmo dia': 5}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 3
+    2 jogos no mesmo dia: 2000/01 2000-10-01 Tembisa Classic: Orlando Pirates 1-2 Tembisa Classic (Fase única 4) | Tembisa Classic 0-0 Jomo Cosmos (Fase única 10)
+    2 jogos no mesmo dia: 2003/04 2004-03-21 Mamelodi Sundowns: Mamelodi Sundowns 0-2 Kaizer Chiefs (Fase única ) | AmaZulu 1-1 Mamelodi Sundowns (Fase única )
+    excluído/anulado: 2024/25 16º Royal AM J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results'
+    excluído/anulado: 2024/25 16º Royal AM J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results'
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Jomo Cosmos: Jomo Cosmos 2-1 Mother City (Fase única 14) | Mother City 1-2 Jomo Cosmos (Fase única 31)
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Mother City: Jomo Cosmos 2-1 Mother City (Fase única 14) | Mother City 1-2 Jomo Cosmos (Fase única 31)
+    2 jogos no mesmo dia: 2000/01 2000-10-01 Tembisa Classic: Orlando Pirates 1-2 Tembisa Classic (Fase única 4) | Tembisa Classic 0-0 Jomo Cosmos (Fase única 10)
+    2 jogos no mesmo dia: 2000/01 2000-11-15 Santos (África do Sul): Santos (África do Sul) 0-1 Free State Stars (Fase única 11) | Mamelodi Sundowns 0-2 Santos (África do Sul) (Fase única 14)
+    2 jogos no mesmo dia: 2003/04 2004-03-21 Mamelodi Sundowns: Mamelodi Sundowns 0-2 Kaizer Chiefs (Fase única ) | AmaZulu 1-1 Mamelodi Sundowns (Fase única )

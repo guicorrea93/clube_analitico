@@ -1,0 +1,21 @@
+== arg-1: 170 -> 170
+  SAIU: []
+  ENTROU: []
+== uru-1: 36 -> 39
+  SAIU: []
+  ENTROU: [('2003', 'Juventud de Las Piedras'), ('2003', 'River Plate de Montevideo'), ('2003', 'Villa Española')]
+== par-1: 58 -> 58
+  SAIU: []
+  ENTROU: []
+== chi-1: 48 -> 105
+  SAIU: [('1982', 'Rangers de Talca'), ('1997 Apertura', 'Deportes Antofagasta'), ('1997 Apertura', 'Unión Española'), ('2020', 'Coquimbo Unido'), ('2020', 'Deportes Iquique')]
+  ENTROU: [('1958', 'Green Cross de Santiago'), ('1960', 'Magallanes'), ('1962', 'Green Cross de Santiago'), ('1963', "O'Higgins"), ('1964', 'Ferrobádminton'), ('1965', 'Coquimbo Unido'), ('1968', 'Unión San Felipe'), ('1969', 'Santiago Morning'), ('1970', 'Palestino'), ('1971', 'Audax Italiano'), ('1973', 'Universidad Católica'), ('1975', 'Magallanes'), ('1976', 'Deportes La Serena'), ('1976', 'Naval de Talcahuano'), ('1976', 'Rangers de Talca'), ('1977', 'Santiago Wanderers'), ('1980', 'Coquimbo Unido'), ('1980', 'Deportes Aviación'), ('1980', 'Deportes Temuco'), ('1980', 'Lota Schwager'), ('1980', 'Santiago Wanderers'), ('1984', 'Coquimbo Unido'), ('1984', 'Deportes Antofagasta'), ('1984', 'Deportes La Serena'), ('1984', 'Deportes Temuco'), ('1984', 'Fernández Vial'), ('1984', 'Regional Atacama'), ('1984', 'Santiago Wanderers'), ('1984', 'Trasandino'), ('1985', "O'Higgins"), ('1985', 'San Marcos de Arica'), ('1985', 'Unión La Calera'), ('1986', 'Audax Italiano'), ('1986', 'Magallanes'), ('1986', 'Unión San Felipe'), ('1987', 'Lota Schwager'), ('1987', 'Rangers de Talca'), ('1987', 'San Luis de Quillota'), ('1988', 'Palestino'), ('1988', 'Universidad de Chile'), ('1989', 'Deportes Valdivia'), ('1989', 'Rangers de Talca'), ('1989', 'Unión San Felipe'), ('1990', 'Deportes Iquique'), ('1990', 'Huachipato'), ('1991', 'Provincial Osorno'), ('1991', 'Santiago Wanderers'), ('1992', 'Cobresal'), ('1992', 'Fernández Vial'), ('1992', 'Huachipato'), ('1993', 'Deportes Concepción'), ('1993', 'Deportes Iquique'), ('1993', 'Deportes Melipilla'), ('1994', 'Cobresal'), ('1994', 'Rangers de Talca'), ('1995', 'Deportes La Serena'), ('1995', 'Everton de Viña del Mar'), ('1999', 'Deportes La Serena'), ('1999', 'Rangers de Talca'), ('2001', 'Deportes Puerto Montt'), ('2001', "O'Higgins"), ('2020', 'Universidad de Concepción')]
+== col-1: 43 -> 46
+  SAIU: []
+  ENTROU: [('2021 Apertura', 'Boyacá Chicó'), ('2021 Finalización', 'Atlético Huila'), ('2021 Finalización', 'Deportes Quindío')]
+== per-1: 177 -> 177
+  SAIU: []
+  ENTROU: []
+== ecu-1: 141 -> 142
+  SAIU: []
+  ENTROU: [('2005 Apertura', 'Deportivo Quevedo')]

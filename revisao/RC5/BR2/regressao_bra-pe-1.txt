@@ -1,0 +1,57 @@
+# bra-pe-1: 03/12 (fd10782e) x atual
+edições: 112 -> 112; jogos: 8749 -> 9111; gols: 27705 -> 28708; clubes.csv: 71 -> 71
+clubes novos no clubes.csv: ['1º de Maio de Petrolina', 'Ferroviário do Recife', 'Paulistano-PE', 'Vitória-PE']
+clubes sumidos do clubes.csv: ['16927', '1° de Maio', '66985', 'Ferroviário Recife']
+1955: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1956: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1957: vice 'Sport'->'Náutico'; terceiro 'Náutico'->'Sport'; clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1958: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1959: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1960: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1961: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1962: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1963: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1964: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1965: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1966: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1967: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1968: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1969: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1970: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1971: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1972: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1973: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1974: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1975: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1976: gols 303->304; clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1978: vazias 46->0; clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1979: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1980: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1981: clubes nos jogos +['Ferroviário do Recife']; clubes nos jogos -['Ferroviário Recife']
+1982: clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1983: clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1984: gols 180->177; clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1985: clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1986: jogos 116->114; gols 332->325; clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1987: clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1988: clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1989: clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1990: terceiro 'Central'->'Náutico'; jogos 37->139; gols 93->357; clubes nos jogos +['Ferroviário do Recife', 'Paulistano-PE']; clubes nos jogos -['66985', 'Ferroviário Recife']
+1991: terceiro ''->'Santa Cruz'; jogos 2->91; gols 9->286; nclf 2->13; clubes nos jogos +['América-PE', 'Atlético Caruaru', 'Central', 'Estudantes', 'Ferroviário do Recife', 'Paulistano-PE', 'Santa Cruz', 'Santo Amaro-PE', 'Sete de Setembro-PE', 'Vitória-PE', 'Íbis']
+1992: terceiro ''->'Santa Cruz'; jogos 0->101; gols 0->255; nclf 0->9; clubes nos jogos +['América-PE', 'Central', 'Destilaria', 'Estudantes', 'Náutico', 'Paulistano-PE', 'Santa Cruz', 'Sport', 'Vitória-PE']
+1993: terceiro ''->'Sport'; jogos 0->93; gols 0->273; nclf 0->9; clubes nos jogos +['América-PE', 'Central', 'Destilaria', 'Estudantes', 'Náutico', 'Paulistano-PE', 'Santa Cruz', 'Sport', 'Vitória-PE']
+1994: terceiro 'Porto-PE'->'Ypiranga-PE'; clubes nos jogos +['Ferroviário do Recife', 'Vitória-PE']; clubes nos jogos -['16927', 'Ferroviário Recife']
+1995: clubes nos jogos +['Vitória-PE']; clubes nos jogos -['16927']
+1996: clubes nos jogos +['Vitória-PE']; clubes nos jogos -['16927']
+1997: clubes nos jogos +['Vitória-PE']; clubes nos jogos -['16927']
+1998: terceiro '16927'->'Vitória-PE'; clubes nos jogos +['Ferroviário do Recife', 'Vitória-PE']; clubes nos jogos -['16927', 'Ferroviário Recife']
+2000: terceiro 'Náutico'->'Santo Amaro-PE'; vazias 0->1; fora 1->0; fora_larga 1->0
+2001: jogos 136->135; gols 378->377
+2003: jogos 115->111; gols 375->363; fora 4->0; fora_larga 4->0; clubes nos jogos +['1º de Maio de Petrolina']; clubes nos jogos -['1° de Maio']
+2007: jogos 97->92; gols 285->269
+2014: jogos 147->140; gols 326->311; fora 65->28; fora_larga 34->0
+2015: terceiro 'Central'->'Sport'; jogos 128->124; gols 303->292; fora 28->24; fora_larga 4->0
+2024: terceiro 'Santa Cruz'->'Retrô FC'; gols 136->134
+edições com mudança: 50
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{}

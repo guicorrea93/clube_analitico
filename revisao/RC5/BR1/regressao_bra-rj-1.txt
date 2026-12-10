@@ -1,0 +1,90 @@
+# bra-rj-1: fd10782e x atual
+edições 129 -> 129; jogos 14144 -> 14054; linhas cf 1544 -> 1544
+clubes.csv: 83 -> 84; sumiram: ['Barra-RJ', 'Petropolitano F.C']; novos: ['AA Cabofriense', 'Barra FC', 'Petropolitano']
+1907: cf_vice 'Botafogo'->'Paysandu-RJ' | terceiro 'Football and Athletic'->'Paysandu-RJ' | gols 42->40
+1908: vice 'Botafogo'->'América-RJ' | cf_vice 'Botafogo'->'América-RJ' | terceiro 'América-RJ'->'Botafogo'
+1912 AFRJ: clubes nos jogos -['Petropolitano F.C'] +['Petropolitano']
+1912 LMSA: gols 272->266
+1915: vice 'Rio Cricket'->'Fluminense' | cf_vice 'Rio Cricket'->'Fluminense' | terceiro 'Andarahy'->'América-RJ'
+1921: vice 'Americano FC Rio'->'América-RJ' | cf_vice 'Americano FC Rio'->'América-RJ' | terceiro 'Palmeiras-RJ'->'Americano FC Rio'
+1922: vice 'Vasco'->'Flamengo' | cf_vice 'Vasco'->'Flamengo' | terceiro 'Villa Isabel'->'Vasco'
+1923: vice 'Villa Isabel'->'Flamengo' | cf_vice 'Villa Isabel'->'Flamengo' | terceiro 'Mangueira'->'Villa Isabel'
+1928: jogos 110->100 | gols 440->430
+1933 AMEA: vice 'Andarahy'->'Olaria' | cf_vice 'Andarahy'->'Olaria' | terceiro 'Olaria'->'Andarahy'
+1934 AMEA: gols 182->179
+1952: vice 'Fluminense'->'Flamengo' | cf_vice 'Fluminense'->'Flamengo' | terceiro 'Flamengo'->'Fluminense' | jogos 120->110 | gols 504->456 | vazias 35->25
+1953: terceiro 'Vasco'->'Botafogo' | jogos 160->147 | gols 562->504 | vazias 42->29
+1955: vice 'Vasco'->'América-RJ' | cf_vice 'Vasco'->'América-RJ' | terceiro 'América-RJ'->'Vasco'
+1971: terceiro 'Olaria'->'Flamengo'
+1972: vice 'Vasco'->'Fluminense' | cf_vice 'Vasco'->'Fluminense' | terceiro 'Fluminense'->'Vasco'
+1974: vice 'América-RJ'->'Vasco' | cf_vice 'América-RJ'->'Vasco' | terceiro 'Vasco'->'América-RJ'
+1975: vice 'Vasco'->'Botafogo' | cf_vice 'Vasco'->'Botafogo' | terceiro 'Botafogo'->'Vasco'
+1983: vice 'Bangu'->'Flamengo' | cf_vice 'Bangu'->'Flamengo' | terceiro 'Flamengo'->'Bangu'
+1984: jogos 143->135 | gols 294->275 | vazias 25->17
+1987: terceiro 'Fluminense'->'Bangu' | clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+1988: clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+1989: clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+1990: clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+1991: jogos 265->260 | gols 532->523 | vazias 144->139 | clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+1992: clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+1993: jogos 267->266
+1995: clubes nos jogos -['Barra-RJ'] +['Barra FC']
+1996: jogos 160->132 | gols 431->344
+1997: terceiro 'Flamengo'->'Fluminense'
+1998: vice 'Friburguense'->'Flamengo' | cf_vice 'Friburguense'->'Flamengo' | terceiro 'Madureira'->'Fluminense'
+1999: terceiro 'Olaria'->'Fluminense' | clubes nos jogos -['Cabofriense'] +['AA Cabofriense']
+2000: jogos 153->151 | gols 454->449
+2001: jogos 133->131 | gols 400->397
+2005: jogos 75->74 | gols 220->219
+2006: jogos 75->74 | gols 252->248
+2007: jogos 78->77 | gols 272->267
+2013: vice 'Fluminense'->'Flamengo' | cf_vice 'Fluminense'->'Flamengo' | terceiro 'Flamengo'->'Fluminense'
+2015: terceiro 'Flamengo'->'Boavista-RJ'
+2017: vice 'Cabofriense'->'Fluminense' | cf_vice 'Cabofriense'->'Fluminense' | terceiro 'Carapebus'->'Vasco'
+2018: vice 'Flamengo'->'Vasco' | cf_vice 'Flamengo'->'Vasco' | terceiro 'Vasco'->'Flamengo'
+2019: jogos 109->103 | gols 248->231 | fora 6->0
+2020: vice 'Boavista-RJ'->'Fluminense' | cf_vice 'Boavista-RJ'->'Fluminense' | terceiro 'Fluminense'->'Volta Redonda' | jogos 109->107 | gols 257->253 | fora 5->0
+2023: terceiro 'Botafogo'->'Vasco'
+2025: vice 'Sampaio Corrêa-RJ'->'Fluminense' | cf_vice 'Sampaio Corrêa-RJ'->'Fluminense' | terceiro 'Fluminense'->'Volta Redonda'
+2026: terceiro 'Botafogo'->'Vasco'
+edições com mudança: 46
+
+## Varreduras no pacote atual
+contagem: {'jogo repetido (mesmo dia, mesmos clubes) x2': 3, 'clube 2 jogos no mesmo dia': 34}
+jogo repetido (mesmo dia, mesmos clubes) x2: 1913 1913-11-30 América-RJ x São Cristóvão
+jogo repetido (mesmo dia, mesmos clubes) x2: 1919 1920-01-06 Carioca FC x Palmeiras-RJ
+jogo repetido (mesmo dia, mesmos clubes) x2: 2000 2000-03-19 Americano-RJ x Volta Redonda
+clube 2 jogos no mesmo dia: 1907 1907-06-16 Paysandu-RJ: Botafogo 5-3 Paysandu-RJ; Paysandu-RJ 1-3 Fluminense
+clube 2 jogos no mesmo dia: 1924 AMEA 1924-10-19 SC Brasil-RJ: Hellênico 4-3 SC Brasil-RJ; Fluminense 7-0 SC Brasil-RJ
+clube 2 jogos no mesmo dia: 1924 AMEA 1924-10-19 Fluminense: América-RJ 0-3 Fluminense; Fluminense 7-0 SC Brasil-RJ
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Fluminense: Fluminense 2-3 Flamengo; Fluminense 1-3 Syrio e Libanez
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Flamengo: Fluminense 2-3 Flamengo; Flamengo 1-2 Vasco
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Andarahy: Villa Isabel 3-2 Andarahy; Andarahy 4-6 São Cristóvão
+clube 2 jogos no mesmo dia: 1928 1928-09-23 SC Brasil-RJ: SC Brasil-RJ 1-2 Syrio e Libanez; Bangu 5-0 SC Brasil-RJ
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Syrio e Libanez: SC Brasil-RJ 1-2 Syrio e Libanez; Fluminense 1-3 Syrio e Libanez
+clube 2 jogos no mesmo dia: 1928 1928-09-23 São Cristóvão: Botafogo 2-1 São Cristóvão; Andarahy 4-6 São Cristóvão
+clube 2 jogos no mesmo dia: 1928 1928-09-23 Bangu: Bangu 1-2 América-RJ; Bangu 5-0 SC Brasil-RJ
+clube 2 jogos no mesmo dia: 1959 1959-12-20 Botafogo: Botafogo 3-3 Fluminense; Botafogo 2-0 Bangu
+clube 2 jogos no mesmo dia: 1964 1964-10-04 Olaria: Olaria 1-1 América-RJ; Olaria 4-1 Canto do Rio
+clube 2 jogos no mesmo dia: 1964 1964-10-04 América-RJ: Olaria 1-1 América-RJ; América-RJ 0-0 Bonsucesso
+clube 2 jogos no mesmo dia: 1972 1972-08-26 São Cristóvão: Olaria 0-0 São Cristóvão; América-RJ 4-1 São Cristóvão
+clube 2 jogos no mesmo dia: 1976 1976-04-14 Vasco: Vasco 2-0 São Cristóvão; Vasco 4-0 Goytacaz
+clube 2 jogos no mesmo dia: 1976 1976-04-14 São Cristóvão: Vasco 2-0 São Cristóvão; São Cristóvão 1-2 Fluminense
+clube 2 jogos no mesmo dia: 1979 1979-06-14 Botafogo: Botafogo 7-1 AD Niterói; Botafogo 0-0 Americano-RJ
+clube 2 jogos no mesmo dia: 1979 1979-06-14 Americano-RJ: Bonsucesso 2-2 Americano-RJ; Botafogo 0-0 Americano-RJ
+clube 2 jogos no mesmo dia: 1982 1982-09-29 Americano-RJ: Americano-RJ 1-2 Campo Grande-RJ; Americano-RJ 2-5 Vasco
+clube 2 jogos no mesmo dia: 1983 1983-08-25 Bangu: Bangu 2-2 Vasco; América-RJ 1-3 Bangu
+clube 2 jogos no mesmo dia: 1983 1983-08-25 Vasco: Bangu 2-2 Vasco; São Cristóvão 0-2 Vasco
+clube 2 jogos no mesmo dia: 1992 1992-09-30 Americano-RJ: Volta Redonda 1-0 Americano-RJ; Flamengo 4-1 Americano-RJ
+clube 2 jogos no mesmo dia: 1992 1992-11-05 América-RJ: Vasco 4-2 América-RJ; Fluminense 1-0 América-RJ
+clube 2 jogos no mesmo dia: 1993 1993-05-26 América-RJ: Vasco 1-0 América-RJ; Olaria 0-0 América-RJ
+clube 2 jogos no mesmo dia: 1994 1994-03-20 Olaria: Volta Redonda 2-1 Olaria; Americano-RJ 0-0 Olaria
+clube 2 jogos no mesmo dia: 1995 1995-03-02 Itaperuna: Itaperuna 0-1 Entrerriense; Itaperuna 1-1 São Cristóvão
+clube 2 jogos no mesmo dia: 1995 1995-03-02 Entrerriense: Itaperuna 0-1 Entrerriense; América-RJ 4-0 Entrerriense
+clube 2 jogos no mesmo dia: 1995 1995-03-02 São Cristóvão: São Cristóvão 2-3 Vasco; Itaperuna 1-1 São Cristóvão
+clube 2 jogos no mesmo dia: 1995 1995-03-02 Botafogo: Barreira 0-4 Botafogo; Botafogo 3-0 Olaria
+clube 2 jogos no mesmo dia: 1995 1995-03-12 Entrerriense: Entrerriense 3-2 Barreira; Olaria 3-0 Entrerriense
+clube 2 jogos no mesmo dia: 1995 1995-03-12 Barreira: Entrerriense 3-2 Barreira; Barreira 1-0 São Cristóvão
+clube 2 jogos no mesmo dia: 1997 1997-04-23 Volta Redonda: Volta Redonda 1-3 Flamengo; Volta Redonda 2-1 Madureira
+clube 2 jogos no mesmo dia: 1997 1997-04-23 Madureira: Vasco 2-1 Madureira; Volta Redonda 2-1 Madureira
+clube 2 jogos no mesmo dia: 2007 2007-03-04 Madureira: Madureira 1-0 Vasco; Flamengo 0-1 Madureira

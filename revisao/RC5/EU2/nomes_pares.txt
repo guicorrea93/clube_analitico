@@ -1,0 +1,18 @@
+### ger-1: 8 pares
+   Bayern de Munique | [('G.Müller', 343), ('G. Müller', 2)]
+   Borussia Mönchengladbach | [('H-G.Bruns', 39), ('H-G. Bruns', 1)]
+   Colônia | [('D.Müller', 146), ('D. Müller', 2)]
+   Hamburgo | [('Schöll', 1), ('Scholl', 1)]
+   Hertha Berlin | [('L.Müller', 7), ('L. Müller', 1)]
+   Kaiserslautern | [('O.Walter', 3), ('O. Walter', 2)]
+   Stuttgart | [('Ha.Müller', 40), ('Ha. Müller', 1)]
+   Stuttgart | [('K-H.Förster', 14), ('K.H-Förster', 1)]
+### por-1: 6 pares
+   Académica | [('Dame N´Doye', 1), ("Dame N'Doye", 3)]
+   Belenenses | [('(Meyong', 2), ('Meyong', 13)]
+   Penafiel | [('N\x92Doye', 2), ("N'Doye", 4)]
+   Porto | [('Pepe', 12), ('Pepê', 18)]
+   União de Leiria | [('Serge Ngal', 4), ("Serge N'gal", 2)]
+   Vitória de Guimarães | [('Mahamadou N´Diaye', 1), ("Mahamadou N'Diaye", 3)]
+### fra-1: 1 pares
+   Metz | [("Momar N'Diaye", 1), ('Momar NDiaye', 5)]

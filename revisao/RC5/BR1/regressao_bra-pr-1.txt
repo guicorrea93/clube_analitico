@@ -1,0 +1,404 @@
+# bra-pr-1: fd10782e x atual
+edições 113 -> 113; jogos 14315 -> 14228; linhas cf 1471 -> 1471
+clubes.csv: 142 -> 142; sumiram: ['CAMA', 'SPORT CAMPO MOURÃO']; novos: ['Bela Vista (Bela Vista do Paraíso)', 'Guarany (Rebouças)']
+1918: vice 'Internacional-PR'->'Coritiba' | cf_vice 'Internacional-PR'->'Coritiba' | terceiro 'Coritiba'->'Internacional-PR'
+1920: jogos 42->33 | gols 199->150
+1921: terceiro 'Água Verde'->'Internacional-PR'
+1922: gols 176->173
+1923: vice 'Palestra Itália'->'Operário-PR' | cf_vice 'Palestra Itália'->''
+1926: terceiro 'Britânia'->'Athletico-PR'
+1931: gols 267->264
+1932: vice 'Operário-PR'->'Elite-PR' | cf_vice 'Operário-PR'->'Elite-PR' | terceiro 'Elite-PR'->'Operário-PR'
+1934: fora 24->0
+1935: jogos 34->33 | gols 146->143
+1938: clubes nos jogos -['Guarani-PR'] +['Guarany (Rebouças)']
+1940: vice 'Ferroviário-PR'->'Operário-PR' | cf_vice 'Ferroviário-PR'->'' | terceiro 'Britânia'->'Coritiba'
+1944: vice 'Coritiba'->'Athletico-PR' | cf_vice 'Coritiba'->'Athletico-PR' | terceiro 'Athletico-PR'->'Coritiba'
+1947: vice 'Ferroviário-PR'->'Athletico-PR' | cf_vice 'Ferroviário-PR'->'Athletico-PR' | terceiro 'Athletico-PR'->'Ferroviário-PR'
+1952: clubes nos jogos -['CAMA'] +['Monte Alegre']
+1954: fora 1->0 | clubes nos jogos -['CAMA'] +['Monte Alegre']
+1955: vazias 82->41
+1956: terceiro 'CAMA'->'Monte Alegre' | fora 19->16 | clubes nos jogos -['CAMA'] +['Monte Alegre']
+1957: fora 10->0
+1959: terceiro 'Ferroviário-PR'->'Arapongas FC'
+1960: fora 131->6
+1961: jogos 434->433 | gols 1452->1441 | fora 197->11
+1962: fora 193->4
+1963: jogos 462->391 | gols 1602->1351 | fora 308->79
+1964: vice 'Seleto'->'Cambará' | cf_vice 'Seleto'->'Cambará' | terceiro 'São Paulo-PR'->'Ribeirão Claro' | fora 213->40 | clubes nos jogos -['Bela Vista-PR'] +['Bela Vista (Bela Vista do Paraíso)']
+1965: terceiro 'Londrina'->'Coritiba' | fora 157->42
+1966: terceiro 'Athletico-PR'->'São Paulo-PR' | gols 359->360
+1968: jogos 185->184 | gols 492->489
+1969: vazias 167->29
+1970: vazias 211->43
+1972: gols 689->686 | fora 142->0
+1973: vazias 90->28
+1976: terceiro 'Athletico-PR'->'Londrina'
+1978: vazias 123->30
+1979: terceiro 'Grêmio Maringá'->'Athletico-PR' | gols 709->706
+1980: terceiro 'Cascavel'->'Londrina'
+1981: terceiro 'Athletico-PR'->'Matsubara'
+1984: terceiro 'Athletico-PR'->'Colorado-PR' | vazias 208->50
+1987: vazias 112->26
+1988: vazias 132->23
+1989: terceiro 'Athletico-PR'->'Matsubara'
+1990: terceiro 'Paraná'->'Operário-PR' | vazias 267->56
+1991: terceiro 'Matsubara'->'Grêmio Maringá' | vazias 369->56
+1992: vazias 232->41 | clubes nos jogos -['SPORT CAMPO MOURÃO'] +['Campo Mourão']
+1993: vazias 281->53
+1996: vazias 110->15
+1998: terceiro 'Paraná'->'Iraty'
+1999: jogos 86->85 | gols 241->240 | vazias 3->2
+2003: jogos 77->76 | gols 244->242 | fora 2->0
+2004: terceiro 'Cianorte'->'Londrina'
+2005: vazias 0->1 | fora 2->0
+2010: gols 326->323
+2014: terceiro 'Prudentópolis'->'Athletico-PR' | jogos 94->92 | gols 245->241
+2026: terceiro 'Athletico-PR'->'Coritiba'
+edições com mudança: 54
+
+## Varreduras no pacote atual
+contagem: {'data fora da temporada': 200, 'jogo repetido (mesmo dia, mesmos clubes) x2': 3, 'clube 2 jogos no mesmo dia': 140}
+data fora da temporada: 1938 1939-05-07 Operário-PR 1-3 Ferroviário-PR [Final]
+data fora da temporada: 1938 1939-06-04 Ferroviário-PR 9-2 Operário-PR [Final]
+data fora da temporada: 1956 1957-05-04 Britânia 0-3 Guarani-PR [2º Turno]
+data fora da temporada: 1956 1957-05-05 Coritiba 3-0 Caramuru [2º Turno]
+data fora da temporada: 1956 1957-05-05 Ferroviário-PR 2-2 Monte Alegre [2º Turno]
+data fora da temporada: 1956 1957-05-05 Operário-PR 3-1 Athletico-PR [2º Turno]
+data fora da temporada: 1956 1957-05-05 Rio Branco-PR 6-1 Água Verde [2º Turno]
+data fora da temporada: 1956 1957-05-11 Bloco Morgenau 3-5 Rio Branco-PR [2º Turno]
+data fora da temporada: 1956 1957-05-12 Operário-PR 2-0 Água Verde [2º Turno]
+data fora da temporada: 1956 1957-05-12 Monte Alegre 2-3 Athletico-PR [2º Turno]
+data fora da temporada: 1956 1957-05-12 Caramuru 2-0 Palestra Itália [2º Turno]
+data fora da temporada: 1956 1957-05-12 Ferroviário-PR 0-2 Guarani-PR [2º Turno]
+data fora da temporada: 1956 1957-05-19 Athletico-PR 2-2 Rio Branco-PR [2º Turno]
+data fora da temporada: 1956 1957-05-19 Guarani-PR 2-1 Coritiba [2º Turno]
+data fora da temporada: 1956 1957-05-19 Monte Alegre 4-2 Britânia [2º Turno]
+data fora da temporada: 1956 1957-05-25 Britânia 1-3 Ferroviário-PR [2º Turno]
+data fora da temporada: 1956 1957-06-26 Rio Branco-PR 3-0 Operário-PR [2º Turno]
+data fora da temporada: 1956 1957-06-26 Coritiba 3-1 Athletico-PR [2º Turno]
+data fora da temporada: 1960 1961-05-22 Portuguesa Londrinense 1-5 Nacional-PR [Fase regional]
+data fora da temporada: 1960 1961-05-29 Gera 3-1 Portuguesa Londrinense [Fase regional]
+data fora da temporada: 1960 1961-06-05 Londrina 4-1 Portuguesa Londrinense [Fase regional]
+data fora da temporada: 1960 1961-06-12 Mandaguari 6-0 Portuguesa Londrinense [Fase regional]
+data fora da temporada: 1960 1961-06-19 Portuguesa Londrinense 0-3 Arapongas FC [Fase regional]
+data fora da temporada: 1960 1961-06-26 Comercial-PR 5-1 Portuguesa Londrinense [Fase regional]
+data fora da temporada: 1961 1962-05-11 Pindorama-PR 3-0 Araucaria/SAP [Fase única]
+data fora da temporada: 1961 1962-06-08 VII de Setembro 2-0 Guarani-PR [Fase única]
+data fora da temporada: 1961 1962-06-08 Cambaraense 1-1 Araucaria/SAP [Fase única]
+data fora da temporada: 1961 1962-06-25 Araucaria/SAP 4-3 Operário-PR [Fase única]
+data fora da temporada: 1961 1962-06-25 Santa Mariana 4-1 VII de Setembro [Fase única]
+data fora da temporada: 1961 1962-08-05 Jacarezinho 2-2 Operário-PR [Fase final]
+data fora da temporada: 1961 1962-08-12 Jacarezinho 1-2 Comercial-PR [Fase final]
+data fora da temporada: 1961 1962-08-19 Operário-PR 8-1 Jacarezinho [Fase final]
+data fora da temporada: 1961 1962-08-22 Operário-PR 3-0 Comercial-PR [Fase final]
+data fora da temporada: 1961 1962-08-27 Comercial-PR 2-0 Jacarezinho [Fase final]
+data fora da temporada: 1961 1962-09-08 Comercial-PR 2-1 Operário-PR [Fase final]
+data fora da temporada: 1962 1963-05-17 Coritiba 3-2 Ferroviário-PR [Fase única]
+data fora da temporada: 1962 1963-05-24 Ferroviário-PR 3-0 Coritiba [Fase única]
+data fora da temporada: 1962 1963-05-31 Coritiba 1-0 Ferroviário-PR [Fase única]
+data fora da temporada: 1962 1963-06-06 VII de Setembro 3-1 Tavorense [Fase única]
+data fora da temporada: 1963 1964-05-25 Mandaguari 4-0 Paranavaí [1º Turno]
+data fora da temporada: 1963 1964-05-25 Independente-PR 1-2 Apucarana [1º Turno]
+data fora da temporada: 1963 1964-05-25 Nova Esperança 1-3 Londrina [1º Turno]
+data fora da temporada: 1963 1964-05-25 Comercial-PR 1-0 Nacional-PR [1º Turno]
+data fora da temporada: 1963 1964-05-25 Arapongas FC 1-0 Grêmio Maringá [1º Turno]
+data fora da temporada: 1963 1964-06-02 Nacional-PR 1-2 Arapongas FC [1º Turno]
+data fora da temporada: 1963 1964-06-02 Londrina 1-1 Comercial-PR [1º Turno]
+data fora da temporada: 1963 1964-06-02 Paranavaí 2-1 Nova Esperança [1º Turno]
+data fora da temporada: 1963 1964-06-02 Apucarana 2-1 Mandaguari [1º Turno]
+data fora da temporada: 1963 1964-06-02 Grêmio Maringá 2-0 Cambé [1º Turno]
+data fora da temporada: 1963 1964-06-09 Arapongas FC 1-4 Londrina [1º Turno]
+data fora da temporada: 1963 1964-06-09 Comercial-PR 1-1 Paranavaí [1º Turno]
+data fora da temporada: 1963 1964-06-09 Nova Esperança 0-1 Apucarana [1º Turno]
+data fora da temporada: 1963 1964-06-09 Independente-PR 1-4 Grêmio Maringá [1º Turno]
+data fora da temporada: 1963 1964-06-09 Cambé 2-2 Nacional-PR [1º Turno]
+data fora da temporada: 1963 1964-06-16 Paranavaí 0-0 Arapongas FC [1º Turno]
+data fora da temporada: 1963 1964-06-16 Apucarana 2-1 Comercial-PR [1º Turno]
+data fora da temporada: 1963 1964-06-16 Grêmio Maringá 2-0 Mandaguari [1º Turno]
+data fora da temporada: 1963 1964-06-16 Nacional-PR 3-1 Independente-PR [1º Turno]
+data fora da temporada: 1963 1964-06-16 Londrina 2-2 Cambé [1º Turno]
+data fora da temporada: 1963 1964-06-23 Arapongas FC 0-1 Apucarana [1º Turno]
+data fora da temporada: 1963 1964-06-23 Nova Esperança 1-2 Grêmio Maringá [1º Turno]
+data fora da temporada: 1963 1964-06-23 Mandaguari 2-1 Nacional-PR [1º Turno]
+data fora da temporada: 1963 1964-06-23 Independente-PR 2-0 Londrina [1º Turno]
+data fora da temporada: 1963 1964-06-23 Cambé 3-1 Paranavaí [1º Turno]
+data fora da temporada: 1963 1964-06-30 Grêmio Maringá 5-1 Comercial-PR [1º Turno]
+data fora da temporada: 1963 1964-06-30 Nacional-PR 2-2 Nova Esperança [1º Turno]
+data fora da temporada: 1963 1964-06-30 Londrina 1-1 Mandaguari [1º Turno]
+data fora da temporada: 1963 1964-06-30 Paranavaí 2-2 Independente-PR [1º Turno]
+data fora da temporada: 1963 1964-06-30 Apucarana 2-2 Cambé [1º Turno]
+data fora da temporada: 1963 1964-05-18 Coritiba 1-1 Rio Branco-PR [1º Turno]
+data fora da temporada: 1963 1964-05-18 Primavera-PR 1-2 União Olímpico [1º Turno]
+data fora da temporada: 1963 1964-05-19 Caramuru 1-1 Operário-PR [1º Turno]
+data fora da temporada: 1963 1964-05-19 Palestra Itália 2-2 Athletico-PR [1º Turno]
+data fora da temporada: 1963 1964-05-19 Guarani-PR 5-1 Bloco Morgenau [1º Turno]
+data fora da temporada: 1963 1964-05-19 Água Verde 3-1 Iraty [1º Turno]
+data fora da temporada: 1963 1964-05-19 Seleto 1-0 Britânia [1º Turno]
+data fora da temporada: 1963 1964-05-25 Athletico-PR 4-1 Primavera-PR [1º Turno]
+data fora da temporada: 1963 1964-05-25 Bloco Morgenau 0-2 Coritiba [1º Turno]
+data fora da temporada: 1963 1964-05-26 Água Verde 3-1 Britânia [1º Turno]
+data fora da temporada: 1963 1964-05-26 Rio Branco-PR 1-1 Iraty [1º Turno]
+data fora da temporada: 1963 1964-05-26 União Olímpico 2-2 Guarani-PR [1º Turno]
+data fora da temporada: 1963 1964-05-26 Operário-PR 3-0 Palestra Itália [1º Turno]
+data fora da temporada: 1963 1964-05-26 Ferroviário-PR 6-1 Caramuru [1º Turno]
+data fora da temporada: 1963 1964-06-01 Coritiba 2-1 Guarani-PR [1º Turno]
+data fora da temporada: 1963 1964-06-01 Bloco Morgenau 1-4 Athletico-PR [1º Turno]
+data fora da temporada: 1963 1964-06-02 Rio Branco-PR 4-2 Operário-PR [1º Turno]
+data fora da temporada: 1963 1964-06-02 Caramuru 0-0 Seleto [1º Turno]
+data fora da temporada: 1963 1964-06-02 Ferroviário-PR 2-0 Água Verde [1º Turno]
+data fora da temporada: 1963 1964-06-02 Britânia 0-2 Palestra Itália [1º Turno]
+data fora da temporada: 1963 1964-06-02 Iraty 4-3 Primavera-PR [1º Turno]
+data fora da temporada: 1963 1964-06-08 Palestra Itália 2-3 Guarani-PR [1º Turno]
+data fora da temporada: 1963 1964-06-09 Caramuru 0-1 Coritiba [1º Turno]
+data fora da temporada: 1963 1964-06-09 Ferroviário-PR 2-2 Iraty [1º Turno]
+data fora da temporada: 1963 1964-06-09 Operário-PR 2-0 Britânia [1º Turno]
+data fora da temporada: 1963 1964-06-09 Seleto 2-2 Athletico-PR [1º Turno]
+data fora da temporada: 1963 1964-06-09 União Olímpico 2-0 Água Verde [1º Turno]
+data fora da temporada: 1963 1964-06-09 Bloco Morgenau 1-4 Rio Branco-PR [1º Turno]
+data fora da temporada: 1963 1964-06-15 Água Verde 1-0 Rio Branco-PR [1º Turno]
+data fora da temporada: 1963 1964-06-15 Britânia 1-0 União Olímpico [1º Turno]
+data fora da temporada: 1963 1964-06-16 Primavera-PR 1-1 Caramuru [1º Turno]
+data fora da temporada: 1963 1964-06-16 Guarani-PR 0-3 Ferroviário-PR [1º Turno]
+data fora da temporada: 1963 1964-06-16 Coritiba 5-2 Operário-PR [1º Turno]
+data fora da temporada: 1963 1964-06-16 Iraty 3-1 Athletico-PR [1º Turno]
+data fora da temporada: 1963 1964-06-16 Seleto 4-1 Bloco Morgenau [1º Turno]
+data fora da temporada: 1963 1964-06-22 Ferroviário-PR 2-0 Operário-PR [1º Turno]
+data fora da temporada: 1963 1964-06-22 Palestra Itália 1-3 União Olímpico [1º Turno]
+data fora da temporada: 1963 1964-06-23 Primavera-PR 1-3 Bloco Morgenau [1º Turno]
+data fora da temporada: 1963 1964-06-23 Iraty 2-1 Seleto [1º Turno]
+data fora da temporada: 1963 1964-06-23 Coritiba 2-3 Água Verde [1º Turno]
+data fora da temporada: 1963 1964-06-23 Rio Branco-PR 3-1 Guarani-PR [1º Turno]
+data fora da temporada: 1963 1964-06-23 Caramuru 2-2 Athletico-PR [1º Turno]
+data fora da temporada: 1963 1964-06-29 Coritiba 1-1 Primavera-PR [1º Turno]
+data fora da temporada: 1963 1964-06-29 Bloco Morgenau 1-2 União Olímpico [1º Turno]
+data fora da temporada: 1963 1964-06-30 Iraty 4-0 Palestra Itália [1º Turno]
+data fora da temporada: 1963 1964-06-30 Britânia 1-3 Caramuru [1º Turno]
+data fora da temporada: 1963 1964-06-30 Seleto 3-1 Ferroviário-PR [1º Turno]
+data fora da temporada: 1963 1964-06-30 Operário-PR 0-2 Água Verde [1º Turno]
+data fora da temporada: 1963 1964-06-30 Athletico-PR 3-2 Rio Branco-PR [1º Turno]
+data fora da temporada: 1964 1965-05-17 Gera 3-1 Arapongas FC [1º Turno]
+data fora da temporada: 1964 1965-05-17 Astorga 3-1 Jandaia [1º Turno]
+data fora da temporada: 1964 1965-05-17 Cambé 4-1 São Paulo-PR [1º Turno]
+data fora da temporada: 1964 1965-05-17 Estrela do Norte-PR 1-1 Bela Vista (Bela Vista do Paraíso) [1º Turno]
+data fora da temporada: 1964 1965-05-17 Nacional-PR 2-1 Comercial-PR [1º Turno]
+data fora da temporada: 1964 1965-05-17 Paranavaí 1-1 Mandaguari [1º Turno]
+data fora da temporada: 1964 1965-05-24 Astorga 0-1 São Paulo-PR [1º Turno]
+data fora da temporada: 1964 1965-05-24 Cambé 2-0 Comercial-PR [1º Turno]
+data fora da temporada: 1964 1965-05-24 Londrina 2-2 Paranavaí [1º Turno]
+data fora da temporada: 1964 1965-05-24 Mandaguari 3-1 Jandaia [1º Turno]
+data fora da temporada: 1964 1965-05-24 Grêmio Maringá 2-0 Estrela do Norte-PR [1º Turno]
+data fora da temporada: 1964 1965-05-24 Nacional-PR 2-0 Arapongas FC [1º Turno]
+data fora da temporada: 1964 1965-05-31 Gera 3-0 Astorga [1º Turno]
+data fora da temporada: 1964 1965-05-31 Cambé 0-0 Arapongas FC [1º Turno]
+data fora da temporada: 1964 1965-05-31 Londrina 2-1 Comercial-PR [1º Turno]
+data fora da temporada: 1964 1965-05-31 Mandaguari 4-1 Estrela do Norte-PR [1º Turno]
+data fora da temporada: 1964 1965-05-31 Nacional-PR 1-1 Grêmio Maringá [1º Turno]
+data fora da temporada: 1964 1965-05-31 Paranavaí 2-1 Bela Vista (Bela Vista do Paraíso) [1º Turno]
+data fora da temporada: 1964 1965-05-31 São Paulo-PR 6-0 Jandaia [1º Turno]
+data fora da temporada: 1964 1965-06-07 Gera 0-0 Comercial-PR [1º Turno]
+data fora da temporada: 1964 1965-06-07 Arapongas FC 2-1 Mandaguari [1º Turno]
+data fora da temporada: 1964 1965-06-07 Jandaia 0-0 Cambé [1º Turno]
+data fora da temporada: 1964 1965-06-07 Londrina 0-1 Estrela do Norte-PR [1º Turno]
+data fora da temporada: 1964 1965-06-07 Grêmio Maringá 7-0 Bela Vista (Bela Vista do Paraíso) [1º Turno]
+data fora da temporada: 1964 1965-06-07 Paranavaí 2-1 Astorga [1º Turno]
+data fora da temporada: 1964 1965-06-07 São Paulo-PR 1-0 Nacional-PR [1º Turno]
+data fora da temporada: 1964 1965-06-21 Gera 1-1 Cambé [1º Turno]
+data fora da temporada: 1964 1965-06-21 Arapongas FC 6-0 Astorga [1º Turno]
+data fora da temporada: 1964 1965-06-21 Bela Vista (Bela Vista do Paraíso) 3-0 Jandaia [1º Turno]
+data fora da temporada: 1964 1965-06-21 Londrina 1-1 São Paulo-PR [1º Turno]
+data fora da temporada: 1964 1965-06-21 Mandaguari 2-1 Comercial-PR [1º Turno]
+data fora da temporada: 1964 1965-06-21 Nacional-PR 3-1 Estrela do Norte-PR [1º Turno]
+data fora da temporada: 1964 1965-06-21 Paranavaí 0-0 Grêmio Maringá [1º Turno]
+data fora da temporada: 1964 1965-06-28 Gera 2-0 Estrela do Norte-PR [1º Turno]
+data fora da temporada: 1964 1965-06-28 Astorga 0-0 Comercial-PR [1º Turno]
+data fora da temporada: 1964 1965-06-28 Londrina 5-1 Jandaia [1º Turno]
+data fora da temporada: 1964 1965-06-28 Mandaguari 1-0 Cambé [1º Turno]
+data fora da temporada: 1964 1965-06-28 Grêmio Maringá 2-2 Arapongas FC [1º Turno]
+data fora da temporada: 1964 1965-06-28 Paranavaí 0-1 Nacional-PR [1º Turno]
+data fora da temporada: 1964 1965-06-28 São Paulo-PR 2-1 Bela Vista (Bela Vista do Paraíso) [1º Turno]
+data fora da temporada: 1965 1966-05-08 Palestra Itália 0-3 Athletico-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-09 Coritiba 2-2 Operário-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-09 Guarani-PR 3-2 Seleto [Segunda fase]
+data fora da temporada: 1965 1966-05-09 Rio Branco-PR 2-1 Primavera-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-09 Água Verde 3-0 União Olímpico [Segunda fase]
+data fora da temporada: 1965 1966-05-09 Caramuru 1-2 Ferroviário-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-15 Athletico-PR 6-1 Caramuru [Segunda fase]
+data fora da temporada: 1965 1966-05-16 Primavera-PR 3-0 Guarani-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-16 Operário-PR 1-2 Britânia [Segunda fase]
+data fora da temporada: 1965 1966-05-16 Seleto 5-1 Palestra Itália [Segunda fase]
+data fora da temporada: 1965 1966-05-16 União Olímpico 0-2 Coritiba [Segunda fase]
+data fora da temporada: 1965 1966-05-16 Ferroviário-PR 2-1 Rio Branco-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-22 Britânia 0-1 Seleto [Segunda fase]
+data fora da temporada: 1965 1966-05-23 Palestra Itália 2-2 União Olímpico [Segunda fase]
+data fora da temporada: 1965 1966-05-23 Coritiba 2-3 Primavera-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-23 Guarani-PR 4-5 Ferroviário-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-23 Rio Branco-PR 3-0 Operário-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-23 Caramuru 0-5 Água Verde [Segunda fase]
+data fora da temporada: 1965 1966-05-27 Primavera-PR 1-2 Palestra Itália [Segunda fase]
+data fora da temporada: 1965 1966-05-29 Água Verde 1-0 Rio Branco-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-30 União Olímpico 1-2 Caramuru [Segunda fase]
+data fora da temporada: 1965 1966-05-30 Operário-PR 2-4 Athletico-PR [Segunda fase]
+data fora da temporada: 1965 1966-05-30 Ferroviário-PR 0-0 Britânia [Segunda fase]
+data fora da temporada: 1965 1966-05-30 Seleto 2-1 Coritiba [Segunda fase]
+data fora da temporada: 1965 1966-06-05 Ferroviário-PR 2-2 Palestra Itália [Segunda fase]
+data fora da temporada: 1965 1966-06-06 Athletico-PR 2-2 Seleto [Segunda fase]
+data fora da temporada: 1965 1966-06-06 Rio Branco-PR 4-0 União Olímpico [Segunda fase]
+data fora da temporada: 1965 1966-06-06 Caramuru 1-3 Guarani-PR [Segunda fase]
+data fora da temporada: 1965 1966-06-06 Operário-PR 1-1 Primavera-PR [Segunda fase]
+data fora da temporada: 1965 1966-06-06 Britânia 3-2 Água Verde [Segunda fase]
+data fora da temporada: 1965 1966-06-19 Coritiba 5-0 Palestra Itália [Segunda fase]
+data fora da temporada: 1965 1966-06-19 Britânia 3-0 Caramuru [Segunda fase]
+data fora da temporada: 1965 1966-06-20 Primavera-PR 2-0 União Olímpico [Segunda fase]
+data fora da temporada: 1965 1966-06-20 Seleto 0-0 Rio Branco-PR [Segunda fase]
+data fora da temporada: 1965 1966-06-20 Athletico-PR 3-1 Guarani-PR [Segunda fase]
+data fora da temporada: 1965 1966-06-20 Operário-PR 1-2 Água Verde [Segunda fase]
+data fora da temporada: 1965 1966-06-26 Palestra Itália 1-1 Água Verde [Segunda fase]
+data fora da temporada: 1965 1966-06-27 Guarani-PR 1-1 Britânia [Segunda fase]
+data fora da temporada: 1965 1966-06-27 Seleto 6-1 Caramuru [Segunda fase]
+data fora da temporada: 1965 1966-06-27 União Olímpico 2-0 Athletico-PR [Segunda fase]
+data fora da temporada: 1965 1966-06-27 Coritiba 3-0 Rio Branco-PR [Segunda fase]
+data fora da temporada: 1965 1966-06-29 Ferroviário-PR 1-0 Operário-PR [Segunda fase]
+jogo repetido (mesmo dia, mesmos clubes) x2: 1925 1925-12-27 Athletico-PR x Água Verde
+jogo repetido (mesmo dia, mesmos clubes) x2: 1938 1938-06-19 Coritiba x Ferroviário-PR
+jogo repetido (mesmo dia, mesmos clubes) x2: 1988 1988-07-03 Athletico-PR x Colorado-PR
+clube 2 jogos no mesmo dia: 1916 1917-01-21 Britânia: Britânia 4-0 América de Paranaguá; Coritiba 2-1 Britânia
+clube 2 jogos no mesmo dia: 1918 1918-10-27 Coritiba: Coritiba 3-1 Britânia; América-Paraná 2-2 Coritiba
+clube 2 jogos no mesmo dia: 1918 1918-10-27 Britânia: Coritiba 3-1 Britânia; Internacional-PR 0-5 Britânia
+clube 2 jogos no mesmo dia: 1918 1918-10-27 Internacional-PR: Água Verde FBC 0-1 Internacional-PR; Internacional-PR 0-5 Britânia
+clube 2 jogos no mesmo dia: 1920 1920-12-26 Britânia: América-PR 0-5 Britânia; Paraná SC 1-7 Britânia; Britânia 3-1 Esperança-PR
+clube 2 jogos no mesmo dia: 1920 1920-12-26 Esperança-PR: Esperança-PR 0-3 Paraná SC; Esperança-PR 0-5 Coritiba; Britânia 3-1 Esperança-PR
+clube 2 jogos no mesmo dia: 1920 1920-12-26 Paraná SC: Esperança-PR 0-3 Paraná SC; Paraná SC 1-7 Britânia
+clube 2 jogos no mesmo dia: 1920 1920-12-26 Coritiba: Água Verde 1-3 Coritiba; Esperança-PR 0-5 Coritiba
+clube 2 jogos no mesmo dia: 1925 1925-12-27 Athletico-PR: Britânia 1-3 Athletico-PR; Água Verde 1-1 Athletico-PR; Athletico-PR 3-1 Água Verde
+clube 2 jogos no mesmo dia: 1933 1933-10-01 Coritiba: Britânia 0-1 Coritiba; Coritiba 4-0 Nova Rússia
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Coritiba: Coritiba 2-1 Athletico-PR; Ferroviário-PR 2-1 Coritiba; Ferroviário-PR 6-4 Coritiba
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Athletico-PR: Coritiba 2-1 Athletico-PR; Athletico-PR 2-5 Juventus-PR
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Juventus-PR: Juventus-PR 3-3 Palestra Itália; Athletico-PR 2-5 Juventus-PR
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Palestra Itália: Juventus-PR 3-3 Palestra Itália; Palestra Itália 4-2 Água Verde
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Britânia: Britânia 1-1 Água Verde; Ferroviário-PR 2-1 Britânia
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Água Verde: Britânia 1-1 Água Verde; Palestra Itália 4-2 Água Verde
+clube 2 jogos no mesmo dia: 1938 1938-06-19 Ferroviário-PR: Ferroviário-PR 2-1 Coritiba; Ferroviário-PR 2-1 Britânia; Ferroviário-PR 6-4 Coritiba
+clube 2 jogos no mesmo dia: 1945 1945-08-05 Athletico-PR: Athletico-PR 2-0 Palestra Itália; Juventus-PR 0-1 Athletico-PR
+clube 2 jogos no mesmo dia: 1961 1961-05-07 Ferroviário-PR: Bloco Morgenau 1-3 Ferroviário-PR; Ferroviário-PR 1-2 Athletico-PR
+clube 2 jogos no mesmo dia: 1961 1961-06-25 Guarani-PR: Seleto 0-0 Guarani-PR; Cambaraense 0-1 Guarani-PR
+clube 2 jogos no mesmo dia: 1961 1961-07-02 Guarani-PR: Água Verde 3-2 Guarani-PR; Guarani-PR 1-3 Ribeirão Claro
+clube 2 jogos no mesmo dia: 1961 1961-07-02 Operário-PR: Operário-PR 4-2 Caramuru; Operário-PR 3-5 Santa Mariana
+clube 2 jogos no mesmo dia: 1961 1961-07-09 Operário-PR: Operário-PR 4-0 Água Verde; Ribeirão Claro 1-1 Operário-PR
+clube 2 jogos no mesmo dia: 1961 1961-07-16 Operário-PR: Britânia 0-2 Operário-PR; Operário-PR 2-0 Cambaraense
+clube 2 jogos no mesmo dia: 1961 1961-07-16 Guarani-PR: Guarani-PR 5-2 Athletico-PR; Guarani-PR 2-1 Pindorama-PR
+clube 2 jogos no mesmo dia: 1961 1961-07-23 Operário-PR: Operário-PR 2-1 Rio Branco-PR; Pindorama-PR 0-0 Operário-PR
+clube 2 jogos no mesmo dia: 1961 1961-07-23 Guarani-PR: Palestra Itália 1-1 Guarani-PR; Santa Mariana 1-1 Guarani-PR
+clube 2 jogos no mesmo dia: 1961 1961-08-06 Operário-PR: Operário-PR 4-0 União Olímpico; Jacarezinho 3-2 Operário-PR
+clube 2 jogos no mesmo dia: 1961 1961-08-13 Guarani-PR: Guarani-PR 3-2 Bloco Morgenau; Operário-PR 1-2 Guarani-PR
+clube 2 jogos no mesmo dia: 1961 1961-08-20 Guarani-PR: Iraty 3-1 Guarani-PR; Guarani-PR 6-0 Tavorense
+clube 2 jogos no mesmo dia: 1961 1961-08-27 Operário-PR: Seleto 4-1 Operário-PR; VII de Setembro 3-1 Operário-PR
+clube 2 jogos no mesmo dia: 1961 1961-09-10 Guarani-PR: Guarani-PR 2-0 União Olímpico; Guarani-PR 5-2 Cambaraense
+clube 2 jogos no mesmo dia: 1961 1961-09-17 Guarani-PR: Guarani-PR 0-0 Coritiba; Tavorense 3-0 Guarani-PR
+clube 2 jogos no mesmo dia: 1961 1961-09-24 Guarani-PR: Rio Branco-PR 2-1 Guarani-PR; Guarani-PR 4-0 Operário-PR
+clube 2 jogos no mesmo dia: 1961 1961-10-22 Guarani-PR: Guarani-PR 2-0 Água Verde; Guarani-PR 0-0 Araucaria/SAP
+clube 2 jogos no mesmo dia: 1961 1961-10-22 Operário-PR: Caramuru 0-2 Operário-PR; Operário-PR 4-0 Ribeirão Claro
+clube 2 jogos no mesmo dia: 1961 1961-10-29 Guarani-PR: Guarani-PR 4-1 Palestra Itália; Pindorama-PR 3-3 Guarani-PR
+clube 2 jogos no mesmo dia: 1961 1961-10-29 Operário-PR: Rio Branco-PR 1-1 Operário-PR; Operário-PR 3-2 Cambaraense
+clube 2 jogos no mesmo dia: 1961 1961-11-05 Operário-PR: Operário-PR 2-2 Britânia; Tavorense 6-1 Operário-PR
+clube 2 jogos no mesmo dia: 1962 1963-02-10 Comercial-PR: Nacional-PR 4-2 Comercial-PR; Londrina 1-0 Comercial-PR
+clube 2 jogos no mesmo dia: 1962 1962-06-17 Operário-PR: Operário-PR 2-1 Santa Mariana; Operário-PR 2-1 Água Verde
+clube 2 jogos no mesmo dia: 1962 1962-07-15 Operário-PR: Pindorama-PR 0-2 Operário-PR; Operário-PR 2-2 Palestra Itália
+clube 2 jogos no mesmo dia: 1962 1962-07-29 Operário-PR: Operário-PR 12-0 Carlópolis; Athletico-PR 6-4 Operário-PR
+clube 2 jogos no mesmo dia: 1962 1962-09-23 Operário-PR: VII de Setembro 2-1 Operário-PR; Operário-PR 3-0 Coritiba
+clube 2 jogos no mesmo dia: 1963 1963-07-07 Guarani-PR: Andiraense 1-1 Guarani-PR; Guarani-PR 2-2 Operário-PR
+clube 2 jogos no mesmo dia: 1963 1963-07-28 Guarani-PR: Guarani-PR 2-1 Santa Mariana; Guarani-PR 2-0 Caramuru
+clube 2 jogos no mesmo dia: 1963 1963-08-04 Guarani-PR: Guarani-PR 0-2 Platinense; Primavera-PR 1-1 Guarani-PR
+clube 2 jogos no mesmo dia: 1963 1963-08-18 Guarani-PR: Ribeirão Claro 6-2 Guarani-PR; Guarani-PR 5-5 Britânia
+clube 2 jogos no mesmo dia: 1963 1963-09-08 Guarani-PR: Guarani-PR 1-2 Uraí; Guarani-PR 4-2 União Olímpico
+clube 2 jogos no mesmo dia: 1963 1963-10-13 Guarani-PR: Sertaneja 2-5 Guarani-PR; Guarani-PR 2-3 Rio Branco-PR
+clube 2 jogos no mesmo dia: 1963 1963-11-03 Guarani-PR: Platinense 1-1 Guarani-PR; Seleto 2-1 Guarani-PR
+clube 2 jogos no mesmo dia: 1963 1963-11-10 Guarani-PR: Jacarezinho 1-0 Guarani-PR; Guarani-PR 3-1 Iraty
+clube 2 jogos no mesmo dia: 1963 1963-11-17 Cambará: Cambará 2-0 Jacarezinho; Guarani-PR 1-3 Cambará
+clube 2 jogos no mesmo dia: 1963 1963-11-17 Guarani-PR: Guarani-PR 3-2 Ribeirão Claro; Guarani-PR 1-3 Cambará; Caramuru 1-1 Guarani-PR
+clube 2 jogos no mesmo dia: 1964 1964-07-19 Guarani-PR: União Olímpico 2-3 Guarani-PR; Jacarezinho 7-0 Guarani-PR
+clube 2 jogos no mesmo dia: 1964 1964-08-02 Guarani-PR: Guarani-PR 3-2 Caramuru; VII de Setembro 5-4 Guarani-PR
+clube 2 jogos no mesmo dia: 1964 1964-08-23 Guarani-PR: Iraty 1-0 Guarani-PR; Guarani-PR 1-5 Cambará
+clube 2 jogos no mesmo dia: 1964 1964-10-11 Guarani-PR: Guarani-PR 2-0 Rio Branco-PR; Guarani-PR 2-6 Jacarezinho
+clube 2 jogos no mesmo dia: 1964 1964-10-25 Guarani-PR: Operário-PR 2-1 Guarani-PR; Pindorama-PR - Guarani-PR
+clube 2 jogos no mesmo dia: 1964 1964-11-01 Guarani-PR: Guarani-PR 2-5 Primavera-PR; Guarani-PR 0-4 Ribeirão Claro
+clube 2 jogos no mesmo dia: 1965 1965-08-22 Nacional-PR: Mandaguari 2-2 Nacional-PR; Nacional-PR 0-3 Grêmio Maringá
+clube 2 jogos no mesmo dia: 1969 1969-05-18 Primavera-PR: Apucarana 4-0 Primavera-PR; Primavera-PR 3-1 Paraná EC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 União Bandeirante: União Bandeirante 0-1 Athletico-PR; União Bandeirante 3-1 Cascavel FC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Athletico-PR: União Bandeirante 0-1 Athletico-PR; Athletico-PR 1-1 Coritiba
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Rio Branco-PR: Rio Branco-PR 2-0 Mourãoense; Rio Branco-PR 1-1 Londrina
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Mourãoense: Rio Branco-PR 2-0 Mourãoense; Mourãoense 0-3 Cascavel FC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Cascavel FC: União Bandeirante 3-1 Cascavel FC; Mourãoense 0-3 Cascavel FC
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Iguaçu: Iguaçu 0-0 Londrina; Iguaçu 0-0 Colorado-PR
+clube 2 jogos no mesmo dia: 1972 1972-06-11 Londrina: Iguaçu 0-0 Londrina; Rio Branco-PR 1-1 Londrina
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Mourãoense: Mourãoense 2-0 Pinheiros-PR; Mourãoense 1-2 Londrina; União Bandeirante 1-0 Mourãoense; Mourãoense 0-0 Umuarama; Athletico-PR 2-0 Mourãoense; Pontagrossense 3-0 Mourãoense; Mourãoense 0-5 Colorado-PR; Mourãoense 3-0 Rio Branco-PR; Mourãoense 1-0 Grêmio Maringá; Coritiba 5-0 Mourãoense; Iguaçu 1-1 Mourãoense
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Pinheiros-PR: Mourãoense 2-0 Pinheiros-PR; Pinheiros-PR 2-0 Iguaçu; Pontagrossense 2-0 Pinheiros-PR; Pinheiros-PR 0-0 Colorado-PR; Rio Branco-PR 2-1 Pinheiros-PR; Pinheiros-PR 1-1 Grêmio Maringá; Coritiba 2-0 Pinheiros-PR; Umuarama 2-1 Pinheiros-PR; Pinheiros-PR 3-0 Londrina; União Bandeirante 3-1 Pinheiros-PR; Pinheiros-PR 1-3 Athletico-PR
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Londrina: Londrina 2-0 Umuarama; Mourãoense 1-2 Londrina; Londrina 0-0 Colorado-PR; União Bandeirante 2-0 Londrina; Londrina 2-1 Iguaçu; Coritiba 3-0 Londrina; Athletico-PR 3-0 Londrina; Londrina 4-0 Grêmio Maringá; Pinheiros-PR 3-0 Londrina; Londrina 5-0 Rio Branco-PR; Pontagrossense 2-1 Londrina
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Umuarama: Londrina 2-0 Umuarama; Umuarama 1-2 Athletico-PR; Mourãoense 0-0 Umuarama; Grêmio Maringá 1-0 Umuarama; Umuarama 0-0 União Bandeirante; Umuarama 0-1 Iguaçu; Pontagrossense 2-1 Umuarama; Umuarama 2-1 Pinheiros-PR; Rio Branco-PR 1-5 Umuarama; Umuarama 0-0 Colorado-PR; Umuarama 0-3 Coritiba
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Iguaçu: Iguaçu 0-1 Colorado-PR; Pinheiros-PR 2-0 Iguaçu; Iguaçu 0-0 Grêmio Maringá; Iguaçu 1-3 Coritiba; Londrina 2-1 Iguaçu; Umuarama 0-1 Iguaçu; Rio Branco-PR 1-0 Iguaçu; Iguaçu 1-3 União Bandeirante; Pontagrossense 0-1 Iguaçu; Athletico-PR 2-1 Iguaçu; Iguaçu 1-1 Mourãoense
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Colorado-PR: Iguaçu 0-1 Colorado-PR; Colorado-PR 2-0 União Bandeirante; Londrina 0-0 Colorado-PR; Pinheiros-PR 0-0 Colorado-PR; Colorado-PR 3-0 Grêmio Maringá; Colorado-PR 3-0 Pontagrossense; Mourãoense 0-5 Colorado-PR; Athletico-PR 3-1 Colorado-PR; Colorado-PR 0-1 Coritiba; Umuarama 0-0 Colorado-PR; Colorado-PR 1-0 Rio Branco-PR
+clube 2 jogos no mesmo dia: 1973 1973-02-11 União Bandeirante: União Bandeirante 1-1 Pontagrossense; Colorado-PR 2-0 União Bandeirante; União Bandeirante 1-0 Mourãoense; Rio Branco-PR 0-1 União Bandeirante; União Bandeirante 2-0 Londrina; Umuarama 0-0 União Bandeirante; União Bandeirante 2-3 Coritiba; Iguaçu 1-3 União Bandeirante; União Bandeirante 1-2 Athletico-PR; União Bandeirante 3-1 Pinheiros-PR; Grêmio Maringá 1-0 União Bandeirante
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Pontagrossense: União Bandeirante 1-1 Pontagrossense; Grêmio Maringá 1-2 Pontagrossense; Pontagrossense 2-0 Pinheiros-PR; Athletico-PR 3-0 Pontagrossense; Pontagrossense 1-1 Rio Branco-PR; Pontagrossense 3-0 Mourãoense; Colorado-PR 3-0 Pontagrossense; Pontagrossense 2-1 Umuarama; Coritiba 0-0 Pontagrossense; Pontagrossense 0-1 Iguaçu; Pontagrossense 2-1 Londrina
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Coritiba: Coritiba 5-1 Grêmio Maringá; Rio Branco-PR 1-2 Coritiba; Iguaçu 1-3 Coritiba; Coritiba 2-0 Athletico-PR; Coritiba 3-0 Londrina; União Bandeirante 2-3 Coritiba; Coritiba 2-0 Pinheiros-PR; Coritiba 0-0 Pontagrossense; Colorado-PR 0-1 Coritiba; Coritiba 5-0 Mourãoense; Umuarama 0-3 Coritiba
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Grêmio Maringá: Coritiba 5-1 Grêmio Maringá; Grêmio Maringá 1-2 Pontagrossense; Iguaçu 0-0 Grêmio Maringá; Grêmio Maringá 1-0 Umuarama; Colorado-PR 3-0 Grêmio Maringá; Pinheiros-PR 1-1 Grêmio Maringá; Grêmio Maringá 2-1 Rio Branco-PR; Londrina 4-0 Grêmio Maringá; Grêmio Maringá 0-0 Athletico-PR; Mourãoense 1-0 Grêmio Maringá; Grêmio Maringá 1-0 União Bandeirante
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Rio Branco-PR: Rio Branco-PR 1-2 Coritiba; Rio Branco-PR 0-1 União Bandeirante; Pontagrossense 1-1 Rio Branco-PR; Rio Branco-PR 2-1 Pinheiros-PR; Rio Branco-PR 1-0 Iguaçu; Grêmio Maringá 2-1 Rio Branco-PR; Mourãoense 3-0 Rio Branco-PR; Rio Branco-PR 1-5 Umuarama; Londrina 5-0 Rio Branco-PR; Colorado-PR 1-0 Rio Branco-PR
+clube 2 jogos no mesmo dia: 1973 1973-02-11 Athletico-PR: Umuarama 1-2 Athletico-PR; Athletico-PR 3-0 Pontagrossense; Athletico-PR 2-0 Mourãoense; Coritiba 2-0 Athletico-PR; Athletico-PR 3-0 Londrina; Athletico-PR 3-1 Colorado-PR; Grêmio Maringá 0-0 Athletico-PR; União Bandeirante 1-2 Athletico-PR; Athletico-PR 2-1 Iguaçu; Pinheiros-PR 1-3 Athletico-PR
+clube 2 jogos no mesmo dia: 1974 1974-11-10 Paranavaí: Paranavaí 1-5 Athletico-PR; Rio Branco-PR - Paranavaí
+clube 2 jogos no mesmo dia: 1974 1974-11-10 Rio Branco-PR: Rio Branco-PR 2-0 Umuarama; Rio Branco-PR - Paranavaí
+clube 2 jogos no mesmo dia: 1976 1976-03-06 Coritiba: Coritiba 2-1 9 de Julho; Athletico-PR 1-1 Coritiba
+clube 2 jogos no mesmo dia: 1976 1976-03-10 Colorado-PR: Colorado-PR 1-0 Londrina; Colorado-PR 1-0 Athletico-PR
+clube 2 jogos no mesmo dia: 1976 1976-03-16 Athletico-PR: Athletico-PR 2-1 Paranavaí; Coritiba 2-0 Athletico-PR
+clube 2 jogos no mesmo dia: 1979 1979-06-24 Rio Branco-PR: Matsubara 1-0 Rio Branco-PR; Iguaçu 3-3 Rio Branco-PR
+clube 2 jogos no mesmo dia: 1979 1979-07-22 Grêmio Maringá: Athletico-PR 2-0 Grêmio Maringá; Grêmio Maringá 0-0 Matsubara
+clube 2 jogos no mesmo dia: 1980 1980-06-18 Rio Branco-PR: Agroceres 0-0 Rio Branco-PR; Pinheiros-PR 2-0 Rio Branco-PR
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Colorado-PR: Colorado-PR 1-0 Operário-PR; Colorado-PR 2-1 Cascavel
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Operário-PR: Colorado-PR 1-0 Operário-PR; Coritiba 0-0 Operário-PR
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Coritiba: Coritiba 2-0 Toledo FC; Coritiba 0-0 Operário-PR
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Toledo FC: Coritiba 2-0 Toledo FC; Toledo FC 1-1 Grêmio Maringá
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Cascavel: Cascavel 0-0 Athletico-PR; Colorado-PR 2-1 Cascavel
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Athletico-PR: Cascavel 0-0 Athletico-PR; Paranavaí 1-0 Athletico-PR
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Londrina: Londrina 2-0 Pinheiros-PR; Londrina 2-0 União Bandeirante
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Pinheiros-PR: Londrina 2-0 Pinheiros-PR; Matsubara 1-0 Pinheiros-PR; Pinheiros-PR 2-1 Paranavaí
+clube 2 jogos no mesmo dia: 1981 1981-08-02 União Bandeirante: União Bandeirante 0-1 Matsubara; Londrina 2-0 União Bandeirante
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Matsubara: União Bandeirante 0-1 Matsubara; Matsubara 1-0 Pinheiros-PR
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Grêmio Maringá: Grêmio Maringá 2-0 Paranavaí; Toledo FC 1-1 Grêmio Maringá
+clube 2 jogos no mesmo dia: 1981 1981-08-02 Paranavaí: Grêmio Maringá 2-0 Paranavaí; Paranavaí 1-0 Athletico-PR; Pinheiros-PR 2-1 Paranavaí
+clube 2 jogos no mesmo dia: 1985 1985-08-18 Athletico-PR: Pinheiros-PR 0-1 Athletico-PR; Coritiba 3-1 Athletico-PR
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Athletico-PR: Athletico-PR 1-0 Grêmio Maringá; Athletico-PR 1-0 Colorado-PR; União Bandeirante 2-2 Athletico-PR; Athletico-PR 4-0 Pato Branco; Athletico-PR 0-0 Coritiba
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Grêmio Maringá: Athletico-PR 1-0 Grêmio Maringá; Grêmio Maringá 2-1 Cascavel; Grêmio Maringá 0-0 Apucarana; Grêmio Maringá 0-0 Coritiba; Pinheiros-PR 3-3 Grêmio Maringá
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Londrina: Londrina 2-0 Coritiba; Londrina 0-0 Pinheiros-PR; Cascavel 1-1 Londrina; Platinense 0-2 Londrina; Apucarana 1-0 Londrina
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Coritiba: Londrina 2-0 Coritiba; Coritiba 2-1 Platinense; Coritiba 1-3 Pinheiros-PR; Grêmio Maringá 0-0 Coritiba; Athletico-PR 0-0 Coritiba
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Pato Branco: Pato Branco 1-0 Cascavel; Pato Branco 1-1 Apucarana; Colorado-PR 1-0 Pato Branco; Athletico-PR 4-0 Pato Branco; Pato Branco 1-1 Matsubara
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Cascavel: Pato Branco 1-0 Cascavel; Grêmio Maringá 2-1 Cascavel; Cascavel 1-1 Londrina; Pinheiros-PR 3-1 Cascavel; Cascavel 1-1 Platinense
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Platinense: Platinense 2-0 União Bandeirante; Coritiba 2-1 Platinense; Platinense 1-1 Matsubara; Platinense 0-2 Londrina; Cascavel 1-1 Platinense
+clube 2 jogos no mesmo dia: 1987 1987-03-11 União Bandeirante: Platinense 2-0 União Bandeirante; União Bandeirante 1-1 Matsubara; União Bandeirante 2-2 Athletico-PR; Apucarana 1-0 União Bandeirante; União Bandeirante 2-1 Colorado-PR
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Colorado-PR: Athletico-PR 1-0 Colorado-PR; Colorado-PR 1-0 Pato Branco; Matsubara 2-2 Colorado-PR; União Bandeirante 2-1 Colorado-PR
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Pinheiros-PR: Londrina 0-0 Pinheiros-PR; Coritiba 1-3 Pinheiros-PR; Pinheiros-PR 3-1 Cascavel; Pinheiros-PR 3-3 Grêmio Maringá
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Matsubara: União Bandeirante 1-1 Matsubara; Platinense 1-1 Matsubara; Matsubara 2-2 Colorado-PR; Pato Branco 1-1 Matsubara
+clube 2 jogos no mesmo dia: 1987 1987-03-11 Apucarana: Pato Branco 1-1 Apucarana; Grêmio Maringá 0-0 Apucarana; Apucarana 1-0 União Bandeirante; Apucarana 1-0 Londrina
+clube 2 jogos no mesmo dia: 1987 1987-06-21 Athletico-PR: Athletico-PR 0-0 Colorado-PR; Londrina 1-1 Athletico-PR
+clube 2 jogos no mesmo dia: 1987 1987-06-21 Colorado-PR: Athletico-PR 0-0 Colorado-PR; Colorado-PR 1-2 Coritiba
+clube 2 jogos no mesmo dia: 1987 1987-06-21 Coritiba: Coritiba 1-2 Pinheiros-PR; Colorado-PR 1-2 Coritiba
+clube 2 jogos no mesmo dia: 1987 1987-06-21 Pinheiros-PR: Coritiba 1-2 Pinheiros-PR; Pinheiros-PR 1-0 Cascavel
+clube 2 jogos no mesmo dia: 1987 1987-06-21 Cascavel: Cascavel 3-1 Londrina; Pinheiros-PR 1-0 Cascavel
+clube 2 jogos no mesmo dia: 1987 1987-06-21 Londrina: Cascavel 3-1 Londrina; Londrina 1-1 Athletico-PR
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Apucarana: Apucarana 1-1 Grêmio Maringá; União Bandeirante 1-0 Apucarana; Londrina 4-1 Apucarana
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Grêmio Maringá: Apucarana 1-1 Grêmio Maringá; Coritiba 0-0 Grêmio Maringá; Grêmio Maringá 1-0 Pinheiros-PR
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Cascavel: Cascavel 2-0 Pinheiros-PR; Platinense 1-0 Cascavel
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Pinheiros-PR: Cascavel 2-0 Pinheiros-PR; Grêmio Maringá 1-0 Pinheiros-PR
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Pato Branco: Pato Branco 1-0 Athletico-PR; Matsubara 2-2 Pato Branco
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Athletico-PR: Pato Branco 1-0 Athletico-PR; Coritiba 2-3 Athletico-PR
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Coritiba: Coritiba 0-0 Grêmio Maringá; Coritiba 2-3 Athletico-PR
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Colorado-PR: Colorado-PR 1-1 Matsubara; Colorado-PR 1-0 União Bandeirante
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Matsubara: Colorado-PR 1-1 Matsubara; Matsubara 2-2 Pato Branco
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Londrina: Londrina 2-1 Platinense; Londrina 4-1 Apucarana
+clube 2 jogos no mesmo dia: 1987 1987-05-20 Platinense: Londrina 2-1 Platinense; Platinense 1-0 Cascavel
+clube 2 jogos no mesmo dia: 1987 1987-05-20 União Bandeirante: União Bandeirante 1-0 Apucarana; Colorado-PR 1-0 União Bandeirante
+clube 2 jogos no mesmo dia: 1992 1992-07-19 Batel: Iguaçu 1-0 Batel; Foz do Iguaçu EC 1-0 Batel
+clube 2 jogos no mesmo dia: 1995 1995-05-05 Apucarana: Paraná 2-0 Apucarana; Francisco Beltrão 2-0 Apucarana
+clube 2 jogos no mesmo dia: 1998 1998-05-24 Iraty: Iraty 1-2 Athletico-PR; Iraty 0-2 Coritiba
+clube 2 jogos no mesmo dia: 1998 1998-05-24 Athletico-PR: Iraty 1-2 Athletico-PR; Athletico-PR 2-0 Paraná
+clube 2 jogos no mesmo dia: 1998 1998-05-24 Coritiba: Coritiba 2-1 Paraná; Iraty 0-2 Coritiba
+clube 2 jogos no mesmo dia: 1998 1998-05-24 Paraná: Coritiba 2-1 Paraná; Athletico-PR 2-0 Paraná
+clube 2 jogos no mesmo dia: 2007 2007-01-21 Cascavel CR: Cascavel CR 0-1 Engenheiro Beltrão; Rio Branco-PR 0-1 Cascavel CR
+clube 2 jogos no mesmo dia: 2007 2007-01-21 Engenheiro Beltrão: Cascavel CR 0-1 Engenheiro Beltrão; Engenheiro Beltrão 0-0 Londrina

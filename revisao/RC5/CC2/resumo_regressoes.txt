@@ -1,0 +1,27 @@
+RC5 / CC2 — regressões (pacote fd10782e x atual, último commit da coleta de1f098e) — 10/12/2026
+Scripts: regressao.py (regressao_saida.txt), rebaixados_dif.py (rebaixados_dif_saida.txt), relegated_paginas.py
+(relegated_<slug>.txt), ida_volta_mesmo_dia.py, datas_mudadas.py, fora_janela.py, autores_ruins.py, gols_placar.py,
+mesmo_dia_pacote.py.
+
+crc-1: 123 edições; 7.065 -> 7.063 jogos (CRC1-005); clubes 65 -> 57 (2ª divisão de 1995/96 e 3ª de 1998/99: CRC1-003/005;
+  +Rohrmoser, CRC1-010); 1971-1979 e 1992/93 com tabela (CRC1-010); 1932 vice Orión (CRC1-004); 3º colocado muda por fase
+  alcançada (D-02/CRC1-001); datas fora 223 -> 0; clube com 2 jogos no dia 193 -> 0.
+  Sem explicação / piorou: rebaixados que saíram junto com os vencedores da repescagem: 1955 UCR, 1966 Turrialba,
+  2021 Clausura Limón FC; 1999/00 ficou sem rebaixado (Goicoechea) -> CC2-N01.
+hon-1: 89 edições; 5.391 -> 5.389 jogos (supercopas, HON1-002); -Progreso de Honduras (D-65 c); rebaixados da Wikipédia es
+  (HON1-003); 2+ jogos no dia 282 -> 5 (como a página). Datas "fora do ano" 65 -> 75: são datas certas lidas do título
+  (1997 Apertura liguilla em fev-abr/1998; 2020 Apertura até 17/01/2021; 2025 Apertura final 04 e 07/01/2026); o ano_fim
+  dessas edições ficou igual ao ano_inicio (cosmético). 2 datas herdadas viraram vazias (2000 Clausura final: a página não
+  tem data). Sem regressão.
+gua-1: 101 edições; 6.836 jogos; -Fundazúcar (GUA1-004); vices (GUA1-001/002); num_clubes (GUA1-009); +Chiquimulilla em
+  1994/95 (tabela lida inteira); 2+ jogos no dia 251 -> 8 (2002 Cl e 2021 Cl como a página; 2005 Cl final herdada, no
+  GUA1-005). 5 datas que existiam sumiram (eram herdadas; páginas sem data).
+  Sem explicação / piorou: rebaixados que saíram: 1961/62 Zacapa, 1965/66 Cobán Imperial, 1970/71 América, 1971 Fegua
+  (as páginas dizem "Relegated") -> CC2-N02.
+slv-1: 111 edições; 6.026 jogos; +CD Hércules (D-29 g), Ferrocarril -> Ferrocarril de Santa Ana (SLV1-010), +Fuerte
+  Aguilares (1976/77 completo); 2020 Clausura sem campeão (D-43); 2+ jogos no dia 208 -> 10 (jogos abandonados e
+  repetidos no mesmo dia, e 1998/99 como a página; 1996/97 3º lugar herdado, no SLV1-005). 5 datas sumiram (herdadas;
+  4 delas a página tem com o local antes da data -> SLV1-005).
+  Sem explicação / piorou: 1991/92 CD Metapán ("Relegated: Metapán.") saiu -> CC2-N03.
+Varreduras no pacote atual: clube contra ele mesmo 0; ano 0000 0; nome só dígitos/caractere quebrado 0 (resta
+  ' Alfred Lopez' com espaço inicial, gua-1 2013 Apertura, de antes); vice sem campeão 0 (D-31); gols acima do placar 0.

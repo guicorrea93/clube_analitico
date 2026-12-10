@@ -1,0 +1,41 @@
+## ang-1: antes 10, agora 0, novos 0, saíram 10
+   novos por temporada: {}
+## cod-1: antes 100, agora 49, novos 6, saíram 57
+   novos por temporada: {'2001': 2, '2002': 2, '2003': 2}
+   NOVO ('2001', '2001-10-28', 'FC Saint-Eloi Lupopo'): FC Saint-Eloi Lupopo 0-0 TP Mazembe (Final  r6 ) | TP Mazembe 3-1 FC Saint-Eloi Lupopo (Final  r6 )
+   NOVO ('2001', '2001-10-28', 'TP Mazembe'): FC Saint-Eloi Lupopo 0-0 TP Mazembe (Final  r6 ) | TP Mazembe 3-1 FC Saint-Eloi Lupopo (Final  r6 )
+   NOVO ('2002', '2002-07-14', 'TP Mazembe'): AS Vita Club 1-1 TP Mazembe (Fase final  r ) | TP Mazembe 0-1 FC Saint-Eloi Lupopo (Fase final  r )
+   NOVO ('2002', '2002-07-28', 'FC Saint-Eloi Lupopo'): FC Saint-Eloi Lupopo 4-1 AS Saint-Luc (Fase final  r ) | AS Makinku - FC Saint-Eloi Lupopo (Fase final  r wo) | SC Cilu 1-2 FC Saint-Eloi Lupopo (Fase final  r )
+   NOVO ('2003', '2003-07-24', 'TS Malekesa'): US Bankin 2-2 TS Malekesa (Primeira fase  r ) | TS Malekesa 1-0 OC Bukavu Dawa (Primeira fase  r )
+   NOVO ('2003', '2003-10-19', 'SC Cilu'): SC Cilu 0-1 AS Vita Club (Segunda fase  r7 ) | AS Saint-Luc 0-3 SC Cilu (Segunda fase  r8 awd)
+## sdn-1: antes 28, agora 21, novos 0, saíram 7
+   novos por temporada: {}
+## egy-1: antes 8, agora 24, novos 19, saíram 3
+   novos por temporada: {'2002/03': 2, '2019/20': 16, '2023/24': 1}
+   NOVO ('2002/03', '2003-05-23', 'Aswan'): Aswan 4-2 Goldy (Primeira fase  r26 ) | Sohag 0-1 Aswan (Desempate do rebaixamento  r26 ) | Aswan 3-0 Sohag (Desempate do rebaixamento  r26 )
+   NOVO ('2002/03', '2003-05-23', 'Sohag'): Sohag 0-1 Aswan (Desempate do rebaixamento  r26 ) | Aswan 3-0 Sohag (Desempate do rebaixamento  r26 )
+   NOVO ('2019/20', '2019-09-21', 'ENPPI'): Pyramids 4-0 ENPPI (Fase única  r1 ) | ENPPI 1-0 Ismaily (Fase única  r28 )
+   NOVO ('2019/20', '2019-09-21', 'El-Gaish'): El-Gaish 0-1 Al-Mokawloon Al-Arab (Fase única  r1 ) | El-Gaish 1-0 Wadi Degla (Fase única  r28 )
+   NOVO ('2019/20', '2019-09-21', 'Ismaily'): El-Gouna 0-1 Ismaily (Fase única  r1 ) | ENPPI 1-0 Ismaily (Fase única  r28 )
+   NOVO ('2019/20', '2019-09-21', 'Pyramids'): Pyramids 4-0 ENPPI (Fase única  r1 ) | Pyramids 1-0 Haras El-Hodoud (Fase única  r28 )
+   NOVO ('2019/20', '2019-09-22', 'Tanta'): Wadi Degla 0-1 Tanta (Fase única  r1 ) | Zamalek 3-1 Tanta (Fase única  r29 )
+   NOVO ('2019/20', '2019-09-23', 'Al-Ahly'): Smouha 0-1 Al-Ahly (Fase única  r1 ) | ZED 0-3 Al-Ahly (Fase única  r29 )
+   NOVO ('2019/20', '2019-09-28', 'Aswan'): ZED 0-0 Aswan (Fase única  r2 ) | Aswan 0-1 Al-Masry (Fase única  r30 )
+   NOVO ('2019/20', '2019-09-28', 'Smouha'): Al-Mokawloon Al-Arab 2-2 Smouha (Fase única  r2 ) | Smouha 2-0 Haras El-Hodoud (Fase única  r30 )
+   NOVO ('2019/20', '2019-10-01', 'El-Gouna'): Al-Ittihad de Alexandria 1-0 El-Gouna (Fase única  r2 ) | El-Gouna 2-0 Tanta (Fase única  r31 )
+   NOVO ('2019/20', '2019-10-02', 'El-Entag El-Harby'): Al-Ahly 4-0 El-Entag El-Harby (Fase única  r2 ) | Haras El-Hodoud 1-3 El-Entag El-Harby (Fase única  r31 )
+   NOVO ('2019/20', '2019-10-02', 'Ismaily'): Ismaily 1-3 Al-Masry (Fase única  r2 ) | Ismaily 1-1 Smouha (Fase única  r31 )
+   NOVO ('2019/20', '2019-10-03', 'Misr Lel Makkasa'): Misr Lel Makkasa 0-1 Zamalek (Fase única  r2 ) | Misr Lel Makkasa 2-3 Pyramids (Fase única  r31 )
+   NOVO ('2019/20', '2019-10-03', 'Pyramids'): Tanta 1-2 Pyramids (Fase única  r2 ) | Misr Lel Makkasa 2-3 Pyramids (Fase única  r31 )
+   NOVO ('2019/20', '2019-10-05', 'Al-Masry'): Al-Masry 0-1 Al-Ittihad de Alexandria (Fase única  r3 ) | El-Gouna 0-2 Al-Masry (Fase única  r32 )
+   NOVO ('2019/20', '2019-10-17', 'El-Entag El-Harby'): ENPPI 0-1 El-Entag El-Harby (Fase única  r4 ) | Al-Ittihad de Alexandria 1-2 El-Entag El-Harby (Fase única  r33 )
+   NOVO ('2019/20', '2019-10-18', 'Tanta'): Tanta 0-0 El-Gaish (Fase única  r4 ) | Tanta 1-2 Al-Masry (Fase única  r33 )
+   NOVO ('2023/24', '2024-05-11', 'Al-Ittihad de Alexandria'): Al-Mokawloon Al-Arab 0-1 Al-Ittihad de Alexandria (Fase única  r22 ) | Al-Ittihad de Alexandria 0-2 Smouha (Fase única  r23 )
+## tun-1: antes 10, agora 2, novos 2, saíram 10
+   novos por temporada: {'2019/20': 2}
+   NOVO ('2019/20', '2019-08-25', 'CS Sfaxien'): US Monastir 2-1 CS Sfaxien (Fase única  r1 ) | CS Hammam-Lif 2-1 CS Sfaxien (Fase única  r22 )
+   NOVO ('2019/20', '2019-08-29', 'JS Kairouan'): US Ben Guerdane 0-1 JS Kairouan (Fase única  r2 ) | JS Kairouan 2-0 CS Hammam-Lif (Fase única  r23 )
+## alg-1: antes 101, agora 76, novos 2, saíram 27
+   novos por temporada: {'1978/79': 2}
+   NOVO ('1978/79', '1979-02-02', 'MC Alger'): NA Hussein Dey 1-2 MC Alger (Fase única  r10 ) | DNC Alger 0-1 MC Alger (Fase única  r18 )
+   NOVO ('1978/79', '1979-02-02', 'NA Hussein Dey'): NA Hussein Dey 1-2 MC Alger (Fase única  r10 ) | NA Hussein Dey 2-2 USM El Harrach (Fase única  r18 )

@@ -1,0 +1,32 @@
+######## gha-1: edições 65 -> 65; jogos 6069 -> 6069; clubes 137 -> 137
+  1969: vice: 'Tano Bofoakwa' -> 'Susu Biribi'; pos3: 'Great Olympics' -> 'Ebusua Dwarfs'
+  1970: pos3: 'Cornerstones' -> 'Brong Ahafo United'
+  1997/98: fora_janela: 0 -> 7
+  2004/05: fora_janela: 0 -> 1
+  edições com mudança por campo: {'vice': 1, 'pos3': 2, 'fora_janela': 2, 'autores': 2}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 28 (lista no detalhe)
+  pares com nº de jogos diferente: 0; mando trocado: 0; placar diferente: 0; data diferente: 65
+  pares com data que existia e sumiu: 0
+  jogos com data mudada: 75 em 9 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 3, 'mesmo dia': 10, 'autor com lixo': 2}
+  -- varreduras no pacote atual (gha-1)
+    contagem: {'fora da janela': 8}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 8
+    data fora da janela: 1997/98 1998-10-04 Asante Kotoko x Hearts of Oak (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Ashanti Gold x Dawu Youngstars (Fase única)
+    data fora da janela: 1997/98 1998-10-04 GHAPOHA Readers x Ebusua Dwarfs (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Great Olympics x King Faisal Babes (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Hasaacas x Eleven Wise (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Real Tamale United x Okwahu United (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Swedru All Blacks x Afienya United (Fase única)
+    data fora da janela: 2004/05 2005-12-19 Okwahu United x Hasaacas (Desempate do rebaixamento)
+    data fora da janela: 1997/98 1998-10-04 Asante Kotoko x Hearts of Oak (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Ashanti Gold x Dawu Youngstars (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Hasaacas x Eleven Wise (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Great Olympics x King Faisal Babes (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Swedru All Blacks x Afienya United (Fase única)
+    data fora da janela: 1997/98 1998-10-04 Real Tamale United x Okwahu United (Fase única)
+    data fora da janela: 1997/98 1998-10-04 GHAPOHA Readers x Ebusua Dwarfs (Fase única)
+    data fora da janela: 2004/05 2005-12-19 Okwahu United x Hasaacas (Desempate do rebaixamento)

@@ -116,7 +116,17 @@ Aceitas também as recomendações das decisões da coleta Oceania:
 - **D-66 e:** A. Nova Zelândia: Tauranga City United = Tauranga City; Takapuna City = Takapuna.
 - **D-66 f:** A. Papua-Nova Guiné: Admiralty Palaiau e Admiralty Island separados até achar fonte; a coleta pesquisa.
 
-Continuam esperando resposta: D-34, D-38 e D-39 (agente 1). D-60 e D-63 respondidas em 09/12 (recomendação; feitas pela coleta Brasil, registro "D-60 e D-63" no fim de docs/coleta/pedidos.md).
+## Respostas do Guilherme (10/12/2026)
+
+Confirmadas nesta conversa (algumas foram dadas direto aos agentes):
+- **D-60:** A (recomendação). Completar os estaduais pelo Futebol Nacional (feito pela coleta Brasil, 9e7a84c6).
+- **D-63:** recomendação em todas as partes (feito pela coleta Brasil, 9e7a84c6).
+- **D-66 f:** muda para **B**. Admiralty Palaiau (2014-2016) e Admiralty Island (2024-2026) juntos (pedido do Guilherme
+  ao agente da Oceania em 10/12; substitui a resposta de 09/12).
+- **D-34:** recomendação (C). Clube separado fica sem o escudo do sucessor até achar o da época; buscar já o dos mais
+  vistos (o agente 1 está aplicando).
+
+Continuam esperando resposta: D-38 e D-39 (agente 1) e as novas D-67 a D-74 ("Decisões novas (10/12/2026)").
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -375,7 +385,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-31 | Várias | Edição sem campeão mostra vice? | A: não; só a nota (**respondida 04/12: A**) |
 | D-32 | México, Grécia, Samoa | Ordem final x tabela de uma fase | seguir a D-02 (**respondida 04/12: a: B; b: A; c: B**) |
 | D-33 | MLS | Artilheiro com ou sem playoffs? | A: fase regular (**respondida 09/12: A**) |
-| D-34 | Escudos | Clube separado com escudo do sucessor? | sem escudo; buscar o da época dos famosos |
+| D-34 | Escudos | Clube separado com escudo do sucessor? | sem escudo; buscar o da época dos famosos (**respondida 10/12: C**) |
 | D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento (**respondida 04/12: A**) |
 | D-36 | Painel | Mostrar W.O. e jogos não disputados? | mostrar; totais sem W.O. (**respondida 04/12: 3 com a**) |
 | D-37 | Painel | Campeão oficial fora da tabela | pódio só com o oficial e nota (**respondida 04/12: 1**) |
@@ -407,7 +417,7 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-63 | Brasil | Identidade de clubes (3 casos) | ver partes (**respondida 09/12: recomendação em todas**) |
 | D-64 | Europa | Identidade de clubes (7 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
 | D-65 | Américas | Identidade de clubes (4 casos) | ver partes (**respondida 04/12: recomendação em todas**) |
-| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes (**respondida 09/12: recomendação em todas**) |
+| D-66 | África e Oceania | Identidade de clubes (6 casos) | ver partes (**respondida 09/12: recomendação; f mudou para B em 10/12**) |
 
 ### As pendências que você já tinha listado
 
@@ -905,6 +915,92 @@ estão na D-29.
   https://en.wikipedia.org/wiki/Takapuna_AFC . Ids: NZL1-001, NZL1-002 (OCE-D2).
 - **f) Papua-Nova Guiné: Admiralty Palaiau (2014-2016) e Admiralty Island (2024-2026)?** A) separados (rec., até achar
   fonte; pedir à coleta que pesquise); B) juntar. Prova: só escudo e província iguais. Ids: PNG1-003 (OCE-D3).
+
+## Decisões novas (10/12/2026)
+
+5ª rodada (reconferência das coletas e revisão de `par-2` e `hun-1`). Como responder: "D-70: ok" ou "D-70: A".
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-67 | Carioca, Gaúcho, Paranaense, Mineiro | Completar pelo Futebol Nacional, como a D-60? | A: sim, depois das correções |
+| D-68 | 2ª paraguaia | Campeões de 1929-1932 e 1937: listas ou página histórica da RSSSF? | A: listas, com nota |
+| D-69 | 2ª paraguaia | Vices de 1917, 1940, 1954, 1967 e 1977 | 1917 Cerro Porteño (reservas); os outros sem vice, com nota |
+| D-70 | Húngaro | 1999/00: de quem são os 17 jogos do Gázszer (vaga vendida ao Pécsi MFC)? | jogos do Gázszer; tabela oficial |
+| D-71 | Húngaro | Zugló: VII. Kerületi SC, Zuglói AC e Zuglói MADISZ | A nas duas partes |
+| D-72 | Húngaro | Fase nacional da era amadora: dentro ou fora dos números da liga? | A: fora (fases à parte) |
+| D-73 | Húngaro | 2003/04: Siófok fundido com o Diósgyőr | A: "não caiu: fusão"; Diósgyőr segue DVTK |
+| D-74 | Húngaro | 1945/46 e 2000/01: tabela final em temporada com fases | A: tabela publicada da última fase |
+
+#### D-67 Completar o Carioca, o Gaúcho, o Paranaense e o Mineiro pelo Futebol Nacional?
+- **Hoje:** a coleta Brasil tratou BRARJ1-012, BRARS1-009 e BRAPR1-006 como D-60, mas a D-60 só lista PE, BA, SC, GO e CE.
+  Faltam jogos que o FN tem: RJ 1912 (27 de 36), 1980 (138 de 159), 1995 (170 de 182); RS 1978 (245 de 417), 1970 (190 de
+  234); PR 1955 (82 de 130), 1980 (258 de 390), 1996 (110 de 192); MG 1918 (17 de 30), 1928 (72 de 81) (BRAMG1-004).
+- **Opções:** A) sim, pelo mesmo critério da D-60, depois das correções de erro; B) só anotar o FN como fonte.
+- **Prova:** `revisao/RC5/BR1/fn_comparar_<slug>.txt`; https://www.futebolnacional.com.br
+- **Recomendação:** A. A D-60 já mostrou que o FN bate (PE, BA, CE, SC e GO conferidos em 10/12).
+- **Ids:** BRARJ1-012, BRARS1-009, BRAPR1-006, BRAMG1-004.
+
+#### D-68 2ª divisão paraguaia: campeões de 1929-1932 e 1937
+- **Hoje:** a coleta seguiu as listas (RSSSF para2champ, Wikipédia es e en): 1929 C.A.L.T., 1930 Fernando de la Mora,
+  1931 Sastre Sport, 1932 sem torneio, 1937 12 de Octubre de Villa Aurelia. A página histórica da RSSSF (parahist, com
+  jornais da época) diz: 1929 Presidente Hayes, 1930 Sastre Sport, 1931 sem torneio, 1932 Atlético Tembetary, 1937 sem torneio.
+- **Opções:** A) as listas, com a versão da parahist na observação de cada edição (1937 hoje não tem nota); B) a parahist;
+  C) só 1929 pela decisão da liga (Presidente Hayes), o resto como está.
+- **Prova:** https://www.rsssf.org/tablesp/para2champ.html ; https://www.rsssf.org/tablesp/parahist.html ;
+  https://es.wikipedia.org/wiki/Divisi%C3%B3n_Intermedia_(Paraguay)
+- **Recomendação:** A. A lista foi atualizada em jan/2026 pelos especialistas do Paraguai; a parahist é uma fonte só.
+- **Ids:** PAR2-001. Id do revisor: D-PAR2-1.
+
+#### D-69 2ª divisão paraguaia: vices antigos
+- **a) 1917:** A) "Cerro Porteño (reservas)", finalista pela parahist (final 3-2); B) sem vice (hoje). Rec.: A (como a D-54,
+  vice = finalista).
+- **b) 1940, 1954, 1967, 1977:** A) sem vice, com os nomes da lista na observação (hoje); B) o primeiro nome da lista.
+  Rec.: A (como a D-31 e a D-22 c).
+- **Prova:** https://www.rsssf.org/tablesp/parahist.html ; https://es.wikipedia.org/wiki/Divisi%C3%B3n_Intermedia_(Paraguay)
+- **Ids:** PAR2-016. Id do revisor: D-PAR2-2.
+
+#### D-70 Húngaro 1999/00: o Gázszer vendeu a vaga ao Pécsi MFC depois da 17ª rodada
+- **Hoje:** os 17 jogos do Gázszer estão com o nome do Pécsi MFC; o Gázszer aparece "rebaixado" em 1998/99.
+- **Opções:** A) como a tabela oficial: uma linha Pécsi MFC com os 32 jogos e nota; B) pela D-29 a (compra de vaga = outro
+  clube): os 17 jogos voltam para o Gázszer; na classificação, a linha oficial do Pécsi MFC com nota.
+- **Prova:** https://www.magyarfutball.hu/hu/bajnoki-vegeredmeny/19 (nota 1) ;
+  https://www.transfermarkt.com/nemzeti-bajnoksag/gesamtspielplan/wettbewerb/UNG1/saison_id/1999
+- **Recomendação:** B nos jogos e A na classificação. Em qualquer caso, sai o "rebaixado" do Gázszer em 1998/99.
+- **Ids:** HUN1-004 (parte), HUN1-015. Id do revisor: HUN1-D1.
+
+#### D-71 Húngaro: Zugló
+- **a) VII. Kerületi SC (1920/21-1921/22) e Zuglói AC (1922/23-1924/25), fundidos em 1923:** A) dois cadastros (a fusão
+  continua o Zuglói AC); B) um cadastro só. Rec.: A.
+- **b) Zuglói MADISZ (1945 e 1945/46), hoje em dois cadastros na mesma temporada:** A) no cadastro Zuglói SE; B) no Zuglói AC.
+  Rec.: A.
+- **Prova:** https://www.magyarfutball.hu/hu/bajnoki-vegeredmeny/333 ; /335 (nota 1) ; /79
+- **Ids:** HUN1-005. Id do revisor: HUN1-D2.
+
+#### D-72 Húngaro: fase nacional da era amadora (1908/09, 1922/23 a 1925/26)
+- **Hoje:** os jogos da fase nacional (campeão de Budapeste x campeões do interior) somam nos números da liga (MTK 1924/25
+  com 26 jogos e 45 pts; a tabela publicada tem 22 e 38). A ficha da coleta diz "fora da tabela".
+- **Opções:** A) números só da liga (iguais às tabelas publicadas), fase nacional como fases à parte; B) como está;
+  C) fase nacional fora do pacote.
+- **Prova:** https://www.magyarfutball.hu/hu/bajnoki-vegeredmeny/337 ; https://www.rsssf.org/tablesh/honghist1920.html
+- **Recomendação:** A.
+- **Ids:** HUN1-013. Id do revisor: HUN1-D3.
+
+#### D-73 Húngaro 2003/04: Balaton FC (Siófok) fundido com o Diósgyőri VTK
+- **Opções:** A) Siófok "não caiu: fundiu-se com o DVTK" e o Diósgyőr de 2004/05 segue DVTK; B) o Diósgyőri-BFC de 2004/05
+  é o Siófok que mudou de cidade (D-29 a).
+- **Prova:** https://www.rsssf.org/tablesh/hong04.html
+- **Recomendação:** A. Pela D-29 a (fusão = continuação de quem a história assume): seguiu o DVTK, com nome, estádio e cidade.
+- **Ids:** HUN1-004 (parte). Id do revisor: HUN1-D4.
+
+#### D-74 Húngaro 1945/46 e 2000/01: tabela final em temporada com fases
+- **Hoje:** soma de todas as fases (1945/46 com ajustes de até -36 pts; 2000/01 com o campeão abaixo do vice em pontos).
+- **Opções:** A) a tabela publicada da última fase, e os eliminados antes pela 1ª fase; B) soma das fases com os pontos
+  calculados, na ordem oficial.
+- **Prova:** https://en.wikipedia.org/wiki/1945%E2%80%9346_Nemzeti_Bajnoks%C3%A1g_I ;
+  https://www.magyarfutball.hu/hu/bajnoki-vegeredmeny/160
+- **Recomendação:** A. É o que as 3 fontes publicam e o que a coleta já faz em 2001/02 a 2003/04. Diferente da D-02 (soma de
+  todos os jogos) só porque aqui a liga publica a tabela da fase final com bônus e pontos levados.
+- **Ids:** HUN1-001, HUN1-002. Id do revisor: HUN1-D5.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

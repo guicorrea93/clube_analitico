@@ -1,0 +1,72 @@
+## ang-1: jogos que perderam autores: 10 (autores perdidos: 16)
+   1979 FC Cabinda 0-1 FC Uíge: 1 -> 0; antes ['later']; agora []
+   1998 Sécil Marítima 0-1 Progresso do Sambizanga: 1 -> 0; antes ['Oct 4 or Nov ?']; agora []
+   1999 Cambondo 1-0 Petro de Luanda: 1 -> 0; antes ['later']; agora []
+   1999 Interclube 1-0 Rangol: 1 -> 0; antes ['later']; agora []
+   2005 Académica do Lobito 2-0 1º de Maio: 2 -> 0; antes ['César Caná 27seconds', 'Marchala']; agora []
+   2005 Académica do Lobito 2-1 Interclube: 3 -> 0; antes ['Botale', 'Wetshi 82owngoal', 'Miloy']; agora []
+   2005 Desportivo da Huíla 3-0 Sporting de Cabinda: 3 -> 0; antes ['Bena ?', 'Bena ?', 'António']; agora []
+   2005 Interclube 0-2 ASA de Luanda: 2 -> 0; antes ['Kikas 56owngoal', 'Love']; agora []
+   2005 Petro de Luanda 1-0 Académica do Lobito: 1 -> 0; antes ['Maciala 30owngoal']; agora []
+   2005 Sagrada Esperança 1-0 Petro de Luanda: 1 -> 0; antes ['Lebo Lebo 35 seconds!']; agora []
+   nomes com aspas desbalanceadas ou texto de nota: 0
+## cod-1: jogos que perderam autores: 8 (autores perdidos: 16)
+   2002 AS Saint-Luc 0-1 TP Mazembe: 1 -> 0; antes ['Jun 30?']; agora []
+   2005/06 AC Mbilingos 1-6 TP Mazembe: 7 -> 0; antes ['? (1st half', 'Mbokani', 'Mbokani', 'Ilunga Mukadi', 'Ilunga Mukadi', 'Ilunga Mukadi', 'Ghislain Mvete']; agora []
+   2007/08 AS Maniema Union 1-2 TP Mazembe: 3 -> 0; antes ['Embele', 'Alain Kaluyitukadioko ~45', 'Kasongo Ngandu ~70']; agora []
+   2012 AC Nkoy Bilombe 0-1 AS Vita Club: 1 -> 0; antes ['date?']; agora []
+   2012 AS Vutuka 0-1 TP Mazembe: 1 -> 0; antes ['date?']; agora []
+   2012 FC Saint-Eloi Lupopo 0-1 AS Vita Club: 1 -> 0; antes ['date?']; agora []
+   2015/16 AS Nika 1-0 AC Nkoy Bilombe: 1 -> 0; antes ['date?']; agora []
+   2018/19 Lubumbashi Sport 0-1 AS Nyuki: 1 -> 0; antes ['date?']; agora []
+   nomes com aspas desbalanceadas ou texto de nota: 11
+      ('2006/07', 'TP Mazembe', 'AS Vita Club', 'Patou" Kabangu Mulota')
+      ('2006/07', 'TP Mazembe', 'AS Vita Club', 'Patou" Kabangu Mulota')
+      ('2006/07', 'TP Mazembe', 'AS Vita Club', 'Patou" Kabangu Mulota')
+      ('2006/07', 'DC Motema Pembe', 'SC Cilu', 'Kalobo Mukendi "Nitendo')
+      ('2006/07', 'SC Cilu', 'TP Mazembe', 'Patou" Kabangu Mulota')
+      ('2006/07', 'AS Vita Club', 'TP Mazembe', 'Patou" Kabangu Mulota')
+      ('2006/07', 'TP Mazembe', 'AS Kabasha', 'Patou" Kabangu Mulota')
+      ('2006/07', 'TP Mazembe', 'AS Kabasha', 'Patou" Kabangu Mulota')
+      ('2007/08', 'TP Mazembe', 'FC Saint-Eloi Lupopo', 'Ghislain Mvete Luyeye "King')
+      ('2007/08', 'TP Mazembe', 'AS New Soger', 'Ghislain Mvete Luyeye "King')
+      ('2007/08', 'TP Mazembe', 'AS New Soger', 'Ghislain Mvete Luyeye "King')
+## sdn-1: jogos que perderam autores: 0 (autores perdidos: 0)
+   nomes com aspas desbalanceadas ou texto de nota: 0
+## egy-1: jogos que perderam autores: 0 (autores perdidos: 0)
+   nomes com aspas desbalanceadas ou texto de nota: 34
+      ('2003/04', 'Al-Ahly', 'Baladiyat El-Mahalla', 'Wael Reyadh "Shitos')
+      ('2003/04', 'Al-Ittihad de Alexandria', 'El-Qanah', 'Mohamed Morgan "Samara')
+      ('2003/04', 'Baladiyat El-Mahalla', 'El-Koroum', 'Mohamed Abdel Rahman "Henkesh')
+      ('2003/04', 'ENPPI', 'El-Koroum', 'Mohamed Abdel Rahman "Henkesh')
+      ('2003/04', 'Al-Ittihad de Alexandria', 'Tersana', 'Samir Ibrahim "Kamouna')
+      ('2003/04', 'El-Koroum', 'El-Mansoura', 'Mohamed Abdel Rahman "Henkesh')
+      ('2003/04', 'El-Koroum', 'El-Qanah', 'Mohamed Abdel Rahman "Henkesh')
+      ('2003/04', 'El-Koroum', 'Aswan', 'Mohamed Abdel Fattah "Henkesh')
+      ('2003/04', 'Haras El-Hodoud', 'Al-Masry', 'Salah Amin "Maradona')
+      ('2003/04', 'Al-Ahly', 'El-Mansoura', 'Mohamed Abd Rabbou "Felix')
+      ('2003/04', 'Tersana', 'Al-Ahly', 'Wael Reyadh "Sheetos')
+      ('2003/04', 'Tersana', 'Al-Ahly', 'Wael Reyadh "Sheetos')
+      ('2004/05', 'ENPPI', 'Al-Ahly', 'Mohamed Thabet "Saroukh')
+      ('2004/05', 'Al-Masry', 'El-Gaish', 'Samir Ibrahim "Kamouna')
+      ('2004/05', 'Assiut Cement', 'ENPPI', 'Ahmed Salah "Hamada Shannah')
+## tun-1: jogos que perderam autores: 0 (autores perdidos: 0)
+   nomes com aspas desbalanceadas ou texto de nota: 1
+      ('2010/11', 'Olympique Béja', 'AS Marsa', 'result stood')
+## alg-1: jogos que perderam autores: 13 (autores perdidos: 32)
+   1987/88 USM El Harrach 1-0 ASO Chlef: 1 -> 0; antes ['later']; agora []
+   1987/88 USM El Harrach 0-1 USM Aïn Beïda: 1 -> 0; antes ['later']; agora []
+   1987/88 USM El Harrach 1-0 WA Tlemcen: 1 -> 0; antes ['later']; agora []
+   1988/89 MC Alger 1-0 USM Annaba: 1 -> 0; antes ['Later']; agora []
+   1997/98 USM Blida 1-1 WA Boufarik: 2 -> 0; antes ['Zane', 'Medjahed 71o.g']; agora []
+   1998/99 JS Kabylie 3-0 CA Batna: 3 -> 0; antes ['Ait Tahar 35}', 'Nazef', 'Ghazi']; agora []
+   1998/99 MO Constantine 0-2 JS Kabylie: 2 -> 0; antes ['Boubrit', 'Ghazi 86}}']; agora []
+   2002/03 MO Constantine 1-1 JS Kabylie: 2 -> 0; antes ['Azizane', 'Dob M.40']; agora []
+   2002/03 RC Kouba 3-3 CA Bordj Bou Arréridj: 6 -> 0; antes ['Khelfouni', 'Boukedjane', 'Zmit', 'Yontcha', '75 epn', 'Khellaf']; agora []
+   2004/05 GC Mascara 1-2 MC Alger: 3 -> 0; antes ['Ali Zouggach', 'Noureddine Deham', "Karim Chaouch (77'"]; agora []
+   2004/05 MC Oran 0-3 OMR El Annasser: 3 -> 0; antes ['Djelloul Ouhala', 'Nabil Hemani', '57] result stood']; agora []
+   2005/06 CS Constantine 2-0 MC Oran: 2 -> 0; antes ['Derrahi 37epn', 'Fodhili']; agora []
+   2005/06 USM Annaba 4-1 CS Constantine: 5 -> 0; antes ['Athmani', 'Athmani', 'Bensaid', 'Ali Boudar', 'Djabelkheir34']; agora []
+   nomes com aspas desbalanceadas ou texto de nota: 2
+      ('2001/02', 'USM Alger', 'USM Annaba', 'result stood')
+      ('2002/03', 'CA Batna', 'RC Kouba', 'revoked')

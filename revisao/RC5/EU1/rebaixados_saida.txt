@@ -1,0 +1,444 @@
+== tur-1
+  2025/26 -> 1924 (Şampiyonası): Galatasaray pos 1 situacao 'campeao' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Fenerbahçe pos 2 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Trabzonspor pos 3 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): İstanbul Başakşehir pos 5 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Göztepe pos 6 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Samsunspor pos 7 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Çaykur Rizespor pos 8 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Kocaelispor pos 10 situacao '' saiu; obs pontos no confronto direto: Kocaelispor 6, Alanyaspor 5, Gaziantep 5. Head-to-he
+  2025/26 -> 1924 (Şampiyonası): Alanyaspor pos 11 situacao '' saiu; obs pontos no confronto direto: Kocaelispor 6, Alanyaspor 5, Gaziantep 5. Head-to-he
+  2025/26 -> 1924 (Şampiyonası): Gaziantep FK pos 12 situacao '' saiu; obs pontos no confronto direto: Kocaelispor 6, Alanyaspor 5, Gaziantep 5. Head-to-he
+  2025/26 -> 1924 (Şampiyonası): Kasımpaşa pos 13 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Gençlerbirliği pos 14 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Eyüpspor pos 15 situacao '' saiu; obs 
+  2025/26 -> 1924 (Şampiyonası): Antalyaspor pos 16 situacao 'rebaixado' ficou; obs 
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Harp Okulu pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Bahriye pos 2 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Ankaragücü pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Altay pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Adapazarı İdman Yurdu pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Beşiktaş pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Konyaspor pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Edirne Türk Ocağı pos 8 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Antalyaspor pos 9 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Bursa San'atkâran pos 10 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Adana Türk Ocağı pos 11 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Trabzon İdman Ocağı pos 12 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Eskişehir İdman Yurdu pos 13 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1924 (Şampiyonası) -> 1927 (Şampiyonası): Balıkesir İdman Yurdu pos 14 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Muhafızgücü pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Balıkesir pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Galatasaray pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Bursa Işıklar Mektebi pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Kütahya Gençlerbirliği pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Antalya İlk Işık pos 8 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): İzmit İttihadspor pos 9 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Trabzon pos 10 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Bozüyük İdman Yurdu pos 11 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Amasya Albayrak İdman Yurdu pos 12 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Uşak Ergenekon İdman Yurdu pos 13 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1927 (Şampiyonası) -> 1932 (Şampiyonası): Edirne Meriç İdman Yurdu pos 16 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): İstanbulspor pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Altınordu pos 2 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Eskişehir Tayyare İdman Yurdu pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Samsun İdman Yurdu pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Giresun Hilalspor pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Balıkesir İdman Birliği pos 11 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Isparta SK pos 12 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Uşak İdman Yurdu pos 14 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Denizli İdman Yurdu pos 15 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1932 (Şampiyonası) -> 1933 (Şampiyonası): Bandırma İdman Yurdu pos 16 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Fenerbahçe pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): İzmirspor pos 2 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Gençlerbirliği pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Diyarbakır Ayspor pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Eskişehir İdman Yurdu pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Kütahya Türkspor pos 8 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Samsun Halkspor pos 12 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Giresun pos 13 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Uşak Gençlerbirliği pos 14 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Balıkesir İdman Yurdu pos 15 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Manisa İdman Yurdu pos 16 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1933 (Şampiyonası) -> 1934 (Şampiyonası): Mersin İdmanyurdu pos 17 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Beşiktaş pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Altay pos 2 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Samsun İdman Yurdu pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Çankaya pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Söke pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Uşak Turan İdman Yurdu pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Denizli pos 8 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Afyon Spor pos 11 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Bandırma İdman Yurdu pos 15 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Kolordu İdman Yurdu pos 16 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Adapazarı İdman Yurdu pos 17 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Seyhanspor pos 19 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1934 (Şampiyonası) -> 1935 (Şampiyonası): Antalyaspor pos 20 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Altınordu pos 2 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Samsun SK pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Eskişehir Demirspor pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Adana Torosspor pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Zonguldakspor pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Trabzon İdman Ocağı pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Giresun SK pos 8 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Afyon SK pos 10 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Isparta SK pos 11 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Balıkesir Spor Yurdu pos 12 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Bursa San'atkâran pos 13 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Gönen İdman Yurdu pos 14 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Çanakkale Türkgücü pos 15 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Manisa Sakarya pos 16 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Uşak Gençlerbirliği pos 17 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Muğla Yaylaspor pos 18 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Aydın SK pos 19 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Çivril pos 20 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Konya İdman Yurdu pos 21 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1935 (Şampiyonası) -> 1937 (Millî Küme): Diyarbakır Yıldız pos 22 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1937 (Millî Küme) -> 1938 (Millî Küme): Gençlerbirliği pos 5 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1937 (Millî Küme) -> 1938 (Millî Küme): Ankaragücü pos 6 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1937 (Millî Küme) -> 1938 (Millî Küme): Doğanspor pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1938 (Millî Küme) -> 1939 (Millî Küme): Güneş pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1938 (Millî Küme) -> 1939 (Millî Küme): Üçok pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1938 (Millî Küme) -> 1939 (Millî Küme): Muhafızgücü pos 5 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1938 (Millî Küme) -> 1939 (Millî Küme): Harp Okulu pos 6 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1938 (Millî Küme) -> 1939 (Millî Küme): Altay pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1939 (Millî Küme) -> 1940 (Millî Küme): Ankara Demirspor pos 2 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1939 (Millî Küme) -> 1940 (Millî Küme): Ankaragücü pos 3 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1939 (Millî Küme) -> 1940 (Millî Küme): Doğanspor pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1939 (Millî Küme) -> 1940 (Millî Küme): İzmirspor pos 8 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Galatasaray pos 2 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Muhafızgücü pos 3 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Gençlerbirliği pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Beşiktaş pos 5 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Altay pos 6 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Altınordu pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1940 (Millî Küme) -> 1940 (Şampiyonası): Vefa pos 8 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Millî Küme) -> 1941 (Şampiyonası): Galatasaray pos 2 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Millî Küme) -> 1941 (Şampiyonası): Fenerbahçe pos 3 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Millî Küme) -> 1941 (Şampiyonası): Harp Okulu pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Millî Küme) -> 1941 (Şampiyonası): İstanbulspor pos 6 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Millî Küme) -> 1941 (Şampiyonası): Altınordu pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Millî Küme) -> 1941 (Şampiyonası): Maskespor pos 9 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1941 (Şampiyonası) -> 1942 (Şampiyonası): Gençlerbirliği pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1941 (Şampiyonası) -> 1942 (Şampiyonası): Eskişehir Demirspor pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1941 (Şampiyonası) -> 1942 (Şampiyonası): Altay pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1941 (Şampiyonası) -> 1942 (Şampiyonası): Trabzon İdman Gücü pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1941 (Şampiyonası) -> 1942 (Şampiyonası): Kayseri Sümerspor pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1941 (Şampiyonası) -> 1942 (Şampiyonası): Gölcük İdman Yurdu pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1942 (Şampiyonası) -> 1943 (Millî Küme): Harp Okulu pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1942 (Şampiyonası) -> 1943 (Millî Küme): Trabzon Lisesi pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1943 (Millî Küme) -> 1944 (Millî Küme): Galatasaray pos 2 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1943 (Millî Küme) -> 1944 (Millî Küme): Ankara Demirspor pos 4 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1943 (Millî Küme) -> 1944 (Millî Küme): Gençlerbirliği pos 6 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1943 (Millî Küme) -> 1944 (Millî Küme): Altınordu pos 8 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1944 (Millî Küme) -> 1944 (Şampiyonası): Beşiktaş pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1944 (Millî Küme) -> 1944 (Şampiyonası): Ankaragücü pos 5 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1944 (Millî Küme) -> 1944 (Şampiyonası): Vefa pos 6 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1944 (Millî Küme) -> 1944 (Şampiyonası): İstanbulspor pos 7 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1944 (Millî Küme) -> 1944 (Şampiyonası): Karşıyaka pos 8 situacao '' saiu; obs vitória 2, empate 1 (sistema da época)
+  1944 (Şampiyonası) -> 1945 (Millî Küme): Harp Okulu pos 2 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  1944 (Şampiyonası) -> 1945 (Millî Küme): Mersin İdmanyurdu pos 3 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  1944 (Şampiyonası) -> 1945 (Millî Küme): Göztepe pos 4 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  1945 (Millî Küme) -> 1945 (Şampiyonası): Fenerbahçe pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1945 (Millî Küme) -> 1945 (Şampiyonası): Galatasaray pos 3 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1945 (Millî Küme) -> 1945 (Şampiyonası): Ankara Demirspor pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1945 (Millî Küme) -> 1945 (Şampiyonası): Uçaksavar pos 5 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1945 (Millî Küme) -> 1945 (Şampiyonası): Beykoz pos 6 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1945 (Millî Küme) -> 1945 (Şampiyonası): Karşıyaka pos 8 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1945 (Şampiyonası) -> 1946 (Millî Küme): Harp Okulu pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1945 (Şampiyonası) -> 1946 (Millî Küme): İzmit Harp Filosu pos 2 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1945 (Şampiyonası) -> 1946 (Millî Küme): Altınordu pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1945 (Şampiyonası) -> 1946 (Millî Küme): Eskişehir Demirspor pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1945 (Şampiyonası) -> 1946 (Millî Küme): Bursa Akınspor pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1945 (Şampiyonası) -> 1946 (Millî Küme): Edirne pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1946 (Millî Küme) -> 1946 (Şampiyonası): Fenerbahçe pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1946 (Millî Küme) -> 1946 (Şampiyonası): Kayagücü pos 3 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1946 (Millî Küme) -> 1946 (Şampiyonası): Muhafızgücü pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1946 (Millî Küme) -> 1946 (Şampiyonası): Göztepe pos 5 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1946 (Şampiyonası) -> 1947 (Millî Küme): Eskişehir Demirspor pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1947 (Millî Küme) -> 1947 (Şampiyonası): Beşiktaş pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1947 (Millî Küme) -> 1947 (Şampiyonası): Galatasaray pos 3 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1947 (Millî Küme) -> 1947 (Şampiyonası): Vefa pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1947 (Millî Küme) -> 1947 (Şampiyonası): Gençlerbirliği pos 6 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1947 (Millî Küme) -> 1947 (Şampiyonası): Altınordu pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1947 (Millî Küme) -> 1947 (Şampiyonası): Altay pos 8 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1947 (Şampiyonası) -> 1949 (Şampiyonası): Ankara Demirspor pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1947 (Şampiyonası) -> 1949 (Şampiyonası): Fenerbahçe pos 2 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  1949 (Şampiyonası) -> 1950 (Millî Küme): Ankaragücü pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1949 (Şampiyonası) -> 1950 (Millî Küme): Eskişehir Demirspor pos 3 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1949 (Şampiyonası) -> 1950 (Millî Küme): İzmirspor pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1949 (Şampiyonası) -> 1950 (Millî Küme): Samsun Fenerspor pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1949 (Şampiyonası) -> 1950 (Millî Küme): Adana Demirspor pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1950 (Millî Küme) -> 1950 (Şampiyonası): Fenerbahçe pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1950 (Millî Küme) -> 1950 (Şampiyonası): Galatasaray pos 2 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1950 (Millî Küme) -> 1950 (Şampiyonası): Vefa pos 4 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1950 (Millî Küme) -> 1950 (Şampiyonası): Ankara Demirspor pos 5 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1950 (Millî Küme) -> 1950 (Şampiyonası): Altay pos 7 situacao '' saiu; obs vitória 3, empate 2, derrota 1 ponto (sistema da época)
+  1950 (Şampiyonası) -> 1951 (Şampiyonası): Göztepe pos 1 situacao '' saiu; obs vencedor (título não reconhecido pela federação turca (a federação só conta o ca
+  1950 (Şampiyonası) -> 1951 (Şampiyonası): İzmit Kağıtspor pos 4 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1951 (Şampiyonası) -> 1956/57 (Federasyon Kupası): Tavşanlı Linyitspor pos 5 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1951 (Şampiyonası) -> 1956/57 (Federasyon Kupası): Aydın Gençlik pos 6 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1951 (Şampiyonası) -> 1956/57 (Federasyon Kupası): Adapazarı Gençlik pos 7 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1951 (Şampiyonası) -> 1956/57 (Federasyon Kupası): Malatya Sümerspor pos 8 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1951 (Şampiyonası) -> 1956/57 (Federasyon Kupası): Zonguldak Kömürspor pos 9 situacao '' saiu; obs soma de todas as fases (vitória 3, empate 2, derrota 1); sem classificação ofici
+  1956/57 (Federasyon Kupası) -> 1957/58 (Federasyon Kupası): Adana Millî Mensucat pos 6 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  1956/57 (Federasyon Kupası) -> 1957/58 (Federasyon Kupası): Adana Demirspor pos 15 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  1956/57 (Federasyon Kupası) -> 1957/58 (Federasyon Kupası): Emniyet SK pos 27 situacao '' saiu; obs soma de todas as fases (vitória 2, empate 1, derrota 0); sem classificação ofici
+  divergências: 185
+== gre-1
+  1967/68 -> 1968/69: Olympiakos Nicosia pos 17 situacao '' saiu; obs 
+  1968/69 -> 1969/70: AEL Limassol pos 18 situacao '' saiu; obs 
+  1969/70 -> 1970/71: Olympiakos Nicosia pos 17 situacao '' saiu; obs 
+  1970/71 -> 1971/72: EPA Larnaca pos 18 situacao '' saiu; obs EPA Larnaca: 1 pontos a menos
+  1971/72 -> 1972/73: Olympiakos Nicosia pos 18 situacao '' saiu; obs Olympiakos Nicosia: 1 pontos a menos
+  1972/73 -> 1973/74: Omonia Nicosia pos 18 situacao '' saiu; obs Omonia: 1 pontos a menos
+  1973/74 -> 1974/75: APOEL pos 13 situacao '' saiu; obs 
+  2004/05 -> 2005/06: Chalkidona pos 8 situacao '' saiu; obs o Chalkidona fundiu-se com o Atromitos, que ficou com a vaga na temporada seguin
+  2025/26 -> 1927/28: AEK Atenas pos 1 situacao 'campeao' saiu; obs play-off do título: pontos da fase regular e do play-off somados
+  2025/26 -> 1927/28: Olympiacos pos 2 situacao '' saiu; obs play-off do título: pontos da fase regular e do play-off somados
+  2025/26 -> 1927/28: PAOK pos 3 situacao '' saiu; obs play-off do título: pontos da fase regular e do play-off somados
+  2025/26 -> 1927/28: Panathinaikos pos 4 situacao '' saiu; obs play-off do título: pontos da fase regular e do play-off somados
+  2025/26 -> 1927/28: Levadiakos pos 6 situacao '' saiu; obs play-off europeu: pontos da fase regular e do play-off somados (-21 pontos: meta
+  2025/26 -> 1927/28: OFI Creta pos 7 situacao '' saiu; obs play-off europeu: pontos da fase regular e do play-off somados (-16 pontos: meta
+  2025/26 -> 1927/28: Volos NFC pos 8 situacao '' saiu; obs play-off europeu: pontos da fase regular e do play-off somados (-15 pontos: meta
+  2025/26 -> 1927/28: Kifisia pos 10 situacao '' saiu; obs play-out de rebaixamento: pontos da fase regular e do play-off somados
+  2025/26 -> 1927/28: Asteras Tripolis pos 11 situacao '' saiu; obs play-out de rebaixamento: pontos da fase regular e do play-off somados
+  2025/26 -> 1927/28: Panetolikos pos 12 situacao '' saiu; obs play-out de rebaixamento: pontos da fase regular e do play-off somados
+  1927/28 -> 1929/30: Ethnikos Piraeus pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1927/28 -> 1929/30: Atromitos pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1931/32 -> 1932/33: Panathinaikos pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1931/32 -> 1932/33: Apollon Smyrnis pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1931/32 -> 1932/33: Ethnikos Piraeus pos 4 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1931/32 -> 1932/33: Iraklis pos 6 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1931/32 -> 1932/33: PAOK pos 7 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1932/33 -> 1933/34: Aris Salônica pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1932/33 -> 1933/34: AEK Atenas pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1935/36 -> 1936/37: Apollon Smyrnis pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1935/36 -> 1936/37: Aris Salônica pos 4 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1935/36 -> 1936/37: AEK Atenas pos 5 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1935/36 -> 1936/37: Ethnikos Piraeus pos 6 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1935/36 -> 1936/37: Iraklis pos 8 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1936/37 -> 1937/38: PAOK pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1936/37 -> 1937/38: Panathinaikos pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1937/38 -> 1938/39: Olympiacos pos 1 situacao 'campeao' saiu; obs fase nacional entre os campeões regionais
+  1937/38 -> 1938/39: Apollon Smyrnis pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1937/38 -> 1938/39: Aris Salônica pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1938/39 -> 1939/40: Iraklis pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1939/40 -> 1945/46: PAOK pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1945/46 -> 1946/47: Aris Salônica pos 1 situacao 'campeao' saiu; obs fase nacional entre os campeões regionais
+  1946/47 -> 1947/48: Iraklis pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1946/47 -> 1947/48: Panionios pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1946/47 -> 1947/48: AEK Atenas pos 4 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1946/47 -> 1947/48: Atromitos Piraeus pos 5 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1946/47 -> 1947/48: Makedonikos pos 6 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1947/48 -> 1948/49: Apollon Smyrnis pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1947/48 -> 1948/49: PAOK pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1948/49 -> 1950/51: Panathinaikos pos 1 situacao 'campeao' saiu; obs fase nacional entre os campeões regionais
+  1948/49 -> 1950/51: Aris Salônica pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1950/51 -> 1952/53: Panionios pos 2 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1950/51 -> 1952/53: Iraklis pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1952/53 -> 1953/54: Aris Salônica pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1953/54 -> 1954/55: AEK Atenas pos 3 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1953/54 -> 1954/55: Niki Volos pos 5 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1953/54 -> 1954/55: Panachaiki pos 6 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1954/55 -> 1955/56: Olympiacos Volos pos 5 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1954/55 -> 1955/56: Panetolikos pos 6 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1956/57 -> 1957/58: Aris Salônica pos 7 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1956/57 -> 1957/58: Panargiakos pos 10 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1957/58 -> 1958/59: Proodeftiki pos 6 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1957/58 -> 1958/59: Apollon Smyrnis pos 9 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1957/58 -> 1958/59: Iraklis pos 10 situacao '' saiu; obs fase nacional entre os campeões regionais
+  1957/58 -> 1958/59: OFI Creta pos 12 situacao '' saiu; obs fase nacional entre os campeões regionais
+  divergências: 63
+== cyp-1
+  1935/36 -> 1936/37: EPA Larnaca pos 8 situacao '' saiu; obs números da tabela publicada; os jogos da matriz somam 8 jogos, 0-2-6 e 8-29 gols
+  1936/37 -> 1937/38: Olympiakos Nicosia pos 6 situacao '' saiu; obs não caiu: retirou-se da liga em 1937/38; não houve rebaixamento (RSSSF, cyp37)
+  1936/37 -> 1937/38: Anorthosis pos 7 situacao '' saiu; obs números da tabela publicada; os jogos da matriz somam 12 jogos, 3-1-8 e 13-48 go
+  1937/38 -> 1938/39: Enosis Neon Trust pos 2 situacao '' saiu; obs números da tabela publicada; os jogos da matriz somam 3 jogos, 1-2-0 e 6-4 gols;
+  1938/39 -> 1939/40: Aris Limassol pos 7 situacao '' saiu; obs não caiu: retirou-se da liga em 1939/40; não houve rebaixamento (RSSSF, cyp39)
+  1939/40 -> 1940/41: Pezoporikos Larnaca pos 2 situacao '' saiu; obs não caiu: retirou-se da liga em 1940/41; não houve rebaixamento (RSSSF, cyp40)
+  1946/47 -> 1947/48: EPA Larnaca pos 2 situacao '' saiu; obs não caiu: retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+  1946/47 -> 1947/48: Pezoporikos Larnaca pos 3 situacao '' saiu; obs não caiu: retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+  1946/47 -> 1947/48: Anorthosis pos 6 situacao '' saiu; obs não caiu: retirou-se da liga em 1947/48; não houve rebaixamento (RSSSF, cyp47)
+  1954/55 -> 1955/56: Çetinkaya pos 4 situacao '' saiu; obs não caiu: retirou-se em 1955/56 com os outros clubes turco-cipriotas; só o Aris 
+  1966/67 -> 1967/68: Olympiakos Nicosia pos 1 situacao 'campeao' saiu; obs 
+  1967/68 -> 1968/69: AEL Limassol pos 1 situacao 'campeao' saiu; obs 
+  1968/69 -> 1969/70: Olympiakos Nicosia pos 1 situacao 'campeao' saiu; obs 
+  1969/70 -> 1970/71: EPA Larnaca pos 1 situacao 'campeao' saiu; obs 
+  1970/71 -> 1971/72: Olympiakos Nicosia pos 1 situacao 'campeao' saiu; obs 
+  1971/72 -> 1972/73: Omonia Nicosia pos 1 situacao 'campeao' saiu; obs 
+  1972/73 -> 1973/74: APOEL pos 1 situacao 'campeao' saiu; obs 
+  1993/94 -> 1994/95: Pezoporikos Larnaca pos 8 situacao '' saiu; obs não caiu: fundiu-se com o EPA Larnaca e formou o AEK Larnaca em 1994
+  1999/00 -> 2000/01: APOP Paphos pos 11 situacao '' saiu; obs não caiu: fundiu-se com o Evagoras Paphos e formou o AEP Paphos em 2000
+  2018/19 -> 2020/21: Ermis Aradippou pos 12 situacao 'rebaixado' ficou; obs 
+  divergências: 20
+== pol-1
+  1922 -> 1923: Cracovia pos 3 situacao '' saiu; obs 3º lugar dividido com o outro segundo de grupo (não houve jogo entre eles; Wikip
+  1922 -> 1923: Strzelec Wilno pos 7 situacao '' saiu; obs 
+  1922 -> 1923: Ruch Chorzów pos 8 situacao '' saiu; obs 
+  1923 -> 1925: Lauda Wilno pos 6 situacao '' saiu; obs 
+  1923 -> 1925: Iskra Siemianowice pos 8 situacao '' saiu; obs 
+  1925 -> 1926: Wisła Cracóvia pos 3 situacao '' saiu; obs 
+  1925 -> 1926: ŁKS Łódź pos 4 situacao '' saiu; obs 
+  1925 -> 1926: Pogoń Wilno pos 6 situacao '' saiu; obs 
+  1925 -> 1926: AKS Chorzów pos 9 situacao '' saiu; obs 
+  1926 -> 1927: Cracovia pos 4 situacao '' saiu; obs 
+  1926 -> 1927: 1 PP Leg. Wilno pos 8 situacao '' saiu; obs 
+  1926 -> 1927: Lublinianka pos 9 situacao '' saiu; obs 
+  1936 -> 1937: Dąb Katowice pos 8 situacao '' saiu; obs 
+  1938 -> 1946: Ruch Chorzów pos 1 situacao 'campeao' saiu; obs 
+  1938 -> 1946: Pogoń Lwów pos 5 situacao '' saiu; obs 
+  1938 -> 1946: Cracovia pos 7 situacao '' saiu; obs 
+  1938 -> 1946: Warszawianka pos 8 situacao '' saiu; obs 
+  1938 -> 1946: ŁKS Łódź pos 9 situacao 'rebaixado' ficou; obs 
+  1946 -> 1947: Burza Wrocław pos 18 situacao '' saiu; obs 
+  1947 -> 1948: Zagłębie Sosnowiec pos 10 situacao '' saiu; obs 
+  1947 -> 1948: Tęcza Kielce pos 12 situacao '' saiu; obs 
+  1947 -> 1948: Radomiak Radom pos 13 situacao '' saiu; obs 
+  1947 -> 1948: Lublinianka pos 14 situacao '' saiu; obs 
+  1947 -> 1948: Polonia Świdnica pos 15 situacao '' saiu; obs 
+  1947 -> 1948: Pomorzanin Toruń pos 16 situacao '' saiu; obs 
+  1947 -> 1948: Szombierki Bytom pos 17 situacao '' saiu; obs 
+  1947 -> 1948: Czuwaj Przemyśl pos 18 situacao '' saiu; obs 
+  1947 -> 1948: Gedania Gdańsk pos 19 situacao '' saiu; obs 
+  1947 -> 1948: Skra Częstochowa pos 20 situacao '' saiu; obs 
+  1947 -> 1948: Gwardia Katowice pos 21 situacao '' saiu; obs 
+  1947 -> 1948: Glinik Gorlice pos 22 situacao '' saiu; obs 
+  1947 -> 1948: KKS Olsztyn pos 23 situacao '' saiu; obs 
+  1947 -> 1948: Pogoń Siedlce pos 24 situacao '' saiu; obs 
+  1947 -> 1948: ZZK Łódź pos 25 situacao '' saiu; obs 
+  1947 -> 1948: Pogoń Szczecin pos 26 situacao '' saiu; obs 
+  1947 -> 1948: Jagiellonia Białystok pos 27 situacao '' saiu; obs 
+  1947 -> 1948: Gwardia Varsóvia pos 28 situacao '' saiu; obs 
+  1953 -> 1954: Wawel Cracóvia pos 2 situacao '' saiu; obs 
+  1994/95 -> 1995/96: Sokół Pniewy pos 10 situacao '' saiu; obs 
+  1994/95 -> 1995/96: Olimpia Poznań pos 12 situacao '' saiu; obs 
+  2005/06 -> 2006/07: Amica Wronki pos 4 situacao '' saiu; obs Amica Wronki e Lech Poznań se fundiram depois da temporada: o Lech ficou na 1ª d
+  2007/08 -> 2008/09: Dyskobolia pos 3 situacao '' saiu; obs 
+  divergências: 42
+== sui-1
+  1898/99 -> 1899/00: Lausanne FC pos 3 situacao '' saiu; obs 
+  1898/99 -> 1899/00: Basel pos 5 situacao '' saiu; obs 
+  1898/99 -> 1899/00: FC Yverdon pos 6 situacao '' saiu; obs 
+  1898/99 -> 1899/00: Geneva United pos 9 situacao '' saiu; obs 
+  1899/00 -> 1900/01: Anglo-American Zürich pos 5 situacao '' saiu; obs 
+  1899/00 -> 1900/01: St. Gallen pos 7 situacao '' saiu; obs 
+  1901/02 -> 1902/03: Fire Flies Zürich pos 10 situacao '' saiu; obs 
+  1901/02 -> 1902/03: Excelsior Basel pos 13 situacao '' saiu; obs 
+  1902/03 -> 1903/04: International Zürich pos 14 situacao '' saiu; obs 
+  1902/03 -> 1903/04: Winterthur pos 15 situacao '' saiu; obs 
+  1903/04 -> 1904/05: Biel-Bienne pos 13 situacao '' saiu; obs 
+  1903/04 -> 1904/05: Fortuna Basel pos 15 situacao '' saiu; obs 
+  1904/05 -> 1905/06: FC Neuchâtel pos 12 situacao '' saiu; obs 
+  1904/05 -> 1905/06: Weissenbühl Bern pos 15 situacao '' saiu; obs 
+  1904/05 -> 1905/06: Anglo-American Zürich pos 16 situacao '' saiu; obs 
+  1905/06 -> 1906/07: Kickers Zürich pos 13 situacao '' saiu; obs 
+  1906/07 -> 1907/08: Urania Genève pos 15 situacao '' saiu; obs 
+  1906/07 -> 1907/08: Blue Stars St. Gallen pos 16 situacao '' saiu; obs 
+  1909/10 -> 1910/11: Grasshopper pos 19 situacao '' saiu; obs 
+  1921/22 -> 1923/24: Neumünster Zürich pos 22 situacao '' saiu; obs 
+  divergências: 20
+== nor-1
+  1938/39 -> 1947/48: Rosenborg pos 3 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Torp pos 23 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Jevnaker pos 24 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Vardal pos 32 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Moss pos 34 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Gjøa pos 35 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Steinkjer pos 36 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Skiold pos 47 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Sandnes Ulf pos 48 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Braatt pos 55 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Strømsgodset pos 56 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Nationalkameratene pos 59 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Kvik Halden pos 62 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Nordlandet pos 66 situacao 'rebaixado' ficou; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Jarl pos 68 situacao 'rebaixado' ficou; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Larvik Turn pos 70 situacao 'rebaixado' ficou; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1938/39 -> 1947/48: Geithus pos 71 situacao 'rebaixado' ficou; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  divergências: 17
+== den-1
+  1912/13 -> 1913/14: Velo pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1912/13 -> 1913/14: B 1909 pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1913/14 -> 1915/16: Vejle pos 3 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1913/14 -> 1915/16: Rønne BK pos 8 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1913/14 -> 1915/16: BK Union pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1915/16 -> 1916/17: Østerbro BK pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1915/16 -> 1916/17: Randers Freja pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1916/17 -> 1917/18: Vejen pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1917/18 -> 1918/19: Randers Freja pos 2 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1917/18 -> 1918/19: Velo pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1917/18 -> 1918/19: Frederiksborg IF pos 8 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1918/19 -> 1919/20: OB pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1918/19 -> 1919/20: Korsør pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1918/19 -> 1919/20: AGF pos 11 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1919/20 -> 1920/21: Østerbro BK pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1919/20 -> 1920/21: KFUM København pos 8 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1919/20 -> 1920/21: Ringkøbing pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1919/20 -> 1920/21: Roskilde pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1920/21 -> 1921/22: Helsingør IF pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1921/22 -> 1922/23: Skovshoved pos 8 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1921/22 -> 1922/23: B 1909 pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1922/23 -> 1923/24: AGF pos 2 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1922/23 -> 1923/24: Frederiksborg IF pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1923/24 -> 1924/25: B 1913 pos 2 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1923/24 -> 1924/25: Holbæk IF pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1923/24 -> 1924/25: Viborg pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1924/25 -> 1925/26: AGF pos 2 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1924/25 -> 1925/26: Korsør pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1924/25 -> 1925/26: OB pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: B 1903 pos 1 situacao 'campeao' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: Frem pos 4 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: AB pos 5 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: KB pos 6 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: KFUM København pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: Svendborg pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1925/26 -> 1926/27: Viking Rønne pos 11 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1926/27 -> 1928/29: Rønne BK pos 6 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: AGF pos 5 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Esbjerg pos 6 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Aalborg Freja pos 8 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Hellerup pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Haslev pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Skovshoved pos 11 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Frem Saxkøbing pos 15 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: B 1913 pos 16 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: BK Viktoria pos 18 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Frederiksborg IF pos 19 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Fredericia BK pos 20 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: B 1909 pos 21 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Viking Rønne pos 23 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Fremad Amager pos 24 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1928/29 -> 1929/30: Østerbro BK pos 25 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1941/42 -> 1942/43: AIA Aarhus pos 27 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1942/43 -> 1943/44: Hobro pos 5 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1942/43 -> 1943/44: Toreby-Grænge pos 29 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1943/44 -> 1944/45: B 1908 pos 28 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Helsingør IF pos 4 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Randers Freja pos 5 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Hellerup pos 7 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Esbjerg pos 9 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: B 1913 pos 10 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Vejen pos 12 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Næstved pos 13 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: OB pos 14 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Vejle pos 16 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Slagelse pos 17 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Aalborg Chang pos 18 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: B 1901 pos 19 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: KFUM København pos 21 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Dragør pos 22 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Brønshøj pos 23 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Østerbro BK pos 24 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Nakskov pos 26 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Korsør pos 27 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1944/45 -> 1945/46: Haslev pos 29 situacao '' saiu; obs números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata
+  1991/92 -> 1992/93: B 1903 pos 2 situacao '' saiu; obs não caiu: fundiu-se com o KB e formou o FC København em 1992
+  divergências: 76
+== bel-1
+  1899/00 -> 1900/01: Antwerp pos 3 situacao '' saiu; obs soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora
+  1899/00 -> 1900/01: Racing Gent pos 6 situacao '' saiu; obs soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora
+  1899/00 -> 1900/01: Kortrijk pos 8 situacao '' saiu; obs soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora
+  1901/02 -> 1902/03: Skill FC de Bruxelles pos 9 situacao '' saiu; obs soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora
+  1903/04 -> 1904/05: Olympia Club de Bruxelles pos 9 situacao '' saiu; obs soma dos grupos, do torneio final e dos jogos finais (os de desempate ficam fora
+  divergências: 5

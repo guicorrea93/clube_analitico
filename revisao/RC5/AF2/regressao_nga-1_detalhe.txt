@@ -1,0 +1,70 @@
+  1985: campeao: '' -> 'New Nigerian Bank'; cla: 0 -> 1; num_clubes: '0' -> '1'
+  1995: campeao: '' -> 'Shooting Stars'; vice: '' -> 'Gombe United'; pos3: 'Gombe United' -> 'BCC Lions'; cla: 15 -> 16; num_clubes: '15' -> '16'
+  1998: campeao: '' -> 'Shooting Stars'; vice: '' -> 'Kwara United'; jogos: 116 -> 115; gols: 250 -> 246; cla: 20 -> 18; num_clubes: '20' -> '18'
+  2007: sem_rodada: 0 -> 2
+  2010/11: fora_janela: 6 -> 4
+  2017: sem_rodada: 0 -> 1
+  -- classificação (posição/pontos/jogos/situação) que mudou
+    1995 BCC Lions: posicao: '1' -> '3'
+    1995 Bendel Insurance: posicao: '14' -> '15'
+    1995 Concord: posicao: '9' -> '10'
+    1995 Dolphin: posicao: '12' -> '13'
+    1995 El-Kanemi Warriors: posicao: '2' -> '4'; situacao: 'vice' -> ''
+    1995 Enugu Rangers: posicao: '6' -> '7'
+    1995 Enyimba: posicao: '10' -> '11'
+    1995 Gombe United: posicao: '3' -> '2'; situacao: '' -> 'vice'
+    1995 Heartland: posicao: '11' -> '12'
+    1995 Julius Berger: posicao: '4' -> '5'
+    1995 NEPA: posicao: '7' -> '8'
+    1995 Plateau United: posicao: '5' -> '6'
+    1995 Sharks: posicao: '13' -> '14'
+    1995 Shooting Stars: NOVO na classificação (1º 48 pts campeao RSSSF (nig95, linha 19))
+    1995 Udoji United: posicao: '8' -> '9'
+    1995 VIP: posicao: '15' -> '16'
+    1998 Kwara Stars: SUMIU da classificação (19º 3 pts  calculada (fora das tabelas publicadas))
+    1998 Shooting Stars: situacao: '' -> 'campeao'
+    1998 Wikki Tourists: SUMIU da classificação (20º 0 pts  calculada (fora das tabelas publicadas))
+  -- pares com nº de jogos diferente
+    nº jogos do par 1998 ['Kwara Stars', 'Wikki Tourists']: 1 -> 0
+  -- placar/mando
+  -- jogos com data mudada, por edição
+    1998: 1
+    1999: 1
+    2000: 5
+    2001: 4
+    2007: 2
+    2007/08: 7
+    2008/09: 1
+    2010/11: 2
+    2016: 3
+    2017: 9
+    2019/20: 1
+    2023/24: 1
+    2024/25: 1
+  -- varreduras (todas as linhas)
+    jogo repetido: ('1999', '1999-03-17', 'Gombe United', 'Julius Berger') x2
+    jogo repetido: ('2001', '2001-02-03', 'Plateau United', 'El-Kanemi Warriors') x2
+    2 jogos no mesmo dia: 1998 1998-04-04 Bendel Insurance: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Plateau United 2-1 Bendel Insurance (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-04-04 Enugu Rangers: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Enugu Rangers 2-1 El-Kanemi Warriors (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-05-02 Heartland: Heartland 2-1 Sharks (Fase única 16) | BCC Lions 1-1 Heartland (Fase única 16)
+    2 jogos no mesmo dia: 1999 1999-03-17 Gombe United: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 1999 1999-03-17 Julius Berger: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 2001 2001-02-03 El-Kanemi Warriors: Plateau United 0-3 El-Kanemi Warriors (Fase única 13) | Plateau United 1-1 El-Kanemi Warriors (Fase única 13)
+    2 jogos no mesmo dia: 2001 2001-02-03 Plateau United: Plateau United 0-3 El-Kanemi Warriors (Fase única 13) | Plateau United 1-1 El-Kanemi Warriors (Fase única 13)
+    2 jogos no mesmo dia: 2001 2001-12-05 Bendel United: Jasper United 2-1 Bendel United (Fase única 30) | Plateau United 1-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2001 2001-12-05 Jasper United: Plateau United - Jasper United (Fase única 30) | Jasper United 2-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2001 2001-12-05 Plateau United: Plateau United - Jasper United (Fase única 30) | Plateau United 1-1 Bendel United (Fase única 30)
+    2 jogos no mesmo dia: 2005 2005-02-13 El-Kanemi Warriors: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Gombe United: Gombe United 2-1 Wikki Tourists (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Ifeanyi Ubah: Ifeanyi Ubah 1-1 Enugu Rangers (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Lobi Stars: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Nasarawa United: Shooting Stars 3-1 Nasarawa United (Fase única 1) | Nasarawa United 2-0 Gateway (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Zamfara United: Zamfara United 1-0 Sharks (Fase única 1) | Zamfara United 0-0 Bendel Insurance (Fase única 5)
+    2 jogos no mesmo dia: 2009/10 2010-03-13 Heartland: Heartland 2-0 Warri Wolves (Fase única 22) | Gateway 0-0 Heartland (Fase única 23)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Crown: Dolphin 2-0 Crown (Fase única 29) | Enugu Rangers 2-1 Crown (Fase única 37)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Dolphin: Dolphin 2-0 Crown (Fase única 29) | ABS 0-1 Dolphin (Fase única 37)
+    data fora da janela: 2010/11 2011-10-23 Gombe United x Niger Tornadoes (Fase única)
+    data fora da janela: 2010/11 2011-11-02 Crown x Sharks (Fase única)
+    data fora da janela: 2010/11 2011-11-09 Crown x Plateau United (Fase única)
+    data fora da janela: 2010/11 2011-11-13 Gombe United x Kaduna United (Fase única)
+    excluído/anulado: 2016 20º Giwa J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados'

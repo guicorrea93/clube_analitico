@@ -1,0 +1,49 @@
+bate: 39; não bate: 9
+OK  rsa-1 2000/01 zaf01:95 cab="'[Oct 1-14?]'" esperado=--10-01 pacote=2000-10-01 Orlando Pirates 1-2 Tembisa Classic
+OK  rsa-1 2000/01 zaf01:467 cab="'[Apr 22]                            dis" esperado=--04-22 pacote=2001-04-22 Jomo Cosmos 1-0 Free State Stars
+OK  rsa-1 2000/01 zaf01:473 cab="'[Jun 9 - played following Bob Save Supe" esperado=--06-09 pacote=2001-06-09 Kaizer Chiefs 1-0 Orlando Pirates
+OK  rsa-1 2001/02 zaf02:146 cab="'[Oct 13?, home/away?]'" esperado=--10-13 pacote=2001-10-13 Moroka Swallows 2-1 Wits University
+OK  rsa-1 2001/02 zaf02:376 cab="'[Feb 16?]'" esperado=--02-16 pacote=2002-02-16 Manning Rangers 0-0 SuperSport United
+OK  rsa-1 2001/02 zaf02:461 cab="'[Mar 26?]'" esperado=--03-26 pacote=2002-03-26 Manning Rangers 1-3 Golden Arrows
+XX  rsa-1 2006/07 zaf07:96 cab="'[Sep 17]                               " esperado=--09-17 pacote=2006-09-16 Thanda Royal Zulu 0-0 Moroka Swallows
+OK  rsa-1 2006/07 zaf07:179 cab="'[Oct 28, replay of match Sep 16]'" esperado=--10-28 pacote=2006-10-28 Maritzburg United 1-1 SuperSport United
+OK  rsa-1 2006/07 zaf07:183 cab="'[Nov 3, replay of match Oct 20]'" esperado=--11-03 pacote=2006-11-03 Wits University 1-0 Bloemfontein Celtic
+OK  rsa-1 2007/08 zaf08:238 cab="'[Nov 26, replay]'" esperado=--11-26 pacote=2007-11-26 Mamelodi Sundowns 2-2 Jomo Cosmos
+OK  rsa-1 2008/09 zaf09:163 cab="'[Nov 6]                                " esperado=--11-06 pacote=2008-11-06 Platinum Stars 4-1 Santos (África do Sul)
+OK  rsa-1 2008/09 zaf09:393 cab="'[Feb 4]                                " esperado=--02-04 pacote=2009-02-04 Thanda Royal Zulu 0-3 AmaZulu
+OK  rsa-1 2017/18 zaf2018:357 cab="'[Mar 16]                               " esperado=--03-16 pacote=2018-03-16 Maritzburg United 2-1 Polokwane City
+OK  nga-1 2001 nig01:494 cab="'[Jun 18, ppd from Jun 17 due to the rai" esperado=--06-18 pacote=2001-06-18 Enyimba 1-0 Julius Berger
+XX  nga-1 2004 nig04:339 cab="'[Jun 6]                          home f" esperado=--06-06 pacote=2004-06-05 Niger Tornadoes 1-0 Plateau United
+OK  nga-1 2007 nig07:313 cab="'[May 13, replay]'" esperado=--05-13 pacote=2007-05-13 Akwa United - Enyimba
+OK  nga-1 2007 nig07:315 cab="'[May 14, replay]'" esperado=--05-14 pacote=2007-05-14 Akwa United 0-0 Enyimba
+OK  nga-1 2007/08 nig08:185 cab='"[Oct 28]                               ' esperado=--10-28 pacote=2007-10-28 Bayelsa United 2-0 Bendel Insurance
+OK  nga-1 2007/08 nig08:456 cab="'[May 16]                               " esperado=--05-16 pacote=2008-05-16 Gombe United 2-2 Jigawa Golden Stars
+XX  nga-1 2007/08 nig08:566 cab="'[Apr 20]                               " esperado=--04-20 pacote=2008-04-19 Gombe United 2-0 Wikki Tourists
+OK  nga-1 2007/08 nig08:574 cab="'[May 15]                               " esperado=--05-15 pacote=2008-05-15 Kwara United 3-1 Niger Tornadoes
+OK  nga-1 2008/09 nig09:273 cab="'[Jan 7]                                " esperado=--01-07 pacote=2009-01-07 Enyimba 2-1 Warri Wolves
+OK  nga-1 2016 nig2016:231 cab="'[Jun 22]                               " esperado=--06-22 pacote=2016-06-22 Enyimba 1-0 Abia Warriors
+OK  nga-1 2016 nig2016:493 cab="'[Aug 31]                               " esperado=--08-31 pacote=2016-08-31 Warri Wolves 0-0 Enyimba
+OK  nga-1 2017 nig2017:48 cab="'[Jan 15]                               " esperado=--01-15 pacote=2017-01-15 Rivers United 2-1 El-Kanemi Warriors
+OK  nga-1 2023/24 nig2024:554 cab="'[Apr 30]                               " esperado=--04-30 pacote=2024-04-30 Bayelsa United 2-1 Rivers United
+OK  nga-1 2024/25 nig2025:124 cab="'[Oct 7]                                " esperado=--10-07 pacote=2024-10-07 Enyimba 3-0 Katsina United
+OK  gha-1 2001 gha01:68 cab="'[Aug 19]                         inelig" esperado=--08-19 pacote=2001-08-19 Hearts of Oak 2-1 Real Tamale United
+XX  gha-1 2001 gha01:241 cab='"[Sep 12]                         abando' esperado=--09-12 pacote=2001-09-09 Hearts of Oak 3-0 Ashanti Gold
+OK  gha-1 2003 gha03:377 cab="'[Nov 10, replay]'" esperado=--11-10 pacote=2003-11-10 Ashanti Gold 1-1 Hearts of Oak
+OK  gha-1 2006/07 gha07:116 cab="'[Oct 22]                               " esperado=--10-22 pacote=2006-10-22 Real Sportive 2-0 Swedru All Blacks
+OK  gha-1 2008/09 gha09:284 cab="'[May 18]                               " esperado=--05-18 pacote=2009-05-18 Saint Mirren (Gana) 0-0 King Faisal Babes
+XX  gha-1 2009/10 gha2010:319 cab="'[Mar 3]                                " esperado=--03-03 pacote=(jogo não achado) Aduana Stars 0-0 Berekum Chelsea
+OK  gha-1 2023/24 gha2024:353 cab="'[Mar 21]                               " esperado=--03-21 pacote=2024-03-21 Medeama 2-0 Aduana Stars
+OK  cmr-1 2001 kam01:335 cab="'[Aug 29?]'" esperado=--08-29 pacote=2001-08-29 Mount Cameroon 0-0 Sable Batié
+OK  cmr-1 2002 kam02:209 cab="'[May 7, replay]'" esperado=--05-07 pacote=2002-05-07 Coton Sport 1-0 Cintra Yaoundé
+OK  cmr-1 2004 kam04:539 cab="'[Aug 15]                             3 " esperado=--08-15 pacote=2004-08-15 Fovu Baham 1-1 Bamboutos Mbouda
+OK  cmr-1 2005 kam05:491 cab="'[Aug 8]                                " esperado=--08-08 pacote=2005-08-08 Bamboutos Mbouda 0-1 PWD Bamenda
+XX  cmr-1 2007 kam07:282 cab="'[May 30]                               " esperado=--05-30 pacote=2007-05-23 Canon Yaoundé 0-1 Les Astres
+XX  cmr-1 2007/08 kam08:251 cab="'[Mar 23]                              a" esperado=--03-23 pacote=2008-03-22 Inter Lion Ngoma 2-2 Fovu Baham
+OK  cmr-1 2013 kam2013:297 cab="'[Oct 25]                               " esperado=--10-25 pacote=2013-10-25 New Star Douala 2-1 Coton Sport
+XX  cmr-1 2015 kam2015:127 cab="'[Mar 25]                             in" esperado=--03-25 pacote=2015-03-15 Les Astres 1-2 Bamboutos Mbouda
+OK  cmr-1 2015 kam2015:413 cab="'[Jul 27?]'" esperado=--07-27 pacote=2015-07-27 Cosmos Bafia 1-0 Njalla Quan
+OK  cmr-1 2022 kam2022:656 cab="'[Jul 1, stade omnisports Roumdé Adjia, " esperado=--07-01 pacote=2022-07-01 Yaoundé II FC 0-1 Panthère du Ndé
+OK  cmr-1 2022/23 kam2023:585 cab="'[May 19, stade de Bonamoussadi, Douala]" esperado=--05-19 pacote=2023-05-19 YOSA Bamenda 2-0 Eding Sport
+OK  cmr-1 2023/24 kam2024:264 cab="'[Oct 22]                             al" esperado=--10-22 pacote=2023-10-22 Stade Renard 1-0 YOSA Bamenda
+OK  cmr-1 2023/24 kam2024:366 cab="'[Feb 23]                             UM" esperado=--02-23 pacote=2024-02-23 Fauve Azur 1-0 YOSA Bamenda
+XX  cmr-1 2024/25 kam2025:310 cab="'[Apr 24]                             an" esperado=--04-24 pacote=2025-04-23 Union Douala 0-0 AS Fortuna

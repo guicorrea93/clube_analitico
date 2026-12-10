@@ -1,5 +1,9 @@
 # Plano de correção — coleta África
 
+> **Reconferência de 10/12/2026:** este plano foi reconferido no pacote. O que falta, em ordem (regressões e
+> código comum antes de voltar a coletar), está em `docs/revisao/recado-rc5-2026-12-10.md`, seção "Agente África".
+> Achados novos: RC5-072 a RC5-087. A nota de cada id está no fim de `o_que_a_fonte_diz` do `achados.csv` ("RECONF 10/12: ...").
+
 Para: agente de coleta África (CAF). Revisão de 03/12/2026 (4ª rodada, grupos AFA, AFB e AFC).
 Competições: Egito (`egy-1`), Marrocos (`mar-1`), Argélia (`alg-1`), Tunísia (`tun-1`), África do Sul (`rsa-1`),
 Nigéria (`nga-1`), Gana (`gha-1`), Camarões (`cmr-1`), Tanzânia (`tan-1`), Angola (`ang-1`), RD Congo (`cod-1`),

@@ -1,0 +1,101 @@
+######## ang-1: edições 48 -> 48; jogos 6488 -> 6488; clubes 93 -> 88
+  1979: fora_janela: 0 -> 78; sem_rodada: 0 -> 3; autores: 14 -> 13; art: 0 -> 1
+  1980: vice: 'Desportivo da TAAG' -> 'ASA de Luanda'; art: 0 -> 1
+  1981: vice: 'Desportivo da TAAG' -> 'ASA de Luanda'; art: 0 -> 1
+  1982: art: 0 -> 1
+  1983: art: 0 -> 1
+  1984: art: 0 -> 1
+  1985: art: 0 -> 1
+  1986: art: 0 -> 1
+  1987: art: 0 -> 1
+  1988: art: 0 -> 1
+  1989: art: 0 -> 1
+  1990: art: 0 -> 1
+  1991: art: 0 -> 1
+  1992: art: 0 -> 1
+  1993: art: 0 -> 1
+  1994: art: 0 -> 1
+  1995: art: 0 -> 1
+  1996: art: 0 -> 1
+  1997: art: 0 -> 1
+  1998: autores: 1 -> 0; art: 0 -> 1; excluidos: 0 -> 1
+  1999: autores: 2 -> 0; art: 0 -> 1
+  2000: art: 0 -> 1
+  2001: art: 0 -> 1
+  2002: art: 0 -> 2
+  2003: art: 0 -> 1
+  2004: art: 0 -> 1
+  2005: autores: 283 -> 271; art: 0 -> 1
+  2006: art: 0 -> 1
+  2007: art: 0 -> 1
+  2008: art: 0 -> 1
+  2009: art: 0 -> 1
+  2010: art: 0 -> 1
+  2011: art: 0 -> 1
+  2012: art: 0 -> 1
+  2013: art: 0 -> 1
+  2014: art: 0 -> 1
+  2015: art: 0 -> 1
+  2016: art: 0 -> 1
+  2017: art: 0 -> 1
+  2018: art: 0 -> 1; excluidos: 0 -> 1
+  2018/19: sem_rodada: 0 -> 1; art: 0 -> 1
+  2019/20: excluidos: 0 -> 1
+  2020/21: art: 0 -> 1
+  2021/22: art: 0 -> 1
+  2022/23: art: 0 -> 1; excluidos: 0 -> 1
+  2023/24: sem_rodada: 0 -> 1; art: 0 -> 1
+  2024/25: art: 0 -> 1
+  2025/26: art: 0 -> 1
+  edições com mudança, por campo: {'fora_janela': 1, 'sem_rodada': 3, 'autores': 4, 'art': 47, 'vice': 2, 'excluidos': 4}
+  clubes sumidos: ['Desportivo da TAAG', 'Diabos Verdes', 'Estrela Vermelha', 'Leões de Luanda', 'Mambroa do Huambo']
+  clubes novos: []
+  classificações com ordem/clubes diferentes: 0
+  pares com nº de jogos diferente: 0; com mando trocado: 0; com placar diferente: 0; com data diferente: 155
+  pares com data que existia e sumiu: 0
+  -- varreduras no pacote atual (ang-1)
+    total clube com 2 jogos no mesmo dia: 0
+    data fora da janela: 1979 1980-01-06 1º de Agosto x Construção e Habitação (Primeira fase)
+    data fora da janela: 1979 1980-01-06 FC Cabinda x FC M'banza Congo (Primeira fase)
+    data fora da janela: 1979 1980-02-23 FC Uíge x Luta (Primeira fase)
+    data fora da janela: 1979 1980-01-13 Construção e Habitação x FC M'banza Congo (Primeira fase)
+    data fora da janela: 1979 1980-01-13 FC Cabinda x FC Uíge (Primeira fase)
+    data fora da janela: 1979 1980-01-13 1º de Agosto x Luta (Primeira fase)
+    data fora da janela: 1979 1980-01-19 FC M'banza Congo x 1º de Agosto (Primeira fase)
+    data fora da janela: 1979 1980-01-20 Luta x FC Cabinda (Primeira fase)
+    data fora da janela: 1979 1980-01-21 FC Uíge x Construção e Habitação (Primeira fase)
+    data fora da janela: 1979 1980-01-26 1º de Agosto x FC Cabinda (Primeira fase)
+    data fora da janela: 1979 1980-01-27 Luta x Construção e Habitação (Primeira fase)
+    data fora da janela: 1979 1980-01-29 FC Uíge x FC M'banza Congo (Primeira fase)
+    data fora da janela: 1979 1980-02-03 FC Uíge x 1º de Agosto (Primeira fase)
+    data fora da janela: 1979 1980-02-03 FC M'banza Congo x Luta (Primeira fase)
+    data fora da janela: 1979 1980-02-03 FC Cabinda x Construção e Habitação (Primeira fase)
+    data fora da janela: 1979 1980-02-10 Construção e Habitação x 1º de Agosto (Primeira fase)
+    data fora da janela: 1979 1980-02-10 FC M'banza Congo x FC Cabinda (Primeira fase)
+    data fora da janela: 1979 1980-02-10 Luta x FC Uíge (Primeira fase)
+    data fora da janela: 1979 1980-01-05 Vitória AC x Santa Rita do Namibe (Primeira fase)
+    data fora da janela: 1979 1980-01-06 Académica do Lobito x Juventude do Kunje (Primeira fase)
+    data fora da janela: 1979 1980-01-06 14 de Abril x Palancas do Huambo (Primeira fase)
+    data fora da janela: 1979 1980-01-13 Vitória AC x Académica do Lobito (Primeira fase)
+    data fora da janela: 1979 1980-01-13 14 de Abril x Juventude do Kunje (Primeira fase)
+    data fora da janela: 1979 1980-01-13 Santa Rita do Namibe x Palancas do Huambo (Primeira fase)
+    data fora da janela: 1979 1980-01-19 Juventude do Kunje x Santa Rita do Namibe (Primeira fase)
+    data fora da janela: 1979 1980-01-20 Palancas do Huambo x Vitória AC (Primeira fase)
+    data fora da janela: 1979 1980-01-20 Académica do Lobito x 14 de Abril (Primeira fase)
+    data fora da janela: 1979 1980-01-27 14 de Abril x Vitória AC (Primeira fase)
+    data fora da janela: 1979 1980-01-27 Santa Rita do Namibe x Académica do Lobito (Primeira fase)
+    data fora da janela: 1979 1980-01-27 Juventude do Kunje x Palancas do Huambo (Primeira fase)
+    data fora da janela: 1979 1980-02-03 Vitória AC x Juventude do Kunje (Primeira fase)
+    data fora da janela: 1979 1980-02-03 Académica do Lobito x Palancas do Huambo (Primeira fase)
+    data fora da janela: 1979 1980-02-03 14 de Abril x Santa Rita do Namibe (Primeira fase)
+    data fora da janela: 1979 1980-02-10 Santa Rita do Namibe x Vitória AC (Primeira fase)
+    data fora da janela: 1979 1980-02-10 Palancas do Huambo x 14 de Abril (Primeira fase)
+    data fora da janela: 1979 1980-02-23 Juventude do Kunje x Académica do Lobito (Primeira fase)
+    data fora da janela: 1979 1980-01-05 Sassamba x Makotas de Malanje (Primeira fase)
+    data fora da janela: 1979 1980-01-06 Diabos Negros x Nacional de Benguela (Primeira fase)
+    data fora da janela: 1979 1980-01-06 Ferroviário da Huíla x Desportivo da Chela (Primeira fase)
+    data fora da janela: 1979 1980-01-13 Nacional de Benguela x Desportivo da Chela (Primeira fase)
+    total data fora da janela: 78
+    pontos fora de ordem: 1979 2º Nacional de Benguela 17 < 3º Palancas do Huambo 18 (RSSSF (ango79, linha 216))
+    pontos fora de ordem: 1979 8º FC Uíge 14 < 9º Benfica do Huambo 15 (RSSSF (ango79, linha 370))
+    pontos fora de ordem: 2007 13º Juventude do Moxico 6 < 14º Atlético do Namibe 16 (calculada (fora das tabelas publicadas))

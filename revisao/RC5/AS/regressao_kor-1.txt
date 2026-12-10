@@ -1,0 +1,9 @@
+
+######## kor-1: edições 43 -> 44; jogos 7163 -> 7391; clubes 25 -> 26
+  edição nova: 2026 {'campeao': 'FC Seoul', 'vice': 'Daejeon Hana Citizen', 'jogos': 228, 'cla': 12}
+  clubes sumidos: []
+  clubes novos: ['Bucheon FC 1995']
+  pares com nº de jogos diferente: 66; com mando trocado: 0; com placar diferente: 0; com data diferente: 0
+  pares com data que existia e sumiu: 0
+  -- varreduras no pacote atual (kor-1)
+    2 jogos no mesmo dia: 1987-04-22 Pohang Steelers: FC Seoul 1-0 Pohang Steelers (Liga ) | Pohang Steelers 1-5 Jeju United (Liga 7)

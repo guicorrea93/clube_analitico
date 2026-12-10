@@ -1,0 +1,41 @@
+RC5 / CC1 — regressão do pacote de 03/12 (fd10782e) x atual (de1f098e), ligas mex-1, usa-1, can-1, cuw-1
+Scripts: regressao.py (saída regressao.txt), rebaixados.py (rebaixados.txt), fases_finais_datas.py, usa1996_mando.py,
+tm_pacote.py (usa_tm_1999_2002.txt), can2026_wiki.py (can2026_wiki.txt). Cache novo: data/cache/revisao/RC5/CC1/.
+
+mex-1 (158 edições; jogos 26.606 -> 26.598)
+- 1920/21 e 1921/22 Liga Mexicana -4 jogos cada: MEX1-003 (Copa Tower). OK.
+- 1930/31 e 2020 Clausura sem vice: MEX1-001 / D-31. OK.
+- datas fora da temporada 1961/62, 1963/64, 1968/69, 1969/70 -> 0: item 2 do bloco "Antes". OK.
+- 3º trocado em 1970/71, 1974/75, 1981/82, 1982/83: jogos do rebaixamento fora da ordem (MEX1-004) e grupo final
+  (D-02). OK (1974/75: Unión de Curtidores 3º do grupo final, 5 pts; conferido).
+- 3º trocado em 15 torneios curtos (2011 Apertura-2024 Clausura): D-32 a (B, fase alcançada). OK.
+- rebaixado: +21 marcações com "relegated" na página (ex.: mex55 "Relegated: Marte"). OK.
+- REGRESSÃO: 1968/69 Jabatos de Nuevo León perdeu o "rebaixado" (mex69: "Jabatos Nuevo León relegated") -> CC1-N02.
+- NOVO na varredura: 17 "clube com 2 jogos no mesmo dia" em 1963 (1963/64 foi para 1963, certo, e encostou no
+  1962/63, que está todo em 1963 por erro antigo) -> CC1-N03.
+
+usa-1 (63 edições; jogos 8.708 -> 8.710)
+- cadastros: Toronto Metros-Croatia -> Toronto Blizzard (D-65 a); New York Soccer Club -> New York Giants (1923),
+  New York Giants -> New York Nationals (D-65 b); Fall River FC (1932) novo (USA1-013); Harrison Field Club (USA1-002). OK.
+- clubes na tabela +1/+2 em 1921/22, 1922/23, 1925/26, 1926/27, 1929/30, 1930: USA1-002. OK.
+- 1926/27 vice Boston (USA1-001); 1928/29, 1930, 1931, 1932/33 3º pela ordem publicada (aproveitamento). OK.
+- 1931, 1932/33, 1976 campeão com nome novo: D-65 a/b, USA1-013. OK.
+- 2004 +2 jogos (USA1-009), 3º LA Galaxy. OK.
+- 3º trocado em 17 edições da MLS (2005-2025): D-02 (soma com os playoffs, fase alcançada). OK (2016, 2025 conferidos).
+- varredura: "jogo repetido" 2000-10-06 Kansas City 1-0 Los Angeles (2x) = jogo 3 + "Third Leg Minigame" (usa00). Não é erro.
+
+can-1 (15 edições; 922 jogos)
+- 1987 (+Vancouver), 1988 (+Toronto Blizzard), 2019 e 2020 (+Inter Toronto): CAN1-001/002/003. OK.
+- 2023 3º Pacific (semifinalista, D-02); 2025 5 datas vazias preenchidas. OK.
+- varredura: 0 (antes 21).
+
+cuw-1 (96 edições; 2.906 jogos)
+- S.U.B.T. de volta em 12 edições (CUW1-001); 2023/24 com 10 clubes e sem vice (CUW1-002); 1980 com 8 (CUW1-005). OK.
+- datas: fora da temporada 2003/04, 2006/07, 2010/11 -> 0 (CUW1-003); finais 2015, 2017, 2025/26 (CUW1-004). OK.
+- 3º trocado em 10 edições: D-02 (soma com a fase final) e S.U.B.T. de volta. OK.
+- rebaixado: 23 marcações saíram, 3 entraram. 14 saídas certas (o clube jogou a temporada seguinte).
+  REGRESSÃO: 9 saídas erradas (a página diz "relegated" ou o clube some na temporada seguinte) -> CC1-N01.
+- NOVO na varredura: 2004-04-02 Inter Willemstad com 2 jogos (página: "[Apr 2?]", jogo "inferred") -> CC1-N05.
+
+Varreduras simples no pacote atual (as 4 ligas): clube contra ele mesmo 0; nome só com dígitos/caractere quebrado 0;
+ano 0000 0; vice em edição sem campeão 0 (antes: mex 2, cuw 1).

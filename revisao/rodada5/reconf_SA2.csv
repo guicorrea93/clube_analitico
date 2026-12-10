@@ -1,0 +1,74 @@
+id,situacao_nova,nota
+ARGCOPA-001,corrigido,"pacote: 2013/14 San Lorenzo 1-2 Defensa y Justicia (17/09/2014); 2018/19 Patronato 1-1 Dock Sud, pên. 2-1 (13/03/2019); 2022 Argentinos 0-1 Defensa y Justicia (06/07/2022); gols das 3 edições batem com a troca; banco/site: falta recarga"
+ARGCOPA-003,aberto,"o relatório da importação agora lista os placares diferentes da ESPN (docs/coleta/arg-copa.md 8 jogos, chi-copa 4, col-copa 13), mas nenhum dos 25 foi decidido com a Wikipédia es como 3ª fonte (a sugestão pedia a decisão de cada um); no ar: sim"
+CHICOPA-001,corrigido,"pacote 1983 = Copa Polla Gol: 210 jogos (eram 45 da Copa República), campeão U. Católica, vice O'Higgins, 20 clubes na classificação; D-52 aplicada: sim; banco/site: falta recarga"
+CHICOPA-002,corrigido,"pacote: nenhuma data herdada entre fases nos anos do achado (2008/09, 2009, 2010 semis em data própria; 2014/15 quartas 12-26/11; 2016 máx. 8 jogos/dia; 1990 final vazia); 47 datas da es (2012/13, 2013/14, 2018); resta: final de 1990 vazia embora a es dê 03/06/1990 (datas_wiki só de 2009 em diante); banco/site: falta recarga"
+CHICOPA-003,aberto,"corrigidos 2012/13 (pên. 5-4 U. de Chile), 1988 (3-5), 1989 (3-4 e 4-3), 1974/1984 (vencedor na observação); faltam 2023 Liga Universitaria 1-1 Bories (08/03) sem pênaltis, mas o próprio cache data/coleta/chi-copa/wikipedia/es_2023_fase1.txt l.214 dá 'resultado penalti = 2:4'; e 2011 (3 jogos 0-0/1-1/2-2): a coleta diz 'fase de pontos', mas o fases.csv segue 'Primeira fase/Segunda fase, mata_mata, jogo_unico'; no ar: sim"
+CHICOPA-004,corrigido,pacote: final 1994 Colo Colo 1-1 O'Higgins pên. 3-2 com a divergência da RSSSF (4-2) na observação da edição; banco/site: falta recarga
+CHICOPA-005,corrigido,"pacote 2012/13: Primeira fase em ordem 1, Fase de grupos em 2; banco/site: falta recarga"
+COLCOPA-001,corrigido,"pacote: 2014 Tolima 4-2 Medellín, 2015 Medellín 2-1 Envigado (agregado 4-2), 2016 Envigado 0-1 Patriotas, 2017 Alianza 2-2 Millonarios, 2018 Quindío 3-0 Bogotá; e 2021 Jaguares 3-0 Barranquilla; banco/site: falta recarga"
+COLCOPA-002,corrigido,"pacote: 2008 Junior 3-2 Envigado (03/09/2008) com pên. 5-6; 2011 Águilas x Real Santander com pên. 2-4 (as duas datas 13/07, como a es); banco/site: falta recarga"
+COLCOPA-003,corrigido,pacote: 'Depor FC' saiu do clubes.csv; 2008-2015 no Atlético FC de Cali; D-65 d aplicada: sim; banco/site: falta recarga
+COLCOPA-004,corrigido,"pacote: final 2017 em 18/10 e 08/11/2017; 2011 mantém 13/07 nos dois jogos, como a Wikipédia es (conferido pela coleta); banco/site: falta recarga"
+ECUCOPA-001,corrigido,pacote 2018/19: dezesseis-avos 24/04-19/06/2019 até a final 10 e 16/11/2019; preliminares em nov-dez/2018; banco/site: falta recarga
+ECUCOPA-002,corrigido,pacote: 'Liga de Cuenca' saiu; 2024 com LDU de Cuenca; banco/site: falta recarga
+PARCOPA-001,corrigido,"pacote: 2023 3º Nacional, 4º Guaraní; 2024 3º Sportivo Luqueño, 4º Guaraní; banco/site: falta recarga"
+PARCOPA-002,corrigido,"pacote: fase 'Disputa do 3º lugar' em 2018, 2019, 2021, 2022, 2023, 2024 e 2025; banco/site: falta recarga"
+PARCOPA-003,aberto,"2024 'Atlético 3 de Febrero' = 3 de Febrero (CDE) e 2021 '3 de Febrero FBC' = 3 de Febrero de Asunción: feitos; falta 2019: 'rsssf:3 de Februero FBC:2019' segue no 3 de Febrero (CDE), que fica com 2 jogos na Primeira fase de 2019 (Nueva Estrella 1-9 3 de Febrero CDE e 3 de Februero FBC 0-3 Nacional, para2019 l.934 e 946); no ar: sim"
+URUCOPA-001,corrigido,pacote 2025: Huracán 1-2 Nacional e Defensor 2-0 Central Español (3ª fonte AUF citada pela coleta); banco/site: falta recarga
+VENCOPA-001,aberto,"fases seguintes não herdam mais (174 datas da es; 2007-2016 sem data repetida entre fases), mas a ida da Primeira fase segue com o 1º dia do intervalo do título ('Round 1 [Aug 31-Sep 21]'): 14 jogos em 31/08/2011, 14 em 29/08/2012, 14 em 28/08/2013, 14 em 13/08/2014, 16 em 13/07/2016; e 3 datas novas da es fora da edição (SA2-N03); no ar: sim"
+VENCOPA-002,corrigido,pacote 1971: vice UD Canarias com a divergência das Wikipédias na observação; D-57 c aplicada: sim; banco/site: falta recarga
+VENCOPA-003,corrigido,"pacote: 1959, 1963, 1971, 1972, 1975, 1983, 1993 com a tabela da RSSSF (4 a 16 clubes; ex.: 1971 8 clubes, Estudiantes 20 pts); banco/site: falta recarga"
+BOL1-001,aberto,"classificação 1994 com 12 clubes pela soma (Bolívar, Wilstermann, The Strongest... Metalsan), Always Ready fora, fases 'Final do Apertura', '... - jogo extra' e 'Desempate do rebaixamento (contra a 2ª divisão)': feitos; falta a data: os 2 jogos da final, o jogo extra e Ciclón x Always Ready seguem em 22/05/1994 (herdada; bol94 não dá data), Wilstermann com 4 jogos no dia; no ar: sim"
+BOL1-002,aberto,"1982 com fases 'Final' (12 e 16/12) e 'Desempate do vice' (19 e 23/12), vice Wilstermann (finalista, D-54): feitos; falta a observação do 'subcampeón' da FBF (Blooming, Wikipédia es) e a briga de datas; D-54 aplicada: parcial; no ar: sim"
+BOL1-003,corrigido,"pacote 1983: 'Desempate do 2º lugar' (Bolívar 4-3 The Strongest, 09/10) e 'Desempate do rebaixamento' (13/10); banco/site: falta recarga"
+BOL1-004,corrigido,pacote: 1987 'Final' (3 jogos); 1989 'Final' The Strongest 1-0 Oriente e 'Semifinal'; 1991 'Desempate do vice'; 1992 'Final do Octogonal' e 'Final'; 1995 'Final do Apertura'; banco/site: falta recarga
+BOL1-005,corrigido,pacote 1968: vice Litoral de Cochabamba com a nota da FBF (17/01/1969); D-55 a aplicada: sim; banco/site: falta recarga
+BOL1-006,corrigido,pacote 1963: vice Municipal de La Paz com a divergência (Wilstermann nas Wikipédias) na observação; D-55 b aplicada: sim; banco/site: falta recarga
+BOL1-007,corrigido,"pacote 1995-1998: 0 datas vazias e nenhum dia com mais de 6 jogos; final do Apertura 1995 em 02, 07 e 10/08; 1997 Chaco 2-3 Destroyers em 02/11/1997 (o resto de 1994 está no BOL1-001); banco/site: falta recarga"
+BOL1-008,corrigido,"pacote: '2011/12 Adecuación' com ano 2011 (15/01-29/05/2011), '2016/17 Clausura' com ano 2017 (28/07-17/12/2017); ESPN recasada (Adecuación 128 de 132 com hora/estádio); os nomes das edições ficaram (a coleta pede decisão para renomear); banco/site: falta recarga"
+BOL1-009,corrigido,"pacote: 2002, 2010 Apertura e 2024 pela soma de todos os jogos (2024: J=38-45); 1990, 1991 e 1993 com a tabela publicada e os demais em posições seguidas (The Strongest 7º, sem empate); banco/site: falta recarga"
+BOL1-010,aberto,"vice = finalista de 1977 a 1999 aplicado (1985 Real Santa Cruz, 1991 Oriente, 1997 The Strongest), mas a observação do 'subcampeón' da FBF só aparece em 1985, 1991 e 1997: faltam 1981 (The Strongest), 1982 (Blooming), 1983 (Blooming) e 1984 (Oriente), que a lista da Wikipédia es dá (cache data/cache/revisao/SAA/es_primera_bolivia.json); o código compara com a lista da Wikipédia em INGLÊS (campeoes_wiki.py) e escreve 'Wikipédia em espanhol'; D-54 aplicada: parcial; no ar: sim"
+BOL1-012,aberto,"pacote igual ao de 03/12: 2010 Apertura Cristian Díaz 16; 'Adbiel Arroyo' ainda em 2 gols (Abdiel em 4); 3ª fonte achada: StatsCrew (statscrew.com/worldfootball/stats/p-diaz0cri008) dá 9+9=18, como a es e a en da temporada; no ar: sim"
+BOL1-013,aberto,a coleta deixou aberto: falta 3ª fonte para os 63 placares x ESPN (pacote igual); no ar: sim
+VEN1-001,aberto,"2021: fase 'Hexagonal B' (20 jogos), 'Final' só Caracas x Táchira (11/12) e classificação Táchira, Caracas, Monagas, Lara, La Guaira, Estudiantes, Metropolitanos... Academia: feitos; falta o grupo da 1ª fase (252 jogos da 'Primeira fase' sem grupo; a venez2021 tem Central/Occidental/Oriental); no ar: sim"
+VEN1-002,corrigido,"pacote: classificação pela soma de todos os jogos ('calculada (todos os jogos...)') em 1999/00 (Táchira 50 J), 2007/08, 2020, 2025 (Carabobo 41 J) e 1972-1982; banco/site: falta recarga"
+VEN1-003,corrigido,pacote: 1999/00 fase final em mai-jun/2000; final 2006/07 em 06 e 13/05/2007; 2007/08 em 28 e 31/05; 2009/10 em 23 e 30/05/2010; 2020 em 15/12; 2021 em 11/12; banco/site: falta recarga
+VEN1-004,corrigido,"pacote: 2016-2019 'Quartas/Semifinal/Final do Apertura', '... do Clausura' e 'Final' (2 jogos cada); 2024-2025 idem; 2009/10 'Final'; (2020 piorou: SA2-N02); banco/site: falta recarga"
+VEN1-005,corrigido,"pacote 1966: vice Deportivo Portugués, Galicia 3º, explicação atualizada; (a regra nova mudou também o vice de 1969 sem prova: SA2-N01); banco/site: falta recarga"
+VEN1-012,corrigido,"pacote 1966: Litoral 15 pts, ajuste 0; banco/site: falta recarga"
+VEN1-006,corrigido,pacote 2015: coluna oficial = 'não' e observação 'edição não oficial (D-47)'; D-47 aplicada: sim; banco/site: falta recarga
+VEN1-007,aberto,"a coleta deixou aberto: falta 3ª fonte (pacote igual: Vogler 22, Dolgetta 22, Viveros 21, Luifer 18); no ar: sim"
+VEN1-009,aberto,1986 Marítimo x Estudiantes não foi anotado (explicacoes.py sem 1986; a coleta só disse 'anotar'); 1957 fica a RSSSF; no ar: sim
+VEN1-010,nao-e-erro,prova: a própria RSSSF venez73 (l.140-147) escreve '02.11' em cada um dos 8 W.O. do Aragua; a coleta manteve a data da fonte e anotou em EXPLICACOES (1973)
+ARG2-001,aberto,"pacote 1970: campeão Ferro Carril Oeste, vice Almirante Brown, Morón 8º: feito; falta a nota do Morón ('1º da fase regular'): o código tem OBS_CLASSIF (importar.py l.259), mas a linha 1970,8 do classificacao_final.csv e o edicoes.csv saem sem observação; D-26 aplicada: parcial; no ar: sim"
+ARG2-002,corrigido,pacote: 2024 (39 jogos) e 2025 (34) no Talleres de Remedios de Escalada; o Talleres (Córdoba) não está na arg-2 2024/25; banco/site: falta recarga
+ARG2-003,corrigido,pacote 2015: 42 jogos no clube novo Unión de Mar del Plata (Mar del Plata); banco/site: falta recarga
+ARG2-004,corrigido,"pacote: datas fora do ano da edição 2.000 -> 270, todas de temporadas que terminam em janeiro do ano seguinte (1928: 135; 1946: 40...); 2019/20 Brown x Santamarina em 29/02/2020; 'jogo adiado' 1.404 -> 14; (outro problema de data, não de ano, em 1998/99 e 1999/00: SA2-N05); banco/site: falta recarga"
+ARG2-005,corrigido,"pacote 1939: Talleres de Remedios de Escalada (time principal), sem o '(reservas)'; banco/site: falta recarga"
+ARG2-006,corrigido,"pacote 1970: 296 jogos (eram 268), fase 'Grupo do rebaixamento'; banco/site: falta recarga"
+ARG2-007,corrigido,"pacote: 1969 e 2004/05-2006/07 pela soma de todos os jogos (2005/06 Nueva Chicago 42 J); 1970 com o grupo final nos 8 primeiros (Ferro, Almirante Brown, Arsenal, Estudiantes BA, All Boys, San Telmo, Excursionistas, Morón); banco/site: falta recarga"
+ARG2-017,corrigido,"pacote 1996/97: 598 jogos (eram 630), grupo 'Interzonal', nenhum jogo repetido; banco/site: falta recarga"
+ARG2-008,corrigido,pacote 2024: Madryn x San Miguel (03/11) e All Boys x Colón (04/11) uma vez cada; 745 jogos; banco/site: falta recarga
+ARG2-009,corrigido,"pacote 2025: Racing de Córdoba 2-1 Alvarado ligado ao espn:728277, que no cache da ESPN é Racing (Córdoba) 2-1 Alvarado; Agropecuario/Estudiantes RC sem nomes de outros clubes; banco/site: falta recarga"
+ARG2-010,corrigido,"pacote: 1948, 2014 Zona A/B e 2019/20 sem campeão e sem vice; banco/site: falta recarga"
+ARG2-011,corrigido,"pacote: 2014 Zona A e Zona B sem campeão, nota 'subiram os 5 primeiros de cada zona'; D-49 aplicada: sim; banco/site: falta recarga"
+ARG2-012,aberto,a coleta deixou aberto: falta 3ª fonte (pacote igual nos placares da amostra); não procurei além do cache (muitos jogos); no ar: sim
+ARG2-013,aberto,sem 2026: a coleta espera o fim do reducido (final em 19/12/2026) e a RSSSF; D-30 aplicada: não (edição ainda não terminou); no ar: sim
+ARG2-014,nao-e-erro,"D-50 A: 'Banfield Athletic' 1899-1900 é o Banfield, como está no pacote"
+COL2-001,corrigido,"pacote: '2025' saiu; 2025-I (Jaguares, vice Patriotas, 154 jogos) e 2025-II (Cúcuta, vice Real Cundinamarca, 154); D-48 aplicada: sim; banco/site: falta recarga"
+COL2-002,corrigido,pacote 2002: vice Alianza FC (Alianza Petrolera) com a nota do Tolima B; D-57 a aplicada: sim; banco/site: falta recarga
+COL2-003,aberto,"sem 2026-I e 2026-II; a coleta esperava o fim da temporada em 08/12/2026, que já passou; D-30 aplicada: não; no ar: sim"
+COL2-004,aberto,"'|' saiu dos nomes de 1995; cidade de Expreso Rojo (Zipaquirá), Real Cundinamarca (Mosquera) e Real Santander (Piedecuesta): feitos; falta Orsomarso (sem cidade; a coleta diz 'sem artigo', mas há en.wikipedia.org/wiki/Orsomarso_S.C.: Palmira, Valle del Cauca; Yumbo desde 2025); no ar: sim"
+ECU2-001,corrigido,"pacote: classificação pela soma (2018 Mushuc Runa 80, América 74, Fuerza Amarilla 74; 2022 El Nacional 63, Independiente Juniors 56; 2000 LDU Portoviejo 29 J); banco/site: falta recarga"
+ECU2-002,corrigido,pacote 2018: vice América de Quito; banco/site: falta recarga
+ECU2-003,aberto,pacote 1988: clube novo '9 de Octubre de Manta' (Manta) campeão e 1º: feito; falta a nota pedida na D-29 f (franquia que virou o Delfín; o Delfín fica com 2 títulos): edicoes.csv e classificacao_final.csv de 1988 sem ela; D-29 f aplicada: parcial; no ar: sim
+ECU2-004,corrigido,"pacote: as 30 edições de 1974-1999 têm vice (ex.: 1974 1ª etapa América de Quito, 1993 LDU de Portoviejo, 1997 Delfín); banco/site: falta recarga"
+ECU2-005,aberto,"a coleta deixou aberto: falta 3ª fonte; pacote igual (Deportivo Azogues 0-0 Imbabura, 28/06/2009); não achei 3ª fonte em ~5 min (national-football-teams sem jogos); no ar: sim"
+ECU2-006,aberto,"9 de 15 com cidade (Audaz Octubrino Machala, Chacaritas Pelileo, Vargas Torres Esmeraldas...); 6 seguem sem cidade: Abdón Calderón, Atlético Vinotinto, El Globo, Estudiantes del Guayas, Palestino, San Pedro (a coleta: sem artigo; o achado dava Atlético Vinotinto = Quito); no ar: sim"
+ECU2-007,corrigido,"pacote: Serie B 2026 com 192 jogos, campeão Atlético Rojiblanco, vice Vinotinto; D-30 aplicada: sim; banco/site: falta recarga"
+URU2-001,corrigido,"pacote: vice = 2º da tabela anual nas 15 edições (2022 La Luz, 2024 Torque, 2025 Central Español...); banco/site: falta recarga"
+URU2-002,corrigido,"pacote: vices de 1961-2008/09 preenchidos (ex.: 1961 Sud América, 1971 Fénix, 1999 Villa Española); banco/site: falta recarga"
+URU2-003,corrigido,pacote: final da Competencia 2022 La Luz 0-2 Racing em 24/04 e 2023 Progreso 5-1 Juventud em 29/04; banco/site: falta recarga
+URU2-004,corrigido,pacote 2018: Cerro Largo x Tacuarembó abd em 29/09 e o resto (3-1) em 06/10/2018; banco/site: falta recarga
+URU2-005,nao-e-erro,"prova nova: as 3 divergências ficam com o pacote: 2014/15 Central Español 1-2 Plaza Colonia em 11/04/2015 (sporteden.com/football/match/876017); 2024 Colón 1-2 Rentistas em 03/11/2024 (livesoccer.planetsport.com, partida 2856970; montevideo.com.uy); 2022 Cerro x La Luz: a es dá a data do jogo suspenso (21/06), o pacote tem o abd em 21/06 e o resto em 17/08; falta só a coleta anotar"

@@ -1,0 +1,182 @@
+== bra-mt-1 1943  fases: ['Fase única']
+   antes: 1.Paulistano-MT 16p 12j campeao, 2.Dom Bosco-MT 14p 12j vice, 3.Mixto 15p 12j , 4.Americano-MT 14p 12j , 5.Estado Novo 1p 12j 
+   agora: 1.Paulistano-MT 16p 12j campeao, 2.Mixto 15p 12j vice, 3.Dom Bosco-MT 14p 12j , 4.Americano-MT 14p 12j , 5.Estado Novo 1p 12j 
+   publ ('Fase única', '') 1.Paulistano-MT 16p, 2.Mixto 15p, 3.Dom Bosco-MT 14p, 4.Americano-MT 14p
+== bra-mt-1 1947  fases: ['Fase única']
+   antes: 1.Mixto 14p 8j campeao, 2.Dom Bosco-MT 3p 8j vice, 3.Americano-MT 11p 8j , 4.Paulistano-MT 9p 8j , 5.ABC-MT 3p 8j 
+   agora: 1.Mixto 14p 8j campeao, 2.Americano-MT 11p 8j vice, 3.Paulistano-MT 9p 8j , 4.Dom Bosco-MT 3p 8j , 5.ABC-MT 3p 8j 
+   publ ('Fase única', '') 1.Mixto 14p, 2.Americano-MT 11p, 3.Paulistano-MT 9p, 4.Dom Bosco-MT 3p
+== bra-mt-1 1950  fases: ['Fase única']
+   antes: 1.Paulistano-MT 17p 10j campeao, 2.Dom Bosco-MT 13p 10j vice, 3.Mixto 16p 10j , 4.Atlético-MT 8p 10j , 5.Americano-MT 5p 10j 
+   agora: 1.Paulistano-MT 17p 10j campeao, 2.Mixto 16p 10j vice, 3.Dom Bosco-MT 13p 10j , 4.Atlético-MT 8p 10j , 5.Americano-MT 5p 10j 
+   publ ('Fase única', '') 1.Paulistano-MT 17p, 2.Mixto 16p, 3.Dom Bosco-MT 13p, 4.Atlético-MT 8p
+== bra-mt-1 1951  fases: ['Fase única']
+   antes: 1.Mixto 17p 9j campeao, 2.Americano-MT 4p 9j vice, 3.Dom Bosco-MT 8p 9j , 4.Atlético-MT 7p 9j 
+   agora: 1.Mixto 17p 9j campeao, 2.Dom Bosco-MT 8p 9j vice, 3.Atlético-MT 7p 9j , 4.Americano-MT 4p 9j 
+   publ ('Fase única', '') 1.Mixto 17p, 2.Dom Bosco-MT 8p, 3.Atlético-MT 7p, 4.Americano-MT 4p
+== bra-mt-1 1953  fases: ['Fase única']
+   antes: 1.Mixto 13p 8j campeao, 2.Americano-MT 2p 8j vice, 3.Mato Grosso EC 11p 8j , 4.Dom Bosco-MT 7p 8j , 5.Atlético-MT 7p 8j 
+   agora: 1.Mixto 13p 8j campeao, 2.Mato Grosso EC 11p 8j vice, 3.Dom Bosco-MT 7p 8j , 4.Atlético-MT 7p 8j , 5.Americano-MT 2p 8j 
+   publ ('Fase única', '') 1.Mixto 13p, 2.Mato Grosso EC 11p, 3.Atlético-MT 8p, 4.Dom Bosco-MT 7p
+== bra-mt-1 1979  fases: ['Primeira fase', 'Desempate da vaga', 'Segunda fase', 'Fase final', 'Final']
+   antes: 1.Mixto 29p 22j campeao, 2.CEOV Operário 22p 23j vice, 3.União-MT 20p 18j , 4.Dom Bosco-MT 20p 18j , 5.Barra do Garças 12p 13j 
+   agora: 1.Mixto 29p 22j campeao, 2.CEOV Operário 22p 23j vice, 3.Dom Bosco-MT 20p 18j , 4.União-MT 20p 18j , 5.Barra do Garças 12p 13j 
+   publ ('Primeira fase', '') 1.União-MT 10p, 2.Dom Bosco-MT 8p, 3.Barra do Garças 6p, 4.Mixto 5p
+   publ ('Segunda fase', '') 1.Mixto 11p, 2.Dom Bosco-MT 7p, 3.Estrela d'Oeste 6p, 4.Barra do Garças 6p
+   publ ('Fase final', '') 1.CEOV Operário 6p, 1.CEOV Operário 6p
+   publ ('Final', '') 1.Mixto 5p, 2.CEOV Operário 3p
+== bra-mt-1 1999  fases: ['1º Turno', '1º Turno - Segunda fase', '2º Turno', '2º Turno - Segunda fase', 'Mata-mata', 'Final']
+   antes: 1.Sinop 52p 26j campeao, 2.Juventude-MT 49p 25j vice, 3.Mato Grosso EC 30p 22j , 4.Diamantino 27p 19j , 5.EC Operário-MT 28p 20j 
+   agora: 1.Sinop 52p 26j campeao, 2.Juventude-MT 49p 25j vice, 3.Diamantino 27p 19j , 4.Mato Grosso EC 30p 22j , 5.EC Operário-MT 28p 20j 
+== bra-mt-1 2000  fases: ['Primeira fase', 'Segunda fase', 'Semifinal', 'Final']
+   antes: 1.Juventude-MT 56p 28j campeao, 2.Sinop 49p 28j vice, 3.Berga 42p 25j , 4.Mixto 35p 25j , 5.União-MT 32p 22j 
+   agora: 1.Juventude-MT 56p 28j campeao, 2.Sinop 49p 28j vice, 3.Mixto 35p 25j , 4.Berga 42p 25j , 5.União-MT 32p 22j 
+   publ ('Primeira fase', '') 1.Berga 19p, 2.Juventude-MT 16p, 3.Sinop 16p, 4.Mato Grosso EC 13p
+   publ ('Segunda fase', '') 1.Sinop 20p, 2.Juventude-MT 15p, 3.União-MT 14p, 4.Berga 13p
+== bra-mt-1 2001  fases: ['Primeira fase', 'Semifinal', 'Final']
+   antes: 1.Juventude-MT 44p 21j campeao, 2.Mixto 33p 20j vice, 3.Sinop 30p 19j , 4.União-MT 29p 19j , 5.Sorriso EC 29p 16j 
+   agora: 1.Juventude-MT 44p 21j campeao, 2.União-MT 29p 19j vice, 3.Mixto 33p 20j , 4.Sinop 30p 19j , 5.Sorriso EC 29p 16j 
+   publ ('Primeira fase', 'Grupo A') 1.Mixto 27p, 2.Sinop 27p, 3.Sorriso EC 26p, 4.Santa Cruz-MT 14p
+   publ ('Primeira fase', 'Grupo B') 1.Juventude-MT 32p, 2.União-MT 25p, 3.Barra do Garças 14p, 4.Vila Aurora 14p
+== bra-mt-1 2009  fases: ['Primeira fase', 'Segunda fase', 'Semifinal', 'Final']
+   antes: 1.Luverdense 46p 24j campeao, 2.Araguaia 43p 23j vice, 3.Sorriso EC 31p 22j , 4.Vila Aurora 30p 21j , 5.Barra do Garças 35p 19j 
+   agora: 1.Luverdense 46p 24j campeao, 2.Araguaia 43p 23j vice, 3.Vila Aurora 30p 21j , 4.Sorriso EC 31p 22j , 5.Barra do Garças 35p 19j 
+   publ ('Primeira fase', 'Grupo A') 1.Luverdense 28p, 2.CRAC-MT 23p, 3.Sorriso EC 21p, 4.Mixto 19p
+   publ ('Primeira fase', 'Grupo B') 1.Barra do Garças 24p, 2.Araguaia 21p, 3.Vila Aurora 19p, 4.União-MT 19p
+   publ ('Segunda fase', 'Grupo C') 1.Luverdense 12p, 2.Sorriso EC 10p, 3.CRAC-MT 7p, 4.Mixto 6p
+   publ ('Segunda fase', 'Grupo D') 1.Araguaia 11p, 2.Vila Aurora 9p, 3.Barra do Garças 8p, 4.União-MT 5p
+   publ ('Fase final', '') 1.Luverdense 46p, 2.Araguaia 40p, 3.Sorriso EC 31p, 4.Vila Aurora 29p
+== bra-pa-1 1908  fases: ['Fase única']
+   antes: 1.União Sportiva 4p 3j campeao, 2.Pará Club 2p 1j vice, 3.Sport Club do Pará 2p 1j , 4.Belém FBC 2p 2j , 5.Sporting-PA 0p 3j 
+   agora: 1.União Sportiva 4p 3j campeao, 2.Sport Club do Pará 2p 1j vice, 3.Pará Club 2p 1j , 4.Belém FBC 2p 2j , 5.Sporting-PA 0p 3j 
+   publ ('Fase única', '') 1.União Sportiva 4p, 2.Pará Club 2p, 5.Sporting-PA 0p
+== bra-pa-1 1920  fases: ['Fase única']
+   antes: 1.Paysandu 18p 9j campeao, 2.Remo 0p 2j vice, 3.União Sportiva 0p 1j , 4.Nacional-PA 0p 1j , 5.Recreativa 0p 1j 
+   agora: 1.Paysandu 18p 9j campeao, 2.Remo 0p 2j vice, 3.Nacional-PA 0p 1j , 4.União Sportiva 0p 1j , 5.Recreativa 0p 1j 
+== bra-pa-1 1924  fases: ['Fase única', 'Final']
+   antes: 1.Remo 9p 5j campeao, 2.União Sportiva 0p 2j vice, 3.Paysandu 1p 2j , 4.Guarany-PA 0p 1j 
+   agora: 1.Remo 9p 5j campeao, 2.Paysandu 1p 2j vice, 3.União Sportiva 0p 2j , 4.Guarany-PA 0p 1j 
+   publ ('Final', '') 1.Remo 13p
+== bra-pa-1 1981  fases: ['Primeira fase', 'Segunda fase', 'Terceira fase', 'Fase final']
+   antes: 1.Paysandu 34p 21j campeao, 2.Remo 30p 21j vice, 3.Tuna Luso 25p 21j , 4.Izabelense 21p 21j , 5.Pinheirense 14p 18j 
+   agora: 1.Paysandu 34p 21j campeao, 2.Remo 30p 21j vice, 3.Izabelense 21p 21j , 4.Tuna Luso 25p 21j , 5.Sport Belém 9p 18j 
+   publ ('Primeira fase', '') 1.Paysandu 10p, 2.Remo 9p, 3.Tuna Luso 9p, 4.Izabelense 7p
+   publ ('Segunda fase', '') 1.Remo 12p, 2.Paysandu 8p, 3.Tuna Luso 7p, 4.Izabelense 5p
+   publ ('Terceira fase', '') 1.Paysandu 11p, 2.Remo 7p, 3.Tuna Luso 5p, 4.Sport Belém 5p
+   publ ('Fase final', '') 1.Paysandu 7p, 2.Izabelense 3p, 3.Remo 3p, 4.Tuna Luso 2p
+== bra-pa-1 1988  fases: ['1º Turno', '1º Turno - Fase final', '2º Turno', '2º Turno - Fase final', 'Fase final']
+   antes: 1.Tuna Luso 36p 24j campeao, 2.Remo 34p 24j vice, 3.Pinheirense 12p 20j , 4.Paysandu 36p 22j , 5.Independente Tucuruí 13p 16j 
+   agora: 1.Tuna Luso 36p 24j campeao, 2.Paysandu 36p 22j vice, 3.Remo 34p 24j , 4.Pinheirense 12p 20j , 5.Independente Tucuruí 13p 16j 
+   publ ('1º Turno', '') 1.Remo 13p, 2.Paysandu 12p, 3.Tuna Luso 12p, 4.Santa Rosa 9p
+   publ ('1º Turno - Fase final', '') 1.Paysandu 1p, 2.Tuna Luso 5p, 3.Remo 4p, 4.Santa Rosa 0p
+   publ ('2º Turno', '') 1.Paysandu 15p, 2.Remo 12p, 3.Tuna Luso 12p, 4.Pinheirense 9p
+   publ ('2º Turno - Fase final', '') 1.Paysandu 7p, 2.Tuna Luso 5p, 3.Remo 3p, 4.Pinheirense 0p
+   publ ('Fase final', '') 1.Tuna Luso 7p, 2.Remo 6p, 3.Pinheirense 2p, 4.Paysandu 0p
+== bra-pa-1 1991  fases: ['1º Turno', '2º Turno', 'Fase final']
+   antes: 1.Remo 40p 22j campeao, 2.Tuna Luso 29p 22j vice, 3.Paysandu 28p 22j , 4.Izabelense 27p 22j , 5.Pinheirense 14p 16j 
+   agora: 1.Remo 40p 22j campeao, 2.Tuna Luso 29p 22j vice, 3.Izabelense 27p 22j , 4.Paysandu 28p 22j , 5.Pinheirense 14p 16j 
+   publ ('1º Turno', '') 1.Remo 15p, 2.Paysandu 12p, 3.Tuna Luso 11p, 4.Izabelense 11p
+   publ ('Fase final', '') 1.Remo 8p, 2.Paysandu 3p, 3.Izabelense 2p, 4.Tuna Luso 2p
+   publ ('2º Turno', '') 1.Remo 16p, 2.Tuna Luso 12p, 3.Paysandu 12p, 4.Izabelense 11p
+== bra-pa-1 1995  fases: ['Primeira fase', 'Segunda fase']
+   antes: 1.Remo 38p 14j campeao, 2.Paysandu 24p 14j vice, 3.Pinheirense 22p 14j , 4.Tuna Luso 20p 14j , 5.Tiradentes-PA 17p 13j 
+   agora: 1.Remo 38p 14j campeao, 2.Paysandu 24p 14j vice, 3.Pedreira-PA 15p 14j , 4.Pinheirense 22p 14j , 5.Bragantino-PA 17p 13j 
+   publ ('Primeira fase', '') 1.Remo 17p, 2.Paysandu 13p, 3.Tuna Luso 13p, 4.Pinheirense 11p
+   publ ('Segunda fase', '') 1.Remo 21p, 2.Pedreira-PA 12p, 3.Paysandu 11p, 4.Pinheirense 11p
+== bra-pa-1 1996  fases: ['Primeira fase', 'Segunda fase']
+   antes: 1.Remo 54p 21j campeao, 2.Tuna Luso 47p 22j vice, 3.Paysandu 34p 21j , 4.Bragantino-PA 32p 19j , 5.Sport Belém 30p 19j 
+   agora: 1.Remo 54p 21j campeao, 2.Tuna Luso 47p 22j vice, 3.Bragantino-PA 32p 19j , 4.Paysandu 34p 21j , 5.Sport Belém 30p 19j 
+   publ ('Primeira fase', '') 1.Remo 19p, 2.Tuna Luso 18p, 3.Paysandu 17p, 4.Sport Belém 15p
+   publ ('Segunda fase', '') 1.Remo 10p, 2.Tuna Luso 6p, 3.Sport Belém 1p, 4.Paysandu 1p
+   publ ('Remo are the 1996 Par  champions for winning both stages', '') 1.Remo 57p, 2.Tuna Luso 47p, 3.Paysandu 34p, 4.Bragantino-PA 32p
+== bra-pa-1 1998  fases: ['Primeira fase', 'Segunda fase', 'Terceira fase', 'Final']
+   antes: 1.Paysandu 41p 19j campeao, 2.Remo 33p 19j vice, 3.Bragantino-PA 14p 14j , 4.Tuna Luso 13p 13j , 5.Vênus-PA 17p 14j 
+   agora: 1.Paysandu 41p 19j campeao, 2.Remo 33p 19j vice, 3.Tuna Luso 13p 13j , 4.Bragantino-PA 14p 14j , 5.São Raimundo-PA 17p 14j 
+   publ ('Primeira fase', '') 1.Remo 10p, 2.Tuna Luso 8p, 3.São Raimundo-PA 6p, 4.Castanhal 5p
+   publ ('Terceira fase', '') 1.Paysandu 4p, 2.Remo 2p, 3.Vênus-PA 1p, 1.Paysandu 4p
+   publ ('Primeira fase', 'Grupo A') 1.Remo 9p, 2.Bragantino-PA 7p, 3.São Raimundo-PA 6p, 4.Castanhal 4p
+   publ ('Primeira fase', 'Grupo B') 1.Paysandu 12p, 2.Vênus-PA 7p, 3.Santa Rosa 4p, 4.Sport Belém 3p
+   publ ('Segunda fase', '') 1.Remo 7p, 2.Santa Rosa 3p, 1.Bragantino-PA 7p, 2.Vênus-PA 1p
+== bra-pa-1 2000  fases: ['Primeira fase', '1º Turno', 'Segunda fase', '2º Turno', 'Terceira fase', 'Final']
+   antes: 1.Paysandu 40p 24j campeao, 2.Castanhal 43p 24j vice, 3.Tuna Luso 35p 21j , 4.São Raimundo-PA 29p 21j , 5.Águia 20p 21j 
+   agora: 1.Paysandu 40p 24j campeao, 2.Castanhal 43p 24j vice, 3.Remo 12p 13j , 4.Tuna Luso 35p 21j , 5.São Raimundo-PA 29p 21j 
+== bra-pa-1 2002  fases: ['Primeira fase', 'Segunda fase', 'Semifinal', 'Final']
+   antes: 1.Paysandu 46p 18j campeao, 2.Tuna Luso 23p 18j vice, 3.Ananindeua 30p 25j , 4.Remo 26p 16j , 5.Pedreira-PA 33p 23j 
+   agora: 1.Paysandu 46p 18j campeao, 2.Tuna Luso 23p 18j vice, 3.Remo 26p 16j , 4.Ananindeua 30p 25j , 5.São Raimundo-PA 32p 23j 
+   publ ('Primeira fase', '') 1.Pedreira-PA 19p, 2.São Raimundo-PA 17p, 3.Castanhal 16p, 4.Ananindeua 14p
+   publ ('Segunda fase', '') 1.Paysandu 34p, 2.Remo 25p, 3.Tuna Luso 19p, 4.Ananindeua 16p
+== bra-pa-1 2003  fases: ['Primeira fase', 'Segunda fase', 'Terceira fase', 'Final']
+   antes: 1.Remo 27p 13j campeao, 2.Tuna Luso 21p 13j vice, 3.Águia 30p 19j , 4.Paysandu 23p 10j , 5.Carajás 23p 16j 
+   agora: 1.Remo 24p 12j campeao, 2.Tuna Luso 21p 12j vice, 3.Paysandu 23p 10j , 4.Águia 30p 19j , 5.São Raimundo-PA 22p 16j 
+   publ ('Primeira fase', '') 1.Carajás 18p, 2.Águia 17p, 3.Sport Belém 15p, 4.São Raimundo-PA 13p
+   publ ('Segunda fase', '') 1.Paysandu 19p, 2.Remo 15p, 3.Tuna Luso 14p, 4.Águia 10p
+   publ ('Terceira fase', '') 1.Remo 6p, 2.Tuna Luso 4p, 3.Paysandu 4p, 4.Águia 3p
+== bra-pa-1 2005  fases: ['Fase preliminar', '1º Turno', '1º Turno - Final', '2º Turno', '2º Turno - Final']
+   antes: 1.Paysandu 33p 17j campeao, 2.Remo 25p 17j vice, 3.Abaeté 40p 23j , 4.São Raimundo-PA 39p 23j , 5.Águia 33p 23j 
+   agora: 1.Paysandu 32p 16j campeao, 2.Remo 24p 16j vice, 3.São Raimundo-PA 39p 23j , 4.Castanhal 20p 14j , 5.Abaeté 40p 23j 
+   publ ('Fase preliminar', '') 1.São Raimundo-PA 19p, 2.Abaeté 19p, 3.Pedreira-PA 18p, 4.Águia 15p
+   publ ('1º Turno', 'Grupo A') 1.Remo 10p, 2.São Raimundo-PA 10p, 3.Castanhal 5p, 4.Pedreira-PA 5p
+   publ ('1º Turno', 'Grupo B') 1.Paysandu 15p, 2.Águia 14p, 3.Abaeté 9p, 4.Ananindeua 5p
+   publ ('2º Turno', 'Grupo A') 1.Remo 12p, 2.Castanhal 12p, 3.São Raimundo-PA 10p, 4.Pedreira-PA 5p
+   publ ('2º Turno', 'Grupo B') 1.Paysandu 15p, 2.Abaeté 12p, 3.Ananindeua 8p
+   publ ('Segunda fase', '') 1.Paysandu 32p, 2.Remo 24p, 3.Abaeté 21p, 4.São Raimundo-PA 20p
+== bra-pa-1 2006  fases: ['Fase preliminar', '1º Turno', '2º Turno', '2º Turno - Final', 'Final']
+   antes: 1.Paysandu 24p 17j campeao, 2.Ananindeua 50p 28j vice, 3.Castanhal 45p 25j , 4.Remo 35p 15j , 5.Águia 27p 24j 
+   agora: 1.Paysandu 24p 17j campeao, 2.Ananindeua 49p 27j vice, 3.Remo 35p 15j , 4.Castanhal 44p 24j , 5.Abaeté 22p 14j 
+   publ ('Fase preliminar', '') 1.Castanhal 21p, 2.Ananindeua 18p, 3.Águia 17p, 4.Vênus-PA 13p
+   publ ('1º Turno', 'Grupo A') 1.Paysandu 11p, 2.Abaeté 11p, 3.Castanhal 8p, 4.Águia 7p
+   publ ('1º Turno', 'Grupo B') 1.Remo 19p, 2.Ananindeua 8p, 3.São Raimundo-PA 6p, 4.Vênus-PA 5p
+   publ ('2º Turno', 'Grupo A') 1.Castanhal 14p, 2.Abaeté 11p, 3.Paysandu 9p, 4.Águia 3p
+   publ ('2º Turno', 'Grupo B') 1.Ananindeua 15p, 2.Remo 14p, 3.Vênus-PA 6p, 4.São Raimundo-PA 4p
+== bra-pa-1 2007  fases: ['Fase preliminar', '1º Turno', '1º Turno - Semifinal', '1º Turno - Final', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final', 'Final']
+   antes: 1.Remo 54p 24j campeao, 2.Tuna Luso 45p 31j vice, 3.Abaeté 43p 28j , 4.Águia 41p 29j , 5.Ananindeua 39p 21j 
+   agora: 1.Remo 51p 23j campeao, 2.Tuna Luso 45p 31j vice, 3.Ananindeua 39p 21j , 4.Paysandu 34p 21j , 5.Abaeté 43p 28j 
+   publ ('Fase preliminar', '') 1.Bragantino-PA 18p, 2.Tuna Luso 16p, 3.Abaeté 15p, 4.Vênus-PA 14p
+   publ ('1º Turno', '') 1.Ananindeua 19p, 2.Tuna Luso 18p, 3.Remo 17p, 4.Paysandu 15p
+   publ ('2º Turno', '') 1.Remo 23p, 2.Ananindeua 17p, 3.Paysandu 16p, 4.Abaeté 14p
+   publ ('Fase final', '') 1.Remo 51p, 2.Tuna Luso 45p, 3.Abaeté 43p, 4.Ananindeua 39p
+== bra-pa-1 2008  fases: ['1º Turno', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final', '3º Turno', '3º Turno - Semifinal', '3º Turno - Final', 'Final']
+   antes: 1.Remo 44p 23j campeao, 2.Águia 47p 33j vice, 3.Ananindeua 46p 25j , 4.Paysandu 44p 24j , 5.Castanhal 53p 30j 
+   agora: 1.Remo 41p 22j campeao, 2.Águia 43p 30j vice, 3.Castanhal 48p 27j , 4.Vila Rica 46p 26j , 5.Paysandu 41p 21j 
+   publ ('1º Turno', '') 1.Vila Rica 20p, 2.Águia 15p, 3.Castanhal 14p, 4.São Raimundo-PA 13p
+   publ ('2º Turno', '') 1.Paysandu 21p, 2.Ananindeua 18p, 3.Castanhal 18p, 4.Águia 16p
+   publ ('Fase final', '') 1.Remo 41p, 2.Águia 27p, 3.Paysandu 41p, 4.Ananindeua 38p
+== bra-pa-1 2009  fases: ['Fase preliminar', '1º Turno', '1º Turno - Semifinal', '1º Turno - Final', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final', 'Final']
+   antes: 1.Paysandu 54p 24j campeao, 2.São Raimundo-PA 57p 34j vice, 3.Castanhal 40p 27j , 4.Remo 36p 20j , 5.Vila Rica 32p 23j 
+   agora: 1.Paysandu 45p 20j campeao, 2.São Raimundo-PA 54p 31j vice, 3.Remo 30p 18j , 4.Águia 24p 15j , 5.Castanhal 37p 24j 
+   publ ('Fase preliminar', '') 1.Castanhal 21p, 2.Vila Rica 17p, 3.Carajás 15p, 4.São Raimundo-PA 14p
+   publ ('1º Turno', '') 1.Paysandu 17p, 2.São Raimundo-PA 13p, 3.Remo 11p, 4.Castanhal 10p
+   publ ('2º Turno', '') 1.São Raimundo-PA 16p, 2.Paysandu 16p, 3.Remo 14p, 4.Águia 14p
+== bra-pa-1 2010  fases: ['Fase preliminar', '1º Turno', '1º Turno - Semifinal', '1º Turno - Final', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final', 'Final']
+   antes: 1.Paysandu 34p 20j campeao, 2.Águia 31p 19j vice, 3.Cametá 41p 24j , 4.Remo 37p 20j , 5.Independente Tucuruí 35p 24j 
+   agora: 1.Paysandu 34p 20j campeao, 2.Águia 31p 19j vice, 3.Remo 37p 20j , 4.Cametá 41p 24j , 5.Independente Tucuruí 35p 24j 
+   publ ('Fase preliminar', '') 1.Cametá 21p, 2.Ananindeua 16p, 3.Santa Rosa 16p, 4.Independente Tucuruí 15p
+   publ ('1º Turno', '') 1.Remo 17p, 2.Independente Tucuruí 13p, 3.Paysandu 10p, 4.São Raimundo-PA 8p
+   publ ('2º Turno', '') 1.Águia 16p, 2.Remo 14p, 3.Paysandu 13p, 4.Cametá 13p
+   publ ('Primeira fase', '') 1.Cametá 41p, 2.Remo 37p, 3.Independente Tucuruí 35p, 4.Paysandu 34p
+== bra-pa-1 2012  fases: ['1º Turno', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final', '3º Turno', '3º Turno - Semifinal', '3º Turno - Final', 'Final']
+   antes: 1.Cametá 27p 20j campeao, 2.Remo 38p 23j vice, 3.São Francisco-PA 36p 25j , 4.Tuna Luso 35p 23j , 5.Águia 35p 24j 
+   agora: 1.Cametá 27p 20j campeao, 2.Remo 37p 22j vice, 3.Tuna Luso 35p 23j , 4.Águia 35p 23j , 5.São Francisco-PA 35p 24j 
+   publ ('1º Turno', '') 1.Tuna Luso 17p, 2.São Francisco-PA 13p, 3.Castanhal 10p, 4.Bragantino-PA 10p
+   publ ('2º Turno', '') 1.Águia 13p, 2.Cametá 11p, 3.Tuna Luso 10p, 4.Remo 10p
+   publ ('3º Turno', '') 1.Remo 15p, 2.Paysandu 12p, 3.Águia 11p, 4.São Francisco-PA 10p
+   publ ('Fase final', '') 1.Cametá 27p, 2.Remo 37p, 3.Tuna Luso 35p, 4.Águia 34p
+== bra-pa-1 2016  fases: ['Primeira fase', 'Semifinal', 'Final']
+   antes: 1.Paysandu 24p 12j campeao, 2.São Francisco-PA 19p 12j vice, 3.São Raimundo-PA 16p 10j , 4.Remo 15p 11j , 5.Paragominas 14p 10j 
+   agora: 1.Paysandu 24p 12j campeao, 2.São Francisco-PA 19p 12j vice, 3.Remo 15p 11j , 4.Águia 10p 10j , 5.Parauapebas 9p 10j 
+   publ ('Primeira fase', 'Grupo A1') 1.Remo 9p, 2.Águia 7p, 3.São Francisco-PA 7p, 4.Cametá 3p
+   publ ('Primeira fase', 'Grupo A2') 1.Paysandu 12p, 2.Independente Tucuruí 7p, 3.São Raimundo-PA 5p, 4.Paragominas 3p
+== bra-pa-1 2020  fases: ['Primeira fase', 'Segunda fase', 'Final']
+   antes: 1.Paysandu 34p 14j campeao, 2.Remo 29p 14j vice, 3.Castanhal 20p 12j , 4.Paragominas 19p 12j , 5.Bragantino-PA 16p 10j 
+   agora: 1.Paysandu 34p 14j campeao, 2.Remo 29p 14j vice, 3.Paragominas 19p 12j , 4.Castanhal 20p 12j , 5.Bragantino-PA 16p 10j 
+   publ ('Primeira fase', '') 1.Paysandu 25p, 2.Remo 23p, 3.Castanhal 20p, 4.Paragominas 16p
+   publ ('Segunda fase', '') 1.Paysandu 3p, 2.Paragominas 3p, 1.Remo 6p, 2.Castanhal 0p
+   publ ('Final', '') 1.Paysandu 6p, 2.Remo 0p
+== bra-pa-1 2024  fases: ['Primeira fase', 'Segunda fase', 'Terceira fase', 'Final']
+   antes: 1.Paysandu 34p 14j campeao, 2.Remo 27p 14j vice, 3.Tuna Luso 19p 12j , 4.Águia 19p 12j , 5.São Francisco-PA 12p 10j 
+   agora: 1.Paysandu 34p 14j campeao, 2.Remo 27p 14j vice, 3.Águia 19p 12j , 4.Tuna Luso 19p 12j , 5.São Francisco-PA 12p 10j 
+   publ ('Primeira fase', '') 1.Águia 12p, 2.Bragantino-PA 9p, 3.Castanhal 6p, 4.Canaã FC 4p
+   publ ('Segunda fase', 'Grupo L') 1.Paysandu 6p, 2.Bragantino-PA 0p, 1.Tuna Luso 3p, 2.São Francisco-PA 3p
+   publ ('Segunda fase', '') 1.Remo 6p, 2.Santa Rosa 0p, 1.Águia 6p, 2.Caeté 0p
+   publ ('Terceira fase', '') 1.Paysandu 4p, 2.Águia 1p, 1.Remo 6p, 2.Tuna Luso 0p
+   publ ('Final', '') 1.Paysandu 4p, 2.Remo 1p

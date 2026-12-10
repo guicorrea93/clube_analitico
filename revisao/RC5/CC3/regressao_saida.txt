@@ -1,0 +1,256 @@
+===== pan-1 =====
+total: edições 66 -> 66; jogos 4520 -> 4519; gols 10941 -> 10940; datas vazias 379 -> 352; fora da janela 0 -> 0; clubes.csv 33 -> 34
+  clubes.csv novos: ['Colón C-3']
+  1995/96 LINFUNA: vazias 1->0
+  1996/97: vazias 9->10; datas mudadas 5
+  1997/98: terceiro 'Atlético Nacional de Panamá'->'San Francisco'; nclas 11->12; vazias 30->6; datas mudadas 14
+  1998/99: jogos 111->110; gols 268->267; nclas 9->10; jogos sumidos 1 novos 0; datas mudadas 1
+  1999/00: terceiro 'Árabe Unido'->'Sporting San Miguelito'; nclas 8->10; clubes -[] +['Euro Kickers', 'Sporting San Miguelito']
+  2000/01: terceiro 'Árabe Unido'->'San Francisco'; nclas 9->10; datas mudadas 1
+  2002 Clausura: vazias 70->68
+  2003 Apertura: vazias 70->68
+  2003 Clausura: datas mudadas 5
+  2004 Apertura: vazias 0->4; datas mudadas 5
+  2004 Clausura: datas mudadas 5
+  2005 Apertura: nclas 9->10; datas mudadas 4
+  2005 Clausura: nclas 8->9; datas mudadas 3
+  2006 Apertura: nclas 9->10; datas mudadas 5
+  2006 Clausura: nclas 9->10; vazias 3->0; datas mudadas 5
+  2007 Apertura: datas mudadas 3
+  2007 Clausura: datas mudadas 3
+  2008 Apertura: datas mudadas 1
+  2008 Clausura: datas mudadas 3
+  2009 Apertura: datas mudadas 3
+  2009 Apertura ANAPROF: terceiro 'Tauro'->'Atlético Chiriquí'; datas mudadas 5
+  2010 Clausura: datas mudadas 3
+  2011 Apertura: nclas 9->10; clubes -[] +['Colón C-3']
+  2012 Apertura: datas mudadas 1
+  2012 Clausura: nclas 9->10; clubes -[] +['Colón C-3']
+  2013 Apertura: datas mudadas 1
+  2013 Clausura: datas mudadas 5
+  2014 Apertura: datas mudadas 5
+  2014 Clausura: datas mudadas 1
+  2015 Apertura: datas mudadas 3
+  2015 Clausura: datas mudadas 1
+  2016 Apertura: datas mudadas 5
+  2016 Clausura: datas mudadas 1
+  2017 Apertura: terceiro 'Tauro'->'Plaza Amador'; datas mudadas 3
+  2017 Clausura: datas mudadas 3
+  2018 Apertura: terceiro 'Árabe Unido'->'San Francisco'; datas mudadas 3
+  2018 Clausura: terceiro 'Árabe Unido'->'San Francisco'; datas mudadas 1
+  2019 Apertura: datas mudadas 1
+  2019 Clausura: datas mudadas 3
+  2020 Clausura: terceiro 'Tauro'->'Costa del Este'; datas mudadas 1
+  2021 Apertura: terceiro 'CAI La Chorrera'->'Veraguas United'; datas mudadas 1
+  2021 Clausura: terceiro 'Plaza Amador'->'Alianza de Panamá'; datas mudadas 1
+  2022 Apertura: terceiro 'Atlético Chiriquí'->'Tauro'; datas mudadas 1
+  2022 Clausura: terceiro 'Árabe Unido'->'Sporting San Miguelito'; datas mudadas 1
+  2023 Apertura: terceiro 'Herrera FC'->'Sporting San Miguelito'; datas mudadas 2
+  2023 Clausura: datas mudadas 1
+  2024 Apertura: jogos sumidos 2 novos 2; datas mudadas 5
+  2024 Clausura: terceiro 'Sporting San Miguelito'->'Árabe Unido'; datas mudadas 3
+  2025 Apertura: datas mudadas 1
+  2025 Clausura: terceiro 'San Francisco'->'CAI La Chorrera'; datas mudadas 1
+  2026 Clausura: datas mudadas 1
+  varreduras: 150 em 03/12 -> 3 hoje; por tipo hoje {'jogo repetido': 2, '2 jogos no mesmo dia': 1} (03/12 {'2 jogos no mesmo dia': 113, 'jogo repetido': 37}); novos 0:
+===== jam-1 =====
+total: edições 52 -> 52; jogos 5460 -> 5672; gols 12941 -> 13356; datas vazias 80 -> 32; fora da janela 599 -> 0; clubes.csv 60 -> 55
+  clubes.csv sumidos: ['Cooreville Gardens', 'Real Mona', 'Shortwood United', 'Waterside de Kingston', 'Whitfield Town']
+  1976/77: vazias 1->0
+  1984/85: vazias 2->0
+  1997/98: jogos 156->149; gols 414->402; nclas 15->14; vazias 20->1; clubes -['Waterside de Kingston'] +[]; jogos sumidos 7 novos 0; datas mudadas 8; par com data antes e sem data/ausente agora 1
+  1998/99: nclas 11->12; datas mudadas 7
+  1999/00: terceiro 'Wadadah'->'Tivoli Gardens'; vazias 20->18; datas mudadas 3
+  2000/01: jogos 155->146; gols 342->309; vazias 2->0; clubes -['Bull Bay', 'Cooreville Gardens', 'Real Mona', 'Shortwood United', 'Whitfield Town'] +[]; jogos sumidos 9 novos 0; datas mudadas 10; par com data antes e sem data/ausente agora 5
+  2001/02: datas mudadas 8
+  2002/03: vazias 2->0; datas mudadas 6
+  2003/04: vazias 2->0; datas mudadas 6
+  2004/05: vazias 1->0; datas mudadas 8
+  2005/06: vazias 3->1
+  2006/07: vazias 7->0
+  2007/08: vazias 2->0; fora da janela 144->0 []; datas mudadas 150
+  2008/09: vazias 2->0
+  2009/10: vazias 2->0
+  2010/11: datas mudadas 2
+  2011/12: jogos 0->228; gols 0->460; jogos sumidos 0 novos 228
+  2012/13: terceiro 'Portmore United'->"Boys' Town"; vazias 2->0
+  2013/14: datas mudadas 1
+  2014/15: datas mudadas 1
+  2015/16: datas mudadas 1
+  2016/17: terceiro 'Humble Lion'->'UWI'; datas mudadas 1
+  2017/18: terceiro 'Arnett Gardens'->'Cavalier'; datas mudadas 1
+  2018/19: terceiro 'Mount Pleasant'->'Cavalier'; fora da janela 94->0 []; datas mudadas 99
+  2021: terceiro 'Mount Pleasant'->'Tivoli Gardens'; datas mudadas 10
+  2022: terceiro 'Waterhouse'->'Cavalier'; datas mudadas 9
+  2022/23: datas mudadas 9
+  2023/24: terceiro 'Tivoli Gardens'->'Arnett Gardens'; fora da janela 138->0 []; datas mudadas 143
+  2024/25: datas mudadas 8
+  2025/26: fora da janela 223->0 []; datas mudadas 230
+  varreduras: 761 em 03/12 -> 27 hoje; por tipo hoje {'jogo repetido': 5, '2 jogos no mesmo dia': 22} (03/12 {'data fora da temporada': 597, '2 jogos no mesmo dia': 111, 'jogo repetido': 53}); novos 2:
+    2 jogos no mesmo dia: 1997/98 1997-12-21 Waterhouse: Waterhouse 1-0 Constant Spring (Primeira fase); Arnett Gardens - Waterhouse (Desempate - final de turno)
+    2 jogos no mesmo dia: 1997/98 1997-12-21 Arnett Gardens: Arnett Gardens 2-2 Wadadah (Primeira fase); Arnett Gardens - Waterhouse (Desempate - final de turno)
+===== tri-1 =====
+total: edições 113 -> 113; jogos 2578 -> 2577; gols 8306 -> 8303; datas vazias 15 -> 8; fora da janela 299 -> 26; clubes.csv 54 -> 60
+  clubes.csv sumidos: ['Petit Valley/Diego Martin United']
+  clubes.csv novos: ['Belmont Battalion', 'CCI Falcons', 'ECM Motown', 'Forest Reserve Estate Police', 'La Brea Angels', 'Providence', 'Tesoro Palo Seco']
+  1908: vice 'Local Forces'->'Casuals'; terceiro 'Casuals'->'Local Forces'
+  1912: vice ''->'Local Forces'; nclas 1->2; clubes -[] +['Local Forces']
+  1913: vice ''->'Clydesdale'; nclas 1->2; clubes -[] +['Clydesdale']
+  1914: vice ''->'Shamrock'; nclas 1->2; clubes -[] +['Shamrock']
+  1915: vice ''->'Shamrock'; nclas 1->2; clubes -[] +['Shamrock']
+  1938: vice ''->'Sporting Club'; nclas 1->2; clubes -[] +['Sporting Club']
+  1940: vice ''->'Belmont Battalion'; nclas 1->2; clubes -[] +['Belmont Battalion']
+  1946: vice ''->'Sporting Club'; nclas 1->2; clubes -[] +['Sporting Club']
+  1947: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1949: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1950: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1951: vice ''->'Notre Dame'; nclas 1->2; clubes -[] +['Notre Dame']
+  1952: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1953: vice ''->'Sporting Club'; nclas 1->2; clubes -[] +['Sporting Club']
+  1954: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1955: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1956: vice ''->'Providence'; nclas 1->2; clubes -[] +['Providence']
+  1957: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1958: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1959: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1960: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1961: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1962: vice ''->'Shamrock'; nclas 1->2; clubes -[] +['Shamrock']
+  1963: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1964: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1965: vice ''->'Shamrock'; nclas 1->2; clubes -[] +['Shamrock']
+  1966: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1967: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1968: vice ''->'Paragon'; nclas 1->2; clubes -[] +['Paragon']
+  1969: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1970: vice ''->'Police FC'; nclas 1->2; clubes -[] +['Police FC']
+  1972: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1973: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1974: vice ''->'Maple'; nclas 1->2; clubes -[] +['Maple']
+  1975: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1976: vice ''->'CCI Falcons'; nclas 1->2; clubes -[] +['CCI Falcons']
+  1977: vice ''->'Malvern'; nclas 1->2; clubes -[] +['Malvern']
+  1978: vice ''->'Tesoro Palo Seco'; nclas 1->2; clubes -[] +['Tesoro Palo Seco']
+  1979: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1980: vice ''->'ASL Sports'; nclas 1->2; clubes -[] +['ASL Sports']
+  1981: vice ''->'Tesoro Palo Seco'; nclas 1->2; clubes -[] +['Tesoro Palo Seco']
+  1982: campeao 'ASL Sports'->'Defence Force'; vice ''->'Forest Reserve Estate Police'; nclas 1->2; clubes -['ASL Sports'] +['Defence Force', 'Forest Reserve Estate Police']
+  1983: campeao 'ASL Sports'->'Defence Force'; vice ''->'Forest Reserve Estate Police'; nclas 1->2; clubes -['ASL Sports'] +['Defence Force', 'Forest Reserve Estate Police']
+  1985: vice ''->'Trintoc'; nclas 1->2; clubes -[] +['Trintoc']
+  1986: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1987: vice ''->'La Brea Angels'; nclas 1->2; clubes -[] +['La Brea Angels']
+  1988: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1989: vice ''->'Trintoc'; nclas 1->2; clubes -[] +['Trintoc']
+  1990: vice ''->'Police FC'; nclas 1->2; clubes -[] +['Police FC']
+  1991: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1992: vice ''->'ECM Motown'; nclas 1->2; clubes -[] +['ECM Motown']
+  1993: vice ''->'United Petrotrin'; nclas 1->2; clubes -[] +['United Petrotrin']
+  1994: vice ''->'Defence Force'; nclas 1->2; clubes -[] +['Defence Force']
+  1995: vice ''->'Police FC'; nclas 1->2; clubes -[] +['Police FC']
+  1997: vice ''->'Joe Public'; nclas 1->2; clubes -[] +['Joe Public']
+  1998: vice ''->'Caledonia AIA'; terceiro ''->"Queen's Park de Port of Spain"; nclas 1->12; datas mudadas 8
+  1999: vice 'San Juan Jabloteh'->'Joe Public'; terceiro 'Joe Public'->'W Connection'; nclas 7->8; vazias 9->7; datas mudadas 2
+  2003: fora da janela 49->26 [('2004-01-25', 'W Connection', 'San Juan Jabloteh'), ('2004-01-28', 'Tobago United', 'W Connection'), ('2004-01-24', 'Arima Fire', 'Tobago United')]; datas mudadas 28
+  2004: vice 'San Juan Jabloteh'->'W Connection'; terceiro 'Starworld Strikers'->'San Juan Jabloteh'; nclas 7->8
+  2006: vice 'San Juan Jabloteh'->'W Connection'; terceiro 'North East Stars'->'San Juan Jabloteh'; nclas 9->10
+  2007: vice 'Caledonia AIA'->'Joe Public'; terceiro 'Joe Public'->'W Connection'; nclas 9->10
+  2008: vice 'Caledonia AIA'->'W Connection'; terceiro 'Joe Public'->'Caledonia AIA'; nclas 9->10; vazias 5->0
+  2009: nclas 10->11
+  2010/11: nclas 9->10; fora da janela 25->0 []; datas mudadas 100
+  2012/13: fora da janela 56->0 []; datas mudadas 61
+  2015/16: fora da janela 95->0 []; datas mudadas 110
+  2023: jogos 133->132; gols 433->430; clubes -['1976 FC Phoenix', 'Petit Valley/Diego Martin United'] +[]; jogos sumidos 1 novos 0; par com data antes e sem data/ausente agora 1
+  2023/24: nclas 10->11
+  2024/25: nclas 11->12
+  2025/26: nclas 11->12; fora da janela 74->0 []; datas mudadas 96
+  varreduras: 304 em 03/12 -> 31 hoje; por tipo hoje {'data fora da temporada': 26, 'jogo repetido': 1, '2 jogos no mesmo dia': 4} (03/12 {'data fora da temporada': 299, '2 jogos no mesmo dia': 4, 'jogo repetido': 1}); novos 5:
+    data fora da temporada: 2003 2004-01-09 Defence Force x Arima Fire
+    data fora da temporada: 2003 2004-01-16 Caledonia AIA x Joe Public
+    data fora da temporada: 2003 2004-01-18 North East Stars x Tobago United
+    data fora da temporada: 2003 2004-01-18 Caledonia AIA x Starworld Strikers
+    data fora da temporada: 2003 2004-01-18 Joe Public x Defence Force
+===== sur-1 =====
+total: edições 89 -> 89; jogos 4876 -> 4873; gols 16564 -> 16554; datas vazias 890 -> 882; fora da janela 591 -> 3; clubes.csv 103 -> 103
+  clubes.csv sumidos: ['Nautico']
+  clubes.csv novos: ['Nautico de Paramaribo']
+  1923/24: datas mudadas 9
+  1926: nclas 4->5; vazias 1->0
+  1928: vazias 1->0
+  1936/37: nclas 7->9
+  1937: vazias 1->0; datas mudadas 1
+  1950/51: fora da janela 21->0 []; datas mudadas 42
+  1953: fora da janela 0->1 [('1954-02-07', 'N.A.K.S.', 'Sonny Boys')]; datas mudadas 1
+  1954/55: fora da janela 2->0 []; datas mudadas 28
+  1955/56: fora da janela 3->0 []; datas mudadas 44
+  1958: datas mudadas 1
+  1960: vazias 1->0; fora da janela 0->1 [('1961-01-14', 'Leo Victor', 'Robinhood')]; datas mudadas 1
+  1961: nclas 8->9; datas mudadas 1
+  1962: terceiro 'N.A.K.S.'->'Coronie Boys'; jogos 56->55; gols 181->175; jogos sumidos 1 novos 0; datas mudadas 1
+  1963/64: nclas 3->9; datas mudadas 1
+  1966: vice 'Robinhood'->''; vazias 1->0
+  1969: nclas 5->9; datas mudadas 2
+  1970: datas mudadas 2
+  1971: vazias 3->0
+  1973/74: fora da janela 9->0 []; datas mudadas 33
+  1974: datas mudadas 2
+  1975/76: nclas 6->10; fora da janela 3->0 []; datas mudadas 68
+  1976/77: jogos 25->24; gols 88->87; fora da janela 16->0 []; jogos sumidos 1 novos 0; datas mudadas 20
+  1977/78: jogos 28->27; gols 84->81; fora da janela 15->0 []; jogos sumidos 1 novos 0; datas mudadas 19
+  1979/80: fora da janela 4->0 []; datas mudadas 19
+  1980/81: fora da janela 7->0 []; datas mudadas 20
+  1981/82: fora da janela 3->0 []; datas mudadas 21
+  1982/83: fora da janela 6->0 []; datas mudadas 20
+  1983/84: fora da janela 3->0 []; datas mudadas 19
+  1985/86: fora da janela 4->0 []; datas mudadas 19
+  1987/88: fora da janela 4->0 []; datas mudadas 21
+  1988: datas mudadas 1
+  1990/91: datas mudadas 1
+  1992/93: vazias 0->1; par com data antes e sem data/ausente agora 1
+  1998/99: vazias 125->124
+  1999/00: nclas 12->14
+  2005/06: datas mudadas 1
+  2006/07: fora da janela 91->0 []; datas mudadas 91
+  2007/08: fora da janela 111->0 []; datas mudadas 115
+  2013/14: datas mudadas 1
+  2016/17: datas mudadas 1
+  2018/19: fora da janela 232->0 []; datas mudadas 234
+  2019/20: fora da janela 56->0 []; datas mudadas 70
+  2024: datas mudadas 3
+  2025: datas mudadas 8
+  2025/26: nclas 8->9; datas mudadas 6
+  varreduras: 655 em 03/12 -> 37 hoje; por tipo hoje {'data fora da temporada': 3, 'jogo repetido': 1, '2 jogos no mesmo dia': 33} (03/12 {'data fora da temporada': 591, '2 jogos no mesmo dia': 56, 'jogo repetido': 8}); novos 10:
+    data fora da temporada: 1953 1954-02-07 N.A.K.S. x Sonny Boys
+    data fora da temporada: 1960 1961-01-14 Leo Victor x Robinhood
+    2 jogos no mesmo dia: 1950/51 1951-05-20 Spes Patriae: Transvaal de Paramaribo 2-1 Spes Patriae (Fase única); P.V.V. 1-5 Spes Patriae (Fase única)
+    2 jogos no mesmo dia: 1955/56 1955-08-21 P.V.V.: Voorwaarts 5-0 P.V.V. (Final); Transvaal de Paramaribo 1-1 P.V.V. (Final)
+    2 jogos no mesmo dia: 1955/56 1955-08-21 Transvaal de Paramaribo: Bintang Merah - Transvaal de Paramaribo (Final); Transvaal de Paramaribo 1-1 P.V.V. (Final)
+    2 jogos no mesmo dia: 1962 1962-05-17 Sonny Boys: Sonny Boys 2-0 Uruguay (Fase única); Sonny Boys 2-3 Coronie Boys (Fase única)
+    2 jogos no mesmo dia: 1975/76 1975-06-15 Jai Hind: Jai Hind 3-1 Shanti Del (Fase única); Jai Hind - Tuna (Fase única)
+    2 jogos no mesmo dia: 1975/76 1975-06-15 Shanti Del: Jai Hind 3-1 Shanti Del (Fase única); Transvaal de Paramaribo 2-0 Shanti Del (Fase única)
+    2 jogos no mesmo dia: 1982/83 1982-07-17 Robinhood: Robinhood 4-1 Boxel (Primeira fase); Robinhood 0-0 M.V.V. de Paramaribo (Primeira fase)
+    2 jogos no mesmo dia: 1985/86 1986-01-15 Leo Victor: Robinhood 0-2 Leo Victor (Fase única); Santos de Nickerie 2-0 Leo Victor (Fase única)
+===== hai-1 =====
+total: edições 69 -> 70; jogos 4241 -> 4241; gols 7494 -> 7494; datas vazias 36 -> 18; fora da janela 99 -> 1; clubes.csv 53 -> 53
+  1988/89: datas mudadas 3
+  1992/93: vazias 1->2; datas mudadas 2; par com data antes e sem data/ausente agora 1
+  2003 Ouverture: vazias 16->8; datas mudadas 2
+  2005/06 Ouverture: fora da janela 49->0 []; datas mudadas 56
+  2005/06 Troisième phase: datas mudadas 122
+  2013: terceiro 'Baltimore'->'Racing Club Haïtien'; datas mudadas 3
+  2015 Clôture: fora da janela 0->1 [('2016-01-03', 'FICA', 'Baltimore')]; datas mudadas 6
+  2015 Ouverture: datas mudadas 4
+  2016 Clôture: datas mudadas 4
+  2016 Ouverture: datas mudadas 6
+  2017 Clôture: datas mudadas 8
+  2017 Ouverture: datas mudadas 10
+  2018 Clôture: terceiro 'Tempête'->'Real Hope'; datas mudadas 10
+  2018 Ouverture: datas mudadas 6
+  2019 Ouverture: datas mudadas 2
+  2020/21 Ouverture: terceiro 'Baltimore'->'AS Capoise'; vazias 11->0
+  2024 Spécial: terceiro 'Baltimore'->'América des Cayes'; datas mudadas 2
+  2025 Spécial: datas mudadas 1
+  2025/26 Clôture: edição nova
+  2025/26 Ouverture: terceiro 'Ouanaminthe'->'Racing des Gonaïves'; fora da janela 50->0 []; datas mudadas 55
+  varreduras: 179 em 03/12 -> 9 hoje; por tipo hoje {'data fora da temporada': 1, 'jogo repetido': 5, '2 jogos no mesmo dia': 3} (03/12 {'jogo repetido': 38, 'data fora da temporada': 99, '2 jogos no mesmo dia': 42}); novos 2:
+    data fora da temporada: 2015 Clôture 2016-01-03 FICA x Baltimore
+    2 jogos no mesmo dia: 2025 Spécial 2025-05-28 AS Capoise: Baltimore - AS Capoise (Fase final); FICA 0-0 AS Capoise (Fase final)

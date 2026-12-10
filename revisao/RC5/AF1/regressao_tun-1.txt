@@ -1,0 +1,161 @@
+######## tun-1: edições 109 -> 109; jogos 8092 -> 8322; clubes 74 -> 73
+  1907: sem_data: 2 -> 0
+  1931/32: sem_data: 2 -> 0
+  1938/39: sem_data: 2 -> 0
+  1962/63: pos3: 'Avenir Musulman' -> 'AS Marsa'; jogos: 0 -> 132; gols: 0 -> 360; sem_data: 0 -> 132; sem_rodada: 0 -> 132; formato mudou; fases: '' -> 'Fase única'
+  1986/87: jogos: 0 -> 98; gols: 0 -> 195; formato mudou; fases: '' -> 'Fase única'
+  1990/91: pts_fora_ordem: 1 -> 0
+  1996/97: sem_data: 91 -> 89
+  2001/02: fora_janela: 90 -> 0
+  2007/08: fora_janela: 106 -> 0
+  2010/11: fora_janela: 112 -> 0; autores: 376 -> 385
+  2011/12: fora_janela: 232 -> 0
+  2012/13: fora_janela: 74 -> 0
+  2018/19: fora_janela: 105 -> 0
+  2019/20: fora_janela: 140 -> 0
+  2020/21: fora_janela: 154 -> 0
+  2022/23: fora_janela: 166 -> 0
+  2024/25: fora_janela: 137 -> 0
+  edições com mudança, por campo: {'sem_data': 5, 'pos3': 1, 'jogos': 2, 'gols': 2, 'sem_rodada': 1, 'formato': 2, 'fases': 2, 'pts_fora_ordem': 1, 'fora_janela': 10, 'autores': 1}
+  clubes sumidos: ['Avenir Musulman']
+  clubes novos: []
+  classificações com ordem/clubes diferentes: 6
+    1959/60: 13 -> 13 linhas; 1ºs antes ['Espérance de Tunis', 'Stade Tunisien', 'Club Africain', 'CS Hammam-Lif'] / agora ['Espérance de Tunis', 'Stade Tunisien', 'Club Africain', 'CS Hammam-Lif']; sumiram ['Avenir Musulman']; entraram ['AS Marsa']
+    1960/61: 11 -> 11 linhas; 1ºs antes ['Stade Tunisien', 'Espérance de Tunis', 'US Tunisienne', 'CS Hammam-Lif'] / agora ['Stade Tunisien', 'Espérance de Tunis', 'US Tunisienne', 'CS Hammam-Lif']; sumiram ['Avenir Musulman']; entraram ['AS Marsa']
+    1961/62: 12 -> 12 linhas; 1ºs antes ['Stade Tunisien', 'Stade Soussien', 'Espérance de Tunis', 'Club Africain'] / agora ['Stade Tunisien', 'Stade Soussien', 'Espérance de Tunis', 'Club Africain']; sumiram ['Avenir Musulman']; entraram ['AS Marsa']
+    1962/63: 12 -> 12 linhas; 1ºs antes ['Étoile du Sahel', 'Stade Tunisien', 'Avenir Musulman', 'CS Sfaxien'] / agora ['Étoile du Sahel', 'Stade Tunisien', 'AS Marsa', 'CS Sfaxien']; sumiram ['Avenir Musulman']; entraram ['AS Marsa']
+    1963/64: 12 -> 12 linhas; 1ºs antes ['Club Africain', 'Espérance de Tunis', 'CS Sfaxien', 'Stade Tunisien'] / agora ['Club Africain', 'Espérance de Tunis', 'CS Sfaxien', 'Stade Tunisien']; sumiram ['Avenir Musulman']; entraram ['AS Marsa']
+    1990/91: 14 -> 14 linhas; 1ºs antes ['Espérance de Tunis', 'Club Africain', 'Étoile du Sahel', 'CA Bizertin'] / agora ['Espérance de Tunis', 'Club Africain', 'Étoile du Sahel', 'CA Bizertin']; sumiram []; entraram []
+  pares com nº de jogos diferente: 157; com mando trocado: 0; com placar diferente: 0; com data diferente: 925
+    nº jogos do par 1962/63 ['AS Marsa', 'Al-Ahly de Mateur']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'CS Hammam-Lif']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'CS Sfaxien']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'Club Africain']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'Espérance de Tunis']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'Stade Gabésien']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['AS Marsa', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'CS Hammam-Lif']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'CS Sfaxien']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'Club Africain']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'Espérance de Tunis']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'Stade Gabésien']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['Al-Ahly de Mateur', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'CS Sfaxien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'Club Africain']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'Espérance de Tunis']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'Stade Gabésien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Hammam-Lif', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'Club Africain']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'Espérance de Tunis']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'Stade Gabésien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['CS Sfaxien', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'Espérance de Tunis']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'Stade Gabésien']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['Club Africain', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['Espérance de Tunis', 'Stade Gabésien']: 0 -> 2
+    nº jogos do par 1962/63 ['Espérance de Tunis', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['Espérance de Tunis', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['Espérance de Tunis', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['Espérance de Tunis', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['Espérance de Tunis', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Gabésien', 'Stade Soussien']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Gabésien', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Gabésien', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Gabésien', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Gabésien', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Soussien', 'Stade Tunisien']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Soussien', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Soussien', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Soussien', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Tunisien', 'US Monastir']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Tunisien', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['Stade Tunisien', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['US Monastir', 'US Tunisienne']: 0 -> 2
+    nº jogos do par 1962/63 ['US Monastir', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1962/63 ['US Tunisienne', 'Étoile du Sahel']: 0 -> 2
+    nº jogos do par 1986/87 ['AS Marsa', 'CA Bizertin']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'CO Transports']: 0 -> 2
+    nº jogos do par 1986/87 ['AS Marsa', 'CS Hammam-Lif']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'CS Sfaxien']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Club Africain']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Espérance de Tunis']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'JS Kairouan']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Océan Club de Kerkennah']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Olympique Béja']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Sfax Railways Sports']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Stade Tunisien']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'US Monastir']: 0 -> 1
+    nº jogos do par 1986/87 ['AS Marsa', 'Étoile du Sahel']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'CO Transports']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'CS Hammam-Lif']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'CS Sfaxien']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'Club Africain']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'Espérance de Tunis']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'JS Kairouan']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'Océan Club de Kerkennah']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'Olympique Béja']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'Sfax Railways Sports']: 0 -> 2
+    nº jogos do par 1986/87 ['CA Bizertin', 'Stade Tunisien']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'US Monastir']: 0 -> 1
+    nº jogos do par 1986/87 ['CA Bizertin', 'Étoile du Sahel']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'CS Hammam-Lif']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'CS Sfaxien']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Club Africain']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Espérance de Tunis']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'JS Kairouan']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Océan Club de Kerkennah']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Olympique Béja']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Sfax Railways Sports']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Stade Tunisien']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'US Monastir']: 0 -> 1
+    nº jogos do par 1986/87 ['CO Transports', 'Étoile du Sahel']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'CS Sfaxien']: 0 -> 2
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Club Africain']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Espérance de Tunis']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'JS Kairouan']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Océan Club de Kerkennah']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Olympique Béja']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Sfax Railways Sports']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Stade Tunisien']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'US Monastir']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Hammam-Lif', 'Étoile du Sahel']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'Club Africain']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'Espérance de Tunis']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'JS Kairouan']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'Océan Club de Kerkennah']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'Olympique Béja']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'Sfax Railways Sports']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'Stade Tunisien']: 0 -> 1
+    nº jogos do par 1986/87 ['CS Sfaxien', 'US Monastir']: 0 -> 1
+    ... +37
+  pares com data que existia e sumiu: 0
+  -- varreduras no pacote atual (tun-1)
+    2 jogos no mesmo dia: 2019-08-25 CS Sfaxien: US Monastir 2-1 CS Sfaxien (Fase única  r1; ) | CS Hammam-Lif 2-1 CS Sfaxien (Fase única  r22; )
+    2 jogos no mesmo dia: 2019-08-29 JS Kairouan: US Ben Guerdane 0-1 JS Kairouan (Fase única  r2; ) | JS Kairouan 2-0 CS Hammam-Lif (Fase única  r23; )
+    total clube com 2 jogos no mesmo dia: 2
+    total data fora da janela: 0
+    pontos fora de ordem: 1907 2º Stade Maritime de Bizerte 1 < 3º Collège Alaoui 2 (calculada com os jogos que a página traz (fase alc)
+    pontos fora de ordem: 1998/99 8º ES Zarzis 7 < 9º Olympique Béja 28 (RSSSF (tun99, linha 462))
+    pontos fora de ordem: 2012/13 5º US Monastir 21 < 6º CA Bizertin 29 (RSSSF (tun2013, linha 28))
+    pontos fora de ordem: 2012/13 12º Olympique Béja 13 < 13º EGS Gafsa 14 (RSSSF (tun2013, linha 171))
+    pontos fora de ordem: 2012/13 14º ES Zarzis 12 < 15º ES Hammam-Sousse 13 (RSSSF (tun2013, linha 171))

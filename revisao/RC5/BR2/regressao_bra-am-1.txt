@@ -1,0 +1,15 @@
+# bra-am-1: 03/12 (fd10782e) x atual
+edições: 110 -> 110; jogos: 3756 -> 3755; gols: 10597 -> 10594; clubes.csv: 47 -> 47
+clubes novos no clubes.csv: []
+clubes sumidos do clubes.csv: []
+1978: terceiro 'São Raimundo'->'América-AM'
+1992: terceiro 'São Raimundo'->'Nacional-AM'
+1996: vice 'Rio Negro-AM'->'Cliper'; terceiro 'São Raimundo'->'Rio Negro-AM'
+2001: jogos 61->60; gols 201->198
+2002: terceiro 'Fast-AM'->'São Raimundo'
+2016: terceiro 'Nacional-AM'->'Rio Negro-AM'
+2022: terceiro 'Nacional-AM'->'Fast-AM'
+2023: terceiro 'Princesa'->'Nacional-AM'
+edições com mudança: 8
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{}

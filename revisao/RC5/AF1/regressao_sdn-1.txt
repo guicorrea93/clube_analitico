@@ -1,0 +1,107 @@
+######## sdn-1: edições 61 -> 61; jogos 4497 -> 4497; clubes 53 -> 54
+  1962: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1964: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1965: vice: '' -> 'Al-Shati de Atbara'; cla: 1 -> 2; num_clubes: '1' -> '2'; nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1966: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1967: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1968: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1969: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1970: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1971: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1972: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1973: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1974 (1): nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1974 (2): nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1975: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1977: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1978: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1981: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1982: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1983: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1984: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1985: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1986: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1987: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1988: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1989: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'
+  1990: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1991: nome: 'Championnat du Soudan (Shield)' -> 'Campeonato Sudanês (Shield)'; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1995: formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1996: formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  1997: formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'
+  2000: fora_janela: 0 -> 55
+  2007: sem_data: 1 -> 0
+  edições com mudança, por campo: {'nome': 27, 'formato': 22, 'vice': 1, 'cla': 1, 'num_clubes': 1, 'fora_janela': 1, 'sem_data': 1}
+  clubes sumidos: []
+  clubes novos: ['Al-Shati de Atbara']
+  classificações com ordem/clubes diferentes: 1
+    1965: 1 -> 2 linhas; 1ºs antes ['Al-Hilal de Omdurman'] / agora ['Al-Hilal de Omdurman', 'Al-Shati de Atbara']; sumiram []; entraram ['Al-Shati de Atbara']
+  pares com nº de jogos diferente: 0; com mando trocado: 0; com placar diferente: 0; com data diferente: 63
+  pares com data que existia e sumiu: 0
+  -- varreduras no pacote atual (sdn-1)
+    2 jogos no mesmo dia: 2014-10-22 Al-Ittihad de Wad Medani: Al-Ittihad de Wad Medani 0-1 Al-Hilal de Al-Fasher (Fase única  r21; ) | Al-Merreikh de Al-Fasher 1-0 Al-Ittihad de Wad Medani (Fase única  r26; )
+    2 jogos no mesmo dia: 2019-09-28 Al-Ahli de Cartum: Al-Merreikh 4-0 Al-Ahli de Cartum (Fase única  r4; ) | Al-Ahli de Cartum 2-2 Al-Merreikh (Fase única  r29; )
+    2 jogos no mesmo dia: 2019-09-28 Al-Merreikh: Al-Merreikh 4-0 Al-Ahli de Cartum (Fase única  r4; ) | Al-Ahli de Cartum 2-2 Al-Merreikh (Fase única  r29; )
+    2 jogos no mesmo dia: 2019-10-01 Al-Ahli de Merowe: Al-Merreikh de Al-Fasher 2-1 Al-Ahli de Merowe (Fase única  r4; ) | Al-Ahli de Shendi 3-0 Al-Ahli de Merowe (Fase única  r30; )
+    2 jogos no mesmo dia: 2019-10-01 Al-Hilal de Al-Fasher: Hay Al-Wadi 1-0 Al-Hilal de Al-Fasher (Fase única  r4; ) | Al-Hilal de Kaduqli 2-0 Al-Hilal de Al-Fasher (Fase única  r30; awd)
+    2 jogos no mesmo dia: 2019-10-01 Al-Merreikh de Al-Fasher: Al-Merreikh de Al-Fasher 2-1 Al-Ahli de Merowe (Fase única  r4; ) | Al-Hilal de El Obeid 2-0 Al-Merreikh de Al-Fasher (Fase única  r30; awd)
+    2 jogos no mesmo dia: 2019-10-01 Hay Al-Wadi: Hay Al-Wadi 1-0 Al-Hilal de Al-Fasher (Fase única  r4; ) | Al-Rabta de Kosti 0-2 Hay Al-Wadi (Fase única  r30; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Ahli de Cartum: Al-Ahli de Cartum 0-0 Hay Al-Wadi (Fase única  r5; ) | Al-Ahli de Cartum 1-1 Al-Hilal de Kaduqli (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Amal de Atbara: Al-Amal de Atbara 1-0 Al-Hilal de Omdurman (Fase única  r5; ) | Al-Hilal de Al-Fasher 1-1 Al-Amal de Atbara (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Hilal de Al-Fasher: Al-Hilal de Al-Fasher 0-0 Al-Khartoum (Fase única  r5; ) | Al-Hilal de Al-Fasher 1-1 Al-Amal de Atbara (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Hilal de Kaduqli: Al-Hilal de Kaduqli 1-1 Al-Rabta de Kosti (Fase única  r5; ) | Al-Ahli de Cartum 1-1 Al-Hilal de Kaduqli (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Hilal de Omdurman: Al-Amal de Atbara 1-0 Al-Hilal de Omdurman (Fase única  r5; ) | Al-Merreikh de Al-Fasher 1-1 Al-Hilal de Omdurman (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Khartoum: Al-Hilal de Al-Fasher 0-0 Al-Khartoum (Fase única  r5; ) | Al-Khartoum 2-0 Al-Rabta de Kosti (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Merreikh de Al-Fasher: Hay Al-Arab 1-0 Al-Merreikh de Al-Fasher (Fase única  r5; ) | Al-Merreikh de Al-Fasher 1-1 Al-Hilal de Omdurman (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Al-Rabta de Kosti: Al-Hilal de Kaduqli 1-1 Al-Rabta de Kosti (Fase única  r5; ) | Al-Khartoum 2-0 Al-Rabta de Kosti (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Hay Al-Arab: Hay Al-Arab 1-0 Al-Merreikh de Al-Fasher (Fase única  r5; ) | Hay Al-Arab 0-0 Al-Ahli de Shendi (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-06 Hay Al-Wadi: Al-Ahli de Cartum 0-0 Hay Al-Wadi (Fase única  r5; ) | Hay Al-Wadi 1-0 Al-Falah de Atbara (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-16 Al-Falah de Atbara: Al-Falah de Atbara 0-0 Al-Hilal de Kaduqli (Fase única  r6; ) | Al-Merreikh de Al-Fasher 1-0 Al-Falah de Atbara (Fase única  r33; )
+    2 jogos no mesmo dia: 2019-10-16 Al-Hilal de Al-Fasher: Al-Merreikh de Al-Fasher 2-2 Al-Hilal de Al-Fasher (Fase única  r6; ) | Al-Hilal de Al-Fasher 2-0 Al-Ahli de Merowe (Fase única  r33; )
+    2 jogos no mesmo dia: 2019-10-16 Al-Hilal de Kaduqli: Al-Falah de Atbara 0-0 Al-Hilal de Kaduqli (Fase única  r6; ) | Hay Al-Wadi 1-1 Al-Hilal de Kaduqli (Fase única  r33; )
+    2 jogos no mesmo dia: 2019-10-16 Al-Merreikh de Al-Fasher: Al-Merreikh de Al-Fasher 2-2 Al-Hilal de Al-Fasher (Fase única  r6; ) | Al-Merreikh de Al-Fasher 1-0 Al-Falah de Atbara (Fase única  r33; )
+    total clube com 2 jogos no mesmo dia: 21
+    data fora da janela: 2000 2001-01-12 Al-Merreikh x Burri (Fase única)
+    data fora da janela: 2000 2001-01-13 Al-Merreikh de Hasahisa x Al-Ahli de Wad Medani (Fase única)
+    data fora da janela: 2000 2001-01-13 Al-Ittihad de Wad Medani x Al-Ahli de Cartum (Fase única)
+    data fora da janela: 2000 2001-01-13 Al-Khartoum x Al-Merghani (Fase única)
+    data fora da janela: 2000 2001-01-13 Al-Hilal de Port Sudan x Al-Merreikh de Port Sudan (Fase única)
+    data fora da janela: 2000 2001-01-14 Al-Mawrada x Hay Al-Arab (Fase única)
+    data fora da janela: 2000 2001-01-15 Al-Hilal de Omdurman x Al-Merreikh de El Obeid (Fase única)
+    data fora da janela: 2000 2001-01-19 Al-Ahli de Cartum x Al-Merreikh de El Obeid (Fase única)
+    data fora da janela: 2000 2001-01-19 Al-Ahli de Wad Medani x Al-Merghani (Fase única)
+    data fora da janela: 2000 2001-01-20 Al-Mawrada x Al-Merreikh de Port Sudan (Fase única)
+    data fora da janela: 2000 2001-01-20 Hay Al-Arab x Al-Khartoum (Fase única)
+    data fora da janela: 2000 2001-01-21 Burri x Al-Ittihad de Wad Medani (Fase única)
+    data fora da janela: 2000 2001-01-21 Al-Merreikh de Hasahisa x Al-Merreikh (Fase única)
+    data fora da janela: 2000 2001-02-22 Al-Hilal de Port Sudan x Al-Hilal de Omdurman (Fase única)
+    data fora da janela: 2000 2001-01-25 Burri x Al-Merreikh de El Obeid (Fase única)
+    data fora da janela: 2000 2001-01-25 Al-Merreikh de Port Sudan x Al-Khartoum (Fase única)
+    data fora da janela: 2000 2001-01-26 Al-Merreikh x Al-Merghani (Fase única)
+    data fora da janela: 2000 2001-01-27 Al-Ittihad de Wad Medani x Al-Merreikh de Hasahisa (Fase única)
+    data fora da janela: 2000 2001-01-30 Al-Hilal de Omdurman x Al-Ahli de Cartum (Fase única)
+    data fora da janela: 2000 2001-01-30 Al-Ahli de Wad Medani x Hay Al-Arab (Fase única)
+    data fora da janela: 2000 2001-01-30 Al-Hilal de Port Sudan x Al-Mawrada (Fase única)
+    data fora da janela: 2000 2001-02-04 Burri x Al-Hilal de Port Sudan (Fase única)
+    data fora da janela: 2000 2001-02-04 Hay Al-Arab x Al-Merghani (Fase única)
+    data fora da janela: 2000 2001-02-05 Al-Mawrada x Al-Ahli de Cartum (Fase única)
+    data fora da janela: 2000 2001-02-05 Al-Ahli de Wad Medani x Al-Ittihad de Wad Medani (Fase única)
+    data fora da janela: 2000 2001-02-05 Al-Merreikh de Port Sudan x Al-Merreikh de Hasahisa (Fase única)
+    data fora da janela: 2000 2001-02-05 Al-Merreikh de El Obeid x Al-Khartoum (Fase única)
+    data fora da janela: 2000 2001-02-08 Al-Hilal de Omdurman x Al-Merreikh (Fase única)
+    data fora da janela: 2000 2001-02-11 Al-Ahli de Wad Medani x Al-Merreikh de Port Sudan (Fase única)
+    data fora da janela: 2000 2001-02-11 Al-Merghani x Al-Ittihad de Wad Medani (Fase única)
+    data fora da janela: 2000 2001-02-11 Al-Ahli de Cartum x Burri (Fase única)
+    data fora da janela: 2000 2001-02-11 Al-Merreikh de Hasahisa x Al-Hilal de Port Sudan (Fase única)
+    data fora da janela: 2000 2001-02-12 Al-Khartoum x Al-Merreikh de El Obeid (Fase única)
+    data fora da janela: 2000 2001-02-14 Al-Hilal de Omdurman x Al-Mawrada (Fase única)
+    data fora da janela: 2000 2001-02-14 Hay Al-Arab x Al-Merreikh (Fase única)
+    data fora da janela: 2000 2001-02-18 Al-Merreikh x Al-Ittihad de Wad Medani (Fase única)
+    data fora da janela: 2000 2001-02-18 Hay Al-Arab x Al-Hilal de Omdurman (Fase única)
+    data fora da janela: 2000 2001-02-18 Al-Merghani x Al-Merreikh de Port Sudan (Fase única)
+    data fora da janela: 2000 2001-02-19 Al-Merreikh de El Obeid x Al-Ahli de Wad Medani (Fase única)
+    data fora da janela: 2000 2001-02-19 Al-Merreikh de Hasahisa x Al-Hilal de Port Sudan (Fase única)
+    total data fora da janela: 55
+    pontos fora de ordem: 2002 2º Al-Hilal de Omdurman 4 < 3º Al-Ahli de Cartum 6 (RSSSF (soed02, linha 40))
+    pontos fora de ordem: 2018/19 8º Al-Merreikh de Al-Fasher 0 < 9º Al-Ahli de Cartum 12 (RSSSF (soed2019, linha 514))
+    pontos fora de ordem: 2026 22º Al-Rabta de Kosti 7 < 23º Al-Amal de Atbara 10 (RSSSF (soed2026, linha 248))

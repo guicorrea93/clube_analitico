@@ -1,0 +1,965 @@
+=== 2be0daa3 2026-12-10 Revisão África (03/12): Mali e Tanzânia (fim do plano)
+- MLI1-003 (D-45 B): 1993/94 Stade Malien, edição só com o campeão (FIFA:
+  2024/25 é o 24º título); 1990/91 sem campeão. MLI1-004: artilheiros da
+  RSSSF em 9 temporadas.
+- TAN1-002: 2001 com o grupo pelas tabelas (clube excluído no grupo dos
+  adversários). TAN1-003: artilheiros onde a fonte se confere.
+- Plano da revisão de 03/12 concluído nas 13 ligas; registro no fim de
+  docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-africa/COMECE-AQUI.md               |   8 +-
+ coleta/comum-africa/documentacao/README.md       |  12 +-
+ coleta/comum-africa/documentacao/cod-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mli-1.md        |  23 +-
+ coleta/comum-africa/documentacao/sdn-1.md        |   2 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   4 +-
+ coleta/comum-africa/documentar.py                |  14 +-
+ coleta/mli-1/edicoes.py                          |  10 +-
+ coleta/mli-1/importar.py                         |   9 +-
+ coleta/mli-1/wiki_tabelas.py                     |  22 +-
+ coleta/tan-1/conferir.py                         |   3 +
+ coleta/tan-1/importar.py                         |   4 +-
+ coleta/tan-1/ler_rsssf.py                        |   2 +-
+ coleta/tan-1/wiki_tabelas.py                     |  23 +-
+ data/coleta/mli-1/pacote/artilheiros.csv         |  10 +
+ data/coleta/mli-1/pacote/classificacao_final.csv |   1 +
+ data/coleta/mli-1/pacote/conferencia.csv         |   1 +
+ data/coleta/mli-1/pacote/edicoes.csv             |   1 +
+ data/coleta/tan-1/pacote/artilheiros.csv         |   8 +
+ data/coleta/tan-1/pacote/partidas.csv            | 118 ++++----
+ data/coleta/tan-1/wikipedia/fr_liga.txt          | 362 +++++++++++++++++++++++
+ docs/coleta/pedidos-africa.md                    |  45 +++
+ 22 files changed, 582 insertions(+), 102 deletions(-)
+=== de1f098e 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, blocos México, EUA, Canadá e CL4-006 (fim do plano)
+- México: MEX1-002 (média/saldo fora da linha), 004 (Desempate do rebaixamento), 007, 008 (368 autores), 009 (ogol),
+  010 (divergência 1902/03 no relatório), 011 (Atlante e Necaxa com a cidade de cada época, D-29 d)
+- EUA: USA1-003 (ajustes conferidos, Colorado 2001, Jersey City 1921/22), 004 (1996 visitante primeiro), 007/016 (fases),
+  008 (tabelas 1999 e 2002), 009 (2 jogos de 2004), 010 (artilheiro da fase regular, D-33), 011 (assistências),
+  012/013 (D-65 a e b), 014 (Detroit 1968), 015 (ogol da MLS)
+- Canadá: CAN1-004 (CSL pela Wikipédia en), 006 (artilheiro da CPL), 007 (datas de 2026 com nota)
+- Suriname: CL4-006 (Nautico de Paramaribo); 1962 sem a final da JPF Trofee
+- carga OK nas 13 ligas; varreduras 826 -> 802
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/can-1/explicacoes.py                        |   32 +-
+ coleta/can-1/importar.py                           |    4 +
+ coleta/comum-concacaf/COMECE-AQUI.md               |   38 +-
+ coleta/comum-concacaf/baixar_ogol.py               |    2 +
+ coleta/comum-concacaf/documentacao/README.md       |    8 +-
+ coleta/comum-concacaf/documentacao/can-1.md        |   21 +-
+ coleta/comum-concacaf/documentacao/mex-1.md        |   96 +-
+ coleta/comum-concacaf/documentacao/pan-1.md        |    2 +-
+ coleta/comum-concacaf/documentacao/sur-1.md        |    8 +-
+ coleta/comum-concacaf/documentacao/usa-1.md        |   76 +-
+ coleta/comum-concacaf/nomes_ogol.py                |    3 +
+ coleta/mex-1/autores.py                            |   40 +-
+ coleta/mex-1/explicacoes.py                        |    9 +-
+ coleta/mex-1/importar.py                           |   19 +-
+ coleta/mex-1/ler_rsssf.py                          |   30 +-
+ coleta/sur-1/clubes_sur.py                         |    5 +-
+ coleta/sur-1/edicoes.py                            |    1 +
+ coleta/usa-1/autores.py                            |    6 +
+ coleta/usa-1/clubes_usa.py                         |   30 +-
+ coleta/usa-1/explicacoes.py                        |   34 +-
+ coleta/usa-1/importar.py                           |   22 +-
+ coleta/usa-1/ler_rsssf.py                          |   49 +
+ data/coleta/can-1/pacote/artilheiros.csv           |    9 +
+ data/coleta/can-1/pacote/classificacao_final.csv   |   12 +-
+ data/coleta/can-1/pacote/tabelas_publicadas.csv    |   12 +-
+ data/coleta/can-1/wiki/cpl_2019.wikitext           | 1330 +++++++++++++++++
+ data/coleta/can-1/wiki/cpl_2020.wikitext           |  741 ++++++++++
+ data/coleta/can-1/wiki/cpl_2021.wikitext           |  997 +++++++++++++
+ data/coleta/can-1/wiki/cpl_2022.wikitext           | 1409 ++++++++++++++++++
+ data/coleta/can-1/wiki/cpl_2023.wikitext           | 1489 +++++++++++++++++++
+ data/coleta/can-1/wiki/cpl_2024.wikitext           | 1272 ++++++++++++++++
+ data/coleta/can-1/wiki/cpl_2025.wikitext           | 1279 ++++++++++++++++
+ data/coleta/can-1/wiki/cpl_2026.wikitext           | 1300 +++++++++++++++++
+ data/coleta/can-1/wiki/csl_1987.wikitext           |  392 +++++
+ data/coleta/can-1/wiki/csl_1988.wikitext           |  382 +++++
+ data/coleta/can-1/wiki/csl_1990.wikitext           |  651 +++++++++
+ data/coleta/mex-1/pacote/artilheiros.csv           |    6 +-
+ data/coleta/mex-1/pacote/classificacao_final.csv   |  180 +--
+ data/coleta/mex-1/pacote/clubes.csv                |  186 +--
+ data/coleta/mex-1/pacote/conferencia.csv           |  104 +-
+ data/coleta/mex-1/pacote/edicoes.csv               |   24 +-
+ data/coleta/mex-1/pacote/fases.csv                 |   35 +-
+ data/coleta/mex-1/pacote/gols.csv                  | 1528 ++++++++++----------
+ data/coleta/mex-1/pacote/partidas.csv              |  152 +-
+ data/coleta/mex-1/pacote/tabelas_publicadas.csv    | 1402 +++++-------------
+ data/coleta/mex-1/wiki/lmfaa_1902_03.wikitext      |  232 +++
+ data/coleta/sur-1/pacote/classificacao_final.csv   |   14 +-
+ data/coleta/sur-1/pacote/clubes.csv                |    2 +-
+ data/coleta/sur-1/pacote/conferencia.csv           |    2 +-
+ data/coleta/sur-1/pacote/edicoes.csv               |    2 +-
+ data/coleta/sur-1/pacote/fases.csv                 |    3 +-
+ data/coleta/sur-1/pacote/partidas.csv              |  159 +-
+ data/coleta/usa-1/pacote/artilheiros.csv           |   55 +-
+ data/coleta/usa-1/pacote/cartoes.csv               |   90 +-
+ data/coleta/usa-1/pacote/classificacao_final.csv   |  112 +-
+ data/coleta/usa-1/pacote/clubes.csv                |   76 +-
+ data/coleta/usa-1/pacote/conferencia.csv           |   12 +-
+ data/coleta/usa-1/pacote/edicoes.csv               |    6 +-
+ data/coleta/usa-1/pacote/fases.csv                 |   10 +-
+ data/coleta/usa-1/pacote/gols.csv                  |  932 ++++++------
+ data/coleta/usa-1/pacote/partidas.csv              |  386 ++---
+ data/coleta/usa-1/pacote/tabelas_publicadas.csv    |   88 +-
+ .../wiki/1924-25_American_Soccer_League.wikitext   |  372 +++++
+ .../wiki/1925-26_American_Soccer_League.wikitext   |  436 ++++++
+ .../wiki/1928-29_American_Soccer_League.wikitext   |  569 ++++++++
+ .../wiki/1930_American_Soccer_League.wikitext      |  587 ++++++++
+ .../wiki/1932-33_American_Soccer_League.wikitext   |  185 +++
+ .../wiki/1932_American_Soccer_League.wikitext      |  117 ++
+ .../usa-1/wiki/2001_MLS_Western_table.wikitext     |    5 +
+ .../usa-1/wiki/2001_MLS_season_table.wikitext      |   47 +
+ .../wiki/2001_Major_League_Soccer_season.wikitext  |  855 +++++++++++
+ docs/coleta/pedidos-concacaf.md                    |   73 +
+ 72 files changed, 17557 insertions(+), 3297 deletions(-)
+=== 06674630 2026-12-10 Revisão África (03/12): Sudão
+- SDN1-002 (vice de 1965, Al-Shati de Atbara), SDN1-005 (2009, notas),
+  SDN1-006 (nome das edições em português), SDN1-003 (D-44: aviso da
+  contagem local e nota de 1988), SDN1-001 (D-28: CAS sem decisão em 10/12).
+- Formato "só o campeão e o vice" quando a edição sem jogos tem vice
+  (Sudão e RD Congo).
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/importar.py                         |  2 +-
+ coleta/ang-1/importar.py                         |  2 +-
+ coleta/cod-1/importar.py                         |  2 +-
+ coleta/comum-africa/COMECE-AQUI.md               |  4 +-
+ coleta/comum-africa/documentacao/README.md       |  6 +--
+ coleta/comum-africa/documentacao/ang-1.md        |  2 +-
+ coleta/comum-africa/documentacao/cod-1.md        | 13 ++---
+ coleta/comum-africa/documentacao/sdn-1.md        | 37 ++++++++++-----
+ coleta/comum-africa/documentar.py                |  3 +-
+ coleta/gha-1/importar.py                         |  2 +-
+ coleta/mar-1/importar.py                         |  2 +-
+ coleta/mli-1/importar.py                         |  2 +-
+ coleta/nga-1/importar.py                         |  2 +-
+ coleta/rsa-1/importar.py                         |  2 +-
+ coleta/sdn-1/clubes_sdn.py                       |  1 +
+ coleta/sdn-1/edicoes.py                          |  2 +-
+ coleta/sdn-1/explicacoes.py                      |  6 ++-
+ coleta/sdn-1/importar.py                         |  6 ++-
+ coleta/tan-1/importar.py                         |  2 +-
+ coleta/tun-1/importar.py                         |  2 +-
+ data/coleta/cod-1/pacote/edicoes.csv             | 36 +++++++-------
+ data/coleta/sdn-1/pacote/classificacao_final.csv |  1 +
+ data/coleta/sdn-1/pacote/clubes.csv              |  1 +
+ data/coleta/sdn-1/pacote/competicao.json         |  2 +-
+ data/coleta/sdn-1/pacote/edicoes.csv             | 60 ++++++++++++------------
+ data/coleta/sdn-1/pacote/partidas.csv            |  4 +-
+ docs/coleta/pedidos-africa.md                    | 27 +++++++++++
+ 27 files changed, 142 insertions(+), 89 deletions(-)
+=== d3098e40 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Panamá (PAN1-003, 006, 007, 008)
+- PAN1-003: 2023 Apertura, "[Apr 31]" vira 31/03
+- PAN1-006: autores sem notas, placar parcial, "~", "+", minuto colado e "70püen"
+- PAN1-007: sem artilheiro na LINFUNA (só a final)
+- PAN1-008: 2 mandos trocados de 2024 Apertura (ogol confirma o transfermarkt)
+- pan-1 carga OK; varreduras 826
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md         | 12 ++++++--
+ coleta/comum-concacaf/documentacao/README.md |  4 +--
+ coleta/comum-concacaf/documentacao/hon-1.md  |  2 +-
+ coleta/comum-concacaf/documentacao/pan-1.md  | 12 ++++++--
+ coleta/pan-1/autores.py                      | 15 +++++++--
+ coleta/pan-1/explicacoes.py                  |  9 +++++-
+ coleta/pan-1/importar.py                     |  3 +-
+ data/coleta/pan-1/pacote/artilheiros.csv     |  2 --
+ data/coleta/pan-1/pacote/clubes.csv          |  4 +--
+ data/coleta/pan-1/pacote/conferencia.csv     |  4 +--
+ data/coleta/pan-1/pacote/gols.csv            | 46 +++++++++++++---------------
+ data/coleta/pan-1/pacote/partidas.csv        |  6 ++--
+ docs/coleta/pedidos-concacaf.md              | 24 +++++++++++++++
+ 13 files changed, 96 insertions(+), 47 deletions(-)
+=== 7dab8aae 2026-12-10 Revisão África (03/12): Angola
+- ANG1-003/004/005 (D-66 c): ASA = Desportivo da TAAG; Sporting de Luanda =
+  Diabos Verdes = Leões de Luanda; Benfica do Huambo = Estrela Vermelha =
+  Mambroa. ANG1-006: Chela e Benfica do Lubango separados.
+- ANG1-007: cidades de 1979. ANG1-008: artilheiros (Wikipédia pt conferida
+  com a RSSSF; vale a RSSSF onde diferem). ANG1-009: 1994 fica, explicado.
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/ang-1/clubes_ang.py                       |  30 +-
+ coleta/ang-1/explicacoes.py                      |   3 +
+ coleta/ang-1/importar.py                         |   4 +-
+ coleta/ang-1/wiki_tabelas.py                     |  53 +-
+ coleta/comum-africa/COMECE-AQUI.md               |   4 +-
+ coleta/comum-africa/documentacao/README.md       |   8 +-
+ coleta/comum-africa/documentacao/ang-1.md        |  20 +-
+ coleta/comum-africa/documentacao/cod-1.md        |   2 +-
+ coleta/comum-africa/documentar.py                |   9 +-
+ data/coleta/ang-1/pacote/artilheiros.csv         |  48 ++
+ data/coleta/ang-1/pacote/classificacao_final.csv |  54 +-
+ data/coleta/ang-1/pacote/clubes.csv              |  21 +-
+ data/coleta/ang-1/pacote/edicoes.csv             |   4 +-
+ data/coleta/ang-1/pacote/gols.csv                |   4 +-
+ data/coleta/ang-1/pacote/partidas.csv            | 198 +++---
+ data/coleta/ang-1/pacote/tabelas_publicadas.csv  |  54 +-
+ data/coleta/ang-1/wikipedia/pt_liga.txt          | 831 +++++++++++++++++++++++
+ docs/coleta/pedidos-africa.md                    |  40 ++
+ 18 files changed, 1185 insertions(+), 202 deletions(-)
+=== 5061a012 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Honduras (HON1-003 a 007)
+- HON1-003: 14 rebaixados que a página não marca, pela Wikipédia es (texto em data/coleta/hon-1/wiki/)
+- HON1-004 (D-65 c): Progreso 1969/70 = Honduras Progreso
+- HON1-005: 1974 com 3 pontos por vitória e a regra dos pênaltis na observação (sem ajuste)
+- HON1-006: autores "(37", "90+", "80 pen" e nome estragado da ESPN
+- HON1-007: calendários do ogol (cache) e nomes do ogol no clubes.csv
+- hon-1 carga OK; varreduras 826
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md             |   13 +-
+ coleta/comum-concacaf/baixar_ogol.py             |    1 +
+ coleta/comum-concacaf/documentacao/README.md     |    4 +-
+ coleta/comum-concacaf/documentacao/hon-1.md      |   30 +-
+ coleta/comum-concacaf/documentacao/slv-1.md      |    2 +-
+ coleta/hon-1/autores.py                          |    5 +-
+ coleta/hon-1/clubes_hon.py                       |   11 +-
+ coleta/hon-1/edicoes.py                          |   10 +-
+ coleta/hon-1/explicacoes.py                      |   16 +
+ coleta/hon-1/importar.py                         |   16 +-
+ coleta/hon-1/outras_fontes.py                    |    4 +
+ data/coleta/hon-1/pacote/classificacao_final.csv |   50 +-
+ data/coleta/hon-1/pacote/clubes.csv              |   45 +-
+ data/coleta/hon-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/hon-1/pacote/gols.csv                |    8 +-
+ data/coleta/hon-1/pacote/tabelas_publicadas.csv  |    2 +-
+ data/coleta/hon-1/wiki/liga_nacional.wikitext    | 1358 ++++++++++++++++++++++
+ docs/coleta/pedidos-concacaf.md                  |   41 +
+ 18 files changed, 1529 insertions(+), 89 deletions(-)
+=== 4b0bc33c 2026-12-10 Revisão África (03/12): RD Congo
+- Título de grupo (comum): local entre parênteses, "zone de développement X"
+  e "Regional group X".
+- COD1-003 (2005/06 em grupos, fase final, sem o jogo da Uniffac; preliminar
+  antes da 1ª fase), COD1-004 (2010 em três fases), COD1-001 (zonas Est,
+  Ouest, Centre-Sud), COD1-002 (1998 Eliminatórias), 2007/08 (2ª fase),
+  COD1-007 (vice de 1971 fica, com explicação), COD1-009 (artilheiros da fr
+  onde se confirmam).
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/cod-1/clubes_cod.py                       |    2 +-
+ coleta/cod-1/edicoes.py                          |   19 +-
+ coleta/cod-1/explicacoes.py                      |    4 +
+ coleta/cod-1/importar.py                         |    5 +-
+ coleta/cod-1/ler_rsssf.py                        |    3 +
+ coleta/cod-1/wiki_tabelas.py                     |   32 +-
+ coleta/comum-africa/COMECE-AQUI.md               |    7 +-
+ coleta/comum-africa/documentacao/README.md       |    6 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |    2 +-
+ coleta/comum-africa/documentacao/cod-1.md        |   65 +-
+ coleta/comum-africa/documentar.py                |    5 +-
+ coleta/comum-africa/rsssf_africa.py              |   10 +-
+ data/coleta/cod-1/pacote/artilheiros.csv         |    5 +
+ data/coleta/cod-1/pacote/classificacao_final.csv |   83 +-
+ data/coleta/cod-1/pacote/clubes.csv              |   10 +-
+ data/coleta/cod-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/cod-1/pacote/edicoes.csv             |   22 +-
+ data/coleta/cod-1/pacote/fases.csv               |   40 +-
+ data/coleta/cod-1/pacote/gols.csv                |  406 ++---
+ data/coleta/cod-1/pacote/partidas.csv            | 2123 +++++++++++-----------
+ data/coleta/cod-1/pacote/tabelas_publicadas.csv  |  328 ++--
+ data/coleta/cod-1/wikipedia/fr_liga.txt          |  550 ++++++
+ docs/coleta/pedidos-africa.md                    |   42 +
+ 23 files changed, 2221 insertions(+), 1550 deletions(-)
+=== 5b3f586d 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco El Salvador (SLV1-007 a 011)
+- SLV1-007: autores sem estádio, lista de pênaltis e "2nd half"; nome estragado da ESPN (Victor Velasquez)
+- SLV1-008: grupos "A" e "B" em 2022 Apertura
+- SLV1-009 (D-29 g): Hércules de 2025 separado ("CD Hércules")
+- SLV1-010: Ferrocarril de Santa Ana
+- SLV1-011: calendários do ogol (Aperturas) e nomes do ogol no clubes.csv; baixar_ogol aceita name="id_edicao"
+- slv-1 carga OK; varreduras 827 -> 826
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md             |  18 +-
+ coleta/comum-concacaf/baixar_ogol.py             |   6 +-
+ coleta/comum-concacaf/documentacao/README.md     |   4 +-
+ coleta/comum-concacaf/documentacao/gua-1.md      |   2 +-
+ coleta/comum-concacaf/documentacao/slv-1.md      |  15 +-
+ coleta/comum-concacaf/nomes_ogol.py              |   2 +
+ coleta/slv-1/autores.py                          |  15 +-
+ coleta/slv-1/clubes_slv.py                       |  14 +-
+ coleta/slv-1/importar.py                         |   7 +-
+ coleta/slv-1/ler_rsssf.py                        |   3 +-
+ coleta/slv-1/outras_fontes.py                    |   4 +
+ data/coleta/slv-1/pacote/classificacao_final.csv |  14 +-
+ data/coleta/slv-1/pacote/clubes.csv              |  61 +++----
+ data/coleta/slv-1/pacote/conferencia.csv         |   6 +-
+ data/coleta/slv-1/pacote/edicoes.csv             |   2 +-
+ data/coleta/slv-1/pacote/gols.csv                |  23 ++-
+ data/coleta/slv-1/pacote/partidas.csv            | 218 +++++++++++------------
+ data/coleta/slv-1/pacote/tabelas_publicadas.csv  | 124 ++++++-------
+ docs/coleta/pedidos-concacaf.md                  |  36 ++++
+ 19 files changed, 327 insertions(+), 247 deletions(-)
+=== 62e5a6ba 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Guatemala (GUA1-006, 008, 009, 010)
+- GUA1-006: 1997/98, o hexagonal (Championship Playoff) na Fase final
+- GUA1-008: nomes estragados da ESPN (Transito Montepeque, Miguel Fernandez); nota de 2024 junta na linha do jogo
+- GUA1-009: num_clubes = clubes da classificação (sem os da repescagem da 2ª divisão)
+- GUA1-010: calendários do ogol (cache) e nomes do ogol no clubes.csv; baixar_ogol lê o menu name="id"
+- gua-1 carga OK; varreduras 828 -> 827
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md         | 15 ++++--
+ coleta/comum-concacaf/baixar_ogol.py         |  5 +-
+ coleta/comum-concacaf/documentacao/README.md |  4 +-
+ coleta/comum-concacaf/documentacao/crc-1.md  |  2 +-
+ coleta/comum-concacaf/documentacao/gua-1.md  | 32 ++++++-------
+ coleta/comum-concacaf/nomes_ogol.py          |  7 ++-
+ coleta/gua-1/edicoes.py                      |  3 ++
+ coleta/gua-1/explicacoes.py                  |  7 ++-
+ coleta/gua-1/importar.py                     |  7 ++-
+ coleta/gua-1/outras_fontes.py                |  6 +++
+ data/coleta/gua-1/pacote/clubes.csv          | 60 ++++++++++++------------
+ data/coleta/gua-1/pacote/conferencia.csv     |  2 +-
+ data/coleta/gua-1/pacote/edicoes.csv         | 18 +++----
+ data/coleta/gua-1/pacote/fases.csv           |  2 +-
+ data/coleta/gua-1/pacote/gols.csv            | 15 +++---
+ data/coleta/gua-1/pacote/partidas.csv        | 70 ++++++++++++++--------------
+ docs/coleta/pedidos-concacaf.md              | 31 ++++++++++++
+ 17 files changed, 173 insertions(+), 113 deletions(-)
+=== b062091f 2026-12-10 Revisão África (03/12): Camarões
+- CMR1-002: vices da lista de campeões ("[runners-up: ...]"): 1967, 1975/76,
+  1976/77.
+- CMR1-003: "Disputa do 3º lugar" em 2020/21 e 2022 (mata-mata, entre a
+  semifinal e a final).
+- CMR1-004: datas da RSSSF ficam (a 3ª fonte achada confirma a RSSSF).
+- CMR1-001 (D-66 b): Botafogo de Buéa e Botafogo de Douala separados.
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/cmr-1/clubes_cmr.py                       |  10 +-
+ coleta/cmr-1/conferir.py                         |   2 +-
+ coleta/cmr-1/edicoes.py                          |   2 +-
+ coleta/cmr-1/importar.py                         |   4 +-
+ coleta/cmr-1/ler_rsssf.py                        |   9 +-
+ coleta/comum-africa/COMECE-AQUI.md               |   4 +-
+ coleta/comum-africa/documentacao/README.md       |  21 +--
+ coleta/comum-africa/documentacao/alg-1.md        |   2 +-
+ coleta/comum-africa/documentacao/ang-1.md        |   2 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |  35 ++--
+ coleta/comum-africa/documentacao/cod-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mar-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mli-1.md        |   2 +-
+ coleta/comum-africa/documentacao/nga-1.md        |   2 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |   2 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   2 +-
+ coleta/comum-africa/documentar.py                |   5 +-
+ data/coleta/cmr-1/pacote/classificacao_final.csv |   9 +-
+ data/coleta/cmr-1/pacote/clubes.csv              |   3 +-
+ data/coleta/cmr-1/pacote/edicoes.csv             |  10 +-
+ data/coleta/cmr-1/pacote/fases.csv               |  12 +-
+ data/coleta/cmr-1/pacote/gols.csv                |  52 +++---
+ data/coleta/cmr-1/pacote/partidas.csv            | 212 +++++++++++------------
+ data/coleta/cmr-1/pacote/tabelas_publicadas.csv  |   8 +-
+ docs/coleta/pedidos-africa.md                    |  28 +++
+ 25 files changed, 248 insertions(+), 194 deletions(-)
+=== fa64f1cd 2026-12-10 Revisão África (03/12): África do Sul
+- Regras comuns novas (13 ligas): rodada parada (página que para de numerar;
+  a rodada vai até o primeiro clube repetido) e clube excluído com os
+  resultados anulados no fim da classificação, com o motivo.
+- RSA1-007 (rodadas; rodada do ogol de 2005/06 não vale), RSA1-006 (Royal AM),
+  RSA1-005 (2008/09 Platinum Stars 2-1 Moroka Swallows), RSA1-002/003/004
+  (D-66 b: Highlands Park, Welkom Eagles, Fairway Stars, PUBS).
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/importar.py                         |  20 +-
+ coleta/ang-1/importar.py                         |  20 +-
+ coleta/cmr-1/importar.py                         |  20 +-
+ coleta/cod-1/importar.py                         |  20 +-
+ coleta/comum-africa/COMECE-AQUI.md               |  10 +-
+ coleta/comum-africa/documentacao/README.md       |  29 +-
+ coleta/comum-africa/documentacao/alg-1.md        |   4 +-
+ coleta/comum-africa/documentacao/ang-1.md        |   4 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |   4 +-
+ coleta/comum-africa/documentacao/cod-1.md        |   6 +-
+ coleta/comum-africa/documentacao/egy-1.md        |   2 +-
+ coleta/comum-africa/documentacao/gha-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mar-1.md        |   4 +-
+ coleta/comum-africa/documentacao/mli-1.md        |   2 +-
+ coleta/comum-africa/documentacao/nga-1.md        |   2 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |  30 +-
+ coleta/comum-africa/documentacao/sdn-1.md        |   2 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   4 +-
+ coleta/comum-africa/documentacao/tun-1.md        |   2 +-
+ coleta/comum-africa/documentar.py                |   6 +-
+ coleta/comum-africa/rsssf_africa.py              |  26 +
+ coleta/egy-1/importar.py                         |  20 +-
+ coleta/gha-1/importar.py                         |  20 +-
+ coleta/mar-1/importar.py                         |  20 +-
+ coleta/mli-1/importar.py                         |  20 +-
+ coleta/nga-1/importar.py                         |  20 +-
+ coleta/rsa-1/clubes_rsa.py                       |  25 +-
+ coleta/rsa-1/conferir.py                         |   4 +-
+ coleta/rsa-1/explicacoes.py                      |   7 +
+ coleta/rsa-1/importar.py                         |  29 +-
+ coleta/sdn-1/importar.py                         |  20 +-
+ coleta/tan-1/importar.py                         |  20 +-
+ coleta/tun-1/importar.py                         |  20 +-
+ data/coleta/alg-1/pacote/partidas.csv            |  34 +-
+ data/coleta/ang-1/pacote/classificacao_final.csv |   8 +-
+ data/coleta/ang-1/pacote/partidas.csv            |  10 +-
+ data/coleta/cmr-1/pacote/partidas.csv            |  36 +-
+ data/coleta/cod-1/pacote/partidas.csv            |  60 +-
+ data/coleta/mar-1/pacote/classificacao_final.csv |   2 +-
+ data/coleta/mar-1/pacote/partidas.csv            |  26 +-
+ data/coleta/mli-1/pacote/classificacao_final.csv |   8 +-
+ data/coleta/nga-1/pacote/classificacao_final.csv |   2 +-
+ data/coleta/nga-1/pacote/partidas.csv            |  26 +-
+ data/coleta/rsa-1/pacote/classificacao_final.csv |  14 +-
+ data/coleta/rsa-1/pacote/clubes.csv              |  15 +-
+ data/coleta/rsa-1/pacote/gols.csv                |   2 +-
+ data/coleta/rsa-1/pacote/partidas.csv            | 854 ++++++++++----------
+ data/coleta/rsa-1/pacote/tabelas_publicadas.csv  |  12 +-
+ data/coleta/tan-1/pacote/classificacao_final.csv |   8 +-
+ data/coleta/tan-1/pacote/partidas.csv            | 972 +++++++++++------------
+ docs/coleta/pedidos-africa.md                    |  53 ++
+ 51 files changed, 1445 insertions(+), 1141 deletions(-)
+=== c2a177d9 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Costa Rica (CRC1-009, 010, 011, 013, 014, 015)
+- CRC1-010: 1971-1979 com a Aggregate Table (ordem publicada); 1992/93 com a First Stage (só pontos); Rohrmoser novo
+- CRC1-011: fase "Grande final" (8 edições); campeão e vice iguais
+- CRC1-013: nome oficial Invierno/Verano de 2007 a 2017 (D-03)
+- CRC1-009: casamento com a ESPN até 3 dias (ou 10 com o mesmo placar)
+- CRC1-014: minuto e "peb" fora do nome do autor
+- CRC1-015: calendários do ogol (cache) e nomes do ogol no clubes.csv
+- crc-1 carga OK; varreduras 836 -> 828
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md             |  24 +++-
+ coleta/comum-concacaf/baixar_ogol.py             |   1 +
+ coleta/comum-concacaf/classificacao_comum.py     |   9 +-
+ coleta/comum-concacaf/documentacao/README.md     |   4 +-
+ coleta/comum-concacaf/documentacao/crc-1.md      |  80 +++++++-------
+ coleta/comum-concacaf/documentacao/hai-1.md      |   2 +-
+ coleta/comum-concacaf/nomes_ogol.py              |   3 +
+ coleta/crc-1/autores.py                          |  13 ++-
+ coleta/crc-1/clubes_crc.py                       |   8 +-
+ coleta/crc-1/conferir.py                         |   2 +-
+ coleta/crc-1/edicoes.py                          |  11 +-
+ coleta/crc-1/importar.py                         |  28 ++++-
+ coleta/crc-1/ler_rsssf.py                        |  31 ++++++
+ coleta/crc-1/outras_fontes.py                    |  12 +-
+ data/coleta/crc-1/pacote/classificacao_final.csv | 134 ++++++++++++++++++-----
+ data/coleta/crc-1/pacote/clubes.csv              |  49 +++++----
+ data/coleta/crc-1/pacote/edicoes.csv             |  60 +++++-----
+ data/coleta/crc-1/pacote/fases.csv               |   8 ++
+ data/coleta/crc-1/pacote/gols.csv                |  12 +-
+ data/coleta/crc-1/pacote/partidas.csv            |  60 +++++-----
+ data/coleta/crc-1/pacote/tabelas_publicadas.csv  |  82 ++++++++++++++
+ docs/coleta/pedidos-concacaf.md                  |  41 +++++++
+ 22 files changed, 487 insertions(+), 187 deletions(-)
+=== 6032dd76 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Haiti (HAI1-004, HAI1-005)
+- HAI1-004 (D-42 A): 1996 segue Aigle Noir, com a divergência (Racing FC na Wikipédia) na observação
+- HAI1-005: Victory segue um clube só (sem fonte para a mudança a Jacmel); a dúvida no relatório
+- hai-1 carga OK; jogos e classificação iguais
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md         |  7 ++++---
+ coleta/comum-concacaf/documentacao/README.md |  2 +-
+ coleta/comum-concacaf/documentacao/hai-1.md  |  6 ++++--
+ coleta/comum-concacaf/documentacao/jam-1.md  |  2 +-
+ coleta/hai-1/edicoes.py                      |  6 ++++++
+ coleta/hai-1/explicacoes.py                  |  5 +++++
+ data/coleta/hai-1/pacote/edicoes.csv         |  2 +-
+ docs/coleta/pedidos-concacaf.md              | 21 +++++++++++++++++++++
+ 8 files changed, 43 insertions(+), 8 deletions(-)
+=== 74715107 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Jamaica (JAM1-004, 008, 009, 011)
+- JAM1-004: 1997/98 com a liga na Primeira fase e o playoff lido uma vez, com as datas da ida e da volta
+- JAM1-008: finais de turno na fase "Desempate - final de turno" (fora da tabela)
+- JAM1-009: 2011/12 com os 228 jogos do ogol (fonte "ogol")
+- JAM1-011: Terceira fase depois da Segunda (2000/01, 2004/05)
+- jam-1 5.672 jogos, carga OK; varreduras 860 -> 836
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md             |   25 +-
+ coleta/comum-concacaf/documentacao/README.md     |    4 +-
+ coleta/comum-concacaf/documentacao/jam-1.md      |   64 +-
+ coleta/comum-concacaf/documentacao/tri-1.md      |    2 +-
+ coleta/jam-1/edicoes.py                          |   16 +-
+ coleta/jam-1/importar.py                         |   19 +-
+ coleta/jam-1/ler_rsssf.py                        |   43 +-
+ data/coleta/jam-1/pacote/classificacao_final.csv |   56 +-
+ data/coleta/jam-1/pacote/conferencia.csv         |    8 +-
+ data/coleta/jam-1/pacote/edicoes.csv             |   28 +-
+ data/coleta/jam-1/pacote/fases.csv               |   41 +-
+ data/coleta/jam-1/pacote/gols.csv                |  614 +++++-----
+ data/coleta/jam-1/pacote/partidas.csv            | 1426 +++++++++++++---------
+ data/coleta/jam-1/pacote/tabelas_publicadas.csv  |   48 +-
+ docs/coleta/pedidos-concacaf.md                  |   28 +
+ 15 files changed, 1368 insertions(+), 1054 deletions(-)
+=== c473fc96 2026-12-10 Revisão África (03/12): Marrocos, Argélia, Egito e Tunísia
+- Regras comuns novas (13 ligas): linha com os números dos jogos vai para a
+  posição dos pontos; data que não existe fica sem data; nota que é só data
+  é a data do jogo; jogo sem placar com data não é rótulo.
+- MAR1-004/005/006/007; ALG1-003 (D-61, 16 jogos da fr), ALG1-004, ALG1-005;
+  EGY1-005 (co-artilheiros), EGY1-008 (8 jogos do ogol em 2010/11);
+  TUN1-002 (1962/63 da fr, 1986/87 da RSSSF; Avenir Musulman = AS Marsa),
+  TUN1-003.
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/explicacoes.py                      |   34 +-
+ coleta/alg-1/importar.py                         |   17 +-
+ coleta/ang-1/importar.py                         |    7 +-
+ coleta/cmr-1/importar.py                         |    7 +-
+ coleta/cod-1/importar.py                         |    7 +-
+ coleta/comum-africa/COMECE-AQUI.md               |   16 +-
+ coleta/comum-africa/documentacao/README.md       |   29 +-
+ coleta/comum-africa/documentacao/alg-1.md        |   57 +-
+ coleta/comum-africa/documentacao/ang-1.md        |    2 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |    2 +-
+ coleta/comum-africa/documentacao/cod-1.md        |    4 +-
+ coleta/comum-africa/documentacao/egy-1.md        |   20 +-
+ coleta/comum-africa/documentacao/gha-1.md        |    2 +-
+ coleta/comum-africa/documentacao/mar-1.md        |   21 +-
+ coleta/comum-africa/documentacao/mli-1.md        |    2 +-
+ coleta/comum-africa/documentacao/nga-1.md        |    2 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |    2 +-
+ coleta/comum-africa/documentacao/sdn-1.md        |    2 +-
+ coleta/comum-africa/documentacao/tan-1.md        |    2 +-
+ coleta/comum-africa/documentacao/tun-1.md        |   44 +-
+ coleta/comum-africa/documentar.py                |    8 +-
+ coleta/comum-africa/rsssf_africa.py              |   38 +-
+ coleta/egy-1/explicacoes.py                      |   24 +
+ coleta/egy-1/importar.py                         |    7 +-
+ coleta/egy-1/wiki_tabelas.py                     |   11 +
+ coleta/gha-1/importar.py                         |    7 +-
+ coleta/mar-1/clubes_mar.py                       |   12 +-
+ coleta/mar-1/explicacoes.py                      |    7 +
+ coleta/mar-1/importar.py                         |   18 +-
+ coleta/mli-1/importar.py                         |    7 +-
+ coleta/nga-1/importar.py                         |    7 +-
+ coleta/rsa-1/importar.py                         |    7 +-
+ coleta/sdn-1/importar.py                         |    7 +-
+ coleta/tan-1/importar.py                         |    7 +-
+ coleta/tun-1/clubes_tun.py                       |   15 +-
+ coleta/tun-1/edicoes.py                          |   18 +-
+ coleta/tun-1/importar.py                         |   20 +-
+ coleta/tun-1/ler_rsssf.py                        |   45 +
+ data/coleta/alg-1/pacote/classificacao_final.csv |   12 +-
+ data/coleta/alg-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/alg-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/alg-1/pacote/partidas.csv            |  172 +--
+ data/coleta/alg-1/wikipedia/fr_1974-75.txt       | 1202 +++++++++++++++++++++
+ data/coleta/alg-1/wikipedia/fr_1975-76.txt       | 1248 ++++++++++++++++++++++
+ data/coleta/ang-1/pacote/partidas.csv            |  176 +--
+ data/coleta/cmr-1/pacote/classificacao_final.csv |   12 +-
+ data/coleta/cmr-1/pacote/partidas.csv            |   16 +-
+ data/coleta/cod-1/pacote/partidas.csv            |   10 +-
+ data/coleta/egy-1/pacote/artilheiros.csv         |    6 +
+ data/coleta/egy-1/pacote/clubes.csv              |    8 +-
+ data/coleta/egy-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/egy-1/pacote/partidas.csv            |   30 +-
+ data/coleta/gha-1/pacote/partidas.csv            |   96 +-
+ data/coleta/mar-1/pacote/classificacao_final.csv |   10 +-
+ data/coleta/mar-1/pacote/clubes.csv              |    3 +-
+ data/coleta/mar-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/mar-1/pacote/partidas.csv            |  120 +--
+ data/coleta/mli-1/pacote/partidas.csv            |    6 +-
+ data/coleta/nga-1/pacote/partidas.csv            |   20 +-
+ data/coleta/rsa-1/pacote/partidas.csv            |   78 +-
+ data/coleta/sdn-1/pacote/partidas.csv            |   10 +-
+ data/coleta/tan-1/pacote/partidas.csv            |   18 +-
+ data/coleta/tun-1/pacote/classificacao_final.csv |   16 +-
+ data/coleta/tun-1/pacote/clubes.csv              |   35 +-
+ data/coleta/tun-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/tun-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/tun-1/pacote/fases.csv               |    2 +
+ data/coleta/tun-1/pacote/partidas.csv            |  292 ++++-
+ data/coleta/tun-1/pacote/tabelas_publicadas.csv  |   10 +-
+ data/coleta/tun-1/wikipedia/fr_1955-56.txt       |  141 +++
+ data/coleta/tun-1/wikipedia/fr_1956-57.txt       |  140 +++
+ data/coleta/tun-1/wikipedia/fr_1962-63.txt       |  156 +++
+ data/coleta/tun-1/wikipedia/fr_1981-82.txt       |  131 +++
+ data/coleta/tun-1/wikipedia/fr_1983-84.txt       |  136 +++
+ data/coleta/tun-1/wikipedia/fr_1984-85.txt       |  141 +++
+ data/coleta/tun-1/wikipedia/fr_1985-86.txt       |  137 +++
+ data/coleta/tun-1/wikipedia/fr_1986-87.txt       |  180 ++++
+ docs/coleta/pedidos-africa.md                    |   81 ++
+ 78 files changed, 4835 insertions(+), 580 deletions(-)
+=== 406145e0 2026-12-10 Coleta CONCACAF: correções da revisão de 03/12, bloco Trinidad e Tobago (TRI1-008, 010, 011)
+- TRI1-008 (D-41 B): 1982 e 1983 com o Defence Force (National League), ASL Sports da liga rival na observação
+- TRI1-010: 54 vices de 1912 a 1997 pela lista da Wikipédia en (texto em data/coleta/tri-1/wiki/), conferida com a RSSSF;
+  1984 sem vice (as fontes não fecham)
+- TRI1-011: TT Premier Football League de 2023 em diante
+- 7 clubes novos; carga OK; varreduras iguais (860)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-concacaf/COMECE-AQUI.md             |   13 +-
+ coleta/comum-concacaf/documentacao/README.md     |   26 +-
+ coleta/comum-concacaf/documentacao/can-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/crc-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/cuw-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/gua-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/hai-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/hon-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/jam-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/mex-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/pan-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/slv-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/sur-1.md      |    2 +-
+ coleta/comum-concacaf/documentacao/tri-1.md      |  136 +--
+ coleta/comum-concacaf/documentacao/usa-1.md      |    2 +-
+ coleta/tri-1/clubes_tri.py                       |   26 +-
+ coleta/tri-1/edicoes.py                          |   13 +-
+ coleta/tri-1/explicacoes.py                      |   67 ++
+ coleta/tri-1/importar.py                         |   41 +-
+ data/coleta/tri-1/pacote/classificacao_final.csv |  214 +++--
+ data/coleta/tri-1/pacote/clubes.csv              |   23 +-
+ data/coleta/tri-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/tri-1/pacote/edicoes.csv             |  116 +--
+ data/coleta/tri-1/wiki/lista_campeoes.wikitext   | 1075 ++++++++++++++++++++++
+ docs/coleta/pedidos-concacaf.md                  |   29 +
+ 25 files changed, 1544 insertions(+), 263 deletions(-)
+=== 95bc8581 2026-12-09 CONCACAF: revisão de 03/12, blocos "Antes da próxima coleta" e "Errado no ar"
+- leitor comum: ano da data pela temporada, datas do título do mata-mata e do fim da linha, linhas de tabela com números colados ao nome
+- classificacao_comum.py: ordem pela D-02, edição sem campeão sem vice (D-31), repescagem não é rebaixamento, posição da página nas incompletas
+- conferir_pacote.py no testar_carga (nenhum clube da fase de liga fora da classificação)
+- baixar_ogol.py e nomes_ogol.py: nomes do ogol no clubes.csv para os escudos (CL4-035)
+- correções urgentes de GUA, CRC, SLV (D-43), USA, MEX, CAN, TRI, CUW, JAM e SUR; Haiti 2025/26 Clôture (D-30)
+- 13 pacotes reimportados; varreduras do revisor 2707 -> 860; ids em docs/coleta/pedidos-concacaf.md
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/can-1/importar.py                         |   19 +-
+ coleta/can-1/ler_rsssf.py                        |    7 +-
+ coleta/comum-concacaf/COMECE-AQUI.md             |   60 +-
+ coleta/comum-concacaf/baixar_ogol.py             |   78 +
+ coleta/comum-concacaf/classificacao_comum.py     |  237 ++
+ coleta/comum-concacaf/conferir_pacote.py         |  110 +
+ coleta/comum-concacaf/documentacao/README.md     |   26 +-
+ coleta/comum-concacaf/documentacao/can-1.md      |   23 +-
+ coleta/comum-concacaf/documentacao/crc-1.md      |   47 +-
+ coleta/comum-concacaf/documentacao/cuw-1.md      |   38 +-
+ coleta/comum-concacaf/documentacao/gua-1.md      |  113 +-
+ coleta/comum-concacaf/documentacao/hai-1.md      |   46 +-
+ coleta/comum-concacaf/documentacao/hon-1.md      |   23 +-
+ coleta/comum-concacaf/documentacao/jam-1.md      |   61 +-
+ coleta/comum-concacaf/documentacao/mex-1.md      |   39 +-
+ coleta/comum-concacaf/documentacao/pan-1.md      |   41 +-
+ coleta/comum-concacaf/documentacao/slv-1.md      |   44 +-
+ coleta/comum-concacaf/documentacao/sur-1.md      |   38 +-
+ coleta/comum-concacaf/documentacao/tri-1.md      |   76 +-
+ coleta/comum-concacaf/documentacao/usa-1.md      |   55 +-
+ coleta/comum-concacaf/nomes_ogol.py              |   96 +
+ coleta/comum-concacaf/rsssf_concacaf.py          |  244 +-
+ coleta/comum-concacaf/testar_carga.py            |   14 +-
+ coleta/crc-1/edicoes.py                          |    2 +-
+ coleta/crc-1/explicacoes.py                      |    8 +
+ coleta/crc-1/importar.py                         |   19 +-
+ coleta/crc-1/ler_rsssf.py                        |    7 +-
+ coleta/cuw-1/importar.py                         |   27 +-
+ coleta/cuw-1/ler_rsssf.py                        |    7 +-
+ coleta/gua-1/clubes_gua.py                       |    3 +-
+ coleta/gua-1/explicacoes.py                      |   20 +
+ coleta/gua-1/importar.py                         |   19 +-
+ coleta/gua-1/ler_rsssf.py                        |   11 +-
+ coleta/hai-1/edicoes.py                          |   14 +-
+ coleta/hai-1/importar.py                         |   27 +-
+ coleta/hai-1/ler_rsssf.py                        |   13 +-
+ coleta/hon-1/edicoes.py                          |    4 +-
+ coleta/hon-1/importar.py                         |   16 +-
+ coleta/hon-1/ler_rsssf.py                        |    7 +-
+ coleta/jam-1/edicoes.py                          |    8 +-
+ coleta/jam-1/explicacoes.py                      |    6 +-
+ coleta/jam-1/importar.py                         |   27 +-
+ coleta/jam-1/ler_rsssf.py                        |    7 +-
+ coleta/mex-1/edicoes.py                          |    6 +-
+ coleta/mex-1/importar.py                         |   16 +-
+ coleta/pan-1/clubes_pan.py                       |    4 +-
+ coleta/pan-1/edicoes.py                          |    2 +-
+ coleta/pan-1/importar.py                         |   19 +-
+ coleta/pan-1/ler_rsssf.py                        |    7 +-
+ coleta/slv-1/clubes_slv.py                       |    5 +-
+ coleta/slv-1/edicoes.py                          |    6 +
+ coleta/slv-1/explicacoes.py                      |    7 +
+ coleta/slv-1/importar.py                         |   19 +-
+ coleta/slv-1/ler_rsssf.py                        |    7 +-
+ coleta/sur-1/edicoes.py                          |    2 +-
+ coleta/sur-1/importar.py                         |   19 +-
+ coleta/sur-1/ler_rsssf.py                        |    7 +-
+ coleta/tri-1/clubes_tri.py                       |    2 +-
+ coleta/tri-1/edicoes.py                          |    6 +-
+ coleta/tri-1/explicacoes.py                      |    3 +
+ coleta/tri-1/importar.py                         |   27 +-
+ coleta/tri-1/ler_rsssf.py                        |    7 +-
+ coleta/usa-1/explicacoes.py                      |    7 +-
+ coleta/usa-1/importar.py                         |   19 +-
+ coleta/usa-1/ler_rsssf.py                        |    9 +-
+ data/coleta/can-1/pacote/classificacao_final.csv |  104 +-
+ data/coleta/can-1/pacote/clubes.csv              |   20 +-
+ data/coleta/can-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/can-1/pacote/partidas.csv            |   54 +-
+ data/coleta/can-1/pacote/tabelas_publicadas.csv  |  173 +-
+ data/coleta/crc-1/pacote/artilheiros.csv         |    1 +
+ data/coleta/crc-1/pacote/classificacao_final.csv |  529 ++-
+ data/coleta/crc-1/pacote/clubes.csv              |   13 +-
+ data/coleta/crc-1/pacote/conferencia.csv         |   22 +-
+ data/coleta/crc-1/pacote/edicoes.csv             |    6 +-
+ data/coleta/crc-1/pacote/fases.csv               |    1 -
+ data/coleta/crc-1/pacote/gols.csv                |   48 +-
+ data/coleta/crc-1/pacote/partidas.csv            | 1234 ++++---
+ data/coleta/crc-1/pacote/tabelas_publicadas.csv  | 2498 +++++++------
+ data/coleta/cuw-1/pacote/classificacao_final.csv |  352 +-
+ data/coleta/cuw-1/pacote/clubes.csv              |   26 +-
+ data/coleta/cuw-1/pacote/conferencia.csv         |   14 +-
+ data/coleta/cuw-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/cuw-1/pacote/partidas.csv            | 2000 +++++------
+ data/coleta/cuw-1/pacote/tabelas_publicadas.csv  | 1311 +++----
+ data/coleta/gua-1/pacote/classificacao_final.csv |  877 ++---
+ data/coleta/gua-1/pacote/clubes.csv              |    5 +-
+ data/coleta/gua-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/gua-1/pacote/edicoes.csv             |   72 +-
+ data/coleta/gua-1/pacote/fases.csv               |    2 +-
+ data/coleta/gua-1/pacote/gols.csv                |   13 +
+ data/coleta/gua-1/pacote/partidas.csv            | 1292 +++----
+ data/coleta/gua-1/pacote/tabelas_publicadas.csv  | 2769 +++++++--------
+ data/coleta/hai-1/pacote/classificacao_final.csv |  264 +-
+ data/coleta/hai-1/pacote/clubes.csv              |   30 +-
+ data/coleta/hai-1/pacote/conferencia.csv         |    1 +
+ data/coleta/hai-1/pacote/edicoes.csv             |    1 +
+ data/coleta/hai-1/pacote/partidas.csv            |  686 ++--
+ data/coleta/hai-1/pacote/tabelas_publicadas.csv  | 1338 +++----
+ data/coleta/hon-1/pacote/classificacao_final.csv |  608 ++--
+ data/coleta/hon-1/pacote/conferencia.csv         |   10 +-
+ data/coleta/hon-1/pacote/gols.csv                |   28 +-
+ data/coleta/hon-1/pacote/partidas.csv            | 1056 +++---
+ data/coleta/hon-1/pacote/tabelas_publicadas.csv  | 1984 +++++------
+ data/coleta/jam-1/pacote/artilheiros.csv         |    1 +
+ data/coleta/jam-1/pacote/classificacao_final.csv |  390 +--
+ data/coleta/jam-1/pacote/clubes.csv              |   75 +-
+ data/coleta/jam-1/pacote/conferencia.csv         |    8 +-
+ data/coleta/jam-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/jam-1/pacote/fases.csv               |    5 +-
+ data/coleta/jam-1/pacote/gols.csv                |    4 +
+ data/coleta/jam-1/pacote/partidas.csv            | 1612 +++++----
+ data/coleta/jam-1/pacote/tabelas_publicadas.csv  |  901 ++---
+ data/coleta/mex-1/pacote/cartoes.csv             |  214 +-
+ data/coleta/mex-1/pacote/classificacao_final.csv |  614 ++--
+ data/coleta/mex-1/pacote/conferencia.csv         |    6 +-
+ data/coleta/mex-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/mex-1/pacote/fases.csv               |    9 +-
+ data/coleta/mex-1/pacote/gols.csv                |  158 +-
+ data/coleta/mex-1/pacote/partidas.csv            | 4062 +++++++++++-----------
+ data/coleta/mex-1/pacote/tabelas_publicadas.csv  |   18 +-
+ data/coleta/pan-1/pacote/classificacao_final.csv |  565 +--
+ data/coleta/pan-1/pacote/clubes.csv              |   39 +-
+ data/coleta/pan-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/pan-1/pacote/edicoes.csv             |    6 +-
+ data/coleta/pan-1/pacote/gols.csv                |    1 -
+ data/coleta/pan-1/pacote/partidas.csv            |  577 ++-
+ data/coleta/pan-1/pacote/tabelas_publicadas.csv  | 1164 ++++---
+ data/coleta/slv-1/pacote/classificacao_final.csv |  680 ++--
+ data/coleta/slv-1/pacote/clubes.csv              |    1 +
+ data/coleta/slv-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/slv-1/pacote/edicoes.csv             |    6 +-
+ data/coleta/slv-1/pacote/gols.csv                |   11 +-
+ data/coleta/slv-1/pacote/partidas.csv            |  874 ++---
+ data/coleta/slv-1/pacote/tabelas_publicadas.csv  | 2386 ++++++-------
+ data/coleta/sur-1/pacote/classificacao_final.csv |  147 +-
+ data/coleta/sur-1/pacote/clubes.csv              |   56 +-
+ data/coleta/sur-1/pacote/conferencia.csv         |    6 +-
+ data/coleta/sur-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/sur-1/pacote/fases.csv               |    5 +-
+ data/coleta/sur-1/pacote/gols.csv                |    2 +-
+ data/coleta/sur-1/pacote/partidas.csv            | 1926 +++++-----
+ data/coleta/sur-1/pacote/tabelas_publicadas.csv  | 1160 +++---
+ data/coleta/tri-1/pacote/classificacao_final.csv |  165 +-
+ data/coleta/tri-1/pacote/clubes.csv              |   43 +-
+ data/coleta/tri-1/pacote/conferencia.csv         |   16 +-
+ data/coleta/tri-1/pacote/edicoes.csv             |   18 +-
+ data/coleta/tri-1/pacote/fases.csv               |    3 +-
+ data/coleta/tri-1/pacote/partidas.csv            | 2381 +++++++------
+ data/coleta/tri-1/pacote/tabelas_publicadas.csv  |  662 ++--
+ data/coleta/usa-1/pacote/artilheiros.csv         |   10 +-
+ data/coleta/usa-1/pacote/cartoes.csv             |  153 +
+ data/coleta/usa-1/pacote/classificacao_final.csv |  705 ++--
+ data/coleta/usa-1/pacote/clubes.csv              |    1 +
+ data/coleta/usa-1/pacote/conferencia.csv         |   26 +-
+ data/coleta/usa-1/pacote/edicoes.csv             |   12 +-
+ data/coleta/usa-1/pacote/gols.csv                |  112 +-
+ data/coleta/usa-1/pacote/partidas.csv            |  480 +--
+ data/coleta/usa-1/pacote/tabelas_publicadas.csv  |  951 ++---
+ docs/coleta/pedidos-concacaf.md                  |   88 +
+ 160 files changed, 23435 insertions(+), 21541 deletions(-)
+=== af7cf25f 2026-12-09 Revisão África (03/12): blocos "Antes da próxima coleta" e "Errado no ar"
+Regras comuns nas 13 ligas: ano da data pela janela da temporada, data com
+texto e rótulo, autores sem lixo, campeão conferido com a lista da
+Wikipédia (o importar para com campeão não reconhecido), vice da tabela
+publicada, clube com número na tabela. Errado no ar: Marrocos 1972/73 e
+1973/74, Argélia 1999/00 e 2019/20, Gana 1969 e 1970, Nigéria 1985, 1995
+e 1998, Egito 1977/78 e 1993/94. Registro dos ids em
+docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/autores.py                          |   45 +-
+ coleta/alg-1/explicacoes.py                      |    8 +
+ coleta/alg-1/importar.py                         |   29 +
+ coleta/alg-1/ler_rsssf.py                        |   32 +-
+ coleta/ang-1/autores.py                          |   45 +-
+ coleta/ang-1/importar.py                         |   22 +
+ coleta/ang-1/ler_rsssf.py                        |   40 +-
+ coleta/ang-1/wiki_tabelas.py                     |   21 +-
+ coleta/cmr-1/autores.py                          |   45 +-
+ coleta/cmr-1/importar.py                         |   22 +
+ coleta/cmr-1/ler_rsssf.py                        |   36 +-
+ coleta/cmr-1/wiki_tabelas.py                     |   21 +-
+ coleta/cod-1/autores.py                          |   45 +-
+ coleta/cod-1/explicacoes.py                      |    4 +
+ coleta/cod-1/importar.py                         |   22 +
+ coleta/cod-1/ler_rsssf.py                        |   36 +-
+ coleta/cod-1/wiki_tabelas.py                     |   21 +-
+ coleta/comum-africa/COMECE-AQUI.md               |   29 +-
+ coleta/comum-africa/documentacao/README.md       |   26 +-
+ coleta/comum-africa/documentacao/alg-1.md        |   17 +-
+ coleta/comum-africa/documentacao/ang-1.md        |   18 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |   12 +-
+ coleta/comum-africa/documentacao/cod-1.md        |   28 +-
+ coleta/comum-africa/documentacao/egy-1.md        |   21 +-
+ coleta/comum-africa/documentacao/gha-1.md        |   14 +-
+ coleta/comum-africa/documentacao/mar-1.md        |   42 +-
+ coleta/comum-africa/documentacao/mli-1.md        |   12 +-
+ coleta/comum-africa/documentacao/nga-1.md        |   50 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |   16 +-
+ coleta/comum-africa/documentacao/sdn-1.md        |   13 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   28 +-
+ coleta/comum-africa/documentacao/tun-1.md        |   13 +-
+ coleta/comum-africa/rsssf_africa.py              |  146 +-
+ coleta/comum-africa/wikipedia.py                 |  125 +
+ coleta/egy-1/autores.py                          |   45 +-
+ coleta/egy-1/clubes_egy.py                       |    4 +-
+ coleta/egy-1/explicacoes.py                      |    7 +-
+ coleta/egy-1/importar.py                         |   12 +
+ coleta/egy-1/ler_rsssf.py                        |   21 +
+ coleta/gha-1/autores.py                          |   45 +-
+ coleta/gha-1/clubes_gha.py                       |    2 +-
+ coleta/gha-1/importar.py                         |   29 +-
+ coleta/gha-1/ler_rsssf.py                        |   38 +-
+ coleta/gha-1/wiki_tabelas.py                     |   21 +-
+ coleta/mar-1/autores.py                          |   45 +-
+ coleta/mar-1/clubes_mar.py                       |    8 +-
+ coleta/mar-1/edicoes.py                          |    5 +
+ coleta/mar-1/explicacoes.py                      |    3 +
+ coleta/mar-1/importar.py                         |   45 +-
+ coleta/mar-1/ler_rsssf.py                        |   18 +
+ coleta/mar-1/wiki_tabelas.py                     |   19 +
+ coleta/mli-1/autores.py                          |   45 +-
+ coleta/mli-1/importar.py                         |   22 +
+ coleta/mli-1/ler_rsssf.py                        |   36 +-
+ coleta/mli-1/wiki_tabelas.py                     |   21 +-
+ coleta/nga-1/autores.py                          |   45 +-
+ coleta/nga-1/clubes_nga.py                       |    6 +-
+ coleta/nga-1/edicoes.py                          |    2 +-
+ coleta/nga-1/explicacoes.py                      |    8 +
+ coleta/nga-1/importar.py                         |   26 +-
+ coleta/nga-1/ler_rsssf.py                        |   38 +-
+ coleta/nga-1/wiki_tabelas.py                     |   21 +-
+ coleta/rsa-1/autores.py                          |   45 +-
+ coleta/rsa-1/importar.py                         |   22 +
+ coleta/rsa-1/ler_rsssf.py                        |   45 +-
+ coleta/rsa-1/wiki_tabelas.py                     |   21 +-
+ coleta/sdn-1/autores.py                          |   45 +-
+ coleta/sdn-1/clubes_sdn.py                       |    4 +-
+ coleta/sdn-1/importar.py                         |   22 +
+ coleta/sdn-1/ler_rsssf.py                        |   40 +-
+ coleta/sdn-1/wiki_tabelas.py                     |   21 +-
+ coleta/tan-1/autores.py                          |   45 +-
+ coleta/tan-1/explicacoes.py                      |   13 +
+ coleta/tan-1/importar.py                         |   22 +
+ coleta/tan-1/ler_rsssf.py                        |   36 +-
+ coleta/tan-1/wiki_tabelas.py                     |   21 +-
+ coleta/tun-1/autores.py                          |   45 +-
+ coleta/tun-1/importar.py                         |   22 +
+ coleta/tun-1/ler_rsssf.py                        |   18 +
+ data/coleta/alg-1/pacote/classificacao_final.csv |    8 +-
+ data/coleta/alg-1/pacote/conferencia.csv         |   14 +-
+ data/coleta/alg-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/alg-1/pacote/gols.csv                |  223 +-
+ data/coleta/alg-1/pacote/partidas.csv            |  178 +-
+ data/coleta/ang-1/pacote/conferencia.csv         |   94 +-
+ data/coleta/ang-1/pacote/gols.csv                |   22 +-
+ data/coleta/ang-1/pacote/partidas.csv            |  260 +-
+ data/coleta/cmr-1/pacote/conferencia.csv         |  132 +-
+ data/coleta/cmr-1/pacote/gols.csv                |    2 -
+ data/coleta/cmr-1/pacote/partidas.csv            |  110 +-
+ data/coleta/cod-1/pacote/conferencia.csv         |  120 +-
+ data/coleta/cod-1/pacote/gols.csv                |   82 +-
+ data/coleta/cod-1/pacote/partidas.csv            |  506 +-
+ data/coleta/egy-1/pacote/classificacao_final.csv |   19 +-
+ data/coleta/egy-1/pacote/clubes.csv              |   10 +-
+ data/coleta/egy-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/egy-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/egy-1/pacote/gols.csv                |   98 +-
+ data/coleta/egy-1/pacote/partidas.csv            | 6058 +++++++++++-----------
+ data/coleta/egy-1/pacote/tabelas_publicadas.csv  |   12 +-
+ data/coleta/gha-1/pacote/classificacao_final.csv |   56 +-
+ data/coleta/gha-1/pacote/conferencia.csv         |  126 +-
+ data/coleta/gha-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/gha-1/pacote/gols.csv                |   20 +-
+ data/coleta/gha-1/pacote/partidas.csv            |   54 +-
+ data/coleta/mar-1/pacote/classificacao_final.csv |   30 +-
+ data/coleta/mar-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/mar-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/mar-1/pacote/gols.csv                |    5 -
+ data/coleta/mar-1/pacote/partidas.csv            | 4458 ++++++++--------
+ data/coleta/mar-1/wikipedia/fr_1973-74.txt       |  106 +
+ data/coleta/mli-1/pacote/conferencia.csv         |  108 +-
+ data/coleta/mli-1/pacote/gols.csv                |   17 +-
+ data/coleta/mli-1/pacote/partidas.csv            |  214 +-
+ data/coleta/nga-1/pacote/classificacao_final.csv |   36 +-
+ data/coleta/nga-1/pacote/clubes.csv              |    4 +-
+ data/coleta/nga-1/pacote/conferencia.csv         |  106 +-
+ data/coleta/nga-1/pacote/edicoes.csv             |    6 +-
+ data/coleta/nga-1/pacote/partidas.csv            |   95 +-
+ data/coleta/nga-1/pacote/tabelas_publicadas.csv  |   31 +-
+ data/coleta/rsa-1/pacote/conferencia.csv         |   64 +-
+ data/coleta/rsa-1/pacote/gols.csv                |   61 +-
+ data/coleta/rsa-1/pacote/partidas.csv            |  186 +-
+ data/coleta/sdn-1/pacote/conferencia.csv         |  114 +-
+ data/coleta/sdn-1/pacote/partidas.csv            |  164 +-
+ data/coleta/tan-1/pacote/conferencia.csv         |  124 +-
+ data/coleta/tan-1/pacote/gols.csv                |  137 +-
+ data/coleta/tan-1/pacote/partidas.csv            |  194 +-
+ data/coleta/tun-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/tun-1/pacote/gols.csv                |   63 +-
+ data/coleta/tun-1/pacote/partidas.csv            | 2702 +++++-----
+ docs/coleta/pedidos-africa.md                    |   45 +
+ 132 files changed, 10489 insertions(+), 9035 deletions(-)

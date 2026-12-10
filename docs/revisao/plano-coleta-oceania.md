@@ -1,5 +1,11 @@
 # Plano de correção — coleta Oceania
 
+> **Reconferência de 10/12/2026:** este plano foi reconferido no pacote. O que falta, em ordem (regressões e
+> código comum antes de voltar a coletar), está em `docs/revisao/recado-rc5-2026-12-10.md`, seção "Agente Oceania".
+> Achados novos: RC5-xxx (e PAR2/HUN1 nas coletas América do Sul e Europa). A nota de cada id está no fim de
+> `o_que_a_fonte_diz` do `achados.csv` ("RECONF 10/12: ..."). Ids que esta lista dá como abertos podem já estar
+> corrigidos: vale a coluna `situacao` do `achados.csv`.
+
 Para: agente de coleta Oceania (OFC). Revisão de 03/12/2026 (4ª rodada, grupo OCE).
 Competições: Nova Zelândia (`nzl-1`), Taiti (`tah-1`), Nova Caledônia (`ncl-1`), Fiji (`fij-1`), Papua-Nova Guiné
 (`png-1`), Ilhas Salomão (`sol-1`), Vanuatu (`van-1`), Ilhas Cook (`cok-1`) e Samoa (`sam-1`).

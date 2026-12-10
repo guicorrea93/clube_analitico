@@ -1,0 +1,156 @@
+######## alg-1: edições 64 -> 64; jogos 15210 -> 15226; clubes 81 -> 81
+  1962/63: sem_data: 11 -> 9; sem_rodada: 0 -> 5
+  1963/64: sem_data: 4 -> 7; fora_janela: 7 -> 0
+  1965/66: sem_data: 0 -> 16
+  1967/68: pts_fora_ordem: 1 -> 0
+  1974/75: jogos: 232 -> 240; gols: 556 -> 586; sem_data: 0 -> 8; formato mudou
+  1975/76: jogos: 232 -> 240; gols: 677 -> 693; sem_data: 0 -> 8; formato mudou
+  1981/82: pts_fora_ordem: 1 -> 0
+  1987/88: autores: 3 -> 0
+  1988/89: autores: 1 -> 0
+  1997/98: autores: 182 -> 180
+  1998/99: autores: 659 -> 654
+  1999/00: vice: 'MC Oran' -> 'MO Constantine'; pos3: 'MO Constantine' -> 'MC Oran'
+  2002/03: autores: 439 -> 431
+  2004/05: autores: 525 -> 524
+  2005/06: autores: 510 -> 503
+  2008/09: sem_rodada: 0 -> 1
+  2010/11: fora_janela: 1 -> 0
+  2019/20: vice: 'ES Sétif' -> 'MC Alger'; pos3: 'MC Alger' -> 'ES Sétif'
+  edições com mudança, por campo: {'sem_data': 5, 'sem_rodada': 2, 'fora_janela': 2, 'pts_fora_ordem': 2, 'jogos': 2, 'gols': 2, 'formato': 2, 'autores': 7, 'vice': 2, 'pos3': 2}
+  clubes sumidos: []
+  clubes novos: []
+  classificações com ordem/clubes diferentes: 4
+    1967/68: 12 -> 12 linhas; 1ºs antes ['ES Sétif', 'MC Oran', 'CR Belouizdad', 'NA Hussein Dey'] / agora ['ES Sétif', 'MC Oran', 'CR Belouizdad', 'NA Hussein Dey']; sumiram []; entraram []
+    1981/82: 16 -> 16 linhas; 1ºs antes ['JS Kabylie', 'NA Hussein Dey', 'ES Sétif', 'MC Oran'] / agora ['JS Kabylie', 'NA Hussein Dey', 'ES Sétif', 'MC Oran']; sumiram []; entraram []
+    1999/00: 12 -> 12 linhas; 1ºs antes ['CR Belouizdad', 'MC Oran', 'MO Constantine', 'WA Tlemcen'] / agora ['CR Belouizdad', 'MO Constantine', 'MC Oran', 'WA Tlemcen']; sumiram []; entraram []
+    2019/20: 16 -> 16 linhas; 1ºs antes ['CR Belouizdad', 'ES Sétif', 'MC Alger', 'JS Kabylie'] / agora ['CR Belouizdad', 'MC Alger', 'ES Sétif', 'JS Kabylie']; sumiram []; entraram []
+  pares com nº de jogos diferente: 16; com mando trocado: 0; com placar diferente: 0; com data diferente: 147
+    nº jogos do par 1974/75 ['CR Belouizdad', 'USM Sétif']: 1 -> 2
+    nº jogos do par 1974/75 ['ES Sétif', 'MO Constantine']: 1 -> 2
+    nº jogos do par 1974/75 ['Hamra Annaba', 'NA Hussein Dey']: 1 -> 2
+    nº jogos do par 1974/75 ['JS Kabylie', 'WA Boufarik']: 1 -> 2
+    nº jogos do par 1974/75 ['MC Alger', 'USM Bel-Abbès']: 1 -> 2
+    nº jogos do par 1974/75 ['MC Oran', 'USM Alger']: 1 -> 2
+    nº jogos do par 1974/75 ['MC Saïda', 'USM Blida']: 1 -> 2
+    nº jogos do par 1974/75 ['RC Kouba', 'USM Khenchela']: 1 -> 2
+    nº jogos do par 1975/76 ['ASM Oran', 'JS Kabylie']: 1 -> 2
+    nº jogos do par 1975/76 ['CA Batna', 'Hamra Annaba']: 1 -> 2
+    nº jogos do par 1975/76 ['CR Belouizdad', 'RC Kouba']: 1 -> 2
+    nº jogos do par 1975/76 ['ES Sétif', 'MC Alger']: 1 -> 2
+    nº jogos do par 1975/76 ['MC Oran', 'USM Bel-Abbès']: 1 -> 2
+    nº jogos do par 1975/76 ['MO Constantine', 'USM Khenchela']: 1 -> 2
+    nº jogos do par 1975/76 ['NA Hussein Dey', 'USM El Harrach']: 1 -> 2
+    nº jogos do par 1975/76 ['USM Alger', 'WA Boufarik']: 1 -> 2
+  pares com data que existia e sumiu: 23
+    ('1963/64', ['ASO Chlef', 'OM Saint-Eugène'], ['1963-11-31', '1963-12-22'], ['', '1963-12-22'], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1963/64', ['ASPTT Alger', 'USM El Harrach'], ['1963-11-31'], [''], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1963/64', ['JS El Biar', 'MC Alger'], ['1963-11-31', '1964-04-19'], ['', '1964-04-19'], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1963/64', ['JS Kabylie', 'USM Alger'], ['1963-11-31', '1964-04-19'], ['', '1964-04-19'], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1963/64', ['NA Hussein Dey', 'Stade Guyotville'], ['1963-11-31'], [''], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1963/64', ['OM Saint-Eugène', 'WA Boufarik'], ['1963-11-31'], [''], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1963/64', ['RC Arbaâ', 'USM Blida'], ['1963-11-31'], [''], ['a página da RSSSF dá a data 31/11/1963, que não existe'])
+    ('1965/66', ['ASM Oran', 'MC Saïda'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['ASM Oran', 'USM Blida'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['CR Belouizdad', 'MO Constantine'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['CR Belouizdad', 'USM Sétif'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['ES Guelma', 'Hamra Annaba'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['ES Guelma', 'SCM Oran'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['ES Mostaganem', 'ES Sétif'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['ES Mostaganem', 'Hamra Annaba'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['ES Sétif', 'MC Oran'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['JSM Skikda', 'MC Oran'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['JSM Skikda', 'NA Hussein Dey'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['MC Saïda', 'RC Kouba'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['MO Constantine', 'SCM Oran'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['MSP Batna', 'USM Blida'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['MSP Batna', 'USM Sétif'], ['1965-10-03', '1966-03-27'], ['', '1966-03-27'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+    ('1965/66', ['NA Hussein Dey', 'RC Kouba'], ['1965-10-03', '1966-03-13'], ['', '1966-03-13'], ['a página da RSSSF dá 03/10/1965, a mesma data da 3ª rodada (erro de digitação)'])
+  -- varreduras no pacote atual (alg-1)
+    jogo repetido: ('1963/64', '1963-10-13', 'MC Oran', 'USM Bel-Abbès') x2
+    2 jogos no mesmo dia: 1963-05-26 MC Alger: MC Alger 4-0 OM Saint-Eugène (Primeira fase  r3; ) | USM Alger 2-1 MC Alger (Primeira fase  r5; )
+    2 jogos no mesmo dia: 1963-05-26 OM Saint-Eugène: MC Alger 4-0 OM Saint-Eugène (Primeira fase  r3; ) | NA Hussein Dey 6-3 OM Saint-Eugène (Primeira fase  r5; )
+    2 jogos no mesmo dia: 1963-05-26 USM Alger: USM Alger 3-2 ASO Chlef (Primeira fase  r3; ) | USM Alger 2-1 MC Alger (Primeira fase  r5; )
+    2 jogos no mesmo dia: 1963-10-13 MC Oran: MC Oran 1-1 USM Bel-Abbès (Primeira fase  r6; ) | MC Oran 4-2 USM Bel-Abbès (Primeira fase  r6; )
+    2 jogos no mesmo dia: 1963-10-13 USM Bel-Abbès: MC Oran 1-1 USM Bel-Abbès (Primeira fase  r6; ) | MC Oran 4-2 USM Bel-Abbès (Primeira fase  r6; )
+    2 jogos no mesmo dia: 1964-04-22 USM Bel-Abbès: CC Sig 2-2 USM Bel-Abbès (Primeira fase  r11; ) | USM Bel-Abbès 0-3 WA Tlemcen (Primeira fase  r25; awd)
+    2 jogos no mesmo dia: 1964-05-17 OM Arzew: USM Bel-Abbès 2-0 OM Arzew (Primeira fase  r7; ) | OM Arzew 3-0 CR Témouchent (Primeira fase  r29; awd)
+    2 jogos no mesmo dia: 1964-05-17 USM Bel-Abbès: USM Bel-Abbès 2-0 OM Arzew (Primeira fase  r7; ) | USM Bel-Abbès 1-3 ES Mostaganem (Primeira fase  r29; )
+    2 jogos no mesmo dia: 1966-10-16 Hamra Annaba: Hamra Annaba 3-2 RC Kouba (Fase única  r4; ) | NA Hussein Dey 0-0 Hamra Annaba (Fase única  r4; )
+    2 jogos no mesmo dia: 1966-10-16 RC Kouba: ASM Oran 4-1 RC Kouba (Fase única  r4; ) | Hamra Annaba 3-2 RC Kouba (Fase única  r4; )
+    2 jogos no mesmo dia: 1974-10-20 CR Belouizdad: CR Belouizdad 1-1 MC Oran (Fase única  r8; ) | CR Belouizdad 6-1 USM Khenchela (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 ES Sétif: ES Sétif 0-0 NA Hussein Dey (Fase única  r8; ) | JS Kabylie 0-0 ES Sétif (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 Hamra Annaba: USM Bel-Abbès 2-2 Hamra Annaba (Fase única  r8; ) | USM Alger 0-0 Hamra Annaba (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 JS Kabylie: JS Kabylie 1-0 MC Saïda (Fase única  r8; ) | JS Kabylie 0-0 ES Sétif (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 MC Alger: USM Khenchela 0-1 MC Alger (Fase única  r8; ) | MC Alger 1-1 NA Hussein Dey (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 MC Oran: CR Belouizdad 1-1 MC Oran (Fase única  r8; ) | MC Saïda 1-1 MC Oran (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 MC Saïda: JS Kabylie 1-0 MC Saïda (Fase única  r8; ) | MC Saïda 1-1 MC Oran (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 MO Constantine: MO Constantine 5-1 USM Sétif (Fase única  r8; ) | WA Boufarik 2-1 MO Constantine (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 NA Hussein Dey: ES Sétif 0-0 NA Hussein Dey (Fase única  r8; ) | MC Alger 1-1 NA Hussein Dey (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 RC Kouba: RC Kouba 5-1 USM Blida (Fase única  r8; ) | USM Bel-Abbès 1-1 RC Kouba (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 USM Alger: WA Boufarik 2-0 USM Alger (Fase única  r8; ) | USM Alger 0-0 Hamra Annaba (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 USM Bel-Abbès: USM Bel-Abbès 2-2 Hamra Annaba (Fase única  r8; ) | USM Bel-Abbès 1-1 RC Kouba (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 USM Blida: RC Kouba 5-1 USM Blida (Fase única  r8; ) | USM Sétif 3-1 USM Blida (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 USM Khenchela: USM Khenchela 0-1 MC Alger (Fase única  r8; ) | CR Belouizdad 6-1 USM Khenchela (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 USM Sétif: MO Constantine 5-1 USM Sétif (Fase única  r8; ) | USM Sétif 3-1 USM Blida (Fase única  r13; )
+    2 jogos no mesmo dia: 1974-10-20 WA Boufarik: WA Boufarik 2-0 USM Alger (Fase única  r8; ) | WA Boufarik 2-1 MO Constantine (Fase única  r13; )
+    2 jogos no mesmo dia: 1979-02-02 MC Alger: NA Hussein Dey 1-2 MC Alger (Fase única  r10; ) | DNC Alger 0-1 MC Alger (Fase única  r18; )
+    2 jogos no mesmo dia: 1979-02-02 NA Hussein Dey: NA Hussein Dey 1-2 MC Alger (Fase única  r10; ) | NA Hussein Dey 2-2 USM El Harrach (Fase única  r18; )
+    2 jogos no mesmo dia: 1981-02-06 GC Mascara: RC Kouba 4-1 GC Mascara (Fase única  r18; ) | USM Bel-Abbès 3-0 GC Mascara (Fase única  r18; )
+    2 jogos no mesmo dia: 1981-02-13 GC Mascara: GC Mascara 2-2 ASM Oran (Fase única  r19; ) | GC Mascara 1-1 RC Kouba (Fase única  r19; )
+    2 jogos no mesmo dia: 1981-11-27 DNC Alger: ASM Oran 2-1 DNC Alger (Fase única  r13; ) | RC Kouba 0-0 DNC Alger (Fase única  r13; )
+    2 jogos no mesmo dia: 1983-11-25 GC Mascara: RC Kouba 1-2 GC Mascara (Fase única  r13; ) | CR Belouizdad 3-0 GC Mascara (Fase única  r13; )
+    2 jogos no mesmo dia: 1984-06-08 ASM Oran: ES Sétif 0-0 ASM Oran (Fase única  r30; ) | ASM Oran 1-1 ES Guelma (Fase única  r30; )
+    2 jogos no mesmo dia: 1987-11-16 ES Sétif: JS Kabylie 1-1 ES Sétif (Fase única  r1; ) | USM Aïn Beïda 2-0 ES Sétif (Fase única  r11; )
+    2 jogos no mesmo dia: 1987-11-16 JS Kabylie: JS Kabylie 1-1 ES Sétif (Fase única  r1; ) | JS Kabylie 2-0 JSM Skikda (Fase única  r11; )
+    2 jogos no mesmo dia: 1988-11-10 AS Aïn M'lila: JSM Tiaret 1-0 AS Aïn M'lila (Fase única  r6; ) | AS Aïn M'lila 1-1 MO Constantine (Fase única  r6; )
+    2 jogos no mesmo dia: 1990-10-01 JS Kabylie: JS Kabylie 1-0 MC Oran (Fase única  r4; ) | JS Kabylie 0-0 USM El Harrach (Fase única  r30; )
+    2 jogos no mesmo dia: 1990-10-01 MC Oran: JS Kabylie 1-0 MC Oran (Fase única  r4; ) | MC Oran 3-1 USM Bel-Abbès (Fase única  r30; )
+    2 jogos no mesmo dia: 1990-11-09 JS Kabylie: ASM Oran 2-0 JS Kabylie (Fase única  r9; ) | JS Kabylie 2-0 ES Sétif (Fase única  r10; )
+    2 jogos no mesmo dia: 1994-11-03 AS Aïn M'lila: AS Aïn M'lila 2-0 MC Alger (Fase única  r8; ) | AS Aïn M'lila 2-1 US Chaouia (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 ASO Chlef: JS Bordj Ménaïel 2-0 ASO Chlef (Fase única  r8; ) | ASO Chlef 0-0 CS Constantine (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 CA Batna: CA Batna 2-0 GC Mascara (Fase única  r8; ) | WA Tlemcen 4-1 CA Batna (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 CR Belouizdad: US Chaouia 2-0 CR Belouizdad (Fase única  r8; ) | CR Belouizdad 0-0 USM El Harrach (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 CS Constantine: NA Hussein Dey 3-0 CS Constantine (Fase única  r8; awd) | ASO Chlef 0-0 CS Constantine (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 GC Mascara: CA Batna 2-0 GC Mascara (Fase única  r8; ) | GC Mascara 0-0 JS Bordj Ménaïel (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 JS Bordj Ménaïel: JS Bordj Ménaïel 2-0 ASO Chlef (Fase única  r8; ) | GC Mascara 0-0 JS Bordj Ménaïel (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 JS Kabylie: USM Blida 0-0 JS Kabylie (Fase única  r8; ) | JS Kabylie 4-1 NA Hussein Dey (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 MC Alger: AS Aïn M'lila 2-0 MC Alger (Fase única  r8; ) | WA Boufarik 0-1 MC Alger (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 MC Oran: MC Oran 2-0 WA Tlemcen (Fase única  r8; ) | MC Oran 2-2 USM Blida (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 NA Hussein Dey: NA Hussein Dey 3-0 CS Constantine (Fase única  r8; awd) | JS Kabylie 4-1 NA Hussein Dey (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 US Chaouia: US Chaouia 2-0 CR Belouizdad (Fase única  r8; ) | AS Aïn M'lila 2-1 US Chaouia (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 USM Blida: USM Blida 0-0 JS Kabylie (Fase única  r8; ) | MC Oran 2-2 USM Blida (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 USM El Harrach: USM El Harrach 1-1 WA Boufarik (Fase única  r8; ) | CR Belouizdad 0-0 USM El Harrach (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 WA Boufarik: USM El Harrach 1-1 WA Boufarik (Fase única  r8; ) | WA Boufarik 0-1 MC Alger (Fase única  r11; )
+    2 jogos no mesmo dia: 1994-11-03 WA Tlemcen: MC Oran 2-0 WA Tlemcen (Fase única  r8; ) | WA Tlemcen 4-1 CA Batna (Fase única  r11; )
+    2 jogos no mesmo dia: 1995-06-08 US Chaouia: WA Boufarik 1-0 US Chaouia (Fase única  r27; ) | US Chaouia 1-1 USM Blida (Fase única  r27; )
+    2 jogos no mesmo dia: 1998-06-11 USM Blida: USM Blida - JS Kabylie (Primeira fase B r14; abd) | WA Boufarik 0-2 USM Blida (Desempate do rebaixamento  r14; )
+    2 jogos no mesmo dia: 1998-06-11 WA Boufarik: MC Alger 0-0 WA Boufarik (Primeira fase B r14; ) | WA Boufarik 0-2 USM Blida (Desempate do rebaixamento  r14; )
+    2 jogos no mesmo dia: 2000-06-12 CA Batna: CA Batna 3-1 MC Oran (Fase única  r21; ) | CA Batna 0-0 USM Alger (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 CR Belouizdad: CR Belouizdad 2-1 MC Alger (Fase única  r21; ) | ES Sétif 1-1 CR Belouizdad (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 ES Sétif: MO Constantine 3-0 ES Sétif (Fase única  r21; ) | ES Sétif 1-1 CR Belouizdad (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 JS Kabylie: JS Kabylie 1-0 JSM Béjaïa (Fase única  r21; ) | MC Alger 1-1 JS Kabylie (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 JSM Béjaïa: JS Kabylie 1-0 JSM Béjaïa (Fase única  r21; ) | JSM Béjaïa 2-2 USM Blida (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 MC Alger: CR Belouizdad 2-1 MC Alger (Fase única  r21; ) | MC Alger 1-1 JS Kabylie (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 MC Oran: CA Batna 3-1 MC Oran (Fase única  r21; ) | MC Oran 6-0 USM Annaba (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 MO Constantine: MO Constantine 3-0 ES Sétif (Fase única  r21; ) | WA Tlemcen 4-1 MO Constantine (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 USM Alger: USM Blida 2-1 USM Alger (Fase única  r21; ) | CA Batna 0-0 USM Alger (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 USM Annaba: USM Annaba 1-1 WA Tlemcen (Fase única  r21; ) | MC Oran 6-0 USM Annaba (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 USM Blida: USM Blida 2-1 USM Alger (Fase única  r21; ) | JSM Béjaïa 2-2 USM Blida (Fase única  r22; )
+    2 jogos no mesmo dia: 2000-06-12 WA Tlemcen: USM Annaba 1-1 WA Tlemcen (Fase única  r21; ) | WA Tlemcen 4-1 MO Constantine (Fase única  r22; )
+    2 jogos no mesmo dia: 2009-05-14 USM Blida: MC Alger 1-1 USM Blida (Fase única  r31; ) | USM Blida 1-0 RC Kouba (Fase única  r31; )
+    2 jogos no mesmo dia: 2015-08-15 ES Sétif: ES Sétif 1-1 MC Oran (Fase única  r1; ) | USM Alger 2-1 ES Sétif (Fase única  r2; )
+    2 jogos no mesmo dia: 2015-08-15 USM Alger: NA Hussein Dey 2-1 USM Alger (Fase única  r1; ) | USM Alger 2-1 ES Sétif (Fase única  r2; )
+    2 jogos no mesmo dia: 2025-10-29 ES Sétif: ES Mostaganem 1-0 ES Sétif (Fase única  r6; ) | ES Sétif 1-3 USM Alger (Fase única  r9; )
+    2 jogos no mesmo dia: 2025-10-29 USM Alger: USM Alger 1-1 MC El Bayadh (Fase única  r6; ) | ES Sétif 1-3 USM Alger (Fase única  r9; )
+    2 jogos no mesmo dia: 2025-12-20 JS Saoura: JS Saoura 3-2 ES Mostaganem (Fase única  r13; ) | JS Saoura 2-1 MC El Bayadh (Fase única  r14; )
+    total clube com 2 jogos no mesmo dia: 76
+    total data fora da janela: 0
+    nome estranho: 'RC Arbaâ'
+    pontos fora de ordem: 1997/98 10º MC Alger 16 < 11º CR Belouizdad 17 (RSSSF (alg98, linha 32))
+    pontos fora de ordem: 1998/99 8º CA Batna 42 < 9º MC Oran 43 (RSSSF (alg99, linha 47))
+    pontos fora de ordem: 1998/99 14º ES Mostaganem 36 < 15º AS Aïn M'lila 37 (RSSSF (alg99, linha 28))
+    pontos fora de ordem: 1998/99 16º JSM Tiaret 29 < 17º USM El Harrach 33 (RSSSF (alg99, linha 28))
+    pontos fora de ordem: 1998/99 18º GC Mascara 28 < 19º NA Hussein Dey 33 (RSSSF (alg99, linha 28))
+    pontos fora de ordem: 1998/99 20º RC Kouba 28 < 21º JSM Tébessa 33 (RSSSF (alg99, linha 28))
+    pontos fora de ordem: 1998/99 22º ASM Oran 28 < 23º US Chaouia 31 (RSSSF (alg99, linha 28))

@@ -1,0 +1,10 @@
+
+######## jpn-1: edições 60 -> 61; jogos 12190 -> 12390; clubes 40 -> 41
+  edição nova: 2026 {'campeao': 'Vissel Kobe', 'vice': 'Kashima Antlers', 'jogos': 200, 'cla': 20}
+  clubes sumidos: []
+  clubes novos: ['Mito Hollyhock']
+  pares com nº de jogos diferente: 100; com mando trocado: 0; com placar diferente: 0; com data diferente: 0
+  pares com data que existia e sumiu: 0
+  -- varreduras no pacote atual (jpn-1)
+    data fora da janela: 1993 1994-01-09 Kashima Antlers x Tokyo Verdy (Final)
+    data fora da janela: 1993 1994-01-16 Tokyo Verdy x Kashima Antlers (Final)

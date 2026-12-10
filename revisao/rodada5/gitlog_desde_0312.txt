@@ -1,0 +1,3583 @@
+=== fd24e348 2026-12-10 10:36:04 -0300 Coleta Ásia: correções da revisão de 03/12, bloco Coreia do Sul (KOR1-001, KOR1-002)
+- KOR1-001: artilheiros com o nome de jogo (Caboré, Dudu, Marcão, Júnior Negrão, Pablo Sabbag e Stefan Mugoša);
+  os dois Yagos separados pelo código do jogador
+- KOR1-002 (D-30 A): edição 2026, 228 jogos do portal oficial, FC Seoul campeão; clube novo Bucheon FC 1995;
+  a RSSSF ainda sem a página do ano (o leitor aceita a página ausente)
+- Fim do plano da revisão de 03/12 para a Ásia (abertos KSA1-007 e parte do IRN1-007)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-asia/COMECE-AQUI.md
+M	coleta/comum-asia/documentacao/README.md
+M	coleta/comum-asia/documentacao/jpn-1.md
+M	coleta/comum-asia/documentacao/kor-1.md
+M	coleta/kor-1/baixar_oficial.py
+M	coleta/kor-1/baixar_ogol.py
+M	coleta/kor-1/baixar_portal.py
+M	coleta/kor-1/baixar_rsssf.py
+M	coleta/kor-1/baixar_tabelas.py
+M	coleta/kor-1/clubes_kor.py
+M	coleta/kor-1/edicoes.py
+M	coleta/kor-1/importar.py
+M	coleta/kor-1/ler_rsssf.py
+M	coleta/kor-1/nomes_kor.py
+A	data/coleta/kor-1/oficial/tabela_2026.json
+A	data/coleta/kor-1/ogol/2026.json
+M	data/coleta/kor-1/pacote/artilheiros.csv
+M	data/coleta/kor-1/pacote/cartoes.csv
+M	data/coleta/kor-1/pacote/classificacao_final.csv
+M	data/coleta/kor-1/pacote/classificacao_rodada.csv
+M	data/coleta/kor-1/pacote/clubes.csv
+M	data/coleta/kor-1/pacote/conferencia.csv
+M	data/coleta/kor-1/pacote/edicoes.csv
+M	data/coleta/kor-1/pacote/fases.csv
+M	data/coleta/kor-1/pacote/gols.csv
+M	data/coleta/kor-1/pacote/partidas.csv
+M	data/coleta/kor-1/wikipedia/en_artilheiros.txt
+M	data/coleta/kor-1/wikipedia/en_campeoes.txt
+M	docs/coleta/kor-1.md
+M	docs/coleta/pedidos-asia.md
+=== fa64f1cd 2026-12-10 10:29:31 -0300 Revisão África (03/12): África do Sul
+- Regras comuns novas (13 ligas): rodada parada (página que para de numerar;
+  a rodada vai até o primeiro clube repetido) e clube excluído com os
+  resultados anulados no fim da classificação, com o motivo.
+- RSA1-007 (rodadas; rodada do ogol de 2005/06 não vale), RSA1-006 (Royal AM),
+  RSA1-005 (2008/09 Platinum Stars 2-1 Moroka Swallows), RSA1-002/003/004
+  (D-66 b: Highlands Park, Welkom Eagles, Fairway Stars, PUBS).
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/alg-1/importar.py
+M	coleta/ang-1/importar.py
+M	coleta/cmr-1/importar.py
+M	coleta/cod-1/importar.py
+M	coleta/comum-africa/COMECE-AQUI.md
+M	coleta/comum-africa/documentacao/README.md
+M	coleta/comum-africa/documentacao/alg-1.md
+M	coleta/comum-africa/documentacao/ang-1.md
+M	coleta/comum-africa/documentacao/cmr-1.md
+M	coleta/comum-africa/documentacao/cod-1.md
+M	coleta/comum-africa/documentacao/egy-1.md
+M	coleta/comum-africa/documentacao/gha-1.md
+M	coleta/comum-africa/documentacao/mar-1.md
+M	coleta/comum-africa/documentacao/mli-1.md
+M	coleta/comum-africa/documentacao/nga-1.md
+M	coleta/comum-africa/documentacao/rsa-1.md
+M	coleta/comum-africa/documentacao/sdn-1.md
+M	coleta/comum-africa/documentacao/tan-1.md
+M	coleta/comum-africa/documentacao/tun-1.md
+M	coleta/comum-africa/documentar.py
+M	coleta/comum-africa/rsssf_africa.py
+M	coleta/egy-1/importar.py
+M	coleta/gha-1/importar.py
+M	coleta/mar-1/importar.py
+M	coleta/mli-1/importar.py
+M	coleta/nga-1/importar.py
+M	coleta/rsa-1/clubes_rsa.py
+M	coleta/rsa-1/conferir.py
+M	coleta/rsa-1/explicacoes.py
+M	coleta/rsa-1/importar.py
+M	coleta/sdn-1/importar.py
+M	coleta/tan-1/importar.py
+M	coleta/tun-1/importar.py
+M	data/coleta/alg-1/pacote/partidas.csv
+M	data/coleta/ang-1/pacote/classificacao_final.csv
+M	data/coleta/ang-1/pacote/partidas.csv
+M	data/coleta/cmr-1/pacote/partidas.csv
+M	data/coleta/cod-1/pacote/partidas.csv
+M	data/coleta/mar-1/pacote/classificacao_final.csv
+M	data/coleta/mar-1/pacote/partidas.csv
+M	data/coleta/mli-1/pacote/classificacao_final.csv
+M	data/coleta/nga-1/pacote/classificacao_final.csv
+M	data/coleta/nga-1/pacote/partidas.csv
+M	data/coleta/rsa-1/pacote/classificacao_final.csv
+M	data/coleta/rsa-1/pacote/clubes.csv
+M	data/coleta/rsa-1/pacote/gols.csv
+M	data/coleta/rsa-1/pacote/partidas.csv
+M	data/coleta/rsa-1/pacote/tabelas_publicadas.csv
+M	data/coleta/tan-1/pacote/classificacao_final.csv
+M	data/coleta/tan-1/pacote/partidas.csv
+M	docs/coleta/pedidos-africa.md
+M	docs/coleta/rsa-1.md
+=== c2a177d9 2026-12-10 10:27:51 -0300 Coleta CONCACAF: correções da revisão de 03/12, bloco Costa Rica (CRC1-009, 010, 011, 013, 014, 015)
+- CRC1-010: 1971-1979 com a Aggregate Table (ordem publicada); 1992/93 com a First Stage (só pontos); Rohrmoser novo
+- CRC1-011: fase "Grande final" (8 edições); campeão e vice iguais
+- CRC1-013: nome oficial Invierno/Verano de 2007 a 2017 (D-03)
+- CRC1-009: casamento com a ESPN até 3 dias (ou 10 com o mesmo placar)
+- CRC1-014: minuto e "peb" fora do nome do autor
+- CRC1-015: calendários do ogol (cache) e nomes do ogol no clubes.csv
+- crc-1 carga OK; varreduras 836 -> 828
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-concacaf/COMECE-AQUI.md
+M	coleta/comum-concacaf/baixar_ogol.py
+M	coleta/comum-concacaf/classificacao_comum.py
+M	coleta/comum-concacaf/documentacao/README.md
+M	coleta/comum-concacaf/documentacao/crc-1.md
+M	coleta/comum-concacaf/documentacao/hai-1.md
+M	coleta/comum-concacaf/nomes_ogol.py
+M	coleta/crc-1/autores.py
+M	coleta/crc-1/clubes_crc.py
+M	coleta/crc-1/conferir.py
+M	coleta/crc-1/edicoes.py
+M	coleta/crc-1/importar.py
+M	coleta/crc-1/ler_rsssf.py
+M	coleta/crc-1/outras_fontes.py
+M	data/coleta/crc-1/pacote/classificacao_final.csv
+M	data/coleta/crc-1/pacote/clubes.csv
+M	data/coleta/crc-1/pacote/edicoes.csv
+M	data/coleta/crc-1/pacote/fases.csv
+M	data/coleta/crc-1/pacote/gols.csv
+M	data/coleta/crc-1/pacote/partidas.csv
+M	data/coleta/crc-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/crc-1.md
+M	docs/coleta/pedidos-concacaf.md
+=== 6032dd76 2026-12-10 10:06:22 -0300 Coleta CONCACAF: correções da revisão de 03/12, bloco Haiti (HAI1-004, HAI1-005)
+- HAI1-004 (D-42 A): 1996 segue Aigle Noir, com a divergência (Racing FC na Wikipédia) na observação
+- HAI1-005: Victory segue um clube só (sem fonte para a mudança a Jacmel); a dúvida no relatório
+- hai-1 carga OK; jogos e classificação iguais
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-concacaf/COMECE-AQUI.md
+M	coleta/comum-concacaf/documentacao/README.md
+M	coleta/comum-concacaf/documentacao/hai-1.md
+M	coleta/comum-concacaf/documentacao/jam-1.md
+M	coleta/hai-1/edicoes.py
+M	coleta/hai-1/explicacoes.py
+M	data/coleta/hai-1/pacote/edicoes.csv
+M	docs/coleta/hai-1.md
+M	docs/coleta/pedidos-concacaf.md
+=== 69852980 2026-12-10 10:03:38 -0300 Coleta Ásia: correções da revisão de 03/12, bloco Japão (JPN1-001, JPN1-003)
+- JPN1-001: classificação de 1980 e 1981 com os gols do livro oficial da JSL (TABELA_JSL, explicação na edição)
+- JPN1-003 (D-53 B): edição 2026, o torneio especial do 1º semestre, não oficial (coluna oficial), 200 jogos do
+  J.League Data Site, grupos EAST/WEST conferidos com as tabelas oficiais e classificação de 1 a 20 pelo playoff
+- Mito Hollyhock; pendência do artilheiro de 1986/87 retirada da ficha
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-asia/COMECE-AQUI.md
+M	coleta/comum-asia/documentacao/README.md
+M	coleta/comum-asia/documentacao/irn-1.md
+M	coleta/comum-asia/documentacao/jpn-1.md
+M	coleta/comum-asia/documentar.py
+M	coleta/jpn-1/baixar_jleague.py
+M	coleta/jpn-1/baixar_tabelas_jleague.py
+M	coleta/jpn-1/clubes_jpn.py
+M	coleta/jpn-1/edicoes.py
+M	coleta/jpn-1/explicacoes.py
+M	coleta/jpn-1/importar.py
+A	data/coleta/jpn-1/jleague/lista_2026.json
+A	data/coleta/jpn-1/jleague/tabelas_2026.json
+M	data/coleta/jpn-1/pacote/artilheiros.csv
+M	data/coleta/jpn-1/pacote/cartoes.csv
+M	data/coleta/jpn-1/pacote/classificacao_final.csv
+M	data/coleta/jpn-1/pacote/clubes.csv
+M	data/coleta/jpn-1/pacote/conferencia.csv
+M	data/coleta/jpn-1/pacote/edicoes.csv
+M	data/coleta/jpn-1/pacote/fases.csv
+M	data/coleta/jpn-1/pacote/gols.csv
+M	data/coleta/jpn-1/pacote/partidas.csv
+M	data/coleta/jpn-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/jpn-1.md
+M	docs/coleta/pedidos-asia.md
+=== 58ed993b 2026-12-10 10:01:54 -0300 Coleta Oceania: datas das ligas regionais da NZ 2022-2025 pelo soccerassociation.com
+- 937 jogos regionais ganham data; quando ogol e soccerassociation diferem em um dia, vale o soccerassociation.
+- 4 placares da matriz da Wikipédia trocados pelos do soccerassociation (fecham a tabela da RSSSF); 3 ficam, com nota.
+- 2025: entram Petone 2-1 Wellington Phoenix Reserves e Wanaka 0-5 Nelson Suburbs; sai o jogo repetido do ogol.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-oceania/COMECE-AQUI.md
+M	coleta/comum-oceania/documentacao/README.md
+M	coleta/comum-oceania/documentacao/nzl-1.md
+M	coleta/comum-oceania/documentacao/png-1.md
+M	coleta/comum-oceania/documentar.py
+M	coleta/nzl-1/clubes_nzl.py
+M	coleta/nzl-1/explicacoes.py
+M	coleta/nzl-1/importar.py
+M	coleta/nzl-1/ler.py
+M	data/coleta/nzl-1/pacote/clubes.csv
+M	data/coleta/nzl-1/pacote/conferencia.csv
+M	data/coleta/nzl-1/pacote/edicoes.csv
+M	data/coleta/nzl-1/pacote/partidas.csv
+M	docs/coleta/nzl-1.md
+M	docs/coleta/pedidos-oceania.md
+=== 74715107 2026-12-10 10:00:36 -0300 Coleta CONCACAF: correções da revisão de 03/12, bloco Jamaica (JAM1-004, 008, 009, 011)
+- JAM1-004: 1997/98 com a liga na Primeira fase e o playoff lido uma vez, com as datas da ida e da volta
+- JAM1-008: finais de turno na fase "Desempate - final de turno" (fora da tabela)
+- JAM1-009: 2011/12 com os 228 jogos do ogol (fonte "ogol")
+- JAM1-011: Terceira fase depois da Segunda (2000/01, 2004/05)
+- jam-1 5.672 jogos, carga OK; varreduras 860 -> 836
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-concacaf/COMECE-AQUI.md
+M	coleta/comum-concacaf/documentacao/README.md
+M	coleta/comum-concacaf/documentacao/jam-1.md
+M	coleta/comum-concacaf/documentacao/tri-1.md
+M	coleta/jam-1/edicoes.py
+M	coleta/jam-1/importar.py
+M	coleta/jam-1/ler_rsssf.py
+M	data/coleta/jam-1/pacote/classificacao_final.csv
+M	data/coleta/jam-1/pacote/conferencia.csv
+M	data/coleta/jam-1/pacote/edicoes.csv
+M	data/coleta/jam-1/pacote/fases.csv
+M	data/coleta/jam-1/pacote/gols.csv
+M	data/coleta/jam-1/pacote/partidas.csv
+M	data/coleta/jam-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/jam-1.md
+M	docs/coleta/pedidos-concacaf.md
+=== c473fc96 2026-12-10 09:48:35 -0300 Revisão África (03/12): Marrocos, Argélia, Egito e Tunísia
+- Regras comuns novas (13 ligas): linha com os números dos jogos vai para a
+  posição dos pontos; data que não existe fica sem data; nota que é só data
+  é a data do jogo; jogo sem placar com data não é rótulo.
+- MAR1-004/005/006/007; ALG1-003 (D-61, 16 jogos da fr), ALG1-004, ALG1-005;
+  EGY1-005 (co-artilheiros), EGY1-008 (8 jogos do ogol em 2010/11);
+  TUN1-002 (1962/63 da fr, 1986/87 da RSSSF; Avenir Musulman = AS Marsa),
+  TUN1-003.
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/alg-1/explicacoes.py
+M	coleta/alg-1/importar.py
+M	coleta/ang-1/importar.py
+M	coleta/cmr-1/importar.py
+M	coleta/cod-1/importar.py
+M	coleta/comum-africa/COMECE-AQUI.md
+M	coleta/comum-africa/documentacao/README.md
+M	coleta/comum-africa/documentacao/alg-1.md
+M	coleta/comum-africa/documentacao/ang-1.md
+M	coleta/comum-africa/documentacao/cmr-1.md
+M	coleta/comum-africa/documentacao/cod-1.md
+M	coleta/comum-africa/documentacao/egy-1.md
+M	coleta/comum-africa/documentacao/gha-1.md
+M	coleta/comum-africa/documentacao/mar-1.md
+M	coleta/comum-africa/documentacao/mli-1.md
+M	coleta/comum-africa/documentacao/nga-1.md
+M	coleta/comum-africa/documentacao/rsa-1.md
+M	coleta/comum-africa/documentacao/sdn-1.md
+M	coleta/comum-africa/documentacao/tan-1.md
+M	coleta/comum-africa/documentacao/tun-1.md
+M	coleta/comum-africa/documentar.py
+M	coleta/comum-africa/rsssf_africa.py
+M	coleta/egy-1/explicacoes.py
+M	coleta/egy-1/importar.py
+M	coleta/egy-1/wiki_tabelas.py
+M	coleta/gha-1/importar.py
+M	coleta/mar-1/clubes_mar.py
+M	coleta/mar-1/explicacoes.py
+M	coleta/mar-1/importar.py
+M	coleta/mli-1/importar.py
+M	coleta/nga-1/importar.py
+M	coleta/rsa-1/importar.py
+M	coleta/sdn-1/importar.py
+M	coleta/tan-1/importar.py
+M	coleta/tun-1/clubes_tun.py
+M	coleta/tun-1/edicoes.py
+M	coleta/tun-1/importar.py
+M	coleta/tun-1/ler_rsssf.py
+M	data/coleta/alg-1/pacote/classificacao_final.csv
+M	data/coleta/alg-1/pacote/conferencia.csv
+M	data/coleta/alg-1/pacote/edicoes.csv
+M	data/coleta/alg-1/pacote/partidas.csv
+A	data/coleta/alg-1/wikipedia/fr_1974-75.txt
+A	data/coleta/alg-1/wikipedia/fr_1975-76.txt
+M	data/coleta/ang-1/pacote/partidas.csv
+M	data/coleta/cmr-1/pacote/classificacao_final.csv
+M	data/coleta/cmr-1/pacote/partidas.csv
+M	data/coleta/cod-1/pacote/partidas.csv
+M	data/coleta/egy-1/pacote/artilheiros.csv
+M	data/coleta/egy-1/pacote/clubes.csv
+M	data/coleta/egy-1/pacote/conferencia.csv
+M	data/coleta/egy-1/pacote/partidas.csv
+M	data/coleta/gha-1/pacote/partidas.csv
+M	data/coleta/mar-1/pacote/classificacao_final.csv
+M	data/coleta/mar-1/pacote/clubes.csv
+M	data/coleta/mar-1/pacote/edicoes.csv
+M	data/coleta/mar-1/pacote/partidas.csv
+M	data/coleta/mli-1/pacote/partidas.csv
+M	data/coleta/nga-1/pacote/partidas.csv
+M	data/coleta/rsa-1/pacote/partidas.csv
+M	data/coleta/sdn-1/pacote/partidas.csv
+M	data/coleta/tan-1/pacote/partidas.csv
+M	data/coleta/tun-1/pacote/classificacao_final.csv
+M	data/coleta/tun-1/pacote/clubes.csv
+M	data/coleta/tun-1/pacote/conferencia.csv
+M	data/coleta/tun-1/pacote/edicoes.csv
+M	data/coleta/tun-1/pacote/fases.csv
+M	data/coleta/tun-1/pacote/partidas.csv
+M	data/coleta/tun-1/pacote/tabelas_publicadas.csv
+A	data/coleta/tun-1/wikipedia/fr_1955-56.txt
+A	data/coleta/tun-1/wikipedia/fr_1956-57.txt
+A	data/coleta/tun-1/wikipedia/fr_1962-63.txt
+A	data/coleta/tun-1/wikipedia/fr_1981-82.txt
+A	data/coleta/tun-1/wikipedia/fr_1983-84.txt
+A	data/coleta/tun-1/wikipedia/fr_1984-85.txt
+A	data/coleta/tun-1/wikipedia/fr_1985-86.txt
+A	data/coleta/tun-1/wikipedia/fr_1986-87.txt
+M	docs/coleta/alg-1.md
+M	docs/coleta/ang-1.md
+M	docs/coleta/egy-1.md
+M	docs/coleta/mar-1.md
+M	docs/coleta/pedidos-africa.md
+M	docs/coleta/tun-1.md
+=== 406145e0 2026-12-10 09:24:46 -0300 Coleta CONCACAF: correções da revisão de 03/12, bloco Trinidad e Tobago (TRI1-008, 010, 011)
+- TRI1-008 (D-41 B): 1982 e 1983 com o Defence Force (National League), ASL Sports da liga rival na observação
+- TRI1-010: 54 vices de 1912 a 1997 pela lista da Wikipédia en (texto em data/coleta/tri-1/wiki/), conferida com a RSSSF;
+  1984 sem vice (as fontes não fecham)
+- TRI1-011: TT Premier Football League de 2023 em diante
+- 7 clubes novos; carga OK; varreduras iguais (860)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-concacaf/COMECE-AQUI.md
+M	coleta/comum-concacaf/documentacao/README.md
+M	coleta/comum-concacaf/documentacao/can-1.md
+M	coleta/comum-concacaf/documentacao/crc-1.md
+M	coleta/comum-concacaf/documentacao/cuw-1.md
+M	coleta/comum-concacaf/documentacao/gua-1.md
+M	coleta/comum-concacaf/documentacao/hai-1.md
+M	coleta/comum-concacaf/documentacao/hon-1.md
+M	coleta/comum-concacaf/documentacao/jam-1.md
+M	coleta/comum-concacaf/documentacao/mex-1.md
+M	coleta/comum-concacaf/documentacao/pan-1.md
+M	coleta/comum-concacaf/documentacao/slv-1.md
+M	coleta/comum-concacaf/documentacao/sur-1.md
+M	coleta/comum-concacaf/documentacao/tri-1.md
+M	coleta/comum-concacaf/documentacao/usa-1.md
+M	coleta/tri-1/clubes_tri.py
+M	coleta/tri-1/edicoes.py
+M	coleta/tri-1/explicacoes.py
+M	coleta/tri-1/importar.py
+M	data/coleta/tri-1/pacote/classificacao_final.csv
+M	data/coleta/tri-1/pacote/clubes.csv
+M	data/coleta/tri-1/pacote/conferencia.csv
+M	data/coleta/tri-1/pacote/edicoes.csv
+A	data/coleta/tri-1/wiki/lista_campeoes.wikitext
+M	docs/coleta/pedidos-concacaf.md
+M	docs/coleta/tri-1.md
+=== b495999e 2026-12-10 09:21:21 -0300 Coleta Ásia: correções da revisão de 03/12, bloco Irã (IRN1-003 a 008)
+- IRN1-003: Esteghlal 3-0 Malavan e Chadormalou 0-3 Gol Gohar (2025/26) awd, com transfermarkt e Wikipédia en
+- IRN1-004: Fajr Sepasi 0-3 Pas Tehran (2006/07) awd, abandonado com 0-2
+- IRN1-005: 9 jogos do ogol corrigidos (2018/19 e 2010/11; mandos conferidos na Wikipédia en), Rah Ahan x Shahrdari com a divergência
+- IRN1-006: 1970/71 e 1971/72 com os clubes da fase regional abaixo dos 8 da fase final
+- IRN1-007: Irsotter Noshahr (Sha. Sari e Pas Hamedan dos anos 1970 nas pendências)
+- IRN1-008: Paykan um clube só (D-29 b), com a cidade de cada temporada na observação
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-asia/COMECE-AQUI.md
+M	coleta/comum-asia/documentacao/README.md
+M	coleta/comum-asia/documentacao/irn-1.md
+M	coleta/comum-asia/documentacao/ksa-1.md
+M	coleta/comum-asia/documentar.py
+M	coleta/irn-1/clubes_irn.py
+M	coleta/irn-1/explicacoes.py
+M	coleta/irn-1/importar.py
+M	data/coleta/irn-1/conferencia_detalhe.json
+M	data/coleta/irn-1/pacote/classificacao_final.csv
+M	data/coleta/irn-1/pacote/clubes.csv
+M	data/coleta/irn-1/pacote/conferencia.csv
+M	data/coleta/irn-1/pacote/edicoes.csv
+M	data/coleta/irn-1/pacote/gols.csv
+M	data/coleta/irn-1/pacote/partidas.csv
+M	data/coleta/irn-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/irn-1.md
+M	docs/coleta/pedidos-asia.md
+=== 1df786b6 2026-12-10 09:19:42 -0300 par-1 e par-2: Marte Atlético é de Luque
+A lista de campeões da 2ª divisão na Wikipédia em espanhol e a página
+histórica da RSSSF dizem Luque (a par-1 tinha Asunción, cidade presumida).
+Muda só a linha do clube no clubes.csv das duas.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/par-2.md
+M	coleta/comum-sulamerica/documentar.py
+M	coleta/par-1/clubes_par.py
+M	data/coleta/par-1/pacote/clubes.csv
+M	data/coleta/par-2/pacote/clubes.csv
+M	docs/coleta/pedidos-sulamerica.md
+=== 94abeb92 2026-12-10 09:16:06 -0300 Coleta Oceania: pendências da revisão de 03/12 (Admiralty junto, datas da NZ)
+- PNG1-003: Admiralty Palaiau e Admiralty Island viram um clube só (Admiralty Island).
+- NZL1-003: os 30 jogos regionais de 2025 sem data ganham a do soccerassociation.com (fonte nova).
+- NZL1-004: datas de título da RSSSF dos mata-matas de 1996, 1996/97 e 2003; placar divergente de 1996 na observação.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-oceania/COMECE-AQUI.md
+M	coleta/comum-oceania/documentacao/README.md
+M	coleta/comum-oceania/documentacao/cok-1.md
+M	coleta/comum-oceania/documentacao/fij-1.md
+M	coleta/comum-oceania/documentacao/ncl-1.md
+M	coleta/comum-oceania/documentacao/nzl-1.md
+M	coleta/comum-oceania/documentacao/png-1.md
+M	coleta/comum-oceania/documentacao/sam-1.md
+M	coleta/comum-oceania/documentacao/sol-1.md
+M	coleta/comum-oceania/documentacao/tah-1.md
+M	coleta/comum-oceania/documentacao/van-1.md
+M	coleta/comum-oceania/documentar.py
+A	coleta/nzl-1/baixar_soccerassociation.py
+M	coleta/nzl-1/explicacoes.py
+M	coleta/nzl-1/ler.py
+M	coleta/png-1/clubes_png.py
+M	data/coleta/nzl-1/pacote/partidas.csv
+A	data/coleta/nzl-1/soccerassociation/2022.json
+A	data/coleta/nzl-1/soccerassociation/2023.json
+A	data/coleta/nzl-1/soccerassociation/2024.json
+A	data/coleta/nzl-1/soccerassociation/2025.json
+M	data/coleta/png-1/pacote/classificacao_final.csv
+M	data/coleta/png-1/pacote/clubes.csv
+M	data/coleta/png-1/pacote/partidas.csv
+M	data/coleta/png-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/nzl-1.md
+M	docs/coleta/pedidos-oceania.md
+=== 74235d7c 2026-12-10 08:49:52 -0300 Coleta 2ª divisão paraguaia (par-2): 107 edições, 4.527 jogos
+Escopo A (ok do Guilherme em 09/12): o 2º nível de cada época, 1910-2025, uma
+edição por título da lista da RSSSF. Jogos de 2000-2025 (2017 parcial) e das
+fases finais de 1994, 1998 e 1999; 1910-1997 com campeão e vice (1981 com
+tabela). Fontes: RSSSF (páginas anuais da par-1) e Wikipédia em espanhol
+(temporadas, anexo de 2011 e lista de campeões). Protestos e W.O. das notas
+da Wikipédia marcados; cinco adversários trocados em 2013-2014 corrigidos.
+Junto: cidades de 8 clubes na par-copa. Recado em pedidos-sulamerica.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/documentacao/README.md
+A	coleta/comum-sulamerica/documentacao/par-2.md
+M	coleta/comum-sulamerica/documentar.py
+A	coleta/par-2/autores.py
+A	coleta/par-2/baixar_wikipedia.py
+A	coleta/par-2/campeoes_wiki.py
+A	coleta/par-2/clubes_par2.py
+A	coleta/par-2/conferir.py
+A	coleta/par-2/edicoes.py
+A	coleta/par-2/explicacoes.py
+A	coleta/par-2/importar.py
+A	coleta/par-2/ler_rsssf.py
+A	coleta/par-2/ver.py
+A	coleta/par-2/wiki_tabelas.py
+A	coleta/par-2/wikipedia_jogos.py
+M	coleta/par-copa/clubes_copa.py
+A	data/coleta/par-2/pacote/artilheiros.csv
+A	data/coleta/par-2/pacote/cartoes.csv
+A	data/coleta/par-2/pacote/classificacao_final.csv
+A	data/coleta/par-2/pacote/clubes.csv
+A	data/coleta/par-2/pacote/competicao.json
+A	data/coleta/par-2/pacote/conferencia.csv
+A	data/coleta/par-2/pacote/edicoes.csv
+A	data/coleta/par-2/pacote/fases.csv
+A	data/coleta/par-2/pacote/gols.csv
+A	data/coleta/par-2/pacote/partidas.csv
+A	data/coleta/par-2/pacote/tabelas_publicadas.csv
+A	data/coleta/par-2/rsssf/para2champ.html
+A	data/coleta/par-2/wikipedia/es_1998.txt
+A	data/coleta/par-2/wikipedia/es_1999.txt
+A	data/coleta/par-2/wikipedia/es_2000.txt
+A	data/coleta/par-2/wikipedia/es_2001.txt
+A	data/coleta/par-2/wikipedia/es_2002.txt
+A	data/coleta/par-2/wikipedia/es_2003.txt
+A	data/coleta/par-2/wikipedia/es_2004.txt
+A	data/coleta/par-2/wikipedia/es_2005.txt
+A	data/coleta/par-2/wikipedia/es_2006.txt
+A	data/coleta/par-2/wikipedia/es_2007.txt
+A	data/coleta/par-2/wikipedia/es_2008.txt
+A	data/coleta/par-2/wikipedia/es_2009.txt
+A	data/coleta/par-2/wikipedia/es_2010.txt
+A	data/coleta/par-2/wikipedia/es_2011-anexo.txt
+A	data/coleta/par-2/wikipedia/es_2011.txt
+A	data/coleta/par-2/wikipedia/es_2012.txt
+A	data/coleta/par-2/wikipedia/es_2013.txt
+A	data/coleta/par-2/wikipedia/es_2014.txt
+A	data/coleta/par-2/wikipedia/es_2015.txt
+A	data/coleta/par-2/wikipedia/es_2016.txt
+A	data/coleta/par-2/wikipedia/es_2017.txt
+A	data/coleta/par-2/wikipedia/es_2018.txt
+A	data/coleta/par-2/wikipedia/es_2019.txt
+A	data/coleta/par-2/wikipedia/es_2021.txt
+A	data/coleta/par-2/wikipedia/es_2022.txt
+A	data/coleta/par-2/wikipedia/es_2023.txt
+A	data/coleta/par-2/wikipedia/es_2024.txt
+A	data/coleta/par-2/wikipedia/es_2025.txt
+A	data/coleta/par-2/wikipedia/es_geral.txt
+A	data/coleta/par-2/wikipedia/es_segunda.txt
+M	data/coleta/par-copa/pacote/clubes.csv
+A	docs/coleta/par-2.md
+M	docs/coleta/pedidos-sulamerica.md
+=== 9e7a84c6 2026-12-10 08:47:41 -0300 D-60 e D-63: estaduais completados pelo Futebol Nacional (fim do plano de 03/12)
+- coleta/comum/futebol_nacional.py: lê as edições do Futebol Nacional no
+  formato da RSSSF (grupos pelos jogos, rodada sem data, cancelados, W.O.,
+  pontos fora de campo, data inválida, autores "[A | B]"); edicoes.FUTEBOL_NACIONAL
+  e FASES_FN por estadual.
+- PE 1990-1993; BA 1922-1935, 1961-1963, 1969, 1970, 1991; SC 17 anos de
+  1964 a 1993; GO 1945 e 1995; CE 1974 e 1995. Campeões iguais; vices BA
+  1922 (Bahiano de Tênis) e 1923 (Yankee) pelo Futebol Nacional.
+- Grafias do Futebol Nacional casadas (Victoria, CF Ypiranga, Juventus(RS),
+  Goiaz...); siglas de cidade separam clubes de mesmo nome em SC.
+- D-63: a e b como estavam; c com nota no MT 1994, 1995 e 1997.
+- documentar, COMECE-AQUI, recado em pedidos.md, decisões marcadas.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-ba-1/edicoes.py
+M	coleta/bra-ba-1/explicacoes.py
+M	coleta/bra-ba-1/importar.py
+M	coleta/bra-ba-1/pacote.py
+M	coleta/bra-ce-1/edicoes.py
+M	coleta/bra-ce-1/explicacoes.py
+M	coleta/bra-ce-1/importar.py
+M	coleta/bra-ce-1/pacote.py
+M	coleta/bra-go-1/edicoes.py
+M	coleta/bra-go-1/explicacoes.py
+M	coleta/bra-go-1/importar.py
+M	coleta/bra-go-1/pacote.py
+M	coleta/bra-mt-1/importar.py
+M	coleta/bra-pe-1/edicoes.py
+M	coleta/bra-pe-1/explicacoes.py
+M	coleta/bra-pe-1/importar.py
+M	coleta/bra-pe-1/pacote.py
+M	coleta/bra-sc-1/edicoes.py
+M	coleta/bra-sc-1/explicacoes.py
+M	coleta/bra-sc-1/importar.py
+M	coleta/bra-sc-1/pacote.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-ba-1.md
+M	coleta/comum/documentacao/bra-ce-1.md
+M	coleta/comum/documentacao/bra-go-1.md
+M	coleta/comum/documentacao/bra-mt-1.md
+M	coleta/comum/documentacao/bra-pe-1.md
+M	coleta/comum/documentacao/bra-sc-1.md
+M	coleta/comum/documentar.py
+A	coleta/comum/futebol_nacional.py
+A	data/coleta/bra-ba-1/futebolnacional/1922.json
+A	data/coleta/bra-ba-1/futebolnacional/1923.json
+A	data/coleta/bra-ba-1/futebolnacional/1924.json
+A	data/coleta/bra-ba-1/futebolnacional/1925.json
+A	data/coleta/bra-ba-1/futebolnacional/1926.json
+A	data/coleta/bra-ba-1/futebolnacional/1927.json
+A	data/coleta/bra-ba-1/futebolnacional/1928.json
+A	data/coleta/bra-ba-1/futebolnacional/1929.json
+A	data/coleta/bra-ba-1/futebolnacional/1930.json
+A	data/coleta/bra-ba-1/futebolnacional/1931.json
+A	data/coleta/bra-ba-1/futebolnacional/1932.json
+A	data/coleta/bra-ba-1/futebolnacional/1933.json
+A	data/coleta/bra-ba-1/futebolnacional/1934.json
+A	data/coleta/bra-ba-1/futebolnacional/1935.json
+A	data/coleta/bra-ba-1/futebolnacional/1961.json
+A	data/coleta/bra-ba-1/futebolnacional/1962.json
+A	data/coleta/bra-ba-1/futebolnacional/1963.json
+A	data/coleta/bra-ba-1/futebolnacional/1969.json
+A	data/coleta/bra-ba-1/futebolnacional/1970.json
+A	data/coleta/bra-ba-1/futebolnacional/1991.json
+M	data/coleta/bra-ba-1/pacote/classificacao_final.csv
+M	data/coleta/bra-ba-1/pacote/clubes.csv
+M	data/coleta/bra-ba-1/pacote/conferencia.csv
+M	data/coleta/bra-ba-1/pacote/edicoes.csv
+M	data/coleta/bra-ba-1/pacote/fases.csv
+M	data/coleta/bra-ba-1/pacote/gols.csv
+M	data/coleta/bra-ba-1/pacote/partidas.csv
+A	data/coleta/bra-ce-1/futebolnacional/1974.json
+A	data/coleta/bra-ce-1/futebolnacional/1995.json
+M	data/coleta/bra-ce-1/pacote/classificacao_final.csv
+M	data/coleta/bra-ce-1/pacote/clubes.csv
+M	data/coleta/bra-ce-1/pacote/conferencia.csv
+M	data/coleta/bra-ce-1/pacote/edicoes.csv
+M	data/coleta/bra-ce-1/pacote/fases.csv
+M	data/coleta/bra-ce-1/pacote/gols.csv
+M	data/coleta/bra-ce-1/pacote/partidas.csv
+M	data/coleta/bra-ce-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-go-1/futebolnacional/1945.json
+A	data/coleta/bra-go-1/futebolnacional/1995.json
+M	data/coleta/bra-go-1/pacote/classificacao_final.csv
+M	data/coleta/bra-go-1/pacote/clubes.csv
+M	data/coleta/bra-go-1/pacote/conferencia.csv
+M	data/coleta/bra-go-1/pacote/edicoes.csv
+M	data/coleta/bra-go-1/pacote/fases.csv
+M	data/coleta/bra-go-1/pacote/partidas.csv
+M	data/coleta/bra-go-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-mt-1/pacote/edicoes.csv
+A	data/coleta/bra-pe-1/futebolnacional/1990.json
+A	data/coleta/bra-pe-1/futebolnacional/1991.json
+A	data/coleta/bra-pe-1/futebolnacional/1992.json
+A	data/coleta/bra-pe-1/futebolnacional/1993.json
+M	data/coleta/bra-pe-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pe-1/pacote/clubes.csv
+M	data/coleta/bra-pe-1/pacote/conferencia.csv
+M	data/coleta/bra-pe-1/pacote/edicoes.csv
+M	data/coleta/bra-pe-1/pacote/fases.csv
+M	data/coleta/bra-pe-1/pacote/partidas.csv
+M	data/coleta/bra-pe-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-sc-1/futebolnacional/1964.json
+A	data/coleta/bra-sc-1/futebolnacional/1965.json
+A	data/coleta/bra-sc-1/futebolnacional/1966.json
+A	data/coleta/bra-sc-1/futebolnacional/1967.json
+A	data/coleta/bra-sc-1/futebolnacional/1968.json
+A	data/coleta/bra-sc-1/futebolnacional/1969.json
+A	data/coleta/bra-sc-1/futebolnacional/1970.json
+A	data/coleta/bra-sc-1/futebolnacional/1974.json
+A	data/coleta/bra-sc-1/futebolnacional/1976.json
+A	data/coleta/bra-sc-1/futebolnacional/1979.json
+A	data/coleta/bra-sc-1/futebolnacional/1980.json
+A	data/coleta/bra-sc-1/futebolnacional/1981.json
+A	data/coleta/bra-sc-1/futebolnacional/1983.json
+A	data/coleta/bra-sc-1/futebolnacional/1984.json
+A	data/coleta/bra-sc-1/futebolnacional/1989.json
+A	data/coleta/bra-sc-1/futebolnacional/1990.json
+A	data/coleta/bra-sc-1/futebolnacional/1993.json
+M	data/coleta/bra-sc-1/pacote/artilheiros.csv
+M	data/coleta/bra-sc-1/pacote/classificacao_final.csv
+M	data/coleta/bra-sc-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-sc-1/pacote/clubes.csv
+M	data/coleta/bra-sc-1/pacote/conferencia.csv
+M	data/coleta/bra-sc-1/pacote/edicoes.csv
+M	data/coleta/bra-sc-1/pacote/fases.csv
+M	data/coleta/bra-sc-1/pacote/gols.csv
+M	data/coleta/bra-sc-1/pacote/partidas.csv
+M	data/coleta/bra-sc-1/pacote/tabelas_publicadas.csv
+M	data/coleta/comum/clubes_ogol.json
+M	docs/coleta/bra-ba-1.md
+M	docs/coleta/bra-ce-1.md
+M	docs/coleta/bra-go-1.md
+M	docs/coleta/bra-pe-1.md
+M	docs/coleta/bra-sc-1.md
+M	docs/coleta/pedidos.md
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+=== 5a88e4fb 2026-12-09 17:01:43 -0300 Coleta Ásia: correções da revisão de 03/12, bloco Arábia Saudita (KSA1-003, 004, 006, 007)
+- KSA1-006: 3º lugar e final de 1994/95 e final de 1995/96 (Wikipédia ar); datas das semifinais e prorrogações
+- KSA1-003: 7 placares e mandos do ogol (2009/10, 2011/12, 2018/19), conferidos no transfermarkt
+- KSA1-004: Al-Nassr 6-2 Al-Raed (2002/03) com os 8 autores; diferença da tabela da RSSSF explicada
+- KSA1-007: divergência da Wikipédia ar na observação (sem terceira fonte; id aberto)
+- explicacoes.py: RSSSF_CORRIGE e EXTRAS; documentar.py com o rótulo do RSSSF_CORRIGE
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-asia/COMECE-AQUI.md
+M	coleta/comum-asia/documentacao/README.md
+M	coleta/comum-asia/documentacao/ksa-1.md
+M	coleta/comum-asia/documentacao/uae-1.md
+M	coleta/comum-asia/documentar.py
+M	coleta/ksa-1/explicacoes.py
+M	coleta/ksa-1/fontes.py
+M	coleta/ksa-1/importar.py
+M	data/coleta/ksa-1/conferencia_detalhe.json
+M	data/coleta/ksa-1/pacote/artilheiros.csv
+M	data/coleta/ksa-1/pacote/conferencia.csv
+M	data/coleta/ksa-1/pacote/edicoes.csv
+M	data/coleta/ksa-1/pacote/fases.csv
+M	data/coleta/ksa-1/pacote/gols.csv
+M	data/coleta/ksa-1/pacote/partidas.csv
+M	docs/coleta/ksa-1.md
+M	docs/coleta/pedidos-asia.md
+=== acad6911 2026-12-09 16:54:07 -0300 Coleta Ásia: correções da revisão de 03/12, bloco Emirados (UAE1-004, UAE1-005)
+- UAE1-004: Al-Wasl x Al-Nasr de 2022/23 awd 3-0 (2-0 em campo); gols da classificação pela tabela com o placar dado
+- UAE1-005: Ittihad Kalba 1-2 Al-Nasr de 2010/11 (transfermarkt); a tabela da RSSSF fecha
+- coleta/uae-1/explicacoes.py novo (OGOL_CORRIGE, AWD, TABELA_RSSSF)
+- formato de 8 edições com o número de clubes certo (variável apagada no bloco anterior)
+- grupos de 2003/04 sem o "Grupo" repetido no painel
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-asia/COMECE-AQUI.md
+M	coleta/comum-asia/documentacao/README.md
+M	coleta/comum-asia/documentacao/irn-1.md
+M	coleta/comum-asia/documentacao/ksa-1.md
+M	coleta/comum-asia/documentacao/uae-1.md
+A	coleta/uae-1/explicacoes.py
+M	coleta/uae-1/importar.py
+M	data/coleta/uae-1/conferencia_detalhe.json
+M	data/coleta/uae-1/pacote/classificacao_final.csv
+M	data/coleta/uae-1/pacote/conferencia.csv
+M	data/coleta/uae-1/pacote/edicoes.csv
+M	data/coleta/uae-1/pacote/partidas.csv
+M	docs/coleta/pedidos-asia.md
+M	docs/coleta/uae-1.md
+=== 95bc8581 2026-12-09 16:47:10 -0300 CONCACAF: revisão de 03/12, blocos "Antes da próxima coleta" e "Errado no ar"
+- leitor comum: ano da data pela temporada, datas do título do mata-mata e do fim da linha, linhas de tabela com números colados ao nome
+- classificacao_comum.py: ordem pela D-02, edição sem campeão sem vice (D-31), repescagem não é rebaixamento, posição da página nas incompletas
+- conferir_pacote.py no testar_carga (nenhum clube da fase de liga fora da classificação)
+- baixar_ogol.py e nomes_ogol.py: nomes do ogol no clubes.csv para os escudos (CL4-035)
+- correções urgentes de GUA, CRC, SLV (D-43), USA, MEX, CAN, TRI, CUW, JAM e SUR; Haiti 2025/26 Clôture (D-30)
+- 13 pacotes reimportados; varreduras do revisor 2707 -> 860; ids em docs/coleta/pedidos-concacaf.md
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/can-1/importar.py
+M	coleta/can-1/ler_rsssf.py
+M	coleta/comum-concacaf/COMECE-AQUI.md
+A	coleta/comum-concacaf/baixar_ogol.py
+A	coleta/comum-concacaf/classificacao_comum.py
+A	coleta/comum-concacaf/conferir_pacote.py
+M	coleta/comum-concacaf/documentacao/README.md
+M	coleta/comum-concacaf/documentacao/can-1.md
+M	coleta/comum-concacaf/documentacao/crc-1.md
+M	coleta/comum-concacaf/documentacao/cuw-1.md
+M	coleta/comum-concacaf/documentacao/gua-1.md
+M	coleta/comum-concacaf/documentacao/hai-1.md
+M	coleta/comum-concacaf/documentacao/hon-1.md
+M	coleta/comum-concacaf/documentacao/jam-1.md
+M	coleta/comum-concacaf/documentacao/mex-1.md
+M	coleta/comum-concacaf/documentacao/pan-1.md
+M	coleta/comum-concacaf/documentacao/slv-1.md
+M	coleta/comum-concacaf/documentacao/sur-1.md
+M	coleta/comum-concacaf/documentacao/tri-1.md
+M	coleta/comum-concacaf/documentacao/usa-1.md
+A	coleta/comum-concacaf/nomes_ogol.py
+M	coleta/comum-concacaf/rsssf_concacaf.py
+M	coleta/comum-concacaf/testar_carga.py
+M	coleta/crc-1/edicoes.py
+M	coleta/crc-1/explicacoes.py
+M	coleta/crc-1/importar.py
+M	coleta/crc-1/ler_rsssf.py
+M	coleta/cuw-1/importar.py
+M	coleta/cuw-1/ler_rsssf.py
+M	coleta/gua-1/clubes_gua.py
+M	coleta/gua-1/explicacoes.py
+M	coleta/gua-1/importar.py
+M	coleta/gua-1/ler_rsssf.py
+M	coleta/hai-1/edicoes.py
+M	coleta/hai-1/importar.py
+M	coleta/hai-1/ler_rsssf.py
+M	coleta/hon-1/edicoes.py
+M	coleta/hon-1/importar.py
+M	coleta/hon-1/ler_rsssf.py
+M	coleta/jam-1/edicoes.py
+M	coleta/jam-1/explicacoes.py
+M	coleta/jam-1/importar.py
+M	coleta/jam-1/ler_rsssf.py
+M	coleta/mex-1/edicoes.py
+M	coleta/mex-1/importar.py
+M	coleta/pan-1/clubes_pan.py
+M	coleta/pan-1/edicoes.py
+M	coleta/pan-1/importar.py
+M	coleta/pan-1/ler_rsssf.py
+M	coleta/slv-1/clubes_slv.py
+M	coleta/slv-1/edicoes.py
+M	coleta/slv-1/explicacoes.py
+M	coleta/slv-1/importar.py
+M	coleta/slv-1/ler_rsssf.py
+M	coleta/sur-1/edicoes.py
+M	coleta/sur-1/importar.py
+M	coleta/sur-1/ler_rsssf.py
+M	coleta/tri-1/clubes_tri.py
+M	coleta/tri-1/edicoes.py
+M	coleta/tri-1/explicacoes.py
+M	coleta/tri-1/importar.py
+M	coleta/tri-1/ler_rsssf.py
+M	coleta/usa-1/explicacoes.py
+M	coleta/usa-1/importar.py
+M	coleta/usa-1/ler_rsssf.py
+M	data/coleta/can-1/pacote/classificacao_final.csv
+M	data/coleta/can-1/pacote/clubes.csv
+M	data/coleta/can-1/pacote/conferencia.csv
+M	data/coleta/can-1/pacote/partidas.csv
+M	data/coleta/can-1/pacote/tabelas_publicadas.csv
+M	data/coleta/crc-1/pacote/artilheiros.csv
+M	data/coleta/crc-1/pacote/classificacao_final.csv
+M	data/coleta/crc-1/pacote/clubes.csv
+M	data/coleta/crc-1/pacote/conferencia.csv
+M	data/coleta/crc-1/pacote/edicoes.csv
+M	data/coleta/crc-1/pacote/fases.csv
+M	data/coleta/crc-1/pacote/gols.csv
+M	data/coleta/crc-1/pacote/partidas.csv
+M	data/coleta/crc-1/pacote/tabelas_publicadas.csv
+M	data/coleta/cuw-1/pacote/classificacao_final.csv
+M	data/coleta/cuw-1/pacote/clubes.csv
+M	data/coleta/cuw-1/pacote/conferencia.csv
+M	data/coleta/cuw-1/pacote/edicoes.csv
+M	data/coleta/cuw-1/pacote/partidas.csv
+M	data/coleta/cuw-1/pacote/tabelas_publicadas.csv
+M	data/coleta/gua-1/pacote/classificacao_final.csv
+M	data/coleta/gua-1/pacote/clubes.csv
+M	data/coleta/gua-1/pacote/conferencia.csv
+M	data/coleta/gua-1/pacote/edicoes.csv
+M	data/coleta/gua-1/pacote/fases.csv
+M	data/coleta/gua-1/pacote/gols.csv
+M	data/coleta/gua-1/pacote/partidas.csv
+M	data/coleta/gua-1/pacote/tabelas_publicadas.csv
+M	data/coleta/hai-1/pacote/classificacao_final.csv
+M	data/coleta/hai-1/pacote/clubes.csv
+M	data/coleta/hai-1/pacote/conferencia.csv
+M	data/coleta/hai-1/pacote/edicoes.csv
+M	data/coleta/hai-1/pacote/partidas.csv
+M	data/coleta/hai-1/pacote/tabelas_publicadas.csv
+M	data/coleta/hon-1/pacote/classificacao_final.csv
+M	data/coleta/hon-1/pacote/conferencia.csv
+M	data/coleta/hon-1/pacote/gols.csv
+M	data/coleta/hon-1/pacote/partidas.csv
+M	data/coleta/hon-1/pacote/tabelas_publicadas.csv
+M	data/coleta/jam-1/pacote/artilheiros.csv
+M	data/coleta/jam-1/pacote/classificacao_final.csv
+M	data/coleta/jam-1/pacote/clubes.csv
+M	data/coleta/jam-1/pacote/conferencia.csv
+M	data/coleta/jam-1/pacote/edicoes.csv
+M	data/coleta/jam-1/pacote/fases.csv
+M	data/coleta/jam-1/pacote/gols.csv
+M	data/coleta/jam-1/pacote/partidas.csv
+M	data/coleta/jam-1/pacote/tabelas_publicadas.csv
+M	data/coleta/mex-1/pacote/cartoes.csv
+M	data/coleta/mex-1/pacote/classificacao_final.csv
+M	data/coleta/mex-1/pacote/conferencia.csv
+M	data/coleta/mex-1/pacote/edicoes.csv
+M	data/coleta/mex-1/pacote/fases.csv
+M	data/coleta/mex-1/pacote/gols.csv
+M	data/coleta/mex-1/pacote/partidas.csv
+M	data/coleta/mex-1/pacote/tabelas_publicadas.csv
+M	data/coleta/pan-1/pacote/classificacao_final.csv
+M	data/coleta/pan-1/pacote/clubes.csv
+M	data/coleta/pan-1/pacote/conferencia.csv
+M	data/coleta/pan-1/pacote/edicoes.csv
+M	data/coleta/pan-1/pacote/gols.csv
+M	data/coleta/pan-1/pacote/partidas.csv
+M	data/coleta/pan-1/pacote/tabelas_publicadas.csv
+M	data/coleta/slv-1/pacote/classificacao_final.csv
+M	data/coleta/slv-1/pacote/clubes.csv
+M	data/coleta/slv-1/pacote/conferencia.csv
+M	data/coleta/slv-1/pacote/edicoes.csv
+M	data/coleta/slv-1/pacote/gols.csv
+M	data/coleta/slv-1/pacote/partidas.csv
+M	data/coleta/slv-1/pacote/tabelas_publicadas.csv
+M	data/coleta/sur-1/pacote/classificacao_final.csv
+M	data/coleta/sur-1/pacote/clubes.csv
+M	data/coleta/sur-1/pacote/conferencia.csv
+M	data/coleta/sur-1/pacote/edicoes.csv
+M	data/coleta/sur-1/pacote/fases.csv
+M	data/coleta/sur-1/pacote/gols.csv
+M	data/coleta/sur-1/pacote/partidas.csv
+M	data/coleta/sur-1/pacote/tabelas_publicadas.csv
+M	data/coleta/tri-1/pacote/classificacao_final.csv
+M	data/coleta/tri-1/pacote/clubes.csv
+M	data/coleta/tri-1/pacote/conferencia.csv
+M	data/coleta/tri-1/pacote/edicoes.csv
+M	data/coleta/tri-1/pacote/fases.csv
+M	data/coleta/tri-1/pacote/partidas.csv
+M	data/coleta/tri-1/pacote/tabelas_publicadas.csv
+M	data/coleta/usa-1/pacote/artilheiros.csv
+M	data/coleta/usa-1/pacote/cartoes.csv
+M	data/coleta/usa-1/pacote/classificacao_final.csv
+M	data/coleta/usa-1/pacote/clubes.csv
+M	data/coleta/usa-1/pacote/conferencia.csv
+M	data/coleta/usa-1/pacote/edicoes.csv
+M	data/coleta/usa-1/pacote/gols.csv
+M	data/coleta/usa-1/pacote/partidas.csv
+M	data/coleta/usa-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/can-1.md
+M	docs/coleta/crc-1.md
+M	docs/coleta/cuw-1.md
+M	docs/coleta/gua-1.md
+M	docs/coleta/hai-1.md
+M	docs/coleta/hon-1.md
+M	docs/coleta/jam-1.md
+M	docs/coleta/mex-1.md
+M	docs/coleta/pan-1.md
+M	docs/coleta/pedidos-concacaf.md
+M	docs/coleta/slv-1.md
+M	docs/coleta/sur-1.md
+M	docs/coleta/tri-1.md
+M	docs/coleta/usa-1.md
+=== 1d570c32 2026-12-09 16:44:41 -0300 Copa do Brasil 2026 e o resto da Copa do plano (revisão de 03/12)
+- Copa do Brasil 2026 incluída: 155 jogos, 126 clubes; campeão Palmeiras
+  (final 06/12, Grêmio 1-2), vice Grêmio; artilheiro Renê (Vitória), 6.
+  RSSSF até a 5ª fase; oitavas em diante pelo ogol (confere com a Wikipédia).
+- QC-007: textos de gols sem as notas em inglês (C, D e Copa); a D ganha
+  28 gols com autor.
+- Série C 1999: saem os 2 jogos anulados (Anapolina x São Raimundo,
+  Brasil x Serra).
+- baixar_ogol_clubes da Copa guarda as fichas feitas à mão (EC Operário-MT).
+- documentar, COMECE-AQUI e recado em pedidos.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-copa-do-brasil/baixar_ogol.py
+M	coleta/bra-copa-do-brasil/baixar_ogol_clubes.py
+M	coleta/bra-copa-do-brasil/edicoes.py
+M	coleta/bra-serie-c/importar.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-copa-do-brasil.md
+M	coleta/comum/documentacao/bra-serie-c.md
+M	coleta/comum/documentacao/bra-serie-d.md
+M	coleta/comum/documentar.py
+M	coleta/comum/observacao.py
+M	data/coleta/bra-copa-do-brasil/ogol/clubes.json
+A	data/coleta/bra-copa-do-brasil/ogol/copa_brasil_2026.json
+M	data/coleta/bra-copa-do-brasil/pacote/artilheiros.csv
+M	data/coleta/bra-copa-do-brasil/pacote/classificacao_final.csv
+M	data/coleta/bra-copa-do-brasil/pacote/clubes.csv
+M	data/coleta/bra-copa-do-brasil/pacote/conferencia.csv
+M	data/coleta/bra-copa-do-brasil/pacote/edicoes.csv
+M	data/coleta/bra-copa-do-brasil/pacote/fases.csv
+M	data/coleta/bra-copa-do-brasil/pacote/gols.csv
+M	data/coleta/bra-copa-do-brasil/pacote/partidas.csv
+M	data/coleta/bra-copa-do-brasil/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-copa-do-brasil/rsssfbrasil/cbr2026.htm
+A	data/coleta/bra-copa-do-brasil/wikipedia/en_2026.txt
+A	data/coleta/bra-copa-do-brasil/wikipedia/pt_2026.txt
+M	data/coleta/bra-copa-do-brasil/wikipedia/pt_lista.txt
+M	data/coleta/bra-serie-c/pacote/classificacao_final.csv
+M	data/coleta/bra-serie-c/pacote/conferencia.csv
+M	data/coleta/bra-serie-c/pacote/edicoes.csv
+M	data/coleta/bra-serie-c/pacote/fases.csv
+M	data/coleta/bra-serie-c/pacote/gols.csv
+M	data/coleta/bra-serie-c/pacote/partidas.csv
+M	data/coleta/bra-serie-d/pacote/conferencia.csv
+M	data/coleta/bra-serie-d/pacote/gols.csv
+M	data/coleta/bra-serie-d/pacote/partidas.csv
+M	data/coleta/comum/clubes_ogol.json
+M	docs/coleta/bra-copa-do-brasil.md
+M	docs/coleta/bra-serie-c.md
+M	docs/coleta/bra-serie-d.md
+M	docs/coleta/pedidos.md
+=== 7dd2abb3 2026-12-09 10:22:47 -0300 Coleta Ásia: correções da revisão de 03/12, blocos "Antes da próxima coleta" e "Errado no ar"
+KSA1-001, KSA1-002, KSA1-005, IRN1-001, IRN1-002, UAE1-001, UAE1-002, UAE1-003, UAE1-006: data da RSSSF só com o
+nome do mês (datas_rsssf.py, nos leitores de ksa-1, uae-1, irn-1 e kor-1), ano pela ordem da página, data zerada em
+seção nova, tabelas dos Emirados de 1982/83, 1985/86 e 1989/90, datas do transfermarkt no lugar das do ogol.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-asia/COMECE-AQUI.md
+A	coleta/comum-asia/datas_rsssf.py
+M	coleta/comum-asia/documentacao/README.md
+M	coleta/comum-asia/documentacao/irn-1.md
+M	coleta/comum-asia/documentacao/jpn-1.md
+M	coleta/comum-asia/documentacao/kor-1.md
+M	coleta/comum-asia/documentacao/ksa-1.md
+M	coleta/comum-asia/documentacao/uae-1.md
+M	coleta/comum-asia/documentar.py
+A	coleta/comum-asia/transfermarkt.py
+M	coleta/irn-1/importar.py
+M	coleta/irn-1/ler_rsssf.py
+M	coleta/kor-1/ler_rsssf.py
+M	coleta/ksa-1/explicacoes.py
+M	coleta/ksa-1/fontes.py
+M	coleta/ksa-1/ler_rsssf.py
+M	coleta/uae-1/fontes.py
+M	coleta/uae-1/importar.py
+M	coleta/uae-1/ler_rsssf.py
+M	data/coleta/irn-1/conferencia_detalhe.json
+M	data/coleta/irn-1/pacote/artilheiros.csv
+M	data/coleta/irn-1/pacote/conferencia.csv
+M	data/coleta/irn-1/pacote/edicoes.csv
+M	data/coleta/irn-1/pacote/gols.csv
+M	data/coleta/irn-1/pacote/partidas.csv
+A	data/coleta/irn-1/transfermarkt/2001.json
+A	data/coleta/irn-1/transfermarkt/2002.json
+A	data/coleta/irn-1/transfermarkt/2003.json
+A	data/coleta/irn-1/transfermarkt/2004.json
+A	data/coleta/irn-1/transfermarkt/2005.json
+A	data/coleta/irn-1/transfermarkt/2006.json
+A	data/coleta/irn-1/transfermarkt/2007.json
+A	data/coleta/irn-1/transfermarkt/2008.json
+A	data/coleta/irn-1/transfermarkt/2009.json
+A	data/coleta/irn-1/transfermarkt/2010.json
+A	data/coleta/irn-1/transfermarkt/2011.json
+A	data/coleta/irn-1/transfermarkt/2012.json
+A	data/coleta/irn-1/transfermarkt/2013.json
+A	data/coleta/irn-1/transfermarkt/2014.json
+A	data/coleta/irn-1/transfermarkt/2015.json
+A	data/coleta/irn-1/transfermarkt/2016.json
+A	data/coleta/irn-1/transfermarkt/2017.json
+A	data/coleta/irn-1/transfermarkt/2018.json
+A	data/coleta/irn-1/transfermarkt/2019.json
+A	data/coleta/irn-1/transfermarkt/2020.json
+A	data/coleta/irn-1/transfermarkt/2021.json
+A	data/coleta/irn-1/transfermarkt/2022.json
+A	data/coleta/irn-1/transfermarkt/2023.json
+A	data/coleta/irn-1/transfermarkt/2024.json
+A	data/coleta/irn-1/transfermarkt/2025.json
+M	data/coleta/ksa-1/conferencia_detalhe.json
+M	data/coleta/ksa-1/pacote/artilheiros.csv
+M	data/coleta/ksa-1/pacote/conferencia.csv
+M	data/coleta/ksa-1/pacote/gols.csv
+M	data/coleta/ksa-1/pacote/partidas.csv
+A	data/coleta/ksa-1/transfermarkt/1999.json
+A	data/coleta/ksa-1/transfermarkt/2000.json
+A	data/coleta/ksa-1/transfermarkt/2001.json
+A	data/coleta/ksa-1/transfermarkt/2002.json
+A	data/coleta/ksa-1/transfermarkt/2003.json
+A	data/coleta/ksa-1/transfermarkt/2004.json
+A	data/coleta/ksa-1/transfermarkt/2005.json
+A	data/coleta/ksa-1/transfermarkt/2006.json
+A	data/coleta/ksa-1/transfermarkt/2007.json
+A	data/coleta/ksa-1/transfermarkt/2008.json
+A	data/coleta/ksa-1/transfermarkt/2009.json
+A	data/coleta/ksa-1/transfermarkt/2010.json
+A	data/coleta/ksa-1/transfermarkt/2011.json
+A	data/coleta/ksa-1/transfermarkt/2012.json
+A	data/coleta/ksa-1/transfermarkt/2013.json
+A	data/coleta/ksa-1/transfermarkt/2014.json
+A	data/coleta/ksa-1/transfermarkt/2015.json
+A	data/coleta/ksa-1/transfermarkt/2016.json
+A	data/coleta/ksa-1/transfermarkt/2017.json
+A	data/coleta/ksa-1/transfermarkt/2018.json
+A	data/coleta/ksa-1/transfermarkt/2019.json
+A	data/coleta/ksa-1/transfermarkt/2020.json
+A	data/coleta/ksa-1/transfermarkt/2021.json
+A	data/coleta/ksa-1/transfermarkt/2022.json
+A	data/coleta/ksa-1/transfermarkt/2023.json
+A	data/coleta/ksa-1/transfermarkt/2024.json
+A	data/coleta/ksa-1/transfermarkt/2025.json
+M	data/coleta/uae-1/conferencia_detalhe.json
+M	data/coleta/uae-1/pacote/classificacao_final.csv
+M	data/coleta/uae-1/pacote/clubes.csv
+M	data/coleta/uae-1/pacote/conferencia.csv
+M	data/coleta/uae-1/pacote/edicoes.csv
+M	data/coleta/uae-1/pacote/gols.csv
+M	data/coleta/uae-1/pacote/partidas.csv
+M	data/coleta/uae-1/pacote/tabelas_publicadas.csv
+A	data/coleta/uae-1/transfermarkt/2005.json
+A	data/coleta/uae-1/transfermarkt/2006.json
+A	data/coleta/uae-1/transfermarkt/2007.json
+A	data/coleta/uae-1/transfermarkt/2008.json
+A	data/coleta/uae-1/transfermarkt/2009.json
+A	data/coleta/uae-1/transfermarkt/2010.json
+A	data/coleta/uae-1/transfermarkt/2011.json
+A	data/coleta/uae-1/transfermarkt/2012.json
+A	data/coleta/uae-1/transfermarkt/2013.json
+A	data/coleta/uae-1/transfermarkt/2014.json
+A	data/coleta/uae-1/transfermarkt/2015.json
+A	data/coleta/uae-1/transfermarkt/2016.json
+A	data/coleta/uae-1/transfermarkt/2017.json
+A	data/coleta/uae-1/transfermarkt/2018.json
+A	data/coleta/uae-1/transfermarkt/2019.json
+A	data/coleta/uae-1/transfermarkt/2020.json
+A	data/coleta/uae-1/transfermarkt/2021.json
+A	data/coleta/uae-1/transfermarkt/2022.json
+A	data/coleta/uae-1/transfermarkt/2023.json
+A	data/coleta/uae-1/transfermarkt/2024.json
+A	data/coleta/uae-1/transfermarkt/2025.json
+M	docs/coleta/irn-1.md
+M	docs/coleta/ksa-1.md
+M	docs/coleta/pedidos-asia.md
+M	docs/coleta/uae-1.md
+=== af7cf25f 2026-12-09 10:22:05 -0300 Revisão África (03/12): blocos "Antes da próxima coleta" e "Errado no ar"
+Regras comuns nas 13 ligas: ano da data pela janela da temporada, data com
+texto e rótulo, autores sem lixo, campeão conferido com a lista da
+Wikipédia (o importar para com campeão não reconhecido), vice da tabela
+publicada, clube com número na tabela. Errado no ar: Marrocos 1972/73 e
+1973/74, Argélia 1999/00 e 2019/20, Gana 1969 e 1970, Nigéria 1985, 1995
+e 1998, Egito 1977/78 e 1993/94. Registro dos ids em
+docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/alg-1/autores.py
+M	coleta/alg-1/explicacoes.py
+M	coleta/alg-1/importar.py
+M	coleta/alg-1/ler_rsssf.py
+M	coleta/ang-1/autores.py
+M	coleta/ang-1/importar.py
+M	coleta/ang-1/ler_rsssf.py
+M	coleta/ang-1/wiki_tabelas.py
+M	coleta/cmr-1/autores.py
+M	coleta/cmr-1/importar.py
+M	coleta/cmr-1/ler_rsssf.py
+M	coleta/cmr-1/wiki_tabelas.py
+M	coleta/cod-1/autores.py
+M	coleta/cod-1/explicacoes.py
+M	coleta/cod-1/importar.py
+M	coleta/cod-1/ler_rsssf.py
+M	coleta/cod-1/wiki_tabelas.py
+M	coleta/comum-africa/COMECE-AQUI.md
+M	coleta/comum-africa/documentacao/README.md
+M	coleta/comum-africa/documentacao/alg-1.md
+M	coleta/comum-africa/documentacao/ang-1.md
+M	coleta/comum-africa/documentacao/cmr-1.md
+M	coleta/comum-africa/documentacao/cod-1.md
+M	coleta/comum-africa/documentacao/egy-1.md
+M	coleta/comum-africa/documentacao/gha-1.md
+M	coleta/comum-africa/documentacao/mar-1.md
+M	coleta/comum-africa/documentacao/mli-1.md
+M	coleta/comum-africa/documentacao/nga-1.md
+M	coleta/comum-africa/documentacao/rsa-1.md
+M	coleta/comum-africa/documentacao/sdn-1.md
+M	coleta/comum-africa/documentacao/tan-1.md
+M	coleta/comum-africa/documentacao/tun-1.md
+M	coleta/comum-africa/rsssf_africa.py
+M	coleta/comum-africa/wikipedia.py
+M	coleta/egy-1/autores.py
+M	coleta/egy-1/clubes_egy.py
+M	coleta/egy-1/explicacoes.py
+M	coleta/egy-1/importar.py
+M	coleta/egy-1/ler_rsssf.py
+M	coleta/gha-1/autores.py
+M	coleta/gha-1/clubes_gha.py
+M	coleta/gha-1/importar.py
+M	coleta/gha-1/ler_rsssf.py
+M	coleta/gha-1/wiki_tabelas.py
+M	coleta/mar-1/autores.py
+M	coleta/mar-1/clubes_mar.py
+M	coleta/mar-1/edicoes.py
+M	coleta/mar-1/explicacoes.py
+M	coleta/mar-1/importar.py
+M	coleta/mar-1/ler_rsssf.py
+M	coleta/mar-1/wiki_tabelas.py
+M	coleta/mli-1/autores.py
+M	coleta/mli-1/importar.py
+M	coleta/mli-1/ler_rsssf.py
+M	coleta/mli-1/wiki_tabelas.py
+M	coleta/nga-1/autores.py
+M	coleta/nga-1/clubes_nga.py
+M	coleta/nga-1/edicoes.py
+M	coleta/nga-1/explicacoes.py
+M	coleta/nga-1/importar.py
+M	coleta/nga-1/ler_rsssf.py
+M	coleta/nga-1/wiki_tabelas.py
+M	coleta/rsa-1/autores.py
+M	coleta/rsa-1/importar.py
+M	coleta/rsa-1/ler_rsssf.py
+M	coleta/rsa-1/wiki_tabelas.py
+M	coleta/sdn-1/autores.py
+M	coleta/sdn-1/clubes_sdn.py
+M	coleta/sdn-1/importar.py
+M	coleta/sdn-1/ler_rsssf.py
+M	coleta/sdn-1/wiki_tabelas.py
+M	coleta/tan-1/autores.py
+M	coleta/tan-1/explicacoes.py
+M	coleta/tan-1/importar.py
+M	coleta/tan-1/ler_rsssf.py
+M	coleta/tan-1/wiki_tabelas.py
+M	coleta/tun-1/autores.py
+M	coleta/tun-1/importar.py
+M	coleta/tun-1/ler_rsssf.py
+M	data/coleta/alg-1/pacote/classificacao_final.csv
+M	data/coleta/alg-1/pacote/conferencia.csv
+M	data/coleta/alg-1/pacote/edicoes.csv
+M	data/coleta/alg-1/pacote/gols.csv
+M	data/coleta/alg-1/pacote/partidas.csv
+M	data/coleta/ang-1/pacote/conferencia.csv
+M	data/coleta/ang-1/pacote/gols.csv
+M	data/coleta/ang-1/pacote/partidas.csv
+M	data/coleta/cmr-1/pacote/conferencia.csv
+M	data/coleta/cmr-1/pacote/gols.csv
+M	data/coleta/cmr-1/pacote/partidas.csv
+M	data/coleta/cod-1/pacote/conferencia.csv
+M	data/coleta/cod-1/pacote/gols.csv
+M	data/coleta/cod-1/pacote/partidas.csv
+M	data/coleta/egy-1/pacote/classificacao_final.csv
+M	data/coleta/egy-1/pacote/clubes.csv
+M	data/coleta/egy-1/pacote/conferencia.csv
+M	data/coleta/egy-1/pacote/edicoes.csv
+M	data/coleta/egy-1/pacote/gols.csv
+M	data/coleta/egy-1/pacote/partidas.csv
+M	data/coleta/egy-1/pacote/tabelas_publicadas.csv
+M	data/coleta/gha-1/pacote/classificacao_final.csv
+M	data/coleta/gha-1/pacote/conferencia.csv
+M	data/coleta/gha-1/pacote/edicoes.csv
+M	data/coleta/gha-1/pacote/gols.csv
+M	data/coleta/gha-1/pacote/partidas.csv
+M	data/coleta/mar-1/pacote/classificacao_final.csv
+M	data/coleta/mar-1/pacote/conferencia.csv
+M	data/coleta/mar-1/pacote/edicoes.csv
+M	data/coleta/mar-1/pacote/gols.csv
+M	data/coleta/mar-1/pacote/partidas.csv
+A	data/coleta/mar-1/wikipedia/fr_1973-74.txt
+M	data/coleta/mli-1/pacote/conferencia.csv
+M	data/coleta/mli-1/pacote/gols.csv
+M	data/coleta/mli-1/pacote/partidas.csv
+M	data/coleta/nga-1/pacote/classificacao_final.csv
+M	data/coleta/nga-1/pacote/clubes.csv
+M	data/coleta/nga-1/pacote/conferencia.csv
+M	data/coleta/nga-1/pacote/edicoes.csv
+M	data/coleta/nga-1/pacote/partidas.csv
+M	data/coleta/nga-1/pacote/tabelas_publicadas.csv
+M	data/coleta/rsa-1/pacote/conferencia.csv
+M	data/coleta/rsa-1/pacote/gols.csv
+M	data/coleta/rsa-1/pacote/partidas.csv
+M	data/coleta/sdn-1/pacote/conferencia.csv
+M	data/coleta/sdn-1/pacote/partidas.csv
+M	data/coleta/tan-1/pacote/conferencia.csv
+M	data/coleta/tan-1/pacote/gols.csv
+M	data/coleta/tan-1/pacote/partidas.csv
+M	data/coleta/tun-1/pacote/conferencia.csv
+M	data/coleta/tun-1/pacote/gols.csv
+M	data/coleta/tun-1/pacote/partidas.csv
+M	docs/coleta/alg-1.md
+M	docs/coleta/ang-1.md
+M	docs/coleta/cmr-1.md
+M	docs/coleta/cod-1.md
+M	docs/coleta/egy-1.md
+M	docs/coleta/gha-1.md
+M	docs/coleta/mar-1.md
+M	docs/coleta/mli-1.md
+M	docs/coleta/nga-1.md
+M	docs/coleta/pedidos-africa.md
+M	docs/coleta/rsa-1.md
+M	docs/coleta/sdn-1.md
+M	docs/coleta/tan-1.md
+M	docs/coleta/tun-1.md
+=== cb624823 2026-12-09 10:21:22 -0300 Coleta Oceania: correções da revisão de 03/12 (14 ids)
+Leitor comum: data com "?" (FIJ1-002) e ano na janela da temporada; Samoa: excluídos no fim
+da tabela (SAM1-001) e tabela somada de 2024 (SAM1-002); Nova Caledônia 1998 com a final
+(NCL1-001) e 2001 (NCL1-002); PNG 2014: replay e Lae FC = Lae City (PNG1-001, PNG1-002);
+Fiji 2004 sem jogos repetidos (FIJ1-001); NZ: Tauranga, Takapuna, datas do ogol e das finais,
+prorrogação (NZL1-001 a 004); Taiti 1971 (TAH1-001). As 9 ligas reimportadas; registro em
+docs/coleta/pedidos-oceania.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-oceania/COMECE-AQUI.md
+M	coleta/comum-oceania/documentacao/README.md
+M	coleta/comum-oceania/documentacao/cok-1.md
+M	coleta/comum-oceania/documentacao/fij-1.md
+M	coleta/comum-oceania/documentacao/ncl-1.md
+M	coleta/comum-oceania/documentacao/nzl-1.md
+M	coleta/comum-oceania/documentacao/png-1.md
+M	coleta/comum-oceania/documentacao/sam-1.md
+M	coleta/comum-oceania/documentacao/sol-1.md
+M	coleta/comum-oceania/documentacao/tah-1.md
+M	coleta/comum-oceania/documentacao/van-1.md
+M	coleta/comum-oceania/documentar.py
+M	coleta/comum-oceania/rsssf_oce.py
+M	coleta/fij-1/explicacoes.py
+M	coleta/ncl-1/edicoes.py
+M	coleta/ncl-1/explicacoes.py
+M	coleta/nzl-1/clubes_nzl.py
+M	coleta/nzl-1/explicacoes.py
+M	coleta/nzl-1/importar.py
+M	coleta/nzl-1/ler.py
+M	coleta/png-1/clubes_png.py
+M	coleta/png-1/edicoes.py
+M	coleta/png-1/explicacoes.py
+M	coleta/png-1/importar.py
+M	coleta/png-1/ler.py
+M	coleta/sam-1/importar.py
+M	coleta/sam-1/ler.py
+M	coleta/tah-1/explicacoes.py
+M	data/coleta/cok-1/pacote/partidas.csv
+M	data/coleta/fij-1/pacote/conferencia.csv
+M	data/coleta/fij-1/pacote/partidas.csv
+M	data/coleta/ncl-1/pacote/classificacao_final.csv
+M	data/coleta/ncl-1/pacote/conferencia.csv
+M	data/coleta/ncl-1/pacote/partidas.csv
+M	data/coleta/nzl-1/pacote/classificacao_final.csv
+M	data/coleta/nzl-1/pacote/clubes.csv
+M	data/coleta/nzl-1/pacote/gols.csv
+M	data/coleta/nzl-1/pacote/partidas.csv
+M	data/coleta/nzl-1/pacote/tabelas_publicadas.csv
+M	data/coleta/png-1/pacote/classificacao_final.csv
+M	data/coleta/png-1/pacote/clubes.csv
+M	data/coleta/png-1/pacote/conferencia.csv
+M	data/coleta/png-1/pacote/edicoes.csv
+M	data/coleta/png-1/pacote/gols.csv
+M	data/coleta/png-1/pacote/partidas.csv
+M	data/coleta/png-1/pacote/tabelas_publicadas.csv
+A	data/coleta/png-1/wikipedia/2014.wiki
+M	data/coleta/sam-1/pacote/classificacao_final.csv
+M	data/coleta/sam-1/pacote/clubes.csv
+M	data/coleta/sam-1/pacote/conferencia.csv
+M	data/coleta/sam-1/pacote/edicoes.csv
+M	data/coleta/sam-1/pacote/tabelas_publicadas.csv
+M	data/coleta/sol-1/pacote/partidas.csv
+M	data/coleta/tah-1/pacote/partidas.csv
+M	data/coleta/van-1/pacote/partidas.csv
+M	docs/coleta/fij-1.md
+M	docs/coleta/ncl-1.md
+M	docs/coleta/nzl-1.md
+M	docs/coleta/pedidos-oceania.md
+M	docs/coleta/png-1.md
+M	docs/coleta/sam-1.md
+M	docs/coleta/tah-1.md
+=== 83e658c8 2026-12-09 10:20:06 -0300 Coleta Europa: Campeonato Húngaro (hun-1), 1901 a 2025/26
+124 edições (os títulos da lista da RSSSF, escopo aprovado pelo Guilherme em 09/12/2026), 23.938 jogos, 115 clubes.
+Base: matriz da Wikipédia até 1999/00 e em 2000/01-2001/02 (o ogol só tem jogos desde 2000/01 e não separa as fases
+desses anos; datas dele pelo par e placar); ogol desde 2002/03. Tabelas conferidas com a Wikipédia e a RSSSF (85
+temporadas fecham com as duas); fase nacional da era amadora pela RSSSF; W.O. "+:-" como 3-0 sem gols.
+Sem autores dos gols e cartões (sem ESPN e football-data). Recado no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-europa/COMECE-AQUI.md
+A	coleta/comum-europa/clubes_hun.py
+M	coleta/comum-europa/documentacao/README.md
+A	coleta/comum-europa/documentacao/hun-1.md
+M	coleta/comum-europa/documentar.py
+M	coleta/comum-europa/notas_wiki.py
+A	coleta/hun-1/baixar.py
+A	coleta/hun-1/edicoes.py
+A	coleta/hun-1/importar.py
+A	coleta/hun-1/wiki_titulos.json
+A	data/coleta/hun-1/ogol/edicoes.json
+A	data/coleta/hun-1/ogol/hun1_2000-01.json
+A	data/coleta/hun-1/ogol/hun1_2001-02.json
+A	data/coleta/hun-1/ogol/hun1_2002-03.json
+A	data/coleta/hun-1/ogol/hun1_2003-04.json
+A	data/coleta/hun-1/ogol/hun1_2004-05.json
+A	data/coleta/hun-1/ogol/hun1_2005-06.json
+A	data/coleta/hun-1/ogol/hun1_2006-07.json
+A	data/coleta/hun-1/ogol/hun1_2007-08.json
+A	data/coleta/hun-1/ogol/hun1_2008-09.json
+A	data/coleta/hun-1/ogol/hun1_2009-10.json
+A	data/coleta/hun-1/ogol/hun1_2010-11.json
+A	data/coleta/hun-1/ogol/hun1_2011-12.json
+A	data/coleta/hun-1/ogol/hun1_2012-13.json
+A	data/coleta/hun-1/ogol/hun1_2013-14.json
+A	data/coleta/hun-1/ogol/hun1_2014-15.json
+A	data/coleta/hun-1/ogol/hun1_2015-16.json
+A	data/coleta/hun-1/ogol/hun1_2016-17.json
+A	data/coleta/hun-1/ogol/hun1_2017-18.json
+A	data/coleta/hun-1/ogol/hun1_2018-19.json
+A	data/coleta/hun-1/ogol/hun1_2019-20.json
+A	data/coleta/hun-1/ogol/hun1_2020-21.json
+A	data/coleta/hun-1/ogol/hun1_2021-22.json
+A	data/coleta/hun-1/ogol/hun1_2022-23.json
+A	data/coleta/hun-1/ogol/hun1_2023-24.json
+A	data/coleta/hun-1/ogol/hun1_2024-25.json
+A	data/coleta/hun-1/ogol/hun1_2025-26.json
+A	data/coleta/hun-1/ogol/hun1_2026-27.json
+A	data/coleta/hun-1/pacote/artilheiros.csv
+A	data/coleta/hun-1/pacote/classificacao_final.csv
+A	data/coleta/hun-1/pacote/classificacao_rodada.csv
+A	data/coleta/hun-1/pacote/clubes.csv
+A	data/coleta/hun-1/pacote/competicao.json
+A	data/coleta/hun-1/pacote/conferencia.csv
+A	data/coleta/hun-1/pacote/edicoes.csv
+A	data/coleta/hun-1/pacote/fases.csv
+A	data/coleta/hun-1/pacote/paises.csv
+A	data/coleta/hun-1/pacote/partidas.csv
+A	data/coleta/hun-1/pacote/tabelas_publicadas.csv
+A	data/coleta/hun-1/rsssf/hong00.html
+A	data/coleta/hun-1/rsssf/hong01.html
+A	data/coleta/hun-1/rsssf/hong02.html
+A	data/coleta/hun-1/rsssf/hong03.html
+A	data/coleta/hun-1/rsssf/hong04.html
+A	data/coleta/hun-1/rsssf/hong05.html
+A	data/coleta/hun-1/rsssf/hong06.html
+A	data/coleta/hun-1/rsssf/hong07.html
+A	data/coleta/hun-1/rsssf/hong08.html
+A	data/coleta/hun-1/rsssf/hong09.html
+A	data/coleta/hun-1/rsssf/hong2010.html
+A	data/coleta/hun-1/rsssf/hong2011.html
+A	data/coleta/hun-1/rsssf/hong2012.html
+A	data/coleta/hun-1/rsssf/hong2013.html
+A	data/coleta/hun-1/rsssf/hong2014.html
+A	data/coleta/hun-1/rsssf/hong2015.html
+A	data/coleta/hun-1/rsssf/hong2016.html
+A	data/coleta/hun-1/rsssf/hong2017.html
+A	data/coleta/hun-1/rsssf/hong2018.html
+A	data/coleta/hun-1/rsssf/hong2019.html
+A	data/coleta/hun-1/rsssf/hong2020.html
+A	data/coleta/hun-1/rsssf/hong2021.html
+A	data/coleta/hun-1/rsssf/hong2022.html
+A	data/coleta/hun-1/rsssf/hong2023.html
+A	data/coleta/hun-1/rsssf/hong2024.html
+A	data/coleta/hun-1/rsssf/hong2025.html
+A	data/coleta/hun-1/rsssf/hong2026.html
+A	data/coleta/hun-1/rsssf/hong93.html
+A	data/coleta/hun-1/rsssf/hong94.html
+A	data/coleta/hun-1/rsssf/hong95.html
+A	data/coleta/hun-1/rsssf/hong96.html
+A	data/coleta/hun-1/rsssf/hong97.html
+A	data/coleta/hun-1/rsssf/hong98.html
+A	data/coleta/hun-1/rsssf/hong99.html
+A	data/coleta/hun-1/rsssf/hongchamp.html
+A	data/coleta/hun-1/rsssf/honghist1900.html
+A	data/coleta/hun-1/rsssf/honghist1910.html
+A	data/coleta/hun-1/rsssf/honghist1920.html
+A	data/coleta/hun-1/rsssf/honghist1930.html
+A	data/coleta/hun-1/rsssf/honghist1940.html
+A	data/coleta/hun-1/rsssf/honghist1950.html
+A	data/coleta/hun-1/rsssf/honghist1960.html
+A	data/coleta/hun-1/rsssf/honghist1970.html
+A	data/coleta/hun-1/rsssf/honghist1980.html
+A	data/coleta/hun-1/rsssf/hongtops.html
+A	"data/coleta/hun-1/wikipedia/1901 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1902 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1903 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1904 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1905 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1906\342\200\22307 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1907\342\200\22308 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1908\342\200\22309 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1909\342\200\22310 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1910\342\200\22311 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1911\342\200\22312 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1912\342\200\22313 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1913\342\200\22314 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1916\342\200\22317 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1917\342\200\22318 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1918\342\200\22319 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1919\342\200\22320 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1920\342\200\22321 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1921\342\200\22322 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1922\342\200\22323 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1923\342\200\22324 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1924\342\200\22325 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1925\342\200\22326 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1926\342\200\22327 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1927\342\200\22328 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1928\342\200\22329 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1929\342\200\22330 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1930\342\200\22331 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1931\342\200\22332 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1932\342\200\22333 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1933\342\200\22334 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1934\342\200\22335 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1935\342\200\22336 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1936\342\200\22337 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1937\342\200\22338 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1938\342\200\22339 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1939\342\200\22340 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1940\342\200\22341 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1941\342\200\22342 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1942\342\200\22343 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1943\342\200\22344 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1945 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1945\342\200\22346 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1946\342\200\22347 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1947\342\200\22348 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1948\342\200\22349 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1949\342\200\22350 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1950 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1951 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1952 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1953 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1954 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1955 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1957 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1957\342\200\22358 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1958\342\200\22359 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1959\342\200\22360 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1960\342\200\22361 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1961\342\200\22362 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1962\342\200\22363 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1963 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1964 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1965 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1966 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1967 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1968 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1969 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1970 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1970\342\200\22371 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1971\342\200\22372 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1972\342\200\22373 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1973\342\200\22374 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1974\342\200\22375 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1975\342\200\22376 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1976\342\200\22377 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1977\342\200\22378 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1978\342\200\22379 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1979\342\200\22380 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1980\342\200\22381 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1981\342\200\22382 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1982\342\200\22383 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1983\342\200\22384 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1984\342\200\22385 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1985\342\200\22386 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1986\342\200\22387 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1987\342\200\22388 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1988\342\200\22389 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1989\342\200\22390 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1990\342\200\22391 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1991\342\200\22392 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1992\342\200\22393 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1993\342\200\22394 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1994\342\200\22395 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1995\342\200\22396 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1996\342\200\22397 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1997\342\200\22398 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1998\342\200\22399 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/1999\342\200\2232000 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2000\342\200\22301 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2001\342\200\22302 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2002\342\200\22303 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2003\342\200\22304 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2004\342\200\22305 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2005\342\200\22306 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2006\342\200\22307 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2007\342\200\22308 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2008\342\200\22309 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2009\342\200\22310 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2010\342\200\22311 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2011\342\200\22312 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2012\342\200\22313 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2013\342\200\22314 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2014\342\200\22315 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2015\342\200\22316 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2016\342\200\22317 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2017\342\200\22318 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2018\342\200\22319 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2019\342\200\22320 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2020\342\200\22321 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2021\342\200\22322 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2022\342\200\22323 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2023\342\200\22324 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2024\342\200\22325 Nemzeti Bajnoks\303\241g I.wiki"
+A	"data/coleta/hun-1/wikipedia/2025\342\200\22326 Nemzeti Bajnoks\303\241g I.wiki"
+A	docs/coleta/hun-1.md
+M	docs/coleta/pedidos-europa.md
+=== 6f1dc428 2026-12-09 10:19:18 -0300 Coleta América do Sul: datas da Wikipédia nas copas (CHICOPA-002, VENCOPA-001)
+datas_wiki_copas.py (novo): página da edição na Wikipédia es e anexos; a data entra só num
+jogo sem data com o mesmo mandante, visitante e placar. 174 datas na ven-copa e 47 na chi-copa.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/chi-copa/importar.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/copa_rsssf.py
+A	coleta/comum-sulamerica/datas_wiki_copas.py
+M	coleta/ven-copa/importar.py
+M	data/coleta/chi-copa/pacote/partidas.csv
+A	data/coleta/chi-copa/wikipedia/es_2009.txt
+A	data/coleta/chi-copa/wikipedia/es_2010.txt
+A	data/coleta/chi-copa/wikipedia/es_2012-13.txt
+A	data/coleta/chi-copa/wikipedia/es_2017.txt
+A	data/coleta/chi-copa/wikipedia/es_2018.txt
+A	data/coleta/chi-copa/wikipedia/es_2018_anexo1.txt
+A	data/coleta/chi-copa/wikipedia/es_2018_anexo2.txt
+A	data/coleta/chi-copa/wikipedia/es_2018_anexo3.txt
+A	data/coleta/chi-copa/wikipedia/es_2018_anexo4.txt
+A	data/coleta/chi-copa/wikipedia/es_2018_anexo5.txt
+A	data/coleta/chi-copa/wikipedia/es_2018_anexo6.txt
+A	data/coleta/chi-copa/wikipedia/es_2021.txt
+A	data/coleta/chi-copa/wikipedia/es_2021_anexo1.txt
+A	data/coleta/chi-copa/wikipedia/es_2021_anexo2.txt
+A	data/coleta/chi-copa/wikipedia/es_2021_anexo3.txt
+A	data/coleta/chi-copa/wikipedia/es_2021_anexo4.txt
+A	data/coleta/chi-copa/wikipedia/es_2022_anexo1.txt
+A	data/coleta/chi-copa/wikipedia/es_2022_anexo2.txt
+A	data/coleta/chi-copa/wikipedia/es_2022_anexo3.txt
+A	data/coleta/chi-copa/wikipedia/es_2022_anexo4.txt
+A	data/coleta/chi-copa/wikipedia/es_2022_anexo5.txt
+A	data/coleta/chi-copa/wikipedia/es_2024.txt
+M	data/coleta/ven-copa/pacote/partidas.csv
+A	data/coleta/ven-copa/wikipedia/es_2007.txt
+A	data/coleta/ven-copa/wikipedia/es_2008.txt
+A	data/coleta/ven-copa/wikipedia/es_2008_anexo1.txt
+A	data/coleta/ven-copa/wikipedia/es_2009.txt
+A	data/coleta/ven-copa/wikipedia/es_2009_anexo1.txt
+A	data/coleta/ven-copa/wikipedia/es_2011.txt
+A	data/coleta/ven-copa/wikipedia/es_2012.txt
+A	data/coleta/ven-copa/wikipedia/es_2013.txt
+A	data/coleta/ven-copa/wikipedia/es_2014.txt
+A	data/coleta/ven-copa/wikipedia/es_2015.txt
+A	data/coleta/ven-copa/wikipedia/es_2016.txt
+A	data/coleta/ven-copa/wikipedia/es_2017.txt
+A	data/coleta/ven-copa/wikipedia/es_2018.txt
+A	data/coleta/ven-copa/wikipedia/es_2018_anexo1.txt
+A	data/coleta/ven-copa/wikipedia/es_2019.txt
+A	data/coleta/ven-copa/wikipedia/es_2019_anexo1.txt
+M	docs/coleta/chi-copa.md
+M	docs/coleta/pedidos-sulamerica.md
+M	docs/coleta/ven-copa.md
+=== 943f17a3 2026-12-09 10:18:36 -0300 Revisão de 03/12: Paulista A2 e Série C
+A2-018 (2004 com a 2ª fase), A2-024 (empate de posição: a ordem da página),
+RC4-013 (3 notas em português, observacao.TRADUCOES), RC4-012 (o Operário de
+1987 Branco é o CEOV), RC4-011 (nota no Mixto x Sobradinho de 1987). 18 coletas
+com teste de carga OK. Registro no fim de docs/coleta/pedidos.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-serie-c/importar.py
+M	coleta/bra-sp-2/importar.py
+M	coleta/bra-sp-2/rsssf_sp2.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-serie-c.md
+M	coleta/comum/documentacao/bra-sp-2.md
+M	coleta/comum/documentar.py
+M	coleta/comum/observacao.py
+M	data/coleta/bra-serie-c/pacote/classificacao_final.csv
+M	data/coleta/bra-serie-c/pacote/clubes.csv
+M	data/coleta/bra-serie-c/pacote/partidas.csv
+M	data/coleta/bra-sp-2/pacote/classificacao_final.csv
+M	data/coleta/bra-sp-2/pacote/conferencia.csv
+M	data/coleta/bra-sp-2/pacote/edicoes.csv
+M	data/coleta/bra-sp-2/pacote/fases.csv
+M	data/coleta/bra-sp-2/pacote/partidas.csv
+M	data/coleta/bra-sp-2/pacote/tabelas_publicadas.csv
+M	docs/coleta/bra-sp-2.md
+M	docs/coleta/pedidos.md
+=== 06a9971b 2026-12-09 09:28:00 -0300 Coleta América do Sul: correções da revisão de 03/12 (copas)
+copa_rsssf: pênaltis da nota nas colunas, vencedor nos pênaltis sem placar na observação,
+ordem_fases por edição e classificação pelas tabelas publicadas nas edições sem jogos.
+chi-copa: pênaltis de 1988, 1989, 2009 e 2012/13; ven-copa: UCV/UA Aragua, vice de 1971
+(D-57 c); col-copa: 6 placares, pênaltis de 2008, Depor FC = Atlético FC (D-65 d); ecu-copa:
+2018/19 em 2019, Liga de Cuenca = LDU de Cuenca; par-copa: 3 de Febrero; arg-copa e
+uru-copa: placares pela Wikipédia es, ESPN e AUF.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/arg-copa/importar.py
+M	coleta/chi-copa/importar.py
+M	coleta/col-copa/clubes_copa.py
+M	coleta/col-copa/importar.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/copa_rsssf.py
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/arg-2.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/chi-1.md
+M	coleta/comum-sulamerica/documentacao/col-1.md
+M	coleta/comum-sulamerica/documentacao/col-2.md
+M	coleta/comum-sulamerica/documentacao/ecu-1.md
+M	coleta/comum-sulamerica/documentacao/par-1.md
+M	coleta/comum-sulamerica/documentacao/per-1.md
+M	coleta/comum-sulamerica/documentacao/uru-1.md
+M	coleta/comum-sulamerica/documentacao/uru-2.md
+M	coleta/comum-sulamerica/documentacao/ven-1.md
+M	coleta/ecu-copa/clubes_copa.py
+M	coleta/ecu-copa/importar.py
+M	coleta/par-copa/clubes_copa.py
+M	coleta/uru-copa/importar.py
+M	coleta/ven-copa/clubes_copa.py
+M	coleta/ven-copa/importar.py
+M	data/coleta/arg-copa/pacote/classificacao_final.csv
+M	data/coleta/arg-copa/pacote/conferencia.csv
+M	data/coleta/arg-copa/pacote/edicoes.csv
+M	data/coleta/arg-copa/pacote/partidas.csv
+M	data/coleta/chi-copa/pacote/classificacao_final.csv
+M	data/coleta/chi-copa/pacote/edicoes.csv
+M	data/coleta/chi-copa/pacote/fases.csv
+M	data/coleta/chi-copa/pacote/partidas.csv
+M	data/coleta/col-copa/pacote/classificacao_final.csv
+M	data/coleta/col-copa/pacote/clubes.csv
+M	data/coleta/col-copa/pacote/conferencia.csv
+M	data/coleta/col-copa/pacote/edicoes.csv
+M	data/coleta/col-copa/pacote/partidas.csv
+M	data/coleta/col-copa/pacote/tabelas_publicadas.csv
+M	data/coleta/ecu-copa/pacote/classificacao_final.csv
+M	data/coleta/ecu-copa/pacote/clubes.csv
+M	data/coleta/ecu-copa/pacote/edicoes.csv
+M	data/coleta/ecu-copa/pacote/partidas.csv
+M	data/coleta/par-copa/pacote/classificacao_final.csv
+M	data/coleta/par-copa/pacote/clubes.csv
+M	data/coleta/par-copa/pacote/edicoes.csv
+M	data/coleta/par-copa/pacote/partidas.csv
+M	data/coleta/uru-copa/pacote/classificacao_final.csv
+M	data/coleta/uru-copa/pacote/conferencia.csv
+M	data/coleta/uru-copa/pacote/edicoes.csv
+M	data/coleta/uru-copa/pacote/gols.csv
+M	data/coleta/uru-copa/pacote/partidas.csv
+M	data/coleta/ven-copa/pacote/classificacao_final.csv
+M	data/coleta/ven-copa/pacote/clubes.csv
+M	data/coleta/ven-copa/pacote/edicoes.csv
+M	data/coleta/ven-copa/pacote/gols.csv
+M	data/coleta/ven-copa/pacote/partidas.csv
+M	docs/coleta/arg-copa.md
+M	docs/coleta/chi-copa.md
+M	docs/coleta/col-copa.md
+M	docs/coleta/ecu-copa.md
+M	docs/coleta/pedidos-sulamerica.md
+M	docs/coleta/uru-copa.md
+M	docs/coleta/ven-copa.md
+=== 0bfde9b3 2026-12-09 09:25:23 -0300 Coleta Europa: pendências da revisão de 03/12 com fontes novas
+- TUR1-007: Trabzonspor 4-0 Gaziantepspor (2011/12), pela súmula da federação (tff.org) e a tabela oficial;
+- POL1-006: artilheiros de 1934, 1950 e 1981/82 pela RSSSF (polhist) e a Wikipédia pl;
+- SUI1-006: artilheiros de 13 temporadas pelas listas das Wikipédias de e fr;
+- FR-017: pari-et-gagne.com anotado (fontes divididas, fica a base);
+- NOR1-006 e CZE1-004 conferidos (rsssf.no, eurofotbal.cz): o pacote estava certo.
+
+Complemento do recado no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-europa/documentacao/README.md
+M	coleta/comum-europa/documentacao/fra-1.md
+M	coleta/comum-europa/documentacao/pol-1.md
+M	coleta/comum-europa/documentacao/tur-1.md
+M	coleta/comum-europa/documentar.py
+M	coleta/fra-1/importar.py
+M	coleta/pol-1/importar.py
+M	coleta/sui-1/importar.py
+M	coleta/tur-1/importar.py
+M	data/coleta/pol-1/pacote/artilheiros.csv
+M	data/coleta/sui-1/pacote/artilheiros.csv
+M	data/coleta/tur-1/pacote/classificacao_final.csv
+M	data/coleta/tur-1/pacote/classificacao_rodada.csv
+M	data/coleta/tur-1/pacote/conferencia.csv
+M	data/coleta/tur-1/pacote/gols.csv
+M	data/coleta/tur-1/pacote/partidas.csv
+M	docs/coleta/fra-1.md
+M	docs/coleta/pedidos-europa.md
+M	docs/coleta/pol-1.md
+M	docs/coleta/sui-1.md
+M	docs/coleta/tur-1.md
+=== 72d186df 2026-12-09 09:24:13 -0300 Revisão de 03/12: Paulista (bra-sp-1)
+RC4-014 (clube da A2 só da repescagem fora da classificação), RC4-009 (fases
+de nível 0 na ordem da data), SP-003 (3º dividido na RSSSF: a ordem da página),
+SP-018 (1929 LAF: "0 x WO" como W.O. e um placar pelo FN), SP-017 (1971 pelo
+saldo, anotado), SP-021 (7 datas pelo FN), SP-024 (3 artilheiros pelo FN).
+Teste de carga OK. Registro no fim de docs/coleta/pedidos.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-sp-1/importar.py
+M	coleta/bra-sp-1/pacote.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-sp-1.md
+M	coleta/comum/documentar.py
+M	data/coleta/bra-sp-1/pacote/artilheiros.csv
+M	data/coleta/bra-sp-1/pacote/classificacao_final.csv
+M	data/coleta/bra-sp-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-sp-1/pacote/edicoes.csv
+M	data/coleta/bra-sp-1/pacote/fases.csv
+M	data/coleta/bra-sp-1/pacote/gols.csv
+M	data/coleta/bra-sp-1/pacote/partidas.csv
+M	docs/coleta/bra-sp-1.md
+M	docs/coleta/pedidos.md
+=== d26499cf 2026-12-09 09:19:58 -0300 Revisão: respostas de 09/12 às decisões da coleta Oceania
+- decisoes-guilherme.md: D-32 c e D-66 d a f (recomendações aceitas);
+  abertas só D-34, D-38, D-39, D-60 e D-63
+- recado-final: seção do agente Oceania com as respostas
+- COMECE-AQUI: decisões respondidas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== 437924c0 2026-12-09 09:18:32 -0300 Revisão: respostas de 09/12 às decisões da coleta África
+- decisoes-guilherme.md: D-28, D-29 e, D-44 a D-46, D-57 b, D-61,
+  D-66 a a c (recomendações aceitas)
+- recado-final: seção do agente África com as respostas
+- COMECE-AQUI: decisões respondidas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== b5732258 2026-12-09 09:16:10 -0300 Revisão: respostas de 09/12 às decisões da coleta CONCACAF
+- decisoes-guilherme.md: D-29 d e g, D-32 a, D-33, D-41 a D-43,
+  D-65 a a c (recomendações aceitas)
+- recado-final: seção do agente CONCACAF com as respostas
+- COMECE-AQUI: decisões respondidas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== f1edf96e 2026-12-09 09:14:03 -0300 Revisão: respostas de 09/12 às decisões da coleta Ásia
+- decisoes-guilherme.md: D-29 b (Paykan, um clube só) e D-53 (Japão 2026
+  com aviso, sem título)
+- recado-final: seção do agente Ásia com as respostas de 04/12 e 09/12
+- COMECE-AQUI: decisões respondidas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== ea329d18 2026-12-08 17:28:21 -0300 Coleta América do Sul: correções da revisão de 03/12 (Equatoriano, Paraguaio, Uruguaio e Peruano)
+rsssf_sul: data com o local antes ("[Cusco, Apr 11]") e fase nova zera a rodada (mata-mata sem
+rodada herdada), nas 20 competições. ecu-1: W.O. de 2025 (D-20 c), Quevedo rebaixado em 2005.
+par-1: uma grafia por estádio. uru-1: datas das finais de 1994 e 1996, placares de 1933-1959
+anotados. per-1: fase final do Regional de 1987/1988, pontos de 2022 pela es, pontos de 1912.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/arg-2.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/chi-1.md
+M	coleta/comum-sulamerica/documentacao/col-1.md
+M	coleta/comum-sulamerica/documentacao/col-2.md
+M	coleta/comum-sulamerica/documentacao/ecu-1.md
+M	coleta/comum-sulamerica/documentacao/ecu-2.md
+M	coleta/comum-sulamerica/documentacao/par-1.md
+M	coleta/comum-sulamerica/documentacao/per-1.md
+M	coleta/comum-sulamerica/documentacao/uru-1.md
+M	coleta/comum-sulamerica/documentacao/uru-2.md
+M	coleta/comum-sulamerica/documentacao/ven-1.md
+M	coleta/comum-sulamerica/rsssf_sul.py
+M	coleta/ecu-1/explicacoes.py
+M	coleta/ecu-1/importar.py
+M	coleta/par-1/importar.py
+M	coleta/per-1/edicoes.py
+M	coleta/per-1/explicacoes.py
+M	coleta/per-1/importar.py
+M	coleta/per-1/ler_rsssf.py
+M	coleta/uru-1/conferir.py
+M	coleta/uru-1/explicacoes.py
+M	data/coleta/arg-1/pacote/partidas.csv
+M	data/coleta/arg-2/pacote/partidas.csv
+M	data/coleta/bol-1/pacote/partidas.csv
+M	data/coleta/chi-1/pacote/partidas.csv
+M	data/coleta/col-1/pacote/partidas.csv
+M	data/coleta/col-2/pacote/partidas.csv
+M	data/coleta/ecu-1/pacote/classificacao_final.csv
+M	data/coleta/ecu-1/pacote/conferencia.csv
+M	data/coleta/ecu-1/pacote/partidas.csv
+M	data/coleta/par-1/pacote/partidas.csv
+M	data/coleta/per-1/pacote/classificacao_final.csv
+M	data/coleta/per-1/pacote/clubes.csv
+M	data/coleta/per-1/pacote/conferencia.csv
+M	data/coleta/per-1/pacote/edicoes.csv
+M	data/coleta/per-1/pacote/fases.csv
+M	data/coleta/per-1/pacote/partidas.csv
+M	data/coleta/per-1/pacote/tabelas_publicadas.csv
+M	data/coleta/uru-1/pacote/partidas.csv
+M	data/coleta/uru-2/pacote/partidas.csv
+M	data/coleta/ven-1/pacote/edicoes.csv
+M	data/coleta/ven-1/pacote/fases.csv
+M	data/coleta/ven-1/pacote/partidas.csv
+M	docs/coleta/ecu-1.md
+M	docs/coleta/pedidos-sulamerica.md
+M	docs/coleta/per-1.md
+M	docs/coleta/uru-1.md
+=== 2005d7a6 2026-12-08 17:25:55 -0300 CL4-022: cidade dos clubes sem cidade nos estaduais (coleta Brasil)
+Cidade pelo cabeçalho de participantes das páginas da RSSSF em
+data/coleta/comum/cidades_rsssf.csv (262 clubes), lida pelo registro.py; os
+clubes novos dos clubes_*.py passam a usar a cidade do FICHA_COMUM. Sem cidade:
+434 -> 159. Separados os clubes de cidades diferentes com o mesmo nome curto
+(Catarinense: Juventus, Atlético, Operário, União; Paranaense: Guarany de 1938).
+Catarinense 1976 recupera 9 jogos do Juventus. 18 coletas com teste de carga OK.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-al-1/clubes_al1.py
+M	coleta/bra-am-1/clubes_am1.py
+M	coleta/bra-ba-1/clubes_ba1.py
+M	coleta/bra-ce-1/clubes_ce1.py
+M	coleta/bra-copa-do-brasil/clubes_cb.py
+M	coleta/bra-go-1/clubes_go1.py
+M	coleta/bra-mg-1/clubes_mg1.py
+M	coleta/bra-mt-1/clubes_mt1.py
+M	coleta/bra-pa-1/clubes_pa1.py
+M	coleta/bra-pe-1/clubes_pe1.py
+M	coleta/bra-pr-1/clubes_pr1.py
+M	coleta/bra-pr-1/importar.py
+M	coleta/bra-rj-1/clubes_rj1.py
+M	coleta/bra-rs-1/clubes_rs1.py
+M	coleta/bra-sc-1/clubes_sc1.py
+M	coleta/bra-sc-1/importar.py
+M	coleta/bra-sc-1/rsssf_sc1.py
+M	coleta/bra-serie-c/clubes_c.py
+M	coleta/bra-serie-d/clubes_d.py
+M	coleta/bra-sp-1/clubes_sp1.py
+M	coleta/bra-sp-2/clubes_sp2.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-pr-1.md
+M	coleta/comum/documentacao/bra-sc-1.md
+M	coleta/comum/documentacao/bra-serie-c.md
+M	coleta/comum/documentar.py
+M	coleta/comum/registro.py
+M	data/coleta/bra-al-1/pacote/clubes.csv
+M	data/coleta/bra-am-1/pacote/clubes.csv
+M	data/coleta/bra-ba-1/pacote/clubes.csv
+M	data/coleta/bra-ce-1/pacote/clubes.csv
+M	data/coleta/bra-go-1/pacote/clubes.csv
+M	data/coleta/bra-mt-1/pacote/clubes.csv
+M	data/coleta/bra-pa-1/pacote/clubes.csv
+M	data/coleta/bra-pe-1/pacote/clubes.csv
+M	data/coleta/bra-pr-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pr-1/pacote/clubes.csv
+M	data/coleta/bra-pr-1/pacote/partidas.csv
+M	data/coleta/bra-rj-1/pacote/clubes.csv
+M	data/coleta/bra-rs-1/pacote/clubes.csv
+M	data/coleta/bra-sc-1/pacote/artilheiros.csv
+M	data/coleta/bra-sc-1/pacote/classificacao_final.csv
+M	data/coleta/bra-sc-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-sc-1/pacote/clubes.csv
+M	data/coleta/bra-sc-1/pacote/conferencia.csv
+M	data/coleta/bra-sc-1/pacote/edicoes.csv
+M	data/coleta/bra-sc-1/pacote/partidas.csv
+M	data/coleta/bra-sc-1/pacote/tabelas_publicadas.csv
+A	data/coleta/comum/cidades_rsssf.csv
+M	data/coleta/comum/clubes_ogol.json
+M	docs/coleta/bra-sc-1.md
+M	docs/coleta/pedidos.md
+=== 7cba511c 2026-12-08 17:06:02 -0300 Coleta Europa: correções da revisão de 03/12 (plano por liga)
+Plano docs/revisao/plano-coleta-europa.md, de Turquia a "Várias ligas": 17 ligas regeneradas
+(tur, gre, cyp, pol, sui, nor, den, bel, sco, ned, gdr, ger, cze, tch, ita, por, fra), carga OK.
+
+- fontes novas: 90minut (pol), haslund.info e Wikipédia da (den), fitbastats (sco), Wikipédia cs
+  (tch, artilheiros), transfermarkt (autores dos gols do por e do ger, coleta/comum-europa/transfermarkt.py);
+- decisões D-62 e D-64 a, c, d, e, f, g aplicadas;
+- uma grafia por jogador no clube (RC4-015) e nome usual dos artilheiros (RC4-016);
+- ita-1 antigo: datas, fases em português e mando do calendário de um lado só.
+
+Recado e pendências no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bel-1/baixar.py
+M	coleta/bel-1/importar.py
+M	coleta/comum-europa/COMECE-AQUI.md
+M	coleta/comum-europa/clubes_cyp.py
+M	coleta/comum-europa/clubes_den.py
+M	coleta/comum-europa/clubes_fra.py
+M	coleta/comum-europa/clubes_gdr.py
+M	coleta/comum-europa/clubes_ger.py
+M	coleta/comum-europa/clubes_sui.py
+M	coleta/comum-europa/clubes_tch.py
+M	coleta/comum-europa/documentacao/README.md
+M	coleta/comum-europa/documentacao/bel-1.md
+M	coleta/comum-europa/documentacao/cyp-1.md
+M	coleta/comum-europa/documentacao/cze-1.md
+M	coleta/comum-europa/documentacao/den-1.md
+M	coleta/comum-europa/documentacao/fra-1.md
+M	coleta/comum-europa/documentacao/gdr-1.md
+M	coleta/comum-europa/documentacao/ger-1.md
+M	coleta/comum-europa/documentacao/ita-1.md
+M	coleta/comum-europa/documentacao/ned-1.md
+M	coleta/comum-europa/documentacao/nor-1.md
+M	coleta/comum-europa/documentacao/pol-1.md
+M	coleta/comum-europa/documentacao/por-1.md
+M	coleta/comum-europa/documentacao/sco-1.md
+M	coleta/comum-europa/documentacao/sui-1.md
+M	coleta/comum-europa/documentacao/tch-1.md
+M	coleta/comum-europa/documentacao/tur-1.md
+M	coleta/comum-europa/documentar.py
+M	coleta/comum-europa/nomes_jogadores.py
+M	coleta/comum-europa/ogol_ficha.py
+M	coleta/comum-europa/pacote.py
+A	coleta/comum-europa/transfermarkt.py
+M	coleta/cyp-1/importar.py
+M	coleta/cze-1/importar.py
+M	coleta/den-1/baixar.py
+M	coleta/den-1/importar.py
+M	coleta/fra-1/importar.py
+M	coleta/gdr-1/importar.py
+M	coleta/gdr-1/rsssf_gdr.py
+M	coleta/ger-1/baixar.py
+M	coleta/ger-1/importar.py
+M	coleta/gre-1/antigo.py
+M	coleta/gre-1/importar.py
+M	coleta/ita-1/antigo.py
+M	coleta/ita-1/wiki_antigo.py
+M	coleta/ned-1/importar.py
+M	coleta/nor-1/importar.py
+M	coleta/pol-1/baixar.py
+M	coleta/pol-1/importar.py
+M	coleta/pol-1/rsssf_pol.py
+M	coleta/por-1/baixar.py
+M	coleta/por-1/importar.py
+M	coleta/sco-1/baixar.py
+M	coleta/sco-1/importar.py
+M	coleta/sui-1/importar.py
+M	coleta/sui-1/rsssf_sui.py
+M	coleta/tch-1/baixar.py
+M	coleta/tch-1/importar.py
+M	coleta/tur-1/antigo.py
+M	coleta/tur-1/importar.py
+M	data/coleta/bel-1/pacote/artilheiros.csv
+M	data/coleta/bel-1/pacote/cartoes.csv
+M	data/coleta/bel-1/pacote/classificacao_final.csv
+M	data/coleta/bel-1/pacote/gols.csv
+A	data/coleta/bel-1/wikipedia/Belgian Pro League top scorers.wiki
+M	data/coleta/cyp-1/pacote/artilheiros.csv
+M	data/coleta/cyp-1/pacote/classificacao_final.csv
+M	data/coleta/cyp-1/pacote/classificacao_rodada.csv
+M	data/coleta/cyp-1/pacote/clubes.csv
+M	data/coleta/cyp-1/pacote/conferencia.csv
+M	data/coleta/cyp-1/pacote/edicoes.csv
+M	data/coleta/cyp-1/pacote/fases.csv
+M	data/coleta/cyp-1/pacote/partidas.csv
+M	data/coleta/cyp-1/pacote/tabelas_publicadas.csv
+M	data/coleta/cze-1/pacote/edicoes.csv
+M	data/coleta/cze-1/pacote/gols.csv
+M	data/coleta/cze-1/pacote/partidas.csv
+A	data/coleta/den-1/haslund/1945-46.html
+A	data/coleta/den-1/haslund/1946-47.html
+A	data/coleta/den-1/haslund/1947-48.html
+A	data/coleta/den-1/haslund/1948-49.html
+A	data/coleta/den-1/haslund/1949-50.html
+A	data/coleta/den-1/haslund/1950-51.html
+A	data/coleta/den-1/haslund/1951-52.html
+A	data/coleta/den-1/haslund/1952-53.html
+A	data/coleta/den-1/haslund/1953-54.html
+A	data/coleta/den-1/haslund/1954-55.html
+A	data/coleta/den-1/haslund/1955-56.html
+A	data/coleta/den-1/haslund/1956-57.html
+A	data/coleta/den-1/haslund/1958.html
+A	data/coleta/den-1/haslund/1959.html
+A	data/coleta/den-1/haslund/1960.html
+A	data/coleta/den-1/haslund/1961.html
+A	data/coleta/den-1/haslund/1962.html
+A	data/coleta/den-1/haslund/1963.html
+A	data/coleta/den-1/haslund/1964.html
+A	data/coleta/den-1/haslund/1965.html
+A	data/coleta/den-1/haslund/1966.html
+A	data/coleta/den-1/haslund/1967.html
+A	data/coleta/den-1/haslund/1968.html
+A	data/coleta/den-1/haslund/1969.html
+A	data/coleta/den-1/haslund/1970.html
+A	data/coleta/den-1/haslund/1971.html
+A	data/coleta/den-1/haslund/1972.html
+A	data/coleta/den-1/haslund/1973.html
+A	data/coleta/den-1/haslund/1974.html
+A	data/coleta/den-1/haslund/1975.html
+A	data/coleta/den-1/haslund/1976.html
+A	data/coleta/den-1/haslund/1977.html
+A	data/coleta/den-1/haslund/1978.html
+A	data/coleta/den-1/haslund/1979.html
+A	data/coleta/den-1/haslund/1980.html
+A	data/coleta/den-1/haslund/1981.html
+A	data/coleta/den-1/haslund/1982.html
+A	data/coleta/den-1/haslund/1983.html
+A	data/coleta/den-1/haslund/1984.html
+A	data/coleta/den-1/haslund/1985.html
+A	data/coleta/den-1/haslund/1986.html
+A	data/coleta/den-1/haslund/1987.html
+A	data/coleta/den-1/haslund/1988.html
+A	data/coleta/den-1/haslund/1989.html
+A	data/coleta/den-1/haslund/1990.html
+M	data/coleta/den-1/pacote/artilheiros.csv
+M	data/coleta/den-1/pacote/cartoes.csv
+M	data/coleta/den-1/pacote/classificacao_final.csv
+M	data/coleta/den-1/pacote/classificacao_rodada.csv
+M	data/coleta/den-1/pacote/clubes.csv
+M	data/coleta/den-1/pacote/conferencia.csv
+M	data/coleta/den-1/pacote/edicoes.csv
+M	data/coleta/den-1/pacote/gols.csv
+M	data/coleta/den-1/pacote/partidas.csv
+M	data/coleta/den-1/pacote/tabelas_publicadas.csv
+A	data/coleta/den-1/wikipedia-da/Topscorere_i_Danmarksturneringen_i_fodbold.wiki
+M	data/coleta/fra-1/pacote/artilheiros.csv
+M	data/coleta/fra-1/pacote/cartoes.csv
+M	data/coleta/fra-1/pacote/classificacao_final.csv
+M	data/coleta/fra-1/pacote/classificacao_rodada.csv
+M	data/coleta/fra-1/pacote/clubes.csv
+M	data/coleta/fra-1/pacote/gols.csv
+M	data/coleta/fra-1/pacote/partidas.csv
+M	data/coleta/fra-1/pacote/tabelas_publicadas.csv
+M	data/coleta/gdr-1/pacote/artilheiros.csv
+M	data/coleta/gdr-1/pacote/classificacao_final.csv
+M	data/coleta/gdr-1/pacote/classificacao_rodada.csv
+M	data/coleta/gdr-1/pacote/clubes.csv
+M	data/coleta/gdr-1/pacote/conferencia.csv
+M	data/coleta/gdr-1/pacote/fases.csv
+M	data/coleta/gdr-1/pacote/partidas.csv
+M	data/coleta/gdr-1/pacote/tabelas_publicadas.csv
+M	data/coleta/ger-1/pacote/artilheiros.csv
+M	data/coleta/ger-1/pacote/cartoes.csv
+M	data/coleta/ger-1/pacote/classificacao_final.csv
+M	data/coleta/ger-1/pacote/clubes.csv
+M	data/coleta/ger-1/pacote/conferencia.csv
+M	data/coleta/ger-1/pacote/edicoes.csv
+M	data/coleta/ger-1/pacote/gols.csv
+M	data/coleta/ger-1/pacote/partidas.csv
+A	data/coleta/ger-1/tm_pendentes.json
+M	data/coleta/gre-1/pacote/artilheiros.csv
+M	data/coleta/gre-1/pacote/cartoes.csv
+M	data/coleta/gre-1/pacote/classificacao_final.csv
+M	data/coleta/gre-1/pacote/estatisticas.csv
+M	data/coleta/gre-1/pacote/gols.csv
+M	data/coleta/gre-1/pacote/partidas.csv
+M	data/coleta/ita-1/pacote/cartoes.csv
+M	data/coleta/ita-1/pacote/classificacao_final.csv
+M	data/coleta/ita-1/pacote/clubes.csv
+M	data/coleta/ita-1/pacote/conferencia.csv
+M	data/coleta/ita-1/pacote/edicoes.csv
+M	data/coleta/ita-1/pacote/fases.csv
+M	data/coleta/ita-1/pacote/gols.csv
+M	data/coleta/ita-1/pacote/partidas.csv
+M	data/coleta/ita-1/pacote/tabelas_publicadas.csv
+M	data/coleta/ned-1/pacote/artilheiros.csv
+M	data/coleta/ned-1/pacote/cartoes.csv
+M	data/coleta/ned-1/pacote/classificacao_final.csv
+M	data/coleta/ned-1/pacote/classificacao_rodada.csv
+M	data/coleta/ned-1/pacote/gols.csv
+M	data/coleta/ned-1/pacote/partidas.csv
+M	data/coleta/nor-1/pacote/cartoes.csv
+M	data/coleta/nor-1/pacote/classificacao_final.csv
+M	data/coleta/nor-1/pacote/classificacao_rodada.csv
+M	data/coleta/nor-1/pacote/conferencia.csv
+M	data/coleta/nor-1/pacote/gols.csv
+M	data/coleta/nor-1/pacote/partidas.csv
+A	data/coleta/pol-1/90minut/pol1_1927.json
+A	data/coleta/pol-1/90minut/pol1_1928.json
+A	data/coleta/pol-1/90minut/pol1_1929.json
+A	data/coleta/pol-1/90minut/pol1_1930.json
+A	data/coleta/pol-1/90minut/pol1_1931.json
+A	data/coleta/pol-1/90minut/pol1_1932.json
+A	data/coleta/pol-1/90minut/pol1_1933.json
+A	data/coleta/pol-1/90minut/pol1_1934.json
+A	data/coleta/pol-1/90minut/pol1_1935.json
+A	data/coleta/pol-1/90minut/pol1_1936.json
+A	data/coleta/pol-1/90minut/pol1_1937.json
+A	data/coleta/pol-1/90minut/pol1_1938.json
+A	data/coleta/pol-1/90minut/pol1_1948.json
+A	data/coleta/pol-1/90minut/pol1_1949.json
+A	data/coleta/pol-1/90minut/pol1_1950.json
+A	data/coleta/pol-1/90minut/pol1_1951.json
+A	data/coleta/pol-1/90minut/pol1_1952.json
+A	data/coleta/pol-1/90minut/pol1_1953.json
+A	data/coleta/pol-1/90minut/pol1_1954.json
+A	data/coleta/pol-1/90minut/pol1_1955.json
+A	data/coleta/pol-1/90minut/pol1_1956.json
+A	data/coleta/pol-1/90minut/pol1_1957.json
+A	data/coleta/pol-1/90minut/pol1_1958.json
+A	data/coleta/pol-1/90minut/pol1_1959.json
+A	data/coleta/pol-1/90minut/pol1_1960.json
+A	data/coleta/pol-1/90minut/pol1_1961.json
+A	data/coleta/pol-1/90minut/pol1_1962-63.json
+A	data/coleta/pol-1/90minut/pol1_1962.json
+A	data/coleta/pol-1/90minut/pol1_1963-64.json
+A	data/coleta/pol-1/90minut/pol1_1964-65.json
+A	data/coleta/pol-1/90minut/pol1_1965-66.json
+A	data/coleta/pol-1/90minut/pol1_1966-67.json
+A	data/coleta/pol-1/90minut/pol1_1967-68.json
+A	data/coleta/pol-1/90minut/pol1_1968-69.json
+A	data/coleta/pol-1/90minut/pol1_1969-70.json
+A	data/coleta/pol-1/90minut/pol1_1970-71.json
+A	data/coleta/pol-1/90minut/pol1_1971-72.json
+A	data/coleta/pol-1/90minut/pol1_1972-73.json
+A	data/coleta/pol-1/90minut/pol1_1973-74.json
+A	data/coleta/pol-1/90minut/pol1_1974-75.json
+A	data/coleta/pol-1/90minut/pol1_1975-76.json
+A	data/coleta/pol-1/90minut/pol1_1976-77.json
+A	data/coleta/pol-1/90minut/pol1_1977-78.json
+A	data/coleta/pol-1/90minut/pol1_1978-79.json
+A	data/coleta/pol-1/90minut/pol1_1979-80.json
+A	data/coleta/pol-1/90minut/pol1_1980-81.json
+A	data/coleta/pol-1/90minut/pol1_1981-82.json
+A	data/coleta/pol-1/90minut/pol1_1982-83.json
+A	data/coleta/pol-1/90minut/pol1_1983-84.json
+A	data/coleta/pol-1/90minut/pol1_1984-85.json
+A	data/coleta/pol-1/90minut/pol1_1985-86.json
+A	data/coleta/pol-1/90minut/pol1_1986-87.json
+A	data/coleta/pol-1/90minut/pol1_1987-88.json
+A	data/coleta/pol-1/90minut/pol1_1988-89.json
+A	data/coleta/pol-1/90minut/pol1_1989-90.json
+A	data/coleta/pol-1/90minut/pol1_1990-91.json
+A	data/coleta/pol-1/90minut/pol1_1991-92.json
+A	data/coleta/pol-1/90minut/pol1_1992-93.json
+A	data/coleta/pol-1/90minut/pol1_1993-94.json
+A	data/coleta/pol-1/90minut/pol1_1994-95.json
+A	data/coleta/pol-1/90minut/pol1_1995-96.json
+A	data/coleta/pol-1/90minut/pol1_1996-97.json
+A	data/coleta/pol-1/90minut/pol1_1997-98.json
+A	data/coleta/pol-1/90minut/pol1_1998-99.json
+A	data/coleta/pol-1/90minut/pol1_1999-00.json
+A	data/coleta/pol-1/90minut/pol1_2000-01.json
+A	data/coleta/pol-1/90minut/pol1_2001-02.json
+A	data/coleta/pol-1/90minut/pol1_2002-03.json
+A	data/coleta/pol-1/90minut/pol1_2003-04.json
+A	data/coleta/pol-1/90minut/pol1_2004-05.json
+A	data/coleta/pol-1/90minut/pol1_2005-06.json
+A	data/coleta/pol-1/90minut/pol1_2006-07.json
+A	data/coleta/pol-1/90minut/pol1_2007-08.json
+A	data/coleta/pol-1/90minut/pol1_2008-09.json
+A	data/coleta/pol-1/90minut/pol1_2009-10.json
+A	data/coleta/pol-1/90minut/pol1_2010-11.json
+A	data/coleta/pol-1/90minut/pol1_2011-12.json
+A	data/coleta/pol-1/90minut/pol1_2012-13.json
+A	data/coleta/pol-1/90minut/pol1_2013-14.json
+A	data/coleta/pol-1/90minut/pol1_2014-15.json
+A	data/coleta/pol-1/90minut/pol1_2015-16.json
+A	data/coleta/pol-1/90minut/pol1_2016-17.json
+A	data/coleta/pol-1/90minut/pol1_2017-18.json
+A	data/coleta/pol-1/90minut/pol1_2018-19.json
+A	data/coleta/pol-1/90minut/pol1_2019-20.json
+A	data/coleta/pol-1/90minut/pol1_2020-21.json
+A	data/coleta/pol-1/90minut/pol1_2021-22.json
+A	data/coleta/pol-1/90minut/pol1_2022-23.json
+A	data/coleta/pol-1/90minut/pol1_2023-24.json
+A	data/coleta/pol-1/90minut/pol1_2024-25.json
+A	data/coleta/pol-1/90minut/pol1_2025-26.json
+M	data/coleta/pol-1/pacote/artilheiros.csv
+M	data/coleta/pol-1/pacote/classificacao_final.csv
+M	data/coleta/pol-1/pacote/clubes.csv
+M	data/coleta/pol-1/pacote/conferencia.csv
+M	data/coleta/pol-1/pacote/partidas.csv
+M	data/coleta/pol-1/pacote/tabelas_publicadas.csv
+M	data/coleta/por-1/pacote/artilheiros.csv
+M	data/coleta/por-1/pacote/cartoes.csv
+M	data/coleta/por-1/pacote/conferencia.csv
+M	data/coleta/por-1/pacote/gols.csv
+A	data/coleta/por-1/tm_pendentes.json
+A	data/coleta/sco-1/fitbastats/sco1_1890.json
+A	data/coleta/sco-1/fitbastats/sco1_1891.json
+A	data/coleta/sco-1/fitbastats/sco1_1894.json
+A	data/coleta/sco-1/fitbastats/sco1_1896.json
+A	data/coleta/sco-1/fitbastats/sco1_1912.json
+A	data/coleta/sco-1/fitbastats/sco1_1916.json
+A	data/coleta/sco-1/fitbastats/sco1_1923.json
+A	data/coleta/sco-1/fitbastats/sco1_1924.json
+A	data/coleta/sco-1/fitbastats/sco1_1928.json
+A	data/coleta/sco-1/fitbastats/sco1_1976.json
+A	data/coleta/sco-1/fitbastats/sco1_1977.json
+A	data/coleta/sco-1/fitbastats/sco1_1978.json
+A	data/coleta/sco-1/fitbastats/sco1_1979.json
+A	data/coleta/sco-1/fitbastats/sco1_1983.json
+M	data/coleta/sco-1/pacote/artilheiros.csv
+M	data/coleta/sco-1/pacote/cartoes.csv
+M	data/coleta/sco-1/pacote/classificacao_final.csv
+M	data/coleta/sco-1/pacote/classificacao_rodada.csv
+M	data/coleta/sco-1/pacote/estatisticas.csv
+M	data/coleta/sco-1/pacote/gols.csv
+M	data/coleta/sco-1/pacote/partidas.csv
+M	data/coleta/sui-1/pacote/cartoes.csv
+M	data/coleta/sui-1/pacote/classificacao_final.csv
+M	data/coleta/sui-1/pacote/clubes.csv
+M	data/coleta/sui-1/pacote/edicoes.csv
+M	data/coleta/sui-1/pacote/gols.csv
+M	data/coleta/sui-1/pacote/partidas.csv
+M	data/coleta/sui-1/pacote/tabelas_publicadas.csv
+A	data/coleta/tch-1/pacote/artilheiros.csv
+M	data/coleta/tch-1/pacote/classificacao_final.csv
+M	data/coleta/tch-1/pacote/clubes.csv
+M	data/coleta/tch-1/pacote/partidas.csv
+M	data/coleta/tch-1/pacote/tabelas_publicadas.csv
+A	"data/coleta/tch-1/wikipedia-cs/Fotbalov\303\241 liga \304\214eskoslovenska.wiki"
+M	data/coleta/tur-1/pacote/artilheiros.csv
+M	data/coleta/tur-1/pacote/cartoes.csv
+M	data/coleta/tur-1/pacote/classificacao_final.csv
+M	data/coleta/tur-1/pacote/competicao.json
+M	data/coleta/tur-1/pacote/edicoes.csv
+M	data/coleta/tur-1/pacote/fases.csv
+M	data/coleta/tur-1/pacote/gols.csv
+M	data/coleta/tur-1/pacote/partidas.csv
+A	data/coleta/tur-1/wikipedia-tr/Turkiye_futbol_sampiyonlari_listesi.wiki
+M	docs/coleta/bel-1.md
+M	docs/coleta/cyp-1.md
+M	docs/coleta/cze-1.md
+M	docs/coleta/den-1.md
+M	docs/coleta/fra-1.md
+M	docs/coleta/gdr-1.md
+M	docs/coleta/ger-1.md
+M	docs/coleta/gre-1.md
+M	docs/coleta/ita-1.md
+M	docs/coleta/ned-1.md
+M	docs/coleta/nor-1.md
+M	docs/coleta/pedidos-europa.md
+M	docs/coleta/pol-1.md
+M	docs/coleta/por-1.md
+M	docs/coleta/sco-1.md
+M	docs/coleta/sui-1.md
+M	docs/coleta/tch-1.md
+M	docs/coleta/tur-1.md
+=== c2307357 2026-12-08 17:04:50 -0300 Coleta América do Sul: correções da revisão de 03/12 (2ªs divisões)
+arg-2: Talleres (RE) principal em 1939, grupo do rebaixamento de 1970, interzonais de 1996/97
+e reducido de 2024 sem repetidos, 2014 sem campeão (D-49), sem vice quando não há campeão.
+ecu-2: vices da lista (1974-1999), cidades, Serie B 2026, Leones de Atuntaqui.
+uru-2: vices de 1961-2008/09 pela Wikipédia es.
+col-2: 2025-I e 2025-II (D-48), vice de 2002 Alianza Petrolera (D-57), nomes e cidades.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/arg-2/conferir.py
+M	coleta/arg-2/edicoes.py
+M	coleta/arg-2/explicacoes.py
+M	coleta/arg-2/importar.py
+M	coleta/arg-2/ler_rsssf.py
+M	coleta/col-2/edicoes.py
+M	coleta/col-2/explicacoes.py
+M	coleta/col-2/importar.py
+M	coleta/col-2/ler_rsssf.py
+M	coleta/col-2/wikipedia_jogos.py
+M	coleta/col-copa/clubes_copa.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/arg-2.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/col-2.md
+M	coleta/comum-sulamerica/documentacao/ecu-2.md
+M	coleta/comum-sulamerica/documentacao/uru-2.md
+M	coleta/comum-sulamerica/documentacao/ven-1.md
+M	coleta/comum-sulamerica/documentar.py
+M	coleta/ecu-2/baixar_wikipedia.py
+M	coleta/ecu-2/clubes_ecu2.py
+M	coleta/ecu-2/edicoes.py
+M	coleta/ecu-2/importar.py
+M	coleta/ecu-2/ler_rsssf.py
+M	coleta/ecu-copa/clubes_copa.py
+M	coleta/uru-2/campeoes_wiki.py
+M	coleta/uru-2/importar.py
+M	data/coleta/arg-2/pacote/cartoes.csv
+M	data/coleta/arg-2/pacote/classificacao_final.csv
+M	data/coleta/arg-2/pacote/clubes.csv
+M	data/coleta/arg-2/pacote/conferencia.csv
+M	data/coleta/arg-2/pacote/edicoes.csv
+M	data/coleta/arg-2/pacote/fases.csv
+M	data/coleta/arg-2/pacote/gols.csv
+M	data/coleta/arg-2/pacote/partidas.csv
+M	data/coleta/arg-2/pacote/tabelas_publicadas.csv
+M	data/coleta/col-2/pacote/classificacao_final.csv
+M	data/coleta/col-2/pacote/clubes.csv
+M	data/coleta/col-2/pacote/competicao.json
+M	data/coleta/col-2/pacote/conferencia.csv
+M	data/coleta/col-2/pacote/edicoes.csv
+M	data/coleta/col-2/pacote/fases.csv
+M	data/coleta/col-2/pacote/partidas.csv
+M	data/coleta/col-2/pacote/tabelas_publicadas.csv
+M	data/coleta/col-copa/pacote/clubes.csv
+M	data/coleta/ecu-2/pacote/classificacao_final.csv
+M	data/coleta/ecu-2/pacote/clubes.csv
+M	data/coleta/ecu-2/pacote/conferencia.csv
+M	data/coleta/ecu-2/pacote/edicoes.csv
+M	data/coleta/ecu-2/pacote/fases.csv
+M	data/coleta/ecu-2/pacote/partidas.csv
+M	data/coleta/ecu-2/pacote/tabelas_publicadas.csv
+A	data/coleta/ecu-2/wikipedia/es_2026.txt
+M	data/coleta/ecu-copa/pacote/classificacao_final.csv
+M	data/coleta/ecu-copa/pacote/clubes.csv
+M	data/coleta/ecu-copa/pacote/edicoes.csv
+M	data/coleta/ecu-copa/pacote/partidas.csv
+M	data/coleta/uru-2/pacote/edicoes.csv
+M	docs/coleta/arg-2.md
+M	docs/coleta/col-2.md
+M	docs/coleta/ecu-2.md
+M	docs/coleta/pedidos-sulamerica.md
+=== 4434a244 2026-12-08 17:04:03 -0300 Revisão de 03/12: estaduais do Carioca ao Mineiro (coleta Brasil)
+Plano docs/revisao/plano-coleta-brasil.md, de cima para baixo, do Carioca ao
+Mineiro, com as decisões de 04/12 (D-27, D-56, Goiano 2000, nomes com a cidade).
+Código comum: placares_corrigidos.py e fases_corrigidas.py novos; datas_corrigidas.py
+casa pelo placar o mesmo confronto no mesmo dia. 18 coletas reimportadas, teste de
+carga OK. Registro por id no fim de docs/coleta/pedidos.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-al-1/clubes_al1.py
+M	coleta/bra-al-1/importar.py
+M	coleta/bra-al-1/pacote.py
+M	coleta/bra-al-1/rsssf_al1.py
+M	coleta/bra-am-1/clubes_am1.py
+M	coleta/bra-am-1/importar.py
+M	coleta/bra-am-1/pacote.py
+M	coleta/bra-ba-1/clubes_ba1.py
+M	coleta/bra-ba-1/importar.py
+M	coleta/bra-ba-1/pacote.py
+M	coleta/bra-ce-1/clubes_ce1.py
+M	coleta/bra-ce-1/importar.py
+M	coleta/bra-ce-1/rsssf_ce1.py
+M	coleta/bra-copa-do-brasil/clubes_cb.py
+M	coleta/bra-go-1/clubes_go1.py
+M	coleta/bra-go-1/importar.py
+M	coleta/bra-go-1/pacote.py
+M	coleta/bra-go-1/rsssf_go1.py
+M	coleta/bra-mg-1/clubes_mg1.py
+M	coleta/bra-mg-1/importar.py
+M	coleta/bra-mg-1/pacote.py
+M	coleta/bra-mt-1/clubes_mt1.py
+M	coleta/bra-mt-1/importar.py
+M	coleta/bra-mt-1/pacote.py
+M	coleta/bra-mt-1/rsssf_mt1.py
+M	coleta/bra-pa-1/clubes_pa1.py
+M	coleta/bra-pa-1/importar.py
+M	coleta/bra-pa-1/rsssf_pa1.py
+M	coleta/bra-pe-1/clubes_pe1.py
+M	coleta/bra-pe-1/importar.py
+M	coleta/bra-pe-1/rsssf_pe1.py
+M	coleta/bra-pr-1/clubes_pr1.py
+M	coleta/bra-pr-1/importar.py
+M	coleta/bra-pr-1/pacote.py
+M	coleta/bra-rj-1/clubes_rj1.py
+M	coleta/bra-rj-1/importar.py
+M	coleta/bra-rj-1/rsssf_rj1.py
+M	coleta/bra-rs-1/clubes_rs1.py
+M	coleta/bra-rs-1/edicoes.py
+M	coleta/bra-rs-1/explicacoes.py
+M	coleta/bra-rs-1/importar.py
+M	coleta/bra-rs-1/pacote.py
+M	coleta/bra-rs-1/rsssf_rs1.py
+M	coleta/bra-sc-1/clubes_sc1.py
+M	coleta/bra-sc-1/importar.py
+M	coleta/bra-sc-1/pacote.py
+M	coleta/bra-sc-1/rsssf_sc1.py
+M	coleta/bra-serie-c/clubes_c.py
+M	coleta/bra-serie-d/clubes_d.py
+M	coleta/bra-sp-1/clubes_sp1.py
+M	coleta/bra-sp-2/clubes_sp2.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/datas_corrigidas.py
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-al-1.md
+M	coleta/comum/documentacao/bra-am-1.md
+M	coleta/comum/documentacao/bra-ba-1.md
+M	coleta/comum/documentacao/bra-ce-1.md
+M	coleta/comum/documentacao/bra-go-1.md
+M	coleta/comum/documentacao/bra-mg-1.md
+M	coleta/comum/documentacao/bra-mt-1.md
+M	coleta/comum/documentacao/bra-pa-1.md
+M	coleta/comum/documentacao/bra-pe-1.md
+M	coleta/comum/documentacao/bra-pr-1.md
+M	coleta/comum/documentacao/bra-rj-1.md
+M	coleta/comum/documentacao/bra-rs-1.md
+M	coleta/comum/documentacao/bra-sc-1.md
+M	coleta/comum/documentacao/bra-serie-c.md
+M	coleta/comum/documentacao/bra-serie-d.md
+M	coleta/comum/documentacao/bra-sp-1.md
+M	coleta/comum/documentacao/bra-sp-2.md
+A	coleta/comum/fases_corrigidas.py
+A	coleta/comum/placares_corrigidos.py
+M	coleta/comum/registro.py
+A	data/coleta/bra-al-1/datas_corrigidas.csv
+M	data/coleta/bra-al-1/pacote/artilheiros.csv
+M	data/coleta/bra-al-1/pacote/classificacao_final.csv
+M	data/coleta/bra-al-1/pacote/conferencia.csv
+M	data/coleta/bra-al-1/pacote/edicoes.csv
+M	data/coleta/bra-al-1/pacote/fases.csv
+M	data/coleta/bra-al-1/pacote/gols.csv
+M	data/coleta/bra-al-1/pacote/partidas.csv
+M	data/coleta/bra-am-1/pacote/artilheiros.csv
+M	data/coleta/bra-am-1/pacote/conferencia.csv
+M	data/coleta/bra-am-1/pacote/edicoes.csv
+M	data/coleta/bra-am-1/pacote/gols.csv
+M	data/coleta/bra-am-1/pacote/partidas.csv
+A	data/coleta/bra-ba-1/datas_corrigidas.csv
+M	data/coleta/bra-ba-1/pacote/artilheiros.csv
+M	data/coleta/bra-ba-1/pacote/fases.csv
+M	data/coleta/bra-ba-1/pacote/gols.csv
+M	data/coleta/bra-ba-1/pacote/partidas.csv
+A	data/coleta/bra-ce-1/datas_corrigidas.csv
+M	data/coleta/bra-ce-1/pacote/classificacao_final.csv
+M	data/coleta/bra-ce-1/pacote/conferencia.csv
+M	data/coleta/bra-ce-1/pacote/edicoes.csv
+M	data/coleta/bra-ce-1/pacote/gols.csv
+M	data/coleta/bra-ce-1/pacote/partidas.csv
+M	data/coleta/bra-ce-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-ce-1/placares_corrigidos.csv
+M	data/coleta/bra-go-1/pacote/artilheiros.csv
+M	data/coleta/bra-go-1/pacote/classificacao_final.csv
+M	data/coleta/bra-go-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-go-1/pacote/clubes.csv
+M	data/coleta/bra-go-1/pacote/conferencia.csv
+M	data/coleta/bra-go-1/pacote/edicoes.csv
+M	data/coleta/bra-go-1/pacote/fases.csv
+M	data/coleta/bra-go-1/pacote/partidas.csv
+M	data/coleta/bra-go-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-go-1/placares_corrigidos.csv
+A	data/coleta/bra-mg-1/datas_corrigidas.csv
+M	data/coleta/bra-mg-1/pacote/artilheiros.csv
+M	data/coleta/bra-mg-1/pacote/conferencia.csv
+M	data/coleta/bra-mg-1/pacote/edicoes.csv
+M	data/coleta/bra-mg-1/pacote/gols.csv
+M	data/coleta/bra-mg-1/pacote/partidas.csv
+M	data/coleta/bra-mt-1/pacote/artilheiros.csv
+M	data/coleta/bra-mt-1/pacote/classificacao_final.csv
+M	data/coleta/bra-mt-1/pacote/clubes.csv
+M	data/coleta/bra-mt-1/pacote/conferencia.csv
+M	data/coleta/bra-mt-1/pacote/edicoes.csv
+M	data/coleta/bra-mt-1/pacote/fases.csv
+M	data/coleta/bra-mt-1/pacote/gols.csv
+M	data/coleta/bra-mt-1/pacote/partidas.csv
+M	data/coleta/bra-pa-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pa-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-pa-1/pacote/clubes.csv
+M	data/coleta/bra-pa-1/pacote/conferencia.csv
+M	data/coleta/bra-pa-1/pacote/edicoes.csv
+M	data/coleta/bra-pa-1/pacote/fases.csv
+M	data/coleta/bra-pa-1/pacote/gols.csv
+M	data/coleta/bra-pa-1/pacote/partidas.csv
+M	data/coleta/bra-pa-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-pe-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pe-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-pe-1/pacote/clubes.csv
+M	data/coleta/bra-pe-1/pacote/conferencia.csv
+M	data/coleta/bra-pe-1/pacote/fases.csv
+M	data/coleta/bra-pe-1/pacote/partidas.csv
+M	data/coleta/bra-pe-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-pe-1/placares_corrigidos.csv
+A	data/coleta/bra-pr-1/datas_corrigidas.csv
+M	data/coleta/bra-pr-1/pacote/artilheiros.csv
+M	data/coleta/bra-pr-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pr-1/pacote/clubes.csv
+M	data/coleta/bra-pr-1/pacote/conferencia.csv
+M	data/coleta/bra-pr-1/pacote/edicoes.csv
+M	data/coleta/bra-pr-1/pacote/fases.csv
+M	data/coleta/bra-pr-1/pacote/gols.csv
+M	data/coleta/bra-pr-1/pacote/partidas.csv
+M	data/coleta/bra-pr-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-pr-1/placares_corrigidos.csv
+A	data/coleta/bra-rj-1/datas_corrigidas.csv
+A	data/coleta/bra-rj-1/fases_corrigidas.csv
+M	data/coleta/bra-rj-1/pacote/classificacao_final.csv
+M	data/coleta/bra-rj-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-rj-1/pacote/clubes.csv
+M	data/coleta/bra-rj-1/pacote/conferencia.csv
+M	data/coleta/bra-rj-1/pacote/edicoes.csv
+M	data/coleta/bra-rj-1/pacote/fases.csv
+M	data/coleta/bra-rj-1/pacote/gols.csv
+M	data/coleta/bra-rj-1/pacote/partidas.csv
+M	data/coleta/bra-rj-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-rs-1/datas_corrigidas.csv
+M	data/coleta/bra-rs-1/pacote/artilheiros.csv
+M	data/coleta/bra-rs-1/pacote/classificacao_final.csv
+M	data/coleta/bra-rs-1/pacote/clubes.csv
+M	data/coleta/bra-rs-1/pacote/conferencia.csv
+M	data/coleta/bra-rs-1/pacote/edicoes.csv
+M	data/coleta/bra-rs-1/pacote/fases.csv
+M	data/coleta/bra-rs-1/pacote/gols.csv
+M	data/coleta/bra-rs-1/pacote/partidas.csv
+M	data/coleta/bra-rs-1/pacote/tabelas_publicadas.csv
+A	data/coleta/bra-sc-1/datas_corrigidas.csv
+M	data/coleta/bra-sc-1/pacote/artilheiros.csv
+M	data/coleta/bra-sc-1/pacote/classificacao_final.csv
+M	data/coleta/bra-sc-1/pacote/conferencia.csv
+M	data/coleta/bra-sc-1/pacote/edicoes.csv
+M	data/coleta/bra-sc-1/pacote/fases.csv
+M	data/coleta/bra-sc-1/pacote/gols.csv
+M	data/coleta/bra-sc-1/pacote/partidas.csv
+M	data/coleta/bra-sc-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-serie-c/pacote/classificacao_final.csv
+M	data/coleta/comum/clubes_ogol.json
+M	docs/coleta/bra-al-1.md
+M	docs/coleta/bra-am-1.md
+M	docs/coleta/bra-ba-1.md
+M	docs/coleta/bra-ce-1.md
+M	docs/coleta/bra-go-1.md
+M	docs/coleta/bra-mg-1.md
+M	docs/coleta/bra-mt-1.md
+M	docs/coleta/bra-pa-1.md
+M	docs/coleta/bra-pe-1.md
+M	docs/coleta/bra-pr-1.md
+M	docs/coleta/bra-rj-1.md
+M	docs/coleta/bra-rs-1.md
+M	docs/coleta/bra-sc-1.md
+M	docs/coleta/pedidos.md
+=== 5d18a9cf 2026-12-08 16:09:11 -0300 Painel: recarga limpa (RC4-020), D-21, D-13 e Série B 1981/1982 (QA-007, QA-011); banco refeito com as correções de 03/12
+- carregar_pacotes: clube_nome.pacote; a recarga apaga os nomes do pacote, o pacote do país atualiza cidade e região
+  e os clubes órfãos saem (fecha também o CL4-016)
+- D-21: clube da Serie B no torneio misto da Itália 1945/46 fica na tabela sem contar participação
+- D-13: aviso na Série B 1971; QA-007 e QA-011 nos CORRECOES da Série B
+- nome_antigo() para a migração e a Série B; chave do escudo pela ordem das fontes
+- recarga do Brasil (3bf3d866), América do Sul (545ad864, b9cdb42f) e Europa (1de17f81)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	baixar_escudos.py
+A	data/escudos/1--wiener-neustadter-sc.png
+A	data/escudos/1o-de-maio-de-petrolina.png
+A	data/escudos/aa-cabofriense.png
+A	data/escudos/armour.png
+M	data/escudos/espn_auto.json
+A	data/escudos/haderslev-fk.png
+M	data/escudos/ogol_auto.json
+A	data/escudos/omonia-nicosia.png
+A	data/escudos/sc-wiener-neustadt.png
+A	data/escudos/talleres-de-remedios-de-escalada.png
+A	data/escudos/union-de-mar-del-plata.png
+M	data/serie_b/csv/serie_b_1981_partidas.csv
+M	data/serie_b/csv/serie_b_1982_partidas.csv
+M	db/brasileirao.db
+M	docs/revisao/avisos-do-painel.md
+M	docs/revisao/pedidos-painel.md
+M	docs/serie_b_coleta.md
+M	futebol/carregar_pacotes.py
+M	futebol/esquema.sql
+M	futebol/migrar_brasileirao.py
+M	gerar_dashboard_v2.py
+M	painel/dados/arg-1.js
+M	painel/dados/arg-2.js
+M	painel/dados/arg-copa.js
+M	painel/dados/aut-1.js
+M	painel/dados/bel-1.js
+M	painel/dados/bol-1.js
+M	painel/dados/bra-al-1.js
+M	painel/dados/bra-am-1.js
+M	painel/dados/bra-ba-1.js
+M	painel/dados/bra-ce-1.js
+M	painel/dados/bra-copa-do-brasil.js
+M	painel/dados/bra-go-1.js
+M	painel/dados/bra-mg-1.js
+M	painel/dados/bra-mt-1.js
+M	painel/dados/bra-pa-1.js
+M	painel/dados/bra-pe-1.js
+M	painel/dados/bra-pr-1.js
+M	painel/dados/bra-rj-1.js
+M	painel/dados/bra-rs-1.js
+M	painel/dados/bra-sc-1.js
+M	painel/dados/bra-serie-b.js
+M	painel/dados/bra-serie-c.js
+M	painel/dados/bra-serie-d.js
+M	painel/dados/bra-sp-1.js
+M	painel/dados/bra-sp-2.js
+M	painel/dados/can-1.js
+M	painel/dados/chi-1.js
+M	painel/dados/chi-copa.js
+M	painel/dados/col-1.js
+M	painel/dados/col-2.js
+M	painel/dados/col-copa.js
+M	painel/dados/cyp-1.js
+M	painel/dados/cze-1.js
+M	painel/dados/ecu-1.js
+M	painel/dados/ecu-2.js
+M	painel/dados/ecu-copa.js
+M	painel/dados/fra-1.js
+M	painel/dados/gdr-1.js
+M	painel/dados/ger-1.js
+M	painel/dados/gre-1.js
+M	painel/dados/ita-1.js
+M	painel/dados/ned-1.js
+M	painel/dados/nor-1.js
+M	painel/dados/par-1.js
+M	painel/dados/par-copa.js
+M	painel/dados/per-1.js
+M	painel/dados/pol-1.js
+M	painel/dados/sco-1.js
+M	painel/dados/sui-1.js
+M	painel/dados/tch-1.js
+M	painel/dados/tur-1.js
+M	painel/dados/uru-1.js
+M	painel/dados/uru-2.js
+M	painel/dados/uru-copa.js
+M	painel/dados/usa-1.js
+M	painel/dados/ven-1.js
+M	painel/dados/ven-copa.js
+A	painel/escudos/1--wiener-neustadter-sc.webp
+A	painel/escudos/aa-cabofriense.webp
+R100	painel/escudos/evian-2905.webp	painel/escudos/evian.webp
+A	painel/escudos/omonia-nicosia.webp
+R100	painel/escudos/wiener-neustadt.webp	painel/escudos/sc-wiener-neustadt.webp
+D	painel/escudos/swarovski-tirol.webp
+A	painel/escudos/talleres-de-remedios-de-escalada.webp
+D	painel/escudos/tirol-innsbruck.webp
+A	painel/escudos/union-de-mar-del-plata.webp
+M	painel/index.html
+M	serie_b/clubes.py
+M	serie_b/importar.py
+=== 92fc5919 2026-12-08 13:13:41 -0300 Coleta América do Sul: correções da revisão de 03/12 (Argentino, Bolívia e Venezuela)
+- arg-1: 1965 Racing 5º pelo saldo (AR-020); Newell's x Boca 1990 0-2 awd (QU-004);
+  desempates de grupo do Nacional 1976 (AR-025)
+- bol-1: nomes das fases finais de 1983, 1987, 1989, 1991, 1992 e 1995 (BOL1-003,
+  BOL1-004); vice de 1992 San José
+- ven-1: finais do Apertura, do Clausura e do ano de 2016 a 2025 (VEN1-004); Adecuación
+  2015 não oficial, coluna oficial (D-47, VEN1-006); Litoral 1966 com 15 pontos (VEN1-012)
+- teste de carga OK; registro em pedidos-sulamerica.md
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/arg-1/explicacoes.py
+M	coleta/arg-1/importar.py
+M	coleta/bol-1/explicacoes.py
+M	coleta/bol-1/importar.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/chi-1.md
+M	coleta/comum-sulamerica/documentacao/col-1.md
+M	coleta/comum-sulamerica/documentacao/col-2.md
+M	coleta/comum-sulamerica/documentacao/ecu-1.md
+M	coleta/comum-sulamerica/documentacao/ecu-2.md
+M	coleta/comum-sulamerica/documentacao/par-1.md
+M	coleta/comum-sulamerica/documentacao/ven-1.md
+M	coleta/ven-1/explicacoes.py
+M	coleta/ven-1/importar.py
+M	coleta/ven-1/ler_rsssf.py
+M	data/coleta/arg-1/pacote/classificacao_final.csv
+M	data/coleta/arg-1/pacote/conferencia.csv
+M	data/coleta/arg-1/pacote/edicoes.csv
+M	data/coleta/arg-1/pacote/fases.csv
+M	data/coleta/arg-1/pacote/gols.csv
+M	data/coleta/arg-1/pacote/partidas.csv
+M	data/coleta/bol-1/pacote/classificacao_final.csv
+M	data/coleta/bol-1/pacote/edicoes.csv
+M	data/coleta/bol-1/pacote/fases.csv
+M	data/coleta/bol-1/pacote/partidas.csv
+M	data/coleta/ven-1/pacote/classificacao_final.csv
+M	data/coleta/ven-1/pacote/conferencia.csv
+M	data/coleta/ven-1/pacote/edicoes.csv
+M	data/coleta/ven-1/pacote/fases.csv
+M	data/coleta/ven-1/pacote/partidas.csv
+M	data/coleta/ven-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/arg-1.md
+M	docs/coleta/bol-1.md
+M	docs/coleta/pedidos-sulamerica.md
+M	docs/coleta/ven-1.md
+=== b9cdb42f 2026-12-04 15:40:14 -0300 Coleta América do Sul: correções da revisão de 03/12 (Colombiano e Chileno)
+- col-1: rebaixados de 2021 e nota do Pereira 1996/97 (CO-007); 1971 América x Santa Fe
+  (CL4-026); grupos dos quadrangulares de 1989 e 1995/96 (CO-012); datas de 1954 e 1974
+  (CO-020, em parte)
+- chi-1: punições das calculadas com tabelas de grupo (CH-015); rebaixados 1955-1996 pela
+  chilehist e 2020 (CH-010)
+- ordem_final.ajustes_publicados junta as tabelas de grupo da fase de liga
+- teste de carga OK; registro em pedidos-sulamerica.md
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/chi-1/importar.py
+M	coleta/col-1/explicacoes.py
+M	coleta/col-1/importar.py
+M	coleta/col-1/rebaixados_es.py
+M	coleta/col-1/wikipedia_jogos.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/chi-1.md
+M	coleta/comum-sulamerica/documentacao/col-1.md
+M	coleta/comum-sulamerica/documentacao/ecu-2.md
+M	coleta/comum-sulamerica/documentacao/par-1.md
+M	coleta/comum-sulamerica/documentacao/uru-1.md
+M	coleta/comum-sulamerica/ordem_final.py
+M	data/coleta/chi-1/pacote/classificacao_final.csv
+M	data/coleta/col-1/pacote/classificacao_final.csv
+M	data/coleta/col-1/pacote/clubes.csv
+M	data/coleta/col-1/pacote/conferencia.csv
+M	data/coleta/col-1/pacote/edicoes.csv
+M	data/coleta/col-1/pacote/fases.csv
+M	data/coleta/col-1/pacote/partidas.csv
+M	docs/coleta/col-1.md
+M	docs/coleta/pedidos-sulamerica.md
+=== 1de17f81 2026-12-04 15:25:28 -0300 Coleta Europa: correções da revisão de 03/12 (antes da próxima coleta e errado no ar)
+Rebaixados por regra comum (rebaixados.py), tabelas publicadas casadas pelo
+nome (casar_tabela.py), ano 0000 do ogol (datas.py e trava no pacote),
+punição só com duas fontes, datas do ogol conferidas (cze, bel, aut) e o
+mando do tur-1 2001/02. Errado no ar: SVS Linz 1960-64, vices do Italiano
+antigo e mando da volta, Polônia 1952, Turquia 1946, Grécia 1932/33,
+Rangers 2011/12, Lommel e Mouscron. Decisões D-29 h, D-32 b e D-40.
+Áustria: os 9 ids da revisão. 15 ligas recarregadas.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/aut-1/baixar.py
+M	coleta/aut-1/importar.py
+M	coleta/bel-1/importar.py
+M	coleta/comum-europa/COMECE-AQUI.md
+A	coleta/comum-europa/casar_tabela.py
+M	coleta/comum-europa/clubes_aut.py
+A	coleta/comum-europa/datas.py
+M	coleta/comum-europa/documentacao/README.md
+M	coleta/comum-europa/documentacao/aut-1.md
+M	coleta/comum-europa/documentacao/bel-1.md
+M	coleta/comum-europa/documentacao/cyp-1.md
+M	coleta/comum-europa/documentacao/gdr-1.md
+M	coleta/comum-europa/documentacao/gre-1.md
+M	coleta/comum-europa/documentacao/ita-1.md
+M	coleta/comum-europa/documentacao/ned-1.md
+M	coleta/comum-europa/documentacao/nor-1.md
+M	coleta/comum-europa/documentacao/pol-1.md
+M	coleta/comum-europa/documentacao/sco-1.md
+M	coleta/comum-europa/documentacao/sui-1.md
+M	coleta/comum-europa/documentacao/tch-1.md
+M	coleta/comum-europa/documentacao/tur-1.md
+M	coleta/comum-europa/documentar.py
+M	coleta/comum-europa/pacote.py
+A	coleta/comum-europa/rebaixados.py
+M	coleta/cyp-1/importar.py
+M	coleta/cze-1/importar.py
+M	coleta/cze-1/rsssf_cze.py
+M	coleta/den-1/importar.py
+M	coleta/gdr-1/importar.py
+M	coleta/gre-1/antigo.py
+M	coleta/gre-1/importar.py
+M	coleta/ita-1/antigo.py
+M	coleta/ita-1/wiki_antigo.py
+M	coleta/ned-1/antigo.py
+M	coleta/nor-1/importar.py
+M	coleta/pol-1/importar.py
+M	coleta/sco-1/importar.py
+M	coleta/sui-1/importar.py
+M	coleta/tch-1/importar.py
+M	coleta/tur-1/antigo.py
+M	coleta/tur-1/importar.py
+M	data/coleta/aut-1/pacote/artilheiros.csv
+M	data/coleta/aut-1/pacote/cartoes.csv
+M	data/coleta/aut-1/pacote/classificacao_final.csv
+M	data/coleta/aut-1/pacote/classificacao_rodada.csv
+M	data/coleta/aut-1/pacote/clubes.csv
+M	data/coleta/aut-1/pacote/conferencia.csv
+M	data/coleta/aut-1/pacote/edicoes.csv
+M	data/coleta/aut-1/pacote/gols.csv
+M	data/coleta/aut-1/pacote/partidas.csv
+M	data/coleta/aut-1/pacote/tabelas_publicadas.csv
+A	data/coleta/aut-1/wikipedia-de/Torschuetzenkoenige_Oesterreich.wiki
+M	data/coleta/bel-1/pacote/cartoes.csv
+M	data/coleta/bel-1/pacote/classificacao_final.csv
+M	data/coleta/bel-1/pacote/classificacao_rodada.csv
+M	data/coleta/bel-1/pacote/edicoes.csv
+M	data/coleta/bel-1/pacote/gols.csv
+M	data/coleta/bel-1/pacote/partidas.csv
+M	data/coleta/cyp-1/pacote/classificacao_final.csv
+M	data/coleta/cyp-1/pacote/clubes.csv
+M	data/coleta/cyp-1/pacote/conferencia.csv
+M	data/coleta/cyp-1/pacote/edicoes.csv
+M	data/coleta/cyp-1/pacote/tabelas_publicadas.csv
+M	data/coleta/cze-1/pacote/edicoes.csv
+M	data/coleta/cze-1/pacote/gols.csv
+M	data/coleta/cze-1/pacote/partidas.csv
+M	data/coleta/den-1/pacote/classificacao_final.csv
+M	data/coleta/gdr-1/pacote/classificacao_final.csv
+M	data/coleta/gdr-1/pacote/edicoes.csv
+M	data/coleta/gre-1/pacote/classificacao_final.csv
+M	data/coleta/gre-1/pacote/classificacao_rodada.csv
+M	data/coleta/gre-1/pacote/conferencia.csv
+M	data/coleta/gre-1/pacote/edicoes.csv
+M	data/coleta/gre-1/pacote/partidas.csv
+M	data/coleta/ita-1/pacote/classificacao_final.csv
+M	data/coleta/ita-1/pacote/clubes.csv
+M	data/coleta/ita-1/pacote/conferencia.csv
+M	data/coleta/ita-1/pacote/edicoes.csv
+M	data/coleta/ita-1/pacote/fases.csv
+M	data/coleta/ita-1/pacote/gols.csv
+M	data/coleta/ita-1/pacote/partidas.csv
+M	data/coleta/ned-1/pacote/classificacao_final.csv
+M	data/coleta/ned-1/pacote/conferencia.csv
+M	data/coleta/ned-1/pacote/edicoes.csv
+M	data/coleta/nor-1/pacote/classificacao_final.csv
+M	data/coleta/nor-1/pacote/classificacao_rodada.csv
+M	data/coleta/pol-1/pacote/classificacao_final.csv
+M	data/coleta/pol-1/pacote/clubes.csv
+M	data/coleta/pol-1/pacote/conferencia.csv
+M	data/coleta/pol-1/pacote/tabelas_publicadas.csv
+M	data/coleta/sco-1/pacote/classificacao_final.csv
+M	data/coleta/sco-1/pacote/classificacao_rodada.csv
+M	data/coleta/sco-1/pacote/edicoes.csv
+M	data/coleta/sco-1/pacote/partidas.csv
+M	data/coleta/sui-1/pacote/classificacao_final.csv
+M	data/coleta/sui-1/pacote/classificacao_rodada.csv
+M	data/coleta/tch-1/pacote/clubes.csv
+M	data/coleta/tch-1/pacote/conferencia.csv
+M	data/coleta/tch-1/pacote/fases.csv
+M	data/coleta/tch-1/pacote/partidas.csv
+M	data/coleta/tch-1/pacote/tabelas_publicadas.csv
+M	data/coleta/tur-1/pacote/classificacao_final.csv
+M	data/coleta/tur-1/pacote/conferencia.csv
+M	data/coleta/tur-1/pacote/edicoes.csv
+M	data/coleta/tur-1/pacote/partidas.csv
+M	data/coleta/tur-1/pacote/tabelas_publicadas.csv
+M	docs/coleta/aut-1.md
+M	docs/coleta/bel-1.md
+M	docs/coleta/cyp-1.md
+M	docs/coleta/cze-1.md
+M	docs/coleta/gdr-1.md
+M	docs/coleta/gre-1.md
+M	docs/coleta/ita-1.md
+M	docs/coleta/ned-1.md
+M	docs/coleta/pedidos-europa.md
+M	docs/coleta/pol-1.md
+M	docs/coleta/sco-1.md
+M	docs/coleta/tch-1.md
+M	docs/coleta/tur-1.md
+=== 545ad864 2026-12-04 15:08:27 -0300 Coleta América do Sul: correções da revisão de 03/12 (bloco "Errado no ar")
+- col-1: os 118 jogos de 1984 e 1988 de volta (RC4-002); 1986 e 1988 pela soma das
+  tabelas de cada fase (CO-006, CO-019)
+- arg-1: 1895 pela tabela da página (AR-012), 1896 sem os jogos repetidos (AR-013),
+  1912 Asociación sem os clubes que saíram (AR-010), empatados de 2008/09 Apertura (AR-005)
+- uru-1: 2003 e 2008/09 pela D-02 (UY-006)
+- par-1: tabelas de 1919, 1925 e 1944 inteiras (PY-003); 1989 pela Final Table (PY-004)
+- chi-1: bônus de 1969 e 1970 (CH-005)
+- bol-1: 1994 pela soma das tabelas (BOL1-001); vice = finalista de 1977 a 1999 (D-54,
+  BOL1-002, BOL1-010); 1968 Litoral e 1963 com nota (D-55, BOL1-005, BOL1-006)
+- ecu-2: 1988 campeão 9 de Octubre de Manta (D-29 f, ECU2-003)
+- chi-copa: 1983 = Copa Polla Gol, vice O'Higgins (D-52, CHICOPA-001); copas: fase final
+  de pontos pela tabela dela
+- teste de carga OK nas 20; registro em pedidos-sulamerica.md
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/arg-1/edicoes.py
+M	coleta/arg-1/explicacoes.py
+M	coleta/arg-1/importar.py
+M	coleta/bol-1/edicoes.py
+M	coleta/bol-1/explicacoes.py
+M	coleta/bol-1/importar.py
+M	coleta/bol-1/wikipedia_jogos.py
+M	coleta/chi-1/importar.py
+M	coleta/chi-copa/importar.py
+M	coleta/col-1/importar.py
+M	coleta/col-1/wikipedia_jogos.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/copa_rsssf.py
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/arg-2.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/chi-1.md
+M	coleta/comum-sulamerica/documentacao/col-1.md
+M	coleta/comum-sulamerica/documentacao/col-2.md
+M	coleta/comum-sulamerica/documentacao/ecu-1.md
+M	coleta/comum-sulamerica/documentacao/ecu-2.md
+M	coleta/comum-sulamerica/documentacao/par-1.md
+M	coleta/comum-sulamerica/documentacao/per-1.md
+M	coleta/comum-sulamerica/documentacao/uru-1.md
+M	coleta/comum-sulamerica/documentacao/uru-2.md
+M	coleta/comum-sulamerica/documentacao/ven-1.md
+M	coleta/ecu-2/clubes_ecu2.py
+M	coleta/ecu-2/importar.py
+M	coleta/par-1/clubes_par.py
+M	coleta/par-1/explicacoes.py
+M	coleta/par-1/importar.py
+M	coleta/par-1/ler_rsssf.py
+M	coleta/uru-1/importar.py
+M	coleta/ven-1/importar.py
+M	data/coleta/arg-1/pacote/classificacao_final.csv
+M	data/coleta/arg-1/pacote/clubes.csv
+M	data/coleta/arg-1/pacote/conferencia.csv
+M	data/coleta/arg-1/pacote/edicoes.csv
+M	data/coleta/arg-1/pacote/gols.csv
+M	data/coleta/arg-1/pacote/partidas.csv
+M	data/coleta/bol-1/pacote/classificacao_final.csv
+M	data/coleta/bol-1/pacote/edicoes.csv
+M	data/coleta/bol-1/pacote/fases.csv
+M	data/coleta/bol-1/pacote/partidas.csv
+M	data/coleta/chi-1/pacote/classificacao_final.csv
+M	data/coleta/chi-copa/pacote/classificacao_final.csv
+M	data/coleta/chi-copa/pacote/clubes.csv
+M	data/coleta/chi-copa/pacote/competicao.json
+M	data/coleta/chi-copa/pacote/conferencia.csv
+M	data/coleta/chi-copa/pacote/edicoes.csv
+M	data/coleta/chi-copa/pacote/fases.csv
+M	data/coleta/chi-copa/pacote/partidas.csv
+M	data/coleta/chi-copa/pacote/tabelas_publicadas.csv
+M	data/coleta/col-1/pacote/classificacao_final.csv
+M	data/coleta/col-1/pacote/clubes.csv
+M	data/coleta/col-1/pacote/conferencia.csv
+M	data/coleta/col-1/pacote/fases.csv
+M	data/coleta/col-1/pacote/partidas.csv
+M	data/coleta/col-1/pacote/tabelas_publicadas.csv
+M	data/coleta/col-copa/pacote/classificacao_final.csv
+M	data/coleta/ecu-2/pacote/classificacao_final.csv
+M	data/coleta/ecu-2/pacote/clubes.csv
+M	data/coleta/ecu-2/pacote/conferencia.csv
+M	data/coleta/ecu-2/pacote/edicoes.csv
+M	data/coleta/par-1/pacote/classificacao_final.csv
+M	data/coleta/par-1/pacote/clubes.csv
+M	data/coleta/par-1/pacote/edicoes.csv
+M	data/coleta/par-1/pacote/tabelas_publicadas.csv
+M	data/coleta/uru-1/pacote/classificacao_final.csv
+M	data/coleta/ven-copa/pacote/classificacao_final.csv
+M	docs/coleta/arg-1.md
+M	docs/coleta/bol-1.md
+M	docs/coleta/chi-copa.md
+M	docs/coleta/col-1.md
+M	docs/coleta/ecu-2.md
+M	docs/coleta/par-1.md
+M	docs/coleta/pedidos-sulamerica.md
+M	docs/coleta/uru-1.md
+=== 3bf3d866 2026-12-04 14:22:09 -0300 Revisão de 03/12: estaduais e coletas Brasil, blocos Antes da próxima coleta e Errado no ar
+classificacao() única nos 13 estaduais (fase sem lugar e vice divergente param
+a importação; vices decididos pelo Futebol Nacional), vice e rebaixados no
+pacote, datas, jogos cancelados, W.O. sem gols (D-59) e jogos repetidos no
+leitor comum, travas no testar_carga. AL 1984 (D-58), PA 1971, RS 1986-1987,
+PR 2014, Copa do Brasil 2001. 18 coletas reimportadas, carga OK. Registro em
+docs/coleta/pedidos.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/bra-al-1/importar.py
+M	coleta/bra-al-1/pacote.py
+M	coleta/bra-al-1/rsssf_al1.py
+M	coleta/bra-am-1/importar.py
+M	coleta/bra-am-1/pacote.py
+M	coleta/bra-am-1/rsssf_am1.py
+M	coleta/bra-ba-1/importar.py
+M	coleta/bra-ba-1/pacote.py
+M	coleta/bra-ba-1/rsssf_ba1.py
+M	coleta/bra-ce-1/importar.py
+M	coleta/bra-ce-1/pacote.py
+M	coleta/bra-ce-1/rsssf_ce1.py
+M	coleta/bra-go-1/importar.py
+M	coleta/bra-go-1/pacote.py
+M	coleta/bra-go-1/rsssf_go1.py
+M	coleta/bra-mg-1/importar.py
+M	coleta/bra-mg-1/pacote.py
+M	coleta/bra-mt-1/importar.py
+M	coleta/bra-mt-1/pacote.py
+M	coleta/bra-mt-1/rsssf_mt1.py
+M	coleta/bra-pa-1/edicoes.py
+M	coleta/bra-pa-1/importar.py
+M	coleta/bra-pa-1/pacote.py
+M	coleta/bra-pa-1/rsssf_pa1.py
+M	coleta/bra-pe-1/clubes_pe1.py
+M	coleta/bra-pe-1/importar.py
+M	coleta/bra-pe-1/pacote.py
+M	coleta/bra-pe-1/rsssf_pe1.py
+M	coleta/bra-pr-1/importar.py
+M	coleta/bra-pr-1/pacote.py
+M	coleta/bra-pr-1/rsssf_pr1.py
+M	coleta/bra-rj-1/importar.py
+M	coleta/bra-rj-1/pacote.py
+M	coleta/bra-rs-1/importar.py
+M	coleta/bra-rs-1/pacote.py
+M	coleta/bra-rs-1/rsssf_rs1.py
+M	coleta/bra-sc-1/importar.py
+M	coleta/bra-sc-1/pacote.py
+M	coleta/bra-sc-1/rsssf_sc1.py
+M	coleta/bra-serie-c/importar.py
+M	coleta/bra-serie-d/importar.py
+M	coleta/comum/COMECE-AQUI.md
+M	coleta/comum/documentacao/README.md
+M	coleta/comum/documentacao/bra-al-1.md
+M	coleta/comum/documentacao/bra-am-1.md
+M	coleta/comum/documentacao/bra-ba-1.md
+M	coleta/comum/documentacao/bra-ce-1.md
+M	coleta/comum/documentacao/bra-go-1.md
+M	coleta/comum/documentacao/bra-mg-1.md
+M	coleta/comum/documentacao/bra-mt-1.md
+M	coleta/comum/documentacao/bra-pa-1.md
+M	coleta/comum/documentacao/bra-pe-1.md
+M	coleta/comum/documentacao/bra-pr-1.md
+M	coleta/comum/documentacao/bra-rj-1.md
+M	coleta/comum/documentacao/bra-rs-1.md
+M	coleta/comum/documentacao/bra-sc-1.md
+M	coleta/comum/documentacao/bra-serie-c.md
+M	coleta/comum/documentacao/bra-serie-d.md
+M	coleta/comum/documentacao/bra-sp-2.md
+M	coleta/comum/rsssf.py
+M	coleta/comum/testar_carga.py
+M	data/coleta/bra-al-1/pacote/classificacao_final.csv
+M	data/coleta/bra-al-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-al-1/pacote/clubes.csv
+M	data/coleta/bra-al-1/pacote/conferencia.csv
+M	data/coleta/bra-al-1/pacote/edicoes.csv
+M	data/coleta/bra-al-1/pacote/fases.csv
+M	data/coleta/bra-al-1/pacote/gols.csv
+M	data/coleta/bra-al-1/pacote/partidas.csv
+M	data/coleta/bra-al-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-am-1/pacote/classificacao_final.csv
+M	data/coleta/bra-am-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-am-1/pacote/conferencia.csv
+M	data/coleta/bra-am-1/pacote/edicoes.csv
+M	data/coleta/bra-am-1/pacote/gols.csv
+M	data/coleta/bra-am-1/pacote/partidas.csv
+M	data/coleta/bra-ba-1/pacote/classificacao_final.csv
+M	data/coleta/bra-ba-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-ba-1/pacote/conferencia.csv
+M	data/coleta/bra-ba-1/pacote/edicoes.csv
+M	data/coleta/bra-ba-1/pacote/fases.csv
+M	data/coleta/bra-ba-1/pacote/partidas.csv
+M	data/coleta/bra-ba-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-ce-1/pacote/classificacao_final.csv
+M	data/coleta/bra-ce-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-ce-1/pacote/conferencia.csv
+M	data/coleta/bra-ce-1/pacote/edicoes.csv
+M	data/coleta/bra-ce-1/pacote/fases.csv
+M	data/coleta/bra-ce-1/pacote/gols.csv
+M	data/coleta/bra-ce-1/pacote/partidas.csv
+M	data/coleta/bra-ce-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-copa-do-brasil/datas_corrigidas.csv
+M	data/coleta/bra-copa-do-brasil/pacote/partidas.csv
+M	data/coleta/bra-go-1/pacote/classificacao_final.csv
+M	data/coleta/bra-go-1/pacote/conferencia.csv
+M	data/coleta/bra-go-1/pacote/edicoes.csv
+M	data/coleta/bra-go-1/pacote/fases.csv
+M	data/coleta/bra-go-1/pacote/partidas.csv
+M	data/coleta/bra-go-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-mg-1/pacote/classificacao_final.csv
+M	data/coleta/bra-mg-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-mg-1/pacote/conferencia.csv
+M	data/coleta/bra-mg-1/pacote/edicoes.csv
+M	data/coleta/bra-mg-1/pacote/fases.csv
+M	data/coleta/bra-mg-1/pacote/gols.csv
+M	data/coleta/bra-mg-1/pacote/partidas.csv
+M	data/coleta/bra-mg-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-mt-1/pacote/classificacao_final.csv
+M	data/coleta/bra-mt-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-mt-1/pacote/conferencia.csv
+M	data/coleta/bra-mt-1/pacote/edicoes.csv
+M	data/coleta/bra-mt-1/pacote/fases.csv
+M	data/coleta/bra-mt-1/pacote/partidas.csv
+M	data/coleta/bra-mt-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-pa-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pa-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-pa-1/pacote/conferencia.csv
+M	data/coleta/bra-pa-1/pacote/edicoes.csv
+M	data/coleta/bra-pa-1/pacote/fases.csv
+M	data/coleta/bra-pa-1/pacote/gols.csv
+M	data/coleta/bra-pa-1/pacote/partidas.csv
+M	data/coleta/bra-pa-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-pe-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pe-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-pe-1/pacote/clubes.csv
+M	data/coleta/bra-pe-1/pacote/conferencia.csv
+M	data/coleta/bra-pe-1/pacote/edicoes.csv
+M	data/coleta/bra-pe-1/pacote/fases.csv
+M	data/coleta/bra-pe-1/pacote/gols.csv
+M	data/coleta/bra-pe-1/pacote/partidas.csv
+M	data/coleta/bra-pe-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-pr-1/pacote/classificacao_final.csv
+M	data/coleta/bra-pr-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-pr-1/pacote/conferencia.csv
+M	data/coleta/bra-pr-1/pacote/edicoes.csv
+M	data/coleta/bra-pr-1/pacote/fases.csv
+M	data/coleta/bra-pr-1/pacote/gols.csv
+M	data/coleta/bra-pr-1/pacote/partidas.csv
+M	data/coleta/bra-pr-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-rj-1/pacote/classificacao_final.csv
+M	data/coleta/bra-rj-1/pacote/classificacao_rodada.csv
+M	data/coleta/bra-rj-1/pacote/conferencia.csv
+M	data/coleta/bra-rj-1/pacote/edicoes.csv
+M	data/coleta/bra-rj-1/pacote/fases.csv
+M	data/coleta/bra-rj-1/pacote/gols.csv
+M	data/coleta/bra-rj-1/pacote/partidas.csv
+M	data/coleta/bra-rj-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-rs-1/pacote/classificacao_final.csv
+M	data/coleta/bra-rs-1/pacote/clubes.csv
+M	data/coleta/bra-rs-1/pacote/conferencia.csv
+M	data/coleta/bra-rs-1/pacote/edicoes.csv
+M	data/coleta/bra-rs-1/pacote/fases.csv
+M	data/coleta/bra-rs-1/pacote/gols.csv
+M	data/coleta/bra-rs-1/pacote/partidas.csv
+M	data/coleta/bra-rs-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-sc-1/pacote/classificacao_final.csv
+M	data/coleta/bra-sc-1/pacote/clubes.csv
+M	data/coleta/bra-sc-1/pacote/conferencia.csv
+M	data/coleta/bra-sc-1/pacote/edicoes.csv
+M	data/coleta/bra-sc-1/pacote/fases.csv
+M	data/coleta/bra-sc-1/pacote/partidas.csv
+M	data/coleta/bra-sc-1/pacote/tabelas_publicadas.csv
+M	data/coleta/bra-serie-c/pacote/classificacao_final.csv
+M	data/coleta/bra-serie-c/pacote/conferencia.csv
+M	data/coleta/bra-serie-c/pacote/partidas.csv
+M	data/coleta/bra-serie-d/pacote/classificacao_final.csv
+M	data/coleta/bra-serie-d/pacote/conferencia.csv
+M	data/coleta/bra-serie-d/pacote/partidas.csv
+M	data/coleta/bra-sp-1/pacote/partidas.csv
+M	data/coleta/bra-sp-2/pacote/classificacao_final.csv
+M	data/coleta/bra-sp-2/pacote/conferencia.csv
+M	data/coleta/bra-sp-2/pacote/partidas.csv
+M	data/coleta/comum/clubes_ogol.json
+M	docs/coleta/bra-al-1.md
+M	docs/coleta/bra-am-1.md
+M	docs/coleta/bra-ba-1.md
+M	docs/coleta/bra-ce-1.md
+M	docs/coleta/bra-copa-do-brasil.md
+M	docs/coleta/bra-go-1.md
+M	docs/coleta/bra-mg-1.md
+M	docs/coleta/bra-mt-1.md
+M	docs/coleta/bra-pa-1.md
+M	docs/coleta/bra-pe-1.md
+M	docs/coleta/bra-pr-1.md
+M	docs/coleta/bra-rj-1.md
+M	docs/coleta/bra-rs-1.md
+M	docs/coleta/bra-sc-1.md
+M	docs/coleta/bra-serie-c.md
+M	docs/coleta/bra-serie-d.md
+M	docs/coleta/bra-sp-1.md
+M	docs/coleta/bra-sp-2.md
+M	docs/coleta/pedidos.md
+=== 69a58b91 2026-12-04 14:09:33 -0300 Painel: chave única do escudo (CL4-001, D-35) e jogos sem placar na aba Jogos (PN4-014, D-36)
+- baixar_escudos.chaves(): arquivo do escudo único no banco; o clube mais antigo fica com o arquivo, os outros ganham
+  o país ou a região (olimpia-par, hercules-cuw...); o gerador para se dois clubes caírem no mesmo arquivo
+- Olimpia (Paraguai) com o próprio escudo
+- jogos sem placar (W.O., tribunal, não disputados, abandonados) nas abas Jogos do Por campeonato e do Por clube,
+  com a observação como dica; fora de todas as contas
+- docs/revisao/pedidos-painel.md: ids dos dois blocos
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	baixar_escudos.py
+M	data/escudos/espn_auto.json
+A	data/escudos/evian-2905.png
+M	data/escudos/ogol_auto.json
+A	data/escudos/olimpia-par.png
+M	docs/revisao/pedidos-painel.md
+M	gerar_dashboard_v2.py
+M	painel/dados/alg-1.js
+M	painel/dados/ang-1.js
+M	painel/dados/arg-1.js
+M	painel/dados/arg-2.js
+M	painel/dados/aut-1.js
+M	painel/dados/bol-1.js
+M	painel/dados/bra-al-1.js
+M	painel/dados/bra-am-1.js
+M	painel/dados/bra-ba-1.js
+M	painel/dados/bra-ce-1.js
+M	painel/dados/bra-go-1.js
+M	painel/dados/bra-mg-1.js
+M	painel/dados/bra-mt-1.js
+M	painel/dados/bra-pa-1.js
+M	painel/dados/bra-pe-1.js
+M	painel/dados/bra-pr-1.js
+M	painel/dados/bra-rj-1.js
+M	painel/dados/bra-rs-1.js
+M	painel/dados/bra-sc-1.js
+M	painel/dados/bra-serie-b.js
+M	painel/dados/bra-sp-1.js
+M	painel/dados/bra-sp-2.js
+M	painel/dados/chi-1.js
+M	painel/dados/chi-copa.js
+M	painel/dados/cmr-1.js
+M	painel/dados/cod-1.js
+M	painel/dados/cok-1.js
+M	painel/dados/col-1.js
+M	painel/dados/col-copa.js
+M	painel/dados/crc-1.js
+M	painel/dados/cuw-1.js
+M	painel/dados/cyp-1.js
+M	painel/dados/ecu-1.js
+M	painel/dados/ecu-2.js
+M	painel/dados/ecu-copa.js
+M	painel/dados/egy-1.js
+M	painel/dados/fij-1.js
+M	painel/dados/fra-1.js
+M	painel/dados/ger-1.js
+M	painel/dados/gha-1.js
+M	painel/dados/gre-1.js
+M	painel/dados/gua-1.js
+M	painel/dados/hai-1.js
+M	painel/dados/hon-1.js
+M	painel/dados/irn-1.js
+M	painel/dados/jam-1.js
+M	painel/dados/kor-1.js
+M	painel/dados/mar-1.js
+M	painel/dados/mex-1.js
+M	painel/dados/mli-1.js
+M	painel/dados/ncl-1.js
+M	painel/dados/nga-1.js
+M	painel/dados/nzl-1.js
+M	painel/dados/pan-1.js
+M	painel/dados/par-1.js
+M	painel/dados/per-1.js
+M	painel/dados/png-1.js
+M	painel/dados/pol-1.js
+M	painel/dados/por-1.js
+M	painel/dados/rsa-1.js
+M	painel/dados/sam-1.js
+M	painel/dados/sdn-1.js
+M	painel/dados/slv-1.js
+M	painel/dados/sol-1.js
+M	painel/dados/sur-1.js
+M	painel/dados/tah-1.js
+M	painel/dados/tan-1.js
+M	painel/dados/tri-1.js
+M	painel/dados/tun-1.js
+M	painel/dados/uru-1.js
+M	painel/dados/uru-2.js
+M	painel/dados/uru-copa.js
+M	painel/dados/usa-1.js
+M	painel/dados/ven-1.js
+M	painel/dados/ven-copa.js
+R100	painel/escudos/evian.webp	painel/escudos/evian-2905.webp
+A	painel/escudos/olimpia-par.webp
+M	painel/index.html
+=== e71b7f4e 2026-12-04 14:07:57 -0300 Coleta América do Sul: correções da revisão de 03/12 (bloco "Antes da próxima coleta")
+- rsssf_sul.py: mês por extenso, colchete de data em duas linhas e com estádio, ano
+  escrito só na linha, ano pelo mês nas temporadas aaaa/bb, data por fase nas copas
+  (ARG2-004, BOL1-007, VEN1-003, URU2-003; RC4-003 na col-1)
+- ordem_final.py (novo): classificação pela D-02 em arg-2, bol-1, chi-1, col-1, col-2,
+  ecu-1, ecu-2, uru-2 e ven-1 (VEN1-001/002/005, BOL1-009, ARG2-007/010, ECU2-001/002,
+  URU2-001, RC4-021/022/023, CH-009, EC-001, EC-003, CO-002); D-26 (ARG2-001)
+- copa_rsssf.py: disputa do 3º lugar e placares diferentes da ESPN (PARCOPA-001/002,
+  ARGCOPA-003; CHICOPA-002 e VENCOPA-001 em parte)
+- outras_fontes.casar nas 10 ligas (ARG2-009); Talleres RE e Unión de Mar del Plata
+  (ARG2-002/003); ano dos torneios de 2011 e 2017 da Bolívia (BOL1-008, em parte)
+- 20 competições reimportadas; teste de carga OK; registro em pedidos-sulamerica.md
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	coleta/arg-1/outras_fontes.py
+M	coleta/arg-2/clubes_arg2.py
+M	coleta/arg-2/edicoes.py
+M	coleta/arg-2/explicacoes.py
+M	coleta/arg-2/importar.py
+M	coleta/arg-2/outras_fontes.py
+M	coleta/bol-1/edicoes.py
+M	coleta/bol-1/importar.py
+M	coleta/bol-1/outras_fontes.py
+M	coleta/chi-1/importar.py
+M	coleta/chi-1/outras_fontes.py
+M	coleta/col-1/importar.py
+M	coleta/col-1/outras_fontes.py
+M	coleta/col-1/wikipedia_jogos.py
+M	coleta/col-2/importar.py
+M	coleta/comum-sulamerica/COMECE-AQUI.md
+M	coleta/comum-sulamerica/copa_rsssf.py
+M	coleta/comum-sulamerica/documentacao/README.md
+M	coleta/comum-sulamerica/documentacao/arg-1.md
+M	coleta/comum-sulamerica/documentacao/arg-2.md
+M	coleta/comum-sulamerica/documentacao/bol-1.md
+M	coleta/comum-sulamerica/documentacao/chi-1.md
+M	coleta/comum-sulamerica/documentacao/col-1.md
+M	coleta/comum-sulamerica/documentacao/col-2.md
+M	coleta/comum-sulamerica/documentacao/ecu-1.md
+M	coleta/comum-sulamerica/documentacao/ecu-2.md
+M	coleta/comum-sulamerica/documentacao/par-1.md
+M	coleta/comum-sulamerica/documentacao/per-1.md
+M	coleta/comum-sulamerica/documentacao/uru-1.md
+M	coleta/comum-sulamerica/documentacao/uru-2.md
+M	coleta/comum-sulamerica/documentacao/ven-1.md
+A	coleta/comum-sulamerica/ordem_final.py
+M	coleta/comum-sulamerica/rsssf_sul.py
+M	coleta/ecu-1/conferir.py
+M	coleta/ecu-1/importar.py
+M	coleta/ecu-1/outras_fontes.py
+M	coleta/ecu-2/importar.py
+M	coleta/par-1/outras_fontes.py
+M	coleta/par-copa/importar.py
+M	coleta/per-1/outras_fontes.py
+M	coleta/uru-1/outras_fontes.py
+M	coleta/uru-2/importar.py
+M	coleta/ven-1/importar.py
+M	coleta/ven-1/ler_rsssf.py
+M	coleta/ven-1/outras_fontes.py
+M	data/coleta/arg-1/pacote/partidas.csv
+M	data/coleta/arg-2/pacote/artilheiros.csv
+M	data/coleta/arg-2/pacote/cartoes.csv
+M	data/coleta/arg-2/pacote/classificacao_final.csv
+M	data/coleta/arg-2/pacote/clubes.csv
+M	data/coleta/arg-2/pacote/conferencia.csv
+M	data/coleta/arg-2/pacote/edicoes.csv
+M	data/coleta/arg-2/pacote/gols.csv
+M	data/coleta/arg-2/pacote/partidas.csv
+M	data/coleta/arg-2/pacote/tabelas_publicadas.csv
+M	data/coleta/arg-copa/pacote/partidas.csv
+M	data/coleta/bol-1/pacote/cartoes.csv
+M	data/coleta/bol-1/pacote/classificacao_final.csv
+M	data/coleta/bol-1/pacote/clubes.csv
+M	data/coleta/bol-1/pacote/edicoes.csv
+M	data/coleta/bol-1/pacote/gols.csv
+M	data/coleta/bol-1/pacote/partidas.csv
+M	data/coleta/chi-1/pacote/cartoes.csv
+M	data/coleta/chi-1/pacote/classificacao_final.csv
+M	data/coleta/chi-1/pacote/conferencia.csv
+M	data/coleta/chi-1/pacote/gols.csv
+M	data/coleta/chi-1/pacote/partidas.csv
+M	data/coleta/chi-copa/pacote/conferencia.csv
+M	data/coleta/chi-copa/pacote/gols.csv
+M	data/coleta/chi-copa/pacote/partidas.csv
+M	data/coleta/col-1/pacote/cartoes.csv
+M	data/coleta/col-1/pacote/classificacao_final.csv
+M	data/coleta/col-1/pacote/partidas.csv
+M	data/coleta/col-2/pacote/classificacao_final.csv
+M	data/coleta/col-2/pacote/partidas.csv
+M	data/coleta/col-copa/pacote/partidas.csv
+M	data/coleta/ecu-1/pacote/classificacao_final.csv
+M	data/coleta/ecu-1/pacote/edicoes.csv
+M	data/coleta/ecu-1/pacote/fases.csv
+M	data/coleta/ecu-1/pacote/partidas.csv
+M	data/coleta/ecu-2/pacote/classificacao_final.csv
+M	data/coleta/ecu-2/pacote/edicoes.csv
+M	data/coleta/ecu-2/pacote/partidas.csv
+M	data/coleta/par-1/pacote/partidas.csv
+M	data/coleta/par-copa/pacote/classificacao_final.csv
+M	data/coleta/par-copa/pacote/fases.csv
+M	data/coleta/par-copa/pacote/partidas.csv
+M	data/coleta/per-1/pacote/partidas.csv
+M	data/coleta/uru-1/pacote/partidas.csv
+M	data/coleta/uru-2/pacote/classificacao_final.csv
+M	data/coleta/uru-2/pacote/edicoes.csv
+M	data/coleta/uru-2/pacote/partidas.csv
+M	data/coleta/ven-1/pacote/cartoes.csv
+M	data/coleta/ven-1/pacote/classificacao_final.csv
+M	data/coleta/ven-1/pacote/edicoes.csv
+M	data/coleta/ven-1/pacote/fases.csv
+M	data/coleta/ven-1/pacote/gols.csv
+M	data/coleta/ven-1/pacote/partidas.csv
+M	data/coleta/ven-1/pacote/tabelas_publicadas.csv
+M	data/coleta/ven-copa/pacote/gols.csv
+M	data/coleta/ven-copa/pacote/partidas.csv
+M	docs/coleta/arg-1.md
+M	docs/coleta/arg-2.md
+M	docs/coleta/arg-copa.md
+M	docs/coleta/bol-1.md
+M	docs/coleta/chi-1.md
+M	docs/coleta/chi-copa.md
+M	docs/coleta/col-1.md
+M	docs/coleta/col-2.md
+M	docs/coleta/col-copa.md
+M	docs/coleta/ecu-1.md
+M	docs/coleta/ecu-2.md
+M	docs/coleta/par-copa.md
+M	docs/coleta/pedidos-sulamerica.md
+M	docs/coleta/per-1.md
+M	docs/coleta/uru-1.md
+M	docs/coleta/uru-2.md
+M	docs/coleta/ven-1.md
+=== b28c2dfd 2026-12-04 13:44:12 -0300 Revisão: respostas de 04/12 às decisões da coleta Europa
+- decisoes-guilherme.md: D-29 a (regra nova de identidade), c, h, i,
+  D-32 b, D-40, D-62, D-64 (recomendações aceitas)
+- recado-final: seção do agente 3 com as respostas e os ids liberados
+- COMECE-AQUI: decisões respondidas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== b8b5f551 2026-12-04 13:39:18 -0300 Painel: urgentes da 4ª rodada da revisão (PN4-001, PN4-002, PN4-003, D-31, D-37, BRMT1-004)
+- ED com uma linha por edição, na ordem de EDP; o gerador para se ED, EDP e EDS divergirem (medalhas do sur-1)
+- campeão e vice oficiais (edicao.campeao_id e vice_id), não o 1º e o 2º da tabela; sem campeão, sem vice, 3º e pódio
+- pódio do Por campeonato: campeão oficial fora do 1º (of/ofv, nota de tabela parcial), campeão sem vice (sv),
+  vice oficial fora do 2º (vo), edição sem campeão (sc)
+- Por clube de clube sem jogo no banco não quebra mais
+- testar_telas.py aceita slug#rota
+- docs/revisao/pedidos-painel.md: ids corrigidos e os que ficam abertos
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/pedidos-painel.md
+M	futebol/testar_telas.py
+M	gerar_dashboard_v2.py
+M	painel/dados/alg-1.js
+M	painel/dados/ang-1.js
+M	painel/dados/arg-1.js
+M	painel/dados/arg-2.js
+M	painel/dados/arg-copa.js
+M	painel/dados/aut-1.js
+M	painel/dados/bel-1.js
+M	painel/dados/bol-1.js
+M	painel/dados/bra-al-1.js
+M	painel/dados/bra-am-1.js
+M	painel/dados/bra-ba-1.js
+M	painel/dados/bra-ce-1.js
+M	painel/dados/bra-copa-do-brasil.js
+M	painel/dados/bra-go-1.js
+M	painel/dados/bra-mg-1.js
+M	painel/dados/bra-mt-1.js
+M	painel/dados/bra-pa-1.js
+M	painel/dados/bra-pe-1.js
+M	painel/dados/bra-pr-1.js
+M	painel/dados/bra-rj-1.js
+M	painel/dados/bra-rs-1.js
+M	painel/dados/bra-sc-1.js
+M	painel/dados/bra-serie-a.js
+M	painel/dados/bra-serie-b.js
+M	painel/dados/bra-serie-c.js
+M	painel/dados/bra-serie-d.js
+M	painel/dados/bra-sp-1.js
+M	painel/dados/bra-sp-2.js
+M	painel/dados/can-1.js
+M	painel/dados/chi-1.js
+M	painel/dados/chi-copa.js
+M	painel/dados/cmr-1.js
+M	painel/dados/cod-1.js
+M	painel/dados/cok-1.js
+M	painel/dados/col-1.js
+M	painel/dados/col-2.js
+M	painel/dados/col-copa.js
+M	painel/dados/crc-1.js
+M	painel/dados/cuw-1.js
+M	painel/dados/cyp-1.js
+M	painel/dados/cze-1.js
+M	painel/dados/den-1.js
+M	painel/dados/ecu-1.js
+M	painel/dados/ecu-2.js
+M	painel/dados/ecu-copa.js
+M	painel/dados/egy-1.js
+M	painel/dados/eng-1.js
+M	painel/dados/esp-1.js
+M	painel/dados/fij-1.js
+M	painel/dados/fra-1.js
+M	painel/dados/gdr-1.js
+M	painel/dados/ger-1.js
+M	painel/dados/gha-1.js
+M	painel/dados/gre-1.js
+M	painel/dados/gua-1.js
+M	painel/dados/hai-1.js
+M	painel/dados/hon-1.js
+M	painel/dados/irn-1.js
+M	painel/dados/ita-1.js
+M	painel/dados/jam-1.js
+M	painel/dados/jpn-1.js
+M	painel/dados/kor-1.js
+M	painel/dados/ksa-1.js
+M	painel/dados/mar-1.js
+M	painel/dados/mex-1.js
+M	painel/dados/mli-1.js
+M	painel/dados/ncl-1.js
+M	painel/dados/ned-1.js
+M	painel/dados/nga-1.js
+M	painel/dados/nor-1.js
+M	painel/dados/nzl-1.js
+M	painel/dados/pan-1.js
+M	painel/dados/par-1.js
+M	painel/dados/par-copa.js
+M	painel/dados/per-1.js
+M	painel/dados/png-1.js
+M	painel/dados/pol-1.js
+M	painel/dados/por-1.js
+M	painel/dados/rsa-1.js
+M	painel/dados/sam-1.js
+M	painel/dados/sco-1.js
+M	painel/dados/sdn-1.js
+M	painel/dados/slv-1.js
+M	painel/dados/sol-1.js
+M	painel/dados/sui-1.js
+M	painel/dados/sur-1.js
+M	painel/dados/tah-1.js
+M	painel/dados/tan-1.js
+M	painel/dados/tch-1.js
+M	painel/dados/tri-1.js
+M	painel/dados/tun-1.js
+M	painel/dados/tur-1.js
+M	painel/dados/uae-1.js
+M	painel/dados/uru-1.js
+M	painel/dados/uru-2.js
+M	painel/dados/uru-copa.js
+M	painel/dados/usa-1.js
+M	painel/dados/van-1.js
+M	painel/dados/ven-1.js
+M	painel/dados/ven-copa.js
+M	painel/index.html
+=== 6fe9e43c 2026-12-04 13:24:47 -0300 Revisão: respostas de 04/12 às decisões da coleta América do Sul
+- decisoes-guilherme.md: D-26, D-29 f, D-30, D-47 a D-52, D-54, D-55,
+  D-57 a e c, D-65 d (recomendações aceitas)
+- recado-final: seção do agente 4 com as respostas e os ids liberados
+- COMECE-AQUI: decisões respondidas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== 875c5947 2026-12-04 13:16:19 -0300 Revisão: respostas de 04/12 às decisões da coleta Brasil (D-27, D-56, D-58, D-59)
+- decisoes-guilherme.md: recomendações aceitas
+- recado-final: seção do agente 2 com as respostas e os ids liberados
+- COMECE-AQUI: decisões ainda abertas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md
+=== 229a4a87 2026-12-04 13:12:08 -0300 Revisão: respostas de 04/12 às decisões D-31, D-35, D-36 e D-37
+- decisoes-guilherme.md: recomendações aceitas (painel do agente 1)
+- recado-final: seção do agente 1 com as respostas
+- COMECE-AQUI: decisões ainda abertas
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+M	docs/revisao/COMECE-AQUI.md
+M	docs/revisao/decisoes-guilherme.md
+M	docs/revisao/recado-final-2026-12-03.md

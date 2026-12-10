@@ -1,0 +1,88 @@
+id,id_provisorio,competicao,gravidade,quem_corrige
+RC5-001,BR1-N01,bra-rj-1,media,coleta-brasil
+RC5-002,BR1-N02,bra-rj-1,media,coleta-brasil
+RC5-003,BR1-N03,bra-rs-1,media,coleta-brasil
+RC5-004,BR1-N04,bra-mg-1,media,coleta-brasil
+RC5-005,BR1-N05,bra-rj-1,media,coleta-brasil
+RC5-006,BR1-N06,bra-mg-1,media,coleta-brasil
+RC5-007,BR1-N07,bra-sc-1,media,coleta-brasil
+RC5-008,BR1-N08,bra-pr-1,alta,coleta-brasil
+RC5-009,BR1-N09,bra-pr-1,media,coleta-brasil
+RC5-010,BR1-N10,bra-sc-1,baixa,coleta-brasil
+RC5-011,BR1-N11,bra-go-1,baixa,coleta-brasil
+RC5-012,BR2-N01,bra-ba-1,alta,coleta-brasil
+RC5-013,BR2-N02,bra-ce-1,alta,coleta-brasil
+RC5-014,BR2-N03,bra-ce-1,media,coleta-brasil
+RC5-015,BR2-N04,bra-ce-1,baixa,coleta-brasil
+RC5-016,BR2-N05,bra-ba-1,baixa,coleta-brasil
+RC5-017,BR2-N06,bra-pe-1,baixa,coleta-brasil
+RC5-018,BR2-N07,bra-mt-1,baixa,coleta-brasil
+RC5-019,BR2-N08,bra-al-1,baixa,coleta-brasil
+RC5-020,BR3-N01,bra-rj-1,media,coleta-brasil
+RC5-021,BR3-N02,bra-sp-1; bra-sp-2,baixa,coleta-brasil
+RC5-022,BR3-N03,bra-serie-c,baixa,coleta-brasil
+RC5-023,SA1-N01,ecu-1,alta,coleta-sulamerica
+RC5-024,SA1-N02,chi-1,media,coleta-sulamerica
+RC5-025,SA1-N03,par-1,alta,coleta-sulamerica
+RC5-026,SA1-N04,per-1,baixa,coleta-sulamerica
+RC5-027,SA1-N05,par-1,baixa,coleta-sulamerica
+RC5-028,SA1-N06,col-1,media,coleta-sulamerica
+RC5-029,SA2-N01,ven-1,alta,coleta-sulamerica
+RC5-030,SA2-N02,ven-1,media,coleta-sulamerica
+RC5-031,SA2-N03,ven-copa,media,coleta-sulamerica
+RC5-032,SA2-N04,ven-1,baixa,coleta-sulamerica
+RC5-033,SA2-N05,arg-2,media,coleta-sulamerica
+RC5-034,SA2-N06,ven-1,media,coleta-sulamerica
+RC5-035,SA2-N07,uru-2,media,coleta-sulamerica
+RC5-036,EU1-N01,den-1,baixa,coleta-europa
+RC5-037,EU1-N02,pol-1,baixa,coleta-europa
+RC5-038,EU1-N03,pol-1,baixa,coleta-europa
+RC5-039,EU1-N04,nor-1,baixa,coleta-europa
+RC5-040,EU1-N05,gre-1,media,coleta-europa
+RC5-041,EU2-N01,cze-1,media,coleta-europa
+RC5-042,EU2-N02,ned-1; ita-1; fra-1,media,coleta-europa
+RC5-043,EU2-N03,gdr-1,baixa,coleta-europa
+RC5-044,EU2-N04,ger-1; por-1; fra-1,baixa,coleta-europa
+RC5-045,EU2-N05,por-1,baixa,coleta-europa
+RC5-046,EU2-N06,várias (coleta Europa),media,coleta-europa
+RC5-047,OC-N01,tah-1,media,coleta-oceania
+RC5-048,OC-N02,"varias (tah-1, ncl-1, fij-1, cok-1, sol-1, nzl-1)",baixa,coleta-oceania
+RC5-049,OC-N03,png-1,baixa,coleta-oceania
+RC5-050,OC-N04,"varias (fij-1, ncl-1, tah-1, nzl-1)",baixa,coleta-oceania
+RC5-051,AS-N01,ksa-1,alta,coleta-asia
+RC5-052,AS-N02,uae-1,alta,coleta-asia
+RC5-053,AS-N03,irn-1,alta,coleta-asia
+RC5-054,AS-N04,jpn-1,baixa,coleta-asia
+RC5-055,CC1-N01,cuw-1,media,coleta-concacaf
+RC5-056,CC1-N02,mex-1,media,coleta-concacaf
+RC5-057,CC1-N03,mex-1,media,coleta-concacaf
+RC5-058,CC1-N04,usa-1,media,coleta-concacaf
+RC5-059,CC1-N05,cuw-1,baixa,coleta-concacaf
+RC5-060,CC2-N01,crc-1,media,coleta-concacaf
+RC5-061,CC2-N02,gua-1,media,coleta-concacaf
+RC5-062,CC2-N03,slv-1,media,coleta-concacaf
+RC5-063,CC3-N01,jam-1,alta,coleta-concacaf
+RC5-064,CC3-N02,jam-1,baixa,coleta-concacaf
+RC5-065,CC3-N03,sur-1,media,coleta-concacaf
+RC5-066,CC3-N04,sur-1,alta,coleta-concacaf
+RC5-067,CC3-N05,sur-1,alta,coleta-concacaf
+RC5-068,CC3-N06,sur-1,media,coleta-concacaf
+RC5-069,CC3-N07,sur-1,media,coleta-concacaf
+RC5-070,CC3-N08,jam-1; tri-1; sur-1; hai-1,baixa,coleta-concacaf
+RC5-071,CC3-N09,pan-1,baixa,coleta-concacaf
+RC5-072,AF1-N01,egy-1,media,coleta-africa
+RC5-073,AF1-N02,tun-1,media,coleta-africa
+RC5-074,AF1-N03,alg-1,media,coleta-africa
+RC5-075,AF1-N04,sdn-1,media,coleta-africa
+RC5-076,AF1-N05,ang-1; sdn-1,baixa,coleta-africa
+RC5-077,AF1-N06,ang-1,media,coleta-africa
+RC5-078,AF1-N07,cod-1,baixa,coleta-africa
+RC5-079,AF1-N08,egy-1; cod-1,media,coleta-africa
+RC5-080,AF1-N09,alg-1; ang-1; cod-1; tun-1,baixa,coleta-africa
+RC5-081,AF2-N01,rsa-1,baixa,coleta-africa
+RC5-082,AF2-N02,nga-1,baixa,coleta-africa
+RC5-083,AF2-N03,rsa-1; nga-1; mli-1; mar-1; gha-1; cmr-1,media,coleta-africa
+RC5-084,AF2-N04,mli-1; tan-1; nga-1; gha-1; cmr-1,media,coleta-africa
+RC5-085,AF2-N05,gha-1,media,coleta-africa
+RC5-086,AF2-N06,nga-1,media,coleta-africa
+RC5-087,AF2-N07,tan-1,baixa,coleta-africa

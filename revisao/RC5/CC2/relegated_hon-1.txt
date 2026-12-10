@@ -1,0 +1,156 @@
+## hond66.html: temporadas []
+   página: Last: Atlético Español (no relegation)
+   pacote: {}
+## hond69.html: temporadas []
+   página: 10. Atlético Español	27  	 3  	 9 	15	19	41	15 (relegated)[Tegucigalpa]
+   pacote: {}
+## hond87.html: temporadas []
+   página: 5.E.A.C.I.             27  3 10 14  16-33  16  Relegated
+   pacote: {}
+## hond93.html: temporadas []
+   página: 10. Súper Estrella	27	 0	 6	21	14	78	 6 (relegated)[Danlí]
+   pacote: {}
+## hond94.html: temporadas []
+   página: 10. Petrotela            27	 4	10	13	24	39	18 (relegated)[Tela]
+   pacote: {}
+## hond95.html: temporadas []
+   página: 10. Deportes Progreseño  27	 4	 6	17	20	54	18 (relegated)[El Progreso]
+   página: Top-6 qualify for playoffs; Deportes Progreseño relegated.
+   pacote: {}
+## hond96.html: temporadas []
+   página: Top-6 qualify for playoffs; Broncos relegated.
+   pacote: {}
+## hond97.html: temporadas ['1996/97']
+   página: 10. Independiente 	27  	 5  	 8 	14 	24	43	23  Relegated
+   página: NB: apparently Independiente's relegation was revoked.
+   página: 10. Independiente 	27  	 5  	 8 	14 	24	43	23  Relegated
+   página: NB: apparently Independiente's relegation was revoked.
+   pacote: {'1996/97': ['Independiente de Honduras']}
+## hond98.html: temporadas ['1997 Apertura', '1998 Clausura']
+   página: 10. Palestino     	40  	 7 	11 	22 	49	80 	32  Relegated
+   página: 11. Independiente 	40  	 3 	15 	22 	42	86 	24  Relegated
+   página: Relegated: Palestino and Independiente.
+   pacote: {'1998 Clausura': ['Palestino de Honduras', 'Independiente de Honduras']}
+## hond99.html: temporadas ['1999']
+   página: 13.Sula FC                16  Relegated
+   página: 10.Broncos FC (Res.)      13  Relegated
+   pacote: {'1999': ['Real Maya']}
+## hond00.html: temporadas ['1999 Apertura', '2000 Clausura']
+   página: 10.Federal       36  6 13 17 44-66 31  Relegated
+   página: Playoff against relegation: Universidad Res. vs San Jerónimo
+   pacote: {'2000 Clausura': ['Federal']}
+## hondhist.html: temporadas []
+   página: 10.Troya                18  3  4 11  14-30  10  Relegated
+   página: 10.Atlético Español     27  3  9 15  19-41  15  Relegated
+   página: 10.Progreso             27  5  7 15  28-45  17  Relegated
+   página: 10.Victoria             27  3  8 16  28-54  14  Relegated
+   página: 10.Lempira              27  5  6 16  24-45  16  Relegated
+   página: 10.Troya                27  3  4 20  16-50  10  Relegated
+   página: 10.Atlético Indio       36  9  9 18  28-49  38  Relegated
+   página: 10.Atlántida            27  3  5 19  12-48  11  Relegated
+   página: 10.Campamento           27  4  5 18  13-42  13  Relegated
+   página: 10.Federal              27  4 12 11  20-32  20  Relegated
+   página: 10.Tiburones            27  4 10 13  20-34  18  Relegated
+   página: 10.Atlético Portuario   27  6  7 14  29-55  19  Relegated
+   página: NB: no relegation, top level extended to 11 clubs for 1981
+   página: 10.Universidad          30  6 11 13  21-26  23  Relegated
+   página: 11.Platense             30  4 10 16  26-44  18  Relegated
+   página: 10.Dandy                36  6 15 15  22-35  27  Relegated
+   página: 10.Sula                 36  8 12 16  27-41  28  Relegated
+   página: NB: Universidad relegated
+   página: 5.Tela Timsa           27  5 10 12  20-31  20  Relegated
+   página: 5.E.A.C.I.             27  3 10 14  16-33  16  Relegated
+   página: 5.Universidad          27  7  7 13  15-26  21  Relegated
+   página: 10.Curaçao               2  0  1  1   2- 3   1  Relegated
+   página: 10.Sula                 27  5  8 14  18-33  18  Relegated
+   página: 10.Atlético Indio       27  2 14 11  19-37  18  Relegated
+   página: 10.Súper Estrella       27  0  6 21  14-78   6  Relegated
+   página: 10.Petrotela            27  4 10 13  24-39  18  Relegated
+   página: 10.Deportes Progreseño  27  4  6 17  20-54  18  Relegated
+   página: Top-6 qualify for playoffs; Deportes Progreseños relegated.
+   pacote: {}
+## hond01.html: temporadas ['2000 Apertura', '2001 Clausura']
+   página: Broncos relegated
+   pacote: {'2001 Clausura': ['Broncos']}
+## hond02.html: temporadas ['2001 Apertura', '2002 Clausura']
+   página: 10.Deportes Savio  36  7 12 17 38-57 33  Relegated
+   pacote: {'2002 Clausura': ['Deportes Savio']}
+## hond03.html: temporadas ['2002 Apertura', '2003 Clausura']
+   página: 10.Victoria (Ceiba)             36  5 13 18 33-53 28  Relegated
+   pacote: {'2003 Clausura': ['Victoria']}
+## hond04.html: temporadas ['2003 Apertura', '2004 Clausura']
+   pacote: {'2003 Apertura': ['Real Patepluma']}
+## hond05.html: temporadas ['2004 Apertura', '2005 Clausura']
+   página: 10.Atlético Olanchano (Catacamas)   36  7 13 16  44-58  34  Relegated
+   pacote: {'2005 Clausura': ['Atlético Olanchano']}
+## hond06.html: temporadas ['2005 Apertura', '2006 Clausura']
+   página: Relegated from Zona Noroccidental: Victoria Leyde
+   pacote: {'2006 Clausura': ['Hispano']}
+## hond07.html: temporadas ['2006 Apertura', '2007 Clausura']
+   página: 10.Universidad (Choluteca)          35  3 11 21  24-65  20  Relegated
+   pacote: {'2007 Clausura': ['Universidad']}
+## hond08.html: temporadas ['2007 Apertura', '2008 Clausura']
+   página: 10.Atlético Olanchano (Catacamas)   36  9  7 20  34-54  34  Relegated
+   página: Promotion/Relegation 2nd/3rd Level
+   página: Relegated: Deportivo Lenca
+   página: Relegated: Villanueva
+   página: Relegated: Real Bellavista (El Zamorano);
+   página: Municipal Silca (Silca) were relegated but bought the
+   pacote: {'2008 Clausura': ['Atlético Olanchano']}
+## hond09.html: temporadas ['2008 Apertura', '2009 Clausura']
+   página: Relegation Table:
+   página: 10.Real Juventud (Santa Bárbara)    36  7 10 19  28-45  31  Relegated
+   página: relegated from the top level, and play in 2009/10 as
+   pacote: {'2009 Clausura': ['Real Juventud']}
+## hond2010.html: temporadas ['2009 Apertura', '2010 Clausura']
+   página: 10.Real Juventud (Santa Bárbara)    36  9  8 19  44-60  32  [-3]  Relegated
+   página: been relegated, into Real Juventud (Santa Bárbara), with the
+   página: been relegated, into Real Juventud (Santa Bárbara), with the
+   pacote: {'2010 Clausura': ['Real Juventud']}
+## hond2011.html: temporadas []
+   página: 10.Hispano (Comayagua)              36   8 13 15  33-49  37  Relegated
+   pacote: {}
+## hond2012.html: temporadas []
+   página: 9.Necaxa (Tegucigalpa)             36  10  9 17  36-45  39  Relegated
+   página: NB: Necaxa sold their license to Platense and were relegated instead of them
+   pacote: {}
+## hond2013.html: temporadas ['2012 Apertura', '2013 Clausura']
+   página: 10.Atlético Cholomeño (Choloma)     36   7 17 12  53-56  38  Relegated
+   pacote: {'2013 Clausura': ['Atlético Choloma']}
+## hond2014.html: temporadas ['2013 Apertura', '2014 Clausura']
+   página: 10.Dep. Savio (Santa Rosa de Copán) 36   9 10 17  39-60  37  Relegated
+   pacote: {'2014 Clausura': ['Deportes Savio']}
+## hond2015.html: temporadas ['2014 Apertura', '2015 Clausura']
+   página: 10.Parrillas One (San Pedro Sula)   36   8 10 18  53-73  34  Relegated
+   pacote: {'2015 Clausura': ['Parrillas One']}
+## hond2016.html: temporadas ['2015 Apertura', '2016 Clausura']
+   página: 10.Victoria (La Ceiba)              36   5 11 20  30-82  26  Relegated
+   pacote: {'2016 Clausura': ['Victoria']}
+## hond2017.html: temporadas ['2016 Apertura', '2017 Clausura']
+   página: 10.Social Sol (Olanchito)           36   4 12 20  29-56  24  [P]   Relegated
+   pacote: {'2017 Clausura': ['Social Sol']}
+## hond2018.html: temporadas ['2017 Apertura', '2018 Clausura']
+   página: 10.Real Sociedad (Tocoa)            36   9  8 19  33-51  35  Relegated
+   pacote: {'2018 Clausura': ['Real Sociedad de Tocoa']}
+## hond2019.html: temporadas ['2018 Apertura', '2019 Clausura']
+   página: 10.Juticalpa (Juticalpa)             2   0  0  2   3- 6   0  Relegated
+   página: 10.Juticalpa (Juticalpa)             2   0  0  2   3- 6   0  Relegated
+   pacote: {'2019 Clausura': ['Juticalpa']}
+## hond2020.html: temporadas ['2019 Apertura', '2020 Clausura']
+   página: no Clausura championship awarded, no promotion or relegation
+   pacote: {}
+## hond2021.html: temporadas ['2020 Apertura', '2021 Clausura']
+   página: 10.Real de Minas (Tegucigalpa)      28   2 12 14  29-55  18  Relegated
+   pacote: {'2021 Clausura': ['Real de Minas']}
+## hond2022.html: temporadas ['2021 Apertura', '2022 Clausura']
+   página: 10.Platense (Puerto Cortés)         36   7  8 21  33-65  29  Relegated
+   pacote: {'2022 Clausura': ['Platense de Puerto Cortés']}
+## hond2023.html: temporadas ['2022 Apertura', '2023 Clausura']
+   pacote: {'2023 Clausura': ['Honduras Progreso']}
+## hond2024.html: temporadas ['2023 Apertura', '2024 Clausura']
+   pacote: {'2024 Clausura': ['Vida']}
+## hond2025.html: temporadas ['2024 Apertura', '2025 Clausura']
+   página: 10.Real Sociedad (Tocoa)            36   3 17 16  28-60  26  Relegated
+   pacote: {'2025 Clausura': ['Real Sociedad de Tocoa']}
+## hond2026.html: temporadas ['2025 Apertura', '2026 Clausura']
+   pacote: {'2026 Clausura': ['Victoria']}

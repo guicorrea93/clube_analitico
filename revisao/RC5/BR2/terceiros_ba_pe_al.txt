@@ -1,0 +1,134 @@
+== bra-ba-1 1916  fases: ['Primeira fase', 'Segunda fase']
+   antes: 1.República-BA 12p 8j campeao, 2.Fluminense de Salvador 11p 8j vice, 3.Internacional de Cricket 8p 8j , 4.Botafogo-BA 7p 8j , 5.Sul América-BA 2p 8j 
+   agora: 1.República-BA 12p 8j campeao, 2.Internacional de Cricket 8p 8j vice, 3.Botafogo-BA 7p 8j , 4.Fluminense de Salvador 11p 8j , 5.Sul América-BA 2p 8j 
+   publ ('Segunda fase', '') 1.República-BA 12p, 2.Fluminense de Salvador 11p, 3.Internacional de Cricket 8p, 4.Botafogo-BA 7p
+== bra-ba-1 1981  fases: ['Fase única', '1º Turno - Semifinal', '1º Turno - Fase final', '1º Turno - Final', '2º Turno - Semifinal', '2º Turno - Fase final', '2º Turno - Final', 'Fase final']
+   antes: 1.Bahia 58p 39j campeao, 2.Vitória 48p 40j vice, 3.Catuense 47p 39j , 4.Leônico-BA 42p 41j , 5.Serrano-BA 33p 31j 
+   agora: 1.Bahia 58p 39j campeao, 2.Vitória 48p 40j vice, 3.Leônico-BA 42p 41j , 4.Catuense 47p 39j , 5.Serrano-BA 33p 31j 
+== bra-ba-1 1991  fases: ['1º Turno', '1º Turno - Semifinal', '1º Turno - Final', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final', '3º Turno', '3º Turno - Semifinal', '3º Turno - Final', '4º Turno', '4º Turno - Semifinal', '4º Turno - Final', 'Final']
+   antes: 1.Bahia 1p 1j campeao, 2.Vitória 1p 1j vice
+   agora: 1.Bahia 55p 35j campeao, 2.Fluminense-BA 30p 29j vice, 3.Vitória 35p 28j , 4.Catuense 26p 24j , 5.Jacuipense 21p 22j 
+== bra-ba-1 1997  fases: ['Primeira fase', 'Segunda fase', 'Semifinal', 'Final']
+   antes: 1.Vitória 54p 22j campeao, 2.Bahia 52p 24j vice, 3.São Francisco 1996 25p 16j , 4.Juazeiro 21p 16j , 5.Poções 21p 19j 
+   agora: 1.Vitória 54p 22j campeao, 2.Bahia 52p 24j vice, 3.Juazeiro 21p 16j , 4.São Francisco 1996 25p 16j , 5.Poções 21p 19j 
+   publ ('Fase final', 'Grupo A') 1.Vitória 19p, 2.São Francisco 1996 14p, 3.Galícia 13p, 4.Conquista-BA 9p
+   publ ('Fase final', 'Grupo B') 1.Bahia 18p, 2.Poções 11p, 3.Catuense 9p, 4.Ypiranga-BA 8p
+== bra-ba-1 2000  fases: ['Primeira fase', 'Segunda fase', 'Final']
+   antes: 1.Vitória 49p 24j campeao, 2.Bahia 45p 22j vice, 3.Juazeiro 34p 20j , 4.Camaçari 29p 18j , 5.Cruzeiro-BA 28p 18j 
+   agora: 1.Vitória 49p 24j campeao, 2.Bahia 45p 22j vice, 3.Camaçari 29p 18j , 4.Cruzeiro-BA 28p 18j , 5.Juazeiro 34p 20j 
+   publ ('Primeira fase', '') 1.Vitória 20p, 2.Juazeiro 18p, 3.Bahia 17p, 4.Poções 14p
+   publ ('Segunda fase', '') 1.Bahia 24p, 2.Vitória 19p, 3.Camaçari 16p, 4.Cruzeiro-BA 16p
+   publ ('Final', '') 1.Bahia 41p, 2.Vitória 39p, 3.Juazeiro 31p, 4.Camaçari 29p
+== bra-ba-1 2004  fases: ['Primeira fase', 'Quartas de final', 'Semifinal', 'Final']
+   antes: 1.Vitória 33p 14j campeao, 2.Bahia 26p 14j vice, 3.Poções 14p 10j , 4.Catuense 14p 12j , 5.Colo Colo-BA 15p 8j 
+   agora: 1.Vitória 33p 14j campeao, 2.Bahia 26p 14j vice, 3.Catuense 14p 12j , 4.Poções 14p 10j , 5.Colo Colo-BA 15p 8j 
+   publ ('Primeira fase', 'Grupo 1') 1.Vitória 19p, 2.Bahia 16p, 3.Catuense 10p, 4.Camaçari 7p
+   publ ('Primeira fase', 'Grupo 2') 2.Fluminense-BA 9p, 3.Palmeiras Nordeste 7p, 4.Juazeiro 4p
+   publ ('Primeira fase', 'Grupo 3') 1.Colo Colo-BA 12p, 2.Itabuna-BA 12p, 3.Poções 10p, 4.Cruzeiro-BA 1p
+== bra-ba-1 2005  fases: ['Primeira fase', 'Torneio de rebaixamento', 'Quartas de final', 'Semifinal', 'Final']
+   antes: 1.Vitória 32p 14j campeao, 2.Bahia 23p 14j vice, 3.Ipitanga 25p 12j , 4.Juazeiro 16p 12j , 5.Colo Colo-BA 16p 10j 
+   agora: 1.Vitória 32p 14j campeao, 2.Bahia 23p 14j vice, 3.Juazeiro 16p 12j , 4.Ipitanga 25p 12j , 5.Catuense 13p 10j 
+   publ ('Primeira fase', 'Grupo A') 1.Vitória 20p, 2.Ipitanga 20p, 3.Atlético-BA 12p, 4.Camaçariense 6p
+   publ ('Primeira fase', 'Grupo B') 1.Bahia 13p, 2.Catuense 11p, 3.Camaçari 6p, 4.Palmeiras Nordeste 1p
+   publ ('Primeira fase', 'Grupo C') 1.Colo Colo-BA 15p, 2.Juazeiro 12p, 3.Fluminense-BA 11p, 4.Itabuna-BA 10p
+== bra-ba-1 2017  fases: ['Primeira fase', 'Segunda fase', 'Final']
+   antes: 1.Vitória 36p 14j campeao, 2.Bahia 29p 14j vice, 3.Fluminense-BA 20p 12j , 4.Vitória da Conquista 16p 12j , 5.Jacuipense 15p 10j 
+   agora: 1.Vitória 36p 14j campeao, 2.Bahia 29p 14j vice, 3.Vitória da Conquista 16p 12j , 4.Fluminense-BA 20p 12j , 5.Jacuipense 15p 10j 
+   publ ('Primeira fase', '') 1.Vitória 30p, 2.Bahia 21p, 3.Fluminense-BA 20p, 4.Vitória da Conquista 15p
+   publ ('Segunda fase', '') 1.Vitória 4p, 2.Vitória da Conquista 1p, 1.Bahia 6p, 2.Fluminense-BA 0p
+   publ ('Final', '') 1.Bahia 2p
+== bra-ba-1 2019  fases: ['Primeira fase', 'Segunda fase', 'Final']
+   antes: 1.Bahia 25p 13j campeao, 2.Bahia de Feira 21p 13j vice, 3.Atlético-BA 16p 11j , 4.Vitória da Conquista 14p 11j , 5.Vitória 13p 9j 
+   agora: 1.Bahia 25p 13j campeao, 2.Bahia de Feira 21p 13j vice, 3.Vitória da Conquista 14p 11j , 4.Atlético-BA 16p 11j , 5.Vitória 13p 9j 
+   publ ('Primeira fase', '') 1.Bahia de Feira 16p, 2.Atlético-BA 16p, 3.Bahia 15p, 4.Vitória da Conquista 13p
+   publ ('Segunda fase', '') 1.Bahia de Feira 4p, 2.Vitória da Conquista 1p, 1.Bahia 6p, 2.Atlético-BA 0p
+   publ ('Final', '') 1.Bahia 4p, 2.Bahia de Feira 1p
+== bra-ba-1 2022  fases: ['Primeira fase', 'Semifinal', 'Final']
+   antes: 1.Atlético-BA 27p 13j campeao, 2.Jacuipense 26p 13j vice, 3.Bahia de Feira 17p 11j , 4.Barcelona de Ilhéus 15p 11j , 5.Vitória 13p 9j 
+   agora: 1.Atlético-BA 27p 13j campeao, 2.Jacuipense 26p 13j vice, 3.Barcelona de Ilhéus 15p 11j , 4.Bahia de Feira 17p 11j , 5.Vitória 13p 9j 
+== bra-pe-1 1957  fases: ['1º Turno', '2º Turno', '3º Turno', 'Fase final']
+   antes: 1.Santa Cruz 35p 21j campeao, 2.Sport 30p 21j vice, 3.Náutico 32p 21j , 4.América-PE 19p 19j , 5.Ferroviário Recife 14p 19j 
+   agora: 1.Santa Cruz 35p 21j campeao, 2.Náutico 32p 21j vice, 3.Sport 30p 21j , 4.América-PE 19p 19j , 5.Ferroviário do Recife 14p 19j 
+   publ ('1º Turno', '') 1.Santa Cruz 13p, 2.Náutico 12p, 3.Sport 10p, 4.Ferroviário do Recife 8p
+   publ ('2º Turno', '') 1.Náutico 13p, 2.Santa Cruz 11p, 3.Sport 9p, 4.América-PE 8p
+   publ ('3º Turno', '') 1.Sport 10p, 2.Santa Cruz 7p, 3.Náutico 6p, 4.América-PE 5p
+   publ ('Fase final', '') 1.Santa Cruz 4p, 2.Sport 1p, 3.Náutico 1p
+== bra-pe-1 1990  fases: ['1º Turno', '1º Turno - Segunda fase', '2º Turno', '2º Turno - Segunda fase', '2º Turno - Final', 'Final']
+   antes: 1.Santa Cruz 15p 10j campeao, 2.Sport 16p 10j vice, 3.Central 9p 7j , 4.Náutico 9p 7j , 5.Estudantes 6p 7j 
+   agora: 1.Santa Cruz 53p 31j campeao, 2.Sport 45p 31j vice, 3.Náutico 43p 28j , 4.Central 23p 24j , 5.Paulistano-PE 23p 24j 
+== bra-pe-1 1991  fases: ['1º Turno', '1º Turno - Segunda fase', '1º Turno - Semifinal', '1º Turno - Segunda fase - Semifinal', '1º Turno - Final', '1º Turno - Segunda fase - Final', '2º Turno', '2º Turno - Segunda fase', '2º Turno - Segunda fase - Desempate', 'Final']
+   antes: 1.Sport 3p 2j campeao, 2.Náutico 1p 2j vice
+   agora: 1.Sport 53p 32j campeao, 2.Náutico 46p 32j vice, 3.Santa Cruz 36p 27j , 4.Vitória-PE 15p 15j , 5.Central 12p 13j 
+== bra-pe-1 1994  fases: ['1º Turno', 'Primeira fase', '1º Turno - Segunda fase', '1º Turno - Final', 'Segunda fase', '2º Turno', '2º Turno - Segunda fase', '2º Turno - Final', 'Final']
+   antes: 1.Sport 60p 40j campeao, 2.Náutico 48p 40j vice, 3.Porto-PE 40p 33j , 4.Sete de Setembro-PE 18p 14j , 5.Ypiranga-PE 18p 19j 
+   agora: 1.Sport 60p 40j campeao, 2.Náutico 48p 40j vice, 3.Ypiranga-PE 18p 19j , 4.Porto-PE 40p 33j , 5.Sete de Setembro-PE 18p 14j 
+   publ ('1º Turno', '') 1.Santa Cruz 13p, 2.Sport 13p, 3.Náutico 8p, 4.Central 8p
+   publ ('1º Turno - Segunda fase', '') 1.Sport 14p, 2.Santa Cruz 12p, 3.Central 12p, 4.Náutico 11p
+   publ ('Primeira fase', 'Grupo A') 1.Centro Limoeirense 6p, 2.Ypiranga-PE 6p, 3.Íbis 0p
+   publ ('Primeira fase', 'Grupo B') 1.Porto-PE 13p, 2.Sete de Setembro-PE 11p, 3.Casa Caiada 8p, 4.Flamengo-PE 7p
+   publ ('Segunda fase', '') 1.Ypiranga-PE 10p, 2.Porto-PE 7p, 3.Sete de Setembro-PE 5p, 4.Centro Limoeirense 2p
+   publ ('2º Turno', '') 1.Náutico 14p, 2.Vitória-PE 14p, 3.Sport 13p, 4.Santa Cruz 13p
+   publ ('2º Turno - Segunda fase', '') 1.Santa Cruz 14p, 2.Sport 14p, 3.Náutico 12p, 4.Porto-PE 8p
+   publ ('Primeira fase', '') 1.Sport 61p, 2.Náutico 48p, 3.Santa Cruz 53p, 4.Porto-PE 40p
+== bra-pe-1 1998  fases: ['Primeira fase', 'Segunda fase', 'Repescagem', 'Terceira fase', 'Fase final']
+   antes: 1.Sport 62p 22j campeao, 2.Porto-PE 36p 22j vice, 3.16927 27p 20j , 4.Central 26p 20j , 5.Flamengo-PE 25p 20j 
+   agora: 1.Sport 62p 22j campeao, 2.Porto-PE 36p 22j vice, 3.Vitória-PE 27p 20j , 4.Petrolândia 14p 20j , 5.Flamengo-PE 25p 20j 
+   publ ('Primeira fase', '') 1.Sport 31p, 2.Náutico 27p, 3.Porto-PE 22p, 4.Santa Cruz 20p
+   publ ('Segunda fase', '') 1.Sport 20p, 2.Porto-PE 14p, 3.Santa Cruz 13p, 4.Náutico 11p
+   publ ('Repescagem', '') 1.Santo Amaro-PE 14p, 2.Flamengo-PE 12p, 3.Cabense 6p, 4.Petrolândia 5p
+   publ ('Terceira fase', '') 1.Sport 13p, 2.Porto-PE 11p, 3.Náutico 7p, 4.Santo Amaro-PE 6p
+   publ ('Fase final', '') 1.Vitória-PE 15p, 2.Flamengo-PE 9p, 3.Central 8p, 4.Petrolândia 8p
+== bra-pe-1 2000  fases: ['Primeira fase', 'Segunda fase', 'Terceira fase', 'Final']
+   antes: 1.Sport 68p 29j campeao, 2.Santa Cruz 55p 30j vice, 3.Náutico 41p 28j , 4.Porto-PE 36p 28j , 5.Santo Amaro-PE 34p 28j 
+   agora: 1.Sport 68p 29j campeao, 2.Santa Cruz 55p 30j vice, 3.Santo Amaro-PE 34p 28j , 4.Porto-PE 36p 28j , 5.Náutico 41p 28j 
+   publ ('Primeira fase', '') 1.Sport 22p, 2.Porto-PE 15p, 3.Santa Cruz 15p, 4.Náutico 14p
+   publ ('Segunda fase', '') 1.Santa Cruz 22p, 2.Náutico 19p, 3.Sport 17p, 4.Central 13p
+   publ ('Terceira fase', '') 1.Sport 26p, 2.Santa Cruz 15p, 3.Santo Amaro-PE 11p, 4.Porto-PE 10p
+== bra-pe-1 2015  fases: ['Primeira fase', 'Segunda fase', 'Quarta fase', 'Semifinal', 'Final']
+   antes: 1.Santa Cruz 31p 17j campeao, 2.Salgueiro 17p 15j vice, 3.Central 40p 30j , 4.Sport 33p 15j , 5.Porto-PE 37p 24j 
+   agora: 1.Santa Cruz 24p 14j campeao, 2.Salgueiro 16p 14j vice, 3.Sport 30p 14j , 4.Central 40p 28j , 5.Porto-PE 37p 24j 
+   publ ('Primeira fase', '') 1.Central 25p, 2.Serra Talhada 23p, 3.Vera Cruz-PE 22p, 4.Atlético Pernambucano 17p
+   publ ('Segunda fase', '') 1.Porto-PE 20p, 2.Pesqueira 17p, 3.Atlético Pernambucano 13p, 4.América-PE 13p
+   publ ('Quarta fase', '') 1.Sport 4p, 2.Central 1p
+   publ ('Final', '') 1.Santa Cruz 4p, 2.Salgueiro 1p
+== bra-pe-1 2024  fases: ['Fase única', 'Quartas de final', 'Semifinal', 'Final']
+   antes: 1.Sport 27p 13j campeao, 2.Náutico 27p 14j vice, 3.Santa Cruz 24p 12j , 4.Retrô FC 23p 11j , 5.Central 12p 10j 
+   agora: 1.Sport 27p 13j campeao, 2.Náutico 27p 14j vice, 3.Retrô FC 23p 11j , 4.Santa Cruz 24p 12j , 5.Central 12p 10j 
+   publ ('Fase única', '') 1.Sport 21p, 2.Retrô FC 20p, 3.Náutico 20p, 4.Santa Cruz 19p
+== bra-al-1 1980  fases: ['1º Turno', '1º Turno - Fase final', '2º Turno', '2º Turno - Fase final', '3º Turno', '3º Turno - Fase final', 'Fase final']
+   antes: 1.CSA 50p 36j campeao, 2.CRB 57p 36j vice, 3.ASA 45p 36j , 4.CSE 35p 36j , 5.Penedense 14p 21j 
+   agora: 1.CSA 50p 36j campeao, 2.CRB 57p 36j vice, 3.CSE 35p 36j , 4.ASA 45p 36j , 5.Penedense 14p 21j 
+   publ ('1º Turno', '') 1.CSA 14p, 2.CRB 12p, 3.ASA 10p, 4.CSE 7p
+   publ ('1º Turno - Fase final', '') 1.CSA 4p, 2.ASA 4p, 3.CRB 4p, 4.CSE 0p
+   publ ('2º Turno', '') 1.CRB 12p, 2.CSA 11p, 3.ASA 10p, 4.CSE 8p
+   publ ('2º Turno - Fase final', '') 1.CSA 5p, 2.CRB 4p, 3.ASA 3p, 4.CSE 0p
+   publ ('3º Turno', '') 1.CRB 13p, 2.CSE 11p, 3.ASA 10p, 4.CSA 9p
+   publ ('3º Turno - Fase final', '') 2.CRB 4p, 1.ASA 4p, 3.CSE 3p, 4.CSA 1p
+   publ ('Fase final', '') 1.CRB 10p, 2.CSA 10p, 3.CSE 6p, 4.ASA 4p
+== bra-al-1 1988  fases: ['1º Turno', '2º Turno', 'Fase final']
+   antes: 1.CSA 52p 45j campeao, 2.São Domingos 56p 50j vice, 3.ASA 61p 47j , 4.CSE 57p 48j , 5.CRB 43p 39j 
+   agora: 1.CSA 52p 45j campeao, 2.São Domingos 56p 50j vice, 3.CSE 57p 48j , 4.ASA 61p 47j , 5.CRB 43p 39j 
+   publ ('2º Turno', '') 1.ASA 28p, 2.Comercial-AL 26p, 3.CSE 25p, 4.São Domingos 20p
+   publ ('Fase final', '') 1.ASA 7p, 2.São Domingos 7p, 3.CSE 7p, 4.Comercial-AL 3p
+== bra-al-1 2005  fases: ['Primeira fase', 'Segunda fase']
+   antes: 1.ASA 64p 38j campeao, 2.Coruripe 52p 34j vice, 3.Penedense 45p 32j , 4.Corinthians-AL 41p 30j , 5.Bom Jesus-AL 41p 30j 
+   agora: 1.ASA 64p 38j campeao, 2.Coruripe 52p 34j vice, 3.CRB 33p 20j , 4.Penedense 45p 32j , 5.Bom Jesus-AL 41p 30j 
+== bra-al-1 2009  fases: ['1º Turno', '1º Turno - Semifinal', '1º Turno - Final', '2º Turno', '2º Turno - Semifinal', '2º Turno - Final']
+   antes: 1.ASA 59p 31j campeao, 2.Corinthians-AL 45p 25j vice, 3.Coruripe 38p 27j , 4.CRB 36p 20j , 5.Murici 35p 22j 
+   agora: 1.ASA 51p 26j campeao, 2.Corinthians-AL 45p 24j vice, 3.CRB 30p 18j , 4.Coruripe 30p 22j , 5.Murici 29p 20j 
+   publ ('1º Turno', '') 1.Corinthians-AL 18p, 2.Ipanema-AL 11p, 3.Coruripe 10p, 4.CSA 8p
+   publ ('2º Turno', '') 1.Corinthians-AL 20p, 2.Coruripe 12p, 3.CSA 10p, 4.Ipanema-AL 9p
+   publ ('Primeira fase', '') 1.ASA 51p, 2.Corinthians-AL 45p, 3.CRB 30p, 4.Coruripe 30p
+== bra-al-1 2013  fases: ['Primeira fase', 'Torneio de rebaixamento', 'Semifinal', 'Final']
+   antes: 1.CRB 25p 14j campeao, 2.CSA 45p 28j vice, 3.CEO 35p 26j , 4.Murici 33p 24j , 5.Corinthians-AL 32p 24j 
+   agora: 1.CRB 25p 14j campeao, 2.CSA 45p 28j vice, 3.ASA 17p 12j , 4.CEO 35p 26j , 5.Murici 33p 24j 
+   publ ('Primeira fase', '') 1.Corinthians-AL 24p, 2.Murici 22p, 3.CSA 22p, 4.CEO 20p
+   publ ('Semifinal', '') 1.CRB 20p, 2.CSA 17p, 3.ASA 14p, 4.CEO 13p
+   publ ('Torneio de rebaixamento', '') 1.Comercial-AL 13p, 2.CSE 11p, 3.União-AL 7p, 4.Sport Atalaia 2p
+   publ ('Fase final', '') 1.CRB 25p, 2.CSA 45p, 3.ASA 17p, 4.CEO 35p
+== bra-al-1 2016  fases: ['Primeira fase', 'Torneio de rebaixamento', 'Semifinal', 'Final']
+   antes: 1.CRB 35p 19j campeao, 2.CSA 44p 19j vice, 3.Murici 25p 17j , 4.Coruripe 24p 17j , 5.ASA 20p 15j 
+   agora: 1.CRB 35p 19j campeao, 2.CSA 44p 19j vice, 3.Coruripe 24p 17j , 4.Murici 25p 17j , 5.Santa Rita 18p 15j 
+   publ ('Primeira fase', '') 1.CSA 24p, 2.ASA 6p, 3.Murici 2p, 4.Sporting FC 4p
+   publ ('Semifinal', '') 1.CSA 4p, 2.Coruripe 0p, 3.CRB 1p, 4.Murici 1p
+   publ ('Torneio de rebaixamento', '') 1.Sporting FC 3p, 2.CSE 2p, 3.Penedense 1p, 4.Ipanema-AL 6p

@@ -1,0 +1,36 @@
+######## mli-1: edições 56 -> 57; jogos 4554 -> 4554; clubes 52 -> 52
+  edição nova: 1993/94 {'campeao': 'Stade Malien', 'vice': '', 'jogos': 0, 'cla': 1, 'formato': 'sem jogos (só o campeão)'}
+  1998/99: artilheiros: 0 -> 1
+  2000/01: autores: 1 -> 0; artilheiros: 0 -> 1
+  2002: artilheiros: 0 -> 1
+  2002/03: artilheiros: 0 -> 1
+  2004: artilheiros: 0 -> 1
+  2005: artilheiros: 0 -> 1
+  2007: artilheiros: 0 -> 1
+  2008/09: artilheiros: 0 -> 2
+  2021/22: artilheiros: 0 -> 1
+  edições com mudança por campo: {'artilheiros': 9, 'autores': 2}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 0 (lista no detalhe)
+  pares com nº de jogos diferente: 0; mando trocado: 0; placar diferente: 0; data diferente: 89
+  pares com data que existia e sumiu: 0
+  jogos com data mudada: 148 em 13 edições (lista no detalhe)
+    contagem no pacote de 03/12: {'repetido': 1, 'mesmo dia': 8, 'autor com lixo': 4}
+  -- varreduras no pacote atual (mli-1)
+    contagem: {'mesmo dia': 6}
+  -- linhas de varredura NOVAS (não estavam em 03/12): 4
+    excluído/anulado: 2014/15 13º AS Avenir de Tombouctou J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 14º CO Bamako J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 15º Centre Salif Keita J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 16º Djoliba AC J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 13º AS Avenir de Tombouctou J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 14º CO Bamako J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 15º Centre Salif Keita J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 16º Djoliba AC J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    2 jogos no mesmo dia: 1998/99 1999-01-03 AS Baoulé: AS Tata National 1-0 AS Baoulé (Fase única 5) | AS Baoulé 1-5 Centre Salif Keita (Fase única 5)
+    2 jogos no mesmo dia: 1998/99 1999-01-03 AS Commune II: USFAS 1-0 AS Commune II (Fase única 5) | Djoliba AC 2-0 AS Commune II (Fase única 5)
+    2 jogos no mesmo dia: 1998/99 1999-01-03 AS Réal: Djoliba AC 2-1 AS Réal (Fase única 5) | AS Réal 2-1 Stade Malien (Fase única 5)
+    2 jogos no mesmo dia: 1998/99 1999-01-03 Centre Salif Keita: Centre Salif Keita 3-0 AS Nianan (Fase única 5) | AS Baoulé 1-5 Centre Salif Keita (Fase única 5)
+    2 jogos no mesmo dia: 1998/99 1999-01-03 Djoliba AC: Djoliba AC 2-1 AS Réal (Fase única 5) | Djoliba AC 2-0 AS Commune II (Fase única 5)
+    2 jogos no mesmo dia: 1998/99 1999-01-03 Stade Malien: AS Sigui 1-4 Stade Malien (Fase única 5) | AS Réal 2-1 Stade Malien (Fase única 5)

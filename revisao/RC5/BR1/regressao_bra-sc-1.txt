@@ -1,0 +1,170 @@
+# bra-sc-1: fd10782e x atual
+edições 102 -> 102; jogos 8721 -> 10322; linhas cf 999 -> 1063
+clubes.csv: 116 -> 130; sumiram: ['Atlético Chapecoense', 'Guarani/BLU', 'Guarani/LAG', 'Juventus-SC', 'Vasco-SC']; novos: ['14 de Julho-SC', 'Alvorada-SC', 'Atlético (C)', 'Botafogo (Canoinhas)', 'Estrella', 'Grêmio Caçadorense', 'Guarani (Blumenau)', 'Guarani (Lages)', 'Guarani (São Miguel do Oeste)', 'Guarany (Xaxim)', 'Juventus (Porto União)', 'Mafra', 'Minerasil', 'Olinkraft', 'Operário (Joinville)', 'Tamandaré (Porto União)', 'Torino', 'USATI', 'Videirense']
+1931: terceiro 'Atlético-SC'->'Atlético Catarinense de Florianópolis' | clubes nos jogos -['Atlético-SC'] +['Atlético Catarinense de Florianópolis']
+1935: ncf 9->8 | clubes nos jogos -['Atlético-SC'] +[]
+1936: gols 44->38
+1937: gols 82->79
+1942: gols 14->11
+1949: terceiro 'Juventus-SC'->'Juventus (Porto União)' | fora 2->1 | clubes nos jogos -['Juventus-SC'] +['Juventus (Porto União)']
+1954: clubes nos jogos -['Operário-SC'] +['Atlético Operário']
+1956: campeao 'Operário-SC'->'Operário (Joinville)' | clubes nos jogos -['Operário-SC'] +['Operário (Joinville)']
+1957: fora 0->5 | clubes nos jogos -['Juventus-SC'] +['Juventus de Rio do Sul']
+1960: vice 'Avaí'->'Marcílio Dias' | cf_vice 'Avaí'->'Marcílio Dias' | terceiro 'Hercílio Luz'->'Avaí'
+1962: gols 90->87
+1964: vice 'Internacional-SC'->'Metropol' | cf_vice 'Internacional-SC'->'Metropol' | terceiro 'Metropol'->'Hercílio Luz' | jogos 24->172 | gols 74->657 | ncf 12->44 | vazias 5->38 | clubes nos jogos -['Guarani-SC'] +['14 de Julho-SC', 'Alvorada-SC', 'Atlético Operário', 'Atlético-SC', 'Avaí', 'Baependi', 'Blumenau', 'Botafogo (Canoinhas)', 'Carlos Renaux', 'Comercial-SC', 'Criciúma', 'Estrella', 'Ferroviário-SC', 'Grêmio Caçadorense', 'Guarani (Blumenau)', 'Guatá', 'Hervalense', 'Imbituba', 'Juventus (Porto União)', 'Minerasil', 'Olinkraft', 'Operário-SC', 'Paysandu-SC', 'Pery Ferroviário', 'Postal Telegráfico', 'Sadia', 'Tamandaré (Porto União)', 'Torino', 'USATI', 'Urussanga', 'Vasco da Gama-SC', 'Videirense', 'Ypiranga-SC']
+1965: jogos 161->214 | gols 571->762 | ncf 40->44 | vazias 161->6 | clubes nos jogos -['Guarani-SC', 'Vasco-SC'] +['Atlético (C)', 'Atlético Catarinense de Florianópolis', 'Guarani (Blumenau)', 'Guarani (Lages)', 'Pery Ferroviário', 'Vasco da Gama-SC']
+1966: vice 'Comercial-SC'->'Metropol' | cf_vice 'Comercial-SC'->'Metropol' | terceiro 'Metropol'->'Comercial-SC' | jogos 54->63 | gols 164->197 | ncf 25->27 | vazias 2->0 | clubes nos jogos -['Atlético Chapecoense', 'Guarani/BLU', 'Guarani/LAG', 'União-SC'] +['Atlético (C)', 'Cruzeiro-SC', 'Guarani (Blumenau)', 'Guarani (Lages)', 'Guarany (Xaxim)', 'União Timbó']
+1967: cf_vice 'Guarani-SC'->'Marcílio Dias' | terceiro 'Operário-SC'->'Guarani (Lages)' | jogos 9->65 | gols 21->170 | ncf 9->20 | clubes nos jogos -['Guarani-SC', 'Operário-SC'] +['Atlético Operário', 'Blumenau', 'Carlos Renaux', 'Caxias-SC', 'Criciúma', 'Cruzeiro-SC', 'Ferroviário-SC', 'Figueirense', 'Guarani (Lages)', 'Hercílio Luz', 'Internacional-SC', 'Marcílio Dias', 'Olímpico-SC']
+1968: jogos 18->24 | gols 44->59 | clubes nos jogos -['Guarani-SC'] +['Guarani (Lages)']
+1969: cf_vice 'Criciúma'->'América-SC' | jogos 23->39 | gols 59->88 | ncf 13->22 | vazias 11->0 | clubes nos jogos -['Atlético-SC', 'Operário-SC'] +['América-SC', 'Carlos Renaux', 'Caxias-SC', 'Comercial-SC', 'Guarani (Lages)', 'Juventus de Rio do Sul', 'Marcílio Dias', 'Olímpico-SC', 'Paysandu-SC', 'Perdigão', 'Vasco da Gama-SC']
+1970: terceiro 'Internacional-SC'->'Próspera' | jogos 120->210 | gols 322->501 | clubes nos jogos -['Guarani-SC', 'Juventus-SC'] +['Guarani (Lages)', 'Juventus de Rio do Sul']
+1971: terceiro 'Juventus-SC'->'Juventus de Rio do Sul' | gols 306->300 | clubes nos jogos -['Juventus-SC'] +['Juventus de Rio do Sul']
+1972: clubes nos jogos -['Juventus-SC'] +['Juventus de Rio do Sul']
+1973: vice 'Figueirense'->'Juventus de Rio do Sul' | cf_vice 'Figueirense'->'Juventus de Rio do Sul' | terceiro 'Juventus-SC'->'Figueirense' | clubes nos jogos -['Juventus-SC'] +['Juventus de Rio do Sul']
+1974: jogos 17->95 | gols 35->207 | ncf 7->12 | clubes nos jogos -[] +['América-SC', 'Caxias-SC', 'Chapecoense', 'Guarani (São Miguel do Oeste)', 'Juventus de Rio do Sul']
+1975: clubes nos jogos -['Juventus-SC'] +['Juventus de Rio do Sul']
+1976: vice 'Figueirense'->'Juventus de Rio do Sul' | cf_vice 'Figueirense'->'Juventus de Rio do Sul' | terceiro 'Juventus de Rio do Sul'->'Figueirense' | jogos 135->208 | gols 282->413 | ncf 15->14 | clubes nos jogos -['Guarani-SC', 'Juventus-SC'] +['Guarani (São Miguel do Oeste)']
+1977: terceiro 'Joinville'->'Criciúma'
+1978: terceiro 'Criciúma'->'Internacional-SC'
+1979: jogos 47->298 | gols 100->619 | clubes nos jogos -['Juventus-SC'] +['Juventus Jaraguá']
+1980: terceiro 'Figueirense'->'Joaçaba EC' | jogos 51->365 | gols 110->790 | ncf 11->15 | clubes nos jogos -['Juventus-SC'] +['Carlos Renaux', 'Internacional-SC', 'Juventus Jaraguá', 'Mafra', 'Rio do Sul']
+1981: jogos 125->237 | gols 326->552
+1983: jogos 188->301 | gols 210->580 | vazias 37->0
+1984: jogos 217->293 | gols 437->585 | vazias 217->0
+1985: clubes nos jogos -['Juventus-SC'] +['Juventus de Rio do Sul']
+1989: terceiro 'Blumenau'->'Marcílio Dias' | jogos 207->258 | gols 374->508 | vazias 114->0
+1990: jogos 117->206 | gols 127->408
+1991: vazias 263->0 | clubes nos jogos -['Juventus-SC'] +['Juventus Jaraguá']
+1992: clubes nos jogos -['Juventus-SC'] +['Juventus Jaraguá']
+1993: jogos 185->251 | gols 410->555 | vazias 0->1 | clubes nos jogos -['Juventus-SC'] +['Juventus Jaraguá']
+1994: terceiro 'Juventus-SC'->'Juventus Jaraguá' | clubes nos jogos -['Juventus-SC'] +['Juventus Jaraguá']
+1995: clubes nos jogos -['Atlético-SC', 'Juventus-SC'] +['Atlético Alto Vale', 'Juventus Jaraguá']
+1997: clubes nos jogos -['Atlético-SC'] +['Atlético Alto Vale']
+1998: ncf 11->10 | clubes nos jogos -['Atlético-SC'] +[]
+1999: clubes nos jogos -['Atlético-SC'] +['Atlético Alto Vale']
+2003: fora 1->0
+2004: cf_vice 'Chapecoense'->'Hermann Aichinger' | terceiro 'Hermann Aichinger'->'Chapecoense'
+2007: terceiro 'Hermann Aichinger'->'Avaí'
+2013: terceiro 'Figueirense'->'Avaí'
+2016: terceiro 'Criciúma'->'Figueirense'
+2019: terceiro 'Figueirense'->'Criciúma'
+2022: terceiro 'Hercílio Luz'->'Figueirense'
+2024: terceiro 'Avaí'->'Barra-SC'
+edições com mudança: 50
+
+## Varreduras no pacote atual
+contagem: {'data fora da temporada': 18, 'clube 2 jogos no mesmo dia': 95}
+data fora da temporada: 1939 1940-05-03 Caxias-SC 1-2 Pery Ferroviário [Fase regional]
+data fora da temporada: 1939 1940-05-03 Figueirense 5-4 Hercílio Luz [Fase regional]
+data fora da temporada: 1939 1940-05-17 Figueirense 5-3 Pery Ferroviário [Fase final]
+data fora da temporada: 1949 1950-05-07 Avaí 1-4 Olímpico-SC [Final]
+data fora da temporada: 1950 1951-06-03 Figueirense 5-0 Ferroviário-SC [Fase única]
+data fora da temporada: 1951 1952-05-25 América-SC 4-1 Olímpico-SC [Primeira fase]
+data fora da temporada: 1951 1952-05-04 Aliados 2-2 Cruzeiro-SC [Segunda fase]
+data fora da temporada: 1951 1952-05-04 Duque de Caxias-SC 2-4 Olímpico-SC [Segunda fase]
+data fora da temporada: 1951 1952-06-01 Avaí 3-2 Hercílio Luz [Segunda fase]
+data fora da temporada: 1951 1952-06-01 Olímpico-SC 3-4 América-SC [Segunda fase]
+data fora da temporada: 1951 1952-06-08 América-SC 1-1 Avaí [Final]
+data fora da temporada: 1951 1952-06-15 Avaí 0-4 América-SC [Final]
+data fora da temporada: 1957 1958-05-18 Hercílio Luz 3-1 Ypiranga-SC [Semifinal]
+data fora da temporada: 1957 1958-05-18 Carlos Renaux 6-1 Sadia [Semifinal]
+data fora da temporada: 1957 1958-05-25 Carlos Renaux 3-1 Hercílio Luz [Final]
+data fora da temporada: 1957 1958-06-01 Hercílio Luz 4-2 Carlos Renaux [Final]
+data fora da temporada: 1957 1958-06-08 Hercílio Luz 2-0 Carlos Renaux [Final]
+data fora da temporada: 1980 1981-05-28 Marcílio Dias 0-1 Figueirense [Fase final]
+clube 2 jogos no mesmo dia: 1950 1951-03-11 Figueirense: Figueirense 5-0 Ferroviário-SC; Carlos Renaux 1-0 Figueirense
+clube 2 jogos no mesmo dia: 1954 1955-01-19 Avaí: Avaí 0-5 Caxias-SC; Paysandu-SC 7-2 Avaí
+clube 2 jogos no mesmo dia: 1959 1959-07-04 Baependi: Baependi 4-2 Seleto-SC; América-SC 3-0 Baependi
+clube 2 jogos no mesmo dia: 1959 1959-07-04 Seleto-SC: Baependi 4-2 Seleto-SC; América-SC 5-0 Seleto-SC
+clube 2 jogos no mesmo dia: 1959 1959-07-04 América-SC: Vasto Verde 1-4 América-SC; América-SC 5-0 Seleto-SC; Blumenau 2-1 América-SC; América-SC 3-0 Baependi; América-SC 1-0 Caxias-SC
+clube 2 jogos no mesmo dia: 1959 1959-07-25 América-SC: América-SC 5-1 Vasto Verde; Seleto-SC 0-4 América-SC; América-SC 4-1 Blumenau
+clube 2 jogos no mesmo dia: 1963 1963-11-27 Blumenau: Blumenau 2-4 Carlos Renaux; Marcílio Dias 2-1 Blumenau
+clube 2 jogos no mesmo dia: 1963 1963-11-27 Carlos Renaux: Blumenau 2-4 Carlos Renaux; Carlos Renaux 3-3 Almirante Barroso
+clube 2 jogos no mesmo dia: 1964 1964-03-29 Guarani (Blumenau): Olímpico-SC 2-1 Guarani (Blumenau); Santa Cruz-SC 4-1 Guarani (Blumenau)
+clube 2 jogos no mesmo dia: 1973 1973-09-30 Caxias-SC: América-SC 3-3 Caxias-SC; Caxias-SC 0-0 Próspera
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Juventus de Rio do Sul: Juventus de Rio do Sul 0-0 Avaí; Guarani-SC 1-1 Juventus de Rio do Sul
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Avaí: Juventus de Rio do Sul 0-0 Avaí; América-SC 0-2 Avaí
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Marcílio Dias: Marcílio Dias 0-1 Carlos Renaux; Internacional-SC 2-1 Marcílio Dias
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Carlos Renaux: Marcílio Dias 0-1 Carlos Renaux; Figueirense 4-0 Carlos Renaux
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Guarani-SC: Caxias-SC 1-0 Guarani-SC; Guarani-SC 1-1 Juventus de Rio do Sul
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Figueirense: Figueirense 8-0 Próspera; Figueirense 4-0 Carlos Renaux
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Próspera: Figueirense 8-0 Próspera; Blumenau 4-1 Próspera
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Blumenau: Chapecoense 2-1 Blumenau; Blumenau 4-1 Próspera
+clube 2 jogos no mesmo dia: 1975 1975-05-28 Internacional-SC: Hercílio Luz 0-0 Internacional-SC; Internacional-SC 2-1 Marcílio Dias
+clube 2 jogos no mesmo dia: 1981 1981-07-19 Chapecoense: Chapecoense 1-1 Avaí; Paysandu-SC 4-3 Chapecoense
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Hercílio Luz: Hercílio Luz 0-1 Blumenau; Chapecoense 0-1 Hercílio Luz; Hercílio Luz 1-0 Figueirense
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Blumenau: Hercílio Luz 0-1 Blumenau; Ferroviário-SC 0-0 Blumenau; Marcílio Dias 1-0 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Próspera: Próspera 2-3 Avaí; Brusque 1-0 Próspera
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Avaí: Próspera 2-3 Avaí; Avaí 1-1 Ferroviário-SC
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Figueirense: Figueirense 1-1 Joinville; Hercílio Luz 1-0 Figueirense
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Joinville: Figueirense 1-1 Joinville; Joinville 1-1 Internacional-SC
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Ferroviário-SC: Ferroviário-SC 0-0 Blumenau; Avaí 1-1 Ferroviário-SC
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Marcílio Dias: Marcílio Dias 3-1 Brusque; Marcílio Dias 1-0 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-01-28 Brusque: Marcílio Dias 3-1 Brusque; Brusque 1-0 Próspera
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Criciúma: Criciúma 2-0 Chapecoense; Blumenau 0-0 Criciúma; Criciúma 6-0 Figueirense
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Chapecoense: Criciúma 2-0 Chapecoense; Próspera 1-1 Chapecoense; Chapecoense 1-0 Joinville
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Blumenau: Blumenau 0-0 Criciúma; Blumenau 4-2 Próspera
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Próspera: Próspera 1-1 Chapecoense; Blumenau 4-2 Próspera
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Joinville: Joinville 1-0 Brusque; Chapecoense 1-0 Joinville
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Brusque: Joinville 1-0 Brusque; Brusque 3-0 Ferroviário-SC
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Hercílio Luz: Hercílio Luz 1-1 Avaí; Internacional-SC 0-0 Hercílio Luz
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Ferroviário-SC: Ferroviário-SC 0-0 Internacional-SC; Brusque 3-0 Ferroviário-SC
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Internacional-SC: Ferroviário-SC 0-0 Internacional-SC; Internacional-SC 0-0 Hercílio Luz
+clube 2 jogos no mesmo dia: 1988 1988-02-04 Figueirense: Figueirense 3-2 Marcílio Dias; Criciúma 6-0 Figueirense
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Figueirense: Figueirense 5-3 Hercílio Luz; Marcílio Dias 3-1 Figueirense; Figueirense 1-1 Criciúma
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Hercílio Luz: Figueirense 5-3 Hercílio Luz; Avaí 1-1 Hercílio Luz; Hercílio Luz 0-0 Internacional-SC
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Criciúma: Criciúma 3-0 Blumenau; Figueirense 1-1 Criciúma
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Blumenau: Criciúma 3-0 Blumenau; Próspera 1-0 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Chapecoense: Chapecoense 2-1 Próspera; Joinville 1-1 Chapecoense
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Próspera: Chapecoense 2-1 Próspera; Próspera 1-0 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Brusque: Brusque 1-0 Joinville; Ferroviário-SC 2-0 Brusque
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Joinville: Brusque 1-0 Joinville; Joinville 1-1 Chapecoense
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Avaí: Avaí 1-1 Hercílio Luz; Marcílio Dias 3-1 Avaí
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Internacional-SC: Internacional-SC 0-1 Ferroviário-SC; Hercílio Luz 0-0 Internacional-SC
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Ferroviário-SC: Internacional-SC 0-1 Ferroviário-SC; Ferroviário-SC 2-0 Brusque
+clube 2 jogos no mesmo dia: 1988 1988-03-03 Marcílio Dias: Marcílio Dias 3-1 Figueirense; Marcílio Dias 3-1 Avaí
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Criciúma: Criciúma 2-0 Joinville; Criciúma 2-0 Ferroviário-SC; Criciúma 1-0 Próspera; Criciúma 1-1 Hercílio Luz; Marcílio Dias 0-1 Criciúma
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Joinville: Criciúma 2-0 Joinville; Joinville 3-1 Próspera; Joinville 1-3 Marcílio Dias; Ferroviário-SC 1-1 Joinville; Hercílio Luz 1-1 Joinville
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Hercílio Luz: Hercílio Luz 1-1 Próspera; Hercílio Luz 1-4 Marcílio Dias; Ferroviário-SC 1-1 Hercílio Luz; Criciúma 1-1 Hercílio Luz; Hercílio Luz 1-1 Joinville
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Próspera: Hercílio Luz 1-1 Próspera; Joinville 3-1 Próspera; Criciúma 1-0 Próspera; Marcílio Dias 1-1 Próspera; Próspera 1-0 Ferroviário-SC
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Marcílio Dias: Marcílio Dias 2-0 Ferroviário-SC; Hercílio Luz 1-4 Marcílio Dias; Joinville 1-3 Marcílio Dias; Marcílio Dias 1-1 Próspera; Marcílio Dias 0-1 Criciúma
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Ferroviário-SC: Marcílio Dias 2-0 Ferroviário-SC; Criciúma 2-0 Ferroviário-SC; Ferroviário-SC 1-1 Hercílio Luz; Ferroviário-SC 1-1 Joinville; Próspera 1-0 Ferroviário-SC
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Figueirense: Figueirense 1-0 Blumenau; Figueirense 1-0 Brusque; Figueirense 1-2 Avaí; Figueirense 2-0 Chapecoense; Internacional-SC 1-1 Figueirense
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Blumenau: Figueirense 1-0 Blumenau; Blumenau 0-0 Avaí; Blumenau 2-1 Internacional-SC; Brusque 1-1 Blumenau; Chapecoense 0-3 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Chapecoense: Chapecoense 2-1 Avaí; Chapecoense 4-3 Internacional-SC; Brusque 0-1 Chapecoense; Figueirense 2-0 Chapecoense; Chapecoense 0-3 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Avaí: Chapecoense 2-1 Avaí; Blumenau 0-0 Avaí; Figueirense 1-2 Avaí; Internacional-SC 2-0 Avaí; Avaí 2-1 Brusque
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Internacional-SC: Internacional-SC 1-1 Brusque; Chapecoense 4-3 Internacional-SC; Blumenau 2-1 Internacional-SC; Internacional-SC 2-0 Avaí; Internacional-SC 1-1 Figueirense
+clube 2 jogos no mesmo dia: 1988 1988-03-30 Brusque: Internacional-SC 1-1 Brusque; Figueirense 1-0 Brusque; Brusque 0-1 Chapecoense; Brusque 1-1 Blumenau; Avaí 2-1 Brusque
+clube 2 jogos no mesmo dia: 1988 1988-06-05 Avaí: Avaí 2-0 Joinville; Blumenau 0-0 Avaí; Brusque 0-0 Avaí
+clube 2 jogos no mesmo dia: 1988 1988-06-05 Joinville: Avaí 2-0 Joinville; Brusque 0-0 Joinville; Joinville 0-0 Criciúma
+clube 2 jogos no mesmo dia: 1988 1988-06-05 Criciúma: Criciúma 1-1 Blumenau; Criciúma 3-1 Marcílio Dias; Joinville 0-0 Criciúma
+clube 2 jogos no mesmo dia: 1988 1988-06-05 Blumenau: Criciúma 1-1 Blumenau; Blumenau 0-0 Avaí; Marcílio Dias 1-3 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-06-05 Marcílio Dias: Criciúma 3-1 Marcílio Dias; Marcílio Dias 1-3 Blumenau
+clube 2 jogos no mesmo dia: 1988 1988-06-05 Brusque: Brusque 0-0 Joinville; Brusque 0-0 Avaí
+clube 2 jogos no mesmo dia: 1992 1992-09-29 Figueirense: Figueirense 2-0 Concórdia; Internacional-SC 1-0 Figueirense
+clube 2 jogos no mesmo dia: 1992 1992-09-29 Concórdia: Figueirense 2-0 Concórdia; Concórdia 1-0 Juventus Jaraguá
+clube 2 jogos no mesmo dia: 1992 1992-10-29 Avaí: Avaí 2-0 Chapecoense; Avaí 2-2 Brusque
+clube 2 jogos no mesmo dia: 1992 1992-10-29 Chapecoense: Avaí 2-0 Chapecoense; Chapecoense 1-1 Criciúma
+clube 2 jogos no mesmo dia: 1994 1994-05-22 Tubarão FC: Hermann Aichinger 2-2 Tubarão FC; Tubarão FC 0-0 Figueirense
+clube 2 jogos no mesmo dia: 1994 1994-05-22 Araranguá: Juventus Jaraguá 2-3 Araranguá; Araranguá 3-0 Joaçaba EC
+clube 2 jogos no mesmo dia: 1994 1994-05-22 Figueirense: Figueirense 1-1 Joaçaba EC; Tubarão FC 0-0 Figueirense
+clube 2 jogos no mesmo dia: 1994 1994-05-22 Joaçaba EC: Figueirense 1-1 Joaçaba EC; Araranguá 3-0 Joaçaba EC
+clube 2 jogos no mesmo dia: 1994 1994-05-29 Araranguá: Araranguá 1-0 Joinville; Araranguá 1-2 Criciúma
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Avaí/Kindermann: Avaí/Kindermann 3-3 Criciúma; Marcílio Dias 2-0 Avaí/Kindermann
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Criciúma: Avaí/Kindermann 3-3 Criciúma; Criciúma 2-0 Fraiburgo
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Fraiburgo: Fraiburgo 2-0 Joinville; Criciúma 2-0 Fraiburgo
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Joinville: Fraiburgo 2-0 Joinville; Joinville 2-0 Chapecoense
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Chapecoense: Chapecoense 3-1 Lages; Joinville 2-0 Chapecoense
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Lages: Chapecoense 3-1 Lages; Lages 1-3 Figueirense
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Atlético Alto Vale: Atlético Alto Vale 2-1 Marcílio Dias; Brusque 1-2 Atlético Alto Vale
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Marcílio Dias: Atlético Alto Vale 2-1 Marcílio Dias; Marcílio Dias 2-0 Avaí/Kindermann
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Figueirense: Figueirense 2-2 Avaí; Lages 1-3 Figueirense
+clube 2 jogos no mesmo dia: 2000 2000-05-21 Avaí: Figueirense 2-2 Avaí; Avaí 1-0 Tubarão FC
+clube 2 jogos no mesmo dia: 2002 2002-05-22 Criciúma: Criciúma 2-1 Avaí; Criciúma 0-1 Figueirense
+clube 2 jogos no mesmo dia: 2002 2002-05-22 Figueirense: Figueirense 2-0 Chapecoense; Criciúma 0-1 Figueirense
+clube 2 jogos no mesmo dia: 2022 2022-01-30 Marcílio Dias: Marcílio Dias 3-0 Próspera; Brusque 3-2 Marcílio Dias
+clube 2 jogos no mesmo dia: 2022 2022-01-30 Próspera: Marcílio Dias 3-0 Próspera; Próspera 2-0 Chapecoense
+clube 2 jogos no mesmo dia: 2022 2022-01-30 Brusque: Hercílio Luz 3-2 Brusque; Brusque 3-2 Marcílio Dias
+clube 2 jogos no mesmo dia: 2022 2022-01-30 Barra-SC: Barra-SC 0-1 Concórdia; Chapecoense 2-0 Barra-SC
+clube 2 jogos no mesmo dia: 2022 2022-01-30 Chapecoense: Próspera 2-0 Chapecoense; Chapecoense 2-0 Barra-SC

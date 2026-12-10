@@ -1,5 +1,11 @@
 # Plano de correção — coleta Brasil
 
+> **Reconferência de 10/12/2026:** este plano foi reconferido no pacote. O que falta, em ordem (regressões e
+> código comum antes de voltar a coletar), está em `docs/revisao/recado-rc5-2026-12-10.md`, seção "Agente 2 (coleta Brasil)".
+> Achados novos: RC5-xxx (e PAR2/HUN1 nas coletas América do Sul e Europa). A nota de cada id está no fim de
+> `o_que_a_fonte_diz` do `achados.csv` ("RECONF 10/12: ..."). Ids que esta lista dá como abertos podem já estar
+> corrigidos: vale a coluna `situacao` do `achados.csv`.
+
 Para: agente 2 (coleta Brasil). Revisão de 03/12/2026 (4ª rodada: reconferência RC4, clubes CL4, painel PN4 e grupos
 BRA, BRB e BRC). Substitui o plano de 22/11.
 Competições com id aberto: Paulista (`bra-sp-1`), A2 (`bra-sp-2`), Série C, Copa do Brasil e os estaduais: Carioca

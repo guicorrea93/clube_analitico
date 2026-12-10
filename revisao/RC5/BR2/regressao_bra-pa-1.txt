@@ -1,0 +1,42 @@
+# bra-pa-1: 03/12 (fd10782e) x atual
+edições: 114 -> 114; jogos: 4765 -> 4664; gols: 13601 -> 13262; clubes.csv: 66 -> 67
+clubes novos no clubes.csv: ['Internacional (Alenquer)']
+clubes sumidos do clubes.csv: []
+1908: terceiro 'Sport Club do Pará'->'Pará Club'
+1920: terceiro 'União Sportiva'->'Nacional-PA'; gols 49->40
+1924: terceiro 'Paysandu'->'União Sportiva'; gols 12->9
+1953: gols 111->108
+1971: terceiro 'Remo'->''; jogos 42->0; gols 122->0; nclf 8->0; fora 2->0; clubes nos jogos -['Combatentes', 'Júlio César', 'Paysandu', 'Remo', 'Sacramenta', 'Sport Belém', 'Sporting-PA', 'Tuna Luso']
+1973: jogos 45->44; gols 121->120
+1975: jogos 57->56; gols 176->173
+1976: gols 182->179
+1977: clubes nos jogos +['Internacional (Alenquer)']; clubes nos jogos -['Internacional-PA']
+1981: terceiro 'Tuna Luso'->'Izabelense'; gols 182->176
+1983: jogos 89->87; gols 225->221
+1984: vazias 62->0
+1988: vice 'Remo'->'Paysandu'; terceiro 'Pinheirense'->'Remo'
+1991: terceiro 'Paysandu'->'Izabelense'
+1995: terceiro 'Pinheirense'->'Pedreira-PA'
+1996: terceiro 'Paysandu'->'Bragantino-PA'
+1998: terceiro 'Bragantino-PA'->'Tuna Luso'
+2000: terceiro 'Tuna Luso'->'Remo'
+2002: terceiro 'Ananindeua'->'Remo'
+2003: terceiro 'Águia'->'Paysandu'; jogos 82->81; gols 263->259; fora 1->0; fora_larga 1->0
+2004: jogos 105->102; gols 311->305; fora 6->0; fora_larga 6->0
+2005: terceiro 'Abaeté'->'São Raimundo-PA'; jogos 104->103; fora 1->0
+2006: terceiro 'Castanhal'->'Remo'; jogos 107->106; gols 327->325; fora 3->1; fora_larga 2->0
+2007: terceiro 'Abaeté'->'Ananindeua'; jogos 147->145; gols 375->371; fora 4->0; fora_larga 4->0
+2008: terceiro 'Ananindeua'->'Castanhal'; jogos 147->134; gols 467->418; fora 49->36; fora_larga 12->0
+2009: terceiro 'Castanhal'->'Remo'; jogos 119->111; gols 387->356; fora 53->45; fora_larga 7->0
+2010: terceiro 'Cametá'->'Remo'; fora 111->45; fora_larga 66->0
+2011: jogos 102->98; gols 341->325; fora 32->28; fora_larga 4->0
+2012: terceiro 'São Francisco-PA'->'Tuna Luso'; jogos 102->99; gols 280->273; fora 35->28; fora_larga 7->0
+2013: jogos 88->85; gols 270->260; fora 18->15; fora_larga 3->0
+2014: jogos 107->98; gols 308->273; fora 37->28; fora_larga 9->0
+2015: jogos 82->75; gols 214->193; fora 30->23; fora_larga 7->0
+2016: terceiro 'São Raimundo-PA'->'Remo'
+2020: terceiro 'Castanhal'->'Paragominas'
+2024: terceiro 'Tuna Luso'->'Águia'
+edições com mudança: 35
+## atual: datas fora da janela larga (ano_inicio-1 out-dez .. ano_fim+1 jan-jun) por edição
+{}

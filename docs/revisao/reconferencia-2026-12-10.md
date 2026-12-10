@@ -1,0 +1,151 @@
+# Reconferência da revisão de 03/12 (5ª rodada, 10/12/2026)
+
+Cinco coletas disseram ter terminado o plano de 03/12: Brasil, América do Sul, Europa, Oceania e Ásia. Os ids abertos
+delas foram conferidos de novo, por 9 revisores (grupos BR1 a BR3, SA1, SA2, EU1, EU2, OC e AS). Duas competições novas
+foram revisadas pela primeira vez: a 2ª divisão paraguaia (`par-2`) e o Campeonato Húngaro (`hun-1`).
+
+**Onde se conferiu:** no PACOTE (`data/coleta/<slug>/pacote/`) e no código. O banco está incompleto (o agente 1 só
+reconstrói quando todas as coletas terminarem) e o site ainda mostra os dados antigos. Por isso "corrigido" quer dizer
+"certo no pacote"; a nota diz "banco/site: falta recarga". A conferência do banco e do site fica para depois da recarga.
+
+**Regressão:** cada revisor comparou o pacote de 03/12 (commit `fd10782e`) com o atual, edição por edição (campeão, vice,
+3º, jogos, gols, datas, clubes). Mudança sem explicação virou achado novo (RC5-001 a RC5-054).
+
+CONCACAF e África terminaram mais tarde no mesmo dia e foram reconferidas na etapa 2 (seção 8). O agente 1 ainda está
+corrigindo: entra depois, junto com a conferência do banco e do site.
+
+## 1. Resultado
+
+| Grupo | Agente | Ids | Corrigido | Aberto | Não é erro | Novos |
+|---|---|---|---|---|---|---|
+| BR1 (RJ, RS, PR, MG, SC, GO) | coleta Brasil | 69 | 50 | 19 | 0 | 11 |
+| BR2 (BA, CE, AL, AM, PE, MT, PA) | coleta Brasil | 54 | 37 | 14 | 3 | 8 |
+| BR3 (SP, A2, Série C, Copa, clubes) | coleta Brasil | 35 | 24 | 11 | 0 | 3 |
+| SA1 (1ªs divisões) | coleta América do Sul | 64 | 43 | 21 | 0 | 6 |
+| SA2 (Bolívia, Venezuela, 2ªs, copas) | coleta América do Sul | 73 | 50 | 20 | 3 | 7 |
+| EU1 (TUR, GRE, CYP, POL, SUI, NOR, DEN, BEL) | coleta Europa | 54 | 48 | 5 | 1 | 5 |
+| EU2 (SCO, NED, GDR, CZE, TCH, AUT, antigas) | coleta Europa | 57 | 46 | 8 | 3 | 6 |
+| OC (9 ligas) | coleta Oceania | 14 | 13 | 1 | 0 | 4 |
+| AS (5 ligas) | coleta Ásia | 25 | 22 | 3 | 0 | 4 |
+| **Total** | | **445** | **333** | **102** | **10** | **54** |
+
+Revisões novas: `par-2` 22 achados (5 altos; relatório `par-2.md`) e `hun-1` 24 achados (4 altos; relatório `hun-1.md`).
+
+`achados.csv` depois da etapa 1: 1.396 achados, 523 abertos (79 altos), 749 corrigidos, 124 `nao-e-erro`. Abertos por
+agente: banco e painel 140 (não reconferido), CONCACAF 117 e África 67 (não reconferidos), América do Sul 75, Brasil 66,
+Europa 46, Ásia 7, Oceania 5. A nota de cada id está no fim de `o_que_a_fonte_diz` ("RECONF 10/12: ...").
+
+## 2. Regressões (o que as correções pioraram)
+
+Conferidas uma a uma no pacote pelo revisor principal (amostras abaixo):
+
+| Id | Onde | O que piorou |
+|---|---|---|
+| RC5-002 a 004 | Carioca 2000, Gaúcho 1978/1980/1995, Mineiro 1973/1982 | `sem_repetidos` (coleta/comum/rsssf.py) apaga o jogo de volta quando ida e volta têm placar espelhado e a mesma data. Gre-Nal 1980: 4 jogos em 03/12, 3 hoje |
+| RC5-012 | Baiano 1916 | vice virou Internacional de Cricket (8 pts); o Fluminense (11 pts) caiu para 4º |
+| RC5-013 | Cearense 1946 | vice trocou de Ferroviário para Ceará |
+| RC5-014 | 13 estaduais | eliminados do mata-mata ordenados pelos pontos da semifinal (contra a D-02); 3º mudou em ~70 edições (CE 2004: Limoeiro, 27 pts, de 3º para 6º) |
+| RC5-005, 006 | Carioca 1907, Mineiro 1956 | título dividido com "vice" para o 3º (contra a D-07) |
+| RC5-007, 008 | Catarinense 1964/1966, Paranaense 1964 | vices trocados sem fonte (Metropol; Cambará) |
+| RC5-001, 020 | Carioca 1999 | o Cabofriense de 1999 passou para o cadastro do clube licenciado em 1993 |
+| RC5-023 | Equatoriano 1972 | o campeão Emelec caiu para 3º na tabela (desempate do 2º lugar lido como fase) |
+| RC5-029 | Venezuelano 1969 | vice mudou de Valencia para Deportivo Italia |
+| RC5-024, 030, 031, 035 | Chile 2020, Venezuela 2020, Copa Venezuela, Uruguai 2ª 1953 | rebaixados perdidos, fases fundidas, datas fora do ano, vice sem nota |
+| RC5-041 | Tcheco | 20 datas impossíveis ("2000-01-82"): o leitor lê "[Janda 82]" como data |
+| RC5-047 | Taiti 2003/04 | Vénus x Pirae ganhou a data 26/10/2003 (o certo é 15 ou 16/11) |
+| RC5-051 a 053 | Arábia, Emirados, Irã | `ano_na_temporada()` empurra ~350 jogos para o ano seguinte (Irã 1998/99: 103/137 em 03/12, 8/232 hoje) |
+
+## 3. Altos que continuam abertos (das coletas reconferidas)
+
+- Brasil (8): BRARJ1-002 (Carioca 1921-1923, Série B acima da A), BRASC1-004 (W.O. de 1976 voltou a 1-1), BRAL1-003
+  (Alagoano 2008, jogos anulados do Penedense voltaram pelo ogol), BRPA1-002 e 003 (Paraense 2003-2007, ano errado e jogos
+  em dobro na preliminar), RC5-008, RC5-012, RC5-013.
+- América do Sul (18): UY-006, CO-004, EC-004, PE-003, CH-007, BOL1-001, BOL1-002, VEN1-001, ARG2-001, ECU2-003 (estes
+  quatro: faltam as notas das decisões D-54, D-26 e D-29 f), RC5-023, RC5-025 (Paraguaio 1998-2007 sem a tabela da
+  temporada), RC5-029, PAR2-001 a 005.
+- Europa (4): HUN1-001 a 004 (Húngaro, ainda fora do banco).
+- Ásia (3): RC5-051 a 053.
+- Oceania: nenhum.
+
+## 4. Código comum: o que está feito e o que falta
+
+| Coleta | Bloco "Antes da próxima coleta" de 03/12 | O que falta (novo) |
+|---|---|---|
+| Brasil | feito, menos o item 6 (nomes: CL4-012, CL4-022) | `sem_repetidos`; ordem dos eliminados; vice com co-campeões; ogol trazendo jogos cancelados |
+| América do Sul | parcial | D-02 (`ordem_final.py`) no par-1, per-1, arg-1 e uru-1; leitor de datas com intervalo ("[May 27-30]") e com texto sem vírgula; rebaixados ("Relegation Playoff"), `acerta_grupos()` e desempates somados (par-2) |
+| Europa | parcial | punição só da RSSSF no gre-1, tur-1, bel-1; trava de datas no `testar_carga.py` da Europa; leitor do cze-1; rebaixado por ausência, mando ogol x matriz e punição sem 3ª fonte (hun-1) |
+| Oceania | feito | leitor de datas com texto no colchete (`rsssf_oce.py`) |
+| Ásia | parcial | `ano_na_temporada()` (datas_rsssf.py); `ler_jsl.py` do Japão fora da função comum |
+
+## 5. O que deu certo
+
+- Os graves antigos mais pesados estão corrigidos no pacote: col-1 recuperou os 118 jogos (RC4-002), os vices do
+  Italiano antigo (RC4-004) e o mando da volta (RC4-005: de 2.401 pares para 12), Nova Caledônia 1998, as tabelas dos
+  Emirados, a Grécia pela D-32 b, a Holanda pela D-40.
+- D-60: os jogos completados pelo Futebol Nacional em PE, BA, CE, SC e GO batem com a fonte em placar e data, sem jogo em
+  dobro (ficaram incompletos BA 1954 e 1996, PE 1984 e 1987).
+- As datas novas da Nova Zelândia (937) batem com o soccerassociation.com; os 4 placares trocados fecham as tabelas.
+
+## 6. Decisões novas
+
+D-67 a D-74 em `decisoes-guilherme.md`: estender a D-60 a RJ, RS, PR e MG; 2ª paraguaia (campeões antigos, vices
+antigos); Húngaro (vaga vendida em 1999/00, Zugló, fase nacional amadora, Siófok 2003/04, tabela em temporada com fases).
+
+## 7. Parecer por coleta
+
+O recado de cada uma está em `recado-rc5-2026-12-10.md`. Em resumo: todas podem voltar a coletar depois de consertar as
+regressões e o código comum da tabela 4. Oceania é a mais rápida (uma data e o leitor); Brasil, América do Sul e Ásia
+têm regressões altas.
+
+Arquivos: `revisao/rodada5/` (entregas dos revisores), `revisao/RC5/<grupo>/` (scripts e saídas), `revisao/RC5/mapa_ids.csv`
+(id provisório de cada achado novo), `revisao/RC5/consolidar.py`.
+
+## 8. Etapa 2: CONCACAF e África (10/12/2026)
+
+As duas coletas terminaram o plano de 03/12 (CONCACAF no `de1f098e`, África no `2be0daa3`). Cinco revisores (CC1 a CC3,
+AF1 e AF2) seguiram o mesmo método da etapa 1: pacote e código, regressão contra o `fd10782e`, varreduras.
+
+| Grupo | Ligas | Ids | Corrigido | Aberto | Não é erro | Novos |
+|---|---|---|---|---|---|---|
+| CC1 | mex-1, usa-1, can-1, cuw-1 | 37 | 32 | 4 | 1 | 5 |
+| CC2 | crc-1, hon-1, gua-1, slv-1 | 39 | 32 | 7 | 0 | 3 |
+| CC3 | pan-1, jam-1, tri-1, sur-1, hai-1 | 41 | 35 | 5 | 1 | 9 |
+| AF1 | ang-1, cod-1, sdn-1, egy-1, tun-1, alg-1 | 36 | 27 | 5 | 4 | 9 |
+| AF2 | mar-1, rsa-1, nga-1, tan-1, mli-1, cmr-1, gha-1 | 31 | 25 | 5 | 1 | 7 |
+| **Total** | | **184** | **151** | **26** | **7** | **33** |
+
+Achados novos: RC5-055 a RC5-071 (CONCACAF) e RC5-072 a RC5-087 (África); mapa em `revisao/RC5/mapa_ids.csv`.
+
+**Regressões conferidas pelo revisor principal no pacote:**
+
+| Id | Onde | O que piorou |
+|---|---|---|
+| RC5-063 | Jamaica 2000/01 a 2012/13 | `classificacao_comum.d02()` soma os jogos dos desempates de fim de turno: 2012/13 tinha 33 jogos por clube em 03/12, hoje 38 a 40; o 3º virou Boys' Town (a página dá Portmore) |
+| RC5-055, 056, 060 a 062 | Curaçao, México, Costa Rica, Guatemala, El Salvador | a regra "perdedor da repescagem não é rebaixado" tirou também quem a página diz que caiu (Curaçao: 44 marcas em 03/12, 24 hoje; Costa Rica 2021 Clausura: Limón FC perdeu a marca); `rebaixados_do_ano()` só lê "Relegated: A, B" |
+| RC5-072, 073 | Egito 2019/20, Tunísia 2010/11 e 2019/20 | `acerta_anos()` põe no ano de início jogos da retomada (Egito 2019/20: 193 jogos em 2019; o certo é ~90) |
+| RC5-079, 080 | Egito, RD Congo, Argélia, Angola, Tunísia | `_limpa_jogador()`: 45 apelidos sem a aspa final, ~40 autores válidos perdidos, lixo novo como jogador |
+| RC5-081, 087 | África do Sul 1993, Tanzânia 2002 | rebaixado perdido; placar dado perdido |
+
+Erros antigos que a regressão mostrou: México 1959/60 a 1965/66 com todos os jogos no ano de fim (RC5-057; 1962/63: 182 de
+182 em 1963), pódios do Suriname 1969 e 1973/74 (RC5-066, 067), cabeçalho sem data que herda a data de cima em 7 ligas
+africanas (RC5-083), "drw" fora do pacote (RC5-084).
+
+**Altos abertos:** CONCACAF 10 (CRC1-012, GUA1-001, GUA1-007, SLV1-006, PAN1-005, JAM1-002, SUR1-002, RC5-063, RC5-066,
+RC5-067); África nenhum.
+
+**O que deu certo:** Trinidad e Haiti sem nada alto; os 7 altos de México, EUA, Canadá e Curaçao corrigidos; Clôture 2025/26
+do Haiti confirmado pelo HaitiLibre (D-30); varreduras das ligas da CONCACAF de 03/12 para hoje: pan 150→3, jam 761→27,
+tri 304→31, sur 655→37, hai 179→9. Na África, os altos todos no pacote, COD1-007 com 3ª fonte (Wikipédia fr 1971), nenhum
+campeão ou vice trocado sem prova.
+
+**Pendente do Guilherme:** TUN1-002. A coleta diz que a "leitura estrita da D-61" foi combinada com o Guilherme; não há
+registro em `decisoes-guilherme.md`. Fica aberto até ele confirmar.
+
+**Parecer:**
+- CONCACAF: pode voltar a coletar (nca-1, que espera o Guilherme) depois de consertar `rebaixados_do_ano()`, `d02()`
+  (desempates), os pódios do Suriname, os dois vices da Guatemala e o ano do México 1959/60 a 1965/66.
+- África: pode voltar a coletar (civ-1, depois do ok do escopo) depois de consertar `acerta_anos()`, `_limpa_jogador()` e
+  as duas regressões pequenas (RC5-081, RC5-087).
+
+Recados: seções "Agente CONCACAF" e "Agente África" de `recado-rc5-2026-12-10.md`. Brutos: `revisao/rodada5/`
+(`*_CC1` a `*_AF2`); scripts: `revisao/RC5/CC1` a `AF2`, `revisao/RC5/consolidar2.py`.

@@ -1,0 +1,21 @@
+NOVO 1987 Branco 1987-10-12 CEOV Operário 1-1 Mixto [Primeira fase]  
+NOVO 1987 Branco 1987-10-21 CEOV Operário 0-1 Operário-MS [Primeira fase]  
+NOVO 1987 Branco 1987-10-18 CEOV Operário 2-0 Sobradinho [Primeira fase]  
+NOVO 1987 Branco 1987-11-01 Mixto 0-0 CEOV Operário [Primeira fase]  
+SUMIU 1987 Branco 1987-11-01 Mixto 0-0 Operário-MT [Primeira fase] 
+MUDOU 1987 Branco 1987-10-25 Mixto x Sobradinho :: observacao: ''->'data a conferir: o Bola n@ Área põe o jogo (25/10/1987) fora de ordem, entre os de 08/11 e 12/11, e o Sobradinho tem outro jogo em 25/10 (Operário-MS 4x0 Sobradinho); falta uma 2ª fonte (RC4-011)'
+NOVO 1987 Branco 1987-11-08 Operário-MS 2-1 CEOV Operário [Primeira fase]  
+SUMIU 1987 Branco 1987-11-08 Operário-MS 2-1 Operário-MT [Primeira fase] 
+SUMIU 1987 Branco 1987-10-12 Operário-MT 1-1 Mixto [Primeira fase] 
+SUMIU 1987 Branco 1987-10-21 Operário-MT 0-1 Operário-MS [Primeira fase] 
+SUMIU 1987 Branco 1987-10-18 Operário-MT 2-0 Sobradinho [Primeira fase] 
+MUDOU 1990 1990-11-11 Paraná x Bangu :: gols_texto: '[Serginho; Adoilson] [Paraná and América-RN qualified due best record]'->'[Serginho; Adoilson]'
+MUDOU 1994 1994-11-10 Ituano x Esportivo-MG :: penaltis_mandante: '2'->'4' | penaltis_visitante: '4'->'2'
+MUDOU 1994 1994-11-10 Vitória-ES x Maruinense :: penaltis_mandante: '7'->'6' | penaltis_visitante: '6'->'7'
+SUMIU 1999 1999-11-07 Anapolina 2-0 São Raimundo [Segunda fase] 
+SUMIU 1999 1999-11-07 Brasil de Pelotas 0-1 Serra [Segunda fase] Nov 15 - annulled
+MUDOU 2001 2001-09-18 Ferroviário-CE x River-PI :: gols_texto: '[Sep 19]                                    players sent off and 3 alleging'->''
+MUDOU 2003 2003-10-15 Americano-RJ x Goytacaz :: gols_texto: '[Luciano Gá]                                  Americano were winning by 1-0]'->'[Luciano Gá]'
+MUDOU 2005 2005-09-18 Atlético Sorocaba x Serra :: gols_texto: "[Alex, Zéilton (own goal), Betinho, Índio; Renato Santiago, Márcio Rocha, Anderson] [Índio 40'; Júlio César 67', Kim 89']"->"[Alex, Zéilton (contra), Betinho, Índio; Renato Santiago, Márcio Rocha, Anderson] [Índio 40'; Júlio César 67', Kim 89']"
+MUDOU 2008 2008-07-23 Luverdense x Fast-AM :: observacao: 'W.O. (placar de 3-0, como na tabela publicada)'->'W.O.: vitória do Luverdense'
+MUDOU 2017 2017-08-12 Mogi Mirim x Ypiranga-RS :: gols_mandante: '0'->'' | gols_visitante: '3'->'' | observacao: 'W.O. (placar de 3-0, como na tabela publicada)'->'W.O.: vitória do Ypiranga-RS'

@@ -1,0 +1,729 @@
+== mar-1 (03/12): 20 jogos; por temporada {'2002/03': 2, '2013/14': 1, '2017/18': 1, '2018/19': 5, '2019/20': 11}
+== mar-1 (atual): 19 jogos; por temporada {'2019/20': 19}
+    rodada | 2019/20 | 2020-07-27 | r9 | DH El Jadida | 0-0 | Raja Casablanca | mediana 2019-12-08
+    rodada | 2019/20 | 2020-07-30 | r17 | Raja Casablanca | 3-1 | RCA Zemamra | mediana 2020-02-23
+    rodada | 2019/20 | 2020-08-02 | r18 | Raja Casablanca | 2-0 | CAY Berrechid | mediana 2020-03-01
+    rodada | 2019/20 | 2020-08-05 | r19 | Moghreb Tétouan | 0-0 | Raja Casablanca | mediana 2020-03-05
+    rodada | 2019/20 | 2020-08-06 | r20 | RS Berkane | 2-1 | Wydad Casablanca | mediana 2020-03-08
+    rodada | 2019/20 | 2020-08-07 | r20 | RCA Zemamra | 2-2 | Hassania Agadir | mediana 2020-03-08
+    rodada | 2019/20 | 2020-08-08 | r20 | Raja Casablanca | 2-0 | Olympic Safi | mediana 2020-03-08
+    rodada | 2019/20 | 2019-09-13 | r21 | FUS Rabat | 1-1 | Raja Béni Mellal | mediana 2020-08-10
+    rodada | 2019/20 | 2019-09-13 | r21 | IR Tanger | 1-1 | RS Berkane | mediana 2020-08-10
+    rodada | 2019/20 | 2020-08-14 | r22 | RCA Zemamra | 1-1 | FUS Rabat | mediana 2019-09-27
+    rodada | 2019/20 | 2020-08-15 | r22 | Moghreb Tétouan | 1-2 | Hassania Agadir | mediana 2019-09-27
+    rodada | 2019/20 | 2020-08-15 | r22 | Olympic Safi | 1-0 | CAY Berrechid | mediana 2019-09-27
+    rodada | 2019/20 | 2020-08-15 | r22 | RS Berkane | 1-0 | MC Oujda | mediana 2019-09-27
+    rodada | 2019/20 | 2019-09-16 | r23 | IR Tanger | 1-1 | FAR Rabat | mediana 2020-08-18
+    rodada | 2019/20 | 2019-09-16 | r23 | Wydad Casablanca | 3-0 | Raja Béni Mellal | mediana 2020-08-18
+    rodada | 2019/20 | 2020-08-22 | r24 | Moghreb Tétouan | 1-0 | FUS Rabat | mediana 2019-09-20
+    rodada | 2019/20 | 2020-08-22 | r24 | Hassania Agadir | 2-0 | CAY Berrechid | mediana 2019-09-20
+    rodada | 2019/20 | 2020-08-22 | r24 | Olympic Safi | 1-0 | Rapide Oued Zem | mediana 2019-09-20
+    rodada | 2019/20 | 2020-08-23 | r24 | FAR Rabat | 1-1 | MC Oujda | mediana 2019-09-20
+== rsa-1 (03/12): 35 jogos; por temporada {'1999/00': 3, '2000/01': 2, '2005/06': 7, '2006/07': 2, '2013/14': 4, '2016/17': 4, '2018/19': 2, '2019/20': 4, '2021/22': 1, '2023/24': 2, '2024/25': 3, '2025/26': 1}
+== rsa-1 (atual): 31 jogos; por temporada {'1999/00': 3, '2000/01': 2, '2006/07': 2, '2013/14': 4, '2016/17': 4, '2018/19': 2, '2019/20': 7, '2021/22': 1, '2023/24': 2, '2024/25': 3, '2025/26': 1}
+    rodada | 1999/00 | 2000-06-03 | r11 | Orlando Pirates | 0-3 | Mamelodi Sundowns | mediana 1999-10-24
+    rodada | 1999/00 | 2000-05-17 | r18 | Bush Bucks | 2-2 | Free State Stars | mediana 1999-12-05
+    rodada | 1999/00 | 2000-05-21 | r19 | Manning Rangers | 2-2 | African Wanderers | mediana 1999-12-08
+    rodada | 2000/01 | 2001-01-31 | r2 | Orlando Pirates | 3-0 | Free State Stars | mediana 2000-08-13
+    rodada | 2000/01 | 2001-05-16 | r5 | Mamelodi Sundowns | 0-0 | Orlando Pirates | mediana 2000-08-27
+    rodada | 2006/07 | 2007-02-14 | r1 | Mamelodi Sundowns | 2-1 | Orlando Pirates | mediana 2006-08-27
+    rodada | 2006/07 | 2007-05-16 | r2 | Orlando Pirates | 1-0 | Bloemfontein Celtic | mediana 2006-09-10
+    rodada | 2013/14 | 2014-01-27 | r2 | Orlando Pirates | 2-1 | Cape Town Spurs | mediana 2013-08-28
+    rodada | 2013/14 | 2014-04-30 | r3 | Wits University | 0-0 | Orlando Pirates | mediana 2013-08-31
+    rodada | 2013/14 | 2014-02-25 | r4 | Mamelodi Sundowns | 0-1 | Orlando Pirates | mediana 2013-09-14
+    rodada | 2013/14 | 2014-05-06 | r6 | Free State Stars | 1-1 | Orlando Pirates | mediana 2013-09-21
+    rodada | 2016/17 | 2017-05-04 | r3 | Mamelodi Sundowns | 2-2 | Platinum Stars | mediana 2016-09-21
+    rodada | 2016/17 | 2017-05-04 | r4 | Wits University | 1-0 | Orlando Pirates | mediana 2016-09-24
+    rodada | 2016/17 | 2017-04-05 | r5 | Mamelodi Sundowns | 0-0 | Bloemfontein Celtic | mediana 2016-09-28
+    rodada | 2016/17 | 2017-05-01 | r6 | Wits University | 1-0 | Mamelodi Sundowns | mediana 2016-10-15
+    rodada | 2018/19 | 2019-02-27 | r6 | Mamelodi Sundowns | 3-2 | Cape Town City | mediana 2018-09-22
+    rodada | 2018/19 | 2019-04-30 | r11 | Black Leopards | 1-2 | Mamelodi Sundowns | mediana 2018-11-27
+    rodada | 2019/20 | 2020-02-12 | r5 | Wits University | 0-1 | Maritzburg United | mediana 2019-09-14
+    rodada | 2019/20 | 2020-08-11 | r13 | Mamelodi Sundowns | 0-0 | Orlando Pirates | mediana 2019-11-30
+    rodada | 2019/20 | 2020-08-12 | r13 | Kaizer Chiefs | 1-1 | Wits University | mediana 2019-11-30
+    rodada | 2019/20 | 2020-08-18 | r18 | Wits University | 0-0 | Golden Arrows | mediana 2020-01-12
+    rodada | 2019/20 | 2020-08-27 | r21 | Bloemfontein Celtic | 1-1 | Wits University | mediana 2020-02-01
+    rodada | 2019/20 | 2020-08-27 | r21 | Kaizer Chiefs | 0-1 | Mamelodi Sundowns | mediana 2020-02-01
+    rodada | 2019/20 | 2020-08-17 | r23 | Cape Town City | 3-2 | Mamelodi Sundowns | mediana 2020-02-29
+    rodada | 2021/22 | 2022-03-19 | r3 | Cape Town City | 1-0 | Marumo Gallants | mediana 2021-09-11
+    rodada | 2023/24 | 2024-05-14 | r9 | Royal AM | 0-2 | Mamelodi Sundowns | mediana 2023-10-04
+    rodada | 2023/24 | 2024-04-29 | r12 | Mamelodi Sundowns | 3-0 | TS Galaxy | mediana 2023-11-11
+    rodada | 2024/25 | 2025-05-07 | r9 | Mamelodi Sundowns | 3-0 | Chippa United | mediana 2024-12-07
+    rodada | 2024/25 | 2025-05-13 | r9 | Orlando Pirates | 3-0 | Golden Arrows | mediana 2024-12-07
+    rodada | 2024/25 | 2025-05-13 | r9 | Stellenbosch | - | Royal AM | mediana 2024-12-07
+    rodada | 2025/26 | 2026-04-29 | r13 | Polokwane City | 0-1 | Mamelodi Sundowns | mediana 2025-11-23
+== nga-1 (03/12): 582 jogos; por temporada {'2000': 174, '2001': 149, '2002': 245, '2010/11': 2, '2011/12': 2, '2017': 10}
+== nga-1 (atual): 570 jogos; por temporada {'2000': 174, '2001': 149, '2002': 245, '2011/12': 2}
+    rodada | 2011/12 | 2012-07-26 | r5 | Lobi Stars | 1-0 | Sunshine Stars | mediana 2012-01-29
+    rodada | 2011/12 | 2012-08-23 | r3 | ABS | 4-1 | Sunshine Stars | mediana 2012-03-21
+    antes_r1 | 2000 | 2000-01-01 | r4 | Bendel Insurance | 1-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Enugu Rangers | 2-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Julius Berger | 1-1 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Lobi Stars | 1-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Enyimba | 1-2 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Jigawa Golden Stars | 2-0 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Udoji United | 2-1 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-01 | r4 | Kwara United | 0-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Ifeanyi Ubah | 0-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Sharks | 1-0 | Jigawa Golden Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Heartland | 2-1 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Katsina United | 0-0 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Gombe United | 0-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Plateau United | 1-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Jasper United | 3-1 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-05 | r5 | Wikki Tourists | 3-2 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Kwara Stars | 0-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Udoji United | 4-0 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Bendel Insurance | 0-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Jigawa Golden Stars | 2-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Julius Berger | 0-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Lobi Stars | 3-2 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Enugu Rangers | 1-0 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-08 | r6 | Enyimba | 2-1 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Kwara United | 1-0 | Jigawa Golden Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Katsina United | 1-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Udoji United | 1-1 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Heartland | 1-0 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Ifeanyi Ubah | 2-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Plateau United | 4-0 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-12 | r7 | Sharks | 0-0 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Bendel Insurance | 1-0 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Kwara Stars | 1-1 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Wikki Tourists | 3-0 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Jigawa Golden Stars | 1-1 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Lobi Stars | 0-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Enugu Rangers | 1-1 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Enyimba | 1-1 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-16 | r8 | Udoji United | 2-2 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Katsina United | 1-1 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Kwara United | 2-2 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Jasper United | 1-1 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Julius Berger | 1-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Heartland | 0-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Sharks | 2-2 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Ifeanyi Ubah | 2-0 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-01-19 | r9 | Gombe United | 1-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Enugu Rangers | 2-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Bendel Insurance | 0-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Wikki Tourists | 1-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Kwara Stars | 1-1 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Plateau United | 1-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Enyimba | 2-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Udoji United | 2-1 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-19 | r10 | Lobi Stars | 2-1 | Jigawa Golden Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Heartland | 1-1 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Jasper United | 0-0 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Kwara United | 1-0 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Julius Berger | 2-1 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Ifeanyi Ubah | 0-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Sharks | 4-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-02-26 | r11 | Gombe United | 2-0 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-08 | r13 | Julius Berger | 2-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-08 | r13 | Kwara United | 1-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-08 | r13 | Lobi Stars | 2-1 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-08 | r13 | Gombe United | 1-0 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-08 | r13 | Sharks | 2-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-08 | r13 | Heartland | 2-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Kwara Stars | 1-3 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Katsina United | 3-0 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Plateau United | 2-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Jasper United | 0-2 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Wikki Tourists | 0-1 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Udoji United | 1-1 | Jigawa Golden Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Bendel Insurance | 0-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-11 | r14 | Enyimba | 1-0 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Jigawa Golden Stars | 1-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Julius Berger | 1-0 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Sharks | 0-1 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Enugu Rangers | 2-1 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Ifeanyi Ubah | 3-1 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Lobi Stars | 1-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-18 | r15 | Kwara United | 2-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-25 | r16 | Plateau United | 2-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-25 | r16 | Kwara Stars | 1-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-25 | r16 | Wikki Tourists | 1-0 | Jigawa Golden Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-25 | r16 | Udoji United | 1-1 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-25 | r16 | Jasper United | 0-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-25 | r16 | Katsina United | 1-1 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-29 | r17 | Kwara United | 2-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-29 | r17 | Julius Berger | 3-1 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-29 | r17 | Enugu Rangers | 1-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-03-29 | r17 | Jigawa Golden Stars | 2-3 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-01 | r18 | Kwara Stars | 2-0 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-01 | r18 | Katsina United | 1-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-01 | r18 | Gombe United | 0-0 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-08 | r19 | Lobi Stars | 1-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-08 | r19 | Enugu Rangers | 2-2 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-08 | r19 | Kwara United | 1-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-08 | r19 | Bendel Insurance | 2-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-08 | r19 | Julius Berger | 1-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-08 | r19 | Enyimba | 3-1 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Heartland | 2-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Katsina United | 1-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Plateau United | 2-1 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Wikki Tourists | 1-0 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Gombe United | 1-3 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Sharks | 2-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-15 | r20 | Kwara Stars | 3-2 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-18 | r21 | Jigawa Golden Stars | 2-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-24 | r21 | Julius Berger | 3-1 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-18 | r21 | Enyimba | 1-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-18 | r21 | Enugu Rangers | 2-0 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-18 | r21 | Bendel Insurance | 3-1 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-22 | r22 | Plateau United | 2-1 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-22 | r22 | Sharks | 2-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-22 | r22 | Heartland | 2-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-22 | r22 | Ifeanyi Ubah | 2-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Julius Berger | 0-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Jigawa Golden Stars | 3-0 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Enugu Rangers | 1-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Bendel Insurance | 1-1 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Lobi Stars | 1-0 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Enyimba | 1-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-04-29 | r23 | Kwara Stars | 0-0 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-03 | r24 | Kwara United | 1-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-03 | r24 | Heartland | 1-0 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-03 | r24 | Gombe United | 2-0 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Jigawa Golden Stars | 2-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Kwara Stars | 1-1 | Katsina United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Jasper United | 2-1 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Wikki Tourists | 1-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Enugu Rangers | 3-0 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Enyimba | 2-1 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-06 | r25 | Lobi Stars | 2-1 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-13 | r26 | Kwara United | 0-1 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-13 | r26 | Ifeanyi Ubah | 1-0 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-13 | r26 | Sharks | 1-0 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-17 | r27 | Enugu Rangers | 1-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-25 | r27 | Kwara Stars | 2-3 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-17 | r27 | Bendel Insurance | 2-0 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-20 | r28 | Julius Berger | 2-1 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-20 | r28 | Ifeanyi Ubah | 2-0 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-20 | r28 | Heartland | 1-0 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-20 | r28 | Jasper United | 1-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-24 | r28 | Kwara United | 1-2 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-20 | r28 | Sharks | 1-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-20 | r28 | Jigawa Golden Stars | 1-0 | Lobi Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-27 | r29 | Plateau United | 2-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-27 | r29 | Bendel Insurance | 1-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-27 | r29 | Enyimba | 0-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-27 | r29 | Udoji United | 2-1 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-27 | r29 | Kwara Stars | 4-2 | Sharks | r1 2000-12-18
+    antes_r1 | 2000 | 2000-05-31 | r30 | Kwara United | 1-2 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-28 | r30 | Jigawa Golden Stars | 3-0 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-03 | r31 | Kwara Stars | 1-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-14 | r32 | Ifeanyi Ubah | 0-3 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-14 | r32 | Kwara United | 0-1 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-14 | r32 | Lobi Stars | 3-0 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-14 | r32 | Enugu Rangers | 2-2 | Enyimba | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-13 | r33 | Kwara Stars | 2-0 | Jigawa Golden Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-28 | r33 | Wikki Tourists | 0-0 | Julius Berger | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-28 | r33 | Bendel Insurance | 2-0 | Enugu Rangers | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-28 | r33 | Katsina United | 1-0 | Ifeanyi Ubah | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-28 | r33 | Plateau United | 1-0 | Kwara United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-06-28 | r33 | Heartland | 3-2 | Gombe United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Julius Berger | 1-0 | Plateau United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Lobi Stars | 3-0 | Kwara Stars | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Jigawa Golden Stars | 2-0 | Wikki Tourists | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Enyimba | 1-0 | Bendel Insurance | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Enugu Rangers | 2-0 | Udoji United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Sharks | 1-0 | Heartland | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Ifeanyi Ubah | 3-0 | Jasper United | r1 2000-12-18
+    antes_r1 | 2000 | 2000-07-06 | r34 | Kwara United | 2-2 | Katsina United | r1 2000-12-18
+    antes_r1 | 2001 | 2001-01-06 | r10 | El-Kanemi Warriors | 1-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-06 | r10 | Nigerian Ports Authority | 2-1 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-06 | r10 | Julius Berger | 1-1 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-06 | r10 | Katsina United | 2-1 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-06 | r10 | Jigawa Golden Stars | 1-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-07 | r10 | Ifeanyi Ubah | 2-0 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-07 | r10 | Sharks | 3-1 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-07 | r10 | Jasper United | 1-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-20 | r11 | Gombe United | 2-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-20 | r11 | Bendel Insurance | 0-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-20 | r11 | Wikki Tourists | 2-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-20 | r11 | Plateau United | 2-1 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-20 | r11 | Katsina United | 2-1 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-21 | r11 | Enugu Rangers | 1-0 | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-21 | r11 | Lobi Stars | 0-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-21 | r11 | Enyimba | 2-0 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-27 | r12 | El-Kanemi Warriors | 1-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-27 | r12 | Nigerian Ports Authority | 1-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-27 | r12 | Julius Berger | 3-0 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-27 | r12 | Heartland | 0-1 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-27 | r12 | Jigawa Golden Stars | 1-1 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-28 | r12 | Ifeanyi Ubah | 1-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-28 | r12 | Sharks | 0-1 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-01-28 | r12 | Jasper United | 0-0 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | El-Kanemi Warriors | 0-0 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Julius Berger | 1-0 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Heartland | 2-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Jigawa Golden Stars | 2-0 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Ifeanyi Ubah | 2-1 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Sharks | 1-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Nigerian Ports Authority | 2-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-10 | r14 | Gombe United | 2-1 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-17 | r15 | Bendel Insurance | 2-0 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-17 | r15 | Plateau United | 3-1 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-17 | r15 | Katsina United | 1-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-17 | r15 | Jigawa Golden Stars | 1-1 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-18 | r15 | Lobi Stars | 1-1 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-18 | r15 | Jasper United | 0-3 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-18 | r15 | Katsina United | 1-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-18 | r15 | Enyimba | 3-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-22 | r15 | Wikki Tourists | 1-1 | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Enugu Rangers | 1-0 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Bendel Insurance | 2-1 | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Enyimba | 1-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Katsina United | 1-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Plateau United | 0-3 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Jasper United | 1-0 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Wikki Tourists | 0-3 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Lobi Stars | 2-1 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-02-03 | r13 | Plateau United | 1-1 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | Ifeanyi Ubah | 2-1 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | El-Kanemi Warriors | 2-0 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | Nigerian Ports Authority | 1-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | Julius Berger | 2-1 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | Heartland | 1-0 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | Gombe United | 1-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-03 | r16 | Enugu Rangers | 3-0 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-04 | r16 | Sharks | 2-0 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-10 | r17 | Bendel Insurance | 2-1 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-10 | r17 | Katsina United | 1-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-10 | r17 | Plateau United | 0-0 | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-10 | r17 | Jigawa Golden Stars | 1-0 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-10 | r17 | Wikki Tourists | 1-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-11 | r17 | Ifeanyi Ubah | - | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-11 | r17 | Jasper United | 1-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-11 | r17 | Enyimba | 1-0 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-20 | r17 | Ifeanyi Ubah | 1-0 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-17 | r18 | Nigerian Ports Authority | 3-1 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-17 | r18 | Julius Berger | 3-1 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-17 | r18 | El-Kanemi Warriors | 0-0 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-17 | r18 | Gombe United | 2-3 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-18 | r18 | Sharks | 2-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-18 | r18 | Lobi Stars | 3-1 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-18 | r18 | Enugu Rangers | 1-0 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-19 | r18 | Heartland | 1-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-24 | r19 | El-Kanemi Warriors | 5-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-24 | r19 | Katsina United | 2-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-24 | r19 | Plateau United | 1-0 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-24 | r19 | Jigawa Golden Stars | 1-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-25 | r19 | Ifeanyi Ubah | 1-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-25 | r19 | Jasper United | 1-0 | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-25 | r19 | Enyimba | 2-1 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-04 | r19 | Wikki Tourists | 1-0 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-31 | r20 | Bendel Insurance | 2-1 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-31 | r20 | Heartland | 1-0 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-31 | r20 | Gombe United | 1-1 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-03-31 | r20 | Nigerian Ports Authority | 2-1 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-01 | r20 | Lobi Stars | 2-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-01 | r20 | Enugu Rangers | 2-1 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-01 | r20 | Sharks | 4-0 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-04 | r20 | Julius Berger | 1-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-11 | r21 | Katsina United | 1-0 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-11 | r21 | Plateau United | 1-1 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-11 | r21 | Wikki Tourists | 1-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-11 | r21 | Jigawa Golden Stars | 1-0 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-12 | r21 | Sharks | 1-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-12 | r21 | Ifeanyi Ubah | 3-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-12 | r21 | Jasper United | 1-0 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-03 | r21 | El-Kanemi Warriors | 1-0 | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-14 | r22 | Gombe United | 1-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-14 | r22 | Heartland | 3-0 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-14 | r22 | Bendel Insurance | 2-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-14 | r22 | Nigerian Ports Authority | 2-0 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-15 | r22 | Lobi Stars | 2-0 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-15 | r22 | Enugu Rangers | 2-0 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-15 | r22 | Enyimba | 2-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-26 | r22 | Julius Berger | 2-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Katsina United | 1-1 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Plateau United | 2-1 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Jigawa Golden Stars | 1-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | El-Kanemi Warriors | 3-1 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Enugu Rangers | 1-1 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Jasper United | 2-0 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Sharks | 1-1 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-04-18 | r23 | Nigerian Ports Authority | - | Julius Berger | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Gombe United | 3-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Heartland | 1-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Wikki Tourists | 0-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Bendel Insurance | 3-1 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Julius Berger | 1-0 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Lobi Stars | 2-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Enyimba | 2-0 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-01 | r24 | Enugu Rangers | 1-0 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-05 | r25 | Julius Berger | 0-0 | Heartland | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-05 | r25 | Nigerian Ports Authority | 2-0 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-05 | r25 | Katsina United | 0-1 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-05 | r25 | El-Kanemi Warriors | 1-0 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-05 | r25 | Jigawa Golden Stars | 1-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-06 | r25 | Ifeanyi Ubah | 2-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-06 | r25 | Sharks | 2-1 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-06 | r25 | Jasper United | 0-3 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-19 | r26 | Bendel Insurance | 1-1 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-19 | r26 | Plateau United | 3-0 | Katsina United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-19 | r26 | Heartland | 2-0 | Jigawa Golden Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-19 | r26 | Wikki Tourists | 1-0 | Jasper United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-20 | r26 | Enyimba | 2-0 | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-20 | r26 | Lobi Stars | 2-0 | Sharks | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-20 | r26 | Enugu Rangers | 1-0 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-26 | r27 | Heartland | 1-2 | Gombe United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-26 | r27 | Nigerian Ports Authority | 1-0 | Lobi Stars | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-26 | r27 | El-Kanemi Warriors | 2-0 | Enyimba | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-27 | r27 | Sharks | 2-0 | Bendel Insurance | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-27 | r27 | Ifeanyi Ubah | 0-0 | Wikki Tourists | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-27 | r27 | Jasper United | 0-0 | Plateau United | r1 2001-07-03
+    antes_r1 | 2001 | 2001-05-30 | r27 | Julius Berger | 2-0 | Enugu Rangers | r1 2001-07-03
+    antes_r1 | 2001 | 2001-06-02 | r28 | Wikki Tourists | 2-1 | El-Kanemi Warriors | r1 2001-07-03
+    antes_r1 | 2001 | 2001-06-02 | r28 | Bendel Insurance | 4-1 | Nigerian Ports Authority | r1 2001-07-03
+    antes_r1 | 2001 | 2001-06-02 | r28 | Plateau United | - | Ifeanyi Ubah | r1 2001-07-03
+    antes_r1 | 2001 | 2001-06-02 | r28 | Katsina United | 1-1 | Jasper United | r1 2001-07-03
+    antes_r1 | 2002 | 2002-01-06 | r4 | Nigerian Ports Authority | 2-2 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Lobi Stars | 3-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Enyimba | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Yobe Desert Stars | 1-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Bendel Insurance | 3-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Kano Pillars | 2-0 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Enugu Rangers | 1-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Jasper United | 1-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-06 | r4 | Sharks | 1-1 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Heartland | 1-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | El-Kanemi Warriors | 3-1 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Sunshine Stars | 0-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Ifeanyi Ubah | 1-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Gombe United | 2-1 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Jigawa Golden Stars | 1-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Plateau United | 3-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Wikki Tourists | 2-1 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-01-13 | r5 | Lobi Stars | 1-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Nigerian Ports Authority | 1-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Bendel Insurance | 2-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Kano Pillars | 2-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Enugu Rangers | 2-1 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Jasper United | 1-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Sharks | 2-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Julius Berger | 2-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | Heartland | 2-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-16 | r10 | El-Kanemi Warriors | 0-1 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Lobi Stars | 3-1 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Sunshine Stars | 2-1 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Enyimba | 1-0 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Bendel Insurance | 2-1 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Jigawa Golden Stars | 4-1 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Gombe United | 2-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Wikki Tourists | 4-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Ifeanyi Ubah | 1-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-02-23 | r11 | Yobe Desert Stars | 1-2 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Julius Berger | 3-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Kano Pillars | 1-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Jasper United | 1-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Sharks | 2-1 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Nigerian Ports Authority | 2-1 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | El-Kanemi Warriors | 2-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Enugu Rangers | 2-1 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Heartland | 3-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-02 | r12 | Plateau United | 1-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-09 | r13 | Bendel Insurance | 0-1 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-09 | r13 | Wikki Tourists | 1-1 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-09 | r13 | Jigawa Golden Stars | 1-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-09 | r13 | Lobi Stars | 2-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-09 | r13 | Ifeanyi Ubah | 1-0 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-09 | r13 | Sunshine Stars | 1-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-13 | r13 | Enyimba | 1-2 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-13 | r13 | Kano Pillars | 3-1 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-13 | r13 | Yobe Desert Stars | 1-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-13 | r13 | Ifeanyi Ubah | 2-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Sharks | 2-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Jasper United | 1-1 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Heartland | - | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Enugu Rangers | 3-1 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Julius Berger | 0-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | El-Kanemi Warriors | 1-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Nigerian Ports Authority | 3-1 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Plateau United | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-16 | r14 | Gombe United | 1-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-12 | r14 | Heartland | 3-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Lobi Stars | 1-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Wikki Tourists | - | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Yobe Desert Stars | 2-1 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Jigawa Golden Stars | 4-1 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Bendel Insurance | 3-3 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Sunshine Stars | 1-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-24 | r15 | Kano Pillars | 2-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-03 | r15 | Enyimba | 2-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-03 | r15 | Enugu Rangers | 2-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-22 | r15 | Wikki Tourists | 2-0 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Heartland | 1-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Sharks | 2-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Ifeanyi Ubah | 3-1 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Julius Berger | 0-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Plateau United | 1-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Jasper United | 2-2 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | El-Kanemi Warriors | 0-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Nigerian Ports Authority | 1-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-03-31 | r16 | Gombe United | 1-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Nigerian Ports Authority | 0-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Yobe Desert Stars | 2-2 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Enugu Rangers | 1-1 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Kano Pillars | 1-1 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Wikki Tourists | 2-2 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Sunshine Stars | 1-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-06 | r17 | Lobi Stars | 1-0 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-21 | r17 | Bendel Insurance | 2-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-01 | r17 | Enyimba | 2-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | El-Kanemi Warriors | 0-1 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Julius Berger | 5-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Heartland | 2-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Jasper United | 0-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Gombe United | 2-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Jigawa Golden Stars | 3-1 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Sharks | 1-1 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-04-28 | r18 | Ifeanyi Ubah | 1-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-22 | r18 | Plateau United | 2-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Lobi Stars | 2-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Yobe Desert Stars | 2-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Bendel Insurance | 2-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Enyimba | 3-1 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Kano Pillars | 3-2 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Enugu Rangers | 1-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Jasper United | 1-1 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Nigerian Ports Authority | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-05 | r19 | Sunshine Stars | 4-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Gombe United | 2-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Heartland | 4-2 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Plateau United | 1-1 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Ifeanyi Ubah | 1-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Wikki Tourists | 2-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Jigawa Golden Stars | 2-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Sharks | 0-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | Julius Berger | 2-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-15 | r20 | El-Kanemi Warriors | 0-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Enyimba | 2-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Enugu Rangers | 2-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Sharks | 2-1 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Kano Pillars | 3-1 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Bendel Insurance | 2-1 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Lobi Stars | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Nigerian Ports Authority | 1-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-19 | r21 | Jasper United | 1-1 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-22 | r21 | Yobe Desert Stars | 1-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Heartland | 2-0 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Plateau United | 3-1 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Gombe United | 3-2 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | El-Kanemi Warriors | 0-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Jigawa Golden Stars | 1-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Sunshine Stars | 2-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Julius Berger | 1-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Ifeanyi Ubah | 0-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-05-26 | r22 | Wikki Tourists | 1-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Jasper United | 0-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Enugu Rangers | 4-1 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Bendel Insurance | 2-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Kano Pillars | 1-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Yobe Desert Stars | 1-1 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Nigerian Ports Authority | 1-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Julius Berger | 0-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Enyimba | 1-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-02 | r23 | Sharks | 3-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Gombe United | 4-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Ifeanyi Ubah | 0-1 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Heartland | 1-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Jigawa Golden Stars | - | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Wikki Tourists | 2-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Lobi Stars | 0-3 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | El-Kanemi Warriors | 0-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Plateau United | 1-0 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-06-30 | r24 | Sunshine Stars | 2-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Enugu Rangers | 3-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Jasper United | 2-3 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Sharks | - | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Nigerian Ports Authority | 3-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Yobe Desert Stars | 2-2 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Kano Pillars | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Heartland | 1-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Bendel Insurance | 2-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-03 | r25 | Julius Berger | - | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Ifeanyi Ubah | 2-2 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | El-Kanemi Warriors | 1-1 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Enyimba | 1-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Jigawa Golden Stars | 3-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Gombe United | 1-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Plateau United | 1-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Lobi Stars | 2-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Sunshine Stars | 1-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-07 | r26 | Wikki Tourists | 2-1 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Nigerian Ports Authority | 1-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Heartland | 3-1 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Bendel Insurance | 1-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Enugu Rangers | 1-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Jasper United | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Sharks | 1-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-10 | r27 | Kano Pillars | 1-1 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-30 | r27 | Julius Berger | - | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-30 | r27 | El-Kanemi Warriors | - | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Lobi Stars | 0-0 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Ifeanyi Ubah | 1-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Yobe Desert Stars | 1-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Plateau United | 2-1 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Gombe United | 1-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Sunshine Stars | 2-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Enyimba | 2-1 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Jigawa Golden Stars | 2-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-14 | r28 | Wikki Tourists | - | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Jasper United | 1-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Sharks | 2-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Enugu Rangers | 1-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Nigerian Ports Authority | 1-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Heartland | 1-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Plateau United | 1-0 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Julius Berger | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | El-Kanemi Warriors | 3-1 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-21 | r29 | Kano Pillars | 2-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Sunshine Stars | 1-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Bendel Insurance | 1-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Enyimba | 2-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Lobi Stars | 3-2 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Gombe United | 2-1 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Jigawa Golden Stars | 3-1 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Yobe Desert Stars | 2-0 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Wikki Tourists | 1-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-24 | r30 | Ifeanyi Ubah | 2-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Sharks | 0-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Enugu Rangers | 2-0 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Jasper United | 2-1 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Julius Berger | 1-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Gombe United | 1-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Plateau United | 2-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | Heartland | 3-1 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-28 | r31 | El-Kanemi Warriors | - | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Kano Pillars | 1-0 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Lobi Stars | 2-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Wikki Tourists | 3-1 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Sunshine Stars | 1-0 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Yobe Desert Stars | 2-0 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Ifeanyi Ubah | 1-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Jigawa Golden Stars | 2-0 | Gombe United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Bendel Insurance | 2-0 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-07-31 | r32 | Enyimba | - | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Heartland | 2-0 | Enyimba | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Jasper United | 1-0 | Kano Pillars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Ifeanyi Ubah | 1-0 | Jigawa Golden Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Plateau United | 1-0 | Sunshine Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Nigerian Ports Authority | 0-0 | Enugu Rangers | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Julius Berger | 2-0 | Yobe Desert Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | Gombe United | 1-0 | Wikki Tourists | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-04 | r33 | El-Kanemi Warriors | 2-0 | Lobi Stars | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-06 | r33 | Sharks | 2-2 | Bendel Insurance | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Yobe Desert Stars | 1-0 | Heartland | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Kano Pillars | 2-0 | Sharks | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Wikki Tourists | 2-0 | Ifeanyi Ubah | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Bendel Insurance | 1-0 | Julius Berger | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Lobi Stars | 1-0 | Plateau United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Enugu Rangers | 3-1 | Jasper United | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Enyimba | 2-1 | El-Kanemi Warriors | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Jigawa Golden Stars | 1-0 | Nigerian Ports Authority | r1 2002-12-16
+    antes_r1 | 2002 | 2002-08-11 | r34 | Sunshine Stars | 3-1 | Gombe United | r1 2002-12-16
+== tan-1 (03/12): 5 jogos; por temporada {'2018/19': 1, '2019/20': 1, '2020/21': 2, '2025/26': 1}
+== tan-1 (atual): 5 jogos; por temporada {'2018/19': 1, '2019/20': 1, '2020/21': 2, '2025/26': 1}
+    rodada | 2018/19 | 2019-05-25 | r7 | Simba | 1-1 | Biashara United | mediana 2018-09-28
+    rodada | 2019/20 | 2020-06-13 | r17 | Mwadui | 0-1 | Young Africans | mediana 2020-01-11
+    rodada | 2020/21 | 2021-05-26 | r13 | Namungo | 1-0 | Gwambina | mediana 2020-11-29
+    rodada | 2020/21 | 2021-05-29 | r16 | Namungo | 1-3 | Simba | mediana 2020-12-19
+    rodada | 2025/26 | 2026-04-09 | r1 | TRA United | 0-0 | Simba | mediana 2025-09-18
+== mli-1 (03/12): 51 jogos; por temporada {'1999/00': 13, '2007/08': 7, '2013/14': 19, '2014/15': 12}
+== mli-1 (atual): 0 jogos; por temporada {}
+== cmr-1 (03/12): 0 jogos; por temporada {}
+== cmr-1 (atual): 0 jogos; por temporada {}
+== gha-1 (03/12): 97 jogos; por temporada {'1997/98': 7, '2004/05': 90}
+== gha-1 (atual): 90 jogos; por temporada {'2004/05': 90}
+    antes_r1 | 2004/05 | 2004-09-18 | r4 | King Faisal Babes | 0-1 | Asante Kotoko | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-19 | r4 | Brong Ahafo United | 1-2 | Berekum Arsenal | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-19 | r4 | Okwahu United | - | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-26 | r4 | Okwahu United | 0-0 | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-05 | r4 | Real Tamale United | 1-0 | Tano Bofoakwa | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-18 | r4 | Heart of Lions | 2-1 | Power FC | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-19 | r4 | Liberty Professionals | 4-0 | Feyenoord Academy | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-19 | r4 | Real Sportive | 4-0 | Hasaacas | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-19 | r4 | Great Olympics | 0-3 | Hearts of Oak | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-22 | r5 | Okwahu United | 1-0 | Brong Ahafo United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-23 | r5 | Tano Bofoakwa | 3-1 | Berekum Arsenal | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-23 | r5 | Ashanti Gold | 1-1 | King Faisal Babes | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-29 | r5 | Asante Kotoko | 1-0 | Real Tamale United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-22 | r5 | Hasaacas | 2-0 | Feyenoord Academy | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-22 | r5 | Power FC | 3-1 | Great Olympics | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-22 | r5 | Heart of Lions | 2-2 | Liberty Professionals | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-09-22 | r5 | Hearts of Oak | 1-2 | Real Sportive | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | King Faisal Babes | - | Okwahu United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | Berekum Arsenal | 0-0 | Asante Kotoko | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | Brong Ahafo United | 0-1 | Tano Bofoakwa | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | Real Tamale United | 2-1 | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-04 | r6 | King Faisal Babes | 2-0 | Okwahu United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-02 | r6 | Liberty Professionals | 1-2 | Hasaacas | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | Feyenoord Academy | 0-1 | Hearts of Oak | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | Great Olympics | 0-1 | Heart of Lions | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-03 | r6 | Real Sportive | 0-0 | Power FC | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Brong Ahafo United | 0-0 | King Faisal Babes | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Okwahu United | 1-1 | Real Tamale United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Asante Kotoko | 2-0 | Tano Bofoakwa | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Ashanti Gold | 0-0 | Berekum Arsenal | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Power FC | 3-2 | Feyenoord Academy | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Hearts of Oak | 1-1 | Hasaacas | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-13 | r7 | Heart of Lions | 0-0 | Real Sportive | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-14 | r7 | Liberty Professionals | 3-0 | Great Olympics | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | King Faisal Babes | 1-0 | Brong Ahafo United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Real Tamale United | 1-0 | Okwahu United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Tano Bofoakwa | 0-1 | Asante Kotoko | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Berekum Arsenal | 0-0 | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Great Olympics | 1-0 | Liberty Professionals | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Feyenoord Academy | 2-1 | Power FC | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Hasaacas | 0-2 | Hearts of Oak | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-20 | r8 | Real Sportive | 0-2 | Heart of Lions | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Okwahu United | 2-2 | King Faisal Babes | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Asante Kotoko | 4-0 | Berekum Arsenal | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Tano Bofoakwa | 0-2 | Brong Ahafo United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Ashanti Gold | 2-0 | Real Tamale United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Hearts of Oak | 3-0 | Feyenoord Academy | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Heart of Lions | 1-0 | Great Olympics | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Power FC | 2-1 | Real Sportive | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-10-24 | r9 | Hasaacas | 2-0 | Liberty Professionals | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-03 | r10 | Real Tamale United | 1-0 | Asante Kotoko | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-03 | r10 | Berekum Arsenal | 2-1 | Tano Bofoakwa | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-03 | r10 | King Faisal Babes | 2-0 | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-03 | r10 | Brong Ahafo United | 0-0 | Okwahu United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-03 | r10 | Feyenoord Academy | 3-0 | Hasaacas | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-03 | r10 | Great Olympics | 2-0 | Power FC | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-04 | r10 | Liberty Professionals | 3-2 | Heart of Lions | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-04 | r10 | Real Sportive | 1-2 | Hearts of Oak | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Berekum Arsenal | 1-0 | Brong Ahafo United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Ashanti Gold | 2-0 | Okwahu United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Tano Bofoakwa | 0-0 | Real Tamale United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Asante Kotoko | 1-0 | King Faisal Babes | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Hasaacas | 2-0 | Real Sportive | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Feyenoord Academy | 2-0 | Liberty Professionals | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Hearts of Oak | 2-3 | Great Olympics | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-07 | r11 | Power FC | 2-0 | Heart of Lions | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | Okwahu United | 1-1 | Asante Kotoko | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | King Faisal Babes | 3-0 | Tano Bofoakwa | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | Brong Ahafo United | 1-0 | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | Real Tamale United | 2-0 | Berekum Arsenal | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | Great Olympics | 3-1 | Hasaacas | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | Heart of Lions | 1-1 | Hearts of Oak | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-10 | r12 | Real Sportive | 1-0 | Feyenoord Academy | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-11 | r12 | Liberty Professionals | 2-1 | Power FC | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Tano Bofoakwa | 1-0 | Okwahu United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Asante Kotoko | 4-0 | Ashanti Gold | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Berekum Arsenal | 1-2 | King Faisal Babes | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Real Tamale United | 2-0 | Brong Ahafo United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Hasaacas | 0-0 | Heart of Lions | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Hearts of Oak | 3-2 | Power FC | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Feyenoord Academy | 1-0 | Great Olympics | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-17 | r13 | Real Sportive | 1-0 | Liberty Professionals | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-20 | r14 | King Faisal Babes | 2-0 | Real Tamale United | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-21 | r14 | Brong Ahafo United | 2-1 | Asante Kotoko | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-21 | r14 | Okwahu United | 1-2 | Berekum Arsenal | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-21 | r14 | Ashanti Gold | 5-2 | Tano Bofoakwa | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-20 | r14 | Liberty Professionals | 3-0 | Hearts of Oak | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-21 | r14 | Great Olympics | 1-1 | Real Sportive | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-21 | r14 | Power FC | 1-0 | Hasaacas | r1 2005-05-23
+    antes_r1 | 2004/05 | 2004-11-21 | r14 | Heart of Lions | 0-0 | Feyenoord Academy | r1 2005-05-23

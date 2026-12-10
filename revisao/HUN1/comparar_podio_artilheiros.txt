@@ -1,0 +1,48 @@
+### 1901
+    vice: pacote MÚE | hu ('Magyar Úszó Egyesület', 'Magyar Úszó Egylet') -> None
+### 1905
+    artilheiro: pacote [('Jeno Károly', 'MTK', '23')] | hu [[Károly Jenő]] ([[MTK Budapest FC|MTK]], 15 gól)
+### 1917/18
+    artilheiro: pacote [('Alfréd Schaffer', 'MTK', '42')] | hu [[Schaffer Alfréd]] ([[MTK Budapest FC|MTK]], 46 gól)
+### 1923/24
+    artilheiro: pacote [('József Jeszmaás', 'Újpest', '15')] | hu [[Jeszmás József]] ([[Újpest FC|UTE]], 15 gól)
+### 1933/34
+    artilheiro: pacote [('Géza Toldi', 'Ferencváros', '24')] | hu [[Toldi Géza]] ([[Ferencvárosi TC (labdarúgás)|FTC]], 27 gól)
+### 1942/43
+    vice: pacote Nagyváradi AC | hu ('Nagyváradi AC', '') -> None
+### 1943/44
+    campeao: pacote Nagyváradi AC | hu ('Nagyváradi AC', '') -> None
+    terceiro: pacote Kolozsvári AC | hu ('FC CFR 1907 Cluj', 'Kolozsvári AC') -> None
+### 1951
+    campeao: pacote MTK | hu ('MTK Budapest FC', 'Budapesti Bástya SE') -> Szegedi AK
+### 1991/92
+    vice: pacote Vác | hu ('Vác FC', 'Vác FC-Samsung') -> None
+### 1992/93
+    vice: pacote Vác | hu ('Vác FC', 'Vác FC-Samsung') -> None
+### 1993/94
+    campeao: pacote Vác | hu ('Vác FC', 'Vác FC-Samsung') -> None
+### 1995/96
+    vice: pacote BVSC | hu ('BVSC-Zugló', 'BVSC-Dreher') -> None
+    artilheiro: pacote [('Igor Nicsenko', '', '18')] | hu [[Ihor Hrihorovics Nyicsenko|Ihor Nyicsenko]] ([[Stadler FC|Stadler]] és [[Ferencvárosi TC (labdarúgás)|FTC]], 18 gól)
+### 2007/08
+    artilheiro: pacote [('Gábor Urbán,', 'MTK', '11')] | hu [[Waltner Róbert]] ([[Zalaegerszegi TE FC|ZTE]], 18 gól)
+### 2010/11
+    vice: pacote Paks | hu ('Paksi FC', 'Paks') -> None
+### 2019/20
+    terceiro: pacote Puskás Akadémia | hu ('Puskás Akadémia FC', '') -> None
+### 2020/21
+    vice: pacote Puskás Akadémia | hu ('Puskás Akadémia FC', '') -> None
+### 2021/22
+    vice: pacote Kisvárda | hu ('Kisvárda FC', 'Kisvárda Master Good') -> None
+    terceiro: pacote Puskás Akadémia | hu ('Puskás Akadémia FC', '') -> None
+### 2022/23
+    vice: pacote Kecskemét | hu ('Kecskeméti TE', '') -> None
+### 2023/24
+    vice: pacote Paks | hu ('Paksi FC', '') -> None
+    terceiro: pacote Puskás Akadémia | hu ('Puskás Akadémia FC', '') -> None
+### 2024/25
+    vice: pacote Puskás Akadémia | hu ('Puskás Akadémia FC', '') -> None
+    terceiro: pacote Paks | hu ('Paksi FC', '') -> None
+### 2025/26
+    terceiro: pacote Paks | hu ('Paksi FC', '') -> None
+certos {'campeao': 121, 'vice': 113, 'terceiro': 118, 'artilheiro': 118} de {'campeao': 124, 'vice': 124, 'terceiro': 124, 'artilheiro': 124}

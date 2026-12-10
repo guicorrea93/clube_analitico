@@ -1,0 +1,55 @@
+id,situacao_nova,nota
+TUR1-001,corrigido,"1946 Millî Küme com os 6 da fase nacional na ordem da RSSSF: 1 Fenerbahçe 28 (nota de vencedor), 2 Beşiktaş 25, 3 Kayagücü 19...; Vefa e Galatasaray fora; banco/site: falta recarga"
+TUR1-002,corrigido,"1962/63: Vefa (19º), Karagümrük, Yeşildirek e Şekerspor com situacao 'rebaixado' (regra nova rebaixados.clubes_pelos_jogos); banco/site: falta recarga"
+TUR1-003,corrigido,"1945 Millî Küme: 6º Beykoz 23, 7º Altınordu 21, 8º Karşıyaka 20 (ordem da RSSSF); banco/site: falta recarga"
+TUR1-004,corrigido,"2001/02: 18/08/2001 Gençlerbirliği 2-2 Samsunspor e 23/01/2002 Samsunspor 0-2 Gençlerbirliği, obs com transfermarkt e matriz tr; banco/site: falta recarga"
+TUR1-005,corrigido,2011/12 rodada 15: Gaziantepspor x Eskişehirspor 10/12/2011 e os outros 5 em 11/12/2011; só o adiado Trabzonspor x Gençlerbirliği fica em 14/12; varredura sem clube com 2 jogos no dia; banco/site: falta recarga
+TUR1-006,corrigido,2002/03 Denizlispor 1-0 Gaziantepspor em 02/02/2003; banco/site: falta recarga
+TUR1-007,corrigido,2011/12 Trabzonspor 4-0 Gaziantepspor (10/02/2012) pela súmula tff.org e decisão do Guilherme de 09/12 (resultado oficial); gols da edição 860->859; banco/site: falta recarga
+TUR1-008,corrigido,"15 edições antigas com artilheiro (1933 Zeki Rıza 10, 1940 Melih Kotanca 23, 1956/57 Nazmi Bilge 8, 1957/58 Lefter e Metin Oktay 10...); banco/site: falta recarga"
+TUR1-009,corrigido,1998/99 Hakan Şükür 19; banco/site: falta recarga
+TUR1-011,corrigido,"1933 'Grupo do Mar Negro', 'da Anatólia Central', 'da Anatólia Ocidental', 'de Mármara'; 1957/58 'Grupo Vermelho' e 'Grupo Branco'; banco/site: falta recarga"
+TUR1-012,corrigido,"1963/64: observação na linha do Karşıyaka (16º, rebaixado) e no jogo de 23/05/1964 explicando a manipulação e o Danıştay (a observação da edição ficou vazia); banco/site: falta recarga"
+TUR1-013,corrigido,"ficha tur-1.md: seção 1 diz que as edições antigas estão no pacote como não oficiais; seção 6 conta Galatasaray 26, Fenerbahçe 19, Beşiktaş 16, Trabzonspor 7 e põe os vencedores não oficiais à parte; banco/site: falta recarga"
+GRE1-001,corrigido,"D-32 b aplicada: sim. 2º-5º pelo play-off europeu com obs 'D-32 b': vices 2007/08 e 2008/09 Panathinaikos, 2009/10 PAOK, 2013/14 Panathinaikos, 2015/16 PAOK, 2016/17 AEK; banco/site: falta recarga"
+GRE1-002,corrigido,"1932/33: AEK 1-2 Aris; Olympiacos 2-0 AEK com 'awd' (3-2 de campo na obs); vice Aris 2 pts, AEK 3º 0 pts; banco/site: falta recarga"
+GRE1-003,corrigido,"2004/05 Chalkidona sem marca, obs 'fundiu-se com o Atromitos' (NAO_REBAIXADOS); banco/site: falta recarga"
+GRE1-004,corrigido,"2019/20 Xanthi 24 (ajuste -12) e Panionios 23 (ajuste -6), obs 'punição'; 13º e 14º; banco/site: falta recarga"
+GRE1-005,corrigido,"1945/46: AEK x Olympiacos 06/06/1946, Aris x Olympiacos 16/06/1946, Aris x AEK 23/06/1946; banco/site: falta recarga"
+GRE1-006,corrigido,2023/24 Aris 1-0 Panserraikos em 21/10/2023; banco/site: falta recarga
+GRE1-007,corrigido,"1957/58: 9º Apollon Smyrnis 40, 10º Iraklis 40, 11º Ethnikos 39 (Wikipédia grega); banco/site: falta recarga"
+CYP1-001,corrigido,"1959/60: 4º AEL 23, 5º Pezoporikos 22, 9º Orfeas 14, 10º EPA 13 (fonte RSSSF); tabelas_publicadas casadas pelo nome (casar_tabela.py); banco/site: falta recarga"
+CYP1-002,corrigido,"1938/39: 4º Pezoporikos, 5º Çetinkaya (RSSSF e regra da época); banco/site: falta recarga"
+CYP1-003,corrigido,clubes.csv sem 'rsssf:Pezoporikos' no Çetinkaya nem nomes trocados entre AEL/Pezoporikos e EPA/Orfeas; tabelas_publicadas com o clube certo; banco/site: falta recarga
+CYP1-004,corrigido,"os 12 casos sem marca e com obs ('retirou-se da liga em ...', 'fundiu-se com ...'): 1935/36 EPA ... 1954/55 Çetinkaya (só Aris caiu), 1993/94 Pezoporikos, 1999/00 APOP; banco/site: falta recarga"
+CYP1-005,corrigido,2020/21 só Berat Sadik 18; 2022/23 'Jairo'; 2023/24 Marios Ilia e Andreas Katsantonis 19; banco/site: falta recarga
+NOR1-001,corrigido,"1996 Vålerenga x Kongsvinger com 'awd', obs 1-1 de campo e Kuvicek; tabela Kongsvinger 10-6-10 36 e Vålerenga 6-9-11 27. Resto: o jogo ficou 0-3 (gols da edição +3) e não 0-0 como a obs e a tabela oficial (ver EU1-N04); banco/site: falta recarga"
+NOR1-002,corrigido,"1980 Molde, 1983 HamKam, 1987 HamKam e Start, 1988 Djerv 1919 com 'rebaixado'; revisao/EUD/rebaixados.py no nor-1 só acusa a passagem 1938/39->1947/48 (guerra); banco/site: falta recarga"
+NOR1-003,corrigido,1971: 25/04 Fredrikstad 0-0 Hødd e 01/08 Hødd 0-0 Fredrikstad; banco/site: falta recarga
+NOR1-004,corrigido,"os 7 confirmados: 1987 rodada 12 em 15/07 (5 jogos), 1995 Stabæk x Tromsø 05/07, 2018 Lillestrøm x Brann 21/05; os demais ficam sem 3ª fonte, como pedia a sugestão; banco/site: falta recarga"
+NOR1-005,corrigido,"1973: 8º Mjøndalen, 9º Raufoss (21 pts cada); banco/site: falta recarga"
+NOR1-006,nao-e-erro,"prova nova: no.wikipedia (1. divisjon 1982: Granerud e Trygve Johannessen 11; Tippeligaen 2012: Kovács e Ondrášek 14; Tippeligaen 2014: Kjartansson 25) confirma o pacote, como a coleta disse pelo rsssf.no; cache em data/cache/revisao/RC5/EU1/"
+DEN1-001,corrigido,"1951/52 AB x Skovshoved (26/08) e Skovshoved x B 1903 (29/08) e 1965 B 1913 x B 1909 (29/04) com 'awd', gols vazios e obs; tabelas AB 40-21, Skovshoved 36-34, B 1903 26-34, B 1909 36-46, B 1913 31-38; banco/site: falta recarga"
+DEN1-002,corrigido,"nenhum artilheiro 'Copenhague' antes de 1992 (Frem, B 1903, B.93, KB, AB); 1963 Mogens Haastrup pelo B 1909; banco/site: falta recarga"
+DEN1-003,aberto,"as 11 temporadas completadas pela da.wikipedia (1931/32 Wilhelm Nielsen KB 19 ... 1953/54); falta a 3ª fonte pedida para as 3 em dúvida: 1956/57 Søren Andersen 27 (da 26), 1989 três com 14 (da só Molnar) e 2013/14 Dalgaard 18 (da 17), que ficaram pela RSSSF sem conferir; no ar: sim"
+DEN1-004,corrigido,"datas do haslund em 6.892 de 6.919 jogos de 1945/46 a 1990 (1956/57: 1 vazio; 1990: 26 vazios, todos com B 1903 ou AGF mandante e placar diferente: parece linha trocada no haslund, recuperável); efeito colateral: 11 clubes com 2 jogos no dia (EU1-N01); banco/site: falta recarga"
+DEN1-006,corrigido,"D-64 c aplicada: sim. B 1901 (vices 1912/13 a 1925/26), Horsens fS, Haderslev FK (2000/01) e Helsingør IF separados; Nykøbing FC sai do cadastro; banco/site: falta recarga"
+SUI1-001,corrigido,"109 'rebaixado' de 1943/44 a 2001/02; revisao/EUD/rebaixados.py: 0 divergências de 1943/44 em diante; 2001/02 Lugano, Sion e Lausanne-Sport com obs 'sem licença'; fica 1921/22 Neumünster Zürich sem marca (fora do intervalo do achado); banco/site: falta recarga"
+SUI1-002,corrigido,"04/07/1926, 03/07/1932, 02/07/1933; 1906/07 07/04, 14/04 e 21/04/1907; os 9 W.O. do Centro 1918/19 sem data (o do Leste, Brühl x Neumünster 22/06, a RSSSF data); banco/site: falta recarga"
+SUI1-003,corrigido,2004/05 os 3 jogos em 06/04/2005; 2014/15 Sion 3-1 Luzern em 05/10/2014; banco/site: falta recarga
+SUI1-004,aberto,"pacote igual ao de 03/12 (rodadas duplas em 14/12/1952, 10/05/1953, 27/12/1953, 22/05/1955, 23/11/1958). 3ª fonte achada: en.wikipedia 'FC Basel season' (do Basler Fussballarchiv) dá as datas das rodadas: 1952/53 R13 Basel 1-0 Fribourg 21/12/1952 e R23 Basel 2-2 Bellinzona 16/05/1953; 1953/54 R18 Chiasso 3-5 Basel 21/02/1954; 1958/59 R11 YF Juventus 1-0 Basel 07/12/1958 (1954/55 sem jogo duplo do Basel); no ar: sim"
+SUI1-005,corrigido,"obs nas edições: 1902/03 '2º lugar dividido entre Zürich e FC Neuchâtel', 1904/05 'entre La Chaux-de-Fonds e Young Boys'; banco/site: falta recarga"
+SUI1-006,corrigido,13 temporadas pelas Wikipédias de e fr (1936/37 Frigerio 23 ... 1981/82 Sulser 23; 1977/78 Künzli pelo Lausanne-Sport 21); 2018/19 e 2022/23 ficam (fr confirma a RSSSF); banco/site: falta recarga
+SUI1-007,corrigido,"D-64 d aplicada: sim. 'FC Neuchâtel' novo no cadastro em 1898/99-1904/05 (3º em 1902/03), fora do Neuchâtel Xamax; banco/site: falta recarga"
+SUI1-008,corrigido,"2011/12 Xamax 10º sem números, 'rebaixado', obs da exclusão; banco/site: falta recarga"
+BEL1-001,corrigido,2001/02 KFC Lommel SK e 2008/09 Excelsior Mouscron sem 'rebaixado' (EXCLUIDOS contados como presentes); banco/site: falta recarga
+BEL1-002,corrigido,"2008/09 Standard 34 J 24-5-5 66-26 77 e Anderlecht 34 J 24-5-5 75-30 77, ajuste 0; desempates fora em 1899/00, 1901/02 e 1902/03 (obs); banco/site: falta recarga"
+BEL1-004,corrigido,2008/09 Gent 1-2 Anderlecht 18/02/2009; 2002/03 três jogos em 07/12/2002 e Anderlecht 2-2 Gent 31/08/2002; 1995/96 fica como limite; banco/site: falta recarga
+BEL1-005,aberto,"corrigidos 1976/77 Van der Elst 21, 2014/15 Mitrović 20, 1895/96-1943/44 pela lista da Wikipédia, 1951/52 Mannaerts 25 e as 4 grafias (Ladinszky, Posthumus, Guðjohnsen, Årst); falta conferir com um critério só (com/sem play-off) os 5 números que ficaram pela RSSSF: 1946/47 Mermans 38, 1962/63 Wegria 24, 2015/16 Perbet 20, 2021/22 Undav 25, 2022/23 Cuypers 27; no ar: sim"
+BEL1-006,aberto,"a seção 'Punições em pontos' da ficha bel-1.md saiu de ~200 linhas para 2, mas as 2 estão erradas: '2016/17 Standard Liège -17' (metade dos pontos + punição; a punição é -3) e '1926/27 Racing Gent 1' (ajuste da tabela publicada, não punição); mexer no filtro de puni em documentar.py; no ar: não (só a ficha)"
+POL1-001,corrigido,"1952: 3 Cracovia, 4 Wisła, 5 Lech, 6 Legia, 7 Lechia, 8 Wawel, 9 AKS, 10 Górnik Radlin, 11 Polonia Varsóvia, 12 ŁKS; banco/site: falta recarga"
+POL1-002,corrigido,"1993/94 conferido com o bloco 'division 1' da polhist (Legia 48...); casar_tabela.py devolve None sem casar; nenhum dos 20 apelidos (Stomil, Motor Lublin, Jagiellonia, LKS Nedza, Górnik Radlin no Rymer...) em clubes.csv; banco/site: falta recarga"
+POL1-003,corrigido,datas do 90minut até 2005/06 ('ogol + 90minut' em 15.755 jogos; 1994/95 Lech x Pogoń 24/08/1994; 1966/67 sem rodada dupla em 08/04/1967; 2002/03 com o ano certo); sobra 1 jogo com o ano errado (EU1-N02); banco/site: falta recarga
+POL1-004,aberto,"corrigidos data, hora e público de 1927 a 1962 pelo 90minut (de 3.510 jogos sem data em 03/12 restam 34, fora 1946/47); falta o que a sugestão também pedia: autores dos gols do 90minut (pacote sem gols.csv; a ficha diz 'sem autores em toda a liga'); no ar: sim"
+POL1-006,corrigido,"1934 Wilimowski 34, 1950 Anioła 21, 1981/82 Kapica 15 (bloco da temporada na polhist + Wikipédia pl); 1932 Kryszkiewicz 16 mantido (a polhist também dá 16); banco/site: falta recarga"
+POL1-007,corrigido,1922 Cracovia e ŁKS e 1923 Polonia e Warta com posição 3 repetida e obs '3º lugar dividido'; banco/site: falta recarga

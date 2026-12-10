@@ -1,0 +1,245 @@
+
+########## mex-1
+edições: 158 -> 158; jogos: 26606 -> 26598; linhas de classificação: 2282 -> 2282
+edições novas: []; sumidas: []
+clubes novos no cadastro: []
+clubes sumidos do cadastro: []
+  1920/21 Liga Mexicana: jogos: 19 -> 15; gols: 24 -> 20
+  1921/22 Liga Mexicana: jogos: 15 -> 11; gols: 13 -> 6
+  1930/31: situações: {'vice': 1} -> {}
+  1954/55: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1955/56: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1960/61: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1961/62: fora: 7 -> 0
+  1963/64: fora: 14 -> 0
+  1965/66: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1966/67: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1968/69: sem_data: 1 -> 0; fora: 44 -> 0; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 2} -> {'campeao': 1, 'vice': 1}
+  1969/70: fora: 1 -> 0
+  1970/71: 3º: 'Pachuca' -> 'Monterrey'
+  1971/72: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1972/73: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1973/74: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1974/75: 3º: 'Cruz Azul' -> 'Unión de Curtidores'; situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1975/76: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1977/78: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1978/79: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1979/80: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1980/81: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1981/82: 3º: 'Atlas' -> 'América do México'; situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1982/83: 3º: 'Morelia' -> 'América do México'
+  1983/84: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1984/85: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1986/87: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 2}
+  1998 Verano: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1999 Verano: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2000 Verano: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2008 Clausura: situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2011 Apertura: 3º: 'Guadalajara' -> 'Morelia'
+  2012 Clausura: 3º: 'América do México' -> 'Tigres'
+  2013 Clausura: 3º: 'Tigres' -> 'Santos Laguna'
+  2014 Apertura: 3º: 'Atlas' -> 'Toluca'
+  2014 Clausura: 3º: 'Cruz Azul' -> 'Toluca'
+  2015 Clausura: 3º: 'Tigres' -> 'Pachuca'
+  2016 Apertura: 3º: 'Tijuana' -> 'Necaxa'
+  2016 Clausura: 3º: 'León' -> 'América do México'
+  2017 Apertura: 3º: 'América do México' -> 'Morelia'
+  2018 Apertura: 3º: 'Pumas' -> 'Monterrey'
+  2019 Apertura: 3º: 'Santos Laguna' -> 'Necaxa'
+  2020 Apertura: 3º: 'América do México' -> 'Guadalajara'
+  2020 Clausura: situações: {'vice': 1} -> {}
+  2021 Apertura: 3º: 'América do México' -> 'Tigres'
+  2021 Clausura: 3º: 'América do México' -> 'Puebla'
+  2023 Apertura: 3º: 'Monterrey' -> 'Atlético de San Luis'
+  2024 Clausura: 3º: 'Toluca' -> 'Monterrey'
+resumo de edições com mudança: {'jogos': 2, 'gols': 2, 'fora': 4, 'sem_data': 1, '3o': 20}
+varreduras (atual):
+  antes: {'2 jogos no mesmo dia': 260, 'jogo repetido': 98, 'vice sem campeão (classificacao)': 2}
+  agora: {'2 jogos no mesmo dia': 59}
+    2 jogos no mesmo dia: 1960-09-24 Celaya (2)
+    2 jogos no mesmo dia: 1960-11-19 Guadalajara (2)
+    NOVO 2 jogos no mesmo dia: 1963-07-14 Pumas (2)
+    NOVO 2 jogos no mesmo dia: 1963-07-21 León (2)
+    NOVO 2 jogos no mesmo dia: 1963-07-28 Irapuato (2)
+    NOVO 2 jogos no mesmo dia: 1963-08-04 Nacional de Guadalajara (2)
+    NOVO 2 jogos no mesmo dia: 1963-08-11 Monterrey (2)
+    NOVO 2 jogos no mesmo dia: 1963-08-25 Toluca (2)
+    NOVO 2 jogos no mesmo dia: 1963-09-01 Irapuato (2)
+    NOVO 2 jogos no mesmo dia: 1963-09-15 Atlas (2)
+    NOVO 2 jogos no mesmo dia: 1963-09-22 Monterrey (2)
+    NOVO 2 jogos no mesmo dia: 1963-09-22 América do México (2)
+    NOVO 2 jogos no mesmo dia: 1963-09-29 Monterrey (2)
+    NOVO 2 jogos no mesmo dia: 1963-09-29 Toluca (2)
+    NOVO 2 jogos no mesmo dia: 1963-10-20 Guadalajara (2)
+    NOVO 2 jogos no mesmo dia: 1963-11-03 Atlante (2)
+    NOVO 2 jogos no mesmo dia: 1963-11-24 Guadalajara (2)
+    NOVO 2 jogos no mesmo dia: 1963-12-01 Necaxa (2)
+    NOVO 2 jogos no mesmo dia: 1963-12-15 Monterrey (2)
+    NOVO 2 jogos no mesmo dia: 1963-12-16 Atlas (2)
+    2 jogos no mesmo dia: 1966-07-24 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-07-24 Veracruz (2)
+    2 jogos no mesmo dia: 1966-07-24 Atlas (2)
+    2 jogos no mesmo dia: 1966-08-07 Morelia (2)
+    2 jogos no mesmo dia: 1966-08-07 Monterrey (2)
+    2 jogos no mesmo dia: 1966-08-07 Cruz Azul (2)
+    2 jogos no mesmo dia: 1966-08-21 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-08-21 Atlante (2)
+    2 jogos no mesmo dia: 1966-08-27 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-09-04 Monterrey (2)
+    2 jogos no mesmo dia: 1966-09-04 Guadalajara (2)
+    2 jogos no mesmo dia: 1966-09-04 León (2)
+    2 jogos no mesmo dia: 1966-09-11 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-09-11 Guadalajara (2)
+    2 jogos no mesmo dia: 1966-09-25 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-09-25 Oro (2)
+    2 jogos no mesmo dia: 1966-10-09 Pumas (2)
+    2 jogos no mesmo dia: 1966-10-23 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-10-23 Guadalajara (2)
+    2 jogos no mesmo dia: 1966-10-30 Monterrey (2)
+    2 jogos no mesmo dia: 1966-10-30 Veracruz (2)
+    2 jogos no mesmo dia: 1966-11-13 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-11-13 Atlas (2)
+    2 jogos no mesmo dia: 1966-11-13 Morelia (2)
+    2 jogos no mesmo dia: 1966-11-27 Monterrey (2)
+    2 jogos no mesmo dia: 1966-11-27 Atlante (2)
+    2 jogos no mesmo dia: 1966-11-27 Cruz Azul (2)
+    2 jogos no mesmo dia: 1966-12-11 Monterrey (2)
+    2 jogos no mesmo dia: 1966-12-11 León (2)
+    2 jogos no mesmo dia: 1966-12-11 Ciudad Madero (2)
+    2 jogos no mesmo dia: 1966-12-15 Guadalajara (2)
+    2 jogos no mesmo dia: 1966-08-20 Jabatos de Nuevo León (2)
+    2 jogos no mesmo dia: 1966-08-20 Atlas (2)
+    2 jogos no mesmo dia: 1996-02-18 Tecos (2)
+    2 jogos no mesmo dia: 1996-02-18 Santos Laguna (2)
+    2 jogos no mesmo dia: 1996-02-18 Atlético Celaya (2)
+    2 jogos no mesmo dia: 1996-02-18 América do México (2)
+    2 jogos no mesmo dia: 2000-03-15 Tigres (2)
+    2 jogos no mesmo dia: 2003-02-26 Atlas (2)
+
+########## usa-1
+edições: 63 -> 63; jogos: 8708 -> 8710; linhas de classificação: 943 -> 950
+edições novas: []; sumidas: []
+clubes novos no cadastro: ['Fall River FC (1932)', 'Harrison Field Club', 'New York Giants (1923)', 'New York Nationals']
+clubes sumidos do cadastro: ['New York Giants', 'New York Soccer Club', 'Toronto Metros-Croatia']
+  1921/22: ncl: 7 -> 8
+  1922/23: ncl: 7 -> 8
+  1925/26: ncl: 10 -> 12
+  1926/27: vice: 'Fall River Marksmen' -> 'Boston Wonder Workers'; 3º: 'Boston Wonder Workers' -> 'Fall River Marksmen'; ncl: 11 -> 12
+  1928/29: 3º: 'New York Giants' -> 'New York Nationals'
+  1929/30: ncl: 10 -> 11
+  1930: 3º: 'Newark Americans' -> 'Hakoah All-Stars'; ncl: 8 -> 9
+  1931: campeao: 'New York Giants' -> 'New York Nationals'; 3º: 'J&P Coats' -> 'Brooklyn Wanderers'
+  1932/33: campeao: 'Fall River FC' -> 'Fall River FC (1932)'; 3º: 'Brooklyn Wanderers' -> 'New York Americans'
+  1976: campeao: 'Toronto Metros-Croatia' -> 'Toronto Blizzard'
+  2004: 3º: 'Columbus Crew' -> 'Los Angeles Galaxy'; jogos: 159 -> 161; gols: 413 -> 420
+  2005: 3º: 'San Jose Earthquakes' -> 'Chicago Fire'
+  2007: 3º: 'DC United' -> 'Sporting Kansas City'
+  2008: 3º: 'Houston Dynamo' -> 'Chicago Fire'
+  2009: 3º: 'Columbus Crew' -> 'Houston Dynamo'
+  2011: 3º: 'Seattle Sounders' -> 'Sporting Kansas City'
+  2012: 3º: 'San Jose Earthquakes' -> 'Seattle Sounders'
+  2013: 3º: 'New York Red Bulls' -> 'Portland Timbers'
+  2016: 3º: 'FC Dallas' -> 'Colorado Rapids'
+  2017: 3º: 'New York City FC' -> 'Columbus Crew'
+  2020: 3º: 'Philadelphia Union' -> 'New England Revolution'
+  2021: 3º: 'New England Revolution' -> 'Philadelphia Union'
+  2022: 3º: 'CF Montréal' -> 'New York City FC'
+  2024: 3º: 'Inter Miami' -> 'Seattle Sounders'
+  2025: 3º: 'Philadelphia Union' -> 'San Diego FC'
+resumo de edições com mudança: {'ncl': 6, 'vice': 1, '3o': 20, 'campeao': 3, 'jogos': 1, 'gols': 1}
+varreduras (atual):
+  antes: {'2 jogos no mesmo dia': 191, 'jogo repetido': 32}
+  agora: {'jogo repetido': 1, '2 jogos no mesmo dia': 2}
+    NOVO jogo repetido: 2000 2000-10-06 Los Angeles Galaxy x Sporting Kansas City (2)
+    NOVO 2 jogos no mesmo dia: 2000-10-06 Sporting Kansas City (2)
+    NOVO 2 jogos no mesmo dia: 2000-10-06 Los Angeles Galaxy (2)
+
+########## can-1
+edições: 15 -> 15; jogos: 922 -> 922; linhas de classificação: 117 -> 121
+edições novas: []; sumidas: []
+clubes novos no cadastro: []
+clubes sumidos do cadastro: []
+  1987: ncl: 7 -> 8
+  1988: 3º: 'North York Rockets' -> 'Toronto Blizzard (CSL)'; ncl: 8 -> 9
+  2019: 3º: 'FC Edmonton' -> 'Inter Toronto'; ncl: 6 -> 7
+  2020: ncl: 7 -> 8
+  2023: 3º: 'HFX Wanderers' -> 'Pacific FC'
+  2025: sem_data: 5 -> 0
+resumo de edições com mudança: {'ncl': 4, '3o': 3, 'sem_data': 1}
+varreduras (atual):
+  antes: {'2 jogos no mesmo dia': 15, 'jogo repetido': 6}
+  agora: {}
+
+########## cuw-1
+edições: 96 -> 96; jogos: 2906 -> 2906; linhas de classificação: 527 -> 553
+edições novas: []; sumidas: []
+clubes novos no cadastro: []
+clubes sumidos do cadastro: []
+  1925/26: sem_data: 1 -> 0
+  1932: situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  1969/70: situações: {'campeao': 1, 'vice': 1, 'rebaixado': 4} -> {'campeao': 1, 'vice': 1}
+  1976: situações: {'campeao': 1, 'vice': 1, 'rebaixado': 2} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1980: 3º: None -> 'Jong Holland'; ncl: 2 -> 8; situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  1993: sem_data: 2 -> 0
+  1994: sem_data: 1 -> 0
+  1997: sem_data: 5 -> 0
+  2000: situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2001/02: 3º: 'Jong Colombia' -> 'Undeba'; sem_data: 13 -> 7; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2002/03: sem_data: 1 -> 0; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2003/04: sem_data: 2 -> 0; fora: 52 -> 0; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2004/05: situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2005/06: situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2006/07: fora: 81 -> 0; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 4} -> {'campeao': 1, 'vice': 1}
+  2009: 3º: 'Centro Dominguito' -> 'Undeba'; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 2} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2009/10: 3º: 'Vesta' -> 'Centro Dominguito'; ncl: 10 -> 11; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 2} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2010/11: 3º: 'Centro Dominguito' -> 'Jong Holland'; ncl: 9 -> 10; fora: 98 -> 0; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 2} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2012: ncl: 8 -> 9
+  2013: ncl: 9 -> 10; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2014: ncl: 9 -> 10; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2015: 3º: 'Jong Holland' -> 'Victory Boys'; ncl: 9 -> 10; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2016: ncl: 9 -> 10; situações: {'campeao': 1, 'vice': 1, 'rebaixado': 1} -> {'campeao': 1, 'vice': 1}
+  2017: ncl: 9 -> 10; situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+  2017/18: 3º: 'Centro Dominguito' -> 'Scherpenheuvel'
+  2018/19: 3º: 'Centro Dominguito' -> 'Centro Barber'; ncl: 9 -> 10
+  2019/20: ncl: 9 -> 10
+  2021: ncl: 9 -> 10
+  2022: 3º: 'Centro Barber' -> 'Scherpenheuvel'; ncl: 9 -> 10
+  2023/24: 3º: 'Centro Barber' -> 'Centro Dominguito'; ncl: 3 -> 10; situações: {'vice': 1} -> {}
+  2025/26: ncl: 9 -> 10; situações: {'campeao': 1, 'vice': 1} -> {'campeao': 1, 'vice': 1, 'rebaixado': 1}
+resumo de edições com mudança: {'sem_data': 7, '3o': 10, 'ncl': 15, 'fora': 3}
+varreduras (atual):
+  antes: {'2 jogos no mesmo dia': 85, 'jogo repetido': 14, 'vice sem campeão (classificacao)': 1}
+  agora: {'jogo repetido': 2, '2 jogos no mesmo dia': 31}
+    jogo repetido: 2005/06 2006-03-19 S.U.B.T. x Victory Boys (2)
+    jogo repetido: 2005/06 2006-03-26 Centro Barber x Undeba (2)
+    2 jogos no mesmo dia: 1923-01-21 Jong Holland (2)
+    2 jogos no mesmo dia: 1923-01-21 Leonidas (2)
+    2 jogos no mesmo dia: 1923-03-18 Jong Holland (2)
+    2 jogos no mesmo dia: 1923-03-18 Sparta (2)
+    2 jogos no mesmo dia: 1923-04-15 Asiento (3)
+    2 jogos no mesmo dia: 1923-04-15 Jong Holland (2)
+    2 jogos no mesmo dia: 1923-04-15 Leonidas (3)
+    2 jogos no mesmo dia: 1923-04-15 Sparta (2)
+    2 jogos no mesmo dia: 1923-04-15 Volharding de Willemstad (3)
+    2 jogos no mesmo dia: 1925-11-01 Volharding de Willemstad (2)
+    2 jogos no mesmo dia: 1925-11-01 Paramaribo (2)
+    2 jogos no mesmo dia: 1970-05-04 Veendam de Willemstad (2)
+    2 jogos no mesmo dia: 1971-06-21 Jong Holland (2)
+    2 jogos no mesmo dia: 2000-09-22 Hubentut Fortuna (2)
+    2 jogos no mesmo dia: 2000-09-22 Centro Dominguito (2)
+    2 jogos no mesmo dia: 2001-12-16 S.U.B.T. (2)
+    2 jogos no mesmo dia: 2001-12-20 Sithoc (2)
+    2 jogos no mesmo dia: 2001-12-20 Centro Dominguito (2)
+    2 jogos no mesmo dia: 2001-12-20 Jong Colombia (2)
+    2 jogos no mesmo dia: 2002-01-20 Santa Cruz de Curaçao (2)
+    2 jogos no mesmo dia: 2002-01-20 Victory Boys (2)
+    2 jogos no mesmo dia: 2002-01-20 Jong Holland (2)
+    2 jogos no mesmo dia: 2002-01-20 Jong Colombia (2)
+    2 jogos no mesmo dia: 2002-12-01 Centro Barber (2)
+    2 jogos no mesmo dia: 2002-12-01 Centro Dominguito (3)
+    2 jogos no mesmo dia: 2002-12-01 Jong Colombia (2)
+    NOVO 2 jogos no mesmo dia: 2004-04-02 Inter Willemstad (2)
+    2 jogos no mesmo dia: 2006-03-19 Victory Boys (2)
+    2 jogos no mesmo dia: 2006-03-19 S.U.B.T. (2)
+    2 jogos no mesmo dia: 2006-03-26 Undeba (2)
+    2 jogos no mesmo dia: 2006-03-26 Centro Barber (2)

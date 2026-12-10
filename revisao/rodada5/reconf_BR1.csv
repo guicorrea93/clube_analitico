@@ -1,0 +1,70 @@
+id,situacao_nova,nota
+BRASC1-001,corrigido,"pacote: edicoes e classificacao_final com vice 1967 Marcílio Dias, 1969 América-SC, 2004 Hermann Aichinger (Chapecoense 3º); banco/site: falta recarga"
+BRASC1-002,corrigido,1960 vice Marcílio Dias no edicoes e na classificação (situacao vice); a nota do empate com o Caxias não entrou; banco/site: falta recarga
+BRASC1-003,corrigido,"1973 vice Juventus de Rio do Sul (edicoes e classificação, 2º com 36 pts); D-63 b aplicada: sim; banco/site: falta recarga"
+BRASC1-004,aberto,"1976: vice Juventus de Rio do Sul, final cancelada fora e nova final 03/10 e 10/10 com o Joinville OK; falta: o 08/08 Juventus x Figueirense voltou a 1-1 sem 'awd' (em 4434a244 estava 1-0 awd; a releitura pelo FN na D-60 desfez), só nota na edição; no ar: sim"
+BRASC1-005,corrigido,"Juventus separado: Porto União (1949), Rio do Sul (1957, 1970-1978, 1985) e Jaraguá (1976-1980, 1991-1995; bate com 'Juventus'/'Juventus(RS)' do FN); 'Atlético' 1995-1999 = Atlético Alto Vale; D-63 b aplicada: sim; banco/site: falta recarga"
+BRASC1-006,corrigido,"nenhum par mesmo dia/mesmos clubes no pacote (03/12: 32); 1976, 1983 e 1989 vieram do FN; 1948-1966 com a data da coluna; banco/site: falta recarga"
+BRASC1-007,corrigido,"1982 refeito (1º Turno = Copa Governador, 2º, 3º, finais; nenhum par com mais de 2 jogos na mesma fase); 1991 com etapas nomeadas e 244 de 245 jogos do FN iguais; 1982 segue com 307 jogos x 172 do FN; banco/site: falta recarga"
+BRASC1-009,corrigido,"nota na fonte do artilheiro: 1973 Toninho 18 (Wikipédia confirma a RSSSF; FN 16), 2001 Mahicon Librelato 19 (FN 21, sem 3ª fonte); banco/site: falta recarga"
+BRASC1-010,aberto,"D-60 feita: 1964-1970, 1974, 1976, 1979-1981, 1983, 1984, 1989, 1990, 1993 pelo FN (8.721 -> 10.322 jogos; amostra 1966-68, 1980, 1983, 1989-90 100% iguais ao FN); falta 1925, 1926 e 1934 (14, 19 e 20 jogos no FN), que a coleta deixou para o ok do Guilherme, e a nota delas diz 'sem jogos em nenhuma fonte' (falso); D-60 aplicada: parcial; no ar: sim"
+BRAGO1-001,corrigido,"1990: vice Mineiros, play-offs dos turnos, 'Torneio de rebaixamento' (30 jogos), rebaixados só Itumbiara e Rio Verde-GO, 158 jogos (FN 158); banco/site: falta recarga"
+BRAGO1-002,corrigido,"2000: rebaixados Minaçu, Atlético-GO, Goiatuba, Aparecida-GO, Itumbiara e Vila Nova-GO (14º, com a nota da FGF); vice Anapolina pela resposta do Guilherme de 04/12; banco/site: falta recarga"
+BRAGO1-003,corrigido,"1958 vice Atlético-GO (edicoes e classificação), com nota da tabela da RSSSF; D-56 b aplicada: sim; banco/site: falta recarga"
+BRAGO1-004,corrigido,"1985 vice Goiânia mantido, com nota (pt x RSSSF/en/FN); D-56 c aplicada: sim; banco/site: falta recarga"
+BRAGO1-005,corrigido,um cadastro 'São Luís' (São Luís de Montes Belos) em 1964 e 1970; o de Goiânia (1955-1957) é 'São Luís de Goiânia'; banco/site: falta recarga
+BRAGO1-006,corrigido,"nomes 'Botafogo de Buriti Alegre' e 'São Luís de Goiânia', com cidade no clubes.csv; banco/site: falta recarga"
+BRAGO1-007,corrigido,1994: um só jogo em 18/12/1994 Goiás 2-0 Vila Nova-GO (351 jogos); banco/site: falta recarga
+BRAGO1-008,corrigido,24/02/2007 Goiânia 0-2 Rioverdense (placares_corrigidos.csv); banco/site: falta recarga
+BRAGO1-009,corrigido,nota na fonte: 1953 Foca 26 e 1959 Laílson 8 (a Wikipédia confirma a RSSSF; FN 23 e Élson 5); banco/site: falta recarga
+BRAGO1-010,corrigido,D-60: 1945 com 11 jogos (os 3 que faltam são 'Dúvida' sem placar no FN) e 1995 com 256 (256 iguais ao FN); 1990 com 158; D-60 aplicada: sim; banco/site: falta recarga
+BRARJ1-001,corrigido,"os 15 vices no edicoes e como 'vice' em 2º na classificação: 1915 Fluminense, 1921 América, 1922 e 1923 Flamengo, 1955 América, 1972 Fluminense, 1974 Vasco, 1975 Botafogo, 1983/1998/2013 Flamengo, 2017 Fluminense, 2018 Vasco, 2020 e 2025 Fluminense; banco/site: falta recarga"
+BRARJ1-002,aberto,"corrigidos 1915 (Rio Cricket 7º), 1998 e 2017; falta 1921 (3º Americano FC Rio e 4º Palmeiras-RJ, da 'Final' do último lugar da Série B, acima do Fluminense), 1922 (3º Vasco e 4º Villa Isabel, Série B) e 1923 (3º Villa Isabel, 4º Mangueira, 5º Carioca FC, Série B): Séries A e B somadas na mesma tabela; no ar: sim"
+BRARJ1-003,corrigido,"ordem pela fase final: 1955 América 2º/Vasco 3º, 1972 Fluminense/Vasco, 1974 Vasco/América, 1975 Botafogo/Vasco, 1983 Flamengo/Bangu; D-02 aplicada: sim; banco/site: falta recarga"
+BRARJ1-004,corrigido,fases '1º/2º Turno - Semifinal/Final' em 2017-2020 (fases_corrigidas.csv) e 'Taça Rio - Semifinal/Final' em 2025-2026; 'Final' só com a decisão (2020: Fluminense 1-2 e 1-0 Flamengo); banco/site: falta recarga
+BRARJ1-005,corrigido,"2019 e 2020 sem data fora da temporada nem 29/02/2019; 2019 com 103 jogos, 102 iguais ao FN; banco/site: falta recarga"
+BRARJ1-006,aberto,"nº de jogos = FN (1952 110, 1953 147, 1984 135, 1991 260), mas ficam 25, 29, 17 e 139 jogos sem data, e os placares de um turno seguem com a data do outro: placar diferente do FN subiu para 24 (1952), 32 (1953) e 18 (1984) (ex.: 1952 1º Turno 09/11 Bangu 4-0 Bonsucesso; FN 09/11 3-1 e 05/10 4-0); no ar: sim"
+BRARJ1-007,aberto,"25 dos 28 pares saíram; ficam 1913-11-30 São Cristóvão 1-0 e 0-1 América-RJ (FN: 23/11 e 30/11), 1919 1920-01-06 Carioca FC 4-1 e 4-2 Palmeiras-RJ (os dois sem par no FN) e 2000-03-19 Volta Redonda 0-1 Americano (seletiva, FN 09/02) ao lado do 2-2; ver também BR1-N02 (2000 perdeu 2 jogos do 1º Turno); no ar: sim"
+BRARJ1-008,corrigido,"1996 com 132 jogos, 130 iguais ao FN e nenhum só no pacote; banco/site: falta recarga"
+BRARJ1-009,aberto,"a coleta deixou aberto (D-13: jornal; até lá A): 164 -> 197 placares diferentes do FN (a alta vem dos turnos trocados de 1952/1953/1984, BRARJ1-006); 20 W.O. do FN de 1907-1928 seguem 1-0 sem 'awd'; D-13 aplicada: sim (mantém); no ar: sim"
+BRARJ1-010,aberto,"1906: os 3 jogos já têm 'awd', o vencedor na observação e as datas 17/06 e 28/10, mas o placar 1-0 continua (D-59/D-15: W.O. sem gols); D-59 aplicada: parcial; no ar: sim"
+BRARJ1-011,corrigido,"1928 com 100 jogos (= FN), sem os 10 W.O. sobre o Syrio e Libanez; banco/site: falta recarga"
+BRARJ1-012,aberto,"pacote igual ao de 03/12: 1912 AFRJ 27 (FN 36), 1980 138 (FN 159), 1995 170 (FN 182); a coleta deixou como D-60, mas a D-60 só lista PE, BA, SC, GO e CE: precisa do ok do Guilherme para o Carioca; no ar: sim"
+BRARJ1-013,corrigido,nenhum clube contra ele mesmo no pacote (1991 sem 'Bangu x Bangu'); banco/site: falta recarga
+BRARJ1-014,corrigido,2025 (78 jogos) e 2026 (62) com todas as datas iguais às do FN; banco/site: falta recarga
+BRARJ1-015,aberto,"nomes em inglês saíram e a ordem de 1941, 1972-1975, 1981, 1987 e 1988 está pela data; falta 2002 ('Semifinal' depois de '2º Turno - Final' e 'Segunda fase' no meio) e 2004 ('Semifinal' em 6º, depois do rebaixamento, juntando as semis da TG de 14/02 e da TR de 27-28/03); no ar: sim"
+BRARJ1-016,corrigido,1933 AMEA vice Olaria (edicoes e classificação; Andarahy 3º); banco/site: falta recarga
+BRARJ1-017,corrigido,"nota da divergência (RSSSF x FN) na observação de 1908, 1934 AMEA, 1935 FMD e 2015; banco/site: falta recarga"
+BRARJ1-018,corrigido,"'Petropolitano' (Petrópolis), Carioca FC 'Rio de Janeiro', Barra FC (Teresópolis); ainda sem cidade: Syrio e Libanez, Olympico FC, Saquarema FC; banco/site: falta recarga"
+BRARJ1-019,corrigido,"nenhuma edição de grupo único com 'Grupo C' (sobram 2016, 2018 e 2019, que têm grupos); banco/site: falta recarga"
+BRAMG1-001,aberto,23 dos 25 pares saíram; ficam 1937 1938-01-02 Atlético-MG x Retiro e 1959 1959-07-05 Curvelo x Guarani-MG; e a limpeza de repetidos apagou jogos de volta reais em 1973 e 1982 (ver BR1-N04); no ar: sim
+BRAMG1-002,corrigido,"datas da RSSSF + FN: diferenças com o FN 1973 30->4, 1974 30->11, 1975 23->3, 1976 73->8, 1981 24->5, 1982 22->4, 1985 19->2; os ~37 que ficam têm três datas diferentes (a coleta anotou); banco/site: falta recarga"
+BRAMG1-003,aberto,a coleta deixou aberto (D-13: jornal; até lá A): 114 placares diferentes do FN (03/12: 117); D-13 aplicada: sim (mantém); no ar: sim
+BRAMG1-004,aberto,"pacote igual ao de 03/12: 1918 17 (FN 30), 1928 72 (81), 1930 42 (52), 1940 22 (31, 9 'Cancelado'), 1927 58 (65), 1926 31 (37), 1942 30 (36), 1920 32 (38); a coleta não cita este id e ele está fora da lista da D-60; no ar: sim"
+BRAMG1-005,corrigido,"1942 Tião 13, 1956 Tomazinho 17, 1974 Dario 24 pela página do ano (= FN); 1922, 1926 e 1993 com a nota do FN; banco/site: falta recarga"
+BRAMG1-006,corrigido,"1931 com 22 jogos, sem os 'n/p' de América-MG e Sete de Setembro-MG; nenhum dos dois na classificação nem nos jogos; banco/site: falta recarga"
+BRAMG1-007,corrigido,"1956: Atlético-MG 1º e Cruzeiro 2º, os dois 'campeao' (co_campeao Cruzeiro); D-07 aplicada: sim; mas o 3º ganhou 'vice' (ver BR1-N06); banco/site: falta recarga"
+BRAMG1-008,corrigido,"'Segunda fase - Desempate' de 1958 em 05, 09 e 12/04/1959; banco/site: falta recarga"
+BRARS1-001,corrigido,"um cadastro 'São Paulo-RS' (Rio Grande) de 1927 a 2018, campeão de 1933; o nome quebrado sumiu; banco/site: falta recarga"
+BRARS1-002,corrigido,"vices 1921 Riograndense (Santa Maria), 1986 Internacional, 1993 Internacional, 2013 Lajeadense; banco/site: falta recarga"
+BRARS1-003,corrigido,"1986 com 194 jogos e 14 clubes (FN 195) e 1987 com 237 e 14 (FN 236), só a 1ª divisão; banco/site: falta recarga"
+BRARS1-004,corrigido,1984: a 1ª fase de cada turno é a fase 'Copa ACEG' (132 jogos) e conta: rs1984.htm dá 'Novo Hamburgo obtains 1 bonus point for final phase' por ela; turnos dos 14 (91+91) e fase final (30) à parte; banco/site: falta recarga
+BRARS1-005,aberto,"datas pelo FN: sem data 2.773 -> 614; falta: 559 desses casam com jogo do FN de mesmo placar, que tem a data (1973 82, 1974 63, 1995 47, 1971 44, 1970 39, 1966 e 1967 31...); no ar: sim"
+BRARS1-006,corrigido,nenhuma data '0000-00-00' ou '0978' no pacote; 1949 sem data fora da temporada; banco/site: falta recarga
+BRARS1-007,aberto,1977: diferenças de data com o FN 157 -> 18; ficam 18 jogos da Fase Constitutiva (20/04 a 01/05/1977) 7 dias depois do FN; no ar: sim
+BRARS1-008,aberto,"13 -> 2 pares; ficam 1995-07-08 Brasil de Farroupilha 2-2 Grêmio (FN 30/06) ao lado do 0-0, e o novo 1978-11-19 Esportivo-RS 0-1 Internacional (FN 04/10) ao lado do 1-1; e a limpeza apagou jogos reais em 1978, 1980 e 1995 (ver BR1-N03); no ar: sim"
+BRARS1-009,aberto,"pacote igual (1978 agora 245, FN 417; 1970 190/234; 1962 119/133; 1968 175/182; 1996 217/233); a coleta deixou como D-60, que não lista o RS: precisa do ok do Guilherme; no ar: sim"
+BRARS1-010,corrigido,"'BRASfL/FAR' -> Brasil de Farroupilha, '14 de Julho/L' -> 14 de Julho, 'Rio-Grandense' 1975 -> FC Riograndense; Lajeado e os dois General Osório separados, com cidade; 'Dínamo' 1986-1987 saiu com a 2ª divisão; banco/site: falta recarga"
+BRARS1-011,corrigido,"nomes de exibição com a cidade por extenso (15 de Novembro (Dom Pedrito), Tabajara (Erechim), Rio Branco (Santa Vitória do Palmar), Juventude (Guaporé), Armour...); clubes sem cidade 60 -> 23 (ainda: Osório de Dom Pedrito); banco/site: falta recarga"
+BRARS1-012,corrigido,"1918 com oficial='não' e a nota da FGF (12/04/2022); os três seguem em campeao/co_campeao, o agente 1 tem de ler a coluna; D-27 aplicada: sim; banco/site: falta recarga"
+BRARS1-013,corrigido,Ghizzoni 1948 (5) e Jefferson 2010 (14) com a grafia do FN/pt; Balalo 1986 fica (RSSSF e Wikipédia); Nilson 1990 21 sem nota; banco/site: falta recarga
+BRAPR1-001,corrigido,"vice Operário-PR em 1923 e 1940 (VICES_MANUAIS, motivo: Wikipédia e FN; a final não está na página); banco/site: falta recarga"
+BRAPR1-002,corrigido,"nota 'vice incerto' em 1924 e 1926 (Coritiba pela tabela; pt Operário; FN Savóia/Athletico), à espera da 3ª fonte; banco/site: falta recarga"
+BRAPR1-003,corrigido,"1963 com 391 jogos (-71), 1920 com 33 (-9), 1968 com 184 (-1); nenhum par mesmo dia/mesmos clubes nesses anos; banco/site: falta recarga"
+BRAPR1-004,aberto,"corrigidos 1957, 1961, 1962, 1972, 2003 (76 jogos = FN) e 2005 (0000 -> vazia); falta: 1963 (79 jogos em mai-jun/1964), 1964 (40 em mai-jun/1965; a página começa a Zona Norte Novo em 17/mai/1964) e 1965 (42 em mai-jun/1966) com o ano seguinte, 1960 com 6 jogos em 1961 (FN 1960) e 2005 Malutrom 2-0 Iraty sem data (FN 27/02/2005); no ar: sim"
+BRAPR1-005,aberto,"sem data 2.423 -> 530; falta: 451 deles casam com jogo do FN de mesmo placar, que tem a data (1991 55, 1993 53, 1984 50, 1955 37, 1970 37, 1990 35...); no ar: sim"
+BRAPR1-006,aberto,"pacote igual ao de 03/12: 1955 82 (FN 130), 1980 258 (FN 390, sem o Torneio Descenso), 1996 110 (FN 192), 1924 24 (FN 34); a coleta deixou como D-60, que não lista o PR: precisa do ok do Guilherme; no ar: sim"
+BRAPR1-007,corrigido,1966: os 132 jogos iguais ao FN (03/12: 32 placares diferentes); a coleta mostrou que só os do FN fecham a tabela da página; banco/site: falta recarga
+BRAPR1-008,corrigido,"2014: Prudentópolis x Rio Branco da final do Interior fora; 3º Athletico-PR, 4º Coritiba; banco/site: falta recarga"
+BRAPR1-009,corrigido,"CAMA -> Monte Alegre (Telêmaco Borba), um cadastro; América-Paraná e Água Verde FBC ficam separados com o motivo (fusões de 1917 e 1920, já documentadas); banco/site: falta recarga"
+BRAPR1-010,corrigido,"2015 Raphael Lucas 12, 2021 Rodrigo Bassani 7, 2024 Robson 11 (FN/pt); 1969 (22) e 1993 (22) seguem a RSSSF sem nota (FN 21 e 23); banco/site: falta recarga"

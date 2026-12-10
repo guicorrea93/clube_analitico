@@ -1,5 +1,9 @@
 # Plano de correção — coleta CONCACAF
 
+> **Reconferência de 10/12/2026:** este plano foi reconferido no pacote. O que falta, em ordem (regressões e
+> código comum antes de voltar a coletar), está em `docs/revisao/recado-rc5-2026-12-10.md`, seção "Agente CONCACAF".
+> Achados novos: RC5-055 a RC5-071. A nota de cada id está no fim de `o_que_a_fonte_diz` do `achados.csv` ("RECONF 10/12: ...").
+
 Para: agente de coleta CONCACAF. Revisão de 03/12/2026 (4ª rodada, grupos CCA, CCB e CCC).
 Competições: México (`mex-1`), Estados Unidos (`usa-1`), Canadá (`can-1`), Costa Rica (`crc-1`), Honduras (`hon-1`),
 Guatemala (`gua-1`), El Salvador (`slv-1`), Panamá (`pan-1`), Jamaica (`jam-1`), Curaçao (`cuw-1`), Haiti (`hai-1`),

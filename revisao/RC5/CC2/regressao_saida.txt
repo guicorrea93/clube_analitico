@@ -1,0 +1,652 @@
+===== crc-1: edições 123 -> 123; clubes 65 -> 57
+  total jogos: 7065 -> 7063
+  total gols: 19008 -> 19004
+  total sem_data: 147 -> 139
+  total fora: 223 -> 0
+  total ncls: 1100 -> 1169
+  clube SUMIU: Cariari Pococí
+  clube SUMIU: Ciudad Colón
+  clube SUMIU: Naranjeña
+  clube SUMIU: Orotinense
+  clube SUMIU: Paraíso de Cartago
+  clube SUMIU: Puriscal
+  clube SUMIU: Quepos
+  clube SUMIU: Tournón
+  clube SUMIU: Vecinos
+  clube NOVO: Rohrmoser
+  1932: vice: 'La Libertad' -> 'Orión'; p2: 'La Libertad' -> 'Orión'; p3: 'Orión' -> 'Gimnástica Española'
+  1937: rebaixados: 'Alajuelense' -> ''
+  1943: rebaixados: 'Herediano' -> ''
+  1945: rebaixados: 'Gimnástica Española' -> ''
+  1947: rebaixados: 'Cartaginés' -> ''
+  1949: rebaixados: 'La Libertad' -> ''
+  1955: rebaixados: 'Moravia|Universidad de Costa Rica|Uruguay de Coronado' -> 'Moravia'
+  1963: rebaixados: 'Herediano' -> ''
+  1966: rebaixados: 'Turrialba|Uruguay de Coronado' -> ''
+  1971: p3: '' -> 'Herediano'; ncls: 2 -> 8; num_clubes: '0' -> '8'; rebaixados: '' -> 'Rohrmoser'; classificação: saiu [] entrou ['Barrio México', 'Cartaginés', 'Herediano', 'Municipal Puntarenas', 'Ramonense', 'Rohrmoser']
+  1972: p3: '' -> 'Ramonense'; ncls: 2 -> 8; num_clubes: '0' -> '8'; rebaixados: '' -> 'Municipal Puntarenas'; classificação: saiu [] entrou ['Barrio México', 'Cartaginés', 'Herediano', 'Limonense', 'Municipal Puntarenas', 'Ramonense']
+  1973: p3: '' -> 'Barrio México'; ncls: 2 -> 8; num_clubes: '0' -> '8'; rebaixados: '' -> 'Turrialba'; classificação: saiu [] entrou ['Alajuelense', 'Barrio México', 'Herediano', 'Limonense', 'Ramonense', 'Turrialba']
+  1974: p3: '' -> 'Alajuelense'; ncls: 2 -> 8; num_clubes: '0' -> '8'; classificação: saiu [] entrou ['Alajuelense', 'Barrio México', 'Cartaginés', 'Limonense', 'Ramonense', 'Universidad de Costa Rica']
+  1975: p3: '' -> 'Alajuelense'; ncls: 2 -> 9; num_clubes: '0' -> '9'; classificação: saiu [] entrou ['Alajuelense', 'Barrio México', 'Herediano', 'Limonense', 'Ramonense', 'Turrialba', 'Universidad de Costa Rica']
+  1976: p3: '' -> 'Cartaginés'; ncls: 2 -> 10; num_clubes: '0' -> '10'; classificação: saiu [] entrou ['Alajuelense', 'Cartaginés', 'Guanacasteca', 'Herediano', 'Limonense', 'Ramonense', 'Turrialba', 'Universidad de Costa Rica']
+  1977: p3: '' -> 'Herediano'; ncls: 2 -> 12; num_clubes: '0' -> '12'; rebaixados: '' -> 'San Carlos|Turrialba|Universidad de Costa Rica'; classificação: saiu [] entrou ['Alajuelense', 'Barrio México', 'Guanacasteca', 'Herediano', 'Limonense', 'Municipal Puntarenas', 'Ramonense', 'San Carlos', 'Turrialba', 'Universidad de Costa Rica']
+  1978: p3: '' -> 'Ramonense'; ncls: 2 -> 9; num_clubes: '0' -> '9'; rebaixados: '' -> 'Guanacasteca'; classificação: saiu [] entrou ['Alajuelense', 'Barrio México', 'Cartaginés', 'Guanacasteca', 'Limonense', 'Ramonense', 'Saprissa']
+  1979: p3: '' -> 'Alajuelense'; ncls: 2 -> 10; num_clubes: '0' -> '10'; rebaixados: '' -> 'Barrio México'; classificação: saiu [] entrou ['Alajuelense', 'Barrio México', 'Limonense', 'Municipal Puntarenas', 'Ramonense', 'San Carlos', 'Saprissa', 'Turrialba']
+  1992/93: p3: '' -> 'Alajuelense'; ncls: 2 -> 12; num_clubes: '0' -> '12'; classificação: saiu [] entrou ['Alajuelense', 'Carmelita', 'Guanacasteca', 'Limonense', 'Municipal Puntarenas', 'Pérez Zeledón', 'Ramonense', 'San Carlos', 'Saprissa', 'Turrialba']
+  1995/96: ncls: 21 -> 12; num_clubes: '28' -> '12'; classificação: saiu ['Barrio México', 'Cariari Pococí', 'La Unión de Tres Ríos', 'Limonense', 'Paraíso de Cartago', 'Puriscal', 'Sagrada Familia', 'Universidad de Costa Rica', 'Uruguay de Coronado'] entrou []
+  1998/99: jogos: 266 -> 264; gols: 779 -> 775; sem_data: 7 -> 6; num_clubes: '14' -> '12'
+  1999/00: p3: 'Municipal Puntarenas' -> 'Santos de Guápiles'; fora: 132 -> 0; rebaixados: 'Limonense' -> ''
+  2000/01: ncls: 10 -> 12; rebaixados: '' -> 'Municipal Puntarenas'; classificação: saiu [] entrou ['Limonense', 'Pérez Zeledón']
+  2001/02: rebaixados: '' -> 'Limonense'
+  2002/03: rebaixados: '' -> 'Osa'
+  2003/04: sem_data: 49 -> 43; fora: 91 -> 0; rebaixados: '' -> 'San Carlos'
+  2004/05: rebaixados: '' -> 'Belén'
+  2005/06: rebaixados: '' -> 'Ramonense'
+  2006/07: rebaixados: '' -> 'Santacruceña'
+  2008 Apertura: p3: 'Brujas de Escazú' -> 'San Carlos'
+  2008 Clausura: p3: 'Herediano' -> 'Brujas de Escazú'; rebaixados: '' -> 'Santos de Guápiles'
+  2009 Clausura: rebaixados: '' -> 'Carmelita'
+  2010 Apertura: sem_data: 1 -> 0
+  2010 Clausura: rebaixados: '' -> 'Ramonense'
+  2011 Clausura: rebaixados: '' -> 'Universidad de Costa Rica'
+  2013 Clausura: rebaixados: '' -> 'San Carlos'
+  2014 Clausura: rebaixados: '' -> 'Puntarenas FC'
+  2015 Clausura: rebaixados: '' -> 'Puma Generaleña'
+  2016 Clausura: rebaixados: '' -> 'Uruguay de Coronado'
+  2017 Clausura: rebaixados: '' -> 'San Carlos'
+  2018 Clausura: rebaixados: '' -> 'Municipal Liberia'
+  2019 Clausura: rebaixados: '' -> 'Carmelita'
+  2020 Apertura: rebaixados: 'Grecia|Sporting de San José' -> ''
+  2020 Clausura: rebaixados: '' -> 'Universidad de Costa Rica'
+  2021 Clausura: rebaixados: 'Limón FC' -> ''
+  2022 Clausura: rebaixados: '' -> 'Jicaral'
+  2023 Clausura: rebaixados: '' -> 'Guadalupe'
+  2024 Clausura: rebaixados: '' -> 'Grecia'
+  2025 Apertura: ncls: 9 -> 10; classificação: saiu [] entrou ['Guadalupe']
+  2025 Clausura: p3: 'Puntarenas FC' -> 'Saprissa'; rebaixados: '' -> 'Santa Ana'
+  2026 Clausura: ncls: 9 -> 10; classificação: saiu [] entrou ['Guadalupe']
+  -- varreduras no pacote atual (NOVO = não havia em 03/12):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [03/12] clube com 2+ jogos no mesmo dia: 193 casos em 44 edições: 1996/97 (4), 1997/98 (16), 2000/01 (6), 2001/02 (2), 2003/04 (2), 2004/05 (4), 2005/06 (5), 2006/07 (26), 2007 Apertura (5), 2008 Apertura (3), 2008 Clausura (6), 2009 Apertura (6), 2009 Clausura (5), 2010 Apertura (4), 2010 Clausura (6), 2011 Clausura (9), 2012 Apertura (3), 2012 Clausura (2), 2013 Apertura (6), 2013 Clausura (2), 2014 Apertura (2), 2014 Clausura (4), 2015 Apertura (6), 2015 Clausura (3), 2016 Clausura (3), 2017 Apertura (2), 2017 Clausura (2), 2018 Apertura (4), 2018 Clausura (2), 2019 Apertura (2), 2019 Clausura (3), 2020 Apertura (4), 2020 Clausura (4), 2021 Apertura (4), 2021 Clausura (4), 2022 Apertura (2), 2022 Clausura (3), 2023 Apertura (2), 2023 Clausura (2), 2024 Apertura (3), 2024 Clausura (2), 2025 Apertura (2), 2025 Clausura (4), 2026 Clausura (2)
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-06-09 Cartaginés x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-06-09 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-06-09 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Alajuelense x Cartaginés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Alajuelense x Municipal Puntarenas
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Herediano x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Santa Bárbara x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Cartaginés x Goicoechea
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1997-12-20 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Ramonense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Alajuelense x Cartaginés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Cartaginés x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Herediano x Municipal Puntarenas
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Alajuelense x San Carlos
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Cartaginés x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997/98 1998-04-16 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000/01 2001-05-01 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001/02 2002-05-01 Alajuelense x Santos de Guápiles
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003/04 2005-05-10 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004/05 2004-12-20 Pérez Zeledón x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004/05 2005-05-01 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005/06 2005-12-26 Pérez Zeledón x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005/06 2006-04-06 Brujas de Escazú x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005/06 2006-04-06 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006/07 2006-12-17 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006/07 2007-05-06 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Apertura 2007-12-02 Brujas de Escazú x Carmelita
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Apertura 2007-12-16 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-11 Pérez Zeledón x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-11 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-04 Brujas de Escazú x Universidad de Costa Rica
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-04 Herediano x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-04 Alajuelense x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-04 Brujas de Escazú x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-04 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-06 Herediano x Puntarenas FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-06 Brujas de Escazú x Municipal Liberia
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-06 Cartaginés x Puntarenas FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-06 Brujas de Escazú x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-06 Brujas de Escazú x Puntarenas FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-07 Herediano x Ramonense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-14 Brujas de Escazú x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-14 Herediano x Municipal Liberia
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Apertura 2010-11-28 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-18 Herediano x Santos de Guápiles
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-18 Alajuelense x Puntarenas FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-18 Alajuelense x San Carlos
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-18 Santos de Guápiles x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-18 San Carlos x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2011 Clausura 2011-04-10 Cartaginés x San Carlos
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2011 Clausura 2011-04-10 Alajuelense x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2011 Clausura 2011-04-10 Santos de Guápiles x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2011 Clausura 2011-05-01 Alajuelense x San Carlos
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-12-05 Alajuelense x Limón FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-12-05 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Clausura 2012-05-06 Herediano x Santos de Guápiles
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Apertura 2013-12-09 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Clausura 2013-05-12 Cartaginés x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Apertura 2014-12-08 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-04-23 Saprissa x Universidad de Costa Rica
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-04-23 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-04-23 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Apertura 2015-12-17 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Clausura 2015-05-10 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Clausura 2015-05-10 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Belén x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Apertura 2017-12-17 Herediano x Pérez Zeledón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Clausura 2017-05-14 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-11-25 Alajuelense x San Carlos
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-11-25 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-11-25 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Clausura 2018-05-13 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Apertura 2019-12-01 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Clausura 2019-05-05 Pérez Zeledón x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Clausura 2019-05-05 San Carlos x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-13 Grecia x Sporting de San José
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-13 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Clausura 2020-06-10 Cartaginés x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Clausura 2020-06-10 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Clausura 2020-06-10 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-02 Alajuelense x Santos de Guápiles
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-02 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-02 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-20 Limón FC x Sporting de San José
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-20 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Apertura 2022-10-15 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Clausura 2022-06-22 Alajuelense x Cartaginés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Apertura 2023-12-10 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Clausura 2023-05-14 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Apertura 2024-12-11 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Apertura 2024-12-11 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Clausura 2024-05-19 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-12-14 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-07 Herediano x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-07 Alajuelense x Puntarenas FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-07 Alajuelense x Saprissa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-07 Alajuelense x Herediano
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2026 Clausura 2026-05-10 Herediano x Saprissa
+===== hon-1: edições 89 -> 89; clubes 55 -> 54
+  total jogos: 5391 -> 5389
+  total gols: 13983 -> 13981
+  total sem_data: 19 -> 16
+  total fora: 65 -> 75
+  total ncls: 894 -> 894
+  clube SUMIU: Progreso de Honduras
+  1967/68: rebaixados: 'Atlético Español de Honduras|San Pedro de Honduras' -> 'San Pedro de Honduras'
+  1969/70: rebaixados: 'Progreso de Honduras' -> 'Honduras Progreso'; classificação: saiu ['Progreso de Honduras'] entrou ['Honduras Progreso']
+  1982: rebaixados: '' -> 'Independiente de Honduras'
+  1985: rebaixados: 'Tela Timsa|Universidad' -> 'Universidad'
+  1989/90: rebaixados: '' -> 'Curaçao'
+  1995/96: rebaixados: '' -> 'Broncos'
+  1996/97: jogos: 150 -> 149; gols: 315 -> 314; sem_data: 8 -> 3
+  1997 Apertura: p3: 'Platense de Puerto Cortés' -> 'Olimpia de Tegucigalpa'; fora: 31 -> 33
+  1998 Clausura: jogos: 123 -> 122; gols: 336 -> 335; rebaixados: '' -> 'Independiente de Honduras|Palestino de Honduras'
+  1999: rebaixados: '' -> 'Real Maya'
+  2000 Apertura: p3: 'Motagua' -> 'Universidad'
+  2000 Clausura: sem_data: 0 -> 2; rebaixados: '' -> 'Federal'
+  2001 Apertura: p3: 'Platense de Puerto Cortés' -> 'Olimpia de Tegucigalpa'
+  2001 Clausura: rebaixados: '' -> 'Broncos'
+  2002 Clausura: rebaixados: '' -> 'Deportes Savio'
+  2003 Apertura: rebaixados: '' -> 'Real Patepluma'
+  2003 Clausura: rebaixados: '' -> 'Victoria'
+  2005 Clausura: rebaixados: '' -> 'Atlético Olanchano'
+  2006 Apertura: p3: 'Hispano' -> 'Marathón'
+  2006 Clausura: p3: 'Municipal Valencia' -> 'Motagua'; rebaixados: '' -> 'Hispano'
+  2007 Clausura: rebaixados: '' -> 'Universidad'
+  2008 Clausura: rebaixados: '' -> 'Atlético Olanchano'
+  2009 Clausura: rebaixados: '' -> 'Real Juventud'
+  2010 Clausura: rebaixados: '' -> 'Real Juventud'
+  2011 Clausura: rebaixados: '' -> 'Hispano'
+  2012 Clausura: rebaixados: '' -> 'Platense de Puerto Cortés'
+  2013 Clausura: p3: 'Victoria' -> 'Platense de Puerto Cortés'; rebaixados: '' -> 'Atlético Choloma'
+  2014 Clausura: rebaixados: '' -> 'Deportes Savio'
+  2015 Clausura: p3: 'Marathón' -> 'Victoria'; rebaixados: '' -> 'Parrillas One'
+  2016 Clausura: rebaixados: '' -> 'Victoria'
+  2017 Apertura: p3: 'Marathón' -> 'Olimpia de Tegucigalpa'
+  2017 Clausura: rebaixados: '' -> 'Social Sol'
+  2018 Apertura: p3: 'Lobos UPNFM' -> 'Real España'
+  2018 Clausura: rebaixados: '' -> 'Real Sociedad de Tocoa'
+  2019 Clausura: rebaixados: '' -> 'Juticalpa'
+  2020 Apertura: fora: 0 -> 6
+  2021 Apertura: p3: 'Vida' -> 'Motagua'
+  2021 Clausura: rebaixados: '' -> 'Real de Minas'
+  2022 Apertura: p3: 'Olancho FC' -> 'Marathón'
+  2022 Clausura: rebaixados: '' -> 'Platense de Puerto Cortés'
+  2023 Clausura: p3: 'Real España' -> 'Marathón'; rebaixados: '' -> 'Honduras Progreso'
+  2024 Clausura: rebaixados: '' -> 'Vida'
+  2025 Apertura: fora: 0 -> 2
+  2025 Clausura: rebaixados: '' -> 'Real Sociedad de Tocoa'
+  2026 Clausura: p3: 'Real España' -> 'Olimpia de Tegucigalpa'; rebaixados: '' -> 'Victoria'
+  -- varreduras no pacote atual (NOVO = não havia em 03/12):
+  clube com 2+ jogos no mesmo dia: 5 casos em 3 edições: 1997 Apertura (1), 1998 Clausura (3), 2010 Clausura (1)
+  [03/12] clube com 2+ jogos no mesmo dia: 282 casos em 52 edições: 1996/97 (8), 1997 Apertura (27), 1998 Clausura (27), 1999 (4), 1999 Apertura (4), 2000 Apertura (5), 2000 Clausura (6), 2001 Apertura (2), 2001 Clausura (17), 2002 Apertura (4), 2002 Clausura (3), 2003 Apertura (4), 2003 Clausura (2), 2004 Apertura (2), 2004 Clausura (2), 2005 Apertura (3), 2005 Clausura (2), 2006 Apertura (6), 2006 Clausura (4), 2007 Apertura (2), 2007 Clausura (4), 2008 Apertura (2), 2008 Clausura (4), 2009 Apertura (4), 2009 Clausura (6), 2010 Clausura (2), 2012 Apertura (6), 2013 Apertura (7), 2013 Clausura (7), 2014 Apertura (3), 2014 Clausura (8), 2015 Apertura (6), 2015 Clausura (3), 2016 Apertura (5), 2016 Clausura (6), 2017 Apertura (3), 2017 Clausura (8), 2018 Apertura (6), 2018 Clausura (2), 2019 Clausura (6), 2020 Apertura (6), 2021 Apertura (7), 2021 Clausura (6), 2022 Apertura (2), 2022 Clausura (2), 2023 Apertura (2), 2023 Clausura (5), 2024 Apertura (6), 2024 Clausura (4), 2025 Apertura (2), 2025 Clausura (6), 2026 Clausura (2)
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-06-12 Olimpia de Tegucigalpa x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997 Apertura 1998-01-24 Platense de Puerto Cortés x Universidad
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997 Apertura 1998-01-24 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997 Apertura 1998-01-24 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997 Apertura 1998-01-24 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1997 Apertura 1998-01-24 Platense de Puerto Cortés x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998 Clausura 1998-09-13 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998 Clausura 1998-09-13 Marathón x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998 Clausura 1998-09-13 Motagua x Real Maya
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998 Clausura 1998-09-13 Motagua x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998 Clausura 1998-09-13 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 1999-06-06 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 1999-06-06 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 1999-06-06 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 Apertura 2000-01-09 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 Apertura 2000-01-09 Broncos x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 Apertura 2000-01-09 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2001-02-04 Olimpia de Tegucigalpa x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-07-02 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-07-02 Federal x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-07-02 Marathón x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-07-02 Motagua x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Apertura 2001-12-09 Marathón x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-06-17 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-06-17 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-06-17 Platense de Puerto Cortés x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-07-12 Marathón x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-07-12 Olimpia de Tegucigalpa x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-11-24 Platense de Puerto Cortés x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-11-24 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-11-24 Olimpia de Tegucigalpa x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Clausura 2002-05-16 Marathón x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Clausura 2002-05-16 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-12-01 Real España x Vida
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-12-01 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-12-01 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-18 Marathón x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-11-28 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-16 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-12-08 Olimpia de Tegucigalpa x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-12-08 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-05-15 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Apertura 2006-12-07 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-05-07 Municipal Valencia x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-05-07 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-05-07 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Apertura 2007-12-09 Marathón x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Clausura 2007-02-11 Atlético Olanchano x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Clausura 2007-05-06 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-03 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-03 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-03 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-03 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-11-04 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-11-04 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-11-04 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-10 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-05-02 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-11-11 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-11-11 Atlético Choloma x Marathón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-11-11 Motagua x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-11-11 Atlético Choloma x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-11-11 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Apertura 2013-11-10 Olimpia de Tegucigalpa x Parrillas One
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Apertura 2013-11-10 Deportes Savio x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Apertura 2013-11-27 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Apertura 2013-11-27 Real España x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Clausura 2013-05-02 Olimpia de Tegucigalpa x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Clausura 2013-05-02 Olimpia de Tegucigalpa x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Apertura 2014-12-07 Motagua x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-04-20 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-04-20 Marathón x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-04-20 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Apertura 2015-11-19 Marathón x Vida
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Apertura 2015-11-19 Olimpia de Tegucigalpa x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Apertura 2015-12-06 Honduras Progreso x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Clausura 2015-05-17 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-11-24 Real España x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-11-24 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-11-24 Platense de Puerto Cortés x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-11-24 Motagua x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Olimpia de Tegucigalpa x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Juticalpa x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-01 Real España x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Apertura 2017-12-21 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Apertura 2017-12-21 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Clausura 2017-04-29 Real España x Real Sociedad de Tocoa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Clausura 2017-04-29 Honduras Progreso x Marathón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Clausura 2017-05-14 Honduras Progreso x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-11-11 Marathón x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-11-11 Lobos UPNFM x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-12-02 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Clausura 2018-05-06 Marathón x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Clausura 2019-04-27 Lobos UPNFM x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Clausura 2019-04-27 Motagua x Platense de Puerto Cortés
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Clausura 2019-05-19 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-12 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-23 Olimpia de Tegucigalpa x Vida
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-23 Marathón x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-23 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2020-12-23 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-11-09 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-11-09 Lobos UPNFM x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-05 Olimpia de Tegucigalpa x Vida
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-05 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-04-27 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-05 Honduras Progreso x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-05 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-05 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Apertura 2022-12-04 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Clausura 2022-05-15 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Apertura 2023-12-10 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Clausura 2023-05-04 Lobos UPNFM x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Clausura 2023-05-04 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Clausura 2023-05-04 Olancho FC x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Clausura 2023-05-04 Olancho FC x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Apertura 2024-11-30 Marathón x Olancho FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Apertura 2024-12-15 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Clausura 2024-05-05 Génesis x Marathón
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Clausura 2024-05-05 Motagua x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Clausura 2024-05-05 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-12-28 Marathón x Olimpia de Tegucigalpa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-03 Génesis x Motagua
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-03 Marathón x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-03 Olimpia de Tegucigalpa x Victoria
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-03 Motagua x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-03 Olimpia de Tegucigalpa x Real España
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2026 Clausura 2026-05-18 Marathón x Motagua
+  [sumiu desde 03/12] classificação com 'vice' em edição sem campeão: 1972/73 Olimpia de Tegucigalpa
+  [sumiu desde 03/12] classificação com 'vice' em edição sem campeão: 2020 Clausura Marathón
+===== gua-1: edições 101 -> 101; clubes 73 -> 72
+  total jogos: 6836 -> 6836
+  total gols: 17562 -> 17562
+  total sem_data: 65 -> 70
+  total fora: 10 -> 17
+  total ncls: 1137 -> 1138
+  clube SUMIU: Fundazúcar
+  1957/58: vice: 'Aurora de Guatemala' -> 'Municipal'; p2: 'Aurora de Guatemala' -> 'Municipal'; p3: 'Municipal' -> 'Aurora de Guatemala'
+  1961/62: num_clubes: '24' -> '12'; rebaixados: 'Amatitlán|Antigua GFC|Escuintla|USAC|Zacapa' -> 'Amatitlán'
+  1965/66: num_clubes: '14' -> '12'; rebaixados: 'Cobán Imperial|IGSS|Sanarate|Xelajú MC' -> 'IGSS|Sanarate'
+  1969/70: vice: 'Comunicaciones' -> 'Aurora de Guatemala'; p2: 'Comunicaciones' -> 'Aurora de Guatemala'; p3: 'Aurora de Guatemala' -> 'Comunicaciones'; num_clubes: '12' -> '10'; rebaixados: 'Pepsi Cola|Suchitepéquez|Tipografía Nacional|Xelajú MC' -> ''
+  1970/71: num_clubes: '14' -> '10'; rebaixados: 'América de Guatemala|Escuintla' -> ''
+  1971: num_clubes: '12' -> '10'; rebaixados: 'Escuintla|Fegua' -> ''
+  1975: vice: 'Municipal' -> 'Comunicaciones'; p2: 'Municipal' -> 'Comunicaciones'; p3: 'Comunicaciones' -> 'Municipal'
+  1977: vice: 'Xelajú MC' -> 'Municipal'; p2: 'Xelajú MC' -> 'Municipal'; p3: 'Municipal' -> 'Xelajú MC'
+  1978: num_clubes: '19' -> '12'
+  1979/80: vice: 'Juventud Retalteca' -> 'Cobán Imperial'; p2: 'Juventud Retalteca' -> 'Cobán Imperial'; p3: 'Cobán Imperial' -> 'Juventud Retalteca'
+  1980: vice: 'Galcasa' -> 'Juventud Retalteca'; p2: 'Galcasa' -> 'Juventud Retalteca'; p3: 'Suchitepéquez' -> 'Galcasa'
+  1981: vice: 'Cobán Imperial' -> 'Xelajú MC'; p2: 'Cobán Imperial' -> 'Xelajú MC'; p3: 'Xelajú MC' -> 'Cobán Imperial'
+  1985/86: vice: 'Aurora de Guatemala' -> 'Juventud Retalteca'; p2: 'Aurora de Guatemala' -> 'Juventud Retalteca'; p3: 'Cobán Imperial' -> 'Aurora de Guatemala'
+  1988/89: num_clubes: '13' -> '12'
+  1989/90: vice: 'Galcasa' -> 'Suchitepéquez'; p2: 'Galcasa' -> 'Suchitepéquez'; p3: 'Del Monte' -> 'Galcasa'
+  1990/91: vice: 'Juventud Retalteca' -> 'Municipal'; p2: 'Juventud Retalteca' -> 'Municipal'; p3: 'Municipal' -> 'Juventud Retalteca'
+  1992/93: vice: 'Suchitepéquez' -> 'Comunicaciones'; p2: 'Suchitepéquez' -> 'Comunicaciones'; p3: 'Comunicaciones' -> 'Suchitepéquez'
+  1993/94: vice: 'Sacachispas' -> 'Escuintla'; p2: 'Sacachispas' -> 'Escuintla'; p3: 'Comunicaciones' -> 'Sacachispas'
+  1994/95: vice: 'Municipal' -> 'Aurora de Guatemala'; p2: 'Municipal' -> 'Aurora de Guatemala'; p3: 'Suchitepéquez' -> 'Municipal'; ncls: 11 -> 12; num_clubes: '11' -> '12'; classificação: saiu [] entrou ['Chiquimulilla']
+  1996/97: num_clubes: '13' -> '12'; rebaixados: '' -> 'Izabal JC'
+  1997/98: p3: 'Municipal' -> 'Aurora de Guatemala'; rebaixados: '' -> 'Chimaltenango'
+  1998/99: vice: 'Aurora de Guatemala' -> 'Municipal'; p2: 'Aurora de Guatemala' -> 'Municipal'; p3: 'Municipal' -> 'Aurora de Guatemala'; sem_data: 65 -> 70; num_clubes: '15' -> '12'
+  1999 Apertura: p3: 'Aurora de Guatemala' -> 'Cobán Imperial'
+  2000 Apertura: p3: 'Marquense' -> 'Xelajú MC'; fora: 0 -> 6
+  2000 Clausura: p3: 'Carchá' -> 'Cobán Imperial'; rebaixados: '' -> 'Suchitepéquez'
+  2001 Clausura: vice: 'Municipal' -> 'Antigua GFC'; p2: 'Municipal' -> 'Antigua GFC'; p3: 'Cobán Imperial' -> 'Xelajú MC'; rebaixados: '' -> 'Carchá'
+  2002 Apertura: p3: 'Cobán Imperial' -> 'Xelajú MC'
+  2003 Clausura: rebaixados: '' -> 'Juventud Retalteca'
+  2004 Clausura: rebaixados: '' -> 'Zacapa'
+  2005 Apertura: p3: 'Xelajú MC' -> 'Marquense'
+  2005 Clausura: rebaixados: '' -> 'Aurora de Guatemala'
+  2006 Clausura: p3: 'Suchitepéquez' -> 'Xelajú MC'; rebaixados: '' -> 'Antigua GFC'
+  2007 Apertura: vice: 'Municipal' -> 'Suchitepéquez'; p2: 'Municipal' -> 'Suchitepéquez'; p3: 'Comunicaciones' -> 'Municipal'
+  2007 Clausura: vice: 'Municipal' -> 'Marquense'; p2: 'Municipal' -> 'Marquense'; p3: 'Petapa' -> 'Municipal'; rebaixados: '' -> 'Mictlán'
+  2008 Apertura: p3: 'Zacapa' -> 'Xelajú MC'
+  2008 Clausura: rebaixados: '' -> 'Malacateco'
+  2009 Apertura: vice: 'Xelajú MC' -> 'Comunicaciones'; p2: 'Xelajú MC' -> 'Comunicaciones'; p3: 'Marquense' -> 'Xelajú MC'
+  2009 Clausura: rebaixados: '' -> 'Petapa'
+  2010 Clausura: vice: 'Comunicaciones' -> 'Xelajú MC'; p2: 'Comunicaciones' -> 'Xelajú MC'; p3: 'Xelajú MC' -> 'Suchitepéquez'
+  2012 Apertura: p3: 'Xelajú MC' -> 'Heredia'
+  2013 Apertura: vice: 'Municipal' -> 'Heredia'; p2: 'Municipal' -> 'Heredia'; p3: 'Heredia' -> 'Municipal'
+  2013 Clausura: p3: 'Malacateco' -> 'Peñarol La Mesilla'; rebaixados: '' -> 'Juventud Escuintleca|Petapa'
+  2014 Apertura: vice: 'Marquense' -> 'Municipal'; p2: 'Marquense' -> 'Municipal'; p3: 'Municipal' -> 'Marquense'
+  2014 Clausura: vice: 'Heredia' -> 'Municipal'; p2: 'Heredia' -> 'Municipal'; p3: 'Suchitepéquez' -> 'Heredia'; rebaixados: '' -> 'Iztapa|Mictlán'
+  2015 Apertura: vice: 'Xelajú MC' -> 'Guastatoya'; p2: 'Xelajú MC' -> 'Guastatoya'
+  2015 Clausura: rebaixados: '' -> 'Coatepeque'
+  2016 Clausura: vice: 'Municipal' -> 'Comunicaciones'; p2: 'Municipal' -> 'Comunicaciones'; p3: 'Comunicaciones' -> 'Municipal'; rebaixados: '' -> 'USAC'
+  2017 Apertura: vice: 'Petapa' -> 'Municipal'; p2: 'Petapa' -> 'Municipal'; p3: 'Municipal' -> 'Cobán Imperial'
+  2017 Clausura: vice: 'Petapa' -> 'Guastatoya'; p2: 'Petapa' -> 'Guastatoya'; p3: 'Guastatoya' -> 'Petapa'; rebaixados: '' -> 'Carchá|Mictlán'
+  2018 Apertura: vice: 'Xelajú MC' -> 'Comunicaciones'; p2: 'Xelajú MC' -> 'Comunicaciones'; p3: 'Comunicaciones' -> 'Xelajú MC'
+  2018 Clausura: vice: 'Sanarate' -> 'Xelajú MC'; p2: 'Sanarate' -> 'Xelajú MC'; p3: 'Cobán Imperial' -> 'Sanarate'; rebaixados: '' -> 'Marquense|Suchitepéquez'
+  2019 Apertura: vice: 'Cobán Imperial' -> 'Antigua GFC'; p2: 'Cobán Imperial' -> 'Antigua GFC'
+  2019 Clausura: vice: 'Cobán Imperial' -> 'Malacateco'; p2: 'Cobán Imperial' -> 'Malacateco'; p3: 'Comunicaciones' -> 'Guastatoya'; rebaixados: '' -> 'Chiantla|Petapa'
+  2020 Apertura: p3: 'Comunicaciones' -> 'Xelajú MC'
+  2020 Clausura: rebaixados: '' -> 'Mixco|Siquinalá'
+  2021 Apertura: vice: 'Antigua GFC' -> 'Comunicaciones'; p2: 'Antigua GFC' -> 'Comunicaciones'; p3: 'Comunicaciones' -> 'Antigua GFC'; fora: 0 -> 1
+  2021 Clausura: rebaixados: '' -> 'Sacachispas|Sanarate'
+  2022 Clausura: rebaixados: '' -> 'Nueva Concepción|Sololá'
+  2023 Apertura: vice: 'Achuapa' -> 'Guastatoya'; p2: 'Achuapa' -> 'Guastatoya'; p3: 'Municipal' -> 'Zacapa'
+  2023 Clausura: vice: 'Comunicaciones' -> 'Antigua GFC'; p2: 'Comunicaciones' -> 'Antigua GFC'; p3: 'Municipal' -> 'Comunicaciones'; rebaixados: '' -> 'Iztapa|Santa Lucía Cotzumalguapa'
+  2024 Apertura: vice: 'Municipal' -> 'Cobán Imperial'; p2: 'Municipal' -> 'Cobán Imperial'; p3: 'Cobán Imperial' -> 'Xinabajul'
+  2024 Clausura: vice: 'Antigua GFC' -> 'Mixco'; p2: 'Antigua GFC' -> 'Mixco'; p3: 'Mixco' -> 'Antigua GFC'; rebaixados: '' -> 'Coatepeque'
+  2025 Apertura: p3: 'Mixco' -> 'Aurora de Guatemala'
+  2025 Clausura: p3: 'Comunicaciones' -> 'Cobán Imperial'; rebaixados: '' -> 'Xinabajul'
+  2026 Clausura: p3: 'Mixco' -> 'Comunicaciones'
+  -- varreduras no pacote atual (NOVO = não havia em 03/12):
+  jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-06-22 Municipal x Suchitepéquez   <== NOVO
+  jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-13 Guastatoya x Santa Lucía Cotzumalguapa
+  clube com 2+ jogos no mesmo dia: 8 casos em 3 edições: 2002 Clausura (4), 2005 Clausura (2), 2021 Clausura (2)
+  [03/12] clube com 2+ jogos no mesmo dia: 251 casos em 52 edições: 1996/97 (2), 1997/98 (6), 1998/99 (7), 1999 Apertura (6), 2000 Apertura (12), 2000 Clausura (7), 2001 Clausura (13), 2001 Reordenamiento (12), 2002 Apertura (7), 2002 Clausura (12), 2003 Apertura (7), 2003 Clausura (5), 2004 Apertura (6), 2004 Clausura (8), 2005 Apertura (8), 2005 Clausura (7), 2006 Apertura (4), 2006 Clausura (8), 2007 Apertura (7), 2007 Clausura (7), 2008 Apertura (8), 2008 Clausura (2), 2009 Apertura (7), 2009 Clausura (4), 2010 Clausura (5), 2012 Apertura (2), 2013 Apertura (2), 2013 Clausura (4), 2014 Apertura (3), 2014 Clausura (2), 2015 Apertura (2), 2015 Clausura (2), 2016 Apertura (2), 2016 Clausura (2), 2017 Apertura (2), 2017 Clausura (2), 2018 Apertura (4), 2018 Clausura (3), 2019 Apertura (2), 2019 Clausura (2), 2020 Apertura (12), 2021 Apertura (2), 2021 Clausura (4), 2022 Apertura (2), 2022 Clausura (2), 2023 Apertura (2), 2023 Clausura (2), 2024 Apertura (2), 2024 Clausura (2), 2025 Apertura (4), 2025 Clausura (2), 2026 Clausura (2)
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-05-31 Aurora de Guatemala x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 Apertura 1999-12-01 Aurora de Guatemala x Cobán Imperial
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 Apertura 1999-12-01 Antigua GFC x USAC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1999 Apertura 1999-12-10 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2000-12-17 Comunicaciones x Zacapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2000-12-17 Municipal x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2000-12-17 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-05-14 Comunicaciones x USAC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-05-14 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-05-14 Carchá x Santa Lucía Cotzumalguapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-05-14 Comunicaciones x Santa Lucía Cotzumalguapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-05-14 Cobán Imperial x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-05-14 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-04-28 Municipal x Santa Lucía Cotzumalguapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-04-28 Marquense x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-05-13 Antigua GFC x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Reordenamiento 2001-12-02 Jalapa x Marquense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Reordenamiento 2001-12-09 Cobán Imperial x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Reordenamiento 2001-12-09 Jalapa x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Reordenamiento 2001-12-09 Cobán Imperial x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-11-24 Marquense x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-11-24 Aurora de Guatemala x Cobán Imperial
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-12-05 Cobán Imperial x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-12-05 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Clausura 2002-05-26 Marquense x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Clausura 2002-05-26 Aurora de Guatemala x Zacapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Clausura 2002-06-09 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-11-30 Cobán Imperial x Jalapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-11-30 Teculután x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-12-11 Cobán Imperial x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-12-11 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-29 Marquense x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-29 Antigua GFC x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-29 Cobán Imperial x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-29 Cobán Imperial x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-11-28 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-11-28 Suchitepéquez x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-11-28 Heredia x Marquense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-11-28 Comunicaciones x Marquense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-11-28 Municipal x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-16 Comunicaciones x Jalapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-23 Aurora de Guatemala x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-23 Cobán Imperial x Jalapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-23 Cobán Imperial x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-12-04 Municipal x Suchitepéquez
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-12-04 Comunicaciones x Marquense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-12-04 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-05-22 Antigua GFC x Comunicaciones
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-05-22 Cobán Imperial x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-06-16 Suchitepéquez x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-06-16 Municipal x Suchitepéquez
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Apertura 2006-11-30 Jalapa x Marquense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Apertura 2006-12-10 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-05-28 Municipal x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-05-28 Marquense x Suchitepéquez
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-05-28 Marquense x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Apertura 2007-12-09 Jalapa x Suchitepéquez
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Clausura 2007-05-17 Municipal x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2007 Clausura 2007-05-17 Marquense x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-07 Comunicaciones x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-07 Municipal x Xinabajul
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-07 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Clausura 2008-05-18 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-10 Comunicaciones x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-10 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-31 Heredia x Jalapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-31 Municipal x Suchitepéquez
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Clausura 2009-05-31 Jalapa x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-29 Municipal x USAC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-29 Suchitepéquez x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-29 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2010 Clausura 2010-04-29 Municipal x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-12-09 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Apertura 2013-12-08 Comunicaciones x Heredia
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Clausura 2013-06-09 Comunicaciones x Marquense
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Clausura 2013-06-09 Heredia x Peñarol La Mesilla
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2013 Clausura 2013-06-09 Comunicaciones x Heredia
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Apertura 2014-12-14 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2014 Clausura 2014-05-11 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Apertura 2015-12-13 Antigua GFC x Guastatoya
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Clausura 2015-05-17 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-12-11 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Clausura 2016-05-22 Comunicaciones x Suchitepéquez
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Apertura 2017-12-10 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Clausura 2017-05-21 Guastatoya x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-11-29 Cobán Imperial x Malacateco
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Apertura 2018-12-09 Comunicaciones x Guastatoya
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Clausura 2018-05-20 Guastatoya x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Apertura 2019-12-22 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Clausura 2019-05-20 Antigua GFC x Malacateco
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2021-01-17 Guastatoya x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2021-01-17 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2021-01-17 Guastatoya x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-26 Comunicaciones x Malacateco
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-16 Comunicaciones x Santa Lucía Cotzumalguapa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Apertura 2022-12-11 Antigua GFC x Cobán Imperial
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Clausura 2022-05-22 Comunicaciones x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Apertura 2023-12-10 Comunicaciones x Guastatoya
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2023 Clausura 2023-05-21 Antigua GFC x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Apertura 2024-12-08 Cobán Imperial x Xelajú MC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2024 Clausura 2024-05-05 Mixco x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-12-18 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Clausura 2025-05-11 Antigua GFC x Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2026 Clausura 2026-05-10 Municipal x Xelajú MC
+  [sumiu desde 03/12] classificação com 'vice' em edição sem campeão: 2020 Clausura Municipal
+===== slv-1: edições 111 -> 111; clubes 71 -> 73
+  total jogos: 6026 -> 6026
+  total gols: 15505 -> 15505
+  total sem_data: 197 -> 186
+  total fora: 25 -> 25
+  total ncls: 1094 -> 1100
+  clube SUMIU: Ferrocarril
+  clube NOVO: CD Hércules
+  clube NOVO: Ferrocarril de Santa Ana
+  clube NOVO: Fuerte Aguilares
+  1938: classificação: saiu ['Ferrocarril'] entrou ['Ferrocarril de Santa Ana']
+  1942: classificação: saiu ['Ferrocarril'] entrou ['Ferrocarril de Santa Ana']
+  1943: vice: 'Ferrocarril' -> 'Ferrocarril de Santa Ana'; p2: 'Ferrocarril' -> 'Ferrocarril de Santa Ana'; classificação: saiu ['Ferrocarril'] entrou ['Ferrocarril de Santa Ana']
+  1948/49: classificação: saiu ['Ferrocarril'] entrou ['Ferrocarril de Santa Ana']
+  1950/51: classificação: saiu ['Ferrocarril'] entrou ['Ferrocarril de Santa Ana']
+  1974/75: rebaixados: 'Alianza de El Salvador|Luis Ángel Firpo|Municipal Limeño|Sonsonate FC' -> ''
+  1976/77: ncls: 8 -> 12; num_clubes: '8' -> '12'; rebaixados: '' -> 'Fuerte Aguilares'; classificação: saiu [] entrou ['Fuerte Aguilares', 'Juventud Olímpica', 'Luis Ángel Firpo', 'Universidad de El Salvador']
+  1987/88: vice: 'Luis Ángel Firpo' -> 'FAS'; p2: 'Luis Ángel Firpo' -> 'FAS'; p3: 'Acajutla' -> 'Luis Ángel Firpo'
+  1991/92: rebaixados: 'CD Metapán|Cojutepeque' -> ''
+  1996/97: p3: 'Águila' -> 'Atlético Marte'; sem_data: 11 -> 5
+  1997/98: p3: 'Águila' -> 'Alianza de El Salvador'
+  2000 Clausura: sem_data: 5 -> 9; rebaixados: '' -> 'Juventud Olímpica'
+  2001 Apertura: sem_data: 95 -> 90
+  2001 Clausura: p3: 'Municipal Limeño' -> 'Luis Ángel Firpo'; sem_data: 0 -> 1
+  2002 Clausura: sem_data: 46 -> 41; rebaixados: '' -> 'Atlético Marte'
+  2003 Apertura: p3: 'Luis Ángel Firpo' -> 'Alianza de El Salvador'
+  2003 Clausura: rebaixados: '' -> 'Dragón'
+  2004 Apertura: p3: 'San Salvador FC' -> 'Isidro Metapán'
+  2004 Clausura: rebaixados: '' -> 'Arcense'
+  2005 Clausura: p3: 'Municipal Limeño' -> 'Alianza de El Salvador'; rebaixados: '' -> 'Once Lobos'
+  2006 Apertura: p3: 'Águila' -> 'Alianza de El Salvador'; ncls: 9 -> 10; classificação: saiu [] entrou ['Independiente de San Vicente']
+  2006 Clausura: p3: 'Vista Hermosa' -> 'Isidro Metapán'; rebaixados: '' -> 'Atlético Balboa'
+  2007 Clausura: ncls: 9 -> 10; rebaixados: '' -> 'Independiente de San Vicente'; classificação: saiu [] entrou ['Independiente de San Vicente']
+  2008 Clausura: rebaixados: '' -> 'Once Municipal'
+  2009 Apertura: p3: 'Luis Ángel Firpo' -> 'Vista Hermosa'
+  2009 Clausura: rebaixados: '' -> 'Juventud Independiente'
+  2010 Clausura: rebaixados: '' -> 'Nejapa FC'
+  2013 Apertura: p3: 'Atlético Marte' -> 'Alianza de El Salvador'
+  2013 Clausura: p3: 'Alianza de El Salvador' -> 'Juventud Independiente'; rebaixados: '' -> 'Once Municipal'
+  2014 Clausura: p3: 'FAS' -> 'Santa Tecla FC'; rebaixados: '' -> 'Luis Ángel Firpo'
+  2015 Apertura: p3: 'Isidro Metapán' -> 'Águila'
+  2015 Clausura: p3: 'Juventud Independiente' -> 'Alianza de El Salvador'
+  2016 Apertura: p3: 'CD Sonsonate' -> 'Águila'
+  2016 Clausura: rebaixados: '' -> 'Atlético Marte'
+  2017 Clausura: rebaixados: '' -> 'Universidad de El Salvador'
+  2018 Clausura: p3: 'FAS' -> 'Águila'
+  2019 Apertura: p3: 'Municipal Limeño' -> 'CD Sonsonate'
+  2019 Clausura: rebaixados: '' -> 'Luis Ángel Firpo'
+  2020 Clausura: campeao: 'Once Deportivo de El Salvador' -> ''; vice: 'El Vencedor' -> ''
+  2021 Apertura: p3: 'FAS' -> 'Once Deportivo de El Salvador'
+  2021 Clausura: p3: 'Isidro Metapán' -> 'Luis Ángel Firpo'; rebaixados: '' -> 'CD Sonsonate'
+  2022 Apertura: p3: 'Alianza de El Salvador' -> 'Águila'
+  2022 Clausura: p3: 'Chalatenango' -> 'Platense de Zacatecoluca'; rebaixados: '' -> 'Municipal Limeño'
+  2023 Apertura: p3: 'FAS' -> 'Alianza de El Salvador'
+  2023 Clausura: rebaixados: '' -> 'Chalatenango'
+  2024 Apertura: p3: 'Águila' -> 'Cacahuatique'
+  2024 Clausura: p3: 'Luis Ángel Firpo' -> 'Isidro Metapán'; rebaixados: '' -> 'Santa Tecla FC'
+  2025 Apertura: p3: 'FAS' -> 'Águila'; classificação: saiu ['Hércules de El Salvador'] entrou ['CD Hércules']
+  2025 Clausura: p3: 'Águila' -> 'Fuerte San Francisco'
+  2026 Clausura: classificação: saiu ['Hércules de El Salvador'] entrou ['CD Hércules']
+  -- varreduras no pacote atual (NOVO = não havia em 03/12):
+  jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2000-09-07 Atlético Marte x Águila
+  jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-10-17 Alianza de El Salvador x Águila
+  clube com 2+ jogos no mesmo dia: 10 casos em 4 edições: 1996/97 (2), 1998/99 (4), 2000 Apertura (2), 2009 Apertura (2)
+  [03/12] clube com 2+ jogos no mesmo dia: 208 casos em 49 edições: 1996/97 (14), 1997/98 (2), 1998/99 (8), 1999 Apertura (1), 2000 Apertura (5), 2000 Clausura (4), 2001 Clausura (3), 2002 Apertura (5), 2003 Apertura (6), 2003 Clausura (4), 2004 Apertura (5), 2004 Clausura (4), 2005 Apertura (4), 2005 Clausura (4), 2006 Apertura (3), 2006 Clausura (4), 2007 Apertura (3), 2007 Clausura (5), 2008 Apertura (3), 2008 Clausura (5), 2009 Apertura (7), 2009 Clausura (5), 2010 Clausura (2), 2012 Apertura (5), 2013 Apertura (2), 2013 Clausura (2), 2014 Apertura (5), 2014 Clausura (1), 2015 Apertura (3), 2015 Clausura (1), 2016 Apertura (4), 2016 Clausura (9), 2017 Apertura (5), 2017 Clausura (11), 2018 Apertura (1), 2018 Clausura (4), 2019 Apertura (3), 2019 Clausura (3), 2020 Apertura (3), 2021 Apertura (5), 2021 Clausura (9), 2022 Apertura (7), 2022 Clausura (3), 2023 Apertura (4), 2024 Apertura (1), 2024 Clausura (1), 2025 Apertura (8), 2025 Clausura (1), 2026 Clausura (1)
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-07-02 Atlético Marte x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1996/97 1997-07-02 Alianza de El Salvador x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998/99 1999-05-08 FAS x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 1998/99 1999-05-08 Atlético Marte x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2000-12-17 Atlético Balboa x Municipal Limeño
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-06-03 Luis Ángel Firpo x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2000 Clausura 2000-06-03 ADET x FAS
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-05-17 Luis Ángel Firpo x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2001 Clausura 2001-05-17 FAS x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-12-01 FAS x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2002 Apertura 2002-12-01 Municipal Limeño x San Salvador FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Apertura 2003-11-30 Alianza de El Salvador x San Salvador FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-25 FAS x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2003 Clausura 2003-05-25 Alianza de El Salvador x San Salvador FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Apertura 2004-12-09 FAS x Isidro Metapán
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-16 FAS x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2004 Clausura 2004-05-16 Alianza de El Salvador x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-11-27 Luis Ángel Firpo x Vista Hermosa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Apertura 2005-11-27 Isidro Metapán x Once Municipal
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-06-05 Luis Ángel Firpo x Municipal Limeño
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-06-05 Alianza de El Salvador x FAS
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Apertura 2006-11-26 Alianza de El Salvador x Luis Ángel Firpo
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-04-30 Isidro Metapán x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2006 Clausura 2006-04-30 FAS x Vista Hermosa
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2008 Apertura 2008-12-07 Chalatenango x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-12-06 Luis Ángel Firpo x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2012 Apertura 2012-11-25 Isidro Metapán x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2015 Apertura 2015-12-10 Alianza de El Salvador x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-12-04 Alianza de El Salvador x CD Sonsonate
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2016 Apertura 2016-12-04 Santa Tecla FC x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Apertura 2017-11-30 FAS x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Apertura 2017-12-07 Alianza de El Salvador x FAS
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2017 Clausura 2017-05-11 Alianza de El Salvador x Isidro Metapán
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Clausura 2018-05-06 Alianza de El Salvador x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2018 Clausura 2018-05-06 Audaz x Santa Tecla FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2019 Apertura 2019-12-12 FAS x Santa Tecla FC
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2020 Apertura 2021-01-21 Jocoro x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-02 Chalatenango x FAS
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2021 Apertura 2021-12-09 Chalatenango x Platense de Zacatecoluca
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2022 Apertura 2022-10-27 Isidro Metapán x Jocoro
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-11-16 Luis Ángel Firpo x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-11-16 Cacahuatique x FAS
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-11-16 Alianza de El Salvador x Municipal Limeño
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-11-16 Luis Ángel Firpo x Platense de Zacatecoluca
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-11-16 Isidro Metapán x Águila
+  [sumiu desde 03/12] jogo repetido (mesmo dia, mesmos clubes): 2025 Apertura 2025-11-16 Alianza de El Salvador x Cacahuatique
+  [sumiu desde 03/12] classificação com 'vice' em edição sem campeão: 2023 Clausura Alianza de El Salvador

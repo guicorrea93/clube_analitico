@@ -1,0 +1,85 @@
+######## egy-1: edições 73 -> 73; jogos 11574 -> 11574; clubes 74 -> 74
+  1948/49: art: 1 -> 2
+  1975/76: cla: 23 -> 24; num_clubes: '23' -> '24'
+  1976/77: art: 1 -> 2
+  1977/78: pts_fora_ordem: 1 -> 0
+  1993/94: art: 1 -> 2; pts_fora_ordem: 1 -> 0
+  1994/95: art: 1 -> 2
+  1998/99: sem_data: 1 -> 0
+  1999/00: fora_janela: 56 -> 0
+  2001/02: fora_janela: 119 -> 0
+  2002/03: fora_janela: 128 -> 0
+  2005/06: fora_janela: 105 -> 0
+  2007/08: fora_janela: 1 -> 0
+  2008/09: fora_janela: 170 -> 0; art: 1 -> 2
+  2010/11: gols: 569 -> 571; art: 1 -> 2
+  2013/14: fora_janela: 117 -> 0
+  2014/15: fora_janela: 279 -> 0
+  2015/16: fora_janela: 261 -> 0
+  2016/17: fora_janela: 244 -> 0
+  2017/18: fora_janela: 244 -> 0
+  2018/19: fora_janela: 219 -> 0
+  2019/20: fora_janela: 265 -> 0
+  2020/21: fora_janela: 279 -> 0
+  2023/24: fora_janela: 252 -> 0
+  2024/25: fora_janela: 180 -> 0
+  edições com mudança, por campo: {'art': 6, 'cla': 1, 'num_clubes': 1, 'pts_fora_ordem': 2, 'sem_data': 1, 'fora_janela': 16, 'gols': 1}
+  clubes sumidos: []
+  clubes novos: []
+  classificações com ordem/clubes diferentes: 3
+    1975/76: 23 -> 24 linhas; 1ºs antes ['Al-Ahly', 'Ghazl El-Mahalla', 'Zamalek', 'Ismaily'] / agora ['Al-Ahly', 'Ghazl El-Mahalla', 'Zamalek', 'Ismaily']; sumiram []; entraram ['Factory 36']
+    1977/78: 14 -> 14 linhas; 1ºs antes ['Zamalek', 'Al-Ahly', 'Olympic Club', 'Ghazl El-Mahalla'] / agora ['Zamalek', 'Al-Ahly', 'Olympic Club', 'Ghazl El-Mahalla']; sumiram []; entraram []
+    1993/94: 14 -> 14 linhas; 1ºs antes ['Al-Ahly', 'Ismaily', 'Zamalek', 'Al-Ittihad de Alexandria'] / agora ['Al-Ahly', 'Ismaily', 'Zamalek', 'Al-Ittihad de Alexandria']; sumiram []; entraram []
+  pares com nº de jogos diferente: 4; com mando trocado: 0; com placar diferente: 5; com data diferente: 1951
+    placar/mando 2010/11 ['Al-Ittihad de Alexandria', 'Al-Masry']: [('Al-Ittihad de Alexandria', '2', '1', ''), ('Al-Masry', '2', '2', '')] -> [('Al-Ittihad de Alexandria', '3', '1', ''), ('Al-Masry', '2', '2', '')]
+    placar/mando 2010/11 ['Al-Ittihad de Alexandria', 'Wadi Degla']: [('Al-Ittihad de Alexandria', '1', '2', ''), ('Wadi Degla', '1', '0', '')] -> [('Al-Ittihad de Alexandria', '0', '2', ''), ('Wadi Degla', '1', '0', '')]
+    nº jogos do par 2010/11 ['Al-Mokawloon Al-Arab', 'El-Entag El-Harby']: 1 -> 2
+    placar/mando 2010/11 ['Al-Mokawloon Al-Arab', 'El-Gaish']: [('Al-Mokawloon Al-Arab', '0', '0', ''), ('El-Gaish', '2', '0', '')] -> [('Al-Mokawloon Al-Arab', '0', '0', ''), ('El-Gaish', '2', '1', '')]
+    nº jogos do par 2010/11 ['Al-Mokawloon Al-Arab', 'Wadi Degla']: 3 -> 2
+    placar/mando 2010/11 ['ENPPI', 'Smouha']: [('ENPPI', '1', '0', ''), ('Smouha', '0', '0', '')] -> [('ENPPI', '1', '1', ''), ('Smouha', '0', '0', '')]
+    nº jogos do par 2010/11 ['El-Entag El-Harby', 'Misr Lel Makkasa']: 3 -> 2
+    placar/mando 2010/11 ['Haras El-Hodoud', 'Wadi Degla']: [('Haras El-Hodoud', '5', '0', ''), ('Wadi Degla', '0', '1', '')] -> [('Haras El-Hodoud', '1', '0', ''), ('Wadi Degla', '0', '5', '')]
+    nº jogos do par 2010/11 ['Misr Lel Makkasa', 'Wadi Degla']: 1 -> 2
+  pares com data que existia e sumiu: 0
+  -- varreduras no pacote atual (egy-1)
+    2 jogos no mesmo dia: 1992-04-26 Damanhour: Damanhour 0-0 El-Merreikh de Port Said (Fase única  r10; ) | Damanhour 1-0 Tersana (Fase única  r11; )
+    2 jogos no mesmo dia: 1996-08-30 Al-Ahly: Aluminium 2-3 Al-Ahly (Fase única  r2; ) | Al-Ahly 0-0 Ismaily (Fase única  r3; )
+    2 jogos no mesmo dia: 1996-08-30 Aluminium: Aluminium 2-3 Al-Ahly (Fase única  r2; ) | Al-Masry 2-2 Aluminium (Fase única  r3; )
+    2 jogos no mesmo dia: 1998-06-09 Baladiyat El-Mahalla: Baladiyat El-Mahalla 2-1 Suez (Primeira fase  r20; ) | Baladiyat El-Mahalla 2-1 Ghazl El-Suez (Desempate do rebaixamento  r20; )
+    2 jogos no mesmo dia: 1998-06-09 Ghazl El-Suez: Ghazl El-Suez 2-1 Ghazl El-Mahalla (Primeira fase  r20; ) | Baladiyat El-Mahalla 2-1 Ghazl El-Suez (Desempate do rebaixamento  r20; )
+    2 jogos no mesmo dia: 2003-05-23 Aswan: Aswan 4-2 Goldy (Primeira fase  r26; ) | Sohag 0-1 Aswan (Desempate do rebaixamento  r26; ) | Aswan 3-0 Sohag (Desempate do rebaixamento  r26; )
+    2 jogos no mesmo dia: 2003-05-23 Sohag: Sohag 0-1 Aswan (Desempate do rebaixamento  r26; ) | Aswan 3-0 Sohag (Desempate do rebaixamento  r26; )
+    2 jogos no mesmo dia: 2019-09-21 ENPPI: Pyramids 4-0 ENPPI (Fase única  r1; ) | ENPPI 1-0 Ismaily (Fase única  r28; )
+    2 jogos no mesmo dia: 2019-09-21 El-Gaish: El-Gaish 0-1 Al-Mokawloon Al-Arab (Fase única  r1; ) | El-Gaish 1-0 Wadi Degla (Fase única  r28; )
+    2 jogos no mesmo dia: 2019-09-21 Ismaily: El-Gouna 0-1 Ismaily (Fase única  r1; ) | ENPPI 1-0 Ismaily (Fase única  r28; )
+    2 jogos no mesmo dia: 2019-09-21 Pyramids: Pyramids 4-0 ENPPI (Fase única  r1; ) | Pyramids 1-0 Haras El-Hodoud (Fase única  r28; )
+    2 jogos no mesmo dia: 2019-09-22 Tanta: Wadi Degla 0-1 Tanta (Fase única  r1; ) | Zamalek 3-1 Tanta (Fase única  r29; )
+    2 jogos no mesmo dia: 2019-09-23 Al-Ahly: Smouha 0-1 Al-Ahly (Fase única  r1; ) | ZED 0-3 Al-Ahly (Fase única  r29; )
+    2 jogos no mesmo dia: 2019-09-28 Aswan: ZED 0-0 Aswan (Fase única  r2; ) | Aswan 0-1 Al-Masry (Fase única  r30; )
+    2 jogos no mesmo dia: 2019-09-28 Smouha: Al-Mokawloon Al-Arab 2-2 Smouha (Fase única  r2; ) | Smouha 2-0 Haras El-Hodoud (Fase única  r30; )
+    2 jogos no mesmo dia: 2019-10-01 El-Gouna: Al-Ittihad de Alexandria 1-0 El-Gouna (Fase única  r2; ) | El-Gouna 2-0 Tanta (Fase única  r31; )
+    2 jogos no mesmo dia: 2019-10-02 El-Entag El-Harby: Al-Ahly 4-0 El-Entag El-Harby (Fase única  r2; ) | Haras El-Hodoud 1-3 El-Entag El-Harby (Fase única  r31; )
+    2 jogos no mesmo dia: 2019-10-02 Ismaily: Ismaily 1-3 Al-Masry (Fase única  r2; ) | Ismaily 1-1 Smouha (Fase única  r31; )
+    2 jogos no mesmo dia: 2019-10-03 Misr Lel Makkasa: Misr Lel Makkasa 0-1 Zamalek (Fase única  r2; ) | Misr Lel Makkasa 2-3 Pyramids (Fase única  r31; )
+    2 jogos no mesmo dia: 2019-10-03 Pyramids: Tanta 1-2 Pyramids (Fase única  r2; ) | Misr Lel Makkasa 2-3 Pyramids (Fase única  r31; )
+    2 jogos no mesmo dia: 2019-10-05 Al-Masry: Al-Masry 0-1 Al-Ittihad de Alexandria (Fase única  r3; ) | El-Gouna 0-2 Al-Masry (Fase única  r32; )
+    2 jogos no mesmo dia: 2019-10-17 El-Entag El-Harby: ENPPI 0-1 El-Entag El-Harby (Fase única  r4; ) | Al-Ittihad de Alexandria 1-2 El-Entag El-Harby (Fase única  r33; )
+    2 jogos no mesmo dia: 2019-10-18 Tanta: Tanta 0-0 El-Gaish (Fase única  r4; ) | Tanta 1-2 Al-Masry (Fase única  r33; )
+    2 jogos no mesmo dia: 2024-05-11 Al-Ittihad de Alexandria: Al-Mokawloon Al-Arab 0-1 Al-Ittihad de Alexandria (Fase única  r22; ) | Al-Ittihad de Alexandria 0-2 Smouha (Fase única  r23; )
+    total clube com 2 jogos no mesmo dia: 24
+    total data fora da janela: 0
+    pontos fora de ordem: 1957/58 1º Al-Ahly 21 < 2º Zamalek 26 (RSSSF (egy58, linha 25))
+    pontos fora de ordem: 1962/63 6º Olympic Club 26 < 7º Al-Ittihad de Alexandria 33 (RSSSF (egy63, linha 48))
+    pontos fora de ordem: 1962/63 14º Suez 17 < 15º Bahareya 21 (RSSSF (egy63, linha 17))
+    pontos fora de ordem: 1962/63 16º Damanhour 15 < 17º Port Fouad 19 (RSSSF (egy63, linha 17))
+    pontos fora de ordem: 1962/63 18º Beni Suef 12 < 19º Maleyat Kafr El-Zayat 18 (RSSSF (egy63, linha 17))
+    pontos fora de ordem: 1962/63 22º Suez Petrol 10 < 23º El-Mansoura 11 (RSSSF (egy63, linha 48))
+    pontos fora de ordem: 1963/64 4º Al-Ittihad de Alexandria 29 < 5º Olympic Club 31 (RSSSF (egy64, linha 17))
+    pontos fora de ordem: 1963/64 6º El-Qanah 28 < 7º Al-Masry 30 (RSSSF (egy64, linha 17))
+    pontos fora de ordem: 1963/64 8º El-Sekka El-Hadid 28 < 9º Al-Ahly 29 (RSSSF (egy64, linha 17))
+    pontos fora de ordem: 1963/64 12º Suez 23 < 13º Ghazl El-Mahalla 25 (RSSSF (egy64, linha 47))
+    pontos fora de ordem: 2012/13 10º Haras El-Hodoud 17 < 11º El-Dakhleya 19 (RSSSF (egy2013, linha 241))
+    pontos fora de ordem: 2012/13 12º El-Gouna 14 < 13º Petrojet 17 (RSSSF (egy2013, linha 241))
+    pontos fora de ordem: 2013/14 6º Al-Ittihad de Alexandria 31 < 7º Ismaily 32 (RSSSF (egy2014, linha 282))
+    pontos fora de ordem: 2013/14 18º Al-Raja 21 < 19º El-Qanah 22 (RSSSF (egy2014, linha 282))
+    pontos fora de ordem: 2024/25 9º Haras El-Hodoud 24 < 10º ZED 32 (RSSSF (egy2025, linha 533))

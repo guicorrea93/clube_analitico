@@ -1,0 +1,11 @@
+bra-sp-1 travas 0 [] | avisos [] sem cidade 0
+bra-sp-2 travas 0 [] | avisos [] sem cidade 1
+bra-serie-c travas 0 [] | avisos [] sem cidade 0
+bra-copa-do-brasil travas 0 [] | avisos [] sem cidade 0
+bra-rj-1 travas 0 [] | avisos ['3 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 3
+bra-rs-1 travas 0 [] | avisos ['2 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 23
+bra-pr-1 travas 0 [] | avisos ['3 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 17
+bra-pe-1 travas 0 [] | avisos ['1 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 19
+bra-ce-1 travas 0 [] | avisos ['3 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 10
+bra-go-1 travas 0 [] | avisos ['1 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 4
+bra-pa-1 travas 0 [] | avisos ['5 confrontos com dois jogos no mesmo dia e placares diferentes (data a conferir)'] sem cidade 14
