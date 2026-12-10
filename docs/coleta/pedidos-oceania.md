@@ -402,3 +402,23 @@ Pesquisa a fundo de 09/12 (2 agentes web); o Guilherme aprovou as recomendaçõe
 - **Próximo passo combinado:** as datas das ligas regionais de 2022-2024 pelo soccerassociation.com (uns 950 jogos).
 
 **Para o agente 1:** recarregar nzl-1 e png-1; o clube "Admiralty Palaiau" some (os jogos passam ao "Admiralty Island").
+
+## Datas das ligas regionais da Nova Zelândia (2022-2025) pelo soccerassociation.com — 10/12/2026
+
+- **Datas:** 937 jogos regionais ganharam data (2022 a 2024 estavam todos sem data). Ficam 2 sem data, em 2023: Auckland City 0-0
+  Eastern Suburbs e Birkenhead United 5-0 Takapuna, porque o soccerassociation põe os dois jogos de cada par na casa do outro
+  clube (mando trocado entre as fontes). Quando ele e o ogol diferem em um dia, vale ele (na fase nacional de 2025 ele bate
+  com a RSSSF): 7 datas de 2025 mudaram.
+- **Placares (a tabela da RSSSF decide):** 4 trocados pelo do soccerassociation, porque fecham a tabela: 2023 Petone 4-0
+  Wellington Olympic (era 0-0), Stop Out 3-2 Wellington Olympic (era 3-3), Wellington Olympic 8-3 Western Suburbs (era 0-2);
+  2024 FC Twenty 11 1-4 Ferrymead Bays (era 1-5). Ficam os da Wikipédia, que fecham, com o do soccerassociation na observação:
+  2023 Manukau United 3-4 West Coast Rangers e Nomads United 1-3 Cashmere Technical; 2024 Nelson Suburbs 1-6 Cashmere Technical.
+- **Jogos (2025):** entram Petone 2-1 Wellington Phoenix Reserves (26/07; o que faltava na Central League, que agora tem os 90)
+  e Wanaka 0-5 Nelson Suburbs (13/09); sai o Dunedin City Royals 0-4 Coastal Spirit repetido do ogol (21/06; o jogo foi em 26/07).
+  nzl-1: 7.481 jogos.
+- **Tabelas:** 2022, 2023 e 2025 Central fecham com a RSSSF; ficam 2024 Central (Phoenix Reserves x Waterside Karori, 2 gols de
+  cada lado, as duas fontes iguais) e 2025 Southern (um gol do Wanaka).
+- Varreduras da revisão na nzl-1: nenhum alerta novo (os 9 de 1999-2000 de antes).
+
+**Para o agente 1:** recarregar nzl-1; fonte nova nas partidas: "soccerassociation.com" (2 jogos) e "... + soccerassociation.com
+(data)".

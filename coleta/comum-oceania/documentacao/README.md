@@ -6,11 +6,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7480 | 2888 | 0 | 99 | 45 / 10 | não | cb624823 | 4 | [nzl-1](nzl-1.md) |
+| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2888 | 0 | 99 | 46 / 9 | não | 94abeb92 | 4 | [nzl-1](nzl-1.md) |
 | Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 113 | 0 | 35 | 23 / 0 | não | cb624823 | 1 | [tah-1](tah-1.md) |
 | Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | não | cb624823 | 2 | [ncl-1](ncl-1.md) |
 | Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 194 | 0 | 17 | 20 / 1 | não | cb624823 | 1 | [fij-1](fij-1.md) |
-| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | não | cb624823 | 3 | [png-1](png-1.md) |
+| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | não | 94abeb92 | 3 | [png-1](png-1.md) |
 | Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | não | cb624823 | 0 | [sol-1](sol-1.md) |
 | Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | cb624823 | 0 | [van-1](van-1.md) |
 | Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | não | cb624823 | 0 | [cok-1](cok-1.md) |
@@ -20,10 +20,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 - **nzl-1:** Fase nacional de 1994 sem jogos (28): a RSSSF e a Wikipédia só têm a tabela.
 - **nzl-1:** Autores dos gols só de 1993-2007/08 (parte); de 2008/09 em diante só a página de cada jogo do ogol tem (não baixada).
-- **nzl-1:** Ligas regionais de 2023-2025 com divergências entre as fontes (Wikipédia, ogol e RSSSF): explicadas na conferência; a Central League 2025 tem 89 dos 90 jogos.
+- **nzl-1:** Ligas regionais de 2022-2025: as tabelas da RSSSF fecham com os jogos, salvo 2024 (Phoenix Reserves x Waterside Karori, 2 gols de cada lado) e 2025 (um gol do Wanaka): explicadas na conferência.
 - **nzl-1:** Artilheiros: não coletados (a RSSSF lista só em algumas temporadas; a Wikipédia tem nas temporadas recentes).
-- **nzl-1:** Datas: sem data em 1970-1995 (matrizes) e nas ligas regionais de 2022-2024 (matriz da Wikipédia; o soccerassociation.com tem as datas, já baixadas: falta ligar, passo combinado com o Guilherme em 10/12); o mata-mata de 1994 (semifinais, final preliminar e final), uma semifinal de 1997/98 e 2 jogos de 1999 (a RSSSF dá só "[May ?]" e "[Aug ?]") sem data (nenhuma fonte achada; o Papers Past, com o The Press até 1995, só à mão).
-- **nzl-1:** Datas das ligas regionais de 2025: do ogol quando o jogo é único lá, senão do soccerassociation.com (30 jogos); os dois batem em 313 jogos e diferem em um dia em 9 (a conferir no passo de 2022-2024).
+- **nzl-1:** Datas: sem data em 1970-1995 (matrizes); 2 jogos regionais de 2023 (Auckland City x Eastern Suburbs, Birkenhead x Takapuna: o soccerassociation.com põe os dois jogos do par na casa do outro clube); o mata-mata de 1994 (semifinais, final preliminar e final), uma semifinal de 1997/98 e 2 jogos de 1999 (a RSSSF dá só "[May ?]" e "[Aug ?]") sem data (nenhuma fonte achada; o Papers Past, com o The Press até 1995, só à mão).
+- **nzl-1:** Datas das ligas regionais de 2022-2025: do soccerassociation.com (jogo único com o mesmo mando e placar, ou só com o mesmo mando, e então o placar dele vai na observação), senão do ogol; quando diferem em um dia, vale o soccerassociation (na fase nacional de 2025 ele bate com a RSSSF e o ogol não).
 - **nzl-1:** Fase nacional de 1994: o ultimatenzsoccer tem os 28 placares numa matriz sem mando de campo e sem data (só Central 1-8 Napier, 24/07/1994): ficam de fora.
 - **tah-1:** 1948-1967 e 1972-1998 só com o campeão (e o vice em 8 anos): nenhuma fonte aberta tem jogos ou tabelas.
 - **tah-1:** 1956, 1957 e 1961: a Wikipédia dá outro campeão (copia uma versão antiga da RSSSF); vale a RSSSF (decisão do Guilherme, 24/11/2026). Uma fonte da época (Journal de Tahiti) resolveria.

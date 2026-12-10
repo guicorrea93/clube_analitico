@@ -299,6 +299,8 @@ def _ogol_regional(e: Edicao, tabelas: list[T]) -> list[J]:
              >= {"Norte", "Centro"} or {grupo_de.get(clube(x["mandante"], e.ano_inicio)), grupo_de.get(clube(x["visitante"], e.ano_inicio))}
              >= {"Sul"} and len({grupo_de.get(clube(x["mandante"], e.ano_inicio)), grupo_de.get(clube(x["visitante"], e.ano_inicio))}) == 2]
     corte = min(inter) if inter else "9999"
+    from explicacoes import JOGOS_SA
+    sa, _ = _sa(e, corte)
     out = []
     for (temporada, reg) in WIKI_FORA:
         if temporada != e.temporada:
@@ -308,9 +310,38 @@ def _ogol_regional(e: Edicao, tabelas: list[T]) -> list[J]:
             if x["gols_mandante"] is None or x["rodada"] is None or x["data"] >= corte:
                 continue
             if clube(x["mandante"], e.ano_inicio) in clubes and clube(x["visitante"], e.ano_inicio) in clubes:
-                out.append(J("ogol", int(x["id"]), "Fase regional", reg, x["mandante"], x["visitante"], x["gols_mandante"],
-                             x["gols_visitante"], rodada=x["rodada"], data=x["data"], origem="ogol"))
+                j = J("ogol", int(x["id"]), "Fase regional", reg, x["mandante"], x["visitante"], x["gols_mandante"],
+                      x["gols_visitante"], rodada=x["rodada"], data=x["data"], origem="ogol")
+                # a data do soccerassociation vale sobre a do ogol, que às vezes está um dia antes (na fase nacional, a do
+                # soccerassociation bate com a da RSSSF)
+                d = sa.get((clube(j.mandante, e.ano_inicio), clube(j.visitante, e.ano_inicio), j.gm, j.gv), [])
+                if len(d) == 1 and d[0] != j.data:
+                    j.data, j.data_sa = d[0], True
+                out.append(j)
+        # jogos que o ogol não tem (explicacoes.JOGOS_SA)
+        for k, (g, m, v, gm, gv, data, motivo) in enumerate(JOGOS_SA.get(e.temporada, [])):
+            if g == reg:
+                out.append(J("soccerassociation", k, "Fase regional", reg, m, v, gm, gv, data=data, origem="soccerassociation",
+                             correcao=motivo))
     return out
+
+
+def _sa(e: Edicao, corte: str) -> tuple[dict[tuple, list[str]], dict[tuple, list[dict]]]:
+    """Jogos do soccerassociation.com (baixar_soccerassociation.py) antes da fase nacional (data < corte): por (mandante,
+    visitante, gols) -> datas, e por (mandante, visitante) -> jogos."""
+    import json
+    from clubes_nzl import clube
+    arq = PASTA_DADOS / "soccerassociation" / f"{e.temporada}.json"
+    por_placar: dict[tuple, list[str]] = {}
+    por_par: dict[tuple, list[dict]] = {}
+    if e.temporada not in SA_TEMPORADAS or not arq.exists():
+        return por_placar, por_par
+    for x in json.loads(arq.read_text(encoding="utf-8")):
+        if x["data"] < corte:
+            m, v = clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio)
+            por_placar.setdefault((m, v, x["gols_mandante"], x["gols_visitante"]), []).append(x["data"])
+            por_par.setdefault((m, v), []).append(x)
+    return por_placar, por_par
 
 
 _REGIAO_WIKI = {"Northern": "Norte", "Central": "Centro", "Southern": "Sul"}
@@ -333,21 +364,22 @@ def _wiki_regional(e: Edicao) -> list[J]:
               for jg in b["jogos"] for n in jg[:2]}   # só as ligas regionais (o bloco "Results table" é a fase nacional)
     arq = PASTA_DADOS / "ogol" / f"{e.temporada.replace('/', '-')}.json"
     todos = [x for x in (json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []) if x["gols_mandante"] is not None]
-    inter = [x["data"] for x in todos if (rs := {regiao.get(clube(x["mandante"], e.ano_inicio)),
-                                                 regiao.get(clube(x["visitante"], e.ano_inicio))}) and None not in rs and len(rs) == 2]
-    corte = min(inter) if inter else "9999"
-    ogol: dict[tuple, list[str]] = {}
-    for x in todos:
-        if x["data"] < corte:
-            k = (clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio), x["gols_mandante"], x["gols_visitante"])
-            ogol.setdefault(k, []).append(x["data"])
-    # quando o ogol não resolve: a data do soccerassociation.com (baixar_soccerassociation.py), também só para jogo único
-    sa: dict[tuple, list[str]] = {}
+    # a data do soccerassociation.com (baixar_soccerassociation.py) vem antes da do ogol, também só para jogo único
     arq_sa = PASTA_DADOS / "soccerassociation" / f"{e.temporada}.json"
-    if e.temporada in SA_TEMPORADAS and arq_sa.exists():
-        for x in json.loads(arq_sa.read_text(encoding="utf-8")):
-            k = (clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio), x["gols_mandante"], x["gols_visitante"])
-            sa.setdefault(k, []).append(x["data"])
+    todos_sa = json.loads(arq_sa.read_text(encoding="utf-8")) if e.temporada in SA_TEMPORADAS and arq_sa.exists() else []
+    inter = [x["data"] for x in todos + todos_sa if (rs := {regiao.get(clube(x["mandante"], e.ano_inicio)),
+             regiao.get(clube(x["visitante"], e.ano_inicio))}) and None not in rs and len(rs) == 2]
+    corte = min(inter) if inter else "9999"
+
+    def por_chave(js: list[dict]) -> dict[tuple, list[str]]:
+        out: dict[tuple, list[str]] = {}
+        for x in js:
+            if x["data"] < corte:
+                k = (clube(x["mandante"], e.ano_inicio), clube(x["visitante"], e.ano_inicio), x["gols_mandante"], x["gols_visitante"])
+                out.setdefault(k, []).append(x["data"])
+        return out
+    ogol = por_chave(todos)
+    sa, sa_par = _sa(e, corte)
     out = []
     for b in blocos:
         reg = next((v for k, v in _REGIAO_WIKI.items() if b["secao"].startswith(k)), None)
@@ -355,17 +387,25 @@ def _wiki_regional(e: Edicao) -> list[J]:
             continue
         for k, (a, c, gm, gv, cel) in enumerate(b["jogos"]):
             chave = (clube(a, e.ano_inicio), clube(c, e.ano_inicio), gm, gv)
-            datas = ogol.get(chave, [])
-            data = datas[0] if len(datas) == 1 else None
-            if data is None and len(sa.get(chave, [])) == 1:
-                data = sa[chave][0]
-            out.append(J("wikipedia", k, "Fase regional", reg, a, c, gm, gv, data=data,
-                         nota=cel if re.search(r"[a-zA-Z]", cel) else "", origem="wikipedia"))
+            nota = cel if re.search(r"[a-zA-Z]", cel) else ""
+            data, de_sa = None, False
+            if len(sa.get(chave, [])) == 1:
+                data, de_sa = sa[chave][0], True
+            elif len(ogol.get(chave, [])) == 1:
+                data = ogol[chave][0]
+            elif len(par := sa_par.get(chave[:2], [])) == 1:
+                # o mesmo jogo (mando e rodada únicos na liga regional) com outro placar: a data vale; o placar fica o da
+                # Wikipédia, que fecha com a tabela da RSSSF (os casos em que é o do soccerassociation que fecha estão no CORRIGE)
+                data, de_sa = par[0]["data"], True
+                nota = "; ".join(x for x in (nota, f"o soccerassociation.com dá {par[0]['gols_mandante']}-{par[0]['gols_visitante']}") if x)
+            j = J("wikipedia", k, "Fase regional", reg, a, c, gm, gv, data=data, nota=nota, origem="wikipedia")
+            j.data_sa = de_sa
+            out.append(j)
     return out
 
 
-# temporadas em que a data do soccerassociation.com completa a do ogol (Guilherme, 10/12/2026: 2025 agora; 2022-2024 depois)
-SA_TEMPORADAS = {"2025"}
+# temporadas em que a data do soccerassociation.com completa a do ogol (Guilherme, 10/12/2026)
+SA_TEMPORADAS = {"2022", "2023", "2024", "2025"}
 
 
 # ------------------------------------------------------------------------------------------------ campeões

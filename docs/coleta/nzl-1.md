@@ -4,7 +4,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 
 ## Resumo
 
-- 55 edições (1970-2025), 7480 jogos, 26352 gols, 2888 com autor.
+- 55 edições (1970-2025), 7481 jogos, 26367 gols, 2888 com autor.
 - Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2025) entram como 1ª fase; o time reserva do Wellington Phoenix (e o do Auckland FC em 2025) leva "Reserves" no nome.
 - Classificação final: a tabela da fase de liga (ou nacional) na ordem oficial, com campeão e vice no topo; os clubes que caíram na fase regional vêm depois, pela posição no grupo, com a campanha da fase regional.
 
@@ -36,8 +36,12 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - `nz78 / 34 / Hamilton / Woolston`: a matriz traz Hamilton 3-3 Woolston, mas a tabela da página (igual à da Wikipédia) dá derrota do Hamilton e vitória do Woolston, com um gol a menos do Hamilton: 2-3 (o outro jogo entre os dois, 0-3, não explica a diferença).
 - `nz82 / 38 / Napier City Rovers / Manurewa`: 1-1 em campo; o resultado virou 0-1 para o Manurewa porque o Napier escalou jogador sem registro (Wikipédia, citando Hilton 1991); a tabela da página já conta assim.
 - `nz87 / 172 / Mt Maunganui / Christchurch Utd`: a matriz traz 0-1; a lista da 5ª rodada, na mesma página, traz 0-2, e é o que a tabela conta (60 gols do Christchurch United).
-- `wikipedia / 2024 / Birkenhead United / Auckland City`: a matriz da Wikipédia traz Birkenhead 3-1 Auckland City; a tabela da RSSSF e a da própria Wikipédia contam vitória do Auckland City por 3-1 (placar invertido na matriz).
+- `wikipedia / 2024 / Birkenhead United / Auckland City`: a matriz da Wikipédia traz Birkenhead 3-1 Auckland City; a tabela da RSSSF e a da própria Wikipédia contam vitória do Auckland City por 3-1 (placar invertido na matriz); o soccerassociation.com também dá 1-3, em 07/08/2024 (a data).
 - `nz07 / 72`: vitória dada ao Waitakere United sem gols ("awarded 0-0 win"); em campo, 0-1 (o Auckland City escalou jogador irregular).
+- `wikipedia / 2023 / Petone / Wellington Olympic`: a matriz da Wikipédia traz 0-0; o soccerassociation.com dá 4-0, e assim Petone e Wellington Olympic fecham com a tabela da RSSSF.
+- `wikipedia / 2023 / Stop Out / Wellington Olympic`: a matriz da Wikipédia traz 3-3; o soccerassociation.com dá 3-2, e assim Stop Out e Wellington Olympic fecham com a tabela da RSSSF.
+- `wikipedia / 2023 / Wellington Olympic / Western Suburbs`: a matriz da Wikipédia traz 0-2; o soccerassociation.com dá 8-3, e assim Wellington Olympic e Western Suburbs fecham com a tabela da RSSSF.
+- `wikipedia / 2024 / FC Twenty 11 / Ferrymead Bays`: a matriz da Wikipédia traz 1-5; o soccerassociation.com dá 1-4, e assim FC Twenty 11 e Ferrymead Bays fecham com a tabela da RSSSF.
 - 2025 (Southern League): a matriz da Southern League 2025 na Wikipédia tem só 9 dos 10 clubes da tabela (falta o University of Canterbury); entram os jogos do ogol.
 - 2025 (Central League): a matriz da Central League 2025 na Wikipédia foi preenchida no começo da temporada ("update=12 April 2025") e não fecha nem com a tabela da própria página: 8 dos 10 clubes divergem.
 
@@ -50,9 +54,8 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - **1991:** um gol de diferença entre a matriz de resultados e a tabela da mesma página (a tabela é igual à da Wikipédia): o Manurewa tem um gol a mais contra o New Plymouth Rangers (2-0 e 1-1); não dá para saber em qual dos jogos. Ficam os placares da matriz; a classificação é a tabela
 - **1992:** a tabela da RSSSF não fecha consigo mesma (581 gols pró x 580 contra) e erra os gols de 5 clubes; a da Wikipédia fecha com os jogos da matriz e é a usada na classificação
 - **1993:** fase nacional: a página traz Wellington Olympic 3-0 Christchurch Rangers e a tabela conta um gol do Rangers (3-1?); fica o placar da página
-- **2023:** Central League (jogos da matriz da Wikipédia): Wellington Olympic, Petone, Western Suburbs e Stop Out não fecham com a tabela da RSSSF, e a tabela da própria Wikipédia também difere da RSSSF (Wellington Olympic e Western Suburbs). As fontes discordam entre si; ficam os jogos da Wikipédia e a classificação é a tabela da RSSSF
-- **2024:** Central League: Wellington Phoenix Reserves x Waterside Karori (2-2 e 2-1 na matriz da Wikipédia) com 2 gols a menos para cada lado do que nas tabelas da RSSSF e da Wikipédia; Southern League: Ferrymead Bays com um gol a mais. Ficam os jogos da Wikipédia e a classificação é a tabela da RSSSF
-- **2025:** Central e Southern League pelo ogol (a matriz da Wikipédia não serve): falta 1 jogo da Central (Petone x Wellington Phoenix Reserves) e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka um a menos; a classificação é a tabela da RSSSF
+- **2024:** Central League: Wellington Phoenix Reserves x Waterside Karori (2-2 e 2-1 na matriz da Wikipédia e no soccerassociation.com) com 2 gols a menos para cada lado do que nas tabelas da RSSSF e da Wikipédia. Ficam os jogos das fontes e a classificação é a tabela da RSSSF
+- **2025:** Southern League pelo ogol e pelo soccerassociation.com (a matriz da Wikipédia não serve): Wanaka 0-5 Nelson Suburbs no soccerassociation, e a tabela da RSSSF dá um gol a mais ao Wanaka; a classificação é a tabela da RSSSF
 
 ## Edição a edição
 
@@ -109,10 +112,10 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 | 2018/19 | fase de liga (10 clubes) + semifinais + final | 94 | 94 | 353 | 3 | Eastern Suburbs | Team Wellington | RSSSF |  |
 | 2019/20 | fase de liga (10 clubes) | 80 | 80 | 303 | 0 | Auckland City | Team Wellington | RSSSF |  |
 | 2020/21 | fase de liga (8 clubes) + semifinais + final | 59 | 59 | 208 | 0 | Team Wellington | Auckland City | RSSSF |  |
-| 2022 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1435 | 0 | Auckland City | Wellington Olympic | RSSSF + Wikipédia |  |
-| 2023 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1468 | 0 | Wellington Olympic | Auckland City | RSSSF + Wikipédia | 15 divergência(s) com a tabela |
-| 2024 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 357 | 357 | 1471 | 0 | Auckland City | Birkenhead United | RSSSF + Wikipédia | 6 divergência(s) com a tabela |
-| 2025 | jogos incompletos: ligas regionais (3 grupos, 32 clubes) + fase nacional (11 clubes) + final | 367 | 368 | 1424 | 0 | Auckland City | Wellington Olympic | RSSSF + Wikipédia + ogol | 22 divergência(s) com a tabela; Central League e Southern League pelo ogol: falta 1 jogo da Central (Petone x Wellington Phoenix Reserves) e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka um a menos do que na tabela da RSSSF |
+| 2022 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1435 | 0 | Auckland City | Wellington Olympic | RSSSF + Wikipédia + soccerassociation.com |  |
+| 2023 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1480 | 0 | Wellington Olympic | Auckland City | RSSSF + Wikipédia + soccerassociation.com |  |
+| 2024 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 357 | 357 | 1470 | 0 | Auckland City | Birkenhead United | RSSSF + Wikipédia + soccerassociation.com | 4 divergência(s) com a tabela |
+| 2025 | jogos incompletos: ligas regionais (3 grupos, 32 clubes) + fase nacional (11 clubes) + final | 368 | 368 | 1428 | 0 | Auckland City | Wellington Olympic | RSSSF + Wikipédia + ogol + soccerassociation.com | 2 divergência(s) com a tabela; Central League e Southern League pelo ogol: falta 1 jogo da Central (Petone x Wellington Phoenix Reserves) e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka um a menos do que na tabela da RSSSF |
 
 ## O que não deu para coletar
 

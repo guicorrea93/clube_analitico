@@ -110,9 +110,13 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
      ligado em `ler._wiki_regional` por `SA_TEMPORADAS`); datas de título da RSSSF que o leitor não pegava (semifinais e
      final preliminar de 1996, de 1996/97 e a final preliminar de 2003) pelo `CORRIGE`; 1996, North Shore x Wellington
      United: o ultimatenzsoccer dá 2-2, vale o 0-0 da RSSSF (na observação);
-   - **próximo passo combinado:** ligar o soccerassociation em 2022, 2023 e 2024 (ligas regionais sem data; páginas já
-     baixadas em `data/coleta/nzl-1/soccerassociation/`); conferir ali os 9 jogos de 2025 em que ele e o ogol diferem em um
-     dia. Depois: `asa-1` (escopo antes).
+   - nzl-1, ligas regionais de 2022-2025 com o soccerassociation.com (`SA_TEMPORADAS`): 937 jogos ganharam data (ficam 2
+     sem, mando trocado entre as fontes); 4 placares da matriz da Wikipédia trocados pelos dele, porque fecham a tabela da
+     RSSSF (2023: 3 da Central League; 2024: FC Twenty 11 1-4 Ferrymead Bays), e 3 em que a Wikipédia fecha ficam, com o
+     placar dele na observação; 2025: o jogo que faltava na Central (Petone 2-1 Wellington Phoenix Reserves) e Wanaka 0-5
+     Nelson Suburbs entram (`explicacoes.JOGOS_SA`), e o Dunedin x Coastal Spirit repetido do ogol sai; 7 datas do ogol
+     trocadas pelas dele (um dia de diferença). As tabelas de 2022, 2023 e 2025 Central fecham.
+   - Depois: `asa-1` (escopo antes).
 
 ### Decisões do Guilherme (23/11)
 

@@ -35,15 +35,16 @@ PENDENCIAS: dict[str, list[str]] = {
     "nzl-1": [
         "Fase nacional de 1994 sem jogos (28): a RSSSF e a Wikipédia só têm a tabela.",
         "Autores dos gols só de 1993-2007/08 (parte); de 2008/09 em diante só a página de cada jogo do ogol tem (não baixada).",
-        "Ligas regionais de 2023-2025 com divergências entre as fontes (Wikipédia, ogol e RSSSF): explicadas na conferência; "
-        "a Central League 2025 tem 89 dos 90 jogos.",
+        "Ligas regionais de 2022-2025: as tabelas da RSSSF fecham com os jogos, salvo 2024 (Phoenix Reserves x Waterside "
+        "Karori, 2 gols de cada lado) e 2025 (um gol do Wanaka): explicadas na conferência.",
         "Artilheiros: não coletados (a RSSSF lista só em algumas temporadas; a Wikipédia tem nas temporadas recentes).",
-        "Datas: sem data em 1970-1995 (matrizes) e nas ligas regionais de 2022-2024 (matriz da Wikipédia; o soccerassociation.com "
-        "tem as datas, já baixadas: falta ligar, passo combinado com o Guilherme em 10/12); o mata-mata de 1994 (semifinais, "
+        "Datas: sem data em 1970-1995 (matrizes); 2 jogos regionais de 2023 (Auckland City x Eastern Suburbs, Birkenhead x "
+        "Takapuna: o soccerassociation.com põe os dois jogos do par na casa do outro clube); o mata-mata de 1994 (semifinais, "
         "final preliminar e final), uma semifinal de 1997/98 e 2 jogos de 1999 (a RSSSF dá só \"[May ?]\" e \"[Aug ?]\") "
         "sem data (nenhuma fonte achada; o Papers Past, com o The Press até 1995, só à mão).",
-        "Datas das ligas regionais de 2025: do ogol quando o jogo é único lá, senão do soccerassociation.com (30 jogos); os dois "
-        "batem em 313 jogos e diferem em um dia em 9 (a conferir no passo de 2022-2024).",
+        "Datas das ligas regionais de 2022-2025: do soccerassociation.com (jogo único com o mesmo mando e placar, ou só com o "
+        "mesmo mando, e então o placar dele vai na observação), senão do ogol; quando diferem em um dia, vale o soccerassociation "
+        "(na fase nacional de 2025 ele bate com a RSSSF e o ogol não).",
         "Fase nacional de 1994: o ultimatenzsoccer tem os 28 placares numa matriz sem mando de campo e sem data (só Central "
         "1-8 Napier, 24/07/1994): ficam de fora.",
     ],

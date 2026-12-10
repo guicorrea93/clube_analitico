@@ -81,9 +81,9 @@ def montar(e: Edicao, cps: dict) -> dict:
     tabelas = conf.TODAS[e.temporada]
     ordem_f = list(dict.fromkeys(f for _, _, _, f, _ in e.trechos))
     # ordem dos jogos: fase, depois a ordem na fonte (página e linha; ogol e Wikipédia no fim de cada fase)
-    peso = {"rodadas": 0, "matriz": 0, "ogol": 1, "wikipedia": 1}
+    peso = {"rodadas": 0, "matriz": 0, "ogol": 1, "wikipedia": 1, "soccerassociation": 1}
     jogos.sort(key=lambda j: (ordem_f.index(j.fase), list(GRUPOS).index(j.grupo) if j.grupo else -1, peso[j.origem],
-                              j.data or "" if j.origem == "ogol" else "", j.linha))
+                              j.data or "" if j.origem in ("ogol", "soccerassociation") else "", j.linha))
     # data do ogol para os jogos da RSSSF sem data (mesmo mando; o mais perto na ordem)
     og = ogol_datas(e)
     for j in jogos:
@@ -223,7 +223,7 @@ def gravar(eds: list[dict]) -> None:
     for d in eds:
         e = d["e"]
         jogos = d["jogos"]
-        pref = {"rodadas": "rsssf", "matriz": "rsssf", "ogol": "ogol", "wikipedia": "wikipedia"}
+        pref = {"rodadas": "rsssf", "matriz": "rsssf", "ogol": "ogol", "wikipedia": "wikipedia", "soccerassociation": "soccerassociation"}
         for j in jogos:
             nomes_fonte[j.mandante][f"{pref[j.origem]}:{j.nome_m}"].append(e.ano_inicio)
             nomes_fonte[j.visitante][f"{pref[j.origem]}:{j.nome_v}"].append(e.ano_inicio)
@@ -256,9 +256,14 @@ def gravar(eds: list[dict]) -> None:
                     for jog, mi, ac, tipo in lado:
                         go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, "RSSSF"])
                 n_autor += gm + gv
-            fonte = {"rodadas": "RSSSF", "matriz": "RSSSF", "ogol": "ogol", "wikipedia": "Wikipédia"}[j.origem]
+            fonte = {"rodadas": "RSSSF", "matriz": "RSSSF", "ogol": "ogol", "wikipedia": "Wikipédia",
+                     "soccerassociation": "soccerassociation.com"}[j.origem]
             fid = (f"rsssf:{j.pagina}:{j.linha}" if j.origem in ("rodadas", "matriz") else
-                   f"ogol:{j.linha}" if j.origem == "ogol" else f"wikipedia:{tid(e.temporada)}:{GRUPOS.get(j.grupo, '')}")
+                   f"ogol:{j.linha}" if j.origem == "ogol" else
+                   f"soccerassociation:{tid(e.temporada)}:{j.data}" if j.origem == "soccerassociation" else
+                   f"wikipedia:{tid(e.temporada)}:{GRUPOS.get(j.grupo, '')}")
+            if getattr(j, "data_sa", False):   # a data veio do soccerassociation.com
+                fonte += " + soccerassociation.com (data)"
             if getattr(j, "ogol_id", None):
                 fid += f"|ogol:{j.ogol_id}"
             pa_l.append([pid, e.temporada, j.fase, GRUPOS.get(j.grupo, j.grupo), j.rodada or "", j.data or "", "", j.mandante, j.visitante,
@@ -294,7 +299,7 @@ def gravar(eds: list[dict]) -> None:
         if lider and lider != d["campeao"] and FINAL in d["fases"]:
             obs.append(f"1º da {'fase nacional' if NACIONAL in d['fases'] else 'fase de liga'}: {lider}")
         fontes = ["RSSSF"] + (["Wikipédia"] if any(j.origem == "wikipedia" for j in jogos) or e.temporada == "1992" else []) + \
-            (["ogol"] if any(j.origem == "ogol" or getattr(j, "ogol_id", None) for j in jogos) else [])
+            (["ogol"] if any(j.origem == "ogol" or getattr(j, "ogol_id", None) for j in jogos) else []) +             (["soccerassociation.com"] if any(j.origem == "soccerassociation" or getattr(j, "data_sa", False) for j in jogos) else [])
         ed_l.append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(clubes_ed), e.pontos_vitoria, formato(d),
                      d["campeao"] or "", d["vice"] or "", " + ".join(fontes), "; ".join(obs)])
         # conferência
@@ -397,7 +402,8 @@ def relatorio(eds: list[dict]) -> None:
         if e.incompleta:
             obs.append(e.incompleta)
         fontes = "RSSSF" + (" + Wikipédia" if any(j.origem == "wikipedia" for j in d["jogos"]) else "") + \
-                 (" + ogol" if any(j.origem == "ogol" for j in d["jogos"]) else "")
+                 (" + ogol" if any(j.origem == "ogol" for j in d["jogos"]) else "") +                  (" + soccerassociation.com" if any(j.origem == "soccerassociation" or getattr(j, "data_sa", False)
+                                                    for j in d["jogos"]) else "")
         out.append(f"| {e.temporada} | {formato(d)} | {len(d['jogos'])} | {esperados(d)} | {d['n_gols']} | {d['n_autor']} | "
                    f"{d['campeao']} | {d['vice']} | {fontes} | {'; '.join(obs)} |")
     out += ["", "## O que não deu para coletar", "",

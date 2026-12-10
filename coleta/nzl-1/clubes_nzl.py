@@ -200,9 +200,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^western$", "Western AFC", 1990, 1999),
     (r"^woolston( wmc)?$", "Woolston", 1970, 2001),
     (r"^halswell (utd|united)$", "Halswell United", 1970, 2100),
-    (r"^(fc )?twenty 11$", "FC Twenty 11", 2000, 2100),
+    (r"^(fc )?twenty (11|eleven)$", "FC Twenty 11", 2000, 2100),   # "FC Twenty Eleven" no soccerassociation
     (r"^south city royals$", "Dunedin City Royals", 2020, 2100),
-    (r"^universities$", "University of Canterbury", 2025, 2025),
+    (r"^universities$", "University of Canterbury", 2024, 2025),   # também no soccerassociation de 2024
     (r"^canterbury utd$", "Canterbury United", 2002, 2100),
 ]
 

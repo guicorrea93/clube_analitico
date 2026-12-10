@@ -54,10 +54,39 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     ("nz87", 172, "Mt Maunganui", "Christchurch Utd"): ({"gv": 2}, "a matriz traz 0-1; a lista da 5ª rodada, na mesma página, traz "
                                                          "0-2, e é o que a tabela conta (60 gols do Christchurch United)"),
     ("wikipedia", "2024", "Birkenhead United", "Auckland City"): (
-        {"gm": 1, "gv": 3}, "a matriz da Wikipédia traz Birkenhead 3-1 Auckland City; a tabela da RSSSF e a da própria Wikipédia "
-                            "contam vitória do Auckland City por 3-1 (placar invertido na matriz)"),
+        {"gm": 1, "gv": 3, "data": "2024-08-07", "nota": ""},
+        "a matriz da Wikipédia traz Birkenhead 3-1 Auckland City; a tabela da RSSSF e a da própria Wikipédia contam vitória do "
+        "Auckland City por 3-1 (placar invertido na matriz); o soccerassociation.com também dá 1-3, em 07/08/2024 (a data)"),
     ("nz07", 72): ({"especial": "wo_m", "gm": 0, "gv": 1}, "vitória dada ao Waitakere United sem gols (\"awarded 0-0 win\"); "
                    "em campo, 0-1 (o Auckland City escalou jogador irregular)"),
+    # placar da matriz da Wikipédia que não fecha com a tabela da RSSSF; o do soccerassociation.com fecha (Guilherme, 10/12/2026)
+    ("wikipedia", "2023", "Petone", "Wellington Olympic"): (
+        {"gm": 4, "gv": 0, "nota": ""}, "a matriz da Wikipédia traz 0-0; o soccerassociation.com dá 4-0, e assim Petone e Wellington "
+                                        "Olympic fecham com a tabela da RSSSF"),
+    ("wikipedia", "2023", "Stop Out", "Wellington Olympic"): (
+        {"gm": 3, "gv": 2, "nota": ""}, "a matriz da Wikipédia traz 3-3; o soccerassociation.com dá 3-2, e assim Stop Out e Wellington "
+                                        "Olympic fecham com a tabela da RSSSF"),
+    ("wikipedia", "2023", "Wellington Olympic", "Western Suburbs"): (
+        {"gm": 8, "gv": 3, "nota": ""}, "a matriz da Wikipédia traz 0-2; o soccerassociation.com dá 8-3, e assim Wellington Olympic e "
+                                        "Western Suburbs fecham com a tabela da RSSSF"),
+    ("wikipedia", "2024", "FC Twenty 11", "Ferrymead Bays"): (
+        {"gm": 1, "gv": 4, "nota": ""}, "a matriz da Wikipédia traz 1-5; o soccerassociation.com dá 1-4, e assim FC Twenty 11 e "
+                                        "Ferrymead Bays fecham com a tabela da RSSSF"),
+    # o ogol lista duas vezes Dunedin City Royals 0-4 Coastal Spirit (rodada 10): na data marcada (21/06) e na remarcada (26/07,
+    # a do soccerassociation.com); a tabela da RSSSF conta um jogo só
+    ("ogol", 11141189): None,
+}
+
+# jogos das ligas regionais que o ogol não tem, do soccerassociation.com: temporada -> [(grupo, mandante, visitante, gm, gv,
+# data, motivo)] (Guilherme, 10/12/2026)
+JOGOS_SA: dict[str, list[tuple]] = {
+    "2025": [
+        ("Centro", "Petone", "Wellington Phoenix Reserves", 2, 1, "2025-07-26",
+         "o jogo que faltava (a Central League 2025 tinha 89 dos 90): do soccerassociation.com; fecha a tabela da RSSSF"),
+        ("Sul", "Wanaka", "Nelson Suburbs", 0, 5, "2025-09-13",
+         "o jogo que o ogol não tem: do soccerassociation.com; a tabela da RSSSF dá um gol a mais ao Wanaka (23) e um sofrido a "
+         "mais ao Nelson Suburbs (27), que nenhum jogo das fontes explica"),
+    ],
 }
 
 # ligas regionais cuja matriz de resultados da Wikipédia não serve (os jogos ficam de fora; a tabela da RSSSF fica)
@@ -85,13 +114,9 @@ EXPLICACOES: dict[str, str] = {
             "fecha com os jogos da matriz e é a usada na classificação",
     "1993": "fase nacional: a página traz Wellington Olympic 3-0 Christchurch Rangers e a tabela conta um gol do Rangers (3-1?); "
             "fica o placar da página",
-    "2023": "Central League (jogos da matriz da Wikipédia): Wellington Olympic, Petone, Western Suburbs e Stop Out não fecham com "
-            "a tabela da RSSSF, e a tabela da própria Wikipédia também difere da RSSSF (Wellington Olympic e Western Suburbs). As "
-            "fontes discordam entre si; ficam os jogos da Wikipédia e a classificação é a tabela da RSSSF",
-    "2024": "Central League: Wellington Phoenix Reserves x Waterside Karori (2-2 e 2-1 na matriz da Wikipédia) com 2 gols a menos "
-            "para cada lado do que nas tabelas da RSSSF e da Wikipédia; Southern League: Ferrymead Bays com um gol a mais. Ficam "
-            "os jogos da Wikipédia e a classificação é a tabela da RSSSF",
-    "2025": "Central e Southern League pelo ogol (a matriz da Wikipédia não serve): falta 1 jogo da Central (Petone x Wellington "
-            "Phoenix Reserves) e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka "
-            "um a menos; a classificação é a tabela da RSSSF",
+    "2024": "Central League: Wellington Phoenix Reserves x Waterside Karori (2-2 e 2-1 na matriz da Wikipédia e no "
+            "soccerassociation.com) com 2 gols a menos para cada lado do que nas tabelas da RSSSF e da Wikipédia. Ficam os jogos "
+            "das fontes e a classificação é a tabela da RSSSF",
+    "2025": "Southern League pelo ogol e pelo soccerassociation.com (a matriz da Wikipédia não serve): Wanaka 0-5 Nelson "
+            "Suburbs no soccerassociation, e a tabela da RSSSF dá um gol a mais ao Wanaka; a classificação é a tabela da RSSSF",
 }
