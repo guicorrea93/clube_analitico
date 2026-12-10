@@ -19,6 +19,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Colombiana | 38 (1991–2025-II) | 2 | 8260 | 614 | 0 | 89 | 18 / 17 | não | ea329d18 | 4 | [col-2](col-2.md) |
 | Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | ea329d18 | 5 | [uru-2](uru-2.md) |
 | Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | não | c2307357 | 7 | [ecu-2](ecu-2.md) |
+| Segunda Divisão Paraguaia | 107 (1910–2025) | 79 | 4527 | 1530 | 0 | 77 | 10 / 13 | não | — | 0 | [par-2](par-2.md) |
 
 ## Pendências de todas as competições
 
@@ -76,6 +77,12 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ecu-2:** Sem jogos: 1967-1970, 1973-1981, 1983-1999 e 2001 (as páginas da Wikipédia de 1973-2008 têm os moldes de resultados e de tabela vazios; a RSSSF só tem a Serie B de 2000 em diante): entram com o campeão e o vice (a Segunda de 1983-1988 e 2001 também com a tabela; 2011 só com tabelas). 2000: o Clausura tem 30 dos 90 confrontos sem placar na RSSSF.
 - **ecu-2:** Os promoções contra a 1ª divisão das etapas de 1974-1981 (2 a 3 jogos na Wikipédia) ficaram de fora: a página não diz de qual etapa são. Fonte que resolveria: jornais da época (El Universo, El Comercio).
 - **ecu-2:** Sem autores dos gols (a RSSSF não traz na Serie B); a liga ecu.2 da ESPN não tem jogos; o ogol não tem a 2ª divisão.
+- **par-2:** Coletada em 09/12/2026 (fase 3 do plano único, 2ª divisão do Paraguai; escopo A: o 2º nível de cada época, 1910-2025). Ainda não está no banco.
+- **par-2:** Sem jogos: 1910-1997 (só o campeão e o vice; 1981 com a tabela). Jogos parciais: 1994 (final), 1998 (semifinais e final), 1999 (5ª rodada da liguilla final), 2000 (65 dos 112 jogos da fase de grupos; a fase final só com tabela) e 2017 (9 das 30 rodadas). Fonte que resolveria: jornais da época (ABC Color, Última Hora) e a APF.
+- **par-2:** Terceira fonte pedida: qual dos dois Cerro Porteño PF x Deportivo Capiatá de 2011 (os dois 2-1) foi o do protesto (o ajuste de pontos está só na classificação); o River Plate x 12 de Octubre de 2013 (falta na Wikipédia); o Fernando de la Mora 0-4 Sport Colombia de 2015 (a tabela pede outro placar); as datas da rodada 28 de 2012 e de uma rodada de 2015 (a Wikipédia repete a de outra rodada: ficaram sem data).
+- **par-2:** Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.
+- **par-2:** Na par-1, o Marte Atlético está com cidade Asunción; a Wikipédia diz Luque (campeão de 1915 e 1916 aqui). Corrigir na par-1 numa próxima carga.
+- **par-2:** Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
 
 ## Próximas competições
 

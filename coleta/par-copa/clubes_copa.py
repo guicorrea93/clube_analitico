@@ -4,6 +4,9 @@ Nacional de Asunción, "Olimpia (Itá)" não é o Olimpia, "12 de Octubre (Santo
 
 Nomes únicos no mundo: clube do interior leva a cidade quando a RSSSF a dá ("Nacional de Yby Yaú"). A cidade só é
 preenchida quando a página a traz (entre parênteses) ou o clube já está no par-1; nos outros, fica vazia (sem fonte).
+Desde a par-2 (09/12/2026), também pela página do clube na Wikipédia em espanhol (Fulgencio Yegros, Liberación, Martín
+Ledesma, Pastoreo, R.I. 3 Corrales, 29 de Setiembre, Club Oriental); o "Benjamín Aceval" é o Club Dr. Benjamín Aceval, de
+Villa Hayes (a cidade antes vinha só do nome).
 Grafias sem cidade e com mais de um clube possível: "24 de Setiembre" fica com o de Valle Pucú e "Cristóbal Colón" com o de
 J. Augusto Saldívar (os dois da Intermedia, os que chegam às fases finais); dito no recado.
 """
@@ -23,20 +26,20 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "12 de Octubre de Santo Domingo": SEM, "12 de Octubre de San Pedro": ("San Pedro de Ycuamandiyú", "San Pedro"),
     "15 de Agosto (BA)": SEM, "15 de Agosto (S)": SEM, "16 de Agosto": SEM, "19 de Marzo": SEM,
     "22 de Setiembre de Encarnación": ("Encarnación", "Itapúa"), "24 de Junio": SEM,
-    "24 de Setiembre de Valle Pucú": ("Areguá", "Central"), "29 de Setiembre": SEM, "3 de Mayo": SEM, "3 de Noviembre": SEM,
+    "24 de Setiembre de Valle Pucú": ("Areguá", "Central"), "29 de Setiembre": ("Luque", "Central"), "3 de Mayo": SEM, "3 de Noviembre": SEM,
     "4 de Mayo": SEM, "5 de Octubre de Santa Elena": SEM, "8 de Setiembre": SEM, "Aquidabán": SEM, "Athletic Club (Paraguai)": SEM,
     "Athletic FBC": SEM, "Atlético 13 de Junio": SEM, "3 de Febrero de Asunción": ("Asunción", "Asunción"), "Atlético Amambay": SEM,
     "Atlético Juventud": SEM, "Atlético Mil Palos": SEM, "Atlético Trébol": SEM, "Atyrá FC": ("Atyrá", "Cordillera"),
-    "Benjamín Aceval": ("Benjamín Aceval", "Presidente Hayes"), "Club Oriental (Paraguai)": SEM, "Coronel Martínez": SEM,
+    "Benjamín Aceval": ("Villa Hayes", "Presidente Hayes"), "Club Oriental (Paraguai)": ("Asunción", "Asunción"), "Coronel Martínez": SEM,
     "Cristóbal Colón de J. Augusto Saldívar": ("J. Augusto Saldívar", "Central"), "Cristóbal Colón de Ñemby": ("Ñemby", "Central"),
     "Deportivo Alto Paraguay": SEM, "Deportivo Caaguazú": ("Caaguazú", "Caaguazú"), "Deportivo Carapeguá": ("Carapeguá", "Paraguarí"),
     "Deportivo Juventud": SEM, "Deportivo La Colmena": SEM, "Deportivo Minga Guazú": ("Minga Guazú", "Alto Paraná"),
     "Deportivo Obrero": SEM, "Deportivo Pinozá": SEM, "Deportivo Primavera": SEM, "Encarnación FC": ("Encarnación", "Itapúa"),
-    "Fulgencio Yegros": SEM, "General Caballero JLM": clubes_par.CLUBES["General Caballero JLM"],
+    "Fulgencio Yegros": ("Ñemby", "Central"), "General Caballero JLM": clubes_par.CLUBES["General Caballero JLM"],
     "Independiente de Nanawa": ("Nanawa", "Presidente Hayes"), "Independiente de Pedro Juan Caballero": ("Pedro Juan Caballero", "Amambay"),
-    "Itoró": SEM, "Karai Chivé": SEM, "Liberación": SEM, "Mariscal Estigarribia": SEM, "Martín Ledesma": SEM,
+    "Itoró": SEM, "Karai Chivé": SEM, "Liberación": ("Liberación", "San Pedro"), "Mariscal Estigarribia": SEM, "Martín Ledesma": ("Capiatá", "Central"),
     "Nacional de Yby Yaú": ("Yby Yaú", "Concepción"), "Nueva Estrella": SEM, "Obreros Unidos": SEM, "Olimpia de Itá": ("Itá", "Central"),
-    "Pastoreo": SEM, "Pilcomayo": SEM, "Porvenir FC": SEM, "R.I. 3 Corrales": SEM, "San Antonio (SCD)": SEM,
+    "Pastoreo": ("Dr. Juan Manuel Frutos", "Caaguazú"), "Pilcomayo": SEM, "Porvenir FC": SEM, "R.I. 3 Corrales": ("Ciudad del Este", "Alto Paraná"), "San Antonio (SCD)": SEM,
     "Sol de América de Caaguazú": ("Caaguazú", "Caaguazú"), "Sol de Mayo": SEM, "Sport Colonial": SEM, "Sport Pocobá": SEM,
     "Sport Primavera": SEM, "Sport Puerto Diana": SEM, "Sport Santo Domingo": SEM, "Sport Sastreño": SEM,
     "Sport Valenzolano": SEM, "Sportivo Iteño": ("Itá", "Central"), "Sportivo Limpeño": ("Limpio", "Central"),

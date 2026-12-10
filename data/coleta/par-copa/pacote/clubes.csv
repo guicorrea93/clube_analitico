@@ -12,7 +12,7 @@ clube,regiao,cidade,pais,nomes_fonte
 22 de Setiembre de Encarnación,Itapúa,Encarnación,PAR,rsssf:22 de Setiembre (Encarnación):2021
 24 de Junio,,,PAR,rsssf:24 de Junio:2021
 24 de Setiembre de Valle Pucú,Central,Areguá,PAR,rsssf:24 de Setiembre:2022-2024|rsssf:24 de Setiembre (Valle Pucú):2018|rsssf:24 de Setiembre VP:2021|rsssf:24 de Setiembre de Valle Pucu:2023
-29 de Setiembre,,,PAR,rsssf:29 de Septiembre:2021|rsssf:29 de Setiembre:2022
+29 de Setiembre,Central,Luque,PAR,rsssf:29 de Septiembre:2021|rsssf:29 de Setiembre:2022
 3 de Febrero,Alto Paraná,Ciudad del Este,PAR,rsssf:3 de Febrero:2023|rsssf:3 de Febrero (Cd. del Este):2021|rsssf:3 de Febrero (Ciudad del Este):2021|rsssf:3 de Febrero CDE):2022|rsssf:3 de Februero (Ciudad del Este):2018-2019|rsssf:3 de Februero FBC:2019|rsssf:Atlético 3 de Febrero:2024
 3 de Febrero de Asunción,Asunción,Asunción,PAR,rsssf:3 de Febrero FBC:2021
 3 de Mayo,,,PAR,rsssf:3 de Mayo:2019
@@ -32,9 +32,9 @@ Atlético Mil Palos,,,PAR,rsssf:Atlético Mil Palos:2021
 Atlético Tembetary,Central,Ypané,PAR,rsssf:Atlético Tembetary:2021|rsssf:Tembetary:2019-2025
 Atlético Trébol,,,PAR,rsssf:Atlético Trébol:2021
 Atyrá FC,Cordillera,Atyrá,PAR,rsssf:Atyrá:2019-2023
-Benjamín Aceval,Presidente Hayes,Benjamín Aceval,PAR,rsssf:Benjamin Aceval:2022|rsssf:Benjamín Aceval:2021
+Benjamín Aceval,Presidente Hayes,Villa Hayes,PAR,rsssf:Benjamin Aceval:2022|rsssf:Benjamín Aceval:2021
 Cerro Porteño,Asunción,Asunción,PAR,rsssf:Cerro Porteño:2018-2025
-Club Oriental (Paraguai),,,PAR,rsssf:Club Oriental:2023|rsssf:Oriental:2018-2021
+Club Oriental (Paraguai),Asunción,Asunción,PAR,rsssf:Club Oriental:2023|rsssf:Oriental:2018-2021
 Coronel Martínez,,,PAR,rsssf:Coronel Martínez:2021
 Cristóbal Colón de J. Augusto Saldívar,Central,J. Augusto Saldívar,PAR,rsssf:Club Cristóbal Colón:2023|rsssf:Cristóbal Colon (Juan Augusto Saldévar):2018-2019|rsssf:Cristóbal Colón:2021|rsssf:Cristóbal Colón (JA Saldívar):2021|rsssf:Cristóbal Colón (JAS):2021-2022
 Cristóbal Colón de Ñemby,Central,Ñemby,PAR,rsssf:Cristóbal Colón (Nemby):2021|rsssf:Cristóbal Colón (Ñemby):2019
@@ -53,7 +53,7 @@ Deportivo Recoleta,Asunción,Asunción,PAR,rsssf:Deportivo Recoleta:2021-2023|rs
 Deportivo Santaní,San Pedro,San Estanislao,PAR,rsssf:Deportivo Santani:2021-2023|rsssf:Deportivo Santaní:2018-2021
 Encarnación FC,Itapúa,Encarnación,PAR,rsssf:Encarnación:2024
 Fernando de la Mora,Central,Fernando de la Mora,PAR,rsssf:Club Fernando de la Mora:2023|rsssf:Fernando de la Mora:2018-2022
-Fulgencio Yegros,,,PAR,rsssf:Fulgencio Yegros:2018-2022
+Fulgencio Yegros,Central,Ñemby,PAR,rsssf:Fulgencio Yegros:2018-2022
 General Caballero,Asunción,Zeballos Cué,PAR,rsssf:General Caballero:2023|rsssf:General Caballero (CG):2022|rsssf:General Caballero (Campo Grande):2018-2019|rsssf:General Caballero (ZC):2022|rsssf:General Caballero (Zeballos Cué):2018|rsssf:General Caballero de Campo Grande:2021
 General Caballero JLM,Alto Paraná,Juan León Mallorquín,PAR,rsssf:General Caballero (JL Mall.):2021|rsssf:General Caballero (JLM):2022|rsssf:General Caballero (Juan León Mallorquín):2019-2021|rsssf:Gral. Caballero JLM:2025
 General Díaz,Central,Luque,PAR,rsssf:General Diaz:2019|rsssf:General Díaz:2018-2021
@@ -64,10 +64,10 @@ Independiente de Nanawa,Presidente Hayes,Nanawa,PAR,rsssf:Independiente Nanawa:2
 Independiente de Pedro Juan Caballero,Amambay,Pedro Juan Caballero,PAR,rsssf:Independiente (Pedro Juan Caballero):2018
 Itoró,,,PAR,rsssf:Itorô:2021
 Karai Chivé,,,PAR,rsssf:Karai Chivé:2021
-Liberación,,,PAR,rsssf:Liberación:2018
+Liberación,San Pedro,Liberación,PAR,rsssf:Liberación:2018
 Libertad,Asunción,Asunción,PAR,rsssf:Libertad:2018-2025
 Mariscal Estigarribia,,,PAR,rsssf:Mariscal Estigarribia:2021
-Martín Ledesma,,,PAR,rsssf:Martín Ledesma:2018-2023
+Martín Ledesma,Central,Capiatá,PAR,rsssf:Martín Ledesma:2018-2023
 Nacional de Asunción,Asunción,Asunción,PAR,rsssf:Nacional:2018-2025
 Nacional de Yby Yaú,Concepción,Yby Yaú,PAR,rsssf:Nacional (Yby Yaú):2022
 Nueva Estrella,,,PAR,rsssf:Nueva Estrella:2019
@@ -75,11 +75,11 @@ Obreros Unidos,,,PAR,rsssf:Obreros Unidos:2022
 Olimpia,Asunción,Asunción,PAR,rsssf:Olimpia:2018-2025
 Olimpia de Itá,Central,Itá,PAR,rsssf:Olimpia (Ita):2022|rsssf:Olimpia (Itá):2022|rsssf:Olimpia Itá:2021
 Ovetense,Caaguazú,Coronel Oviedo,PAR,rsssf:Ovetense:2018-2019
-Pastoreo,,,PAR,rsssf:Pastoreo:2022
+Pastoreo,Caaguazú,Dr. Juan Manuel Frutos,PAR,rsssf:Pastoreo:2022
 Pilcomayo,,,PAR,rsssf:Pilcomayo:2018
 Porvenir FC,,,PAR,rsssf:Porvenir FC:2019
 Presidente Hayes,Asunción,Asunción,PAR,rsssf:Presidente Hayes:2019-2021
-R.I. 3 Corrales,,,PAR,rsssf:R.I. 3 Corrales:2018-2019
+R.I. 3 Corrales,Alto Paraná,Ciudad del Este,PAR,rsssf:R.I. 3 Corrales:2018-2019
 Resistencia,Asunción,Asunción,PAR,rsssf:Resistencia:2018-2025
 River Plate de Asunción,Asunción,Asunción,PAR,rsssf:River Plate:2018-2025
 Rubio Ñu,Asunción,Asunción,PAR,rsssf:Rubio Ñu:2018-2021|rsssf:Rubio Ñú:2022-2023

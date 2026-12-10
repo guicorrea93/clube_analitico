@@ -1,0 +1,1531 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2001-0141,Sport Colombia,Carlos Leite,,,normal,RSSSF
+2002-0183,3 de Febrero,Pánfilo Ramírez,41,,normal,RSSSF
+2002-0183,Tacuary,Marcial Ferreira,22,,normal,RSSSF
+2002-0183,Tacuary,Fernando Benítez,32,,normal,RSSSF
+2002-0184,Sportivo Iteño,Carlos Villagra,12,,normal,RSSSF
+2002-0184,Presidente Hayes,Carlos Bogarín,24,,normal,RSSSF
+2002-0186,Tacuary,Marcial Ferreira,40,,penalti,RSSSF
+2002-0186,Tacuary,Mauro Moraga,81,,normal,RSSSF
+2002-0186,Presidente Hayes,Víctor Hugo Avalos,23,,normal,RSSSF
+2002-0187,Sportivo San Lorenzo,Mauro Monges,24,,normal,RSSSF
+2002-0187,Sportivo San Lorenzo,Gustavo Funes,58,,normal,RSSSF
+2002-0187,Presidente Hayes,Osvaldo Meza,56,,normal,RSSSF
+2002-0187,Presidente Hayes,Víctor Avalos,80,,penalti,RSSSF
+2002-0188,Presidente Hayes,Carlos Bogarín,65,,normal,RSSSF
+2002-0188,Sportivo San Lorenzo,Emilio Ibarra,31,,normal,RSSSF
+2002-0188,Sportivo San Lorenzo,Fabio Escobar,71,,normal,RSSSF
+2002-0189,River Plate de Asunción,Cecilio Cabrera,29,,normal,RSSSF
+2002-0189,Olimpia de Itá,Federico Montoya,88,,normal,RSSSF
+2002-0190,Olimpia de Itá,Hugo Pérez,37,,normal,RSSSF
+2002-0190,River Plate de Asunción,Cecilio Cabrera,59,,normal,RSSSF
+2003-0002,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0002,Cerro Corá,Rodolfo Fernández,,,normal,RSSSF
+2003-0003,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0003,General Caballero,Héctor Vera,,,normal,RSSSF
+2003-0004,River Plate de Asunción,Andrés Duarte,,,normal,RSSSF
+2003-0004,River Plate de Asunción,Andre de Souza,,,normal,RSSSF
+2003-0004,River Plate de Asunción,Juan Godoy,,,normal,RSSSF
+2003-0004,Deportivo Recoleta,Luis Molinas,,,normal,RSSSF
+2003-0005,Atlético Colegiales,Jorge Rodríguez,,,normal,RSSSF
+2003-0005,Universal de Encarnación,Ricardo Troche,,,normal,RSSSF
+2003-0005,Universal de Encarnación,Juan Peralta,,,normal,RSSSF
+2003-0005,Universal de Encarnación,Jorge Fernández,,,normal,RSSSF
+2003-0006,Sportivo Trinidense,Jesús Martínez,,,normal,RSSSF
+2003-0007,Cerro Corá,Rodolfo Fernández,,,normal,RSSSF
+2003-0007,Cerro Corá,Javier González,,,normal,RSSSF
+2003-0007,Nacional de Asunción,Pánfilo Escobar,,,normal,RSSSF
+2003-0008,Deportivo Recoleta,Manuel Gómez,,,normal,RSSSF
+2003-0008,Deportivo Recoleta,Juan Ortiz,,,normal,RSSSF
+2003-0008,Presidente Hayes,Víctor Duarte,,,normal,RSSSF
+2003-0008,Presidente Hayes,Silvino Trinidad,,,normal,RSSSF
+2003-0009,General Caballero,Sergio Torres,,,normal,RSSSF
+2003-0010,3 de Febrero,Adolfo Fatecha,,,normal,RSSSF
+2003-0010,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0011,Cerro Porteño PF,Oscar Benítez,,,normal,RSSSF
+2003-0011,River Plate de Asunción,Cecilio Cabrera,,,normal,RSSSF
+2003-0012,Universal de Encarnación,Federico Acuña,,,normal,RSSSF
+2003-0012,Universal de Encarnación,Catalino Bernal,,,normal,RSSSF
+2003-0012,Universal de Encarnación,Carlos Obregón,,,normal,RSSSF
+2003-0014,River Plate de Asunción,Fernando López,,,normal,RSSSF
+2003-0015,Nacional de Asunción,Pánfilo Escobar,,,normal,RSSSF
+2003-0015,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0018,Sportivo Trinidense,Lucilo Báez,,,normal,RSSSF
+2003-0019,General Caballero,Mauro Moraga,46,,normal,RSSSF
+2003-0020,Nacional de Asunción,Mauricio Pérez,9,,normal,RSSSF
+2003-0020,Sportivo Iteño,Florencio Villalba,21,,normal,RSSSF
+2003-0021,Deportivo Recoleta,Víctor Gómez,27,,normal,RSSSF
+2003-0022,Atlético Colegiales,Jorge Rodríguez,92,,normal,RSSSF
+2003-0023,Cerro Corá,Víctor Melgarejo,67,,normal,RSSSF
+2003-0024,3 de Febrero,Adolfo Fatecha,30,,normal,RSSSF
+2003-0024,3 de Febrero,Nery Quintana,45,,normal,RSSSF
+2003-0024,3 de Febrero,Oscar Cardozo,62,,normal,RSSSF
+2003-0025,Sportivo Trinidense,Oscar Cáceres,11,,normal,RSSSF
+2003-0025,Cerro Porteño PF,Carlos Reyes,29,,normal,RSSSF
+2003-0026,Presidente Hayes,José Núñez,42,,normal,RSSSF
+2003-0026,Presidente Hayes,José Núñez,58,,normal,RSSSF
+2003-0026,3 de Febrero,Ignacio Cáceres,20,,normal,RSSSF
+2003-0026,3 de Febrero,Alcides Sosa,91,,penalti,RSSSF
+2003-0027,Nacional de Asunción,Orlando Bareiro,42,,normal,RSSSF
+2003-0027,Nacional de Asunción,Leo Bogado,55,,normal,RSSSF
+2003-0027,Nacional de Asunción,Pánfilo Escobar,90,,penalti,RSSSF
+2003-0028,Atlético Colegiales,Jorge Rodríguez,49,,normal,RSSSF
+2003-0028,Cerro Corá,Carlos Pérez,9,,normal,RSSSF
+2003-0028,Cerro Corá,Javier González,39,,normal,RSSSF
+2003-0028,Cerro Corá,Javier González,83,,normal,RSSSF
+2003-0029,Sportivo Iteño,Isidro Quintana,3,,normal,RSSSF
+2003-0030,Universal de Encarnación,Fredy González,87,,normal,RSSSF
+2003-0030,Deportivo Recoleta,Víctor Gómez,38,,normal,RSSSF
+2003-0031,River Plate de Asunción,Cecilio Cabrera,46,,normal,RSSSF
+2003-0031,River Plate de Asunción,Cecilio Cabrera,53,,normal,RSSSF
+2003-0031,River Plate de Asunción,Andrés Duarte,82,,normal,RSSSF
+2003-0031,Sportivo Iteño,Florencio Villalba,6,,normal,RSSSF
+2003-0031,Sportivo Iteño,Florencio Villalba,42,,normal,RSSSF
+2003-0032,Nacional de Asunción,Osvaldo Ocampos,15,,normal,RSSSF
+2003-0032,Nacional de Asunción,Diego Arévalos,57,,normal,RSSSF
+2003-0032,Nacional de Asunción,Mauricio Pérez,62,,normal,RSSSF
+2003-0032,Presidente Hayes,Alcides Ramírez,37,,normal,RSSSF
+2003-0033,Cerro Corá,Brígido Borja,73,,normal,RSSSF
+2003-0033,Cerro Corá,Brígido Borja,87,,normal,RSSSF
+2003-0033,Sportivo Trinidense,Eduardo González,17,,normal,RSSSF
+2003-0034,3 de Febrero,Víctor Ferreira,5,,normal,RSSSF
+2003-0034,3 de Febrero,Vidal Cabrera,53,,normal,RSSSF
+2003-0034,3 de Febrero,Eder Godoy,78,,normal,RSSSF
+2003-0034,Atlético Colegiales,Antonio Sosa,38,,normal,RSSSF
+2003-0035,Deportivo Recoleta,Lucio Florentín,59,,normal,RSSSF
+2003-0035,General Caballero,Evert Martínez,35,,normal,RSSSF
+2003-0037,Sportivo Iteño,Carlos Jiménez,16,,normal,RSSSF
+2003-0038,Atlético Colegiales,Raúl Ducló,73,,normal,RSSSF
+2003-0038,Atlético Colegiales,Raúl Ducló,81,,normal,RSSSF
+2003-0038,Nacional de Asunción,Domingo Martínez,55,,normal,RSSSF
+2003-0038,Nacional de Asunción,Orlando Bareiro,63,,normal,RSSSF
+2003-0038,Nacional de Asunción,Orlando Bareiro,82,,normal,RSSSF
+2003-0038,Nacional de Asunción,Diego Arévalos,72,,normal,RSSSF
+2003-0039,Presidente Hayes,Néstor Fernández,24,,normal,RSSSF
+2003-0039,Presidente Hayes,Néstor Fernández,47,,normal,RSSSF
+2003-0039,Presidente Hayes,Néstor Fernández,85,,normal,RSSSF
+2003-0039,River Plate de Asunción,Fernando López,10,,normal,RSSSF
+2003-0039,River Plate de Asunción,Rubens Alves,13,,normal,RSSSF
+2003-0039,River Plate de Asunción,Cecilio Cabrera,73,,normal,RSSSF
+2003-0040,Sportivo Trinidense,Freddy Rolón,75,,normal,RSSSF
+2003-0040,3 de Febrero,Adolfo Fatecha,29,,normal,RSSSF
+2003-0041,General Caballero,Gustavo Marín,21,,normal,RSSSF
+2003-0041,General Caballero,Luis Bareiro,,,normal,RSSSF
+2003-0041,Cerro Porteño PF,Rigoberto Ruiz,52,,normal,RSSSF
+2003-0041,Cerro Porteño PF,Joel Almeida,74,,normal,RSSSF
+2003-0042,Universal de Encarnación,Juan Esteban Peralta,40,,penalti,RSSSF
+2003-0042,Cerro Corá,Eumelio Palacios,65,,normal,RSSSF
+2003-0042,Cerro Corá,Carlos Pérez Barreto pen,,,normal,RSSSF
+2003-0044,River Plate de Asunción,Takuma Sugano,,,normal,RSSSF
+2003-0044,Atlético Colegiales,Jorge Rodríguez,,,normal,RSSSF
+2003-0044,Atlético Colegiales,Rubén Schettina,,,normal,RSSSF
+2003-0045,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0046,3 de Febrero,Adolfo Fatecha,,,normal,RSSSF
+2003-0046,Universal de Encarnación,Freddy González,,,normal,RSSSF
+2003-0046,Universal de Encarnación,Freddy González,,,normal,RSSSF
+2003-0047,Nacional de Asunción,John Caballero,,,normal,RSSSF
+2003-0047,Sportivo Trinidense,Diego Barrios,,,normal,RSSSF
+2003-0047,Sportivo Trinidense,Diego Barrios,,,normal,RSSSF
+2003-0048,Cerro Porteño PF,Arnaldo González,,,normal,RSSSF
+2003-0048,Cerro Porteño PF,Arnaldo González,,,normal,RSSSF
+2003-0048,Cerro Porteño PF,Gustavo Ramos,,,normal,RSSSF
+2003-0048,Cerro Porteño PF,César Arza,,,normal,RSSSF
+2003-0049,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0049,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0049,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0049,3 de Febrero,Alcides Sosa,,,normal,RSSSF
+2003-0050,Atlético Colegiales,Rubén Schettina,,,normal,RSSSF
+2003-0050,Atlético Colegiales,Rubén Schettina,,,normal,RSSSF
+2003-0050,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2003-0050,Atlético Colegiales,José Ortiz,,,normal,RSSSF
+2003-0050,Presidente Hayes,Néstor Fernández,,,normal,RSSSF
+2003-0050,Presidente Hayes,Néstor Fernández,,,normal,RSSSF
+2003-0050,Presidente Hayes,Andrés Velázquez,,,normal,RSSSF
+2003-0051,Deportivo Recoleta,Arnaldo Ferreira,,,normal,RSSSF
+2003-0052,Sportivo Trinidense,Amílcar González,,,normal,RSSSF
+2003-0052,Sportivo Trinidense,Jesús Martínez,,,normal,RSSSF
+2003-0053,Sportivo Iteño,Mauro Dejesús,,,normal,RSSSF
+2003-0053,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0053,Sportivo Iteño,Sergio Insfrán,,,normal,RSSSF
+2003-0054,Universal de Encarnación,Ricardo Troche,,,normal,RSSSF
+2003-0054,Universal de Encarnación,Juan Peralta,,,normal,RSSSF
+2003-0054,Nacional de Asunción,John Caballero,,,normal,RSSSF
+2003-0055,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2003-0055,Sportivo Iteño,Carlos Jiménez,,,normal,RSSSF
+2003-0057,Nacional de Asunción,Pánfilo Escobar,,,normal,RSSSF
+2003-0057,Nacional de Asunción,Diego Arévalos,,,normal,RSSSF
+2003-0057,Nacional de Asunción,Rodrigo Cantero,,,normal,RSSSF
+2003-0057,Nacional de Asunción,Mauricio Pérez,,,normal,RSSSF
+2003-0058,3 de Febrero,Alberto Melgarejo,,,normal,RSSSF
+2003-0058,3 de Febrero,Alberto Melgarejo,,,normal,RSSSF
+2003-0058,Deportivo Recoleta,Víctor Gómez,,,normal,RSSSF
+2003-0059,River Plate de Asunción,Ever Cantero,,,normal,RSSSF
+2003-0059,River Plate de Asunción,Cecilio Cabrera,,,normal,RSSSF
+2003-0060,Cerro Corá,Brígido Borja,,,normal,RSSSF
+2003-0061,General Caballero,Hernán Leguizamón,,,normal,RSSSF
+2003-0061,General Caballero,Julio Martínez,,,normal,RSSSF
+2003-0061,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0061,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0061,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0061,River Plate de Asunción,Ever Cantero,,,normal,RSSSF
+2003-0061,River Plate de Asunción,Cecilio Cabrera,,,normal,RSSSF
+2003-0061,River Plate de Asunción,Fernando López,,,normal,RSSSF
+2003-0063,Deportivo Recoleta,Angel Antar,,,normal,RSSSF
+2003-0063,Nacional de Asunción,Pánfilo Escobar,,,normal,RSSSF
+2003-0064,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0065,Universal de Encarnación,Alberto Castillo,,,normal,RSSSF
+2003-0066,Sportivo Iteño,Christian Olmedo,,,normal,RSSSF
+2003-0066,Cerro Corá,Brígido Borja,,,normal,RSSSF
+2003-0067,Deportivo Recoleta,José Santander,,,normal,RSSSF
+2003-0067,Deportivo Recoleta,Osvaldo Mendoza,,,normal,RSSSF
+2003-0067,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0067,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0067,River Plate de Asunción,Fulvio Gómez,,,normal,RSSSF
+2003-0067,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2003-0068,Sportivo Trinidense,Jesús Martínez,,,normal,RSSSF
+2003-0068,Sportivo Trinidense,Reinaldo Roa,,,normal,RSSSF
+2003-0068,Sportivo Trinidense,Eduardo González,,,normal,RSSSF
+2003-0068,Sportivo Iteño,Luis Torres,,,normal,RSSSF
+2003-0069,Cerro Corá,Adilio Mora,,,normal,RSSSF
+2003-0069,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0071,Cerro Porteño PF,Darío Rambado,,,normal,RSSSF
+2003-0071,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0071,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0071,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0072,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0072,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0073,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2003-0073,General Caballero,Gustavo Marín,,,normal,RSSSF
+2003-0074,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0074,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0074,Nacional de Asunción,Osvaldo Ocampos,,,normal,RSSSF
+2003-0074,Cerro Corá,Carlos Alberto González,,,normal,RSSSF
+2003-0075,Presidente Hayes,David Coronel,,,normal,RSSSF
+2003-0075,Presidente Hayes,David Coronel,,,normal,RSSSF
+2003-0075,Presidente Hayes,Inocencio Zárate,,,normal,RSSSF
+2003-0075,Deportivo Recoleta,Wilfrido Brítez,,,normal,RSSSF
+2003-0075,Deportivo Recoleta,José Ortiz,,,normal,RSSSF
+2003-0076,Sportivo Trinidense,Christian Bogado,,,normal,RSSSF
+2003-0078,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0078,3 de Febrero,Víctor Ferreira,,,normal,RSSSF
+2003-0079,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2003-0080,Cerro Corá,Carlos Alberto González,,,normal,RSSSF
+2003-0081,Presidente Hayes,Milner Ríos,,,normal,RSSSF
+2003-0082,General Caballero,Elio Mora,,,normal,RSSSF
+2003-0082,General Caballero,Elvio Sandoval,,,normal,RSSSF
+2003-0082,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0082,Sportivo Trinidense,Julio Villagra,,,normal,RSSSF
+2003-0083,Universal de Encarnación,Leandro Da Silva,,,normal,RSSSF
+2003-0083,Universal de Encarnación,Catalino Bernal,,,normal,RSSSF
+2003-0083,Universal de Encarnación,Fabián Benítez,,,normal,RSSSF
+2003-0084,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0084,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0085,Atlético Colegiales,Jorge Rodríguez,,,normal,RSSSF
+2003-0085,Atlético Colegiales,Antonio Sosa,,,normal,RSSSF
+2003-0085,Atlético Colegiales,Juan Benítez,,,normal,RSSSF
+2003-0085,Cerro Porteño PF,Ezio,,,normal,RSSSF
+2003-0085,Cerro Porteño PF,Wilson Méndez,,,normal,RSSSF
+2003-0086,River Plate de Asunción,Wilson Romero,,,normal,RSSSF
+2003-0086,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0086,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2003-0086,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0087,Sportivo Trinidense,Christian Bogado,,,normal,RSSSF
+2003-0087,Deportivo Recoleta,Osvaldo Mendoza,,,normal,RSSSF
+2003-0089,Sportivo Iteño,Enrique Vera,,,normal,RSSSF
+2003-0089,Nacional de Asunción,Emilio Aldama,,,normal,RSSSF
+2003-0091,Cerro Porteño PF,Ezio,,,normal,RSSSF
+2003-0091,Cerro Porteño PF,Ezio,,,normal,RSSSF
+2003-0091,Cerro Porteño PF,Darío Rambado,,,normal,RSSSF
+2003-0091,Cerro Porteño PF,Marcos Giménez,,,normal,RSSSF
+2003-0091,Sportivo Trinidense,Benicio Leguizamón,,,normal,RSSSF
+2003-0092,Nacional de Asunción,Diego Arévalos,,,normal,RSSSF
+2003-0092,River Plate de Asunción,Wilson Romero,,,normal,RSSSF
+2003-0093,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0093,Presidente Hayes,Leonardo Di Flavio,,,normal,RSSSF
+2003-0094,Cerro Corá,Carlos González,,,normal,RSSSF
+2003-0094,Cerro Corá,Carlos González,,,normal,RSSSF
+2003-0094,Atlético Colegiales,Antonio Sosa,,,normal,RSSSF
+2003-0095,Deportivo Recoleta,Carlos Kein,,,normal,RSSSF
+2003-0095,Deportivo Recoleta,Carlos Kein,,,normal,RSSSF
+2003-0095,Deportivo Recoleta,Iván Almeida,,,normal,RSSSF
+2003-0096,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0096,Sportivo Iteño,Luis Torres,,,normal,RSSSF
+2003-0096,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0096,General Caballero,Mauro Moraga,,,normal,RSSSF
+2003-0097,Presidente Hayes,Christian González,,,normal,RSSSF
+2003-0097,Nacional de Asunción,Luis Alberto Monzón,,,normal,RSSSF
+2003-0098,Universal de Encarnación,Guillermo Leguizamón,,,normal,RSSSF
+2003-0098,Universal de Encarnación,Alexis Obregón,,,normal,RSSSF
+2003-0099,Atlético Colegiales,Juan Giménez,,,normal,RSSSF
+2003-0099,3 de Febrero,Víctor Ferreira,,,normal,RSSSF
+2003-0099,3 de Febrero,Víctor Ferreira,,,normal,RSSSF
+2003-0099,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2003-0099,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2003-0099,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0100,Sportivo Trinidense,Julio Villagra,,,normal,RSSSF
+2003-0100,Sportivo Trinidense,Julio Villagra,,,normal,RSSSF
+2003-0100,Cerro Corá,Carlos González,,,normal,RSSSF
+2003-0100,Cerro Corá,Rodolfo Fernández,,,normal,RSSSF
+2003-0101,General Caballero,Elvio Sandoval,,,normal,RSSSF
+2003-0102,Sportivo Iteño,Luis Torres,,,normal,RSSSF
+2003-0102,Sportivo Iteño,Luis Torres,,,normal,RSSSF
+2003-0102,Sportivo Iteño,Gabriel Medina,,,normal,RSSSF
+2003-0102,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0102,River Plate de Asunción,Cecilio Cabrera,,,normal,RSSSF
+2003-0104,Cerro Corá,Diego Santa Cruz,,,normal,RSSSF
+2003-0105,Cerro Porteño PF,Joel Almeida,,,normal,RSSSF
+2003-0105,Cerro Porteño PF,Wilson Méndez,,,normal,RSSSF
+2003-0105,General Caballero,Gustavo Marín,,,normal,RSSSF
+2003-0106,Nacional de Asunción,Orlando Barreiro,,,normal,RSSSF
+2003-0106,Nacional de Asunción,Luis Monzón,,,normal,RSSSF
+2003-0106,Nacional de Asunción,Carlos Monsalvo,,,normal,RSSSF
+2003-0107,3 de Febrero,Alcides Sosa,,,normal,RSSSF
+2003-0107,3 de Febrero,Juan Giménez,,,normal,RSSSF
+2003-0107,Sportivo Trinidense,Cristian Bogado,,,normal,RSSSF
+2003-0108,Deportivo Recoleta,Félix Álvarez,,,normal,RSSSF
+2003-0108,Deportivo Recoleta,Gustavo Duarte,,,normal,RSSSF
+2003-0108,Sportivo Iteño,finished on Sep 8 due Luis Torres,,,normal,RSSSF
+2003-0108,Sportivo Iteño,Adrián Mendieta,,,contra,RSSSF
+2003-0109,Atlético Colegiales,Alberto Maíz,,,normal,RSSSF
+2003-0109,River Plate de Asunción,Wilson Romero,,,normal,RSSSF
+2003-0110,General Caballero,Elvio Sandoval,,,normal,RSSSF
+2003-0110,General Caballero,José María Rolón,,,normal,RSSSF
+2003-0110,Cerro Corá,Brígido Borja,,,normal,RSSSF
+2003-0111,Sportivo Trinidense,Eduardo González,,,normal,RSSSF
+2003-0111,Sportivo Trinidense,Carlos Rodríguez,,,normal,RSSSF
+2003-0111,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0111,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0111,Nacional de Asunción,Orlando Bareiro,,,normal,RSSSF
+2003-0111,Nacional de Asunción,Rodrigo Cantero,,,normal,RSSSF
+2003-0111,Nacional de Asunción,Rodrigo Cantero,,,normal,RSSSF
+2003-0112,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0112,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0112,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0114,Universal de Encarnación,Néstor Fernández,,,normal,RSSSF
+2003-0114,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2003-0115,Cerro Porteño PF,Christian Olmedo,,,contra,RSSSF
+2003-0116,Cerro Corá,Carlos Alberto González,,,normal,RSSSF
+2003-0116,Cerro Corá,Rodolfo Fernández,,,normal,RSSSF
+2003-0117,3 de Febrero,Adolfo Fatecha,,,normal,RSSSF
+2003-0117,3 de Febrero,Adolfo Fatecha,,,normal,RSSSF
+2003-0117,3 de Febrero,Adolfo Fatecha,,,normal,RSSSF
+2003-0117,3 de Febrero,Adolfo Fatecha,,,normal,RSSSF
+2003-0117,3 de Febrero,Juan Jiménez,,,normal,RSSSF
+2003-0117,General Caballero,Ceferino Villagra,,,normal,RSSSF
+2003-0117,General Caballero,Elio Mora,,,normal,RSSSF
+2003-0117,General Caballero,Evert Martínez,,,normal,RSSSF
+2003-0118,River Plate de Asunción,Cecilio Cabrera,,,normal,RSSSF
+2003-0118,River Plate de Asunción,Clovis dos Santos,,,normal,RSSSF
+2003-0118,River Plate de Asunción,Clovis dos Santos,,,normal,RSSSF
+2003-0118,Sportivo Trinidense,Julio Villagra,,,normal,RSSSF
+2003-0121,Sportivo Iteño,Florencio Villalba,,,normal,RSSSF
+2003-0122,Presidente Hayes,Christian González,,,normal,RSSSF
+2003-0122,Presidente Hayes,Christian González,,,normal,RSSSF
+2003-0122,Presidente Hayes,Silvino Trinidad,,,normal,RSSSF
+2003-0123,Universal de Encarnación,Néstor Fernández,,,normal,RSSSF
+2003-0123,River Plate de Asunción,Cecilio Cabrera,,,normal,RSSSF
+2003-0123,River Plate de Asunción,Julio Gómez,,,normal,RSSSF
+2003-0124,Deportivo Recoleta,José Ortiz,,,normal,RSSSF
+2003-0124,3 de Febrero,Juan Giménez,,,normal,RSSSF
+2003-0124,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0125,Cerro Porteño PF,Ezio,,,normal,RSSSF
+2003-0128,Cerro Porteño PF,Wilson Méndez,,,normal,RSSSF
+2003-0129,Nacional de Asunción,Luis Monzón,,,normal,RSSSF
+2003-0129,Nacional de Asunción,Pánfilo Escobar,,,normal,RSSSF
+2003-0130,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2003-0131,Presidente Hayes,Omar Ibarrola,,,normal,RSSSF
+2003-0131,Presidente Hayes,Omar Ibarrola,,,normal,RSSSF
+2003-0131,Presidente Hayes,Juan Cardozo,,,contra,RSSSF
+2003-0131,Universal de Encarnación,Carlos Obregón,,,normal,RSSSF
+2003-0131,Universal de Encarnación,Fabián Benítez,,,normal,RSSSF
+2003-0132,Atlético Colegiales,Derlis González,,,normal,RSSSF
+2003-0132,Atlético Colegiales,Héctor Velásquez,,,normal,RSSSF
+2003-0132,Sportivo Trinidense,Julio Villagra,,,normal,RSSSF
+2003-0134,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2003-0134,3 de Febrero,Nery Quintana,,,normal,RSSSF
+2003-0134,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0134,3 de Febrero,Juan Giménez,,,normal,RSSSF
+2003-0134,River Plate de Asunción,Takuma Sugano,,,normal,RSSSF
+2003-0134,River Plate de Asunción,Fernando López,,,normal,RSSSF
+2003-0135,General Caballero,Mauro Moraga,,,normal,RSSSF
+2003-0135,General Caballero,Nicolás Burtovoy,,,normal,RSSSF
+2003-0135,River Plate de Asunción,Sergio Arriola,,,normal,RSSSF
+2003-0136,3 de Febrero,César Avalos,,,contra,RSSSF
+2003-0136,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0137,River Plate de Asunción,Laercio Rodríguez,,,normal,RSSSF
+2003-0137,River Plate de Asunción,André De Souza,,,normal,RSSSF
+2003-0137,Cerro Corá,Máximo Giménez,,,normal,RSSSF
+2003-0137,Cerro Corá,Alejandro Riveros,,,normal,RSSSF
+2003-0137,Cerro Corá,Carlos Borja,,,normal,RSSSF
+2003-0138,General Caballero,Ignacio Paniagua,,,normal,RSSSF
+2003-0138,General Caballero,Luciano Peralta,,,normal,RSSSF
+2003-0138,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2003-0138,3 de Febrero,Patrocinio Samudio,,,normal,RSSSF
+2003-0138,3 de Febrero,Richard Romero,,,normal,RSSSF
+2003-0139,3 de Febrero,Adolfo Fatecha,92,,normal,RSSSF
+2003-0139,Tacuary,Raúl Román,77,,normal,RSSSF
+2003-0139,Tacuary,Raúl Román,81,,normal,RSSSF
+2003-0140,Tacuary,Diego Canesa,58,,normal,RSSSF
+2003-0140,Tacuary,Silvio Garay,91,,normal,RSSSF
+2003-0140,3 de Febrero,Roberto Gamarra,15,,normal,RSSSF
+2003-0141,Cerro Porteño PF,Ezio,,,normal,RSSSF
+2003-0141,Cerro Porteño PF,Marcos Jiménez,,,normal,RSSSF
+2003-0141,Cerro Porteño PF,Ever Marín,,,normal,RSSSF
+2003-0141,Cerro Porteño PF,Wilfrido Miranda,,,normal,RSSSF
+2003-0141,Atlético Colegiales,Héctor Velázquez,,,normal,RSSSF
+2003-0142,Atlético Colegiales,Domingo Villalba,,,normal,RSSSF
+2003-0142,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2004-0001,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2004-0001,2 de Mayo,Josías Cardozo,,,normal,RSSSF
+2004-0001,Sportivo San Lorenzo,Marcos Arce,,,normal,RSSSF
+2004-0002,Sportivo Iteño,Gabriel Medina,,,normal,RSSSF
+2004-0002,Sportivo Iteño,Nestor Ayala,,,normal,RSSSF
+2004-0002,Sportivo Iteño,Nestor Cáceres,,,normal,RSSSF
+2004-0003,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0003,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0003,3 de Febrero,Evert Martínez,,,normal,RSSSF
+2004-0004,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0004,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0006,Fernando de la Mora,Ronald Rojas,,,normal,RSSSF
+2004-0006,3 de Febrero,Juan Giménez,,,normal,RSSSF
+2004-0007,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0007,Cerro Porteño PF,Hugo Acosta,,,normal,RSSSF
+2004-0008,Universal de Encarnación,Marcial Maciel,,,normal,RSSSF
+2004-0008,Universal de Encarnación,Marcial Maciel,,,normal,RSSSF
+2004-0008,River Plate de Asunción,Néstor Fernández,,,normal,RSSSF
+2004-0009,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0009,Sportivo Iteño,Isidro Quintana,,,normal,RSSSF
+2004-0010,Sportivo San Lorenzo,Ángel Sosa,,,contra,RSSSF
+2004-0010,Cerro Corá,José Ríos,,,normal,RSSSF
+2004-0011,Sportivo Iteño,Héctor Bobadilla,,,normal,RSSSF
+2004-0012,3 de Febrero,Vidal Cabrera,,,normal,RSSSF
+2004-0012,Universal de Encarnación,Manuel Maciel,,,normal,RSSSF
+2004-0013,General Caballero,Daniel Palacio,,,normal,RSSSF
+2004-0013,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0013,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0013,Sportivo San Lorenzo,Nelson Romero,,,normal,RSSSF
+2004-0013,Sportivo San Lorenzo,Emilio Ibarra,,,normal,RSSSF
+2004-0014,Cerro Corá,Sergio Fernández,,,normal,RSSSF
+2004-0014,Cerro Corá,Diego Santa Cruz,,,normal,RSSSF
+2004-0014,Cerro Corá,Javier González,,,normal,RSSSF
+2004-0014,Cerro Corá,Sergio Cáceres,,,normal,RSSSF
+2004-0014,Cerro Corá,Brígido Borja,,,normal,RSSSF
+2004-0014,Cerro Porteño PF,Hugo Acosta,,,normal,RSSSF
+2004-0014,Cerro Porteño PF,Arnaldo González,,,normal,RSSSF
+2004-0015,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2004-0015,2 de Mayo,Milciades Barrios,,,normal,RSSSF
+2004-0015,2 de Mayo,Adrián Acosta,,,normal,RSSSF
+2004-0015,Fernando de la Mora,Eduardo Fernández,,,normal,RSSSF
+2004-0015,Fernando de la Mora,Marcelo Cartes,,,normal,RSSSF
+2004-0016,2 de Mayo,Alcides Sosa,,,normal,RSSSF
+2004-0016,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2004-0016,3 de Febrero,Ramón Cáceres,,,normal,RSSSF
+2004-0016,3 de Febrero,Neri Quintana,,,normal,RSSSF
+2004-0017,Fernando de la Mora,Miguel Rotela,,,contra,RSSSF
+2004-0017,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0017,Cerro Corá,Diego Santa Cruz,,,normal,RSSSF
+2004-0018,Cerro Porteño PF,Hugo Acosta,,,normal,RSSSF
+2004-0018,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0018,Cerro Porteño PF,Wilson Méndez,,,normal,RSSSF
+2004-0018,Cerro Porteño PF,Carlos Pérez,,,normal,RSSSF
+2004-0018,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0018,General Caballero,Mauro Moraga,,,normal,RSSSF
+2004-0018,General Caballero,Daniel Palacio,,,normal,RSSSF
+2004-0019,Sportivo San Lorenzo,Celso Ruiz Diaz,,,normal,RSSSF
+2004-0019,Sportivo San Lorenzo,Víctor Aguilar,,,normal,RSSSF
+2004-0020,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0020,Sportivo Iteño,Carlos Jiménez,,,normal,RSSSF
+2004-0021,3 de Febrero,Richard Romero,,,normal,RSSSF
+2004-0021,3 de Febrero,Vidal Cabrera,,,normal,RSSSF
+2004-0021,3 de Febrero,Evert Martínez,,,normal,RSSSF
+2004-0022,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2004-0022,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2004-0022,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0023,Cerro Corá,Sergio Fernández,,,normal,RSSSF
+2004-0023,Cerro Corá,Javier González,,,normal,RSSSF
+2004-0023,Cerro Corá,Diego Santa Cruz,,,normal,RSSSF
+2004-0023,Cerro Corá,Adilio Mora,,,normal,RSSSF
+2004-0023,2 de Mayo,Alcides Sosa,,,normal,RSSSF
+2004-0024,Fernando de la Mora,Héctor Duarte,,,normal,RSSSF
+2004-0026,2 de Mayo,Francisco Romero,,,normal,RSSSF
+2004-0026,2 de Mayo,Alcides Sosa,,,normal,RSSSF
+2004-0026,2 de Mayo,Salustiano Candia,,,normal,RSSSF
+2004-0026,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0026,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0026,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0026,General Caballero,Silvio Velázquez,,,normal,RSSSF
+2004-0027,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2004-0028,Fernando de la Mora,Fabio Galeano,,,normal,RSSSF
+2004-0028,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0028,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2004-0028,River Plate de Asunción,Julio Irrazabal,,,normal,RSSSF
+2004-0029,Cerro Porteño PF,Armando Ovelar,,,normal,RSSSF
+2004-0029,Universal de Encarnación,Manuel Maciel,,,normal,RSSSF
+2004-0030,Sportivo San Lorenzo,Marcelo Martínez,,,normal,RSSSF
+2004-0030,Sportivo San Lorenzo,Nelson Romero,,,normal,RSSSF
+2004-0030,Sportivo San Lorenzo,Daniel Candia,,,normal,RSSSF
+2004-0030,Sportivo San Lorenzo,Daniel Ortiz,,,normal,RSSSF
+2004-0030,Sportivo Iteño,Néstor Cáceres,,,normal,RSSSF
+2004-0031,3 de Febrero,Óscar Cardozo,,,normal,RSSSF
+2004-0031,3 de Febrero,Óscar Cardozo,,,normal,RSSSF
+2004-0032,Sportivo Iteño,Nestor Cáceres,,,normal,RSSSF
+2004-0032,Sportivo Iteño,Nestor Cáceres,,,normal,RSSSF
+2004-0032,Cerro Porteño PF,Carlos Pérez,,,normal,RSSSF
+2004-0032,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0033,Universal de Encarnación,Porfirio Vigo,,,normal,RSSSF
+2004-0033,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0036,2 de Mayo,Milciades Barrios,,,normal,RSSSF
+2004-0036,2 de Mayo,Josías Cardozo,,,normal,RSSSF
+2004-0036,2 de Mayo,Rubén Aguilera,,,normal,RSSSF
+2004-0036,Universal de Encarnación,Miguel Maciel,,,normal,RSSSF
+2004-0036,Universal de Encarnación,Luis Esquivel,,,contra,RSSSF
+2004-0037,Fernando de la Mora,Miguel Argüello,,,normal,RSSSF
+2004-0038,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0039,Cerro Corá,José Ríos,,,normal,RSSSF
+2004-0039,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2004-0039,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2004-0040,Cerro Porteño PF,Wilson Méndez,,,normal,RSSSF
+2004-0041,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2004-0041,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0042,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2004-0042,Cerro Porteño PF,Carlos Pérez,,,normal,RSSSF
+2004-0043,Sportivo San Lorenzo,Víctor Aguilar,,,normal,RSSSF
+2004-0043,Sportivo San Lorenzo,Gustavo Funes,,,normal,RSSSF
+2004-0043,Fernando de la Mora,Cristian Maciel,,,normal,RSSSF
+2004-0043,Fernando de la Mora,Héctor Duarte,,,normal,RSSSF
+2004-0043,Fernando de la Mora,Sergio Jiménez,,,normal,RSSSF
+2004-0044,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0044,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0044,Sportivo Iteño,Alain Quintana,,,normal,RSSSF
+2004-0044,2 de Mayo,Julio Torres,,,normal,RSSSF
+2004-0045,Universal de Encarnación,Manuel Maciel,,,normal,RSSSF
+2004-0046,River Plate de Asunción,Cristian Martínez,,,contra,RSSSF
+2004-0046,3 de Febrero,Nery Quintana,,,normal,RSSSF
+2004-0047,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0047,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0048,Sportivo Iteño,Martín Escobar,,,normal,RSSSF
+2004-0048,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0048,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0048,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0049,Sportivo San Lorenzo,Víctor Aguilar,,,normal,RSSSF
+2004-0049,Sportivo San Lorenzo,Juan Bobadilla,,,normal,RSSSF
+2004-0050,Universal de Encarnación,Manuel Maciel,,,normal,RSSSF
+2004-0050,General Caballero,Antonio Sosa,,,contra,RSSSF
+2004-0051,General Caballero,Elio Mora,,,normal,RSSSF
+2004-0051,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0051,Sportivo Iteño,Gregorio Coronel,,,normal,RSSSF
+2004-0052,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2004-0052,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2004-0052,River Plate de Asunción,Julio Irrazábal,,,normal,RSSSF
+2004-0052,Universal de Encarnación,Manuel Maciel,,,normal,RSSSF
+2004-0054,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0054,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0054,Cerro Porteño PF,Wilson Méndez,,,normal,RSSSF
+2004-0055,Cerro Corá,Javier González,,,normal,RSSSF
+2004-0055,Cerro Corá,Diego Santa Cruz,,,normal,RSSSF
+2004-0055,Sportivo San Lorenzo,Víctor Aguilar,,,normal,RSSSF
+2004-0056,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0058,River Plate de Asunción,André de Souza,,,normal,RSSSF
+2004-0058,River Plate de Asunción,Wilson Romero,,,normal,RSSSF
+2004-0059,3 de Febrero,Nery Quintana,,,normal,RSSSF
+2004-0060,Cerro Porteño PF,Emilio Garcete,,,normal,RSSSF
+2004-0060,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0061,3 de Febrero,Nery Quintana,,,normal,RSSSF
+2004-0061,3 de Febrero,Evert Martínez,,,normal,RSSSF
+2004-0061,3 de Febrero,Evert Martínez,,,normal,RSSSF
+2004-0061,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0061,2 de Mayo,Josías Cardoso,,,normal,RSSSF
+2004-0061,2 de Mayo,Francisco Argüello,,,normal,RSSSF
+2004-0062,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0062,General Caballero,Elvio Vallejos,,,contra,RSSSF
+2004-0062,Cerro Porteño PF,Carlos Pérez,,,normal,RSSSF
+2004-0063,River Plate de Asunción,Wilson Romero,,,normal,RSSSF
+2004-0064,Cerro Corá,Diego Santa Cruz,,,normal,RSSSF
+2004-0064,Fernando de la Mora,Sergio Giménez,,,normal,RSSSF
+2004-0064,Fernando de la Mora,Rodolfo Fernández,,,normal,RSSSF
+2004-0065,Universal de Encarnación,César Brun,,,normal,RSSSF
+2004-0065,Sportivo Iteño,Néstor Ayala,,,normal,RSSSF
+2004-0066,Sportivo San Lorenzo,Celso Ruiz Díaz,,,normal,RSSSF
+2004-0066,Sportivo San Lorenzo,Celso Ruiz Díaz,,,normal,RSSSF
+2004-0066,Sportivo San Lorenzo,Abraham Guerrero,,,normal,RSSSF
+2004-0066,Sportivo San Lorenzo,Nelson Romero,,,normal,RSSSF
+2004-0066,Sportivo San Lorenzo,Néstor Benítez,,,contra,RSSSF
+2004-0066,Sportivo San Lorenzo,Daniel Candia,,,normal,RSSSF
+2004-0067,Sportivo Iteño,Carlos Jiménez,,,normal,RSSSF
+2004-0067,3 de Febrero,Richard Romero,,,normal,RSSSF
+2004-0068,2 de Mayo,Hugo Saldanha,,,normal,RSSSF
+2004-0068,2 de Mayo,Alcides Sosa,,,normal,RSSSF
+2004-0068,2 de Mayo,Josías Cardoso,,,normal,RSSSF
+2004-0068,2 de Mayo,Adrián Acosta,,,normal,RSSSF
+2004-0069,Cerro Porteño PF,Eder Godoy,,,normal,RSSSF
+2004-0071,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2004-0071,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0071,Cerro Corá,Oscar Mosqueda,,,normal,RSSSF
+2004-0072,General Caballero,Antonio Palacio,,,normal,RSSSF
+2004-0072,General Caballero,Antonio Palacio,,,normal,RSSSF
+2004-0072,General Caballero,Antonio Palacio,,,normal,RSSSF
+2004-0072,2 de Mayo,Leonardo Cunha,,,normal,RSSSF
+2004-0073,River Plate de Asunción,Wilson Romero,,,normal,RSSSF
+2004-0073,River Plate de Asunción,Jailson Alves,,,normal,RSSSF
+2004-0073,River Plate de Asunción,Jorge López,,,normal,RSSSF
+2004-0074,Sportivo Iteño,Isidro Leguizamón,,,normal,RSSSF
+2004-0075,Universal de Encarnación,Fabián Benítez,,,normal,RSSSF
+2004-0075,Universal de Encarnación,Néstor Benítez,,,normal,RSSSF
+2004-0075,Cerro Porteño PF,Armando Ovelar,,,normal,RSSSF
+2004-0076,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0076,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0078,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0078,Universal de Encarnación,Alexis Obregón,,,normal,RSSSF
+2004-0078,Universal de Encarnación,Javier Franco,,,normal,RSSSF
+2004-0079,Cerro Porteño PF,Gustavo Orué,,,normal,RSSSF
+2004-0079,Sportivo Iteño,Gabriel Medina,,,normal,RSSSF
+2004-0080,2 de Mayo,Adrián Acosta,,,normal,RSSSF
+2004-0080,2 de Mayo,Edison Jiménez,,,normal,RSSSF
+2004-0080,River Plate de Asunción,Nery Fernández,,,normal,RSSSF
+2004-0081,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0081,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0081,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0081,3 de Febrero,Osvaldo Ocampos,,,contra,RSSSF
+2004-0081,General Caballero,Antonio Palacios,,,normal,RSSSF
+2004-0081,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0082,Cerro Porteño PF,Arnaldo González,,,normal,RSSSF
+2004-0084,River Plate de Asunción,Julio Irrazábal,,,normal,RSSSF
+2004-0085,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0085,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0086,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0086,General Caballero,Adolfo Fatecha,,,normal,RSSSF
+2004-0086,General Caballero,Hugo Luzardi,,,normal,RSSSF
+2004-0087,Cerro Corá,Adilio Mora,,,normal,RSSSF
+2004-0087,Universal de Encarnación,Fabián Benítez,,,normal,RSSSF
+2004-0088,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2004-0089,2 de Mayo,Francisco Argüello,,,normal,RSSSF
+2004-0089,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2004-0089,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2004-0089,Sportivo Iteño,Isidro Quintana,,,normal,RSSSF
+2004-0090,Cerro Porteño PF,Armando Ovelar,,,normal,RSSSF
+2004-0090,Cerro Porteño PF,Diego Espínola,,,normal,RSSSF
+2004-0090,Cerro Porteño PF,Diego Espínola,,,normal,RSSSF
+2004-0090,Cerro Porteño PF,Diego Espínola,,,normal,RSSSF
+2004-0090,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
+2004-0090,3 de Febrero,Roberto Gamarra,,,normal,RSSSF
+2004-0090,3 de Febrero,Lorenzo Cabañas,,,normal,RSSSF
+2005-0001,Sport Colombia,Julio Torres,,,contra,RSSSF
+2005-0001,Sport Colombia,Marcos Acosta,,,normal,RSSSF
+2005-0001,2 de Mayo,Mario Giménez,,,normal,RSSSF
+2005-0002,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0002,Fernando de la Mora,Gustavo Florentín,,,normal,RSSSF
+2005-0004,River Plate de Asunción,Milciades Arrúa,,,normal,RSSSF
+2005-0004,Pettirossi de Encarnación,Cristian González,,,normal,RSSSF
+2005-0005,Sol de América,Juan Godoy,,,normal,RSSSF
+2005-0005,Sol de América,Juan Godoy,,,normal,RSSSF
+2005-0006,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0006,Sport Colombia,Florencio Villalba,,,normal,RSSSF
+2005-0006,Sport Colombia,Mario Valenzuela,,,normal,RSSSF
+2005-0006,Universal de Encarnación,Fredy González,,,normal,RSSSF
+2005-0007,Sportivo Iteño,Carlos Giménez,,,normal,RSSSF
+2005-0007,Sportivo Iteño,Gaspar Miranda,,,normal,RSSSF
+2005-0007,Sportivo Iteño,Gaspar Miranda,,,normal,RSSSF
+2005-0007,Silvio Pettirossi,Eduardo Aveiro,,,normal,RSSSF
+2005-0007,Silvio Pettirossi,Eduardo Aveiro,,,normal,RSSSF
+2005-0007,Silvio Pettirossi,Óscar Romero,,,normal,RSSSF
+2005-0008,Fernando de la Mora,José Orrego,,,normal,RSSSF
+2005-0009,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0009,River Plate de Asunción,Rolando Arévalos,,,normal,RSSSF
+2005-0009,River Plate de Asunción,Hernán Torres,,,normal,RSSSF
+2005-0009,River Plate de Asunción,Celso González,,,normal,RSSSF
+2005-0010,2 de Mayo,Ever Barrientos,,,normal,RSSSF
+2005-0011,2 de Mayo,José Mendieta,,,normal,RSSSF
+2005-0011,2 de Mayo,José Mendieta,,,normal,RSSSF
+2005-0011,2 de Mayo,José Mendieta,,,normal,RSSSF
+2005-0011,2 de Mayo,Nicolas Tintel,,,normal,RSSSF
+2005-0011,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0012,Sport Colombia,Florencio Villalba,,,normal,RSSSF
+2005-0012,Sport Colombia,Hugo Notario,,,normal,RSSSF
+2005-0012,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0013,Universal de Encarnación,Néstor Monges,,,normal,RSSSF
+2005-0014,Fernando de la Mora,Héctor Velázquez,,,normal,RSSSF
+2005-0014,Fernando de la Mora,Héctor Velázquez,,,normal,RSSSF
+2005-0014,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0014,Sportivo Iteño,Isidro Quintana,,,normal,RSSSF
+2005-0014,Sportivo Iteño,Carlos Juárez,,,normal,RSSSF
+2005-0016,Silvio Pettirossi,Josías Cardozo,,,normal,RSSSF
+2005-0016,Silvio Pettirossi,Josías Cardozo,,,normal,RSSSF
+2005-0016,Silvio Pettirossi,Luis Molina,,,normal,RSSSF
+2005-0016,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0017,Universal de Encarnación,Martín Chávez,,,normal,RSSSF
+2005-0017,Fernando de la Mora,Fabio Galeano,,,normal,RSSSF
+2005-0017,Fernando de la Mora,Gustavo Ramírez,,,normal,RSSSF
+2005-0017,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0018,Sportivo Iteño,Gabriel Medina,,,normal,RSSSF
+2005-0018,Sportivo Iteño,Isidro Leguizamón,,,normal,RSSSF
+2005-0018,Sportivo Iteño,Héctor Bobadilla,,,normal,RSSSF
+2005-0018,River Plate de Asunción,Pedro Samudio,,,normal,RSSSF
+2005-0018,River Plate de Asunción,Ariel Aquino,,,normal,RSSSF
+2005-0019,2 de Mayo,Salustiano Candia,,,normal,RSSSF
+2005-0019,2 de Mayo,Ever Barrientos,,,normal,RSSSF
+2005-0020,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0020,Cerro Porteño PF,Cristian Ferreira,,,normal,RSSSF
+2005-0020,Pettirossi de Encarnación,Jorge González,,,normal,RSSSF
+2005-0020,Pettirossi de Encarnación,Jorge González,,,normal,RSSSF
+2005-0020,Pettirossi de Encarnación,José Díaz,,,normal,RSSSF
+2005-0021,2 de Mayo,Salustiano Candia,,,normal,RSSSF
+2005-0021,Sportivo Iteño,Carlos Giménez´,,,normal,RSSSF
+2005-0022,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0022,Sport Colombia,César Bordaberry,,,normal,RSSSF
+2005-0022,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0022,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0022,Cerro Porteño PF,Antonio Román,,,normal,RSSSF
+2005-0022,Cerro Porteño PF,Antonio Román,,,normal,RSSSF
+2005-0022,Cerro Porteño PF,Aldo Echeverría,,,normal,RSSSF
+2005-0022,Cerro Porteño PF,Cristian Ferreira,,,normal,RSSSF
+2005-0023,Fernando de la Mora,Osvaldo Peralta,,,normal,RSSSF
+2005-0023,Silvio Pettirossi,Eduardo Aveiro,,,normal,RSSSF
+2005-0023,Silvio Pettirossi,Eduardo Aveiro,,,normal,RSSSF
+2005-0023,Silvio Pettirossi,Diego Martínez,,,normal,RSSSF
+2005-0024,Pettirossi de Encarnación,Celso Cantero,,,normal,RSSSF
+2005-0024,Pettirossi de Encarnación,Gustavo Benítez,,,normal,RSSSF
+2005-0024,Sol de América,Raúl Ducló,,,normal,RSSSF
+2005-0024,Sol de América,Raúl Ducló,,,normal,RSSSF
+2005-0025,Universal de Encarnación,José Trinntamer,,,normal,RSSSF
+2005-0025,Universal de Encarnación,Máximo Giménez,,,normal,RSSSF
+2005-0026,Fernando de la Mora,Héctor Salinas,,,normal,RSSSF
+2005-0026,Fernando de la Mora,Fabio Galeano,,,normal,RSSSF
+2005-0026,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0026,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0027,Silvio Pettirossi,Josías Cardozo,,,normal,RSSSF
+2005-0027,Silvio Pettirossi,Eduardo Aveiro,,,normal,RSSSF
+2005-0027,Silvio Pettirossi,Víctor Servián,,,normal,RSSSF
+2005-0027,Silvio Pettirossi,Óscar Romero,,,normal,RSSSF
+2005-0027,River Plate de Asunción,Pedro Samudio,,,normal,RSSSF
+2005-0029,Sportivo Iteño,Héctor Bobadilla,,,normal,RSSSF
+2005-0030,Sol de América,Carlos Vecca,,,normal,RSSSF
+2005-0030,Sol de América,Aldo Sanabria,,,normal,RSSSF
+2005-0030,Sol de América,Juan Godoy,,,normal,RSSSF
+2005-0030,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0030,Cerro Porteño PF,Christian Ferreira,,,normal,RSSSF
+2005-0031,Sport Colombia,Prisciliano González,,,normal,RSSSF
+2005-0031,Sport Colombia,José Ñamandú,,,normal,RSSSF
+2005-0031,Sport Colombia,Florencio Villalba,,,normal,RSSSF
+2005-0031,Sol de América,Aldo Sanabria,,,normal,RSSSF
+2005-0031,Sol de América,Juan Godoy,,,normal,RSSSF
+2005-0032,2 de Mayo,Salustiano Candia,,,normal,RSSSF
+2005-0032,2 de Mayo,Derlis Cardozo,,,normal,RSSSF
+2005-0032,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2005-0032,2 de Mayo,José Mendieta,,,normal,RSSSF
+2005-0034,River Plate de Asunción,Kevin Díaz,,,normal,RSSSF
+2005-0034,Fernando de la Mora,Héctor Velázquez,,,normal,RSSSF
+2005-0034,Fernando de la Mora,Héctor Velázquez,,,normal,RSSSF
+2005-0034,Fernando de la Mora,Carlos Cabral,,,normal,RSSSF
+2005-0035,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0035,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0035,Sportivo Iteño,Gerardo Escobar,,,normal,RSSSF
+2005-0036,Fernando de la Mora,Héctor Salinas,,,normal,RSSSF
+2005-0036,2 de Mayo,Ever Barrientos,,,normal,RSSSF
+2005-0037,River Plate de Asunción,Blas Aquino,,,normal,RSSSF
+2005-0037,River Plate de Asunción,Hernán Torres,,,normal,RSSSF
+2005-0037,Sport Colombia,Mario Valenzuela,,,normal,RSSSF
+2005-0037,Sport Colombia,Juan C. Villamayor,,,normal,RSSSF
+2005-0038,Silvio Pettirossi,Cristian Ojeda,,,normal,RSSSF
+2005-0038,Silvio Pettirossi,Ever Marín,,,normal,RSSSF
+2005-0038,Pettirossi de Encarnación,Jorge González,,,normal,RSSSF
+2005-0039,Universal de Encarnación,Máximo Giménez,,,normal,RSSSF
+2005-0039,Universal de Encarnación,César Lezcano,,,normal,RSSSF
+2005-0039,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0039,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0039,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0040,Sportivo Iteño,Carlos Giménez,,,normal,RSSSF
+2005-0041,2 de Mayo,José Mendieta,,,normal,RSSSF
+2005-0041,2 de Mayo,Salustiano Candia,,,normal,RSSSF
+2005-0041,2 de Mayo,Sergio Giménez,,,normal,RSSSF
+2005-0042,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0042,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0042,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0042,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0042,Sport Colombia,Mauricio Pérez,,,normal,RSSSF
+2005-0042,Sportivo Iteño,Carlos Jiménez,,,normal,RSSSF
+2005-0042,Sportivo Iteño,Gerardo Escobar,,,normal,RSSSF
+2005-0043,Sol de América,Jorge Rodríguez,,,normal,RSSSF
+2005-0045,Fernando de la Mora,Carlos Cabral,,,normal,RSSSF
+2005-0045,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0046,2 de Mayo,Celso Ruiz Díaz,,,normal,RSSSF
+2005-0046,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2005-0048,River Plate de Asunción,Celso González,,,normal,RSSSF
+2005-0048,River Plate de Asunción,Celso González,,,normal,RSSSF
+2005-0048,River Plate de Asunción,Rolando Arévalos,,,normal,RSSSF
+2005-0049,Fernando de la Mora,Gustavo Florentín,,,normal,RSSSF
+2005-0051,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2005-0051,2 de Mayo,Derlis Cardozo,,,normal,RSSSF
+2005-0051,2 de Mayo,Celso Valdez,,,normal,RSSSF
+2005-0051,2 de Mayo,Hugo Ovelar,,,normal,RSSSF
+2005-0052,Sol de América,Pedro González,,,normal,RSSSF
+2005-0053,Universal de Encarnación,Ricardo Troche,,,normal,RSSSF
+2005-0054,Silvio Pettirossi,Roberto Blanco,,,normal,RSSSF
+2005-0054,Sportivo Iteño,Héctor Bobadilla,,,normal,RSSSF
+2005-0055,River Plate de Asunción,Diego Mendieta,,,normal,RSSSF
+2005-0055,River Plate de Asunción,Hernán Torres,,,normal,RSSSF
+2005-0055,Cerro Porteño PF,Aldo Echeverría,,,normal,RSSSF
+2005-0055,Cerro Porteño PF,Miguel Godoy,,,normal,RSSSF
+2005-0056,Sportivo Iteño,Hernán Castillo,,,normal,RSSSF
+2005-0056,Sportivo Iteño,Héctor Salinas,,,contra,RSSSF
+2005-0056,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0056,Fernando de la Mora,Héctor Núñez,,,normal,RSSSF
+2005-0057,Sol de América,Raúl Duclo,,,normal,RSSSF
+2005-0057,River Plate de Asunción,Diego Mendieta,,,normal,RSSSF
+2005-0057,River Plate de Asunción,Diego Mendieta,,,normal,RSSSF
+2005-0057,River Plate de Asunción,Blas Aquino,,,normal,RSSSF
+2005-0058,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0058,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0058,Pettirossi de Encarnación,Nelson Valiente,,,normal,RSSSF
+2005-0059,2 de Mayo,José Mendieta,,,normal,RSSSF
+2005-0060,Universal de Encarnación,Erick Aranda,,,normal,RSSSF
+2005-0060,Universal de Encarnación,Erick Aranda,,,normal,RSSSF
+2005-0060,Universal de Encarnación,Porfirio Vigo,,,normal,RSSSF
+2005-0060,Universal de Encarnación,Tomás Bartomeus,,,normal,RSSSF
+2005-0060,Universal de Encarnación,Ricardo Troche,,,normal,RSSSF
+2005-0060,Silvio Pettirossi,Luis Molinas,,,normal,RSSSF
+2005-0061,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0061,Sport Colombia,Mauricio Pérez,,,normal,RSSSF
+2005-0061,Sport Colombia,Florencio Villalba,,,normal,RSSSF
+2005-0061,Silvio Pettirossi,Milciades Barrios,,,normal,RSSSF
+2005-0061,Silvio Pettirossi,Josías Cardozo,,,normal,RSSSF
+2005-0064,River Plate de Asunción,Hernán Torres,,,normal,RSSSF
+2005-0064,Sportivo Iteño,Ricardo Mazzacotte,,,normal,RSSSF
+2005-0064,Sportivo Iteño,Osmar Arrúa,,,normal,RSSSF
+2005-0065,Fernando de la Mora,Héctor Núñez,,,normal,RSSSF
+2005-0065,Fernando de la Mora,Héctor Duarte,,,normal,RSSSF
+2005-0065,Fernando de la Mora,Washington Curbelo,,,normal,RSSSF
+2005-0065,Universal de Encarnación,Cristian Báez,,,normal,RSSSF
+2005-0066,Pettirossi de Encarnación,Daniel González,,,normal,RSSSF
+2005-0066,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0066,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0067,Sportivo Iteño,Isidro Leguizamón,,,normal,RSSSF
+2005-0067,2 de Mayo,Hugo Ovelar,,,normal,RSSSF
+2005-0068,Silvio Pettirossi,Gustavo Duarte,,,normal,RSSSF
+2005-0068,Silvio Pettirossi,Gustavo Duarte,,,normal,RSSSF
+2005-0068,Silvio Pettirossi,Sergio Cáceres,,,normal,RSSSF
+2005-0068,Fernando de la Mora,Héctor Núñez,,,normal,RSSSF
+2005-0068,Fernando de la Mora,Héctor Velázquez,,,normal,RSSSF
+2005-0069,Cerro Porteño PF,Ever Benítez,,,normal,RSSSF
+2005-0069,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0070,Sol de América,Jorge Rodríguez,,,normal,RSSSF
+2005-0070,Sol de América,Ramón Sosa,,,normal,RSSSF
+2005-0070,Sol de América,Antonio Todoro,,,normal,RSSSF
+2005-0071,Universal de Encarnación,José Echeverría,,,normal,RSSSF
+2005-0071,Universal de Encarnación,Erick Aranda,,,normal,RSSSF
+2005-0071,River Plate de Asunción,Hernán Torres,,,normal,RSSSF
+2005-0072,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2005-0072,Universal de Encarnación,Francisco Rodríguez,,,normal,RSSSF
+2005-0073,Sport Colombia,Milciades Arrúa,,,normal,RSSSF
+2005-0073,Sport Colombia,Alfredo Benítez,,,normal,RSSSF
+2005-0073,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0073,Fernando de la Mora,Héctor Núñez,,,normal,RSSSF
+2005-0074,River Plate de Asunción,Diego Mendieta,,,normal,RSSSF
+2005-0074,River Plate de Asunción,Diego Mendieta,,,normal,RSSSF
+2005-0074,River Plate de Asunción,Mario Maidana,,,contra,RSSSF
+2005-0074,Silvio Pettirossi,Sergio Cáceres,,,normal,RSSSF
+2005-0074,Silvio Pettirossi,Ever Marín,,,normal,RSSSF
+2005-0075,Pettirossi de Encarnación,Angel Acuña,,,normal,RSSSF
+2005-0075,Pettirossi de Encarnación,Hugo Ortiz,,,normal,RSSSF
+2005-0075,Pettirossi de Encarnación,Wilson Rojas,,,normal,RSSSF
+2005-0075,Pettirossi de Encarnación,Darío Rambado,,,normal,RSSSF
+2005-0075,Sportivo Iteño,Óscar Romero,,,normal,RSSSF
+2005-0076,Cerro Porteño PF,Atilio Cáceres,,,normal,RSSSF
+2005-0076,Sol de América,Raúl Ducló,,,normal,RSSSF
+2005-0077,Silvio Pettirossi,Diego Martínez,,,normal,RSSSF
+2005-0077,Silvio Pettirossi,Lauro Cazal,,,normal,RSSSF
+2005-0077,2 de Mayo,Sergio Giménez,,,normal,RSSSF
+2005-0077,2 de Mayo,Hugo Lucena,,,normal,RSSSF
+2005-0079,Sol de América,Florencio Villalba,,,contra,RSSSF
+2005-0079,Sol de América,Hugo Armoa,,,normal,RSSSF
+2005-0079,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0079,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0079,Sport Colombia,Casiano Delvalle,,,normal,RSSSF
+2005-0080,Sportivo Iteño,Isidro Leguizamón,,,normal,RSSSF
+2005-0081,Universal de Encarnación,Francisco Rodríguez,,,normal,RSSSF
+2005-0081,Universal de Encarnación,Néstor Monges,,,normal,RSSSF
+2005-0081,Pettirossi de Encarnación,José Villalba,,,normal,RSSSF
+2005-0082,Sport Colombia,Aníbal Pacheco,,,normal,RSSSF
+2005-0084,Pettirossi de Encarnación,Milciades Barrios,,,normal,RSSSF
+2005-0084,Pettirossi de Encarnación,Diego Martínez,,,normal,RSSSF
+2005-0084,Pettirossi de Encarnación,Luis Molinas,,,normal,RSSSF
+2005-0084,Silvio Pettirossi,Jorge González,,,normal,RSSSF
+2005-0085,Cerro Porteño PF,Nery Fernández,,,normal,RSSSF
+2005-0085,Cerro Porteño PF,Ever Cantero,,,normal,RSSSF
+2005-0086,Sol de América,Raúl Ducló,,,normal,RSSSF
+2005-0086,Sol de América,Raúl Ducló,,,normal,RSSSF
+2005-0086,Sol de América,Derlis Paredes,,,normal,RSSSF
+2005-0086,Sportivo Iteño,Osmar Arrúa,,,normal,RSSSF
+2005-0087,Universal de Encarnación,Porfirio Vigo,,,normal,RSSSF
+2005-0087,Universal de Encarnación,Porfirio Vigo,,,normal,RSSSF
+2005-0087,Sol de América,Raúl Ducló,,,normal,RSSSF
+2005-0087,Sol de América,Daniel Barco,,,normal,RSSSF
+2005-0088,River Plate de Asunción,Celso González,,,normal,RSSSF
+2005-0088,River Plate de Asunción,Luis Villalba,,,normal,RSSSF
+2005-0088,River Plate de Asunción,Hernán Torres,,,normal,RSSSF
+2005-0088,2 de Mayo,Edison Giménez,,,normal,RSSSF
+2005-0088,2 de Mayo,Hugo Ovelar,,,normal,RSSSF
+2005-0088,2 de Mayo,Eduardo Aveiro,,,normal,RSSSF
+2005-0089,Fernando de la Mora,Carlos Cabral,,,normal,RSSSF
+2005-0089,Fernando de la Mora,Carlos Goroso,,,normal,RSSSF
+2005-0089,Fernando de la Mora,Héctor Núñez,,,normal,RSSSF
+2005-0089,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2005-0090,Sportivo Iteño,Osmar Arrúa,,,normal,RSSSF
+2005-0090,Sportivo Iteño,Carlos Jiménez,,,normal,RSSSF
+2005-0090,Sportivo Iteño,Gabriel Medina,,,normal,RSSSF
+2005-0091,Silvio Pettirossi,Milciades Barrios,,,normal,RSSSF
+2005-0091,Cerro Porteño PF,Ever Cantero,,,normal,RSSSF
+2005-0092,2 de Mayo,Salustiano Candia,,,normal,RSSSF
+2005-0092,2 de Mayo,Hugo Lucena,,,normal,RSSSF
+2005-0092,2 de Mayo,Antonio Maidana,,,normal,RSSSF
+2005-0092,Fernando de la Mora,Orlando Bareiro,,,normal,RSSSF
+2006-0001,Rubio Ñu,Víctor Gómez,75,,normal,RSSSF
+2006-0001,Rubio Ñu,Víctor Gómez,78,,penalti,RSSSF
+2006-0001,Sol de América,Luis Monzón,11,,penalti,RSSSF
+2006-0002,Cerro Porteño PF,Daniel Orué,33,,normal,RSSSF
+2006-0002,Cerro Porteño PF,Edgar Valenzuela,46,,normal,RSSSF
+2006-0002,Cerro Porteño PF,Oscar Bareiro,62,,normal,RSSSF
+2006-0002,Sportivo Iteño,Oscar Arrúa,11,,normal,RSSSF
+2006-0002,Sportivo Iteño,Oscar Arrúa,44,,normal,RSSSF
+2006-0002,Sportivo Iteño,Edgar Miranda,38,,contra,RSSSF
+2006-0004,General Caballero,Miguel Acosta,12,,normal,RSSSF
+2006-0004,General Caballero,Elio Mora,32,,normal,RSSSF
+2006-0004,Sport Colombia,José Leguizamón,30,,normal,RSSSF
+2006-0004,Sport Colombia,José Leguizamón,57,,normal,RSSSF
+2006-0004,Sport Colombia,Juan Caballero,80,,normal,RSSSF
+2006-0005,Sportivo Trinidense,Fabio Brizuela,74,,normal,RSSSF
+2006-0006,Universal de Encarnación,Cristian Pérez,23,,normal,RSSSF
+2006-0006,Universal de Encarnación,José Jara,30,,normal,RSSSF
+2006-0006,Cerro Porteño PF,Hugo Acosta,72,,normal,RSSSF
+2006-0006,Cerro Porteño PF,Ever Benítez,90,,normal,RSSSF
+2006-0007,Choré Central,Carlos Neumann,67,,penalti,RSSSF
+2006-0007,Choré Central,Oscar González,,,normal,RSSSF
+2006-0008,Sol de América,Aldo Sanabria,83,,normal,RSSSF
+2006-0008,Sol de América,Pablo Zeballos,86,,normal,RSSSF
+2006-0009,Silvio Pettirossi,José Mendieta,9,,normal,RSSSF
+2006-0009,Silvio Pettirossi,José Mendieta,64,,normal,RSSSF
+2006-0009,Rubio Ñu,Aldo Echeverría,5,,contra,RSSSF
+2006-0009,Rubio Ñu,Porfirio Sosa,,,normal,RSSSF
+2006-0010,Sportivo Trinidense,Arístides Rojas,52,,normal,RSSSF
+2006-0011,General Caballero,Emilio Vargas,18,,normal,RSSSF
+2006-0011,General Caballero,Evert Martínez,20,,normal,RSSSF
+2006-0011,General Caballero,Fernando Oliveira,54,,normal,RSSSF
+2006-0011,Silvio Pettirossi,Milciades Barrios,74,,normal,RSSSF
+2006-0012,Rubio Ñu,Víctor Gómez,79,,normal,RSSSF
+2006-0012,Rubio Ñu,Yeison Ibarrola,93,,normal,RSSSF
+2006-0012,Sportivo Iteño,Walter Benítez,13,,normal,RSSSF
+2006-0012,Sportivo Iteño,Walter Benítez,19,,normal,RSSSF
+2006-0012,Sportivo Iteño,Walter Benítez,47,,normal,RSSSF
+2006-0014,Sport Colombia,Oscar Avalos,9,,normal,RSSSF
+2006-0014,Sport Colombia,Juan Caballero,77,,normal,RSSSF
+2006-0015,Sportivo Trinidense,Juan Iturbe,35,,normal,RSSSF
+2006-0016,Rubio Ñu,Jeison Ibarrola,26,,normal,RSSSF
+2006-0017,Silvio Pettirossi,José Mendieta,38,,penalti,RSSSF
+2006-0017,Silvio Pettirossi,Osvaldo Peralta,95,,normal,RSSSF
+2006-0017,Choré Central,Alfredo Duarte,19,,normal,RSSSF
+2006-0018,Sportivo Trinidense,Arístides Rojas,26,,normal,RSSSF
+2006-0018,Sportivo Trinidense,Arístides Rojas,83,,normal,RSSSF
+2006-0018,Cerro Porteño PF,Arnaldo Villalba,6,,normal,RSSSF
+2006-0018,Cerro Porteño PF,Arnaldo Villalba,8,,normal,RSSSF
+2006-0019,Sol de América,Leo Bogado,93,,normal,RSSSF
+2006-0020,Universal de Encarnación,José Jara,61,,penalti,RSSSF
+2006-0020,Universal de Encarnación,Eric Aranda,75,,normal,RSSSF
+2006-0020,Universal de Encarnación,Porfirio Vigo,85,,normal,RSSSF
+2006-0020,Sportivo Iteño,Osmar Arrúa,20,,normal,RSSSF
+2006-0021,Rubio Ñu,Néstor Chipetee,43,,normal,RSSSF
+2006-0021,Rubio Ñu,Oscar Díaz,85,,normal,RSSSF
+2006-0021,Rubio Ñu,Víctor Gómez,90,,penalti,RSSSF
+2006-0021,Universal de Encarnación,Edison Torres,69,,normal,RSSSF
+2006-0021,Universal de Encarnación,José Jara,80,,penalti,RSSSF
+2006-0022,Sportivo Trinidense,Arístides Rojas,37,,normal,RSSSF
+2006-0022,Sportivo Trinidense,Cristian González,90,,normal,RSSSF
+2006-0023,Cerro Porteño PF,Arnaldo Villalba,10,,normal,RSSSF
+2006-0023,Cerro Porteño PF,Dani Orué,63,,normal,RSSSF
+2006-0023,Silvio Pettirossi,Tomás González,4,,normal,RSSSF
+2006-0024,Choré Central,Bernardo Limenza,63,,normal,RSSSF
+2006-0024,General Caballero,Fernando Oliveira,23,,penalti,RSSSF
+2006-0026,Sport Colombia,José Leguizamón,37,,normal,RSSSF
+2006-0026,Sport Colombia,Florencio Villalba,90,,normal,RSSSF
+2006-0026,Universal de Encarnación,Porfirio Vigo,41,,normal,RSSSF
+2006-0027,Choré Central,Néstor González,35,,normal,RSSSF
+2006-0027,Choré Central,Carlos Neumann,59,,penalti,RSSSF
+2006-0027,Rubio Ñu,Yeison Ibarrola,31,,normal,RSSSF
+2006-0029,Silvio Pettirossi,Lauro Cazal,4,,normal,RSSSF
+2006-0029,Silvio Pettirossi,Milciades Barrios,7,,normal,RSSSF
+2006-0029,Silvio Pettirossi,José Mendieta,65,,normal,RSSSF
+2006-0029,Sol de América,Leo Bogado,29,,penalti,RSSSF
+2006-0029,Sol de América,Mauro Caballero,89,,normal,RSSSF
+2006-0030,Sportivo Trinidense,Carlos Rodríguez,40,,normal,RSSSF
+2006-0030,Sportivo Trinidense,Arístides Rojas,52,,normal,RSSSF
+2006-0030,Sportivo Iteño,Mario Meza,11,,normal,RSSSF
+2006-0030,Sportivo Iteño,Rodney Martínez,26,,normal,RSSSF
+2006-0030,Sportivo Iteño,Walter Benítez,55,,normal,RSSSF
+2006-0031,Sol de América,Pablo Zeballos,58,,normal,RSSSF
+2006-0031,Sol de América,Pablo Zeballos,77,,normal,RSSSF
+2006-0031,Sol de América,Luis Acosta,87,,normal,RSSSF
+2006-0031,General Caballero,Fernando Oliveira,15,,normal,RSSSF
+2006-0032,Rubio Ñu,Oscar Díaz,38,,normal,RSSSF
+2006-0033,Universal de Encarnación,Nelson López,90,,normal,RSSSF
+2006-0033,Sportivo Trinidense,Arístides Rojas,75,,normal,RSSSF
+2006-0033,Sportivo Trinidense,Arístides Rojas,85,,normal,RSSSF
+2006-0034,Sportivo Iteño,Walter Benítez,81,,normal,RSSSF
+2006-0034,Silvio Pettirossi,Roberto Blanco,94,,normal,RSSSF
+2006-0035,Cerro Porteño PF,Miguel Godoy,77,,normal,RSSSF
+2006-0036,Cerro Porteño PF,Ever Benítez,18,,normal,RSSSF
+2006-0036,Cerro Porteño PF,Arnaldo Villalba,49,,normal,RSSSF
+2006-0036,Cerro Porteño PF,Francisco López,76,,normal,RSSSF
+2006-0037,Choré Central,Carlos Neumann,42,,normal,RSSSF
+2006-0037,Choré Central,Bruno Garay,84,,normal,RSSSF
+2006-0037,Sol de América,Luis Acosta,69,,normal,RSSSF
+2006-0038,General Caballero,Evert Martínez,78,,normal,RSSSF
+2006-0038,General Caballero,Cristian Fatecha,86,,normal,RSSSF
+2006-0038,Sportivo Iteño,Gabriel Medina,40,,normal,RSSSF
+2006-0039,Silvio Pettirossi,Lauro Cazal,46,,normal,RSSSF
+2006-0039,Silvio Pettirossi,Eduardo Aveiro,76,,normal,RSSSF
+2006-0039,Universal de Encarnación,Porfirio Vigo,45,,normal,RSSSF
+2006-0040,Sportivo Trinidense,Arístides Rojas,79,,normal,RSSSF
+2006-0042,Sol de América,Pablo Zeballos,10,,normal,RSSSF
+2006-0042,Sol de América,Celso Valdez,66,,normal,RSSSF
+2006-0043,Rubio Ñu,Yeison Ibarrola,50,,normal,RSSSF
+2006-0043,Sportivo Trinidense,Carlos Ortiz,28,,normal,RSSSF
+2006-0044,Sportivo Iteño,Ever Marín,48,,penalti,RSSSF
+2006-0044,Sportivo Iteño,Hernán Castillo,69,,normal,RSSSF
+2006-0046,Sport Colombia,Florencio Villalba,35,,normal,RSSSF
+2006-0046,Sport Colombia,Edgar Acosta,81,,normal,RSSSF
+2006-0046,General Caballero,Fernando Oliveira,39,,normal,RSSSF
+2006-0047,Sol de América,Luis Acosta,3,,normal,RSSSF
+2006-0047,Sol de América,Óscar Centurión,34,,normal,RSSSF
+2006-0048,Universal de Encarnación,Pablo Caballero,34,,normal,RSSSF
+2006-0048,Universal de Encarnación,Pablo Caballero,41,,normal,RSSSF
+2006-0048,Choré Central,Jorge Velázquez,49,,normal,RSSSF
+2006-0048,Choré Central,José Escurra,91,,normal,RSSSF
+2006-0049,Sportivo Trinidense,Jesús Martínez,53,,normal,RSSSF
+2006-0049,Silvio Pettirossi,Lauro Cazal,74,,normal,RSSSF
+2006-0052,Choré Central,Armín González,12,,normal,RSSSF
+2006-0052,Choré Central,Alfredo Duarte,93,,normal,RSSSF
+2006-0052,Sport Colombia,Bruno Silva,92,,normal,RSSSF
+2006-0053,Sol de América,Pablo Zeballos,47,,normal,RSSSF
+2006-0053,Sol de América,Pablo Zeballos,57,,normal,RSSSF
+2006-0053,Sol de América,Celso Valdez,51,,normal,RSSSF
+2006-0053,Sol de América,Hugo Armoa,90,,normal,RSSSF
+2006-0053,Sportivo Iteño,Carlos Jiménez,27,,normal,RSSSF
+2006-0054,Rubio Ñu,Luis Libardi,6,,normal,RSSSF
+2006-0054,Silvio Pettirossi,Oscar Bareiro,50,,normal,RSSSF
+2006-0056,Silvio Pettirossi,Aldo Echeverría,9,,normal,RSSSF
+2006-0056,Silvio Pettirossi,Roberto Blanco,37,,normal,RSSSF
+2006-0056,Silvio Pettirossi,Tomás González,70,,normal,RSSSF
+2006-0056,General Caballero,Fernando Oliveira,69,,normal,RSSSF
+2006-0057,Sportivo Iteño,Carlos Jiménez,67,,normal,RSSSF
+2006-0057,Rubio Ñu,Víctor Gómez,83,,normal,RSSSF
+2006-0058,Universal de Encarnación,Cristian Pérez,49,,normal,RSSSF
+2006-0058,Sol de América,José Ortigoza,46,,normal,RSSSF
+2006-0058,Sol de América,Luis Acosta,61,,normal,RSSSF
+2006-0058,Sol de América,Luis Acosta,69,,normal,RSSSF
+2006-0059,Sport Colombia,Carlos Neumann,9,,normal,RSSSF
+2006-0059,Sport Colombia,Carlos Neumann,35,,penalti,RSSSF
+2006-0059,Sport Colombia,Carlos Neumann,45,,normal,RSSSF
+2006-0060,Sportivo Trinidense,Arístides Rojas,10,,normal,RSSSF
+2006-0060,Sportivo Trinidense,Ariel Aquino,15,,normal,RSSSF
+2006-0060,Choré Central,José Escurra,87,,normal,RSSSF
+2006-0061,Rubio Ñu,Víctor Gómez,7,,normal,RSSSF
+2006-0061,Rubio Ñu,Víctor Gómez,38,,penalti,RSSSF
+2006-0061,Rubio Ñu,Crispín Benítez,81,,normal,RSSSF
+2006-0061,General Caballero,Fernando Oliveira,73,,normal,RSSSF
+2006-0062,Choré Central,Bernardo Limenza,57,,normal,RSSSF
+2006-0063,Cerro Porteño PF,Salvador Portillo,10,,normal,RSSSF
+2006-0063,Cerro Porteño PF,Salvador Portillo,41,,normal,RSSSF
+2006-0063,Cerro Porteño PF,Francisco López,32,,normal,RSSSF
+2006-0063,Sportivo Trinidense,Sergio Torales,56,,normal,RSSSF
+2006-0064,Sol de América,José Ortigoza,9,,normal,RSSSF
+2006-0064,Sol de América,Pablo Zeballos,14,,penalti,RSSSF
+2006-0064,Sport Colombia,Víctor Ayala,20,,normal,RSSSF
+2006-0065,Sportivo Iteño,Osmar Arrúa,23,,normal,RSSSF
+2006-0065,Sportivo Iteño,Federico Cabrera,61,,normal,RSSSF
+2006-0065,Sportivo Iteño,Federico Cabrera,89,,normal,RSSSF
+2006-0065,Sportivo Iteño,Ever Marín,82,,penalti,RSSSF
+2006-0065,Universal de Encarnación,Pablo Caballero,3,,normal,RSSSF
+2006-0065,Universal de Encarnación,José Echeverría,25,,normal,RSSSF
+2006-0066,Universal de Encarnación,Daniel Godoy,88,,normal,RSSSF
+2006-0066,Rubio Ñu,Crispín Benítez,36,,normal,RSSSF
+2006-0066,Rubio Ñu,Yeison Ibarrola,50,,normal,RSSSF
+2006-0066,Rubio Ñu,Yeison Ibarrola,79,,normal,RSSSF
+2006-0066,Rubio Ñu,Joel Ojeda,89,,normal,RSSSF
+2006-0067,Sportivo Iteño,Osmar Arrúa,23,,normal,RSSSF
+2006-0068,Silvio Pettirossi,Raúl Ducló,9,,normal,RSSSF
+2006-0068,Silvio Pettirossi,Tomás González,85,,normal,RSSSF
+2006-0068,Cerro Porteño PF,Salvador Portillo,77,,normal,RSSSF
+2006-0069,Sol de América,José Ortigoza,47,,normal,RSSSF
+2006-0069,Sol de América,Luis Acosta,79,,normal,RSSSF
+2006-0070,General Caballero,Evert Martínez,6,,normal,RSSSF
+2006-0070,General Caballero,Evert Martínez,66,,normal,RSSSF
+2006-0070,General Caballero,Fernando Oliveira,38,,normal,RSSSF
+2006-0070,General Caballero,Fernando Oliveira,70,,normal,RSSSF
+2006-0070,Choré Central,José Escurra,60,,normal,RSSSF
+2006-0070,Choré Central,Wilson Romero,73,,normal,RSSSF
+2006-0071,Sol de América,Pablo Zeballos,4,,normal,RSSSF
+2006-0071,Sol de América,Pablo Zeballos,92,,normal,RSSSF
+2006-0071,Silvio Pettirossi,Raúl Ducló,85,,normal,RSSSF
+2006-0072,Universal de Encarnación,Porfirio Vigo,84,,normal,RSSSF
+2006-0073,Rubio Ñu,Víctor Gómez,49,,normal,RSSSF
+2006-0074,Cerro Porteño PF,Blas Morín,1,,normal,RSSSF
+2006-0074,Cerro Porteño PF,Francisco López,13,,normal,RSSSF
+2006-0074,General Caballero,Adrián Alonso,17,,normal,RSSSF
+2006-0075,Sportivo Iteño,Federico Cabrera,57,,normal,RSSSF
+2006-0075,Sportivo Trinidense,Cristian González,35,,normal,RSSSF
+2006-0076,Silvio Pettirossi,Lauro Cazal,56,,normal,RSSSF
+2006-0076,Sportivo Iteño,Héctor Vega,16,,normal,RSSSF
+2006-0077,General Caballero,Cristian Fatecha,92,,normal,RSSSF
+2006-0077,Sol de América,Pablo Zeballos,47,,normal,RSSSF
+2006-0078,Sport Colombia,José Leguizamón,13,,normal,RSSSF
+2006-0078,Sport Colombia,José Leguizamón,16,,normal,RSSSF
+2006-0078,Sport Colombia,Carlos Neumann,87,,normal,RSSSF
+2006-0078,Rubio Ñu,David Gómez,41,,normal,RSSSF
+2006-0078,Rubio Ñu,David Gómez,69,,normal,RSSSF
+2006-0078,Rubio Ñu,Yeison Ibarrola,54,,normal,RSSSF
+2006-0079,Choré Central,Wilson Romero,85,,normal,RSSSF
+2006-0079,Choré Central,Jorge Velázquez,88,,normal,RSSSF
+2006-0079,Cerro Porteño PF,Francisco López,35,,normal,RSSSF
+2006-0080,Sportivo Trinidense,Arístides Rojas,11,,normal,RSSSF
+2006-0080,Sportivo Trinidense,Eusebio Paiva,50,,contra,RSSSF
+2006-0080,Sportivo Trinidense,Eduardo González,52,,normal,RSSSF
+2006-0081,Sportivo Iteño,Mario Meza,28,,normal,RSSSF
+2006-0081,Sportivo Iteño,Federico Cabrera,71,,normal,RSSSF
+2006-0081,General Caballero,Cristian Fatecha,86,,normal,RSSSF
+2006-0082,Sol de América,Pablo Zeballos,41,,penalti,RSSSF
+2006-0082,Sol de América,Pablo Zeballos,84,,normal,RSSSF
+2006-0082,Sol de América,Oscar Centurión,55,,normal,RSSSF
+2006-0082,Choré Central,José Escurra,31,,normal,RSSSF
+2006-0083,Universal de Encarnación,Tomás Bartomeus,35,,normal,RSSSF
+2006-0083,Silvio Pettirossi,Raúl Ducló,30,,normal,RSSSF
+2006-0083,Silvio Pettirossi,Aldo Echeverría,63,,normal,RSSSF
+2006-0084,Sport Colombia,Florencio Villalba,55,,normal,RSSSF
+2006-0084,Sportivo Trinidense,Cristian González,56,,normal,RSSSF
+2006-0084,Sportivo Trinidense,Eduardo González,69,,normal,RSSSF
+2006-0086,General Caballero,Fernando Oliveira,7,,penalti,RSSSF
+2006-0086,General Caballero,Daniel Cuéllar,32,,normal,RSSSF
+2006-0086,General Caballero,Ricardo Giménez,72,,normal,RSSSF
+2006-0086,General Caballero,Elio Mora,73,,normal,RSSSF
+2006-0086,Universal de Encarnación,Porfirio Vigo,4,,normal,RSSSF
+2006-0086,Universal de Encarnación,Porfirio Vigo,31,,penalti,RSSSF
+2006-0087,Silvio Pettirossi,Tomás González,77,,normal,RSSSF
+2006-0088,Sol de América,Pablo Zeballos,31,,normal,RSSSF
+2006-0088,Sol de América,Pablo Zeballos,41,,penalti,RSSSF
+2006-0088,Sol de América,Pablo Zeballos,81,,normal,RSSSF
+2006-0089,Sportivo Trinidense,Carlos Ortiz,68,,penalti,RSSSF
+2006-0089,Rubio Ñu,Oscar Ayala,71,,normal,RSSSF
+2006-0090,Choré Central,Lorenzo Cardozo,90,,normal,RSSSF
+2006-0090,Sportivo Iteño,Osmar Arrúa,67,,normal,RSSSF
+2007-0001,General Díaz,Carlos Vera,24,,normal,RSSSF
+2007-0001,Fernando de la Mora,José Orrego,68,,normal,RSSSF
+2007-0001,Fernando de la Mora,Vicente Paciello,90,,normal,RSSSF
+2007-0002,Choré Central,Josías Cardoso,30,,normal,RSSSF
+2007-0002,Choré Central,Lorenzo Cardozo,42,,normal,RSSSF
+2007-0002,Rubio Ñu,Carlos Jiménez,72,,penalti,RSSSF
+2007-0003,Presidente Hayes,John Caballero,7,,normal,RSSSF
+2007-0003,Presidente Hayes,Rogelio Correa,69,,normal,RSSSF
+2007-0003,Sportivo Iteño,Federico Cabrera,27,,normal,RSSSF
+2007-0004,Silvio Pettirossi,Oscar Bareiro,29,,normal,RSSSF
+2007-0004,Silvio Pettirossi,Oscar Bareiro,42,,normal,RSSSF
+2007-0004,Silvio Pettirossi,Raúl Ducló,54,,normal,RSSSF
+2007-0004,Silvio Pettirossi,Raúl Ducló,90,,normal,RSSSF
+2007-0004,Silvio Pettirossi,Tomás González,59,,penalti,RSSSF
+2007-0004,Cerro Porteño PF,Cristian Ovelar,66,,penalti,RSSSF
+2007-0006,Presidente Hayes,Darío Lenguaza,47,,normal,RSSSF
+2007-0007,Choré Central,Rubén Castro,45,,normal,RSSSF
+2007-0008,Rubio Ñu,Víctor Bogado,11,,normal,RSSSF
+2007-0008,Rubio Ñu,Mario Meza,87,,normal,RSSSF
+2007-0008,Sportivo Iteño,Osmar Arrúa,41,,penalti,RSSSF
+2007-0012,Sportivo Iteño,Gerardo Escobar,51,,normal,RSSSF
+2007-0012,Fernando de la Mora,César Cartes,12,,normal,RSSSF
+2007-0013,Choré Central,Néstor González,63,,normal,RSSSF
+2007-0013,Cerro Porteño PF,Cristian Ovelar,17,,normal,RSSSF
+2007-0013,Cerro Porteño PF,Cristian Ovelar,46,,normal,RSSSF
+2007-0014,General Díaz,Julio César Yegros,10,,normal,RSSSF
+2007-0015,Silvio Pettirossi,Osvaldo Cohener,55,,normal,RSSSF
+2007-0015,Silvio Pettirossi,Osvaldo Cohener,68,,normal,RSSSF
+2007-0016,Rubio Ñu,Arístides Rojas,90,,normal,RSSSF
+2007-0017,Silvio Pettirossi,Osvaldo Cohener,58,,normal,RSSSF
+2007-0017,Presidente Hayes,Darío Lenguaza,76,,normal,RSSSF
+2007-0018,General Díaz,Carlos Vera,16,,normal,RSSSF
+2007-0019,General Caballero,Ricardo Giménez,68,,normal,RSSSF
+2007-0019,General Caballero,Gabriel Garcete,74,,normal,RSSSF
+2007-0019,Choré Central,Josías Cardoso,14,,normal,RSSSF
+2007-0020,Cerro Porteño PF,Cristian Ovelar,31,,normal,RSSSF
+2007-0020,Cerro Porteño PF,Nery Quintana,52,,normal,RSSSF
+2007-0020,Sportivo Iteño,Federico Cabrera,67,,normal,RSSSF
+2007-0020,Sportivo Iteño,Darío Rambado,73,,normal,RSSSF
+2007-0021,Presidente Hayes,Oscar Ledesma,69,,normal,RSSSF
+2007-0021,Fernando de la Mora,Juan Acosta,6,,normal,RSSSF
+2007-0021,Fernando de la Mora,Miguel Jorgge,91,,normal,RSSSF
+2007-0022,Rubio Ñu,Edgar Bogado,57,,normal,RSSSF
+2007-0022,Cerro Porteño PF,Mario Amarilla,82,,normal,RSSSF
+2007-0022,Cerro Porteño PF,Jhony Rolón,92,,normal,RSSSF
+2007-0023,Sportivo Iteño,Gilberto Bernal,34,,penalti,RSSSF
+2007-0023,Sportivo Iteño,Cristhian Guzmán,40,,normal,RSSSF
+2007-0023,Sportivo Iteño,Darío Rambado,79,,normal,RSSSF
+2007-0023,General Caballero,Gabriel Garcete,32,,normal,RSSSF
+2007-0024,Martín Ledesma,Ever Barrientos,74,,normal,RSSSF
+2007-0025,General Díaz,Delio Ojeda,86,,normal,RSSSF
+2007-0025,Silvio Pettirossi,Nelson López,58,,normal,RSSSF
+2007-0026,Martín Ledesma,Ever Barrientos,13,,normal,RSSSF
+2007-0026,Sportivo Iteño,Gerardo Escobar,85,,normal,RSSSF
+2007-0027,Rubio Ñu,Edgar Bogado,57,,normal,RSSSF
+2007-0028,General Díaz,Mariano Brítez,59,,penalti,RSSSF
+2007-0028,Presidente Hayes,Arnaldo Guerrero,8,,normal,RSSSF
+2007-0029,Silvio Pettirossi,Otelo Ocampos,86,,normal,RSSSF
+2007-0030,Cerro Porteño PF,Cristian Ovelar,17,,normal,RSSSF
+2007-0030,Cerro Porteño PF,Cristian Ovelar,59,,normal,RSSSF
+2007-0030,Fernando de la Mora,José Orrego,51,,normal,RSSSF
+2007-0030,Fernando de la Mora,Cristian Ojeda,66,,normal,RSSSF
+2007-0031,Sportivo Iteño,Federico Cabrera,33,,normal,RSSSF
+2007-0031,Sportivo Iteño,Javier López,57,,normal,RSSSF
+2007-0031,Silvio Pettirossi,Oscar Bareiro,59,,normal,RSSSF
+2007-0032,Rubio Ñu,Edgar Bogado,42,,normal,RSSSF
+2007-0032,Martín Ledesma,Luis Closa,88,,normal,RSSSF
+2007-0033,Presidente Hayes,Inocencio Zárate,82,,normal,RSSSF
+2007-0034,Fernando de la Mora,Juan Acosta,13,,normal,RSSSF
+2007-0034,General Caballero,Omar Gutiérrez,7,,normal,RSSSF
+2007-0035,Choré Central,Josías Cardozo,38,,normal,RSSSF
+2007-0035,General Díaz,Mariano Brítez,35,,normal,RSSSF
+2007-0036,General Díaz,Julio Yegros,16,,normal,RSSSF
+2007-0036,General Díaz,Cristian Maciel,42,,normal,RSSSF
+2007-0037,Martín Ledesma,Luis Closa,13,,normal,RSSSF
+2007-0037,Fernando de la Mora,Vicente Paciello,83,,normal,RSSSF
+2007-0037,Fernando de la Mora,Fabio Benítez,84,,contra,RSSSF
+2007-0037,Fernando de la Mora,Juan Acosta,90,,penalti,RSSSF
+2007-0038,General Caballero,Gabriel Garcete,48,,normal,RSSSF
+2007-0038,Cerro Porteño PF,Christian Ovelar,6,,normal,RSSSF
+2007-0038,Cerro Porteño PF,Christian Ovelar,59,,normal,RSSSF
+2007-0039,Silvio Pettirossi,Nelson López,58,,normal,RSSSF
+2007-0040,Presidente Hayes,Germán Segovia,87,,normal,RSSSF
+2007-0042,Sportivo Iteño,Walter López,26,,normal,RSSSF
+2007-0042,Sportivo Iteño,Federico Cabrera,65,,normal,RSSSF
+2007-0042,Sportivo Iteño,Federico Cabrera,76,,normal,RSSSF
+2007-0042,Choré Central,Arnaldo Miglio,14,,penalti,RSSSF
+2007-0043,Rubio Ñu,Edgar Bogado,83,,penalti,RSSSF
+2007-0043,General Díaz,Mariano Brítez,42,,penalti,RSSSF
+2007-0044,Presidente Hayes,Arnaldo Guerrero,82,,normal,RSSSF
+2007-0045,Silvio Pettirossi,Diego Martínez,90,1,normal,RSSSF
+2007-0046,General Caballero,Fernando Oliveira,87,,normal,RSSSF
+2007-0046,General Caballero,Aldo Paniagua,90,,normal,RSSSF
+2007-0046,Martín Ledesma,Fabio Ayala,76,,normal,RSSSF
+2007-0047,Fernando de la Mora,Juan Acosta,85,,penalti,RSSSF
+2007-0047,General Díaz,Julio Yegros,48,,normal,RSSSF
+2007-0047,General Díaz,Mariano Brítez,71,,normal,RSSSF
+2007-0048,Rubio Ñu,Cristian Ojeda,12,,normal,RSSSF
+2007-0048,Rubio Ñu,Edgar Bogado,28,,normal,RSSSF
+2007-0048,Rubio Ñu,Víctor Gómez,79,,normal,RSSSF
+2007-0049,Sportivo Iteño,Jacinto Zorrilla,13,,normal,RSSSF
+2007-0049,Sportivo Iteño,Walter López,59,,normal,RSSSF
+2007-0049,Presidente Hayes,Arnaldo Guerrero,55,,penalti,RSSSF
+2007-0050,Cerro Porteño PF,Blas Morín,37,,normal,RSSSF
+2007-0050,Silvio Pettirossi,Diego Martínez,11,,normal,RSSSF
+2007-0050,Silvio Pettirossi,Cristian Rojas,87,,normal,RSSSF
+2007-0052,General Díaz,Mariano Brítez,70,,penalti,RSSSF
+2007-0052,Cerro Porteño PF,Víctor Aguilar,44,,normal,RSSSF
+2007-0052,Cerro Porteño PF,Luis Centurión,75,,normal,RSSSF
+2007-0052,Cerro Porteño PF,Gustavo Orué,85,,normal,RSSSF
+2007-0053,Choré Central,Arnaldo Miglio,38,,normal,RSSSF
+2007-0054,Sportivo Iteño,Gilberto Bernal,60,,penalti,RSSSF
+2007-0054,Rubio Ñu,Eduardo Aveiro,6,,normal,RSSSF
+2007-0055,Silvio Pettirossi,Oscar Bareiro,36,,penalti,RSSSF
+2007-0055,Silvio Pettirossi,Tomás González,56,,normal,RSSSF
+2007-0055,General Caballero,Fernando Oliveira,28,,penalti,RSSSF
+2007-0055,General Caballero,Evert Martínez,90,,penalti,RSSSF
+2007-0056,Martín Ledesma,Ariel Aquino,33,,normal,RSSSF
+2007-0056,Martín Ledesma,Ever Barrientos,64,,normal,RSSSF
+2007-0056,Silvio Pettirossi,Carlos Goroso,34,,normal,RSSSF
+2007-0056,Silvio Pettirossi,Raúl Ducló,75,,normal,RSSSF
+2007-0057,Fernando de la Mora,Jacinto Zorrilla,8,,contra,RSSSF
+2007-0057,Fernando de la Mora,José Orrego,36,,penalti,RSSSF
+2007-0057,Sportivo Iteño,Gilberto Bernal,14,,penalti,RSSSF
+2007-0058,General Díaz,Roberto Blanco,74,,normal,RSSSF
+2007-0059,Rubio Ñu,Víctor Gómez,48,,normal,RSSSF
+2007-0060,Choré Central,Elio Mora,61,,normal,RSSSF
+2007-0060,Choré Central,Fabián Silva,91,,normal,RSSSF
+2007-0061,Presidente Hayes,Arnaldo Guerrero,21,,penalti,RSSSF
+2007-0061,Silvio Pettirossi,Raúl Ducló,6,,normal,RSSSF
+2007-0062,General Díaz,Julio César Yegros,14,,normal,RSSSF
+2007-0062,Martín Ledesma,Luis Closa,45,,penalti,RSSSF
+2007-0063,Rubio Ñu,Víctor Bogado,34,,normal,RSSSF
+2007-0063,Rubio Ñu,Cristian Ojeda,59,,normal,RSSSF
+2007-0063,Rubio Ñu,Carlos Jiménez,87,,normal,RSSSF
+2007-0063,Fernando de la Mora,Juan Alvarez,37,,normal,RSSSF
+2007-0064,Sportivo Iteño,Walter López,20,,normal,RSSSF
+2007-0064,Sportivo Iteño,Walter López,69,,normal,RSSSF
+2007-0064,Sportivo Iteño,Gilberto Bernal,64,,penalti,RSSSF
+2007-0064,Cerro Porteño PF,Blas Morín,48,,normal,RSSSF
+2007-0065,Choré Central,Elio Mora,42,,normal,RSSSF
+2007-0066,Fernando de la Mora,Juan Alvarez,21,,penalti,RSSSF
+2007-0066,Presidente Hayes,Germán Segovia,16,,normal,RSSSF
+2007-0067,General Caballero,Fernando Oliveira,4,,normal,RSSSF
+2007-0068,Cerro Porteño PF,Salvador Portillo,14,,normal,RSSSF
+2007-0069,Martín Ledesma,Fernando Sosa,40,,normal,RSSSF
+2007-0069,Choré Central,Fabián Silva,73,,normal,RSSSF
+2007-0071,Fernando de la Mora,Julio Aguilar,29,,normal,RSSSF
+2007-0071,Fernando de la Mora,Celso Valdez,69,,normal,RSSSF
+2007-0071,Fernando de la Mora,Vicente Paciello,77,,normal,RSSSF
+2007-0071,Cerro Porteño PF,Salvador Portillo,32,,normal,RSSSF
+2007-0071,Cerro Porteño PF,Pedro Britos,57,,normal,RSSSF
+2007-0071,Cerro Porteño PF,Miguel Godoy,70,,normal,RSSSF
+2007-0072,Sportivo Iteño,Walter López,87,,normal,RSSSF
+2007-0072,Martín Ledesma,Bladimiro Duarte,91,,normal,RSSSF
+2007-0072,Martín Ledesma,Rubén Martínez,92,,normal,RSSSF
+2007-0073,Rubio Ñu,Edgar Bogado,4,,normal,RSSSF
+2007-0073,Rubio Ñu,Víctor Gómez,50,,normal,RSSSF
+2007-0074,General Díaz,Julio César Yegros,84,,normal,RSSSF
+2007-0075,Choré Central,Arnaldo Miglio,24,,penalti,RSSSF
+2007-0075,Silvio Pettirossi,Nelson López,15,,normal,RSSSF
+2007-0075,Silvio Pettirossi,Otelo Ocampos,55,,penalti,RSSSF
+2007-0076,General Caballero,Aldo Paniagua,92,,normal,RSSSF
+2007-0077,Silvio Pettirossi,Raúl Ducló,12,,normal,RSSSF
+2007-0077,Sportivo Iteño,Walter López,90,,normal,RSSSF
+2007-0078,General Díaz,Julio César Yegros,66,,normal,RSSSF
+2007-0079,Cerro Porteño PF,Blas Morín,43,,normal,RSSSF
+2007-0079,Cerro Porteño PF,Salvador Portillo,62,,normal,RSSSF
+2007-0079,Cerro Porteño PF,Christian Ovelar,67,,normal,RSSSF
+2007-0079,Cerro Porteño PF,Gustavo Samaniego,78,,normal,RSSSF
+2007-0079,Presidente Hayes,Arnaldo Guerrero,76,,normal,RSSSF
+2007-0080,Martín Ledesma,Ariel Aquino,11,,normal,RSSSF
+2007-0080,Rubio Ñu,Víctor Gómez,18,,normal,RSSSF
+2007-0080,Rubio Ñu,Edgar Bogado,57,,normal,RSSSF
+2007-0081,Presidente Hayes,Gerardo Loreiro,10,,normal,RSSSF
+2007-0081,Presidente Hayes,Gerardo Loreiro,88,,normal,RSSSF
+2007-0081,Presidente Hayes,Darío Lenguaza,37,,normal,RSSSF
+2007-0081,Presidente Hayes,Arnaldo Guerrero,59,,normal,RSSSF
+2007-0082,Fernando de la Mora,Juan Acosta,55,,normal,RSSSF
+2007-0082,Fernando de la Mora,Vicente Paciello,90,3,normal,RSSSF
+2007-0083,General Díaz,Julio César Yegros,23,,normal,RSSSF
+2007-0083,Sportivo Iteño,Federico Cabrera,66,,normal,RSSSF
+2007-0084,Cerro Porteño PF,Salvador Portillo,57,,normal,RSSSF
+2007-0084,Cerro Porteño PF,Cristian Ovelar,59,,normal,RSSSF
+2007-0084,Cerro Porteño PF,Cristian Ovelar,74,,normal,RSSSF
+2007-0084,General Caballero,Antonio Palacio,36,,normal,RSSSF
+2007-0084,General Caballero,Evert Martínez,44,,penalti,RSSSF
+2007-0085,Rubio Ñu,Carlos Jiménez,54,,normal,RSSSF
+2007-0085,Rubio Ñu,Juan Carlos Benítez,86,,normal,RSSSF
+2007-0085,Silvio Pettirossi,Raúl Ducló,48,,normal,RSSSF
+2007-0085,Silvio Pettirossi,Raúl Ducló,89,,normal,RSSSF
+2007-0085,Silvio Pettirossi,Alexander González,60,,normal,RSSSF
+2007-0086,Martín Ledesma,Luis Closa,49,,penalti,RSSSF
+2007-0086,Martín Ledesma,Bladimiro Duarte,61,,normal,RSSSF
+2007-0086,Martín Ledesma,Aldo Morel,82,,normal,RSSSF
+2007-0086,Martín Ledesma,Apolonio de León,92,,normal,RSSSF
+2007-0086,Cerro Porteño PF,Cristhian Ovelar,75,,normal,RSSSF
+2007-0086,Cerro Porteño PF,Cristhian Ovelar,77,,normal,RSSSF
+2007-0086,Cerro Porteño PF,Cristhian Ovelar,87,,penalti,RSSSF
+2007-0087,Choré Central,Arnaldo Miglio,75,,normal,RSSSF
+2007-0087,Sportivo Iteño,Walter López,32,,normal,RSSSF
+2007-0087,Sportivo Iteño,Walter López,36,,normal,RSSSF
+2007-0087,Sportivo Iteño,Enrique Saucedo,73,,normal,RSSSF
+2007-0088,General Díaz,Julio Yegros,36,,normal,RSSSF
+2007-0089,General Caballero,Diego Doninelli,77,,normal,RSSSF
+2007-0090,Silvio Pettirossi,Raúl Ducló,85,,normal,RSSSF
+2008-0002,Fernando de la Mora,Fernando López,42,,normal,RSSSF
+2008-0002,Cerro Porteño PF,Benjamín Cáceres,18,,normal,RSSSF
+2008-0002,Cerro Porteño PF,Benjamín Cáceres,88,,normal,RSSSF
+2008-0003,General Caballero,Rodrigo Moreira,75,,normal,RSSSF
+2008-0003,General Caballero,Rodrigo Moreira,87,,normal,RSSSF
+2008-0003,Sport Colombia,Edison Caballero,24,,normal,RSSSF
+2008-0004,Sportivo Trinidense,Gerardo Arévalos,19,,normal,RSSSF
+2008-0004,Sportivo Iteño,Federico Cabrera,36,,normal,RSSSF
+2008-0005,Rubio Ñu,Víctor Manuel Gómez,69,,normal,RSSSF
+2008-0006,Sportivo Iteño,Walter López,50,,normal,RSSSF
+2008-0006,General Caballero,Cristian Báez,26,,normal,RSSSF
+2008-0006,General Caballero,Aldo Paniagua,64,,normal,RSSSF
+2008-0006,General Caballero,Sabino Leiva,75,,normal,RSSSF
+2008-0007,Rubio Ñu,Víctor Gómez,39,,normal,RSSSF
+2008-0008,Benjamín Aceval,Diego Florentín,42,,normal,RSSSF
+2008-0009,Sport Colombia,Robert Noguera,65,,normal,RSSSF
+2008-0009,Sport Colombia,César Bordaberry,76,,penalti,RSSSF
+2008-0009,Fernando de la Mora,Miguel Jorgge,43,,normal,RSSSF
+2008-0009,Fernando de la Mora,Enrique Saucedo,54,,normal,RSSSF
+2008-0009,Fernando de la Mora,Miguel Bareiro,88,,normal,RSSSF
+2008-0010,Cerro Porteño PF,Gustavo Orué,24,,normal,RSSSF
+2008-0010,Cerro Porteño PF,Reinaldo López,62,,normal,RSSSF
+2008-0010,Cerro Porteño PF,Reinaldo López,77,,normal,RSSSF
+2008-0010,Cerro Porteño PF,Diego Espínola,69,,normal,RSSSF
+2008-0010,Cerro Porteño PF,Benjamín Cáceres,74,,normal,RSSSF
+2008-0011,Sportivo Trinidense,Sergio Bareiro,50,,normal,RSSSF
+2008-0011,Rubio Ñu,Edgar Bogado,77,,normal,RSSSF
+2008-0013,General Díaz,Néstor Ortigoza,90,1,normal,RSSSF
+2008-0013,Sport Colombia,José Avalos,27,,normal,RSSSF
+2008-0014,Sportivo Iteño,Federico Cabrera,90,,normal,RSSSF
+2008-0015,Benjamín Aceval,Sergio Fernández,9,,normal,RSSSF
+2008-0016,Sportivo Trinidense,Cristhian Pérez,12,,normal,RSSSF
+2008-0016,Sportivo Trinidense,Julio Trinidad,30,,normal,RSSSF
+2008-0016,Presidente Hayes,Mario Lenguaza,79,,penalti,RSSSF
+2008-0017,General Caballero,Vicente Vera,25,,normal,RSSSF
+2008-0018,Fernando de la Mora,Enrique Saucedo,69,,normal,RSSSF
+2008-0020,Sport Colombia,Víctor González,37,,normal,RSSSF
+2008-0020,Sport Colombia,Robert Noguera,55,,normal,RSSSF
+2008-0021,Presidente Hayes,Mario Lenguaza,75,,penalti,RSSSF
+2008-0021,Sport Colombia,Derlis Galeano,46,,normal,RSSSF
+2008-0021,Sport Colombia,José Avalos,85,,penalti,RSSSF
+2008-0022,General Caballero,Héctor Núñez,31,,normal,RSSSF
+2008-0022,Sportivo Trinidense,Aldo Paniagua,79,,normal,RSSSF
+2008-0023,Fernando de la Mora,Fernando López,12,,penalti,RSSSF
+2008-0023,Rubio Ñu,Víctor Gómez,65,,normal,RSSSF
+2008-0024,General Díaz,Julio César Yegros,20,,normal,RSSSF
+2008-0024,General Díaz,Benicio Cañete,36,,normal,RSSSF
+2008-0024,General Díaz,Víctor Hugo Cabrera,73,,normal,RSSSF
+2008-0025,Cerro Porteño PF,Arnaldo González,29,,normal,RSSSF
+2008-0025,Cerro Porteño PF,Cristian Rojas,74,,normal,RSSSF
+2008-0025,Sportivo Iteño,Federico Cabrera,12,,normal,RSSSF
+2008-0026,General Caballero,Sabino Leiva,48,,normal,RSSSF
+2008-0027,Sportivo Trinidense,Gerardo Arévalos,75,,normal,RSSSF
+2008-0027,Sportivo Trinidense,Héctor Núñez,82,,penalti,RSSSF
+2008-0027,Fernando de la Mora,Fernando López,15,,normal,RSSSF
+2008-0027,Fernando de la Mora,Fernando López,56,,normal,RSSSF
+2008-0027,Fernando de la Mora,Fernando López,65,,normal,RSSSF
+2008-0027,Fernando de la Mora,Francisco González,88,,normal,RSSSF
+2008-0029,Benjamín Aceval,Edgar Rolón,27,,normal,RSSSF
+2008-0029,Benjamín Aceval,Raúl Carballo,48,,normal,RSSSF
+2008-0029,Benjamín Aceval,Diego David Ortiz,70,,normal,RSSSF
+2008-0029,Cerro Porteño PF,Salvador Portillo,42,,normal,RSSSF
+2008-0030,Sportivo Iteño,Gabriel Castillo,75,,penalti,RSSSF
+2008-0030,Sportivo Iteño,Gabriel Castillo,80,,penalti,RSSSF
+2008-0030,Sport Colombia,Edison Caballero,4,,normal,RSSSF
+2008-0030,Sport Colombia,Víctor González,44,,penalti,RSSSF
+2008-0030,Sport Colombia,Robert Noguera,69,,normal,RSSSF
+2008-0032,General Díaz,Christian Pérez,18,,contra,RSSSF
+2008-0032,Sportivo Trinidense,Héctor Núñez,75,,normal,RSSSF
+2008-0033,Sport Colombia,José Leguizamón,12,,normal,RSSSF
+2008-0033,Sport Colombia,José Avalos,19,,normal,RSSSF
+2008-0033,Benjamín Aceval,Sergio Fernández,32,,penalti,RSSSF
+2008-0036,Presidente Hayes,Mario Lenguaza,5,,penalti,RSSSF
+2008-0037,General Caballero,Vicente Vera,70,,penalti,RSSSF
+2008-0037,General Díaz,Delio Ojeda,90,3,normal,RSSSF
+2008-0038,Sportivo Trinidense,Héctor Núñez,64,,normal,RSSSF
+2008-0039,Rubio Ñu,Fredy Vera,47,,normal,RSSSF
+2008-0039,Rubio Ñu,Víctor Gómez,75,,normal,RSSSF
+2008-0040,Sportivo Iteño,David Toledo,12,,normal,RSSSF
+2008-0042,General Díaz,Brígido Borja,53,,normal,RSSSF
+2008-0043,General Caballero,Aldo Paniagua,28,,normal,RSSSF
+2008-0044,Sportivo Iteño,Gabriel Castillo,8,,penalti,RSSSF
+2008-0044,Sportivo Iteño,Marcos Acosta,20,,normal,RSSSF
+2008-0044,Rubio Ñu,Arnaldo Guerrero,45,2,penalti,RSSSF
+2008-0044,Rubio Ñu,Fredy Vera,56,,normal,RSSSF
+2008-0045,Sport Colombia,Édison Caballero,78,,normal,RSSSF
+2008-0045,Sportivo Trinidense,Adolfo Fatecha,61,,normal,RSSSF
+2008-0045,Sportivo Trinidense,Javier Espínola,78,,normal,RSSSF
+2008-0047,Cerro Porteño PF,Arnaldo Pereira,9,,normal,RSSSF
+2008-0047,Cerro Porteño PF,Salvador Portillo,44,,normal,RSSSF
+2008-0047,Cerro Porteño PF,Armando Ovelar,73,,normal,RSSSF
+2008-0047,Cerro Porteño PF,Gustavo Orué,82,,normal,RSSSF
+2008-0047,Fernando de la Mora,Fernando López,3,,normal,RSSSF
+2008-0047,Fernando de la Mora,Fernando López,42,,normal,RSSSF
+2008-0048,Sport Colombia,José Leguizamón,8,,normal,RSSSF
+2008-0048,Sport Colombia,Edison Caballero,67,,normal,RSSSF
+2008-0048,Sport Colombia,Juan Caballero,90,2,normal,RSSSF
+2008-0048,General Caballero,Sabino Leiva,62,,normal,RSSSF
+2008-0048,General Caballero,Carlos Cabral,86,,normal,RSSSF
+2008-0049,Sportivo Iteño,Gabriel Castillo,85,,penalti,RSSSF
+2008-0051,Cerro Porteño PF,Gustavo Orué,70,,normal,RSSSF
+2008-0052,Presidente Hayes,Gerardo Loreiro,69,,normal,RSSSF
+2008-0052,Presidente Hayes,Christian Molas,77,,normal,RSSSF
+2008-0052,Rubio Ñu,Arnaldo Guerrero,29,,normal,RSSSF
+2008-0052,Rubio Ñu,Jorge Cardozo,88,,normal,RSSSF
+2008-0053,Sportivo Trinidense,Armando Brítez,15,,normal,RSSSF
+2008-0053,Sportivo Trinidense,Adolfo Fatecha,51,,normal,RSSSF
+2008-0053,Sportivo Trinidense,Miguel Alvarez,82,,normal,RSSSF
+2008-0053,Benjamín Aceval,Víctor Hugo Ortiz,47,,normal,RSSSF
+2008-0054,Fernando de la Mora,Cristino Jara,2,,normal,RSSSF
+2008-0054,Fernando de la Mora,Víctor Avalos,7,,normal,RSSSF
+2008-0054,Sport Colombia,César Bordaberry,17,,normal,RSSSF
+2008-0055,General Caballero,Vicente Vera,12,,normal,RSSSF
+2008-0055,General Caballero,Carlos Cabral,64,,normal,RSSSF
+2008-0055,Sportivo Iteño,Osmar Arrúa,33,,normal,RSSSF
+2008-0055,Sportivo Iteño,Edgar Ferreira,45,,normal,RSSSF
+2008-0055,Sportivo Iteño,Marcelino Castro,86,,normal,RSSSF
+2008-0056,Sport Colombia,Edison Caballero,19,,normal,RSSSF
+2008-0056,Sport Colombia,José Leguizamón,56,,normal,RSSSF
+2008-0056,General Díaz,Sergio Jiménez,1,,normal,RSSSF
+2008-0057,Rubio Ñu,Víctor Gómez,45,1,normal,RSSSF
+2008-0058,Cerro Porteño PF,Armando Ovelar,63,,normal,RSSSF
+2008-0058,Presidente Hayes,Celso Sánchez,59,,normal,RSSSF
+2008-0059,Sportivo Iteño,Gerardo Escobar,49,,normal,RSSSF
+2008-0059,Fernando de la Mora,Fernando López,12,,normal,RSSSF
+2008-0060,Benjamín Aceval,Diego David Ortiz,28,,normal,RSSSF
+2008-0060,Benjamín Aceval,Rubén González,45,,normal,RSSSF
+2008-0060,General Caballero,Rodrigo Moreira,12,,normal,RSSSF
+2008-0060,General Caballero,Evert Martínez,83,,normal,RSSSF
+2008-0060,General Caballero,Elio Mora,90,2,normal,RSSSF
+2008-0061,General Díaz,Alexis Ramírez,83,,penalti,RSSSF
+2008-0062,Sportivo Trinidense,Eduardo González,60,,normal,RSSSF
+2008-0063,General Caballero,Sabino Leiva,29,,normal,RSSSF
+2008-0063,Rubio Ñu,Víctor Gómez,41,,normal,RSSSF
+2008-0064,Benjamín Aceval,Diego David Ortiz,15,,normal,RSSSF
+2008-0065,Sport Colombia,Derlis Galeano,2,,normal,RSSSF
+2008-0065,Sport Colombia,Robert Noguera,55,,normal,RSSSF
+2008-0065,Sport Colombia,Nilson Cubilla,77,,normal,RSSSF
+2008-0066,Sport Colombia,Juan Caballero,89,,penalti,RSSSF
+2008-0066,Presidente Hayes,Inocencio Zárate,55,,normal,RSSSF
+2008-0067,Cerro Porteño PF,Luis Ovelar,34,,normal,RSSSF
+2008-0067,Cerro Porteño PF,Gustavo Samaniego,40,,normal,RSSSF
+2008-0068,Benjamín Aceval,Gustavo Florentín,16,,penalti,RSSSF
+2008-0068,General Díaz,Julio César Yegros,2,,normal,RSSSF
+2008-0068,General Díaz,Darío Benítez,43,,normal,RSSSF
+2008-0069,Rubio Ñu,Luis Closa,37,,normal,RSSSF
+2008-0069,Rubio Ñu,Víctor Gómez,45,,normal,RSSSF
+2008-0069,Rubio Ñu,José Ñamandú,70,,normal,RSSSF
+2008-0069,Rubio Ñu,José Ñamandú,82,,normal,RSSSF
+2008-0069,Rubio Ñu,Edgar Alonso,87,,normal,RSSSF
+2008-0070,Sportivo Trinidense,Julio Trinidad,25,,normal,RSSSF
+2008-0071,Fernando de la Mora,José Flecha,56,,normal,RSSSF
+2008-0071,Fernando de la Mora,Favio López,61,,normal,RSSSF
+2008-0071,Sportivo Trinidense,Sergio Bareiro,7,,normal,RSSSF
+2008-0072,General Díaz,Mariano Brítez,5,,normal,RSSSF
+2008-0072,General Díaz,Mariano Brítez,26,,normal,RSSSF
+2008-0072,Rubio Ñu,Arnaldo Guerrero,10,,normal,RSSSF
+2008-0072,Rubio Ñu,Ricardo Noguera,14,,normal,RSSSF
+2008-0072,Rubio Ñu,Alexis Ramírez,78,,contra,RSSSF
+2008-0073,Sport Colombia,Felipe Domínguez,18,,normal,RSSSF
+2008-0073,Sport Colombia,José Leguizamón,35,,normal,RSSSF
+2008-0073,Sport Colombia,Cristian Avalos,61,,normal,RSSSF
+2008-0073,Sportivo Iteño,Gabriel Castillo,78,,penalti,RSSSF
+2008-0074,General Caballero,Aldo Paniagua,5,,normal,RSSSF
+2008-0077,Sportivo Iteño,Gerardo Ocampos,33,,normal,RSSSF
+2008-0077,Sportivo Iteño,Gerardo Escobar,70,,normal,RSSSF
+2008-0077,Sportivo Iteño,Gabriel Castillo,90,,normal,RSSSF
+2008-0077,Presidente Hayes,José Núñez,77,,normal,RSSSF
+2008-0078,Benjamín Aceval,Edgar Rolón,67,,normal,RSSSF
+2008-0078,Sport Colombia,Edison Caballero,59,,normal,RSSSF
+2008-0079,Rubio Ñu,Fredy Vera,6,,normal,RSSSF
+2008-0079,Rubio Ñu,Víctor Gómez,57,,normal,RSSSF
+2008-0079,Rubio Ñu,Víctor Gómez,84,,normal,RSSSF
+2008-0081,Presidente Hayes,Amado González,73,,normal,RSSSF
+2008-0082,General Díaz,Mariano Brítez,86,,penalti,RSSSF
+2008-0082,General Caballero,Sabino Leiva,21,,normal,RSSSF
+2008-0083,Cerro Porteño PF,Marcos Prieta,17,,normal,RSSSF
+2008-0083,Sportivo Trinidense,Eduardo González,83,,normal,RSSSF
+2008-0084,Rubio Ñu,Luis Closa,38,,normal,RSSSF
+2008-0085,Sportivo Iteño,Gabriel Castillo,65,,normal,RSSSF
+2008-0085,Benjamín Aceval,Sergio Fernández,55,,normal,RSSSF
+2008-0086,General Caballero,Hugo Centurión,16,,normal,RSSSF
+2008-0086,General Caballero,Vicente Vera,38,,normal,RSSSF
+2008-0086,Cerro Porteño PF,Marcos Prieto,36,,normal,RSSSF
+2008-0088,Sportivo Trinidense,Carlos Ortiz,,,normal,RSSSF
+2008-0088,Sportivo Trinidense,Julio Trinidad,,,normal,RSSSF
+2008-0088,Sportivo Trinidense,Rodolfo Fernández,,,normal,RSSSF
+2008-0088,Sport Colombia,Derlis Galeano,,,normal,RSSSF
+2008-0088,Sport Colombia,Juan Caballero,,,normal,RSSSF
+2008-0089,Benjamín Aceval,Edgar Rolón,4,,normal,RSSSF
+2008-0089,Benjamín Aceval,Edgar Rolón,32,,normal,RSSSF
+2008-0089,Benjamín Aceval,Sergio Fernández,63,,normal,RSSSF
+2008-0089,Benjamín Aceval,Sergio Fernández,77,,normal,RSSSF
+2008-0089,Benjamín Aceval,Diego Daniel Ortiz,72,,normal,RSSSF
+2008-0089,Presidente Hayes,Rodrigo Morales,6,,normal,RSSSF
+2008-0090,Fernando de la Mora,Fernando López,22,,normal,RSSSF
+2008-0090,General Díaz,Rodolfo Mora,17,,normal,RSSSF
+2008-0091,3 de Febrero,Julio Martínez,50,,normal,RSSSF
+2008-0091,3 de Febrero,Armando González,69,,normal,RSSSF
+2008-0091,3 de Febrero,Armando González,90,1,normal,RSSSF
+2008-0092,3 de Febrero,Michel Godoy,55,,normal,RSSSF
+2008-0092,General Caballero,Víctor Servín,47,,normal,RSSSF
+2008-0092,General Caballero,Evert Martínez,68,,normal,RSSSF
+2009-0133,12 de Octubre,Ricardo Ortiz,27,,normal,RSSSF
+2009-0133,Sport Colombia,Alejandro Bernal,52,,normal,RSSSF
+2009-0134,Sport Colombia,Elio Mora,1,,normal,RSSSF
+2009-0134,Sport Colombia,Jose Leguizamon,89,,normal,RSSSF
+2009-0134,12 de Octubre,David Felipe Villalba,60,,normal,RSSSF
+2009-0134,12 de Octubre,Christian Fatecha,62,,normal,RSSSF

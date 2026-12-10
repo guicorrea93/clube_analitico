@@ -95,7 +95,7 @@ da América do Sul estão todas coletadas (a do Brasil é de outros agentes).
 
 ## 3. De onde continuar (pendências, em ordem)
 
-**Revisão de 03/12/2026: PARE a `par-2` até fechar o plano `docs/revisao/plano-coleta-sulamerica.md`** (137 ids; a
+**Revisão de 03/12/2026: plano `docs/revisao/plano-coleta-sulamerica.md` FECHADO em 09/12 (a `par-2` veio depois)** (137 ids; a
 correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", depois
 "Errado no ar", depois cada competição de cima para baixo. Depois de cada bloco: reimportar, `testar_carga.py`,
 `documentar.py` e escrever os ids corrigidos no fim de `docs/coleta/pedidos-sulamerica.md`.
@@ -152,8 +152,11 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   observação (`_CORRIGE_RSSSF` na col-copa e na arg-copa; `_PEN_WIKI` na chi-copa). Abertos: datas da Wikipédia nas
   edições modernas da chi-copa e da ven-copa (páginas por baixar). Com isso o plano da revisão de 03/12 está feito, fora
   os que pedem 3ª fonte, os que esperam 2026 (arg-2, col-2) e os do agente 1.
-- **09/12: datas da Wikipédia nas copas, feito, sem commit.** `datas_wiki_copas.py` (novo) e o campo `datas_wiki` da
+- **09/12: datas da Wikipédia nas copas, no GitHub (6f1dc428).** `datas_wiki_copas.py` (novo) e o campo `datas_wiki` da
   edição: 174 datas na ven-copa e 47 na chi-copa, só em jogos sem data (mesmo mandante, visitante e placar).
+- **09/12: `par-2` coletada (escopo A, ok do Guilherme em 09/12).** Recado no fim de `pedidos-sulamerica.md`; detalhe no
+  item D6 abaixo. Junto: cidades de 8 clubes na `par-copa` (Wikipédia dos clubes; Benjamín Aceval é de Villa Hayes).
+  Próxima: `ven-2` (escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -172,8 +175,8 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 3 | Colômbia (10º) | pronta `col-1` | pronta `col-copa` | pronta `col-2` (no GitHub, 02/12) |
 | 4 | Uruguai (20º) | pronta `uru-1` | pronta `uru-copa` | pronta `uru-2` (no GitHub, 02/12) |
 | 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | pronta `ecu-2` (no GitHub, 02/12) |
-| 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | **próxima** `par-2` (escopo antes) |
-| 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | falta |
+| 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | pronta `par-2` (09/12) |
+| 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | **próxima** `ven-2` (escopo antes) |
 | 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | falta |
 | 9 | Peru (52º) | pronta `per-1` | sem copa (decisão de 24/11) | falta |
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | falta |
@@ -367,6 +370,22 @@ abaixo são o histórico; o que está em aberto é esta lista.
       Stage (Torneo Finalización)", "Primera Etapa (First Stage)") como prefixo; zonas provinciais da Segunda de 1983-1988
       fora; nome genérico da tabela de 2000 resolvido pela cidade entre colchetes ("Deportivo [Quevedo]"); molde
       "{{Tabla de posiciones equipo|...}}" (2013 em diante) no wiki_tabelas. Próxima: `par-2` (escopo antes).
+    - **`par-2` PRONTA (09/12/2026; escopo A, ok do Guilherme em 09/12).** O 2º nível de cada época, 1910-2025, uma
+      edição por título de `para2champ.html` (em `data/coleta/par-2/rsssf/`): Segunda División 1910-1917, Intermedia
+      1918-1950, Segunda 1951-1963, Primera de Ascenso 1964-1996, Intermedia 1997-2025 (sem torneio em 1912, 1922,
+      1932-1936, 1947 e 2020). Código em `coleta/par-2/`, copiado da ecu-2. Números: 107 edições (28 com jogos; 79 sem:
+      1910-1997, com 1981 só tabela), 4.527 jogos, 77 clubes, 1.530 gols com autor (RSSSF 2000-2010). Fontes: RSSSF
+      (páginas anuais da par-1: 1994 final, 1999 parcial, 2000-2010; tabelas 2011-2019), Wikipédia em espanhol
+      ("División Intermedia <ano>" 1998-2025, o anexo de resultados de 2011 e a lista "Campeones por año" do artigo
+      "División Intermedia (Paraguay)", única fonte do vice antes de 1998). Conferência: 10 edições fecham, 13 com
+      divergência explicada, 84 sem tabela. Mecanismos novos: no leitor da Wikipédia, "Jornada N", coluna "Día", placar em
+      link externo, matriz com siglas sem link, `{{Partido}}` numa linha só e `{{partidos|` com "campo = valor|";
+      `Edicao.wiki_jogos` (2011: jogos do anexo), `renomeia` (final de 2011 = desempate do título), `classif_tabela`
+      (2017: tabela publicada), `parcial` (vai para a observação); `AJUSTE_PONTOS` (pontos tirados sem jogo
+      identificável); `_data_repetida` (data de rodada copiada de outra rodada sai); protestos das notas da tabela da
+      Wikipédia em `CORRIGE` (2011, 2015, 2016, 2018, 2019). Identidade: Cerro Porteño e Olimpia na 2ª são o de
+      Presidente Franco e o de Itá; "12 de Octubre" de 1937 é o de Villa Aurelia e o de 2000 o de Santo Domingo; times B
+      campeões como "(reservas)". Pendências na ficha (`documentacao/par-2.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 

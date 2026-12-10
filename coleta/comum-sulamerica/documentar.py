@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2"]
+LIGAS = ["arg-1", "uru-1", "chi-1", "col-1", "par-1", "per-1", "ecu-1", "bol-1", "ven-1", "arg-2", "col-2", "uru-2", "ecu-2", "par-2"]
 PAIS = {"arg-1": "arg", "uru-1": "uru", "chi-1": "chi", "col-1": "col", "par-1": "par", "per-1": "per", "ecu-1": "ecu", "bol-1": "bol",
-        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2"}
+        "ven-1": "ven", "arg-2": "arg2", "col-2": "col2", "uru-2": "uru2", "ecu-2": "ecu2", "par-2": "par2"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -188,6 +188,22 @@ PENDENCIAS: dict[str, list[str]] = {
         "Os promoções contra a 1ª divisão das etapas de 1974-1981 (2 a 3 jogos na Wikipédia) ficaram de fora: a página não diz "
         "de qual etapa são. Fonte que resolveria: jornais da época (El Universo, El Comercio).",
         "Sem autores dos gols (a RSSSF não traz na Serie B); a liga ecu.2 da ESPN não tem jogos; o ogol não tem a 2ª divisão.",
+    ],
+    "par-2": [
+        "Coletada em 09/12/2026 (fase 3 do plano único, 2ª divisão do Paraguai; escopo A: o 2º nível de cada época, 1910-2025). "
+        "Ainda não está no banco.",
+        "Sem jogos: 1910-1997 (só o campeão e o vice; 1981 com a tabela). Jogos parciais: 1994 (final), 1998 (semifinais e "
+        "final), 1999 (5ª rodada da liguilla final), 2000 (65 dos 112 jogos da fase de grupos; a fase final só com tabela) e "
+        "2017 (9 das 30 rodadas). Fonte que resolveria: jornais da época (ABC Color, Última Hora) e a APF.",
+        "Terceira fonte pedida: qual dos dois Cerro Porteño PF x Deportivo Capiatá de 2011 (os dois 2-1) foi o do protesto (o "
+        "ajuste de pontos está só na classificação); o River Plate x 12 de Octubre de 2013 (falta na Wikipédia); o Fernando de "
+        "la Mora 0-4 Sport Colombia de 2015 (a tabela pede outro placar); as datas da rodada 28 de 2012 e de uma rodada de "
+        "2015 (a Wikipédia repete a de outra rodada: ficaram sem data).",
+        "Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.",
+        "Na par-1, o Marte Atlético está com cidade Asunción; a Wikipédia diz Luque (campeão de 1915 e 1916 aqui). Corrigir "
+        "na par-1 numa próxima carga.",
+        "Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; "
+        "o ogol não tem a 2ª divisão paraguaia.",
     ],
 }
 

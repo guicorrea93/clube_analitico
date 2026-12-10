@@ -1852,3 +1852,43 @@ têm fases novas e 4 jogos a menos em 1988.
 
 **Para o agente 1:** recarregar ven-copa e chi-copa.
 
+
+## Recado de fim de coleta — par-2 — 09/12/2026
+
+1. **O que foi feito:** 2ª divisão paraguaia (`par-2`), o 2º nível de cada época de 1910 a 2025 (escopo A, ok do Guilherme
+   em 09/12): Segunda División (1910-1917, 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso
+   (1964-1996) e División Intermedia (1997-2025). 107 edições, uma por título da lista da RSSSF (`para2champ.html`); não
+   houve torneio em 1912, 1922, 1932-1936 e 1947, e o de 2020 foi cancelado. 4.527 jogos (28 edições com jogos), 77
+   clubes. Fontes: RSSSF (seção da 2ª divisão das páginas anuais da par-1: jogos de 1994, 1999 e 2000-2010; tabelas;
+   lista de campeões) e Wikipédia em espanhol (jogos de 1998 e 2011-2025, com o anexo de resultados de 2011; tabelas;
+   ficha e lista "Campeones por año", que é a fonte do vice antes de 1998).
+2. **Commit:** o deste recado (`Coleta 2ª divisão paraguaia (par-2): 107 edições, 4.527 jogos`).
+3. **Teste de carga:** OK (`par-2` e `par-copa`). O banco de agora não tem clubes paraguaios (rebuild parado), então os 77
+   aparecem como novos; os nomes foram conferidos com os pacotes da par-1 e da par-copa. Clubes que só a par-2 tem: os
+   das listas antigas (Villa del Salto, Vencedor de Luque, Atlético Triunfo, Deportivo Meilicke, 10 de Agosto de San
+   Lorenzo, 12 de Octubre de Villa Aurelia, 24 de Setiembre de Asunción, Atlético Sajonia) e os do interior (Caacupé FBC,
+   Choré Central, Paranaense FC, Guaraní de Trinidad, Guaraní de Fram, 12 de Junio de Villa Hayes, Sport Barrio Guaraní).
+4. **Pedidos ao banco/painel (agente 1):** carregar `par-2` (`tipo` liga, `nivel` 2) e recarregar a `par-copa`, que mudou
+   só no `clubes.csv` (cidade de 8 clubes pela página do clube na Wikipédia: Fulgencio Yegros, Liberación, Martín Ledesma,
+   Pastoreo, R.I. 3 Corrales, 29 de Setiembre, Club Oriental; Benjamín Aceval passa de "Benjamín Aceval" para Villa
+   Hayes, pois é o Club Dr. Benjamín Aceval). 79 edições sem jogos (78 só com campeão e vice; 1981 com a tabela).
+5. **Decisões:** escopo A. Campeão pela lista da RSSSF; onde a página histórica dela (`parahist`) diverge (1913, 1920,
+   1929-1932), ficam as listas da RSSSF e da Wikipédia. Vices da lista da Wikipédia; fora os de 1917 (diverge da RSSSF),
+   1940 ("Club Olimpia", da 1ª) e os anos com dois vices (1954, 1967, 1977). Cerro Porteño e Olimpia na 2ª divisão são o
+   de Presidente Franco e o de Itá; o "12 de Octubre" de 1937 é o de Villa Aurelia e o de 2000 o de Santo Domingo; os
+   times B campeões (Nacional 1910, Cerro Porteño 1920) entram como "(reservas)". Protestos das notas da tabela da
+   Wikipédia marcados como decididos fora de campo (2011, 2015, 2016, 2018, 2019). Em 2013 e 2014, cinco jogos com o
+   adversário trocado na página foram corrigidos pelo confronto que faltava (só ele fecha as tabelas). O 3 de Febrero x
+   Sportivo Iteño de 2012 entrou como W.O. (sem placar na página; as duas tabelas contam). Datas da Wikipédia que repetem
+   a de outra rodada (2012, 2015) ficaram vazias.
+6. **O que não deu (limite de fonte):** sem jogos em 1910-1997, salvo a final de 1994, as semifinais e a final de 1998 e
+   dois jogos da liguilla de 1999; 2000 com 65 dos 112 jogos da fase de grupos (e a fase final só com tabela); 2017 só
+   com as 9 primeiras rodadas (classificação pela tabela publicada). Sem autores dos gols de 2011 em diante. A ESPN não
+   tem a Intermedia; o ogol não tem a 2ª divisão paraguaia. Conferência: 10 edições fecham, 13 com divergência explicada
+   (quase toda tabela da Wikipédia que não bate com os próprios resultados, ou protestos contados pelo resultado de
+   campo), 84 sem tabela. Fonte que resolveria: jornais (ABC Color, Última Hora) e a APF.
+7. **Onde a revisão deve olhar primeiro:** 2011 (qual dos dois Cerro Porteño PF x Deportivo Capiatá foi o do protesto: o
+   ajuste de pontos está só na classificação; e os quatro jogos do Caaguazú, identificados pelas rodadas 12 a 16); 2013
+   (falta o River Plate x 12 de Octubre); 2015 (Fernando de la Mora 0-4 Sport Colombia, que a tabela não confirma); o
+   Marte Atlético, que a par-1 põe em Asunción e a Wikipédia em Luque.
+8. **Próxima competição:** `ven-2` (2ª divisão da Venezuela), pelo ranking FIFA; escopo antes.
