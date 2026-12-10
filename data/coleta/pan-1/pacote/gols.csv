@@ -1,7 +1,6 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-95-linfuna-0001,Árabe Unido,Carlos Rodríguez,,,normal,RSSSF
 1995-96-linfuna-0001,Árabe Unido,Lisandro Solís,,,normal,RSSSF
-1996-97-0062,Tauro,all games 1-0 to the winners,,,normal,RSSSF
 1997-98-0001,Tauro,R.Guevara,69,,normal,RSSSF
 1997-98-0095,Tauro,Luis Plúa,80,,normal,RSSSF
 1998-99-0003,Pan de Azúcar,Small,20,,normal,RSSSF
@@ -395,7 +394,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-apertura-0095,Plaza Amador,José Justavino,74,,normal,RSSSF
 2005-clausura-0077,San Francisco,Manuel Torres,4,,normal,RSSSF
 2005-clausura-0077,San Francisco,José Garcés,89,,normal,RSSSF
-2006-clausura-0014,Atlético Veragüense,date?,,,normal,RSSSF
 2006-clausura-0091,Árabe Unido,Alberto Cerezo,20,,normal,RSSSF
 2006-clausura-0091,San Francisco,Gabriel Torres,47,,normal,RSSSF
 2006-clausura-0091,San Francisco,Rubén Gamboa,59,,normal,RSSSF
@@ -510,7 +508,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-clausura-0038,Chepo,Gabriel Torres,19,,normal,RSSSF
 2007-clausura-0038,Árabe Unido,Publio Rodríguez,74,,normal,RSSSF
 2007-clausura-0039,Atlético Chiriquí,Benjamín Ortega,,,normal,RSSSF
-2007-clausura-0039,Atlético Chiriquí,Óscar Vargas Oct 31?,,,normal,RSSSF
+2007-clausura-0039,Atlético Chiriquí,Óscar Vargas,,,normal,RSSSF
 2007-clausura-0041,Alianza de Panamá,Ricardo Palomino,7,,normal,RSSSF
 2007-clausura-0041,Alianza de Panamá,Ricardo Palomino,78,,normal,RSSSF
 2007-clausura-0041,Plaza Amador,Engie Mitre,20,,penalti,RSSSF
@@ -545,8 +543,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-clausura-0053,Chepo,Javier de la Rosa,,,normal,RSSSF
 2007-clausura-0053,Chepo,Juan Degracia,,,normal,RSSSF
 2007-clausura-0053,Chepo,Gabriel Torres,,,normal,RSSSF
-2007-clausura-0054,Sporting San Miguelito,Anthony Basile 1-0,,,normal,RSSSF
-2007-clausura-0054,Tauro,Pablo Romero 1-1,,,normal,RSSSF
+2007-clausura-0054,Sporting San Miguelito,Anthony Basile,,,normal,RSSSF
+2007-clausura-0054,Tauro,Pablo Romero,,,normal,RSSSF
 2007-clausura-0055,Alianza de Panamá,Fernando Hurtado,,,normal,RSSSF
 2007-clausura-0055,Árabe Unido,Jair Miranda,,,normal,RSSSF
 2007-clausura-0055,Árabe Unido,Renán Adles,,,normal,RSSSF
@@ -578,7 +576,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-clausura-0068,Plaza Amador,Ricardo Buitrago,,,normal,RSSSF
 2007-clausura-0069,CD Universitario,Johny Ruiz,,,normal,RSSSF
 2007-clausura-0071,Chepo,Carlos Rodríguez,20,,normal,RSSSF
-2007-clausura-0072,San Francisco,Ángel Lombardo ~90,,,normal,RSSSF
+2007-clausura-0072,San Francisco,Ángel Lombardo,90,,normal,RSSSF
 2007-clausura-0072,Árabe Unido,Publio Rodríguez,19,,normal,RSSSF
 2007-clausura-0072,Árabe Unido,Publio Rodríguez,56,,normal,RSSSF
 2007-clausura-0072,Árabe Unido,Eduardo McTaggart,38,,penalti,RSSSF
@@ -715,7 +713,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-apertura-0034,Chepo,Gerardo Barrios,9,,normal,RSSSF
 2008-apertura-0034,Chepo,Luis Jaramillo,26,,normal,RSSSF
 2008-apertura-0034,Chepo,César Aguilar,86,,normal,RSSSF
-2008-apertura-0034,Atlético Veragüense,Alcibiades Rojas 2-1,,,normal,RSSSF
+2008-apertura-0034,Atlético Veragüense,Alcibiades Rojas,,,normal,RSSSF
 2008-apertura-0035,CD Universitario,Julio Medina,7,,normal,RSSSF
 2008-apertura-0035,CD Universitario,Julio Medina,38,,normal,RSSSF
 2008-apertura-0036,Árabe Unido,Andrés Copete,86,,normal,RSSSF
@@ -740,7 +738,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-apertura-0048,San Francisco,Eduardo Jiménez,13,,normal,RSSSF
 2008-apertura-0048,San Francisco,Alberto Zapata,71,,normal,RSSSF
 2008-apertura-0048,CD Universitario,Silvio Morelos,36,,normal,RSSSF
-2008-apertura-0048,CD Universitario,Julio Medina 45+,,,normal,RSSSF
+2008-apertura-0048,CD Universitario,Julio Medina,45,,normal,RSSSF
 2008-apertura-0050,Tauro,Brunety Hay Pino,,,normal,RSSSF
 2008-apertura-0050,Tauro,Edwin Aguilar,,,normal,RSSSF
 2008-apertura-0050,Alianza de Panamá,César Medina,,,normal,RSSSF
@@ -755,7 +753,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-apertura-0055,Plaza Amador,Alfredo Hernández,27,,normal,RSSSF
 2008-apertura-0055,Plaza Amador,Engie Mitre,66,,normal,RSSSF
 2008-apertura-0055,Atlético Veragüense,Alcibíades Rojas,26,,normal,RSSSF
-2008-apertura-0055,Atlético Veragüense,Miguel González 90+,,,normal,RSSSF
+2008-apertura-0055,Atlético Veragüense,Miguel González,90,,normal,RSSSF
 2008-apertura-0056,Alianza de Panamá,Lucio López,33,,normal,RSSSF
 2008-apertura-0056,Chepo,Carlos Martínez,48,,normal,RSSSF
 2008-apertura-0056,Chepo,Carlos Martínez,69,,normal,RSSSF
@@ -865,9 +863,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0026,Chepo,Jorge Luis González,7,,normal,RSSSF
 2008-clausura-0026,Árabe Unido,Nelson Barahona,53,,normal,RSSSF
 2008-clausura-0026,Árabe Unido,Manuel Mosquera,73,,normal,RSSSF
-2008-clausura-0027,Plaza Amador,Engi Mitre 1-0,,,normal,RSSSF
-2008-clausura-0027,Plaza Amador,Luis De León 2-0,,,normal,RSSSF
-2008-clausura-0027,Chepo,Luis Jaramillo 2-1,,,normal,RSSSF
+2008-clausura-0027,Plaza Amador,Engi Mitre,,,normal,RSSSF
+2008-clausura-0027,Plaza Amador,Luis De León,,,normal,RSSSF
+2008-clausura-0027,Chepo,Luis Jaramillo,,,normal,RSSSF
 2008-clausura-0028,Tauro,Brunett Hay,7,,normal,RSSSF
 2008-clausura-0028,Tauro,Brunett Hay,60,,normal,RSSSF
 2008-clausura-0028,Tauro,Brunett Hay,64,,penalti,RSSSF
@@ -922,7 +920,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0046,Plaza Amador,Julio Ruiz,45,,normal,RSSSF
 2008-clausura-0046,Tauro,Anel Canales,14,,normal,RSSSF
 2008-clausura-0046,Tauro,Brunett Hay,27,,normal,RSSSF
-2008-clausura-0046,Tauro,Gabriel Ríos ~90,,,normal,RSSSF
+2008-clausura-0046,Tauro,Gabriel Ríos,90,,normal,RSSSF
 2008-clausura-0047,CD Universitario,Julio Medina,72,,normal,RSSSF
 2008-clausura-0048,Chepo,Ismael Menal,11,,normal,RSSSF
 2008-clausura-0048,Chepo,Ismael Menal,27,,normal,RSSSF
@@ -971,7 +969,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0061,Árabe Unido,Amílkar Henríquez,40,,normal,RSSSF
 2008-clausura-0061,Árabe Unido,Orlando Rodríguez,68,,normal,RSSSF
 2008-clausura-0061,Árabe Unido,Publio Rodríguez,71,,normal,RSSSF
-2008-clausura-0061,Tauro,Joshua Brown 0-1,,,normal,RSSSF
+2008-clausura-0061,Tauro,Joshua Brown,,,normal,RSSSF
 2008-clausura-0062,Atlético Chiriquí,Eyber Bonaga,65,,normal,RSSSF
 2008-clausura-0062,San Francisco,Temistocles Pérez,8,,normal,RSSSF
 2008-clausura-0062,San Francisco,Alberto Zapata,27,,normal,RSSSF
@@ -998,8 +996,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0073,Sporting San Miguelito,Luis Mendoza,63,,normal,RSSSF
 2008-clausura-0073,Sporting San Miguelito,Anthony Basil,74,,normal,RSSSF
 2008-clausura-0073,CD Universitario,Johnny Ruiz,31,,normal,RSSSF
-2008-clausura-0074,Atlético Chiriquí,Clive Trottman 1-0,,,normal,RSSSF
-2008-clausura-0074,Tauro,Rolando Blackburn 1-1,,,normal,RSSSF
+2008-clausura-0074,Atlético Chiriquí,Clive Trottman,,,normal,RSSSF
+2008-clausura-0074,Tauro,Rolando Blackburn,,,normal,RSSSF
 2008-clausura-0076,Atlético Veragüense,Oscar Vargas,45,,normal,RSSSF
 2008-clausura-0077,Tauro,Edwin Aguilar,75,,normal,RSSSF
 2008-clausura-0078,Atlético Veragüense,John Fredy Mosquera,,,normal,RSSSF
@@ -1007,12 +1005,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-clausura-0078,Atlético Veragüense,César Blackman,,,normal,RSSSF
 2008-clausura-0080,San Francisco,Alberto Zapata,36,,normal,RSSSF
 2008-clausura-0080,San Francisco,Alberto Blanco,48,,normal,RSSSF
-2008-clausura-0080,San Francisco,Temístocles Pérez ~90,,,normal,RSSSF
+2008-clausura-0080,San Francisco,Temístocles Pérez,90,,normal,RSSSF
 2008-clausura-0080,Chepo,Ismael Menal,15,,normal,RSSSF
 2008-clausura-0080,Chepo,Ismael Menal,73,,normal,RSSSF
 2008-clausura-0080,Chepo,Cesar Aguilar,79,,normal,RSSSF
-2008-clausura-0081,Sporting San Miguelito,Esteban Jaén 1-1,,,normal,RSSSF
-2008-clausura-0081,Árabe Unido,Publio Rodríguez 0-1,,,normal,RSSSF
+2008-clausura-0081,Sporting San Miguelito,Esteban Jaén,,,normal,RSSSF
+2008-clausura-0081,Árabe Unido,Publio Rodríguez,,,normal,RSSSF
 2008-clausura-0082,Árabe Unido,Eduardo McTagart,12,,normal,RSSSF
 2008-clausura-0082,Árabe Unido,Eduardo McTagart,45,,normal,RSSSF
 2008-clausura-0082,Árabe Unido,Orlando Rodríguez,46,,normal,RSSSF
@@ -1176,7 +1174,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-anaprof-0034,Atlético Chiriquí,Oscar Vargas,77,,normal,RSSSF
 2009-apertura-anaprof-0034,Atlético Chiriquí,Jonathan Guerra,87,,normal,RSSSF
 2009-apertura-anaprof-0035,Sporting San Miguelito,Luis Mendoza,44,,normal,RSSSF
-2009-apertura-anaprof-0035,Sporting San Miguelito,Jhon Valenzuela79,,,normal,RSSSF
+2009-apertura-anaprof-0035,Sporting San Miguelito,Jhon Valenzuela,79,,normal,RSSSF
 2009-apertura-anaprof-0035,Chepo,Luis Jaramillo,89,,normal,RSSSF
 2009-apertura-anaprof-0036,Plaza Amador,William Aguilar,59,,normal,RSSSF
 2009-apertura-anaprof-0036,Tauro,Rolando Palma,44,,normal,RSSSF
@@ -1405,7 +1403,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0024,San Francisco,Amir Withe,85,,normal,RSSSF
 2009-apertura-0025,Árabe Unido,Orlando Rodríguez,39,,normal,RSSSF
 2009-apertura-0025,Árabe Unido,Orlando Rodríguez,89,,normal,RSSSF
-2009-apertura-0025,Árabe Unido,Eduardo McTaggart59,,,normal,RSSSF
+2009-apertura-0025,Árabe Unido,Eduardo McTaggart,59,,normal,RSSSF
 2009-apertura-0025,Plaza Amador,Wess Torres,57,,penalti,RSSSF
 2009-apertura-0027,Alianza de Panamá,César Medina,77,,normal,RSSSF
 2009-apertura-0027,CD Universitario,Johnny Ruiz,85,,normal,RSSSF
@@ -1528,7 +1526,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0067,San Francisco,Edgardo Saavedra,5,,normal,RSSSF
 2009-apertura-0067,San Francisco,Alberto Blanco,45,,normal,RSSSF
 2009-apertura-0067,San Francisco,Alberto Blanco,87,,normal,RSSSF
-2009-apertura-0067,Atlético Veragüense,Johan De Avila ~10,,,normal,RSSSF
+2009-apertura-0067,Atlético Veragüense,Johan De Avila,10,,normal,RSSSF
 2009-apertura-0067,Atlético Veragüense,Joshué Brown,73,,normal,RSSSF
 2009-apertura-0068,Sporting San Miguelito,Luis Morales,11,,normal,RSSSF
 2009-apertura-0068,Sporting San Miguelito,Charles Multon,68,,normal,RSSSF
@@ -1602,8 +1600,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-apertura-0087,Árabe Unido,Renán Addles,18,,contra,RSSSF
 2009-apertura-0087,Árabe Unido,Alejandro Vélez,24,,normal,RSSSF
 2009-apertura-0087,CD Universitario,Diego Armando Mosquera,37,,penalti,RSSSF
-2009-apertura-0088,Plaza Amador,Anthony Basile 70püen,,,normal,RSSSF
-2009-apertura-0088,Plaza Amador,Anthony Basile 70püen,79,,normal,RSSSF
+2009-apertura-0088,Plaza Amador,Anthony Basile,70,,penalti,RSSSF
+2009-apertura-0088,Plaza Amador,Anthony Basile,79,,normal,RSSSF
 2009-apertura-0088,Plaza Amador,Rodrigo Tello,86,,normal,RSSSF
 2009-apertura-0088,Sporting San Miguelito,Armando Polo,65,,normal,RSSSF
 2009-apertura-0088,Sporting San Miguelito,Armando Polo,82,,normal,RSSSF

@@ -139,9 +139,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
    GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76), o da Costa Rica (CRC1-009, 010, 011, 013, 014,
    015; no GitHub, c2a177d9), o da Guatemala (GUA1-006, 008, 009, 010; no GitHub, 62e5a6ba) e o de El Salvador
-   (SLV1-007 a 011; no GitHub, 5b3f586d) e o de Honduras (HON1-003 a 007); lista dos ids no fim de
-   `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já não têm id aberto; Panamá, México,
-   EUA, Canadá), o que sobrou de cada id.
+   (SLV1-007 a 011; no GitHub, 5b3f586d), o de Honduras (HON1-003 a 007; no GitHub, 5061a012) e o do Panamá (PAN1-003,
+   006, 007, 008); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e
+   Suriname já não têm id aberto; México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -297,6 +297,12 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   campeões do Apertura e do Clausura (supercopa, fora): `FIM_TORNEIO` só nos Aperturas e Clausuras.
 - **"Topscorers" no meio da página** (antes das semifinais): não serve de fim de trecho.
 - **"Sporting '89":** o apóstrofo impede a leitura da linha como jogo; `linhas()` troca por "Sporting 89".
+- **Revisão de 03/12, bloco do Panamá (10/12):**
+  - **Autores** (PAN1-006): notas numa linha própria ("[all games 1-0 to the winners]", "[date?]", "[Oct 31?]"), placar
+    parcial no lugar do minuto ("Anthony Basile 1-0"), "~90", "45+", "Valenzuela79" e "70püen" em `autores`.
+  - **Dia que não existe** (PAN1-003, "[Apr 31]" em panama2023): `CONSERTA_TEXTO` põe 31/03.
+  - **Artilheiro pela contagem** (PAN1-007): só com 10 jogos ou mais na edição (a LINFUNA só tem a final).
+  - **Mando trocado** (PAN1-008): `CORRIGE` só onde o ogol confirma o transfermarkt (os dois de 2024 Apertura).
 - **Liga paralela (LINFUNA 1994-96):** edição à parte na mesma temporada ("1994/95 LINFUNA"), ordenada logo depois da oficial.
 
 **Vistas em El Salvador (24/11):**

@@ -24,7 +24,7 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 | 1994/95 LINFUNA | 2 | 1 (1) | 1 | 1 | 0 / 0 | Árabe Unido | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1995/96 | 0 | 0 (0) | 0 | 0 | 0 / 0 | San Francisco | lista de campeões da RSSSF (campeão e vice) |
 | 1995/96 LINFUNA | 2 | 1 (1) | 1 | 1 | 0 / 0 | Árabe Unido | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1996/97 | 12 | 100 (100) | 277 | 1 | 0 / 0 | Tauro | RSSSF (panama97) |
+| 1996/97 | 12 | 100 (100) | 277 | 0 | 0 / 0 | Tauro | RSSSF (panama97) |
 | 1997/98 | 12 | 95 (95) | 227 | 2 | 0 / 2 | Tauro | RSSSF (panama98 + jogos da fase final) |
 | 1998/99 | 10 | 110 (110) | 267 | 163 | 3 / 0 | Árabe Unido | RSSSF (panama99 + jogos da fase final) |
 | 1999/00 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Tauro | RSSSF (panama00) |
@@ -40,7 +40,7 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 | 2005 Apertura | 10 | 95 (95) | 223 | 4 | 1 / 0 | Plaza Amador | RSSSF (panama05 + jogos da fase final) |
 | 2005 Clausura | 9 | 77 (77) | 226 | 2 | 1 / 0 | San Francisco | RSSSF (panama05 + jogos da fase final) |
 | 2006 Apertura | 10 | 95 (95) | 215 | 0 | 1 / 0 | San Francisco | RSSSF (panama06 + jogos da fase final) |
-| 2006 Clausura | 10 | 95 (95) | 262 | 12 | 1 / 0 | Tauro | RSSSF (panama06 + jogos da fase final) |
+| 2006 Clausura | 10 | 95 (95) | 262 | 11 | 1 / 0 | Tauro | RSSSF (panama06 + jogos da fase final) |
 | 2007 Apertura | 10 | 97 (95) | 263 | 7 | 1 / 0 | Tauro | RSSSF (panama07 + jogos da fase final) |
 | 2007 Clausura | 10 | 96 (95) | 250 | 216 | 1 / 0 | San Francisco | RSSSF (panama07 + jogos da fase final) |
 | 2008 Apertura | 10 | 70 (70) | 184 | 171 | 1 / 2 | San Francisco | RSSSF (panama08 + jogos da fase final) |
@@ -347,6 +347,8 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 
 ### 2024 Apertura
 
+- corrigido — Alianza de Panamá x Plaza Amador (2024-02-03): mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
+- corrigido — Plaza Amador x Alianza de Panamá (2024-04-14): mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
 - decidido fora de campo — Sporting San Miguelito Árabe Unido (2024-01-20): awarded 0-3, originally 2-2; Sporting
 
 ### 2024 Clausura

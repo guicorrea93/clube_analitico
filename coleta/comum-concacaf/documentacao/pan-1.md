@@ -5,8 +5,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 66, de 1988 a 2026 Clausura; 15 sem jogos.
-- **Jogos:** 4519 (4511 com placar); **gols:** 10940; **gols com autor:** 1667 (15%); **cartões:** 0.
-- **Clubes:** 34; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
+- **Jogos:** 4519 (4511 com placar); **gols:** 10940; **gols com autor:** 1665 (15%); **cartões:** 0.
+- **Clubes:** 34; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 589 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** ANAPROF (1988-2009) e Liga Panameña de Fútbol (2009 em diante) até o Clausura 2026, uma edição por título, como a lista da RSSSF: um campeão por temporada até 2000/01, Apertura e Clausura de 2001 em diante (dois Aperturas em 2009; Apertura 2020 sem campeão), mais as duas edições da LINFUNA (1994/95 e 1995/96, a liga paralela do racha). A final entre os campeões do Apertura e do Clausura (2002-2006) fica fora. Antes de 1988 fica fora.
@@ -336,9 +336,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/pan-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
 
 - **panama97 · 242:** «San Francisco, Euro 5-4 on pen» → «San Francisco  [Eurokickers 5-4 pen]»: os pênaltis vinham colados ao nome do visitante; viram nota (o leitor lia "San Francisco, Euro 5-4 on pen" como clube)
+- **panama2023 · 172:** «[Apr 31]» → «[Mar 31]»: dia que não existe (PAN1-003): a rodada 11 é de 24 a 26/03 e o jogo seguinte de 01/04, então 31/03
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+
+- **2024 Apertura · panama2024:74:** [m = Alianza de Panamá, v = Plaza Amador, gm = 0, gv = 2] mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
+- **2024 Apertura · panama2024:179:** [m = Plaza Amador, v = Alianza de Panamá, gm = 1, gv = 1] mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
 

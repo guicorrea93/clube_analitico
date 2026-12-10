@@ -25,7 +25,9 @@ def publico(texto: str) -> int | None:
 
 
 def eh_autores(texto: str) -> bool:
-    return not re.match(r"^\s*(ref\.?|referee|árbitro)\b", texto, re.I) and not re.search(r"tickets|attendance", texto, re.I)
+    # notas da página numa linha própria ("[all games 1-0 to the winners]", "[date?]"; PAN1-006): não são os autores
+    return (not re.match(r"^\s*\[?\s*(ref\.?|referee|árbitro|all games|date\?)", texto, re.I)
+            and not re.search(r"tickets|attendance", texto, re.I))
 
 
 def _partes(lado: str) -> list[str]:
@@ -50,6 +52,12 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        # PAN1-006: "70püen" (erro de "pen", panama09); placar parcial no lugar do minuto ("Anthony Basile 1-0", panama07 e
+        # panama08: o gol fica sem minuto); minuto aproximado ("Ángel Lombardo ~90"); minuto colado ("Jhon Valenzuela79")
+        item = re.sub(r"(\d)p\S?en$", r"\1pen", item)
+        item = re.sub(r"\s\d{1,2}-\d{1,2}$", "", item)
+        item = re.sub(r"\s~(\d{1,3})$", r" \1", item)
+        item = re.sub(r"([a-zà-ÿ])(\d{1,3})$", r"\1 \2", item)
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
         if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
@@ -69,7 +77,7 @@ def _lado(lado: str) -> list[dict] | None:
         m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)
-        m = re.search(r"\s(\d{1,3})(?:\+(\d))?['m]?$", item)       # "Tolosa 78"
+        m = re.search(r"\s(\d{1,3})(?:\+(\d))?\+?['m]?$", item)    # "Tolosa 78"; "Julio Medina 45+" (PAN1-006): o minuto
         if m and minuto is None:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, item[:m.start()]
         tipo = "contra" if suf == "og" else "normal"
@@ -105,7 +113,8 @@ def _minuto(s: str) -> tuple[int | None, int | None]:
 def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], list[dict]] | None:
     if gm is None or gv is None or not texto or not eh_autores(texto):
         return None
-    t = texto.strip()
+    # data em dúvida numa linha própria logo abaixo dos autores ("[Oct 31?]", panama07; PAN1-006): fica de fora
+    t = re.sub(r"\]?\s*\[?\s*\b[A-Z][a-z]{2} \d{1,2}\?\s*\]?\s*$", "", texto).strip()
     if re.search(r"\]\s*\[", t):
         casa, fora = re.split(r"\]\s*\[", t, maxsplit=1)
     elif ";" in t:

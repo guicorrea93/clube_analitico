@@ -794,3 +794,27 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: Panamá, México, EUA, Canadá; o CL4-006 do Suriname (baixo) no
    fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco do Panamá (`pan-1`) — 10/12/2026
+
+1. **O que foi feito:** os 3 ids do Panamá que sobraram (PAN1-006, 007 e 008) e o resto do PAN1-003 (estava em parte); os
+   outros do bloco já estavam feitos (PAN1-001, 002, 004 e 005).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `pan-1` 66 edições, 4.519 jogos, OK; conferência: 0 clubes fora da classificação, 0 linhas de tabela
+   não lidas. Gols: 1.665 (eram 1.667: saem os dois "autores" que eram notas). Varreduras do revisor nas 13 ligas: 826 (os
+   mesmos).
+4. **Pedidos ao banco e ao painel:** recarregar `pan-1`.
+5. **Ids corrigidos:**
+   - **PAN1-003:** San Francisco 2-1 CD Universitario (2023 Apertura) em 2023-03-31 (a página diz "[Apr 31]").
+   - **PAN1-006:** os 24 autores com lixo: notas que viravam autor ("all games 1-0 to the winners", "date?", o "Oct 31?"
+     colado no Óscar Vargas), placar parcial no lugar do minuto (9 gols de 2007 e 2008: ficam sem minuto), "~90"/"~10"
+     (o minuto), "45+"/"90+", "Valenzuela79"/"McTaggart59" (minuto colado) e "70püen" (pênalti aos 70).
+   - **PAN1-007:** sem artilheiro na LINFUNA 1994/95 e 1995/96 (só a final; a contagem de gols só vale com 10 jogos ou mais).
+   - **PAN1-008:** mando trocado em Plaza Amador x Alianza de 2024-02-03 (fica Alianza 0-2 Plaza Amador) e Alianza x Plaza
+     Amador de 2024-04-14 (fica Plaza Amador 1-1 Alianza): o ogol (edição 182028) confirma o transfermarkt.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **PAN1-008:** Tauro x Alianza (2014-10-18/19) e CD Universitario x Atlético Veragüense (2017-04-30) ficam como a RSSSF:
+     o calendário do ogol desses anos não tem os jogos, e só com o transfermarkt são duas fontes contra uma.
+7. **O que falta:** o bloco de cada liga, na ordem do plano: México, EUA, Canadá; o CL4-006 do Suriname (baixo) no fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

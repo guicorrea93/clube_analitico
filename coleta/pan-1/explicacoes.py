@@ -13,8 +13,15 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("panama97", 242): ("San Francisco, Euro 5-4 on pen", "San Francisco  [Eurokickers 5-4 pen]",
                         "os pênaltis vinham colados ao nome do visitante; viram nota (o leitor lia \"San Francisco, Euro 5-4 on pen\" "
                         "como clube)"),
+    ("panama2023", 172): ("[Apr 31]", "[Mar 31]",
+                          "dia que não existe (PAN1-003): a rodada 11 é de 24 a 26/03 e o jogo seguinte de 01/04, então 31/03"),
 }
-CORRIGE: dict[tuple[str, str], dict] = {}
+_MANDO = ("mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro "
+          "clube como mandante")
+CORRIGE: dict[tuple[str, str], dict] = {
+    ("2024 Apertura", "panama2024:74"): {"m": "Alianza de Panamá", "v": "Plaza Amador", "gm": 0, "gv": 2, "motivo": _MANDO},
+    ("2024 Apertura", "panama2024:179"): {"m": "Plaza Amador", "v": "Alianza de Panamá", "gm": 1, "gv": 1, "motivo": _MANDO},
+}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
     "1997/98": ["dois jogos da primeira fase estão na página só com o resultado, sem placar (\"Pan A ppd Nacional [away win]\" "
