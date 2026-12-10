@@ -4,10 +4,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 43, de 1983 a 2025; 0 sem jogos.
-- **Jogos:** 7163 (7161 com placar); **gols:** 18111; **gols com autor:** 17984 (99%); **cartões:** 24627.
-- **Clubes:** 25; **artilheiros:** 43 edições com artilheiro (43 linhas, com empates).
-- **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **Edições:** 44, de 1983 a 2026; 0 sem jogos.
+- **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18559 (99%); **cartões:** 25492.
+- **Clubes:** 26; **artilheiros:** 44 edições com artilheiro (44 linhas, com empates).
+- **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** ainda não; **último commit do pacote:** e04507f1.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
@@ -17,8 +17,8 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ```
 Edições do Campeonato Sul-Coreano (K League, 1ª divisão), uma por título, como na lista de campeões da K League, da
-RSSSF (skorchamp.html) e da Wikipédia em inglês (List of South Korean football champions): 1983 a 2025, 43 edições.
-2026 fica para quando acabar.
+RSSSF (skorchamp.html) e da Wikipédia em inglês (List of South Korean football champions): 1983 a 2026, 44 edições.
+2026 entrou depois de acabar (06/12/2026; revisão de 03/12/2026, KOR1-002, decisão D-30 do Guilherme).
 
 Fases: o boletim do portal não traz rodada nem fase, mas o número do jogo (gameId) segue o calendário (conferido nas
 datas), então as fases saem da ordem dos jogos: FASES[ano] = lista de (fase, quantos jogos). De 2013 em diante a fase e
@@ -39,11 +39,11 @@ Pontos (conferidos na tabela de cada ano da RSSSF, skorhist.html, e nas tabelas 
 - 2000: 3 pela vitória no tempo normal ou na prorrogação, 1 pela vitória nos pênaltis.
 ```
 
-**Edições:** 43, uma por título, de 1983 a 2025, como na lista de campeões da K League, da RSSSF (`skorchamp.html`) e da Wikipédia em inglês (List of South Korean football champions): K League (Super League em 1983-1986) e, de 2013 em diante, K League 1 (K League Classic até 2017). 2026 entra quando acabar. A liga semiprofissional de antes de 1983 não entra (era outra competição, de clubes de empresa e do Exército; a K League conta a sua história a partir de 1983).
+**Edições:** 44, uma por título, de 1983 a 2025, como na lista de campeões da K League, da RSSSF (`skorchamp.html`) e da Wikipédia em inglês (List of South Korean football champions): K League (Super League em 1983-1986) e, de 2013 em diante, K League 1 (K League Classic até 2017). 2026 entra quando acabar. A liga semiprofissional de antes de 1983 não entra (era outra competição, de clubes de empresa e do Exército; a K League conta a sua história a partir de 1983).
 
 **Fontes:** portal de dados oficial da K League (portal.kleague.com, acesso de convidado): lista de jogos de cada ano (`data/coleta/kor-1/portal/calendario_<ano>.json`; de 2013 em diante a lista vem do site oficial, www.kleague.com, com fase e rodada) e o boletim de cada jogo (data, hora, estádio, público, árbitro, autores dos gols com minuto, pênalti, gol contra, cartões, disputa de pênaltis), no cache `data/cache/kleague-asia/jogos/`; site oficial da K League (www.kleague.com): linha do tempo de cada jogo de 2013 em diante, em coreano e em inglês (`data/cache/kleague-asia/oficial/`: conferência do placar e nome dos jogadores em inglês) e a classificação final oficial de 2013 em diante (`data/coleta/kor-1/oficial/tabela_<ano>.json`); RSSSF (uma página por ano e a `skorhist.html`, com a tabela de cada ano de 1983 a 2009, em `data/coleta/kor-1/rsssf/`: conferência dos placares e das tabelas); Wikipédia em inglês (lista de campeões e lista de artilheiros, "K League Top Scorer Award", em `data/coleta/kor-1/wikipedia/`) e em coreano (tabela e resultados de cada ano, consultada nas divergências); ogol (calendário de 2008 a 2025, para os escudos e a conferência: `data/coleta/kor-1/ogol/` e `data/cache/ogol-kor-1/`).
 
-**Clubes:** 25. Um clube por código do portal oficial (K01, K04...), que é o mesmo nas mudanças de nome e de cidade, como a própria K League conta: Yukong Elephants/Bucheon SK = Jeju United; Daewoo Royals = Busan IPark; Ilhwa Chunma = Seongnam FC; Lucky-Goldstar/LG Cheetahs = FC Seoul; Hyundai Horang-i = Ulsan Hyundai; POSCO = Pohang Steelers. Os times militares têm códigos diferentes e ficam separados: Sangmu (1985), Gwangju Sangmu (2003-2010), Sangju Sangmu (2011-2020) e Gimcheon Sangmu (2022 em diante). O Chonbuk Buffalo (1994) não é o Jeonbuk Hyundai. Nome de exibição: o de hoje, como o ogol escreve. Os nomes de cada fonte estão no `nomes_fonte` do `clubes.csv` (regras em `coleta/kor-1/clubes_kor.py`).
+**Clubes:** 26. Um clube por código do portal oficial (K01, K04...), que é o mesmo nas mudanças de nome e de cidade, como a própria K League conta: Yukong Elephants/Bucheon SK = Jeju United; Daewoo Royals = Busan IPark; Ilhwa Chunma = Seongnam FC; Lucky-Goldstar/LG Cheetahs = FC Seoul; Hyundai Horang-i = Ulsan Hyundai; POSCO = Pohang Steelers. Os times militares têm códigos diferentes e ficam separados: Sangmu (1985), Gwangju Sangmu (2003-2010), Sangju Sangmu (2011-2020) e Gimcheon Sangmu (2022 em diante). O Chonbuk Buffalo (1994) não é o Jeonbuk Hyundai. Nome de exibição: o de hoje, como o ogol escreve. Os nomes de cada fonte estão no `nomes_fonte` do `clubes.csv` (regras em `coleta/kor-1/clubes_kor.py`).
 
 **Regras:** placar oficial, com a prorrogação. O total de gols do boletim do portal não conta o gol contra (em nenhuma época): o placar é a soma dos gols do boletim, conferida com o total (mais os gols contra), com o site oficial (2013 em diante), com a RSSSF e com o ogol; quando não batem, vale o que as outras fontes e as tabelas confirmam, e os autores dos gols do jogo ficam de fora. Pontos: 2 por vitória em 1983 e 1985-1992; em 1984, 3 pela vitória, 2 pelo empate com gols e 1 pelo 0-0; em 1993, empate decidido nos pênaltis (4 pela vitória, 2 pela vitória nos pênaltis, 1 pela derrota nos pênaltis); 3/1/0 em 1994-1997 e de 2001 em diante; em 1998-1999, prorrogação com gol de ouro e pênaltis (3 no tempo normal, 2 na prorrogação, 1 nos pênaltis); em 2000, 3 no tempo normal ou na prorrogação e 1 nos pênaltis. Fases: dois turnos em 1984, 1986, 1995, 1996 e 2004-2006; decisão do título entre os campeões dos turnos (1984, 1986, 1995, 1996) ou playoff (1998-2000, 2004-2011); de 2012 em diante a liga se divide em grupo do título (A) e grupo de baixo (B) nas últimas rodadas, com os pontos acumulados (fase única "Liga", como no Escocês; a observação do jogo diz o grupo). Classificação final: de 2013 em diante, a oficial da K League; antes, a soma dos jogos, com o campeão e o vice da decisão em 1º e 2º, depois os eliminados do playoff pela fase em que caíram e o resto pela tabela (os números de jogos, vitórias, gols e pontos são só da liga, sem playoff nem final, como a tabela da RSSSF). Rebaixado: de 2012 em diante, o clube que não está na edição seguinte (antes de 2012 não havia rebaixamento). Nome dos jogadores: coreanos pela grafia oficial em inglês do site da K League quando há (2013 em diante: "Lee Dong-gook") e, se não, pela romanização revisada do hangul do portal ("Jeong Hae-won"); estrangeiros pelo nome de jogo, tirado do nome em inglês do site oficial (o hangul é o nome de jogo: "호벨손" Roberson); estrangeiros de antes de 2013 sem nome em inglês ficam com o hangul romanizado (aproximação). Cartões de técnico e comissão (sem número de camisa) ficam de fora. Artilheiro: o da lista da Wikipédia em inglês (contagem oficial), conferido com a soma dos gols dos boletins.
 
@@ -51,7 +51,7 @@ Pontos (conferidos na tabela de cada ano da RSSSF, skorhist.html, e nas tabelas 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 37.
+- **Edições em que todas as tabelas fecham com os jogos:** 38.
 - **Edições com alguma tabela divergente** (6; motivo no relatório, na edição): 1987, 1989, 1991, 1997, 2007, 2016.
 - **Edições sem tabela para conferir** (0): nenhuma.
 - **Edições com menos jogos que o esperado:** nenhuma.
@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 1081 | 100% | 100% | 73% | 100% | 0% | 100% | 97% | 3.1 |
 | 2000s | 10 | 1772 | 100% | 100% | 75% | 100% | 0% | 100% | 100% | 3.6 |
 | 2010s | 10 | 2448 | 100% | 100% | 95% | 100% | 0% | 99% | 100% | 3.8 |
-| 2020s | 6 | 1302 | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 3.5 |
+| 2020s | 7 | 1530 | 100% | 100% | 100% | 100% | 0% | 100% | 100% | 3.6 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -89,7 +89,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009 a 2010: 15 clubes
 - 2011 a 2012: 16 clubes
 - 2013: 14 clubes
-- 2014 a 2025: 12 clubes
+- 2014 a 2026: 12 clubes
 
 **Pontos por vitória:**
 
@@ -97,7 +97,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984: 3
 - 1985 a 1992: 2
 - 1993: 4
-- 1994 a 2025: 3
+- 1994 a 2026: 3
 
 **Nome oficial:**
 
@@ -106,7 +106,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994 a 1997: Korean League <ano>
 - 1998 a 2012: K League <ano>
 - 2013 a 2017: K League Classic <ano>
-- 2018 a 2025: K League 1 <ano>
+- 2018 a 2026: K League 1 <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -130,7 +130,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: pontos corridos (16 clubes) e playoff do título
 - 2012: pontos corridos (16 clubes) e depois divisão em grupo do título e grupo de baixo, com os pontos acumulados
 - 2013: pontos corridos (14 clubes) e depois divisão em grupo do título e grupo de baixo, com os pontos acumulados
-- 2014 a 2025: pontos corridos (12 clubes) e depois divisão em grupo do título e grupo de baixo, com os pontos acumulados
+- 2014 a 2026: pontos corridos (12 clubes) e depois divisão em grupo do título e grupo de baixo, com os pontos acumulados
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -152,7 +152,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- K League: 23 edições
+- K League: 24 edições
 - soma dos jogos: 13 edições
 - soma dos jogos da liga; campeão e vice pela decisão, depois os eliminados por fase e a tabela: 7 edições
 
@@ -165,8 +165,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - Jeonbuk Hyundai Motors: 10
+- FC Seoul: 7
 - Seongnam FC: 7
-- FC Seoul: 6
 - Pohang Steelers: 5
 - Ulsan Hyundai: 5
 - Busan IPark: 4
@@ -221,6 +221,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023 | Ulsan Hyundai | Pohang Steelers |
 | 2024 | Ulsan Hyundai | Gangwon FC |
 | 2025 | Jeonbuk Hyundai Motors | Daejeon Hana Citizen |
+| 2026 | FC Seoul | Daejeon Hana Citizen |
 
 **Rebaixados marcados na classificação:** 24 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Gwangju FC (3), Sangju Sangmu (3), Daegu FC (2), Daejeon Hana Citizen (2), Gyeongnam FC (2).
 
@@ -300,7 +301,9 @@ no Brasil (o do ogol, por extenso).
 - K01: Hyundai Horang-i -> Ulsan Hyundai -> Ulsan HD; K03: POSCO Dolphins/Atoms -> Pohang Steelers;
 - os clubes militares têm códigos diferentes no portal e ficam separados: Gwangju Sangmu (K14), Sangju Sangmu (K23) e
   Gimcheon Sangmu (K35); o Sangmu de 1985 (K24, time do Exército, sem sede fixa: cidade em branco) também;
-- K16: Chonbuk Buffalo (1994, fechou no fim do ano; não é o Jeonbuk Hyundai, K05).
+- K16: Chonbuk Buffalo (1994, fechou no fim do ano; não é o Jeonbuk Hyundai, K05);
+- K26: Bucheon FC 1995 (fundado em 2007 pelos torcedores do Bucheon SK, que tinha ido para Jeju; na K League 1 desde
+  2026): outro clube, não o K04.
 
 CLUBES: código -> (nome de exibição, cidade, província). Código que falta aqui para a importação (erro de propósito).
 ```
@@ -309,7 +312,7 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 
 - **Fora do pacote:** a copa da liga (아디다스컵, 리그컵 etc.; o patrocínio pôs "copa" no nome da própria liga em 1996-1999, mas essas são a liga), a repescagem contra a K League 2 (승강 플레이오프, 2013 em diante: entra com a 2ª divisão), a Copa da Coreia (FA Cup) e a Supercopa.
 - **Edições sem jogos:** nenhuma.
-- **Edições com jogos incompletos:** nenhuma: todos os jogos da 1ª divisão estão no portal. 23 jogos ficaram sem os autores dos gols (o boletim não fecha com o placar; lista em cada edição).
+- **Edições com jogos incompletos:** nenhuma: todos os jogos da 1ª divisão estão no portal. 24 jogos ficaram sem os autores dos gols (o boletim não fecha com o placar; lista em cada edição).
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** nenhuma.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): nenhuma.
@@ -337,8 +340,8 @@ Código em `coleta/kor-1/`:
 
 | Arquivo | O que faz |
 |---|---|
-| `baixar_oficial.py` | Baixa do site oficial da K League (www.kleague.com) a linha do tempo de cada jogo da K League 1 de 2013 a 2025 |
-| `baixar_ogol.py` | Baixa o calendário de cada edição da K League (2008-2025; o ogol não tem os jogos de 1983 a 2007) no ogol para data/coleta/kor-1/ogol/<ano>.json. |
+| `baixar_oficial.py` | Baixa do site oficial da K League (www.kleague.com) a linha do tempo de cada jogo da K League 1 de 2013 a 2026 |
+| `baixar_ogol.py` | Baixa o calendário de cada edição da K League (2008-2026; o ogol não tem os jogos de 1983 a 2007) no ogol para data/coleta/kor-1/ogol/<ano>.json. |
 | `baixar_portal.py` | Baixa do portal de dados oficial da K League (portal.kleague.com, acesso de convidado) os jogos da 1ª divisão sul-coreana |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF da 1ª divisão sul-coreana para data/coleta/kor-1/rsssf/: a lista de campeões (skorchamp.html), |
 | `baixar_tabelas.py` | Baixa do site oficial da K League (www.kleague.com, /record/teamRank.do) a classificação final de cada ano |

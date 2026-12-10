@@ -39,7 +39,7 @@ from clubes_kor import CLUBES, clube  # noqa: E402
 from competicoes import eh_primeira  # noqa: E402
 from edicoes import ANOS, FASES, nome_oficial, pontos  # noqa: E402
 from explicacoes import AWD, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
-from nomes_kor import _palavra, nome as nome_jog, romanizar  # noqa: E402
+from nomes_kor import NOME_POR_CODIGO, _palavra, nome as nome_jog, romanizar  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "kor-1"
@@ -294,6 +294,8 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
             p = pid(lado, h, pid_portal)
             en = nomes_en.get(str(p), ("", ""))[1] if p else ""
             nm, fonte_nm = nome_jog(h, en, rs_nome.get((re.sub(r"\d+$", "", h), x[lado]), ""))
+            if p and str(p) in NOME_POR_CODIGO:   # hangul de dois jogadores (nomes_kor.NOME_POR_CODIGO)
+                nm, fonte_nm = NOME_POR_CODIGO[str(p)], "apelido pelo código (à mão)"
             if "aproximação" in fonte_nm:
                 APROXIMADOS[(nm, h)].add(ano)
             return nm
@@ -582,7 +584,9 @@ def por_rodada(temporada: str, ano: int, jogos: list[dict], clf: list[dict]) -> 
 
 def conferir_tabela(ano: int, tab: dict) -> tuple[int, list[str]]:
     """Cada linha da nossa tabela (só a liga: sem playoff e final) contra as linhas de tabela da RSSSF do ano, por jogos,
-    gols pró, gols contra e pontos."""
+    gols pró, gols contra e pontos. Ano sem a página da RSSSF (2026, em 10/12/2026): nada a conferir."""
+    if not ler_rsssf.tabelas(ano):
+        return 0, []
     rs = {(x["jogos"], x["gp"], x["gc"], x["pontos"]) for x in ler_rsssf.tabelas(ano)}
     rs_sem_pts = {(x["jogos"], x["gp"], x["gc"]) for x in ler_rsssf.tabelas(ano)}
     ok, difs = 0, []

@@ -9,7 +9,9 @@ no Brasil (o do ogol, por extenso).
 - K01: Hyundai Horang-i -> Ulsan Hyundai -> Ulsan HD; K03: POSCO Dolphins/Atoms -> Pohang Steelers;
 - os clubes militares têm códigos diferentes no portal e ficam separados: Gwangju Sangmu (K14), Sangju Sangmu (K23) e
   Gimcheon Sangmu (K35); o Sangmu de 1985 (K24, time do Exército, sem sede fixa: cidade em branco) também;
-- K16: Chonbuk Buffalo (1994, fechou no fim do ano; não é o Jeonbuk Hyundai, K05).
+- K16: Chonbuk Buffalo (1994, fechou no fim do ano; não é o Jeonbuk Hyundai, K05);
+- K26: Bucheon FC 1995 (fundado em 2007 pelos torcedores do Bucheon SK, que tinha ido para Jeju; na K League 1 desde
+  2026): outro clube, não o K04.
 
 CLUBES: código -> (nome de exibição, cidade, província). Código que falta aqui para a importação (erro de propósito).
 """
@@ -38,6 +40,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "K21": ("Gangwon FC", "Chuncheon", "Gangwon"),
     "K22": ("Gwangju FC", "Gwangju", "Gwangju"),
     "K23": ("Sangju Sangmu", "Sangju", "Gyeongbuk"),
+    "K26": ("Bucheon FC 1995", "Bucheon", "Gyeonggi"),
     "K27": ("FC Anyang", "Anyang", "Gyeonggi"),
     "K29": ("Suwon FC", "Suwon", "Gyeonggi"),
     "K35": ("Gimcheon Sangmu", "Gimcheon", "Gyeongbuk"),

@@ -1,6 +1,6 @@
 """Edições do Campeonato Sul-Coreano (K League, 1ª divisão), uma por título, como na lista de campeões da K League, da
-RSSSF (skorchamp.html) e da Wikipédia em inglês (List of South Korean football champions): 1983 a 2025, 43 edições.
-2026 fica para quando acabar.
+RSSSF (skorchamp.html) e da Wikipédia em inglês (List of South Korean football champions): 1983 a 2026, 44 edições.
+2026 entrou depois de acabar (06/12/2026; revisão de 03/12/2026, KOR1-002, decisão D-30 do Guilherme).
 
 Fases: o boletim do portal não traz rodada nem fase, mas o número do jogo (gameId) segue o calendário (conferido nas
 datas), então as fases saem da ordem dos jogos: FASES[ano] = lista de (fase, quantos jogos). De 2013 em diante a fase e
@@ -22,7 +22,7 @@ Pontos (conferidos na tabela de cada ano da RSSSF, skorhist.html, e nas tabelas 
 """
 from __future__ import annotations
 
-ANOS = list(range(1983, 2026))
+ANOS = list(range(1983, 2027))
 
 # fases antes de 2013, na ordem dos jogos: (nome, quantos jogos); None = o resto
 FASES: dict[int, list[tuple[str, int | None]]] = {

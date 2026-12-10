@@ -1,4 +1,4 @@
-"""Baixa o calendário de cada edição da K League (2008-2025; o ogol não tem os jogos de 1983 a 2007) no ogol para data/coleta/kor-1/ogol/<ano>.json.
+"""Baixa o calendário de cada edição da K League (2008-2026; o ogol não tem os jogos de 1983 a 2007) no ogol para data/coleta/kor-1/ogol/<ano>.json.
 
 As edições vêm do seletor da página da competição ("liga-coreana", guardada em data/coleta/kor-1/ogol/). As páginas de
 calendário ficam em data/cache/ogol-kor-1/calendario_<ano>_<id>_p<n>.html (o agente 1 tira os escudos delas). 
@@ -22,12 +22,12 @@ CACHE = RAIZ / "data" / "cache" / "ogol-kor-1"
 
 
 def edicoes() -> list[tuple[int, int]]:
-    """[(id, ano)] de 2008 a 2025, do seletor de edições da página guardada."""
+    """[(id, ano)] de 2008 a 2026, do seletor de edições da página guardada."""
     t = (PASTA / "competicao_liga-coreana.html").read_text(encoding="utf-8", errors="ignore")
     for sel in re.findall(r"<select\b.*?</select>", t, flags=re.S):
         ops = re.findall(r'<option value="(\d+)"[^>]*>\s*([^<]+?)\s*</option>', sel)
         if ops and all(re.match(r"^\d{4}(/\d{2})?$", n) for _, n in ops):
-            return [(int(i), int(n)) for i, n in ops if re.match(r"^\d{4}$", n) and 2008 <= int(n) <= 2025]
+            return [(int(i), int(n)) for i, n in ops if re.match(r"^\d{4}$", n) and 2008 <= int(n) <= 2026]
     return []
 
 

@@ -358,3 +358,27 @@ Teste de carga OK (`jpn-1: 61 edições, 12390 jogos, 41 clubes novos`). Varredu
 
 **Ao agente 1:** recarregar `jpn-1`. Edição "2026" não oficial: o painel não deve contar o título do Vissel Kobe (coluna
 `oficial`); a J1 de 2026/27 entra depois como "2026/27". Escudo novo: Mito Hollyhock.
+
+## Correções da revisão de 03/12 — bloco Coreia do Sul (`kor-1`) — 10/12/2026
+
+Plano: `docs/revisao/plano-coleta-asia.md`.
+
+- **KOR1-001:** artilheiros com o nome de jogo da lista oficial (`NOME_DE_JOGO` no `coleta/kor-1/nomes_kor.py`): 2007
+  Caboré, 2008 Dudu, 2018 Marcão, 2020 Júnior Negrão, 2025 Pablo Sabbag; também nos gols desses jogadores. **Achado
+  novo, mesmo caso:** 2024 Stefan Mugoša (era "Mugosa"). Dois jogadores com o mesmo hangul "야고" ficam separados pelo
+  código do jogador (`NOME_POR_CODIGO`): Yago Cariello e Yago César.
+- **KOR1-002 (D-30 A):** edição 2026 (acabou em 06/12): 228 jogos do portal oficial, com autores, cartões e público;
+  FC Seoul campeão, Daejeon Hana Citizen vice (tabela oficial e Wikipédia), artilheiro Yago Cariello (Ulsan), 17 gols.
+  Conferida com a tabela oficial (sem diferença), o site oficial e o ogol (228 placares iguais). A RSSSF ainda não tem
+  a página de 2026: o leitor aceita a página ausente e essa conferência fica para quando ela sair. Clube novo: Bucheon
+  FC 1995 (K26; outro clube, não o Bucheon SK que virou Jeju United). Um jogo com um autor a menos no boletim (Gwangju
+  FC 2-5 FC Seoul, 30/08; placar do site oficial e do ogol).
+
+Comparado com o pacote de antes: 7.163 -> 7.391 jogos (os 228 de 2026); gols com autor 17.984 -> 18.559. Teste de carga
+OK (`kor-1: 44 edições, 7391 jogos, 26 clubes novos`). Varreduras: só um aviso, que já existia (Pohang Steelers com 2
+jogos em 22/04/1987, como o portal registra; não é deste plano).
+
+**Ao agente 1:** recarregar `kor-1` (edição 2026, clube novo Bucheon FC 1995, nomes de 6 artilheiros).
+
+**Fim do plano da revisão de 03/12 para a Ásia.** Ficam abertos: KSA1-007 (sem terceira fonte) e parte do IRN1-007
+("Sha. Sari" e "Pas Hamedan (anos 1970)", sem fonte para o nome completo). A seguir: coleta do Catar (`qat-1`).

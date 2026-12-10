@@ -29,7 +29,10 @@ JOGO = re.compile(r"^\s*([A-Za-z][\w'.&()/ -]*?[\w.)'])\s{2,}(\d+)\s*-\s*(\d+)\s
 
 
 def texto(ano: int) -> str:
+    """Texto da página do ano; vazio se a RSSSF ainda não tem a página (2026, em 10/12/2026: só a conferência fica sem ela)."""
     arq = PASTA / (f"skor{ano % 100:02d}.html" if ano < 2010 else f"skor{ano}.html")
+    if not arq.exists():
+        return ""
     b = arq.read_bytes()
     t = b.decode("utf-16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else b.decode("latin-1")
     return html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\r", "")

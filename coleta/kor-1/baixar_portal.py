@@ -1,5 +1,5 @@
 """Baixa do portal de dados oficial da K League (portal.kleague.com, acesso de convidado) os jogos da 1ª divisão sul-coreana
-de 1983 a 2025: o calendário de cada mês e o boletim de cada jogo (autores dos gols com minuto, assistência, gol contra,
+de 1983 a 2026: o calendário de cada mês e o boletim de cada jogo (autores dos gols com minuto, assistência, gol contra,
 cartões, público, estádio, árbitros).
 
 - Calendário (até 2012): POST /view/schedule/list.do (selectYear, selectMonth); cada jogo vem numa chamada
@@ -146,7 +146,7 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     PASTA.mkdir(parents=True, exist_ok=True)
-    anos = [int(a) for a in args] or list(range(1983, 2026))
+    anos = [int(a) for a in args] or list(range(1983, 2027))
     for ano in (reversed(anos) if "--reverso" in sys.argv else anos):
         js = calendario(ano) if ano < 2013 else lista_oficial(ano)
         (PASTA / f"calendario_{ano}.json").write_text(json.dumps(js, ensure_ascii=False, indent=0), encoding="utf-8")

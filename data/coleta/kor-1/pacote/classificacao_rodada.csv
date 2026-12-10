@@ -5899,3 +5899,459 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025,38,Suwon FC,10,42,38,11,9,18,51,58,meio
 2025,38,Jeju United,11,39,38,10,9,19,40,53,rebaixamento
 2025,38,Daegu FC,12,34,38,7,13,18,47,67,rebaixamento
+2026,1,Ulsan Hyundai,1,3,1,1,0,0,3,1,titulo
+2026,1,Bucheon FC 1995,2,3,1,1,0,0,3,2,meio
+2026,1,FC Seoul,3,3,1,1,0,0,2,1,meio
+2026,1,Daejeon Hana Citizen,4,1,1,0,1,0,1,1,meio
+2026,1,FC Anyang,5,1,1,0,1,0,1,1,meio
+2026,1,Gimcheon Sangmu,6,1,1,0,1,0,1,1,meio
+2026,1,Pohang Steelers,7,1,1,0,1,0,1,1,meio
+2026,1,Gwangju FC,8,1,1,0,1,0,0,0,meio
+2026,1,Jeju United,9,1,1,0,1,0,0,0,meio
+2026,1,Jeonbuk Hyundai Motors,10,0,1,0,0,1,2,3,meio
+2026,1,Incheon United,11,0,1,0,0,1,1,2,meio
+2026,1,Gangwon FC,12,0,1,0,0,1,1,3,meio
+2026,2,FC Seoul,1,6,2,2,0,0,6,2,titulo
+2026,2,Bucheon FC 1995,2,4,2,1,1,0,4,3,meio
+2026,2,FC Anyang,3,4,2,1,1,0,3,2,meio
+2026,2,Gwangju FC,4,4,2,1,1,0,3,2,meio
+2026,2,Pohang Steelers,5,4,2,1,1,0,2,1,meio
+2026,2,Ulsan Hyundai,6,3,2,1,0,1,4,5,meio
+2026,2,Daejeon Hana Citizen,7,2,2,0,2,0,2,2,meio
+2026,2,Gimcheon Sangmu,8,2,2,0,2,0,2,2,meio
+2026,2,Jeonbuk Hyundai Motors,9,1,2,0,1,1,3,4,meio
+2026,2,Jeju United,10,1,2,0,1,1,1,2,meio
+2026,2,Incheon United,11,0,2,0,0,2,3,5,meio
+2026,2,Gangwon FC,12,0,2,0,0,2,1,4,meio
+2026,3,FC Seoul,1,9,3,3,0,0,8,3,titulo
+2026,3,Ulsan Hyundai,2,6,3,2,0,1,6,6,meio
+2026,3,FC Anyang,3,5,3,1,2,0,4,3,meio
+2026,3,Gwangju FC,4,5,3,1,2,0,3,2,meio
+2026,3,Pohang Steelers,5,5,3,1,2,0,3,2,meio
+2026,3,Bucheon FC 1995,6,4,3,1,1,1,5,5,meio
+2026,3,Daejeon Hana Citizen,7,3,3,0,3,0,3,3,meio
+2026,3,Gimcheon Sangmu,8,3,3,0,3,0,3,3,meio
+2026,3,Jeonbuk Hyundai Motors,9,2,3,0,2,1,3,4,meio
+2026,3,Incheon United,10,1,3,0,1,2,4,6,meio
+2026,3,Jeju United,11,1,3,0,1,2,2,4,meio
+2026,3,Gangwon FC,12,1,3,0,1,2,2,5,meio
+2026,4,FC Seoul,1,12,4,4,0,0,9,3,titulo
+2026,4,Ulsan Hyundai,2,9,4,3,0,1,8,6,meio
+2026,4,Daejeon Hana Citizen,3,6,4,1,3,0,6,4,meio
+2026,4,Gwangju FC,4,6,4,1,3,0,4,3,meio
+2026,4,Bucheon FC 1995,5,5,4,1,2,1,5,5,meio
+2026,4,FC Anyang,6,5,4,1,2,1,5,5,meio
+2026,4,Jeonbuk Hyundai Motors,7,5,4,1,2,1,5,5,meio
+2026,4,Pohang Steelers,8,5,4,1,2,1,3,3,meio
+2026,4,Gimcheon Sangmu,9,4,4,0,4,0,4,4,meio
+2026,4,Gangwon FC,10,2,4,0,2,2,2,5,meio
+2026,4,Incheon United,11,1,4,0,1,3,5,9,meio
+2026,4,Jeju United,12,1,4,0,1,3,2,6,meio
+2026,5,FC Seoul,1,15,5,5,0,0,14,3,titulo
+2026,5,Ulsan Hyundai,2,10,5,3,1,1,8,6,meio
+2026,5,Jeonbuk Hyundai Motors,3,8,5,2,2,1,6,5,meio
+2026,5,Daejeon Hana Citizen,4,6,5,1,3,1,6,5,meio
+2026,5,Bucheon FC 1995,5,6,5,1,3,1,5,5,meio
+2026,5,Pohang Steelers,6,6,5,1,3,1,3,3,meio
+2026,5,Gwangju FC,7,6,5,1,3,1,4,8,meio
+2026,5,Gimcheon Sangmu,8,5,5,0,5,0,4,4,meio
+2026,5,FC Anyang,9,5,5,1,2,2,5,6,meio
+2026,5,Incheon United,10,4,5,1,1,3,6,9,meio
+2026,5,Gangwon FC,11,3,5,0,3,2,3,6,meio
+2026,5,Jeju United,12,2,5,0,2,3,3,7,meio
+2026,6,FC Seoul,1,16,6,5,1,0,15,4,titulo
+2026,6,Jeonbuk Hyundai Motors,2,11,6,3,2,1,8,5,meio
+2026,6,Ulsan Hyundai,3,10,6,3,1,2,8,8,meio
+2026,6,Pohang Steelers,4,9,6,2,3,1,4,3,meio
+2026,6,Incheon United,5,7,6,2,1,3,8,10,meio
+2026,6,Daejeon Hana Citizen,6,6,6,1,3,2,6,6,meio
+2026,6,Gangwon FC,7,6,6,1,3,2,6,6,meio
+2026,6,FC Anyang,8,6,6,1,3,2,6,7,meio
+2026,6,Bucheon FC 1995,9,6,6,1,3,2,5,6,meio
+2026,6,Gwangju FC,10,6,6,1,3,2,4,11,meio
+2026,6,Gimcheon Sangmu,11,5,6,0,5,1,5,6,meio
+2026,6,Jeju United,12,5,6,1,2,3,4,7,meio
+2026,7,FC Seoul,1,19,7,6,1,0,16,4,titulo
+2026,7,Ulsan Hyundai,2,13,7,4,1,2,10,9,meio
+2026,7,Jeonbuk Hyundai Motors,3,11,7,3,2,2,8,6,meio
+2026,7,Gangwon FC,4,9,7,2,3,2,8,6,meio
+2026,7,Bucheon FC 1995,5,9,7,2,3,2,6,6,meio
+2026,7,Pohang Steelers,6,9,7,2,3,2,4,5,meio
+2026,7,Jeju United,7,8,7,2,2,3,6,7,meio
+2026,7,FC Anyang,8,7,7,1,4,2,7,8,meio
+2026,7,Incheon United,9,7,7,2,1,4,9,12,meio
+2026,7,Gimcheon Sangmu,10,6,7,0,6,1,6,7,meio
+2026,7,Daejeon Hana Citizen,11,6,7,1,3,3,6,8,meio
+2026,7,Gwangju FC,12,6,7,1,3,3,4,12,meio
+2026,8,FC Seoul,1,19,8,6,1,1,16,5,titulo
+2026,8,Ulsan Hyundai,2,16,8,5,1,2,15,10,meio
+2026,8,Jeonbuk Hyundai Motors,3,12,8,3,3,2,9,7,meio
+2026,8,Gangwon FC,4,10,8,2,4,2,9,7,meio
+2026,8,Bucheon FC 1995,5,10,8,2,4,2,8,8,meio
+2026,8,FC Anyang,6,10,8,2,4,2,8,8,meio
+2026,8,Daejeon Hana Citizen,7,9,8,2,3,3,7,8,meio
+2026,8,Jeju United,8,9,8,2,3,3,7,8,meio
+2026,8,Pohang Steelers,9,9,8,2,3,3,4,6,meio
+2026,8,Incheon United,10,8,8,2,2,4,11,14,meio
+2026,8,Gimcheon Sangmu,11,7,8,0,7,1,7,8,meio
+2026,8,Gwangju FC,12,6,8,1,3,4,5,17,meio
+2026,9,FC Seoul,1,22,9,7,1,1,19,5,titulo
+2026,9,Ulsan Hyundai,2,17,9,5,2,2,16,11,meio
+2026,9,Gangwon FC,3,13,9,3,4,2,12,7,meio
+2026,9,Jeonbuk Hyundai Motors,4,12,9,3,3,3,10,9,meio
+2026,9,Jeju United,5,12,9,3,3,3,8,8,meio
+2026,9,Pohang Steelers,6,12,9,3,3,3,5,6,meio
+2026,9,FC Anyang,7,11,9,2,5,2,9,9,meio
+2026,9,Incheon United,8,11,9,3,2,4,13,15,meio
+2026,9,Bucheon FC 1995,9,10,9,2,4,3,8,11,meio
+2026,9,Daejeon Hana Citizen,10,9,9,2,3,4,7,9,meio
+2026,9,Gimcheon Sangmu,11,7,9,0,7,2,7,11,meio
+2026,9,Gwangju FC,12,6,9,1,3,5,5,18,meio
+2026,10,FC Seoul,1,25,10,8,1,1,21,6,titulo
+2026,10,Ulsan Hyundai,2,17,10,5,2,3,17,15,meio
+2026,10,Jeonbuk Hyundai Motors,3,15,10,4,3,3,13,11,meio
+2026,10,FC Anyang,4,14,10,3,5,2,14,11,meio
+2026,10,Incheon United,5,14,10,4,2,4,14,15,meio
+2026,10,Gangwon FC,6,13,10,3,4,3,13,9,meio
+2026,10,Daejeon Hana Citizen,7,12,10,3,3,4,11,10,meio
+2026,10,Jeju United,8,12,10,3,3,4,8,9,meio
+2026,10,Pohang Steelers,9,12,10,3,3,4,7,9,meio
+2026,10,Gimcheon Sangmu,10,10,10,1,7,2,9,11,meio
+2026,10,Bucheon FC 1995,11,10,10,2,4,4,8,13,meio
+2026,10,Gwangju FC,12,6,10,1,3,6,7,23,meio
+2026,11,FC Seoul,1,25,11,8,1,2,23,9,titulo
+2026,11,Jeonbuk Hyundai Motors,2,18,11,5,3,3,15,11,meio
+2026,11,Ulsan Hyundai,3,17,11,5,2,4,17,16,meio
+2026,11,Gangwon FC,4,16,11,4,4,3,14,9,meio
+2026,11,Daejeon Hana Citizen,5,15,11,4,3,4,16,10,meio
+2026,11,Pohang Steelers,6,15,11,4,3,4,8,9,meio
+2026,11,FC Anyang,7,14,11,3,5,3,14,12,meio
+2026,11,Incheon United,8,14,11,4,2,5,14,16,meio
+2026,11,Gimcheon Sangmu,9,13,11,2,7,2,12,13,meio
+2026,11,Bucheon FC 1995,10,13,11,3,4,4,9,13,meio
+2026,11,Jeju United,11,12,11,3,3,5,8,11,meio
+2026,11,Gwangju FC,12,6,11,1,3,7,7,28,meio
+2026,12,FC Seoul,1,26,12,8,2,2,23,9,titulo
+2026,12,Jeonbuk Hyundai Motors,2,21,12,6,3,3,19,11,meio
+2026,12,Ulsan Hyundai,3,20,12,6,2,4,19,17,meio
+2026,12,Gangwon FC,4,17,12,4,5,3,15,10,meio
+2026,12,Daejeon Hana Citizen,5,16,12,4,4,4,16,10,meio
+2026,12,Pohang Steelers,6,16,12,4,4,4,9,10,meio
+2026,12,FC Anyang,7,15,12,3,6,3,14,12,meio
+2026,12,Incheon United,8,15,12,4,3,5,14,16,meio
+2026,12,Jeju United,9,15,12,4,3,5,9,11,meio
+2026,12,Gimcheon Sangmu,10,13,12,2,7,3,13,15,meio
+2026,12,Bucheon FC 1995,11,13,12,3,4,5,9,14,meio
+2026,12,Gwangju FC,12,6,12,1,3,8,7,32,meio
+2026,13,FC Seoul,1,26,13,8,2,3,24,11,titulo
+2026,13,Ulsan Hyundai,2,23,13,7,2,4,20,17,meio
+2026,13,Jeonbuk Hyundai Motors,3,22,13,6,4,3,20,12,meio
+2026,13,Pohang Steelers,4,19,13,5,4,4,11,10,meio
+2026,13,Gangwon FC,5,18,13,4,6,3,15,10,meio
+2026,13,Incheon United,6,18,13,5,3,5,17,16,meio
+2026,13,Jeju United,7,18,13,5,3,5,11,12,meio
+2026,13,Daejeon Hana Citizen,8,16,13,4,4,5,16,12,meio
+2026,13,FC Anyang,9,16,13,3,7,3,15,13,meio
+2026,13,Gimcheon Sangmu,10,13,13,2,7,4,13,18,meio
+2026,13,Bucheon FC 1995,11,13,13,3,4,6,9,15,meio
+2026,13,Gwangju FC,12,7,13,1,4,8,7,32,meio
+2026,14,FC Seoul,1,29,14,9,2,3,25,11,titulo
+2026,14,Ulsan Hyundai,2,26,14,8,2,4,22,18,meio
+2026,14,Jeonbuk Hyundai Motors,3,23,14,6,5,3,20,12,meio
+2026,14,Pohang Steelers,4,22,14,6,4,4,12,10,meio
+2026,14,Gangwon FC,5,21,14,5,6,3,17,10,meio
+2026,14,Incheon United,6,18,14,5,3,6,17,17,meio
+2026,14,Jeju United,7,18,14,5,3,6,12,14,meio
+2026,14,FC Anyang,8,17,14,3,8,3,17,15,meio
+2026,14,Daejeon Hana Citizen,9,16,14,4,4,6,16,14,meio
+2026,14,Gimcheon Sangmu,10,14,14,2,8,4,15,20,meio
+2026,14,Bucheon FC 1995,11,14,14,3,5,6,9,15,meio
+2026,14,Gwangju FC,12,7,14,1,4,9,7,33,meio
+2026,15,FC Seoul,1,32,15,10,2,3,27,12,titulo
+2026,15,Jeonbuk Hyundai Motors,2,26,15,7,5,3,21,12,meio
+2026,15,Ulsan Hyundai,3,26,15,8,2,5,22,20,meio
+2026,15,Gangwon FC,4,24,15,6,6,3,19,10,meio
+2026,15,Pohang Steelers,5,22,15,6,4,5,12,12,meio
+2026,15,Incheon United,6,21,15,6,3,6,21,17,meio
+2026,15,FC Anyang,7,20,15,4,8,3,19,16,meio
+2026,15,Jeju United,8,18,15,5,3,7,13,16,meio
+2026,15,Bucheon FC 1995,9,17,15,4,5,6,11,15,meio
+2026,15,Daejeon Hana Citizen,10,16,15,4,4,7,17,16,meio
+2026,15,Gimcheon Sangmu,11,14,15,2,8,5,15,21,meio
+2026,15,Gwangju FC,12,7,15,1,4,10,7,37,meio
+2026,16,FC Seoul,1,35,16,11,2,3,28,12,titulo
+2026,16,Gangwon FC,2,27,16,7,6,3,21,11,meio
+2026,16,Ulsan Hyundai,3,27,16,8,3,5,23,21,meio
+2026,16,Jeonbuk Hyundai Motors,4,26,16,7,5,4,22,14,meio
+2026,16,Pohang Steelers,5,25,16,7,4,5,15,14,meio
+2026,16,Incheon United,6,21,16,6,3,7,21,18,meio
+2026,16,FC Anyang,7,20,16,4,8,4,21,19,meio
+2026,16,Jeju United,8,19,16,5,4,7,14,17,meio
+2026,16,Bucheon FC 1995,9,18,16,4,6,6,13,17,meio
+2026,16,Daejeon Hana Citizen,10,17,16,4,5,7,19,18,meio
+2026,16,Gimcheon Sangmu,11,15,16,2,9,5,16,22,meio
+2026,16,Gwangju FC,12,8,16,1,5,10,8,38,meio
+2026,17,FC Seoul,1,36,17,11,3,3,28,12,titulo
+2026,17,Jeonbuk Hyundai Motors,2,29,17,8,5,4,25,15,meio
+2026,17,Gangwon FC,3,28,17,7,7,3,21,11,meio
+2026,17,Pohang Steelers,4,28,17,8,4,5,18,14,meio
+2026,17,Ulsan Hyundai,5,27,17,8,3,6,24,24,meio
+2026,17,FC Anyang,6,23,17,5,8,4,22,19,meio
+2026,17,Incheon United,7,21,17,6,3,8,21,19,meio
+2026,17,Jeju United,8,20,17,5,5,7,14,17,meio
+2026,17,Bucheon FC 1995,9,19,17,4,7,6,14,18,meio
+2026,17,Daejeon Hana Citizen,10,18,17,4,6,7,19,18,meio
+2026,17,Gimcheon Sangmu,11,16,17,2,10,5,17,23,meio
+2026,17,Gwangju FC,12,8,17,1,5,11,8,41,meio
+2026,18,FC Seoul,1,39,18,12,3,3,31,13,titulo
+2026,18,Gangwon FC,2,31,18,8,7,3,23,11,meio
+2026,18,Jeonbuk Hyundai Motors,3,29,18,8,5,5,25,16,meio
+2026,18,Pohang Steelers,4,28,18,8,4,6,19,16,meio
+2026,18,Ulsan Hyundai,5,28,18,8,4,6,26,26,meio
+2026,18,FC Anyang,6,24,18,5,9,4,23,20,meio
+2026,18,Incheon United,7,24,18,7,3,8,22,19,meio
+2026,18,Jeju United,8,23,18,6,5,7,16,18,meio
+2026,18,Daejeon Hana Citizen,9,19,18,4,7,7,21,20,meio
+2026,18,Bucheon FC 1995,10,19,18,4,7,7,15,21,meio
+2026,18,Gimcheon Sangmu,11,16,18,2,10,6,17,25,meio
+2026,18,Gwangju FC,12,9,18,1,6,11,9,42,meio
+2026,19,FC Seoul,1,42,19,13,3,3,34,14,titulo
+2026,19,Gangwon FC,2,32,19,8,8,3,24,12,meio
+2026,19,Jeonbuk Hyundai Motors,3,30,19,8,6,5,25,16,meio
+2026,19,Pohang Steelers,4,28,19,8,4,7,20,19,meio
+2026,19,Ulsan Hyundai,5,28,19,8,4,7,27,28,meio
+2026,19,FC Anyang,6,27,19,6,9,4,26,22,meio
+2026,19,Incheon United,7,27,19,8,3,8,24,20,meio
+2026,19,Jeju United,8,24,19,6,6,7,17,19,meio
+2026,19,Daejeon Hana Citizen,9,20,19,4,8,7,21,20,meio
+2026,19,Bucheon FC 1995,10,19,19,4,7,8,17,24,meio
+2026,19,Gimcheon Sangmu,11,17,19,2,11,6,18,26,meio
+2026,19,Gwangju FC,12,10,19,1,7,11,10,43,meio
+2026,20,FC Seoul,1,42,20,13,3,4,35,17,titulo
+2026,20,Jeonbuk Hyundai Motors,2,33,20,9,6,5,27,16,meio
+2026,20,Gangwon FC,3,32,20,8,8,4,25,14,meio
+2026,20,Ulsan Hyundai,4,31,20,9,4,7,30,29,meio
+2026,20,FC Anyang,5,30,20,7,9,4,28,23,meio
+2026,20,Incheon United,6,28,20,8,4,8,25,21,meio
+2026,20,Pohang Steelers,7,28,20,8,4,8,20,21,meio
+2026,20,Jeju United,8,27,20,7,6,7,19,20,meio
+2026,20,Daejeon Hana Citizen,9,20,20,4,8,8,23,23,meio
+2026,20,Gimcheon Sangmu,10,20,20,3,11,6,21,28,meio
+2026,20,Bucheon FC 1995,11,20,20,4,8,8,18,25,meio
+2026,20,Gwangju FC,12,10,20,1,7,12,11,45,meio
+2026,21,FC Seoul,1,43,21,13,4,4,35,17,titulo
+2026,21,Jeonbuk Hyundai Motors,2,34,21,9,7,5,27,16,meio
+2026,21,Ulsan Hyundai,3,34,21,10,4,7,33,30,meio
+2026,21,Gangwon FC,4,32,21,8,8,5,25,17,meio
+2026,21,FC Anyang,5,30,21,7,9,5,29,26,meio
+2026,21,Incheon United,6,29,21,8,5,8,28,24,meio
+2026,21,Jeju United,7,28,21,7,7,7,22,23,meio
+2026,21,Pohang Steelers,8,28,21,8,4,9,20,22,meio
+2026,21,Daejeon Hana Citizen,9,23,21,5,8,8,25,23,meio
+2026,21,Bucheon FC 1995,10,23,21,5,8,8,21,25,meio
+2026,21,Gimcheon Sangmu,11,23,21,4,11,6,22,28,meio
+2026,21,Gwangju FC,12,10,21,1,7,13,11,47,meio
+2026,22,FC Seoul,1,44,22,13,5,4,35,17,titulo
+2026,22,Ulsan Hyundai,2,37,22,11,4,7,35,30,meio
+2026,22,Jeonbuk Hyundai Motors,3,34,22,9,7,6,28,19,meio
+2026,22,Gangwon FC,4,33,22,8,9,5,25,17,meio
+2026,22,Jeju United,5,31,22,8,7,7,25,24,meio
+2026,22,Incheon United,6,30,22,8,6,8,28,24,meio
+2026,22,FC Anyang,7,30,22,7,9,6,30,28,meio
+2026,22,Pohang Steelers,8,28,22,8,4,10,20,24,meio
+2026,22,Daejeon Hana Citizen,9,26,22,6,8,8,27,24,meio
+2026,22,Bucheon FC 1995,10,24,22,5,9,8,21,25,meio
+2026,22,Gimcheon Sangmu,11,24,22,4,12,6,22,28,meio
+2026,22,Gwangju FC,12,11,22,1,8,13,11,47,meio
+2026,23,FC Seoul,1,47,23,14,5,4,39,19,titulo
+2026,23,Ulsan Hyundai,2,37,23,11,4,8,37,33,meio
+2026,23,Gangwon FC,3,36,23,9,9,5,28,19,meio
+2026,23,Jeonbuk Hyundai Motors,4,34,23,9,7,7,30,22,meio
+2026,23,Jeju United,5,34,23,9,7,7,27,24,meio
+2026,23,Incheon United,6,31,23,8,7,8,29,25,meio
+2026,23,Pohang Steelers,7,31,23,9,4,10,22,25,meio
+2026,23,FC Anyang,8,30,23,7,9,7,30,30,meio
+2026,23,Bucheon FC 1995,9,27,23,6,9,8,24,27,meio
+2026,23,Daejeon Hana Citizen,10,26,23,6,8,9,29,28,meio
+2026,23,Gimcheon Sangmu,11,25,23,4,13,6,23,29,meio
+2026,23,Gwangju FC,12,11,23,1,8,14,12,49,meio
+2026,24,FC Seoul,1,50,24,15,5,4,46,19,titulo
+2026,24,Jeonbuk Hyundai Motors,2,37,24,10,7,7,31,22,meio
+2026,24,Ulsan Hyundai,3,37,24,11,4,9,37,34,meio
+2026,24,Gangwon FC,4,36,24,9,9,6,28,22,meio
+2026,24,Jeju United,5,35,24,9,8,7,27,24,meio
+2026,24,Incheon United,6,34,24,9,7,8,30,25,meio
+2026,24,Pohang Steelers,7,31,24,9,4,11,22,28,meio
+2026,24,Bucheon FC 1995,8,30,24,7,9,8,27,27,meio
+2026,24,FC Anyang,9,30,24,7,9,8,30,37,meio
+2026,24,Daejeon Hana Citizen,10,29,24,7,8,9,32,28,meio
+2026,24,Gimcheon Sangmu,11,26,24,4,14,6,23,29,meio
+2026,24,Gwangju FC,12,11,24,1,8,15,12,50,meio
+2026,25,FC Seoul,1,53,25,16,5,4,47,19,titulo
+2026,25,Jeonbuk Hyundai Motors,2,38,25,10,8,7,31,22,meio
+2026,25,Gangwon FC,3,37,25,9,10,6,30,24,meio
+2026,25,Ulsan Hyundai,4,37,25,11,4,10,38,36,meio
+2026,25,Jeju United,5,35,25,9,8,8,28,26,meio
+2026,25,Incheon United,6,34,25,9,7,9,31,27,meio
+2026,25,Pohang Steelers,7,34,25,10,4,11,24,29,meio
+2026,25,FC Anyang,8,33,25,8,9,8,32,38,meio
+2026,25,Daejeon Hana Citizen,9,32,25,8,8,9,34,29,meio
+2026,25,Bucheon FC 1995,10,30,25,7,9,9,27,28,meio
+2026,25,Gimcheon Sangmu,11,27,25,4,15,6,23,29,meio
+2026,25,Gwangju FC,12,12,25,1,9,15,14,52,meio
+2026,26,FC Seoul,1,56,26,17,5,4,52,21,titulo
+2026,26,Ulsan Hyundai,2,40,26,12,4,10,41,37,meio
+2026,26,Jeonbuk Hyundai Motors,3,39,26,10,9,7,32,23,meio
+2026,26,Gangwon FC,4,38,26,9,11,6,30,24,meio
+2026,26,Jeju United,5,38,26,10,8,8,31,27,meio
+2026,26,Incheon United,6,35,26,9,8,9,32,28,meio
+2026,26,Pohang Steelers,7,35,26,10,5,11,24,29,meio
+2026,26,FC Anyang,8,34,26,8,10,8,33,39,meio
+2026,26,Daejeon Hana Citizen,9,32,26,8,8,10,35,32,meio
+2026,26,Bucheon FC 1995,10,31,26,7,10,9,28,29,meio
+2026,26,Gimcheon Sangmu,11,27,26,4,15,7,24,32,meio
+2026,26,Gwangju FC,12,12,26,1,9,16,16,57,meio
+2026,27,FC Seoul,1,59,27,18,5,4,53,21,titulo
+2026,27,Jeonbuk Hyundai Motors,2,42,27,11,9,7,34,23,meio
+2026,27,Gangwon FC,3,41,27,10,11,6,33,24,meio
+2026,27,Ulsan Hyundai,4,41,27,12,5,10,41,37,meio
+2026,27,Jeju United,5,39,27,10,9,8,31,27,meio
+2026,27,Daejeon Hana Citizen,6,35,27,9,8,10,40,32,meio
+2026,27,Incheon United,7,35,27,9,8,10,32,29,meio
+2026,27,Pohang Steelers,8,35,27,10,5,12,24,31,meio
+2026,27,FC Anyang,9,34,27,8,10,9,33,42,meio
+2026,27,Bucheon FC 1995,10,31,27,7,10,10,28,34,meio
+2026,27,Gimcheon Sangmu,11,28,27,4,16,7,26,34,meio
+2026,27,Gwangju FC,12,13,27,1,10,16,18,59,meio
+2026,28,FC Seoul,1,59,28,18,5,5,53,22,titulo
+2026,28,Ulsan Hyundai,2,44,28,13,5,10,42,37,meio
+2026,28,Jeonbuk Hyundai Motors,3,43,28,11,10,7,35,24,meio
+2026,28,Gangwon FC,4,42,28,10,12,6,34,25,meio
+2026,28,Jeju United,5,42,28,11,9,8,32,27,meio
+2026,28,Daejeon Hana Citizen,6,38,28,10,8,10,43,34,meio
+2026,28,Incheon United,7,38,28,10,8,10,34,30,meio
+2026,28,Pohang Steelers,8,36,28,10,6,12,24,31,meio
+2026,28,FC Anyang,9,34,28,8,10,10,35,45,meio
+2026,28,Bucheon FC 1995,10,31,28,7,10,11,29,36,meio
+2026,28,Gimcheon Sangmu,11,29,28,4,17,7,26,34,meio
+2026,28,Gwangju FC,12,13,28,1,10,17,18,60,meio
+2026,29,FC Seoul,1,62,29,19,5,5,55,23,titulo
+2026,29,Ulsan Hyundai,2,47,29,14,5,10,44,38,meio
+2026,29,Jeonbuk Hyundai Motors,3,43,29,11,10,8,36,26,meio
+2026,29,Gangwon FC,4,43,29,10,13,6,36,27,meio
+2026,29,Jeju United,5,43,29,11,10,8,34,29,meio
+2026,29,Daejeon Hana Citizen,6,39,29,10,9,10,45,36,meio
+2026,29,Incheon United,7,38,29,10,8,11,35,32,meio
+2026,29,Pohang Steelers,8,37,29,10,7,12,26,33,meio
+2026,29,FC Anyang,9,35,29,8,11,10,36,46,meio
+2026,29,Bucheon FC 1995,10,32,29,7,11,11,31,38,meio
+2026,29,Gimcheon Sangmu,11,30,29,4,18,7,28,36,meio
+2026,29,Gwangju FC,12,14,29,1,11,17,19,61,meio
+2026,30,FC Seoul,1,62,30,19,5,6,56,25,titulo
+2026,30,Ulsan Hyundai,2,47,30,14,5,11,45,40,meio
+2026,30,Jeju United,3,46,30,12,10,8,35,29,meio
+2026,30,Jeonbuk Hyundai Motors,4,44,30,11,11,8,38,28,meio
+2026,30,Gangwon FC,5,43,30,10,13,7,36,28,meio
+2026,30,Daejeon Hana Citizen,6,40,30,10,10,10,46,37,meio
+2026,30,Pohang Steelers,7,40,30,11,7,12,28,34,meio
+2026,30,Incheon United,8,39,30,10,9,11,36,33,meio
+2026,30,FC Anyang,9,38,30,9,11,10,38,47,meio
+2026,30,Gimcheon Sangmu,10,33,30,5,18,7,30,36,meio
+2026,30,Bucheon FC 1995,11,32,30,7,11,12,31,40,meio
+2026,30,Gwangju FC,12,15,30,1,12,17,21,63,meio
+2026,31,FC Seoul,1,65,31,20,5,6,58,26,titulo
+2026,31,Ulsan Hyundai,2,47,31,14,5,12,48,44,meio
+2026,31,Gangwon FC,3,46,31,11,13,7,38,28,meio
+2026,31,Jeju United,4,46,31,12,10,9,36,31,meio
+2026,31,Jeonbuk Hyundai Motors,5,44,31,11,11,9,39,30,meio
+2026,31,Daejeon Hana Citizen,6,43,31,11,10,10,48,38,meio
+2026,31,Incheon United,7,42,31,11,9,11,39,33,meio
+2026,31,FC Anyang,8,41,31,10,11,10,39,47,meio
+2026,31,Pohang Steelers,9,40,31,11,7,13,28,37,meio
+2026,31,Gimcheon Sangmu,10,33,31,5,18,8,30,37,meio
+2026,31,Bucheon FC 1995,11,32,31,7,11,13,31,42,meio
+2026,31,Gwangju FC,12,18,31,2,12,17,25,66,meio
+2026,32,FC Seoul,1,66,32,20,6,6,60,28,titulo
+2026,32,Ulsan Hyundai,2,50,32,15,5,12,50,45,meio
+2026,32,Jeonbuk Hyundai Motors,3,47,32,12,11,9,42,32,meio
+2026,32,Gangwon FC,4,47,32,11,14,7,39,29,meio
+2026,32,Daejeon Hana Citizen,5,46,32,12,10,10,51,40,meio
+2026,32,Jeju United,6,46,32,12,10,10,38,34,meio
+2026,32,Incheon United,7,43,32,11,10,11,40,34,meio
+2026,32,FC Anyang,8,42,32,10,12,10,39,47,meio
+2026,32,Pohang Steelers,9,41,32,11,8,13,28,37,meio
+2026,32,Gimcheon Sangmu,10,34,32,5,19,8,32,39,meio
+2026,32,Bucheon FC 1995,11,32,32,7,11,14,32,44,meio
+2026,32,Gwangju FC,12,18,32,2,12,18,27,69,meio
+2026,33,FC Seoul,1,67,33,20,7,6,61,29,titulo
+2026,33,Ulsan Hyundai,2,51,33,15,6,12,52,47,meio
+2026,33,Daejeon Hana Citizen,3,49,33,13,10,10,53,41,meio
+2026,33,Jeonbuk Hyundai Motors,4,48,33,12,12,9,43,33,meio
+2026,33,Gangwon FC,5,48,33,11,15,7,40,30,meio
+2026,33,Incheon United,6,46,33,12,10,11,43,35,meio
+2026,33,Jeju United,7,46,33,12,10,11,39,37,meio
+2026,33,FC Anyang,8,43,33,10,13,10,40,48,meio
+2026,33,Pohang Steelers,9,42,33,11,9,13,30,39,meio
+2026,33,Gimcheon Sangmu,10,34,33,5,19,9,33,41,meio
+2026,33,Bucheon FC 1995,11,32,33,7,11,15,32,47,meio
+2026,33,Gwangju FC,12,21,33,3,12,18,30,69,meio
+2026,34,FC Seoul,1,67,34,20,7,7,61,30,titulo
+2026,34,Ulsan Hyundai,2,54,34,16,6,12,54,48,meio
+2026,34,Daejeon Hana Citizen,3,50,34,13,11,10,53,41,meio
+2026,34,Jeonbuk Hyundai Motors,4,49,34,12,13,9,43,33,meio
+2026,34,Incheon United,5,49,34,13,10,11,44,35,meio
+2026,34,Gangwon FC,6,48,34,11,15,8,41,32,meio
+2026,34,Jeju United,7,47,34,12,11,11,40,38,meio
+2026,34,FC Anyang,8,46,34,11,13,10,42,49,meio
+2026,34,Pohang Steelers,9,43,34,11,10,13,31,40,meio
+2026,34,Gimcheon Sangmu,10,35,34,5,20,9,34,42,meio
+2026,34,Bucheon FC 1995,11,32,34,7,11,16,33,49,meio
+2026,34,Gwangju FC,12,22,34,3,13,18,31,70,meio
+2026,35,FC Seoul,1,67,35,20,7,8,62,32,titulo
+2026,35,Ulsan Hyundai,2,57,35,17,6,12,56,49,meio
+2026,35,Daejeon Hana Citizen,3,53,35,14,11,10,55,41,meio
+2026,35,Gangwon FC,4,51,35,12,15,8,44,34,meio
+2026,35,Jeonbuk Hyundai Motors,5,49,35,12,13,10,45,36,meio
+2026,35,Incheon United,6,49,35,13,10,12,44,37,meio
+2026,35,Jeju United,7,48,35,12,12,11,41,39,meio
+2026,35,FC Anyang,8,46,35,11,13,11,42,50,meio
+2026,35,Pohang Steelers,9,44,35,11,11,13,33,42,meio
+2026,35,Gimcheon Sangmu,10,38,35,6,20,9,35,42,meio
+2026,35,Bucheon FC 1995,11,33,35,7,12,16,35,51,meio
+2026,35,Gwangju FC,12,23,35,3,14,18,32,71,meio
+2026,36,FC Seoul,1,70,36,21,7,8,63,32,titulo
+2026,36,Ulsan Hyundai,2,57,36,17,6,13,57,51,meio
+2026,36,Daejeon Hana Citizen,3,56,36,15,11,10,58,42,meio
+2026,36,Incheon United,4,52,36,14,10,12,46,38,meio
+2026,36,Gangwon FC,5,51,36,12,15,9,45,37,meio
+2026,36,Jeju United,6,51,36,13,12,11,42,39,meio
+2026,36,Jeonbuk Hyundai Motors,7,49,36,12,13,11,45,37,meio
+2026,36,FC Anyang,8,47,36,11,14,11,43,51,meio
+2026,36,Pohang Steelers,9,45,36,11,12,13,34,43,meio
+2026,36,Gimcheon Sangmu,10,38,36,6,20,10,35,43,meio
+2026,36,Bucheon FC 1995,11,33,36,7,12,17,37,55,meio
+2026,36,Gwangju FC,12,26,36,4,14,18,36,73,meio
+2026,37,FC Seoul,1,73,37,22,7,8,67,33,titulo
+2026,37,Ulsan Hyundai,2,57,37,17,6,14,58,53,meio
+2026,37,Daejeon Hana Citizen,3,56,37,15,11,11,59,46,meio
+2026,37,Gangwon FC,4,54,37,13,15,9,49,38,meio
+2026,37,Jeonbuk Hyundai Motors,5,52,37,13,13,11,47,38,meio
+2026,37,Incheon United,6,52,37,14,10,13,47,42,meio
+2026,37,Jeju United,7,51,37,13,12,12,42,40,meio
+2026,37,FC Anyang,8,50,37,12,14,11,44,51,meio
+2026,37,Pohang Steelers,9,45,37,11,12,14,36,47,meio
+2026,37,Gimcheon Sangmu,10,41,37,7,20,10,37,44,meio
+2026,37,Bucheon FC 1995,11,33,37,7,12,18,38,57,meio
+2026,37,Gwangju FC,12,29,37,5,14,18,40,75,meio
+2026,38,FC Seoul,1,74,38,22,8,8,68,34,titulo
+2026,38,Daejeon Hana Citizen,2,59,38,16,11,11,62,47,meio
+2026,38,Ulsan Hyundai,3,57,38,17,6,15,59,56,meio
+2026,38,Gangwon FC,4,55,38,13,16,9,50,39,meio
+2026,38,Jeonbuk Hyundai Motors,5,55,38,14,13,11,49,39,meio
+2026,38,Jeju United,6,54,38,14,12,12,45,40,meio
+2026,38,FC Anyang,7,53,38,13,14,11,45,51,meio
+2026,38,Incheon United,8,52,38,14,10,14,48,44,meio
+2026,38,Pohang Steelers,9,45,38,11,12,15,37,51,meio
+2026,38,Gimcheon Sangmu,10,44,38,8,20,10,41,45,meio
+2026,38,Bucheon FC 1995,11,33,38,7,12,19,38,60,meio
+2026,38,Gwangju FC,12,29,38,5,14,19,40,76,meio

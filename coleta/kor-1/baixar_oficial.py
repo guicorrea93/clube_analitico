@@ -1,4 +1,4 @@
-"""Baixa do site oficial da K League (www.kleague.com) a linha do tempo de cada jogo da K League 1 de 2013 a 2025
+"""Baixa do site oficial da K League (www.kleague.com) a linha do tempo de cada jogo da K League 1 de 2013 a 2026
 (/api/ddf/match/matchInfo.do): gols (com o código e o nome do jogador), assistências, cartões, substituições, com o tempo
 e o minuto. Em coreano e em inglês (a língua vem da sessão: /changeLang.do), porque o nome em inglês é o único jeito de
 escrever os estrangeiros. A lista de jogos é a do calendário (data/coleta/kor-1/portal/calendario_<ano>.json, que de 2013
@@ -65,7 +65,7 @@ def pegar(op, j: dict, lingua: str) -> None:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     sessoes = {"ko": sessao("ko"), "en": sessao("en")}
-    for ano in [int(a) for a in sys.argv[1:]] or range(2013, 2026):
+    for ano in [int(a) for a in sys.argv[1:]] or range(2013, 2027):
         js = [j for j in json.loads((CAL / f"calendario_{ano}.json").read_text(encoding="utf-8")) if eh_primeira(j)]
         for j in js:
             for lingua, op in sessoes.items():

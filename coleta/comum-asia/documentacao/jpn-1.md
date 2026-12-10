@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 12390 (12390 com placar); **gols:** 34614; **gols com autor:** 28086 (81%); **cartões:** 31790.
 - **Clubes:** 41; **artilheiros:** 61 edições com artilheiro (72 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 1058 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 71d50064.
+- **No banco:** ainda não; **último commit do pacote:** 69852980.
 - **Observação da competição:** Japan Soccer League (JSL, amadora, 1965 a 1991/92) e J.League/J1 (1993 em diante); 1992 sem liga
 
 ## 2. Edições, fontes e regras

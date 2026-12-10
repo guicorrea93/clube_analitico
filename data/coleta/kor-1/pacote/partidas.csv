@@ -7162,3 +7162,231 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0226,2025,Liga,,38,2025-11-30,16:30,Jeonbuk Hyundai Motors,FC Seoul,2,1,,,,Jeonju World Cup Stadium,,21742,K League (portal oficial),2025_1_226,,jogo depois da divisão em grupos: grupo A (título); árbitro: Park Gyun-yong
 2025-0227,2025,Liga,,38,2025-11-30,16:30,Gimcheon Sangmu,Daejeon Hana Citizen,0,3,,,,Gimcheon Sports Complex,,2804,K League (portal oficial),2025_1_227,,jogo depois da divisão em grupos: grupo A (título); árbitro: Koo Eun-seok
 2025-0228,2025,Liga,,38,2025-11-30,16:30,Gangwon FC,Pohang Steelers,1,0,,,,Gangneung Hi One Arena,,6524,K League (portal oficial),2025_1_228,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kim Ji-uk
+2026-0001,2026,Liga,,1,2026-02-28,14:00,Incheon United,FC Seoul,1,2,,,,Incheon Football Stadium,,18108,K League (portal oficial),2026_1_1,,árbitro: Yoon Jae-yeol
+2026-0002,2026,Liga,,1,2026-02-28,14:00,Ulsan Hyundai,Gangwon FC,3,1,,,,Ulsan Munsu Football Stadium,,11036,K League (portal oficial),2026_1_2,,árbitro: Hong Seok-chan
+2026-0003,2026,Liga,,1,2026-02-28,16:30,Gimcheon Sangmu,Pohang Steelers,1,1,,,,Gimcheon Sports Complex,,4377,K League (portal oficial),2026_1_3,,árbitro: Bang Gi-yeol
+2026-0004,2026,Liga,,1,2026-03-01,14:00,Jeonbuk Hyundai Motors,Bucheon FC 1995,2,3,,,,Jeonju World Cup Stadium,,20681,K League (portal oficial),2026_1_4,,árbitro: Kwak Seung-sun
+2026-0005,2026,Liga,,1,2026-03-01,16:30,Jeju United,Gwangju FC,0,0,,,,Jeju World Cup Stadium,,8891,K League (portal oficial),2026_1_5,,árbitro: Kim Gye-yong
+2026-0006,2026,Liga,,1,2026-03-02,14:00,Daejeon Hana Citizen,FC Anyang,1,1,,,,Daejeon World Cup Stadium,,14787,K League (portal oficial),2026_1_6,,árbitro: Park Sang-jun
+2026-0007,2026,Liga,,2,2026-03-07,16:30,Bucheon FC 1995,Daejeon Hana Citizen,1,1,,,,Bucheon Sports Complex,,10224,K League (portal oficial),2026_1_10,,árbitro: Park Gyun-yong
+2026-0008,2026,Liga,,2,2026-03-07,16:30,Gwangju FC,Incheon United,3,2,,,,Gwangju World Cup Stadium,,7574,K League (portal oficial),2026_1_9,,árbitro: Bang Gi-yeol
+2026-0009,2026,Liga,,2,2026-03-08,14:00,Gimcheon Sangmu,Jeonbuk Hyundai Motors,1,1,,,,Gimcheon Sports Complex,,3323,K League (portal oficial),2026_1_11,,árbitro: Yoon Jae-yeol
+2026-0010,2026,Liga,,2,2026-03-08,16:30,FC Anyang,Jeju United,2,1,,,,Anyang Sports Complex,,10021,K League (portal oficial),2026_1_12,,árbitro: Kwak Seung-sun
+2026-0011,2026,Liga,,3,2026-03-14,14:00,Gwangju FC,Jeonbuk Hyundai Motors,0,0,,,,Gwangju World Cup Stadium,,7006,K League (portal oficial),2026_1_13,,árbitro: Kim Gye-yong
+2026-0012,2026,Liga,,3,2026-03-14,16:30,Daejeon Hana Citizen,Gimcheon Sangmu,1,1,,,,Daejeon World Cup Stadium,,6494,K League (portal oficial),2026_1_14,,árbitro: Bang Gi-yeol
+2026-0013,2026,Liga,,3,2026-03-15,14:00,Bucheon FC 1995,Ulsan Hyundai,1,2,,,,Bucheon Sports Complex,,8558,K League (portal oficial),2026_1_15,,árbitro: Park Sang-jun
+2026-0014,2026,Liga,,3,2026-03-15,14:00,Jeju United,FC Seoul,1,2,,,,Jeju World Cup Stadium,,7518,K League (portal oficial),2026_1_16,,árbitro: Seol Ju-ho
+2026-0015,2026,Liga,,3,2026-03-15,16:30,Gangwon FC,FC Anyang,1,1,,,,Gangneung Hi One Arena,,6087,K League (portal oficial),2026_1_17,,árbitro: Park Gyun-yong
+2026-0016,2026,Liga,,3,2026-03-15,16:30,Pohang Steelers,Incheon United,1,1,,,,Pohang Steelyard,,10510,K League (portal oficial),2026_1_18,,árbitro: Yoon Jae-yeol
+2026-0017,2026,Liga,,4,2026-03-17,19:30,Gimcheon Sangmu,Gwangju FC,1,1,,,,Gimcheon Sports Complex,,1044,K League (portal oficial),2026_1_19,,árbitro: Kwak Seung-sun
+2026-0018,2026,Liga,,4,2026-03-18,19:30,Bucheon FC 1995,Gangwon FC,0,0,,,,Bucheon Sports Complex,,3132,K League (portal oficial),2026_1_20,,árbitro: Kim Gye-yong
+2026-0019,2026,Liga,,4,2026-03-18,19:30,Incheon United,Daejeon Hana Citizen,1,3,,,,Incheon Football Stadium,,6360,K League (portal oficial),2026_1_21,,árbitro: Park Gyun-yong
+2026-0020,2026,Liga,,4,2026-03-18,19:30,Jeju United,Ulsan Hyundai,0,2,,,,Jeju World Cup Stadium,,2832,K League (portal oficial),2026_1_22,,árbitro: Yoon Jae-yeol
+2026-0021,2026,Liga,,4,2026-03-18,19:30,Jeonbuk Hyundai Motors,FC Anyang,2,1,,,,Jeonju World Cup Stadium,,6650,K League (portal oficial),2026_1_23,,árbitro: Bang Gi-yeol
+2026-0022,2026,Liga,,4,2026-03-18,19:30,Pohang Steelers,FC Seoul,0,1,,,,Pohang Steelyard,,4177,K League (portal oficial),2026_1_24,,árbitro: Park Sang-jun
+2026-0023,2026,Liga,,5,2026-03-21,14:00,Daejeon Hana Citizen,Jeonbuk Hyundai Motors,0,1,,,,Daejeon World Cup Stadium,,12550,K League (portal oficial),2026_1_25,,árbitro: Yoon Jae-yeol
+2026-0024,2026,Liga,,5,2026-03-22,14:00,FC Seoul,Gwangju FC,5,0,,,,Seoul World Cup Stadium,,24122,K League (portal oficial),2026_1_26,,árbitro: Kim Ji-uk
+2026-0025,2026,Liga,,5,2026-03-22,14:00,Ulsan Hyundai,Gimcheon Sangmu,0,0,,,,Ulsan Munsu Football Stadium,,11655,K League (portal oficial),2026_1_27,,árbitro: Park Gyun-yong
+2026-0026,2026,Liga,,5,2026-03-22,16:30,FC Anyang,Incheon United,0,1,,,,Anyang Sports Complex,,9391,K League (portal oficial),2026_1_28,,árbitro: Kim Gye-yong
+2026-0027,2026,Liga,,5,2026-03-22,16:30,Gangwon FC,Jeju United,1,1,,,,Gangneung Hi One Arena,,5377,K League (portal oficial),2026_1_29,,árbitro: Park Sang-jun
+2026-0028,2026,Liga,,5,2026-03-22,16:30,Pohang Steelers,Bucheon FC 1995,0,0,,,,Pohang Steelyard,,8012,K League (portal oficial),2026_1_30,,árbitro: Kwak Seung-sun
+2026-0029,2026,Liga,,2,2026-03-28,15:00,Pohang Steelers,Gangwon FC,1,0,,,,Pohang Steelyard,,7385,K League (portal oficial),2026_1_7,,árbitro: Park Gyun-yong
+2026-0030,2026,Liga,,6,2026-04-04,14:00,Jeju United,Bucheon FC 1995,1,0,,,,Jeju World Cup Stadium,,5035,K League (portal oficial),2026_1_31,,árbitro: Bang Gi-yeol
+2026-0031,2026,Liga,,6,2026-04-04,14:00,Jeonbuk Hyundai Motors,Ulsan Hyundai,2,0,,,,Jeonju World Cup Stadium,,20532,K League (portal oficial),2026_1_32,,árbitro: Park Gyun-yong
+2026-0032,2026,Liga,,6,2026-04-04,16:30,Pohang Steelers,Daejeon Hana Citizen,1,0,,,,Pohang Steelyard,,7625,K League (portal oficial),2026_1_33,,árbitro: Kim Gye-yong
+2026-0033,2026,Liga,,6,2026-04-04,16:30,Gangwon FC,Gwangju FC,3,0,,,,Gangneung Hi One Arena,,4448,K League (portal oficial),2026_1_34,,árbitro: Yoon Jae-yeol
+2026-0034,2026,Liga,,6,2026-04-05,14:00,FC Anyang,FC Seoul,1,1,,,,Anyang Sports Complex,,11542,K League (portal oficial),2026_1_35,,árbitro: Park Sang-jun
+2026-0035,2026,Liga,,6,2026-04-05,16:30,Incheon United,Gimcheon Sangmu,2,1,,,,Incheon Football Stadium,,8239,K League (portal oficial),2026_1_36,,árbitro: Kwak Seung-sun
+2026-0036,2026,Liga,,7,2026-04-11,14:00,Pohang Steelers,Jeju United,0,2,,,,Pohang Steelyard,,7827,K League (portal oficial),2026_1_37,,árbitro: Yoon Jae-yeol
+2026-0037,2026,Liga,,7,2026-04-11,14:00,FC Seoul,Jeonbuk Hyundai Motors,1,0,,,,Seoul World Cup Stadium,,34068,K League (portal oficial),2026_1_38,,árbitro: Kwak Seung-sun
+2026-0038,2026,Liga,,7,2026-04-11,16:30,Gwangju FC,Bucheon FC 1995,0,1,,,,Gwangju World Cup Stadium,,2842,K League (portal oficial),2026_1_39,,árbitro: Park Sang-jun
+2026-0039,2026,Liga,,7,2026-04-11,16:30,Incheon United,Ulsan Hyundai,1,2,,,,Incheon Football Stadium,,11358,K League (portal oficial),2026_1_40,,árbitro: Kim Gye-yong
+2026-0040,2026,Liga,,7,2026-04-12,14:00,Daejeon Hana Citizen,Gangwon FC,0,2,,,,Daejeon World Cup Stadium,,7082,K League (portal oficial),2026_1_41,,árbitro: Bang Gi-yeol
+2026-0041,2026,Liga,,7,2026-04-12,16:30,Gimcheon Sangmu,FC Anyang,1,1,,,,Gimcheon Sports Complex,,1832,K League (portal oficial),2026_1_42,,árbitro: Kim Ji-uk
+2026-0042,2026,Liga,,2,2026-04-15,19:30,Ulsan Hyundai,FC Seoul,1,4,,,,Ulsan Munsu Football Stadium,,6567,K League (portal oficial),2026_1_8,,árbitro: Park Sang-jun
+2026-0043,2026,Liga,,8,2026-04-18,14:00,Gangwon FC,Jeonbuk Hyundai Motors,1,1,,,,Gangneung Hi One Arena,,7725,K League (portal oficial),2026_1_43,,árbitro: Kim Ji-uk
+2026-0044,2026,Liga,,8,2026-04-18,14:00,FC Seoul,Daejeon Hana Citizen,0,1,,,,Seoul World Cup Stadium,,22503,K League (portal oficial),2026_1_44,,árbitro: Park Gyun-yong
+2026-0045,2026,Liga,,8,2026-04-18,16:30,Jeju United,Gimcheon Sangmu,1,1,,,,Jeju World Cup Stadium,,2937,K League (portal oficial),2026_1_45,,árbitro: Kim Gye-yong
+2026-0046,2026,Liga,,8,2026-04-18,16:30,Bucheon FC 1995,Incheon United,2,2,,,,Bucheon Sports Complex,,9314,K League (portal oficial),2026_1_46,,árbitro: Yoon Jae-yeol
+2026-0047,2026,Liga,,8,2026-04-19,14:00,Ulsan Hyundai,Gwangju FC,5,1,,,,Ulsan Munsu Football Stadium,,8962,K League (portal oficial),2026_1_47,,árbitro: Kwak Seung-sun
+2026-0048,2026,Liga,,8,2026-04-19,16:30,Pohang Steelers,FC Anyang,0,1,,,,Pohang Steelyard,,8403,K League (portal oficial),2026_1_48,,árbitro: Park Sang-jun
+2026-0049,2026,Liga,,9,2026-04-21,19:30,Gimcheon Sangmu,Gangwon FC,0,3,,,,Gimcheon Sports Complex,,1125,K League (portal oficial),2026_1_49,,árbitro: Park Sang-jun
+2026-0050,2026,Liga,,9,2026-04-21,19:30,FC Seoul,Bucheon FC 1995,3,0,,,,Seoul World Cup Stadium,,10257,K League (portal oficial),2026_1_50,,árbitro: Kim Gye-yong
+2026-0051,2026,Liga,,9,2026-04-21,19:30,Jeonbuk Hyundai Motors,Incheon United,1,2,,,,Jeonju World Cup Stadium,,8074,K League (portal oficial),2026_1_51,,árbitro: Park Gyun-yong
+2026-0052,2026,Liga,,9,2026-04-22,19:30,Daejeon Hana Citizen,Jeju United,0,1,,,,Daejeon World Cup Stadium,,2908,K League (portal oficial),2026_1_52,,árbitro: Kwak Seung-sun
+2026-0053,2026,Liga,,9,2026-04-22,19:30,FC Anyang,Ulsan Hyundai,1,1,,,,Anyang Sports Complex,,5076,K League (portal oficial),2026_1_53,,árbitro: Yoon Jae-yeol
+2026-0054,2026,Liga,,9,2026-04-22,19:30,Pohang Steelers,Gwangju FC,1,0,,,,Pohang Steelyard,,4533,K League (portal oficial),2026_1_54,,árbitro: Bang Gi-yeol
+2026-0055,2026,Liga,,10,2026-04-25,14:00,Gangwon FC,FC Seoul,1,2,,,,Gangneung Hi One Arena,,8259,K League (portal oficial),2026_1_55,,árbitro: Park Gyun-yong
+2026-0056,2026,Liga,,10,2026-04-25,16:30,Incheon United,Jeju United,1,0,,,,Incheon Football Stadium,,8371,K League (portal oficial),2026_1_56,,árbitro: Park Sang-jun
+2026-0057,2026,Liga,,10,2026-04-25,16:30,Bucheon FC 1995,Gimcheon Sangmu,0,2,,,,Bucheon Sports Complex,,5119,K League (portal oficial),2026_1_57,,árbitro: Bang Gi-yeol
+2026-0058,2026,Liga,,10,2026-04-26,14:00,Jeonbuk Hyundai Motors,Pohang Steelers,3,2,,,,Jeonju World Cup Stadium,,14501,K League (portal oficial),2026_1_58,,árbitro: Yoon Jae-yeol
+2026-0059,2026,Liga,,10,2026-04-26,16:30,Gwangju FC,FC Anyang,2,5,,,,Gwangju World Cup Stadium,,2667,K League (portal oficial),2026_1_59,,árbitro: Kwak Seung-sun
+2026-0060,2026,Liga,,10,2026-04-26,16:30,Ulsan Hyundai,Daejeon Hana Citizen,1,4,,,,Ulsan Munsu Football Stadium,,14618,K League (portal oficial),2026_1_60,,árbitro: Kim Gye-yong
+2026-0061,2026,Liga,,11,2026-05-02,14:00,FC Seoul,Gimcheon Sangmu,2,3,,,,Seoul World Cup Stadium,,22337,K League (portal oficial),2026_1_61,,árbitro: Kwak Seung-sun
+2026-0062,2026,Liga,,11,2026-05-02,14:00,Ulsan Hyundai,Pohang Steelers,0,1,,,,Ulsan Munsu Football Stadium,,16413,K League (portal oficial),2026_1_62,,árbitro: Park Gyun-yong
+2026-0063,2026,Liga,,11,2026-05-02,16:30,Incheon United,Gangwon FC,0,1,,,,Incheon Football Stadium,,11404,K League (portal oficial),2026_1_63,,árbitro: Kim Gye-yong
+2026-0064,2026,Liga,,11,2026-05-02,16:30,Jeju United,Jeonbuk Hyundai Motors,0,2,,,,Jeju World Cup Stadium,,8568,K League (portal oficial),2026_1_64,,árbitro: Bang Gi-yeol
+2026-0065,2026,Liga,,11,2026-05-02,19:00,FC Anyang,Bucheon FC 1995,0,1,,,,Anyang Sports Complex,,7664,K League (portal oficial),2026_1_65,,árbitro: Park Sang-jun
+2026-0066,2026,Liga,,11,2026-05-02,19:00,Gwangju FC,Daejeon Hana Citizen,0,5,,,,Gwangju World Cup Stadium,,3186,K League (portal oficial),2026_1_66,,árbitro: Yoon Jae-yeol
+2026-0067,2026,Liga,,12,2026-05-05,14:00,Jeonbuk Hyundai Motors,Gwangju FC,4,0,,,,Jeonju World Cup Stadium,,20364,K League (portal oficial),2026_1_67,,árbitro: Park Gyun-yong
+2026-0068,2026,Liga,,12,2026-05-05,14:00,Bucheon FC 1995,Jeju United,0,1,,,,Bucheon Sports Complex,,8183,K League (portal oficial),2026_1_68,,árbitro: Kim Gye-yong
+2026-0069,2026,Liga,,12,2026-05-05,16:30,Gimcheon Sangmu,Ulsan Hyundai,1,2,,,,Gimcheon Sports Complex,,3603,K League (portal oficial),2026_1_69,,árbitro: Bang Gi-yeol
+2026-0070,2026,Liga,,12,2026-05-05,16:30,Daejeon Hana Citizen,Incheon United,0,0,,,,Daejeon World Cup Stadium,,11670,K League (portal oficial),2026_1_70,,árbitro: Park Sang-jun
+2026-0071,2026,Liga,,12,2026-05-05,16:30,Gangwon FC,Pohang Steelers,1,1,,,,Gangneung Hi One Arena,,8422,K League (portal oficial),2026_1_71,,árbitro: Kwak Seung-sun
+2026-0072,2026,Liga,,12,2026-05-05,19:00,FC Seoul,FC Anyang,0,0,,,,Seoul World Cup Stadium,,35729,K League (portal oficial),2026_1_72,,árbitro: Yoon Jae-yeol
+2026-0073,2026,Liga,,13,2026-05-09,14:00,Jeju United,FC Seoul,2,1,,,,Jeju World Cup Stadium,,6051,K League (portal oficial),2026_1_73,,árbitro: Kwak Seung-sun
+2026-0074,2026,Liga,,13,2026-05-09,16:30,Gimcheon Sangmu,Incheon United,0,3,,,,Gimcheon Sports Complex,,2218,K League (portal oficial),2026_1_74,,árbitro: Park Gyun-yong
+2026-0075,2026,Liga,,13,2026-05-09,16:30,Gwangju FC,Gangwon FC,0,0,,,,Gwangju World Cup Stadium,,6013,K League (portal oficial),2026_1_75,,árbitro: Park Sang-jun
+2026-0076,2026,Liga,,13,2026-05-09,19:00,Daejeon Hana Citizen,Pohang Steelers,0,2,,,,Daejeon World Cup Stadium,,7605,K League (portal oficial),2026_1_76,,árbitro: Kim Gye-yong
+2026-0077,2026,Liga,,13,2026-05-10,14:00,Ulsan Hyundai,Bucheon FC 1995,1,0,,,,Ulsan Munsu Football Stadium,,14931,K League (portal oficial),2026_1_77,,árbitro: Yoon Jae-yeol
+2026-0078,2026,Liga,,13,2026-05-10,16:30,FC Anyang,Jeonbuk Hyundai Motors,1,1,,,,Anyang Sports Complex,,10026,K League (portal oficial),2026_1_78,,árbitro: Kim Ji-uk
+2026-0079,2026,Liga,,14,2026-05-12,19:30,Gangwon FC,Daejeon Hana Citizen,2,0,,,,Gangneung Hi One Arena,,4618,K League (portal oficial),2026_1_79,,árbitro: Yoon Jae-yeol
+2026-0080,2026,Liga,,14,2026-05-12,19:30,Gwangju FC,FC Seoul,0,1,,,,Gwangju World Cup Stadium,,1942,K League (portal oficial),2026_1_80,,árbitro: Bang Gi-yeol
+2026-0081,2026,Liga,,14,2026-05-12,19:30,Incheon United,Pohang Steelers,0,1,,,,Incheon Football Stadium,,6620,K League (portal oficial),2026_1_81,,árbitro: Kwak Seung-sun
+2026-0082,2026,Liga,,14,2026-05-13,19:30,Ulsan Hyundai,Jeju United,2,1,,,,Ulsan Munsu Football Stadium,,5087,K League (portal oficial),2026_1_82,,árbitro: Kim Gye-yong
+2026-0083,2026,Liga,,14,2026-05-13,19:30,FC Anyang,Gimcheon Sangmu,2,2,,,,Anyang Sports Complex,,4509,K League (portal oficial),2026_1_83,,árbitro: Koo Eun-seok
+2026-0084,2026,Liga,,14,2026-05-13,19:30,Bucheon FC 1995,Jeonbuk Hyundai Motors,0,0,,,,Bucheon Sports Complex,,6066,K League (portal oficial),2026_1_84,,árbitro: Park Gyun-yong
+2026-0085,2026,Liga,,15,2026-05-16,16:30,Daejeon Hana Citizen,FC Seoul,1,2,,,,Daejeon World Cup Stadium,,11687,K League (portal oficial),2026_1_85,,árbitro: Park Gyun-yong
+2026-0086,2026,Liga,,15,2026-05-16,19:00,Incheon United,Gwangju FC,4,0,,,,Incheon Football Stadium,,11128,K League (portal oficial),2026_1_86,,árbitro: Kim Gye-yong
+2026-0087,2026,Liga,,15,2026-05-17,16:40,Jeonbuk Hyundai Motors,Gimcheon Sangmu,1,0,,,,Jeonju World Cup Stadium,,31447,K League (portal oficial),2026_1_87,,árbitro: Bang Gi-yeol
+2026-0088,2026,Liga,,15,2026-05-17,16:30,Jeju United,FC Anyang,1,2,,,,Jeju World Cup Stadium,,6039,K League (portal oficial),2026_1_88,,árbitro: Yoon Jae-yeol
+2026-0089,2026,Liga,,15,2026-05-17,19:00,Gangwon FC,Ulsan Hyundai,2,0,,,,Gangneung Hi One Arena,,8327,K League (portal oficial),2026_1_89,,árbitro: Kim Ji-uk
+2026-0090,2026,Liga,,15,2026-05-17,19:00,Bucheon FC 1995,Pohang Steelers,2,0,,,,Bucheon Sports Complex,,6421,K League (portal oficial),2026_1_90,,árbitro: Park Sang-jun
+2026-0091,2026,Liga,,16,2026-07-04,19:30,Jeonbuk Hyundai Motors,Gangwon FC,1,2,,,,Jeonju World Cup Stadium,,15551,K League (portal oficial),2026_1_91,,árbitro: Park Sang-jun
+2026-0092,2026,Liga,,16,2026-07-04,19:30,Daejeon Hana Citizen,Bucheon FC 1995,2,2,,,,Daejeon World Cup Stadium,,7736,K League (portal oficial),2026_1_92,,árbitro: Bang Gi-yeol
+2026-0093,2026,Liga,,16,2026-07-04,19:30,FC Anyang,Pohang Steelers,2,3,,,,Anyang Sports Complex,,8210,K League (portal oficial),2026_1_93,,árbitro: Kim Gye-yong
+2026-0094,2026,Liga,,16,2026-07-05,19:30,FC Seoul,Incheon United,1,0,,,,Seoul World Cup Stadium,,22600,K League (portal oficial),2026_1_94,,árbitro: Yoon Jae-yeol
+2026-0095,2026,Liga,,16,2026-07-05,19:30,Gimcheon Sangmu,Jeju United,1,1,,,,Gimcheon Sports Complex,,1284,K League (portal oficial),2026_1_95,,árbitro: Kwak Seung-sun
+2026-0096,2026,Liga,,16,2026-07-05,19:30,Gwangju FC,Ulsan Hyundai,1,1,,,,Gwangju World Cup Stadium,,3516,K League (portal oficial),2026_1_96,,árbitro: Lee Yeong-un
+2026-0097,2026,Liga,,17,2026-07-11,19:30,Ulsan Hyundai,Jeonbuk Hyundai Motors,1,3,,,,Ulsan Munsu Football Stadium,,20173,K League (portal oficial),2026_1_97,,árbitro: Park Gyun-yong
+2026-0098,2026,Liga,,17,2026-07-11,19:30,Gimcheon Sangmu,Bucheon FC 1995,1,1,,,,Gimcheon Sports Complex,,1467,K League (portal oficial),2026_1_98,,árbitro: Yoon Jae-yeol
+2026-0099,2026,Liga,,17,2026-07-11,19:30,Gwangju FC,Pohang Steelers,0,3,,,,Gwangju World Cup Stadium,,3633,K League (portal oficial),2026_1_99,,árbitro: Kim Ji-uk
+2026-0100,2026,Liga,,17,2026-07-12,19:30,Jeju United,Daejeon Hana Citizen,0,0,,,,Jeju World Cup Stadium,,4028,K League (portal oficial),2026_1_100,,árbitro: Park Sang-jun
+2026-0101,2026,Liga,,17,2026-07-12,19:30,Incheon United,FC Anyang,0,1,,,,Incheon Football Stadium,,10616,K League (portal oficial),2026_1_101,,árbitro: Bang Gi-yeol
+2026-0102,2026,Liga,,17,2026-07-12,19:30,FC Seoul,Gangwon FC,0,0,,,,Seoul World Cup Stadium,,17872,K League (portal oficial),2026_1_102,,árbitro: Kim Gye-yong
+2026-0103,2026,Liga,,18,2026-07-18,19:30,Daejeon Hana Citizen,Ulsan Hyundai,2,2,,,,Daejeon World Cup Stadium,,7165,K League (portal oficial),2026_1_103,,árbitro: Yoon Jae-yeol
+2026-0104,2026,Liga,,18,2026-07-18,19:30,Gangwon FC,Gimcheon Sangmu,2,0,,,,Gangneung Hi One Arena,,5810,K League (portal oficial),2026_1_104,,árbitro: Bang Gi-yeol
+2026-0105,2026,Liga,,18,2026-07-18,19:30,Incheon United,Jeonbuk Hyundai Motors,1,0,,,,Incheon Football Stadium,,12984,K League (portal oficial),2026_1_105,,árbitro: Kim Gye-yong
+2026-0106,2026,Liga,,18,2026-07-18,19:30,Jeju United,Pohang Steelers,2,1,,,,Jeju World Cup Stadium,,4225,K League (portal oficial),2026_1_106,,árbitro: Park Gyun-yong
+2026-0107,2026,Liga,,18,2026-07-19,19:30,FC Anyang,Gwangju FC,1,1,,,,Anyang Sports Complex,,5937,K League (portal oficial),2026_1_107,,árbitro: Park Sang-jun
+2026-0108,2026,Liga,,18,2026-07-19,19:30,Bucheon FC 1995,FC Seoul,1,3,,,,Bucheon Sports Complex,,9218,K League (portal oficial),2026_1_108,,árbitro: Kim Ji-uk
+2026-0109,2026,Liga,,19,2026-07-21,19:30,Jeju United,Gangwon FC,1,1,,,,Jeju World Cup Stadium,,3107,K League (portal oficial),2026_1_109,,árbitro: Kim Gye-yong
+2026-0110,2026,Liga,,19,2026-07-21,19:30,Ulsan Hyundai,Incheon United,1,2,,,,Ulsan Munsu Football Stadium,,5083,K League (portal oficial),2026_1_110,,árbitro: Kim Ji-uk
+2026-0111,2026,Liga,,19,2026-07-21,19:30,Jeonbuk Hyundai Motors,Daejeon Hana Citizen,0,0,,,,Jeonju World Cup Stadium,,10258,K League (portal oficial),2026_1_111,,árbitro: Jang Jong-pil
+2026-0112,2026,Liga,,19,2026-07-22,19:30,Bucheon FC 1995,FC Anyang,2,3,,,,Bucheon Sports Complex,,3531,K League (portal oficial),2026_1_112,,árbitro: Park Gyun-yong
+2026-0113,2026,Liga,,19,2026-07-22,19:30,Gwangju FC,Gimcheon Sangmu,1,1,,,,Gwangju World Cup Stadium,,1385,K League (portal oficial),2026_1_113,,árbitro: Yoon Jae-yeol
+2026-0114,2026,Liga,,19,2026-07-22,19:30,FC Seoul,Pohang Steelers,3,1,,,,Seoul World Cup Stadium,,11139,K League (portal oficial),2026_1_114,,árbitro: Bang Gi-yeol
+2026-0115,2026,Liga,,20,2026-07-25,19:30,Pohang Steelers,Jeonbuk Hyundai Motors,0,2,,,,Pohang Steelyard,,13147,K League (portal oficial),2026_1_115,,árbitro: Koo Eun-seok
+2026-0116,2026,Liga,,20,2026-07-25,19:30,Gimcheon Sangmu,Daejeon Hana Citizen,3,2,,,,Gimcheon Sports Complex,,2035,K League (portal oficial),2026_1_116,,árbitro: Kim Ji-uk
+2026-0117,2026,Liga,,20,2026-07-26,19:30,FC Anyang,Gangwon FC,2,1,,,,Anyang Sports Complex,,5461,K League (portal oficial),2026_1_117,,árbitro: Yoon Jae-yeol
+2026-0118,2026,Liga,,20,2026-07-26,19:30,Gwangju FC,Jeju United,1,2,,,,Gwangju World Cup Stadium,,1999,K League (portal oficial),2026_1_118,,árbitro: Park Gyun-yong
+2026-0119,2026,Liga,,20,2026-07-26,19:30,Incheon United,Bucheon FC 1995,1,1,,,,Incheon Football Stadium,,8623,K League (portal oficial),2026_1_119,,árbitro: Bang Gi-yeol
+2026-0120,2026,Liga,,20,2026-07-26,19:30,FC Seoul,Ulsan Hyundai,1,3,,,,Seoul World Cup Stadium,,24343,K League (portal oficial),2026_1_120,,árbitro: Kim Gye-yong
+2026-0121,2026,Liga,,21,2026-08-01,19:30,Gangwon FC,Bucheon FC 1995,0,3,,,,Gangneung Hi One Arena,,6311,K League (portal oficial),2026_1_121,,árbitro: Kim Ji-uk
+2026-0122,2026,Liga,,21,2026-08-01,19:30,Jeonbuk Hyundai Motors,FC Seoul,0,0,,,,Jeonju World Cup Stadium,,23081,K League (portal oficial),2026_1_122,,árbitro: Park Gyun-yong
+2026-0123,2026,Liga,,21,2026-08-01,19:30,Pohang Steelers,Gimcheon Sangmu,0,1,,,,Pohang Steelyard,,5316,K League (portal oficial),2026_1_123,,árbitro: Kim Gye-yong
+2026-0124,2026,Liga,,21,2026-08-02,19:30,Ulsan Hyundai,FC Anyang,3,1,,,,Ulsan Munsu Football Stadium,,8072,K League (portal oficial),2026_1_124,,árbitro: Bang Gi-yeol
+2026-0125,2026,Liga,,21,2026-08-02,19:30,Daejeon Hana Citizen,Gwangju FC,2,0,,,,Daejeon World Cup Stadium,,4762,K League (portal oficial),2026_1_125,,árbitro: Koo Eun-seok
+2026-0126,2026,Liga,,21,2026-08-02,19:30,Jeju United,Incheon United,3,3,,,,Jeju World Cup Stadium,,4280,K League (portal oficial),2026_1_126,,árbitro: Yoon Jae-yeol
+2026-0127,2026,Liga,,22,2026-08-08,20:00,FC Anyang,Daejeon Hana Citizen,1,2,,,,Anyang Sports Complex,,6039,K League (portal oficial),2026_1_127,,árbitro: Kim Gye-yong
+2026-0128,2026,Liga,,22,2026-08-08,20:00,Bucheon FC 1995,Gwangju FC,0,0,,,,Bucheon Sports Complex,,5187,K League (portal oficial),2026_1_128,,árbitro: Kwak Seung-sun
+2026-0129,2026,Liga,,22,2026-08-08,20:00,Gimcheon Sangmu,FC Seoul,0,0,,,,Gimcheon Sports Complex,,2696,K League (portal oficial),2026_1_130,,árbitro: Kim Ji-uk
+2026-0130,2026,Liga,,22,2026-08-08,20:00,Jeonbuk Hyundai Motors,Jeju United,1,3,,,,Jeonju World Cup Stadium,,10246,K League (portal oficial),2026_1_131,,árbitro: Park Sang-jun
+2026-0131,2026,Liga,,22,2026-08-08,20:00,Pohang Steelers,Ulsan Hyundai,0,2,,,,Pohang Steelyard,,11453,K League (portal oficial),2026_1_132,,árbitro: Yoon Jae-yeol
+2026-0132,2026,Liga,,23,2026-08-15,19:30,Gwangju FC,Pohang Steelers,1,2,,,,Gwangju World Cup Stadium,,2452,K League (portal oficial),2026_1_133,,árbitro: Kim Gye-yong
+2026-0133,2026,Liga,,23,2026-08-15,19:30,Jeju United,FC Anyang,2,0,,,,Jeju World Cup Stadium,,3628,K League (portal oficial),2026_1_134,,árbitro: Kim Ji-uk
+2026-0134,2026,Liga,,23,2026-08-15,19:30,FC Seoul,Daejeon Hana Citizen,4,2,,,,Seoul World Cup Stadium,,21311,K League (portal oficial),2026_1_135,,árbitro: Park Sang-jun
+2026-0135,2026,Liga,,23,2026-08-16,19:30,Incheon United,Gimcheon Sangmu,1,1,,,,Incheon Football Stadium,,8013,K League (portal oficial),2026_1_136,,árbitro: Yoon Jae-yeol
+2026-0136,2026,Liga,,23,2026-08-16,19:30,Bucheon FC 1995,Jeonbuk Hyundai Motors,3,2,,,,Bucheon Sports Complex,,9268,K League (portal oficial),2026_1_137,,árbitro: Koo Eun-seok
+2026-0137,2026,Liga,,23,2026-08-16,19:30,Ulsan Hyundai,Gangwon FC,2,3,,,,Ulsan Munsu Football Stadium,,9350,K League (portal oficial),2026_1_138,,árbitro: Park Gyun-yong
+2026-0138,2026,Liga,,24,2026-08-22,19:30,FC Anyang,FC Seoul,0,7,,,,Anyang Sports Complex,,8856,K League (portal oficial),2026_1_139,,árbitro: Lee Yeong-un
+2026-0139,2026,Liga,,24,2026-08-22,19:30,Jeonbuk Hyundai Motors,Ulsan Hyundai,1,0,,,,Jeonju World Cup Stadium,,18841,K League (portal oficial),2026_1_140,,árbitro: Yoon Jae-yeol
+2026-0140,2026,Liga,,24,2026-08-22,19:30,Bucheon FC 1995,Pohang Steelers,3,0,,,,Bucheon Sports Complex,,4283,K League (portal oficial),2026_1_141,,árbitro: Kim Ji-uk
+2026-0141,2026,Liga,,24,2026-08-22,19:30,Jeju United,Gimcheon Sangmu,0,0,,,,Jeju World Cup Stadium,,3418,K League (portal oficial),2026_1_142,,árbitro: Park Sang-jun
+2026-0142,2026,Liga,,24,2026-08-23,19:30,Daejeon Hana Citizen,Gangwon FC,3,0,,,,Daejeon World Cup Stadium,,4747,K League (portal oficial),2026_1_143,,árbitro: Kim Gye-yong
+2026-0143,2026,Liga,,24,2026-08-23,19:30,Gwangju FC,Incheon United,0,1,,,,Gwangju World Cup Stadium,,1975,K League (portal oficial),2026_1_144,,árbitro: Park Gyun-yong
+2026-0144,2026,Liga,,25,2026-08-25,19:30,FC Seoul,Bucheon FC 1995,1,0,,,,Seoul World Cup Stadium,,11334,K League (portal oficial),2026_1_145,,árbitro: Kwak Seung-sun
+2026-0145,2026,Liga,,25,2026-08-25,19:30,Gimcheon Sangmu,Jeonbuk Hyundai Motors,0,0,,,,Gimcheon Sports Complex,,2684,K League (portal oficial),2026_1_146,,árbitro: Bang Gi-yeol
+2026-0146,2026,Liga,,25,2026-08-25,19:30,Jeju United,Pohang Steelers,1,2,,,,Jeju World Cup Stadium,,2538,K League (portal oficial),2026_1_147,,árbitro: Kim Gye-yong
+2026-0147,2026,Liga,,25,2026-08-26,19:30,FC Anyang,Incheon United,2,1,,,,Anyang Sports Complex,,4596,K League (portal oficial),2026_1_148,,árbitro: Park Sang-jun
+2026-0148,2026,Liga,,25,2026-08-26,19:30,Daejeon Hana Citizen,Ulsan Hyundai,2,1,,,,Daejeon World Cup Stadium,,4077,K League (portal oficial),2026_1_149,,árbitro: Kim Ji-uk
+2026-0149,2026,Liga,,25,2026-08-26,19:30,Gangwon FC,Gwangju FC,2,2,,,,Gangneung Hi One Arena,,3836,K League (portal oficial),2026_1_150,,árbitro: Yoon Jae-yeol
+2026-0150,2026,Liga,,26,2026-08-29,19:30,Ulsan Hyundai,Gimcheon Sangmu,3,1,,,,Ulsan Munsu Football Stadium,,8546,K League (portal oficial),2026_1_151,,árbitro: Park Gyun-yong
+2026-0151,2026,Liga,,26,2026-08-29,19:30,Bucheon FC 1995,FC Anyang,1,1,,,,Bucheon Sports Complex,,7066,K League (portal oficial),2026_1_152,,árbitro: Jang Jong-pil
+2026-0152,2026,Liga,,26,2026-08-30,19:30,Gwangju FC,FC Seoul,2,5,,,,Gwangju World Cup Stadium,,1770,K League (portal oficial),2026_1_153,Son Jeong-beom (FC Seoul) 15'; Kim Jin-su (FC Seoul) 22'; Choi Kyoung-rok (Gwangju FC) 34'; Shin Chang-moo (Gwangju FC) 48'; Jeong Seung-won (FC Seoul) 52'; Anderson (FC Seoul) 60' — o boletim do portal tem 6 autor(es) para 7 gol(s),árbitro: Kim Ji-uk
+2026-0153,2026,Liga,,26,2026-08-30,19:30,Incheon United,Jeonbuk Hyundai Motors,1,1,,,,Incheon Football Stadium,,11056,K League (portal oficial),2026_1_154,,árbitro: Kim Gye-yong
+2026-0154,2026,Liga,,26,2026-08-30,19:30,Jeju United,Daejeon Hana Citizen,3,1,,,,Jeju World Cup Stadium,,2878,K League (portal oficial),2026_1_155,,árbitro: Yoon Jae-yeol
+2026-0155,2026,Liga,,26,2026-08-30,19:30,Gangwon FC,Pohang Steelers,0,0,,,,Gangneung Hi One Arena,,5172,K League (portal oficial),2026_1_156,,árbitro: Park Sang-jun
+2026-0156,2026,Liga,,27,2026-09-05,19:00,Bucheon FC 1995,Daejeon Hana Citizen,0,5,,,,Bucheon Sports Complex,,5623,K League (portal oficial),2026_1_157,,árbitro: Park Sang-jun
+2026-0157,2026,Liga,,27,2026-09-05,19:00,FC Seoul,Incheon United,1,0,,,,Seoul World Cup Stadium,,28288,K League (portal oficial),2026_1_158,,árbitro: Yoon Jae-yeol
+2026-0158,2026,Liga,,27,2026-09-05,19:00,Jeonbuk Hyundai Motors,Pohang Steelers,2,0,,,,Jeonju World Cup Stadium,,11716,K League (portal oficial),2026_1_159,,árbitro: Koo Eun-seok
+2026-0159,2026,Liga,,27,2026-09-05,19:00,Jeju United,Ulsan Hyundai,0,0,,,,Jeju World Cup Stadium,,12037,K League (portal oficial),2026_1_160,,árbitro: Bang Gi-yeol
+2026-0160,2026,Liga,,27,2026-09-06,19:00,FC Anyang,Gangwon FC,0,3,,,,Anyang Sports Complex,,6044,K League (portal oficial),2026_1_161,,árbitro: Kim Gye-yong
+2026-0161,2026,Liga,,27,2026-09-06,19:00,Gimcheon Sangmu,Gwangju FC,2,2,,,,Gimcheon Sports Complex,,1345,K League (portal oficial),2026_1_162,,árbitro: Kwak Seung-sun
+2026-0162,2026,Liga,,28,2026-09-08,19:30,Ulsan Hyundai,FC Seoul,1,0,,,,Ulsan Munsu Football Stadium,,7753,K League (portal oficial),2026_1_163,,árbitro: Jang Jong-pil
+2026-0163,2026,Liga,,28,2026-09-08,19:30,Incheon United,Bucheon FC 1995,2,1,,,,Incheon Football Stadium,,5794,K League (portal oficial),2026_1_164,,árbitro: Kim Gye-yong
+2026-0164,2026,Liga,,28,2026-09-09,19:30,Daejeon Hana Citizen,FC Anyang,3,2,,,,Daejeon World Cup Stadium,,2944,K League (portal oficial),2026_1_165,,árbitro: Kwak Seung-sun
+2026-0165,2026,Liga,,28,2026-09-09,19:30,Gangwon FC,Jeonbuk Hyundai Motors,1,1,,,,Gangneung Hi One Arena,,5066,K League (portal oficial),2026_1_166,,árbitro: Yoon Jae-yeol
+2026-0166,2026,Liga,,28,2026-09-09,19:30,Gwangju FC,Jeju United,0,1,,,,Gwangju World Cup Stadium,,991,K League (portal oficial),2026_1_167,,árbitro: Park Sang-jun
+2026-0167,2026,Liga,,28,2026-09-09,19:30,Pohang Steelers,Gimcheon Sangmu,0,0,,,,Sangju Civic Stadium,,2207,K League (portal oficial),2026_1_168,,árbitro: Kim Ji-uk
+2026-0168,2026,Liga,,29,2026-09-12,16:30,Jeonbuk Hyundai Motors,FC Seoul,1,2,,,,Jeonju World Cup Stadium,,18821,K League (portal oficial),2026_1_169,,árbitro: Koo Eun-seok
+2026-0169,2026,Liga,,29,2026-09-12,16:30,Ulsan Hyundai,Incheon United,2,1,,,,Ulsan Munsu Football Stadium,,11167,K League (portal oficial),2026_1_170,,árbitro: Kim Ji-uk
+2026-0170,2026,Liga,,29,2026-09-12,16:30,Bucheon FC 1995,Jeju United,2,2,,,,Bucheon Sports Complex,,6269,K League (portal oficial),2026_1_171,,árbitro: Lee Yeong-un
+2026-0171,2026,Liga,,29,2026-09-12,19:00,Daejeon Hana Citizen,Pohang Steelers,2,2,,,,Daejeon World Cup Stadium,,7686,K League (portal oficial),2026_1_172,,árbitro: Yoon Jae-yeol
+2026-0172,2026,Liga,,29,2026-09-13,16:30,Gimcheon Sangmu,Gangwon FC,2,2,,,,Gimcheon Sports Complex,,1659,K League (portal oficial),2026_1_173,,árbitro: Kwak Seung-sun
+2026-0173,2026,Liga,,29,2026-09-13,19:00,Gwangju FC,FC Anyang,1,1,,,,Gwangju World Cup Stadium,,2011,K League (portal oficial),2026_1_174,,árbitro: Kim Gye-yong
+2026-0174,2026,Liga,,30,2026-09-19,16:30,Bucheon FC 1995,Gimcheon Sangmu,0,2,,,,Bucheon Sports Complex,,4602,K League (portal oficial),2026_1_175,,árbitro: Bang Gi-yeol
+2026-0175,2026,Liga,,30,2026-09-19,19:00,FC Anyang,Ulsan Hyundai,2,1,,,,Anyang Sports Complex,,7477,K League (portal oficial),2026_1_176,,árbitro: Yoon Jae-yeol
+2026-0176,2026,Liga,,30,2026-09-20,16:30,Gangwon FC,Jeju United,0,1,,,,Gangneung Hi One Arena,,5790,K League (portal oficial),2026_1_177,,árbitro: Park Gyun-yong
+2026-0177,2026,Liga,,30,2026-09-20,16:30,Jeonbuk Hyundai Motors,Gwangju FC,2,2,,,,Jeonju World Cup Stadium,,11239,K League (portal oficial),2026_1_178,,árbitro: Kim Ji-uk
+2026-0178,2026,Liga,,30,2026-09-20,19:00,Incheon United,Daejeon Hana Citizen,1,1,,,,Incheon Football Stadium,,9312,K League (portal oficial),2026_1_179,,árbitro: Jang Jong-pil
+2026-0179,2026,Liga,,30,2026-09-20,19:00,Pohang Steelers,FC Seoul,2,1,,,,Sangju Civic Stadium,,4034,K League (portal oficial),2026_1_180,,árbitro: Kim Gye-yong
+2026-0180,2026,Liga,,22,2026-09-27,19:00,Gangwon FC,Incheon United,0,0,,,,Gangneung Hi One Arena,,5274,K League (portal oficial),2026_1_129,,árbitro: Kim Ji-uk
+2026-0181,2026,Liga,,31,2026-10-09,14:00,Daejeon Hana Citizen,Jeonbuk Hyundai Motors,2,1,,,,Daejeon World Cup Stadium,,15420,K League (portal oficial),2026_1_181,,árbitro: Bang Gi-yeol
+2026-0182,2026,Liga,,31,2026-10-09,16:30,Gangwon FC,Bucheon FC 1995,2,0,,,,Gangneung Hi One Arena,,6398,K League (portal oficial),2026_1_182,,árbitro: Yoon Jae-yeol
+2026-0183,2026,Liga,,31,2026-10-09,16:30,Incheon United,Pohang Steelers,3,0,,,,Incheon Football Stadium,,12189,K League (portal oficial),2026_1_183,,árbitro: Koo Eun-seok
+2026-0184,2026,Liga,,31,2026-10-10,14:00,FC Seoul,Jeju United,2,1,,,,Seoul World Cup Stadium,,23403,K League (portal oficial),2026_1_184,,árbitro: Park Gyun-yong
+2026-0185,2026,Liga,,31,2026-10-10,16:30,Gimcheon Sangmu,FC Anyang,0,1,,,,Gimcheon Sports Complex,,2363,K League (portal oficial),2026_1_185,,árbitro: Kim Gye-yong
+2026-0186,2026,Liga,,31,2026-10-11,14:00,Gwangju FC,Ulsan Hyundai,4,3,,,,Gwangju World Cup Stadium,,6763,K League (portal oficial),2026_1_186,,árbitro: Park Sang-jun
+2026-0187,2026,Liga,,32,2026-10-17,16:30,Ulsan Hyundai,Bucheon FC 1995,2,1,,,,Ulsan Munsu Football Stadium,,25017,K League (portal oficial),2026_1_188,,árbitro: Kim Gye-yong
+2026-0188,2026,Liga,,32,2026-10-18,16:30,FC Seoul,Gimcheon Sangmu,2,2,,,,Seoul World Cup Stadium,,13788,K League (portal oficial),2026_1_187,,árbitro: Koo Eun-seok
+2026-0189,2026,Liga,,32,2026-10-18,14:00,Daejeon Hana Citizen,Gwangju FC,3,2,,,,Daejeon World Cup Stadium,,6695,K League (portal oficial),2026_1_189,,árbitro: Kim Ji-uk
+2026-0190,2026,Liga,,32,2026-10-18,14:00,Jeonbuk Hyundai Motors,Jeju United,3,2,,,,Jeonju World Cup Stadium,,11469,K League (portal oficial),2026_1_190,,árbitro: Yoon Jae-yeol
+2026-0191,2026,Liga,,32,2026-10-18,16:30,Gangwon FC,Incheon United,1,1,,,,Gangneung Hi One Arena,,5558,K League (portal oficial),2026_1_191,,árbitro: Kwak Seung-sun
+2026-0192,2026,Liga,,32,2026-10-18,16:30,Pohang Steelers,FC Anyang,0,0,,,,Pohang Steelyard,,9212,K League (portal oficial),2026_1_192,,árbitro: Jang Jong-pil
+2026-0193,2026,Liga,,33,2026-10-24,14:00,Ulsan Hyundai,Pohang Steelers,2,2,,,,Ulsan Munsu Football Stadium,,15228,K League (portal oficial),2026_1_193,,árbitro: Park Sang-jun
+2026-0194,2026,Liga,,33,2026-10-24,14:00,FC Anyang,Jeonbuk Hyundai Motors,1,1,,,,Anyang Sports Complex,,9126,K League (portal oficial),2026_1_194,,árbitro: Kwak Seung-sun
+2026-0195,2026,Liga,,33,2026-10-24,14:00,Bucheon FC 1995,Gwangju FC,0,3,,,,Bucheon Sports Complex,,6076,K League (portal oficial),2026_1_195,,árbitro: Yoon Jae-yeol
+2026-0196,2026,Liga,,33,2026-10-24,14:00,Gimcheon Sangmu,Daejeon Hana Citizen,1,2,,,,Gimcheon Sports Complex,,1614,K League (portal oficial),2026_1_196,,árbitro: Park Gyun-yong
+2026-0197,2026,Liga,,33,2026-10-24,14:00,Incheon United,Jeju United,3,1,,,,Incheon Football Stadium,,11541,K League (portal oficial),2026_1_197,,árbitro: Kim Ji-uk
+2026-0198,2026,Liga,,33,2026-10-24,14:00,FC Seoul,Gangwon FC,1,1,,,,Seoul World Cup Stadium,,30022,K League (portal oficial),2026_1_198,,árbitro: Kim Gye-yong
+2026-0199,2026,Liga,,34,2026-10-31,14:00,Jeonbuk Hyundai Motors,Daejeon Hana Citizen,0,0,,,,Jeonju World Cup Stadium,,7654,K League (portal oficial),2026_1_199,,jogo depois da divisão em grupos: grupo A (título); árbitro: Koo Eun-seok
+2026-0200,2026,Liga,,34,2026-10-31,16:30,Gwangju FC,Gimcheon Sangmu,1,1,,,,Gwangju World Cup Stadium,,1813,K League (portal oficial),2026_1_200,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kim Gye-yong
+2026-0201,2026,Liga,,34,2026-11-01,14:00,Pohang Steelers,Jeju United,1,1,,,,Pohang Steelyard,,3911,K League (portal oficial),2026_1_201,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Bang Gi-yeol
+2026-0202,2026,Liga,,34,2026-11-01,14:00,Ulsan Hyundai,Gangwon FC,2,1,,,,Ulsan Munsu Football Stadium,,7038,K League (portal oficial),2026_1_202,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kwak Seung-sun
+2026-0203,2026,Liga,,34,2026-11-01,16:30,FC Seoul,Incheon United,0,1,,,,Seoul World Cup Stadium,,12050,K League (portal oficial),2026_1_203,,jogo depois da divisão em grupos: grupo A (título); árbitro: Lee Yeong-un
+2026-0204,2026,Liga,,34,2026-11-01,16:30,FC Anyang,Bucheon FC 1995,2,1,,,,Anyang Sports Complex,,4464,K League (portal oficial),2026_1_204,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kim Ji-uk
+2026-0205,2026,Liga,,35,2026-11-07,14:00,Jeju United,Gwangju FC,1,1,,,,Jeju World Cup Stadium,,3039,K League (portal oficial),2026_1_205,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Park Gyun-yong
+2026-0206,2026,Liga,,35,2026-11-07,16:30,Gimcheon Sangmu,FC Anyang,1,0,,,,Gimcheon Sports Complex,,1125,K League (portal oficial),2026_1_206,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Park Sang-jun
+2026-0207,2026,Liga,,35,2026-11-08,14:00,FC Seoul,Ulsan Hyundai,1,2,,,,Seoul World Cup Stadium,,13037,K League (portal oficial),2026_1_207,,jogo depois da divisão em grupos: grupo A (título); árbitro: Bang Gi-yeol
+2026-0208,2026,Liga,,35,2026-11-08,14:00,Daejeon Hana Citizen,Incheon United,2,0,,,,Daejeon World Cup Stadium,,6387,K League (portal oficial),2026_1_208,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kim Ji-uk
+2026-0209,2026,Liga,,35,2026-11-08,16:30,Gangwon FC,Jeonbuk Hyundai Motors,3,2,,,,Gangneung Hi One Arena,,4206,K League (portal oficial),2026_1_209,,jogo depois da divisão em grupos: grupo A (título); árbitro: Yoon Jae-yeol
+2026-0210,2026,Liga,,35,2026-11-08,16:30,Bucheon FC 1995,Pohang Steelers,2,2,,,,Bucheon Sports Complex,,3585,K League (portal oficial),2026_1_210,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kim Gye-yong
+2026-0211,2026,Liga,,36,2026-11-21,14:00,Jeonbuk Hyundai Motors,FC Seoul,0,1,,,,Jeonju World Cup Stadium,,8411,K League (portal oficial),2026_1_211,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kim Tae-hyeong
+2026-0212,2026,Liga,,36,2026-11-21,14:00,Pohang Steelers,FC Anyang,1,1,,,,Pohang Steelyard,,4677,K League (portal oficial),2026_1_212,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Park Gyun-yong
+2026-0213,2026,Liga,,36,2026-11-21,16:30,Gangwon FC,Daejeon Hana Citizen,1,3,,,,Gangneung Hi One Arena,,4578,K League (portal oficial),2026_1_213,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kim Gye-yong
+2026-0214,2026,Liga,,36,2026-11-21,16:30,Incheon United,Ulsan Hyundai,2,1,,,,Incheon Football Stadium,,8971,K League (portal oficial),2026_1_214,,jogo depois da divisão em grupos: grupo A (título); árbitro: Park Sang-jun
+2026-0215,2026,Liga,,36,2026-11-22,14:00,Gimcheon Sangmu,Jeju United,0,1,,,,Gimcheon Sports Complex,,940,K League (portal oficial),2026_1_215,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kim Ji-uk
+2026-0216,2026,Liga,,36,2026-11-22,14:00,Gwangju FC,Bucheon FC 1995,4,2,,,,Gwangju World Cup Stadium,,2545,K League (portal oficial),2026_1_216,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Yoon Jae-yeol
+2026-0217,2026,Liga,,37,2026-11-28,14:00,FC Seoul,Daejeon Hana Citizen,4,1,,,,Seoul World Cup Stadium,,27477,K League (portal oficial),2026_1_217,,jogo depois da divisão em grupos: grupo A (título); árbitro: Park Sang-jun
+2026-0218,2026,Liga,,37,2026-11-28,14:00,FC Anyang,Jeju United,1,0,,,,Anyang Sports Complex,,4052,K League (portal oficial),2026_1_218,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kwak Seung-sun
+2026-0219,2026,Liga,,37,2026-11-28,16:30,Pohang Steelers,Gwangju FC,2,4,,,,Pohang Steelyard,,7865,K League (portal oficial),2026_1_219,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kim Gye-yong
+2026-0220,2026,Liga,,37,2026-11-28,16:30,Bucheon FC 1995,Gimcheon Sangmu,1,2,,,,Bucheon Sports Complex,,3748,K League (portal oficial),2026_1_220,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Park Gyun-yong
+2026-0221,2026,Liga,,37,2026-11-29,14:00,Ulsan Hyundai,Jeonbuk Hyundai Motors,1,2,,,,Ulsan Munsu Football Stadium,,15120,K League (portal oficial),2026_1_221,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kim Ji-uk
+2026-0222,2026,Liga,,37,2026-11-29,16:30,Incheon United,Gangwon FC,1,4,,,,Incheon Football Stadium,,10230,K League (portal oficial),2026_1_222,,jogo depois da divisão em grupos: grupo A (título); árbitro: Yoon Jae-yeol
+2026-0223,2026,Liga,,38,2026-12-05,14:00,Jeju United,Bucheon FC 1995,3,0,,,,Jeju World Cup Stadium,,4113,K League (portal oficial),2026_1_223,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Bang Gi-yeol
+2026-0224,2026,Liga,,38,2026-12-05,14:00,FC Anyang,Gwangju FC,1,0,,,,Anyang Sports Complex,,3387,K League (portal oficial),2026_1_224,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Kim Ji-uk
+2026-0225,2026,Liga,,38,2026-12-05,14:00,Gimcheon Sangmu,Pohang Steelers,4,1,,,,Gimcheon Sports Complex,,1137,K League (portal oficial),2026_1_225,,jogo depois da divisão em grupos: grupo B (de baixo); árbitro: Park Sang-jun
+2026-0226,2026,Liga,,38,2026-12-06,14:00,Daejeon Hana Citizen,Ulsan Hyundai,3,1,,,,Daejeon World Cup Stadium,,8074,K League (portal oficial),2026_1_226,,jogo depois da divisão em grupos: grupo A (título); árbitro: Yoon Jae-yeol
+2026-0227,2026,Liga,,38,2026-12-06,14:00,Gangwon FC,FC Seoul,1,1,,,,Gangneung Hi One Arena,,5233,K League (portal oficial),2026_1_227,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kwak Seung-sun
+2026-0228,2026,Liga,,38,2026-12-06,14:00,Jeonbuk Hyundai Motors,Incheon United,2,1,,,,Jeonju World Cup Stadium,,8008,K League (portal oficial),2026_1_228,,jogo depois da divisão em grupos: grupo A (título); árbitro: Kim Gye-yong

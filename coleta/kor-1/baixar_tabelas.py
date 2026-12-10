@@ -21,7 +21,7 @@ URL = "https://www.kleague.com/record/teamRank.do?leagueId=1&year={ano}&stadium=
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     PASTA.mkdir(parents=True, exist_ok=True)
-    for ano in [int(a) for a in sys.argv[1:]] or range(1983, 2026):
+    for ano in [int(a) for a in sys.argv[1:]] or range(1983, 2027):
         req = urllib.request.Request(URL.format(ano=ano), data=b"", method="POST",
                                      headers={"User-Agent": "Mozilla/5.0 (clube-analitico; projeto pessoal de estatisticas)"})
         d = json.loads(urllib.request.urlopen(req, timeout=60).read())["data"]

@@ -41,8 +41,14 @@ VARIANTES = {
 # estrangeiros com apelido que não está no nome civil em inglês (o hangul é o apelido): nome de jogo à mão
 NOME_DE_JOGO = {"세징야": "Cesinha", "하피냐": "Rafinha", "제카": "Zeca", "찌아구": "Tiago", "룰리냐": "Lulinha", "지쿠": "Zicu",
                 "믹스": "Mix Diskerud", "까이끼": "Caíque", "마라냥": "Maranhão", "바그닝요": "Wagninho",
+                # artilheiros com o nome de jogo da lista oficial (revisão de 03/12/2026, KOR1-001)
+                "말컹": "Marcão", "주니오": "Júnior Negrão", "싸박": "Pablo Sabbag", "까보레": "Caboré", "두두": "Dudu",
+                "무고사": "Stefan Mugoša",
                 # antes de 2013, sem nome em inglês nem autor na RSSSF
                 "피아퐁": "Piyapong", "슈바": "Chuva", "알미르": "Almir", "루이지뉴": "Luizinho", "뽀뽀": "Popó"}
+
+# o mesmo hangul para dois jogadores ("야고"): o nome de jogo vai pelo código do jogador no site oficial
+NOME_POR_CODIGO = {"20230315": "Yago Cariello", "20230266": "Yago César"}
 
 
 def _sobrenome(h: str) -> str | None:

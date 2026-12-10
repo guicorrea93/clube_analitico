@@ -3,7 +3,7 @@ as tabelas finais (skorhist.html) e uma página por temporada (skor83.html ... s
 os dois jeitos de escrever o ano, e nem todo ano tem página). As páginas trazem as tabelas (base da conferência) e, em
 alguns anos, a tabela de confrontos.
 
-Uso: python coleta/kor-1/baixar_rsssf.py
+Uso: python coleta/kor-1/baixar_rsssf.py [ano ...]
 """
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     for p in ("skorchamp.html", "skorhist.html"):
         pegar(BASE + p, PASTA / p)
-    for ano in range(1983, 2026):
+    for ano in [int(a) for a in sys.argv[1:]] or range(1983, 2027):
         achou = None
         for nome in (f"skor{ano % 100:02d}.html", f"skor{ano}.html"):
             if pegar(BASE + nome, PASTA / nome):

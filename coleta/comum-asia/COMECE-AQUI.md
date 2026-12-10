@@ -50,7 +50,7 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
 | `jpn-1` Japonês | 61 (1965–2026; 2026 não oficial) | 12.390 | 41 | revisão de 03/12 (no GitHub) | 2026 falta carregar |
-| `kor-1` Sul-Coreano | 43 (1983–2025) | 7.163 | 25 | e04507f (no GitHub) | sim |
+| `kor-1` Sul-Coreano | 44 (1983–2026) | 7.391 | 26 | revisão de 03/12 (no GitHub) | 2026 falta carregar |
 | `ksa-1` Saudita | 69 (1957/58–2025/26) | 5.965 | 43 | 204e7d6d (no GitHub) | sim |
 | `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | sem commit (espera o ok) | não |
 
@@ -172,7 +172,10 @@ dado; o `tabelas_publicadas.csv` fica com o número da RSSSF).
 **Coreia do Sul (`kor-1`): escopo decidido pelo agente em 24/11** (o Guilherme pediu que o agente pesquisasse e decidisse):
 - **K League (1ª divisão profissional) de 1983 a 2025.** A liga semiprofissional (1964-2002) fica de fora: torneio de uma
   semana em grupos e final, títulos divididos, quase sem dados; a K League e a RSSSF contam os títulos desde 1983.
-- **2026 entra quando acabar** (em 24/11 faltavam 12 jogos; a Wikipédia já dá o FC Seoul campeão).
+- **2026 entrou em 10/12** (D-30 A; acabou em 06/12, FC Seoul campeão): a RSSSF ainda não tem a página do ano, então
+  2026 fica sem essa conferência (o leitor aceita a página ausente); conferem a tabela oficial, o site oficial e o ogol.
+  Clube novo: Bucheon FC 1995 (K26, outro clube, não o Bucheon SK que virou Jeju United). Rodar `baixar_rsssf.py 2026`
+  quando a RSSSF publicar.
 - **Clubes: um por código do portal oficial** (K01...), o mesmo nas mudanças de nome e cidade (Yukong/Bucheon SK = Jeju
   United, K04; Daewoo = Busan IPark; Lucky-Goldstar/LG = FC Seoul; Ilhwa = Seongnam FC). Os times do Exército têm códigos
   diferentes e ficam separados (Sangmu 1985 K24, Gwangju Sangmu K14, Sangju Sangmu K23, Gimcheon Sangmu K35).
@@ -185,8 +188,8 @@ dado; o `tabelas_publicadas.csv` fica com o número da RSSSF).
 |---|---|
 | `baixar_portal.py` | portal.kleague.com (convidado): calendário (até 2012), lista oficial (2013+, www.kleague.com `getScheduleList.do`, com fase e rodada) e boletim de cada jogo (cache comprimido em `data/cache/kleague-asia/jogos/`). O portal aguenta várias filas: com 8-12 filas (anos diferentes, `--reverso`) foram ~85 boletins por minuto |
 | `baixar_oficial.py` | API do site oficial (`matchInfo.do`, 2013+; 500 antes), em coreano e inglês (língua pela sessão, `/changeLang.do`): conferência do placar e nome em inglês dos jogadores |
-| `baixar_tabelas.py` | classificação final oficial (`teamRank.do`, 2003-2025; antes vem vazia) |
-| `baixar_rsssf.py`, `baixar_ogol.py`, `baixar_wikipedia.py` | fontes de apoio (RSSSF: `skorhist.html` com as tabelas 1983-2009 e as páginas de cada ano; ogol 2008-2025; Wikipédia: campeões e artilheiros) |
+| `baixar_tabelas.py` | classificação final oficial (`teamRank.do`, 2003-2026; antes vem vazia) |
+| `baixar_rsssf.py`, `baixar_ogol.py`, `baixar_wikipedia.py` | fontes de apoio (RSSSF: `skorhist.html` com as tabelas 1983-2009 e as páginas de cada ano; ogol 2008-2026; Wikipédia: campeões e artilheiros) |
 | `competicoes.py` | o que é a 1ª divisão no portal: `meet_seq` 1 de cada ano e as finais de 1984, 1986, 1995 e 1996 |
 | `ler_portal.py` | boletim: dados do jogo, gols (minuto, pênalti, gol contra), cartões, disputa de pênaltis |
 | `ler_oficial.py`, `ler_rsssf.py` | API oficial; jogos, autores e tabelas da RSSSF |
