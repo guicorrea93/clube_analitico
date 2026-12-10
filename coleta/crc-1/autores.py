@@ -50,16 +50,17 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
-        # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
+        # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen");
+        # "83peb" (cos06, erro de digitação de "pen"; CRC1-014)
         suf = None
-        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
+        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|peb|og)", item)) and ultimo:
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(ms.group(1))
-            g["tipo"] = "penalti" if ms.group(2) == "pen" else "contra"
+            g["tipo"] = "contra" if ms.group(2) == "og" else "penalti"
             gols.append(g)
             continue
-        if ms := re.search(r"\s(\d{1,3}(?:\+\d)?)(pen|og)$", item):
-            item, suf = f"{item[:ms.start()]} {ms.group(1)}", ms.group(2)
+        if ms := re.search(r"\s(\d{1,3}(?:\+\d)?)(pen|peb|og)$", item):
+            item, suf = f"{item[:ms.start()]} {ms.group(1)}", "og" if ms.group(2) == "og" else "pen"
         if re.fullmatch(r"\d{1,3}(\+\d)?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(item)
@@ -69,7 +70,7 @@ def _lado(lado: str) -> list[dict] | None:
         m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)
-        m = re.search(r"\s(\d{1,3})(?:\+(\d))?['m]?$", item)       # "Tolosa 78"
+        m = re.search(r"\s(\d{1,3})(?:\+(\d))?\+?['m]?$", item)    # "Tolosa 78"; "Madrigal 49+" (cos06, CRC1-014): o minuto
         if m and minuto is None:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, item[:m.start()]
         tipo = "contra" if suf == "og" else "normal"

@@ -645,3 +645,44 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: Costa Rica, Guatemala, El Salvador, Honduras, Panamá, México,
    EUA, Canadá; o CL4-006 do Suriname (baixo) no fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco da Costa Rica (`crc-1`) — 10/12/2026
+
+1. **O que foi feito:** os 6 ids da Costa Rica que sobraram (CRC1-009, que estava em parte, 010, 011, 013, 014 e 015); os
+   outros 9 do bloco já estavam feitos (CRC1-001 a 008 e 012).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `crc-1` 123 edições, 7.063 jogos, 57 clubes (+1: Rohrmoser), OK; conferência: 0 clubes fora da
+   classificação (as 9 linhas de tabela não lidas de cos60, cos83 e cos2015 já estavam no pacote anterior: tabelas de
+   desempate e da 2ª divisão). Varreduras do revisor nas 13 ligas: 828 achados (eram 836; "Final com jogos demais" 33 -> 25).
+4. **Pedidos ao banco e ao painel:**
+   - recarregar `crc-1`;
+   - fase nova **"Grande final"** (mata-mata, `fases.csv` tipo `mata_mata`): a decisão entre os vencedores da fase regular
+     e do mata-mata, depois da "Final";
+   - **escudos (CRC1-015):** os calendários do ogol de 2006/07 a 2025/26 estão em `data/cache/ogol-crc-1/` e o
+     `clubes.csv` traz "ogol:<nome>:<anos>" de 24 clubes (`baixar_escudos.py --ogol`). Os clubes antigos (Orión,
+     Gimnástica Española, La Libertad, Brujas, Turrialba, Barrio México...) não estão no ogol desses anos: ficam para a
+     Wikipédia es de cada clube no `baixar_escudos.py` (PAGINAS), que é do agente 1.
+5. **Ids corrigidos:**
+   - **CRC1-009:** o 2º passo do casamento com a ESPN aceita até 3 dias (ou até 10 com o mesmo placar, jogo remarcado);
+     jogo da página sem data, só com o mesmo placar e dentro do período da edição. Os casos do revisor (quartas de 2010
+     Apertura, semifinais e final de 2011 Apertura) já tinham a data certa desde o bloco "Antes"; nenhum casamento atual
+     mudou com a regra nova.
+   - **CRC1-010:** 1971 a 1979 com a "Aggregate Table" (8 a 12 clubes, na ordem publicada: os da fase final em cima);
+     1992/93 com a "First Stage" (12 clubes, só jogos e pontos). Clubes novos na regra: Rohrmoser (1971), "AD
+     Guanacasteca" desde 1976 e "San José" de 1979 = Barrio México ("Dep. México were renamed San José", cos79);
+     "Limonese" (cos93, sic) = Limonense. Tabela publicada cortada em partes seguidas fica na ordem da página (antes ia por
+     pontos): muda a ordem de clubes empatados em 1939, 1941, 1952, 1964 e 1989/90.
+   - **CRC1-011:** fase "Grande final" em 1997/98, 2018 Apertura, 2019 Apertura, 2021 Apertura, 2022 Clausura, 2022
+     Apertura, 2023 Clausura e 2024 Apertura (2 jogos cada); campeão e vice iguais.
+   - **CRC1-013:** nome oficial "Primera División de Costa Rica Invierno 2007" ... "Verano 2017" (D-03); a temporada (id da
+     edição) segue "2007 Apertura" etc.
+   - **CRC1-014:** "Alexander Madrigal 49+", "John Jairo García 47+" e "Johnny Woodly 83peb" sem o minuto no nome (49, 47;
+     83 de pênalti: "peb" é erro de "pen").
+   - **CRC1-015:** a parte da coleta (calendários e nomes do ogol); o resto é do agente 1 (item 4).
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **CRC1-010, 1992/93:** só a 1ª fase, como sugerido; a ordem do topo é a do campeão e do vice da lista (Herediano,
+     Cartaginés), o resto pela tabela da 1ª fase (a "Second Stage" e a "Final Round" não têm todos os clubes).
+7. **O que falta:** o bloco de cada liga, na ordem do plano: Guatemala, El Salvador, Honduras, Panamá, México, EUA,
+   Canadá; o CL4-006 do Suriname (baixo) no fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

@@ -26,7 +26,7 @@ CONTA = ("j", "v", "e", "d", "gp", "gc")
 
 def eh_mata(f: str) -> bool:
     """Fase de mata-mata ou desempate (fora das somas de liga). "Finalización" (torneio) e "Hexagonal 2" (grupo) são de liga."""
-    return f.startswith(("Final", "Semifinal", "Desempate", "Oitavas", "Quartas"))
+    return f.startswith(("Final", "Grande final", "Semifinal", "Desempate", "Oitavas", "Quartas"))
 
 
 def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:

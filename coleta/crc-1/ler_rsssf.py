@@ -320,6 +320,36 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
     return saida
 
 
+_TITULO_FINAL = re.compile(r"^(Final|Finals|Championship Final|Grand Final|Gran Final)( \[.*\])?\s*$")
+
+
+def _grande_final(j: list[rsssf_concacaf.Jogo], ls) -> None:
+    """Decisão entre os vencedores das duas fases (CRC1-011): um segundo título "Final" (ou "Championship Final") depois da
+    final do mata-mata, com outro confronto (cos2019: "Final" e, logo abaixo, "Final ... NB: between Saprissa (winners
+    Regular Stage) and Herediano (winners Playoff Stage)"; cos98: "Championship Final"). Os jogos dele vão para a fase
+    "Grande final"."""
+    def titulo(k: int) -> int | None:
+        return next((q for q in range(k - 1, max(k - 12, -1), -1) if _TITULO_FINAL.match(ls[q].strip())), None)
+    finais = [x for x in j if x.fase == "Final" or x.fase.startswith("Final do ")]
+    por_fase: dict[str, dict[int, list]] = {}
+    for x in finais:
+        k = titulo(x.linha)
+        if k is not None:
+            por_fase.setdefault(x.fase, {}).setdefault(k, []).append(x)
+    for grupos in por_fase.values():
+        if len(grupos) < 2:
+            continue
+        ks = sorted(grupos)
+        pares = lambda k: {frozenset((x.mandante, x.visitante)) for x in grupos[k]}
+        # o mesmo confronto (ida e volta em dois títulos) só é outra decisão com a nota "between X (winners Regular Stage) and
+        # Y (winners Playoff Stage)" logo abaixo do título (cos2020, cos2022: o vencedor da fase regular também na final)
+        nota = any(re.search(r"winners (Regular|Playoff) Stage", ls[q], re.I) for q in range(ks[-1], min(ks[-1] + 5, len(ls))))
+        if pares(ks[-1]) & pares(ks[-2]) and not nota:
+            continue
+        for x in grupos[ks[-1]]:
+            x.fase = "Grande final"
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabela]]:
     jogos, tabelas = [], []
     externos = espn_jogos(*e.espn) if e.espn is not None else []
@@ -376,6 +406,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
+        _grande_final(j, ls)
         jogos += j
         for x in tabelas_texto(pagina, ini, fim):   # a tabela fica no torneio do ano em que está (Apertura, Clausura)
             x.fase = _fase("", tor.get(x.linha, ""))

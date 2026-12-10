@@ -6,8 +6,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 123, de 1921 a 2026 Clausura; 74 sem jogos.
 - **Jogos:** 7063 (7059 com placar); **gols:** 19004; **gols com autor:** 2995 (16%); **cartões:** 0.
-- **Clubes:** 56; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
-- **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1251 linhas.
+- **Clubes:** 57; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1333 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** 1ª divisão da Costa Rica de 1921 ao Clausura 2026, uma edição por título, como a contagem oficial da UNAFUT (lista da RSSSF): um campeão por ano até 2006/07 (1961 com duas entidades rivais; 1954 e 1956 sem campeonato), Apertura e Clausura de 2007/08 em diante. Até 1995/96 quase só tabelas.
 
@@ -97,12 +97,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1964: 9 clubes
 - 1965 a 1969: 10 clubes
 - 1970: 9 clubes
-- 1971 a 1979: 0 clubes
-- 1980 a 1987/88: 10 clubes
+- 1971 a 1974: 8 clubes
+- 1975: 9 clubes
+- 1976: 10 clubes
+- 1977: 12 clubes
+- 1978: 9 clubes
+- 1979 a 1987/88: 10 clubes
 - 1988/89: 8 clubes
 - 1989/90: 10 clubes
 - 1990/91: 12 clubes
-- 1991/92 a 1993/94: 0 clubes
+- 1991/92: 0 clubes
+- 1992/93: 12 clubes
+- 1993/94: 0 clubes
 - 1994/95 a 2011 Clausura: 12 clubes
 - 2011 Apertura a 2012 Clausura: 11 clubes
 - 2012 Apertura a 2025 Clausura: 12 clubes
@@ -119,26 +125,26 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961 Asofútbol: Campeonato de la Asofútbol <ano>
 - 1961 Federación: Campeonato de la Federación <ano>
 - 1962 a 2006/07: Primera División de Costa Rica <ano>
-- 2007 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2008 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2008 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2009 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2009 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2010 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2010 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2011 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2011 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2012 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2012 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2013 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2013 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2014 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2014 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2015 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2015 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2016 Clausura: Primera División de Costa Rica Clausura <ano>
-- 2016 Apertura: Primera División de Costa Rica Apertura <ano>
-- 2017 Clausura: Primera División de Costa Rica Clausura <ano>
+- 2007 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2008 Clausura: Primera División de Costa Rica Verano <ano>
+- 2008 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2009 Clausura: Primera División de Costa Rica Verano <ano>
+- 2009 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2010 Clausura: Primera División de Costa Rica Verano <ano>
+- 2010 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2011 Clausura: Primera División de Costa Rica Verano <ano>
+- 2011 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2012 Clausura: Primera División de Costa Rica Verano <ano>
+- 2012 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2013 Clausura: Primera División de Costa Rica Verano <ano>
+- 2013 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2014 Clausura: Primera División de Costa Rica Verano <ano>
+- 2014 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2015 Clausura: Primera División de Costa Rica Verano <ano>
+- 2015 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2016 Clausura: Primera División de Costa Rica Verano <ano>
+- 2016 Apertura: Primera División de Costa Rica Invierno <ano>
+- 2017 Clausura: Primera División de Costa Rica Verano <ano>
 - 2017 Apertura: Primera División de Costa Rica Apertura <ano>
 - 2018 Clausura: Primera División de Costa Rica Clausura <ano>
 - 2018 Apertura: Primera División de Costa Rica Apertura <ano>
@@ -176,7 +182,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1996/97: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1997/98: Apertura (liga); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1997/98: Apertura (liga); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
 - 1998/99: Apertura (liga); Clausura (liga)
 - 1999/00: Apertura (liga); Clausura (liga)
 - 2000/01: Apertura (liga); Primeira fase (liga); Grupo do rebaixamento (liga); Segunda fase (liga); Final (mata_mata, ida_volta)
@@ -208,28 +214,28 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2017 Clausura: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
 - 2017 Apertura: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
 - 2018 Clausura: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
-- 2018 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2018 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
 - 2019 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2019 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2019 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
 - 2020 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2020 Apertura: Primeira fase (liga); Grupo do rebaixamento (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2021 Clausura: Primeira fase (liga); Grupo do rebaixamento (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2021 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2022 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2022 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2023 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2021 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
+- 2022 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
+- 2022 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
+- 2023 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
 - 2023 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2024 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2024 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2024 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Grande final (mata_mata, ida_volta)
 - 2025 Clausura: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta)
 - 2025 Apertura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2026 Clausura: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 107 edições
-- lista de campeões da Wikipédia em inglês: 12 edições
+- RSSSF: 117 edições
 - calculada: 4 edições
+- lista de campeões da Wikipédia em inglês: 2 edições
 
 **Observações das edições:**
 
@@ -459,7 +465,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Alajuelense | Saprissa |
 | 2026 Clausura | Herediano | Saprissa |
 
-**Rebaixados marcados na classificação:** 51 em 48 edições (só onde a tabela publicada marca a queda); quem mais caiu: Uruguay de Coronado (4), San Carlos (4), Carmelita (3), Ramonense (3), Orión (2).
+**Rebaixados marcados na classificação:** 59 em 54 edições (só onde a tabela publicada marca a queda); quem mais caiu: San Carlos (5), Uruguay de Coronado (4), Turrialba (4), Universidad de Costa Rica (3), Carmelita (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -553,7 +559,7 @@ Código em `coleta/crc-1/`:
 | `outras_fontes.py` | Casa os jogos da RSSSF com a ESPN (o ogol não é usado na Costa Rica). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 
-- Fontes baixadas: `data/coleta/crc-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`.
+- Fontes baixadas: `data/coleta/crc-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-concacaf/`, do ogol em `data/cache/ogol-crc-1/`.
 - Pacote: `data/coleta/crc-1/pacote/`; relatório: `docs/coleta/crc-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -429,22 +429,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0204,1997/98,Semifinal do Clausura,,,1998-05-10,,Alajuelense,Cartaginés,2,1,3,4,,,,,RSSSF,rsssf:cos98:461,,"aet, 3-4 pen"
 1997-98-0205,1997/98,Final do Clausura,,,1998-05-17,,Cartaginés,Saprissa,0,0,,,,,,,RSSSF,rsssf:cos98:466,,
 1997-98-0206,1997/98,Final do Clausura,,,1998-05-24,,Saprissa,Cartaginés,1,0,,,,,,,RSSSF,rsssf:cos98:469,,
-1997-98-0207,1997/98,Final do Clausura,,,1998-05-31,,Saprissa,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos98:479,,
-1997-98-0208,1997/98,Final do Clausura,,,1998-06-07,,Alajuelense,Saprissa,0,2,,,,,,,RSSSF,rsssf:cos98:483,,
-1997-98-0209,1997/98,Quartas de final,,,1997-12-22,,Municipal Puntarenas,Alajuelense,1,1,,,,,,,RSSSF,rsssf:cos98:223,,
-1997-98-0210,1997/98,Quartas de final,,,1997-12-22,,Pérez Zeledón,Herediano,0,0,,,,,,,RSSSF,rsssf:cos98:224,,
-1997-98-0211,1997/98,Quartas de final,,,1997-12-22,,Santa Bárbara,Saprissa,0,2,,,,,,,RSSSF,rsssf:cos98:225,,
-1997-98-0212,1997/98,Quartas de final,,,1997-12-22,,Goicoechea,Cartaginés,1,1,,,,,,,RSSSF,rsssf:cos98:226,,
-1997-98-0213,1997/98,Quartas de final,,,1997-12-27,,Alajuelense,Municipal Puntarenas,1,0,,,,,,,RSSSF,rsssf:cos98:229,,aet
-1997-98-0214,1997/98,Quartas de final,,,1997-12-27,,Saprissa,Santa Bárbara,4,1,,,,,,,RSSSF,rsssf:cos98:230,,
-1997-98-0215,1997/98,Quartas de final,,,1997-12-27,,Herediano,Pérez Zeledón,1,0,,,,,,,RSSSF,rsssf:cos98:231,,aet
-1997-98-0216,1997/98,Quartas de final,,,1997-12-27,,Cartaginés,Goicoechea,4,0,,,,,,,RSSSF,rsssf:cos98:232,,
-1997-98-0217,1997/98,Semifinal,,,1997-12-30,,Saprissa,Herediano,3,0,,,,,,,RSSSF,rsssf:cos98:237,,
-1997-98-0218,1997/98,Semifinal,,,1997-12-30,,Cartaginés,Alajuelense,1,2,,,,,,,RSSSF,rsssf:cos98:238,,
-1997-98-0219,1997/98,Semifinal,,,1998-01-04,,Herediano,Saprissa,0,0,,,,,,,RSSSF,rsssf:cos98:241,,
-1997-98-0220,1997/98,Semifinal,,,1998-01-04,,Alajuelense,Cartaginés,3,0,,,,,,,RSSSF,rsssf:cos98:242,,
-1997-98-0221,1997/98,Final,,,1998-01-07,,Saprissa,Alajuelense,1,1,,,,,,,RSSSF,rsssf:cos98:247,S: Walter Centeno 14 A: Josef Miso 51,
-1997-98-0222,1997/98,Final,,,1998-01-11,,Alajuelense,Saprissa,2,1,,,,,,,RSSSF,rsssf:cos98:251,"A: Luis Diego Arnaez 54pen, og(Adrian Mahia) 115 S: Alejandro Larrea 5",aet
+1997-98-0207,1997/98,Quartas de final,,,1997-12-22,,Municipal Puntarenas,Alajuelense,1,1,,,,,,,RSSSF,rsssf:cos98:223,,
+1997-98-0208,1997/98,Quartas de final,,,1997-12-22,,Pérez Zeledón,Herediano,0,0,,,,,,,RSSSF,rsssf:cos98:224,,
+1997-98-0209,1997/98,Quartas de final,,,1997-12-22,,Santa Bárbara,Saprissa,0,2,,,,,,,RSSSF,rsssf:cos98:225,,
+1997-98-0210,1997/98,Quartas de final,,,1997-12-22,,Goicoechea,Cartaginés,1,1,,,,,,,RSSSF,rsssf:cos98:226,,
+1997-98-0211,1997/98,Quartas de final,,,1997-12-27,,Alajuelense,Municipal Puntarenas,1,0,,,,,,,RSSSF,rsssf:cos98:229,,aet
+1997-98-0212,1997/98,Quartas de final,,,1997-12-27,,Saprissa,Santa Bárbara,4,1,,,,,,,RSSSF,rsssf:cos98:230,,
+1997-98-0213,1997/98,Quartas de final,,,1997-12-27,,Herediano,Pérez Zeledón,1,0,,,,,,,RSSSF,rsssf:cos98:231,,aet
+1997-98-0214,1997/98,Quartas de final,,,1997-12-27,,Cartaginés,Goicoechea,4,0,,,,,,,RSSSF,rsssf:cos98:232,,
+1997-98-0215,1997/98,Semifinal,,,1997-12-30,,Saprissa,Herediano,3,0,,,,,,,RSSSF,rsssf:cos98:237,,
+1997-98-0216,1997/98,Semifinal,,,1997-12-30,,Cartaginés,Alajuelense,1,2,,,,,,,RSSSF,rsssf:cos98:238,,
+1997-98-0217,1997/98,Semifinal,,,1998-01-04,,Herediano,Saprissa,0,0,,,,,,,RSSSF,rsssf:cos98:241,,
+1997-98-0218,1997/98,Semifinal,,,1998-01-04,,Alajuelense,Cartaginés,3,0,,,,,,,RSSSF,rsssf:cos98:242,,
+1997-98-0219,1997/98,Final,,,1998-01-07,,Saprissa,Alajuelense,1,1,,,,,,,RSSSF,rsssf:cos98:247,S: Walter Centeno 14 A: Josef Miso 51,
+1997-98-0220,1997/98,Final,,,1998-01-11,,Alajuelense,Saprissa,2,1,,,,,,,RSSSF,rsssf:cos98:251,"A: Luis Diego Arnaez 54pen, og(Adrian Mahia) 115 S: Alejandro Larrea 5",aet
+1997-98-0221,1997/98,Grande final,,,1998-05-31,,Saprissa,Alajuelense,0,1,,,,,,,RSSSF,rsssf:cos98:479,,
+1997-98-0222,1997/98,Grande final,,,1998-06-07,,Alajuelense,Saprissa,0,2,,,,,,,RSSSF,rsssf:cos98:483,,
 1998-99-0001,1998/99,Apertura,,1,1998-08-15,,Limonense,Carmelita,2,2,,,,,,,RSSSF,rsssf:cos99:35,,
 1998-99-0002,1998/99,Apertura,,1,1998-08-15,,San Carlos,Pérez Zeledón,1,1,,,,,,,RSSSF,rsssf:cos99:36,,
 1998-99-0003,1998/99,Apertura,,1,1998-08-16,,Santa Bárbara,Cartaginés,2,3,,,,,,,RSSSF,rsssf:cos99:38,,
@@ -5128,8 +5128,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-apertura-0136,2018 Apertura,Semifinal,,,2018-11-28,20:05,Alajuelense,San Carlos,1,1,3,1,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2019:287 espn:528379,,"aet, 3-1 pen"
 2018-apertura-0137,2018 Apertura,Final,,,2018-12-02,18:00,Herediano,Alajuelense,2,1,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2019:292 espn:528803,,
 2018-apertura-0138,2018 Apertura,Final,,,2018-12-09,11:00,Alajuelense,Herediano,2,1,2,4,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2019:295 espn:528802,,"aet, 2-4 pen"
-2018-apertura-0139,2018 Apertura,Final,,,2018-12-16,18:55,Herediano,Saprissa,2,2,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2019:302 espn:530313,,
-2018-apertura-0140,2018 Apertura,Final,,,2018-12-23,16:00,Saprissa,Herediano,2,3,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2019:305 espn:530312,,aet
+2018-apertura-0139,2018 Apertura,Grande final,,,2018-12-16,18:55,Herediano,Saprissa,2,2,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2019:302 espn:530313,,
+2018-apertura-0140,2018 Apertura,Grande final,,,2018-12-23,16:00,Saprissa,Herediano,2,3,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2019:305 espn:530312,,aet
 2019-clausura-0001,2019 Clausura,Primeira fase,,1,2019-01-12,19:55,Herediano,San Carlos,1,1,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2019:332 espn:532771,,
 2019-clausura-0002,2019 Clausura,Primeira fase,,1,2019-01-13,11:05,Grecia,Cartaginés,0,1,,,,Estadio Allen Riggioni Suárez,Grecia,,RSSSF,rsssf:cos2019:334 espn:532770,,
 2019-clausura-0003,2019 Clausura,Primeira fase,,1,2019-01-13,13:30,Pérez Zeledón,Carmelita,2,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2019:335 espn:532769,,
@@ -5406,8 +5406,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-apertura-0136,2019 Apertura,Semifinal,,,2019-12-01,16:00,Saprissa,Herediano,1,1,4,5,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2020:303 espn:559955,,"aet, 4-5 pen"
 2019-apertura-0137,2019 Apertura,Final,,,2019-12-04,20:00,Herediano,Alajuelense,2,0,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2020:308 espn:560349,,
 2019-apertura-0138,2019 Apertura,Final,,,2019-12-08,15:00,Alajuelense,Herediano,0,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2020:311 espn:560348,,
-2019-apertura-0139,2019 Apertura,Final,,,2019-12-15,16:30,Herediano,Alajuelense,1,0,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2020:320 espn:560768,,
-2019-apertura-0140,2019 Apertura,Final,,,2019-12-21,18:00,Alajuelense,Herediano,2,1,4,5,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2020:323 espn:560767,,"aet, 4-5 pen"
+2019-apertura-0139,2019 Apertura,Grande final,,,2019-12-15,16:30,Herediano,Alajuelense,1,0,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2020:320 espn:560768,,
+2019-apertura-0140,2019 Apertura,Grande final,,,2019-12-21,18:00,Alajuelense,Herediano,2,1,4,5,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2020:323 espn:560767,,"aet, 4-5 pen"
 2020-clausura-0001,2020 Clausura,Primeira fase,,1,2020-01-11,16:00,Guadalupe,Universidad de Costa Rica,5,0,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2020:352 espn:563358,,
 2020-clausura-0002,2020 Clausura,Primeira fase,,1,2020-01-11,19:30,San Carlos,Saprissa,0,1,,,,Estadio Carlos Ugalde Álvarez,Quesada,,RSSSF,rsssf:cos2020:353 espn:563357,,
 2020-clausura-0003,2020 Clausura,Primeira fase,,1,2020-01-11,20:00,Herediano,Grecia,3,3,,,,Estadio Eladio Rosabal Cordero,Heredia,,RSSSF,rsssf:cos2020:354 espn:563356,,
@@ -5928,8 +5928,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-apertura-0136,2021 Apertura,Semifinal,,,2021-12-05,19:30,Herediano,Saprissa,1,0,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:320 espn:622170,,
 2021-apertura-0137,2021 Apertura,Final,,,2021-12-09,18:00,Saprissa,Alajuelense,2,1,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:325 espn:622730,,
 2021-apertura-0138,2021 Apertura,Final,,,2021-12-12,17:00,Alajuelense,Saprissa,0,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2022:328 espn:622731,,
-2021-apertura-0139,2021 Apertura,Final,,,2021-12-16,18:00,Saprissa,Herediano,0,1,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:337 espn:622936,,
-2021-apertura-0140,2021 Apertura,Final,,,2021-12-19,17:00,Herediano,Saprissa,3,2,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:340 espn:622935,,
+2021-apertura-0139,2021 Apertura,Grande final,,,2021-12-16,18:00,Saprissa,Herediano,0,1,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:337 espn:622936,,
+2021-apertura-0140,2021 Apertura,Grande final,,,2021-12-19,17:00,Herediano,Saprissa,3,2,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:340 espn:622935,,
 2022-clausura-0001,2022 Clausura,Primeira fase,Final Table,1,2022-01-12,20:00,Pérez Zeledón,Grecia,1,1,,,,Estadio Municipal Pérez Zeledón,San Isidro de El General,,RSSSF,rsssf:cos2022:368 espn:624863,,
 2022-clausura-0002,2022 Clausura,Primeira fase,Final Table,1,2022-01-12,20:10,Guadalupe,Cartaginés,3,2,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2022:369 espn:624861,,
 2022-clausura-0003,2022 Clausura,Primeira fase,Final Table,1,2022-02-17,15:00,Sporting de San José,Alajuelense,2,1,,,,Estadio Jorge Hernán Cuty Monge,Desamparados,,RSSSF,rsssf:cos2022:371 espn:624860,,
@@ -6068,8 +6068,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-clausura-0136,2022 Clausura,Semifinal,,,2022-06-22,20:00,Alajuelense,Saprissa,3,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2022:645 espn:635193,,aet
 2022-clausura-0137,2022 Clausura,Final,,,2022-06-26,11:00,Cartaginés,Alajuelense,0,0,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2022:650 espn:643735,,
 2022-clausura-0138,2022 Clausura,Final,,,2022-06-30,20:00,Alajuelense,Cartaginés,1,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2022:653 espn:643734,,
-2022-clausura-0139,2022 Clausura,Final,,,2022-07-03,17:00,Cartaginés,Alajuelense,1,0,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2022:662 espn:645362,,
-2022-clausura-0140,2022 Clausura,Final,,,2022-07-06,20:00,Alajuelense,Cartaginés,1,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2022:665 espn:645363,,aet
+2022-clausura-0139,2022 Clausura,Grande final,,,2022-07-03,17:00,Cartaginés,Alajuelense,1,0,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2022:662 espn:645362,,
+2022-clausura-0140,2022 Clausura,Grande final,,,2022-07-06,20:00,Alajuelense,Cartaginés,1,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2022:665 espn:645363,,aet
 2022-apertura-0001,2022 Apertura,Primeira fase,,1,2022-07-19,15:00,Guanacasteca,Herediano,0,2,,,,Estadio Chorotega,Nicoya,,RSSSF,rsssf:cos2023:50 espn:647818,,
 2022-apertura-0002,2022 Apertura,Primeira fase,,1,2022-07-20,14:30,Alajuelense,Santos de Guápiles,2,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:52 espn:647817,,
 2022-apertura-0003,2022 Apertura,Primeira fase,,1,2022-07-20,17:00,Pérez Zeledón,Saprissa,2,0,,,,Estadio Municipal Pérez Zeledón,San Isidro de El General,,RSSSF,rsssf:cos2023:53 espn:647819,,
@@ -6172,8 +6172,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-apertura-0100,2022 Apertura,Semifinal,,,2022-10-15,20:00,Herediano,Puntarenas FC,3,1,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:248 espn:654367,,
 2022-apertura-0101,2022 Apertura,Final,,,2022-10-19,20:30,Saprissa,Herediano,1,1,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:253 espn:654702,,
 2022-apertura-0102,2022 Apertura,Final,,,2022-10-22,20:30,Herediano,Saprissa,0,1,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:256 espn:654703,,
-2022-apertura-0103,2022 Apertura,Final,,,2022-10-30,17:00,Saprissa,Herediano,2,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:265 espn:655775,,
-2022-apertura-0104,2022 Apertura,Final,,,2022-11-05,18:00,Herediano,Saprissa,1,0,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:268 espn:655776,,
+2022-apertura-0103,2022 Apertura,Grande final,,,2022-10-30,17:00,Saprissa,Herediano,2,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:265 espn:655775,,
+2022-apertura-0104,2022 Apertura,Grande final,,,2022-11-05,18:00,Herediano,Saprissa,1,0,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:268 espn:655776,,
 2023-clausura-0001,2023 Clausura,Primeira fase,,1,2023-01-14,19:15,Santos de Guápiles,Alajuelense,1,5,,,,Estadio Ebal Rodríguez Aguilar,Guápiles,,RSSSF,rsssf:cos2023:294 espn:657128,,
 2023-clausura-0002,2023 Clausura,Primeira fase,,1,2023-01-14,20:00,Herediano,Guadalupe,1,0,,,,Estadio José Joaquín Colleya Fonseca,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:295 espn:657126,,
 2023-clausura-0003,2023 Clausura,Primeira fase,,1,2023-01-15,11:00,Cartaginés,Pérez Zeledón,2,1,,,,Estadio José Rafael Fello Meza Ivankovich,Cartago,,RSSSF,rsssf:cos2023:297 espn:657125,,
@@ -6312,8 +6312,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-clausura-0136,2023 Clausura,Semifinal,,,2023-05-14,16:00,Saprissa,Herediano,2,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:564 espn:668815,,
 2023-clausura-0137,2023 Clausura,Final,,,2023-05-18,20:00,Alajuelense,Saprissa,3,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2023:569 espn:668831,,
 2023-clausura-0138,2023 Clausura,Final,,,2023-05-21,18:00,Saprissa,Alajuelense,1,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:572 espn:668832,,
-2023-clausura-0139,2023 Clausura,Final,,,2023-05-25,20:00,Alajuelense,Saprissa,1,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2023:581 espn:669282,,
-2023-clausura-0140,2023 Clausura,Final,,,2023-05-28,18:00,Saprissa,Alajuelense,3,1,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:584 espn:669283,,
+2023-clausura-0139,2023 Clausura,Grande final,,,2023-05-25,20:00,Alajuelense,Saprissa,1,0,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2023:581 espn:669282,,
+2023-clausura-0140,2023 Clausura,Grande final,,,2023-05-28,18:00,Saprissa,Alajuelense,3,1,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2023:584 espn:669283,,
 2023-apertura-0001,2023 Apertura,Primeira fase,,1,2023-07-25,20:00,Municipal Liberia,Herediano,1,4,,,,Estadio Edgardo Baltodano Briceño,Liberia,,RSSSF,rsssf:cos2024:46 espn:671414,,
 2023-apertura-0002,2023 Apertura,Primeira fase,,1,2023-07-25,20:15,Pérez Zeledón,Puntarenas FC,1,0,,,,Estadio Municipal Pérez Zeledón,San Isidro de El General,,RSSSF,rsssf:cos2024:47 espn:671415,,
 2023-apertura-0003,2023 Apertura,Primeira fase,,1,2023-07-26,19:00,Santos de Guápiles,Alajuelense,0,1,,,,Estadio Ebal Rodríguez Aguilar,Guápiles,,RSSSF,rsssf:cos2024:49 espn:671417,,
@@ -6728,8 +6728,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-apertura-0136,2024 Apertura,Semifinal,,,2024-12-11,20:00,Alajuelense,Herediano,2,2,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2025:318 espn:723983,,
 2024-apertura-0137,2024 Apertura,Final,,,2024-12-15,17:00,Herediano,Saprissa,3,0,,,,Estadio Carlos Alvarado,Santa Bárbara,,RSSSF,rsssf:cos2025:323 espn:724819,,
 2024-apertura-0138,2024 Apertura,Final,,,2024-12-18,20:15,Saprissa,Herediano,2,0,,,,Estadio Ricardo Saprissa,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2025:326 espn:724820,,
-2024-apertura-0139,2024 Apertura,Final,,,2024-12-22,17:00,Herediano,Alajuelense,2,0,,,,Estadio Carlos Alvarado,Santa Bárbara,,RSSSF,rsssf:cos2025:333 espn:727542,,
-2024-apertura-0140,2024 Apertura,Final,,,2024-12-27,18:00,Alajuelense,Herediano,2,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2025:336 espn:727543,,
+2024-apertura-0139,2024 Apertura,Grande final,,,2024-12-22,17:00,Herediano,Alajuelense,2,0,,,,Estadio Carlos Alvarado,Santa Bárbara,,RSSSF,rsssf:cos2025:333 espn:727542,,
+2024-apertura-0140,2024 Apertura,Grande final,,,2024-12-27,18:00,Alajuelense,Herediano,2,1,,,,Alejandro Morera Soto,Alajuela,,RSSSF,rsssf:cos2025:336 espn:727543,,
 2025-clausura-0001,2025 Clausura,Primeira fase,,1,2025-01-10,19:00,Guanacasteca,Municipal Liberia,1,0,,,,Estadio Chorotega,Nicoya,,RSSSF,rsssf:cos2025:362 espn:729474,,
 2025-clausura-0002,2025 Clausura,Primeira fase,,1,2025-01-11,19:00,San Carlos,Saprissa,0,1,,,,Estadio Carlos Ugalde Álvarez,Quesada,,RSSSF,rsssf:cos2025:364 espn:729472,,
 2025-clausura-0003,2025 Clausura,Primeira fase,,1,2025-01-11,20:00,Alajuelense,Santa Ana,6,3,,,,Estadio Nacional de Costa Rica,Estadio Nacional de Costa Rica,,RSSSF,rsssf:cos2025:365 espn:729469,,

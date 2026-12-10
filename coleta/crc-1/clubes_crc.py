@@ -37,7 +37,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Municipal Puntarenas": _C("Puntarenas", "Puntarenas"), "Puntarenas FC": _C("Puntarenas", "Puntarenas"),
     "Nicolás Marín": _C(*SJ), "Turrialba": _C("Turrialba", "Cartago"), "San Carlos": _C("Ciudad Quesada", "Alajuela"),
     "Ramonense": _C("San Ramón", "Alajuela"), "Municipal Limón": _C("Limón", "Limón"), "San Miguel": _C("Desamparados", "San José"),
-    "Municipal San José": _C(*SJ), "Sagrada Familia": _C(*SJ), "Limón Northern": _C("Limón", "Limón"),
+    "Municipal San José": _C(*SJ), "Sagrada Familia": _C(*SJ), "Limón Northern": _C("Limón", "Limón"), "Rohrmoser": _C(*SJ),
     "Curridabat": _C("Curridabat", "San José"), "Guanacasteca": _C("Nicoya", "Guanacaste"), "Palmares": _C("Palmares", "Alajuela"),
     "Municipal Generaleña": _C("San Isidro de El General", "San José"), "Pérez Zeledón": _C("San Isidro de El General", "San José"),
     "Belén": _C("Belén", "Heredia"), "Goicoechea": _C("Guadalupe", "San José"), "Municipal Liberia": _C("Liberia", "Guanacaste"),
@@ -71,7 +71,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(ad )?(carmen( fc)?|el carmen|carmelita|carmelota)", "Carmelita", 1921, 2100),
     (r"(cs )?uruguay( coronado| de coronado)?", "Uruguay de Coronado", 1921, 2100),
     (r"(ad )?barrio mexico|dep mexico", "Barrio México", 1940, 2100),
-    (r"(ad |a d )?limonense|limon", "Limonense", 1950, 2005),
+    (r"san jose", "Barrio México", 1979, 1979),   # cos79: "[*] Dep. México were renamed San José" (CRC1-010)
+    (r"rohrmoser", "Rohrmoser", 1965, 1975),
+    (r"(ad |a d )?limonen?se|limon", "Limonense", 1950, 2005),   # "Limonese" (cos93, sic)
     (r"(ad )?municipal limon", "Municipal Limón", 1978, 1984),
     (r"(ad )?(municipal |m |mun )?puntarenas|puntarenense|puntareans", "Municipal Puntarenas", 1950, 2003),
     (r"(d |ad )?(municipal )?puntarenas( fc)?|puntareans", "Puntarenas FC", 2004, 2100),
@@ -83,7 +85,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"(ad |a d )?(mun )?sagrada f(amilia)?", "Sagrada Familia", 1978, 2100),
     (r"(ad )?limon northern", "Limón Northern", 1983, 1990),
     (r"(ad )?(municipal )?curridabat", "Curridabat", 1983, 1990),
-    (r"(ad )?guanacaste(ca)?", "Guanacasteca", 1980, 2100),
+    (r"(ad )?guanacaste(ca)?", "Guanacasteca", 1976, 2100),
     (r"(ad )?palmares", "Palmares", 1985, 1995),
     (r"(ad )?municipal generalena", "Municipal Generaleña", 1985, 1995),
     (r"(ad |adm |ad municipal |a d )?(p|perez) ?zeledon", "Pérez Zeledón", 1960, 2100),

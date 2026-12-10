@@ -141,6 +141,9 @@ for _a in range(1921, 1986):
         EDICOES.append(_anual("1961 Federación", 1961, 1961, _pg, _fe, None, "Campeonato de la Federación 1961",
                               obs="campeonato da Federación (3 clubes); o título do Carmelita foi reconhecido pela UNAFUT em 2003"))
         continue
+    if 1971 <= _a <= 1979:   # a "Aggregate Table" abre a página e é a classificação do ano (CRC1-010): o trecho passa dela
+        EDICOES.append(_anual(str(_a), _a, _a, _pg, 0, _fim(_pg, 0, FIM_PADRAO.replace("Aggregate Table|", ""))))
+        continue
     EDICOES.append(_anual(str(_a), _a, _a, _pg))
 
 # ---------------------------------------------------------------------------------------------------- 1986/87-2006/07
@@ -167,12 +170,16 @@ for _a in range(2007, 2026):
     _fm = _fim(_pg, _cl, _FIM2)
     for _ano, _tor, _ini, _f in ((_a, "Apertura", _ap, _cl), (_a + 1, "Clausura", _cl, _fm)):
         _t = f"{_ano} {_tor}"
+        # nome da época (CRC1-013, D-03): Invierno e Verano do Invierno 2007 ao Verano 2017 (Wikipédia es, "I. 2007" a
+        # "V. 2017"); Apertura e Clausura do Apertura 2017 em diante. A temporada (o id da edição) fica "Apertura"/"Clausura"
+        _nome = f"Primera División de Costa Rica {'Invierno' if _tor == 'Apertura' else 'Verano'} {_ano}" if _ano <= 2016 or (
+            _tor == "Clausura" and _ano == 2017) else f"Primera División de Costa Rica {_tor} {_ano}"
         if _t in _ESPN:
             # a página só tem as tabelas e a fase final; a ESPN destes anos tem jogos adiados repetidos (o original como 0-0) e
             # jogos faltando, e chama o Brujas de "Orión FC": a fase regular fica só com a tabela publicada
-            EDICOES.append(_e(_t, _ano, _ano, [(_pg, _ini, _f)], f"Primera División de Costa Rica {_tor} {_ano}",
+            EDICOES.append(_e(_t, _ano, _ano, [(_pg, _ini, _f)], _nome,
                               incompleta="a página da RSSSF só tem a tabela da fase regular e os jogos da fase final; a ESPN "
                                          "destes anos tem jogos adiados repetidos e jogos faltando (não foi usada); entram a "
                                          "tabela publicada e a fase final"))
         else:
-            EDICOES.append(_anual(_t, _ano, _ano, _pg, _ini, _f, f"Primera División de Costa Rica {_tor} {_ano}"))
+            EDICOES.append(_anual(_t, _ano, _ano, _pg, _ini, _f, _nome))

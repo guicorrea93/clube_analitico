@@ -26,12 +26,14 @@ from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, VICES_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
+import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Segunda fase": 1, "Fase final": 3,
-              "Quartas de final": 3, "Semifinal": 4, "Final": 6, "Desempate do título": 6}
+              "Quartas de final": 3, "Semifinal": 4, "Final": 6, "Desempate do título": 6,
+              "Grande final": 7}   # decisão entre os vencedores das duas fases (CRC1-011)
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
 TOPS: dict[str, list] = {}
@@ -112,10 +114,24 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             if not cs & vistos and tb["t"].fase == "":
                 juntas.append(tb)
                 vistos |= cs
-        ls_ = [r for tb in juntas for r in tb["linhas"]]
-        ls_.sort(key=lambda r: (-(r["pts"] or 0), -((r["gp"] or 0) - (r["gc"] or 0)), -(r["gp"] or 0)))
+        # uma tabela só, ou uma cortada em partes seguidas (a numeração continua): a ordem publicada (a "Aggregate Table" dos
+        # anos 70 vai pela fase alcançada, CRC1-010); tabelas de grupos diferentes: por pontos, saldo e gols pró
+        juntas_pg = sorted(juntas, key=lambda tb: tb["t"].linha)
+        seguidas = all(a["fonte"] == b["fonte"] and b["linhas"][0].get("pos") == (a["linhas"][-1].get("pos") or 0) + 1
+                       for a, b in zip(juntas_pg, juntas_pg[1:]))
+        ls_ = [r for tb in (juntas_pg if seguidas else juntas) for r in tb["linhas"]]
+        if not seguidas:
+            ls_.sort(key=lambda r: (-(r["pts"] or 0), -((r["gp"] or 0) - (r["gc"] or 0)), -(r["gp"] or 0)))
         if juntas:
             pub = {**juntas[0], "linhas": ls_, "fonte": " + ".join(dict.fromkeys(tb["fonte"] for tb in juntas))}
+    if pub is None and (e.sem_jogos or e.incompleta):   # tabela só com jogos e pontos (1992/93, "First Stage.": CRC1-010)
+        from ler_rsssf import linhas as _ls_pagina
+        for pg, ini, fim in list(e.trechos) + list(e.tabelas):
+            sp = classificacao_comum.tabela_so_pontos(_ls_pagina(pg), ini or 0, fim or 10 ** 6, clube, e.ano_inicio, pg,
+                                                      re.compile(r"^(First Stage\.?|(Final |Top Final )?Table\b.*:?)\s*$", re.I))
+            if sp:
+                pub = {"linhas": sp, "fonte": pg}
+                break
     linhas = []
     if pub:
         parcial = any(r["v"] is None for r in pub["linhas"])
@@ -380,7 +396,9 @@ def gravar(eds: list[dict]) -> None:
         # edição
         final = d["final"]
         vice = next((r["clube"] for r in final if r["pos"] == 2), "") if d["campeao"] else ""   # edição sem campeão (2022 Clausura): sem vice
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
+        # clubes: os dos jogos e tabelas lidas; na tabela só com pontos (1992/93, CRC1-010), os da classificação
+        n_clubes = len(d["clubes"]) or (len(final) if any(r.get("pts") is not None for r in final) else 0)
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
@@ -398,6 +416,8 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # nomes do ogol (escudos; revisão de 03/12, CL4-035 e CRC1-015): só quando há calendários em data/cache/ogol-crc-1/
+    nomes_ogol.acrescentar(SLUG, clube, usados, nomes_fonte)
     for c in sorted(usados):
         cid, prov, pais_c = CLUBES[c]
         partes = []

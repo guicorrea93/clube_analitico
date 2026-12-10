@@ -8,9 +8,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1996-97-0224,Alajuelense,Miso,20,,normal,RSSSF
 1996-97-0224,Saprissa,Mahia,31,,normal,RSSSF
 1997-98-0206,Saprissa,Myes,43,,normal,RSSSF
-1997-98-0207,Alajuelense,Martins,80,,normal,RSSSF
-1997-98-0208,Saprissa,Sequera,68,,normal,RSSSF
-1997-98-0208,Saprissa,Drummond,83,,normal,RSSSF
+1997-98-0221,Alajuelense,Martins,80,,normal,RSSSF
+1997-98-0222,Saprissa,Sequera,68,,normal,RSSSF
+1997-98-0222,Saprissa,Drummond,83,,normal,RSSSF
 2000-01-0229,Herediano,Solano,80,,normal,RSSSF
 2000-01-0230,Alajuelense,Miso,19,,normal,RSSSF
 2000-01-0230,Alajuelense,Miso,32,,normal,RSSSF
@@ -286,7 +286,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0095,Puntarenas FC,Kurt Bernard,41,,normal,RSSSF
 2005-06-0096,Herediano,Jozef Miso,35,,normal,RSSSF
 2005-06-0096,Herediano,Leonardo González,85,,normal,RSSSF
-2005-06-0097,Pérez Zeledón,Alexander Madrigal 49+,,,normal,RSSSF
+2005-06-0097,Pérez Zeledón,Alexander Madrigal,49,,normal,RSSSF
 2005-06-0098,Puntarenas FC,Mario Víquez,20,,penalti,RSSSF
 2005-06-0098,Puntarenas FC,Max Sánchez,80,,normal,RSSSF
 2005-06-0099,Alajuelense,Alexander Madrigal,34,,contra,RSSSF
@@ -400,7 +400,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0146,Ramonense,Álvaro Guerrero,46,,normal,RSSSF
 2005-06-0147,Herediano,Kenneth Vargas,79,,normal,RSSSF
 2005-06-0147,Herediano,Jozef Miso,89,,normal,RSSSF
-2005-06-0148,Pérez Zeledón,John Jairo García 47+,,,normal,RSSSF
+2005-06-0148,Pérez Zeledón,John Jairo García,47,,normal,RSSSF
 2005-06-0148,Pérez Zeledón,Ricardo Steer,75,,penalti,RSSSF
 2005-06-0148,Saprissa,Álvaro Saborío,57,,normal,RSSSF
 2005-06-0149,Santos de Guápiles,Esteban Bolaños,15,,penalti,RSSSF
@@ -424,7 +424,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0159,Herediano,Mauricio Wright,13,,normal,RSSSF
 2005-06-0159,Herediano,Paulo Wanchope,44,,normal,RSSSF
 2005-06-0160,Pérez Zeledón,Héiner Segura,71,,normal,RSSSF
-2005-06-0160,Carmelita,Johnny Woodly 83peb,,,normal,RSSSF
+2005-06-0160,Carmelita,Johnny Woodly,83,,penalti,RSSSF
 2005-06-0162,Ramonense,Athim Rooper,7,,normal,RSSSF
 2005-06-0162,Ramonense,Gustavo Pérez,59,,normal,RSSSF
 2005-06-0162,Ramonense,Roger Estrada,81,,normal,RSSSF

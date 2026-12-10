@@ -65,15 +65,15 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 | 1968 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos68) |
 | 1969 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos69) |
 | 1970 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos70) |
-| 1971 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1972 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1973 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1974 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1975 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1976 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1977 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1978 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1979 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | lista de campeões da Wikipédia em inglês (campeão e vice) |
+| 1971 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos71) |
+| 1972 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos72) |
+| 1973 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos73) |
+| 1974 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos74) |
+| 1975 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos75) |
+| 1976 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos76) |
+| 1977 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos77) |
+| 1978 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | RSSSF (cos78) |
+| 1979 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | RSSSF (cos79) |
 | 1980 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos80) |
 | 1981 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | RSSSF (cos81) |
 | 1982 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos82) |
@@ -86,7 +86,7 @@ Gerado por `python coleta/crc-1/importar.py`. Pacote em `data/coleta/crc-1/pacot
 | 1989/90 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos89) |
 | 1990/91 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos91) |
 | 1991/92 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1992/93 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | lista de campeões da Wikipédia em inglês (campeão e vice) |
+| 1992/93 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Herediano | RSSSF (cos93, tabela parcial) |
 | 1993/94 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1994/95 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Saprissa | RSSSF (cos95) |
 | 1995/96 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Alajuelense | RSSSF (cos96) |

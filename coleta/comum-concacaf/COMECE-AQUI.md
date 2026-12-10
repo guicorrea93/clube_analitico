@@ -45,7 +45,7 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 |---|---|---|---|---|---|
 | `mex-1` Mexicano | 158 (1902/03–2026 Clausura) | 26.598 | 92 | cb0355f (no GitHub) | sim |
 | `usa-1` Norte-Americano | 63 (ASL 1921/22–1932/33, 1967, NASL 1968–1984, MLS 1996–2025) | 8.708 | 135 (13 do Canadá) | 5bace06 (no GitHub) | sim |
-| `crc-1` Costarriquenho | 123 (1921–2026 Clausura) | 7.063 | 56 | 17766bf (no GitHub) | sim |
+| `crc-1` Costarriquenho | 123 (1921–2026 Clausura) | 7.063 | 57 | 17766bf (no GitHub) | sim |
 | `hon-1` Hondurenho | 89 (1965/66–2026 Clausura) | 5.389 | 55 | 6e59e93 (no GitHub) | sim |
 | `gua-1` Guatemalteco | 101 (1942/43–2026 Clausura) | 6.836 | 72 | 7fd2f61 (no GitHub) | sim |
 | `slv-1` Salvadorenho | 111 (1926–2026 Clausura) | 6.026 | 72 | f343c14f (no GitHub) | sim |
@@ -137,9 +137,9 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    de cada id no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", "Errado no ar",
    depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581), o bloco de
    Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
-   GitHub, 74715107) e o do Haiti (HAI1-004, HAI1-005); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o
-   bloco de cada liga (Curaçao e Suriname já não têm id aberto; Costa Rica, Guatemala, El Salvador, Honduras, Panamá,
-   México, EUA, Canadá), o que sobrou de cada id.
+   GitHub, 74715107), o do Haiti (HAI1-004, HAI1-005; no GitHub, 6032dd76) e o da Costa Rica (CRC1-009, 010, 011, 013,
+   014, 015); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já
+   não têm id aberto; Guatemala, El Salvador, Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -328,6 +328,22 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Pênaltis colados no nome** ("Belen (Saprissa 4-2 pen)", 1996/97): `linhas()` vira nota de pênaltis.
 - **ESPN com jogo adiado repetido** (o original como 0-0) e o Brujas chamado de "Orión FC" em 2010/11: não usar a ESPN para a fase
   regular desses anos. A `crc.1` só traz gols (sem cartões).
+- **Revisão de 03/12, bloco da Costa Rica (10/12):**
+  - **"Aggregate Table" dos anos 70** (1971-1979, CRC1-010): abre a página e é a classificação do ano; o trecho passa dela
+    (`edicoes`, `FIM_PADRAO` sem "Aggregate Table"). Tabela cortada em partes seguidas (a numeração continua): a ordem
+    publicada (`importar.classificacao`; só tabelas de grupos diferentes vão por pontos).
+  - **1992/93** (CRC1-010): "First Stage." só com jogos e pontos: `classificacao_comum.tabela_so_pontos` com o título
+    próprio; o número de clubes da edição sai da classificação.
+  - **"Grande final"** (CRC1-011): a decisão entre os vencedores da fase regular e do mata-mata (um segundo título "Final"
+    com outro confronto, ou com a nota "between X (winners Regular Stage) and Y (winners Playoff Stage)"; "Championship
+    Final" em 1997/98): `ler_rsssf._grande_final`; nível 7 em `importar.NIVEL_FASE`; mata-mata em `conferir.eh_mata` e
+    `classificacao_comum._FASES_FORA_DA_LIGA`.
+  - **Invierno/Verano** (CRC1-013, D-03): nome oficial do Invierno 2007 ao Verano 2017; o id da edição fica Apertura/Clausura.
+  - **ESPN** (CRC1-009): o 2º passo do casamento (`outras_fontes.casar`) aceita até 3 dias, ou até 10 com o mesmo placar;
+    jogo da página sem data, só com o mesmo placar e dentro do período da edição.
+  - **Autores** (CRC1-014): "49+" (o minuto) e "83peb" (erro de "pen") em `autores._lado`.
+  - **Escudos** (CRC1-015): calendários do ogol (2006/07 a 2025/26) em `data/cache/ogol-crc-1/` (`baixar_ogol.py crc-1`) e os
+    nomes do ogol no `clubes.csv` (`nomes_ogol`).
 
 **Vistas nos EUA (24/11):**
 - **Ligas antigas só com tabelas** (ASL I, NASL): `edicoes.tabelas` e o leitor de tabelas próprio `ler_rsssf.tabelas_texto`, guiado

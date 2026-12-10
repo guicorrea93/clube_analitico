@@ -71,16 +71,22 @@ def casar(e: Edicao, jogos: list[dict], fonte: list[dict], nome_m: str, nome_v: 
             votos[str(g[id_m])][jogos[k]["m"]] += 1
             votos[str(g[id_v])][jogos[k]["v"]] += 1
     codigo = {i: c.most_common(1)[0][0] for i, c in votos.items()}
-    # 2º passo: mesmo par de clubes, até 10 dias
+    # 2º passo: mesmo par de clubes, até 3 dias, ou até 10 com o mesmo placar (jogo remarcado) (CRC1-009: com 10 dias e
+    # qualquer placar, e sem data na página, a ESPN casava jogos de outro torneio); jogo da página sem data: só com o mesmo
+    # placar e a data da fonte dentro do período da edição
+    dias = [d for d in por_dia]
+    ini, fim = (min(dias) - 3, max(dias) + 3) if dias else (None, None)
     for g in fonte:
         if any(x is g for x in ligado.values()):
             continue
         m, v = codigo.get(str(g[id_m])) or resolve(g[nome_m]), codigo.get(str(g[id_v])) or resolve(g[nome_v])
         d = dia_fonte(g)
-        if not m or not v:
+        if not m or not v or d is None:
             continue
         cands = [k for k, j in enumerate(jogos) if k not in usado and j["m"] == m and j["v"] == v and j["j"]
-                 and (d is None or _dia(j["j"].data) is None or abs(_dia(j["j"].data) - d) <= 10)]
+                 and ((abs(_dia(j["j"].data) - d) <= 3 or (abs(_dia(j["j"].data) - d) <= 10 and (j["j"].gm, j["j"].gv) == gols_fonte(g)))
+                      if _dia(j["j"].data) is not None else
+                      ini is not None and ini <= d <= fim and (j["j"].gm, j["j"].gv) == gols_fonte(g))]
         if len(cands) == 1:
             ligado[cands[0]] = g
             usado.add(cands[0])

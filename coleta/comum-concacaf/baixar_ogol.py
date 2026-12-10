@@ -32,6 +32,7 @@ EDICAO_ATUAL = {
     "tri-1": "/edicao/liga-trinidad-e-tobago-2026-27/229494",
     "cuw-1": "/edicao/liga-curacau-2026-2027/227512",
     "can-1": "/edicao/canadian-premier-league-2026/213365",
+    "crc-1": "/edicao/liga-costa-rica-apertura-2026/219606",   # CRC1-015 (10/12/2026)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)
 

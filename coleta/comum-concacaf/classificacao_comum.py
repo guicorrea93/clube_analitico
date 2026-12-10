@@ -75,14 +75,15 @@ _LINHA_PONTOS = re.compile(r"^\s*(?P<pos>\d{1,2}|-)\s*\.\s*(?P<nome>[A-Za-zÀ-ÿ
                            r"(?:\s+(?P<j>\d{1,3}))?(?:\s+(?P<pts>\d{1,3}))?(?:\s+(?P<obs>[^\d\s].*))?\s*$")
 
 
-def tabela_so_pontos(ls, ini: int, fim: int, clube, ano: int, fonte: str) -> list[dict]:
+def tabela_so_pontos(ls, ini: int, fim: int, clube, ano: int, fonte: str, titulo: re.Pattern = _TITULO_TABELA) -> list[dict]:
     """Tabela final só com pontos (e às vezes os jogos), ou só com a ordem, logo abaixo de um título "Final Table" /
     "Table [only points totals of top-4 confirmed]": "1.Defence Force  28   64", "1.Arnett Gardens (Kingston)  54",
     " 5.Defence Force" (TRI1-003, TRI1-007, JAM1-003, CUW1-005). Devolve as linhas no formato da classificação (V, E, D e
-    gols vazios), a maior das tabelas do trecho (4 linhas ou mais), ou [] se não há."""
+    gols vazios), a maior das tabelas do trecho (4 linhas ou mais), ou [] se não há. `titulo`: o título que abre a tabela
+    (a Costa Rica 1992/93 abre por "First Stage.", CRC1-010)."""
     melhor: list[dict] = []
     for i in range(ini, min(fim, len(ls))):
-        if not _TITULO_TABELA.match(ls[i].strip()):
+        if not titulo.match(ls[i].strip()):
             continue
         rows, k = [], i + 1
         while k < min(fim, len(ls)) and not ls[k].strip():
@@ -110,7 +111,7 @@ def tabela_so_pontos(ls, ini: int, fim: int, clube, ano: int, fonte: str) -> lis
     return melhor
 
 
-_FASES_FORA_DA_LIGA = ("Desempate", "Repescagem", "Final", "Semifinal", "Quartas de final", "Oitavas de final", "Disputa do")
+_FASES_FORA_DA_LIGA = ("Desempate", "Repescagem", "Final", "Grande final", "Semifinal", "Quartas de final", "Oitavas de final", "Disputa do")
 
 
 def completar(linhas: list[dict], clubes: list[str], calc: dict, tabelas: list[dict], jogos: list[dict], pontos,

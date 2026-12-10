@@ -36,6 +36,9 @@ def nomes_por_ano(slug: str) -> dict[str, set[int]]:
 # nome do ogol -> nome que a regra da liga reconhece (grafias que as variantes abaixo não resolvem; conferidos em 09/12/2026)
 APELIDOS = {
     "pan-1": {"San Miguelito": "Sporting SM", "CA Independiente": "C.A.I"},
+    # crc-1 (10/12/2026): o Guadalupe se chama "S. Miguel Guadalupe" no ogol em 2017 e 2018 (os anos em que o do pacote
+    # jogou sem nome do ogol)
+    "crc-1": {"Municipal Grecia": "Grecia", "Municipal Santa Ana": "Santa Ana", "S. Miguel Guadalupe": "Guadalupe"},
     "sur-1": {"Nishaan 42": "Nishan Forty-Two", "Surinaams Leger": "SNL", "Bintang Lair": "Bintang Lahir",
               "Botopasie": "Botopasi", "Excelsior Meerzorg": "Excelsior"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
