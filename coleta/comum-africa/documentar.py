@@ -189,7 +189,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "1998 a 2010: a fase nacional da LINAFOOT com parte dos jogos (\"known results\"); 1999 e 2001 marcados como "
         "jogos incompletos; nos outros anos as linhas que não fecham ficam no relatório.",
         "Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.",
-        "Autores dos gols em poucos jogos; artilheiros e cartões, nenhum. O ogol só tem jogos de 2017/18 em diante.",
+        "Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de "
+        "2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha "
+        "cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da "
+        "liga de Kinshasa.",
         "Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US "
         "Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; "
         "o FC e o OC Renaissance du Congo separados.",

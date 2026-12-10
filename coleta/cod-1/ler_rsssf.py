@@ -64,6 +64,9 @@ def linhas(pagina: str) -> tuple[str, ...]:
         l = _RE_DATA_NOME.sub(lambda m: f"{_EXTENSO[int(m.group(1))]} de {m.group(2)}", l)
         # "Poule A" (2004, 2019): o leitor comum só reconhece "Group A" como título de grupo
         l = re.sub(r"^Poule ([A-Z])(\s*\[[^\]]*\])?\s*$", r"Group \1\2", l)
+        # "Kinshasa Group" (2010, grupos regionais da 1ª fase): vira "Regional group Kinshasa", que o leitor comum reconhece
+        l = re.sub(r"^(Kinshasa|Matadi|Mbuji-Mayi|Lubumbashi|Goma|Kisangani|Bukavu|Kananga|Mbandaka) Group\s*$",
+                   r"Regional group \1", l)
         # tabelas dos anos 1990 sem posição: "Teams  P  W  SD  GLD  L  GF  GA  GD  PTS" (empate com gols e empate sem gols,
         # 1993 e 1994) ou "Teams  P  W  D  L  GF  GA  GD  PTS" (1995 e 1996): viram "N.Clube  J V E D GP-GC PTS"
         if re.match(r"^\s*Teams\s+P\s+W\b", l):

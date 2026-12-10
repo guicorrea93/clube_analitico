@@ -102,7 +102,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Les Aigles du Congo", r"(les )?aigles du congo( kinshasa)?$", KIN, 1900, 2100),
     ("JS Kinshasa", r"jsk$|jeunesse sportive de kinshasa$|js kinshasa$", KIN, 1900, 2100),
     ("Racing Club Kinshasa", r"rck( kinshasa)?$|racing( club)? kinshasa( kinshasa)?$", KIN, 1900, 2100),
-    ("Shark XI", r"shark xi( fc)?( kinshasa)?$", KIN, 1900, 2100),
+    ("Shark XI", r"sharks? xi( fc)?( kinshasa)?$", KIN, 1900, 2100),
     ("Rojolu SC", r"rojolu( sc)?( kinshasa)?$", KIN, 1900, 2100),
     ("AC Kuya Sport", r"(ac )?kuya sport( kinshasa)?$", KIN, 1900, 2100),
     ("AF Anges Verts", r"(af )?anges verts( kinshasa)?$", KIN, 1900, 2100),

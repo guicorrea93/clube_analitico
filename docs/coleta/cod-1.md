@@ -48,27 +48,27 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 | 1995 | 2 | 0 (0) | 0 | 0 | 0 / 0 | AS Bantous | sem jogos (só o campeão) |
 | 1996 | 2 | 0 (0) | 0 | 0 | 0 / 0 | DC Motema Pembe | sem jogos (só o campeão) |
 | 1997 | 4 | 6 (6) | 10 | 0 | 0 / 0 | AS Vita Club | mata-mata |
-| 1998 | 15 | 22 (22) | 53 | 0 | 1 / 0 | DC Motema Pembe | fase final + mata-mata |
+| 1998 | 15 | 22 (22) | 53 | 0 | 1 / 0 | DC Motema Pembe | mata-mata + fase final |
 | 1999 | 6 | 5 (5) | 12 | 0 | 0 / 0 | DC Motema Pembe | jogos incompletos (parte da qualificação e o playoff final) |
 | 2000 | 10 | 26 (26) | 48 | 0 | 2 / 0 | TP Mazembe | 3 grupos + fase final |
 | 2001 | 10 | 36 (36) | 42 | 0 | 0 / 0 | TP Mazembe | jogos incompletos (a 1ª fase só com os resultados conhecidos) |
 | 2002 | 6 | 30 (30) | 79 | 0 | 0 / 1 | FC Saint-Eloi Lupopo | fase final |
 | 2003 | 10 | 48 (48) | 114 | 18 | 3 / 1 | AS Vita Club | pontos corridos |
-| 2004 | 14 | 51 (51) | 157 | 94 | 8 / 1 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
-| 2005 | 20 | 56 (56) | 143 | 77 | 5 / 0 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
-| 2005/06 | 21 | 72 (72) | 192 | 53 | 0 / 0 | TP Mazembe | pontos corridos + mata-mata |
-| 2006/07 | 20 | 73 (73) | 165 | 102 | 6 / 0 | TP Mazembe | pontos corridos + mata-mata + fase final |
-| 2007/08 | 26 | 114 (114) | 295 | 134 | 7 / 0 | DC Motema Pembe | pontos corridos + mata-mata + fase final |
+| 2004 | 14 | 51 (51) | 157 | 94 | 8 / 1 | DC Motema Pembe | mata-mata + pontos corridos + fase final |
+| 2005 | 20 | 56 (56) | 143 | 77 | 5 / 0 | DC Motema Pembe | mata-mata + pontos corridos + fase final |
+| 2005/06 | 20 | 71 (71) | 190 | 51 | 5 / 0 | TP Mazembe | mata-mata + 4 grupos + fase final |
+| 2006/07 | 20 | 73 (73) | 165 | 102 | 6 / 0 | TP Mazembe | mata-mata + 5 grupos + fase final |
+| 2007/08 | 26 | 114 (114) | 295 | 134 | 7 / 0 | DC Motema Pembe | mata-mata + 6 grupos + fase final |
 | 2008/09 | 29 | 90 (90) | 238 | 41 | 8 / 0 | TP Mazembe | 6 grupos + jogos de classificação + fase final + mata-mata |
-| 2010 | 25 | 109 (109) | 281 | 106 | 9 / 0 | AS Vita Club | 2 grupos + fase final |
-| 2011 | 14 | 80 (80) | 180 | 0 | 3 / 1 | TP Mazembe | pontos corridos + fase final |
+| 2010 | 25 | 109 (109) | 281 | 106 | 9 / 0 | AS Vita Club | 6 grupos + 2 grupos + fase final |
+| 2011 | 14 | 80 (80) | 180 | 0 | 3 / 1 | TP Mazembe | 2 grupos + fase final |
 | 2012 | 14 | 182 (182) | 378 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
 | 2013 | 14 | 92 (92) | 234 | 0 | 0 / 1 | TP Mazembe | pontos corridos |
 | 2013/14 | 16 | 124 (124) | 280 | 0 | 3 / 0 | TP Mazembe | 2 grupos + fase final |
 | 2014/15 | 20 | 135 (135) | 273 | 0 | 3 / 0 | AS Vita Club | 2 grupos + fase final |
-| 2015/16 | 28 | 286 (286) | 612 | 0 | 2 / 2 | TP Mazembe | pontos corridos + fase final |
-| 2016/17 | 28 | 293 (293) | 649 | 0 | 4 / 0 | TP Mazembe | pontos corridos + fase final |
-| 2017/18 | 28 | 360 (360) | 802 | 0 | 2 / 2 | AS Vita Club | pontos corridos + fase final |
+| 2015/16 | 28 | 286 (286) | 612 | 0 | 2 / 2 | TP Mazembe | 3 grupos + fase final |
+| 2016/17 | 28 | 293 (293) | 649 | 0 | 4 / 0 | TP Mazembe | 3 grupos + fase final |
+| 2017/18 | 28 | 360 (360) | 802 | 0 | 2 / 2 | AS Vita Club | 3 grupos + fase final |
 | 2018/19 | 16 | 240 (240) | 546 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
 | 2019/20 | 16 | 177 (177) | 412 | 0 | 1 / 0 | TP Mazembe | pontos corridos |
 | 2020/21 | 16 | 241 (241) | 487 | 0 | 1 / 0 | AS Vita Club | pontos corridos |
@@ -113,7 +113,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 ### 1971
 
-- sem ocorrências
+- Vice: FC Renaissance de Kananga (hoje Tshipepele), como a lista e a página da temporada da RSSSF (zaire71: "NB: Renaissance later renamed Tshipepele"). A Wikipédia fr (palmarès da Coupe du Congo) escreve "FC Renaissance (Kisangani)"; sem 3ª fonte, fica a RSSSF (COD1-007).
 
 ### 1972/73
 

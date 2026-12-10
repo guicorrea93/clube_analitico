@@ -119,9 +119,37 @@ def campeoes() -> dict[str, tuple[str, str]]:
                             TEMPORADA_WIKI)
 
 
+# lista "Meilleurs buteurs par saison" da Wikipédia fr (fr_liga.txt): só as linhas que se confirmam (D-61: a fr só onde
+# cita fonte): 2003, a RSSSF dá o mesmo artilheiro e os mesmos gols (zaire03, no trecho do campeonato nacional); 2007,
+# 2008, 2013 e 2015-16, a linha cita o tp-imana.org. As outras ficam de fora: 2000 (o Bazilepo, do Kin City, com 19, é o
+# artilheiro da liga de Kinshasa na zaire00, não o do campeonato nacional), 2004 e 2005 (a RSSSF dá outro artilheiro) e
+# as que não citam fonte. Rótulo da fr -> temporada do pacote (de 2006 a 2009 a temporada é de duas metades: "2007" é a
+# 2006/07). COD1-009
+ARTILHEIROS_FR = {"2003": "2003", "2007": "2006/07", "2008": "2007/08", "2013": "2013", "2015-16": "2015/16"}
+
+
 def artilheiros() -> dict[str, list[tuple[str, str, int]]]:
-    """Sem lista de artilheiros da Wikipédia na RD Congo: o artilheiro sai da contagem dos gols com autor."""
-    return {}
+    """Artilheiros da lista da Wikipédia fr, nas temporadas de ARTILHEIROS_FR: temporada -> [(jogador, clube, gols)]; nas
+    outras, o artilheiro sai da contagem dos gols com autor."""
+    arq = arquivo("x").parent / "fr_liga.txt"
+    if not arq.exists():
+        return {}
+    t = arq.read_text(encoding="utf-8")
+    t = t[t.index("Meilleurs buteurs par saison"):]
+    t = t[:t.index("|}")]
+    saida: dict[str, list] = {}
+    rot = None
+    for bloco in t.split("|- align=center")[1:]:
+        if (m := re.search(r"'{3}\s*(\d{4}(?:-\d{2})?)", bloco)):
+            rot = m.group(1)
+        corpo = bloco.split("}}", 1)[-1] if "}}" in bloco else bloco   # depois da bandeira (ou da nota do rótulo)
+        jog = re.search(r"\[\[(?:[^\]|]+\|)?([^\]|]+)\]\]", corpo)
+        resto = corpo[jog.end():] if jog else ""
+        clu = re.search(r"\[\[(?:[^\]|]+\|)?([^\]|]+)\]\]", resto)
+        gols = re.search(r"(\d+)\s*$", resto.strip())
+        if rot in ARTILHEIROS_FR and jog and clu and gols:
+            saida.setdefault(ARTILHEIROS_FR[rot], []).append((jog.group(1).strip(), clu.group(1).strip(), int(gols.group(1))))
+    return saida
 
 
 if __name__ == "__main__":

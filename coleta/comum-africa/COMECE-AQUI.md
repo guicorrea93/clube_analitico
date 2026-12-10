@@ -169,8 +169,8 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     com o ok do Guilherme.
 13. **Coleta parada (09/12):** plano da revisão de 03/12 (`docs/revisao/plano-coleta-africa.md`). Blocos "Antes da
     próxima coleta" e "Errado no ar" feitos em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia feitos em 09/12
-    e África do Sul e Camarões em 10/12 (registro de cada bloco no fim de `docs/coleta/pedidos-africa.md`); falta seguir
-    de cima para baixo (RD Congo, Angola, Sudão, Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+    e África do Sul, Camarões e RD Congo em 10/12 (registro de cada bloco no fim de `docs/coleta/pedidos-africa.md`);
+    falta seguir de cima para baixo (Angola, Sudão, Mali, Tanzânia; Gana já está feito). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
     edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -236,6 +236,9 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
   quando um clube aparece 3 vezes ou mais na mesma rodada, ela vai até o primeiro clube repetido e o resto fica sem
   rodada (`_solta_rodada_parada`, no fim do `ler()`); o ogol preenche quando tem. Com 2 vezes (jogo refeito) fica.
   Rodada do ogol que não fecha (mais jogos do que cabem) não vale (África do Sul 2005/06, no `importar.py` da rsa-1).
+- **Título de grupo** (`_GRUPO`): aceita o local entre parênteses ("Group B (stade de la Kenya, Lubumbashi)"; com ele o
+  título não volta à 1ª fase, é grupo da fase em vigor), "zone de développement Est" (grupo "Est") e "Regional group
+  Kinshasa" (o "Kinshasa Group" da RD Congo, trocado no `ler_rsssf.py` da cod-1).
 - **Clube excluído com os resultados anulados** (`ANULA_CLUBE`): fica no fim da classificação com 0 jogos, a fonte "fora
   da tabela publicada: resultados anulados" e o motivo na observação (`anulados()`, no `importar.py` das 13 ligas).
 - **Jogos de outra fonte** (D-61, Wikipédia fr só onde o artigo cita a fonte): em `EXTRAS` com `"fonte"`, `"base"` e

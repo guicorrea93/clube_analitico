@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 63, de 1964 a 2025/26; 21 sem jogos.
-- **Jogos:** 4451 (4291 com placar); **gols:** 9978; **gols com autor:** 630 (6%); **cartões:** 0.
-- **Clubes:** 126; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
-- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 602 linhas.
+- **Jogos:** 4450 (4290 com placar); **gols:** 9976; **gols com autor:** 628 (6%); **cartões:** 0.
+- **Clubes:** 126; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
+- **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 620 linhas.
 - **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
@@ -50,9 +50,9 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 19.
+- **Edições em que todas as tabelas fecham com os jogos:** 20.
 - **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 2002, 2003, 2004, 2011, 2013, 2015/16, 2017/18, 2023/24, 2024/25, 2025/26.
-- **Edições sem tabela para conferir** (34): 1964, 1965, 1969, 1970, 1971, 1972/73, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1999, 2001, 2005/06.
+- **Edições sem tabela para conferir** (33): 1964, 1965, 1969, 1970, 1971, 1972/73, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1999, 2001.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -65,7 +65,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 13 | 15% | 0% | 0% | 0% | 0% | 0% | 14% | 0.0 |
 | 1980s | 10 | 14 | 57% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1990s | 10 | 39 | 38% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 596 | 98% | 0% | 35% | 0% | 0% | 0% | 35% | 0.0 |
+| 2000s | 10 | 595 | 98% | 0% | 34% | 0% | 0% | 0% | 35% | 0.0 |
 | 2010s | 11 | 2078 | 99% | 0% | 99% | 0% | 0% | 0% | 2% | 0.0 |
 | 2020s | 6 | 1660 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -99,9 +99,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2002: 6 clubes
 - 2003: 10 clubes
 - 2004: 14 clubes
-- 2005: 20 clubes
-- 2005/06: 21 clubes
-- 2006/07: 20 clubes
+- 2005 a 2006/07: 20 clubes
 - 2007/08: 26 clubes
 - 2008/09: 29 clubes
 - 2010: 25 clubes
@@ -145,21 +143,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: mata-mata
 - 1995 a 1996: sem jogos (só o campeão)
 - 1997: mata-mata
-- 1998: fase final + mata-mata
+- 1998: mata-mata + fase final
 - 1999: jogos incompletos (parte da qualificação e o playoff final)
 - 2000: 3 grupos + fase final
 - 2001: jogos incompletos (a 1ª fase só com os resultados conhecidos)
 - 2002: fase final
 - 2003: pontos corridos
-- 2004 a 2005: pontos corridos + mata-mata + fase final
-- 2005/06: pontos corridos + mata-mata
-- 2006/07 a 2007/08: pontos corridos + mata-mata + fase final
+- 2004 a 2005: mata-mata + pontos corridos + fase final
+- 2005/06: mata-mata + 4 grupos + fase final
+- 2006/07: mata-mata + 5 grupos + fase final
+- 2007/08: mata-mata + 6 grupos + fase final
 - 2008/09: 6 grupos + jogos de classificação + fase final + mata-mata
-- 2010: 2 grupos + fase final
-- 2011: pontos corridos + fase final
+- 2010: 6 grupos + 2 grupos + fase final
+- 2011: 2 grupos + fase final
 - 2012 a 2013: pontos corridos
 - 2013/14 a 2014/15: 2 grupos + fase final
-- 2015/16 a 2017/18: pontos corridos + fase final
+- 2015/16 a 2017/18: 3 grupos + fase final
 - 2018/19 a 2021/22: pontos corridos
 - 2022/23: temporada não terminada
 - 2023/24: 2 grupos + grupos do título e do rebaixamento
@@ -175,33 +174,32 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984: Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1994: Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1997: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1998: Fase final (liga); Final (mata_mata, ida_volta)
+- 1998: Eliminatórias (mata_mata, ida_volta); Fase final (liga)
 - 2000: Primeira fase (grupos, 3 grupos); Fase final (liga)
 - 2001: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2003: Primeira fase (liga); Segunda fase (liga)
-- 2004: Segunda fase (liga); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
-- 2005: Segunda fase (liga); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
-- 2005/06: Primeira fase (liga); Eliminatórias (mata_mata, ida_volta)
-- 2006/07: Segunda fase (liga); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
-- 2007/08: Primeira fase (liga); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
-- 2008/09: Primeira fase (grupos, 6 grupos); Jogos de classificação (liga); Fase final (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2010: Primeira fase (grupos, 2 grupos); Fase final (liga)
-- 2011: Primeira fase (liga); Fase final (liga)
+- 2004: Eliminatórias (mata_mata, ida_volta); Segunda fase (liga); Fase final (liga)
+- 2005: Eliminatórias (mata_mata, ida_volta); Segunda fase (liga); Fase final (liga)
+- 2005/06: Eliminatórias (mata_mata, ida_volta); Primeira fase (grupos, 4 grupos); Fase final (liga)
+- 2006/07: Eliminatórias (mata_mata, ida_volta); Segunda fase (grupos, 5 grupos); Fase final (liga)
+- 2007/08: Eliminatórias (mata_mata, ida_volta); Segunda fase (grupos, 6 grupos); Fase final (liga)
+- 2008/09: Primeira fase (grupos, 6 grupos); Jogos de classificação (liga); Fase final (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2010: Primeira fase (grupos, 6 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
+- 2011: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2013/14: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2014/15: Primeira fase (grupos, 2 grupos); Fase final (liga)
-- 2015/16: Primeira fase (liga); Fase final (liga)
-- 2016/17: Primeira fase (liga); Fase final (liga)
-- 2017/18: Primeira fase (liga); Fase final (liga)
+- 2015/16: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 2016/17: Primeira fase (grupos, 3 grupos); Fase final (liga)
+- 2017/18: Primeira fase (grupos, 3 grupos); Fase final (liga)
 - 2023/24: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (grupos, 2 grupos); Fase final (liga)
 - 2024/25: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2025/26: Primeira fase (grupos, 2 grupos); Fase final (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 32 edições
+- RSSSF: 33 edições
 - lista de campeões da RSSSF: 19 edições
 - calculada com os jogos que a página traz: 11 edições
-- calculada: 1 edições
 
 **Observações das edições:**
 
@@ -286,7 +284,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1995 | AS Bantous | AS Vita Club |
 | 1996 | DC Motema Pembe | AS Bantous |
 | 1997 | AS Vita Club | DC Motema Pembe |
-| 1998 | DC Motema Pembe | TP Mazembe |
+| 1998 | DC Motema Pembe | AS Vita Club |
 | 1999 | DC Motema Pembe | AS Vita Club |
 | 2000 | TP Mazembe | SM Sanga Balende |
 | 2001 | TP Mazembe | FC Saint-Eloi Lupopo |
@@ -344,12 +342,13 @@ Registradas em `coleta/cod-1/explicacoes.py`; cada uma também aparece no relat�
 - **2020/21 · zaire2021:455:** tabela de 30/06/2021, antes de o CAS anular os três resultados dados contra o AS Vita Club (8/10/2021)
 - **2020/21 · zaire2021:507:** tabela publicada pela LINAFOOT em junho de 2022, que a RSSSF aponta como errada
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
 
 - **2013:** O TC Elima perdeu no tribunal os 13 jogos ("had all 13 matches awarded 0-3 losses against them"); um deles foi derrota dada aos dois (TP Molunge x TC Elima). As linhas do OC Muungano e do DC Virunga não fecham com os jogos contra o Elima (a página não diz o motivo).
 - **2020/21:** O CAS anulou em 8/10/2021 os três resultados dados contra o AS Vita Club (3-0 para os adversários): vale o placar de campo, e a classificação é a tabela final depois da decisão (o Vita campeão, invicto).
 - **1987:** A Wikipédia dá o TP Mazembe campeão; a RSSSF traz a final, DC Motema Pembe 1-0 e 4-0 TP Mazembe. Fica a RSSSF.
 - **1994:** A Wikipédia dá o DC Motema Pembe campeão; a RSSSF traz a final, AS Vita Club 1-2 e 4-2 SM Sanga Balende. Fica a RSSSF.
+- **1971:** Vice: FC Renaissance de Kananga (hoje Tshipepele), como a lista e a página da temporada da RSSSF (zaire71: "NB: Renaissance later renamed Tshipepele"). A Wikipédia fr (palmarès da Coupe du Congo) escreve "FC Renaissance (Kisangani)"; sem 3ª fonte, fica a RSSSF (COD1-007).
 
 ### Identidade dos clubes
 
@@ -390,7 +389,7 @@ ano_inicio da temporada.
 - 1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os jogos da fase nacional que a página traz (a final, o mini-grupo, às vezes as rodadas de qualificação). 1990: tabela sem gols. Fonte que resolveria: jornais de Kinshasa (Elima, Salongo) ou o arquivo da FECOFA/LINAFOOT.
 - 1998 a 2010: a fase nacional da LINAFOOT com parte dos jogos ("known results"); 1999 e 2001 marcados como jogos incompletos; nos outros anos as linhas que não fecham ficam no relatório.
 - Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.
-- Autores dos gols em poucos jogos; artilheiros e cartões, nenhum. O ogol só tem jogos de 2017/18 em diante.
+- Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de 2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da liga de Kinshasa.
 - Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; o FC e o OC Renaissance du Congo separados.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cod-1.md`):

@@ -37,3 +37,7 @@ EXPLICACOES: dict[str, list[str]] = {
 # divergências de campeão com a lista da Wikipédia (2ª fonte, NGA1-003): fica a RSSSF
 EXPLICACOES.setdefault('1987', []).append('A Wikipédia dá o TP Mazembe campeão; a RSSSF traz a final, DC Motema Pembe 1-0 e 4-0 TP Mazembe. Fica a RSSSF.')
 EXPLICACOES.setdefault('1994', []).append('A Wikipédia dá o DC Motema Pembe campeão; a RSSSF traz a final, AS Vita Club 1-2 e 4-2 SM Sanga Balende. Fica a RSSSF.')
+EXPLICACOES.setdefault("1971", []).append(
+    "Vice: FC Renaissance de Kananga (hoje Tshipepele), como a lista e a página da temporada da RSSSF (zaire71: \"NB: "
+    "Renaissance later renamed Tshipepele\"). A Wikipédia fr (palmarès da Coupe du Congo) escreve \"FC Renaissance "
+    "(Kisangani)\"; sem 3ª fonte, fica a RSSSF (COD1-007).")

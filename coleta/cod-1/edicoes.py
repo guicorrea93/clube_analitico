@@ -88,7 +88,8 @@ _TRECHO: dict[str, list[tuple[str, int, int | None]]] = {
     "1997": [("zaire97", 14, 25)], "1998": [("zaire98", 12, 121)], "1999": [("zaire99", 12, 35), ("zaire99", 48, 58)],
     "2000": [("zaire00", 110, 223)], "2001": [("zaire01", 12, 186)], "2002": [("zaire02", 12, 144)],
     "2003": [("zaire03", 12, 191)], "2004": [("zaire04", 12, 248)], "2005": [("zaire05", 45, 290)],
-    "2005/06": [("zaire06", 41, None)], "2006/07": [("zaire07", 58, None)], "2007/08": [("zaire08", 56, None)],
+    # 2005/06: até a tabela final do torneio (depois vêm o jogo da Uniffac e a liga de Kinshasa)
+    "2005/06": [("zaire06", 41, 311)], "2006/07": [("zaire07", 58, None)], "2007/08": [("zaire08", 56, None)],
     "2008/09": [("zaire09", 47, None)], "2010": [("zaire2010", 23, None)], "2011": [("zaire2011", 19, 263)],
     "2012": [("zaire2012", 21, 408)], "2013": [("zaire2013", 19, 266)], "2013/14": [("zaire2014", 21, 421)],
 }
@@ -153,16 +154,28 @@ _POR["2003"].fases = [(r"^Second Stage", "Fase final")] + _POR["2003"].fases
 # LINAFOOT (1998 em diante): fase preliminar em mata-mata, 1ª fase em grupos, 2ª fase e fase final (ou "Super 8",
 # "Championship Playoff"); os títulos mudam de ano para ano
 _FASES_LINAFOOT = [
-    (r"^(Final Stage|Final Phase|Second Group Phase|National Champions Playoff|Playoff Stage|Super ?(8|Eight|Ligue))",
+    (r"^((LINAFOOT )?Final Stage|Final Phase|Second Group Phase|National Champions Playoff|Playoff Stage|Super ?(8|Eight|Ligue)|"
+     r"LINAFOOT Final Tournament)",
      "Fase final"),
     (r"^(Second Stage|Second Phase|Phase Qualificative|Qualificative Phase)", "Segunda fase"),
     (r"^(Preliminary Round|First Stage \(preliminary|Phase Eliminatoire|First Stage \(Phase Eliminatoire)", "Eliminatórias"),
-    (r"^(First Group Phase|Intra-?Pools|Qualifying Phase|Qualifications)", ""),
+    (r"^(First (Group )?Phase|Intra-?Pools|Qualifying Phase|Qualifications)", ""),
     (r"^Semi-?finals?", "Semifinal"),
 ]
 for _x in EDICOES:
     if _x.ano_inicio >= 1998:
         _x.fases = _FASES_LINAFOOT + _x.fases
+# 2010: três fases (índice da página: "Qualifying Phase | Second Group Phase | Final Phase"): a 1ª em 6 grupos regionais
+# ("Kinshasa Group"...), a 2ª em grupos A e B e a fase final (COD1-004)
+# 2007/08: o jogo de classificação de Katanga (2/12) é da eliminatória; a "Qualifying Round (Second Stage)" (6 mini-grupos)
+# é a 2ª fase (o título começa com "Qualifying" e não era reconhecido)
+_POR["2007/08"].fases = [(r"^Qualifying Match Katanga", "Eliminatórias"),
+                         (r"^Qualifying Round \(Second Stage\)", "Segunda fase")] + _POR["2007/08"].fases
+# 1998: o torneio regional de classificação ("Final Regional Qualification Tournament") é a eliminatória, não a final
+# (COD1-002); o padrão "^Final" das fases pegava o título
+_POR["1998"].fases = [(r"^Final Regional Qualification", "Eliminatórias")] + _POR["1998"].fases
+_POR["2010"].fases = [(r"^Qualifying Phase", ""), (r"^Second Group Phase", "Segunda fase"),
+                      (r"^Final Phase", "Fase final")]
 
 # 2001: a 1ª fase ("Intra-Pools") só com os resultados conhecidos
 _POR["2001"].incompleta = "jogos incompletos (a 1ª fase só com os resultados conhecidos)"

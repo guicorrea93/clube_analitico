@@ -33,9 +33,10 @@ from ler_rsssf import campeoes, parcial  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
-NIVEL_FASE = {"": 0, "Eliminatórias": 1, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
+NIVEL_FASE = {"": 0, "Eliminatórias": -1, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
               "Desempate do 6º lugar": 0, "Desempate do 9º lugar": 0, "Fase final": 2, "Mata-mata final": 3,
               "Quartas de final": 4, "Semifinal": 5, "Jogos de classificação": 0, "Jogos de classificação": 0, "Jogos de classificação": 0, "Final": 6, "Desempate do título": 6}
+# (Eliminatórias -1: a fase preliminar vem antes da 1ª fase, e quem caiu nela fica abaixo de quem jogou a 1ª fase; COD1-003)
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 
@@ -421,7 +422,7 @@ def gravar(eds: list[dict]) -> None:
         if tops:
             for jog, ctxt, ng in tops:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or clube(re.sub(r"^(El|Al)[- ]", "", ctxt), e.ano_inicio)
-                                         or ctxt, ng, "Wikipédia (en)"])
+                                         or ctxt, ng, "Wikipédia fr (lista de artilheiros)"])
         elif gols_ed and autor_ed >= 0.95 * gols_ed:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:

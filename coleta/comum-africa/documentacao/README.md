@@ -13,10 +13,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4696 | 0 | 90 | 28 / 1 | não | fa64f1cd | 7 | [rsa-1](rsa-1.md) |
 | Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8905 | 73 | 0 | 82 | 13 / 8 | não | fa64f1cd | 4 | [nga-1](nga-1.md) |
 | Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 292 | 0 | 137 | 20 / 4 | não | c473fc96 | 1 | [gha-1](gha-1.md) |
-| Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 86 | 22 / 3 | não | fa64f1cd | 3 | [cmr-1](cmr-1.md) |
+| Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 86 | 22 / 3 | não | b062091f | 3 | [cmr-1](cmr-1.md) |
 | Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1282 | 0 | 82 | 21 / 1 | não | fa64f1cd | 3 | [tan-1](tan-1.md) |
 | Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 93 | 27 / 3 | sim | fa64f1cd | 9 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 630 | 0 | 126 | 19 / 10 | não | fa64f1cd | 7 | [cod-1](cod-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4450 | 628 | 0 | 126 | 20 / 10 | não | fa64f1cd | 7 | [cod-1](cod-1.md) |
 | Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | não | c473fc96 | 6 | [sdn-1](sdn-1.md) |
 | Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 440 | 0 | 52 | 19 / 2 | não | fa64f1cd | 3 | [mli-1](mli-1.md) |
 
@@ -80,7 +80,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cod-1:** 1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os jogos da fase nacional que a página traz (a final, o mini-grupo, às vezes as rodadas de qualificação). 1990: tabela sem gols. Fonte que resolveria: jornais de Kinshasa (Elima, Salongo) ou o arquivo da FECOFA/LINAFOOT.
 - **cod-1:** 1998 a 2010: a fase nacional da LINAFOOT com parte dos jogos ("known results"); 1999 e 2001 marcados como jogos incompletos; nos outros anos as linhas que não fecham ficam no relatório.
 - **cod-1:** Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.
-- **cod-1:** Autores dos gols em poucos jogos; artilheiros e cartões, nenhum. O ogol só tem jogos de 2017/18 em diante.
+- **cod-1:** Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de 2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da liga de Kinshasa.
 - **cod-1:** Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; o FC e o OC Renaissance du Congo separados.
 - **sdn-1:** 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py).
 - **sdn-1:** 1962 a 1998 (a era do "Shield", o playoff dos campeões provinciais, e os primeiros anos da liga): só o campeão e o vice da RSSSF, mais os primeiros colocados de 1992 a 1994 e de 1998; 2001 só com a tabela; 2002 e 2003 com jogos incompletos. Fonte que resolveria: jornais de Cartum (Al-Ayam, Al-Sahafa) ou o arquivo da federação.

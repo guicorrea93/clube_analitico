@@ -4,7 +4,7 @@ AC Capaco,Kivu do Norte,Beni,COD,rsssf:AC Capaco:2008-2016|rsssf:AC Capaco (Beni
 AC Dibumba,Kasai,Tshikapa,COD,rsssf:AC Dibumba:2016-2017|rsssf:AC Dibumba (Tshikapa):2016-2017
 AC Dynamique,Maniema,Kindu,COD,rsssf:AC Dynamique:2007|rsssf:AC Dynamique (Kindu):2007|rsssf:Dynamique:2003
 AC Kuya Sport,Kinshasa,Kinshasa,COD,ogol:Kuya Sport:2021-2023|rsssf:AC Kuya Sport:2021-2024|rsssf:AC Kuya Sport (Kinshasa):2021-2024
-AC Mbilingos,Maniema,Kindu,COD,rsssf:AC Mbilingos:2005|rsssf:Mbilingos:2005
+AC Mbilingos,Maniema,Kindu,COD,rsssf:AC Mbilingos:2005|rsssf:AC Mbilingos (Kindu):2005|rsssf:Mbilingos:2005
 AC Nkoy Bilombe,Maniema,Kindu,COD,rsssf:AC Nkoy:2008|rsssf:AC Nkoy (Kindu):2012|rsssf:AC Nkoy Bilombe:2015-2016|rsssf:AC Nkoy Bilombe (Kindu):2015-2016|rsssf:FC Nkoy:2012
 AC Rangers,Kinshasa,Kinshasa,COD,ogol:AC Rangers:2017-2025|rsssf:AC Rangers:2017-2025|rsssf:Académic Club Rangers (Kinshasa):2017-2025
 AC Sodigraf,Kinshasa,Kinshasa,COD,rsssf:AC Sodigraf:1994
@@ -58,7 +58,7 @@ Canon Buromeca,Kinshasa,Kinshasa,COD,rsssf:AS Canon Buromeca:2008|rsssf:Canon Bu
 Cercle Sportif de Kolwezi,Lualaba,Kolwezi,COD,rsssf:Cercle Sportif (Kolwezi):1966
 Céleste FC,Equateur,Mbandaka,COD,ogol:Céleste FC:2022-2025|rsssf:Céleste FC:2022-2025|rsssf:Céleste FC (Mbandaka):2022-2025
 DC Motema Pembe,Kinshasa,Kinshasa,COD,ogol:CS Imana:1964|ogol:DCMP:2017-2025|rsssf:CS Imana:1969-1974|rsssf:CS Imana (Léopoldville):1964|rsssf:DC Motema Pemba (Kinshasa):1997|rsssf:DC Motema Pembe:1988-2025|rsssf:DC Motema Pembe (Kinshasa):1998-2025|rsssf:DCMP:2000-2008|rsssf:Daring Club:2000
-DC Virunga,Kivu do Norte,Goma,COD,rsssf:DC Virunga:2005-2017|rsssf:DC Virunga (Goma):2006-2017|rsssf:Virunga:2006-2007
+DC Virunga,Kivu do Norte,Goma,COD,rsssf:DC Virunga:2005-2017|rsssf:DC Virunga (Goma):2005-2017|rsssf:Virunga:2006-2007
 Diables Rouges de Mbanza-Ngungu,Kongo Central,Mbanza-Ngungu,COD,rsssf:Diables Rouges (Thysville):1966-1968
 Diables Rouges de Mbuji-Mayi,Kasai Oriental,Mbuji-Mayi,COD,rsssf:Diables Rouges (Mbuji-Mayi):1967
 Ecofoot Katumbi,Alto Katanga,Lubumbashi,COD,rsssf:Ecofoot Katumbi:2017|rsssf:Ecofoot Katumbi (Lubumbashi):2017
@@ -78,7 +78,7 @@ FC Nord Sport,Kongo Central,Matadi,COD,rsssf:FC Nord Sport:2015-2017|rsssf:FC No
 FC Océan Pacifique,Kasai Oriental,Mbuji-Mayi,COD,rsssf:FC Océan Pacifique:2015-2017|rsssf:FC Océan Pacifique (Mbuji-Mayi):2015-2017
 FC Paulino,Kinshasa,Kinshasa,COD,rsssf:FC Paulino (Kinshasa):1998
 FC Renaissance du Congo,Kinshasa,Kinshasa,COD,ogol:FC Renaissance:2018-2025|rsssf:FC Renaissance:2016-2025|rsssf:FC Renaissance du Congo (Kinshasa):2016-2025
-FC Saint-Eloi Lupopo,Alto Katanga,Lubumbashi,COD,ogol:FC Lupopo:1964-2025|rsssf:FC Lupopo:2001|rsssf:FC Lupopo (Elisabethville):1964|rsssf:FC Lupopo (Kikwit):2011|rsssf:FC Lupopo (Lubumbashi):2001|rsssf:FC Lupopo Lubumbashi:1984|rsssf:FC Saint Eloi Lupopo:2003|rsssf:FC Saint Eloi-Lupopo:2002|rsssf:FC Saint-Eloi:1970|rsssf:FC Saint-Eloi Lupopo:2003-2025|rsssf:FC Saint-Eloi Lupopo (Kikwit):2011|rsssf:FC Saint-Eloi Lupopo (Lubumbashi):2004-2025|rsssf:FC St Eloi Lupopo:2007-2010|rsssf:FC St Eloi Lupopo (Lubumbashi):2006|rsssf:FC St-Eloi Lupopo:2008|rsssf:FC St-Eloi Lupopo (Lubumbashi):1968|rsssf:FC St.-Eloi Lupopo:1968|rsssf:FC St.-Eloi-Lupopo:2005|rsssf:Lupopo:2000-2007|rsssf:Saint Eloi Lupopo:2005|rsssf:St Eloi Lupopo:2003-2008|rsssf:St-Eloi Lupopo:2008|rsssf:St. Eloi:1999|rsssf:St.-Eloi Lupopo:1968|rsssf:St.-Eloi-Lupopo:2005
+FC Saint-Eloi Lupopo,Alto Katanga,Lubumbashi,COD,ogol:FC Lupopo:1964-2025|rsssf:FC Lupopo:2001|rsssf:FC Lupopo (Elisabethville):1964|rsssf:FC Lupopo (Kikwit):2011|rsssf:FC Lupopo (Lubumbashi):2001|rsssf:FC Lupopo Lubumbashi:1984|rsssf:FC Saint Eloi Lupopo:2003|rsssf:FC Saint Eloi Lupopo (Lubumbashi):2005|rsssf:FC Saint Eloi-Lupopo:2002|rsssf:FC Saint-Eloi:1970|rsssf:FC Saint-Eloi Lupopo:2003-2025|rsssf:FC Saint-Eloi Lupopo (Kikwit):2011|rsssf:FC Saint-Eloi Lupopo (Lubumbashi):2004-2025|rsssf:FC St Eloi Lupopo:2007-2010|rsssf:FC St Eloi Lupopo (Lubumbashi):2006|rsssf:FC St-Eloi Lupopo:2008|rsssf:FC St-Eloi Lupopo (Lubumbashi):1968|rsssf:FC St.-Eloi Lupopo:1968|rsssf:FC St.-Eloi-Lupopo:2005|rsssf:Lupopo:2000-2007|rsssf:Saint Eloi Lupopo:2005|rsssf:Saint Eloi Lupopo (Lubumbashi):2005|rsssf:St Eloi Lupopo:2003-2008|rsssf:St-Eloi Lupopo:2008|rsssf:St. Eloi:1999|rsssf:St.-Eloi Lupopo:1968|rsssf:St.-Eloi-Lupopo:2005
 FC Scibe Zaïre,Kinshasa,Kinshasa,COD,
 FC Tanganyika,Tanganyika,Kalemie,COD,ogol:FC Tanganyika:2025|rsssf:FC Tanganyika:2024-2025|rsssf:FC Tanganyika (Kalemie):2024-2025
 FC Tshisekedi Kasalu,Kasai Oriental,Mbuji-Mayi,COD,ogol:FC Tshikas:2025|rsssf:FC Tshikas:2025|rsssf:FC Tshisekedi Kasalu (Mbuji-Mayi):2025
@@ -103,7 +103,7 @@ Racing Club Kinshasa,Kinshasa,Kinshasa,COD,ogol:Racing Kinshasa:2019-2021|rsssf:
 Racing Club de Kinshasa (2000),Kinshasa,Kinshasa,COD,rsssf:Raci:2000
 Rojolu SC,Kinshasa,Kinshasa,COD,rsssf:Rojolu SC:2013-2016|rsssf:Rojolu SC (Kinshasa):2013-2016
 SC Cilu,Kongo Central,Lukala,COD,rsssf:CS Cilu:2002|rsssf:CS Cilu (Lukala):2002|rsssf:Cilu:2002-2007|rsssf:SC Cilu:2003-2007|rsssf:SC Cilu (Lukala):2004-2006
-SC Inter,Kinshasa,Kinshasa,COD,rsssf:SC Inter:2005
+SC Inter,Kinshasa,Kinshasa,COD,rsssf:SC Inter:2005|rsssf:SC Inter (Kinshasa):2005
 SC Utexafrica,Kinshasa,Kinshasa,COD,rsssf:SC Utexafrica (Kinshasa):2000|rsssf:Utexafrica:2000
 SCOM Mikishi,Alto Katanga,Lubumbashi,COD,
 SM Sanga Balende,Kasai Oriental,Mbuji-Mayi,COD,ogol:Sanga Balende:2017-2025|rsssf:S. Balende:2003-2004|rsssf:SM Sanga Balende:1974-2025|rsssf:SM Sanga Balende (Mbuji-Mayi):1998-2025|rsssf:Sanga Balende:1998-2008|rsssf:Sanga Balende (Mbuji-Mayi):1997|rsssf:Sanga Balende Mbuyi-Mayi:1984
@@ -122,6 +122,6 @@ US Bankin,Kinshasa,Kinshasa,COD,rsssf:Bankin:2003|rsssf:US Bankin:2003
 US Bilombe,Kinshasa,Kinshasa,COD,
 US Panda B52,Alto Katanga,Likasi,COD,ogol:Panda B5:2021-2025|rsssf:US Panda (Jadotville):1966|rsssf:US Panda (Likasi):1968|rsssf:US Panda B52:2021-2025|rsssf:US Panda B52 (Likasi):2021-2025
 US Socozaki,Kivu do Norte,Butembo,COD,rsssf:US Socozaki:2015|rsssf:US Socozaki (Butembo):2015
-US Tshinkunku,Kasai Central,Kananga,COD,ogol:US Tshinkunku:2021-2025|rsssf:FC Tshinkunku:2005|rsssf:Tshinkunku:2000-2007|rsssf:US Tshinkunku:2005-2025|rsssf:US Tshinkunku (Kananga):2000-2025|rsssf:Union:1966-1967|rsssf:Union (Luluabourg):1967-1968|rsssf:Union Saint-Gilloise:1966|rsssf:Union St-Gilloise (Luluabourg):1966
+US Tshinkunku,Kasai Central,Kananga,COD,ogol:US Tshinkunku:2021-2025|rsssf:FC Tshinkunku:2005|rsssf:FC Tshinkunku (Kananga):2005|rsssf:Tshinkunku:2000-2007|rsssf:US Tshinkunku:2005-2025|rsssf:US Tshinkunku (Kananga):2000-2025|rsssf:Union:1966-1967|rsssf:Union (Luluabourg):1967-1968|rsssf:Union Saint-Gilloise:1966|rsssf:Union St-Gilloise (Luluabourg):1966
 Union Sud-Kasaïenne,Kasai Oriental,Mbuji-Mayi,COD,rsssf:US Mbuyi Mayi:1970|rsssf:Union Sud-Kasai (Mbuji-Mayi):1966|rsssf:Union Sud-Kasaïenne (Mbuji-Mayi):1968
 Zaire Bank Kananga,Kasai Central,Kananga,COD,rsssf:Zaire Bank Kananga:1984

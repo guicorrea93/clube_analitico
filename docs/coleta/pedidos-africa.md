@@ -807,3 +807,45 @@ Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/pl
 - `revisao/tela/datas_repetidas.py`: 65 edições, as mesmas.
 
 **Próximo:** RD Congo (COD1-003, 004, 001, 002, 007, 009), depois Angola, Sudão, Mali e Tanzânia.
+
+## Correções da revisão de 03/12 — RD Congo — 10/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar `cod-1`. Teste de carga das 13 ligas juntas numa cópia do banco: todas "-> OK". As
+outras 12 ligas não mudaram com a regra nova de grupo (conferido jogo a jogo).
+
+**Ids corrigidos:**
+- COD1-003 (2005/06):
+  - Os grupos A, B, C e 4 separados. O título "Group B (stade de la Kenya, Lubumbashi)" era longo demais para o padrão
+    de grupo; agora o padrão comum aceita o local entre parênteses.
+  - O "LINAFOOT Final Tournament 2006" é a "Fase final".
+  - O trecho acaba antes do jogo da Uniffac e da liga de Kinshasa: o SC Cilu x AS Dragons saiu.
+  - Todos os jogos em 2006 (de 08/01 a 19/09), e SC Cilu x DC Motema Pembe em 26/03 e 05/04.
+  - A preliminar agora vem antes da 1ª fase: nível -1 das "Eliminatórias". Quem caiu nela fica abaixo de quem jogou a
+    1ª fase, e a 1ª fase vai por posição no grupo e pontos. Isso também corrige a ordem em 2004, 2005 e 2006/07.
+  - Os grupos também apareceram em 2006/07 (5 grupos) e 2008/09 (2ª fase em grupos A e B).
+- COD1-004 (2010): Primeira fase em 6 grupos regionais (Kinshasa, Matadi, Mbuji-Mayi, Lubumbashi, Goma, Kisangani),
+  Segunda fase em grupos A e B e Fase final. O trecho deixava os jogos da fase final no grupo B. Divergências com as
+  tabelas: 2 -> 0.
+- COD1-001 (2015/16 a 2017/18): grupos "Est", "Ouest" e "Centre-Sud" da "zone de développement" (antes "DE").
+- COD1-002 (1998): o "Final Regional Qualification Tournament" é "Eliminatórias", antes da fase final (não "Final").
+- 2007/08 (achado nas varreduras): o jogo de classificação de Katanga (02/12/2007) vai nas Eliminatórias, e a
+  "Qualifying Round (Second Stage)" vira a Segunda fase, com 6 grupos (antes, misturada nas Eliminatórias).
+- COD1-007 (1971): sem mudança. A página da temporada da RSSSF diz "Renaissance later renamed Tshipepele" (Kananga);
+  só a Wikipédia fr da copa diz Kisangani. A explicação está no relatório.
+- COD1-009 (artilheiros): entram 2003, 2006/07, 2007/08, 2013 e 2015/16, da lista da Wikipédia fr onde ela se confirma
+  (a RSSSF dá o mesmo, ou a linha cita fonte).
+  - O 2000 da fr (Bazilepo, Kin City, 19) é o artilheiro da liga de Kinshasa na página da RSSSF, não o do campeonato
+    nacional: fica de fora.
+  - 2004 e 2005: a RSSSF dá outro artilheiro.
+  - As outras temporadas da fr não citam fonte.
+
+**Varreduras** (cópia do banco com as 13 ligas):
+- `revisao/tela/varredura.py`: 733 -> 727. Saíram o "Final com jogos demais" e o "classificação x fase final" de 1998;
+  "fase fora de ordem" da RD Congo 6 -> 2.
+- `revisao/tela/datas_repetidas.py`: 65 edições, as mesmas.
+- `revisao/AFC/datas_antes_r1.py`: nenhum caso (a RD Congo 2005/06 saiu).
+- `revisao/AFA/datas_fora.py`: as mesmas 4 temporadas.
+
+**Próximo:** Angola (ANG1-007, 003 a 006, 008, 009), depois Sudão, Mali e Tanzânia.

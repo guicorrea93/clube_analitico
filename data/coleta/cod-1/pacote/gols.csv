@@ -22,67 +22,67 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0046,AS Vita Club,Belingo,78,,normal,RSSSF
 2003-0046,AS Vita Club,Mayanga,85,,normal,RSSSF
 2003-0046,OC Bukavu Dawa,Mastaki,48,,normal,RSSSF
-2004-0001,DC Motema Pembe,Monzua,5,,normal,RSSSF
-2004-0001,DC Motema Pembe,Ilongo Sadham,35,,penalti,RSSSF
-2004-0001,TP Mazembe,Mputu Mabi Trésor,15,,normal,RSSSF
-2004-0003,TP Mazembe,M’Vete,2,,normal,RSSSF
-2004-0003,TP Mazembe,M’Vete,12,,normal,RSSSF
-2004-0003,TP Mazembe,M’Vete,51,,normal,RSSSF
-2004-0003,TP Mazembe,M’Vete,60,,normal,RSSSF
-2004-0003,TP Mazembe,Trésor Salakiaku,37,,normal,RSSSF
-2004-0003,TP Mazembe,Dieudo Kalulika,70,,normal,RSSSF
-2004-0003,TP Mazembe,Dieudo Kalulika,85,,normal,RSSSF
-2004-0004,OC Bukavu Dawa,Kayumba,13,,normal,RSSSF
-2004-0004,DC Motema Pembe,Mbala Biscotte,7,,normal,RSSSF
-2004-0004,DC Motema Pembe,Bokesse,51,,normal,RSSSF
-2004-0004,DC Motema Pembe,Bokesse,56,,normal,RSSSF
-2004-0005,TP Mazembe,M’Vete,37,,normal,RSSSF
-2004-0005,TP Mazembe,Jean-Jacques Yemweni Ngidi,81,,normal,RSSSF
-2004-0005,TP Mazembe,Kasusula,90,,normal,RSSSF
-2004-0006,DC Motema Pembe,Tamundele,47,,normal,RSSSF
-2004-0006,DC Motema Pembe,Gladys Bokese,78,,normal,RSSSF
-2004-0006,TS Malekesa,Bakongolia,60,,normal,RSSSF
-2004-0006,TS Malekesa,Bokota,83,,normal,RSSSF
-2004-0010,TS Malekesa,Baonga,49,,penalti,RSSSF
-2004-0010,DC Motema Pembe,Mbala Biscotte,24,,normal,RSSSF
-2004-0010,DC Motema Pembe,Mbala Biscotte,37,,normal,RSSSF
-2004-0010,DC Motema Pembe,Mbala Biscotte,41,,penalti,RSSSF
-2004-0011,OC Bukavu Dawa,Nyandwi,23,,normal,RSSSF
-2004-0011,OC Bukavu Dawa,Kasongo,51,,normal,RSSSF
-2004-0011,OC Bukavu Dawa,Mutarambika,90,,normal,RSSSF
-2004-0011,TS Malekesa,Ngesse,82,,normal,RSSSF
-2004-0012,TP Mazembe,M’Vete,17,,normal,RSSSF
-2004-0012,TP Mazembe,M’Vete,25,,normal,RSSSF
-2004-0012,TP Mazembe,Mputu Mabi Trésor,42,,normal,RSSSF
-2004-0012,DC Motema Pembe,Mbala Biscotte,21,,penalti,RSSSF
-2004-0015,SC Cilu,Seke Sassa,,,normal,RSSSF
-2004-0015,AS Vita Club,Blaise Lelo,,,normal,RSSSF
-2004-0017,AS Vita Club,Alain Kaluyitukadioko,16,,normal,RSSSF
-2004-0017,AS Vita Club,Junior Eale,81,,normal,RSSSF
-2004-0019,AS Vita Club,Nsumbu,,,normal,RSSSF
-2004-0019,SC Cilu,Lusadisu,25,,normal,RSSSF
-2004-0025,SC Cilu,Lusadisu,8,,normal,RSSSF
-2004-0025,SC Cilu,Zamena,18,,normal,RSSSF
-2004-0025,SC Cilu,Etoko,76,,normal,RSSSF
-2004-0025,AS Vutuka,Kazadi,90,,normal,RSSSF
-2004-0026,AS Vita Club,Nsumbu,12,,normal,RSSSF
-2004-0026,AS Vita Club,Milambo,14,,normal,RSSSF
-2004-0026,AS Vita Club,Matumona Rum,32,,normal,RSSSF
-2004-0026,AS Vita Club,Eale,84,,normal,RSSSF
-2004-0026,CS Imana de Matadi,Bongo,72,,normal,RSSSF
-2004-0027,DC Motema Pembe,Bukasa,16,,normal,RSSSF
-2004-0027,DC Motema Pembe,Bokase,30,,normal,RSSSF
-2004-0027,DC Motema Pembe,Bokase,58,,normal,RSSSF
-2004-0027,DC Motema Pembe,Monzua,36,,normal,RSSSF
-2004-0027,DC Motema Pembe,Monzua,42,,normal,RSSSF
-2004-0027,DC Motema Pembe,Loweya,68,,normal,RSSSF
-2004-0027,DC Motema Pembe,Lodi,87,,normal,RSSSF
-2004-0028,AS Vita Club,Milambo,34,,normal,RSSSF
-2004-0029,DC Motema Pembe,Bokese,42,,normal,RSSSF
-2004-0029,DC Motema Pembe,Muziele,83,,normal,RSSSF
-2004-0029,SC Cilu,Nseke Sassa,85,,normal,RSSSF
-2004-0038,TP Mazembe,Kaso,,,normal,RSSSF
-2004-0038,TP Mazembe,Mvete,,,normal,RSSSF
+2004-0001,SC Cilu,Lusadisu,8,,normal,RSSSF
+2004-0001,SC Cilu,Zamena,18,,normal,RSSSF
+2004-0001,SC Cilu,Etoko,76,,normal,RSSSF
+2004-0001,AS Vutuka,Kazadi,90,,normal,RSSSF
+2004-0002,AS Vita Club,Nsumbu,12,,normal,RSSSF
+2004-0002,AS Vita Club,Milambo,14,,normal,RSSSF
+2004-0002,AS Vita Club,Matumona Rum,32,,normal,RSSSF
+2004-0002,AS Vita Club,Eale,84,,normal,RSSSF
+2004-0002,CS Imana de Matadi,Bongo,72,,normal,RSSSF
+2004-0003,DC Motema Pembe,Bukasa,16,,normal,RSSSF
+2004-0003,DC Motema Pembe,Bokase,30,,normal,RSSSF
+2004-0003,DC Motema Pembe,Bokase,58,,normal,RSSSF
+2004-0003,DC Motema Pembe,Monzua,36,,normal,RSSSF
+2004-0003,DC Motema Pembe,Monzua,42,,normal,RSSSF
+2004-0003,DC Motema Pembe,Loweya,68,,normal,RSSSF
+2004-0003,DC Motema Pembe,Lodi,87,,normal,RSSSF
+2004-0004,AS Vita Club,Milambo,34,,normal,RSSSF
+2004-0005,DC Motema Pembe,Bokese,42,,normal,RSSSF
+2004-0005,DC Motema Pembe,Muziele,83,,normal,RSSSF
+2004-0005,SC Cilu,Nseke Sassa,85,,normal,RSSSF
+2004-0014,TP Mazembe,Kaso,,,normal,RSSSF
+2004-0014,TP Mazembe,Mvete,,,normal,RSSSF
+2004-0016,DC Motema Pembe,Monzua,5,,normal,RSSSF
+2004-0016,DC Motema Pembe,Ilongo Sadham,35,,penalti,RSSSF
+2004-0016,TP Mazembe,Mputu Mabi Trésor,15,,normal,RSSSF
+2004-0018,TP Mazembe,M’Vete,2,,normal,RSSSF
+2004-0018,TP Mazembe,M’Vete,12,,normal,RSSSF
+2004-0018,TP Mazembe,M’Vete,51,,normal,RSSSF
+2004-0018,TP Mazembe,M’Vete,60,,normal,RSSSF
+2004-0018,TP Mazembe,Trésor Salakiaku,37,,normal,RSSSF
+2004-0018,TP Mazembe,Dieudo Kalulika,70,,normal,RSSSF
+2004-0018,TP Mazembe,Dieudo Kalulika,85,,normal,RSSSF
+2004-0019,OC Bukavu Dawa,Kayumba,13,,normal,RSSSF
+2004-0019,DC Motema Pembe,Mbala Biscotte,7,,normal,RSSSF
+2004-0019,DC Motema Pembe,Bokesse,51,,normal,RSSSF
+2004-0019,DC Motema Pembe,Bokesse,56,,normal,RSSSF
+2004-0020,TP Mazembe,M’Vete,37,,normal,RSSSF
+2004-0020,TP Mazembe,Jean-Jacques Yemweni Ngidi,81,,normal,RSSSF
+2004-0020,TP Mazembe,Kasusula,90,,normal,RSSSF
+2004-0021,DC Motema Pembe,Tamundele,47,,normal,RSSSF
+2004-0021,DC Motema Pembe,Gladys Bokese,78,,normal,RSSSF
+2004-0021,TS Malekesa,Bakongolia,60,,normal,RSSSF
+2004-0021,TS Malekesa,Bokota,83,,normal,RSSSF
+2004-0025,TS Malekesa,Baonga,49,,penalti,RSSSF
+2004-0025,DC Motema Pembe,Mbala Biscotte,24,,normal,RSSSF
+2004-0025,DC Motema Pembe,Mbala Biscotte,37,,normal,RSSSF
+2004-0025,DC Motema Pembe,Mbala Biscotte,41,,penalti,RSSSF
+2004-0026,OC Bukavu Dawa,Nyandwi,23,,normal,RSSSF
+2004-0026,OC Bukavu Dawa,Kasongo,51,,normal,RSSSF
+2004-0026,OC Bukavu Dawa,Mutarambika,90,,normal,RSSSF
+2004-0026,TS Malekesa,Ngesse,82,,normal,RSSSF
+2004-0027,TP Mazembe,M’Vete,17,,normal,RSSSF
+2004-0027,TP Mazembe,M’Vete,25,,normal,RSSSF
+2004-0027,TP Mazembe,Mputu Mabi Trésor,42,,normal,RSSSF
+2004-0027,DC Motema Pembe,Mbala Biscotte,21,,penalti,RSSSF
+2004-0030,SC Cilu,Seke Sassa,,,normal,RSSSF
+2004-0030,AS Vita Club,Blaise Lelo,,,normal,RSSSF
+2004-0032,AS Vita Club,Alain Kaluyitukadioko,16,,normal,RSSSF
+2004-0032,AS Vita Club,Junior Eale,81,,normal,RSSSF
+2004-0034,AS Vita Club,Nsumbu,,,normal,RSSSF
+2004-0034,SC Cilu,Lusadisu,25,,normal,RSSSF
 2004-0040,DC Motema Pembe,Mungongo,19,,normal,RSSSF
 2004-0041,AS Vita Club,Alain Kaluyitukadioko,35,,normal,RSSSF
 2004-0041,TP Mazembe,Jean-Jacques Yemweni Ngidi,74,,normal,RSSSF
@@ -116,40 +116,40 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0050,DC Motema Pembe,Mbala Mbuta Biscotte,45,,normal,RSSSF
 2004-0050,TP Mazembe,Kasongo,85,,normal,RSSSF
 2004-0051,FC Saint-Eloi Lupopo,Lukengeke,26,,normal,RSSSF
-2005-0001,AS Vita Club,Batshi 'Anelka',26,,normal,RSSSF
-2005-0001,AS Vita Club,Matomona Rum,90,,normal,RSSSF
-2005-0003,AS Vita Club,Kalobo,52,,normal,RSSSF
-2005-0003,AS Vita Club,Niemba 'Bebeto',88,,normal,RSSSF
-2005-0004,AS Vita Club,Batshi,3,,normal,RSSSF
-2005-0004,AS Vita Club,Batshi,15,,normal,RSSSF
-2005-0004,AS Vita Club,Matomona Rum,30,,normal,RSSSF
-2005-0004,AS Vita Club,Chikwa,64,,normal,RSSSF
-2005-0004,Canon Buromeca,Fula,80,,normal,RSSSF
-2005-0005,Canon Buromeca,Mukula,16,,normal,RSSSF
-2005-0005,Canon Buromeca,Mukula,88,,normal,RSSSF
-2005-0005,Canon Buromeca,Konde,59,,normal,RSSSF
-2005-0005,DC Virunga,Bienvenu Baana (aka Pama,37,,normal,RSSSF
-2005-0005,DC Virunga,Bienvenu Baana (aka Pama,62,,normal,RSSSF
-2005-0005,DC Virunga,Bienvenu Baana (aka Pama,77,,penalti,RSSSF
-2005-0005,DC Virunga,Kasereka,73,,normal,RSSSF
-2005-0006,AS Vita Club,Batshi,2,,normal,RSSSF
-2005-0006,AS Vita Club,Batshi,30,,normal,RSSSF
-2005-0006,AS Vita Club,Batshi,80,,normal,RSSSF
-2005-0006,AS Vita Club,Matomona Rum,11,,normal,RSSSF
-2005-0007,TP Mazembe,Ilunga Mukadi,14,,normal,RSSSF
-2005-0007,TP Mazembe,Tabu Patrick,20,,normal,RSSSF
-2005-0007,TP Mazembe,Mbokani,52,,normal,RSSSF
-2005-0007,SC Cilu,Blaise Kiaku,19,,normal,RSSSF
-2005-0008,TP Mazembe,Trésor Mputu Mabi,,,normal,RSSSF
-2005-0008,TP Mazembe,Trésor Mputu Mabi,,,normal,RSSSF
-2005-0008,TP Mazembe,Monzua Botukayiyo 'Nzombo',,,normal,RSSSF
-2005-0011,DC Motema Pembe,Selenge,22,,normal,RSSSF
-2005-0011,US Tshinkunku,Kadima,67,,normal,RSSSF
-2005-0013,SC Cilu,Mayome,35,,normal,RSSSF
-2005-0014,IC Onatra,Kadima,18,,normal,RSSSF
-2005-0014,IC Onatra,Kadima,70,,normal,RSSSF
-2005-0014,Canon Buromeca,Boene,30,,normal,RSSSF
-2005-0015,TS Malekesa,Bakongolia,34,,normal,RSSSF
+2005-0001,SC Cilu,Mayome,35,,normal,RSSSF
+2005-0002,IC Onatra,Kadima,18,,normal,RSSSF
+2005-0002,IC Onatra,Kadima,70,,normal,RSSSF
+2005-0002,Canon Buromeca,Boene,30,,normal,RSSSF
+2005-0003,TS Malekesa,Bakongolia,34,,normal,RSSSF
+2005-0015,AS Vita Club,Batshi 'Anelka',26,,normal,RSSSF
+2005-0015,AS Vita Club,Matomona Rum,90,,normal,RSSSF
+2005-0017,AS Vita Club,Kalobo,52,,normal,RSSSF
+2005-0017,AS Vita Club,Niemba 'Bebeto',88,,normal,RSSSF
+2005-0018,AS Vita Club,Batshi,3,,normal,RSSSF
+2005-0018,AS Vita Club,Batshi,15,,normal,RSSSF
+2005-0018,AS Vita Club,Matomona Rum,30,,normal,RSSSF
+2005-0018,AS Vita Club,Chikwa,64,,normal,RSSSF
+2005-0018,Canon Buromeca,Fula,80,,normal,RSSSF
+2005-0019,Canon Buromeca,Mukula,16,,normal,RSSSF
+2005-0019,Canon Buromeca,Mukula,88,,normal,RSSSF
+2005-0019,Canon Buromeca,Konde,59,,normal,RSSSF
+2005-0019,DC Virunga,Bienvenu Baana (aka Pama,37,,normal,RSSSF
+2005-0019,DC Virunga,Bienvenu Baana (aka Pama,62,,normal,RSSSF
+2005-0019,DC Virunga,Bienvenu Baana (aka Pama,77,,penalti,RSSSF
+2005-0019,DC Virunga,Kasereka,73,,normal,RSSSF
+2005-0020,AS Vita Club,Batshi,2,,normal,RSSSF
+2005-0020,AS Vita Club,Batshi,30,,normal,RSSSF
+2005-0020,AS Vita Club,Batshi,80,,normal,RSSSF
+2005-0020,AS Vita Club,Matomona Rum,11,,normal,RSSSF
+2005-0021,TP Mazembe,Ilunga Mukadi,14,,normal,RSSSF
+2005-0021,TP Mazembe,Tabu Patrick,20,,normal,RSSSF
+2005-0021,TP Mazembe,Mbokani,52,,normal,RSSSF
+2005-0021,SC Cilu,Blaise Kiaku,19,,normal,RSSSF
+2005-0022,TP Mazembe,Trésor Mputu Mabi,,,normal,RSSSF
+2005-0022,TP Mazembe,Trésor Mputu Mabi,,,normal,RSSSF
+2005-0022,TP Mazembe,Monzua Botukayiyo 'Nzombo',,,normal,RSSSF
+2005-0025,DC Motema Pembe,Selenge,22,,normal,RSSSF
+2005-0025,US Tshinkunku,Kadima,67,,normal,RSSSF
 2005-0027,DC Motema Pembe,Jean-Jacques Yemwenyi Ngidi,15,,normal,RSSSF
 2005-0027,DC Motema Pembe,Jean-Jacques Yemwenyi Ngidi,31,,normal,RSSSF
 2005-0027,AS Vita Club,Batshi Anelka,8,,normal,RSSSF
@@ -193,115 +193,113 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0049,DC Virunga,Tambwe Diouf,40,,normal,RSSSF
 2005-0051,FC Saint-Eloi Lupopo,Eale Lutula,19,,normal,RSSSF
 2005-0054,DC Motema Pembe,Gladys Bokese,26,,normal,RSSSF
-2005-06-0001,AS Vita Club,Alain Kaluyitukadioko,8,,normal,RSSSF
-2005-06-0001,AS Vita Club,Alain Kaluyitukadioko,22,,normal,RSSSF
-2005-06-0001,AS Vita Club,Junior Eale Lutula,20,,normal,RSSSF
-2005-06-0001,AS Vita Club,Junior Eale Lutula,64,,normal,RSSSF
-2005-06-0001,AS Vita Club,Matondo,26,,normal,RSSSF
-2005-06-0002,AS Kabasha,Masudi,24,,normal,RSSSF
-2005-06-0002,AS Kabasha,Monga,71,,normal,RSSSF
-2005-06-0002,AS Kabasha,Bukasa,73,,normal,RSSSF
-2005-06-0003,AS Kabasha,Masudi,31,,normal,RSSSF
-2005-06-0003,AS Kabasha,Bokota,33,,normal,RSSSF
-2005-06-0003,AS Vita Club,Alain Kaluyitukadioko,5,,normal,RSSSF
-2005-06-0003,AS Vita Club,Alain Kaluyitukadioko,15,,normal,RSSSF
-2005-06-0003,AS Vita Club,Mufuku Reagan,12,,normal,RSSSF
-2005-06-0004,AS Vita Club,Ilonga,31,,normal,RSSSF
-2005-06-0004,AS Vita Club,Alain Kaluyitukadioko,85,,normal,RSSSF
-2005-06-0004,AS Kabasha,Masudi,65,,normal,RSSSF
-2005-06-0006,AS Kabasha,Masudi,71,,normal,RSSSF
-2005-06-0006,TS Malekesa,Likunde,15,,normal,RSSSF
-2005-06-0007,FC Saint-Eloi Lupopo,Bamani,26,,normal,RSSSF
-2005-06-0007,FC Saint-Eloi Lupopo,Ngumbi,46,,normal,RSSSF
-2005-06-0007,FC Saint-Eloi Lupopo,Sunda,73,,normal,RSSSF
-2005-06-0007,SC Inter,Tshongo,6,,normal,RSSSF
-2005-06-0007,SC Inter,Ndeko,22,,normal,RSSSF
-2005-06-0008,FC Saint-Eloi Lupopo,Sunda,40,,normal,RSSSF
-2005-06-0008,FC Saint-Eloi Lupopo,Bayiya,46,,normal,RSSSF
-2005-06-0009,SC Inter,Tshongo,11,,normal,RSSSF
-2005-06-0009,SC Inter,Tshongo,56,,normal,RSSSF
-2005-06-0011,SC Inter,Tshongo,23,,normal,RSSSF
-2005-06-0016,TP Mazembe,Trésor Salakiaku,,,normal,RSSSF
-2005-06-0016,TP Mazembe,Trésor Salakiaku,,,normal,RSSSF
-2005-06-0016,TP Mazembe,Mvete,,,normal,RSSSF
-2005-06-0016,TP Mazembe,Besala Bokungu,,,normal,RSSSF
-2005-06-0016,TP Mazembe,Ilunga,,,normal,RSSSF
-2005-06-0016,TP Mazembe,Landu,,,normal,RSSSF
-2005-06-0017,OC Bukavu Dawa,Madiamungo,61,,penalti,RSSSF
-2005-06-0018,OC Bukavu Dawa,Bruno Kandi,5,,normal,RSSSF
-2005-06-0018,OC Bukavu Dawa,Bruno Kandi,90,,normal,RSSSF
-2005-06-0018,OC Bukavu Dawa,Epoma,82,,normal,RSSSF
-2005-06-0018,OC Bukavu Dawa,Maliamugu,84,,penalti,RSSSF
-2005-06-0020,DC Motema Pembe,Ebengo,52,,normal,RSSSF
-2005-06-0020,DC Motema Pembe,Bokunku,86,,normal,RSSSF
-2005-06-0022,SC Cilu,Tshiabola,2,,normal,RSSSF
-2005-06-0022,SC Cilu,Fusu,70,,normal,RSSSF
-2005-06-0055,SC Cilu,Botale Bosendu,87,,normal,RSSSF
-2005-06-0055,AS Dragons,Ziba Germain,2,,normal,RSSSF
-2005-06-0057,SC Inter,Tshongo,12,,normal,RSSSF
-2005-06-0057,SC Inter,Tshongo,54,,normal,RSSSF
-2005-06-0057,SC Inter,Tongo,46,,normal,RSSSF
-2005-06-0057,SC Inter,Bolozi,64,,normal,RSSSF
-2005-06-0057,SC Inter,Masikini,73,,normal,RSSSF
-2005-06-0061,AS Nika,Yaolo,26,,normal,RSSSF
-2005-06-0068,OC Mbongo Sport,Kazadi,,,penalti,RSSSF
-2005-06-0068,US Tshinkunku,Bobatu,,,penalti,RSSSF
-2006-07-0001,DC Motema Pembe,Lamy Yakini,16,,normal,RSSSF
-2006-07-0001,DC Motema Pembe,Eric Kayembe,81,,normal,RSSSF
-2006-07-0001,DC Motema Pembe,Eric Kayembe,86,,normal,RSSSF
-2006-07-0001,DC Motema Pembe,Sungura,89,,normal,RSSSF
-2006-07-0001,AS Maniema Union,Otshia Mayoli,52,,normal,RSSSF
-2006-07-0002,AS Maniema Union,Kalumé,1,,normal,RSSSF
-2006-07-0002,AS Maniema Union,Ngongo,2,,normal,RSSSF
-2006-07-0002,AS Maniema Union,Ngongo,31,,normal,RSSSF
-2006-07-0002,AS Maniema Union,Gutiyo,77,,normal,RSSSF
-2006-07-0002,TP Molunge,Yoka,21,,normal,RSSSF
-2006-07-0002,TP Molunge,Yoka,35,,normal,RSSSF
-2006-07-0003,DC Motema Pembe,Junior Eale Lutula,34,,normal,RSSSF
-2006-07-0005,DC Motema Pembe,Eale,1,,normal,RSSSF
-2006-07-0005,DC Motema Pembe,Eale,30,,normal,RSSSF
-2006-07-0005,DC Motema Pembe,Eale,37,,normal,RSSSF
-2006-07-0005,DC Motema Pembe,Ebengo,40,,normal,RSSSF
-2006-07-0005,DC Motema Pembe,Monzua,89,,normal,RSSSF
-2006-07-0006,AS Maniema Union,Kalume Banga,44,,normal,RSSSF
-2006-07-0006,DC Motema Pembe,Déo Kanda,23,,normal,RSSSF
-2006-07-0007,SC Cilu,Botale Bosendu,90,,normal,RSSSF
-2006-07-0008,SC Cilu,Tshiabola,17,,normal,RSSSF
-2006-07-0008,SC Cilu,Embele,65,,normal,RSSSF
-2006-07-0008,SC Cilu,Embele,66,,normal,RSSSF
-2006-07-0008,SC Cilu,Botale Bosendu,90,,normal,RSSSF
-2006-07-0008,FC Makila Mabe,Kaputu,55,,normal,RSSSF
-2006-07-0009,AS Vita Club,Luseya,8,,normal,RSSSF
-2006-07-0009,AS Vita Club,Nsumbu Ditwabanza Belmond,9,,normal,RSSSF
-2006-07-0009,AS Vita Club,Nsumbu Ditwabanza Belmond,44,,normal,RSSSF
-2006-07-0009,AS Vita Club,Tamundele,13,,normal,RSSSF
-2006-07-0009,AS Vita Club,Tamundele,57,,normal,RSSSF
-2006-07-0009,AS Vita Club,Tamundele,88,,normal,RSSSF
-2006-07-0009,AS Vita Club,Kabengele,28,,normal,RSSSF
-2006-07-0010,SC Cilu,Kiaku,30,,penalti,RSSSF
-2006-07-0010,SC Cilu,Botengu,80,,normal,RSSSF
-2006-07-0012,AS Vita Club,Nsumbu Ditwabanza Belmond,14,,penalti,RSSSF
-2006-07-0012,AS Vita Club,Tamundele,18,,normal,RSSSF
-2006-07-0012,AS Vita Club,Mufuku Reagan,85,,normal,RSSSF
-2006-07-0013,AS Kabasha,Bandoyi,86,,normal,RSSSF
-2006-07-0015,FC Saint-Eloi Lupopo,Samuni,,,normal,RSSSF
-2006-07-0018,OC Mbongo Sport,Kantu,55,,normal,RSSSF
-2006-07-0019,DC Virunga,Siyo,8,,normal,RSSSF
-2006-07-0019,DC Virunga,Siyo,43,,normal,RSSSF
-2006-07-0019,DC Virunga,Germain Lusenge,71,,normal,RSSSF
-2006-07-0019,AS Nika,Badjoko,37,,normal,RSSSF
-2006-07-0020,AS Nika,Moke Baometo,22,,normal,RSSSF
-2006-07-0020,AS New Soger,Kayembe,16,,normal,RSSSF
-2006-07-0025,TP Mazembe,Lusadisu,6,,normal,RSSSF
-2006-07-0025,TP Mazembe,Guylain Mvete,31,,normal,RSSSF
-2006-07-0025,TP Mazembe,Guylain Mvete,42,,normal,RSSSF
-2006-07-0026,TP Mazembe,Trésor Mputu,,,normal,RSSSF
-2006-07-0026,TP Mazembe,Trésor Mputu,,,normal,RSSSF
-2006-07-0026,TP Mazembe,Alain Kaluyitukadioko,,,normal,RSSSF
-2006-07-0029,OC Bukavu Dawa,Osama,80,,normal,RSSSF
-2006-07-0029,TP Mazembe,Kabange,44,,normal,RSSSF
-2006-07-0029,TP Mazembe,Alain Kaluyitukadioko,67,,normal,RSSSF
-2006-07-0029,TP Mazembe,Mulekelay Kanku,70,,normal,RSSSF
+2005-06-0002,SC Inter,Tshongo,12,,normal,RSSSF
+2005-06-0002,SC Inter,Tshongo,54,,normal,RSSSF
+2005-06-0002,SC Inter,Tongo,46,,normal,RSSSF
+2005-06-0002,SC Inter,Bolozi,64,,normal,RSSSF
+2005-06-0002,SC Inter,Masikini,73,,normal,RSSSF
+2005-06-0006,AS Nika,Yaolo,26,,normal,RSSSF
+2005-06-0013,OC Mbongo Sport,Kazadi,,,penalti,RSSSF
+2005-06-0013,US Tshinkunku,Bobatu,,,penalti,RSSSF
+2005-06-0018,AS Vita Club,Alain Kaluyitukadioko,8,,normal,RSSSF
+2005-06-0018,AS Vita Club,Alain Kaluyitukadioko,22,,normal,RSSSF
+2005-06-0018,AS Vita Club,Junior Eale Lutula,20,,normal,RSSSF
+2005-06-0018,AS Vita Club,Junior Eale Lutula,64,,normal,RSSSF
+2005-06-0018,AS Vita Club,Matondo,26,,normal,RSSSF
+2005-06-0019,AS Kabasha,Masudi,24,,normal,RSSSF
+2005-06-0019,AS Kabasha,Monga,71,,normal,RSSSF
+2005-06-0019,AS Kabasha,Bukasa,73,,normal,RSSSF
+2005-06-0020,AS Kabasha,Masudi,31,,normal,RSSSF
+2005-06-0020,AS Kabasha,Bokota,33,,normal,RSSSF
+2005-06-0020,AS Vita Club,Alain Kaluyitukadioko,5,,normal,RSSSF
+2005-06-0020,AS Vita Club,Alain Kaluyitukadioko,15,,normal,RSSSF
+2005-06-0020,AS Vita Club,Mufuku Reagan,12,,normal,RSSSF
+2005-06-0021,AS Vita Club,Ilonga,31,,normal,RSSSF
+2005-06-0021,AS Vita Club,Alain Kaluyitukadioko,85,,normal,RSSSF
+2005-06-0021,AS Kabasha,Masudi,65,,normal,RSSSF
+2005-06-0023,AS Kabasha,Masudi,71,,normal,RSSSF
+2005-06-0023,TS Malekesa,Likunde,15,,normal,RSSSF
+2005-06-0024,FC Saint-Eloi Lupopo,Bamani,26,,normal,RSSSF
+2005-06-0024,FC Saint-Eloi Lupopo,Ngumbi,46,,normal,RSSSF
+2005-06-0024,FC Saint-Eloi Lupopo,Sunda,73,,normal,RSSSF
+2005-06-0024,SC Inter,Tshongo,6,,normal,RSSSF
+2005-06-0024,SC Inter,Ndeko,22,,normal,RSSSF
+2005-06-0025,FC Saint-Eloi Lupopo,Sunda,40,,normal,RSSSF
+2005-06-0025,FC Saint-Eloi Lupopo,Bayiya,46,,normal,RSSSF
+2005-06-0026,SC Inter,Tshongo,11,,normal,RSSSF
+2005-06-0026,SC Inter,Tshongo,56,,normal,RSSSF
+2005-06-0028,SC Inter,Tshongo,23,,normal,RSSSF
+2005-06-0033,TP Mazembe,Trésor Salakiaku,,,normal,RSSSF
+2005-06-0033,TP Mazembe,Trésor Salakiaku,,,normal,RSSSF
+2005-06-0033,TP Mazembe,Mvete,,,normal,RSSSF
+2005-06-0033,TP Mazembe,Besala Bokungu,,,normal,RSSSF
+2005-06-0033,TP Mazembe,Ilunga,,,normal,RSSSF
+2005-06-0033,TP Mazembe,Landu,,,normal,RSSSF
+2005-06-0034,OC Bukavu Dawa,Madiamungo,61,,penalti,RSSSF
+2005-06-0035,OC Bukavu Dawa,Bruno Kandi,5,,normal,RSSSF
+2005-06-0035,OC Bukavu Dawa,Bruno Kandi,90,,normal,RSSSF
+2005-06-0035,OC Bukavu Dawa,Epoma,82,,normal,RSSSF
+2005-06-0035,OC Bukavu Dawa,Maliamugu,84,,penalti,RSSSF
+2005-06-0037,DC Motema Pembe,Ebengo,52,,normal,RSSSF
+2005-06-0037,DC Motema Pembe,Bokunku,86,,normal,RSSSF
+2005-06-0039,SC Cilu,Tshiabola,2,,normal,RSSSF
+2005-06-0039,SC Cilu,Fusu,70,,normal,RSSSF
+2006-07-0013,DC Motema Pembe,Lamy Yakini,16,,normal,RSSSF
+2006-07-0013,DC Motema Pembe,Eric Kayembe,81,,normal,RSSSF
+2006-07-0013,DC Motema Pembe,Eric Kayembe,86,,normal,RSSSF
+2006-07-0013,DC Motema Pembe,Sungura,89,,normal,RSSSF
+2006-07-0013,AS Maniema Union,Otshia Mayoli,52,,normal,RSSSF
+2006-07-0014,AS Maniema Union,Kalumé,1,,normal,RSSSF
+2006-07-0014,AS Maniema Union,Ngongo,2,,normal,RSSSF
+2006-07-0014,AS Maniema Union,Ngongo,31,,normal,RSSSF
+2006-07-0014,AS Maniema Union,Gutiyo,77,,normal,RSSSF
+2006-07-0014,TP Molunge,Yoka,21,,normal,RSSSF
+2006-07-0014,TP Molunge,Yoka,35,,normal,RSSSF
+2006-07-0015,DC Motema Pembe,Junior Eale Lutula,34,,normal,RSSSF
+2006-07-0017,DC Motema Pembe,Eale,1,,normal,RSSSF
+2006-07-0017,DC Motema Pembe,Eale,30,,normal,RSSSF
+2006-07-0017,DC Motema Pembe,Eale,37,,normal,RSSSF
+2006-07-0017,DC Motema Pembe,Ebengo,40,,normal,RSSSF
+2006-07-0017,DC Motema Pembe,Monzua,89,,normal,RSSSF
+2006-07-0018,AS Maniema Union,Kalume Banga,44,,normal,RSSSF
+2006-07-0018,DC Motema Pembe,Déo Kanda,23,,normal,RSSSF
+2006-07-0019,SC Cilu,Botale Bosendu,90,,normal,RSSSF
+2006-07-0020,SC Cilu,Tshiabola,17,,normal,RSSSF
+2006-07-0020,SC Cilu,Embele,65,,normal,RSSSF
+2006-07-0020,SC Cilu,Embele,66,,normal,RSSSF
+2006-07-0020,SC Cilu,Botale Bosendu,90,,normal,RSSSF
+2006-07-0020,FC Makila Mabe,Kaputu,55,,normal,RSSSF
+2006-07-0021,AS Vita Club,Luseya,8,,normal,RSSSF
+2006-07-0021,AS Vita Club,Nsumbu Ditwabanza Belmond,9,,normal,RSSSF
+2006-07-0021,AS Vita Club,Nsumbu Ditwabanza Belmond,44,,normal,RSSSF
+2006-07-0021,AS Vita Club,Tamundele,13,,normal,RSSSF
+2006-07-0021,AS Vita Club,Tamundele,57,,normal,RSSSF
+2006-07-0021,AS Vita Club,Tamundele,88,,normal,RSSSF
+2006-07-0021,AS Vita Club,Kabengele,28,,normal,RSSSF
+2006-07-0022,SC Cilu,Kiaku,30,,penalti,RSSSF
+2006-07-0022,SC Cilu,Botengu,80,,normal,RSSSF
+2006-07-0024,AS Vita Club,Nsumbu Ditwabanza Belmond,14,,penalti,RSSSF
+2006-07-0024,AS Vita Club,Tamundele,18,,normal,RSSSF
+2006-07-0024,AS Vita Club,Mufuku Reagan,85,,normal,RSSSF
+2006-07-0025,AS Kabasha,Bandoyi,86,,normal,RSSSF
+2006-07-0027,FC Saint-Eloi Lupopo,Samuni,,,normal,RSSSF
+2006-07-0030,OC Mbongo Sport,Kantu,55,,normal,RSSSF
+2006-07-0031,DC Virunga,Siyo,8,,normal,RSSSF
+2006-07-0031,DC Virunga,Siyo,43,,normal,RSSSF
+2006-07-0031,DC Virunga,Germain Lusenge,71,,normal,RSSSF
+2006-07-0031,AS Nika,Badjoko,37,,normal,RSSSF
+2006-07-0032,AS Nika,Moke Baometo,22,,normal,RSSSF
+2006-07-0032,AS New Soger,Kayembe,16,,normal,RSSSF
+2006-07-0037,TP Mazembe,Lusadisu,6,,normal,RSSSF
+2006-07-0037,TP Mazembe,Guylain Mvete,31,,normal,RSSSF
+2006-07-0037,TP Mazembe,Guylain Mvete,42,,normal,RSSSF
+2006-07-0038,TP Mazembe,Trésor Mputu,,,normal,RSSSF
+2006-07-0038,TP Mazembe,Trésor Mputu,,,normal,RSSSF
+2006-07-0038,TP Mazembe,Alain Kaluyitukadioko,,,normal,RSSSF
+2006-07-0041,OC Bukavu Dawa,Osama,80,,normal,RSSSF
+2006-07-0041,TP Mazembe,Kabange,44,,normal,RSSSF
+2006-07-0041,TP Mazembe,Alain Kaluyitukadioko,67,,normal,RSSSF
+2006-07-0041,TP Mazembe,Mulekelay Kanku,70,,normal,RSSSF
 2006-07-0043,DC Motema Pembe,Zelenge,17,,contra,RSSSF
 2006-07-0043,DC Motema Pembe,Jean-Jacques Yemwenyi,49,,normal,RSSSF
 2006-07-0043,DC Motema Pembe,Jean-Jacques Yemwenyi,65,,normal,RSSSF
