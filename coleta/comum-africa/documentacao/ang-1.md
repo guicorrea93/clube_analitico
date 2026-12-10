@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 48, de 1979 a 2025/26; 17 sem jogos.
 - **Jogos:** 6488 (6398 com placar); **gols:** 13984; **gols com autor:** 424 (3%); **cartões:** 0.
-- **Clubes:** 93; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 88; **artilheiros:** 47 edições com artilheiro (48 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 710 linhas.
 - **No banco:** sim; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** 1ª divisão angolana: o Girabola de 1979 a 2025/26, como a federação o numera (2025/26 é o XLVIII Girabola); sem o Campeonato Provincial da era colonial (1941 a 1974). 2019/20 abandonado (Covid-19), sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
@@ -153,8 +153,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Edição | Campeão | Vice |
 |---|---|---|
 | 1979 | 1º de Agosto | Nacional de Benguela |
-| 1980 | 1º de Agosto | Desportivo da TAAG |
-| 1981 | 1º de Agosto | Desportivo da TAAG |
+| 1980 | 1º de Agosto | ASA de Luanda |
+| 1981 | 1º de Agosto | ASA de Luanda |
 | 1982 | Petro de Luanda | 1º de Agosto |
 | 1983 | 1º de Maio | 1º de Agosto |
 | 1984 | Petro de Luanda | Interclube |
@@ -241,6 +241,10 @@ Registradas em `coleta/ang-1/explicacoes.py`; cada uma também aparece no relat�
 - **2022/23 · ango2023:318:** linha da campanha anulada de um clube que desistiu ou foi excluído (não conta na classificação)
 - **2022/23 · ango2023:530:** linha da campanha anulada de um clube que desistiu ou foi excluído (não conta na classificação)
 
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+
+- **1994:** Progresso do Sambizanga (3º) e Independente do Tômbwa (4º) terminaram com 25 pontos; a ordem é a da RSSSF (saldo +8 contra +4). A Wikipédia pt põe o Independente em 3º; sem o regulamento de 1994, fica a RSSSF (decisão D-19; ANG1-009).
+
 ### Identidade dos clubes
 
 Regras em `coleta/ang-1/clubes_ang.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
@@ -264,6 +268,12 @@ Identidade dos clubes angolanos: cada grafia de cada fonte (RSSSF, ogol, Wikipé
   - Académica do Lobito = Académica Petróleos do Lobito; Académica do Soyo = Académica Petróleos do Kwanda;
   - Sporting de Cabinda = Sporting Clube Petróleos de Cabinda; Kabuscorp = Kabuscorp do Palanca;
   - JGM = JGM/Académica do Huambo; Saneamentos Rangol = Rangol;
+  - decisão D-66 c do Guilherme (09/12/2026), pelas notas da lista de participantes de 1979 (RSSSF ango79): ASA de
+    Luanda = Desportivo da TAAG (1979-1991: "later renamed Desportivo da TAAG and in 1992 renamed again as Atlético Sport
+    Aviação"); Sporting de Luanda = Diabos Verdes (1979-1980) = Leões de Luanda (1981-1986) ("in 1975 renamed Diabos
+    Verdes, later Leões de Luanda and in 1990 renamed again as Sporting Clube de Luanda"); Benfica do Huambo = Estrela
+    Vermelha (1979) = Mambroa do Huambo (1980-1988) ("in 1975 renamed Estrela Vermelha do Huambo, later renamed Mambroa SC
+    and in 1990 renamed to Sport Huambo e Benfica"). O Desportivo da Chela e o Benfica do Lubango ficam separados;
   - Santa Rita do Namibe = GD Welwitschia (Moçâmedes; "Born as Santa Rita, later renamed Grupo Desportivo Welwitschia
     and later renamed again Santa Rita", 1979); o Santa Rita de Cássia (Uíge, 2017 em diante) é outro clube;
 - "Progresso" sozinho é o do Sambizanga (Luanda), menos onde a tabela diz o da Lunda Sul (2015 a 2017, os dois na
@@ -286,8 +296,8 @@ ano_inicio da temporada.
 - 1981 a 1997: só a tabela final (a RSSSF não tem os jogos); 1998: parte dos jogos. O ogol só tem jogos de 1999 em diante. Fonte que resolveria: o Jornal de Angola ou o arquivo da FAF.
 - 1980 e 2000: um placar diferente da tabela em dois clubes; a Wikipédia não fecha com nenhum dos dois (o provável jogo está no relatório).
 - 2009: o desempate do rebaixamento com a 2ª divisão ficou fora da edição; os rebaixados (1º de Maio e Académica do Lobito) foram marcados à mão.
-- Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante).
-- Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos.
+- Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante). Artilheiros: a lista da Wikipédia pt (Girabola), conferida com a RSSSF; onde diferem, vale a RSSSF (wiki_tabelas.ART_RSSSF).
+- Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos. Juntados pela D-66 c: ASA = Desportivo da TAAG; Sporting de Luanda = Diabos Verdes = Leões de Luanda; Benfica do Huambo = Estrela Vermelha = Mambroa.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ang-1.md`):
 

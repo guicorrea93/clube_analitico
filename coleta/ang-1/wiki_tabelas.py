@@ -119,9 +119,56 @@ def campeoes() -> dict[str, tuple[str, str]]:
                             TEMPORADA_WIKI)
 
 
-def artilheiros() -> dict[str, list[tuple[str, str, int]]]:
-    """Sem lista de artilheiros da Wikipédia em Angola: o artilheiro sai da contagem dos gols com autor."""
-    return {}
+# artilheiros: a tabela "Títulos por edição" da Wikipédia pt (pt_liga.txt, artigo "Girabola"), conferida em 10/12/2026
+# com os "Topscorer" das páginas da RSSSF (ango79 a ango2026): 33 temporadas com o mesmo artilheiro e os mesmos gols nas
+# duas; onde a RSSSF dá outro jogador ou outro número, vale a RSSSF (ART_RSSSF); sem "Topscorer" na RSSSF (2009 só até a
+# rodada 13, 2010, 2013 a 2015, 2017, 2018, 2018/19), só a pt. ANG1-008
+ART_RSSSF: dict[str, list[tuple[str, str, int]]] = {
+    "1996": [("César Caná", "Académica do Lobito", 15)],            # pt: 16
+    "1998": [("Alberto Ferreira (Betinho)", "Petro de Luanda", 14)],   # pt: "Beto", 14
+    "2002": [("Flávio", "Petro de Luanda", 16), ("Loló", "1º de Agosto", 16)],   # pt: só o Flávio
+    "2003": [("André", "Interclube", 12)],                          # pt: Mateus (Interclube), 12
+    "2007": [("Manucho Gonçalves", "Petro de Luanda", 15)],         # pt: 14
+    "2023/24": [("Benarfa", "Kabuscorp", 15)],                      # pt: 14
+    "2025/26": [("Dagó", "1º de Agosto", 18)],                      # pt: 17 (temporada em andamento na pt)
+}
+
+
+def _sem_link(s: str) -> str:
+    return re.sub(r"\[\[(?:[^\]|]+\|)?([^\]|]+)\]\]", r"\1", s).strip()
+
+
+def artilheiros_pt() -> dict[str, list[tuple[str, str, int]]]:
+    """Artilheiro e gols de cada Girabola na Wikipédia pt: temporada do pacote -> [(jogador, clube, gols)]."""
+    arq = arquivo("x").parent / "pt_liga.txt"
+    if not arq.exists():
+        return {}
+    t = arq.read_text(encoding="utf-8")
+    seg = t[t.find('!colspan="7"|Girabola'):]
+    seg = seg[:seg.find("|}")]
+    saida: dict[str, list] = {}
+    for b in seg.split("|-")[1:]:
+        cel = [c.strip() for c in re.split(r"\n\|", "\n" + b.strip())][1:]
+        ano = next((c for c in cel[:2] if re.fullmatch(r"\d{4}([–-]\d{2})?", c)), None)
+        art = next((c.lstrip("| ").strip() for c in cel if "<small>" in c and not re.search(r"<small>\s*\(\d+\)", c)), None)
+        if not (ano and art and re.fullmatch(r"\d+", cel[-1])):
+            continue
+        jog = _sem_link(art.split("<small>")[0])
+        txt = art.split("<small>")[1].split("</small>")[0]
+        alvo = re.search(r"\[\[([^\]|]+)", txt)   # o destino do link tem o nome completo ("Sporting Clube de Luanda")
+        clu = alvo.group(1).strip() if alvo else _sem_link(txt).strip("() ")
+        temp = ano[:4] if len(ano) == 4 else f"{ano[:4]}/{ano[-2:]}"
+        saida[temp] = [(jog, clu, int(cel[-1]))]
+    return saida
+
+
+def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
+    """Artilheiros por temporada: [(jogador, clube, gols, fonte)] (a pt conferida com a RSSSF; ART_RSSSF onde diferem)."""
+    pt = artilheiros_pt()
+    saida = {t: [(j, c, g, "Wikipédia pt (Girabola)") for j, c, g in v] for t, v in pt.items()}
+    for t, v in ART_RSSSF.items():
+        saida[t] = [(j, c, g, "RSSSF (página da temporada; a Wikipédia pt difere)") for j, c, g in v]
+    return saida
 
 
 if __name__ == "__main__":

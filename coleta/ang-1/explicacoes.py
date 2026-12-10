@@ -30,3 +30,6 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
     **{("2022/23", f"ango2023:{n}"): _ANULADA for n in (68, 318, 530)},
 }
 EXPLICACOES: dict[str, list[str]] = {}
+EXPLICACOES.setdefault("1994", []).append(
+    "Progresso do Sambizanga (3º) e Independente do Tômbwa (4º) terminaram com 25 pontos; a ordem é a da RSSSF (saldo +8 "
+    "contra +4). A Wikipédia pt põe o Independente em 3º; sem o regulamento de 1994, fica a RSSSF (decisão D-19; ANG1-009).")

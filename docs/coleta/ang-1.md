@@ -129,6 +129,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 ### 1994
 
+- Progresso do Sambizanga (3º) e Independente do Tômbwa (4º) terminaram com 25 pontos; a ordem é a da RSSSF (saldo +8 contra +4). A Wikipédia pt põe o Independente em 3º; sem o regulamento de 1994, fica a RSSSF (decisão D-19; ANG1-009).
 - a RSSSF só traz a tabela final
 
 ### 1995

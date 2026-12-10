@@ -16,6 +16,12 @@
   - Académica do Lobito = Académica Petróleos do Lobito; Académica do Soyo = Académica Petróleos do Kwanda;
   - Sporting de Cabinda = Sporting Clube Petróleos de Cabinda; Kabuscorp = Kabuscorp do Palanca;
   - JGM = JGM/Académica do Huambo; Saneamentos Rangol = Rangol;
+  - decisão D-66 c do Guilherme (09/12/2026), pelas notas da lista de participantes de 1979 (RSSSF ango79): ASA de
+    Luanda = Desportivo da TAAG (1979-1991: "later renamed Desportivo da TAAG and in 1992 renamed again as Atlético Sport
+    Aviação"); Sporting de Luanda = Diabos Verdes (1979-1980) = Leões de Luanda (1981-1986) ("in 1975 renamed Diabos
+    Verdes, later Leões de Luanda and in 1990 renamed again as Sporting Clube de Luanda"); Benfica do Huambo = Estrela
+    Vermelha (1979) = Mambroa do Huambo (1980-1988) ("in 1975 renamed Estrela Vermelha do Huambo, later renamed Mambroa SC
+    and in 1990 renamed to Sport Huambo e Benfica"). O Desportivo da Chela e o Benfica do Lubango ficam separados;
   - Santa Rita do Namibe = GD Welwitschia (Moçâmedes; "Born as Santa Rita, later renamed Grupo Desportivo Welwitschia
     and later renamed again Santa Rita", 1979); o Santa Rita de Cássia (Uíge, 2017 em diante) é outro clube;
 - "Progresso" sozinho é o do Sambizanga (Luanda), menos onde a tabela diz o da Lunda Sul (2015 a 2017, os dois na
@@ -79,7 +85,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
      2100),
     ("Sporting do Bié", r"sporting( clube petroleos)?( do)? bie$", ("Cuíto", "Bié"), 1900, 2100),
     ("Sporting de Benguela", r"sporting( de)? benguela$", BEN, 1900, 2100),
-    ("Sporting de Luanda", r"sporting de luanda$", LUA, 1900, 2100),
+    ("Sporting de Luanda", r"sporting( clube)? de luanda$", LUA, 1900, 2100),
     ("Sporting do Lubango", r"sporting do lubango$", LUB, 1900, 2100),
     ("Progresso da Lunda Sul", r"progresso( associacao)?( da)? lunda sul$", ("Saurimo", "Lunda Sul"), 1900, 2100),
     ("Progresso do Sambizanga", r"progresso( associacao)?( do)?( sambizanga)?( luanda)?$", LUA, 1900, 2100),
@@ -93,10 +99,10 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Porcelana", r"porcelana( fc)?( ndalatando)?$", ("Ndalatando", "Cuanza Norte"), 1900, 2100),
     ("JGM", r"(clube desportivo )?jgm( academica sc do huambo| do huambo)?$", HUA, 1900, 2100),
     ("Ferrovia do Huambo", r"(cd )?ferrovia do huambo$", HUA, 1900, 2100),
-    ("Ferroviário da Huíla", r"ferr(oviario)?\.?( da)? huila$", LUB, 1900, 2100),
+    ("Ferroviário da Huíla", r"(clube )?ferr(oviario)?\.?( da)? huila$", LUB, 1900, 2100),
     ("Desportivo da Lunda Sul", r"desportivo( da)? lunda sul$", ("Saurimo", "Lunda Sul"), 1900, 2100),
     ("Desportivo da Chela", r"desp(ortivo)?\.?( da)? chela$", LUB, 1900, 2100),
-    ("Desportivo da TAAG", r"desp(ortivo)?\.?( da)? taag$", LUA, 1900, 2100),
+    ("ASA de Luanda", r"desp(ortivo)?\.?( da)? taag$", LUA, 1900, 2100),   # D-66 c
     ("Desportivo da Cuca", r"desportivo da cuca$", LUA, 1900, 2100),
     ("Desportivo da EKA", r"desportivo da eka$", ("Dondo", "Cuanza Norte"), 1900, 2100),
     ("Desportivo da Nocal", r"desportivo da nocal$", LUA, 1900, 2100),
@@ -106,18 +112,18 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("4 de Abril", r"quatro de abril( do cuando cubango)?$", ("Menongue", "Cuando Cubango"), 1900, 2100),
     ("Cuando Cubango", r"cuando cubango( fc)?$", ("Menongue", "Cuando Cubango"), 1900, 2100),
     ("Ginásio do Cuando Cubango", r"ginasio( do)? cuando cubango$", ("Menongue", "Cuando Cubango"), 1900, 2100),
-    ("14 de Abril", r"catorze de abril$", LUA, 1900, 2100),
-    ("Construção e Habitação", r"const(rucao)?\.? e habitacao$", LUA, 1900, 2100),
+    ("14 de Abril", r"catorze de abril$", ("Luena", "Moxico"), 1900, 2100),   # ango79 (ANG1-007)
+    ("Construção e Habitação", r"const(rucao)?\.? e habitacao$", UIG, 1900, 2100),   # do Uíge (ango79, ANG1-007)
     ("Construtores de Malanje", r"construtores de malanje$", MAL, 1900, 2100),
     ("Makotas de Malanje", r"makotas de malan[gj]e$", MAL, 1900, 2100),
     ("Ritondo", r"ritondo( sport clube)?( de)?( malanje)?$", MAL, 1900, 2100),
     ("União de Malanje", r"(cr )?uniao de malanje$", MAL, 1900, 2100),
     ("Baixa de Cassanje", r"baixa de [ck]assanje$", MAL, 1900, 2100),
-    ("Diabos Negros", r"diabos negros$", ("Saurimo", "Lunda Sul"), 1900, 2100),
-    ("Diabos Verdes", r"diabos verdes$", ("Huambo", "Huambo"), 1900, 2100),
+    ("Diabos Negros", r"diabos negros$", ("Ndalatando", "Cuanza Norte"), 1900, 2100),   # ango79 (ANG1-007)
+    ("Sporting de Luanda", r"diabos verdes$", LUA, 1900, 2100),   # D-66 c (de Luanda, não do Huambo)
     ("Dínamo do Cuanza Sul", r"dinamo do kwanza sul$", ("Sumbe", "Cuanza Sul"), 1900, 2100),
     ("Escolinha Isaac", r"(gd )?escolinha isaac$|isaac de benguela$", BEN, 1900, 2100),
-    ("Estrela Vermelha", r"estrela vermelha$", HUA, 1900, 2100),
+    ("Benfica do Huambo", r"estrela vermelha$", HUA, 1900, 2100),   # D-66 c
     ("Fabril do Uíge", r"fabril do uige$", UIG, 1900, 2100),
     ("Chicoil", r"(fc )?chicoil$", LUA, 1900, 2100),
     ("FC M'banza Congo", r"fc m ?banza congo$", ("M'banza Congo", "Zaire"), 1900, 2100),
@@ -126,11 +132,11 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Independente do Tômbwa", r"independente( do tombwa)?$", ("Tômbwa", "Namibe"), 1900, 2100),
     ("Juventude do Kunje", r"juventude do kunje$", ("Cuíto", "Bié"), 1900, 2100),
     ("Juventude do Moxico", r"juventude( do)? moxico$", ("Luena", "Moxico"), 1900, 2100),
-    ("Leões de Luanda", r"leoes de luanda$", LUA, 1900, 2100),
+    ("Sporting de Luanda", r"leoes de luanda$", LUA, 1900, 2100),   # D-66 c
     ("Leões do Planalto", r"leoes do planalto$", HUA, 1900, 2100),
     ("Luanda City", r"luanda city( fc)?$", LUA, 1900, 2100),
-    ("Luta", r"luta( sc)?$", LUA, 1900, 2100),
-    ("Mambroa do Huambo", r"mambroa( do huambo)?$", HUA, 1900, 2100),
+    ("Luta", r"luta( sc)?$", CAB, 1900, 2100),   # Cabinda (ango79, ANG1-007)
+    ("Benfica do Huambo", r"mambroa( do huambo)?$", HUA, 1900, 2100),   # D-66 c
     ("Naval de Porto Amboim", r"naval de porto amboim$", ("Porto Amboim", "Cuanza Sul"), 1900, 2100),
     ("Palancas do Huambo", r"palancas( do)? huambo$", HUA, 1900, 2100),
     ("Rangol", r"(saneamentos? )?rangol$", LUA, 1900, 2100),
@@ -140,7 +146,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Sécil Marítima", r"secil( maritima)?$", ("Lobito", "Benguela"), 1900, 2100),
     ("União do Bié", r"uniao do bie$", ("Cuíto", "Bié"), 1900, 2100),
     ("União do Uíge", r"uniao( sport( clube)?)?( do)? uige$", UIG, 1900, 2100),
-    ("Vitória AC", r"vitoria ac$", LUA, 1900, 2100),
+    ("Vitória AC", r"vitoria ac$", ("Cuíto", "Bié"), 1900, 2100),   # ango79 (ANG1-007)
     ("ARA da Gabela", r"ara( da)?( gabela)?$", ("Gabela", "Cuanza Sul"), 1900, 2100),
     ("Andorinhas do Sumbe", r"andorinhas do sumbe$", ("Sumbe", "Cuanza Sul"), 1900, 2100),
     ("ASK Dragão", r"ask dragao( do uige)?$", UIG, 1900, 2100),

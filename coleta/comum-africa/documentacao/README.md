@@ -15,8 +15,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 292 | 0 | 137 | 20 / 4 | não | c473fc96 | 1 | [gha-1](gha-1.md) |
 | Campeonato Camaronês | 66 (1961–2026) | 37 | 6804 | 1136 | 0 | 86 | 22 / 3 | não | b062091f | 3 | [cmr-1](cmr-1.md) |
 | Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5929 | 1282 | 0 | 82 | 21 / 1 | não | fa64f1cd | 3 | [tan-1](tan-1.md) |
-| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 93 | 27 / 3 | sim | fa64f1cd | 9 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4450 | 628 | 0 | 126 | 20 / 10 | não | fa64f1cd | 7 | [cod-1](cod-1.md) |
+| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 424 | 0 | 88 | 27 / 3 | sim | fa64f1cd | 9 | [ang-1](ang-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4450 | 628 | 0 | 126 | 20 / 10 | não | 4b0bc33c | 7 | [cod-1](cod-1.md) |
 | Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 53 | 24 / 0 | não | c473fc96 | 6 | [sdn-1](sdn-1.md) |
 | Campeonato Maliano | 56 (1966–2025/26) | 32 | 4554 | 440 | 0 | 52 | 19 / 2 | não | fa64f1cd | 3 | [mli-1](mli-1.md) |
 
@@ -75,8 +75,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ang-1:** 1981 a 1997: só a tabela final (a RSSSF não tem os jogos); 1998: parte dos jogos. O ogol só tem jogos de 1999 em diante. Fonte que resolveria: o Jornal de Angola ou o arquivo da FAF.
 - **ang-1:** 1980 e 2000: um placar diferente da tabela em dois clubes; a Wikipédia não fecha com nenhum dos dois (o provável jogo está no relatório).
 - **ang-1:** 2009: o desempate do rebaixamento com a 2ª divisão ficou fora da edição; os rebaixados (1º de Maio e Académica do Lobito) foram marcados à mão.
-- **ang-1:** Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); artilheiros e cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante).
-- **ang-1:** Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos.
+- **ang-1:** Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante). Artilheiros: a lista da Wikipédia pt (Girabola), conferida com a RSSSF; onde diferem, vale a RSSSF (wiki_tabelas.ART_RSSSF).
+- **ang-1:** Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos. Juntados pela D-66 c: ASA = Desportivo da TAAG; Sporting de Luanda = Diabos Verdes = Leões de Luanda; Benfica do Huambo = Estrela Vermelha = Mambroa.
 - **cod-1:** 1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os jogos da fase nacional que a página traz (a final, o mini-grupo, às vezes as rodadas de qualificação). 1990: tabela sem gols. Fonte que resolveria: jornais de Kinshasa (Elima, Salongo) ou o arquivo da FECOFA/LINAFOOT.
 - **cod-1:** 1998 a 2010: a fase nacional da LINAFOOT com parte dos jogos ("known results"); 1999 e 2001 marcados como jogos incompletos; nos outros anos as linhas que não fecham ficam no relatório.
 - **cod-1:** Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.

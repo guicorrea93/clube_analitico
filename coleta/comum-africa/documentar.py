@@ -177,10 +177,13 @@ PENDENCIAS: dict[str, list[str]] = {
         "jogo está no relatório).",
         "2009: o desempate do rebaixamento com a 2ª divisão ficou fora da edição; os rebaixados (1º de Maio e Académica "
         "do Lobito) foram marcados à mão.",
-        "Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); artilheiros e cartões, nenhum. Fonte que "
-        "resolveria: o ogol jogo a jogo (1999 em diante).",
+        "Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); cartões, nenhum. Fonte que resolveria: "
+        "o ogol jogo a jogo (1999 em diante). Artilheiros: a lista da Wikipédia pt (Girabola), conferida com a RSSSF; onde "
+        "diferem, vale a RSSSF (wiki_tabelas.ART_RSSSF).",
         "Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa "
-        "Rita do Namibe = GD Welwitschia; \"Progresso\" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos.",
+        "Rita do Namibe = GD Welwitschia; \"Progresso\" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos. "
+        "Juntados pela D-66 c: ASA = Desportivo da TAAG; Sporting de Luanda = Diabos Verdes = Leões de Luanda; Benfica do "
+        "Huambo = Estrela Vermelha = Mambroa.",
     ],
     "cod-1": [
         "1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os jogos "

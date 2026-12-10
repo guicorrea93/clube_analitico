@@ -849,3 +849,43 @@ outras 12 ligas não mudaram com a regra nova de grupo (conferido jogo a jogo).
 - `revisao/AFA/datas_fora.py`: as mesmas 4 temporadas.
 
 **Próximo:** Angola (ANG1-007, 003 a 006, 008, 009), depois Sudão, Mali e Tanzânia.
+
+## Correções da revisão de 03/12 — Angola — 10/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar `ang-1`. Teste de carga das 13 ligas juntas numa cópia do banco: todas "-> OK". Na carga,
+5 cadastros antigos ficam sem jogo e são apagados: Desportivo da TAAG, Diabos Verdes, Leões de Luanda, Estrela Vermelha
+e Mambroa do Huambo, que agora são o ASA de Luanda, o Sporting de Luanda e o Benfica do Huambo.
+
+**Ids corrigidos:**
+- ANG1-003, 004, 005 (D-66 c):
+  - ASA de Luanda = Desportivo da TAAG (1979-1991; vice de 1980 e 1981).
+  - Sporting de Luanda (Luanda, não Huambo) = Diabos Verdes (1979-1980) = Leões de Luanda (1981-1986).
+  - Benfica do Huambo = Estrela Vermelha (1979) = Mambroa do Huambo (1980-1988).
+  - Nenhum clube duplicado na mesma temporada.
+- ANG1-006 (D-66 c): Desportivo da Chela e Benfica do Lubango ficam separados, sem mudança.
+- ANG1-007: cidades de 1979 pela lista de participantes da RSSSF:
+  - Vitória AC, Cuíto (Bié);
+  - Luta, Cabinda;
+  - Diabos Negros, Ndalatando (Cuanza Norte);
+  - 14 de Abril, Luena (Moxico);
+  - Construção e Habitação, Uíge.
+- ANG1-008: os artilheiros das 47 temporadas (48 linhas: 2002 tem dois).
+  - Fonte: a tabela "Títulos por edição" da Wikipédia pt (Girabola), conferida com os "Topscorer" das páginas da RSSSF.
+  - Mesmo artilheiro e mesmos gols nas duas em 33 temporadas.
+  - Onde diferem, vale a RSSSF:
+    - 1996: César Caná 15 (pt 16).
+    - 1998: Alberto Ferreira "Betinho" 14 (pt "Beto").
+    - 2002: Flávio e Loló, 16 cada (pt só o Flávio).
+    - 2003: André 12 (pt Mateus).
+    - 2007: Manucho 15 (pt 14).
+    - 2023/24: Benarfa 15 (pt 14).
+    - 2025/26: Dagó 18 (pt 17).
+  - Sem "Topscorer" na RSSSF, só a pt: 2009 (a RSSSF só até a rodada 13), 2010, 2013 a 2015, 2017, 2018 e 2018/19.
+- ANG1-009 (1994): sem mudança. A ordem fica a da RSSSF (D-19, sem o regulamento), com a explicação no relatório.
+
+**Varreduras** (cópia do banco com as 13 ligas): `revisao/tela/varredura.py` 727 e `revisao/tela/datas_repetidas.py`
+65 edições, os mesmos números; só mudaram os nomes dos clubes juntados.
+
+**Próximo:** Sudão (SDN1-002, 005, 006 e o aviso da D-44), depois Mali e Tanzânia.
