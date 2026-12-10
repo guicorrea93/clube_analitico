@@ -21,7 +21,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0013,Renaissance Ngoumou,Boubakari,2,,normal,RSSSF
 2004-0013,Renaissance Ngoumou,Evoche,63,,normal,RSSSF
 2004-0013,Bamboutos Mbouda,Belinga,45,,normal,RSSSF
-2004-0014,Botafogo (Camarões),Wose Elimbe,74,,normal,RSSSF
+2004-0014,Botafogo de Buéa,Wose Elimbe,74,,normal,RSSSF
 2004-0015,Racing Bafoussam,Zeh Zanga,9,,normal,RSSSF
 2004-0015,Racing Bafoussam,Impriam Godwin,,,normal,RSSSF
 2004-0016,Espérance Guider,Mougnol,36,,normal,RSSSF
@@ -39,7 +39,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0019,Unisport du Haut-Nkam,Cheukam,67,,normal,RSSSF
 2004-0020,Mount Cameroon,Hiong,60,,normal,RSSSF
 2004-0020,Mount Cameroon,Hiong,88,,normal,RSSSF
-2004-0021,Botafogo (Camarões),Ndoumbe,54,,normal,RSSSF
+2004-0021,Botafogo de Buéa,Ndoumbe,54,,normal,RSSSF
 2004-0021,Union Douala,Sidjeu,88,,normal,RSSSF
 2004-0023,PWD Bamenda,Elad,72,,normal,RSSSF
 2004-0023,Renaissance Ngoumou,Bouba,12,,normal,RSSSF
@@ -84,7 +84,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0045,Union Douala,Yende Francis,51,,normal,RSSSF
 2004-0046,PWD Bamenda,Mighty Mbigohr,24,,normal,RSSSF
 2004-0046,PWD Bamenda,Andongcho Mathew,84,,normal,RSSSF
-2004-0046,Botafogo (Camarões),Nso Nde Patrick,52,,normal,RSSSF
+2004-0046,Botafogo de Buéa,Nso Nde Patrick,52,,normal,RSSSF
 2004-0047,Espérance Guider,Mougnol Edouard,3,,penalti,RSSSF
 2004-0047,Espérance Guider,Mohaman Sani,12,,normal,RSSSF
 2004-0047,Espérance Guider,Mohaman Sani,78,,normal,RSSSF
@@ -105,7 +105,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0054,Canon Yaoundé,Maemble Ferdinand,79,,normal,RSSSF
 2004-0055,Renaissance Ngoumou,Amang Simon,37,,normal,RSSSF
 2004-0055,Union Douala,Somen A Tchoyi,86,,normal,RSSSF
-2004-0056,Botafogo (Camarões),Wose Elimbe Jacky,27,,normal,RSSSF
+2004-0056,Botafogo de Buéa,Wose Elimbe Jacky,27,,normal,RSSSF
 2004-0056,Espérance Guider,Mohaman,90,,normal,RSSSF
 2004-0057,Tonnerre Yaoundé,Gadinga Jude,84,,normal,RSSSF
 2004-0057,Kadji Sport Academy,Mawaye Joseph,40,,normal,RSSSF
@@ -119,7 +119,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0060,Mount Cameroon,Hiong Julien,25,,normal,RSSSF
 2004-0060,Mount Cameroon,Atancho,68,,normal,RSSSF
 2004-0060,Mount Cameroon,Achu Ngha,74,,normal,RSSSF
-2004-0061,Botafogo (Camarões),Nso Nde Patrick,55,,normal,RSSSF
+2004-0061,Botafogo de Buéa,Nso Nde Patrick,55,,normal,RSSSF
 2004-0062,PWD Bamenda,Andongcho Mathew,14,,normal,RSSSF
 2004-0062,PWD Bamenda,Ambadiang Francis,55,,normal,RSSSF
 2004-0063,Canon Yaoundé,Maemble Ferdinand,16,,normal,RSSSF
@@ -143,7 +143,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0070,Espérance Guider,Ambe Sylvestre,80,,normal,RSSSF
 2004-0071,Racing Bafoussam,Impriam Godwin,77,,normal,RSSSF
 2004-0072,Bamboutos Mbouda,Bakenga Ernest,10,,normal,RSSSF
-2004-0072,Botafogo (Camarões),Ndumbe Enow Fidelis,72,,normal,RSSSF
+2004-0072,Botafogo de Buéa,Ndumbe Enow Fidelis,72,,normal,RSSSF
 2004-0073,Coton Sport,Boya Ntsogo Jean,12,,normal,RSSSF
 2004-0073,Coton Sport,Aloma Gaspard,23,,normal,RSSSF
 2004-0073,Coton Sport,Aloma Gaspard,77,,normal,RSSSF
@@ -156,7 +156,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0075,Tonnerre Yaoundé,Ze Marc,36,,normal,RSSSF
 2004-0076,Sable Batié,Dzumafo Epandi Herman,15,,normal,RSSSF
 2004-0076,Cintra Yaoundé,Nkendo Guillaume,71,,normal,RSSSF
-2004-0077,Botafogo (Camarões),Wose Elimbe Jacky,24,,normal,RSSSF
+2004-0077,Botafogo de Buéa,Wose Elimbe Jacky,24,,normal,RSSSF
 2004-0077,Victoria United,Ncha Paul,1,,normal,RSSSF
 2004-0077,Victoria United,Priso Parfait,46,,normal,RSSSF
 2004-0078,Union Douala,Fidjeu Thierry,24,,normal,RSSSF
@@ -176,7 +176,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0084,Tonnerre Yaoundé,Mfegue Jean,75,,normal,RSSSF
 2004-0084,Mount Cameroon,Hiong Julien,22,,normal,RSSSF
 2004-0084,Mount Cameroon,Karawah Ephesians,42,,normal,RSSSF
-2004-0085,Botafogo (Camarões),Nso Nde Patrick,80,,penalti,RSSSF
+2004-0085,Botafogo de Buéa,Nso Nde Patrick,80,,penalti,RSSSF
 2004-0086,Racing Bafoussam,Bakobock Albert,35,,penalti,RSSSF
 2004-0087,PWD Bamenda,Atancho Gilles,,,normal,RSSSF
 2004-0088,Bamboutos Mbouda,Mboule,89,,normal,RSSSF
@@ -221,7 +221,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0108,Cintra Yaoundé,Nkendo Guillaume,19,,normal,RSSSF
 2004-0108,Unisport du Haut-Nkam,Cheukam Gildas,11,,normal,RSSSF
 2004-0108,Unisport du Haut-Nkam,Dona Ndoh Ande,14,,normal,RSSSF
-2004-0109,Botafogo (Camarões),Atugar Banabas,5,,normal,RSSSF
+2004-0109,Botafogo de Buéa,Atugar Banabas,5,,normal,RSSSF
 2004-0110,Victoria United,Ncha Paul,23,,normal,RSSSF
 2004-0110,Victoria United,Priso Parfait,57,,normal,RSSSF
 2004-0110,Renaissance Ngoumou,Bekima Jean,79,,normal,RSSSF
@@ -235,9 +235,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0117,Canon Yaoundé,Mohamadou Moussa,88,,normal,RSSSF
 2004-0118,Union Douala,Fidjeu Thierry,46,,normal,RSSSF
 2004-0118,Union Douala,Kengne Ludovick,81,,normal,RSSSF
-2004-0120,Botafogo (Camarões),Nso Nde Patrick,18,,normal,RSSSF
-2004-0120,Botafogo (Camarões),Nso Nde Patrick,79,,normal,RSSSF
-2004-0120,Botafogo (Camarões),Atugar Banabas,27,,normal,RSSSF
+2004-0120,Botafogo de Buéa,Nso Nde Patrick,18,,normal,RSSSF
+2004-0120,Botafogo de Buéa,Nso Nde Patrick,79,,normal,RSSSF
+2004-0120,Botafogo de Buéa,Atugar Banabas,27,,normal,RSSSF
 2004-0120,PWD Bamenda,Andongcho Mathew,19,,normal,RSSSF
 2004-0120,PWD Bamenda,Brownson Berka,49,,normal,RSSSF
 2004-0121,Unisport du Haut-Nkam,Kengne Maurice,15,,normal,RSSSF
@@ -253,7 +253,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0127,PWD Bamenda,Batchom Cyprien,21,,penalti,RSSSF
 2004-0127,PWD Bamenda,Noa Nicaise,89,,normal,RSSSF
 2004-0127,Canon Yaoundé,Maemble Ferdinand,31,,normal,RSSSF
-2004-0128,Botafogo (Camarões),Atugar Banabas,16,,normal,RSSSF
+2004-0128,Botafogo de Buéa,Atugar Banabas,16,,normal,RSSSF
 2004-0129,Mount Cameroon,Jama Mba Robert,25,,normal,RSSSF
 2004-0129,Mount Cameroon,Elong Jacques,60,,normal,RSSSF
 2004-0129,Cintra Yaoundé,Mpouam Rodrigue,32,,normal,RSSSF
@@ -285,7 +285,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0141,PWD Bamenda,Andongcho Mathew,69,,normal,RSSSF
 2004-0141,PWD Bamenda,Akeyuk Martin,72,,normal,RSSSF
 2004-0142,Canon Yaoundé,Nnoma Ambassa Georges,53,,normal,RSSSF
-2004-0143,Botafogo (Camarões),Nso Nde Patrick,77,,normal,RSSSF
+2004-0143,Botafogo de Buéa,Nso Nde Patrick,77,,normal,RSSSF
 2004-0143,Bamboutos Mbouda,Moukoko,55,,normal,RSSSF
 2004-0145,Espérance Guider,Ambe Numfor Sylvestre,16,,normal,RSSSF
 2004-0145,Espérance Guider,Ambe Numfor Sylvestre,52,,normal,RSSSF
@@ -311,9 +311,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0151,Kadji Sport Academy,Djankeu Osée,25,,normal,RSSSF
 2004-0152,Mount Cameroon,Mba Jama,60,,normal,RSSSF
 2004-0153,Unisport du Haut-Nkam,Dona Ndoh,72,,normal,RSSSF
-2004-0153,Botafogo (Camarões),Eyong Anderson,5,,normal,RSSSF
-2004-0153,Botafogo (Camarões),Eyong Anderson,44,,normal,RSSSF
-2004-0153,Botafogo (Camarões),Nyo'o,89,,normal,RSSSF
+2004-0153,Botafogo de Buéa,Eyong Anderson,5,,normal,RSSSF
+2004-0153,Botafogo de Buéa,Eyong Anderson,44,,normal,RSSSF
+2004-0153,Botafogo de Buéa,Nyo'o,89,,normal,RSSSF
 2004-0154,Kadji Sport Academy,Mudze,3,,normal,RSSSF
 2004-0154,Kadji Sport Academy,Mawaye Joseph,2,,normal,RSSSF
 2004-0154,Kadji Sport Academy,Avellin Andre,85,,normal,RSSSF
@@ -330,7 +330,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0158,Kadji Sport Academy,Siani Sebastien,38,,normal,RSSSF
 2004-0159,Espérance Guider,Mohaman Sani,78,,normal,RSSSF
 2004-0160,PWD Bamenda,Ambadiang Francis,40,,normal,RSSSF
-2004-0162,Botafogo (Camarões),Kondjongo,,,normal,RSSSF
+2004-0162,Botafogo de Buéa,Kondjongo,,,normal,RSSSF
 2004-0162,Espérance Guider,Baidam Lenekourman,,,normal,RSSSF
 2004-0162,Espérance Guider,Hele Hele Issac,,,normal,RSSSF
 2004-0163,University FC Ngaoundéré,Moustapha Garou,63,,normal,RSSSF
@@ -346,11 +346,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0169,Mount Cameroon,Jama Mba Robert,84,,normal,RSSSF
 2004-0170,Unisport du Haut-Nkam,Kengne,47,,penalti,RSSSF
 2004-0171,Espérance Guider,Bouba Benoît,53,,normal,RSSSF
-2004-0172,Botafogo (Camarões),Epote,41,,normal,RSSSF
-2004-0172,Botafogo (Camarões),Nansi,88,,normal,RSSSF
+2004-0172,Botafogo de Buéa,Epote,41,,normal,RSSSF
+2004-0172,Botafogo de Buéa,Nansi,88,,normal,RSSSF
 2004-0172,Victoria United,Kouemaha Dorge,19,,normal,RSSSF
 2004-0175,Kadji Sport Academy,Mawaye Joseph,26,,normal,RSSSF
-2004-0175,Botafogo (Camarões),Sinang,60,,normal,RSSSF
+2004-0175,Botafogo de Buéa,Sinang,60,,normal,RSSSF
 2004-0176,PWD Bamenda,Nkambfu Gilbert,12,,normal,RSSSF
 2004-0176,PWD Bamenda,Obi Emmanuel,28,,normal,RSSSF
 2004-0176,PWD Bamenda,Andongcho Mathew,31,,normal,RSSSF
@@ -367,8 +367,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0181,Espérance Guider,Eric Djendoroum,3,,normal,RSSSF
 2004-0181,Espérance Guider,Baidam Lenekourman,39,,penalti,RSSSF
 2004-0182,Unisport du Haut-Nkam,Nyom Nyom Aloys,49,,normal,RSSSF
-2004-0183,Botafogo (Camarões),Eyong Enow Anderson,45,,normal,RSSSF
-2004-0183,Botafogo (Camarões),Ntui Augustine,53,,normal,RSSSF
+2004-0183,Botafogo de Buéa,Eyong Enow Anderson,45,,normal,RSSSF
+2004-0183,Botafogo de Buéa,Ntui Augustine,53,,normal,RSSSF
 2004-0183,PWD Bamenda,Elad Henry,32,,normal,RSSSF
 2004-0184,Espérance Guider,Baïdam Lenekourman,78,,penalti,RSSSF
 2004-0187,Victoria United,Ncha Paul,1,,normal,RSSSF
@@ -389,7 +389,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0195,Espérance Guider,Djendoroum Eric,35,,normal,RSSSF
 2004-0195,Espérance Guider,Ambassoua,37,,normal,RSSSF
 2004-0195,Espérance Guider,Hele Hele Isaac,50,,normal,RSSSF
-2004-0196,Botafogo (Camarões),Nansi Nouyep Blaise,35,,normal,RSSSF
+2004-0196,Botafogo de Buéa,Nansi Nouyep Blaise,35,,normal,RSSSF
 2004-0197,Kadji Sport Academy,Guinano Bani,7,,normal,RSSSF
 2004-0197,Kadji Sport Academy,Jean Michel Kengne,78,,normal,RSSSF
 2004-0197,Mount Cameroon,Robert Mba Jama,46,,normal,RSSSF
@@ -407,8 +407,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0201,Victoria United,Eyong Elias Ashu,65,,normal,RSSSF
 2004-0201,Victoria United,Ncha Paul Ncha,87,,normal,RSSSF
 2004-0201,Victoria United,Ncha Paul Ncha,88,,normal,RSSSF
-2004-0201,Botafogo (Camarões),Wose Elimbe Jacky,10,,normal,RSSSF
-2004-0201,Botafogo (Camarões),Mboudga Pascal,23,,normal,RSSSF
+2004-0201,Botafogo de Buéa,Wose Elimbe Jacky,10,,normal,RSSSF
+2004-0201,Botafogo de Buéa,Mboudga Pascal,23,,normal,RSSSF
 2004-0202,Mount Cameroon,Jama Mba Robert,29,,penalti,RSSSF
 2004-0202,Mount Cameroon,Jama Mba Robert,57,,normal,RSSSF
 2004-0202,Mount Cameroon,Jama Mba Robert,83,,normal,RSSSF

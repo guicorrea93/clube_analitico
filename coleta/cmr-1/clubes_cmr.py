@@ -2,7 +2,9 @@
 
 Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seção 4):
 - nome pelo qual o clube é conhecido, com a cidade quando é o costume ("Canon Yaoundé", "Coton Sport", "Union Douala");
-- nome que já existe em outro país leva o país ("Botafogo (Camarões)", "Santos (Camarões)");
+- nome que já existe em outro país leva o país ("Santos (Camarões)"), ou a cidade quando há dois no país: o Botafogo de
+  Buéa (2004) e o Botafogo de Douala (2015-2016) são dois clubes (a kam2014 traz os dois na mesma página: "Botafogo
+  (Buéa)" e "Botafogo FC (Douala)"; decisão D-66 b do Guilherme, 09/12/2026);
 - o mesmo clube com outro nome é um só, com o nome atual; os nomes antigos ficam no nomes_fonte:
   - Union Douala = Union Sportive de Douala; Tonnerre Yaoundé = Tonnerre Kalara Club; Coton Sport = Cotonsport de
     Garoua; Panthère du Ndé = Panthère de Bangangté; Unisport du Haut-Nkam = Unisport de Bafang; University FC de
@@ -89,7 +91,9 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Scorpion Bey", r"scorpion( fc)?( de)?( bey| be)?$", ("Bey", "Norte"), 1960, 2100),
     ("APEJES Academy", r"apejes", ("Mfou", "Centro"), 1960, 2100),
     ("Cosmos Bafia", r"cosmos( fa| de)?( bafia)?$", ("Bafia", "Centro"), 1960, 2100),
-    ("Botafogo (Camarões)", r"botafogo", DLA, 1960, 2100),
+    ("Botafogo de Buéa", r"botafogo( de)? bu[eé]a", ("Buea", SO), 1960, 2100),   # D-66 b
+    ("Botafogo de Buéa", r"botafogo", ("Buea", SO), 1960, 2010),
+    ("Botafogo de Douala", r"botafogo", DLA, 2011, 2100),
     ("Lion Blessé", r"lion blesse", ("Fotouni", OES), 1960, 2100),
     ("Dragon Yaoundé", r"dragon( fc| club)?( yaounde)?$", YAO, 1960, 2100),
     ("UMS de Loum", r"ums( de loum)?$", ("Loum", "Litoral"), 1960, 2100),
@@ -137,7 +141,7 @@ def clube(nome: str, ano: int, cidade: str | None = None) -> str | None:
     """Nome de exibição do clube para a grafia `nome` numa edição de `ano` (None: não reconhecido)."""
     if not nome:
         return None
-    nome = re.sub(r"\((Moungo|Menoua)\)", r"\1", nome)   # "Aigle Royal (Moungo)": o parêntese diz qual Aigle
+    nome = re.sub(r"\((Moungo|Menoua|Bu[eé]a)\)", r"\1", nome)   # "Aigle Royal (Moungo)", "Botafogo (Buéa)": diz qual
     nome = re.sub(r"\s*\((\d+ ag|[^)]*)\)\s*$", lambda m: "" if "ag" in m.group(1) else "", nome)   # "(Garoua)"
     nome = re.sub(r"[*]+$", "", nome).strip()
     nome = re.sub(r"\s+(FC|SC)$", "", nome)

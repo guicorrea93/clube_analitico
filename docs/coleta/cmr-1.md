@@ -20,7 +20,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 1964 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Oryx Douala | sem jogos (só o campeão) |
 | 1965 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Oryx Douala | sem jogos (só o campeão) |
 | 1966 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Diamant Yaoundé | sem jogos (só o campeão) |
-| 1967 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Oryx Douala | sem jogos (só o campeão) |
+| 1967 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Oryx Douala | sem jogos (só o campeão e o vice) |
 | 1968 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Caïman Douala | sem jogos (só o campeão) |
 | 1969 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Union Douala | sem jogos (só o campeão) |
 | 1969/70 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Canon Yaoundé | sem jogos (só o campeão) |
@@ -29,8 +29,8 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 1972/73 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Léopard Douala | sem jogos (só o campeão) |
 | 1973/74 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Canon Yaoundé | sem jogos (só o campeão) |
 | 1974/75 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Caïman Douala | sem jogos (só o campeão) |
-| 1975/76 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Union Douala | sem jogos (só o campeão) |
-| 1976/77 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Canon Yaoundé | sem jogos (só o campeão) |
+| 1975/76 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Union Douala | sem jogos (só o campeão e o vice) |
+| 1976/77 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Canon Yaoundé | sem jogos (só o campeão e o vice) |
 | 1977/78 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Union Douala | sem jogos (só o campeão) |
 | 1978/79 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Canon Yaoundé | sem jogos (só a classificação incompleta) |
 | 1979/80 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Canon Yaoundé | sem jogos (só a classificação incompleta) |
@@ -74,8 +74,8 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 2018 | 18 | 306 (306) | 575 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2019 | 18 | 174 (174) | 320 | 0 | 4 / 0 | UMS de Loum | 2 grupos + grupos do título e do rebaixamento |
 | 2019/20 | 18 | 261 (261) | 523 | 0 | 1 / 0 | PWD Bamenda | pontos corridos |
-| 2020/21 | 21 | 207 (207) | 441 | 4 | 2 / 0 | Coton Sport | 2 grupos + jogos de classificação + desempate + mata-mata |
-| 2022 | 25 | 293 (293) | 694 | 2 | 2 / 0 | Coton Sport | 2 grupos + jogos de classificação + desempate + mata-mata |
+| 2020/21 | 21 | 207 (207) | 441 | 4 | 2 / 0 | Coton Sport | 2 grupos + desempate + mata-mata |
+| 2022 | 25 | 293 (293) | 694 | 2 | 2 / 0 | Coton Sport | 2 grupos + desempate + mata-mata |
 | 2022/23 | 22 | 227 (227) | 484 | 0 | 3 / 0 | Coton Sport | 2 grupos + desempate + fase final |
 | 2023/24 | 19 | 246 (246) | 517 | 0 | 4 / 0 | Victoria United | 2 grupos + grupos do título e do rebaixamento |
 | 2024/25 | 16 | 244 (244) | 534 | 0 | 1 / 0 | Colombe Sportive | pontos corridos |

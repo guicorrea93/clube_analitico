@@ -152,7 +152,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "ogol jogo a jogo (2005 em diante, fora 2013 a 2016).",
         "Identidade a conferir: os dois Aigle Royal (\"Aigle\" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a "
         "2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = "
-        "Unisport de Bafang.",
+        "Unisport de Bafang. O Botafogo de Buéa (2004) e o de Douala (2015-2016) são dois clubes (D-66 b).",
+        "Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a "
+        "Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o acesso. "
+        "Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.",
     ],
     "tan-1": [
         "1965 a 1998: só o campeão (1966 a 1982 e 1990 a 1995), só os primeiros colocados (1965, 1983, 1995/96) ou só a "

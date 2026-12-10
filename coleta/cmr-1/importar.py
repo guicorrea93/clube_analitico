@@ -35,7 +35,7 @@ from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
               "Desempate do 6º lugar": 0, "Desempate do 9º lugar": 0, "Fase final": 2, "Mata-mata final": 3,
-              "Quartas de final": 4, "Semifinal": 5, "Jogos de classificação": 0, "Jogos de classificação": 0, "Jogos de classificação": 0, "Final": 6, "Desempate do título": 6}
+              "Quartas de final": 4, "Semifinal": 5, "Disputa do 3º lugar": 5, "Jogos de classificação": 0, "Final": 6, "Desempate do título": 6}
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 
@@ -453,7 +453,7 @@ def gravar(eds: list[dict]) -> None:
             formato_ = "temporada não terminada" + (f" ({e.incompleta})" if e.incompleta else "")
         elif e.sem_jogos:
             formato_ = ("sem jogos (só a tabela final)" if e.tabelas or e.hist else "sem jogos (só a classificação incompleta)"
-                        if e.parcial else "sem jogos (só o campeão)" if True else "sem jogos (só o campeão e o vice)")
+                        if e.parcial else "sem jogos (só o campeão)" if not vice else "sem jogos (só o campeão e o vice)")
         else:
             formato_ = e.incompleta or formato(ordem_f, L["fases"], e.temporada)
         d["formato"] = formato_

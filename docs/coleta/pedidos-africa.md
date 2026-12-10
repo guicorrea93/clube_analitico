@@ -779,3 +779,31 @@ várias ligas. Teste de carga das 13 juntas numa cópia do banco: todas "-> OK".
 `revisao/AFA/datas_fora.py`: as mesmas 4 temporadas. `revisao/AFC/datas_antes_r1.py`: só a RD Congo 2005/06 (COD1-003).
 
 **Próximo:** Camarões (CMR1-002, 003, 004, 001), depois RD Congo, Angola, Sudão, Mali e Tanzânia.
+
+## Correções da revisão de 03/12 — Camarões — 10/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/plano-coleta-africa.md`.
+
+**Pedido ao banco:** recarregar `cmr-1`. Teste de carga das 13 ligas juntas numa cópia do banco: todas "-> OK".
+
+**Ids corrigidos:**
+- CMR1-002: o leitor da lista de campeões agora lê o "[runners-up: ...]". Vices de 1975/76 (Racing Bafoussam), 1976/77
+  (Caïman Douala) e também 1967 (Caïman Douala), com o formato "sem jogos (só o campeão e o vice)".
+- CMR1-003: 2020/21 e 2022, a fase passa a ser "Disputa do 3º lugar" (mata-mata, jogo único), entre a semifinal e a
+  final; antes era "Jogos de classificação", em 2º lugar.
+- CMR1-004: sem mudança. Fica a data da RSSSF em Camarões 2017 e 2018 e na Nigéria 2008/09.
+  - A única 3ª fonte achada dá a data da RSSSF: a Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03; o ogol dá 12/03.
+  - O worldfootball.net recusa o acesso (402). A Wikipédia en de 2018 e a da Nigéria 2008-09 não têm os jogos.
+  - Anotado nas pendências da liga.
+- CMR1-001 (D-66 b): Botafogo de Buéa (2004) e Botafogo de Douala (2015-2016) são dois clubes. "(Buéa)" no nome diz qual
+  é, como "(Moungo)" e "(Menoua)" no Aigle Royal.
+
+**Varreduras** (cópia do banco com as 13 ligas):
+- `revisao/tela/varredura.py`: 735 -> 733. Saíram as 2 "fase fora de ordem" de Camarões (2020/21 e 2022).
+  - Os 2 "pódio x final" dessas temporadas ficam como falso positivo: a varredura toma a última fase pela data, que é a
+    disputa do 3º lugar; o campeão e o vice são os da final.
+  - Os vices novos (1967, 1975/76, 1976/77) entram em "na classificação sem jogar", como os campeões dessas edições
+    sem jogos.
+- `revisao/tela/datas_repetidas.py`: 65 edições, as mesmas.
+
+**Próximo:** RD Congo (COD1-003, 004, 001, 002, 007, 009), depois Angola, Sudão, Mali e Tanzânia.

@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 66, de 1961 a 2026; 37 sem jogos.
 - **Jogos:** 6804 (6751 com placar); **gols:** 13633; **gols com autor:** 1136 (8%); **cartões:** 0.
-- **Clubes:** 85; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Clubes:** 86; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 675 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c473fc96.
+- **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** 1ª divisão camaronesa (hoje Elite One) de 1961 a 2026, como a lista de campeões da RSSSF, sem o campeonato territorial da era colonial e sem as ligas do Camarões anglófono até 1972. Pontos 2-1-0 (vitória, empate, derrota) até 1987/88 e de 1991 a 1994; 3-1-0 em 1988/89, 1989/90 e desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -70,7 +70,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1961 a 1977/78: 1 clubes
+- 1961 a 1966: 1 clubes
+- 1967: 2 clubes
+- 1968 a 1974/75: 1 clubes
+- 1975/76 a 1976/77: 2 clubes
+- 1977/78: 1 clubes
 - 1978/79: 2 clubes
 - 1979/80: 1 clubes
 - 1981: 4 clubes
@@ -114,7 +118,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1961 a 1977/78: sem jogos (só o campeão)
+- 1961 a 1966: sem jogos (só o campeão)
+- 1967: sem jogos (só o campeão e o vice)
+- 1968 a 1974/75: sem jogos (só o campeão)
+- 1975/76 a 1976/77: sem jogos (só o campeão e o vice)
+- 1977/78: sem jogos (só o campeão)
 - 1978/79 a 1981/82: sem jogos (só a classificação incompleta)
 - 1982/83: sem jogos (só a tabela final)
 - 1983/84: sem jogos (só a classificação incompleta)
@@ -137,7 +145,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011/12 a 2018: pontos corridos
 - 2019: 2 grupos + grupos do título e do rebaixamento
 - 2019/20: pontos corridos
-- 2020/21 a 2022: 2 grupos + jogos de classificação + desempate + mata-mata
+- 2020/21 a 2022: 2 grupos + desempate + mata-mata
 - 2022/23: 2 grupos + desempate + fase final
 - 2023/24: 2 grupos + grupos do título e do rebaixamento
 - 2024/25 a 2026: pontos corridos
@@ -146,8 +154,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 2004: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
 - 2019: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
-- 2020/21: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Desempate do rebaixamento (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2022: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Desempate do rebaixamento (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2020/21: Primeira fase (grupos, 2 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2022: Primeira fase (grupos, 2 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2022/23: Primeira fase (grupos, 2 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final (liga)
 - 2023/24: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
 
@@ -232,7 +240,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1964 | Oryx Douala | — |
 | 1965 | Oryx Douala | — |
 | 1966 | Diamant Yaoundé | — |
-| 1967 | Oryx Douala | — |
+| 1967 | Oryx Douala | Caïman Douala |
 | 1968 | Caïman Douala | — |
 | 1969 | Union Douala | — |
 | 1969/70 | Canon Yaoundé | — |
@@ -241,8 +249,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1972/73 | Léopard Douala | — |
 | 1973/74 | Canon Yaoundé | — |
 | 1974/75 | Caïman Douala | — |
-| 1975/76 | Union Douala | — |
-| 1976/77 | Canon Yaoundé | — |
+| 1975/76 | Union Douala | Racing Bafoussam |
+| 1976/77 | Canon Yaoundé | Caïman Douala |
 | 1977/78 | Union Douala | — |
 | 1978/79 | Canon Yaoundé | Dynamo Douala |
 | 1979/80 | Canon Yaoundé | — |
@@ -434,7 +442,9 @@ Identidade dos clubes camaroneses: cada grafia de cada fonte -> nome de exibiç�
 
 Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seção 4):
 - nome pelo qual o clube é conhecido, com a cidade quando é o costume ("Canon Yaoundé", "Coton Sport", "Union Douala");
-- nome que já existe em outro país leva o país ("Botafogo (Camarões)", "Santos (Camarões)");
+- nome que já existe em outro país leva o país ("Santos (Camarões)"), ou a cidade quando há dois no país: o Botafogo de
+  Buéa (2004) e o Botafogo de Douala (2015-2016) são dois clubes (a kam2014 traz os dois na mesma página: "Botafogo
+  (Buéa)" e "Botafogo FC (Douala)"; decisão D-66 b do Guilherme, 09/12/2026);
 - o mesmo clube com outro nome é um só, com o nome atual; os nomes antigos ficam no nomes_fonte:
   - Union Douala = Union Sportive de Douala; Tonnerre Yaoundé = Tonnerre Kalara Club; Coton Sport = Cotonsport de
     Garoua; Panthère du Ndé = Panthère de Bangangté; Unisport du Haut-Nkam = Unisport de Bafang; University FC de
@@ -461,7 +471,8 @@ ano_inicio da temporada.
 - 2010/11: a RSSSF só traz a tabela; os jogos vêm do ogol, que junta o Union e o Caïman Douala num clube só (os jogos dos dois ficam de fora).
 - 2001: a classificação é a tabela oficial da FECAFOOT, que não fecha com os jogos (a página traz também a tabela pelos resultados conhecidos).
 - Autores dos gols só em 2004 e 2005; artilheiros só desses dois anos; cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2005 em diante, fora 2013 a 2016).
-- Identidade a conferir: os dois Aigle Royal ("Aigle" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = Unisport de Bafang.
+- Identidade a conferir: os dois Aigle Royal ("Aigle" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = Unisport de Bafang. O Botafogo de Buéa (2004) e o de Douala (2015-2016) são dois clubes (D-66 b).
+- Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o acesso. Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cmr-1.md`):
 

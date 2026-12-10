@@ -157,7 +157,7 @@ _POR["2004"].trechos = [("kam04", 0, 654), ("kam04", 658, 834)]
 _POR["2004"].fases = [(r"^Super Ligue Nationale", "Fase final"), (r"^Ligue Nationale", "Grupo do rebaixamento")]
 # 2020/21 e 2022: mata-mata depois dos grupos
 for _t in ("2020/21", "2022"):
-    _POR[_t].fases = [(r"^Semifinals", "Semifinal"), (r"^Third Place Match", "Jogos de classificação"),
+    _POR[_t].fases = [(r"^Semifinals", "Semifinal"), (r"^Third Place Match", "Disputa do 3º lugar"),   # CMR1-003
                       (r"^Relegation Playoff", "Desempate do rebaixamento")]
 _POR["2022/23"].fases += [(r"^Relegation Playoff", "Desempate do rebaixamento")]
 # 1961: a página só traz o campeão e os participantes

@@ -367,8 +367,9 @@ def parcial(e: Edicao) -> list[dict]:
 # ------------------------------------------------------------------------------------------------ campeões
 
 def campeoes() -> dict[str, tuple[str, str]]:
-    """kamchamp.html, desde a independência: temporada -> (campeão, ""), sem a cidade entre parênteses nem as notas; o
-    "1960" é o mesmo campeonato de 1961 (fica fora)."""
+    """kamchamp.html, desde a independência: temporada -> (campeão, vice), sem a cidade entre parênteses nem as notas; o
+    vice só onde a lista o dá ("[runners-up: Racing Club (Bafoussam)]": 1967, 1975/76, 1976/77; CMR1-002); o "1960" é o
+    mesmo campeonato de 1961 (fica fora)."""
     saida: dict[str, tuple[str, str]] = {}
     ls = linhas("kamchamp")
     ini = next(i for i, l in enumerate(ls) if l.strip() == "since independence")
@@ -376,9 +377,11 @@ def campeoes() -> dict[str, tuple[str, str]]:
         m = re.match(r"^(\d{4}(?:/\d{2})?)\s+(\S.*?)\s*$", l)
         if not m or m.group(1) == "1960":
             continue
+        mv = re.search(r"\[runners-up:\s*([^\]]+)\]", m.group(2), re.I)
+        vice = re.sub(r"\s*\([^)]*\)\s*$", "", mv.group(1)).strip() if mv else ""
         nome = re.sub(r"\s*\[[^\]]*\]", "", m.group(2))
         nome = re.sub(r"\s*\([^)]*\)\s*$", "", nome).strip()
-        saida[m.group(1)] = (nome, "")
+        saida[m.group(1)] = (nome, vice)
     return saida
 
 

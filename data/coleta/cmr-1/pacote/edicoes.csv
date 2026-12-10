@@ -5,7 +5,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1964,1964,1964,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Oryx Douala,,,a RSSSF só traz o campeão
 1965,1965,1965,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Oryx Douala,,,a RSSSF só traz o campeão
 1966,1966,1966,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Diamant Yaoundé,,,a RSSSF só traz o campeão
-1967,1967,1967,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Oryx Douala,,,a RSSSF só traz o campeão
+1967,1967,1967,Championnat du Cameroun (Elite One),2,2,,,sem jogos (só o campeão e o vice),Oryx Douala,Caïman Douala,,a RSSSF só traz o campeão
 1968,1968,1968,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Caïman Douala,,,a RSSSF só traz o campeão
 1969,1969,1969,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Union Douala,,,a RSSSF só traz o campeão
 1969/70,1969,1970,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Canon Yaoundé,,,a RSSSF só traz o campeão
@@ -14,8 +14,8 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1972/73,1972,1973,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Léopard Douala,,,a RSSSF só traz o campeão
 1973/74,1973,1974,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Canon Yaoundé,,,a RSSSF só traz o campeão
 1974/75,1974,1975,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Caïman Douala,,,a RSSSF só traz o campeão
-1975/76,1975,1976,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Union Douala,,,a RSSSF só traz o campeão
-1976/77,1976,1977,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Canon Yaoundé,,,a RSSSF só traz o campeão
+1975/76,1975,1976,Championnat du Cameroun (Elite One),2,2,,,sem jogos (só o campeão e o vice),Union Douala,Racing Bafoussam,,a RSSSF só traz o campeão
+1976/77,1976,1977,Championnat du Cameroun (Elite One),2,2,,,sem jogos (só o campeão e o vice),Canon Yaoundé,Caïman Douala,,a RSSSF só traz o campeão
 1977/78,1977,1978,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só o campeão),Union Douala,,,a RSSSF só traz o campeão
 1978/79,1978,1979,Championnat du Cameroun (Elite One),2,2,,,sem jogos (só a classificação incompleta),Canon Yaoundé,Dynamo Douala,,a RSSSF só traz a classificação incompleta (só os primeiros colocados)
 1979/80,1979,1980,Championnat du Cameroun (Elite One),1,2,,,sem jogos (só a classificação incompleta),Canon Yaoundé,,,a RSSSF só traz a classificação incompleta (só os primeiros colocados)
@@ -59,8 +59,8 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 2018,2018,2018,Championnat du Cameroun (Elite One),18,3,,,pontos corridos,Coton Sport,UMS de Loum,RSSSF; ogol; Wikipédia,
 2019,2019,2019,Championnat du Cameroun (Elite One),18,3,,,2 grupos + grupos do título e do rebaixamento,UMS de Loum,Coton Sport,RSSSF; ogol; Wikipédia,
 2019/20,2019,2020,Championnat du Cameroun (Elite One),18,3,,,pontos corridos,PWD Bamenda,Coton Sport,RSSSF; ogol; Wikipédia,"abandonado em 12/05/2020 (pandemia de Covid-19); o PWD Bamenda foi declarado campeão, sem rebaixamento"
-2020/21,2020,2021,Championnat du Cameroun (Elite One),21,3,,,2 grupos + jogos de classificação + desempate + mata-mata,Coton Sport,APEJES Academy,RSSSF; ogol,
-2022,2022,2022,Championnat du Cameroun (Elite One),25,3,,,2 grupos + jogos de classificação + desempate + mata-mata,Coton Sport,Eding Sport,RSSSF; ogol,
+2020/21,2020,2021,Championnat du Cameroun (Elite One),21,3,,,2 grupos + desempate + mata-mata,Coton Sport,APEJES Academy,RSSSF; ogol,
+2022,2022,2022,Championnat du Cameroun (Elite One),25,3,,,2 grupos + desempate + mata-mata,Coton Sport,Eding Sport,RSSSF; ogol,
 2022/23,2022,2023,Championnat du Cameroun (Elite One),22,3,,,2 grupos + desempate + fase final,Coton Sport,Bamboutos Mbouda,RSSSF; ogol; Wikipédia,
 2023/24,2023,2024,Championnat du Cameroun (Elite One),19,3,,,2 grupos + grupos do título e do rebaixamento,Victoria United,Coton Sport,RSSSF; ogol,
 2024/25,2024,2025,Championnat du Cameroun (Elite One),16,3,,,pontos corridos,Colombe Sportive,Panthère du Ndé,RSSSF; ogol; Wikipédia,
