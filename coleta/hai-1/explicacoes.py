@@ -19,4 +19,9 @@ EXPLICACOES: dict[str, list[str]] = {
                      "um jogo a menos ou um resultado diferente da tabela"],
     "2005/06 Fermeture": ["a página avisa que os oito jogos dados como derrota 0-3 ao Dynamite valem com os gols descartados "
                           "nos desempates: Don Bosco e Victory com um gol de diferença entre os jogos e a tabela"],
+    # HAI1-005: a RSSSF põe o Victory SC em Jacmel só em 2013 e 2014 (Port-au-Prince até 2010); a Wikipédia en o põe em
+    # Port-au-Prince hoje (e em Jacmel na temporada 2010/11). Sem fonte que confirme a mudança: o mesmo clube
+    "2013": ["Victory SC \"(Jacmel)\" na página (Port-au-Prince nas de 2002 a 2010): sem fonte que confirme a mudança de "
+             "cidade, fica o mesmo clube (Victory)"],
+    "2014 Ouverture": ["Victory SC \"(Jacmel)\" na página, excluído: o mesmo clube de Port-au-Prince (ver 2013)"],
 }

@@ -624,3 +624,24 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: Haiti, Costa Rica, Guatemala, El Salvador, Honduras, Panamá,
    México, EUA, Canadá; o CL4-006 do Suriname (baixo) no fim.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco do Haiti (`hai-1`) — 10/12/2026
+
+1. **O que foi feito:** os 2 ids do Haiti que sobraram (os outros 3 do bloco já estavam feitos: HAI1-001, 002 e 003).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `hai-1` 70 edições, 4.241 jogos, OK; conferência: 0 clubes fora da classificação. Jogos e
+   classificação iguais: varreduras sem mudança (836).
+4. **Pedidos ao banco e ao painel:** recarregar `hai-1` (só a observação da edição de 1996 mudou).
+5. **Ids corrigidos:**
+   - **HAI1-004 (D-42 A):** 1996 segue com o Aigle Noir (lista da RSSSF); a divergência na observação da edição: a
+     Wikipédia (en e fr) dá o título ao Racing FC (Gonaïves), vencedor da final contra o Tempête; a nota [*2] da lista da
+     RSSSF diz que isso parece incorreto.
+   - **HAI1-005:** sem confirmação, o Victory segue um clube só. As páginas da RSSSF de 2013 e 2014 dizem "Victory SC
+     (Jacmel)" (Port-au-Prince de 2002 a 2010); a Wikipédia en põe o clube em Port-au-Prince hoje (e em Jacmel na
+     temporada 2010/11); não achei fonte que diga que o clube mudou de cidade ou que o de Jacmel é outro. A dúvida fica
+     no relatório (`explicacoes.EXPLICACOES`, 2013 e 2014 Ouverture).
+6. **Onde segui outra coisa que a sugestão do revisor:** nada (o HAI1-005 pedia separar só se confirmado).
+7. **O que falta:** o bloco de cada liga, na ordem do plano: Costa Rica, Guatemala, El Salvador, Honduras, Panamá, México,
+   EUA, Canadá; o CL4-006 do Suriname (baixo) no fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

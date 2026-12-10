@@ -185,7 +185,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 1996
 
-- sem página da RSSSF: só o campeão e o vice da lista
+- sem página da RSSSF: só o campeão e o vice da lista; divergência (D-42 A): a Wikipédia (en e fr) dá o título de 1996 ao Racing FC (Gonaïves), vencedor da final contra o Tempête; a nota [*2] da lista da RSSSF diz que isso parece incorreto
 
 ### 1997
 
@@ -354,6 +354,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 2013
 
+- Victory SC "(Jacmel)" na página (Port-au-Prince nas de 2002 a 2010): sem fonte que confirme a mudança de cidade, fica o mesmo clube (Victory)
 - abandonado/suspenso, sem valer — AS Mirebalais Racing Club Haïtien (2013-04-21): abandoned at 1-0 due to rain
 - abandonado/suspenso, sem valer — FICA Tempête (2013-05-22): abandoned due to bad weather
 - abandonado/suspenso, sem valer — FICA AS Mirebalais (2013-05-29): abandoned at 0-0 due to bad weather
@@ -363,6 +364,7 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 
 ### 2014 Ouverture
 
+- Victory SC "(Jacmel)" na página, excluído: o mesmo clube de Port-au-Prince (ver 2013)
 - não jogado — Violette AS Capoise (2014-02-22)
 - não jogado — FICA Victory (2014-02-23)
 - não jogado — Valencia de Léogâne Racing Club Haïtien (2014-02-23)

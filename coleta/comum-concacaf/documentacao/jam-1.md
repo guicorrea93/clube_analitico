@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 5672 (5651 com placar); **gols:** 13356; **gols com autor:** 2461 (18%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
+- **No banco:** ainda não; **último commit do pacote:** 74715107.
 - **Observação da competição:** National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora.
 
 ## 2. Edições, fontes e regras

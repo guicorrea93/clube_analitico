@@ -221,7 +221,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1992/93: jogos incompletos: só os jogos que a página traz (fase final)
 - 1993/94: jogos incompletos: só os jogos que a página traz (fase final)
 - 1994/95: sem página da RSSSF: só o campeão e o vice da lista
-- 1996: sem página da RSSSF: só o campeão e o vice da lista
+- 1996: sem página da RSSSF: só o campeão e o vice da lista; divergência (D-42 A): a Wikipédia (en e fr) dá o título de 1996 ao Racing FC (Gonaïves), vencedor da final contra o Tempête; a nota [*2] da lista da RSSSF diz que isso parece incorreto
 - 1997: jogos incompletos: só os jogos que a página traz (fase final)
 - 1998: sem página da RSSSF: só o campeão e o vice da lista
 - 1999: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
@@ -356,11 +356,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/hai-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 5)
 
 - **2003 Ouverture:** a rodada 9 foi adiada e os jogos dela não estão na página (a tabela publicada os conta): Cavaly, AS Capoise, Violette e Valencia com um ou dois jogos a menos
 - **2003 Clôture:** jogos adiados que a página não completa ("FICA ppd Baltimore"): Zénith, Cavaly, Baltimore e FICA com um jogo a menos ou um resultado diferente da tabela
 - **2005/06 Fermeture:** a página avisa que os oito jogos dados como derrota 0-3 ao Dynamite valem com os gols descartados nos desempates: Don Bosco e Victory com um gol de diferença entre os jogos e a tabela
+- **2013:** Victory SC "(Jacmel)" na página (Port-au-Prince nas de 2002 a 2010): sem fonte que confirme a mudança de cidade, fica o mesmo clube (Victory)
+- **2014 Ouverture:** Victory SC "(Jacmel)" na página, excluído: o mesmo clube de Port-au-Prince (ver 2013)
 
 ### Identidade dos clubes
 

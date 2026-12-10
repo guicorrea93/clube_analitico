@@ -136,9 +136,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
    de cada id no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", "Errado no ar",
    depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581), o bloco de
-   Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011);
-   lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já não têm
-   id aberto; Haiti, Costa Rica, Guatemala, El Salvador, Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
+   Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011; no
+   GitHub, 74715107) e o do Haiti (HAI1-004, HAI1-005); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o
+   bloco de cada liga (Curaçao e Suriname já não têm id aberto; Costa Rica, Guatemala, El Salvador, Honduras, Panamá,
+   México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 

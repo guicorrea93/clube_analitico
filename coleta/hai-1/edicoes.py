@@ -260,3 +260,9 @@ for _t, _c, _v, _comp in lista():
         _ed.obs = ""
         _ed.incompleta = "só os jogos que a página traz (fase final)"
     EDICOES.append(_ed)
+
+# 1996 (HAI1-004, D-42 A): o Aigle Noir, como a lista da RSSSF, com a divergência na observação
+_e96 = next(x for x in EDICOES if x.temporada == "1996")
+_e96.obs = "; ".join(x for x in (_e96.obs, "divergência (D-42 A): a Wikipédia (en e fr) dá o título de 1996 ao Racing FC "
+                                 "(Gonaïves), vencedor da final contra o Tempête; a nota [*2] da lista da RSSSF diz que isso "
+                                 "parece incorreto") if x)
