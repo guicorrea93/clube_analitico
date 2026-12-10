@@ -4,9 +4,9 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 **Edições:** 52, uma por temporada, como a lista de campeões da RSSSF (`jamchamp.html`, 50 títulos de 1973/74 a 2025/26). Escopo decidido em 02/12/2026: a National League, hoje Jamaica Premier League; 1978/79 e 2019/20 (abandonadas) entram sem campeão; 1981/82 e 2020/21 (sem campeonato) não têm edição; o All-Island Football Championship (1933/34 e 1951/52, duas finais avulsas) fica fora.
 
-**Edições sem jogos (18) e só com a final (7):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.
+**Edições sem jogos (17) e só com a final (7):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12: a página só tem as tabelas; os jogos vêm do ogol.
 
-**Formatos:** de 1999/00 a 2004/05 a liga em fases com tabela somada e pontos de bônus das finais de turno ("End of Round Final", que ficam numa fase própria, fora da tabela); de 2007/08 a 2012/13, depois de 33 rodadas, grupo do título e grupo do rebaixamento com mais cinco rodadas.
+**Formatos:** de 1999/00 a 2004/05 a liga em fases com tabela somada e pontos de bônus das finais de turno ("End of Round Final", que ficam na fase "Desempate - final de turno", fora da tabela); de 2007/08 a 2012/13, depois de 33 rodadas, grupo do título e grupo do rebaixamento com mais cinco rodadas.
 
 **Fontes:** RSSSF (`data/coleta/jam-1/rsssf/`). A ESPN não cobre a liga jamaicana.
 
@@ -39,7 +39,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 1994/95 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Reno | lista de campeões da RSSSF (campeão e vice) |
 | 1995/96 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Violet Kickers | lista de campeões da RSSSF (campeão e vice) |
 | 1996/97 | 4 | 6 (6) | 25 | 0 | 0 / 0 | Montego Bay United | lista de campeões da RSSSF (campeão e vice) |
-| 1997/98 | 14 | 155 (155) | 411 | 0 | 0 / 0 | Waterhouse | RSSSF (jam98, tabela parcial) |
+| 1997/98 | 14 | 149 (149) | 402 | 0 | 0 / 0 | Waterhouse | RSSSF (jam98, tabela parcial) |
 | 1998/99 | 12 | 130 (134) | 358 | 0 | 0 / 1 | Tivoli Gardens | RSSSF (jam99 + jogos da fase final) |
 | 1999/00 | 10 | 130 (167) | 307 | 10 | 2 / 1 | Harbour View | RSSSF (jam00 + jogos da fase final) |
 | 2000/01 | 10 | 146 (286) | 309 | 0 | 1 / 2 | Arnett Gardens | RSSSF (jam01 + jogos da fase final) |
@@ -50,10 +50,10 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 2005/06 | 12 | 200 (200) | 530 | 211 | 1 / 0 | Waterhouse | RSSSF (jam06) |
 | 2006/07 | 12 | 200 (200) | 501 | 476 | 1 / 0 | Harbour View | RSSSF (jam07) |
 | 2007/08 | 12 | 230 (230) | 514 | 502 | 3 / 0 | Portmore United | RSSSF (jam08 + jogos da fase final) |
-| 2008/09 | 12 | 233 (231) | 515 | 0 | 1 / 2 | Tivoli Gardens | RSSSF (jam09 + jogos da fase final) |
+| 2008/09 | 12 | 233 (230) | 515 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam09 + jogos da fase final) |
 | 2009/10 | 12 | 231 (231) | 446 | 368 | 2 / 1 | Harbour View | RSSSF (jam2010 + jogos da fase final) |
-| 2010/11 | 12 | 230 (232) | 467 | 0 | 0 / 3 | Tivoli Gardens | RSSSF (jam2011 + jogos da fase final) |
-| 2011/12 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Portmore United | RSSSF (jam2012) |
+| 2010/11 | 12 | 230 (230) | 467 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam2011 + jogos da fase final) |
+| 2011/12 | 12 | 228 (228) | 460 | 0 | 3 / 0 | Portmore United | RSSSF (jam2012) |
 | 2012/13 | 12 | 230 (230) | 505 | 0 | 3 / 0 | Harbour View | RSSSF (jam2013 + jogos da fase final) |
 | 2013/14 | 12 | 203 (203) | 428 | 7 | 1 / 0 | Montego Bay United | RSSSF (jam2014 + jogos da fase final) |
 | 2014/15 | 12 | 205 (203) | 511 | 2 | 1 / 0 | Arnett Gardens | RSSSF (jam2015 + jogos da fase final) |
@@ -275,9 +275,6 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 ### 2008/09
 
 - Portmore United e Rivoli United: um jogo a menos nos jogos da página do que na tabela (com um empate)
-- tabela publicada x jogos — jam09:30: Portmore United tabela [33, 19, 10, 4, 41, 17] jogos [32, 19, 9, 4, 40, 16] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — jam09:30: Rivoli United tabela [33, 10, 7, 16, 32, 47] jogos [32, 10, 6, 16, 31, 46] — a outra tabela publicada (jam09) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — jam09:387: Portmore United tabela [38, 20, 12, 6, 44, 21] jogos [37, 20, 11, 6, 43, 20] — faltam 1 jogo(s) do clube na página
 - abandonado/suspenso, sem valer — Reno Boys' Town (2008-09-28): abandoned at 0-0 in 17'
 - abandonado/suspenso, sem valer — Boys' Town Saint George's (2008-10-05): abandoned at 1-1 in 55'
 - abandonado/suspenso, sem valer — Sporting Central Academy Waterhouse (2008-11-16): abandoned at 0-0 in 6' due
@@ -295,10 +292,6 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 ### 2010/11
 
 - Tivoli Gardens e Benfica: dois jogos entre eles faltam na página (a tabela os conta)
-- tabela publicada x jogos — jam2011:30: Tivoli Gardens tabela [33, 17, 10, 6, 47, 26] jogos [31, 15, 10, 6, 39, 24] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — jam2011:30: Benfica de Lime Hall tabela [33, 10, 7, 16, 33, 54] jogos [31, 10, 7, 14, 31, 46] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — jam2011:348: Tivoli Gardens tabela [38, 20, 12, 6, 52, 27] jogos [36, 18, 12, 6, 44, 25] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — jam2011:399: Benfica de Lime Hall tabela [38, 10, 7, 21, 34, 77] jogos [36, 10, 7, 19, 32, 69] — faltam 2 jogo(s) do clube na página
 - decidido fora de campo — Humble Lion Tivoli Gardens (2011-02-13): awarded 0-3, originally 1-0
 - decidido fora de campo — Portmore United Humble Lion (2011-02-20): awarded 0-3, originally 0-0
 - decidido fora de campo — Sporting Central Academy Benfica de Lime Hall (2011-02-20): awarded 0-3, originally 1-1
@@ -306,7 +299,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 ### 2011/12
 
-- só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+- jogos do ogol (a página da RSSSF só tem as tabelas); sem as finais de turno, que o ogol não traz
 
 ### 2012/13
 

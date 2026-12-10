@@ -51,7 +51,7 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `slv-1` Salvadorenho | 111 (1926–2026 Clausura) | 6.026 | 72 | f343c14f (no GitHub) | sim |
 | `pan-1` Panamenho | 66 (1988–2026 Clausura, com 2 da LINFUNA) | 4.519 | 34 | 83c08786 (no GitHub) | sim |
 | `can-1` Canadense | 15 (CPSL 1983, CSL 1987–1992, CPL 2019–2026) | 922 | 28 | 164164dc (no GitHub) | sim |
-| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.450 | 55 | ce2affd5 (no GitHub) | não |
+| `jam-1` Jamaicano | 52 (1973/74–2025/26) | 5.672 | 55 | ce2affd5 (no GitHub) | não |
 | `cuw-1` Curaçao | 96 (1921–2025/26) | 2.906 | 50 | ba98149c (no GitHub) | não |
 | `hai-1` Haitiano | 70 (Coupe Vincent 1932/33–1971, Championnat National 1987/88–2025/26) | 4.241 | 53 | aa0d5c7c (no GitHub) | não |
 | `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.577 | 53 | 7c84c702 (no GitHub) | não |
@@ -135,10 +135,10 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
    de cada id no `docs/revisao/achados.csv`, depois de "SUGESTÃO:"). Ordem: "Antes da próxima coleta", "Errado no ar",
-   depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581) e o bloco de
-   Trinidad (TRI1-008, TRI1-010, TRI1-011); lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de
-   cada liga (Curaçao e Suriname já não têm id aberto; Jamaica, Haiti, Costa Rica, Guatemala, El Salvador, Honduras,
-   Panamá, México, EUA, Canadá), o que sobrou de cada id.
+   depois cada liga de cima para baixo. Feitos em 09/12 os dois primeiros blocos (no GitHub, 95bc8581), o bloco de
+   Trinidad (TRI1-008, TRI1-010, TRI1-011; no GitHub, 406145e0) e, em 10/12, o da Jamaica (JAM1-004, 008, 009, 011);
+   lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`. Falta o bloco de cada liga (Curaçao e Suriname já não têm
+   id aberto; Haiti, Costa Rica, Guatemala, El Salvador, Honduras, Panamá, México, EUA, Canadá), o que sobrou de cada id.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -255,8 +255,19 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Título da liga muda com o patrocinador** ("Craven "A" National Premier League", "Wray & Nephew...", "Jamaica Premier
   League"); o índice do alto da página repete o título: vale o último antes do primeiro jogo (`edicoes._trecho`). A 2ª
   divisão vem na mesma página ("Tier Two", "Tier II", "Second Level"): fim do trecho.
-- **"End of Round 1 Final"** (finais de turno que davam pontos de bônus, 2001-2011): fase "Final de turno", só o jogo logo
-  abaixo do título (`ler_rsssf.ler` devolve os de baixo à fase de antes).
+- **"End of Round 1 Final"** (finais de turno que davam pontos de bônus, 2001-2011) e **"Mid-season Final [not league
+  match]"** (1997/98): fase "Desempate - final de turno" (fora da tabela: o nome começa por "Desempate", JAM1-008), só o
+  jogo logo abaixo do título; os de baixo (mais de 4 linhas, ou depois de um "Round N") voltam à fase de antes
+  (`ler_rsssf.ler`).
+- **1997/98** (JAM1-004): a página abre com a tabela e o playoff (abril e maio de 1998), depois "Available results:" (a
+  liga) e repete tabela e playoff no fim: dois trechos (`edicoes._e98`), cada um com o seu ano das datas, sem a repetição.
+  Título com as duas datas da ida e da volta ("Semifinals [Apr 15 ...; Apr 22 ...]"): a volta fica com a segunda
+  (`ler_rsssf._data_da_volta`).
+- **2011/12** (JAM1-009): a página só tem as tabelas; os jogos vêm do ogol (`Edicao.ogol` = 52890, calendário em
+  `data/cache/ogol-jam-1/`). O "POff" do ogol vira "Fase final" ou "Grupo do rebaixamento" pela marca do clube na tabela da
+  fase regular ("Championship Playoff" / "Relegation Playoff"). O ogol não traz as finais de turno.
+- **Ordem das fases** (JAM1-011): "Terceira fase" no mesmo nível da "Segunda fase" (`importar.NIVEL_FASE`), depois dela
+  pela linha.
 - **Fases da liga** ("First Stage ('Round One')", "Third Round (penultimate stage)", "Championship Playoff",
   "Championhip Group" [sic]): nomes em `ler_rsssf.FASES`; a conferência testa as somas das fases.
 - **Apóstrofo antes do "s"** ("St George's 1-1 Reno"): o leitor comum não lê a linha; `linhas()` troca por "Georges".

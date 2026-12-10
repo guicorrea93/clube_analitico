@@ -1,7 +1,7 @@
 """Junta as fontes da 1ª divisão da Jamaica e grava o pacote em data/coleta/jam-1/pacote/ e o relatório em docs/coleta/jam-1.md.
 
 Fontes: RSSSF (lista de campeões jamchamp.html, com o vice; uma página por temporada, com a temporada no título: jogos e
-tabelas). A ESPN não cobre a liga jamaicana.
+tabelas). A ESPN não cobre a liga jamaicana; o ogol dá os jogos de 2011/12 (a página só tem as tabelas).
 
 Uso: python coleta/jam-1/importar.py
 """
@@ -32,7 +32,8 @@ from rsssf_concacaf import chave  # noqa: E402
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Segunda fase": 1, "Fase final": 3,
               "Quartas de final": 3, "Semifinal": 4, "Final": 6, "Desempate do título": 6,
-              "Fase preliminar": 2, "Disputa do 3º lugar": 4, "Desempate do 4º lugar": 0}
+              "Fase preliminar": 2, "Disputa do 3º lugar": 4, "Desempate do 4º lugar": 0,
+              "Terceira fase": 1}   # 2000/01 e 2004/05: a Terceira fase depois da Segunda (JAM1-011; todos os clubes jogam as duas)
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = vices()   # vice da lista de campeões da RSSSF (jamchamp.html)
 TOPS: dict[str, list] = {}
@@ -257,7 +258,7 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                pref = "espn" if x.texto.startswith("espn:") else "wikipedia" if x.texto.startswith("wiki") else "rsssf"
+                pref = next((b for b in ("espn", "ogol", "wikipedia") if x.texto.startswith(b[:4])), "rsssf")
                 nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
                 nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
@@ -309,8 +310,8 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            base = ("espn" if x.texto.startswith("espn:") else "wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
-            fonte_id = ((x.texto if base == "espn" else f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}")
+            base = next((b for b in ("espn", "ogol", "wikipedia") if x.texto.startswith(b[:4])), "rsssf") if x else "rsssf"
+            fonte_id = ((x.texto if base in ("espn", "ogol") else f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}")
                         if x else ex["fonte_id"])
             k = idx[id(j)]
             go = og["ligado"].get(k)
@@ -344,7 +345,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
-                                  {"espn": "ESPN", "wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
+                                  {"espn": "ESPN", "ogol": "ogol", "wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -395,7 +396,7 @@ def gravar(eds: list[dict]) -> None:
                               ("jogos incompletos; " if e.incompleta else "") + formato(ordem_f, L["fases"], e.temporada)),
                              d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.hist else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] or e.espn else [])),
+                                       (["ogol"] if og["ligado"] or e.ogol else []) + (["ESPN"] if es["ligado"] or e.espn else [])),
                              "; ".join(x for x in (e.obs, e.incompleta and f"jogos incompletos: {e.incompleta}", e.sem_campeao,
                                                    e.pontos_fora and f"pontuação: {e.pontos_fora} (a classificação é a tabela publicada)")
                                        if x)])
@@ -516,9 +517,9 @@ def relatorio(eds: list[dict]) -> None:
               f"**Edições sem jogos ({n_sem}) e só com a final ({n_inc}):** até 1996/97 as páginas da RSSSF misturam a liga de "
               "Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, "
               "1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que "
-              "as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.", "",
+              "as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12: a página só tem as tabelas; os jogos vêm do ogol.", "",
               "**Formatos:** de 1999/00 a 2004/05 a liga em fases com tabela somada e pontos de bônus das finais de turno "
-              "(\"End of Round Final\", que ficam numa fase própria, fora da tabela); de 2007/08 a 2012/13, depois de 33 "
+              "(\"End of Round Final\", que ficam na fase \"Desempate - final de turno\", fora da tabela); de 2007/08 a 2012/13, depois de 33 "
               "rodadas, grupo do título e grupo do rebaixamento com mais cinco rodadas.", "",
               "**Fontes:** RSSSF (`data/coleta/jam-1/rsssf/`). A ESPN não cobre a liga jamaicana.", "",
               "**Clubes:** nomes e identidades no começo de `coleta/jam-1/clubes_jam.py`. Pela regra do plano (mudança de "

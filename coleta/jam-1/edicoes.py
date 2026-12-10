@@ -228,5 +228,17 @@ for _t, _c, _v in lista():
 
 # 1997/98 (JAM1-003): a página só tem parte dos resultados ("Table [only points totals of top-4 confirmed]", só os pontos):
 # a classificação é a tabela publicada, com o campeão, o vice e os semifinalistas no topo (D-02)
-next(x for x in EDICOES if x.temporada == "1997/98").incompleta = (
-    "a página só tem parte dos resultados da fase de liga; a tabela publicada só traz os pontos")
+_e98 = next(x for x in EDICOES if x.temporada == "1997/98")
+_e98.incompleta = "a página só tem parte dos resultados da fase de liga; a tabela publicada só traz os pontos"
+# (JAM1-004) a página abre com a tabela e o playoff (abril e maio de 1998), depois "Available results:" (a liga, outubro a
+# abril), e repete a tabela e o playoff no fim: dois trechos (cada um com o seu ano das datas), sem a repetição
+_i98 = _e98.trechos[0][1]
+_r98 = _linha("jam98", r"Available results:?", _i98)
+_e98.trechos = [("jam98", _i98, _r98), ("jam98", _r98, _linha("jam98", r"Table \[only points.*", _r98))]
+
+# 2011/12 (JAM1-009): a página da RSSSF (jam2012) só tem as tabelas; os jogos vêm do calendário do ogol (edição 52890, 198
+# da fase regular e 30 do "POff": o grupo do título e o do rebaixamento, pela marca de cada clube na tabela da fase regular).
+# O ogol não traz as finais de turno (fora da tabela)
+_e12 = next(x for x in EDICOES if x.temporada == "2011/12")
+_e12.ogol = 52890
+_e12.obs = "jogos do ogol (a página da RSSSF só tem as tabelas); sem as finais de turno, que o ogol não traz"

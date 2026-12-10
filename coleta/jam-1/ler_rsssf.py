@@ -28,8 +28,12 @@ PASTA = PASTA_DADOS / "rsssf"
 # fim de título de fase: a linha inteira (a nota que quebra a linha não vale)
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
 FASES = [
-    # Jamaica: finais de meio de temporada que davam pontos de bônus ("End of Round 1 Final", 2001-2011): fora da tabela
+    # Jamaica: finais de meio de temporada que davam pontos de bônus ("End of Round 1 Final", 2001-2011; "Mid-season Final
+    # [not league match]", 1997/98): fora da tabela. O nome interno vira "Desempate - final de turno" no fim de ler() (JAM1-008)
     (r"^End [Oo]f (First |Second |Third )?Round( \d)? Final( \[.*\])?" + _FIM, "Final de turno"),
+    (r"^Mid-season Final( \[.*\])?" + _FIM, "Final de turno"),
+    # 1997/98 (JAM1-004): os jogos da liga vêm depois do playoff ("Available results:"), na fase de liga
+    (r"^Available results:?" + _FIM, ""),
     # Jamaica 1999/00 a 2004/05: a liga em fases ("First Stage ('Round One')", "Third Round (penultimate stage)")
     (r"^First Stage( \(.*\))?" + _FIM, "Primeira fase"),
     (r"^Second Stage( \(.*\))?" + _FIM, "Segunda fase"),
@@ -357,6 +361,24 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
     return saida
 
 
+def _data_da_volta(ls, ida: rsssf_concacaf.Jogo) -> str | None:
+    """Data da volta pelo título com as duas datas ("Semifinals [Apr 15 at Jarrett Park; Apr 22 at National Stadium]",
+    JAM1-004): a segunda, no ano da ida (ou no seguinte, se o mês voltar)."""
+    if not ida.data:
+        return None
+    for k in range(ida.linha - 1, max(ida.linha - 6, -1), -1):
+        s = ls[k].strip()
+        if not s or _IDA_VOLTA.match(ls[k]) or rsssf_concacaf._jogo(ls[k]):
+            continue
+        m = re.search(r"\[[^\]]*;\s*([^\]]*)\]", s)   # o primeiro título acima: só vale se tiver as duas datas
+        md = rsssf_concacaf.achar_data(m.group(1)) if m else None
+        if not md:
+            return None
+        a, mi = int(ida.data[:4]), int(ida.data[5:7])
+        return f"{md[2] or (a + 1 if md[0] < mi else a)}-{md[0]:02d}-{md[1]:02d}"
+    return None
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabela]]:
     jogos, tabelas = [], []
     externos = espn_jogos(*e.espn) if e.espn is not None else ogol_jogos(e.ogol, so_regular=bool(e.trechos)) if e.ogol else []
@@ -384,7 +406,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
             j = [x for x in j if x.linha not in {y.linha for y in po}] + po
         for x in [x for x in j if x.linha in voltas]:
             casa, fora, gm, gv = voltas[x.linha]
-            j.append(rsssf_concacaf.Jogo(x.linha, casa, fora, gm, gv, None, None, x.secao, x.fase, x.grupo, "",
+            j.append(rsssf_concacaf.Jogo(x.linha, casa, fora, gm, gv, None, _data_da_volta(ls, x), x.secao, x.fase, x.grupo, "",
                                     "ida e volta numa linha só; mando da volta presumido", None, texto=x.texto))
             x.nota = (x.nota + "; ida e volta numa linha só").strip("; ")
         for linha, casa, fora, gm, gv, dado in cruz:   # fase e grupo: os da tabela que vem logo depois da tabela de confrontos
@@ -417,13 +439,16 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
         # "End of Round 1 Final" é um jogo só: os jogos de baixo voltam à fase que vinha antes do título
-        tits = [k for k in range(ini, fim) if re.match(r"^End [Oo]f (First |Second |Third )?Round( \d)? Final", ls[k].strip())]
+        tits = [k for k in range(ini, fim) if re.match(r"^(End [Oo]f (First |Second |Third )?Round( \d)?|Mid-season) Final", ls[k].strip())]
         for x in j:
             if x.fase == "Final de turno":
                 k = max((k for k in tits if k < x.linha), default=None)
-                if k is not None and x.linha - k > 4:
+                if k is not None and (x.linha - k > 4 or any(re.match(r"^Round \d", ls[q].strip()) for q in range(k + 1, x.linha))):
                     antes = [y.fase for y in j if y.linha < k and y.fase != "Final de turno"]
                     x.fase = antes[-1] if antes else ""
+        for x in j:   # fora da tabela: o nome começa por "Desempate" (plano de coleta 2.2; JAM1-008)
+            if x.fase == "Final de turno":
+                x.fase = "Desempate - final de turno"
         jogos += j
         for x in tabelas_texto(pagina, ini, fim):   # a tabela fica no torneio do ano em que está (Apertura, Clausura)
             x.fase = _fase("", tor.get(x.linha, ""))
@@ -455,6 +480,12 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
                     dupla = {clube(x.mandante, e.ano_inicio), clube(x.visitante, e.ano_inicio)}
                     t = next((t for t in tabelas if t.fase and dupla <= {clube(r["nome"], e.ano_inicio) for r in t.linhas}), None)
                     x.fase = t.fase if t else x.fase
+        # "POff" do ogol (2011/12): o grupo pela marca dos dois clubes na tabela da fase regular ("Relegation Playoff")
+        marca = {clube(r["nome"], e.ano_inicio): r["obs"] for t in tabelas for r in t.linhas if "Playoff" in (r.get("obs") or "")}
+        for x in externos:
+            if x.fase == "Fase final" and all(re.search(r"Relegation Playoff", marca.get(c, ""))
+                                              for c in (clube(x.mandante, e.ano_inicio), clube(x.visitante, e.ano_inicio))):
+                x.fase = "Grupo do rebaixamento"
         jogos = externos + jogos
     return jogos, tabelas
 
@@ -491,7 +522,9 @@ def ogol_jogos(ed: int, so_regular: bool) -> list[rsssf_concacaf.Jogo]:
     from ogol import calendario
     nomes = {"SF": "Semifinal", "F": "Final"}
     saida = []
-    for g in calendario(ed, PASTA_DADOS.parent.parent / "cache" / "ogol-jam-1", "cpl"):
+    cache = PASTA_DADOS.parent.parent / "cache" / "ogol-jam-1"
+    prefixo = next((f.name[:-len(f"_{ed}_p1.html")] for f in cache.glob(f"*_{ed}_p1.html")), "jam")   # o do baixar_ogol.py
+    for g in calendario(ed, cache, prefixo):
         f = str(g.get("fase") or "")
         regular = f == "C" or re.fullmatch(r"R\d+", f) is not None
         if (so_regular and not regular) or g.get("gols_mandante") is None:

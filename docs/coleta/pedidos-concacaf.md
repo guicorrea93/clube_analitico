@@ -596,3 +596,31 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
 7. **O que falta:** o bloco de cada liga, na ordem do plano: Jamaica, Haiti, Costa Rica, Guatemala, El Salvador,
    Honduras, Panamá, México, EUA, Canadá (Curaçao e Suriname sem id aberto; o CL4-006 do Suriname é baixo, no fim).
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Revisão de 03/12 — bloco da Jamaica (`jam-1`) — 10/12/2026
+
+1. **O que foi feito:** os 4 ids da Jamaica que sobraram depois dos dois primeiros blocos (os outros 6 do bloco já
+   estavam feitos: JAM1-001, 002, 003, 005, 006 e 007).
+2. **Commit:** o deste registro.
+3. **Teste de carga:** `jam-1` 52 edições, 5.672 jogos (eram 5.450: +228 de 2011/12, -6 do playoff repetido de 1997/98),
+   OK; conferência: 0 clubes fora da classificação. Varreduras do revisor nas 13 ligas: 836 achados (eram 860).
+4. **Pedidos ao banco e ao painel:** recarregar `jam-1`. A fase "Final de turno" passa a se chamar "Desempate - final de
+   turno" (fora da tabela, como o plano 2.2). Jogos de 2011/12 com fonte "ogol" (`fonte_id` "ogol:<id>").
+5. **Ids corrigidos:**
+   - **JAM1-004:** 1997/98 com os jogos da liga na "Primeira fase" (eram "Final"); o playoff lido uma vez só (6 jogos, sem
+     a repetição do fim da página), com as datas da ida e da volta (15 e 22/04, 25/04 e 03/05/1998).
+   - **JAM1-008:** "Final de turno" renomeada "Desempate - final de turno" (24 jogos, 2000/01 a 2012/13 e 1997/98).
+   - **JAM1-009:** 2011/12 com os 228 jogos do ogol (198 da fase regular, 15 do grupo do título e 15 do rebaixamento);
+     classificação e campeão como antes (a tabela final da página fecha com os jogos: 0 divergências).
+   - **JAM1-011:** ordem das fases de 2000/01 e 2004/05: Primeira, final de turno, Segunda, Terceira, mata-mata.
+   - **De quebra:** 3 jogos de liga que estavam na "Final de turno" voltaram à "Primeira fase" (2008/09 Portmore x Rivoli
+     de 22/02/2009; 2010/11 Tivoli x Benfica de 14/11/2010 e Benfica x Tivoli de 16/01/2011): vinham logo depois do título
+     "Round N" que segue a final de turno.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **JAM1-004:** o "Mid-season Final" de 1997/98 (Arnett x Waterhouse, abandonado) fica, na fase "Desempate - final de
+     turno", como as finais de turno das outras temporadas (o revisor sugeria tirar). Não conta na tabela nem na campanha
+     (abandonado).
+7. **O que falta:** o bloco de cada liga, na ordem do plano: Haiti, Costa Rica, Guatemala, El Salvador, Honduras, Panamá,
+   México, EUA, Canadá; o CL4-006 do Suriname (baixo) no fim.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.

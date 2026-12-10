@@ -4,8 +4,8 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 ## 1. O que temos
 
-- **Edições:** 52, de 1973/74 a 2025/26; 18 sem jogos.
-- **Jogos:** 5450 (5429 com placar); **gols:** 12905; **gols com autor:** 2461 (19%); **cartões:** 0.
+- **Edições:** 52, de 1973/74 a 2025/26; 17 sem jogos.
+- **Jogos:** 5672 (5651 com placar); **gols:** 13356; **gols com autor:** 2461 (18%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 95bc8581.
@@ -40,10 +40,10 @@ página ficam só com o campeão e o vice. Atenção: a página jam83 traz a tem
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 16.
-- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2008/09, 2009/10, 2010/11, 2022/23.
-- **Edições sem tabela para conferir** (26): 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2011/12, 2019/20.
-- **Edições com menos jogos que o esperado:** 1998/99 (130 de 134), 1999/00 (130 de 167), 2000/01 (146 de 286), 2001/02 (149 de 198), 2002/03 (195 de 252), 2003/04 (200 de 260), 2004/05 (206 de 404), 2008/09 (233 de 231), 2010/11 (230 de 232), 2014/15 (205 de 203), 2015/16 (204 de 203), 2016/17 (212 de 207), 2025/26 (284 de 283).
+- **Edições em que todas as tabelas fecham com os jogos:** 19.
+- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1998/99, 1999/00, 2000/01, 2002/03, 2003/04, 2004/05, 2009/10, 2022/23.
+- **Edições sem tabela para conferir** (25): 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2019/20.
+- **Edições com menos jogos que o esperado:** 1998/99 (130 de 134), 1999/00 (130 de 167), 2000/01 (146 de 286), 2001/02 (149 de 198), 2002/03 (195 de 252), 2003/04 (200 de 260), 2004/05 (206 de 404), 2008/09 (233 de 230), 2014/15 (205 de 203), 2015/16 (204 de 203), 2016/17 (212 de 207), 2025/26 (284 de 283).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -53,9 +53,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 7 | 3 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 9 | 6 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 421 | 93% | 0% | 91% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 10 | 415 | 94% | 0% | 93% | 0% | 0% | 0% | 1% | 0.0 |
 | 2000s | 10 | 1990 | 100% | 0% | 98% | 1% | 0% | 0% | 52% | 0.0 |
-| 2010s | 10 | 1872 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 2100 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1158 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -99,13 +99,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977/78 a 1982/83: sem jogos (só a tabela final)
 - 1983/84 a 1984/85: jogos incompletos; mata-mata
 - 1985/86 a 1995/96: sem jogos (só a tabela final)
-- 1996/97 a 1997/98: jogos incompletos; mata-mata
+- 1996/97: jogos incompletos; mata-mata
+- 1997/98: jogos incompletos; pontos corridos + desempate + mata-mata
 - 1998/99 a 1999/00: pontos corridos + mata-mata
-- 2000/01 a 2004/05: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2005/06 a 2006/07: pontos corridos + mata-mata
-- 2007/08 a 2010/11: pontos corridos + mata-mata + pontos corridos
-- 2011/12: sem jogos (só a tabela final)
-- 2012/13: pontos corridos + mata-mata + pontos corridos
+- 2000/01 a 2004/05: pontos corridos + desempate + pontos corridos + mata-mata
+- 2005/06 a 2006/07: pontos corridos + desempate
+- 2007/08 a 2010/11: pontos corridos + desempate + pontos corridos
+- 2011/12: pontos corridos
+- 2012/13: pontos corridos + desempate + pontos corridos
 - 2013/14 a 2017/18: pontos corridos + mata-mata
 - 2018/19: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2019/20: pontos corridos
@@ -115,21 +116,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1983/84: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1996/97: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 1997/98: Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 1997/98: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1998/99: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 1999/00: Primeira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2000/01: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2001/02: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2002/03: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2003/04: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2004/05: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Terceira fase (liga); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2005/06: Primeira fase (liga); Final de turno (mata_mata, jogo_unico)
-- 2006/07: Primeira fase (liga); Final de turno (mata_mata, jogo_unico)
-- 2007/08: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
-- 2008/09: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
-- 2009/10: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
-- 2010/11: Primeira fase (liga); Final de turno (mata_mata, ida_volta); Grupo do rebaixamento (liga); Fase final (liga)
-- 2012/13: Primeira fase (liga); Final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
+- 2000/01: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2001/02: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2002/03: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2003/04: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2004/05: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2005/06: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico)
+- 2006/07: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico)
+- 2007/08: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
+- 2008/09: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
+- 2009/10: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
+- 2010/11: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
+- 2011/12: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
+- 2012/13: Primeira fase (liga); Desempate - final de turno (mata_mata, jogo_unico); Grupo do rebaixamento (liga); Fase final (liga)
 - 2013/14: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2014/15: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 - 2015/16: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
@@ -175,7 +177,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995/96: sem a fase de liga na página da RSSSF: só o campeão e o vice da lista
 - 1996/97: jogos incompletos: só a final (e as semifinais, quando há) da National League: a página não tem a fase anterior
 - 1997/98: jogos incompletos: a página só tem parte dos resultados da fase de liga; a tabela publicada só traz os pontos
-- 2011/12: só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+- 2011/12: jogos do ogol (a página da RSSSF só tem as tabelas); sem as finais de turno, que o ogol não traz
 - 2019/20: temporada abandonada, sem título (pandemia de covid-19); a classificação é a tabela do momento
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -256,7 +258,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Cavalier | Mount Pleasant |
 | 2025/26 | Portmore United | Cavalier |
 
-**Rebaixados marcados na classificação:** 42 em 21 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Constant Spring (2), Reno (2), Wadadah (2), Rivoli United (2).
+**Rebaixados marcados na classificação:** 48 em 24 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Reno (4), Constant Spring (2), Wadadah (2), Rivoli United (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -333,8 +335,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos (18) e só com a final (7):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12 só com a tabela.
-- **Edições sem jogos** (18): 1975/76, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 2011/12.
+- **Edições sem jogos (17) e só com a final (7):** até 1996/97 as páginas da RSSSF misturam a liga de Kingston (KSAFA) e trazem da National League no máximo a final; entram só as finais (1973/74, 1974/75, 1976/77, 1983/84, 1984/85 e 1996/97) e os outros anos só com o campeão e o vice. A página `jam83` traz a temporada que as fontes atuais chamam de 1983/84 (nota da lista de campeões). 2011/12: a página só tem as tabelas; os jogos vêm do ogol.
+- **Edições sem jogos** (17): 1975/76, 1977/78, 1978/79, 1979/80, 1980/81, 1982/83, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
