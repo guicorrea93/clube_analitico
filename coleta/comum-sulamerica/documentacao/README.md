@@ -19,7 +19,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Colombiana | 38 (1991–2025-II) | 2 | 8260 | 614 | 0 | 89 | 18 / 17 | não | ea329d18 | 4 | [col-2](col-2.md) |
 | Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | não | ea329d18 | 5 | [uru-2](uru-2.md) |
 | Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | não | c2307357 | 7 | [ecu-2](ecu-2.md) |
-| Segunda Divisão Paraguaia | 107 (1910–2025) | 79 | 4527 | 1530 | 0 | 77 | 10 / 13 | não | — | 0 | [par-2](par-2.md) |
+| Segunda Divisão Paraguaia | 107 (1910–2025) | 79 | 4527 | 1530 | 0 | 77 | 10 / 13 | não | 74235d7c | 0 | [par-2](par-2.md) |
 
 ## Pendências de todas as competições
 
@@ -81,7 +81,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **par-2:** Sem jogos: 1910-1997 (só o campeão e o vice; 1981 com a tabela). Jogos parciais: 1994 (final), 1998 (semifinais e final), 1999 (5ª rodada da liguilla final), 2000 (65 dos 112 jogos da fase de grupos; a fase final só com tabela) e 2017 (9 das 30 rodadas). Fonte que resolveria: jornais da época (ABC Color, Última Hora) e a APF.
 - **par-2:** Terceira fonte pedida: qual dos dois Cerro Porteño PF x Deportivo Capiatá de 2011 (os dois 2-1) foi o do protesto (o ajuste de pontos está só na classificação); o River Plate x 12 de Octubre de 2013 (falta na Wikipédia); o Fernando de la Mora 0-4 Sport Colombia de 2015 (a tabela pede outro placar); as datas da rodada 28 de 2012 e de uma rodada de 2015 (a Wikipédia repete a de outra rodada: ficaram sem data).
 - **par-2:** Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.
-- **par-2:** Na par-1, o Marte Atlético está com cidade Asunción; a Wikipédia diz Luque (campeão de 1915 e 1916 aqui). Corrigir na par-1 numa próxima carga.
+- **par-2:** Marte Atlético (campeão de 1915 e 1916): cidade corrigida para Luque na par-1 em 10/12 (Wikipédia e RSSSF).
 - **par-2:** Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
 
 ## Próximas competições

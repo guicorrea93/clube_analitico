@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4527 (4517 com placar); **gols:** 11248; **gols com autor:** 1530 (14%); **cartões:** 0.
 - **Clubes:** 77; **artilheiros:** 6 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 424 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 74235d7c.
 - **Observação da competição:** 2ª divisão paraguaia de 1910 a 2025, com o torneio de cada época: Segunda División (1910-1917 e 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos de 2000 a 2025 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos com o campeão e o vice (e a tabela de 1981).
 
 ## 2. Edições, fontes e regras
@@ -515,7 +515,7 @@ o banco.
 - Sem jogos: 1910-1997 (só o campeão e o vice; 1981 com a tabela). Jogos parciais: 1994 (final), 1998 (semifinais e final), 1999 (5ª rodada da liguilla final), 2000 (65 dos 112 jogos da fase de grupos; a fase final só com tabela) e 2017 (9 das 30 rodadas). Fonte que resolveria: jornais da época (ABC Color, Última Hora) e a APF.
 - Terceira fonte pedida: qual dos dois Cerro Porteño PF x Deportivo Capiatá de 2011 (os dois 2-1) foi o do protesto (o ajuste de pontos está só na classificação); o River Plate x 12 de Octubre de 2013 (falta na Wikipédia); o Fernando de la Mora 0-4 Sport Colombia de 2015 (a tabela pede outro placar); as datas da rodada 28 de 2012 e de uma rodada de 2015 (a Wikipédia repete a de outra rodada: ficaram sem data).
 - Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.
-- Na par-1, o Marte Atlético está com cidade Asunción; a Wikipédia diz Luque (campeão de 1915 e 1916 aqui). Corrigir na par-1 numa próxima carga.
+- Marte Atlético (campeão de 1915 e 1916): cidade corrigida para Luque na par-1 em 10/12 (Wikipédia e RSSSF).
 - Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
 
 ## 10. Arquivos e comandos

@@ -156,7 +156,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   edição: 174 datas na ven-copa e 47 na chi-copa, só em jogos sem data (mesmo mandante, visitante e placar).
 - **09/12: `par-2` coletada (escopo A, ok do Guilherme em 09/12).** Recado no fim de `pedidos-sulamerica.md`; detalhe no
   item D6 abaixo. Junto: cidades de 8 clubes na `par-copa` (Wikipédia dos clubes; Benjamín Aceval é de Villa Hayes).
-  Próxima: `ven-2` (escopo antes).
+  Próxima: `ven-2` (escopo antes), **mas só depois que o agente de revisão rever tudo (pedido do Guilherme, 10/12)**.
+- **10/12: Marte Atlético em Luque na par-1 (e na par-2).** Só o `clubes.csv` das duas muda.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

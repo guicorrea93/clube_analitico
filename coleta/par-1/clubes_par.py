@@ -25,7 +25,9 @@ CEN = "Central"
 
 # nome de exibição -> (cidade, departamento)
 CLUBES: dict[str, tuple[str, str]] = {
-    "Mbiguá": ASU, "Mariscal López": ASU, "Marte Atlético": ASU, "Sastre Sport": ASU, "C.A.L.T.": ASU, "Atlético Corrales": ASU,
+    # Marte Atlético: de Luque (lista de campeões da 2ª divisão na Wikipédia em espanhol, "Marte Atlético de Luque", e
+    # RSSSF parahist, campeão de 1915 "(Luque)"; corrigido em 10/12/2026 na coleta da par-2)
+    "Mbiguá": ASU, "Mariscal López": ASU, "Marte Atlético": ("Luque", CEN), "Sastre Sport": ASU, "C.A.L.T.": ASU, "Atlético Corrales": ASU,
     "Asunción FBC": ASU, "General Genes": ASU,
     "Olimpia": ASU, "Cerro Porteño": ASU, "Libertad": ASU, "Guaraní de Asunción": ASU, "Nacional de Asunción": ASU, "Sol de América": ASU,
     "River Plate de Asunción": ASU, "Presidente Hayes": ASU, "Atlántida": ASU, "Atlético Colegiales": ASU, "Sport Colombia": ("Fernando de la Mora", CEN),

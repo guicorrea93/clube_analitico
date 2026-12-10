@@ -200,8 +200,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "la Mora 0-4 Sport Colombia de 2015 (a tabela pede outro placar); as datas da rodada 28 de 2012 e de uma rodada de "
         "2015 (a Wikipédia repete a de outra rodada: ficaram sem data).",
         "Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.",
-        "Na par-1, o Marte Atlético está com cidade Asunción; a Wikipédia diz Luque (campeão de 1915 e 1916 aqui). Corrigir "
-        "na par-1 numa próxima carga.",
+        "Marte Atlético (campeão de 1915 e 1916): cidade corrigida para Luque na par-1 em 10/12 (Wikipédia e RSSSF).",
         "Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; "
         "o ogol não tem a 2ª divisão paraguaia.",
     ],

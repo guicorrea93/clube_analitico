@@ -1892,3 +1892,12 @@ têm fases novas e 4 jogos a menos em 1988.
    (falta o River Plate x 12 de Octubre); 2015 (Fernando de la Mora 0-4 Sport Colombia, que a tabela não confirma); o
    Marte Atlético, que a par-1 põe em Asunción e a Wikipédia em Luque.
 8. **Próxima competição:** `ven-2` (2ª divisão da Venezuela), pelo ranking FIFA; escopo antes.
+
+## Marte Atlético de Luque — par-1 e par-2 — 10/12/2026
+
+- A par-1 tinha o Marte Atlético em Asunción (cidade presumida, PY-003). A lista de campeões da 2ª divisão na Wikipédia em
+  espanhol ("Marte Atlético de Luque") e a página histórica da RSSSF (campeão de 1915 "(Luque)") dizem Luque: corrigido em
+  `coleta/par-1/clubes_par.py`. Muda só a linha do clube no `clubes.csv` da par-1 e da par-2 (fecha o item 7 do recado da
+  par-2 sobre ele).
+
+**Para o agente 1:** recarregar par-1 e par-2 (só o `clubes.csv`).
