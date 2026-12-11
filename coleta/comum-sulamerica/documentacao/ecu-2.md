@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 5403 (5399 com placar); **gols:** 13536; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 88; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c2307357.
+- **No banco:** sim; **último commit do pacote:** c2307357.
 - **Observação da competição:** 2ª divisão equatoriana de 1967 a 2025, com o torneio de cada época: Segunda División (1967-1970, 1973 e 1983-1988) e Serie B (1971-1972, 1974-1982 e 1989 em diante). Uma edição por título da lista da RSSSF: as etapas com campeão próprio (1972, 1974, 1976-1982, 1989-1992, 2005, 2006) são edições à parte. Jogos de 1971, 1972, 1982 (parcial), 2000, 2002-2010 e 2012-2025; os outros anos com o campeão e o vice (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -413,13 +413,9 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Equador)"; c
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-2.md`):
 
-- ECU2-001 (alta) B classificação — 2000; 2014; 2015; 2016; 2017; 2018; 2021; 2022; 2023; 2024: A Wikipédia es usa a 'Tabla acumulada' (soma das etapas) para campeão, vice e acessos; somando os jogos do próprio pacote: 2018 Mushuc Runa 80, América 74 (+28), Fuerza Amarilla 74 (+8), Olmedo 72; 2022 El Nacional 63, I
-- ECU2-002 (alta) A vice — 2018: Wikipédia es da temporada (ficha e texto): subcampeón América de Quito, que subiu como 2º da tabela acumulada; os 44 jogos do pacote dão América 74 pts e SG +28 contra Fuerza Amarilla 74 e +8; a lista es 'Serie B de Ecua
 - ECU2-003 (alta) A campeão / E identidade — 1988: RSSSF ecua2champ: '1988 Delfín Sporting Club (Nueve de Octubre)'; Wikipédia es do Delfín: fundado em 01/03/1989 'tras la cesión de la franquicia del Club Deportivo 9 de Octubre de Manta'. O 1º da tabela é o 9 de Octubre 
-- ECU2-004 (media) A vices que faltam — 1974-1981 (etapas), 1975, 1989-1992 (etapas), 1993-1999: A própria lista da RSSSF (ecua2champ, base da coleta) traz o vice dessas edições (ex.: 1974 1ª etapa América de Quito; 1993 LDU de Portoviejo; 1997 Delfín) e a Wikipédia es ('Serie B de Ecuador', Historial) também. | SUG
 - ECU2-005 (media) C placar (amostra) — 2009: Wikipédia es 2009: 2-0. Amostra de 2009: 180 jogos casados, 179 iguais. | SUGESTÃO: conferir numa 3ª fonte (jornal El Universo/El Comercio) antes de mexer; fonte: https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F
 - ECU2-006 (baixa) E cidades — vários: Vários têm artigo na Wikipédia es (Audaz Octubrino: Machala; Chacaritas: Pelileo; Independiente Juniors: Sangolquí; Leones del Norte: Ibarra; Vargas Torres: Esmeraldas; Atlético Vinotinto: Quito). | SUGESTÃO: completar p
-- ECU2-007 (baixa) A edição que falta — 2026: Wikipédia es 'Serie B de Ecuador', Historial: 2026 campeão Atlético Rojiblanco, vice Vinotinto Ecuador. | SUGESTÃO: incluir (D-01); mexer em: coleta/ecu-2/edicoes.py
 
 ## 10. Arquivos e comandos
 

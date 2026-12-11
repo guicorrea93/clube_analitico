@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4527 (4517 com placar); **gols:** 11248; **gols com autor:** 1530 (14%); **cartões:** 0.
 - **Clubes:** 77; **artilheiros:** 6 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 424 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 74235d7c.
+- **No banco:** ainda não; **último commit do pacote:** 1df786b6.
 - **Observação da competição:** 2ª divisão paraguaia de 1910 a 2025, com o torneio de cada época: Segunda División (1910-1917 e 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos de 2000 a 2025 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos com o campeão e o vice (e a tabela de 1981).
 
 ## 2. Edições, fontes e regras
@@ -517,6 +517,30 @@ o banco.
 - Divergências entre a lista da RSSSF e a página histórica dela (parahist) em 1913, 1920, 1929-1932: ficam as listas.
 - Marte Atlético (campeão de 1915 e 1916): cidade corrigida para Luque na par-1 em 10/12 (Wikipédia e RSSSF).
 - Sem autores dos gols de 2011 em diante (a Wikipédia não traz nas tabelas de resultados); a ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-2.md`):
+
+- PAR2-001 (alta) A títulos (lista x página histórica da RSSSF) — 1929; 1930; 1931; 1932; 1937: Página histórica da RSSSF (parahist, atualizada 07/03/2025, com jornais da época): 1929 Presidente Hayes declarado campeão pela liga (C.A.L.T. ganhou a final 3-1 mas não tinha campo); 1930 Sastre Sport; 1931 sem Intermed
+- PAR2-002 (alta) B rebaixados (faltam) — 2000; 2001; 2002; 2009; 2015; 2016; 2017; 2019; 2021; 2022; 2023; 2024; 2025: Campo 'descendidos' da ficha da Wikipédia es de cada temporada (e 'Relegated' da RSSSF quando há): 2000 12 de Octubre de Santo Domingo e Sport Barrio Guaraní (RSSSF para00); 2001 Cerro Porteño PF, Rubio Ñu, Club Oriental
+- PAR2-003 (alta) B rebaixado errado — 2008: RSSSF para08: 'CD Capiatá promoted, Fernando de la Mora relegated; playoff later annulled and Fernando de la Mora remained at second level'; Wikipédia es 2008: descendidos só Presidente Hayes. | SUGESTÃO: 2008 sem rebaix
+- PAR2-004 (alta) B classificação (ordem x tabela publicada) — 2013; 2015: 2013: RSSSF para2013 e Wikipédia es dão a mesma tabela: Trinidense 3º 49, Tacuary 4º 48, Sport Colombia 5º 47, Independiente CG 6º 47 (12-11-7), River Plate 13º 33 (30 j), San Lorenzo 14º, Martín Ledesma 15º. 2015: Wikip
+- PAR2-005 (alta) B classificação (fase final, D-02) — 1999; 2000; 2001; 2003: D-02 (A): abaixo do vice, a ordem da última fase de liga. RSSSF: 1999 liguilla final (5 j): Universal 13, Nacional 9, Sport Colombia 6, Iteño 1 (para99); 2000 'Final Stage' (top-5 dos dois grupos): Libertad 40, Sport Col
+- PAR2-006 (media) B classificação (desempates somados) — 2002; 2003; 2011; 2014; 2016; 2018: Plano de coleta 2.2: fase que começa por 'Desempate' fica fora da tabela; as tabelas publicadas (Wikipédia, RSSSF) dão 26/30 j: 2014 San Lorenzo e Santaní 30 j 57 pts; 2018 San Lorenzo e FdlM 30 j 51 pts; 2016 Ovetense 3
+- PAR2-007 (media) C grupos falsos — 2018; 2019: Wikipédia es 2018 e 2019: 'Clasificación' única de 16 clubes, 30 rodadas; RSSSF: uma tabela só (partida em duas pela linha do rebaixamento; a linha do R.I. 3 Corrales também não é lida nas duas). | SUGESTÃO: 2018 e 2019 
+- PAR2-008 (media) C placar (item 7 do recado) — 2015: Soccerway (feed da página de resultados de 2015): Fernando de la Mora 2-0 Sport Colombia em 26/09/2015, rodada 29; é o placar que fecha as duas linhas da tabela da Wikipédia (o próprio relatório da coleta diz que 'um 2-0
+- PAR2-009 (media) C jogo do protesto (item 7 do recado) — 2011: O jogo é o da rodada 19 (2011-08-07, Cerro Porteño PF x Capiatá): o Soccerway dá vitória do Capiatá (1-2) nesse jogo, e a tabela da RSSSF (Capiatá 12-8-6 39-26) só fecha com ele a favor do Capiatá; a tabela da Wikipédia 
+- PAR2-010 (media) C placares — 2011; 2012; 2014; 2023: Soccerway dá 1-0, 0-0, 1-2 e 2-1, e cada um fecha a linha da tabela publicada que hoje não bate: 2011 Colegiales 7-12-7 23-28 e FdlM 7-10-9 28-29 (RSSSF para2011); 2012 General Díaz e Paranaense 48-23 / 31-39 (Wikipédia)
+- PAR2-011 (media) C datas — 2012; 2014: Soccerway: rodada 24 de 2014 em 2014-09-14; rodada 28 de 2012 em 2012-09-29; 3 de Febrero x Sportivo Iteño em 2012-09-16 (rodada 26, 3-0). | SUGESTÃO: datas do Soccerway (resolve a pendência 'datas da rodada 28 de 2012')
+- PAR2-012 (media) A edição faltando — 2026: A División Intermedia 2026 terminou (30 rodadas): campeão Deportivo Santaní, vice General Caballero JLM; caem 3 de Noviembre, Tacuary e Fernando de la Mora (Wikipédia es e en). D-01 (A) e D-30 (A): edições de 2026 termin
+- PAR2-013 (media) B classificação (ajuste inventado) — 2017: RSSSF para2017: Ovetense FC 30 10 12 8 42-39 42, sem punição; a linha da Wikipédia tem 11 vitórias por erro de digitação (11+12+8=31). | SUGESTÃO: Ovetense 10V, ajuste 0 (a tabela da RSSSF bate com a da Wikipédia em todo
+- PAR2-014 (media) D artilheiros — 2004; 2007; 2008; 2009: RSSSF ('Topscorer(s)' da seção da 2ª divisão): 2004 Adolfo Fatecha (General Caballero) 11; 2007 Cristián Ovelar (Cerro Porteño PF) 14, Walter López 9, Raúl Ducló 8; 2008 Victor Gómez (Rubio Ñu) 10, Fernando López 9; 2009
+- PAR2-015 (media) E identidade (D-29 a) — 1923: Wikipédia es (General Caballero Sport Club): 'Fundado el 6 de septiembre de 1918, inicialmente con el nombre de Deportivo Meilicke ... con esa denominación ganó la Segunda División en 1923'; RSSSF parahist: 'later change
+- PAR2-016 (baixa) A vice — 1917: RSSSF parahist: 'Villa del Salto (won championship final 3-2 against Cerro Porteño B ...)'. | SUGESTÃO: decisão D-PAR2-2 (recomendação: vice 'Cerro Porteño (reservas)', o finalista, como na D-54); fonte: https://www.rsss
+- PAR2-017 (baixa) E cidade — 2000: Wikipédia es: 'Club 12 de Octubre de Santo Domingo ... con sede en el barrio Santo Domingo de la ciudad de Asunción', fundado em 12/10/1922. | SUGESTÃO: região Asunción, cidade Asunción; fonte: https://es.wikipedia.org/w
+- PAR2-018 (baixa) C ordem das fases — 2002; 2003: Datas dos próprios jogos (RSSSF para02, para03). | SUGESTÃO: ordenar as fases 'Desempate' pela data; fonte: https://www.rsssf.org/tablesp/para02.html ; mexer em: coleta/par-2/importar.py (ordem_f)
+- PAR2-019 (baixa) B punição sem motivo — 2024: A tabela da Wikipédia es 2024 tem 'ajustar_puntos_GRÑ=-3' sem nota; a RSSSF de 2024 não traz a tabela da Intermedia. | SUGESTÃO: confirmar o motivo (APF/ABC Color) e escrever na observação; fonte: https://es.wikipedia.or
+- PAR2-020 (baixa) C placares e datas a conferir (uma fonte só) — 2012; 2013; 2014; 2015; 2025: Soccerway: 3-0, 1-1, 5-1, 2-0; 0-2; 2-1, 2-1; 3-0, 2-1, 2-0; transfermarkt 2025-06-25. As tabelas da Wikipédia batem com o placar do pacote nesses jogos (salvo os casos de 1 gol de 2012 já explicados). | SUGESTÃO: manter
+- PAR2-021 (baixa) C conferência (tabelas da RSSSF não lidas) — 2012; 2013; 2014; 2017; 2018; 2019: RSSSF para2012/para2013/para2014/para2017: 'División Intermedia <ano> — Final Table' completa; para2018 '11.R.I. 3 Corrales'. | SUGESTÃO: ler essas tabelas na conferência (teriam mostrado o PAR2-004 e o PAR2-013); fonte:
 
 ## 10. Arquivos e comandos
 

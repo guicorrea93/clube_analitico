@@ -1901,3 +1901,37 @@ têm fases novas e 4 jogos a menos em 1988.
   par-2 sobre ele).
 
 **Para o agente 1:** recarregar par-1 e par-2 (só o `clubes.csv`).
+
+## Parecer da revisão de 10/12 — bloco 1: regressões — 11/12/2026
+
+Comparado com o pacote atual (que é o de 03/12 mais as correções do plano). Cada mudança:
+
+- **RC5-023 (ecu-1 1972):** volta a ordem Emelec (campeão), El Nacional (vice), Barcelona. O desempate do 2º lugar era da 1ª
+  fase (Barcelona x Emelec); `_disputa_de_lugar` (coleta/ecu-1/importar.py) não tira mais o campeão do 1º lugar. Mudou só
+  1972.
+- **Achado na RC5-023, código comum (`coleta/comum-sulamerica/ordem_final.py`, `ordem_fases`):** duas fases do mesmo nível
+  (ecu-1 1986: 2ª e 3ª fase) saíam de um `set`, cuja ordem muda a cada execução do Python; a classificação de 1986 e 2009
+  do ecu-1 mudava de uma rodada para outra. Agora vale a fase jogada por último. As 11 ligas que usam o arquivo foram
+  reimportadas: nenhuma outra mudou (o ecu-1 ficou como no GitHub em 1986 e 2009). No ecu-1 1995, as posições 8 a 11
+  voltam a Olmedo, LDU de Portoviejo, Deportivo Quito e Delfín (pelos pontos, como no pacote de 03/12): no GitHub o Delfín
+  (rebaixado, 32 pontos) estava em 9º por esse mesmo sorteio.
+- **RC5-029 (ven-1 1969):** vice Valencia FC de novo (as três listas); a ordem da tabela (Deportivo Italia 2º pelo goal
+  average) vai na observação da linha do vice e no relatório. A regra do VEN1-005 só vale onde a lista é a única contra a
+  tabela (`VICE_LISTA` em coleta/ven-1/importar.py).
+- **RC5-024 (chi-1 2020):** Deportes Iquique e Coquimbo Unido marcados como rebaixados, junto com a U. de Concepción
+  (`REBAIXADOS["2020"]`).
+- **RC5-030 (ven-1 2020):** três fases de novo: "Apertura" (anulado; os 54 jogos ficam, como na RSSSF), "Primeira fase"
+  (grupos A e B) e "Final"; o jogo do 3º lugar (Caracas 0-1 Lara), que estava dentro da fase de grupos, virou "Disputa do 3º
+  lugar" (mata-mata). O "Group Stage" fecha o torneio Apertura (`FECHA_ANO`). A classificação não mudou.
+- **RC5-031 (copas, `datas_wiki_copas` em copa_rsssf.py):** a data da Wikipédia só entra dentro dos anos da edição e entre
+  as fases vizinhas (ordem das fases da copa). Saíram as 3 datas erradas da ven-copa (final de 2009 com "2008"; um jogo de
+  2017 com "2015"); a chi-copa não mudou.
+- **RC5-035 (uru-2 1953):** o vice fica Progreso, 2º do triangular de desempate da RSSSF (Miramar 3, Progreso 2, Sud América
+  1); a versão da Wikipédia em espanhol (Sud América 2º) vai na observação da linha e no relatório.
+- **Trava do teste de carga (chi-1 1977):** Ñublense x Universidad Católica tinha a data "1997-07-17" do ogol (erro de
+  digitação; os outros jogos da rodada são de 16 e 17/07/1977). Data do ogol a mais de um ano da temporada não entra mais: o
+  jogo fica sem data, com aviso no relatório.
+
+Testes de carga OK: ecu-1, ven-1, chi-1, uru-2, ven-copa.
+
+**Para o agente 1:** recarregar ecu-1, ven-1, chi-1, uru-2 e ven-copa.

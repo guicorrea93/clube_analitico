@@ -158,6 +158,7 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
   item D6 abaixo. Junto: cidades de 8 clubes na `par-copa` (Wikipédia dos clubes; Benjamín Aceval é de Villa Hayes).
   Próxima: `ven-2` (escopo antes), **mas só depois que o agente de revisão rever tudo (pedido do Guilherme, 10/12)**.
 - **10/12: Marte Atlético em Luque na par-1 (e na par-2).** Só o `clubes.csv` das duas muda.
+- **11/12: parecer da revisão de 10/12 (`docs/revisao/reconferencia-2026-12-10.md`).** Ordem dada pela revisão: 1) regressões, 2) código comum, 3) notas das decisões, 4) altos que restam; depois o resto dos abertos e a par-2; só então a `ven-2`. Bloco 1 (regressões) feito; detalhe no fim de `pedidos-sulamerica.md`. Novo: `ordem_fases` deixou de depender da ordem de um `set`.
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do

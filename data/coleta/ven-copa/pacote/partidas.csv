@@ -666,8 +666,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0057,2009,Semifinal,,,2009-11-11,,Monagas SC,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2010:735,,data pela Wikipédia em espanhol
 2009-0058,2009,Semifinal,,,2009-11-18,,Deportivo Táchira,Trujillanos,1,1,,,,,,,RSSSF,rsssf:venez2010:734,,data pela Wikipédia em espanhol
 2009-0059,2009,Semifinal,,,2009-11-18,,Caracas FC,Monagas SC,3,0,,,,,,,RSSSF,rsssf:venez2010:735,,2nd leg in Barquisimeto; data pela Wikipédia em espanhol
-2009-0060,2009,Final,,,2008-04-02,,Trujillanos,Caracas FC,0,1,,,,,,,RSSSF,rsssf:venez2010:738,,data pela Wikipédia em espanhol
-2009-0061,2009,Final,,,2008-04-16,,Caracas FC,Trujillanos,3,0,,,,,,,RSSSF,rsssf:venez2010:738,,data pela Wikipédia em espanhol
+2009-0060,2009,Final,,,,,Trujillanos,Caracas FC,0,1,,,,,,,RSSSF,rsssf:venez2010:738,,
+2009-0061,2009,Final,,,,,Caracas FC,Trujillanos,3,0,,,,,,,RSSSF,rsssf:venez2010:738,,
 2010-0001,2010,Primeira fase,,,2010-08-26,,Deportivo Madeirense,Fundación Cesarger,2,4,,,,,,,RSSSF,rsssf:venez2011:581,,
 2010-0002,2010,Primeira fase,,,2010-08-26,,Academia Emeritense,Real Bolívar,,,,,awd,,,,RSSSF,rsssf:venez2011:582,,awarded to Real Bolivar
 2010-0003,2010,Primeira fase,,,2010-09-25,,Unión Atlético Falcón,Unión Atlético Maracaibo,0,0,2,4,,,,,RSSSF,rsssf:venez2011:566,,
@@ -1185,22 +1185,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0058,2017,Terceira fase,,,,,Deportivo Lara,Atlético Guanare,5,0,,,,,,,RSSSF,rsssf:venez2017:769,,
 2017-0059,2017,Terceira fase,,,,,Atlético Socopó,Zamora FC,1,1,,,,,,,RSSSF,rsssf:venez2017:770,,
 2017-0060,2017,Terceira fase,,,,,Zamora FC,Atlético Socopó,1,0,,,,,,,RSSSF,rsssf:venez2017:770,,
-2017-0061,2017,Oitavas de final,,,2015-09-06,,Atlético Venezuela,Estudiantes de Caracas SC,2,2,,,,,,,RSSSF,rsssf:venez2017:779,,data pela Wikipédia em espanhol
-2017-0062,2017,Oitavas de final,,,2017-09-06,,Zulia FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez2017:773,,data pela Wikipédia em espanhol
-2017-0063,2017,Oitavas de final,,,2017-09-06,,Estudiantes de Mérida,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:774,,data pela Wikipédia em espanhol
-2017-0064,2017,Oitavas de final,,,2017-09-06,,Carabobo FC,Deportivo Lara,1,0,,,,,,,RSSSF,rsssf:venez2017:775,,data pela Wikipédia em espanhol
-2017-0065,2017,Oitavas de final,,,2017-09-06,,Llaneros de Guanare,Zamora FC,1,3,,,,,,,RSSSF,rsssf:venez2017:776,,data pela Wikipédia em espanhol
-2017-0066,2017,Oitavas de final,,,2017-09-06,,Margarita FC,Monagas SC,0,0,,,,,,,RSSSF,rsssf:venez2017:777,,data pela Wikipédia em espanhol
-2017-0067,2017,Oitavas de final,,,2017-09-06,,Mineros de Guayana,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2017:778,,data pela Wikipédia em espanhol
-2017-0068,2017,Oitavas de final,,,2017-09-06,,Deportivo La Guaira,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2017:780,,data pela Wikipédia em espanhol
-2017-0069,2017,Oitavas de final,,,2017-09-13,,Trujillanos,Zulia FC,0,2,,,,,,,RSSSF,rsssf:venez2017:773,,data pela Wikipédia em espanhol
-2017-0070,2017,Oitavas de final,,,2017-09-13,,Ureña SC,Estudiantes de Mérida,3,1,,,,,,,RSSSF,rsssf:venez2017:774,,data pela Wikipédia em espanhol
-2017-0071,2017,Oitavas de final,,,2017-09-13,,Deportivo Lara,Carabobo FC,1,0,3,4,,,,,RSSSF,rsssf:venez2017:775,,data pela Wikipédia em espanhol
-2017-0072,2017,Oitavas de final,,,2017-09-13,,Zamora FC,Llaneros de Guanare,2,1,,,,,,,RSSSF,rsssf:venez2017:776,,data pela Wikipédia em espanhol
-2017-0073,2017,Oitavas de final,,,2017-09-13,,Monagas SC,Margarita FC,2,3,,,,,,,RSSSF,rsssf:venez2017:777,,data pela Wikipédia em espanhol
-2017-0074,2017,Oitavas de final,,,2017-09-13,,Caracas FC,Mineros de Guayana,2,3,,,,,,,RSSSF,rsssf:venez2017:778,,data pela Wikipédia em espanhol
-2017-0075,2017,Oitavas de final,,,2017-09-13,,Estudiantes de Caracas SC,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2017:779,,data pela Wikipédia em espanhol
-2017-0076,2017,Oitavas de final,,,2017-09-13,,Aragua FC,Deportivo La Guaira,1,0,5,3,,,,,RSSSF,rsssf:venez2017:780,,data pela Wikipédia em espanhol
+2017-0061,2017,Oitavas de final,,,2017-09-06,,Zulia FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez2017:773,,data pela Wikipédia em espanhol
+2017-0062,2017,Oitavas de final,,,2017-09-06,,Estudiantes de Mérida,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:774,,data pela Wikipédia em espanhol
+2017-0063,2017,Oitavas de final,,,2017-09-06,,Carabobo FC,Deportivo Lara,1,0,,,,,,,RSSSF,rsssf:venez2017:775,,data pela Wikipédia em espanhol
+2017-0064,2017,Oitavas de final,,,2017-09-06,,Llaneros de Guanare,Zamora FC,1,3,,,,,,,RSSSF,rsssf:venez2017:776,,data pela Wikipédia em espanhol
+2017-0065,2017,Oitavas de final,,,2017-09-06,,Margarita FC,Monagas SC,0,0,,,,,,,RSSSF,rsssf:venez2017:777,,data pela Wikipédia em espanhol
+2017-0066,2017,Oitavas de final,,,2017-09-06,,Mineros de Guayana,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez2017:778,,data pela Wikipédia em espanhol
+2017-0067,2017,Oitavas de final,,,2017-09-06,,Deportivo La Guaira,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2017:780,,data pela Wikipédia em espanhol
+2017-0068,2017,Oitavas de final,,,2017-09-13,,Trujillanos,Zulia FC,0,2,,,,,,,RSSSF,rsssf:venez2017:773,,data pela Wikipédia em espanhol
+2017-0069,2017,Oitavas de final,,,2017-09-13,,Ureña SC,Estudiantes de Mérida,3,1,,,,,,,RSSSF,rsssf:venez2017:774,,data pela Wikipédia em espanhol
+2017-0070,2017,Oitavas de final,,,2017-09-13,,Deportivo Lara,Carabobo FC,1,0,3,4,,,,,RSSSF,rsssf:venez2017:775,,data pela Wikipédia em espanhol
+2017-0071,2017,Oitavas de final,,,2017-09-13,,Zamora FC,Llaneros de Guanare,2,1,,,,,,,RSSSF,rsssf:venez2017:776,,data pela Wikipédia em espanhol
+2017-0072,2017,Oitavas de final,,,2017-09-13,,Monagas SC,Margarita FC,2,3,,,,,,,RSSSF,rsssf:venez2017:777,,data pela Wikipédia em espanhol
+2017-0073,2017,Oitavas de final,,,2017-09-13,,Caracas FC,Mineros de Guayana,2,3,,,,,,,RSSSF,rsssf:venez2017:778,,data pela Wikipédia em espanhol
+2017-0074,2017,Oitavas de final,,,2017-09-13,,Estudiantes de Caracas SC,Atlético Venezuela,0,0,,,,,,,RSSSF,rsssf:venez2017:779,,data pela Wikipédia em espanhol
+2017-0075,2017,Oitavas de final,,,2017-09-13,,Aragua FC,Deportivo La Guaira,1,0,5,3,,,,,RSSSF,rsssf:venez2017:780,,data pela Wikipédia em espanhol
+2017-0076,2017,Oitavas de final,,,,,Atlético Venezuela,Estudiantes de Caracas SC,2,2,,,,,,,RSSSF,rsssf:venez2017:779,,
 2017-0077,2017,Quartas de final,,,2017-09-27,,Zulia FC,Ureña SC,1,1,,,,,,,RSSSF,rsssf:venez2017:783,,data pela Wikipédia em espanhol
 2017-0078,2017,Quartas de final,,,2017-09-27,,Carabobo FC,Zamora FC,1,2,,,,,,,RSSSF,rsssf:venez2017:784,,data pela Wikipédia em espanhol
 2017-0079,2017,Quartas de final,,,2017-09-27,,Mineros de Guayana,Margarita FC,4,1,,,,,,,RSSSF,rsssf:venez2017:785,,data pela Wikipédia em espanhol

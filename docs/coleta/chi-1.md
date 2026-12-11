@@ -601,6 +601,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - tabela publicada x jogos — chile77:16: Deportes Ovalle tabela [34, 6, 15, 13, 42, 52] jogos [34, 9, 9, 16, 42, 51] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile77:16: Santiago Morning tabela [34, 9, 9, 16, 37, 50] jogos [34, 6, 15, 13, 37, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - placar diferente no ogol — Deportes Aviación x Deportes Ovalle (None): RSSSF 0-3, ogol 1-3; fica o da RSSSF
+- data do ogol fora da temporada — Ñublense x Universidad Católica: 1997-07-17; fica sem data
 
 ### 1978
 

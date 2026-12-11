@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 14175 (14169 com placar); **gols:** 37466; **gols com autor:** 9900 (26%); **cartões:** 15883.
 - **Clubes:** 63; **artilheiros:** 68 edições com artilheiro (72 linhas, com empates).
 - **Classificação final:** 68 edições; **tabelas publicadas guardadas para conferência:** 2069 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ea329d18.
+- **No banco:** sim; **último commit do pacote:** ea329d18.
 - **Observação da competição:** 1ª divisão equatoriana (Serie A, hoje LigaPro) de 1957 a 2025, um campeão por ano (sem campeonato em 1958 e 1959; dois em 2005, Apertura e Clausura). Até 1967, torneio nacional entre os melhores dos campeonatos regionais de Guayaquil e de Quito/Ambato.
 
 ## 2. Edições, fontes e regras
@@ -447,12 +447,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-1.md`):
 
-- EC-001 (alta) B classificação (tabela de uma fase só) — 1970, 1975, 1983, 1985, 1987, 1988, 1994, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005 Clausura, 2007, 2008, 2009, 2019, 2025: Wikipédia es (Historial, campeão/vice/3º/4º) e a tabela da fase final da própria RSSSF (no tabelas_publicadas.csv do pacote) dão outra ordem: 2000 Emelec 3º, Aucas 4º; 1975 Aucas 3º, Barcelona 4º; 1987 Audaz Octubrino 3º
-- EC-003 (alta) B classificação / C fases (disputa de 3º e 4º lugar) — 2009, 2010, 2011, 2012: RSSSF ecua2010 linha 784 'Third Place Matches' (Deportivo Quito 2-0 e 1-3 Barcelona: Deportivo Quito 3º pelo gol fora); ecua2011 linha 76 (El Nacional 2-1 e 1-1 LDU); ecua2012 linha 77 'Fourth Place Matches' [Dec 8] LDU 
 - EC-004 (alta) B rebaixados (faltam) — 1967, 1968, 1970-1981, 1983, 1984, 1986, 1988-2000, 2003, 2005 Apertura, 2006, 2009: Wikipédia es, seção 'Ascensos y descensos a la Serie A' (tabela ano a ano), e as próprias páginas da RSSSF (linhas 'Relegated' das tabelas de fase e notas 'X relegated', ex.: ecua00 linhas 402-403, ecua94 linha 465, ecua
-- EC-015 (media) C placar (2025, El Nacional x Delfín) — 2025: ESPN (evento 759348) dá 0-3 e a Wikipédia es 'Serie A de Ecuador 2025' conta o jogo (Delfín 33 gols pró = 30 da RSSSF + 3); só a RSSSF diz 'remaining match not played'. El Nacional já estava rebaixado administrativamente
 - EC-017 (baixa) C datas (página com data trocada) — 1988, 2006: ESPN (2006): Barcelona 1-0 Liga de Quito em 29/10/2006. 1988: a página (ecua88 linha 174) dá [Apr 20] para um jogo da rodada 11 (rodada 10 foi 23-24/04): provável 30/04. | SUGESTÃO: 2006 = 2006-10-29 (ESPN); 1988 conferi
-- RC4-023 (media) B classificação (pódio) — 1988: tabela publicada da Segunda fase (pacote): grupo 1 Dep. Quito 8, LDU 8, Macará 6, Filanbanco 3; grupo 2 Emelec 9, Barcelona 7, El Nacional 6, UC 3; Wikipédia es (Historial): 3º Liga de Quito, 4º Barcelona | SUGESTÃO: 3º 
+- RC5-023 (alta) A campeão fora do 1º (regressão) — 1972: RSSSF ecua72 linha 91: Fase final Emelec 5, El Nacional 4, Barcelona 3; edicoes.csv: campeão Emelec, vice El Nacional; o desempate é da 1ª fase (Barcelona e Emelec com 17) | SUGESTÃO: 1º Emelec, 2º El Nacional, 3º Barcel
 
 ## 10. Arquivos e comandos
 

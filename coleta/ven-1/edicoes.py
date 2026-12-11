@@ -87,6 +87,9 @@ _FASES_ANO: dict[str, list[tuple[str, str]]] = {
     "1960": [(r"^First round$", ""), (r"^Second round$", "Segunda fase"), (r"^Second round Playoff$", "Desempate da segunda fase")],
     # 1994/95: Apertura (Copa Venezuela), Torneo Iniciación (grupos), Torneo Nacional (grupos) e Torneo Finalización (o título)
     "1994/95": [(r"^Torneo Nacional$", "Segunda fase"), (r"^Torneo Finalizaci[oó]n$", "Fase final")],
+    # 2020 (RC5-030): Apertura anulado (Covid), depois o "Group Stage" (dois grupos) e a final; o "Third Place Match" é da fase
+    # de grupos
+    "2020": [(r"^Group Stage$", "Primeira fase"), (r"^Third Place Match$", "Disputa do 3º lugar")],
 }
 _POUCOS = ("a página da RSSSF traz só parte dos jogos da liga (ou nenhum) e não tem a tabela completa: entram os jogos que ela "
            "tem; os das copas da mesma página (Copa Venezuela, Copa IND, Copa del Distrito Federal...) ficam de fora")

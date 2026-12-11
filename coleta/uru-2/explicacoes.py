@@ -14,6 +14,9 @@ CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 _GOL = "diferença de 1 gol num jogo entre os dois clubes: placar da página x tabela da página (a RSSSF não diz qual vale)"
 EXPLICACOES: dict[str, list[str]] = {
+    "1953": ["Vice Progreso, 2º do triangular de desempate (Miramar 3, Progreso 2, Sud América 1; os três empataram com 18 na "
+             "fase de pontos), pela RSSSF; a Wikipédia em espanhol (temporada e lista \"Títulos de Liga por año\") dá o Sud "
+             "América em 2º. Até a revisão de 03/12 o vice era o Sud América, sem o desempate (RC5-035, 11/12/2026)."],
     "1943": [f"Progreso e Fénix: {_GOL}."],
     "1945": ["A página da RSSSF traz 55 dos 56 jogos (falta um do Progreso; o Bella Vista e o San Carlos também ficam com um "
              "a menos). A Wikipédia em espanhol não tem os jogos de 1945."],

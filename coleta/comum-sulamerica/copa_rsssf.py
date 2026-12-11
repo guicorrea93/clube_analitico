@@ -323,6 +323,7 @@ def importar(copa: Copa, relatorio: Path) -> None:
     placar_dif: list[str] = []   # mesmos clubes e data na ESPN, outro placar (ARGCOPA-003)
     datas_espn = datas_corrigidas = mandos_corrigidos = 0
     datas_wiki_n = [0]   # jogos sem data que ganharam a da Wikipédia em espanhol (datas_wiki da edição)
+    datas_wiki_fora = [0]   # datas da Wikipédia descartadas: fora dos anos da edição ou fora da ordem das fases (RC5-031)
     rel = [f"# {copa.competicao['nome']} ({copa.slug})", "",
            "Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/" + copa.slug + "/importar.py).", "",
            "| Temporada | Jogos | Fases | Campeão | Vice | Wikipédia | Gols com autor |", "|---|---|---|---|---|---|---|"]
@@ -379,10 +380,24 @@ def importar(copa: Copa, relatorio: Path) -> None:
             for (cm, cv, gm_, gv_), d_ in datas_wiki_copas.datas(copa.slug, ed.temporada.replace("/", "-"), ed.datas_wiki,
                                                                 (a0_, a1_)).items():
                 mapa_w.setdefault((copa.clube(cm, ed.ano_inicio), copa.clube(cv, ed.ano_inicio), gm_, gv_), set()).add(d_)
+            # RC5-031 (11/12/2026): a Wikipédia tem ano errado em algumas datas (final da Copa Venezuela 2009 "de 2008"; um jogo
+            # de 2017 "de 2015"): só vale a data dentro dos anos da edição e entre as fases vizinhas (não antes da última data
+            # das fases jogadas antes, nem depois da primeira das fases jogadas depois)
+            # (ordem das fases: a da edição, senão a da copa; a ordem da página não serve: a RSSSF põe a final no topo)
+            ordem_e_ = {f: k for k, f in enumerate(ed.ordem_fases)}
+            ordem_f = {f: (ordem_e_.get(f, len(ordem_e_)), ordem_fase.get(f, 0)) for f in {j["fase"] for j in jogos}}
+            com_data = [(ordem_f[j["fase"]], j["x"].data) for j in jogos if j["x"].data]
             for j in jogos:
                 ds_ = mapa_w.get((j["m"], j["v"], j["gm"], j["gv"]), set())
                 if not j["x"].data and len(ds_) == 1:
-                    j["x"].data = next(iter(ds_))
+                    d_ = next(iter(ds_))
+                    k_ = ordem_f[j["fase"]]
+                    antes_ = max((d for k, d in com_data if k < k_), default="")
+                    depois_ = min((d for k, d in com_data if k > k_), default="9999")
+                    if not (ed.ano_inicio <= int(d_[:4]) <= ed.ano_fim and antes_ <= d_ <= depois_):
+                        datas_wiki_fora[0] += 1
+                        continue
+                    j["x"].data = d_
                     j.setdefault("obs_espn", []).append("data pela Wikipédia em espanhol")
                     datas_wiki_n[0] += 1
         fase_tab = {t.fase or padrao for t in tabs}
@@ -590,7 +605,9 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 "Por edição: " + "; ".join(casados_espn) + "."]
     if datas_wiki_n[0]:
         rel += ["", f"**Datas da Wikipédia em espanhol:** {datas_wiki_n[0]} jogos que a RSSSF e a ESPN deixam sem data ganharam a "
-                "da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação)."]
+                "da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação)." +
+                (f" {datas_wiki_fora[0]} datas da página ficaram de fora: ano fora da edição ou data fora da ordem das fases "
+                 "(erro de digitação da Wikipédia; RC5-031)." if datas_wiki_fora[0] else "")]
     if placar_dif:
         rel += ["", f"**Placar diferente da ESPN ({len(placar_dif)} jogos; mesmos clubes, data até 1 dia; decidir com a "
                 "Wikipédia em espanhol como 3ª fonte):**", ""] + [f"- {x}" for x in placar_dif]

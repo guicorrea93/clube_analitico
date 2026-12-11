@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 7823 (7807 com placar); **gols:** 20900; **gols com autor:** 15853 (76%); **cartões:** 14271.
 - **Clubes:** 50; **artilheiros:** 110 edições com artilheiro (140 linhas, com empates).
 - **Classificação final:** 134 edições; **tabelas publicadas guardadas para conferência:** 1517 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ea329d18.
+- **No banco:** ainda não; **último commit do pacote:** 1df786b6.
 - **Observação da competição:** 1ª divisão paraguaia de 1906 a 2025: um campeão por ano até 2007 e uma edição por torneio (Apertura e Clausura) de 2008 em diante. Jogos de 1960-1967, 1981 e 1996 em diante; nos outros anos, só o campeão, o vice e a tabela parcial quando há (nenhuma fonte pública tem os jogos).
 
 ## 2. Edições, fontes e regras
@@ -548,11 +548,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-1.md`):
 
-- PY-003 (alta) B classificação (tabela parcial) — 1909; 1911; 1912; 1914; 1915; 1916; 1918; 1919; 1920; 1921; 1923; 1924; 1925; 1926; 1927; 1928; 1929; 1935; 1936; 1937; 1938; 1940; 1941; 1942; 1944; 1946; 1948; 1949; 1950; 1951; 1952; 1953; 1954; 1957; 1958; 1959: parahist traz as tabelas inteiras (linhas sem número = mesma posição da de cima), ex.: 1928 l.966-976 (10 clubes), 1936 l.1193-1204 (11 clubes) | SUGESTÃO: em ler_rsssf.tabela_parcial(), aceitar linha sem número dentro d
-- PY-004 (alta) B classificação (1982-1995) — 1986; 1987; 1988; 1989; 1990; 1991; 1992; 1993; 1995: As páginas têm várias fases e, em 1990, 1991 e 1994, os jogos da final; 1989 é 'J-Pts (GP-GC) V E D' com 12 clubes (para89 l.15-28) | SUGESTÃO: escolher em edicoes.py a tabela certa por ano (tabelas=[(página, linha, linh
-- PY-009 (media) C datas e rodadas de mata-mata — 1961-1967; 1981; 1996-2007; 2015 Clausura; 2020 Clausura: Datas no formato 'First Leg [Dec 15]' (armadilha conhecida no COMECE-AQUI) | SUGESTÃO: ler a data do título da fase ('First Leg [..]', 'Semifinals [Jun 28]', 'Final [Jul 3]') no rsssf_sul ou corrigir em CORRIGE; de 2005 
-- PY-015 (baixa) E cidade do clube — 1994: Wikipédia es 1994: Club 8 de Diciembre, Caaguazú, estádio Federico Llamosas, fundado em 1961 | SUGESTÃO: ('Caaguazú', 'Caaguazú'); fonte: https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1994; mexer em: 
-- PY-025 (baixa) F estádios — 2007-2025: ESPN devolve o nome de hoje | SUGESTÃO: tabela de nomes de estádio (tirar 'ueno'/'Tigo', padronizar 'Estadio ...'); mexer em: coleta/par-1/importar.py (estadio = ge.get('estadio')) ou coleta/comum-sulamerica/espn.py
+- RC5-025 (alta) B classificação (tabela de uma fase só) — 1998; 1999; 2000; 2001; 2002; 2003; 2004; 2005; 2006; 2007: RSSSF para98 linha 415 'Aggregate Table' (22 J); D-02 (22/11): números = soma de todos os jogos; campeão, vice, última fase de liga, fase alcançada | SUGESTÃO: classificação pela D-02 (soma de todos os jogos de 1996-2007
+- RC5-027 (baixa) F estádio/cidade — 2017 Clausura: os outros 622 jogos no mesmo estádio têm 'Estadio Defensores del Chaco' (Asunción); o nome com '(Tarija)' veio da fonte de estádio | SUGESTÃO: 'Estadio Defensores del Chaco', cidade Asunción; fonte: data/coleta/par-1/pac
 
 ## 10. Arquivos e comandos
 

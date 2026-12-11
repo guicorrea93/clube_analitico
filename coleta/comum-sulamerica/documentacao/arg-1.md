@@ -860,15 +860,7 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
 
-- AR-005 (alta) A vice — 2008/09 Apertura: Triangular: Tigre 1-2 San Lorenzo, San Lorenzo 1-3 Boca, Boca 0-1 Tigre: Boca 1º, Tigre 2º, San Lorenzo 3º. Arsenal 6º, Estudiantes 7º; Argentinos 11º, Godoy 12º, Banfield 13º. | SUGESTÃO: 2008/09 Apertura: triangular fi
-- AR-010 (alta) A vice — 1912 Asociación: 6 clubes, 10 j: Quilmes 15, San Isidro 11, Racing 10, Estudiantes (BA) 8, Belgrano Athletic 7, River 7. | SUGESTÃO: 1912 Asociación: 6 clubes, 10 jogos: Quilmes 15, San Isidro 11, Racing 10, Estudiantes (BA) 8, Belgrano 
-- AR-012 (alta) A vice — 1895: Lomas Academy 2º 13 (10 j, com os W.O.); Flores 3º 12. | SUGESTÃO: 1895: Lomas Academy 2º 13 (10 j, com os W.O.), Flores 3º 12. Fonte: https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1895_(Argentina). M
-- AR-013 (alta) A vice — 1896: 8 jogos por clube, 20 no total: Lomas Academy 12, Flores Athletic 10, Lomas Athletic 9 (4-1-3), Belgrano Athletic 8. | SUGESTÃO: 1896: 8 jogos por clube, 20 no total; tirar um dos dois Belgrano Athletic x Lomas Athletic 
-- AR-020 (media) B classificação — 1908; 1929; 1931 Liga; 1965: 1908: Belgrano 31, San Isidro 4º, Estudiantes 5º, Nacional 2 j; 1929: Lanús 8-8-1 24 pts; 1931: Platense e Lanús 34 j; 1965: Racing 5º com 34 j (a RSSSF conta 33). | SUGESTÃO: Usar a tabela publicada como classificação n
 - AR-023 (media) C datas — ~40 edições: 1990/91: ida 06/07 e volta 09/07/1991; 2006 Apertura: Estudiantes 2-1 Boca em 13/12/2006; 1939: desempate do 1º turno em 10/12/1939 e do 2º lugar em 09/11/1941 (no banco 1939-07-16 e 1939-12-22). | SUGESTÃO: Datas copiad
-- AR-025 (media) C fases — 1931 Asociación; 1937; 1939; 1976 Nacional; 1979 Metropolitano; 1923 Asociación: 1937 e 1939: 'Playoff to define the first position in the first step' / 'First stage winner playoff' (RSSSF); 1923: desempate Boca x Huracán 3-0, 0-2, 0-0, 2-0. | SUGESTÃO: Fases: 1931 Asociación inteira está em 'Desempa
-- AR-034 (baixa) E nomes — 1926: Nomes separados (sinal de linhas mal lidas em 1926). | SUGESTÃO: Nomes colados 'Argentinos JuniorsSportivo Balcarce' e 'Estudiantes BATigre' (1926): duas linhas da página arg26 lidas juntas (falta espaço/quebra no HTML).
-- QU-004 (media) C placar — 1989/90: historiadeboca (ficha do jogo, com árbitro Calabria e escalações): Newell's 0-2 Boca. Jogo suspenso e não continuado costuma ter o resultado decidido no tribunal. | SUGESTÃO: conferir na tabela da es (GP/GC de Newell's e
 - QU-005 (baixa) C datas — 1937; 1945; 1954; 1977 Metropolitano; 1977 Nacional; 1985/86; 1986/87; 1988/89; 1989/90; 1990/91; 1996/97 Clausura; 1997/98 Apertura; 2002/03 Clausura; 2010/11 Clausura: historiadeboca: 29/07/1945, 03/10/1945, 18/10/1954, 19/08/1977; as de 1 dia (1985/86 a 2010/11) podem ser fuso horário. Lista: revisao/QU/sim_ano_saida.txt (seção final). | SUGESTÃO: só as de mais de 1 dia (1945, 1954, 1
 
 ## 10. Arquivos e comandos

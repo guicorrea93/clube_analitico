@@ -219,6 +219,10 @@ def _disputa_de_lugar(p: dict, linhas: list[dict]) -> None:
         vp = ordem_final.vencedor(js) if js else None   # soma dos gols; empate, pênaltis (2012: LDU de Loja)
         if not vp or (pos == 1 and not set(vp) & {r["clube"] for r in linhas[:2]}):
             continue
+        # RC5-023 (1972): o desempate do 2º lugar de uma fase anterior (Barcelona x Emelec, empatados na 1ª fase) não tira o
+        # campeão do 1º lugar; só vale quando o campeão não está nele
+        if pos == 1 and linhas and linhas[0]["clube"] in vp:
+            continue
         ganha, perde = vp
         for k, c in ((pos, ganha), (pos + 1, perde)):
             r = next((r for r in linhas if r["clube"] == c), None)

@@ -61,7 +61,12 @@ def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv
     liga = lambda f: not mata(f) or f.startswith(_GRUPOS)
     fases = {j["fase"] for j in jogos if nivel_fase.get(j["fase"], 0) > 0 and liga(j["fase"])}
     saida: dict[str, tuple] = {}
-    for f in sorted(fases, key=lambda f: nivel_fase.get(f, 0)):
+    # fases do mesmo nível (2ª e 3ª fase do ecu-1 1986): vale a jogada por último (ordem dos jogos); antes a ordem saía do
+    # set e mudava de uma execução para outra (hash dos textos), e com ela a classificação (achado na correção da RC5-023)
+    primeira = {}
+    for k, j in enumerate(jogos):
+        primeira.setdefault(j["fase"], k)
+    for f in sorted(fases, key=lambda f: (nivel_fase.get(f, 0), primeira.get(f, 0))):
         js = [j for j in jogos if j["fase"] == f]
         grupos: dict[str, list[tuple[str, int, int, int]]] = defaultdict(list)   # grupo -> [(clube, pts, saldo, gp)]
         pubs = [tb for tb in p["tabelas"] if "t" in tb and tb["t"].fase == f and tb.get("ok") is not False]

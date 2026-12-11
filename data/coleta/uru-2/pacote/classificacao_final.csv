@@ -88,7 +88,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1952,7,Cerrito,14,4,4,6,10,13,12,0,,RSSSF (uru52),
 1952,8,Artigas de Montevideo,14,1,1,12,12,50,3,0,rebaixado,RSSSF (uru52),
 1953,1,Miramar,16,8,5,3,29,18,21,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-1953,2,Progreso,16,8,4,4,23,19,20,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+1953,2,Progreso,16,8,4,4,23,19,20,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","vice pelo triangular de desempate da RSSSF (Miramar 3, Progreso 2, Sud América 1 ponto; os três tinham 18); a Wikipédia em espanhol dá o Sud América em 2º e o Progreso em 3º"
 1953,3,Sud América,16,6,7,3,29,27,19,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1953,4,Fénix,14,4,5,5,20,19,13,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1953,5,Cerrito,14,2,8,4,17,19,12,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",

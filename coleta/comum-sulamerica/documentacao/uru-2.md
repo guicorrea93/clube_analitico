@@ -452,8 +452,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/uru-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 12)
 
+- **1953:** Vice Progreso, 2º do triangular de desempate (Miramar 3, Progreso 2, Sud América 1; os três empataram com 18 na fase de pontos), pela RSSSF; a Wikipédia em espanhol (temporada e lista "Títulos de Liga por año") dá o Sud América em 2º. Até a revisão de 03/12 o vice era o Sud América, sem o desempate (RC5-035, 11/12/2026).
 - **1943:** Progreso e Fénix: diferença de 1 gol num jogo entre os dois clubes: placar da página x tabela da página (a RSSSF não diz qual vale).
 - **1945:** A página da RSSSF traz 55 dos 56 jogos (falta um do Progreso; o Bella Vista e o San Carlos também ficam com um a menos). A Wikipédia em espanhol não tem os jogos de 1945.
 - **1960:** Central Español x Canillitas: a tabela da Wikipédia dá a vitória ao Canillitas num jogo que os resultados da própria página dão ao Central Español (única fonte com os jogos).
@@ -499,11 +500,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Uruguai)"; c
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-2.md`):
 
-- URU2-001 (alta) A vice / B classificação — 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025: Wikipédia es: ficha de cada temporada ('segundo') e lista 'Títulos de Liga por año' dão o 2º da tabela/2º acesso: 2009/10 Bella Vista, 2010/11 Cerrito, 2011/12 Juventud, 2012/13 Rentistas, 2013/14 Atenas, 2014/15 Plaza C
-- URU2-002 (baixa) A vices que faltam — 1961-1964, 1966-1968, 1971-1982, 1999-2004, 2006/07-2008/09: A lista 'Títulos de Liga por año' da Wikipédia es tem o vice (ex.: 1961 Sud América, 1971 Fénix, 1999 Villa Española). | SUGESTÃO: preencher pela lista es (2ª fonte: RSSSF anual quando houver); fonte: https://es.wikipedi
-- URU2-003 (baixa) C datas — 2022; 2023: RSSSF uru2022 '[Apr 24, Estadio Centenario]' e uru2023 '[Apr 29, Estadio Parque Viera]': a data com o estádio entre colchetes não é lida e fica a anterior. | SUGESTÃO: aceitar '[Mmm d, <texto>]' como data no leitor (e co
-- URU2-004 (baixa) C jogo suspenso — 2018: RSSSF uru2018: suspenso por campo alagado, os 51' restantes em 6/out. | SUGESTÃO: data 2018-10-06 no 2º registro e texto na observação; fonte: https://www.rsssf.org/tablesu/uru2018.html ; mexer em: coleta/uru-2/explicaco
-- URU2-005 (media) C placares e datas (amostra) — 1943, 1947, 1950, 1953, 1955, 1993, 2014/15, 2019, 2022, 2024: Wikipédia es x RSSSF (base). | SUGESTÃO: conferir as 3 numa 3ª fonte (AUF, Ovación) antes de mexer; mexer em: coleta/uru-2/explicacoes.py, só com prova
+- RC5-035 (media) A vice (mudança sem id) — 1953: RSSSF uru53 (data/coleta/uru-1/rsssf/uru53.html, 'Second Level (Primera B) 1953'): Miramar, Sud América e Progreso empatam com 18 e jogam o 'Promotion Playoff': 1.Miramar 3, 2.Progreso 2, 3.Sud América 1. A Wikipédia es 
 
 ## 10. Arquivos e comandos
 

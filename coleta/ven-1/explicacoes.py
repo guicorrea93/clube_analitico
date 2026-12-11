@@ -31,6 +31,13 @@ EXPLICACOES: dict[str, list[str]] = {
              "cada um (\"02.11 ... (Forfeit)\"), provavelmente a da decisão; fica a da fonte (VEN1-010)"],
     "1966": ["a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em "
              "inglês dão o Deportivo Portugués, que fica em 2º (VEN1-005, 04/12/2026)"],
+    "1969": ["vice Valencia FC pelas três listas (RSSSF, Wikipédia em inglês e Anexo da Wikipédia em espanhol); a tabela da "
+             "página (venez69) põe o Deportivo Italia em 2º: os dois com 40 pontos e saldo +23, o Valencia com mais gols (59 x "
+             "55), o Italia na frente pelo goal average (RC5-029, 11/12/2026: a regra do VEN1-005 vale só onde a lista é a única)"],
+    "2020": ["três fases (RC5-030, 11/12/2026): o Torneo Apertura, anulado pela pandemia em maio (os 54 jogos ficam, como na "
+             "RSSSF, que dá a tabela do abandono; contam na campanha do ano), a fase de grupos do recomeço (Grupo A em Carabobo, "
+             "Grupo B em Barinas), o jogo do 3º lugar e a final (La Guaira 2-0 Táchira). Na revisão de 03/12 os grupos e a final "
+             "tinham virado \"Apertura\" e \"Final do Apertura\" (o título do torneio não fechava)."],
     "1975": [_VICE.format(r="Deportivo Galicia", w="Estudiantes de Mérida")],
     "1984": ["Petroleros del Zulia x Universidad de Los Andes (15/08) está como \"awd\" sem placar: a tabela conta derrota "
              "por 0-1 para os dois clubes"],

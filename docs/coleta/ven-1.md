@@ -118,7 +118,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 | 2017 | 18 | 336 (336) | 825 | 0 | 2 / 0 | Monagas SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 18 | 337 (337) | 776 | 0 | 3 / 0 | Zamora FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 20 | 391 (391) | 999 | 0 | 4 / 0 | Caracas FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2020 | 19 | 185 (55) | 438 | 0 | 0 / 3 | Deportivo La Guaira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 19 | 185 (185) | 438 | 0 | 3 / 0 | Deportivo La Guaira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 21 | 303 (303) | 808 | 0 | 5 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 16 | 253 (253) | 610 | 0 | 2 / 0 | Metropolitanos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 15 | 223 (223) | 546 | 0 | 2 / 0 | Deportivo Táchira | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -335,7 +335,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 1969
 
-- sem ocorrências
+- vice Valencia FC pelas três listas (RSSSF, Wikipédia em inglês e Anexo da Wikipédia em espanhol); a tabela da página (venez69) põe o Deportivo Italia em 2º: os dois com 40 pontos e saldo +23, o Valencia com mais gols (59 x 55), o Italia na frente pelo goal average (RC5-029, 11/12/2026: a regra do VEN1-005 vale só onde a lista é a única)
 
 ### 1970
 
@@ -656,41 +656,8 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 2020
 
+- três fases (RC5-030, 11/12/2026): o Torneo Apertura, anulado pela pandemia em maio (os 54 jogos ficam, como na RSSSF, que dá a tabela do abandono; contam na campanha do ano), a fase de grupos do recomeço (Grupo A em Carabobo, Grupo B em Barinas), o jogo do 3º lugar e a final (La Guaira 2-0 Táchira). Na revisão de 03/12 os grupos e a final tinham virado "Apertura" e "Final do Apertura" (o título do torneio não fechava).
 - ESPN: 183 jogos casados
-- tabela publicada x jogos — venez2020:30: Zamora FC tabela [6, 5, 1, 0, 10, 2] jogos [20, 10, 3, 7, 25, 16] — sobram 14 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Caracas FC tabela [6, 4, 2, 0, 12, 2] jogos [21, 13, 5, 3, 37, 12] — a diferença vem de Aragua FC x Caracas FC (2020-12-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez2020:30: Deportivo Lara tabela [6, 4, 1, 1, 9, 4] jogos [23, 14, 6, 3, 37, 13] — sobram 17 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Monagas SC tabela [6, 3, 3, 0, 10, 4] jogos [20, 6, 4, 10, 25, 27] — sobram 14 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Atlético Venezuela tabela [6, 3, 2, 1, 7, 5] jogos [22, 7, 5, 10, 24, 33] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Estudiantes de Mérida tabela [6, 3, 1, 2, 10, 9] jogos [22, 8, 6, 8, 35, 34] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Deportivo La Guaira tabela [5, 2, 2, 1, 6, 4] jogos [21, 12, 5, 4, 31, 15] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Trujillanos tabela [5, 2, 2, 1, 2, 2] jogos [21, 7, 5, 9, 21, 27] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Aragua FC tabela [5, 2, 0, 3, 4, 4] jogos [19, 8, 4, 7, 20, 17] — a diferença vem de Aragua FC x Caracas FC (2020-12-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez2020:30: Academia Puerto Cabello tabela [5, 1, 3, 1, 4, 5] jogos [21, 7, 11, 3, 26, 20] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Metropolitanos tabela [6, 2, 0, 4, 9, 11] jogos [20, 7, 6, 7, 29, 28] — sobram 14 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Yaracuyanos tabela [6, 1, 3, 2, 5, 7] jogos [22, 6, 9, 7, 23, 26] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Mineros de Guayana tabela [6, 2, 0, 4, 4, 7] jogos [22, 9, 3, 10, 28, 31] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Carabobo FC tabela [6, 1, 3, 2, 2, 6] jogos [22, 1, 9, 12, 16, 41] — sobram 16 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Portuguesa FC tabela [6, 1, 2, 3, 3, 7] jogos [20, 4, 4, 12, 12, 30] — sobram 14 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: Deportivo Táchira tabela [5, 1, 1, 3, 2, 6] jogos [19, 10, 5, 4, 22, 14] — sobram 14 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:30: GV Maracay tabela [6, 0, 2, 4, 2, 8] jogos [20, 3, 6, 11, 13, 32] — sobram 14 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Deportivo La Guaira tabela [16, 10, 3, 3, 25, 11] jogos [18, 10, 5, 3, 27, 13] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Deportivo Lara tabela [16, 9, 5, 2, 27, 9] jogos [18, 10, 6, 2, 30, 10] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Academia Puerto Cabello tabela [16, 6, 8, 2, 22, 15] jogos [17, 6, 8, 3, 23, 18] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Mineros de Guayana tabela [16, 7, 3, 6, 24, 24] jogos [19, 8, 3, 8, 26, 26] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Yaracuyanos tabela [16, 5, 6, 5, 18, 19] jogos [20, 6, 8, 6, 22, 24] — sobram 4 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Estudiantes de Mérida tabela [16, 5, 5, 6, 25, 25] jogos [19, 7, 5, 7, 32, 28] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Trujillanos tabela [16, 5, 3, 8, 19, 25] jogos [17, 5, 4, 8, 19, 25] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Atlético Venezuela tabela [16, 4, 3, 9, 17, 28] jogos [19, 5, 4, 10, 19, 30] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:185: Carabobo FC tabela [16, 0, 6, 10, 14, 35] jogos [19, 1, 7, 11, 15, 39] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:198: Deportivo Táchira tabela [14, 9, 4, 1, 20, 8] jogos [17, 10, 4, 3, 22, 12] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:198: Caracas FC tabela [14, 9, 3, 2, 25, 9] jogos [15, 10, 3, 2, 26, 9] — a diferença vem de Aragua FC x Caracas FC (2020-12-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez2020:198: Aragua FC tabela [14, 6, 4, 4, 16, 13] jogos [18, 8, 4, 6, 20, 16] — a diferença vem de Aragua FC x Caracas FC (2020-12-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez2020:198: Metropolitanos tabela [14, 5, 6, 3, 20, 17] jogos [18, 6, 6, 6, 25, 26] — sobram 4 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:198: Zamora FC tabela [14, 5, 2, 7, 15, 14] jogos [17, 8, 2, 7, 21, 15] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:198: GV Maracay tabela [14, 3, 4, 7, 11, 24] jogos [16, 3, 4, 9, 12, 29] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:198: Portuguesa FC tabela [14, 3, 2, 9, 9, 23] jogos [15, 3, 2, 10, 9, 25] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — venez2020:198: Monagas SC tabela [14, 3, 1, 10, 15, 23] jogos [16, 5, 1, 10, 20, 23] — sobram 2 jogo(s) do clube na página
 - abandonado/suspenso, sem valer — Aragua FC Caracas FC (2020-12-07): abandoned at 0-0 in 74' due
 
 ### 2021

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 22586 (22565 com placar); **gols:** 69170; **gols com autor:** 21278 (31%); **cartões:** 26621.
 - **Clubes:** 53; **artilheiros:** 105 edições com artilheiro (128 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2038 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ea329d18.
+- **No banco:** sim; **último commit do pacote:** ea329d18.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
 
 ## 2. Edições, fontes e regras
@@ -386,7 +386,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Colo Colo | Universidad de Chile |
 | 2025 | Coquimbo Unido | Universidad Católica |
 
-**Rebaixados marcados na classificação:** 105 em 53 edições (só onde a tabela publicada marca a queda); quem mais caiu: Deportes La Serena (7), San Luis de Quillota (6), Rangers de Talca (6), Santiago Wanderers (6), O'Higgins (5).
+**Rebaixados marcados na classificação:** 107 em 53 edições (só onde a tabela publicada marca a queda); quem mais caiu: Deportes La Serena (7), San Luis de Quillota (6), Rangers de Talca (6), Santiago Wanderers (6), O'Higgins (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -534,19 +534,15 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-1.md`):
 
-- CH-005 (alta) A vice / B pontos de bônus — 1982 (vice); 1979; 1990; 1969; 1970: RSSSF chilehist: 1982 Cobreloa 45, Colo Colo 41 (2 de bônus), U. de Chile 40...; 1979 Colo Colo 55 (+1); 1990 Colo Colo 46 (+2); es.wiki 1982 vice Colo-Colo | SUGESTÃO: aplicar os bônus como ajuste_pontos nas classificaç
 - CH-007 (alta) A vice / C placar do ogol — 1985: RSSSF chilehist e es.wiki: Everton 19-12-7, 50 pts, vice; San Luis 8-12-18, Arica 7-13-18, O'Higgins 5-11-22 (o relatório da coleta diz 'o ogol traz os mesmos placares: o erro é da tabela', mas o ogol é a própria base de
-- CH-009 (alta) B classificação / C desempate de título na fase de liga — 1997 Apertura; 2013/14 Apertura: RSSSF: 'Playoff for Apertura Championship' (chile97:229) e 'Apertura Championship Playoff' (chile2014:307); tabela final de 15/17 jogos | SUGESTÃO: fase 'Desempate do título' (mata_mata) para esses jogos; classificação =
-- CH-010 (alta) B rebaixados (situacao) — 1954; 1955; 1975; 1978; 1996; 1998; 2010; 2020; 2021; e 45+ temporadas sem marca: importar.situacao() marca 'rebaixado' qualquer nota com 'relegat' (Relegation Group/Playoff); os rebaixados oficiais estão nas linhas 'RELEGATED:' da chilehist (1933-1996) e 'Relegated:' das páginas por ano; 2020: Colo C
 - CH-012 (media) C datas dos mata-matas — 2002 Apertura a 2015/16 Clausura (22 edições): ESPN e es.wiki concordam entre si (ex.: 2005 Clausura semis 08/12 e 14/12, final 18/12); a RSSSF escreve 'First Leg [Dec 8]', que o leitor não lê como data (armadilha já listada no COMECE-AQUI) | SUGESTÃO: datas da ESPN 
 - CH-013 (media) C placares do ogol (1984-1995) — 1990; 1991; 1993; 1994; 1995 (e 1985-1995 em geral): Três fontes concordam contra o ogol (base desses anos): tabela da RSSSF chilehist, transfermarkt e, em 1993/1995, es.wiki | SUGESTÃO: 1990 UC 2-1 Everton (22/07), UE 1-1 La Serena (29/09), Huachipato 0-0 Palestino (01/11
 - CH-014 (media) C jogo duplicado / adversário trocado (ogol) — 1988; 1986: Tabela RSSSF/es.wiki 1988: Naval 9-9-12 39-45 e O'Higgins 10-6-14 36-43 fecham se o 2º jogo for Naval 1-1 O'Higgins | SUGESTÃO: 1988 trocar ogol:5293713 por Naval 1-1 O'Higgins (conferir a data); 1986 trocar os adversári
-- CH-015 (media) B punições perdidas na classificação calculada — 2003 Clausura; 2004 Clausura; 2008 Apertura; 2011 Apertura: Tabelas da RSSSF (chile03 linha 668, chile04 781/787, chile08 42, chile2011 34) | SUGESTÃO: levar a diferença da tabela publicada para ajuste_pontos também quando a classificação é calculada; 2011 Ap Ñublense 2-0 Santiag
 - CH-018 (media) D artilheiros — 1936; 1937; 1947; 1968; 1998; 2013/14 Clausura; 2014/15 Apertura; 2014/15 Clausura; 2015/16 Apertura; 2020: RSSSF chiletops: 1936 Hernán Bolaños 14 e 1937 Bolaños 16 (Audax), 1947 Apolonides Vera 17 (S. National) — o leitor exige dois espaços entre país e clube ('Costa Rica Audax Italiano'); es.wiki 1968: Eladio Zárate 32 (U. 
 - CH-028 (baixa) C datas e jogos do ogol incompletos — 1951-1957, 1959, 1964, 1967, 1969-1971, 1977, 1982: data/cache/ogol-chi-1/calendario_1977_37074_p1..p3.html: 50 jogos por página, sem p4 (o baixador para quando o ogol não devolve a página) | SUGESTÃO: baixar de novo as páginas que faltam (devagar) e casar as datas; fonte
 - RC4-021 (media) B classificação — 1997 Apertura: RSSSF chile97 'APERTURA Table': UC 15 11-4-0 36-13 37, Colo Colo 15 11-4-0 27-12 37, U. de Chile 30, Deportes Temuco 22, Cobreloa 22... (a 'Overall Table' é Apertura+Clausura, para o rebaixamento) | SUGESTÃO: classificaç
-- RC4-022 (media) B classificação (pódio) — 2011 Apertura; 2009 Clausura; 2011 Clausura; 2012 Apertura: jogos do próprio pacote (fase Semifinal) e D-02 A (fase alcançada antes da tabela da 1ª fase) | SUGESTÃO: nas edições com mata-mata, 3º/4º = semifinalistas, pela regra D-02 A; manter o ajuste de pontos da tabela publicad
-- PN4-016 (baixa) E região do clube — —: clube.regiao diferente entre clubes de Santiago. | SUGESTÃO: 'Metropolitana de Santiago' em todos; fonte: revisao/PN4/titulos_por_estado.txt; mexer em: coleta/chi-1 (clubes.csv, coluna regiao)
+- PN4-016 (baixa) E região do clube — —: clube.regiao diferente entre clubes de Santiago. | SUGESTÃO: 'Metropolitana de Santiago' em todos; fonte: revisao/PN4/titulos_por_estado.txt; mexer em: coleta/chi-1 (clubes.csv, coluna regiao) | RECONF 10/12: a coleta di
+- RC5-024 (media) B rebaixados (regressão) — 2020: RSSSF chile2020 linhas 34-36: 'Deportes Iquique ... Relegated', 'Coquimbo Unido ... Relegated'; linha 642 'Universidad de Concepción relegated' (3 quedas em 2020) | SUGESTÃO: 'rebaixado' em Deportes Iquique, Coquimbo Uni
 
 ## 10. Arquivos e comandos
 

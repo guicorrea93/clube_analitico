@@ -206,6 +206,9 @@ def confrontos(ls: list[str], ini: int, fim: int) -> tuple[list[tuple[int, str, 
 # VEN1-004 (04/12/2026): de 2016 em diante cada torneio tem o seu "Playoff Stage" e a sua "Final"; só a final do ano
 # ("Final 2016", "Championship Playoff") e a tabela anual fecham o torneio
 FECHA_2016 = r"^(Final \d{4}|Champions?hip (Playoff|Final|Match)( \(.*\))?|Tabla Anual)"   # "(Final Absoluta)", 2025
+# RC5-030 (2020): o Apertura foi anulado (Covid) e a temporada recomeçou com o "Group Stage" (dois grupos) e a "Final" do
+# ano; o "Group Stage" fecha o Apertura (sem isso, grupos e final viravam "Apertura" e "Final do Apertura")
+FECHA_ANO = {"2020": r"^(Group Stage)"}
 
 
 def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, str]], fecha: str = FECHA
@@ -321,7 +324,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
                 x.gm_of, x.gv_of, x.especial = gm, gv, "awd"
             j.append(x)
         j.sort(key=lambda x: x.linha)
-        tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES, FECHA_2016 if e.ano_inicio >= 2016 else FECHA)
+        fecha = FECHA_2016 if e.ano_inicio >= 2016 else FECHA
+        if e.temporada in FECHA_ANO:
+            fecha = f"(?:{fecha}|{FECHA_ANO[e.temporada]})"
+        tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES, fecha)
         if re.search(r"(Apertura|Clausura|Adecuación)$", e.temporada):   # a edição já é o torneio: o título não vira fase
             tor = {}
         for x in j:

@@ -327,7 +327,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 1953
 
-- sem ocorrências
+- Vice Progreso, 2º do triangular de desempate (Miramar 3, Progreso 2, Sud América 1; os três empataram com 18 na fase de pontos), pela RSSSF; a Wikipédia em espanhol (temporada e lista "Títulos de Liga por año") dá o Sud América em 2º. Até a revisão de 03/12 o vice era o Sud América, sem o desempate (RC5-035, 11/12/2026).
 
 ### 1954
 

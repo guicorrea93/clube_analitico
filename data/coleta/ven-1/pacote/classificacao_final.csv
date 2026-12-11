@@ -180,8 +180,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1968,9,Anzoátegui FC (1967),18,4,3,11,17,37,11,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1968,10,Litoral,18,1,5,12,38,52,7,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 1969,1,Deportivo Galicia,32,16,9,7,58,43,41,0,campeao,RSSSF (venez69),
-1969,2,Deportivo Italia,32,17,6,9,55,32,40,0,vice,RSSSF (venez69),
-1969,3,Valencia FC,32,18,4,10,59,36,40,0,,RSSSF (venez69),
+1969,2,Valencia FC,32,18,4,10,59,36,40,0,vice,RSSSF (venez69),"vice pelas listas de campeões (RSSSF, Wikipédia em inglês e Anexo da Wikipédia em espanhol); na tabela da página (venez69) o Deportivo Italia fica em 2º, empatado em pontos e saldo, pelo goal average"
+1969,3,Deportivo Italia,32,17,6,9,55,32,40,0,,RSSSF (venez69),
 1969,4,Unión Deportiva Canarias,32,13,8,11,42,39,34,0,,RSSSF (venez69),
 1969,5,Anzoátegui FC (1967),32,13,8,11,44,43,34,0,,RSSSF (venez69),
 1969,6,Lara FC,32,11,10,11,46,46,32,0,,RSSSF (venez69),

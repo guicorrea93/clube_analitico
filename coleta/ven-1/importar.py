@@ -40,9 +40,13 @@ NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0,
               "Terceira fase": 1, "Nacional": 2, "Oitavas de final": 3, "Quartas de final": 4,
               "Desempate da tabela anual": 1, "Fase final": 2, "Semifinal": 5, "Final": 6, "Desempate do título": 6,
               "Liguillas": 1, "Liguillas do Apertura": 0, "Liguillas do Clausura": 0, "Hexagonal 2": 1, "Hexagonal B": 1,
-              "Triangular do 2º lugar": 1, "Desempate da segunda fase": 1, "Desempate do 6º lugar": 1}
+              "Triangular do 2º lugar": 1, "Desempate da segunda fase": 1, "Desempate do 6º lugar": 1,
+              "Disputa do 3º lugar": 5}   # RC5-030 (2020): o jogo do 3º lugar, entre os 2ºs dos grupos
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
+# vice das listas contra a ordem da tabela publicada (RC5-029): temporada -> observação da linha do vice
+VICE_LISTA = {"1969": "vice pelas listas de campeões (RSSSF, Wikipédia em inglês e Anexo da Wikipédia em espanhol); na tabela "
+                      "da página (venez69) o Deportivo Italia fica em 2º, empatado em pontos e saldo, pelo goal average"}
 TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}
 
@@ -167,14 +171,18 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.insert(0, c)
     # vice da lista (da RSSSF; da Wikipédia onde ela não tem) logo abaixo do campeão; com a tabela da página, vale a
     # ordem dela (VEN1-005: 1966, a página põe o Portugués em 2º e só a lista diz Galicia)
+    # RC5-029 (1969): essa regra só vale quando a lista é a única contra a tabela e as outras fontes; em 1969 as três listas
+    # (RSSSF, Wikipédia em inglês e Anexo da es) dão o Valencia e só a ordem da tabela põe o Italia em 2º (VICE_LISTA)
     vice = clube(VICES.get(e.temporada, ""), e.ano_inicio) if VICES.get(e.temporada) and campeao and \
-        not (pub and not (e.sem_jogos or e.incompleta)) else None
+        (not (pub and not (e.sem_jogos or e.incompleta)) or e.temporada in VICE_LISTA) else None
     if vice and vice != campeao and linhas and not any(r["clube"] == vice for r in linhas) and (e.sem_jogos or e.incompleta):
         linhas.insert(1, sem_campanha(vice))
     if vice and vice != campeao and len(linhas) > 2 and linhas[1]["clube"] != vice and any(r["clube"] == vice for r in linhas):
         v = next(r for r in linhas if r["clube"] == vice)
         linhas.remove(v)
         linhas.insert(1, v)
+    if vice and e.temporada in VICE_LISTA and len(linhas) > 1 and linhas[1]["clube"] == vice:
+        linhas[1]["obs_vice"] = VICE_LISTA[e.temporada]
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     # clubes com jogos que a tabela da fonte não traz (1926, 1937, 1945-1947, 1994/95; como no bol-1, pedido do agente 1
@@ -363,7 +371,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                                                   r.get("obs_vice", "")) if x)])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)

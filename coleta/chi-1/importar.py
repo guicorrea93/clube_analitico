@@ -318,7 +318,9 @@ def rebaixados_hist() -> dict[str, list[str]]:
 
 
 # rebaixados por temporada (CH-010): a lista da chilehist em 1955-1996; 2020: a U. de Concepción perdeu o desempate
-REBAIXADOS: dict[str, set[str]] = {"2020": {"Universidad de Concepción"}}
+# RC5-024 (11/12/2026): em 2020 caíram três, Deportes Iquique e Coquimbo Unido ("Relegated" na tabela da chile2020, linhas
+# 34-36) e a U. de Concepción no desempate (linha 642); a lista de 2020 tem de ter os três (com ela, a nota da tabela não vale)
+REBAIXADOS: dict[str, set[str]] = {"2020": {"Universidad de Concepción", "Deportes Iquique", "Coquimbo Unido"}}
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -460,7 +462,12 @@ def gravar(eds: list[dict]) -> None:
             if go:
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
-                data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                # (11/12/2026: data do ogol a mais de um ano da edição é erro de digitação, 1977 Ñublense x U. Católica com
+                # "1997-07-17"; fica sem data, com aviso; o teste de carga trava data fora da temporada)
+                if not data and go["data"][:4] != "0000" and not e.ano_inicio - 1 <= int(go["data"][:4]) <= e.ano_fim + 1:
+                    d["log"].append(f"data do ogol fora da temporada — {j['m']} x {j['v']}: {go['data']}; fica sem data")
+                else:
+                    data = data or (go["data"] if go["data"][:4] != "0000" else None)
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"

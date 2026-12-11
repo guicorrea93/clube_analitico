@@ -53,6 +53,9 @@ WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
 BONUS: dict[str, dict[str, str]] = {}   # CO-016: temporada -> clube -> observação do bônus da fase final
+# RC5-035 (11/12/2026): observação da linha do clube quando as fontes divergem no lugar (temporada -> clube -> texto)
+BONUS["1953"] = {"Progreso": "vice pelo triangular de desempate da RSSSF (Miramar 3, Progreso 2, Sud América 1 ponto; os três "
+                             "tinham 18); a Wikipédia em espanhol dá o Sud América em 2º e o Progreso em 3º"}
 
 
 def _clube_do_autor(jog: str, autores: Counter) -> str:

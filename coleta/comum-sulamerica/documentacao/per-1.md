@@ -673,14 +673,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
 - PE-003 (alta) B rebaixados marcados errado — 1938, 1970, 1977, 1979, 2002, 2006, 2008, 2014: RSSSF: 1938 'Alianza Lima 0-2 Sucre FBC [Alianza Lima relegated]'; 1970 só SIMA e Atlético Grau [Relegated]; 1979 só León de Huánuco; 2002 'Juan Aurich relegated'; 2006 José Gálvez caiu no playoff; 2008 'Atlético Minero 
-- PE-009 (media) C datas de mata-mata — 1968-2023 (33 edições): ESPN (data local UTC-5): 2023 finais em 2023-11-04 e 2023-11-08; 2021 Final da Fase 1 2021-05-30; 2015 semifinais 2015-12-06 e 12-09; 2011 final 2011-12-08; RSSSF dá a data no título ('First Leg [Nov 21]', 'Playoff [Dec 
-- PE-011 (media) C fase/grupo errados — 1987, 1988: RSSSF peru87 linhas 506-542 e peru88 linhas 548-580: 'Regional Final (in Lima)' com tabela própria (1987 Universitario 7 pts, Unión Huaral 7...; 1988 Universitario 8, Unión Huaral 7...) e 'Regional Championship playoff [
-- PE-012 (media) C fase Final com liguilla — 1988: RSSSF peru88 linhas 914-941: liguilla de 6 e depois a final entre o campeão do Regional e o do Descentralizado (nota 2 da página) | SUGESTÃO: fase 'Fase final' (liga, 15 jogos) e 'Final' (1 jogo); fonte: https://www.rsss
 - PE-017 (media) C placares RSSSF x Wikipédia es — 1932, 1933, 1941, 1975, 1981, 1995, 1999, 2000, 2004: Wikipédia es (matriz de resultados da temporada): 0-0; 1-3; 1-1; 0-1; 1-2; 1-2; 2-0; 0-1 e 0-0; 1-1 | SUGESTÃO: conferir numa terceira fonte (jornal, dechalaca, transfermarkt para 2004) antes de trocar; fonte: https://es
-- PE-018 (media) B pontos 2022 — 2022: Wikipédia es Liga1 2022, tabela acumulada: Alianza 23-6-7 = 75, Ayacucho 26, César Vallejo 60 (ajustar_puntos -3, Resolución N° 046-CCL-FPF-2022) | SUGESTÃO: conferir a origem dos +2/+1 (jogo dado fora de campo?) e o -3 
-- PE-019 (media) B classificação 1912-1921 — 1912-1921: RSSSF peru1912-peru1917: classificação completa (1912 com pontos: Lima Cricket 12, Association 12, Jorge Chávez No. 1 9, Sport Alianza 9, Sport Inca 7, Miraflores 4, Vitarte 3, Escuela Militar retirou-se; 1913 8 clubes; 
-- PE-023 (baixa) F documentação — : o per-1 está no banco (109 edições, 17.316 jogos, igual ao pacote) e no painel local | SUGESTÃO: tirar 'Ainda não carregado' da lista PENDENCIAS e corrigir o texto de 1912-1921; mexer em: coleta/comum-sulamerica/document
-- RC4-010 (baixa) F nome de fase (regressão do PE-011) — 1987; 1988: RSSSF peru87/peru88: 'Regional Final' é um grupo de pontos corridos | SUGESTÃO: chamar 'Fase final do Regional' (ou 'Liguilla do Regional'); fonte: https://www.rsssf.org/tablesp/peru87.html ; mexer em: coleta/per-1/edico
+- RC5-026 (baixa) A clubes por edição — 1912-1921: classificacao_final.csv do próprio pacote (1912 8 clubes, 1917 13...) e RSSSF peru1912-peru1921 | SUGESTÃO: num_clubes = clubes da classificação; fonte: https://www.rsssf.org/tablesp/peru1913.html; mexer em: coleta/per-1
 
 ## 10. Arquivos e comandos
 

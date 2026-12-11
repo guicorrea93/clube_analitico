@@ -111,4 +111,4 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 
 **Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões; público e estádio só nos jogos ligados à ESPN (a RSSSF não traz).
 
-**Datas da Wikipédia em espanhol:** 174 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação).
+**Datas da Wikipédia em espanhol:** 171 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação). 3 datas da página ficaram de fora: ano fora da edição ou data fora da ordem das fases (erro de digitação da Wikipédia; RC5-031).

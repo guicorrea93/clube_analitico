@@ -539,12 +539,7 @@ da edição; por isso as mais específicas vêm antes.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-1.md`):
 
-- UY-003 (media) A 1948 vice sem campeão — 1948: Edição abandonada na 10ª rodada: não há campeão nem vice | SUGESTÃO: 1948: vice vazio (campeonato abandonado na 10ª rodada). Mexer em: coleta/uru-1/importar.py, situacao(): não marcar 'vice' quando a edição não tem campe
 - UY-006 (alta) B classificação final = 1ª fase — 1994; 1995; 1996; 1998; 1999; 2000; 2001; 2002; 2003; 2004; 2006/07; 2007/08; 2008/09; 2009/10; 2010/11; 2011/12; 2012/13; 2013/14; 2014/15; 2015/16; 2017; 2019; 2020; 2021; 2022; 2023; 2024; 2025: Tabla Anual / acumulada: 2025 Nacional 79, Peñarol 78 (37 J), Liverpool 65, Juventud 61... Miramar Misiones 16º; 2023 Liverpool 74, Peñarol 69, Nacional 64, Defensor 60, Wanderers 50, Racing 50 (6º)... Diferenças linha a
-- UY-008 (baixa) A 1947 vice — 1947: Wikipédia es: subcampeão 'No se definió' (o triangular pelo 2º lugar entre Peñarol, Defensor e Rampla não terminou); en diz Peñarol | SUGESTÃO: decisão: ver decisoes
-- UY-014 (media) C datas das decisões — 1994; 1996; 1997; 1999; 2000; 2001; 2002; 2003; 2004; 2005; 2005/06; 2007/08; 2008/09; 2009/10; 2013/14; 2015/16; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2025: RSSSF/ESPN/Wikipédia es: 2025 final 23/11 e 30/11; 2005/06 semifinal 22/06 e 25/06; 1997 desempate 05/11, finais 09/11 e 12/11; 2009/10 final 12/05; 1996 finais 13/10 e 20/10. Lista: revisao/UY/saida_datas_repetidas.txt 
-- UY-016 (baixa) C placares divergentes só da Wikipédia es — 1933; 1936; 1948; 1949; 1951; 1952; 1954; 1959; 1997; 2011/12; 2012/13; 2013/14; 2014/15; 2015/16: Wikipédia es: 1936 5-2; 1954 4-2... De 2011/12 em diante o ogol (conferência da coleta) concorda com o banco: provável erro da es. 1933-1959 sem terceira fonte. Lista: revisao/UY/saida_jogos_es.txt | SUGESTÃO: Nos anos q
-- UY-023 (baixa) E nome de fonte com lixo — 1996: Sobra da leitura da final de 1996 ('Nacional 1-1 Peñarol (59' Juan Martín Parodi; 55' Antonio Pacheco)') | SUGESTÃO: Tirar 'Peñarol (59' Juan Martín Parodi; 55' Antonio Pacheco)' do nomes_fonte: a linha da final de 1996 
 
 ## 10. Arquivos e comandos
 

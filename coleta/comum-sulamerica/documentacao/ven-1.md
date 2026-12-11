@@ -49,11 +49,11 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 47.
-- **Edições com alguma tabela divergente** (24; motivo no relatório, na edição): 1960, 1964, 1973, 1977, 1980, 1982, 1984, 1985, 1986, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1995/96, 1996/97, 1997/98, 1999/00, 2003/04, 2007/08, 2008/09, 2010/11, 2011/12, 2020.
+- **Edições em que todas as tabelas fecham com os jogos:** 48.
+- **Edições com alguma tabela divergente** (23; motivo no relatório, na edição): 1960, 1964, 1973, 1977, 1980, 1982, 1984, 1985, 1986, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1995/96, 1996/97, 1997/98, 1999/00, 2003/04, 2007/08, 2008/09, 2010/11, 2011/12.
 - **Edições sem tabela para conferir** (35): 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1993/94, 1994/95.
 - **Edições com menos jogos que o esperado:** 1992/93 (241 de 242), 2011/12 (304 de 306).
-- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1955 (30 de 28), 1961 (40 de 39), 1962 (62 de 55), 1973 (145 de 144), 1975 (124 de 123), 1983 (90 de 89), 2005/06 (183 de 182), 2008/09 (310 de 308), 2009/10 (309 de 308), 2020 (185 de 55).
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1955 (30 de 28), 1961 (40 de 39), 1962 (62 de 55), 1973 (145 de 144), 1975 (124 de 123), 1983 (90 de 89), 2005/06 (183 de 182), 2008/09 (310 de 308), 2009/10 (309 de 308).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -200,7 +200,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011/12: pontos corridos
 - 2012/13 a 2015: pontos corridos + mata-mata
 - 2016 a 2019: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 2020: 2 grupos + mata-mata
+- 2020: pontos corridos + 2 grupos + mata-mata
 - 2021 a 2023: pontos corridos + mata-mata
 - 2024: pontos corridos + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
 - 2025: pontos corridos + mata-mata + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
@@ -257,7 +257,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2017: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2018: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2019: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2020: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico)
+- 2020: Apertura (liga); Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2021: Primeira fase (liga); Hexagonal B (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2022: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2023: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
@@ -374,7 +374,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1966 | Deportivo Italia | Deportivo Portugués |
 | 1967 | Deportivo Portugués | Deportivo Galicia |
 | 1968 | Unión Deportiva Canarias | Deportivo Italia |
-| 1969 | Deportivo Galicia | Deportivo Italia |
+| 1969 | Deportivo Galicia | Valencia FC |
 | 1970 | Deportivo Galicia | Deportivo Italia |
 | 1971 | Valencia FC | Deportivo Italia |
 | 1972 | Deportivo Italia | Deportivo Galicia |
@@ -465,10 +465,12 @@ Registradas em `coleta/ven-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010/11 · espn:311428:** [gm = 3, gv = 0] a ESPN dá 15-0; a tabela final da RSSSF só fecha com 3-0 (gols pró do El Vigía e contra do Caroní)
 - **2010/11 · espn:311418:** [placar oficial 0-3] a ESPN dá 0-0 e a RSSSF lista o jogo sem placar; a tabela final da RSSSF conta vitória do Mineros por 3-0 (provável W.O.)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 13)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
 
 - **1973:** os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em cada um ("02.11 ... (Forfeit)"), provavelmente a da decisão; fica a da fonte (VEN1-010)
 - **1966:** a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em inglês dão o Deportivo Portugués, que fica em 2º (VEN1-005, 04/12/2026)
+- **1969:** vice Valencia FC pelas três listas (RSSSF, Wikipédia em inglês e Anexo da Wikipédia em espanhol); a tabela da página (venez69) põe o Deportivo Italia em 2º: os dois com 40 pontos e saldo +23, o Valencia com mais gols (59 x 55), o Italia na frente pelo goal average (RC5-029, 11/12/2026: a regra do VEN1-005 vale só onde a lista é a única)
+- **2020:** três fases (RC5-030, 11/12/2026): o Torneo Apertura, anulado pela pandemia em maio (os 54 jogos ficam, como na RSSSF, que dá a tabela do abandono; contam na campanha do ano), a fase de grupos do recomeço (Grupo A em Carabobo, Grupo B em Barinas), o jogo do 3º lugar e a final (La Guaira 2-0 Táchira). Na revisão de 03/12 os grupos e a final tinham virado "Apertura" e "Final do Apertura" (o título do torneio não fechava).
 - **1975:** a lista de campeões da RSSSF dá o vice Deportivo Galicia e a da Wikipédia em inglês, o Estudiantes de Mérida; fica o da RSSSF (fonte de base)
 - **1984:** Petroleros del Zulia x Universidad de Los Andes (15/08) está como "awd" sem placar: a tabela conta derrota por 0-1 para os dois clubes
 - **1992/93:** falta um Unión Deportiva Lara x Atlético Zamora (a página só lista o de 13/12, 0-0); pela tabela final, o Zamora venceu o que falta por 1-0
@@ -535,15 +537,12 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-1.md`):
 
 - VEN1-001 (alta) B classificação/fases — 2021: RSSSF venez2021: 'Playoff Stage: Hexagonal A | Hexagonal B'; Hexagonal A 1.Caracas 2.Táchira 3.Monagas 4.Lara 5.La Guaira 6.Estudiantes; Hexagonal B numerado de 7 a 11: 7.Metropolitanos 8.H. Colmenárez 9.Portuguesa 10.Ar
-- VEN1-002 (alta) B classificação (D-02) — 1997/98; 1999/00; 2003/04; 2007/08; 2008/09; 2010/11; 2013/14; 2014/15; 2016; 2017; 2019; 2020; 2024; 2025 (e 1972-1982): D-02 (22/11): campeão e vice, depois a ordem da última fase de liga, depois os eliminados por fase alcançada e pontos da campanha toda; números = soma de todos os jogos. A RSSSF publica 'Aggregate Table' (ex.: venez00, l
-- VEN1-003 (media) C datas — 1999/00; 2006/07; 2007/08; 2009/10; 2020; 2021: RSSSF: venez00 'Round 1 (May 14)'... = 2000; venez07 'First Leg [May 6, ...' e 'Second Leg [May 13, ...'; venez08 'Second Leg [May 31, ...'; venez2010 'First Leg [May 23,' e 'Second Leg [May 30,'; venez2020 final 15/12; 
-- VEN1-004 (media) C fases (nomes) — 2009/10; 2016; 2017; 2018; 2019; 2024; 2025: RSSSF venez2016-venez2025: 'Apertura ... Final', 'Clausura ... Final', 'Championship Final'; venez2010: 'Championhip Final'. | SUGESTÃO: fases 'Final do Apertura', 'Final do Clausura' e 'Final' (e quartas/semis com o tor
-- VEN1-005 (alta) A vice / B classificação — 1966: A própria página da RSSSF do ano (venez66, 'Final Table', linhas 14-16 e 141-143) põe 2.Deportivo Portugués 32 (52-31) e 3.Deportivo Galicia 32 (43-22); a Wikipédia es (Anexo:Historial) e a en (Liga FUTVE) dão vice Portu
-- VEN1-012 (media) B pontos — 1966: Na RSSSF venez66 a linha é '8.Litoral FC (La Guaira) 24 5 5 14 22-50 25': com 2 pontos por vitória a conta dá 15, e com 25 o Litoral estaria em 4º, não em 8º; não há nota de bônus. É erro de digitação da página, não ajus
-- VEN1-006 (media) A título — 2015: A RSSSF conta o título; a Wikipédia en (Liga FUTVE) e a es (Anexo: Zamora com 4 títulos: 2012-13, 2013-14, 2016, 2018; a lista pula de 2014-15 para 2016) não contam. Decisão tomada pela coleta, não pelo Guilherme. | SUGE
 - VEN1-007 (baixa) D artilheiro — 1991/92; 1995/96; 2022; 2023: Wikipédia es (Anexo, coluna 'Máximo goleador'): 1991/92 Vogler 25; 1995/96 Dolgetta 24; 2022 Kevin Viveros e Juan Camilo Zapata 18; 2023 Luifer Hernández 17. 15 de 19 anos comparados batem. | SUGESTÃO: 3ª fonte (RSSSF ve
 - VEN1-009 (baixa) C placares a conferir — 1957; 1986: Wikipédia es 1957: Banco Obrero 4-3 Catalonia (14/03); es 1986: 'Marítimo 3-1 Estudiantes de Mérida' na rodada de 13/04. Nas amostras, 24 de 25 (1957) e 5 de 6 (1986) batem; a tabela da RSSSF de 1957 fecha com os jogos d
-- VEN1-010 (baixa) C datas (W.O.) — 1973: RSSSF venez73: '(Forfeit)' sem data própria de cada jogo. | SUGESTÃO: data vazia (ou a da rodada de cada jogo) com a observação do abandono; fonte: https://www.rsssf.org/tablesv/venez73.html ; mexer em: coleta/ven-1/ler_
+- RC5-029 (alta) A vice (regressão) — 1969: A lista de campeões da RSSSF (venezchamp: '1969 Deportivo Galicia / Valencia FC'), a lista da Wikipédia en (campeoes_wiki: Valencia) e o Anexo da Wikipédia es (1969: campeão Galicia, 2º Valencia F.C., 3º Deportivo Italia
+- RC5-030 (media) C fases (regressão) — 2020: RSSSF venez2020: 'Torneo Apertura 2020' (NB: tournament annulled due to Covid-19; 'Table at abandonment') e, à parte, 'Group Stage' (Final Tables de 2 grupos) e 'Final' (o título de 2020). Efeito da troca de nomes do VEN
+- RC5-032 (baixa) C ordem das fases — 2025: Datas do próprio pacote; em 03/12 a ordem de 2025 era Apertura, Liguillas do Apertura, Clausura, Liguillas do Clausura, Final. | SUGESTÃO: 2025 na ordem de 2024 (Apertura, Liguillas do Apertura, Final do Apertura, Clausu
+- RC5-034 (media) C W.O. sem marca (não visto antes) — 1966; 1967; 1973; 1974; 1978; 1979; 1985: RSSSF venez73 (l.99-147), venez74 l.176, venez85 l.52 e 102: '1-0 ... (Forfeit)'. Os gols de W.O. entram nas contagens de gols do painel. | SUGESTÃO: resultado_especial 'wo' (ou 'awd') nos 23; fonte: https://www.rsssf.or
 
 ## 10. Arquivos e comandos
 
