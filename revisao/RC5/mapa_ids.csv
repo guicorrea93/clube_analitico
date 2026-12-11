@@ -86,3 +86,22 @@ RC5-084,AF2-N04,mli-1; tan-1; nga-1; gha-1; cmr-1,media,coleta-africa
 RC5-085,AF2-N05,gha-1,media,coleta-africa
 RC5-086,AF2-N06,nga-1,media,coleta-africa
 RC5-087,AF2-N07,tan-1,baixa,coleta-africa
+RC5-088,P1-N01,bra-serie-b,media,banco-painel
+RC5-089,P1-N02,bra-serie-a; bra-serie-b; bra-copa-do-brasil; bra-serie-c; bra-serie-d,media,banco-painel
+RC5-090,P1-N03,bra-serie-a; bra-serie-b,baixa,banco-painel
+RC5-091,P1-N04,bra-serie-d,baixa,coleta-brasil
+RC5-092,P1-N05,uae-1; par-1; sur-1; mex-1; mli-1; usa-1; cod-1; irn-1; mar-1; tah-1; tri-1,media,banco-painel
+RC5-093,P2-N01,tun-1; mar-1,baixa,banco-painel
+RC5-094,P2-N02,"esp-1; sui-1; ven-copa (e bra-al-1, bra-am-1, bra-go-1, bra-mt-1, bra-pa-1, bra-sc-1, bra-sp-2)",media,banco-painel
+RC5-095,P2-N03,ita-1,baixa,coleta-europa
+RC5-096,P2-N04,ita-1; fra-1; gdr-1; ned-1,media,banco-painel
+RC5-097,P2-N05,den-1,baixa,banco-painel
+RC5-098,T1-N01,nor-1; bra-sp-2,baixa,banco-painel
+RC5-099,T1-N02,rsa-1 (e todas),baixa,banco-painel
+RC5-100,T3-N01,bra-al-1; bra-am-1; bra-ba-1; bra-ce-1; bra-go-1; bra-mg-1; bra-mt-1; bra-pa-1; bra-pe-1; bra-pr-1; bra-rj-1; bra-rs-1; bra-sc-1; bra-serie-c; bra-sp-2,baixa,coleta-brasil
+RC5-101,T3-N02,bra-rs-1,media,coleta-brasil
+RC5-102,T3-N03,bra-pr-1,media,coleta-brasil
+RC5-103,T3-N04,bra-rs-1,media,banco-painel
+RC5-104,T3-N05,sdn-1,media,banco-painel
+RC5-105,T3-N06,ita-1; sdn-1; tur-1,baixa,banco-painel
+RC5-106,T3-N07,"28 competições (bra-serie-b, bra-serie-c, bra-serie-d, 16 estaduais, bra-sp-2, ger-1, ita-1, nor-1, bel-1, pol-1, tur-1, den-1, sui-1, fra-1, tch-1)",media,banco-painel

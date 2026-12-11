@@ -11,8 +11,8 @@ reconstrói quando todas as coletas terminarem) e o site ainda mostra os dados a
 **Regressão:** cada revisor comparou o pacote de 03/12 (commit `fd10782e`) com o atual, edição por edição (campeão, vice,
 3º, jogos, gols, datas, clubes). Mudança sem explicação virou achado novo (RC5-001 a RC5-054).
 
-CONCACAF e África terminaram mais tarde no mesmo dia e foram reconferidas na etapa 2 (seção 8). O agente 1 ainda está
-corrigindo: entra depois, junto com a conferência do banco e do site.
+CONCACAF e África terminaram mais tarde no mesmo dia e foram reconferidas na etapa 2 (seção 8). O agente 1 terminou em
+11/12; a reconferência dele e a conferência do banco e do site estão na seção 9.
 
 ## 1. Resultado
 
@@ -149,3 +149,46 @@ fechou como `nao-e-erro` (pedido: procurar as páginas da RSSSF no archive.org).
 
 Recados: seções "Agente CONCACAF" e "Agente África" de `recado-rc5-2026-12-10.md`. Brutos: `revisao/rodada5/`
 (`*_CC1` a `*_AF2`); scripts: `revisao/RC5/CC1` a `AF2`, `revisao/RC5/consolidar2.py`.
+
+## 9. Agente 1 e conferência do banco e do site (11/12/2026)
+
+O agente 1 terminou o plano de 03/12, refez o banco em 10/12 com todos os pacotes até `907e6cd4` e publicou o site
+(`bc6a1b39` e `c208f36f`). Nenhuma coleta mudou pacote desde a reconferência de 10/12. Quatro revisores: P1 e P2 (os 140 ids
+do agente 1), T1 (pacote x banco x painel, para os 484 "falta recarga") e T3 (varreduras e telas).
+
+**Site = GitHub:** os 100 `dados/<slug>.js` e o `index.html` publicados são iguais aos do commit `c208f36f` (só o fim de
+linha difere). **Banco = pacote:** em todas as tabelas, linha a linha, nas 100 competições (amostra do revisor principal:
+col-1 23.536 jogos e jam-1 5.672 nos dois, edição por edição). **Painel = banco**, fora as transformações de propósito
+(D-02, D-10, D-31, D-38, D-53, nome de exibição, nota sem fonte).
+
+| Grupo | O quê | Ids | Corrigido | Aberto | Novos |
+|---|---|---|---|---|---|
+| P1 | agente 1: Brasil e temas comuns | 73 | 55 | 18 | 5 |
+| P2 | agente 1: demais países (muitos escudos) | 67 | 26 | 41 | 5 |
+| T1 | "corrigido no pacote, falta recarga" (7 coletas) | 484 | 483 | 1 (RSA1-006, tela) | 2 |
+| T3 | varreduras (143 + 197 linhas) e 916 telas | — | — | — | 7 |
+| **Total** | | **624** | **564** | **60** | **19** |
+
+Achados novos: RC5-088 a RC5-106 (mapa em `revisao/RC5/mapa_ids.csv`). Os 112 altos corrigidos nas coletas estão certos no
+banco; na tela, 110 ok e 2 com a parte de tela aberta (BRARS1-012 -> RC5-103; SDN1-003 -> RC5-104). Os 3 altos do agente 1
+(PN4-001, PN4-002, BRMT1-004) estão corrigidos.
+
+**No ar, do painel:** RC5-106 "GRUPO GRUPO A" em 438 edições (o `` da regex virou o caractere 0x08 no `index.html`;
+conferido pelo revisor principal), RC5-089 Brasília em dois cadastros (regressão do CL-025; conferido no banco: clubes 43 e
+1217), RC5-094 notas cortadas com ids internos (regressão), RC5-096 "Vantagem do campeão" sem campeão, RC5-092 "Melhor
+ataque 0 gols", RC5-088 jogo a mais na Série B 1981. Restos de ids dados como feitos: SCO1-006, ARGCOPA-002, EN-009, IT-011,
+AR-041. Não tocados: RC-003, A2-029, RC-005.
+
+**No ar, das coletas:** a recarga levou ao site as regressões achadas em 10/12 (ex.: RC5-063 Jamaica 2012/13 com 38 a 40
+jogos por clube), já nos recados. Novos, já no pacote: RC5-101 (Gaúcho 1979, 14 de Julho duas vezes), RC5-102 (Paranaense
+1961-1964, dois Guarani num cadastro), RC5-100 (114 casos de clube com 2 jogos no dia, só no banco), RC5-091, RC5-095.
+
+`achados.csv` depois desta etapa: 1448 achados, 336 abertos (43 altos, 146 médios, 147 baixos), 980 corrigidos,
+132 `nao-e-erro`. Abertos por dono: América do Sul 75, banco e painel 73, Brasil 70, Europa 47,
+CONCACAF 33, África 26, Ásia 7, Oceania 5.
+
+**Parecer:** a carga é fiel e o site mostra o que os pacotes dizem. O agente 1 pode seguir com as recargas por pacote
+quando as coletas consertarem, mas antes deve consertar o que está no ar do painel: RC5-106, RC5-089, RC5-094, RC5-096,
+RC5-103 e RC5-104. Recado: seção "Agente 1 (banco e painel, 11/12)" de `recado-rc5-2026-12-10.md`; adendo para Brasil e
+Europa logo abaixo dela. Brutos: `revisao/rodada5/` (`*_P1`, `*_P2`, `*_T1`, `novos_T3`); scripts: `revisao/RC5/P1`, `P2`,
+`T1`, `T3`, `revisao/RC5/consolidar3.py`; telas dos altos: `revisao/RC5/T3/tela_T3.md`.

@@ -1,0 +1,260 @@
+########## arg-1: ED 197 EDS 197 EDP 197
+--- EDS[184] {"id": "2016", "ano": 2016, "t": null, "nome": "Argentino", "mata": false, "pv": 3, "nota": "", "est": 0, "j": 242, "g": 606, "ac": null, "cob": 0.98, "po": 1}
+    ED: {"ano": 2016, "t": null, "comp": "", "campeao": "Lanús", "nota": "", "vice": "San Lorenzo", "terceiro": "Estudiantes"}
+    tab[:4]: [["Lanús", 1, 17, 13, 2, 2, 32, 10, 0], ["San Lorenzo", 2, 17, 10, 4, 3, 23, 20, 0], ["Estudiantes", 3, 17, 10, 5, 2, 26, 11, 0], ["Godoy Cruz", 4, 17, 10, 3, 4, 27, 15, 0]]
+--- EDS[185] {"id": "2016/17", "ano": 2016, "t": "2016/17", "nome": "Argentino", "mata": false, "pv": 3, "nota": "", "est": 0, "j": 450, "g": 1024, "ac": null, "cob": 0.97, "po": 1}
+    ED: {"ano": 2016, "t": "2016/17", "comp": "", "campeao": "Boca Juniors", "nota": "", "vice": "River Plate", "terceiro": "Estudiantes"}
+    tab[:4]: [["Boca Juniors", 1, 30, 18, 9, 3, 62, 25, 0], ["River Plate", 2, 30, 16, 8, 6, 51, 28, 0], ["Estudiantes", 3, 30, 16, 8, 6, 46, 26, 0], ["Racing Club", 4, 30, 17, 4, 9, 51, 40, 0]]
+--- EDS[108] {"id": "1975 Metropolitano", "ano": 1975, "t": null, "nome": "Metropolitano", "mata": false, "pv": 2, "nota": "", "est": 0, "j": 380, "g": 1168, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1975, "t": null, "comp": "Metropolitano", "campeao": "River Plate", "nota": "", "vice": "Huracán", "terceiro": "Boca Juniors"}
+    tab[:4]: [["River Plate", 1, 38, 23, 9, 6, 72, 37, 0], ["Huracán", 2, 38, 21, 9, 8, 73, 45, 0], ["Boca Juniors", 3, 38, 22, 6, 10, 80, 40, 0], ["Unión", 4, 38, 20, 9, 9, 65, 42, 0]]
+--- EDS[109] {"id": "1975 Nacional", "ano": 1975, "t": null, "nome": "Nacional", "mata": false, "pv": 2, "nota": "", "est": 1, "j": 285, "g": 917, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1975, "t": null, "comp": "Nacional", "campeao": "River Plate", "nota": "", "vice": "Estudiantes", "terceiro": "San Lorenzo"}
+    tab[:4]: [["River Plate", 1, 23, 17, 3, 3, 54, 25, 0], ["Estudiantes", 2, 24, 13, 8, 3, 35, 22, 0], ["San Lorenzo", 3, 23, 13, 5, 5, 52, 33, 0], ["Rosario Central", 4, 23, 11, 8, 4, 29, 17, 0]]
+--- EDS[59] {"id": "1936 Copa de Honor", "ano": 1936, "t": null, "nome": "Copa de Honor", "mata": false, "pv": 2, "nota": "Título de Primera División reconhecido pela AFA em 4/7/2013.", "est": 0, "j": 148, "g": 571, "ac": null, "cob": 0.01, "po": 1}
+    ED: {"ano": 1936, "t": null, "comp": "Copa de Honor", "campeao": "San Lorenzo", "nota": "", "vice": "Huracán", "terceiro": "Boca Juniors"}
+    tab[:4]: [["San Lorenzo", 1, 17, 12, 4, 1, 45, 21, 0], ["Huracán", 2, 17, 11, 3, 3, 33, 20, 0], ["Boca Juniors", 3, 17, 10, 4, 3, 36, 17, 0], ["Vélez Sarsfield", 4, 17, 10, 2, 5, 40, 25, 0]]
+--- EDS[60] {"id": "1936 Campeonato", "ano": 1936, "t": null, "nome": "Campeonato", "mata": false, "pv": 2, "nota": "", "est": 0, "j": 153, "g": 592, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1936, "t": null, "comp": "Campeonato", "campeao": "River Plate", "nota": "", "vice": "San Lorenzo", "terceiro": "Racing Club"}
+    tab[:4]: [["River Plate", 1, 17, 13, 2, 2, 49, 19, 0], ["San Lorenzo", 2, 17, 11, 2, 4, 41, 24, 0], ["Racing Club", 3, 17, 10, 3, 4, 43, 27, 0], ["Independiente", 4, 17, 10, 1, 6, 32, 29, 0]]
+--- EDS[61] {"id": "1936 Copa de Oro", "ano": 1936, "t": null, "nome": "Copa de Oro", "mata": true, "pv": 2, "nota": "Jogo entre os campeões da Copa de Honor e da Copa Campeonato; título reconhecido pela AFA em 4/7/2013.", "est": 0, "j": 1, "g": 6, "ac": null, "cob": 1.0, "po": 1}
+    ED: {"ano": 1936, "t": null, "comp": "Copa de Oro", "campeao": "River Plate", "nota": "", "vice": "San Lorenzo"}
+    tab[:4]: [["River Plate", 1, 1, 1, 0, 0, 4, 2, 0], ["San Lorenzo", 2, 1, 0, 0, 1, 2, 4, 0]]
+--- EDS[116] {"id": "1979 Metropolitano", "ano": 1979, "t": null, "nome": "Metropolitano", "mata": false, "pv": 2, "nota": "", "est": 0, "j": 199, "g": 548, "ac": null, "cob": 0.01, "po": 1, "xj": [[2, "Vélez Sarsfield", "Argentinos Juniors", 4, 0, ""]]}
+    ED: {"ano": 1979, "t": null, "comp": "Metropolitano", "campeao": "River Plate", "nota": "", "vice": "Vélez Sarsfield", "terceiro": "Rosario Central"}
+    tab[:4]: [["River Plate", 1, 22, 13, 6, 3, 41, 24, 0], ["Vélez Sarsfield", 2, 23, 12, 4, 7, 33, 27, 0], ["Rosario Central", 3, 20, 10, 7, 3, 37, 18, 0], ["Independiente", 4, 20, 11, 2, 7, 40, 31, 0]]
+--- EDS[117] {"id": "1979 Nacional", "ano": 1979, "t": null, "nome": "Nacional", "mata": false, "pv": 2, "nota": "", "est": 2, "j": 210, "g": 593, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1979, "t": null, "comp": "Nacional", "campeao": "River Plate", "nota": "", "vice": "Unión", "terceiro": "Rosario Central"}
+    tab[:4]: [["River Plate", 1, 20, 10, 6, 4, 35, 17, 0], ["Unión", 2, 20, 9, 7, 4, 28, 16, 0], ["Rosario Central", 3, 18, 9, 4, 5, 32, 23, 0], ["Atlético Tucumán", 4, 18, 7, 5, 6, 27, 22, 0]]
+--- EDS[187] {"id": "2018/19", "ano": 2018, "t": "2018/19", "nome": "Argentino", "mata": false, "pv": 3, "nota": "", "est": 0, "j": 325, "g": 719, "ac": null, "cob": 0.97, "po": 1}
+    ED: {"ano": 2018, "t": "2018/19", "comp": "", "campeao": "Racing Club", "nota": "", "vice": "Defensa y Justicia", "terceiro": "Boca Juniors"}
+    tab[:4]: [["Racing Club", 1, 25, 17, 6, 2, 43, 16, 0], ["Defensa y Justicia", 2, 25, 15, 8, 2, 33, 18, 0], ["Boca Juniors", 3, 25, 15, 6, 4, 42, 18, 0], ["River Plate", 4, 25, 13, 6, 6, 42, 21, 0]]
+--- EDS[193] {"id": "2025 Apertura", "ano": 2025, "t": null, "nome": "Apertura", "mata": false, "pv": 3, "nota": "", "est": 0, "j": 255, "g": 506, "ac": null, "cob": 0.95, "po": 1}
+    ED: {"ano": 2025, "t": null, "comp": "Apertura", "campeao": "Platense", "nota": "", "vice": "Huracán", "terceiro": "Independiente"}
+    tab[:4]: [["Platense", 1, 20, 9, 6, 5, 17, 12, 0], ["Huracán", 2, 20, 9, 7, 4, 23, 15, 0], ["Independiente", 3, 19, 10, 6, 3, 25, 12, 0], ["San Lorenzo", 4, 19, 8, 7, 4, 17, 13, 0]]
+--- EDS[194] {"id": "2025 Clausura", "ano": 2025, "t": null, "nome": "Clausura", "mata": false, "pv": 3, "nota": "", "est": 0, "j": 255, "g": 488, "ac": null, "cob": 0.96, "po": 1}
+    ED: {"ano": 2025, "t": null, "comp": "Clausura", "campeao": "Estudiantes", "nota": "", "vice": "Racing Club", "terceiro": "Boca Juniors"}
+    tab[:4]: [["Estudiantes", 1, 20, 9, 4, 7, 21, 19, 0], ["Racing Club", 2, 20, 9, 6, 5, 21, 16, 0], ["Boca Juniors", 3, 19, 10, 5, 4, 31, 13, 0], ["Gimnasia La Plata", 4, 19, 9, 1, 9, 18, 18, 0]]
+--- EDS[195] {"id": "2025 Liga", "ano": 2025, "t": null, "nome": "Liga", "mata": false, "pv": 3, "nota": "Título dado pela AFA em 20/11/2025 ao 1º da tabela anual (soma das fases de grupos do Apertura e do Clausura); sem jogos próprios: os jogos estão nas edições 2025 Apertura e 2025 Clausura.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 2025, "t": null, "comp": "Liga", "campeao": "Rosario Central", "nota": "", "vice": "Boca Juniors", "terceiro": "Argentinos Juniors"}
+    tab[:4]: [["Rosario Central", 1, 32, 18, 12, 2, 40, 16, 0], ["Boca Juniors", 2, 32, 18, 8, 6, 52, 23, 0], ["Argentinos Juniors", 3, 32, 16, 9, 7, 42, 22, 0], ["River Plate", 4, 32, 14, 11, 7, 41, 24, 0]]
+########## esp-1: ED 95 EDS 95 EDP 95
+--- EDS[48] {"id": "1979/80", "ano": 1979, "t": "1979/80", "nome": "Primera División", "mata": false, "pv": 2, "nota": "Punições: CD Málaga -3 pontos.", "est": 1, "j": 306, "g": 770, "ac": null, "cob": 0.0, "po": 1, "pun": {"CD Málaga": -3}}
+    ED: {"ano": 1979, "t": "1979/80", "comp": "", "campeao": "Real Madrid", "nota": "", "vice": "Real Sociedad", "terceiro": "Sporting de Gijón"}
+    tab[:4]: [["Real Madrid", 1, 34, 22, 9, 3, 70, 33, 0], ["Real Sociedad", 2, 34, 19, 14, 1, 54, 20, 0], ["Sporting de Gijón", 3, 34, 16, 7, 11, 47, 34, 0], ["Barcelona", 4, 34, 13, 12, 9, 42, 33, 0]]
+--- EDS[72] {"id": "2003/04", "ano": 2003, "t": "2003/04", "nome": "Primera División", "mata": false, "pv": 3, "nota": "Punições: Racing Santander -1 pontos.", "est": 0, "j": 380, "g": 1015, "ac": null, "cob": 0.97, "po": 1, "pun": {"Racing Santander": -1}}
+    ED: {"ano": 2003, "t": "2003/04", "comp": "", "campeao": "Valencia", "nota": "", "vice": "Barcelona", "terceiro": "Deportivo La Coruña"}
+    tab[:4]: [["Valencia", 1, 38, 23, 8, 7, 71, 27, 0], ["Barcelona", 2, 38, 21, 9, 8, 63, 39, 0], ["Deportivo La Coruña", 3, 38, 21, 8, 9, 60, 34, 0], ["Real Madrid", 4, 38, 21, 7, 10, 72, 54, 0]]
+--- EDS[83] {"id": "2014/15", "ano": 2014, "t": "2014/15", "nome": "Primera División", "mata": false, "pv": 3, "nota": "Punições: Almería -3 pontos.", "est": 1, "j": 380, "g": 1009, "ac": null, "cob": 0.97, "po": 1, "pun": {"Almería": -3}}
+    ED: {"ano": 2014, "t": "2014/15", "comp": "", "campeao": "Barcelona", "nota": "", "vice": "Real Madrid", "terceiro": "Atlético de Madrid"}
+    tab[:4]: [["Barcelona", 1, 38, 30, 4, 4, 110, 21, 0], ["Real Madrid", 2, 38, 30, 2, 6, 118, 38, 0], ["Atlético de Madrid", 3, 38, 23, 9, 6, 67, 29, 0], ["Valencia", 4, 38, 22, 11, 5, 70, 32, 0]]
+--- EDS[63] {"id": "1994/95", "ano": 1994, "t": "1994/95", "nome": "Primera División", "mata": false, "pv": 2, "nota": "", "est": 1, "j": 380, "g": 966, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1994, "t": "1994/95", "comp": "", "campeao": "Real Madrid", "nota": "", "vice": "Deportivo La Coruña", "terceiro": "Betis"}
+    tab[:4]: [["Real Madrid", 1, 38, 23, 9, 6, 76, 29, 0], ["Deportivo La Coruña", 2, 38, 20, 11, 7, 68, 32, 0], ["Betis", 3, 38, 15, 16, 7, 46, 25, 0], ["Barcelona", 4, 38, 18, 10, 10, 60, 45, 0]]
+--- EDS[55] {"id": "1986/87", "ano": 1986, "t": "1986/87", "nome": "Primera División", "mata": false, "pv": 2, "nota": "Com a ampliação para 20 clubes, os três últimos do grupo de rebaixamento jogaram uma liguilla em turno único, que mandou um só para a 2ª divisão: Racing 1-1 Cádiz (24/06/1987; Racing 4-3 nos pênaltis), Cádiz 1-1 Osasuna (28/06.", "est": 0, "j": 396, "g": 951, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1986, "t": "1986/87", "comp": "", "campeao": "Real Madrid", "nota": "", "vice": "Barcelona", "terceiro": "Espanyol"}
+    tab[:4]: [["Real Madrid", 1, 44, 27, 12, 5, 84, 37, 0], ["Barcelona", 2, 44, 24, 15, 5, 63, 29, 0], ["Espanyol", 3, 44, 20, 11, 13, 66, 46, 0], ["Sporting de Gijón", 4, 44, 16, 13, 15, 58, 50, 0]]
+--- EDS[8] {"id": "1939/40", "ano": 1939, "t": "1939/40", "nome": "Primera División", "mata": false, "pv": 2, "nota": "", "est": 2, "j": 132, "g": 501, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1939, "t": "1939/40", "comp": "", "campeao": "Atlético de Madrid", "nota": "", "vice": "Sevilla", "terceiro": "Athletic Bilbao"}
+    tab[:4]: [["Atlético de Madrid", 1, 22, 14, 1, 7, 43, 29, 0], ["Sevilla", 2, 22, 11, 6, 5, 60, 44, 0], ["Athletic Bilbao", 3, 22, 11, 4, 7, 57, 44, 0], ["Real Madrid", 4, 22, 12, 1, 9, 47, 35, 0]]
+--- EDS[9] {"id": "1940/41", "ano": 1940, "t": "1940/41", "nome": "Primera División", "mata": false, "pv": 2, "nota": "", "est": 1, "j": 132, "g": 569, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1940, "t": "1940/41", "comp": "", "campeao": "Atlético de Madrid", "nota": "", "vice": "Athletic Bilbao", "terceiro": "Valencia"}
+    tab[:4]: [["Atlético de Madrid", 1, 22, 13, 7, 2, 70, 36, 0], ["Athletic Bilbao", 2, 22, 13, 5, 4, 49, 24, 0], ["Valencia", 3, 22, 11, 5, 6, 60, 52, 0], ["Barcelona", 4, 22, 13, 1, 8, 55, 45, 0]]
+########## eng-1: ED 127 EDS 127 EDP 127
+--- EDS[2] {"id": "1890/91", "ano": 1890, "t": "1890/91", "nome": "Football League", "mata": false, "pv": 2, "nota": "Punições: Sunderland -2 pontos.", "est": 1, "j": 132, "g": 554, "ac": null, "cob": 0.0, "po": 1, "pun": {"Sunderland": -2}}
+    ED: {"ano": 1890, "t": "1890/91", "comp": "", "campeao": "Everton", "nota": "", "vice": "Preston", "terceiro": "Notts County"}
+    tab[:4]: [["Everton", 1, 22, 14, 1, 7, 63, 29, 0], ["Preston", 2, 22, 12, 3, 7, 44, 23, 0], ["Notts County", 3, 22, 11, 4, 7, 52, 35, 0], ["Wolverhampton", 4, 22, 12, 2, 8, 39, 50, 0]]
+--- EDS[91] {"id": "1990/91", "ano": 1990, "t": "1990/91", "nome": "Football League First Division", "mata": false, "pv": 3, "nota": "Punições: Arsenal -2 pontos; Manchester United -1 pontos.", "est": 0, "j": 380, "g": 1049, "ac": null, "cob": 0.0, "po": 1, "pun": {"Arsenal": -2, "Manchester United": -1}}
+    ED: {"ano": 1990, "t": "1990/91", "comp": "", "campeao": "Arsenal", "nota": "", "vice": "Liverpool", "terceiro": "Crystal Palace"}
+    tab[:4]: [["Arsenal", 1, 38, 24, 13, 1, 74, 18, -2], ["Liverpool", 2, 38, 23, 7, 8, 77, 40, 0], ["Crystal Palace", 3, 38, 20, 9, 9, 50, 41, 0], ["Leeds", 4, 38, 19, 7, 12, 65, 47, 0]]
+--- EDS[97] {"id": "1996/97", "ano": 1996, "t": "1996/97", "nome": "FA Premier League", "mata": false, "pv": 3, "nota": "Punições: Middlesbrough -3 pontos.", "est": 0, "j": 380, "g": 970, "ac": null, "cob": 0.0, "po": 1, "pun": {"Middlesbrough": -3}}
+    ED: {"ano": 1996, "t": "1996/97", "comp": "", "campeao": "Manchester United", "nota": "", "vice": "Newcastle", "terceiro": "Arsenal"}
+    tab[:4]: [["Manchester United", 1, 38, 21, 12, 5, 76, 44, 0], ["Newcastle", 2, 38, 19, 11, 8, 73, 40, 0], ["Arsenal", 3, 38, 19, 11, 8, 62, 32, 0], ["Liverpool", 4, 38, 19, 11, 8, 62, 37, 0]]
+--- EDS[110] {"id": "2009/10", "ano": 2009, "t": "2009/10", "nome": "Premier League", "mata": false, "pv": 3, "nota": "Punições: Portsmouth -9 pontos.", "est": 0, "j": 380, "g": 1053, "ac": null, "cob": 0.96, "po": 1, "pun": {"Portsmouth": -9}}
+    ED: {"ano": 2009, "t": "2009/10", "comp": "", "campeao": "Chelsea", "nota": "", "vice": "Manchester United", "terceiro": "Arsenal"}
+    tab[:4]: [["Chelsea", 1, 38, 27, 5, 6, 103, 32, 0], ["Manchester United", 2, 38, 27, 4, 7, 86, 28, 0], ["Arsenal", 3, 38, 23, 6, 9, 83, 41, 0], ["Tottenham", 4, 38, 21, 7, 10, 67, 41, 0]]
+--- EDS[124] {"id": "2023/24", "ano": 2023, "t": "2023/24", "nome": "Premier League", "mata": false, "pv": 3, "nota": "Punições: Everton -8 pontos; Nottingham Forest -4 pontos.", "est": 0, "j": 380, "g": 1246, "ac": null, "cob": 0.96, "po": 1, "pun": {"Everton": -8, "Nottingham Forest": -4}}
+    ED: {"ano": 2023, "t": "2023/24", "comp": "", "campeao": "Manchester City", "nota": "", "vice": "Arsenal", "terceiro": "Liverpool"}
+    tab[:4]: [["Manchester City", 1, 38, 28, 7, 3, 96, 34, 0], ["Arsenal", 2, 38, 28, 5, 5, 91, 29, 0], ["Liverpool", 3, 38, 24, 10, 4, 86, 41, 0], ["Aston Villa", 4, 38, 20, 8, 10, 76, 61, 0]]
+--- EDS[88] {"id": "1987/88", "ano": 1987, "t": "1987/88", "nome": "Football League First Division", "mata": false, "pv": 3, "nota": "", "est": 0, "j": 420, "g": 1049, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1987, "t": "1987/88", "comp": "", "campeao": "Liverpool", "nota": "", "vice": "Manchester United", "terceiro": "Nottingham Forest"}
+    tab[:4]: [["Liverpool", 1, 40, 26, 12, 2, 87, 24, 0], ["Manchester United", 2, 40, 23, 12, 5, 71, 38, 0], ["Nottingham Forest", 3, 40, 20, 13, 7, 67, 39, 0], ["Everton", 4, 40, 19, 13, 8, 53, 27, 0]]
+########## ita-1: ED 124 EDS 124 EDP 124
+--- EDS[103] {"id": "2005/06", "ano": 2005, "t": "2005/06", "nome": "Serie A", "mata": false, "pv": 3, "nota": "Punições: Milan -30 pontos; Fiorentina -30 pontos; Lazio -30 pontos.", "est": 0, "j": 380, "g": 991, "ac": null, "cob": 0.98, "po": 1, "pun": {"Milan": -30, "Fiorentina": -30, "Lazio": -30}}
+    ED: {"ano": 2005, "t": "2005/06", "comp": "", "campeao": "Inter de Milão", "nota": "", "vice": "Roma", "terceiro": "Milan"}
+    tab[:4]: [["Inter de Milão", 1, 38, 23, 7, 8, 68, 30, 0], ["Roma", 2, 38, 19, 12, 7, 70, 42, 0], ["Milan", 3, 38, 28, 4, 6, 85, 31, -30], ["Chievo", 4, 38, 13, 15, 10, 54, 49, 0]]
+--- EDS[43] {"id": "1945/46", "ano": 1945, "t": "1945/46", "nome": "Divisione Nazionale", "mata": false, "pv": 2, "nota": "", "est": 0, "j": 348, "g": 883, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1945, "t": "1945/46", "comp": "", "campeao": "Torino", "nota": "", "vice": "Juventus", "terceiro": "Milan"}
+    tab[:4]: [["Torino", 1, 14, 11, 0, 3, 43, 14, 0], ["Juventus", 2, 14, 9, 3, 2, 31, 8, 0], ["Milan", 3, 14, 7, 2, 5, 25, 16, 0], ["Inter de Milão", 4, 14, 6, 2, 6, 20, 16, 0]]
+########## par-1: ED 134 EDS 134 EDP 134
+--- EDS[10] {"id": "1917", "ano": 1917, "t": null, "nome": "Paraguaio", "mata": false, "pv": 2, "nota": "", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0}
+    ED: {"ano": 1917, "t": null, "comp": "", "campeao": "Libertad", "nota": "", "vice": "Olimpia", "terceiro": "River Plate de Asunción"}
+    tab[:4]: [["Libertad", 1, 0, 0, 0, 0, 0, 0, 0, null, 1], ["Olimpia", 2, 14, 0, 0, 0, 0, 0, 23, 23, 1], ["River Plate de Asunción", 3, 14, 0, 0, 0, 0, 0, 19, 19, 1], ["Cerro Porteño", 4, 14, 0, 0, 0, 0, 0, 18, 18, 1]]
+--- EDS[80] {"id": "1991", "ano": 1991, "t": null, "nome": "Paraguaio", "mata": false, "pv": 2, "nota": "", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0}
+    ED: {"ano": 1991, "t": null, "comp": "", "campeao": "Sol de América", "nota": "", "vice": "Cerro Porteño"}
+    tab[:4]: [["Sol de América", 1, 0, 0, 0, 0, 0, 0, 0, null, 1], ["Cerro Porteño", 2, 0, 0, 0, 0, 0, 0, 0, null, 1]]
+########## arg-copa: ED 15 EDS 15 EDP 15
+--- EDS[1] {"id": "1970", "ano": 1970, "t": null, "nome": "Copa Argentina", "mata": true, "pv": 3, "nota": "Sem campeão: inacabada: a final de volta (San Lorenzo x Vélez Sarsfield) nunca foi jogada; sem campeão.", "est": 13, "j": 61, "g": 165, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 1970, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: inacabada: a final de volta (San Lorenzo x Vélez Sarsfield) nunca foi jogada; sem campeão."}
+    tab[:4]: [["Vélez Sarsfield", 1, 9, 6, 2, 1, 15, 9, 0], ["San Lorenzo", 2, 9, 4, 4, 1, 17, 9, 0], ["Racing Club", 3, 8, 5, 1, 2, 17, 11, 0], ["All Boys de Santa Rosa", 4, 8, 3, 2, 3, 9, 8, 0]]
+########## nor-1: ED 80 EDS 80 EDP 80
+--- EDS[41] {"id": "1987", "ano": 1987, "t": null, "nome": "Norueguês", "mata": false, "pv": 3, "nota": "Empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor.", "est": 0, "j": 132, "g": 343, "ac": null, "cob": 0.0, "po": 1, "pun": {"Moss": 2, "Molde": 3, "Kongsvinger": 4, "Rosenborg": 4, "Tromsø": 7, "Vålerenga": 1, "Brann": 3, "Lillestrøm": 3, "HamKam": 3, "Mjøndalen": 2, "Start": 2}}
+    ED: {"ano": 1987, "t": null, "comp": "", "campeao": "Moss", "nota": "", "vice": "Molde", "terceiro": "Kongsvinger"}
+    tab[:4]: [["Moss", 1, 22, 13, 3, 6, 44, 30, 2], ["Molde", 2, 22, 11, 5, 6, 27, 20, 3], ["Kongsvinger", 3, 22, 9, 8, 5, 32, 22, 4], ["Rosenborg", 4, 22, 8, 11, 3, 33, 25, 4]]
+########## sui-1: ED 127 EDS 127 EDP 127
+--- EDS[96] {"id": "1995/96", "ano": 1995, "t": "1995/96", "nome": "Nationalliga A", "mata": false, "pv": 3, "nota": "Punições: Grasshopper +22 pontos; Sion +21 pontos; Neuchâtel Xamax +21 pontos; Aarau +14 pontos; Luzern +20 pontos; Basel +15 pontos; Servette +14 pontos; St. Gallen +14 pontos.", "est": 0, "j": 188, "g": 494, "ac": null, "cob": 0.0, "po": 1, "pun": {"Grasshopper": -21, "Sion": -21, "Neuchâtel Xamax": -20, "Aarau": -13, "Luzern": -20, "Basel": -15, "Servette": -14, "St. Gallen": -13}}
+    ED: {"ano": 1995, "t": "1995/96", "comp": "", "campeao": "Grasshopper", "nota": "", "vice": "Sion", "terceiro": "Neuchâtel Xamax"}
+    tab[:4]: [["Grasshopper", 1, 36, 21, 10, 5, 64, 29, -21], ["Sion", 2, 36, 21, 5, 10, 57, 42, -21], ["Neuchâtel Xamax", 3, 36, 17, 12, 7, 61, 40, -20], ["Aarau", 4, 36, 14, 10, 12, 59, 45, -13]]
+--- EDS[103] {"id": "2002/03", "ano": 2002, "t": "2002/03", "nome": "Nationalliga A", "mata": false, "pv": 3, "nota": "Punições: Luzern -2 pontos; Grasshopper +25 pontos; Basel +24 pontos; Neuchâtel Xamax +16 pontos; Young Boys +15 pontos; Zürich +16 pontos; Servette +15 pontos; Thun +16 pontos; Wil +16 pontos.", "est": 1, "j": 188, "g": 634, "ac": null, "cob": 0.0, "po": 1, "pun": {"Grasshopper": -24, "Basel": -23, "Neuchâtel Xamax": -15, "Young Boys": -15, "Zürich": -15, "Servette": -14, "Thun": -15, "Wil": -15, "Luzern": -2}}
+    ED: {"ano": 2002, "t": "2002/03", "comp": "", "campeao": "Grasshopper", "nota": "", "vice": "Basel", "terceiro": "Neuchâtel Xamax"}
+    tab[:4]: [["Grasshopper", 1, 36, 24, 9, 3, 95, 41, -24], ["Basel", 2, 36, 24, 7, 5, 95, 42, -23], ["Neuchâtel Xamax", 3, 36, 13, 11, 12, 48, 50, -15], ["Young Boys", 4, 36, 14, 7, 15, 62, 70, -15]]
+########## aut-1: ED 114 EDS 114 EDP 114
+--- EDS[41] {"id": "1953/54", "ano": 1953, "t": "1953/54", "nome": "Staatsliga A", "mata": false, "pv": 2, "nota": "", "est": 1, "j": 182, "g": 789, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1953, "t": "1953/54", "comp": "", "campeao": "Rapid Viena", "nota": "", "vice": "Austria Viena", "terceiro": "Wacker Viena"}
+    tab[:4]: [["Rapid Viena", 1, 26, 18, 5, 3, 96, 43, 0], ["Austria Viena", 2, 26, 16, 6, 4, 73, 43, 0], ["Wacker Viena", 3, 26, 12, 7, 7, 72, 42, 0], ["Grazer AK", 4, 26, 14, 3, 9, 60, 52, 0]]
+--- EDS[57] {"id": "1969/70", "ano": 1969, "t": "1969/70", "nome": "Nationalliga", "mata": false, "pv": 2, "nota": "", "est": 1, "j": 240, "g": 689, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1969, "t": "1969/70", "comp": "", "campeao": "Austria Viena", "nota": "", "vice": "Wiener Sport-Club", "terceiro": "Sturm Graz"}
+    tab[:4]: [["Austria Viena", 1, 30, 19, 7, 4, 63, 31, 0], ["Wiener Sport-Club", 2, 30, 16, 6, 8, 63, 34, 0], ["Sturm Graz", 3, 30, 14, 8, 8, 43, 34, 0], ["LASK", 4, 30, 13, 8, 9, 41, 27, 0]]
+--- EDS[92] {"id": "2004/05", "ano": 2004, "t": "2004/05", "nome": "Bundesliga", "mata": false, "pv": 3, "nota": "", "est": 1, "j": 180, "g": 478, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 2004, "t": "2004/05", "comp": "", "campeao": "Rapid Viena", "nota": "", "vice": "Grazer AK", "terceiro": "Austria Viena"}
+    tab[:4]: [["Rapid Viena", 1, 36, 21, 8, 7, 67, 31, 0], ["Grazer AK", 2, 36, 21, 7, 8, 58, 28, 0], ["Austria Viena", 3, 36, 19, 12, 5, 64, 24, 0], ["Pasching", 4, 36, 17, 9, 10, 53, 48, 0]]
+########## ned-1: ED 135 EDS 135 EDP 135
+--- EDS[2] {"id": "1892/93", "ano": 1892, "t": "1892/93", "nome": "Holandês", "mata": false, "pv": 2, "nota": "Título dado ao 1º da liga (D-40), como o voetbalarchieven.nl.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1892, "t": "1892/93", "comp": "", "campeao": "Koninklijke HFC", "nota": "", "vice": "HVV Den Haag", "terceiro": "RC&VV Rotterdam"}
+    tab[:4]: [["Koninklijke HFC", 1, 5, 3, 2, 0, 23, 7, 0], ["HVV Den Haag", 2, 6, 3, 1, 2, 11, 13, 0], ["RC&VV Rotterdam", 3, 6, 2, 2, 2, 8, 11, 0], ["Victoria Rotterdam", 4, 7, 0, 0, 7, 5, 27, 0]]
+--- EDS[6] {"id": "1896/97", "ano": 1896, "t": "1896/97", "nome": "Holandês", "mata": false, "pv": 2, "nota": "Título dado ao RAP (D-40), como o voetbalarchieven.nl.", "est": 1, "j": 0, "g": 0, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1896, "t": "1896/97", "comp": "", "campeao": "RAP Amsterdam", "nota": "", "vice": "HVV Den Haag", "terceiro": "HBS Den Haag"}
+    tab[:4]: [["RAP Amsterdam", 1, 12, 10, 1, 1, 52, 10, 0], ["HVV Den Haag", 2, 12, 7, 2, 3, 44, 12, 0], ["HBS Den Haag", 3, 12, 7, 0, 5, 20, 22, 0], ["Sparta Rotterdam", 4, 12, 5, 2, 5, 20, 30, 0]]
+--- EDS[128] {"id": "2019/20", "ano": 2019, "t": "2019/20", "nome": "Eredivisie", "mata": false, "pv": 3, "nota": "Sem campeão: título não atribuído; temporada cancelada em abril de 2020 pela pandemia de covid-19, depois de 25 ou 26 rodadas (232 de 306 jogos): sem campeão, sem rebaixamento e sem acesso; a classificação é a do momento da parada.", "est": 0, "j": 232, "g": 715, "ac": null, "cob": 0.98, "po": 1, "sc": 1}
+    ED: {"ano": 2019, "t": "2019/20", "comp": "", "campeao": null, "nota": "Sem campeão: título não atribuído; temporada cancelada em abril de 2020 pela pandemia de covid-19, depois de 25 ou 26 rodadas (232 de 306 jogos): sem campeão, sem rebaixamento e sem acesso; a classificação é a do momento da parada."}
+    tab[:4]: [["Ajax", 1, 25, 18, 2, 5, 68, 23, 0], ["AZ Alkmaar", 2, 25, 18, 2, 5, 54, 17, 0], ["Feyenoord", 3, 25, 14, 8, 3, 50, 35, 0], ["PSV", 4, 26, 14, 7, 5, 54, 28, 0]]
+--- EDS[24] {"id": "1914/15", "ano": 1914, "t": "1914/15", "nome": "Holandês", "mata": false, "pv": 2, "nota": "Edição não oficial na época (Primeira Guerra Mundial); contada hoje entre os títulos; campeões regionais: Sparta; Vitesse.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1914, "t": "1914/15", "comp": "", "campeao": "Sparta Rotterdam", "nota": "", "vice": "Vitesse"}
+    tab[:4]: [["Sparta Rotterdam", 1, 2, 1, 0, 1, 5, 3, 0], ["Vitesse", 2, 2, 1, 0, 1, 3, 5, 0]]
+--- EDS[49] {"id": "1939/40", "ano": 1939, "t": "1939/40", "nome": "Holandês", "mata": false, "pv": 2, "nota": "Campeonato de emergência (Segunda Guerra Mundial); contado hoje entre os títulos; campeões regionais: Blauw-Wit (West I), Feyenoord (West II); Heracles; Juliana; GVAV.", "est": 2, "j": 20, "g": 87, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1939, "t": "1939/40", "comp": "", "campeao": "Feyenoord", "nota": "", "vice": "Blauw-Wit Amsterdam", "terceiro": "Heracles Almelo"}
+    tab[:4]: [["Feyenoord", 1, 8, 5, 1, 2, 19, 14, 0], ["Blauw-Wit Amsterdam", 2, 8, 3, 3, 2, 20, 15, 0], ["Heracles Almelo", 3, 8, 4, 1, 3, 18, 15, 0], ["Juliana", 4, 8, 3, 3, 2, 17, 19, 0]]
+########## sco-1: ED 129 EDS 129 EDP 129
+--- EDS[0] {"id": "1890/91", "ano": 1890, "t": "1890/91", "nome": "Scottish Football League", "mata": false, "pv": 2, "nota": "Título dividido: Dumbarton e Rangers; sem rebaixamento: os últimos pediam reeleição à liga; punições: Celtic -4 pontos; Third Lanark -4 pontos; Cowlairs -4 pontos.", "est": 10, "j": 90, "g": 409, "ac": null, "cob": 0.0, "co": ["Rangers"], "po": 1, "pun": {"Celtic": -4, "Third Lanark": -4, "Cowlairs": -4}}
+    ED: {"ano": 1890, "t": "1890/91", "comp": "", "campeao": "Dumbarton", "nota": "", "co": ["Rangers"]}
+    tab[:4]: [["Dumbarton", 1, 18, 13, 3, 2, 61, 21, 0], ["Rangers", 1, 18, 13, 3, 2, 58, 25, 0], ["Celtic", 3, 18, 11, 3, 4, 48, 21, -4], ["Cambuslang", 4, 18, 8, 4, 6, 47, 42, 0]]
+--- EDS[122] {"id": "2019/20", "ano": 2019, "t": "2019/20", "nome": "Scottish Premiership", "mata": false, "pv": 3, "nota": "Temporada interrompida em março de 2020 pela pandemia de covid-19, depois de 30 rodadas; a classificação final é pela média de pontos por jogo (Celtic campeão, Hearts rebaixado).", "est": 0, "j": 179, "g": 490, "ac": null, "cob": 0.92, "po": 1}
+    ED: {"ano": 2019, "t": "2019/20", "comp": "", "campeao": "Celtic", "nota": "", "vice": "Rangers", "terceiro": "Motherwell"}
+    tab[:4]: [["Celtic", 1, 30, 26, 2, 2, 89, 19, 0], ["Rangers", 2, 29, 21, 4, 4, 64, 19, 0], ["Motherwell", 3, 30, 14, 4, 12, 41, 38, 0], ["Aberdeen", 4, 30, 12, 9, 9, 40, 36, 0]]
+########## bel-1: ED 123 EDS 123 EDP 123
+--- EDS[120] {"id": "2023/24", "ano": 2023, "t": "2023/24", "nome": "Belgian Pro League", "mata": false, "pv": 3, "nota": "", "est": 1, "j": 313, "g": 884, "ac": null, "cob": 0.96, "po": 1, "pun": {"Club Brugge": -25, "Union Saint-Gilloise": -35, "Anderlecht": -31, "Cercle Brugge": -23, "Genk": -23, "Antwerp": -26, "Gent": -27, "KV Mechelen": -16, "Sint-Truiden": -13, "Standard Liège": -5, "Westerlo": -9, "OH Leuven": -15}}
+    ED: {"ano": 2023, "t": "2023/24", "comp": "", "campeao": "Club Brugge", "nota": "", "vice": "Union Saint-Gilloise", "terceiro": "Anderlecht"}
+    tab[:4]: [["Club Brugge", 1, 40, 21, 12, 7, 83, 35, -25], ["Union Saint-Gilloise", 2, 40, 25, 9, 6, 80, 43, -35], ["Anderlecht", 3, 40, 22, 11, 7, 70, 42, -31], ["Cercle Brugge", 4, 40, 17, 9, 14, 57, 47, -23]]
+--- EDS[116] {"id": "2019/20", "ano": 2019, "t": "2019/20", "nome": "Belgian First Division A", "mata": false, "pv": 3, "nota": "Temporada interrompida em março de 2020 pela pandemia de covid-19, antes da última rodada da fase regular; o Club Brugge foi declarado campeão e não houve play-offs.", "est": 0, "j": 232, "g": 655, "ac": null, "cob": 0.96, "po": 1}
+    ED: {"ano": 2019, "t": "2019/20", "comp": "", "campeao": "Club Brugge", "nota": "", "vice": "Gent", "terceiro": "Charleroi"}
+    tab[:4]: [["Club Brugge", 1, 29, 21, 7, 1, 58, 14, 0], ["Gent", 2, 29, 16, 7, 6, 59, 34, 0], ["Charleroi", 3, 29, 15, 9, 5, 49, 23, 0], ["Antwerp", 4, 29, 15, 8, 6, 49, 32, 0]]
+--- EDS[99] {"id": "2002/03", "ano": 2002, "t": "2002/03", "nome": "Belgian First Division", "mata": false, "pv": 3, "nota": "KFC Lommel SK desistiu com 8 rodadas por jogar (falência; só 13 jogadores); os jogos dele foram anulados.", "est": 1, "j": 272, "g": 888, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 2002, "t": "2002/03", "comp": "", "campeao": "Club Brugge", "nota": "", "vice": "Anderlecht", "terceiro": "Lokeren"}
+    tab[:4]: [["Club Brugge", 1, 32, 25, 4, 3, 96, 33, 0], ["Anderlecht", 2, 32, 23, 2, 7, 72, 33, 0], ["Lokeren", 3, 32, 18, 6, 8, 69, 51, 0], ["Sint-Truiden", 4, 32, 16, 8, 8, 63, 44, 0]]
+--- EDS[106] {"id": "2009/10", "ano": 2009, "t": "2009/10", "nome": "Belgian First Division", "mata": false, "pv": 3, "nota": "Excelsior Mouscron saiu em dezembro de 2009 (falência); os jogos dele foram anulados.", "est": 0, "j": 268, "g": 736, "ac": null, "cob": 0.72, "po": 1, "pun": {"Anderlecht": -34, "Gent": -24, "Club Brugge": -28, "Sint-Truiden": -21, "Kortrijk": -22, "Zulte Waregem": -20, "KV Mechelen": -10, "Standard Liège": -8, "Cercle Brugge": -7, "Germinal Beerschot": -5, "Genk": -26, "Westerlo": -11, "Charleroi": -4, "Lokeren": -6}}
+    ED: {"ano": 2009, "t": "2009/10", "comp": "", "campeao": "Anderlecht", "nota": "", "vice": "Gent", "terceiro": "Club Brugge"}
+    tab[:4]: [["Anderlecht", 1, 38, 29, 6, 3, 86, 29, -34], ["Gent", 2, 38, 18, 11, 9, 69, 43, -24], ["Club Brugge", 3, 38, 20, 9, 9, 66, 48, -28], ["Sint-Truiden", 4, 40, 15, 10, 15, 47, 50, -21]]
+--- EDS[113] {"id": "2016/17", "ano": 2016, "t": "2016/17", "nome": "Belgian First Division A", "mata": false, "pv": 3, "nota": "Punições: Standard Liège -3 pontos.", "est": 0, "j": 332, "g": 945, "ac": null, "cob": 0.64, "po": 1, "pun": {"Anderlecht": -30, "Club Brugge": -29, "Gent": -25, "Oostende": -28, "Charleroi": -24, "Zulte Waregem": -27, "KV Mechelen": -16, "Genk": -29, "Standard Liège": -17, "Kortrijk": -12, "Lokeren": -15, "Sint-Truiden": -22, "Eupen": -13, "Waasland-Beveren": -15, "Royal Excel Mouscron": -8}}
+    ED: {"ano": 2016, "t": "2016/17", "comp": "", "campeao": "Anderlecht", "nota": "", "vice": "Club Brugge", "terceiro": "Gent"}
+    tab[:4]: [["Anderlecht", 1, 40, 24, 10, 6, 81, 36, -30], ["Club Brugge", 2, 40, 22, 8, 10, 72, 38, -29], ["Gent", 3, 40, 18, 12, 10, 61, 40, -25], ["Oostende", 4, 41, 18, 11, 12, 69, 55, -28]]
+########## pol-1: ED 98 EDS 98 EDP 98
+--- EDS[22] {"id": "1951", "ano": 1951, "t": null, "nome": "I liga", "mata": false, "pv": 2, "nota": "O título polonês foi para o vencedor da Copa da Polônia de 1950/51 (decisão da federação antes da temporada): o Ruch, 6º na liga; a Wisła venceu a liga.", "est": 1, "j": 132, "g": 387, "ac": null, "cob": 0.0, "po": 1, "sv": 1, "of": "Ruch Chorzów", "ofv": null}
+    ED: {"ano": 1951, "t": null, "comp": "", "campeao": "Ruch Chorzów", "nota": "O título polonês foi para o vencedor da Copa da Polônia de 1950/51 (decisão da federação antes da temporada): o Ruch, 6º na liga; a Wisła venceu a liga."}
+    tab[:4]: [["Wisła Cracóvia", 1, 22, 13, 6, 3, 43, 13, 0], ["Górnik Radlin", 2, 22, 12, 5, 5, 41, 28, 0], ["Legia Varsóvia", 3, 22, 12, 3, 7, 37, 31, 0], ["AKS Chorzów", 4, 22, 12, 1, 9, 34, 23, 0]]
+########## ang-1: ED 48 EDS 48 EDP 48
+--- EDS[41] {"id": "2019/20", "ano": 2019, "t": "2019/20", "nome": "Girabola", "mata": false, "pv": 3, "nota": "Sem campeão: abandonado em 14/05/2020 (pandemia de Covid-19), sem campeão.", "est": 2, "j": 170, "g": 338, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2019, "t": "2019/20", "comp": "", "campeao": null, "nota": "Sem campeão: abandonado em 14/05/2020 (pandemia de Covid-19), sem campeão."}
+    tab[:4]: [["Petro de Luanda", 1, 24, 16, 6, 2, 41, 10, 0], ["1º de Agosto", 2, 23, 16, 3, 4, 42, 13, 0], ["Bravos do Maqui", 3, 23, 12, 4, 7, 26, 22, 0], ["Desportivo da Huíla", 4, 22, 10, 7, 5, 24, 16, 0]]
+########## cod-1: ED 63 EDS 63 EDP 63
+--- EDS[5] {"id": "1969", "ano": 1969, "t": null, "nome": "Championnat national (Coupe du Congo/Zaïre)", "mata": false, "pv": 2, "nota": "Sem campeão: não terminado: a volta da final (TP Englebert x CS Imana) foi cancelada pelo Conselho Executivo Nacional e o título não foi dado.", "est": 0, "j": 1, "g": 2, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 1969, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: não terminado: a volta da final (TP Englebert x CS Imana) foi cancelada pelo Conselho Executivo Nacional e o título não foi dado."}
+    tab[:4]: [["DC Motema Pembe", 1, 1, 0, 1, 0, 1, 1, 0], ["TP Mazembe", 2, 1, 0, 1, 0, 1, 1, 0]]
+--- EDS[6] {"id": "1970", "ano": 1970, "t": null, "nome": "Championnat national (Coupe du Congo/Zaïre)", "mata": false, "pv": 2, "nota": "Sem campeão: não terminado: o torneio final, anulado e jogado de novo em Kisangani, não acabou e o título não foi dado.", "est": 1, "j": 3, "g": 5, "ac": null, "cob": 0.4, "po": 1, "sc": 1}
+    ED: {"ano": 1970, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: não terminado: o torneio final, anulado e jogado de novo em Kisangani, não acabou e o título não foi dado."}
+    tab[:4]: [["Olympic Bande Rouge", 1, 2, 2, 0, 0, 3, 1, 0], ["AS Vita Club", 2, 2, 1, 0, 1, 1, 1, 0], ["FC Saint-Eloi Lupopo", 3, 1, 0, 0, 1, 1, 2, 0], ["Union Sud-Kasaïenne", 4, 1, 0, 0, 1, 0, 1, 0]]
+--- EDS[59] {"id": "2022/23", "ano": 2022, "t": "2022/23", "nome": "Championnat national (LINAFOOT)", "mata": false, "pv": 3, "nota": "Sem campeão: abandonado, sem campeão.", "est": 1, "j": 85, "g": 186, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2022, "t": "2022/23", "comp": "", "campeao": null, "nota": "Sem campeão: abandonado, sem campeão."}
+    tab[:4]: [["AS Vita Club", 1, 11, 10, 1, 0, 17, 5, 0], ["FC Saint-Eloi Lupopo", 2, 10, 7, 1, 2, 21, 10, 0], ["AS Maniema Union", 3, 8, 6, 1, 1, 13, 3, 0], ["TP Mazembe", 4, 9, 4, 3, 2, 15, 5, 0]]
+########## sdn-1: ED 61 EDS 61 EDP 61
+--- EDS[58] {"id": "2022/23", "ano": 2022, "t": "2022/23", "nome": "Sudan Premier League", "mata": false, "pv": 3, "nota": "Sem campeão: abandonado (guerra civil), sem campeão.", "est": 2, "j": 234, "g": 501, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2022, "t": "2022/23", "comp": "", "campeao": null, "nota": "Sem campeão: abandonado (guerra civil), sem campeão."}
+    tab[:4]: [["Al-Hilal de Omdurman", 1, 20, 17, 2, 1, 55, 12, 0], ["Al-Merreikh", 2, 19, 15, 3, 1, 33, 8, 0], ["Hay Al-Arab", 3, 26, 14, 6, 6, 39, 26, 0], ["Haidub", 4, 28, 13, 6, 9, 32, 25, 0]]
+########## mli-1: ED 57 EDS 57 EDP 57
+--- EDS[49] {"id": "2017", "ano": 2017, "t": null, "nome": "Championnat National Première Division", "mata": false, "pv": 3, "nota": "Sem campeão: abandonado, sem campeão.", "est": 2, "j": 185, "g": 411, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2017, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: abandonado, sem campeão."}
+    tab[:4]: [["Stade Malien", 1, 21, 17, 4, 0, 47, 5, 0], ["USC Kita", 2, 21, 12, 5, 4, 24, 16, 0], ["Djoliba AC", 3, 20, 12, 4, 4, 29, 8, 0], ["CO Bamako", 4, 20, 10, 6, 4, 24, 14, 0]]
+--- EDS[23] {"id": "1990/91", "ano": 1990, "t": "1990/91", "nome": "Championnat National Première Division", "mata": false, "pv": 2, "nota": "Sem campeão: anulado (golpe de Estado de março de 1991), sem campeão; a RSSSF só traz o campeão.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1990, "t": "1990/91", "comp": "", "campeao": null, "nota": "Sem campeão: anulado (golpe de Estado de março de 1991), sem campeão; a RSSSF só traz o campeão."}
+    tab[:4]: []
+########## egy-1: ED 73 EDS 73 EDP 73
+--- EDS[36] {"id": "1989/90", "ano": 1989, "t": "1989/90", "nome": "Egyptian Premier League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada não terminada: suspensa para a preparação da seleção para a Copa do Mundo de 1990; nenhum título foi dado.", "est": 1, "j": 84, "g": 137, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 1989, "t": "1989/90", "comp": "", "campeao": null, "nota": "Sem campeão: temporada não terminada: suspensa para a preparação da seleção para a Copa do Mundo de 1990; nenhum título foi dado."}
+    tab[:4]: [["Al-Ahly", 1, 12, 11, 1, 0, 19, 3, 0], ["Zamalek", 2, 12, 9, 3, 0, 19, 2, 0], ["Tersana", 3, 12, 6, 4, 2, 15, 8, 0], ["Ghazl El-Mahalla", 4, 12, 6, 2, 4, 12, 6, 0]]
+--- EDS[58] {"id": "2011/12", "ano": 2011, "t": "2011/12", "nome": "Egyptian Premier League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada abandonada em fevereiro de 2012, depois da tragédia do estádio de Port Said; nenhum título foi dado.", "est": 2, "j": 143, "g": 350, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2011, "t": "2011/12", "comp": "", "campeao": null, "nota": "Sem campeão: temporada abandonada em fevereiro de 2012, depois da tragédia do estádio de Port Said; nenhum título foi dado."}
+    tab[:4]: [["Haras El-Hodoud", 1, 14, 12, 1, 1, 25, 9, 0], ["Al-Ahly", 2, 15, 11, 3, 1, 28, 12, 0], ["Zamalek", 3, 14, 10, 2, 2, 27, 11, 0], ["Al-Masry", 4, 15, 7, 5, 3, 17, 10, 0]]
+--- EDS[59] {"id": "2012/13", "ano": 2012, "t": "2012/13", "nome": "Egyptian Premier League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada abandonada em julho de 2013 pela crise política; nenhum título foi dado (a RSSSF chama de 2013).", "est": 0, "j": 136, "g": 293, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2012, "t": "2012/13", "comp": "", "campeao": null, "nota": "Sem campeão: temporada abandonada em julho de 2013 pela crise política; nenhum título foi dado (a RSSSF chama de 2013)."}
+    tab[:4]: [["Al-Ahly", 1, 15, 13, 0, 2, 27, 10, 0], ["Zamalek", 2, 15, 13, 0, 2, 26, 11, 0], ["Ismaily", 3, 16, 9, 3, 4, 20, 11, 0], ["ENPPI", 4, 15, 8, 5, 2, 24, 15, 0]]
+--- EDS[5] {"id": "1954/55", "ano": 1954, "t": "1954/55", "nome": "Egyptian Premier League", "mata": false, "pv": 2, "nota": "Sem campeão: temporada não terminada: o Al-Ahly brigou com a federação e saiu do campeonato; nenhum título foi dado.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1954, "t": "1954/55", "comp": "", "campeao": null, "nota": "Sem campeão: temporada não terminada: o Al-Ahly brigou com a federação e saiu do campeonato; nenhum título foi dado."}
+    tab[:4]: []
+--- EDS[18] {"id": "1971/72", "ano": 1971, "t": "1971/72", "nome": "Egyptian Premier League", "mata": false, "pv": 2, "nota": "Sem campeão: temporada não terminada: suspensa depois da briga e da invasão de campo em Al-Ahly x Zamalek (24/12/1971); nenhum título foi dado (a RSSSF chama esta temporada de 1970/71).", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1971, "t": "1971/72", "comp": "", "campeao": null, "nota": "Sem campeão: temporada não terminada: suspensa depois da briga e da invasão de campo em Al-Ahly x Zamalek (24/12/1971); nenhum título foi dado (a RSSSF chama esta temporada de 1970/71)."}
+    tab[:4]: []
+--- EDS[20] {"id": "1973/74", "ano": 1973, "t": "1973/74", "nome": "Egyptian Premier League", "mata": false, "pv": 2, "nota": "Sem campeão: temporada não terminada: suspensa pela Guerra do Yom Kippur (outubro de 1973); no lugar dela houve a Copa Outubro, que não conta como título da liga.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1973, "t": "1973/74", "comp": "", "campeao": null, "nota": "Sem campeão: temporada não terminada: suspensa pela Guerra do Yom Kippur (outubro de 1973); no lugar dela houve a Copa Outubro, que não conta como título da liga."}
+    tab[:4]: []
+########## tun-1: ED 109 EDS 109 EDP 109
+--- EDS[34] {"id": "1951/52", "ano": 1951, "t": "1951/52", "nome": "Championnat de Tunisie (Ligue de Tunisie de Football)", "mata": false, "pv": 3, "nota": "Sem campeão: temporada não terminada: abandonada em janeiro de 1952 pela agitação política; nenhum título foi dado e todos os clubes ficaram na 1ª divisão (a tabela é a do abandono).", "est": 1, "j": 0, "g": 0, "ac": null, "cob": 0.0, "po": 1, "pun": {"CS Hammam-Lif": -1}, "pe": 2, "pd": 1, "sc": 1}
+    ED: {"ano": 1951, "t": "1951/52", "comp": "", "campeao": null, "nota": "Sem campeão: temporada não terminada: abandonada em janeiro de 1952 pela agitação política; nenhum título foi dado e todos os clubes ficaram na 1ª divisão (a tabela é a do abandono)."}
+    tab[:4]: [["CS Hammam-Lif", 1, 10, 9, 0, 1, 39, 6, -1], ["Espérance de Tunis", 2, 10, 7, 2, 1, 51, 23, 0], ["Sfax Railways Sports", 3, 10, 7, 1, 2, 18, 10, 0], ["Patrie FC Bizertin", 4, 10, 5, 2, 3, 16, 21, 0]]
+########## mar-1: ED 110 EDS 110 EDP 110
+--- EDS[27] {"id": "1942/43", "ano": 1942, "t": "1942/43", "nome": "Championnat du Maroc (Ligue du Maroc de Football Association)", "mata": false, "pv": 3, "nota": "Sem campeão: temporada não terminada: abandonada em novembro de 1942, com o desembarque aliado no Marrocos; no lugar dela houve a Coupe de la Guerre (a US Marocaine ganhou), que não conta como título; pontos 3-2-1 (vitória, empate, derrota).", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "pe": 2, "pd": 1, "sc": 1}
+    ED: {"ano": 1942, "t": "1942/43", "comp": "", "campeao": null, "nota": "Sem campeão: temporada não terminada: abandonada em novembro de 1942, com o desembarque aliado no Marrocos; no lugar dela houve a Coupe de la Guerre (a US Marocaine ganhou), que não conta como título; pontos 3-2-1 (vitória, empate, derrota)."}
+    tab[:4]: []
+########## gha-1: ED 65 EDS 65 EDP 65
+--- EDS[57] {"id": "2018", "ano": 2018, "t": null, "nome": "Ghana Premier League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada abandonada pelo escândalo de corrupção na federação ganesa (\"competition abandoned following corruption scandal within GFA\"); a tabela é a do abandono.", "est": 2, "j": 116, "g": 241, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2018, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: temporada abandonada pelo escândalo de corrupção na federação ganesa (\"competition abandoned following corruption scandal within GFA\"); a tabela é a do abandono."}
+    tab[:4]: [["Medeama", 1, 14, 8, 3, 3, 19, 12, 0], ["Ashanti Gold", 2, 15, 8, 3, 4, 15, 9, 0], ["Karela United", 3, 15, 7, 4, 4, 17, 10, 0], ["Asante Kotoko", 4, 15, 7, 3, 5, 15, 13, 0]]
+--- EDS[58] {"id": "2019/20", "ano": 2019, "t": "2019/20", "nome": "Ghana Premier League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada abandonada pela Covid-19, sem campeão; a tabela é a do abandono.", "est": 1, "j": 133, "g": 277, "ac": null, "cob": 0.0, "po": 1, "pun": {"Medeama": -3}, "sc": 1}
+    ED: {"ano": 2019, "t": "2019/20", "comp": "", "campeao": null, "nota": "Sem campeão: temporada abandonada pela Covid-19, sem campeão; a tabela é a do abandono."}
+    tab[:4]: [["Aduana Stars", 1, 15, 8, 4, 3, 17, 11, 0], ["Berekum Chelsea", 2, 15, 8, 2, 5, 17, 14, 0], ["Asante Kotoko", 3, 14, 7, 4, 3, 14, 7, 0], ["Elmina Sharks", 4, 15, 6, 7, 2, 19, 14, 0]]
+########## nga-1: ED 55 EDS 55 EDP 55
+--- EDS[23] {"id": "1995", "ano": 1995, "t": null, "nome": "Nigerian Premier League", "mata": false, "pv": 3, "nota": "", "est": 2, "j": 0, "g": 0, "ac": null, "cob": 0.0, "po": 1}
+    ED: {"ano": 1995, "t": null, "comp": "", "campeao": "Shooting Stars", "nota": "", "vice": "Gombe United", "terceiro": "BCC Lions"}
+    tab[:4]: [["Shooting Stars", 1, 26, 14, 6, 6, 34, 19, 0], ["Gombe United", 2, 29, 13, 4, 12, 32, 28, 0], ["BCC Lions", 3, 29, 13, 5, 11, 32, 27, 0], ["El-Kanemi Warriors", 4, 28, 13, 4, 11, 32, 27, 0]]
+--- EDS[26] {"id": "1998", "ano": 1998, "t": null, "nome": "Nigerian Premier League", "mata": false, "pv": 3, "nota": "", "est": 1, "j": 115, "g": 246, "ac": null, "cob": 0.0, "inc": 1, "po": 1}
+    ED: {"ano": 1998, "t": null, "comp": "", "campeao": "Shooting Stars", "nota": "", "vice": "Kwara United", "terceiro": "Enugu Rangers"}
+    tab[:4]: [["Shooting Stars", 1, 34, 16, 9, 9, 42, 30, 0], ["Kwara United", 2, 34, 15, 8, 11, 42, 31, 0], ["Enugu Rangers", 3, 34, 15, 8, 11, 36, 29, 0], ["Jasper United", 4, 34, 15, 8, 11, 28, 24, 0]]
+--- EDS[46] {"id": "2018", "ano": 2018, "t": null, "nome": "Nigeria Professional Football League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada abandonada pela crise interna da federação nigeriana (\"league abandoned following internal crisis at Nigerian Football Federation\"); a tabela é a do abandono.", "est": 1, "j": 240, "g": 445, "ac": null, "cob": 0.0, "po": 1, "pun": {"MFM": -3, "Sunshine Stars": -3, "Heartland": -3}, "sc": 1}
+    ED: {"ano": 2018, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: temporada abandonada pela crise interna da federação nigeriana (\"league abandoned following internal crisis at Nigerian Football Federation\"); a tabela é a do abandono."}
+    tab[:4]: [["Lobi Stars", 1, 24, 13, 4, 7, 25, 16, 0], ["Akwa United", 2, 24, 12, 5, 7, 27, 17, 0], ["Kano Pillars", 3, 24, 9, 11, 4, 30, 17, 0], ["Enyimba", 4, 24, 9, 11, 4, 23, 16, 0]]
+--- EDS[48] {"id": "2019/20", "ano": 2019, "t": "2019/20", "nome": "Nigeria Professional Football League", "mata": false, "pv": 3, "nota": "Sem campeão: temporada abandonada pela Covid-19, sem campeão; a tabela é a do abandono (pela média de pontos por jogo).", "est": 2, "j": 246, "g": 494, "ac": null, "cob": 0.0, "po": 1, "sc": 1}
+    ED: {"ano": 2019, "t": "2019/20", "comp": "", "campeao": null, "nota": "Sem campeão: temporada abandonada pela Covid-19, sem campeão; a tabela é a do abandono (pela média de pontos por jogo)."}
+    tab[:4]: [["Plateau United", 1, 25, 14, 7, 4, 36, 15, 0], ["Enyimba", 2, 20, 11, 3, 6, 30, 20, 0], ["Rivers United", 3, 25, 13, 6, 6, 28, 15, 0], ["Lobi Stars", 4, 25, 12, 7, 6, 26, 19, 0]]
+########## jam-1: ED 52 EDS 52 EDP 52
+--- EDS[5] {"id": "1978/79", "ano": 1978, "t": "1978/79", "nome": "Jamaicano", "mata": false, "pv": 2, "nota": "Sem campeão: sem a fase de liga na página da RSSSF: só o campeão e o vice da lista; temporada abandonada, sem título.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1978, "t": "1978/79", "comp": "", "campeao": null, "nota": "Sem campeão: sem a fase de liga na página da RSSSF: só o campeão e o vice da lista; temporada abandonada, sem título."}
+    tab[:4]: []
+########## cuw-1: ED 96 EDS 96 EDP 96
+--- EDS[3] {"id": "1923/24", "ano": 1923, "t": "1923/24", "nome": "Curaçao", "mata": false, "pv": 2, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice; torneio não terminado (abandonado), sem campeão.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1923, "t": "1923/24", "comp": "", "campeao": null, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice; torneio não terminado (abandonado), sem campeão."}
+    tab[:4]: []
+--- EDS[18] {"id": "1939", "ano": 1939, "t": null, "nome": "Curaçao", "mata": false, "pv": 2, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice; torneio não terminado (abandonado), sem campeão.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1939, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice; torneio não terminado (abandonado), sem campeão."}
+    tab[:4]: []
+--- EDS[24] {"id": "1946", "ano": 1946, "t": null, "nome": "Curaçao", "mata": false, "pv": 2, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice; torneio não terminado (abandonado), sem campeão.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1946, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice; torneio não terminado (abandonado), sem campeão."}
+    tab[:4]: []
+########## tri-1: ED 113 EDS 113 EDP 113
+--- EDS[60] {"id": "1971", "ano": 1971, "t": null, "nome": "Trinidad e Tobago", "mata": false, "pv": 2, "nota": "Sem campeão: sem página da RSSSF: só o campeão da lista; temporada não terminada, sem campeão.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1971, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: sem página da RSSSF: só o campeão da lista; temporada não terminada, sem campeão."}
+    tab[:4]: []
+########## sur-1: ED 89 EDS 89 EDP 89
+--- EDS[14] {"id": "1941/42", "ano": 1941, "t": "1941/42", "nome": "Suriname", "mata": false, "pv": 2, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1941, "t": "1941/42", "comp": "", "campeao": null, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído."}
+    tab[:4]: []
+--- EDS[21] {"id": "1955", "ano": 1955, "t": null, "nome": "Suriname", "mata": false, "pv": 2, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído.", "est": 0, "j": 0, "g": 0, "ac": null, "cob": 0.0, "sc": 1}
+    ED: {"ano": 1955, "t": null, "comp": "", "campeao": null, "nota": "Sem campeão: sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído."}
+    tab[:4]: []

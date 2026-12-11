@@ -1,5 +1,9 @@
 # Plano de correção — banco e painel (agente 1)
 
+> **Reconferência de 11/12/2026:** este plano foi reconferido no banco e no site. O que falta, em ordem (o que está no ar
+> primeiro), está em `docs/revisao/recado-rc5-2026-12-10.md`, seção "Agente 1 (banco e painel, 11/12)". Achados novos:
+> RC5-088 a RC5-106. A nota de cada id está no fim de `o_que_a_fonte_diz` do `achados.csv` ("RECONF 11/12: ...").
+
 Para: agente 1 (banco, painel, escudos, Séries A e B). Revisão de 03/12/2026 (4ª rodada: reconferência RC4, clubes
 CL4, painel PN4 e os grupos das ligas). Substitui o plano de 22/11.
 

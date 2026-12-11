@@ -1,0 +1,275 @@
+## uru-1: antes sem 51/84; agora sem 50/84
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Deportivo Colonia']
+   ganhou: ['River Plate FC', 'River Plate de Montevideo']
+   trocou arquivo: []
+## arg-1: antes sem 103/172; agora sem 97/172
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Belgrano Athletic', 'Estudiantil Porteño', 'Lomas Athletic', 'Porteño', 'Sportivo Barracas', 'Sportivo Dock Sud']
+   trocou arquivo: []
+## esp-1: antes sem 0/63; agora sem 3/63
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['AD Almería', 'Atlético Tetuán', 'CD Málaga']
+   ganhou: []
+   trocou arquivo: []
+## eng-1: antes sem 0/65; agora sem 0/65
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## ita-1: antes sem 121/191; agora sem 121/191
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## col-1: antes sem 8/42; agora sem 9/42
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Huracán de Medellín']
+   ganhou: []
+   trocou arquivo: []
+## par-1: antes sem 22/49; agora sem 21/49
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Presidente Hayes']
+   trocou arquivo: []
+## ecu-1: antes sem 36/63; agora sem 35/63
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Everest']
+   trocou arquivo: []
+## per-1: antes sem 128/161; agora sem 121/161
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Atlético Chalaco', 'Centro Iqueño', 'Defensor Lima', 'Jorge Chávez N°1', 'Lima Cricket', 'Sport Juan Bielovucic', 'Unión Huaral']
+   trocou arquivo: []
+## chi-1: antes sem 5/53; agora sem 6/53
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Green Cross de Santiago']
+   ganhou: []
+   trocou arquivo: []
+## bol-1: antes sem 43/70; agora sem 42/70
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Chaco Petrolero']
+   trocou arquivo: []
+## ven-1: antes sem 76/108; agora sem 73/108
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Atlético San Cristóbal', 'Unión Atlético Maracaibo', 'Unión SC']
+   trocou arquivo: []
+## tur-1: antes sem 93/168; agora sem 95/168
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Adalet', 'Şekerspor']
+   ganhou: []
+   trocou arquivo: ['Eskişehirspor (76bb924d->629250cc)']
+## gre-1: antes sem 15/69; agora sem 13/69
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Fostiras', 'Pierikos']
+   trocou arquivo: ['AO Kerkyra (4b01724b->a04b6355)']
+## cyp-1: antes sem 12/46; agora sem 8/46
+   clubes novos no painel: ['Omonia Nicosia']  saíram: ['Omonia']
+   PERDEU escudo: []
+   ganhou: ['Atromitos Yeroskipou', 'Enosis Neon Trust', 'Pezoporikos Larnaca', 'Çetinkaya']
+   trocou arquivo: []
+## nor-1: antes sem 76/128; agora sem 74/128
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Fram Larvik', 'Freidig']
+   trocou arquivo: ['Sandefjord BK (fb71f6b7->aa1a28ee)']
+## den-1: antes sem 39/72; agora sem 40/75
+   clubes novos no painel: ['B 1901', 'Haderslev FK', 'Helsingør IF', 'Horsens fS']  saíram: ['Nykøbing FC']
+   PERDEU escudo: []
+   ganhou: ['Haderslev FK', 'KB']
+   trocou arquivo: []
+## sui-1: antes sem 22/65; agora sem 22/66
+   clubes novos no painel: ['FC Neuchâtel']  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Étoile-Sporting']
+   trocou arquivo: []
+## aut-1: antes sem 2/81; agora sem 2/81
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## ned-1: antes sem 39/93; agora sem 39/93
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## sco-1: antes sem 2/46; agora sem 3/46
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Port Glasgow Athletic']
+   ganhou: []
+   trocou arquivo: []
+## bel-1: antes sem 19/81; agora sem 20/81
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['RAA Louviéroise']
+   ganhou: []
+   trocou arquivo: []
+## tch-1: antes sem 48/66; agora sem 47/66
+   clubes novos no painel: ['DFC Praga']  saíram: ['DFC Prag']
+   PERDEU escudo: []
+   ganhou: ['Slovan Bratislava']
+   trocou arquivo: ['Dukla Praga (2d102027->b6ecce80)']
+## pol-1: antes sem 41/103; agora sem 41/103
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## hon-1: antes sem 36/55; agora sem 33/54
+   clubes novos no painel: []  saíram: ['Progreso de Honduras']
+   PERDEU escudo: ['Atlético Choloma', 'Universidad']
+   ganhou: ['Hispano', 'Necaxa de Tegucigalpa', 'Real Juventud', 'Social Sol']
+   trocou arquivo: []
+## crc-1: antes sem 40/59; agora sem 33/57
+   clubes novos no painel: ['Rohrmoser']  saíram: ['Cariari Pococí', 'Paraíso de Cartago', 'Puriscal']
+   PERDEU escudo: []
+   ganhou: ['Brujas de Escazú', 'Orión', 'Puma Generaleña', 'Ramonense', 'Santos de Guápiles']
+   trocou arquivo: []
+## gua-1: antes sem 40/68; agora sem 35/68
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Carchá', 'Jalapa', 'Juventud Escuintleca', 'Juventud Retalteca', 'Tipografía Nacional']
+   trocou arquivo: ['USAC (9cfd778e->963c9af6)']
+## slv-1: antes sem 45/71; agora sem 43/73
+   clubes novos no painel: ['CD Hércules', 'Ferrocarril de Santa Ana', 'Fuerte Aguilares']  saíram: ['Ferrocarril']
+   PERDEU escudo: []
+   ganhou: ['CD Hércules', 'Nejapa FC', 'Once Municipal', 'Vista Hermosa']
+   trocou arquivo: []
+## egy-1: antes sem 10/74; agora sem 10/74
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## mar-1: antes sem 67/100; agora sem 59/99
+   clubes novos no painel: []  saíram: ['Racing Club Marocain']
+   PERDEU escudo: []
+   ganhou: ['CA Marocain', 'EJS Casablanca', 'Olympique de Casablanca', 'RS Settat', 'Stade Marocain', 'US Fès', 'US Marocaine']
+   trocou arquivo: []
+## alg-1: antes sem 25/81; agora sem 24/81
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Hamra Annaba']
+   trocou arquivo: []
+## tun-1: antes sem 44/74; agora sem 40/73
+   clubes novos no painel: []  saíram: ['Avenir Musulman']
+   PERDEU escudo: []
+   ganhou: ['Racing Club de Tunis', 'Sfax Railways Sports', 'US Tunisienne']
+   trocou arquivo: []
+## rsa-1: antes sem 53/89; agora sem 53/90
+   clubes novos no painel: ['Highlands Park (1990)', 'Welkom Eagles']  saíram: ['Fairway Stars']
+   PERDEU escudo: []
+   ganhou: ['Manning Rangers']
+   trocou arquivo: ['Bay United (6c52ffeb->ac849890)', 'Bloemfontein Celtic (3021466f->4040977f)']
+## nga-1: antes sem 34/82; agora sem 31/82
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['BCC Lions', 'Mighty Jets', 'Stationery Stores']
+   trocou arquivo: []
+## gha-1: antes sem 95/137; agora sem 95/137
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Wa All Stars']
+   ganhou: ['Eleven Wise']
+   trocou arquivo: []
+## cmr-1: antes sem 39/85; agora sem 39/86
+   clubes novos no painel: ['Botafogo de Buéa', 'Botafogo de Douala']  saíram: ['Botafogo (Camarões)']
+   PERDEU escudo: []
+   ganhou: ['Oryx Douala']
+   trocou arquivo: []
+## usa-1: antes sem 103/134; agora sem 88/135
+   clubes novos no painel: ['Fall River FC (1932)', 'Harrison Field Club', 'New York Giants (1923)', 'New York Nationals']  saíram: ['New York Giants', 'New York Soccer Club', 'Toronto Metros-Croatia']
+   PERDEU escudo: []
+   ganhou: ['Atlanta Chiefs', 'Bethlehem Steel', 'Chicago Sting', 'Dallas Tornado', 'Kansas City Spurs', 'Los Angeles Aztecs', 'Los Angeles Wolves', 'Miami Fusion', 'New York Cosmos', 'Oakland Clippers', 'Philadelphia Atoms', 'Rochester Lancers', 'Tampa Bay Mutiny', 'Tampa Bay Rowdies', 'Tulsa Roughnecks', 'Vancouver Whitecaps (NASL)']
+   trocou arquivo: []
+## mex-1: antes sem 64/92; agora sem 57/92
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Germania FV', 'Indios', 'Marte', 'Real Club España', 'Reforma AC', 'Toros Neza', 'Zacatepec']
+   trocou arquivo: []
+## nzl-1: antes sem 57/101; agora sem 52/99
+   clubes novos no painel: []  saíram: ['Takapuna City', 'Tauranga City United']
+   PERDEU escudo: []
+   ganhou: ['Central United', 'North Shore United', 'Waitakere City']
+   trocou arquivo: []
+## tah-1: antes sem 18/33; agora sem 17/33
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['AS Arue']
+   trocou arquivo: []
+## ncl-1: antes sem 41/63; agora sem 41/63
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## png-1: antes sem 40/78; agora sem 39/76
+   clubes novos no painel: []  saíram: ['Admiralty Palaiau', 'Lae FC']
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## sol-1: antes sem 31/62; agora sem 31/62
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## van-1: antes sem 46/68; agora sem 46/68
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: ['Spirit 11']
+   ganhou: ['Santos Luganville']
+   trocou arquivo: []
+## sam-1: antes sem 17/36; agora sem 19/37
+   clubes novos no painel: ["Faleasi'u"]  saíram: []
+   PERDEU escudo: ['Central United (Samoa)']
+   ganhou: []
+   trocou arquivo: ['Moaula United (78a8468e->fa720952)']
+## cok-1: antes sem 1/8; agora sem 1/8
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## fij-1: antes sem 3/17; agora sem 3/17
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## ang-1: antes sem 44/93; agora sem 38/88
+   clubes novos no painel: []  saíram: ['Desportivo da TAAG', 'Diabos Verdes', 'Estrela Vermelha', 'Leões de Luanda', 'Mambroa do Huambo']
+   PERDEU escudo: []
+   ganhou: ['ASA de Luanda']
+   trocou arquivo: []
+## cod-1: antes sem 100/126; agora sem 100/126
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## sdn-1: antes sem 29/53; agora sem 30/54
+   clubes novos no painel: ['Al-Shati de Atbara']  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## mli-1: antes sem 15/52; agora sem 15/52
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: []
+   trocou arquivo: []
+## jam-1: antes sem 56/56; agora sem 21/55
+   clubes novos no painel: []  saíram: ['Waterside de Kingston']
+   PERDEU escudo: []
+   ganhou: ['Arnett Gardens', 'August Town', 'Barbican', 'Benfica de Lime Hall', "Boys' Town", 'Cavalier', 'Chapelton Maroons', 'Dunbeholden', 'Faulkland', 'Harbour View', 'Highgate United', 'Humble Lion', 'Jamalco', 'Lime Hall Academy', 'Maverley/Hughenden', 'Meadhaven United', 'Molynes United', 'Montego Bay United', 'Mount Pleasant', 'Portmore United', 'Racing United', 'Reno', 'Rivoli United', "Saint George's", 'Sandals South Coast', 'Savannah', 'Spanish Town Police', 'Sporting Central Academy', 'Tivoli Gardens', 'Treasure Beach', 'UWI', 'Vere United', 'Village United', 'Waterhouse']
+   trocou arquivo: []
+## cuw-1: antes sem 50/50; agora sem 37/50
+   clubes novos no painel: []  saíram: []
+   PERDEU escudo: []
+   ganhou: ['Atlétiko Saliña', 'Centro Barber', 'Centro Dominguito', 'Hubentut Fortuna', 'Inter Willemstad', 'Jong Colombia', 'Jong Holland', 'S.U.B.T.', 'Scherpenheuvel', 'Sithoc', 'Undeba', 'Vesta', 'Victory Boys']
+   trocou arquivo: []
+## tri-1: antes sem 49/49; agora sem 39/60
+   clubes novos no painel: ['1976 FC Phoenix', 'Belmont Battalion', 'CCI Falcons', 'Carib FC', 'Central Falcons', 'ECM Motown', 'Forest Reserve Estate Police', 'La Brea Angels', 'Providence', 'Tesoro Palo Seco', 'Uprising Youths']  saíram: []
+   PERDEU escudo: []
+   ganhou: ['1976 FC Phoenix', 'AC Port of Spain', 'Caledonia AIA', 'Central FC', 'Club Sando', 'Cunupia FC', 'Defence Force', 'FC South End', 'Joe Public', 'La Horquetta Rangers', 'Ma Pau', 'North East Stars', 'Point Fortin Civic', 'Police FC', 'Prison Service', 'San Juan Jabloteh', 'Starworld Strikers', 'T&TEC', 'Tobago United', 'United Petrotrin', 'W Connection']
+   trocou arquivo: []
+## sur-1: antes sem 81/81; agora sem 56/84
+   clubes novos no painel: ['De Ster', 'Nautico de Paramaribo', 'Orkaan']  saíram: []
+   PERDEU escudo: []
+   ganhou: ['ACoconut', 'Bintang Lahir', 'Boskamp', 'Botopasi', 'Broki', 'Excelsior de Meerzorg', 'FCS Nacional', 'Flora', 'Inter Moengotapoe', 'Inter Wanica', 'Jai Hanuman', 'Kamal Dewaker', 'Leo Victor', 'Nishan 42', 'Notch', 'P.V.V.', 'Papatam', 'Robinhood', 'S.N.L.', 'Santos de Nickerie', 'Slee Junior', 'Super Red Eagles', 'Takdier Boys', 'The Brothers', 'Transvaal de Paramaribo', 'Voorwaarts', 'Walking Bout Company', 'West United']
+   trocou arquivo: []

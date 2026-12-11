@@ -1,0 +1,23 @@
+1971 aplicadas 3 de 4
+    ('Ferroviário-PE', '1x1', 'ABC', 'csv', '1971-10-10', 'banco', [])
+1981 aplicadas 12 de 12
+1982 aplicadas 1 de 3
+    ('Sampaio Corrêa', '2x0', 'Tiradentes-PI', 'csv', '1982-01-24', 'banco', ['1982-01-28'])
+    ('Tiradentes-PI', '4x2', 'Fast-AM', 'csv', '1982-01-27', 'banco', ['1982-02-07'])
+1985 aplicadas 21 de 21
+1990 aplicadas 35 de 35
+1991 aplicadas 333 de 388
+    ('Maranhão', '0x2', 'Sampaio Corrêa', 'csv', '1991-03-31', 'banco', [None])
+    ('Tuna Luso', '1x1', 'Paysandu', 'csv', '1991-03-31', 'banco', [None])
+    ('Ferroviário-CE', '0x0', 'Ceará', 'csv', '1991-03-31', 'banco', [None])
+    ('ABC', '1x1', 'Parnaíba', 'csv', '1991-03-31', 'banco', [None])
+    ('Santa Cruz', '1x0', 'Central', 'csv', '1991-03-31', 'banco', [None])
+    ('CSA', '2x1', 'CRB', 'csv', '1991-03-31', 'banco', [None])
+1994 aplicadas 18 de 22
+    ('Goiatuba', '1x1', 'Juventude', 'csv', '1994-10-19', 'banco', [])
+    ('Goiatuba', '1x0', 'Ponte Preta', 'csv', '1994-10-23', 'banco', [])
+    ('Ponte Preta', '2x2', 'Goiatuba', 'csv', '1994-10-30', 'banco', [])
+    ('Juventude', '2x0', 'Goiatuba', 'csv', '1994-11-03', 'banco', [])
+1997 aplicadas 31 de 31
+1998 aplicadas 54 de 54
+2009 aplicadas 54 de 54

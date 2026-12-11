@@ -17,13 +17,16 @@ Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.m
 | 4ª | 03/12 | As 80 competições novas: 13 estaduais, 14 da Europa, 13 da América do Sul (inclui 2ªs divisões e copas), 13 da CONCACAF, 5 da Ásia, 9 da Oceania, 13 da África | slug em maiúsculas sem hífen (BRARJ1, NED1, ARGCOPA, USA1...; no Pará e no MT: BRPA1, BRMT1, BRAM1, BRAL1) |
 | 5ª | 10/12 | Reconferência no PACOTE das coletas que terminaram o plano de 03/12 (Brasil, América do Sul, Europa, Oceania, Ásia) + regressão contra o pacote de 03/12 (`fd10782e`) | RC5 (achados novos RC5-001 a 054) |
 | 5ª (etapa 2) | 10/12 | Mesma reconferência para CONCACAF e África | RC5 (achados novos RC5-055 a 087) |
+| 5ª (etapa 3) | 11/12 | Agente 1 (140 ids) e conferência do banco e do site: pacote x banco x painel, varreduras, telas dos altos | RC5 (achados novos RC5-088 a 106) |
 | 5ª | 10/12 | Revisão nova: 2ª divisão paraguaia e Húngaro | PAR2, HUN1 |
 
 A 5ª rodada (10/12) reconferiu 445 ids de 5 coletas no pacote (o banco estava incompleto e o site antigo): 333
 corrigidos, 102 abertos, 10 `nao-e-erro`, e 54 achados novos, muitos deles regressões das próprias correções. Ficaram para a
 próxima etapa CONCACAF, África e o agente 1 (ainda corrigindo) e a conferência do banco e do site (depois da recarga).
 Na etapa 2 (mesmo dia) CONCACAF e África: 184 ids, 151 corrigidos, 26 abertos, 7 `nao-e-erro`, 33 novos (RC5-055 a 087;
-seção 8 do relatório). Falta o agente 1 e a conferência do banco e do site.
+seção 8 do relatório). Na etapa 3 (11/12): banco = pacote e site = GitHub; dos 484 "falta recarga", 483 confirmados no
+banco e no site; agente 1: 140 ids, 81 corrigidos, 59 abertos (escudos, na maioria); 19 novos (RC5-088 a 106), 6 deles no ar
+no painel (seção 9 do relatório).
 Relatório: `reconferencia-2026-12-10.md`; recado por agente: `recado-rc5-2026-12-10.md`.
 
 A 4ª rodada (03/12) revisou as 100 competições do painel. Os planos agora são 8, um por agente dono, cada um com o
@@ -85,17 +88,17 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Decisões novas de 10/12: D-67 a D-74 (estender a D-60 a RJ, RS, PR e MG; 2ª paraguaia; Húngaro), respondidas no mesmo dia: recomendação em todas. Em 10/12 o
   Guilherme confirmou D-60, D-63 e D-34 (recomendação) e mudou a D-66 f (Admiralty juntos).
 - `revisao/RC5/brief-reconf5.md`: roteiro da reconferência NO PACOTE com regressão contra o pacote de uma data
-  (`git show <commit>:data/coleta/<slug>/pacote/...`). `revisao/RC5/consolidar.py` (etapa 1) e `consolidar2.py` (etapa 2, continua a numeração): aplica `reconf_<G>.csv` (a nota vai
+  (`git show <commit>:data/coleta/<slug>/pacote/...`). `revisao/RC5/consolidar.py` (etapa 1) e `consolidar2.py` (etapa 2) e `consolidar3.py` (etapa 3; continuam a numeração): aplica `reconf_<G>.csv` (a nota vai
   para o fim de `o_que_a_fonte_diz`, "RECONF dd/mm: ...") e `novos_<G>.csv` (ids provisórios viram RC5-xxx).
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (10/12/2026)
+## 4. Números do `achados.csv` (11/12/2026)
 
-- 1.429 achados: 398 abertos (46 altos, 163 médios, 189 baixos), 900 corrigidos, 131 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 140 (ainda não reconferido), América do Sul 75, Brasil 66,
-  Europa 46, CONCACAF 33, África 26, Ásia 7, Oceania 5.
-- "Corrigido" das coletas reconferidas em 10/12 = certo no pacote; banco e site ainda dependem da recarga do agente 1.
+- 1.448 achados: 336 abertos (43 altos, 146 médios, 147 baixos), 980 corrigidos, 132 `nao-e-erro`.
+- Abertos por quem corrige: América do Sul 75, banco e painel 73, Brasil 70, Europa 47, CONCACAF 33, África 26, Ásia 7,
+  Oceania 5.
+- "Corrigido" quer dizer certo no pacote, no banco e no site (conferido em 11/12 depois da recarga de 10/12).
 
 Números de 03/12 (4ª rodada):
 
@@ -132,10 +135,10 @@ Números de 03/12 (4ª rodada):
 
 ## 6. Fila
 
-0. **Etapa 2 da 5ª rodada:** CONCACAF e África feitas em 10/12. Falta o agente 1: quando terminar, reconferir do mesmo
-   jeito (roteiro `revisao/RC5/brief-reconf5.md`). TUN1-002 fechado (D-61 estrita, confirmada pelo Guilherme). **Etapa 3:** depois da recarga do banco e da publicação, conferir banco e site de todos
-   os "corrigido" com "banco/site: falta recarga" e rodar a varredura de tela. E reconferir de novo Brasil, América do Sul,
-   Europa, Oceania, Ásia, CONCACAF e África quando mandarem os consertos do `recado-rc5-2026-12-10.md`.
+0. **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente
+   (as 7 coletas e o agente 1) quando mandar os consertos do `recado-rc5-2026-12-10.md`: no pacote (roteiro
+   `revisao/RC5/brief-reconf5.md`, regressão contra o pacote anterior) e, depois da recarga, no banco e no site (roteiro
+   `revisao/RC5/brief-etapa3.md`; comparação em bloco `revisao/RC5/T1/pacote_banco_painel.py`).
 
 1. **Quando o Guilherme responder** a D-26 a D-66: registrar em "Respostas do Guilherme" e liberar os ids nos planos.
 2. **Quando um agente corrigir:** reconferir pelos ids que ele citar (pacote, banco e site) com o roteiro

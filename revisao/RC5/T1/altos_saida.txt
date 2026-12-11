@@ -1,0 +1,871 @@
+AR-005	OK	16 conferências
+   ok 2008/09 Apertura campeão banco: 'Boca Juniors'
+   ok 2008/09 Apertura campeão painel: 'Boca Juniors'
+   ok 2008/09 Apertura vice banco: 'Tigre'
+   ok 2008/09 Apertura vice painel: 'Tigre'
+   ok 2008/09 Apertura San Lorenzo posição banco: 3
+   ok 2008/09 Apertura San Lorenzo posição painel: 3
+   ok 2008/09 Apertura Arsenal posição banco: 6
+   ok 2008/09 Apertura Arsenal posição painel: 6
+   ok 2008/09 Apertura Estudiantes posição banco: 7
+   ok 2008/09 Apertura Estudiantes posição painel: 7
+   ok 2008/09 Apertura Argentinos posição banco: 11
+   ok 2008/09 Apertura Argentinos posição painel: 11
+   ok 2008/09 Apertura Godoy Cruz posição banco: 12
+   ok 2008/09 Apertura Godoy Cruz posição painel: 12
+   ok 2008/09 Apertura Banfield posição banco: 13
+   ok 2008/09 Apertura Banfield posição painel: 13
+AR-010	OK	11 conferências
+   ok 1912 Asociación clubes na tabela: 6
+   ok 1912 Quilmes pontos: 15
+   ok 1912 San Isidro pontos: 11
+   ok 1912 Racing pontos: 10
+   ok 1912 Estudiantes pontos: 8
+   ok 1912 Belgrano pontos: 7
+   ok 1912 River pontos: 7
+   ok 1912 jogos (31 linhas, 2 n/p): 31
+   ok 1912 jogos de clubes que foram para a FAF: 0
+   ok 1912 Asoc vice banco: 'San Isidro'
+   ok 1912 Asoc vice painel: 'San Isidro'
+AR-012	OK	9 conferências
+   ok 1895 vice banco: 'Lomas Academicals'
+   ok 1895 vice painel: 'Lomas Academicals'
+   ok 1895 Lomas Academicals posição banco: 2
+   ok 1895 Lomas Academicals posição painel: 2
+   ok 1895 Lomas Academicals pontos banco: 13
+   ok 1895 Lomas Academicals J banco: 10
+   ok 1895 Flores posição banco: 3
+   ok 1895 Flores posição painel: 3
+   ok 1895 Flores pontos banco: 12
+AR-013	OK	7 conferências
+   ok 1896 jogos banco: 20
+   ok 1896 jogos painel (j+sem placar): 20
+   ok 1896 Lomas Academicals pontos: 12
+   ok 1896 Flores pontos: 10
+   ok 1896 Lomas Athletic pontos: 9
+   ok 1896 Belgrano pontos: 8
+   ok 1896 Belgrano x Lomas Athletic (os de 17/08 saíram; ficam 10/05 3-0 e 13/07 2-2): [('1896-05-10', 3, 0), ('1896-07-13', 2, 2)]
+A2-009	OK	8 conferências
+   ok 1950 XV de Jaú situação (sem acesso): True
+   ok 1950 XV de Jaú fora do 'ac' do painel: True
+   ok 1979 Catanduvense situação (sem acesso): True
+   ok 1979 Catanduvense fora do 'ac' do painel: True
+   ok 2001 Francana situação (sem acesso): True
+   ok 2001 Francana fora do 'ac' do painel: True
+   ok 2002 Atlético Sorocaba situação (sem acesso): True
+   ok 2002 Atlético Sorocaba fora do 'ac' do painel: True
+CO-001	OK	2 conferências
+   ok 1989 campeão/vice banco: (None, None)
+   ok 1989 painel sem campeão/vice: (None, None, 1)
+CO-002	OK	8 conferências
+   ok 2002 Apertura Santa Fe posição banco: 3
+   ok 2002 Apertura Santa Fe posição painel: 3
+   ok 2002 Apertura Unión Magdalena posição banco: 4
+   ok 2002 Apertura Unión Magdalena posição painel: 4
+   ok 2019 Apertura Tolima posição banco: 3
+   ok 2019 Apertura Tolima posição painel: 3
+   ok 2019 Apertura Millonarios posição banco: 4
+   ok 2019 Apertura Millonarios posição painel: 4
+CO-006	OK	7 conferências
+   ok 1976 hexagonal jogos: 30
+   ok 1986 clubes na classificação: 14
+   ok 1988 jogos banco: 222
+   ok 1988 jogos painel (j+sem placar): 222
+   ok 1989 jogos banco: 242
+   ok 1989 jogos painel (j+sem placar): 242
+   ok 1989 clubes: 15
+CO-007	OK	3 conferências
+   ok rebaixados 1992-2025 no banco: 46
+   ok 2021 Finalización rebaixados: ['Atlético Huila', 'Deportes Quindío']
+   ok 1996/97 Pereira situação/obs: ('rebaixado', True)
+PY-003	OK	3 conferências
+   ok 1919 clubes na tabela / num_clubes: (10, 10)
+   ok 1925 clubes na tabela / num_clubes: (10, 10)
+   ok 1944 clubes na tabela / num_clubes: (10, 10)
+PY-004	OK	13 conferências
+   ok 1989 clubes: 12
+   ok 1989 Olimpia posição banco: 1
+   ok 1989 Olimpia posição painel: 1
+   ok 1989 Olimpia pontos banco: 50
+   ok 1989 Olimpia J banco: 33
+   ok 1989 Guaraní pontos: 44
+   ok 1987 só campeão e vice: 2
+   ok 1988 só campeão e vice: 2
+   ok 1990 só campeão e vice: 2
+   ok 1991 só campeão e vice: 2
+   ok 1992 só campeão e vice: 2
+   ok 1993 só campeão e vice: 2
+   ok 1995 só campeão e vice: 2
+EC-001	OK	7 conferências
+   ok 1988 LDU de Quito posição banco: 3
+   ok 1988 LDU de Quito posição painel: 3
+   ok 1988 Barcelona posição banco: 4
+   ok 1988 Barcelona posição painel: 4
+   ok 2025 Macará posição banco: 7
+   ok 2025 Macará posição painel: 7
+   ok 2025 El Nacional ajuste: -9
+EC-003	OK	13 conferências
+   ok 2009 fase 'Disputa do 3º lugar': True
+   ok 2010 fase 'Disputa do 3º lugar': True
+   ok 2011 fase 'Disputa do 3º lugar': True
+   ok 2012 fase 'Disputa do 4º lugar': True
+   ok 2010 Deportivo Quito posição banco: 3
+   ok 2010 Deportivo Quito posição painel: 3
+   ok 2011 El Nacional posição banco: 3
+   ok 2011 El Nacional posição painel: 3
+   ok 2012 LDU de Quito posição banco: 3
+   ok 2012 LDU de Quito posição painel: 3
+   ok 2012 LDU de Loja posição banco: 4
+   ok 2012 LDU de Loja posição painel: 4
+   ok 2012 datas da disputa do 4º: ['2012-12-08', '2012-12-15']
+CH-005	OK	8 conferências
+   ok 1969 U. de Chile pts/ajuste: (57, 5)
+   ok 1969 Rangers pts/ajuste: (53, 5)
+   ok 1982 campeão banco: 'Cobreloa'
+   ok 1982 campeão painel: 'Cobreloa'
+   ok 1982 vice banco: 'Colo Colo'
+   ok 1982 vice painel: 'Colo Colo'
+   ok 1982 Colo Colo pts/ajuste: (2, 41, 2)
+   ok 1970 algum ajuste de bônus: True
+CH-009	OK	5 conferências
+   ok 1997 Apertura fase 'Desempate do título': True
+   ok 1997 Ap datas do desempate: ['1997-07-08', '1997-07-10']
+   ok 1997 Apertura ordem 1º-4º banco: ['universidad catolica', 'colo colo', 'universidad de chile', 'deportes temuco']
+   ok 1997 Apertura ordem painel: ['universidad catolica', 'colo colo', 'universidad de chile', 'deportes temuco']
+   ok 1997 Ap Colo Colo J (soma D-02): 17
+CH-010	OK	3 conferências
+   ok marcas 'rebaixado' no chi-1: 105
+   ok 2020 U. de Concepción rebaixado: True
+   ok 1982 Rangers sem rebaixado: False
+RC4-004	OK	8 conferências
+   ok 1901 vice banco: True
+   ok 1901 vice painel: True
+   ok 1902 vice banco: True
+   ok 1902 vice painel: True
+   ok 1921/22 (CCI) vice banco: True
+   ok 1921/22 (CCI) vice painel: True
+   ok 1923/24 vice banco: True
+   ok 1923/24 vice painel: True
+BRASC1-001	OK	14 conferências
+   ok 1967 vice banco: 'Marcílio Dias'
+   ok 1967 vice painel: 'Marcílio Dias'
+   ok 1967 Marcílio Dias posição banco: 2
+   ok 1967 Marcílio Dias posição painel: 2
+   ok 1969 vice banco: 'América-SC'
+   ok 1969 vice painel: 'América-SC'
+   ok 1969 América-SC posição banco: 2
+   ok 1969 América-SC posição painel: 2
+   ok 2004 vice banco: 'Hermann Aichinger'
+   ok 2004 vice painel: 'Hermann Aichinger'
+   ok 2004 Hermann Aichinger posição banco: 2
+   ok 2004 Hermann Aichinger posição painel: 2
+   ok 2004 Chapecoense posição banco: 3
+   ok 2004 Chapecoense posição painel: 3
+BRASC1-002	OK	3 conferências
+   ok 1960 vice banco: 'Marcílio Dias'
+   ok 1960 vice painel: 'Marcílio Dias'
+   ok 1960 Marcílio Dias situação: 'vice'
+BRASC1-003	OK	5 conferências
+   ok 1973 vice banco: 'Juventus de Rio do Sul'
+   ok 1973 vice painel: 'Juventus de Rio do Sul'
+   ok 1973 Juventus de Rio do Sul posição banco: 2
+   ok 1973 Juventus de Rio do Sul posição painel: 2
+   ok 1973 Juventus de Rio do Sul pontos banco: 36
+BRAGO1-001	OK	6 conferências
+   ok 1990 vice banco: 'Mineiros'
+   ok 1990 vice painel: 'Mineiros'
+   ok 1990 rebaixados: ['Itumbiara', 'Rio Verde-GO']
+   ok 1990 jogos banco: 158
+   ok 1990 jogos painel (j+sem placar): 158
+   ok 1990 'Torneio de rebaixamento' jogos: 30
+BRAGO1-002	OK	3 conferências
+   ok 2000 rebaixados: ['Aparecida-GO', 'Atlético-GO', 'Goiatuba EC', 'Itumbiara', 'Minaçu', 'Vila Nova-GO']
+   ok 2000 vice banco: 'Anapolina'
+   ok 2000 vice painel: 'Anapolina'
+BRAGO1-003	OK	2 conferências
+   ok 1958 vice banco: 'Atlético-GO'
+   ok 1958 vice painel: 'Atlético-GO'
+BRACE1-002	OK	2 conferências
+   ok 2016 rebaixados: ['Icasa', 'Quixadá']
+   ok 2024 rebaixados: ['Atlético Cearense', 'Caucaia']
+BRABA1-001	OK	4 conferências
+   ok 1991 vice banco: 'Fluminense-BA'
+   ok 1991 vice painel: 'Fluminense-BA'
+   ok 1991 jogos banco: 117
+   ok 1991 jogos painel (j+sem placar): 117
+BRAPE1-003	OK	2 conferências
+   ok 2008 rebaixados: ['Centro Limoeirense', 'Vera Cruz-PE']
+   ok 2021 rebaixados: ['Central', 'Vitória das Tabocas']
+CL4-009	OK	6 conferências
+   ok 1933 campeão banco: 'São Paulo-RS'
+   ok 1933 campeão painel: 'São Paulo-RS'
+   ok 1933 vice banco: 'Grêmio'
+   ok 1933 vice painel: 'Grêmio'
+   ok cadastros com 'são paulo' no RS: [('São Paulo-RS', 'RS', 'Rio Grande')]
+   ok edições do São Paulo-RS 1927-1975: 12
+BRARS1-001	OK	5 conferências
+   ok nome quebrado 'SÃO PAULO' como clube: []
+   ok 1933 campeão banco: 'São Paulo-RS'
+   ok 1933 campeão painel: 'São Paulo-RS'
+   ok 1933 vice banco: 'Grêmio'
+   ok 1933 vice painel: 'Grêmio'
+BRARS1-002	OK	8 conferências
+   ok 1921 vice banco: True
+   ok 1921 vice painel: True
+   ok 1986 vice banco: True
+   ok 1986 vice painel: True
+   ok 1993 vice banco: True
+   ok 1993 vice painel: True
+   ok 2013 vice banco: True
+   ok 2013 vice painel: True
+BRARS1-003	OK	5 conferências
+   ok 1986 jogos banco: 194
+   ok 1986 jogos painel (j+sem placar): 194
+   ok 1987 jogos banco: 237
+   ok 1987 jogos painel (j+sem placar): 237
+   ok 1986/1987 clubes: (14, 14)
+BRARS1-012	OK	2 conferências
+   ok 1918 oficial=0 banco: 0
+   ok 1918 painel nof e sem campeão: (1, None)
+BRAPR1-001	OK	4 conferências
+   ok 1923 vice banco: 'Operário-PR'
+   ok 1923 vice painel: 'Operário-PR'
+   ok 1940 vice banco: 'Operário-PR'
+   ok 1940 vice painel: 'Operário-PR'
+BRAPR1-003	OK	9 conferências
+   ok 1963 jogos banco: 391
+   ok 1963 jogos painel (j+sem placar): 391
+   ok 1963 pares mesmo dia/mesmos clubes: 0
+   ok 1920 jogos banco: 33
+   ok 1920 jogos painel (j+sem placar): 33
+   ok 1920 pares mesmo dia/mesmos clubes: 0
+   ok 1968 jogos banco: 184
+   ok 1968 jogos painel (j+sem placar): 184
+   ok 1968 pares mesmo dia/mesmos clubes: 0
+BRAPR1-008	OK	5 conferências
+   ok 2014 jogos Prudentópolis x Rio Branco fora da 1ª fase (final do Interior): []
+   ok 2014 Athletico-PR posição banco: 3
+   ok 2014 Athletico-PR posição painel: 3
+   ok 2014 Coritiba posição banco: 4
+   ok 2014 Coritiba posição painel: 4
+BRAL1-001	OK	7 conferências
+   ok 1984 jogos banco: 33
+   ok 1984 jogos painel (j+sem placar): 33
+   ok 1984 campeão banco: 'CSA'
+   ok 1984 campeão painel: 'CSA'
+   ok 1984 vice banco: 'CRB'
+   ok 1984 vice painel: 'CRB'
+   ok 1984 observação 'jogos incompletos' (banco) e nota do painel: (True, 'Jogos incompletos: só o 1º turno.')
+BRAL1-002	OK	3 conferências
+   ok 2009 jogos banco: 102
+   ok 2009 jogos painel (j+sem placar): 102
+   ok 2009 jogos com data em 2008: 0
+BRPA1-001	OK	9 conferências
+   ok 1971 jogos banco: 0
+   ok 1971 jogos painel (j+sem placar): 0
+   ok 1971 campeão banco: 'Paysandu'
+   ok 1971 campeão painel: 'Paysandu'
+   ok 1971 vice banco: 'Remo'
+   ok 1971 vice painel: 'Remo'
+   ok 1971 nota da RSSSF (1970) no banco: True
+   ok 1971 nota no painel (vazia: o painel tira da nota os trechos que citam fonte, FONTE_NA_NOTA): ''
+   ok 1971 artilheiro: [('Bené', 20)]
+BRPA1-004	OK	16 conferências
+   ok 1908 vice banco: 'Sport Club do Pará'
+   ok 1908 vice painel: 'Sport Club do Pará'
+   ok 1908 Sport Club do Pará posição banco: 2
+   ok 1908 Sport Club do Pará posição painel: 2
+   ok 1908 Pará Club posição banco: 3
+   ok 1908 Pará Club posição painel: 3
+   ok 1924 vice banco: 'Paysandu'
+   ok 1924 vice painel: 'Paysandu'
+   ok 1924 Paysandu posição banco: 2
+   ok 1924 Paysandu posição painel: 2
+   ok 1924 União Sportiva posição banco: 3
+   ok 1924 União Sportiva posição painel: 3
+   ok 1971 campeão banco: 'Paysandu'
+   ok 1971 campeão painel: 'Paysandu'
+   ok 1971 vice banco: 'Remo'
+   ok 1971 vice painel: 'Remo'
+BRMT1-001	OK	20 conferências
+   ok 1943 vice banco: 'Mixto'
+   ok 1943 vice painel: 'Mixto'
+   ok 1943 Mixto posição banco: 2
+   ok 1943 Mixto posição painel: 2
+   ok 1947 vice banco: 'Americano-MT'
+   ok 1947 vice painel: 'Americano-MT'
+   ok 1947 Americano-MT posição banco: 2
+   ok 1947 Americano-MT posição painel: 2
+   ok 1950 vice banco: 'Mixto'
+   ok 1950 vice painel: 'Mixto'
+   ok 1950 Mixto posição banco: 2
+   ok 1950 Mixto posição painel: 2
+   ok 1951 vice banco: 'Dom Bosco-MT'
+   ok 1951 vice painel: 'Dom Bosco-MT'
+   ok 1951 Dom Bosco-MT posição banco: 2
+   ok 1951 Dom Bosco-MT posição painel: 2
+   ok 1953 vice banco: 'Mato Grosso EC'
+   ok 1953 vice painel: 'Mato Grosso EC'
+   ok 1953 Mato Grosso EC posição banco: 2
+   ok 1953 Mato Grosso EC posição painel: 2
+BRMT1-002	OK	2 conferências
+   ok 1978 jogos com data: 102
+   ok 1984/1991 jogos sem data: (0, 0)
+BRMT1-003	OK	7 conferências
+   ok 2011 jogos banco: 74
+   ok 2011 jogos painel (j+sem placar): 74
+   ok 2004 jogos banco: 142
+   ok 2004 jogos painel (j+sem placar): 142
+   ok 2004 CEOV 2x1 Cuiabá de 13/06: []
+   ok 2011 Barra 1x3 Cuiabá: 1
+   ok 2006 final datas: ['2006-05-24', '2006-05-28']
+BRAM1-001	OK	6 conferências
+   ok 1996 vice banco: 'Cliper'
+   ok 1996 vice painel: 'Cliper'
+   ok 1996 Cliper posição banco: 2
+   ok 1996 Cliper posição painel: 2
+   ok 1996 Rio Negro-AM posição banco: 3
+   ok 1996 Rio Negro-AM posição painel: 3
+CHICOPA-001	OK	7 conferências
+   ok 1983 jogos banco: 210
+   ok 1983 jogos painel (j+sem placar): 210
+   ok 1983 campeão banco: 'Universidad Católica'
+   ok 1983 campeão painel: 'Universidad Católica'
+   ok 1983 vice banco: "O'Higgins"
+   ok 1983 vice painel: "O'Higgins"
+   ok 1983 clubes: 20
+PARCOPA-001	OK	8 conferências
+   ok 2023 Nacional posição banco: 3
+   ok 2023 Nacional posição painel: 3
+   ok 2023 Guaraní posição banco: 4
+   ok 2023 Guaraní posição painel: 4
+   ok 2024 Sportivo Luqueño posição banco: 3
+   ok 2024 Sportivo Luqueño posição painel: 3
+   ok 2024 Guaraní posição banco: 4
+   ok 2024 Guaraní posição painel: 4
+VENCOPA-002	OK	3 conferências
+   ok 1971 vice banco: 'Unión Deportiva Canarias'
+   ok 1971 vice painel: 'Unión Deportiva Canarias'
+   ok 1971 vice é Canarias: True
+NCL1-001	OK	6 conferências
+   ok 1998 jogos (5, 16 gols): (5, 16)
+   ok 1998 jogos: [('AS Poum', 'Wé-Luécilla', 0, 1), ('Wé-Luécilla', 'AS Poum', 1, 3), ('JS Traput', 'JS Baco', 4, 0), ('JS Baco', 'JS Traput', 1, 0), ('AS Poum', 'JS Traput', 4, 2)]
+   ok 1998 Wé posição banco: 3
+   ok 1998 Wé posição painel: 3
+   ok 1998 Baco posição banco: 4
+   ok 1998 Baco posição painel: 4
+BOL1-005	OK	3 conferências
+   ok 1968 vice banco: 'Litoral de Cochabamba'
+   ok 1968 vice painel: 'Litoral de Cochabamba'
+   ok 1968 nota da FBF na linha do vice (classificacao_final.observacao; o painel não mostra observação de linha): True
+BOL1-009	OK	2 conferências
+   ok 2024 J do campeão (soma de todos os jogos, 38-45): True
+   ok 1990/1991/1993 posições sem repetição: True
+VEN1-002	OK	2 conferências
+   ok 1999/00 Táchira J: 50
+   ok 2025 Carabobo J: 41
+VEN1-005	OK	4 conferências
+   ok 1966 vice banco: 'Deportivo Portugués'
+   ok 1966 vice painel: 'Deportivo Portugués'
+   ok 1966 Deportivo Galicia posição banco: 3
+   ok 1966 Deportivo Galicia posição painel: 3
+UAE1-001	OK	10 conferências
+   ok 1985/86 clubes / num_clubes: (10, 10)
+   ok 1985/86 Al-Nasr de Dubai posição banco: 1
+   ok 1985/86 Al-Nasr de Dubai posição painel: 1
+   ok 1985/86 Al-Nasr de Dubai pontos banco: 27
+   ok 1985/86 Al-Wasl posição banco: 2
+   ok 1985/86 Al-Wasl posição painel: 2
+   ok 1985/86 Al-Wasl pontos banco: 25
+   ok 1985/86 Al-Jazira posição banco: 10
+   ok 1985/86 Al-Jazira posição painel: 10
+   ok 1985/86 Al-Jazira pontos banco: 9
+UAE1-002	OK	5 conferências
+   ok 1982/83 Al-Wasl posição banco: 1
+   ok 1982/83 Al-Wasl posição painel: 1
+   ok 1982/83 Al-Wasl pontos banco: 25
+   ok 1982/83 Sharjah posição banco: 2
+   ok 1982/83 Sharjah posição painel: 2
+UAE1-003	OK	8 conferências
+   ok 1989/90 clubes: 14
+   ok 1989/90 Al-Shabab de Dubai posição banco: 1
+   ok 1989/90 Al-Shabab de Dubai posição painel: 1
+   ok 1989/90 Al-Shabab de Dubai pontos banco: 40
+   ok 1989/90 Al-Wasl posição banco: 2
+   ok 1989/90 Al-Wasl posição painel: 2
+   ok 1989/90 Sharjah posição banco: 3
+   ok 1989/90 Sharjah posição painel: 3
+ARG2-002	OK	4 conferências
+   ok 2024 jogos do Talleres de Remedios de Escalada: 39
+   ok 2024 jogos do Talleres (Córdoba): 0
+   ok 2025 jogos do Talleres de Remedios de Escalada: 34
+   ok 2025 jogos do Talleres (Córdoba): 0
+ARG2-003	OK	2 conferências
+   ok cadastro Unión de Mar del Plata: [('Unión de Mar del Plata', 'Mar del Plata')]
+   ok 2015 jogos do Unión de Mar del Plata: 42
+ARG2-007	OK	3 conferências
+   ok 2005/06 Nueva Chicago J: 42
+   ok 1970 ordem 1º-8º banco: ['ferro carril oeste', 'almirante brown', 'arsenal de sarandi', 'estudiantes de buenos aires', 'all boys', 'san telmo', 'excursionistas', 'deportivo moron']
+   ok 1970 ordem painel: ['ferro carril oeste', 'almirante brown', 'arsenal de sarandi', 'estudiantes de buenos aires', 'all boys', 'san telmo', 'excursionistas', 'deportivo moron']
+COL2-001	OK	7 conferências
+   ok edição '2025' inteira fora: False
+   ok 2025-I campeão/vice: (True, True)
+   ok 2025-I jogos banco: 154
+   ok 2025-I jogos painel (j+sem placar): 154
+   ok 2025-II campeão/vice: (True, True)
+   ok 2025-II jogos banco: 154
+   ok 2025-II jogos painel (j+sem placar): 154
+ECU2-001	OK	8 conferências
+   ok 2018 Mushuc Runa posição banco: 1
+   ok 2018 Mushuc Runa posição painel: 1
+   ok 2018 Mushuc Runa pontos banco: 80
+   ok 2018 América de Quito pts: 74
+   ok 2022 El Nacional posição banco: 1
+   ok 2022 El Nacional posição painel: 1
+   ok 2022 El Nacional pontos banco: 63
+   ok 2000 LDU Portoviejo J: 29
+ECU2-002	OK	2 conferências
+   ok 2018 vice banco: 'América de Quito'
+   ok 2018 vice painel: 'América de Quito'
+URU2-001	OK	12 conferências
+   ok 2022 vice banco: 'La Luz'
+   ok 2022 vice painel: 'La Luz'
+   ok 2022 La Luz posição banco: 2
+   ok 2022 La Luz posição painel: 2
+   ok 2024 vice banco: 'Montevideo City Torque'
+   ok 2024 vice painel: 'Montevideo City Torque'
+   ok 2024 Torque posição banco: 2
+   ok 2024 Torque posição painel: 2
+   ok 2025 vice banco: 'Central Español'
+   ok 2025 vice painel: 'Central Español'
+   ok 2025 Central Español posição banco: 2
+   ok 2025 Central Español posição painel: 2
+TUR1-001	OK	8 conferências
+   ok 1946 (Millî Küme) clubes: 6
+   ok 1946 (Millî Küme) Fenerbahçe posição banco: 1
+   ok 1946 (Millî Küme) Fenerbahçe posição painel: 1
+   ok 1946 (Millî Küme) Fenerbahçe pontos banco: 28
+   ok 1946 (Millî Küme) Beşiktaş posição banco: 2
+   ok 1946 (Millî Küme) Beşiktaş posição painel: 2
+   ok 1946 (Millî Küme) Beşiktaş pontos banco: 25
+   ok 1946 (Millî Küme) Vefa e Galatasaray fora: []
+TUR1-002	OK	1 conferências
+   ok 1962/63 rebaixados: ['Karagümrük', 'Vefa', 'Yeşildirek', 'Şekerspor']
+GRE1-001	OK	12 conferências
+   ok 2007/08 vice banco: 'Panathinaikos'
+   ok 2007/08 vice painel: 'Panathinaikos'
+   ok 2008/09 vice banco: 'Panathinaikos'
+   ok 2008/09 vice painel: 'Panathinaikos'
+   ok 2009/10 vice banco: 'PAOK'
+   ok 2009/10 vice painel: 'PAOK'
+   ok 2013/14 vice banco: 'Panathinaikos'
+   ok 2013/14 vice painel: 'Panathinaikos'
+   ok 2015/16 vice banco: 'PAOK'
+   ok 2015/16 vice painel: 'PAOK'
+   ok 2016/17 vice banco: 'AEK Atenas'
+   ok 2016/17 vice painel: 'AEK Atenas'
+GRE1-002	OK	4 conferências
+   ok 1932/33 AEK 1-2 Aris: [('AEK Atenas', 'Aris Salônica', 1, 2)]
+   ok 1932/33 Olympiacos x AEK com awd: [('Olympiacos', 2, 0, 'awd')]
+   ok 1932/33 vice banco: 'Aris Salônica'
+   ok 1932/33 vice painel: 'Aris Salônica'
+GRE1-003	OK	1 conferências
+   ok 2004/05 Chalkidona situação/obs: (None, True)
+CYP1-004	OK	4 conferências
+   ok 1935/36 EPA sem 'rebaixado' e com obs: (None, True)
+   ok 1993/94 Pezoporikos sem 'rebaixado' e com obs: (None, True)
+   ok 1999/00 APOP sem 'rebaixado' e com obs: (None, True)
+   ok 1954/55 só Aris rebaixado: ['Aris Limassol']
+NOR1-002	OK	5 conferências
+   ok 1980 Molde situação: 'rebaixado'
+   ok 1983 HamKam situação: 'rebaixado'
+   ok 1987 HamKam situação: 'rebaixado'
+   ok 1987 Start situação: 'rebaixado'
+   ok 1988 Djerv 1919 situação: 'rebaixado'
+SUI1-001	OK	4 conferências
+   ok rebaixados 1943/44-2001/02: 109
+   ok 2001/02 Lugano rebaixado com obs de licença: ('rebaixado', True)
+   ok 2001/02 Sion rebaixado com obs de licença: ('rebaixado', True)
+   ok 2001/02 Lausanne rebaixado com obs de licença: ('rebaixado', True)
+AUT1-001	OK	8 conferências
+   ok 1984/85 Wiener Sport-Club situação: 'rebaixado'
+   ok 1984/85 Spittal situação: 'rebaixado'
+   ok 1984/85 First Vienna situação: 'rebaixado'
+   ok 1985/86 DSV Leoben situação: 'rebaixado'
+   ok 1990/91 Wiener Sport-Club situação: 'rebaixado'
+   ok 1991/92 DSV Leoben situação: 'rebaixado'
+   ok 1993/94 St. Pölten situação: 'rebaixado'
+   ok 1993/94 Wiener Sport-Club situação: 'rebaixado'
+AUT1-002	OK	4 conferências
+   ok 1985/86 Wacker Innsbruck sem rebaixado: None
+   ok 1991/92 Wacker Innsbruck sem rebaixado: None
+   ok 1992/93 Wacker Innsbruck sem rebaixado: None
+   ok 2019/20 Mattersburg rebaixado com obs: ('rebaixado', True)
+CL4-023	OK	32 conferências
+   ok 1960/61 jogos banco: 182
+   ok 1960/61 jogos painel (j+sem placar): 182
+   ok 1960/61 todos com 26 J: {26}
+   ok 1960/61 jogo de um clube contra ele mesmo: 0
+   ok 1961/62 jogos banco: 182
+   ok 1961/62 jogos painel (j+sem placar): 182
+   ok 1961/62 todos com 26 J: {26}
+   ok 1961/62 jogo de um clube contra ele mesmo: 0
+   ok 1962/63 jogos banco: 182
+   ok 1962/63 jogos painel (j+sem placar): 182
+   ok 1962/63 todos com 26 J: {26}
+   ok 1962/63 jogo de um clube contra ele mesmo: 0
+   ok 1963/64 jogos banco: 182
+   ok 1963/64 jogos painel (j+sem placar): 182
+   ok 1963/64 todos com 26 J: {26}
+   ok 1963/64 jogo de um clube contra ele mesmo: 0
+   ok 1960/61 LASK posição banco: 7
+   ok 1960/61 LASK posição painel: 7
+   ok 1960/61 SVS Linz posição banco: 9
+   ok 1960/61 SVS Linz posição painel: 9
+   ok 1961/62 LASK posição banco: 2
+   ok 1961/62 LASK posição painel: 2
+   ok 1961/62 SVS Linz posição banco: 8
+   ok 1961/62 SVS Linz posição painel: 8
+   ok 1962/63 LASK posição banco: 5
+   ok 1962/63 LASK posição painel: 5
+   ok 1962/63 SVS Linz posição banco: 11
+   ok 1962/63 SVS Linz posição painel: 11
+   ok 1963/64 LASK posição banco: 3
+   ok 1963/64 LASK posição painel: 3
+   ok 1963/64 SVS Linz posição banco: 12
+   ok 1963/64 SVS Linz posição painel: 12
+NED1-001	OK	6 conferências
+   ok 1892/93 campeão banco: 'Koninklijke HFC'
+   ok 1892/93 campeão painel: 'Koninklijke HFC'
+   ok 1896/97 campeão banco: 'RAP Amsterdam'
+   ok 1896/97 campeão painel: 'RAP Amsterdam'
+   ok 1888/89 sem campeão (banco) e fora do painel (edição vazia: sem tabela, jogos ou observação): (None, 0, 0, None)
+   ok 1889/90 sem campeão (banco) e fora do painel (edição vazia: sem tabela, jogos ou observação): (None, 0, 0, None)
+SCO1-004	OK	2 conferências
+   ok 2011/12 Rangers situação: None
+   ok 2011/12 rebaixados: ['Dunfermline']
+BEL1-001	OK	2 conferências
+   ok 2001/02 Lommel situação: None
+   ok 2008/09 Mouscron situação: None
+POL1-001	OK	2 conferências
+   ok 1952 ordem 3º-12º banco: ['cracovia', 'wisa cracovia', 'lech poznan', 'legia varsovia', 'lechia gdansk', 'wawel cracovia', 'aks chorzow', 'gornik radlin', 'polonia varsovia', 'ks odz']
+   ok 1952 ordem painel: ['cracovia', 'wisa cracovia', 'lech poznan', 'legia varsovia', 'lechia gdansk', 'wawel cracovia', 'aks chorzow', 'gornik radlin', 'polonia varsovia', 'ks odz']
+HON1-003	OK	8 conferências
+   ok 1982 Independiente situação: 'rebaixado'
+   ok 1989/90 Curaçao situação: 'rebaixado'
+   ok 1995/96 Broncos situação: 'rebaixado'
+   ok 2024 Clausura Vida situação: 'rebaixado'
+   ok 2025 Clausura Real Sociedad situação: 'rebaixado'
+   ok 2026 Clausura Victoria situação: 'rebaixado'
+   ok 1967/68 rebaixados: ['San Pedro de Honduras']
+   ok 1985 rebaixados: ['Universidad']
+CRC1-001	OK	6 conferências
+   ok 1999/00 Alajuelense J/pts: (44, 102)
+   ok 2002/03 Alajuelense J/pts: (44, 99)
+   ok 2001/02 Alajuelense J/pts: (46, 95)
+   ok 2003/04 Saprissa J/pts: (46, 108)
+   ok 2001/02 Santos 2º 77: (2, 77)
+   ok 2003/04 Herediano 2º 90: (2, 90)
+CRC1-002	OK	8 conferências
+   ok 2000/01 clubes: 12
+   ok 2000/01 Pérez Zeledón posição banco: 7
+   ok 2000/01 Pérez Zeledón posição painel: 7
+   ok 2000/01 Pérez Zeledón J banco: 38
+   ok 2000/01 Limonense posição banco: 10
+   ok 2000/01 Limonense posição painel: 10
+   ok 2000/01 Limonense J banco: 38
+   ok 2000/01 Puntarenas situação: 'rebaixado'
+CRC1-003	OK	1 conferências
+   ok 1995/96 clubes / num_clubes: (12, 12)
+CRC1-004	OK	4 conferências
+   ok 1932 vice banco: 'Orión'
+   ok 1932 vice painel: 'Orión'
+   ok 1932 ordem 1º-4º banco: ['herediano', 'orion', 'gimnastica espanola', 'la libertad']
+   ok 1932 ordem painel: ['herediano', 'orion', 'gimnastica espanola', 'la libertad']
+GUA1-002	OK	14 conferências
+   ok 1957/58 vice banco/painel: (True, True)
+   ok 1969/70 vice banco/painel: (True, True)
+   ok 1975 vice banco/painel: (True, True)
+   ok 1977 vice banco/painel: (True, True)
+   ok 1979/80 vice banco/painel: (True, True)
+   ok 1980 vice banco/painel: (True, True)
+   ok 1981 vice banco/painel: (True, True)
+   ok 1985/86 vice banco/painel: (True, True)
+   ok 1989/90 vice banco/painel: (True, True)
+   ok 1990/91 vice banco/painel: (True, True)
+   ok 1992/93 vice banco/painel: (True, True)
+   ok 1993/94 vice banco/painel: (True, True)
+   ok 1994/95 vice banco/painel: (True, True)
+   ok 1998/99 vice banco/painel: (True, True)
+SLV1-001	OK	3 conferências
+   ok 2020 Clausura sem campeão/vice (banco): (None, None)
+   ok 2020 Clausura painel sem pódio (sc): (None, None, 1)
+   ok 2020 Clausura classificação sem campeao/vice: []
+SLV1-002	OK	2 conferências
+   ok 1987/88 vice banco: 'FAS'
+   ok 1987/88 vice painel: 'FAS'
+SDN1-003	OK	1 conferências
+   ok competição com o aviso (D-44): True
+MLI1-003	OK	4 conferências
+   ok 1993/94 campeão Stade Malien: 'Stade Malien'
+   ok 1993/94 painel campeão: 'Stade Malien'
+   ok 1990/91 sem campeão: None
+   ok edições: 57
+EGY1-002	OK	4 conferências
+   ok 1977/78 Factory 36: (13, 26, 3, 9, 14, 12, 26, 15, 'rebaixado')
+   ok 1977/78 Belbeis situação: 'rebaixado'
+   ok 1977/78 Belbeis posição banco: 14
+   ok 1977/78 Belbeis posição painel: 14
+EGY1-003	OK	4 conferências
+   ok 1993/94 El-Merreikh: (13, 3, 14, 9, 'rebaixado')
+   ok 1993/94 El-Mansoura posição banco: 14
+   ok 1993/94 El-Mansoura posição painel: 14
+   ok 1993/94 El-Mansoura pontos banco: 18
+MAR1-001	OK	4 conferências
+   ok 1972/73 vice banco: 'MAS Fès'
+   ok 1972/73 vice painel: 'MAS Fès'
+   ok 1972/73 ordem 2º-7º banco: ['mas fes', 'raja casablanca', 'dh el jadida', 'tas casablanca', 'rs settat', 'fus rabat']
+   ok 1972/73 ordem painel: ['mas fes', 'raja casablanca', 'dh el jadida', 'tas casablanca', 'rs settat', 'fus rabat']
+MAR1-002	OK	3 conferências
+   ok 1973/74 vice banco: 'Raja Casablanca'
+   ok 1973/74 vice painel: 'Raja Casablanca'
+   ok 1973/74 clubes: 16
+ALG1-001	OK	4 conferências
+   ok 2019/20 vice banco: 'MC Alger'
+   ok 2019/20 vice painel: 'MC Alger'
+   ok 2019/20 ordem 1º-4º banco: ['cr belouizdad', 'mc alger', 'es setif', 'js kabylie']
+   ok 2019/20 ordem painel: ['cr belouizdad', 'mc alger', 'es setif', 'js kabylie']
+ALG1-002	OK	4 conferências
+   ok 1999/00 vice banco: 'MO Constantine'
+   ok 1999/00 vice painel: 'MO Constantine'
+   ok 1999/00 MC Oran posição banco: 3
+   ok 1999/00 MC Oran posição painel: 3
+NGA1-001	OK	9 conferências
+   ok 1985 campeão: 'New Nigerian Bank'
+   ok 1985 painel: 'New Nigerian Bank'
+   ok 1995 Shooting Stars: (1, 26, 14, 6, 6, 34, 19, 48)
+   ok 1995 clubes: 16
+   ok 1995 campeão banco: 'Shooting Stars'
+   ok 1995 campeão painel: 'Shooting Stars'
+   ok 1995 vice banco: 'Gombe United'
+   ok 1995 vice painel: 'Gombe United'
+   ok 1998 campeão / clubes: ('Shooting Stars', 18)
+GHA1-001	OK	20 conferências
+   ok 1969 Asante Kotoko posição banco: 1
+   ok 1969 Asante Kotoko posição painel: 1
+   ok 1969 Asante Kotoko pontos banco: 30
+   ok 1969 Asante Kotoko J banco: 22
+   ok 1969 Susu Biribi posição banco: 2
+   ok 1969 Susu Biribi posição painel: 2
+   ok 1969 Susu Biribi pontos banco: 29
+   ok 1969 Tano Bofoakwa posição banco: 12
+   ok 1969 Tano Bofoakwa posição painel: 12
+   ok 1969 Tano Bofoakwa pontos banco: 11
+   ok 1969 campeão banco: 'Asante Kotoko'
+   ok 1969 campeão painel: 'Asante Kotoko'
+   ok 1969 vice banco: 'Susu Biribi'
+   ok 1969 vice painel: 'Susu Biribi'
+   ok 1970 Great Olympics posição banco: 1
+   ok 1970 Great Olympics posição painel: 1
+   ok 1970 Great Olympics pontos banco: 23
+   ok 1970 Hearts of Oak posição banco: 2
+   ok 1970 Hearts of Oak posição painel: 2
+   ok 1970 Hearts of Oak pontos banco: 22
+USA1-001	OK	6 conferências
+   ok 1926/27 vice banco: 'Boston Wonder Workers'
+   ok 1926/27 vice painel: 'Boston Wonder Workers'
+   ok 1926/27 Boston V-E-D pts ajuste: (25, 7, 12, 57, 0)
+   ok 1926/27 Fall River posição banco: 3
+   ok 1926/27 Fall River posição painel: 3
+   ok 1926/27 Fall River pontos banco: 56
+USA1-002	OK	18 conferências
+   ok 1921/22 Harrison posição banco: 4
+   ok 1921/22 Harrison posição painel: 4
+   ok 1922/23 Harrison posição banco: 7
+   ok 1922/23 Harrison posição painel: 7
+   ok 1925/26 Bethlehem posição banco: 4
+   ok 1925/26 Bethlehem posição painel: 4
+   ok 1925/26 J&P Coats posição banco: 8
+   ok 1925/26 J&P Coats posição painel: 8
+   ok 1926/27 Newark posição banco: 10
+   ok 1926/27 Newark posição painel: 10
+   ok 1928/29 Providence posição banco: 4
+   ok 1928/29 Providence posição painel: 4
+   ok 1929/30 Providence posição banco: 4
+   ok 1929/30 Providence posição painel: 4
+   ok 1930 J&P Coats posição banco: 9
+   ok 1930 J&P Coats posição painel: 9
+   ok 1932/33 New York Americans posição banco: 3
+   ok 1932/33 New York Americans posição painel: 3
+MEX1-001	OK	6 conferências
+   ok 1930/31 sem campeão/vice banco: (None, None)
+   ok 1930/31 painel sem vice: (None, None)
+   ok 1930/31 classificação sem 'vice': []
+   ok 2020 Clausura sem campeão/vice banco: (None, None)
+   ok 2020 Clausura painel sem vice: (None, None)
+   ok 2020 Clausura classificação sem 'vice': []
+CAN1-001	OK	8 conferências
+   ok 1987 Vancouver: (9, 3, 8, 37, 27, 21)
+   ok 1987 Vancouver posição banco/painel: (4, 4)
+   ok 1988 Vancouver: (21, 6, 1, 84, 30, 48)
+   ok 1988 Vancouver posição banco/painel: (1, 1)
+   ok 1989 Vancouver: (18, 6, 2, 65, 33, 42)
+   ok 1990 Vancouver: (17, 6, 3, 69, 26, 40)
+   ok 1992 Vancouver: (11, 3, 6, 42, 28, 36)
+   ok 1992 Vancouver posição banco/painel: (2, 2)
+CAN1-002	OK	2 conferências
+   ok 2019 Inter Toronto: (3, 9, 7, 12, 39, 37, 34)
+   ok 2020 Inter Toronto: (5, 2, 4, 1, 8, 7, 10)
+JAM1-001	OK	2 conferências
+   ok 1998/99 Olympic Gardens: (7, 22, 8, 4, 10, 25, 33, 28)
+   ok 1998/99 clubes: 12
+JAM1-003	OK	4 conferências
+   ok 1997/98 ordem 1º-4º banco: ['waterhouse', 'montego bay united', 'arnett gardens', 'tivoli gardens']
+   ok 1997/98 ordem painel: ['waterhouse', 'montego bay united', 'arnett gardens', 'tivoli gardens']
+   ok 1997/98 Waterside fora: []
+   ok 1997/98 clubes: 14
+CUW1-001	OK	4 conferências
+   ok edições da lista sem o S.U.B.T. na classificação: []
+   ok 2013 S.U.B.T.: (7, 18, 4, 8, 6, 15, 17, 20)
+   ok 2017 S.U.B.T. 10º rebaixado: (10, 'rebaixado')
+   ok 2025/26 S.U.B.T. 10º rebaixado: (10, 'rebaixado')
+CUW1-002	OK	2 conferências
+   ok 2023/24 sem campeão/vice, 10 clubes, sem situação: (None, None, 10, [])
+   ok 2023/24 painel sem pódio: (None, None, 1)
+HAI1-003	OK	5 conferências
+   ok edição 2025/26 Clôture: ['2025/26 Clôture']
+   ok 2025/26 Clôture campeão banco: 'Violette'
+   ok 2025/26 Clôture campeão painel: 'Violette'
+   ok 2025/26 Clôture vice banco: 'Baltimore'
+   ok 2025/26 Clôture vice painel: 'Baltimore'
+TRI1-001	OK	20 conferências
+   ok 1999 W Connection posição banco: 3
+   ok 1999 W Connection posição painel: 3
+   ok 2004 W Connection posição banco: 2
+   ok 2004 W Connection posição painel: 2
+   ok 2006 W Connection posição banco: 2
+   ok 2006 W Connection posição painel: 2
+   ok 2007 W Connection posição banco: 3
+   ok 2007 W Connection posição painel: 3
+   ok 2008 W Connection posição banco: 2
+   ok 2008 W Connection posição painel: 2
+   ok 2009 W Connection posição banco: 4
+   ok 2009 W Connection posição painel: 4
+   ok 2010/11 W Connection posição banco: 4
+   ok 2010/11 W Connection posição painel: 4
+   ok 2004 vice banco: 'W Connection'
+   ok 2004 vice painel: 'W Connection'
+   ok 2006 vice banco: 'W Connection'
+   ok 2006 vice painel: 'W Connection'
+   ok 2008 vice banco: 'W Connection'
+   ok 2008 vice painel: 'W Connection'
+TRI1-002	OK	16 conferências
+   ok 2007 vice banco: 'Joe Public'
+   ok 2007 vice painel: 'Joe Public'
+   ok 2007 Joe Public pts: 57
+   ok 2007 Joe Public posição banco: 2
+   ok 2007 Joe Public posição painel: 2
+   ok 2007 W Connection pts: 55
+   ok 2007 W Connection posição banco: 3
+   ok 2007 W Connection posição painel: 3
+   ok 2007 Caledonia pts: 55
+   ok 2007 Caledonia posição banco: 4
+   ok 2007 Caledonia posição painel: 4
+   ok 2006 Joe Public pts: 65
+   ok 2006 W Connection pts: 65
+   ok 2008 San Juan pts: 74
+   ok 2008 W Connection pts: 72
+   ok 2006 Big Six com 32 J: [32]
+TRI1-003	OK	11 conferências
+   ok 1999 Defence Force posição banco: 1
+   ok 1999 Defence Force posição painel: 1
+   ok 1999 Defence Force pontos banco: 64
+   ok 1999 Defence Force J banco: 28
+   ok 1999 Joe Public posição banco: 2
+   ok 1999 Joe Public posição painel: 2
+   ok 1999 Joe Public pontos banco: 55
+   ok 1999 vice banco: 'Joe Public'
+   ok 1999 vice painel: 'Joe Public'
+   ok 1999 Point Fortin posição banco: 8
+   ok 1999 Point Fortin posição painel: 8
+TRI1-004	OK	4 conferências
+   ok 1908 Casuals 2º 11j 17: (2, 11, 17)
+   ok 1908 Local Forces 3º 10j 9, GC vazio, ajuste 0: (3, 10, 9, None, 0)
+   ok 1908 vice banco: 'Casuals'
+   ok 1908 vice painel: 'Casuals'
+TRI1-005	OK	9 conferências
+   ok 2023/24 1976 FC Phoenix posição banco: 6
+   ok 2023/24 1976 FC Phoenix posição painel: 6
+   ok 2023/24 1976 FC Phoenix pontos banco: 27
+   ok 2024/25 1976 FC Phoenix posição banco: 9
+   ok 2024/25 1976 FC Phoenix posição painel: 9
+   ok 2024/25 1976 FC Phoenix pontos banco: 18
+   ok 2025/26 1976 FC Phoenix posição banco: 9
+   ok 2025/26 1976 FC Phoenix posição painel: 9
+   ok 2025/26 1976 FC Phoenix pontos banco: 19
+TRI1-008	OK	4 conferências
+   ok 1982 campeão / ASL na obs: ('Defence Force', True)
+   ok 1982 vice: True
+   ok 1983 campeão / ASL na obs: ('Defence Force', True)
+   ok 1983 vice: True
+SUR1-001	OK	3 conferências
+   ok 1966 sem vice (banco e painel): (None, None)
+   ok 1966 Robinhood posição banco: 6
+   ok 1966 Robinhood posição painel: 6
+BRARJ1-001	OK	45 conferências
+   ok 1915 vice banco: 'Fluminense'
+   ok 1915 vice painel: 'Fluminense'
+   ok 1915 Fluminense 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1921 vice banco: 'América-RJ'
+   ok 1921 vice painel: 'América-RJ'
+   ok 1921 América-RJ 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1922 vice banco: 'Flamengo'
+   ok 1922 vice painel: 'Flamengo'
+   ok 1922 Flamengo 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1923 vice banco: 'Flamengo'
+   ok 1923 vice painel: 'Flamengo'
+   ok 1923 Flamengo 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1955 vice banco: 'América-RJ'
+   ok 1955 vice painel: 'América-RJ'
+   ok 1955 América-RJ 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1972 vice banco: 'Fluminense'
+   ok 1972 vice painel: 'Fluminense'
+   ok 1972 Fluminense 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1974 vice banco: 'Vasco'
+   ok 1974 vice painel: 'Vasco'
+   ok 1974 Vasco 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1975 vice banco: 'Botafogo'
+   ok 1975 vice painel: 'Botafogo'
+   ok 1975 Botafogo 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1983 vice banco: 'Flamengo'
+   ok 1983 vice painel: 'Flamengo'
+   ok 1983 Flamengo 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 1998 vice banco: 'Flamengo'
+   ok 1998 vice painel: 'Flamengo'
+   ok 1998 Flamengo 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 2013 vice banco: 'Flamengo'
+   ok 2013 vice painel: 'Flamengo'
+   ok 2013 Flamengo 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 2017 vice banco: 'Fluminense'
+   ok 2017 vice painel: 'Fluminense'
+   ok 2017 Fluminense 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 2018 vice banco: 'Vasco'
+   ok 2018 vice painel: 'Vasco'
+   ok 2018 Vasco 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 2020 vice banco: 'Fluminense'
+   ok 2020 vice painel: 'Fluminense'
+   ok 2020 Fluminense 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+   ok 2025 vice banco: 'Fluminense'
+   ok 2025 vice painel: 'Fluminense'
+   ok 2025 Fluminense 2º com 'vice' (banco) e 2º no painel: ([(2, 'vice')], 2)
+BRARJ1-003	OK	10 conferências
+   ok 1955 ordem 2º-3º banco: ['america rj', 'vasco']
+   ok 1955 ordem painel: ['america rj', 'vasco']
+   ok 1972 ordem 2º-3º banco: ['fluminense', 'vasco']
+   ok 1972 ordem painel: ['fluminense', 'vasco']
+   ok 1974 ordem 2º-3º banco: ['vasco', 'america rj']
+   ok 1974 ordem painel: ['vasco', 'america rj']
+   ok 1975 ordem 2º-3º banco: ['botafogo', 'vasco']
+   ok 1975 ordem painel: ['botafogo', 'vasco']
+   ok 1983 ordem 2º-3º banco: ['flamengo', 'bangu']
+   ok 1983 ordem painel: ['flamengo', 'bangu']
