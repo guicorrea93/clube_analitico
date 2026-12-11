@@ -242,10 +242,13 @@ def abrir(slug: str) -> sqlite3.Connection:
                  AND NOT EXISTS (SELECT 1 FROM f.partida x JOIN f.fase y ON y.fase_id = x.fase_id
                                  WHERE x.edicao_id = e.edicao_id AND x.rodada IS NULL AND y.nome NOT LIKE 'Desempate%') AS moderna
           FROM f.edicao e WHERE e.competicao_id = {cid}
-            -- edição vazia (ano sem campeonato, ou sem tabela e sem jogos na fonte) fica fora do painel
+            -- edição vazia (ano sem campeonato, ou sem tabela e sem jogos na fonte) fica fora do painel; a que começou e
+            -- não terminou (anulada, abandonada, cancelada) entra, com o motivo da observação (MLI1-001, BRASC1-008, JAM1-010, EGY1-006)
             AND (EXISTS (SELECT 1 FROM f.classificacao_final x WHERE x.edicao_id = e.edicao_id)
                  OR EXISTS (SELECT 1 FROM f.partida x WHERE x.edicao_id = e.edicao_id)
-                 OR EXISTS (SELECT 1 FROM f.tabela_publicada x WHERE x.edicao_id = e.edicao_id));
+                 OR EXISTS (SELECT 1 FROM f.tabela_publicada x WHERE x.edicao_id = e.edicao_id)
+                 OR (coalesce(e.observacao, '') <> '' AND e.observacao NOT LIKE 'sem campeonato%'
+                     AND e.observacao NOT LIKE '%não disputada%'));
         CREATE TABLE dim_fase_nacional_historica AS
           SELECT x.fase_id AS fase_nacional_id, x.edicao_id AS edicao_nacional_id, x.ordem AS fase_ordem, x.nome AS fase_nome,
                  x.tipo AS fase_tipo, x.num_grupos, x.formato_serie
@@ -759,7 +762,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         xj = sorted(x for x in jogos[i] if x[1] in extra[i])   # desempates: só na aba Jogos
         jogos[i] = [x for x in jogos[i] if x[1] not in extra[i]]
         fora = sorted({x for _, _, m, vv, *_ in jogos[i] for x in (m, vv)} - ci.keys())
-        if fora:   # jogou e não está na classificação final do pacote: entra no fim, sem posição nem números
+        if fora:   # jogou e não está na classificação final do pacote: vai no fim, sem posição; a tela lista embaixo (D-38)
             print(f"  aviso: {chave}: clubes com jogos e fora da classificação final: {', '.join(fora)}")
             for c in fora:
                 ci[c] = len(tab)
@@ -1178,6 +1181,7 @@ main{max-width:1240px;margin:0 auto;padding:26px 24px 70px}
 .legenda i.contorno{background:transparent;box-shadow:inset 0 0 0 2px var(--muted)}
 .nota-rodape{margin:16px 0 0;font-size:12.5px;color:var(--muted)}
 .painel + .painel{margin-top:22px}
+.painel.vazia{display:none}   /* edição anulada, sem jogos nem tabela: sem destaques e sem disputa (a sub-aba usa o hidden) */
 /* corrida dos títulos */
 .corrida-ctl{display:flex;align-items:center;gap:12px;margin:0 0 8px}
 .titulo-bloco + .corrida-ctl,.titulo-bloco + #grafico{margin-top:14px}
@@ -1494,6 +1498,7 @@ const COMP = (() => { const q = new URLSearchParams(location.search).get('c'); l
   try { s = localStorage.getItem('v2-comp'); } catch (e) {}
   const tem = x => COMPS.some(c => c.s === x);
   return tem(q) ? q : tem(s) ? s : COMPS[0].s; })();
+const UF_ROT = COMPS.find(c => c.s === COMP).pais === 'BRA' ? 'estado' : 'região';
 try { localStorage.setItem('v2-comp', COMP); } catch (e) {}
 document.write('<script src="dados/' + COMP + '.js?v=' + VERSAO + '"><\\/script>');
 """
@@ -2080,8 +2085,9 @@ function corridaPosicoes(id, medalhas) {
       cartao('Vices sem nenhum título', '<div class="cu-um"><b>' + x.vices_sem.length + '</b><span>clubes chegaram<br>perto e pararam</span></div>',
         '<div class="cu-escudos">' + x.vices_sem.map(([c]) => escudo(c, true)).join('') + '</div>' + x.vices_sem.map(([c, q]) => esc(c) + (q > 1 ? ' (' + q + ')' : '')).join(', ')),
     ]) + '<div class="cu-grade">' +
-      (x.uf.length ? bloco('Títulos por estado', linhas(x.uf, (c, k) => '<b>' + esc(c) + '</b>: ' + pl(k, 'título', 'títulos')) +
-        (x.uf_epoca || []).map(([c, o]) => '<p class="cp-nota">' + B(c) + ' mudou de cidade; conta no estado de hoje. Cidade de cada época: ' + esc(o) + '</p>').join('')) : '') +
+      // fora do Brasil a divisão é província, departamento, ilha...: "região" (D-39, PN4-015)
+      (x.uf.length ? bloco('Títulos por ' + UF_ROT, linhas(x.uf, (c, k) => '<b>' + esc(c) + '</b>: ' + pl(k, 'título', 'títulos')) +
+        (x.uf_epoca || []).map(([c, o]) => '<p class="cp-nota">' + B(c) + ' mudou de cidade; conta n' + (UF_ROT === 'região' ? 'a região' : 'o estado') + ' de hoje. Cidade de cada época: ' + esc(o) + '</p>').join('')) : '') +
       bloco('Campeões diferentes por década', linhas(x.decadas.map(([d, n, cs]) => [d + 's', n, cs]), c => '<b>' + esc(c) + '</b>')) + '</div>';
   }
   function parteEdicoes() {
@@ -2150,7 +2156,7 @@ function corridaPosicoes(id, medalhas) {
     document.getElementById('cp-ant').disabled = i === 0; document.getElementById('cp-prox').disabled = i === EDS.length - 1;
     document.getElementById('cp-titulo').textContent = anoT(e) + ' · ' + e.nome;
     document.getElementById('cp-cartoes').innerHTML = [
-      kpi(t.length, 'Clubes', t.length > tp.length ? (t.length - tp.length) + ' sem posição na fonte' : 'na classificação final'),
+      kpi(t.length, 'Clubes', t.length > tp.length ? tp.length + ' na classificação; ' + (t.length - tp.length) + ' fora dela' : 'na classificação final'),
       kpi(e.est, 'Estreantes', e.est === 1 ? 'clube pela 1ª vez' : 'clubes pela 1ª vez'),
       e.j ? kpi(fmtN(e.j), 'Jogos', e.inc ? 'registrados (a fonte não tem todos)' : 'partidas disputadas') : kpi('—', 'Jogos', 'só a tabela final desta edição'),
       kpi(e.j ? fmtN(e.g) : '—', 'Gols', e.inc ? 'nos jogos registrados' : 'marcados na edição'),
@@ -2183,14 +2189,17 @@ function corridaPosicoes(id, medalhas) {
     } else podio = co ? '<div class="podio dividido' + (cos.length > 1 ? ' varios' : '') + '">' + cl(resto[1], 2) + cl(resto[0], 1) + cos.map(r => cl(r, 1)).join('') + cl(resto[2], 3) + '</div>'
       : '<div class="podio">' + cl(tp[1], 2) + cl(tp[0], 1) + cl(tp[2], 3) + '</div>';
     document.getElementById('cp-podio').innerHTML = podio;
-    // classificação final
-    const linhas = (todos ? t : t.slice(0, TOP)).map(r => { const [c, pos] = r, [J, V, E, D, GP, GC] = r[10] ? Array(6).fill('—') : r.slice(2, 8), sg = r[10] ? NaN : GP - GC;
+    // classificação final: só quem tem posição; quem jogou e ficou fora vai para a lista embaixo (D-38, PN4-018)
+    const foraCl = t.filter(r => r[1] == null);
+    const linhas = (todos ? tp : tp.slice(0, TOP)).map(r => { const [c, pos] = r, [J, V, E, D, GP, GC] = r[10] ? Array(6).fill('—') : r.slice(2, 8), sg = r[10] ? NaN : GP - GC;
       return '<tr class="' + (porMed ? (med.has(c) ? 'p' + med.get(c) : '') : pos != null && pos <= 3 ? 'p' + pos : '') + '"><td class="pos">' + (pos == null ? '—' : pos + 'º') + '</td><td class="clube"><a class="cl-link" href="#clube/resumo/' + slugClube(c) + '">' + escudo(c) + esc(nE(c)) + '</a></td>' +
         (semPts(e) ? '' : '<td class="pts">' + pts(r) + (e.pun && e.pun[c] ? ' <small class="pun" title="ajuste nos pontos: punição, bônus ou regra do regulamento (pontos divididos ao meio, por exemplo)">(' + sinal(e.pun[c]) + ')</small>' : '') + '</td>') + '<td>' + J + '</td><td>' + V + '</td><td>' + E + '</td><td>' + D + '</td><td class="gpgc">' + GP + '</td><td class="gpgc">' + GC + '</td>' +
         '<td class="' + (sg < 0 ? 'neg' : '') + '">' + (isNaN(sg) ? '—' : sinal(sg)) + '</td></tr>'; }).join('');
     document.getElementById('cp-tabela').innerHTML = '<div class="cp-rolar"><table class="cp-tab"><thead><tr><th></th><th>Clube</th>' + (semPts(e) ? '' : '<th title="vitória = ' + e.pv + ' pontos">Pts</th>') +
       '<th>J</th><th>V</th><th>E</th><th>D</th><th class="gpgc">GP</th><th class="gpgc">GC</th><th>SG</th></tr></thead><tbody>' + linhas + '</tbody></table></div>' +
-      (t.length > TOP ? '<button class="pt-mais" type="button">' + (todos ? 'Ver só os ' + TOP + ' primeiros' : 'Ver todos os ' + t.length + ' clubes') + '</button>' : '');
+      (tp.length > TOP ? '<button class="pt-mais" type="button">' + (todos ? 'Ver só os ' + TOP + ' primeiros' : 'Ver todos os ' + tp.length + ' clubes') + '</button>' : '') +
+      (foraCl.length ? '<p class="cp-nota"><b>Classificação parcial.</b> Jogaram nesta edição, fora da classificação final: ' +
+        foraCl.map(r => '<a class="cl-link" href="#clube/resumo/' + slugClube(r[0]) + '">' + esc(nE(r[0])) + '</a>').join(', ') + '.</p>' : '');
     resumo(e); participantes(e); jogos(e); duelo(e); corrida(e); artilharia(e);
   }
   // ---- Resumo: destaques e como foi a disputa
@@ -2288,6 +2297,8 @@ function corridaPosicoes(id, medalhas) {
     if (art) cards.push(cartao('Artilheiro', um(art[1], art[2], 'gols'), '<b>' + esc(art[0]) + '</b> · ' + esc(nE(art[1]))));
     if (!e.mata && lant) cards.push(cartao('Lanterna', um(lant[0], lant[1] + 'º', 'e último lugar'), '<b>' + esc(nE(lant[0])) + '</b> · ' + lant[3] + ' V · ' + lant[4] + ' E · ' + lant[5] + ' D'));
     document.getElementById('cp-destaques').innerHTML = '<div class="cu-cartoes">' + cards.join('') + '</div>';
+    document.getElementById('cp-destaques').closest('section').classList.toggle('vazia', !cards.length);
+    document.getElementById('cp-disputa').closest('section').classList.toggle('vazia', !e.disputa.length);
     document.getElementById('cp-disputa').innerHTML = '<ol class="cp-fases">' + e.disputa.map(([n, tp, sr, ng, nj, nc]) =>
       '<li><b>' + esc(n) + '</b><span>' + [TIPO[tp] || '', SERIE[sr] || '', ng > 1 ? ng + ' grupos' : '', nc + ' clubes', nj + (nj === 1 ? ' jogo' : ' jogos')].filter(Boolean).join(' · ') + '</span></li>').join('') + '</ol>';
   }
@@ -2422,6 +2433,7 @@ function corridaPosicoes(id, medalhas) {
     return e.jogos.filter(x => x[1] === k || x[2] === k).map(([g, mi, vi, gm, gv, , pen]) => { const pp = pen ? pen.split('-') : null;
       return mi === k ? [i, g, e.tab[vi][0], gm, gv, true, pp && pp.join(' × ')] : [i, g, e.tab[mi][0], gv, gm, false, pp && pp.slice().reverse().join(' × ')]; }); });
   // campanhas: [edição, posição, J, V, E, D, GP, GC, ajuste, parcial (só J e pontos, ou só a posição), pontos publicados]
+  const nCl = e => e.tab.filter(r => r[1] != null).length;   // clubes na classificação final (sem os de fora, D-38)
   const campanhas = c => PART[c].map(([i, pos]) => { const r = EDS[i].tab.find(x => x[0] === c); return [i, pos, r[2], r[3], r[4], r[5], r[6], r[7], r[8] || 0, r[10] ? 1 : 0, r[9]]; });
   const MED = { ouro: 'campeão', prata: 'vice', bronze: '3º lugar' };
 
@@ -2455,7 +2467,7 @@ function corridaPosicoes(id, medalhas) {
     svg += '<path class="cl-traj" d="' + d + '" stroke="' + corDe(c) + '"/>';
     for (const [i, q, J, V, E, D] of cs) { const m = medalha(i, c);
       svg += '<circle class="cl-ponto ' + (m || '') + '" cx="' + X(i) + '" cy="' + Y(q) + '" r="' + (m ? 6 : 4) + '" style="--c:' + corDe(c) + '" data-dica="' +
-        esc('<b>' + nomeEd(i) + '</b><br>' + q + 'º de ' + EDS[i].tab.length + (m ? ' · ' + MED[m] : '') + '<br>' + V + ' V · ' + E + ' E · ' + D + ' D') + '"/>'; }
+        esc('<b>' + nomeEd(i) + '</b><br>' + q + 'º de ' + nCl(EDS[i]) + (m ? ' · ' + MED[m] : '') + '<br>' + V + ' V · ' + E + ' E · ' + D + ' D') + '"/>'; }
     const traj = document.getElementById('cl-traj');
     traj.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="cl-traj-svg" role="img" aria-label="Posição final em cada edição">' + svg + '</svg>';
     traj.scrollLeft = traj.scrollWidth;   // no celular rola de lado: começa nas edições mais novas
@@ -2478,8 +2490,8 @@ function corridaPosicoes(id, medalhas) {
     const placar = j => '<div class="cu-jogo">' + escP(j[5] ? c : j[2]) + '<b>' + (j[5] ? j[3] + ' × ' + j[4] : j[4] + ' × ' + j[3]) + '</b>' + escP(j[5] ? j[2] : c) + '</div>';
     const art = (ARTC[c] || [])[0], primeira = cs[0], ultima = cs[cs.length - 1];
     const cards = [
-      cartao('Estreia', um(c, anoT(EDS[primeira[0]]), nomeEd(primeira[0]).split(' · ')[1] || CONF.curto), primeira[1] + 'º colocado de ' + EDS[primeira[0]].tab.length),
-      cartao('Última participação', um(c, anoT(EDS[ultima[0]]), EDP[ultima[0]].comp || CONF.curto), ultima[1] + 'º colocado de ' + EDS[ultima[0]].tab.length),
+      cartao('Estreia', um(c, anoT(EDS[primeira[0]]), nomeEd(primeira[0]).split(' · ')[1] || CONF.curto), primeira[1] + 'º colocado de ' + nCl(EDS[primeira[0]])),
+      cartao('Última participação', um(c, anoT(EDS[ultima[0]]), EDP[ultima[0]].comp || CONF.curto), ultima[1] + 'º colocado de ' + nCl(EDS[ultima[0]])),
       cartao('Mais temporadas seguidas', um(c, seq[0], 'temporadas sem faltar'), 'de ' + anosC[seq[1]] + ' a ' + anosC[seq[2]]),
       bom && cartao('Melhor campanha', um(c, pct(ap(bom)), 'de aproveitamento'), nomeEd(bom[0]) + ' · ' + bom[1] + 'º · ' + bom[3] + ' V · ' + bom[4] + ' E · ' + bom[5] + ' D'),
       ruim && cartao('Pior campanha', um(c, pct(ap(ruim)), 'de aproveitamento'), nomeEd(ruim[0]) + ' · ' + ruim[1] + 'º · ' + ruim[3] + ' V · ' + ruim[4] + ' E · ' + ruim[5] + ' D'),

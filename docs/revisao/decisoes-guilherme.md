@@ -134,7 +134,14 @@ Respondidas depois, no mesmo dia ("segue as recomendações"):
   a tabela final; 1955/56 e 1956/57 (sem fonte) também. Pedido junto: procurar a cópia dessas páginas da RSSSF no
   archive.org; se existir, importar pela própria RSSSF.
 
-Continuam esperando resposta: D-38 e D-39 (agente 1).
+Continuavam esperando resposta: D-38 e D-39 (agente 1); respondidas em 11/12 (abaixo).
+
+## Respostas do Guilherme (11/12/2026)
+
+Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as decisões estão respondidas):
+- **D-38:** 2. Clubes que jogaram e estão fora da classificação final saem da tabela e vão para uma lista embaixo
+  ("Jogaram nesta edição, fora da classificação final"), com a nota "Classificação parcial" (PN4-018).
+- **D-39:** 2. "Títulos por região" fora do Brasil (PN4-015).
 
 ## ERRADO NO AR (03/12/2026)
 
@@ -397,8 +404,8 @@ D-55 a (Bolívia 1968) e D-66 d (Lae FC, decidido em 24/11).
 | D-35 | Todas | Nome único sem acento e caixa? | A: comparar sem acento (**respondida 04/12: A**) |
 | D-36 | Painel | Mostrar W.O. e jogos não disputados? | mostrar; totais sem W.O. (**respondida 04/12: 3 com a**) |
 | D-37 | Painel | Campeão oficial fora da tabela | pódio só com o oficial e nota (**respondida 04/12: 1**) |
-| D-38 | Painel | Clubes que jogaram e estão fora da tabela | lista embaixo, "parcial" |
-| D-39 | Painel | "Títulos por estado" fora do Brasil | "por região" |
+| D-38 | Painel | Clubes que jogaram e estão fora da tabela | lista embaixo, "parcial" (**respondida 11/12: 2**) |
+| D-39 | Painel | "Títulos por estado" fora do Brasil | "por região" (**respondida 11/12: 2**) |
 | D-40 | Holandês | Títulos de 1892/93 e 1896/97 | B: HFC e RAP (**respondida 04/12: B**) |
 | D-41 | Trinidad e Tobago | 1982-1983: ASL Sports ou Defence Force? | B: Defence Force (**respondida 09/12: B**) |
 | D-42 | Haiti | 1996: Aigle Noir ou Racing Gonaïves? | A: Aigle Noir, com nota (**respondida 09/12: A**) |

@@ -594,3 +594,35 @@ Combinado com o Guilherme em 10/12: as 7 coletas terminaram o plano de 03/12 e a
 - Painel: 100 competições, 7.428 clubes. `futebol/testar_telas.py` (13 competições a fundo + 2 telas de cada outra):
   423 telas, 0 com erro. Varreduras: `varredura.py` 144 linhas (eram 202), `datas_repetidas.py` 197.
 - Agora a revisão pode conferir o banco e o site (os 140 ids do agente 1 e as notas "banco/site: falta recarga").
+
+## Agente 1 (11/12/2026): edições que começaram e não terminaram (MLI1-001, BRASC1-008, JAM1-010, EGY1-006)
+
+Sem commit e sem publicar: sobe com a próxima recarga (combinado com o Guilherme em 11/12, enquanto a revisão confere o
+site de 10/12).
+- `gerar_dashboard_v2.py`: a edição sem jogos e sem tabela entra no painel quando tem observação, menos a que não foi
+  disputada ("sem campeonato...", "...não disputada"). Entram 20 das 29 edições vazias do banco: `bra-sc-1` 1933,
+  `mli-1` 1990/91, `egy-1` 1954/55, 1971/72 e 1973/74, `mar-1` 1942/43, `jam-1` 1978/79, `cuw-1` 1923/24, 1939 e 1946,
+  `sur-1` 1941/42 e 1955, `tri-1` 1971, `ksa-1` 1966/67 e 1969/70, `uae-1` 1990/91 e `col-copa` 1956-57. Ficam de fora os
+  anos sem campeonato (`ger-1` 1914/15 a 1918/19 e 1944/45 a 1946/47, `ned-1` 1944/45, `ksa-1` 1967/68) e `ned-1`
+  1888/89 e 1889/90 (sem observação).
+- Na edição, o Pódio diz "Sem campeão: <observação>"; os blocos Destaques e Como foi a disputa somem quando ficam vazios
+  (classe `vazia`, porque o `hidden` é da sub-aba).
+- Contagens: Mali 57 edições (era 55 no site; o banco tem 57 com a 1993/94 da D-45 B), Jamaica 52, Egito 73, Marrocos
+  110, Curaçao 96, Suriname 89, Trinidad 113.
+- **Teste:** `futebol/testar_telas.py` nas edições novas + 2 telas de cada competição: 274 e 229 telas, 0 com erro; fotos
+  do Mali (edição 1990/91, edição 2025/26, Corrida dos títulos) certas. O banco não mudou (as varreduras não mudam).
+- Nada publicado: sobe com a próxima recarga.
+
+## Agente 1 (11/12/2026): D-38 e D-39 (PN4-018, PN4-015)
+
+O Guilherme aceitou as duas recomendações em 11/12 (registrado em `decisoes-guilherme.md`). Corrigidos (só no painel
+local; sobem com a próxima recarga):
+- **PN4-018 (D-38: 2):** na Classificação, quem jogou e está fora da classificação final sai da tabela e aparece embaixo:
+  "Classificação parcial. Jogaram nesta edição, fora da classificação final: A, B." (com link para o clube). O cartão
+  Clubes diz "N na classificação; M fora dela". No Por clube, "Xº de N" conta só os da classificação. Lanterna e
+  destaques do Resumo já não pegavam esses clubes (PN4-005, 04/12). Os 66 casos do gerador seguem no log (erros de
+  pacote continuam com a coleta). Exemplos: `bra-sp-1` 1951 (XV de Jaú), `mex-1` 1921/22 Liga Nacional (Tigres (1918)).
+- **PN4-015 (D-39: 2):** fora do Brasil, "Títulos por região" (Brasil segue "Títulos por estado"); a nota da cidade de
+  cada época diz "conta na região de hoje".
+- **Teste:** `futebol/testar_telas.py` em 16 competições e edições (446 telas, 0 com erro); varredura 144 linhas e
+  datas_repetidas 197 (iguais: o banco não mudou).
