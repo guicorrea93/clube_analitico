@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 15/12/2026 (qat-1 pronto; Al-Oruba ≠ Qatar SC, decisão do Guilherme; próximo: o \b dos leitores do Irã e dos Emirados).
+Última atualização: 15/12/2026 (qat-1 pronto; Al-Oruba ≠ Qatar SC, decisão do Guilherme; leitores do Irã e dos Emirados com o \b consertado; próximo: tha-1, escopo antes).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -359,8 +359,8 @@ vêm trocadas (rodar de novo o ano).
 
 **Python no Windows:** editar arquivo por heredoc com `python - <<'EOF'` estraga `\b` e às vezes `\n`. Para regex, use o
 Edit e confira com `grep -c $'\x08'`. Em 15/12 o `grep` achou um `\x08` no lugar de `\b` (`group [ab]\b`, regra do
-bloco) nos `ler_rsssf.py` do Irã e dos Emirados, de antes: corrigido só no Catar (lá não mudou nada); no Irã e nos
-Emirados a correção muda a leitura dos blocos e pede reimportar e comparar (espera o Guilherme).
+bloco) nos `ler_rsssf.py` do Irã, dos Emirados e do Catar, de antes: corrigido nos três em 15/12; reimportados, os
+pacotes não mudaram.
 
 ## 7. Decisões do Guilherme já tomadas
 

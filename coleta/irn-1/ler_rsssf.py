@@ -233,7 +233,7 @@ def pagina(fim: int) -> dict:
                 data = None   # seção nova sem data não herda a da anterior (KSA1-002)
             if re.match(r"(?i)^(region [a-d]|final (group )?stage|group stage|qualifying stage|regional stage)", s):
                 etapa = s
-            if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|group \d|group [ab])", s):
+            if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|group \d|group [ab]\b)", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga:   # nota antes da liga ("... Saudi First Division") não conta
                 fora = True
