@@ -7,7 +7,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1902,1,BTC,8,7,1,0,31,4,15,0,campeao,Wikipédia (ordem oficial),
 1902,2,Ferencváros,8,4,1,3,14,13,9,0,,Wikipédia (ordem oficial),
 1902,3,33 FC,8,3,3,2,11,12,9,0,,Wikipédia (ordem oficial),
-1902,4,Budapesti SC,8,2,0,6,4,33,4,0,rebaixado,Wikipédia (ordem oficial),
+1902,4,Budapesti SC,8,2,0,6,4,33,4,0,,Wikipédia (ordem oficial),"não caiu: não está em 1903, quando a 1ª divisão passou de 5 para 8 clubes; as fontes (Wikipédia, RSSSF, magyarfutball) não dizem por quê (o clube acabou em 1905, pela en.wikipedia)"
 1902,5,MÚE,8,1,1,6,7,5,3,0,,Wikipédia (ordem oficial),
 1903,1,Ferencváros,14,10,1,3,51,11,21,0,campeao,Wikipédia (ordem oficial),
 1903,2,BTC,14,8,3,3,34,9,19,0,,Wikipédia (ordem oficial),
@@ -19,7 +19,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1903,8,Törekvés,14,1,0,13,6,68,2,0,rebaixado,Wikipédia (ordem oficial),
 1904,1,MTK,16,11,3,2,28,13,25,0,campeao,Wikipédia (ordem oficial),
 1904,2,Ferencváros,16,11,2,3,48,16,24,0,,Wikipédia (ordem oficial),
-1904,3,BTC,16,9,4,3,28,13,22,0,rebaixado,Wikipédia (ordem oficial),
+1904,3,BTC,16,9,4,3,28,13,22,0,,Wikipédia (ordem oficial),"não caiu: não se inscreveu para 1905, alegando os compromissos internacionais (magyarfutball, 1905)"
 1904,4,MÚE,16,6,4,6,21,30,16,0,,Wikipédia (ordem oficial),
 1904,5,Postás,16,6,2,8,17,17,14,0,,Wikipédia (ordem oficial),
 1904,6,Magyar AC,16,6,2,8,25,27,14,0,,Wikipédia (ordem oficial),
@@ -27,7 +27,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1904,8,33 FC,16,4,4,8,20,31,12,0,,Wikipédia (ordem oficial),
 1904,9,Terézvárosi TC,16,0,4,12,16,55,4,0,,Wikipédia (ordem oficial),
 1905,1,Ferencváros,16,11,4,1,54,12,26,0,campeao,Wikipédia (ordem oficial),
-1905,2,Postás,15,11,4,0,33,9,26,0,rebaixado,Wikipédia (ordem oficial),
+1905,2,Postás,15,11,4,0,33,9,26,0,,Wikipédia (ordem oficial),"não caiu: deixou a federação e o campeonato depois que o título de 1905 lhe foi tirado na mesa (magyarfutball, 1906/07)"
 1905,3,MTK,16,10,3,3,55,11,23,0,,Wikipédia (ordem oficial),
 1905,4,Újpest,16,8,2,6,35,22,18,0,,Wikipédia (ordem oficial),
 1905,5,Magyar AC,16,8,1,7,40,19,17,0,,Wikipédia (ordem oficial),
@@ -52,16 +52,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1907/08,7,Terézvárosi TC,16,4,2,10,26,48,10,0,,Wikipédia (ordem oficial),
 1907/08,8,BAK,16,4,2,10,24,51,10,0,,Wikipédia (ordem oficial),
 1907/08,9,Typographia,16,1,0,15,11,82,2,0,,Wikipédia (ordem oficial),
-1908/09,1,Ferencváros,17,15,0,2,80,21,30,0,campeao,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,2,Magyar AC,16,8,6,2,33,25,22,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,3,BTC,16,9,3,4,27,16,21,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,4,MTK,16,9,2,5,43,19,20,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,5,Terézvárosi TC,16,8,2,6,36,36,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,6,BAK,16,6,2,8,24,28,14,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,7,Törekvés,16,4,3,9,30,49,11,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,8,Újpest,16,3,2,11,19,41,8,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,9,Typographia,16,0,2,14,13,59,2,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1908/09,10,VSS Košice,1,0,0,1,0,11,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
+1908/09,1,Ferencváros,16,14,0,2,69,21,28,0,campeao,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,2,Magyar AC,16,8,6,2,33,25,22,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,3,BTC,16,9,3,4,27,16,21,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,4,MTK,16,9,2,5,43,19,20,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,5,Terézvárosi TC,16,8,2,6,36,36,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,6,BAK,16,6,2,8,24,28,14,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,7,Törekvés,16,4,3,9,30,49,11,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,8,Újpest,16,3,2,11,19,41,8,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1908/09,9,Typographia,16,0,2,14,13,59,2,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
 1909/10,1,Ferencváros,16,13,1,2,52,17,27,0,campeao,Wikipédia (ordem oficial),
 1909/10,2,MTK,16,11,3,2,42,24,25,0,,Wikipédia (ordem oficial),
 1909/10,3,Nemzeti SC,16,9,0,7,33,30,18,0,,Wikipédia (ordem oficial),
@@ -79,8 +78,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1910/11,6,Magyar AC,18,8,1,9,32,35,17,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 8-1-9 e 32-34 gols"
 1910/11,7,Terézvárosi TC,18,5,3,10,18,48,13,0,,Wikipédia (ordem oficial),
 1910/11,8,Nemzeti SC,18,4,4,10,26,40,12,0,,Wikipédia (ordem oficial),
-1910/11,9,33 FC,18,4,5,9,18,37,11,-2,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 2-4-12 e 23-51 gols; 2 pontos a menos"
-1910/11,10,Újpest,18,2,4,12,23,51,8,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 18 jogos, 4-5-9 e 18-37 gols"
+1910/11,9,33 FC,18,4,5,9,18,37,11,-2,,Wikipédia (ordem oficial),2 pontos a menos
+1910/11,10,Újpest,18,2,4,12,23,51,8,0,rebaixado,Wikipédia (ordem oficial),
 1911/12,1,Ferencváros,18,14,2,2,74,17,30,0,campeao,Wikipédia (ordem oficial),
 1911/12,2,MTK,18,9,4,5,38,22,22,0,,Wikipédia (ordem oficial),
 1911/12,3,BAK,18,8,4,6,36,36,20,0,,Wikipédia (ordem oficial),
@@ -117,8 +116,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1916/17,4,Ferencváros,22,11,4,7,29,23,26,0,,Wikipédia (ordem oficial),
 1916/17,5,III. Kerületi TVE,22,9,4,9,32,30,22,0,,Wikipédia (ordem oficial),
 1916/17,6,Vasas,22,6,9,7,29,30,21,0,,Wikipédia (ordem oficial),
-1916/17,7,BAK,22,8,2,12,31,52,18,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 22 jogos, 7-4-11 e 47-53 gols"
-1916/17,8,Magyar AC,22,7,4,11,47,53,18,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 22 jogos, 8-2-12 e 31-52 gols"
+1916/17,7,BAK,22,8,2,12,31,52,18,0,,Wikipédia (ordem oficial),
+1916/17,8,Magyar AC,22,7,4,11,47,53,18,0,,Wikipédia (ordem oficial),
 1916/17,9,BTC,22,6,4,12,25,52,16,0,,Wikipédia (ordem oficial),
 1916/17,10,33 FC,22,6,3,13,25,51,15,0,,Wikipédia (ordem oficial),
 1916/17,11,Honvéd,22,5,4,13,22,57,14,0,,Wikipédia (ordem oficial),
@@ -167,7 +166,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1920/21,3,Ferencváros,24,14,2,8,48,23,30,0,,Wikipédia (ordem oficial),
 1920/21,4,III. Kerületi TVE,24,8,8,8,25,34,24,0,,Wikipédia (ordem oficial),
 1920/21,5,Törekvés,24,8,7,9,23,36,23,0,,Wikipédia (ordem oficial),
-1920/21,6,Zuglói AC,24,8,6,10,22,33,22,0,rebaixado,Wikipédia (ordem oficial),
+1920/21,6,VII. Kerületi SC,24,8,6,10,22,33,22,0,,Wikipédia (ordem oficial),
 1920/21,7,Honvéd,24,5,11,8,24,28,21,0,,Wikipédia (ordem oficial),
 1920/21,8,BTC,24,7,7,10,22,35,21,0,,Wikipédia (ordem oficial),
 1920/21,9,Terézvárosi TC,24,6,8,10,21,37,20,0,,Wikipédia (ordem oficial),
@@ -187,68 +186,54 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1921/22,10,Honvéd,22,2,10,10,15,36,14,0,,Wikipédia (ordem oficial),
 1921/22,11,Terézvárosi TC,22,3,7,12,19,37,13,0,rebaixado,Wikipédia (ordem oficial),
 1921/22,12,VII. Kerületi SC,22,2,9,11,9,42,13,0,rebaixado,Wikipédia (ordem oficial),
-1922/23,1,MTK,23,18,3,2,63,15,39,0,campeao,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,2,Újpest,22,16,2,4,49,11,34,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,3,Ferencváros,22,12,8,2,34,17,32,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,4,Vasas,22,10,8,4,37,31,28,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,5,Törekvés,22,9,6,7,41,33,24,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,6,VAC,22,7,7,8,24,28,21,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,7,III. Kerületi TVE,22,8,5,9,25,38,21,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,8,Zuglói AC,22,7,5,10,20,32,19,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,9,BTC,22,6,5,11,21,36,17,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,10,Honvéd,22,3,9,10,15,28,15,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,11,Magyar AC,22,3,2,17,10,37,8,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,12,MAFC,22,2,4,16,10,41,8,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1922/23,13,Szombathelyi AK,1,0,0,1,0,2,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1923/24,1,MTK,24,20,3,1,54,12,43,0,campeao,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,2,Ferencváros,22,11,8,3,36,15,30,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,3,Újpest,22,12,4,6,39,15,28,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,4,BTC,22,10,5,7,23,21,25,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,5,VAC,22,7,5,10,18,31,19,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,6,Zuglói AC,22,7,5,10,16,28,19,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,7,Törekvés,22,6,6,10,28,29,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,8,III. Kerületi TVE,22,4,10,8,21,23,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,9,Vasas,22,7,4,11,28,36,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,10,Honvéd,22,5,8,9,18,33,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,11,33 FC,22,5,7,10,14,27,17,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,12,Újpesti Törekvés,22,5,4,13,26,48,14,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1923/24,13,Szombathelyi AK,2,0,1,1,1,4,1,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1924/25,1,MTK,26,21,3,2,76,18,45,0,campeao,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,2,Ferencváros,27,13,10,4,43,31,36,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,3,Vasas,22,10,7,5,38,25,27,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,4,III. Kerületi TVE,22,7,9,6,24,25,23,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,5,Újpest,22,7,8,7,29,18,22,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,6,Nemzeti SC,22,8,6,8,29,32,22,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,7,VAC,22,7,8,7,19,23,22,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,8,Honvéd,22,6,7,9,20,28,19,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,9,BEAC,22,7,4,11,21,45,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,10,Törekvés,22,4,8,10,30,34,16,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,11,Zuglói AC,22,4,7,11,23,42,15,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,12,BTC,22,3,6,13,13,36,12,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1924/25,13,Diósgyőr,2,0,1,1,3,4,1,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1924/25,14,Debrecen,2,1,0,1,3,3,2,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1924/25,15,Soroksár,1,0,0,1,1,2,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1924/25,16,Pécsi BTC,1,0,0,1,0,5,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1924/25,17,Szombathelyi AK,2,1,0,1,4,1,2,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1924/25,18,Szegedi AK,1,0,0,1,0,4,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1925/26,1,Ferencváros,24,16,5,3,65,24,37,0,campeao,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,2,MTK,22,12,7,3,52,18,31,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,3,Vasas,22,11,7,4,58,47,29,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,4,Újpest,22,11,5,6,48,29,27,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,5,Nemzeti SC,22,6,12,4,27,27,24,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,6,Honvéd,22,8,5,9,47,51,21,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,7,III. Kerületi TVE,22,9,3,10,46,56,21,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,8,33 FC,22,5,8,9,25,33,18,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,9,BEAC,22,5,7,10,31,39,17,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,10,VAC,22,3,11,8,24,45,17,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,11,Erzsébeti TC,22,4,7,11,23,44,15,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,12,Törekvés,22,3,5,14,31,57,11,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),
-1925/26,13,Szegedi AK,2,1,0,1,2,4,2,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1925/26,14,Szombathelyi AK,1,0,0,1,1,2,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1925/26,15,Nagykanizsai TE,2,1,0,1,7,9,2,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1925/26,16,Debrecen,1,0,0,1,3,5,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1925/26,17,Miskolci VSC,3,2,0,1,12,8,4,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
-1925/26,18,Szolnoki MÁV,1,0,0,1,2,6,0,0,,Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional),campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)
+1922/23,1,MTK,22,17,3,2,61,15,37,0,campeao,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,2,Újpest,22,16,2,4,49,11,34,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,3,Ferencváros,22,12,8,2,34,17,32,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,4,Vasas,22,10,8,4,37,31,28,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,5,Törekvés,22,9,6,7,41,33,24,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,6,VAC,22,7,7,8,24,28,21,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,7,III. Kerületi TVE,22,8,5,9,25,38,21,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,8,Zuglói AC,22,7,5,10,20,32,19,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,9,BTC,22,6,5,11,21,36,17,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,10,Honvéd,22,3,9,10,15,28,15,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,11,Magyar AC,22,3,2,17,10,37,8,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
+1922/23,12,MAFC,22,2,4,16,10,41,8,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,1,MTK,22,19,2,1,50,11,40,0,campeao,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,2,Ferencváros,22,11,8,3,36,15,30,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,3,Újpest,22,12,4,6,39,15,28,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,4,BTC,22,10,5,7,23,21,25,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,5,VAC,22,7,5,10,18,31,19,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,6,Zuglói AC,22,7,5,10,16,28,19,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,7,Törekvés,22,6,6,10,28,29,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,8,III. Kerületi TVE,22,4,10,8,21,23,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,9,Vasas,22,7,4,11,28,36,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,10,Honvéd,22,5,8,9,18,33,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,11,33 FC,22,5,7,10,14,27,17,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
+1923/24,12,Újpesti Törekvés,22,5,4,13,26,48,14,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,1,MTK,22,18,2,2,65,16,38,0,campeao,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,2,Ferencváros,22,11,8,3,37,24,30,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,3,Vasas,22,10,7,5,38,25,27,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,4,III. Kerületi TVE,22,7,9,6,24,25,23,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,5,Újpest,22,7,8,7,29,18,22,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,6,Nemzeti SC,22,8,6,8,29,32,22,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,7,VAC,22,7,8,7,19,23,22,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,8,Honvéd,22,6,7,9,20,28,19,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,9,BEAC,22,7,4,11,21,45,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,10,Törekvés,22,4,8,10,30,34,16,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,11,Zuglói AC,22,4,7,11,23,42,15,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
+1924/25,12,BTC,22,3,6,13,13,36,12,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,1,Ferencváros,22,14,5,3,58,24,33,0,campeao,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,2,MTK,22,12,7,3,52,18,31,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,3,Vasas,22,11,7,4,58,47,29,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,4,Újpest,22,11,5,6,48,29,27,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,5,Nemzeti SC,22,6,12,4,27,27,24,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,6,Honvéd,22,8,5,9,47,51,21,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,7,III. Kerületi TVE,22,9,3,10,46,56,21,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,8,33 FC,22,5,8,9,25,33,18,0,,Wikipédia (ordem oficial da liga de Budapeste),
+1925/26,9,BEAC,22,5,7,10,31,39,17,0,,Wikipédia (ordem oficial da liga de Budapeste),não caiu: amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball não o marca como saído)
+1925/26,10,Erzsébeti TC,22,4,7,11,23,44,15,0,,Wikipédia (ordem oficial da liga de Budapeste),não caiu: amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball não o marca como saído)
+1925/26,11,Törekvés,22,3,5,14,31,57,11,0,,Wikipédia (ordem oficial da liga de Budapeste),não caiu: amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball não o marca como saído)
+1925/26,12,VAC,22,3,11,8,24,45,17,0,rebaixado,Wikipédia (ordem oficial da liga de Budapeste),"perdeu os pontos por irregularidades graves, foi posto em último e suspenso por um ano (magyarfutball); a Wikipédia o deixa em 10º"
 1926/27,1,Ferencváros,18,13,4,1,51,18,30,0,campeao,Wikipédia (ordem oficial),
 1926/27,2,Újpest,18,10,3,5,33,20,23,0,,Wikipédia (ordem oficial),
 1926/27,3,MTK,18,8,3,7,30,24,19,0,,Wikipédia (ordem oficial),
@@ -369,7 +354,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1935/36,12,Törekvés,26,6,3,17,40,86,15,0,rebaixado,Wikipédia (ordem oficial),
 1935/36,13,Salgótarján,26,4,5,17,39,84,13,0,rebaixado,Wikipédia (ordem oficial),
 1935/36,14,Miskolci AK,26,1,7,18,31,73,7,-2,rebaixado,Wikipédia (ordem oficial),2 pontos a menos
-1936/37,1,MTK,26,19,4,3,85,34,42,0,campeao,Wikipédia (ordem oficial),
+1936/37,1,MTK,26,20,3,3,95,34,43,0,campeao,Wikipédia (ordem oficial),
 1936/37,2,Ferencváros,26,20,2,4,102,32,42,0,,Wikipédia (ordem oficial),
 1936/37,3,Újpest,26,17,3,6,101,39,37,0,,Wikipédia (ordem oficial),
 1936/37,4,Phöbus,26,17,2,7,54,31,36,0,,Wikipédia (ordem oficial),
@@ -382,7 +367,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1936/37,11,Gamma FC,26,8,5,13,47,87,21,0,,Wikipédia (ordem oficial),
 1936/37,12,Haladás,26,6,4,16,38,79,16,0,rebaixado,Wikipédia (ordem oficial),
 1936/37,13,III. Kerületi TVE,26,3,2,21,16,90,8,0,rebaixado,Wikipédia (ordem oficial),
-1936/37,14,Soroksár,26,0,2,24,14,51,2,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 26 jogos, 0-3-23 e 14-41 gols"
+1936/37,14,Soroksár,26,0,2,24,14,51,2,0,rebaixado,Wikipédia (ordem oficial),
 1937/38,1,Ferencváros,26,23,1,2,95,38,47,0,campeao,Wikipédia (ordem oficial),
 1937/38,2,Újpest,26,21,2,3,90,32,44,0,,Wikipédia (ordem oficial),
 1937/38,3,MTK,26,18,4,4,86,32,40,0,,Wikipédia (ordem oficial),
@@ -404,7 +389,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1938/39,5,Szegedi AK,26,12,7,7,58,42,31,0,,Wikipédia (ordem oficial),
 1938/39,6,Nemzeti SC,26,10,8,8,57,53,28,0,,Wikipédia (ordem oficial),
 1938/39,7,Gamma FC,26,9,7,10,44,52,25,0,,Wikipédia (ordem oficial),
-1938/39,8,Phöbus,26,9,6,11,61,63,24,0,rebaixado,Wikipédia (ordem oficial),
+1938/39,8,Phöbus,26,9,6,11,61,63,24,0,,Wikipédia (ordem oficial),não caiu: 8º de 14; em 1939 o Phöbus FC virou Phöbus SE e não jogou 1939/40 (en.wikipedia; o magyarfutball não o marca como saído)
 1938/39,9,Szolnoki MÁV,26,10,3,13,44,59,23,0,,Wikipédia (ordem oficial),
 1938/39,10,Elektromos,26,7,7,12,45,51,21,0,,Wikipédia (ordem oficial),
 1938/39,11,Szürketaxi,26,7,6,13,62,70,20,0,,Wikipédia (ordem oficial),
@@ -412,7 +397,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1938/39,13,Zuglói SE,26,2,5,19,31,97,9,0,rebaixado,Wikipédia (ordem oficial),
 1938/39,14,Salgótarján,26,3,2,21,28,116,8,0,rebaixado,Wikipédia (ordem oficial),
 1939/40,1,Ferencváros,26,19,1,6,77,31,39,0,campeao,Wikipédia (ordem oficial),
-1939/40,2,MTK,26,17,5,4,66,32,39,0,rebaixado,Wikipédia (ordem oficial),
+1939/40,2,MTK,26,17,5,4,66,32,39,0,,Wikipédia (ordem oficial),não caiu: o clube (Hungária) foi dissolvido em 1940 pelas leis antijudaicas e voltou em 1945 (o magyarfutball não o marca como saído)
 1939/40,3,Újpest,26,15,8,3,60,34,38,0,,Wikipédia (ordem oficial),
 1939/40,4,Szegedi AK,26,15,5,6,56,42,35,0,,Wikipédia (ordem oficial),
 1939/40,5,Honvéd,26,14,5,7,70,41,33,0,,Wikipédia (ordem oficial),
@@ -483,10 +468,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1943/44,10,Honvéd,30,11,6,13,66,64,28,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 11-5-14 e 64-64 gols"
 1943/44,11,Diósgyőr,30,11,6,13,49,59,28,0,,Wikipédia (ordem oficial),
 1943/44,12,Debrecen,30,10,8,12,48,70,28,0,,Wikipédia (ordem oficial),
-1943/44,13,Vasas,30,8,11,11,54,61,27,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 9-10-11 e 54-59 gols"
-1943/44,14,Szegedi VSE,30,9,6,15,53,68,24,0,,Wikipédia (ordem oficial),
-1943/44,15,Elektromos,30,9,2,19,60,97,20,0,,Wikipédia (ordem oficial),
-1943/44,16,BKV Előre,30,4,8,18,50,102,16,0,,Wikipédia (ordem oficial),
+1943/44,13,Vasas,30,8,11,11,54,61,27,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 9-10-11 e 54-59 gols; caiu (magyarfutball); a NB I de 1944 foi abandonada e não está no pacote"
+1943/44,14,Szegedi VSE,30,9,6,15,53,68,24,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1944 foi abandonada e não está no pacote
+1943/44,15,Elektromos,30,9,2,19,60,97,20,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1944 foi abandonada e não está no pacote
+1943/44,16,BKV Előre,30,4,8,18,50,102,16,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1944 foi abandonada e não está no pacote
 1945,1,Újpest,22,18,1,3,125,27,37,0,campeao,Wikipédia (ordem oficial),
 1945,2,Ferencváros,22,16,2,4,87,18,34,0,,Wikipédia (ordem oficial),
 1945,3,Csepel,22,15,2,5,91,41,32,0,,Wikipédia (ordem oficial),
@@ -499,35 +484,34 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1945,10,MÁVAG,22,4,1,17,29,82,9,0,rebaixado,Wikipédia (ordem oficial),
 1945,11,Ganz-MÁVAG,22,2,2,18,26,123,6,0,rebaixado,Wikipédia (ordem oficial),
 1945,12,Nemzeti SC,22,2,1,19,16,121,5,0,rebaixado,Wikipédia (ordem oficial),
-1945/46,1,Újpest,36,32,3,1,184,42,31,-36,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,2,Vasas,36,26,2,8,110,63,24,-30,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,3,Csepel,36,20,5,11,118,88,20,-25,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,4,Szegedi AK,36,21,6,9,98,73,17,-31,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,5,Ferencváros,36,24,4,8,118,55,16,-36,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,6,MTK,36,19,7,10,105,72,15,-30,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,7,Debrecen,36,18,5,13,89,80,15,-26,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,8,Szentlőrinci AC,36,16,5,15,120,116,15,-22,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,9,Honvéd,36,16,6,14,93,77,14,-24,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,10,Haladás,36,14,5,17,76,48,13,-20,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,11,Soroksár,36,17,6,13,77,83,22,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,12,Dorog,36,14,8,14,81,93,21,-15,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,13,Szolnoki MÁV,36,12,14,10,66,55,20,-18,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,14,Győri ETO,36,17,7,12,65,57,20,-21,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,15,PVSK,36,17,6,13,98,79,20,-20,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,16,Zuglói SE,10,5,2,3,20,18,19,7,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,17,Salgótarján,36,12,7,17,75,84,18,-13,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,18,Diósgyőr,36,12,14,10,54,65,18,-20,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,19,Kőbányai Barátság,36,13,4,19,94,102,13,-17,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,20,Elektromos,36,11,6,19,70,81,9,-19,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,21,Zuglói AC,26,8,5,13,59,63,21,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,22,Herminamezei AC,26,9,3,14,53,66,21,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,23,Békéscsaba,26,5,5,16,41,80,15,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,24,Gamma FC,26,5,4,17,39,72,14,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,25,Törekvés,26,1,3,22,12,104,5,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,26,Újpesti MTE,26,8,4,14,36,52,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,27,Erzsébeti Spartacus,26,8,4,14,48,71,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,28,Budafok,26,5,5,16,41,97,15,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1945/46,29,Dózsa MaDISz,26,1,1,24,30,134,3,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,1,Újpest,18,14,3,1,71,23,31,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,2,Vasas,18,11,2,5,41,37,24,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,3,Csepel,18,9,2,7,60,59,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,4,Szegedi AK,18,8,1,9,47,47,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,5,Ferencváros,18,6,4,8,39,41,16,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,6,MTK,18,6,3,9,45,46,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,7,Debrecen,18,7,1,10,39,55,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,8,Szentlőrinci AC,18,6,3,9,50,75,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,9,Honvéd,18,6,2,10,39,50,14,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,10,Haladás,18,6,1,11,29,27,13,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,11,Soroksár,18,10,2,6,42,29,22,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,12,Dorog,18,8,5,5,36,38,21,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,13,Szolnoki MÁV,18,6,8,4,34,27,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,14,Győri ETO,18,9,2,7,32,27,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,15,PVSK,18,8,4,6,41,41,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,16,Zuglói SE,18,7,5,6,40,39,19,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,17,Salgótarján,18,7,4,7,41,36,18,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,18,Diósgyőr,18,6,6,6,26,33,18,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,19,Kőbányai Barátság,18,5,3,10,45,53,13,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,20,Elektromos,18,2,5,11,24,38,9,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,21,Herminamezei AC,26,9,3,14,53,66,21,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,22,Békéscsaba,26,5,5,16,41,80,15,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,23,Gamma FC,26,5,4,17,39,72,14,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,24,Törekvés,26,1,3,22,12,104,5,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,25,Újpesti MTE,26,8,4,14,36,52,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,26,Erzsébeti Spartacus,26,8,4,14,48,71,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,27,Budafok,26,5,5,16,41,97,15,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1945/46,28,Dózsa MaDISz,26,1,1,24,30,134,3,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1946/47,1,Újpest,30,21,5,4,106,43,47,0,campeao,Wikipédia (ordem oficial),
 1946/47,2,Honvéd,30,17,7,6,77,37,41,0,,Wikipédia (ordem oficial),
 1946/47,3,Vasas,30,16,7,7,77,43,39,0,,Wikipédia (ordem oficial),
@@ -556,17 +540,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1947/48,10,Szentlőrinci AC,32,8,9,15,38,63,25,0,,Wikipédia (ordem oficial),
 1947/48,11,Győri ETO,32,11,2,19,47,62,24,0,,Wikipédia (ordem oficial),
 1947/48,12,Szegedi AK,32,9,6,17,30,55,24,0,,Wikipédia (ordem oficial),
-1947/48,13,Elektromos,32,7,8,17,30,61,22,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 32 jogos, 8-7-17 e 30-60 gols"
+1947/48,13,Elektromos,32,7,8,17,30,61,22,0,rebaixado,Wikipédia (ordem oficial),
 1947/48,14,Erzsébeti Spartacus,32,9,4,19,33,72,22,0,rebaixado,Wikipédia (ordem oficial),
 1947/48,15,Szolnoki MÁV,32,8,5,19,33,69,21,0,rebaixado,Wikipédia (ordem oficial),
-1947/48,16,Debrecen,32,8,3,21,37,76,19,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 32 jogos, 8-2-22 e 36-76 gols"
+1947/48,16,Debrecen,32,8,3,21,37,76,19,0,rebaixado,Wikipédia (ordem oficial),
 1947/48,17,FőTAXI,32,4,2,26,23,34,10,0,rebaixado,Wikipédia (ordem oficial),
 1948/49,1,Ferencváros,30,26,1,3,140,36,53,0,campeao,Wikipédia (ordem oficial),
 1948/49,2,MTK,30,18,6,6,91,38,42,0,,Wikipédia (ordem oficial),
 1948/49,3,Honvéd,30,19,3,8,94,46,41,0,,Wikipédia (ordem oficial),
 1948/49,4,Újpest,30,18,5,7,89,47,41,0,,Wikipédia (ordem oficial),
 1948/49,5,Csepel,30,15,5,10,67,66,35,0,,Wikipédia (ordem oficial),
-1948/49,6,Szentlőrinci AC,30,13,8,9,39,44,34,0,rebaixado,Wikipédia (ordem oficial),
+1948/49,6,Szentlőrinci AC,30,13,8,9,39,44,34,0,,Wikipédia (ordem oficial),não caiu: fundiu-se com o Postás SE (magyarfutball)
 1948/49,7,Vasas,30,15,2,13,68,51,32,0,,Wikipédia (ordem oficial),
 1948/49,8,Gamma FC,30,12,5,13,67,53,29,0,,Wikipédia (ordem oficial),
 1948/49,9,Győri ETO,30,12,5,13,56,88,29,0,,Wikipédia (ordem oficial),
@@ -584,7 +568,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1949/50,5,Újpest,30,14,9,7,71,52,37,0,,Wikipédia (ordem oficial),
 1949/50,6,Vasas,30,15,5,10,67,44,35,0,,Wikipédia (ordem oficial),
 1949/50,7,Győri ETO,30,13,7,10,63,45,33,0,,Wikipédia (ordem oficial),
-1949/50,8,Gamma FC,30,10,11,9,59,51,31,0,rebaixado,Wikipédia (ordem oficial),
+1949/50,8,Gamma FC,30,10,11,9,59,51,31,0,,Wikipédia (ordem oficial),"não caiu: o Teherfuvar MSE fundiu-se com o Előre SE, que por isso ficou na NB I em 1950 (magyarfutball)"
 1949/50,9,Dorog,30,11,6,13,60,58,28,0,,Wikipédia (ordem oficial),
 1949/50,10,Salgótarján,30,10,8,12,51,56,28,0,,Wikipédia (ordem oficial),
 1949/50,11,Postás,30,9,10,11,45,59,28,0,,Wikipédia (ordem oficial),
@@ -626,14 +610,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1952,1,Honvéd,26,21,5,0,88,21,47,0,campeao,Wikipédia (ordem oficial),
 1952,2,MTK,26,20,5,1,96,33,45,0,,Wikipédia (ordem oficial),
 1952,3,Újpest,26,14,8,4,67,43,36,0,,Wikipédia (ordem oficial),
-1952,4,Vasas,26,13,7,6,54,40,33,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 26 jogos, 13-7-6 e 54-39 gols"
+1952,4,Vasas,26,13,7,6,54,40,33,0,,Wikipédia (ordem oficial),
 1952,5,Csepel,26,11,3,12,52,53,25,0,,Wikipédia (ordem oficial),
 1952,6,Győri ETO,26,9,5,12,51,57,23,0,,Wikipédia (ordem oficial),
 1952,7,Haladás,26,8,7,11,34,48,23,0,,Wikipédia (ordem oficial),
 1952,8,Dorog,26,8,5,13,39,44,21,0,,Wikipédia (ordem oficial),
 1952,9,Ferencváros,26,8,5,13,27,54,21,0,,Wikipédia (ordem oficial),
 1952,10,Salgótarján,26,8,4,14,44,59,20,0,,Wikipédia (ordem oficial),
-1952,11,Szegedi Honvéd,26,7,5,14,37,52,19,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 26 jogos, 7-5-14 e 36-52 gols"
+1952,11,Szegedi Honvéd,26,7,5,14,37,52,19,0,,Wikipédia (ordem oficial),
 1952,12,Postás,26,7,5,14,34,55,19,0,,Wikipédia (ordem oficial),
 1952,13,Diósgyőr,26,6,4,16,31,64,16,0,rebaixado,Wikipédia (ordem oficial),
 1952,14,PVSK,26,4,8,14,24,55,16,0,rebaixado,Wikipédia (ordem oficial),
@@ -644,7 +628,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1953,5,Ferencváros,26,11,8,7,37,32,30,0,,Wikipédia (ordem oficial),
 1953,6,Győri ETO,26,8,10,8,41,46,26,0,,Wikipédia (ordem oficial),
 1953,7,Haladás,26,11,4,11,38,54,26,0,,Wikipédia (ordem oficial),
-1953,8,Szegedi Honvéd,26,8,7,11,31,42,23,0,rebaixado,Wikipédia (ordem oficial),
+1953,8,Szegedi Honvéd,26,8,7,11,31,42,23,0,,Wikipédia (ordem oficial),não caiu: extinto em 22/12/1953; a vaga na NB I passou ao Szegedi Haladás (magyarfutball)
 1953,9,Salgótarján,26,8,7,11,32,46,23,0,,Wikipédia (ordem oficial),
 1953,10,Dorog,26,7,7,12,36,48,21,0,,Wikipédia (ordem oficial),
 1953,11,Csepel,26,6,8,12,50,54,20,0,,Wikipédia (ordem oficial),
@@ -675,10 +659,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1955,8,Újpest,26,7,8,11,45,44,22,0,,Wikipédia (ordem oficial),
 1955,9,Csepel,26,7,8,11,34,42,22,0,,Wikipédia (ordem oficial),
 1955,10,Haladás,26,9,4,13,41,57,22,0,,Wikipédia (ordem oficial),
-1955,11,Győri ETO,26,7,7,12,44,57,21,0,,Wikipédia (ordem oficial),
-1955,12,Diósgyőr,26,6,7,13,40,53,19,0,,Wikipédia (ordem oficial),
-1955,13,Tungsram,26,4,5,17,24,60,13,0,,Wikipédia (ordem oficial),
-1955,14,Szolnoki Légierő,26,3,4,19,17,60,10,0,,Wikipédia (ordem oficial),
+1955,11,Győri ETO,26,7,7,12,44,57,21,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1956 foi abandonada e não está no pacote
+1955,12,Diósgyőr,26,6,7,13,40,53,19,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1956 foi abandonada e não está no pacote
+1955,13,Tungsram,26,4,5,17,24,60,13,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1956 foi abandonada e não está no pacote
+1955,14,Szolnoki Légierő,26,3,4,19,17,60,10,0,rebaixado,Wikipédia (ordem oficial),caiu (magyarfutball); a NB I de 1956 foi abandonada e não está no pacote
 1957,1,Vasas,11,7,3,1,36,14,17,0,campeao,Wikipédia (ordem oficial),
 1957,2,MTK,11,8,0,3,31,16,16,0,,Wikipédia (ordem oficial),
 1957,3,Újpest,11,6,2,3,18,12,14,0,,Wikipédia (ordem oficial),
@@ -837,13 +821,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1967,4,Vasas,30,16,6,8,71,37,38,0,,Wikipédia (ordem oficial),
 1967,5,Tatabánya,30,9,11,10,39,36,29,0,,Wikipédia (ordem oficial),
 1967,6,Honvéd,30,9,10,11,46,49,28,0,,Wikipédia (ordem oficial),
-1967,7,Diósgyőr,30,10,8,12,48,54,28,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 9-9-12 e 48-55 gols"
+1967,7,Diósgyőr,30,10,8,12,48,54,28,0,,Wikipédia (ordem oficial),
 1967,8,Csepel,30,7,14,9,38,47,28,0,,Wikipédia (ordem oficial),
 1967,9,Szegedi EAC,30,9,8,13,34,65,26,0,,Wikipédia (ordem oficial),
 1967,10,MTK,30,7,11,12,38,45,25,0,,Wikipédia (ordem oficial),
 1967,11,Pécsi MFC,30,8,9,13,31,40,25,0,,Wikipédia (ordem oficial),
 1967,12,Haladás,30,10,5,15,42,60,25,0,,Wikipédia (ordem oficial),
-1967,13,Salgótarján,30,9,7,14,39,58,25,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 9-8-13 e 40-58 gols"
+1967,13,Salgótarján,30,9,7,14,39,58,25,0,,Wikipédia (ordem oficial),
 1967,14,Dunaújváros FC,30,9,7,14,35,56,25,0,,Wikipédia (ordem oficial),
 1967,15,Komló,30,8,8,14,36,63,24,0,rebaixado,Wikipédia (ordem oficial),
 1967,16,Egri FC,30,6,7,17,35,67,19,0,rebaixado,Wikipédia (ordem oficial),
@@ -879,15 +863,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1969,14,Dunaújváros FC,30,9,5,16,26,48,23,0,,Wikipédia (ordem oficial),
 1969,15,Vörös Meteor,30,6,9,15,30,52,21,0,rebaixado,Wikipédia (ordem oficial),
 1969,16,Egri FC,30,5,7,18,23,64,17,0,rebaixado,Wikipédia (ordem oficial),
-1970,1,Újpest,16,12,2,2,41,16,26,0,campeao,"Wikipédia (classificação final, depois dos confrontos de colocação)",
-1970,2,Ferencváros,16,8,5,3,20,12,21,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
+1970,1,Újpest,14,11,1,2,37,13,23,0,campeao,"Wikipédia (classificação final, depois dos confrontos de colocação)",
+1970,2,Ferencváros,14,8,4,2,17,8,20,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,3,Honvéd,14,8,2,4,26,9,18,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,4,MTK,14,8,2,4,19,12,18,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,5,Vasas,14,7,4,3,19,13,18,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,6,Csepel,14,6,5,3,18,6,17,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,7,Pécsi MFC,14,6,4,4,18,11,16,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
-1970,8,Diósgyőr,14,6,4,4,17,15,16,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
-1970,9,Tatabánya,14,5,4,5,14,15,14,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
+1970,8,Diósgyőr,14,7,4,3,16,13,18,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)","números da tabela publicada (a tabela do grupo A na Wikipédia e no magyarfutball); os jogos da matriz somam 14 jogos, 6-4-4 e 17-15 gols"
+1970,9,Tatabánya,14,4,4,6,15,17,12,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)","números da tabela publicada (a tabela do grupo A na Wikipédia e no magyarfutball); os jogos da matriz somam 14 jogos, 5-4-5 e 14-15 gols"
 1970,10,Dunaújváros FC,14,4,4,6,15,22,12,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,11,Videoton,14,3,2,9,16,28,8,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
 1970,12,Haladás,14,3,5,6,13,22,11,0,,"Wikipédia (classificação final, depois dos confrontos de colocação)",
@@ -915,7 +899,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1971/72,2,Honvéd,30,16,7,7,51,26,39,0,,Wikipédia (ordem oficial),
 1971/72,3,Salgótarján,30,15,9,6,51,39,39,0,,Wikipédia (ordem oficial),
 1971/72,4,Tatabánya,30,13,11,6,44,32,37,0,,Wikipédia (ordem oficial),
-1971/72,5,Ferencváros,30,14,8,8,59,36,34,-2,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 29 jogos, 14-8-7 e 59-36 gols; 2 pontos a menos"
+1971/72,5,Ferencváros,29,14,8,7,59,36,36,0,,Wikipédia (ordem oficial),"2 pontos a menos; a Wikipédia desconta 2 pontos, que a RSSSF e o magyarfutball não descontam (só o MTK e o Vörös Meteor perderam 2)"
 1971/72,6,Vasas,30,12,8,10,51,46,32,0,,Wikipédia (ordem oficial),
 1971/72,7,Videoton,30,13,5,12,47,43,31,0,,Wikipédia (ordem oficial),
 1971/72,8,Komló,30,10,11,9,38,47,31,0,,Wikipédia (ordem oficial),
@@ -956,7 +940,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973/74,11,Csepel,30,10,7,13,35,43,27,0,,Wikipédia (ordem oficial),
 1973/74,12,Zalaegerszeg,30,10,4,16,28,44,24,0,,Wikipédia (ordem oficial),
 1973/74,13,Haladás,30,8,7,15,31,47,23,0,,Wikipédia (ordem oficial),
-1973/74,14,Vörös Meteor,30,4,15,11,25,48,23,0,rebaixado,Wikipédia (ordem oficial),
+1973/74,14,Vörös Meteor,30,4,15,11,25,48,23,0,,Wikipédia (ordem oficial),não caiu: começou 1974/75 e fundiu-se com o MTK no meio da temporada (magyarfutball)
 1973/74,15,Szegedi EAC,30,5,10,15,28,45,20,0,rebaixado,Wikipédia (ordem oficial),
 1973/74,16,Dorog,30,2,6,22,23,54,10,0,rebaixado,Wikipédia (ordem oficial),
 1974/75,1,Újpest,28,20,5,3,71,33,45,0,campeao,Wikipédia (ordem oficial),
@@ -989,7 +973,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975/76,13,Kaposvár,30,6,12,12,41,52,24,0,,Wikipédia (ordem oficial),
 1975/76,14,Diósgyőr,30,6,12,12,26,44,24,0,,Wikipédia (ordem oficial),
 1975/76,15,Békéscsaba,30,8,8,14,25,45,24,0,,Wikipédia (ordem oficial),
-1975/76,16,Szegedi EOL,30,5,5,20,27,70,15,0,,Wikipédia (ordem oficial),
+1975/76,16,Szegedi EAC,30,5,5,20,27,70,15,0,,Wikipédia (ordem oficial),
 1976/77,1,Vasas,34,25,3,6,100,45,53,0,campeao,Wikipédia (ordem oficial),
 1976/77,2,Újpest,34,22,6,6,88,47,50,0,,Wikipédia (ordem oficial),
 1976/77,3,Ferencváros,34,18,11,5,78,42,47,0,,Wikipédia (ordem oficial),
@@ -1001,7 +985,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976/77,9,Tatabánya,34,15,3,16,58,56,33,0,,Wikipédia (ordem oficial),
 1976/77,10,Diósgyőr,34,13,6,15,40,52,32,0,,Wikipédia (ordem oficial),
 1976/77,11,Zalaegerszeg,34,12,7,15,47,47,31,0,,Wikipédia (ordem oficial),
-1976/77,12,Szegedi EOL,34,11,8,15,39,64,30,0,rebaixado,Wikipédia (ordem oficial),
+1976/77,12,Szegedi EAC,34,11,8,15,39,64,30,0,,Wikipédia (ordem oficial),
 1976/77,13,Békéscsaba,34,9,10,15,40,57,28,0,,Wikipédia (ordem oficial),
 1976/77,14,Kaposvár,34,9,9,16,39,45,27,0,,Wikipédia (ordem oficial),
 1976/77,15,Dunaújváros FC,34,9,9,16,37,60,27,0,,Wikipédia (ordem oficial),
@@ -1114,7 +1098,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1982/83,14,Pécsi MFC,30,9,7,14,45,52,25,0,,Wikipédia (ordem oficial),
 1982/83,15,Debrecen,30,8,9,13,35,51,25,0,rebaixado,Wikipédia (ordem oficial),
 1982/83,16,Békéscsaba,30,5,7,18,41,75,17,0,rebaixado,Wikipédia (ordem oficial),
-1983/84,1,Honvéd,30,19,6,5,63,24,44,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 29 jogos, 19-6-4 e 63-24 gols"
+1983/84,1,Honvéd,30,19,7,4,63,24,39,-6,campeao,Wikipédia (ordem oficial),"5 pontos a menos (punição) e o jogo com o Volán anulado, 0-0 sem pontos (magyarfutball; a Wikipédia não tem a punição)"
 1983/84,2,Győri ETO,30,14,9,7,66,58,37,0,,Wikipédia (ordem oficial),
 1983/84,3,Videoton,30,16,5,9,47,31,37,0,,Wikipédia (ordem oficial),
 1983/84,4,Újpest,30,12,11,7,49,33,35,0,,Wikipédia (ordem oficial),
@@ -1127,9 +1111,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1983/84,11,Csepel,30,9,9,12,36,43,27,0,,Wikipédia (ordem oficial),
 1983/84,12,Ferencváros,30,9,9,12,43,44,27,0,,Wikipédia (ordem oficial),
 1983/84,13,Haladás,30,10,6,14,29,42,26,0,,Wikipédia (ordem oficial),
-1983/84,14,Volán,30,7,10,13,42,54,24,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 29 jogos, 7-10-12 e 42-54 gols"
-1983/84,15,Nyíregyháza,30,7,8,15,28,47,22,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 29 jogos, 7-8-14 e 28-47 gols"
-1983/84,16,Diósgyőr,30,2,9,19,25,53,13,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 29 jogos, 2-9-18 e 25-53 gols"
+1983/84,14,Volán,30,7,11,12,42,54,24,-1,rebaixado,Wikipédia (ordem oficial),"o jogo com o Honvéd anulado, 0-0 sem pontos (magyarfutball)"
+1983/84,15,Nyíregyháza,30,7,9,14,28,47,23,0,rebaixado,Wikipédia (ordem oficial),"o jogo com o Diósgyőr anulado, 0-0 sem pontos (magyarfutball, que dá 8-8-14)"
+1983/84,16,Diósgyőr,30,2,10,18,25,53,12,-2,rebaixado,Wikipédia (ordem oficial),"o jogo com o Nyíregyháza anulado, 0-0 sem pontos (magyarfutball, que dá 2-9-19)"
 1984/85,1,Honvéd,30,20,6,4,63,25,46,0,campeao,Wikipédia (ordem oficial),
 1984/85,2,Győri ETO,30,15,6,9,57,49,36,0,,Wikipédia (ordem oficial),
 1984/85,3,Videoton,30,14,8,8,43,28,36,0,,Wikipédia (ordem oficial),
@@ -1195,12 +1179,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987/88,15,Debrecen,30,8,7,15,33,48,23,0,rebaixado,Wikipédia (ordem oficial),
 1987/88,16,Kaposvár,30,4,9,17,25,63,17,0,rebaixado,Wikipédia (ordem oficial),
 1988/89,1,Honvéd,30,16,7,7,44,28,61,6,campeao,Wikipédia (ordem oficial),
-1988/89,2,Ferencváros,30,16,7,7,49,29,60,5,,Wikipédia (ordem oficial),
+1988/89,2,Ferencváros,30,16,7,7,49,29,59,4,,Wikipédia (ordem oficial),
 1988/89,3,MTK,30,13,11,6,41,34,58,8,,Wikipédia (ordem oficial),
 1988/89,4,Videoton,30,17,5,8,57,32,57,1,,Wikipédia (ordem oficial),
-1988/89,5,Győri ETO,30,16,5,9,44,31,53,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 16-5-9 e 43-31 gols"
+1988/89,5,Győri ETO,30,16,5,9,44,31,56,3,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 16-5-9 e 43-31 gols"
 1988/89,6,Tatabánya,30,12,9,9,39,35,48,3,,Wikipédia (ordem oficial),
-1988/89,7,Békéscsaba,30,12,6,12,40,36,45,3,,Wikipédia (ordem oficial),
+1988/89,7,Békéscsaba,30,12,6,12,40,36,46,4,,Wikipédia (ordem oficial),
 1988/89,8,Vác,30,10,10,10,33,34,45,5,,Wikipédia (ordem oficial),
 1988/89,9,Újpest,30,11,6,13,37,35,41,2,,Wikipédia (ordem oficial),
 1988/89,10,Veszprém,30,9,8,13,23,35,41,6,,Wikipédia (ordem oficial),
@@ -1208,8 +1192,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1988/89,12,Siófok,30,8,10,12,34,41,38,4,,Wikipédia (ordem oficial),
 1988/89,13,Haladás,30,7,9,14,31,44,35,5,,Wikipédia (ordem oficial),
 1988/89,14,Vasas,30,8,9,13,35,58,35,2,,Wikipédia (ordem oficial),
-1988/89,15,Zalaegerszeg,30,7,9,14,37,44,30,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 7-9-14 e 38-44 gols"
-1988/89,16,Dunaújváros FC,30,3,11,16,27,53,20,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 3-11-16 e 26-52 gols"
+1988/89,15,Zalaegerszeg,30,7,9,14,37,44,34,4,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 7-9-14 e 38-44 gols"
+1988/89,16,Dunaújváros FC,30,3,11,16,27,53,26,6,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 3-11-16 e 26-52 gols"
 1989/90,1,Újpest,30,18,4,8,43,20,58,0,campeao,Wikipédia (ordem oficial),
 1989/90,2,MTK,30,18,4,8,48,26,58,0,,Wikipédia (ordem oficial),
 1989/90,3,Ferencváros,30,13,9,8,48,34,48,0,,Wikipédia (ordem oficial),
@@ -1244,14 +1228,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990/91,16,Volán,30,8,5,17,28,50,21,0,rebaixado,Wikipédia (ordem oficial),
 1991/92,1,Ferencváros,30,18,10,2,61,19,46,0,campeao,Wikipédia (ordem oficial),
 1991/92,2,Vác,30,19,7,4,54,27,45,0,,Wikipédia (ordem oficial),
-1991/92,3,Honvéd,30,19,4,7,61,27,42,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 18-4-8 e 57-27 gols"
+1991/92,3,Honvéd,30,19,4,7,61,27,42,0,,Wikipédia (ordem oficial),
 1991/92,4,Siófok,30,15,6,9,46,34,36,0,,Wikipédia (ordem oficial),
 1991/92,5,MTK,30,14,7,9,44,34,35,0,,Wikipédia (ordem oficial),
 1991/92,6,Vasas,30,10,13,7,40,29,33,0,,Wikipédia (ordem oficial),
 1991/92,7,Videoton,30,10,12,8,45,40,32,0,,Wikipédia (ordem oficial),
 1991/92,8,Újpest,30,8,13,9,41,38,29,0,,Wikipédia (ordem oficial),
 1991/92,9,Pécsi MFC,30,10,9,11,27,34,29,0,,Wikipédia (ordem oficial),
-1991/92,10,BVSC,30,7,12,11,29,34,26,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 8-12-10 e 29-30 gols"
+1991/92,10,BVSC,30,7,12,11,29,34,26,0,,Wikipédia (ordem oficial),
 1991/92,11,Győri ETO,30,8,10,12,34,43,26,0,,Wikipédia (ordem oficial),
 1991/92,12,Veszprém,30,7,10,13,20,42,24,0,,Wikipédia (ordem oficial),
 1991/92,13,Haladás,30,7,8,15,27,42,22,0,rebaixado,Wikipédia (ordem oficial),
@@ -1262,14 +1246,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992/93,2,Vác,30,17,8,5,48,28,42,0,,Wikipédia (ordem oficial),
 1992/93,3,Ferencváros,30,19,3,8,49,28,41,0,,Wikipédia (ordem oficial),
 1992/93,4,MTK,30,14,8,8,59,37,36,0,,Wikipédia (ordem oficial),
-1992/93,5,Békéscsaba,30,12,12,6,42,31,36,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 11-13-6 e 40-31 gols"
+1992/93,5,Békéscsaba,30,12,12,6,42,31,36,0,,Wikipédia (ordem oficial),
 1992/93,6,Videoton,30,15,5,10,42,34,35,0,,Wikipédia (ordem oficial),
 1992/93,7,Csepel,30,12,6,12,29,37,30,0,,Wikipédia (ordem oficial),
 1992/93,8,Siófok,30,11,7,12,36,39,29,0,,Wikipédia (ordem oficial),
 1992/93,9,Győri ETO,30,10,9,11,38,43,29,0,,Wikipédia (ordem oficial),
 1992/93,10,Vasas,30,7,13,10,31,33,27,0,,Wikipédia (ordem oficial),
 1992/93,11,Pécsi MFC,30,10,7,13,35,39,27,0,,Wikipédia (ordem oficial),
-1992/93,12,BVSC,30,10,6,14,32,37,26,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 10-7-13 e 32-35 gols"
+1992/93,12,BVSC,30,10,6,14,32,37,26,0,,Wikipédia (ordem oficial),
 1992/93,13,Diósgyőr,30,7,9,14,26,45,23,0,rebaixado,Wikipédia (ordem oficial),
 1992/93,14,Újpest,30,4,12,14,29,45,20,0,,Wikipédia (ordem oficial),
 1992/93,15,Nyíregyháza,30,3,12,15,17,39,18,0,rebaixado,Wikipédia (ordem oficial),
@@ -1284,10 +1268,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,8,Csepel,30,12,8,10,36,44,32,0,,Wikipédia (ordem oficial),
 1993/94,9,Videoton,30,8,9,13,33,46,25,0,,Wikipédia (ordem oficial),
 1993/94,10,Vasas,30,8,8,14,36,43,24,0,,Wikipédia (ordem oficial),
-1993/94,11,Pécsi MFC,30,7,10,13,23,39,24,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 7-10-13 e 22-39 gols"
+1993/94,11,Pécsi MFC,30,7,10,13,23,39,24,0,,Wikipédia (ordem oficial),
 1993/94,12,BVSC,30,7,10,13,32,52,24,0,,Wikipédia (ordem oficial),
 1993/94,13,Siófok,30,6,10,14,33,49,22,0,rebaixado,Wikipédia (ordem oficial),
-1993/94,14,SFAC Sopron,30,8,6,16,31,52,22,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 30 jogos, 8-6-16 e 31-51 gols"
+1993/94,14,SFAC Sopron,30,8,6,16,31,52,22,0,,Wikipédia (ordem oficial),
 1993/94,15,Haladás,30,5,9,16,28,48,19,0,rebaixado,Wikipédia (ordem oficial),
 1993/94,16,MTK,30,4,9,17,30,58,17,0,rebaixado,Wikipédia (ordem oficial),
 1994/95,1,Ferencváros,30,17,8,5,62,41,59,0,campeao,Wikipédia (ordem oficial),
@@ -1305,7 +1289,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994/95,13,Vác,30,8,11,11,37,44,35,0,,Wikipédia (ordem oficial),
 1994/95,14,Videoton,30,9,7,14,44,50,34,0,,Wikipédia (ordem oficial),
 1994/95,15,Nagykanizsa,30,7,6,17,24,57,27,0,rebaixado,Wikipédia (ordem oficial),
-1994/95,16,SFAC Sopron,30,6,10,14,36,56,28,0,rebaixado,Wikipédia (ordem oficial),
+1994/95,16,SFAC Sopron,30,6,10,14,36,56,25,-3,rebaixado,Wikipédia (ordem oficial),"3 pontos a menos (punição; RSSSF e magyarfutball, que a Wikipédia não tem)"
 1995/96,1,Ferencváros,30,21,3,6,56,25,66,0,campeao,Wikipédia (ordem oficial),
 1995/96,2,BVSC,30,18,7,5,50,29,61,0,,Wikipédia (ordem oficial),
 1995/96,3,Újpest,30,12,12,6,43,31,48,0,,Wikipédia (ordem oficial),
@@ -1330,12 +1314,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,6,BVSC,34,14,7,13,43,36,49,0,,Wikipédia (ordem oficial),
 1996/97,7,Honvéd,34,12,9,13,42,44,45,0,,Wikipédia (ordem oficial),
 1996/97,8,Videoton,34,10,12,12,45,44,42,0,,Wikipédia (ordem oficial),
-1996/97,9,Győri ETO,34,10,12,12,44,51,42,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 34 jogos, 10-12-12 e 44-52 gols"
+1996/97,9,Győri ETO,34,10,12,12,44,51,42,0,,Wikipédia (ordem oficial),
 1996/97,10,Haladás,34,10,10,14,39,42,40,0,,Wikipédia (ordem oficial),
 1996/97,11,Vác,34,10,10,14,40,48,40,0,,Wikipédia (ordem oficial),
 1996/97,12,Siófok,34,10,10,14,36,53,40,0,,Wikipédia (ordem oficial),
 1996/97,13,Zalaegerszeg,34,11,7,16,34,51,40,0,,Wikipédia (ordem oficial),
-1996/97,14,Békéscsaba,34,10,6,18,37,62,36,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 34 jogos, 10-6-18 e 38-62 gols"
+1996/97,14,Békéscsaba,34,10,6,18,37,62,36,0,,Wikipédia (ordem oficial),
 1996/97,15,III. Kerületi TVE,34,8,11,15,45,55,35,0,rebaixado,Wikipédia (ordem oficial),
 1996/97,16,Kiskőrös,34,7,7,20,27,50,28,0,,Wikipédia (ordem oficial),
 1996/97,17,Pécsi MFC,34,6,8,20,31,68,26,0,rebaixado,Wikipédia (ordem oficial),
@@ -1368,44 +1352,44 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,8,Diósgyőr,34,14,9,11,56,54,51,0,,Wikipédia (ordem oficial),
 1998/99,9,Debrecen,34,14,7,13,53,39,49,0,,Wikipédia (ordem oficial),
 1998/99,10,Vác,34,13,10,11,51,49,49,0,,Wikipédia (ordem oficial),
-1998/99,11,Gázszer,34,11,11,12,37,40,44,0,rebaixado,Wikipédia (ordem oficial),
+1998/99,11,Gázszer,34,11,11,12,37,40,44,0,,Wikipédia (ordem oficial),não caiu: jogou 1999/00 até a 17ª rodada e vendeu a vaga ao Pécsi MFC (magyarfutball; D-70)
 1998/99,12,Honvéd,34,11,9,14,38,50,42,0,,Wikipédia (ordem oficial),
 1998/99,13,Nyíregyháza,34,10,9,15,46,52,39,0,,Wikipédia (ordem oficial),
 1998/99,14,Haladás,34,10,6,18,39,54,36,0,,Wikipédia (ordem oficial),
 1998/99,15,Siófok,34,7,9,18,32,49,30,0,,Wikipédia (ordem oficial),
 1998/99,16,Videoton,34,7,9,18,36,54,30,0,rebaixado,Wikipédia (ordem oficial),
-1998/99,17,BVSC,34,7,6,21,34,53,27,0,rebaixado,Wikipédia (ordem oficial),
+1998/99,17,BVSC,34,7,6,21,34,53,26,-1,rebaixado,Wikipédia (ordem oficial),"1 ponto a menos (punição; RSSSF e magyarfutball, que a Wikipédia não tem)"
 1998/99,18,III. Kerületi TVE,34,4,6,24,40,93,18,0,rebaixado,Wikipédia (ordem oficial),
-1999/00,1,Dunaújváros FC,32,24,7,1,79,23,79,0,campeao,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 25-7-1 e 88-23 gols"
-1999/00,2,MTK,32,18,9,5,64,28,63,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 19-9-5 e 66-29 gols"
-1999/00,3,Vasas,32,19,4,9,58,32,61,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 20-4-9 e 60-32 gols"
-1999/00,4,Tatabánya,32,14,13,5,37,34,55,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 15-13-5 e 41-35 gols"
-1999/00,5,Ferencváros,32,14,8,10,61,39,50,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 15-8-10 e 65-39 gols"
-1999/00,6,Debrecen,32,14,8,10,52,41,50,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 15-8-10 e 56-41 gols"
-1999/00,7,Pécsi MFC,32,11,12,9,41,47,45,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 12-12-9 e 45-48 gols"
-1999/00,8,Győri ETO,32,12,8,12,52,36,44,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 34 jogos, 14-9-11 e 57-35 gols"
-1999/00,9,Nyíregyháza,32,12,8,12,32,42,44,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 12-8-13 e 32-44 gols"
-1999/00,10,Újpest,32,10,11,11,46,42,41,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 11-11-11 e 47-42 gols"
-1999/00,11,Zalaegerszeg,32,8,15,9,34,31,39,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 8-15-10 e 34-32 gols"
-1999/00,12,Honvéd,32,10,9,13,27,39,39,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 10-10-13 e 28-40 gols"
-1999/00,13,Haladás,32,8,8,16,37,53,32,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 34 jogos, 10-8-16 e 42-54 gols"
-1999/00,14,Nagykanizsa,32,7,10,15,27,44,31,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 7-10-16 e 28-45 gols"
-1999/00,15,Siófok,32,7,7,18,26,51,28,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 7-8-18 e 27-52 gols"
-1999/00,16,Diósgyőr,32,5,9,18,26,56,24,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 4-10-19 e 24-57 gols"
-1999/00,17,Vác,32,3,6,23,24,85,15,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 33 jogos, 3-7-23 e 25-86 gols"
-1999/00,18,Szeged LC,0,0,0,0,0,0,0,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 19 jogos, 3-5-11 e 13-44 gols"
-2000/01,1,Ferencváros,36,18,11,7,59,35,69,4,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,2,Dunaújváros FC,36,21,7,8,77,55,75,5,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,3,Vasas,36,17,10,9,66,44,65,4,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,4,Újpest,36,17,9,10,73,56,65,5,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,5,Győri ETO,36,16,8,12,55,55,58,2,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,6,MTK,36,16,8,12,63,35,62,6,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,7,Honvéd,36,12,12,12,51,51,49,1,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,8,Videoton,36,15,5,16,58,56,52,2,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,9,Sopron,36,13,8,15,47,53,50,3,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,10,Zalaegerszeg,36,10,14,12,45,58,45,1,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,11,Debrecen,36,13,5,18,58,64,47,3,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2000/01,12,Tatabánya,36,9,8,19,49,73,41,6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1999/00,1,Dunaújváros FC,32,24,7,1,79,23,79,0,campeao,Wikipédia (ordem oficial),
+1999/00,2,MTK,32,18,9,5,64,28,63,0,,Wikipédia (ordem oficial),
+1999/00,3,Vasas,32,19,4,9,58,32,61,0,,Wikipédia (ordem oficial),
+1999/00,4,Tatabánya,32,14,13,5,37,34,55,0,,Wikipédia (ordem oficial),
+1999/00,5,Ferencváros,32,14,8,10,61,39,50,0,,Wikipédia (ordem oficial),
+1999/00,6,Debrecen,32,14,8,10,52,41,50,0,,Wikipédia (ordem oficial),
+1999/00,7,Pécsi MFC,32,11,12,9,41,47,45,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 16 jogos, 5-5-6 e 22-26 gols; linha oficial: soma os 17 jogos do Gázszer (rodadas 1 a 17), que lhe vendeu a vaga; nos jogos, cada um com o seu clube (D-70)"
+1999/00,8,Győri ETO,32,12,8,12,52,36,44,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 32 jogos, 13-8-11 e 53-34 gols"
+1999/00,9,Nyíregyháza,32,12,8,12,32,42,44,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 32 jogos, 12-8-12 e 31-42 gols"
+1999/00,10,Újpest,32,10,11,11,46,42,41,0,,Wikipédia (ordem oficial),
+1999/00,11,Zalaegerszeg,32,8,15,9,34,31,39,0,,Wikipédia (ordem oficial),
+1999/00,12,Honvéd,32,10,9,13,27,39,39,0,,Wikipédia (ordem oficial),
+1999/00,13,Haladás,32,8,8,16,37,53,32,0,,Wikipédia (ordem oficial),
+1999/00,14,Nagykanizsa,32,7,10,15,27,44,31,0,,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 32 jogos, 7-10-15 e 27-43 gols"
+1999/00,15,Siófok,32,7,7,18,26,51,25,-3,rebaixado,Wikipédia (ordem oficial),"3 pontos a menos (punição; RSSSF e magyarfutball, que a Wikipédia não tem)"
+1999/00,16,Diósgyőr,32,5,9,18,26,56,24,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 32 jogos, 4-9-19 e 24-57 gols"
+1999/00,17,Vác,32,3,6,23,24,85,15,0,rebaixado,Wikipédia (ordem oficial),
+1999/00,18,Szeged LC,0,0,0,0,0,0,0,0,rebaixado,Wikipédia (ordem oficial),"números da tabela publicada; os jogos da matriz somam 0 jogos, 0-0-0 e 0-0 gols; sem números: o Szeged LC desistiu depois da 17ª rodada e os resultados dele foram apagados (magyarfutball; nota da matriz da Wikipédia)"
+2000/01,1,Ferencváros,22,12,8,2,36,14,48,4,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,2,Dunaújváros FC,22,13,2,7,40,35,46,5,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,3,Vasas,22,10,6,6,42,33,40,4,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,4,Újpest,22,10,5,7,40,37,40,5,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,5,Győri ETO,22,11,5,6,34,32,40,2,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,6,MTK,22,8,5,9,31,22,35,6,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,7,Honvéd,22,9,6,7,33,31,34,1,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,8,Videoton,22,9,2,11,37,34,31,2,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,9,Sopron,22,7,6,9,26,30,30,3,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,10,Zalaegerszeg,22,7,7,8,33,36,29,1,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,11,Debrecen,22,6,3,13,31,44,24,3,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2000/01,12,Tatabánya,22,1,3,18,20,55,12,6,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2000/01,13,Haladás,14,3,4,7,14,24,13,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2000/01,14,Nyíregyháza,14,3,0,11,10,24,9,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2000/01,15,Pécsi MFC,14,2,3,9,13,24,9,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
@@ -1413,39 +1397,39 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,1,Zalaegerszeg,38,21,8,9,76,47,71,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2001/02,2,Ferencváros,38,21,6,11,66,39,69,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2001/02,3,MTK,38,21,4,13,62,47,67,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,4,Dunaújváros FC,38,17,8,13,71,47,59,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",6 pontos a menos por não pagar uma transferência
+2001/02,4,Dunaújváros FC,38,17,8,13,71,47,59,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","6 pontos a menos por não pagar uma transferência; os 6 pontos descontados foram devolvidos (RSSSF: ""Dunaferr apparently had their 6 points reinstated""); os pontos da tabela já não têm o desconto"
 2001/02,5,Videoton,38,15,10,13,56,53,55,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2001/02,6,Újpest,38,14,8,16,65,69,50,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,7,Sopron,33,10,10,13,47,51,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,8,Győri ETO,33,9,11,13,45,57,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,9,Honvéd,33,10,8,15,40,63,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,10,Debrecen,33,7,15,11,34,45,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,11,Haladás,33,8,11,14,41,62,35,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2001/02,12,Vasas,33,6,9,18,42,65,27,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2001/02,7,Honvéd,38,12,11,15,51,70,47,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2001/02,8,Sopron,38,10,14,14,54,60,44,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2001/02,9,Debrecen,38,9,17,12,47,53,44,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2001/02,10,Győri ETO,38,10,14,14,51,64,44,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2001/02,11,Haladás,38,9,13,16,48,71,40,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2001/02,12,Vasas,38,7,11,20,51,78,32,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2002/03,1,MTK,32,20,6,6,59,34,66,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2002/03,2,Ferencváros,32,19,7,6,50,24,64,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2002/03,3,Debrecen,32,13,14,5,57,38,53,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2002/03,4,Újpest,32,15,7,10,54,41,52,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2002/03,5,Siófok,32,12,11,9,46,44,47,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2002/03,6,Győri ETO,32,9,9,14,41,50,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2002/03,7,Zalaegerszeg,22,8,6,8,37,36,30,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2002/03,8,Videoton,22,7,6,9,29,30,27,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2002/03,9,Sopron,22,6,5,11,33,36,23,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2002/03,10,Dunaújváros FC,22,4,6,12,28,43,18,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2002/03,11,Honvéd,22,4,3,15,27,51,15,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2002/03,12,Békéscsaba,22,4,2,16,25,59,14,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2002/03,7,Zalaegerszeg,32,15,8,9,62,49,53,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2002/03,8,Videoton,32,11,7,14,46,41,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2002/03,9,Sopron,32,9,9,14,47,54,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2002/03,10,Békéscsaba,32,9,5,18,42,71,32,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2002/03,11,Honvéd,32,8,5,19,43,66,29,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2002/03,12,Dunaújváros FC,32,4,8,20,37,72,20,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,1,Ferencváros,32,16,9,7,44,30,57,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,2,Újpest,32,15,11,6,48,29,56,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,3,Debrecen,32,16,8,8,51,32,56,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,4,Siófok,32,14,8,10,34,24,50,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,4,Siófok,32,14,8,10,34,24,50,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","não caiu: fusão: o Balaton FC (Siófok) fundiu-se com o Diósgyőri VTK, que seguiu em Miskolc como DVTK (RSSSF; D-73)"
 2003/04,5,Sopron,32,13,9,10,53,42,48,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,6,MTK,32,11,11,10,42,40,44,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,7,Pécsi MFC,22,6,9,7,19,21,27,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,8,Videoton,22,5,8,9,27,37,23,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,9,Zalaegerszeg,22,5,5,12,24,35,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,10,Győri ETO,22,5,5,12,23,38,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,11,Békéscsaba,22,4,7,11,23,34,19,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,12,Haladás,22,3,8,11,12,38,17,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,7,Pécsi MFC,32,9,13,10,36,37,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,8,Videoton,32,10,10,12,55,51,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,9,Zalaegerszeg,32,11,6,15,45,47,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,10,Győri ETO,32,10,6,16,36,54,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,11,Békéscsaba,32,8,8,16,36,50,32,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,12,Haladás,32,4,11,17,19,63,23,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2004/05,1,Debrecen,30,19,5,6,57,25,62,0,campeao,Wikipédia (ordem oficial),
 2004/05,2,Ferencváros,30,17,5,8,56,31,56,0,,Wikipédia (ordem oficial),
 2004/05,3,MTK,30,16,9,5,47,26,56,-1,,Wikipédia (ordem oficial),1 ponto a menos
@@ -1721,14 +1705,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,1,Ferencváros,33,23,5,5,80,30,74,0,campeao,Wikipédia (ordem oficial),
 2023/24,2,Paks,33,17,7,9,51,42,58,0,,Wikipédia (ordem oficial),
 2023/24,3,Puskás Akadémia,33,15,10,8,60,35,55,0,,Wikipédia (ordem oficial),
-2023/24,4,Videoton,33,15,6,12,54,41,51,0,,Wikipédia (ordem oficial),
+2023/24,4,Videoton,33,16,6,11,55,40,54,0,,Wikipédia (ordem oficial),
 2023/24,5,Debrecen,33,14,6,13,49,48,48,0,,Wikipédia (ordem oficial),
 2023/24,6,Kecskemét,33,13,6,14,45,45,45,0,,Wikipédia (ordem oficial),
 2023/24,7,Diósgyőr,33,12,9,12,50,56,45,0,,Wikipédia (ordem oficial),
 2023/24,8,MTK,33,12,8,13,43,62,44,0,,Wikipédia (ordem oficial),
 2023/24,9,Zalaegerszeg,33,12,7,14,54,60,43,0,,Wikipédia (ordem oficial),
 2023/24,10,Újpest,33,11,4,18,45,67,37,0,,Wikipédia (ordem oficial),
-2023/24,11,Kisvárda,33,10,4,19,41,54,34,0,rebaixado,Wikipédia (ordem oficial),
+2023/24,11,Kisvárda,33,9,4,20,40,55,31,0,rebaixado,Wikipédia (ordem oficial),
 2023/24,12,Mezőkövesd,33,5,6,22,31,63,21,0,rebaixado,Wikipédia (ordem oficial),
 2024/25,1,Ferencváros,33,20,9,4,64,31,69,0,campeao,Wikipédia (ordem oficial),
 2024/25,2,Puskás Akadémia,33,20,6,7,58,38,66,0,,Wikipédia (ordem oficial),

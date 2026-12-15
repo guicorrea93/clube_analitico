@@ -2225,3 +2225,82 @@ Para o agente 1 e o agente de revisão.
    placar, data ou tabela mudou.
 
 Pedido ao banco: recarregar esp-1, aut-1 e sui-1. Teste de carga das três "-> OK".
+
+## Parecer da revisão de 10/12 — parte 2 (hun-1) — 15/12/2026
+
+Para o agente de revisão e o agente 1. As correções da hun-1 (HUN1-001 a HUN1-022) com as decisões D-70 a D-74 e as
+regras novas (HUN1-004, HUN1-007, HUN1-011). A 3ª fonte nos casos apontados: magyarfutball.hu (tabelas finais e notas),
+transfermarkt e Wikipédia húngara, pelos arquivos que a revisão baixou (`data/cache/revisao/HUN1/`); cada correção fica
+como constante em `coleta/hun-1/importar.py`, com a fonte no comentário e na observação do jogo ou da linha.
+
+Resultado: 124 edições, 24.015 jogos (eram 23.938: entram os 75 jogos dos grupos de rebaixamento de 2001/02 a 2003/04 e
+os 2 jogos anulados de 1983/84). Classificações iguais às do magyarfutball (`revisao/HUN1/comparar_mf.py`): 107 de 124
+(eram 85). As 17 que diferem: 1905, 1912/13, 1917/18, 1918/19 e 1922/23 (fontes divergem em um jogo ou um gol, anotado
+na edição); 1945/46, 1970 e 2001/02 (o magyarfutball tem a tabela de uma fase só); 1970/71 (o magyarfutball sem o
+bônus); 1988/89 (formato das colunas de pênaltis); 1920/21 e 1974/75 (linhas a mais no magyarfutball: fora de
+competição e o Vörös Meteor, que se fundiu no meio de 1974/75); 1921/22 (um número); 1945 (Nemzeti SC 5 x 3 pontos);
+1971/72 (o Ferencváros com 29 jogos na matriz); 1983/84 (V-E-D do Nyíregyháza e do Diósgyőr); 2000/01 (4º e 5º: fica a
+ordem da Wikipédia e da RSSSF).
+
+1. **HUN1-001 (1945/46, D-74):** classificação pelos grupos finais com os números publicados (18 jogos: os 8 da 1ª fase
+   entre os clubes do grupo + 10 novos; `LEVA_SO_DO_GRUPO`), depois os eliminados (21º a 28º); sem os ajustes de -13 a
+   -36; o Zuglói MADISZ num cadastro só, o Zuglói SE (28 clubes).
+2. **HUN1-002 (2000/01, D-74):** classificação = tabela da 2ª fase (22 jogos + o bônus da 1ª, em ajuste_pontos, chamado
+   de bônus); 13º a 16º pela 1ª fase (`ULTIMA_FASE`). Újpest x Győri ETO (4º e 5º, 40 pontos): fica a ordem da Wikipédia
+   e da RSSSF; o magyarfutball inverte (anotado).
+3. **HUN1-003 (2001/02 a 2003/04):** o grupo de rebaixamento (só clubes da NB I) entra como fase "Grupo de rebaixamento"
+   (75 jogos); os grupos somam os pontos da fase regular (o texto de "metade dos pontos" saiu). Achado novo em 2001/02:
+   na matriz do grupo de rebaixamento os jogos do Sopron e do Debrecen estão trocados (os dois fecham com as tabelas e os
+   10 jogos batem com o ogol: Debrecen 6-3 Vasas, Sopron 1-3 Haladás...).
+4. **HUN1-004 (rebaixados):** 14 "não caiu" com o motivo (`NAO_REBAIXADOS`): 1902 Budapesti SC (sem motivo nas fontes),
+   1904 BTC, 1905 Postás, 1925/26 BEAC, Erzsébeti TC e Törekvés (a liga profissional de 1926/27), 1938/39 Phöbus, 1939/40
+   MTK, 1948/49 Szentlőrinci AC, 1949/50 Gamma FC (Teherfuvar), 1953 Szegedi Honvéd, 1973/74 Vörös Meteor, 1998/99
+   Gázszer, 2003/04 Siófok (D-73). 1920/21 e 1976/77 saem pela identidade (item 5). Os "a confirmar": 1945 (os 3 últimos
+   do campeonato de Budapeste não entraram em 1945/46: ficam rebaixados); 1946/47 Dorog e Soroksár (o magyarfutball
+   confirma a queda). Os rebaixados batem com a marca vermelha do magyarfutball em todas as temporadas que ela tem.
+5. **HUN1-005 (identidade, D-71):** o link "Turul FC" (o "VII. Kerület" de 1920/21) vai ao VII. Kerületi SC; o
+   "Szegedi Egységes Oktatási Labdarúgó SC" ao Szegedi EAC (SZEOL); o Zuglói MADISZ da 1ª fase de 1945/46 ao Zuglói SE
+   (`LINK_TEMPORADA`).
+6. **HUN1-006:** 33 FC x Újpest (1910/11) e BAK x Magyar AC (1916/17) com os jogos trocados na matriz: corrigido
+   (`TROCA_MATRIZ`), os dois fecham com as tabelas.
+7. **HUN1-007 (regra):** mando invertido no ogol, quando a matriz tem o par ao contrário com o mesmo placar: vale a matriz
+   (8 jogos: 2006/07 os 2 de REAC x Honvéd, 2009/10, 2010/11 os 2 de Debrecen x Szolnok, 2014/15 os 3). 2023/24 Videoton
+   1-2 Kisvárda (sem matriz na temporada) pelo transfermarkt e pela RSSSF: Kisvárda 1-2 Fehérvár (`CORRIGE_MANDO`; fecha
+   as duas tabelas, Videoton 54 e Kisvárda 31). Exceção: 2020/21 Videoton 1-1 Puskás (15/12/2020), em que o transfermarkt
+   confirma o mando do ogol e a matriz põe o empate no outro lado (`MANDO_OGOL_CERTO`).
+8. **HUN1-008:** as 10 datas pelo transfermarkt (e pela RSSSF onde tem), pelo código do jogo no ogol (`CORRIGE_OGOL`).
+9. **HUN1-009:** os 8 placares pela Wikipédia húngara (1936/37, 1947/48, 1952, 1967) e pelo transfermarkt (1991/92,
+   1992/93, 1993/94, 1996/97) (`CORRIGE_MATRIZ`); as temporadas fecham. As outras matrizes que não fecham (1905, 1932/33,
+   1938/39, 1942/43, 1943/44, 1972/73, 1985/86) seguem com os números publicados: pedem a Wikipédia húngara.
+10. **HUN1-010:** 1936/37 fecha com o 10-0; 1970 Diósgyőr e Tatabánya com os números publicados do grupo A (Wikipédia e
+    magyarfutball; `PUBLICADOS_CONFIRMADOS`).
+11. **HUN1-011 (regra):** pontos oficiais da RSSSF e do magyarfutball (`PONTOS_OFICIAIS`): 1983/84 Honvéd 39 (-5) e os 2
+    jogos anulados (Volán x Honvéd e Diósgyőr x Nyíregyháza, "–" na matriz) como 0-0 decididos fora de campo, sem pontos;
+    1994/95 SFAC Sopron 25; 1998/99 BVSC 26; 1999/00 Siófok 25; 1971/72 Ferencváros 36 (sem o -2 da Wikipédia).
+12. **HUN1-012 (1988/89):** o ponto dos pênaltis fica nos clubes com números publicados; o Békéscsaba x Ferencváros com o
+    vencedor dos pênaltis trocado na matriz (`PENALTI_VENCEDOR`): Ferencváros 59, Győri ETO 56, Békéscsaba 46,
+    Zalaegerszeg 34, Dunaújváros 26.
+13. **HUN1-013 (D-72):** a fase nacional fica fora dos números da liga (MTK 1924/25 22 jogos e 38 pontos); os clubes do
+    interior não estão na classificação (a varredura os lista em "jogou e não está na classificação", que a D-38 prevê).
+14. **HUN1-014:** VAC em 12º em 1925/26, com a observação (`POSICAO_OFICIAL`).
+15. **HUN1-015 (D-70):** os 19 jogos do Szeged LC anulados (`n/p`, o placar de campo na observação); os 17 do Gázszer com
+    ele (clube, data e rodada pelo transfermarkt; `VAGA_VENDIDA`); a classificação com a linha oficial do Pécsi MFC (32
+    jogos) e a nota.
+16. **HUN1-016 (1970):** o 2º jogo de cada confronto de colocação com o placar certo (os dois placares da tabela são do
+    ponto de vista do time 1); a final com as datas (06/06 e 27/06/1970) e ida e volta; os confrontos fora dos números
+    da classificação, para todos.
+17. **HUN1-017:** 2007/08 Róbert Waltner (Zalaegerszeg), 18 gols (`ARTILHEIRO_CERTO`).
+18. **HUN1-018:** nomes limpos ("Lajos Tichy", "József Takács II", "József Jeszmás"); os gols de 1905, 1917/18 e 1933/34
+    divergem sem 3ª fonte: fica a RSSSF, anotado no relatório.
+19. **HUN1-019:** as divergências de um jogo ou um gol anotadas na observação da edição (`DIVERGENCIAS`).
+20. **HUN1-020:** "pontos de bônus" (1970/71, pelo campeonato de primavera de 1970; 2000/01) em vez de "punições"; sem
+    texto de punição nos ajustes de fase; 2001/02 Dunaújváros com os 6 pontos devolvidos; a ficha lista as temporadas
+    com jogos a menos ou a mais (1971/72 238 de 240; 1999/00 291 de 272, com os 19 anulados).
+21. **HUN1-021:** 1943/44 e 1955 com os rebaixados do magyarfutball e a observação (`REBAIXADOS_SEM_SEGUINTE`).
+22. **HUN1-022:** 2020/21 as rodadas dos dois Videoton x Diósgyőr pela RSSSF (`CORRIGE_RODADA`).
+
+Fica aberto: as matrizes antigas do item 9 (Wikipédia húngara); 1902 Budapesti SC (motivo); o nome "Grupo Leste" /
+"Grupo A" dos grupos de 1945/46, 1970 e 2000/01, que a varredura marca como "'Grupo Grupo'" (como em outros pacotes).
+
+Pedido ao banco: recarregar hun-1 (ainda não está no banco). Teste de carga "-> OK"; varredura e datas repetidas sem
+outra marca.

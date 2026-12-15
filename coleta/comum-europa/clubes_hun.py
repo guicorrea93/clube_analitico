@@ -8,7 +8,10 @@ Kolozsvári AC (Cluj-Napoca), ROU; Újvidéki AC (Novi Sad), SRB; VSS Košice, S
 Identidade (09/12/2026): pelo alvo do link da Wikipédia em cada temporada (LINKS), seguindo os redirecionamentos. Pelos
 links, são o mesmo clube: Kispest, Kispest-Honvéd e Budapest Honvéd; Videoton, Fehérvár e Vidi; MTK, Hungária, Bástya e
 Vörös Lobogó; Dunaferr e Dunaújváros FC (1952); Salgótarjáni SE e Salgótarjáni BTC (o link "Salgótarján", à cidade,
-também). Separados: Dunaújváros FC (1952) e Dunaújváros PASE (1998); Szegedi AK, Szegedi EAC, Szegedi EOL e Szeged LC.
+também). Separados: Dunaújváros FC (1952) e Dunaújváros PASE (1998); Szegedi AK, Szegedi EAC e Szeged LC. O SZEOL
+(Szegedi EOL, 1975/76-1976/77) é o Szegedi EAC (HUN1-005). Zugló (D-71): o VII. Kerületi SC (1920/21-1921/22, o artigo
+"Turul FC") e o Zuglói AC (até a fusão de 1923, que continua o Zuglói AC) são dois cadastros; o Zuglói MADISZ de 1945 e
+1945/46 é o Zuglói SE (na 1ª fase de 1945/46 o link vai ao Zuglói AC: corrigido no importador, LINK_TEMPORADA).
 Correções aos links: o artigo do Dunaújváros PASE (1998), usado em 1969, 1977/78 e de 1998/99 a 2002/03, é o clube de
 1952 (o PASE só jogou a 1ª divisão em 2014/15); o "MOGÜRT" de 1947/48 ligado à fábrica Ikarus na matriz é o FőTAXI da
 tabela; "FC Nagykanizsa" e "Nagykanizsai Olajbányász" são o mesmo time em 1994/95 ("Nagykanizsa"). Szombathelyi AK,
@@ -104,14 +107,14 @@ LINKS = {
     'SZEOL': 'Szegedi EAC', 'Sabaria FC': 'Sabaria', 'Salgótarján': 'Salgótarján', 'Salgótarjáni BTC': 'Salgótarján',
     'Salgótarjáni SE': 'Salgótarján', 'Siofoki Bányász': 'Siófok', 'Somogy FC': 'Somogy FC', 'Soroksár FC': 'Soroksár',
     'Szeged LC': 'Szeged LC', 'Szegedi AK': 'Szegedi AK', 'Szegedi EAC': 'Szegedi EAC', 'Szegedi EOL': 'Szegedi EAC',
-    'Szegedi Egységes Oktatási Labdarúgó SC': 'Szegedi EOL', 'Szegedi Honvéd SE': 'Szegedi Honvéd',
+    'Szegedi Egységes Oktatási Labdarúgó SC': 'Szegedi EAC', 'Szegedi Honvéd SE': 'Szegedi Honvéd',
     'Szegedi VSE': 'Szegedi VSE', 'Szentlőrinci AC': 'Szentlőrinci AC', 'Szolnoki Légierő SK': 'Szolnoki Légierő',
     'Szolnoki MÁV': 'Szolnoki MÁV', 'Szolnoki MÁV FC': 'Szolnoki MÁV', 'Szombathely Lokomotív': 'Haladás',
     'Szombathelyi Haladas': 'Haladás', 'Szombathelyi Haladás': 'Haladás', 'Szombathelyi Haladás VSE': 'Haladás',
     'Székesfehérvári MÁV Előre SC': 'MÁV Előre', 'Szürketaxi FC': 'Szürketaxi', 'Tatabánya FC': 'Tatabánya',
     'Tatabányai Bányász SC': 'Tatabánya', 'Tatabányai SC': 'Tatabánya', 'Terézvárosi TC': 'Terézvárosi TC',
     'Testvériség SE': 'Testvériség', 'Tiszakécske FC': 'Tiszakécske', 'Tokodi Üveggyári SC': 'Tokodi Üveggyár',
-    'Tungsram SC': 'Tungsram', 'Turul FC': 'Zuglói AC', 'Typographia SC': 'Typographia', 'Törekvés SE': 'Törekvés',
+    'Tungsram SC': 'Tungsram', 'Turul FC': 'VII. Kerületi SC', 'Typographia SC': 'Typographia', 'Törekvés SE': 'Törekvés',
     'VII. Kerületi SC': 'VII. Kerületi SC', 'Vasas SC': 'Vasas', 'Veszprémi LC': 'Veszprém', 'Videoton FC': 'Videoton',
     'Videoton SC': 'Videoton', 'Vidi FC': 'Videoton', 'Volán FC': 'Volán', 'Vác FC': 'Vác', 'Vác-Újbuda LTC': 'Vác',
     'Váci Izzó': 'Vác', 'Vívó és Atlétikai Club': 'VAC', 'Vörös Meteor Egyetértés SK': 'Vörös Meteor',

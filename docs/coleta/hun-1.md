@@ -4,16 +4,17 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 **Edições:** 124, de 1901 a 2025/26: os 124 títulos que a federação (MLSZ) reconhece, como a lista da RSSSF (com os campeonatos da guerra de 1916/17 a 1918/19 e os de ano civil de 1945, 1950 a 1957 e 1963 a 1970). Ficam de fora 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados) e 2026/27 (em andamento).
 
-**Total:** 23938 jogos, 75637 gols, 115 clubes. Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga). Sem datas antes de 2000/01 (o ogol só tem os jogos desde então).
+**Total:** 24015 jogos, 75847 gols, 114 clubes. Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga). Sem datas antes de 2000/01 (o ogol só tem os jogos desde então).
 
 **Fontes:**
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos até 1999/00 e em 2000/01 e 2001/02, cujas fases o ogol não separa), tabelas (ordem oficial, punições) e confrontos de colocação de 1970;
 - ogol (zerozero): base dos jogos desde 2002/03, com data, hora e rodada; datas de 2000/01 e 2001/02; calendários em `data/cache/ogol-hun-1/`;
-- RSSSF: tabelas de todas as temporadas (páginas por década, honghist1900 a honghist1980, e a de cada temporada desde 1992/93), a fase nacional da era amadora, lista de campeões e de artilheiros.
+- RSSSF: tabelas de todas as temporadas (páginas por década, honghist1900 a honghist1980, e a de cada temporada desde 1992/93), a fase nacional da era amadora, lista de campeões e de artilheiros;
+- 3ª fonte nos casos que a revisão de 10/12 apontou (HUN1): magyarfutball.hu (tabelas finais oficiais e as notas de cada temporada: punições, fusões, desistências), transfermarkt (datas, mandos e os jogos do Gázszer em 1999/00) e a Wikipédia húngara (placares da matriz); cada correção fica no código com a fonte.
 
-**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Quando os jogos da matriz não fecham e as duas tabelas concordam entre si, a classificação final fica com os números publicados (observação na linha); um placar invertido na matriz só é corrigido quando, com isso, os dois clubes fecham com as duas tabelas. W.O. ("+:-" na matriz): 3-0 para o vencedor, sem gols nas tabelas (`awd`). Pontos 2-1-0; 3-1-0 em 1988/89 (com o empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor), em 1989/90 e desde 1994/95. Rebaixado = clube que não está na 1ª divisão na temporada seguinte. Era amadora (1901 a 1925/26): a liga de Budapeste; a fase nacional contra os campeões do interior (1908/09, 1922/23 a 1925/26, pela RSSSF, sem data e sem mando) entra depois, fora da tabela.
+**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Quando os jogos da matriz não fecham e as duas tabelas concordam entre si, a classificação final fica com os números publicados (observação na linha); um placar invertido na matriz só é corrigido quando, com isso, os dois clubes fecham com as duas tabelas. W.O. ("+:-" na matriz): 3-0 para o vencedor, sem gols nas tabelas (`awd`). Pontos 2-1-0; 3-1-0 em 1988/89 (com o empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor), em 1989/90 e desde 1994/95. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo: fusão, extinção, desistência ou vaga vendida viram "não caiu" com o motivo (NAO_REBAIXADOS, pelas notas do magyarfutball); em 1943/44 e 1955 (a temporada seguinte foi abandonada), quem o magyarfutball dá como caído. Punição que a Wikipédia não tem só entra com a 3ª fonte (RSSSF e magyarfutball). Mando invertido no ogol: quando a matriz da Wikipédia tem o par ao contrário com o mesmo placar, vale a matriz (o transfermarkt desempata quando é preciso). Era amadora (1901 a 1925/26): a liga de Budapeste; a fase nacional contra os campeões do interior (1908/09, 1922/23 a 1925/26, pela RSSSF, sem data e sem mando) é uma fase à parte, fora dos números da liga (D-72). Temporadas com fases (1945/46 e 2000/01): a classificação é a tabela publicada da última fase (D-74); de 2001/02 a 2003/04, os grupos do título e de rebaixamento somam os pontos da fase regular.
 
-**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 62 tabelas, saldo em 59, confronto direto em 12).
+**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 65 tabelas, saldo em 61, confronto direto em 10).
 
 | Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|
@@ -24,22 +25,22 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 1905 | 9 | 71 | 304 | 0 | 0 / 1 | Ferencváros | — |
 | 1906/07 | 8 | 56 | 324 | 0 | 2 / 0 | Ferencváros | — |
 | 1907/08 | 9 | 72 | 359 | 0 | 2 / 0 | MTK | — |
-| 1908/09 | 10 | 73 | 308 | 0 | 2 / 0 | Ferencváros | — |
+| 1908/09 | 9 | 73 | 308 | 0 | 2 / 0 | Ferencváros | — |
 | 1909/10 | 9 | 72 | 276 | 0 | 2 / 0 | Ferencváros | — |
 | 1910/11 | 10 | 90 | 341 | 0 | 0 / 2 | Ferencváros | 33 FC -2 pontos |
 | 1911/12 | 10 | 90 | 330 | 0 | 2 / 0 | Ferencváros | — |
 | 1912/13 | 10 | 90 | 356 | 0 | 2 / 0 | Ferencváros | — |
 | 1913/14 | 10 | 90 | 331 | 0 | 2 / 0 | MTK | — |
-| 1916/17 | 12 | 132 | 492 | 0 | 0 / 2 | MTK | — |
+| 1916/17 | 12 | 132 | 492 | 0 | 2 / 0 | MTK | — |
 | 1917/18 | 12 | 132 | 491 | 0 | 2 / 0 | MTK | — |
 | 1918/19 | 12 | 129 | 416 | 0 | 0 / 2 | MTK | — |
 | 1919/20 | 15 | 210 | 533 | 0 | 2 / 0 | MTK | — |
 | 1920/21 | 13 | 156 | 385 | 0 | 2 / 0 | MTK | — |
 | 1921/22 | 12 | 132 | 327 | 0 | 2 / 0 | MTK | — |
-| 1922/23 | 13 | 133 | 349 | 0 | 2 / 0 | MTK | — |
-| 1923/24 | 13 | 134 | 322 | 0 | 2 / 0 | MTK | — |
-| 1924/25 | 18 | 141 | 376 | 0 | 1 / 1 | MTK | — |
-| 1925/26 | 18 | 138 | 507 | 0 | 2 / 0 | Ferencváros | — |
+| 1922/23 | 12 | 133 | 349 | 0 | 2 / 0 | MTK | — |
+| 1923/24 | 12 | 134 | 322 | 0 | 2 / 0 | MTK | — |
+| 1924/25 | 12 | 141 | 376 | 0 | 1 / 1 | MTK | — |
+| 1925/26 | 12 | 138 | 507 | 0 | 2 / 0 | Ferencváros | — |
 | 1926/27 | 10 | 90 | 315 | 0 | 2 / 0 | Ferencváros | — |
 | 1927/28 | 12 | 132 | 521 | 0 | 2 / 0 | Ferencváros | — |
 | 1928/29 | 12 | 132 | 506 | 0 | 2 / 0 | MTK | — |
@@ -50,7 +51,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 1933/34 | 12 | 132 | 567 | 0 | 2 / 0 | Ferencváros | — |
 | 1934/35 | 12 | 132 | 523 | 0 | 2 / 0 | Újpest | — |
 | 1935/36 | 14 | 182 | 808 | 0 | 1 / 1 | MTK | Miskolci AK -2 pontos |
-| 1936/37 | 14 | 182 | 805 | 0 | 0 / 2 | MTK | — |
+| 1936/37 | 14 | 182 | 815 | 0 | 1 / 1 | MTK | — |
 | 1937/38 | 14 | 182 | 797 | 0 | 2 / 0 | Ferencváros | — |
 | 1938/39 | 14 | 182 | 831 | 0 | 0 / 2 | Újpest | — |
 | 1939/40 | 14 | 182 | 712 | 0 | 2 / 0 | Ferencváros | — |
@@ -59,14 +60,14 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 1942/43 | 16 | 240 | 1057 | 0 | 0 / 2 | Csepel | — |
 | 1943/44 | 16 | 240 | 987 | 0 | 0 / 2 | Nagyváradi AC | — |
 | 1945 | 12 | 132 | 732 | 0 | 2 / 0 | Újpest | — |
-| 1945/46 | 29 | 464 | 2206 | 0 | 2 / 3 | Újpest | — |
+| 1945/46 | 28 | 464 | 2206 | 0 | 2 / 3 | Újpest | — |
 | 1946/47 | 16 | 240 | 944 | 0 | 2 / 0 | Újpest | — |
-| 1947/48 | 17 | 272 | 916 | 0 | 0 / 2 | Csepel | — |
+| 1947/48 | 17 | 272 | 917 | 0 | 2 / 0 | Csepel | — |
 | 1948/49 | 16 | 240 | 1020 | 0 | 2 / 0 | Ferencváros | — |
 | 1949/50 | 16 | 240 | 945 | 0 | 2 / 0 | Honvéd | — |
 | 1950 | 16 | 120 | 479 | 0 | 1 / 1 | Honvéd | — |
 | 1951 | 14 | 182 | 640 | 0 | 2 / 0 | MTK | — |
-| 1952 | 14 | 182 | 677 | 0 | 0 / 2 | Honvéd | — |
+| 1952 | 14 | 182 | 678 | 0 | 2 / 0 | Honvéd | — |
 | 1953 | 14 | 182 | 629 | 0 | 2 / 0 | MTK | — |
 | 1954 | 14 | 182 | 669 | 0 | 2 / 0 | Honvéd | — |
 | 1955 | 14 | 182 | 640 | 0 | 2 / 0 | Honvéd | — |
@@ -81,12 +82,12 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 1964 | 14 | 182 | 527 | 0 | 2 / 0 | Ferencváros | — |
 | 1965 | 14 | 182 | 504 | 0 | 1 / 1 | Vasas | — |
 | 1966 | 14 | 182 | 547 | 0 | 2 / 0 | Vasas | — |
-| 1967 | 16 | 240 | 775 | 0 | 0 / 2 | Ferencváros | — |
+| 1967 | 16 | 240 | 774 | 0 | 2 / 0 | Ferencváros | — |
 | 1968 | 16 | 240 | 690 | 0 | 2 / 0 | Ferencváros | — |
 | 1969 | 16 | 240 | 670 | 0 | 2 / 0 | Újpest | — |
 | 1970 | 16 | 128 | 344 | 0 | 1 / 2 | Újpest | — |
-| 1970/71 | 16 | 240 | 656 | 0 | 2 / 0 | Újpest | Újpest +8 pontos; Ferencváros +8 pontos; Vasas +6 pontos; Honvéd +7 pontos; MTK +7 pontos; Csepel +6 pontos; Salgótarján +2 pontos; Tatabánya +4 pontos; Győri ETO +1 pontos; Videoton +3 pontos; Pécsi MFC +5 pontos; Diósgyőr +5 pontos; Haladás +3 pontos; Komló +2 pontos; Dunaújváros FC +4 pontos; Szegedi EAC +1 pontos |
-| 1971/72 | 16 | 238 | 666 | 0 | 0 / 2 | Újpest | Ferencváros -2 pontos; MTK -2 pontos; Vörös Meteor -2 pontos |
+| 1970/71 | 16 | 240 | 656 | 0 | 2 / 0 | Újpest | — |
+| 1971/72 | 16 | 238 | 666 | 0 | 0 / 2 | Újpest | MTK -2 pontos; Vörös Meteor -2 pontos |
 | 1972/73 | 16 | 240 | 670 | 0 | 0 / 2 | Újpest | — |
 | 1973/74 | 16 | 240 | 608 | 0 | 2 / 0 | Újpest | — |
 | 1974/75 | 15 | 210 | 551 | 0 | 2 / 0 | Újpest | — |
@@ -98,7 +99,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 1980/81 | 18 | 306 | 821 | 0 | 2 / 0 | Ferencváros | — |
 | 1981/82 | 18 | 306 | 904 | 0 | 2 / 0 | Győri ETO | — |
 | 1982/83 | 16 | 240 | 751 | 0 | 2 / 0 | Győri ETO | — |
-| 1983/84 | 16 | 238 | 669 | 0 | 0 / 2 | Honvéd | — |
+| 1983/84 | 16 | 240 | 669 | 0 | 0 / 2 | Honvéd | — |
 | 1984/85 | 16 | 240 | 639 | 0 | 2 / 0 | Honvéd | — |
 | 1985/86 | 16 | 240 | 607 | 0 | 0 / 2 | Honvéd | — |
 | 1986/87 | 16 | 240 | 585 | 0 | 2 / 0 | MTK | — |
@@ -106,19 +107,19 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 1988/89 | 16 | 240 | 605 | 0 | 0 / 1 | Honvéd | — |
 | 1989/90 | 16 | 240 | 520 | 0 | 1 / 0 | Újpest | — |
 | 1990/91 | 16 | 240 | 545 | 0 | 1 / 0 | Honvéd | — |
-| 1991/92 | 16 | 240 | 596 | 0 | 0 / 1 | Ferencváros | — |
-| 1992/93 | 16 | 240 | 595 | 0 | 0 / 2 | Honvéd | — |
-| 1993/94 | 16 | 240 | 658 | 0 | 0 / 2 | Vác | — |
+| 1991/92 | 16 | 240 | 600 | 0 | 1 / 0 | Ferencváros | — |
+| 1992/93 | 16 | 240 | 597 | 0 | 2 / 0 | Honvéd | — |
+| 1993/94 | 16 | 240 | 659 | 0 | 2 / 0 | Vác | — |
 | 1994/95 | 16 | 240 | 683 | 0 | 1 / 1 | Ferencváros | Győri ETO -3 pontos |
 | 1995/96 | 16 | 240 | 678 | 0 | 1 / 1 | Ferencváros | Pécsi MFC -3 pontos |
-| 1996/97 | 18 | 306 | 843 | 0 | 0 / 2 | MTK | — |
+| 1996/97 | 18 | 306 | 842 | 0 | 2 / 0 | MTK | — |
 | 1997/98 | 18 | 306 | 850 | 0 | 1 / 0 | Újpest | — |
 | 1998/99 | 18 | 306 | 859 | 0 | 1 / 1 | MTK | — |
-| 1999/00 | 18 | 291 | 778 | 0 | 0 / 1 | Dunaújváros FC | — |
-| 2000/01 | 16 | 244 | 750 | 0 | 3 / 0 | Ferencváros | Ferencváros +4 pontos; Dunaújváros FC +5 pontos; Vasas +4 pontos; Újpest +5 pontos; Győri ETO +2 pontos; MTK +6 pontos; Honvéd +1 pontos; Videoton +2 pontos; Sopron +3 pontos; Zalaegerszeg +1 pontos; Debrecen +3 pontos; Tatabánya +6 pontos |
-| 2001/02 | 12 | 213 | 645 | 0 | 2 / 0 | Zalaegerszeg | Dunaújváros FC -6 pontos |
-| 2002/03 | 12 | 162 | 486 | 0 | 2 / 0 | MTK | — |
-| 2003/04 | 12 | 162 | 400 | 0 | 2 / 0 | Ferencváros | — |
+| 1999/00 | 18 | 291 | 721 | 0 | 0 / 1 | Dunaújváros FC | — |
+| 2000/01 | 16 | 244 | 750 | 0 | 3 / 0 | Ferencváros | — |
+| 2001/02 | 12 | 228 | 698 | 0 | 3 / 0 | Zalaegerszeg | — |
+| 2002/03 | 12 | 192 | 584 | 0 | 3 / 0 | MTK | — |
+| 2003/04 | 12 | 192 | 499 | 0 | 3 / 0 | Ferencváros | — |
 | 2004/05 | 16 | 240 | 681 | 0 | 2 / 0 | Debrecen | MTK -1 pontos; Videoton -3 pontos; Békéscsaba -15 pontos |
 | 2005/06 | 16 | 240 | 707 | 0 | 2 / 0 | Debrecen | — |
 | 2006/07 | 16 | 240 | 677 | 0 | 2 / 0 | Debrecen | Újpest -3 pontos |
@@ -138,7 +139,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 | 2020/21 | 12 | 198 | 597 | 0 | 2 / 0 | Ferencváros | — |
 | 2021/22 | 12 | 198 | 562 | 0 | 2 / 0 | Ferencváros | — |
 | 2022/23 | 12 | 198 | 530 | 0 | 2 / 0 | Ferencváros | — |
-| 2023/24 | 12 | 198 | 603 | 0 | 0 / 2 | Ferencváros | — |
+| 2023/24 | 12 | 198 | 603 | 0 | 2 / 0 | Ferencváros | — |
 | 2024/25 | 12 | 198 | 553 | 0 | 2 / 0 | Ferencváros | — |
 | 2025/26 | 12 | 198 | 594 | 0 | 2 / 0 | Győri ETO | — |
 
@@ -151,6 +152,8 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 ### 1902
 
 - tabela da Wikipédia x jogos — MÚE tabela [8, 1, 1, 6, 7, 8, 3] jogos [8, 1, 1, 6, 7, 5, 3] (a tabela da RSSSF fecha com os jogos)
+- Budapesti SC não está na temporada seguinte, mas não caiu: não está em 1903, quando a 1ª divisão passou de 5 para 8 clubes; as fontes (Wikipédia, RSSSF, magyarfutball) não dizem por quê (o clube acabou em 1905, pela en.wikipedia)
+- rebaixados (—) diferentes da marca da Wikipédia (Budapesti SC)
 - artilheiro com o clube sem cadastro na lista da RSSSF: Miltiades Manno (Budapesti FC)
 
 ### 1903
@@ -159,14 +162,15 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1904
 
-- sem ocorrências
+- BTC não está na temporada seguinte, mas não caiu: não se inscreveu para 1905, alegando os compromissos internacionais (magyarfutball, 1905)
 
 ### 1905
 
 - tabela da Wikipédia x jogos — 33 FC tabela [16, 5, 2, 9, 15, 42, 12] jogos [16, 4, 2, 10, 15, 42, 10]
 - tabela da Wikipédia x jogos — MAFC tabela [16, 1, 0, 15, 6, 70, 2] jogos [16, 2, 0, 14, 6, 70, 4]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- rebaixados (MAFC, MÚE, Postás) diferentes da marca da Wikipédia (MAFC, MÚE)
+- Postás não está na temporada seguinte, mas não caiu: deixou a federação e o campeonato depois que o título de 1905 lhe foi tirado na mesa (magyarfutball, 1906/07)
+- artilheiro: as fontes divergem nos gols, sem 3ª fonte; fica a RSSSF (Károly: 23 gols na RSSSF e 15 na Wikipédia húngara)
 
 ### 1906/07
 
@@ -188,14 +192,9 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 - tabela da Wikipédia x jogos — BTC tabela [18, 7, 4, 7, 29, 33, 18] jogos [18, 7, 4, 7, 28, 33, 18]
 - tabela da Wikipédia x jogos — Magyar AC tabela [18, 8, 1, 9, 32, 35, 17] jogos [18, 8, 1, 9, 32, 34, 17]
-- tabela da Wikipédia x jogos — 33 FC tabela [18, 4, 5, 9, 18, 37, 11] jogos [18, 2, 4, 12, 23, 51, 6]
-- tabela da Wikipédia x jogos — Újpest tabela [18, 2, 4, 12, 23, 51, 8] jogos [18, 4, 5, 9, 18, 37, 13]
 - tabela da RSSSF x jogos — BTC tabela [18, 7, 4, 7, 29, 33, 18] jogos [18, 7, 4, 7, 28, 33, 18]
 - tabela da RSSSF x jogos — Magyar AC tabela [18, 8, 1, 9, 32, 35, 17] jogos [18, 8, 1, 9, 32, 34, 17]
-- tabela da RSSSF x jogos — 33 FC tabela [18, 4, 5, 9, 18, 37, 11] jogos [18, 2, 4, 12, 23, 51, 6]
-- tabela da RSSSF x jogos — Újpest tabela [18, 2, 4, 12, 23, 51, 8] jogos [18, 4, 5, 9, 18, 37, 13]
-- os jogos da matriz não fecham com as tabelas publicadas em 4 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 3 posições (ex.: ['Nemzeti SC', '33 FC'])
+- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 
 ### 1911/12
 
@@ -211,15 +210,11 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1916/17
 
-- tabela da Wikipédia x jogos — BAK tabela [22, 8, 2, 12, 31, 52, 18] jogos [22, 7, 4, 11, 47, 53, 18]
-- tabela da Wikipédia x jogos — Magyar AC tabela [22, 7, 4, 11, 47, 53, 18] jogos [22, 8, 2, 12, 31, 52, 18]
-- tabela da RSSSF x jogos — BAK tabela [22, 8, 2, 12, 31, 52, 18] jogos [22, 7, 4, 11, 47, 53, 18]
-- tabela da RSSSF x jogos — Magyar AC tabela [22, 7, 4, 11, 47, 53, 18] jogos [22, 8, 2, 12, 31, 52, 18]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['BAK', 'Magyar AC'])
 
 ### 1917/18
 
-- sem ocorrências
+- artilheiro: as fontes divergem nos gols, sem 3ª fonte; fica a RSSSF (Schaffer: 42 na RSSSF e 46 na Wikipédia húngara)
 
 ### 1918/19
 
@@ -252,7 +247,11 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1925/26
 
-- sem ocorrências
+- VAC em 12º: perdeu os pontos por irregularidades graves, foi posto em último e suspenso por um ano (magyarfutball); a Wikipédia o deixa em 10º
+- BEAC não está na temporada seguinte, mas não caiu: amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball não o marca como saído)
+- Erzsébeti TC não está na temporada seguinte, mas não caiu: amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball não o marca como saído)
+- Törekvés não está na temporada seguinte, mas não caiu: amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball não o marca como saído)
+- rebaixados (VAC) diferentes da marca da Wikipédia (BEAC, Erzsébeti TC, Törekvés, VAC)
 
 ### 1926/27
 
@@ -288,7 +287,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1933/34
 
-- sem ocorrências
+- artilheiro: as fontes divergem nos gols, sem 3ª fonte; fica a RSSSF (Toldi: 24 na RSSSF e 27 na Wikipédia húngara)
 
 ### 1934/35
 
@@ -304,14 +303,10 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1936/37
 
-- tabela da Wikipédia x jogos — MTK tabela [26, 20, 3, 3, 95, 34, 43] jogos [26, 19, 4, 3, 85, 34, 42]
-- tabela da Wikipédia x jogos — Soroksár tabela [26, 0, 2, 24, 14, 51, 2] jogos [26, 0, 3, 23, 14, 41, 3]
-- tabela da RSSSF x jogos — MTK tabela [22, 20, 3, 3, 95, 34, 43] jogos [26, 19, 4, 3, 85, 34, 42]
+- tabela da RSSSF x jogos — MTK tabela [22, 20, 3, 3, 95, 34, 43] jogos [26, 20, 3, 3, 95, 34, 43] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Ferencváros tabela [22, 20, 2, 4, 102, 32, 42] jogos [26, 20, 2, 4, 102, 32, 42] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Újpest tabela [22, 17, 3, 6, 101, 39, 37] jogos [26, 17, 3, 6, 101, 39, 37] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Phöbus tabela [22, 17, 2, 7, 54, 31, 36] jogos [26, 17, 2, 7, 54, 31, 36] (a tabela da Wikipédia fecha com os jogos)
-- tabela da RSSSF x jogos — Soroksár tabela [26, 0, 2, 24, 14, 51, 2] jogos [26, 0, 3, 23, 14, 41, 3]
-- os jogos da matriz não fecham com as tabelas publicadas em 1 clubes: a classificação final fica com os números publicados (observação na linha)
 
 ### 1937/38
 
@@ -324,11 +319,11 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - tabela da RSSSF x jogos — MTK tabela [26, 18, 5, 3, 74, 32, 41] jogos [26, 18, 5, 3, 74, 33, 41]
 - tabela da RSSSF x jogos — Bocskai tabela [26, 4, 5, 17, 33, 80, 13] jogos [26, 4, 5, 17, 34, 80, 13]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- rebaixados (Phöbus, Salgótarján, Zuglói SE) diferentes da marca da Wikipédia (Salgótarján, Zuglói SE)
+- Phöbus não está na temporada seguinte, mas não caiu: 8º de 14; em 1939 o Phöbus FC virou Phöbus SE e não jogou 1939/40 (en.wikipedia; o magyarfutball não o marca como saído)
 
 ### 1939/40
 
-- sem ocorrências
+- MTK não está na temporada seguinte, mas não caiu: o clube (Hungária) foi dissolvido em 1940 pelas leis antijudaicas e voltou em 1945 (o magyarfutball não o marca como saído)
 
 ### 1940/41
 
@@ -362,27 +357,12 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1945/46
 
+- classificação pelos grupos finais (o do título, 1º a 10º, e o de rebaixamento, 11º a 20º, com os números publicados: os 8 jogos da 1ª fase entre os clubes do grupo mais os 10 novos), depois os eliminados na 1ª fase (11º a 14º de cada grupo regional, 21º a 28º) (D-74)
 - tabela (Grupo Leste) da Wikipédia x jogos — Salgótarján tabela [26, 9, 5, 12, 56, 61, 23] jogos [26, 9, 5, 12, 56, 64, 23] (a tabela da RSSSF fecha com os jogos)
-- tabela da Wikipédia x jogos — Újpest tabela [18, 14, 3, 1, 71, 23, 31] jogos [10, 6, 3, 1, 37, 13, 15]
-- tabela da Wikipédia x jogos — Vasas tabela [18, 11, 2, 5, 41, 37, 24] jogos [10, 8, 0, 2, 24, 14, 16]
-- tabela da Wikipédia x jogos — Csepel tabela [18, 9, 2, 7, 60, 59, 20] jogos [10, 4, 0, 6, 36, 45, 8]
-- tabela da Wikipédia x jogos — Szegedi AK tabela [18, 8, 1, 9, 47, 47, 17] jogos [10, 5, 1, 4, 29, 27, 11]
-- tabela da Wikipédia x jogos — Ferencváros tabela [18, 6, 4, 8, 39, 41, 16] jogos [10, 2, 3, 5, 19, 24, 7]
-- tabela da Wikipédia x jogos — MTK tabela [18, 6, 3, 9, 45, 46, 15] jogos [10, 5, 1, 4, 31, 25, 11]
-- tabela da Wikipédia x jogos — Debrecen tabela [18, 7, 1, 10, 39, 55, 15] jogos [10, 6, 0, 4, 27, 32, 12]
-- tabela da Wikipédia x jogos — Szentlőrinci AC tabela [18, 6, 3, 9, 50, 75, 15] jogos [10, 3, 1, 6, 24, 44, 7]
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 9 posições (ex.: ['Újpest', 'Vasas'])
-- 50 jogos para 10 clubes (esperados 90)
-- tabela da Wikipédia x jogos — Soroksár tabela [18, 10, 2, 6, 42, 29, 22] jogos [10, 4, 3, 3, 18, 14, 11]
-- tabela da Wikipédia x jogos — Dorog tabela [18, 8, 5, 5, 36, 38, 21] jogos [10, 4, 3, 3, 15, 14, 11]
-- tabela da Wikipédia x jogos — Szolnoki MÁV tabela [18, 6, 8, 4, 34, 27, 20] jogos [10, 5, 4, 1, 17, 9, 14]
-- tabela da Wikipédia x jogos — Győri ETO tabela [18, 9, 2, 7, 32, 27, 20] jogos [10, 5, 2, 3, 10, 10, 12]
-- tabela da Wikipédia x jogos — PVSK tabela [18, 8, 4, 6, 41, 41, 20] jogos [10, 5, 2, 3, 23, 24, 12]
-- tabela da Wikipédia x jogos — Zuglói SE tabela [18, 7, 5, 6, 40, 39, 19] jogos [10, 5, 2, 3, 20, 18, 12]
-- tabela da Wikipédia x jogos — Salgótarján tabela [18, 7, 4, 7, 41, 36, 18] jogos [10, 3, 2, 5, 19, 20, 8]
-- tabela da Wikipédia x jogos — Diósgyőr tabela [18, 6, 6, 6, 26, 33, 18] jogos [10, 3, 3, 4, 11, 15, 9]
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 9 posições (ex.: ['Soroksár', 'Dorog'])
-- 50 jogos para 10 clubes (esperados 90)
+- tabela da Wikipédia x jogos — Szegedi AK tabela [18, 8, 1, 9, 47, 47, 17] jogos [18, 9, 1, 8, 47, 47, 19]
+- tabela da Wikipédia x jogos — Haladás tabela [18, 6, 1, 11, 29, 27, 13] jogos [18, 5, 1, 12, 29, 27, 11]
+- tabela da Wikipédia x jogos — Soroksár tabela [18, 10, 2, 6, 42, 29, 22] jogos [18, 9, 4, 5, 42, 29, 22]
+- tabela da Wikipédia x jogos — Dorog tabela [18, 8, 5, 5, 36, 38, 21] jogos [18, 9, 3, 6, 36, 38, 21]
 
 ### 1946/47
 
@@ -390,19 +370,15 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1947/48
 
-- tabela da Wikipédia x jogos — Elektromos tabela [32, 7, 8, 17, 30, 61, 22] jogos [32, 8, 7, 17, 30, 60, 23]
-- tabela da Wikipédia x jogos — Debrecen tabela [32, 8, 3, 21, 37, 76, 19] jogos [32, 8, 2, 22, 36, 76, 18]
-- tabela da RSSSF x jogos — Elektromos tabela [32, 7, 8, 17, 30, 61, 22] jogos [32, 8, 7, 17, 30, 60, 23]
-- tabela da RSSSF x jogos — Debrecen tabela [32, 8, 3, 21, 37, 76, 19] jogos [32, 8, 2, 22, 36, 76, 18]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- sem ocorrências
 
 ### 1948/49
 
-- sem ocorrências
+- Szentlőrinci AC não está na temporada seguinte, mas não caiu: fundiu-se com o Postás SE (magyarfutball)
 
 ### 1949/50
 
-- sem ocorrências
+- Gamma FC não está na temporada seguinte, mas não caiu: o Teherfuvar MSE fundiu-se com o Előre SE, que por isso ficou na NB I em 1950 (magyarfutball)
 
 ### 1950
 
@@ -415,15 +391,11 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1952
 
-- tabela da Wikipédia x jogos — Vasas tabela [26, 13, 7, 6, 54, 40, 33] jogos [26, 13, 7, 6, 54, 39, 33]
-- tabela da Wikipédia x jogos — Szegedi Honvéd tabela [26, 7, 5, 14, 37, 52, 19] jogos [26, 7, 5, 14, 36, 52, 19]
-- tabela da RSSSF x jogos — Vasas tabela [26, 13, 7, 6, 54, 40, 33] jogos [26, 13, 7, 6, 54, 39, 33]
-- tabela da RSSSF x jogos — Szegedi Honvéd tabela [26, 7, 5, 14, 37, 52, 19] jogos [26, 7, 5, 14, 36, 52, 19]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- sem ocorrências
 
 ### 1953
 
-- sem ocorrências
+- Szegedi Honvéd não está na temporada seguinte, mas não caiu: extinto em 22/12/1953; a vaga na NB I passou ao Szegedi Haladás (magyarfutball)
 
 ### 1954
 
@@ -485,12 +457,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1967
 
-- tabela da Wikipédia x jogos — Diósgyőr tabela [30, 10, 8, 12, 48, 54, 28] jogos [30, 9, 9, 12, 48, 55, 27]
-- tabela da Wikipédia x jogos — Salgótarján tabela [30, 9, 7, 14, 39, 58, 25] jogos [30, 9, 8, 13, 40, 58, 26]
-- tabela da RSSSF x jogos — Diósgyőr tabela [30, 10, 8, 12, 48, 54, 28] jogos [30, 9, 9, 12, 48, 55, 27]
-- tabela da RSSSF x jogos — Salgótarján tabela [30, 9, 7, 14, 39, 58, 25] jogos [30, 9, 8, 13, 40, 58, 26]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 7 posições (ex.: ['Diósgyőr', 'Csepel'])
+- sem ocorrências
 
 ### 1968
 
@@ -532,7 +499,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1973/74
 
-- rebaixados (Dorog, Szegedi EAC, Vörös Meteor) diferentes da marca da Wikipédia (Dorog, Szegedi EAC)
+- Vörös Meteor não está na temporada seguinte, mas não caiu: começou 1974/75 e fundiu-se com o MTK no meio da temporada (magyarfutball)
 
 ### 1974/75
 
@@ -544,7 +511,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1976/77
 
-- rebaixados (Dorog, Salgótarján, Szegedi EOL) diferentes da marca da Wikipédia (Dorog, Salgótarján)
+- sem ocorrências
 
 ### 1977/78
 
@@ -572,16 +539,17 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1983/84
 
-- tabela da Wikipédia x jogos — Honvéd tabela [30, 19, 6, 5, 63, 24, 44] jogos [29, 19, 6, 4, 63, 24, 44]
-- tabela da Wikipédia x jogos — Volán tabela [30, 7, 10, 13, 42, 54, 24] jogos [29, 7, 10, 12, 42, 54, 24]
-- tabela da Wikipédia x jogos — Nyíregyháza tabela [30, 7, 8, 15, 28, 47, 22] jogos [29, 7, 8, 14, 28, 47, 22]
-- tabela da Wikipédia x jogos — Diósgyőr tabela [30, 2, 9, 19, 25, 53, 13] jogos [29, 2, 9, 18, 25, 53, 13]
-- tabela da RSSSF x jogos — Honvéd tabela [30, 19, 6, 5, 63, 24, 40] jogos [29, 19, 6, 4, 63, 24, 44]
-- tabela da RSSSF x jogos — Volán tabela [30, 7, 10, 13, 42, 54, 24] jogos [29, 7, 10, 12, 42, 54, 24]
-- tabela da RSSSF x jogos — Nyíregyháza tabela [30, 7, 8, 15, 28, 47, 22] jogos [29, 7, 8, 14, 28, 47, 22]
-- tabela da RSSSF x jogos — Diósgyőr tabela [30, 2, 9, 19, 25, 53, 13] jogos [29, 2, 9, 18, 25, 53, 13]
+- Volán x Honvéd: a matriz da Wikipédia não tem o jogo; entra 0-0 decidido fora de campo, sem pontos (resultado de campo anulado pela federação; registrado 0-0, sem pontos para os dois (magyarfutball; na matriz da Wikipédia, "–" com a nota "declared void, no points for both teams"))
+- Diósgyőr x Nyíregyháza: a matriz da Wikipédia não tem o jogo; entra 0-0 decidido fora de campo, sem pontos (resultado de campo anulado pela federação; registrado 0-0, sem pontos para os dois (magyarfutball; na matriz da Wikipédia, "–" com a nota "declared void"))
+- tabela da Wikipédia x jogos — Honvéd tabela [30, 19, 6, 5, 63, 24, 44] jogos [30, 19, 7, 4, 63, 24, 45]
+- tabela da Wikipédia x jogos — Volán tabela [30, 7, 10, 13, 42, 54, 24] jogos [30, 7, 11, 12, 42, 54, 25]
+- tabela da Wikipédia x jogos — Nyíregyháza tabela [30, 7, 8, 15, 28, 47, 22] jogos [30, 7, 9, 14, 28, 47, 23]
+- tabela da Wikipédia x jogos — Diósgyőr tabela [30, 2, 9, 19, 25, 53, 13] jogos [30, 2, 10, 18, 25, 53, 14]
+- tabela da RSSSF x jogos — Honvéd tabela [30, 19, 6, 5, 63, 24, 40] jogos [30, 19, 7, 4, 63, 24, 45]
+- tabela da RSSSF x jogos — Volán tabela [30, 7, 10, 13, 42, 54, 24] jogos [30, 7, 11, 12, 42, 54, 25]
+- tabela da RSSSF x jogos — Nyíregyháza tabela [30, 7, 8, 15, 28, 47, 22] jogos [30, 7, 9, 14, 28, 47, 23]
+- tabela da RSSSF x jogos — Diósgyőr tabela [30, 2, 9, 19, 25, 53, 13] jogos [30, 2, 10, 18, 25, 53, 14]
 - os jogos da matriz não fecham com as tabelas publicadas em 4 clubes: a classificação final fica com os números publicados (observação na linha)
-- 238 jogos para 16 clubes (esperados 240)
 
 ### 1984/85
 
@@ -605,9 +573,8 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1988/89
 
-- tabela da Wikipédia x jogos — Ferencváros tabela [30, 16, 7, 7, 49, 29, 59] jogos [30, 16, 7, 7, 49, 29, 60]
+- Békéscsaba x Ferencváros: Békéscsaba venceu nos pênaltis (a matriz da Wikipédia dá 4-5 para o Ferencváros, mas as tabelas da Wikipédia e do magyarfutball contam 4 vitórias nos pênaltis do Ferencváros (59 pontos) e uma a mais do Békéscsaba (46); o placar dos pênaltis não está nas fontes)
 - tabela da Wikipédia x jogos — Győri ETO tabela [30, 16, 5, 9, 44, 31, 56] jogos [30, 16, 5, 9, 43, 31, 56]
-- tabela da Wikipédia x jogos — Békéscsaba tabela [30, 12, 6, 12, 40, 36, 46] jogos [30, 12, 6, 12, 40, 36, 45]
 - tabela da Wikipédia x jogos — Zalaegerszeg tabela [30, 7, 9, 14, 37, 44, 34] jogos [30, 7, 9, 14, 38, 44, 34]
 - tabela da Wikipédia x jogos — Dunaújváros FC tabela [30, 3, 11, 16, 27, 53, 26] jogos [30, 3, 11, 16, 26, 52, 26]
 - os jogos da matriz não fecham com as tabelas publicadas em 3 clubes: a classificação final fica com os números publicados (observação na linha)
@@ -622,26 +589,15 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1991/92
 
-- tabela da Wikipédia x jogos — Honvéd tabela [30, 19, 4, 7, 61, 27, 42] jogos [30, 18, 4, 8, 57, 27, 40]
-- tabela da Wikipédia x jogos — BVSC tabela [30, 7, 12, 11, 29, 34, 26] jogos [30, 8, 12, 10, 29, 30, 28]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- sem ocorrências
 
 ### 1992/93
 
-- tabela da Wikipédia x jogos — Békéscsaba tabela [30, 12, 12, 6, 42, 31, 36] jogos [30, 11, 13, 6, 40, 31, 35]
-- tabela da Wikipédia x jogos — BVSC tabela [30, 10, 6, 14, 32, 37, 26] jogos [30, 10, 7, 13, 32, 35, 27]
-- tabela da RSSSF x jogos — Békéscsaba tabela [30, 12, 12, 6, 42, 31, 36] jogos [30, 11, 13, 6, 40, 31, 35]
-- tabela da RSSSF x jogos — BVSC tabela [30, 10, 6, 14, 32, 37, 26] jogos [30, 10, 7, 13, 32, 35, 27]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Pécsi MFC', 'BVSC'])
+- sem ocorrências
 
 ### 1993/94
 
-- tabela da Wikipédia x jogos — Pécsi MFC tabela [30, 7, 10, 13, 23, 39, 24] jogos [30, 7, 10, 13, 22, 39, 24]
-- tabela da Wikipédia x jogos — SFAC Sopron tabela [30, 8, 6, 16, 31, 52, 22] jogos [30, 8, 6, 16, 31, 51, 22]
-- tabela da RSSSF x jogos — Pécsi MFC tabela [30, 7, 10, 13, 23, 39, 24] jogos [30, 7, 10, 13, 22, 39, 24]
-- tabela da RSSSF x jogos — SFAC Sopron tabela [30, 8, 6, 16, 31, 52, 22] jogos [30, 8, 6, 16, 31, 51, 22]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- sem ocorrências
 
 ### 1994/95
 
@@ -655,11 +611,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 1996/97
 
-- tabela da Wikipédia x jogos — Győri ETO tabela [34, 10, 12, 12, 44, 51, 42] jogos [34, 10, 12, 12, 44, 52, 42]
-- tabela da Wikipédia x jogos — Békéscsaba tabela [34, 10, 6, 18, 37, 62, 36] jogos [34, 10, 6, 18, 38, 62, 36]
-- tabela da RSSSF x jogos — Győri ETO tabela [34, 10, 12, 12, 44, 51, 42] jogos [34, 10, 12, 12, 44, 52, 42]
-- tabela da RSSSF x jogos — Békéscsaba tabela [34, 10, 6, 18, 37, 62, 36] jogos [34, 10, 6, 18, 38, 62, 36]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- sem ocorrências
 
 ### 1997/98
 
@@ -668,75 +620,49 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 ### 1998/99
 
 - tabela da RSSSF x jogos — BVSC tabela [34, 7, 6, 21, 34, 53, 26] jogos [34, 7, 6, 21, 34, 53, 27] (a tabela da Wikipédia fecha com os jogos)
-- rebaixados (BVSC, Gázszer, III. Kerületi TVE, Videoton) diferentes da marca da Wikipédia (BVSC, III. Kerületi TVE, Videoton)
+- Gázszer não está na temporada seguinte, mas não caiu: jogou 1999/00 até a 17ª rodada e vendeu a vaga ao Pécsi MFC (magyarfutball; D-70)
 
 ### 1999/00
 
-- tabela da Wikipédia x jogos — Dunaújváros FC tabela [32, 24, 7, 1, 79, 23, 79] jogos [33, 25, 7, 1, 88, 23, 82]
-- tabela da Wikipédia x jogos — MTK tabela [32, 18, 9, 5, 64, 28, 63] jogos [33, 19, 9, 5, 66, 29, 66]
-- tabela da Wikipédia x jogos — Vasas tabela [32, 19, 4, 9, 58, 32, 61] jogos [33, 20, 4, 9, 60, 32, 64]
-- tabela da Wikipédia x jogos — Tatabánya tabela [32, 14, 13, 5, 37, 34, 55] jogos [33, 15, 13, 5, 41, 35, 58]
-- tabela da Wikipédia x jogos — Ferencváros tabela [32, 14, 8, 10, 61, 39, 50] jogos [33, 15, 8, 10, 65, 39, 53]
-- tabela da Wikipédia x jogos — Debrecen tabela [32, 14, 8, 10, 52, 41, 50] jogos [33, 15, 8, 10, 56, 41, 53]
-- tabela da Wikipédia x jogos — Pécsi MFC tabela [32, 11, 12, 9, 41, 47, 45] jogos [33, 12, 12, 9, 45, 48, 48]
-- tabela da Wikipédia x jogos — Győri ETO tabela [32, 12, 8, 12, 52, 36, 44] jogos [34, 14, 9, 11, 57, 35, 51]
-- os jogos da matriz não fecham com as tabelas publicadas em 18 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 6 posições (ex.: ['Pécsi MFC', 'Győri ETO'])
+- os 17 jogos do Gázszer (rodadas 1 a 17) estão na matriz com o nome do Pécsi MFC: voltam ao Gázszer (transfermarkt; D-70); a classificação fica com a linha oficial do Pécsi MFC
+- 19 jogos do Szeged LC anulados (n/p, sem placar; o de campo na observação): o Szeged LC desistiu depois da 17ª rodada e os resultados dele foram apagados (magyarfutball; nota da matriz da Wikipédia)
+- tabela da Wikipédia x jogos — Pécsi MFC tabela [32, 11, 12, 9, 41, 47, 45] jogos [16, 5, 5, 6, 22, 26, 20]
+- tabela da Wikipédia x jogos — Győri ETO tabela [32, 12, 8, 12, 52, 36, 44] jogos [32, 13, 8, 11, 53, 34, 47]
+- tabela da Wikipédia x jogos — Nyíregyháza tabela [32, 12, 8, 12, 32, 42, 44] jogos [32, 12, 8, 12, 31, 42, 44]
+- tabela da Wikipédia x jogos — Nagykanizsa tabela [32, 7, 10, 15, 27, 44, 31] jogos [32, 7, 10, 15, 27, 43, 31]
+- tabela da Wikipédia x jogos — Diósgyőr tabela [32, 5, 9, 18, 26, 56, 24] jogos [32, 4, 9, 19, 24, 57, 21]
+- tabela da Wikipédia x jogos — Szeged LC tabela [0, 0, 0, 0, 0, 0, 0] jogos None
+- os jogos da matriz não fecham com as tabelas publicadas em 6 clubes: a classificação final fica com os números publicados (observação na linha)
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 10 posições (ex.: ['Pécsi MFC', 'Győri ETO'])
 - 291 jogos para 18 clubes (esperados 272)
 
 ### 2000/01
 
+- classificação pela tabela da 2ª fase com o bônus da 1ª (D-74); os eliminados na 1ª fase em 13º a 16º
+- Újpest e Győri ETO empatados com 40 pontos: a Wikipédia e a RSSSF põem o Újpest em 4º, o magyarfutball o Győri ETO; fica a ordem das duas
+- Debrecen (11º) caiu em campo e ficou na NB I com a licença do BKV Előre, que subiu e desistiu (magyarfutball, RSSSF); o Haladás (7º do grupo A) caiu para a 2ª fase da NB I/B e voltou no mesmo ano, por isso está em 2001/02
 - 6 jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data (ex.: Sopron x Dunaújváros FC 1-2)
 - rebaixados (Nagykanizsa, Nyíregyháza, Pécsi MFC, Tatabánya) diferentes da marca da Wikipédia (Haladás, Nagykanizsa, Nyíregyháza, Pécsi MFC, Tatabánya)
 
 ### 2001/02
 
-- 10 jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data (ex.: Zalaegerszeg x MTK 2-0)
+- 12 jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data (ex.: Zalaegerszeg x MTK 2-0)
 
 ### 2002/03
 
-- 30 jogos entre clubes da 1ª divisão fora da fase regular e dos grupos finais (grupo de acesso e rebaixamento com a 2ª divisão), fora do pacote; ex.: Videoton x Zalaegerszeg (2003-04-12)
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Videoton: ogol 0-3; Wikipédia 0-3, 3-2
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Sopron: ogol 3-0; Wikipédia 3-0, 4-1
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Békéscsaba: ogol 4-2; Wikipédia 4-2, 3-2
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Honvéd: ogol 2-0; Wikipédia 2-0, 3-1
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Dunaújváros FC: ogol 2-1; Wikipédia 2-1, 4-1
-- placar diferente na matriz da Wikipédia — Videoton x Zalaegerszeg: ogol 2-1; Wikipédia 2-1, 2-0
-- placar diferente na matriz da Wikipédia — Videoton x Sopron: ogol 3-2; Wikipédia 3-2, 1-2
-- placar diferente na matriz da Wikipédia — Videoton x Békéscsaba: ogol 1-3; Wikipédia 1-3, 3-0
-- placar diferente na matriz da Wikipédia — Videoton x Honvéd: ogol 2-0; Wikipédia 2-0, 1-2
-- placar diferente na matriz da Wikipédia — Videoton x Dunaújváros FC: ogol 3-0; Wikipédia 3-0, 4-0
-- placar diferente na matriz da Wikipédia — Sopron x Videoton: ogol 2-0; Wikipédia 2-0, 0-2
-- placar diferente na matriz da Wikipédia — Sopron x Békéscsaba: ogol 3-1; Wikipédia 3-1, 1-3
-- placar diferente na matriz da Wikipédia — Sopron x Honvéd: ogol 4-2; Wikipédia 4-2, 3-2
-- placar diferente na matriz da Wikipédia — Sopron x Dunaújváros FC: ogol 4-1; Wikipédia 4-1, 1-1
-- placar diferente na matriz da Wikipédia — Békéscsaba x Zalaegerszeg: ogol 3-1; Wikipédia 3-1, 1-1
-- ... e mais 13 pares com placar diferente na matriz da Wikipédia
+- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Dunaújváros FC x Honvéd, ogol 2003-04-16, RSSSF 2003-09-14)
+- placar diferente na matriz da Wikipédia — Zalaegerszeg x Békéscsaba: ogol 3-0, 4-2; Wikipédia 4-2, 3-2
 
 ### 2003/04
 
-- 30 jogos entre clubes da 1ª divisão fora da fase regular e dos grupos finais (grupo de acesso e rebaixamento com a 2ª divisão), fora do pacote; ex.: Pécsi MFC x Zalaegerszeg (2004-04-10)
+- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Békéscsaba x Győri ETO, ogol 2004-05-19, RSSSF 2003-11-22)
 - placar diferente na matriz da Wikipédia — Újpest x Debrecen: ogol 3-0, 3-1; Wikipédia 3-1, 0-2
-- placar diferente na matriz da Wikipédia — Pécsi MFC x Videoton: ogol 3-1; Wikipédia 3-1, 3-3
-- placar diferente na matriz da Wikipédia — Pécsi MFC x Zalaegerszeg: ogol 1-0; Wikipédia 1-0, 1-3
-- placar diferente na matriz da Wikipédia — Pécsi MFC x Győri ETO: ogol 1-0; Wikipédia 1-0, 0-2
-- placar diferente na matriz da Wikipédia — Pécsi MFC x Haladás: ogol 1-1; Wikipédia 1-1, 2-0
-- placar diferente na matriz da Wikipédia — Videoton x Pécsi MFC: ogol 1-1; Wikipédia 1-1, 3-3
-- placar diferente na matriz da Wikipédia — Videoton x Zalaegerszeg: ogol 2-2; Wikipédia 2-2, 5-0
-- placar diferente na matriz da Wikipédia — Videoton x Győri ETO: ogol 2-0; Wikipédia 2-0, 4-1
-- placar diferente na matriz da Wikipédia — Videoton x Békéscsaba: ogol 1-2; Wikipédia 1-2, 1-3
-- placar diferente na matriz da Wikipédia — Videoton x Haladás: ogol 1-2; Wikipédia 1-2, 6-1
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Pécsi MFC: ogol 0-0; Wikipédia 0-0, 2-0
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Videoton: ogol 1-1; Wikipédia 1-1, 1-0
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Győri ETO: ogol 2-0; Wikipédia 2-0, 0-1
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Békéscsaba: ogol 2-1; Wikipédia 2-1, 3-0
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Haladás: ogol 4-0; Wikipédia 4-0, 7-0
-- ... e mais 14 pares com placar diferente na matriz da Wikipédia
-- rebaixados (Haladás, Siófok) diferentes da marca da Wikipédia (Siófok)
+- Siófok não está na temporada seguinte, mas não caiu: fusão: o Balaton FC (Siófok) fundiu-se com o Diósgyőri VTK, que seguiu em Miskolc como DVTK (RSSSF; D-73)
+- rebaixados (Haladás) diferentes da marca da Wikipédia (Siófok)
 
 ### 2004/05
 
-- 8 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pécsi MFC x Honvéd, ogol 2004-08-14, RSSSF 2004-08-15)
+- 7 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pécsi MFC x Honvéd, ogol 2004-08-14, RSSSF 2004-08-15)
 
 ### 2005/06
 
@@ -745,33 +671,33 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2006/07
 
+- Honvéd x REAC (2006-09-10): fica REAC 3-4 Honvéd (mando da matriz da Wikipédia); o ogol dá Honvéd 4-3 REAC
+- REAC x Honvéd (2007-03-10): fica Honvéd 2-1 REAC (mando da matriz da Wikipédia); o ogol dá REAC 1-2 Honvéd
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Zalaegerszeg x Újpest, ogol 2007-03-12, RSSSF 2007-03-11)
 - placar diferente na matriz da Wikipédia — Videoton x Sopron: ogol 3-1; Wikipédia 3-0
-- placar diferente na matriz da Wikipédia — Honvéd x REAC: ogol 4-3; Wikipédia 2-1
-- placar diferente na matriz da Wikipédia — REAC x Honvéd: ogol 1-2; Wikipédia 3-4
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Kaposvár', 'Honvéd'])
 
 ### 2007/08
 
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Diósgyőr x Honvéd, ogol 2007-08-25, RSSSF 2007-08-24)
 - rebaixados (Sopron, Tatabánya) diferentes da marca da Wikipédia (Tatabánya)
+- artilheiro pela Wikipédia (en e hu): Róbert Waltner (Zalaegerszeg), 18; a lista da RSSSF erra ("Gábor Urbán,", MTK, 11)
 
 ### 2008/09
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Győri ETO x Haladás, ogol 2009-04-29, RSSSF 2009-05-13)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Honvéd', 'Nyíregyháza'])
 
 ### 2009/10
 
+- Zalaegerszeg x Debrecen (2009-11-29): fica Debrecen 5-3 Zalaegerszeg (mando da matriz da Wikipédia); o ogol dá Zalaegerszeg 3-5 Debrecen
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Haladás x Kaposvár, ogol 2010-03-06, RSSSF 2010-03-05)
-- placar diferente na matriz da Wikipédia — Zalaegerszeg x Debrecen: ogol 3-5, 4-1; Wikipédia 4-1
 - artilheiro com o clube sem cadastro na lista da RSSSF: Nemanja Nikolic (Kaposvár / Videoton)
 
 ### 2010/11
 
+- Szolnoki MÁV x Debrecen (2010-11-07): fica Debrecen 4-0 Szolnoki MÁV (mando da matriz da Wikipédia); o ogol dá Szolnoki MÁV 0-4 Debrecen
+- Debrecen x Szolnoki MÁV (2011-05-10): fica Szolnoki MÁV 1-2 Debrecen (mando da matriz da Wikipédia); o ogol dá Debrecen 2-1 Szolnoki MÁV
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: MTK x Győri ETO, ogol 2011-03-11, RSSSF 2010-11-09)
-- placar diferente na matriz da Wikipédia — Debrecen x Szolnoki MÁV: ogol 2-1; Wikipédia 4-0
-- placar diferente na matriz da Wikipédia — Szolnoki MÁV x Debrecen: ogol 0-4; Wikipédia 1-2
 - tabela da Wikipédia x jogos — Paks tabela [30, 17, 5, 8, 54, 37, 56] jogos [30, 17, 5, 8, 54, 38, 56] (a tabela da RSSSF fecha com os jogos)
 
 ### 2011/12
@@ -787,21 +713,20 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2013/14
 
-- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Kecskemét x Haladás, ogol 2013-08-23, RSSSF 2013-08-13)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Kecskemét x Haladás, ogol 2013-08-23, RSSSF 2013-08-13)
 - placar diferente na matriz da Wikipédia — Haladás x Paks: ogol 0-1; Wikipédia 1-3
 
 ### 2014/15
 
-- Puskás Akadémia x Videoton (2014-08-30): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 0-0
+- Puskás Akadémia x Videoton (2014-08-30): fica Videoton 3-0 Puskás Akadémia (mando da matriz da Wikipédia); o ogol dá Puskás Akadémia 0-3 Videoton
+- Dunaújváros PASE x Nyíregyháza (2014-09-13): fica Nyíregyháza 0-0 Dunaújváros PASE (mando da matriz da Wikipédia); o ogol dá Dunaújváros PASE 0-0 Nyíregyháza
+- Kecskemét x Pápa (2014-08-09): fica Pápa 3-2 Kecskemét (mando da matriz da Wikipédia); o ogol dá Kecskemét 2-3 Pápa
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Videoton x Pápa, ogol 2014-07-26, RSSSF 2014-07-25)
-- placar diferente na matriz da Wikipédia — Dunaújváros PASE x Nyíregyháza: ogol 0-0, 3-0; Wikipédia 3-0
-- placar diferente na matriz da Wikipédia — Kecskemét x Pápa: ogol 2-3, 3-2; Wikipédia 3-2
-- placar diferente na matriz da Wikipédia — Puskás Akadémia x Videoton: ogol 0-0, 0-3; Wikipédia 0-0
 
 ### 2015/16
 
 - Debrecen x Ferencváros (2015-08-22): fica 0-3 pela matriz da Wikipédia; o ogol dá 1-2, que fecha pior com as tabelas
-- 16 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: MTK x Honvéd, ogol 2015-10-23, RSSSF 2015-10-24)
+- 13 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: MTK x Honvéd, ogol 2015-10-23, RSSSF 2015-10-24)
 - placar diferente na matriz da Wikipédia — Debrecen x MTK: ogol 1-0, 3-1; Wikipédia 3-1, 3-1
 
 ### 2016/17
@@ -845,10 +770,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2023/24
 
-- tabela da Wikipédia x jogos — Videoton tabela [33, 16, 6, 11, 55, 40, 54] jogos [33, 15, 6, 12, 54, 41, 51]
-- tabela da Wikipédia x jogos — Kisvárda tabela [33, 9, 4, 20, 40, 55, 31] jogos [33, 10, 4, 19, 41, 54, 34]
-- tabela da RSSSF x jogos — Videoton tabela [33, 16, 6, 11, 55, 40, 54] jogos [33, 15, 6, 12, 54, 41, 51]
-- tabela da RSSSF x jogos — Kisvárda tabela [33, 9, 4, 20, 40, 55, 31] jogos [33, 10, 4, 19, 41, 54, 34]
+- sem ocorrências
 
 ### 2024/25
 
@@ -860,7 +782,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ## Identidade dos clubes
 
-- Cadastro em `coleta/comum-europa/clubes_hun.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os redirecionamentos): Kispest e Honvéd; MTK, Hungária, Bástya e Vörös Lobogó; Ferencváros e Kinizsi (1950-1956); Újpest e Dózsa; Videoton, Fehérvár e Vidi; Dunaferr e o Dunaújváros FC de 1952 são o mesmo clube. Exceções aos links: o artigo do Dunaújváros PASE (1998) aparece em 1969, 1977/78 e de 1998/99 a 2002/03 para o clube de 1952 (o PASE só jogou a 1ª divisão em 2014/15); o "MOGÜRT" de 1947/48 está ligado ao artigo da fábrica Ikarus na matriz e ao FőTAXI na tabela (fica o FőTAXI); "FC Nagykanizsa" e "Nagykanizsai Olajbányász" são o mesmo time em 1994/95 (um cadastro só, "Nagykanizsa").
+- Cadastro em `coleta/comum-europa/clubes_hun.py`, pela linhagem do clube (o alvo do link da Wikipédia, seguindo os redirecionamentos): Kispest e Honvéd; MTK, Hungária, Bástya e Vörös Lobogó; Ferencváros e Kinizsi (1950-1956); Újpest e Dózsa; Videoton, Fehérvár e Vidi; Dunaferr e o Dunaújváros FC de 1952 são o mesmo clube. Exceções aos links: o artigo do Dunaújváros PASE (1998) aparece em 1969, 1977/78 e de 1998/99 a 2002/03 para o clube de 1952 (o PASE só jogou a 1ª divisão em 2014/15); o "MOGÜRT" de 1947/48 está ligado ao artigo da fábrica Ikarus na matriz e ao FőTAXI na tabela (fica o FőTAXI); "FC Nagykanizsa" e "Nagykanizsai Olajbányász" são o mesmo time em 1994/95 (um cadastro só, "Nagykanizsa"). Zugló (D-71): o VII. Kerületi SC (1920/21 e 1921/22, o artigo "Turul FC") e o Zuglói AC são dois cadastros; o Zuglói MADISZ de 1945 e 1945/46 é o Zuglói SE. O SZEOL (Szegedi EOL, 1975/76-1976/77) é o Szegedi EAC. Em 1999/00 os jogos do Gázszer (rodadas 1 a 17) ficam com ele, e a classificação com a linha oficial do Pécsi MFC, que comprou a vaga (D-70).
 - Os clubes das regiões anexadas na guerra (1938-1944) têm o país de hoje: Nagyváradi AC (Oradea) e Kolozsvári AC (Cluj-Napoca), Romênia; Újvidéki AC (Novi Sad), Sérvia; VSS Košice (o Kassai AC, também na fase nacional de 1908/09), Eslováquia, o mesmo clube do tch-1.
 - Nas fontes sem link (ogol, RSSSF), o nome pelos padrões do cadastro (`PADROES`), com os nomes de época da RSSSF ("Bp.Kinizsi" = Ferencváros, "Bp.Dózsa" = Újpest, "KAC" = Kispest = Honvéd, "Bástya" = Szegedi AK até 1931 e "Bp.Bástya" = MTK em 1951-1952).
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
@@ -870,4 +792,5 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - **Autores dos gols e cartões:** a ESPN e o football-data não têm a liga; só a ficha de cada jogo no ogol.
 - **Datas antes de 2000/01:** o ogol não tem os jogos (a página da edição vem vazia); a RSSSF e a Wikipédia só têm a matriz. Fonte possível: magyarfutball.hu (jogo a jogo).
 - **Diferenças de um gol entre a matriz e as tabelas** em algumas temporadas antigas: as duas matrizes (Wikipédia e RSSSF) dão o mesmo placar e as duas tabelas outro; fica a matriz nos jogos e os números publicados na classificação (temporada a temporada acima).
-- **Rebaixados sem a marca da Wikipédia** (Postás 1905, Phöbus 1938/39, Dorog e Soroksár 1946/47, Vörös Meteor 1973/74, SZEOL 1976/77, Gázszer 1998/99): não estão na temporada seguinte e a Wikipédia não diz por quê; ficam como rebaixados, a confirmar (fusão ou retirada viram "não caiu").
+- **Matrizes que não fecham por um gol ou um jogo** em temporadas antigas (1905, 1910/11, 1932/33, 1938/39, 1942/43, 1943/44, 1945/46, 1972/73, 1985/86, 1999/00): sem 3ª fonte jogo a jogo, a classificação fica com os números publicados; a Wikipédia húngara (uma página por temporada) pode resolver.
+- **1902 Budapesti SC:** não está em 1903 e nenhuma fonte diz por quê (fica "não caiu", com a observação).

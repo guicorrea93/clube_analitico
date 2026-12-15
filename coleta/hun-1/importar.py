@@ -56,7 +56,37 @@ ORDEM_FASES = {"Liga": 0, "Fase regular": 0, "Primeira fase": 0, "Segunda fase":
                "Campeonato nacional · Semifinal": 9, "Final nacional": 10, "Play-off de colocação": 9, "Final": 10,
                "Desempate da final": 11}
 # jogo do ogol com data ou placar errados, pelo código: id -> (data, gols, gols, motivo)
-CORRIGE_OGOL: dict[str, tuple] = {}
+# (HUN1-008: datas do ogol erradas, pelo transfermarkt e, onde tem, pela RSSSF; os 4 de 2013/14 com data de julho de 2014,
+# depois do fim da temporada)
+_TM = "transfermarkt"
+CORRIGE_OGOL: dict[str, tuple] = {
+    "3301901": ("2014-03-16", 1, 0, f"o ogol dá 2014-07-26, depois do fim da temporada; data do {_TM}"),
+    "3301909": ("2014-03-23", 0, 0, f"o ogol dá 2014-07-26, depois do fim da temporada; data do {_TM}"),
+    "3301918": ("2014-03-29", 2, 3, f"o ogol dá 2014-07-26, depois do fim da temporada; data do {_TM}"),
+    "3301916": ("2014-03-30", 1, 0, f"o ogol dá 2014-07-26, depois do fim da temporada; data do {_TM}"),
+    "182764": ("2005-04-20", 2, 3, f"o ogol dá 2005-03-12; data do {_TM} e da RSSSF"),
+    "268599": ("2007-07-29", 1, 0, f"o ogol dá 2007-08-29; data do {_TM}"),
+    "469693": ("2009-05-13", 3, 3, f"o ogol dá 2009-04-29; data do {_TM}"),
+    "4549093": ("2015-10-03", 1, 1, f"o ogol dá 2015-10-27; data do {_TM} e da RSSSF"),
+    "4549106": ("2015-10-24", 1, 0, f"o ogol dá 2015-10-28; data do {_TM} e da RSSSF"),
+    "4549185": ("2016-03-19", 1, 0, f"o ogol dá 2016-04-12; data do {_TM} e da RSSSF"),
+}
+# mando e placar do ogol trocados, sem a matriz da Wikipédia na temporada (HUN1-007): id -> (mandante, visitante, gols,
+# gols, motivo)
+CORRIGE_MANDO: dict[str, tuple] = {
+    "9404435": ("Kisvárda", "Videoton", 1, 2, "o ogol dá Videoton 1-2 Kisvárda; transfermarkt e RSSSF dão Kisvárda 1-2 "
+                "Fehérvár, que fecha as tabelas da Wikipédia e da RSSSF (Videoton 54, Kisvárda 31)"),
+}
+# jogo do ogol cujo mando a matriz da Wikipédia inverte, mas que o transfermarkt confirma (fica o do ogol): id -> motivo
+MANDO_OGOL_CERTO: dict[str, str] = {
+    "7571142": "o transfermarkt confirma o mando do ogol (Videoton 1-1 Puskás Akadémia, 15/12/2020, rodada 15); a matriz da "
+               "Wikipédia põe o empate no outro mando",
+}
+# rodada do ogol trocada (HUN1-022): id -> (rodada, motivo)
+CORRIGE_RODADA: dict[str, tuple[int, str]] = {
+    "7571182": (22, "o ogol dá a rodada 33; rodada da RSSSF (a data é a do ogol)"),
+    "7571116": (33, "o ogol dá a rodada 22; rodada da RSSSF (a data é a do ogol)"),
+}
 COMPLETA_FD: set = set()
 TRIANGULAR: set = set()
 # clube excluído no meio da temporada: os jogos que fez valem para os adversários; ele fica sem números na tabela
@@ -65,14 +95,122 @@ EXCLUI_CLUBE: dict[str, tuple] = {}
 EXTRAS_OGOL: dict[str, list[tuple]] = {}
 # códigos de fase do ogol fora da fase regular e dos grupos
 FASES_OGOL = {"1R", "2R", "QF", "SF", "F"}
-ARTILHEIROS_NOME: dict[str, str] = {}
+ARTILHEIROS_NOME: dict[str, str] = {"József Jeszmaás": "József Jeszmás"}   # erro de digitação da RSSSF (HUN1-018)
 # nome da lista de campeões da RSSSF que o cadastro lê como outro clube ("Bástya" de 1951 é o MTK; o de 1926-1931, o
 # Szegedi AK)
 CAMPEAO_RSSSF = {"Bastya": "MTK"}
 # (temporada, mandante, visitante, data) -> (gols, gols, motivo): placar oficial de jogo decidido fora de campo
 DECIDIDOS: dict[tuple, tuple] = {}
-NAO_REBAIXADOS: dict[tuple, str] = {}
-EXPLICACOES: dict[str, list[str]] = {}
+# clube que não está na temporada seguinte sem ter caído em campo (D-18; HUN1-004): o motivo, pelas notas das tabelas do
+# magyarfutball.hu (que marca em vermelho quem sai da divisão por qualquer motivo), da RSSSF e da Wikipédia
+NAO_REBAIXADOS: dict[tuple, str] = {
+    ("1902", "Budapesti SC"): "não está em 1903, quando a 1ª divisão passou de 5 para 8 clubes; as fontes (Wikipédia, "
+                              "RSSSF, magyarfutball) não dizem por quê (o clube acabou em 1905, pela en.wikipedia)",
+    ("1904", "BTC"): "não se inscreveu para 1905, alegando os compromissos internacionais (magyarfutball, 1905)",
+    ("1905", "Postás"): "deixou a federação e o campeonato depois que o título de 1905 lhe foi tirado na mesa "
+                        "(magyarfutball, 1906/07)",
+    ("1925/26", "BEAC"): "amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o magyarfutball "
+                         "não o marca como saído)",
+    ("1925/26", "Erzsébeti TC"): "amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o "
+                                 "magyarfutball não o marca como saído)",
+    ("1925/26", "Törekvés"): "amador: o título passou à liga profissional em 1926/27 e o clube não entrou nela (o "
+                             "magyarfutball não o marca como saído)",
+    ("1938/39", "Phöbus"): "8º de 14; em 1939 o Phöbus FC virou Phöbus SE e não jogou 1939/40 (en.wikipedia; o magyarfutball "
+                           "não o marca como saído)",
+    ("1939/40", "MTK"): "o clube (Hungária) foi dissolvido em 1940 pelas leis antijudaicas e voltou em 1945 (o "
+                        "magyarfutball não o marca como saído)",
+    ("1948/49", "Szentlőrinci AC"): "fundiu-se com o Postás SE (magyarfutball)",
+    ("1949/50", "Gamma FC"): "o Teherfuvar MSE fundiu-se com o Előre SE, que por isso ficou na NB I em 1950 (magyarfutball)",
+    ("1953", "Szegedi Honvéd"): "extinto em 22/12/1953; a vaga na NB I passou ao Szegedi Haladás (magyarfutball)",
+    ("1973/74", "Vörös Meteor"): "começou 1974/75 e fundiu-se com o MTK no meio da temporada (magyarfutball)",
+    ("1998/99", "Gázszer"): "jogou 1999/00 até a 17ª rodada e vendeu a vaga ao Pécsi MFC (magyarfutball; D-70)",
+    ("2003/04", "Siófok"): "fusão: o Balaton FC (Siófok) fundiu-se com o Diósgyőri VTK, que seguiu em Miskolc como DVTK "
+                           "(RSSSF; D-73)",
+}
+# temporada seguinte fora do escopo (1944 e 1956, abandonadas): quem caiu, pela marca do magyarfutball (HUN1-021)
+REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {
+    "1943/44": ({"Vasas", "Szegedi VSE", "Elektromos", "BKV Előre"},
+                "caiu (magyarfutball); a NB I de 1944 foi abandonada e não está no pacote"),
+    "1955": ({"Győri ETO", "Diósgyőr", "Tungsram", "Szolnoki Légierő"},
+             "caiu (magyarfutball); a NB I de 1956 foi abandonada e não está no pacote"),
+}
+# clube cujos jogos da matriz não fecham e cujos números publicados a Wikipédia e o magyarfutball confirmam (a RSSSF não
+# tem a tabela do grupo): fica com os publicados (HUN1-010)
+PUBLICADOS_CONFIRMADOS: dict[str, tuple[set, str]] = {
+    "1970": ({"Diósgyőr", "Tatabánya"}, "a tabela do grupo A na Wikipédia e no magyarfutball"),
+}
+# pontos oficiais que a Wikipédia não tem e que a RSSSF e o magyarfutball confirmam (a regra do HUN1-011: punição que falta
+# na Wikipédia só entra com a 3ª fonte): (temporada, clube) -> (pontos oficiais, motivo). A posição não muda
+PONTOS_OFICIAIS: dict[tuple, tuple[int, str]] = {
+    ("1971/72", "Ferencváros"): (36, "a Wikipédia desconta 2 pontos, que a RSSSF e o magyarfutball não descontam (só o MTK e "
+                                     "o Vörös Meteor perderam 2)"),
+    ("1983/84", "Honvéd"): (39, "5 pontos a menos (punição) e o jogo com o Volán anulado, 0-0 sem pontos (magyarfutball; a "
+                                "Wikipédia não tem a punição)"),
+    ("1983/84", "Volán"): (24, "o jogo com o Honvéd anulado, 0-0 sem pontos (magyarfutball)"),
+    ("1983/84", "Nyíregyháza"): (23, "o jogo com o Diósgyőr anulado, 0-0 sem pontos (magyarfutball, que dá 8-8-14)"),
+    ("1983/84", "Diósgyőr"): (12, "o jogo com o Nyíregyháza anulado, 0-0 sem pontos (magyarfutball, que dá 2-9-19)"),
+    ("1994/95", "SFAC Sopron"): (25, "3 pontos a menos (punição; RSSSF e magyarfutball, que a Wikipédia não tem)"),
+    ("1998/99", "BVSC"): (26, "1 ponto a menos (punição; RSSSF e magyarfutball, que a Wikipédia não tem)"),
+    ("1999/00", "Siófok"): (25, "3 pontos a menos (punição; RSSSF e magyarfutball, que a Wikipédia não tem)"),
+}
+# jogos anulados pela federação e registrados 0-0 sem pontos, que a matriz da Wikipédia deixa vazios ("–") (HUN1-011)
+JOGOS_SEM_PONTOS: dict[str, list[tuple[str, str, str]]] = {
+    "1983/84": [("Volán", "Honvéd", "resultado de campo anulado pela federação; registrado 0-0, sem pontos para os dois "
+                                    "(magyarfutball; na matriz da Wikipédia, \"–\" com a nota \"declared void, no points "
+                                    "for both teams\")"),
+                ("Diósgyőr", "Nyíregyháza", "resultado de campo anulado pela federação; registrado 0-0, sem pontos para os "
+                                            "dois (magyarfutball; na matriz da Wikipédia, \"–\" com a nota \"declared "
+                                            "void\")")],
+}
+# vencedor dos pênaltis de 1988/89 trocado na matriz: (temporada, mandante, visitante) -> (vencedor, motivo) (HUN1-012)
+PENALTI_VENCEDOR: dict[tuple, tuple[str, str]] = {
+    ("1988/89", "Békéscsaba", "Ferencváros"): ("Békéscsaba", "a matriz da Wikipédia dá 4-5 para o Ferencváros, mas as "
+                                                             "tabelas da Wikipédia e do magyarfutball contam 4 vitórias nos "
+                                                             "pênaltis do Ferencváros (59 pontos) e uma a mais do Békéscsaba "
+                                                             "(46); o placar dos pênaltis não está nas fontes"),
+}
+# punição da tabela da Wikipédia que depois foi desfeita: (temporada, clube) -> motivo (HUN1-020)
+PUNICAO_DEVOLVIDA: dict[tuple, str] = {
+    ("2001/02", "Dunaújváros FC"): "os 6 pontos descontados foram devolvidos (RSSSF: \"Dunaferr apparently had their 6 points "
+                                   "reinstated\"); os pontos da tabela já não têm o desconto",
+}
+# fontes que divergem em um jogo ou um gol, sem 3ª fonte (HUN1-019): temporada -> observação da edição
+DIVERGENCIAS: dict[str, str] = {
+    "1905": "as fontes divergem: a Wikipédia dá 12 pontos ao 33 FC e o magyarfutball 10 (os dos jogos)",
+    "1912/13": "as fontes divergem em um gol: Ferencváros 77-13 e Nemzeti SC 19-68 (Wikipédia e RSSSF); 77-14 e 19-67 "
+               "(magyarfutball)",
+    "1917/18": "as fontes divergem em um gol: Ferencváros 42-22 e Magyar AC 26-69 (Wikipédia e RSSSF); 41-22 e 26-68 "
+               "(magyarfutball)",
+    "1918/19": "as fontes divergem: o magyarfutball diz que não se jogaram Ferencváros x MÁVAG, Vasas x MÁVAG, Újpest x "
+               "Vasas e Törekvés x BAK (com o Vasas em 5º, 22 pontos); a Wikipédia e a RSSSF contam o Újpest 0-1 Vasas "
+               "(Vasas em 4º, 24 pontos)",
+    "1922/23": "as fontes divergem em um gol: Zuglói AC 20-32 e MAFC 10-41 (Wikipédia e RSSSF); 20-31 e 10-42 (magyarfutball)",
+}
+# artilheiro da lista da RSSSF errado, pela Wikipédia (en e hu): temporada -> [(jogador, clube, gols)] (HUN1-017)
+ARTILHEIRO_CERTO: dict[str, list[tuple[str, str, int]]] = {
+    "2007/08": [("Róbert Waltner", "Zalaegerszeg", 18)],
+}
+# gols do artilheiro diferentes entre a RSSSF e a Wikipédia húngara, sem 3ª fonte (HUN1-018): fica a RSSSF
+ARTILHEIRO_DIVERGE: dict[str, str] = {
+    "1905": "Károly: 23 gols na RSSSF e 15 na Wikipédia húngara", "1917/18": "Schaffer: 42 na RSSSF e 46 na Wikipédia húngara",
+    "1933/34": "Toldi: 24 na RSSSF e 27 na Wikipédia húngara",
+}
+# posição oficial diferente da ordem da tabela da Wikipédia: temporada -> {clube: (posição, motivo)} (HUN1-014)
+POSICAO_OFICIAL: dict[str, dict[str, tuple[int, str]]] = {
+    "1925/26": {"VAC": (12, "perdeu os pontos por irregularidades graves, foi posto em último e suspenso por um ano "
+                            "(magyarfutball); a Wikipédia o deixa em 10º")},
+}
+EXPLICACOES: dict[str, list[str]] = {
+    "2000/01": ["classificação pela tabela da 2ª fase com o bônus da 1ª (D-74); os eliminados na 1ª fase em 13º a 16º",
+                "Újpest e Győri ETO empatados com 40 pontos: a Wikipédia e a RSSSF põem o Újpest em 4º, o magyarfutball o "
+                "Győri ETO; fica a ordem das duas",
+                "Debrecen (11º) caiu em campo e ficou na NB I com a licença do BKV Előre, que subiu e desistiu (magyarfutball, "
+                "RSSSF); o Haladás (7º do grupo A) caiu para a 2ª fase da NB I/B e voltou no mesmo ano, por isso está em "
+                "2001/02"],
+    "1945/46": ["classificação pelos grupos finais (o do título, 1º a 10º, e o de rebaixamento, 11º a 20º, com os números "
+                "publicados: os 8 jogos da 1ª fase entre os clubes do grupo mais os 10 novos), depois os eliminados na 1ª "
+                "fase (11º a 14º de cada grupo regional, 21º a 28º) (D-74)"],
+}
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
 DERROTA_DOIS: dict[str, list[tuple]] = {}
 IGNORA_OGOL: dict[str, str] = {}
@@ -134,6 +272,7 @@ def ler_wiki(t: str) -> dict:
 
     def ident(alvo: str | None, nome: str) -> str:
         c = clubes.link(alvo, nome) if alvo else None
+        c = LINK_TEMPORADA.get((t, c), c)
         c = c or clubes.link(vis.get((nome or "").strip()), nome) or getattr(clubes, "VISIVEIS", {}).get((nome or "").strip())
         if c is None:   # clube da 2ª divisão sem link, nas tabelas dela no mesmo artigo: só para se cair na 1ª (sem_cadastro)
             return f"?{nome} ({alvo})"
@@ -189,6 +328,21 @@ def ler_wiki(t: str) -> dict:
                     n = notas[k]
                 jogos.append({"m": ma, "v": mb, "nm": g["nomes"].get(a, a), "nv": g["nomes"].get(b, b), "gm": gm, "gv": gv,
                               "pen": pens.get((a, b)), "nota": limpar(n) or None, "wo": (a, b) in wo})
+        for trecho, a, b, motivo in TROCA_MATRIZ.get(t, []):   # dois clubes com os jogos trocados na matriz
+            if trecho in " / ".join(caminho(mm.start()) or []):
+                sw = {a: b, b: a}
+                for j in jogos:
+                    if {j["m"], j["v"]} & {a, b}:
+                        j["m"], j["v"] = sw.get(j["m"], j["m"]), sw.get(j["v"], j["v"])
+                        j["troca"] = f"a matriz da Wikipédia troca os jogos do {a} e do {b}: {motivo}"
+        for j in jogos:   # placar da matriz que uma 3ª fonte corrige (HUN1-009)
+            k = (t, j["m"], j["v"], j["gm"], j["gv"])
+            if k in CORRIGE_MATRIZ:
+                USADOS_MATRIZ.add(k)
+                gm2, gv2, fonte = CORRIGE_MATRIZ[k]
+                j["troca"] = "; ".join(x for x in (j.get("troca"), f"placar de {fonte}; a matriz da Wikipédia (en) e a "
+                                                   f"RSSSF dão {j['gm']}-{j['gv']}, que não fecha com as tabelas") if x)
+                j["gm"], j["gv"] = gm2, gv2
         blocos.append({"clubes": {c for j in jogos for c in (j["m"], j["v"])}, "jogos": jogos,
                        "caminho": caminho(mm.start())})
     return {"tbs": tbs, "blocos": blocos, "texto": txt, "ident": ident, "caminho": caminho}
@@ -207,11 +361,21 @@ def carregar_ogol(t: str) -> list[dict]:
         corr = CORRIGE_OGOL.get(str(o["id"]))
         if corr:
             o = dict(o, data=corr[0], gols_mandante=corr[1], gols_visitante=corr[2])
+        mando = CORRIGE_MANDO.get(str(o["id"]))
+        if mando:
+            m, v = mando[0], mando[1]
+            o = dict(o, mandante=o["visitante"], visitante=o["mandante"], gols_mandante=mando[2], gols_visitante=mando[3])
         r = re.match(r"^R(\d+)$", o["fase"] or "")
+        rod = CORRIGE_RODADA.get(str(o["id"]))
+        if corr:   # (o placar só muda quando o motivo diz)
+            ob = f"data corrigida: {corr[3]}"
         res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
-                    "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
+                    "gm": o["gols_mandante"], "gv": o["gols_visitante"],
+                    "rodada": rod[0] if rod else int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
-                    "especial": None, "obs": (f"data e placar corrigidos: {corr[3]}" if corr else None), "pen": None,
+                    "especial": None, "obs": "; ".join(x for x in ((ob if corr else ""), (f"rodada corrigida: {rod[1]}" if rod else ""),
+                                                                   (f"mando e placar corrigidos: {mando[4]}" if mando else ""))
+                                                       if x) or None, "pen": None, "mando_certo": str(o["id"]) in MANDO_OGOL_CERTO,
                     "regular": bool(r) or not (o["fase"] or ""),
                     "fase_fixa": (("Play-off europeu" if t >= "2018/19" else "Desempate")
                                   if (o["fase"] or "") in FASES_OGOL else None)})
@@ -500,9 +664,10 @@ def sem_cadastro(t: str, tbs: list[dict]) -> None:
 
 def fora_do_campeonato(tb: dict) -> bool:
     """Tabela de outra competição no mesmo artigo: a 2ª divisão (First League, 2. Liga), a 3ª (Regionalliga, Landesliga),
-    o grupo intermediário com a 2ª divisão (1985/86 a 1992/93) e os play-offs de acesso e rebaixamento."""
+    o grupo intermediário com a 2ª divisão e os play-offs de acesso. O "Relegation playoff" de 2001/02 a 2003/04 é só de
+    clubes da NB I (o grupo de rebaixamento da liga) e fica (HUN1-003)."""
     return bool(re.search(r"(?i)second league|first league|2\. liga|erste liga|regionalliga|regional league|middle play|mittleres|"
-                          r"promotion|relegation play|landesliga|tauernliga|staatsliga b|\bliga b\b",
+                          r"promotion|landesliga|tauernliga|staatsliga b|\bliga b\b",
                           " / ".join(tb["caminho"] or [])))
 
 
@@ -521,10 +686,51 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
                 venc = j["m"] if j["gm"] > j["gv"] else j["v"]
                 obs = "; ".join(x for x in (f"W.O.: vitória dada ao {venc}, sem gols nas tabelas (\"+:-\" na matriz da "
                                             f"Wikipédia; o 3-0 é o placar do pacote para o W.O.)", obs) if x)
+            if j.get("troca"):
+                obs = "; ".join(x for x in (obs, j["troca"]) if x)
             js.append({"m": j["m"], "v": j["v"], "nm": j["nm"], "nv": j["nv"], "gm": j["gm"], "gv": j["gv"], "fase": "Liga",
                        "grupo": None, "rodada": None, "data": None, "hora": None, "fonte": "Wikipédia (matriz)",
                        "fonte_id": None, "especial": "awd" if j["wo"] else None, "pen": j["pen"],
                        "campo": (0, 0) if j["wo"] else None, "obs": obs})
+    for (t_, m, v), (venc, motivo) in PENALTI_VENCEDOR.items():   # vencedor dos pênaltis trocado na matriz (HUN1-012)
+        cand = [j for j in js if t_ == t and (j["m"], j["v"]) == (m, v) and j["gm"] == j["gv"]]
+        if t_ == t and len(cand) != 1:
+            raise SystemExit(f"{t}: pênaltis sem o jogo: {m} x {v}")
+        for j in cand:
+            j["pen"], j["pen_venc"] = None, venc
+            j["obs"] = "; ".join(x for x in (j["obs"], f"empate; {venc} venceu nos pênaltis: {motivo}") if x)
+            ocorr.append(f"{m} x {v}: {venc} venceu nos pênaltis ({motivo})")
+    for m, v, motivo in JOGOS_SEM_PONTOS.get(t, []):   # anulados e registrados 0-0 sem pontos, fora da matriz (HUN1-011)
+        if any((j["m"], j["v"]) == (m, v) for j in js):
+            raise SystemExit(f"{t}: o jogo anulado {m} x {v} já está na matriz")
+        js.append({"m": m, "v": v, "nm": m, "nv": v, "gm": 0, "gv": 0, "fase": "Liga", "grupo": None, "rodada": None,
+                   "data": None, "hora": None, "fonte": "magyarfutball", "fonte_id": None, "especial": "awd", "pen": None,
+                   "campo": None, "obs": motivo})
+        ocorr.append(f"{m} x {v}: a matriz da Wikipédia não tem o jogo; entra 0-0 decidido fora de campo, sem pontos ({motivo})")
+    if t in VAGA_VENDIDA:   # os jogos do clube que vendeu a vaga, na matriz com o nome do comprador (D-70)
+        comprador, vendedor, lista, motivo = VAGA_VENDIDA[t]
+        for m, v, gm, gv, data, rodada in lista:
+            alvo = (comprador if m == vendedor else m, comprador if v == vendedor else v, gm, gv)
+            cand = [j for j in js if (j["m"], j["v"], j["gm"], j["gv"]) == alvo]
+            if len(cand) != 1:
+                raise SystemExit(f"{t}: jogo do {vendedor} sem um jogo só na matriz: {m} x {v} {gm}-{gv}")
+            j = cand[0]
+            j["m"], j["v"], j["data"], j["rodada"] = m, v, data, rodada
+            j["fonte"] = "Wikipédia (matriz) + transfermarkt"
+            j["obs"] = "; ".join(x for x in (j["obs"], motivo) if x)
+        ocorr.append(f"os {len(lista)} jogos do {vendedor} (rodadas 1 a 17) estão na matriz com o nome do {comprador}: voltam ao "
+                     f"{vendedor} (transfermarkt; D-70); a classificação fica com a linha oficial do {comprador}")
+    if t in ANULADOS_CLUBE:   # resultados apagados: o jogo fica, sem placar (n/p), com o placar de campo na observação
+        c, motivo = ANULADOS_CLUBE[t]
+        anul = [j for j in js if c in (j["m"], j["v"])]
+        for j in anul:
+            j["obs"] = "; ".join(x for x in (f"jogo anulado ({j['gm']}-{j['gv']}): {motivo}",
+                                             (j["obs"] or "").replace("nota da matriz da Wikipédia: Due to the exclusion of "
+                                                                      "Szeged LC, the results against him did not count "
+                                                                      "towards the final table of the championship.", "")) if x)
+            j["gm"] = j["gv"] = None
+            j["especial"], j["campo"] = "n/p", None
+        ocorr.append(f"{len(anul)} jogos do {c} anulados (n/p, sem placar; o de campo na observação): {motivo}")
     e = {"fase": "Liga", "grupo": None, "tb": tb, "rs": None, "jogos": js, "base": [], "sem_jogos": False}
     return {"etapas": [e], "jogos": js, "ordem": None, "formato": "pontos corridos (turno e returno); sem datas (só a matriz "
             "de resultados)", "fonte_ordem": "Wikipédia (ordem oficial)", "numeros": None, "ogol": False}
@@ -559,8 +765,63 @@ FASE_NACIONAL = {
                 ("Campeonato nacional · Semifinal", "Miskolci VSC", "Nagykanizsai TE", 6, 2, ""),
                 ("Final nacional", "Ferencváros", "Miskolci VSC", 4, 0, "")],
 }
+# link da Wikipédia que, numa temporada, aponta para outro cadastro: (temporada, chave do link) -> chave certa. O "Zuglói
+# MADISZ" da 1ª fase de 1945/46 é o Zuglói SE do grupo de rebaixamento, como em 1945 (D-71 b, HUN1-005)
+LINK_TEMPORADA = {("1945/46", "Zuglói AC"): "Zuglói SE"}
+# clubes com os jogos trocados na matriz da Wikipédia (a tabela calculada de um é a publicada do outro): temporada ->
+# [(trecho do título da seção da matriz, clube, clube, prova)] (HUN1-006)
+TROCA_MATRIZ: dict[str, list[tuple]] = {
+    "1910/11": [("", "33 FC", "Újpest", "trocados, os dois fecham com as tabelas da Wikipédia, da RSSSF e do magyarfutball "
+                 "(33 FC 4-5-9 18-37, Újpest 2-4-12 23-51)")],
+    "1916/17": [("", "BAK", "Magyar AC", "trocados, os dois fecham com as tabelas da Wikipédia, da RSSSF e do magyarfutball "
+                 "(BAK 8-2-12 31-52, MAC 7-4-11 47-53)")],
+    "2001/02": [("Relegation playoff", "Sopron", "Debrecen", "trocados no grupo de rebaixamento; os dois fecham com as "
+                 "tabelas da Wikipédia e da RSSSF e os 10 jogos batem com o ogol (Debrecen 6-3 Vasas, Sopron 1-3 Haladás...)")],
+}
+# placar da matriz (a Wikipédia en, igual à RSSSF) que não fecha com as tabelas e que uma 3ª fonte resolve (HUN1-009):
+# (temporada, mandante, visitante, gols, gols) -> (gols, gols, fonte); com ele os dois clubes fecham com as tabelas
+_HUWIKI = "a matriz da Wikipédia húngara (kereszttáblázat)"
+CORRIGE_MATRIZ: dict[tuple, tuple] = {
+    ("1936/37", "MTK", "Soroksár", 0, 0): (10, 0, _HUWIKI),
+    ("1947/48", "Elektromos", "Debrecen", 2, 1): (2, 2, _HUWIKI),
+    ("1952", "Szegedi Honvéd", "Vasas", 2, 4): (3, 4, _HUWIKI),
+    ("1967", "Diósgyőr", "Salgótarján", 1, 1): (1, 0, _HUWIKI),
+    ("1991/92", "BVSC", "Honvéd", 1, 0): (1, 4, "o transfermarkt (17/05/1992)"),
+    ("1992/93", "BVSC", "Békéscsaba", 1, 1): (1, 3, "o transfermarkt (01/05/1993)"),
+    ("1993/94", "SFAC Sopron", "Pécsi MFC", 2, 0): (2, 1, "o transfermarkt (13/11/1993)"),
+    ("1996/97", "Békéscsaba", "Győri ETO", 5, 0): (4, 0, "o transfermarkt (17/08/1996)"),
+}
+USADOS_MATRIZ: set = set()
+# datas dos dois jogos da final de 1970 (fichas do artigo da Wikipédia: Újpest 3-2 Ferencváros e Ferencváros 1-1 Újpest)
+DATAS_FINAL = {"1970": ("1970-06-06", "1970-06-27")}
+# 1999/00 (HUN1-015, D-70): o Szeged LC desistiu depois da 17ª rodada e os resultados dele foram apagados; o Gázszer vendeu a
+# vaga ao Pécsi MFC depois da 17ª rodada. Na matriz da Wikipédia os 17 jogos do Gázszer estão com o nome do Pécsi MFC: voltam
+# ao Gázszer (pelo transfermarkt, com a data e a rodada); a classificação fica com a linha oficial do Pécsi MFC (32 jogos)
+ANULADOS_CLUBE = {"1999/00": ("Szeged LC", "o Szeged LC desistiu depois da 17ª rodada e os resultados dele foram apagados "
+                                           "(magyarfutball; nota da matriz da Wikipédia)")}
+VAGA_VENDIDA = {"1999/00": ("Pécsi MFC", "Gázszer", [
+    ("Siófok", "Gázszer", 0, 1, "1999-08-07", 1), ("Gázszer", "Ferencváros", 3, 2, "1999-08-15", 2),
+    ("Honvéd", "Gázszer", 0, 0, "1999-08-20", 3), ("Gázszer", "Szeged LC", 4, 1, "1999-08-28", 4),
+    ("Haladás", "Gázszer", 1, 3, "1999-09-11", 5), ("Gázszer", "Vasas", 3, 2, "1999-09-18", 6),
+    ("Győri ETO", "Gázszer", 0, 1, "1999-09-24", 7), ("Zalaegerszeg", "Gázszer", 5, 0, "1999-10-02", 8),
+    ("Gázszer", "Vác", 0, 0, "1999-10-16", 9), ("MTK", "Gázszer", 1, 1, "1999-10-25", 10),
+    ("Gázszer", "Dunaújváros FC", 1, 2, "1999-10-30", 11), ("Nyíregyháza", "Gázszer", 1, 1, "1999-11-06", 12),
+    ("Gázszer", "Diósgyőr", 2, 2, "1999-11-15", 13), ("Debrecen", "Gázszer", 1, 1, "1999-12-01", 14),
+    ("Gázszer", "Újpest", 1, 4, "1999-12-16", 15), ("Tatabánya", "Gázszer", 0, 0, "1999-12-04", 16),
+    ("Gázszer", "Nagykanizsa", 1, 0, "1999-12-13", 17)],
+    "jogo do Gázszer, que vendeu a vaga ao Pécsi MFC depois da 17ª rodada (magyarfutball); na matriz da Wikipédia, com o "
+    "nome do Pécsi MFC; clube, data e rodada pelo transfermarkt (D-70)")}
 # temporadas do ogol com fases que ele não separa: a base é a matriz da Wikipédia, com as datas do ogol
 MATRIZ_COM_DATAS_OGOL = {"2000/01", "2001/02"}
+# grupos finais que levam só os resultados da 1ª fase entre os clubes do mesmo grupo (não todos os jogos da 1ª fase)
+LEVA_SO_DO_GRUPO = {"1945/46"}
+# temporada com fases cuja classificação final é a tabela publicada da última fase (D-74, HUN1-001 e HUN1-002): os clubes
+# dela com os números dessa tabela (e o bônus da 1ª fase em ajuste_pontos); os eliminados antes, com os da 1ª fase
+ULTIMA_FASE = {"1945/46": ("Grupo do título", "Grupo de rebaixamento"), "2000/01": ("Segunda fase",)}
+# ajuste positivo da tabela que é bônus, não punição (HUN1-020): temporada -> o que é
+BONUS = {"1970/71": "pelo campeonato de primavera de 1970 (8 ao vencedor de cada grupo, de 7 a 1 aos outros, pela posição; "
+                    "Wikipédia)",
+         "2000/01": "levados da 1ª fase para a 2ª"}
 
 
 def tabelas_liga(W: dict) -> list[dict]:
@@ -601,20 +862,26 @@ def liga_wiki_fases(t: str, W: dict, pts, ocorr: list[str]) -> dict:
                            "grupo": grupo, "rodada": None, "data": None, "hora": None, "fonte": "Wikipédia (matriz)",
                            "fonte_id": None, "especial": "awd" if j["wo"] else None, "pen": j["pen"],
                            "campo": (0, 0) if j["wo"] else None,
-                           "obs": f"nota da matriz da Wikipédia: {j['nota']}" if j["nota"] else None})
+                           "obs": "; ".join(x for x in (f"nota da matriz da Wikipédia: {j['nota']}" if j["nota"] else "",
+                                                        j.get("troca")) if x) or None})
         if not js:
             ocorr.append(f"tabela da fase {fase}{' · ' + grupo if grupo else ''} sem a matriz da Wikipédia")
         # grupo do título e de rebaixamento: a base são os jogos da fase anterior dos seus clubes (a conferência soma os
         # dois quando isso fecha melhor com a tabela: 2001/02)
-        base = [k for k in jogos if k["fase"] == "Primeira fase" and (k["m"] in cs or k["v"] in cs)] \
+        # (1945/46: os grupos finais levam só os jogos da 1ª fase entre os clubes do mesmo grupo, 8 + 10 = 18 jogos)
+        base = [k for k in jogos if k["fase"] == "Primeira fase" and
+                ({k["m"], k["v"]} <= cs if t in LEVA_SO_DO_GRUPO else (k["m"] in cs or k["v"] in cs))] \
             if fase.startswith("Grupo d") else []
         etapas.append({"fase": fase, "grupo": grupo, "tb": tb, "rs": None, "jogos": js, "base": base, "sem_jogos": not js})
         jogos += js
+    # os dois placares da tabela de confrontos estão do ponto de vista do time 1 (MTK 2-6 Honvéd = 1-3 e 1-3): o 2º jogo, no
+    # campo do time 2, é h2-h1 (HUN1-016); as datas da final, pelas fichas do artigo
     for pos, a, b, g1, g2, h1, h2 in mata_mata_wiki(W):
         fase = "Final" if pos == 1 else "Play-off de colocação"
-        for m, v, gm, gv, k in ((a, b, g1, g2, 1), (b, a, h1, h2, 2)):
+        for m, v, gm, gv, k in ((a, b, g1, g2, 1), (b, a, h2, h1, 2)):
             jogos.append({"m": m, "v": v, "nm": m, "nv": v, "gm": gm, "gv": gv, "fase": fase,
-                          "grupo": None if pos == 1 else f"{pos}º lugar", "rodada": None, "data": None, "hora": None,
+                          "grupo": None if pos == 1 else f"{pos}º lugar", "rodada": None,
+                          "data": DATAS_FINAL.get(t, ("", ""))[k - 1] or None if pos == 1 else None, "hora": None,
                           "fonte": "Wikipédia (confrontos)", "fonte_id": None, "especial": None, "pen": None,
                           "obs": f"{'final' if pos == 1 else f'disputa do {pos}º lugar'}, {k}º jogo"})
     final = next((tb for tb in W["tbs"] if re.search(r"(?i)final standings", " / ".join(tb["caminho"] or []))), None)
@@ -635,7 +902,7 @@ def liga_wiki_fases(t: str, W: dict, pts, ocorr: list[str]) -> dict:
     elif t == "1970":
         formato = ("dois grupos de 8 (turno e returno); depois, confrontos de ida e volta entre os clubes da mesma posição "
                    "nos dois grupos (os primeiros na final); campeonato de primavera, na passagem para o calendário de "
-                   "outono-primavera")
+                   "outono-primavera; os números da classificação são os da fase de grupos")
     else:
         formato = ("dois grupos regionais (Leste e Oeste) em turno e returno; depois, o grupo do título e o de rebaixamento "
                    "em turno e returno")
@@ -720,9 +987,9 @@ def liga_ogol(t: str, W: dict, jogos: list[dict], ocorr: list[str]) -> dict:
     ordem += [c for c in ordem_reg if c not in ordem]
     if t in TRIANGULAR:
         formato = "pontos corridos (turno e returno); três clubes empatados no 1º lugar decidiram o título num triangular"
-    elif len(grupos_tb) == 2:
-        formato = ("fase regular em turno e returno; grupos do título e de rebaixamento em turno e returno, com a metade "
-                   "dos pontos da fase regular")
+    elif len(grupos_tb) == 2:   # 2002/03 e 2003/04: os grupos somam os pontos da fase regular (sem dividir ao meio)
+        formato = ("fase regular em turno e returno; grupos do título e de rebaixamento (6 clubes cada) em turno e "
+                   "returno, somando os pontos da fase regular")
     else:   # a divisão dos pontos ao meio começa em 1988/89; até 1987/88 eles se somam (RSSSF oost86; AUT1-006)
         formato = (f"fase regular em turno e returno; grupo do título ({len(grupos_tb[0]['ativos'])} clubes) em turno e "
                    "returno, " + ("com a metade dos pontos da fase regular" if ano_inicio(t) >= 1988 else
@@ -749,17 +1016,28 @@ def artilheiros(ocorr) -> list[dict]:
             continue
         if m.group(1):
             t = m.group(1).replace("-", "/")
-        if t not in TEMPORADAS:
+        if t not in TEMPORADAS or t in ARTILHEIRO_CERTO:
             continue
-        partes = m.group(2).split()
-        sobre = [p for p in partes if p.isupper() and len(p) > 1]
-        resto = [p for p in partes if p not in sobre]
-        nome = " ".join(resto + [p.title() for p in sobre]) if sobre else m.group(2)
+        # o rótulo do turno grudado no nome ("fall TICHY Lajos", 1963) e a vírgula sobram; o número romano ("TAKÁCS II
+        # József") fica em maiúsculas, depois do sobrenome (HUN1-018)
+        partes = re.sub(r"^(fall|spring|autumn)\s+", "", m.group(2).strip(), flags=re.I).replace(",", " ").split()
+        romano = [p for p in partes if re.fullmatch(r"I{1,3}|IV|V", p)]
+        sobre = [p for p in partes if p.isupper() and len(p) > 1 and p not in romano]
+        resto = [p for p in partes if p not in sobre and p not in romano]
+        nome = " ".join(resto + [p.title() for p in sobre] + romano) if sobre else " ".join(partes)
         c = clubes.esd(m.group(3))
         if c is None:
             ocorr[t].append(f"artilheiro com o clube sem cadastro na lista da RSSSF: {nome} ({m.group(3)})")
         res.append({"temporada": t, "jogador": ARTILHEIROS_NOME.get(nome, nome), "clube": clubes.exibicao(c) if c else None,
                     "gols": int(m.group(4)), "fonte": "RSSSF (tablesh/hongtops.html)"})
+        if t in ARTILHEIRO_DIVERGE and m.group(1):
+            ocorr[t].append(f"artilheiro: as fontes divergem nos gols, sem 3ª fonte; fica a RSSSF ({ARTILHEIRO_DIVERGE[t]})")
+    for t, lista in ARTILHEIRO_CERTO.items():   # a lista da RSSSF erra (HUN1-017)
+        for jogador, clube, gols in lista:
+            res.append({"temporada": t, "jogador": jogador, "clube": clube, "gols": gols,
+                        "fonte": "Wikipédia (en e hu; a lista da RSSSF dá outro artilheiro)"})
+        ocorr[t].append(f"artilheiro pela Wikipédia (en e hu): {', '.join(f'{a} ({b}), {g}' for a, b, g in lista)}; a lista "
+                        f"da RSSSF erra (\"Gábor Urbán,\", MTK, 11)")
     return res
 
 
@@ -849,11 +1127,11 @@ def main() -> None:
                                      "especial": None, "pen": None,
                                      "obs": "; ".join(x for x in (obs, "sem data; mando não informado (a ordem é a da "
                                                                        "RSSSF)") if x)})
-            base_ord = est["ordem"] or [x["clube"] for x in est["etapas"][0]["tb"]["ativos"]]
-            est["ordem"] = base_ord + [c for f_, m, v, *_ in FASE_NACIONAL[t] for c in (m, v) if c not in base_ord]
-            est["ordem"] = list(dict.fromkeys(est["ordem"]))
-            est["formato"] += "; depois, a fase nacional contra os campeões do interior (RSSSF)"
-            est["fonte_ordem"] = "Wikipédia (ordem oficial da liga de Budapeste; depois os clubes do interior da fase nacional)"
+            # a classificação é só a da liga de Budapeste: os clubes do interior jogaram só a fase nacional, uma fase à parte
+            # (D-72, HUN1-013)
+            est["formato"] += ("; depois, a fase nacional contra os campeões do interior (RSSSF), uma fase à parte, fora "
+                               "dos números da liga")
+            est["fonte_ordem"] = "Wikipédia (ordem oficial da liga de Budapeste)"
         etapas, jogos = est["etapas"], est["jogos"]
         era_ogol = est["ogol"]
         unica = len(etapas) == 1
@@ -972,6 +1250,36 @@ def main() -> None:
                     j["obs"] = "resultado decidido fora de campo pela federação (nota da matriz da Wikipédia)"
             if not mz_reg:
                 mz_reg = mz_w
+            # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
+            # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
+            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+                js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
+                          and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
+                if len(par) != 2 or not js_par:
+                    continue
+                a_, b_ = sorted(par)
+                mz_p = Counter((m, v, gm, gv) for m, v in ((a_, b_), (b_, a_)) for gm, gv in mz_reg.get((m, v), []))
+                og_p = Counter((j["m"], j["v"], j["gm"], j["gv"]) for j in js_par)
+                if og_p == mz_p or sum(og_p.values()) != sum(mz_p.values()):
+                    continue
+                for j in js_par:
+                    sobra_og, falta_og = og_p - mz_p, mz_p - og_p
+                    k = (j["m"], j["v"], j["gm"], j["gv"])
+                    if not sobra_og[k]:
+                        continue
+                    for novo, como in (((j["v"], j["m"], j["gv"], j["gm"]), "mando"),
+                                       ((j["v"], j["m"], j["gm"], j["gv"]), "mando e placar")):
+                        if falta_og[novo]:
+                            og_p[k] -= 1
+                            og_p[novo] += 1
+                            j["obs"] = "; ".join(x for x in (j["obs"], f"{como} da matriz da Wikipédia (o par invertido, com o "
+                                                             f"mesmo placar); o ogol dá {j['m']} {j['gm']}-{j['gv']} {j['v']}") if x)
+                            ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {novo[0]} {novo[2]}-{novo[3]} {novo[1]} "
+                                            f"({como} da matriz da Wikipédia); o ogol dá {j['m']} {j['gm']}-{j['gv']} {j['v']}")
+                            j["m"], j["v"], j["gm"], j["gv"] = novo
+                            j["nm"], j["nv"] = j["nv"], j["nm"]
+                            j["trocado"] = True
+                            break
             # ---- RSSSF: tabela e jogos da página da temporada (desde 1998)
             pg = pagina_rsssf(t)
             rs_jogos = []
@@ -1237,6 +1545,7 @@ def main() -> None:
         conferidas = divergentes = 0
         ajuste: dict[str, int] = {}
         punicao: dict[str, int] = {}   # só a da fase regular; nos grupos finais o ajuste é a divisão dos pontos ao meio
+        bonus: dict[str, int] = {}     # pontos levados da 1ª fase para a 2ª (2000/01)
         publicados: dict[str, list[int]] = {}
         publicados_liga: dict[str, list[int]] = {}
         for e in etapas:
@@ -1245,7 +1554,9 @@ def main() -> None:
                 nomes[x["clube"]][f"wikipedia:{x['nome']}"].add(t)
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
-                    if not e["fase"].startswith("Grupo"):
+                    if t in BONUS and x["ajuste"] > 0:
+                        bonus[x["clube"]] = x["ajuste"]
+                    elif not e["fase"].startswith("Grupo") and (t, x["clube"]) not in PONTOS_OFICIAIS                             and (t, x["clube"]) not in PUNICAO_DEVOLVIDA:
                         punicao[x["clube"]] = x["ajuste"]
             for x in e["rs"] or []:
                 if x.get("casado_por", "nome") in casar_tabela.APELIDO_OK:   # nome sem casar de fato não vira apelido
@@ -1340,8 +1651,17 @@ def main() -> None:
             if venc in ordem and perd in ordem and ordem.index(perd) < ordem.index(venc):
                 i, k = ordem.index(perd), ordem.index(venc)
                 ordem[i], ordem[k] = venc, perd
-        todos = [j for j in jogos if not j["fase"].startswith(("Desempate", "Play-off"))]
-        if est["numeros"] == "publicados":   # tabelas sem os jogos: o grupo pela tabela, mais o mata-mata
+        # (a fase nacional da era amadora é uma fase à parte, fora dos números da liga: D-72, HUN1-013; os confrontos de
+        # colocação e a final de 1970 também ficam fora, para todos do mesmo jeito: HUN1-016)
+        todos = [j for j in jogos if not j["fase"].startswith(("Desempate", "Play-off", "Final", "Campeonato nacional"))]
+        if t in ULTIMA_FASE:   # a tabela publicada da última fase (D-74); os eliminados antes, com os jogos da 1ª fase
+            numeros = calcular([j for j in todos if j["fase"] == "Primeira fase"], pts)
+            for e in etapas:
+                if e["fase"] in ULTIMA_FASE[t]:
+                    for x in e["tb"]["ativos"]:
+                        q = pub_wiki(x, pts)
+                        numeros[x["clube"]] = q[:6] + [pts[0] * q[1] + pts[1] * q[2] + pts[2] * q[3], 0]
+        elif est["numeros"] == "publicados":   # tabelas sem os jogos: o grupo pela tabela, mais o mata-mata
             numeros = defaultdict(lambda: [0] * 8)
             ko = calcular(todos, pts)
             for c in set(publicados) | set(ko):
@@ -1353,9 +1673,14 @@ def main() -> None:
         # pontos oficiais dos grupos finais (acumulados ou com o ponto de partida): o ajuste é a diferença
         oficial = {x["clube"]: pub_wiki(x, pts)[6] for e in etapas if e["fase"].startswith("Grupo d") for x in e["tb"]["ativos"]}
         prox = TEMPORADAS[TEMPORADAS.index(t) + 1] if t != TEMPORADAS[-1] else "2026/27"
+        for c, (pos_, motivo) in POSICAO_OFICIAL.get(t, {}).items():   # posição oficial fora da ordem da tabela
+            ordem.remove(c)
+            ordem.insert(pos_ - 1, c)
+            ocorr[t].append(f"{c} em {pos_}º: {motivo}")
         if prox != "2026/27" and ano_inicio(prox) - ano_inicio(t) > 1:   # a temporada seguinte não teve campeão
             rebaixados = {x["clube"] for e in etapas for x in e["tb"]["ativos"]
                           if x["status"] in ("R", "REL") or x["resultado"] in ("R", "REL")}
+            rebaixados |= REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]
         else:
             rebaixados = set()
             da_liga_t = {x["clube"] for e in etapas for x in e["tb"]["ativos"]}
@@ -1376,6 +1701,7 @@ def main() -> None:
         nome_rs = camp_rs.get(t)
         if nome_rs and CAMPEAO_RSSSF.get(nome_rs, clubes.esd(nome_rs)) != campeao:
             ocorr[t].append(f"campeão diferente na lista de campeões da RSSSF: {nome_rs} (classificação: {campeao})")
+        bonus_pk = {x["clube"]: x.get("bonus", 0) for e in etapas for x in e["tb"]["ativos"]}
         notas_tb = {}
         for e in etapas:
             for x in e["tb"]["ativos"]:
@@ -1388,9 +1714,16 @@ def main() -> None:
         for pos, c in enumerate(ordem, 1):
             j_, v_, e_, d_, gp, gc, p, b = numeros[c] if c in numeros else [0] * 8
             obs = []
-            if c in publicados_liga:
+            if c in publicados_liga and (t, c) not in PONTOS_OFICIAIS:
                 obs.append(f"números da tabela publicada; os jogos da matriz somam {j_} jogos, {v_}-{e_}-{d_} e {gp}-{gc} gols")
                 j_, v_, e_, d_, gp, gc = publicados_liga[c]
+                # (o ponto a mais das vitórias nos pênaltis de 1988/89 é o da tabela: HUN1-012)
+                p, b = pts[0] * v_ + pts[1] * e_ + pts[2] * d_, bonus_pk.get(c, 0)
+            if c in PUBLICADOS_CONFIRMADOS.get(t, (set(), ""))[0]:   # (HUN1-010)
+                x_ = next(x for e in etapas for x in e["tb"]["ativos"] if x["clube"] == c)
+                obs.append(f"números da tabela publicada ({PUBLICADOS_CONFIRMADOS[t][1]}); os jogos da matriz somam {j_} "
+                           f"jogos, {v_}-{e_}-{d_} e {gp}-{gc} gols")
+                j_, v_, e_, d_, gp, gc = pub_wiki(x_, pts)[:6]
                 p, b = pts[0] * v_ + pts[1] * e_ + pts[2] * d_, 0
             if est["numeros"] == "publicados":
                 obs.append("números do grupo pela tabela publicada (sem os jogos), mais os do mata-mata")
@@ -1400,9 +1733,21 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
-            if t in FASE_NACIONAL and c not in {x["clube"] for e in etapas for x in e["tb"]["ativos"]}:
-                obs.append("campeão regional do interior: só a fase nacional (não jogou a liga de Budapeste)")
+            if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
+                obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
+            if c in POSICAO_OFICIAL.get(t, {}):
+                obs.append(POSICAO_OFICIAL[t][c][1])
+            if t in VAGA_VENDIDA and c == VAGA_VENDIDA[t][0]:
+                obs.append(f"linha oficial: soma os 17 jogos do {VAGA_VENDIDA[t][1]} (rodadas 1 a 17), que lhe vendeu a vaga; "
+                           f"nos jogos, cada um com o seu clube (D-70)")
+            if t in ANULADOS_CLUBE and c == ANULADOS_CLUBE[t][0]:
+                obs.append(f"sem números: {ANULADOS_CLUBE[t][1]}")
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
+            if (t, c) in PONTOS_OFICIAIS:   # (HUN1-011)
+                aj = PONTOS_OFICIAIS[(t, c)][0] - p
+                obs.append(PONTOS_OFICIAIS[(t, c)][1])
+            if (t, c) in PUNICAO_DEVOLVIDA:
+                obs.append(PUNICAO_DEVOLVIDA[(t, c)])
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj, "ajuste_pontos": aj,
@@ -1493,9 +1838,17 @@ def main() -> None:
 
         # ---- edição, fases, conferência
         pun = "; ".join(f"{c} {v:+d} pontos" for c, v in punicao.items())
-        metade = any(e["fase"].startswith("Grupo") for e in etapas) and ano_inicio(t) >= 1988
+        # (na Hungria os grupos finais somam os pontos da 1ª fase: nenhuma temporada divide ao meio; HUN1-020)
+        metade = False
         obs_ed = [x for x in (
             f"punições: {pun}" if pun else "",
+            f"pontos de bônus {BONUS.get(t, '')} (em ajuste_pontos): "
+            + "; ".join(f"{c} {v}" for c, v in bonus.items()) if bonus else "",
+            "pontos oficiais da RSSSF e do magyarfutball: " + "; ".join(f"{c}, {pt} ({m})" for (t_, c), (pt, m)
+                                                                           in PONTOS_OFICIAIS.items() if t_ == t)
+            if any(t_ == t for t_, _ in PONTOS_OFICIAIS) else "",
+            "; ".join(f"{c}: {m}" for (t_, c), m in PUNICAO_DEVOLVIDA.items() if t_ == t),
+            DIVERGENCIAS.get(t, ""),
             "pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)"
             if metade else "",
             "empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (o ponto a mais em ajuste_pontos)"
@@ -1533,14 +1886,19 @@ def main() -> None:
                                "formato_serie": "pontos_corridos" if grupo_ else "jogo_unico",
                                "criterio": "pontos, saldo de gols" if grupo_ else "jogo único; empate, jogo extra"}
                 continue
-            ida_volta = f.startswith("Play-off")
+            ida_volta = f.startswith("Play-off") or f == "Final"
             fases_ed[f] = {"temporada": t, "fase": f, "tipo": "mata_mata", "num_grupos": None,
                            "formato_serie": "ida_volta" if ida_volta else "jogo_unico",
                            "criterio": "soma dos placares; empate, jogo extra ou sorteio" if ida_volta else
                            "jogo único; empate, jogo extra"}
         for k, f in enumerate(sorted(fases_ed, key=lambda f: ORDEM_FASES.get(f, 50)), 1):
             tab["fases"].append({"ordem": k, **fases_ed[f]})
-        tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": None, "tabelas_conferidas": conferidas,
+        # jogos esperados pela tabela publicada (só nas temporadas de uma fase sem a fase nacional e sem desempates): a ficha
+        # lista as temporadas com jogos a menos ou a mais (HUN1-020)
+        esperados = (sum(pub_wiki(x, pts)[0] for x in etapas[0]["tb"]["ativos"]) // 2
+                     if len(etapas) == 1 and t not in FASE_NACIONAL and not any(j["fase"] != etapas[0]["fase"] for j in jogos)
+                     else None)
+        tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": esperados, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})
         linhas_rel.append((t, len(ordem), len(jogos), gols_ano, autor_ano, conferidas, divergentes, clubes.exibicao(campeao),
@@ -1548,6 +1906,8 @@ def main() -> None:
         print(f"{t}: {len(jogos)} jogos, {len(ordem)} clubes, tabelas {conferidas} ok / {divergentes} div, autores {autor_ano}, "
               f"campeão {clubes.exibicao(campeao)}", flush=True)
 
+    if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
+        raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
@@ -1588,15 +1948,24 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- ogol (zerozero): base dos jogos desde 2002/03, com data, hora e rodada; datas de 2000/01 e 2001/02; "
         "calendários em `data/cache/ogol-hun-1/`;",
         "- RSSSF: tabelas de todas as temporadas (páginas por década, honghist1900 a honghist1980, e a de cada temporada "
-        "desde 1992/93), a fase nacional da era amadora, lista de campeões e de artilheiros.", "",
+        "desde 1992/93), a fase nacional da era amadora, lista de campeões e de artilheiros;",
+        "- 3ª fonte nos casos que a revisão de 10/12 apontou (HUN1): magyarfutball.hu (tabelas finais oficiais e as notas "
+        "de cada temporada: punições, fusões, desistências), transfermarkt (datas, mandos e os jogos do Gázszer em 1999/00) "
+        "e a Wikipédia húngara (placares da matriz); cada correção fica no código com a fonte.", "",
         "**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela "
         "calculada dos jogos. Quando os jogos da matriz não fecham e as duas tabelas concordam entre si, a classificação "
         "final fica com os números publicados (observação na linha); um placar invertido na matriz só é corrigido quando, "
         "com isso, os dois clubes fecham com as duas tabelas. W.O. (\"+:-\" na matriz): 3-0 para o vencedor, sem gols nas "
         "tabelas (`awd`). Pontos 2-1-0; 3-1-0 em 1988/89 (com o empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao "
-        "perdedor), em 1989/90 e desde 1994/95. Rebaixado = clube que não está na 1ª divisão na temporada seguinte. Era "
-        "amadora (1901 a 1925/26): a liga de Budapeste; a fase nacional contra os campeões do interior (1908/09, 1922/23 a "
-        "1925/26, pela RSSSF, sem data e sem mando) entra depois, fora da tabela.", "",
+        "perdedor), em 1989/90 e desde 1994/95. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois "
+        "de buscar o motivo: fusão, extinção, desistência ou vaga vendida viram \"não caiu\" com o motivo (NAO_REBAIXADOS, "
+        "pelas notas do magyarfutball); em 1943/44 e 1955 (a temporada seguinte foi abandonada), quem o magyarfutball dá "
+        "como caído. Punição que a Wikipédia não tem só entra com a 3ª fonte (RSSSF e magyarfutball). Mando invertido no "
+        "ogol: quando a matriz da Wikipédia tem o par ao contrário com o mesmo placar, vale a matriz (o transfermarkt "
+        "desempata quando é preciso). Era amadora (1901 a 1925/26): a liga de Budapeste; a fase nacional contra os "
+        "campeões do interior (1908/09, 1922/23 a 1925/26, pela RSSSF, sem data e sem mando) é uma fase à parte, fora dos "
+        "números da liga (D-72). Temporadas com fases (1945/46 e 2000/01): a classificação é a tabela publicada da última "
+        "fase (D-74); de 2001/02 a 2003/04, os grupos do título e de rebaixamento somam os pontos da fase regular.", "",
         f"**Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em {cr['media']} tabelas, saldo em "
         f"{cr['saldo']}, confronto direto em {cr['confronto']}).", "",
         "| Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |",
@@ -1615,7 +1984,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "links: o artigo do Dunaújváros PASE (1998) aparece em 1969, 1977/78 e de 1998/99 a 2002/03 para o clube de 1952 "
         "(o PASE só jogou a 1ª divisão em 2014/15); o \"MOGÜRT\" de 1947/48 está ligado ao artigo da fábrica Ikarus na "
         "matriz e ao FőTAXI na tabela (fica o FőTAXI); \"FC Nagykanizsa\" e \"Nagykanizsai Olajbányász\" são o mesmo time "
-        "em 1994/95 (um cadastro só, \"Nagykanizsa\").",
+        "em 1994/95 (um cadastro só, \"Nagykanizsa\"). Zugló (D-71): o VII. Kerületi SC (1920/21 e 1921/22, o artigo "
+        "\"Turul FC\") e o Zuglói AC são dois cadastros; o Zuglói MADISZ de 1945 e 1945/46 é o Zuglói SE. O SZEOL (Szegedi "
+        "EOL, 1975/76-1976/77) é o Szegedi EAC. Em 1999/00 os jogos do Gázszer (rodadas 1 a 17) ficam com ele, e a "
+        "classificação com a linha oficial do Pécsi MFC, que comprou a vaga (D-70).",
         "- Os clubes das regiões anexadas na guerra (1938-1944) têm o país de hoje: Nagyváradi AC (Oradea) e Kolozsvári AC "
         "(Cluj-Napoca), Romênia; Újvidéki AC (Novi Sad), Sérvia; VSS Košice (o Kassai AC, também na fase nacional de "
         "1908/09), Eslováquia, o mesmo clube do tch-1.",
@@ -1630,9 +2002,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Diferenças de um gol entre a matriz e as tabelas** em algumas temporadas antigas: as duas matrizes (Wikipédia e "
         "RSSSF) dão o mesmo placar e as duas tabelas outro; fica a matriz nos jogos e os números publicados na "
         "classificação (temporada a temporada acima).",
-        "- **Rebaixados sem a marca da Wikipédia** (Postás 1905, Phöbus 1938/39, Dorog e Soroksár 1946/47, Vörös Meteor "
-        "1973/74, SZEOL 1976/77, Gázszer 1998/99): não estão na temporada seguinte e a Wikipédia não diz por quê; ficam como "
-        "rebaixados, a confirmar (fusão ou retirada viram \"não caiu\").",
+        "- **Matrizes que não fecham por um gol ou um jogo** em temporadas antigas (1905, 1910/11, 1932/33, 1938/39, "
+        "1942/43, 1943/44, 1945/46, 1972/73, 1985/86, 1999/00): sem 3ª fonte jogo a jogo, a classificação fica com os "
+        "números publicados; a Wikipédia húngara (uma página por temporada) pode resolver.",
+        "- **1902 Budapesti SC:** não está em 1903 e nenhuma fonte diz por quê (fica \"não caiu\", com a observação).",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

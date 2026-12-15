@@ -312,6 +312,10 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    base na matriz da Wikipédia até 1999/00 (o ogol só tem jogos desde 2000/01) e em 2000/01-2001/02 (fases que o ogol
    não separa, com as datas dele); ogol desde 2002/03; sem ESPN e football-data (sem autores e cartões); tabelas da
    RSSSF por década (honghist1900 a honghist1980) e por temporada desde 1992/93; W.O. "+:-" da matriz = 3-0 sem gols.
+   Parecer da revisão de 10/12 (HUN1-001 a 022, D-70 a D-74) aplicado em 15/12/2026: 124 edições, 24.015 jogos (os grupos
+   de rebaixamento de 2001/02 a 2003/04 entraram); 3ª fonte nos casos apontados: magyarfutball.hu (tabelas e notas),
+   transfermarkt e Wikipédia húngara, cada correção como constante no `importar.py` com a fonte; 107 das 124
+   classificações iguais às do magyarfutball (as outras 17 explicadas em `docs/coleta/pedidos-europa.md`).
 
    **Croácia (`cro-1`), escopo aprovado pelo Guilherme em 09/12/2026:** de 1992 a 2025/26, os 35 títulos da 1ª divisão
    desde a independência (RSSSF, tablesk/kroachamp.html). Ficam de fora os regionais antes de 1941, os campeonatos da
@@ -668,6 +672,17 @@ em `adjust_points_X` (o leitor comum lê os dois).
 - **Punição** só com duas fontes (ou numa lista PUNICOES com a fonte); diferença só na RSSSF é erro de digitação.
 - **Mando corrigido** pede 3ª fonte (o football-data troca o mando às vezes).
 - **W.O.:** as notas "awd" da RSSSF marcam o jogo (`especial = awd`), com a nota na observação.
+
+**Regras novas da revisão de 10/12/2026 (hun-1; valem para toda liga nova, a começar pela Suécia):**
+- **Antes de marcar um rebaixado, achar o motivo** (HUN1-004): quem só saiu da liga (fusão, extinção, desistência, vaga
+  vendida, liga profissional nova) vai para NAO_REBAIXADOS com o motivo e a fonte; o magyarfutball (ou a fonte
+  oficial do país) marca quem sai por qualquer motivo, a nota diz por quê.
+- **Mando invertido no ogol** (HUN1-007): quando a matriz da Wikipédia tem o par ao contrário com o mesmo placar, vale a
+  matriz; num empate (as tabelas não ajudam), conferir com o transfermarkt antes.
+- **Punição que a Wikipédia não tem** (HUN1-011, RC5-040): só entra com a 3ª fonte; sem ela, fica anotada e sem ajuste.
+- **Temporada com fases:** a classificação é a tabela publicada da última fase (D-74); conferir se os grupos finais somam
+  os pontos, dividem ao meio ou levam só os jogos entre os clubes do grupo.
+- **Datas:** `testar_carga.py` trava data impossível ou fora da temporada (RC5-046).
 
 ## 7. Decisões do Guilherme já tomadas
 

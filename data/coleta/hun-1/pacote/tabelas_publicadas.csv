@@ -319,7 +319,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1920/21,Liga,,3,Ferencvárosi TC,Ferencváros,24,14,2,8,48,23,30,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
 1920/21,Liga,,4,III. Kerületi TUE,III. Kerületi TVE,24,8,8,8,25,34,24,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
 1920/21,Liga,,5,Törekvés SE,Törekvés,24,8,7,9,23,36,23,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
-1920/21,Liga,,6,VII. Kerületi SC,Zuglói AC,24,8,6,10,22,33,22,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
+1920/21,Liga,,6,VII. Kerületi SC,VII. Kerületi SC,24,8,6,10,22,33,22,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
 1920/21,Liga,,7,Kispest AC,Honvéd,24,5,11,8,24,28,21,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
 1920/21,Liga,,8,Budapesti TC,BTC,24,7,7,10,22,35,21,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
 1920/21,Liga,,9,Terézvárosi TC,Terézvárosi TC,24,6,8,10,21,37,20,https://en.wikipedia.org/wiki/1920–21_Nemzeti_Bajnokság_I
@@ -332,7 +332,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1920/21,Liga,,3,FTC,Ferencváros,24,14,2,8,48,23,30,https://www.rsssf.org/tablesh/honghist1920.html#21
 1920/21,Liga,,4,III.ker. TVE,III. Kerületi TVE,24,8,8,8,25,34,24,https://www.rsssf.org/tablesh/honghist1920.html#21
 1920/21,Liga,,5,Törekvés,Törekvés,24,8,7,9,23,36,23,https://www.rsssf.org/tablesh/honghist1920.html#21
-1920/21,Liga,,6,Zugló SC,Zuglói AC,24,8,6,10,22,33,22,https://www.rsssf.org/tablesh/honghist1920.html#21
+1920/21,Liga,,6,Zugló SC,VII. Kerületi SC,24,8,6,10,22,33,22,https://www.rsssf.org/tablesh/honghist1920.html#21
 1920/21,Liga,,7,KAC,Honvéd,24,5,11,8,24,28,21,https://www.rsssf.org/tablesh/honghist1920.html#21
 1920/21,Liga,,8,BTC,BTC,24,7,7,10,22,35,21,https://www.rsssf.org/tablesh/honghist1920.html#21
 1920/21,Liga,,9,TTC,Terézvárosi TC,24,6,8,10,21,37,20,https://www.rsssf.org/tablesh/honghist1920.html#21
@@ -969,7 +969,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1945/46,Primeira fase,Grupo Leste,7,Soroksár FC,Soroksár,26,13,3,10,59,69,29,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
 1945/46,Primeira fase,Grupo Leste,8,Salgótarjáni BTC,Salgótarján,26,9,5,12,56,61,23,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
 1945/46,Primeira fase,Grupo Leste,9,Elektromos FC,Elektromos,26,9,4,13,54,62,22,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
-1945/46,Primeira fase,Grupo Leste,10,Zuglói MADISZ,Zuglói AC,26,8,5,13,59,63,21,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
+1945/46,Primeira fase,Grupo Leste,10,Zuglói MADISZ,Zuglói SE,26,8,5,13,59,63,21,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
 1945/46,Primeira fase,Grupo Leste,11,Herminamezei AC,Herminamezei AC,26,9,3,14,53,66,21,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
 1945/46,Primeira fase,Grupo Leste,12,Békéscsabai Előre,Békéscsaba,26,5,5,16,41,80,15,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
 1945/46,Primeira fase,Grupo Leste,13,Budai Barátság,Gamma FC,26,5,4,17,39,72,14,https://en.wikipedia.org/wiki/1945–46_Nemzeti_Bajnokság_I
@@ -983,7 +983,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1945/46,Primeira fase,Grupo Leste,7,Er-So.,Soroksár,26,13,3,10,59,69,29,https://www.rsssf.org/tablesh/honghist1940.html#46
 1945/46,Primeira fase,Grupo Leste,8,Salgótarján,Salgótarján,26,9,5,12,56,64,23,https://www.rsssf.org/tablesh/honghist1940.html#46
 1945/46,Primeira fase,Grupo Leste,9,Elektromos,Elektromos,26,9,4,13,54,62,22,https://www.rsssf.org/tablesh/honghist1940.html#46
-1945/46,Primeira fase,Grupo Leste,10,Zugló MADISZ,Zuglói AC,26,8,5,13,59,63,21,https://www.rsssf.org/tablesh/honghist1940.html#46
+1945/46,Primeira fase,Grupo Leste,10,Zugló MADISZ,Zuglói SE,26,8,5,13,59,63,21,https://www.rsssf.org/tablesh/honghist1940.html#46
 1945/46,Primeira fase,Grupo Leste,11,HAC,Herminamezei AC,26,9,3,14,53,66,21,https://www.rsssf.org/tablesh/honghist1940.html#46
 1945/46,Primeira fase,Grupo Leste,12,Békéscsaba,Békéscsaba,26,5,5,16,41,80,15,https://www.rsssf.org/tablesh/honghist1940.html#46
 1945/46,Primeira fase,Grupo Leste,13,Budai Barát.,Gamma FC,26,5,4,17,39,72,14,https://www.rsssf.org/tablesh/honghist1940.html#46
@@ -1921,7 +1921,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975/76,Liga,,13,Kaposvár,Kaposvár,30,6,12,12,41,52,24,https://en.wikipedia.org/wiki/1975–76_Nemzeti_Bajnokság_I
 1975/76,Liga,,14,Diósgyőr,Diósgyőr,30,6,12,12,26,44,24,https://en.wikipedia.org/wiki/1975–76_Nemzeti_Bajnokság_I
 1975/76,Liga,,15,Békéscsaba,Békéscsaba,30,8,8,14,25,45,24,https://en.wikipedia.org/wiki/1975–76_Nemzeti_Bajnokság_I
-1975/76,Liga,,16,SZEOL,Szegedi EOL,30,5,5,20,27,70,15,https://en.wikipedia.org/wiki/1975–76_Nemzeti_Bajnokság_I
+1975/76,Liga,,16,SZEOL,Szegedi EAC,30,5,5,20,27,70,15,https://en.wikipedia.org/wiki/1975–76_Nemzeti_Bajnokság_I
 1975/76,Liga,,1,Ferencváros,Ferencváros,30,20,6,4,65,38,46,https://www.rsssf.org/tablesh/honghist1970.html#76
 1975/76,Liga,,2,Videoton,Videoton,30,18,8,4,61,26,44,https://www.rsssf.org/tablesh/honghist1970.html#76
 1975/76,Liga,,3,Ú.Dózsa,Újpest,30,18,6,6,79,51,42,https://www.rsssf.org/tablesh/honghist1970.html#76
@@ -1937,7 +1937,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1975/76,Liga,,13,Kaposvári R.,Kaposvár,30,6,12,12,41,52,24,https://www.rsssf.org/tablesh/honghist1970.html#76
 1975/76,Liga,,14,Diósgyőr,Diósgyőr,30,6,12,12,26,44,24,https://www.rsssf.org/tablesh/honghist1970.html#76
 1975/76,Liga,,15,Békéscsaba,Békéscsaba,30,8,8,14,25,45,24,https://www.rsssf.org/tablesh/honghist1970.html#76
-1975/76,Liga,,16,SZEOL,Szegedi EOL,30,5,5,20,27,70,15,https://www.rsssf.org/tablesh/honghist1970.html#76
+1975/76,Liga,,16,SZEOL,Szegedi EAC,30,5,5,20,27,70,15,https://www.rsssf.org/tablesh/honghist1970.html#76
 1976/77,Liga,,1,Vasas,Vasas,34,25,3,6,100,45,53,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,2,Újpesti Dózsa,Újpest,34,22,6,6,88,47,50,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,3,Ferencváros,Ferencváros,34,18,11,5,78,42,47,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
@@ -1949,7 +1949,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1976/77,Liga,,9,Tatabányai Bányász,Tatabánya,34,15,3,16,58,56,33,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,10,Diósgyőr,Diósgyőr,34,13,6,15,40,52,32,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,11,Zalaegerszeg,Zalaegerszeg,34,12,7,15,47,47,31,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
-1976/77,Liga,,12,SZEOL,Szegedi EOL,34,11,8,15,39,64,30,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
+1976/77,Liga,,12,SZEOL,Szegedi EAC,34,11,8,15,39,64,30,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,13,Békéscsaba,Békéscsaba,34,9,10,15,40,57,28,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,14,Kaposvár,Kaposvár,34,9,9,16,39,45,27,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
 1976/77,Liga,,15,Dunaújvárosi Kohász,Dunaújváros FC,34,9,9,16,37,60,27,https://en.wikipedia.org/wiki/1976–77_Nemzeti_Bajnokság_I
@@ -1967,7 +1967,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1976/77,Liga,,9,Tatabánya,Tatabánya,34,15,3,16,58,56,33,https://www.rsssf.org/tablesh/honghist1970.html#77
 1976/77,Liga,,10,Diósgyőr,Diósgyőr,34,13,6,15,40,52,32,https://www.rsssf.org/tablesh/honghist1970.html#77
 1976/77,Liga,,11,ZTE,Zalaegerszeg,34,12,7,15,47,47,31,https://www.rsssf.org/tablesh/honghist1970.html#77
-1976/77,Liga,,12,SZEOL,Szegedi EOL,34,11,8,15,39,64,30,https://www.rsssf.org/tablesh/honghist1970.html#77
+1976/77,Liga,,12,SZEOL,Szegedi EAC,34,11,8,15,39,64,30,https://www.rsssf.org/tablesh/honghist1970.html#77
 1976/77,Liga,,13,Békéscsaba,Békéscsaba,34,9,10,15,40,57,28,https://www.rsssf.org/tablesh/honghist1970.html#77
 1976/77,Liga,,14,Kaposvári R.,Kaposvár,34,9,9,16,39,45,27,https://www.rsssf.org/tablesh/honghist1970.html#77
 1976/77,Liga,,15,Dunaújváros,Dunaújváros FC,34,9,9,16,37,60,27,https://www.rsssf.org/tablesh/honghist1970.html#77
@@ -2692,6 +2692,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001/02,Grupo do título,,4,Dunaferr,Dunaújváros FC,38,17,8,13,71,47,59,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
 2001/02,Grupo do título,,5,Videoton,Videoton,38,15,10,13,56,53,55,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
 2001/02,Grupo do título,,6,Újpest,Újpest,38,14,8,16,65,69,50,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
+2001/02,Grupo de rebaixamento,,1,Kispest Honvéd,Honvéd,38,12,11,15,51,70,47,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
+2001/02,Grupo de rebaixamento,,2,Sopron,Sopron,38,10,14,14,54,60,44,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
+2001/02,Grupo de rebaixamento,,3,Debrecen,Debrecen,38,9,17,12,47,53,44,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
+2001/02,Grupo de rebaixamento,,4,Győr,Győri ETO,38,10,14,14,51,64,44,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
+2001/02,Grupo de rebaixamento,,5,Haladás,Haladás,38,9,13,16,48,71,40,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
+2001/02,Grupo de rebaixamento,,6,Vasas,Vasas,38,7,11,20,51,78,32,https://en.wikipedia.org/wiki/2001–02_Nemzeti_Bajnokság_I
 2002/03,Fase regular,,1,Ferencváros,Ferencváros,22,15,3,4,41,17,48,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
 2002/03,Fase regular,,2,MTK Hungária,MTK,22,14,5,3,42,21,47,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
 2002/03,Fase regular,,3,Újpest,Újpest,22,12,4,6,45,29,40,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
@@ -2710,6 +2716,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002/03,Grupo do título,,4,Újpest,Újpest,32,15,7,10,54,41,52,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
 2002/03,Grupo do título,,5,Siófok,Siófok,32,12,11,9,46,44,47,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
 2002/03,Grupo do título,,6,Győr,Győri ETO,32,9,9,14,41,50,36,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
+2002/03,Grupo de rebaixamento,,1,Zalaegerszeg,Zalaegerszeg,32,15,8,9,62,49,53,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
+2002/03,Grupo de rebaixamento,,2,Videoton,Videoton,32,11,7,14,46,41,40,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
+2002/03,Grupo de rebaixamento,,3,Sopron,Sopron,32,9,9,14,47,54,36,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
+2002/03,Grupo de rebaixamento,,4,Békéscsaba,Békéscsaba,32,9,5,18,42,71,32,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
+2002/03,Grupo de rebaixamento,,5,Kispest Honvéd,Honvéd,32,8,5,19,43,66,29,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
+2002/03,Grupo de rebaixamento,,6,Dunaferr,Dunaújváros FC,32,4,8,20,37,72,20,https://en.wikipedia.org/wiki/2002–03_Nemzeti_Bajnokság_I
 2003/04,Fase regular,,1,Ferencváros,Ferencváros,22,12,8,2,29,15,44,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
 2003/04,Fase regular,,2,Siófok,Siófok,22,12,5,5,24,11,41,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
 2003/04,Fase regular,,3,Debrecen,Debrecen,22,11,6,5,34,17,39,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
@@ -2728,6 +2740,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2003/04,Grupo do título,,4,Siófok,Siófok,32,14,8,10,34,24,50,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
 2003/04,Grupo do título,,5,Sopron,Sopron,32,13,9,10,53,42,48,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
 2003/04,Grupo do título,,6,MTK Hungária,MTK,32,11,11,10,42,40,44,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
+2003/04,Grupo de rebaixamento,,1,Pécs,Pécsi MFC,32,9,13,10,36,37,40,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
+2003/04,Grupo de rebaixamento,,2,Videoton,Videoton,32,10,10,12,55,51,40,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
+2003/04,Grupo de rebaixamento,,3,Zalaegerszeg,Zalaegerszeg,32,11,6,15,45,47,39,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
+2003/04,Grupo de rebaixamento,,4,Győr,Győri ETO,32,10,6,16,36,54,36,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
+2003/04,Grupo de rebaixamento,,5,Békéscsaba,Békéscsaba,32,8,8,16,36,50,32,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
+2003/04,Grupo de rebaixamento,,6,Haladás,Haladás,32,4,11,17,19,63,23,https://en.wikipedia.org/wiki/2003–04_Nemzeti_Bajnokság_I
 2004/05,Liga,,1,Debrecen,Debrecen,30,19,5,6,57,25,62,https://en.wikipedia.org/wiki/2004–05_Nemzeti_Bajnokság_I
 2004/05,Liga,,2,Ferencváros,Ferencváros,30,17,5,8,56,31,56,https://en.wikipedia.org/wiki/2004–05_Nemzeti_Bajnokság_I
 2004/05,Liga,,3,MTK Budapest,MTK,30,16,9,5,47,26,56,https://en.wikipedia.org/wiki/2004–05_Nemzeti_Bajnokság_I

@@ -8,9 +8,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,1,Zalaegerszeg,7,1,1,0,1,0,3,3,meio
 2002/03,1,Sopron,8,0,1,0,0,1,1,2,meio
 2002/03,1,Békéscsaba,9,0,1,0,0,1,2,4,meio
-2002/03,1,Videoton,10,0,1,0,0,1,1,3,rebaixamento
+2002/03,1,Videoton,10,0,1,0,0,1,1,3,meio
 2002/03,1,Újpest,11,0,1,0,0,1,1,3,rebaixamento
-2002/03,1,Siófok,12,0,1,0,0,1,0,2,meio
+2002/03,1,Siófok,12,0,1,0,0,1,0,2,rebaixamento
 2002/03,2,Ferencváros,1,6,2,2,0,0,6,0,titulo
 2002/03,2,Győri ETO,2,6,2,2,0,0,6,2,meio
 2002/03,2,MTK,3,6,2,2,0,0,5,2,meio
@@ -20,9 +20,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,2,Videoton,7,1,2,0,1,1,2,4,meio
 2002/03,2,Siófok,8,1,2,0,1,1,1,3,meio
 2002/03,2,Honvéd,9,1,2,0,1,1,3,7,meio
-2002/03,2,Újpest,10,0,2,0,0,2,2,5,rebaixamento
+2002/03,2,Újpest,10,0,2,0,0,2,2,5,meio
 2002/03,2,Sopron,11,0,2,0,0,2,1,4,rebaixamento
-2002/03,2,Békéscsaba,12,0,2,0,0,2,4,8,meio
+2002/03,2,Békéscsaba,12,0,2,0,0,2,4,8,rebaixamento
 2002/03,3,Ferencváros,1,9,3,3,0,0,8,0,titulo
 2002/03,3,Győri ETO,2,9,3,3,0,0,8,3,meio
 2002/03,3,MTK,3,9,3,3,0,0,9,5,meio
@@ -32,9 +32,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,3,Dunaújváros FC,7,3,3,1,0,2,6,6,meio
 2002/03,3,Újpest,8,3,3,1,0,2,4,6,meio
 2002/03,3,Sopron,9,1,3,0,1,2,3,6,meio
-2002/03,3,Videoton,10,1,3,0,1,2,3,6,rebaixamento
+2002/03,3,Videoton,10,1,3,0,1,2,3,6,meio
 2002/03,3,Honvéd,11,1,3,0,1,2,4,9,rebaixamento
-2002/03,3,Békéscsaba,12,0,3,0,0,3,4,10,meio
+2002/03,3,Békéscsaba,12,0,3,0,0,3,4,10,rebaixamento
 2002/03,4,Ferencváros,1,12,4,4,0,0,10,0,titulo
 2002/03,4,Győri ETO,2,12,4,4,0,0,9,3,meio
 2002/03,4,MTK,3,9,4,3,0,1,9,6,meio
@@ -44,9 +44,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,4,Debrecen,7,6,4,2,0,2,10,12,meio
 2002/03,4,Dunaújváros FC,8,4,4,1,1,2,9,9,meio
 2002/03,4,Videoton,9,2,4,0,2,2,3,6,meio
-2002/03,4,Honvéd,10,2,4,0,2,2,4,9,rebaixamento
+2002/03,4,Honvéd,10,2,4,0,2,2,4,9,meio
 2002/03,4,Sopron,11,1,4,0,1,3,3,8,rebaixamento
-2002/03,4,Békéscsaba,12,0,4,0,0,4,5,14,meio
+2002/03,4,Békéscsaba,12,0,4,0,0,4,5,14,rebaixamento
 2002/03,5,Ferencváros,1,13,5,4,1,0,12,2,titulo
 2002/03,5,Győri ETO,2,13,5,4,1,0,11,5,meio
 2002/03,5,MTK,3,12,5,4,0,1,12,6,meio
@@ -56,9 +56,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,5,Zalaegerszeg,7,6,5,1,3,1,12,13,meio
 2002/03,5,Dunaújváros FC,8,5,5,1,2,2,11,11,meio
 2002/03,5,Videoton,9,3,5,0,3,2,5,8,meio
-2002/03,5,Békéscsaba,10,3,5,1,0,4,9,14,rebaixamento
+2002/03,5,Békéscsaba,10,3,5,1,0,4,9,14,meio
 2002/03,5,Honvéd,11,2,5,0,2,3,4,13,rebaixamento
-2002/03,5,Sopron,12,1,5,0,1,4,4,10,meio
+2002/03,5,Sopron,12,1,5,0,1,4,4,10,rebaixamento
 2002/03,6,MTK,1,15,6,5,0,1,13,6,titulo
 2002/03,6,Ferencváros,2,13,6,4,1,1,12,3,meio
 2002/03,6,Győri ETO,3,13,6,4,1,1,11,6,meio
@@ -68,9 +68,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,6,Újpest,7,7,6,2,1,3,11,12,meio
 2002/03,6,Videoton,8,6,6,1,3,2,7,8,meio
 2002/03,6,Dunaújváros FC,9,5,6,1,2,3,11,13,meio
-2002/03,6,Békéscsaba,10,3,6,1,0,5,9,16,rebaixamento
+2002/03,6,Békéscsaba,10,3,6,1,0,5,9,16,meio
 2002/03,6,Honvéd,11,3,6,0,3,3,5,14,rebaixamento
-2002/03,6,Sopron,12,2,6,0,2,4,5,11,meio
+2002/03,6,Sopron,12,2,6,0,2,4,5,11,rebaixamento
 2002/03,7,MTK,1,18,7,6,0,1,14,6,titulo
 2002/03,7,Győri ETO,2,16,7,5,1,1,15,7,meio
 2002/03,7,Ferencváros,3,13,7,4,1,2,12,6,meio
@@ -80,9 +80,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,7,Zalaegerszeg,7,9,7,2,3,2,15,15,meio
 2002/03,7,Videoton,8,6,7,1,3,3,8,12,meio
 2002/03,7,Honvéd,9,6,7,1,3,3,8,15,meio
-2002/03,7,Dunaújváros FC,10,5,7,1,2,4,12,16,rebaixamento
+2002/03,7,Dunaújváros FC,10,5,7,1,2,4,12,16,meio
 2002/03,7,Sopron,11,5,7,1,2,4,8,12,rebaixamento
-2002/03,7,Békéscsaba,12,3,7,1,0,6,10,19,meio
+2002/03,7,Békéscsaba,12,3,7,1,0,6,10,19,rebaixamento
 2002/03,8,MTK,1,21,8,7,0,1,19,9,titulo
 2002/03,8,Győri ETO,2,16,8,5,1,2,15,9,meio
 2002/03,8,Siófok,3,16,8,5,1,2,14,9,meio
@@ -92,9 +92,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,8,Újpest,7,10,8,3,1,4,16,15,meio
 2002/03,8,Dunaújváros FC,8,8,8,2,2,4,15,17,meio
 2002/03,8,Sopron,9,8,8,2,2,4,10,12,meio
-2002/03,8,Videoton,10,6,8,1,3,4,8,14,rebaixamento
+2002/03,8,Videoton,10,6,8,1,3,4,8,14,meio
 2002/03,8,Honvéd,11,6,8,1,3,4,11,20,rebaixamento
-2002/03,8,Békéscsaba,12,3,8,1,0,7,11,22,meio
+2002/03,8,Békéscsaba,12,3,8,1,0,7,11,22,rebaixamento
 2002/03,9,MTK,1,24,9,8,0,1,22,9,titulo
 2002/03,9,Ferencváros,2,17,9,5,2,2,14,7,meio
 2002/03,9,Siófok,3,17,9,5,2,2,15,10,meio
@@ -104,9 +104,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,9,Zalaegerszeg,7,12,9,3,3,3,18,17,meio
 2002/03,9,Dunaújváros FC,8,11,9,3,2,4,16,17,meio
 2002/03,9,Videoton,9,9,9,2,3,4,10,15,meio
-2002/03,9,Sopron,10,8,9,2,2,5,10,13,rebaixamento
+2002/03,9,Sopron,10,8,9,2,2,5,10,13,meio
 2002/03,9,Honvéd,11,6,9,1,3,5,13,24,rebaixamento
-2002/03,9,Békéscsaba,12,3,9,1,0,8,11,25,meio
+2002/03,9,Békéscsaba,12,3,9,1,0,8,11,25,rebaixamento
 2002/03,10,MTK,1,24,10,8,0,2,24,12,titulo
 2002/03,10,Ferencváros,2,20,10,6,2,2,17,9,meio
 2002/03,10,Siófok,3,18,10,5,3,2,16,11,meio
@@ -116,9 +116,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,10,Zalaegerszeg,7,12,10,3,3,4,20,20,meio
 2002/03,10,Dunaújváros FC,8,12,10,3,3,4,16,17,meio
 2002/03,10,Sopron,9,11,10,3,2,5,13,15,meio
-2002/03,10,Videoton,10,10,10,2,4,4,10,15,rebaixamento
+2002/03,10,Videoton,10,10,10,2,4,4,10,15,meio
 2002/03,10,Honvéd,11,6,10,1,3,6,14,27,rebaixamento
-2002/03,10,Békéscsaba,12,3,10,1,0,9,12,28,meio
+2002/03,10,Békéscsaba,12,3,10,1,0,9,12,28,rebaixamento
 2002/03,11,MTK,1,27,11,9,0,2,29,13,titulo
 2002/03,11,Ferencváros,2,23,11,7,2,2,20,9,meio
 2002/03,11,Debrecen,3,21,11,6,3,2,25,18,meio
@@ -128,9 +128,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,11,Zalaegerszeg,7,15,11,4,3,4,21,20,meio
 2002/03,11,Dunaújváros FC,8,12,11,3,3,5,17,22,meio
 2002/03,11,Sopron,9,11,11,3,2,6,13,18,meio
-2002/03,11,Videoton,10,10,11,2,4,5,10,18,rebaixamento
+2002/03,11,Videoton,10,10,11,2,4,5,10,18,meio
 2002/03,11,Honvéd,11,6,11,1,3,7,15,30,rebaixamento
-2002/03,11,Békéscsaba,12,3,11,1,0,10,13,34,meio
+2002/03,11,Békéscsaba,12,3,11,1,0,10,13,34,rebaixamento
 2002/03,12,MTK,1,28,12,9,1,2,29,13,titulo
 2002/03,12,Ferencváros,2,26,12,8,2,2,24,9,meio
 2002/03,12,Győri ETO,3,23,12,7,2,3,25,15,meio
@@ -140,9 +140,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,12,Siófok,7,18,12,5,3,4,16,16,meio
 2002/03,12,Sopron,8,12,12,3,3,6,16,21,meio
 2002/03,12,Dunaújváros FC,9,12,12,3,3,6,18,24,meio
-2002/03,12,Videoton,10,11,12,2,5,5,10,18,rebaixamento
+2002/03,12,Videoton,10,11,12,2,5,5,10,18,meio
 2002/03,12,Honvéd,11,6,12,1,3,8,15,32,rebaixamento
-2002/03,12,Békéscsaba,12,3,12,1,0,11,15,39,meio
+2002/03,12,Békéscsaba,12,3,12,1,0,11,15,39,rebaixamento
 2002/03,13,MTK,1,31,13,10,1,2,30,13,titulo
 2002/03,13,Ferencváros,2,29,13,9,2,2,26,10,meio
 2002/03,13,Győri ETO,3,24,13,7,3,3,25,15,meio
@@ -152,9 +152,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,13,Zalaegerszeg,7,18,13,5,3,5,24,23,meio
 2002/03,13,Sopron,8,13,13,3,4,6,16,21,meio
 2002/03,13,Dunaújváros FC,9,13,13,3,4,6,20,26,meio
-2002/03,13,Videoton,10,11,13,2,5,6,12,22,rebaixamento
+2002/03,13,Videoton,10,11,13,2,5,6,12,22,meio
 2002/03,13,Honvéd,11,6,13,1,3,9,16,34,rebaixamento
-2002/03,13,Békéscsaba,12,6,13,2,0,11,18,40,meio
+2002/03,13,Békéscsaba,12,6,13,2,0,11,18,40,rebaixamento
 2002/03,14,MTK,1,32,14,10,2,2,30,13,titulo
 2002/03,14,Ferencváros,2,29,14,9,2,3,26,11,meio
 2002/03,14,Győri ETO,3,27,14,8,3,3,26,15,meio
@@ -164,9 +164,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,14,Siófok,7,21,14,6,3,5,20,20,meio
 2002/03,14,Dunaújváros FC,8,13,14,3,4,7,20,27,meio
 2002/03,14,Sopron,9,13,14,3,4,7,16,24,meio
-2002/03,14,Videoton,10,11,14,2,5,7,13,24,rebaixamento
+2002/03,14,Videoton,10,11,14,2,5,7,13,24,meio
 2002/03,14,Honvéd,11,9,14,2,3,9,18,34,rebaixamento
-2002/03,14,Békéscsaba,12,9,14,3,0,11,19,40,meio
+2002/03,14,Békéscsaba,12,9,14,3,0,11,19,40,rebaixamento
 2002/03,15,MTK,1,35,15,11,2,2,32,13,titulo
 2002/03,15,Ferencváros,2,32,15,10,2,3,29,12,meio
 2002/03,15,Győri ETO,3,27,15,8,3,4,26,17,meio
@@ -176,9 +176,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,15,Siófok,7,22,15,6,4,5,21,21,meio
 2002/03,15,Videoton,8,14,15,3,5,7,15,24,meio
 2002/03,15,Dunaújváros FC,9,13,15,3,4,8,21,29,meio
-2002/03,15,Sopron,10,13,15,3,4,8,17,27,rebaixamento
+2002/03,15,Sopron,10,13,15,3,4,8,17,27,meio
 2002/03,15,Békéscsaba,11,10,15,3,1,11,20,41,rebaixamento
-2002/03,15,Honvéd,12,9,15,2,3,10,18,36,meio
+2002/03,15,Honvéd,12,9,15,2,3,10,18,36,rebaixamento
 2002/03,16,MTK,1,38,16,12,2,2,34,14,titulo
 2002/03,16,Ferencváros,2,35,16,11,2,3,32,12,meio
 2002/03,16,Újpest,3,29,16,9,2,5,34,23,meio
@@ -188,9 +188,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,16,Zalaegerszeg,7,24,16,7,3,6,30,26,meio
 2002/03,16,Videoton,8,15,16,3,6,7,15,24,meio
 2002/03,16,Dunaújváros FC,9,13,16,3,4,9,21,32,meio
-2002/03,16,Sopron,10,13,16,3,4,9,18,29,rebaixamento
+2002/03,16,Sopron,10,13,16,3,4,9,18,29,meio
 2002/03,16,Honvéd,11,12,16,3,3,10,20,36,rebaixamento
-2002/03,16,Békéscsaba,12,10,16,3,1,12,20,43,meio
+2002/03,16,Békéscsaba,12,10,16,3,1,12,20,43,rebaixamento
 2002/03,17,Ferencváros,1,38,17,12,2,3,33,12,titulo
 2002/03,17,MTK,2,38,17,12,2,3,34,15,meio
 2002/03,17,Újpest,3,30,17,9,3,5,37,26,meio
@@ -200,9 +200,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,17,Zalaegerszeg,7,25,17,7,4,6,33,29,meio
 2002/03,17,Sopron,8,16,17,4,4,9,22,31,meio
 2002/03,17,Videoton,9,15,17,3,6,8,16,27,meio
-2002/03,17,Dunaújváros FC,10,14,17,3,5,9,21,32,rebaixamento
+2002/03,17,Dunaújváros FC,10,14,17,3,5,9,21,32,meio
 2002/03,17,Békéscsaba,11,13,17,4,1,12,23,44,rebaixamento
-2002/03,17,Honvéd,12,12,17,3,3,11,22,40,meio
+2002/03,17,Honvéd,12,12,17,3,3,11,22,40,rebaixamento
 2002/03,18,Ferencváros,1,41,18,13,2,3,34,12,titulo
 2002/03,18,MTK,2,41,18,13,2,3,35,15,meio
 2002/03,18,Újpest,3,30,18,9,3,6,37,27,meio
@@ -212,9 +212,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,18,Siófok,7,26,18,7,5,6,23,23,meio
 2002/03,18,Sopron,8,19,18,5,4,9,27,31,meio
 2002/03,18,Videoton,9,18,18,4,6,8,20,27,meio
-2002/03,18,Honvéd,10,15,18,4,3,11,23,40,rebaixamento
+2002/03,18,Honvéd,10,15,18,4,3,11,23,40,meio
 2002/03,18,Dunaújváros FC,11,14,18,3,5,10,21,33,rebaixamento
-2002/03,18,Békéscsaba,12,13,18,4,1,13,23,49,meio
+2002/03,18,Békéscsaba,12,13,18,4,1,13,23,49,rebaixamento
 2002/03,19,MTK,1,44,19,14,2,3,37,16,titulo
 2002/03,19,Ferencváros,2,41,19,13,2,4,34,14,meio
 2002/03,19,Debrecen,3,32,19,8,8,3,37,27,meio
@@ -224,9 +224,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,19,Siófok,7,27,19,7,6,6,24,24,meio
 2002/03,19,Videoton,8,21,19,5,6,8,23,29,meio
 2002/03,19,Sopron,9,19,19,5,4,10,29,34,meio
-2002/03,19,Dunaújváros FC,10,17,19,4,5,10,24,33,rebaixamento
+2002/03,19,Dunaújváros FC,10,17,19,4,5,10,24,33,meio
 2002/03,19,Honvéd,11,15,19,4,3,12,24,42,rebaixamento
-2002/03,19,Békéscsaba,12,13,19,4,1,14,23,52,meio
+2002/03,19,Békéscsaba,12,13,19,4,1,14,23,52,rebaixamento
 2002/03,20,MTK,1,45,20,14,3,3,39,18,titulo
 2002/03,20,Ferencváros,2,44,20,14,2,4,39,16,meio
 2002/03,20,Újpest,3,34,20,10,4,6,42,29,meio
@@ -236,9 +236,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,20,Győri ETO,7,28,20,8,4,8,31,33,meio
 2002/03,20,Videoton,8,24,20,6,6,8,26,29,meio
 2002/03,20,Sopron,9,22,20,6,4,10,33,35,meio
-2002/03,20,Dunaújváros FC,10,17,20,4,5,11,25,37,rebaixamento
+2002/03,20,Dunaújváros FC,10,17,20,4,5,11,25,37,meio
 2002/03,20,Honvéd,11,15,20,4,3,13,25,46,rebaixamento
-2002/03,20,Békéscsaba,12,14,20,4,2,14,25,54,meio
+2002/03,20,Békéscsaba,12,14,20,4,2,14,25,54,rebaixamento
 2002/03,21,MTK,1,46,21,14,4,3,39,18,titulo
 2002/03,21,Ferencváros,2,45,21,14,3,4,40,17,meio
 2002/03,21,Újpest,3,37,21,11,4,6,44,29,meio
@@ -248,9 +248,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,21,Győri ETO,7,29,21,8,5,8,33,35,meio
 2002/03,21,Videoton,8,27,21,7,6,8,29,29,meio
 2002/03,21,Sopron,9,23,21,6,5,10,33,35,meio
-2002/03,21,Dunaújváros FC,10,17,21,4,5,12,25,40,rebaixamento
+2002/03,21,Dunaújváros FC,10,17,21,4,5,12,25,40,meio
 2002/03,21,Honvéd,11,15,21,4,3,14,27,49,rebaixamento
-2002/03,21,Békéscsaba,12,14,21,4,2,15,25,56,meio
+2002/03,21,Békéscsaba,12,14,21,4,2,15,25,56,rebaixamento
 2002/03,22,Ferencváros,1,48,22,15,3,4,41,17,titulo
 2002/03,22,MTK,2,47,22,14,5,3,42,21,meio
 2002/03,22,Újpest,3,40,22,12,4,6,45,29,meio
@@ -260,13 +260,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002/03,22,Zalaegerszeg,7,30,22,8,6,8,37,36,meio
 2002/03,22,Videoton,8,27,22,7,6,9,29,30,meio
 2002/03,22,Sopron,9,23,22,6,5,11,33,36,meio
-2002/03,22,Dunaújváros FC,10,18,22,4,6,12,28,43,rebaixamento
+2002/03,22,Dunaújváros FC,10,18,22,4,6,12,28,43,meio
 2002/03,22,Honvéd,11,15,22,4,3,15,27,51,rebaixamento
-2002/03,22,Békéscsaba,12,14,22,4,2,16,25,59,meio
+2002/03,22,Békéscsaba,12,14,22,4,2,16,25,59,rebaixamento
 2003/04,1,Békéscsaba,1,3,1,1,0,0,3,1,titulo
 2003/04,1,Újpest,2,3,1,1,0,0,3,1,meio
 2003/04,1,Haladás,3,3,1,1,0,0,2,0,meio
-2003/04,1,MTK,4,3,1,1,0,0,2,1,rebaixamento
+2003/04,1,MTK,4,3,1,1,0,0,2,1,meio
 2003/04,1,Ferencváros,5,1,1,0,1,0,1,1,meio
 2003/04,1,Pécsi MFC,6,1,1,0,1,0,1,1,meio
 2003/04,1,Siófok,7,1,1,0,1,0,1,1,meio
@@ -278,7 +278,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,2,MTK,1,6,2,2,0,0,5,2,titulo
 2003/04,2,Pécsi MFC,2,4,2,1,1,0,4,1,meio
 2003/04,2,Debrecen,3,3,2,1,0,1,4,3,meio
-2003/04,2,Sopron,4,3,2,1,0,1,4,3,rebaixamento
+2003/04,2,Sopron,4,3,2,1,0,1,4,3,meio
 2003/04,2,Újpest,5,3,2,1,0,1,4,4,meio
 2003/04,2,Békéscsaba,6,3,2,1,0,1,3,4,meio
 2003/04,2,Haladás,7,3,2,1,0,1,2,3,meio
@@ -290,7 +290,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,3,Pécsi MFC,1,7,3,2,1,0,6,2,titulo
 2003/04,3,MTK,2,6,3,2,0,1,6,4,meio
 2003/04,3,Újpest,3,6,3,2,0,1,6,4,meio
-2003/04,3,Videoton,4,5,3,1,2,0,5,3,rebaixamento
+2003/04,3,Videoton,4,5,3,1,2,0,5,3,meio
 2003/04,3,Siófok,5,5,3,1,2,0,3,1,meio
 2003/04,3,Debrecen,6,4,3,1,1,1,4,3,meio
 2003/04,3,Sopron,7,4,3,1,1,1,4,3,meio
@@ -302,7 +302,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,4,Pécsi MFC,1,8,4,2,2,0,7,3,titulo
 2003/04,4,Siófok,2,8,4,2,2,0,4,1,meio
 2003/04,4,Sopron,3,7,4,2,1,1,7,4,meio
-2003/04,4,Újpest,4,7,4,2,1,1,7,5,rebaixamento
+2003/04,4,Újpest,4,7,4,2,1,1,7,5,meio
 2003/04,4,MTK,5,6,4,2,0,2,7,6,meio
 2003/04,4,Ferencváros,6,6,4,1,3,0,5,4,meio
 2003/04,4,Haladás,7,6,4,2,0,2,5,5,meio
@@ -314,7 +314,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,5,Sopron,1,10,5,3,1,1,10,5,titulo
 2003/04,5,MTK,2,9,5,3,0,2,11,7,meio
 2003/04,5,Pécsi MFC,3,8,5,2,2,1,8,6,meio
-2003/04,5,Újpest,4,8,5,2,2,1,8,6,rebaixamento
+2003/04,5,Újpest,4,8,5,2,2,1,8,6,meio
 2003/04,5,Siófok,5,8,5,2,2,1,5,3,meio
 2003/04,5,Videoton,6,8,5,2,2,1,7,7,meio
 2003/04,5,Debrecen,7,7,5,2,1,2,8,4,meio
@@ -326,7 +326,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,6,Siófok,1,11,6,3,2,1,7,3,titulo
 2003/04,6,Pécsi MFC,2,11,6,3,2,1,9,6,meio
 2003/04,6,Videoton,3,11,6,3,2,1,9,7,meio
-2003/04,6,MTK,4,10,6,3,1,2,12,8,rebaixamento
+2003/04,6,MTK,4,10,6,3,1,2,12,8,meio
 2003/04,6,Sopron,5,10,6,3,1,2,10,7,meio
 2003/04,6,Ferencváros,6,10,6,2,4,0,8,5,meio
 2003/04,6,Újpest,7,9,6,2,3,1,8,6,meio
@@ -338,7 +338,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,7,MTK,1,13,7,4,1,2,13,8,titulo
 2003/04,7,Ferencváros,2,13,7,3,4,0,10,6,meio
 2003/04,7,Videoton,3,12,7,3,3,1,11,9,meio
-2003/04,7,Siófok,4,11,7,3,2,2,7,4,rebaixamento
+2003/04,7,Siófok,4,11,7,3,2,2,7,4,meio
 2003/04,7,Pécsi MFC,5,11,7,3,2,2,9,7,meio
 2003/04,7,Debrecen,6,10,7,3,1,3,9,6,meio
 2003/04,7,Sopron,7,10,7,3,1,3,11,9,meio
@@ -350,7 +350,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,8,Ferencváros,1,16,8,4,4,0,13,6,titulo
 2003/04,8,MTK,2,14,8,4,2,2,14,9,meio
 2003/04,8,Siófok,3,14,8,4,2,2,8,4,meio
-2003/04,8,Debrecen,4,13,8,4,1,3,11,7,rebaixamento
+2003/04,8,Debrecen,4,13,8,4,1,3,11,7,meio
 2003/04,8,Videoton,5,13,8,3,4,1,12,10,meio
 2003/04,8,Sopron,6,11,8,3,2,3,11,9,meio
 2003/04,8,Pécsi MFC,7,11,8,3,2,3,9,10,meio
@@ -362,7 +362,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,9,MTK,1,17,9,5,2,2,16,9,titulo
 2003/04,9,Debrecen,2,16,9,5,1,3,16,7,meio
 2003/04,9,Videoton,3,16,9,4,4,1,14,11,meio
-2003/04,9,Ferencváros,4,16,9,4,4,1,13,11,rebaixamento
+2003/04,9,Ferencváros,4,16,9,4,4,1,13,11,meio
 2003/04,9,Sopron,5,14,9,4,2,3,13,10,meio
 2003/04,9,Siófok,6,14,9,4,2,3,9,6,meio
 2003/04,9,Pécsi MFC,7,14,9,4,2,3,10,10,meio
@@ -374,7 +374,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,10,MTK,1,20,10,6,2,2,18,9,titulo
 2003/04,10,Videoton,2,19,10,5,4,1,16,11,meio
 2003/04,10,Ferencváros,3,19,10,5,4,1,14,11,meio
-2003/04,10,Debrecen,4,16,10,5,1,4,16,9,rebaixamento
+2003/04,10,Debrecen,4,16,10,5,1,4,16,9,meio
 2003/04,10,Pécsi MFC,5,15,10,4,3,3,10,10,meio
 2003/04,10,Siófok,6,14,10,4,2,4,9,7,meio
 2003/04,10,Sopron,7,14,10,4,2,4,13,12,meio
@@ -386,7 +386,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,11,Ferencváros,1,22,11,6,4,1,16,11,titulo
 2003/04,11,MTK,2,21,11,6,3,2,19,10,meio
 2003/04,11,Videoton,3,20,11,5,5,1,17,12,meio
-2003/04,11,Debrecen,4,19,11,6,1,4,17,9,rebaixamento
+2003/04,11,Debrecen,4,19,11,6,1,4,17,9,meio
 2003/04,11,Siófok,5,17,11,5,2,4,11,7,meio
 2003/04,11,Sopron,6,15,11,4,3,4,15,14,meio
 2003/04,11,Pécsi MFC,7,15,11,4,3,4,10,12,meio
@@ -398,7 +398,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,12,Ferencváros,1,22,12,6,4,2,16,12,titulo
 2003/04,12,MTK,2,21,12,6,3,3,20,12,meio
 2003/04,12,Debrecen,3,20,12,6,2,4,20,12,meio
-2003/04,12,Siófok,4,20,12,6,2,4,12,7,rebaixamento
+2003/04,12,Siófok,4,20,12,6,2,4,12,7,meio
 2003/04,12,Videoton,5,20,12,5,5,2,18,15,meio
 2003/04,12,Sopron,6,18,12,5,3,4,17,15,meio
 2003/04,12,Pécsi MFC,7,18,12,5,3,4,13,13,meio
@@ -410,7 +410,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,13,Ferencváros,1,25,13,7,4,2,18,13,titulo
 2003/04,13,MTK,2,24,13,7,3,3,22,12,meio
 2003/04,13,Siófok,3,23,13,7,2,4,13,7,meio
-2003/04,13,Debrecen,4,21,13,6,3,4,20,12,rebaixamento
+2003/04,13,Debrecen,4,21,13,6,3,4,20,12,meio
 2003/04,13,Videoton,5,20,13,5,5,3,19,17,meio
 2003/04,13,Sopron,6,19,13,5,4,4,18,16,meio
 2003/04,13,Pécsi MFC,7,18,13,5,3,5,13,14,meio
@@ -422,7 +422,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,14,Ferencváros,1,28,14,8,4,2,20,13,titulo
 2003/04,14,Siófok,2,26,14,8,2,4,17,7,meio
 2003/04,14,MTK,3,25,14,7,4,3,23,13,meio
-2003/04,14,Debrecen,4,24,14,7,3,4,23,13,rebaixamento
+2003/04,14,Debrecen,4,24,14,7,3,4,23,13,meio
 2003/04,14,Videoton,5,21,14,5,6,3,21,19,meio
 2003/04,14,Újpest,6,19,14,4,7,3,18,16,meio
 2003/04,14,Sopron,7,19,14,5,4,5,19,19,meio
@@ -434,7 +434,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,15,Siófok,1,29,15,9,2,4,18,7,titulo
 2003/04,15,Ferencváros,2,29,15,8,5,2,21,14,meio
 2003/04,15,MTK,3,26,15,7,5,3,24,14,meio
-2003/04,15,Debrecen,4,24,15,7,3,5,23,14,rebaixamento
+2003/04,15,Debrecen,4,24,15,7,3,5,23,14,meio
 2003/04,15,Sopron,5,22,15,6,4,5,21,20,meio
 2003/04,15,Videoton,6,21,15,5,6,4,22,21,meio
 2003/04,15,Újpest,7,20,15,4,8,3,19,17,meio
@@ -446,7 +446,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,16,Siófok,1,32,16,10,2,4,19,7,titulo
 2003/04,16,Ferencváros,2,32,16,9,5,2,23,15,meio
 2003/04,16,MTK,3,27,16,7,6,3,25,15,meio
-2003/04,16,Debrecen,4,27,16,8,3,5,24,14,rebaixamento
+2003/04,16,Debrecen,4,27,16,8,3,5,24,14,meio
 2003/04,16,Pécsi MFC,5,23,16,6,5,5,17,16,meio
 2003/04,16,Sopron,6,22,16,6,4,6,21,22,meio
 2003/04,16,Videoton,7,21,16,5,6,5,22,22,meio
@@ -458,7 +458,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,17,Siófok,1,33,17,10,3,4,20,8,titulo
 2003/04,17,Ferencváros,2,33,17,9,6,2,23,15,meio
 2003/04,17,MTK,3,30,17,8,6,3,27,15,meio
-2003/04,17,Debrecen,4,30,17,9,3,5,26,14,rebaixamento
+2003/04,17,Debrecen,4,30,17,9,3,5,26,14,meio
 2003/04,17,Pécsi MFC,5,24,17,6,6,5,17,16,meio
 2003/04,17,Újpest,6,23,17,5,8,4,24,20,meio
 2003/04,17,Sopron,7,23,17,6,5,6,21,22,meio
@@ -470,7 +470,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,18,Ferencváros,1,34,18,9,7,2,23,15,titulo
 2003/04,18,MTK,2,33,18,9,6,3,29,15,meio
 2003/04,18,Siófok,3,33,18,10,3,5,20,10,meio
-2003/04,18,Debrecen,4,31,18,9,4,5,26,14,rebaixamento
+2003/04,18,Debrecen,4,31,18,9,4,5,26,14,meio
 2003/04,18,Újpest,5,26,18,6,8,4,26,20,meio
 2003/04,18,Pécsi MFC,6,25,18,6,7,5,17,16,meio
 2003/04,18,Sopron,7,23,18,6,5,7,22,25,meio
@@ -482,7 +482,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,19,Ferencváros,1,37,19,10,7,2,24,15,titulo
 2003/04,19,Siófok,2,36,19,11,3,5,21,10,meio
 2003/04,19,MTK,3,34,19,9,7,3,31,17,meio
-2003/04,19,Debrecen,4,34,19,10,4,5,27,14,rebaixamento
+2003/04,19,Debrecen,4,34,19,10,4,5,27,14,meio
 2003/04,19,Újpest,5,26,19,6,8,5,26,21,meio
 2003/04,19,Sopron,6,26,19,7,5,7,27,25,meio
 2003/04,19,Pécsi MFC,7,25,19,6,7,6,17,17,meio
@@ -494,7 +494,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,20,Ferencváros,1,38,20,10,8,2,24,15,titulo
 2003/04,20,MTK,2,37,20,10,7,3,33,18,meio
 2003/04,20,Siófok,3,37,20,11,4,5,21,10,meio
-2003/04,20,Debrecen,4,35,20,10,5,5,27,14,rebaixamento
+2003/04,20,Debrecen,4,35,20,10,5,5,27,14,meio
 2003/04,20,Újpest,5,29,20,7,8,5,28,21,meio
 2003/04,20,Sopron,6,27,20,7,6,7,27,25,meio
 2003/04,20,Pécsi MFC,7,26,20,6,8,6,18,18,meio
@@ -506,7 +506,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,21,Ferencváros,1,41,21,11,8,2,28,15,titulo
 2003/04,21,MTK,2,38,21,10,8,3,35,20,meio
 2003/04,21,Siófok,3,38,21,11,5,5,22,11,meio
-2003/04,21,Debrecen,4,36,21,10,6,5,29,16,rebaixamento
+2003/04,21,Debrecen,4,36,21,10,6,5,29,16,meio
 2003/04,21,Újpest,5,32,21,8,8,5,31,22,meio
 2003/04,21,Sopron,6,30,21,8,6,7,32,25,meio
 2003/04,21,Pécsi MFC,7,27,21,6,9,6,19,19,meio
@@ -518,7 +518,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,22,Ferencváros,1,44,22,12,8,2,29,15,titulo
 2003/04,22,Siófok,2,41,22,12,5,5,24,11,meio
 2003/04,22,Debrecen,3,39,22,11,6,5,34,17,meio
-2003/04,22,MTK,4,38,22,10,8,4,35,21,rebaixamento
+2003/04,22,MTK,4,38,22,10,8,4,35,21,meio
 2003/04,22,Újpest,5,35,22,9,8,5,32,22,meio
 2003/04,22,Sopron,6,31,22,8,7,7,35,28,meio
 2003/04,22,Pécsi MFC,7,27,22,6,9,7,19,21,meio
@@ -8041,8 +8041,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,21,Diósgyőr,12,17,21,5,2,14,23,37,rebaixamento
 2020/21,22,Ferencváros,1,53,22,16,5,1,45,12,titulo
 2020/21,22,Puskás Akadémia,2,41,22,13,2,7,32,27,meio
-2020/21,22,Videoton,3,35,22,10,5,7,46,25,meio
-2020/21,22,MTK,4,33,22,9,6,7,31,28,meio
+2020/21,22,MTK,3,33,22,9,6,7,31,28,meio
+2020/21,22,Videoton,4,32,22,9,5,8,43,28,meio
 2020/21,22,Paks,5,32,22,9,5,8,45,40,meio
 2020/21,22,Kisvárda,6,31,22,8,7,7,22,28,meio
 2020/21,22,Mezőkövesd,7,30,22,8,6,8,23,27,meio
@@ -8050,10 +8050,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,22,Újpest,9,25,22,7,4,11,26,48,meio
 2020/21,22,Budafok,10,23,22,6,5,11,27,42,meio
 2020/21,22,Honvéd,11,22,22,5,7,10,32,33,rebaixamento
-2020/21,22,Diósgyőr,12,17,22,5,2,15,23,41,rebaixamento
+2020/21,22,Diósgyőr,12,20,22,6,2,14,26,38,rebaixamento
 2020/21,23,Ferencváros,1,54,23,16,6,1,47,14,titulo
 2020/21,23,Puskás Akadémia,2,41,23,13,2,8,33,29,meio
-2020/21,23,Videoton,3,38,23,11,5,7,48,25,meio
+2020/21,23,Videoton,3,35,23,10,5,8,45,28,meio
 2020/21,23,MTK,4,34,23,9,7,7,33,30,meio
 2020/21,23,Paks,5,32,23,9,5,9,46,43,meio
 2020/21,23,Mezőkövesd,6,31,23,8,7,8,25,29,meio
@@ -8062,10 +8062,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,23,Budafok,9,26,23,7,5,11,29,42,meio
 2020/21,23,Honvéd,10,25,23,6,7,10,34,34,meio
 2020/21,23,Zalaegerszeg,11,25,23,7,4,12,40,43,rebaixamento
-2020/21,23,Diósgyőr,12,18,23,5,3,15,25,43,rebaixamento
+2020/21,23,Diósgyőr,12,21,23,6,3,14,28,40,rebaixamento
 2020/21,24,Ferencváros,1,57,24,17,6,1,48,14,titulo
 2020/21,24,Puskás Akadémia,2,44,24,14,2,8,34,29,meio
-2020/21,24,Videoton,3,39,24,11,6,7,50,27,meio
+2020/21,24,Videoton,3,36,24,10,6,8,47,30,meio
 2020/21,24,MTK,4,34,24,9,7,8,35,33,meio
 2020/21,24,Mezőkövesd,5,34,24,9,7,8,27,29,meio
 2020/21,24,Paks,6,33,24,9,6,9,48,45,meio
@@ -8074,10 +8074,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,24,Honvéd,9,28,24,7,7,10,37,36,meio
 2020/21,24,Budafok,10,26,24,7,5,12,29,44,meio
 2020/21,24,Zalaegerszeg,11,25,24,7,4,13,40,45,rebaixamento
-2020/21,24,Diósgyőr,12,18,24,5,3,16,25,44,rebaixamento
+2020/21,24,Diósgyőr,12,21,24,6,3,15,28,41,rebaixamento
 2020/21,25,Ferencváros,1,58,25,17,7,1,50,16,titulo
 2020/21,25,Puskás Akadémia,2,47,25,15,2,8,36,30,meio
-2020/21,25,Videoton,3,42,25,12,6,7,52,28,meio
+2020/21,25,Videoton,3,39,25,11,6,8,49,31,meio
 2020/21,25,MTK,4,35,25,9,8,8,35,33,meio
 2020/21,25,Mezőkövesd,5,35,25,9,8,8,29,31,meio
 2020/21,25,Paks,6,34,25,9,7,9,50,47,meio
@@ -8086,10 +8086,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,25,Honvéd,9,28,25,7,7,11,37,37,meio
 2020/21,25,Zalaegerszeg,10,26,25,7,5,13,42,47,meio
 2020/21,25,Budafok,11,26,25,7,5,13,30,46,rebaixamento
-2020/21,25,Diósgyőr,12,19,25,5,4,16,25,44,rebaixamento
+2020/21,25,Diósgyőr,12,22,25,6,4,15,28,41,rebaixamento
 2020/21,26,Ferencváros,1,61,26,18,7,1,55,18,titulo
 2020/21,26,Puskás Akadémia,2,48,26,15,3,8,37,31,meio
-2020/21,26,Videoton,3,43,26,12,7,7,53,29,meio
+2020/21,26,Videoton,3,40,26,11,7,8,50,32,meio
 2020/21,26,MTK,4,38,26,10,8,8,38,33,meio
 2020/21,26,Mezőkövesd,5,38,26,10,8,8,31,32,meio
 2020/21,26,Paks,6,34,26,9,7,10,52,52,meio
@@ -8098,10 +8098,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,26,Honvéd,9,29,26,7,8,11,37,37,meio
 2020/21,26,Zalaegerszeg,10,26,26,7,5,14,42,50,meio
 2020/21,26,Budafok,11,26,26,7,5,14,31,48,rebaixamento
-2020/21,26,Diósgyőr,12,20,26,5,5,16,25,44,rebaixamento
+2020/21,26,Diósgyőr,12,23,26,6,5,15,28,41,rebaixamento
 2020/21,27,Ferencváros,1,64,27,19,7,1,59,18,titulo
 2020/21,27,Puskás Akadémia,2,51,27,16,3,8,39,31,meio
-2020/21,27,Videoton,3,44,27,12,8,7,53,29,meio
+2020/21,27,Videoton,3,41,27,11,8,8,50,32,meio
 2020/21,27,MTK,4,38,27,10,8,9,39,36,meio
 2020/21,27,Mezőkövesd,5,38,27,10,8,9,31,34,meio
 2020/21,27,Paks,6,37,27,10,7,10,55,53,meio
@@ -8110,10 +8110,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,27,Honvéd,9,30,27,7,9,11,39,39,meio
 2020/21,27,Zalaegerszeg,10,29,27,8,5,14,44,50,meio
 2020/21,27,Budafok,11,26,27,7,5,15,31,52,rebaixamento
-2020/21,27,Diósgyőr,12,20,27,5,5,17,25,46,rebaixamento
+2020/21,27,Diósgyőr,12,23,27,6,5,16,28,43,rebaixamento
 2020/21,28,Ferencváros,1,65,28,19,8,1,60,19,titulo
 2020/21,28,Puskás Akadémia,2,52,28,16,4,8,40,32,meio
-2020/21,28,Videoton,3,47,28,13,8,7,57,29,meio
+2020/21,28,Videoton,3,44,28,12,8,8,54,32,meio
 2020/21,28,Paks,4,40,28,11,7,10,59,54,meio
 2020/21,28,MTK,5,39,28,10,9,9,39,36,meio
 2020/21,28,Mezőkövesd,6,38,28,10,8,10,31,35,meio
@@ -8122,10 +8122,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,28,Honvéd,9,33,28,8,9,11,40,39,meio
 2020/21,28,Zalaegerszeg,10,29,28,8,5,15,44,51,meio
 2020/21,28,Budafok,11,27,28,7,6,15,31,52,rebaixamento
-2020/21,28,Diósgyőr,12,20,28,5,5,18,26,50,rebaixamento
+2020/21,28,Diósgyőr,12,23,28,6,5,17,29,47,rebaixamento
 2020/21,29,Ferencváros,1,66,29,19,9,1,60,19,titulo
 2020/21,29,Puskás Akadémia,2,55,29,17,4,8,43,32,meio
-2020/21,29,Videoton,3,50,29,14,8,7,60,31,meio
+2020/21,29,Videoton,3,47,29,13,8,8,57,34,meio
 2020/21,29,Paks,4,41,29,11,8,10,60,55,meio
 2020/21,29,MTK,5,39,29,10,9,10,39,39,meio
 2020/21,29,Kisvárda,6,39,29,10,9,10,24,34,meio
@@ -8134,10 +8134,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,29,Honvéd,9,33,29,8,9,12,42,42,meio
 2020/21,29,Zalaegerszeg,10,30,29,8,6,15,45,52,meio
 2020/21,29,Budafok,11,27,29,7,6,16,32,54,rebaixamento
-2020/21,29,Diósgyőr,12,23,29,6,5,18,28,51,rebaixamento
+2020/21,29,Diósgyőr,12,26,29,7,5,17,31,48,rebaixamento
 2020/21,30,Ferencváros,1,69,30,20,9,1,63,19,titulo
 2020/21,30,Puskás Akadémia,2,55,30,17,4,9,44,34,meio
-2020/21,30,Videoton,3,53,30,15,8,7,63,32,meio
+2020/21,30,Videoton,3,50,30,14,8,8,60,35,meio
 2020/21,30,Paks,4,44,30,12,8,10,62,55,meio
 2020/21,30,Kisvárda,5,42,30,11,9,10,25,34,meio
 2020/21,30,MTK,6,39,30,10,9,11,39,40,meio
@@ -8145,11 +8145,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,30,Újpest,8,38,30,11,5,14,40,60,meio
 2020/21,30,Zalaegerszeg,9,33,30,9,6,15,50,52,meio
 2020/21,30,Honvéd,10,33,30,8,9,13,42,44,meio
-2020/21,30,Budafok,11,27,30,7,6,17,32,59,rebaixamento
-2020/21,30,Diósgyőr,12,26,30,7,5,18,30,52,rebaixamento
+2020/21,30,Diósgyőr,11,29,30,8,5,17,33,49,rebaixamento
+2020/21,30,Budafok,12,27,30,7,6,17,32,59,rebaixamento
 2020/21,31,Ferencváros,1,72,31,21,9,1,65,20,titulo
 2020/21,31,Puskás Akadémia,2,55,31,17,4,10,45,38,meio
-2020/21,31,Videoton,3,53,31,15,8,8,64,34,meio
+2020/21,31,Videoton,3,50,31,14,8,9,61,37,meio
 2020/21,31,Paks,4,47,31,13,8,10,71,57,meio
 2020/21,31,MTK,5,42,31,11,9,11,42,41,meio
 2020/21,31,Kisvárda,6,42,31,11,9,11,25,35,meio
@@ -8157,11 +8157,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,31,Újpest,8,38,31,11,5,15,41,63,meio
 2020/21,31,Zalaegerszeg,9,36,31,10,6,15,54,53,meio
 2020/21,31,Honvéd,10,34,31,8,10,13,44,46,meio
-2020/21,31,Diósgyőr,11,29,31,8,5,18,31,52,rebaixamento
+2020/21,31,Diósgyőr,11,32,31,9,5,17,34,49,rebaixamento
 2020/21,31,Budafok,12,27,31,7,6,18,34,68,rebaixamento
 2020/21,32,Ferencváros,1,75,32,22,9,1,67,21,titulo
-2020/21,32,Videoton,2,56,32,16,8,8,67,35,meio
-2020/21,32,Puskás Akadémia,3,55,32,17,4,11,47,42,meio
+2020/21,32,Puskás Akadémia,2,55,32,17,4,11,47,42,meio
+2020/21,32,Videoton,3,53,32,15,8,9,64,38,meio
 2020/21,32,Paks,4,50,32,14,8,10,75,59,meio
 2020/21,32,Kisvárda,5,43,32,11,10,11,25,35,meio
 2020/21,32,MTK,6,42,32,11,9,12,43,44,meio
@@ -8169,7 +8169,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,32,Újpest,8,39,32,11,6,15,41,63,meio
 2020/21,32,Zalaegerszeg,9,37,32,10,7,15,54,53,meio
 2020/21,32,Honvéd,10,37,32,9,10,13,45,46,meio
-2020/21,32,Diósgyőr,11,30,32,8,6,18,31,52,rebaixamento
+2020/21,32,Diósgyőr,11,33,32,9,6,17,34,49,rebaixamento
 2020/21,32,Budafok,12,27,32,7,6,19,34,69,rebaixamento
 2020/21,33,Ferencváros,1,78,33,23,9,1,69,22,titulo
 2020/21,33,Puskás Akadémia,2,58,33,18,4,11,52,42,meio
@@ -9067,9 +9067,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,8,Debrecen,6,12,8,4,0,4,13,12,meio
 2023/24,8,Puskás Akadémia,7,12,8,3,3,2,13,14,meio
 2023/24,8,Kecskemét,8,9,8,3,0,5,9,11,meio
-2023/24,8,Kisvárda,9,7,8,2,1,5,8,14,meio
-2023/24,8,Videoton,10,5,8,1,2,5,12,17,meio
-2023/24,8,Zalaegerszeg,11,5,8,1,2,5,10,19,rebaixamento
+2023/24,8,Videoton,9,8,8,2,2,4,13,16,meio
+2023/24,8,Zalaegerszeg,10,5,8,1,2,5,10,19,meio
+2023/24,8,Kisvárda,11,4,8,1,1,6,7,15,rebaixamento
 2023/24,8,Mezőkövesd,12,4,8,1,1,6,8,17,rebaixamento
 2023/24,9,Ferencváros,1,22,9,7,1,1,30,11,titulo
 2023/24,9,Paks,2,18,9,5,3,1,15,10,meio
@@ -9078,10 +9078,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,9,Puskás Akadémia,5,15,9,4,3,2,14,14,meio
 2023/24,9,MTK,6,14,9,4,2,3,11,14,meio
 2023/24,9,Debrecen,7,13,9,4,1,4,15,14,meio
-2023/24,9,Kecskemét,8,10,9,3,1,5,10,12,meio
-2023/24,9,Videoton,9,8,9,2,2,5,15,17,meio
+2023/24,9,Videoton,8,11,9,3,2,4,16,16,meio
+2023/24,9,Kecskemét,9,10,9,3,1,5,10,12,meio
 2023/24,9,Zalaegerszeg,10,8,9,2,2,5,12,20,meio
-2023/24,9,Kisvárda,11,7,9,2,1,6,8,15,rebaixamento
+2023/24,9,Kisvárda,11,4,9,1,1,7,7,16,rebaixamento
 2023/24,9,Mezőkövesd,12,4,9,1,1,7,9,19,rebaixamento
 2023/24,10,Ferencváros,1,25,10,8,1,1,32,12,titulo
 2023/24,10,Paks,2,21,10,6,3,1,20,12,meio
@@ -9090,10 +9090,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,10,Diósgyőr,5,16,10,5,1,4,18,13,meio
 2023/24,10,Debrecen,6,16,10,5,1,4,18,15,meio
 2023/24,10,MTK,7,14,10,4,2,4,11,19,meio
-2023/24,10,Kecskemét,8,10,10,3,1,6,13,17,meio
-2023/24,10,Kisvárda,9,10,10,3,1,6,10,16,meio
-2023/24,10,Videoton,10,8,10,2,2,6,16,20,meio
-2023/24,10,Zalaegerszeg,11,8,10,2,2,6,14,25,rebaixamento
+2023/24,10,Videoton,8,11,10,3,2,5,17,19,meio
+2023/24,10,Kecskemét,9,10,10,3,1,6,13,17,meio
+2023/24,10,Zalaegerszeg,10,8,10,2,2,6,14,25,meio
+2023/24,10,Kisvárda,11,7,10,2,1,7,9,17,rebaixamento
 2023/24,10,Mezőkövesd,12,4,10,1,1,8,10,21,rebaixamento
 2023/24,11,Ferencváros,1,28,11,9,1,1,35,12,titulo
 2023/24,11,Paks,2,24,11,7,3,1,23,13,meio
@@ -9101,64 +9101,64 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,11,Puskás Akadémia,4,19,11,5,4,2,20,15,meio
 2023/24,11,Debrecen,5,17,11,5,2,4,19,16,meio
 2023/24,11,Diósgyőr,6,16,11,5,1,5,18,17,meio
-2023/24,11,MTK,7,14,11,4,2,5,11,20,meio
-2023/24,11,Kecskemét,8,13,11,4,1,6,16,18,meio
-2023/24,11,Videoton,9,11,11,3,2,6,20,20,meio
-2023/24,11,Kisvárda,10,10,11,3,1,7,11,19,meio
-2023/24,11,Zalaegerszeg,11,8,11,2,2,7,15,28,rebaixamento
-2023/24,11,Mezőkövesd,12,7,11,2,1,8,11,21,rebaixamento
+2023/24,11,Videoton,7,14,11,4,2,5,21,19,meio
+2023/24,11,MTK,8,14,11,4,2,5,11,20,meio
+2023/24,11,Kecskemét,9,13,11,4,1,6,16,18,meio
+2023/24,11,Zalaegerszeg,10,8,11,2,2,7,15,28,meio
+2023/24,11,Mezőkövesd,11,7,11,2,1,8,11,21,rebaixamento
+2023/24,11,Kisvárda,12,7,11,2,1,8,10,20,rebaixamento
 2023/24,12,Ferencváros,1,28,12,9,1,2,36,14,titulo
 2023/24,12,Paks,2,25,12,7,4,1,23,13,meio
 2023/24,12,Puskás Akadémia,3,20,12,5,5,2,20,15,meio
 2023/24,12,Újpest,4,20,12,6,2,4,21,22,meio
-2023/24,12,Debrecen,5,17,12,5,2,5,20,18,meio
-2023/24,12,Diósgyőr,6,17,12,5,2,5,18,17,meio
-2023/24,12,Kecskemét,7,16,12,5,1,6,18,19,meio
-2023/24,12,MTK,8,15,12,4,3,5,11,20,meio
-2023/24,12,Videoton,9,14,12,4,2,6,22,21,meio
+2023/24,12,Videoton,5,17,12,5,2,5,23,20,meio
+2023/24,12,Debrecen,6,17,12,5,2,5,20,18,meio
+2023/24,12,Diósgyőr,7,17,12,5,2,5,18,17,meio
+2023/24,12,Kecskemét,8,16,12,5,1,6,18,19,meio
+2023/24,12,MTK,9,15,12,4,3,5,11,20,meio
 2023/24,12,Zalaegerszeg,10,11,12,3,2,7,16,28,meio
 2023/24,12,Mezőkövesd,11,10,12,3,1,8,13,22,rebaixamento
-2023/24,12,Kisvárda,12,10,12,3,1,8,11,20,rebaixamento
+2023/24,12,Kisvárda,12,7,12,2,1,9,10,21,rebaixamento
 2023/24,13,Ferencváros,1,28,13,9,1,3,36,15,titulo
 2023/24,13,Paks,2,25,13,7,4,2,23,14,meio
 2023/24,13,Puskás Akadémia,3,23,13,6,5,2,22,16,meio
-2023/24,13,Debrecen,4,20,13,6,2,5,21,18,meio
-2023/24,13,Diósgyőr,5,20,13,6,2,5,20,17,meio
-2023/24,13,Újpest,6,20,13,6,2,5,22,24,meio
-2023/24,13,Kecskemét,7,19,13,6,1,6,20,20,meio
-2023/24,13,MTK,8,18,13,5,3,5,13,20,meio
-2023/24,13,Videoton,9,17,13,5,2,6,23,21,meio
+2023/24,13,Videoton,4,20,13,6,2,5,24,20,meio
+2023/24,13,Debrecen,5,20,13,6,2,5,21,18,meio
+2023/24,13,Diósgyőr,6,20,13,6,2,5,20,17,meio
+2023/24,13,Újpest,7,20,13,6,2,5,22,24,meio
+2023/24,13,Kecskemét,8,19,13,6,1,6,20,20,meio
+2023/24,13,MTK,9,18,13,5,3,5,13,20,meio
 2023/24,13,Zalaegerszeg,10,11,13,3,2,8,16,30,meio
-2023/24,13,Kisvárda,11,10,13,3,1,9,12,22,rebaixamento
-2023/24,13,Mezőkövesd,12,10,13,3,1,9,13,24,rebaixamento
+2023/24,13,Mezőkövesd,11,10,13,3,1,9,13,24,rebaixamento
+2023/24,13,Kisvárda,12,7,13,2,1,10,11,23,rebaixamento
 2023/24,14,Ferencváros,1,29,14,9,2,3,37,16,titulo
 2023/24,14,Paks,2,28,14,8,4,2,27,15,meio
 2023/24,14,Puskás Akadémia,3,24,14,6,6,2,23,17,meio
 2023/24,14,Debrecen,4,23,14,7,2,5,23,19,meio
-2023/24,14,Kecskemét,5,20,14,6,2,6,23,23,meio
-2023/24,14,Diósgyőr,6,20,14,6,2,6,21,21,meio
-2023/24,14,Újpest,7,20,14,6,2,6,22,28,meio
-2023/24,14,Videoton,8,18,14,5,3,6,26,24,meio
+2023/24,14,Videoton,5,21,14,6,3,5,27,23,meio
+2023/24,14,Kecskemét,6,20,14,6,2,6,23,23,meio
+2023/24,14,Diósgyőr,7,20,14,6,2,6,21,21,meio
+2023/24,14,Újpest,8,20,14,6,2,6,22,28,meio
 2023/24,14,MTK,9,18,14,5,3,6,14,23,meio
 2023/24,14,Mezőkövesd,10,13,14,4,1,9,17,24,meio
-2023/24,14,Kisvárda,11,13,14,4,1,9,15,23,rebaixamento
-2023/24,14,Zalaegerszeg,12,11,14,3,2,9,17,32,rebaixamento
+2023/24,14,Zalaegerszeg,11,11,14,3,2,9,17,32,rebaixamento
+2023/24,14,Kisvárda,12,10,14,3,1,10,14,24,rebaixamento
 2023/24,15,Paks,1,31,15,9,4,2,29,16,titulo
 2023/24,15,Ferencváros,2,30,15,9,3,3,37,16,meio
-2023/24,15,Puskás Akadémia,3,24,15,6,6,3,24,20,meio
-2023/24,15,Debrecen,4,24,15,7,3,5,23,19,meio
-2023/24,15,Videoton,5,21,15,6,3,6,29,25,meio
+2023/24,15,Videoton,3,24,15,7,3,5,30,24,meio
+2023/24,15,Puskás Akadémia,4,24,15,6,6,3,24,20,meio
+2023/24,15,Debrecen,5,24,15,7,3,5,23,19,meio
 2023/24,15,MTK,6,21,15,6,3,6,16,24,meio
 2023/24,15,Kecskemét,7,20,15,6,2,7,24,25,meio
 2023/24,15,Diósgyőr,8,20,15,6,2,7,21,24,meio
 2023/24,15,Újpest,9,20,15,6,2,7,23,30,meio
 2023/24,15,Mezőkövesd,10,14,15,4,2,9,17,24,meio
-2023/24,15,Kisvárda,11,14,15,4,2,9,15,23,rebaixamento
-2023/24,15,Zalaegerszeg,12,14,15,4,2,9,20,32,rebaixamento
+2023/24,15,Zalaegerszeg,11,14,15,4,2,9,20,32,rebaixamento
+2023/24,15,Kisvárda,12,11,15,3,2,10,14,24,rebaixamento
 2023/24,16,Paks,1,34,16,10,4,2,32,18,titulo
 2023/24,16,Ferencváros,2,30,16,9,3,4,39,19,meio
-2023/24,16,Puskás Akadémia,3,27,16,7,6,3,27,20,meio
-2023/24,16,Videoton,4,24,16,7,3,6,31,25,meio
+2023/24,16,Videoton,3,27,16,8,3,5,32,24,meio
+2023/24,16,Puskás Akadémia,4,27,16,7,6,3,27,20,meio
 2023/24,16,Debrecen,5,24,16,7,3,6,24,21,meio
 2023/24,16,MTK,6,24,16,7,3,6,18,25,meio
 2023/24,16,Diósgyőr,7,23,16,7,2,7,23,25,meio
@@ -9166,34 +9166,34 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,16,Kecskemét,9,20,16,6,2,8,24,28,meio
 2023/24,16,Zalaegerszeg,10,15,16,4,3,9,21,33,meio
 2023/24,16,Mezőkövesd,11,14,16,4,2,10,17,26,rebaixamento
-2023/24,16,Kisvárda,12,14,16,4,2,10,16,25,rebaixamento
+2023/24,16,Kisvárda,12,11,16,3,2,11,15,26,rebaixamento
 2023/24,17,Paks,1,34,17,10,4,3,32,21,titulo
 2023/24,17,Ferencváros,2,33,17,10,3,4,42,19,meio
-2023/24,17,Puskás Akadémia,3,28,17,7,7,3,27,20,meio
-2023/24,17,Videoton,4,27,17,8,3,6,34,25,meio
+2023/24,17,Videoton,3,30,17,9,3,5,35,24,meio
+2023/24,17,Puskás Akadémia,4,28,17,7,7,3,27,20,meio
 2023/24,17,Debrecen,5,25,17,7,4,6,25,22,meio
 2023/24,17,MTK,6,25,17,7,4,6,21,28,meio
 2023/24,17,Diósgyőr,7,24,17,7,3,7,26,28,meio
 2023/24,17,Kecskemét,8,21,17,6,3,8,25,29,meio
 2023/24,17,Újpest,9,21,17,6,3,8,24,35,meio
-2023/24,17,Kisvárda,10,17,17,5,2,10,20,25,meio
-2023/24,17,Mezőkövesd,11,15,17,4,3,10,17,26,rebaixamento
-2023/24,17,Zalaegerszeg,12,15,17,4,3,10,21,36,rebaixamento
+2023/24,17,Mezőkövesd,10,15,17,4,3,10,17,26,meio
+2023/24,17,Zalaegerszeg,11,15,17,4,3,10,21,36,rebaixamento
+2023/24,17,Kisvárda,12,14,17,4,2,11,19,26,rebaixamento
 2023/24,18,Paks,1,37,18,11,4,3,34,22,titulo
 2023/24,18,Ferencváros,2,36,18,11,3,4,45,20,meio
-2023/24,18,Puskás Akadémia,3,28,18,7,7,4,28,22,meio
-2023/24,18,MTK,4,28,18,8,4,6,24,28,meio
-2023/24,18,Videoton,5,27,18,8,3,7,35,28,meio
+2023/24,18,Videoton,3,30,18,9,3,6,36,27,meio
+2023/24,18,Puskás Akadémia,4,28,18,7,7,4,28,22,meio
+2023/24,18,MTK,5,28,18,8,4,6,24,28,meio
 2023/24,18,Debrecen,6,26,18,7,5,6,27,24,meio
 2023/24,18,Diósgyőr,7,25,18,7,4,7,28,30,meio
 2023/24,18,Kecskemét,8,24,18,7,3,8,28,29,meio
 2023/24,18,Újpest,9,21,18,6,3,9,24,38,meio
 2023/24,18,Zalaegerszeg,10,18,18,5,3,10,24,37,meio
-2023/24,18,Kisvárda,11,17,18,5,2,11,21,28,rebaixamento
-2023/24,18,Mezőkövesd,12,15,18,4,3,11,17,29,rebaixamento
+2023/24,18,Mezőkövesd,11,15,18,4,3,11,17,29,rebaixamento
+2023/24,18,Kisvárda,12,14,18,4,2,12,20,29,rebaixamento
 2023/24,19,Paks,1,40,19,12,4,3,35,22,titulo
 2023/24,19,Ferencváros,2,39,19,12,3,4,50,21,meio
-2023/24,19,Videoton,3,30,19,9,3,7,38,29,meio
+2023/24,19,Videoton,3,33,19,10,3,6,39,28,meio
 2023/24,19,Debrecen,4,29,19,8,5,6,29,25,meio
 2023/24,19,Puskás Akadémia,5,28,19,7,7,5,28,23,meio
 2023/24,19,MTK,6,28,19,8,4,7,25,33,meio
@@ -9201,11 +9201,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,19,Diósgyőr,8,25,19,7,4,8,29,32,meio
 2023/24,19,Zalaegerszeg,9,21,19,6,3,10,25,37,meio
 2023/24,19,Újpest,10,21,19,6,3,10,25,40,meio
-2023/24,19,Kisvárda,11,17,19,5,2,12,22,31,rebaixamento
-2023/24,19,Mezőkövesd,12,15,19,4,3,12,17,30,rebaixamento
+2023/24,19,Mezőkövesd,11,15,19,4,3,12,17,30,rebaixamento
+2023/24,19,Kisvárda,12,14,19,4,2,13,21,32,rebaixamento
 2023/24,20,Paks,1,43,20,13,4,3,36,22,titulo
 2023/24,20,Ferencváros,2,42,20,13,3,4,52,22,meio
-2023/24,20,Videoton,3,33,20,10,3,7,40,29,meio
+2023/24,20,Videoton,3,36,20,11,3,6,41,28,meio
 2023/24,20,Puskás Akadémia,4,31,20,8,7,5,30,23,meio
 2023/24,20,Debrecen,5,29,20,8,5,7,30,27,meio
 2023/24,20,MTK,6,28,20,8,4,8,25,35,meio
@@ -9213,11 +9213,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,20,Diósgyőr,8,25,20,7,4,9,30,34,meio
 2023/24,20,Újpest,9,24,20,7,3,10,27,41,meio
 2023/24,20,Zalaegerszeg,10,22,20,6,4,10,26,38,meio
-2023/24,20,Kisvárda,11,17,20,5,2,13,22,33,rebaixamento
-2023/24,20,Mezőkövesd,12,16,20,4,4,12,18,31,rebaixamento
+2023/24,20,Mezőkövesd,11,16,20,4,4,12,18,31,rebaixamento
+2023/24,20,Kisvárda,12,14,20,4,2,14,21,34,rebaixamento
 2023/24,21,Ferencváros,1,45,21,14,3,4,54,23,titulo
 2023/24,21,Paks,2,43,21,13,4,4,39,26,meio
-2023/24,21,Videoton,3,36,21,11,3,7,41,29,meio
+2023/24,21,Videoton,3,39,21,12,3,6,42,28,meio
 2023/24,21,Puskás Akadémia,4,34,21,9,7,5,36,24,meio
 2023/24,21,Kecskemét,5,30,21,9,3,9,31,31,meio
 2023/24,21,Debrecen,6,29,21,8,5,8,30,28,meio
@@ -9225,11 +9225,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,21,Diósgyőr,8,25,21,7,4,10,31,36,meio
 2023/24,21,Zalaegerszeg,9,25,21,7,4,10,30,41,meio
 2023/24,21,Újpest,10,24,21,7,3,11,27,42,meio
-2023/24,21,Kisvárda,11,20,21,6,2,13,24,34,rebaixamento
+2023/24,21,Kisvárda,11,17,21,5,2,14,23,35,rebaixamento
 2023/24,21,Mezőkövesd,12,16,21,4,4,13,19,33,rebaixamento
 2023/24,22,Ferencváros,1,48,22,15,3,4,59,23,titulo
 2023/24,22,Paks,2,46,22,14,4,4,40,26,meio
-2023/24,22,Videoton,3,36,22,11,3,8,41,33,meio
+2023/24,22,Videoton,3,39,22,12,3,7,42,32,meio
 2023/24,22,Puskás Akadémia,4,34,22,9,7,6,36,25,meio
 2023/24,22,Debrecen,5,32,22,9,5,8,31,28,meio
 2023/24,22,MTK,6,31,22,9,4,9,29,42,meio
@@ -9237,11 +9237,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,22,Diósgyőr,8,28,22,8,4,10,35,36,meio
 2023/24,22,Zalaegerszeg,9,28,22,8,4,10,33,42,meio
 2023/24,22,Újpest,10,24,22,7,3,12,27,47,meio
-2023/24,22,Kisvárda,11,20,22,6,2,14,24,35,rebaixamento
+2023/24,22,Kisvárda,11,17,22,5,2,15,23,36,rebaixamento
 2023/24,22,Mezőkövesd,12,16,22,4,4,14,20,36,rebaixamento
 2023/24,23,Ferencváros,1,51,23,16,3,4,61,23,titulo
 2023/24,23,Paks,2,49,23,15,4,4,42,26,meio
-2023/24,23,Videoton,3,36,23,11,3,9,41,35,meio
+2023/24,23,Videoton,3,39,23,12,3,8,42,34,meio
 2023/24,23,Puskás Akadémia,4,35,23,9,8,6,37,26,meio
 2023/24,23,Debrecen,5,32,23,9,5,9,31,29,meio
 2023/24,23,MTK,6,31,23,9,4,10,29,44,meio
@@ -9249,11 +9249,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,23,Diósgyőr,8,29,23,8,5,10,36,37,meio
 2023/24,23,Zalaegerszeg,9,28,23,8,4,11,33,43,meio
 2023/24,23,Újpest,10,27,23,8,3,12,29,47,meio
-2023/24,23,Kisvárda,11,23,23,7,2,14,25,35,rebaixamento
+2023/24,23,Kisvárda,11,20,23,6,2,15,24,36,rebaixamento
 2023/24,23,Mezőkövesd,12,19,23,5,4,14,21,36,rebaixamento
 2023/24,24,Ferencváros,1,54,24,17,3,4,63,23,titulo
 2023/24,24,Paks,2,50,24,15,5,4,43,27,meio
-2023/24,24,Videoton,3,36,24,11,3,10,41,37,meio
+2023/24,24,Videoton,3,39,24,12,3,9,42,36,meio
 2023/24,24,Puskás Akadémia,4,35,24,9,8,7,37,28,meio
 2023/24,24,Debrecen,5,33,24,9,6,9,32,30,meio
 2023/24,24,Kecskemét,6,33,24,10,3,11,35,37,meio
@@ -9261,11 +9261,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,24,MTK,8,32,24,9,5,10,31,46,meio
 2023/24,24,Újpest,9,30,24,9,3,12,31,47,meio
 2023/24,24,Zalaegerszeg,10,29,24,8,5,11,35,45,meio
-2023/24,24,Kisvárda,11,23,24,7,2,15,26,38,rebaixamento
+2023/24,24,Kisvárda,11,20,24,6,2,16,25,39,rebaixamento
 2023/24,24,Mezőkövesd,12,19,24,5,4,15,22,38,rebaixamento
 2023/24,25,Ferencváros,1,55,25,17,4,4,64,24,titulo
 2023/24,25,Paks,2,50,25,15,5,5,44,29,meio
-2023/24,25,Videoton,3,39,25,12,3,10,42,37,meio
+2023/24,25,Videoton,3,42,25,13,3,9,43,36,meio
 2023/24,25,Puskás Akadémia,4,36,25,9,9,7,38,29,meio
 2023/24,25,Debrecen,5,36,25,10,6,9,37,31,meio
 2023/24,25,Diósgyőr,6,35,25,10,5,10,40,39,meio
@@ -9273,11 +9273,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,25,Kecskemét,8,33,25,10,3,12,35,38,meio
 2023/24,25,Újpest,9,31,25,9,4,12,33,49,meio
 2023/24,25,Zalaegerszeg,10,29,25,8,5,12,36,50,meio
-2023/24,25,Kisvárda,11,23,25,7,2,16,27,40,rebaixamento
+2023/24,25,Kisvárda,11,20,25,6,2,17,26,41,rebaixamento
 2023/24,25,Mezőkövesd,12,20,25,5,5,15,24,40,rebaixamento
 2023/24,26,Ferencváros,1,58,26,18,4,4,67,24,titulo
 2023/24,26,Paks,2,50,26,15,5,6,45,31,meio
-2023/24,26,Videoton,3,40,26,12,4,10,42,37,meio
+2023/24,26,Videoton,3,43,26,13,4,9,43,36,meio
 2023/24,26,Debrecen,4,39,26,11,6,9,40,32,meio
 2023/24,26,Puskás Akadémia,5,37,26,9,10,7,38,29,meio
 2023/24,26,MTK,6,36,26,10,6,10,35,49,meio
@@ -9285,11 +9285,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,26,Kecskemét,8,34,26,10,4,12,37,40,meio
 2023/24,26,Újpest,9,34,26,10,4,12,35,50,meio
 2023/24,26,Zalaegerszeg,10,32,26,9,5,12,41,51,meio
-2023/24,26,Kisvárda,11,23,26,7,2,17,28,43,rebaixamento
+2023/24,26,Kisvárda,11,20,26,6,2,18,27,44,rebaixamento
 2023/24,26,Mezőkövesd,12,20,26,5,5,16,24,43,rebaixamento
 2023/24,27,Ferencváros,1,61,27,19,4,4,68,24,titulo
 2023/24,27,Paks,2,50,27,15,5,7,45,32,meio
-2023/24,27,Videoton,3,43,27,13,4,10,47,37,meio
+2023/24,27,Videoton,3,46,27,14,4,9,48,36,meio
 2023/24,27,Puskás Akadémia,4,40,27,10,10,7,40,30,meio
 2023/24,27,Debrecen,5,39,27,11,6,10,41,34,meio
 2023/24,27,MTK,6,39,27,11,6,10,37,50,meio
@@ -9297,11 +9297,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,27,Zalaegerszeg,8,35,27,10,5,12,46,52,meio
 2023/24,27,Kecskemét,9,34,27,10,4,13,38,42,meio
 2023/24,27,Újpest,10,34,27,10,4,13,36,55,meio
-2023/24,27,Kisvárda,11,24,27,7,3,17,29,44,rebaixamento
+2023/24,27,Kisvárda,11,21,27,6,3,18,28,45,rebaixamento
 2023/24,27,Mezőkövesd,12,20,27,5,5,17,24,48,rebaixamento
 2023/24,28,Ferencváros,1,64,28,20,4,4,71,26,titulo
 2023/24,28,Paks,2,50,28,15,5,8,46,34,meio
-2023/24,28,Videoton,3,46,28,14,4,10,49,38,meio
+2023/24,28,Videoton,3,49,28,15,4,9,50,37,meio
 2023/24,28,Puskás Akadémia,4,43,28,11,10,7,44,30,meio
 2023/24,28,Debrecen,5,42,28,12,6,10,42,34,meio
 2023/24,28,MTK,6,40,28,11,7,10,38,51,meio
@@ -9309,11 +9309,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,28,Zalaegerszeg,8,35,28,10,5,13,48,55,meio
 2023/24,28,Kecskemét,9,34,28,10,4,14,38,43,meio
 2023/24,28,Újpest,10,34,28,10,4,14,37,59,meio
-2023/24,28,Kisvárda,11,27,28,8,3,17,33,45,rebaixamento
+2023/24,28,Kisvárda,11,24,28,7,3,18,32,46,rebaixamento
 2023/24,28,Mezőkövesd,12,20,28,5,5,18,24,52,rebaixamento
 2023/24,29,Ferencváros,1,65,29,20,5,4,71,26,titulo
-2023/24,29,Paks,2,50,29,15,5,9,46,39,meio
-2023/24,29,Videoton,3,47,29,14,5,10,50,39,meio
+2023/24,29,Videoton,2,50,29,15,5,9,51,38,meio
+2023/24,29,Paks,3,50,29,15,5,9,46,39,meio
 2023/24,29,Puskás Akadémia,4,46,29,12,10,7,49,30,meio
 2023/24,29,MTK,5,43,29,12,7,10,40,52,meio
 2023/24,29,Debrecen,6,42,29,12,6,11,45,39,meio
@@ -9321,11 +9321,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,29,Kecskemét,8,37,29,11,4,14,40,44,meio
 2023/24,29,Zalaegerszeg,9,36,29,10,6,13,49,56,meio
 2023/24,29,Újpest,10,34,29,10,4,15,38,61,meio
-2023/24,29,Kisvárda,11,28,29,8,4,17,33,45,rebaixamento
+2023/24,29,Kisvárda,11,25,29,7,4,18,32,46,rebaixamento
 2023/24,29,Mezőkövesd,12,20,29,5,5,19,25,54,rebaixamento
 2023/24,30,Ferencváros,1,68,30,21,5,4,73,27,titulo
 2023/24,30,Paks,2,53,30,16,5,9,48,40,meio
-2023/24,30,Videoton,3,47,30,14,5,11,50,40,meio
+2023/24,30,Videoton,3,50,30,15,5,10,51,39,meio
 2023/24,30,Puskás Akadémia,4,46,30,12,10,8,49,31,meio
 2023/24,30,Debrecen,5,45,30,13,6,11,46,39,meio
 2023/24,30,MTK,6,43,30,12,7,11,41,54,meio
@@ -9333,11 +9333,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,30,Zalaegerszeg,8,39,30,11,6,13,50,56,meio
 2023/24,30,Kecskemét,9,38,30,11,5,14,40,44,meio
 2023/24,30,Újpest,10,34,30,10,4,16,38,62,meio
-2023/24,30,Kisvárda,11,31,30,9,4,17,34,45,rebaixamento
+2023/24,30,Kisvárda,11,28,30,8,4,18,33,46,rebaixamento
 2023/24,30,Mezőkövesd,12,20,30,5,5,20,26,56,rebaixamento
 2023/24,31,Ferencváros,1,71,31,22,5,4,78,28,titulo
 2023/24,31,Paks,2,54,31,16,6,9,48,40,meio
-2023/24,31,Videoton,3,50,31,15,5,11,54,40,meio
+2023/24,31,Videoton,3,53,31,16,5,10,55,39,meio
 2023/24,31,Puskás Akadémia,4,49,31,13,10,8,53,33,meio
 2023/24,31,Debrecen,5,45,31,13,6,12,47,44,meio
 2023/24,31,MTK,6,43,31,12,7,12,41,58,meio
@@ -9345,31 +9345,31 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,31,Diósgyőr,8,41,31,11,8,12,48,56,meio
 2023/24,31,Kecskemét,9,39,31,11,6,14,40,44,meio
 2023/24,31,Újpest,10,37,31,11,4,16,45,62,meio
-2023/24,31,Kisvárda,11,31,31,9,4,18,36,49,rebaixamento
+2023/24,31,Kisvárda,11,28,31,8,4,19,35,50,rebaixamento
 2023/24,31,Mezőkövesd,12,20,31,5,5,21,27,58,rebaixamento
 2023/24,32,Ferencváros,1,71,32,22,5,5,78,30,titulo
 2023/24,32,Paks,2,55,32,16,7,9,49,41,meio
-2023/24,32,Puskás Akadémia,3,52,32,14,10,8,56,34,meio
-2023/24,32,Videoton,4,50,32,15,5,12,54,41,meio
+2023/24,32,Videoton,3,53,32,16,5,11,55,40,meio
+2023/24,32,Puskás Akadémia,4,52,32,14,10,8,56,34,meio
 2023/24,32,Debrecen,5,48,32,14,6,12,48,44,meio
 2023/24,32,Diósgyőr,6,44,32,12,8,12,50,56,meio
 2023/24,32,Zalaegerszeg,7,43,32,12,7,13,53,58,meio
 2023/24,32,MTK,8,43,32,12,7,13,42,61,meio
 2023/24,32,Kecskemét,9,42,32,12,6,14,43,44,meio
 2023/24,32,Újpest,10,37,32,11,4,17,45,65,meio
-2023/24,32,Kisvárda,11,34,32,10,4,18,40,52,rebaixamento
+2023/24,32,Kisvárda,11,31,32,9,4,19,39,53,rebaixamento
 2023/24,32,Mezőkövesd,12,20,32,5,5,22,30,62,rebaixamento
 2023/24,33,Ferencváros,1,74,33,23,5,5,80,30,titulo
 2023/24,33,Paks,2,58,33,17,7,9,51,42,meio
 2023/24,33,Puskás Akadémia,3,55,33,15,10,8,60,35,meio
-2023/24,33,Videoton,4,51,33,15,6,12,54,41,meio
+2023/24,33,Videoton,4,54,33,16,6,11,55,40,meio
 2023/24,33,Debrecen,5,48,33,14,6,13,49,48,meio
 2023/24,33,Kecskemét,6,45,33,13,6,14,45,45,meio
 2023/24,33,Diósgyőr,7,45,33,12,9,12,50,56,meio
 2023/24,33,MTK,8,44,33,12,8,13,43,62,meio
 2023/24,33,Zalaegerszeg,9,43,33,12,7,14,54,60,meio
 2023/24,33,Újpest,10,37,33,11,4,18,45,67,meio
-2023/24,33,Kisvárda,11,34,33,10,4,19,41,54,rebaixamento
+2023/24,33,Kisvárda,11,31,33,9,4,20,40,55,rebaixamento
 2023/24,33,Mezőkövesd,12,21,33,5,6,22,31,63,rebaixamento
 2024/25,1,Debrecen,1,3,1,1,0,0,5,4,titulo
 2024/25,1,Nyíregyháza,2,3,1,1,0,0,2,1,meio

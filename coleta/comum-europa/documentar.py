@@ -230,12 +230,16 @@ LIMITES: dict[str, list[str]] = {
     ],
     "hun-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga) e sem datas antes de 2000/01 (o ogol só "
-        "tem os jogos desde então; a RSSSF e a Wikipédia só têm a matriz). Fonte possível: magyarfutball.hu, jogo a jogo.",
+        "tem os jogos desde então; a RSSSF e a Wikipédia só têm a matriz), fora os 17 jogos do Gázszer em 1999/00 "
+        "(transfermarkt) e a final de 1970. Fonte possível: magyarfutball.hu ou transfermarkt (desde 1976), jogo a jogo.",
         "Em algumas temporadas antigas a matriz (a mesma na Wikipédia e na RSSSF) não fecha com as tabelas, que concordam "
-        "entre si, por um gol: fica a matriz nos jogos e os números publicados na classificação (observação na linha).",
-        "Fase nacional da era amadora (1908/09, 1922/23 a 1925/26) pela RSSSF, sem data e sem mando.",
-        "Rebaixados sem a marca da Wikipédia (Postás 1905, Phöbus 1938/39, Dorog e Soroksár 1946/47, Vörös Meteor 1973/74, "
-        "SZEOL 1976/77, Gázszer 1998/99): a confirmar se foi fusão ou retirada.",
+        "entre si, por um gol ou um jogo: fica a matriz nos jogos e os números publicados na classificação (observação na "
+        "linha). Os 8 placares que a Wikipédia húngara ou o transfermarkt resolvem estão corrigidos (HUN1-009); as outras "
+        "temporadas pedem a matriz da Wikipédia húngara.",
+        "Fase nacional da era amadora (1908/09, 1922/23 a 1925/26) pela RSSSF, sem data e sem mando, fora dos números da "
+        "liga (D-72): os clubes do interior jogam só essa fase e não estão na classificação.",
+        "Diferenças entre as fontes sem 3ª fonte, anotadas na edição: 1905, 1912/13, 1917/18, 1918/19 e 1922/23 (um jogo ou "
+        "um gol) e os gols do artilheiro em 1905, 1917/18 e 1933/34 (fica a RSSSF).",
         "Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os "
         "campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).",
     ],
@@ -375,13 +379,21 @@ REVISAO: dict[str, list[str]] = {
         "1952 (Dunaferr) em 1969, 1977/78 e de 1998/99 a 2002/03; o \"MOGÜRT\" de 1947/48 ligado à fábrica Ikarus na matriz "
         "(fica o FőTAXI da tabela); \"FC Nagykanizsa\" e \"Nagykanizsai Olajbányász\" num cadastro (o mesmo time em 1994/95). "
         "Clubes das regiões anexadas (1938-1944) com o país de hoje; o Kassai AC é o VSS Košice do tch-1.",
+        "Zugló (D-71): VII. Kerületi SC (1920/21-1921/22) e Zuglói AC em dois cadastros; o Zuglói MADISZ de 1945 e 1945/46 é "
+        "o Zuglói SE. O SZEOL é o Szegedi EAC. 1999/00 (D-70): os 17 jogos do Gázszer com ele; a classificação com a linha "
+        "oficial do Pécsi MFC; os jogos do Szeged LC, que desistiu, anulados (n/p).",
         "W.O. (\"+:-\" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na matriz só "
-        "quando os dois clubes passam a fechar com as duas tabelas (2 jogos).",
+        "quando os dois clubes passam a fechar com as duas tabelas. Clubes com os jogos trocados na matriz (1910/11, "
+        "1916/17, 2001/02) e mando invertido no ogol (8 jogos pela matriz; 2023/24 pelo transfermarkt e pela RSSSF): "
+        "corrigidos, com a observação no jogo.",
         "2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo par e o "
         "placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de rebaixamento, confrontos de "
-        "colocação de 1970).",
-        "Era amadora: a fase nacional entra inteira em 1924/25 e 1925/26 (o torneio com os campeões regionais), com os "
-        "clubes do interior no fim da classificação.",
+        "colocação de 1970). Classificação de 1945/46 e 2000/01: a tabela publicada da última fase (D-74); de 2001/02 a "
+        "2003/04, os grupos do título e de rebaixamento (este só com clubes da NB I) somando os pontos da fase regular.",
+        "Rebaixados: quem não está na seguinte, depois de buscar o motivo; fusão, extinção, desistência ou vaga vendida viram "
+        "\"não caiu\" com o motivo (14 casos, pelas notas do magyarfutball, da RSSSF e da Wikipédia). Punições que a "
+        "Wikipédia não tem: só com a RSSSF e o magyarfutball (1983/84, 1994/95, 1998/99, 1999/00; 1971/72 sem o desconto do "
+        "Ferencváros).",
     ],
     "cro-1": [
         "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; Varteks = "
