@@ -58,7 +58,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 | 2001 | 16 | 240 (240) | 490 | 0 | 1 / 0 | Hearts of Oak | pontos corridos |
 | 2002 | 16 | 240 (240) | 514 | 0 | 1 / 0 | Hearts of Oak | pontos corridos |
 | 2003 | 16 | 241 (241) | 474 | 0 | 1 / 0 | Asante Kotoko | pontos corridos |
-| 2004/05 | 16 | 117 (117) | 255 | 62 | 2 / 0 | Hearts of Oak | 2 grupos + jogos de classificação + desempate + mata-mata |
+| 2004/05 | 16 | 117 (117) | 255 | 65 | 2 / 0 | Hearts of Oak | 2 grupos + jogos de classificação + desempate + mata-mata |
 | 2005 | 16 | 240 (240) | 500 | 52 | 1 / 0 | Asante Kotoko | pontos corridos |
 | 2006/07 | 16 | 97 (97) | 185 | 0 | 0 / 0 | Hearts of Oak | jogos incompletos (só os resultados que a página traz) |
 | 2007/08 | 16 | 241 (241) | 556 | 35 | 1 / 0 | Asante Kotoko | pontos corridos |
@@ -259,7 +259,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 
 ### 2001
 
-- decidido fora de campo — Tano Bofoakwa King Faisal Babes (2001-04-22): awarded 3-0 to Bofoakwa as Faisal used
+- decidido fora de campo — Tano Bofoakwa King Faisal Babes (2001-04-22): awarded 3-0 to Bofoakwa as Faisal used ineligible player; originally 2-2
 - W.O./pontos para o visitante — Adansiman Real Tamale United (2001-07-05): by 2 so 0-2 or 1-3...]  [lt
 - W.O./pontos para o mandante — Ashanti Gold King Faisal Babes (2001-07-11): by 3 goals?]  [bt
 - W.O./pontos para o mandante — Asante Kotoko Adansiman (2001-07-11): by 1 goal]  [bt
@@ -308,8 +308,8 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 2004/05
 
 - dois grupos, jogo do título (Hearts of Oak 1-0 Asante Kotoko, abril de 2005), 3º lugar e desempate do rebaixamento
-- abandonado/suspenso, sem valer — Okwahu United Ashanti Gold (2004-09-19): abandoned at 1-0 in 18' due to rain
-- abandonado/suspenso, sem valer — King Faisal Babes Okwahu United (2004-10-03): abandoned at 1-0 at half-time due to rain
+- abandonado/suspenso, sem valer — Okwahu United Ashanti Gold (2005-09-19): abandoned at 1-0 in 18' due to rain
+- abandonado/suspenso, sem valer — King Faisal Babes Okwahu United (2005-10-03): abandoned at 1-0 at half-time due to rain
 
 ### 2005
 
@@ -342,7 +342,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 - ogol: 239 jogos casados (edição 16289 do ogol, 240 jogos)
 - jogo acrescentado à mão — Asante Kotoko 2-0 New Edubiase United: jogo que falta na página da RSSSF (vem do ogol; a tabela da RSSSF só fecha com ele)
 - placar diferente no ogol — Eleven Wise x Real Tamale United (2009-11-29): RSSSF 4-3, ogol 4-2; fica o da RSSSF
-- decidido fora de campo — Kessben Berekum Chelsea (2010-02-28): awarded 0-3; abandoned due
+- decidido fora de campo — Kessben Berekum Chelsea (2010-02-28): awarded 0-3; abandoned due to attack on referee
 
 ### 2010/11
 
@@ -441,7 +441,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 2023/24
 
 - ogol: 306 jogos casados (edição 188534 do ogol, 306 jogos)
-- abandonado/suspenso, sem valer — Medeama Aduana Stars (2024-03-20): abandoned at 0-0 at half-time
+- abandonado/suspenso, sem valer — Medeama Aduana Stars (2024-03-20): abandoned at 0-0 at half-time due to heavy rain
 - decidido fora de campo — Great Olympics Real Tamale United (2024-06-16): awarded 3-0, RTU forfeited
 
 ### 2024/25

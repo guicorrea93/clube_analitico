@@ -50,6 +50,14 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        item = re.sub(r"\]\s*[A-Za-z][^\[\]\d]*$", "", item).strip()   # "57] result stood": a nota depois do "]" (RC5-080)
+        if not item or re.fullmatch(r"later|\?+|date\s*\?|(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|fev|abr|mai|ago|set|out|dez)\.?\s*\d{1,2}\s*\??(\s+or\s+.*)?", item, re.I):
+            continue   # item que é só nota ("later", "date?", "Jun 30?", "Oct 4 or Nov ?"): sai, o resto vale
+        item = re.sub(r"(\d)\s*(?:o\.g\.?|owngoal|own goal)$", r"\1og", item, flags=re.I)   # "71o.g", "82owngoal"
+        item = re.sub(r"(\d)\s*epn$", r"\1pen", item)                    # "37epn"
+        item = re.sub(r"~\s*(?=\d)", "", item)                            # "~45"
+        item = re.sub(r"\s(\d+)\s*seconds?!?$", " 1", item, flags=re.I)  # "35 seconds!": 1º minuto
+        item = re.sub(r"}$", "", item).strip()                             # "35}"
         item = re.sub(r"^(\d{1,3})\s*\(\d\s*pen\)$", r"\1 pen", item)   # "Biscotte 24, 37, 41 (2 pen)": gol de pênalti
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
@@ -111,17 +119,26 @@ def _limpa_jogador(nome: str) -> tuple[str, int | None, int | None, bool] | None
     43 pen"), placar parcial ("Prince Antwi 2-1"), data de cabeçalho ("May 18] Emmanuel Clottey"), aspas de apelido.
     (nome, minuto, acréscimo, pênalti); None quando não é nome (nota, "later", "?", "NB", "red card", só números): o jogo
     fica sem autores em vez de ganhar um autor falso."""
-    nome = nome.replace("\xa0", " ").strip().strip('"“”').rstrip(" .]").strip()
+    nome = nome.replace("\xa0", " ").strip()
+    # aspa do apelido fica quando tem par ('Mohamed Abdel Rahman "Henkesh"', '"Patou" Kabangu Mulota'); a sem par nas
+    # pontas é sobra da página; nome todo entre aspas ('"Wael Gomaa"') perde as duas (RC5-079)
+    if nome.count('"') % 2 or (nome.count('"') == 2 and nome.startswith('"') and nome.endswith('"')):
+        nome = nome.strip('"')
+    if nome.count("“") != nome.count("”"):
+        nome = nome.strip("“”")
+    nome = nome.rstrip(" .]}").strip()
+    nome = re.sub(r"(?<=[A-Za-zÀ-ÿ.])(?=\d)", " ", nome)   # "Djabelkheir34", "Dob M.40"
     nome = re.sub(r"\s*\((?:\d(?:st|nd|rd|th) half|[^)]*\?)\)?", "", nome)   # "(2nd half)", "(Bobatu?)": nota do nome
+    nome = re.sub(r"\s*\?$", "", nome)   # "Bena ?": a dúvida da página (depois do "(Bobatu?)")
     pen = False
     if (mp := re.search(r"\s*\((\d) ?pen\)$|\s+\(?(pen|p)\)?\.?$", nome, re.I)):   # "41 (2 pen)", "Love pen"
         pen, nome = True, nome[:mp.start()].strip()
-    nome = re.sub(r"\(\s*(?=\d+\s*$)", " ", nome)   # "(81" sem o fecha-parêntese
+    nome = re.sub(r"\(\s*(?=\d+'?\s*$)", " ", nome)   # "(81", "(77'" sem o fecha-parêntese
     if "]" in nome:
+        # "May 18] Emmanuel Clottey": data de cabeçalho antes do nome (só com nome de mês: "Ouichaoui 63] result stood" não
+        # é data); "Ouichaoui 63] result stood": nota depois do autor, sai (RC5-080)
         antes, depois = nome.rsplit("]", 1)
-        if not re.fullmatch(r"\s*\[?[A-Za-z]{3,9}\.?\s*\d{1,2}\s*", antes):
-            return None
-        nome = depois.strip()
+        nome = depois.strip() if re.fullmatch(r"\s*\[?(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|fev|abr|mai|ago|set|out|dez)\.?\s*\d{1,2}\s*", antes, re.I) else antes.strip()
     if re.search(r"\b(later|NB|N\.B|red card|yellow|sent off|ineligible|invasion|abandon|awarded|missed)\b|[;?\[\]:]", nome,
                  re.I):
         return None
@@ -144,7 +161,7 @@ def _minuto(s: str) -> tuple[int | None, int | None]:
 def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], list[dict]] | None:
     if gm is None or gv is None or not texto or not eh_autores(texto):
         return None
-    t = texto.strip()
+    t = _corta_nota(texto)
     if re.search(r"\]\s*\[", t):
         casa, fora = re.split(r"\]\s*\[", t, maxsplit=1)
     elif ";" in t:
@@ -157,8 +174,37 @@ def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], lis
         casa, fora = "", t
     else:
         return None
-    a = _lado(casa.strip(" []")) if casa.strip(" []-") else []
-    b = _lado(fora.strip(" []")) if fora.strip(" []-") else []
-    if a is None or b is None or len(a) != gm or len(b) != gv:
+    # lado só com autor desconhecido ("? (1st half)"): fica sem autor, o outro lado vale (RC5-080)
+    sem_autor = lambda x: bool(re.fullmatch(r"\s*\?+\s*(?:\([^)]*\))?\s*", x))
+    a = [] if sem_autor(casa) else _lado(casa.strip(" []")) if casa.strip(" []-") else []
+    b = [] if sem_autor(fora) else _lado(fora.strip(" []")) if fora.strip(" []-") else []
+    if a is None or b is None or (len(a) != gm and not sem_autor(casa)) or (len(b) != gv and not sem_autor(fora)):
         return None
     return a, b
+
+def sem_nota(texto: str) -> str:
+    """Texto dos autores sem a nota que a página cola depois do "]" ("Djelloul Ouhala 25, Nabil Hemani 45, 57]  result
+    stood"): o gols_texto guardado quando os autores não fecham com o placar (RC5-080)."""
+    return _corta_nota(texto)
+
+
+def _corta_nota(texto: str) -> str:
+    """Texto dos autores sem a nota que a página cola: o que vem depois do último "]" (sem data antes: "57] result stood",
+    "38]   in 38' due to crowd trouble"), "due to ...", "result stood", "penalties: ...", o cartão vermelho ("; red card:
+    ...", "; Calvin Motloung (JC) red card 88", "red cards: ..."), "; NB: ...", "; KACM's stoppage", "date?",
+    "inferred results ..."; texto que é só nota ("date?", "later, inferred", "NB: ...") vira vazio. RC5-080."""
+    t = texto.strip()
+    i = t.rfind("]")
+    if i >= 0 and "[" not in t[i:]:
+        antes = re.split(r"[,;\[]", t[:i])[-1]
+        if not re.fullmatch(r"\s*(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|fev|abr|mai|ago|set|out|dez)\.?\s*\d{1,2}\s*", antes, re.I):
+            t = t[:i]
+    t = re.sub(r"[,;]?\s*\b(?:due to|result stood|revoked|abandoned|awarded)\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s+penalties\s*:.*$", "", t, flags=re.I)
+    t = re.sub(r"(?:;\s*|\s+)(?:red cards?\s*:.*|[^;,\d]*\(\w{1,4}\)\s*red cards?\b.*)$", "", t, flags=re.I)
+    t = re.sub(r";\s*(?:NB\b|N\.B\.|[^;]*\bstoppage\b).*$", "", t, flags=re.I)
+    t = re.sub(r"(?:^|\s+)(?:date\s*\?\s*(?:\([^)]*\))?|inferred results?\b.*|later)$", "", t, flags=re.I)
+    if re.match(r"\s*(?:NB\b|N\.B\.|red cards?\b)", t, re.I) or \
+            re.fullmatch(r"[\s;,?]*(?:(?:later|date|unknown|inferred)\b[\s;,?]*)+", t, re.I):
+        return ""   # só nota
+    return t.strip()

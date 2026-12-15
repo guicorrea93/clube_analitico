@@ -45,9 +45,9 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 | 1999/00 | 18 | 306 (306) | 822 | 0 | 0 / 1 | Mamelodi Sundowns | pontos corridos |
 | 2000/01 | 18 | 309 (309) | 725 | 0 | 1 / 0 | Orlando Pirates | pontos corridos |
 | 2001/02 | 18 | 306 (306) | 754 | 0 | 1 / 0 | Santos (África do Sul) | pontos corridos |
-| 2002/03 | 16 | 240 (240) | 581 | 460 | 1 / 0 | Orlando Pirates | pontos corridos |
-| 2003/04 | 16 | 240 (240) | 566 | 437 | 1 / 0 | Kaizer Chiefs | pontos corridos |
-| 2004/05 | 16 | 240 (240) | 574 | 483 | 1 / 0 | Kaizer Chiefs | pontos corridos |
+| 2002/03 | 16 | 240 (240) | 581 | 544 | 1 / 0 | Orlando Pirates | pontos corridos |
+| 2003/04 | 16 | 240 (240) | 566 | 534 | 1 / 0 | Kaizer Chiefs | pontos corridos |
+| 2004/05 | 16 | 240 (240) | 574 | 530 | 1 / 0 | Kaizer Chiefs | pontos corridos |
 | 2005/06 | 16 | 243 (243) | 549 | 547 | 1 / 0 | Mamelodi Sundowns | pontos corridos |
 | 2006/07 | 16 | 243 (243) | 524 | 510 | 1 / 0 | Mamelodi Sundowns | pontos corridos |
 | 2007/08 | 16 | 241 (241) | 532 | 528 | 1 / 0 | SuperSport United | pontos corridos |
@@ -208,7 +208,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 - abandonado/suspenso, sem valer — Free State Stars Mamelodi Sundowns (2001-02-18): abandoned
 - abandonado/suspenso, sem valer — Moroka Swallows Santos (África do Sul) (2001-02-18): abandoned at 0-1 due to thunderstorm
-- abandonado/suspenso, sem valer — Kaizer Chiefs Orlando Pirates (2001-04-11): abandoned at 1-1 in 33' following a stadium
+- abandonado/suspenso, sem valer — Kaizer Chiefs Orlando Pirates (2001-04-11): abandoned at 1-1 in 33' following a stadium disaster in which 43 people were killed
 
 ### 2001/02
 
@@ -255,8 +255,8 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 
 - ogol: 238 jogos casados (edição 4371 do ogol, 240 jogos)
 - corrigido — Platinum Stars x Moroka Swallows (2009-03-15): mando invertido na página (Wikipédia en e transfermarkt: Platinum Stars 2-1)
-- abandonado/suspenso, sem valer — Platinum Stars Santos (África do Sul) (2008-11-05): abandoned at 0-0 in 25' due
-- abandonado/suspenso, sem valer — Platinum Stars Golden Arrows (2009-01-31): abandoned in 13' due
+- abandonado/suspenso, sem valer — Platinum Stars Santos (África do Sul) (2008-11-05): abandoned at 0-0 in 25' due to light malfunction
+- abandonado/suspenso, sem valer — Platinum Stars Golden Arrows (2009-01-31): abandoned in 13' due to storm
 
 ### 2009/10
 
@@ -312,7 +312,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 - abandonado/suspenso, sem valer — AmaZulu Bloemfontein Celtic (2017-12-06): abandoned at 0-0 in 15' due
 - decidido fora de campo — Cape Town Spurs Platinum Stars (2018-01-12): awarded 0-3, originally 3-1; Ajax
 - decidido fora de campo — Polokwane City Cape Town Spurs (2018-02-04): awarded 3-0, originally 1-1; Ajax
-- decidido fora de campo — Cape Town Spurs SuperSport United (2018-02-28): awarded 0-3, originally 2-0; Ajax
+- decidido fora de campo — Cape Town Spurs SuperSport United (2018-02-28): awarded 0-3, originally 2-0; Ajax fielded ineligible player (Tendai Ndoro)
 
 ### 2018/19
 

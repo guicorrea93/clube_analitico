@@ -570,9 +570,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0078,2001,Primeira fase,B,7,2001-03-17,,Nazareth,Coastal Union,3,1,,,,,,,RSSSF,rsssf:tanz01:175,,inferred; home/away unknown
 2001-0079,2001,Primeira fase,B,7,2001-03-14,,Tukuyu Stars,Maji Maji,3,1,,,,,,,RSSSF,rsssf:tanz01:177,,"inferred, reported 2-1"
 2001-0080,2001,Primeira fase,B,7,2001-03-15,,Arusha FC,Milambo,2,0,,,awd,,,,RSSSF,rsssf:tanz01:179,,"decidido fora de campo; Milambo dns, awarded 2-0"
-2001-0081,2001,Primeira fase,B,7,2001-03-17,,KJ44 Karume Rangers,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:181,later,
+2001-0081,2001,Primeira fase,B,7,2001-03-17,,KJ44 Karume Rangers,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:181,,
 2001-0082,2001,Primeira fase,B,7,2001-03-17,,Mji Mpwapwa,Bandari,2,0,,,,,,,RSSSF,rsssf:tanz01:183,,inferred; home/away unknown
-2001-0083,2001,Primeira fase,A,8,2001-03-22,,Kahama United,Lipuli,2,0,,,,,,,RSSSF,rsssf:tanz01:188,date unknown,"inferred, reported 1-0"
+2001-0083,2001,Primeira fase,A,8,2001-03-22,,Kahama United,Lipuli,2,0,,,,,,,RSSSF,rsssf:tanz01:188,,"inferred, reported 1-0"
 2001-0084,2001,Primeira fase,A,8,2001-03-22,,Pamba,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz01:190,,inferred; home/away unknown
 2001-0085,2001,Primeira fase,A,8,2001-03-22,,Tanzania Prisons,Singida United,2,2,,,,,,,RSSSF,rsssf:tanz01:191,,inferred; home/away unknown
 2001-0086,2001,Primeira fase,B,8,2001-03-21,,Mji Mpwapwa,Simba,0,3,,,,,,,RSSSF,rsssf:tanz01:194,,
@@ -584,7 +584,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0092,2001,Primeira fase,A,9,2001-03-24,,Moro United,Kariakoo,2,0,,,,,,,RSSSF,rsssf:tanz01:205,,inferred
 2001-0093,2001,Primeira fase,A,9,2001-03-25,,Singida United,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:207,,jogo anulado (6-0); annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 2001-0094,2001,Primeira fase,A,9,2001-03-25,,Reli Morogoro,Tanzania Prisons,0,1,,,,,,,RSSSF,rsssf:tanz01:208,,
-2001-0095,2001,Primeira fase,A,9,2001-03-28,,Kahama United,KJ977 Meru Warriors,5,1,,,,,,,RSSSF,rsssf:tanz01:210,date unknown,
+2001-0095,2001,Primeira fase,A,9,2001-03-28,,Kahama United,KJ977 Meru Warriors,5,1,,,,,,,RSSSF,rsssf:tanz01:210,,
 2001-0096,2001,Primeira fase,A,9,2001-03-28,,CDA Dodoma,Pamba,3,2,,,,,,,RSSSF,rsssf:tanz01:212,,inferred; home/away unknown
 2001-0097,2001,Primeira fase,B,9,2001-03-24,,Mtibwa Sugar,Tukuyu Stars,0,0,,,,,,,RSSSF,rsssf:tanz01:215,,inferred
 2001-0098,2001,Primeira fase,B,9,2001-03-25,,Coastal Union,Bandari,0,1,,,,,,,RSSSF,rsssf:tanz01:217,,
@@ -643,7 +643,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0151,2001,Primeira fase,A,,2001-05-07,,Reli Morogoro,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:323,May ?,"decidido fora de campo; jogo anulado; Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados"
 2001-0152,2001,Primeira fase,B,,2001-05-07,,Arusha FC,KJ44 Karume Rangers,,,,,abd,,,,RSSSF,rsssf:tanz01:326,,abandonado ou suspenso; não vale na tabela
 2001-0153,2001,Primeira fase,B,,2001-05-09,,Bandari,Mtibwa Sugar,1,3,,,,,,,RSSSF,rsssf:tanz01:328,,
-2001-0154,2001,Primeira fase,B,,2001-05-10,,KJ44 Karume Rangers,Coastal Union,0,0,,,,,,,RSSSF,rsssf:tanz01:330,inferred,
+2001-0154,2001,Primeira fase,B,,2001-05-10,,KJ44 Karume Rangers,Coastal Union,0,0,,,,,,,RSSSF,rsssf:tanz01:330,,
 2001-0155,2001,Primeira fase,A,,2001-05-10,,Reli Morogoro,Pamba,0,0,,,,,,,RSSSF,rsssf:tanz01:334,,
 2001-0156,2001,Primeira fase,A,,2001-05-10,,Moro United,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz01:335,,or vs CDA
 2001-0157,2001,Primeira fase,A,,2001-05-10,,Singida United,CDA Dodoma,2,1,,,,,,,RSSSF,rsssf:tanz01:336,,or vs KJ82 Rangers
@@ -709,7 +709,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0217,2001,Primeira fase,B,,2001-07-22,,Toto Africans,Coastal Union,0,1,,,,,,,RSSSF,rsssf:tanz01:480,,
 2001-0218,2001,Fase final,,1,2001-08-04,,Tanzania Prisons,Simba,0,0,,,,,,,RSSSF,rsssf:tanz01:567,,
 2001-0219,2001,Fase final,,1,2001-08-04,,Moro United,Coastal Union,1,0,,,,,,,RSSSF,rsssf:tanz01:568,,
-2001-0220,2001,Fase final,,1,2001-08-04,,Young Africans,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz01:569,date unknown,
+2001-0220,2001,Fase final,,1,2001-08-04,,Young Africans,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz01:569,,
 2001-0221,2001,Fase final,,1,2001-08-04,,KJ977 Meru Warriors,Bandari,0,0,,,,,,,RSSSF,rsssf:tanz01:571,,
 2001-0222,2001,Fase final,,2,2001-08-08,,Simba,Mtibwa Sugar,2,0,,,,,,,RSSSF,rsssf:tanz01:574,,
 2001-0223,2001,Fase final,,2,2001-08-08,,Tanzania Prisons,Moro United,1,1,,,,,,,RSSSF,rsssf:tanz01:575,,
@@ -847,7 +847,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0082,2002,Primeira fase,D,8,2002-06-11,,Moro United,Msimbazi Rovers,3,1,,,,,,,RSSSF,rsssf:tanz02:228,,
 2002-0083,2002,Primeira fase,D,8,2002-06-12,,Pallsons,JKT Tanzania,2,3,,,,,,,RSSSF,rsssf:tanz02:230,,
 2002-0084,2002,Primeira fase,A,9,,,CDA Dodoma,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz02:235,,
-2002-0085,2002,Primeira fase,A,9,2002-06-15,,Bandari,Polisi Morogoro,,,,,awd,,,,RSSSF,rsssf:tanz02:237,,abd in 88' due to referee attack by
+2002-0085,2002,Primeira fase,A,9,2002-06-15,,Bandari,Polisi Morogoro,2,0,,,awd,,,,RSSSF,rsssf:tanz02:237,,"decidido fora de campo; abd in 88' due to referee attack by Police players, awarded 2-0 to Bandari?"
 2002-0086,2002,Primeira fase,A,9,2002-06-16,,KJ977 Meru Warriors,Simba,1,2,,,,,,,RSSSF,rsssf:tanz02:239,,
 2002-0087,2002,Primeira fase,C,9,2002-06-13,,Vijana,Singida United,3,1,,,,,,,RSSSF,rsssf:tanz02:246,,
 2002-0088,2002,Primeira fase,C,9,2002-06-13,,Mtibwa Sugar,Kahama United,1,0,,,,,,,RSSSF,rsssf:tanz02:248,,
@@ -883,7 +883,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0118,2002,Fase final,,6,2002-08-17,,Moro United,Tanzania Prisons,0,1,,,,,,,RSSSF,rsssf:tanz02:391,,
 2002-0119,2002,Fase final,,6,2002-08-21,,Young Africans,Mtibwa Sugar,2,0,,,,,,,RSSSF,rsssf:tanz02:393,,
 2002-0120,2002,Fase final,,6,2002-08-31,,Kahama United,Simba,2,2,,,,,,,RSSSF,rsssf:tanz02:395,,
-2002-0121,2002,Fase final,,7,2002-08-21,,Tanzania Prisons,Reli Morogoro,0,1,,,,,,,RSSSF,rsssf:tanz02:399,date?,
+2002-0121,2002,Fase final,,7,2002-08-21,,Tanzania Prisons,Reli Morogoro,0,1,,,,,,,RSSSF,rsssf:tanz02:399,,
 2002-0122,2002,Fase final,,7,2002-08-21,,Mtibwa Sugar,Kahama United,2,1,,,,,,,RSSSF,rsssf:tanz02:401,,
 2002-0123,2002,Fase final,,7,2002-08-31,,Tukuyu Stars,Young Africans,1,1,,,,,,,RSSSF,rsssf:tanz02:405,,
 2002-0124,2002,Fase final,,8,2002-09-07,,Tukuyu Stars,Simba,0,1,,,,,,,RSSSF,rsssf:tanz02:409,,
@@ -929,7 +929,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0016,2003,Primeira fase,D,3,2003-06-02,,Kahama United,Mmbanga,2,0,,,,,,,RSSSF,rsssf:tanz03:101,,
 2003-0017,2003,Primeira fase,A,4,2003-06-06,,Young Africans,Tukuyu Stars,5,0,,,,,,,RSSSF,rsssf:tanz03:105,,
 2003-0018,2003,Primeira fase,B,4,2003-06-06,,Maji Maji,Polisi Morogoro,1,0,,,,,,,RSSSF,rsssf:tanz03:107,,
-2003-0019,2003,Primeira fase,D,4,2003-06-06,,Tanzania Prisons,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz03:108,date?,
+2003-0019,2003,Primeira fase,D,4,2003-06-06,,Tanzania Prisons,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz03:108,,
 2003-0020,2003,Primeira fase,D,4,2003-06-06,,Kahama United,Reli Morogoro,2,0,,,,,,,RSSSF,rsssf:tanz03:110,,
 2003-0021,2003,Primeira fase,B,4,2003-06-11,,Arusha FC,Mji Mpwapwa,2,0,,,,,,,RSSSF,rsssf:tanz03:113,,
 2003-0022,2003,Primeira fase,B,4,2003-06-12,,Simba,Coastal Union,1,1,,,,,,,RSSSF,rsssf:tanz03:115,,
@@ -967,7 +967,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0054,2003,Primeira fase,D,,2003-07-12,,JKT Tanzania,Reli Morogoro,,,,,n/p,,,,RSSSF,rsssf:tanz03:185,,Reli disbanded
 2003-0055,2003,Primeira fase,B,,2003-07-13,,Arusha FC,Polisi Morogoro,1,1,,,,,,,RSSSF,rsssf:tanz03:187,,
 2003-0056,2003,Primeira fase,B,,2003-07-13,,Coastal Union,Maji Maji,2,0,,,,,,,RSSSF,rsssf:tanz03:188,,
-2003-0057,2003,Primeira fase,A,,2003-07-13,,Young Africans,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz03:189,,Pallsons dns as match moved from Arusha to
+2003-0057,2003,Primeira fase,A,,2003-07-13,,Young Africans,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz03:189,,"Pallsons dns as match moved from Arusha to Dodoma at short notice, replay Aug 2"
 2003-0058,2003,Primeira fase,D,,2003-07-14,,Kahama United,Moro United,2,0,,,awd,,,,RSSSF,rsssf:tanz03:191,,"decidido fora de campo; awarded 2-0, Moro withdrew at 1-1 in 81'"
 2003-0059,2003,Primeira fase,A,,2003-07-15,,Vijana,Pallsons,0,1,,,,,,,RSSSF,rsssf:tanz03:193,,
 2003-0060,2003,Primeira fase,B,,2003-07-16,,Simba,Maji Maji,3,1,,,,,,,RSSSF,rsssf:tanz03:195,,
@@ -1000,7 +1000,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0087,2003,Fase final,,4,2003-09-10,,Simba,Pallsons,2,2,,,,,,,RSSSF,rsssf:tanz03:326,,
 2003-0088,2003,Fase final,,4,2003-09-27,,Twiga Sports,Arusha FC,0,1,,,,,,,RSSSF,rsssf:tanz03:328,,
 2003-0089,2003,Fase final,,5,2003-09-13,,Mtibwa Sugar,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz03:332,,
-2003-0090,2003,Fase final,,5,2003-09-13,,Twiga Sports,Pallsons,1,0,,,,,,,RSSSF,rsssf:tanz03:333,date?,
+2003-0090,2003,Fase final,,5,2003-09-13,,Twiga Sports,Pallsons,1,0,,,,,,,RSSSF,rsssf:tanz03:333,,
 2003-0091,2003,Fase final,,5,2003-09-13,,Arusha FC,Kahama United,3,1,,,,,,,RSSSF,rsssf:tanz03:335,,inferred
 2003-0092,2003,Fase final,,5,2003-10-12,,Simba,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz03:337,,
 2003-0093,2003,Fase final,,6,2003-09-17,,Young Africans,Twiga Sports,1,0,,,,,,,RSSSF,rsssf:tanz03:341,,
@@ -1085,7 +1085,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0045,2004,Fase única,B,5,2004-05-01,,Mtibwa Sugar,JKT Tanzania,1,1,,,,,,,RSSSF,rsssf:tanz04:163,,
 2004-0046,2004,Fase única,A,5,2004-05-01,,Vijana,Maji Maji,2,0,,,,,,,RSSSF,rsssf:tanz04:165,,
 2004-0047,2004,Fase única,A,5,2004-05-02,,Tanzania Prisons,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:167,,
-2004-0048,2004,Fase única,A,5,2004-05-05,,Arusha FC,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:170,date unknown; inferred,jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+2004-0048,2004,Fase única,A,5,2004-05-05,,Arusha FC,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:170,,jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0049,2004,Fase única,A,5,2004-05-05,,Bandari,Transit Camp,0,2,,,,,,,RSSSF,rsssf:tanz04:172,,
 2004-0050,2004,Fase única,B,5,2004-05-22,,Tukuyu Stars,Simba,0,1,,,,,,,RSSSF,rsssf:tanz04:174,,
 2004-0051,2004,Fase única,B,6,2004-05-05,,Tukuyu Stars,Twiga Sports,0,0,,,,,,,RSSSF,rsssf:tanz04:179,,
@@ -1102,7 +1102,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0062,2004,Fase única,B,7,2004-05-08,,Mji Mpwapwa,Twiga Sports,2,0,,,,,,,RSSSF,rsssf:tanz04:204,,2-1?
 2004-0063,2004,Fase única,B,7,2004-05-08,,JKT Tanzania,Moro United,1,2,,,,,,,RSSSF,rsssf:tanz04:205,,inferred
 2004-0064,2004,Fase única,B,7,2004-05-09,,Tukuyu Stars,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:207,"Kevin Mponzi, Ezekiel Saambili, Emmanuel Mwakamwaga; Akida Mrisho",jogo anulado (3-1); annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
-2004-0065,2004,Fase única,A,7,2004-05-12,,Polisi Dodoma,Arusha FC,2,0,,,,,,,RSSSF,rsssf:tanz04:211,date unknown; inferred,1-0?
+2004-0065,2004,Fase única,A,7,2004-05-12,,Polisi Dodoma,Arusha FC,2,0,,,,,,,RSSSF,rsssf:tanz04:211,,1-0?
 2004-0066,2004,Fase única,A,7,2004-05-12,,Bandari,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:213,,jogo anulado (2-0); 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0067,2004,Fase única,A,7,2004-05-12,,Vijana,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz04:214,,
 2004-0068,2004,Fase única,A,7,2004-05-12,,KJ44 Karume Rangers,Transit Camp,1,0,,,,,,,RSSSF,rsssf:tanz04:215,,
@@ -1137,7 +1137,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0097,2004,Fase única,B,10,2004-06-05,,Moro United,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz04:282,,
 2004-0098,2004,Fase única,B,10,2004-06-05,,Pallsons,Kahama United,,,,,n/p,,,,RSSSF,rsssf:tanz04:284,,jogo anulado; in Shinyanga; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0099,2004,Fase única,B,10,2004-06-12,,Mtibwa Sugar,Simba,0,1,,,,,,,RSSSF,rsssf:tanz04:287,,
-2004-0100,2004,Fase única,A,11,2004-05-30,,Maji Maji,Vijana,1,0,,,,,,,RSSSF,rsssf:tanz04:291,Stephen Mapunda 75]              protest Vijana players; result stood?!,abandoned in 80' at 1-0 due to
+2004-0100,2004,Fase única,A,11,2004-05-30,,Maji Maji,Vijana,1,0,,,,,,,RSSSF,rsssf:tanz04:291,,abandoned in 80' at 1-0 due to
 2004-0101,2004,Fase única,A,11,2004-05-31,,Reli Kigoma,KJ44 Karume Rangers,,,,,n/p,,,,RSSSF,rsssf:tanz04:294,Hamad Kalombo 40,jogo anulado (1-0); annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0102,2004,Fase única,A,11,2004-05-31,,Young Africans,Arusha FC,0,1,,,,,,,RSSSF,rsssf:tanz04:296,,in Mwanza
 2004-0103,2004,Fase única,A,11,2004-06-02,,Polisi Dodoma,Tanzania Prisons,1,0,,,,,,,RSSSF,rsssf:tanz04:299,,
@@ -1146,7 +1146,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0106,2004,Fase única,B,11,2004-06-13,,Moro United,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:304,,jogo anulado; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0107,2004,Fase única,B,11,2004-06-16,,Mji Mpwapwa,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:306,,jogo anulado; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0108,2004,Fase única,B,11,2004-06-16,,Tukuyu Stars,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz04:307,,
-2004-0109,2004,Fase única,B,11,2004-07-18,,Twiga Sports,Simba,1,2,,,,,,,RSSSF,rsssf:tanz04:309,"?; Mashaka Ayub 15, Boniface Pawasa 88pen",in Tanga
+2004-0109,2004,Fase única,B,11,2004-07-18,,Twiga Sports,Simba,1,2,,,,,,,RSSSF,rsssf:tanz04:309,,in Tanga
 2004-0110,2004,Fase única,A,12,2004-06-05,,Transit Camp,KJ44 Karume Rangers,1,0,,,,,,,RSSSF,rsssf:tanz04:314,,in Kigoma
 2004-0111,2004,Fase única,A,12,2004-06-05,,Young Africans,Maji Maji,1,1,,,,,,,RSSSF,rsssf:tanz04:316,,in Mwanza
 2004-0112,2004,Fase única,A,12,2004-06-05,,Tanzania Prisons,Vijana,3,0,,,,,,,RSSSF,rsssf:tanz04:317,,
@@ -1183,7 +1183,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0143,2004,Fase única,A,,2004-07-21,,Bandari,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:385,,inferred
 2004-0144,2004,Fase única,A,,2004-07-03,,Vijana,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:388,,jogo anulado; Reli dns; in Tanga; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0145,2004,Fase única,B,,2004-07-04,,JKT Tanzania,Mtibwa Sugar,1,0,,,,,,,RSSSF,rsssf:tanz04:390,,
-2004-0146,2004,Fase única,A,,2004-07-03,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,dates?,
+2004-0146,2004,Fase única,A,,2004-07-03,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,,
 2004-0147,2004,Fase única,A,,2004-07-03,,Transit Camp,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:395,,inferred; Jul 26?
 2004-0148,2004,Fase única,A,,2004-07-03,,Vijana,Transit Camp,0,0,,,,,,,RSSSF,rsssf:tanz04:396,,inferred
 2004-0149,2004,Fase única,B,,2004-07-03,,Kahama United,Mji Mpwapwa,1,0,,,,,,,RSSSF,rsssf:tanz04:397,,inferred
@@ -1194,7 +1194,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0154,2004,Fase única,B,,2004-07-11,,Kahama United,Simba,1,0,,,,,,,RSSSF,rsssf:tanz04:411,,
 2004-0155,2004,Fase única,B,,2004-07-14,,Tukuyu Stars,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz04:415,,
 2004-0156,2004,Fase única,B,,2004-07-14,,Simba,Mji Mpwapwa,2,0,,,,,,,RSSSF,rsssf:tanz04:416,,in Dar es Salaam
-2004-0157,2004,Fase única,B,,2004-07-15,,Mtibwa Sugar,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz04:418,date? (Jul 17?),inferred
+2004-0157,2004,Fase única,B,,2004-07-15,,Mtibwa Sugar,Kahama United,1,1,,,,,,,RSSSF,rsssf:tanz04:418,,inferred
 2004-0158,2004,Fase única,A,,2004-07-15,,Arusha FC,Bandari,3,0,,,,,,,RSSSF,rsssf:tanz04:421,,inferred
 2004-0159,2004,Fase única,A,,2004-07-17,,KJ44 Karume Rangers,Tanzania Prisons,1,0,,,,,,,RSSSF,rsssf:tanz04:423,,inferred
 2004-0160,2004,Fase única,A,,2004-07-18,,Polisi Dodoma,Young Africans,2,1,,,,,,,RSSSF,rsssf:tanz04:425,,
@@ -1320,7 +1320,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0115,2005,Fase única,,16,2005-07-16,,Mtibwa Sugar,Bandari,4,0,,,,,,,RSSSF,rsssf:tanz05:292,,
 2005-0116,2005,Fase única,,,2005-07-20,,Mtibwa Sugar,Maji Maji,1,0,,,,,,,RSSSF,rsssf:tanz05:295,,
 2005-0117,2005,Fase única,,,2005-07-20,,Tanzania Prisons,Bandari,2,1,,,,,,,RSSSF,rsssf:tanz05:297,,
-2005-0118,2005,Fase única,,,2005-07-20,,JKT Tanzania,Twiga Sports,2,0,,,,,,,RSSSF,rsssf:tanz05:299,"Gerald Mwanjela 22, John Mrindoko 76 date?",
+2005-0118,2005,Fase única,,,2005-07-20,,JKT Tanzania,Twiga Sports,2,0,,,,,,,RSSSF,rsssf:tanz05:299,,
 2005-0119,2005,Fase única,,,2005-07-20,,Kagera Sugar,Kahama United,,,,,wo,,,,RSSSF,rsssf:tanz05:303,,W.O.: vitória do Kagera Sugar (a tabela conta a vitória sem gols); ?]  [bt
 2005-0120,2005,Fase única,,,2005-07-23,,Simba,Twiga Sports,1,2,,,,,,,RSSSF,rsssf:tanz05:306,"?; ?, Japhet Mamboleo 90+",
 2005-0121,2005,Fase única,,,2005-07-23,,Young Africans,Polisi Dodoma,1,1,,,,,,,RSSSF,rsssf:tanz05:308,,
@@ -1388,7 +1388,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0183,2005,Fase única,,,2005-10-15,,Tanzania Prisons,Arusha FC,1,1,,,,,,,RSSSF,rsssf:tanz05:513,,played later?
 2005-0184,2005,Fase única,,,2005-10-15,,Maji Maji,Kagera Sugar,2,1,,,,,,,RSSSF,rsssf:tanz05:514,,1-2?
 2005-0185,2005,Fase única,,,2005-10-19,,Bandari,Simba,1,2,,,,,,,RSSSF,rsssf:tanz05:517,,
-2005-0186,2005,Fase única,,,2005-10-19,,Young Africans,Ashanti United,3,1,,,,,,,RSSSF,rsssf:tanz05:519,"Gulla Joshua 2, 28, Deo Lucas 7; Adam Popa 66 inferred results Oct 20-22",
+2005-0186,2005,Fase única,,,2005-10-19,,Young Africans,Ashanti United,3,1,,,,,,,RSSSF,rsssf:tanz05:519,,
 2005-0187,2005,Fase única,,,2005-10-19,,Tanzania Prisons,Ashanti United,1,1,,,,,,,RSSSF,rsssf:tanz05:523,,
 2005-0188,2005,Fase única,,,2005-10-19,,Twiga Sports,Mtibwa Sugar,2,2,,,,,,,RSSSF,rsssf:tanz05:524,,
 2005-0189,2005,Fase única,,,2005-10-19,,Transit Camp,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz05:525,,
@@ -1404,7 +1404,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0004,2006,Fase única,,1,2006-02-25,,Arusha FC,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz06:41,,
 2006-0005,2006,Fase única,,1,2006-02-25,,Kahama United,Polisi Dodoma,,,,,wo,,,,RSSSF,rsssf:tanz06:42,,vitória do Kahama United sem placar conhecido (a página diz só quem venceu)
 2006-0006,2006,Fase única,,1,2006-02-26,,Young Africans,Mtibwa Sugar,3,0,,,,,,,RSSSF,rsssf:tanz06:44,,
-2006-0007,2006,Fase única,,,2006-03-01,,Kagera Sugar,Polisi Dodoma,,,,,wo,,,,RSSSF,rsssf:tanz06:48,date ?,vitória do Kagera Sugar sem placar conhecido (a página diz só quem venceu)
+2006-0007,2006,Fase única,,,2006-03-01,,Kagera Sugar,Polisi Dodoma,,,,,wo,,,,RSSSF,rsssf:tanz06:48,,vitória do Kagera Sugar sem placar conhecido (a página diz só quem venceu)
 2006-0008,2006,Fase única,,,2006-03-01,,JKT Tanzania,Transit Camp,3,2,,,,,,,RSSSF,rsssf:tanz06:51,,
 2006-0009,2006,Fase única,,,2006-03-04,,Bandari,Simba,0,3,,,,,,,RSSSF,rsssf:tanz06:54,,
 2006-0010,2006,Fase única,,,2006-03-04,,Arusha FC,Polisi Morogoro,0,1,,,,,,,RSSSF,rsssf:tanz06:55,,
@@ -1423,7 +1423,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0023,2006,Fase única,,,2006-03-18,,JKT Tanzania,Bandari,1,2,,,,,,,RSSSF,rsssf:tanz06:82,,
 2006-0024,2006,Fase única,,,2006-03-18,,Arusha FC,Twiga Sports,1,0,,,,,,,RSSSF,rsssf:tanz06:83,,also reported 2-0
 2006-0025,2006,Fase única,,,2006-03-20,,Young Africans,Ashanti United,2,1,,,,,,,RSSSF,rsssf:tanz06:85,,
-2006-0026,2006,Fase única,,,2006-03-20,,Kagera Sugar,JKT Tanzania,3,1,,,,,,,RSSSF,rsssf:tanz06:86,date?,
+2006-0026,2006,Fase única,,,2006-03-20,,Kagera Sugar,JKT Tanzania,3,1,,,,,,,RSSSF,rsssf:tanz06:86,,
 2006-0027,2006,Fase única,,,2006-03-20,,Simba,Kahama United,4,1,,,,,,,RSSSF,rsssf:tanz06:88,,
 2006-0028,2006,Fase única,,,2006-03-22,,Arusha FC,Kahama United,1,2,,,,,,,RSSSF,rsssf:tanz06:91,,
 2006-0029,2006,Fase única,,,2006-03-22,,Twiga Sports,Mtibwa Sugar,0,3,,,,,,,RSSSF,rsssf:tanz06:93,,
@@ -1461,7 +1461,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0061,2006,Fase única,,,2006-04-29,,Kagera Sugar,Transit Camp,2,0,,,,,,,RSSSF,rsssf:tanz06:152,,inferred
 2006-0062,2006,Fase única,,,2006-04-30,,JKT Tanzania,Simba,0,2,,,,,,,RSSSF,rsssf:tanz06:154,,
 2006-0063,2006,Fase única,,,2006-04-30,,Moro United,Bandari,3,2,,,,,,,RSSSF,rsssf:tanz06:155,,
-2006-0064,2006,Fase única,,,2006-05-01,,Polisi Morogoro,Ashanti United,3,1,,,,,,,RSSSF,rsssf:tanz06:157,date?,
+2006-0064,2006,Fase única,,,2006-05-01,,Polisi Morogoro,Ashanti United,3,1,,,,,,,RSSSF,rsssf:tanz06:157,,
 2006-0065,2006,Fase única,,,2006-05-01,,Twiga Sports,Simba,0,1,,,,,,,RSSSF,rsssf:tanz06:160,,
 2006-0066,2006,Fase única,,,2006-06-03,,Young Africans,Bandari,4,1,,,,,,,RSSSF,rsssf:tanz06:165,,
 2006-0067,2006,Fase única,,,2006-06-03,,Polisi Morogoro,Twiga Sports,4,1,,,,,,,RSSSF,rsssf:tanz06:166,,
@@ -1603,7 +1603,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0042,2007,Primeira fase,C,9,2007-05-02,,JKT Tanzania,Pan African,,,,,wo,,,,RSSSF,rsssf:tanz07:204,,vitória do JKT Tanzania sem placar conhecido (a página diz só quem venceu)
 2007-0043,2007,Primeira fase,C,10,2007-05-03,,Ruvu Shooting,Mtibwa Sugar,0,3,,,,,,,RSSSF,rsssf:tanz07:209,,
 2007-0044,2007,Primeira fase,C,10,2007-05-04,,Kagera Sugar,Pan African,0,2,,,,,,,RSSSF,rsssf:tanz07:211,,
-2007-0045,2007,Fase final,,10,2007-06-23,,Mtibwa Sugar,Young Africans,2,3,,,,,,,RSSSF,rsssf:tanz07:236,"Abdallah Juma 37, Salum Sued 90+; Thomas Morris 23, 27pen, Mrisho Ngasa ~90",
+2007-0045,2007,Fase final,,10,2007-06-23,,Mtibwa Sugar,Young Africans,2,3,,,,,,,RSSSF,rsssf:tanz07:236,,
 2007-0046,2007,Fase final,,,2007-06-25,,JKT Tanzania,Mtibwa Sugar,3,1,,,,,,,RSSSF,rsssf:tanz07:240,,
 2007-0047,2007,Fase final,,,2007-06-27,,Young Africans,JKT Tanzania,0,0,,,,,,,RSSSF,rsssf:tanz07:242,,
 2007-0048,2007,Fase final,,,2007-06-30,,Young Africans,Mtibwa Sugar,2,1,,,,,,,RSSSF,rsssf:tanz07:244,,
@@ -1615,7 +1615,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0054,2007,Fase final,,,2007-06-30,,Simba,Ashanti United,2,0,,,,,,,RSSSF,rsssf:tanz07:272,,
 2007-0055,2007,Fase final,,,2007-07-02,,Ashanti United,Polisi Morogoro,0,2,,,,,,,RSSSF,rsssf:tanz07:275,,
 2007-0056,2007,Fase final,,,2007-07-04,,Polisi Morogoro,Simba,0,3,,,,,,,RSSSF,rsssf:tanz07:278,,
-2007-0057,2007,Final,,10,2007-07-08,,Young Africans,Simba,1,1,3,4,,,,,RSSSF,rsssf:tanz07:289,Said Maulid 56; Moses Odhiambo 2pen penalties:,"aet, 3-4 pen"
+2007-0057,2007,Final,,10,2007-07-08,,Young Africans,Simba,1,1,3,4,,,,,RSSSF,rsssf:tanz07:289,,"aet, 3-4 pen"
 2007-08-0001,2007/08,Fase única,,1,2007-09-22,,Young Africans,Ashanti United,0,1,,,,,,,RSSSF,rsssf:tanz08:62 ogol:2584103,,
 2007-08-0002,2007/08,Fase única,,1,2007-09-22,,Kagera Sugar,Toto Africans,0,0,,,,,,,RSSSF,rsssf:tanz08:64 ogol:2584104,,
 2007-08-0003,2007/08,Fase única,,1,2007-09-22,,Tanzania Prisons,Pan African,4,2,,,,,,,RSSSF,rsssf:tanz08:65 ogol:2584105,,
@@ -1788,10 +1788,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0170,2007/08,Fase única,,25,2008-04-11,,Kagera Sugar,Polisi Morogoro,2,1,,,,,,,RSSSF,rsssf:tanz08:484 ogol:2584272,,
 2007-08-0171,2007/08,Fase única,,25,2008-04-20,,Young Africans,Tanzania Prisons,2,2,,,,,,,RSSSF,rsssf:tanz08:486 ogol:2584273,,
 2007-08-0172,2007/08,Fase única,,25,2008-04-20,,Mtibwa Sugar,Polisi Dodoma,1,3,,,,,,,RSSSF,rsssf:tanz08:488 ogol:2584274,,
-2007-08-0173,2007/08,Fase única,,25,2008-04-20,,Toto Africans,Ashanti United,1,3,,,,,,,RSSSF,rsssf:tanz08:489 ogol:2584275,"?;  Hadji Dudu 7, 36, Adam Kingwande 39",
+2007-08-0173,2007/08,Fase única,,25,2008-04-20,,Toto Africans,Ashanti United,1,3,,,,,,,RSSSF,rsssf:tanz08:489 ogol:2584275,,
 2007-08-0174,2007/08,Fase única,,25,2008-04-22,,Pan African,JKT Tanzania,2,3,,,,,,,RSSSF,rsssf:tanz08:492 ogol:2584276,,inferred; also reported 0-3
 2007-08-0175,2007/08,Fase única,,25,2008-04-24,,Manyema Rangers,Coastal Union,3,6,,,,,,,RSSSF,rsssf:tanz08:494 ogol:2584277,,
-2007-08-0176,2007/08,Fase única,,26,2008-04-09,,Manyema Rangers,Young Africans,,,,,abd,,,,RSSSF,rsssf:tanz08:498,"Bakari Mahadhi 56; Mourice Sunguti 24,     due to waterlogged pitch",abandonado ou suspenso; não vale na tabela; abandoned at 1-3 in 67'
+2007-08-0176,2007/08,Fase única,,26,2008-04-09,,Manyema Rangers,Young Africans,,,,,abd,,,,RSSSF,rsssf:tanz08:498,Bakari Mahadhi 56; Mourice Sunguti 24,abandonado ou suspenso; não vale na tabela; abandoned at 1-3 in 67'
 2007-08-0177,2007/08,Fase única,,26,2008-04-10,,Manyema Rangers,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz08:502 ogol:2584278,,jogo repetido (o primeiro foi suspenso)
 2007-08-0178,2007/08,Fase única,,26,2008-04-23,,Simba,Polisi Dodoma,2,2,,,,,,,RSSSF,rsssf:tanz08:505 ogol:2584279,,
 2007-08-0179,2007/08,Fase única,,26,2008-04-27,,Mtibwa Sugar,JKT Tanzania,1,0,,,,,,,RSSSF,rsssf:tanz08:509 ogol:2584280,,
@@ -1846,7 +1846,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0045,2008/09,Fase única,,8,2008-10-12,,Moro United,Mtibwa Sugar,2,3,,,,,,,RSSSF,rsssf:tanz09:148 ogol:2584015,,
 2008-09-0046,2008/09,Fase única,,8,2008-10-12,,Toto Africans,Villa Squad,3,2,,,,,,,RSSSF,rsssf:tanz09:151 ogol:2584016,,
 2008-09-0047,2008/09,Fase única,,8,2008-10-14,,Simba,Kagera Sugar,1,0,,,,,,,RSSSF,rsssf:tanz09:153 ogol:2584017,,
-2008-09-0048,2008/09,Fase única,,8,2008-10-15,,Azam,Young Africans,1,3,,,,,,,RSSSF,rsssf:tanz09:156 ogol:2584018,"?; Boniface Ambani 11, 15, Castory Mumbala 88",
+2008-09-0048,2008/09,Fase única,,8,2008-10-15,,Azam,Young Africans,1,3,,,,,,,RSSSF,rsssf:tanz09:156 ogol:2584018,,
 2008-09-0049,2008/09,Fase única,,9,2008-10-17,,Moro United,Villa Squad,4,0,,,,,,,RSSSF,rsssf:tanz09:161 ogol:2584019,,
 2008-09-0050,2008/09,Fase única,,9,2008-10-18,,Azam,Kagera Sugar,1,2,,,,,,,RSSSF,rsssf:tanz09:163 ogol:2584020,,
 2008-09-0051,2008/09,Fase única,,9,2008-10-18,,Tanzania Prisons,Polisi Morogoro,1,1,,,,,,,RSSSF,rsssf:tanz09:164 ogol:2584021,,
@@ -1868,7 +1868,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0067,2008/09,Fase única,,12,2009-01-10,,Polisi Dodoma,Mtibwa Sugar,1,1,,,,,,,RSSSF,rsssf:tanz09:199 ogol:2584037,,
 2008-09-0068,2008/09,Fase única,,12,2009-01-10,,Polisi Morogoro,Kagera Sugar,3,0,,,,,,,RSSSF,rsssf:tanz09:200 ogol:2584038,,
 2008-09-0069,2008/09,Fase única,,12,2009-01-11,,JKT Tanzania,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz09:202 ogol:2584039,,
-2008-09-0070,2008/09,Fase única,,12,2009-01-12,,Moro United,Azam,2,2,,,,,,,RSSSF,rsssf:tanz09:205 ogol:2584040,"Kudra Omar 48, Faustine Lukoo 87; Jamal Mnyate 36, Ibrahim Mwaipopo ~40",
+2008-09-0070,2008/09,Fase única,,12,2009-01-12,,Moro United,Azam,2,2,,,,,,,RSSSF,rsssf:tanz09:205 ogol:2584040,,
 2008-09-0071,2008/09,Fase única,,12,2009-01-21,,Villa Squad,Simba,0,2,,,,,,,RSSSF,rsssf:tanz09:209 ogol:2584041,,
 2008-09-0072,2008/09,Fase única,,12,2009-01-21,,Tanzania Prisons,Young Africans,0,1,,,,,,,RSSSF,rsssf:tanz09:211 ogol:2584042,,
 2008-09-0073,2008/09,Fase única,,13,2009-01-16,,Villa Squad,Tanzania Prisons,2,0,,,,,,,RSSSF,rsssf:tanz09:216 ogol:2584043,,
@@ -1900,7 +1900,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0099,2008/09,Fase única,,17,2009-03-23,,Polisi Morogoro,Moro United,3,1,,,,,,,RSSSF,rsssf:tanz09:281 ogol:2584069,,
 2008-09-0100,2008/09,Fase única,,17,2009-03-24,,Villa Squad,Azam,2,6,,,,,,,RSSSF,rsssf:tanz09:283 ogol:2584070,,
 2008-09-0101,2008/09,Fase única,,17,2009-03-24,,Toto Africans,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz09:284 ogol:2584071,,
-2008-09-0102,2008/09,Fase única,,17,2009-03-24,,Tanzania Prisons,Kagera Sugar,,,,,abd,,,,RSSSF,rsssf:tanz09:285,Shaaban Mtupa 5; Haruna Hassan 23]        to waterlogged pitch,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 30' due
+2008-09-0102,2008/09,Fase única,,17,2009-03-24,,Tanzania Prisons,Kagera Sugar,,,,,abd,,,,RSSSF,rsssf:tanz09:285,Shaaban Mtupa 5; Haruna Hassan 23,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 30' due
 2008-09-0103,2008/09,Fase única,,17,2009-03-25,,Tanzania Prisons,Kagera Sugar,2,1,,,,,,,RSSSF,rsssf:tanz09:288 ogol:2584072,,replay or remaining 60'; jogo repetido (o primeiro foi suspenso)
 2008-09-0104,2008/09,Fase única,,18,2009-03-28,,Tanzania Prisons,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz09:292 ogol:2584073,,
 2008-09-0105,2008/09,Fase única,,18,2009-03-28,,Mtibwa Sugar,Villa Squad,2,1,,,,,,,RSSSF,rsssf:tanz09:293 ogol:2584074,,
@@ -1915,7 +1915,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0114,2008/09,Fase única,,19,2009-04-08,,Young Africans,Azam,2,3,,,,,,,RSSSF,rsssf:tanz09:312 ogol:2584083,,
 2008-09-0115,2008/09,Fase única,,19,2009-04-09,,JKT Tanzania,Tanzania Prisons,1,1,,,,,,,RSSSF,rsssf:tanz09:315 ogol:2584084,,
 2008-09-0116,2008/09,Fase única,,20,2009-04-09,,Villa Squad,Moro United,1,2,,,,,,,RSSSF,rsssf:tanz09:320 ogol:2584085,,
-2008-09-0117,2008/09,Fase única,,20,2009-04-11,,Polisi Dodoma,Young Africans,,,,,abd,,,,RSSSF,rsssf:tanz09:323,Vincent Barnabas 70]                      due to rain,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 70'
+2008-09-0117,2008/09,Fase única,,20,2009-04-11,,Polisi Dodoma,Young Africans,,,,,abd,,,,RSSSF,rsssf:tanz09:323,Vincent Barnabas 70,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 70'
 2008-09-0118,2008/09,Fase única,,20,2009-04-12,,Polisi Dodoma,Young Africans,0,2,,,,,,,RSSSF,rsssf:tanz09:326 ogol:2584086,,replay or remaining 20'; jogo repetido (o primeiro foi suspenso)
 2008-09-0119,2008/09,Fase única,,20,2009-04-12,,Polisi Morogoro,Tanzania Prisons,3,1,,,,,,,RSSSF,rsssf:tanz09:327 ogol:2584087,,
 2008-09-0120,2008/09,Fase única,,20,2009-04-12,,Simba,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz09:328 ogol:2584088,,
@@ -1957,7 +1957,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0022,2009/10,Fase única,,4,2009-09-15,,Azam,Tanzania Prisons,2,0,,,,,,,RSSSF,rsssf:tanz2010:90 ogol:2583855,,
 2009-10-0023,2009/10,Fase única,,4,2009-09-16,,Manyema Rangers,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz2010:93 ogol:2583856,,
 2009-10-0024,2009/10,Fase única,,4,2009-09-18,,African Lyon,Moro United,0,1,,,,,,,RSSSF,rsssf:tanz2010:95 ogol:2583857,,
-2009-10-0025,2009/10,Fase única,,5,2009-09-19,,Mtibwa Sugar,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz2010:99 ogol:2583858,"?; Nurdin Bakari 55, Mrisho Ngasa 57",
+2009-10-0025,2009/10,Fase única,,5,2009-09-19,,Mtibwa Sugar,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz2010:99 ogol:2583858,,
 2009-10-0026,2009/10,Fase única,,5,2009-09-19,,Manyema Rangers,Simba,0,2,,,,,,,RSSSF,rsssf:tanz2010:101 ogol:2583859,,
 2009-10-0027,2009/10,Fase única,,5,2009-09-20,,JKT Tanzania,Kagera Sugar,0,1,,,,,,,RSSSF,rsssf:tanz2010:104 ogol:2583860,,
 2009-10-0028,2009/10,Fase única,,5,2009-09-23,,Moro United,Tanzania Prisons,0,0,,,,,,,RSSSF,rsssf:tanz2010:106 ogol:2583861,,
@@ -3321,7 +3321,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0152,2016/17,Fase única,,19,2017-01-18,,Azam,Mbeya City,0,0,,,,,,,RSSSF,rsssf:tanz2017:307 ogol:5131484,,
 2016-17-0153,2016/17,Fase única,,20,2017-01-27,,Mbao,Ruvu Shooting,2,0,,,,,,,RSSSF,rsssf:tanz2017:311 ogol:5131495,,
 2016-17-0154,2016/17,Fase única,,20,2017-01-28,,Simba,Azam,0,1,,,,,,,RSSSF,rsssf:tanz2017:313 ogol:5131494,,
-2016-17-0155,2016/17,Fase única,,20,2017-01-28,,Tanzania Prisons,Mbeya City,2,0,,,,,,,RSSSF,rsssf:tanz2017:314 ogol:5131492,date?,
+2016-17-0155,2016/17,Fase única,,20,2017-01-28,,Tanzania Prisons,Mbeya City,2,0,,,,,,,RSSSF,rsssf:tanz2017:314 ogol:5131492,,
 2016-17-0156,2016/17,Fase única,,20,2017-01-28,,Toto Africans,African Lyon,3,0,,,,,,,RSSSF,rsssf:tanz2017:316 ogol:5131498,,apparently awarded
 2016-17-0157,2016/17,Fase única,,20,2017-01-29,,Young Africans,Mwadui,2,0,,,,,,,RSSSF,rsssf:tanz2017:318 ogol:5131491,,
 2016-17-0158,2016/17,Fase única,,20,2017-01-29,,Ndanda,Maji Maji,0,1,,,,,,,RSSSF,rsssf:tanz2017:319 ogol:5131496,,

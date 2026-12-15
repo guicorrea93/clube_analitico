@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4497 (4490 com placar); **gols:** 10162; **gols com autor:** 21 (0%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 461 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 06674630.
+- **No banco:** sim; **último commit do pacote:** 06674630.
 - **Observação da competição:** Aviso: a contagem de títulos usada no Sudão (as Wikipédias en, fr e ar e a imprensa) difere da lista da RSSSF nos anos 1960 e 1970 e em 1988; aqui vale a RSSSF, a única com o vice de cada ano (decisão D-44). Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois. Dois campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a "Super league" de 2024 (não oficial). Pontos 3-1-0 em todas as tabelas (desde 1994).
 
 ## 2. Edições, fontes e regras
@@ -360,12 +360,7 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sdn-1.md`):
 
-- SDN1-001 (alta) A campeão 2026 (CAS) — 2026: O comitê de recursos da federação anulou em 09-10/11/2026 a decisão de julho que dava o jogo (2-0) e o título ao Al-Merreikh; o Al-Merreikh anunciou recurso ao CAS (Africa Soccer, 11/11/2026). A RSSSF parou em julho (Al-
-- SDN1-002 (media) A vice faltando — 1965: RSSSF soedchamp: '1965 Al-Hilal (Omdurman) | Al-Shati (Atbara)' | SUGESTÃO: vice 'Al-Shati de Atbara' (clube novo, Atbara); fonte: https://www.rsssf.org/tabless/soedchamp.html ; mexer em: coleta/sdn-1/clubes_sdn.py (CLUB
-- SDN1-003 (alta) A campeões dos anos 1960-1970 e 1988 — 1962; 1964-1975; 1977; 1978; 1988: As Wikipédias en, fr e ar divergem da RSSSF e entre si: fr = Al-Hilal 1965, 1966, 1969, 1973; Mourada 1967 e 1988; Burri 1968; 1971, 1975, 1976 e 1978-1980 anulados; ar = Al-Hilal 1965, 1967, 1970; 1966 e 1975-1977 sem c
-- SDN1-004 (media) C datas (ano errado; cabeçalho com texto) — 2000; 2020/21; 2025: RSSSF soed00 e soed2021 (rodadas em ordem; os jogos são do ano seguinte) e soed2025 | SUGESTÃO: jan-fev de 2000 -> 2001; set/2020 -> set/2021; 2025-07-13; fonte: https://www.rsssf.org/tabless/soed2021.html ; mexer em: o 
-- SDN1-005 (media) C placar em dúvida — 2009: Wikipédia en (2009 Sudan Premier League, matriz) dá 1-0 e 3-0; o ogol também dá 1-0 no primeiro (relatório da coleta). A tabela da RSSSF fecha com os placares do pacote; os outros 115 dos 117 jogos da matriz batem | SUGE
-- SDN1-006 (baixa) F nome da edição — 1962-1998: O Sudão usa árabe e inglês; a RSSSF fala em 'Shield' | SUGESTÃO: 'Sudan Championship (Shield)' ou 'Campeonato Sudanês (Shield)'; fonte: https://www.rsssf.org/tabless/soedchamp.html ; mexer em: coleta/sdn-1/edicoes.py (no
+- RC5-075 (media) C datas (ano errado; temporada com parada da Covid) — 2019/20: RSSSF soed2020: 'NB: ... postponed match round 9, which was eventually drawn 0-0 on Oct 18, 2020'; Round 27 [Sep 16], 28 [Sep 19], 29 [Sep 28], 32 [Oct 6], 33 [Oct 16] depois da parada da Covid; '1/8 Finals [cancelled du
 
 ## 10. Arquivos e comandos
 

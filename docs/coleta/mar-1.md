@@ -101,7 +101,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 | 2000/01 | 16 | 240 (240) | 411 | 0 | 1 / 0 | Raja Casablanca | pontos corridos |
 | 2001/02 | 16 | 240 (240) | 435 | 0 | 1 / 0 | Hassania Agadir | pontos corridos |
 | 2002/03 | 16 | 240 (240) | 398 | 0 | 1 / 0 | Hassania Agadir | pontos corridos |
-| 2003/04 | 16 | 240 (240) | 376 | 12 | 0 / 1 | Raja Casablanca | pontos corridos |
+| 2003/04 | 16 | 240 (240) | 376 | 16 | 0 / 1 | Raja Casablanca | pontos corridos |
 | 2004/05 | 16 | 240 (240) | 386 | 0 | 1 / 0 | FAR Rabat | pontos corridos |
 | 2005/06 | 16 | 240 (240) | 417 | 0 | 1 / 0 | Wydad Casablanca | pontos corridos |
 | 2006/07 | 16 | 240 (240) | 403 | 0 | 1 / 0 | OC Khouribga | pontos corridos |
@@ -615,7 +615,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2001/02
 
-- decidido fora de campo — FAR Rabat Raja Béni Mellal (2002-03-23): awarded 1-0 win to FAR,
+- decidido fora de campo — FAR Rabat Raja Béni Mellal (2002-03-23): awarded 1-0 win to FAR, Raja BM dns
 
 ### 2002/03
 
@@ -709,7 +709,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 - ogol: 240 jogos casados (edição 62291 do ogol, 240 jogos)
 - placar diferente no ogol — MAS Fès x Kawkab Marrakech (2013-11-08): RSSSF 1-1, ogol 2-1; fica o da RSSSF
-- decidido fora de campo — DH El Jadida Chabab Rif Hoceima (2013-12-02): awarded 3-0; originally 2-1, CRA
+- decidido fora de campo — DH El Jadida Chabab Rif Hoceima (2013-12-02): awarded 3-0; originally 2-1, CRA used 4 foreign players
 - decidido fora de campo — OC Khouribga FUS Rabat (2013-12-08): awarded 0-3; originally 1-1, OCK
 - decidido fora de campo — Wydad Fès OC Khouribga (2014-03-07): awarded 3-0
 
@@ -749,7 +749,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 2019/20
 
-- ogol: 180 jogos casados (edição 136713 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 136713 do ogol, 240 jogos)
 - data diferente no ogol — Wydad Casablanca x DH El Jadida: RSSSF 2020-02-15, ogol 2020-02-22; fica a da RSSSF
 - data diferente no ogol — IR Tanger x FUS Rabat: RSSSF 2020-02-14, ogol 2020-02-22; fica a da RSSSF
 - data diferente no ogol — MC Oujda x Rapide Oued Zem: RSSSF 2020-02-14, ogol 2020-02-22; fica a da RSSSF
@@ -757,7 +757,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 - data diferente no ogol — OC Khouribga x Olympic Safi: RSSSF 2020-02-18, ogol 2020-02-22; fica a da RSSSF
 - data diferente no ogol — FAR Rabat x Moghreb Tétouan: RSSSF 2020-02-16, ogol 2020-02-22; fica a da RSSSF
 - data diferente no ogol — RCA Zemamra x CAY Berrechid: RSSSF 2020-02-16, ogol 2020-02-22; fica a da RSSSF
-- abandonado/suspenso, sem valer — DH El Jadida Moghreb Tétouan (2019-08-26): abandoned at 0-0 due to bad weather
+- abandonado/suspenso, sem valer — DH El Jadida Moghreb Tétouan (2020-08-26): abandoned at 0-0 due to bad weather
 
 ### 2020/21
 

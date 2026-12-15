@@ -50,16 +50,16 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 | 1998 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Young Africans | sem jogos (só a tabela final) |
 | 1999 | 16 | 236 (236) | 503 | 0 | 1 / 0 | Mtibwa Sugar | pontos corridos |
 | 2000 | 20 | 133 (133) | 305 | 0 | 0 / 0 | Mtibwa Sugar | jogos incompletos (três jogos dos grupos sem resultado na página) |
-| 2001 | 24 | 273 (273) | 600 | 1 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
-| 2002 | 24 | 148 (148) | 300 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
+| 2001 | 24 | 273 (273) | 600 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
+| 2002 | 24 | 148 (148) | 302 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
 | 2003 | 24 | 127 (127) | 242 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
-| 2004 | 20 | 165 (165) | 229 | 97 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
-| 2005 | 16 | 195 (195) | 421 | 209 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
+| 2004 | 20 | 165 (165) | 229 | 101 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
+| 2005 | 16 | 195 (195) | 421 | 215 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
 | 2006 | 16 | 161 (161) | 375 | 2 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
-| 2007 | 13 | 57 (57) | 121 | 73 | 5 / 0 | Simba | 3 grupos + fase final + mata-mata |
-| 2007/08 | 14 | 183 (183) | 345 | 253 | 1 / 0 | Young Africans | pontos corridos |
-| 2008/09 | 12 | 134 (134) | 318 | 126 | 1 / 0 | Young Africans | pontos corridos |
-| 2009/10 | 12 | 132 (132) | 307 | 146 | 1 / 0 | Simba | pontos corridos |
+| 2007 | 13 | 57 (57) | 121 | 80 | 5 / 0 | Simba | 3 grupos + fase final + mata-mata |
+| 2007/08 | 14 | 183 (183) | 345 | 256 | 1 / 0 | Young Africans | pontos corridos |
+| 2008/09 | 12 | 134 (134) | 318 | 133 | 1 / 0 | Young Africans | pontos corridos |
+| 2009/10 | 12 | 132 (132) | 307 | 148 | 1 / 0 | Simba | pontos corridos |
 | 2010/11 | 12 | 132 (132) | 274 | 66 | 1 / 0 | Young Africans | pontos corridos |
 | 2011/12 | 14 | 182 (182) | 411 | 0 | 0 / 1 | Simba | pontos corridos |
 | 2012/13 | 14 | 182 (182) | 369 | 0 | 1 / 0 | Young Africans | pontos corridos |
@@ -338,7 +338,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - W.O./pontos para o mandante — KJ977 Meru Warriors CDA Dodoma (2002-06-07): by 1 goal]  [bt
 - W.O./pontos para o mandante — Nazareth Kariakoo (2002-06-07): bt
 - decidido fora de campo — Tukuyu Stars Coastal Union (2002-06-10): awarded 2-0, Coastal U. dns
-- decidido fora de campo — Bandari Polisi Morogoro (2002-06-15): abd in 88' due to referee attack by
+- decidido fora de campo — Bandari Polisi Morogoro (2002-06-15): abd in 88' due to referee attack by Police players, awarded 2-0 to Bandari?
 - decidido fora de campo — Kahama United KJ44 Karume Rangers (2002-06-23): awarded 2-0, KJ44 dns
 - W.O./pontos para o mandante — Reli Morogoro Kahama United (2002-09-21): bt
 
@@ -352,7 +352,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Reli Morogoro Kahama United (2003-07-06): awarded 0-2, Reli disbanded
 - decidido fora de campo — Polisi Mara Twiga Sports (2003-07-10): awarded 0-2, Police Mara dns
 - não jogado — JKT Tanzania Reli Morogoro (2003-07-12): Reli disbanded
-- não jogado — Young Africans Pallsons (2003-07-13): Pallsons dns as match moved from Arusha to
+- não jogado — Young Africans Pallsons (2003-07-13): Pallsons dns as match moved from Arusha to Dodoma at short notice, replay Aug 2
 - decidido fora de campo — Kahama United Moro United (2003-07-14): awarded 2-0, Moro withdrew at 1-1 in 81'
 - W.O./pontos para o visitante — Polisi Kagera Young Africans (2003-07-17): lt
 - W.O./pontos para o mandante — Mji Mpwapwa Arusha FC (2003-07-19): bt

@@ -46,7 +46,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 | 2001 | 17 | 251 (251) | 488 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
 | 2002 | 18 | 272 (272) | 533 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
 | 2003 | 18 | 155 (155) | 270 | 0 | 0 / 0 | Enyimba | jogos incompletos (só os resultados que a página traz) |
-| 2004 | 18 | 306 (306) | 613 | 57 | 1 / 0 | Dolphin | pontos corridos |
+| 2004 | 18 | 306 (306) | 613 | 62 | 1 / 0 | Dolphin | pontos corridos |
 | 2005 | 20 | 389 (389) | 755 | 0 | 1 / 0 | Enyimba | pontos corridos |
 | 2006 | 20 | 187 (187) | 379 | 0 | 3 / 0 | Ocean Boys | 2 grupos + fase final |
 | 2007 | 20 | 188 (188) | 343 | 12 | 3 / 0 | Enyimba | 2 grupos + fase final |
@@ -288,17 +288,17 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - decidido fora de campo — Lobi Stars Zamfara United (2007-10-07): awarded 3-0, Zamfara dns
 - decidido fora de campo — Ocean Boys Prime (2007-10-08): awarded 3-0, Prime dns
 - decidido fora de campo — Heartland Enyimba (2007-10-24): awarded 0-3; originally 1-1
-- decidido fora de campo — JUTH Lobi Stars (2007-10-27): awarded 3-0; abandoned at 2-0
-- abandonado/suspenso, sem valer — Gombe United Jigawa Golden Stars (2008-04-09): abandoned at 1-0; replay
+- decidido fora de campo — JUTH Lobi Stars (2007-10-27): awarded 3-0; abandoned at 2-0 in 78', Lobi walked off
+- abandonado/suspenso, sem valer — Gombe United Jigawa Golden Stars (2008-04-09): abandoned at 1-0; replay ordered
 - decidido fora de campo — Heartland Bendel Insurance (2008-03-12): awarded 3-0, originally 1-0
 - decidido fora de campo — Sunshine Stars Sharks (2008-04-05): awarded 3-0; originally 0-0,
-- decidido fora de campo — Kwara United Niger Tornadoes (2008-04-19): awarded 3-0, Tornadoes walked
+- decidido fora de campo — Kwara United Niger Tornadoes (2008-04-19): awarded 3-0, Tornadoes walked off at 1-1; later replay ordered
 
 ### 2008/09
 
 - ogol: 367 jogos casados (edição 4392 do ogol, 380 jogos)
 - data diferente no ogol — Warri Wolves x Kano Pillars: RSSSF 2009-05-13, ogol 2009-05-07; fica a da RSSSF
-- decidido fora de campo — Nasarawa United Bayelsa United (2008-12-14): awarded 0-3; abandoned at
+- decidido fora de campo — Nasarawa United Bayelsa United (2008-12-14): awarded 0-3; abandoned at 1-1 due to crowd trouble
 - decidido fora de campo — Lobi Stars Enugu Rangers (2009-02-15): awarded 3-0, originally 1-1;
 - decidido fora de campo — Lobi Stars Sunshine Stars (2009-03-08): awarded 3-0; originally 1-1
 - anulado — Kano Pillars 0-0 Ocean Boys (2009-03-28): annulled?!
@@ -527,7 +527,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - abandonado/suspenso, sem valer — Abia Warriors Lobi Stars (2016-04-10): abandoned at 1-0 in 35' due to heavy rain
 - anulado — Plateau United 2-0 Giwa (2016-04-10): annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Giwa Enugu Rangers (2016-04-17): abandoned at 0-1 in 74' due to; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
-- anulado — Giwa 0-1 Enugu Rangers (2016-04-27): annulled; remaining 16'; Giwa failed to show;; jogo repetido (o primeiro foi suspenso); Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
+- anulado — Giwa 0-1 Enugu Rangers (2016-04-27): annulled; remaining 16'; Giwa failed to show; originally result at abandonment Apr 17 stood; jogo repetido (o primeiro foi suspenso); Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Warri Wolves 2-0 Giwa (2016-04-24): annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Giwa Wikki Tourists (2016-05-01): awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 - anulado — Abia Warriors 1-0 Giwa (2016-05-07): annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
@@ -542,7 +542,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - ogol: 349 jogos casados (edição 102964 do ogol, 380 jogos)
 - data diferente no ogol — Rivers United x ABS: RSSSF 2017-04-06, ogol 2017-03-29; fica a da RSSSF
 - placar diferente no ogol — Rivers United x Abia Warriors (2017-04-09): RSSSF 1-0, ogol 2-0; fica o da RSSSF
-- decidido fora de campo — Kano Pillars Ifeanyi Ubah (2017-01-14): awarded 3-0; abandoned at 1-0 in 50'
+- decidido fora de campo — Kano Pillars Ifeanyi Ubah (2017-01-14): awarded 3-0; abandoned at 1-0 in 50' as Ifeanyi Ubah walked off
 - abandonado/suspenso, sem valer — Enugu Rangers MFM (2017-07-19): abandoned at 1-0 at half-time due to heavy rain
 - abandonado/suspenso, sem valer — Niger Tornadoes Ifeanyi Ubah (2017-08-27): abandoned at 0-1 at half-time due to heavy rain
 
@@ -598,7 +598,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - tabela publicada x jogos — nig2024:24: Gombe United tabela [38, 8, 7, 23, 21, 78] jogos [38, 8, 7, 23, 27, 78] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - corrigido — Sporting Lagos x Remo Stars (2024-03-10): a nota ("... committee annulled a change of decision ...") é do Enyimba x Doma United, na linha de cima; o jogo vale (as tabelas da RSSSF e da Wikipédia o contam)
 - placar diferente no ogol — Enyimba x Bendel Insurance (2023-11-22): RSSSF 2-1, ogol 2-2; fica o da RSSSF
-- abandonado/suspenso, sem valer — Bayelsa United Rivers United (2024-04-29): abandoned at 1-0 in 7' due
+- abandonado/suspenso, sem valer — Bayelsa United Rivers United (2024-04-29): abandoned at 1-0 in 7' due to heavy rain
 - decidido fora de campo — Enugu Rangers Enyimba (2024-06-09): awarded 3-0; abandoned at 0-0 in injury
 
 ### 2024/25
@@ -606,7 +606,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - Plateau United com 3 gols a mais nos jogos que na tabela (provável punição como as de 2023/24 e 2025/26)
 - ogol: 380 jogos casados (edição 188261 do ogol, 380 jogos)
 - tabela publicada x jogos — nig2025:22: Plateau United tabela [38, 16, 9, 13, 40, 38] jogos [38, 16, 9, 13, 43, 38] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- abandonado/suspenso, sem valer — Enyimba Katsina United (2024-10-06): abandoned at 3-0 in 72' due
+- abandonado/suspenso, sem valer — Enyimba Katsina United (2024-10-06): abandoned at 3-0 in 72' due to floodlight failure
 - abandonado/suspenso, sem valer — Rivers United Katsina United (2025-02-27): abandoned at 1-0 at half-time
 
 ### 2025/26

@@ -719,7 +719,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0012,2002,Fase única,,2,2002-02-03,,Kumbo Strikers,Coton Sport,1,1,,,,,,,RSSSF,rsssf:kam02:81,,
 2002-0013,2002,Fase única,,2,2002-02-03,,AS Mairie de Yaoundé,Sable Batié,1,2,,,,,,,RSSSF,rsssf:kam02:82,,
 2002-0014,2002,Fase única,,2,2002-02-03,,Canon Yaoundé,Victoria United,1,0,,,,,,,RSSSF,rsssf:kam02:83,,
-2002-0015,2002,Fase única,,2,2002-02-03,,Fovu Baham,Tonnerre Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam02:84,later,
+2002-0015,2002,Fase única,,2,2002-02-03,,Fovu Baham,Tonnerre Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam02:84,,
 2002-0016,2002,Fase única,,2,2002-02-03,,Espérance Guider,Stade Bandjoun,1,0,,,,,,,RSSSF,rsssf:kam02:86,,
 2002-0017,2002,Fase única,,3,2002-02-09,,Kumbo Strikers,Unisport du Haut-Nkam,0,1,,,,,,,RSSSF,rsssf:kam02:89,,
 2002-0018,2002,Fase única,,3,2002-02-09,,Fovu Baham,Bamboutos Mbouda,2,0,,,,,,,RSSSF,rsssf:kam02:90,,also reported 2-1
@@ -1407,7 +1407,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0217,2004,Fase final,,4,2004-08-08,,Racing Bafoussam,Sable Batié,0,0,,,,,,,RSSSF,rsssf:kam04:529,,
 2004-0218,2004,Fase final,,4,2004-08-08,,Union Douala,Tonnerre Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam04:530,,
 2004-0219,2004,Fase final,,4,2004-08-08,,Canon Yaoundé,Fovu Baham,0,2,,,,,,,RSSSF,rsssf:kam04:532,,
-2004-0220,2004,Fase final,,5,2004-08-11,,Sable Batié,Union Douala,0,3,,,awd,,,,RSSSF,rsssf:kam04:537,,decidido fora de campo; awarded 0-3; Sable dns and have
+2004-0220,2004,Fase final,,5,2004-08-11,,Sable Batié,Union Douala,0,3,,,awd,,,,RSSSF,rsssf:kam04:537,,decidido fora de campo; awarded 0-3; Sable dns and have 3 points deducted
 2004-0221,2004,Fase final,,5,2004-08-15,,Fovu Baham,Bamboutos Mbouda,1,1,,,,,,,RSSSF,rsssf:kam04:539,,
 2004-0222,2004,Fase final,,5,2004-08-15,,Tonnerre Yaoundé,Racing Bafoussam,0,1,,,,,,,RSSSF,rsssf:kam04:541,,
 2004-0223,2004,Fase final,,5,2004-08-15,,Canon Yaoundé,Coton Sport,0,4,,,,,,,RSSSF,rsssf:kam04:543,,
@@ -1646,11 +1646,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0196,2005,Fase única,,22,2005-08-07,,Sahel Maroua,Aigle Royal de la Menoua,1,2,,,,,,,RSSSF,rsssf:kam05:483 ogol:188306,,
 2005-0197,2005,Fase única,,22,2005-08-07,,Kadji Sport Academy,Unisport du Haut-Nkam,2,2,,,,,,,RSSSF,rsssf:kam05:485 ogol:188310,,
 2005-0198,2005,Fase única,,22,2005-08-07,,Racing Bafoussam,Les Astres,1,0,,,,,,,RSSSF,rsssf:kam05:487 ogol:188305,,
-2005-0199,2005,Fase única,,22,2005-08-07,,Mount Cameroon,Union Douala,0,1,,,,,,,RSSSF,rsssf:kam05:489 ogol:188307,,abd in 87' at 0-1 due to pitch
+2005-0199,2005,Fase única,,22,2005-08-07,,Mount Cameroon,Union Douala,0,1,,,,,,,RSSSF,rsssf:kam05:489 ogol:188307,,abd in 87' at 0-1 due to pitch invasion by home fans; result stood
 2005-0200,2005,Fase única,,22,2005-08-08,,Bamboutos Mbouda,PWD Bamenda,0,1,,,,,,,RSSSF,rsssf:kam05:491 ogol:188308,,
 2005-0201,2005,Fase única,,23,2005-08-10,,Espérance Guider,Kadji Sport Academy,8,0,,,,,,,RSSSF,rsssf:kam05:496 ogol:188319,,
 2005-0202,2005,Fase única,,23,2005-08-10,,Les Astres,Union Douala,0,0,,,,,,,RSSSF,rsssf:kam05:499 ogol:188311,,
-2005-0203,2005,Fase única,,23,2005-08-10,,Tonnerre Yaoundé,Coton Sport,0,1,,,,,,,RSSSF,rsssf:kam05:500 ogol:188314,Amungwa Emmanuel 62]                  by home fans; result stood,abd in 81' at 0-1 due to pitch invasion
+2005-0203,2005,Fase única,,23,2005-08-10,,Tonnerre Yaoundé,Coton Sport,0,1,,,,,,,RSSSF,rsssf:kam05:500 ogol:188314,,abd in 81' at 0-1 due to pitch invasion
 2005-0204,2005,Fase única,,23,2005-08-10,,Mount Cameroon,Sahel Maroua,2,2,,,,,,,RSSSF,rsssf:kam05:502 ogol:188315,,
 2005-0205,2005,Fase única,,23,2005-08-10,,Foudre Akonolinga,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam05:505 ogol:188317,,
 2005-0206,2005,Fase única,,23,2005-08-10,,Aigle Royal de la Menoua,University FC Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam05:507 ogol:188318,,
@@ -1692,7 +1692,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0242,2005,Fase única,,27,2005-09-11,,Tonnerre Yaoundé,Espérance Guider,3,0,,,,,,,RSSSF,rsssf:kam05:593 ogol:188353,,
 2005-0243,2005,Fase única,,27,2005-09-11,,PWD Bamenda,Racing Bafoussam,0,0,,,,,,,RSSSF,rsssf:kam05:595 ogol:188350,,
 2005-0244,2005,Fase única,,27,2005-09-11,,Fovu Baham,Sahel Maroua,4,0,,,awd,,,,RSSSF,rsssf:kam05:596 ogol:188355,,decidido fora de campo; awarded 4-0; Sahel 2 points deducted
-2005-0245,2005,Fase única,,27,2005-09-11,,University FC Ngaoundéré,Canon Yaoundé,3,0,,,awd,,,,RSSSF,rsssf:kam05:597 ogol:188354,Moustapha Garou 14]           against referee after Canon player was sent,"decidido fora de campo; awarded 3-0; 1-0, abd 28' due to violence"
+2005-0245,2005,Fase única,,27,2005-09-11,,University FC Ngaoundéré,Canon Yaoundé,3,0,,,awd,,,,RSSSF,rsssf:kam05:597 ogol:188354,Moustapha Garou 14,"decidido fora de campo; awarded 3-0; 1-0, abd 28' due to violence"
 2005-0246,2005,Fase única,,28,2005-09-14,,Canon Yaoundé,Mount Cameroon,1,0,,,,,,,RSSSF,rsssf:kam05:602 ogol:188357,,
 2005-0247,2005,Fase única,,28,2005-09-14,,Kadji Sport Academy,Tonnerre Yaoundé,1,0,,,,,,,RSSSF,rsssf:kam05:604 ogol:188362,,
 2005-0248,2005,Fase única,,28,2005-09-14,,Unisport du Haut-Nkam,University FC Ngaoundéré,2,1,,,,,,,RSSSF,rsssf:kam05:606 ogol:188364,,
@@ -3382,7 +3382,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0164,2013,Fase única,,24,2013-10-24,,Unisport du Haut-Nkam,Tonnerre Yaoundé,0,0,,,,,,,RSSSF,rsssf:kam2013:292,,
 2013-0165,2013,Fase única,,24,2013-10-24,,Fovu Baham,Njalla Quan,1,0,,,,,,,RSSSF,rsssf:kam2013:293,,
 2013-0166,2013,Fase única,,24,2013-10-24,,Canon Yaoundé,Les Astres,1,1,,,,,,,RSSSF,rsssf:kam2013:294,,
-2013-0167,2013,Fase única,,24,2013-10-24,,YOSA Bamenda,Panthère du Ndé,1,0,,,,,,,RSSSF,rsssf:kam2013:295,,YOSA 3 points deducted for fielding
+2013-0167,2013,Fase única,,24,2013-10-24,,YOSA Bamenda,Panthère du Ndé,1,0,,,,,,,RSSSF,rsssf:kam2013:295,,YOSA 3 points deducted for fielding ineligible player
 2013-0168,2013,Fase única,,24,2013-10-25,,New Star Douala,Coton Sport,2,1,,,,,,,RSSSF,rsssf:kam2013:297,,
 2013-0169,2013,Fase única,,25,2013-10-27,,Panthère du Ndé,Renaissance Ngoumou,4,1,,,,,,,RSSSF,rsssf:kam2013:301,,also reported 4-0
 2013-0170,2013,Fase única,,25,2013-10-27,,Union Douala,Canon Yaoundé,7,1,,,,,,,RSSSF,rsssf:kam2013:302,,
@@ -6238,7 +6238,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0105,2023/24,Primeira fase,B,4,2023-10-18,,Fovu Baham,Victoria United,2,1,,,,,,,RSSSF,rsssf:kam2024:255 ogol:9843038,,
 2023-24-0106,2023/24,Primeira fase,B,4,2023-10-18,,APEJES Academy,Fauve Azur,1,1,,,,,,,RSSSF,rsssf:kam2024:256 ogol:9843052,,
 2023-24-0107,2023/24,Primeira fase,B,4,2023-10-18,,YOSA Bamenda,UMS de Loum,0,0,,,,,,,RSSSF,rsssf:kam2024:257 ogol:9843053,,
-2023-24-0108,2023/24,Primeira fase,B,5,2023-10-21,,Victoria United,APEJES Academy,0,3,,,awd,,,,RSSSF,rsssf:kam2024:262 ogol:9843045,,"decidido fora de campo; awarded 0-3, Victoria United dns; Victoria"
+2023-24-0108,2023/24,Primeira fase,B,5,2023-10-21,,Victoria United,APEJES Academy,0,3,,,awd,,,,RSSSF,rsssf:kam2024:262 ogol:9843045,,"decidido fora de campo; awarded 0-3, Victoria United dns; Victoria also had 3 points deducted"
 2023-24-0109,2023/24,Primeira fase,B,5,2023-10-22,,Stade Renard,YOSA Bamenda,1,0,,,,,,,RSSSF,rsssf:kam2024:264 ogol:9843065,,
 2023-24-0110,2023/24,Primeira fase,B,5,2023-10-22,,Coton Sport,UMS de Loum,4,1,,,,,,,RSSSF,rsssf:kam2024:265 ogol:9842987,,
 2023-24-0111,2023/24,Primeira fase,B,5,2023-10-23,,Fauve Azur,Fovu Baham,0,3,,,,,,,RSSSF,rsssf:kam2024:267 ogol:9843058,,

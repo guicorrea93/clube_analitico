@@ -306,7 +306,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - anulado — Al-Merreikh 2-0 Al-Amal de Atbara (2015-03-09): annulled
 - decidido fora de campo — Al-Merreikh Al-Amal de Atbara (2015-10-20): awarded 2-0, Amal forfeited
 - decidido fora de campo — Al-Amal de Atbara Al-Merreikh (2015-10-27): awarded 0-2, Amal forfeited
-- decidido fora de campo — Al-Hilal de Kaduqli Al-Merreikh (2015-08-27): awarded 0-2, originally 0-0; Hilal
+- decidido fora de campo — Al-Hilal de Kaduqli Al-Merreikh (2015-08-27): awarded 0-2, originally 0-0; Hilal used suspended player
 - decidido fora de campo — Al-Hilal de Al-Fasher Al-Hilal de Omdurman (2015-11-05): awarded 2-0, Hilal (Om.) forfeited
 - decidido fora de campo — Al-Merghani Al-Ahli de Shendi (2015-10-21): awarded 0-2, Merghani forfeited
 - decidido fora de campo — Al-Hilal de Omdurman Al-Merreikh de Al-Fasher (2015-10-27): awarded 0-2, Hilal forfeited
@@ -314,7 +314,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 ### 2016
 
-- decidido fora de campo — Al-Hilal de Al-Fasher Al-Ahli de Wad Medani (2016-03-21): awarded 0-2; originally 1-1, Hilal used
+- decidido fora de campo — Al-Hilal de Al-Fasher Al-Ahli de Wad Medani (2016-03-21): awarded 0-2; originally 1-1, Hilal used ineligible player
 - decidido fora de campo — Al-Ahli de Wad Medani Al-Hilal de Omdurman (2016-07-29): awarded 0-2, Ahli walked off
 
 ### 2017
@@ -342,10 +342,10 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 ### 2019/20
 
-- ogol: 203 jogos casados (edição 164768 do ogol, 272 jogos)
+- ogol: 271 jogos casados (edição 164768 do ogol, 272 jogos)
 - decidido fora de campo — Al-Merreikh Al-Hilal de Omdurman (2019-11-23): awarded 2-0; abandoned at 2-1
-- decidido fora de campo — Al-Hilal de Kaduqli Al-Hilal de Al-Fasher (2019-10-01): awarded 2-0; originally 2-2, Hilal Al-Fasher
-- decidido fora de campo — Al-Hilal de El Obeid Al-Merreikh de Al-Fasher (2019-10-01): awarded 2-0; originally 1-1, Merreikh Al-Fasher
+- decidido fora de campo — Al-Hilal de Kaduqli Al-Hilal de Al-Fasher (2020-10-01): awarded 2-0; originally 2-2, Hilal Al-Fasher
+- decidido fora de campo — Al-Hilal de El Obeid Al-Merreikh de Al-Fasher (2020-10-01): awarded 2-0; originally 1-1, Merreikh Al-Fasher
 
 ### 2020/21
 
@@ -386,7 +386,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - não jogado — Al-Hilal de Al-Manaqil Wad Nobawi (2025-01-11): annulled; Wad Nobawi forfeited
 - não jogado — Wad Nobawi Al-Shorta Al-Qadarif (2025-01-14): annulled; Wad Nobawi forfeited
 - não jogado — Al-Hilal de Port Sudan Wad Nobawi (2025-01-18): annulled; Wad Nobawi forfeited
-- decidido fora de campo — Al-Rabta de Kosti Al-Merreikh de El Obeid (2025-01-27): awarded 0-3; originally 1-0; Rabta
+- decidido fora de campo — Al-Rabta de Kosti Al-Merreikh de El Obeid (2025-01-27): awarded 0-3; originally 1-0; Rabta fielded suspended player
 - decidido fora de campo — Al-Merreikh de Nyala Al-Zamala (2025-02-04): awarded 0-3; originally 1-1; Nyala
 - decidido fora de campo — Al-Ahli de Wad Medani Al-Ahli de Cartum (2025-01-16): awarded 2-0, Ahli Khartoum dns
 - decidido fora de campo — Al-Merreikh de El Obeid Al-Merreikh (2025-07-07): awarded 0-3; originally 1-1, Merreikh Obayed fielded

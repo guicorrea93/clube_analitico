@@ -486,12 +486,12 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2018/19
 
-- ogol: 297 jogos casados (edição 125798 do ogol, 306 jogos)
+- ogol: 300 jogos casados (edição 125798 do ogol, 306 jogos)
 - data diferente no ogol — El-Dakhleya x Haras El-Hodoud: RSSSF 2019-01-14, ogol 2019-01-05; fica a da RSSSF
 
 ### 2019/20
 
-- ogol: 198 jogos casados (edição 137806 do ogol, 306 jogos)
+- ogol: 301 jogos casados (edição 137806 do ogol, 306 jogos)
 - data diferente no ogol — ENPPI x El-Gaish: RSSSF 2019-09-26, ogol 2019-10-01; fica a da RSSSF
 - data diferente no ogol — Haras El-Hodoud x Wadi Degla: RSSSF 2019-09-26, ogol 2019-10-01; fica a da RSSSF
 - data diferente no ogol — Al-Mokawloon Al-Arab x El-Gouna: RSSSF 2019-11-29, ogol 2019-11-19; fica a da RSSSF

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 64, de 1962/63 a 2025/26; 0 sem jogos.
-- **Jogos:** 15226 (15212 com placar); **gols:** 33901; **gols com autor:** 3802 (11%); **cartões:** 0.
+- **Jogos:** 15226 (15212 com placar); **gols:** 33901; **gols com autor:** 3833 (11%); **cartões:** 0.
 - **Clubes:** 81; **artilheiros:** 58 edições com artilheiro (65 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 1033 linhas.
 - **No banco:** sim; **último commit do pacote:** fa64f1cd.
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 2116 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2858 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 2292 | 100% | 0% | 100% | 0% | 0% | 0% | 20% | 0.0 |
-| 2000s | 10 | 2499 | 100% | 0% | 100% | 0% | 0% | 0% | 53% | 0.0 |
+| 2000s | 10 | 2499 | 100% | 0% | 100% | 0% | 0% | 0% | 54% | 0.0 |
 | 2010s | 10 | 2333 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1646 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -469,10 +469,7 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/alg-1.md`):
 
-- ALG1-001 (alta) A vice / B classificação — 2019/20: A federação fechou a temporada pela média de pontos por jogo (a observação do pacote diz isso): Wikipédia en 2019-20 (team2=MCA; Liga dos Campeões 2020-21: CR Belouizdad e MC Alger; Copa das Confederações: ES Sétif e JS 
-- ALG1-002 (alta) A vice / B classificação — 1999/00: Wikipédia en (lista de campeões: vice MO Constantine; tabela da temporada: team2=MOC), Wikipédia fr (Bilan par année: dauphin MO Constantine; artigo 1999-2000: 2º MOC); confronto direto do MOC (MC Oran 0-2 MO Constantine
-- ALG1-003 (media) C jogos das rodadas copiadas — 1974/75, 1975/76: Wikipédia fr (tabela de confrontos 'Foot résultat' de cada temporada) traz os 16 placares: 1974/75 CR Belouizdad 8-2 USM Sétif, ES Sétif 0-1 MO Constantine, JS Kabylie 0-1 WA Boufarik, MC Alger 5-1 USM Bel-Abbès, MC Oran
-- ALG1-005 (baixa) C datas impossíveis / repetidas — 1963/64, 2010/11, 1965/66: RSSSF alg64/alg2011 (dia escrito '[Nov 31]') e alg66 ('Round 3 [Oct 3]', 'Round 4 [Oct 3]', 'Round 5 [Oct 3]': erro de digitação da página) | SUGESTÃO: 1963-11-31 e 2010-11-31 -> conferir no ogol/jornal (provável 30/11 o
+- RC5-074 (media) C datas (ano errado em temporada que terminou depois de setembro) — 1990/91; 1991/92; 1992/93: RSSSF alg91: 'championship was suspended in May 1991 and restarted in september' (Round 28 [Sep 18], 29 [Sep 21], 30 [Oct 1]); alg92: Round 30 [Oct 12] depois da 29 [Sep 26]; alg93: Round 28 [Oct 11], 29 [Oct 14], 30 [Oc
 
 ## 10. Arquivos e comandos
 

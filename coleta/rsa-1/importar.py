@@ -46,7 +46,7 @@ ORDEM_FINAL: dict[str, list[str]] = {}
 # rebaixamento que a tabela não diz (ou diz errado)
 SITUACAO_FIXA: dict[str, dict[str, str]] = {
     "1993": {c: "rebaixado" for c in ("Dynamos (África do Sul)", "Jomo Cosmos", "Santos (África do Sul)",
-                                      "Highlands Park (1959)")},   # "Relegated : Dynamos, Jomo Cosmos, ..., Welkom Eagles"
+                                      "Welkom Eagles")},   # "Relegated : Dynamos, Jomo Cosmos, ..., Welkom Eagles" (RC5-081)
     # 15º colocado que perdeu o desempate de acesso com a 2ª divisão (não está na 1ª divisão do ano seguinte)
     **{t: {c: "rebaixado"} for t, c in (
         ("2004/05", "Manning Rangers"), ("2005/06", "Bush Bucks"), ("2007/08", "Black Leopards"),
@@ -394,7 +394,7 @@ def gravar(eds: list[dict]) -> None:
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, None, None,
                                   "ogol" if base == "ogol" else "RSSSF", fonte_id,
-                                  "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
+                                  "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else autores.sem_nota(texto_autores),
                                   "; ".join(o for o in obs if o)])
         # classificação final
         for r in d["final"]:

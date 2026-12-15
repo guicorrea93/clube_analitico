@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 62, de 1965 a 2025/26; 32 sem jogos.
-- **Jogos:** 5929 (5816 com placar); **gols:** 12330; **gols com autor:** 1282 (10%); **cartões:** 0.
+- **Jogos:** 5929 (5817 com placar); **gols:** 12332; **gols com autor:** 1310 (11%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 6 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 592 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
+- **No banco:** sim; **último commit do pacote:** 2be0daa3.
 - **Observação da competição:** 1ª divisão tanzaniana: a liga do continente (hoje Ligi Kuu Tanzania Bara) de 1965 a 2025/26, com o campeão do continente em todos os anos (a lista que a federação e os clubes contam); sem a Union League de 1982 a 2003 (com Zanzibar) e sem a liga de Dar es Salaam (1921 a 1964). Pontos 2-1-0 (vitória, empate, derrota) até 1995 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 122 | 0% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 236 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 1708 | 95% | 0% | 67% | 0% | 0% | 0% | 25% | 0.0 |
+| 2000s | 11 | 1708 | 95% | 0% | 67% | 0% | 0% | 0% | 26% | 0.0 |
 | 2010s | 10 | 2346 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 1517 | 100% | 0% | 100% | 0% | 0% | 0% | 9% | 0.0 |
 
@@ -373,8 +373,7 @@ ano_inicio da temporada.
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tan-1.md`):
 
 - TAN1-001 (media) C datas (cabeçalho com texto) — 2001; 2003; 2004; 2005; 2007: RSSSF tanz01/tanz03/tanz04/tanz05/tanz07 (os cabeçalhos citados) | SUGESTÃO: cada jogo com a data do seu cabeçalho (final de 2007: 2007-07-08); fonte: https://www.rsssf.org/tablest/tanz07.html ; mexer em: coleta/comum-af
-- TAN1-002 (media) B/C grupos e rodadas da 1ª fase — 2001: RSSSF tanz01: as rodadas seguem 'Round N' com 'Group A'/'Group B' dentro de cada uma; a tabela publicada tem 11 clubes no A e 12 no B | SUGESTÃO: grupo pelo clube (GRUPO_PELA_TABELA, como no tun-1 e no mli-1) e a rodada 
-- TAN1-003 (baixa) D artilheiros — 2002-2005; 2007/08; 2008/09: As páginas da RSSSF tanz02, tanz03, tanz04, tanz05, tanz08 e tanz09 trazem 'Topscorer'; a Wikipédia fr tem a lista (1997, 2004 a 2023/24) | SUGESTÃO: preencher artilheiros.csv onde a fonte tem; fonte: https://www.rsssf.o
+- RC5-087 (baixa) C placar dado (regressão) — 2002: RSSSF tanz02, linhas 237-238: 'Bandari awd Police [abd in 88' due to referee attack by' / '[Jun 16] Police players, awarded 2-0 to Bandari?]': a nota continua na linha que começa com a data seguinte | SUGESTÃO: placar da
 
 ## 10. Arquivos e comandos
 

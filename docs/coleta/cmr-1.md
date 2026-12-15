@@ -58,7 +58,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 2002 | 16 | 243 (243) | 445 | 0 | 1 / 0 | Canon Yaoundé | pontos corridos |
 | 2003 | 16 | 240 (240) | 464 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2004 | 18 | 260 (260) | 538 | 528 | 4 / 0 | Coton Sport | 2 grupos + grupos do título e do rebaixamento |
-| 2005 | 18 | 308 (308) | 630 | 602 | 1 / 0 | Coton Sport | pontos corridos |
+| 2005 | 18 | 308 (308) | 630 | 603 | 1 / 0 | Coton Sport | pontos corridos |
 | 2006 | 16 | 241 (241) | 476 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2007 | 18 | 306 (306) | 605 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2007/08 | 16 | 241 (241) | 415 | 0 | 1 / 0 | Coton Sport | pontos corridos |
@@ -316,7 +316,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 ### 2004
 
 - abandonado/suspenso, sem valer — Espérance Guider Renaissance Ngoumou (2004-06-24): abandoned at 30' due to rain
-- decidido fora de campo — Sable Batié Union Douala (2004-08-11): awarded 0-3; Sable dns and have
+- decidido fora de campo — Sable Batié Union Douala (2004-08-11): awarded 0-3; Sable dns and have 3 points deducted
 - abandonado/suspenso, sem valer — Tonnerre Yaoundé Bamboutos Mbouda (2004-10-06): abandoned at 0-1 in 80' due to poor
 - decidido fora de campo — Coton Sport Canon Yaoundé (2004-11-04): awarded 3-0; abandoned at 0-0 in 79'
 - abandonado/suspenso, sem valer — PWD Bamenda Mount Cameroon (2004-09-05): abandoned at 0-0 at half time due to rain
@@ -566,7 +566,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - corrigido — Victoria United x YOSA Bamenda (2024-02-27): vitória dada ao Victoria United sem gols ("awarded 0-0 win"); a tabela conta a vitória e nenhum gol
 - placar diferente no ogol — Les Astres x AS Fortuna (2023-12-23): RSSSF 1-2, ogol 0-1; fica o da RSSSF
 - não jogado — Avion du Nkam UMS de Loum (2023-10-05): not played due to license problems UMS
-- decidido fora de campo — Victoria United APEJES Academy (2023-10-21): awarded 0-3, Victoria United dns; Victoria
+- decidido fora de campo — Victoria United APEJES Academy (2023-10-21): awarded 0-3, Victoria United dns; Victoria also had 3 points deducted
 - decidido fora de campo — Victoria United UMS de Loum (2023-11-12): awarded 0-2, originally 2-2, Victoria fielded
 - decidido fora de campo — Victoria United Avion du Nkam (2024-02-18): awarded 1-0; originally 1-1, Avion fielded
 - W.O./pontos para o visitante — UMS de Loum Victoria United (2024-02-22): vitória dada ao Victoria United sem gols; em campo, 1-0 para o UMS de Loum

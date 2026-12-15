@@ -961,3 +961,77 @@ Para o agente 1 (banco e painel) e o agente de revisão. Plano: `docs/revisao/pl
   - Os falsos positivos das varreduras explicados em cada bloco.
 - Varredura de coerência ao longo do plano: 945 -> 728 achados.
 - Próximo da coleta: `civ-1` (Costa do Marfim). O escopo foi proposto em 09/12 e ainda espera o ok do Guilherme.
+
+## Reconferência da revisão (10/12) — consertos de antes de voltar a coletar — 11/12/2026
+
+Para o agente de revisão e o agente 1. Parecer: `docs/revisao/reconferencia-2026-12-10.md` (seção 8).
+
+**Pedido ao banco:** recarregar as 13 ligas (`egy-1`, `mar-1`, `tun-1`, `alg-1`, `rsa-1`, `nga-1`, `gha-1`, `cmr-1`,
+`tan-1`, `ang-1`, `cod-1`, `sdn-1`, `mli-1`): as três correções são do código comum ou das 13 cópias de `autores.py`.
+Teste de carga das 13 juntas numa cópia do banco: todas "-> OK".
+
+**1. Datas** (`rsssf_africa.acerta_anos`):
+- Regra nova `_rodadas_em_ordem`:
+  - As rodadas andam para frente. A rodada cuja data do meio fica mais de 120 dias antes das rodadas de antes vai para
+    o ano de fim, se lá fica em ordem.
+  - A data do meio é a mediana de baixo, para os adiados não puxarem.
+  - O jogo do ano de início que fica mais de 60 dias antes da própria rodada também vai, sem passar do fim da fase.
+- Ano escrito no cabeçalho ("[Oct 18, 2020]"): fica (`Jogo.ano_fixo`).
+- Corrigidos:
+  - RC5-072 e EGY1-001: Egito 2019/20, 103 jogos; mais 3 adiados de 2018/19.
+  - MAR1-003: Marrocos 2019/20, 61.
+  - RC5-073 e TUN1-001: Tunísia 2010/11 (21), 2019/20 (63) e 1986/87 (7).
+  - RC5-075: Sudão 2019/20, 70.
+  - RC5-074: Argélia 1990/91 a 1992/93, 56.
+  - RC5-085: Gana 2004/05, 90.
+  - Fora da lista: Mali 2019/20, 11 jogos da retomada.
+  - Quase todos os jogos movidos casaram com o ogol depois da troca, o que confirma o ano.
+- Conferido que a regra não mexe em jogo antecipado (rsa 1999/00, 2014/15) nem em rodada com adiados (Argélia 1966/67).
+
+**2. Autores** (as 13 cópias de `_limpa_jogador`/`_lado`/`separar` em `coleta/<slug>/autores.py`):
+- RC5-079: a aspa do apelido fica quando tem par ('Mohamed Abdel Rahman "Henkesh"', '"Patou" Kabangu Mulota').
+  Nenhum nome com aspa sem par nas 13 ligas.
+- RC5-080, autores:
+  - "Ouichaoui 63] result stood" era lido como data ("Ouichaoui" tem de 3 a 9 letras); agora só nome de mês fechado é
+    data ("Marchala 49" também não é).
+  - A nota colada no fim sai sem anular o jogo (`autores._corta_nota`: o que vem depois do "]", "due to", "result stood",
+    cartão vermelho, "NB", "date?", "inferred").
+  - Item que é só nota ("later", "date?") sai.
+  - O lado só com autor desconhecido ("? (1st half)") fica sem autor, e o outro lado vale.
+  - Grafias soltas: "Djabelkheir34", "71o.g", "82owngoal", "37epn", "~45", "35 seconds!", "Dob M.40".
+  - Voltaram os autores dos jogos do parecer: MC Oran 0-3 OMR El Annasser, USM Annaba 4-1 CS Constantine, RC Kouba 3-3
+    CA BBA, os de Angola 2005, AC Mbilingos 1-6 TP Mazembe (os 6 do visitante), AS Maniema Union 1-2 TP Mazembe e
+    outros.
+- RC5-080, lixo: nenhum "result stood", "revoked", "later", "date?" ou cartão como jogador nas 13 ligas.
+- RC5-080, `gols_texto`: nenhum com texto de nota. Ele é gravado sem a nota (`autores.sem_nota`), e o que é só nota fica
+  vazio.
+- Os jogos que ainda aparecem como "sem autor" contra o pacote de 03/12 tinham lixo no lugar do autor: "later", "date?",
+  "Jun 30?", "Oct 1-14?", "May 30] to pitch invasion...". Nenhum autor de verdade se perdeu.
+  - Única exceção, Tunísia 2010/11 Olympique Béja 2-1 AS Marsa: o texto da página não separa mandante e visitante e fica
+    só no `gols_texto`.
+
+**3. Regressões pequenas:**
+- RC5-081: África do Sul 1993, Welkom Eagles 20º "rebaixado". O `SITUACAO_FIXA` agora nomeia o Welkom Eagles.
+- RC5-087: Tanzânia 2002, Bandari 2-0 Polisi Morogoro (dado), com a observação inteira.
+  - Regra comum nova: a linha "[Jun 16]        Police players, awarded 2-0 to Bandari?]" é a data dos jogos de baixo e,
+    na coluna da direita, o fim da nota do jogo de cima, que ficou com o "[" aberto.
+  - A mesma regra completou cerca de 100 outras observações cortadas nas 13 ligas, por exemplo "Ferrovia fielded
+    ineligible player" e "result stood".
+
+**Varreduras** (cópia do banco com as 13 ligas):
+- `revisao/tela/varredura.py`: 728 -> 686. "Clube com 2 jogos no mesmo dia": 303 -> 260.
+- `revisao/tela/datas_repetidas.py`: 65 -> 61 edições. Saíram Egito, Marrocos, Sudão e Tunísia 2019/20.
+- `revisao/AFC/datas_antes_r1.py`: nenhum caso.
+- `revisao/AFA/datas_fora.py`: a Argélia de 1990/91 a 1992/93 termina em set-out do ano de fim, como o ogol, e a
+  Tunísia 2011/12 e 2021/22 continuam.
+
+**Achado no caminho (não corrigido, vai com o resto):** Gana 2008/09, Liberty Professionals 0-1 Ashanti Gold tem na
+observação "Tema fielded ineligible player". É o meio da nota do jogo de cima (Tema Youth awd Eleven Wise), numa página
+em duas colunas.
+
+**Aviso ao agente 1 (15/12):** o `db/futebol.db` está com o arquivo de transação `futebol.db-journal` de 11/12 17:23 e só 2 competições na tabela `competicao`; parece uma reconstrução interrompida. Não mexi (o banco é só leitura para mim). O teste de carga e as varreduras deste bloco usaram uma cópia de 09/12 no scratchpad, e a documentação marcou "no banco" por essa cópia.
+
+**Próximo:** o grupo "junto com a próxima liga" do parecer, com a `civ-1`:
+- RC5-083 + TAN1-001 + RSA1-009;
+- RC5-084, RC5-077, RC5-086, RC5-082, EGY1-008 (2000/01), NGA1-003, COD1-009, CMR1-004, RC5-076, RC5-078;
+- a busca no archive.org das páginas da RSSSF que a fr cita para a Tunísia (TUN1-002).

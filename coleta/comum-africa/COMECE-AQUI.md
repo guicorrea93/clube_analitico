@@ -170,7 +170,9 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13. **Plano da revisão de 03/12 concluído (10/12)** (`docs/revisao/plano-coleta-africa.md`): blocos "Antes da
     próxima coleta" e "Errado no ar" em 09/12; liga a liga, Marrocos, Argélia, Egito e Tunísia em 09/12 e África do Sul,
     Camarões, RD Congo, Angola, Sudão, Mali e Tanzânia em 10/12 (registro de cada bloco no fim de
-    `docs/coleta/pedidos-africa.md`). Sudão 2026: conferir de tempos em tempos se o CAS decidiu (D-28). Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
+    `docs/coleta/pedidos-africa.md`). Sudão 2026: conferir de tempos em tempos se o CAS decidiu (D-28).
+    Reconferência da revisão (10/12, `docs/revisao/reconferencia-2026-12-10.md`): os 3 consertos de antes de voltar a
+    coletar (datas, autores, regressões) feitos em 11/12; o resto ("junto com a próxima liga") vai com a `civ-1`. Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
     edições, RSSSF = Wikipédia), sem resposta do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -211,11 +213,25 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
   junho: a temporada é do ano de fim. Fase de depois da temporada (desempate, fase final) bem antes do fim da 1ª fase vai
   para o ano de fim. Exceções por liga no `ler_rsssf.py`: `ANO_UNICO`, `INICIO_TEMPORADA`, `ANO_FIM_DATAS` (rótulo de um
   ano que terminou no seguinte: Sudão 2000, Angola 1979) e `RETOMADA` (África do Sul 2019/20, Covid).
+- **Rodadas em ordem** (temporada de 12 meses ou mais, retomada depois da Covid ou de uma parada: Egito, Marrocos,
+  Sudão e Tunísia 2019/20): as rodadas andam para frente; rodada cuja data do meio (mediana de baixo: os adiados não
+  puxam) fica mais de 120 dias antes das rodadas de antes vai para o ano de fim, se lá fica em ordem (até 330 dias depois);
+  jogo do ano de início mais de 60 dias antes da própria rodada também, sem passar do fim da fase
+  (`_rodadas_em_ordem`, no fim do `acerta_anos`).
+- **Ano escrito no cabeçalho** ("[Oct 18, 2020]"): fica (`Jogo.ano_fixo`); a janela e a regra acima não mexem.
 - **Data com texto:** `rsssf_africa.data_com_texto` ("[Mar 26, Lukala]", "[Oct 28, replay of match Sep 16]", cabeçalho
   que continua na linha de baixo) e `rotulo_com_data` ("First leg [Mar 2]", "Final [Mar 23, ...]"); "[?]" deixa os jogos
   sem data. O cabeçalho de data vem antes da nota do jogo de cima.
 - **Autores:** `autores._limpa_jogador` separa minuto, acréscimo e pênalti ("90+1 pen", "51Pen", "41 (2 pen)") e anula o
-  jogo quando o "autor" é nota ("later", "?", "NB", "red card", data colada): melhor sem autor que com autor falso.
+  jogo quando o "autor" é nota: melhor sem autor que com autor falso. Revisto em 11/12 (RC5-079/080): a aspa do apelido
+  fica quando tem par ('"Patou" Kabangu Mulota', 'Mohamed Abdel Rahman "Henkesh"'); data de cabeçalho só com nome de
+  mês fechado ("Marchala 49" e "Ouichaoui 63]" não são data); a nota colada no fim sai sem anular o jogo
+  (`autores._corta_nota`: depois do "]", "due to", "result stood", cartão vermelho, "NB", "date?", "inferred"); item que é
+  só nota ("later", "date?") sai; lado só com autor desconhecido ("? (1st half)") fica sem autor e o outro lado vale;
+  grafias soltas ("Djabelkheir34", "71o.g", "82owngoal", "37epn", "~45", "35 seconds!"). O `gols_texto` (quando os
+  autores não fecham) é gravado sem a nota (`autores.sem_nota`).
+- **Nota em duas colunas** ("[Jun 16]        Police players, awarded 2-0 to Bandari?]"): a data vale para os jogos de
+  baixo e o resto completa a nota do jogo de cima, que ficou com o "[" aberto (RC5-087).
 - **Campeão em duas fontes:** `wiki_tabelas.campeoes()` lê a lista do artigo da liga (`_LISTA`: arquivo e seção;
   `TEMPORADA_WIKI` para rótulo que as regras não casam). O `importar.py` **para** quando o campeão da lista da RSSSF não é
   reconhecido e põe no log "campeão diferente na Wikipédia" ou "campeão da Wikipédia não reconhecido": toda divergência

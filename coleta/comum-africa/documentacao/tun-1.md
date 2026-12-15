@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 109, de 1907 a 2025/26; 54 sem jogos.
-- **Jogos:** 8322 (8309 com placar); **gols:** 17617; **gols com autor:** 780 (4%); **cartões:** 0.
+- **Jogos:** 8322 (8309 com placar); **gols:** 17617; **gols com autor:** 777 (4%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 71 edições com artilheiro (82 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1118 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c473fc96.
+- **No banco:** sim; **último commit do pacote:** c473fc96.
 - **Observação da competição:** 1ª divisão tunisiana (hoje Ligue Professionnelle 1) de 1907 a 2025/26, com a era colonial (campeonato da USFSA até 1920/21 e da Liga da Tunísia de 1921/22 a 1954/55), que a contagem oficial inclui. Sem as temporadas sem competição; 1951/52 (abandonado) entra sem campeão. Pontos 3-2-1 até 1985/86, 4-2-1 de 1986/87 a 1991/92, 2-1-0 de 1992/93 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -545,7 +545,7 @@ ano_inicio da temporada.
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tun-1.md`):
 
 - TUN1-001 (media) C datas (ano errado) — 2001/02, 2007/08, 2010/11, 2011/12, 2012/13, 2018/19, 2019/20, 2020/21, 2022/23, 2024/25: transfermarkt: 2010/11 106 de 182 jogos só com o ano diferente, 2020/21 132 de 156, 2024/25 118 de 210; nas temporadas sem o defeito as datas batem (2005/06 181 de 182, 2015/16 238 de 240) | SUGESTÃO: acerto de ano pelo 
-- TUN1-002 (baixa) C jogos (cobertura: fonte nova) — 1955/56, 1956/57, 1962/63, 1981/82, 1983/84, 1984/85, 1985/86, 1986/87: A Wikipédia fr de cada temporada tem a tabela de confrontos completa (1.306 placares; cita kawarji.com e a RSSSF); onde o pacote tem jogos, a mesma tabela bate (1987/88 a 1995/96: 1.635 de 1.638 iguais) | SUGESTÃO: impor
+- RC5-073 (media) C datas (ano errado; regressão do acerto de ano) — 2010/11; 2019/20; 1986/87: tm TUN1 2010: 'CA Bizertin x CS Hammam-Lif 2011-07-03' (21 casados só com o ano diferente); tm TUN1 2019 e RSSSF tun2020 (rodada 18 '[Aug 8]' depois da parada da Covid): 54 casados em 2020; RSSSF tun87 'Round 26: 04/07/8
 
 ## 10. Arquivos e comandos
 

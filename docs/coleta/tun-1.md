@@ -107,7 +107,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 | 2007/08 | 14 | 186 (186) | 374 | 2 | 1 / 0 | Club Africain | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 358 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2009/10 | 14 | 182 (182) | 416 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
-| 2010/11 | 14 | 182 (182) | 402 | 385 | 1 / 0 | Espérance de Tunis | pontos corridos |
+| 2010/11 | 14 | 182 (182) | 402 | 382 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2011/12 | 16 | 240 (240) | 560 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2012/13 | 16 | 130 (130) | 276 | 0 | 3 / 0 | CS Sfaxien | 2 grupos + jogos de classificação + fase final |
 | 2013/14 | 16 | 240 (240) | 440 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
@@ -550,7 +550,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 - decidido fora de campo — Olympique Béja EOG Kram (2004-08-27): awarded 0-2; originally 2-1;
 - decidido fora de campo — EOG Kram EGS Gafsa (2005-03-06): awarded 0-2; originally 1-0;
 - decidido fora de campo — CA Bizertin ES Zarzis (2005-04-17): awarded 0-2; originally 2-1, Bizerte
-- decidido fora de campo — Olympique Béja Club Africain (2005-04-24): awarded 0-2; abandoned at 0-1 in 85'
+- decidido fora de campo — Olympique Béja Club Africain (2005-04-24): awarded 0-2; abandoned at 0-1 in 85' own players
 
 ### 2005/06
 
@@ -590,7 +590,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 2010/11
 
-- ogol: 161 jogos casados (edição 15782 do ogol, 182 jogos)
+- ogol: 182 jogos casados (edição 15782 do ogol, 182 jogos)
 - placar diferente no ogol — Olympique Béja x AS Marsa (2011-04-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - data diferente no ogol — ES Zarzis x Stade Tunisien: RSSSF 2011-05-12, ogol 2011-05-08; fica a da RSSSF
 - decidido fora de campo — AS Marsa Stade Tunisien (2011-06-29): awarded 0-2; actual score 1-1
@@ -629,7 +629,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 - decidido fora de campo — CA Bizertin JS Kairouan (2015-10-16): awarded 2-0, originally 1-1; Kairouan used
 - decidido fora de campo — EO Sidi Bouzid Espérance de Tunis (2015-12-16): awarded 0-2; abandoned at 0-2
 - decidido fora de campo — AS Kasserine AS Marsa (2016-05-08): awarded 0-2; originally 3-1; AS Kasserine
-- decidido fora de campo — ES Zarzis JS Kairouan (2016-05-15): awarded 0-2; originally 0-0; Espérance de Zarzis
+- decidido fora de campo — ES Zarzis JS Kairouan (2016-05-15): awarded 0-2; originally 0-0; Espérance de Zarzis fielded ineligible player
 - decidido fora de campo — ES Métlaoui Stade Tunisien (2016-05-29): awarded 2-0, Stade dns
 - decidido fora de campo — Stade Tunisien US Ben Guerdane (2016-06-09): awarded 0-2, Stade dns
 - decidido fora de campo — CS Hammam-Lif Stade Tunisien (2016-06-12): awarded 2-0, Stade dns
@@ -660,7 +660,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 
 ### 2019/20
 
-- ogol: 119 jogos casados (edição 136688 do ogol, 182 jogos)
+- ogol: 182 jogos casados (edição 136688 do ogol, 182 jogos)
 
 ### 2020/21
 
@@ -676,7 +676,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 - placar diferente no ogol — ES Métlaoui x CA Bizertin (2023-05-14): RSSSF 0-0, ogol 0-2; fica o da RSSSF
 - decidido fora de campo — Stade Tunisien Étoile du Sahel (2023-02-02): awarded 0-2; abandoned at 0-1 in 69' due
 - decidido fora de campo — US Ben Guerdane CS Sfaxien (2023-04-16): awarded 2-0; originally 1-2, Sfaxien
-- decidido fora de campo — Olympique Béja Club Africain (2023-05-31): awarded 0-2; abandoned at 0-0
+- decidido fora de campo — Olympique Béja Club Africain (2023-05-31): awarded 0-2; abandoned at 0-0 in 19' due to crowd trouble
 
 ### 2023/24
 

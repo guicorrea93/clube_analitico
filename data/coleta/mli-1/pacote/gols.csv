@@ -1,4 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2000-01-0006,AS Nianan,played,,,normal,RSSSF
 2007-08-0001,Centre Salif Keita,Mahamadou Sow,7,,normal,RSSSF
 2007-08-0001,Centre Salif Keita,Mahamane Abdramane Traoré,10,,normal,RSSSF
 2007-08-0002,CO Bamako,Mahamadou Kébé,39,,normal,RSSSF
@@ -383,6 +384,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0053,USFAS,oumani Diabaté,80,,normal,RSSSF
 2009-10-0053,Jeanne d'Arc FC,Bougadary Fomba,3,,normal,RSSSF
 2009-10-0053,Jeanne d'Arc FC,Bougadary Fomba,37,,normal,RSSSF
+2009-10-0065,AS Police,Boubacar Diamouténé,40,,normal,RSSSF
+2009-10-0065,AS Police,Boubacar Diamouténé,55,,normal,RSSSF
 2009-10-0066,Onze Créateurs,Oulaï Jean Paul,37,,contra,RSSSF
 2009-10-0066,Onze Créateurs,Boubacar Bamba,50,,normal,RSSSF
 2009-10-0066,AS Réal,Kalifa Coulibaly,40,,normal,RSSSF
@@ -393,6 +396,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0075,AS Police,Claude Traoré,5,,normal,RSSSF
 2009-10-0075,CO Bamako,Moussa Tigana,15,,normal,RSSSF
 2009-10-0075,CO Bamako,Amadou Diamouténé,22,,normal,RSSSF
+2009-10-0076,Djoliba AC,Stéphane N Gonlébé,19,,normal,RSSSF
+2009-10-0076,Djoliba AC,Moussa Diop,70,,normal,RSSSF
 2009-10-0083,CO Bamako,Moussa Tigana,10,,normal,RSSSF
 2009-10-0084,Onze Créateurs,Adama Traoré,25,,normal,RSSSF
 2009-10-0084,Djoliba AC,Karim Sogoba,81,,normal,RSSSF

@@ -277,6 +277,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0075,Sporting de Cabinda,Mbunga,8,,normal,RSSSF
 2005-0075,Interclube,George,35,,normal,RSSSF
 2005-0075,Interclube,Miloy,41,,normal,RSSSF
+2005-0076,Académica do Lobito,César Caná,1,,normal,RSSSF
+2005-0076,Académica do Lobito,Marchala,49,,normal,RSSSF
 2005-0077,Sagrada Esperança,Santana,29,,normal,RSSSF
 2005-0077,Sagrada Esperança,Bondoso,47,,normal,RSSSF
 2005-0078,Benfica de Luanda,Nato Faial,46,,normal,RSSSF
@@ -307,6 +309,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0094,ASA de Luanda,Love Kabungula,81,,penalti,RSSSF
 2005-0097,Benfica de Luanda,N'Do,1,,normal,RSSSF
 2005-0097,Benfica de Luanda,Avelino,55,,normal,RSSSF
+2005-0099,Petro de Luanda,Maciala,30,,contra,RSSSF
 2005-0100,Benfica de Luanda,Ndó,16,,normal,RSSSF
 2005-0100,Benfica de Luanda,Paíto,54,,penalti,RSSSF
 2005-0100,Benfica de Luanda,Sérgio,75,,normal,RSSSF
@@ -366,15 +369,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0150,Atlético do Namibe,Neruda,61,,normal,RSSSF
 2005-0150,Benfica de Luanda,Nelo,54,,normal,RSSSF
 2005-0150,Benfica de Luanda,Jorge,72,,penalti,RSSSF
+2005-0152,Desportivo da Huíla,Bena,,,normal,RSSSF
+2005-0152,Desportivo da Huíla,Bena,54,,normal,RSSSF
+2005-0152,Desportivo da Huíla,António,82,,normal,RSSSF
 2005-0153,Sporting do Bié,Sébua,29,,normal,RSSSF
 2005-0153,Sagrada Esperança,Maninho Loide,51,,normal,RSSSF
 2005-0153,Sagrada Esperança,Andia,68,,normal,RSSSF
 2005-0153,Sagrada Esperança,Fatite,80,,normal,RSSSF
+2005-0154,ASA de Luanda,Kikas,56,,contra,RSSSF
+2005-0154,ASA de Luanda,Love,62,,penalti,RSSSF
 2005-0155,Sagrada Esperança,Chinho,57,,normal,RSSSF
 2005-0156,Sporting de Cabinda,Mbunga,34,,normal,RSSSF
 2005-0156,1º de Agosto,Delgado,78,,normal,RSSSF
 2005-0156,1º de Agosto,Henri Milanzi,87,,normal,RSSSF
 2005-0157,ASA de Luanda,Love Kabungula,55,,normal,RSSSF
+2005-0158,Académica do Lobito,Botale,9,,normal,RSSSF
+2005-0158,Académica do Lobito,Wetshi,82,,contra,RSSSF
+2005-0158,Interclube,Miloy,73,,normal,RSSSF
 2005-0160,Petro de Luanda,Romulo,3,,normal,RSSSF
 2005-0160,Atlético do Namibe,Tino,17,,normal,RSSSF
 2005-0161,Benfica de Luanda,Macabi,24,,normal,RSSSF
@@ -409,6 +420,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0178,1º de Agosto,Danny,57,,normal,RSSSF
 2005-0178,1º de Agosto,Henri Milenzi,61,,normal,RSSSF
 2005-0178,Desportivo da Huíla,Helder,23,,penalti,RSSSF
+2005-0179,Sagrada Esperança,Lebo Lebo,1,,normal,RSSSF
 2005-0182,Atlético do Namibe,Nelo,8,,normal,RSSSF
 2005-0182,Atlético do Namibe,Kapiki,9,,normal,RSSSF
 2011-0001,Benfica de Luanda,Mansapa,,,normal,RSSSF

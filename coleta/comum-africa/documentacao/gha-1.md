@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 65, de 1958 a 2025/26; 39 sem jogos.
-- **Jogos:** 6069 (6038 com placar); **gols:** 12631; **gols com autor:** 292 (2%); **cartões:** 0.
+- **Jogos:** 6069 (6038 com placar); **gols:** 12631; **gols com autor:** 295 (2%); **cartões:** 0.
 - **Clubes:** 137; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1069 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c473fc96.
+- **No banco:** sim; **último commit do pacote:** c473fc96.
 - **Observação da competição:** 1ª divisão ganesa (hoje Ghana Premier League) de 1958 a 2025/26, como a lista de campeões da RSSSF, sem o campeonato não oficial de 1956 e sem a competição especial de 2019 (não foi liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1993/94 (fora 1989/90) e 3-1-0 desde 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 9 | 391 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2136 | 100% | 0% | 100% | 0% | 0% | 0% | 6% | 0.0 |
+| 2000s | 10 | 2136 | 100% | 0% | 100% | 0% | 0% | 0% | 7% | 0.0 |
 | 2010s | 9 | 1699 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1843 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -411,7 +411,7 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gha-1.md`):
 
-- GHA1-001 (alta) A vice / B classificação (Upper League ignorada) — 1969; 1970: RSSSF ghahist, seções 1969 e 1970: 'season was played in 6 [8] zonal regional leagues, called Lower League, from each of which 2 clubs qualified for the Upper League'. Upper League 1969: 1.Asante Kotoko 22 14 2 6 51-29 3
+- RC5-085 (media) C datas (ano errado e data herdada) — 2004/05: RSSSF gha04 ('Ghana 2004'): Round 1 [May 23] (2004), Round 4 [Sep 18]...; 'Championship Playoff [Apr 3, 2005, Ohene Djan...; att: 40,000]' (cabeçalho partido em duas linhas); 'Relegation Playoff [Dec 19, ...]' depois da 
 
 ## 10. Arquivos e comandos
 

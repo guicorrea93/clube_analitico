@@ -4,8 +4,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0002,Black Leopards,Ryan Hartslief,,,normal,RSSSF
 2002-03-0002,Golden Arrows,Tsepo Ntsoane,,,normal,RSSSF
 2002-03-0002,Golden Arrows,Siyabonga Khanyile,,,normal,RSSSF
+2002-03-0003,Jomo Cosmos,Essau Kanyenda,46,,normal,RSSSF
+2002-03-0003,Jomo Cosmos,Sam Magalefa,71,,normal,RSSSF
+2002-03-0003,Santos (África do Sul),Mxolisi Mchunu,37,,normal,RSSSF
+2002-03-0003,Santos (África do Sul),David Notoane,54,,normal,RSSSF
+2002-03-0003,Santos (África do Sul),Jean-Marc Ithier,82,,normal,RSSSF
+2002-03-0004,Moroka Swallows,Gavin Manuel,6,,normal,RSSSF
+2002-03-0004,Moroka Swallows,Sbongakonke Ndlovu,39,,normal,RSSSF
 2002-03-0008,Golden Arrows,Lesley Langa,79,,normal,RSSSF
 2002-03-0008,Jomo Cosmos,Manuel Ticotico Bucuane,3,,normal,RSSSF
+2002-03-0009,African Wanderers,Mduduzi Mdladla,17,,normal,RSSSF
+2002-03-0009,African Wanderers,Tholomuzzi Blose,43,,penalti,RSSSF
+2002-03-0009,Black Leopards,Jaconia Cibi,11,,normal,RSSSF
 2002-03-0010,Dynamos (África do Sul),Jackie Ledwaba,45,,normal,RSSSF
 2002-03-0010,Dynamos (África do Sul),Jackie Ledwaba,48,,normal,RSSSF
 2002-03-0011,Santos (África do Sul),Fees Moloi,85,,normal,RSSSF
@@ -15,6 +25,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0013,Wits University,Leonard Casner,9,,normal,RSSSF
 2002-03-0014,Manning Rangers,Alton Meiring,77,,normal,RSSSF
 2002-03-0014,Golden Arrows,Bonang Ngaka,44,,normal,RSSSF
+2002-03-0015,Jomo Cosmos,Essau Kanyenda,8,,normal,RSSSF
+2002-03-0015,Jomo Cosmos,Essau Kanyenda,17,,normal,RSSSF
+2002-03-0015,Jomo Cosmos,Essau Kanyenda,44,,normal,RSSSF
+2002-03-0015,Jomo Cosmos,Manuel Bucuane,25,,normal,RSSSF
 2002-03-0016,Black Leopards,Jafta Mabosho,1,,normal,RSSSF
 2002-03-0016,Black Leopards,Albert Mushadu,50,,normal,RSSSF
 2002-03-0017,Hellenic,Mercelinho Fransch,48,,normal,RSSSF
@@ -24,6 +38,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0018,Dynamos (África do Sul),Tumi Ledingoane,80,,normal,RSSSF
 2002-03-0018,Dynamos (África do Sul),Luke Jukulile,86,,normal,RSSSF
 2002-03-0018,Dynamos (África do Sul),Luke Jukulile,88,,normal,RSSSF
+2002-03-0019,Golden Arrows,Thulani Ndlovu,80,,normal,RSSSF
+2002-03-0019,Golden Arrows,Siyabonga Khanyile,84,,penalti,RSSSF
+2002-03-0019,Bush Bucks,Wilfred Mugeyi,46,,penalti,RSSSF
 2002-03-0020,Santos (África do Sul),Ricardo Manetti,8,,normal,RSSSF
 2002-03-0020,Mamelodi Sundowns,Godfrey Sapula,36,,normal,RSSSF
 2002-03-0020,Mamelodi Sundowns,Paulos Masehe,83,,normal,RSSSF
@@ -47,6 +64,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0028,Mamelodi Sundowns,Mavimbela,36,,normal,RSSSF
 2002-03-0029,African Wanderers,Njinga Mathebula,59,,normal,RSSSF
 2002-03-0029,Manning Rangers,Regan Stuart,3,,normal,RSSSF
+2002-03-0030,Dynamos (África do Sul),Joel Seroba,89,,normal,RSSSF
 2002-03-0031,Manning Rangers,Alton Meiring,16,,normal,RSSSF
 2002-03-0031,Manning Rangers,Alton Meiring,35,,normal,RSSSF
 2002-03-0031,Manning Rangers,Gilbert Mushangazhike,30,,normal,RSSSF
@@ -75,6 +93,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0044,Moroka Swallows,Japhet Zwane,47,,normal,RSSSF
 2002-03-0044,Moroka Swallows,Warren Lewis,76,,normal,RSSSF
 2002-03-0044,Moroka Swallows,Samuel Ngobeni,90,,normal,RSSSF
+2002-03-0045,Santos (África do Sul),Thokozani Xaba,29,,normal,RSSSF
+2002-03-0045,Dynamos (África do Sul),Joel Seroba,53,,normal,RSSSF
 2002-03-0046,SuperSport United,Themba Mnguni,13,,normal,RSSSF
 2002-03-0046,SuperSport United,Abram Raselamane,46,,normal,RSSSF
 2002-03-0047,Orlando Pirates,Benedict Vilakasi,25,,normal,RSSSF
@@ -98,6 +118,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0058,Orlando Pirates,Hleza Mofedi,8,,normal,RSSSF
 2002-03-0058,Orlando Pirates,Sibusiso Mazibuko,39,,normal,RSSSF
 2002-03-0058,Orlando Pirates,Lesley Manyathela,86,,normal,RSSSF
+2002-03-0059,Dynamos (África do Sul),Josam Ndou,33,,normal,RSSSF
+2002-03-0059,Dynamos (África do Sul),Luke Jukulile Petros,41,,normal,RSSSF
+2002-03-0059,Golden Arrows,Siyabonga Khanyile,90,,penalti,RSSSF
 2002-03-0060,Mamelodi Sundowns,Simba Marumo,87,,normal,RSSSF
 2002-03-0061,Golden Arrows,Siyabonga Khanyile,21,,normal,RSSSF
 2002-03-0061,Golden Arrows,Ryan Hodgskin,84,,contra,RSSSF
@@ -124,6 +147,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0070,Hellenic,Daniel Matsau,7,,normal,RSSSF
 2002-03-0071,Santos (África do Sul),David Mabeta,61,,normal,RSSSF
 2002-03-0071,Santos (África do Sul),Fees Moloi,71,,normal,RSSSF
+2002-03-0072,Cape Town Spurs,Nathan Paulse,46,,normal,RSSSF
+2002-03-0072,Cape Town Spurs,Nathan Paulse,58,,normal,RSSSF
+2002-03-0072,Black Leopards,Christopher Netshidzivhe,11,,penalti,RSSSF
+2002-03-0072,Black Leopards,Sibusiso Dlamini,47,,normal,RSSSF
+2002-03-0072,Black Leopards,Jafta Mabosho,88,,normal,RSSSF
 2002-03-0073,Dynamos (África do Sul),Frank Makua,50,,normal,RSSSF
 2002-03-0073,Dynamos (África do Sul),Frank Makua,63,,normal,RSSSF
 2002-03-0073,Dynamos (África do Sul),Frank Makua,88,,normal,RSSSF
@@ -139,6 +167,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0077,Dynamos (África do Sul),Frank Makua,33,,normal,RSSSF
 2002-03-0078,Jomo Cosmos,Eric Bhamuza Sono,80,,normal,RSSSF
 2002-03-0078,Black Leopards,Sibusiso Dlamini,70,,normal,RSSSF
+2002-03-0079,Golden Arrows,Mabhuda Khanyeza,52,,normal,RSSSF
+2002-03-0079,Cape Town Spurs,Nhlanhla Mncube,44,,contra,RSSSF
+2002-03-0079,Cape Town Spurs,Rowan Hendricks,83,,normal,RSSSF
 2002-03-0080,SuperSport United,Phill Evans,35,,penalti,RSSSF
 2002-03-0080,SuperSport United,Abram Raselemane,79,,normal,RSSSF
 2002-03-0080,Manning Rangers,Liswa Nduti,13,,normal,RSSSF
@@ -183,12 +214,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0099,Bush Bucks,Mulumba Mukeba,74,,normal,RSSSF
 2002-03-0099,Cape Town Spurs,Yanga Gcilishe,10,,normal,RSSSF
 2002-03-0099,Cape Town Spurs,Yanga Gcilishe,25,,normal,RSSSF
+2002-03-0100,Black Leopards,Papi Gama,76,,penalti,RSSSF
+2002-03-0100,Dynamos (África do Sul),Kenneth Motshumi,39,,normal,RSSSF
+2002-03-0100,Dynamos (África do Sul),Joel Seroba,67,,normal,RSSSF
 2002-03-0101,Golden Arrows,Mabhupi Khanyeza,32,,normal,RSSSF
 2002-03-0102,Hellenic,Gareth Ncaca,14,,normal,RSSSF
 2002-03-0102,Hellenic,Daniel Matsau,44,,normal,RSSSF
 2002-03-0102,Hellenic,Koena Mathopa,84,,normal,RSSSF
 2002-03-0102,Hellenic,Koena Mathopa,90,,normal,RSSSF
 2002-03-0103,Moroka Swallows,Japhet Zwane,19,,normal,RSSSF
+2002-03-0105,Mamelodi Sundowns,Hareaipha Simba Marumo,14,,normal,RSSSF
+2002-03-0105,Mamelodi Sundowns,Carlo Scott,82,,normal,RSSSF
+2002-03-0106,Santos (África do Sul),Tyrone Arendse,29,,normal,RSSSF
+2002-03-0106,Santos (África do Sul),Peter Kirstein,80,,normal,RSSSF
+2002-03-0106,Black Leopards,Sibusiso Dlamini,66,,normal,RSSSF
 2002-03-0107,Moroka Swallows,Japhet Zwane,56,,normal,RSSSF
 2002-03-0107,Moroka Swallows,Papi Mbhele,90,,normal,RSSSF
 2002-03-0108,SuperSport United,Dennis Masina,20,,normal,RSSSF
@@ -210,6 +249,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0113,Santos (África do Sul),Musa Otieno-Ongao,30,,normal,RSSSF
 2002-03-0114,SuperSport United,Denis Masina,34,,normal,RSSSF
 2002-03-0114,Orlando Pirates,Hleza Mofedi,45,,normal,RSSSF
+2002-03-0115,Golden Arrows,Siza Dlamini,69,,normal,RSSSF
+2002-03-0115,Golden Arrows,Siza Dlamini,73,,normal,RSSSF
+2002-03-0115,Black Leopards,Sibusiso Dlamini,20,,penalti,RSSSF
+2002-03-0115,Black Leopards,Richard Lishivha,25,,normal,RSSSF
 2002-03-0116,SuperSport United,Phil Evans,38,,penalti,RSSSF
 2002-03-0116,Cape Town Spurs,Grant Igesund,47,,normal,RSSSF
 2002-03-0116,Cape Town Spurs,Shane Poggenpoel,77,,normal,RSSSF
@@ -230,6 +273,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0122,Bush Bucks,Mulumba Mukeba,26,,normal,RSSSF
 2002-03-0122,Bush Bucks,Thobela Bikwane,65,,normal,RSSSF
 2002-03-0122,Dynamos (África do Sul),Joel Seroba,55,,normal,RSSSF
+2002-03-0123,Cape Town Spurs,Nathan Paulse,16,,normal,RSSSF
 2002-03-0124,Manning Rangers,Alton Meiring,73,,normal,RSSSF
 2002-03-0124,Santos (África do Sul),Musa Otieno,18,,normal,RSSSF
 2002-03-0127,Golden Arrows,Siza Dlamini,73,,normal,RSSSF
@@ -240,6 +284,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0130,Kaizer Chiefs,Stanton Fredericks,39,,normal,RSSSF
 2002-03-0130,Kaizer Chiefs,Kabamba Musasa,83,,normal,RSSSF
 2002-03-0131,Bush Bucks,William Lerefolo,90,,normal,RSSSF
+2002-03-0132,African Wanderers,Andrew Rabutla,50,,contra,RSSSF
+2002-03-0132,African Wanderers,Samuel Tabane,59,,normal,RSSSF
+2002-03-0132,Jomo Cosmos,Russel Mwafurlirwa,45,,normal,RSSSF
 2002-03-0133,Hellenic,Daniel Matsau,17,,normal,RSSSF
 2002-03-0133,Hellenic,Makwinji Soma-Phiri,20,,normal,RSSSF
 2002-03-0134,Manning Rangers,Kerryn Jordan,5,,normal,RSSSF
@@ -254,12 +301,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0138,Orlando Pirates,Lesely Manyathela,62,,normal,RSSSF
 2002-03-0139,Dynamos (África do Sul),Kenneth Motsumi,16,,normal,RSSSF
 2002-03-0139,Dynamos (África do Sul),Irvin Zwane,84,,normal,RSSSF
+2002-03-0140,Manning Rangers,Sipho Ndzuzo,82,,normal,RSSSF
+2002-03-0140,Manning Rangers,Gilbert Mushangazhike,90,,normal,RSSSF
+2002-03-0140,African Wanderers,James Mothibi,16,,normal,RSSSF
+2002-03-0141,Black Leopards,Christopher Netshidzivhe,75,,normal,RSSSF
 2002-03-0142,Golden Arrows,Elliot Khanyeza,55,,penalti,RSSSF
 2002-03-0143,Wits University,Stuart Murisa,40,,normal,RSSSF
 2002-03-0143,Wits University,Stuart Murisa,68,,normal,RSSSF
 2002-03-0144,Jomo Cosmos,Manuel Tico-Tico Bucuane,60,,normal,RSSSF
 2002-03-0144,Jomo Cosmos,Manuel Tico-Tico Bucuane,85,,normal,RSSSF
 2002-03-0144,Hellenic,William Naughty Mokoena,89,,normal,RSSSF
+2002-03-0145,Moroka Swallows,Japhet Zwane,19,,normal,RSSSF
+2002-03-0145,Moroka Swallows,Lucas Sebona,27,,normal,RSSSF
+2002-03-0145,Moroka Swallows,Lucas Sebona,90,,normal,RSSSF
+2002-03-0145,SuperSport United,Phil Evans,31,,penalti,RSSSF
 2002-03-0146,Santos (África do Sul),Jean-Marc Ithier,54,,normal,RSSSF
 2002-03-0147,Mamelodi Sundowns,Charles Motlohi,7,,normal,RSSSF
 2002-03-0147,Mamelodi Sundowns,Victor dos Santos,63,,normal,RSSSF
@@ -316,8 +371,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0170,Golden Arrows,Mabhudi Khanyeza,10,,normal,RSSSF
 2002-03-0170,Golden Arrows,Mabhudi Khanyeza,89,,normal,RSSSF
 2002-03-0170,Kaizer Chiefs,David Kannemeyer,52,,normal,RSSSF
+2002-03-0171,Cape Town Spurs,Brent Carelse,76,,penalti,RSSSF
+2002-03-0171,Santos (África do Sul),Tyron Arendse,31,,normal,RSSSF
+2002-03-0171,Santos (África do Sul),Junaid Hartley,43,,contra,RSSSF
+2002-03-0171,Santos (África do Sul),Jean-Marc Ithier,45,,normal,RSSSF
 2002-03-0172,Jomo Cosmos,Russel Mwafulirwa,16,,normal,RSSSF
 2002-03-0172,SuperSport United,Peter Khoabane,58,,normal,RSSSF
+2002-03-0173,Kaizer Chiefs,Stanton Fredericks,16,,normal,RSSSF
+2002-03-0173,Kaizer Chiefs,Kabamba Musasa,26,,normal,RSSSF
+2002-03-0173,Kaizer Chiefs,Kabamba Musasa,90,,normal,RSSSF
+2002-03-0173,Kaizer Chiefs,Patrick Mabedi,85,,penalti,RSSSF
+2002-03-0173,Moroka Swallows,Samuel Ngobeni,9,,normal,RSSSF
+2002-03-0173,Moroka Swallows,Gary McNab,52,,normal,RSSSF
 2002-03-0174,Manning Rangers,Dale Studzinski,28,,normal,RSSSF
 2002-03-0174,Black Leopards,Sibusiso Dlamini,67,,normal,RSSSF
 2002-03-0174,Black Leopards,Japhta Mabosho,75,,normal,RSSSF
@@ -338,6 +403,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0179,African Wanderers,Mduduzi Mdladla,28,,normal,RSSSF
 2002-03-0179,African Wanderers,Mbopha Mthembu,81,,normal,RSSSF
 2002-03-0181,Manning Rangers,Alton Meiring,62,,normal,RSSSF
+2002-03-0182,Golden Arrows,Effort Sithole,9,,normal,RSSSF
+2002-03-0182,Golden Arrows,Mabhudi Khanyeza,88,,normal,RSSSF
+2002-03-0182,Dynamos (África do Sul),Lucky Maleka,35,,normal,RSSSF
 2002-03-0183,Black Leopards,Sibusiso Dlamini,6,,normal,RSSSF
 2002-03-0183,Black Leopards,Dumisani Mpofu,43,,contra,RSSSF
 2002-03-0183,Black Leopards,Vhonani Mulaudzi,65,,normal,RSSSF
@@ -355,6 +423,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0187,Wits University,Benson Mhlongo,62,,normal,RSSSF
 2002-03-0187,Wits University,Meshack Tsotetsi,85,,normal,RSSSF
 2002-03-0187,Wits University,Sipho Mngomezulu,87,,normal,RSSSF
+2002-03-0188,Jomo Cosmos,Essau Kanyenda,62,,normal,RSSSF
+2002-03-0188,Manning Rangers,Regan Stuart,55,,normal,RSSSF
+2002-03-0188,Manning Rangers,Sisa Nombe,61,,normal,RSSSF
 2002-03-0189,Orlando Pirates,Benedict Vilakazi,38,,normal,RSSSF
 2002-03-0190,Cape Town Spurs,Nathan Paulse,24,,normal,RSSSF
 2002-03-0190,Moroka Swallows,Adam Ndlovu,49,,normal,RSSSF
@@ -365,11 +436,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0194,Kaizer Chiefs,John Shoes Moshoeu,70,,normal,RSSSF
 2002-03-0194,Kaizer Chiefs,David Radebe,78,,normal,RSSSF
 2002-03-0195,Santos (África do Sul),Jean Marc-Ithier,59,,normal,RSSSF
+2002-03-0196,Manning Rangers,Orlin Powell,76,,normal,RSSSF
+2002-03-0196,SuperSport United,Phil Evans,15,,normal,RSSSF
+2002-03-0196,SuperSport United,Cavann Sibeko,66,,normal,RSSSF
 2002-03-0197,Bush Bucks,Mulumba Mukeba,40,,normal,RSSSF
 2002-03-0197,Jomo Cosmos,Russell Mwafulirwa,10,,normal,RSSSF
 2002-03-0198,Mamelodi Sundowns,Victor dos Santos,40,,normal,RSSSF
 2002-03-0198,Mamelodi Sundowns,Victor dos Santos,55,,normal,RSSSF
+2002-03-0200,Orlando Pirates,Lesley Manyathela,12,,normal,RSSSF
+2002-03-0200,Orlando Pirates,Lesley Manyathela,26,,normal,RSSSF
+2002-03-0200,Orlando Pirates,Gift Leremi,90,,normal,RSSSF
 2002-03-0201,Hellenic,Daniel Matsau,44,,normal,RSSSF
+2002-03-0202,Black Leopards,Dingaan Masanabo,49,,normal,RSSSF
+2002-03-0202,Black Leopards,Dingaan Masanabo,90,,normal,RSSSF
+2002-03-0202,Black Leopards,Wonder Nhleko,64,,normal,RSSSF
 2002-03-0203,Manning Rangers,Fernando Marcia,30,,normal,RSSSF
 2002-03-0204,SuperSport United,Chris Mwamba,90,,normal,RSSSF
 2002-03-0204,Golden Arrows,Vumile Gumbi,17,,normal,RSSSF
@@ -378,6 +458,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0205,Santos (África do Sul),Jonathan Solomons,59,,normal,RSSSF
 2002-03-0205,Santos (África do Sul),David Notoane,86,,normal,RSSSF
 2002-03-0206,Jomo Cosmos,Russell Mwafulirwa,69,,normal,RSSSF
+2002-03-0207,Orlando Pirates,Jimmy Kauleza,67,,normal,RSSSF
 2002-03-0208,Black Leopards,Christopher Netshidzivhe,13,,penalti,RSSSF
 2002-03-0208,Black Leopards,Dingaane Masanabo,18,,normal,RSSSF
 2002-03-0208,Black Leopards,Dingaane Masanabo,66,,normal,RSSSF
@@ -413,6 +494,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0225,SuperSport United,Chris Mwamba,40,,normal,RSSSF
 2002-03-0225,SuperSport United,Abram Raselemane,55,,normal,RSSSF
 2002-03-0226,Cape Town Spurs,Hilton Jordaan,11,,contra,RSSSF
+2002-03-0227,Orlando Pirates,Jimmy Kauleza,18,,normal,RSSSF
+2002-03-0227,Orlando Pirates,Hleza Mofedi,38,,normal,RSSSF
+2002-03-0227,African Wanderers,James Mothibi,11,,normal,RSSSF
 2002-03-0228,Jomo Cosmos,Betu Tshimanga,10,,normal,RSSSF
 2002-03-0228,Moroka Swallows,Abraham Isaks,51,,normal,RSSSF
 2002-03-0228,Moroka Swallows,Lucas Sebona,56,,normal,RSSSF
@@ -460,6 +544,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0240,Jomo Cosmos,Russel Mwafulirwa,23,,normal,RSSSF
 2002-03-0240,Jomo Cosmos,Bamuza Sono,84,,normal,RSSSF
 2003-04-0001,Manning Rangers,Alton Meiring,52,,normal,RSSSF
+2003-04-0002,Wits University,Sipho Mngomezulu,70,,normal,RSSSF
 2003-04-0004,Kaizer Chiefs,John 'Shoes' Moshoeu,45,3,normal,RSSSF
 2003-04-0004,Kaizer Chiefs,Patrick Mayo,46,,normal,RSSSF
 2003-04-0005,Jomo Cosmos,Manuel 'Tico-Tico' Bucuane,42,,normal,RSSSF
@@ -475,6 +560,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0009,Platinum Stars,Oscar Ntwagae,49,,normal,RSSSF
 2003-04-0009,Golden Arrows,Peace Gumbi,52,,normal,RSSSF
 2003-04-0009,Golden Arrows,Mabhudi Khenyeza,80,,normal,RSSSF
+2003-04-0010,Manning Rangers,Alton Meiring,27,,normal,RSSSF
+2003-04-0010,Manning Rangers,Welcome Mazibuko,55,,normal,RSSSF
+2003-04-0010,Hellenic,Russell Khuzwayo,52,,normal,RSSSF
 2003-04-0012,Jomo Cosmos,Samo Cuhna,59,,normal,RSSSF
 2003-04-0014,Dynamos (África do Sul),Adam Ndlovu,46,,normal,RSSSF
 2003-04-0014,Cape Town Spurs,Joseph Ngake,39,,normal,RSSSF
@@ -488,8 +576,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0017,SuperSport United,Dennis Masina,21,,normal,RSSSF
 2003-04-0017,SuperSport United,Abram Raselemane,25,,normal,RSSSF
 2003-04-0017,SuperSport United,Abram Raselemane,43,,normal,RSSSF
+2003-04-0019,Kaizer Chiefs,John 'Shoes' Moshoeu,29,,normal,RSSSF
+2003-04-0019,Kaizer Chiefs,John 'Shoes' Moshoeu,38,,normal,RSSSF
+2003-04-0019,Kaizer Chiefs,John 'Shoes' Moshoeu,80,,normal,RSSSF
+2003-04-0019,Kaizer Chiefs,Sibusiso Dlamini,63,,normal,RSSSF
+2003-04-0019,Kaizer Chiefs,Arthur Zwane,88,,normal,RSSSF
 2003-04-0021,Golden Arrows,Lucky Sibeko,36,,normal,RSSSF
 2003-04-0021,Golden Arrows,Thiyekile 'Ace' Gulwa,81,,normal,RSSSF
+2003-04-0022,Mamelodi Sundowns,Manqoba Ngwenya,71,,normal,RSSSF
+2003-04-0022,Platinum Stars,Surprise Moriri,90,1,normal,RSSSF
 2003-04-0023,Orlando Pirates,Steve Lekoelea,70,,normal,RSSSF
 2003-04-0024,Cape Town Spurs,Wilfred Mugeyi,65,,normal,RSSSF
 2003-04-0024,Cape Town Spurs,Cyrille Kitambala,76,,normal,RSSSF
@@ -504,15 +599,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0029,Jomo Cosmos,Innocent Ntsume,45,,normal,RSSSF
 2003-04-0030,Golden Arrows,Thiyekile Ace Gulwa,26,,normal,RSSSF
 2003-04-0030,Kaizer Chiefs,Jabu Pule,1,,normal,RSSSF
+2003-04-0032,Moroka Swallows,Molefi Ntsoelengoe,4,,contra,RSSSF
+2003-04-0032,Moroka Swallows,Peter Rabolele,40,,normal,RSSSF
+2003-04-0032,Moroka Swallows,Edzai Kasinauyo,84,,normal,RSSSF
 2003-04-0033,SuperSport United,Abram Raselemane,10,,normal,RSSSF
 2003-04-0033,Mamelodi Sundowns,Rotson Kilambe,77,,normal,RSSSF
+2003-04-0034,Orlando Pirates,Lucas Tlhomelang,8,,normal,RSSSF
+2003-04-0034,Orlando Pirates,Sibusiso Mazibuko,74,,normal,RSSSF
 2003-04-0035,AmaZulu,Innocent Mhlangu,46,,normal,RSSSF
 2003-04-0035,AmaZulu,Vincent Mathebula,90,2,normal,RSSSF
 2003-04-0035,Platinum Stars,Jabulani Nkosi,70,,normal,RSSSF
+2003-04-0036,Santos (África do Sul),Jean-Marc Ithier,42,,normal,RSSSF
+2003-04-0036,Santos (África do Sul),Marawaan Bantam,89,,normal,RSSSF
+2003-04-0036,Black Leopards,Christopher Netshidzivhe,45,,penalti,RSSSF
 2003-04-0037,Kaizer Chiefs,Sibusiso Dlamini,29,,normal,RSSSF
 2003-04-0039,Manning Rangers,Alton Meiring,12,,normal,RSSSF
 2003-04-0039,Moroka Swallows,Albert Kometsi,55,,normal,RSSSF
 2003-04-0039,Moroka Swallows,Lucas Sebona,80,,normal,RSSSF
+2003-04-0040,Wits University,Benson Mhlongo,30,,normal,RSSSF
+2003-04-0040,Wits University,Benson Mhlongo,67,,normal,RSSSF
+2003-04-0040,Wits University,Neil Winstanley,82,,normal,RSSSF
 2003-04-0041,Moroka Swallows,Lungisani Ndlela,48,,normal,RSSSF
 2003-04-0041,Moroka Swallows,Warren Lewis,52,,normal,RSSSF
 2003-04-0041,Moroka Swallows,Gary McNab,89,,penalti,RSSSF
@@ -536,11 +642,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0049,Wits University,Alois Bunjira,64,,normal,RSSSF
 2003-04-0049,Wits University,Ivan Winstanley,71,,normal,RSSSF
 2003-04-0049,Wits University,Paul Johnstone,75,,normal,RSSSF
+2003-04-0050,Moroka Swallows,Alois Ngwerume,76,,normal,RSSSF
 2003-04-0051,Dynamos (África do Sul),David Mathebula,80,,normal,RSSSF
 2003-04-0051,Mamelodi Sundowns,Frank Guela,70,,normal,RSSSF
 2003-04-0052,Kaizer Chiefs,Arthur Zwane,42,,normal,RSSSF
 2003-04-0053,Manning Rangers,Dale Studzinski,34,,normal,RSSSF
 2003-04-0053,Golden Arrows,Jason Lakaay,48,,normal,RSSSF
+2003-04-0054,Cape Town Spurs,Tsholola Tshinyama,64,,normal,RSSSF
+2003-04-0055,AmaZulu,Jackie Ledwaba,58,,normal,RSSSF
+2003-04-0055,AmaZulu,Emmanuel Ngobese,73,,normal,RSSSF
+2003-04-0055,Black Leopards,Mulondo Sikhwivhilu,33,,normal,RSSSF
+2003-04-0055,Black Leopards,Mulondo Sikhwivhilu,60,,normal,RSSSF
+2003-04-0055,Black Leopards,Mulondo Sikhwivhilu,78,,penalti,RSSSF
 2003-04-0056,Santos (África do Sul),Marawaan Bantam,25,,normal,RSSSF
 2003-04-0056,Santos (África do Sul),Marawaan Bantam,44,,normal,RSSSF
 2003-04-0056,Orlando Pirates,Joseph Makhanya,83,,normal,RSSSF
@@ -568,10 +681,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0073,Orlando Pirates,Gift Leremi,5,,normal,RSSSF
 2003-04-0073,Orlando Pirates,Hleza Mofedi,59,,normal,RSSSF
 2003-04-0073,Orlando Pirates,Benedict Vilakazi,66,,normal,RSSSF
+2003-04-0075,Jomo Cosmos,Manuel 'Tico-Tico' Bucuane,49,,normal,RSSSF
+2003-04-0075,Platinum Stars,Edward Williams,46,,normal,RSSSF
+2003-04-0075,Platinum Stars,Dingane Masanabo,59,,normal,RSSSF
 2003-04-0076,Black Leopards,Duncan Lechesa,14,,normal,RSSSF
 2003-04-0076,Black Leopards,Christopher Netsidzhive,85,,normal,RSSSF
 2003-04-0076,SuperSport United,Ricardo Katza,70,,normal,RSSSF
 2003-04-0077,Kaizer Chiefs,Kamba Musasa,10,,normal,RSSSF
+2003-04-0078,Orlando Pirates,Benedict Vilakazi,75,,normal,RSSSF
+2003-04-0078,Orlando Pirates,Benedict Vilakazi,84,,normal,RSSSF
 2003-04-0079,Mamelodi Sundowns,Manqoba Ngwenya,62,,normal,RSSSF
 2003-04-0079,Moroka Swallows,Dennis Lota,44,,normal,RSSSF
 2003-04-0079,Moroka Swallows,Warren Lewis,51,,normal,RSSSF
@@ -589,6 +707,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0086,Moroka Swallows,Lucas Sebona,28,,normal,RSSSF
 2003-04-0086,Moroka Swallows,Lucas Sebona,44,,normal,RSSSF
 2003-04-0086,Golden Arrows,Mlungisi Gumbi,75,,normal,RSSSF
+2003-04-0087,Orlando Pirates,Edelbert Dinha,32,,normal,RSSSF
+2003-04-0087,Cape Town Spurs,Joseph Ngake,45,,normal,RSSSF
 2003-04-0088,AmaZulu,Jackie Ledwaba,10,,normal,RSSSF
 2003-04-0088,AmaZulu,Innocent Mahlangu,11,,normal,RSSSF
 2003-04-0088,Hellenic,Musa Mguni,26,,normal,RSSSF
@@ -623,9 +743,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0099,Moroka Swallows,Alois Ngwerume,74,,normal,RSSSF
 2003-04-0100,Santos (África do Sul),Musa Otieno Ongao,14,,penalti,RSSSF
 2003-04-0101,SuperSport United,Peter Khoabane,65,,normal,RSSSF
+2003-04-0102,Kaizer Chiefs,Patrick Mayo,28,,normal,RSSSF
+2003-04-0102,Kaizer Chiefs,Sam Nzama,42,,contra,RSSSF
+2003-04-0102,Kaizer Chiefs,Stanton Fredericks,62,,normal,RSSSF
+2003-04-0102,Kaizer Chiefs,Sibusiso Dlamini,89,,normal,RSSSF
 2003-04-0103,Cape Town Spurs,Grant Igesund,58,,normal,RSSSF
 2003-04-0103,Cape Town Spurs,Mulekalayi Kanku,62,,normal,RSSSF
+2003-04-0105,Hellenic,Ernest 'Chirwali' Mtawali,41,,normal,RSSSF
 2003-04-0106,Jomo Cosmos,Manuel 'Tico-Tico' Bucaune,54,,normal,RSSSF
+2003-04-0107,Manning Rangers,Lebohang Kukame,76,,penalti,RSSSF
+2003-04-0107,Manning Rangers,Paul O'Neil,83,,normal,RSSSF
+2003-04-0107,Mamelodi Sundowns,Tumelo Mofokeng,61,,normal,RSSSF
+2003-04-0107,Mamelodi Sundowns,Sashi Chalwe,63,,normal,RSSSF
+2003-04-0108,Black Leopards,Mulondo Sikhiwivhilu,42,,normal,RSSSF
+2003-04-0108,Black Leopards,Wonder Nhleko,44,,normal,RSSSF
+2003-04-0108,Dynamos (África do Sul),Simphiwe Mbambo,24,,normal,RSSSF
+2003-04-0108,Dynamos (África do Sul),Joel Seroba,57,,penalti,RSSSF
 2003-04-0109,Wits University,Alois Bunjira,65,,normal,RSSSF
 2003-04-0109,Cape Town Spurs,Grant Igesund,53,,normal,RSSSF
 2003-04-0109,Cape Town Spurs,Grant Igesund,68,,normal,RSSSF
@@ -639,6 +772,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0113,Platinum Stars,Dingane Masanabo,25,,normal,RSSSF
 2003-04-0113,Platinum Stars,Edwards Williams,47,,normal,RSSSF
 2003-04-0113,Platinum Stars,Koketso Mmotong,70,,normal,RSSSF
+2003-04-0114,Orlando Pirates,James Mothibi,78,,penalti,RSSSF
+2003-04-0114,Orlando Pirates,Jimmy Kauleza,83,,normal,RSSSF
+2003-04-0114,Moroka Swallows,Samuel Ngobeni,19,,normal,RSSSF
+2003-04-0114,Moroka Swallows,Warren Lewis,42,,normal,RSSSF
 2003-04-0115,Mamelodi Sundowns,Hareaepha Marumo,57,,normal,RSSSF
 2003-04-0115,Mamelodi Sundowns,Hareaepha Marumo,90,,normal,RSSSF
 2003-04-0116,SuperSport United,Abram Raselemane,31,,normal,RSSSF
@@ -667,6 +804,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0122,Manning Rangers,Edson Minga,87,,normal,RSSSF
 2003-04-0123,Santos (África do Sul),Jean-Marc Ithier,38,,normal,RSSSF
 2003-04-0123,Santos (África do Sul),Fees Moloi,90,,normal,RSSSF
+2003-04-0124,Black Leopards,Wonder Nhleko,34,,normal,RSSSF
+2003-04-0124,Black Leopards,Wonder Nhleko,45,,normal,RSSSF
+2003-04-0124,Black Leopards,Kelvin Mushangazhike,59,,normal,RSSSF
+2003-04-0124,Platinum Stars,Manqoba Mkhize,43,,normal,RSSSF
+2003-04-0124,Platinum Stars,Dingane Masanabo,80,,normal,RSSSF
+2003-04-0124,Platinum Stars,Dingane Masanabo,86,,normal,RSSSF
 2003-04-0125,Golden Arrows,Thiyekile 'Ace' Gulwa,15,,normal,RSSSF
 2003-04-0126,Orlando Pirates,Sibusiso Mazibuko,69,,normal,RSSSF
 2003-04-0126,SuperSport United,Aubin Takutchie,47,,normal,RSSSF
@@ -682,12 +825,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0130,Moroka Swallows,Dennis Lota,55,,normal,RSSSF
 2003-04-0130,Moroka Swallows,Lungisani Ndlela,86,,normal,RSSSF
 2003-04-0130,Moroka Swallows,Samuel Ngobeni,88,,normal,RSSSF
+2003-04-0131,Dynamos (África do Sul),Joel Seroba,66,,normal,RSSSF
+2003-04-0131,AmaZulu,Jackie Ledwaba,50,,normal,RSSSF
 2003-04-0132,Platinum Stars,Surprise Moriri,8,,normal,RSSSF
 2003-04-0132,Platinum Stars,Mongoba Mkhize,26,,normal,RSSSF
 2003-04-0132,Platinum Stars,Mongoba Mkhize,28,,normal,RSSSF
 2003-04-0132,Santos (África do Sul),Jonathan Solomon,63,,normal,RSSSF
 2003-04-0132,Santos (África do Sul),David Notoane,71,,normal,RSSSF
 2003-04-0133,Santos (África do Sul),Jean-Marc Ithier,49,,normal,RSSSF
+2003-04-0134,Moroka Swallows,Lungisani Ndlela,4,,normal,RSSSF
+2003-04-0134,Moroka Swallows,Lungisani Ndlela,34,,normal,RSSSF
+2003-04-0134,Moroka Swallows,Dennis Lota,30,,normal,RSSSF
+2003-04-0135,Orlando Pirates,Bheka Phakathi,31,,normal,RSSSF
+2003-04-0135,Orlando Pirates,Bheka Phakathi,60,,normal,RSSSF
+2003-04-0135,Orlando Pirates,Benedict Vilakazi,80,,normal,RSSSF
+2003-04-0135,Orlando Pirates,Benedict Vilakazi,83,,normal,RSSSF
+2003-04-0135,Orlando Pirates,Benedict Vilakazi,85,,normal,RSSSF
 2003-04-0138,Orlando Pirates,Abednego Netshodwe,20,,normal,RSSSF
 2003-04-0138,Orlando Pirates,Steve Lekoelea,83,,normal,RSSSF
 2003-04-0139,Wits University,Charles Yohane,6,,normal,RSSSF
@@ -704,6 +857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0145,Platinum Stars,Dingaan Masanabo,84,,normal,RSSSF
 2003-04-0145,Orlando Pirates,Bheka Phakathi,29,,normal,RSSSF
 2003-04-0145,Orlando Pirates,Abednego Netshodwe,63,,normal,RSSSF
+2003-04-0146,Cape Town Spurs,Wilfred Mugeyi,28,,normal,RSSSF
 2003-04-0147,Kaizer Chiefs,Stanton Fredericks,89,,normal,RSSSF
 2003-04-0148,SuperSport United,Aubin Takutchie,55,,normal,RSSSF
 2003-04-0148,SuperSport United,Aubin Takutchie,90,,normal,RSSSF
@@ -728,6 +882,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0156,Santos (África do Sul),Jean-Marc Ithier,77,,normal,RSSSF
 2003-04-0156,Santos (África do Sul),Musa Otieno,88,,normal,RSSSF
 2003-04-0156,Moroka Swallows,Goodman Mazibuko,56,,normal,RSSSF
+2003-04-0157,Kaizer Chiefs,Collins Mbesuma,16,,normal,RSSSF
+2003-04-0157,Kaizer Chiefs,Junior Khanye,23,,normal,RSSSF
+2003-04-0157,Kaizer Chiefs,Sbusiso Dlamini,34,,normal,RSSSF
+2003-04-0157,Black Leopards,Kelvin Mushangazike,27,,normal,RSSSF
 2003-04-0158,Dynamos (África do Sul),Joel Seroba,61,,normal,RSSSF
 2003-04-0158,Golden Arrows,Mlungisi Gumbi,12,,normal,RSSSF
 2003-04-0158,Golden Arrows,Siza Dlamini,71,,normal,RSSSF
@@ -749,6 +907,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0165,Hellenic,Masixole May,69,,penalti,RSSSF
 2003-04-0165,Manning Rangers,Edson Minga,38,,normal,RSSSF
 2003-04-0166,SuperSport United,Abram Raselemane,52,,normal,RSSSF
+2003-04-0167,Mamelodi Sundowns,Siaka Tiene,10,,normal,RSSSF
+2003-04-0167,Mamelodi Sundowns,Rotson Kilambe,43,,normal,RSSSF
+2003-04-0167,Santos (África do Sul),Sebastian Bax,57,,normal,RSSSF
 2003-04-0168,Wits University,Gert Schalkwyk,13,,normal,RSSSF
 2003-04-0168,Wits University,Charles Yohane,28,,normal,RSSSF
 2003-04-0168,Wits University,Charles Yohane,89,,penalti,RSSSF
@@ -763,6 +924,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0172,Jomo Cosmos,Innocent Ntsume,72,,normal,RSSSF
 2003-04-0173,Kaizer Chiefs,John `Shoes' Moshoeu,59,,normal,RSSSF
 2003-04-0173,Kaizer Chiefs,David Kannemeyer,90,1,normal,RSSSF
+2003-04-0174,Cape Town Spurs,Wilfred Mugeyi,34,,normal,RSSSF
+2003-04-0174,Cape Town Spurs,Shane Poggenpoel,76,,normal,RSSSF
 2003-04-0176,SuperSport United,Tshweu Mokoro,80,,normal,RSSSF
 2003-04-0176,SuperSport United,Aubin Takutchie,83,,normal,RSSSF
 2003-04-0179,SuperSport United,Abram Raselemane,35,,normal,RSSSF
@@ -785,11 +948,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0187,Kaizer Chiefs,Kabamba Musasa,35,,normal,RSSSF
 2003-04-0187,Kaizer Chiefs,Thabo Mooki,90,,normal,RSSSF
 2003-04-0187,Moroka Swallows,Warren Lewis,90,,normal,RSSSF
+2003-04-0188,Manning Rangers,Karyn Jordan,25,,penalti,RSSSF
+2003-04-0188,Cape Town Spurs,Mulekelayi Kanku,13,,normal,RSSSF
+2003-04-0188,Cape Town Spurs,Alfred Phiri,33,,normal,RSSSF
 2003-04-0189,Moroka Swallows,Dan Semake,13,,contra,RSSSF
 2003-04-0189,Moroka Swallows,Pitso Lekone,87,,normal,RSSSF
 2003-04-0189,Mamelodi Sundowns,"Siaka ""Chico"" Tiene",46,,normal,RSSSF
 2003-04-0189,Mamelodi Sundowns,"Siaka ""Chico"" Tiene",64,,normal,RSSSF
 2003-04-0190,Platinum Stars,Surprise Moriri,90,,normal,RSSSF
+2003-04-0191,AmaZulu,"Jacky ""Styles"" Ledwaba",78,,normal,RSSSF
 2003-04-0192,Kaizer Chiefs,Jabulani Mendu,44,,normal,RSSSF
 2003-04-0193,Golden Arrows,Mabhuti Khanyeza,90,1,penalti,RSSSF
 2003-04-0193,Platinum Stars,Edward Williams,87,,normal,RSSSF
@@ -799,7 +966,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0194,Dynamos (África do Sul),Joel Seroba,23,,normal,RSSSF
 2003-04-0194,Dynamos (África do Sul),David Mathubela,56,,normal,RSSSF
 2003-04-0194,Dynamos (África do Sul),Simpiwe Mbambo,58,,normal,RSSSF
+2003-04-0195,AmaZulu,Phumlani Mkhize,79,,penalti,RSSSF
+2003-04-0195,Mamelodi Sundowns,Daniel Mudau,5,,normal,RSSSF
 2003-04-0196,Black Leopards,Christopher Netshidzivhe,15,,normal,RSSSF
+2003-04-0198,Hellenic,Masixole May,52,,penalti,RSSSF
+2003-04-0198,Hellenic,Masixole May,74,,penalti,RSSSF
 2003-04-0199,Golden Arrows,Papi Zothwane,33,,normal,RSSSF
 2003-04-0199,Golden Arrows,Lucky Sibeko,73,,normal,RSSSF
 2003-04-0199,Moroka Swallows,Samuel Ngobeni,18,,normal,RSSSF
@@ -808,6 +979,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0201,Santos (África do Sul),Jonathan Solomons,82,,normal,RSSSF
 2003-04-0201,SuperSport United,Abram Raselemane,78,,normal,RSSSF
 2003-04-0203,Orlando Pirates,Joseph Makhanya,52,,normal,RSSSF
+2003-04-0204,Black Leopards,Mulondo Sikhwivhilu,75,,normal,RSSSF
+2003-04-0204,Black Leopards,Rudzani Ramudzuli,78,,normal,RSSSF
 2003-04-0205,Wits University,Etienne Bito o,11,,normal,RSSSF
 2003-04-0206,Mamelodi Sundowns,Sipho Nunens,11,,normal,RSSSF
 2003-04-0206,Mamelodi Sundowns,Lucas Sebona,45,,normal,RSSSF
@@ -844,6 +1017,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0216,Manning Rangers,Alton Meiring,67,,normal,RSSSF
 2003-04-0216,Manning Rangers,Dale Studzinski,71,,normal,RSSSF
 2003-04-0216,Dynamos (África do Sul),Nicholas Mkhabela,10,,normal,RSSSF
+2003-04-0217,Hellenic,Sipho Ndzudzo,45,,normal,RSSSF
+2003-04-0217,Moroka Swallows,Goodman Mazibuko,17,,normal,RSSSF
 2003-04-0218,Kaizer Chiefs,John 'Shoes' Moshoeu,4,,normal,RSSSF
 2003-04-0218,Kaizer Chiefs,John 'Shoes' Moshoeu,44,,normal,RSSSF
 2003-04-0218,Kaizer Chiefs,John 'Shoes' Moshoeu,85,,normal,RSSSF
@@ -877,6 +1052,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0229,Cape Town Spurs,Duncan Lechesa,20,,contra,RSSSF
 2003-04-0229,Cape Town Spurs,Grant Igesund,22,,normal,RSSSF
 2003-04-0229,Cape Town Spurs,Mulekelayi Kanku,65,,normal,RSSSF
+2003-04-0230,Kaizer Chiefs,Collins Mbesuma,16,,normal,RSSSF
+2003-04-0230,Kaizer Chiefs,David Radebe,84,,normal,RSSSF
 2003-04-0231,Mamelodi Sundowns,Daniel Mudau,1,,normal,RSSSF
 2003-04-0232,Golden Arrows,Mzwakhe Mhlawuli,67,,normal,RSSSF
 2003-04-0232,Hellenic,Thabo Mabaso,15,,normal,RSSSF
@@ -894,8 +1071,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0237,Manning Rangers,Duran Francis,50,,normal,RSSSF
 2003-04-0237,Manning Rangers,Matlhomola Ntshabele,75,,normal,RSSSF
 2003-04-0237,Santos (África do Sul),Tyren Arendse,88,,normal,RSSSF
+2003-04-0239,Cape Town Spurs,Nathan Paulse,37,,normal,RSSSF
+2003-04-0239,Orlando Pirates,Benedict Vilakazi,76,,normal,RSSSF
+2003-04-0239,Orlando Pirates,Benedict Vilakazi,82,,normal,RSSSF
+2003-04-0239,Orlando Pirates,Patrick Thwala,90,,normal,RSSSF
 2003-04-0240,Kaizer Chiefs,Kaizer Motaung Jr,5,,normal,RSSSF
 2003-04-0240,Wits University,Charles Yohane,35,,normal,RSSSF
+2004-05-0001,Orlando Pirates,Gift Leremi,51,,normal,RSSSF
 2004-05-0002,Dynamos (África do Sul),Sandile Ndlovu,7,,normal,RSSSF
 2004-05-0002,Kaizer Chiefs,Collins Mbesuma,11,,normal,RSSSF
 2004-05-0002,Kaizer Chiefs,Collins Mbesuma,64,,normal,RSSSF
@@ -917,7 +1099,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0010,Cape Town Spurs,Shane Poggenpoel,23,,normal,RSSSF
 2004-05-0010,Cape Town Spurs,Marco Mthembu,36,,normal,RSSSF
 2004-05-0010,Cape Town Spurs,Nathan Paulse,39,,normal,RSSSF
+2004-05-0012,Kaizer Chiefs,Fabian McCarthy,32,,normal,RSSSF
+2004-05-0012,Kaizer Chiefs,Fabian McCarthy,45,1,normal,RSSSF
+2004-05-0012,Kaizer Chiefs,John 'Shoes' Moshoeu,55,,normal,RSSSF
 2004-05-0013,SuperSport United,Richard Rantjie,63,,normal,RSSSF
+2004-05-0016,Mamelodi Sundowns,Peter Ndlovu,64,,normal,RSSSF
+2004-05-0016,Moroka Swallows,Edzai Kasinauyo,10,,normal,RSSSF
 2004-05-0017,SuperSport United,Manuel 'Tico-Tico' Bucuane,90,,normal,RSSSF
 2004-05-0017,Bloemfontein Celtic,Moses Spandeel,90,1,normal,RSSSF
 2004-05-0018,Black Leopards,Mulondo Sikwivhilu,37,,normal,RSSSF
@@ -933,6 +1120,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0023,Orlando Pirates,Tyren Arendse,65,,normal,RSSSF
 2004-05-0023,Orlando Pirates,Tyren Arendse,70,,normal,RSSSF
 2004-05-0023,Orlando Pirates,Gift Leremi,85,,penalti,RSSSF
+2004-05-0024,Kaizer Chiefs,John Moshoeu,35,,normal,RSSSF
+2004-05-0024,Kaizer Chiefs,Collins Mbesuma,66,,normal,RSSSF
+2004-05-0024,Platinum Stars,Victor Dos Santos,86,,normal,RSSSF
 2004-05-0025,Bush Bucks,Jonathan Armogan,10,,normal,RSSSF
 2004-05-0025,Bush Bucks,Mhlonishwa Mbambo,65,,normal,RSSSF
 2004-05-0026,Cape Town Spurs,Marco Mthembu,47,,normal,RSSSF
@@ -962,15 +1152,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0034,Mamelodi Sundowns,Lucas Sebona,5,,normal,RSSSF
 2004-05-0034,Mamelodi Sundowns,Lucas Sebona,8,,normal,RSSSF
 2004-05-0034,Mamelodi Sundowns,Lucas Sebona,57,,normal,RSSSF
+2004-05-0036,Cape Town Spurs,Mulekelayi Kanku,68,,normal,RSSSF
 2004-05-0037,Jomo Cosmos,Helton 'To' Cunha,5,,normal,RSSSF
 2004-05-0037,Bush Bucks,Tauya Mrewa,52,,penalti,RSSSF
 2004-05-0038,Bloemfontein Celtic,Moses Spandeel,4,,normal,RSSSF
+2004-05-0039,Wits University,Lesley Langa,65,,contra,RSSSF
 2004-05-0041,Moroka Swallows,Jimmy Tau,41,,contra,RSSSF
 2004-05-0041,Moroka Swallows,Maimane Phiri,74,,normal,RSSSF
 2004-05-0041,Orlando Pirates,Steve Lekoelea,63,,normal,RSSSF
 2004-05-0041,Orlando Pirates,Tyren Arendse,69,,normal,RSSSF
 2004-05-0042,Mamelodi Sundowns,Peter Ndlovu,29,,normal,RSSSF
 2004-05-0042,Mamelodi Sundowns,Sashi Chalwe,45,,normal,RSSSF
+2004-05-0043,Santos (África do Sul),Mxolisi Mchunu,49,,normal,RSSSF
+2004-05-0043,Black Leopards,Duncan Lechesa,19,,normal,RSSSF
+2004-05-0043,Black Leopards,Richard Lishivha,37,,normal,RSSSF
+2004-05-0043,Black Leopards,Mulondo Sikwivhilu,82,,normal,RSSSF
 2004-05-0044,Moroka Swallows,Dennis Lota,83,,normal,RSSSF
 2004-05-0045,Golden Arrows,Harry Milanzi,77,,normal,RSSSF
 2004-05-0046,Manning Rangers,Alton Meiring,17,,normal,RSSSF
@@ -1006,9 +1202,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0059,Orlando Pirates,Gift Leremi,1,,normal,RSSSF
 2004-05-0059,Orlando Pirates,Benedict Vilakazi,87,,normal,RSSSF
 2004-05-0059,Kaizer Chiefs,Arthur Zwane,51,,normal,RSSSF
+2004-05-0060,Platinum Stars,Koketso Mmotong,9,,normal,RSSSF
+2004-05-0060,Platinum Stars,Francis Kombe,84,,normal,RSSSF
+2004-05-0060,Golden Arrows,Siphesihle Ngobese,34,,normal,RSSSF
 2004-05-0061,Bloemfontein Celtic,Siyabonga Nkosi,33,,normal,RSSSF
 2004-05-0061,Bloemfontein Celtic,Lehlohonolo Seema,73,,normal,RSSSF
 2004-05-0061,Moroka Swallows,Lungisani Ndlela,35,,normal,RSSSF
+2004-05-0062,SuperSport United,Dikgang Mabalane,1,,normal,RSSSF
+2004-05-0062,SuperSport United,Ricardo Katza,90,,normal,RSSSF
+2004-05-0062,Moroka Swallows,Dennis Lota,31,,normal,RSSSF
+2004-05-0062,Moroka Swallows,Lungisani Ndlela,79,,normal,RSSSF
 2004-05-0063,Wits University,Stewart Murisa,15,,normal,RSSSF
 2004-05-0063,Kaizer Chiefs,Tinashe Nengomasha,70,,normal,RSSSF
 2004-05-0063,Kaizer Chiefs,David Radebe,76,,normal,RSSSF
@@ -1017,6 +1220,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0065,Manning Rangers,Alton Meiring,57,,normal,RSSSF
 2004-05-0065,Manning Rangers,Siyabonga Siphika,60,,normal,RSSSF
 2004-05-0065,Platinum Stars,Francis Kombe,74,,normal,RSSSF
+2004-05-0066,SuperSport United,Richard Rantjie,77,,normal,RSSSF
+2004-05-0066,Jomo Cosmos,Mark Haskins,42,,normal,RSSSF
 2004-05-0068,Kaizer Chiefs,Collins Mbesuma,2,,normal,RSSSF
 2004-05-0068,Kaizer Chiefs,Collins Mbesuma,75,,normal,RSSSF
 2004-05-0068,Golden Arrows,Mlungisi Gumbi,12,,normal,RSSSF
@@ -1111,6 +1316,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0112,Bush Bucks,Agent Sawu,73,,normal,RSSSF
 2004-05-0112,Orlando Pirates,Tyren Arendse,48,,normal,RSSSF
 2004-05-0112,Orlando Pirates,Perry Mutapa,71,,normal,RSSSF
+2004-05-0113,Mamelodi Sundowns,Teboho Mokoena,37,,normal,RSSSF
+2004-05-0113,Mamelodi Sundowns,Peter Ndlovu,46,,normal,RSSSF
+2004-05-0113,Mamelodi Sundowns,Siaka Tiene,53,,normal,RSSSF
+2004-05-0113,Mamelodi Sundowns,Bageta Dikilu,65,,contra,RSSSF
 2004-05-0114,Jomo Cosmos,Mark Haskins,23,,normal,RSSSF
 2004-05-0115,Black Leopards,Duncan Lechesa,25,,normal,RSSSF
 2004-05-0115,Black Leopards,Mulondo Sikwivhilu,35,,normal,RSSSF
@@ -1160,6 +1369,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0130,Cape Town Spurs,Bradley August,28,,normal,RSSSF
 2004-05-0130,Moroka Swallows,Shaun Permall,65,,normal,RSSSF
 2004-05-0130,Moroka Swallows,Lungisani Ndlela,87,,normal,RSSSF
+2004-05-0131,Kaizer Chiefs,Collins Mbesuma,7,,normal,RSSSF
+2004-05-0131,Kaizer Chiefs,Songwe Chalwe,25,,normal,RSSSF
+2004-05-0131,Kaizer Chiefs,Gerald Sibeko,40,,normal,RSSSF
 2004-05-0133,Dynamos (África do Sul),Ntokozo Sikhakhane,29,,normal,RSSSF
 2004-05-0133,Dynamos (África do Sul),Sandile Ndlovu,33,,normal,RSSSF
 2004-05-0137,Jomo Cosmos,Christopher Katongo,58,,normal,RSSSF
@@ -1194,6 +1406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0148,Dynamos (África do Sul),Soul Mmethi,44,,normal,RSSSF
 2004-05-0148,Mamelodi Sundowns,Surprise Moriri,44,,normal,RSSSF
 2004-05-0148,Mamelodi Sundowns,Thabiso Rammile,61,,normal,RSSSF
+2004-05-0149,Manning Rangers,Phumlani Mhkize,90,1,normal,RSSSF
 2004-05-0150,Orlando Pirates,Phumudzo Manenzhe,90,2,normal,RSSSF
 2004-05-0150,Moroka Swallows,Dennis Lota,55,,normal,RSSSF
 2004-05-0151,Bush Bucks,Agent Sawu,66,,normal,RSSSF
@@ -1247,6 +1460,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0173,Black Leopards,Rudzani Ramudzuli,80,,normal,RSSSF
 2004-05-0174,Golden Arrows,Richard Henekane,28,,normal,RSSSF
 2004-05-0174,Golden Arrows,Mabhuti Khanyeza,64,,normal,RSSSF
+2004-05-0175,Orlando Pirates,Phumudzo Manenzhe,33,,normal,RSSSF
+2004-05-0175,Orlando Pirates,Phumudzo Manenzhe,51,,normal,RSSSF
+2004-05-0175,Orlando Pirates,Lucky Lekgwathi,81,,normal,RSSSF
+2004-05-0175,Dynamos (África do Sul),Sandile Ndlovu,6,,normal,RSSSF
 2004-05-0176,Platinum Stars,Willem Jackson,28,,penalti,RSSSF
 2004-05-0176,Bloemfontein Celtic,Timothy Batabaire,79,,normal,RSSSF
 2004-05-0178,SuperSport United,Dikgang Mabalane,52,,normal,RSSSF
@@ -1291,6 +1508,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0195,Bush Bucks,Agent Sawu,78,,normal,RSSSF
 2004-05-0196,Cape Town Spurs,Brett Evans,20,,normal,RSSSF
 2004-05-0196,Cape Town Spurs,Nhlanhla Shabalala,47,,normal,RSSSF
+2004-05-0198,Black Leopards,Mulundo Sikhwivhulu,22,,normal,RSSSF
+2004-05-0198,Golden Arrows,Mabhuti Khanyeza,17,,normal,RSSSF
 2004-05-0200,Moroka Swallows,Alois Ngwerume,54,,normal,RSSSF
 2004-05-0200,Moroka Swallows,Cecil Oerson,84,,normal,RSSSF
 2004-05-0200,Bush Bucks,Bulelani Matroos,43,,normal,RSSSF
@@ -1299,6 +1518,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0201,Orlando Pirates,Steve Lekoelea,53,,normal,RSSSF
 2004-05-0201,Orlando Pirates,Perry Mutapa,85,,normal,RSSSF
 2004-05-0201,Platinum Stars,December Ngobeni,72,,normal,RSSSF
+2004-05-0203,Mamelodi Sundowns,Siaka Tiene,5,,normal,RSSSF
+2004-05-0203,Mamelodi Sundowns,Vuyo Mere,80,,normal,RSSSF
 2004-05-0204,Cape Town Spurs,Brent Carelse,18,,normal,RSSSF
 2004-05-0204,Cape Town Spurs,Brent Carelse,78,,normal,RSSSF
 2004-05-0204,Wits University,Charles Yohane,58,,penalti,RSSSF
@@ -1347,6 +1568,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0223,Bush Bucks,Mduduzi Mdladla,73,,normal,RSSSF
 2004-05-0223,Bush Bucks,Jonathan Armogam,76,,normal,RSSSF
 2004-05-0223,Manning Rangers,Alton Meiring,71,,normal,RSSSF
+2004-05-0224,Kaizer Chiefs,Collins Mbesuma,47,,normal,RSSSF
+2004-05-0224,Kaizer Chiefs,Collins Mbesuma,52,,normal,RSSSF
 2004-05-0225,Bloemfontein Celtic,Siyabonga Nkosi,10,,normal,RSSSF
 2004-05-0225,Bloemfontein Celtic,Siyabonga Nkosi,90,1,normal,RSSSF
 2004-05-0226,Jomo Cosmos,Martin Carelse,15,,contra,RSSSF
@@ -1366,11 +1589,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0233,Golden Arrows,Justice Sithole,58,,normal,RSSSF
 2004-05-0234,Moroka Swallows,Mark McVeigh,35,,normal,RSSSF
 2004-05-0234,Black Leopards,Jabulani Maluleke,20,,normal,RSSSF
+2004-05-0235,Orlando Pirates,Sibusiso Dabi,12,,contra,RSSSF
+2004-05-0235,Bush Bucks,Manelisi Gcomoshe,86,,normal,RSSSF
 2004-05-0236,Platinum Stars,Katlego Mashego,2,,normal,RSSSF
 2004-05-0236,Platinum Stars,Joel Luphahla,26,,normal,RSSSF
 2004-05-0236,Platinum Stars,Lloyd Ramokala,36,,normal,RSSSF
 2004-05-0236,Wits University,Gareth Devine,47,,normal,RSSSF
 2004-05-0236,Wits University,Sipho Mngomezulu,60,,normal,RSSSF
+2004-05-0237,Cape Town Spurs,Wilfred Mugeyi,89,,normal,RSSSF
+2004-05-0237,Mamelodi Sundowns,Siaka Tienne,6,,normal,RSSSF
 2004-05-0238,Kaizer Chiefs,Collins Mbesuma,54,,normal,RSSSF
 2004-05-0238,Kaizer Chiefs,Collins Mbesuma,63,,normal,RSSSF
 2004-05-0239,Manning Rangers,Alton Meiring,22,,normal,RSSSF
@@ -1379,6 +1606,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0239,Manning Rangers,McDonald Mukansi,85,,normal,RSSSF
 2004-05-0239,Jomo Cosmos,Chris Katongo,1,,normal,RSSSF
 2004-05-0239,Jomo Cosmos,Sibusiso Zwane,45,,normal,RSSSF
+2004-05-0240,SuperSport United,Mandla Zwane,25,,normal,RSSSF
 2005-06-0001,Cape Town Spurs,Brett Evans,30,,normal,RSSSF
 2005-06-0001,Cape Town Spurs,Stanton Lewis,90,1,normal,RSSSF
 2005-06-0001,Jomo Cosmos,Chris Katongo,45,,normal,RSSSF

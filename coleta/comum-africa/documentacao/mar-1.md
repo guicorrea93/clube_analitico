@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 110, de 1915/16 a 2025/26; 41 sem jogos.
-- **Jogos:** 11736 (11702 com placar); **gols:** 25105; **gols com autor:** 13 (0%); **cartões:** 0.
+- **Jogos:** 11736 (11702 com placar); **gols:** 25105; **gols com autor:** 17 (0%); **cartões:** 0.
 - **Clubes:** 99; **artilheiros:** 69 edições com artilheiro (77 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1161 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
+- **No banco:** sim; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** 1ª divisão marroquina (hoje Botola Pro) de 1915/16 a 2025/26, com a era colonial (campeonato da USFSA e, desde 1922/23, da Liga do Marrocos), que a federação marroquina conta no palmarès. Sem 1955/56 (sem competição) e sem a "Ligue libre" (1946-1956, liga paralela dos clubes marroquinos); 1942/43 (abandonado) entra sem campeão. Pontos 3-2-1 (vitória, empate, derrota) até 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -543,13 +543,7 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mar-1.md`):
 
-- MAR1-001 (alta) A vice / B classificação — 1972/73: RSSSF maro73 (tabela final): 2.MAS Fès 65 [-1], ..., 7.FUS Rabat 61; Wikipédia fr 1972-73: 2º Maghreb de Fès 65, 7º FUS 61. Só a LISTA de campeões da RSSSF diz FUS Rabat | SUGESTÃO: vice MAS Fès e a classificação na orde
-- MAR1-002 (alta) A vice — 1973/74: Wikipédia en (lista de campeões: vice Raja CA) e Wikipédia fr 1973-74 (infobox 'deuxième = Raja CA' e tabela: 1.Raja de Beni Mellal 66, 2.Raja CA 63, ..., 10.FUS 59). Só a lista da RSSSF diz FUS Rabat (a mesma lista erra
 - MAR1-003 (media) C datas (ano errado) — 1931/32, 1934/35, 1938/39, 1943/44, 1944/45, 2002/03, 2003/04, 2005/06 a 2008/09, 2013/14, 2017/18 a 2019/20, 2021/22, 2023/24: Mesmo defeito do egy-1 (leitor avança o ano no jogo adiado); as temporadas da amostra do transfermarkt sem o defeito batem (2010/11 193 de 210 datas iguais; 2024/25 207 de 210) | SUGESTÃO: acerto de ano pelo mês (_acerta
-- MAR1-004 (media) A campeões da era colonial (divergência entre fontes) — 1919/20, 1942/43 (e 1923/24, 1925/26): Wikipédia en (lista) e fr (Palmarès par saison e Bilan par club): 1919/20 USD Meknès e 1942/43 US Marocaine campeã (a US Marocaine tem 15 títulos nos dois casos: a fr conta 1943 e não 1920); a fr por temporada ainda dá 1
-- MAR1-005 (media) E identidade de clube — 1915/16, 1916/17, 1922/23: Wikipédia fr 'Racing AC': 'fondé en 1915 sous le nom de Racing Club Marocain' (noms précédents: Racing Club Marocain, Racing Avant-garde...); a tabela fr por temporada liga 'Racing CM' ao artigo Racing AC | SUGESTÃO: dec
-- MAR1-006 (baixa) C data do desempate — 1946/47: RSSSF maro47: 'Championship Playoff [May 25] USA Casablanca 3-0 ASPTT Casablanca' | SUGESTÃO: data 1947-05-25; fonte: https://www.rsssf.org/tablesm/maro47.html; mexer em: coleta/mar-1/explicacoes.py CORRIGE (data)
-- MAR1-007 (baixa) B ordem da classificação — 2000/01: A própria RSSSF maro01 tem essa ordem; Wikipédia fr 2000-01: 8º FAR 37, 9º Ittihad Khémisset 35 | SUGESTÃO: 8º FAR Rabat, 9º IZ Khémisset; fonte: https://fr.wikipedia.org/wiki/Championnat_du_Maroc_de_football_2000-2001; 
 
 ## 10. Arquivos e comandos
 

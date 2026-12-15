@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1972 a 2025/26; 26 sem jogos.
-- **Jogos:** 8905 (8833 com placar); **gols:** 17816; **gols com autor:** 73 (0%); **cartões:** 0.
+- **Jogos:** 8905 (8833 com placar); **gols:** 17816; **gols com autor:** 78 (0%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 802 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
+- **No banco:** sim; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** 1ª divisão nigeriana (hoje Nigeria Premier Football League) desde a criação da liga nacional, de 1972 a 2025/26. Sem a Amachree Gold Cup de 1971 (torneio anterior à liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1989; de 1990 a 1994, 3 por vitória, 2 por empate com gols e 1 por empate sem gols; 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -421,10 +421,9 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nga-1.md`):
 
-- NGA1-001 (alta) A campeões (títulos que faltam) — 1985; 1995; 1998: RSSSF nigchamp: '1985 New Nigeria Bank (Benin City)', '1995 3SC Shooting Stars (Ibadan)', '1998 3SC Shooting Stars (Ibadan)'; Wikipédia en (Nigeria Premier Football League, 'Champions by season'): 1985 New Nigeria Bank (
-- NGA1-002 (media) B classificação / C jogos (jogo de outra divisão) — 1998: RSSSF nig98 linhas 255-257: 'Second Division Playoff Final: Kwara Stars FC (Ilorin) 3-1 Wikki Tourists (Bauchi)'; a tabela final ('reported by African Soccer') tem 18 clubes; os dois foram promovidos para 1999. | SUGESTÃ
 - NGA1-003 (media) A método (campeão em duas fontes) — todas (e tan-1, ang-1, cod-1, sdn-1, mli-1): data/coleta/<slug>/pacote/conferencia.csv (observação 'campeão X (RSSSF: X; Wikipédia: -)'); coleta/<slug>/wiki_tabelas.py campeoes() devolve {} ('sem lista de campeões da Wikipédia'). Há listas: Wikipédia en 'Nigeria Pr
-- NGA1-004 (baixa) C datas (ano errado, ogol) — 2010/11: ogol 1539136 e 1539137 gravados com o ano anterior; a rodada 8 inteira é de 22-23/12/2010 (ogol 1539135, 1539138...). | SUGESTÃO: 2010-12-22 e 2010-12-23; fonte: data/coleta/nga-1/ogol (ids 1539135-1539143) ; mexer em: c
+- RC5-082 (baixa) A nota do vice (D-57 b) — 1995: D-57 b: 'vice Gombe United, com a nota "tabela antes do fim"'; RSSSF nig95: tabela 'just before end of season' | SUGESTÃO: observação da edição 1995 (e da linha do Gombe United) com 'tabela de antes do fim da temporada (
+- RC5-086 (media) B classificação / C jogos (barragem dentro da liga) — 2001: RSSSF nig01: 'In October 2001, it was decided to extend the league to 18 clubs... the last four of first division will play with seconds of Division II. Barrages [Dec 5, 6, 7, Aper Aku Stadium, Makurdi]'; a tabela final 
 
 ## 10. Arquivos e comandos
 

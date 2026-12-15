@@ -47,7 +47,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 1997/98 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a classificação incompleta) |
 | 1998/99 | 12 | 53 (53) | 115 | 0 | 0 / 0 | Djoliba AC | jogos incompletos (parte sem placar ou sem resultado) |
 | 1999/00 | 12 | 98 (98) | 181 | 0 | 0 / 0 | Stade Malien | jogos incompletos (parte sem placar ou sem resultado) |
-| 2000/01 | 14 | 116 (116) | 237 | 0 | 0 / 0 | Stade Malien | jogos incompletos (faltam as rodadas 2 a 4 e parte dos resultados) |
+| 2000/01 | 14 | 116 (116) | 237 | 1 | 0 / 0 | Stade Malien | jogos incompletos (faltam as rodadas 2 a 4 e parte dos resultados) |
 | 2002 | 14 | 182 (182) | 519 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2002/03 | 14 | 183 (183) | 427 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2004 | 14 | 182 (182) | 466 | 0 | 1 / 0 | Djoliba AC | pontos corridos |
@@ -56,7 +56,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 2007 | 14 | 182 (182) | 387 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2007/08 | 14 | 182 (182) | 373 | 127 | 1 / 0 | Djoliba AC | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 421 | 199 | 1 / 0 | Djoliba AC | pontos corridos |
-| 2009/10 | 14 | 181 (182) | 390 | 103 | 0 / 1 | Stade Malien | pontos corridos |
+| 2009/10 | 14 | 181 (182) | 390 | 107 | 0 / 1 | Stade Malien | pontos corridos |
 | 2010/11 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Stade Malien | sem jogos (só a tabela final) |
 | 2011/12 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a tabela final) |
 | 2012/13 | 16 | 240 (240) | 516 | 0 | 1 / 0 | Stade Malien | pontos corridos |
@@ -281,7 +281,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 - decidido fora de campo — CO Bamako AS Biton (2004-02-28): awarded 0-1; originally 2-1; COB were punished
 - decidido fora de campo — CO Bamako AS Réal (2004-03-04): awarded 0-1; originally 0-0; COB were punished
-- decidido fora de campo — AS Biton AS Nianan (2004-03-07): awarded 0-1; originally 1-0; Biton fielded
+- decidido fora de campo — AS Biton AS Nianan (2004-03-07): awarded 0-1; originally 1-0; Biton fielded ineligible player
 - decidido fora de campo — AS Réal USFAS (2004-04-24): awarded 1-0; originally 0-0; USFAS fielded
 - decidido fora de campo — Centre Salif Keita Stade Malien (2004-05-03): awarded 1-0;abandoned at 1-1 in 86' due to
 - decidido fora de campo — Centre Salif Keita AS Tata National (2004-06-13): awarded 3-0; Tata dns
@@ -294,7 +294,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - W.O./pontos para o visitante — Débo Club AS Commune II (2005-02-06): vitória dada ao Commune II, sem gols
 - W.O./pontos para o visitante — AS Réal AS Commune II (2005-03-05): vitória dada ao Commune II, sem gols
 - decidido fora de campo — Djoliba AC Débo Club (2005-03-11): awarded 0-1; originally 3-1;
-- decidido fora de campo — Djoliba AC AS Nianan (2005-03-15): awarded 0-2; originally 3-2;
+- decidido fora de campo — Djoliba AC AS Nianan (2005-03-15): awarded 0-2; originally 3-2; Djoliba fielded ineligible player
 - abandonado/suspenso, sem valer — USFAS AS Commune II (2005-04-03): abandoned at 1-0 in 45' due to darkness
 - W.O./pontos para o visitante — Débo Club AS Sigui (2005-09-04)
 - não jogado — AS Mandé AS Réal (2005-08-11): rained off
@@ -394,7 +394,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 - decidido fora de campo — Onze Créateurs Djoliba AC (2013-11-30): awarded 2-0; abandoned at 0-0 in
 - decidido fora de campo — Centre Salif Keita Débo Club (2014-02-08): awarded 2-0, originally 0-0
-- abandonado/suspenso, sem valer — Onze Créateurs Débo Club (2014-04-02): abandoned at 3-1 in 65'
+- abandonado/suspenso, sem valer — Onze Créateurs Débo Club (2014-04-02): abandoned at 3-1 in 65' due to power failure
 
 ### 2014/15
 
@@ -482,16 +482,16 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 ### 2019/20
 
-- ogol: 237 jogos casados (edição 160472 do ogol, 248 jogos)
+- ogol: 248 jogos casados (edição 160472 do ogol, 248 jogos)
 - decidido fora de campo — US Bougouni AS Olympique de Messira (2020-01-11): awarded 0-1; originally 1-1
 - decidido fora de campo — Djoliba AC Lafia Club (2020-02-16): awarded 3-0, Lafia forfeited
-- decidido fora de campo — AS Bakaridjan AS Bamako (2019-08-22): awarded 1-0, AS Bamako forfeited
-- decidido fora de campo — AS Performance CS Duguwolofila (2019-08-22): awarded 1-0, Duguwolofila forfeited
-- decidido fora de campo — AS Police Djoliba AC (2019-08-22): awarded 1-0, Djoliba forfeited
-- decidido fora de campo — Sonni AC Mamahira AC (2019-08-22): awarded 1-0, Mamahira forfeited
-- decidido fora de campo — AS Avenir de Tombouctou AS Nianan (2019-08-22): awarded 0-1, Avenir forfeited
-- decidido fora de campo — CO Bamako USC Kita (2019-08-22): awarded 0-1, COB forfeited
-- decidido fora de campo — Onze Créateurs Centre Salif Keita (2019-08-23): awarded 1-0, CSK forfeited
+- decidido fora de campo — AS Bakaridjan AS Bamako (2020-08-22): awarded 1-0, AS Bamako forfeited
+- decidido fora de campo — AS Performance CS Duguwolofila (2020-08-22): awarded 1-0, Duguwolofila forfeited
+- decidido fora de campo — AS Police Djoliba AC (2020-08-22): awarded 1-0, Djoliba forfeited
+- decidido fora de campo — Sonni AC Mamahira AC (2020-08-22): awarded 1-0, Mamahira forfeited
+- decidido fora de campo — AS Avenir de Tombouctou AS Nianan (2020-08-22): awarded 0-1, Avenir forfeited
+- decidido fora de campo — CO Bamako USC Kita (2020-08-22): awarded 0-1, COB forfeited
+- decidido fora de campo — Onze Créateurs Centre Salif Keita (2020-08-23): awarded 1-0, CSK forfeited
 - não jogado — AS Avenir de Tombouctou Mamahira AC (2020-09-05): both clubs withdrew
 - não jogado — AS Bamako Centre Salif Keita (2020-09-05): both clubs withdrew
 - não jogado — Centre Salif Keita Mamahira AC (2020-09-08): both clubs withdrew
@@ -544,7 +544,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 - ogol: 181 jogos casados (edição 192802 do ogol, 182 jogos)
 - placar diferente no ogol — US Bougouni x US Bougouba (2025-02-08): RSSSF 1-0, ogol 0-0; fica o da RSSSF
-- decidido fora de campo — Onze Créateurs Binga FC (2025-02-17): awarded 3-0; originally 1-1, Binga fielded
+- decidido fora de campo — Onze Créateurs Binga FC (2025-02-17): awarded 3-0; originally 1-1, Binga fielded ineligible player (Chaka Coulibaly)
 
 ### 2025/26
 

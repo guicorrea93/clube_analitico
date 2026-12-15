@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1971 a 2025/26; 22 sem jogos.
-- **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4696 (25%); **cartões:** 0.
+- **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4924 (27%); **cartões:** 0.
 - **Clubes:** 90; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 878 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fa64f1cd.
+- **No banco:** sim; **último commit do pacote:** fa64f1cd.
 - **Observação da competição:** 1ª divisão sul-africana na linha que a RSSSF e a imprensa contam: NPSL (1971 a 1984), NSL (1985 a 1995) e Premier Soccer League (desde 1996/97). Sem as ligas separadas por raça do apartheid (NFL dos brancos, SASL/FPL), a NPSL paralela depois de 1985 e o torneio de transição de 1996. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 196 | 0% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1519 | 65% | 0% | 86% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2548 | 100% | 0% | 50% | 0% | 0% | 0% | 68% | 0.0 |
+| 2000s | 10 | 2548 | 100% | 0% | 50% | 0% | 0% | 0% | 71% | 0.0 |
 | 2010s | 10 | 2402 | 100% | 0% | 100% | 0% | 0% | 0% | 13% | 0.0 |
 | 2020s | 6 | 1443 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -232,7 +232,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Mamelodi Sundowns | Orlando Pirates |
 | 2025/26 | Orlando Pirates | Mamelodi Sundowns |
 
-**Rebaixados marcados na classificação:** 104 em 48 edições (só onde a tabela publicada marca a queda); quem mais caiu: African Wanderers (8), AmaZulu (5), Jomo Cosmos (5), Bloemfontein Celtic (4), Cape Town Spurs (4).
+**Rebaixados marcados na classificação:** 105 em 48 edições (só onde a tabela publicada marca a queda); quem mais caiu: African Wanderers (8), AmaZulu (5), Jomo Cosmos (5), Bloemfontein Celtic (4), Cape Town Spurs (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -339,13 +339,8 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/rsa-1.md`):
 
-- RSA1-001 (media) C datas (ano errado na retomada da Covid) — 2019/20: Transfermarkt (gesamtspielplan SFA1 2019): 240 de 240 placares iguais, 54 datas um ano depois (Sundowns 0:0 Pirates em 11/08/2020). Causa: a página zaf2020 só dá dia e mês, e o ano sai pela ordem dos meses. | SUGESTÃO: j
-- RSA1-002 (media) E identidade (três clubes num cadastro) — 1978-1982; 1991-1993: Wikipédia en 'Highlands Park F.C. (1959)': existiu de 1959 a fev/1983 (a franquia foi vendida a Jomo Sono, que formou o Jomo Cosmos). 'Highlands Park F.C. (1990)': clube novo de 1990, na NSL em 1991; comprado pelo PE Bla
-- RSA1-003 (media) E identidade (mesmo clube em dois cadastros) — 1991; 1992: RSSSF zaf90: 'Qwa Qwa Stars apparently also known as Fairway Stars'; Wikipédia en 'Free State Stars F.C.': 'Formerly known as Makwane Computer Stars, Fairway Stars and Qwa Qwa Stars'. | SUGESTÃO (decisão D-AFB-02): junta
-- RSA1-004 (media) E identidade (troca de nome ligada ao clube errado) — 1990: RSSSF zaf89, depois da tabela: 'Rangers changed name to PUBS'. | SUGESTÃO (decisão D-AFB-02): PUBS 1990 no cadastro do Rangers (África do Sul) (mesmo clube com outro nome); fonte: https://www.rsssf.org/tablesz/zaf89.html
-- RSA1-005 (baixa) C jogos (mando invertido) — 2008/09: Transfermarkt SFA1 2008: 'Platinum Stars FC 2:1 Moroka Swallows' (2º turno) e 'Moroka Swallows 0:0 Platinum Stars' (1º); a RSSSF zaf09 linha 524 repete o mando. | SUGESTÃO: Platinum Stars 2-1 Moroka Swallows em 15/03/200
 - RSA1-006 (baixa) B classificação (clube excluído) — 2024/25: RSSSF zaf2025: Royal AM excluído e resultados anulados (a coleta aplicou ANULA_CLUBE); a tabela final tem 15 clubes. | SUGESTÃO: tirar o Royal AM da classificação ou marcar situação 'excluído' com a observação 'excluído 
-- RSA1-007 (baixa) C rodada — 2003/04; 2005/06 (e 2001/02, 2002/03, 2004/05, 2006/07): As páginas zaf04 e zaf06 numeram as rodadas num formato que o leitor não pega (a rodada fica parada). | SUGESTÃO: rodada pelo ogol (já guardado, 2005/06 em diante) ou pela ordem das linhas de rodada da página; fonte: dat
+- RC5-081 (baixa) B situação na classificação (regressão) — 1993: RSSSF zaf93: 'Relegated: Dynamos, Jomo Cosmos, ..., Welkom Eagles'; o SITUACAO_FIXA de 1993 ainda nomeia 'Highlands Park (1959)', que a D-66 b tirou de 1993 | SUGESTÃO: 20º Welkom Eagles 'rebaixado'; fonte: https://www.r
 
 ## 10. Arquivos e comandos
 

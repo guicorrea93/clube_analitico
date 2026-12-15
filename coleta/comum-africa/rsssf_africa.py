@@ -68,6 +68,7 @@ class Jogo:
     texto: str = ""            # a linha original
     gm_of: int | None = None   # placar oficial quando difere do jogado (tribunal: "Awarded 2-0", "won the points (0-1)")
     gv_of: int | None = None
+    ano_fixo: bool = False     # a página escreve o ano ("[Oct 18, 2020]"): o acerta_anos não mexe
 
 
 @dataclass
@@ -340,8 +341,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         elif ultimo_mes is None and ano_fim > ano_ini and mes <= 6 and not a:
             ano = ano_fim   # temporada que cruza o ano e começa a página já no ano seguinte
         ultimo_mes = mes
-        try:
-            return f"{ano:04d}-{mes:02d}-{dia:02d}" if 1 <= dia <= 31 else None
+        try:   # "!" no fim: o ano está escrito na página (vira Jogo.ano_fixo)
+            return f"{ano:04d}-{mes:02d}-{dia:02d}{'!' if a else ''}" if 1 <= dia <= 31 else None
         except ValueError:
             return None
 
@@ -413,6 +414,12 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             continue
         if (md := data_com_texto(s)):   # "[Mar 26, Lukala]", "[May 14, replay]"
             data = fixa_data(md)
+            # página em duas colunas: "[Jun 16]        Police players, awarded 2-0 to Bandari?]" é a data dos jogos de baixo
+            # e, à direita, o fim da nota do jogo de cima, que ficou com o "[" aberto (RC5-087)
+            resto = s[s.index("]") + 1:].strip() if "]" in s else ""
+            if resto.endswith("]") and ult_jogo is not None and ult_jogo.texto.count("[") > ult_jogo.texto.count("]"):
+                ult_jogo.nota = f"{ult_jogo.nota} {resto.rstrip(']').strip()}".strip()
+                ult_jogo.texto = f"{ult_jogo.texto} {resto}"
             continue
         if (rd := rotulo_com_data(s)) and not _jogo(l):   # "First leg [Mar 2]": a data vale para os jogos de baixo
             data = fixa_data(rd[1])
@@ -426,9 +433,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             # acerta_anos, com a edição inteira (TUN1-003)
             if not j["data"] and j["nota"] and _linha_de_data(j["nota"]) and _DATA_NO_COMECO.match(j["nota"]) and \
                     (md := achar_data(j["nota"])):
-                d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}", ""
+                d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", ""
+            fixo = bool(d and d.endswith("!"))
+            d = d.rstrip("!") if d else d
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
-                            pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s)
+                            pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s, ano_fixo=fixo)
             jogos.append(ult_jogo)
             ult_l = i
             continue
@@ -500,10 +509,64 @@ def acerta_anos(jogos: list[Jogo], ano_inicio: int, ano_fim: int, inicio: tuple[
     datados = [x for x in jogos if x.data]
     if not datados:
         return
+    escritas = {id(x): x.data for x in datados if x.ano_fixo}
     try:
         _acerta_anos(datados, ano_inicio, ano_fim, inicio, folga)
+        if ano_inicio != ano_fim:
+            _rodadas_em_ordem(datados, ano_inicio, ano_fim)
     finally:
+        for x in datados:   # o ano escrito na página fica
+            if id(x) in escritas:
+                x.data = escritas[id(x)]
         _sem_data_impossivel(datados)
+
+
+def _rodadas_em_ordem(datados: list[Jogo], ano_inicio: int, ano_fim: int) -> None:
+    """Temporada de 12 meses ou mais (retomada depois da Covid ou de uma parada: Egito, Marrocos e Sudão 2019/20): as
+    rodadas da retomada caem nos mesmos meses do começo e a janela dava o ano de início. As rodadas andam para frente:
+    rodada cuja data do meio fica mais de 120 dias antes da maior data do meio das rodadas de antes vai para o ano de fim
+    (se lá ela fica em ordem); jogo do ano de início mais de 60 dias antes da data do meio da própria rodada (o adiado da
+    retomada) também. Por fase, só com 4 rodadas ou mais; nunca além do ano de fim. RC5-072 a 075, RC5-085."""
+    fim = date(ano_fim, 12, 31)
+
+    def dia(x: Jogo) -> date:
+        return date.fromisoformat(_dia_valido(x.data))
+
+    def um_ano(x: Jogo) -> date:
+        return date.fromisoformat(_dia_valido(f"{ano_fim:04d}{x.data[4:]}"))
+
+    por_fase: dict[str, list[Jogo]] = {}
+    for x in datados:
+        if x.rodada is not None and not x.ano_fixo:
+            por_fase.setdefault(x.fase, []).append(x)
+    for js in por_fase.values():
+        rods = sorted({x.rodada for x in js})
+        if len(rods) < 4:
+            continue
+
+        def meio(r: int) -> date:
+            ds = sorted(dia(x) for x in js if x.rodada == r)
+            return ds[(len(ds) - 1) // 2]   # mediana de baixo: os adiados vêm depois e não puxam a data da rodada
+
+        maximo: date | None = None
+        for r in rods:
+            m = meio(r)
+            if maximo and m < maximo - timedelta(days=120):
+                mover = [x for x in js if x.rodada == r and x.data[:4] == f"{ano_inicio:04d}"]
+                novo = sorted(um_ano(x) for x in mover)[(len(mover) - 1) // 2] if mover else None
+                if mover and all(um_ano(x) <= fim for x in mover) and \
+                        maximo - timedelta(days=60) <= novo <= maximo + timedelta(days=330):   # (a parada da Covid passou de 6 meses)
+                    for x in mover:
+                        x.data = f"{ano_fim:04d}{x.data[4:]}"
+                    m = meio(r)
+            maximo = max(maximo, m) if maximo else m
+        fim_fase = min(fim, max(meio(r) for r in rods) + timedelta(days=60))   # o antecipado não vai para depois do fim
+        for r in rods:
+            m = meio(r)
+            for x in js:
+                if x.rodada == r and x.data[:4] == f"{ano_inicio:04d}" and dia(x) < m - timedelta(days=60) and \
+                        m - timedelta(days=30) <= um_ano(x) <= fim_fase:
+                    x.data = f"{ano_fim:04d}{x.data[4:]}"
 
 
 def _sem_data_impossivel(jogos: list[Jogo]) -> None:

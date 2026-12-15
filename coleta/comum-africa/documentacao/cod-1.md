@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 63, de 1964 a 2025/26; 21 sem jogos.
-- **Jogos:** 4450 (4290 com placar); **gols:** 9976; **gols com autor:** 628 (6%); **cartões:** 0.
+- **Jogos:** 4450 (4290 com placar); **gols:** 9976; **gols com autor:** 643 (6%); **cartões:** 0.
 - **Clubes:** 126; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 620 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 06674630.
+- **No banco:** sim; **último commit do pacote:** 06674630.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -65,7 +65,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 13 | 15% | 0% | 0% | 0% | 0% | 0% | 14% | 0.0 |
 | 1980s | 10 | 14 | 57% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1990s | 10 | 39 | 38% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 595 | 98% | 0% | 34% | 0% | 0% | 0% | 35% | 0.0 |
+| 2000s | 10 | 595 | 98% | 0% | 34% | 0% | 0% | 0% | 36% | 0.0 |
 | 2010s | 11 | 2078 | 99% | 0% | 99% | 0% | 0% | 0% | 2% | 0.0 |
 | 2020s | 6 | 1660 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -395,13 +395,8 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cod-1.md`):
 
-- COD1-001 (media) B/F grupos da 1ª fase ('DE') — 2015/16; 2016/17; 2017/18: RSSSF zaire2016: 'zone de développement Est | zone de développement Ouest | zone de développement Centre-Sud', cada uma com a sua tabela (8, 10 e 10 clubes) | SUGESTÃO: grupo = nome da zona ('Est', 'Ouest', 'Centre-Sud')
-- COD1-002 (media) B/F fase 'Final' que é a eliminatória regional — 1998: RSSSF zaire98: 'Final Regional Qualification Tournament' (poules de Kinshasa, Bas-Congo, Lubumbashi...), antes do 'Quarterfinal Stage' | SUGESTÃO: fase 'Eliminatórias' (ordem 1), antes da 'Fase final'; fonte: https://www
-- COD1-003 (media) B/C estrutura e datas — 2005/06: RSSSF zaire06: 'Group A (Kinshasa)', 'Group B (stade de la Kenya, Lubumbashi)', 'Group C (...)', 'Group 4 (...)', 'LINAFOOT Final Tournament 2006' (rodadas 1 a 10, de 30/04 a 16/09/2006); '[Mar 26, Lukala]' e '[Apr 5, Ki
-- COD1-004 (media) B fases juntadas — 2010: RSSSF zaire2010: índice 'Qualifying Phase | Second Group Phase | Final Phase' | SUGESTÃO: 'Eliminatórias' (qualifying), 'Segunda fase' (grupos A e B) e 'Fase final'; fonte: https://www.rsssf.org/tablesz/zaire2010.html ; 
-- COD1-005 (media) C datas (ano errado; cabeçalho com texto) — 1972/73; 1984; 2001; 2004; 2006/07; 2007/08; 2008/09: RSSSF zaire07, zaire08, zaire72, zaire84, zaire01, zaire04 e zaire09 (cabeçalhos citados) | SUGESTÃO: datas do cabeçalho; setembro na metade de fim da temporada (2007, 2008); fonte: https://www.rsssf.org/tablesz/zaire09.
-- COD1-007 (baixa) A vice (cidade do clube) — 1971: Wikipédia fr (Coupe du Congo, palmarès): '1971 AS Vita Club 2-2 / 2-0 FC Renaissance (Kisangani)' | SUGESTÃO: procurar uma terceira fonte antes de mexer; se for o de Kisangani, é outro clube; fonte: https://fr.wikipedia.
 - COD1-009 (baixa) D artilheiros — 2000-2014/15: A RSSSF tem 'Topscorer' em 9 páginas (zaire00 a zaire09); a Wikipédia fr tem a lista de artilheiros de 2000 a 2014/15 (ex.: 2005 Tresor Mputu 22; 2012 Mbwana Samatta 23) | SUGESTÃO: preencher artilheiros.csv; fonte: http
+- RC5-078 (baixa) C datas (cabeçalho com texto lido ao pé da letra) — 2001; 2002; 2003: RSSSF zaire01 'First Leg [Oct 28]' e 'Second Leg (Replay?) [Lubumbashi, Oct 30]'; zaire02 '[played before Jul 14]'; zaire03 '[Jul 24 - moved forward to a date before Jul 22]' | SUGESTÃO: 2ª mão da final de 2001 em 2001-1
 
 ## 10. Arquivos e comandos
 
