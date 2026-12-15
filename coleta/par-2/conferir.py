@@ -87,7 +87,9 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k != "motivo"})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data")})
+            if "data" in c:   # PAR2-011: data de outra fonte (Soccerway)
+                jg["j"].data = c["data"]
             log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
@@ -225,7 +227,7 @@ def conferir_tabelas(p: dict) -> list[tuple]:
         if so_liga and teto >= 10 and all(r["j"] <= 0.6 * teto for r in tb["linhas"]) and                 not any(j["fase"] for j in p["jogos"] if {j["m"], j["v"]} <= {r["clube"] for r in tb["linhas"]}):
             tb["parcial"] = True
             continue
-        chave_t = tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"])
+        chave_t = tuple((r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"], r["pts"]) for r in tb["linhas"])   # PAR2-021
         if chave_t in vistas:
             continue
         vistas.add(chave_t)

@@ -67,10 +67,12 @@ def _junta_suspensos(ls: tuple[str, ...]) -> tuple[str, ...]:
 PRE, GRU, GR2, DES = "Fase preliminar", "Fase de grupos", "Segunda fase de grupos", "Fase de grupos (desempate)"
 P1, P2, P3, P4, P5 = "Primeira fase", "Segunda fase", "Terceira fase", "Quarta fase", "Quinta fase"
 REG = "Fase regional"
+PTS = "Fase de pontos"   # 2011: as rodadas 1-3 (ida e volta), uma classificação só para as quartas (CHICOPA-003)
 OIT, QUA, SEM, TER, FIN = "Oitavas de final", "Quartas de final", "Semifinal", "Disputa do 3º lugar", "Final"
 FFIN = "Fase final (quadrangular)"
 # ordem geral das fases (a última é a final); os títulos de cada página estão nas listas por edição, abaixo
-FASES = [(r"^NUNCA$", f) for f in (PRE, "Primeira fase preliminar", "Segunda fase preliminar", REG, GRU, DES, GR2, P1, P2, P3, P4, P5,
+FASES = [(r"^NUNCA$", f) for f in (PRE, "Primeira fase preliminar", "Segunda fase preliminar", REG, GRU, DES, GR2, PTS, P1, P2, P3,
+                                   P4, P5,
                                    OIT, QUA, SEM, FFIN, TER)] + [(r"^NUNCA$", FIN)]
 KO = [(r"^(1/8 [Ff]inals?|Octaves Final|Second Round \(1/8)", OIT), (r"^Quarter[- ]?[Ff]inals?|^Quarter Final|^Quarterfinal:", QUA),
       (r"^Semi[- ]?[Ff]inals?|^Semifinal", SEM), (r"^Third Place", TER), (r"^Finals?\b(?! Tables?| Table)(?!:?\s*\d)", FIN)]
@@ -265,8 +267,11 @@ EDICOES += [
                                               (r"^Second Phase", "Segunda fase preliminar")]),
                             (_p, _m10, _b10, [(r"^First Phase", P1), (r"^Second Phase", P2)] + KO)]),
     ed("2011", 2011, 2011, [_moderna("chile2011", "Copa Chile 2011")],
-       [(r"^First Phase", PRE), (r"^Second Phase", "Primeira fase preliminar"), (r"^Third Phase", "Segunda fase preliminar")]
-       + RODADAS + KO),
+       # CHICOPA-003: "after 6 rounds, the 8 clubs with the best overall records qualified for the quarterfinals": as rodadas
+       # 1-3 são uma fase de pontos (não mata-mata de jogo único)
+       [(r"^First Phase", PRE), (r"^Second Phase", "Primeira fase preliminar"), (r"^Third Phase", "Segunda fase preliminar"),
+        (r"^Round [1-3]\b", PTS)] + KO,
+       obs="rodadas 1-3 em pontos (RSSSF: depois de 6 rodadas, os 8 de melhor campanha foram às quartas)"),
     ed("2012/13", 2012, 2013, [_moderna("chile2013", "Copa Chile 2012/13")], [(r"^First Phase", P1), (r"^Group Stage", GRU)] + KO,
        anos_leitura=(2012, 2012), ordem_fases=[P1, GRU],
        # CHICOPA-003: a volta da semifinal (0-0, 17/04/2013) foi decidida nos pênaltis, 5-4 para a U. de Chile (Wikipédia es)
@@ -341,7 +346,7 @@ for _ed in EDICOES:
 
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesc/{pagina}.html",
-            fases_pontos=[GRU, GR2, FFIN],
+            fases_pontos=[GRU, GR2, FFIN, PTS],
             # D5b: data, hora, estádio, cidade e público da ESPN (chi.copa_chi); Chile UTC-3 no verão (set-mar), UTC-4 no inverno
             espn=espn_arquivos(SLUG, "chi.copa_chi"), espn_corrige=True,
             fuso=lambda utc: utc - timedelta(hours=3 if utc.month in (9, 10, 11, 12, 1, 2, 3) else 4),

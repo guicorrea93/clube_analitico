@@ -2,11 +2,11 @@
 
 Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacote/`.
 
-**Escopo (ok do Guilherme, 09/12/2026, opção A):** o 2º nível de cada época, de 1910 a 2025. **Edições:** 107, uma por título da lista da RSSSF (`para2champ.html`): Segunda División (1910-1917), División Intermedia (1918-1950), Segunda División (1951-1963), Primera División de Ascenso (1964-1996, a "Primera División B" da RSSSF, que virou o 3º nível em 1997) e División Intermedia (1997-2025). Não houve torneio em 1912, 1922, 1932-1936 e 1947; o de 2020 foi cancelado (pandemia).
+**Escopo (ok do Guilherme, 09/12/2026, opção A):** o 2º nível de cada época, de 1910 a 2026 (2026 pela D-30). **Edições:** 108, uma por título da lista da RSSSF (`para2champ.html`): Segunda División (1910-1917), División Intermedia (1918-1950), Segunda División (1951-1963), Primera División de Ascenso (1964-1996, a "Primera División B" da RSSSF, que virou o 3º nível em 1997) e División Intermedia (1997-2026). Não houve torneio em 1912, 1922, 1932-1936 e 1947; o de 2020 foi cancelado (pandemia).
 
 **Edições sem jogos (79):** de 1910 a 1997 nenhuma fonte tem os jogos: entram com o campeão (lista da RSSSF) e o vice (lista da Wikipédia), mais a tabela de 1981 (RSSSF). **Jogos parciais:** 1994 (só a final), 1998 (semifinais e final), 1999 (5ª rodada da liguilla final) e 2017 (9 primeiras rodadas).
 
-**Fontes:** RSSSF (seção da 2ª divisão das páginas anuais em `data/coleta/par-1/rsssf/`): jogos de 1994, 1999 e 2000-2010, tabelas e a lista de campeões. Wikipédia em espanhol (`data/coleta/par-2/wikipedia/`, páginas "División Intermedia <ano>" e o artigo "División Intermedia (Paraguay)"): jogos de 1998 e 2011-2025, tabelas, segunda fonte do campeão e fonte do vice. A ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
+**Fontes:** RSSSF (seção da 2ª divisão das páginas anuais em `data/coleta/par-1/rsssf/`): jogos de 1994, 1999 e 2000-2010, tabelas e a lista de campeões. Wikipédia em espanhol (`data/coleta/par-2/wikipedia/`, páginas "División Intermedia <ano>" e o artigo "División Intermedia (Paraguay)"): jogos de 1998 e 2011-2026, tabelas, segunda fonte do campeão e fonte do vice. A ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
 
 **Fora do pacote:** a 3ª divisão (Primera B, Primera de Ascenso de 1997 em diante, torneios da UFI) e os playoffs 2º x 3º nível (2008).
 
@@ -27,13 +27,13 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 | 1919 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Presidente Hayes | - |
 | 1920 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño (reservas) | - |
 | 1921 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sastre Sport | - |
-| 1923 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Meilicke | - |
+| 1923 | 0 | 0 (0) | 0 | 0 | 0 / 0 | General Caballero | - |
 | 1924 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sportivo Luqueño | - |
 | 1925 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sastre Sport | - |
 | 1926 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Rubio Ñu | - |
 | 1927 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Atlántida | - |
 | 1928 | 0 | 0 (0) | 0 | 0 | 0 / 0 | General Caballero | - |
-| 1929 | 0 | 0 (0) | 0 | 0 | 0 / 0 | C.A.L.T. | - |
+| 1929 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Corrales | - |
 | 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fernando de la Mora | - |
 | 1931 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sastre Sport | - |
 | 1937 | 0 | 0 (0) | 0 | 0 | 0 / 0 | 12 de Octubre de Villa Aurelia | - |
@@ -101,28 +101,29 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 | 2000 | 16 | 65 (65) | 227 | 0 | 0 / 0 | Libertad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 16 | 142 (142) | 404 | 1 | 2 / 1 | Deportivo Recoleta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 14 | 190 (190) | 507 | 19 | 3 / 0 | Tacuary | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2003 | 12 | 142 (142) | 370 | 356 | 1 / 1 | Nacional de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 | 12 | 142 (142) | 370 | 356 | 2 / 1 | Nacional de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 | 10 | 90 (90) | 238 | 234 | 1 / 0 | 3 de Febrero | RSSSF (para04) |
 | 2005 | 10 | 93 (92) | 275 | 269 | 1 / 0 | 2 de Mayo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 10 | 90 (90) | 240 | 236 | 1 / 0 | Sol de América | RSSSF (para06) |
 | 2007 | 10 | 92 (92) | 215 | 206 | 1 / 0 | Silvio Pettirossi | RSSSF (para07) |
-| 2008 | 10 | 92 (92) | 211 | 203 | 1 / 0 | Rubio Ñu | RSSSF (para08) |
-| 2009 | 12 | 134 (134) | 303 | 6 | 1 / 0 | Sportivo Trinidense | RSSSF (para09) |
-| 2010 | 14 | 182 (182) | 425 | 0 | 1 / 0 | General Caballero | RSSSF (para2010) |
-| 2011 | 14 | 184 (184) | 409 | 0 | 0 / 2 | Cerro Porteño PF | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2012 | 16 | 240 (240) | 618 | 0 | 0 / 1 | General Díaz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008 | 10 | 92 (92) | 211 | 203 | 1 / 1 | Rubio Ñu | RSSSF (para08) |
+| 2009 | 12 | 134 (134) | 303 | 6 | 1 / 1 | Sportivo Trinidense | RSSSF (para09) |
+| 2010 | 14 | 182 (182) | 425 | 0 | 1 / 1 | General Caballero | RSSSF (para2010) |
+| 2011 | 14 | 184 (184) | 406 | 0 | 0 / 2 | Cerro Porteño PF | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2012 | 16 | 240 (240) | 616 | 0 | 0 / 1 | General Díaz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 | 16 | 239 (240) | 535 | 0 | 0 / 1 | 3 de Febrero | Wikipédia (es) (es_2013) |
-| 2014 | 16 | 241 (241) | 545 | 0 | 0 / 1 | Sportivo San Lorenzo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2015 | 16 | 240 (240) | 563 | 0 | 0 / 1 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2014 | 16 | 241 (241) | 543 | 0 | 0 / 1 | Sportivo San Lorenzo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 | 16 | 240 (240) | 561 | 0 | 0 / 1 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 16 | 241 (241) | 650 | 0 | 0 / 2 | Independiente de Campo Grande | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2017 | 16 | 72 (72) | 212 | 0 | 0 / 0 | 3 de Febrero | Wikipédia (es) (es_2017) |
-| 2018 | 16 | 241 (241) | 588 | 0 | 0 / 3 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2019 | 16 | 240 (240) | 597 | 0 | 0 / 3 | Guaireña | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2017 | 16 | 184 (184) | 483 | 0 | 0 / 0 | 3 de Febrero | RSSSF (para2017) |
+| 2018 | 16 | 241 (241) | 588 | 0 | 0 / 2 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2019 | 16 | 240 (240) | 597 | 0 | 0 / 2 | Guaireña | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 18 | 308 (308) | 760 | 0 | 0 / 1 | General Caballero JLM | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 16 | 240 (240) | 567 | 0 | 1 / 0 | Sportivo Trinidense | Wikipédia (es) (es_2022) |
-| 2023 | 16 | 240 (240) | 632 | 0 | 0 / 1 | Sol de América | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 16 | 240 (240) | 634 | 0 | 1 / 0 | Sol de América | Wikipédia (es) (es_2023) |
 | 2024 | 16 | 240 (240) | 566 | 0 | 1 / 0 | Deportivo Recoleta | Wikipédia (es) (es_2024) |
 | 2025 | 16 | 240 (240) | 571 | 0 | 0 / 1 | Rubio Ñu | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026 | 16 | 240 (240) | 637 | 0 | 1 / 0 | Deportivo Santaní | Wikipédia (es) (es_2026) |
 
 ## Conferência e correções, edição a edição
 
@@ -155,7 +156,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 1917
 
-- Vice fora: a lista da Wikipédia dá o Olimpia B, mas a página histórica da RSSSF (parahist.html) diz que a final foi Villa del Salto 3-2 Cerro Porteño B. O Villa del Salto não subiu (razões econômicas).
+- Vice Cerro Porteño (reservas), o finalista (decisão D-69 a): a lista da Wikipédia dá o Olimpia B, mas a página histórica da RSSSF (parahist.html) diz que a final foi Villa del Salto 3-2 Cerro Porteño B. O Villa del Salto não subiu (razões econômicas).
 - só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 
 ### 1918
@@ -177,7 +178,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 1923
 
-- Campeão Deportivo Meilicke, que depois virou o General Caballero Sport Club (Wikipédia): fica com o nome da época, como o C.A.L.T. na par-1.
+- Campeão Deportivo Meilicke, nome da época do General Caballero Sport Club (Wikipédia): mesmo clube, com o nome da época (PAR2-015; D-29 a e D-03).
 - só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 
 ### 1924
@@ -202,7 +203,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 1929
 
-- Campeão C.A.L.T. (depois Atlético Corrales) pelas duas listas; a página histórica da RSSSF (parahist.html) diz que o C.A.L.T. ganhou a final de 3-1 do Presidente Hayes, mas a liga deu o título ao Presidente Hayes porque o C.A.L.T. não tinha campo. Ficam as listas; vice Presidente Hayes (Wikipédia).
+- Campeão C.A.L.T. (nome da época do Atlético Corrales, mesmo cadastro: PAR2-015) pelas duas listas; a página histórica da RSSSF (parahist.html) diz que o C.A.L.T. ganhou a final de 3-1 do Presidente Hayes, mas a liga deu o título ao Presidente Hayes porque o C.A.L.T. não tinha campo. Ficam as listas (decisão D-68 A); vice Presidente Hayes (Wikipédia).
 - só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 
 ### 1930
@@ -217,7 +218,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 1937
 
-- Campeão 12 de Octubre de Villa Aurelia (bairro de Asunción; extinto), não o de Itauguá (Wikipédia).
+- Campeão 12 de Octubre de Villa Aurelia (bairro de Asunción; extinto), não o de Itauguá (Wikipédia). A página histórica da RSSSF (parahist.html) diz que não houve Intermedia em 1937 e põe esse clube como campeão da Tercera de 1943; ficam as listas (decisão D-68 A).
 - só o campeão (lista da RSSSF) e o vice (lista da Wikipédia em espanhol): nenhuma fonte tem os jogos ou a tabela
 
 ### 1938
@@ -496,7 +497,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 ### 2003
 
 - Deportivo Recoleta: a tabela da RSSSF tem 1 gol a mais para cada lado que os jogos da página.
-- tabela publicada x jogos — para03:609: Deportivo Recoleta tabela [22, 3, 8, 11, 21, 34] jogos [22, 3, 8, 11, 20, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — para03:609: Deportivo Recoleta tabela [22, 3, 8, 11, 21, 34] jogos [22, 3, 8, 11, 20, 33] — a outra tabela publicada (wiki-es_2003) fecha com os jogos: o erro é desta tabela
 
 ### 2004
 
@@ -516,51 +517,66 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 2008
 
-- sem ocorrências
+- tabela publicada x jogos — wiki-es_2008:109: Rubio Ñu tabela [18, 8, 9, 1, 25, 11] jogos [18, 8, 9, 1, 24, 10] — a outra tabela publicada (para08) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — wiki-es_2008:109: Fernando de la Mora tabela [18, 5, 4, 9, 19, 28] jogos [18, 5, 4, 9, 18, 27] — a outra tabela publicada (para08) fecha com os jogos: o erro é desta tabela
 
 ### 2009
 
-- sem ocorrências
+- tabela publicada x jogos — wiki-es_2009:179: Atlético Colegiales tabela [22, 10, 5, 7, 28, 20] jogos [22, 10, 5, 7, 29, 20] — a outra tabela publicada (para09) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — wiki-es_2009:179: Independiente de Campo Grande tabela [22, 8, 7, 7, 27, 20] jogos [22, 8, 7, 7, 27, 21] — a outra tabela publicada (para09) fecha com os jogos: o erro é desta tabela
 
 ### 2010
 
-- sem ocorrências
+- tabela publicada x jogos — wiki-es_2010:286: Deportivo Capiatá tabela [26, 6, 11, 9, 27, 37] jogos [26, 6, 11, 9, 27, 36] — a outra tabela publicada (para2010) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — wiki-es_2010:286: Cerro Corá tabela [26, 6, 9, 11, 28, 31] jogos [26, 6, 9, 11, 27, 31] — a outra tabela publicada (para2010) fecha com os jogos: o erro é desta tabela
 
 ### 2011
 
-- Fase regular pelo anexo de resultados da Wikipédia (a página da temporada só tem a matriz, sem data); o anexo e a matriz dão os mesmos placares. As duas tabelas (Wikipédia e RSSSF) contam os jogos decididos fora de campo cada uma de um jeito (a da Wikipédia zera os gols de quem perdeu os pontos); as outras diferenças (Sportivo Iteño, Atlético Colegiales, Fernando de la Mora) são de 1 gol ou de um resultado, de uma tabela só.
+- Fase regular pelo anexo de resultados da Wikipédia (a página da temporada só tem a matriz, sem data); o anexo e a matriz dão os mesmos placares. As duas tabelas (Wikipédia e RSSSF) contam os jogos decididos fora de campo cada uma de um jeito (a da Wikipédia zera os gols de quem perdeu os pontos); o Colegiales 0-1 Fernando de la Mora da rodada 25 fica 1-0 pelo Soccerway (fecha a tabela da RSSSF); o Sportivo Iteño tem 1 gol de diferença, de uma tabela só.
+- Protesto do Deportivo Capiatá contra o Cerro Porteño PF: é o jogo da rodada 19 (Soccerway: 1-2), que vai como decidido fora de campo, com o placar da Wikipédia (2-1) na observação (antes, o ajuste ia só na classificação).
 - Cerro Porteño PF e Sportivo Carapeguá terminaram empatados em pontos: dois jogos de desempate pelo título.
-- tabela publicada x jogos — wiki-es_2011:252: Cerro Porteño PF tabela [26, 13, 6, 7, 41, 26] jogos [26, 14, 6, 6, 43, 27] — a diferença vem de Deportivo Caaguazú x Cerro Porteño PF (2011-07-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — wiki-es_2011:252: Cerro Porteño PF tabela [26, 13, 6, 7, 41, 26] jogos [26, 13, 6, 7, 43, 27] — a diferença vem de Deportivo Caaguazú x Cerro Porteño PF (2011-07-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2011:252: Sportivo Carapeguá tabela [26, 13, 6, 7, 40, 28] jogos [26, 13, 6, 7, 40, 29] — a diferença vem de Deportivo Caaguazú x Sportivo Carapeguá (2011-06-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — wiki-es_2011:252: Deportivo Capiatá tabela [26, 12, 8, 6, 38, 25] jogos [26, 11, 8, 7, 38, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2011:252: Deportivo Capiatá tabela [26, 12, 8, 6, 38, 25] jogos [26, 12, 8, 6, 38, 27] — a diferença vem de Cerro Porteño PF x Deportivo Capiatá (2011-08-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2011:252: River Plate de Asunción tabela [26, 9, 10, 7, 31, 35] jogos [26, 9, 10, 7, 31, 37] — a diferença vem de River Plate de Asunción x Deportivo Caaguazú (2011-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — wiki-es_2011:252: Fernando de la Mora tabela [26, 8, 10, 8, 29, 28] jogos [26, 7, 10, 9, 28, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2011:252: Atlético Colegiales tabela [26, 6, 12, 8, 22, 29] jogos [26, 7, 12, 7, 23, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011:252: Sportivo Iteño tabela [26, 6, 11, 9, 21, 24] jogos [26, 6, 11, 9, 22, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011:252: Sport Colombia tabela [26, 6, 10, 10, 20, 25] jogos [26, 6, 10, 10, 20, 26] — a diferença vem de Sport Colombia x Deportivo Caaguazú (2011-06-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2011:252: Deportivo Caaguazú tabela [26, 5, 9, 12, 25, 33] jogos [26, 5, 9, 12, 30, 33] — a diferença vem de Sport Colombia x Deportivo Caaguazú (2011-06-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — para2011:864: Cerro Porteño PF tabela [26, 13, 6, 7, 43, 28] jogos [26, 14, 6, 6, 43, 27] — a diferença vem de Deportivo Caaguazú x Cerro Porteño PF (2011-07-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — para2011:864: Cerro Porteño PF tabela [26, 13, 6, 7, 43, 28] jogos [26, 13, 6, 7, 43, 27] — a diferença vem de Deportivo Caaguazú x Cerro Porteño PF (2011-07-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — para2011:864: Sportivo Carapeguá tabela [26, 13, 6, 7, 41, 29] jogos [26, 13, 6, 7, 40, 29] — a diferença vem de Deportivo Caaguazú x Sportivo Carapeguá (2011-06-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — para2011:864: Deportivo Capiatá tabela [26, 12, 8, 6, 39, 26] jogos [26, 11, 8, 7, 38, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — para2011:864: Deportivo Capiatá tabela [26, 12, 8, 6, 39, 26] jogos [26, 12, 8, 6, 38, 27] — a diferença vem de Cerro Porteño PF x Deportivo Capiatá (2011-08-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — para2011:864: River Plate de Asunción tabela [26, 9, 10, 7, 32, 36] jogos [26, 9, 10, 7, 31, 37] — a diferença vem de River Plate de Asunción x Deportivo Caaguazú (2011-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — para2011:864: Atlético Colegiales tabela [26, 7, 12, 7, 23, 28] jogos [26, 6, 12, 8, 22, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — para2011:864: Fernando de la Mora tabela [26, 7, 10, 9, 28, 29] jogos [26, 8, 10, 8, 29, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — para2011:864: Sport Colombia tabela [26, 6, 10, 10, 21, 26] jogos [26, 6, 10, 10, 20, 26] — a diferença vem de Sport Colombia x Deportivo Caaguazú (2011-06-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — para2011:864: Deportivo Caaguazú tabela [26, 5, 9, 12, 29, 37] jogos [26, 5, 9, 12, 30, 33] — a diferença vem de Sport Colombia x Deportivo Caaguazú (2011-06-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - corrigido — Sport Colombia x Deportivo Caaguazú (2011-06-05): 2011: o Deportivo Caaguazú perdeu os pontos de quatro jogos (um jogador irregular; "ganó uno y empató tres", nota da tabela da Wikipédia em espanhol); os jogos são os das rodadas 12 a 16 em que ele pontuou, a única sequência que fecha com as notas e com os gols da tabela (que zera os gols do Caaguazú nesses jogos); Sport Colombia 1-1 Deportivo Caaguazú (rodada 12)
 - corrigido — Deportivo Caaguazú x Sportivo Carapeguá (2011-06-12): 2011: o Deportivo Caaguazú perdeu os pontos de quatro jogos (um jogador irregular; "ganó uno y empató tres", nota da tabela da Wikipédia em espanhol); os jogos são os das rodadas 12 a 16 em que ele pontuou, a única sequência que fecha com as notas e com os gols da tabela (que zera os gols do Caaguazú nesses jogos); Deportivo Caaguazú 1-1 Sportivo Carapeguá (rodada 13)
 - corrigido — River Plate de Asunción x Deportivo Caaguazú (2011-07-03): 2011: o Deportivo Caaguazú perdeu os pontos de quatro jogos (um jogador irregular; "ganó uno y empató tres", nota da tabela da Wikipédia em espanhol); os jogos são os das rodadas 12 a 16 em que ele pontuou, a única sequência que fecha com as notas e com os gols da tabela (que zera os gols do Caaguazú nesses jogos); River Plate 1-2 Deportivo Caaguazú (rodada 15)
 - corrigido — Deportivo Caaguazú x Cerro Porteño PF (2011-07-11): 2011: o Deportivo Caaguazú perdeu os pontos de quatro jogos (um jogador irregular; "ganó uno y empató tres", nota da tabela da Wikipédia em espanhol); os jogos são os das rodadas 12 a 16 em que ele pontuou, a única sequência que fecha com as notas e com os gols da tabela (que zera os gols do Caaguazú nesses jogos); Deportivo Caaguazú 1-1 Cerro Porteño PF (rodada 16)
+- corrigido — Cerro Porteño PF x Deportivo Capiatá (2011-08-07): o Deportivo Capiatá ganhou o protesto do jogo da rodada 19 (nota da tabela da Wikipédia: "tras ganar la protesta de su derrota contra Cerro Porteño PF"); o Soccerway dá vitória do Capiatá (1-2) e só assim fecha a tabela da RSSSF (Capiatá 12-8-6 39-26) (PAR2-009)
+- corrigido — Atlético Colegiales x Fernando de la Mora (2011-09-18): Soccerway (feed da página de resultados): 1-0 (a Wikipédia dá 0-1); fecha as linhas do Colegiales (7-12-7 23-28) e do Fernando de la Mora (7-10-9 28-29) na tabela da RSSSF (PAR2-010)
 - W.O./pontos para o mandante — Sport Colombia 1-1 Deportivo Caaguazú (2011-06-05)
 - W.O./pontos para o visitante — Deportivo Caaguazú 1-1 Sportivo Carapeguá (2011-06-12)
 - W.O./pontos para o mandante — River Plate de Asunción 1-2 Deportivo Caaguazú (2011-07-03)
 - W.O./pontos para o visitante — Deportivo Caaguazú 1-1 Cerro Porteño PF (2011-07-11)
+- W.O./pontos para o visitante — Cerro Porteño PF 2-1 Deportivo Capiatá (2011-08-07)
 
 ### 2012
 
-- General Díaz, Sport Colombia, River Plate e Paranaense: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
-- tabela publicada x jogos — wiki-es_2012:240: General Díaz tabela [30, 18, 6, 6, 48, 23] jogos [30, 18, 6, 6, 49, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- Sport Colombia e River Plate: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol). O General Díaz 1-1 Paranaense da rodada 18 fica 0-0 pelo Soccerway (fecha a tabela). Rodada 28 com a data do Soccerway (29/09); o W.O. 3 de Febrero x Sportivo Iteño em 16/09 (rodada 26).
+- Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Sportivo Trinidense 1-0 General Caballero (Soccerway 3-0), Sport Colombia 1-2 2 de Mayo (1-1), Sport Colombia 4-1 River Plate (5-1), Sportivo Iteño 3-0 General Díaz (2-0, e 22/08 em vez de 11/08) (PAR2-020).
 - tabela publicada x jogos — wiki-es_2012:240: Sport Colombia tabela [30, 12, 7, 11, 47, 33] jogos [30, 12, 7, 11, 47, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2012:240: River Plate de Asunción tabela [30, 11, 8, 11, 38, 45] jogos [30, 11, 8, 11, 38, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2012:240: Paranaense FC tabela [30, 8, 10, 12, 31, 39] jogos [30, 8, 10, 12, 32, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — General Díaz x Paranaense FC (2012-07-20): Soccerway (feed da página de resultados): 0-0 (a Wikipédia dá 1-1); fecha as linhas do General Díaz (48-23) e do Paranaense (31-39) na tabela da Wikipédia (PAR2-010)
+- corrigido — Sportivo San Lorenzo x General Caballero (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — Sportivo Trinidense x River Plate de Asunción (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — 3 de Febrero x Atlético Colegiales (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — 2 de Mayo x General Díaz (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — Resistencia x Sportivo Iteño (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — Deportivo Santaní x 29 de Setiembre (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — Deportivo Capiatá x Fernando de la Mora (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
+- corrigido — Sport Colombia x Paranaense FC (2012-09-29): data do Soccerway (a Wikipédia não dá data na rodada 28) (PAR2-011)
 
 ### 2013
 
@@ -574,24 +590,28 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 2014
 
-- San Lorenzo, Trinidense, Tacuary e General Caballero: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
-- tabela publicada x jogos — wiki-es_2014:267: Sportivo San Lorenzo tabela [30, 17, 6, 7, 40, 20] jogos [30, 17, 6, 7, 41, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2014:267: Sportivo Trinidense tabela [30, 11, 10, 9, 39, 34] jogos [30, 11, 10, 9, 40, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- Tacuary e General Caballero: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol). O San Lorenzo 2-3 Trinidense da rodada 18 fica 1-2 pelo Soccerway (fecha a tabela); a rodada 24 em 14/09 pelo Soccerway (a Wikipédia dá 14/08).
+- Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Olimpia de Itá 1-2 Cerro Porteño PF (Soccerway 2-1) e River Plate 1-2 Deportivo Caaguazú (2-1) (PAR2-020).
 - tabela publicada x jogos — wiki-es_2014:267: Tacuary tabela [30, 9, 9, 12, 36, 39] jogos [30, 9, 9, 12, 35, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014:267: General Caballero tabela [30, 8, 10, 12, 34, 36] jogos [30, 8, 10, 12, 34, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Deportivo Santaní x Sportivo Carapeguá (2014-06-29): a página dá Sport Colombia (o Deportivo Santaní x Sport Colombia já está na rodada 13 e falta o Deportivo Santaní x Sportivo Carapeguá); 1-0 contra o Carapeguá fecha a tabela
 - corrigido — Caacupé FBC x River Plate de Asunción (2014-06-29): a página dá Deportivo Caaguazú (o Caacupé x Caaguazú já está na rodada 12 e faltam o Caacupé x River Plate e o Caacupé x Cerro Porteño PF); 2-0 contra o River Plate fecha a tabela
+- corrigido — Sportivo San Lorenzo x Sportivo Trinidense (2014-08-03): Soccerway (feed da página de resultados): 1-2 (a Wikipédia dá 2-3); fecha as linhas do San Lorenzo (40-20) e do Trinidense (39-34) na tabela da Wikipédia (PAR2-010)
 - corrigido — Caacupé FBC x Cerro Porteño PF (2014-08-16): a página dá General Caballero (o Caacupé x General Caballero já está na rodada 18 e falta o Caacupé x Cerro Porteño PF); 3-1 contra o Cerro Porteño PF fecha a tabela
+- corrigido — Sportivo San Lorenzo x Resistencia (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
+- corrigido — Cerro Porteño PF x Paranaense FC (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
+- corrigido — Sportivo Trinidense x Sport Colombia (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
+- corrigido — Sportivo Iteño x Independiente de Campo Grande (2014-09-14): data do Soccerway (14/09/2014; a Wikipédia dá 14/08, um mês antes das rodadas 23 e 25) (PAR2-011)
 
 ### 2015
 
-- Fernando de la Mora e Sport Colombia: a tabela da Wikipédia não bate com o Fernando de la Mora 0-4 Sport Colombia da rodada 29 (um 2-0 fecharia as duas linhas, mas nenhuma fonte diz isso); fica o placar da página. A tabela conta os dois protestos do Fernando de la Mora (rodadas 19 e 20) pelo resultado de campo.
-- tabela publicada x jogos — wiki-es_2015:250: Fernando de la Mora tabela [30, 15, 8, 7, 45, 25] jogos [30, 12, 8, 10, 43, 29] — a diferença vem de 3 de Febrero x Fernando de la Mora (2015-08-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- Fernando de la Mora 0-4 Sport Colombia (rodada 29, Wikipédia) fica 2-0 pelo Soccerway: fecha as duas linhas da tabela da Wikipédia (PAR2-008). Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Liberación 3-1 River Plate (Soccerway 3-0), Cristóbal Colón 3-1 3 de Febrero (2-1), Deportivo Caaguazú 3-0 Sportivo Carapeguá (2-0) (PAR2-020); e a data do 3 de Febrero x Resistencia (rodada 21: Wikipédia 15/08, Soccerway 17/09). A tabela conta os dois protestos do Fernando de la Mora (rodadas 19 e 20) pelo resultado de campo.
+- tabela publicada x jogos — wiki-es_2015:250: Fernando de la Mora tabela [30, 15, 8, 7, 45, 25] jogos [30, 13, 8, 9, 45, 25] — a diferença vem de 3 de Febrero x Fernando de la Mora (2015-08-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2015:250: Sportivo Iteño tabela [30, 11, 10, 9, 33, 32] jogos [30, 12, 10, 8, 33, 32] — a diferença vem de Fernando de la Mora x Sportivo Iteño (2015-08-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2015:250: 3 de Febrero tabela [30, 8, 16, 6, 27, 18] jogos [30, 9, 16, 5, 27, 18] — a diferença vem de 3 de Febrero x Fernando de la Mora (2015-08-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — wiki-es_2015:250: Sport Colombia tabela [30, 5, 14, 11, 27, 42] jogos [30, 6, 14, 10, 31, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — 3 de Febrero x Fernando de la Mora (2015-08-02): o 3 de Febrero ganhou um protesto contra o Fernando de la Mora (rodada 19): os três pontos são dele (nota da tabela da Wikipédia)
 - corrigido — Fernando de la Mora x Sportivo Iteño (2015-08-08): o Sportivo Iteño ganhou um protesto contra o Fernando de la Mora (rodada 20): os três pontos são dele (nota da tabela da Wikipédia)
+- corrigido — Fernando de la Mora x Sport Colombia (2015-09-26): Soccerway (feed da página de resultados): 2-0 (a página da Wikipédia dá 0-4); o 2-0 fecha as linhas do Fernando de la Mora e do Sport Colombia na tabela da Wikipédia (PAR2-008)
 - W.O./pontos para o mandante — 3 de Febrero 0-1 Fernando de la Mora (2015-08-02)
 - W.O./pontos para o visitante — Fernando de la Mora 1-0 Sportivo Iteño (2015-08-08)
 
@@ -607,16 +627,16 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 2017
 
-- A página da Wikipédia só tem as 9 primeiras rodadas; a classificação é a tabela final publicada (RSSSF e Wikipédia).
-- Jogos parciais: só as 9 primeiras rodadas (72 de 240 jogos): a página da Wikipédia em espanhol para aí e a RSSSF só tem a tabela.
+- A página da Wikipédia só tem as 9 primeiras rodadas; as rodadas 17 a 30 (112 jogos) vêm do Soccerway; faltam as rodadas 10 a 16. A classificação é a tabela final publicada (RSSSF e Wikipédia).
+- Jogos parciais: 184 de 240 jogos: as rodadas 1 a 9 (Wikipédia em espanhol, que para aí) e 17 a 30 (Soccerway); as rodadas 10 a 16 não estão em fonte nenhuma achada (a RSSSF só tem a tabela).
 
 ### 2018
 
 - Fulgencio Yegros e Deportivo Caaguazú: a RSSSF conta o jogo do protesto (rodada 8) como vitória de campo do Yegros; a Wikipédia tira os 2 gols do Yegros.
 - tabela publicada x jogos — wiki-es_2018:267: Fulgencio Yegros tabela [30, 13, 5, 12, 33, 37] jogos [30, 12, 5, 13, 35, 37] — a diferença vem de Fulgencio Yegros x Deportivo Caaguazú (2018-05-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2018:267: Deportivo Caaguazú tabela [30, 6, 12, 12, 32, 44] jogos [30, 7, 12, 11, 32, 46] — a diferença vem de Fulgencio Yegros x Deportivo Caaguazú (2018-05-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — para2018:1011: Fulgencio Yegros tabela [30, 12, 5, 13, 33, 37] jogos [30, 12, 5, 13, 35, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — para2018:1023: Deportivo Caaguazú tabela [30, 7, 12, 11, 32, 44] jogos [30, 7, 12, 11, 32, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — para2018:1011: Fulgencio Yegros tabela [30, 12, 5, 13, 33, 37] jogos [30, 12, 5, 13, 35, 37] — a diferença vem de Fulgencio Yegros x Deportivo Caaguazú (2018-05-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — para2018:1011: Deportivo Caaguazú tabela [30, 7, 12, 11, 32, 44] jogos [30, 7, 12, 11, 32, 46] — a diferença vem de Fulgencio Yegros x Deportivo Caaguazú (2018-05-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - corrigido — Resistencia x General Caballero (2018-04-15): W.O. do General Caballero ZC (rodada 5); o 3-0 é o placar dado (nota da tabela da Wikipédia)
 - corrigido — Fulgencio Yegros x Deportivo Caaguazú (2018-05-02): o Deportivo Caaguazú ganhou um protesto contra o Fulgencio Yegros (rodada 8): três pontos para o Caaguazú e os 2 gols do Yegros fora da tabela (nota da Wikipédia)
 - decidido fora de campo — Resistencia 3-0 General Caballero (2018-04-15)
@@ -628,8 +648,9 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 - tabela publicada x jogos — wiki-es_2019:273: Resistencia tabela [30, 12, 9, 9, 48, 42] jogos [30, 12, 9, 9, 49, 42] — a diferença vem de R.I. 3 Corrales x Resistencia (2019-08-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2019:273: R.I. 3 Corrales tabela [30, 6, 14, 10, 32, 33] jogos [30, 6, 14, 10, 32, 35] — a diferença vem de R.I. 3 Corrales x Resistencia (2019-08-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — wiki-es_2019:273: Fulgencio Yegros tabela [30, 4, 12, 14, 25, 45] jogos [30, 4, 12, 14, 25, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — para2019:1046: Resistencia tabela [30, 12, 9, 9, 48, 42] jogos [30, 12, 9, 9, 49, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — para2019:1060: Fulgencio Yegros tabela [30, 4, 12, 14, 25, 45] jogos [30, 4, 12, 14, 25, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — para2019:1046: Resistencia tabela [30, 12, 9, 9, 48, 42] jogos [30, 12, 9, 9, 49, 42] — a diferença vem de R.I. 3 Corrales x Resistencia (2019-08-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — para2019:1046: R.I. 3 Corrales tabela [30, 6, 14, 10, 32, 32] jogos [30, 6, 14, 10, 32, 35] — a diferença vem de R.I. 3 Corrales x Resistencia (2019-08-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — para2019:1046: Fulgencio Yegros tabela [30, 4, 12, 14, 25, 45] jogos [30, 4, 12, 14, 25, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Ovetense x Atyrá FC (2019-08-11): o Ovetense ganhou um protesto contra o Atyrá (rodada 16; +2 para ele e -1 para o Atyrá: em campo foi empate); a página dá o 3-0 dado (nota da tabela da Wikipédia)
 - corrigido — R.I. 3 Corrales x Resistencia (2019-08-11): o Resistencia ganhou um protesto contra o R.I. 3 Corrales (rodada 16); a página dá o 3-0 dado (nota da tabela da Wikipédia)
 - decidido fora de campo — Ovetense 3-0 Atyrá FC (2019-08-11)
@@ -647,9 +668,8 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 ### 2023
 
-- Sol de América e Atyrá: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
-- tabela publicada x jogos — wiki-es_2023:273: Sol de América tabela [30, 21, 4, 5, 46, 25] jogos [30, 21, 4, 5, 45, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2023:273: Atyrá FC tabela [30, 7, 5, 18, 32, 58] jogos [30, 7, 5, 18, 31, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- O Sol de América 1-0 Atyrá da rodada 23 fica 2-1 pelo Soccerway: fecha as duas linhas da tabela da Wikipédia (PAR2-010).
+- corrigido — Sol de América x Atyrá FC (2023-08-23): Soccerway (feed da página de resultados): 2-1 (a Wikipédia dá 1-0); fecha as linhas do Sol de América (46-25) e do Atyrá (32-58) na tabela da Wikipédia (PAR2-010)
 
 ### 2024
 
@@ -659,4 +679,8 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 
 - Sportivo Carapeguá: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
 - tabela publicada x jogos — wiki-es_2025:269: Sportivo Carapeguá tabela [30, 7, 13, 10, 39, 45] jogos [30, 7, 13, 10, 39, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+
+### 2026
+
+- campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2025)
 

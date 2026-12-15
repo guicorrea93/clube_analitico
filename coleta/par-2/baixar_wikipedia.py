@@ -1,5 +1,5 @@
 """Baixa da Wikipédia em espanhol o texto-fonte das páginas da 2ª divisão paraguaia para data/coleta/par-2/wikipedia/:
-- temporadas: "División Intermedia <ano>" (1998-2025, sem 2020: campeonato cancelado) -> es_<ano>.txt;
+- temporadas: "División Intermedia <ano>" (1998-2026, sem 2020: campeonato cancelado) -> es_<ano>.txt;
 - o artigo da División Intermedia (es_geral.txt), com a lista de campeões desde 1910 ("Segunda División de Paraguay",
   es_segunda.txt, é só um redirecionamento para ele);
 - o anexo de resultados de 2011 (es_2011-anexo.txt).
@@ -20,7 +20,7 @@ PASTA = AQUI.parent.parent / "data" / "coleta" / "par-2" / "wikipedia"
 URL = "https://es.wikipedia.org/w/index.php?title={t}&action=raw"
 
 PAGINAS = {
-    **{str(a): f"División Intermedia {a}" for a in range(1998, 2026) if a != 2020},
+    **{str(a): f"División Intermedia {a}" for a in range(1998, 2027) if a != 2020},
     "geral": "División Intermedia (Paraguay)", "segunda": "Segunda División de Paraguay",
     # 2011: a página só tem a matriz de resultados (sem data, com células que não fecham com a tabela); o anexo tem os jogos
     # rodada a rodada, com data

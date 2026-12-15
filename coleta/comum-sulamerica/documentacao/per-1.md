@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 17314 (17268 com placar); **gols:** 47447; **gols com autor:** 23573 (50%); **cartões:** 21067.
 - **Clubes:** 167; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2552 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ea329d18.
+- **No banco:** ainda não; **último commit do pacote:** ae42712e.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -80,8 +80,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1912 a 1921: 0 clubes
-- 1926: 11 clubes
+- 1912 a 1914: 8 clubes
+- 1915: 7 clubes
+- 1916: 9 clubes
+- 1917: 13 clubes
+- 1918 a 1919: 14 clubes
+- 1920: 9 clubes
+- 1921 a 1926: 11 clubes
 - 1927: 8 clubes
 - 1928: 19 clubes
 - 1929: 13 clubes

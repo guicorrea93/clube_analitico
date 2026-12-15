@@ -79,7 +79,12 @@ _ESTADIO_IGUAL: dict[str, str | None] = {
     "Capiatá": "Estadio Erico Galeano Segovia (Capiatá)",
     "Estadio Lic. Erico Galeano Segovia": "Estadio Erico Galeano Segovia (Capiatá)",
     "Estadio Rogelio Lorenzo Livieres": "Estadio Rogelio Livieres",
+    # RC5-027: a ESPN deu a 2 jogos de 2017 o nome do estádio boliviano homônimo (Tarija); os outros 622 no Defensores del
+    # Chaco são de Asunción (a cidade vai junto: CIDADE_ESTADIO)
+    "Defensores del Chaco (Tarija)": "Estadio Defensores del Chaco",
+    "Estadio Defensores del Chaco (Tarija)": "Estadio Defensores del Chaco",
 }
+CIDADE_ESTADIO = {"Estadio Defensores del Chaco": "Asunción"}
 
 
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
@@ -348,7 +353,7 @@ def gravar(eds: list[dict]) -> None:
                 hora = loc.strftime("%H:%M") if loc.strftime("%H:%M") != "21:00" or ge["data_hora"][11:16] != "00:00" else None
                 data = data or loc.date().isoformat()
                 estadio = _estadio(ge.get("estadio")) or estadio
-                cidade = ge.get("cidade") or cidade
+                cidade = CIDADE_ESTADIO.get(estadio) or ge.get("cidade") or cidade
                 publico = publico or (ge.get("publico") or None)
                 gl, ct = outras_fontes.lances_espn(ge)
                 if gm is not None and esp == "" and sum(1 for g in gl if g["lado"] == "home") == gm and                         sum(1 for g in gl if g["lado"] == "away") == gv and all(g["jogador"] for g in gl):

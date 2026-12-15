@@ -36,7 +36,6 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     # 1910-1950 (só campeão e vice): clubes que só aparecem nas listas
     "10 de Agosto de San Lorenzo": ("San Lorenzo", "Central"),   # antecessor do Sportivo San Lorenzo (RSSSF)
     "Villa del Salto": SEM, "Vencedor de Luque": ("Luque", "Central"), "Atlético Triunfo": SEM,
-    "Deportivo Meilicke": SEM,   # depois General Caballero Sport Club (Wikipédia); fica com o nome da época, como o C.A.L.T.
     "12 de Octubre de Villa Aurelia": ASU,   # extinto, do bairro Villa Aurelia (Wikipédia); não é o de Itauguá
     "Atlético Sajonia": SEM, "24 de Setiembre de Asunción": ASU,   # do bairro Mburicaó (Wikipédia); não é o de Valle Pucú
     # 2000-2025
@@ -44,15 +43,17 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "Choré Central": ("Choré", "San Pedro"),
     "Caacupé FBC": ("Caacupé", "Cordillera"), "Paranaense FC": ("Ciudad del Este", "Alto Paraná"),
     "Guaraní de Trinidad": ("Trinidad", "Itapúa"), "Guaraní de Fram": ("Fram", "Itapúa"), "12 de Junio de Villa Hayes": ("Villa Hayes", "Presidente Hayes"),
+    "Paraguarí Atlético Club": ("Paraguarí", "Paraguarí"),   # 2026: campeão do Nacional de Interligas 2024-25 (Wikipédia)
 }
 REGRAS_2: list[tuple[str, str, int, int]] = [
     # 1910-1950
     (r"10 de agosto( de san lorenzo)?", "10 de Agosto de San Lorenzo", 0, 1930), (r"villa del salto", "Villa del Salto", 0, _T),
     (r"vencedor( luque| de luque)?", "Vencedor de Luque", 0, 1930), (r"(club )?atletico triunfo", "Atlético Triunfo", 0, 1930),
-    (r"deportivo meilicke", "Deportivo Meilicke", 0, 1930), (r"atletico sajonia", "Atlético Sajonia", 0, _T),
+    # PAR2-015 (D-29 a): nomes da época de clubes que só trocaram de nome (o nome da época fica nos nomes da fonte, D-03)
+    (r"deportivo meilicke", "General Caballero", 0, 1930), (r"atletico sajonia", "Atlético Sajonia", 0, _T),
     (r"24 de sep?tiembre( de asuncion)?", "24 de Setiembre de Asunción", 1930, 1960),
     (r"12 de octubre( de villa aurelia| va)?", "12 de Octubre de Villa Aurelia", 1930, 1960),
-    (r"c a l t|calt", "C.A.L.T.", 0, 1935), (r"sastre sport", "Sastre Sport", 0, 1935),
+    (r"c a l t|calt", "Atlético Corrales", 0, 1935), (r"sastre sport", "Sastre Sport", 0, 1935),
     (r"marte atletico( de luque)?", "Marte Atlético", 0, 1930), (r"asuncion f ?b ?c", "Asunción FBC", 0, 1960),
     (r"deportivo pinoza", "Deportivo Pinozá", 0, _T), (r"general genes( de villa morra)?", "General Genes", 0, 1970),
     (r"fernando de la mora", "Fernando de la Mora", 1930, 1930),   # a lista da Wikipédia linka o Club Fernando de la Mora
@@ -65,7 +66,8 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(club )?guarani( fbc| f b c)?( de)? trinidad|guarani f b c", "Guaraní de Trinidad", 2000, _T),
     (r"(club )?guarani( de)? fram", "Guaraní de Fram", 2000, _T), (r"(club )?12 de junio( villa hayes)?", "12 de Junio de Villa Hayes", 2000, _T),
     (r"caacupe( fbc| football club)?", "Caacupé FBC", 2000, _T), (r"(club )?chore central", "Choré Central", 0, _T),
-    (r"paranaense( fc| futbol club)?", "Paranaense FC", 0, _T), (r"(sport )?(club )?barrio g(uarani)?", "Sport Barrio Guaraní", 0, _T),
+    (r"paranaense( fc| futbol club)?", "Paranaense FC", 0, _T),
+    (r"(club )?(atletico )?paraguari( atletico club| ac| atletico)?", "Paraguarí Atlético Club", 2020, _T), (r"(sport )?(club )?barrio g(uarani)?", "Sport Barrio Guaraní", 0, _T),
     # o "Benjamín Aceval" da par-copa é o Club Dr. Benjamín Aceval, de Villa Hayes (o único com esse nome na Wikipédia)
     (r"(club )?(dr )?benjamin aceval", "Benjamín Aceval", 0, _T),
     (r"(club )?(sportivo |sp |spvo |svo )?iteno", "Sportivo Iteño", 0, _T),

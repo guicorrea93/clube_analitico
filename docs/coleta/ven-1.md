@@ -321,11 +321,14 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 ### 1966
 
 - a lista de campeões da RSSSF dá o vice Deportivo Galicia; a tabela da própria página, a Wikipédia em espanhol e a em inglês dão o Deportivo Portugués, que fica em 2º (VEN1-005, 04/12/2026)
+- decidido fora de campo — Litoral 1-0 Nacional FC (1966-09-11): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Valencia FC 1-0 Aragua FC (1966) (1966-10-05): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1967
 
 - decidido fora de campo — Litoral Aragua FC (1966) (1967-05-17): 1] [awarded 1-0
 - decidido fora de campo — Aragua FC (1966) Anzoátegui FC (1967) (1967-05-20): 2] [awarded 0-1
+- decidido fora de campo — Anzoátegui FC (1967) 1-0 Aragua FC (1966) (1967-05-27): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 - decidido fora de campo — Valencia FC Aragua FC (1966) (1967-06-11): 3] [awarded 1-0
 - decidido fora de campo — Aragua FC (1966) Litoral (1967-06-17): 4] [awarded 0-1
 
@@ -353,11 +356,26 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 - os 8 W.O. do Aragua FC (abandonou o campeonato) estão todos em 02/11/1973: é a data que a página escreve em cada um ("02.11 ... (Forfeit)"), provavelmente a da decisão; fica a da fonte (VEN1-010)
 - tabela publicada x jogos — venez73:14: Unión Deportiva Canarias tabela [32, 8, 10, 14, 30, 40] jogos [32, 9, 10, 13, 30, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- decidido fora de campo — Deportivo Galicia 1-0 Aragua FC (1966) (1973-09-15): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Portuguesa FC 1-0 Aragua FC (1966) (1973-10-03): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Estudiantes de Mérida 1-0 Aragua FC (1966) (1973-10-07): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Unión Deportiva Canarias 1-0 Aragua FC (1966) (1973-10-13): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Aragua FC (1966) 0-1 Valencia FC (1973-10-28): W.O. ("Forfeit" na RSSSF): placar dado 0-1
+- decidido fora de campo — Deportivo Galicia 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Deportivo Italia 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Deportivo Portugués 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Unión Deportiva Canarias 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Anzoátegui FC (1967) 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Estudiantes de Mérida 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Valencia FC 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Portuguesa FC 1-0 Aragua FC (1966) (1973-11-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 - não jogado — Anzoátegui FC (1967) Deportivo Portugués (1973-12-08)
+- decidido fora de campo — Deportivo Galicia 0-1 Valencia FC (1973-12-15): W.O. ("Forfeit" na RSSSF): placar dado 0-1
+- decidido fora de campo — Estudiantes de Mérida 1-0 Anzoátegui FC (1967) (1973-12-16): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1974
 
-- sem ocorrências
+- decidido fora de campo — Estudiantes de Mérida 1-0 Portuguesa FC (1974-11-17): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1975
 
@@ -375,11 +393,11 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 1978
 
-- sem ocorrências
+- decidido fora de campo — Estudiantes de Mérida 1-0 Deportivo Portugués (1978-08-02): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1979
 
-- sem ocorrências
+- decidido fora de campo — Universidad de Los Andes 1-0 Lara FC (1979-08-22): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1980
 
@@ -394,6 +412,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 - tabela publicada x jogos — venez82:187: Atlético San Cristóbal tabela [10, 3, 6, 1, 9, 9] jogos [9, 3, 5, 1, 9, 9] — a outra tabela publicada (venez82) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — venez82:187: Deportivo Táchira tabela [10, 3, 5, 2, 9, 6] jogos [11, 3, 6, 2, 9, 6] — a outra tabela publicada (venez82) fecha com os jogos: o erro é desta tabela
+- decidido fora de campo — Petroleros del Zulia 1-0 Deportivo Portugués (1982-09-05): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1983
 
@@ -411,8 +430,10 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 - tabela publicada x jogos — venez85:16: Portuguesa FC tabela [18, 6, 6, 6, 25, 23] jogos [18, 6, 6, 6, 22, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez85:16: Universidad Central tabela [18, 3, 4, 11, 11, 31] jogos [18, 3, 4, 11, 11, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — venez85:140: Nacional Carabobo tabela [10, 5, 2, 3, 13, 10] jogos [10, 4, 3, 3, 13, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — venez85:140: Mineros de Guayana tabela [10, 1, 4, 5, 9, 15] jogos [10, 1, 5, 4, 10, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — venez85:140: Nacional Carabobo tabela [10, 5, 2, 3, 13, 10] jogos [10, 4, 3, 3, 13, 11] — a diferença vem de Nacional Carabobo x Mineros de Guayana (1985-08-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — venez85:140: Mineros de Guayana tabela [10, 1, 4, 5, 9, 15] jogos [10, 1, 5, 4, 10, 15] — a diferença vem de Nacional Carabobo x Mineros de Guayana (1985-08-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- decidido fora de campo — Nacional Carabobo 1-0 Mineros de Guayana (1985-08-04): W.O. ("Forfeit" na RSSSF): placar dado 1-0
+- decidido fora de campo — Mineros de Guayana 1-0 Nacional Carabobo (1985-09-29): W.O. ("Forfeit" na RSSSF): placar dado 1-0
 
 ### 1986
 

@@ -48,7 +48,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     # clubes que só aparecem nas tabelas parciais de parahist (PY-003); cidade presumida Asunción (liga da capital)
     (r"mbigua", "Mbiguá", 1900, 1930), (r"mariscal lopez", "Mariscal López", 1900, 1930),
     (r"marte atletico", "Marte Atlético", 1900, 1930), (r"sastre sport", "Sastre Sport", 1900, 1930),
-    (r"c a l t|calt", "C.A.L.T.", 1930, 1940), (r"atletico corrales", "Atlético Corrales", 1930, 1945),
+    # PAR2-015 (D-29 a): o C.A.L.T. virou Atlético Corrales em 1935 (RSSSF): mesmo cadastro, nome da época nos nomes da fonte
+    (r"c a l t|calt", "Atlético Corrales", 1930, 1940), (r"atletico corrales", "Atlético Corrales", 1930, 1945),
     (r"asuncion fbc", "Asunción FBC", 1940, 1955), (r"general genes", "General Genes", 1945, 1960),
     (r"(club )?olimpia( asuncion)?", "Olimpia", 1902, 2100),
     (r"cerro porteno (pf|de franco|\(?pf\)?)|cerro porteno \(pf\)", "Cerro Porteño PF", 2000, 2100),

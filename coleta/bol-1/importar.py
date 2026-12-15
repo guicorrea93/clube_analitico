@@ -666,6 +666,9 @@ if __name__ == "__main__":
         TOPS[t_], TOPS_FONTE[t_] = v_, "Wikipédia em inglês (lista de campeões)"
     for t_, v_ in artilheiros_rsssf().items():
         TOPS[t_], TOPS_FONTE[t_] = v_, "RSSSF (boltops.html)"
+    # BOL1-012: a lista de campeões da Wikipédia em inglês dá 16; as páginas da temporada (es e en) e o StatsCrew dão 18
+    TOPS["2010 Apertura"] = [("Cristian Díaz", "San José", 18)]
+    TOPS_FONTE["2010 Apertura"] = "Wikipédia em espanhol e em inglês (página da temporada) e StatsCrew (18 gols)"
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

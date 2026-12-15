@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8563 (8556 com placar); **gols:** 26434; **gols com autor:** 21225 (80%); **cartões:** 5255.
 - **Clubes:** 77; **artilheiros:** 82 edições com artilheiro (92 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
-- **No banco:** sim; **último commit do pacote:** ea329d18.
+- **No banco:** sim; **último commit do pacote:** ae42712e.
 - **Observação da competição:** 1ª divisão boliviana de 1950 a 2025, uma edição por título: liga de La Paz (1950-1953), Torneo Integrado (1954-1957), Certamen Mixto (1957/58), campeonato nacional (1958-1976, Copa Simón Bolívar a partir de 1960; sem campeonato em 1962) e liga profissional (1977 em diante; Apertura, Clausura e Adecuación dão título de 2003 a 2019 e em 2022). Jogos de 1950, 1953, 1971, 1977 e 1990 em diante (incompletos em 1990-1994); nos outros anos, campeão, vice e a tabela final da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -453,8 +453,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/bol-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 3)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 5)
 
+- **bol2024 · 570:** «Adbiel Armando Ayarza» → «Abdiel Armando Ayarza»: erro de digitação (Abdiel nos outros 3 gols dele)
+- **bol2025 · 372:** «Adbiel Arroyo» → «Abdiel Arroyo»: erro de digitação (Abdiel no outro gol dele)
 - **bol77 · 72:** «2 de Agosto» → «20 de Agosto»: o 20 de Agosto (Beni) é o único dos 16 clubes que falta na rodada; "2 de Agosto" e "10 de Agosto" não existem no campeonato de 1977
 - **bol77 · 84:** «10 de Agosto» → «20 de Agosto»: o 20 de Agosto (Beni) é o único dos 16 clubes que falta na rodada; "2 de Agosto" e "10 de Agosto" não existem no campeonato de 1977
 - **bol2024 · 325:** «Final» → «Apertura Final»: a final do Apertura 2024 (o título do ano veio do Clausura): o título "Final" sozinho é lido como a final do ano

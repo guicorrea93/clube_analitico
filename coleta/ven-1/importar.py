@@ -51,6 +51,8 @@ TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}
 
 
+ORDEM_POR_DATA = {"2025"}   # RC5-032
+
 def nome_fase(f: str, fases: set[str]) -> str:
     if f:
         return f
@@ -239,7 +241,11 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
+        # RC5-032: em 2025 os jogos vêm da ESPN (sem linha da página) e as finais da página: a ordem é a das datas
+        por_data = e.temporada in ORDEM_POR_DATA
         ordem_f = sorted(fases, key=lambda f: (NIVEL_FASE.get(f, 0),
+                                               min((j["j"].data or "9" for j in p["jogos"] if j["fase"] == f and j["j"]), default="9")
+                                               if por_data else "",
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]

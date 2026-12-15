@@ -171,7 +171,7 @@ def _wikitable(corpo: list[str], ini: int, tit: dict[int, str], secao: str, chav
                 r[campo] = cel[n + max(off, 0)]
         if "nome" not in r:
             continue
-        nome = wj._limpa(r["nome"])
+        nome = wj._limpa(re.sub(r"\{\{\s*nowrap\s*\|(.*)\}\}", r"\1", r["nome"], flags=re.I))   # 2026: "{{nowrap|[[...]]}}"
         vals = {c: _int(r.get(c, "")) for c in ("j", "v", "e", "d", "gp", "gc", "pts")}
         if not nome or vals["j"] is None or vals["pts"] is None:
             continue

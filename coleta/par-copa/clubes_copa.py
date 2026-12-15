@@ -23,7 +23,8 @@ from rsssf_sul import chave  # noqa: E402
 SEM = ("", "")
 CLUBES_COPA: dict[str, tuple[str, str]] = {
     "1° de Marzo (FDM)": ("Fernando de la Mora", "Central"), "12 de Octubre de Paso Yobái": ("Paso Yobái", "Guairá"),
-    "12 de Octubre de Santo Domingo": SEM, "12 de Octubre de San Pedro": ("San Pedro de Ycuamandiyú", "San Pedro"),
+    "12 de Octubre de Santo Domingo": ("Asunción", "Asunción"),   # PAR2-017: bairro Santo Domingo (Wikipédia)
+    "12 de Octubre de San Pedro": ("San Pedro de Ycuamandiyú", "San Pedro"),
     "15 de Agosto (BA)": SEM, "15 de Agosto (S)": SEM, "16 de Agosto": SEM, "19 de Marzo": SEM,
     "22 de Setiembre de Encarnación": ("Encarnación", "Itapúa"), "24 de Junio": SEM,
     "24 de Setiembre de Valle Pucú": ("Areguá", "Central"), "29 de Setiembre": ("Luque", "Central"), "3 de Mayo": SEM, "3 de Noviembre": SEM,

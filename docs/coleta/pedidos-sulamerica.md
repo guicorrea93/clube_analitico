@@ -2012,3 +2012,63 @@ que o leitor não lê por não ter gols). Ficam abertos: CO-004 (col-1 1966, 350
 
 **Para o agente 1:** recarregar arg-1, arg-2, arg-copa, bol-1, chi-1, chi-copa, col-1, ecu-1, ecu-2, par-1, par-2, per-1,
 uru-1, uru-2, ven-1 e ven-copa.
+
+## Parecer da revisão de 10/12 — par-2 e o resto dos abertos (parte 1) — 15/12/2026
+
+Comparação com o pacote do GitHub (ae42712e).
+
+**par-2, decisões e notas:**
+- PAR2-001 (D-68 A): 1929, 1930, 1931 e 1937 ficam pelas listas, com a versão da parahist na observação de cada edição
+  (1929 Presidente Hayes pela liga; 1930 Sastre Sport; 1931 sem Intermedia e 1932 Atlético Tembetary; 1937 sem Intermedia).
+- PAR2-016 (D-69): 1917 vice Cerro Porteño (reservas), o finalista; 1940, 1954, 1967 e 1977 sem vice, com os nomes da
+  lista da Wikipédia na observação.
+- PAR2-015 (D-29 a): 1923 = General Caballero (nome da época "Deportivo Meilicke" nos nomes da fonte); C.A.L.T. = Atlético
+  Corrales na par-2 (1929) e na par-1 (1935). Com isso os nomes das listas de campeões e vices entram nos nomes da fonte dos
+  clubes nos anos sem jogos (antes só nos clubes sem jogo nenhum).
+- PAR2-017: 12 de Octubre de Santo Domingo em Asunción (cadastro da par-copa).
+- PAR2-019: Guaireña 2024 -3 confirmado no futbol24, sem motivo em fonte nenhuma achada: vai na observação da linha.
+
+**par-2, Soccerway (`coleta/par-2/soccerway.py`, feed de resultados 2010-2024 em `data/coleta/par-2/soccerway/`, só o feed;
+103 a 112 jogos por ano, o 2º turno):** 1.380 jogos casados, 1.274 iguais em placar e data.
+- placares: PAR2-008 (2015 Fernando de la Mora 2-0 Sport Colombia), PAR2-010 (2011 Colegiales 1-0 FdlM, 2012 General Díaz 0-0
+  Paranaense, 2014 San Lorenzo 1-2 Trinidense, 2023 Sol de América 2-1 Atyrá): cada um fecha a tabela que não fechava;
+- PAR2-009: o protesto de 2011 é o jogo da rodada 19 (Cerro Porteño PF x Capiatá): vai como decidido fora de campo, sem o
+  ajuste solto de pontos;
+- PAR2-011: rodada 24 de 2014 em 14/09 (era 14/08); rodada 28 de 2012 em 29/09 e o W.O. 3 de Febrero x Sportivo Iteño em 16/09
+  (rodada 26) (eram sem data);
+- PAR2-020: ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide (lista no relatório de 2012,
+  2014 e 2015);
+- 2017: as rodadas 17 a 30 (112 jogos) entram pelo Soccerway: 184 de 240 jogos (faltam as rodadas 10-16).
+
+**par-2, tabelas e classificação:**
+- PAR2-021: a tabela repetida agora é a de linhas iguais por inteiro, e cada fonte entra com a sua: as tabelas da RSSSF de
+  2012, 2013, 2014 e 2017 entram em tabelas_publicadas; a linha do R.I. 3 Corrales ("11.3 Corrales") é lida em 2018 e 2019.
+  Efeito: 2008, 2009 e 2010 mostram erros de gols da tabela da Wikipédia (a da RSSSF fecha); 2018 e 2019 de 3 para 2 tabelas
+  divergentes. O "tabelas conferidas" conta as que a conferência olhou.
+- PAR2-013: 2017 pela tabela da RSSSF (Ovetense 10 vitórias, sem ajuste; a da Wikipédia tem 11+12+8 = 31).
+- PAR2-014: artilheiros pela lista "Topscorers" da página da RSSSF (2000-2010): 2000 Aguilera e Silvio Rodríguez 17, 2004
+  Fatecha 11, 2007 Ovelar 14, 2008 Victor Gómez 10, 2009 Osvaldo Duarte 11, 2010 Sergio Fernández 15 (2005 e 2006 iguais).
+- PAR2-018: os desempates de 2002 e 2003 na ordem das datas (rebaixamento antes da promoção).
+- Classificação: só 2011 (Capiatá 12-8-6, Colegiales 7º) e 2015 (Fernando de la Mora 4º, 47 pts) mudam.
+
+**PAR2-012 (D-30): edição 2026** pela Wikipédia em espanhol: 240 jogos, a tabela publicada fecha com todos; campeão Deportivo
+Santaní, vice General Caballero JLM; rebaixados 3 de Noviembre, Tacuary e Fernando de la Mora (promedios). Clube novo:
+Paraguarí Atlético Club (Paraguarí). O leitor de tabelas da Wikipédia agora tira o "{{nowrap|...}}" do nome.
+
+**Outros:**
+- CHICOPA-003: o leitor das copas da Wikipédia (`wiki_copas.py`) lê o campo "resultado penalti": 2023 Liga Universitaria 1-1
+  Bories, pênaltis 2-4 (o único jogo que mudou nas 7 copas). 2011: as rodadas 1-3 viram "Fase de pontos" (liga), como a RSSSF
+  diz ("after 6 rounds, the 8 clubs with the best overall records qualified"); a ordem dos eliminados nela muda.
+- BOL1-012: 2010 Apertura Cristian Díaz 18 (Wikipédia es e en da temporada, StatsCrew); "Adbiel" -> "Abdiel" (2024 e 2025).
+- RC5-026: per-1 1912-1921 com o número de clubes da classificação (8, 8, 8, 7, 9, 13, 14, 14, 9, 11).
+- RC5-027: par-1 2017 Clausura: os 2 jogos no "Defensores del Chaco (Tarija)" ficam no Estadio Defensores del Chaco, Asunción.
+- RC5-032: ven-1 2025 com as fases na ordem das datas (Apertura, Liguillas, Final do Apertura, Clausura, Liguillas, Final do
+  Clausura, Final).
+- RC5-034: ven-1, os 24 jogos "(Forfeit)" de 1966-1985 com "awd" (placar dado 1-0, como os "awarded" de 1967); nenhuma
+  classificação muda.
+
+**Ainda abertos (próxima parte):** AR-023, CO-015, CO-016, CO-019, CO-020, CO-022, EC-017, PE-017, CH-013, CH-014, CH-018,
+CH-028, QU-005, RC4-021, PN4-016, ARGCOPA-003, PARCOPA-003, BOL1-013, VEN1-007, VEN1-009, ARG2-012, ARG2-013, COL2-003,
+COL2-004, ECU2-005, ECU2-006; e do bloco 4 CO-004 e CH-007 (sem fonte).
+
+**Para o agente 1:** recarregar par-1, par-2, par-copa, chi-copa, bol-1, per-1 e ven-1.

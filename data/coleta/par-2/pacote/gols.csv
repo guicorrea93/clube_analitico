@@ -8,17 +8,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0186,Tacuary,Marcial Ferreira,40,,penalti,RSSSF
 2002-0186,Tacuary,Mauro Moraga,81,,normal,RSSSF
 2002-0186,Presidente Hayes,Víctor Hugo Avalos,23,,normal,RSSSF
-2002-0187,Sportivo San Lorenzo,Mauro Monges,24,,normal,RSSSF
-2002-0187,Sportivo San Lorenzo,Gustavo Funes,58,,normal,RSSSF
-2002-0187,Presidente Hayes,Osvaldo Meza,56,,normal,RSSSF
-2002-0187,Presidente Hayes,Víctor Avalos,80,,penalti,RSSSF
-2002-0188,Presidente Hayes,Carlos Bogarín,65,,normal,RSSSF
-2002-0188,Sportivo San Lorenzo,Emilio Ibarra,31,,normal,RSSSF
-2002-0188,Sportivo San Lorenzo,Fabio Escobar,71,,normal,RSSSF
-2002-0189,River Plate de Asunción,Cecilio Cabrera,29,,normal,RSSSF
-2002-0189,Olimpia de Itá,Federico Montoya,88,,normal,RSSSF
-2002-0190,Olimpia de Itá,Hugo Pérez,37,,normal,RSSSF
-2002-0190,River Plate de Asunción,Cecilio Cabrera,59,,normal,RSSSF
+2002-0187,River Plate de Asunción,Cecilio Cabrera,29,,normal,RSSSF
+2002-0187,Olimpia de Itá,Federico Montoya,88,,normal,RSSSF
+2002-0188,Olimpia de Itá,Hugo Pérez,37,,normal,RSSSF
+2002-0188,River Plate de Asunción,Cecilio Cabrera,59,,normal,RSSSF
+2002-0189,Sportivo San Lorenzo,Mauro Monges,24,,normal,RSSSF
+2002-0189,Sportivo San Lorenzo,Gustavo Funes,58,,normal,RSSSF
+2002-0189,Presidente Hayes,Osvaldo Meza,56,,normal,RSSSF
+2002-0189,Presidente Hayes,Víctor Avalos,80,,penalti,RSSSF
+2002-0190,Presidente Hayes,Carlos Bogarín,65,,normal,RSSSF
+2002-0190,Sportivo San Lorenzo,Emilio Ibarra,31,,normal,RSSSF
+2002-0190,Sportivo San Lorenzo,Fabio Escobar,71,,normal,RSSSF
 2003-0002,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
 2003-0002,Cerro Corá,Rodolfo Fernández,,,normal,RSSSF
 2003-0003,General Caballero,Evert Martínez,,,normal,RSSSF
@@ -362,19 +362,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0138,3 de Febrero,Oscar Cardozo,,,normal,RSSSF
 2003-0138,3 de Febrero,Patrocinio Samudio,,,normal,RSSSF
 2003-0138,3 de Febrero,Richard Romero,,,normal,RSSSF
-2003-0139,3 de Febrero,Adolfo Fatecha,92,,normal,RSSSF
-2003-0139,Tacuary,Raúl Román,77,,normal,RSSSF
-2003-0139,Tacuary,Raúl Román,81,,normal,RSSSF
-2003-0140,Tacuary,Diego Canesa,58,,normal,RSSSF
-2003-0140,Tacuary,Silvio Garay,91,,normal,RSSSF
-2003-0140,3 de Febrero,Roberto Gamarra,15,,normal,RSSSF
-2003-0141,Cerro Porteño PF,Ezio,,,normal,RSSSF
-2003-0141,Cerro Porteño PF,Marcos Jiménez,,,normal,RSSSF
-2003-0141,Cerro Porteño PF,Ever Marín,,,normal,RSSSF
-2003-0141,Cerro Porteño PF,Wilfrido Miranda,,,normal,RSSSF
-2003-0141,Atlético Colegiales,Héctor Velázquez,,,normal,RSSSF
-2003-0142,Atlético Colegiales,Domingo Villalba,,,normal,RSSSF
-2003-0142,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2003-0139,Cerro Porteño PF,Ezio,,,normal,RSSSF
+2003-0139,Cerro Porteño PF,Marcos Jiménez,,,normal,RSSSF
+2003-0139,Cerro Porteño PF,Ever Marín,,,normal,RSSSF
+2003-0139,Cerro Porteño PF,Wilfrido Miranda,,,normal,RSSSF
+2003-0139,Atlético Colegiales,Héctor Velázquez,,,normal,RSSSF
+2003-0140,Atlético Colegiales,Domingo Villalba,,,normal,RSSSF
+2003-0140,Atlético Colegiales,Raúl Ducló,,,normal,RSSSF
+2003-0141,3 de Febrero,Adolfo Fatecha,92,,normal,RSSSF
+2003-0141,Tacuary,Raúl Román,77,,normal,RSSSF
+2003-0141,Tacuary,Raúl Román,81,,normal,RSSSF
+2003-0142,Tacuary,Diego Canesa,58,,normal,RSSSF
+2003-0142,Tacuary,Silvio Garay,91,,normal,RSSSF
+2003-0142,3 de Febrero,Roberto Gamarra,15,,normal,RSSSF
 2004-0001,2 de Mayo,Edison Giménez,,,normal,RSSSF
 2004-0001,2 de Mayo,Josías Cardozo,,,normal,RSSSF
 2004-0001,Sportivo San Lorenzo,Marcos Arce,,,normal,RSSSF

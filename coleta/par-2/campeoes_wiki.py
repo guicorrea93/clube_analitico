@@ -1,6 +1,6 @@
 """Segunda fonte do campeão e do vice da par-2 (Wikipédia em espanhol):
-- a ficha ("campeón", "subcampeón") da página de cada temporada (data/coleta/par-2/wikipedia/es_<ano>.txt), 1998-2025;
-- a tabela "Campeones por año" do artigo "División Intermedia (Paraguay)" (es_geral.txt), 1910-2025: campeão e vice de todas
+- a ficha ("campeón", "subcampeón") da página de cada temporada (data/coleta/par-2/wikipedia/es_<ano>.txt), 1998-2026;
+- a tabela "Campeones por año" do artigo "División Intermedia (Paraguay)" (es_geral.txt), 1910-2026: campeão e vice de todas
   as edições (a única fonte do vice antes de 1998).
 
 Uso: campeoes() -> {temporada: campeão}; vices() -> {temporada: vice}; lista() -> {ano: (campeão, vice)};

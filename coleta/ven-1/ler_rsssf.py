@@ -242,6 +242,11 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
 def _vitoria_dada(x: rsssf_sul.Jogo) -> None:
     """"[awarded 3-0 win to Barcelona because ...]": pontos para um lado. Vira W.O. (wo_m/wo_v) com o placar de campo, como a
     tabela conta."""
+    # RC5-034: "1-0 ... (Forfeit)" (1966-1985) é W.O. com o placar dado, como os "awarded 1-0" de 1967
+    if not x.especial and x.gm is not None and re.fullmatch(r"\(?\s*forfeit\s*\)?", x.nota.strip(), re.I):
+        x.especial, x.gm_of, x.gv_of = "awd", x.gm, x.gv
+        x.nota = f"W.O. (\"Forfeit\" na RSSSF): placar dado {x.gm}-{x.gv}"
+        return
     if x.gm_of is None and x.especial == "awd" and (m := re.match(r"^\s*(\d{1,2})\s*-\s*(\d{1,2}) to \w", x.nota)):
         x.gm_of, x.gv_of = int(m.group(1)), int(m.group(2))
         return

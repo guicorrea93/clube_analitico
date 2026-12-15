@@ -13,6 +13,9 @@ EXTRAS: dict[str, list[dict]] = {}
 _20_AGOSTO = ("o 20 de Agosto (Beni) é o único dos 16 clubes que falta na rodada; \"2 de Agosto\" e \"10 de Agosto\" não "
               "existem no campeonato de 1977")
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # BOL1-012: "Adbiel" é erro de digitação da página (nos outros gols dos mesmos jogadores, "Abdiel")
+    ("bol2024", 570): ("Adbiel Armando Ayarza", "Abdiel Armando Ayarza", "erro de digitação (Abdiel nos outros 3 gols dele)"),
+    ("bol2025", 372): ("Adbiel Arroyo", "Abdiel Arroyo", "erro de digitação (Abdiel no outro gol dele)"),
     ("bol77", 72): ("2 de Agosto ", "20 de Agosto", _20_AGOSTO),
     ("bol77", 84): ("10 de Agosto", "20 de Agosto", _20_AGOSTO),
     ("bol2024", 325): ("Final", "Apertura Final", "a final do Apertura 2024 (o título do ano veio do Clausura): o título "

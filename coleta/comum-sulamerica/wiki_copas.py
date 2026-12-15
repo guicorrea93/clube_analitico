@@ -51,7 +51,7 @@ def _data(txt: str, anos: tuple[int, int]) -> str | None:
 def partidos(arquivo: Path, chave: str, fase: str, secoes: dict[str, str] | None = None) -> list[Jogo]:
     """Jogos dos modelos {{Partido|fecha=|local=|resultado=|visita=|estadio=|ciudad=|asistencia=}} (páginas "Anexo:Tercera
     fase de la Copa Chile 2022"...). `secoes` ({regex do título: fase}) troca a fase pelo título em vigor. "2:1 (0:0)" é
-    o placar com o intervalo; "1:1 (4:3 p.)" ou o campo "penaltis" dão os pênaltis."""
+    o placar com o intervalo; "1:1 (4:3 p.)" ou os campos "penaltis" e "resultado penalti" dão os pênaltis."""
     ls = ler(arquivo)
     saida: list[Jogo] = []
     fase_v, grupo, i = fase, "", 0
@@ -69,7 +69,8 @@ def partidos(arquivo: Path, chave: str, fase: str, secoes: dict[str, str] | None
         while i < len(ls):
             t = ls[i]
             nivel += t.count("{{") - t.count("}}")
-            if mc := re.match(r"^\s*\|\s*(\w+)\s*=\s*(.*)$", t):
+            # (campo com espaço no nome: "resultado penalti", Copa Chile 2023, CHICOPA-003)
+            if mc := re.match(r"^\s*\|\s*(\w+(?: \w+)?)\s*=\s*(.*)$", t):
                 campos[mc.group(1).lower()] = mc.group(2)
             i += 1
             if nivel <= 0:
@@ -79,7 +80,7 @@ def partidos(arquivo: Path, chave: str, fase: str, secoes: dict[str, str] | None
         casa, fora = limpa(campos.get("local", "")), limpa(campos.get("visita", ""))
         if not mp or not casa or not fora or fase_v is None:
             continue
-        pen_txt = campos.get("penaltis", "") or ""
+        pen_txt = campos.get("penaltis", "") or campos.get("resultado penalti", "") or ""
         pen = (re.search(r"(\d{1,2})\s*[:\-–]\s*(\d{1,2})", limpa(pen_txt)) if pen_txt.strip() else
                re.search(r"\((\d{1,2})\s*[:\-–]\s*(\d{1,2})\s*(?:p|pen)", res))
         if not pen and ("penaltis1" in campos or "penaltis2" in campos):   # cobrança a cobrança: conta os {{pengol}}

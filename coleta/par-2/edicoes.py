@@ -1,15 +1,16 @@
-"""Edições da 2ª divisão paraguaia (par-2): o 2º nível de cada época, 1910-2025 (escopo A, ok do Guilherme em 09/12/2026),
+"""Edições da 2ª divisão paraguaia (par-2): o 2º nível de cada época, 1910-2026 (escopo A, ok do Guilherme em 09/12/2026;
+2026 pela D-30, PAR2-012),
 uma edição por título da lista da RSSSF (para2champ.html):
 - Segunda División (1910-1917), División Intermedia (1918-1950), Segunda División (1951-1963) e Primera División de
   Ascenso (1964-1996, a Primera División B da RSSSF, que virou o 3º nível em 1997): só o campeão (lista da RSSSF) e o vice
   (lista da Wikipédia em espanhol, "División Intermedia (Paraguay)"), mais a tabela de 1981 e a final de 1994 das páginas
   anuais da RSSSF;
-- División Intermedia (1997-2025). Não houve torneio em 1912, 1922, 1932-1936 e 1947; o de 2020 foi cancelado (pandemia).
+- División Intermedia (1997-2026). Não houve torneio em 1912, 1922, 1932-1936 e 1947; o de 2020 foi cancelado (pandemia).
 
 Fontes dos jogos por edição:
 - trechos: [(página da RSSSF, linha inicial, linha final)] na seção da 2ª divisão das páginas anuais da par-1
   (data/coleta/par-1/rsssf/, só leitura): 1994 (final), 1999 (parcial), 2000-2010;
-- wiki: chave da página da Wikipédia em espanhol (data/coleta/par-2/wikipedia/es_<chave>.txt): jogos de 2011-2025 (2017
+- wiki: chave da página da Wikipédia em espanhol (data/coleta/par-2/wikipedia/es_<chave>.txt): jogos de 2011-2026 (2017
   parcial: a página só tem as 9 primeiras rodadas); nas edições com trechos, só as fases de wiki_fases; 1998 só os jogos
   das semifinais e da final (as outras fases não têm placar em fonte nenhuma);
 - tabelas: trechos da RSSSF lidos só pelas tabelas (1981; 2011-2019, conferência).
@@ -98,6 +99,7 @@ _POR = {e.temporada: e for e in EDICOES}
 _POR["1981"].so_campeao, _POR["1981"].so_tabelas = False, True
 _POR["1981"].tabelas = [("para81", 333, 352)]
 _POR["1981"].obs = "só a tabela final (\"Reported Final Table\" da RSSSF): nenhuma fonte tem os jogos"
+_POR["1917"].vice = "Cerro Porteño (B)"   # D-69 a (PAR2-016): o finalista (RSSSF parahist: final 3-2 do Villa del Salto)
 _POR["1994"].so_campeao, _POR["1994"].trechos = False, [("para94", 105, 119)]
 _POR["1994"].fases = [(r"^Promotion Final", "Final")]
 _POR["1994"].parcial = "só a final (três jogos, RSSSF): a fase de pontos não tem jogos nem tabela em fonte nenhuma"
@@ -116,7 +118,7 @@ for _a, _tr in _RSSSF.items():
     EDICOES.append(_e(str(_a), _a, _a, [_tr], _nome(_a), wiki=str(_a), wiki_fases=set()))
 _TAB = {2011: ("para2011", 858, 940), 2012: ("para2012", 857, 944), 2013: ("para2013", 861, 950), 2014: ("para2014", 875, 965),
         2016: ("para2016", 905, 939), 2017: ("para2017", 883, 965), 2018: ("para2018", 1006, 1099), 2019: ("para2019", 1041, 1123)}
-for _a in [*range(2011, 2020), *range(2021, 2026)]:
+for _a in [*range(2011, 2020), *range(2021, 2027)]:
     EDICOES.append(_e(str(_a), _a, _a, [], _nome(_a), wiki=str(_a), tabelas=[_TAB[_a]] if _a in _TAB else []))
 _POR = {e.temporada: e for e in EDICOES}
 _POR["2011"].renomeia = {"Final": "Desempate do título"}   # empate em pontos no 1º lugar: dois jogos extras
@@ -129,5 +131,9 @@ _POR["2017"].classif_tabela = True
 # PAR2-004 (11/12/2026): 2013 sem um jogo (River Plate x 12 de Octubre) em fonte nenhuma: vale a tabela da RSSSF, que é a
 # mesma da Wikipédia em espanhol (Trinidense 3º, Tacuary 4º, Sport Colombia 5º, Independiente CG 6º)
 _POR["2013"].classif_tabela = True
-_POR["2017"].parcial = "só as 9 primeiras rodadas (72 de 240 jogos): a página da Wikipédia em espanhol para aí e a RSSSF só tem a tabela"
-assert len(EDICOES) == 107, len(EDICOES)
+_POR["2017"].parcial = ("184 de 240 jogos: as rodadas 1 a 9 (Wikipédia em espanhol, que para aí) e 17 a 30 (Soccerway); as "
+                        "rodadas 10 a 16 não estão em fonte nenhuma achada (a RSSSF só tem a tabela)")
+# PAR2-012 (D-30): 2026 terminou; a lista da RSSSF vai até 2025: campeão pela Wikipédia em espanhol (ficha e artigo geral)
+_POR["2026"].campeao_rsssf = "Deportivo Santaní"
+_POR["2026"].obs = "campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2025)"
+assert len(EDICOES) == 108, len(EDICOES)

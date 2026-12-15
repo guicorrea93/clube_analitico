@@ -3,7 +3,7 @@
 Fontes, na ordem em que entram:
 - RSSSF (ler_rsssf.py): seção da 2ª divisão das páginas anuais da par-1 (só leitura): jogos de 1994 (final), 1999 (parcial)
   e 2000-2010; tabelas (conferência; 1981 só tabela); a lista de campeões para2champ.html (1910-2025).
-- Wikipédia em espanhol: jogos de 1998 (semifinais e final) e 2011-2025 (2017 parcial); tabelas de classificação
+- Wikipédia em espanhol: jogos de 1998 (semifinais e final) e 2011-2026 (2017 parcial); tabelas de classificação
   (conferência); a ficha das páginas e a lista "Campeones por año" do artigo "División Intermedia (Paraguay)" são a
   segunda fonte do campeão e a fonte do vice.
 - A ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.
@@ -24,11 +24,12 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import soccerway  # noqa: E402
 import ordem_final  # noqa: E402
 from clubes_par2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import AJUSTE_PONTOS, CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import AJUSTE_PONTOS, CORRIGE, EXPLICACOES, EXTRAS, NOTA_CLASSIF, OBS_EDICAO  # noqa: E402
 from ler_rsssf import campeoes, ranking  # noqa: E402
 from rsssf_sul import chave  # noqa: E402
 
@@ -53,7 +54,7 @@ def nivel_fase(f: str) -> int:
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
-BONUS: dict[str, dict[str, str]] = {}   # CO-016: temporada -> clube -> observação do bônus da fase final
+BONUS: dict[str, dict[str, str]] = NOTA_CLASSIF   # par-2: temporada -> clube -> observação da linha (PAR2-019)
 
 
 def _clube_do_autor(jog: str, autores: Counter) -> str:
@@ -110,10 +111,27 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
                 j["grupo"] = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
 
 
+def extras_soccerway(e: Edicao, p: dict) -> list[dict]:
+    """2017 (parcial): os jogos do Soccerway (rodadas 17-30) que a página da Wikipédia não tem (ela para na 9ª rodada)."""
+    if e.temporada not in JOGOS_SOCCERWAY:
+        return []
+    ja = {(j["m"], j["v"]) for j in p["jogos"]}
+    saida = []
+    for g in sorted(soccerway.jogos(e.temporada), key=lambda g: (g["rodada"] or 0, g["data"] or "")):
+        m, v = clube(g["m"], e.ano_inicio), clube(g["v"], e.ano_inicio)
+        if m and v and (m, v) not in ja and g["gm"] is not None:
+            saida.append({"mandante": m, "visitante": v, "gm": g["gm"], "gv": g["gv"], "data": g["data"], "rodada": g["rodada"],
+                          "fonte_id": f"soccerway:{e.temporada}:{m} x {v}", "obs": ""})
+    return saida
+
+
+JOGOS_SOCCERWAY = {"2017"}
+
+
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
     p = preparar(e)
     log: list[str] = list(p["log"])
-    for x in EXTRAS.get(e.temporada, []):
+    for x in EXTRAS.get(e.temporada, []) + extras_soccerway(e, p):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
                            "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
     for j in [j for j in p["jogos"] if not j["m"] or not j["v"]]:
@@ -189,6 +207,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         pub = None
     if e.classif_tabela:   # par-2 (2017): só parte dos jogos; vale a tabela final publicada que tem todos os clubes
         cheias = [tb for tb in p["tabelas"] if {r["clube"] for r in tb["linhas"]} >= set(clubes)]
+        # PAR2-013: a tabela com linhas que fecham (V + E + D = J); 2017: a da Wikipédia dá 11 vitórias ao Ovetense (31 jogos)
+        cheias = [tb for tb in cheias if all(r["v"] + r["e"] + r["d"] == r["j"] for r in tb["linhas"])] or cheias
         pub = max(cheias, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"])) if cheias else None
     linhas = []
     if pub:
@@ -253,6 +273,28 @@ def _ordem_fase_final(e: Edicao, p: dict) -> list[str]:
     return []
 
 
+def tops_rsssf(e: Edicao) -> list[tuple[str, str, int]]:
+    """PAR2-014: artilheiro(s) da lista "Topscorer(s)" da seção da 2ª divisão na página do ano (2000-2010): só os de mais
+    gols. Linha "Jogador   Clube   gols [nota]" (o jogador separado do clube por 2 espaços ou mais)."""
+    from ler_rsssf import linhas
+    saida = []
+    for pg, ini, fim in e.trechos:
+        ls = linhas(pg)
+        for k in range(ini, min(fim or len(ls), len(ls))):
+            if re.match(r"(?i)^\s*top ?scorers?:?\s*$", ls[k]):
+                for l in ls[k + 1:k + 30]:
+                    if not l.strip():
+                        if saida:
+                            break
+                        continue
+                    m = re.match(r"^\s*(.+?)\s{2,}(.+?)\s+(\d+)\s*(\[\d+\])?\s*$", l)
+                    if not m:
+                        break
+                    saida.append((m.group(1).strip(), m.group(2).strip(), int(m.group(3))))
+    topo = max((g for _, _, g in saida), default=0)
+    return [x for x in saida if x[2] == topo]
+
+
 VICES: dict[str, str] = {}
 CAMPEAO_DECIDIDO: dict[str, tuple[str, str]] = {}   # (nenhum na par-2)
 REBAIXADOS: dict[str, set[str]] = {}   # preenchido por rebaixados_wiki() (PAR2-002)
@@ -261,7 +303,7 @@ REBAIXADOS_PARCIAL: set[str] = set()     # anos em que a ficha tem nome não rec
 
 def rebaixados_wiki() -> dict[str, set[str]]:
     """PAR2-002 (11/12/2026): rebaixados de cada ano pelo campo "descendidos" da ficha da Wikipédia em espanhol
-    (data/coleta/par-2/wikipedia/es_<ano>.txt; 2000-2025). Os nomes passam por clube(); o que não for reconhecido vai
+    (data/coleta/par-2/wikipedia/es_<ano>.txt; 2000-2026). Os nomes passam por clube(); o que não for reconhecido vai
     para o log do relatório."""
     from edicoes import RAIZ
     saida: dict[str, set[str]] = {}
@@ -272,7 +314,7 @@ def rebaixados_wiki() -> dict[str, set[str]]:
         m = re.search(r"^\|\s*descendidos\s*=(.*)$", arq.read_text(encoding="utf-8"), re.I | re.M)
         if not m:
             continue
-        txt = re.sub(r"\[\[(?:Archivo|File):[^\]]*\]\]|\{\{bandera\|[^}]*\}\}", "", m.group(1))
+        txt = re.sub(r"\[\[(?:Archivo|File):[^\]]*\]\]|\{\{bandera\|[^}]*\}\}", "", m.group(1), flags=re.I)   # 2026: "{{Bandera|"
         nomes = [re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", x).strip() for x in re.split(r"<br\s*/?>", txt)]
         saida[e.temporada] = {c for n in nomes if n and (c := clube(n, e.ano_inicio))}
         fora = [n for n in nomes if n and not clube(n, e.ano_inicio)]
@@ -312,10 +354,10 @@ def gravar(eds: list[dict]) -> None:
         "slug": SLUG, "nome": "Segunda Divisão Paraguaia", "nome_curto": "Paraguaio 2ª div.", "tipo": "liga", "nivel": 2,
         "pais": "PAR", "pais_nome": "Paraguai", "regiao": None, "confederacao": "CONMEBOL", "rotulo_painel": "Paraguaio 2ª divisão",
         "menu_painel": "Paraguai · 2ª divisão", "do_painel": "da 2ª divisão paraguaia", "o_painel": "a 2ª divisão paraguaia",
-        "observacao": "2ª divisão paraguaia de 1910 a 2025, com o torneio de cada época: Segunda División (1910-1917 e "
+        "observacao": "2ª divisão paraguaia de 1910 a 2026, com o torneio de cada época: Segunda División (1910-1917 e "
                       "1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da "
                       "RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos "
-                      "de 2000 a 2025 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos "
+                      "de 2000 a 2026 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos "
                       "com o campeão e o vice (e a tabela de 1981)."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     L = defaultdict(list)
@@ -326,7 +368,10 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
+        # PAR2-018: os desempates (no fim) na ordem das datas (2002, 2003: o do rebaixamento, em outubro, antes do da promoção)
         ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
+                                               min((j["j"].data or "9" for j in p["jogos"] if j["fase"] == f and j["j"]), default="9")
+                                               if f.startswith("Desempate") else "",
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
@@ -420,8 +465,8 @@ def gravar(eds: list[dict]) -> None:
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
-            rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else                 ("wikipedia" if ex["fonte_id"].startswith("wikipedia") else "rsssf")
+            rodada, data, hora = (x.rodada if x else ex.get("rodada")), (x.data if x else ex.get("data")), None
+            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else ex["fonte_id"].split(":")[0]
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
             k = idx[id(j)]
             go = og["ligado"].get(k)
@@ -455,7 +500,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
-                                  {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
+                                  {"wikipedia": "Wikipédia (es)", "soccerway": "Soccerway"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -468,8 +513,12 @@ def gravar(eds: list[dict]) -> None:
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
-            ch = tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"])
-            if ch in vistas or tb.get("acumulada") or tb.get("parcial") or tb.get("desempate"):
+            # PAR2-021: a tabela repetida é a de linhas iguais por inteiro (2013 e 2017: a da RSSSF tem os mesmos pontos que a
+            # da Wikipédia, mas não as mesmas vitórias e gols, e caía)
+            # (e cada fonte entra com a sua: a da RSSSF igual à da Wikipédia também fica, PAR2-021)
+            ch = (tb["fonte"][:4],) + tuple((r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"], r["pts"]) for r in tb["linhas"])
+            # (2017, jogos parciais: a tabela final tem mais jogos que o pacote, mas é a classificação: entra)
+            if ch in vistas or (tb.get("acumulada") and not e.classif_tabela) or tb.get("parcial") or tb.get("desempate"):
                 continue
             vistas.add(ch)
             for r in tb["linhas"]:
@@ -485,7 +534,8 @@ def gravar(eds: list[dict]) -> None:
         tops = TOPS.get(e.temporada)
         if tops:
             for jog, ctxt, ng in tops:
-                L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng, "RSSSF (coltops.html)"])
+                L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng,
+                                         f"RSSSF ({e.trechos[0][0]}, Topscorers)"])
         elif e.temporada in TOPS_ES:
             nomes, ng = TOPS_ES[e.temporada]
             autores_ed = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
@@ -509,9 +559,13 @@ def gravar(eds: list[dict]) -> None:
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas or e.so_campeao else []) +
                                        (["Wikipédia (es)"] if e.wiki or e.so_campeao else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])),
-                             "; ".join(x for x in (f"jogos parciais: {e.parcial}" if e.parcial else "", e.obs) if x)])
-        n_tab = 0 if e.sem_jogos else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else []) +
+                                       (["Soccerway"] if e.temporada in JOGOS_SOCCERWAY or
+                                        any(k[0] == e.temporada and "Soccerway" in c["motivo"] for k, c in CORRIGE.items()) else [])),
+                             "; ".join(x for x in (f"jogos parciais: {e.parcial}" if e.parcial else "", e.obs,
+                                                     OBS_EDICAO.get(e.temporada, "")) if x)])
+        # (as que a conferência olhou: tabelas iguais por inteiro contam uma vez; sem jogos, nada a conferir)
+        n_tab = 0 if e.sem_jogos else sum(1 for tb in p["tabelas"] if "ok" in tb)
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
                                  f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, '-')})" +
@@ -535,6 +589,13 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # PAR2-015: clube com jogos que também é campeão/vice de lista num ano sem jogos (1923 Deportivo Meilicke = General
+    # Caballero): o nome da lista entra nesses anos (nome da época, D-03)
+    for c in set(so_tabela) & usados:
+        com_nome = {a for anos in nomes_fonte[c].values() for a in anos}
+        for nf, anos in so_tabela[c].items():
+            if nf.startswith("lista:") and (sem := [a for a in anos if a not in com_nome]):
+                nomes_fonte[c][nf] += sem
     for c in sorted(usados):
         cid, prov = CLUBES[c]
         partes = []
@@ -628,17 +689,17 @@ def relatorio(eds: list[dict]) -> None:
     n_ed, n_sem = len(eds), sum(1 for d in eds if d["e"].sem_jogos)
     linhas = ["# 2ª divisão paraguaia — coleta de dados", "",
               "Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacote/`.", "",
-              f"**Escopo (ok do Guilherme, 09/12/2026, opção A):** o 2º nível de cada época, de 1910 a 2025. **Edições:** {n_ed}, "
+              f"**Escopo (ok do Guilherme, 09/12/2026, opção A):** o 2º nível de cada época, de 1910 a 2026 (2026 pela D-30). **Edições:** {n_ed}, "
               "uma por título da lista da RSSSF (`para2champ.html`): Segunda División (1910-1917), División Intermedia "
               "(1918-1950), Segunda División (1951-1963), Primera División de Ascenso (1964-1996, a \"Primera División B\" da "
-              "RSSSF, que virou o 3º nível em 1997) e División Intermedia (1997-2025). Não houve torneio em 1912, 1922, "
+              "RSSSF, que virou o 3º nível em 1997) e División Intermedia (1997-2026). Não houve torneio em 1912, 1922, "
               "1932-1936 e 1947; o de 2020 foi cancelado (pandemia).", "",
               f"**Edições sem jogos ({n_sem}):** de 1910 a 1997 nenhuma fonte tem os jogos: entram com o campeão (lista da "
               "RSSSF) e o vice (lista da Wikipédia), mais a tabela de 1981 (RSSSF). **Jogos parciais:** 1994 (só a final), "
               "1998 (semifinais e final), 1999 (5ª rodada da liguilla final) e 2017 (9 primeiras rodadas).", "",
               "**Fontes:** RSSSF (seção da 2ª divisão das páginas anuais em `data/coleta/par-1/rsssf/`): jogos de 1994, 1999 e "
               "2000-2010, tabelas e a lista de campeões. Wikipédia em espanhol (`data/coleta/par-2/wikipedia/`, páginas "
-              "\"División Intermedia <ano>\" e o artigo \"División Intermedia (Paraguay)\"): jogos de 1998 e 2011-2025, tabelas, "
+              "\"División Intermedia <ano>\" e o artigo \"División Intermedia (Paraguay)\"): jogos de 1998 e 2011-2026, tabelas, "
               "segunda fonte do campeão e fonte do vice. A ESPN não tem a Intermedia; o ogol não tem a 2ª divisão paraguaia.", "",
               "**Fora do pacote:** a 3ª divisão (Primera B, Primera de Ascenso de 1997 em diante, torneios da UFI) e os "
               "playoffs 2º x 3º nível (2008).", "",
@@ -693,6 +754,7 @@ if __name__ == "__main__":
     from ler_rsssf import vices
     VICES.update(vices())
     REBAIXADOS.update(rebaixados_wiki())
+    TOPS.update({e.temporada: t for e in EDICOES if (t := tops_rsssf(e))})
     eds = []
     for e in EDICOES:
         d = montar(e, cps)
