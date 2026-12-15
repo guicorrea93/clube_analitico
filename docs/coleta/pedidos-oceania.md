@@ -490,3 +490,45 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
   grupo").
 - leitor comum: a data com "?" no título da rodada ("Round 8 [Oct 11?]") perde o "?" (na asa-1 tratei no `ler`); pode
   haver o mesmo nas outras ligas.
+
+## Recado de fim de coleta — tga-1 — 15/12/2026
+
+1. **O que foi feito:** Campeonato Tonganês (`tga-1`), o campeonato de clubes da federação de Tonga (Lion Shield, A Grade,
+   Tongatapu Inter Club Championship, Tonga Club Championship, Major League): 43 edições (1969/70 a 2025, os anos com
+   campeão conhecido e mais 1991), 18 com jogos e 3 só com a tabela; 201 jogos, 46 clubes, 944 gols, 3 com autor, nenhum
+   cartão. Fontes: RSSSF (lista de campeões e 35 páginas por temporada, em `tablest/`), Wikipédia em inglês (2ª fonte do
+   campeão: bate em todos os anos) e Oceania Football Center (placar da final de 2022). O ogol só tem o campeão e ficou de
+   fora. Conferência: as 3 tabelas conferíveis (2013, 2021, 2022) fecham com a soma dos jogos, sem divergência; as edições
+   com parte dos jogos não são conferidas.
+2. **Commit:** o deste recado ("Coleta Oceania: Campeonato Tonganês (tga-1)").
+3. **Teste de carga:** `tga-1: 43 edições, 201 jogos, 46 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `tga-1`; país novo `TGA` (Tonga, OFC). Nunca foi à Copa: **falta a bandeira**;
+   - competição "Campeonato Tonganês" (menu "Tonga · 1ª divisão"); pontuação 2-1-0 nas tabelas de 1970/71, 1984 e 1985,
+     3-1-0 desde 2002;
+   - **duas edições sem campeão** (como a D-31): 1971/72 (título dividido entre Kolofo'ou, Veitongo e Ngele'ia), sem jogos,
+     e 1991 (a RSSSF não sabe o campeão), com 10 jogos; nas duas, `campeao` vazio, sem vice e sem classificação;
+   - 22 edições só com o campeão (algumas com o vice ou o 3º); 1984 e 1985 com a tabela sem os gols; 2019 com a tabela só
+     com o saldo;
+   - homônimos: "Marist (Tonga)" (há o Marist das Ilhas Salomão) e "Satellite (Tonga)" (há o Satellite FC da Costa do
+     Marfim); times "B" como clubes (Kolofo'ou B, Houmakelikao B, Navutoka B); região = ilha (Tongatapu), cidade = vila.
+5. **Decisões** (Guilherme, 15/12, depois de pesquisa a fundo): `tga-1` de 1969/70 a 2025 pela lista de campeões da
+   RSSSF; fora os anos sem campeão conhecido, 2010, 2020 e 2024 (não houve) e 2026 (só a "stage one"); 1971/72 e 1991 sem
+   campeão; 1984-1991 é o campeonato de Tongatapu, contado como nacional; 1994 só o campeão; 2021 só a Premier League da
+   2ª etapa; 2022 com o 9-1 da final do Oceania Football Center; 2025 só o campeão; Lotoha'apai United separado do
+   Veitongo. Correções com motivo em `coleta/tga-1/explicacoes.py`. Nada esperando o Guilherme.
+6. **O que não deu para coletar:** jogos de quase todas as edições (22 só com o campeão); parte dos jogos de 1970/71,
+   1990, 1991, 2003, 2006, 2009, 2010/11, 2013/14, 2015 e 2019; só a final em 1999 e 2016-2018; as semifinais de 2022 e os
+   placares do mata-mata de 2021 (só o vencedor na RSSSF); os jogos da fase regular de 2023 (só a ordem); a data da final
+   de 2022; autores dos gols (só a final de 2010/11), artilheiros, cartões, estádio e público; a vila de vários clubes.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2022: o placar da final (9-1) é de uma fonte só (Oceania Football Center, sem data);
+   - 2025: a federação fala em temporada "2024-25" e no título da "Senior Men's Division"; vale a RSSSF (2025, Nukuhetulu);
+   - Lotoha'apai x Veitongo: a RSSSF de 2010/11 diz que o Veitongo da 1ª divisão "talvez seja o próprio Lotoha'apai", e a
+     lista de campeões escreve "Loto Ha'apai FC (Veitongo)"; ficaram dois clubes;
+   - 1970/71: a RSSSF dá as rodadas de 17 e 24/11/1970 como sábados, mas no calendário são terças-feiras;
+   - a varredura acusa "pódio x final" em 2010/11 e 2023 (3º lugar no mesmo dia da final; a ordem está certa), "jogou e
+     não está na classificação" em 1970/71, 1990, 1991, 2006, 2013/14 e 2015 (parte dos jogos, sem tabela) e "na
+     classificação sem jogar" nas edições só com o campeão ou só com a tabela (esperado).
+8. **Próxima competição:** a fase 1 por ranking acabou. Faltam só Tuvalu e Kiribati, que não estão no ranking da FIFA.
+   Espero o Guilherme dizer se coleto as duas ou se passo à fase 2 (as copas nacionais).

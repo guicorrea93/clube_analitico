@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1", "tga-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa", "tga-1": "tga"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -129,6 +129,20 @@ PENDENCIAS: dict[str, list[str]] = {
         "participantes que a RSSSF lista.",
         "2016: o grupo inferior não terminou (3 jogos sem placar; a ordem final da RSSSF, sem os números).",
         "Cidade (vila) desconhecida de alguns clubes; autores dos gols só no mata-mata de 2018; artilheiros, cartões, estádio e "
+        "público não coletados.",
+    ],
+    "tga-1": [
+        "Sem jogos nem tabela em 22 edições (só o campeão; 1975, 1980/81 e 1998 com o vice ou o 3º; 1971/72 sem campeão); "
+        "1984 e 1985 só a tabela, sem os gols; 2002 "
+        "só os 2 primeiros; parte dos jogos em 1970/71, 1990, 1991, 2003, 2006, 2009, 2010/11, 2013/14, 2015 e 2019; só a "
+        "final em 1999 e 2016-2018; jogos completos da liga só em 2013, 2021 e 2022.",
+        "Sem campeão: 1971/72 (título dividido entre Kolofo'ou, Veitongo e Ngele'ia) e 1991 (a RSSSF não sabe o campeão); "
+        "fora 1972-73, 1976-77, 1979, 1992-93, 1995-97 (sem campeão conhecido), 2010, 2020, 2024 (não houve) e 2026.",
+        "2022: o placar da final (9-1) é do Oceania Football Center (a RSSSF só diz que o Veitongo venceu); 2021, 2022 e "
+        "2023 com parte do mata-mata sem placar na RSSSF.",
+        "Lotoha'apai United (\"Loto Ha'apai FC (Veitongo)\" na lista de campeões) separado do Veitongo FC; a RSSSF de "
+        "2010/11 diz que o Veitongo da 1ª divisão talvez seja o próprio Lotoha'apai.",
+        "Cidade (vila) desconhecida de vários clubes; autores dos gols só na final de 2010/11; artilheiros, cartões, estádio e "
         "público não coletados.",
     ],
 }

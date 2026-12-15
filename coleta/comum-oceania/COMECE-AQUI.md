@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 15/12/2026 (Samoa Americana, `asa-1`).
+Última atualização: 15/12/2026 (Tonga, `tga-1`).
 
 ## 1. Escopo e regras
 
@@ -40,7 +40,8 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
 | `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
-| `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)" | não |
+| `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
+| `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -65,8 +66,8 @@ mais, como manda o plano).
 | 7 | 167 | Papua-Nova Guiné | 969,14 | `png-1` | pronto (60aaa017) |
 | 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | pronto (02/12, commit "Campeonato Cookense (cok-1)") |
 | 9 | 189 | Samoa | 876,41 | `sam-1` | pronto (02/12, commit "Campeonato Samoano (sam-1)") |
-| 10 | 191 | Samoa Americana | 871,61 | `asa-1` | pronto (15/12, commit "Campeonato Samoano-Americano (asa-1)") |
-| 11 | 198 | Tonga | 835,64 | `tga-1` | **próximo** (escopo antes) |
+| 10 | 191 | Samoa Americana | 871,61 | `asa-1` | pronto (15/12, 5bcde1eb) |
+| 11 | 198 | Tonga | 835,64 | `tga-1` | pronto (15/12, commit "Campeonato Tonganês (tga-1)") |
 | — | — | Tuvalu, Kiribati | sem ranking (não são da FIFA) | `tuv-1`, `kir-1` | só no fim da fase 1, se houver fonte |
 
 Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem.
@@ -98,7 +99,7 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
 10. **Samoa (`sam-1`): pacote pronto em 02/12** (escopo aprovado; decisões abaixo, em "Samoa: escopo"); teste de carga OK;
    recado no fim de `docs/coleta/pedidos-oceania.md`. **Próxima: Samoa Americana (`asa-1`)**, com pesquisa a fundo e escopo
    antes.
-11. Depois, na ordem do ranking (tabela acima): `tga-1`; Tuvalu e Kiribati só no fim.
+11. Depois, na ordem do ranking (tabela acima): `asa-1` e `tga-1` (feitas em 15/12); Tuvalu e Kiribati só no fim.
 12. **09/12 — correções da revisão de 03/12** (plano em `docs/revisao/plano-coleta-oceania.md`, 14 ids; o Guilherme mandou
    fazer o bloco "Antes da próxima coleta" antes da `asa-1` e seguir o plano de cima para baixo): todos tratados; as 9 ligas
    reimportadas (mesmos jogos, salvo os ids) e testadas; varreduras da revisão rodadas nos bancos de teste (389 -> 361
@@ -126,7 +127,13 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
 15. **Samoa Americana (`asa-1`): pacote pronto em 15/12** (escopo aprovado; decisões abaixo, em "Samoa Americana: escopo");
    teste de carga OK; varreduras da revisão no banco de teste sem alerta novo de erro (só os esperados: edições só com o
    campeão ou só a tabela, 1997 e 2000 com jogos sem tabela, e o 3º lugar no mesmo dia da final); recado no fim de
-   `docs/coleta/pedidos-oceania.md`. **Próxima: Tonga (`tga-1`)**, com pesquisa a fundo e escopo antes.
+   `docs/coleta/pedidos-oceania.md`. No GitHub (5bcde1eb, 15/12).
+16. **Tonga (`tga-1`): pacote pronto em 15/12** (escopo aprovado; decisões abaixo, em "Tonga: escopo"); teste de carga
+   OK; as 3 tabelas conferíveis (2013, 2021, 2022) fecham sem divergência; campeões iguais aos da Wikipédia; varreduras
+   da revisão sem alerta novo de erro (só os esperados: edições só com o campeão ou só a tabela, edições com parte dos
+   jogos, ordem final sem jogos e o 3º lugar no mesmo dia da final; o W.O. de 2021 com a mesma data de outro jogo do
+   Navutoka ficou sem data); recado no fim de `docs/coleta/pedidos-oceania.md`. **Fase 1 por ranking concluída:** faltam
+   só Tuvalu e Kiribati (sem ranking da FIFA), se houver fonte; perguntar ao Guilherme antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -259,6 +266,26 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
   está errado; 2014 e 2018 com placares de preenchimento): só a grafia para os escudos e a conferência; Sofascore (21134)
   conferiu a tabela de 2025.
 
+### Tonga: escopo (aprovado pelo Guilherme em 15/12/2026, depois de pesquisa a fundo)
+
+- `tga-1` = o campeonato de clubes da federação (Lion Shield e A Grade nos anos 1970 e 1980; Tongatapu Inter Club
+  Championship de 1984 a 1991; Tonga Club Championship nos anos 1990; Major League desde 2002), de 1969/70 a 2025, uma
+  edição por título da lista da RSSSF (`tablest/tongachamp.html`; as páginas de Tonga ficam em `tablest/`, não em
+  `tablesa/`).
+- Fora: 1972-73, 1976-77, 1979, 1992-93 e 1995-97 (sem campeão conhecido); 2010, 2020 e 2024 (não houve; 2020 teve só a
+  Challenge Cup); 2026 (o Folaha ganhou a "stage one" em 05/12; não se sabe se há 2ª etapa).
+- 1971/72 (título dividido entre Kolofo'ou, Veitongo e Ngele'ia) e 1991 (a RSSSF não sabe o campeão, mas tem 11 jogos):
+  edições sem campeão, como a D-31 e o 2000 da Samoa Americana.
+- 1984-1991: o campeonato de clubes de Tongatapu, contado como título nacional pela RSSSF e pela Wikipédia.
+- 1994: só o campeão (a página só tem a final da Coca-Cola Trophy, uma copa). 2021: só a Premier League da 2ª etapa (a 1ª
+  juntou 24 clubes de todas as divisões para separar as divisões). 2022: a final com o 9-1 do Oceania Football Center (a
+  RSSSF só diz "bt"). 2025: só o campeão (Nukuhetulu; a federação fala em "2024-25" e "Senior Men's Division").
+- Clubes: Lotoha'apai é um clube só, "Lotoha'apai United" (SC Lotoha'apai, Loto Ha'apai FC; da vila de Veitongo),
+  separado do Veitongo FC; os No.2 são clubes separados ("Kolofo'ou B"); "Marist (Tonga)" e "Satellite (Tonga)" com o país
+  (Marist nas Ilhas Salomão, Satellite FC na Costa do Marfim). Nomes das edições pelo título da página ("1977/78", não
+  "1978").
+- O ogol ("Liga Tonga", id 2873) só tem o campeão, sem jogos nem tabela: fica de fora.
+
 ### Como a NZ foi feita (modelo para as próximas)
 
 | Arquivo (`coleta/nzl-1/`) | O que faz |
@@ -329,6 +356,16 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   - "awarded 0-0 loss to both" e "double forfeit" = `derrota_ambos` pelo `CORRIGE`;
   - grupos do título e inferior que somam a fase regular (2019, 2023): `acumula`, conferidos com os jogos das duas fases;
   - no Git Bash, o heredoc come barras invertidas (`\\b` vira o caractere de controle): código com regex só pelo Edit/Write.
+- **Tonga (15/12):**
+  - as páginas da RSSSF de Tonga ficam em `tablest/` (em `tablesa/` voltam 404);
+  - "bt"/"lt" (venceu/perdeu, sem placar) e "drw" não são lidos pelo leitor comum: o jogo some; para pôr o placar de
+    outra fonte, troque o texto pelo `CONSERTA_TEXTO` (final de 2022) e explique no `CORRIGE`;
+  - "w/o" com espaço no começo da linha (1990) não passa pela troca de `ler.linhas` e vira "awd" sem vencedor: `CORRIGE`
+    com `especial: wo_m`;
+  - tabela só com o saldo ("+83", "- 3"; 2019): `ler._SALDO`; nome com número ("Sparkles 85", 1985): `ler._SEM_GOLS` com
+    o nome guloso;
+  - "Results Saturday 17-11-1970" (data do jornal, 1970/71) vira "[Nov 17]" em `ler.linhas`;
+  - "~65pen" (minuto aproximado) põe o "~" no nome do autor: `CORRIGE` com `gols_texto`.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

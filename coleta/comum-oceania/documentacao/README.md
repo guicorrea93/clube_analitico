@@ -6,16 +6,17 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 99 | 46 / 9 | não | 1f28933d | 1 | [nzl-1](nzl-1.md) |
+| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 99 | 46 / 9 | sim | 1f28933d | 1 | [nzl-1](nzl-1.md) |
 | Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | não | 1f28933d | 1 | [tah-1](tah-1.md) |
-| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | não | 1f28933d | 0 | [ncl-1](ncl-1.md) |
+| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | sim | 1f28933d | 0 | [ncl-1](ncl-1.md) |
 | Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | 1f28933d | 0 | [fij-1](fij-1.md) |
-| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | não | 1f28933d | 1 | [png-1](png-1.md) |
-| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | não | 1f28933d | 0 | [sol-1](sol-1.md) |
+| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | sim | 1f28933d | 1 | [png-1](png-1.md) |
+| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | sim | 1f28933d | 0 | [sol-1](sol-1.md) |
 | Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | cb624823 | 0 | [van-1](van-1.md) |
 | Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | 1f28933d | 0 | [cok-1](cok-1.md) |
-| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | não | 1f28933d | 0 | [sam-1](sam-1.md) |
-| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | não | — | 0 | [asa-1](asa-1.md) |
+| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 1f28933d | 0 | [sam-1](sam-1.md) |
+| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | não | 5bcde1eb | 0 | [asa-1](asa-1.md) |
+| Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | não | — | 0 | [tga-1](tga-1.md) |
 
 ## Pendências de todas as competições
 
@@ -71,6 +72,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **asa-1:** 2000: título dividido entre PanSa e Wild Wild West: sem campeão (como a D-31); o Wild Wild West não está entre os 8 participantes que a RSSSF lista.
 - **asa-1:** 2016: o grupo inferior não terminou (3 jogos sem placar; a ordem final da RSSSF, sem os números).
 - **asa-1:** Cidade (vila) desconhecida de alguns clubes; autores dos gols só no mata-mata de 2018; artilheiros, cartões, estádio e público não coletados.
+- **tga-1:** Sem jogos nem tabela em 22 edições (só o campeão; 1975, 1980/81 e 1998 com o vice ou o 3º; 1971/72 sem campeão); 1984 e 1985 só a tabela, sem os gols; 2002 só os 2 primeiros; parte dos jogos em 1970/71, 1990, 1991, 2003, 2006, 2009, 2010/11, 2013/14, 2015 e 2019; só a final em 1999 e 2016-2018; jogos completos da liga só em 2013, 2021 e 2022.
+- **tga-1:** Sem campeão: 1971/72 (título dividido entre Kolofo'ou, Veitongo e Ngele'ia) e 1991 (a RSSSF não sabe o campeão); fora 1972-73, 1976-77, 1979, 1992-93, 1995-97 (sem campeão conhecido), 2010, 2020, 2024 (não houve) e 2026.
+- **tga-1:** 2022: o placar da final (9-1) é do Oceania Football Center (a RSSSF só diz que o Veitongo venceu); 2021, 2022 e 2023 com parte do mata-mata sem placar na RSSSF.
+- **tga-1:** Lotoha'apai United ("Loto Ha'apai FC (Veitongo)" na lista de campeões) separado do Veitongo FC; a RSSSF de 2010/11 diz que o Veitongo da 1ª divisão talvez seja o próprio Lotoha'apai.
+- **tga-1:** Cidade (vila) desconhecida de vários clubes; autores dos gols só na final de 2010/11; artilheiros, cartões, estádio e público não coletados.
 
 ## Próximas competições
 
