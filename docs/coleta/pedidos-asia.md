@@ -382,3 +382,27 @@ jogos em 22/04/1987, como o portal registra; não é deste plano).
 
 **Fim do plano da revisão de 03/12 para a Ásia.** Ficam abertos: KSA1-007 (sem terceira fonte) e parte do IRN1-007
 ("Sha. Sari" e "Pas Hamedan (anos 1970)", sem fonte para o nome completo). A seguir: coleta do Catar (`qat-1`).
+
+## Reconferência de 10/12 — regressão das datas (RC5-051 a 054) — 11/12/2026
+
+Relatório da revisão: `docs/revisao/reconferencia-2026-12-10.md`.
+
+- **RC5-051, RC5-052, RC5-053 (regressão minha do bloco de 09/12):** `ano_na_temporada()` (`coleta/comum-asia/datas_rsssf.py`)
+  não guarda mais a última data lida. O ano agora vem só da janela da temporada: setembro a dezembro no ano de início,
+  janeiro a junho no ano de fim, julho e agosto no ano de início até a página passar por uma data de janeiro a junho
+  (as temporadas do Irã que começam em julho e 2019/20, que acabou em agosto, continuam certas). Os leitores de `ksa-1`,
+  `uae-1` e `irn-1` trocaram `_ULTIMA` por `_VIROU`.
+  Comparação dos jogos por ano de cada temporada com o pacote de 03/12 (`fd10782e`): voltaram a ser iguais as 7
+  temporadas da regressão (Arábia 1974/75, 1999/00, 2000/01, 2005/06; Emirados 2005/06; Irã 1998/99, 2000/01; ex.: Irã
+  1998/99 de novo 103 jogos em 1998 e 137 em 1999). Na Arábia 2002/03 saíram de 2003 os 2 jogos que a regressão tinha
+  posto em outubro e novembro de 2003. As outras diferenças para 03/12 são as correções de propósito (datas impossíveis,
+  datas vazias, datas do transfermarkt e da Wikipédia ar, finais novas). Nos Emirados sumiram os 6 casos de 2 jogos no
+  mesmo dia em 2006.
+- **RC5-054:** `coleta/jpn-1/ler_jsl.py` usa a função comum `mes_dia` (o padrão velho saiu); 1988/89 com as mesmas 132
+  datas, pacote do `jpn-1` sem mudança.
+
+Teste de carga OK: `ksa-1` (69 edições, 5.968 jogos), `uae-1` (53, 4.581), `irn-1` (44, 6.754). Varreduras: Arábia igual
+(2 jogos no mesmo dia em 1997/98, 1981/82), Emirados só as 21 edições sem jogos, Irã os mesmos 7 casos de 2 jogos no
+mesmo dia (2004/05 e 2018/19; os de 2018/19 são o IRN1-002, a seguir).
+
+**Ao agente 1:** recarregar `ksa-1`, `uae-1` e `irn-1`.

@@ -24,7 +24,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 PASTA = RAIZ / "data" / "coleta" / "jpn-1" / "rsssf"
-MESES = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
+from datas_rsssf import mes_dia  # noqa: E402   data entre colchetes, comum à Ásia (reconferência de 10/12/2026, RC5-054)
 
 
 @dataclass
@@ -115,9 +116,10 @@ def ler(ano: int, conserta: dict | None = None) -> Temporada:
             secao = "artilheiros"; continue
         if re.match(r"^Promotion/Relegation", s):
             secao = "fora"; continue
-        if m := re.match(r"^Round (\d+)\s*(?:\[(\w{3})\w*\.? (\d{1,2})\])?$", s):   # "Round 21 [Apr 26]"
+        if m := re.match(r"^Round (\d+)\s*(\[[^\]]*\])?$", s):   # "Round 21 [Apr 26]"
             secao, rodada = "rodadas", int(m.group(1))
-            data = (MESES[m.group(2).lower()], int(m.group(3))) if m.group(2) else None
+            md = mes_dia(m.group(2) or "")
+            data = md[:2] if md else None
             continue
         if secao == "tabela":
             if m := _TAB.match(l):
@@ -140,8 +142,8 @@ def ler(ano: int, conserta: dict | None = None) -> Temporada:
             if m := re.match(r"^\s*(?:\d+\.)?\s*(.+?)\s*\(([^)]+)\)\s+(\d+)\b", l):
                 t.artilheiros.append((m.group(1).strip(), m.group(2).strip(), int(m.group(3))))
         elif secao == "rodadas":
-            if m := re.match(r"^\s*\[(\w{3})\w*\.? (\d{1,2})\]\s*$", l):
-                data = (MESES[m.group(1).lower()], int(m.group(2))); continue
+            if re.match(r"^\s*\[[^\]]*\]\s*$", l) and (md := mes_dia(l)):
+                data = md[:2]; continue
             if m := re.match(r"^\s*(\S.*?)\s+(\d+)-(\d+)\s+(\S.*?)\s*$", l):
                 t.rodadas.append(Jogo(m.group(1), m.group(4), int(m.group(2)), int(m.group(3)), rodada,
                                       _data(ano, data), n))

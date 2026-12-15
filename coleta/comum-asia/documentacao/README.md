@@ -6,11 +6,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Japonês | 61 (1965–2026) | 0 | 12390 | 28086 | 31790 | 41 | 58 / 3 | não | 69852980 | 2 | [jpn-1](jpn-1.md) |
-| Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18559 | 25492 | 26 | 38 / 6 | não | e04507f1 | 2 | [kor-1](kor-1.md) |
-| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 5a88e4fb | 7 | [ksa-1](ksa-1.md) |
-| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | acad6911 | 6 | [uae-1](uae-1.md) |
-| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | b495999e | 8 | [irn-1](irn-1.md) |
+| Campeonato Japonês | 61 (1965–2026) | 0 | 12390 | 28086 | 31790 | 41 | 58 / 3 | não | 69852980 | 1 | [jpn-1](jpn-1.md) |
+| Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18559 | 25492 | 26 | 38 / 6 | não | fd24e348 | 0 | [kor-1](kor-1.md) |
+| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 5a88e4fb | 2 | [ksa-1](ksa-1.md) |
+| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | acad6911 | 1 | [uae-1](uae-1.md) |
+| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | b495999e | 3 | [irn-1](irn-1.md) |
 
 ## Pendências de todas as competições
 

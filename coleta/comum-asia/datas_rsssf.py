@@ -31,18 +31,17 @@ def mes_dia(texto: str) -> tuple[int, int, int | None] | None:
     return None
 
 
-def ano_na_temporada(mes: int, dia: int, fim: int, ultima: datetime.date | None) -> int:
-    """Ano de uma data sem ano numa página de temporada que termina em `fim`, pela ordem da página: a 1ª data fica no ano
-    de início (julho em diante) ou no ano de fim; as seguintes ficam no ano de início enquanto não voltarem mais de 75
-    dias em relação à última data lida, e passam ao ano de fim quando voltariam. A janela fixa "agosto a julho" errava as
-    temporadas que começam em julho (Irã 2012/13 a 2018/19) e as que acabam em agosto (Irã 2019/20, covid)."""
-    if ultima is None:
-        return fim - 1 if mes >= 7 else fim
-    for ano in (fim - 1, fim):
-        try:
-            d = datetime.date(ano, mes, dia)
-        except ValueError:
-            continue
-        if d >= ultima - datetime.timedelta(days=75):
-            return ano
-    return fim
+def ano_na_temporada(mes: int, dia: int, fim: int, virou: bool) -> int:
+    """Ano de uma data sem ano numa página de temporada que termina em `fim`, sempre entre 01/07 do ano de início e 31/08
+    do ano de fim: setembro a dezembro no ano de início; janeiro a junho no ano de fim; julho e agosto no ano de início até
+    a página passar por uma data de janeiro a junho (`virou`), e no ano de fim depois (Irã: temporadas que começam em
+    julho, e 2019/20, que acabou em agosto, pela covid).
+
+    Revisão de 03/12/2026 e reconferência de 10/12 (RC5-051 a 053): a versão anterior guardava a última data lida e a
+    levava adiante com max(); um jogo remarcado no meio da página empurrava as rodadas seguintes um ano para a frente
+    (cerca de 350 jogos na Arábia, nos Emirados e no Irã). Agora o ano não depende da ordem dos jogos, só da virada."""
+    if mes >= 9:
+        return fim - 1
+    if mes <= 6:
+        return fim
+    return fim if virou else fim - 1

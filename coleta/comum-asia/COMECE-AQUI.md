@@ -219,7 +219,7 @@ Copiado de `coleta/comum-sulamerica/` em 23/11/2026.
 | `ogol.py`, `wikipedia.py` | calendário do ogol; wikitexto pela API |
 | `documentar.py` | gera `documentacao/` (listas `LIGAS`, `PAIS`, `PENDENCIAS` no começo) |
 | `testar_carga.py` | teste de carga numa cópia do banco |
-| `datas_rsssf.py` | data entre colchetes da RSSSF (`mes_dia`: só o nome do mês inteiro ou abreviado, validado; "[Junior 6" é autor) e o ano pela ordem da página (`ano_na_temporada`); usada pelos `ler_rsssf.py` de `ksa-1`, `uae-1`, `irn-1` e `kor-1` (revisão de 03/12, KSA1-001) |
+| `datas_rsssf.py` | data entre colchetes da RSSSF (`mes_dia`: só o nome do mês inteiro ou abreviado, validado; "[Junior 6" é autor) e o ano pela janela da temporada (`ano_na_temporada`: setembro a dezembro no ano de início, janeiro a junho no de fim, julho e agosto conforme a página já tenha virado o ano); usada pelos `ler_rsssf.py` de `ksa-1`, `uae-1`, `irn-1` e `kor-1` e pelo `ler_jsl.py` do `jpn-1` (revisão de 03/12, KSA1-001; reconferência de 10/12, RC5-051 a 054) |
 | `transfermarkt.py` | datas do transfermarkt (gesamtspielplan): `python coleta/comum-asia/transfermarkt.py <slug>` extrai `data/cache/tm-<slug>/*.html` para `data/coleta/<slug>/transfermarkt/<ano>.json`; `datas(slug, fim, jogos)` liga os nomes por votos e dá a data de cada par (IRN1-002, UAE1-006) |
 
 **Teste de carga** antes de todo commit:
@@ -269,6 +269,12 @@ Sul é `coleta/ven-1/`. Copie para `coleta/<slug>/` e troque o `sys.path` para `
 - **Data lida dos autores e ano errado** (revisão de 03/12): "[Junior 6, ...]" virava 6 de junho e a janela fixa
   agosto-julho errava as temporadas que começam em julho. Use `datas_rsssf.py`; zere a data ao abrir rodada ou mata-mata
   sem data (KSA1-002); linha de tabela sem posição (empate) herda a posição; tabelas "J V E D Pts" e "NN points" existem.
+- **Ano da data sem ano: nunca pela "última data lida"** (reconferência de 10/12, RC5-051 a 053): guardar a maior data
+  e comparar a próxima com ela parece certo, mas um jogo remarcado no meio da página (data de maio numa rodada de
+  dezembro) empurra todas as rodadas seguintes um ano para a frente; foram ~350 jogos errados no ar. Use
+  `ano_na_temporada(mes, dia, fim, virou)`: o ano depende só do mês e de a página já ter passado por janeiro a junho.
+  Depois de mexer em datas, compare os jogos por ano de cada temporada com o pacote anterior (`git show
+  <commit>:data/coleta/<slug>/pacote/partidas.csv`).
 - **ogol grava o dia seguinte nos jogos da noite** (e às vezes o ano errado, Irã 2006/07): a data do jogo vem do
   transfermarkt quando houver (`transfermarkt.py`).
 - **Jogo dado fora de campo sem "awd" na RSSSF** (UAE1-004): a RSSSF às vezes conta o placar de campo, na lista e na

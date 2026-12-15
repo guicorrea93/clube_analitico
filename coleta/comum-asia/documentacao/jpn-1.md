@@ -374,8 +374,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição). A chave é o nome em 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jpn-1.md`):
 
-- JPN1-001 (media) B classificação (JSL) — 1980; 1981: Wikipédia ja, 年間順位 (cita o livro oficial 日本サッカーリーグ全史): 1980 フジタ 33-19, 古河 26-21; 1981 日立 GP 22, マツダ GC 27; o próprio 全史 (p. 259) dá a média de 2,92 gols em 1980 (263/90) e 2,38 em 1981 (214/90), que só fecham com a tabel
-- JPN1-003 (baixa) A edições (2026) — 2026 (J1 百年構想リーグ): A Wikipédia ja (J1リーグ, tabela de resultados) põe o 'J1特別' (J1百年構想リーグ, 2026) na lista de campeões da J1: Vissel Kobe campeão, Kashima vice, Cerezo 3º. O torneio terminou. | SUGESTÃO: decisão do Guilherme (D-ASI-02): entra
+- RC5-054 (baixa) C datas (leitor da JSL) — 1965 a 1991/92: coleta/jpn-1/ler_jsl.py ainda usa o regex velho '[(\w{3})\w*\.? (\d{1,2})]' (linhas 118 e 143): '[Marcelo 74]' viraria 'Mar 74' e um nome que não é mês daria KeyError; não passou pela função comum datas_rsssf.mes_dia com
 
 ## 10. Arquivos e comandos
 

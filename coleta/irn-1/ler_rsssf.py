@@ -73,7 +73,7 @@ def texto(fim: int) -> str:
     return ""
 
 
-_ULTIMA: list = [None]   # a última data lida na página (zerada em pagina())
+_VIROU: list = [False]   # a página já passou por uma data de janeiro a junho (zerado em pagina(); datas_rsssf.py)
 
 
 def _data(s: str, fim: int) -> str | None:
@@ -82,9 +82,10 @@ def _data(s: str, fim: int) -> str | None:
     if not md:
         return None
     mes, dia, ano_escrito = md
-    ano = ano_escrito or ano_na_temporada(mes, dia, fim, _ULTIMA[0])   # pela ordem da página (datas_rsssf.py)
+    ano = ano_escrito or ano_na_temporada(mes, dia, fim, _VIROU[0])   # janela da temporada (datas_rsssf.py)
     d = datetime.date(ano, mes, dia)
-    _ULTIMA[0] = max(_ULTIMA[0] or d, d)
+    if mes <= 6 and ano == fim:
+        _VIROU[0] = True
     return d.isoformat()
 
 
@@ -127,7 +128,7 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
 
 
 def pagina(fim: int) -> dict:
-    _ULTIMA[0] = None
+    _VIROU[0] = False
     linhas = texto(fim).split("\n")
     tabelas, jogos = [], []
     secao, data, fora, viu_liga = "", None, False, False

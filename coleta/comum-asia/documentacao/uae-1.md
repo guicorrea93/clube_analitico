@@ -306,12 +306,7 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uae-1.md`):
 
-- UAE1-001 (alta) B classificação — 1985/86: RSSSF uae86.html (formato J V E D Pts, sem gols): 1 Al Nasr 18 12-3-3 27; 2 Al Wasl 18 12-1-5 25; 3 Sharjah 18 8-7-3 23; 4 Al Ahly Dubai 18 9-4-5 22; 5 Al Wahda 18 8-4-6 20; 6 Al Shabab 18 6-6-6 18; 7 Al Shaab 18 4-5-9 1
-- UAE1-002 (alta) B classificação — 1982/83: RSSSF uae83.html ('Top Final Table'): '1.Al-Wasl 25 points', '2.Sharjah'. A linha do Al-Wasl ('25 points') não casa com nenhum padrão e cai. Lado do pacote do PN4-002. | SUGESTÃO: 1 Al-Wasl (25 pontos), 2 Sharjah, como t
-- UAE1-003 (alta) B classificação — 1989/90: RSSSF uae90.html: 14 clubes; a 2ª linha, sem número de posição por empate em 1º ('   Al Shabab 26 17 6 3 48-25 40 Championship Playoff'), é ignorada pelo leitor (o padrão exige 'N.'). Campeão pelo desempate Al Shabab 2-1
-- UAE1-004 (media) C jogo decidido fora de campo — 2022/23: A comissão disciplinar da UAE Pro League deu 3-0 ao Al-Wasl (o Al-Nasr violou a regra de substituições; Emirates 24|7, 22/02/2023); a tabela da Wikipédia en conta 53-32 e 27-43. O transfermarkt registra '0:3 (uncontested
-- UAE1-005 (media) C placar (ogol) — 2010/11: Transfermarkt: Ittihad Kalba 1-2 Al-Nasr; com ele a tabela da RSSSF fecha (Al-Nasr 34-30, Kalba 39-56). | SUGESTÃO: OGOL_CORRIGE 1-2 e tirar a divergência de 2010/11; fonte: https://www.transfermarkt.com/uae-pro-league/g
-- UAE1-006 (baixa) C datas (ogol) — 2023/24: Jogos noturnos (20h no Golfo): o ogol grava o dia seguinte (armadilha já conhecida na revisão). | SUGESTÃO: data do transfermarkt nesses 28 jogos (lista em SCRATCH/ASI/tm_uae-1.txt); fonte: https://www.transfermarkt.com/
+- RC5-052 (alta) C datas (ano da data; regressão do bloco Antes da próxima coleta) — 2005/06: Mesma causa do AS-N01: em uae06 o '[Jan 1]' (jogo remarcado) antes de 'Round 4 [Oct 6]' leva a última data a 2006-01-01 e o Oct 6 vira 2006. | SUGESTÃO: a mesma correção do ano_na_temporada (janela da temporada; última d
 
 ## 10. Arquivos e comandos
 

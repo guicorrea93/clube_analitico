@@ -337,14 +337,9 @@ sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
 
-- IRN1-001 (media) C datas (leitor da RSSSF) — 2004/05; 2005/06; 2008/09: Mesmo defeito do KSA1-001 no leitor do Irã: '[Janmaleki 32, ...]' -> 'Jan 32', '[Robert Markosi 52]' -> 'Mar 52', '[Latif Janami 31, ...]' -> 'Jan 31' (7 linhas em iran02, iran05, iran06 e iran08). Transfermarkt: a R13 d
 - IRN1-002 (media) C datas (ogol) — 2006/07; 2007/08; 2008/09; 2012/13; 2013/14; 2017/18; 2018/19: Onde a RSSSF tem data, ela concorda com o transfermarkt: 2007/08 R1 Esteghlal 3-2 Esteghlal Ahvaz em 17/08/2007 (banco 16/08); 2008/09 R1 em 05/08/2008 (banco 04/08); 2018/19 R9 em 18-20/10/2018 (banco: rodada 8). | SUGE
-- IRN1-003 (media) C jogos decididos fora de campo — 2025/26: Transfermarkt (ficha do jogo): 'Esteghlal FC - Malavan 3:0 (uncontested)' e 'Chadormalu SC - Gol Gohar 0:3 (uncontested)'. O 3-0 fecha a tabela da RSSSF na parada (a coleta já suspeitava); o 0-3 do Chadormalou não está n
-- IRN1-004 (baixa) C jogo abandonado — 2006/07: RSSSF iran07.html: 'Fajr-Sepasi abd Paas [abandoned at 0-2 in second half]' e '0-3 Paas [apparently awarded]'; o transfermarkt dá 0-2 (placar da parada). | SUGESTÃO: resultado_especial 'awd', placar 0-3, 'abandonado com 
-- IRN1-005 (media) C jogos (mando e placar do ogol) — 2010/11; 2018/19: 2018/19: RSSSF e transfermarkt: Sanat Naft 2-1 Tractor em 20/10/2018. 2010/11: transfermarkt Shahrdari Tabriz 2-4 Paykan (fecha 2 dos 4 clubes com 1 gol de diferença da tabela da RSSSF: Shahrdari Tabriz e Paykan) e o man
-- IRN1-006 (media) B classificação (fase regional) — 1970/71; 1971/72: Diagnóstico do aviso: ERRO DO PACOTE (classificação parcial), não limite da fonte nem caso do painel: a fase regional é parte do campeonato (não é desempate nem repescagem, plano 2.2) e as tabelas estão em tabelas_public
 - IRN1-007 (baixa) E nome de clube — 1989/90; 1999/00; 1971/72: 'Sha. Sari' é abreviação (Shahin? Shahrdari? de Sari); o clube de Noshahr escreve-se 'Irsotter' (ایرسوتر); '(anos 1970)' é descrição, não nome. | SUGESTÃO: identificar 'Sha. Sari' pela tabela da Qods League 1989/90 na Wi
-- IRN1-008 (baixa) E identidade (Paykan) — 2008/09 a 2025/26: Wikipédia en (Paykan F.C.): mudou para Qazvin em 2008, voltou a Tehran (Takhti) e foi para Qods em 2013; mesmo dono (Iran Khodro), mesmo nome, história contada como um clube. O plano 2.2 diz que mudança de cidade gera ou
+- RC5-053 (alta) C datas (ano da data; regressão do bloco Antes da próxima coleta) — 1998/99; 2000/01: Mesma causa do AS-N01: em iran99 'Foolad 0-3 Esteghlal [Dec 27]' (remarcado, na rodada 1) e em iran01 uma data de dezembro antes de '[Sep 21]' empurram a última data. | SUGESTÃO: a mesma correção do ano_na_temporada e re
 
 ## 10. Arquivos e comandos
 

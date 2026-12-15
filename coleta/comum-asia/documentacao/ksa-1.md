@@ -362,13 +362,8 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
 
-- KSA1-001 (media) C datas (leitor da RSSSF) — 1980/81; 1982/83; 1983/84; 1986/87; 2000/01; 2001/02; 2002/03; 2003/04; 2004/05: O _data() do leitor lê linha de autores como data quando o 1º ou 2º nome começa por sigla de mês: '[Junior 6, Fahad Al-Mehallel 15, 92pen]' -> 6 de junho; '[Faysal Marzooq 80]' -> 'Mar 80'; '[Marcelo 74; ...]' -> 'Mar 74
-- KSA1-002 (media) C datas (rodada sem data) — 1996/97; 1997/98: Na RSSSF (sau98.html) as rodadas 19, 21 e 22 não têm data no título (alguns jogos têm a data no fim da linha); em sau97.html o 'Third Place Match' não tem data. A Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 04/06/19
-- KSA1-003 (media) C placares (ogol) — 2009/10; 2011/12; 2018/19: 2009/10: RSSSF e transfermarkt dão 0-2, 2-1 e 2-1 (com eles a tabela da RSSSF fecha: Al-Hilal 18-2-2, 56-18). 2011/12: transfermarkt 2-1 (fecha a tabela da RSSSF: Al-Taawoun 28 GP, Al-Ansar 60 GC). 2018/19: tabela de res
-- KSA1-004 (media) C placar — 2002/03: A própria linha de autores da RSSSF tem 2 gols do Al-Raed (Saoud Al-Saeedan 62pen, Modi N'Gay 83); ogol e transfermarkt dão 6-2. | SUGESTÃO: placar 6-2 e os 8 autores; conferir a tabela da RSSSF (Al-Raed +1 GP, Al-Nassr 
-- KSA1-005 (media) C datas (ogol/RSSSF) — 2000/01; 2001/02; 2004/05; 2012/13: Transfermarkt: os 3 jogos de 2012/13 foram adiados para 17/11/2012 (Ettifaq x Nassr, Fateh x Ittihad) e 26/11/2012 (Ahli x Ettifaq); 2000/01: Ettifaq 0-2 Nassr em 18/02/2001. Os outros casos não estão no transfermarkt (c
-- KSA1-006 (media) C jogos (finais que faltam) — 1994/95; 1995/96: Wikipédia ar (páginas da temporada, seção المربع الذهبي): 1994/95 semis 01/06/1995 Al-Hilal 1-0 Al-Riyadh (prorrogação, gol aos 113') e 02/06 Al-Ettifaq 1-2 Al-Nassr; 3º lugar 07/06 Al-Ettifaq 0-4 Al-Riyadh; final 09/06/
 - KSA1-007 (baixa) C placares (playoff) — 1996/97: Wikipédia ar (الدوري السعودي الممتاز 1996–97): Al-Hilal 3-1 Al-Nassr (30/05); 3º lugar Al-Nassr 1-0 Al-Shabab (04/06); final Al-Hilal 0-2 Al-Ittihad (06/06, campo neutro). Sem terceira fonte; o campeão não muda. | SUGEST
+- RC5-051 (alta) C datas (ano da data; regressão do bloco Antes da próxima coleta) — 1974/75; 1999/00; 2000/01; 2002/03; 2005/06: Causa: ano_na_temporada() usa a última data lida (_ULTIMA = max(...)); um jogo remarcado no meio da página ('[Mar 23]' na rodada 2 de 1999/00, '[Feb 3]' na rodada 1 de 2000/01, '[Mar 13]' em 2005/06, '[Mar 7]' antes de '
 
 ## 10. Arquivos e comandos
 
