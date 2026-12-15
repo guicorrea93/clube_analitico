@@ -305,7 +305,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0146,Austria Viena,Thomas Pichlmann,36,,normal,ESPN
 2006-07-0147,Mattersburg,Michael Morz,37,,penalti,ESPN
 2006-07-0147,Grazer AK,Rolf Landerl,38,,normal,ESPN
-2006-07-0147,Mattersburg,Patrick Burger,58,,normal,ESPN
+2006-07-0147,Mattersburg,Patrick Bürger,58,,normal,ESPN
 2006-07-0147,Mattersburg,Cem Atan,67,,normal,ESPN
 2006-07-0147,Mattersburg,Thomas Wagner,77,,normal,ESPN
 2006-07-0147,Mattersburg,Thomas Wagner,80,,normal,ESPN
@@ -894,7 +894,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0059,Rheindorf Altach,Mario Konrad,6,,normal,ESPN
 2008-09-0059,LASK,Christian Mayrleb,37,,normal,ESPN
 2008-09-0059,Rheindorf Altach,Matthias Koch,44,,normal,ESPN
-2008-09-0059,Rheindorf Altach,Ailton,51,,normal,ESPN
+2008-09-0059,Rheindorf Altach,Aílton,51,,normal,ESPN
 2008-09-0060,Red Bull Salzburg,Alexander Zickler,58,,normal,ESPN
 2008-09-0061,Austria Viena,Milenko Acimovic,12,,normal,ESPN
 2008-09-0061,Austria Viena,Mario Bazina,24,,normal,ESPN
@@ -914,7 +914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0063,Sturm Graz,Andreas Holzl,71,,normal,ESPN
 2008-09-0063,Mattersburg,Carsten Jancker,78,,normal,ESPN
 2008-09-0063,Mattersburg,Ilco Naumoski,86,,penalti,ESPN
-2008-09-0064,Rheindorf Altach,Ailton,29,,penalti,ESPN
+2008-09-0064,Rheindorf Altach,Aílton,29,,penalti,ESPN
 2008-09-0064,Rheindorf Altach,Kai Schoppitsch,39,,normal,ESPN
 2008-09-0064,Red Bull Salzburg,Marc Janko,58,,normal,ESPN
 2008-09-0064,Red Bull Salzburg,Marc Janko,66,,normal,ESPN
@@ -950,7 +950,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0072,Red Bull Salzburg,Alexander Zickler,23,,normal,ESPN
 2008-09-0072,Red Bull Salzburg,Robin Nelis,26,,normal,ESPN
 2008-09-0073,Mattersburg,Ilco Naumoski,39,,normal,ESPN
-2008-09-0073,Rheindorf Altach,Ailton,47,,normal,ESPN
+2008-09-0073,Rheindorf Altach,Aílton,47,,normal,ESPN
 2008-09-0073,Mattersburg,Ilco Naumoski,53,,normal,ESPN
 2008-09-0073,Rheindorf Altach,Mario Konrad,80,,normal,ESPN
 2008-09-0074,Sturm Graz,Marko Stankovic,21,,normal,ESPN
@@ -972,7 +972,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0078,Rapid Viena,Nikica Jelavic,8,,normal,ESPN
 2008-09-0078,Rapid Viena,Nikica Jelavic,15,,normal,ESPN
 2008-09-0078,Rapid Viena,Stefan Maierhofer,54,,normal,ESPN
-2008-09-0078,Rheindorf Altach,Ailton,59,,penalti,ESPN
+2008-09-0078,Rheindorf Altach,Aílton,59,,penalti,ESPN
 2008-09-0078,Rapid Viena,Nikica Jelavic,66,,normal,ESPN
 2008-09-0078,Rapid Viena,Stefan Maierhofer,82,,normal,ESPN
 2008-09-0079,Sturm Graz,Samir Muratovic,29,,normal,ESPN
@@ -998,9 +998,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0087,Rapid Viena,Stefan Maierhofer,58,,normal,ESPN
 2008-09-0087,Rapid Viena,Stefan Maierhofer,75,,normal,ESPN
 2008-09-0087,Rapid Viena,Erwin Hoffer,90,,normal,ESPN
-2008-09-0088,Rheindorf Altach,Ailton,9,,penalti,ESPN
+2008-09-0088,Rheindorf Altach,Aílton,9,,penalti,ESPN
 2008-09-0088,Rheindorf Altach,Dursen Karatay,18,,normal,ESPN
-2008-09-0088,Rheindorf Altach,Ailton,23,,normal,ESPN
+2008-09-0088,Rheindorf Altach,Aílton,23,,normal,ESPN
 2008-09-0089,Sturm Graz,Mario Kienzl,47,,normal,ESPN
 2008-09-0089,Sturm Graz,Andreas Holzl,76,,normal,ESPN
 2008-09-0089,Sturm Graz,Mario Haas,90,,penalti,ESPN
@@ -1023,7 +1023,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0093,Kapfenberger SV,Preston Zimmermann,74,,normal,ESPN
 2008-09-0093,Red Bull Salzburg,Marc Janko,78,,penalti,ESPN
 2008-09-0094,Rheindorf Altach,Dursen Karatay,7,,normal,ESPN
-2008-09-0094,Rheindorf Altach,Ailton,17,,normal,ESPN
+2008-09-0094,Rheindorf Altach,Aílton,17,,normal,ESPN
 2008-09-0094,Rheindorf Altach,Dursen Karatay,31,,normal,ESPN
 2008-09-0094,Rheindorf Altach,Mario Konrad,58,,normal,ESPN
 2008-09-0094,Mattersburg,Carsten Jancker,82,,normal,ESPN
@@ -1832,7 +1832,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0005,Wacker Innsbruck (2002),Thomas Loffler,90,,normal,ESPN
 2010-11-0006,SV Ried,Ignacio Nacho,37,,normal,ESPN
 2010-11-0006,SV Ried,Jan Marc Riegler,56,,normal,ESPN
-2010-11-0006,Mattersburg,Patrick Burger,59,,normal,ESPN
+2010-11-0006,Mattersburg,Patrick Bürger,59,,normal,ESPN
 2010-11-0006,SV Ried,Anel Hadzic,83,,normal,ESPN
 2010-11-0006,SV Ried,Stefan Lexa,90,,normal,ESPN
 2010-11-0007,Sturm Graz,Roman Kienast,53,,normal,ESPN
@@ -1847,7 +1847,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0009,SC Wiener Neustadt,Hannes Aigner,11,,normal,ESPN
 2010-11-0009,SC Wiener Neustadt,Guido Burgstaller,25,,normal,ESPN
 2010-11-0009,Rapid Viena,Nikica Jelavic,73,,normal,ESPN
-2010-11-0010,Mattersburg,Patrick Burger,24,,normal,ESPN
+2010-11-0010,Mattersburg,Patrick Bürger,24,,normal,ESPN
 2010-11-0010,Kapfenberger SV,Deni Alar,43,,normal,ESPN
 2010-11-0010,Kapfenberger SV,David Sencar,47,,normal,ESPN
 2010-11-0010,Kapfenberger SV,Markus Felfernig,77,,normal,ESPN
@@ -1916,7 +1916,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0039,LASK,Klodian Duro,16,,penalti,ESPN
 2010-11-0039,Mattersburg,Thomas,42,,normal,ESPN
 2010-11-0039,LASK,Alexander Zickler,55,,normal,ESPN
-2010-11-0039,Mattersburg,Patrick Burger,65,,normal,ESPN
+2010-11-0039,Mattersburg,Patrick Bürger,65,,normal,ESPN
 2010-11-0039,Mattersburg,Robert Waltner,90,,normal,ESPN
 2010-11-0039,LASK,Daniel Kogler,90,,normal,ESPN
 2010-11-0040,Kapfenberger SV,Markus Felfernig,10,,normal,ESPN
@@ -1932,7 +1932,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0044,Austria Viena,Roland Linz,71,,normal,ESPN
 2010-11-0044,Sturm Graz,Imre Szabics,74,,normal,ESPN
 2010-11-0044,Sturm Graz,Roman Kienast,80,,normal,ESPN
-2010-11-0045,Mattersburg,Patrick Burger,34,,normal,ESPN
+2010-11-0045,Mattersburg,Patrick Bürger,34,,normal,ESPN
 2010-11-0046,SC Wiener Neustadt,Hannes Aigner,29,,normal,ESPN
 2010-11-0048,Red Bull Salzburg,David Mendes Da Silva,58,,normal,ESPN
 2010-11-0048,SV Ried,Anel Hadzic,85,,normal,ESPN
@@ -1957,10 +1957,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0055,Sturm Graz,Roman Kienast,52,,normal,ESPN
 2010-11-0055,Sturm Graz,Roman Kienast,79,,normal,ESPN
 2010-11-0055,Sturm Graz,Thomas Burgstaller,82,,normal,ESPN
-2010-11-0056,Mattersburg,Patrick Burger,9,,normal,ESPN
+2010-11-0056,Mattersburg,Patrick Bürger,9,,normal,ESPN
 2010-11-0056,SV Ried,Anel Hadzic,28,,normal,ESPN
 2010-11-0056,Mattersburg,Ronald Spuller,39,,normal,ESPN
-2010-11-0056,Mattersburg,Patrick Burger,60,,normal,ESPN
+2010-11-0056,Mattersburg,Patrick Bürger,60,,normal,ESPN
 2010-11-0057,Rapid Viena,Markus Katzer,21,,normal,ESPN
 2010-11-0057,SC Wiener Neustadt,Hannes Aigner,26,,penalti,ESPN
 2010-11-0058,Red Bull Salzburg,Eulogio Zarate,48,,normal,ESPN
@@ -2000,9 +2000,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0070,Austria Viena,Julian Baumgartlinger,86,,normal,ESPN
 2010-11-0070,Austria Viena,Markus Suttner,89,,normal,ESPN
 2010-11-0070,Kapfenberger SV,Deni Alar,90,,normal,ESPN
-2010-11-0072,Mattersburg,Patrick Burger,30,,normal,ESPN
+2010-11-0072,Mattersburg,Patrick Bürger,30,,normal,ESPN
 2010-11-0072,Rapid Viena,Yasin Pehlivan,47,,normal,ESPN
-2010-11-0072,Mattersburg,Patrick Burger,79,,normal,ESPN
+2010-11-0072,Mattersburg,Patrick Bürger,79,,normal,ESPN
 2010-11-0072,Rapid Viena,Atdhe Nuhiu,90,,normal,ESPN
 2010-11-0073,SV Ried,Thomas Schrammel,4,,normal,ESPN
 2010-11-0073,SV Ried,Guillem Misut,10,,normal,ESPN
@@ -2121,7 +2121,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0119,Rapid Viena,Hamdi Salihi,15,,normal,ESPN
 2010-11-0119,Rapid Viena,Hamdi Salihi,46,,normal,ESPN
 2010-11-0121,Wacker Innsbruck (2002),Miran Burgic,89,,normal,ESPN
-2010-11-0122,Mattersburg,Patrick Burger,60,,normal,ESPN
+2010-11-0122,Mattersburg,Patrick Bürger,60,,normal,ESPN
 2010-11-0122,Kapfenberger SV,Michael Gregoritsch,90,,normal,ESPN
 2010-11-0123,SV Ried,Oliver Glasner,3,,normal,ESPN
 2010-11-0123,SV Ried,Markus Hammerer,17,,normal,ESPN
@@ -2144,7 +2144,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0132,Wacker Innsbruck (2002),Julius Perstaller,12,,normal,ESPN
 2010-11-0132,SC Wiener Neustadt,Mirnel Sadovic,62,,normal,ESPN
 2010-11-0132,Wacker Innsbruck (2002),Julius Perstaller,90,,normal,ESPN
-2010-11-0133,Mattersburg,Alois Holler,40,,normal,ESPN
+2010-11-0133,Mattersburg,Alois Höller,40,,normal,ESPN
 2010-11-0133,SV Ried,Ewald Brenner,58,,normal,ESPN
 2010-11-0134,Sturm Graz,Patrick Wolf,10,,normal,ESPN
 2010-11-0134,Rapid Viena,Boris Prokopic,12,,normal,ESPN
@@ -2154,7 +2154,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0134,Sturm Graz,Roman Kienast,60,,normal,ESPN
 2010-11-0135,LASK,Leonhard Kaufmann,49,,normal,ESPN
 2010-11-0135,Red Bull Salzburg,Roman Wallner,68,,normal,ESPN
-2010-11-0136,Mattersburg,Patrick Burger,6,,normal,ESPN
+2010-11-0136,Mattersburg,Patrick Bürger,6,,normal,ESPN
 2010-11-0136,SV Ried,Martin Stocklasa,19,,normal,ESPN
 2010-11-0136,SV Ried,Oliver Glasner,26,,normal,ESPN
 2010-11-0136,Mattersburg,Ilco Naumoski,38,,normal,ESPN
@@ -2186,7 +2186,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0146,Sturm Graz,Samir Muratovic,68,,normal,ESPN
 2010-11-0146,Sturm Graz,Imre Szabics,79,,normal,ESPN
 2010-11-0147,LASK,Daniel Kogler,80,,normal,ESPN
-2010-11-0147,Mattersburg,Patrick Burger,90,,normal,ESPN
+2010-11-0147,Mattersburg,Patrick Bürger,90,,normal,ESPN
 2010-11-0148,Rapid Viena,Hamdi Salihi,31,,normal,ESPN
 2010-11-0148,Rapid Viena,Hamdi Salihi,68,,penalti,ESPN
 2010-11-0148,Rapid Viena,Stefan Hoffmann,82,,normal,ESPN
@@ -2224,7 +2224,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0157,Rapid Viena,Stefan Kulovits,10,,normal,ESPN
 2010-11-0157,Kapfenberger SV,Matej Mavrič,80,,penalti,ESPN
 2010-11-0158,Mattersburg,Ronald Spuller,48,,normal,ESPN
-2010-11-0158,Mattersburg,Patrick Burger,55,,normal,ESPN
+2010-11-0158,Mattersburg,Patrick Bürger,55,,normal,ESPN
 2010-11-0158,Wacker Innsbruck (2002),Carlos González,74,,normal,ESPN
 2010-11-0159,Red Bull Salzburg,Simon Cziommer,23,,penalti,ESPN
 2010-11-0159,Red Bull Salzburg,Alan,24,,normal,ESPN
@@ -2248,7 +2248,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0169,SV Ried,Stefan Lexa,29,,normal,ESPN
 2010-11-0169,Rapid Viena,Atdhe Nuhiu,74,,normal,ESPN
 2010-11-0170,Red Bull Salzburg,Roman Wallner,90,,penalti,ESPN
-2010-11-0171,Mattersburg,Patrick Burger,38,,normal,ESPN
+2010-11-0171,Mattersburg,Patrick Bürger,38,,normal,ESPN
 2010-11-0171,Kapfenberger SV,David Sencar,44,,normal,ESPN
 2010-11-0171,Kapfenberger SV,Dieter Elsneg,73,,normal,ESPN
 2010-11-0173,Red Bull Salzburg,Christoph Leitgeb,45,,normal,ESPN
@@ -2269,7 +2269,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0177,Rapid Viena,Markus Heikkinen,35,,normal,ESPN
 2010-11-0177,Rapid Viena,Hamdi Salihi,48,,normal,ESPN
 2010-11-0178,SC Wiener Neustadt,Tomas Simkovic,20,,normal,ESPN
-2010-11-0178,Mattersburg,Patrick Burger,82,,normal,ESPN
+2010-11-0178,Mattersburg,Patrick Bürger,82,,normal,ESPN
 2010-11-0179,SV Ried,Stefan Lexa,68,,normal,ESPN
 2010-11-0179,SV Ried,Thomas Reifeltshammer,83,,normal,ESPN
 2010-11-0180,Sturm Graz,Andreas Holzl,14,,normal,ESPN
@@ -2290,7 +2290,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0095,SV Ried,Clement Walch,48,,normal,ESPN
 2014-15-0095,SV Ried,Julius Perstaller,77,,normal,ESPN
 2014-15-0095,SV Ried,Julius Perstaller,82,,normal,ESPN
-2014-15-0095,SV Ried,Patrick Moschl,90,3,normal,ESPN
+2014-15-0095,SV Ried,Patrick Möschl,90,3,normal,ESPN
 2014-15-0146,Rapid Viena,Philipp Schobesberger,70,,normal,ESPN
 2014-15-0146,Admira Wacker,Issiaka Ouedraogo,80,,normal,ESPN
 2014-15-0147,Red Bull Salzburg,Naby Keïta,15,,normal,ESPN
@@ -2335,7 +2335,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0159,SV Ried,Clement Walch,20,,normal,ESPN
 2014-15-0159,SV Ried,Petar Filipovic,40,,normal,ESPN
 2014-15-0159,SV Ried,Denis Thomalla,57,,normal,ESPN
-2014-15-0159,SV Ried,Thomas Froschl,88,,normal,ESPN
+2014-15-0159,SV Ried,Thomas Fröschl,88,,normal,ESPN
 2014-15-0160,Rheindorf Altach,Felix Roth,25,,normal,ESPN
 2014-15-0160,Rapid Viena,Robert Beric,79,,normal,ESPN
 2014-15-0160,Rapid Viena,Robert Beric,86,,normal,ESPN
@@ -2355,9 +2355,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-15-0165,Rapid Viena,Stefan Hoffmann,55,,penalti,ESPN
 2014-15-0165,Rapid Viena,Robert Beric,70,,normal,ESPN
 2014-15-0165,Rapid Viena,Mario Sonnleitner,89,,normal,ESPN
-2014-15-0166,SV Ried,Thomas Froschl,19,,normal,ESPN
-2014-15-0166,SV Ried,Thomas Froschl,29,,normal,ESPN
-2014-15-0166,SV Ried,Thomas Froschl,35,,normal,ESPN
+2014-15-0166,SV Ried,Thomas Fröschl,19,,normal,ESPN
+2014-15-0166,SV Ried,Thomas Fröschl,29,,normal,ESPN
+2014-15-0166,SV Ried,Thomas Fröschl,35,,normal,ESPN
 2014-15-0166,Rheindorf Altach,Boris Prokopic,68,,normal,ESPN
 2014-15-0166,SV Ried,Thomas Murg,70,,normal,ESPN
 2014-15-0167,Admira Wacker,Christoph Schosswendtner,83,,normal,ESPN
@@ -2397,7 +2397,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0004,Sturm Graz,Josip Tadic,56,,normal,ESPN
 2015-16-0005,Austria Viena,Alexander Gorgon,37,,penalti,ESPN
 2015-16-0005,Austria Viena,Alexander Grünwald,59,,normal,ESPN
-2015-16-0006,Admira Wacker,Christoph Knasmullner,31,,normal,ESPN
+2015-16-0006,Admira Wacker,Christoph Knasmüllner,31,,normal,ESPN
 2015-16-0006,Admira Wacker,Toni Vastic,69,,normal,ESPN
 2015-16-0006,Mattersburg,Markus Pink,88,,normal,ESPN
 2015-16-0007,Rapid Viena,Thanos Petsos,15,,normal,ESPN
@@ -2461,8 +2461,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0024,Grödig,Daniel Schutz,21,,normal,ESPN
 2015-16-0024,Wolfsberger AC,Carlos Silvio,25,,normal,ESPN
 2015-16-0024,Wolfsberger AC,Christopher Wernitznig,29,,normal,ESPN
-2015-16-0024,Wolfsberger AC,Boris Huttenbrenner,33,,normal,ESPN
-2015-16-0026,Mattersburg,Thorsten Rocher,53,,normal,ESPN
+2015-16-0024,Wolfsberger AC,Boris Hüttenbrenner,33,,normal,ESPN
+2015-16-0026,Mattersburg,Thorsten Röcher,53,,normal,ESPN
 2015-16-0027,Rapid Viena,Mario Sonnleitner,67,,normal,ESPN
 2015-16-0027,Rapid Viena,Deni Alar,74,,normal,ESPN
 2015-16-0027,Rapid Viena,Philipp Schobesberger,90,3,normal,ESPN
@@ -2482,7 +2482,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0032,Grödig,Thomas Reifeltshammer,90,2,contra,ESPN
 2015-16-0033,Mattersburg,M Perlak,39,,normal,ESPN
 2015-16-0033,Rapid Viena,Deni Alar,50,,normal,ESPN
-2015-16-0033,Mattersburg,Thorsten Rocher,60,,normal,ESPN
+2015-16-0033,Mattersburg,Thorsten Röcher,60,,normal,ESPN
 2015-16-0033,Mattersburg,Markus Pink,62,,normal,ESPN
 2015-16-0033,Mattersburg,Thorsten Mahrer,78,,normal,ESPN
 2015-16-0033,Rapid Viena,Stefan Hoffmann,81,,normal,ESPN
@@ -2512,7 +2512,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0042,SV Ried,Thomas Bergmann,60,,normal,ESPN
 2015-16-0043,Sturm Graz,Andreas Gruber,66,,normal,ESPN
 2015-16-0043,Sturm Graz,Sascha Horvath,76,,normal,ESPN
-2015-16-0044,Wolfsberger AC,Issiaka Ouedraogo,39,,normal,ESPN
+2015-16-0044,Wolfsberger AC,Issiaka Ouédraogo,39,,normal,ESPN
 2015-16-0044,Red Bull Salzburg,Jonatan Soriano,47,,normal,ESPN
 2015-16-0045,Rapid Viena,Stefan Schwab,42,,normal,ESPN
 2015-16-0045,Rapid Viena,Christopher Dibon,66,,normal,ESPN
@@ -2558,18 +2558,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0059,Rheindorf Altach,Hannes Aigner,65,,normal,ESPN
 2015-16-0059,Sturm Graz,Roman Kienast,68,,normal,ESPN
 2015-16-0060,Wolfsberger AC,Ynclan Jacobo,42,,normal,ESPN
-2015-16-0060,Wolfsberger AC,Issiaka Ouedraogo,57,,normal,ESPN
+2015-16-0060,Wolfsberger AC,Issiaka Ouédraogo,57,,normal,ESPN
 2015-16-0060,Rapid Viena,Louis Schaub,90,3,normal,ESPN
 2015-16-0062,Rheindorf Altach,Daniel Luxbacher,22,,normal,ESPN
 2015-16-0062,Mattersburg,Thorsten Mahrer,39,,normal,ESPN
-2015-16-0062,Mattersburg,Patrick Burger,86,,normal,ESPN
+2015-16-0062,Mattersburg,Patrick Bürger,86,,normal,ESPN
 2015-16-0063,Sturm Graz,Daniel Offenbacher,60,,normal,ESPN
 2015-16-0063,Sturm Graz,Roman Kienast,69,,normal,ESPN
 2015-16-0064,Austria Viena,Maximilian Hofmann,54,,contra,ESPN
 2015-16-0064,Rapid Viena,Philipp Prosenik,74,,normal,ESPN
 2015-16-0064,Austria Viena,Kevin Friesenbichler,89,,normal,ESPN
 2015-16-0065,Red Bull Salzburg,Jonatan Soriano,8,,normal,ESPN
-2015-16-0065,SV Ried,Patrick Moschl,27,,normal,ESPN
+2015-16-0065,SV Ried,Patrick Möschl,27,,normal,ESPN
 2015-16-0065,Red Bull Salzburg,Naby Keïta,32,,normal,ESPN
 2015-16-0066,Grödig,Tobias Kainz,90,4,normal,ESPN
 2015-16-0067,Rapid Viena,Stefan Hoffmann,7,,normal,ESPN
@@ -2587,8 +2587,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0073,SV Ried,Dieter Elsneg,13,,normal,ESPN
 2015-16-0073,Sturm Graz,Thorsten Schick,43,,normal,ESPN
 2015-16-0073,Sturm Graz,Roman Kienast,71,,normal,ESPN
-2015-16-0074,Wolfsberger AC,Issiaka Ouedraogo,45,,normal,ESPN
-2015-16-0074,Wolfsberger AC,Issiaka Ouedraogo,51,,normal,ESPN
+2015-16-0074,Wolfsberger AC,Issiaka Ouédraogo,45,,normal,ESPN
+2015-16-0074,Wolfsberger AC,Issiaka Ouédraogo,51,,normal,ESPN
 2015-16-0074,Mattersburg,Alexander Ibser,90,4,normal,ESPN
 2015-16-0075,Grödig,Lucas Venuto,34,,penalti,ESPN
 2015-16-0075,Rapid Viena,Tomi Correa,76,,normal,ESPN
@@ -2600,10 +2600,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0077,Rapid Viena,Philipp Prosenik,29,,normal,ESPN
 2015-16-0077,Rapid Viena,Philipp Prosenik,35,,normal,ESPN
 2015-16-0077,Rapid Viena,Florian Kainz,39,,normal,ESPN
-2015-16-0077,Mattersburg,Patrick Burger,52,,normal,ESPN
+2015-16-0077,Mattersburg,Patrick Bürger,52,,normal,ESPN
 2015-16-0077,Rapid Viena,Matej Jelic,83,,normal,ESPN
 2015-16-0078,Rheindorf Altach,Patrick Salomon,37,,normal,ESPN
-2015-16-0078,Wolfsberger AC,Issiaka Ouedraogo,47,,normal,ESPN
+2015-16-0078,Wolfsberger AC,Issiaka Ouédraogo,47,,normal,ESPN
 2015-16-0078,Rheindorf Altach,Hannes Aigner,78,,normal,ESPN
 2015-16-0079,SV Ried,Thomas Reifeltshammer,65,,normal,ESPN
 2015-16-0080,Red Bull Salzburg,Jonatan Soriano,21,,normal,ESPN
@@ -2649,7 +2649,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0093,Sturm Graz,Sascha Horvath,9,,normal,ESPN
 2015-16-0093,Admira Wacker,Robert Zulj,90,6,normal,ESPN
 2015-16-0094,Wolfsberger AC,Carlos Silvio,19,,normal,ESPN
-2015-16-0094,Wolfsberger AC,Boris Huttenbrenner,72,,normal,ESPN
+2015-16-0094,Wolfsberger AC,Boris Hüttenbrenner,72,,normal,ESPN
 2015-16-0096,Admira Wacker,Christoph Schosswendtner,35,,normal,ESPN
 2015-16-0096,Mattersburg,Markus Pink,42,,normal,ESPN
 2015-16-0097,Austria Viena,Ognjen Vukojevic,17,,normal,ESPN
@@ -2661,9 +2661,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0100,Red Bull Salzburg,Jonatan Soriano,36,,normal,ESPN
 2015-16-0100,Red Bull Salzburg,Naby Keïta,56,,normal,ESPN
 2015-16-0101,Austria Viena,Alexander Gorgon,40,,normal,ESPN
-2015-16-0102,SV Ried,Patrick Moschl,5,,normal,ESPN
+2015-16-0102,SV Ried,Patrick Möschl,5,,normal,ESPN
 2015-16-0102,Mattersburg,Markus Pink,21,,normal,ESPN
-2015-16-0102,SV Ried,Thomas Froschl,24,,normal,ESPN
+2015-16-0102,SV Ried,Thomas Fröschl,24,,normal,ESPN
 2015-16-0102,SV Ried,Nico Antonitsch,59,,normal,ESPN
 2015-16-0102,Mattersburg,Nedejko Malic,67,,normal,ESPN
 2015-16-0102,Mattersburg,Manuel Prietl,71,,normal,ESPN
@@ -2672,19 +2672,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0103,Rapid Viena,Matej Jelic,62,,normal,ESPN
 2015-16-0104,Sturm Graz,Thorsten Schick,90,,normal,ESPN
 2015-16-0104,Rheindorf Altach,Martin Harrer,4,,penalti,ESPN
-2015-16-0104,Rheindorf Altach,Lucas Galvao,11,,normal,ESPN
+2015-16-0104,Rheindorf Altach,Lucas Galvão,11,,normal,ESPN
 2015-16-0104,Sturm Graz,Marko Stankovic,32,,normal,ESPN
 2015-16-0105,Red Bull Salzburg,Valon Berisha,50,,normal,ESPN
 2015-16-0105,Admira Wacker,Srdjan Spiridonovic,51,,normal,ESPN
 2015-16-0105,Red Bull Salzburg,Jonatan Soriano,74,,normal,ESPN
 2015-16-0106,Grödig,Roman Wallner,90,,normal,ESPN
-2015-16-0106,Admira Wacker,Christoph Knasmullner,40,,normal,ESPN
+2015-16-0106,Admira Wacker,Christoph Knasmüllner,40,,normal,ESPN
 2015-16-0106,Admira Wacker,Christoph Schosswendtner,69,,normal,ESPN
 2015-16-0106,Grödig,Timo Brauer,86,,normal,ESPN
-2015-16-0107,Mattersburg,Patrick Burger,73,,normal,ESPN
+2015-16-0107,Mattersburg,Patrick Bürger,73,,normal,ESPN
 2015-16-0107,Mattersburg,Florian Templ,80,,normal,ESPN
 2015-16-0107,Rheindorf Altach,Boris Prokopic,88,,normal,ESPN
-2015-16-0108,SV Ried,Thomas Froschl,62,,normal,ESPN
+2015-16-0108,SV Ried,Thomas Fröschl,62,,normal,ESPN
 2015-16-0110,Rapid Viena,Thomas Murg,9,,normal,ESPN
 2015-16-0110,Rapid Viena,Stefan Hoffmann,14,,penalti,ESPN
 2015-16-0110,Rapid Viena,Matej Jelic,72,,normal,ESPN
@@ -2694,12 +2694,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0112,Mattersburg,Thorsten Mahrer,89,,normal,ESPN
 2015-16-0113,Red Bull Salzburg,Jonathan Paulo Miranda,70,,normal,ESPN
 2015-16-0113,Red Bull Salzburg,Dimitri Oberlin,83,,normal,ESPN
-2015-16-0114,Wolfsberger AC,Issiaka Ouedraogo,70,,normal,ESPN
-2015-16-0114,Wolfsberger AC,Issiaka Ouedraogo,79,,normal,ESPN
+2015-16-0114,Wolfsberger AC,Issiaka Ouédraogo,70,,normal,ESPN
+2015-16-0114,Wolfsberger AC,Issiaka Ouédraogo,79,,normal,ESPN
 2015-16-0115,Rapid Viena,Philipp Schobesberger,12,,normal,ESPN
 2015-16-0115,Rapid Viena,Philipp Schobesberger,71,,normal,ESPN
 2015-16-0116,Wolfsberger AC,Manuel Seidl,9,,normal,ESPN
-2015-16-0116,Mattersburg,Patrick Burger,87,,penalti,ESPN
+2015-16-0116,Mattersburg,Patrick Bürger,87,,penalti,ESPN
 2015-16-0117,Rheindorf Altach,Hannes Aigner,28,,normal,ESPN
 2015-16-0117,Admira Wacker,Iiter Ayyildiz,61,,normal,ESPN
 2015-16-0117,Admira Wacker,Christoph Schosswendtner,88,,normal,ESPN
@@ -2736,8 +2736,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0129,Red Bull Salzburg,Takumi Minamino,54,,normal,ESPN
 2015-16-0129,Red Bull Salzburg,Andreas Ulmer,68,,normal,ESPN
 2015-16-0131,Mattersburg,Manuel Prietl,27,,normal,ESPN
-2015-16-0132,Admira Wacker,Christoph Knasmullner,7,,normal,ESPN
-2015-16-0132,Admira Wacker,Christoph Knasmullner,25,,normal,ESPN
+2015-16-0132,Admira Wacker,Christoph Knasmüllner,7,,normal,ESPN
+2015-16-0132,Admira Wacker,Christoph Knasmüllner,25,,normal,ESPN
 2015-16-0132,Admira Wacker,Lukas Grozurek,53,,penalti,ESPN
 2015-16-0132,Admira Wacker,Srdjan Spiridonovic,63,,normal,ESPN
 2015-16-0133,Rheindorf Altach,Patrick Salomon,17,,normal,ESPN
@@ -2764,7 +2764,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0145,Red Bull Salzburg,Duje Caleta-Car,75,,normal,ESPN
 2015-16-0146,Grödig,Reagy Ofosu,90,,normal,ESPN
 2015-16-0146,Grödig,Benjamin Sulimani,58,,normal,ESPN
-2015-16-0147,SV Ried,Thomas Froschl,59,,normal,ESPN
+2015-16-0147,SV Ried,Thomas Fröschl,59,,normal,ESPN
 2015-16-0148,Sturm Graz,Bright Edomwonyi,90,,normal,ESPN
 2015-16-0148,Sturm Graz,Sascha Horvath,4,,normal,ESPN
 2015-16-0148,Sturm Graz,Bright Edomwonyi,20,,normal,ESPN
@@ -2772,7 +2772,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0148,Sturm Graz,Bright Edomwonyi,89,,normal,ESPN
 2015-16-0149,Rapid Viena,Esteban Tomi Correa,13,,normal,ESPN
 2015-16-0149,Rapid Viena,Louis Schaub,43,,normal,ESPN
-2015-16-0149,Wolfsberger AC,Issiaka Ouedraogo,83,,normal,ESPN
+2015-16-0149,Wolfsberger AC,Issiaka Ouédraogo,83,,normal,ESPN
 2015-16-0149,Wolfsberger AC,Marc Andre Schmerböck,90,4,normal,ESPN
 2015-16-0150,Red Bull Salzburg,Jonatan Soriano,61,,normal,ESPN
 2015-16-0151,Grödig,Reagy Ofosu,75,,normal,ESPN
@@ -2800,11 +2800,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0160,Rapid Viena,Srdjan Grahovac,24,,normal,ESPN
 2015-16-0160,Rapid Viena,Florian Kainz,55,,normal,ESPN
 2015-16-0161,Admira Wacker,Philipp Malicsek,29,,normal,ESPN
-2015-16-0161,Rheindorf Altach,Lukas Jager,57,,normal,ESPN
+2015-16-0161,Rheindorf Altach,Lukas Jäger,57,,normal,ESPN
 2015-16-0161,Admira Wacker,Christoph Monschein,69,,normal,ESPN
 2015-16-0162,Grödig,Martin Rasner,36,,normal,ESPN
 2015-16-0162,Grödig,Roman Kerschbaum,62,,normal,ESPN
-2015-16-0164,Wolfsberger AC,Issiaka Ouedraogo,5,,normal,ESPN
+2015-16-0164,Wolfsberger AC,Issiaka Ouédraogo,5,,normal,ESPN
 2015-16-0164,Wolfsberger AC,Marc Andre Schmerböck,18,,normal,ESPN
 2015-16-0165,Red Bull Salzburg,Valentino Lazaro,36,,normal,ESPN
 2015-16-0165,Red Bull Salzburg,Jordi Reyna,90,,normal,ESPN
@@ -2817,7 +2817,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0168,Wolfsberger AC,Joachim Standfest,90,,normal,ESPN
 2015-16-0168,Rheindorf Altach,Cesar Ortiz,63,,normal,ESPN
 2015-16-0169,SV Ried,Dieter Elsneg,23,,normal,ESPN
-2015-16-0169,SV Ried,Thomas Froschl,67,,normal,ESPN
+2015-16-0169,SV Ried,Thomas Fröschl,67,,normal,ESPN
 2015-16-0170,Rapid Viena,Phillipp Prosenik,90,,normal,ESPN
 2015-16-0170,Rapid Viena,Mario Pavelic,17,,normal,ESPN
 2015-16-0171,Grödig,Daniel Schutz,15,,normal,ESPN
@@ -2845,8 +2845,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0178,Grödig,Sandro Djuric,90,,penalti,ESPN
 2015-16-0178,Grödig,Christian Derflinger,4,,penalti,ESPN
 2015-16-0178,Grödig,Fabian Grubeck,71,,normal,ESPN
-2015-16-0178,Mattersburg,Patrick Burger,80,,normal,ESPN
-2015-16-0178,Mattersburg,Patrick Burger,84,,normal,ESPN
+2015-16-0178,Mattersburg,Patrick Bürger,80,,normal,ESPN
+2015-16-0178,Mattersburg,Patrick Bürger,84,,normal,ESPN
 2015-16-0179,Red Bull Salzburg,Valentino Lazaro,56,,normal,ESPN
 2016-17-0001,Rapid Viena,Christoph Schösswendter,13,,normal,ESPN
 2016-17-0001,Rapid Viena,Louis Schaub,29,,normal,ESPN

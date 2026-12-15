@@ -145,6 +145,19 @@ EXPLICACOES: dict[int, list[str]] = {
            "rebaixado e o Eibar não"],
 }
 
+# nome da época (D-03, ES-013): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome que o
+# clube tinha no fim da temporada, pelas páginas de cada temporada da es.wikipedia (o decreto de 1941 que tirou os nomes
+# estrangeiros caiu no meio de 1940/41; a volta do "Real" em 1941; Atlético de Madrid desde dezembro de 1946)
+EPOCAS: dict[str, list[tuple[str, str, str]]] = {
+    "Atlético de Madrid": [("Athletic de Madrid", "1928/29", "1938/39"), ("Athletic Aviación", "1939/40", "1939/40"),
+                           ("Atlético Aviación", "1940/41", "1945/46")],
+    "Athletic Bilbao": [("Atlético de Bilbao", "1940/41", "1971/72")],
+    "Real Madrid": [("Madrid FC", "1931/32", "1939/40")],
+    "Espanyol": [("Español", "1928/29", "1994/95")],
+    "Real Sociedad": [("Donostia", "1931/32", "1939/40")],
+    "Betis": [("Betis Balompié", "1931/32", "1939/40")],
+}
+
 COMPETICAO = {
     "slug": "esp-1", "nome": "Campeonato Espanhol", "nome_curto": "Espanhol", "tipo": "liga", "nivel": 1,
     "pais": "ESP", "pais_nome": "Espanha", "regiao": None, "confederacao": "UEFA",
@@ -846,7 +859,8 @@ def main() -> None:
     for c, (exib, cidade, pais) in sorted(clubes.CLUBES.items()):
         if c not in nomes:
             continue
-        nf = "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))
+        nf = "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
+                      + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}" for n, a, b in EPOCAS.get(exib, [])])
         tab["clubes"].append({"clube": exib, "regiao": None, "cidade": cidade, "pais": pais, "nomes_fonte": nf})
     tab["paises"] = []
     tab["artilheiros"] = artilheiros(rs_cache, ocorr)
@@ -1000,6 +1014,9 @@ def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, criterios) -> None:
         f"- ogol e ESPN são casados pelo código do clube, por votação jogo a jogo (mesma data e placar): {len(mapa_ogol)} códigos do "
         f"ogol e {len(mapa_espn)} da ESPN.",
         "- Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv` (ex.: `ogol:Atlético Aviación`).",
+        "- Nome da época (D-03), que o painel mostra nas telas de edição (entradas `epoca:` do `nomes_fonte`, pela "
+        "es.wikipedia de cada temporada): " + "; ".join(f"{c}: " + ", ".join(f"{n} ({a}-{b})" if a != b else f"{n} ({a})"
+                                                                         for n, a, b in v) for c, v in EPOCAS.items()) + ".",
         "",
         "## O que não deu para coletar", "",
         "- **Autores dos gols e cartões antes de 2001/02:** nenhuma fonte em lote traz. A RSSSF tem os autores de 2000/01 em diante "

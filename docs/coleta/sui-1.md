@@ -114,14 +114,14 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 | 1992/93 | 12 | 188 | 453 | 0 | 3 / 0 | Aarau | — |
 | 1993/94 | 12 | 188 | 496 | 0 | 3 / 0 | Servette | — |
 | 1994/95 | 12 | 188 | 495 | 0 | 3 / 0 | Grasshopper | — |
-| 1995/96 | 12 | 188 | 494 | 0 | 3 / 0 | Grasshopper | Grasshopper +22 pontos; Sion +21 pontos; Neuchâtel Xamax +21 pontos; Aarau +14 pontos; Luzern +20 pontos; Basel +15 pontos; Servette +14 pontos; St. Gallen +14 pontos |
-| 1996/97 | 12 | 188 | 480 | 0 | 2 / 1 | Sion | Sion +19 pontos; Neuchâtel Xamax +22 pontos; Grasshopper +20 pontos; Lausanne-Sport +17 pontos; Aarau +18 pontos; St. Gallen +14 pontos; Zürich +14 pontos; Basel +13 pontos |
-| 1997/98 | 12 | 188 | 579 | 0 | 3 / 0 | Grasshopper | Grasshopper +23 pontos; Servette +20 pontos; Lausanne-Sport +21 pontos; Zürich +15 pontos; Sion +15 pontos; St. Gallen +15 pontos; Aarau +18 pontos; Luzern +15 pontos |
-| 1998/99 | 12 | 188 | 528 | 0 | 3 / 0 | Servette | Servette +22 pontos; Grasshopper +19 pontos; Lausanne-Sport +19 pontos; Zürich +19 pontos; Basel +14 pontos; Neuchâtel Xamax +16 pontos; Luzern +14 pontos; St. Gallen +14 pontos |
-| 1999/00 | 12 | 188 | 556 | 0 | 3 / 0 | St. Gallen | St. Gallen +23 pontos; Lausanne-Sport +18 pontos; Basel +19 pontos; Grasshopper +17 pontos; Luzern +14 pontos; Servette +14 pontos; Neuchâtel Xamax +14 pontos; Yverdon-Sport +15 pontos |
-| 2000/01 | 12 | 188 | 567 | 0 | 3 / 0 | Grasshopper | Grasshopper +18 pontos; Lugano +21 pontos; St. Gallen +20 pontos; Basel +17 pontos; Servette +17 pontos; Lausanne-Sport +18 pontos; Sion +16 pontos; Zürich +16 pontos |
-| 2001/02 | 12 | 188 | 589 | 0 | 3 / 0 | Basel | Basel +22 pontos; Grasshopper +19 pontos; Lugano +19 pontos; Servette +17 pontos; Zürich +15 pontos; St. Gallen +18 pontos; Young Boys +16 pontos; Sion +17 pontos |
-| 2002/03 | 12 | 188 | 634 | 0 | 3 / 0 | Grasshopper | Luzern -2 pontos; Grasshopper +25 pontos; Basel +24 pontos; Neuchâtel Xamax +16 pontos; Young Boys +15 pontos; Zürich +16 pontos; Servette +15 pontos; Thun +16 pontos; Wil +16 pontos |
+| 1995/96 | 12 | 188 | 494 | 0 | 3 / 0 | Grasshopper | — |
+| 1996/97 | 12 | 188 | 480 | 0 | 2 / 1 | Sion | — |
+| 1997/98 | 12 | 188 | 579 | 0 | 3 / 0 | Grasshopper | — |
+| 1998/99 | 12 | 188 | 528 | 0 | 3 / 0 | Servette | — |
+| 1999/00 | 12 | 188 | 556 | 0 | 3 / 0 | St. Gallen | — |
+| 2000/01 | 12 | 188 | 567 | 0 | 3 / 0 | Grasshopper | — |
+| 2001/02 | 12 | 188 | 589 | 0 | 3 / 0 | Basel | — |
+| 2002/03 | 12 | 188 | 634 | 0 | 3 / 0 | Grasshopper | Luzern -2 pontos |
 | 2003/04 | 10 | 180 | 587 | 0 | 2 / 0 | Basel | — |
 | 2004/05 | 10 | 162 | 505 | 0 | 1 / 0 | Basel | Servette -3 pontos |
 | 2005/06 | 10 | 180 | 518 | 0 | 2 / 0 | Zürich | — |

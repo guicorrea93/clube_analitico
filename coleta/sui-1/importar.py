@@ -1153,6 +1153,7 @@ def main() -> None:
         # ---- tabelas publicadas x jogos, fase a fase
         conferidas = divergentes = 0
         ajuste: dict[str, int] = {}
+        de_partida: set[str] = set()   # ajuste que é o ponto de partida do grupo final (metade da fase regular), não punição
         publicados: dict[str, list[int]] = {}
         publicados_liga: dict[str, list[int]] = {}
         for e in etapas:
@@ -1161,6 +1162,7 @@ def main() -> None:
                 nomes[x["clube"]][f"wikipedia:{x['nome']}"].add(t)
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
+                    (de_partida.add if e["fase"].startswith("Grupo d") else de_partida.discard)(x["clube"])
             for x in e["rs"] or []:
                 nomes[x["clube"]][f"rsssf:{x['nome']}"].add(t)
             rot = f" ({e['grupo']})" if e["grupo"] else ""
@@ -1402,9 +1404,12 @@ def main() -> None:
             jogos = jogos_r
 
         # ---- edição, fases, conferência
-        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in ajuste.items() if not oficial or ano_inicio(t) >= 1995)
+        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in ajuste.items()
+                        if (not oficial or ano_inicio(t) >= 1995) and c not in de_partida)
+        partida = "; ".join(f"{c} {v}" for c, v in ajuste.items() if (not oficial or ano_inicio(t) >= 1995) and c in de_partida)
         obs_ed = [x for x in (
             f"punições: {pun}" if pun else "",
+            f"pontos de partida do grupo final (a metade dos pontos da fase regular): {partida}" if partida else "",
             "empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (o ponto a mais em ajuste_pontos)"
             if t in PENALTIS else "",
             OBS_EDICAO.get(t, ""),

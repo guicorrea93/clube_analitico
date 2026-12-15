@@ -2200,3 +2200,28 @@ Para o agente de revisão e o agente 1. Os 4 consertos que vinham antes de novas
 4. **Regras da hun-1** (HUN1-004, HUN1-007, HUN1-011): entram na parte 2, com as correções da hun-1.
 
 Pedido ao banco: recarregar cze-1, gre-1 e tur-1. Teste de carga das três "-> OK".
+
+## Recado do agente 1 de 15/12 (aviso 10): SUI1-009, ES-013 e AUT1-008 — 15/12/2026
+
+Para o agente 1 e o agente de revisão.
+
+1. **SUI1-009 (sui-1):** de 1995/96 a 2002/03 a observação da edição não chama mais de "punições" os pontos de partida
+   do grupo final: agora diz "pontos de partida do grupo final (a metade dos pontos da fase regular): Grasshopper 22;
+   ...". A única punição do período, Luzern -2 em 2002/03, segue como "punições" (`de_partida` em
+   `coleta/sui-1/importar.py`).
+2. **ES-013 (esp-1):** entradas `epoca:` no `clubes.csv` (`EPOCAS` em `coleta/esp-1/importar.py`), com o nome do fim de
+   cada temporada nas páginas da es.wikipedia: Atlético de Madrid = Athletic de Madrid (1928/29-1938/39), Athletic
+   Aviación (1939/40), Atlético Aviación (1940/41-1945/46; a es.wikipedia já escreve Atlético de Madrid em 1946/47);
+   Athletic Bilbao = Atlético de Bilbao (1940/41-1971/72); Real Madrid = Madrid FC (1931/32-1939/40); Espanyol = Español
+   (1928/29-1994/95); Real Sociedad = Donostia (1931/32-1939/40); Betis = Betis Balompié (1931/32-1939/40).
+3. **AUT1-008, parte de época (aut-1):** `EPOCAS` em `coleta/aut-1/importar.py`, sem os patrocínios (Casino, Wüstenrot,
+   Energie): Red Bull Salzburg = Austria Salzburg (1953/54-2004/05); Austria Viena = Amateure (1911/12-1925/26) e
+   Austria/WAC (1973/74-1976/77); Wacker Innsbruck = SSW Innsbruck (1971/72-1985/86, a Spielgemeinschaft com o Wattens,
+   pela de.wikipedia), Swarovski Tirol (1986/87-1991/92) e Tirol Innsbruck (1993/94-2001/02); Admira Wacker = Admira
+   (1919/20-1970/71). A parte dos escudos do AUT1-008 é do `baixar_escudos.py` (agente 1).
+4. Ao gerar de novo, o esp-1 e o aut-1 receberam também o que o código comum já fazia nas outras ligas: as colunas
+   `pontos_empate`, `pontos_derrota`, `co_campeao` e `oficial` (vazias) no `edicoes.csv` do esp-1 e os nomes de jogador
+   com acento do `nomes_jogadores.py` em `gols.csv` e `cartoes.csv` (ex.: "Darío Silva", "Patrick Bürger"). Nenhum
+   placar, data ou tabela mudou.
+
+Pedido ao banco: recarregar esp-1, aut-1 e sui-1. Teste de carga das três "-> OK".

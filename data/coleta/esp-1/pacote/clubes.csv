@@ -2,8 +2,8 @@ clube,regiao,cidade,pais,nomes_fonte
 AD Almería,,Almería,ESP,engsoccerdata:AD Almeria:1979-1980|ogol:Almería:1979-1980
 Albacete,,Albacete,ESP,engsoccerdata:Albacete:1991-2004|espn:Albacete:2003-2004|football-data:Albacete:1993-2004|ogol:Albacete:1991-2004
 Arenas de Getxo,,Getxo,ESP,engsoccerdata:Arenas de Getxo:1928-1934|ogol:Arenas Club:1928-1934
-Athletic Bilbao,,Bilbao,ESP,engsoccerdata:Athletic Bilbao:1928-2024|espn:Athletic Club:2001-2025|football-data:Ath Bilbao:1993-2025|ogol:Athletic Bilbao:1928-2025
-Atlético de Madrid,,Madri,ESP,engsoccerdata:Atletico Madrid:1928-2024|espn:Atlético Madrid:2002-2025|football-data:Ath Madrid:1993-2025|ogol:Athletic Aviación:1939-1940|ogol:Athletic Madrid:1928-1935|ogol:Atlético Aviación:1941-1946|ogol:Atlético de Madrid:1947-2025
+Athletic Bilbao,,Bilbao,ESP,engsoccerdata:Athletic Bilbao:1928-2024|espn:Athletic Club:2001-2025|football-data:Ath Bilbao:1993-2025|ogol:Athletic Bilbao:1928-2025|epoca:Atlético de Bilbao:1940/41-1971/72
+Atlético de Madrid,,Madri,ESP,engsoccerdata:Atletico Madrid:1928-2024|espn:Atlético Madrid:2002-2025|football-data:Ath Madrid:1993-2025|ogol:Athletic Aviación:1939-1940|ogol:Athletic Madrid:1928-1935|ogol:Atlético Aviación:1941-1946|ogol:Atlético de Madrid:1947-2025|epoca:Athletic de Madrid:1928/29-1938/39|epoca:Athletic Aviación:1939/40|epoca:Atlético Aviación:1940/41-1945/46
 Atlético Tetuán,,Tetuán,ESP,engsoccerdata:Atletico Tetuan:1951|ogol:Athletic Tétouan:1951
 Burgos,,Burgos,ESP,engsoccerdata:Burgos CF:1971-1979|ogol:Burgos CF:1971-1979
 Osasuna,,Pamplona,ESP,engsoccerdata:CA Osasuna:1935-2024|espn:Osasuna:2001-2025|football-data:Osasuna:1993-2025|ogol:Osasuna:1935-2025
@@ -26,7 +26,7 @@ Celta,,Vigo,ESP,engsoccerdata:Celta Vigo:1939-2024|espn:Celta Vigo:2001-2025|foo
 Córdoba,,Córdoba,ESP,engsoccerdata:Cordoba CF:1962-2014|espn:Córdoba:2014|football-data:Cordoba:2014|ogol:Córdoba:1962-2014
 Deportivo La Coruña,,La Coruña,ESP,engsoccerdata:Deportivo La Coruna:1941-2017|espn:Deportivo:2001-2017|football-data:La Coruna:1993-2017|ogol:Deportivo:1941-2017
 Elche,,Elche,ESP,engsoccerdata:Elche CF:1959-2022|espn:Elche:2013-2025|football-data:Elche:2013-2025|ogol:Elche CF:1959-2025
-Espanyol,,Barcelona,ESP,engsoccerdata:Espanyol Barcelona:1928-2024|espn:Espanyol:2001-2025|football-data:Espanol:1994-2025|ogol:Espanyol:1928-2025
+Espanyol,,Barcelona,ESP,engsoccerdata:Espanyol Barcelona:1928-2024|espn:Espanyol:2001-2025|football-data:Espanol:1994-2025|ogol:Espanyol:1928-2025|epoca:Español:1928/29-1994/95
 Barcelona,,Barcelona,ESP,engsoccerdata:FC Barcelona:1928-2024|espn:Barcelona:2001-2025|football-data:Barcelona:1993-2025|ogol:Barcelona:1928-2025
 Getafe,,Getafe,ESP,engsoccerdata:Getafe CF:2004-2024|espn:Getafe:2004-2025|football-data:Getafe:2004-2025|ogol:Getafe CF:2004-2025
 Gimnàstic,,Tarragona,ESP,engsoccerdata:Gimnastic:1947-2006|espn:Gimnàstic de Tarragona:2006|football-data:Gimnastic:2006|ogol:Nàstic:1947-2006
@@ -39,13 +39,13 @@ Pontevedra,,Pontevedra,ESP,engsoccerdata:Pontevedra CF:1963-1969|ogol:Pontevedra
 Mallorca,,Palma de Mallorca,ESP,engsoccerdata:RCD Mallorca:1960-2024|espn:Mallorca:2001-2025|football-data:Mallorca:1997-2025|ogol:Mallorca:1960-2025
 Racing Santander,,Santander,ESP,engsoccerdata:Racing Santander:1928-2011|espn:Racing Santander:2002-2011|football-data:Santander:1993-2011|ogol:Racing Santander:1928-2011
 Rayo Vallecano,,Madri,ESP,engsoccerdata:Rayo Vallecano:1977-2024|espn:Rayo Vallecano:2001-2025|football-data:Vallecano:1993-2025|ogol:Rayo Vallecano:1977-2025
-Betis,,Sevilha,ESP,engsoccerdata:Real Betis:1932-2024|espn:Real Betis:2001-2025|football-data:Betis:1994-2025|ogol:Real Betis:1932-2025
+Betis,,Sevilha,ESP,engsoccerdata:Real Betis:1932-2024|espn:Real Betis:2001-2025|football-data:Betis:1994-2025|ogol:Real Betis:1932-2025|epoca:Betis Balompié:1931/32-1939/40
 Real Burgos,,Burgos,ESP,engsoccerdata:Real Burgos:1990-1992|ogol:Real Burgos:1990-1992
 Jaén,,Jaén,ESP,engsoccerdata:Real Jaen:1953-1957|ogol:Real Jaén:1953-1957
-Real Madrid,,Madri,ESP,engsoccerdata:Real Madrid:1928-2024|espn:Real Madrid:2001-2025|football-data:Real Madrid:1993-2025|ogol:Madrid CF:1931-1939|ogol:Real Madrid:1928-2025
+Real Madrid,,Madri,ESP,engsoccerdata:Real Madrid:1928-2024|espn:Real Madrid:2001-2025|football-data:Real Madrid:1993-2025|ogol:Madrid CF:1931-1939|ogol:Real Madrid:1928-2025|epoca:Madrid FC:1931/32-1939/40
 Murcia,,Múrcia,ESP,engsoccerdata:Real Murcia:1940-2007|espn:Real Murcia:2003-2007|football-data:Murcia:2003-2007|ogol:Real Murcia:1940-2007
 Real Oviedo,,Oviedo,ESP,engsoccerdata:Real Oviedo:1933-2000|espn:Real Oviedo:2025|football-data:Oviedo:1993-2025|ogol:Real Oviedo:1933-2025
-Real Sociedad,,San Sebastián,ESP,engsoccerdata:Real Sociedad:1928-2024|espn:Real Sociedad:2001-2025|football-data:Sociedad:1993-2025|ogol:Real Sociedad:1928-2025
+Real Sociedad,,San Sebastián,ESP,engsoccerdata:Real Sociedad:1928-2024|espn:Real Sociedad:2001-2025|football-data:Sociedad:1993-2025|ogol:Real Sociedad:1928-2025|epoca:Donostia:1931/32-1939/40
 Real Unión,,Irún,ESP,engsoccerdata:Real Union:1928-1931|ogol:Real Unión:1928-1931
 Valladolid,,Valladolid,ESP,engsoccerdata:Real Valladolid:1948-2024|espn:Real Valladolid:2001-2024|football-data:Valladolid:1993-2024|ogol:Valladolid:1948-2024
 Zaragoza,,Zaragoza,ESP,engsoccerdata:Real Zaragoza:1939-2012|espn:Real Zaragoza:2001-2012|football-data:Zaragoza:1993-2012|ogol:Real Zaragoza:1939-2012

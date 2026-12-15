@@ -1413,7 +1413,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-08-0157,Wacker Innsbruck (2002),Michael Madl,57,,amarelo,ESPN
 2007-08-0158,Rheindorf Altach,Leonardo Da Silva Ferreira,54,,amarelo,ESPN
 2007-08-0158,Mattersburg,Markus Schmidt,62,,amarelo,ESPN
-2007-08-0158,Mattersburg,Patrick Burger,81,,amarelo,ESPN
+2007-08-0158,Mattersburg,Patrick Bürger,81,,amarelo,ESPN
 2007-08-0159,Austria Viena,Jacek Bak,0,,amarelo,ESPN
 2007-08-0159,Austria Viena,Rubin Okotie,72,,amarelo,ESPN
 2007-08-0159,Sturm Graz,Sebastien Prodl,83,,amarelo,ESPN
@@ -1820,7 +1820,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0072,Red Bull Salzburg,Barry Opdam,73,,amarelo,ESPN
 2008-09-0072,Red Bull Salzburg,Anis Boussaidi,81,,amarelo,ESPN
 2008-09-0073,Rheindorf Altach,Alexander Guem,28,,amarelo,ESPN
-2008-09-0073,Rheindorf Altach,Ailton,42,,amarelo,ESPN
+2008-09-0073,Rheindorf Altach,Aílton,42,,amarelo,ESPN
 2008-09-0073,Mattersburg,Alexander Pollhuber,44,,amarelo,ESPN
 2008-09-0073,Rheindorf Altach,Fernando Carreno,52,,amarelo,ESPN
 2008-09-0073,Mattersburg,Manuel Seidl,55,,amarelo,ESPN
@@ -1920,7 +1920,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-09-0097,Rheindorf Altach,Daniel Sereinig,27,,amarelo,ESPN
 2008-09-0097,Rheindorf Altach,Dennis Mimm,51,,amarelo,ESPN
 2008-09-0097,Rheindorf Altach,Andreas Michl,64,,amarelo,ESPN
-2008-09-0097,Rheindorf Altach,Ailton,84,,amarelo,ESPN
+2008-09-0097,Rheindorf Altach,Aílton,84,,amarelo,ESPN
 2008-09-0099,Mattersburg,Ilco Naumoski,31,,amarelo,ESPN
 2008-09-0099,Red Bull Salzburg,Somen Tchoyi,32,,amarelo,ESPN
 2008-09-0099,Mattersburg,Ilco Naumoski,38,,vermelho,ESPN
@@ -3203,7 +3203,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0006,SV Ried,Jan Marc Riegler,22,,amarelo,ESPN
 2010-11-0006,Mattersburg,Robert Waltner,48,,amarelo,ESPN
 2010-11-0006,Mattersburg,Nedejko Malic,66,,vermelho,ESPN
-2010-11-0006,Mattersburg,Patrick Burger,72,,amarelo,ESPN
+2010-11-0006,Mattersburg,Patrick Bürger,72,,amarelo,ESPN
 2010-11-0006,SV Ried,Thomas Schrammel,76,,amarelo,ESPN
 2010-11-0006,SV Ried,Ignacio Nacho,77,,amarelo,ESPN
 2010-11-0007,Kapfenberger SV,Dominique Taboga,55,,amarelo,ESPN
@@ -3214,10 +3214,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0009,SC Wiener Neustadt,Mario Reiter,61,,amarelo,ESPN
 2010-11-0009,SC Wiener Neustadt,Saso Fornezzi,73,,amarelo,ESPN
 2010-11-0009,SC Wiener Neustadt,Mario Reiter,75,,vermelho,ESPN
-2010-11-0010,Mattersburg,Alois Holler,15,,amarelo,ESPN
+2010-11-0010,Mattersburg,Alois Höller,15,,amarelo,ESPN
 2010-11-0010,Mattersburg,Anton Pauschenwein,27,,amarelo,ESPN
 2010-11-0010,Mattersburg,Patrick Farkas,49,,amarelo,ESPN
-2010-11-0010,Mattersburg,Patrick Burger,65,,amarelo,ESPN
+2010-11-0010,Mattersburg,Patrick Bürger,65,,amarelo,ESPN
 2010-11-0010,Mattersburg,Markus Schmidt,90,,amarelo,ESPN
 2010-11-0010,Kapfenberger SV,Dominique Taboga,90,,amarelo,ESPN
 2010-11-0010,Kapfenberger SV,David Sencar,90,,vermelho,ESPN
@@ -3240,7 +3240,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0015,Kapfenberger SV,Ralph Spirk,77,,amarelo,ESPN
 2010-11-0015,LASK,Rene Aufhauser,88,,amarelo,ESPN
 2010-11-0016,Wacker Innsbruck (2002),Boris Prokopic,22,,amarelo,ESPN
-2010-11-0016,Mattersburg,Patrick Burger,24,,amarelo,ESPN
+2010-11-0016,Mattersburg,Patrick Bürger,24,,amarelo,ESPN
 2010-11-0016,Mattersburg,Markus Schmidt,58,,amarelo,ESPN
 2010-11-0017,SC Wiener Neustadt,Tomas Simkovic,38,,amarelo,ESPN
 2010-11-0017,SC Wiener Neustadt,Guido Burgstaller,57,,amarelo,ESPN
@@ -3265,7 +3265,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0023,Mattersburg,Nedejko Malic,53,,amarelo,ESPN
 2010-11-0023,Rapid Viena,Tanju Kayman,60,,amarelo,ESPN
 2010-11-0023,Mattersburg,Michael Morz,72,,amarelo,ESPN
-2010-11-0023,Mattersburg,Alois Holler,87,,amarelo,ESPN
+2010-11-0023,Mattersburg,Alois Höller,87,,amarelo,ESPN
 2010-11-0023,Rapid Viena,Hamdi Salihi,90,,amarelo,ESPN
 2010-11-0023,Mattersburg,Markus Schmidt,90,,amarelo,ESPN
 2010-11-0024,Mattersburg,Michael Morz,34,,amarelo,ESPN
@@ -3295,7 +3295,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0031,Sturm Graz,Joachim Standfest,39,,amarelo,ESPN
 2010-11-0031,Mattersburg,Manuel Seidl,40,,amarelo,ESPN
 2010-11-0031,Sturm Graz,Andreas Holzl,45,,amarelo,ESPN
-2010-11-0031,Mattersburg,Alois Holler,65,,amarelo,ESPN
+2010-11-0031,Mattersburg,Alois Höller,65,,amarelo,ESPN
 2010-11-0031,Mattersburg,Markus Schmidt,69,,amarelo,ESPN
 2010-11-0032,SV Ried,Hubert Auer,58,,vermelho,ESPN
 2010-11-0032,SV Ried,Mark Prettenthaler,72,,amarelo,ESPN
@@ -3403,12 +3403,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0054,Austria Viena,Marko Stankovic,18,,amarelo,ESPN
 2010-11-0054,LASK,Thomas Piermayr,29,,amarelo,ESPN
 2010-11-0055,Sturm Graz,Thomas Burgstaller,47,,amarelo,ESPN
-2010-11-0056,Mattersburg,Alois Holler,25,,amarelo,ESPN
+2010-11-0056,Mattersburg,Alois Höller,25,,amarelo,ESPN
 2010-11-0056,Mattersburg,Alexander Pollhuber,63,,amarelo,ESPN
 2010-11-0056,SV Ried,Anel Hadzic,67,,amarelo,ESPN
-2010-11-0056,Mattersburg,Alois Holler,68,,vermelho,ESPN
+2010-11-0056,Mattersburg,Alois Höller,68,,vermelho,ESPN
 2010-11-0056,Mattersburg,Thomas,72,,amarelo,ESPN
-2010-11-0056,Mattersburg,Patrick Burger,77,,amarelo,ESPN
+2010-11-0056,Mattersburg,Patrick Bürger,77,,amarelo,ESPN
 2010-11-0057,Rapid Viena,Tanju Kayman,25,,amarelo,ESPN
 2010-11-0057,SC Wiener Neustadt,Christian Thonhofer,35,,amarelo,ESPN
 2010-11-0057,SC Wiener Neustadt,Patrick Wolf,41,,amarelo,ESPN
@@ -3464,11 +3464,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0072,Mattersburg,Alexander Pollhuber,27,,amarelo,ESPN
 2010-11-0072,Rapid Viena,Markus Heikkinen,32,,amarelo,ESPN
 2010-11-0072,Mattersburg,Manuel Seidl,45,,amarelo,ESPN
-2010-11-0072,Mattersburg,Patrick Burger,45,,amarelo,ESPN
+2010-11-0072,Mattersburg,Patrick Bürger,45,,amarelo,ESPN
 2010-11-0072,Mattersburg,P Chrappan,46,,amarelo,ESPN
 2010-11-0072,Mattersburg,Alexander Pollhuber,60,,vermelho,ESPN
 2010-11-0072,Mattersburg,Dominik Doleschal,71,,amarelo,ESPN
-2010-11-0072,Mattersburg,Patrick Burger,80,,vermelho,ESPN
+2010-11-0072,Mattersburg,Patrick Bürger,80,,vermelho,ESPN
 2010-11-0072,Rapid Viena,Tanju Kayman,87,,amarelo,ESPN
 2010-11-0072,Mattersburg,Thomas Borenitsch,90,,amarelo,ESPN
 2010-11-0073,SC Wiener Neustadt,Hannes Aigner,21,,amarelo,ESPN
@@ -3497,7 +3497,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0077,Mattersburg,Patrick Farkas,37,,amarelo,ESPN
 2010-11-0077,Mattersburg,Stefan Ilsanker,39,,amarelo,ESPN
 2010-11-0077,Red Bull Salzburg,Jakob Jantscher,57,,vermelho,ESPN
-2010-11-0077,Mattersburg,Alois Holler,67,,amarelo,ESPN
+2010-11-0077,Mattersburg,Alois Höller,67,,amarelo,ESPN
 2010-11-0077,Mattersburg,Manuel Seidl,70,,amarelo,ESPN
 2010-11-0077,Red Bull Salzburg,Simon Cziommer,82,,amarelo,ESPN
 2010-11-0077,Mattersburg,Stefan Ilsanker,82,,vermelho,ESPN
@@ -3527,7 +3527,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0083,Sturm Graz,Patrick Mevoungou,22,,amarelo,ESPN
 2010-11-0083,Sturm Graz,Dominik Purcher,28,,amarelo,ESPN
 2010-11-0083,Sturm Graz,Manuel Weber,55,,amarelo,ESPN
-2010-11-0083,Mattersburg,Alois Holler,87,,amarelo,ESPN
+2010-11-0083,Mattersburg,Alois Höller,87,,amarelo,ESPN
 2010-11-0084,Wacker Innsbruck (2002),Fabian Koch,40,,amarelo,ESPN
 2010-11-0084,SV Ried,Regueiro Ivan Carril,84,,amarelo,ESPN
 2010-11-0085,Rapid Viena,Yasin Pehlivan,22,,amarelo,ESPN
@@ -3558,8 +3558,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0091,Kapfenberger SV,Umut Kocin,42,,amarelo,ESPN
 2010-11-0091,LASK,Gernot Trauner,90,,amarelo,ESPN
 2010-11-0092,Austria Viena,Aleksandar Dragovic,22,,amarelo,ESPN
-2010-11-0092,Mattersburg,Alois Holler,42,,amarelo,ESPN
-2010-11-0092,Mattersburg,Patrick Burger,52,,amarelo,ESPN
+2010-11-0092,Mattersburg,Alois Höller,42,,amarelo,ESPN
+2010-11-0092,Mattersburg,Patrick Bürger,52,,amarelo,ESPN
 2010-11-0092,Austria Viena,Aleksandar Dragovic,59,,vermelho,ESPN
 2010-11-0092,Austria Viena,Peter Hlinka,67,,amarelo,ESPN
 2010-11-0093,Rapid Viena,Ragnvald Soma,58,,amarelo,ESPN
@@ -3632,7 +3632,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0110,Mattersburg,Alexander Pollhuber,25,,amarelo,ESPN
 2010-11-0110,Mattersburg,Markus Schmidt,28,,amarelo,ESPN
 2010-11-0110,Rapid Viena,Atdhe Nuhiu,28,,amarelo,ESPN
-2010-11-0110,Mattersburg,Alois Holler,40,,amarelo,ESPN
+2010-11-0110,Mattersburg,Alois Höller,40,,amarelo,ESPN
 2010-11-0110,Rapid Viena,Ragnvald Soma,50,,amarelo,ESPN
 2010-11-0110,Rapid Viena,Markus Katzer,55,,amarelo,ESPN
 2010-11-0111,Austria Viena,Zlatko Junuzovic,60,,amarelo,ESPN
@@ -3675,7 +3675,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0120,Kapfenberger SV,Dieter Elsneg,71,,amarelo,ESPN
 2010-11-0121,LASK,Adriane Tenesor,62,,amarelo,ESPN
 2010-11-0121,Wacker Innsbruck (2002),Miran Burgic,75,,amarelo,ESPN
-2010-11-0122,Mattersburg,Alois Holler,48,,amarelo,ESPN
+2010-11-0122,Mattersburg,Alois Höller,48,,amarelo,ESPN
 2010-11-0122,Kapfenberger SV,Markus Felfernig,50,,amarelo,ESPN
 2010-11-0122,Kapfenberger SV,Thomas Schonberger,67,,amarelo,ESPN
 2010-11-0122,Mattersburg,Ivan Parlov,90,,amarelo,ESPN
@@ -3731,7 +3731,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0132,Wacker Innsbruck (2002),Andreas Bammer,90,,vermelho,ESPN
 2010-11-0132,Wacker Innsbruck (2002),Ernst Obster,90,,vermelho,ESPN
 2010-11-0133,Mattersburg,Ivan Parlov,15,,amarelo,ESPN
-2010-11-0133,Mattersburg,Patrick Burger,80,,amarelo,ESPN
+2010-11-0133,Mattersburg,Patrick Bürger,80,,amarelo,ESPN
 2010-11-0133,Mattersburg,Ronald Spuller,82,,amarelo,ESPN
 2010-11-0133,SV Ried,Jan Marc Riegler,85,,amarelo,ESPN
 2010-11-0134,Sturm Graz,Patrick Wolf,4,,amarelo,ESPN
@@ -3839,7 +3839,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0158,Wacker Innsbruck (2002),Harold Planer,25,,amarelo,ESPN
 2010-11-0158,Mattersburg,Ilco Naumoski,28,,amarelo,ESPN
 2010-11-0158,Mattersburg,Manuel Seidl,73,,amarelo,ESPN
-2010-11-0158,Mattersburg,Alois Holler,90,,amarelo,ESPN
+2010-11-0158,Mattersburg,Alois Höller,90,,amarelo,ESPN
 2010-11-0159,SC Wiener Neustadt,Andreas Schicker,28,,amarelo,ESPN
 2010-11-0159,SC Wiener Neustadt,Michael Madl,37,,amarelo,ESPN
 2010-11-0159,Red Bull Salzburg,Jakob Jantscher,38,,amarelo,ESPN
@@ -3856,7 +3856,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0161,Red Bull Salzburg,Ibrahim Sekagya,90,,amarelo,ESPN
 2010-11-0162,Mattersburg,Nedejko Malic,42,,amarelo,ESPN
 2010-11-0162,Mattersburg,Patrick Farkas,51,,amarelo,ESPN
-2010-11-0162,Mattersburg,Patrick Burger,72,,amarelo,ESPN
+2010-11-0162,Mattersburg,Patrick Bürger,72,,amarelo,ESPN
 2010-11-0162,Rapid Viena,Markus Heikkinen,80,,amarelo,ESPN
 2010-11-0162,Mattersburg,Stefan Ilsanker,81,,amarelo,ESPN
 2010-11-0162,Rapid Viena,Stefan Hoffmann,90,,amarelo,ESPN
@@ -3908,14 +3908,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-11-0170,Mattersburg,Lukas Rath,44,,amarelo,ESPN
 2010-11-0170,Red Bull Salzburg,Gerhard Tremmel,45,,amarelo,ESPN
 2010-11-0170,Mattersburg,Manuel Seidl,46,,amarelo,ESPN
-2010-11-0170,Mattersburg,Alois Holler,73,,amarelo,ESPN
+2010-11-0170,Mattersburg,Alois Höller,73,,amarelo,ESPN
 2010-11-0170,Red Bull Salzburg,Christoph Leitgeb,84,,amarelo,ESPN
 2010-11-0171,Kapfenberger SV,Stefan Erkinger,20,,amarelo,ESPN
 2010-11-0171,Kapfenberger SV,Dieter Elsneg,24,,amarelo,ESPN
 2010-11-0171,Mattersburg,Alexander Pollhuber,62,,amarelo,ESPN
 2010-11-0171,Kapfenberger SV,David Sencar,71,,amarelo,ESPN
 2010-11-0171,Kapfenberger SV,Robert Gucher,76,,amarelo,ESPN
-2010-11-0171,Mattersburg,Thorsten Rocher,90,,amarelo,ESPN
+2010-11-0171,Mattersburg,Thorsten Röcher,90,,amarelo,ESPN
 2010-11-0173,SV Ried,Thomas Reifeltshammer,19,,amarelo,ESPN
 2010-11-0173,Red Bull Salzburg,Milan Dudic,55,,amarelo,ESPN
 2010-11-0173,Red Bull Salzburg,Eulogio Zarate,56,,amarelo,ESPN
@@ -4078,7 +4078,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0163,Rheindorf Altach,Patrick Seeger,80,,amarelo,ESPN
 2014-15-0164,Sturm Graz,Simon Piesinger,13,,amarelo,ESPN
 2014-15-0164,Sturm Graz,Martin Ehrenreich,30,,amarelo,ESPN
-2014-15-0164,Wolfsberger AC,Boris Huttenbrenner,61,,amarelo,ESPN
+2014-15-0164,Wolfsberger AC,Boris Hüttenbrenner,61,,amarelo,ESPN
 2014-15-0164,Sturm Graz,Daniel Offenbacher,84,,amarelo,ESPN
 2014-15-0164,Wolfsberger AC,Christian Dobnik,89,,amarelo,ESPN
 2014-15-0165,Austria Viena,Markus Suttner,22,,amarelo,ESPN
@@ -4088,13 +4088,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0166,SV Ried,Marcel Ziegl,26,,amarelo,ESPN
 2014-15-0166,Rheindorf Altach,Patrick Seeger,55,,amarelo,ESPN
 2014-15-0166,SV Ried,Stefan Lainer,57,,amarelo,ESPN
-2014-15-0166,SV Ried,Thomas Froschl,59,,amarelo,ESPN
+2014-15-0166,SV Ried,Thomas Fröschl,59,,amarelo,ESPN
 2014-15-0166,Rheindorf Altach,Puentenueva Ortiz Cesar,63,,amarelo,ESPN
 2014-15-0166,Rheindorf Altach,Felix Roth,77,,amarelo,ESPN
 2014-15-0166,SV Ried,Harald Pichler,83,,amarelo,ESPN
 2014-15-0167,Admira Wacker,Eldis Bajrami,56,,amarelo,ESPN
 2014-15-0167,Austria Viena,Christian Ramsebner,73,,amarelo,ESPN
-2014-15-0167,Admira Wacker,Jorg Siebenhandl,90,3,amarelo,ESPN
+2014-15-0167,Admira Wacker,Jörg Siebenhandl,90,3,amarelo,ESPN
 2014-15-0168,Wolfsberger AC,Dario Baldauf,6,,amarelo,ESPN
 2014-15-0168,Wolfsberger AC,Peter Tschernegg,52,,amarelo,ESPN
 2014-15-0168,Wolfsberger AC,Daniel Drescher,65,,amarelo,ESPN
@@ -4135,7 +4135,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-15-0177,Admira Wacker,Toni Vastic,82,,amarelo,ESPN
 2014-15-0179,Sturm Graz,Anel Hadzic,24,,amarelo,ESPN
 2014-15-0179,SV Ried,Thomas Reifeltshammer,83,,amarelo,ESPN
-2014-15-0180,Wolfsberger AC,Boris Huttenbrenner,44,,amarelo,ESPN
+2014-15-0180,Wolfsberger AC,Boris Hüttenbrenner,44,,amarelo,ESPN
 2014-15-0180,Rapid Viena,Maximilian Hofmann,75,,amarelo,ESPN
 2015-16-0001,Grödig,Roman Wallner,35,,amarelo,ESPN
 2015-16-0001,Rheindorf Altach,Patrick Salomon,61,,amarelo,ESPN
@@ -4189,7 +4189,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0014,Rapid Viena,Florian Kainz,70,,amarelo,ESPN
 2015-16-0014,Rapid Viena,Christopher Dibon,78,,amarelo,ESPN
 2015-16-0014,Wolfsberger AC,Ynclan Jacobo,90,4,amarelo,ESPN
-2015-16-0015,Rheindorf Altach,Lukas Jager,26,,amarelo,ESPN
+2015-16-0015,Rheindorf Altach,Lukas Jäger,26,,amarelo,ESPN
 2015-16-0015,Sturm Graz,Lukas Spendlhofer,57,,amarelo,ESPN
 2015-16-0015,Sturm Graz,Bright Edomwonyi,89,,amarelo,ESPN
 2015-16-0016,Red Bull Salzburg,Stefan Lainer,40,,amarelo,ESPN
@@ -4220,7 +4220,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0022,Mattersburg,Fran,18,,vermelho,ESPN
 2015-16-0023,Rheindorf Altach,Daniel Luxbacher,26,,amarelo,ESPN
 2015-16-0023,Rheindorf Altach,Martin Harrer,30,,amarelo,ESPN
-2015-16-0023,Rheindorf Altach,Lukas Jager,51,,amarelo,ESPN
+2015-16-0023,Rheindorf Altach,Lukas Jäger,51,,amarelo,ESPN
 2015-16-0023,Red Bull Salzburg,David Doona Atanga,66,,amarelo,ESPN
 2015-16-0023,Rheindorf Altach,Puentenueva Ortiz Cesar,73,,amarelo,ESPN
 2015-16-0023,Rheindorf Altach,Boris Prokopic,76,,amarelo,ESPN
@@ -4229,13 +4229,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0024,Wolfsberger AC,Peter Tschernegg,55,,amarelo,ESPN
 2015-16-0024,Grödig,Daniel Schutz,55,,amarelo,ESPN
 2015-16-0024,Wolfsberger AC,Michael Sollbauer,55,,amarelo,ESPN
-2015-16-0024,Wolfsberger AC,Thomas Zundel,57,,amarelo,ESPN
+2015-16-0024,Wolfsberger AC,Thomas Zündel,57,,amarelo,ESPN
 2015-16-0024,Wolfsberger AC,Ynclan Jacobo,76,,amarelo,ESPN
-2015-16-0026,Mattersburg,Alois Holler,17,,amarelo,ESPN
+2015-16-0026,Mattersburg,Alois Höller,17,,amarelo,ESPN
 2015-16-0026,Mattersburg,Patrick Farkas,40,,amarelo,ESPN
 2015-16-0026,Wolfsberger AC,Manuel Seidl,51,,amarelo,ESPN
 2015-16-0026,Wolfsberger AC,Peter Tschernegg,54,,amarelo,ESPN
-2015-16-0026,Wolfsberger AC,Boris Huttenbrenner,67,,amarelo,ESPN
+2015-16-0026,Wolfsberger AC,Boris Hüttenbrenner,67,,amarelo,ESPN
 2015-16-0026,Wolfsberger AC,Manuel Seidl,70,,vermelho,ESPN
 2015-16-0026,Mattersburg,Nedejko Malic,87,,amarelo,ESPN
 2015-16-0027,Grödig,Harald Pichler,66,,amarelo,ESPN
@@ -4291,7 +4291,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0035,Rheindorf Altach,Patrick Salomon,90,4,amarelo,ESPN
 2015-16-0036,Wolfsberger AC,Manuel Weber,24,,amarelo,ESPN
 2015-16-0036,Admira Wacker,Christoph Schosswendtner,37,,amarelo,ESPN
-2015-16-0036,Wolfsberger AC,Issiaka Ouedraogo,56,,amarelo,ESPN
+2015-16-0036,Wolfsberger AC,Issiaka Ouédraogo,56,,amarelo,ESPN
 2015-16-0036,Admira Wacker,Christoph Schosswendtner,78,,vermelho,ESPN
 2015-16-0037,SV Ried,Oliver Kragl,20,,amarelo,ESPN
 2015-16-0037,SV Ried,Thomas Reifeltshammer,26,,amarelo,ESPN
@@ -4310,7 +4310,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0040,Sturm Graz,Donis Avdijaj,63,,amarelo,ESPN
 2015-16-0040,Sturm Graz,Michael Madl,79,,amarelo,ESPN
 2015-16-0040,Mattersburg,Nedejko Malic,83,,amarelo,ESPN
-2015-16-0040,Mattersburg,Alois Holler,88,,amarelo,ESPN
+2015-16-0040,Mattersburg,Alois Höller,88,,amarelo,ESPN
 2015-16-0041,Grödig,Sandro Djuric,14,,amarelo,ESPN
 2015-16-0041,Grödig,Harald Pichler,27,,amarelo,ESPN
 2015-16-0041,Mattersburg,Thorsten Mahrer,88,,amarelo,ESPN
@@ -4318,7 +4318,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0041,Grödig,Benjamin Sulimani,90,2,amarelo,ESPN
 2015-16-0042,Rheindorf Altach,Philipp Netzer,42,,amarelo,ESPN
 2015-16-0042,SV Ried,Petar Filipovic,67,,amarelo,ESPN
-2015-16-0042,Rheindorf Altach,Lukas Jager,87,,amarelo,ESPN
+2015-16-0042,Rheindorf Altach,Lukas Jäger,87,,amarelo,ESPN
 2015-16-0043,Sturm Graz,Josip Tadic,83,,amarelo,ESPN
 2015-16-0044,Red Bull Salzburg,Valon Berisha,13,,amarelo,ESPN
 2015-16-0044,Wolfsberger AC,Stefan Palla,43,,amarelo,ESPN
@@ -4328,7 +4328,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0045,Rapid Viena,Stefan Hoffmann,36,,amarelo,ESPN
 2015-16-0045,Admira Wacker,Markus Blutsch,41,,amarelo,ESPN
 2015-16-0046,Wolfsberger AC,Michael Berger,80,,amarelo,ESPN
-2015-16-0046,Wolfsberger AC,Boris Huttenbrenner,89,,amarelo,ESPN
+2015-16-0046,Wolfsberger AC,Boris Hüttenbrenner,89,,amarelo,ESPN
 2015-16-0047,Red Bull Salzburg,Naby Keïta,2,,amarelo,ESPN
 2015-16-0048,Grödig,Lucas Venuto,19,,amarelo,ESPN
 2015-16-0048,Grödig,Martin Rasner,70,,amarelo,ESPN
@@ -4350,7 +4350,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0051,Sturm Graz,Michael Madl,53,,amarelo,ESPN
 2015-16-0051,Grödig,Sandro Djuric,73,,amarelo,ESPN
 2015-16-0051,Grödig,Roman Kerschbaum,89,,amarelo,ESPN
-2015-16-0052,Mattersburg,Alois Holler,66,,amarelo,ESPN
+2015-16-0052,Mattersburg,Alois Höller,66,,amarelo,ESPN
 2015-16-0052,Admira Wacker,Dániel Tóth,73,,amarelo,ESPN
 2015-16-0053,Rheindorf Altach,Alexander Pollhuber,32,,amarelo,ESPN
 2015-16-0053,Rheindorf Altach,Martin Harrer,37,,amarelo,ESPN
@@ -4381,7 +4381,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0057,Admira Wacker,Rene Schicker,73,,amarelo,ESPN
 2015-16-0058,Mattersburg,Jano,39,,amarelo,ESPN
 2015-16-0058,Mattersburg,Nedejko Malic,49,,amarelo,ESPN
-2015-16-0058,Mattersburg,Thorsten Rocher,50,,amarelo,ESPN
+2015-16-0058,Mattersburg,Thorsten Röcher,50,,amarelo,ESPN
 2015-16-0058,SV Ried,Petar Filipovic,67,,amarelo,ESPN
 2015-16-0058,SV Ried,Bernhard Janeczek,83,,amarelo,ESPN
 2015-16-0059,Rheindorf Altach,Hannes Aigner,56,,amarelo,ESPN
@@ -4390,16 +4390,16 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0061,Grödig,Daniel Schutz,19,,amarelo,ESPN
 2015-16-0061,Grödig,Lukas Denner,55,,amarelo,ESPN
 2015-16-0061,Grödig,Roman Wallner,90,4,amarelo,ESPN
-2015-16-0062,Mattersburg,Thorsten Rocher,22,,amarelo,ESPN
+2015-16-0062,Mattersburg,Thorsten Röcher,22,,amarelo,ESPN
 2015-16-0062,Rheindorf Altach,Christian Schilling,24,,amarelo,ESPN
 2015-16-0062,Mattersburg,Patrick Farkas,31,,amarelo,ESPN
 2015-16-0062,Rheindorf Altach,Emanuel Schreiner,32,,amarelo,ESPN
-2015-16-0062,Rheindorf Altach,Lukas Jager,44,,amarelo,ESPN
+2015-16-0062,Rheindorf Altach,Lukas Jäger,44,,amarelo,ESPN
 2015-16-0062,Rheindorf Altach,Alexander Pollhuber,52,,amarelo,ESPN
 2015-16-0062,Rheindorf Altach,Andreas Lukse,53,,amarelo,ESPN
 2015-16-0062,Rheindorf Altach,Alexander Pollhuber,74,,vermelho,ESPN
 2015-16-0063,Wolfsberger AC,Christoph Rabitsch,31,,amarelo,ESPN
-2015-16-0063,Wolfsberger AC,Thomas Zundel,45,,amarelo,ESPN
+2015-16-0063,Wolfsberger AC,Thomas Zündel,45,,amarelo,ESPN
 2015-16-0063,Sturm Graz,Michael Madl,80,,amarelo,ESPN
 2015-16-0063,Wolfsberger AC,Daniel Drescher,86,,amarelo,ESPN
 2015-16-0064,Austria Viena,Christoph Martschinko,33,,amarelo,ESPN
@@ -4415,7 +4415,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0066,Grödig,Timo Brauer,38,,amarelo,ESPN
 2015-16-0066,Wolfsberger AC,Joachim Standfest,52,,amarelo,ESPN
 2015-16-0066,Wolfsberger AC,Dario Baldauf,81,,amarelo,ESPN
-2015-16-0066,Wolfsberger AC,Boris Huttenbrenner,90,3,amarelo,ESPN
+2015-16-0066,Wolfsberger AC,Boris Hüttenbrenner,90,3,amarelo,ESPN
 2015-16-0067,Sturm Graz,Simon Piesinger,56,,amarelo,ESPN
 2015-16-0067,Sturm Graz,Thorsten Schick,77,,amarelo,ESPN
 2015-16-0067,Sturm Graz,Lukas Spendlhofer,79,,amarelo,ESPN
@@ -4435,7 +4435,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0071,Rheindorf Altach,Dominik Hofbauer,45,,amarelo,ESPN
 2015-16-0071,Rheindorf Altach,Jan Zwischenbrugger,65,,amarelo,ESPN
 2015-16-0071,Admira Wacker,Thomas Ebner,71,,amarelo,ESPN
-2015-16-0071,Rheindorf Altach,Lukas Jager,73,,amarelo,ESPN
+2015-16-0071,Rheindorf Altach,Lukas Jäger,73,,amarelo,ESPN
 2015-16-0072,Austria Viena,Raphael Holzhauser,37,,amarelo,ESPN
 2015-16-0072,Red Bull Salzburg,Jonathan Paulo Miranda,38,,amarelo,ESPN
 2015-16-0072,Austria Viena,Philipp Zulechner,53,,amarelo,ESPN
@@ -4446,7 +4446,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0073,SV Ried,Gernot Trauner,70,,amarelo,ESPN
 2015-16-0073,Sturm Graz,Anel Hadzic,74,,amarelo,ESPN
 2015-16-0074,Mattersburg,Manuel Prietl,31,,amarelo,ESPN
-2015-16-0074,Wolfsberger AC,Thomas Zundel,55,,amarelo,ESPN
+2015-16-0074,Wolfsberger AC,Thomas Zündel,55,,amarelo,ESPN
 2015-16-0074,Wolfsberger AC,Ynclan Jacobo,86,,amarelo,ESPN
 2015-16-0074,Mattersburg,Markus Kuster,90,7,amarelo,ESPN
 2015-16-0075,Grödig,Lucas Venuto,16,,amarelo,ESPN
@@ -4464,7 +4464,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0077,Rapid Viena,Stefan Schwab,86,,amarelo,ESPN
 2015-16-0078,Wolfsberger AC,Michael Sollbauer,53,,amarelo,ESPN
 2015-16-0078,Rheindorf Altach,Louis Ngwat-Mahop,60,,amarelo,ESPN
-2015-16-0078,Wolfsberger AC,Boris Huttenbrenner,87,,amarelo,ESPN
+2015-16-0078,Wolfsberger AC,Boris Hüttenbrenner,87,,amarelo,ESPN
 2015-16-0079,Grödig,Matthias Maak,19,,amarelo,ESPN
 2015-16-0079,SV Ried,Denis Streker,34,,amarelo,ESPN
 2015-16-0079,Grödig,Sandro Djuric,45,3,amarelo,ESPN
@@ -4484,11 +4484,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-16-0081,Grödig,Pirmin Strasser,90,3,amarelo,ESPN
 2015-16-0082,Sturm Graz,Michael Madl,55,,amarelo,ESPN
 2015-16-0082,Sturm Graz,Charalambos Lykogiannis,77,,amarelo,ESPN
-2015-16-0082,Mattersburg,Patrick Burger,84,,amarelo,ESPN
-2015-16-0082,Mattersburg,Alois Holler,90,3,amarelo,ESPN
-2015-16-0083,Wolfsberger AC,Boris Huttenbrenner,20,,amarelo,ESPN
+2015-16-0082,Mattersburg,Patrick Bürger,84,,amarelo,ESPN
+2015-16-0082,Mattersburg,Alois Höller,90,3,amarelo,ESPN
+2015-16-0083,Wolfsberger AC,Boris Hüttenbrenner,20,,amarelo,ESPN
 2015-16-0083,Admira Wacker,Philipp Malicsek,26,,amarelo,ESPN
-2015-16-0083,Wolfsberger AC,Issiaka Ouedraogo,65,,amarelo,ESPN
+2015-16-0083,Wolfsberger AC,Issiaka Ouédraogo,65,,amarelo,ESPN
 2015-16-0084,Rheindorf Altach,Patrick Salomon,41,,amarelo,ESPN
 2015-16-0084,Rheindorf Altach,Puentenueva Ortiz Cesar,51,,amarelo,ESPN
 2015-16-0084,Rapid Viena,Florian Kainz,61,,amarelo,ESPN

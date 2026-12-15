@@ -607,6 +607,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 - Clubes que o engsoccerdata separa ficam separados: CD Málaga (até 1992) e Málaga (de 1994); AD Almería (1971-1982) e Almería (UD, de 1989); Burgos (CF, 1946-1983) e Real Burgos (1983-1995).
 - ogol e ESPN são casados pelo código do clube, por votação jogo a jogo (mesma data e placar): 61 códigos do ogol e 42 da ESPN.
 - Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv` (ex.: `ogol:Atlético Aviación`).
+- Nome da época (D-03), que o painel mostra nas telas de edição (entradas `epoca:` do `nomes_fonte`, pela es.wikipedia de cada temporada): Atlético de Madrid: Athletic de Madrid (1928/29-1938/39), Athletic Aviación (1939/40), Atlético Aviación (1940/41-1945/46); Athletic Bilbao: Atlético de Bilbao (1940/41-1971/72); Real Madrid: Madrid FC (1931/32-1939/40); Espanyol: Español (1928/29-1994/95); Real Sociedad: Donostia (1931/32-1939/40); Betis: Betis Balompié (1931/32-1939/40).
 
 ## O que não deu para coletar
 

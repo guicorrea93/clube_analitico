@@ -147,6 +147,17 @@ MESA: dict[tuple, tuple] = {
         "nas tabelas (RSSSF, oost43)"),
 }
 
+# nome da época (D-03, AUT1-008): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome do
+# clube, sem os patrocínios (Casino, Wüstenrot, Energie), como a RSSSF e a Wikipédia de cada temporada o escrevem; a
+# Spielgemeinschaft de Innsbruck com o Wattens (1971-1986) pela de.wikipedia ("SSW Innsbruck")
+EPOCAS: dict[str, list[tuple[str, str, str]]] = {
+    "Red Bull Salzburg": [("Austria Salzburg", "1953/54", "2004/05")],
+    "Austria Viena": [("Amateure", "1911/12", "1925/26"), ("Austria/WAC", "1973/74", "1976/77")],
+    "Wacker Innsbruck": [("SSW Innsbruck", "1971/72", "1985/86"), ("Swarovski Tirol", "1986/87", "1991/92"),
+                         ("Tirol Innsbruck", "1993/94", "2001/02")],
+    "Admira Wacker": [("Admira", "1919/20", "1970/71")],
+}
+
 COMPETICAO = {
     "slug": "aut-1", "nome": "Campeonato Austríaco", "nome_curto": "Austríaco", "tipo": "liga", "nivel": 1,
     "pais": "AUT", "pais_nome": "Áustria", "regiao": None, "confederacao": "UEFA",
@@ -1448,7 +1459,9 @@ def main() -> None:
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
-                                  "nomes_fonte": "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))})
+                                  "nomes_fonte": "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
+                                                          + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}"
+                                                             for n, a, b in EPOCAS.get(clubes.exibicao(c), [])])})
     tab["paises"] = [{"codigo": "AUT", "nome": "Áustria", "confederacao": "UEFA"}]
     tab["artilheiros"] = artilheiros(ocorr)
     da_liga = defaultdict(set)
@@ -1507,7 +1520,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "SC Wiener Neustadt (2008) ficam separados. Rapid Viena, First Vienna e Admira Wacker têm o mesmo nome do ger-1.",
         "- Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, "
         "Reichsbahn/Ostbahn, Radenthein): fica o membro da família que está nas tabelas da temporada.",
-        "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
+        "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.",
+        "- Nome da época (D-03), que o painel mostra nas telas de edição (entradas `epoca:` do `nomes_fonte`; sem os "
+        "patrocínios): " + "; ".join(f"{c}: " + ", ".join(f"{n} ({a}-{b})" if a != b else f"{n} ({a})" for n, a, b in v)
+                                     for c, v in EPOCAS.items()) + ".", "",
         "## O que não deu para coletar", "",
         "- **Autores dos gols e cartões** antes da cobertura da ESPN.",
         "- **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).",

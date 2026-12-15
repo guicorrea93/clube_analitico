@@ -175,14 +175,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1902/03: 2º lugar dividido entre Zürich e FC Neuchâtel (empatados no grupo final; o jogo entre eles não foi disputado; RSSSF zwit1903)
 - 1904/05: 2º lugar dividido entre La Chaux-de-Fonds e Young Boys (empatados com 1 ponto no grupo final; RSSSF zwit1905)
-- 1995/96: punições: Grasshopper +22 pontos; Sion +21 pontos; Neuchâtel Xamax +21 pontos; Aarau +14 pontos; Luzern +20 pontos; Basel +15 pontos; Servette +14 pontos; St. Gallen +14 pontos
-- 1996/97: punições: Sion +19 pontos; Neuchâtel Xamax +22 pontos; Grasshopper +20 pontos; Lausanne-Sport +17 pontos; Aarau +18 pontos; St. Gallen +14 pontos; Zürich +14 pontos; Basel +13 pontos
-- 1997/98: punições: Grasshopper +23 pontos; Servette +20 pontos; Lausanne-Sport +21 pontos; Zürich +15 pontos; Sion +15 pontos; St. Gallen +15 pontos; Aarau +18 pontos; Luzern +15 pontos
-- 1998/99: punições: Servette +22 pontos; Grasshopper +19 pontos; Lausanne-Sport +19 pontos; Zürich +19 pontos; Basel +14 pontos; Neuchâtel Xamax +16 pontos; Luzern +14 pontos; St. Gallen +14 pontos
-- 1999/00: punições: St. Gallen +23 pontos; Lausanne-Sport +18 pontos; Basel +19 pontos; Grasshopper +17 pontos; Luzern +14 pontos; Servette +14 pontos; Neuchâtel Xamax +14 pontos; Yverdon-Sport +15 pontos
-- 2000/01: punições: Grasshopper +18 pontos; Lugano +21 pontos; St. Gallen +20 pontos; Basel +17 pontos; Servette +17 pontos; Lausanne-Sport +18 pontos; Sion +16 pontos; Zürich +16 pontos
-- 2001/02: punições: Basel +22 pontos; Grasshopper +19 pontos; Lugano +19 pontos; Servette +17 pontos; Zürich +15 pontos; St. Gallen +18 pontos; Young Boys +16 pontos; Sion +17 pontos
-- 2002/03: punições: Luzern -2 pontos; Grasshopper +25 pontos; Basel +24 pontos; Neuchâtel Xamax +16 pontos; Young Boys +15 pontos; Zürich +16 pontos; Servette +15 pontos; Thun +16 pontos; Wil +16 pontos
+- 1995/96: pontos de partida do grupo final (a metade dos pontos da fase regular): Grasshopper 22; Sion 21; Neuchâtel Xamax 21; Aarau 14; Luzern 20; Basel 15; Servette 14; St. Gallen 14
+- 1996/97: pontos de partida do grupo final (a metade dos pontos da fase regular): Sion 19; Neuchâtel Xamax 22; Grasshopper 20; Lausanne-Sport 17; Aarau 18; St. Gallen 14; Zürich 14; Basel 13
+- 1997/98: pontos de partida do grupo final (a metade dos pontos da fase regular): Grasshopper 23; Servette 20; Lausanne-Sport 21; Zürich 15; Sion 15; St. Gallen 15; Aarau 18; Luzern 15
+- 1998/99: pontos de partida do grupo final (a metade dos pontos da fase regular): Servette 22; Grasshopper 19; Lausanne-Sport 19; Zürich 19; Basel 14; Neuchâtel Xamax 16; Luzern 14; St. Gallen 14
+- 1999/00: pontos de partida do grupo final (a metade dos pontos da fase regular): St. Gallen 23; Lausanne-Sport 18; Basel 19; Grasshopper 17; Luzern 14; Servette 14; Neuchâtel Xamax 14; Yverdon-Sport 15
+- 2000/01: pontos de partida do grupo final (a metade dos pontos da fase regular): Grasshopper 18; Lugano 21; St. Gallen 20; Basel 17; Servette 17; Lausanne-Sport 18; Sion 16; Zürich 16
+- 2001/02: pontos de partida do grupo final (a metade dos pontos da fase regular): Basel 22; Grasshopper 19; Lugano 19; Servette 17; Zürich 15; St. Gallen 18; Young Boys 16; Sion 17
+- 2002/03: punições: Luzern -2 pontos; pontos de partida do grupo final (a metade dos pontos da fase regular): Grasshopper 25; Basel 24; Neuchâtel Xamax 16; Young Boys 15; Zürich 16; Servette 15; Thun 16; Wil 16
 - 2004/05: punições: Servette -3 pontos
 - 2011/12: punições: Sion -36 pontos
 
