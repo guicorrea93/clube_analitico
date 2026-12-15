@@ -86,9 +86,9 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/chi-c
 
 **Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor. Sem cartões; público e estádio só nos jogos ligados à ESPN (a RSSSF não traz).
 
-**ESPN:** jogos ligados a um jogo da ESPN (mesmos clubes, mando e placar; data até 1 dia), de onde vêm hora, estádio, cidade e público; 252 jogos sem data na RSSSF ou na Wikipédia ganharam a da ESPN; 33 datas e 27 mandos trocados pelos da ESPN (o estádio confirma; nota na observação). Por edição: 2014/15: 124 de 125; 2015: 125 de 125; 2016: 54 de 56; 2017: 58 de 61; 2018: 93 de 94; 2019/20: 73 de 75; 2021: 68 de 73; 2022: 84 de 91; 2023: 87 de 88; 2024: 106 de 119; 2025: 125 de 125.
+**ESPN:** jogos ligados a um jogo da ESPN (mesmos clubes, mando e placar; data até 1 dia), de onde vêm hora, estádio, cidade e público; 305 jogos sem data na RSSSF ou na Wikipédia ganharam a da ESPN; 7 datas e 27 mandos trocados pelos da ESPN (o estádio confirma; nota na observação). Por edição: 2014/15: 124 de 125; 2015: 125 de 125; 2016: 54 de 56; 2017: 58 de 61; 2018: 93 de 94; 2019/20: 73 de 75; 2021: 68 de 73; 2022: 84 de 91; 2023: 87 de 88; 2024: 106 de 119; 2025: 125 de 125.
 
-**Datas da Wikipédia em espanhol:** 47 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação).
+**Datas da Wikipédia em espanhol:** 29 jogos que a RSSSF e a ESPN deixam sem data ganharam a da página da edição na Wikipédia (mesmo mandante, visitante e placar; nota na observação).
 
 **Placar diferente da ESPN (4 jogos; mesmos clubes, data até 1 dia; decidir com a Wikipédia em espanhol como 3ª fonte):**
 

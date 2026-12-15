@@ -126,5 +126,8 @@ _POR["2000"].parcial = ("fase de grupos com 65 dos 112 jogos (a RSSSF dá os out
 _POR["2003"].fases = [(r"^Promotion Playoff$", "Fase final")]   # 2003: o grupo final (título e acesso), não um desempate
 _POR["2009"].fases = [(r"^promotion playoff played against", "")]   # 2009: nota no meio do título, não abre fase
 _POR["2017"].classif_tabela = True
+# PAR2-004 (11/12/2026): 2013 sem um jogo (River Plate x 12 de Octubre) em fonte nenhuma: vale a tabela da RSSSF, que é a
+# mesma da Wikipédia em espanhol (Trinidense 3º, Tacuary 4º, Sport Colombia 5º, Independiente CG 6º)
+_POR["2013"].classif_tabela = True
 _POR["2017"].parcial = "só as 9 primeiras rodadas (72 de 240 jogos): a página da Wikipédia em espanhol para aí e a RSSSF só tem a tabela"
 assert len(EDICOES) == 107, len(EDICOES)

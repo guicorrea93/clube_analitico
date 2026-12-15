@@ -5410,7 +5410,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0183,1984,Fase final,,2,1985-01-03,,Melgar,CNI,0,0,,,,,,,RSSSF,rsssf:peru84:328,,
 1984-0184,1984,Fase final,,3,1985-01-06,,Universitario,CNI,0,0,,,,,,,RSSSF,rsssf:peru84:331,,
 1984-0185,1984,Fase final,,3,1985-01-09,,Universitario,Melgar,2,1,,,,,,,RSSSF,rsssf:peru84:340,,
-1984-0186,1984,Semifinal,,,1985-01-09,,Coronel Bolognesi,Atlético Chalaco,2,1,,,,,,,RSSSF,rsssf:peru84:385,,"1-1,"
+1984-0186,1984,Semifinal,,,,,Coronel Bolognesi,Atlético Chalaco,2,1,,,,,,,RSSSF,rsssf:peru84:385,,"1-1,"
 1985-0001,1985,Regional,Metropolitano,,,,Alianza Lima,Atlético Chalaco,3,0,,,,,,,Wikipédia (es),wikipedia:es_1985:232,,
 1985-0002,1985,Regional,Metropolitano,,,,Alianza Lima,CNI,2,0,,,,,,,Wikipédia (es),wikipedia:es_1985:233,,
 1985-0003,1985,Regional,Metropolitano,,,,Alianza Lima,Deportivo Municipal,3,0,,,,,,,Wikipédia (es),wikipedia:es_1985:234,,
@@ -7251,9 +7251,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0023,1991,Regional II,,2,1991-12-11,,Sport Boys,Sporting Cristal,1,2,,,,,,,RSSSF,rsssf:peru91:212,,
 1991-0024,1991,Regional II,,3,1991-12-15,,Universitario,Sport Boys,1,1,,,,,,,RSSSF,rsssf:peru91:215,,
 1991-0025,1991,Regional II,,3,1991-12-15,,Defensor Lima,Sporting Cristal,1,2,,,,,,,RSSSF,rsssf:peru91:216,,
-1991-0026,1991,Regional II,Norte,3,1991-12-22,,Carlos Mannucci,Sport Pacífico,3,0,,,,,,,RSSSF,rsssf:peru91:266,,
-1991-0027,1991,Regional II,Oriente,3,1991-12-22,,CNI,Deportivo Bancos,4,1,,,,,,,RSSSF,rsssf:peru91:300,,
-1991-0028,1991,Regional II,Oriente,3,1991-12-22,,Unión Minas,FBC Aurora,,,,,awd,,,,RSSSF,rsssf:peru91:306,,
+1991-0026,1991,Regional II,Norte,3,,,Carlos Mannucci,Sport Pacífico,3,0,,,,,,,RSSSF,rsssf:peru91:266,,
+1991-0027,1991,Regional II,Oriente,3,,,CNI,Deportivo Bancos,4,1,,,,,,,RSSSF,rsssf:peru91:300,,
+1991-0028,1991,Regional II,Oriente,3,,,Unión Minas,FBC Aurora,,,,,awd,,,,RSSSF,rsssf:peru91:306,,
 1992-0001,1992,Fase única,,1,1992-04-11,,Deportivo Municipal,Melgar,2,2,,,,,,,RSSSF,rsssf:peru92:34,,
 1992-0002,1992,Fase única,,1,1992-04-11,,Cienciano,Alianza Atlético,3,2,,,,,,,RSSSF,rsssf:peru92:35,,
 1992-0003,1992,Fase única,,1,1992-04-11,,CNI,Universitario,0,2,,,,,,,RSSSF,rsssf:peru92:36,,

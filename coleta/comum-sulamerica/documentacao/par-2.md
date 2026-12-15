@@ -126,8 +126,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015: pontos corridos
 - 2016: pontos corridos + desempate
 - 2017: pontos corridos
-- 2018: 2 grupos + desempate
-- 2019: 2 grupos
+- 2018: pontos corridos + desempate
+- 2019: pontos corridos
 - 2021: pontos corridos + desempate
 - 2022 a 2025: pontos corridos
 
@@ -144,14 +144,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
 - 2014: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 2016: Primeira fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
-- 2018: Primeira fase (grupos, 2 grupos); Desempate do acesso (mata_mata, jogo_unico)
+- 2018: Primeira fase (liga); Desempate do acesso (mata_mata, jogo_unico)
 - 2021: Primeira fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 19 edições
+- calculada: 18 edições
 - RSSSF: 7 edições
-- Wikipédia: 3 edições
+- Wikipédia: 4 edições
 
 **Observações das edições:**
 
@@ -403,7 +403,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Deportivo Recoleta | Atlético Tembetary |
 | 2025 | Rubio Ñu | Sportivo San Lorenzo |
 
-**Rebaixados marcados na classificação:** 36 em 15 edições (só onde a tabela publicada marca a queda); quem mais caiu: 2 de Mayo (3), Martín Ledesma (3), Presidente Hayes (2), Sportivo San Lorenzo (2), Cerro Corá (2).
+**Rebaixados marcados na classificação:** 67 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Martín Ledesma (4), Olimpia de Itá (3), 2 de Mayo (3), River Plate de Asunción (3), 12 de Octubre (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

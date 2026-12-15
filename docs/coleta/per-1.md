@@ -84,9 +84,9 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1978 | 16 | 364 (364) | 980 | 0 | 2 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1979 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Cristal | RSSSF (peruhist:1404+peruhist:1415+peruhist:1385) |
 | 1980 | 17 | 266 (266) | 661 | 655 | 3 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1981 | 16 | 307 (307) | 721 | 710 | 5 / 0 | Melgar | RSSSF (peru81) |
+| 1981 | 16 | 307 (307) | 721 | 710 | 5 / 0 | Melgar | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1982 | 16 | 215 (215) | 445 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1983 | 17 | 287 (287) | 657 | 0 | 2 / 0 | Sporting Cristal | RSSSF (peru83) |
+| 1983 | 17 | 287 (287) | 657 | 0 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1984 | 15 | 186 (186) | 413 | 0 | 1 / 5 | Sport Boys | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1985 | 30 | 528 (528) | 1199 | 0 | 2 / 4 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1986 | 18 | 106 (106) | 260 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -648,10 +648,10 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru88:699: Deportivo Municipal tabela [22, 5, 7, 10, 25, 33] jogos [22, 5, 7, 10, 26, 33] — a outra tabela publicada (peru88) fecha com os jogos: o erro é desta tabela
 - corrigido — Deportivo Tintaya x None (1988-10-16): linha da tabela de confrontos do Descentralizado "B" (não é jogo)
 - corrigido — Diablos Rojos x None (1988-10-16): linha da tabela de confrontos do Descentralizado "B" (não é jogo)
-- corrigido — Alianza Lima x Deportivo Cañaña (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
-- corrigido — Alfonso Ugarte x Defensor ANDA (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
-- corrigido — Alianza Lima x Alfonso Ugarte (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
-- corrigido — Alianza Lima x Defensor ANDA (1988-10-16): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alianza Lima x Deportivo Cañaña (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alfonso Ugarte x Defensor ANDA (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alianza Lima x Alfonso Ugarte (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
+- corrigido — Alianza Lima x Defensor ANDA (None): grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
 
 ### 1989
 
@@ -715,7 +715,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - corrigido — Sporting Cristal x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
 - corrigido — León de Huánuco x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
 - corrigido — Defensor Lima x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
-- decidido fora de campo — Unión Minas FBC Aurora (1991-12-22)
+- decidido fora de campo — Unión Minas FBC Aurora (s/d)
 
 ### 1992
 

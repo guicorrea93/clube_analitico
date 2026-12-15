@@ -249,8 +249,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 108 edições
-- calculada: 18 edições
+- RSSSF: 105 edições
+- calculada: 21 edições
 
 **Observações das edições:**
 
@@ -411,7 +411,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Peñarol | Nacional |
 | 2025 | Nacional | Peñarol |
 
-**Rebaixados marcados na classificação:** 39 em 24 edições (só onde a tabela publicada marca a queda); quem mais caiu: Bella Vista (5), River Plate de Montevideo (4), Progreso (4), Racing de Montevideo (3), Sud América (3).
+**Rebaixados marcados na classificação:** 30 em 22 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Montevideo (3), Racing de Montevideo (3), Sud América (3), Progreso (3), Bella Vista (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

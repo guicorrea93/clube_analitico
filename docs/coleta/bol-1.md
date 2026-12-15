@@ -265,12 +265,13 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 1982
 
-- sem ocorrências
+- vice: finalista Jorge Wilstermann; subcampeón da FBF: Blooming (D-54)
 
 ### 1983
 
 - corrigido — Bolívar x The Strongest (1983-10-09): "Partido de desempate por el Segundo Lugar" da 1ª fase, não do título (BOL1-003, BOL1-004)
 - corrigido — Primero de Mayo de Potosí x Independiente Petrolero (1983-10-13): "Sistema de Descenso - Partido de desempate": o Independiente caiu (BOL1-003, BOL1-004)
+- vice: finalista Oriente Petrolero; subcampeón da FBF: Blooming (D-54)
 
 ### 1984
 

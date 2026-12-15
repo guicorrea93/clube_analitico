@@ -116,10 +116,10 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 1998 | 12 | 132 (132) | 331 | 0 | 1 / 2 | Nacional | RSSSF (uru98) |
 | 1999 | 15 | 214 (214) | 617 | 601 | 3 / 0 | Peñarol | RSSSF (uru99) |
 | 2000 | 18 | 293 (292) | 926 | 907 | 1 / 2 | Nacional | RSSSF (uru00) |
-| 2001 | 18 | 245 (245) | 717 | 678 | 6 / 0 | Nacional | RSSSF (uru01) |
-| 2002 | 18 | 246 (246) | 788 | 768 | 6 / 1 | Nacional | RSSSF (uru02) |
+| 2001 | 18 | 245 (245) | 717 | 678 | 6 / 0 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 | 18 | 246 (246) | 788 | 768 | 6 / 1 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 18 | 307 (307) | 868 | 867 | 4 / 0 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2004 | 18 | 252 (251) | 657 | 650 | 4 / 1 | Danubio | RSSSF (uru04) |
+| 2004 | 18 | 252 (251) | 657 | 650 | 4 / 1 | Danubio | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 18 | 155 (155) | 445 | 426 | 1 / 0 | Nacional | RSSSF (uru05) |
 | 2005/06 | 20 | 293 (293) | 801 | 790 | 3 / 0 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006/07 | 16 | 245 (245) | 691 | 689 | 3 / 0 | Danubio | RSSSF (uru07) |
@@ -666,7 +666,6 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - tabela publicada x jogos — uru02:904: Fénix tabela [35, 20, 7, 8, 86, 55] jogos [35, 19, 8, 8, 86, 55] — a outra tabela publicada (uru02) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — uru02:904: Danubio tabela [35, 18, 7, 10, 65, 46] jogos [35, 19, 6, 10, 65, 46] — a outra tabela publicada (uru02) fecha com os jogos: o erro é desta tabela
-- vice pela lista oficial: Danubio (a tabela o punha em 4º)
 - abandonado/suspenso, sem valer — Central Español Montevideo Wanderers (2002-10-06): abandoned at 0-1 in 66' due to rain
 
 ### 2003
@@ -676,7 +675,6 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 ### 2004
 
 - tabela publicada x jogos — uru04:849: Defensor Sporting tabela [27, 13, 10, 4, 43, 29] jogos [27, 13, 10, 4, 40, 26] — a outra tabela publicada (uru04) fecha com os jogos: o erro é desta tabela
-- 3º pela lista oficial: Defensor Sporting (a tabela o punha em 9º)
 - abandonado/suspenso, sem valer — Danubio Cerro (2004-05-19): abandoned at 1-0 in 22' after
 
 ### 2005
@@ -717,7 +715,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - ogol: 242 jogos casados (edição 1999 do ogol, 259 jogos)
 - ESPN: 240 jogos casados
-- 3º pela lista oficial: River Plate de Montevideo (a tabela o punha em 5º)
+- vice pela lista oficial: Peñarol (a tabela o punha em 4º)
 - placar diferente no ogol — Tacuarembó x Miramar Misiones (2007-09-09): RSSSF 1-0, ogol 0-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — Miramar Misiones Progreso (2007-08-19): abandoned at 1-0 in 83' due to crowd
 - decidido fora de campo — Defensor Sporting Liverpool de Montevideo (2008-03-23): awarded 3-5; originally 3-2;

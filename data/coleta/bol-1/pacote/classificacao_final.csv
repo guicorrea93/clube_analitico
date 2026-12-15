@@ -251,7 +251,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,13,Independiente Unificada,26,4,9,13,26,42,17,0,,RSSSF (bolhist),
 1981,14,Always Ready,26,4,4,18,31,58,12,0,rebaixado,RSSSF (bolhist),
 1982,1,Bolívar,26,19,3,4,58,26,41,0,campeao,RSSSF (bolhist),
-1982,2,Jorge Wilstermann,26,8,12,6,35,31,28,0,vice,RSSSF (bolhist),
+1982,2,Jorge Wilstermann,26,8,12,6,35,31,28,0,vice,RSSSF (bolhist),vice = finalista (D-54); a FBF deu o subcampeonato a Blooming (Wikipédia em espanhol)
 1982,3,Blooming,26,15,6,5,51,18,36,0,,RSSSF (bolhist),
 1982,4,The Strongest,26,14,7,5,63,31,35,0,,RSSSF (bolhist),
 1982,5,Oriente Petrolero,26,10,10,6,49,35,30,0,,RSSSF (bolhist),
@@ -265,7 +265,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1982,13,Independiente Petrolero,26,3,11,12,27,56,17,0,,RSSSF (bolhist),
 1982,14,Independiente Unificada,26,6,3,17,26,78,15,0,rebaixado,RSSSF (bolhist),
 1983,1,Bolívar,26,15,9,2,57,17,39,0,campeao,RSSSF (bolhist),
-1983,2,Oriente Petrolero,26,14,4,8,47,26,32,0,vice,RSSSF (bolhist),
+1983,2,Oriente Petrolero,26,14,4,8,47,26,32,0,vice,RSSSF (bolhist),vice = finalista (D-54); a FBF deu o subcampeonato a Blooming (Wikipédia em espanhol)
 1983,3,Blooming,26,19,4,3,76,21,42,0,,RSSSF (bolhist),
 1983,4,The Strongest,26,16,7,3,58,21,39,0,,RSSSF (bolhist),
 1983,5,San José,26,11,6,9,37,33,28,0,,RSSSF (bolhist),
@@ -1043,5 +1043,5 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025,12,Oriente Petrolero,30,9,6,15,45,58,33,0,,RSSSF (bol2025),
 2025,13,Real Oruro,30,8,7,15,60,66,31,0,,RSSSF (bol2025),
 2025,14,Universitario de Vinto,30,6,8,16,32,60,26,0,,RSSSF (bol2025),
-2025,15,ABB,30,6,8,16,33,64,26,0,rebaixado,RSSSF (bol2025),
+2025,15,ABB,30,6,8,16,33,64,26,0,,RSSSF (bol2025),
 2025,16,Jorge Wilstermann,30,4,7,19,30,71,19,0,rebaixado,RSSSF (bol2025),

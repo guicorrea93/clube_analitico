@@ -21,6 +21,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import ordem_final  # noqa: E402
 import outras_fontes  # noqa: E402
 from clubes_par import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
@@ -140,10 +141,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     """Classificação final: a tabela publicada que traz todos os clubes e fecha com os jogos (ordem oficial, pontos com
     punições); sem ela, calculada (fase alcançada, pontos, saldo, gols pró). O campeão da lista oficial fica em 1º."""
     pv = e.pontos_vitoria
-    pub = next((tb for tb in p["tabelas"] if not tb.get("acumulada") and tb.get("ok") and
-                {r["clube"] for r in tb["linhas"]} == set(clubes)), None)
-    if pub and pub["t"].fase in ("Segunda fase", "Terceira fase") and any(nivel.values()):
-        pub = None   # D-02 (A): tabela de uma fase do meio com fase final depois (1981): a classificação é calculada
+    # D-02 (RC5-025, 11/12/2026): a tabela publicada só vale com todos os jogos de cada clube (a de uma fase só, como a
+    # Liguilla ou o Clausura de 1998-2007, não); senão, calculada com todos os jogos (ordem_final, como nas outras ligas)
+    pub = ordem_final.tabela_da_edicao(p, clubes, calc, lambda tb: not tb.get("acumulada"))
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
         if 1982 <= e.ano_inicio <= 1995:
@@ -167,11 +167,15 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                                "ajuste": None, "obs": "", "fonte": "lista de campeões e vices da RSSSF (parachamp.html)"})
     else:
+        notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
+        aj = ordem_final.ajustes_publicados(p, clubes, pv)   # punição ou bônus da tabela da fase de liga (CH-015)
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
+                           "pts": x[1] * pv + x[2] + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": notas.get(c, ""),
+                           "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
     # PY-001 e PY-002: campeão e vice da lista sempre em 1º e 2º; fora das linhas, entram sem a campanha
     vazio = lambda c, fonte: {"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                               "ajuste": None, "obs": "", "fonte": fonte}

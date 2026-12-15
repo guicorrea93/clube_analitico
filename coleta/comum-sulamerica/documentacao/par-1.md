@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 826 | 100% | 0% | 98% | 30% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 141 | 100% | 0% | 93% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 687 | 69% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 10 | 687 | 68% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 | 2000s | 12 | 1952 | 97% | 55% | 98% | 56% | 55% | 0% | 95% | 1.8 |
 | 2010s | 20 | 2642 | 100% | 100% | 100% | 100% | 98% | 13% | 99% | 2.3 |
 | 2020s | 13 | 1575 | 100% | 91% | 100% | 87% | 87% | 16% | 99% | 3.0 |
@@ -231,9 +231,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 96 edições
+- RSSSF: 82 edições
 - lista de campeões e vices da RSSSF: 28 edições
-- calculada: 10 edições
+- calculada: 24 edições
 
 **Observações das edições:**
 
@@ -471,6 +471,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1961: Nacional de Asunción -2
+- 2008 Clausura: Tacuary -1
 
 ## 7. Correções e decisões (com o motivo)
 

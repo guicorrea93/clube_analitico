@@ -305,7 +305,8 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "vice"
     if r["clube"] in REBAIXADOS.get(temporada, set()):   # CO-007: lista da Wikipédia em espanhol
         return "rebaixado"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    # "Relegation Playoff" não é queda (PAR2-003, 11/12/2026): só "Relegated" (o playoff perdido vem numa nota "relegated")
+    if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
 

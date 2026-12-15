@@ -410,9 +410,13 @@ def gravar(eds: list[dict]) -> None:
                                   "; ".join(o for o in obs if o)])
         # classificação final
         for r in d["final"]:
+            sit = situacao(r, d["campeao"], r["pos"], e.temporada)
+            # EC-004 (11/12/2026): de 1970 a 1981 a queda era no fim da 1ª etapa (D-18 a; rebaixados_es.py)
+            meio = "rebaixado ao fim da 1ª etapa (D-18 a)" if sit == "rebaixado" and 1970 <= e.ano_inicio <= 1981 else ""
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
-                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             r["pts"], r["ajuste"], sit, r["fonte"],
+                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                                                   meio) if x)])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)

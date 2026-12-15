@@ -42,7 +42,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 | 1942 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Dos Caminos | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1943 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Loyola | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1944 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Loyola | lista de campeões da Wikipédia em inglês (campeão e vice) |
-| 1945 | 8 | 16 (16) | 54 | 1 | 0 / 0 | Dos Caminos | lista de campeões da Wikipédia em inglês (campeão e vice) |
+| 1945 | 8 | 16 (16) | 54 | 0 | 0 / 0 | Dos Caminos | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1946 | 6 | 9 (9) | 27 | 0 | 0 / 0 | Deportivo Español de Caracas | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1947 | 7 | 10 (10) | 46 | 0 | 0 / 0 | Unión SC | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1948 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Loyola | lista de campeões da Wikipédia em inglês (campeão e vice) |

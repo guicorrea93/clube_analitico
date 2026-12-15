@@ -16537,7 +16537,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-apertura-0204,2005 Apertura,Semifinal,,,2005-06-25,,Huachipato,Coquimbo Unido,1,1,,,,,,,RSSSF,rsssf:chile05:633,,
 2005-apertura-0205,2005 Apertura,Semifinal,,,2005-06-26,,Universidad Católica,Unión Española,1,1,9,10,,,,,RSSSF,rsssf:chile05:636,,9-10 pen
 2005-apertura-0206,2005 Apertura,Final,,,2005-07-03,,Unión Española,Coquimbo Unido,1,0,,,,,,,RSSSF,rsssf:chile05:642,"Manuel Neira 76 Unión Española: Jaime Bravo; Alexis Norambuena (71 Raúl Arenas),",
-2005-apertura-0207,2005 Apertura,Final,,,2005-07-03,,Coquimbo Unido,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile05:657,"Héctor Robles 13, 62; Manuel Neira 43, Juan José Ribera 52, José Luis Sierra 88pen Coquimbo Unido: Luis Corvalán; Víctor Osorio (86 Ali Manoucheri), Juan",
+2005-apertura-0207,2005 Apertura,Final,,,2005-07-09,,Coquimbo Unido,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile05:657,"Héctor Robles 13, 62; Manuel Neira 43, Juan José Ribera 52, José Luis Sierra 88pen Coquimbo Unido: Luis Corvalán; Víctor Osorio (86 Ali Manoucheri), Juan",
 2005-clausura-0001,2005 Clausura,Primeira fase,,1,2005-07-15,03:00,Palestino,Santiago Wanderers,4,0,,,,Estadio La Cisterna,Santiago,,RSSSF,rsssf:chile05:729 espn:189180,,at Univ. de Católica
 2005-clausura-0002,2005 Clausura,Primeira fase,,1,2005-07-16,03:00,Universidad de Chile,Universidad de Concepción,1,0,,,,Nacional,,,RSSSF,rsssf:chile05:733 espn:189181,,
 2005-clausura-0003,2005 Clausura,Primeira fase,,1,2005-07-16,03:00,Audax Italiano,Universidad Católica,0,4,,,,Municipal de la Florida,Santiago,,RSSSF,rsssf:chile05:735 espn:189182,,
@@ -17537,7 +17537,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-clausura-0208,2007 Clausura,Primeira fase,,21,2007-11-25,17:00,Huachipato,Deportes Melipilla,2,3,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile07:1274 espn:222094,,
 2007-clausura-0209,2007 Clausura,Primeira fase,,21,2007-11-25,17:00,Palestino,Colo Colo,0,1,,,,El Teniente de Rancagua,Rancagua,,RSSSF,rsssf:chile07:1277 espn:222090,,in Rancagua
 2007-clausura-0210,2007 Clausura,Primeira fase,,21,2007-11-25,19:30,Universidad Católica,Coquimbo Unido,3,0,,,,San Carlos de Apoquindo,Santiago,,RSSSF,rsssf:chile07:1279 espn:222091,,
-2007-clausura-0211,2007 Clausura,Repechaje,,,2007-11-25,16:30,Cobreloa,Ñublense,3,1,,,,Municipal de Calama,Calama,,RSSSF,rsssf:chile07:1318 espn:232000,,
+2007-clausura-0211,2007 Clausura,Repechaje,,,2007-11-28,16:30,Cobreloa,Ñublense,3,1,,,,Municipal de Calama,Calama,,RSSSF,rsssf:chile07:1318 espn:232000,,
 2007-clausura-0212,2007 Clausura,Repechaje,,,2007-12-01,17:00,Cobresal,Universidad de Chile,2,4,,,,El Cobre,El Salvador,,RSSSF,rsssf:chile07:1324 espn:232011,,
 2007-clausura-0213,2007 Clausura,Repechaje,,,2007-12-02,12:00,O'Higgins,Colo Colo,0,5,,,,El Teniente de Rancagua,Rancagua,,RSSSF,rsssf:chile07:1328 espn:232013,,
 2007-clausura-0214,2007 Clausura,Repechaje,,,2007-12-02,17:00,Cobreloa,Audax Italiano,2,2,,,,Municipal de Calama,Calama,,RSSSF,rsssf:chile07:1331 espn:232007,,
@@ -17930,7 +17930,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-clausura-0171,2008 Clausura,Primeira fase,,19,2008-11-09,18:15,Rangers de Talca,Universidad de Chile,1,0,,,,Bicentenario Fiscal de Talca,Talca,,RSSSF,rsssf:chile08:1220 espn:241766,,
 2008-clausura-0172,2008 Clausura,Primeira fase,,19,2008-11-09,18:15,O'Higgins,Huachipato,3,2,,,,El Teniente de Rancagua,Rancagua,,RSSSF,rsssf:chile08:1222 espn:241765,,
 2008-clausura-0173,2008 Clausura,Primeira fase,,19,2008-11-09,16:00,Ñublense,Universidad Católica,0,2,,,,Bicentenario Nelson Oyarzún,Chillán,,RSSSF,rsssf:chile08:1225 espn:241768,,in Concepción
-2008-clausura-0174,2008 Clausura,Repechaje,,,2008-11-09,20:00,Everton de Viña del Mar,Cobreloa,0,3,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile08:1264 espn:258528,,
+2008-clausura-0174,2008 Clausura,Repechaje,,,2008-11-12,20:00,Everton de Viña del Mar,Cobreloa,0,3,,,,Sausalito,Viña del Mar,,RSSSF,rsssf:chile08:1264 espn:258528,,
 2008-clausura-0175,2008 Clausura,Quartas de final,,,2008-11-15,18:15,Huachipato,Colo Colo,1,1,,,,Estadio Huachipato-CAP Acero,Talcahuano,,RSSSF,rsssf:chile08:1271 espn:258693,,in Concepción
 2008-clausura-0176,2008 Clausura,Quartas de final,,,2008-11-15,20:30,O'Higgins,Palestino,2,2,,,,El Teniente de Rancagua,Rancagua,,RSSSF,rsssf:chile08:1273 espn:258695,,
 2008-clausura-0177,2008 Clausura,Quartas de final,,,2008-11-15,16:00,Cobreloa,Universidad de Chile,3,0,,,,Municipal de Calama,Calama,,RSSSF,rsssf:chile08:1276 espn:258691,,

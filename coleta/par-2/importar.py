@@ -93,6 +93,10 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
     tabs: dict[str, list[tuple[str, frozenset]]] = defaultdict(list)
     for tb in p["tabelas"]:
         cs = frozenset(r["clube"] for r in tb["linhas"] if r["clube"])
+        # PAR2-007 (11/12/2026): a 2ª parte da tabela da liga, cortada pela linha do rebaixamento (2018, 2019: a numeração
+        # continua, "13." depois de "12."), não é outro grupo
+        if cs and tb["linhas"] and (tb["linhas"][0].get("pos") or 1) > 1 and not tb["t"].grupo:
+            continue
         if cs and all(cs != x for _, x in tabs[tb["t"].fase]):
             tabs[tb["t"].fase].append((tb["t"].grupo, cs))
     for fase in {f for f in {j["fase"] for j in p["jogos"]} if f == "" or f.split(": ")[-1] == "Quadrangulares semifinais"}:
@@ -133,7 +137,9 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     if e.sem_jogos and p["tabelas"]:   # edição sem jogos (1957-1959, 2005, 2006): os clubes são os da maior tabela
         maior = max(p["tabelas"], key=lambda tb: (len(tb["linhas"]), sum(r["j"] or 0 for r in tb["linhas"])))
         clubes = sorted({r["clube"] for r in maior["linhas"] if r["clube"]})
-    calc = soma(jogos, set(clubes))
+    # PAR2-006 (11/12/2026): os desempates ficam fora dos números da campanha (plano 2.2; as tabelas publicadas dão 26/30
+    # jogos); a ordem continua decidida por eles
+    calc = soma([j for j in jogos if not j["fase"].startswith("Desempate")], set(clubes))
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
@@ -201,8 +207,17 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2] + aj,
                            "ajuste": aj, "obs": "; ".join(o for o in (notas.get(c, ""), aj_m) if o),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
-        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        # PAR2-005 (11/12/2026): a "Fase final" é liga (o eh_mata, copiado do uru-2, a põe fora das somas da conferência):
+        # a ordem dela vale abaixo do campeão e do vice (2001, 2003)
+        mata_ordem = lambda f: eh_mata(f) and not f.split(": ", 1)[-1].startswith("Fase final")
+        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, mata_ordem, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        ordem = _ordem_fase_final(e, p)
+        if ordem:   # fase final sem jogos (só a tabela, 2000) ou com tabela que o leitor não lê (1999): a ordem dela primeiro
+            na = [r for c in ordem for r in linhas if r["clube"] == c]
+            linhas = na + [r for r in linhas if r["clube"] not in ordem]
+            for r in na:
+                r["obs"] = "; ".join(x for x in (r["obs"], ORDEM_FASE_FINAL[e.temporada][1]) if x)
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -219,9 +234,52 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     return linhas
 
 
+# PAR2-005 (11/12/2026): ordem da fase final quando ela não tem jogos no pacote: a tabela da página ("fonte:linha") ou, sem
+# tabela lida, a lista da página; os outros clubes vêm depois, na ordem calculada
+ORDEM_FASE_FINAL: dict[str, tuple[str | list[str], str]] = {
+    "1999": (["Universal de Encarnación", "Nacional de Asunción", "Sport Colombia", "Sportivo Iteño"],
+             "ordem da liguilla final (RSSSF para99:434-437: Universal 13, Nacional 9, Sport Colombia 6, Iteño 1 pontos)"),
+    "2000": ("para00:736", "ordem da fase final (RSSSF para00:736; a página não traz os jogos dela)"),
+}
+
+
+def _ordem_fase_final(e: Edicao, p: dict) -> list[str]:
+    alvo = ORDEM_FASE_FINAL.get(e.temporada, (None, ""))[0]
+    if isinstance(alvo, list):
+        return alvo
+    if alvo:
+        tb = next((tb for tb in p["tabelas"] if "t" in tb and f"{tb['fonte']}:{tb['t'].linha}" == alvo), None)
+        return [r["clube"] for r in tb["linhas"] if r["clube"]] if tb else []
+    return []
+
+
 VICES: dict[str, str] = {}
 CAMPEAO_DECIDIDO: dict[str, tuple[str, str]] = {}   # (nenhum na par-2)
-REBAIXADOS: dict[str, set[str]] = {}
+REBAIXADOS: dict[str, set[str]] = {}   # preenchido por rebaixados_wiki() (PAR2-002)
+REBAIXADOS_PARCIAL: set[str] = set()     # anos em que a ficha tem nome não reconhecido: vale a ficha e a nota da tabela
+
+
+def rebaixados_wiki() -> dict[str, set[str]]:
+    """PAR2-002 (11/12/2026): rebaixados de cada ano pelo campo "descendidos" da ficha da Wikipédia em espanhol
+    (data/coleta/par-2/wikipedia/es_<ano>.txt; 2000-2025). Os nomes passam por clube(); o que não for reconhecido vai
+    para o log do relatório."""
+    from edicoes import RAIZ
+    saida: dict[str, set[str]] = {}
+    for e in EDICOES:
+        arq = RAIZ / "data" / "coleta" / "par-2" / "wikipedia" / f"es_{e.temporada}.txt"
+        if not arq.exists():
+            continue
+        m = re.search(r"^\|\s*descendidos\s*=(.*)$", arq.read_text(encoding="utf-8"), re.I | re.M)
+        if not m:
+            continue
+        txt = re.sub(r"\[\[(?:Archivo|File):[^\]]*\]\]|\{\{bandera\|[^}]*\}\}", "", m.group(1))
+        nomes = [re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", x).strip() for x in re.split(r"<br\s*/?>", txt)]
+        saida[e.temporada] = {c for n in nomes if n and (c := clube(n, e.ano_inicio))}
+        fora = [n for n in nomes if n and not clube(n, e.ano_inicio)]
+        if fora:   # ano com nome que não é clube da edição (1998, 1999: a página lista clubes de fora): vale junto com a nota
+            print(f"{e.temporada}: descendido da Wikipédia não reconhecido: {fora}")
+            REBAIXADOS_PARCIAL.add(e.temporada)
+    return saida
 
 
 def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
@@ -229,9 +287,12 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "campeao"
     if k == 2 and campeao:
         return "vice"
-    if r["clube"] in REBAIXADOS.get(temporada, set()):   # CO-007: lista da Wikipédia em espanhol
+    if r["clube"] in REBAIXADOS.get(temporada, set()):   # PAR2-002: o campo "descendidos" da Wikipédia em espanhol
         return "rebaixado"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    if temporada in REBAIXADOS and temporada not in REBAIXADOS_PARCIAL:
+        return ""
+    # PAR2-003 (11/12/2026): "Relegation Playoff" não é queda (2008: o playoff do Fernando de la Mora foi anulado)
+    if re.search(r"\brelegated\b|descendi|rebaix", r.get("obs", ""), re.I) and not re.search(r"annul", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
 
@@ -631,6 +692,7 @@ if __name__ == "__main__":
     WIKI.update(campeoes_wiki())
     from ler_rsssf import vices
     VICES.update(vices())
+    REBAIXADOS.update(rebaixados_wiki())
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

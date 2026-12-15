@@ -66,6 +66,8 @@ class Jogo:
     texto: str = ""            # a linha original
     gm_of: int | None = None   # placar oficial quando difere do jogado (tribunal: "Awarded 2-0", "won the points (0-1)")
     gv_of: int | None = None
+    data_volta: str | None = None   # ida e volta na mesma linha com o intervalo num colchete acima ("[May 20-27]"): a volta
+    data_intervalo: bool = False    # a data é a de um intervalo ("[May 20-27]", "Round 1 [Aug 15-16]"): aproximada
 
 
 @dataclass
@@ -158,7 +160,53 @@ def achar_data(s: str) -> tuple[int, int, int | None] | None:
 
 # "[Dec 23]", "[Dec 23, 1997]", "[23 Dec]", "[Jul 29, Estadio Centenario]" num título (só mês e dia no começo do colchete);
 # o colchete pode fechar na linha de baixo ("First Leg [May 6, Estadio ...;" + "   ref: ...]"; VEN1-003, 04/12/2026)
-_DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,10}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,10}\.?)(?:,?\s*\d{4})?)\s*(?:(?:[,;][^\]]*)?\]|[,;][^\]]*$)")
+_DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,10}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,10}\.?)(?:,?\s*\d{4})?)\s*(?:(?:[,;][^\]]*)?\]|[,;][^\]]*$"
+                          r"|\s+(?:(?:in|at|en)\s+)?[A-ZÀ-Ý][a-zà-ÿ][^\]]*(?:\]|$))")   # "[Jul 9 Francisco Sánchez Rumoroso, ...", "[Nov 28 in Calama]" (CH-012)
+
+# intervalo de datas: "[May 27-30]", "[Aug 31-Sep 21]", "Round 1 [Oct 31-Nov 1]" (RC5-033, VENCOPA-001, 11/12/2026)
+_INTERVALO = re.compile(r"\[\s*(?P<m1>[A-Za-z]{3,10})\.?\s+(?P<d1>\d{1,2})\s*[-–]\s*(?:(?P<m2>[A-Za-z]{3,10})\.?\s+)?(?P<d2>\d{1,2})\b"
+                        r"|\[\s*(?P<e1>\d{1,2})\s*[-–]\s*(?P<e2>\d{1,2})\s+(?P<n>[A-Za-z]{3,10})\b")
+_DIAS_INTERVALO = 6   # até 6 dias (uma rodada de fim de semana ou de meio de semana) vale o 1º dia
+
+
+def _fim_intervalo(s: str) -> tuple[int, int, None] | None:
+    """Último dia de um intervalo: "[May 20-27]" -> (5, 27, None); "[May 31-Jun 7]" -> (6, 7, None)."""
+    m = _INTERVALO.search(s)
+    if not m:
+        return None
+    mes = _mes(m.group("m2") or m.group("m1")) if m.group("m1") else _mes(m.group("n"))
+    dia = int(m.group("d2") if m.group("m1") else m.group("e2"))
+    return (mes, dia, None) if mes and 1 <= dia <= 31 else None
+
+
+def intervalo(s: str) -> tuple[bool, tuple[int, int, None] | None]:
+    """(achou, data) de um intervalo de datas na linha. Intervalo de uma rodada (até 6 dias: "[May 27-30]") dá o 1º dia,
+    como a rodada "Round 1 [Aug 15-16]"; intervalo maior ("Round 1 [Aug 31-Sep 21]": ida e volta da fase) não dá data
+    nenhuma: os jogos ficam sem data, e não com o 1º dia (VENCOPA-001) nem com a data da fase anterior (RC5-033)."""
+    m = _INTERVALO.search(s)
+    if not m:
+        return False, None
+    if m.group("m1"):
+        m1, d1, d2 = _mes(m.group("m1")), int(m.group("d1")), int(m.group("d2"))
+        m2 = _mes(m.group("m2")) if m.group("m2") else m1
+    else:
+        m1 = m2 = _mes(m.group("n"))
+        d1, d2 = int(m.group("e1")), int(m.group("e2"))
+    if not m1 or not m2 or not (1 <= d1 <= 31 and 1 <= d2 <= 31):
+        return False, None
+    import datetime
+    try:   # ano qualquer não bissexto; dezembro -> janeiro passa para o ano seguinte
+        dias = (datetime.date(2001 + (m2 < m1), m2, d2) - datetime.date(2001, m1, d1)).days
+    except ValueError:
+        return False, None
+    return True, ((m1, d1, None) if 0 <= dias <= _DIAS_INTERVALO else None)
+
+
+# título de perna ou de jogo extra sem data ("Second Leg", "Playoff", "Replay"): os jogos de baixo não herdam a data de
+# cima (BOL1-001, 11/12/2026: a final do Apertura de 1994 e o jogo extra ficavam com a data da semifinal)
+_DATA_ORDINAL = re.compile(r"^(\d{1,2})(?:st|nd|rd|th)\s+([A-Za-z]{3,10})\.?,?\s*(\d{4})?(?:\s+(?:at|in)\s+.+)?$")
+_SEM_DATA = re.compile(r"^\[\s*(?:dates?\s*\?|dates? unknown|unknown dates?|no dates?)\s*\]$", re.I)
+_PERNA = re.compile(r"^(?:(?:First|Second|Third|1st|2nd|3rd)\.?\s+(?:Legs?|Matche?s?|Games?)|Play-?offs?|Replays?|Extra (?:Match|Game))\b", re.I)
 
 
 # local antes da data ("First Leg [Ciudad del Este, Jun 16]", "[Cusco, Apr 11]"; PY-009, 08/12/2026): o grupo 1 é a data
@@ -182,6 +230,7 @@ def _colchete_de_data(s: str) -> bool:
 def _linha_de_data(l: str) -> bool:
     """Linha que é só data: "[Apr 5, Sun]", "Apr 5", "(5/4)", "Sunday, April 5"."""
     s = l.strip().strip("[]():").strip()
+    s = re.sub(r"\s*\([^()]{1,20}\)?$", "", s)   # "Oct 10 (A vs B)" (RC5-028; o ")" final já saiu no strip)
     if not s or len(s) > 40:
         return False
     if not achar_data(s):
@@ -329,7 +378,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     fase dos jogos seguintes. ignorar: regex de linhas que não são jogo (ex.: amistosos citados no texto). por_mes: na
     temporada de dois anos, o ano sai do mês (liga de agosto a junho); as copas (copa_rsssf) usam False: a edição
     "2017/18" da Copa Argentina foi toda em 2018, e o ano segue a ordem da página. data_por_fase (copas): a fase nova sem
-    data no título não herda a data da fase anterior (CHICOPA-002, VENCOPA-001, 04/12/2026)."""
+    data no título não herda a data da fase anterior (CHICOPA-002, VENCOPA-001, 04/12/2026; desde 11/12/2026 vale para as
+    ligas também, RC5-033: o parâmetro ficou só por compatibilidade)."""
     ano_fim = ano_fim or ano_ini
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
@@ -341,6 +391,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     tab: Tabela | None = None
     ult_jogo: Jogo | None = None
     ult_l = -10
+    volta: tuple[str, str] | None = None   # (data da ida, data da volta) do último colchete "[May 20-27]" sozinho na linha
+    data_int: str | None = None            # a última data lida de um intervalo (os jogos com ela ficam com data_intervalo)
 
     def fixa_data(md: tuple[int, int, int | None]) -> str | None:
         """Ano de uma data sem ano (ARG2-004, 04/12/2026):
@@ -401,6 +453,9 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if tab is not None and re.match(r"^[-=_\s]+$", s):
             continue   # traço dentro da tabela
         tab = None
+        if _SEM_DATA.match(s):   # "[dates?]" (venez45): os jogos de baixo ficam sem data, não com a de cima
+            data = None
+            continue
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not _colchete_de_data(s):
             if _NOTA_KW.search(s):
                 ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
@@ -423,13 +478,30 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                     if nome_fase != fase:
                         grupo = ""
                         rodada = None   # o mata-mata não herda a rodada da liga (PE-009, 08/12/2026)
-                        if data_por_fase:
-                            data = None
+                        data = None     # nem a data da fase anterior (antes só nas copas; RC5-033, 11/12/2026)
                     fase = nome_fase
                     break
         # data entre colchetes no título da fase ou do jogo de ida e volta ("Final [Dec 23]:", "First Leg [Jul 29]",
         # "Semifinals [Jun 28]"): vale para os jogos de baixo (antes eles herdavam a data do último jogo da liga; AR-023,
         # UY-014, CH-012, CO-008, PY-009, PE-009, EC-009, 23/11/2026)
+        if len(s) < 100 and not s.startswith(("NB", "(")) and not _jogo(l) and not _RODADA.match(s):
+            achou, md = intervalo(s)
+            if achou:   # "First Leg [May 27-30]", "[Jul 17-18]": 1º dia ou sem data (intervalo longo)
+                if s.startswith("["):
+                    # colchete sozinho antes de um confronto (Copa Chile 2009: "[May 20-27]" + "A  3-0  0-3  B"): a ida no 1º
+                    # dia e a volta no último, qualquer que seja a distância
+                    data = data_int = fixa_data(achar_data(s))
+                    fim = _fim_intervalo(s)
+                    dv = fixa_data(fim) if fim and data else None
+                    volta = (data, dv) if dv and dv != data else None
+                    continue
+                data = data_int = fixa_data(md) if md else None
+            elif _PERNA.match(s) and "[" not in s:
+                md = achar_data(s)   # "First Leg (May 23)" (arg2-06); "Second Leg" / "Playoff" sem data: sem data
+                data = fixa_data(md) if md else None
+            elif (mt := _DATA_ORDINAL.match(s)) and (mes := _mes(mt.group(2))):   # "9th Feb, 1930 at River Plate" (arg29)
+                data = fixa_data((mes, int(mt.group(1)), int(mt.group(3)) if mt.group(3) else None))
+                continue
         if _colchete_de_data(s):   # "[Apr 24, Estadio Centenario]": data dos jogos de baixo (URU2-003)
             ml = _DATA_LOCAL.fullmatch(s.strip())   # "[Cusco, Apr 11]": só a data, sem o local
             data = fixa_data(achar_data(ml.group(1) if ml else s))   # o ano pode vir depois ("[Jan 16, 1927 Sun]")
@@ -455,8 +527,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 fase = nova
             elif fase.startswith("Desempate"):
                 fase = ""
-            md = achar_data(resto)
+            achou, md = intervalo(resto)   # "Round 1 [Aug 31-Sep 21]": sem data (VENCOPA-001)
+            md = md if achou else achar_data(resto)
             data = fixa_data(md) if md else None
+            if achou:
+                data_int = data
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if _linha_de_data(s):
@@ -467,7 +542,9 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
-                            pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s)
+                            pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s,
+                            data_volta=volta[1] if volta and d and volta[0] == d and not j["data"] else None,
+                            data_intervalo=bool(d) and d == data_int and not j["data"])
             jogos.append(ult_jogo)
             ult_l = i
             continue

@@ -111,7 +111,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 | 2010 | 14 | 182 (182) | 425 | 0 | 1 / 0 | General Caballero | RSSSF (para2010) |
 | 2011 | 14 | 184 (184) | 409 | 0 | 0 / 2 | Cerro Porteño PF | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012 | 16 | 240 (240) | 618 | 0 | 0 / 1 | General Díaz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2013 | 16 | 239 (240) | 535 | 0 | 0 / 1 | 3 de Febrero | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013 | 16 | 239 (240) | 535 | 0 | 0 / 1 | 3 de Febrero | Wikipédia (es) (es_2013) |
 | 2014 | 16 | 241 (241) | 545 | 0 | 0 / 1 | Sportivo San Lorenzo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015 | 16 | 240 (240) | 563 | 0 | 0 / 1 | River Plate de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016 | 16 | 241 (241) | 650 | 0 | 0 / 2 | Independiente de Campo Grande | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |

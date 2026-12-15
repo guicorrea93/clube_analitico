@@ -65,7 +65,7 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(club )?guarani( fbc| f b c)?( de)? trinidad|guarani f b c", "Guaraní de Trinidad", 2000, _T),
     (r"(club )?guarani( de)? fram", "Guaraní de Fram", 2000, _T), (r"(club )?12 de junio( villa hayes)?", "12 de Junio de Villa Hayes", 2000, _T),
     (r"caacupe( fbc| football club)?", "Caacupé FBC", 2000, _T), (r"(club )?chore central", "Choré Central", 0, _T),
-    (r"paranaense( fc| futbol club)?", "Paranaense FC", 0, _T), (r"(sport )?barrio g(uarani)?", "Sport Barrio Guaraní", 0, _T),
+    (r"paranaense( fc| futbol club)?", "Paranaense FC", 0, _T), (r"(sport )?(club )?barrio g(uarani)?", "Sport Barrio Guaraní", 0, _T),
     # o "Benjamín Aceval" da par-copa é o Club Dr. Benjamín Aceval, de Villa Hayes (o único com esse nome na Wikipédia)
     (r"(club )?(dr )?benjamin aceval", "Benjamín Aceval", 0, _T),
     (r"(club )?(sportivo |sp |spvo |svo )?iteno", "Sportivo Iteño", 0, _T),
@@ -83,7 +83,7 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"(deportivo )?liberacion", "Liberación", 0, _T), (r"(club )?fulgencio yegros( nemby)?", "Fulgencio Yegros", 0, _T),
     (r"(club general )?martin ledesma", "Martín Ledesma", 0, _T),
     (r"silvio pett?irossi asuncion|pettirossi as", "Silvio Pettirossi", 0, _T),
-    (r"(silvio )?pettirossi enc(arnacion)?", "Pettirossi de Encarnación", 0, _T),
+    (r"(silvio )?pett?irossi \(?enc(arnacion)?\)?", "Pettirossi de Encarnación", 0, _T),
 ]
 CLUBES = {**clubes_copa.CLUBES, **CLUBES_2}
 assert all(e in CLUBES for _, e, _, _ in REGRAS_2), [e for _, e, _, _ in REGRAS_2 if e not in CLUBES]

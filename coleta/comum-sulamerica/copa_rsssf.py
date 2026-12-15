@@ -241,7 +241,8 @@ def _ida_e_volta(x: rsssf_sul.Jogo) -> list[rsssf_sul.Jogo]:
     a, b = x.mandante, m.group(3).strip()
     volta = rsssf_sul.Jogo(linha=x.linha, mandante=b, visitante=a, gm=int(m.group(2)), gv=int(m.group(1)), rodada=x.rodada,
                            secao=x.secao, fase=x.fase, grupo=x.grupo, nota=x.nota,
-                           pen_m=x.pen_v, pen_v=x.pen_m, texto=x.texto)
+                           pen_m=x.pen_v, pen_v=x.pen_m, texto=x.texto, data=x.data_volta,   # "[May 20-27]": a volta no dia 27
+                           data_intervalo=bool(x.data_volta))
     x.visitante, x.pen_m, x.pen_v, x.nota = b, None, None, ""
     volta.volta = True   # a linha é a da ida: os autores (se houver) não são da volta
     return [x, volta]
@@ -373,7 +374,8 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     j.setdefault("obs_espn", []).append("mando pela ESPN (a fonte dá o jogo invertido)")
                     j["trocado"] = True
                     mandos_corrigidos += 1
-        if ed.datas_wiki and any(not j["x"].data for j in jogos):
+        aprox = lambda x: not x.data or x.data_intervalo   # sem data, ou só com a de um intervalo ("[Jun 23-27]")
+        if ed.datas_wiki and any(aprox(j["x"]) for j in jogos):
             import datas_wiki_copas
             a0_, a1_ = ed.anos_leitura or (ed.ano_inicio, ed.ano_fim)
             mapa_w: dict[tuple, set[str]] = {}
@@ -386,10 +388,10 @@ def importar(copa: Copa, relatorio: Path) -> None:
             # (ordem das fases: a da edição, senão a da copa; a ordem da página não serve: a RSSSF põe a final no topo)
             ordem_e_ = {f: k for k, f in enumerate(ed.ordem_fases)}
             ordem_f = {f: (ordem_e_.get(f, len(ordem_e_)), ordem_fase.get(f, 0)) for f in {j["fase"] for j in jogos}}
-            com_data = [(ordem_f[j["fase"]], j["x"].data) for j in jogos if j["x"].data]
+            com_data = [(ordem_f[j["fase"]], j["x"].data) for j in jogos if j["x"].data and not j["x"].data_intervalo]
             for j in jogos:
                 ds_ = mapa_w.get((j["m"], j["v"], j["gm"], j["gv"]), set())
-                if not j["x"].data and len(ds_) == 1:
+                if aprox(j["x"]) and len(ds_) == 1 and ds_ != {j["x"].data}:
                     d_ = next(iter(ds_))
                     k_ = ordem_f[j["fase"]]
                     antes_ = max((d for k, d in com_data if k < k_), default="")
@@ -397,7 +399,7 @@ def importar(copa: Copa, relatorio: Path) -> None:
                     if not (ed.ano_inicio <= int(d_[:4]) <= ed.ano_fim and antes_ <= d_ <= depois_):
                         datas_wiki_fora[0] += 1
                         continue
-                    j["x"].data = d_
+                    j["x"].data, j["x"].data_intervalo = d_, False
                     j.setdefault("obs_espn", []).append("data pela Wikipédia em espanhol")
                     datas_wiki_n[0] += 1
         fase_tab = {t.fase or padrao for t in tabs}

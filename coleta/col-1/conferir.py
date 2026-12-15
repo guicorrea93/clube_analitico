@@ -97,6 +97,15 @@ def preparar(e: Edicao) -> dict:
             jogos.remove(jg)
             pares[(jg["m"], jg["v"])] -= 1
             log.append(f"linha de nota que repete o jogo {jg['m']} x {jg['v']} ({jg['j'].texto}): fica de fora")
+    # rodada interzonal listada nas duas seções de grupo (1995/96, "Oct 10 (A vs B)" em col96:102 e :224): mesmo jogo, mesmo
+    # placar e mesma data duas vezes na página; fica a 1ª linha (RC5-028, 11/12/2026; como o ARG2-017 da arg-2)
+    vistos: set[tuple] = set()
+    for jg in list(jogos):
+        k = (jg["m"], jg["v"], jg["gm"], jg["gv"], jg["j"].data)
+        if jg["j"].data and not jg["j"].texto.startswith(("wiki", "ogol", "espn")) and k in vistos:
+            jogos.remove(jg)
+            log.append(f"jogo repetido na página (mesmo placar e data) — {jg['m']} x {jg['v']} ({jg['j'].texto}): fica de fora")
+        vistos.add(k)
     tabelas = []
     pag0 = (e.trechos or e.tabelas or [("", 0, 0)])[0][0]   # página das tabelas lidas
     for t in ts:

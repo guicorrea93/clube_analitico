@@ -199,27 +199,40 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     if e.ano_inicio >= 1994 and not e.sem_jogos or e.temporada in TABELA_OFICIAL:
         # UY-006: de 1994 em diante a classificação é a tabela anual (acumulada), não a do Apertura; UY-011: 1951 pela
         # tabela publicada. Entre as tabelas com todos os clubes, a de mais jogos
+        # (UY-006, 11/12/2026) nem tabela de duas temporadas ("Relegation Table" de 2007/08, 60 J; clube com mais jogos
+        # que no ano) nem a de uma fase só (2001, 2002 e 2004: 1ª fase de 17 J, os clubes jogaram 35-38): a tabela tem de
+        # trazer ao menos 80% dos jogos dos clubes; sem ela, a D-02 com todos os jogos
         cands = [tb for tb in p["tabelas"] if {r["clube"] for r in tb["linhas"]} >= set(clubes) - {None}
-                 and all(r["j"] is not None for r in tb["linhas"])]
-        pub = max(cands, key=lambda tb: sum(r["j"] for r in tb["linhas"]), default=pub)
+                 and all(r["j"] is not None for r in tb["linhas"])
+                 and (e.temporada in TABELA_OFICIAL
+                      or all(r["j"] <= calc.get(r["clube"], [0])[0] for r in tb["linhas"] if r["clube"] in clubes)
+                      and sum(r["j"] for r in tb["linhas"] if r["clube"] in clubes) >= 0.8 * sum(calc.get(c, [0])[0] for c in clubes))]
+        pub = max(cands, key=lambda tb: sum(r["j"] for r in tb["linhas"]), default=None)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF (uruhist.html) é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
     if e.temporada in CALCULADA:   # UY-006 (04/12/2026): sem tabela anual lida, a D-02 com todos os jogos
         pub = None
     linhas = []
+    # a queda pode estar noutra tabela da página (2007/08: "Relegated" na "Relegation Table" de duas temporadas, não na
+    # Aggregate Table usada; 2002: na do torneio de rebaixamento; UY-006, 11/12/2026)
+    queda = {r["clube"]: r["obs"] for tb in p["tabelas"] for r in tb["linhas"]
+             if r.get("clube") and re.search(r"\brelegated\b", r.get("obs", "") or "", re.I)}
     if pub:
         for k, r in enumerate(pub["linhas"], 1):
             pts_calc = r["v"] * pv + r["e"]
+            obs = r.get("obs", "") or ""
+            if r["clube"] in queda and not re.search(r"relegat", obs, re.I):
+                obs = "; ".join(x for x in (obs, queda[r["clube"]]) if x)
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            "pts": r["pts"], "ajuste": r["pts"] - pts_calc,
-                           "obs": r.get("obs", ""), "fonte": f"RSSSF ({pub['fonte']})"})
+                           "obs": obs, "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
-                           "ajuste": 0, "obs": notas.get(c, ""),
+                           "ajuste": 0, "obs": notas.get(c) or queda.get(c, ""),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
@@ -244,9 +257,18 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "campeao"
     if k == 2 and campeao and temporada not in SEM_VICE:   # UY-003: edição sem campeão não tem vice; UY-008: 1947
         return "vice"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    if r["clube"] in REBAIXADOS_RSSSF.get(temporada, ()):
+        return "rebaixado"
+    # "Relegation Playoff" (2002: os 8 de baixo foram ao Torneo Permanencia) não é queda (como o PY-011 da par-1)
+    if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
+
+
+# UY-006 (11/12/2026): queda numa tabela fora do trecho da edição (2002, "Torneo Permanencia 2002", uru02:959-966) ou
+# decidida no playoff (2006/07, "Rocha relegated", uru07:879). Os outros "Relegation Playoff" ficaram: 1938 Liverpool,
+# 1939 e 1940 Bella Vista, 1994 Rampla Juniors, 2006/07 Progreso ("remained in First Division", "Rampla remain")
+REBAIXADOS_RSSSF = {"2002": {"Racing de Montevideo", "Progreso", "Paysandú Bella Vista"}, "2006/07": {"Rocha FC"}}
 
 
 def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:

@@ -257,6 +257,9 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
 
 # observação de um clube na classificação final (decisões do Guilherme)
 OBS_CLASSIF = {("1970", "Deportivo Morón"): "1º da fase regular (30 rodadas); o título foi decidido no grupo final (D-26)"}
+# ARG2-001 (11/12/2026): a nota da D-26 também na edição (antes só no código: a coluna saía vazia)
+OBS_EDICAO = {"1970": "Deportivo Morón foi o 1º da fase regular (30 rodadas); o título foi decidido no grupo final, "
+                      "com Ferro Carril Oeste campeão e Almirante Brown vice (D-26)"}
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
@@ -330,7 +333,8 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "vice"
     if r["clube"] in REBAIXADOS.get(temporada, ()):
         return "rebaixado"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    # "Relegation Playoff" não é queda (PAR2-003, 11/12/2026): só "Relegated" (o playoff perdido vem numa nota "relegated")
+    if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
 
@@ -497,7 +501,8 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
+                                                                   OBS_CLASSIF.get((e.temporada, r["clube"]), "")) if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -530,7 +535,8 @@ def gravar(eds: list[dict]) -> None:
         vice = final[1]["clube"] if len(final) > 1 and d["campeao"] else ""   # sem campeão, sem vice (ARG2-010, D-31)
         L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(d["clubes"]), e.pontos_vitoria,
                              ("tabela anual (soma das fases de grupos do Apertura e do Clausura)" if e.soma_de else
-                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice, "RSSSF", e.obs])
+                              formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice, "RSSSF",
+                             "; ".join(x for x in (e.obs, OBS_EDICAO.get(e.temporada, "")) if x)])
         n_tab = len(vistas)
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,

@@ -248,6 +248,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 
 OBS_VICE: dict[str, str] = {}
+# BOL1-002 (11/12/2026): a briga das fontes em 1982, na observação da edição (com a do vice da D-54)
+NOTA_EDICAO = {"1982": "as fontes brigam nas datas: a Wikipédia em espanhol (base dos jogos) dá a final Bolívar x Wilstermann "
+                       "em 12 e 16/12 e a definição do subcampeonato Wilstermann x Blooming em 19 e 23/12; a RSSSF (bolhist) "
+                       "dá Wilstermann x Blooming como semifinal (2-0 e 0-0, 2 e 6/12) e a final em 19 e 23/12"}
 VICE_DECIDIDO = {
     "1968": ("Litoral (Cochabamba)", "subcampeão decretado pela FBF em 17/01/1969: o Guabirá, empatado em pontos, não "
                                       "jogou o desempate (D-55 a)"),
@@ -257,12 +261,20 @@ VICE_DECIDIDO = {
 VICES_ES: dict[str, str] = {}
 
 
-def situacao(r: dict, campeao: str | None, k: int) -> str:
+# PAR2-003 (11/12/2026): playoff de rebaixamento perdido, que a tabela só marca "Relegation Playoff" (bol2021:805 "Real
+# Potosí relegated"; bol2023:929 "Libertad Gran Mamoré relegated"); o ABB ganhou o de 2025 nos pênaltis (bol2025:813)
+REBAIXADOS_RSSSF = {"2021": {"Real Potosí"}, "2023": {"Libertad Gran Mamoré"}}
+
+
+def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
     if r["clube"] == campeao:
         return "campeao"
     if k == 2:
         return "vice"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    if r["clube"] in REBAIXADOS_RSSSF.get(temporada, ()):
+        return "rebaixado"
+    # "Relegation Playoff" não é queda (PAR2-003, 11/12/2026): só "Relegated" (o playoff perdido vem numa nota "relegated")
+    if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
 
@@ -428,7 +440,7 @@ def gravar(eds: list[dict]) -> None:
         # classificação final
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
-                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
+                                             r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
                                                                    OBS_VICE.get(e.temporada, "") if r["pos"] == 2 else "") if x)])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
@@ -468,7 +480,8 @@ def gravar(eds: list[dict]) -> None:
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])), e.obs])
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])),
+                             "; ".join(x for x in (e.obs, OBS_VICE.get(e.temporada, ""), NOTA_EDICAO.get(e.temporada, "")) if x)])
         n_tab = 0 if e.sem_jogos or e.incompleta else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
@@ -643,7 +656,10 @@ if __name__ == "__main__":
     from campeoes_wiki import campeoes as campeoes_wiki, vices as vices_wiki
     from ler_rsssf import vices
     VICES.update({**vices_wiki(), **vices()})   # vice da lista da RSSSF; a da Wikipédia confere
-    VICES_ES.update(vices_wiki())   # o "subcampeón" da FBF (D-54: vai para a observação quando não é o finalista)
+    # o "subcampeón" da FBF (D-54: vai para a observação quando não é o finalista): a lista em espanhol (BOL1-010, 11/12/2026);
+    # a em inglês só onde a espanhola não chega
+    from campeoes_wiki import subcampeones_es
+    VICES_ES.update({**vices_wiki(), **subcampeones_es()})
     WIKI.update(campeoes_wiki())
     from campeoes_wiki import artilheiros as artilheiros_wiki
     for t_, v_ in artilheiros_wiki().items():   # Wikipédia em inglês onde a lista da RSSSF (1977-2005) não chega

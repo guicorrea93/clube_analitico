@@ -218,6 +218,9 @@ VICES: dict[str, str] = {}
 # franquia do 9 de Octubre de Manta, que é outro clube (cessão de vaga): o título de 1988 é do 9 de Octubre de Manta
 CAMPEAO_DECIDIDO = {"1988": ("9 de Octubre de Manta", "campeão 9 de Octubre de Manta (D-29 f): a lista da RSSSF dá o Delfín, "
                                                       "que nasceu em 1989 da franquia do 9 de Octubre de Manta")}
+# ECU2-003 (11/12/2026): a nota da D-29 f também no pacote (edição e linha do campeão), não só no relatório
+NOTA_DECIDIDO = {"1988": "9 de Octubre de Manta: a franquia virou o Delfín em 1989 (outro clube, cessão de vaga); a lista da "
+                         "RSSSF dá o título ao Delfín, que fica com 2 títulos da Segunda (D-29 f)"}
 REBAIXADOS: dict[str, set[str]] = {}
 
 
@@ -228,7 +231,8 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "vice"
     if r["clube"] in REBAIXADOS.get(temporada, set()):   # CO-007: lista da Wikipédia em espanhol
         return "rebaixado"
-    if re.search(r"relegat|descend|rebaix", r.get("obs", ""), re.I):
+    # "Relegation Playoff" não é queda (PAR2-003, 11/12/2026): só "Relegated" (o playoff perdido vem numa nota "relegated")
+    if re.search(r"\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):
         return "rebaixado"
     return ""
 
@@ -394,7 +398,9 @@ def gravar(eds: list[dict]) -> None:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"], e.temporada), r["fonte"],
                                              "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "",
-                                                                   BONUS.get(e.temporada, {}).get(r["clube"], "")) if x)])
+                                                                   BONUS.get(e.temporada, {}).get(r["clube"], ""),
+                                                                   NOTA_DECIDIDO.get(e.temporada, "") if r["clube"] == d["campeao"] else "")
+                                                       if x)])
         # tabelas publicadas (as que entraram na conferência)
         vistas = set()
         for tb in p["tabelas"]:
@@ -438,7 +444,8 @@ def gravar(eds: list[dict]) -> None:
                              ("sem jogos (só a tabela final)" if e.sem_jogos else
                               formato(ordem_f, L["fases"], e.temporada)), d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["Wikipédia (es)"] if e.wiki else []) +
-                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])), e.obs])
+                                       (["ogol"] if og["ligado"] else []) + (["ESPN"] if es["ligado"] else [])),
+                             "; ".join(x for x in (e.obs, NOTA_DECIDIDO.get(e.temporada, "")) if x)])
         n_tab = 0 if e.sem_jogos else len(vistas)   # sem jogos: a tabela não tem com o que ser conferida
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,

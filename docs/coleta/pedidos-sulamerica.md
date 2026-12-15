@@ -1935,3 +1935,80 @@ Comparado com o pacote atual (que é o de 03/12 mais as correções do plano). C
 Testes de carga OK: ecu-1, ven-1, chi-1, uru-2, ven-copa.
 
 **Para o agente 1:** recarregar ecu-1, ven-1, chi-1, uru-2 e ven-copa.
+
+## Parecer da revisão de 10/12 — blocos 2 e 3: código comum e notas das decisões — 11/12/2026
+
+Comparação com o pacote do GitHub (0633c0d5). Nenhum placar mudou.
+
+**Leitor de datas (`coleta/comum-sulamerica/rsssf_sul.py`; RC5-033, BOL1-001, VENCOPA-001, CH-012, RC5-028):**
+- intervalo de uma rodada (até 6 dias: "First Leg [May 27-30]", "Round 1 [Aug 15-16]") dá o 1º dia; intervalo maior ("Round 1
+  [Aug 31-Sep 21]") deixa os jogos sem data (antes: o 1º dia em todos, ou a data de outra fase);
+- colchete sozinho antes de um confronto de ida e volta ("[May 20-27]" + "A 3-0 0-3 B", Copa Chile 2009): ida no 1º dia e
+  volta no último; nas copas, a data da Wikipédia em espanhol vale por cima de uma data de intervalo;
+- data com texto sem vírgula ("[Jul 9 Francisco Sánchez...", "[Nov 28 in Calama]", "[May 28 Th]"), data com o jogo entre
+  parênteses ("Oct 10 (A vs B)"), "First Leg (May 23)" e "9th Feb, 1930 at River Plate" agora são lidas;
+- fase nova e título de perna sem data ("Second Leg", "Playoff") não herdam mais a data de cima (antes só nas copas);
+- "[dates?]" zera a data (ven-1 1945, par-1 1998: herdavam a de cima; no ven-1 o "dates?" ainda entrava como autor de gol).
+
+Efeito: arg-2 80 datas (1998/99 e 1999/00: o Reducido saiu de 19/06/1999 e 25/06/2000; clube com 2 jogos no mesmo dia: 118 ->
+64); chi-1 3 (2005 Apertura volta em 09/07; repescagens 2007 e 2008 Clausura em 28/11 e 12/11, como a ESPN); chi-copa 63
+(voltas de 2009 e 2010 com data; intervalos longos sem data ou com a da Wikipédia); ven-copa 184 (2011-2016: a ida da
+Primeira fase sai do 1º dia do intervalo e fica sem data ou com a da Wikipédia; 2007-2009 voltas com data; 2018 ida em 08/08,
+não 18/07); ven-1 15 (1945; 12 -> 2 casos de 2 jogos no mesmo dia); bol-1 4 (1994: final do Apertura, jogo extra e
+repescagem sem data, não 22/05); arg-1 1 (1929 final em 09/02/1930, agora pela linha da data); arg-copa 2; per-1 4 (playoffs
+de 1984 e 1991 sem a data de outra fase); par-1 3 (1998, "[dates?]").
+
+**RC5-028 (col-1 1995/96):** a rodada interzonal "Oct 10 (A vs B)" listada nas duas seções de grupo entra uma vez (8 jogos
+a menos) e com a data 10/10/1995; jogo com mesmo par, placar e data duas vezes na página fica de fora (`conferir.py`, com
+log). Clube com 2 jogos no mesmo dia em 1995/96: 16 -> 0.
+
+**D-02 (RC5-025, UY-006, per-1):**
+- par-1: a classificação usa `ordem_final` (como as outras ligas): tabela publicada só com todos os jogos de cada clube.
+  1998-2007 saem da tabela de uma fase (9-22 J) para a soma da temporada (22-46 J), na ordem campeão, vice, fase alcançada,
+  fase final de liga e pontos. Mudam também 1961, 1963, 1967, 1981, 2008 Clausura, 2015 Clausura e 2020 Clausura (os jogos de
+  desempate e playoff entram nos números; 2020 Clausura: semifinalistas Sol de América e Guaireña em 3º e 4º; 2008
+  Clausura: Tacuary -1, a punição da tabela publicada).
+- uru-1: a tabela anual só vale se não tem mais jogos que o clube e traz pelo menos 80% dos jogos: 2007/08 usa a Aggregate
+  Table (uru08:793, 30 J; antes a "Relegation Table" de duas temporadas, 60 J); 2001, 2002 e 2004 saem da 1ª fase (17 J)
+  para a soma (35-38 J). A queda que está noutra tabela da página entra (2007/08 Fénix, Miramar, Progreso; 1951 Montevideo
+  Wanderers, "Relegated from 1st level: Wanderers"); 2002 pelo "Torneo Permanencia 2002" (Racing, Progreso, Bella Vista de
+  Paysandú) e 2006/07 Rocha ("Rocha relegated").
+- per-1: 1981 e 1983 saem da tabela da fase regular (30 e 32 J) para a soma com a liguilla (com as punições da tabela). As
+  outras edições com playoff (2002-2023) continuam com a tabela anual: a ordem calculada do per-1 põe na frente quem jogou
+  um desempate (2019: Municipal de 16º para 11º) e a do `ordem_final` erra os pontos de 1931-1942 (3-2-1); fica aberto.
+- arg-1: ainda não passa pelo `ordem_final`; a varredura (classificação com 3+ jogos a menos que o pacote, em 1/3 dos
+  clubes) só acha 1897, 1914 Federación e 1926 Asociación, que ficam abertos para a próxima rodada; nada mudou.
+
+**"Relegation Playoff" não é queda (PAR2-002, PAR2-003; o PY-011 em todas as ligas):** a regra `relegat` virou `relegated` em
+arg-1, arg-2, bol-1, col-1, col-2, ecu-2, uru-1, uru-2 e ven-1. Cada marca que saiu foi conferida no resultado do playoff
+na página: ficaram na divisão Unión (arg 1982 Metropolitano) e Chaco For Ever (arg 1989/90), ABB (bol 2025, pênaltis),
+Cerrito (uru-2 1993, "eventually were not relegated"), ItalMaracaibo (ven 2004/05), Liverpool (uru 1938), Bella Vista (uru
+1939 e 1940), Rampla (uru 1994), Progreso (uru 2006/07) e os 5 do Torneo Permanencia 2002 que se salvaram. Caíram no playoff
+e seguem marcados: Real Potosí (bol 2021) e Libertad Gran Mamoré (bol 2023). PE-003: León de Huánuco rebaixado em 1979 (per-1;
+peruhist:1428 "[Relegated]").
+
+**par-2:** PAR2-002 rebaixados pelo campo "descendidos" da Wikipédia em espanhol de cada ano (2000-2025; 31 marcas novas,
+as da revisão); 1998 e 1999 com nome de fora da edição valem junto com a nota da tabela. PAR2-003: 2008 sem o Fernando de la
+Mora (playoff anulado). PAR2-006: os desempates ficam fora dos números (2014 San Lorenzo e Santaní 30 J, 57 pts). PAR2-007: a
+2ª parte da tabela de 2018 e 2019 (cortada pela linha do rebaixamento) não vira grupo: os jogos ficam sem grupo, liga única.
+PAR2-004: 2013 pela tabela da RSSSF (= Wikipédia; falta um jogo em todas as fontes).
+
+**Notas das decisões (bloco 3):**
+- ARG2-001 (D-26): a nota do Morón sai na linha dele (1970, 8º) e na edição.
+- ECU2-003 (D-29 f): 1988 com a nota da franquia (9 de Octubre de Manta virou o Delfín; o Delfín fica com 2 títulos, 1989 1ª
+  etapa e 2015) na edição e na linha do campeão.
+- BOL1-002 e BOL1-010 (D-54): o subcampeón da FBF vem da lista da Wikipédia em ESPANHOL ("Primera División de Bolivia",
+  baixada em data/coleta/bol-1/wikipedia/es_campeoes.txt); a nota agora sai em 1981 (The Strongest), 1982 (Blooming), 1983
+  (Blooming) e 1984 (Oriente), além de 1985, 1991 e 1997, na linha do vice e na edição. 1982 com a briga de datas das fontes na
+  observação da edição.
+- EC-004 (D-18 a): "rebaixado ao fim da 1ª etapa (D-18 a)" nos 48 rebaixados de 1970-1981.
+
+**Do bloco 4, já feitos:** PE-003 (acima), VEN1-001 (2021: a Primeira fase com os grupos Central, Occidental e Oriental, 84
+jogos cada), PAR2-004 (acima) e PAR2-005 (par-2: a "Fase final" conta como liga na ordem da D-02; 2001 Recoleta, Sport
+Colombia, Nacional, 3 de Febrero, Resistencia, Presidente Hayes; 2003 3 de Febrero 2º, General Caballero 3º, Cerro Corá 4º;
+2000 os 10 da fase final na ordem da RSSSF, para00:736, e depois os 6 eliminados; 1999 a ordem da liguilla, para99:434-437,
+que o leitor não lê por não ter gols). Ficam abertos: CO-004 (col-1 1966, 350 de 364 jogos: sem fonte) e CH-007 (chi-1
+1985, os 2 jogos sem 3ª fonte).
+
+**Para o agente 1:** recarregar arg-1, arg-2, arg-copa, bol-1, chi-1, chi-copa, col-1, ecu-1, ecu-2, par-1, par-2, per-1,
+uru-1, uru-2, ven-1 e ven-copa.

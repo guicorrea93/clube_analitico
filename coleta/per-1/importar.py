@@ -136,7 +136,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     ts += [{**a, "linhas": a["linhas"] + b["linhas"]} for a, b in zip(ts, ts[1:])
            if a["fonte"] == b["fonte"] and not {r["clube"] for r in a["linhas"]} & {r["clube"] for r in b["linhas"]} and
            b["linhas"][0]["pos"] == len(a["linhas"]) + 1]
-    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes)]
+    # D-02 (11/12/2026): em 1981 e 1983 a tabela com todos os clubes é a da fase regular (30 e 32 J; a liguilla vem depois):
+    # só vale a que tem todos os jogos de cada clube. (Nas outras edições com playoff, 2002-2023, a tabela anual continua:
+    # a ordem calculada daqui põe na frente quem jogou um desempate; fica para a próxima rodada, com a ordem do ordem_final)
+    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes)
+             and (e.temporada not in D02_TABELA_DA_FASE or all(r["j"] == calc.get(r["clube"], [0])[0] for r in tb["linhas"]))]
     pub = max(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]), default=None)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
         pub = next((tb for tb in p["tabelas"] if tb.get("sem_conferencia")), None)
@@ -179,10 +183,16 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                                "ajuste": None, "obs": "", "fonte": "lista de campeões da Wikipédia em inglês (campeão e vice)"})
     else:
+        aj: dict[str, int] = {}
+        if e.temporada in D02_TABELA_DA_FASE:   # a punição ou o bônus da tabela da fase regular continua (CH-015)
+            sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
+            import ordem_final
+            aj = ordem_final.ajustes_publicados(p, clubes, pv)
         for c in clubes:
             x = calc.get(c, [0] * 6)
-            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pontos(x[1], x[2], x[3]),
-                           "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
+            linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
+                           "pts": pontos(x[1], x[2], x[3]) + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": "",
+                           "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
         linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
     if pub and not e.sem_jogos:   # clubes com jogos que a tabela usada não tem vêm depois, calculados
         for c in sorted(set(clubes) - {r["clube"] for r in linhas}, key=lambda c: -(calc.get(c, [0] * 6)[1])):
@@ -232,11 +242,15 @@ PONTOS_ES: dict[tuple[str, str], tuple[int, str]] = {
     ("2022", "César Vallejo"): (60, "-3 pontos (Resolución N° 046-CCL-FPF-2022), pela Wikipédia em espanhol"),
 }
 SOMA_ANO = {"2001", "2004", "2005"}
+D02_TABELA_DA_FASE = {"1981", "1983"}   # a tabela com todos os clubes é só da fase regular (D-02, 11/12/2026)
 
 
 # PE-014: rebaixados pela Wikipédia em espanhol (rebaixados_es.py), só os que jogaram a edição; de 1984 a 1991 (Regionais),
 # também só os que não jogam a edição seguinte
 REBAIXADOS: dict[str, set[str]] = {}
+# PE-003 (11/12/2026): anos que a lista da Wikipédia em espanhol não traz; vale a RSSSF (1979: o León de Huánuco perdeu o
+# "Relegation Playoff", peruhist:1428 "[Relegated]"; a linha usada na classificação é a do grupo, "[To Relegation Playoff]")
+REBAIXADOS_RSSSF: dict[str, set[str]] = {"1979": {"León de Huánuco"}}
 _NOME_ES = {"Sportivo Jorge Chávez": "Jorge Chávez", "Jorge Washingthon": "Jorge Washington", "Lawn Tennis": "Lawn Tennis de la Exposición",
             "FBC Piérola": "Piérola", "La Joya-Iqueño": "Juventud La Joya", "Deportivo Pacífico": "Sport Pacífico",
             "Deportivo Binacional": "Binacional"}   # grafias da es que as REGRAS não pegam
@@ -247,7 +261,7 @@ def situacao(r: dict, campeao: str | None, k: int, temporada: str = "") -> str:
         return "campeao"
     if k == 2 and campeao:
         return "vice"
-    if r["clube"] in REBAIXADOS.get(temporada, ()):
+    if r["clube"] in REBAIXADOS.get(temporada, ()) or r["clube"] in REBAIXADOS_RSSSF.get(temporada, ()):
         return "rebaixado"
     # PE-003: só "Relegated" explícito; "to Relegation Group/Playoff" não é queda
     if re.search(r"(?<!to )\brelegated\b|descend|rebaix", r.get("obs", ""), re.I):

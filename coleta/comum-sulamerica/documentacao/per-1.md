@@ -269,8 +269,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 66 edições
-- calculada: 43 edições
+- RSSSF: 64 edições
+- calculada: 45 edições
 
 **Observações das edições:**
 
@@ -433,7 +433,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Universitario | Sporting Cristal |
 | 2025 | Universitario | Cusco FC |
 
-**Rebaixados marcados na classificação:** 177 em 83 edições (só onde a tabela publicada marca a queda); quem mais caiu: José Gálvez (6), Ciclista Lima (5), Carlos Mannucci (5), Atlético Torino (5), Jorge Chávez (4).
+**Rebaixados marcados na classificação:** 178 em 84 edições (só onde a tabela publicada marca a queda); quem mais caiu: José Gálvez (6), Ciclista Lima (5), Carlos Mannucci (5), Atlético Torino (5), León de Huánuco (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

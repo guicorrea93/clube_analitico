@@ -386,6 +386,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1936: reservas dos clubes da 1ª divisão junto com os de 2ª divisão; campeão: os reservas do Boca (melhor time de 2ª divisão: Sportivo Dock Sud)
 - 1939: reservas dos clubes da 1ª divisão junto com os de 2ª divisão na 1ª fase; o título e o acesso saíram dos torneios de promoção e final, só com os de 2ª divisão
 - 1948: campeonato interrompido pela greve dos jogadores e abandonado, sem campeão (o Argentinos Juniors liderava); a AFA devolveu à 1ª divisão os últimos rebaixados (Atlanta e Ferro Carril Oeste) e não houve rebaixamento
+- 1970: Deportivo Morón foi o 1º da fase regular (30 rodadas); o título foi decidido no grupo final, com Ferro Carril Oeste campeão e Almirante Brown vice (D-26)
 - 1976 1º: primeiro dos dois campeonatos de 1976, cada um com seu campeão e acesso
 - 1976 2º: segundo dos dois campeonatos de 1976, com o grupo do rebaixamento do ano
 - 2014 Zona A: torneio de transição de 2014 em duas zonas, sem campeão (D-49): subiram os 5 primeiros de cada zona (a RSSSF dá o Colón, 1º da Zona A, como campeão)

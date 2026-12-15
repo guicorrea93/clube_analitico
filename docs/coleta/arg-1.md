@@ -46,7 +46,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1918 | 20 | 191 (190) | 488 | 0 | 2 / 0 | Racing Club | RSSSF (arg18) |
 | 1919 Asociación | 6 | 18 (18) | 55 | 0 | 1 / 0 | Boca Juniors | RSSSF (arg19) |
 | 1919 Amateurs | 14 | 91 (91) | 276 | 3 | 0 / 1 | Racing Club | RSSSF (arg19) |
-| 1920 Asociación | 13 | 153 (153) | 356 | 1 | 1 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1920 Asociación | 13 | 153 (153) | 356 | 0 | 1 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1920 Amateurs | 19 | 306 (306) | 822 | 0 | 1 / 0 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1921 Asociación | 11 | 98 (98) | 225 | 114 | 1 / 0 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1921 Amateurs | 21 | 405 (405) | 963 | 413 | 0 / 1 | Racing Club | calculada (fase alcançada, pontos, saldo, gols pró) |

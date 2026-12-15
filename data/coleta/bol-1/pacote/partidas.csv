@@ -844,10 +844,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0002,1994,Semifinal do Apertura,,,1994-05-15,,Independiente Petrolero,Real Santa Cruz,2,1,,,,,,,RSSSF,rsssf:bol94:38,,
 1994-0003,1994,Semifinal do Apertura,,,1994-05-21,,Real Santa Cruz,Independiente Petrolero,3,1,,,,,,,RSSSF,rsssf:bol94:42,,
 1994-0004,1994,Semifinal do Apertura,,,1994-05-22,,San José,Jorge Wilstermann,4,0,,,,,,,RSSSF,rsssf:bol94:44,,
-1994-0005,1994,Final do Apertura,,,1994-05-22,,Jorge Wilstermann,Independiente Petrolero,3,1,,,,,,,RSSSF,rsssf:bol94:52,,
-1994-0006,1994,Final do Apertura,,,1994-05-22,,Independiente Petrolero,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol94:55,,
-1994-0007,1994,Final do Apertura - jogo extra,,,1994-05-22,,Jorge Wilstermann,Independiente Petrolero,5,3,,,,,,,RSSSF,rsssf:bol94:58,,
-1994-0008,1994,Desempate do rebaixamento (contra a 2ª divisão),,,1994-05-22,,Ciclón,Always Ready,2,0,,,,,,,RSSSF,rsssf:bol94:102,,ida e volta numa linha só
+1994-0005,1994,Final do Apertura,,,,,Jorge Wilstermann,Independiente Petrolero,3,1,,,,,,,RSSSF,rsssf:bol94:52,,
+1994-0006,1994,Final do Apertura,,,,,Independiente Petrolero,Jorge Wilstermann,1,0,,,,,,,RSSSF,rsssf:bol94:55,,
+1994-0007,1994,Final do Apertura - jogo extra,,,,,Jorge Wilstermann,Independiente Petrolero,5,3,,,,,,,RSSSF,rsssf:bol94:58,,
+1994-0008,1994,Desempate do rebaixamento (contra a 2ª divisão),,,,,Ciclón,Always Ready,2,0,,,,,,,RSSSF,rsssf:bol94:102,,ida e volta numa linha só
 1994-0009,1994,Desempate do rebaixamento (contra a 2ª divisão),,,,,Always Ready,Ciclón,0,0,,,,,,,RSSSF,rsssf:bol94:102,,ida e volta numa linha só; mando da volta presumido
 1995-0001,1995,Apertura,A,,1995-03-04,,Bolívar,Oriente Petrolero,4,0,,,,,,,RSSSF,rsssf:bol95:36,,
 1995-0002,1995,Apertura,B,,1995-03-05,,Blooming,Ciclón,4,1,,,,,,,RSSSF,rsssf:bol95:39,,

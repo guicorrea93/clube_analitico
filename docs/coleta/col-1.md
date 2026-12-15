@@ -64,7 +64,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col93) |
 | 1994 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col94) |
 | 1995 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col95) |
-| 1995/96 | 16 | 208 (208) | 541 | 0 | 5 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995/96 | 16 | 200 (200) | 527 | 0 | 5 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -771,6 +771,14 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col96:967: Envigado tabela [6, 3, 2, 1, 6, 3] jogos [4, 1, 2, 1, 3, 3] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col96:967: Cortuluá tabela [6, 1, 3, 2, 6, 8] jogos [6, 0, 4, 2, 5, 8] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col96:967: Independiente Medellín tabela [6, 0, 1, 5, 5, 13] jogos [2, 0, 2, 0, 2, 2] — a outra tabela publicada (col96) fecha com os jogos: o erro é desta tabela
+- jogo repetido na página (mesmo placar e data) — América de Cali x Deportivo Cali (col96:225): fica de fora
+- jogo repetido na página (mesmo placar e data) — Atlético Nacional x Independiente Medellín (col96:226): fica de fora
+- jogo repetido na página (mesmo placar e data) — Millonarios x Independiente Santa Fe (col96:227): fica de fora
+- jogo repetido na página (mesmo placar e data) — Atlético Huila x Deportes Tolima (col96:228): fica de fora
+- jogo repetido na página (mesmo placar e data) — Unión Magdalena x Junior de Barranquilla (col96:229): fica de fora
+- jogo repetido na página (mesmo placar e data) — Once Caldas x Deportivo Pereira (col96:230): fica de fora
+- jogo repetido na página (mesmo placar e data) — Atlético Bucaramanga x Envigado (col96:231): fica de fora
+- jogo repetido na página (mesmo placar e data) — Cortuluá x Deportes Quindío (col96:232): fica de fora
 
 ### 1996/97
 

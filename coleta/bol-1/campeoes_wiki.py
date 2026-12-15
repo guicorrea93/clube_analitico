@@ -97,3 +97,26 @@ if __name__ == "__main__":
     c = campeoes()
     print(len(c), "faltam:", [e.temporada for e in EDICOES if e.temporada not in c])
     print("sobram:", [k for k in c if k not in {e.temporada for e in EDICOES}])
+
+
+ARQ_ES = ARQ.with_name("es_campeoes.txt")
+
+
+@lru_cache(maxsize=None)
+def subcampeones_es() -> dict[str, str]:
+    """{ano: subcampeón} da lista "Campeones" da Wikipédia em espanhol ("Primera División de Bolivia", es_campeoes.txt),
+    de 1977 a 2000 (as linhas "[[Liga de Fútbol Profesional Boliviano <ano>|<ano>]]"): o 2º colocado que a FBF reconhece,
+    que vai na observação do vice quando não é o finalista (D-54; BOL1-010, 11/12/2026: antes a comparação era com a
+    lista em inglês, que não traz o subcampeón da FBF)."""
+    if not ARQ_ES.exists():
+        return {}
+    saida: dict[str, str] = {}
+    for bloco in ARQ_ES.read_text(encoding="utf-8").split("\n|-"):
+        cel = bloco.split("\n|")[1:]
+        if len(cel) < 4 or not re.match(r"align=center\|'*\d+", cel[0]):
+            continue
+        m = re.search(r"\[\[Liga de Fútbol Profesional Boliviano (\d{4})\|", cel[1])
+        if m:
+            vice = re.sub(r"\[\[(?:Archivo|File):[^\]]*\]\]", "", cel[3])
+            saida[m.group(1)] = re.sub(r"\(\d+\)", "", _texto(vice)).strip(" '")
+    return saida

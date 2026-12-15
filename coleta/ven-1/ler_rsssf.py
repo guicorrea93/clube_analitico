@@ -209,10 +209,12 @@ FECHA_2016 = r"^(Final \d{4}|Champions?hip (Playoff|Final|Match)( \(.*\))?|Tabla
 # RC5-030 (2020): o Apertura foi anulado (Covid) e a temporada recomeçou com o "Group Stage" (dois grupos) e a "Final" do
 # ano; o "Group Stage" fecha o Apertura (sem isso, grupos e final viravam "Apertura" e "Final do Apertura")
 FECHA_ANO = {"2020": r"^(Group Stage)"}
+# VEN1-001 (11/12/2026): grupos com título só do nome (2021: "Central", "Occidental", "Oriental" na 1ª fase)
+GRUPOS_ANO = {"2021": r"^(Central|Occidental|Oriental)$"}
 
 
-def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, str]], fecha: str = FECHA
-              ) -> tuple[dict[int, str], dict[int, str], dict[int, bool], dict[int, str]]:
+def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, str]], fecha: str = FECHA,
+              grupo_extra: str | None = None) -> tuple[dict[int, str], dict[int, str], dict[int, bool], dict[int, str]]:
     """Por linha: o torneio em vigor ("" = campeonato), o grupo marcado em título, se a fase de mata-mata lida antes ficou
     velha (título de fase anterior ao começo do torneio em vigor) e a fase do último título."""
     torneio, grupo, fase = "", "", ""
@@ -230,6 +232,8 @@ def _torneios(ls: tuple[str, ...], ini: int, fim: int, fases: list[tuple[str, st
         if (f := next((nome for rx, nome in fases if re.search(rx, s, re.I)), None)) is not None:
             ult_fase, grupo, fase = i, "", f   # fase nova: o grupo da fase anterior não vale mais
         if m := re.match(_GRUPO, s):
+            grupo = m.group(1)
+        elif grupo_extra and (m := re.match(grupo_extra, s)):
             grupo = m.group(1)
         por_linha[i], grupos[i], velha[i], ult[i] = torneio, grupo, ult_fase < ini_t, fase
     return por_linha, grupos, velha, ult
@@ -327,7 +331,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         fecha = FECHA_2016 if e.ano_inicio >= 2016 else FECHA
         if e.temporada in FECHA_ANO:
             fecha = f"(?:{fecha}|{FECHA_ANO[e.temporada]})"
-        tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES, fecha)
+        tor, gru, velha, ult = _torneios(ls, ini, fim, e.fases + FASES, fecha, GRUPOS_ANO.get(e.temporada))
         if re.search(r"(Apertura|Clausura|Adecuación)$", e.temporada):   # a edição já é o torneio: o título não vira fase
             tor = {}
         for x in j:
@@ -336,7 +340,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             if not x.fase and ult.get(x.linha, "").startswith("Desempate"):
                 x.fase = ult[x.linha]   # desempate com "Round 1", "Round 2": o leitor comum volta à fase de liga a cada rodada
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
-            if not x.grupo and gru.get(x.linha) and x.fase in COM_GRUPO:
+            if not x.grupo and gru.get(x.linha) and (x.fase in COM_GRUPO or e.temporada in GRUPOS_ANO):
                 x.grupo = gru[x.linha]
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))

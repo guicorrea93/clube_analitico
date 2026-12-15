@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 106, de 1921 a 2025; 25 sem jogos.
-- **Jogos:** 13580 (13528 com placar); **gols:** 34189; **gols com autor:** 6816 (20%); **cartões:** 6748.
+- **Jogos:** 13580 (13528 com placar); **gols:** 34189; **gols com autor:** 6815 (20%); **cartões:** 6748.
 - **Clubes:** 108; **artilheiros:** 69 edições com artilheiro (74 linhas, com empates).
 - **Classificação final:** 106 edições; **tabelas publicadas guardadas para conferência:** 1733 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ea329d18.
+- **No banco:** ainda não; **último commit do pacote:** 0633c0d5.
 - **Observação da competição:** 1ª divisão venezuelana de 1921 (temporada 1920/21) a 2025, uma edição por título, como na lista de campeões da RSSSF: era amadora (1921-1956; jogos só em parte), profissional em ano fechado (1957-1986), calendário europeu (1986/87 a 2014/15; Apertura e Clausura são fases), Torneo de Adecuación 2015 e Liga FUTVE (2016 em diante). Jogos completos de 1957 em diante, salvo 1993/94 e 1994/95 (fases só com tabelas); sem jogos em 1922, 1924, 1931, 1938, 1939, 1949 e 1950.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1920s | 9 | 2 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 10 | 3 | 33% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 10 | 80 | 34% | 0% | 12% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 10 | 80 | 18% | 0% | 12% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 155 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 828 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 1397 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -201,7 +201,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012/13 a 2015: pontos corridos + mata-mata
 - 2016 a 2019: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2020: pontos corridos + 2 grupos + mata-mata
-- 2021 a 2023: pontos corridos + mata-mata
+- 2021: 3 grupos + pontos corridos + mata-mata
+- 2022 a 2023: pontos corridos + mata-mata
 - 2024: pontos corridos + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
 - 2025: pontos corridos + mata-mata + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata
 
@@ -258,7 +259,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2019: Apertura (liga); Quartas de final do Apertura (mata_mata, ida_volta); Semifinal do Apertura (mata_mata, ida_volta); Final do Apertura (mata_mata, ida_volta); Clausura (liga); Quartas de final do Clausura (mata_mata, ida_volta); Semifinal do Clausura (mata_mata, ida_volta); Final do Clausura (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2020: Apertura (liga); Primeira fase (grupos, 2 grupos); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2021: Primeira fase (liga); Hexagonal B (liga); Fase final (liga); Final (mata_mata, jogo_unico)
+- 2021: Primeira fase (grupos, 3 grupos); Hexagonal B (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2022: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2023: Primeira fase (liga); Fase final (liga); Final (mata_mata, jogo_unico)
 - 2024: Apertura (liga); Liguillas do Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Clausura (liga); Liguillas do Clausura (grupos, 2 grupos); Final do Clausura (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
@@ -433,7 +434,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Deportivo Táchira | Carabobo FC |
 | 2025 | Universidad Central | Carabobo FC |
 
-**Rebaixados marcados na classificação:** 28 em 17 edições (só onde a tabela publicada marca a queda); quem mais caiu: Portuguesa FC (3), Deportivo Galicia (2), Deportivo ItalMaracaibo (2), Trujillanos (2), Maracaibo FC (1).
+**Rebaixados marcados na classificação:** 27 em 17 edições (só onde a tabela publicada marca a queda); quem mais caiu: Portuguesa FC (3), Deportivo Galicia (2), Trujillanos (2), Maracaibo FC (1), Valencia FC (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

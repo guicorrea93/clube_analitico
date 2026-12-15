@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23536 (23524 com placar); **gols:** 62801; **gols com autor:** 22905 (36%); **cartões:** 40533.
+- **Jogos:** 23528 (23516 com placar); **gols:** 62787; **gols com autor:** 22905 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2349 linhas.
 - **No banco:** sim; **último commit do pacote:** ea329d18.
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 3182 | 66% | 0% | 77% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3646 | 22% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2584 | 20% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1729 | 92% | 0% | 96% | 0% | 0% | 0% | 2% | 0.0 |
+| 1990s | 10 | 1721 | 92% | 0% | 96% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 18 | 3824 | 100% | 44% | 99% | 44% | 44% | 0% | 99% | 1.2 |
 | 2010s | 20 | 3969 | 100% | 97% | 94% | 97% | 97% | 50% | 87% | 5.6 |
 | 2020s | 11 | 2413 | 100% | 100% | 96% | 100% | 100% | 70% | 99% | 5.7 |

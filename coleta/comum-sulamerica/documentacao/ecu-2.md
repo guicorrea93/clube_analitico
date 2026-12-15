@@ -204,7 +204,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1985: Segunda División (2º nível neste ano): a Serie B foi unificada com a Segunda; só as tabelas das zonas e do grupo final (Wikipédia em espanhol, "Segunda Categoría de Ecuador"), sem jogos
 - 1986: Segunda División (2º nível neste ano): a Serie B foi unificada com a Segunda; só as tabelas das zonas e do grupo final (Wikipédia em espanhol, "Segunda Categoría de Ecuador"), sem jogos
 - 1987: Segunda División (2º nível neste ano): a Serie B foi unificada com a Segunda; só as tabelas das zonas e do grupo final (Wikipédia em espanhol, "Segunda Categoría de Ecuador"), sem jogos
-- 1988: Segunda División (2º nível neste ano): a Serie B foi unificada com a Segunda; só as tabelas das zonas e do grupo final (Wikipédia em espanhol, "Segunda Categoría de Ecuador"), sem jogos
+- 1988: Segunda División (2º nível neste ano): a Serie B foi unificada com a Segunda; só as tabelas das zonas e do grupo final (Wikipédia em espanhol, "Segunda Categoría de Ecuador"), sem jogos; 9 de Octubre de Manta: a franquia virou o Delfín em 1989 (outro clube, cessão de vaga); a lista da RSSSF dá o título ao Delfín, que fica com 2 títulos da Segunda (D-29 f)
 - 1989 1ª etapa: só o campeão e o vice (lista da RSSSF): as páginas da Wikipédia deste ano têm os moldes de resultados e de tabela vazios
 - 1989 2ª etapa: só o campeão e o vice (lista da RSSSF): as páginas da Wikipédia deste ano têm os moldes de resultados e de tabela vazios
 - 1990 1ª etapa: só o campeão e o vice (lista da RSSSF): as páginas da Wikipédia deste ano têm os moldes de resultados e de tabela vazios

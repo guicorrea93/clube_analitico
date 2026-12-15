@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 197, de 1891 a 2026 Apertura; 1 sem jogos.
-- **Jogos:** 43691 (43001 com placar); **gols:** 121786; **gols com autor:** 37015 (30%); **cartões:** 41343.
+- **Jogos:** 43691 (43001 com placar); **gols:** 121786; **gols com autor:** 37014 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 194 edições com artilheiro (233 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4453 linhas.
 - **No banco:** sim; **último commit do pacote:** ea329d18.
@@ -735,7 +735,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Liga | Rosario Central | Boca Juniors |
 | 2026 Apertura | Belgrano | River Plate |
 
-**Rebaixados marcados na classificação:** 170 em 82 edições (só onde a tabela publicada marca a queda); quem mais caiu: Quilmes (12), Banfield (8), Ferro Carril Oeste (7), Lanús (7), Tigre (7).
+**Rebaixados marcados na classificação:** 168 em 82 edições (só onde a tabela publicada marca a queda); quem mais caiu: Quilmes (12), Banfield (8), Ferro Carril Oeste (7), Lanús (7), Tigre (7).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

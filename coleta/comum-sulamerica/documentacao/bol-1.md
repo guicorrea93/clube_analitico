@@ -285,10 +285,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1958: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1959: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1961: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
-- 1963: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
+- 1963: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF); vice da RSSSF; a Wikipédia (es e en) dá o Jorge Wilstermann (D-55 b: fica até uma 3ª fonte)
 - 1964: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1965: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1967: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
+- 1968: subcampeão decretado pela FBF em 17/01/1969: o Guabirá, empatado em pontos, não jogou o desempate (D-55 a)
 - 1969: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1970: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1972: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
@@ -297,7 +298,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1980: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1981: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
+- 1982: vice = finalista (D-54); a FBF deu o subcampeonato a Blooming (Wikipédia em espanhol); as fontes brigam nas datas: a Wikipédia em espanhol (base dos jogos) dá a final Bolívar x Wilstermann em 12 e 16/12 e a definição do subcampeonato Wilstermann x Blooming em 19 e 23/12; a RSSSF (bolhist) dá Wilstermann x Blooming como semifinal (2-0 e 0-0, 2 e 6/12) e a final em 19 e 23/12
+- 1983: vice = finalista (D-54); a FBF deu o subcampeonato a Blooming (Wikipédia em espanhol)
 - 1984: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
+- 1985: vice = finalista (D-54); a FBF deu o subcampeonato a Jorge Wilstermann (Wikipédia em espanhol)
+- 1991: vice = finalista (D-54); a FBF deu o subcampeonato a San José (Wikipédia em espanhol)
+- 1997: vice = finalista (D-54); a FBF deu o subcampeonato a Oriente Petrolero (Wikipédia em espanhol)
 - 2022 Clausura: abandonado (protestos no departamento de Santa Cruz): sem campeão
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -422,7 +428,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Bolívar | San Antonio Bulo Bulo |
 | 2025 | Always Ready | Bolívar |
 
-**Rebaixados marcados na classificação:** 21 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Always Ready (1), Independiente Unificada (1), Independiente Petrolero (1), Guabirá (1), Primero de Mayo de Potosí (1).
+**Rebaixados marcados na classificação:** 20 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Always Ready (1), Independiente Unificada (1), Independiente Petrolero (1), Guabirá (1), Primero de Mayo de Potosí (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

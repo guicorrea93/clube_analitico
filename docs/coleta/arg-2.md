@@ -1221,7 +1221,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-99:392: All Boys tabela [32, 14, 9, 9, 46, 40] jogos [31, 13, 9, 9, 43, 39] — a diferença vem de All Boys x Nueva Chicago (1999-03-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Nueva Chicago tabela [32, 11, 11, 10, 45, 39] jogos [31, 11, 11, 9, 45, 36] — a diferença vem de All Boys x Nueva Chicago (1999-03-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Central Córdoba de Rosario tabela [32, 10, 13, 9, 43, 41] jogos [32, 10, 13, 9, 44, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-99:392: Deportivo Español tabela [32, 11, 10, 11, 47, 46] jogos [32, 11, 10, 11, 46, 46] — a diferença vem de Nueva Chicago x Deportivo Español (1999-06-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-99:392: Deportivo Español tabela [32, 11, 10, 11, 47, 46] jogos [32, 11, 10, 11, 46, 46] — a diferença vem de Nueva Chicago x Deportivo Español (1999-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Almagro tabela [32, 8, 12, 12, 35, 50] jogos [32, 8, 12, 12, 36, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:392: Deportivo Morón tabela [32, 7, 12, 13, 32, 38] jogos [32, 8, 12, 12, 34, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:392: Los Andes tabela [32, 4, 16, 12, 29, 42] jogos [32, 4, 16, 12, 29, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -1237,7 +1237,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - decidido fora de campo — Chacarita Juniors 0-0 Deportivo Morón (1998-11-07): Dec 8 Abandoned 0-0 at 37' because of incidents. Awarded 0-1 to both teams
 - abandonado/suspenso, sem valer — All Boys Nueva Chicago (1999-03-20): Abandoned 3-0 at 87' because of incidents. Score allowed to stand
 - decidido fora de campo — Gimnasia y Tiro Douglas Haig (1998-11-05): Abandoned 1-1 at 69' because of incidents. Awarded 0-1
-- decidido fora de campo — Nueva Chicago Deportivo Español (1999-06-19)
+- decidido fora de campo — Nueva Chicago Deportivo Español (1999-06-03)
 
 ### 1999/00
 

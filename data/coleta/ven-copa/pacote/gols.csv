@@ -119,14 +119,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0042,Deportivo Anzoátegui,Zamir Valoyes,82,,normal,RSSSF
 2007-0042,Monagas SC,Armando Maita,23,,normal,RSSSF
 2007-0042,Monagas SC,Jarvi Mejias,45,,normal,RSSSF
-2007-0044,Aragua FC,Marcelo Refresquini,30,,normal,RSSSF
-2007-0044,Caracas FC,Ever Espinoza,57,,normal,RSSSF
-2007-0046,Unión Atlético Maracaibo,Lucas Viatri,90,2,normal,RSSSF
-2007-0048,Zamora FC,Alex Sinisterra,90,1,normal,RSSSF
-2007-0048,Atlético El Vigía,Amir Buelvas,54,,normal,RSSSF
-2007-0048,Atlético El Vigía,Andrés Buelvas,67,,normal,RSSSF
-2007-0051,Atlético El Vigía,Ever Avendaño,51,,normal,RSSSF
-2007-0051,Unión Atlético Maracaibo,Armando Maita,68,,normal,RSSSF
+2007-0043,Aragua FC,Marcelo Refresquini,30,,normal,RSSSF
+2007-0043,Caracas FC,Ever Espinoza,57,,normal,RSSSF
+2007-0044,Unión Atlético Maracaibo,Lucas Viatri,90,2,normal,RSSSF
+2007-0045,Zamora FC,Alex Sinisterra,90,1,normal,RSSSF
+2007-0045,Atlético El Vigía,Amir Buelvas,54,,normal,RSSSF
+2007-0045,Atlético El Vigía,Andrés Buelvas,67,,normal,RSSSF
+2007-0052,Atlético El Vigía,Ever Avendaño,51,,normal,RSSSF
+2007-0052,Unión Atlético Maracaibo,Armando Maita,68,,normal,RSSSF
 2007-0054,Unión Atlético Maracaibo,Heiber Díaz,49,,normal,RSSSF
 2007-0054,Unión Atlético Maracaibo,Jorge Rojas,90,,normal,RSSSF
 2007-0054,Aragua FC,Enrique García,63,,normal,RSSSF
@@ -185,30 +185,30 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0022,Atlético El Vigía,Andrés Buelvas,23,,normal,RSSSF
 2008-0022,Atlético El Vigía,Andrés Buelvas,86,,normal,RSSSF
 2008-0022,Atlético El Vigía,Juan Carlos Caro,90,3,penalti,RSSSF
-2008-0023,Deportivo Anzoátegui,Alexander Rondón,59,,normal,RSSSF
-2008-0024,Minasoro,Lino Fernandez,23,,normal,RSSSF
-2008-0025,Caracas FC,Rafael Castellin,20,,normal,RSSSF
-2008-0025,Caracas FC,Rafael Castellin,47,,normal,RSSSF
-2008-0025,Caracas FC,Zamir Valoyes,21,,normal,RSSSF
-2008-0025,Caracas FC,Jamerson Renteria,71,,normal,RSSSF
-2008-0025,Caracas FC,Jamerson Renteria,90,,normal,RSSSF
-2008-0026,Yaracuyanos,Rubén Suárez,50,,penalti,RSSSF
-2008-0026,Aragua FC,Heatklif Castillo,7,,normal,RSSSF
-2008-0026,Aragua FC,Heatklif Castillo,25,,normal,RSSSF
-2008-0026,Aragua FC,Heatklif Castillo,38,,penalti,RSSSF
-2008-0026,Aragua FC,Henry Rodríguez,67,,normal,RSSSF
-2008-0027,Baralt FC,Edgar Pico,25,,contra,RSSSF
-2008-0027,Baralt FC,Nicols Deseo,30,,normal,RSSSF
-2008-0027,Zulia FC,Amir Buelvas,45,,normal,RSSSF
-2008-0028,Policía de Lara,Enrique Antequera,65,,normal,RSSSF
-2008-0028,Policía de Lara,Felipe Pérez,77,,normal,RSSSF
-2008-0029,Unión Atlético San Antonio,Juan Camilo Cabezas,24,,normal,RSSSF
-2008-0030,Atlético Varyná,Wilmer Rivera,12,,normal,RSSSF
-2008-0030,Atlético Varyná,Angel Chacón,71,,normal,RSSSF
-2008-0030,Zamora FC,Angel Ojeda,64,,normal,RSSSF
-2008-0031,Trujillanos,John Ramírez Pombo,68,,normal,RSSSF
-2008-0031,Estudiantes de Mérida,Dubier Riascos,21,,normal,RSSSF
-2008-0031,Estudiantes de Mérida,Elvis Martínez,75,,normal,RSSSF
+2008-0025,Deportivo Anzoátegui,Alexander Rondón,59,,normal,RSSSF
+2008-0026,Minasoro,Lino Fernandez,23,,normal,RSSSF
+2008-0027,Caracas FC,Rafael Castellin,20,,normal,RSSSF
+2008-0027,Caracas FC,Rafael Castellin,47,,normal,RSSSF
+2008-0027,Caracas FC,Zamir Valoyes,21,,normal,RSSSF
+2008-0027,Caracas FC,Jamerson Renteria,71,,normal,RSSSF
+2008-0027,Caracas FC,Jamerson Renteria,90,,normal,RSSSF
+2008-0028,Yaracuyanos,Rubén Suárez,50,,penalti,RSSSF
+2008-0028,Aragua FC,Heatklif Castillo,7,,normal,RSSSF
+2008-0028,Aragua FC,Heatklif Castillo,25,,normal,RSSSF
+2008-0028,Aragua FC,Heatklif Castillo,38,,penalti,RSSSF
+2008-0028,Aragua FC,Henry Rodríguez,67,,normal,RSSSF
+2008-0029,Baralt FC,Edgar Pico,25,,contra,RSSSF
+2008-0029,Baralt FC,Nicols Deseo,30,,normal,RSSSF
+2008-0029,Zulia FC,Amir Buelvas,45,,normal,RSSSF
+2008-0030,Policía de Lara,Enrique Antequera,65,,normal,RSSSF
+2008-0030,Policía de Lara,Felipe Pérez,77,,normal,RSSSF
+2008-0031,Unión Atlético San Antonio,Juan Camilo Cabezas,24,,normal,RSSSF
+2008-0032,Atlético Varyná,Wilmer Rivera,12,,normal,RSSSF
+2008-0032,Atlético Varyná,Angel Chacón,71,,normal,RSSSF
+2008-0032,Zamora FC,Angel Ojeda,64,,normal,RSSSF
+2008-0033,Trujillanos,John Ramírez Pombo,68,,normal,RSSSF
+2008-0033,Estudiantes de Mérida,Dubier Riascos,21,,normal,RSSSF
+2008-0033,Estudiantes de Mérida,Elvis Martínez,75,,normal,RSSSF
 2008-0034,Carabobo FC,Carlos García,24,,normal,RSSSF
 2008-0036,Deportivo Anzoátegui,Nicolás Massia,60,,normal,RSSSF
 2008-0036,Deportivo Anzoátegui,Alexander Rondón,65,,normal,RSSSF
@@ -217,8 +217,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0038,Atlético Varyná,Ronald Castillo,25,,normal,RSSSF
 2008-0039,Estudiantes de Mérida,Ronald Ramírez,39,,normal,RSSSF
 2008-0040,Minasoro,Luis Carrillo,88,,normal,RSSSF
-2008-0041,Aragua FC,John Mancilla,28,,contra,RSSSF
-2008-0041,Real Esppor,Alexis Chirinos,61,,normal,RSSSF
+2008-0047,Aragua FC,John Mancilla,28,,contra,RSSSF
+2008-0047,Real Esppor,Alexis Chirinos,61,,normal,RSSSF
 2008-0050,Deportivo Italia,Cristian Casseres,22,,normal,RSSSF
 2008-0052,Atlético Varyná,Carlos Camargo,69,,normal,RSSSF
 2008-0052,Deportivo Anzoátegui,Jhonny González,61,,normal,RSSSF
@@ -230,10 +230,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0057,Estudiantes de Mérida,William Díaz,76,,normal,RSSSF
 2008-0057,Estudiantes de Mérida,Duvier Riascos,85,,normal,RSSSF
 2008-0057,Estudiantes de Mérida,Gabriel Urdaneta,87,,normal,RSSSF
-2008-0058,Atlético El Vigía,Alveiro Aislant,65,,normal,RSSSF
-2008-0058,Deportivo Anzoátegui,Emerson Panigutti,21,,normal,RSSSF
-2008-0058,Deportivo Anzoátegui,Carlos Fernández,23,,normal,RSSSF
-2008-0058,Deportivo Anzoátegui,José Manuel Velásquez,71,,normal,RSSSF
+2008-0059,Atlético El Vigía,Alveiro Aislant,65,,normal,RSSSF
+2008-0059,Deportivo Anzoátegui,Emerson Panigutti,21,,normal,RSSSF
+2008-0059,Deportivo Anzoátegui,Carlos Fernández,23,,normal,RSSSF
+2008-0059,Deportivo Anzoátegui,José Manuel Velásquez,71,,normal,RSSSF
 2008-0061,Deportivo Anzoátegui,Alexander Rondón,14,,normal,RSSSF
 2008-0061,Deportivo Anzoátegui,Nicólas Massia,26,,normal,RSSSF
 2008-0061,Estudiantes de Mérida,Jansse Pérez,74,,normal,RSSSF

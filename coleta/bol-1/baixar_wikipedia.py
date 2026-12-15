@@ -4,7 +4,8 @@ a página da liga ("FBF División Profesional", com a lista de campeões) para d
 - inglês: "<ano> Bolivian Primera División" (até 1976) e "<ano> Liga de Fútbol Profesional Boliviano" (1977 em diante),
   gravadas como en_<ano>.txt;
 - espanhol: "Campeonato de Primera División <ano> (Bolivia)" e variações, gravadas como es_<ano>.txt;
-- en_campeoes.txt: a página da liga.
+- en_campeoes.txt: a página da liga; es_campeoes.txt: a da Wikipédia em espanhol ("Primera División de Bolivia", com o
+  subcampeón de cada ano).
 
 Uso: python coleta/bol-1/baixar_wikipedia.py [ano ...]
 """
@@ -54,6 +55,8 @@ if __name__ == "__main__":
     PASTA.mkdir(parents=True, exist_ok=True)
     if not sys.argv[1:]:
         pegar(RAW.format(lang="en", t="FBF_Divisi%C3%B3n_Profesional"), PASTA / "en_campeoes.txt", espera=1.0)
+        # BOL1-010 (11/12/2026): a lista "Campeones" da página em espanhol, com o subcampeón da FBF (D-54)
+        pegar(RAW.format(lang="es", t="Primera_Divisi%C3%B3n_de_Bolivia"), PASTA / "es_campeoes.txt", espera=1.0)
     for ano in [int(a) for a in sys.argv[1:]] or [a for a in range(1950, 1995) if a not in (1962, 1977)]:
         for lang in ("en", "es"):
             t = baixar(lang, ano)
