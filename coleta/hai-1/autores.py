@@ -25,7 +25,9 @@ def publico(texto: str) -> int | None:
 
 
 def eh_autores(texto: str) -> bool:
-    return not re.match(r"^\s*(ref\.?|referee|árbitro)\b", texto, re.I) and not re.search(r"tickets|attendance", texto, re.I)
+    # notas da página numa linha própria ("[NB: home/away not sure]", "[date?]", "[dates unknown]"; RC5-070): não são os autores
+    return (not re.match(r"^\s*\[?\s*(ref\.?\b|referee\b|árbitro\b|NB:|dates?\s*(\?|unknown))", texto, re.I)
+            and not re.search(r"tickets|attendance", texto, re.I))
 
 
 def _partes(lado: str) -> list[str]:
@@ -50,26 +52,35 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        # RC5-070 (a limpeza do PAN1-006): placar parcial no lugar do minuto ("Garvin Grant 1-1": o gol fica sem minuto); minuto
+        # aproximado ("Ricardo Charles ~60"); acréscimo sem número ("Kevin Lamey 90+", "Collie Hercules 90+pen": fica 90);
+        # dúvida no nome ("Fabian Taylor ?", "Fabian Dawkins (Newton Sterling?) 67": fica o primeiro); "Andre Allen 31s"
+        item = re.sub(r"\s\d{1,2}-\d{1,2}$", "", item)
+        item = re.sub(r"\s~(\d{1,3})$", r" \1", item)
+        item = re.sub(r"(\d)\+(?=(pen|og)?$)", r"\1", item)
+        item = re.sub(r"\s*\([^()]*\?\)", "", item)
+        item = re.sub(r"\s+\?$", "", item)
+        item = re.sub(r"(\d)s$", r"\1", item)
         # páginas uruguaias: pênalti e gol contra grudados no minuto ("Cabrera 77pen", "Álvez 31og", "Carboni 14pen, 73pen")
         suf = None
-        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d)?)(pen|og)", item)) and ultimo:
+        if (ms := re.fullmatch(r"(\d{1,3}(?:\+\d{1,2})?)(pen|og)", item)) and ultimo:
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(ms.group(1))
             g["tipo"] = "penalti" if ms.group(2) == "pen" else "contra"
             gols.append(g)
             continue
-        if ms := re.search(r"\s(\d{1,3}(?:\+\d)?)(pen|og)$", item):
+        if ms := re.search(r"\s(\d{1,3}(?:\+\d{1,2})?)(pen|og)$", item):
             item, suf = f"{item[:ms.start()]} {ms.group(1)}", ms.group(2)
-        if re.fullmatch(r"\d{1,3}(\+\d)?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
+        if re.fullmatch(r"\d{1,3}(\+\d{1,2})?['m]?", item) and ultimo:   # "Pizzuti 35, 56": outro gol do mesmo jogador
             g = dict(ultimo)
             g["minuto"], g["acrescimo"] = _minuto(item)
             gols.append(g)
             continue
         minuto = acr = None
-        m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
+        m = re.match(r"^(\d{1,3})(?:\+(\d{1,2}))?['m]\s*(.+)$", item)   # "11' Calderón"
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)
-        m = re.search(r"\s(\d{1,3})(?:\+(\d))?['m]?$", item)       # "Tolosa 78"
+        m = re.search(r"\s(\d{1,3})(?:\+(\d{1,2}))?['m]?$", item)       # "Tolosa 78"
         if m and minuto is None:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, item[:m.start()]
         tipo = "contra" if suf == "og" else "normal"
@@ -98,7 +109,7 @@ def _lado(lado: str) -> list[dict] | None:
 
 
 def _minuto(s: str) -> tuple[int | None, int | None]:
-    m = re.match(r"(\d{1,3})(?:\+(\d))?", s)
+    m = re.match(r"(\d{1,3})(?:\+(\d{1,2}))?", s)
     return (int(m.group(1)), int(m.group(2)) if m.group(2) else None) if m else (None, None)
 
 

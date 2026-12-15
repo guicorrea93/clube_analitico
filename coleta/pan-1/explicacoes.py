@@ -21,6 +21,12 @@ _MANDO = ("mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan P
 CORRIGE: dict[tuple[str, str], dict] = {
     ("2024 Apertura", "panama2024:74"): {"m": "Alianza de Panamá", "v": "Plaza Amador", "gm": 0, "gv": 2, "motivo": _MANDO},
     ("2024 Apertura", "panama2024:179"): {"m": "Plaza Amador", "v": "Alianza de Panamá", "gm": 1, "gv": 1, "motivo": _MANDO},
+    # a RSSSF põe o CD Universitario mandante nos dois jogos com o Atlético Veragüense (03/03 e 30/04, ambos 1-1)
+    ("2017 Clausura", "panama2017:426"): {"m": "Atlético Veragüense", "v": "CD Universitario", "gm": 1, "gv": 1,
+                                          "motivo": "mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1C) e a "
+                                                    "matriz do Clausura da Wikipédia en (2016–17 Liga Panameña de Fútbol season) "
+                                                    "dão o Atlético Veragüense como mandante; a RSSSF põe o CD Universitario "
+                                                    "mandante nos dois jogos entre eles"},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {

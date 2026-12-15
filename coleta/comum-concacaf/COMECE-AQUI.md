@@ -145,9 +145,16 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
 8. **Reconferência de 10/12 (parecer em 11/12, `docs/revisao/reconferencia-2026-12-10.md` seção 8):** os 5 consertos pedidos
    antes da próxima liga estão feitos (11/12): rebaixados (`classificacao_comum.rebaixados_do_ano`, frases e perdedor do
    playoff), D-02 sem as fases "Desempate", Suriname (1961, 1969, 1973/74, 1975/76, 1956, 1957/58, 1976/77, 2025/26),
-   GUA1-001 (2011 Apertura e 2012 Clausura) e o ano das datas do México (1959/60, 1962/63, 1964/65, 1965/66). Falta a
-   lista "Depois, junto com a próxima liga" do parecer (MEX1-004 1968/69, USA1-008 shootout, USA1-010 1996-2007, RC5-058,
-   CAN1-007, PAN1-008 2017, GUA1-005, SLV1-005, HON1-005, RC5-059, RC5-064, RC5-068 a RC5-071).
+   GUA1-001 (2011 Apertura e 2012 Clausura) e o ano das datas do México (1959/60, 1962/63, 1964/65, 1965/66); no GitHub,
+   296d91d0. A lista "Depois, junto com a próxima liga" do parecer também está feita (15/12; ids na última seção de
+   `docs/coleta/pedidos-concacaf.md`): MEX1-004, USA1-008, USA1-010, RC5-058, CAN1-007, PAN1-008, GUA1-005, SLV1-005,
+   HON1-005, RC5-059, RC5-064, RC5-068 a RC5-071. Espera a reconferência do revisor.
+9. **Regras novas do leitor comum (15/12):** data com "?" ("[Apr 2?]", "[date?]", "[dates unknown]") deixa o jogo sem data;
+   data depois do lugar no colchete ("[Estadio Cuscatlán (San Salvador), Jun 22]") vale; "Second Leg" sem data no mata-mata
+   não herda a da ida; linha de nota logo abaixo do jogo ("[NB: ...]", "[red card: ...]", "[Mar 16]  fighting; ...") não
+   vira autor, e a data dela vale para os jogos de baixo. Na D-02, a soma dos jogos a mais parte dos pontos da tabela
+   publicada (`classificacao_comum.d02`; muda só onde os pontos não saem de V-E-D, como a MLS de 1996 e 1999). No México,
+   a classificação calculada não soma as fases "Desempate" (título e rebaixamento, de 1925/26 a 1984/85).
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 

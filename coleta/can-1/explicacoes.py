@@ -23,10 +23,12 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
-    # CAN1-007: sem 3ª fonte (o canpl.ca monta o calendário por JavaScript), fica a data do ogol
-    "2026": ["4 jogos com a data do ogol 2 dias depois da do transfermarkt (placares iguais): Vancouver FC x HFX Wanderers "
-             "(05/04; transfermarkt 03/04), Vancouver FC x Forge (13/04; 11/04), Inter Toronto x Atlético Ottawa (02/05; 30/04) e "
-             "Forge x Vancouver FC (08/08; 06/08); fica a do ogol"],
+    # CAN1-007: 3ª fonte, as páginas de temporada dos clubes na Wikipédia en (data local; data/coleta/can-1/wiki/clube_2026_*)
+    "2026": ["28 jogos com a data local das páginas de temporada dos clubes na Wikipédia en (Atlético Ottawa, Forge, HFX "
+             "Wanderers e Vancouver FC), um dia antes da do ogol (fuso: jogo da noite cai no dia seguinte), entre eles os 4 em que "
+             "o transfermarkt dá 2 dias antes do ogol: Vancouver FC x HFX Wanderers 04/04, Vancouver FC x Forge 12/04, Inter "
+             "Toronto x Atlético Ottawa 01/05 e Forge x Vancouver FC 07/08; HFX Wanderers x Forge (0-0) fica 02/08, do ogol: a "
+             "página do HFX dá 02/08 e a do Forge 03/08 (CAN1-007)"],
 }
 
 # artilheiro da CPL pela lista de cada temporada na Wikipédia en ("Top scorers", com a fonte canpl.ca; texto em

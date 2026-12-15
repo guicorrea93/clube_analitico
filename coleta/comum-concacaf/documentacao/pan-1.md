@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4519 (4511 com placar); **gols:** 10940; **gols com autor:** 1665 (15%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 589 linhas.
-- **No banco:** ainda não; **último commit do pacote:** d3098e40.
+- **No banco:** sim; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** ANAPROF (1988-2009) e Liga Panameña de Fútbol (2009 em diante) até o Clausura 2026, uma edição por título, como a lista da RSSSF: um campeão por temporada até 2000/01, Apertura e Clausura de 2001 em diante (dois Aperturas em 2009; Apertura 2020 sem campeão), mais as duas edições da LINFUNA (1994/95 e 1995/96, a liga paralela do racha). A final entre os campeões do Apertura e do Clausura (2002-2006) fica fora. Antes de 1988 fica fora.
 
 ## 2. Edições, fontes e regras
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 12 | 307 | 60% | 0% | 92% | 0% | 0% | 0% | 22% | 0.0 |
-| 2000s | 19 | 1460 | 84% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
+| 2000s | 19 | 1460 | 83% | 0% | 94% | 0% | 0% | 0% | 37% | 0.0 |
 | 2010s | 20 | 1527 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 13 | 1225 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -341,10 +341,11 @@ Registradas em `coleta/pan-1/explicacoes.py`; cada uma também aparece no relat�
 - **panama97 · 242:** «San Francisco, Euro 5-4 on pen» → «San Francisco  [Eurokickers 5-4 pen]»: os pênaltis vinham colados ao nome do visitante; viram nota (o leitor lia "San Francisco, Euro 5-4 on pen" como clube)
 - **panama2023 · 172:** «[Apr 31]» → «[Mar 31]»: dia que não existe (PAN1-003): a rodada 11 é de 24 a 26/03 e o jogo seguinte de 01/04, então 31/03
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
 
 - **2024 Apertura · panama2024:74:** [m = Alianza de Panamá, v = Plaza Amador, gm = 0, gv = 2] mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
 - **2024 Apertura · panama2024:179:** [m = Plaza Amador, v = Alianza de Panamá, gm = 1, gv = 1] mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1A) e o ogol (edição 182028) dão o outro clube como mandante
+- **2017 Clausura · panama2017:426:** [m = Atlético Veragüense, v = CD Universitario, gm = 1, gv = 1] mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1C) e a matriz do Clausura da Wikipédia en (2016–17 Liga Panameña de Fútbol season) dão o Atlético Veragüense como mandante; a RSSSF põe o CD Universitario mandante nos dois jogos entre eles
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
 

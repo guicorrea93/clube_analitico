@@ -89,16 +89,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1973,8,Atlético Indio,27,7,11,9,26,29,25,0,,RSSSF (hondhist),
 1973,9,Broncos,27,6,6,15,27,51,18,0,,RSSSF (hondhist),
 1973,10,Troya,27,3,4,20,16,50,10,0,rebaixado,RSSSF (hondhist),
-1974,1,Real España,36,12,15,9,44,36,58,,campeao,RSSSF (hondhist),
-1974,2,Motagua,36,18,15,3,44,19,71,,vice,RSSSF (hondhist),
-1974,3,Olimpia de Tegucigalpa,36,13,18,5,28,20,67,,,RSSSF (hondhist),
-1974,4,Marathón,36,13,14,9,36,26,55,,,RSSSF (hondhist),
-1974,5,Platense de Puerto Cortés,36,12,13,11,41,40,52,,,RSSSF (hondhist),
-1974,6,Broncos,36,11,12,13,28,31,48,,,RSSSF (hondhist),
-1974,7,Federal,36,11,10,15,33,38,45,,,RSSSF (hondhist),
-1974,8,Vida,36,6,16,14,25,41,45,,,RSSSF (hondhist),
-1974,9,Universidad,36,9,11,16,29,36,43,,,RSSSF (hondhist),
-1974,10,Atlético Indio,36,9,9,18,28,49,38,,rebaixado,RSSSF (hondhist),
+1974,1,Real España,36,12,15,9,44,36,58,7,campeao,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,2,Motagua,36,18,15,3,44,19,71,2,vice,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,3,Olimpia de Tegucigalpa,36,13,18,5,28,20,67,10,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,4,Marathón,36,13,14,9,36,26,55,2,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,5,Platense de Puerto Cortés,36,12,13,11,41,40,52,3,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,6,Broncos,36,11,12,13,28,31,48,3,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,7,Federal,36,11,10,15,33,38,45,2,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,8,Vida,36,6,16,14,25,41,45,11,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,9,Universidad,36,9,11,16,29,36,43,5,,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+1974,10,Atlético Indio,36,9,9,18,28,49,38,2,rebaixado,RSSSF (hondhist),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 1975,1,Real España,27,9,13,5,23,14,31,0,campeao,RSSSF (hondhist),
 1975,2,Olimpia de Tegucigalpa,27,14,12,1,35,9,40,0,vice,RSSSF (hondhist),
 1975,3,Motagua,27,9,14,4,27,18,32,0,,RSSSF (hondhist),

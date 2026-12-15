@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 158, de 1902/03 a 2026 Clausura; 2 sem jogos.
-- **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72142 (94%); **cartões:** 42825.
+- **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72145 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 152 edições com artilheiro (185 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
-- **No banco:** ainda não; **último commit do pacote:** de1f098e.
+- **No banco:** sim; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras
@@ -282,7 +282,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1947/48: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
 - 1955/56: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1963/64: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
-- 1968/69: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Desempate do título (mata_mata, jogo_unico)
+- 1968/69: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta)
 - 1969/70: Primeira fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
 - 1970 México 70: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos)
 - 1970/71: Primeira fase (liga); Desempate do rebaixamento (mata_mata, ida_volta); Final (mata_mata, ida_volta)

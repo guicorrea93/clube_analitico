@@ -227,8 +227,11 @@ def _mes(s: str) -> int | None:
 
 
 def achar_data(s: str) -> tuple[int, int, int | None] | None:
-    """(mês, dia, ano ou None) do primeiro trecho de data em s: "Apr 5", "5 Apr", "[May 3. Sun]", "5/4"."""
+    """(mês, dia, ano ou None) do primeiro trecho de data em s: "Apr 5", "5 Apr", "[May 3. Sun]", "5/4". Data com
+    interrogação ("[Apr 2?]", a página não tem certeza) não vale: o jogo fica sem data (RC5-059)."""
     for m in _DATA.finditer(s):
+        if s[m.end():].lstrip().startswith("?"):
+            return None
         if m.group("m1") and _mes(m.group("m1")):
             return _mes(m.group("m1")), int(m.group("d1")), int(m.group("a1")) if m.group("a1") else None
         if m.group("m2") and _mes(m.group("m2")):
@@ -265,9 +268,23 @@ def data_do_titulo(s: str) -> tuple[int, int, int | None] | None:
     "Final [Nov 21, BMO Field]", "Moved Matches [Jun 16]", "[Oct 25, Stadion Ergilio Hato, Willemstad]")."""
     for c in re.findall(r"\[([^\]]*)\]?", s):
         m = _DATA_INICIO.match(c)
+        if m and c[m.end():].lstrip().startswith("?"):
+            return None   # "[Apr 2?]": data incerta (RC5-059)
         if m and _linha_de_data(m.group(1)):
             return achar_data(m.group(1))
+        # data depois do lugar ("[Estadio Cuscatlán (San Salvador), Jun 22]", "[San Salvador, May 8]", "[one match, Jul 20]";
+        # SLV1-005)
+        fim = c.rsplit(",", 1)[-1].strip() if "," in c else ""
+        if fim and _DATA_INICIO.fullmatch(fim) and _linha_de_data(fim):
+            return achar_data(fim)
     return None
+
+
+def data_incerta(s: str) -> bool:
+    """Colchete com data com interrogação ("Round 18 [Apr 2?]") ou sem data conhecida ("[dates?; inferred]", "[date unknown]"):
+    a data da linha não vale (RC5-059, RC5-069)."""
+    return any(((m := _DATA_INICIO.match(c)) and c[m.end():].lstrip().startswith("?")) or
+               re.match(r"^\s*dates?\s*(\?|unknown)", c, re.I) for c in re.findall(r"\[([^\]]*)\]?", s))
 
 
 def _data_com_local(s: str) -> bool:
@@ -430,6 +447,16 @@ def _jogo_base(s: str) -> dict | None:
 def _autores(l: str) -> str | None:
     """Linha de autores logo abaixo do jogo: "  [Stagnaro, Soria; Gaslini]" ou "  Stagnaro 10, Soria 30; Gaslini 50"."""
     s = l.strip()
+    # o texto da coluna da direita na mesma linha ("[Jermaine Taylor 61]          unidentified source]", a nota do jogo
+    # de cima que continua): fica fora (RC5-070)
+    s = re.sub(r"\]\s{5,}\S.*$", "]", s)
+    # notas que não são autores (RC5-070): data com o resto de uma nota ao lado ("[Mar 16]     fighting; result stood]"),
+    # data incerta ("[date?]", "[Nov 16?]", "[dates unknown]"), "[NB: ...]", "[red card: ...]"
+    if (((m := _DATA_INICIO.match(s.strip("[ "))) and achar_data(m.group(1))) or data_incerta(s) or
+            re.match(r"^\[\s*(NB\b|red cards?\b|sent off\b|dates?\b)", s, re.I)):
+        return None
+    # cartão vermelho anotado junto com os autores ("[Greg Taylor 76; Ian McAnuff 77; red card: McDonald (I)]"): sai
+    s = re.sub(r"\s*[;,]?\s*\b(red cards?|sent off)\b:?[^\]]*", "", s, flags=re.I)
     if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s) and not _data_com_local(s):
         return s.strip("[] ")
     return None
@@ -567,7 +594,9 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
-            if not j["data"] and j["nota"] and (md := data_do_titulo(f"[{j['nota']}]")):
+            if not j["data"] and j["nota"] and data_incerta(f"[{j['nota']}]"):
+                d = None   # "Joe Public  2-1 Petrotrin  [Apr 10?]": data incerta, o jogo fica sem data (RC5-059)
+            elif not j["data"] and j["nota"] and _DATA_INICIO.match(j["nota"]) and (md := data_do_titulo(f"[{j['nota']}]")):
                 # data do jogo no fim da linha ("Olimpia  2-2 Independiente  [Aug 27]": adiado): vale só para ele
                 d = fixa_data(md)
                 j["nota"] = re.sub(r"^\s*" + re.escape(_DATA_INICIO.match(j["nota"]).group(1)) + r"\s*[,;]?\s*", "", j["nota"])
@@ -580,6 +609,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         # "[Oct 25, Stadion Ergilio Hato]") muda a data dos jogos de baixo (HON1-001, USA1-006, CUW1-004)
         if len(s) < 100 and (md := data_do_titulo(s)):
             data = fixa_data(md)
+        elif len(s) < 100 and data_incerta(s):
+            data = None
+        elif fase in _MATA_MATA and re.match(r"^((First|Second|Third|1st|2nd|3rd)\.?\s+legs?|(Second |Third )?replay)\b", s, re.I):
+            # "Second Leg" sem data no mata-mata: o jogo não herda a data da ida (GUA1-005)
+            data = None
         if len(s) < 100 and not s.startswith("."):
             secao = s
             if re.search(r"(round|fecha|jornada)\b", s, re.I) is None:

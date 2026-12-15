@@ -446,6 +446,14 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
                 if k is not None and (x.linha - k > 4 or any(re.match(r"^Round \d", ls[q].strip()) for q in range(k + 1, x.linha))):
                     antes = [y.fase for y in j if y.linha < k and y.fase != "Final de turno"]
                     x.fase = antes[-1] if antes else ""
+                elif k is not None:
+                    # o jogo da final não é da rodada de cima: sem rodada, e sem data quando nem o título nem as linhas
+                    # entre ele e o jogo têm data ("Mid-season Final [not league match]", 1997/98; RC5-064)
+                    x.rodada = None
+                    if not any(rsssf_concacaf.data_do_titulo(ls[q]) or rsssf_concacaf._linha_de_data(ls[q])
+                               for q in range(k, x.linha)) and not rsssf_concacaf.achar_data(x.nota or "") \
+                            and not re.match(r"^\s*(?:[A-Za-z]{3}\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3})\s", ls[x.linha]):
+                        x.data = None
         for x in j:   # fora da tabela: o nome começa por "Desempate" (plano de coleta 2.2; JAM1-008)
             if x.fase == "Final de turno":
                 x.fase = "Desempate - final de turno"

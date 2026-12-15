@@ -29,6 +29,7 @@ RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
 
 FIM_PADRAO = (r"^(Wedstr(ij|ĳ)d van het Jaar|Tweede [Kk]lasse|Reserve Eerste Klasse|Eerste [Kk]lasse( \d{4}(/\d{2})?)?$|Derde [Kk]lasse|Second Level|"
               r"Cup Tournaments|Suriname SVB Cup|SVB Cup|SVB Bekercompetitie|Bekercompetitie|Emancipatiebeker|Surinam Cup|"
+              r"N\.G\.V\.B\. \d{4}|Friendly Match(es)?\b|"   # RC5-068: outra federação (1953) e amistoso (1960)
               r"JPF Trofee|\S* ?Trofee$|"   # 1962: "JPF Trofee" (outra competição, com a sua "Final" Leo Victor x N.A.K.S.)
               r"Presidents? Cup|Moengo League|Promotion/Relegation|Promotion Playoff|SVB Tweede Divisie|S\.V\.B\. - Tweede Klas|"
               r"S\.V\.B\. Tweede Klasse|Barefeet League|\S*beker( \d{4})?$|Middenweekcompetitie|S\.V\.B\. Kampioenschap|"
@@ -259,3 +260,11 @@ _e61.incompleta = "o primeiro turno só está na tabela de confrontos da página
 # começa na lista dos 10 participantes
 _e73 = next(x for x in EDICOES if x.temporada == "1973/74")
 _e73.trechos = [(_e73.trechos[0][0], _linha(_e73.trechos[0][0], r"Participants \(10\):"), _e73.trechos[0][2])]
+
+# 1955/56 (RC5-069): a Eerste Klasse 1955 foi abandonada ("all results annulled") e a Knock-out competitie 1955 é torneio à
+# parte; o campeonato é o Stadskampioenschap 1955/56 (os 6 da S.V.B. e 4 da N.G.V.B.): o trecho começa nele
+_e55 = next(x for x in EDICOES if x.temporada == "1955/56")
+_i55 = _linha(_e55.trechos[0][0], r"Stadskampioenschap 1955/56")
+_e55.trechos = [(_e55.trechos[0][0], _i55, _fim(_e55.trechos[0][0], _i55))]
+_e55.incompleta = ("a página da RSSSF só traz os resultados conhecidos (\"Known results\") e a tabela final só do campeão: "
+                   "a classificação é a da página")

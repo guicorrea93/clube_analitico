@@ -1,6 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2003-0034,Joe Public,date?,,,normal,RSSSF
-2003-0068,South West Institute of Football,dates unknown,,,normal,RSSSF
 2003-0157,Starworld Strikers,tba,,,normal,RSSSF
 2007-0001,Tobago United,Handel Manswell,87,,normal,RSSSF
 2007-0001,North East Stars,Randolph Jerome,5,,normal,RSSSF
@@ -193,7 +191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0069,North East Stars,Randolph Jerome,32,,normal,RSSSF
 2007-0069,North East Stars,Randolph Jerome,90,,normal,RSSSF
 2007-0070,Caledonia AIA,Anthony Abrahams,80,,normal,RSSSF
-2007-0071,Tobago United,Collie Hercules 90+pen,,,normal,RSSSF
+2007-0071,Tobago United,Collie Hercules,90,,penalti,RSSSF
 2007-0071,Defence Force,Richard Roy,20,,normal,RSSSF
 2007-0071,Defence Force,Christon Baptiste,48,,normal,RSSSF
 2007-0071,Defence Force,Michael Edwards,87,,normal,RSSSF
@@ -248,7 +246,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0144,Caledonia AIA,Marvin Oliver,49,,normal,RSSSF
 2007-0144,North East Stars,Randolph Jerome,16,,normal,RSSSF
 2007-0144,North East Stars,Shervin Charles,57,,normal,RSSSF
-2007-0144,North East Stars,Akeil Guevara 90+,,,normal,RSSSF
+2007-0144,North East Stars,Akeil Guevara,90,,normal,RSSSF
 2007-0145,Joe Public,Kerry Baptiste,80,,normal,RSSSF
 2007-0146,Defence Force,Seon Power,51,,contra,RSSSF
 2007-0147,W Connection,Atiba Charles,45,,normal,RSSSF

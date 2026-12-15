@@ -41,14 +41,14 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 1996/97 | 4 | 6 (6) | 25 | 0 | 0 / 0 | Montego Bay United | lista de campeões da RSSSF (campeão e vice) |
 | 1997/98 | 14 | 149 (149) | 402 | 0 | 0 / 0 | Waterhouse | RSSSF (jam98, tabela parcial) |
 | 1998/99 | 12 | 130 (134) | 358 | 0 | 0 / 1 | Tivoli Gardens | RSSSF (jam99 + jogos da fase final) |
-| 1999/00 | 10 | 130 (167) | 307 | 10 | 2 / 1 | Harbour View | RSSSF (jam00 + jogos da fase final) |
+| 1999/00 | 10 | 130 (167) | 307 | 9 | 2 / 1 | Harbour View | RSSSF (jam00 + jogos da fase final) |
 | 2000/01 | 10 | 146 (286) | 309 | 0 | 1 / 2 | Arnett Gardens | RSSSF (jam01 + jogos da fase final) |
 | 2001/02 | 10 | 149 (198) | 345 | 2 | 3 / 0 | Arnett Gardens | RSSSF (jam02 + jogos da fase final) |
 | 2002/03 | 12 | 195 (252) | 484 | 2 | 0 / 3 | Portmore United | RSSSF (jam03 + jogos da fase final) |
-| 2003/04 | 12 | 200 (260) | 486 | 375 | 0 / 3 | Tivoli Gardens | RSSSF (jam04 + jogos da fase final) |
-| 2004/05 | 12 | 206 (404) | 554 | 502 | 0 / 1 | Portmore United | RSSSF (jam05 + jogos da fase final) |
-| 2005/06 | 12 | 200 (200) | 530 | 211 | 1 / 0 | Waterhouse | RSSSF (jam06) |
-| 2006/07 | 12 | 200 (200) | 501 | 476 | 1 / 0 | Harbour View | RSSSF (jam07) |
+| 2003/04 | 12 | 200 (260) | 486 | 389 | 0 / 3 | Tivoli Gardens | RSSSF (jam04 + jogos da fase final) |
+| 2004/05 | 12 | 206 (404) | 554 | 510 | 0 / 1 | Portmore United | RSSSF (jam05 + jogos da fase final) |
+| 2005/06 | 12 | 200 (200) | 530 | 227 | 1 / 0 | Waterhouse | RSSSF (jam06) |
+| 2006/07 | 12 | 200 (200) | 501 | 481 | 1 / 0 | Harbour View | RSSSF (jam07) |
 | 2007/08 | 12 | 230 (230) | 514 | 502 | 3 / 0 | Portmore United | RSSSF (jam08) |
 | 2008/09 | 12 | 233 (230) | 515 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam09) |
 | 2009/10 | 12 | 231 (231) | 446 | 368 | 2 / 1 | Harbour View | RSSSF (jam2010 + jogos da fase final) |
@@ -167,7 +167,7 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 
 - corrigido — Constant Spring x Waterside de Kingston (1998-04-04): "Constant 3-0 Waterside": o Waterside não é da liga (a tabela publicada tem 14 clubes, sem ele); provável erro da página, a conferir no Gleaner
 - decidido fora de campo — Tivoli Gardens Brazil (1997-12-21): Brazil dns, awarded 2-0
-- abandonado/suspenso, sem valer — Arnett Gardens Waterhouse (1997-12-21): abandoned at 0-2 in 55'
+- abandonado/suspenso, sem valer — Arnett Gardens Waterhouse (s/d): abandoned at 0-2 in 55'
 - decidido fora de campo — Black Stars Harbour View (1998-03-04): abandoned at 1-2, awarded 0-2
 - decidido fora de campo — Constant Spring Montego Bay United (1998-03-04): abandoned at 1-1, awarded 0-2
 - decidido fora de campo — Brazil Constant Spring (1998-03-18): awarded 0-2, Brazil hadn't put enough stewards

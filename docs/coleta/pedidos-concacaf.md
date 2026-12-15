@@ -930,3 +930,59 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
    - **RC5-055, Hubentud 2001/02:** não marcado (a página só diz "Relegation Playoff"; o revisor escreveu "provável").
 7. **O que falta:** a lista "Depois, junto com a próxima liga" do parecer.
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue esperando o Guilherme.
+
+## Reconferência de 10/12 — a lista "Depois, junto com a próxima liga" — 15/12/2026
+
+1. **O que foi feito:** a lista "Depois, junto com a próxima liga" do parecer de 11/12
+   (`docs/revisao/reconferencia-2026-12-10.md`, seção 8), inteira, sem começar liga nova.
+2. **Commit:** o deste registro.
+3. **Teste de carga:** OK nas 13 ligas, 0 clubes fora da classificação; `sur-1` 4.857 jogos (-13: os jogos da Eerste
+   Klasse 1955 anulada e da Knock-out 1955, o N.G.V.B. de 1953 e o amistoso de 1960). Varreduras do revisor nas 13
+   ligas: 705 achados (eram 800; "clube 2 jogos no mesmo dia" e datas repetidas caíram com as datas com "?" vazias).
+4. **Pedidos ao banco e ao painel:** recarregar as 13 ligas (o leitor comum mudou: datas com "?" vazias, data depois do
+   lugar, notas que não viram autor; a D-02 parte dos pontos da tabela publicada).
+5. **Ids corrigidos:**
+   - **MEX1-004:** 1968/69 Oro x Jabatos (13/03) e os replays viram "Desempate do rebaixamento"; a classificação calculada
+     não soma as fases "Desempate" (1970/71 e 1971/72, e pela mesma regra 1925/26, 1932/33, 1933/34, 1955/56, 1963/64,
+     1969/70 e 1972/73 a 1984/85). No empate de pontos, quem ganhou o desempate do rebaixamento fica à frente (1982/83
+     Morelia sobre o Zacatepec).
+   - **USA1-008:** a D-02 soma aos pontos da tabela publicada os dos jogos a mais (`classificacao_comum.d02`): 1996 DC
+     United 62 (46 + 16), 1999 DC United 70 (57 + 13), LA Galaxy 67. Nos outros anos dá o mesmo de antes. Nos playoffs,
+     o empate (shootout) ainda vale 1 ponto aos dois: 2 jogos de 1999 não têm os pênaltis na página.
+   - **USA1-010:** artilheiros de 1996 a 2002, 2006 e 2007 pelas páginas de temporada da Wikipédia en ("Top
+     goalscorer"): 1996 Lassiter 27, 1997 Jaime Moreno 16, 1998 Stern John 26, 1999 Stern John, Roy Lassiter e Jason
+     Kreis 18, 2000 Diallo 26, 2001 Pineda Chacón 19, 2002 Carlos Ruiz 24, 2006 Cunningham 16, 2007 Luciano Emilio 20
+     (`explicacoes.ARTILHEIROS_OUTRAS_FONTES`). A "MLS Golden Boot" de 1996 a 2004 é por pontos (gol 2, assistência 1;
+     1997 Preki 12 gols): não serve para artilheiro.
+   - **RC5-058:** J&P Coats 1930 com 9 V, ajuste 0 (`CONSERTA_TEXTO` asli 355; a nota de 1930 sem ele).
+   - **CAN1-007:** 28 jogos de 2026 com a data local das páginas de temporada dos clubes na Wikipédia en (Atlético Ottawa,
+     Forge, HFX e Vancouver; guardadas em `data/coleta/can-1/wiki/clube_2026_*`; `outras_fontes.data_clubes_wiki`), entre
+     eles os 4 do achado. HFX x Forge (0-0) fica 02/08, do ogol: a página do HFX dá 02/08 e a do Forge 03/08 (nota no jogo).
+   - **PAN1-008:** 2017 Clausura, 30/04: Atlético Veragüense x CD Universitario 1-1 (`CORRIGE`).
+   - **RC5-071:** Panamá 1996/97, San Francisco 4º (semifinalista) e Árabe Unido 5º; os números ficam os da tabela.
+   - **GUA1-005:** "Second Leg" sem data no mata-mata não herda a data da ida (2005 Clausura, Municipal x Suchitepéquez
+     sem data).
+   - **SLV1-005:** data depois do lugar no colchete: 2000 Clausura semifinais 22 e 23/06, 1996/97 3º lugar 20/07, 2002
+     Clausura desempate do 4º lugar 08/05.
+   - **HON1-005:** 1974 com o ajuste dos pontos dos pênaltis (pontos − 3V − E; Motagua +2, Olimpia +10, Real España +7),
+     com a nota na linha.
+   - **RC5-059:** data com "?" ("[Apr 2?]", "[date?]", "[dates?; inferred]", "[dates unknown]") deixa o jogo sem data, em
+     todas as ligas (Curaçao 2003/04 Jong Holland x Inter; e o mesmo em jam, gua, hon, crc, pan, tri, sur, hai, cuw).
+   - **RC5-064:** jogo de final de turno sem data no título fica sem rodada e sem data (1997/98 Arnett x Waterhouse); as
+     outras finais de turno da Jamaica também saem sem a rodada de cima.
+   - **RC5-068:** Suriname 1953 sem o N.G.V.B. (N.A.K.S. 4-1 Sonny Boys) e 1960 sem o amistoso Leo Victor 7-2 Robinhood
+     (fim do trecho em "N.G.V.B. AAAA" e "Friendly Match"); 1960 recalculado.
+   - **RC5-069:** Suriname 1955/56 só com o Stadskampioenschap, numa "Fase única"; notas partidas juntadas
+     (`CONSERTA_TEXTO` suri55): Robinhood x Voorwaarts de 05/06 anulado (repetido em 03/02/1956), M.V.V. x Transvaal
+     12/06, Sonny Boys x M.V.V. 14/08.
+   - **RC5-070:** autores sem lixo em jam, tri, sur e hai (0 na varredura; eram 40, 4, 91 e 126): `autores.py` das 4 ligas
+     (placar parcial, "~60", "90+", "90+pen", "90+12", "(X?)", " ?") e o leitor comum (`_autores`: a nota "[NB: ...]",
+     "[date?]", "[red card: ...]" e a data com o resto de uma nota ao lado não viram autor; o texto da coluna da direita
+     sai). De quebra, a data dessas linhas ("[Dec 15]   ... ineligible") agora vale para os jogos de baixo (jam, tri, sur,
+     hai: cerca de 60 jogos com a data certa).
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **USA1-010:** a lista é a dos artilheiros das páginas de temporada, não a da Golden Boot (que até 2004 é por pontos).
+   - **CAN1-007:** HFX x Forge de agosto fica com a data do ogol (as duas páginas divergem).
+   - **RC5-059:** a data incerta fica vazia (a sugestão dava as duas saídas).
+7. **O que falta:** nada da lista. O revisor reconfere.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue esperando o Guilherme.

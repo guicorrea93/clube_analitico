@@ -30,31 +30,31 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1940/41 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Voorwaarts | lista de campeões da RSSSF (campeão e vice) |
 | 1941/42 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
 | 1946 | 0 | 0 (0) | 0 | 0 | 0 / 0 | M.V.V. de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
-| 1947-50 | 17 | 25 (25) | 74 | 1 | 0 / 0 | M.V.V. de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
-| 1950/51 | 7 | 42 (42) | 212 | 2 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri51) |
+| 1947-50 | 17 | 25 (25) | 74 | 0 | 0 / 0 | M.V.V. de Paramaribo | lista de campeões da RSSSF (campeão e vice) |
+| 1950/51 | 7 | 42 (42) | 212 | 0 | 1 / 0 | Transvaal de Paramaribo | RSSSF (suri51) |
 | 1952 | 8 | 23 (23) | 113 | 0 | 0 / 0 | Voorwaarts | RSSSF (suri52) |
-| 1953 | 8 | 22 (22) | 107 | 0 | 0 / 0 | Robinhood | RSSSF (suri53) |
+| 1953 | 6 | 21 (21) | 102 | 0 | 0 / 0 | Robinhood | RSSSF (suri53) |
 | 1954/55 | 6 | 28 (28) | 152 | 0 | 0 / 0 | Robinhood | RSSSF (suri54) |
 | 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
-| 1955/56 | 10 | 44 (44) | 212 | 0 | 0 / 0 | Robinhood | RSSSF (suri55) |
+| 1955/56 | 10 | 33 (33) | 141 | 0 | 0 / 0 | Robinhood | RSSSF (suri55) |
 | 1956 | 6 | 21 (21) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri56, tabela parcial) |
 | 1957/58 | 6 | 6 (6) | 30 | 0 | 0 / 0 | Voorwaarts | RSSSF (suri57, tabela parcial) |
 | 1958 | 6 | 17 (17) | 66 | 0 | 1 / 0 | None | RSSSF (suri58) |
 | 1959 | 7 | 24 (24) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri59) |
-| 1960 | 7 | 15 (15) | 57 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1960 | 7 | 14 (14) | 48 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1961 | 9 | 58 (58) | 223 | 0 | 0 / 0 | Leo Victor | RSSSF (suri61) |
 | 1962 | 8 | 55 (55) | 175 | 0 | 0 / 0 | Transvaal de Paramaribo | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1963/64 | 9 | 73 (73) | 293 | 1 | 1 / 0 | Leo Victor | RSSSF (suri63 + jogos da fase final) |
 | 1964 | 9 | 23 (23) | 101 | 0 | 0 / 0 | Robinhood | RSSSF (suri64) |
 | 1965 | 9 | 16 (16) | 68 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
 | 1966 | 9 | 17 (17) | 67 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
-| 1967 | 9 | 20 (20) | 70 | 1 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
+| 1967 | 9 | 20 (20) | 70 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
 | 1968 | 9 | 20 (20) | 70 | 0 | 0 / 0 | Transvaal de Paramaribo | lista de campeões (RSSSF e Wikipédia) |
 | 1969 | 9 | 39 (39) | 147 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri69) |
 | 1970 | 9 | 25 (25) | 91 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri70) |
 | 1971 | 9 | 22 (22) | 75 | 0 | 0 / 0 | Robinhood | RSSSF (suri71) |
 | 1973/74 | 10 | 30 (30) | 107 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73, tabela parcial) |
-| 1974 | 10 | 87 (87) | 271 | 1 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri74) |
+| 1974 | 10 | 87 (87) | 271 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri74) |
 | 1975/76 | 10 | 68 (68) | 229 | 0 | 0 / 0 | Robinhood | RSSSF (suri75) |
 | 1976/77 | 10 | 24 (24) | 87 | 0 | 0 / 0 | Robinhood | RSSSF (suri76, tabela parcial) |
 | 1977/78 | 10 | 27 (27) | 81 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77, tabela parcial) |
@@ -95,10 +95,10 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 2014/15 | 10 | 91 (90) | 321 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2015) |
 | 2015/16 | 10 | 90 (89) | 305 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2016) |
 | 2016/17 | 12 | 133 (133) | 446 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2017 + jogos da fase final) |
-| 2017/18 | 13 | 160 (157) | 559 | 2 | 1 / 0 | Robinhood | RSSSF (suri2018) |
+| 2017/18 | 13 | 160 (157) | 559 | 0 | 1 / 0 | Robinhood | RSSSF (suri2018) |
 | 2018/19 | 16 | 242 (239) | 887 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2019) |
 | 2019/20 | 14 | 78 (78) | 273 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 2022 | 12 | 132 (132) | 550 | 434 | 1 / 0 | Robinhood | RSSSF (suri2022) |
+| 2022 | 12 | 132 (132) | 550 | 436 | 1 / 0 | Robinhood | RSSSF (suri2022) |
 | 2023 | 13 | 156 (156) | 600 | 0 | 1 / 0 | Robinhood | RSSSF (suri2023) |
 | 2024 | 10 | 95 (95) | 308 | 2 | 1 / 0 | Robinhood | RSSSF (suri2024 + jogos da fase final) |
 | 2025 | 10 | 101 (100) | 307 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2025 + jogos da fase final) |
@@ -168,7 +168,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 ### 1935
 
 - a vitória do Cicerone sobre o M.V.V. não tem placar na página ("bt"): entra como vitória sem placar conhecido; a página avisa que faltam os gols de um jogo do Cicerone e de um do M.V.V.
-- vitória do mandante sem placar conhecido — Cicerone M.V.V. de Paramaribo (1935-04-16)
+- vitória do mandante sem placar conhecido — Cicerone M.V.V. de Paramaribo (s/d)
 - não jogado — Paramount Jong Ajax (1935-09-29)
 
 ### 1936/37
@@ -232,12 +232,12 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1955/56
 
-- anulado — Robinhood 3-2 Voorwaarts (1955-06-05): annulled after protest Voorwaarts, but replay
+- anulado — Robinhood 3-2 Voorwaarts (1955-06-05): annulled after protest Voorwaarts; replayed Feb 3, 1956, as it was relevant for first place
 - anulado — Voorwaarts 18-0 Bintang Merah (1955-06-26): annulled; Ursie Samsey scored 8 goals
 - anulado — M.V.V. de Paramaribo 9-1 Bintang Merah (1955-07-10): annulled
 - não jogado — Bintang Merah Transvaal de Paramaribo (1955-07-24): Bintang Merah dns
 - não jogado — M.V.V. de Paramaribo N.A.K.S. (1955-07-24)
-- não jogado — Leo Victor Bintang Merah (1955-08-07): Bintang Merah dns
+- não jogado — Leo Victor Bintang Merah (1955-08-14): Bintang Merah dns
 - não jogado — Bintang Merah Transvaal de Paramaribo (1955-08-21): Bintang Merah dns
 
 ### 1956
@@ -257,9 +257,9 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 ### 1959
 
 - abandonado/suspenso, sem valer — Robinhood 1-0 Voorwaarts (1959-05-03): abandoned at 1-0 in 82; Voorwaarts walked off;
-- vitória do mandante sem placar conhecido — Coronie Boys M.V.V. de Paramaribo (1959-05-03)
-- vitória do mandante sem placar conhecido — Coronie Boys Voorwaarts (1959-05-18)
-- vitória do mandante sem placar conhecido — Coronie Boys Sonny Boys (1959-05-18)
+- vitória do mandante sem placar conhecido — Coronie Boys M.V.V. de Paramaribo (1959-05-07)
+- vitória do mandante sem placar conhecido — Coronie Boys Voorwaarts (s/d)
+- vitória do mandante sem placar conhecido — Coronie Boys Sonny Boys (s/d)
 - vitória do mandante sem placar conhecido — Coronie Boys Voorwaarts (1959-08-23)
 
 ### 1960
@@ -279,7 +279,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 - abandonado/suspenso, sem valer — Sonny Boys Coronie Boys (1964-08-25): abandoned at 1-1 in 50; finished on Jan 8
 - vitória do mandante sem placar conhecido — Leo Victor N.A.K.S. (1964-12-18)
-- vitória do visitante sem placar conhecido — Coronie Boys N.A.K.S. (1964-12-29)
+- vitória do visitante sem placar conhecido — Coronie Boys N.A.K.S. (s/d)
 
 ### 1964
 
@@ -295,7 +295,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1967
 
-- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo Voorwaarts (1967-11-08)
+- vitória do mandante sem placar conhecido — M.V.V. de Paramaribo Voorwaarts (s/d)
 
 ### 1968
 
@@ -326,19 +326,19 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 - abandonado/suspenso, sem valer — P.V.V. Voorwaarts (1974-07-21): abandoned at 1-0 in 50 due to heavy rain;
 - vitória do visitante sem placar conhecido — P.V.V. Jai Hind (1974-07-31)
 - vitória do mandante sem placar conhecido — Tuna Shanti Del (1974-08-02)
-- vitória do mandante sem placar conhecido — Indramaju P.V.V. (1974-08-11)
-- vitória do mandante sem placar conhecido — Jai Hind M.V.V. de Paramaribo (1974-08-11)
+- vitória do mandante sem placar conhecido — Indramaju P.V.V. (s/d)
+- vitória do mandante sem placar conhecido — Jai Hind M.V.V. de Paramaribo (s/d)
 - vitória do mandante sem placar conhecido — Jai Hind Indramaju (1974-08-28)
 - vitória do mandante sem placar conhecido — Tuna P.V.V. (1974-09-04)
-- vitória do mandante sem placar conhecido — Voorwaarts Indramaju (1974-10-30)
-- vitória do mandante sem placar conhecido — Tuna Jai Hind (1974-10-30)
-- vitória do mandante sem placar conhecido — Transvaal de Paramaribo P.V.V. (1974-10-30)
+- vitória do mandante sem placar conhecido — Voorwaarts Indramaju (s/d)
+- vitória do mandante sem placar conhecido — Tuna Jai Hind (s/d)
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo P.V.V. (s/d)
 
 ### 1975/76
 
 - vitória do mandante sem placar conhecido — Jai Hind Santos de Nickerie (1975-03-22)
 - vitória do mandante sem placar conhecido — Voorwaarts Fortuna (1975-05-23)
-- vitória do mandante sem placar conhecido — Jai Hind Tuna (1975-06-15)
+- vitória do mandante sem placar conhecido — Jai Hind Tuna (s/d)
 
 ### 1976/77
 
@@ -346,7 +346,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 1977/78
 
-- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Voorwaarts (1978-02-01)
+- vitória do mandante sem placar conhecido — Transvaal de Paramaribo Voorwaarts (s/d)
 
 ### 1978
 

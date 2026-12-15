@@ -92,8 +92,10 @@ def _perdedor_playoff(ls, ini: int, fim: int, clube, ano: int) -> set[str]:
 def nota_classificacao(r: dict, situacao: str) -> str:
     """Observação da linha da classificação: a punição/bônus de pontos da tabela publicada, a nota da linha (r["nota"]) e o
     rebaixamento de quem também é campeão ou vice (a coluna situação guarda um valor só; PAN1-005: Río Abajo 2014 e CAI La
-    Chorrera 2015, vices do torneio e rebaixados pela tabela agregada)."""
-    return "; ".join(x for x in ("punição/bônus de pontos (tabela publicada)" if r.get("ajuste") else "", r.get("nota", ""),
+    Chorrera 2015, vices do torneio e rebaixados pela tabela agregada). r["motivo_ajuste"] troca o texto da punição/bônus
+    quando o ajuste tem outra causa (Honduras 1974: os pontos dos pênaltis nos empates, HON1-005)."""
+    aj = (r.get("motivo_ajuste") or "punição/bônus de pontos (tabela publicada)") if r.get("ajuste") else ""
+    return "; ".join(x for x in (aj, r.get("nota", ""),
                                  "rebaixado" if situacao in ("campeao", "vice") and REBAIXADO.search(r.get("obs") or "") else "")
                      if x)
 
@@ -340,7 +342,13 @@ def d02(linhas: list[dict], nivel: dict, calc: dict, campeao: str | None, vice: 
         x = calc.get(r["clube"])
         if x and r.get("j") is not None and x[0] > r["j"]:
             aj = r.get("ajuste") or 0
-            r.update(j=x[0], v=x[1], e=x[2], d=x[3], gp=x[4], gc=x[5], pts=pontos(x[1], x[2], x[3]) + aj)
+            # pontos: os da tabela + os dos jogos a mais; assim fica a pontuação da página onde ela não sai de V-E-D
+            # (MLS 1996 e 1999: vitória nos pênaltis vale 1 e a derrota 0, USA1-008); nos outros casos dá o mesmo
+            if None not in (r.get("pts"), r.get("v"), r.get("e"), r.get("d")):
+                pts = r["pts"] + pontos(x[1] - r["v"], x[2] - r["e"], x[3] - r["d"])
+            else:
+                pts = pontos(x[1], x[2], x[3]) + aj
+            r.update(j=x[0], v=x[1], e=x[2], d=x[3], gp=x[4], gc=x[5], pts=pts)
             if "jogos da fase final" not in r["fonte"]:
                 r["fonte"] = r["fonte"].rstrip(")") + " + jogos da fase final)" if r["fonte"].endswith(")") else r["fonte"] + " + jogos da fase final"
     # ordem dentro de uma fase final em liga: a tabela dessa fase que tem todos os clubes do grupo

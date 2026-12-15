@@ -337,6 +337,13 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # data do ogol (fuso de Portugal: jogo da noite cai no dia seguinte) trocada pela data local das páginas de temporada
+            # dos clubes na Wikipédia en, onde elas concordam (CAN1-007; só 2026 tem as páginas guardadas)
+            if x and x.texto.startswith("ogol:"):
+                nova, nota = outras_fontes.data_clubes_wiki(e.ano_inicio, j["m"], j["v"], gm, gv, data)
+                data = nova or data
+                if nota:
+                    obs.append(nota)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

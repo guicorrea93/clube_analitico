@@ -13,7 +13,16 @@ _CRUZ61 = ("tabela de confrontos do primeiro turno de 1961, em triângulo e sem 
            "jogou em casa): fica fora da leitura; a edição fica incompleta")
 _TRANSVAAL26 = ("Transvaal 2025/26: 8 V, 6 E, 10 D (a página dá 8-5-10, que soma 23 jogos; os 24 jogos do pacote e os 30 "
                "pontos dão 8-6-10; SUR1-002)")
+_NOTA55 = ("1955/56: nota partida em linhas ao lado de outras (das datas e de outro jogo): junta na linha do jogo e a data e o "
+           "jogo de baixo ficam limpos (RC5-069)")
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("suri55", 101): ("[annulled after protest Voorwaarts, but replay",
+                      "[annulled after protest Voorwaarts; replayed Feb 3, 1956, as it was relevant for first place]", _NOTA55),
+    ("suri55", 102): ("[Jun 12]                                 only if relevant for first or last place, which", "[Jun 12]", _NOTA55),
+    ("suri55", 103): ("Transvaal          eventually was the case; replay Feb 3, 1956]", "Transvaal", _NOTA55),
+    ("suri55", 123): ("[as Billiton showed with 9 players only,", "[as Billiton showed with 9 players only, Robinhood also played with 9]",
+                      _NOTA55),
+    ("suri55", 124): ("[Aug 14]                                 Robinhood also played with 9]", "[Aug 14]", _NOTA55),
     ("suri2026", 33): ("24   8  5 10  31-32", "24   8  6 10  31-32", _TRANSVAAL26),
     ("suri2026", 354): ("24   8  5 10  31-32", "24   8  6 10  31-32", _TRANSVAAL26),
     ("suri61", 39): ('Cross-Table First Half Season:', "", _CRUZ61),

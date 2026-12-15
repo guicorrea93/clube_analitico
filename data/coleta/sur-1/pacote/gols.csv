@@ -1,10 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1947-50-0004,M.V.V. de Paramaribo,NB: first match Atlas in A-Klasse,,,normal,RSSSF
-1950-51-0024,Voorwaarts,Mar 16] fighting,,,normal,RSSSF
-1950-51-0024,Transvaal de Paramaribo,result stood,,,normal,RSSSF
 1963-64-0073,Leo Victor,Edmund Wong Swie Sang,,,normal,RSSSF
-1967-0019,Voorwaarts,date?,,,normal,RSSSF
-1974-0064,Voorwaarts,dates?,,,normal,RSSSF
 1977-78-0027,Voorwaarts,"Henry ""Poka"" Nelom",63,,normal,RSSSF
 2001-02-0054,Voorwaarts,played later,,,normal,RSSSF
 2002-03-0083,Voorwaarts,played later,,,normal,RSSSF
@@ -608,17 +603,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0001,Inter Moengotapoe,Paulo Rossi Landveld,29,,penalti,RSSSF
 2006-07-0001,Inter Moengotapoe,Paulo Rossi Landveld,37,,penalti,RSSSF
 2006-07-0001,Inter Moengotapoe,Clarence Plein,66,,normal,RSSSF
-2006-07-0002,Leo Victor,Garvin Grant 1-1,,,normal,RSSSF
-2006-07-0002,Royal'95,Roché Emanuelson 0-1,,,penalti,RSSSF
+2006-07-0002,Leo Victor,Garvin Grant,,,normal,RSSSF
+2006-07-0002,Royal'95,Roché Emanuelson,,,penalti,RSSSF
 2006-07-0003,Transvaal de Paramaribo,Lorenzo Zoutkamp,86,,normal,RSSSF
 2006-07-0005,Walking Bout Company,Gino Brandon,,,normal,RSSSF
-2006-07-0006,Robinhood,Ettienne Linger 1-0,,,normal,RSSSF
-2006-07-0006,Boskamp,Eduard Adjako 1-1,,,normal,RSSSF
-2006-07-0006,Boskamp,Wilford Wielzen 1-2,,,normal,RSSSF
+2006-07-0006,Robinhood,Ettienne Linger,,,normal,RSSSF
+2006-07-0006,Boskamp,Eduard Adjako,,,normal,RSSSF
+2006-07-0006,Boskamp,Wilford Wielzen,,,normal,RSSSF
 2006-07-0011,Royal'95,Jurgen Pryor,,,normal,RSSSF
 2006-07-0013,Leo Victor,Garvin Grant,,,normal,RSSSF
 2006-07-0013,Leo Victor,Gary Sordjo,,,normal,RSSSF
-2006-07-0014,Takdier Boys,Melvin Valies 1-0,,,normal,RSSSF
+2006-07-0014,Takdier Boys,Melvin Valies,,,normal,RSSSF
 2006-07-0014,Walking Bout Company,Ailton Paiva,,,penalti,RSSSF
 2006-07-0014,Walking Bout Company,Giro Brandon,,,normal,RSSSF
 2006-07-0014,Walking Bout Company,Giro Brandon,,,normal,RSSSF
@@ -626,9 +621,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0016,Jai Hanuman,Alex Suarez,41,,normal,RSSSF
 2006-07-0016,Robinhood,Jermain Browne,43,,normal,RSSSF
 2006-07-0016,Robinhood,Ettienne Linger,90,,normal,RSSSF
-2006-07-0018,Transvaal de Paramaribo,Daniel Asaimi 1-1,,,normal,RSSSF
+2006-07-0018,Transvaal de Paramaribo,Daniel Asaimi,,,normal,RSSSF
 2006-07-0018,Super Red Eagles,Kenzo Huur,15,,normal,RSSSF
-2006-07-0018,Super Red Eagles,Jermain Pinas 1-2,,,penalti,RSSSF
+2006-07-0018,Super Red Eagles,Jermain Pinas,,,penalti,RSSSF
 2006-07-0021,Jai Hanuman,Alex Soares,,,normal,RSSSF
 2006-07-0021,Jai Hanuman,Alex Soares,,,normal,RSSSF
 2006-07-0021,Super Red Eagles,Jermain Pinas,14,,normal,RSSSF
@@ -638,7 +633,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0022,Royal'95,Jurgen Pryor,,,normal,RSSSF
 2006-07-0022,Royal'95,Romeo Jomeina,40,,penalti,RSSSF
 2006-07-0022,Royal'95,Romeo Jomeina,56,,penalti,RSSSF
-2006-07-0023,Boskamp,Miquel Harderwijk 1-3,,,normal,RSSSF
+2006-07-0023,Boskamp,Miquel Harderwijk,,,normal,RSSSF
 2006-07-0023,FCS Nacional,Carlos Loswijk,21,,normal,RSSSF
 2006-07-0023,FCS Nacional,Marcio Marques de Souza,38,,normal,RSSSF
 2006-07-0023,FCS Nacional,Armeno Lingaard,43,,normal,RSSSF
@@ -653,9 +648,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0034,Jai Hanuman,Alex Soares,50,,normal,RSSSF
 2006-07-0034,Inter Moengotapoe,Ives Vlijter,45,,normal,RSSSF
 2006-07-0034,Inter Moengotapoe,Ricardo Misiedajan,88,,normal,RSSSF
-2006-07-0036,Walking Bout Company,Gino Brandon 1-0,,,normal,RSSSF
-2006-07-0036,Walking Bout Company,Gino Brandon 1-0,87,,normal,RSSSF
-2006-07-0036,Boskamp,Ulrich Reding 1-1,,,normal,RSSSF
+2006-07-0036,Walking Bout Company,Gino Brandon,,,normal,RSSSF
+2006-07-0036,Walking Bout Company,Gino Brandon,87,,normal,RSSSF
+2006-07-0036,Boskamp,Ulrich Reding,,,normal,RSSSF
 2006-07-0041,Robinhood,Orlando Grootfaam,25,,normal,RSSSF
 2006-07-0041,Robinhood,Dwight Panka,78,,normal,RSSSF
 2006-07-0041,Walking Bout Company,Clifton Sandvliet,89,,penalti,RSSSF
@@ -671,20 +666,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0046,Walking Bout Company,Clifton Sandvliet,,,normal,RSSSF
 2006-07-0048,Transvaal de Paramaribo,Lorenzo Zoutkamp,45,,normal,RSSSF
 2006-07-0055,Jai Hanuman,Wirinder Somai,60,,contra,RSSSF
-2006-07-0055,Takdier Boys,Melvin Valies 1-1,,,normal,RSSSF
+2006-07-0055,Takdier Boys,Melvin Valies,,,normal,RSSSF
 2006-07-0055,Takdier Boys,Carel Amatsidik,,,normal,RSSSF
 2006-07-0056,Walking Bout Company,Sergio Aroepa,,,normal,RSSSF
 2006-07-0056,Walking Bout Company,Gino Brandon,,,normal,RSSSF
 2006-07-0056,Walking Bout Company,Jozua Afonsoea,,,normal,RSSSF
-2006-07-0056,Inter Moengotapoe,Sirano Amoeferie 3-1,,,normal,RSSSF
+2006-07-0056,Inter Moengotapoe,Sirano Amoeferie,,,normal,RSSSF
 2006-07-0056,Inter Moengotapoe,Jerrel Adensiba,,,normal,RSSSF
-2006-07-0057,Voorwaarts,Dudley Pinas 1-1,,,normal,RSSSF
+2006-07-0057,Voorwaarts,Dudley Pinas,,,normal,RSSSF
 2006-07-0057,Voorwaarts,Giovanni Tiendarie,61,,normal,RSSSF
-2006-07-0057,Voorwaarts,Giovanni Drenthe 3-4,,,normal,RSSSF
+2006-07-0057,Voorwaarts,Giovanni Drenthe,,,normal,RSSSF
 2006-07-0057,Robinhood,Amaktie Maasie,4,,normal,RSSSF
 2006-07-0057,Robinhood,Etienne Linger,45,,normal,RSSSF
 2006-07-0057,Robinhood,Dwight Panka,49,,normal,RSSSF
-2006-07-0057,Robinhood,Gordon Kinsaini 2-4,,,normal,RSSSF
+2006-07-0057,Robinhood,Gordon Kinsaini,,,normal,RSSSF
 2006-07-0058,Transvaal de Paramaribo,Lorenzo Zoutkamp,,,normal,RSSSF
 2006-07-0065,Royal'95,Cleven Wanabo,90,3,normal,RSSSF
 2006-07-0067,Robinhood,Jermain Brown,31,,penalti,RSSSF
@@ -699,17 +694,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0075,Inter Moengotapoe,Ives Vlijter,87,,normal,RSSSF
 2006-07-0081,Royal'95,Wensley Paulus,49,,normal,RSSSF
 2006-07-0081,Royal'95,Ifenildo Vlijter,82,,normal,RSSSF
-2006-07-0081,Leo Victor,Derrick Garden 1-1,,,penalti,RSSSF
+2006-07-0081,Leo Victor,Derrick Garden,,,penalti,RSSSF
 2006-07-0081,Leo Victor,Vangelino Sastromedj,70,,normal,RSSSF
 2006-07-0085,Transvaal de Paramaribo,Roberto Zebeda,19,,normal,RSSSF
 2006-07-0085,Transvaal de Paramaribo,Raydell Schuurman,87,,normal,RSSSF
 2006-07-0090,Inter Moengotapoe,Ricardo Misiedjan,,,normal,RSSSF
 2006-07-0095,Robinhood,Gordon Kinsaini,46,,normal,RSSSF
-2006-07-0095,Robinhood,Jermain Brown 2-2,,,penalti,RSSSF
+2006-07-0095,Robinhood,Jermain Brown,,,penalti,RSSSF
 2006-07-0095,Robinhood,Etienne Linger,75,,normal,RSSSF
 2006-07-0095,Jai Hanuman,Everton Farias,43,,normal,RSSSF
 2006-07-0095,Jai Hanuman,Everton Farias,72,,normal,RSSSF
-2006-07-0095,Jai Hanuman,Alex Soares 1-2,,,penalti,RSSSF
+2006-07-0095,Jai Hanuman,Alex Soares,,,penalti,RSSSF
 2006-07-0095,Jai Hanuman,Iwan Ave,63,,normal,RSSSF
 2006-07-0096,Walking Bout Company,Clifton Sandvliet,17,,normal,RSSSF
 2006-07-0096,Walking Bout Company,Gilbert Eind,23,,normal,RSSSF
@@ -717,7 +712,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0096,Walking Bout Company,Jermain Pinas,60,,normal,RSSSF
 2006-07-0096,Walking Bout Company,Sergio Aroepa,71,,normal,RSSSF
 2006-07-0096,Takdier Boys,Widjendrasingh Ladjietsingh,45,,normal,RSSSF
-2006-07-0096,Takdier Boys,Melvin Valies 5-2,,,normal,RSSSF
+2006-07-0096,Takdier Boys,Melvin Valies,,,normal,RSSSF
 2006-07-0097,Transvaal de Paramaribo,Wilfred Doedoe,1,,normal,RSSSF
 2006-07-0103,Transvaal de Paramaribo,Lorenzo Zoutkamp,,,normal,RSSSF
 2006-07-0103,Transvaal de Paramaribo,Lorenzo Zoutkamp,,,normal,RSSSF
@@ -743,9 +738,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0141,Inter Moengotapoe,Anton Ladi,60,,normal,RSSSF
 2006-07-0146,Inter Moengotapoe,Sirano Amoeferie,1,,normal,RSSSF
 2006-07-0146,Inter Moengotapoe,Claudio Pinas,6,,normal,RSSSF
-2006-07-0146,Inter Moengotapoe,Hesron Jeroe ~15,,,normal,RSSSF
-2006-07-0146,Walking Bout Company,Ailton Paiva 3-1,,,normal,RSSSF
-2006-07-0146,Walking Bout Company,Ailton Paiva 3-1,54,,normal,RSSSF
+2006-07-0146,Inter Moengotapoe,Hesron Jeroe,15,,normal,RSSSF
+2006-07-0146,Walking Bout Company,Ailton Paiva,,,normal,RSSSF
+2006-07-0146,Walking Bout Company,Ailton Paiva,54,,normal,RSSSF
 2006-07-0157,Leo Victor,Marlando Lienga,7,,normal,RSSSF
 2006-07-0157,Leo Victor,Garvin Grant,37,,normal,RSSSF
 2007-08-0001,Leo Victor,Derrick Garden,88,,penalti,RSSSF
@@ -761,13 +756,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0007,Jai Hanuman,Galgito Talea,52,,normal,RSSSF
 2007-08-0007,Jai Hanuman,Alex Soares,64,,penalti,RSSSF
 2007-08-0007,Jai Hanuman,Alex Soares,87,,normal,RSSSF
-2007-08-0007,Robinhood,Jermin Browne 1-1,,,penalti,RSSSF
+2007-08-0007,Robinhood,Jermin Browne,,,penalti,RSSSF
 2007-08-0007,Robinhood,Furgil Ong A Fat,75,,normal,RSSSF
 2007-08-0007,Robinhood,Leandro Grond,82,,normal,RSSSF
-2007-08-0007,Robinhood,Ifenildo Vlijter 4-4,,,normal,RSSSF
-2007-08-0008,Inter Moengotapoe,Sirano Amoeferie 1-1,,,normal,RSSSF
-2007-08-0008,Leo Victor,Garvin Grant 0-1,,,normal,RSSSF
-2007-08-0009,Voorwaarts,Giovanni Tiendarie 1-1,,,normal,RSSSF
+2007-08-0007,Robinhood,Ifenildo Vlijter,,,normal,RSSSF
+2007-08-0008,Inter Moengotapoe,Sirano Amoeferie,,,normal,RSSSF
+2007-08-0008,Leo Victor,Garvin Grant,,,normal,RSSSF
+2007-08-0009,Voorwaarts,Giovanni Tiendarie,,,normal,RSSSF
 2007-08-0009,Transvaal de Paramaribo,Clifford Alleyne,1,,normal,RSSSF
 2007-08-0009,Transvaal de Paramaribo,Siegfried Uralima,,,normal,RSSSF
 2007-08-0009,Transvaal de Paramaribo,Lorenzo Zoutkamp,,,normal,RSSSF
@@ -779,7 +774,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0012,Royal'95,Giovanni Renfrum,85,,normal,RSSSF
 2007-08-0012,Walking Bout Company,Cleven Wanabo,33,,normal,RSSSF
 2007-08-0012,Walking Bout Company,Gino Brandon,62,,normal,RSSSF
-2007-08-0013,Transvaal de Paramaribo,Clifford Alleyne ~45,,,normal,RSSSF
+2007-08-0013,Transvaal de Paramaribo,Clifford Alleyne,45,,normal,RSSSF
 2007-08-0014,Jai Hanuman,Rodrigo Allan,,,normal,RSSSF
 2007-08-0014,Jai Hanuman,Rodrigo Allan,,,normal,RSSSF
 2007-08-0014,Boskamp,Clyde Riedwald,,,normal,RSSSF
@@ -807,8 +802,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0028,Voorwaarts,Giovanni Tiendari,2,,normal,RSSSF
 2007-08-0028,Voorwaarts,Regilio Pinas,10,,normal,RSSSF
 2007-08-0028,Voorwaarts,Regilio Pinas,30,,normal,RSSSF
-2007-08-0028,Voorwaarts,Gregory Rigters ~23,,,normal,RSSSF
-2007-08-0028,FCS Nacional,Marlon Felter ~40,,,normal,RSSSF
+2007-08-0028,Voorwaarts,Gregory Rigters,23,,normal,RSSSF
+2007-08-0028,FCS Nacional,Marlon Felter,40,,normal,RSSSF
 2007-08-0028,FCS Nacional,Armenio Lingaard,66,,normal,RSSSF
 2007-08-0028,FCS Nacional,Gregory Pokie,80,,normal,RSSSF
 2007-08-0029,Jai Hanuman,Riezvie Antonoi,45,,normal,RSSSF
@@ -844,10 +839,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0044,Super Red Eagles,Anthony Emanuels,,,normal,RSSSF
 2007-08-0045,Voorwaarts,Regillio Pinas,2,,normal,RSSSF
 2007-08-0045,Robinhood,Vahid Vinisie,26,,normal,RSSSF
-2007-08-0045,Robinhood,Ifenildo Vlijter ~80,,,normal,RSSSF
+2007-08-0045,Robinhood,Ifenildo Vlijter,80,,normal,RSSSF
 2007-08-0046,Boskamp,Malcolm Weibolt,,,penalti,RSSSF
 2007-08-0047,Transvaal de Paramaribo,Wilfred Doe Doe,,,normal,RSSSF
-2007-08-0047,Leo Victor,Rendwig Kinsaini 0-1,,,normal,RSSSF
+2007-08-0047,Leo Victor,Rendwig Kinsaini,,,normal,RSSSF
 2007-08-0048,FCS Nacional,Carlos Loswijk,11,,normal,RSSSF
 2007-08-0048,Inter Moengotapoe,Amaktie Maasie,48,,normal,RSSSF
 2007-08-0050,Leo Victor,Derrick Garden,7,,penalti,RSSSF
@@ -860,18 +855,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0061,Super Red Eagles,Steven Baneti,12,,normal,RSSSF
 2007-08-0061,Leo Victor,Vangelino Sastromedjo,11,,normal,RSSSF
 2007-08-0061,Leo Victor,Garvin Grant,50,,normal,RSSSF
-2007-08-0062,Jai Hanuman,Quincy Doeko 1-1,,,normal,RSSSF
+2007-08-0062,Jai Hanuman,Quincy Doeko,,,normal,RSSSF
 2007-08-0062,Jai Hanuman,Riezvie Antomoi,70,,normal,RSSSF
 2007-08-0062,Jai Hanuman,Alex Soares,79,,normal,RSSSF
-2007-08-0062,Jai Hanuman,Iwan Pinas 90+,,,normal,RSSSF
+2007-08-0062,Jai Hanuman,Iwan Pinas,90,,normal,RSSSF
 2007-08-0062,Inter Moengotapoe,Amaktie Maasie,10,,normal,RSSSF
-2007-08-0063,FCS Nacional,Donovan Loswijk 1-0,,,normal,RSSSF
-2007-08-0063,FCS Nacional,Ricardo 2-0,,,normal,RSSSF
-2007-08-0063,Walking Bout Company,Clifton Sandvliet 2-1,,,normal,RSSSF
+2007-08-0063,FCS Nacional,Donovan Loswijk,,,normal,RSSSF
+2007-08-0063,FCS Nacional,Ricardo,,,normal,RSSSF
+2007-08-0063,Walking Bout Company,Clifton Sandvliet,,,normal,RSSSF
 2007-08-0066,Transvaal de Paramaribo,Lorenzo Zoutkamp,87,,normal,RSSSF
-2007-08-0067,Royal'95,Rudolf File 1-0,,,normal,RSSSF
-2007-08-0067,Royal'95,Rudolf File 1-0,73,,normal,RSSSF
-2007-08-0067,Leo Victor,Gary Sordjo ~75,,,normal,RSSSF
+2007-08-0067,Royal'95,Rudolf File,,,normal,RSSSF
+2007-08-0067,Royal'95,Rudolf File,73,,normal,RSSSF
+2007-08-0067,Leo Victor,Gary Sordjo,75,,normal,RSSSF
 2007-08-0070,Voorwaarts,Gregory Rigters,40,,normal,RSSSF
 2007-08-0070,Voorwaarts,Gregory Rigters,87,,normal,RSSSF
 2007-08-0074,Leo Victor,Delvano Mando,24,,normal,RSSSF
@@ -887,7 +882,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0075,Jai Hanuman,Mick Amelo,,,normal,RSSSF
 2007-08-0076,Boskamp,Miguel Slagveer,54,,normal,RSSSF
 2007-08-0076,Boskamp,Miguel Wielzen,56,,normal,RSSSF
-2007-08-0078,Super Red Eagles,Wensley Christoph 1-2,,,penalti,RSSSF
+2007-08-0078,Super Red Eagles,Wensley Christoph,,,penalti,RSSSF
 2007-08-0078,Randjiet Boys,Orveo Abaisa,7,,normal,RSSSF
 2007-08-0078,Randjiet Boys,Arno Tawjoeram,25,,normal,RSSSF
 2007-08-0079,Walking Bout Company,Clifton Sandvliet,20,,normal,RSSSF
@@ -897,13 +892,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0079,Leo Victor,Rendwig Kinsaini,12,,normal,RSSSF
 2007-08-0079,Leo Victor,Rendwig Kinsaini,39,,normal,RSSSF
 2007-08-0079,Leo Victor,Vangelino Sastromedjo,43,,normal,RSSSF
-2007-08-0082,Inter Moengotapoe,Amakti Maasie 90+,,,normal,RSSSF
+2007-08-0082,Inter Moengotapoe,Amakti Maasie,90,,normal,RSSSF
 2007-08-0082,Royal'95,Cleandro File,50,,normal,RSSSF
 2007-08-0083,Transvaal de Paramaribo,Lorenzo Zoutkamp,3,,normal,RSSSF
 2007-08-0083,Transvaal de Paramaribo,Clifford Alleyne,44,,normal,RSSSF
-2007-08-0084,Voorwaarts,Gregory Righters 1-0,,,normal,RSSSF
-2007-08-0084,Randjiet Boys,Romeo Jomena 1-1,,,normal,RSSSF
-2007-08-0085,Super Red Eagles,Wensley Christoph 1-1,,,normal,RSSSF
+2007-08-0084,Voorwaarts,Gregory Righters,,,normal,RSSSF
+2007-08-0084,Randjiet Boys,Romeo Jomena,,,normal,RSSSF
+2007-08-0085,Super Red Eagles,Wensley Christoph,,,normal,RSSSF
 2007-08-0085,Robinhood,Giovanni Tiendari,26,,normal,RSSSF
 2007-08-0085,Robinhood,Jermain Brown,80,,penalti,RSSSF
 2007-08-0086,Jai Hanuman,Alex Soares,25,,normal,RSSSF
@@ -914,7 +909,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0090,Randjiet Boys,Ivan Soebai,40,,normal,RSSSF
 2007-08-0090,Inter Moengotapoe,Amaktie Maasie,51,,normal,RSSSF
 2007-08-0090,Inter Moengotapoe,Amaktie Maasie,57,,normal,RSSSF
-2007-08-0090,Inter Moengotapoe,Claudio Pinas 90+,,,normal,RSSSF
+2007-08-0090,Inter Moengotapoe,Claudio Pinas,90,,normal,RSSSF
 2007-08-0094,Inter Moengotapoe,Claudio Pinas,,,normal,RSSSF
 2007-08-0094,Inter Moengotapoe,Claudio Pinas,,,normal,RSSSF
 2007-08-0094,Inter Moengotapoe,Brain Damba,,,normal,RSSSF
@@ -922,8 +917,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0094,Super Red Eagles,Wensely Christoph,,,normal,RSSSF
 2007-08-0099,Inter Moengotapoe,Claudio Pinas,15,,normal,RSSSF
 2007-08-0099,Inter Moengotapoe,Amaktie Maasie,90,,normal,RSSSF
-2007-08-0101,Robinhood,Etienne Linger 1-0,,,normal,RSSSF
-2007-08-0101,Robinhood,Ifenildo Vlijter 2-0,,,penalti,RSSSF
+2007-08-0101,Robinhood,Etienne Linger,,,normal,RSSSF
+2007-08-0101,Robinhood,Ifenildo Vlijter,,,penalti,RSSSF
 2007-08-0101,Leo Victor,Vangelino Sastromedjo,,,normal,RSSSF
 2007-08-0102,Walking Bout Company,Gino Brandon,,,normal,RSSSF
 2007-08-0102,Walking Bout Company,Gino Brandon,,,normal,RSSSF
@@ -940,12 +935,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0107,Robinhood,Ifenildo Vlijter,47,,normal,RSSSF
 2007-08-0109,Royal'95,Martin Thomas,12,,normal,RSSSF
 2007-08-0109,Royal'95,Martin Thomas,52,,normal,RSSSF
-2007-08-0109,Royal'95,Giovanni Renfurm 2-0,,,normal,RSSSF
+2007-08-0109,Royal'95,Giovanni Renfurm,,,normal,RSSSF
 2007-08-0109,Randjiet Boys,Orveo Abaisa,53,,normal,RSSSF
 2007-08-0109,Randjiet Boys,Serginho Venloo,71,,normal,RSSSF
 2007-08-0109,Randjiet Boys,Serginho Venloo,85,,normal,RSSSF
-2007-08-0110,Robinhood,Etienne Linger 1-1,,,normal,RSSSF
-2007-08-0110,Voorwaarts,Giovanni Drenthe 0-1,,,normal,RSSSF
+2007-08-0110,Robinhood,Etienne Linger,,,normal,RSSSF
+2007-08-0110,Voorwaarts,Giovanni Drenthe,,,normal,RSSSF
 2007-08-0112,Inter Moengotapoe,Amaktie Maasie,38,,normal,RSSSF
 2007-08-0112,Inter Moengotapoe,Bryan Damba,87,,penalti,RSSSF
 2007-08-0112,FCS Nacional,Armeno Lingaard,10,,normal,RSSSF
@@ -953,10 +948,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0113,Boskamp,Miguel Slagveer,75,,normal,RSSSF
 2007-08-0115,Royal'95,Marten Thomas,71,,normal,RSSSF
 2007-08-0117,Inter Moengotapoe,Amaktie Maasie,71,,normal,RSSSF
-2007-08-0127,Leo Victor,Anthony Abrams 1-0,,,normal,RSSSF
-2007-08-0127,Leo Victor,Anthony Abrams 1-0,69,,normal,RSSSF
+2007-08-0127,Leo Victor,Anthony Abrams,,,normal,RSSSF
+2007-08-0127,Leo Victor,Anthony Abrams,69,,normal,RSSSF
 2007-08-0127,Leo Victor,Vangellino Sastromedjo,50,,penalti,RSSSF
-2007-08-0127,Super Red Eagles,Kenzo Huur 1-1,,,normal,RSSSF
+2007-08-0127,Super Red Eagles,Kenzo Huur,,,normal,RSSSF
 2007-08-0127,Super Red Eagles,Kareem Kwasie,63,,normal,RSSSF
 2007-08-0127,Super Red Eagles,Jurgen Jubitana,65,,normal,RSSSF
 2007-08-0127,Super Red Eagles,Harold Blokland,76,,penalti,RSSSF
@@ -979,7 +974,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0004,Inter Moengotapoe,Claudio Pinas,,,normal,RSSSF
 2008-09-0006,Super Red Eagles,Jermaine Pinas,63,,normal,RSSSF
 2008-09-0006,Super Red Eagles,Jermaine Pinas,78,,normal,RSSSF
-2008-09-0006,Super Red Eagles,Jurgen Jubitana 90+,,,normal,RSSSF
+2008-09-0006,Super Red Eagles,Jurgen Jubitana,90,,normal,RSSSF
 2008-09-0006,FCS Nacional,Bebeto Odang,25,,normal,RSSSF
 2008-09-0009,Walking Bout Company,Lionel Carolus,,,normal,RSSSF
 2008-09-0009,Walking Bout Company,Sergio Aroepa,,,normal,RSSSF
@@ -996,12 +991,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0029,Walking Bout Company,Gary Sordjo,69,,normal,RSSSF
 2008-09-0029,Walking Bout Company,Sergio Aroepa,85,,normal,RSSSF
 2009-10-0001,Leo Victor,Gordon Kinsaini,6,,normal,RSSSF
-2009-10-0001,Leo Victor,Murwin Wee Wee 2-0,,,normal,RSSSF
-2009-10-0001,Leo Victor,Athony Abrahams 3-0,,,normal,RSSSF
+2009-10-0001,Leo Victor,Murwin Wee Wee,,,normal,RSSSF
+2009-10-0001,Leo Victor,Athony Abrahams,,,normal,RSSSF
 2009-10-0003,Transvaal de Paramaribo,Jermaine Pinas,45,,normal,RSSSF
-2009-10-0005,Inter Moengotapoe,Jungelo Brunswijk 1-0,,,normal,RSSSF
-2009-10-0005,Inter Moengotapoe,Amaktie Maasie 2-0,,,normal,RSSSF
-2009-10-0005,Inter Moengotapoe,Gregory Fing Fing 3-1,,,contra,RSSSF
+2009-10-0005,Inter Moengotapoe,Jungelo Brunswijk,,,normal,RSSSF
+2009-10-0005,Inter Moengotapoe,Amaktie Maasie,,,normal,RSSSF
+2009-10-0005,Inter Moengotapoe,Gregory Fing Fing,,,contra,RSSSF
 2009-10-0005,Voorwaarts,Romeo Jomena,68,,normal,RSSSF
 2009-10-0006,Robinhood,Cleon Wondel,,,normal,RSSSF
 2009-10-0008,The Brothers,Maglon Gonzalves,,,normal,RSSSF
@@ -1015,19 +1010,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0009,Voorwaarts,Vahid Vinisie,41,,normal,RSSSF
 2009-10-0009,Voorwaarts,Vahid Vinisie,72,,normal,RSSSF
 2009-10-0009,Voorwaarts,Evani Esperance,90,,normal,RSSSF
-2009-10-0009,Boskamp,Ives Rozenblad 1-1,,,normal,RSSSF
-2009-10-0010,Transvaal de Paramaribo,Kenzo Huur 1-1,,,penalti,RSSSF
-2009-10-0010,Transvaal de Paramaribo,Rivelino Cotin 2-1,,,normal,RSSSF
-2009-10-0010,FCS Nacional,Orveo Abaisa 0-1,,,normal,RSSSF
+2009-10-0009,Boskamp,Ives Rozenblad,,,normal,RSSSF
+2009-10-0010,Transvaal de Paramaribo,Kenzo Huur,,,penalti,RSSSF
+2009-10-0010,Transvaal de Paramaribo,Rivelino Cotin,,,normal,RSSSF
+2009-10-0010,FCS Nacional,Orveo Abaisa,,,normal,RSSSF
 2009-10-0010,FCS Nacional,Ricardo Loswijk,86,,normal,RSSSF
-2009-10-0012,Jai Hanuman,Alex Soares 1-0,,,normal,RSSSF
-2009-10-0012,Jai Hanuman,Iwan Pinas 2-3,,,normal,RSSSF
-2009-10-0012,Boskamp,Wilfort Wielzen 1-1,,,normal,RSSSF
-2009-10-0012,Boskamp,Jermain Carbin 1-2,,,normal,RSSSF
-2009-10-0012,Boskamp,Jurgen Seedorf 1-3,,,contra,RSSSF
-2009-10-0013,Transvaal de Paramaribo,Kenzo Huur 1-0,,,penalti,RSSSF
+2009-10-0012,Jai Hanuman,Alex Soares,,,normal,RSSSF
+2009-10-0012,Jai Hanuman,Iwan Pinas,,,normal,RSSSF
+2009-10-0012,Boskamp,Wilfort Wielzen,,,normal,RSSSF
+2009-10-0012,Boskamp,Jermain Carbin,,,normal,RSSSF
+2009-10-0012,Boskamp,Jurgen Seedorf,,,contra,RSSSF
+2009-10-0013,Transvaal de Paramaribo,Kenzo Huur,,,penalti,RSSSF
 2009-10-0013,Transvaal de Paramaribo,Jermaine Pinas,48,,normal,RSSSF
-2009-10-0013,The Brothers,Miquel Slagveer 2-1,,,normal,RSSSF
+2009-10-0013,The Brothers,Miquel Slagveer,,,normal,RSSSF
 2009-10-0021,Walking Bout Company,Roberto Zebeda,,,normal,RSSSF
 2009-10-0021,Walking Bout Company,Roberto Zebeda,,,normal,RSSSF
 2009-10-0021,Jai Hanuman,Jurgen Jubitana,,,normal,RSSSF
@@ -1038,8 +1033,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0022,Voorwaarts,Giovanni Waal,,,normal,RSSSF
 2009-10-0047,Transvaal de Paramaribo,Orfeo Brondenstein,,,normal,RSSSF
 2009-10-0047,Boskamp,Malcolm Weibolt,,,normal,RSSSF
-2017-18-0150,Nishan 42,Jun 20] started the match with 10,,,normal,RSSSF
-2017-18-0150,S.N.L.,result stood,,,normal,RSSSF
 2022-0001,Broki,Cerezo Haabo,6,,normal,RSSSF
 2022-0001,Inter Moengotapoe,Donnegey Fer,12,,normal,RSSSF
 2022-0001,Inter Moengotapoe,Joel Baja,17,,penalti,RSSSF
@@ -1280,21 +1273,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0058,Notch,Donovan Pinas,,,normal,RSSSF
 2022-0059,Leo Victor,Albert Nibte,24,,normal,RSSSF
 2022-0059,Leo Victor,Rütger Neiden,28,,normal,RSSSF
-2022-0059,Transvaal de Paramaribo,Carlos da Silva 45+pen,,,normal,RSSSF
+2022-0059,Transvaal de Paramaribo,Carlos da Silva,45,,penalti,RSSSF
 2022-0059,Transvaal de Paramaribo,Zerguinho Deira,75,,normal,RSSSF
 2022-0060,P.V.V.,Garvey Kwelling,23,,normal,RSSSF
 2022-0060,Robinhood,Jamilho Rigters,28,,normal,RSSSF
 2022-0060,Robinhood,Jamilho Rigters,65,,normal,RSSSF
 2022-0060,Robinhood,Shaquille Cairo,43,,normal,RSSSF
-2022-0060,Robinhood,Juari Correa Miranda 90+,,,normal,RSSSF
+2022-0060,Robinhood,Juari Correa Miranda,90,,normal,RSSSF
 2022-0061,Santos de Nickerie,Alvaro Reingoud,15,,normal,RSSSF
 2022-0061,Santos de Nickerie,Ammiel Reingoud,81,,normal,RSSSF
-2022-0061,Santos de Nickerie,Siffion MacIntosh 90+,,,normal,RSSSF
+2022-0061,Santos de Nickerie,Siffion MacIntosh,90,,normal,RSSSF
 2022-0061,P.V.V.,Fawstino Benali,37,,normal,RSSSF
 2022-0061,P.V.V.,Renzo Akrosie,82,,normal,RSSSF
 2022-0062,S.N.L.,Dennis Doekoe,25,,normal,RSSSF
 2022-0062,Inter Wanica,Romario Landolf,44,,normal,RSSSF
-2022-0062,Inter Wanica,Myroy Koeba 90+,,,normal,RSSSF
+2022-0062,Inter Wanica,Myroy Koeba,90,,normal,RSSSF
 2022-0063,Transvaal de Paramaribo,Derice Linger,27,,normal,RSSSF
 2022-0063,Transvaal de Paramaribo,Bruno da Silva de Oliveira,69,,normal,RSSSF
 2022-0063,Broki,Siffilion Soekhoe,32,,normal,RSSSF
@@ -1304,6 +1297,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0064,Bintang Lahir,Jerry Boldewĳn,22,,normal,RSSSF
 2022-0064,Bintang Lahir,Stephan Kenton,46,,normal,RSSSF
 2022-0065,Inter Moengotapoe,Naldo Kwasie,61,,normal,RSSSF
+2022-0066,Robinhood,Don Tuur,2,,normal,RSSSF
 2022-0067,Inter Wanica,Cheraino Adinda,10,,normal,RSSSF
 2022-0067,Inter Wanica,Myroy Koeba,59,,normal,RSSSF
 2022-0067,Inter Wanica,Djomero Sampake,90,,normal,RSSSF
@@ -1385,10 +1379,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0087,Inter Moengotapoe,Gilberto Cronie,60,,normal,RSSSF
 2022-0088,Voorwaarts,Magill Homoet,80,,normal,RSSSF
 2022-0089,Robinhood,Shaquille Cairo,32,,normal,RSSSF
-2022-0089,Robinhood,Gilberto Eind 2-1,,,contra,RSSSF
+2022-0089,Robinhood,Gilberto Eind,,,contra,RSSSF
 2022-0089,Broki,Shelton Akooi,41,,normal,RSSSF
-2022-0090,Notch,Irailton Nascimento 90+,,,normal,RSSSF
-2022-0090,Notch,Finidi Misiedjan 90+,,,normal,RSSSF
+2022-0090,Notch,Irailton Nascimento,90,,normal,RSSSF
+2022-0090,Notch,Finidi Misiedjan,90,,normal,RSSSF
 2022-0090,Leo Victor,Romano Holtuin,41,,normal,RSSSF
 2022-0090,Leo Victor,Elyah Pengel,59,,normal,RSSSF
 2022-0090,Leo Victor,Rütger Neiden,62,,normal,RSSSF
@@ -1396,14 +1390,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0091,S.N.L.,Mechino Libretto,11,,normal,RSSSF
 2022-0091,S.N.L.,Mechino Libretto,65,,normal,RSSSF
 2022-0091,Leo Victor,Diego Held,35,,normal,RSSSF
-2022-0092,Transvaal de Paramaribo,Carlos da Silva 1-2,,,penalti,RSSSF
-2022-0092,Inter Wanica,Donogy Kago 0-1,,,normal,RSSSF
-2022-0092,Inter Wanica,Myroy Koeba 0-2,,,normal,RSSSF
+2022-0092,Transvaal de Paramaribo,Carlos da Silva,,,penalti,RSSSF
+2022-0092,Inter Wanica,Donogy Kago,,,normal,RSSSF
+2022-0092,Inter Wanica,Myroy Koeba,,,normal,RSSSF
 2022-0094,Voorwaarts,Ulrich Overman,28,,normal,RSSSF
 2022-0096,Notch,Irailton Nascimento,,,normal,RSSSF
 2022-0098,Broki,Toshiro Adensiba,60,,normal,RSSSF
 2022-0098,Broki,Shelton Akooi,87,,normal,RSSSF
-2022-0098,Broki,Virgill Najoe 90+,,,normal,RSSSF
+2022-0098,Broki,Virgill Najoe,90,,normal,RSSSF
 2022-0100,Leo Victor,Romano Holtuin,30,,normal,RSSSF
 2022-0102,Robinhood,Roche Rosebel,,,normal,RSSSF
 2022-0102,Transvaal de Paramaribo,Bruno da Silva de Oliveira,,,normal,RSSSF
@@ -1424,7 +1418,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0105,S.N.L.,Mechino Libretto,,,normal,RSSSF
 2022-0106,Inter Moengotapoe,Jerrel Wĳks,20,,normal,RSSSF
 2022-0106,Inter Moengotapoe,Joel Baja,50,,penalti,RSSSF
-2022-0106,Inter Moengotapoe,Miguel Molle 90+12,,,normal,RSSSF
+2022-0106,Inter Moengotapoe,Miguel Molle,90,12,normal,RSSSF
 2022-0106,Robinhood,Juari Correa Miranda,12,,penalti,RSSSF
 2022-0106,Robinhood,Giovanni Drenthe,55,,normal,RSSSF
 2022-0106,Robinhood,Giovanni Drenthe,60,,normal,RSSSF
@@ -1440,7 +1434,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0111,Notch,Finidi Misiedjan,90,9,normal,RSSSF
 2022-0115,Bintang Lahir,Jerry Boldewĳn,75,,normal,RSSSF
 2022-0115,Bintang Lahir,Evani Esperance,90,,normal,RSSSF
-2022-0115,Notch,Robinio Pinas 0-1,,,normal,RSSSF
+2022-0115,Notch,Robinio Pinas,,,normal,RSSSF
 2022-0115,Notch,Finidi Misiedjan,60,,normal,RSSSF
 2022-0115,Notch,Finidi Misiedjan,80,,normal,RSSSF
 2022-0115,Notch,Finidi Misiedjan,83,,normal,RSSSF
@@ -1474,5 +1468,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0131,Leo Victor,Denzel Etnel,90,2,normal,RSSSF
 2022-0131,Inter Moengotapoe,Romeo Kastiel,25,,normal,RSSSF
 2022-0131,Inter Moengotapoe,Anduello Amoeferie,90,7,normal,RSSSF
+2022-0132,Robinhood,Giovanni Drenthe,2,,normal,RSSSF
 2024-0095,Robinhood,Jamilhio Rigters,30,,normal,RSSSF
 2024-0095,Robinhood,Ravello Zĳler,85,,normal,RSSSF

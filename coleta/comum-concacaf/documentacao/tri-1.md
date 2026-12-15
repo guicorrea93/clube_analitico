@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 113, de 1908 a 2025/26; 90 sem jogos.
-- **Jogos:** 2577 (2564 com placar); **gols:** 8303; **gols com autor:** 267 (3%); **cartões:** 0.
+- **Jogos:** 2577 (2564 com placar); **gols:** 8303; **gols com autor:** 265 (3%); **cartões:** 0.
 - **Clubes:** 60; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 406145e0.
@@ -62,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 131 | 95% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1041 | 100% | 0% | 100% | 0% | 0% | 0% | 8% | 0.0 |
+| 1990s | 10 | 131 | 94% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1041 | 98% | 0% | 100% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 10 | 899 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 506 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

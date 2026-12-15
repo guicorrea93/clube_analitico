@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 70, de 1932/33 a 2025/26 Clôture; 29 sem jogos.
-- **Jogos:** 4241 (4181 com placar); **gols:** 7494; **gols com autor:** 995 (13%); **cartões:** 0.
+- **Jogos:** 4241 (4181 com placar); **gols:** 7494; **gols com autor:** 992 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** sim; **último commit do pacote:** 6032dd76.
+- **No banco:** sim; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 2 | 18 | 100% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1990s | 8 | 36 | 72% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 17 | 1751 | 100% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 17 | 1751 | 98% | 0% | 100% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 18 | 1966 | 100% | 0% | 96% | 0% | 0% | 0% | 7% | 0.0 |
 | 2020s | 7 | 470 | 100% | 0% | 87% | 0% | 0% | 0% | 1% | 0.0 |
 

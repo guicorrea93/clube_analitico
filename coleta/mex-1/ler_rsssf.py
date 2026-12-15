@@ -31,7 +31,7 @@ _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
 _ANOS_DAS_DATAS = {t: (int(t[:4]), int(t[:4])) for t in ("1959/60", "1962/63", "1964/65", "1965/66")}
 
 FASES = [
-    (r"^(Relegation [Pp]lay-?offs?( series)?|Relegation Playoff|Playoff Descenso|Relegation (Final|Semi-?finals?|Second Legs?|Playoff))" + _FIM,
+    (r"^(Relegation [Pp]lay-?offs?( series)?|Relegation Playoff|Playoff Descenso|Relegation (Final|Semi-?finals?|Second Legs?|Playoff|(Second |Third )?[Rr]eplay))" + _FIM,
      "Desempate do rebaixamento"),   # fora da tabela: o nome começa por "Desempate" (plano 2.2; MEX1-004)
     (r"^Championship [Pp]layoffs?\s+Semi-?finals?" + _FIM, "Semifinal"),
     (r"^Playoff match for the second place" + _FIM, "Desempate do 2º lugar"),
@@ -118,7 +118,8 @@ def linhas(pagina: str) -> tuple[str, ...]:
         s = l.strip()
         if re.match(r"^Relegation [Pp]lay-?offs?\b", s):
             rebaix = True
-        elif rebaix and re.fullmatch(r"(Semi-?finals?|Finals?|Second Legs?|Playoff)(\s*\[.*\])?:?", s):
+        elif rebaix and re.fullmatch(r"(Semi-?finals?|Finals?|Second Legs?|Playoff|(Second |Third )?[Rr]eplay)(\s*\[.*\])?:?", s):
+            # ("Replay" e "Second replay" do rebaixamento de 1968/69, mex69: MEX1-004)
             # (o "Playoff" de desempate dentro do rebaixamento, mex73, também: MEX1-004)
             ls[k] = "Relegation " + s
         elif re.match(r"^(Championship|Liguilla|Playoffs?\b|Copa |Changes|Campe)", s):

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1965/66 a 2026 Clausura; 35 sem jogos.
-- **Jogos:** 5389 (5383 com placar); **gols:** 13981; **gols com autor:** 2584 (18%); **cartões:** 0.
+- **Jogos:** 5389 (5383 com placar); **gols:** 13981; **gols com autor:** 2585 (18%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 89 edições; **tabelas publicadas guardadas para conferência:** 992 linhas.
-- **No banco:** sim; **último commit do pacote:** 5061a012.
+- **No banco:** sim; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** Liga Nacional de Honduras de 1965/66 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF: um campeão por temporada até 1996/97 (1972/73 abandonada, sem campeão), Apertura e Clausura de 1997/98 em diante (1999, torneio único; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Amateur de 1947-1964 fica fora (não é reconhecida pela liga).
 
 ## 2. Edições, fontes e regras
@@ -366,6 +366,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1974: Real España +7
+- 1974: Motagua +2
+- 1974: Olimpia de Tegucigalpa +10
+- 1974: Marathón +2
+- 1974: Platense de Puerto Cortés +3
+- 1974: Broncos +3
+- 1974: Federal +2
+- 1974: Vida +11
+- 1974: Universidad +5
+- 1974: Atlético Indio +2
 - 2002 Clausura: Platense de Puerto Cortés -3
 - 2008 Apertura: Real España +2
 - 2008 Apertura: Deportes Savio -1

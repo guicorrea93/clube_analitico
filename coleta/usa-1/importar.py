@@ -25,7 +25,7 @@ import outras_fontes  # noqa: E402
 from clubes_usa import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import ARTILHEIROS_OUTRAS_FONTES, CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
 import nomes_ogol  # noqa: E402
@@ -37,8 +37,8 @@ NIVEL_FASE = {"": 0, "Repescagem": 1, "Playoffs": 1, "Primeira fase dos playoffs
               "Semifinal de conferência": 4, "Final de conferência": 5, "Final": 6}
 WIKI: dict[str, str] = {}
 VICES: dict[str, str] = {}
-TOPS: dict[str, list] = {}
-TOPS_FONTE: dict[str, str] = {}
+TOPS: dict[str, list] = dict(ARTILHEIROS_OUTRAS_FONTES)
+TOPS_FONTE: dict[str, str] = {t: f"Wikipédia en ({t} Major League Soccer season, Top goalscorer; USA1-010)" for t in TOPS}
 
 
 def nome_fase(f: str, fases: set[str]) -> str:

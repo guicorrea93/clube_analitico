@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 7063 (7059 com placar); **gols:** 19004; **gols com autor:** 2995 (16%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1333 linhas.
-- **No banco:** sim; **último commit do pacote:** c2a177d9.
+- **No banco:** sim; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** 1ª divisão da Costa Rica de 1921 ao Clausura 2026, uma edição por título, como a contagem oficial da UNAFUT (lista da RSSSF): um campeão por ano até 2006/07 (1961 com duas entidades rivais; 1954 e 1956 sem campeonato), Apertura e Clausura de 2007/08 em diante. Até 1995/96 quase só tabelas.
 
 ## 2. Edições, fontes e regras
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 974 | 99% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 12 | 2185 | 94% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
+| 2000s | 12 | 2185 | 93% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
 | 2010s | 20 | 2250 | 100% | 98% | 94% | 88% | 32% | 0% | 25% | 0.0 |
 | 2020s | 13 | 1654 | 100% | 100% | 95% | 100% | 100% | 0% | 0% | 0.0 |
 

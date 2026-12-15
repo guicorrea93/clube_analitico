@@ -99,6 +99,57 @@ def ogol(e: Edicao, jogos: list[dict]) -> dict:
     return {"ligado": ligado, "codigo": codigo, "n": sum(1 for g in fonte if g["edicao"] == ed), "edicao": ed}
 
 
+# ------------------------------------------------------------------------------------------------ Wikipédia (clubes)
+
+_MESES = {m: k for k, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                                       "October", "November", "December"], 1)}
+_MESES.update({m[:3]: k for m, k in list(_MESES.items())})
+_MESES["Sept"] = 9
+
+
+def datas_clubes_wiki(ano: int) -> dict[tuple[str, str, int, int], list[tuple[date, str]]]:
+    """Jogos das páginas de temporada dos clubes na Wikipédia en (data/coleta/can-1/wiki/clube_<ano>_*.wikitext; data local,
+    CAN1-007): (mandante, visitante, gols do mandante, gols do visitante) -> [(data, página)]."""
+    import re
+    out: dict[tuple[str, str, int, int], list[tuple[date, str]]] = defaultdict(list)
+    for f in sorted((PASTA_DADOS / "wiki").glob(f"clube_{ano}_*.wikitext")):
+        for b in f.read_text(encoding="utf-8").split("{{football box")[1:]:
+            dl, sc = re.search(r"\|\s*date\s*=\s*(.*)", b), re.search(r"\|\s*score\s*=\s*(\d+)\s*[–-]\s*(\d+)", b)
+            t1, t2 = re.search(r"\|\s*team1\s*=\s*(.*)", b), re.search(r"\|\s*team2\s*=\s*(.*)", b)
+            if not (dl and t1 and t2):
+                continue
+            m1 = re.search(r"\b([A-Z][a-z]+)\.? (\d{1,2})\b", dl.group(1))   # "May 1" ou "4 April" / "2 Aug."
+            m2 = re.search(r"\b(\d{1,2}) ([A-Z][a-z]+)", dl.group(1))
+            md = ((_MESES[m1.group(1)], int(m1.group(2))) if m1 and m1.group(1) in _MESES else
+                  (_MESES[m2.group(2)], int(m2.group(1))) if m2 and m2.group(2) in _MESES else None)
+            nm = [re.sub(r"\[\[([^|\]]*\|)?([^\]]*)\]\]", r"\2", t.group(1)).strip() for t in (t1, t2)]
+            cm, cv = clube(nm[0], ano), clube(nm[1], ano)
+            if md and cm and cv:
+                # jogo sem placar na página (ainda não preenchido): entra sem os gols, só para conferir a data
+                out[(cm, cv, int(sc.group(1)), int(sc.group(2))) if sc else (cm, cv, None, None)].append((date(ano, *md), f.stem))
+    return out
+
+
+def data_clubes_wiki(ano: int, m: str, v: str, gm, gv, data: str | None) -> tuple[str | None, str]:
+    """Data do jogo pelas páginas dos clubes, quando ela difere da do ogol e as páginas concordam (até 3 dias de distância,
+    mesmo placar ou a página sem placar): (data nova ou None, nota)."""
+    if not data or gm is None:
+        return None, ""
+    d0 = date.fromisoformat(data)
+    w = _WIKI.setdefault(ano, datas_clubes_wiki(ano))
+    cands = [x for x in w.get((m, v, gm, gv), []) + w.get((m, v, None, None), []) if abs((x[0] - d0).days) <= 3]
+    ds = {x[0] for x in cands}
+    if not ds or ds == {d0}:
+        return None, ""
+    if len(ds) > 1:
+        return None, (f"data do ogol; as páginas dos clubes na Wikipédia en divergem ("
+                      f"{', '.join(f'{p}: {d.isoformat()}' for d, p in sorted(cands))}; CAN1-007)")
+    return ds.pop().isoformat(), f"data local das páginas dos clubes na Wikipédia en (o ogol dá {data}; CAN1-007)"
+
+
+_WIKI: dict[int, dict] = {}
+
+
 # ------------------------------------------------------------------------------------------------ ESPN
 
 _ESPN: dict[int, list[dict]] = {}

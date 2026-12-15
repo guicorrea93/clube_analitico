@@ -561,8 +561,8 @@ Gerado por `python coleta/slv-1/importar.py`. Pacote em `data/coleta/slv-1/pacot
 
 - ESPN: 138 jogos casados
 - abandonado/suspenso, sem valer — Alianza de El Salvador FAS (2023-05-20): abandoned at 0-0 in 20' due to a stampede in
-- não jogado — Águila Jocoro (2023-05-20)
-- não jogado — Once Deportivo de El Salvador Isidro Metapán (2023-05-20)
+- não jogado — Águila Jocoro (2023-05-21)
+- não jogado — Once Deportivo de El Salvador Isidro Metapán (2023-05-21)
 
 ### 2023 Apertura
 

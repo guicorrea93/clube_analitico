@@ -104,7 +104,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1982/83 | 20 | 397 (397) | 1038 | 1023 | 4 / 0 | Puebla | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1983/84 | 20 | 394 (394) | 1102 | 1049 | 4 / 0 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1984/85 | 20 | 397 (397) | 1030 | 1026 | 4 / 0 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1985 Prode 85 | 20 | 93 (93) | 266 | 263 | 0 / 0 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1985 Prode 85 | 20 | 93 (93) | 266 | 266 | 0 / 0 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1986 México 86 | 20 | 194 (194) | 515 | 512 | 2 / 0 | Monterrey | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1986/87 | 21 | 434 (434) | 1026 | 991 | 2 / 2 | Guadalajara | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1987/88 | 20 | 394 (394) | 1176 | 1156 | 4 / 0 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |

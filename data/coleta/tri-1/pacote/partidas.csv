@@ -33,7 +33,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0032,1998,Fase única,,6,1998-04-09,,Arima Fire,St. Ann's Rangers,0,3,,,,,,,RSSSF,rsssf:trin98:71,,
 1998-0033,1998,Fase única,,6,1998-04-09,,Point Fortin Civic,Carib FC,1,0,,,,,,,RSSSF,rsssf:trin98:72,,
 1998-0034,1998,Fase única,,6,1998-04-09,,Defence Force,Uprising Youths,0,2,,,,,,,RSSSF,rsssf:trin98:73,,
-1998-0035,1998,Fase única,,6,1998-04-10,,Joe Public,United Petrotrin,1,0,,,,,,,RSSSF,rsssf:trin98:74,,?
+1998-0035,1998,Fase única,,6,,,Joe Public,United Petrotrin,1,0,,,,,,,RSSSF,rsssf:trin98:74,,Apr 10?
 1998-0036,1998,Fase única,,6,1998-04-09,,San Juan Jabloteh,Queen's Park de Port of Spain,1,2,,,,,,,RSSSF,rsssf:trin98:75,,
 1998-0037,1998,Fase única,,7,1998-04-19,,Caledonia AIA,Queen's Park de Port of Spain,3,2,,,,,,,RSSSF,rsssf:trin98:78,,asdet
 1998-0038,1998,Fase única,,7,1998-04-19,,Central Falcons,St. Ann's Rangers,1,1,7,6,,,,,RSSSF,rsssf:trin98:79,,"asdet, Falcons 7-6 on pen"
@@ -168,8 +168,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0036,2002,Fase única,,9,2002-06-16,,Starworld Strikers,Joe Public,1,1,,,,,,,RSSSF,rsssf:trin02:94,,
 2002-0037,2002,Fase única,,10,2002-06-23,,Joe Public,W Connection,0,3,,,,,,,RSSSF,rsssf:trin02:98,,
 2002-0038,2002,Fase única,,10,2002-06-23,,Arima Fire,Starworld Strikers,1,3,,,,,,,RSSSF,rsssf:trin02:99,,
-2002-0039,2002,Fase única,,10,2002-06-27,,Caledonia AIA,North East Stars,6,0,,,,,,,RSSSF,rsssf:trin02:101,Jun 28?,
-2002-0040,2002,Fase única,,10,2002-06-27,,Defence Force,San Juan Jabloteh,2,2,,,,,,,RSSSF,rsssf:trin02:103,,
+2002-0039,2002,Fase única,,10,2002-06-27,,Caledonia AIA,North East Stars,6,0,,,,,,,RSSSF,rsssf:trin02:101,,
+2002-0040,2002,Fase única,,10,,,Defence Force,San Juan Jabloteh,2,2,,,,,,,RSSSF,rsssf:trin02:103,,
 2002-0041,2002,Fase única,,11,2002-06-30,,Starworld Strikers,Defence Force,1,3,,,,,,,RSSSF,rsssf:trin02:107,,
 2002-0042,2002,Fase única,,11,2002-06-30,,W Connection,Arima Fire,2,0,,,,,,,RSSSF,rsssf:trin02:108,,
 2002-0043,2002,Fase única,,11,2002-06-30,,San Juan Jabloteh,North East Stars,5,0,,,,,,,RSSSF,rsssf:trin02:109,,
@@ -216,8 +216,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0084,2002,Fase única,,21,2002-09-15,,Defence Force,North East Stars,3,0,,,,,,,RSSSF,rsssf:trin02:179,,
 2002-0085,2002,Fase única,,22,2002-09-25,,San Juan Jabloteh,Joe Public,0,0,,,,,,,RSSSF,rsssf:trin02:183,,
 2002-0086,2002,Fase única,,22,2002-09-25,,W Connection,Defence Force,2,1,,,,,,,RSSSF,rsssf:trin02:184,,
-2002-0087,2002,Fase única,,22,2002-09-25,,North East Stars,Starworld Strikers,3,1,,,,,,,RSSSF,rsssf:trin02:185,"date?, inferred",
-2002-0088,2002,Fase única,,22,2002-09-25,,Caledonia AIA,Arima Fire,0,0,,,,,,,RSSSF,rsssf:trin02:187,,
+2002-0087,2002,Fase única,,22,2002-09-25,,North East Stars,Starworld Strikers,3,1,,,,,,,RSSSF,rsssf:trin02:185,,
+2002-0088,2002,Fase única,,22,,,Caledonia AIA,Arima Fire,0,0,,,,,,,RSSSF,rsssf:trin02:187,,
 2002-0089,2002,Fase única,,23,2002-09-29,,San Juan Jabloteh,Arima Fire,2,0,,,,,,,RSSSF,rsssf:trin02:190,,
 2002-0090,2002,Fase única,,23,2002-09-29,,W Connection,North East Stars,2,0,,,,,,,RSSSF,rsssf:trin02:191,,
 2002-0091,2002,Fase única,,23,2002-09-29,,Caledonia AIA,Defence Force,1,4,,,,,,,RSSSF,rsssf:trin02:192,,
@@ -276,7 +276,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0032,2003,Fase única,,7,2003-06-22,,Caledonia AIA,Defence Force,1,3,,,,,,,RSSSF,rsssf:trin03:75,,
 2003-0033,2003,Fase única,,7,2003-06-22,,Starworld Strikers,South West Institute of Football,2,2,,,,,,,RSSSF,rsssf:trin03:76,,
 2003-0034,2003,Fase única,,7,2003-06-22,,Joe Public,Arima Fire,1,0,,,,,,,RSSSF,rsssf:trin03:77,,
-2003-0035,2003,Fase única,,7,2003-06-22,,San Juan Jabloteh,Tobago United,3,0,,,,,,,RSSSF,rsssf:trin03:79,,probably awarded
+2003-0035,2003,Fase única,,7,,,San Juan Jabloteh,Tobago United,3,0,,,,,,,RSSSF,rsssf:trin03:79,,probably awarded
 2003-0036,2003,Fase única,,8,2003-06-29,,San Juan Jabloteh,South West Institute of Football,6,1,,,,,,,RSSSF,rsssf:trin03:82,,
 2003-0037,2003,Fase única,,8,2003-06-29,,W Connection,Starworld Strikers,2,1,,,,,,,RSSSF,rsssf:trin03:83,,
 2003-0038,2003,Fase única,,8,2003-06-29,,Arima Fire,North East Stars,1,3,,,,,,,RSSSF,rsssf:trin03:84,,
@@ -303,15 +303,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0059,2003,Fase única,,12,2003-07-27,,Tobago United,Caledonia AIA,1,4,,,awd,,,,RSSSF,rsssf:trin03:120,,"placar em campo 0-3; awarded?; 1-4,0-1?"
 2003-0060,2003,Fase única,,12,2003-08-10,,San Juan Jabloteh,W Connection,1,1,,,,,,,RSSSF,rsssf:trin03:122,,
 2003-0061,2003,Fase única,,13,2003-08-17,,San Juan Jabloteh,Defence Force,3,1,,,,,,,RSSSF,rsssf:trin03:126,,
-2003-0062,2003,Fase única,,13,2003-08-27,,Arima Fire,W Connection,0,3,,,,,,,RSSSF,rsssf:trin03:128,date?,
-2003-0063,2003,Fase única,,13,2003-08-27,,Caledonia AIA,South West Institute of Football,1,3,,,,,,,RSSSF,rsssf:trin03:130,,inferred
+2003-0062,2003,Fase única,,13,2003-08-27,,Arima Fire,W Connection,0,3,,,,,,,RSSSF,rsssf:trin03:128,,
+2003-0063,2003,Fase única,,13,,,Caledonia AIA,South West Institute of Football,1,3,,,,,,,RSSSF,rsssf:trin03:130,,inferred
 2003-0064,2003,Fase única,,13,2003-09-07,,Tobago United,North East Stars,1,4,,,,,,,RSSSF,rsssf:trin03:132,,inferred
 2003-0065,2003,Fase única,,13,2003-10-12,,Joe Public,Starworld Strikers,1,1,,,,,,,RSSSF,rsssf:trin03:134,,
 2003-0066,2003,Fase única,,14,2003-08-24,,Starworld Strikers,San Juan Jabloteh,0,3,,,,,,,RSSSF,rsssf:trin03:138,,
 2003-0067,2003,Fase única,,14,2003-08-24,,Arima Fire,Tobago United,2,1,,,,,,,RSSSF,rsssf:trin03:139,,reported 1-1?
 2003-0068,2003,Fase única,,14,2003-08-24,,South West Institute of Football,North East Stars,1,0,,,,,,,RSSSF,rsssf:trin03:140,,
-2003-0069,2003,Fase única,,14,2003-08-24,,Caledonia AIA,W Connection,0,3,,,,,,,RSSSF,rsssf:trin03:142,,"inferred, probably awarded"
-2003-0070,2003,Fase única,,14,2003-08-24,,Defence Force,Joe Public,0,3,,,,,,,RSSSF,rsssf:trin03:143,,"inferred, probably awarded"
+2003-0069,2003,Fase única,,14,,,Caledonia AIA,W Connection,0,3,,,,,,,RSSSF,rsssf:trin03:142,,"inferred, probably awarded"
+2003-0070,2003,Fase única,,14,,,Defence Force,Joe Public,0,3,,,,,,,RSSSF,rsssf:trin03:143,,"inferred, probably awarded"
 2003-0071,2003,Fase única,,15,2003-08-31,,Arima Fire,San Juan Jabloteh,1,3,,,,,,,RSSSF,rsssf:trin03:147,,
 2003-0072,2003,Fase única,,15,2003-08-31,,North East Stars,Caledonia AIA,4,1,,,,,,,RSSSF,rsssf:trin03:148,,
 2003-0073,2003,Fase única,,15,2003-08-31,,South West Institute of Football,W Connection,2,6,,,,,,,RSSSF,rsssf:trin03:149,,
@@ -378,8 +378,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0134,2003,Fase única,,28,2003-11-30,,Arima Fire,Joe Public,2,1,,,,,,,RSSSF,rsssf:trin03:255,,
 2003-0135,2003,Fase única,,28,2003-11-30,,San Juan Jabloteh,North East Stars,1,1,,,,,,,RSSSF,rsssf:trin03:256,,
 2003-0136,2003,Fase única,,28,2003-11-30,,Defence Force,Caledonia AIA,1,0,,,,,,,RSSSF,rsssf:trin03:257,,
-2003-0137,2003,Fase única,,28,2003-11-30,,South West Institute of Football,Tobago United,,,,,abd,,,,RSSSF,rsssf:trin03:258,Dec 1]                                          in 50' due to bad,abandonado ou suspenso; não vale na tabela; abandoned at 2-2
-2003-0138,2003,Fase única,,28,2003-11-30,,W Connection,Starworld Strikers,4,0,,,,,,,RSSSF,rsssf:trin03:260,,weather]
+2003-0137,2003,Fase única,,28,2003-11-30,,South West Institute of Football,Tobago United,,,,,abd,,,,RSSSF,rsssf:trin03:258,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2
+2003-0138,2003,Fase única,,28,2003-12-01,,W Connection,Starworld Strikers,4,0,,,,,,,RSSSF,rsssf:trin03:260,,weather]
 2003-0139,2003,Fase única,,29,2003-12-07,,San Juan Jabloteh,Tobago United,9,0,,,,,,,RSSSF,rsssf:trin03:264,,
 2003-0140,2003,Fase única,,29,2003-12-07,,Starworld Strikers,Joe Public,1,1,,,,,,,RSSSF,rsssf:trin03:265,,
 2003-0141,2003,Fase única,,29,2003-12-07,,South West Institute of Football,North East Stars,0,4,,,,,,,RSSSF,rsssf:trin03:266,,
@@ -484,20 +484,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0064,2004,Primeira fase,,17,2004-09-19,,Defence Force,South West Drillers,2,0,,,,,,,RSSSF,rsssf:trin04:144,,
 2004-0065,2004,Primeira fase,,18,2004-08-22,,Starworld Strikers,Defence Force,0,2,,,,,,,RSSSF,rsssf:trin04:148,,
 2004-0066,2004,Primeira fase,,18,2004-08-22,,San Juan Jabloteh,Arima Fire,2,0,,,,,,,RSSSF,rsssf:trin04:149,,
-2004-0067,2004,Primeira fase,,18,2004-08-22,,South West Drillers,North East Stars,0,8,,,,,,,RSSSF,rsssf:trin04:150,date?; inferred,
-2004-0068,2004,Primeira fase,,18,2004-08-22,,W Connection,Tobago United,18,1,,,,,,,RSSSF,rsssf:trin04:152,,
+2004-0067,2004,Primeira fase,,18,2004-08-22,,South West Drillers,North East Stars,0,8,,,,,,,RSSSF,rsssf:trin04:150,,
+2004-0068,2004,Primeira fase,,18,,,W Connection,Tobago United,18,1,,,,,,,RSSSF,rsssf:trin04:152,,
 2004-0069,2004,Primeira fase,,15,2004-09-12,,San Juan Jabloteh,South West Drillers,4,2,,,,,,,RSSSF,rsssf:trin04:156,,
-2004-0070,2004,Primeira fase,,15,2004-09-12,,Arima Fire,North East Stars,2,5,,,,,,,RSSSF,rsssf:trin04:157,dates?; inferred,
-2004-0071,2004,Primeira fase,,15,2004-09-12,,W Connection,Starworld Strikers,0,0,,,,,,,RSSSF,rsssf:trin04:159,,
-2004-0072,2004,Primeira fase,,15,2004-09-12,,Defence Force,Tobago United,6,4,,,,,,,RSSSF,rsssf:trin04:160,,
+2004-0070,2004,Primeira fase,,15,2004-09-12,,Arima Fire,North East Stars,2,5,,,,,,,RSSSF,rsssf:trin04:157,,
+2004-0071,2004,Primeira fase,,15,,,W Connection,Starworld Strikers,0,0,,,,,,,RSSSF,rsssf:trin04:159,,
+2004-0072,2004,Primeira fase,,15,,,Defence Force,Tobago United,6,4,,,,,,,RSSSF,rsssf:trin04:160,,
 2004-0073,2004,Primeira fase,,19,,,Arima Fire,Tobago United,6,0,,,,,,,RSSSF,rsssf:trin04:164,,
 2004-0074,2004,Primeira fase,,19,2004-09-26,,Starworld Strikers,South West Drillers,2,2,,,,,,,RSSSF,rsssf:trin04:166,,
 2004-0075,2004,Primeira fase,,19,2004-09-26,,North East Stars,W Connection,1,1,,,,,,,RSSSF,rsssf:trin04:167,,
 2004-0076,2004,Primeira fase,,19,2004-09-29,,Defence Force,San Juan Jabloteh,2,0,,,,,,,RSSSF,rsssf:trin04:169,,
 2004-0077,2004,Primeira fase,,20,2004-10-03,,San Juan Jabloteh,Starworld Strikers,4,2,,,,,,,RSSSF,rsssf:trin04:173,,
-2004-0078,2004,Primeira fase,,20,2004-10-03,,W Connection,Defence Force,3,1,,,,,,,RSSSF,rsssf:trin04:174,dates?; inferred,
-2004-0079,2004,Primeira fase,,20,2004-10-03,,Arima Fire,South West Drillers,5,0,,,,,,,RSSSF,rsssf:trin04:176,,
-2004-0080,2004,Primeira fase,,20,2004-10-03,,North East Stars,Tobago United,4,1,,,,,,,RSSSF,rsssf:trin04:177,,
+2004-0078,2004,Primeira fase,,20,2004-10-03,,W Connection,Defence Force,3,1,,,,,,,RSSSF,rsssf:trin04:174,,
+2004-0079,2004,Primeira fase,,20,,,Arima Fire,South West Drillers,5,0,,,,,,,RSSSF,rsssf:trin04:176,,
+2004-0080,2004,Primeira fase,,20,,,North East Stars,Tobago United,4,1,,,,,,,RSSSF,rsssf:trin04:177,,
 2004-0081,2004,Primeira fase,,21,2004-10-17,,Defence Force,North East Stars,0,3,,,,,,,RSSSF,rsssf:trin04:181,,
 2004-0082,2004,Primeira fase,,21,2004-10-17,,W Connection,San Juan Jabloteh,1,1,,,,,,,RSSSF,rsssf:trin04:182,,
 2004-0083,2004,Primeira fase,,21,2004-10-18,,South West Drillers,Tobago United,3,1,,,,,,,RSSSF,rsssf:trin04:184,,
@@ -520,9 +520,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0001,2005,Primeira fase,Aggregate Table,1,2005-04-09,,San Juan Jabloteh,Caledonia AIA,0,0,,,,,,,RSSSF,rsssf:trin05:50,,
 2005-0002,2005,Primeira fase,Aggregate Table,1,2005-04-09,,W Connection,North East Stars,4,0,,,,,,,RSSSF,rsssf:trin05:51,,
 2005-0003,2005,Primeira fase,Aggregate Table,1,2005-06-11,,Defence Force,Tobago United,4,0,,,,,,,RSSSF,rsssf:trin05:53,,
-2005-0004,2005,Primeira fase,Aggregate Table,2,2005-04-09,,Defence Force,United Petrotrin,3,0,,,awd,,,,RSSSF,rsssf:trin05:58,dates unknown,decidido fora de campo; awarded 3-0
-2005-0005,2005,Primeira fase,Aggregate Table,2,2005-04-09,,North East Stars,Tobago United,4,3,,,,,,,RSSSF,rsssf:trin05:60,,
-2005-0006,2005,Primeira fase,Aggregate Table,2,2005-04-09,,W Connection,San Juan Jabloteh,2,1,,,,,,,RSSSF,rsssf:trin05:61,,
+2005-0004,2005,Primeira fase,Aggregate Table,2,2005-04-09,,Defence Force,United Petrotrin,3,0,,,awd,,,,RSSSF,rsssf:trin05:58,,decidido fora de campo; awarded 3-0
+2005-0005,2005,Primeira fase,Aggregate Table,2,,,North East Stars,Tobago United,4,3,,,,,,,RSSSF,rsssf:trin05:60,,
+2005-0006,2005,Primeira fase,Aggregate Table,2,,,W Connection,San Juan Jabloteh,2,1,,,,,,,RSSSF,rsssf:trin05:61,,
 2005-0007,2005,Primeira fase,Aggregate Table,3,2005-04-19,,United Petrotrin,Tobago United,3,2,,,,,,,RSSSF,rsssf:trin05:65,,
 2005-0008,2005,Primeira fase,Aggregate Table,3,2005-04-19,,Caledonia AIA,W Connection,0,3,,,,,,,RSSSF,rsssf:trin05:66,,
 2005-0009,2005,Primeira fase,Aggregate Table,3,2005-04-19,,Defence Force,North East Stars,0,0,,,,,,,RSSSF,rsssf:trin05:67,,
@@ -556,9 +556,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0037,2005,Primeira fase,Aggregate Table,13,2005-08-06,,San Juan Jabloteh,North East Stars,1,2,,,,,,,RSSSF,rsssf:trin05:132,,
 2005-0038,2005,Primeira fase,Aggregate Table,13,2005-08-06,,Caledonia AIA,United Petrotrin,3,0,,,,,,,RSSSF,rsssf:trin05:133,,
 2005-0039,2005,Primeira fase,Aggregate Table,13,2005-08-11,,Tobago United,W Connection,0,5,,,,,,,RSSSF,rsssf:trin05:135,,
-2005-0040,2005,Primeira fase,Aggregate Table,14,2005-08-20,,San Juan Jabloteh,Tobago United,4,0,,,,,,,RSSSF,rsssf:trin05:140,date ?,
-2005-0041,2005,Primeira fase,Aggregate Table,14,2005-08-20,,North East Stars,United Petrotrin,0,0,,,,,,,RSSSF,rsssf:trin05:142,,
-2005-0042,2005,Primeira fase,Aggregate Table,14,2005-08-20,,Caledonia AIA,Defence Force,0,2,,,,,,,RSSSF,rsssf:trin05:143,,
+2005-0040,2005,Primeira fase,Aggregate Table,14,2005-08-20,,San Juan Jabloteh,Tobago United,4,0,,,,,,,RSSSF,rsssf:trin05:140,,
+2005-0041,2005,Primeira fase,Aggregate Table,14,,,North East Stars,United Petrotrin,0,0,,,,,,,RSSSF,rsssf:trin05:142,,
+2005-0042,2005,Primeira fase,Aggregate Table,14,,,Caledonia AIA,Defence Force,0,2,,,,,,,RSSSF,rsssf:trin05:143,,
 2005-0043,2005,Primeira fase,Aggregate Table,15,2005-08-27,,San Juan Jabloteh,Caledonia AIA,2,0,,,,,,,RSSSF,rsssf:trin05:147,,
 2005-0044,2005,Primeira fase,Aggregate Table,15,2005-08-27,,Tobago United,Defence Force,0,5,,,,,,,RSSSF,rsssf:trin05:148,,
 2005-0045,2005,Primeira fase,Aggregate Table,15,2005-08-27,,North East Stars,W Connection,1,2,,,,,,,RSSSF,rsssf:trin05:149,,
@@ -688,8 +688,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0091,2006,Primeira fase,Final Table,19,2006-08-12,,Caledonia AIA,Defence Force,1,2,,,,,,,RSSSF,rsssf:trin06:182,,
 2006-0092,2006,Primeira fase,Final Table,19,2006-08-12,,Starworld Strikers,San Juan Jabloteh,0,1,,,,,,,RSSSF,rsssf:trin06:183,,
 2006-0093,2006,Primeira fase,Final Table,19,2006-08-12,,W Connection,United Petrotrin,7,0,,,,,,,RSSSF,rsssf:trin06:184,,
-2006-0094,2006,Primeira fase,Final Table,19,2006-08-12,,Tobago United,St. Ann's Rangers,0,3,,,awd,,,,RSSSF,rsssf:trin06:185,Aug 13]                                   pay a fee to the league in time,"decidido fora de campo; awarded 0-3, Tobago U. failed to"
-2006-0095,2006,Primeira fase,Final Table,19,2006-08-12,,North East Stars,Joe Public,0,1,,,,,,,RSSSF,rsssf:trin06:187,,and were suspended]
+2006-0094,2006,Primeira fase,Final Table,19,2006-08-12,,Tobago United,St. Ann's Rangers,0,3,,,awd,,,,RSSSF,rsssf:trin06:185,,"decidido fora de campo; awarded 0-3, Tobago U. failed to"
+2006-0095,2006,Primeira fase,Final Table,19,2006-08-13,,North East Stars,Joe Public,0,1,,,,,,,RSSSF,rsssf:trin06:187,,and were suspended]
 2006-0096,2006,Primeira fase,Final Table,20,2006-08-22,,San Juan Jabloteh,Tobago United,4,1,,,,,,,RSSSF,rsssf:trin06:190,,
 2006-0097,2006,Primeira fase,Final Table,20,2006-08-22,,Defence Force,North East Stars,3,2,,,,,,,RSSSF,rsssf:trin06:191,,
 2006-0098,2006,Primeira fase,Final Table,20,2006-08-22,,Joe Public,Caledonia AIA,1,0,,,,,,,RSSSF,rsssf:trin06:192,,
@@ -759,8 +759,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0012,2007,Primeira fase,Final Table,3,2007-04-21,,W Connection,Joe Public,0,2,,,,,,,RSSSF,rsssf:trin07:64,,
 2007-0013,2007,Primeira fase,Final Table,3,2007-04-21,,Police FC,Defence Force,1,2,,,,,,,RSSSF,rsssf:trin07:66,,
 2007-0014,2007,Primeira fase,Final Table,3,2007-04-21,,San Juan Jabloteh,North East Stars,2,0,,,,,,,RSSSF,rsssf:trin07:68,,
-2007-0015,2007,Primeira fase,Final Table,3,2007-04-21,,Tobago United,United Petrotrin,,,,,n/p,,,,RSSSF,rsssf:trin07:70,Jun 23]                                       by referee; originally 0-0,annulled due to technical error
-2007-0016,2007,Primeira fase,Final Table,3,2007-04-21,,Tobago United,United Petrotrin,2,0,,,,,,,RSSSF,rsssf:trin07:72,,replay
+2007-0015,2007,Primeira fase,Final Table,3,2007-04-21,,Tobago United,United Petrotrin,,,,,n/p,,,,RSSSF,rsssf:trin07:70,,annulled due to technical error
+2007-0016,2007,Primeira fase,Final Table,3,2007-06-23,,Tobago United,United Petrotrin,2,0,,,,,,,RSSSF,rsssf:trin07:72,,replay
 2007-0017,2007,Primeira fase,Final Table,4,2007-04-24,,St. Ann's Rangers,San Juan Jabloteh,2,3,,,,,,,RSSSF,rsssf:trin07:76,,
 2007-0018,2007,Primeira fase,Final Table,4,2007-04-24,,United Petrotrin,Caledonia AIA,2,0,,,,,,,RSSSF,rsssf:trin07:79,,
 2007-0019,2007,Primeira fase,Final Table,4,2007-04-24,,Joe Public,Police FC,3,1,,,,,,,RSSSF,rsssf:trin07:81,,
@@ -939,8 +939,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0041,2008,Primeira fase,Final Table,6,2008-07-01,,San Juan Jabloteh,United Petrotrin,3,0,,,,,,,RSSSF,rsssf:trin08:98,,
 2008-0042,2008,Primeira fase,Final Table,6,2008-07-01,,St. Ann's Rangers,Ma Pau,1,1,,,,,,,RSSSF,rsssf:trin08:99,,
 2008-0043,2008,Primeira fase,Final Table,6,2008-07-01,,Defence Force,W Connection,0,2,,,,,,,RSSSF,rsssf:trin08:100,,
-2008-0044,2008,Primeira fase,Final Table,6,2008-07-01,,North East Stars,Joe Public,2,0,,,,,,,RSSSF,rsssf:trin08:101,Jul 2 (moved from May 13 and then May 27),
-2008-0045,2008,Primeira fase,Final Table,6,2008-07-01,,Tobago United,Caledonia AIA,0,3,,,,,,,RSSSF,rsssf:trin08:103,,
+2008-0044,2008,Primeira fase,Final Table,6,2008-07-01,,North East Stars,Joe Public,2,0,,,,,,,RSSSF,rsssf:trin08:101,,
+2008-0045,2008,Primeira fase,Final Table,6,2008-07-02,,Tobago United,Caledonia AIA,0,3,,,,,,,RSSSF,rsssf:trin08:103,,
 2008-0046,2008,Primeira fase,Final Table,12,2008-07-12,,Ma Pau,W Connection,0,5,,,,,,,RSSSF,rsssf:trin08:108,,
 2008-0047,2008,Primeira fase,Final Table,12,2008-07-12,,United Petrotrin,Caledonia AIA,1,1,,,,,,,RSSSF,rsssf:trin08:109,,
 2008-0048,2008,Primeira fase,Final Table,12,2008-07-12,,Joe Public,Tobago United,3,0,,,,,,,RSSSF,rsssf:trin08:110,,
@@ -1793,9 +1793,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0085,2016/17,Fase única,,17,2017-01-29,,Caledonia AIA,Ma Pau,0,2,,,,,,,RSSSF,rsssf:trin2017:204,,
 2016-17-0086,2016/17,Fase única,,18,2017-02-03,,Club Sando,St. Ann's Rangers,3,3,,,,,,,RSSSF,rsssf:trin2017:208,,
 2016-17-0087,2016/17,Fase única,,18,2017-02-03,,Caledonia AIA,Police FC,1,1,,,,,,,RSSSF,rsssf:trin2017:209,,
-2016-17-0088,2016/17,Fase única,,18,2017-02-04,,Defence Force,Point Fortin Civic,6,0,,,,,,,RSSSF,rsssf:trin2017:211,Feb 5]                                                floodlight failure; result,abandoned at 6-0 in 70' due to
-2016-17-0089,2016/17,Fase única,,18,2017-02-04,,Central FC,San Juan Jabloteh,1,0,,,,,,,RSSSF,rsssf:trin2017:213,,apparently stood]
-2016-17-0090,2016/17,Fase única,,18,2017-02-04,,W Connection,Ma Pau,2,0,,,,,,,RSSSF,rsssf:trin2017:214,,
+2016-17-0088,2016/17,Fase única,,18,2017-02-04,,Defence Force,Point Fortin Civic,6,0,,,,,,,RSSSF,rsssf:trin2017:211,,abandoned at 6-0 in 70' due to
+2016-17-0089,2016/17,Fase única,,18,2017-02-05,,Central FC,San Juan Jabloteh,1,0,,,,,,,RSSSF,rsssf:trin2017:213,,apparently stood]
+2016-17-0090,2016/17,Fase única,,18,2017-02-05,,W Connection,Ma Pau,2,0,,,,,,,RSSSF,rsssf:trin2017:214,,
 2017-0001,2017,Fase única,,1,2017-06-09,,Club Sando,Caledonia AIA,1,2,,,,,,,RSSSF,rsssf:trin2017a:41,,
 2017-0002,2017,Fase única,,1,2017-06-09,,Central FC,San Juan Jabloteh,0,0,,,,,,,RSSSF,rsssf:trin2017a:42,,
 2017-0003,2017,Fase única,,1,2017-06-10,,North East Stars,Point Fortin Civic,1,0,,,,,,,RSSSF,rsssf:trin2017a:44,,

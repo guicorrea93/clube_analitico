@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 
 - **Edições:** 63, de 1921/22 a 2025; 35 sem jogos.
 - **Jogos:** 8710 (8690 com placar); **gols:** 24865; **gols com autor:** 22417 (90%); **cartões:** 30214.
-- **Clubes:** 135; **artilheiros:** 22 edições com artilheiro (27 linhas, com empates).
+- **Clubes:** 135; **artilheiros:** 30 edições com artilheiro (37 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 981 linhas.
 - **No banco:** ainda não; **último commit do pacote:** de1f098e.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
@@ -333,7 +333,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1925/26: Newark Skeeters -1
 - 1928/29: Newark Skeeters -1
 - 1930: New York Nationals +2
-- 1930: J&P Coats +18
 - 1932: Boston Wonder Workers -1
 - 1932/33: New York Americans -1
 - 1932/33: Queens Bohemians -2
@@ -342,13 +341,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/usa-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 5)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
 
 - **asli · 169:** «90  59   55  .648» → «90  59   57  .648»: Boston 1926/27: 57 pontos (25V 7E), não 55
 - **asli · 97:** «59  19   14» → «59  19   44»: Fall River 1923/24: 44 pontos (19V 6E), não 14
 - **nasl · 151:** «65  40   88» → «48  65   88»: Detroit Cougars 1968: gols 48-65 (Wikipédia en), não 65-40
 - **usa01 · 32:** «36-47  21» → «36-47  23»: Colorado Rapids 2001: 23 pontos (5V 8E), não 21
 - **usa01 · 317:** «36-47  21» → «36-47  23»: Colorado Rapids 2001: 23 pontos (5V 8E), não 21
+- **asli · 355:** «31   0   8  14» → «31   9   8  14»: Pawtucket Rangers (J&P Coats) 1930: 9 V (a página traz 0; 9 pela soma dos jogos e pelos pontos)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
 
@@ -360,14 +360,15 @@ Registradas em `coleta/usa-1/explicacoes.py`; cada uma também aparece no relat�
 - **2020 · usa2020:107:** tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)
 - **2020 · usa2020:124:** tabela de quando a liga parou pela pandemia (março de 2020, duas rodadas)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 8)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 9)
 
 - **2020:** a temporada parou em março (pandemia) e voltou com o torneio MLS is Back (Flórida, julho e agosto), cuja fase de grupos contou para a fase regular; o mata-mata do torneio não é da liga e fica fora; a classificação foi por pontos por jogo, e 7 jogos do Oeste não foram disputados
 - **1921/22:** Jersey City Celtics: deixou a liga depois de 5 jogos ("Early in the season, Jersey City folded", RSSSF); a Wikipédia en o tira da tabela oficial; aqui fica em 8º, como a tabela da RSSSF (USA1-003)
 - **1924/25:** Philadelphia Field Club: 8 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - **1925/26:** Newark Skeeters: 15 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003); a Wikipédia lista os W.O. da temporada
 - **1928/29:** Newark Skeeters (7 jogos, 0 V, 1 E, 6 D, 0 pontos; deixou a liga no 1º turno): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
-- **1930:** New York Giants (27) e Pawtucket Rangers (J&P Coats: 31 jogos, 0 V, 8 E, 14 D, 26 pontos, a linha não fecha): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- **1930:** New York Giants: 27 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- **1930:** Pawtucket Rangers (J&P Coats): a página traz 0 V; ficam 9, pela soma dos jogos (9 + 8 + 14 = 31) e pelos pontos (2x9 + 8 = 26), sem "ajuste de pontos" (RC5-058)
 - **1932:** Boston Bears: 5 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 - **1932/33:** New York Americans (14) e Queens Bohemians (5): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
 

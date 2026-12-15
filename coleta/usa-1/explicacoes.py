@@ -31,6 +31,8 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # USA1-003: 5 V e 8 E dão 23 pontos; a Wikipédia en (2001 Major League Soccer season table) também, sem punição
     ("usa01", 32): ("36-47  21", "36-47  23", "Colorado Rapids 2001: 23 pontos (5V 8E), não 21"),
     ("usa01", 317): ("36-47  21", "36-47  23", "Colorado Rapids 2001: 23 pontos (5V 8E), não 21"),
+    # RC5-058: 9 + 8 + 14 = 31 jogos e 2x9 + 8 = 26 pontos (o .419 = 26/62 confere); o "0" é erro de digitação de 9
+    ("asli", 355): ("31   0   8  14", "31   9   8  14", "Pawtucket Rangers (J&P Coats) 1930: 9 V (a página traz 0; 9 pela soma dos jogos e pelos pontos)"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {
@@ -42,6 +44,21 @@ EXPLICACOES_2020 = ("a temporada parou em março (pandemia) e voltou com o torne
                     "classificação foi por pontos por jogo, e 7 jogos do Oeste não foram disputados")
 _PTS_IGUAIS = ("pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; "
                "a punição não está explicada): o \"ajuste de pontos\" é a diferença (USA1-003)")
+# Artilheiros de outra fonte onde a RSSSF não tem a lista e os gols com autor não bastam (USA1-010; D-33 A): os mais gols da
+# fase regular pelas páginas de temporada da Wikipédia en ("YYYY Major League Soccer season", quadro "Top goalscorer"; a
+# "MLS Golden Boot" de 1996 a 2004 é por pontos, gol 2 e assistência 1, e não serve para artilheiro). temporada -> [(jogador, clube, gols)]
+ARTILHEIROS_OUTRAS_FONTES: dict[str, list[tuple[str, str, int]]] = {
+    "1996": [("Roy Lassiter", "Tampa Bay Mutiny", 27)],
+    "1997": [("Jaime Moreno", "DC United", 16)],
+    "1998": [("Stern John", "Columbus Crew", 26)],
+    "1999": [("Stern John", "Columbus Crew", 18), ("Roy Lassiter", "DC United", 18),   # clube: o D.C. United de 1998 e 1999 (Wikipédia en, Roy Lassiter)
+             ("Jason Kreis", "Dallas Burn", 18)],
+    "2000": [("Mamadou Diallo", "Tampa Bay Mutiny", 26)],
+    "2001": [("Alex Pineda Chacón", "Miami Fusion", 19)],
+    "2002": [("Carlos Ruiz", "Los Angeles Galaxy", 24)],
+    "2006": [("Jeff Cunningham", "Real Salt Lake", 16)],
+    "2007": [("Luciano Emilio", "DC United", 20)],
+}
 EXPLICACOES: dict[str, list[str]] = {
     "2020": [EXPLICACOES_2020],
     "1921/22": ["Jersey City Celtics: deixou a liga depois de 5 jogos (\"Early in the season, Jersey City folded\", RSSSF); a "
@@ -49,8 +66,9 @@ EXPLICACOES: dict[str, list[str]] = {
     "1924/25": [f"Philadelphia Field Club: 8 {_PTS_IGUAIS}"],
     "1925/26": [f"Newark Skeeters: 15 {_PTS_IGUAIS}; a Wikipédia lista os W.O. da temporada"],
     "1928/29": [f"Newark Skeeters (7 jogos, 0 V, 1 E, 6 D, 0 pontos; deixou a liga no 1º turno): {_PTS_IGUAIS}"],
-    "1930": [f"New York Giants (27) e Pawtucket Rangers (J&P Coats: 31 jogos, 0 V, 8 E, 14 D, 26 pontos, a linha não fecha): "
-             f"{_PTS_IGUAIS}"],
+    "1930": [f"New York Giants: 27 {_PTS_IGUAIS}",
+             "Pawtucket Rangers (J&P Coats): a página traz 0 V; ficam 9, pela soma dos jogos (9 + 8 + 14 = 31) e pelos pontos "
+             "(2x9 + 8 = 26), sem \"ajuste de pontos\" (RC5-058)"],
     "1932": [f"Boston Bears: 5 {_PTS_IGUAIS}"],
     "1932/33": [f"New York Americans (14) e Queens Bohemians (5): {_PTS_IGUAIS}"],
 }

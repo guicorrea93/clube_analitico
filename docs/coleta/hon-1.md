@@ -67,7 +67,7 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 | 2007 Clausura | 10 | 97 (94) | 226 | 2 | 0 / 1 | Real España | RSSSF (hond07 + jogos da fase final) |
 | 2007 Apertura | 10 | 96 (96) | 211 | 193 | 1 / 0 | Marathón | RSSSF (hond08 + jogos da fase final) |
 | 2008 Clausura | 10 | 96 (96) | 243 | 136 | 1 / 0 | Olimpia de Tegucigalpa | RSSSF (hond08 + jogos da fase final) |
-| 2008 Apertura | 10 | 96 (96) | 237 | 216 | 1 / 0 | Marathón | RSSSF (hond09 + jogos da fase final) |
+| 2008 Apertura | 10 | 96 (96) | 237 | 217 | 1 / 0 | Marathón | RSSSF (hond09 + jogos da fase final) |
 | 2009 Clausura | 10 | 96 (95) | 229 | 188 | 1 / 0 | Olimpia de Tegucigalpa | RSSSF (hond09 + jogos da fase final) |
 | 2009 Apertura | 10 | 96 (96) | 246 | 213 | 1 / 0 | Marathón | RSSSF (hond2010 + jogos da fase final) |
 | 2010 Clausura | 10 | 96 (96) | 241 | 232 | 1 / 0 | Olimpia de Tegucigalpa | RSSSF (hond2010 + jogos da fase final) |
@@ -332,7 +332,7 @@ Gerado por `python coleta/hon-1/importar.py`. Pacote em `data/coleta/hon-1/pacot
 
 ### 2008 Apertura
 
-- ESPN: 95 jogos casados
+- ESPN: 96 jogos casados
 
 ### 2009 Clausura
 

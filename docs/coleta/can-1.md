@@ -90,6 +90,6 @@ Gerado por `python coleta/can-1/importar.py`. Pacote em `data/coleta/can-1/pacot
 
 ### 2026
 
-- 4 jogos com a data do ogol 2 dias depois da do transfermarkt (placares iguais): Vancouver FC x HFX Wanderers (05/04; transfermarkt 03/04), Vancouver FC x Forge (13/04; 11/04), Inter Toronto x Atlético Ottawa (02/05; 30/04) e Forge x Vancouver FC (08/08; 06/08); fica a do ogol
+- 28 jogos com a data local das páginas de temporada dos clubes na Wikipédia en (Atlético Ottawa, Forge, HFX Wanderers e Vancouver FC), um dia antes da do ogol (fuso: jogo da noite cai no dia seguinte), entre eles os 4 em que o transfermarkt dá 2 dias antes do ogol: Vancouver FC x HFX Wanderers 04/04, Vancouver FC x Forge 12/04, Inter Toronto x Atlético Ottawa 01/05 e Forge x Vancouver FC 07/08; HFX Wanderers x Forge (0-0) fica 02/08, do ogol: a página do HFX dá 02/08 e a do Forge 03/08 (CAN1-007)
 - só o ogol (a RSSSF ainda não tem a página de 2026); campeão e vice também na imprensa (TSN, CBC)
 

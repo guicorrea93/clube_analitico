@@ -130,7 +130,8 @@ Gerado por `python coleta/usa-1/importar.py`. Pacote em `data/coleta/usa-1/pacot
 
 ### 1930
 
-- New York Giants (27) e Pawtucket Rangers (J&P Coats: 31 jogos, 0 V, 8 E, 14 D, 26 pontos, a linha não fecha): pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- New York Giants: 27 pontos diferentes da conta das vitórias e empates, como a RSSSF e a Wikipédia en (as duas dão o mesmo número; a punição não está explicada): o "ajuste de pontos" é a diferença (USA1-003)
+- Pawtucket Rangers (J&P Coats): a página traz 0 V; ficam 9, pela soma dos jogos (9 + 8 + 14 = 31) e pelos pontos (2x9 + 8 = 26), sem "ajuste de pontos" (RC5-058)
 - só a tabela: a RSSSF não tem os jogos da ASL I; meia-temporada de outono
 
 ### 1931

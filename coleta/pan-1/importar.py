@@ -162,6 +162,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
+    elif not e.sem_jogos and campeao and len(linhas) > 2:
+        # parte dos jogos (1996/97): os números ficam os da tabela, mas a ordem segue a fase alcançada (D-02; RC5-071: os
+        # semifinalistas em 3º e 4º), na ordem da página dentro de cada fase
+        topo, resto = linhas[:2], linhas[2:]
+        linhas = topo + sorted(resto, key=lambda r: -nivel.get(r["clube"], 0))
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
     for k, r in enumerate(linhas, 1):
         r["pos"] = k

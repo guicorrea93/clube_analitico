@@ -122,10 +122,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     if pub:
         parcial = any(r["v"] is None for r in pub["linhas"])
         for k, r in enumerate(pub["linhas"], 1):
-            ajuste = (None if None in (r["v"], r["e"], r["d"], r["pts"]) or e.pontos_fora
+            # 1974 (pontos_fora): o ajuste é o que os pênaltis dos empates deram além de 1 ponto por empate (HON1-005)
+            ajuste = (None if None in (r["v"], r["e"], r["d"], r["pts"])
                       else r["pts"] - pontos(r["v"], r["e"], r["d"]))
             linhas.append({"clube": r["clube"], "pos_pagina": r.get("pos"), "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
                            "pts": r["pts"], "ajuste": ajuste, "obs": r.get("obs", ""),
+                           "motivo_ajuste": e.pontos_fora and ("pontos dos pênaltis nos empates (o ajuste é a diferença para "
+                                                               f"{pv} por vitória e 1 por empate; HON1-005)"),
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
     elif e.sem_jogos or e.incompleta:   # sem tabela: só o campeão e o vice (anos sem página e era amadora)

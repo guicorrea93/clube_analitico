@@ -6048,7 +6048,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-69-0240,1968/69,Primeira fase,,30,1969-03-02,,Toluca,Pumas,0,1,,,,,,,RSSSF,rsssf:mex69:689,,
 1968-69-0241,1968/69,Desempate do rebaixamento,,,1969-03-06,,Oro,Jabatos de Nuevo León,1,1,,,,,,,RSSSF,rsssf:mex69:719,,aet
 1968-69-0242,1968/69,Desempate do rebaixamento,,,1969-03-09,,Oro,Jabatos de Nuevo León,2,2,,,,,,,RSSSF,rsssf:mex69:725,,aet
-1968-69-0243,1968/69,Desempate do título,,,1969-03-13,,Oro,Jabatos de Nuevo León,1,0,,,,,,,RSSSF,rsssf:mex69:732,,
+1968-69-0243,1968/69,Desempate do rebaixamento,,,1969-03-13,,Oro,Jabatos de Nuevo León,1,0,,,,,,,RSSSF,rsssf:mex69:732,,
 1969-70-0001,1969/70,Primeira fase,,1,1969-06-05,,América do México,Torreón,3,0,,,,,,,RSSSF,rsssf:mex6970:124,,
 1969-70-0002,1969/70,Primeira fase,,1,1969-06-07,,Atlas,Cruz Azul,0,0,,,,,,,RSSSF,rsssf:mex6970:127,,
 1969-70-0003,1969/70,Primeira fase,,1,1969-06-08,,León,Monterrey,1,2,,,,,,,RSSSF,rsssf:mex6970:129,,
@@ -10026,7 +10026,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-80-0249,1979/80,Primeira fase,,25,1980-03-09,,Deportivo Neza,Guadalajara,0,1,,,,,,,RSSSF,rsssf:mex80:681,,
 1979-80-0250,1979/80,Primeira fase,,25,1980-03-09,,Zacatepec,Atlas,2,0,,,,,,,RSSSF,rsssf:mex80:683,,
 1979-80-0251,1979/80,Primeira fase,,26,1980-03-12,,Leones Negros,Deportivo Neza,1,1,,,,,,,RSSSF,rsssf:mex80:688,,
-1979-80-0252,1979/80,Primeira fase,,26,1980-03-12,,Guadalajara,Toluca,1,0,,,,,,,RSSSF,rsssf:mex80:691,,
+1979-80-0252,1979/80,Primeira fase,,26,1980-03-13,,Guadalajara,Toluca,1,0,,,,,,,RSSSF,rsssf:mex80:691,,
 1979-80-0253,1979/80,Primeira fase,,26,1980-03-14,,Atlante,Zacatepec,3,2,,,,,,,RSSSF,rsssf:mex80:694,,
 1979-80-0254,1979/80,Primeira fase,,26,1980-03-15,,Necaxa,Monterrey,1,1,,,,,,,RSSSF,rsssf:mex80:698,,
 1979-80-0255,1979/80,Primeira fase,,26,1980-03-15,,Tigres,Atlético Potosino,1,1,,,,,,,RSSSF,rsssf:mex80:700,,
@@ -12179,10 +12179,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-prode-85-0001,1985 Prode 85,Primeira fase,4,1,1985-07-12,,América do México,Ángeles,4,1,,,,,,,RSSSF,rsssf:mex86:31,,
 1985-prode-85-0002,1985 Prode 85,Primeira fase,3,1,1985-07-12,,Atlético Potosino,Cruz Azul,1,2,,,,,,,RSSSF,rsssf:mex86:34,,
 1985-prode-85-0003,1985 Prode 85,Primeira fase,2,1,1985-07-13,,Leones Negros,Monterrey,2,0,,,,,,,RSSSF,rsssf:mex86:37,,
-1985-prode-85-0004,1985 Prode 85,Primeira fase,4,1,1985-07-13,,Tigres,Guadalajara,1,2,,,,,,,RSSSF,rsssf:mex86:39,"Mario Leal 72; Eduardo de la Torre 23, Omar Arellano 49 Jul 14] U.N.A.M.          2-1 Atlético Morelia Marco Antonio Luque 75, Fernando Bernal 78; Germán Tello 63",
-1985-prode-85-0005,1985 Prode 85,Primeira fase,3,1,1985-07-13,,Tecos,Atlante,1,2,,,,,,,RSSSF,rsssf:mex86:43,,
-1985-prode-85-0006,1985 Prode 85,Primeira fase,1,1,1985-07-13,,Tampico Madero,León,5,0,,,,,,,RSSSF,rsssf:mex86:45,,
-1985-prode-85-0007,1985 Prode 85,Primeira fase,2,1,1985-07-13,,Puebla,Atlas,1,0,,,,,,,RSSSF,rsssf:mex86:47,,
+1985-prode-85-0004,1985 Prode 85,Primeira fase,4,1,1985-07-13,,Tigres,Guadalajara,1,2,,,,,,,RSSSF,rsssf:mex86:39,,
+1985-prode-85-0005,1985 Prode 85,Primeira fase,3,1,1985-07-14,,Tecos,Atlante,1,2,,,,,,,RSSSF,rsssf:mex86:43,,
+1985-prode-85-0006,1985 Prode 85,Primeira fase,1,1,1985-07-14,,Tampico Madero,León,5,0,,,,,,,RSSSF,rsssf:mex86:45,,
+1985-prode-85-0007,1985 Prode 85,Primeira fase,2,1,1985-07-14,,Puebla,Atlas,1,0,,,,,,,RSSSF,rsssf:mex86:47,,
 1985-prode-85-0008,1985 Prode 85,Primeira fase,3,2,1985-07-17,,Necaxa,Tecos,0,0,,,,,,,RSSSF,rsssf:mex86:53,,
 1985-prode-85-0009,1985 Prode 85,Primeira fase,2,2,1985-07-17,,Deportivo Neza,Puebla,1,5,,,,,,,RSSSF,rsssf:mex86:54,,
 1985-prode-85-0010,1985 Prode 85,Primeira fase,2,2,1985-07-17,,Atlas,Leones Negros,0,0,,,,,,,RSSSF,rsssf:mex86:57,,
@@ -25141,7 +25141,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-clausura-0072,2022 Clausura,Primeira fase,,8,2022-03-02,21:00,Santos Laguna,Pumas,3,2,,,,Estadio Corona,Torreón,12238,RSSSF,rsssf:mex2022:831 espn:623110,,
 2022-clausura-0073,2022 Clausura,Primeira fase,,9,2022-03-04,19:00,Necaxa,Toluca,0,1,,,,Estadio Victoria,Aguascalientes,11783,RSSSF,rsssf:mex2022:837 espn:623108,,
 2022-clausura-0074,2022 Clausura,Primeira fase,,9,2022-03-04,21:00,FC Juárez,León,0,1,,,,Estadio Olímpico Benito Juárez,Ciudad Juárez,9307,RSSSF,rsssf:mex2022:839 espn:623107,,
-2022-clausura-0075,2022 Clausura,Primeira fase,,9,2022-03-05,17:00,Querétaro,Atlas,0,3,,,awd,Estadio Corregidora,Santiago de Querétaro,,RSSSF,rsssf:mex2022:842 espn:623106,Julio César Furch 28]                       due to crowd trouble,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 62'
+2022-clausura-0075,2022 Clausura,Primeira fase,,9,2022-03-05,17:00,Querétaro,Atlas,0,3,,,awd,Estadio Corregidora,Santiago de Querétaro,,RSSSF,rsssf:mex2022:842 espn:623106,Julio César Furch 28,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 62'
 2022-clausura-0076,2022 Clausura,Primeira fase,,9,2022-03-05,19:06,Monterrey,América do México,2,1,,,,Estadio BBVA,Guadalupe,40327,RSSSF,rsssf:mex2022:844 espn:623105,,
 2022-clausura-0077,2022 Clausura,Primeira fase,,9,2022-03-05,21:00,Cruz Azul,Puebla,1,3,,,,Estadio Banorte,Mexico City,29336,RSSSF,rsssf:mex2022:846 espn:623103,,
 2022-clausura-0078,2022 Clausura,Primeira fase,,9,2022-03-05,21:00,Guadalajara,Santos Laguna,1,0,,,,Estadio Akron,Guadalajara,18522,RSSSF,rsssf:mex2022:848 espn:623104,,
@@ -25234,7 +25234,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-clausura-0165,2022 Clausura,Quartas de final,,,2022-05-15,20:05,Tigres,Cruz Azul,0,1,,,,Estadio Universitario,San Nicolás de los Garza,,RSSSF,rsssf:mex2022:1164 espn:635035,,
 2022-clausura-0166,2022 Clausura,Semifinal,,,2022-05-18,21:00,Atlas,Tigres,3,0,,,,Estadio Jalisco,Guadalajara,,RSSSF,rsssf:mex2022:1173 espn:635186,,
 2022-clausura-0167,2022 Clausura,Semifinal,,,2022-05-19,20:00,América do México,Pachuca,1,1,,,,Estadio Banorte,Mexico City,62633,RSSSF,rsssf:mex2022:1176 espn:635187,,
-2022-clausura-0168,2022 Clausura,Semifinal,,,2022-05-21,20:00,Tigres,Atlas,0,2,,,awd,Estadio Universitario,San Nicolás de los Garza,41635,RSSSF,rsssf:mex2022:1181 espn:635188,"Julián Quiñones 44, Aldo Rocha 90+8pen]     fielded 9 foreign players","decidido fora de campo; awarded 0-2; originally 4-2, Tigres"
+2022-clausura-0168,2022 Clausura,Semifinal,,,2022-05-21,20:00,Tigres,Atlas,0,2,,,awd,Estadio Universitario,San Nicolás de los Garza,41635,RSSSF,rsssf:mex2022:1181 espn:635188,"Julián Quiñones 44, Aldo Rocha 90+8pen","decidido fora de campo; awarded 0-2; originally 4-2, Tigres"
 2022-clausura-0169,2022 Clausura,Semifinal,,,2022-05-22,20:06,Pachuca,América do México,3,0,,,,Estadio Hidalgo,Pachuca,19310,RSSSF,rsssf:mex2022:1184 espn:635189,,
 2022-clausura-0170,2022 Clausura,Final,,,2022-05-26,21:00,Atlas,Pachuca,2,0,,,,Estadio Jalisco,Guadalajara,,RSSSF,rsssf:mex2022:1191 espn:635252,,
 2022-clausura-0171,2022 Clausura,Final,,,2022-05-29,20:10,Pachuca,Atlas,2,1,,,,Estadio Hidalgo,Pachuca,22038,RSSSF,rsssf:mex2022:1196 espn:635253,,

@@ -170,11 +170,29 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                 linhas.append({"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                                "ajuste": None, "obs": "", "fonte": "lista de campeões da Wikipédia em inglês (campeão e vice)"})
     else:
+        # (sem os jogos das fases "Desempate": o rebaixamento de 1970/71 e 1971/72 fica fora da conta; MEX1-004)
+        calc_liga = classificacao_comum._sem_desempates(calc, p["jogos"])
         for c in clubes:
-            x = calc.get(c, [0] * 6)
+            x = calc_liga.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": pontos(x[1], x[2], x[3]),
                            "ajuste": 0, "obs": "", "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
-        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+        # empate de pontos entre os dois do desempate do rebaixamento (1982/83, Morelia e Zacatepec com 30): quem ganhou o
+        # desempate fica à frente (o desempate decidiu justamente essa posição)
+        series: dict[frozenset, list[dict]] = defaultdict(list)
+        for j in p["jogos"]:
+            if j["fase"] == "Desempate do rebaixamento" and j["gm"] is not None and j["gv"] is not None:
+                series[frozenset((j["m"], j["v"]))].append(j)
+        perdeu = set()
+        for par, js in series.items():
+            if len(par) != 2:
+                continue
+            a, b = sorted(par)
+            ga = sum(j["gm"] if j["m"] == a else j["gv"] for j in js)
+            gb = sum(j["gv"] if j["m"] == a else j["gm"] for j in js)
+            venc = a if ga > gb else b if gb > ga else classificacao_comum._vencedor(js[-1])
+            if venc:
+                perdeu |= set(par) - {venc}
+        linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], r["clube"] in perdeu, -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
     # (nos anos sem jogos a classificação é a tabela do ano; campeão e vice da lista podem não estar nela: entram no topo,
     # sem a campanha, com a fonte da lista)
     sem_campanha = lambda c: {"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,

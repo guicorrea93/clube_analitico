@@ -16,7 +16,7 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 |---|---|---|---|---|---|---|---|
 | 1921 | 8 | 8 (8) | 16 | 0 | 0 / 0 | Sparta | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1921/22 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juliana de Willemstad | lista de campeões da RSSSF (campeão e vice) |
-| 1922/23 | 7 | 33 (33) | 65 | 2 | 1 / 0 | Sparta | RSSSF (nedant23) |
+| 1922/23 | 7 | 33 (33) | 65 | 0 | 1 / 0 | Sparta | RSSSF (nedant23) |
 | 1923/24 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
 | 1924/25 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Sparta | lista de campeões da RSSSF (campeão e vice) |
 | 1925/26 | 6 | 13 (13) | 8 | 0 | 0 / 0 | Jong Holland | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -86,19 +86,19 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 | 1996 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Undeba | lista de campeões da RSSSF (campeão e vice) |
 | 1997 | 4 | 5 (5) | 14 | 0 | 0 / 0 | Undeba | RSSSF (nedant97) |
 | 1998/99 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Jong Holland | RSSSF (nedant99) |
-| 2000 | 10 | 60 (60) | 137 | 4 | 0 / 0 | Jong Colombia | RSSSF (nedant00) |
-| 2001/02 | 10 | 113 (203) | 255 | 2 | 3 / 0 | Centro Barber | RSSSF (nedant02 + jogos da fase final) |
+| 2000 | 10 | 60 (60) | 137 | 2 | 0 / 0 | Jong Colombia | RSSSF (nedant00) |
+| 2001/02 | 10 | 113 (203) | 255 | 1 | 3 / 0 | Centro Barber | RSSSF (nedant02 + jogos da fase final) |
 | 2002/03 | 10 | 111 (201) | 260 | 0 | 3 / 0 | Centro Barber | RSSSF (nedant03 + jogos da fase final) |
-| 2003/04 | 10 | 94 (94) | 240 | 2 | 0 / 2 | Centro Barber | RSSSF (nedant04 + jogos da fase final) |
+| 2003/04 | 10 | 94 (94) | 240 | 1 | 0 / 2 | Centro Barber | RSSSF (nedant04 + jogos da fase final) |
 | 2004/05 | 10 | 108 (108) | 275 | 38 | 1 / 2 | Centro Barber | RSSSF (nedant05 + jogos da fase final) |
 | 2005/06 | 10 | 92 (182) | 207 | 0 | 1 / 0 | Undeba | RSSSF (nedant06) |
-| 2006/07 | 10 | 110 (199) | 315 | 2 | 2 / 1 | Centro Barber | RSSSF (nedant07 + jogos da fase final) |
+| 2006/07 | 10 | 110 (199) | 315 | 0 | 2 / 1 | Centro Barber | RSSSF (nedant07 + jogos da fase final) |
 | 2007/08 | 10 | 97 (187) | 268 | 129 | 2 / 0 | Undeba | RSSSF (nedant08 + jogos da fase final) |
 | 2009 | 12 | 154 (153) | 412 | 323 | 3 / 0 | Hubentut Fortuna | RSSSF (nedant09 + jogos da fase final) |
 | 2009/10 | 11 | 132 (131) | 407 | 166 | 2 / 1 | Hubentut Fortuna | RSSSF (nedant2010 + jogos da fase final) |
 | 2010/11 | 10 | 113 (113) | 305 | 16 | 3 / 0 | Hubentut Fortuna | RSSSF (curacao2011 + jogos da fase final) |
 | 2012 | 9 | 0 (0) | 0 | 0 | 0 / 0 | Centro Dominguito | RSSSF (curacao2012) |
-| 2013 | 10 | 112 (112) | 310 | 5 | 3 / 0 | Centro Dominguito | RSSSF (curacao2013 + jogos da fase final) |
+| 2013 | 10 | 112 (112) | 310 | 3 | 3 / 0 | Centro Dominguito | RSSSF (curacao2013 + jogos da fase final) |
 | 2014 | 10 | 112 (112) | 340 | 1 | 3 / 0 | Centro Barber | RSSSF (curacao2014 + jogos da fase final) |
 | 2015 | 10 | 113 (113) | 370 | 0 | 3 / 0 | Centro Dominguito | RSSSF (curacao2015 + jogos da fase final) |
 | 2016 | 10 | 112 (112) | 388 | 3 | 3 / 0 | Centro Dominguito | RSSSF (curacao2016 + jogos da fase final) |
@@ -143,8 +143,8 @@ Gerado por `python coleta/cuw-1/importar.py`. Pacote em `data/coleta/cuw-1/pacot
 - anulado — Sparta 2-1 Jong Holland (1925-10-11): annulled
 - anulado — Volharding de Willemstad 5-0 D.F.C. (1925-10-18): annulled
 - anulado — Sparta 7-0 D.F.C. (1925-11-01): annulled
-- anulado — Volharding de Willemstad 0-0 Stormvogels de Willemstad (1925-11-01): annulled
-- anulado — Volharding de Willemstad 0-0 Paramaribo (1925-11-01): annulled
+- anulado — Volharding de Willemstad 0-0 Stormvogels de Willemstad (s/d): annulled
+- anulado — Volharding de Willemstad 0-0 Paramaribo (s/d): annulled
 
 ### 1926/27
 

@@ -284,7 +284,7 @@ Gerado por `python coleta/pan-1/importar.py`. Pacote em `data/coleta/pan-1/pacot
 
 ### 2017 Clausura
 
-- sem ocorrências
+- corrigido — Atlético Veragüense x CD Universitario (2017-04-30): mando trocado na RSSSF (PAN1-008): o transfermarkt (gesamtspielplan PN1C) e a matriz do Clausura da Wikipédia en (2016–17 Liga Panameña de Fútbol season) dão o Atlético Veragüense como mandante; a RSSSF põe o CD Universitario mandante nos dois jogos entre eles
 
 ### 2017 Apertura
 

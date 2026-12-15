@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1923/24 a 2025/26; 8 sem jogos.
-- **Jogos:** 4870 (4755 com placar); **gols:** 16538; **gols com autor:** 1477 (9%); **cartões:** 0.
+- **Jogos:** 4857 (4742 com placar); **gols:** 16453; **gols com autor:** 1472 (9%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
-- **No banco:** ainda não; **último commit do pacote:** de1f098e.
+- **No banco:** ainda não; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** A liga da federação oficial (S.V.B., filiada à FIFA), de 1923/24 a 2025/26, como a lista de campeões da RSSSF (83 títulos). Ficam fora as tentativas anteriores (1914/15 a 1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33).
 
 ## 2. Edições, fontes e regras
@@ -54,12 +54,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1920s | 5 | 97 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 8 | 178 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 4 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
-| 1950s | 10 | 227 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 336 | 100% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 9 | 327 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 196 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 8 | 178 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 4 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 10 | 215 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 335 | 98% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 9 | 327 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 196 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 523 | 2% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 9 | 1382 | 73% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
 | 2010s | 10 | 977 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -83,8 +83,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1939/40 a 1946: 0 clubes
 - 1947-50: 17 clubes
 - 1950/51: 7 clubes
-- 1952 a 1953: 8 clubes
-- 1954/55: 6 clubes
+- 1952: 8 clubes
+- 1953 a 1954/55: 6 clubes
 - 1955: 0 clubes
 - 1955/56: 10 clubes
 - 1956 a 1958: 6 clubes
@@ -137,8 +137,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1950/51: pontos corridos
 - 1952 a 1954/55: jogos incompletos; pontos corridos
 - 1955: sem jogos (só a tabela final)
-- 1955/56: jogos incompletos; pontos corridos + mata-mata
-- 1956 a 1957/58: jogos incompletos; pontos corridos
+- 1955/56 a 1957/58: jogos incompletos; pontos corridos
 - 1958: pontos corridos + mata-mata
 - 1959: jogos incompletos; pontos corridos
 - 1960: pontos corridos
@@ -176,7 +175,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1937: Primeira fase (liga); Fase final (liga)
-- 1955/56: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 1958: Primeira fase (liga); Final (mata_mata, ida_volta)
 - 1961: Primeira fase (liga); Fase final (liga)
 - 1963/64: Primeira fase (liga); Fase final (liga)
@@ -229,7 +227,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1953: jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 - 1954/55: jogos incompletos: falta na página um jogo, o empate entre P.V.V. e Billiton
 - 1955: sem página da RSSSF: só o campeão e o vice da lista; torneio não terminado, anulado ou sem título atribuído
-- 1955/56: jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
+- 1955/56: jogos incompletos: a página da RSSSF só traz os resultados conhecidos ("Known results") e a tabela final só do campeão: a classificação é a da página
 - 1956: jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 - 1957/58: jogos incompletos: a página da RSSSF só traz parte dos jogos: a classificação é a da página
 - 1958: torneio não terminado, anulado ou sem título atribuído
@@ -414,8 +412,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/sur-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 21)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 26)
 
+- **suri55 · 101:** «[annulled after protest Voorwaarts, but replay» → «[annulled after protest Voorwaarts; replayed Feb 3, 1956, as it was relevant for first place]»: 1955/56: nota partida em linhas ao lado de outras (das datas e de outro jogo): junta na linha do jogo e a data e o jogo de baixo ficam limpos (RC5-069)
+- **suri55 · 102:** «[Jun 12]                                 only if relevant for first or last place, which» → «[Jun 12]»: 1955/56: nota partida em linhas ao lado de outras (das datas e de outro jogo): junta na linha do jogo e a data e o jogo de baixo ficam limpos (RC5-069)
+- **suri55 · 103:** «Transvaal          eventually was the case; replay Feb 3, 1956]» → «Transvaal»: 1955/56: nota partida em linhas ao lado de outras (das datas e de outro jogo): junta na linha do jogo e a data e o jogo de baixo ficam limpos (RC5-069)
+- **suri55 · 123:** «[as Billiton showed with 9 players only,» → «[as Billiton showed with 9 players only, Robinhood also played with 9]»: 1955/56: nota partida em linhas ao lado de outras (das datas e de outro jogo): junta na linha do jogo e a data e o jogo de baixo ficam limpos (RC5-069)
+- **suri55 · 124:** «[Aug 14]                                 Robinhood also played with 9]» → «[Aug 14]»: 1955/56: nota partida em linhas ao lado de outras (das datas e de outro jogo): junta na linha do jogo e a data e o jogo de baixo ficam limpos (RC5-069)
 - **suri2026 · 33:** «24   8  5 10  31-32» → «24   8  6 10  31-32»: Transvaal 2025/26: 8 V, 6 E, 10 D (a página dá 8-5-10, que soma 23 jogos; os 24 jogos do pacote e os 30 pontos dão 8-6-10; SUR1-002)
 - **suri2026 · 354:** «24   8  5 10  31-32» → «24   8  6 10  31-32»: Transvaal 2025/26: 8 V, 6 E, 10 D (a página dá 8-5-10, que soma 23 jogos; os 24 jogos do pacote e os 30 pontos dão 8-6-10; SUR1-002)
 - **suri61 · 39:** «Cross-Table First Half Season:» → «»: tabela de confrontos do primeiro turno de 1961, em triângulo e sem o mando de campo (não dá para dizer quem jogou em casa): fica fora da leitura; a edição fica incompleta

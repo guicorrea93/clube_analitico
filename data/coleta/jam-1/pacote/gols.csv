@@ -1,6 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0046,Tivoli Gardens,Jermaine Johnson,59,,normal,RSSSF
-1999-00-0071,Wadadah,NB: home/away not sure,,,normal,RSSSF
 1999-00-0125,Waterhouse,Damion Williams,6,,normal,RSSSF
 1999-00-0125,Waterhouse,Irvino English,77,,normal,RSSSF
 1999-00-0125,Tivoli Gardens,Steve Green,73,,normal,RSSSF
@@ -30,6 +29,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0009,Rivoli United,Marvin Henry,42,,normal,RSSSF
 2003-04-0009,Rivoli United,Garfield Reid,90,,normal,RSSSF
 2003-04-0009,Star Cosmos,Layton McDonald,79,,normal,RSSSF
+2003-04-0010,Village United,Teofre Bennett,61,,normal,RSSSF
 2003-04-0011,Invaders United,Gregg Taylor,29,,normal,RSSSF
 2003-04-0011,Harbour View,Fabian Taylor,22,,normal,RSSSF
 2003-04-0011,Harbour View,Fabian Taylor,90,,normal,RSSSF
@@ -73,7 +73,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0032,Harbour View,Clifton Waugh,23,,penalti,RSSSF
 2003-04-0032,Arnett Gardens,Kwame Richardson,31,,normal,RSSSF
 2003-04-0033,Invaders United,Greg Taylor,76,,normal,RSSSF
-2003-04-0033,Village United,Ian McAnuff 77; red card: McDonald (I,,,normal,RSSSF
+2003-04-0033,Village United,Ian McAnuff,77,,normal,RSSSF
 2003-04-0034,Rivoli United,Patrick Beach,86,,penalti,RSSSF
 2003-04-0034,Tivoli Gardens,Fabian Davis,43,,normal,RSSSF
 2003-04-0034,Tivoli Gardens,Darren Virtue,84,,normal,RSSSF
@@ -94,6 +94,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0041,Tivoli Gardens,Fabian Malcolm,14,,normal,RSSSF
 2003-04-0041,Tivoli Gardens,Fabian Malcolm,20,,normal,RSSSF
 2003-04-0041,Reno,Kendrie Quarrie,54,,normal,RSSSF
+2003-04-0042,Harbour View,Damion Stewart,46,,normal,RSSSF
+2003-04-0042,Harbour View,Fabian Taylor,76,,normal,RSSSF
 2003-04-0043,Harbour View,Fabian Taylor,4,,normal,RSSSF
 2003-04-0043,Harbour View,Luton Shelton,38,,normal,RSSSF
 2003-04-0043,Tivoli Gardens,Christopher Nicholas,58,,normal,RSSSF
@@ -148,7 +150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0064,Harbour View,Jermaine Hue,40,,normal,RSSSF
 2003-04-0064,Harbour View,Jermaine Hue,73,,normal,RSSSF
 2003-04-0064,Harbour View,Robert Scarlett,19,,normal,RSSSF
-2003-04-0064,Harbour View,Fabian Taylor ?,,,normal,RSSSF
+2003-04-0064,Harbour View,Fabian Taylor,,,normal,RSSSF
 2003-04-0064,Rivoli United,Patrick Beech,2,,normal,RSSSF
 2003-04-0064,Rivoli United,Patrick Beech,62,,normal,RSSSF
 2003-04-0065,Invaders United,Sheldon Bryan,25,,normal,RSSSF
@@ -185,7 +187,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0082,Village United,Kirk Hendricks,76,,penalti,RSSSF
 2003-04-0084,Portmore United,Roen Nelson,52,,normal,RSSSF
 2003-04-0085,Arnett Gardens,Leon Strickland,69,,normal,RSSSF
-2003-04-0085,Tivoli Gardens,Roland Dean 17 red card: Roland Dean (T,86,,normal,RSSSF
+2003-04-0085,Tivoli Gardens,Roland Dean,17,,normal,RSSSF
 2003-04-0087,Portmore United,Roen Nelson,38,,normal,RSSSF
 2003-04-0087,Portmore United,Wolry Wolfe,76,,normal,RSSSF
 2003-04-0087,Rivoli United,Patrick Beech,51,,normal,RSSSF
@@ -207,6 +209,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0097,Harbour View,Fabian Taylor,15,,normal,RSSSF
 2003-04-0097,Harbour View,Fabian Taylor,48,,normal,RSSSF
 2003-04-0097,Harbour View,Fabian Taylor,52,,normal,RSSSF
+2003-04-0098,Constant Spring,Oneal Morrison,22,,normal,RSSSF
 2003-04-0099,Reno,Donald Hewitt,,,normal,RSSSF
 2003-04-0099,Reno,Martin Williams,,,normal,RSSSF
 2003-04-0099,Reno,Omar Dallas,,,normal,RSSSF
@@ -230,6 +233,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0107,Star Cosmos,Andre Lawson,87,,normal,RSSSF
 2003-04-0107,Montego Bay United,Theodore Whitmore,11,,normal,RSSSF
 2003-04-0107,Montego Bay United,Jermaine Anderson,28,,normal,RSSSF
+2003-04-0108,Waterhouse,Damion Powell,14,,normal,RSSSF
+2003-04-0108,Waterhouse,Kevin Lamey,48,,normal,RSSSF
+2003-04-0108,Waterhouse,Kevin Lamey,88,,normal,RSSSF
 2003-04-0109,Star Cosmos,Andre Lawson,,,normal,RSSSF
 2003-04-0109,Star Cosmos,Dewayne Gopaulsingh,,,normal,RSSSF
 2003-04-0109,Village United,Daniel Ricketts,,,normal,RSSSF
@@ -302,6 +308,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0142,Star Cosmos,Keion Clunis,48,,normal,RSSSF
 2003-04-0142,Rivoli United,Devon Hodges,90,,normal,RSSSF
 2003-04-0144,Tivoli Gardens,Christopher Nicholas,33,,normal,RSSSF
+2003-04-0145,Montego Bay United,Iton Scott,57,,normal,RSSSF
+2003-04-0145,Constant Spring,Fabian Watkins,26,,penalti,RSSSF
 2003-04-0146,Arnett Gardens,Walter Boyd,9,,normal,RSSSF
 2003-04-0146,Arnett Gardens,Walter Boyd,92,,normal,RSSSF
 2003-04-0146,Arnett Gardens,Kwame Richardson,46,,normal,RSSSF
@@ -312,6 +320,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0148,Harbour View,Nicholas McCreath,55,,normal,RSSSF
 2003-04-0148,Harbour View,Daniel Shaw,86,,normal,RSSSF
 2003-04-0149,Invaders United,Thomas Grant,,,normal,RSSSF
+2003-04-0150,Portmore United,Anthony Modeste,55,,penalti,RSSSF
 2003-04-0151,Rivoli United,Marvin Henry,,,normal,RSSSF
 2003-04-0151,Rivoli United,Patrick Beech,,,normal,RSSSF
 2003-04-0152,Tivoli Gardens,Steve Green,59,,normal,RSSSF
@@ -326,6 +335,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0158,Portmore United,Roen Nelson,19,,normal,RSSSF
 2003-04-0158,Portmore United,Roen Nelson,34,,normal,RSSSF
 2003-04-0158,Portmore United,Roen Nelson,36,,normal,RSSSF
+2003-04-0164,Tivoli Gardens,Fabian Davis,18,,normal,RSSSF
+2003-04-0164,Tivoli Gardens,Fabian Davis,79,,normal,RSSSF
+2003-04-0164,Tivoli Gardens,Fabian Davis,87,,normal,RSSSF
+2003-04-0164,Montego Bay United,Jermaine Anderson,89,,normal,RSSSF
 2003-04-0167,Harbour View,Jermaine Hue,,,normal,RSSSF
 2003-04-0170,Waterhouse,Keiron Clunis,72,,contra,RSSSF
 2003-04-0170,Star Cosmos,Horace James,37,,normal,RSSSF
@@ -387,7 +400,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0199,Tivoli Gardens,Lenworth Hyde,85,,normal,RSSSF
 2003-04-0200,Tivoli Gardens,Fabian Davis,23,,normal,RSSSF
 2003-04-0200,Harbour View,Luton Shelton,10,,normal,RSSSF
-2003-04-0200,Harbour View,Craig Stewart 90+,,,normal,RSSSF
+2003-04-0200,Harbour View,Craig Stewart,90,,normal,RSSSF
 2004-05-0001,Tivoli Gardens,Lenworth Hyde Jr,20,,penalti,RSSSF
 2004-05-0001,Tivoli Gardens,Markino Gillings,36,,normal,RSSSF
 2004-05-0001,Tivoli Gardens,Markino Gillings,79,,normal,RSSSF
@@ -416,7 +429,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0013,Wadadah,Rohan Reid,44,,normal,RSSSF
 2004-05-0013,Invaders United,Delroy Ellis,66,,normal,RSSSF
 2004-05-0013,Invaders United,Ricardo Geddes,67,,normal,RSSSF
-2004-05-0014,Village United,Teofore Bennett 90+,,,normal,RSSSF
+2004-05-0014,Village United,Teofore Bennett,90,,normal,RSSSF
 2004-05-0014,Arnett Gardens,Cornel Chin-Sue,67,,penalti,RSSSF
 2004-05-0014,Arnett Gardens,Daniel Shaw,85,,normal,RSSSF
 2004-05-0015,Portmore United,Denzil Watson,77,,normal,RSSSF
@@ -429,7 +442,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0017,Reno,Kirk Wright,30,,normal,RSSSF
 2004-05-0017,Constant Spring,Carl Brown,45,,normal,RSSSF
 2004-05-0017,Constant Spring,Carl Brown,69,,normal,RSSSF
-2004-05-0017,Constant Spring,Garfield Gillespie 90+,,,normal,RSSSF
+2004-05-0017,Constant Spring,Garfield Gillespie,90,,normal,RSSSF
 2004-05-0018,Tivoli Gardens,Lenny Hyde Jr,1,,normal,RSSSF
 2004-05-0018,Tivoli Gardens,Lenny Hyde Jr,41,,normal,RSSSF
 2004-05-0018,Tivoli Gardens,m Kemar Mills,43,,normal,RSSSF
@@ -457,6 +470,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0026,Waterhouse,Kevin Lamey,11,,normal,RSSSF
 2004-05-0026,Waterhouse,Demar Phillips,77,,normal,RSSSF
 2004-05-0027,Arlington United,Andre McLean,75,,normal,RSSSF
+2004-05-0028,Rivoli United,Garfield Reid,7,,normal,RSSSF
+2004-05-0028,Rivoli United,Gregory Tape,13,,normal,RSSSF
+2004-05-0028,Rivoli United,Derrick Planter,39,,normal,RSSSF
+2004-05-0028,Rivoli United,Derrick Planter,45,,normal,RSSSF
+2004-05-0028,Rivoli United,Derrick Planter,78,,normal,RSSSF
+2004-05-0028,Rivoli United,Devon Hodges,61,,normal,RSSSF
+2004-05-0028,Rivoli United,Alston Brown,73,,normal,RSSSF
+2004-05-0028,Constant Spring,Nashon Allen,90,,normal,RSSSF
 2004-05-0029,Harbour View,Sean Fraser,64,,normal,RSSSF
 2004-05-0029,Harbour View,Nicholas McCreath,89,,normal,RSSSF
 2004-05-0030,Reno,Martin Williams,27,,normal,RSSSF
@@ -497,7 +518,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0039,Portmore United,Kevin Deerr,33,,normal,RSSSF
 2004-05-0039,Portmore United,Denzil Watson,71,,normal,RSSSF
 2004-05-0040,Waterhouse,Irvino English,49,,normal,RSSSF
-2004-05-0040,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2004-05-0040,Waterhouse,Kevin Lamey,90,,normal,RSSSF
 2004-05-0042,Rivoli United,Devon Hodges,29,,normal,RSSSF
 2004-05-0042,Rivoli United,Derrick Planter,,,normal,RSSSF
 2004-05-0043,Waterhouse,Weston Forrest,64,,normal,RSSSF
@@ -623,7 +644,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0093,Wadadah,Daniel Ricketts,37,,normal,RSSSF
 2004-05-0094,Tivoli Gardens,Christopher Nicholas,10,,normal,RSSSF
 2004-05-0094,Tivoli Gardens,Christopher Nicholas,68,,normal,RSSSF
-2004-05-0094,Invaders United,Ricardo Scott 45+,,,normal,RSSSF
+2004-05-0094,Invaders United,Ricardo Scott,45,,normal,RSSSF
 2004-05-0095,Arlington United,Greg Taylor,42,,normal,RSSSF
 2004-05-0096,Rivoli United,Garfield Reid,41,,normal,RSSSF
 2004-05-0097,Portmore United,Kevin Deerr,16,,normal,RSSSF
@@ -720,16 +741,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0143,Portmore United,Rafei Wolfe,30,,normal,RSSSF
 2004-05-0144,Village United,Oneil Smith,67,,normal,RSSSF
 2004-05-0144,Harbour View,Sean Fraser,39,,normal,RSSSF
-2004-05-0144,Harbour View,Christopher Harvey 88 date?; inferred,,,normal,RSSSF
+2004-05-0144,Harbour View,Christopher Harvey,88,,normal,RSSSF
 2004-05-0147,Portmore United,Jason Morrison,84,,normal,RSSSF
-2004-05-0147,Portmore United,Rafie Wolfe 90+,,,normal,RSSSF
+2004-05-0147,Portmore United,Rafie Wolfe,90,,normal,RSSSF
 2004-05-0147,Constant Spring,Walter Boyd,9,,normal,RSSSF
 2004-05-0148,Waterhouse,Kevin Lamey,23,,normal,RSSSF
 2004-05-0148,Waterhouse,Kevin Lamey,63,,normal,RSSSF
 2004-05-0148,Waterhouse,Kevin Lamey,66,,normal,RSSSF
 2004-05-0148,Waterhouse,Kevin Lamey,80,,normal,RSSSF
 2004-05-0149,Village United,Omar Allen,22,,normal,RSSSF
-2004-05-0149,Village United,Charles Hines 90+,,,normal,RSSSF
+2004-05-0149,Village United,Charles Hines,90,,normal,RSSSF
 2004-05-0149,Invaders United,Paul Hardy,65,,normal,RSSSF
 2004-05-0149,Invaders United,Sheldon Bryan,78,,normal,RSSSF
 2004-05-0150,Harbour View,Luton Shelton,62,,normal,RSSSF
@@ -935,6 +956,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0020,Tivoli Gardens,Daevian Laing,83,,normal,RSSSF
 2005-06-0021,Portmore United,Sheldon Palmer,75,,normal,RSSSF
 2005-06-0022,Arnett Gardens,Gregg Taylor,,,normal,RSSSF
+2005-06-0023,Village United,Fabian Dawkins,31,,normal,RSSSF
+2005-06-0023,Village United,Fabian Dawkins,90,,normal,RSSSF
+2005-06-0023,Montego Bay United,Kemar James,42,,normal,RSSSF
+2005-06-0023,Montego Bay United,Damion Nelson,47,,normal,RSSSF
 2005-06-0026,Tivoli Gardens,Oraine Simpson,42,,normal,RSSSF
 2005-06-0027,Constant Spring,Alberto Fray,72,,normal,RSSSF
 2005-06-0027,Wadadah,Jermaine Anderson,25,,normal,RSSSF
@@ -947,6 +972,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0034,Harbour View,Loxley Thomas,16,,normal,RSSSF
 2005-06-0034,Harbour View,Richard West,29,,normal,RSSSF
 2005-06-0034,Montego Bay United,Kemar James,65,,normal,RSSSF
+2005-06-0035,Rivoli United,Devon Hodgess,10,,normal,RSSSF
+2005-06-0035,Rivoli United,Kemar Mills,43,,normal,RSSSF
+2005-06-0035,Village United,Fabian Dawkins,89,,normal,RSSSF
+2005-06-0035,Village United,Fabian Dawkins,90,,normal,RSSSF
 2005-06-0037,Arnett Gardens,Kevin Wilsom,3,,normal,RSSSF
 2005-06-0037,Arnett Gardens,Kevin Wilsom,62,,penalti,RSSSF
 2005-06-0037,Arnett Gardens,Gregg Taylor,29,,normal,RSSSF
@@ -1000,7 +1029,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0064,Harbour View,Loxley Thomas,90,,normal,RSSSF
 2005-06-0064,Waterhouse,Jomo Gordon,26,,normal,RSSSF
 2005-06-0065,Rivoli United,Ray Graham,87,,normal,RSSSF
-2005-06-0065,Boys' Town,Andre Wheeler 60 date?,,,normal,RSSSF
+2005-06-0065,Boys' Town,Andre Wheeler,60,,normal,RSSSF
 2005-06-0067,Portmore United,Ashaine Murray,46,,normal,RSSSF
 2005-06-0068,Harbour View,Luton Shelton,15,,normal,RSSSF
 2005-06-0069,Tivoli Gardens,Oraine Simpson,45,,normal,RSSSF
@@ -1047,6 +1076,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0091,Tivoli Gardens,Nicholas McCreath,88,,normal,RSSSF
 2005-06-0092,Wadadah,Jermaine Anderson,27,,normal,RSSSF
 2005-06-0092,Constant Spring,Carl Brown,24,,normal,RSSSF
+2005-06-0093,Rivoli United,Derrick Planter,8,,normal,RSSSF
+2005-06-0093,Montego Bay United,Ricardo Geddes,49,,normal,RSSSF
+2005-06-0093,Montego Bay United,Ricardo Geddes,90,,normal,RSSSF
+2005-06-0093,Montego Bay United,Wilfred Smith,57,,normal,RSSSF
 2005-06-0094,Harbour View,Luton Shelton,,,normal,RSSSF
 2005-06-0094,Harbour View,Donald Stewart,,,normal,RSSSF
 2005-06-0094,Harbour View,Richard West,,,normal,RSSSF
@@ -1054,7 +1087,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0095,Waterhouse,Kevin Lamey,66,,normal,RSSSF
 2005-06-0095,Waterhouse,Kevin Lamey,78,,normal,RSSSF
 2005-06-0095,Waterhouse,Newton Sterling,73,,normal,RSSSF
-2005-06-0095,Village United,Jomo Gordon 45 date?,,,normal,RSSSF
+2005-06-0095,Village United,Jomo Gordon,45,,normal,RSSSF
 2005-06-0097,Constant Spring,Jermaine Richards,57,,normal,RSSSF
 2005-06-0097,Constant Spring,Christopher Currie,71,,normal,RSSSF
 2005-06-0097,Waterhouse,Irvino English,84,,normal,RSSSF
@@ -1082,7 +1115,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0105,Wadadah,Rohan Reid,65,,normal,RSSSF
 2005-06-0105,Wadadah,Rohan Reid,75,,normal,RSSSF
 2005-06-0105,Portmore United,Kevin Deerr,16,,normal,RSSSF
-2005-06-0106,Constant Spring,Jermaine Benjamin 90+,,,normal,RSSSF
+2005-06-0106,Constant Spring,Jermaine Benjamin,90,,normal,RSSSF
 2005-06-0107,Harbour View,Nicholas Dodd,16,,normal,RSSSF
 2005-06-0107,Harbour View,Richard West,78,,normal,RSSSF
 2005-06-0107,Village United,Newton Sterling,4,,normal,RSSSF
@@ -1093,6 +1126,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0110,Portmore United,Kevin Deerr,24,,normal,RSSSF
 2005-06-0110,Portmore United,Kevin Deerr,65,,normal,RSSSF
 2005-06-0110,Portmore United,Anthony Bennett,89,,normal,RSSSF
+2005-06-0111,Arnett Gardens,Kwame Richardson,61,,normal,RSSSF
+2005-06-0111,Arnett Gardens,Kwame Richardson,90,,normal,RSSSF
+2005-06-0111,Wadadah,Rohan Reid,84,,normal,RSSSF
+2005-06-0111,Wadadah,Jermaine Anderson,89,,normal,RSSSF
 2005-06-0112,Montego Bay United,Wilfred Smith,61,,normal,RSSSF
 2005-06-0112,Montego Bay United,Wilfred Smith,73,,normal,RSSSF
 2005-06-0112,Montego Bay United,Delroy Ellis,16,,normal,RSSSF
@@ -1108,12 +1145,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0002,Montego Bay United,Kemar James,28,,normal,RSSSF
 2006-07-0002,Montego Bay United,Delroy Ellis,71,,normal,RSSSF
 2006-07-0003,Waterhouse,Roberto Fletcher,52,,normal,RSSSF
-2006-07-0003,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2006-07-0003,Waterhouse,Kevin Lamey,90,,normal,RSSSF
 2006-07-0004,Reno,Nicholy Finlayson,61,,normal,RSSSF
 2006-07-0004,Reno,Kevon Grant,81,,normal,RSSSF
 2006-07-0005,Wadadah,Sean Thorpe,23,,normal,RSSSF
 2006-07-0005,Wadadah,Rohan Reid,62,,normal,RSSSF
-2006-07-0005,Wadadah,Raphael Palmer 90+,,,normal,RSSSF
+2006-07-0005,Wadadah,Raphael Palmer,90,,normal,RSSSF
 2006-07-0005,Arnett Gardens,Marcelino Blackburn,9,,normal,RSSSF
 2006-07-0006,Harbour View,Nicholas Dodd,9,,normal,RSSSF
 2006-07-0006,Harbour View,Kemar Petrekin,46,,normal,RSSSF
@@ -1158,7 +1195,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0024,Boys' Town,Asrick Samuels,51,,normal,RSSSF
 2006-07-0024,Boys' Town,George Vernal,59,,normal,RSSSF
 2006-07-0025,Village United,Jamie Ramsey,44,,normal,RSSSF
-2006-07-0025,Waterhouse,Weston Forrest 90+,,,normal,RSSSF
+2006-07-0025,Waterhouse,Weston Forrest,90,,normal,RSSSF
 2006-07-0026,Boys' Town,George Vernal,65,,normal,RSSSF
 2006-07-0026,Boys' Town,George Vernal,74,,normal,RSSSF
 2006-07-0026,Boys' Town,Michael Campbell,79,,normal,RSSSF
@@ -1172,7 +1209,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0028,Arnett Gardens,Jonathan Williams,39,,normal,RSSSF
 2006-07-0028,Arnett Gardens,Leon Strickland,65,,normal,RSSSF
 2006-07-0028,Arnett Gardens,Leon Strickland,81,,normal,RSSSF
-2006-07-0028,Arnett Gardens,Kevin Wilson 90+,,,normal,RSSSF
+2006-07-0028,Arnett Gardens,Kevin Wilson,90,,normal,RSSSF
 2006-07-0030,Harbour View,Greg Taylor,22,,normal,RSSSF
 2006-07-0030,Harbour View,Kavin Bryan,71,,normal,RSSSF
 2006-07-0031,Reno,Kendrie Quarrie,35,,normal,RSSSF
@@ -1208,10 +1245,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0040,Reno,Ricardo Scott,68,,normal,RSSSF
 2006-07-0041,Harbour View,Lovel Palmer,11,,normal,RSSSF
 2006-07-0041,Village United,Omar Allen,65,,normal,RSSSF
-2006-07-0041,Village United,Luke Tate 90+,,,normal,RSSSF
+2006-07-0041,Village United,Luke Tate,90,,normal,RSSSF
 2006-07-0042,Waterhouse,Irvino English,34,,normal,RSSSF
 2006-07-0042,Waterhouse,Irvino English,75,,normal,RSSSF
-2006-07-0042,Waterhouse,Demar Phillips 90+,,,normal,RSSSF
+2006-07-0042,Waterhouse,Demar Phillips,90,,normal,RSSSF
 2006-07-0043,Reno,Recardo Scott,65,,normal,RSSSF
 2006-07-0043,Waterhouse,Brian Wollaston,16,,normal,RSSSF
 2006-07-0044,Arnett Gardens,Kevin Wilson,50,,normal,RSSSF
@@ -1227,7 +1264,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0048,Harbour View,Gregg Taylor,76,,normal,RSSSF
 2006-07-0048,Harbour View,Loxley Thomas,67,,penalti,RSSSF
 2006-07-0048,Wadadah,Andre Reid,51,,normal,RSSSF
-2006-07-0048,Wadadah,Christopher Currie 90+,,,normal,RSSSF
+2006-07-0048,Wadadah,Christopher Currie,90,,normal,RSSSF
 2006-07-0049,Portmore United,Dwayne Holness,58,,contra,RSSSF
 2006-07-0050,Boys' Town,Peter Keyes,48,,normal,RSSSF
 2006-07-0051,Tivoli Gardens,Fabian Davis,89,,normal,RSSSF
@@ -1254,7 +1291,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0060,Waterhouse,Demar Phillips,54,,normal,RSSSF
 2006-07-0060,Waterhouse,Damion Williams,83,,normal,RSSSF
 2006-07-0060,Waterhouse,Damion Williams,87,,normal,RSSSF
-2006-07-0060,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2006-07-0060,Waterhouse,Kevin Lamey,90,,normal,RSSSF
 2006-07-0060,Montego Bay United,Wilfred Smith,76,,normal,RSSSF
 2006-07-0061,Waterhouse,Damion Williams,79,,normal,RSSSF
 2006-07-0063,Tivoli Gardens,Derrick Planter,9,,normal,RSSSF
@@ -1269,6 +1306,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0065,Village United,Newton Sterling,6,,normal,RSSSF
 2006-07-0066,Montego Bay United,Norman Foster,14,,normal,RSSSF
 2006-07-0066,August Town,Zico Herrerra,41,,normal,RSSSF
+2006-07-0067,Reno,Nicholi Findlayson,30,,penalti,RSSSF
+2006-07-0067,Reno,Ricardo Scott,70,,normal,RSSSF
+2006-07-0067,Reno,Ricardo Scott,90,,normal,RSSSF
+2006-07-0067,Reno,Ricardo Scott,90,,normal,RSSSF
+2006-07-0067,Reno,Kirk Wright,82,,normal,RSSSF
 2006-07-0068,Tivoli Gardens,Horace Howell,61,,normal,RSSSF
 2006-07-0068,Tivoli Gardens,Roland Dean,90,,normal,RSSSF
 2006-07-0068,Boys' Town,Peter Keyes,2,,normal,RSSSF
@@ -1311,11 +1353,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0086,Harbour View,Kavin Bryan,29,,normal,RSSSF
 2006-07-0086,Harbour View,Gregg Taylor,41,,normal,RSSSF
 2006-07-0086,Montego Bay United,Wilfred Smith,81,,normal,RSSSF
-2006-07-0087,Tivoli Gardens,Jermaine Taylor 61] unidentified source,,,normal,RSSSF
+2006-07-0087,Tivoli Gardens,Jermaine Taylor,61,,normal,RSSSF
 2006-07-0088,Waterhouse,Roberto Fletcher,53,,normal,RSSSF
 2006-07-0088,Waterhouse,Irvino English,63,,normal,RSSSF
 2006-07-0088,Waterhouse,Kirk Ramsey,80,,normal,RSSSF
-2006-07-0088,Waterhouse,Kevin Lamey 90+,,,normal,RSSSF
+2006-07-0088,Waterhouse,Kevin Lamey,90,,normal,RSSSF
 2006-07-0089,Boys' Town,Fabion Watkins,84,,penalti,RSSSF
 2006-07-0089,Reno,Kendrick Quarrie,74,,normal,RSSSF
 2006-07-0090,August Town,Daniel Shaw,29,,normal,RSSSF
@@ -1328,7 +1370,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0094,Portmore United,Demar Stewart,36,,normal,RSSSF
 2006-07-0094,Portmore United,Kevin Deerr,42,,normal,RSSSF
 2006-07-0094,Portmore United,Bryan Bayliss,59,,normal,RSSSF
-2006-07-0094,Portmore United,Carlington Smith 90+,,,normal,RSSSF
+2006-07-0094,Portmore United,Carlington Smith,90,,normal,RSSSF
 2006-07-0094,Wadadah,Jermaine Anderson,76,,normal,RSSSF
 2006-07-0095,August Town,Gary Brooks,69,,normal,RSSSF
 2006-07-0095,August Town,Daniel Shaw,86,,penalti,RSSSF
@@ -1370,7 +1412,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0113,Boys' Town,George Vernal,63,,normal,RSSSF
 2006-07-0113,Village United,Newton Sterling,29,,normal,RSSSF
 2006-07-0113,Village United,Kristopher Stone,61,,normal,RSSSF
-2006-07-0114,Harbour View,Fabian Taylor 90+,,,normal,RSSSF
+2006-07-0114,Harbour View,Fabian Taylor,90,,normal,RSSSF
 2006-07-0115,Village United,Kristopher Stone,24,,normal,RSSSF
 2006-07-0115,Tivoli Gardens,Roland Dean,9,,normal,RSSSF
 2006-07-0116,August Town,Gary Brooks,7,,normal,RSSSF
@@ -1488,7 +1530,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0169,Arnett Gardens,Kwame Richardson,21,,normal,RSSSF
 2006-07-0169,August Town,Kadian Lecky,2,,normal,RSSSF
 2006-07-0169,August Town,Zico Herrera,61,,normal,RSSSF
-2006-07-0169,August Town,Tafari O'Connor 90+,,,normal,RSSSF
+2006-07-0169,August Town,Tafari O'Connor,90,,normal,RSSSF
 2006-07-0170,Harbour View,Kemeel Wolfe,9,,normal,RSSSF
 2006-07-0170,Harbour View,Christopher Harvey,30,,normal,RSSSF
 2006-07-0170,Harbour View,Kavin Bryan,64,,normal,RSSSF
@@ -1562,7 +1604,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0194,Waterhouse,Sean Coleman,90,,normal,RSSSF
 2006-07-0195,Portmore United,Oneil McDonald,66,,normal,RSSSF
 2006-07-0195,Portmore United,Oneil McDonald,90,,normal,RSSSF
-2006-07-0195,Montego Bay United,Calvert Louden 90+,,,normal,RSSSF
+2006-07-0195,Montego Bay United,Calvert Louden,90,,normal,RSSSF
 2006-07-0196,Tivoli Gardens,Navion Boyd,20,,normal,RSSSF
 2006-07-0196,Tivoli Gardens,Navion Boyd,48,,normal,RSSSF
 2006-07-0196,Tivoli Gardens,Navion Boyd,87,,normal,RSSSF
@@ -1754,7 +1796,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0076,Tivoli Gardens,Navion Boyd,80,,normal,RSSSF
 2007-08-0077,Village United,Troy Smith,77,,normal,RSSSF
 2007-08-0077,Village United,Omar Allen,90,,normal,RSSSF
-2007-08-0078,Boys' Town,Denzil Watson 90+,,,normal,RSSSF
+2007-08-0078,Boys' Town,Denzil Watson,90,,normal,RSSSF
 2007-08-0079,Waterhouse,Brian Wollaston,51,,normal,RSSSF
 2007-08-0079,Waterhouse,Irvino English,73,,normal,RSSSF
 2007-08-0079,Arnett Gardens,Horace Sharpe,57,,normal,RSSSF
@@ -1774,7 +1816,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0088,August Town,Shawn Henry,58,,normal,RSSSF
 2007-08-0088,August Town,Daniel Shaw,71,,normal,RSSSF
 2007-08-0088,Village United,Troy Dawes,51,,normal,RSSSF
-2007-08-0088,Village United,Fabian Dawkins (Newton Sterling?,67,,normal,RSSSF
+2007-08-0088,Village United,Fabian Dawkins,67,,normal,RSSSF
 2007-08-0089,Montego Bay United,Stephen Irvin,58,,normal,RSSSF
 2007-08-0089,Montego Bay United,Keniel Moodie,78,,normal,RSSSF
 2007-08-0089,Saint George's,Damion Reid,30,,normal,RSSSF
@@ -1786,14 +1828,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0093,Saint George's,Damion Harwood,63,,normal,RSSSF
 2007-08-0093,Saint George's,Richardo Watson,90,,normal,RSSSF
 2007-08-0093,Portmore United,Fabian Davis,45,,normal,RSSSF
-2007-08-0094,Tivoli Gardens,Christopher Jackson 90+,,,normal,RSSSF
+2007-08-0094,Tivoli Gardens,Christopher Jackson,90,,normal,RSSSF
 2007-08-0096,Waterhouse,Weston Forrest,84,,normal,RSSSF
 2007-08-0097,Portmore United,Steven Morrisey,2,,normal,RSSSF
 2007-08-0097,Portmore United,Steven Morrisey,90,,normal,RSSSF
 2007-08-0098,Reno,Nicholy Finlayson,68,,penalti,RSSSF
 2007-08-0098,Tivoli Gardens,Navion Boyd,34,,normal,RSSSF
 2007-08-0098,Tivoli Gardens,Roberto Fletcher,54,,normal,RSSSF
-2007-08-0098,Tivoli Gardens,Orane Simpson 90+,,,normal,RSSSF
+2007-08-0098,Tivoli Gardens,Orane Simpson,90,,normal,RSSSF
 2007-08-0099,Sporting Central Academy,Sean Coleman,38,,normal,RSSSF
 2007-08-0099,Sporting Central Academy,Hugan Grey,51,,normal,RSSSF
 2007-08-0099,Sporting Central Academy,Tennyson Smith,77,,normal,RSSSF
@@ -1980,7 +2022,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0182,Reno,Nicholy Findlayson,90,,penalti,RSSSF
 2007-08-0182,August Town,Mitchly Waul,71,,normal,RSSSF
 2007-08-0182,August Town,Jermaine Simpson,75,,normal,RSSSF
-2007-08-0184,Waterhouse,Jonathan Williams 90+,,,normal,RSSSF
+2007-08-0184,Waterhouse,Jonathan Williams,90,,normal,RSSSF
 2007-08-0184,Saint George's,Denroy Dennis,49,,normal,RSSSF
 2007-08-0185,Tivoli Gardens,Kevin Blackford,64,,normal,RSSSF
 2007-08-0185,Boys' Town,George Vernal,51,,normal,RSSSF
@@ -2037,13 +2079,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0213,Village United,Ricardo Reid,83,,normal,RSSSF
 2007-08-0214,Montego Bay United,Delroy Ellis,22,,penalti,RSSSF
 2007-08-0214,Arnett Gardens,Horace Sharpe,17,,penalti,RSSSF
-2007-08-0214,Arnett Gardens,Andrew Phang 90+,,,normal,RSSSF
+2007-08-0214,Arnett Gardens,Andrew Phang,90,,normal,RSSSF
 2007-08-0215,Saint George's,Denroy Dennis,33,,normal,RSSSF
-2007-08-0216,Boys' Town,Carlton Young 90+,,,normal,RSSSF
+2007-08-0216,Boys' Town,Carlton Young,90,,normal,RSSSF
 2007-08-0216,Portmore United,Michael Binns,1,,normal,RSSSF
 2007-08-0216,Portmore United,Ricardo Cousins,21,,normal,RSSSF
 2007-08-0217,Waterhouse,Vincent Earle,81,,penalti,RSSSF
-2007-08-0217,Harbour View,Rafeik Thomas 90+pen,,,normal,RSSSF
+2007-08-0217,Harbour View,Rafeik Thomas,90,,penalti,RSSSF
 2007-08-0218,Sporting Central Academy,Hughan Gray,35,,normal,RSSSF
 2007-08-0219,Boys' Town,Shawn McKoy,21,,normal,RSSSF
 2007-08-0219,Boys' Town,Xavean Virgo,55,,normal,RSSSF
@@ -2305,7 +2347,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0120,Waterhouse,Kevin Lamey,80,,normal,RSSSF
 2009-10-0120,Waterhouse,Jonathan Williams,90,2,normal,RSSSF
 2009-10-0120,Sporting Central Academy,Demarley Samuels,38,,normal,RSSSF
-2009-10-0121,Arnett Gardens,Kevin Wilson 90+,,,normal,RSSSF
+2009-10-0121,Arnett Gardens,Kevin Wilson,90,,normal,RSSSF
 2009-10-0121,Humble Lion,Narado Brown,60,,normal,RSSSF
 2009-10-0122,August Town,Kemar Cockburn,45,,normal,RSSSF
 2009-10-0124,Village United,Dino Williams,74,,normal,RSSSF
@@ -2415,7 +2457,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0181,Village United,Dino Williams,32,,normal,RSSSF
 2009-10-0181,Village United,Troy Smith,69,,penalti,RSSSF
 2009-10-0181,Arnett Gardens,Kevin Wilson,13,,penalti,RSSSF
-2009-10-0181,Arnett Gardens,Newton Sterling 1-2,,,normal,RSSSF
+2009-10-0181,Arnett Gardens,Newton Sterling,,,normal,RSSSF
 2009-10-0182,Boys' Town,Dean Thompson,64,,normal,RSSSF
 2009-10-0183,Harbour View,Rafeik Thomas,4,,normal,RSSSF
 2009-10-0183,Humble Lion,Roberto Fletcher,22,,normal,RSSSF
@@ -2438,7 +2480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0194,Harbour View,Jahmali Spence,90,4,normal,RSSSF
 2009-10-0194,Arnett Gardens,Newton Sterling,33,,normal,RSSSF
 2009-10-0196,Portmore United,Carlington Smith,31,,normal,RSSSF
-2009-10-0197,Sporting Central Academy,Andre Allen 31s,,,normal,RSSSF
+2009-10-0197,Sporting Central Academy,Andre Allen,31,,normal,RSSSF
 2009-10-0197,Sporting Central Academy,JeVaughn Watson,61,,normal,RSSSF
 2009-10-0197,Sporting Central Academy,François Swaby,73,,normal,RSSSF
 2009-10-0197,Sporting Central Academy,LeVaughn Williams,83,,normal,RSSSF

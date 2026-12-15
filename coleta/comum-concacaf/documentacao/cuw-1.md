@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 96, de 1921 a 2025/26; 60 sem jogos.
-- **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 974 (12%); **cartões:** 0.
+- **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 964 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** sim; **último commit do pacote:** 95bc8581.
+- **No banco:** sim; **último commit do pacote:** 296d91d0.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -53,15 +53,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1920s | 9 | 54 | 72% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
+| 1920s | 9 | 54 | 46% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 10 | 108 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1950s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 1960s | 10 | 242 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 242 | 99% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 8 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1071 | 99% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 10 | 1071 | 96% | 0% | 99% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 10 | 1010 | 100% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 4 | 407 | 100% | 0% | 99% | 0% | 0% | 0% | 22% | 0.0 |
 

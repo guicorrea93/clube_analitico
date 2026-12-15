@@ -46,20 +46,20 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 | 2001 | 16 | 0 (0) | 0 | 0 | 0 / 0 | FICA | RSSSF (haiti01) |
 | 2002 Ouverture | 16 | 113 (112) | 195 | 1 | 1 / 0 | Roulado | RSSSF (haiti02) |
 | 2002 Clôture | 16 | 122 (120) | 261 | 1 | 1 / 0 | Racing Club Haïtien | RSSSF (haiti02) |
-| 2003 Ouverture | 16 | 125 (122) | 203 | 2 | 0 / 1 | Don Bosco | RSSSF (haiti03 + jogos da fase final) |
+| 2003 Ouverture | 16 | 125 (122) | 203 | 0 | 0 / 1 | Don Bosco | RSSSF (haiti03 + jogos da fase final) |
 | 2003 Clôture | 16 | 119 (119) | 206 | 0 | 0 / 1 | Roulado | RSSSF (haiti03) |
 | 2004/05 Ouverture | 16 | 120 (120) | 210 | 0 | 1 / 0 | AS Mirebalais | RSSSF (haiti05) |
 | 2004/05 Fermeture | 16 | 122 (120) | 253 | 0 | 1 / 0 | Baltimore | RSSSF (haiti05) |
 | 2005/06 Ouverture | 16 | 120 (120) | 204 | 16 | 1 / 0 | Baltimore | RSSSF (haiti06) |
 | 2005/06 Fermeture | 16 | 120 (120) | 240 | 67 | 0 / 1 | Aigle Noir | RSSSF (haiti06) |
-| 2005/06 Troisième phase | 16 | 122 (120) | 232 | 1 | 1 / 0 | Aigle Noir | RSSSF (haiti06) |
+| 2005/06 Troisième phase | 16 | 122 (120) | 232 | 0 | 1 / 0 | Aigle Noir | RSSSF (haiti06) |
 | 2007 Ouverture | 16 | 121 (120) | 206 | 0 | 1 / 0 | Baltimore | RSSSF (haiti07) |
-| 2007 Fermeture | 16 | 120 (120) | 215 | 120 | 1 / 0 | Cavaly | RSSSF (haiti07) |
+| 2007 Fermeture | 16 | 120 (120) | 215 | 119 | 1 / 0 | Cavaly | RSSSF (haiti07) |
 | 2008 Ouverture | 14 | 93 (91) | 137 | 129 | 1 / 0 | Tempête | RSSSF (haiti08) |
 | 2008 Fermeture | 14 | 91 (91) | 169 | 123 | 1 / 0 | Racing des Gonaïves | RSSSF (haiti08) |
 | 2009 Ouverture | 16 | 121 (120) | 204 | 161 | 1 / 0 | Tempête | RSSSF (haiti09) |
 | 2009 Clôture | 16 | 122 (120) | 205 | 131 | 1 / 0 | Racing Club Haïtien | RSSSF (haiti09) |
-| 2010/11 Ouverture | 16 | 121 (120) | 193 | 110 | 1 / 0 | Tempête | RSSSF (haiti2010) |
+| 2010/11 Ouverture | 16 | 121 (120) | 193 | 111 | 1 / 0 | Tempête | RSSSF (haiti2010) |
 | 2010/11 Clôture | 16 | 120 (120) | 231 | 119 | 1 / 0 | Victory | RSSSF (haiti2010) |
 | 2011 Ouverture | 15 | 0 (0) | 0 | 0 | 0 / 0 | Baltimore | RSSSF (haiti2011) |
 | 2011 Clôture | 15 | 0 (0) | 0 | 0 | 0 / 0 | Tempête | RSSSF (haiti2011) |
@@ -226,14 +226,14 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 - tabela publicada x jogos — haiti03:18: Cavaly tabela [15, 9, 3, 3, 13, 9] jogos [13, 8, 3, 2, 12, 6] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — haiti03:18: AS Capoise tabela [15, 6, 6, 3, 15, 9] jogos [14, 5, 6, 3, 12, 9] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — haiti03:18: Violette tabela [15, 6, 4, 5, 14, 12] jogos [14, 6, 4, 4, 13, 10] — a diferença vem de Violette x Roulado (2003-03-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — haiti03:18: Valencia de Léogâne tabela [15, 4, 5, 6, 12, 15] jogos [13, 4, 4, 5, 12, 14] — a diferença vem de Valencia de Léogâne x Roulado (2003-04-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — haiti03:18: Valencia de Léogâne tabela [15, 4, 5, 6, 12, 15] jogos [13, 4, 4, 5, 12, 14] — a diferença vem de Valencia de Léogâne x Roulado (2003-04-06), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — haiti03:18: Roulado tabela [15, 3, 7, 5, 8, 12] jogos [13, 2, 6, 5, 6, 11] — a diferença vem de Violette x Roulado (2003-03-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - não jogado — Valencia de Léogâne Cavaly (2003-03-01): annulled; originally 0-1 but Cavaly
 - não jogado — Valencia de Léogâne Cavaly (2003-05-17): eventually win for Cavaly, presumably
 - abandonado/suspenso, sem valer — Violette Roulado (2003-03-23): annulled; originally 1-2 but Roulado Mar 30]                             fielded suspended players with the
 - não jogado — Violette Roulado (2003-05-20): eventually win for Roulado, presumably; jogo repetido (o primeiro foi suspenso)
 - não jogado — AS Capoise Cavaly (2003-04-05): awarded 3-0 as Cavaly did not show,
-- anulado — Valencia de Léogâne 0-0 Roulado (2003-04-05): award later annulled]
+- anulado — Valencia de Léogâne 0-0 Roulado (2003-04-06): award later annulled]
 - não jogado — AS Capoise Cavaly (2003-05-20): eventually win for Capoise, presumably
 
 ### 2003 Clôture
@@ -312,8 +312,8 @@ Gerado por `python coleta/hai-1/importar.py`. Pacote em `data/coleta/hai-1/pacot
 ### 2009 Ouverture
 
 - decidido fora de campo — Victory Violette (2009-04-09): awarded 0-3; field not
-- decidido fora de campo — Aigle Noir AS Capoise (2009-04-09): awarded 3-0; ASC dns; home
-- decidido fora de campo — AS Mirebalais ASPDIF (2009-04-09): awarded 3-0; ASPDIF dns
+- decidido fora de campo — Aigle Noir AS Capoise (2009-04-10): awarded 3-0; ASC dns; home
+- decidido fora de campo — AS Mirebalais ASPDIF (2009-04-12): awarded 3-0; ASPDIF dns
 - abandonado/suspenso, sem valer — Aigle Noir Cavaly (2009-05-13): abandoned at 0-0 due to
 - decidido fora de campo — JS Capoise Violette (2009-04-30): awarded 3-0; Violette showed
 - decidido fora de campo — AS Saint-Louis du Nord ASPDIF (2009-06-14): awarded 3-0; abandoned at 1-0,
