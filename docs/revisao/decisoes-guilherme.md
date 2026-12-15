@@ -143,6 +143,16 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   ("Jogaram nesta edição, fora da classificação final"), com a nota "Classificação parcial" (PN4-018).
 - **D-39:** 2. "Títulos por região" fora do Brasil (PN4-015).
 
+## Respostas do Guilherme (15/12/2026)
+
+- **Pas Hamedan (IRN1-007, RC5-120):** o Pas Hamedan da fase regional de 1970/71 e 1971/72 e o Pas Hamedan atual (formado
+  em 09/06/2007 com o time do Pas Tehran) ficam **separados**: "Pas Hamedan (1970)", no padrão do "Paykan (1967)". Nenhuma
+  fonte liga os dois (o "fundado em 1953" da Wikipédia fa é o ano do Pas Tehran; o artigo está na categoria "fundados em
+  2007"; Wikipédia en e Hamshahri de 02/09/2007). A junção feita pela coleta Ásia em e0afcd3a como "decisão do Guilherme
+  de 15/12" fica desfeita. A decisão de 02/12 (Pas Tehran ≠ Pas Hamedan) continua valendo.
+
+Nenhuma decisão esperando resposta.
+
 ## ERRADO NO AR (03/12/2026)
 
 Altos abertos no `achados.csv` que aparecem no site hoje (depois da reconferência e da 4ª rodada).

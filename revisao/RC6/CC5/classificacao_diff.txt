@@ -1,0 +1,191 @@
+===== pan-1 classificação =====
+  rebaixados (situação ou observação): 14 -> 19
+    PERDEU rebaixado: ('2010 Clausura', 'Atlético Veragüense') 
+    novo rebaixado: ('1996/97', 'Cosmos') pos 12 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011 Clausura', 'Atlético Veragüense') pos 6 sit 'rebaixado' obs ''
+    novo rebaixado: ('2012 Clausura', 'Colón C-3') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('2014 Clausura', 'Río Abajo') pos 2 sit 'vice' obs 'rebaixado'
+    novo rebaixado: ('2015 Clausura', 'CAI La Chorrera') pos 2 sit 'vice' obs 'rebaixado'
+    novo rebaixado: ('2025 Clausura', 'SD Atlético Nacional de Panamá') pos 10 sit 'rebaixado' obs ''
+  ~ ('1996/97', 'Cosmos'): situacao ''->'rebaixado'
+  ~ ('1996/97', 'San Francisco'): posicao '5'->'4'
+  ~ ('1996/97', 'Árabe Unido'): posicao '4'->'5'
+  ~ ('2010 Clausura', 'Atlético Veragüense'): situacao 'rebaixado'->''
+  ~ ('2011 Clausura', 'Atlético Veragüense'): situacao ''->'rebaixado'
+  ~ ('2012 Clausura', 'Colón C-3'): situacao ''->'rebaixado'
+  ~ ('2025 Clausura', 'SD Atlético Nacional de Panamá'): situacao ''->'rebaixado'
+===== jam-1 classificação =====
+  rebaixados (situação ou observação): 48 -> 50
+    novo rebaixado: ('2009/10', 'August Town') pos 12 sit 'rebaixado' obs ''
+    novo rebaixado: ('2009/10', 'Rivoli United') pos 10 sit 'rebaixado' obs ''
+  ~ ('2000/01', 'Arnett Gardens'): jogos '33'->'32'; vitorias '13'->'12'; gols_pro '43'->'41'; gols_contra '33'->'32'; pontos '52'->'49'
+  ~ ('2000/01', 'Harbour View'): jogos '31'->'29'; vitorias '16'->'15'; derrotas '6'->'5'; gols_pro '44'->'42'; gols_contra '25'->'23'; pontos '61'->'58'
+  ~ ('2000/01', 'Waterhouse'): jogos '33'->'32'; derrotas '10'->'9'; gols_contra '28'->'27'
+  ~ ('2001/02', 'Arnett Gardens'): jogos '33'->'32'; vitorias '14'->'13'; gols_pro '44'->'39'; gols_contra '27'->'26'; pontos '57'->'54'
+  ~ ('2001/02', 'Constant Spring'): jogos '29'->'28'; derrotas '9'->'8'; gols_pro '36'->'35'; gols_contra '44'->'39'
+  ~ ('2001/02', 'Harbour View'): jogos '31'->'30'; vitorias '14'->'13'; gols_pro '49'->'48'; pontos '52'->'49'
+  ~ ('2001/02', 'Tivoli Gardens'): jogos '31'->'30'; derrotas '9'->'8'; gols_contra '30'->'29'
+  ~ ('2002/03', 'Arnett Gardens'): jogos '36'->'35'; vitorias '18'->'17'; gols_pro '59'->'57'; gols_contra '33'->'32'; pontos '70'->'67'
+  ~ ('2002/03', 'Harbour View'): jogos '35'->'34'; derrotas '10'->'9'; gols_pro '71'->'70'; gols_contra '43'->'41'
+  ~ ('2003/04', 'Harbour View'): jogos '37'->'36'; derrotas '8'->'7'; gols_pro '63'->'62'; gols_contra '36'->'34'
+  ~ ('2003/04', 'Rivoli United'): jogos '33'->'32'; derrotas '7'->'6'; gols_pro '45'->'43'; gols_contra '37'->'34'
+  ~ ('2003/04', 'Tivoli Gardens'): jogos '37'->'36'; vitorias '25'->'24'; gols_pro '62'->'59'; gols_contra '30'->'28'; pontos '82'->'79'
+  ~ ('2003/04', 'Waterhouse'): jogos '33'->'32'; vitorias '15'->'13'; empates '8'->'9'; gols_pro '48'->'44'; gols_contra '36'->'35'; pontos '56'->'51'
+  ~ ('2004/05', 'Harbour View'): jogos '36'->'35'; vitorias '23'->'22'; gols_pro '63'->'62'; pontos '77'->'74'
+  ~ ('2004/05', 'Portmore United'): jogos '38'->'37'; empates '11'->'10'; gols_pro '65'->'64'; gols_contra '23'->'22'; pontos '77'->'76'
+  ~ ('2004/05', 'Waterhouse'): jogos '37'->'35'; empates '10'->'9'; derrotas '7'->'6'; gols_pro '59'->'58'; gols_contra '33'->'31'; pontos '72'->'71'
+  ~ ('2007/08', 'Portmore United'): jogos '39'->'38'; vitorias '22'->'21'; gols_pro '57'->'56'; pontos '78'->'75'
+  ~ ('2007/08', 'Tivoli Gardens'): jogos '40'->'38'; derrotas '14'->'12'; gols_contra '43'->'41'
+  ~ ('2007/08', 'Waterhouse'): jogos '39'->'38'; vitorias '11'->'10'; gols_pro '45'->'44'; pontos '50'->'47'
+  ~ ('2008/09', "Boys' Town"): jogos '39'->'38'; derrotas '14'->'13'; gols_pro '59'->'58'; gols_contra '51'->'49'
+  ~ ('2008/09', 'Harbour View'): jogos '39'->'38'; vitorias '19'->'18'; gols_pro '50'->'48'; gols_contra '24'->'23'; pontos '72'->'69'
+  ~ ('2008/09', 'Portmore United'): jogos '39'->'38'; vitorias '21'->'20'; gols_pro '46'->'44'; gols_contra '22'->'21'; pontos '75'->'72'
+  ~ ('2008/09', 'Tivoli Gardens'): jogos '39'->'38'; derrotas '9'->'8'; gols_pro '55'->'54'; gols_contra '32'->'30'
+  ~ ('2009/10', 'August Town'): situacao ''->'rebaixado'
+  ~ ('2009/10', 'Harbour View'): jogos '39'->'38'; vitorias '24'->'23'; gols_pro '54'->'53'; pontos '80'->'77'
+  ~ ('2009/10', 'Rivoli United'): situacao ''->'rebaixado'
+  ~ ('2009/10', "Saint George's"): jogos '39'->'38'; derrotas '13'->'12'; gols_contra '40'->'38'
+  ~ ('2009/10', 'Tivoli Gardens'): jogos '39'->'38'; vitorias '19'->'18'; gols_pro '60'->'58'; pontos '69'->'66'
+  ~ ('2009/10', 'Waterhouse'): jogos '39'->'38'; derrotas '13'->'12'; gols_contra '36'->'35'
+  ~ ('2010/11', 'Portmore United'): jogos '39'->'38'; vitorias '13'->'12'; gols_pro '32'->'31'; pontos '51'->'48'
+  ~ ('2010/11', 'Sporting Central Academy'): jogos '39'->'38'; derrotas '14'->'13'; gols_contra '37'->'36'
+  ~ ('2010/11', 'Tivoli Gardens'): jogos '39'->'38'; vitorias '21'->'20'; gols_pro '57'->'52'; gols_contra '28'->'27'; pontos '75'->'72'
+  ~ ('2010/11', 'Waterhouse'): jogos '39'->'38'; derrotas '16'->'15'; gols_pro '39'->'38'; gols_contra '40'->'35'
+  ~ ('2012/13', 'Arnett Gardens'): posicao '5'->'4'
+  ~ ('2012/13', "Boys' Town"): posicao '3'->'5'; jogos '39'->'38'; vitorias '17'->'16'; gols_pro '48'->'46'; pontos '60'->'57'
+  ~ ('2012/13', 'Cavalier'): jogos '39'->'38'; derrotas '16'->'15'; gols_contra '42'->'40'
+  ~ ('2012/13', 'Harbour View'): jogos '40'->'38'; vitorias '21'->'20'; derrotas '6'->'5'; gols_pro '52'->'50'; gols_contra '20'->'18'; pontos '76'->'73'
+  ~ ('2012/13', 'Portmore United'): posicao '4'->'3'
+===== tri-1 classificação =====
+  rebaixados (situação ou observação): 3 -> 3
+===== sur-1 classificação =====
+  rebaixados (situação ou observação): 40 -> 71
+    novo rebaixado: ('1926', 'Excelsior de Paramaribo') pos 6 sit 'rebaixado' obs ''
+    novo rebaixado: ('1926', 'Transvaal de Paramaribo') pos 5 sit 'rebaixado' obs ''
+    novo rebaixado: ('1950/51', 'P.V.V.') pos 7 sit 'rebaixado' obs ''
+    novo rebaixado: ('1955/56', 'N.A.K.S.') pos 7 sit 'rebaixado' obs ''
+    novo rebaixado: ('1955/56', 'P.V.V.') pos 8 sit 'rebaixado' obs ''
+    novo rebaixado: ('1961', 'De Ster') pos 9 sit 'rebaixado' obs 'punição/bônus de pontos (tabela publicada)'
+    novo rebaixado: ('1962', 'Uruguay') pos 8 sit 'rebaixado' obs ''
+    novo rebaixado: ('1970', 'Funmakers') pos 8 sit 'rebaixado' obs ''
+    novo rebaixado: ('1971', 'Jai Hind') pos 7 sit 'rebaixado' obs ''
+    novo rebaixado: ('1973/74', 'Coronie Boys') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('1973/74', 'Funmakers') pos 10 sit 'rebaixado' obs ''
+    novo rebaixado: ('1974', 'Indramaju') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('1974', 'M.V.V. de Paramaribo') pos 8 sit 'rebaixado' obs ''
+    novo rebaixado: ('1976/77', 'Fortuna') pos 10 sit 'rebaixado' obs ''
+    novo rebaixado: ('1976/77', 'Jai Hind') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('1977/78', 'Coronie Boys') pos 6 sit 'rebaixado' obs ''
+    novo rebaixado: ('1992/93', 'Tuna') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('1994/95', 'P.V.V.') pos 10 sit 'rebaixado' obs ''
+    novo rebaixado: ('1994/95', 'Road') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('1995/96', 'Boxel') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('2002/03', 'Kamal Dewaker') pos 12 sit 'rebaixado' obs ''
+    novo rebaixado: ('2002/03', 'S.N.L.') pos 13 sit 'rebaixado' obs ''
+    novo rebaixado: ('2005/06', 'Randjiet Boys') pos 12 sit 'rebaixado' obs ''
+    novo rebaixado: ('2007/08', 'Jai Hanuman') pos 10 sit 'rebaixado' obs ''
+    novo rebaixado: ('2007/08', 'Randjiet Boys') pos 11 sit 'rebaixado' obs ''
+    novo rebaixado: ('2008/09', 'Excelsior de Meerzorg') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('2009/10', 'Jai Hanuman') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('2010/11', 'The Brothers') pos 10 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011/12', 'Voorwaarts') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('2013/14', 'Boskamp') pos 9 sit 'rebaixado' obs ''
+    novo rebaixado: ('2014/15', 'Boma Star') pos 9 sit 'rebaixado' obs ''
+  + ('1926', 'Excelsior de Paramaribo') pos 6 j p rebaixado
+  ~ ('1926', 'Transvaal de Paramaribo'): situacao ''->'rebaixado'
+  ~ ('1950/51', 'P.V.V.'): situacao ''->'rebaixado'
+  ~ ('1955/56', 'N.A.K.S.'): situacao ''->'rebaixado'
+  ~ ('1955/56', 'P.V.V.'): situacao ''->'rebaixado'
+  + ('1956', 'Leo Victor') pos 5 j p 
+  + ('1956', 'M.V.V. de Paramaribo') pos 6 j p 
+  ~ ('1956', 'Robinhood'): jogos ''->'5'; vitorias ''->'5'; empates ''->'0'; derrotas ''->'0'; pontos ''->'10'; ajuste_pontos ''->'0'
+  + ('1956', 'Sonny Boys') pos 4 j p 
+  + ('1956', 'Transvaal de Paramaribo') pos 3 j p 
+  + ('1956', 'Voorwaarts') pos 2 5j 8p vice
+  + ('1957/58', 'Leo Victor') pos 6 j p 
+  + ('1957/58', 'M.V.V. de Paramaribo') pos 5 j p 
+  + ('1957/58', 'Sonny Boys') pos 4 j p 
+  + ('1957/58', 'Transvaal de Paramaribo') pos 3 j p 
+  ~ ('1960', 'Leo Victor'): posicao '1'->'2'; jogos '6'->'5'; vitorias '3'->'2'; gols_pro '18'->'11'; gols_contra '11'->'9'; pontos '8'->'6'
+  ~ ('1960', 'Robinhood'): posicao '2'->'1'; jogos '7'->'6'; derrotas '3'->'2'; gols_pro '21'->'19'; gols_contra '16'->'9'
+  ~ ('1961', 'De Ster'): jogos '8'->'16'; derrotas '7'->'15'; gols_pro '11'->'16'; gols_contra '29'->'72'; pontos '1'->'-1'; ajuste_pontos ''->'-2'; situacao ''->'rebaixado'
+  ~ ('1962', 'Uruguay'): situacao ''->'rebaixado'
+  ~ ('1969', 'Leo Victor'): posicao '4'->'3'
+  ~ ('1969', 'Robinhood'): posicao '3'->'4'
+  ~ ('1970', 'Funmakers'): situacao ''->'rebaixado'
+  ~ ('1971', 'Jai Hind'): situacao ''->'rebaixado'
+  - ('1973/74', 'Amarjoti') pos 4 2j 3p 
+  + ('1973/74', 'Coronie Boys') pos 9 18j 11p rebaixado
+  + ('1973/74', 'Funmakers') pos 10 18j 10p rebaixado
+  ~ ('1973/74', 'Jai Hind'): posicao '3'->'8'; jogos '2'->'18'; vitorias '1'->''; empates '1'->''; derrotas '0'->''; gols_pro '8'->''; gols_contra '4'->''; pontos '3'->'12'; ajuste_pontos '0'->''
+  + ('1973/74', 'Leo Victor') pos 5 18j 19p 
+  + ('1973/74', 'M.V.V. de Paramaribo') pos 3 18j 21p 
+  + ('1973/74', 'P.V.V.') pos 7 18j 14p 
+  - ('1973/74', 'Paramount') pos 5 2j 0p 
+  + ('1973/74', 'Tuna') pos 4 18j 20p 
+  + ('1973/74', 'Voorwaarts') pos 6 18j 18p 
+  ~ ('1974', 'Indramaju'): situacao ''->'rebaixado'
+  ~ ('1974', 'M.V.V. de Paramaribo'): situacao ''->'rebaixado'
+  ~ ('1975/76', 'Fortuna'): posicao '7'->'8'; jogos '8'->'9'; derrotas '4'->'5'; gols_pro '8'->'9'; gols_contra '11'->'17'
+  ~ ('1975/76', 'Santos de Nickerie'): jogos '7'->'9'; empates '1'->'2'; derrotas '6'->'7'; gols_pro '8'->'11'; gols_contra '15'->'22'; pontos '1'->'2'
+  ~ ('1975/76', 'Shanti Del'): posicao '8'->'9'; jogos '7'->'9'; derrotas '4'->'6'; gols_pro '8'->'11'; gols_contra '15'->'24'
+  ~ ('1975/76', 'Tuna'): posicao '9'->'7'; jogos '8'->'9'; vitorias '2'->'3'; gols_pro '10'->'12'; pontos '5'->'7'
+  + ('1976/77', 'Fortuna') pos 10 17j 10p rebaixado
+  + ('1976/77', 'Indramaju') pos 8 15j 11p 
+  + ('1976/77', 'Jai Hind') pos 9 17j 11p rebaixado
+  + ('1976/77', 'Leo Victor') pos 4 18j 17p 
+  + ('1976/77', 'Paloeloe') pos 7 17j 12p 
+  ~ ('1976/77', 'Robinhood'): jogos '18'->'15'; vitorias '15'->''; empates '1'->''; derrotas '2'->''; gols_pro '60'->''; gols_contra '9'->''; pontos '31'->'26'; ajuste_pontos '0'->''
+  + ('1976/77', 'Santos de Nickerie') pos 5 18j 17p 
+  + ('1976/77', 'Transvaal de Paramaribo') pos 3 15j 21p 
+  + ('1976/77', 'Tuna') pos 6 17j 14p 
+  ~ ('1976/77', 'Voorwaarts'): jogos ''->'16'; pontos ''->'24'
+  + ('1977/78', 'Coronie Boys') pos 6 6j 2p rebaixado
+  + ('1977/78', 'Indramaju') pos 4 7j 7p 
+  - ('1977/78', 'M.V.V. de Paramaribo') pos 4 6j 1p 
+  ~ ('1977/78', 'Robinhood'): jogos '6'->'7'; vitorias '2'->'4'; empates '1'->'3'; derrotas '3'->'0'; gols_pro '11'->'23'; gols_contra '7'->'8'; pontos '5'->'11'
+  ~ ('1977/78', 'Transvaal de Paramaribo'): jogos '6'->''; vitorias '3'->''; empates '3'->''; derrotas '0'->''; gols_pro '7'->''; gols_contra '3'->''; pontos '9'->''; ajuste_pontos '0'->''
+  + ('1977/78', 'Tuna') pos 5 6j 3p 
+  ~ ('1977/78', 'Voorwaarts'): vitorias '4'->''; empates '1'->''; derrotas '1'->''; gols_pro '8'->''; gols_contra '4'->''; ajuste_pontos '0'->''
+  ~ ('1978', 'Transvaal de Paramaribo'): posicao '4'->'3'
+  ~ ('1978', 'Voorwaarts'): posicao '3'->'4'
+  ~ ('1992/93', 'Tuna'): situacao ''->'rebaixado'
+  ~ ('1994/95', 'P.V.V.'): situacao ''->'rebaixado'
+  ~ ('1994/95', 'Road'): situacao ''->'rebaixado'
+  ~ ('1995/96', 'Boxel'): situacao ''->'rebaixado'
+  ~ ('2002/03', 'Kamal Dewaker'): situacao ''->'rebaixado'
+  ~ ('2002/03', 'S.N.L.'): situacao ''->'rebaixado'
+  ~ ('2005/06', 'Randjiet Boys'): situacao ''->'rebaixado'
+  ~ ('2007/08', 'Jai Hanuman'): situacao ''->'rebaixado'
+  ~ ('2007/08', 'Randjiet Boys'): situacao ''->'rebaixado'
+  ~ ('2008/09', 'Excelsior de Meerzorg'): situacao ''->'rebaixado'
+  ~ ('2009/10', 'Jai Hanuman'): situacao ''->'rebaixado'
+  ~ ('2010/11', 'The Brothers'): situacao ''->'rebaixado'
+  ~ ('2011/12', 'Voorwaarts'): situacao ''->'rebaixado'
+  ~ ('2013/14', 'Boskamp'): situacao ''->'rebaixado'
+  ~ ('2014/15', 'Boma Star'): situacao ''->'rebaixado'
+  ~ ('2025/26', 'Transvaal de Paramaribo'): empates '5'->'6'; ajuste_pontos '1'->'0'
+===== hai-1 classificação =====
+  rebaixados (situação ou observação): 38 -> 47
+    novo rebaixado: ('2002 Clôture', 'Excelsior Club') pos 16 sit 'rebaixado' obs ''
+    novo rebaixado: ('2002 Clôture', 'Triomphe') pos 15 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011 Clôture', 'AS Carrefour') pos 11 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011 Clôture', 'AS Saint-Louis du Nord') pos 12 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011 Clôture', 'Racing Club Haïtien') pos 5 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011 Clôture', 'Racing des Gonaïves') pos 15 sit 'rebaixado' obs ''
+    novo rebaixado: ('2011 Clôture', 'Triomphe') pos 14 sit 'rebaixado' obs ''
+    novo rebaixado: ('2012', 'AS Capoise') pos 12 sit 'rebaixado' obs ''
+    novo rebaixado: ('2012', 'Violette') pos 9 sit 'rebaixado' obs ''
+  ~ ('2002 Clôture', 'Excelsior Club'): situacao ''->'rebaixado'
+  ~ ('2002 Clôture', 'Triomphe'): situacao ''->'rebaixado'
+  ~ ('2011 Clôture', 'AS Carrefour'): situacao ''->'rebaixado'
+  ~ ('2011 Clôture', 'AS Saint-Louis du Nord'): situacao ''->'rebaixado'
+  ~ ('2011 Clôture', 'Racing Club Haïtien'): situacao ''->'rebaixado'
+  ~ ('2011 Clôture', 'Racing des Gonaïves'): situacao ''->'rebaixado'
+  ~ ('2011 Clôture', 'Triomphe'): situacao ''->'rebaixado'
+  ~ ('2012', 'AS Capoise'): situacao ''->'rebaixado'
+  ~ ('2012', 'Violette'): situacao ''->'rebaixado'
+  ~ ('2017 Clôture', 'AS Mirebalais'): jogos '18'->'17'; derrotas '4'->'3'; gols_contra '13'->'11'
+  ~ ('2017 Clôture', 'Racing des Gonaïves'): jogos '21'->'20'; vitorias '10'->'9'; gols_pro '22'->'20'; pontos '34'->'31'
+  ~ ('2018 Clôture', 'Arcahaie'): jogos '19'->'18'; derrotas '3'->'2'; gols_pro '20'->'19'; gols_contra '8'->'6'
+  ~ ('2018 Clôture', 'Don Bosco'): jogos '21'->'20'; vitorias '8'->'7'; gols_pro '25'->'23'; gols_contra '22'->'21'; pontos '32'->'29'

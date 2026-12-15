@@ -1,0 +1,159 @@
+=== 48550716 2026-12-15 coleta CONCACAF: lista "Depois" da reconferência de 10/12
+MEX1-004, USA1-008, USA1-010, RC5-058, CAN1-007, PAN1-008, GUA1-005,
+SLV1-005, HON1-005, RC5-059, RC5-064, RC5-068, RC5-069, RC5-070,
+RC5-071. Carga OK nas 13 ligas; varreduras 800 -> 705. Ids em
+docs/coleta/pedidos-concacaf.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/can-1/explicacoes.py                        |   10 +-
+ coleta/can-1/importar.py                           |    7 +
+ coleta/can-1/outras_fontes.py                      |   51 +
+ coleta/comum-concacaf/COMECE-AQUI.md               |   13 +-
+ coleta/comum-concacaf/classificacao_comum.py       |   14 +-
+ coleta/comum-concacaf/documentacao/README.md       |   22 +-
+ coleta/comum-concacaf/documentacao/can-1.md        |    2 +-
+ coleta/comum-concacaf/documentacao/crc-1.md        |    4 +-
+ coleta/comum-concacaf/documentacao/cuw-1.md        |   10 +-
+ coleta/comum-concacaf/documentacao/gua-1.md        |    4 +-
+ coleta/comum-concacaf/documentacao/hai-1.md        |    6 +-
+ coleta/comum-concacaf/documentacao/hon-1.md        |   14 +-
+ coleta/comum-concacaf/documentacao/jam-1.md        |   10 +-
+ coleta/comum-concacaf/documentacao/mex-1.md        |    6 +-
+ coleta/comum-concacaf/documentacao/pan-1.md        |    7 +-
+ coleta/comum-concacaf/documentacao/slv-1.md        |    2 +-
+ coleta/comum-concacaf/documentacao/sur-1.md        |   33 +-
+ coleta/comum-concacaf/documentacao/tri-1.md        |    6 +-
+ coleta/comum-concacaf/documentacao/usa-1.md        |   11 +-
+ coleta/comum-concacaf/rsssf_concacaf.py            |   38 +-
+ coleta/hai-1/autores.py                            |   25 +-
+ coleta/hon-1/edicoes.py                            |    3 +-
+ coleta/hon-1/importar.py                           |    5 +-
+ coleta/jam-1/autores.py                            |   25 +-
+ coleta/jam-1/ler_rsssf.py                          |    8 +
+ coleta/mex-1/importar.py                           |   22 +-
+ coleta/mex-1/ler_rsssf.py                          |    5 +-
+ coleta/pan-1/explicacoes.py                        |    6 +
+ coleta/pan-1/importar.py                           |    5 +
+ coleta/sur-1/autores.py                            |   25 +-
+ coleta/sur-1/edicoes.py                            |    9 +
+ coleta/sur-1/explicacoes.py                        |    9 +
+ coleta/tri-1/autores.py                            |   25 +-
+ coleta/usa-1/explicacoes.py                        |   22 +-
+ coleta/usa-1/importar.py                           |    6 +-
+ data/coleta/can-1/pacote/partidas.csv              |   58 +-
+ .../can-1/wiki/clube_2026_atletico_ottawa.wikitext | 1335 +++++++++++++
+ data/coleta/can-1/wiki/clube_2026_forge.wikitext   | 1829 ++++++++++++++++++
+ data/coleta/can-1/wiki/clube_2026_hfx.wikitext     |  892 +++++++++
+ .../can-1/wiki/clube_2026_vancouver.wikitext       | 1964 ++++++++++++++++++++
+ data/coleta/crc-1/pacote/partidas.csv              |   40 +-
+ data/coleta/cuw-1/pacote/conferencia.csv           |   12 +-
+ data/coleta/cuw-1/pacote/gols.csv                  |   10 -
+ data/coleta/cuw-1/pacote/partidas.csv              |  184 +-
+ data/coleta/gua-1/pacote/partidas.csv              |   60 +-
+ data/coleta/hai-1/pacote/conferencia.csv           |    8 +-
+ data/coleta/hai-1/pacote/gols.csv                  |  249 ++-
+ data/coleta/hai-1/pacote/partidas.csv              |  130 +-
+ data/coleta/hon-1/pacote/classificacao_final.csv   |   20 +-
+ data/coleta/hon-1/pacote/conferencia.csv           |    2 +-
+ data/coleta/hon-1/pacote/gols.csv                  |    1 +
+ data/coleta/hon-1/pacote/partidas.csv              |    8 +-
+ data/coleta/jam-1/pacote/conferencia.csv           |   10 +-
+ data/coleta/jam-1/pacote/gols.csv                  |  122 +-
+ data/coleta/jam-1/pacote/partidas.csv              |  218 +--
+ data/coleta/mex-1/pacote/classificacao_final.csv   |  170 +-
+ data/coleta/mex-1/pacote/conferencia.csv           |    2 +-
+ data/coleta/mex-1/pacote/fases.csv                 |    1 -
+ data/coleta/mex-1/pacote/gols.csv                  |    3 +
+ data/coleta/mex-1/pacote/partidas.csv              |   16 +-
+ data/coleta/pan-1/pacote/classificacao_final.csv   |    4 +-
+ data/coleta/pan-1/pacote/clubes.csv                |    4 +-
+ data/coleta/pan-1/pacote/partidas.csv              |   44 +-
+ data/coleta/slv-1/pacote/partidas.csv              |   28 +-
+ data/coleta/sur-1/pacote/classificacao_final.csv   |    4 +-
+ data/coleta/sur-1/pacote/clubes.csv                |    2 +-
+ data/coleta/sur-1/pacote/conferencia.csv           |   18 +-
+ data/coleta/sur-1/pacote/edicoes.csv               |    4 +-
+ data/coleta/sur-1/pacote/fases.csv                 |    4 +-
+ data/coleta/sur-1/pacote/gols.csv                  |  181 +-
+ data/coleta/sur-1/pacote/partidas.csv              |  275 ++-
+ data/coleta/sur-1/pacote/tabelas_publicadas.csv    |   20 +-
+ data/coleta/tri-1/pacote/conferencia.csv           |    2 +-
+ data/coleta/tri-1/pacote/gols.csv                  |    6 +-
+ data/coleta/tri-1/pacote/partidas.csv              |   70 +-
+ data/coleta/usa-1/pacote/artilheiros.csv           |   12 +-
+ data/coleta/usa-1/pacote/classificacao_final.csv   |   34 +-
+ data/coleta/usa-1/pacote/tabelas_publicadas.csv    |    2 +-
+ docs/coleta/pedidos-concacaf.md                    |   56 +
+ 79 files changed, 7463 insertions(+), 1121 deletions(-)
+=== 296d91d0 2026-12-15 Coleta CONCACAF: reconferência de 10/12, os 5 consertos antes da próxima liga
+- rebaixados (classificacao_comum.rebaixados_do_ano): frases "X relegated", "A promoted, B relegated", "Relegated from
+  first level: X", "X lost ... and were relegated", linhas "Relegated" do trecho e perdedor do playoff de rebaixamento
+  (RC5-055/056/060/061/062, CRC1-012, GUA1-007, SLV1-006, PAN1-005); campeão ou vice rebaixado na observação
+- D-02 sem as fases que começam por "Desempate" (RC5-063, JAM1-002)
+- Suriname: RC5-065 (De Ster 1961), RC5-066 (1973/74 sem o triangular), RC5-067 (1969 3º lugar), SUR1-002, SUR1-003
+- GUA1-001: vices de 2011 Apertura e 2012 Clausura
+- RC5-057: México 1959/60, 1962/63, 1964/65 e 1965/66 no ano de início
+- carga OK nas 13 ligas; varreduras 802 -> 800
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/can-1/importar.py                         |    2 +-
+ coleta/comum-concacaf/COMECE-AQUI.md             |   15 +-
+ coleta/comum-concacaf/classificacao_comum.py     |  204 ++-
+ coleta/comum-concacaf/documentacao/README.md     |   26 +-
+ coleta/comum-concacaf/documentacao/can-1.md      |    8 +-
+ coleta/comum-concacaf/documentacao/crc-1.md      |   18 +-
+ coleta/comum-concacaf/documentacao/cuw-1.md      |   11 +-
+ coleta/comum-concacaf/documentacao/gua-1.md      |   21 +-
+ coleta/comum-concacaf/documentacao/hai-1.md      |   12 +-
+ coleta/comum-concacaf/documentacao/hon-1.md      |    9 +-
+ coleta/comum-concacaf/documentacao/jam-1.md      |   13 +-
+ coleta/comum-concacaf/documentacao/mex-1.md      |   15 +-
+ coleta/comum-concacaf/documentacao/pan-1.md      |   11 +-
+ coleta/comum-concacaf/documentacao/slv-1.md      |   13 +-
+ coleta/comum-concacaf/documentacao/sur-1.md      |   42 +-
+ coleta/comum-concacaf/documentacao/tri-1.md      |   14 -
+ coleta/comum-concacaf/documentacao/usa-1.md      |   16 +-
+ coleta/crc-1/importar.py                         |    2 +-
+ coleta/cuw-1/clubes_cuw.py                       |    2 +-
+ coleta/cuw-1/importar.py                         |    2 +-
+ coleta/gua-1/explicacoes.py                      |    3 +
+ coleta/gua-1/importar.py                         |    2 +-
+ coleta/hai-1/importar.py                         |    2 +-
+ coleta/hon-1/explicacoes.py                      |    4 +-
+ coleta/hon-1/importar.py                         |    3 +-
+ coleta/jam-1/importar.py                         |    2 +-
+ coleta/mex-1/importar.py                         |    2 +-
+ coleta/mex-1/ler_rsssf.py                        |    7 +-
+ coleta/pan-1/importar.py                         |    2 +-
+ coleta/slv-1/importar.py                         |    2 +-
+ coleta/sur-1/edicoes.py                          |    5 +
+ coleta/sur-1/explicacoes.py                      |   11 +
+ coleta/sur-1/importar.py                         |   23 +-
+ coleta/sur-1/ler_rsssf.py                        |    2 +-
+ coleta/tri-1/importar.py                         |    2 +-
+ coleta/usa-1/importar.py                         |    2 +-
+ data/coleta/crc-1/pacote/classificacao_final.csv |   12 +-
+ data/coleta/cuw-1/pacote/classificacao_final.csv |   22 +-
+ data/coleta/gua-1/pacote/classificacao_final.csv |   91 +-
+ data/coleta/gua-1/pacote/edicoes.csv             |    6 +-
+ data/coleta/hai-1/pacote/classificacao_final.csv |   26 +-
+ data/coleta/hon-1/pacote/classificacao_final.csv |   14 +-
+ data/coleta/jam-1/pacote/classificacao_final.csv |   76 +-
+ data/coleta/mex-1/pacote/classificacao_final.csv |   58 +-
+ data/coleta/mex-1/pacote/clubes.csv              |    6 +-
+ data/coleta/mex-1/pacote/partidas.csv            | 1688 +++++++++++-----------
+ data/coleta/pan-1/pacote/classificacao_final.csv |   14 +-
+ data/coleta/slv-1/pacote/classificacao_final.csv |   90 +-
+ data/coleta/sur-1/pacote/classificacao_final.csv |  121 +-
+ data/coleta/sur-1/pacote/clubes.csv              |    1 -
+ data/coleta/sur-1/pacote/conferencia.csv         |    4 +-
+ data/coleta/sur-1/pacote/edicoes.csv             |    4 +-
+ data/coleta/sur-1/pacote/fases.csv               |    1 +
+ data/coleta/sur-1/pacote/partidas.csv            |   65 +-
+ data/coleta/sur-1/pacote/tabelas_publicadas.csv  |    5 +-
+ docs/coleta/pedidos-concacaf.md                  |   39 +
+ 56 files changed, 1518 insertions(+), 1355 deletions(-)

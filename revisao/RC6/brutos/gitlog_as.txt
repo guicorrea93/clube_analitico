@@ -1,0 +1,73 @@
+=== e0afcd3a 2026-12-15 Coleta Ásia: reconferência de 10/12, KSA1-007, IRN1-002 e IRN1-007
+- KSA1-007: semifinal 1997 com o mando trocado pela RSSSF, 3º lugar e
+  final corrigidos pela Wikipédia en (3ª fonte), com autores e estádios
+- IRN1-002: datas do transfermarkt com diferença de mais de 3 dias
+  entram quando o placar bate (131 no Irã, 1 nos Emirados)
+- IRN1-007: Sha. Sari = Shahrdari Sari; Pas Hamedan dos anos 1970 =
+  Pas Hamedan atual (decisão do Guilherme, D-29 a)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-asia/COMECE-AQUI.md                 |    3 +-
+ coleta/comum-asia/documentacao/README.md         |   12 +-
+ coleta/comum-asia/documentacao/irn-1.md          |   41 +-
+ coleta/comum-asia/documentacao/jpn-1.md          |    2 +-
+ coleta/comum-asia/documentacao/kor-1.md          |    2 +-
+ coleta/comum-asia/documentacao/ksa-1.md          |   15 +-
+ coleta/comum-asia/documentacao/uae-1.md          |   16 +-
+ coleta/comum-asia/documentar.py                  |    5 +-
+ coleta/comum-asia/transfermarkt.py               |   11 +-
+ coleta/irn-1/clubes_irn.py                       |   11 +-
+ coleta/irn-1/importar.py                         |   23 +-
+ coleta/ksa-1/explicacoes.py                      |   32 +-
+ coleta/ksa-1/fontes.py                           |    9 +-
+ coleta/ksa-1/importar.py                         |    4 +
+ coleta/uae-1/importar.py                         |   22 +-
+ data/coleta/irn-1/conferencia_detalhe.json       |   29 +-
+ data/coleta/irn-1/pacote/classificacao_final.csv |    6 +-
+ data/coleta/irn-1/pacote/clubes.csv              |    7 +-
+ data/coleta/irn-1/pacote/edicoes.csv             |   30 +-
+ data/coleta/irn-1/pacote/partidas.csv            | 1124 +++++++++++-----------
+ data/coleta/irn-1/pacote/tabelas_publicadas.csv  |    6 +-
+ data/coleta/ksa-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/ksa-1/pacote/gols.csv                |   15 +-
+ data/coleta/ksa-1/pacote/partidas.csv            |    8 +-
+ data/coleta/uae-1/conferencia_detalhe.json       |   16 +-
+ data/coleta/uae-1/pacote/edicoes.csv             |   14 +-
+ data/coleta/uae-1/pacote/partidas.csv            |    2 +-
+ docs/coleta/pedidos-asia.md                      |   25 +
+ 28 files changed, 788 insertions(+), 704 deletions(-)
+=== 55f87865 2026-12-15 Coleta Ásia: reconferência de 10/12, regressão das datas (RC5-051 a 054)
+- datas_rsssf.ano_na_temporada: o ano vem só da janela da temporada (setembro-dezembro no início, janeiro-junho
+  no fim, julho-agosto pela virada da página); não guarda mais a última data lida, que levava as rodadas depois
+  de um jogo remarcado para o ano seguinte (~350 jogos em ksa-1, uae-1 e irn-1)
+- as 7 temporadas da regressão voltam aos anos do pacote de 03/12; os 6 jogos repetidos de 2006 na uae-1 somem
+- RC5-054: jpn-1/ler_jsl.py com a função comum mes_dia (pacote do jpn-1 sem mudança)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-asia/COMECE-AQUI.md           |    8 +-
+ coleta/comum-asia/datas_rsssf.py           |   29 +-
+ coleta/comum-asia/documentacao/README.md   |   10 +-
+ coleta/comum-asia/documentacao/irn-1.md    |    7 +-
+ coleta/comum-asia/documentacao/jpn-1.md    |    3 +-
+ coleta/comum-asia/documentacao/kor-1.md    |    7 +-
+ coleta/comum-asia/documentacao/ksa-1.md    |    7 +-
+ coleta/comum-asia/documentacao/uae-1.md    |    7 +-
+ coleta/irn-1/ler_rsssf.py                  |    9 +-
+ coleta/jpn-1/ler_jsl.py                    |   12 +-
+ coleta/ksa-1/ler_rsssf.py                  |    9 +-
+ coleta/uae-1/ler_rsssf.py                  |    9 +-
+ data/coleta/irn-1/pacote/clubes.csv        |    4 +-
+ data/coleta/irn-1/pacote/gols.csv          |  334 ++--
+ data/coleta/irn-1/pacote/partidas.csv      |  654 +++----
+ data/coleta/ksa-1/conferencia_detalhe.json |    6 +-
+ data/coleta/ksa-1/pacote/conferencia.csv   |    6 +-
+ data/coleta/ksa-1/pacote/gols.csv          | 2786 ++++++++++++++--------------
+ data/coleta/ksa-1/pacote/partidas.csv      | 1232 ++++++------
+ data/coleta/uae-1/pacote/gols.csv          |  204 +-
+ data/coleta/uae-1/pacote/partidas.csv      |  230 +--
+ docs/coleta/pedidos-asia.md                |   24 +
+ 22 files changed, 2805 insertions(+), 2792 deletions(-)

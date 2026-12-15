@@ -105,3 +105,17 @@ RC5-103,T3-N04,bra-rs-1,media,banco-painel
 RC5-104,T3-N05,sdn-1,media,banco-painel
 RC5-105,T3-N06,ita-1; sdn-1; tur-1,baixa,banco-painel
 RC5-106,T3-N07,"28 competições (bra-serie-b, bra-serie-c, bra-serie-d, 16 estaduais, bra-sp-2, ger-1, ita-1, nor-1, bel-1, pol-1, tur-1, den-1, sui-1, fra-1, tch-1)",media,banco-painel
+RC5-107,CC4-N01,slv-1,media,coleta-concacaf
+RC5-108,CC4-N02,slv-1,media,coleta-concacaf
+RC5-109,CC4-N03,crc-1,media,coleta-concacaf
+RC5-110,CC4-N04,gua-1,media,coleta-concacaf
+RC5-111,CC4-N05,gua-1,media,coleta-concacaf
+RC5-112,CC4-N06,mex-1,baixa,coleta-concacaf
+RC5-113,CC5-N01,hai-1,baixa,coleta-concacaf
+RC5-114,CC5-N02,sur-1,media,coleta-concacaf
+RC5-115,CC5-N03,sur-1,media,coleta-concacaf
+RC5-116,CC5-N04,sur-1,media,coleta-concacaf
+RC5-117,CC5-N05,sur-1,baixa,coleta-concacaf
+RC5-118,CC5-N06,sur-1,baixa,coleta-concacaf
+RC5-119,CC5-N07,sur-1,media,coleta-concacaf
+RC5-120,AS2-N01,irn-1,media,coleta-asia

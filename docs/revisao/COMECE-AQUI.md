@@ -18,6 +18,7 @@ Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.m
 | 5ª | 10/12 | Reconferência no PACOTE das coletas que terminaram o plano de 03/12 (Brasil, América do Sul, Europa, Oceania, Ásia) + regressão contra o pacote de 03/12 (`fd10782e`) | RC5 (achados novos RC5-001 a 054) |
 | 5ª (etapa 2) | 10/12 | Mesma reconferência para CONCACAF e África | RC5 (achados novos RC5-055 a 087) |
 | 5ª (etapa 3) | 11/12 | Agente 1 (140 ids) e conferência do banco e do site: pacote x banco x painel, varreduras, telas dos altos | RC5 (achados novos RC5-088 a 106) |
+| 6ª (reconf.) | 15/12 | Consertos do recado de 10/12: CONCACAF e Ásia (as outras quando pedirem) | RC6 (novos seguem RC5-107 a 120) |
 | 5ª | 10/12 | Revisão nova: 2ª divisão paraguaia e Húngaro | PAR2, HUN1 |
 
 A 5ª rodada (10/12) reconferiu 445 ids de 5 coletas no pacote (o banco estava incompleto e o site antigo): 333
@@ -93,12 +94,12 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (11/12/2026)
+## 4. Números do `achados.csv` (15/12/2026)
 
-- 1.448 achados: 336 abertos (43 altos, 146 médios, 147 baixos), 980 corrigidos, 132 `nao-e-erro`.
-- Abertos por quem corrige: América do Sul 75, banco e painel 73, Brasil 70, Europa 47, CONCACAF 33, África 26, Ásia 7,
-  Oceania 5.
-- "Corrigido" quer dizer certo no pacote, no banco e no site (conferido em 11/12 depois da recarga de 10/12).
+- 1462 achados: 313 abertos (30 altos, 141 médios, 142 baixos), 1017 corrigidos, 132 `nao-e-erro`.
+- Abertos por quem corrige: América do Sul 75, banco e painel 73, Brasil 70, Europa 47, África 26, CONCACAF 15,
+  Oceania 5, Ásia 2.
+- "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
 
@@ -135,7 +136,11 @@ Números de 03/12 (4ª rodada):
 
 ## 6. Fila
 
-0. **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente
+0. **Reconferência dos consertos (RC6, desde 15/12):** CONCACAF e Ásia feitas em 15/12 (recados em
+   `recado-rc6-2026-12-15.md`; roteiro: `revisao/RC5/brief-reconf5.md` com regressão contra `773deb0b`; consolidação:
+   `python -I revisao/RC6/consolidar.py <SCRATCH> <dd/mm> <grupos>`). Oceania, África, América do Sul, Europa e Brasil já
+   commitaram parte dos consertos: reconferir quando cada uma pedir.
+   **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente
    (as 7 coletas e o agente 1) quando mandar os consertos do `recado-rc5-2026-12-10.md`: no pacote (roteiro
    `revisao/RC5/brief-reconf5.md`, regressão contra o pacote anterior) e, depois da recarga, no banco e no site (roteiro
    `revisao/RC5/brief-etapa3.md`; comparação em bloco `revisao/RC5/T1/pacote_banco_painel.py`).

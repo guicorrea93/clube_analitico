@@ -1,0 +1,42 @@
+######## uae-1
+  0312: edições 53, jogos 4581, clubes 23, datas fora da janela 0, casos de clube com 2 jogos no mesmo dia 0
+  1012: edições 53, jogos 4581, clubes 23, datas fora da janela 47, casos de clube com 2 jogos no mesmo dia 6
+  atual: edições 53, jogos 4581, clubes 23, datas fora da janela 0, casos de clube com 2 jogos no mesmo dia 0
+  clubes 1012 -> atual: sumidos []; novos []
+
+  == jogos por ano da data, por temporada (só onde algum dos 3 difere)
+  2005/06: 03/12 [2005:64 2006:69] | 10/12 [2005:17 2006:116] | atual [2005:64 2006:69]  = igual a 03/12
+
+  == resumo por temporada 10/12 -> atual (só mudanças)
+  2005/06: fora: 47 -> 0
+
+  == resumo por temporada 03/12 -> atual (campeão, vice, 3º, jogos, cla, sem_data; só mudanças)
+  1982/83: cla: 1 -> 2
+  1985/86: pos3: 'Al-Wahda de Abu Dhabi' -> 'Sharjah'; cla: 8 -> 10
+  1989/90: pos3: 'Baniyas' -> 'Sharjah'; cla: 13 -> 14
+
+  == jogo a jogo 10/12 -> atual
+  2005/06: 47 mudanças
+      Liga R9 Al-Ain x Al-Shaab: data 2006-12-07 -> 2005-12-07
+      Liga R8 Al-Shabab de Dubai x Al-Ain: data 2006-11-26 -> 2005-11-26
+      Liga R10 Al-Wahda de Abu Dhabi x Al-Ain: data 2006-12-14 -> 2005-12-14
+      Liga R7 Al-Ain x Baniyas: data 2006-11-20 -> 2005-11-20
+      Liga R4 Dibba Al-Hisn x Al-Ain: data 2006-10-06 -> 2005-10-06
+      Liga R11 Emirates Club x Al-Ain: data 2006-12-21 -> 2005-12-21
+      Liga R5 Al-Ain x Sharjah: data 2006-10-17 -> 2005-10-17
+      Liga R4 Al-Jazira x Al-Nasr de Dubai: data 2006-10-06 -> 2005-10-06
+      Liga R11 Al-Jazira x Al-Shabab de Dubai: data 2006-12-21 -> 2005-12-21
+      Liga R5 Al-Jazira x Al-Wahda de Abu Dhabi: data 2006-10-15 -> 2005-10-15
+      Liga R9 Al-Jazira x Al-Wasl: data 2006-12-06 -> 2005-12-06
+      Liga R10 Baniyas x Al-Jazira: data 2006-12-13 -> 2005-12-13
+      ... +35
+  2016/17: 1 mudanças
+      Liga R6 Al-Nasr de Dubai x Dibba Al-Fujairah: data 2016-11-10 -> 2016-11-03
+
+  == varreduras no pacote atual
+    (saiu desde 10/12: 2 jogos no mesmo dia 2006-10-15 Al-Shabab de Dubai)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2006-10-15 Al-Wahda de Abu Dhabi)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2006-10-21 Al-Shaab)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2006-11-20 Al-Nasr de Dubai)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2006-11-20 Al-Shabab de Dubai)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2006-11-20 Sharjah)

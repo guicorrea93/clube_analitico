@@ -1,0 +1,403 @@
+## pan-1 1996/97 pos 12 Cosmos sit=rebaixado fonte=RSSSF (panama97)
+    panama97:33: Cosmos relegated; Sporting 89 (San Miguelito) promoted.
+    panama97:173: Cosmos relegated; Sporting 89 (San Miguelito) promoted.
+## pan-1 2011 Clausura pos 6 Atlético Veragüense sit=rebaixado fonte=RSSSF (panama2010)
+    panama2010:332: 10.Atlético Veragüense     54  15  9 30  48-90  54  Relegated
+## pan-1 2012 Clausura pos 9 Colón C-3 sit=rebaixado fonte=RSSSF (panama2012)
+    panama2012:117: 10.Colón C-3               36   5 11 20  27-52  26  Relegated
+## pan-1 2014 Clausura pos 2 Río Abajo sit=vice fonte=RSSSF (panama2014 + jogos da fase final)
+    panama2014:490: 10.Río Abajo FC            36   8 11 17  29-44  35  Relegated
+## pan-1 2015 Clausura pos 2 CAI La Chorrera sit=vice fonte=RSSSF (panama2015 + jogos da fase final)
+    panama2015:456: 10.C.A.I. FC               36   9  8 19  34-49  35  Relegated
+## pan-1 2025 Clausura pos 10 SD Atlético Nacional de Panamá sit=rebaixado fonte=RSSSF (panama2025)
+    panama2025:570: NB: SD Atlético Nacional relegated, Unión Coclé FC promoted
+## jam-1 2009/10 pos 10 Rivoli United sit=rebaixado fonte=RSSSF (jam2010 + jogos da fase final)
+    jam2010:558: Championship Playoff | Relegation Playoff
+    jam2010:605: Relegation Playoff
+    jam2010:614: 11.Rivoli United (Spanish Town)       38   9 15 14  36-45  42  [St Catherine]  Relegated
+    jam2010:615: 12.August Town (Kingston)             38   9  9 20  28-54  36  [Kingston and St Andrew]  Relegated
+    jam2010:652: 11.Rivoli United (Spanish Town)       38   9 15 14  36-45  42  [St Catherine]  Relegated
+    jam2010:653: 12.August Town (Kingston)             38   9  9 20  28-54  36  [Kingston and St Andrew]  Relegated
+    jam2010:833: 11.Meadhaven United                   21   4  3 14  20-42  15  Relegated
+    jam2010:834: 12.Maverley/Hughenden                 21   1  2 18   6-56   5  Relegated
+    jam2010:1032: 11.Meadhaven United                   21   4  3 14  20-42  15  Relegated
+    jam2010:1033: 12.Maverley/Hughenden                 21   1  2 18   6-56   5  Relegated
+    jam2010:1179: 11.Olympic Gardens                    22   4  5 13  25-40  17  Relegated
+    jam2010:1180: 12.Swallowfield                       22   2  2 18  12-54   8  Relegated
+    jam2010:1384: 11.Olympic Gardens                    22   4  5 13  25-40  17  Relegated
+    jam2010:1385: 12.Swallowfield                       22   2  2 18  12-54   8  Relegated
+## jam-1 2009/10 pos 12 August Town sit=rebaixado fonte=RSSSF (jam2010 + jogos da fase final)
+    jam2010:558: Championship Playoff | Relegation Playoff
+    jam2010:605: Relegation Playoff
+    jam2010:614: 11.Rivoli United (Spanish Town)       38   9 15 14  36-45  42  [St Catherine]  Relegated
+    jam2010:615: 12.August Town (Kingston)             38   9  9 20  28-54  36  [Kingston and St Andrew]  Relegated
+    jam2010:652: 11.Rivoli United (Spanish Town)       38   9 15 14  36-45  42  [St Catherine]  Relegated
+    jam2010:653: 12.August Town (Kingston)             38   9  9 20  28-54  36  [Kingston and St Andrew]  Relegated
+    jam2010:833: 11.Meadhaven United                   21   4  3 14  20-42  15  Relegated
+    jam2010:834: 12.Maverley/Hughenden                 21   1  2 18   6-56   5  Relegated
+    jam2010:1032: 11.Meadhaven United                   21   4  3 14  20-42  15  Relegated
+    jam2010:1033: 12.Maverley/Hughenden                 21   1  2 18   6-56   5  Relegated
+    jam2010:1179: 11.Olympic Gardens                    22   4  5 13  25-40  17  Relegated
+    jam2010:1180: 12.Swallowfield                       22   2  2 18  12-54   8  Relegated
+    jam2010:1384: 11.Olympic Gardens                    22   4  5 13  25-40  17  Relegated
+    jam2010:1385: 12.Swallowfield                       22   2  2 18  12-54   8  Relegated
+## sur-1 1926 pos 5 Transvaal de Paramaribo sit=rebaixado fonte=calculada (soma dos jogos: o clube não está na tabela publicada)
+## sur-1 1926 pos 6 Excelsior de Paramaribo sit=rebaixado fonte=RSSSF (desistiu; a página diz que caiu)
+## sur-1 1950/51 pos 7 P.V.V. sit=rebaixado fonte=RSSSF (suri51)
+    suri51:21: 7.P.V.V.                12   1  1 10  23-66   3  Relegation Playoff
+    suri51:129: 7.P.V.V.                12   1  1 10  23-66   3  Relegation Playoff
+    suri51:139: Promotion/Relegation Playoff
+## sur-1 1955/56 pos 7 N.A.K.S. sit=rebaixado fonte=RSSSF (suri55)
+    suri55:177: NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted
+## sur-1 1955/56 pos 8 P.V.V. sit=rebaixado fonte=RSSSF (suri55)
+    suri55:177: NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted
+## sur-1 1961 pos 9 De Ster sit=rebaixado fonte=RSSSF (suri61, tabela final)
+    suri61:34: 8.M.V.V.            16  4  4  8  27-33  12  Relegated
+    suri61:35: 9.De Ster           16  0  1 15  16-72  -1  [-2]  Relegated
+    suri61:189: 8.M.V.V.            16  4  4  8  27-33  12  Relegated
+    suri61:190: 9.De Ster           16  0  1 15  16-72  -1  [-2]  Relegated
+    suri61:218: Orkaan and R.I.O. relegated
+## sur-1 1962 pos 8 Uruguay sit=rebaixado fonte=calculada (fase alcançada, pontos, saldo, gols pró)
+## sur-1 1970 pos 8 Funmakers sit=rebaixado fonte=RSSSF (suri70)
+    suri70:118: Relegated: Sonny Boys
+    suri70:121: Promotion/Relegation Matches
+    suri70:129: NB: Jai Hind promoted, Funmakers relegated
+## sur-1 1971 pos 7 Jai Hind sit=rebaixado fonte=RSSSF (suri71)
+    suri71:91: Relegated: Jai Hind (later reprieved after a qualifying tournament before the
+## sur-1 1973/74 pos 9 Coronie Boys sit=rebaixado fonte=RSSSF (suri73, tabela parcial)
+    suri73:15: tournament was played between Jai-Hind (relegated 1971), Amarjoti
+    suri73:55: 8.Jai Hind              18                   12  Relegation Playoff
+    suri73:57: 9.Coronie Boys          18                   11  Relegated
+    suri73:58: 10.Funmakers             18                   10  Relegated
+    suri73:165: 8.Jai Hind              18                   12  Relegation Playoff
+    suri73:167: 9.Coronie Boys          18                   11  Relegated
+    suri73:168: 10.Funmakers             18                   10  Relegated
+    suri73:172: Promotion/Relegation Playoff [Feb 15]
+## sur-1 1973/74 pos 10 Funmakers sit=rebaixado fonte=RSSSF (suri73, tabela parcial)
+    suri73:15: tournament was played between Jai-Hind (relegated 1971), Amarjoti
+    suri73:55: 8.Jai Hind              18                   12  Relegation Playoff
+    suri73:57: 9.Coronie Boys          18                   11  Relegated
+    suri73:58: 10.Funmakers             18                   10  Relegated
+    suri73:165: 8.Jai Hind              18                   12  Relegation Playoff
+    suri73:167: 9.Coronie Boys          18                   11  Relegated
+    suri73:168: 10.Funmakers             18                   10  Relegated
+    suri73:172: Promotion/Relegation Playoff [Feb 15]
+## sur-1 1974 pos 8 M.V.V. de Paramaribo sit=rebaixado fonte=RSSSF (suri74)
+    suri74:38: 10.P.V.V.                18   3  2 13  15-44   8  Relegated
+    suri74:280: 10.P.V.V.                18   3  2 13  15-44   8  Relegated
+    suri74:291: NB: Indramaju relegated, M.V.V. to promotion/relegation playoff against Paloeloe
+    suri74:293: Promotion/Relegation Playoff
+    suri74:301: NB: results not known; Paloeloe promoted, M.V.V. relegated
+## sur-1 1974 pos 9 Indramaju sit=rebaixado fonte=RSSSF (suri74)
+    suri74:38: 10.P.V.V.                18   3  2 13  15-44   8  Relegated
+    suri74:280: 10.P.V.V.                18   3  2 13  15-44   8  Relegated
+    suri74:291: NB: Indramaju relegated, M.V.V. to promotion/relegation playoff against Paloeloe
+    suri74:293: Promotion/Relegation Playoff
+    suri74:301: NB: results not known; Paloeloe promoted, M.V.V. relegated
+## sur-1 1976/77 pos 9 Jai Hind sit=rebaixado fonte=RSSSF (suri76, tabela parcial)
+    suri76:94: Relegated: Fortuna, Jai Hind
+## sur-1 1976/77 pos 10 Fortuna sit=rebaixado fonte=RSSSF (suri76, tabela parcial)
+    suri76:94: Relegated: Fortuna, Jai Hind
+## sur-1 1977/78 pos 6 Coronie Boys sit=rebaixado fonte=RSSSF (suri77, tabela parcial)
+    suri77:136: Relegation Group
+    suri77:138: Relegated: Coronie Boys, Paloeloe
+## sur-1 1992/93 pos 9 Tuna sit=rebaixado fonte=RSSSF (suri92)
+    suri92:26: 8.Corona Boys           18   4  5  9  24-27  13  Relegation Playoff
+    suri92:28: 9.Tuna                  18   4  5  9  24-32  13  Relegation Playoff
+    suri92:29: 10.Santos                18   3  3 12  17-37   9  Relegated
+    suri92:31: Relegation Playoff:
+## sur-1 1994/95 pos 9 Road sit=rebaixado fonte=RSSSF (suri95)
+    suri95:26: Relegated: Road, PVV
+## sur-1 1994/95 pos 10 P.V.V. sit=rebaixado fonte=RSSSF (suri95)
+    suri95:26: Relegated: Road, PVV
+## sur-1 1995/96 pos 9 Boxel sit=rebaixado fonte=RSSSF (suri96)
+    suri96:22: 8. SNL                27  5 11 11  29- 33 26  Promotion/relegation matches
+    suri96:23: 9. Boxel              27  4 14  9  26- 41 26  Promotion/relegation matches
+    suri96:24: 10. Kamal Dewaker      27  2  5 20  23- 71 11  Relegated
+    suri96:26: Promoted: Jai Hind 92; for results of promotion/relegation see below.
+    suri96:222: 8. SNL                27  5 11 11  29- 33 26  Promotion/relegation matches
+    suri96:223: 9. Boxel              27  4 14  9  26- 41 26  Promotion/relegation matches
+    suri96:224: 10. Kamal Dewaker      27  2  5 20  23- 71 11  Relegated
+    suri96:228: Promotion/Relegation
+    suri96:257: Road promoted, Boxel relegated.
+## sur-1 2002/03 pos 12 Kamal Dewaker sit=rebaixado fonte=RSSSF (suri03)
+    suri03:23: 11. DEGO                 24  9  2 13 33-40 26 [-3] Promotion/relegation **
+    suri03:36: Jai Hind Nickerie will be relegated and will participate in the
+    suri03:291: 11. DEGO                 24  9  2 13 33-40 26 [-3] Promotion/relegation **
+    suri03:304: Jai Hind Nickerie will be relegated and will participate in the
+    suri03:311: Kamel Dewaker to promotion/relegation play-off, SNL relegated
+    suri03:393: Kamel Dewaker relegated
+    suri03:476: sv Moengo Tapoe relegated, apparently as punishment,
+    suri03:477: also relegated: Cruzeiro, Inter Kaja and Klaas Tiger
+    suri03:733: sv Moengo Tapoe relegated, apparently as punishment,
+    suri03:734: also relegated: Cruzeiro, Inter Kaja and Klaas Tiger
+    suri03:903: gained admittance to the promotion/relegation play-off for the
+    suri03:1107: gained admittance to the promotion/relegation play-off for the
+## sur-1 2002/03 pos 13 S.N.L. sit=rebaixado fonte=RSSSF (suri03)
+    suri03:23: 11. DEGO                 24  9  2 13 33-40 26 [-3] Promotion/relegation **
+    suri03:36: Jai Hind Nickerie will be relegated and will participate in the
+    suri03:291: 11. DEGO                 24  9  2 13 33-40 26 [-3] Promotion/relegation **
+    suri03:304: Jai Hind Nickerie will be relegated and will participate in the
+    suri03:311: Kamel Dewaker to promotion/relegation play-off, SNL relegated
+    suri03:393: Kamel Dewaker relegated
+    suri03:476: sv Moengo Tapoe relegated, apparently as punishment,
+    suri03:477: also relegated: Cruzeiro, Inter Kaja and Klaas Tiger
+    suri03:733: sv Moengo Tapoe relegated, apparently as punishment,
+    suri03:734: also relegated: Cruzeiro, Inter Kaja and Klaas Tiger
+    suri03:903: gained admittance to the promotion/relegation play-off for the
+    suri03:1107: gained admittance to the promotion/relegation play-off for the
+## sur-1 2005/06 pos 12 Randjiet Boys sit=rebaixado fonte=RSSSF (suri06)
+    suri06:31: 12. Randjiet Boys     26  5  5 16 28-62 20  Relegation Playoff
+    suri06:33: 13. Takdier Boys      26  4  8 14 31-67 20  Relegation Playoff
+    suri06:34: 14. Boma Star         26  5  4 17 30-73 19  [*]  Relegated
+    suri06:36: [*] HOB were renamed Boma Star; following their relegation, Boma Star
+    suri06:386: 12. Randjiet Boys     26  5  5 16 28-62 20  Relegation Playoff
+    suri06:388: 13. Takdier Boys      26  4  8 14 31-67 20  Relegation Playoff
+    suri06:389: 14. Boma Star         26  5  4 17 30-73 19  [*]  Relegated
+    suri06:391: [*] HOB were renamed Boma Star; following their relegation, Boma Star
+    suri06:401: Relegation Playoff [Jun 4, Dr.ir. Franklin Essed Stadion]
+    suri06:405: Randjiet Boys relegated
+    suri06:553: 13. Ferano                 23  2  2 19 21-82  8  Relegated
+    suri06:554: -. SV 2000 (Moengo)       13  2  1 10 19-49  7  Relegated
+    suri06:851: 13. Ferano                 23  2  2 19 21-82  8  Relegated
+    suri06:852: -. SV 2000 (Moengo)       13  2  1 10 19-49  7  Relegated
+    suri06:889: Arsenal, Fortuna'75 and Ferano all relegated; all three also had
+    suri06:1541: compete as such at the 2nd level 2006/07 following the relegation of
+    suri06:1554: After the season, Selection merged with Boma Star (relegated from the
+    suri06:1582: 7. Reeberg United    16                18  Relegation Playoff
+    suri06:1583: 8. Real Poerwo       16                18  Relegation Playoff
+    suri06:1584: 9. Boma Star         16                 8  Relegated
+    suri06:1586: Relegation Playoff [Apr 2]
+    suri06:1799: 9. Caravan           18  2  3 13        6  [-3]  Relegated
+    suri06:1800: 10. Hind Boys         18  0  1 17       -5  [-6]  Relegated
+## sur-1 2007/08 pos 10 Jai Hanuman sit=rebaixado fonte=RSSSF (suri08)
+    suri08:29: 10.Jai Hanuman               22   7  3 12  40-39  24  Relegation Playoff
+    suri08:31: 11.Randjiet Boys (Leidingen) 22   6  6 10  26-37  24  Relegation Playoff
+    suri08:32: 12.Royal'95                  22   4  6 12  21-40  18  Relegated
+    suri08:422: 10.Jai Hanuman               22   7  3 12  40-39  24  Relegation Playoff
+    suri08:424: 11.Randjiet Boys (Leidingen) 22   6  6 10  26-37  24  Relegation Playoff
+    suri08:425: 12.Royal'95                  22   4  6 12  21-40  18  Relegated
+    suri08:427: Relegation Playoff [May 17]
+    suri08:431: NB: Jai Hanuman relegated; Randjiet Boys play off against Excelsior
+    suri08:434: Promotion/Relegation Playoff
+    suri08:444: Excelsior promoted, Randjiet Boys relegated
+    suri08:453: NB: after the season, relegated side Royal'95 merged with De Rest
+    suri08:722: 10.Lavoco                    20   3  5 12  26-47  14  Relegation Playoff
+    suri08:724: 11.Cosmos                    20   0  1 19  11-74   1  Relegated
+    suri08:1013: 10.Lavoco                    20   3  5 12  26-47  14  Relegation Playoff
+    suri08:1015: 11.Cosmos                    20   0  1 19  11-74   1  Relegated
+    suri08:1018: Promotion/Relegation Playoff 1st/2nd level
+    suri08:1029: Excelsior promoted, Randjiet Boys relegated
+    suri08:1032: Promotion/Relegation Playoff 2nd/3rd level
+    suri08:1044: NB: PSV promoted, Lavoco relegated
+    suri08:1458: Prompotion/Relegation Playoff
+    suri08:1471: NB: PSV promoted, Lavoco relegated
+    suri08:2401: 8.Hindelaya                 16   5  4  7  23-26  19  Relegation Playoff
+    suri08:2403: 9.SV Houttuin               16   1  1 14  19-67   4  Relegated
+    suri08:2408: NB: ADO/Kamel Dewaker '92 apparently relegated or withdrew
+    suri08:2578: promotion/relegation matches against Hindelaya
+    suri08:2647: 10.Real Jagtlust              9   0  4  5          4  Relegated
+    suri08:2648: 11.Olympia                   10   0  2  8          2  Relegated
+    suri08:2651: are relegated directly; 9th placed club play off against 3rd
+    suri08:2894: 9.SDO                       12   3  1  8         10  Relegation Playoff
+    suri08:2896: 10.Prakash                   12                    9  Relegated
+    suri08:2897: 11.Jai Kisan                 12                    7  Relegated
+    suri08:2898: 12.Southline                                          Relegated
+    suri08:2899: 13.Remo                                               Relegated
+    suri08:2901: Promotion/Relegation Playoff
+    suri08:3110: Promotion/Relegation Playoff
+## sur-1 2007/08 pos 11 Randjiet Boys sit=rebaixado fonte=RSSSF (suri08)
+    suri08:29: 10.Jai Hanuman               22   7  3 12  40-39  24  Relegation Playoff
+    suri08:31: 11.Randjiet Boys (Leidingen) 22   6  6 10  26-37  24  Relegation Playoff
+    suri08:32: 12.Royal'95                  22   4  6 12  21-40  18  Relegated
+    suri08:422: 10.Jai Hanuman               22   7  3 12  40-39  24  Relegation Playoff
+    suri08:424: 11.Randjiet Boys (Leidingen) 22   6  6 10  26-37  24  Relegation Playoff
+    suri08:425: 12.Royal'95                  22   4  6 12  21-40  18  Relegated
+    suri08:427: Relegation Playoff [May 17]
+    suri08:431: NB: Jai Hanuman relegated; Randjiet Boys play off against Excelsior
+    suri08:434: Promotion/Relegation Playoff
+    suri08:444: Excelsior promoted, Randjiet Boys relegated
+    suri08:453: NB: after the season, relegated side Royal'95 merged with De Rest
+    suri08:722: 10.Lavoco                    20   3  5 12  26-47  14  Relegation Playoff
+    suri08:724: 11.Cosmos                    20   0  1 19  11-74   1  Relegated
+    suri08:1013: 10.Lavoco                    20   3  5 12  26-47  14  Relegation Playoff
+    suri08:1015: 11.Cosmos                    20   0  1 19  11-74   1  Relegated
+    suri08:1018: Promotion/Relegation Playoff 1st/2nd level
+    suri08:1029: Excelsior promoted, Randjiet Boys relegated
+    suri08:1032: Promotion/Relegation Playoff 2nd/3rd level
+    suri08:1044: NB: PSV promoted, Lavoco relegated
+    suri08:1458: Prompotion/Relegation Playoff
+    suri08:1471: NB: PSV promoted, Lavoco relegated
+    suri08:2401: 8.Hindelaya                 16   5  4  7  23-26  19  Relegation Playoff
+    suri08:2403: 9.SV Houttuin               16   1  1 14  19-67   4  Relegated
+    suri08:2408: NB: ADO/Kamel Dewaker '92 apparently relegated or withdrew
+    suri08:2578: promotion/relegation matches against Hindelaya
+    suri08:2647: 10.Real Jagtlust              9   0  4  5          4  Relegated
+    suri08:2648: 11.Olympia                   10   0  2  8          2  Relegated
+    suri08:2651: are relegated directly; 9th placed club play off against 3rd
+    suri08:2894: 9.SDO                       12   3  1  8         10  Relegation Playoff
+    suri08:2896: 10.Prakash                   12                    9  Relegated
+    suri08:2897: 11.Jai Kisan                 12                    7  Relegated
+    suri08:2898: 12.Southline                                          Relegated
+    suri08:2899: 13.Remo                                               Relegated
+    suri08:2901: Promotion/Relegation Playoff
+    suri08:3110: Promotion/Relegation Playoff
+## sur-1 2008/09 pos 9 Excelsior de Meerzorg sit=rebaixado fonte=RSSSF (suri09)
+    suri09:28: 9.Excelsior (Meerzorg)      20   5  4 11  34-52  19  Relegation Playoff
+    suri09:30: 10.Super Red Eagles (P'ribo) 20   4  4 12  32-49  16  Relegated
+    suri09:31: 11.Takdier Boys (Paramaribo) 20   2  4 14  22-53  10  Relegated
+    suri09:327: 9.Excelsior (Meerzorg)      20   5  4 11  34-52  19  Relegation Playoff
+    suri09:329: 10.Super Red Eagles (P'ribo) 20   4  4 12  32-49  16  Relegated
+    suri09:330: 11.Takdier Boys (Paramaribo) 20   2  4 14  22-53  10  Relegated
+    suri09:337: Promotion/Relegation Playoff
+    suri09:345: NB: Excelsior relegated, The Brothers promoted
+    suri09:659: 10.Eendracht/The Score       24   7  8  9  34-39  29  Relegation Playoff
+    suri09:661: 11.Fortuna'75 (Lelydorp)     24   7  6 11  49-54  27  Relegated
+    suri09:662: 12.Pechan (Uitkijk)          24   7  4 13  41-52  25  Relegated
+    suri09:663: 13.PSV (Paramaribo)          24   0  5 19  28-77   5  [*2]  Relegated
+    suri09:665: [*1] Royal'95, relegated from the hoofdklasse 2007/08, merged with
+    suri09:1008: 10.Eendracht/The Score       24   7  8  9  34-39  29  Relegation Playoff
+    suri09:1010: 11.Fortuna'75 (Lelydorp)     24   7  6 11  49-54  27  Relegated
+    suri09:1011: 12.Pechan (Uitkijk)          24   7  4 13  41-52  25  Relegated
+    suri09:1012: 13.PSV (Paramaribo)          24   0  5 19  28-77   5  [*2]  Relegated
+    suri09:1014: [*1] Royal'95, relegated from the hoofdklasse 2007/08, merged with
+    suri09:1023: Promotion/Relegation Playoff 1st/2nd level
+    suri09:1031: NB: Excelsior relegated, The Brothers promoted
+    suri09:1033: NB: Super Red Eagles (relegated from first level 2009) announced the
+    suri09:1039: Promotion/Relegation Playoff 2nd/3rd level
+    suri09:1047: NB: Peto promoted to second level, Eendracht relegated to Livorno SO
+    suri09:1462: Promotion/Relegation Playoff
+    suri09:1470: NB: Peto promoted to second level, Eendracht relegated to Livorno SO
+    suri09:1951: 8.Cura Boys                 15   4  2  9         14  Relegation Playoff
+    suri09:1953: 9.SCV/Insaniet              15   2  1 12          7  Relegated
+    suri09:1958: Promotion/Relegation Playoff (over 2 legs)
+    suri09:2228: Relegation Playoff [May 3]
+    suri09:2231: NB: De Vierkinderen relegated; SV Welgedacht C play off against
+    suri09:2234: Promotion/Relegation Playoff [Jul]
+    suri09:2368: Relegation Round
+    suri09:2599: NB: Sparta relegated; Boca Juniors to promotion/relegation playoff
+## sur-1 2009/10 pos 9 Jai Hanuman sit=rebaixado fonte=RSSSF (suri2010)
+    suri2010:28: 9.Jai Hanuman               17   1  7  9  19-37  10  [1-1]  Relegation Playoff
+    suri2010:30: 10.FCS-Nacional (Paramaribo)  9   1  3  5  10-17   6  Relegated
+    suri2010:258: 9.Jai Hanuman               17   1  7  9  19-37  10  [1-1]  Relegation Playoff
+    suri2010:260: 10.FCS-Nacional (Paramaribo)  9   1  3  5  10-17   6  Relegated
+    suri2010:271: Promotion/Relegation 1st/2nd level
+    suri2010:279: NB: Excelsior promoted, Jai Hanuman relegated
+    suri2010:629: 10.Peto Ondro (Moengo)       24   5  9 10  30-50  24  Relegation Playoff
+    suri2010:976: 10.Peto Ondro (Moengo)       24   5  9 10  30-50  24  Relegation Playoff
+    suri2010:985: Promotion/Relegation 2nd/3rd level
+    suri2010:993: NB: Real Saramacca promoted, Peto relegated
+    suri2010:1808: 7.Cura Boys                 16   5  2  9  23-38  17  [*3]  Relegation Playoff
+    suri2010:1812: 9.Fortaleza (Bernardstad)   16   1  4 11  24-43   7  [*3]  Relegated
+    suri2010:1816: NB: eventually Cura Boys entered relegation playoff instead of
+    suri2010:1947: NB: RAS'75 promoted; Bangun Muda enter promotion/relegation
+    suri2010:2149: 10.Jivan Jotie               20   4  4 12  30-49  16  Relegated
+    suri2010:2150: 11.Hindelaya                 19   3  3 13  27-52  12  Relegated
+    suri2010:2157: NB: Caravan finished 9th and will enter promotion/relegation playoff
+    suri2010:2185: Promotion/Relegation Playoff [May 16?]
+    suri2010:2333: Promotion/Relegation Playoff [May 16?]
+## sur-1 2010/11 pos 10 The Brothers sit=rebaixado fonte=RSSSF (suri2011)
+    suri2011:17: Regular Stage | Championship Playoff | Relegation Playoff
+    suri2011:30: 7.Robinhood (Paramaribo)     18   5  3 10  32-44  18  Relegation Playoff
+    suri2011:31: 8.Boskamp (Boskamp)          18   3  6  9  23-36  15  Relegation Playoff
+    suri2011:32: 9.Voorwaarts (Paramaribo)    18   4  2 12  18-38  14  Relegation Playoff
+    suri2011:33: 10.The Brothers (Coronie)     18   3  4 11  17-41  13  Relegation Playoff
+    suri2011:46: Relegation Playoff
+    suri2011:53: 9.Voorwaarts (Paramaribo)     6   2  1  3   9-15   7  Relegation Playoff
+    suri2011:55: 10.The Brothers (Coronie)      6   1  1  4  12-20   4  Relegated
+    suri2011:59: Promotion/Relegation 1st/2nd level
+    suri2011:177: 10.Real Saramacca (Grankreek) 22   7  3 12  31-44  24  Relegation Playoff
+    suri2011:179: 11.Jai Hanuman                22   3  5 14  32-47  14  Relegated
+    suri2011:180: 12.Fortuna (Saramacca)        22   2  3 17  21-74   9  Relegated
+    suri2011:186: Promotion/Relegation 2nd/3rd level
+## sur-1 2011/12 pos 9 Voorwaarts sit=rebaixado fonte=RSSSF (suri2012)
+    suri2012:28: 9.Voorwaarts (Paramaribo)    27   8  3 16  38-54  27  Relegation Playoff
+    suri2012:30: 10.Kamel Dewaker (Livorno)    27   4  3 20  19-54  15  Relegated
+    suri2012:32: Promotion/Relegation 1st/2nd level
+    suri2012:40: NB: Randjiet Boys promoted, Voorwaarts relegated
+    suri2012:176: 10.Real Saramacca (Grankreek) 22   6  4 12  39-56  22  Relegation Playoff
+    suri2012:178: 11.FCS-Nacional (Paramaribo)  22   4  3 15  29-75  15  Relegated
+    suri2012:179: 12.The Brothers (Coronie)     22   4  1 17  25-69  13  Relegated
+    suri2012:181: Promotion/Relegation 2nd/3rd level
+    suri2012:189: NB: Botopasi promoted, Real Saramacca relegated
+## sur-1 2013/14 pos 9 Boskamp sit=rebaixado fonte=RSSSF (suri2014)
+    suri2014:30: 10.Robinhood (Paramaribo)     18   0  6 12  20-53   6  Relegated
+    suri2014:231: 10.Robinhood (Paramaribo)     18   0  6 12  20-53   6  Relegated
+    suri2014:243: NB: Transvaal remain at top level, Boskamp enter relegation playoff
+    suri2014:245: Promotion/Relegation Playoff
+    suri2014:253: NB: Botopasi promoted, Boskamp relegated
+    suri2014:337: 10.Inter Rica (Moengo)        22   4  7 11  21-29  19  Relegation Playoff
+    suri2014:339: 11.Randjiet Boys (Leidingen)  22   4  6 12  28-52  18  Relegated
+    suri2014:340: 12.Tammenga (Kwatta)          22   3  1 18  37-95  10  Relegated
+    suri2014:342: Promotion/Relegation Playoff
+    suri2014:350: NB: PVV promoted, Inter Rica relegated
+## sur-1 2014/15 pos 9 Boma Star sit=rebaixado fonte=RSSSF (suri2015)
+    suri2015:28: 9.Boma Star                  18   4  4 10  25-40  16  Relegation Playoff
+    suri2015:30: 10.SNL                        18   2  3 13  18-43   9  Relegated
+    suri2015:225: 9.Boma Star                  18   4  4 10  25-40  16  Relegation Playoff
+    suri2015:227: 10.SNL                        18   2  3 13  18-43   9  Relegated
+    suri2015:235: Promotion/Relegation Playoff
+    suri2015:243: NB: Robinhood promoted, Boma Star relegated
+    suri2015:357: 10.West United (Coronie)      21   5  6 10  29-34  21  Relegation Playoff
+    suri2015:359: 11.Kamel Dewaker              22   2  3 17  21-47   9  Relegated
+    suri2015:360: 12.Boskamp                    22   2  3 17  26-87   9  Relegated
+    suri2015:612: 10.West United (Coronie)      21   5  6 10  29-34  21  Relegation Playoff
+    suri2015:614: 11.Kamel Dewaker              22   2  3 17  21-47   9  Relegated
+    suri2015:615: 12.Boskamp                    22   2  3 17  26-87   9  Relegated
+    suri2015:624: Promotion/Relegation Playoff
+## hai-1 2002 Clôture pos 15 Triomphe sit=rebaixado fonte=RSSSF (haiti02)
+    haiti02:487: NB: Excelsior and Triomphe relegated.
+## hai-1 2002 Clôture pos 16 Excelsior Club sit=rebaixado fonte=RSSSF (haiti02)
+    haiti02:487: NB: Excelsior and Triomphe relegated.
+## hai-1 2011 Clôture pos 5 Racing Club Haïtien sit=rebaixado fonte=RSSSF (haiti2011)
+    haiti2011:72: 11.AS Saint-Louis du Nord                 28  10  5 13  17-23  35  Relegated
+    haiti2011:73: 12.Racing Club Haïtien (Port-au-Prince)   28   8 10 10  26-25  34  Relegated
+    haiti2011:74: 13.AS de Carrefour                        28   7 11 10  23-23  32  Relegated
+    haiti2011:75: 14.Triomphe (Liancourt)                   28   7  3 18  11-45  24  Relegated
+    haiti2011:76: 15.Racing FC (Gonaïves)                   28   5  7 16  17-51  22  Relegated
+## hai-1 2011 Clôture pos 11 AS Carrefour sit=rebaixado fonte=RSSSF (haiti2011)
+    haiti2011:72: 11.AS Saint-Louis du Nord                 28  10  5 13  17-23  35  Relegated
+    haiti2011:73: 12.Racing Club Haïtien (Port-au-Prince)   28   8 10 10  26-25  34  Relegated
+    haiti2011:74: 13.AS de Carrefour                        28   7 11 10  23-23  32  Relegated
+    haiti2011:75: 14.Triomphe (Liancourt)                   28   7  3 18  11-45  24  Relegated
+    haiti2011:76: 15.Racing FC (Gonaïves)                   28   5  7 16  17-51  22  Relegated
+## hai-1 2011 Clôture pos 12 AS Saint-Louis du Nord sit=rebaixado fonte=RSSSF (haiti2011)
+    haiti2011:72: 11.AS Saint-Louis du Nord                 28  10  5 13  17-23  35  Relegated
+    haiti2011:73: 12.Racing Club Haïtien (Port-au-Prince)   28   8 10 10  26-25  34  Relegated
+    haiti2011:74: 13.AS de Carrefour                        28   7 11 10  23-23  32  Relegated
+    haiti2011:75: 14.Triomphe (Liancourt)                   28   7  3 18  11-45  24  Relegated
+    haiti2011:76: 15.Racing FC (Gonaïves)                   28   5  7 16  17-51  22  Relegated
+## hai-1 2011 Clôture pos 14 Triomphe sit=rebaixado fonte=RSSSF (haiti2011)
+    haiti2011:72: 11.AS Saint-Louis du Nord                 28  10  5 13  17-23  35  Relegated
+    haiti2011:73: 12.Racing Club Haïtien (Port-au-Prince)   28   8 10 10  26-25  34  Relegated
+    haiti2011:74: 13.AS de Carrefour                        28   7 11 10  23-23  32  Relegated
+    haiti2011:75: 14.Triomphe (Liancourt)                   28   7  3 18  11-45  24  Relegated
+    haiti2011:76: 15.Racing FC (Gonaïves)                   28   5  7 16  17-51  22  Relegated
+## hai-1 2011 Clôture pos 15 Racing des Gonaïves sit=rebaixado fonte=RSSSF (haiti2011)
+    haiti2011:72: 11.AS Saint-Louis du Nord                 28  10  5 13  17-23  35  Relegated
+    haiti2011:73: 12.Racing Club Haïtien (Port-au-Prince)   28   8 10 10  26-25  34  Relegated
+    haiti2011:74: 13.AS de Carrefour                        28   7 11 10  23-23  32  Relegated
+    haiti2011:75: 14.Triomphe (Liancourt)                   28   7  3 18  11-45  24  Relegated
+    haiti2011:76: 15.Racing FC (Gonaïves)                   28   5  7 16  17-51  22  Relegated
+## hai-1 2012 pos 9 Violette sit=rebaixado fonte=RSSSF (haiti2012)
+    haiti2012:17: Regular Phase | Championship Playoff | Relegation Playoff
+    haiti2012:30: 7.Cavaly (Léogâne)                       22   7  7  8  16-21  28  Relegation Playoff
+    haiti2012:31: 8.Victory SC (Port-au-Prince)            22   5 10  7  16-17  25  Relegation Playoff
+    haiti2012:32: 9.Violette AC (Port-au-Prince)           22   7  4 11  19-22  25  Relegation Playoff
+    haiti2012:33: 10.Don Bosco FC (Pétion-Ville)            22   4 10  8  12-17  22  Relegation Playoff
+    haiti2012:34: 11.AS Mirebalais                          22   4  9  9   9-15  21  Relegation Playoff
+    haiti2012:35: 12.AS Capoise (Cap Haïtien)               22   4  9  9  12-23  21  Relegation Playoff
+    haiti2012:53: Relegation Playoff
+    haiti2012:62: 11.Violette AC (Port-au-Prince)           32  10  5 17  26-34  35  Relegated
+    haiti2012:63: 12.AS Capoise (Cap Haïtien)               32   7 11 14  18-37  32  Relegated
+## hai-1 2012 pos 12 AS Capoise sit=rebaixado fonte=RSSSF (haiti2012)
+    haiti2012:17: Regular Phase | Championship Playoff | Relegation Playoff
+    haiti2012:30: 7.Cavaly (Léogâne)                       22   7  7  8  16-21  28  Relegation Playoff
+    haiti2012:31: 8.Victory SC (Port-au-Prince)            22   5 10  7  16-17  25  Relegation Playoff
+    haiti2012:32: 9.Violette AC (Port-au-Prince)           22   7  4 11  19-22  25  Relegation Playoff
+    haiti2012:33: 10.Don Bosco FC (Pétion-Ville)            22   4 10  8  12-17  22  Relegation Playoff
+    haiti2012:34: 11.AS Mirebalais                          22   4  9  9   9-15  21  Relegation Playoff
+    haiti2012:35: 12.AS Capoise (Cap Haïtien)               22   4  9  9  12-23  21  Relegation Playoff
+    haiti2012:53: Relegation Playoff
+    haiti2012:62: 11.Violette AC (Port-au-Prince)           32  10  5 17  26-34  35  Relegated
+    haiti2012:63: 12.AS Capoise (Cap Haïtien)               32   7 11 14  18-37  32  Relegated

@@ -1,0 +1,284 @@
+===== mex-1
+  rebaixados: 34 -> 55; saíram 0, entraram 21
+  ENTROU rebaixado: 1956/57 Monterrey | seguinte: 1957/58:não, 1958/59:não
+      frase: mex57:483: Monterrey               24       4      7       13      23:46   -23     15 (relegated)
+      frase: mex57:597: Relegated: Monterrey
+      frase: mex57:1013: Relegated from first level: Monterrey
+  ENTROU rebaixado: 1957/58 Tampico | seguinte: 1958/59:não, 1959/60:joga
+      frase: mex58:546: Tampico                 26      5       7       14      22:39   -17     17 (relegated)
+      frase: mex58:653: Relegated to second level: Tampico
+      frase: mex58:1091: Relegated from first level: Tampico
+  ENTROU rebaixado: 1968/69 Jabatos de Nuevo León | seguinte: 1969/70:não, 1970 México 70:não
+      frase: mex69:712: 15. Nuevo León          30       7       7      16      33      44      21           (relegation playoff) [Monterrey]
+      frase: mex69:736: Jabatos Nuevo León relegated
+      frase: mex69:1693: Relegated from First level: Jabatos Nuevo León
+  ENTROU rebaixado: 1970/71 Atlas | seguinte: 1971/72:não, 1972/73:joga
+      frase: mex71:519: 9. Atlas              34       5      12      17      32      48      22           (relegation playoffs) [Guadalajara]
+      frase: mex71:613: Atlas relegated
+      frase: mex71:1264: Relegated from first level: Atlas
+  ENTROU rebaixado: 1976/77 Zacatepec | seguinte: 1977/78:não, 1978/79:joga
+      frase: mex77:1015: 5. Zacatepec          38       7      13      18      28      53      27           (relegation playoffs)
+      frase: mex77:1109: Zacatepec relegated
+      frase: mex77:2168: Relegated from first level: Zacatepec
+  ENTROU rebaixado: 1982/83 Zacatepec | seguinte: 1983/84:não, 1984/85:joga
+      frase: mex83:1021: 5. Zacatepec          38       6      18      14      30      39      30           (relegation playoffs)
+      frase: mex83:1115: Zacatepec relegated
+      frase: mex83:1919: Relegated from first level: Zacatepec
+  ENTROU rebaixado: 1987/88 Correcaminos UAT | seguinte: 1988/89:joga, 1989/90:joga
+      frase: mex88:1310: Relegated to second level: U.A.Tamaulipas
+      frase: mex88:2200: Relegated from first level: U.A.Tamaulipas
+      frase: mex88:2202: NB: U.A. Tamaulipas had been relegated, however bought the franchise of
+  ENTROU rebaixado: 1988/89 Atlético Potosino | seguinte: 1989/90:não, 1990/91:não
+      frase: mex89:1337: 5. Atlético Potosino  38       5      10      23      31      68             20 (relegated) [San Luis Potosí]
+      frase: mex89:1534: Relegated to second level: Atlético Potosino
+      frase: mex89:2485: Relegated from first level: Atlético Potosino
+  ENTROU rebaixado: 1989/90 Atlante | seguinte: 1990/91:não, 1991/92:joga
+      frase: mex90:978: 5. Atlante            38       9      10      19      36      50      24     28 (relegated) [Querétaro]
+      frase: mex90:1271: Relegated to second level: Atlante
+      frase: mex90:1275: Atlante (relegated) moved back to Mexico City
+  ENTROU rebaixado: 1990/91 Irapuato | seguinte: 1991/92:não, 1992/93:não
+      frase: mex91:1302: 5. Irapuato           38       7      12      19      38      72             26 (relegated)
+      frase: mex91:1441: Relegated to second level: Irapuato
+      frase: mex91:2336: Relegated from first level: Irapuato.
+  ENTROU rebaixado: 1991/92 Cobras | seguinte: 1992/93:não, 1993/94:não
+      frase: mex92:1236: 5. Cobras             38       5      10      23      33      60             20 (relegated)[Ciudad Juárez]
+      frase: mex92:1445: Relegated to second level: Cobras
+      frase: mex92:2131: Relegated from first level: Cobras Ciudad Juárez.
+  ENTROU rebaixado: 1992/93 Pachuca | seguinte: 1993/94:não, 1994/95:não
+      frase: mex93:1013: 5. Pachuca            38      10       7      21      39      56             27 (relegated)
+      frase: mex93:1059: 20. Pachuca          0.7105  (relegated)
+      frase: mex93:1174: Relegated to second level: Pachuca
+  ENTROU rebaixado: 1993/94 Querétaro | seguinte: 1994/95:não, 1995/96:não
+      frase: mex94:1026: 5. Querétaro                  38       6      15      17      38      60      23     27 (relegated)
+      frase: mex94:1129: 20. Querétaro                   0.7456       (85/114) (relegated)
+      frase: mex94:1243: Relegated to second level: Querétaro
+  ENTROU rebaixado: 1994/95 Correcaminos UAT | seguinte: 1995/96:não, 1996 Invierno:não
+      frase: mex95:1013: 18. U.A.Tamaulipas       0.7054     ( 79/112)  (relegated)
+      frase: mex95:1316: Relegated to second level: U.A.Tamaulipas and T.M. Gallos Blancos
+      frase: mex95:1890: Relegated from first level: U.A.Tamaulipas and T.M. Gallos Blancos
+  ENTROU rebaixado: 1994/95 Tampico Madero | seguinte: 1995/96:não, 1996 Invierno:não
+      frase: mex95:983: 5. Tampico - Madero   36       8       7      21      41      74             23 (relegated)[Tampico/Querétaro]
+      frase: mex95:1014: 19. TM Gallos Blancos    0.6389     ( 23/ 36)  (relegated)
+  ENTROU rebaixado: 1995/96 Tigres | seguinte: 1996 Invierno:não, 1997 Verano:não
+      frase: mex96:818: 2. U.A.N.L.           34      12      13       9      38      38              49 (repechaje)(relegated) [Monterrey]
+      frase: mex96:868: 18. U.A.N.L.            0.8426      (91/108) (relegated)
+      frase: mex96:1145: Relegated: U.A.N.L.
+  ENTROU rebaixado: 1997 Verano Pachuca | seguinte: 1997 Invierno:não, 1998 Verano:não
+      frase: mex97:696: 5. Pachuca            17        5       2      10      24      32             17 (relegated)
+      frase: mex97:1165: 5. Pachuca            17        5       2      10      24      32             17 (relegated)
+      frase: mex97:1216: 18. Pachuca              0.70588    ( 24/ 34) (relegated)
+  ENTROU rebaixado: 2002 Verano León | seguinte: 2002 Apertura:não, 2003 Clausura:não
+      frase: mex02:749: 5. León               18       2       4      12      17      36             10 (relegation/promotion playoffs)
+      frase: mex02:1253: 5. León               18       2       4      12      17      36             10 (relegation/promotion playoffs)
+      frase: mex02:1300: 19. León        103/104  0.9904  relegated
+  ENTROU rebaixado: 2003 Clausura Colibríes de Morelos | seguinte: 2003 Apertura:não, 2004 Clausura:não
+      frase: mex03:1307: Colibries relegated.
+  ENTROU rebaixado: 2011 Clausura Necaxa | seguinte: 2011 Apertura:não, 2012 Clausura:não
+      frase: mex2011:1056: NB: Necaxa relegated
+  ENTROU rebaixado: 2013 Clausura Querétaro | seguinte: 2013 Apertura:joga, 2014 Clausura:joga
+      frase: mex2013:621: NB: Querétaro are relegated and thus not eligible to enter the quarterfinals
+      frase: mex2013:1037: NB: Querétaro are relegated and thus not eligible to enter the quarterfinals
+      frase: mex2013:1060: Querétaro               1.0196  Relegated
+===== usa-1
+  rebaixados: 0 -> 0; saíram 0, entraram 0
+===== can-1
+  rebaixados: 0 -> 0; saíram 0, entraram 0
+===== cuw-1
+  rebaixados: 24 -> 35; saíram 0, entraram 11
+  ENTROU rebaixado: 1932 M.S.Z. | seguinte: 1933:não, 1934/35:não
+      frase: nedant32:65: 10.M.S.Z.           9  1  0  8   4-33   2  Relegation Playoff
+      frase: nedant32:82: NB: Bismarck promoted, M.S.Z. relegated
+  ENTROU rebaixado: 1969/70 Wacker | seguinte: 1971/72:não, 1973:não
+      frase: nedant70:334: 6.Wacker               14  3  4  7  18-21  10  Relegation Playoff
+      frase: nedant70:367: 8.Wacker                6  1  4  1   8- 8   4  [-2]  Relegated
+      frase: nedant70:400: 8.Wacker                6  1  4  1   8- 8   4  [-2]  Relegated
+  ENTROU rebaixado: 1974/75 Veendam de Willemstad | seguinte: 1976:não, 1976/77:não
+      frase: nedant75:118: NB: Veendam relegated; Victory Boys to promotion/relegation playoff
+  ENTROU rebaixado: 1974/75 Victory Boys | seguinte: 1976:não, 1976/77:joga
+      frase: nedant75:118: NB: Veendam relegated; Victory Boys to promotion/relegation playoff
+      frase: nedant75:120: Victory Boys relegated, Vesta promoted to 1976 league which
+  ENTROU rebaixado: 1976 Deportivo Portugués de Willemstad | seguinte: 1976/77:não, 1978:não
+      frase: nedant76:95: 8.Deportivo Portugués  16  4  3  9  17-24  11  Relegation Playoff
+  ENTROU rebaixado: 1998/99 Vesta | seguinte: 2000:não, 2001/02:não
+      frase: nedant99:119: Relegated: Vesta
+  ENTROU rebaixado: 2003/04 Inter Willemstad | seguinte: 2004/05:não, 2005/06:não
+      frase: nedant04:67: 10.Inter Willemstad                   18  3  3 12 15-34 12  Relegation Playoff  [15-35?]
+      frase: nedant04:281: 10.Inter Willemstad                   18  3  3 12 15-34 12  Relegation Playoff  [15-35?]
+      frase: nedant04:290: NB: Inter Willemstad relegated, Vesta promoted
+  ENTROU rebaixado: 2004/05 Santa Cruz de Curaçao | seguinte: 2005/06:não, 2006/07:não
+      frase: nedant05:58: 10.Deportivo Santa Cruz               17  2  1 14 16-43  7  Relegation Playoff
+      frase: nedant05:276: 10.Deportivo Santa Cruz               17  2  1 14 16-43  7  Relegation Playoff
+      frase: nedant05:286: NB: Hubentut Fortuna promoted, Santa Cruz relegated
+  ENTROU rebaixado: 2014 Vesta | seguinte: 2015:não, 2016:joga
+      frase: curacao2014:36: 10.VESTA (Willemstad)                  18   3  3 12  12-45  12  Relegation Playoff
+      frase: curacao2014:238: 10.VESTA (Willemstad)                  18   3  3 12  12-45  12  Relegation Playoff
+      frase: curacao2014:248: NB: Scherpenheuvel promoted, VESTA relegated
+  ENTROU rebaixado: 2015 Sithoc | seguinte: 2016:não, 2017:não
+      frase: curacao2015:36: 10.RKVFC Sithoc (Mahuma)               18   2  3 13  15-49   9  Relegation Playoff
+      frase: curacao2015:253: 10.RKVFC Sithoc (Mahuma)               18   2  3 13  15-49   9  Relegation Playoff
+      frase: curacao2015:263: NB: VESTA promoted, Sithoc relegated
+  ENTROU rebaixado: 2016 Jong Colombia | seguinte: 2017:não, 2017/18:joga
+      frase: curacao2016:36: 10.CRKSV Jong Colombia (Boca Samí)     18   2  5 11  13-41  11       Relegation Playoff
+      frase: curacao2016:239: 10.CRKSV Jong Colombia (Boca Samí)     18   2  5 11  13-41  11       Relegation Playoff
+      frase: curacao2016:249: NB: Inter Willemstad promoted, Jong Colombia relegated
+===== crc-1
+  rebaixados: 59 -> 65; saíram 0, entraram 6
+  ENTROU rebaixado: 1949 La Libertad | seguinte: 1950:joga, 1951:joga
+      frase: cos49:29: 8.CS La Libertad        14  4  2  8  27-43  10  Relegation Playoff
+  ENTROU rebaixado: 1955 Universidad de Costa Rica | seguinte: 1957:não, 1958:não
+      SEM FRASE COM O NOME; linhas 'relegat' das páginas da edição:
+        cos55:22: 8.Univ. de Costa Rica   18  5  2 11  29-41  12  Relegation Playoff
+        cos55:23: CS Uruguay (Coronado) 18  4  4 10  19-36  12  Relegation Playoff
+        cos55:24: 10.UD Moravia            18  2  4 12  14-50   8  Relegated
+        cos55:35: Relegation Playoff
+  ENTROU rebaixado: 1966 Turrialba | seguinte: 1967:não, 1968:não
+      frase: cos66:27: AD Turrialba          36  9  6 21  47-80  24  Relegation Playoff
+  ENTROU rebaixado: 1999/00 Goicoechea | seguinte: 2000/01:não, 2001/02:não
+      frase: cos00:264: 12.Goicochea            22  5  7 10 25-32 22  Relegation Playoff
+      frase: cos00:468: 12.Goicochea            22  5  7 10 25-32 22  Relegation Playoff
+      frase: cos00:503: Goicochea relegated.
+  ENTROU rebaixado: 2012 Clausura Orión | seguinte: 2012 Apertura:não, 2013 Clausura:não
+      frase: cos2012:123: 11.Orión FC                   40   6  7 27  32-76  25  Relegation Playoff
+      frase: cos2012:127: NB: Orión lost promotion/relegation playoff to Carmelita and were relegated
+  ENTROU rebaixado: 2021 Clausura Limón FC | seguinte: 2021 Apertura:não, 2022 Clausura:não
+      frase: cos2021:315: 12.Limón FC                   22   5  6 11  25-42  21  Relegation Playoff
+      frase: cos2021:568: 12.Limón FC                   22   5  6 11  25-42  21  Relegation Playoff
+      frase: cos2021:605: NB: Limón relegated
+===== hon-1
+  rebaixados: 59 -> 59; saíram 1, entraram 1
+  SAIU rebaixado: 2012 Clausura Platense de Puerto Cortés | seguinte: 2012 Apertura:joga, 2013 Clausura:joga
+      frase: hond2012:159: NB: Necaxa sold their license to Platense and were relegated instead of them
+  ENTROU rebaixado: 2012 Clausura Necaxa de Tegucigalpa | seguinte: 2012 Apertura:não, 2013 Clausura:não
+      frase: hond2012:155: 9.Necaxa (Tegucigalpa)             36  10  9 17  36-45  39  Relegated
+===== gua-1
+  rebaixados: 61 -> 89; saíram 0, entraram 28
+  ENTROU rebaixado: 1961/62 Zacapa | seguinte: 1963/64:não, 1964:não
+      frase: guat62:66: 11.Zacapa               22   7  5 10  34-48  19  Relegation Playoff
+      frase: guat62:76: 11.Zacapa                6   1  3  2   6- 9   5  Relegated
+  ENTROU rebaixado: 1965/66 Cobán Imperial | seguinte: 1966:não, 1967/68:não
+      frase: guat65:25: 10.Cobán                22   4  7 11  23-45  15  Relegation Playoff
+      frase: guat65:36: 4.Cobán                 3   0  1  2   3- 9   1  Relegated
+  ENTROU rebaixado: 1970/71 América de Guatemala | seguinte: 1971:não, 1972:não
+      frase: guat71a:26: 10.América              18   0  4 14  12-51   4  Relegation Playoff
+      frase: guat71a:46: 5.América              10   2  2  6   8-15   6  Relegated
+  ENTROU rebaixado: 1971 Fegua | seguinte: 1972:não, 1973:não
+      frase: guat71:25: 10.Fegua                18   2  0 16  11-51   4  Relegation Playoff
+      frase: guat71:37: Juca promoted, Fegua relegated
+  ENTROU rebaixado: 1979/80 Tiquisate | seguinte: 1980:não, 1981:não
+      frase: guat79:56: 12.Tiquisate             6   2  1  3   6-11   5  Relegated
+  ENTROU rebaixado: 1980 Chiquimula | seguinte: 1981:não, 1982:não
+      frase: guat80:46: 12.Chiquimula            6   0  3  3   4- 7   3  Relegated
+  ENTROU rebaixado: 1981 Tipografía Nacional | seguinte: 1982:não, 1983:não
+      frase: guat81:46: 12.Tip Nac               6   0  0  6   3-19   0  Relegated
+  ENTROU rebaixado: 1982 Pensamiento | seguinte: 1983:não, 1984:não
+      frase: guat82:54: 12.Pensamiento          12   3  5  4   7-10  11  Relegated
+  ENTROU rebaixado: 1985/86 Zacapa | seguinte: 1986:não, 1987:não
+      frase: guat85:53: Relegated: Zacapa
+  ENTROU rebaixado: 1990/91 Jalapa | seguinte: 1991/92:não, 1992/93:não
+      frase: guat91:54: Relegated: Jalapa
+  ENTROU rebaixado: 1991/92 Xelajú MC | seguinte: 1992/93:não, 1993/94:joga
+      frase: guat92:51: 12.Xelajú               10   3  2  5   8-20   8  Relegated
+  ENTROU rebaixado: 1993/94 Juventud Retalteca | seguinte: 1994/95:não, 1995/96:não
+      frase: guat94:50: Relegated: Juventud Retalteca (after a playoff against Amatitlan).
+  ENTROU rebaixado: 1994/95 Chiquimulilla | seguinte: 1995/96:não, 1996/97:não
+      frase: guat95:63: Chiquimulilla are relegated.
+  ENTROU rebaixado: 1995/96 Cobán Imperial | seguinte: 1996/97:não, 1997/98:joga
+      frase: guat96:67: Coban Imperial are relegated; Mictlan had to play off against runners-up
+  ENTROU rebaixado: 1998/99 Xelajú MC | seguinte: 1999 Apertura:não, 2000 Clausura:não
+      frase: guat99:327: 12.Xelajú MC                32  6  8 18 30-63 26  Relegated
+      frase: guat99:388: 12.Xelajú MC                32  6  8 18 30-63 26  Relegated
+  ENTROU rebaixado: 2000 Clausura Escuintla | seguinte: 2000 Apertura:não, 2001 Clausura:não
+      frase: guat00:597: 11.Escuintla                  44 11  6 27  41-84  39  Relegation Playoff
+      frase: guat00:606: Relegated in playoffs: Sacachispas, Escuintla.
+  ENTROU rebaixado: 2000 Clausura Sacachispas | seguinte: 2000 Apertura:não, 2001 Clausura:não
+      frase: guat00:595: 9.Sacachispas                44 13 11 20  45-67  50  Relegation Playoff  [*12]
+      frase: guat00:606: Relegated in playoffs: Sacachispas, Escuintla.
+  ENTROU rebaixado: 2001 Clausura Achuapa | seguinte: 2001 Reordenamiento:não, 2002 Clausura:não
+      frase: guat01:598: 10.Deportivo Achuapa          44  9 14 21  51-90  41  Relegation Playoff
+      frase: guat01:617: Petapa and Teculután promoted, Santa Lucía Cotzumalguapa and Achuapa relegated.
+      frase: guat01:1036: Petapa and Teculután promoted, Santa Lucía Cotzumalguapa and Achuapa relegated.
+  ENTROU rebaixado: 2001 Clausura Santa Lucía Cotzumalguapa | seguinte: 2001 Reordenamiento:não, 2002 Clausura:não
+      frase: guat01:599: 11.Santa Lucía Cotzumalguapa  44 10 10 24  59-107 40  Relegation Playoff
+      frase: guat01:617: Petapa and Teculután promoted, Santa Lucía Cotzumalguapa and Achuapa relegated.
+      frase: guat01:1036: Petapa and Teculután promoted, Santa Lucía Cotzumalguapa and Achuapa relegated.
+  ENTROU rebaixado: 2004 Clausura Teculután | seguinte: 2004 Apertura:não, 2005 Clausura:não
+      frase: guat04:487: 9.Teculután                  36 10  9 17  53-72  39  Relegation Playoff
+      frase: guat04:503: Heredia promoted, Teculután relegated
+      frase: guat04:1281: Heredia promoted, Teculután relegated
+  ENTROU rebaixado: 2006 Clausura Cobán Imperial | seguinte: 2006 Apertura:não, 2007 Clausura:não
+      frase: guat06:472: 8.Cobán Imperial             36  8 13 15  45-52  37  Relegation Playoff
+      frase: guat06:488: Cobán relegated, Zacapa promoted
+      frase: guat06:1355: Cobán relegated, Zacapa promoted
+  ENTROU rebaixado: 2008 Clausura Heredia | seguinte: 2008 Apertura:joga, 2009 Clausura:joga
+      frase: guat08:477: 9.Deportivo Heredia          36  7 11 18  40-55  32  Relegation Playoff
+      frase: guat08:494: NB: Universidad promoted, Heredia relegated; however, Heredia had
+      frase: guat08:497: relegation; they were renamed Heredia-Jaguares for 2008/09
+  ENTROU rebaixado: 2011 Clausura USAC | seguinte: 2011 Apertura:não, 2012 Clausura:não
+      frase: guat2011:150: 11.USAC                       44  13 14 17  50-59  53  Relegated
+  ENTROU rebaixado: 2011 Clausura Xinabajul | seguinte: 2011 Apertura:não, 2012 Clausura:não
+      frase: guat2011:151: 12.Xinabajul                  44  12  7 24  33-69  44  Relegated
+  ENTROU rebaixado: 2012 Clausura Juventud Retalteca | seguinte: 2012 Apertura:não, 2013 Clausura:não
+      frase: guat2012:149: 12.Juventud Retalteca         44   8 13 23  44-72  37  Relegated
+  ENTROU rebaixado: 2012 Clausura Zacapa | seguinte: 2012 Apertura:não, 2013 Clausura:não
+      frase: guat2012:148: 11.Zacapa                     44  11 13 20  55-79  46  Relegated
+  ENTROU rebaixado: 2015 Clausura Peñarol La Mesilla | seguinte: 2015 Apertura:não, 2016 Clausura:não
+      SEM FRASE COM O NOME; linhas 'relegat' das páginas da edição:
+        guat2015:629: 11.Halcones La Mesilla        44  11 10 23  48-76  43  Relegation Playoff
+        guat2015:631: 12.Coatepeque                 44   8 10 26  27-67  34  Relegated
+        guat2015:635: Promotion/Relegation Playoff [May 31]
+        guat2015:638: NB: Mictlán promoted, Halcones La Mesilla relegated
+  ENTROU rebaixado: 2025 Clausura Zacapa | seguinte: 2025 Apertura:não, 2026 Clausura:não
+      frase: guat2025:544: Relegated: Xinabajul, Zacapa
+===== slv-1
+  rebaixados: 57 -> 75; saíram 0, entraram 18
+  ENTROU rebaixado: 1972 Adler | seguinte: 1973:não, 1974/75:não
+      frase: elsalhist:730: Relegated: Adler (presumably after playoff among bottom-4).
+  ENTROU rebaixado: 1973 Excélsior de Santa Ana | seguinte: 1974/75:não, 1975/76:não
+      frase: elsalhist:765: Relegated: Excélsior (presumably after playoff among bottom-4).
+  ENTROU rebaixado: 1978/79 Sonsonate FC | seguinte: 1979/80:não, 1980/81:não
+      frase: elsalhist:791: 4.Sonsonate               36  12 10 14  55-59  34  Relegation Group
+      frase: elsalhist:801: 4.Sonsonate                6   1  2  3    -     4  Relegated
+      frase: elsalhist:804: Sonsonate were later reprieved from relegation.
+  ENTROU rebaixado: 1981 Águila | seguinte: 1982:joga, 1983:joga
+      frase: elsalhist:1200: CD Águila and Luis Àngel Firpo to be relegated but reprieved after
+  ENTROU rebaixado: 1983 ADET | seguinte: 1984:não, 1985:não
+      frase: elsalhist:1327: Relegated: ADET (presumably after playoff among bottom-4 regular stage).
+      frase: elsalhist:1516: 10.ADET                    36   5 16 15  28-51  26 Relegated
+  ENTROU rebaixado: 1989/90 CD Metapán | seguinte: 1990/91:joga, 1991/92:joga
+      frase: elsalhist:1646: 9.Metapán                 36  11  8 17  30-40  30  Relegation Playoff
+      frase: elsalhist:1671: Relegated: Metapán.
+  ENTROU rebaixado: 1989/90 Cojutepeque | seguinte: 1990/91:joga, 1991/92:joga
+      frase: elsalhist:1647: Cojutepeque             36  11  8 17  34-50  30  Relegation Playoff
+      frase: elsalhist:1765: 10.Cojutepeque             36   4 10 22  34-111 18       Relegated
+  ENTROU rebaixado: 1989/90 Dragón | seguinte: 1990/91:joga, 1991/92:não
+      frase: elsalhist:555: 10.Dragón                  18   5  4  9  23-30  14  Relegated
+      frase: elsalhist:1149: 11.Dragón                  20   3  1 16  23-60   7  Relegated
+      frase: elsalhist:1610: 5.Dragón                  36   5  9 22  44-72  19  Relegated
+  ENTROU rebaixado: 1991/92 CD Metapán | seguinte: 1992/93:não, 1993/94:não
+      frase: elsal92:26: 9.Metapán                 36  11  8 17  30-40  30  Relegation Playoff
+      frase: elsal92:55: Relegated: Metapán
+  ENTROU rebaixado: 1997/98 El Roble | seguinte: 1998/99:não, 1999 Apertura:não
+      frase: elsal98:307: El Roble relegated (worst overall record).
+  ENTROU rebaixado: 1998/99 Sonsonate FC | seguinte: 1999 Apertura:não, 2000 Clausura:não
+      frase: elsal99:323: Sonsonate are relegated.
+  ENTROU rebaixado: 2004 Clausura Chalatenango | seguinte: 2004 Apertura:não, 2005 Clausura:não
+      frase: elsal04:471: Chalatenango relegated
+  ENTROU rebaixado: 2005 Clausura Municipal Limeño | seguinte: 2005 Apertura:não, 2006 Clausura:não
+      frase: elsal05:470: 9.Municipal Limeño        36  8 12 16 37-50 36  Relegation Playoff
+      frase: elsal05:485: Coca Cola promoted, Municipal Limeño relegated
+      frase: elsal05:1182: Coca Cola promoted, Municipal Limeño relegated
+  ENTROU rebaixado: 2008 Clausura San Salvador FC | seguinte: 2008 Apertura:não, 2009 Clausura:não
+      frase: elsal08:447: 9.San Salvador FC         36  5 12 19 34-65 27  Relegation Playoff  [San Salvador]
+      frase: elsal08:460: NB: San Salvador relegated
+      frase: elsal08:1397: Juventud Independiente to promotion/relegation playoff against San Salvador
+  ENTROU rebaixado: 2010 Clausura Municipal Limeño | seguinte: 2010 Apertura:não, 2011 Clausura:não
+      frase: elsal2010:480: NB: Limeño to promotion/relegation playoff
+      frase: elsal2010:490: NB: Once Municipal promoted, Limeño relegated
+      frase: elsal2010:1487: NB: UES promoted, Once Municipal to promotion/relegation playoff
+  ENTROU rebaixado: 2011 Clausura Atlético Balboa | seguinte: 2011 Apertura:não, 2012 Clausura:não
+      frase: elsal2011:113: NB: Atlético Balboa relegated for failing to settle debts; due to this, Once Municipal
+  ENTROU rebaixado: 2012 Clausura Vista Hermosa | seguinte: 2012 Apertura:não, 2013 Clausura:não
+      frase: elsal2012:118: 10.Vista Hermosa           36   4 13 19  28-59  25  Relegated
+  ENTROU rebaixado: 2018 Clausura Dragón | seguinte: 2018 Apertura:não, 2019 Clausura:não
+      frase: elsal2018:627: 12.CD Dragón               44   9 16 19  39-60  43  Relegation Playoff
+      frase: elsal2018:634: NB: Dragón relegated

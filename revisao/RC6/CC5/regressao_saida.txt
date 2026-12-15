@@ -1,0 +1,82 @@
+===== pan-1 =====
+total: edições 66 -> 66; jogos 4519 -> 4519; gols 10940 -> 10940; datas vazias 352 -> 367; fora da janela 0 -> 0; clubes.csv 34 -> 34
+  1997/98: vazias 6->7; par com data antes e sem data/ausente agora 1
+  2005 Apertura: vazias 0->5; par com data antes e sem data/ausente agora 5
+  2005 Clausura: vazias 0->4; par com data antes e sem data/ausente agora 4
+  2006 Clausura: vazias 0->4; par com data antes e sem data/ausente agora 4
+  2007 Apertura: datas mudadas 3
+  2007 Clausura: vazias 0->1; par com data antes e sem data/ausente agora 1
+  2017 Clausura: jogos sumidos 1 novos 1; datas mudadas 1
+  varreduras: 3 em 03/12 -> 2 hoje; por tipo hoje {'jogo repetido': 1, '2 jogos no mesmo dia': 1} (03/12 {'jogo repetido': 2, '2 jogos no mesmo dia': 1}); novos 0:
+===== jam-1 =====
+total: edições 52 -> 52; jogos 5672 -> 5672; gols 13356 -> 13356; datas vazias 32 -> 68; fora da janela 0 -> 0; clubes.csv 55 -> 55
+  1997/98: vazias 1->16; datas mudadas 5; par com data antes e sem data/ausente agora 10
+  1998/99: vazias 0->5; datas mudadas 5
+  1999/00: vazias 18->16; datas mudadas 1; par com data antes e sem data/ausente agora 1
+  2000/01: vazias 0->5; datas mudadas 3; par com data antes e sem data/ausente agora 2
+  2001/02: vazias 0->6; datas mudadas 4; par com data antes e sem data/ausente agora 2
+  2002/03: datas mudadas 6
+  2004/05: vazias 0->1; datas mudadas 1
+  2005/06: vazias 1->6; datas mudadas 4; par com data antes e sem data/ausente agora 1
+  2007/08: datas mudadas 2
+  2008/09: vazias 0->1; datas mudadas 1
+  2012/13: terceiro "Boys' Town"->'Portmore United'
+  varreduras: 27 em 03/12 -> 18 hoje; por tipo hoje {'jogo repetido': 2, '2 jogos no mesmo dia': 16} (03/12 {'2 jogos no mesmo dia': 22, 'jogo repetido': 5}); novos 0:
+===== tri-1 =====
+total: edições 113 -> 113; jogos 2577 -> 2577; gols 8303 -> 8303; datas vazias 8 -> 24; fora da janela 26 -> 26; clubes.csv 60 -> 60
+  1998: vazias 0->1; par com data antes e sem data/ausente agora 1
+  2002: vazias 0->2; datas mudadas 1; par com data antes e sem data/ausente agora 1
+  2003: vazias 0->4; datas mudadas 4; par com data antes e sem data/ausente agora 1
+  2004: vazias 1->6; datas mudadas 5
+  2005: vazias 0->4; datas mudadas 3; par com data antes e sem data/ausente agora 1
+  2006: datas mudadas 1
+  2008: datas mudadas 1
+  2016/17: datas mudadas 2
+  varreduras: 31 em 03/12 -> 27 hoje; por tipo hoje {'data fora da temporada': 26, '2 jogos no mesmo dia': 1} (03/12 {'data fora da temporada': 26, '2 jogos no mesmo dia': 4, 'jogo repetido': 1}); novos 0:
+===== sur-1 =====
+total: edições 89 -> 89; jogos 4873 -> 4857; gols 16554 -> 16453; datas vazias 882 -> 924; fora da janela 3 -> 1; clubes.csv 103 -> 102
+  clubes.csv sumidos: ['Amarjoti']
+  1926: nclas 5->6
+  1935: vazias 0->1; par com data antes e sem data/ausente agora 1
+  1936/37: vazias 0->2; par com data antes e sem data/ausente agora 2
+  1950/51: vazias 0->2; datas mudadas 2; par com data antes e sem data/ausente agora 1
+  1952: vazias 0->3; par com data antes e sem data/ausente agora 3
+  1953: jogos 22->21; gols 107->102; vazias 0->1; fora da janela 1->0 []; clubes -['N.A.K.S.', 'Sonny Boys'] +[]; jogos sumidos 1 novos 0; datas mudadas 1; par com data antes e sem data/ausente agora 1
+  1955/56: jogos 44->33; gols 212->141; vazias 0->2; jogos sumidos 11 novos 0; datas mudadas 10; par com data antes e sem data/ausente agora 6
+  1956: vice ''->'Voorwaarts'; terceiro ''->'Transvaal de Paramaribo'; nclas 1->6; vazias 0->1; datas mudadas 1
+  1957/58: terceiro ''->'Transvaal de Paramaribo'; nclas 2->6
+  1958: vazias 0->1; par com data antes e sem data/ausente agora 1
+  1959: vazias 0->2; datas mudadas 2; par com data antes e sem data/ausente agora 1
+  1960: jogos 15->14; gols 57->48; fora da janela 1->0 []; jogos sumidos 1 novos 0; datas mudadas 2
+  1961: vazias 0->1; par com data antes e sem data/ausente agora 1
+  1963/64: vazias 0->3; datas mudadas 3; par com data antes e sem data/ausente agora 1
+  1967: vazias 0->1; par com data antes e sem data/ausente agora 1
+  1969: terceiro 'Robinhood'->'Leo Victor'; vazias 0->3; datas mudadas 1; par com data antes e sem data/ausente agora 2
+  1970: vazias 0->2; par com data antes e sem data/ausente agora 2
+  1971: vazias 0->2; par com data antes e sem data/ausente agora 2
+  1973/74: terceiro 'Jai Hind'->'M.V.V. de Paramaribo'; jogos 33->30; gols 123->107; nclas 5->10; clubes -['Amarjoti', 'Paramount'] +[]; jogos sumidos 3 novos 0; par com data antes e sem data/ausente agora 3
+  1974: vazias 0->6; datas mudadas 5; par com data antes e sem data/ausente agora 3
+  1975/76: vazias 0->3; par com data antes e sem data/ausente agora 3
+  1976/77: terceiro ''->'Transvaal de Paramaribo'; nclas 2->10; vazias 0->1; par com data antes e sem data/ausente agora 1
+  1977/78: nclas 4->6; vazias 0->2; datas mudadas 1; par com data antes e sem data/ausente agora 1
+  1978: terceiro 'Voorwaarts'->'Transvaal de Paramaribo'; vazias 0->1; datas mudadas 1
+  1982/83: vazias 0->1; datas mudadas 1
+  2005/06: datas mudadas 1
+  2009/10: vazias 0->1; datas mudadas 3; par com data antes e sem data/ausente agora 1
+  2017/18: datas mudadas 1
+  2018/19: datas mudadas 4
+  2023: datas mudadas 2
+  varreduras: 37 em 03/12 -> 15 hoje; por tipo hoje {'data fora da temporada': 1, '2 jogos no mesmo dia': 14} (03/12 {'2 jogos no mesmo dia': 33, 'data fora da temporada': 3, 'jogo repetido': 1}); novos 0:
+===== hai-1 =====
+total: edições 70 -> 70; jogos 4241 -> 4241; gols 7494 -> 7494; datas vazias 18 -> 37; fora da janela 1 -> 1; clubes.csv 53 -> 53
+  2003 Clôture: vazias 0->1; par com data antes e sem data/ausente agora 1
+  2003 Ouverture: vazias 8->16; datas mudadas 3; par com data antes e sem data/ausente agora 8
+  2004/05 Fermeture: vazias 0->4; par com data antes e sem data/ausente agora 3
+  2004/05 Ouverture: datas mudadas 1
+  2005/06 Troisième phase: vazias 0->4; datas mudadas 1; par com data antes e sem data/ausente agora 3
+  2007 Fermeture: vazias 0->2; par com data antes e sem data/ausente agora 2
+  2009 Clôture: datas mudadas 8
+  2009 Ouverture: datas mudadas 7
+  2010/11 Ouverture: datas mudadas 1
+  2024 Spécial: datas mudadas 5
+  varreduras: 9 em 03/12 -> 6 hoje; por tipo hoje {'data fora da temporada': 1, 'jogo repetido': 2, '2 jogos no mesmo dia': 3} (03/12 {'2 jogos no mesmo dia': 3, 'data fora da temporada': 1, 'jogo repetido': 5}); novos 0:

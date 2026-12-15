@@ -1,0 +1,19 @@
+######## jpn-1
+  0312: edições 60, jogos 12190, clubes 40, datas fora da janela 2, casos de clube com 2 jogos no mesmo dia 0
+  1012: edições 61, jogos 12390, clubes 41, datas fora da janela 2, casos de clube com 2 jogos no mesmo dia 0
+  atual: edições 61, jogos 12390, clubes 41, datas fora da janela 2, casos de clube com 2 jogos no mesmo dia 0
+  clubes 1012 -> atual: sumidos []; novos []
+
+  == jogos por ano da data, por temporada (só onde algum dos 3 difere)
+  2026: 03/12 [-] | 10/12 [2026:200] | atual [2026:200]  = igual a 10/12
+
+  == resumo por temporada 10/12 -> atual (só mudanças)
+
+  == resumo por temporada 03/12 -> atual (campeão, vice, 3º, jogos, cla, sem_data; só mudanças)
+  2026: campeao: None -> 'Vissel Kobe'; vice: None -> 'Kashima Antlers'; pos3: '' -> 'Cerezo Osaka'; jogos: 0 -> 200; cla: 0 -> 20
+
+  == jogo a jogo 10/12 -> atual
+
+  == varreduras no pacote atual
+    fora da janela (01/07 a 31/08): 1993 1994-01-09 Kashima Antlers x Tokyo Verdy (Final)
+    fora da janela (01/07 a 31/08): 1993 1994-01-16 Tokyo Verdy x Kashima Antlers (Final)

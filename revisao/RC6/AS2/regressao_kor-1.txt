@@ -1,0 +1,18 @@
+######## kor-1
+  0312: edições 43, jogos 7163, clubes 25, datas fora da janela 0, casos de clube com 2 jogos no mesmo dia 1
+  1012: edições 44, jogos 7391, clubes 26, datas fora da janela 0, casos de clube com 2 jogos no mesmo dia 1
+  atual: edições 44, jogos 7391, clubes 26, datas fora da janela 0, casos de clube com 2 jogos no mesmo dia 1
+  clubes 1012 -> atual: sumidos []; novos []
+
+  == jogos por ano da data, por temporada (só onde algum dos 3 difere)
+  2026: 03/12 [-] | 10/12 [2026:228] | atual [2026:228]  = igual a 10/12
+
+  == resumo por temporada 10/12 -> atual (só mudanças)
+
+  == resumo por temporada 03/12 -> atual (campeão, vice, 3º, jogos, cla, sem_data; só mudanças)
+  2026: campeao: None -> 'FC Seoul'; vice: None -> 'Daejeon Hana Citizen'; pos3: '' -> 'Ulsan Hyundai'; jogos: 0 -> 228; cla: 0 -> 12
+
+  == jogo a jogo 10/12 -> atual
+
+  == varreduras no pacote atual
+    2 jogos no mesmo dia: 1987-04-22 Pohang Steelers: 1987 FC Seoul 1-0 Pohang Steelers (Liga R) | 1987 Pohang Steelers 1-5 Jeju United (Liga R7)

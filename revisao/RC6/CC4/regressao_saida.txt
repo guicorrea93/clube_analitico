@@ -1,0 +1,178 @@
+===== mex-1: edições 158 -> 158; clubes 92 -> 92
+  total jogos: 26598 -> 26598
+  total gols: 76525 -> 76525
+  total sem_data: 0 -> 0
+  total fora: 0 -> 0
+  total ncls: 2282 -> 2282
+  1956/57: rebaixados: '' -> 'Monterrey'
+  1957/58: rebaixados: '' -> 'Tampico'
+  1968/69: rebaixados: '' -> 'Jabatos de Nuevo León'
+  1970/71: rebaixados: '' -> 'Atlas'
+  1976/77: rebaixados: '' -> 'Zacatepec'
+  1982/83: rebaixados: '' -> 'Zacatepec'
+  1987/88: rebaixados: '' -> 'Correcaminos UAT'
+  1988/89: rebaixados: '' -> 'Atlético Potosino'
+  1989/90: rebaixados: '' -> 'Atlante'
+  1990/91: rebaixados: '' -> 'Irapuato'
+  1991/92: rebaixados: '' -> 'Cobras'
+  1992/93: rebaixados: '' -> 'Pachuca'
+  1993/94: rebaixados: '' -> 'Querétaro'
+  1994/95: rebaixados: '' -> 'Correcaminos UAT|Tampico Madero'
+  1995/96: rebaixados: '' -> 'Tigres'
+  1997 Verano: rebaixados: '' -> 'Pachuca'
+  2002 Verano: rebaixados: '' -> 'León'
+  2003 Clausura: rebaixados: '' -> 'Colibríes de Morelos'
+  2011 Clausura: rebaixados: '' -> 'Necaxa'
+  2013 Clausura: rebaixados: '' -> 'Querétaro'
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  clube com 2+ jogos no mesmo dia: 8 casos em 4 edições: 1966/67 (2), 1995/96 (4), 2000 Verano (1), 2003 Clausura (1)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 8 casos em 4 edições: 1966/67 (2), 1995/96 (4), 2000 Verano (1), 2003 Clausura (1)
+===== usa-1: edições 63 -> 63; clubes 135 -> 135
+  total jogos: 8710 -> 8710
+  total gols: 24865 -> 24865
+  total sem_data: 0 -> 0
+  total fora: 0 -> 0
+  total ncls: 950 -> 950
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  jogo repetido (mesmo dia, mesmos clubes): 2000 2000-10-06 Los Angeles Galaxy x Sporting Kansas City
+  clube com 2+ jogos no mesmo dia: 2 casos em 1 edições: 2000 (2)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 2 casos em 1 edições: 2000 (2)
+===== can-1: edições 15 -> 15; clubes 28 -> 28
+  total jogos: 922 -> 922
+  total gols: 2525 -> 2525
+  total sem_data: 50 -> 50
+  total fora: 0 -> 0
+  total ncls: 121 -> 121
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [773deb0b] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições:
+===== cuw-1: edições 96 -> 96; clubes 50 -> 50
+  total jogos: 2906 -> 2906
+  total gols: 8246 -> 8246
+  total sem_data: 22 -> 77
+  total fora: 12 -> 12
+  total ncls: 553 -> 553
+  1922/23: sem_data: 15 -> 26
+  1925/26: sem_data: 0 -> 3
+  1932: rebaixados: '' -> 'M.S.Z.'
+  1963/64: sem_data: 0 -> 1
+  1969/70: sem_data: 0 -> 1; rebaixados: '' -> 'Wacker'
+  1974/75: rebaixados: '' -> 'Veendam de Willemstad|Victory Boys'
+  1976: rebaixados: 'Vesta' -> 'Deportivo Portugués de Willemstad|Vesta'
+  1998/99: rebaixados: '' -> 'Vesta'
+  2000: sem_data: 0 -> 9
+  2001/02: sem_data: 7 -> 27
+  2002/03: sem_data: 0 -> 3
+  2003/04: sem_data: 0 -> 3; rebaixados: '' -> 'Inter Willemstad'
+  2004/05: rebaixados: '' -> 'Santa Cruz de Curaçao'
+  2006/07: sem_data: 0 -> 4
+  2014: rebaixados: '' -> 'Vesta'
+  2015: rebaixados: '' -> 'Sithoc'
+  2016: rebaixados: '' -> 'Jong Colombia'
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  jogo repetido (mesmo dia, mesmos clubes): 2005/06 2006-03-19 S.U.B.T. x Victory Boys
+  clube com 2+ jogos no mesmo dia: 7 casos em 4 edições: 1969/70 (1), 2001/02 (1), 2002/03 (3), 2005/06 (2)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 31 casos em 8 edições: 1922/23 (9), 1925/26 (2), 1969/70 (2), 2000 (2), 2001/02 (8), 2002/03 (3), 2003/04 (1), 2005/06 (4)
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 2005/06 2006-03-26 Centro Barber x Undeba
+===== crc-1: edições 123 -> 123; clubes 57 -> 57
+  total jogos: 7063 -> 7063
+  total gols: 19004 -> 19004
+  total sem_data: 139 -> 155
+  total fora: 0 -> 0
+  total ncls: 1169 -> 1169
+  1949: rebaixados: '' -> 'La Libertad'
+  1955: rebaixados: 'Moravia' -> 'Moravia|Universidad de Costa Rica'
+  1966: rebaixados: '' -> 'Turrialba'
+  1999/00: rebaixados: '' -> 'Goicoechea'
+  2000/01: sem_data: 6 -> 12
+  2003/04: sem_data: 43 -> 53
+  2012 Clausura: rebaixados: '' -> 'Orión'
+  2021 Clausura: rebaixados: '' -> 'Limón FC'
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [773deb0b] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições:
+===== hon-1: edições 89 -> 89; clubes 54 -> 54
+  total jogos: 5389 -> 5389
+  total gols: 13981 -> 13981
+  total sem_data: 16 -> 18
+  total fora: 75 -> 75
+  total ncls: 894 -> 894
+  2002 Apertura: sem_data: 0 -> 2
+  2012 Clausura: rebaixados: 'Platense de Puerto Cortés' -> 'Necaxa de Tegucigalpa'
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  clube com 2+ jogos no mesmo dia: 5 casos em 3 edições: 1997 Apertura (1), 1998 Clausura (3), 2010 Clausura (1)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 5 casos em 3 edições: 1997 Apertura (1), 1998 Clausura (3), 2010 Clausura (1)
+===== gua-1: edições 101 -> 101; clubes 72 -> 72
+  total jogos: 6836 -> 6836
+  total gols: 17562 -> 17562
+  total sem_data: 70 -> 90
+  total fora: 17 -> 17
+  total ncls: 1138 -> 1139
+  1961/62: rebaixados: 'Amatitlán' -> 'Amatitlán|Zacapa'
+  1965/66: rebaixados: 'IGSS|Sanarate' -> 'Cobán Imperial|IGSS|Sanarate'
+  1970/71: rebaixados: '' -> 'América de Guatemala'
+  1971: rebaixados: '' -> 'Fegua'
+  1979/80: rebaixados: '' -> 'Tiquisate'
+  1980: rebaixados: '' -> 'Chiquimula'
+  1981: rebaixados: '' -> 'Tipografía Nacional'
+  1982: rebaixados: '' -> 'Pensamiento'
+  1985/86: rebaixados: '' -> 'Zacapa'
+  1990/91: rebaixados: '' -> 'Jalapa'
+  1991/92: rebaixados: '' -> 'Xelajú MC'
+  1993/94: rebaixados: '' -> 'Juventud Retalteca'
+  1994/95: rebaixados: '' -> 'Chiquimulilla'
+  1995/96: rebaixados: '' -> 'Cobán Imperial'
+  1998/99: sem_data: 70 -> 76; rebaixados: '' -> 'Xelajú MC'
+  1999 Apertura: sem_data: 0 -> 12
+  2000 Clausura: rebaixados: 'Suchitepéquez' -> 'Escuintla|Sacachispas|Suchitepéquez'
+  2001 Clausura: rebaixados: 'Carchá' -> 'Achuapa|Carchá|Santa Lucía Cotzumalguapa'
+  2004 Apertura: sem_data: 0 -> 1
+  2004 Clausura: rebaixados: 'Zacapa' -> 'Teculután|Zacapa'
+  2005 Clausura: sem_data: 0 -> 1
+  2006 Clausura: rebaixados: 'Antigua GFC' -> 'Antigua GFC|Cobán Imperial'
+  2008 Clausura: rebaixados: 'Malacateco' -> 'Heredia|Malacateco'
+  2011 Apertura: vice: 'Suchitepéquez' -> 'Comunicaciones'; p2: 'Suchitepéquez' -> 'Comunicaciones'; p3: 'Xelajú MC' -> 'Suchitepéquez'
+  2011 Clausura: rebaixados: '' -> 'USAC|Xinabajul'
+  2012 Clausura: vice: 'Comunicaciones' -> 'Municipal'; p2: 'Comunicaciones' -> 'Municipal'; p3: 'Marquense' -> 'Comunicaciones'; rebaixados: '' -> 'Juventud Retalteca|Zacapa'
+  2015 Clausura: rebaixados: 'Coatepeque' -> 'Coatepeque|Peñarol La Mesilla'
+  2025 Clausura: ncls: 11 -> 12; num_clubes: '11' -> '12'; rebaixados: 'Xinabajul' -> 'Xinabajul|Zacapa'; classificação: saiu [] entrou ['Zacapa']
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  clube com 2+ jogos no mesmo dia: 4 casos em 1 edições: 2002 Clausura (4)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 8 casos em 3 edições: 2002 Clausura (4), 2005 Clausura (2), 2021 Clausura (2)
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 2005 Clausura 2005-06-22 Municipal x Suchitepéquez
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 2021 Clausura 2021-05-13 Guastatoya x Santa Lucía Cotzumalguapa
+===== slv-1: edições 111 -> 111; clubes 73 -> 73
+  total jogos: 6026 -> 6026
+  total gols: 15505 -> 15505
+  total sem_data: 186 -> 183
+  total fora: 25 -> 25
+  total ncls: 1100 -> 1100
+  1972: rebaixados: '' -> 'Adler'
+  1973: rebaixados: '' -> 'Excélsior de Santa Ana'
+  1978/79: rebaixados: '' -> 'Sonsonate FC'
+  1981: rebaixados: '' -> 'Águila'
+  1983: rebaixados: '' -> 'ADET'
+  1989/90: rebaixados: 'Chalatenango' -> 'CD Metapán|Chalatenango|Cojutepeque|Dragón'
+  1991/92: rebaixados: '' -> 'CD Metapán'
+  1997/98: rebaixados: '' -> 'El Roble'
+  1998/99: rebaixados: '' -> 'Sonsonate FC'
+  2000 Clausura: sem_data: 9 -> 5
+  2001 Apertura: sem_data: 90 -> 92
+  2002 Clausura: sem_data: 41 -> 40
+  2003 Apertura: p3: 'Alianza de El Salvador' -> 'Luis Ángel Firpo'
+  2004 Apertura: p3: 'Isidro Metapán' -> 'San Salvador FC'
+  2004 Clausura: rebaixados: 'Arcense' -> 'Arcense|Chalatenango'
+  2005 Clausura: rebaixados: 'Once Lobos' -> 'Municipal Limeño|Once Lobos'
+  2006 Apertura: p3: 'Alianza de El Salvador' -> 'Águila'
+  2008 Clausura: rebaixados: 'Once Municipal' -> 'Once Municipal|San Salvador FC'
+  2009 Apertura: p3: 'Vista Hermosa' -> 'Luis Ángel Firpo'
+  2010 Clausura: rebaixados: 'Nejapa FC' -> 'Municipal Limeño|Nejapa FC'
+  2011 Clausura: rebaixados: '' -> 'Atlético Balboa'
+  2012 Clausura: rebaixados: '' -> 'Vista Hermosa'
+  2013 Clausura: p3: 'Juventud Independiente' -> 'Alianza de El Salvador'
+  2018 Clausura: rebaixados: '' -> 'Dragón'
+  -- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  jogo repetido (mesmo dia, mesmos clubes): 2000 Apertura 2000-09-07 Atlético Marte x Águila
+  clube com 2+ jogos no mesmo dia: 6 casos em 2 edições: 1998/99 (4), 2000 Apertura (2)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 10 casos em 4 edições: 1996/97 (2), 1998/99 (4), 2000 Apertura (2), 2009 Apertura (2)
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 2009 Apertura 2009-10-17 Alianza de El Salvador x Águila

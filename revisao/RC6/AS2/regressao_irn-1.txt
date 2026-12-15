@@ -1,0 +1,134 @@
+######## irn-1
+  0312: edições 44, jogos 6754, clubes 108, datas fora da janela 33, casos de clube com 2 jogos no mesmo dia 12
+  1012: edições 44, jogos 6754, clubes 108, datas fora da janela 119, casos de clube com 2 jogos no mesmo dia 17
+  atual: edições 44, jogos 6754, clubes 107, datas fora da janela 0, casos de clube com 2 jogos no mesmo dia 2
+  clubes 1012 -> atual: sumidos ['Pas Hamedan (anos 1970)', 'Sha. Sari']; novos ['Shahrdari Sari']
+
+  == jogos por ano da data, por temporada (só onde algum dos 3 difere)
+  1994/95: 03/12 [1995:5] | 10/12 [1995:4] | atual [1995:4]  = igual a 10/12
+  1998/99: 03/12 [1998:103 1999:137] | 10/12 [1998:8 1999:232] | atual [1998:103 1999:137]  = igual a 03/12
+  2000/01: 03/12 [2000:66 2001:66] | 10/12 [2000:42 2001:90] | atual [2000:66 2001:66]  = igual a 03/12
+  2004/05: 03/12 [2004:117 2005:123] | 10/12 [2004:119 2005:121] | atual [2004:119 2005:121]  = igual a 10/12
+  2005/06: 03/12 [2005:122 2006:118] | 10/12 [2005:128 2006:112] | atual [2005:128 2006:112]  = igual a 10/12
+  2006/07: 03/12 [2006:136 2007:104] | 10/12 [2006:112 2007:128] | atual [2006:111 2007:129]  DIFERENTE DOS DOIS
+  2008/09: 03/12 [2008:179 2009:127] | 10/12 [2008:178 2009:128] | atual [2008:178 2009:128]  = igual a 10/12
+
+  == resumo por temporada 10/12 -> atual (só mudanças)
+  1998/99: fora: 95 -> 0
+  2000/01: fora: 24 -> 0
+
+  == resumo por temporada 03/12 -> atual (campeão, vice, 3º, jogos, cla, sem_data; só mudanças)
+  1970/71: cla: 8 -> 24
+  1971/72: cla: 8 -> 27
+  1994/95: sem_data: 0 -> 1
+  2004/05: fora: 2 -> 0
+  2005/06: fora: 6 -> 0
+  2006/07: fora: 24 -> 0
+  2008/09: fora: 1 -> 0
+
+  == jogo a jogo 10/12 -> atual
+  1998/99: 95 mudanças
+      Liga R11 Bank Melli x Aboomoslem: data 1999-11-20 -> 1998-11-20
+      Liga R4 Aboomoslem x Chooka Talesh: data 1999-10-02 -> 1998-10-02
+      Liga R5 Esteghlal x Aboomoslem: data 1999-11-03 -> 1998-11-03
+      Liga R6 Aboomoslem x Fajr Sepasi: data 1999-10-16 -> 1998-10-16
+      Liga R12 Foolad x Aboomoslem: data 1999-11-27 -> 1998-11-27
+      Liga R3 Aboomoslem x Malavan: data 1999-09-25 -> 1998-09-25
+      Liga R2 Polyacryl x Aboomoslem: data 1999-09-18 -> 1998-09-18
+      Liga R8 Saipa x Aboomoslem: data 1999-10-30 -> 1998-10-30
+      Liga R14 Aboomoslem x Sanat Naft: data 1999-12-11 -> 1998-12-11
+      Liga R10 Sepahan x Aboomoslem: data 1999-11-13 -> 1998-11-13
+      Liga R13 Aboomoslem x Shahrdari Tabriz: data 1999-12-04 -> 1998-12-04
+      Liga R7 Tractor x Aboomoslem: data 1999-10-23 -> 1998-10-23
+      ... +83
+  2000/01: 24 mudanças
+      Liga R11 Bargh Shiraz x Foolad: data 2001-10-17 -> 2000-10-17
+      Liga R10 Persepolis x Bargh Shiraz: data 2001-12-14 -> 2000-12-14
+      Liga R9 Bargh Shiraz x Saipa: data 2001-09-29 -> 2000-09-29
+      Liga R8 Sepahan x Bargh Shiraz: data 2001-09-21 -> 2000-09-21
+      Liga R9 Esteghlal x Fajr Sepasi: data 2001-12-08 -> 2000-12-08
+      Liga R8 Foolad x Esteghlal: data 2001-12-03 -> 2000-12-03
+      Liga R11 Esteghlal x Pas Tehran: data 2001-12-24 -> 2000-12-24
+      Liga R10 Zob Ahan x Esteghlal: data 2001-12-13 -> 2000-12-13
+      Liga R11 Esteghlal Rasht x Fajr Sepasi: data 2001-10-13 -> 2000-10-13
+      Liga R10 Foolad x Esteghlal Rasht: data 2001-10-06 -> 2000-10-06
+      Liga R9 Esteghlal Rasht x Persepolis: data 2001-12-08 -> 2000-12-08
+      Liga R8 Saipa x Esteghlal Rasht: data 2001-09-21 -> 2000-09-21
+      ... +12
+  2006/07: 21 mudanças
+      Liga R20 Aboomoslem x Esteghlal Ahvaz: data 2007-02-23 -> 2007-03-06
+      Liga R5 Esteghlal Ahvaz x Aboomoslem: data 2006-10-02 -> 2006-10-22
+      Liga R23 Saipa x Bargh Shiraz: data 2007-03-29 -> 2007-03-16
+      Liga R4 Foolad x Esteghlal: data 2006-09-28 -> 2006-10-29
+      Liga R21 Esteghlal x Malavan: data 2007-03-02 -> 2007-03-11
+      Liga R28 Paykan x Esteghlal: data 2007-05-04 -> 2007-05-24
+      Liga R22 Rah Ahan x Esteghlal: data 2007-03-08 -> 2007-03-16
+      Liga R28 Esteghlal Ahvaz x Mes Kerman: data 2007-05-04 -> 2007-05-24
+      Liga R22 Sepahan x Esteghlal Ahvaz: data 2007-03-08 -> 2007-05-04
+      Liga R4 Fajr Sepasi x Mes Kerman: data 2006-09-28 -> 2006-11-26
+      Liga R28 Sepahan x Fajr Sepasi: data 2007-05-04 -> 2007-05-14
+      Liga R5 Fajr Sepasi x Zob Ahan: data 2006-10-02 -> 2006-11-14
+      ... +9
+  2007/08: 32 mudanças
+      Liga R25 Fajr Sepasi x Aboomoslem: data 2008-03-13 -> 2008-03-17
+      Liga R18 Saba Battery x Aboomoslem: data 2008-01-17 -> 2008-01-22
+      Liga R25 Malavan x Bargh Shiraz: data 2008-03-13 -> 2008-03-17
+      Liga R21 Pas Hamedan x Bargh Shiraz: data 2008-02-14 -> 2008-03-29
+      Liga R18 Bargh Shiraz x Paykan: data 2008-01-17 -> 2008-01-22
+      Liga R14 Sepahan x Bargh Shiraz: data 2007-11-15 -> 2007-11-19
+      Liga R31 Bargh Shiraz x Sepahan: data 2008-05-08 -> 2008-05-03
+      Liga R24 Damash Gilan x Fajr Sepasi: data 2008-03-06 -> 2008-03-10
+      Liga R25 Pas Hamedan x Damash Gilan: data 2008-03-13 -> 2008-03-17
+      Liga R18 Sepahan x Damash Gilan: data 2008-01-17 -> 2008-01-22
+      Liga R18 Esteghlal Ahvaz x Esteghlal: data 2008-01-17 -> 2008-01-22
+      Liga R19 Esteghlal x Malavan: data 2008-01-24 -> 2008-03-11
+      ... +20
+  2008/09: 37 mudanças
+      Liga R17 Aboomoslem x Malavan: data 2008-11-29 -> 2008-12-03
+      Liga R19 Saba Qom x Aboomoslem: data 2008-12-08 -> 2008-12-12
+      Liga R15 Aboomoslem x Saipa: data 2008-11-21 -> 2008-11-25
+      Liga R16 Sepahan x Aboomoslem: data 2008-11-25 -> 2008-11-29
+      Liga R16 Bargh Shiraz x Damash Gilan: data 2008-11-25 -> 2008-11-29
+      Liga R17 Esteghlal Ahvaz x Bargh Shiraz: data 2008-11-29 -> 2008-12-04
+      Liga R19 Malavan x Bargh Shiraz: data 2008-12-08 -> 2008-12-12
+      Liga R6 Saipa x Bargh Shiraz: data 2008-09-16 -> 2008-11-21
+      Liga R15 Zob Ahan x Bargh Shiraz: data 2008-11-21 -> 2008-11-25
+      Liga R19 Esteghlal x Damash Gilan: data 2008-12-08 -> 2008-12-12
+      Liga R18 Damash Gilan x Esteghlal Ahvaz: data 2008-12-04 -> 2008-12-08
+      Liga R17 Damash Gilan x Pas Hamedan: data 2008-11-29 -> 2008-12-04
+      ... +25
+  2017/18: 1 mudanças
+      Liga R12 Siah Jamegan x Esteghlal: data 2017-11-14 -> 2017-11-20
+  2018/19: 40 mudanças
+      Liga R11 Machine Sazi x Esteghlal: data 2018-11-14 -> 2018-11-05
+      Liga R8 Esteghlal x Persepolis: data 2018-10-18 -> 2018-09-27
+      Liga R9 Saipa x Esteghlal: data 2018-10-27 -> 2018-10-19
+      Liga R14 Esteghlal x Sanat Naft: data 2018-12-07 -> 2018-11-29
+      Liga R10 Esteghlal x Sepahan: data 2018-11-04 -> 2018-10-26
+      Liga R10 Foolad x Esteghlal Khuzestan: data 2018-11-04 -> 2018-10-26
+      Liga R11 Esteghlal Khuzestan x Naft Masjed Soleyman: data 2018-11-13 -> 2018-11-02
+      Liga R12 Nassaji Mazandaran x Esteghlal Khuzestan: data 2018-11-22 -> 2018-11-09
+      Liga R9 Esteghlal Khuzestan x Pars Jonoubi Jam: data 2018-10-27 -> 2018-10-19
+      Liga R8 Tractor x Esteghlal Khuzestan: data 2018-10-19 -> 2018-09-28
+      Liga R8 Foolad x Machine Sazi: data 2018-10-20 -> 2018-09-29
+      Liga R11 Sanat Naft x Foolad: data 2018-11-14 -> 2018-11-03
+      ... +28
+
+  == varreduras no pacote atual
+    2 jogos no mesmo dia: 2005-05-15 Damash Gilan: 2004/05 Damash Gilan 1-1 Saba Battery (Liga R22) | 2004/05 Damash Gilan 2-2 Pas Tehran (Liga R25)
+    2 jogos no mesmo dia: 2005-05-15 Saba Battery: 2004/05 Damash Gilan 1-1 Saba Battery (Liga R22) | 2004/05 Saba Battery 0-0 Aboomoslem (Liga R25)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-02 Aboomoslem)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-02 Persepolis)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Aboomoslem)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Chooka Talesh)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Fajr Sepasi)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Foolad)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Saipa)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Sanat Naft)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-10-23 Tractor)
+    (saiu desde 10/12: 2 jogos no mesmo dia 1999-11-20 Sepahan)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2018-11-23 Foolad)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2018-11-23 Machine Sazi)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2018-11-23 Sepidrood)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2018-12-06 Nassaji Mazandaran)
+    (saiu desde 10/12: 2 jogos no mesmo dia 2018-12-07 Esteghlal)

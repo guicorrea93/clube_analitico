@@ -192,3 +192,30 @@ quando as coletas consertarem, mas antes deve consertar o que está no ar do pai
 RC5-103 e RC5-104. Recado: seção "Agente 1 (banco e painel, 11/12)" de `recado-rc5-2026-12-10.md`; adendo para Brasil e
 Europa logo abaixo dela. Brutos: `revisao/rodada5/` (`*_P1`, `*_P2`, `*_T1`, `novos_T3`); scripts: `revisao/RC5/P1`, `P2`,
 `T1`, `T3`, `revisao/RC5/consolidar3.py`; telas dos altos: `revisao/RC5/T3/tela_T3.md`.
+
+## 10. Reconferência dos consertos: CONCACAF e Ásia (15/12/2026)
+
+As duas coletas mandaram os consertos do recado de 10/12 (CONCACAF `296d91d0` e `48550716`; Ásia `55f87865` e `e0afcd3a`).
+Três revisores (CC4, CC5, AS2) conferiram no pacote, com regressão contra o pacote de `773deb0b` (o que está no banco e no
+site; para as datas da Ásia, também contra o de 03/12).
+
+| Coleta | Ids | Corrigido | Aberto | Novos |
+|---|---|---|---|---|
+| CONCACAF | 33 | 31 | 2 (RC5-055 Hubentut 2001/02; SUR1-003) | 13 (RC5-107 a 119) |
+| Ásia | 7 | 6 | 1 (IRN1-007) | 1 (RC5-120) |
+
+- **CONCACAF:** os 10 altos corrigidos. A Jamaica 2012/13 com 38 jogos está certa (conferido pelo revisor principal na jam2013:
+  tabela final do Championship Playoff, Portmore 3º com 38 jogos e 58 pontos); o RC5-063 de 10/12 fecha. Nenhum rebaixado
+  certo sumiu; entraram ~130, e a leitura nova errou em 6 (RC5-107: El Salvador 1989/90 marcou 3 clubes que jogam 1990/91,
+  conferido no pacote; RC5-108 a 110 e 114: frases negadas). Regressões na Guatemala 1998/99 (RC5-111) e no Suriname
+  (RC5-115, 116).
+- **Ásia:** os 3 altos de datas voltaram aos números de 03/12 (Irã 1998/99: 103 jogos em 1998 e 137 em 1999), sem data fora
+  da janela nem clube com 2 jogos no dia nas 5 ligas. A junção do Pas Hamedan dos anos 1970 com o de 2007 não tinha prova; o
+  Guilherme decidiu em 15/12 separar (RC5-120).
+- **Parecer:** as duas podem voltar a coletar depois dos consertos da seção de cada uma em `recado-rc6-2026-12-15.md`; a
+  CONCACAF antes da próxima recarga do agente 1.
+
+`achados.csv` em 15/12: 1462 achados, 313 abertos (30 altos, 141 médios, 142 baixos), 1017 corrigidos,
+132 `nao-e-erro`. Abertos por dono: América do Sul 75, banco e painel 73, Brasil 70, Europa 47,
+África 26, CONCACAF 15, Oceania 5, Ásia 2. Scripts: `revisao/RC6/<grupo>/`, `revisao/RC6/consolidar.py`;
+brutos: `revisao/RC6/brutos/`.
