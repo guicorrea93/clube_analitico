@@ -258,7 +258,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Cavalier | Mount Pleasant |
 | 2025/26 | Portmore United | Cavalier |
 
-**Rebaixados marcados na classificação:** 48 em 24 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Reno (4), Constant Spring (2), Wadadah (2), Rivoli United (2).
+**Rebaixados marcados na classificação:** 50 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Montego Bay United (4), Reno (4), Rivoli United (3), August Town (3), Constant Spring (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -350,16 +350,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jam-1.md`):
 
-- JAM1-001 (alta) B classificação (clube perdido) — 1998/99: RSSSF jam99, linha 22: " 7.Olympic Gardens (Kingston?) 22 8 4 10 25-33 28" (12 clubes); a "?" dentro dos parênteses derruba a linha | SUGESTÃO: Olympic Gardens 7º (22 j, 8-4-10, 25-33, 28 pts), Constant Spring 8º ... Leg
 - JAM1-002 (alta) A/B pódio (3º e 4º lugar) — 2009/10; 2012/13; 2018/19; 2021; 2022; 2023/24 (e semifinalista abaixo do 4º em 1999/00 e 2017/18): Wikipédia en "Jamaica Premier League", tabela "Finalists by Season" (3º/4º): 2009/10 Waterhouse/St. George's; 2012/13 Portmore/Arnett; 2018/19 Cavalier 1-0 Mount Pleasant; 2021 Tivoli 1-1 (4-3 pen) Mount Pleasant; 2022 C
-- JAM1-003 (alta) B classificação (calculada com resultados parciais) — 1997/98: RSSSF jam98, linhas 13-30, "Table [only points totals of top-4 confirmed]": Arnett 54, Waterhouse 51, Tivoli 49, Seba United 44, Constant Spring 42, Harbour View 39, Wadadah 36, Hazard 35, Legend 34, Olympic Gardens 30, 
-- JAM1-004 (media) C fases e jogos repetidos — 1997/98: RSSSF jam98: "Championship Playoff" no alto (linhas 32-41) e repetido no fim (285-294); "Available results" = liga; linha 156 "Mid-season Final [not league match]"; datas "[Apr 15 ...; Apr 22 ...]" e "[Apr 25 ...; May 3 
-- JAM1-005 (media) C jogos de outra competição — 2000/01: RSSSF jam01, linhas 449-478: "\"Jackie Bell Knockout Competition\" 2000/01 [cup tournament for the Kingston and St. Andrew district]", logo depois de "Arnett Gardens (Kingston) Champions 2000/01" | SUGESTÃO: cortar o tre
-- JAM1-006 (media) C datas (ano errado) — 2007/08 (150 jogos); 2018/19 (100); 2023/24 (143); 2025/26 (231, 223 deles com data em 2027): RSSSF jam2026, linhas 142-163: "Round 10 [Dec 7] [Dec 8] [Jan 1] / Round 11 [Dec 10] ..." (o leitor faz dezembro->janeiro duas vezes); Wikipédia en "2025–26 Jamaica Premier League": temporada de set/2025 a mai/2026 | SUG
-- JAM1-007 (media) C datas do mata-mata (herdadas) — 1998/99; 2001/02 a 2004/05; 2015/16; 2018/19; 2021; 2022; 2022/23; 2023/24; 2025/26: RSSSF jam2022, linhas 300-326: "First Legs [Jun 20]", "Second Legs [Jun 23]", "Third Place Match [Jul 3]", "Final [Jul 3]"; Wikipédia en "2015–16 National Premier League": final em 01/05/2016 | SUGESTÃO: data do título d
-- JAM1-008 (baixa) C fase fora da tabela sem "Desempate" — 2000/01 a 2012/13: Plano de coleta, seção 2.2: "os jogos extras ... que não contam na tabela ficam numa fase cujo nome começa por \"Desempate\"" | SUGESTÃO: renomear para "Desempate - final de turno" (ou o agente 1 aceitar uma lista de fas
-- JAM1-009 (baixa) C cobertura (fonte nova) — 2011/12: ogol tem o calendário da National Premier League 2011/2012 (edição 52890; página 2 baixada, com jogos desde 02/11/2011) | SUGESTÃO: completar os jogos pelo ogol (em lote, página a página; o ogol às vezes devolve a página
-- JAM1-011 (baixa) F ordem das fases — 2000/01; 2004/05: data/coleta/jam-1/pacote/fases.csv: "2000/01,3,Terceira fase" e "2000/01,4,Segunda fase" (o mesmo em 2004/05); pelas datas, a Segunda fase (2000-11-29 a 2001-01-07) vem antes da Terceira (2001-01-31 a 2001-04-25) | SUGES
+- RC5-063 (alta) C classificação soma jogos fora da tabela (regressão) — 2000/01 a 2012/13 (10 edições): RSSSF jam2013, Championship Playoff Final Table: Harbour View 38j 73, Waterhouse 65, Portmore 58 (+15), Arnett 58 (+1), Boys' Town 57; as finais de turno não estão na tabela (plano 2.2: fase 'Desempate' fica fora da tabe
+- RC5-064 (baixa) C data herdada — 1997/98: RSSSF jam98 linhas 156-157: 'Mid-season Final [not league match] / Arnett abd Waterhouse [abandoned at 0-2 in 55']' sem data; a data e a rodada vêm do 'Round 13 [Dec 21]' de cima | SUGESTÃO: data e rodada vazias nesse jo
 
 ## 10. Arquivos e comandos
 

@@ -41,7 +41,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1921/22 Liga Mexicana | 4 | 11 (11) | 6 | 3 | 0 / 0 | Germania FV | RSSSF (mexhist) |
 | 1921/22 Liga Nacional | 3 | 2 (2) | 4 | 0 | 0 / 0 | Real Club España | lista de campeões da Wikipédia em inglês (campeão e vice) |
 | 1922/23 | 8 | 56 (56) | 135 | 60 | 1 / 0 | Asturias | RSSSF (mex23) |
-| 1923/24 | 9 | 73 (73) | 155 | 60 | 1 / 0 | Real Club España | RSSSF (mex24 + jogos da fase final) |
+| 1923/24 | 9 | 73 (73) | 155 | 60 | 1 / 0 | Real Club España | RSSSF (mex24) |
 | 1924/25 | 7 | 37 (37) | 93 | 25 | 0 / 0 | América do México | RSSSF (mex25) |
 | 1925/26 | 7 | 47 (46) | 157 | 19 | 0 / 1 | América do México | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1926/27 | 7 | 42 (42) | 151 | 46 | 2 / 0 | América do México | RSSSF (mex27) |
@@ -59,13 +59,13 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 | 1938/39 | 7 | 42 (42) | 226 | 211 | 1 / 0 | Asturias | RSSSF (mex39) |
 | 1939/40 | 6 | 44 (44) | 199 | 161 | 1 / 0 | Real Club España | RSSSF (mex40) |
 | 1940/41 | 8 | 56 (56) | 248 | 178 | 0 / 1 | Atlante | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1941/42 | 8 | 57 (57) | 293 | 262 | 2 / 0 | Real Club España | RSSSF (mexhist + jogos da fase final) |
+| 1941/42 | 8 | 57 (57) | 293 | 262 | 2 / 0 | Real Club España | RSSSF (mexhist) |
 | 1942/43 | 8 | 56 (56) | 278 | 221 | 1 / 0 | Marte | RSSSF (mex43) |
-| 1943/44 | 10 | 91 (91) | 454 | 423 | 2 / 0 | Asturias | RSSSF (mex44 + jogos da fase final) |
+| 1943/44 | 10 | 91 (91) | 454 | 423 | 2 / 0 | Asturias | RSSSF (mex44) |
 | 1944/45 | 13 | 156 (156) | 713 | 700 | 1 / 0 | Real Club España | RSSSF (mex45) |
 | 1945/46 | 16 | 240 (240) | 1182 | 1160 | 1 / 1 | Veracruz | RSSSF (mex46) |
 | 1946/47 | 15 | 210 (210) | 905 | 875 | 1 / 0 | Atlante | RSSSF (mex47) |
-| 1947/48 | 15 | 212 (212) | 922 | 877 | 1 / 0 | León | RSSSF (mex48 + jogos da fase final) |
+| 1947/48 | 15 | 212 (212) | 922 | 877 | 1 / 0 | León | RSSSF (mex48) |
 | 1948/49 | 15 | 210 (210) | 809 | 782 | 1 / 0 | León | RSSSF (mex49) |
 | 1949/50 | 14 | 182 (182) | 734 | 719 | 1 / 0 | Veracruz | RSSSF (mex50) |
 | 1950/51 | 12 | 132 (132) | 450 | 448 | 2 / 0 | Atlas | RSSSF (mexhist) |
@@ -502,7 +502,7 @@ Gerado por `python coleta/mex-1/importar.py`. Pacote em `data/coleta/mex-1/pacot
 
 ### 1959/60
 
-- decidido fora de campo — Toluca Atlas (1960-06-28): Toluca dns; match awarded to Atlas 0-1*
+- decidido fora de campo — Toluca Atlas (1959-06-28): Toluca dns; match awarded to Atlas 0-1*
 
 ### 1960/61
 

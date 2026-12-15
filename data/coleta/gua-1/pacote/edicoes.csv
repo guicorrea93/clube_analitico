@@ -70,8 +70,8 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2010 Clausura,2010,2010,Liga Nacional de Guatemala Clausura 2010,12,3,pontos corridos + mata-mata,Municipal,Xelajú MC,RSSSF; ESPN,
 2010 Apertura,2010,2010,Liga Nacional de Guatemala Apertura 2010,12,3,sem jogos (só a tabela final),Comunicaciones,Municipal,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 2011 Clausura,2011,2011,Liga Nacional de Guatemala Clausura 2011,12,3,sem jogos (só a tabela final),Comunicaciones,Municipal,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-2011 Apertura,2011,2011,Liga Nacional de Guatemala Apertura 2011,12,3,sem jogos (só a tabela final),Municipal,Suchitepéquez,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
-2012 Clausura,2012,2012,Liga Nacional de Guatemala Clausura 2012,12,3,sem jogos (só a tabela final),Xelajú MC,Comunicaciones,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+2011 Apertura,2011,2011,Liga Nacional de Guatemala Apertura 2011,12,3,sem jogos (só a tabela final),Municipal,Comunicaciones,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
+2012 Clausura,2012,2012,Liga Nacional de Guatemala Clausura 2012,12,3,sem jogos (só a tabela final),Xelajú MC,Municipal,RSSSF,só a tabela: a página da RSSSF não tem os jogos da fase regular (os da fase final ficam de fora)
 2012 Apertura,2012,2012,Liga Nacional de Guatemala Apertura 2012,12,3,pontos corridos + mata-mata,Comunicaciones,Municipal,RSSSF; ESPN,
 2013 Clausura,2013,2013,Liga Nacional de Guatemala Clausura 2013,12,3,pontos corridos + mata-mata,Comunicaciones,Heredia,RSSSF; ESPN,
 2013 Apertura,2013,2013,Liga Nacional de Guatemala Apertura 2013,12,3,pontos corridos + mata-mata,Comunicaciones,Heredia,RSSSF; ESPN,
@@ -97,6 +97,6 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2023 Apertura,2023,2023,Liga Nacional de Guatemala Apertura 2023,12,3,pontos corridos + mata-mata,Comunicaciones,Guastatoya,RSSSF; ESPN,
 2024 Clausura,2024,2024,Liga Nacional de Guatemala Clausura 2024,12,3,pontos corridos + mata-mata,Municipal,Mixco,RSSSF; ESPN,
 2024 Apertura,2024,2024,Liga Nacional de Guatemala Apertura 2024,12,3,pontos corridos + mata-mata,Xelajú MC,Cobán Imperial,RSSSF; ESPN,
-2025 Clausura,2025,2025,Liga Nacional de Guatemala Clausura 2025,11,3,pontos corridos + mata-mata,Antigua GFC,Municipal,RSSSF; ESPN,
+2025 Clausura,2025,2025,Liga Nacional de Guatemala Clausura 2025,12,3,pontos corridos + mata-mata,Antigua GFC,Municipal,RSSSF; ESPN,
 2025 Apertura,2025,2025,Liga Nacional de Guatemala Apertura 2025,12,3,pontos corridos + mata-mata,Antigua GFC,Municipal,RSSSF; ESPN,
 2026 Clausura,2026,2026,Liga Nacional de Guatemala Clausura 2026,12,3,pontos corridos + mata-mata,Municipal,Xelajú MC,RSSSF; ESPN,

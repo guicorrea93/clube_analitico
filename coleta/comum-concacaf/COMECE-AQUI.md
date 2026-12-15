@@ -141,8 +141,13 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    015; no GitHub, c2a177d9), o da Guatemala (GUA1-006, 008, 009, 010; no GitHub, 62e5a6ba) e o de El Salvador
    (SLV1-007 a 011; no GitHub, 5b3f586d), o de Honduras (HON1-003 a 007; no GitHub, 5061a012), o do Panamá (PAN1-003,
    006, 007, 008; no GitHub, d3098e40) e, em 10/12 à noite, os do México, EUA, Canadá e o CL4-006 do Suriname: o plano
-   inteiro (lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`). Ficam pendentes só os itens fora da lista de ids
-   (ver o registro de 10/12).
+   inteiro (lista dos ids no fim de `docs/coleta/pedidos-concacaf.md`; no GitHub, de1f098e).
+8. **Reconferência de 10/12 (parecer em 11/12, `docs/revisao/reconferencia-2026-12-10.md` seção 8):** os 5 consertos pedidos
+   antes da próxima liga estão feitos (11/12): rebaixados (`classificacao_comum.rebaixados_do_ano`, frases e perdedor do
+   playoff), D-02 sem as fases "Desempate", Suriname (1961, 1969, 1973/74, 1975/76, 1956, 1957/58, 1976/77, 2025/26),
+   GUA1-001 (2011 Apertura e 2012 Clausura) e o ano das datas do México (1959/60, 1962/63, 1964/65, 1965/66). Falta a
+   lista "Depois, junto com a próxima liga" do parecer (MEX1-004 1968/69, USA1-008 shootout, USA1-010 1996-2007, RC5-058,
+   CAN1-007, PAN1-008 2017, GUA1-005, SLV1-005, HON1-005, RC5-059, RC5-064, RC5-068 a RC5-071).
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -223,7 +228,11 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **Linhas curtas como grupo**: o leitor de tabelas tomava "Final Table", "Known results" ou "[dates?]" por título de grupo;
   no Suriname só "Group/Groep/Poule X" é grupo.
 - **Revisão de 03/12 (10/12):** "Nautico de Paramaribo" (CL4-006, homônimo do Náutico do Recife); 1962: o trecho para na
-  "JPF Trofee" (outra competição). Pendente: 1961, De Ster com -1 ponto (o leitor comum não lê ponto negativo e lê 1).
+  "JPF Trofee" (outra competição).
+- **Reconferência (11/12):** 1961 De Ster pela `explicacoes.CLASSIFICACAO_CORRIGE` (linha com ponto negativo); 1969 a
+  "Third Place Playoff" é a disputa do 3º lugar e vale também na edição incompleta; 1973/74 o trecho começa depois do
+  triangular de acesso; tabela só com pontos ou com V-E-D sem gols (`tabela_so_pontos(..., misturada=True)`) nas edições
+  incompletas (1956, 1957/58, 1973/74, 1976/77); Transvaal 2025/26 8-6-10 (`CONSERTA_TEXTO`).
 
 **Vistas em Trinidad e Tobago (02/12):**
 - **Liga sem título até 2003** (no alto da página) e na seção "Professional League" depois (o último título antes do

@@ -37,8 +37,8 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1954/55 | 6 | 28 (28) | 152 | 0 | 0 / 0 | Robinhood | RSSSF (suri54) |
 | 1955 | 0 | 0 (0) | 0 | 0 | 0 / 0 | None | - |
 | 1955/56 | 10 | 44 (44) | 212 | 0 | 0 / 0 | Robinhood | RSSSF (suri55) |
-| 1956 | 6 | 21 (21) | 90 | 0 | 0 / 0 | Robinhood | lista de campeões da RSSSF (campeão e vice) |
-| 1957/58 | 6 | 6 (6) | 30 | 0 | 0 / 0 | Voorwaarts | lista de campeões da RSSSF (campeão e vice) |
+| 1956 | 6 | 21 (21) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri56, tabela parcial) |
+| 1957/58 | 6 | 6 (6) | 30 | 0 | 0 / 0 | Voorwaarts | RSSSF (suri57, tabela parcial) |
 | 1958 | 6 | 17 (17) | 66 | 0 | 1 / 0 | None | RSSSF (suri58) |
 | 1959 | 7 | 24 (24) | 90 | 0 | 0 / 0 | Robinhood | RSSSF (suri59) |
 | 1960 | 7 | 15 (15) | 57 | 0 | 0 / 0 | None | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -53,11 +53,11 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 1969 | 9 | 39 (39) | 147 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri69) |
 | 1970 | 9 | 25 (25) | 91 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri70) |
 | 1971 | 9 | 22 (22) | 75 | 0 | 0 / 0 | Robinhood | RSSSF (suri71) |
-| 1973/74 | 12 | 33 (33) | 123 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73) |
+| 1973/74 | 10 | 30 (30) | 107 | 0 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri73, tabela parcial) |
 | 1974 | 10 | 87 (87) | 271 | 1 | 0 / 0 | Transvaal de Paramaribo | RSSSF (suri74) |
 | 1975/76 | 10 | 68 (68) | 229 | 0 | 0 / 0 | Robinhood | RSSSF (suri75) |
-| 1976/77 | 10 | 24 (24) | 87 | 0 | 0 / 0 | Robinhood | RSSSF (suri76) |
-| 1977/78 | 10 | 27 (27) | 81 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77) |
+| 1976/77 | 10 | 24 (24) | 87 | 0 | 0 / 0 | Robinhood | RSSSF (suri76, tabela parcial) |
+| 1977/78 | 10 | 27 (27) | 81 | 1 | 0 / 0 | Voorwaarts | RSSSF (suri77, tabela parcial) |
 | 1978 | 10 | 25 (25) | 88 | 0 | 0 / 0 | Leo Victor | RSSSF (suri78) |
 | 1979/80 | 10 | 19 (19) | 77 | 0 | 0 / 0 | Robinhood | RSSSF (suri79) |
 | 1980/81 | 10 | 20 (20) | 54 | 0 | 0 / 0 | Robinhood | RSSSF (suri80) |
@@ -102,7 +102,7 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 | 2023 | 13 | 156 (156) | 600 | 0 | 1 / 0 | Robinhood | RSSSF (suri2023) |
 | 2024 | 10 | 95 (95) | 308 | 2 | 1 / 0 | Robinhood | RSSSF (suri2024 + jogos da fase final) |
 | 2025 | 10 | 101 (100) | 307 | 0 | 1 / 0 | Inter Moengotapoe | RSSSF (suri2025 + jogos da fase final) |
-| 2025/26 | 9 | 118 (118) | 378 | 0 | 0 / 1 | Broki | RSSSF (suri2026 + jogos da fase final) |
+| 2025/26 | 9 | 118 (118) | 378 | 0 | 1 / 0 | Broki | RSSSF (suri2026 + jogos da fase final) |
 
 ## Conferência e correções, edição a edição
 
@@ -555,7 +555,6 @@ Gerado por `python coleta/sur-1/importar.py`. Pacote em `data/coleta/sur-1/pacot
 
 ### 2025/26
 
-- tabela publicada x jogos — suri2026:28: Transvaal de Paramaribo tabela [24, 8, 5, 10, 31, 32] jogos [24, 8, 6, 10, 31, 32] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela suri2026:128 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
 - tabela suri2026:226 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final
 - tabela suri2026:332 fora da conferência: tabela de um período (o campeonato de 2025/26 teve três, de nove rodadas cada); a classificação é a soma, na tabela final

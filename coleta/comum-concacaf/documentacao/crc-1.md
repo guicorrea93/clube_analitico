@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 7063 (7059 com placar); **gols:** 19004; **gols com autor:** 2995 (16%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1333 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c2a177d9.
+- **No banco:** sim; **último commit do pacote:** c2a177d9.
 - **Observação da competição:** 1ª divisão da Costa Rica de 1921 ao Clausura 2026, uma edição por título, como a contagem oficial da UNAFUT (lista da RSSSF): um campeão por ano até 2006/07 (1961 com duas entidades rivais; 1954 e 1956 sem campeonato), Apertura e Clausura de 2007/08 em diante. Até 1995/96 quase só tabelas.
 
 ## 2. Edições, fontes e regras
@@ -465,7 +465,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Alajuelense | Saprissa |
 | 2026 Clausura | Herediano | Saprissa |
 
-**Rebaixados marcados na classificação:** 59 em 54 edições (só onde a tabela publicada marca a queda); quem mais caiu: San Carlos (5), Uruguay de Coronado (4), Turrialba (4), Universidad de Costa Rica (3), Carmelita (3).
+**Rebaixados marcados na classificação:** 65 em 59 edições (só onde a tabela publicada marca a queda); quem mais caiu: Turrialba (5), San Carlos (5), Universidad de Costa Rica (4), Uruguay de Coronado (4), La Libertad (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -525,20 +525,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/crc-1.md`):
 
-- CRC1-001 (alta) B classificação de um torneio só — 1999/00; 2001/02; 2002/03; 2003/04: RSSSF cos00/cos02/cos03/cos04 trazem a 'Aggregate Table' (44 jogos): 1999/00 Alajuelense 44 32 6 6 106-41 102; 2001/02 Alajuelense 44 27 10 7 95-49 91; 2002/03 Alajuelense 44 29 12 3 96-38 99; 2003/04 Saprissa 44 32 8 4 
-- CRC1-002 (alta) B classificação 2000/01 (aviso do painel) — 2000/01: RSSSF cos01: Apertura 'Table' de 22 jogos (Alajuelense 49, Herediano 38...), grupos do Clausura (10 jogos), cuadrangulares e o rebaixamento (Puntarenas). Aviso do painel = ERRO DO PACOTE. | SUGESTÃO: classificação calcul
-- CRC1-003 (alta) B clubes da 2ª divisão na tabela — 1995/96: RSSSF cos96: a tabela da Primera División tem 12 clubes; depois vem 'Costa Rica 1995/96 Segunda Division, Grupo A / Grupo B'. | SUGESTÃO: cortar o trecho em 'Segunda Division' (12 clubes); mexer em: coleta/crc-1/edicoes.
-- CRC1-004 (alta) A vice — 1932: RSSSF cos32 (tabela final): 2.Orión FC 13 8 2 3 43-26 18; 4.CS La Libertad 16. Wikipédia es: subcampeón 1932 Orión. A lista coschamp diz 'La Libertad (Orión?)'. | SUGESTÃO: vice Orión, tabela na ordem publicada; mexer em
-- CRC1-005 (media) C jogos de outra divisão (aviso do painel) — 1998/99: RSSSF cos99: 'Third Level (futbol aficionado) Championship Playoff: Ciudad Colon 2-2 0-0 Tournon [4-3 pen]; Ciudad Colon promoted to 2nd level'. Aviso do painel = ERRO DO PACOTE. | SUGESTÃO: tirar os 2 jogos e os 2 clube
-- CRC1-006 (media) B clube fora da tabela (aviso do painel) — 2025 Apertura; 2026 Clausura: RSSSF cos2026: ' 9 Guadalupe FC 18 2 7 9 17-32 13' (Apertura) e '10 Guadalupe FC 18 3 5 10 13-37 14' (Clausura), sem o ponto depois da posição: o leitor de tabelas descarta a linha. Aviso do painel = ERRO DO PACOTE. | SU
-- CRC1-007 (media) C datas com o ano errado — 1999/00; 2003/04: RSSSF cos00: 'Clausura ... Round 1 (Jan 9)' (janeiro de 2000); cos04: Clausura de 2004. A virada de ano em fixa_data() conta duas vezes quando a página lista um jogo adiado de dezembro depois de um de janeiro. | SUGESTÃO
-- CRC1-008 (media) C datas do mata-mata — 44 edições, 1996/97 a 2026 Clausura: RSSSF cos2024: 'First Leg [Dec 14] Herediano 1-2 Saprissa', 'Second Leg [Dec 17] Saprissa 1-0 Herediano'. Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
-- CRC1-009 (media) C ESPN casada com o jogo errado — 2010 Apertura; 2011 Apertura: Arquivos ESPN da coleta (data/coleta/crc-1/espn) x RSSSF cos2011/cos2012; Wikipédia es: final do Invierno 2011 em dezembro (1-1, 1-1, 6-5 pen). Efeito das datas herdadas (CRC1-008) no casamento. | SUGESTÃO: refazer o cas
-- CRC1-010 (media) B tabela que a página tem e não entrou — 1971 a 1979; 1992/93: RSSSF cos71 a cos79: 'Aggregate Table' com os 8 a 10 clubes (ex.: 1975 Saprissa 30 16 9 5 53-23 41 ... Universidad 18) e as tabelas finais (Cuadrangular 1975, Pentagonal 1976); cos93: 'First Stage' com os 12 clubes (só p
-- CRC1-011 (baixa) C fase 'Final' com a grande final junto — 1997/98; 2018 Apertura; 2019 Apertura; 2021 Apertura; 2022 Clausura; 2022 Apertura; 2023 Clausura; 2024 Apertura: RSSSF cos2019/cos2022/cos2025: 'Final' (mata-mata) e depois 'Final' entre os vencedores das duas fases; Wikipédia es (coluna Resultado). Campeão e vice estão certos. | SUGESTÃO: fase 'Grande final' para a decisão entre o
 - CRC1-012 (alta) B rebaixados — 2007 Apertura a 2026 Clausura: RSSSF cos2019 'Aggregate Table 2018/19 ... 12.AD Carmelita 44 8 11 25 50-80 35 Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Aggregate Table; mexer em: colet
-- CRC1-013 (baixa) F nome da época — 2007 Apertura a 2017 Clausura: Wikipédia es (Campeonatos cortos): 'I. 2007' (Invierno) e 'V. 2008' (Verano) até 'V. 2017'; 'A. 2017' em diante. | SUGESTÃO: nome da época na edição (Invierno/Verano), como na D-03; mexer em: coleta/crc-1/edicoes.py nome
-- CRC1-014 (baixa) D nomes dos autores — 2005/06: gols.csv; RSSSF cos06 | SUGESTÃO: tirar minuto/'+'/'peb' do nome; mexer em: coleta/crc-1/autores.py
+- RC5-060 (media) B rebaixados (perdedor da repescagem; regressão) — 1955; 1966; 1999/00; 2021 Clausura: cos55: 'Relegation Playoff Uruguay 2-1 UCR, UCR 0-3 Uruguay' e a UCR não joga 1957 (1956 não disputado); cos66: 'Uruguay 4-0 Turrialba, Turrialba 0-0 Uruguay', 'Promoted: Barrio México', Turrialba fora de 1967; cos00: 'G
 
 ## 10. Arquivos e comandos
 

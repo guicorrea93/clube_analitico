@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 6836 (6833 com placar); **gols:** 17562; **gols com autor:** 3003 (17%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 62e5a6ba.
+- **No banco:** sim; **último commit do pacote:** 62e5a6ba.
 - **Observação da competição:** Liga Nacional da Guatemala de 1942/43 ao Clausura 2026, uma edição por título, como a contagem oficial e a lista da RSSSF: um campeão por temporada até 1998/99, Apertura e Clausura de 1999/00 em diante (2001: Reordenamiento; Clausura 2020 sem campeão). Até 1995/96 só as tabelas. A Liga Capitalina (1919-1941) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -80,9 +80,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977: 16 clubes
 - 1978 a 2001 Reordenamiento: 12 clubes
 - 2002 Clausura a 2009 Clausura: 10 clubes
-- 2009 Apertura a 2024 Apertura: 12 clubes
-- 2025 Clausura: 11 clubes
-- 2025 Apertura a 2026 Clausura: 12 clubes
+- 2009 Apertura a 2026 Clausura: 12 clubes
 
 **Pontos por vitória:**
 
@@ -364,8 +362,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010 Clausura | Municipal | Xelajú MC |
 | 2010 Apertura | Comunicaciones | Municipal |
 | 2011 Clausura | Comunicaciones | Municipal |
-| 2011 Apertura | Municipal | Suchitepéquez |
-| 2012 Clausura | Xelajú MC | Comunicaciones |
+| 2011 Apertura | Municipal | Comunicaciones |
+| 2012 Clausura | Xelajú MC | Municipal |
 | 2012 Apertura | Comunicaciones | Municipal |
 | 2013 Clausura | Comunicaciones | Heredia |
 | 2013 Apertura | Comunicaciones | Heredia |
@@ -395,7 +393,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Antigua GFC | Municipal |
 | 2026 Clausura | Municipal | Xelajú MC |
 
-**Rebaixados marcados na classificação:** 61 em 46 edições (só onde a tabela publicada marca a queda); quem mais caiu: Antigua GFC (4), Petapa (4), Mictlán (3), IRCA (2), Amatitlán (2).
+**Rebaixados marcados na classificação:** 89 em 61 edições (só onde a tabela publicada marca a queda); quem mais caiu: Zacapa (6), Antigua GFC (4), Cobán Imperial (4), Petapa (4), Sacachispas (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -457,14 +455,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gua-1.md`):
 
 - GUA1-001 (alta) A vice (torneios curtos) — 23 edições de 2001 Clausura a 2024 Apertura: Wikipédia es (Torneos cortos, coluna Subcampeón) e os próprios jogos da fase 'Final' do pacote; vice certo: 2001 Clausura (Antigua GFC), 2007 Clausura (Marquense), 2007 Apertura (Suchitepéquez), 2009 Apertura (Comunicaci
-- GUA1-002 (alta) A vice (temporadas longas com fase final) — 1957/58; 1969/70; 1975; 1977; 1979/80; 1980; 1981; 1985/86; 1989/90; 1990/91; 1992/93; 1993/94; 1994/95; 1998/99: Wikipédia es (subcampeón): 1957-58 Municipal, 1969-70 Aurora, 1975 Comunicaciones, 1977-78 Municipal, 1979-80 Cobán Imperial, 1980 Juventud Retalteca, 1981 Xelajú MC, 1985 Juventud Retalteca, 1989-90 Suchitepéquez, 1990-
-- GUA1-003 (media) C repescagem contra a 2ª divisão (aviso do painel) — 1998/99: RSSSF guat99 'Relegation Playoffs' (Achuapa, Chimaltenango e Jalapa estão na tabela da 2ª divisão da mesma página). Plano 2.2: promoção contra outra divisão fica fora da tabela. Aviso do painel = ERRO DO PACOTE. | SUGEST
-- GUA1-004 (media) E mesmo clube em dois cadastros (aviso do painel) — 1996/97: RSSSF guat97: a tabela da 1ª fase tem 'Azucareros 22 7 9 6 25-19 30' e não tem Fundazúcar; os outros jogos do clube são 'Azucareros'. Aviso do painel = ERRO DO PACOTE. | SUGESTÃO: 'Fundazucar' -> 'Azucareros' (1996/97); 
-- GUA1-005 (media) C datas do mata-mata — 52 edições: Mesma causa do HON1-001 (título com data: 'First Leg [Dec 14]'). | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
-- GUA1-006 (baixa) C nome de fase — 1997/98: RSSSF guat98 (Hexagonal) | SUGESTÃO: 'Fase final' (liga); mexer em: coleta/gua-1/ler_rsssf.py FASES
+- GUA1-005 (media) C datas do mata-mata — 52 edições: Mesma causa do HON1-001 (título com data: 'First Leg [Dec 14]'). | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler() | RECONF 10/12: pacote: 99 dos 100 pares de ida/volta na mesma data reso
 - GUA1-007 (alta) B rebaixados — 1999 Apertura a 2026 Clausura: RSSSF guat2019 'Tabla Anual 2018/19 ... 11.Chiantla Relegated, 12.Petapa Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Tabla Anual; mexer em: coleta/gua-1/im
-- GUA1-008 (baixa) D nomes dos autores — 2006 Apertura; 2008; 2009 Clausura; 2024 Clausura: gols.csv | SUGESTÃO: ler a página com a codificação certa (Fernández, Tránsito Montepeque) e tirar a nota; mexer em: coleta/gua-1/autores.py / ler_rsssf.linhas()
-- GUA1-009 (baixa) A número de clubes — 1961/62; 1965/66; 1969/70; 1970/71; 1971; 1978; 1988/89; 1996/97; 1998/99: RSSSF guat70 (Repechaje com Cobán e Retalteca, da 2ª) | SUGESTÃO: num_clubes = clubes da 1ª divisão; mexer em: coleta/gua-1/importar.py (num_clubes)
+- RC5-061 (media) B rebaixados (perdedor da repescagem; regressão) — 1961/62; 1965/66; 1970/71; 1971; 1994/95: guat62 'Liguilla No Descenso ... 11.Zacapa ... Relegated'; guat65 repescagem '4.Cobán ... Relegated'; guat71a 'Repechaje ... 5.America ... Relegated'; guat71 'Juca promoted, Fegua relegated'; guat95 'Chiquimulilla are re
 
 ## 10. Arquivos e comandos
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4241 (4181 com placar); **gols:** 7494; **gols com autor:** 995 (13%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 669 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 6032dd76.
+- **No banco:** sim; **último commit do pacote:** 6032dd76.
 - **Observação da competição:** Coupe Vincent (1932/33 a 1971, o campeonato nacional entre os campeões regionais) e Championnat National (1987/88 a 2025/26, com os torneios de cada ano como edições à parte), como a lista da RSSSF. Ficam fora o Championnat de Port-au-Prince (liga da capital), o Trophée des Champions e o Super Huit.
 
 ## 2. Edições, fontes e regras
@@ -339,7 +339,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025/26 Ouverture | Violette | Baltimore |
 | 2025/26 Clôture | Violette | Baltimore |
 
-**Rebaixados marcados na classificação:** 38 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Valencia de Léogâne (4), Eclair (3), AS Grand-Goâve (3), Dynamite (3), Roulado (2).
+**Rebaixados marcados na classificação:** 47 em 17 edições (só onde a tabela publicada marca a queda); quem mais caiu: Valencia de Léogâne (4), Eclair (3), Triomphe (3), AS Grand-Goâve (3), Dynamite (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -398,14 +398,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 1987/88 a 1997 só com o campeão ou com parte dos jogos (1992/93: só os do grupo do FICA); 1999 a 2001, 2011 e 2012 só com as tabelas. Fonte que resolveria: Le Nouvelliste da época ou a FHF.
 - O Championnat de Port-au-Prince (1912-1989) fora do hai-1: liga da capital (regional), fase 4.
 - A ESPN não cobre a liga do Haiti.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/hai-1.md`):
-
-- HAI1-001 (media) C datas (ano errado) — 2005/06 Ouverture (56 jogos); 2005/06 Troisième phase (122); 2025/26 Ouverture (54, com datas em 2027): RSSSF haiti06, linhas 524-528: "Deuxième Phase (Third Phase) ... two seasons are compressed into one season of three phases ... 2007 championship to start in January"; haiti2026 (datas sem ano) | SUGESTÃO: lista revisao/
-- HAI1-002 (media) C datas do mata-mata (herdadas) — 2015 Clôture; 2017 Ouverture; 2018 Clôture: RSSSF haiti2017, linhas 249-262: "Quarterfinals / First Legs [Jun 7]", "Semifinals / First Legs [Jun 14]" | SUGESTÃO: datas do título da perna; lista em revisao/CCC/datas_mata_mata_herdadas.csv; fonte: https://www.rsssf.
-- HAI1-003 (alta) A edição faltando (a confirmar) — 2025/26 Clôture: Wikipédia en "Ligue Haïtienne", "Previous winners": "2025–26 C Violette AC" (Violette com 9 títulos, o último "2025–26 C"); a página da RSSSF guardada (haiti2026, atualizada em 17/02/2026) e a lista haitichamp não têm o 
-- HAI1-004 (baixa) A campeão (fontes divergem) — decisão — 1996: RSSSF haitichamp, nota [*2]: "according to other sources Racing FC (Gonaïves) won the 1996 title by beating Tempête in the final but this appears incorrect"; Wikipédia en "Ligue Haïtienne" e fr "Championnat d'Haïti de fo
-- HAI1-005 (baixa) E identidade (cidade) — 2013; 2014: RSSSF haiti2013 e haiti2014: "Victory SC (Jacmel)"; as páginas de 2008 a 2012 e a lista de campeões: "Victory SC (Port-au-Prince)". Pela regra do plano, mudança de cidade = outro clube | SUGESTÃO: confirmar (FHF, imprens
 
 ## 10. Arquivos e comandos
 

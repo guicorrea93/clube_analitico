@@ -118,6 +118,17 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         ls_.sort(key=lambda r: (-(r["pts"] or 0), -((r["gp"] or 0) - (r["gc"] or 0)), -(r["gp"] or 0)))
         if juntas:
             pub = {**juntas[0], "linhas": ls_, "fonte": " + ".join(dict.fromkeys(tb["fonte"] for tb in juntas))}
+    if e.sem_jogos or e.incompleta:
+        # tabela da página com a ordem de todos, só com pontos ou com V-E-D sem gols (1956, 1957/58, 1973/74, 1976/77; SUR1-003,
+        # RC5-066): vale quando tem mais clubes e pelo menos tantos jogos quanto a escolhida
+        from ler_rsssf import linhas as _ls_pagina
+        for pg, ini, fim in list(e.trechos) + list(e.tabelas):
+            sp = classificacao_comum.tabela_so_pontos(_ls_pagina(pg), ini or 0, fim or 10 ** 6, clube, e.ano_inicio, pg,
+                                                      misturada=True)
+            mj = lambda ls_: max((r["j"] or 0) for r in ls_) if ls_ else 0
+            if sp and (pub is None or (len(sp) > len(pub["linhas"]) and mj(sp) >= mj(pub["linhas"]))):
+                pub = {"linhas": sp, "fonte": pg}
+                break
     linhas = []
     if pub:
         parcial = any(r["v"] is None for r in pub["linhas"])
@@ -161,8 +172,18 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.insert(1, v)
     # clube da fase de liga fora da tabela escolhida (revisão de 03/12, SUR1-003)
     classificacao_comum.completar(linhas, clubes, calc, p["tabelas"], p["jogos"], pontos, bool(e.sem_jogos or e.incompleta))
+    from explicacoes import CLASSIFICACAO_CORRIGE   # linha que o leitor não lê inteira (RC5-065)
+    for r in linhas:
+        if (e.temporada, r["clube"]) in CLASSIFICACAO_CORRIGE:
+            r.update(CLASSIFICACAO_CORRIGE[(e.temporada, r["clube"])])
     if not (e.sem_jogos or e.incompleta):   # D-02 (revisão de 03/12): fase alcançada; números de todos os jogos
         linhas = classificacao_comum.d02(linhas, nivel, calc, campeao, vice, p["tabelas"], pontos, p["jogos"])
+    else:   # edição incompleta: só a disputa do 3º lugar (1969: Leo Victor 4-2 Robinhood; RC5-067)
+        terc = [classificacao_comum._vencedor(j) for j in p["jogos"] if j.get("fase") == "Disputa do 3º lugar"]
+        t = next((r for r in linhas if terc and r["clube"] == terc[0]), None)
+        if t and len(linhas) > 3 and linhas.index(t) > 2:
+            linhas.remove(t)
+            linhas.insert(2, t)
     classificacao_comum.rebaixados_do_ano(linhas, p["tabelas"], e, EDICOES, clube)
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
@@ -345,7 +366,7 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
             if r["clube"] in CLUBES and r["fonte"].startswith("lista de campeões"):   # clube só da lista de campeões (1912-1921)
                 so_tabela[r["clube"]][f"wikipedia:{r['clube']}"].append(e.ano_inicio)
         # tabelas publicadas (as que entraram na conferência)

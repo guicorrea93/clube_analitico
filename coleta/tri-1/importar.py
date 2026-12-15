@@ -364,7 +364,7 @@ def gravar(eds: list[dict]) -> None:
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"], situacao(r, d["campeao"], r["pos"]), r["fonte"],
-                                             "punição/bônus de pontos (tabela publicada)" if r["ajuste"] else ""])
+                                             classificacao_comum.nota_classificacao(r, situacao(r, d["campeao"], r["pos"]))])
             if r["clube"] in CLUBES and r["j"] is None and not r["fonte"].startswith("RSSSF ("):   # só da lista de campeões / vices
                 outra = next((x for x in (CAMPEOES_OUTRAS_FONTES.get(e.temporada), VICES_OUTRAS_FONTES.get(e.temporada))
                               if x and clube(x[0], e.ano_inicio) == r["clube"]), None)

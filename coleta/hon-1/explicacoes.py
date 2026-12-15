@@ -26,6 +26,8 @@ REBAIXADOS_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
     "2003 Apertura": ("Real Patepluma", f"{_WIKI}: descendido no Clausura 2004; a RSSSF (hond04): \"Real Patepluma excluded "
                                         "because of financial difficulties\" (não jogou o Clausura)"),
     "2006 Clausura": ("Hispano", _WIKI), "2011 Clausura": ("Hispano", f"{_WIKI} (tabela acumulada 2010/11)"),
-    "2012 Clausura": ("Platense", _WIKI), "2023 Clausura": ("Honduras Progreso", f"{_WIKI} (tabela acumulada 2022/23)"),
+    # 2012 Clausura: a Wikipédia põe o Platense, mas a página (hond2012) diz "Necaxa sold their license to Platense and were
+    # relegated instead of them": vale a página (11/12)
+    "2023 Clausura": ("Honduras Progreso", f"{_WIKI} (tabela acumulada 2022/23)"),
     "2024 Clausura": ("Vida", _WIKI), "2026 Clausura": ("Victoria", _WIKI),
 }

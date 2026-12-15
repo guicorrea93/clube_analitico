@@ -11,7 +11,11 @@ from __future__ import annotations
 EXTRAS: dict[str, list[dict]] = {}
 _CRUZ61 = ("tabela de confrontos do primeiro turno de 1961, em triângulo e sem o mando de campo (não dá para dizer quem "
            "jogou em casa): fica fora da leitura; a edição fica incompleta")
+_TRANSVAAL26 = ("Transvaal 2025/26: 8 V, 6 E, 10 D (a página dá 8-5-10, que soma 23 jogos; os 24 jogos do pacote e os 30 "
+               "pontos dão 8-6-10; SUR1-002)")
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("suri2026", 33): ("24   8  5 10  31-32", "24   8  6 10  31-32", _TRANSVAAL26),
+    ("suri2026", 354): ("24   8  5 10  31-32", "24   8  6 10  31-32", _TRANSVAAL26),
     ("suri61", 39): ('Cross-Table First Half Season:', "", _CRUZ61),
     ("suri61", 41): ('Cor DeS Leo MVV NAK Rob Son Tra Voo', "", _CRUZ61),
     ("suri61", 42): ('Coronie Boys xxx 4-2 2-2 6-1 1-1 3-2 0-0 0-0 3-2', "", _CRUZ61),
@@ -74,4 +78,11 @@ EXPLICACOES: dict[str, list[str]] = {
              "a página avisa que faltam os gols de um jogo do Cicerone e de um do M.V.V."],
     "2006/07": ["Walking Bout Company e Jai Hanuman com um gol a mais para cada lado na tabela do que nos dois jogos entre eles "
                 "(1-0 e 3-1 na página)"],
+}
+
+# linha da classificação que o leitor de tabelas não lê inteira (ponto negativo): (temporada, clube) -> números da página
+# (RC5-065: suri61 " 9.De Ster  16  0  1 15  16-72  -1  [-2]  Relegated")
+CLASSIFICACAO_CORRIGE: dict[tuple[str, str], dict] = {
+    ("1961", "De Ster"): {"j": 16, "v": 0, "e": 1, "d": 15, "gp": 16, "gc": 72, "pts": -1, "ajuste": -2,
+                          "obs": "[-2] Relegated", "fonte": "RSSSF (suri61, tabela final)"},
 }

@@ -891,3 +891,42 @@ Para o agente 1 (banco e painel) e para o agente de revisão. Plano: `docs/revis
    - Suriname 1961: o De Ster com -1 ponto (o leitor comum não lê ponto negativo);
    - os escudos dos clubes antigos (agente 1).
 8. **Próxima competição:** a Nicarágua (`nca-1`) segue parada até o Guilherme mandar.
+
+
+## Reconferência de 10/12 — os 5 consertos antes da próxima liga — 11/12/2026
+
+1. **O que foi feito:** os itens 1 a 5 do parecer de 11/12 (`docs/revisao/reconferencia-2026-12-10.md`, seção 8), na ordem.
+2. **Commit:** o deste registro.
+3. **Teste de carga:** OK nas 13 ligas, 0 clubes fora da classificação; `sur-1` 4.870 jogos (-3, o triangular de 1973/74),
+   `usa-1` 134 clubes. Varreduras do revisor nas 13 ligas: 800 achados (eram 802; "jogou e não está na classificação" 46 -> 41).
+4. **Pedidos ao banco e ao painel:** recarregar as 13 ligas (a regra dos rebaixados mudou em todas; a D-02 da jam-1; o
+   Suriname; a Guatemala; as datas do México). Clube que desistiu sem jogar e a página diz que caiu entra no fim da
+   classificação sem números (Guatemala 2025 Clausura, Zacapa). Campeão ou vice que também caiu leva "rebaixado" na
+   observação da linha (a coluna situação guarda um valor só: Panamá 2014 e 2015 Clausura).
+5. **Ids corrigidos:**
+   - **Item 1, rebaixados** (`classificacao_comum.rebaixados_do_ano`): lê também "X relegated", "A and B relegated", "X are
+     relegated", "A promoted, B relegated", "Relegated from first level: X", "Relegated in playoffs: ...", "X lost ... and were
+     relegated" e as linhas "Relegated" das tabelas do próprio trecho (repescagem, liguilla, Tabla Anual das edições só com
+     tabela); o perdedor do playoff de rebaixamento sem frase (Costa Rica 1955 UCR, 1966 Turrialba), só na última edição da
+     temporada e só se a tabela o marca "Relegation Playoff". Fecha RC5-055 (cuw: os 9, menos o Hubentud 2001/02, que a
+     página não decide), RC5-056 (mex), RC5-060 (crc), RC5-061 (gua), RC5-062 (slv), CRC1-012, GUA1-007 (inclusive 2025
+     Clausura Zacapa), SLV1-006 e PAN1-005 (2012 Cl Colón C-3; 2014 Cl Río Abajo e 2015 Cl CAI La Chorrera com o
+     rebaixamento na observação). Rebaixados nas 13 ligas: mex 34 -> 55, crc 59 -> 65, gua 61 -> 89, slv 57 -> 75, pan 14 ->
+     17, jam 48 -> 50, cuw 24 -> 35, hai 38 -> 47, sur 40 -> 66.
+   - **Item 2, RC5-063** (`classificacao_comum.d02`): os jogos das fases que começam por "Desempate" não entram na soma
+     (`_sem_desempates`): Jamaica 2012/13 volta a ter o Portmore em 3º com 58. Fecha também o JAM1-002.
+   - **Item 3, Suriname:** RC5-066 (1973/74: o trecho começa depois do triangular de acesso; a classificação é a Final
+     Table, M.V.V. 3º; saem os 3 jogos do triangular e o Amarjoti, que só jogou ele), RC5-067 (1969: Leo Victor 3º pela
+     disputa do 3º lugar), SUR1-003 (1975/76 7º a 10º pela tabela final da 1ª fase, Tuna, Fortuna, Shanti Del, Santos; 1956
+     pela tabela do meio do campeonato, 1957/58 pela ordem da Final Table, 1976/77 pela tabela de 21/03, com os 10), SUR1-002
+     (Transvaal 2025/26 8-6-10, sem ajuste) e RC5-065 (1961 De Ster 16 jogos, 0-1-15, -1 ponto, ajuste -2, rebaixado).
+   - **Item 4, GUA1-001:** 2011 Apertura vice Comunicaciones e 2012 Clausura vice Municipal (as finais da guat2012).
+   - **Item 5, RC5-057:** México 1959/60, 1962/63, 1964/65 e 1965/66 com as datas no ano de início
+     (`ler_rsssf._ANOS_DAS_DATAS`).
+   - **De quebra:** Honduras 2012 Clausura: cai o Necaxa, não o Platense ("Necaxa sold their license to Platense and were
+     relegated instead of them", hond2012; a Wikipédia dá o Platense). Panamá: o Atlético Veragüense cai no 2011 Clausura
+     (a tabela agregada soma os três torneios até ele), não no 2010.
+6. **Onde segui outra coisa que a sugestão do revisor:**
+   - **RC5-055, Hubentud 2001/02:** não marcado (a página só diz "Relegation Playoff"; o revisor escreveu "provável").
+7. **O que falta:** a lista "Depois, junto com a próxima liga" do parecer.
+8. **Próxima competição:** a Nicarágua (`nca-1`) segue esperando o Guilherme.

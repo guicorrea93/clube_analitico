@@ -70,7 +70,7 @@ FASES = [
     (r"^First Group Stage" + _FIM, ""),
     # 1996/97: rodada preliminar do mata-mata (seis clubes) e disputa do 3º lugar
     (r"^Preliminary Round( \[.*\])?" + _FIM, "Fase preliminar"),
-    (r"^Third Place Match( \[.*\])?" + _FIM, "Disputa do 3º lugar"),
+    (r"^Third Place (Match|Playoff)( \[.*\])?" + _FIM, "Disputa do 3º lugar"),   # 1969: "Third Place Playoff" (RC5-067)
     # 2002-2013: jogo extra entre o 4º e o 5º empatados em pontos, pela última vaga das semifinais
     # Suriname: desempates entre clubes da 1ª divisão ("Relegation Playoff" do 9º e do 10º, "Playoff against Ninth Place",
     # o "Play-off" de 2002/03; a repescagem com os da 2ª divisão, "Promotion/Relegation", fica fora do trecho), o do título

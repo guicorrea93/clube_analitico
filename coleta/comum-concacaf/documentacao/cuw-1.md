@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2906 (2871 com placar); **gols:** 8246; **gols com autor:** 974 (12%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 93 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
+- **No banco:** sim; **último commit do pacote:** 95bc8581.
 - **Observação da competição:** Campeonato da federação de Curaçao (C.V.B., hoje F.F.K.) de 1921 a 2025/26, uma edição por temporada, como a lista da RSSSF (92 títulos); semiprofissional desde 1974 (Sekshon Pagá, depois Promé Divishon). Os torneios não terminados (1923/24, 1939, 1946, 2023/24) entram sem campeão. A Kopa Antiano (Antilhas Holandesas, 1960-2010) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -389,7 +389,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023/24 | — | — |
 | 2025/26 | Inter Willemstad | Scherpenheuvel |
 
-**Rebaixados marcados na classificação:** 24 em 24 edições (só onde a tabela publicada marca a queda); quem mais caiu: Vesta (3), Centro Dominguito (3), Centro Deportivo Mahuma (2), Sithoc (2), Jong Colombia (2).
+**Rebaixados marcados na classificação:** 35 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Vesta (5), Sithoc (3), Centro Dominguito (3), Jong Colombia (3), Centro Deportivo Mahuma (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -479,11 +479,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cuw-1.md`):
 
-- CUW1-001 (alta) B classificação (clube perdido) — 2009/10; 2010/11; 2013; 2014; 2015; 2016; 2017; 2018/19; 2019/20; 2021; 2022; 2025/26: RSSSF curacao2013, linha 27: " 7.SV SUBT (Kintjan, Willemstad) 18 4 8 6 15-17 20"; curacao2026: "10.SV SUBT (Kintjan, Willemstad) 18 1 2 15 16-61 5 Relegated"; nedant2010: " 8.SUBT (Kintjan, Willemstad) 20 5 5 10 22-43 2
-- CUW1-002 (alta) A/B classificação de edição abandonada — 2023/24: RSSSF curacao2024, linhas 18-29, "Table at abandonment": 1.Jong Colombia 14 j 29, 2.Scherpenheuvel 28, 3.Centro Dominguito 27, 4.Inter Willemstad 26, 5.Jong Holland 23, 6.Victory Boys 18, 7.SUBT 16, 8.Undeba 15, 9.Saliña
-- CUW1-003 (media) C datas (ano errado) — 2003/04 (59 jogos); 2006/07 (90); 2010/11 (102): RSSSF curacao2011, nedant07 e nedant04 (datas sem ano; uma temporada por ano) | SUGESTÃO: lista revisao/CCC/datas_ano_errado.csv; fonte: https://www.rsssf.org/tablesc/curacao2011.html; mexer em: coleta/comum-concacaf/rss
-- CUW1-004 (media) C data da final (herdada) — 2015; 2017; 2025/26 (provável também 2002/03, 2004/05, 2010/11): RSSSF curacao2015 linha 362 "[Oct 25, Stadion Ergilio Hato, Willemstad]"; curacao2017 linha 355 "[Sep 17, Stadion dr. Antoine Maduro, ...]"; curacao2026 "[May 31, Stadion Ergilio Hato]" (data com estádio no colchete não 
-- CUW1-005 (media) B classificação incompleta (fonte com J e pontos) — 1980 (e 1993, 1994): RSSSF nedant80, linhas 38-48: tabela da fase regular com J e pontos dos 8 (Jong Holland 32, S.U.B.T. 27, Undeba 23, Sithoc 22, Victory Boys 19, Jong Colombia 18, Scherpenheuvel 17, Centro Dominguito 10, rebaixado) | SUGE
+- RC5-055 (media) C rebaixados (regressão) — 1932; 1969/70; 1976; 2001/02; 2003/04; 2004/05; 2014; 2015; 2016: RSSSF: nedant32 'NB: Bismarck promoted, M.S.Z. relegated'; nedant70, tabela da repescagem: 'Wacker ... Relegated'; nedant76 'NB: Victory Boys promoted' (o Portugués perdeu e desistiu); nedant04 'NB: Inter Willemstad rele
+- RC5-059 (baixa) C data incerta — 2003/04: RSSSF nedant04 linhas 254-256: 'Round 18 [Apr 2?] Jong Holland 0-0 Inter [inferred]' (data com interrogação) | SUGESTÃO: deixar a data vazia ou anotar 'data incerta (Apr 2?)'; fonte: https://www.rsssf.org/tablesn/nedant0
 
 ## 10. Arquivos e comandos
 

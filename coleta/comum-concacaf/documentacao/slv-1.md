@@ -462,7 +462,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Luis Ángel Firpo | Alianza de El Salvador |
 | 2026 Clausura | FAS | Águila |
 
-**Rebaixados marcados na classificação:** 57 em 51 edições (só onde a tabela publicada marca a queda); quem mais caiu: Luis Ángel Firpo (5), Universidad de El Salvador (4), Dragón (4), Once Municipal (4), Independiente de San Vicente (3).
+**Rebaixados marcados na classificação:** 75 em 62 edições (só onde a tabela publicada marca a queda); quem mais caiu: Dragón (6), Luis Ángel Firpo (5), Universidad de El Salvador (4), Once Municipal (4), Municipal Limeño (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -556,16 +556,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/slv-1.md`):
 
-- SLV1-001 (alta) A campeão — 2020 Clausura: Wikipédia en (List of Salvadoran football champions): 'Season Cancelled due to the COVID-19 pandemic; Once Deportivo were originally given the championship ... but the title was later retracted' (El Gráfico, 29/04/2020: 
-- SLV1-002 (alta) A vice — 1987/88: RSSSF elsalhist 1987/88 'Second Stage Final Table: 1.CD Águila 8, 2.CD FAS 6, 3.Luis Ángel Firpo 5, 4.Acajutla 5'; Wikipédia es e en: subcampeón FAS (a lista elsalchamp diz 'not determined'). | SUGESTÃO: vice FAS; mexer 
-- SLV1-003 (media) B clube fora da tabela (aviso do painel) — 2006 Apertura; 2007 Clausura: RSSSF elsal07: '10.Indep. Nacional 1906 18 4 3 11 13-32 15' e na tabela anual '10.Indep. Nacional 1906 36 8 8 20 29-59 32 Relegated': o número no nome ('1906') faz o leitor de tabelas descartar a linha. Aviso do painel =
-- SLV1-004 (media) B classificação de uma fase só — 2020 Apertura; 2021 Clausura: RSSSF elsal2021: 'First Group Stage' (3 grupos, 6 jogos), 'Second Group Stage' (2 grupos, 10 jogos), 'Playoff Stage'. | SUGESTÃO: classificação calculada com todos os jogos do torneio, por fase alcançada; mexer em: colet
-- SLV1-005 (media) C datas do mata-mata — 49 edições: Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
+- SLV1-005 (media) C datas do mata-mata — 49 edições: Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler() | RECONF 10/12: pacote: 0 pares de ida/volta na mesma data (eram 43). Falta: 2000 Clausura, as 4 semifinais sem 
 - SLV1-006 (alta) B rebaixados — 1999 Apertura a 2026 Clausura: RSSSF elsal2019 'Tabla Anual 2018/19 ... 12.Luis Ángel Firpo 44 ... 31 Relegated'; elsal07 '10.Indep. Nacional 1906 ... Relegated'. | SUGESTÃO: marcar 'rebaixado' no Clausura pelos 'Relegated' da Tabla Anual; mexer em: c
-- SLV1-007 (baixa) D nomes dos autores (aparecem na Artilharia) — 1998/99; 2002 Apertura; 2006 Apertura; 2007 Apertura; 2008 Apertura: gols.csv; RSSSF elsal99 | SUGESTÃO: tirar estádio/notas do texto dos autores e ler com a codificação certa (Velásquez); mexer em: coleta/slv-1/autores.py / CONSERTA_TEXTO
-- SLV1-008 (baixa) F nome de grupo — 2022 Apertura: varredura (revisao/CCB/varredura_saida.txt) | SUGESTÃO: grupo 'A'/'B'; mexer em: coleta/slv-1/ler_rsssf.py (grupo)
-- SLV1-009 (baixa) E identidade (vaga comprada) — 1927; 1928; 1929/30; 2025 Apertura; 2026 Clausura: coleta/slv-1/clubes_slv.py: 'o Hércules de 2025 é tratado como o histórico Hércules renascido'; plano de coleta 2.2 (25/11, depois desta coleta): 'A mudança de cidade, a compra de vaga e a refundação geram outro clube'. 
-- SLV1-010 (baixa) E homônimo (sem acento/espaço) — 1942; 1943 e outras: revisao/CCB/homonimos.py (data/coleta/bra-rs-1/pacote/clubes.csv) | SUGESTÃO: 'Ferrocarril de Santa Ana'; mexer em: coleta/slv-1/clubes_slv.py
+- RC5-062 (media) B rebaixados (perdedor da repescagem; regressão) — 1991/92; 1997/98; 1998/99: elsalhist/elsal92 'Relegation Playoff Cojutepeque 2-1 Metapán ... Relegated: Metapán.'; elsal98 'El Roble relegated (worst overall record).'; elsal99 'Sonsonate are relegated.' | SUGESTÃO: rebaixado 1991/92 CD Metapán, 1
 
 ## 10. Arquivos e comandos
 

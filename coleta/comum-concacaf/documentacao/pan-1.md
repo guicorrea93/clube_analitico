@@ -325,7 +325,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Clausura | Plaza Amador | Alianza de Panamá |
 | 2026 Clausura | Plaza Amador | Alianza de Panamá |
 
-**Rebaixados marcados na classificação:** 14 em 13 edições (só onde a tabela publicada marca a queda); quem mais caiu: Atlético Chiriquí (3), Atlético Veragüense (2), Ejecutivo Jr (1), Projusa (1), Atlético Municipal Colón (1).
+**Rebaixados marcados na classificação:** 17 em 16 edições (só onde a tabela publicada marca a queda); quem mais caiu: Atlético Chiriquí (3), Atlético Veragüense (2), SD Atlético Nacional de Panamá (2), Cosmos (1), Ejecutivo Jr (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -392,14 +392,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/pan-1.md`):
 
-- PAN1-001 (media) B clube fora da tabela (aviso do painel) — 1997/98; 1998/99; 2000/01; 2005 Apertura; 2005 Clausura; 2006 Apertura; 2006 Clausura: RSSSF panama98 ' 4.Sporting 89 14 4 5 5 14-18 17'; panama05 ' 8.Sporting '89 18 4 5 9 13-21 17': o número no nome faz o leitor de tabelas descartar a linha. Aviso do painel = ERRO DO PACOTE. | SUGESTÃO: idem SLV1-003 (no
-- PAN1-002 (media) C jogo de outra competição — 1998/99: RSSSF panama99: 'Championship Final [Feb 7] Arabe Unido 3-0 Tauro'; 'UNCAF Cup Qualifying Match [Dec 1998] Arabe Unido 1-0 S Francisco'. | SUGESTÃO: tirar o jogo da UNCAF; final em 1999-02-07; mexer em: coleta/pan-1/edic
-- PAN1-003 (baixa) C data impossível — 2023 Apertura: RSSSF panama2023 'Round 12 [Apr 31]' (erro da página: a rodada 11 é de 24-26/03 e o jogo seguinte de 01/04). | SUGESTÃO: 2023-03-31; mexer em: coleta/pan-1/explicacoes.py CORRIGE (e fixa_data() recusar dia inexistente)
-- PAN1-004 (media) C datas do mata-mata — 45 edições: Mesma causa do HON1-001. | SUGESTÃO: idem HON1-001; mexer em: coleta/comum-concacaf/rsssf_concacaf.py ler()
-- PAN1-005 (alta) B rebaixados — 1988 a 2026 Clausura: RSSSF panama2019 'Aggregate Table ... 10.Santa Gema FC 36 ... 22 Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' pela tabela acumulada; mexer em: coleta/pan-1/importar.py situacao()
-- PAN1-006 (baixa) D nomes dos autores (aparecem na Artilharia) — 1996/97; 2006 Clausura a 2009 Apertura: gols.csv | SUGESTÃO: tirar placar parcial, minuto e notas do nome; mexer em: coleta/pan-1/autores.py
-- PAN1-007 (baixa) D artilheiro de uma final só — 1994/95 LINFUNA; 1995/96 LINFUNA: RSSSF panamachamp (LINFUNA: só a final 1-0) | SUGESTÃO: sem artilheiro nessas edições; mexer em: coleta/pan-1/importar.py (artilheiros só com a edição completa)
+- PAN1-005 (alta) B rebaixados — 1988 a 2026 Clausura: RSSSF panama2019 'Aggregate Table ... 10.Santa Gema FC 36 ... 22 Relegated' (idem nas outras páginas do ano). | SUGESTÃO: marcar 'rebaixado' pela tabela acumulada; mexer em: coleta/pan-1/importar.py situacao() | RECONF 1
 - PAN1-008 (baixa) C mando de campo — 2014 Apertura; 2017 Clausura; 2024 Apertura: transfermarkt PN1A/PN1C (gesamtspielplan) x RSSSF; só duas fontes, conferir numa terceira (ogol) antes de trocar | SUGESTÃO: conferir no ogol e, se confirmar, trocar o mando em CORRIGE; mexer em: coleta/pan-1/explicacoes
+- RC5-071 (baixa) B classificação (D-02, fase alcançada) — 1996/97: partidas do próprio pacote: semifinais Plaza Amador x Tauro e Euro Kickers x San Francisco (jan/1997) | SUGESTÃO: D-02: 3º e 4º os semifinalistas (Plaza Amador e San Francisco), Árabe Unido 5º; fonte: https://www.rsssf.o
 
 ## 10. Arquivos e comandos
 

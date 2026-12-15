@@ -254,3 +254,8 @@ _e46.trechos, _e46.incompleta, _e46.obs = [], "", "a página da RSSSF só tem o 
 # 1961: o primeiro turno só está na tabela de confrontos (em triângulo, sem o mando de campo), que fica fora da leitura
 _e61 = next(x for x in EDICOES if x.temporada == "1961")
 _e61.incompleta = "o primeiro turno só está na tabela de confrontos da página, sem o mando de campo: fica fora"
+
+# 1973/74 (RC5-066): a página abre com o triangular de acesso (Jai Hind, Amarjoti, Paramount), que não é da liga: o trecho
+# começa na lista dos 10 participantes
+_e73 = next(x for x in EDICOES if x.temporada == "1973/74")
+_e73.trechos = [(_e73.trechos[0][0], _linha(_e73.trechos[0][0], r"Participants \(10\):"), _e73.trechos[0][2])]

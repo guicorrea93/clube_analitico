@@ -26,6 +26,10 @@ PASTA = PASTA_DADOS / "rsssf"
 # fases reconhecidas pelo título (a primeira que casa vale); vale para todas as edições
 # fim de título de fase: a linha inteira (a nota que quebra a linha não vale)
 _FIM = r"\s*:?\s*(\[[^\]]*\])?$"
+# temporadas que a página dá só de maio/junho a dezembro, sem virar o ano: as datas são do ano de início (RC5-057; a regra
+# comum, sem virada, põe no ano de fim quem começa antes de julho)
+_ANOS_DAS_DATAS = {t: (int(t[:4]), int(t[:4])) for t in ("1959/60", "1962/63", "1964/65", "1965/66")}
+
 FASES = [
     (r"^(Relegation [Pp]lay-?offs?( series)?|Relegation Playoff|Playoff Descenso|Relegation (Final|Semi-?finals?|Second Legs?|Playoff))" + _FIM,
      "Desempate do rebaixamento"),   # fora da tabela: o nome começa por "Desempate" (plano 2.2; MEX1-004)
@@ -317,7 +321,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_concacaf.Jogo], list[rsssf_concacaf.Tabel
                 voltas[i] = (m.group(6), m.group(1), int(m.group(5)), int(m.group(4)))
             else:
                 trecho.append(l)
-        j, t = rsssf_concacaf.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
+        a0, a1 = _ANOS_DAS_DATAS.get(e.temporada, (e.ano_inicio, e.ano_fim))
+        j, t = rsssf_concacaf.ler(trecho, a0, a1, fases=e.fases + FASES)
         for x in [x for x in j if x.linha in voltas]:
             casa, fora, gm, gv = voltas[x.linha]
             j.append(rsssf_concacaf.Jogo(x.linha, casa, fora, gm, gv, None, None, x.secao, x.fase, x.grupo, "",

@@ -441,20 +441,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - North East Stars e AC Port of Spain separados (regra do plano: mudança de cidade); a RSSSF os soma.
 - A ESPN não cobre a liga.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tri-1.md`):
-
-- TRI1-001 (alta) A/B vice e classificação (clube perdido) — 1999; 2004; 2006; 2007; 2008; 2009; 2010/11: RSSSF trin04 linha 219 " 2.Vibe CT 105 W Connection (Couva) 26 15 6 5 67-26 51"; trin06 linha 17 " 2.Vibe CT 105 W Connection 27 16 6 5 51-20 54"; trin08 linha 19 " 1.Vibe CT 105 W Connection 27 19 4 4 53-18 61"; Wikipéd
-- TRI1-002 (alta) B classificação (tabela agregada) — 2004; 2006; 2007; 2008; 2009: RSSSF trin07, linhas 354-363, "Big Six / Final Table": San Juan Jabloteh 62 (campeão), Joe Public 57, W Connection 55, Caledonia AIA 55...; trin06 linha 303 e trin09 linha 277 "Aggregate Final Table"; trin04 linha 217; W
-- TRI1-003 (alta) A/B vice e classificação (tabela parcial) — 1999: RSSSF trin99, linhas 10-22 e 112-116, "Final Table": Defence Force 28 j 64, Joe Public 55, Williams Connection 55, San Juan Jabloteh 53, Doc's Khelwalaas 41, Police 23, Futgof 18, Point Fortin CC 13 (excluído); a "Table:
-- TRI1-004 (alta) A/B vice e punição inventada — 1908: RSSSF trin1908: " 1.Clydesdale 11 9 1 1 23- 4 19 / 2.Casuals 11 8 1 2 39- 8 17 / 3.Local Forces 10 4 1 5 19- ? 9" (gols contra desconhecidos; o leitor tomou 19 por pontos) e "[*] includes championship play-off between Cl
-- TRI1-005 (alta) B classificação (clube perdido) — 2023/24; 2024/25; 2025/26: RSSSF trin2024 linha 23: " 6.1976 FC Phoenix 20 8 3 9 33-37 27 [P]"; rsssf_concacaf.linha_tabela devolve None para nome que começa por número | SUGESTÃO: o clube nas três edições; fonte: https://www.rsssf.org/tablest/tri
-- TRI1-006 (media) C jogo da 2ª divisão na 1ª — 2023: RSSSF trin2023, linhas 266-272: seção "Tier 2": "Final / 1976 FC Phoenix 2-1 Petit Valley/Diego Martin United / NB: 1976 FC Phoenix promoted" | SUGESTÃO: tirar o jogo (fim do trecho no título "Tier 2"); fonte: https://ww
-- TRI1-007 (media) A/B classificação e vice (a fonte tem a tabela) — 1998: RSSSF trin98, linhas 11-24, "Final Table": 1.Joe Public 51, 2.Caledonia AIA 45, 3.Queen's Park 44, 4.San Juan Jabloteh 36, depois a ordem do 5º ao 12º (Defence Force, Uprising Youths, United Petrotrin, Point Fortin, Supe
-- TRI1-008 (alta) A campeão (liga rival x liga da federação) — decisão — 1982; 1983: RSSSF trin82: "TTFA National League 1982" (participantes, entre eles Defence Force) e, à parte, "Trinidad and Tobago Premier Soccer League (TTPSL) 1982 / NB: rival league / ASL Sports [champions]"; trinchamp nota [*3] "c
-- TRI1-009 (media) C datas (ano errado) — 2003 (24 jogos); 2010/11 (100); 2012/13 (61); 2015/16 (110); 2025/26 (96, com datas em 2027): Wikipédia en "2010–11 TT Pro League": "season began on 23 April 2010 and ended on 1 February 2011"; RSSSF trin03: "Round 26 [Oct 29] [Dec 3] [Jan 25] / Round 27 [Nov 2]" | SUGESTÃO: lista revisao/CCC/datas_ano_errado.csv
-- TRI1-010 (baixa) A vices antigos (fonte nova) — 1908 a 1998 (81 edições sem vice): Wikipédia en "List of Trinidad and Tobago football champions" traz vice e 3º de quase todos os anos (ex.: 1913 Clydesdale, 1946 Sporting Club, 1965 Shamrock, 1997 Joe Public; "Unknown" em 1912 e 1919-1930) | SUGESTÃO: pr
-- TRI1-011 (baixa) A nome da época — 2023 a 2025/26: Wikipédia en "TT Premier Football League": a liga é a TT Premier Football League (TTPFL) desde 2023 | SUGESTÃO: nome_oficial "TT Premier Football League 2023" etc.; mexer em: coleta/tri-1/edicoes.py (nome por época)
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/tri-1/`:

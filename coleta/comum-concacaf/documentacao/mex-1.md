@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 26598 (26535 com placar); **gols:** 76525; **gols com autor:** 72142 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 152 edições com artilheiro (185 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
+- **No banco:** ainda não; **último commit do pacote:** de1f098e.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras
@@ -593,7 +593,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Apertura | Toluca | Tigres |
 | 2026 Clausura | Cruz Azul | Pumas |
 
-**Rebaixados marcados na classificação:** 34 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Veracruz (4), Zacatepec (3), Atlas (2), Zamora (2), Tampico (2).
+**Rebaixados marcados na classificação:** 55 em 53 edições (só onde a tabela publicada marca a queda); quem mais caiu: Zacatepec (5), Veracruz (4), Atlas (3), Tampico (3), Pachuca (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -677,16 +677,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mex-1.md`):
 
-- MEX1-001 (alta) A vice inexistente (edições sem campeão) — 1930/31; 2020 Clausura: Wikipédia es (Primera División de México, 'Historial de temporadas'): 1930-31 'Suspendido', Clausura 2020 'Torneo finalizado debido a la pandemia', sem campeão nem subcampeão; RSSSF mexhist 'No championship awarded'. Cau
-- MEX1-002 (media) B pontos (leitura da tabela) — 1910/11; 1912/13; 1924/25; 1937/38; 1961/62; 2020 Clausura: RSSSF: mex62 'Guadalajara 26 20 1 5 58 17 41 3.41'; mex25 'América 12 10 2 0 21 4 5.25 22' (média antes dos pontos); mex38 'Marte 10 5 0 5 26 33 -7 10' (saldo antes dos pontos); mexhist Clausura 2020 'Pachuca 10 4 2 4 11
-- MEX1-003 (media) C jogos de outra competição (Copa Tower) — 1920/21 Liga Mexicana; 1921/22 Liga Mexicana: RSSSF mex21 e mex22: esses jogos estão sob 'Copa Tower 1921 (official cup)' e 'Copa Tower 1921-22 (Cup Tournament)', depois da tabela final da liga. | SUGESTÃO: cortar o trecho da Liga Mexicana no título 'Copa Tower' (sa
 - MEX1-004 (media) B/C playoff do rebaixamento dentro da tabela — 1932/33; 1968/69; 1970/71-1984/85 (14 edições): Plano de coleta 2.2 (jogos extras de rebaixamento ficam numa fase que começa por 'Desempate'); RSSSF mex72/mex73 ('Relegation playoffs'). | SUGESTÃO: renomear para 'Desempate do rebaixamento' e corrigir a fase dos 3 jogo
-- MEX1-005 (media) C datas das fases finais (liguilla) — 2002 Apertura a 2026 Clausura (96 jogos; lista em revisao/CCA/mex-1_fases_finais_datas.txt); provável também antes de 2002: A RSSSF põe a data no título ('First Leg [Dec 14]', 'Second Leg [Dec 17]'); ESPN: 96 de 465 jogos de fase final de 2002 em diante com data diferente (52 de finais): 2024 Clausura final em 23/05 e 26/05; 2003 Apertura em 
-- MEX1-006 (baixa) B critério da classificação — 2002 Apertura-2011 Clausura x 2011 Apertura-2026: docs/coleta/mex-1.md (coluna Classificação). | SUGESTÃO: um critério só para todos os torneios curtos (como na usa-1: tabela da fase regular com campeão e vice em cima), dito na observação; mexer em: coleta/mex-1/importa
-- MEX1-007 (baixa) D nomes de artilheiros — 2024 Apertura; 2025 Clausura; 2025 Apertura: Wikipédia en '2024–25 Liga MX season' (Top goalscorers: Paulinho, Toluca; Uroš Đurđević). | SUGESTÃO: 'Paulinho' nas três edições; fonte: https://en.wikipedia.org/wiki/2024%E2%80%9325_Liga_MX_season ; mexer em: coleta/me
-- MEX1-008 (baixa) D autores dos gols (texto da fonte no nome) — 1909/10; 1913/14; 1914/15; 1922/23; 1928/29; 1976/77: RSSSF (anotações entre parênteses depois do nome). | SUGESTÃO: limpar o parêntese ('(1p' = 1º tempo) do nome; mexer em: coleta/mex-1/autores.py
-- MEX1-010 (baixa) C mando e data (era amadora) — 1902/03: Wikipédia es 'Liga Mexicana de Football Amateur Association 1902-03' (com The Mexican Herald, Hemeroteca da UNAM): Reforma 5-0 México CC; Pachuca 0-1 Orizaba; British x Pachuca em 08/12/1902. | SUGESTÃO: conferir as 3 li
-- MEX1-011 (baixa) E cidade/região de clube que mudou de cidade — 2007 Apertura; 2003-2026: Wikipédia es 'Atlante Fútbol Club' (Cancún 2007-2020) e 'Club Necaxa' (Aguascalientes desde 2003). A identidade (mesmo clube) é a de todas as fontes; o plano diz 'mudança de cidade gera outro clube' (D-CCA-2). | SUGESTÃO
+- RC5-056 (media) C rebaixados (perdedor do desempate) — 1968/69; 1970/71; 1982/83: RSSSF mex69 'Jabatos Nuevo León relegated'; mex71 'Atlas relegated' e 'Relegated from first level: Atlas'; mex83 'Zacatepec relegated' | SUGESTÃO: 'rebaixado' para os três; ler a linha 'X relegated' depois da repescagem;
+- RC5-057 (media) C datas (ano da temporada) — 1959/60; 1962/63; 1964/65; 1965/66: RSSSF mex60 ('On June 24, 1959 the owner of Toluca...'; 'On July 2, 1959, the three teams of Mexico City agreed...'); mex63, mex65 e mex66 com datas sem ano a partir de [Jun 28], [Jun 4], [May 27]: a temporada começa no 
 
 ## 10. Arquivos e comandos
 

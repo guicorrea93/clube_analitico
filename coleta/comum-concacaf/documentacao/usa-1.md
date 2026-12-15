@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 8710 (8690 com placar); **gols:** 24865; **gols com autor:** 22417 (90%); **cartões:** 30214.
 - **Clubes:** 135; **artilheiros:** 22 edições com artilheiro (27 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 981 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
+- **No banco:** ainda não; **último commit do pacote:** de1f098e.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
 
 ## 2. Edições, fontes e regras
@@ -425,21 +425,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/usa-1.md`):
 
-- USA1-001 (alta) A vice / B classificação — 1926/27: RSSSF asli 1926/27 ordena por aproveitamento: Boston 25-7-12 .648 em 2º, Fall River .636 em 3º (os '55' da página são erro de digitação: 25V 7E = 57, como o .648). Wikipédia en '1926–27 American Soccer League': 2º Boston
-- USA1-002 (alta) B classificação (clubes faltando, ASL) — 1921/22; 1922/23; 1925/26; 1926/27; 1928/29; 1929/30; 1930; 1932/33: As linhas existem na RSSSF asli e na Wikipédia en de cada temporada (ex.: 1921/22 Harrison 24 8 7 8 45-44 23; 1928/29 Providence 24 13 5 11 53-44 31; 1932/33 NY Americans 11 6 3 3 14). Causa: ler_rsssf.tabelas_texto desc
-- USA1-003 (media) B pontos (punições inventadas) — 1921/22; 1923/24; 1924/25; 1925/26; 1928/29; 1930; 1932; 1932/33; 2001: RSSSF asli 1923/24 traz '14' por erro (19V 6E = 44); Wikipédia en '1923–24 American Soccer League': Fall River 44 pts. A Wikipédia de 1921/22 tira o Celtic FC da tabela oficial ('removed from the official league standing
-- USA1-004 (media) C mando de campo — 1996: A página usa96 da RSSSF escreve o VISITANTE primeiro (a estreia, San Jose Clash 1-0 DC United, foi no Spartan Stadium, público 31.683, que a página põe ao lado). Transfermarkt: 160 de 160 jogos com o mando ao contrário d
-- USA1-005 (media) C datas das fases finais (playoffs) — 1996-2025 (115 jogos com par na ESPN de 2002 a 2025; lista em revisao/CCA/usa-1_fases_finais_datas.txt): A RSSSF põe a data no título da fase ('Western Conference [Oct 29]', 'MLS Cup [Nov 10, CenturyLink Field, Seattle]'); o leitor só lê data em linha que é só data. ESPN: 115 de 369 jogos de fase final (2002-2025) com data 
-- USA1-006 (media) C datas (jogos remarcados) — 1999; 2000; 2001; 2002: As páginas da RSSSF trazem 'Moved Match [Apr 18]' / 'Moved Matches [Jun 16]'; esse título não é lido como data. O transfermarkt confirma as datas dos títulos. | SUGESTÃO: tratar 'Moved Match(es) [data]' como linha de dat
-- USA1-007 (media) C fase da final (MLS Cup) — 2001; 2002; 2010: RSSSF: 'MLS Cup Final [Oct 21, Columbus, Ohio]' (2001), 'Final [Oct 20, Foxboro, Mass]' (2002), 'Final [Nov 21, BMO Field, Toronto]' (2010). Em ler_rsssf.FASES o padrão da final de conferência aceita 'Final' sozinho e o 
 - USA1-008 (media) B classificação (1999 e 2002) — 1999; 2002: RSSSF usa99: DC United 32 17 6/3 6 65-43 57 (V, vitórias/derrotas no shootout, D), LA Galaxy 54; usa02 'Overall Table': LA Galaxy 28 13/3 3 6/3 44-33 51. O leitor de tabelas não lê os formatos 'W SOW/SOL L' e 'W/ETW D L/
-- USA1-009 (media) C jogos faltando — 2004: Transfermarkt (MetroStars 0:1 D.C. United, 01/10/2004 no fuso do site) e Wikipédia en '2004 Major League Soccer season' (Conference finals: 6/11/2004, RFK Stadium, New England 3–3 D.C. United, pênaltis 3–4). | SUGESTÃO: 
 - USA1-010 (media) D artilheiros — 1996; 2003; 2004; 2010; 2011; 2014-2023; 2025 (e faltam 1997-2002, 2006, 2007): Chuteira de Ouro (artilharia da fase regular), Wikipédia en 'MLS Golden Boot': 1996 Roy Lassiter 27; 2010 Wondolowski 18; 2011 De Rosario 16 (por três clubes); 2014 BWP 27; 2015 Giovinco 22; 2018 Martínez 31; 2019 Vela 3
-- USA1-011 (media) D autores dos gols — 1996: RSSSF usa96 escreve 'Lassiter (Pittman) 25' (autor, assistentes entre parênteses, minuto). | SUGESTÃO: tirar o parêntese de assistência do nome (o primeiro nome é o autor); fonte: https://www.rsssf.org/tablesu/usa96.html
-- USA1-012 (media) E mesmo clube com dois cadastros (NASL) — 1971-1984: Wikipédia en 'Toronto Blizzard (1971–1984)': uma franquia só, fundada em 1971, apelidos Metros, Metros-Croatia e Blizzard, sempre em Toronto (vendida e renomeada em 1979). Pela regra da própria coleta (renomeação na mesm
-- USA1-013 (baixa) E nomes de época e identidades da ASL — 1923/24-1932/33: RSSSF asli (1930: 'the New York Giants became the New York Soccer Club. The New York Nationals were renamed the New York Giants') e Wikipédia en (lista de clubes da ASL: 'Fall River F.C. (1922–1931)' e 'Fall River F.C. (
-- USA1-014 (baixa) B números (NASL) — 1968: Wikipédia en '1968 North American Soccer League season': 48-65; a soma de gols pró e contra da liga no pacote não fecha (941 x 891). | SUGESTÃO: 48-65; fonte: https://en.wikipedia.org/wiki/1968_North_American_Soccer_Leag
-- USA1-016 (baixa) C nomes de fase — 1996; 2020: RSSSF usa96 (Quarterfinals, Semifinals, MLS CUP '96) e usa2020 (Play-In Round). | SUGESTÃO: 'Quartas de final', 'Semifinal de conferência' e 'Final' em 1996; 'Repescagem' no play-in de 2020; fonte: https://www.rsssf.org/
+- RC5-058 (media) B pontos (bônus inventado) — 1930: RSSSF asli 1930 e Wikipédia en '1930 American Soccer League' trazem '31 0 8 14 54 26 26 .419' (a Wikipédia repete a RSSSF); 26 pts = 2x9 + 8, 9+8+14 = 31 e .419 = 26/62: o '0' é erro de digitação de 9 | SUGESTÃO: 9 V, aj
 
 ## 10. Arquivos e comandos
 

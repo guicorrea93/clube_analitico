@@ -53,7 +53,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"centro hubenil mahuma|ch mahuma", "Centro Hubenil Mahuma", 2005, 2100),
     (r"(centro dep )?mahuma", "Centro Deportivo Mahuma", 1955, 1975), (r"veendam", "Veendam de Willemstad", 1940, 1990),
     (r"wacker", "Wacker", 1955, 1980), (r"(country club )?wacao", "Country Club Wacao", 1960, 1980),
-    (r"deportivo portugues", "Deportivo Portugués de Willemstad", 1965, 1990), (r"de koning", "De Koning", 1965, 2000),
+    (r"(deportivo|dep) portugues", "Deportivo Portugués de Willemstad", 1965, 1990), (r"de koning", "De Koning", 1965, 2000),
     (r"hubentut korsou", "Hubentut Korsou", 1975, 1995),
     (r"sparta", "Sparta", 1920, 1945), (r"juliana", "Juliana de Willemstad", 1920, 1940), (r"volharding", "Volharding de Willemstad", 1920, 1945),
     (r"leonidas", "Leonidas", 1920, 1930), (r"progreso", "Progreso de Willemstad", 1920, 1930), (r"asiento", "Asiento", 1920, 1950),

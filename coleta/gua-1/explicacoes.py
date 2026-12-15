@@ -28,6 +28,9 @@ EXPLICACOES: dict[str, list[str]] = {}
 # Vice por outra fonte, onde a lista de campeões da RSSSF não tem ou erra (revisão de 03/12/2026): temporada -> (vice, fonte).
 # GUA1-002: o vice saía como o 2º da fase regular; o certo é o da fase final (RSSSF onde a página a tem; Wikipédia es nos outros)
 VICES_OUTRAS_FONTES: dict[str, tuple[str, str]] = {
+    # GUA1-001 (reconferência de 10/12): edições só com a tabela, mas a guat2012 traz as finais
+    "2011 Apertura": ("Comunicaciones", "RSSSF guat2012 (final: Municipal 2-0 e 2-0 Comunicaciones)"),
+    "2012 Clausura": ("Municipal", "RSSSF guat2012 (final: Xelajú 2-1 Municipal, prorrogação, 3-1 nos pênaltis)"),
     "1957/58": ("Municipal", "RSSSF guat58 (Second Place Playoff: Municipal 2-1 Aurora) e Wikipédia es"),
     "1969/70": ("Aurora", "RSSSF guat70 (Hexagonal Final: 2.Aurora) e Wikipédia es"),
     "1975": ("Comunicaciones", "RSSSF guat75 (Triangular Final: 2.Comunicaciones) e Wikipédia es"),

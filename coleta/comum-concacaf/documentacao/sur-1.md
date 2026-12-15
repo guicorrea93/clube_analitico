@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 ## 1. O que temos
 
 - **Edições:** 89, de 1923/24 a 2025/26; 8 sem jogos.
-- **Jogos:** 4873 (4758 com placar); **gols:** 16554; **gols com autor:** 1477 (9%); **cartões:** 0.
-- **Clubes:** 103; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 597 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 95bc8581.
+- **Jogos:** 4870 (4755 com placar); **gols:** 16538; **gols com autor:** 1477 (9%); **cartões:** 0.
+- **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
+- **No banco:** ainda não; **último commit do pacote:** de1f098e.
 - **Observação da competição:** A liga da federação oficial (S.V.B., filiada à FIFA), de 1923/24 a 2025/26, como a lista de campeões da RSSSF (83 títulos). Ficam fora as tentativas anteriores (1914/15 a 1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33).
 
 ## 2. Edições, fontes e regras
@@ -42,8 +42,8 @@ são o índice), até a 2ª divisão, as copas ou a repescagem.
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 27.
-- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1926, 1932, 2006/07, 2025/26.
+- **Edições em que todas as tabelas fecham com os jogos:** 28.
+- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 1926, 1932, 2006/07.
 - **Edições sem tabela para conferir** (58): 1928, 1929, 1936/37, 1937, 1939/40, 1940/41, 1941/42, 1946, 1947-50, 1952, 1953, 1954/55, 1955, 1955/56, 1956, 1957/58, 1959, 1960, 1961, 1962, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1973/74, 1974, 1975/76, 1976/77, 1977/78, 1978, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984, 1985/86, 1986, 1987/88, 1988, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1998/99, 1999/00, 2001/02, 2002/03, 2005/06, 2010/11, 2011/12, 2019/20.
 - **Edições com menos jogos que o esperado:** 1925 (21 de 20), 1930/31 (15 de 12), 1934 (46 de 45), 1935 (37 de 36), 2008/09 (111 de 110), 2009/10 (91 de 81), 2012/13 (91 de 90), 2013/14 (92 de 91), 2014/15 (91 de 90), 2015/16 (90 de 89), 2017/18 (160 de 157), 2018/19 (242 de 239), 2025 (101 de 100).
 
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 4 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1950s | 10 | 227 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 336 | 100% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 9 | 330 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 9 | 327 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 196 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 523 | 2% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 9 | 1382 | 73% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
@@ -92,8 +92,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961: 9 clubes
 - 1962: 8 clubes
 - 1963/64 a 1971: 9 clubes
-- 1973/74: 12 clubes
-- 1974 a 1986: 10 clubes
+- 1973/74 a 1986: 10 clubes
 - 1987/88: 11 clubes
 - 1988 a 1989/90: 10 clubes
 - 1990/91: 6 clubes
@@ -183,7 +182,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1963/64: Primeira fase (liga); Fase final (liga)
 - 1967: Primeira fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
 - 1968: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga)
-- 1969: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga)
+- 1969: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Disputa do 3º lugar (liga)
 - 1970: Primeira fase (liga); Fase final (liga)
 - 1974: Primeira fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico); Disputa do 3º lugar (liga)
 - 1977/78: Primeira fase (grupos, 2 grupos); Fase final (liga); Final (mata_mata, ida_volta)
@@ -210,8 +209,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 69 edições
-- lista de campeões da RSSSF: 8 edições
+- RSSSF: 71 edições
+- lista de campeões da RSSSF: 6 edições
 - lista de campeões: 5 edições
 - calculada: 4 edições
 
@@ -323,7 +322,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1954/55 | Robinhood | Voorwaarts |
 | 1955 | — | — |
 | 1955/56 | Robinhood | Voorwaarts |
-| 1956 | Robinhood | — |
+| 1956 | Robinhood | Voorwaarts |
 | 1957/58 | Voorwaarts | Robinhood |
 | 1958 | — | — |
 | 1959 | Robinhood | Sonny Boys |
@@ -390,11 +389,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Inter Moengotapoe | P.V.V. |
 | 2025/26 | Broki | Robinhood |
 
-**Rebaixados marcados na classificação:** 40 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Kamal Dewaker (3), Takdier Boys (3), P.V.V. (2), De Rest (2), Young Rhythm (2).
+**Rebaixados marcados na classificação:** 71 em 39 edições (só onde a tabela publicada marca a queda); quem mais caiu: P.V.V. (5), Kamal Dewaker (4), Coronie Boys (3), Randjiet Boys (3), Takdier Boys (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
 - 1952: Mariniers -2
+- 1961: De Ster -2
 - 1975/76: Leo Victor -2
 - 2001/02: Inter Moengotapoe -3
 - 2001/02: DEGO +1
@@ -409,14 +409,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018/19: ACoconut -3
 - 2018/19: Botopasi -3
 - 2025: Inter Wanica -3
-- 2025/26: Transvaal de Paramaribo +1
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/sur-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 19)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 21)
 
+- **suri2026 · 33:** «24   8  5 10  31-32» → «24   8  6 10  31-32»: Transvaal 2025/26: 8 V, 6 E, 10 D (a página dá 8-5-10, que soma 23 jogos; os 24 jogos do pacote e os 30 pontos dão 8-6-10; SUR1-002)
+- **suri2026 · 354:** «24   8  5 10  31-32» → «24   8  6 10  31-32»: Transvaal 2025/26: 8 V, 6 E, 10 D (a página dá 8-5-10, que soma 23 jogos; os 24 jogos do pacote e os 30 pontos dão 8-6-10; SUR1-002)
 - **suri61 · 39:** «Cross-Table First Half Season:» → «»: tabela de confrontos do primeiro turno de 1961, em triângulo e sem o mando de campo (não dá para dizer quem jogou em casa): fica fora da leitura; a edição fica incompleta
 - **suri61 · 41:** «Cor DeS Leo MVV NAK Rob Son Tra Voo» → «»: tabela de confrontos do primeiro turno de 1961, em triângulo e sem o mando de campo (não dá para dizer quem jogou em casa): fica fora da leitura; a edição fica incompleta
 - **suri61 · 42:** «Coronie Boys xxx 4-2 2-2 6-1 1-1 3-2 0-0 0-0 3-2» → «»: tabela de confrontos do primeiro turno de 1961, em triângulo e sem o mando de campo (não dá para dizer quem jogou em casa): fica fora da leitura; a edição fica incompleta
@@ -501,12 +502,13 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sur-1.md`):
 
-- CL4-006 (baixa) E homônimo latente — —: baixar_escudos.arquivo('Nautico') == arquivo('Náutico') | SUGESTÃO: renomear 'Nautico de Paramaribo' (cidade Paramaribo, como 'Ajax de Paramaribo'); mexer em: dicionário de clubes do sur-1 (coleta/comum-concacaf) e data/
-- SUR1-001 (alta) A vice — 1966: RSSSF suri66, linhas 61-65: "Top Final Table: 1.Transvaal Champions / . / 6.Robinhood 16 6 4 6 36-28 16" (o Robinhood foi 6º; o pacote renumerou a linha como 2º); Wikipédia en "SVB Eerste Divisie": 1966 Transvaal, runner
 - SUR1-002 (alta) B classificação (clube perdido) — 1999/00; 2025/26: RSSSF suri00, linhas 18-25: " 8. SV Moengotapoe 26 9 7 9 34-37 34", "14. De Rest 26 1 3 21 35-97 6 Relegated" (espaço depois do ponto); suri2026: " 5.Transvaal 24 8 5 10 31-32 30" (V+E+D = 23: erro da página; 30 pts = 8-
 - SUR1-003 (media) B classificação menor que a tabela da página — 1963/64; 1973/74; 1975/76 (talvez 1956, 1957/58, 1961, 1969, 1976/77): RSSSF suri63, linhas 156-209 ("Reported Table (Dec 16)" com os 9, "Top Final Table" com os 3 de cima, "Relegated: Coronie Boys, N.A.K.S."); suri75, linhas 136-147 (tabela de 10 da 1ª fase; os 4 de baixo foram à promoção/
-- SUR1-004 (media) C datas (ano errado) — 2006/07 (92 jogos); 2007/08 (114); 2018/19 (238); 2019/20 (60): RSSSF suri2019, linhas 42-60: "Round 1 [Nov 1] ... [Mar 16] / Round 2 [Nov 10] ..." (o adiado de março faz a virada cedo); Wikipédia en "SVB Eerste Divisie": 2019–20 "not finished due to COVID-19" | SUGESTÃO: lista revis
-- SUR1-006 (media) C jogo-exibição dentro da edição — 1976/77; 1977/78: RSSSF suri77, linhas 140-147: "Wedstrijd van het Jaar 1978 / NB: as curtain raiser for the new season, a match from the 1977 season was selected as \"match of the year\" and replayed ... may be compared to later \"Super 
+- RC5-065 (media) B classificação (linha errada) — 1961: RSSSF suri61 linha 30: ' 9.De Ster 16 0 1 15 16-72 -1 [-2] Relegated' (o leitor comum não lê ponto negativo; a coleta deixou como pendência) | SUGESTÃO: De Ster 16j 0-1-15 16-72, -1 pt com ajuste -2, rebaixado; fonte: ht
+- RC5-066 (alta) C/A jogos de outra competição e pódio — 1973/74: RSSSF suri73: o triangular decide a vaga (Jai Hind 'Promoted'); 'Final Table: 1.Transvaal 31 Champions, 2.Robinhood 23, 3.M.V.V. 21, 4.Tuna 20, 5.Leo Victor 19, 6.Voorwaarts 18, 7.P.V.V. 14, 8.Jai Hind 12 Relegation Play
+- RC5-067 (alta) A pódio (3º lugar) — 1969: RSSSF suri69 linhas 158-167: 'Final Table (Nov 27): 3.Leo Victor 17 9 4 4 35-18 22 / Robinhood 17 10 2 5 38-20 22' e 'Third Place Playoff [Nov 30] Leo Victor 4-2 Robinhood' | SUGESTÃO: 3º Leo Victor, 4º Robinhood (bronze
+- RC5-068 (media) C jogos de outra competição — 1953; 1960: RSSSF suri53 linhas 75-80: 'N.G.V.B. 1953/54 / Final Match [Feb 7, 1954] N.A.K.S. 4-1 Sonny Boys / Champions: N.A.K.S.' (outra federação); suri60 linhas 73-74: 'Friendly Match [Jan 14, 1961] Leo Victor 7-2 Robinhood' | S
+- RC5-069 (media) C jogos anulados e de outra competição — 1955/56: RSSSF suri55: Eerste Klasse 1955 'NB: competition abandoned ... all results annulled'; 'Knock-out competitie 1955' é torneio à parte (NB da página: a final não é 'championship playoff'); 'Stadskampioenschap 1955/56' com 
 
 ## 10. Arquivos e comandos
 

@@ -49,12 +49,12 @@ Gerado por `python coleta/jam-1/importar.py`. Pacote em `data/coleta/jam-1/pacot
 | 2004/05 | 12 | 206 (404) | 554 | 502 | 0 / 1 | Portmore United | RSSSF (jam05 + jogos da fase final) |
 | 2005/06 | 12 | 200 (200) | 530 | 211 | 1 / 0 | Waterhouse | RSSSF (jam06) |
 | 2006/07 | 12 | 200 (200) | 501 | 476 | 1 / 0 | Harbour View | RSSSF (jam07) |
-| 2007/08 | 12 | 230 (230) | 514 | 502 | 3 / 0 | Portmore United | RSSSF (jam08 + jogos da fase final) |
-| 2008/09 | 12 | 233 (230) | 515 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam09 + jogos da fase final) |
+| 2007/08 | 12 | 230 (230) | 514 | 502 | 3 / 0 | Portmore United | RSSSF (jam08) |
+| 2008/09 | 12 | 233 (230) | 515 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam09) |
 | 2009/10 | 12 | 231 (231) | 446 | 368 | 2 / 1 | Harbour View | RSSSF (jam2010 + jogos da fase final) |
-| 2010/11 | 12 | 230 (230) | 467 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam2011 + jogos da fase final) |
+| 2010/11 | 12 | 230 (230) | 467 | 0 | 3 / 0 | Tivoli Gardens | RSSSF (jam2011) |
 | 2011/12 | 12 | 228 (228) | 460 | 0 | 3 / 0 | Portmore United | RSSSF (jam2012) |
-| 2012/13 | 12 | 230 (230) | 505 | 0 | 3 / 0 | Harbour View | RSSSF (jam2013 + jogos da fase final) |
+| 2012/13 | 12 | 230 (230) | 505 | 0 | 3 / 0 | Harbour View | RSSSF (jam2013) |
 | 2013/14 | 12 | 203 (203) | 428 | 7 | 1 / 0 | Montego Bay United | RSSSF (jam2014 + jogos da fase final) |
 | 2014/15 | 12 | 205 (203) | 511 | 2 | 1 / 0 | Arnett Gardens | RSSSF (jam2015 + jogos da fase final) |
 | 2015/16 | 12 | 204 (203) | 472 | 0 | 1 / 0 | Montego Bay United | RSSSF (jam2016 + jogos da fase final) |
