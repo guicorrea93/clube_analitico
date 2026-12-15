@@ -4024,7 +4024,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0004,2004/05,Fase única,,1,2004-08-27,,ES Béni Khalled,Club Africain,0,1,,,,,,,RSSSF,rsssf:tun05:38,,
 2004-05-0005,2004/05,Fase única,,1,2004-08-27,,AS Marsa,US Monastir,1,1,,,,,,,RSSSF,rsssf:tun05:40,,
 2004-05-0006,2004/05,Fase única,,1,2004-08-27,,Étoile du Sahel,ES Zarzis,1,0,,,,,,,RSSSF,rsssf:tun05:42,,
-2004-05-0007,2004/05,Fase única,,1,2004-08-27,,Olympique Béja,EOG Kram,0,2,,,awd,,,,RSSSF,rsssf:tun05:44,,decidido fora de campo; awarded 0-2; originally 2-1;
+2004-05-0007,2004/05,Fase única,,1,2004-08-27,,Olympique Béja,EOG Kram,0,2,,,awd,,,,RSSSF,rsssf:tun05:44,,decidido fora de campo; awarded 0-2; originally 2-1; Béjà fielded inelegible player
 2004-05-0008,2004/05,Fase única,,2,2004-09-11,,CS Sfaxien,CS Hammam-Lif,0,0,,,,,,,RSSSF,rsssf:tun05:48,,
 2004-05-0009,2004/05,Fase única,,2,2004-09-11,,EGS Gafsa,AS Marsa,0,1,,,,,,,RSSSF,rsssf:tun05:49,,
 2004-05-0010,2004/05,Fase única,,2,2004-09-11,,Club Africain,CA Bizertin,3,2,,,,,,,RSSSF,rsssf:tun05:51,,
@@ -4146,7 +4146,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0126,2004/05,Fase única,,18,2005-02-20,,AS Marsa,CS Hammam-Lif,0,1,,,,,,,RSSSF,rsssf:tun05:330,,
 2004-05-0127,2004/05,Fase única,,19,2005-03-06,,Stade Tunisien,CA Bizertin,1,1,,,,,,,RSSSF,rsssf:tun05:335,,
 2004-05-0128,2004/05,Fase única,,19,2005-03-06,,ES Zarzis,US Monastir,0,0,,,,,,,RSSSF,rsssf:tun05:337,,
-2004-05-0129,2004/05,Fase única,,19,2005-03-06,,EOG Kram,EGS Gafsa,0,2,,,awd,,,,RSSSF,rsssf:tun05:338,Lassina Traoré 60,decidido fora de campo; awarded 0-2; originally 1-0;
+2004-05-0129,2004/05,Fase única,,19,2005-03-06,,EOG Kram,EGS Gafsa,0,2,,,awd,,,,RSSSF,rsssf:tun05:338,Lassina Traoré 60,decidido fora de campo; awarded 0-2; originally 1-0; Kram fielded inelegible player
 2004-05-0130,2004/05,Fase única,,19,2005-03-06,,CS Sfaxien,Club Africain,0,0,,,,,,,RSSSF,rsssf:tun05:340,,
 2004-05-0131,2004/05,Fase única,,19,2005-03-10,,ES Béni Khalled,AS Marsa,0,0,,,,,,,RSSSF,rsssf:tun05:342,,
 2004-05-0132,2004/05,Fase única,,19,2005-03-10,,CS Hammam-Lif,Étoile du Sahel,1,2,,,,,,,RSSSF,rsssf:tun05:343,,
@@ -4174,7 +4174,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0154,2004/05,Fase única,,22,2005-04-14,,Étoile du Sahel,AS Marsa,1,0,,,,,,,RSSSF,rsssf:tun05:401,,
 2004-05-0155,2004/05,Fase única,,23,2005-04-17,,EGS Gafsa,CS Hammam-Lif,2,1,,,,,,,RSSSF,rsssf:tun05:405,,
 2004-05-0156,2004/05,Fase única,,23,2005-04-17,,ES Béni Khalled,US Monastir,2,1,,,,,,,RSSSF,rsssf:tun05:407,,
-2004-05-0157,2004/05,Fase única,,23,2005-04-17,,CA Bizertin,ES Zarzis,0,2,,,awd,,,,RSSSF,rsssf:tun05:409,"Hassen Béjaoui 65, Zied Laâroussi 76;         fielded ineligible player","decidido fora de campo; awarded 0-2; originally 2-1, Bizerte"
+2004-05-0157,2004/05,Fase única,,23,2005-04-17,,CA Bizertin,ES Zarzis,0,2,,,awd,,,,RSSSF,rsssf:tun05:409,"Hassen Béjaoui 65, Zied Laâroussi 76;","decidido fora de campo; awarded 0-2; originally 2-1, Bizerte fielded ineligible player"
 2004-05-0158,2004/05,Fase única,,23,2005-04-17,,AS Marsa,EOG Kram,0,1,,,,,,,RSSSF,rsssf:tun05:412,,
 2004-05-0159,2004/05,Fase única,,23,2005-04-17,,CS Sfaxien,Étoile du Sahel,2,0,,,,,,,RSSSF,rsssf:tun05:414,,
 2004-05-0160,2004/05,Fase única,,23,2005-04-17,,Stade Tunisien,Olympique Béja,0,0,,,,,,,RSSSF,rsssf:tun05:416,,
@@ -4182,7 +4182,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0162,2004/05,Fase única,,24,2005-04-24,,CS Hammam-Lif,US Monastir,2,0,,,,,,,RSSSF,rsssf:tun05:422,,
 2004-05-0163,2004/05,Fase única,,24,2005-04-24,,ES Béni Khalled,ES Zarzis,0,0,,,,,,,RSSSF,rsssf:tun05:424,,
 2004-05-0164,2004/05,Fase única,,24,2005-04-24,,CA Bizertin,EOG Kram,3,3,,,,,,,RSSSF,rsssf:tun05:425,,
-2004-05-0165,2004/05,Fase única,,24,2005-04-24,,Olympique Béja,Club Africain,0,2,,,awd,,,,RSSSF,rsssf:tun05:428,Hadj Ali 69,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85' own players
+2004-05-0165,2004/05,Fase única,,24,2005-04-24,,Olympique Béja,Club Africain,0,2,,,awd,,,,RSSSF,rsssf:tun05:428,Hadj Ali 69,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85' due to Béja fan violence against their own players
 2004-05-0166,2004/05,Fase única,,24,2005-04-27,,AS Marsa,CS Sfaxien,0,2,,,,,,,RSSSF,rsssf:tun05:431,,
 2004-05-0167,2004/05,Fase única,,24,2005-04-27,,Étoile du Sahel,Stade Tunisien,1,0,,,,,,,RSSSF,rsssf:tun05:433,,
 2004-05-0168,2004/05,Fase única,,24,2005-04-28,,Espérance de Tunis,EGS Gafsa,1,1,,,,,,,RSSSF,rsssf:tun05:436,,
@@ -4477,7 +4477,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0092,2006/07,Fase única,,14,2007-01-20,,Club Africain,Espérance de Tunis,1,0,,,,,,,RSSSF,rsssf:tun07:183 ogol:12293133,,
 2006-07-0093,2006/07,Fase única,,14,2007-01-21,,EOG Kram,AS Marsa,0,1,,,,,,,RSSSF,rsssf:tun07:185 ogol:12293134,,
 2006-07-0094,2006/07,Fase única,,14,2007-01-21,,CS Hammam-Lif,US Monastir,2,0,,,awd,,,,RSSSF,rsssf:tun07:186 ogol:12293135,,decidido fora de campo; 2-0 dado ao CS Hammam-Lif: o US Monastir escalou jogador irregular
-2006-07-0095,2006/07,Fase única,,14,2007-01-21,,ES Hammam-Sousse,Étoile du Sahel,0,4,,,,,,,RSSSF,rsssf:tun07:187 ogol:12293136,,Monastir fielded ineligible player]
+2006-07-0095,2006/07,Fase única,,14,2007-01-21,,ES Hammam-Sousse,Étoile du Sahel,0,4,,,,,,,RSSSF,rsssf:tun07:187 ogol:12293136,,
 2006-07-0096,2006/07,Fase única,,14,2007-01-21,,ES Zarzis,CA Bizertin,2,1,,,,,,,RSSSF,rsssf:tun07:188 ogol:12293137,,
 2006-07-0097,2006/07,Fase única,,14,2007-01-21,,Olympique Béja,Stade Tunisien,0,0,,,,,,,RSSSF,rsssf:tun07:189 ogol:12293138,,
 2006-07-0098,2006/07,Fase única,,14,2007-01-21,,EGS Gafsa,CS Sfaxien,1,1,,,,,,,RSSSF,rsssf:tun07:190 ogol:12293139,,
@@ -4666,8 +4666,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0099,2007/08,Fase única,,14,2007-12-23,,Jendouba Sport,Club Africain,0,3,,,,,,,RSSSF,rsssf:tun08:224 ogol:347476,,
 2007-08-0100,2007/08,Fase única,,14,2007-12-23,,AS Marsa,CS Sfaxien,0,2,,,,,,,RSSSF,rsssf:tun08:225 ogol:347480,,
 2007-08-0101,2007/08,Fase única,,14,2007-12-23,,ES Zarzis,Étoile du Sahel,0,0,,,,,,,RSSSF,rsssf:tun08:226 ogol:347477,,
-2007-08-0102,2007/08,Fase única,,15,2007-12-29,,CS Sfaxien,Espérance de Tunis,0,2,,,awd,,,,RSSSF,rsssf:tun08:230 ogol:347481,,"decidido fora de campo; awarded 0-2; abandoned at 0-2 in 85',"
-2007-08-0103,2007/08,Fase única,,15,2007-12-29,,Étoile du Sahel,Jendouba Sport,3,1,,,,,,,RSSSF,rsssf:tun08:231 ogol:347482,,CSS walked off; CSS 2 points deducted]
+2007-08-0102,2007/08,Fase única,,15,2007-12-29,,CS Sfaxien,Espérance de Tunis,0,2,,,awd,,,,RSSSF,rsssf:tun08:230 ogol:347481,,"decidido fora de campo; awarded 0-2; abandoned at 0-2 in 85', CSS walked off; CSS 2 points deducted"
+2007-08-0103,2007/08,Fase única,,15,2007-12-29,,Étoile du Sahel,Jendouba Sport,3,1,,,,,,,RSSSF,rsssf:tun08:231 ogol:347482,,
 2007-08-0104,2007/08,Fase única,,15,2007-12-30,,Club Africain,Stade Tunisien,2,0,,,,,,,RSSSF,rsssf:tun08:233 ogol:347483,,
 2007-08-0105,2007/08,Fase única,,15,2007-12-30,,CS Hammam-Lif,EGS Gafsa,2,1,,,,,,,RSSSF,rsssf:tun08:234 ogol:347484,,
 2007-08-0106,2007/08,Fase única,,15,2007-12-30,,US Monastir,AS Marsa,1,2,,,,,,,RSSSF,rsssf:tun08:235 ogol:347485,,
@@ -5106,8 +5106,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0171,2009/10,Fase única,,25,2010-05-02,,CS Sfaxien,ES Zarzis,0,1,,,,,,,RSSSF,rsssf:tun2010:349 ogol:854962,,
 2009-10-0172,2009/10,Fase única,,25,2010-05-02,,ES Hammam-Sousse,JS Kairouan,3,4,,,,,,,RSSSF,rsssf:tun2010:350 ogol:854960,,
 2009-10-0173,2009/10,Fase única,,25,2010-05-02,,CA Bizertin,Olympique Béja,1,0,,,,,,,RSSSF,rsssf:tun2010:351 ogol:854961,,
-2009-10-0174,2009/10,Fase única,,25,2010-05-02,,AS Kasserine,EGS Gafsa,0,2,,,awd,,,,RSSSF,rsssf:tun2010:352 ogol:854964,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 79'
-2009-10-0175,2009/10,Fase única,,25,2010-05-02,,Stade Tunisien,CS Hammam-Lif,0,1,,,,,,,RSSSF,rsssf:tun2010:353 ogol:854965,,due to crowd trouble]
+2009-10-0174,2009/10,Fase única,,25,2010-05-02,,AS Kasserine,EGS Gafsa,0,2,,,awd,,,,RSSSF,rsssf:tun2010:352 ogol:854964,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 79' due to crowd trouble
+2009-10-0175,2009/10,Fase única,,25,2010-05-02,,Stade Tunisien,CS Hammam-Lif,0,1,,,,,,,RSSSF,rsssf:tun2010:353 ogol:854965,,
 2009-10-0176,2009/10,Fase única,,26,2010-05-15,,CS Sfaxien,US Monastir,1,1,,,,,,,RSSSF,rsssf:tun2010:356 ogol:854970,,
 2009-10-0177,2009/10,Fase única,,26,2010-05-15,,CA Bizertin,ES Zarzis,2,0,,,,,,,RSSSF,rsssf:tun2010:357 ogol:854969,,
 2009-10-0178,2009/10,Fase única,,26,2010-05-15,,Espérance de Tunis,ES Hammam-Sousse,1,2,,,,,,,RSSSF,rsssf:tun2010:358 ogol:854967,,
@@ -5218,12 +5218,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0101,2010/11,Fase única,,15,2011-04-16,,AS Gabès,Club Africain,1,1,,,,,,,RSSSF,rsssf:tun2011:310 ogol:1292662,,
 2010-11-0102,2010/11,Fase única,,15,2011-04-17,,Stade Tunisien,JS Kairouan,1,1,,,,,,,RSSSF,rsssf:tun2011:313 ogol:1292661,,
 2010-11-0103,2010/11,Fase única,,15,2011-04-17,,CS Sfaxien,ES Hammam-Sousse,2,1,,,,,,,RSSSF,rsssf:tun2011:315 ogol:1292665,,
-2010-11-0104,2010/11,Fase única,,15,2011-04-17,,Olympique Béja,AS Marsa,2,1,,,,,,,RSSSF,rsssf:tun2011:317 ogol:1292664,"Nidhal Nefzi 70, Fakhreddine Galbi 71",abandoned at 2-1 in 74';
+2010-11-0104,2010/11,Fase única,,15,2011-04-17,,Olympique Béja,AS Marsa,2,1,,,,,,,RSSSF,rsssf:tun2011:317 ogol:1292664,"Nidhal Nefzi 70, Fakhreddine Galbi 71;",abandoned at 2-1 in 74'; result stood
 2010-11-0105,2010/11,Fase única,,15,2011-04-17,,EGS Gafsa,ES Zarzis,2,1,,,,,,,RSSSF,rsssf:tun2011:320 ogol:1292663,,
 2010-11-0106,2010/11,Fase única,,16,2011-04-23,,ES Hammam-Sousse,Stade Tunisien,0,1,,,,,,,RSSSF,rsssf:tun2011:325 ogol:1292671,,
 2010-11-0107,2010/11,Fase única,,16,2011-04-23,,AS Marsa,AS Gabès,2,1,,,,,,,RSSSF,rsssf:tun2011:327 ogol:1292673,,
 2010-11-0108,2010/11,Fase única,,16,2011-04-24,,CS Hammam-Lif,Olympique Béja,1,0,,,,,,,RSSSF,rsssf:tun2011:330 ogol:1292672,,
-2010-11-0109,2010/11,Fase única,,16,2011-04-24,,CA Bizertin,CS Sfaxien,0,3,,,,,,,RSSSF,rsssf:tun2011:332 ogol:1292669,Naby Soumah Kalabane 2,match abandoned at 0-3 in 20'
+2010-11-0109,2010/11,Fase única,,16,2011-04-24,,CA Bizertin,CS Sfaxien,0,3,,,,,,,RSSSF,rsssf:tun2011:332 ogol:1292669,"Naby Soumah Kalabane 2,",match abandoned at 0-3 in 20' due to riots; result stood
 2010-11-0110,2010/11,Fase única,,16,2011-05-25,,EGS Gafsa,Étoile du Sahel,1,1,,,,,,,RSSSF,rsssf:tun2011:336 ogol:1292668,,
 2010-11-0111,2010/11,Fase única,,16,2011-05-25,,ES Zarzis,Espérance de Tunis,1,2,,,,,,,RSSSF,rsssf:tun2011:338 ogol:1292670,,
 2010-11-0112,2010/11,Fase única,,16,2011-05-25,,Club Africain,JS Kairouan,0,0,,,,,,,RSSSF,rsssf:tun2011:340 ogol:1292667,,
@@ -5269,7 +5269,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0152,2010/11,Fase única,,22,2011-06-26,,Olympique Béja,CA Bizertin,3,1,,,,,,,RSSSF,rsssf:tun2011:444 ogol:1292711,,
 2010-11-0153,2010/11,Fase única,,22,2011-06-26,,Espérance de Tunis,Club Africain,2,1,,,,,,,RSSSF,rsssf:tun2011:447 ogol:1292714,,
 2010-11-0154,2010/11,Fase única,,22,2011-06-26,,CS Sfaxien,AS Marsa,1,2,,,,,,,RSSSF,rsssf:tun2011:449 ogol:1292715,,
-2010-11-0155,2010/11,Fase única,,23,2011-06-29,,AS Marsa,Stade Tunisien,0,2,,,awd,,,,RSSSF,rsssf:tun2011:453 ogol:1292716,Bilel Ben Messaoud 63pen;             but Marsa used ineligible Kwasy Marisal 70,decidido fora de campo; awarded 0-2; actual score 1-1
+2010-11-0155,2010/11,Fase única,,23,2011-06-29,,AS Marsa,Stade Tunisien,0,2,,,awd,,,,RSSSF,rsssf:tun2011:453 ogol:1292716,Bilel Ben Messaoud 63pen;,decidido fora de campo; awarded 0-2; actual score 1-1 but Marsa used ineligible Kwasy Marisal 70]                      player (Hassene Bejaoui)
 2010-11-0156,2010/11,Fase única,,23,2011-06-29,,CS Hammam-Lif,ES Hammam-Sousse,1,0,,,,,,,RSSSF,rsssf:tun2011:456 ogol:1292717,,
 2010-11-0157,2010/11,Fase única,,23,2011-06-29,,Étoile du Sahel,CA Bizertin,3,0,,,,,,,RSSSF,rsssf:tun2011:458 ogol:1292718,,
 2010-11-0158,2010/11,Fase única,,23,2011-06-29,,Olympique Béja,ES Zarzis,0,0,,,,,,,RSSSF,rsssf:tun2011:460 ogol:1292719,,
@@ -5752,8 +5752,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0083,2013/14,Fase única,,11,2013-12-29,,CS Sfaxien,Étoile du Sahel,1,0,,,,,,,RSSSF,rsssf:tun2014:166 ogol:2879828,,award of 0-2 revoked on appeal
 2013-14-0084,2013/14,Fase única,,11,2013-12-29,,EGS Gafsa,US Monastir,1,0,,,,,,,RSSSF,rsssf:tun2014:167 ogol:2879832,,
 2013-14-0085,2013/14,Fase única,,11,2013-12-29,,JS Kairouan,Stade Tunisien,1,0,,,,,,,RSSSF,rsssf:tun2014:168 ogol:2879833,,
-2013-14-0086,2013/14,Fase única,,11,2013-12-29,,LPS Tozeur,AS Marsa,0,2,,,awd,,,,RSSSF,rsssf:tun2014:169 ogol:2879829,,decidido fora de campo; awarded 0-2; abandoned at 0-1 due to crowd
-2013-14-0087,2013/14,Fase única,,11,2013-12-29,,Olympique Béja,CA Bizertin,0,0,,,,,,,RSSSF,rsssf:tun2014:170 ogol:2879830,,trouble]
+2013-14-0086,2013/14,Fase única,,11,2013-12-29,,LPS Tozeur,AS Marsa,0,2,,,awd,,,,RSSSF,rsssf:tun2014:169 ogol:2879829,,decidido fora de campo; awarded 0-2; abandoned at 0-1 due to crowd trouble
+2013-14-0087,2013/14,Fase única,,11,2013-12-29,,Olympique Béja,CA Bizertin,0,0,,,,,,,RSSSF,rsssf:tun2014:170 ogol:2879830,,
 2013-14-0088,2013/14,Fase única,,11,2013-12-29,,Stade Gabésien,Espérance de Tunis,1,1,,,,,,,RSSSF,rsssf:tun2014:171 ogol:2879827,,
 2013-14-0089,2013/14,Fase única,,12,2014-01-04,,Stade Tunisien,Club Africain,0,2,,,,,,,RSSSF,rsssf:tun2014:174 ogol:2879835,,
 2013-14-0090,2013/14,Fase única,,12,2014-01-04,,US Monastir,CS Hammam-Lif,0,0,,,,,,,RSSSF,rsssf:tun2014:175 ogol:2879836,,
@@ -5852,8 +5852,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0183,2013/14,Fase única,,23,2014-04-02,,JS Kairouan,CA Bizertin,0,0,,,,,,,RSSSF,rsssf:tun2014:312 ogol:3377526,,
 2013-14-0184,2013/14,Fase única,,23,2014-04-03,,ES Métlaoui,Étoile du Sahel,0,1,,,,,,,RSSSF,rsssf:tun2014:314 ogol:3377524,,
 2013-14-0185,2013/14,Fase única,,24,2014-04-05,,Stade Tunisien,CS Hammam-Lif,1,2,,,,,,,RSSSF,rsssf:tun2014:318 ogol:3377535,,
-2013-14-0186,2013/14,Fase única,,24,2014-04-06,,AS Marsa,CS Sfaxien,0,2,,,awd,,,,RSSSF,rsssf:tun2014:320 ogol:3377532,,"decidido fora de campo; awarded 0-2, originally 0-0;"
-2013-14-0187,2013/14,Fase única,,24,2014-04-06,,CA Bizertin,Club Africain,1,1,,,,,,,RSSSF,rsssf:tun2014:321 ogol:3377540,,Marsa fielded suspended player]
+2013-14-0186,2013/14,Fase única,,24,2014-04-06,,AS Marsa,CS Sfaxien,0,2,,,awd,,,,RSSSF,rsssf:tun2014:320 ogol:3377532,,"decidido fora de campo; awarded 0-2, originally 0-0; Marsa fielded suspended player"
+2013-14-0187,2013/14,Fase única,,24,2014-04-06,,CA Bizertin,Club Africain,1,1,,,,,,,RSSSF,rsssf:tun2014:321 ogol:3377540,,
 2013-14-0188,2013/14,Fase única,,24,2014-04-06,,EGS Gafsa,Stade Gabésien,1,0,,,,,,,RSSSF,rsssf:tun2014:322 ogol:3377530,,
 2013-14-0189,2013/14,Fase única,,24,2014-04-06,,Espérance de Tunis,Olympique Béja,0,0,,,,,,,RSSSF,rsssf:tun2014:323 ogol:3377536,,
 2013-14-0190,2013/14,Fase única,,24,2014-04-06,,Étoile du Sahel,JS Kairouan,1,1,,,,,,,RSSSF,rsssf:tun2014:324 ogol:3377539,,
@@ -6186,7 +6186,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0037,2015/16,Fase única,,5,2015-10-14,,CS Sfaxien,AS Marsa,3,0,,,,,,,RSSSF,rsssf:tun2016:108 ogol:4684695,,
 2015-16-0038,2015/16,Fase única,,5,2015-10-14,,US Ben Guerdane,Stade Gabésien,1,0,,,,,,,RSSSF,rsssf:tun2016:109 ogol:4684700,,
 2015-16-0039,2015/16,Fase única,,5,2015-10-14,,Club Africain,Espérance de Tunis,0,2,,,,,,,RSSSF,rsssf:tun2016:110 ogol:4684694,,
-2015-16-0040,2015/16,Fase única,,5,2015-10-16,,CA Bizertin,JS Kairouan,2,0,,,awd,,,,RSSSF,rsssf:tun2016:112 ogol:4684698,,"decidido fora de campo; awarded 2-0, originally 1-1; Kairouan used"
+2015-16-0040,2015/16,Fase única,,5,2015-10-16,,CA Bizertin,JS Kairouan,2,0,,,awd,,,,RSSSF,rsssf:tun2016:112 ogol:4684698,,"decidido fora de campo; awarded 2-0, originally 1-1; Kairouan used ineligible player"
 2015-16-0041,2015/16,Fase única,,6,2015-10-31,,AS Marsa,ES Métlaoui,0,0,,,,,,,RSSSF,rsssf:tun2016:116 ogol:4684703,,
 2015-16-0042,2015/16,Fase única,,6,2015-10-31,,EGS Gafsa,US Ben Guerdane,0,0,,,,,,,RSSSF,rsssf:tun2016:117 ogol:4684705,,
 2015-16-0043,2015/16,Fase única,,6,2015-10-31,,ES Zarzis,Club Africain,1,0,,,,,,,RSSSF,rsssf:tun2016:118 ogol:4684704,,
@@ -6340,8 +6340,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0191,2015/16,Fase única,,24,2016-05-01,,Stade Gabésien,CA Bizertin,0,0,,,,,,,RSSSF,rsssf:tun2016:351 ogol:4822064,,
 2015-16-0192,2015/16,Fase única,,24,2016-05-01,,AS Marsa,Club Africain,2,3,,,,,,,RSSSF,rsssf:tun2016:352 ogol:4822058,,
 2015-16-0193,2015/16,Fase única,,25,2016-05-07,,CS Hammam-Lif,US Ben Guerdane,2,0,,,,,,,RSSSF,rsssf:tun2016:356 ogol:4822068,,
-2015-16-0194,2015/16,Fase única,,25,2016-05-08,,AS Kasserine,AS Marsa,0,2,,,awd,,,,RSSSF,rsssf:tun2016:358 ogol:4822070,,decidido fora de campo; awarded 0-2; originally 3-1; AS Kasserine
-2015-16-0195,2015/16,Fase única,,25,2016-05-08,,CA Bizertin,EGS Gafsa,1,1,,,,,,,RSSSF,rsssf:tun2016:359 ogol:4822066,,fielded ineligible player]
+2015-16-0194,2015/16,Fase única,,25,2016-05-08,,AS Kasserine,AS Marsa,0,2,,,awd,,,,RSSSF,rsssf:tun2016:358 ogol:4822070,,decidido fora de campo; awarded 0-2; originally 3-1; AS Kasserine fielded ineligible player
+2015-16-0195,2015/16,Fase única,,25,2016-05-08,,CA Bizertin,EGS Gafsa,1,1,,,,,,,RSSSF,rsssf:tun2016:359 ogol:4822066,,
 2015-16-0196,2015/16,Fase única,,25,2016-05-08,,Club Africain,ES Métlaoui,0,2,,,,,,,RSSSF,rsssf:tun2016:360 ogol:4822067,,
 2015-16-0197,2015/16,Fase única,,25,2016-05-08,,EO Sidi Bouzid,ES Zarzis,1,0,,,,,,,RSSSF,rsssf:tun2016:361 ogol:4822072,,
 2015-16-0198,2015/16,Fase única,,25,2016-05-11,,CS Sfaxien,Étoile du Sahel,1,1,,,,,,,RSSSF,rsssf:tun2016:363 ogol:4822071,,
@@ -6519,8 +6519,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0130,2016/17,Grupo do rebaixamento,,5,2017-03-25,,Stade Gabésien,JS Kairouan,1,0,,,,,,,RSSSF,rsssf:tun2017:424 ogol:5338233,,
 2016-17-0131,2016/17,Grupo do rebaixamento,,5,2017-03-25,,CA Bizertin,AS Gabès,2,3,,,,,,,RSSSF,rsssf:tun2017:425 ogol:5338234,,
 2016-17-0132,2016/17,Grupo do rebaixamento,,5,2017-03-26,,AS Marsa,US Tataouine,2,0,,,,,,,RSSSF,rsssf:tun2017:427 ogol:5338232,,
-2016-17-0133,2016/17,Grupo do rebaixamento,,6,2017-03-29,,US Tataouine,CA Bizertin,1,1,,,,,,,RSSSF,rsssf:tun2017:430 ogol:5338235,,award of 0-2 due to Tataouine fielding an
-2016-17-0134,2016/17,Grupo do rebaixamento,,6,2017-03-29,,JS Kairouan,AS Marsa,2,0,,,,,,,RSSSF,rsssf:tun2017:431 ogol:5338236,,ineligible player revoked]
+2016-17-0133,2016/17,Grupo do rebaixamento,,6,2017-03-29,,US Tataouine,CA Bizertin,1,1,,,,,,,RSSSF,rsssf:tun2017:430 ogol:5338235,,award of 0-2 due to Tataouine fielding an ineligible player revoked
+2016-17-0134,2016/17,Grupo do rebaixamento,,6,2017-03-29,,JS Kairouan,AS Marsa,2,0,,,,,,,RSSSF,rsssf:tun2017:431 ogol:5338236,,
 2016-17-0135,2016/17,Grupo do rebaixamento,,6,2017-03-29,,CS Hammam-Lif,Stade Gabésien,1,0,,,,,,,RSSSF,rsssf:tun2017:432 ogol:5338237,,
 2016-17-0136,2016/17,Grupo do rebaixamento,,6,2017-03-29,,AS Gabès,ES Zarzis,1,0,,,,,,,RSSSF,rsssf:tun2017:433 ogol:5338238,,
 2016-17-0137,2016/17,Grupo do rebaixamento,,7,2017-04-01,,CA Bizertin,JS Kairouan,1,1,,,,,,,RSSSF,rsssf:tun2017:436 ogol:5338239,,
@@ -6919,8 +6919,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0150,2018/19,Fase única,,22,2019-05-18,,Étoile du Sahel,Espérance de Tunis,0,0,,,,,,,RSSSF,rsssf:tun2019:318 ogol:6464376,,
 2018-19-0151,2018/19,Fase única,,22,2019-05-18,,Club Africain,US Tataouine,2,0,,,,,,,RSSSF,rsssf:tun2019:319 ogol:6464378,,
 2018-19-0152,2018/19,Fase única,,22,2019-05-18,,CS Hammam-Lif,CS Sfaxien,0,0,,,,,,,RSSSF,rsssf:tun2019:320 ogol:6464377,,
-2018-19-0153,2018/19,Fase única,,22,2019-05-18,,Stade Gabésien,US Ben Guerdane,0,2,,,awd,,,,RSSSF,rsssf:tun2019:321 ogol:6464373,,"decidido fora de campo; awarded 0-2, abandoned at 1-0 in 85' after"
-2018-19-0154,2018/19,Fase única,,22,2019-05-18,,JS Kairouan,ES Métlaoui,0,0,,,,,,,RSSSF,rsssf:tun2019:322 ogol:6464375,,stone thrown from crowd]
+2018-19-0153,2018/19,Fase única,,22,2019-05-18,,Stade Gabésien,US Ben Guerdane,0,2,,,awd,,,,RSSSF,rsssf:tun2019:321 ogol:6464373,,"decidido fora de campo; awarded 0-2, abandoned at 1-0 in 85' after stone thrown from crowd"
+2018-19-0154,2018/19,Fase única,,22,2019-05-18,,JS Kairouan,ES Métlaoui,0,0,,,,,,,RSSSF,rsssf:tun2019:322 ogol:6464375,,
 2018-19-0155,2018/19,Fase única,,23,2019-05-22,,US Tataouine,Stade Tunisien,2,2,,,,,,,RSSSF,rsssf:tun2019:326 ogol:6464383,,
 2018-19-0156,2018/19,Fase única,,23,2019-05-22,,AS Gabès,CS Hammam-Lif,0,0,,,,,,,RSSSF,rsssf:tun2019:327 ogol:6464381,,
 2018-19-0157,2018/19,Fase única,,23,2019-05-22,,CA Bizertin,Stade Gabésien,2,1,,,,,,,RSSSF,rsssf:tun2019:328 ogol:6464382,,
@@ -6939,8 +6939,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0170,2018/19,Fase única,,25,2019-05-30,,Club Africain,JS Kairouan,1,0,,,,,,,RSSSF,rsssf:tun2019:349 ogol:6464393,,
 2018-19-0171,2018/19,Fase única,,25,2019-05-30,,CS Sfaxien,AS Gabès,3,0,,,,,,,RSSSF,rsssf:tun2019:350 ogol:6464399,,
 2018-19-0172,2018/19,Fase única,,25,2019-05-30,,Stade Gabésien,CS Hammam-Lif,1,1,,,,,,,RSSSF,rsssf:tun2019:351 ogol:6464395,,
-2018-19-0173,2018/19,Fase única,,25,2019-05-30,,Stade Tunisien,Étoile du Sahel,0,2,,,awd,,,,RSSSF,rsssf:tun2019:352 ogol:6464397,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 42' due
-2018-19-0174,2018/19,Fase única,,25,2019-05-30,,US Tataouine,US Monastir,1,1,,,,,,,RSSSF,rsssf:tun2019:353 ogol:6464394,,to crowd trouble]
+2018-19-0173,2018/19,Fase única,,25,2019-05-30,,Stade Tunisien,Étoile du Sahel,0,2,,,awd,,,,RSSSF,rsssf:tun2019:352 ogol:6464397,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 42' due to crowd trouble
+2018-19-0174,2018/19,Fase única,,25,2019-05-30,,US Tataouine,US Monastir,1,1,,,,,,,RSSSF,rsssf:tun2019:353 ogol:6464394,,
 2018-19-0175,2018/19,Fase única,,25,2019-06-12,,US Ben Guerdane,Espérance de Tunis,1,0,,,,,,,RSSSF,rsssf:tun2019:355 ogol:6464398,,
 2018-19-0176,2018/19,Fase única,,26,2019-06-15,,AS Gabès,JS Kairouan,3,3,,,,,,,RSSSF,rsssf:tun2019:358 ogol:6464400,,
 2018-19-0177,2018/19,Fase única,,26,2019-06-15,,CS Hammam-Lif,Stade Tunisien,3,1,,,,,,,RSSSF,rsssf:tun2019:359 ogol:6464402,,
@@ -7562,8 +7562,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0089,2022/23,Primeira fase,A,12,2023-02-02,,CS Sfaxien,US Tataouine,0,1,,,,,,,RSSSF,rsssf:tun2023:222 ogol:9208042,,
 2022-23-0090,2022/23,Primeira fase,A,12,2023-02-02,,ES Hammam-Sousse,CS Chebba,2,0,,,,,,,RSSSF,rsssf:tun2023:223 ogol:9208043,,
 2022-23-0091,2022/23,Primeira fase,A,12,2023-02-02,,Espérance de Tunis,CA Bizertin,4,0,,,,,,,RSSSF,rsssf:tun2023:224 ogol:9208041,,
-2022-23-0092,2022/23,Primeira fase,A,12,2023-02-02,,Stade Tunisien,Étoile du Sahel,0,2,,,awd,,,,RSSSF,rsssf:tun2023:225 ogol:9208044,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 69' due
-2022-23-0093,2022/23,Primeira fase,B,12,2023-02-02,,AS Rejiche,Olympique Béja,1,4,,,,,,,RSSSF,rsssf:tun2023:226 ogol:9208061,,to crowd trouble]
+2022-23-0092,2022/23,Primeira fase,A,12,2023-02-02,,Stade Tunisien,Étoile du Sahel,0,2,,,awd,,,,RSSSF,rsssf:tun2023:225 ogol:9208044,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 69' due to crowd trouble
+2022-23-0093,2022/23,Primeira fase,B,12,2023-02-02,,AS Rejiche,Olympique Béja,1,4,,,,,,,RSSSF,rsssf:tun2023:226 ogol:9208061,,
 2022-23-0094,2022/23,Primeira fase,B,12,2023-02-02,,AS Solimane,ES Métlaoui,1,1,,,,,,,RSSSF,rsssf:tun2023:227 ogol:9208062,,
 2022-23-0095,2022/23,Primeira fase,B,12,2023-02-02,,EO Sidi Bouzid,US Monastir,0,0,,,,,,,RSSSF,rsssf:tun2023:228 ogol:9208064,,
 2022-23-0096,2022/23,Primeira fase,B,12,2023-02-02,,US Ben Guerdane,Club Africain,1,1,,,,,,,RSSSF,rsssf:tun2023:229 ogol:9208063,,
@@ -7623,8 +7623,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0150,2022/23,Fase final,,2,2023-04-09,,Espérance de Tunis,US Monastir,1,1,,,,,,,RSSSF,rsssf:tun2023:311 ogol:9266218,,
 2022-23-0151,2022/23,Fase final,,3,2023-04-15,,Club Africain,US Tataouine,4,1,,,,,,,RSSSF,rsssf:tun2023:315 ogol:9266222,,
 2022-23-0152,2022/23,Fase final,,3,2023-04-15,,Étoile du Sahel,US Monastir,2,1,,,,,,,RSSSF,rsssf:tun2023:316 ogol:9266225,,
-2022-23-0153,2022/23,Fase final,,3,2023-04-16,,US Ben Guerdane,CS Sfaxien,2,0,,,awd,,,,RSSSF,rsssf:tun2023:318 ogol:9266223,,"decidido fora de campo; awarded 2-0; originally 1-2, Sfaxien"
-2022-23-0154,2022/23,Fase final,,3,2023-04-16,,Olympique Béja,Espérance de Tunis,2,0,,,,,,,RSSSF,rsssf:tun2023:319 ogol:9266224,,temporarily played with 5 foreigners]
+2022-23-0153,2022/23,Fase final,,3,2023-04-16,,US Ben Guerdane,CS Sfaxien,2,0,,,awd,,,,RSSSF,rsssf:tun2023:318 ogol:9266223,,"decidido fora de campo; awarded 2-0; originally 1-2, Sfaxien temporarily played with 5 foreigners"
+2022-23-0154,2022/23,Fase final,,3,2023-04-16,,Olympique Béja,Espérance de Tunis,2,0,,,,,,,RSSSF,rsssf:tun2023:319 ogol:9266224,,
 2022-23-0155,2022/23,Fase final,,4,2023-04-23,,CS Sfaxien,Olympique Béja,0,0,,,,,,,RSSSF,rsssf:tun2023:323 ogol:9266229,,
 2022-23-0156,2022/23,Fase final,,4,2023-04-23,,US Tataouine,US Ben Guerdane,1,1,,,,,,,RSSSF,rsssf:tun2023:324 ogol:9266228,,
 2022-23-0157,2022/23,Fase final,,4,2023-04-25,,Espérance de Tunis,Étoile du Sahel,1,0,,,,,,,RSSSF,rsssf:tun2023:326 ogol:9266227,,
@@ -7941,8 +7941,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0099,2024/25,Fase única,,13,2024-12-28,,US Tataouine,AS Solimane,0,3,,,,,,,RSSSF,rsssf:tun2025:194 ogol:10363262,,
 2024-25-0100,2024/25,Fase única,,13,2024-12-28,,Club Africain,CA Bizertin,1,0,,,,,,,RSSSF,rsssf:tun2025:195 ogol:10363258,,
 2024-25-0101,2024/25,Fase única,,13,2024-12-29,,CS Sfaxien,Espérance de Tunis,0,1,,,,,,,RSSSF,rsssf:tun2025:197 ogol:10363263,,
-2024-25-0102,2024/25,Fase única,,13,2024-12-29,,EGS Gafsa,Étoile du Sahel,,,,,n/p,,,,RSSSF,rsssf:tun2025:198,,placar em campo 1-1; jogo anulado (1-1); annulled; temporarily awarded 0-2
-2024-25-0103,2024/25,Fase única,,13,2024-12-29,,Olympique Béja,ES Métlaoui,0,1,,,,,,,RSSSF,rsssf:tun2025:199 ogol:10363261,,but eventually replayed Apr 23]
+2024-25-0102,2024/25,Fase única,,13,2024-12-29,,EGS Gafsa,Étoile du Sahel,,,,,n/p,,,,RSSSF,rsssf:tun2025:198,,placar em campo 1-1; jogo anulado (1-1); annulled; temporarily awarded 0-2 but eventually replayed Apr 23
+2024-25-0103,2024/25,Fase única,,13,2024-12-29,,Olympique Béja,ES Métlaoui,0,1,,,,,,,RSSSF,rsssf:tun2025:199 ogol:10363261,,
 2024-25-0104,2024/25,Fase única,,13,2024-12-29,,US Monastir,Stade Tunisien,1,0,,,,,,,RSSSF,rsssf:tun2025:200 ogol:10363264,,
 2024-25-0105,2024/25,Fase única,,13,2025-04-23,,EGS Gafsa,Étoile du Sahel,2,3,,,,,,,RSSSF,rsssf:tun2025:202 ogol:10363265,,replay
 2024-25-0106,2024/25,Fase única,,14,2025-01-04,,ES Métlaoui,US Monastir,0,0,,,,,,,RSSSF,rsssf:tun2025:206 ogol:10363272,,

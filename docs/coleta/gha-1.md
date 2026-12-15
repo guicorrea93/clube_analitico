@@ -247,7 +247,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 - tabela publicada x jogos — gha99:16: Swedru All Blacks tabela [30, 10, 5, 15, 32, 42] jogos [30, 11, 5, 14, 33, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - provável jogo da diferença: Swedru All Blacks 1-0 Okwahu United (1999-04-28, gha99:137); com 0-3 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - decidido fora de campo — Swedru All Blacks 0-3 Okwahu United (1999-04-28): awarded after originally 1-0
-- abandonado/suspenso, sem valer — Okwahu United Ashanti Gold (1999-09-26): abandoned at 0-0 in 80' when Goldfields
+- abandonado/suspenso, sem valer — Okwahu United Ashanti Gold (1999-09-26): abandoned at 0-0 in 80' when Goldfields refused to continue following crowd disturbances
 
 ### 2000
 
@@ -265,7 +265,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 - W.O./pontos para o mandante — Asante Kotoko Adansiman (2001-07-11): by 1 goal]  [bt
 - W.O./pontos para o mandante — Liberty Professionals Ashanti Gold (2001-08-08): by 1 goal]  [bt
 - W.O./pontos para o mandante — Ashanti Gold Real Tamale United (2001-08-12): by 1 goal]  [bt
-- decidido fora de campo — Tano Bofoakwa Asante Kotoko (2001-09-09): awarded 3-0 to Bofoakwa, Kotoko 3 points deducted; Sep 12]                         abandoned at 0-0 in 75' after a 'fan' attacked
+- decidido fora de campo — Tano Bofoakwa Asante Kotoko (2001-09-09): awarded 3-0 to Bofoakwa, Kotoko 3 points deducted; abandoned at 0-0 in 75' after a 'fan' attacked the referee
 - decidido fora de campo — Okwahu United Ashanti Gold (2001-09-23): awarded 3-0 to Okwawu, forfeit Goldfields
 - W.O./pontos para o mandante — Maxbees Berekum Arsenal (2001-10-14): wrongly reported 0-2 (or awarded)]  [bt
 - W.O./pontos para o mandante — Asante Kotoko Berekum Arsenal (2001-11-11): wrongly reported 1-1 (or awarded)]  [bt
@@ -313,27 +313,27 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 
 ### 2005
 
-- decidido fora de campo — Real Tamale United Asante Kotoko (2005-11-06): awarded 0-3; abandoned at 0-0 in second
+- decidido fora de campo — Real Tamale United Asante Kotoko (2005-11-06): awarded 0-3; abandoned at 0-0 in second half (79') due to crowd violence
 
 ### 2006/07
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — King Faisal Babes Tano Bofoakwa (2006-08-20): awarded 0-3; originally 1-0;
-- não jogado — Tema Youth Hearts of Oak (2006-10-21): awarded 3-0, Hearts of Oak dns;
+- decidido fora de campo — King Faisal Babes Tano Bofoakwa (2006-08-20): awarded 0-3; originally 1-0; Faisal fielded ineligible player
+- não jogado — Tema Youth Hearts of Oak (2006-10-21): awarded 3-0, Hearts of Oak dns; Hearts of Oak 3 points deducted; decision revoked on appeal
 - decidido fora de campo — Feyenoord Academy Tano Bofoakwa (2006-10-22): awarded 3-0, originally 0-0
 
 ### 2007/08
 
 - decidido fora de campo — Hasaacas Real Tamale United (2007-12-23): awarded 3-0
-- decidido fora de campo — Real Sportive Zaytuna United (2008-06-18): awarded 0-3; originally 1-0;
-- abandonado/suspenso, sem valer — Wa All Stars Asante Kotoko (2008-06-25): abandoned at 0-0 in 36' due to
+- decidido fora de campo — Real Sportive Zaytuna United (2008-06-18): awarded 0-3; originally 1-0; Sportive fielded ineligible player Joel Adjei
+- abandonado/suspenso, sem valer — Wa All Stars Asante Kotoko (2008-06-25): abandoned at 0-0 in 36' due to soggy pitch
 
 ### 2008/09
 
 - ogol: 232 jogos casados (edição 5395 do ogol, 248 jogos)
 - placar diferente no ogol — Ashanti Gold x Swedru All Blacks (2009-06-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
-- decidido fora de campo — Tema Youth Berekum Arsenal (2009-05-10): awarded 0-3; originally 6-0,
-- decidido fora de campo — Tema Youth Eleven Wise (2009-05-17): awarded 0-3; originally 1-0,
+- decidido fora de campo — Tema Youth Berekum Arsenal (2009-05-10): awarded 0-3; originally 6-0, Tema fielded ineligible player Emmanuel Clottey
+- decidido fora de campo — Tema Youth Eleven Wise (2009-05-17): awarded 0-3; originally 1-0, Tema fielded ineligible player Emmanuel Clottey
 - decidido fora de campo — Eleven Wise Wa All Stars (2009-06-14): awarded 0-3; originally 0-0
 
 ### 2009/10
@@ -376,7 +376,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 2012/13
 
 - abandonado/suspenso, sem valer — King Faisal Babes Berekum Chelsea (2012-12-02): abd (rained-off) at 1-1 in 55'
-- decidido fora de campo — Real Tamale United Berekum Arsenal (2013-05-19): awarded 0-3; originally 2-2, RTU
+- decidido fora de campo — Real Tamale United Berekum Arsenal (2013-05-19): awarded 0-3; originally 2-2, RTU fielded ineligible players
 - abandonado/suspenso, sem valer — New Edubiase United Hearts of Oak (2013-06-09): abandoned at 0-1 in 75' due to rain
 
 ### 2013/14
@@ -389,20 +389,20 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 - ogol: 210 jogos casados (edição 92979 do ogol, 240 jogos)
 - tabela publicada x jogos — gha2015:24: Asante Kotoko tabela [30, 12, 9, 9, 36, 32] jogos [30, 12, 9, 9, 39, 32] — a Wikipédia traz [30, 13, 9, 8, 41, 30]
 - placar diferente no ogol — Berekum Chelsea x Wa All Stars (2015-09-13): RSSSF 2-1, ogol 2-0; fica o da RSSSF
-- decidido fora de campo — Hearts of Oak Asante Kotoko (2015-08-02): awarded 3-0, originally 1-2; Kotoko
+- decidido fora de campo — Hearts of Oak Asante Kotoko (2015-08-02): awarded 3-0, originally 1-2; Kotoko used ineligible player; in addition, Kotoko are deducted 3 points and 3 goals
 
 ### 2016
 
 - ogol: 237 jogos casados (edição 95298 do ogol, 240 jogos)
 - data diferente no ogol — WAFA x Medeama: RSSSF 2016-07-06, ogol 2016-06-29; fica a da RSSSF
-- decidido fora de campo — Techiman City New Edubiase United (2016-08-17): awarded 3-0; originally 1-2; New Edubiase
+- decidido fora de campo — Techiman City New Edubiase United (2016-08-17): awarded 3-0; originally 1-2; New Edubiase fielded suspended player
 
 ### 2017
 
 - ogol: 240 jogos casados (edição 103878 do ogol, 240 jogos)
 - data diferente no ogol — Liberty Professionals x Wa All Stars: RSSSF 2017-03-18, ogol 2017-03-25; fica a da RSSSF
 - data diferente no ogol — Medeama x Great Olympics: RSSSF 2017-03-18, ogol 2017-03-25; fica a da RSSSF
-- decidido fora de campo — Bolga All Stars Great Olympics (2017-02-26): awarded 0-3, originally 1-0; Bolga failed to
+- decidido fora de campo — Bolga All Stars Great Olympics (2017-02-26): awarded 0-3, originally 1-0; Bolga failed to pay officiating fees for previous season
 - abandonado/suspenso, sem valer — Tema Youth Wa All Stars (2017-04-09): abandoned at 0-0 in 18'
 - abandonado/suspenso, sem valer — Great Olympics Aduana Stars (2017-04-09): abandoned at 0-0 in 37'
 
@@ -410,7 +410,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 
 - temporada abandonada pelo escândalo de corrupção na federação ganesa ("competition abandoned following corruption scandal within GFA"); a tabela é a do abandono
 - ogol: 117 jogos casados (edição 122001 do ogol, 240 jogos)
-- abandonado/suspenso, sem valer — Elmina Sharks Medeama (2018-04-18): abandoned at 0-0 in second half due
+- abandonado/suspenso, sem valer — Elmina Sharks Medeama (2018-04-18): abandoned at 0-0 in second half due to injured referee
 - não jogado — Aduana Stars Ebusua Dwarfs (2018-04-19)
 - não jogado — Wa All Stars Aduana Stars (2018-05-03)
 - não jogado — Aduana Stars Hearts of Oak (2018-05-06)
@@ -419,14 +419,14 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 
 - temporada abandonada pela Covid-19, sem campeão; a tabela é a do abandono
 - ogol: 135 jogos casados (edição 140966 do ogol, 306 jogos)
-- decidido fora de campo — Medeama Great Olympics (2020-03-02): awarded 0-3; originally 1-0,
+- decidido fora de campo — Medeama Great Olympics (2020-03-02): awarded 0-3; originally 1-0, Medeama fielded suspended player
 - não jogado — Inter Allies Asante Kotoko (2020-03-15)
 - não jogado — King Faisal Babes Hearts of Oak (2020-03-15)
 
 ### 2020/21
 
 - ogol: 306 jogos casados (edição 148572 do ogol, 306 jogos)
-- decidido fora de campo — Ebusua Dwarfs Legon Cities (2021-05-09): awarded 0-3; abandoned at 0-1 at half-time
+- decidido fora de campo — Ebusua Dwarfs Legon Cities (2021-05-09): awarded 0-3; abandoned at 0-1 at half-time after referee was threatened
 
 ### 2021/22
 
@@ -436,7 +436,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 
 - ogol: 306 jogos casados (edição 167592 do ogol, 306 jogos)
 - abandonado/suspenso, sem valer — Kotoku Royals Samartex (2022-11-16): abandoned at 0-0 in 68' due to heavy rain
-- abandonado/suspenso, sem valer — Medeama Bibiani Gold Stars (2023-03-29): abandoned at 0-0 at half-time
+- abandonado/suspenso, sem valer — Medeama Bibiani Gold Stars (2023-03-29): abandoned at 0-0 at half-time due to heavy rain
 
 ### 2023/24
 
@@ -447,7 +447,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 2024/25
 
 - ogol: 306 jogos casados (edição 176681 do ogol, 306 jogos)
-- abandonado/suspenso, sem valer — Aduana Stars Medeama (2024-10-27): abandoned at 2-2 in 87' due to
+- abandonado/suspenso, sem valer — Aduana Stars Medeama (2024-10-27): abandoned at 2-2 in 87' due to heavy rain
 - decidido fora de campo — Basake Holy Stars Bechem United (2024-12-26): awarded 3-0, Bechem dns
 - decidido fora de campo — Basake Holy Stars Nsoatreman (2025-03-16): awarded 3-0, Nsoatreman forfeited
 - decidido fora de campo — Berekum Chelsea Nsoatreman (2025-03-19): awarded 3-0, Nsoatreman forfeited
@@ -461,7 +461,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 - decidido fora de campo — Dreams FC Nsoatreman (2025-05-04): awarded 3-0, Nsoatreman forfeited
 - decidido fora de campo — Nsoatreman Bibiani Gold Stars (2025-05-18): awarded 0-3, Nsoatreman forfeited
 - decidido fora de campo — Medeama Nsoatreman (2025-05-25): awarded 3-0, Nsoatreman forfeited
-- decidido fora de campo — Basake Holy Stars Nations FC (2025-06-01): awarded 3-0, abandoned at 1-0 in 73',
+- decidido fora de campo — Basake Holy Stars Nations FC (2025-06-01): awarded 3-0, abandoned at 1-0 in 73', Nations walked off
 - decidido fora de campo — Nsoatreman Vision FC (2025-06-01): awarded 0-3, Nsoatreman forfeited
 - decidido fora de campo — Karela United Nsoatreman (2025-06-08): awarded 3-0, Nsoatreman forfeited
 

@@ -194,14 +194,14 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - data diferente no ogol — 1º de Agosto x Sporting de Cabinda: RSSSF 1999-10-21, ogol 1999-10-16; fica a da RSSSF
 - data diferente no ogol — 1º de Agosto x Atlético do Namibe: RSSSF 1999-11-03, ogol 1999-10-29; fica a da RSSSF
 - data diferente no ogol — Independente do Tômbwa x Petro de Luanda: RSSSF 1999-11-03, ogol 1999-10-29; fica a da RSSSF
-- decidido fora de campo — Petro do Huambo Independente do Tômbwa (1999-07-25): awarded 3-0, Independente dns
+- decidido fora de campo — Petro do Huambo Independente do Tômbwa (1999-07-25): awarded 3-0, Independente dns on Aug 8 nor on Aug 11
 - abandonado/suspenso, sem valer — Sagrada Esperança Bravos do Maqui (1999-10-31): abandoned at 0-1 in 80' due to bad weather
 
 ### 2000
 
 - ogol: 155 jogos casados (edição 142695 do ogol, 169 jogos)
-- tabela publicada x jogos — ango00:14: Sagrada Esperança tabela [26, 9, 6, 11, 21, 30] jogos [26, 9, 7, 10, 21, 30] — a Wikipédia traz [25, 9, 6, 10, 21, 30]
-- tabela publicada x jogos — ango00:14: Sporting do Bié tabela [26, 5, 3, 18, 20, 50] jogos [26, 5, 4, 17, 20, 50] — a Wikipédia traz [25, 5, 3, 17, 20, 50]
+- tabela publicada x jogos — ango00:14: Sagrada Esperança tabela [26, 9, 6, 11, 21, 30] jogos [25, 9, 6, 10, 21, 30] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
+- tabela publicada x jogos — ango00:14: Sporting do Bié tabela [26, 5, 3, 18, 20, 50] jogos [25, 5, 3, 17, 20, 50] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - data diferente no ogol — Sagrada Esperança x 1º de Agosto: RSSSF 2000-03-25, ogol 2000-03-18; fica a da RSSSF
 - data diferente no ogol — 1º de Agosto x Interclube: RSSSF 2000-04-09, ogol 2000-04-01; fica a da RSSSF
 - data diferente no ogol — Petro de Luanda x Petro do Huambo: RSSSF 2000-04-08, ogol 2000-04-01; fica a da RSSSF
@@ -262,7 +262,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - ogol: 180 jogos casados (edição 872 do ogol, 182 jogos)
 - data diferente no ogol — 1º de Maio x Sporting do Bié: RSSSF 2005-08-07, ogol 2005-08-03; fica a da RSSSF
 - decidido fora de campo — Sagrada Esperança Atlético do Namibe (2005-04-10): awarded 3-0; Sonangol dns
-- decidido fora de campo — 1º de Agosto Sagrada Esperança (2005-06-25): awarded 3-0; originally 1-1, Sagrada
+- decidido fora de campo — 1º de Agosto Sagrada Esperança (2005-06-25): awarded 3-0; originally 1-1, Sagrada Esperança fielded ineligible player
 - decidido fora de campo — 1º de Agosto Sporting do Bié (2005-07-23): awarded 3-0; Sporting Bié dns
 
 ### 2006
@@ -281,7 +281,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - tabela publicada x jogos — ango07:35: Desportivo da Huíla tabela [26, 10, 8, 8, 26, 25] jogos [26, 10, 8, 8, 25, 24] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - data diferente no ogol — Santos de Luanda x Petro de Luanda: RSSSF 2007-03-14, ogol 2007-03-18; fica a da RSSSF
 - data diferente no ogol — Desportivo da Huíla x Interclube: RSSSF 2007-03-14, ogol 2007-03-18; fica a da RSSSF
-- não jogado — ASA de Luanda 1º de Agosto (2007-07-14): not played due to light Jul 15]                                       failure; award of 0-3
+- não jogado — ASA de Luanda 1º de Agosto (2007-07-14): not played due to light failure; award of 0-3 revoked
 
 ### 2008
 
@@ -320,7 +320,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 - ogol: 237 jogos casados (edição 20746 do ogol, 240 jogos)
 - data diferente no ogol — 1º de Agosto x Petro de Luanda: RSSSF 2011-05-11, ogol 2011-05-07; fica a da RSSSF
-- decidido fora de campo — Académica do Lobito Académica do Soyo (2011-05-29): awarded 0-3; originally 1-0; Acad.
+- decidido fora de campo — Académica do Lobito Académica do Soyo (2011-05-29): awarded 0-3; originally 1-0; Acad. Lobito fielded ineligible player
 - decidido fora de campo — Recreativo do Libolo Académica do Lobito (2011-06-11): awarded 3-0; originally 2-0; Acad. Lobito fielded ineligible player
 - decidido fora de campo — Académica do Lobito Petro de Luanda (2011-06-19): awarded 0-3; originally 1-3; Acad. Lobito fielded ineligible player
 
@@ -341,11 +341,11 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 ### 2014
 
 - ogol: 238 jogos casados (edição 67132 do ogol, 240 jogos)
-- decidido fora de campo — Sporting de Cabinda União do Uíge (2014-05-24): awarded 3-0; originally 1-1
+- decidido fora de campo — Sporting de Cabinda União do Uíge (2014-05-24): awarded 3-0; originally 1-1 União fielded ineligible player
 - decidido fora de campo — Sagrada Esperança Benfica do Lubango (2014-06-14): awarded 3-0, Benfica dns
 - decidido fora de campo — União do Uíge Petro de Luanda (2014-07-30): awarded 0-3; originally 2-0, União fielded ineligible player
-- decidido fora de campo — Progresso do Sambizanga União do Uíge (2014-08-24): awarded 3-0; originally 1-1,
-- decidido fora de campo — União do Uíge Recreativo da Caála (2014-08-28): awarded 0-3; originally 0-0,
+- decidido fora de campo — Progresso do Sambizanga União do Uíge (2014-08-24): awarded 3-0; originally 1-1, União fielded ineligible player
+- decidido fora de campo — União do Uíge Recreativo da Caála (2014-08-28): awarded 0-3; originally 0-0, União fielded ineligible player
 
 ### 2015
 
@@ -378,7 +378,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 - ogol: 240 jogos casados (edição 103877 do ogol, 240 jogos)
 - decidido fora de campo — Progresso da Lunda Sul Progresso do Sambizanga (2017-08-29): awarded 0-3; Lunda Sul dns
-- decidido fora de campo — Recreativo da Caála Interclube (2017-10-01): awarded 0-3; Caála dns for financial
+- decidido fora de campo — Recreativo da Caála Interclube (2017-10-01): awarded 0-3; Caála dns for financial reasons
 
 ### 2018
 
@@ -445,41 +445,41 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 
 - ogol: 236 jogos casados (edição 149664 do ogol, 240 jogos)
 - data diferente no ogol — Académica do Lobito x Sporting de Cabinda: RSSSF 2021-02-20, ogol 2021-02-24; fica a da RSSSF
-- decidido fora de campo — Cuando Cubango Ferrovia do Huambo (2020-12-27): awarded 3-0; originally 1-1,
-- decidido fora de campo — Desportivo da Huíla Ferrovia do Huambo (2021-01-03): awarded 3-0; originally 2-2,
-- decidido fora de campo — Ferrovia do Huambo Sagrada Esperança (2021-01-10): awarded 0-3; originally 1-0,
-- decidido fora de campo — Bravos do Maqui Ferrovia do Huambo (2021-01-16): awarded 3-0; originally 0-0,
-- decidido fora de campo — Ferrovia do Huambo Recreativo do Libolo (2021-01-20): awarded 0-3; originally 1-0,
+- decidido fora de campo — Cuando Cubango Ferrovia do Huambo (2020-12-27): awarded 3-0; originally 1-1, Ferrovia fielded ineligible player
+- decidido fora de campo — Desportivo da Huíla Ferrovia do Huambo (2021-01-03): awarded 3-0; originally 2-2, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo Sagrada Esperança (2021-01-10): awarded 0-3; originally 1-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Bravos do Maqui Ferrovia do Huambo (2021-01-16): awarded 3-0; originally 0-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo Recreativo do Libolo (2021-01-20): awarded 0-3; originally 1-0, Ferrovia fielded ineligible player
 - decidido fora de campo — Baixa de Cassanje Ferrovia do Huambo (2021-01-23): awarded 3-0; originally 2-1, Ferrovia fielded ineligible player
 - decidido fora de campo — Bravos do Maqui Desportivo da Huíla (2021-03-20): awarded 3-0, Huíla dns
 - decidido fora de campo — Ferrovia do Huambo Santa Rita de Cássia (2021-01-31): awarded 0-3; originally 1-0, Ferrovia fielded ineligible player
-- decidido fora de campo — Ferrovia do Huambo Wiliete (2021-02-07): awarded 0-3; originally 2-0,
-- decidido fora de campo — Recreativo da Caála Ferrovia do Huambo (2021-02-14): awarded 3-0; originally 2-0,
-- decidido fora de campo — Santa Rita de Cássia Bravos do Maqui (2021-02-17): awarded 0-3; not played due to positive
-- decidido fora de campo — Ferrovia do Huambo Progresso do Sambizanga (2021-02-17): awarded 0-3; originally 0-0,
+- decidido fora de campo — Ferrovia do Huambo Wiliete (2021-02-07): awarded 0-3; originally 2-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Recreativo da Caála Ferrovia do Huambo (2021-02-14): awarded 3-0; originally 2-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Santa Rita de Cássia Bravos do Maqui (2021-02-17): awarded 0-3; not played due to positive test Santa Rita player on Covid-19
+- decidido fora de campo — Ferrovia do Huambo Progresso do Sambizanga (2021-02-17): awarded 0-3; originally 0-0, Ferrovia fielded ineligible player
 - decidido fora de campo — Académica do Lobito Sporting de Cabinda (2021-02-20): awarded 3-0; Sporting Cabinda dns
-- decidido fora de campo — Ferrovia do Huambo Académica do Lobito (2021-02-28): awarded 0-3; originally 1-0,
-- decidido fora de campo — Ferrovia do Huambo 1º de Agosto (2021-03-14): awarded 0-3; originally 1-2,
-- decidido fora de campo — Ferrovia do Huambo Cuando Cubango (2021-04-25): awarded 0-3; originally 2-1,
+- decidido fora de campo — Ferrovia do Huambo Académica do Lobito (2021-02-28): awarded 0-3; originally 1-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo 1º de Agosto (2021-03-14): awarded 0-3; originally 1-2, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo Cuando Cubango (2021-04-25): awarded 0-3; originally 2-1, Ferrovia fielded ineligible player
 - decidido fora de campo — Ferrovia do Huambo Desportivo da Huíla (2021-05-01): awarded 0-3; originally 2-3, Ferrovia fielded ineligible player
-- decidido fora de campo — Sagrada Esperança Ferrovia do Huambo (2021-05-08): awarded 3-0; originally 1-0,
-- decidido fora de campo — Ferrovia do Huambo Bravos do Maqui (2021-05-12): awarded 0-3; originally 2-0,
-- decidido fora de campo — Recreativo do Libolo Ferrovia do Huambo (2021-05-15): awarded 3-0; originally 1-0,
-- decidido fora de campo — Ferrovia do Huambo Baixa de Cassanje (2021-05-23): awarded 0-3; originally 1-0,
-- decidido fora de campo — Cuando Cubango Recreativo do Libolo (2021-07-06): awarded 3-0, Rec. Libolo refused to play after
-- decidido fora de campo — Santa Rita de Cássia Ferrovia do Huambo (2021-05-30): awarded 3-0; originally 1-0,
-- decidido fora de campo — Ferrovia do Huambo Interclube (2021-06-06): awarded 0-3; originally 0-2,
+- decidido fora de campo — Sagrada Esperança Ferrovia do Huambo (2021-05-08): awarded 3-0; originally 1-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo Bravos do Maqui (2021-05-12): awarded 0-3; originally 2-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Recreativo do Libolo Ferrovia do Huambo (2021-05-15): awarded 3-0; originally 1-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo Baixa de Cassanje (2021-05-23): awarded 0-3; originally 1-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Cuando Cubango Recreativo do Libolo (2021-07-06): awarded 3-0, Rec. Libolo refused to play after Cuando Cubango did not provide valid Covid-19 protocol
+- decidido fora de campo — Santa Rita de Cássia Ferrovia do Huambo (2021-05-30): awarded 3-0; originally 1-0, Ferrovia fielded ineligible player
+- decidido fora de campo — Ferrovia do Huambo Interclube (2021-06-06): awarded 0-3; originally 0-2, Ferrovia fielded ineligible player
 - decidido fora de campo — Wiliete Ferrovia do Huambo (2021-06-13): awarded 3-0; originally 0-0, Ferrovia fielded ineligible player
-- decidido fora de campo — Ferrovia do Huambo Recreativo da Caála (2021-06-20): awarded 0-3; originally 1-2,
+- decidido fora de campo — Ferrovia do Huambo Recreativo da Caála (2021-06-20): awarded 0-3; originally 1-2, Ferrovia fielded ineligible player
 - decidido fora de campo — Sporting de Cabinda Progresso do Sambizanga (2021-06-20): awarded 3-0, Progresso dns
 - decidido fora de campo — Progresso do Sambizanga Ferrovia do Huambo (2021-06-26): awarded 3-0; originally 2-2, Ferrovia fielded ineligible player
-- decidido fora de campo — Ferrovia do Huambo Petro de Luanda (2021-06-30): awarded 0-3; originally 0-2,
+- decidido fora de campo — Ferrovia do Huambo Petro de Luanda (2021-06-30): awarded 0-3; originally 0-2, Ferrovia fielded ineligible player
 
 ### 2021/22
 
 - ogol: 240 jogos casados (edição 158412 do ogol, 240 jogos)
 - placar diferente no ogol — Académica do Lobito x Bravos do Maqui (2022-02-19): RSSSF 3-2, ogol 3-1; fica o da RSSSF
-- decidido fora de campo — Desportivo da Huíla Progresso do Sambizanga (2021-10-03): awarded 3-0; abandoned at 0-0 in 9';
+- decidido fora de campo — Desportivo da Huíla Progresso do Sambizanga (2021-10-03): awarded 3-0; abandoned at 0-0 in 9'; Progresso only had 6 players
 - não jogado — Sporting de Cabinda Recreativo do Libolo (2021-11-06): award of 3-0 revoked
 - decidido fora de campo — Académica do Lobito Sporting de Cabinda (2021-11-20): awarded 3-0, Sporting de Cabinda dns
 - decidido fora de campo — Sporting de Cabinda Sporting de Benguela (2021-12-09): awarded 3-0, Sporting Benguela dns
@@ -497,7 +497,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - anulado — Cuando Cubango 0-0 Académica do Lobito (2022-10-02): annulled; o Cuando Cubango desistiu; todos os seus resultados foram anulados
 - anulado — Sagrada Esperança 1-0 Cuando Cubango (2022-12-01): annulled; o Cuando Cubango desistiu; todos os seus resultados foram anulados
 - anulado — Wiliete 3-1 Cuando Cubango (2022-10-16): annulled; o Cuando Cubango desistiu; todos os seus resultados foram anulados
-- anulado — Interclube Cuando Cubango (2022-10-22): annulled; originally awarded 3-0;; o Cuando Cubango desistiu; todos os seus resultados foram anulados
+- anulado — Interclube Cuando Cubango (2022-10-22): annulled; originally awarded 3-0; Cuando Cubango dns; o Cuando Cubango desistiu; todos os seus resultados foram anulados
 - anulado — Cuando Cubango 1-1 Escolinha Isaac (2022-10-30): annulled; o Cuando Cubango desistiu; todos os seus resultados foram anulados
 - anulado — Cuando Cubango 1-0 Bravos do Maqui (2022-11-06): annulled; o Cuando Cubango desistiu; todos os seus resultados foram anulados
 - anulado — Santa Rita de Cássia 0-3 Cuando Cubango (2022-11-12): annulled; o Cuando Cubango desistiu; todos os seus resultados foram anulados
@@ -517,7 +517,7 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - ogol: 206 jogos casados (edição 179555 do ogol, 210 jogos)
 - placar diferente no ogol — Bravos do Maqui x Sporting de Cabinda (2023-11-18): RSSSF 2-1, ogol 1-2; fica o da RSSSF
 - placar diferente no ogol — Sporting de Cabinda x Académica do Lobito (2024-03-20): RSSSF 1-1, ogol 2-1; fica o da RSSSF
-- decidido fora de campo — 1º de Agosto Petro de Luanda (2023-10-29): awarded 0-3; originally 1-1,
+- decidido fora de campo — 1º de Agosto Petro de Luanda (2023-10-29): awarded 0-3; originally 1-1, Primeiro de Agosto fielded ineligible player
 - abandonado/suspenso, sem valer — Kabuscorp Desportivo da Huíla (2023-11-17): abandoned at 0-0 in 53' due to power cuts
 - decidido fora de campo — Sporting de Cabinda Santa Rita de Cássia (2023-12-02): awarded 0-3; Sporting de Cabinda dns
 - decidido fora de campo — Desportivo da Lunda Sul Sporting de Cabinda (2024-01-09): awarded 3-0; Sporting de Cabinda dns
@@ -531,8 +531,8 @@ Gerado por `python coleta/ang-1/importar.py`. Pacote em `data/coleta/ang-1/pacot
 - ogol: 240 jogos casados (edição 189548 do ogol, 240 jogos)
 - abandonado/suspenso, sem valer — Desportivo da Lunda Sul Petro de Luanda (2025-02-08): abandoned at 0-1 at half-time due to heavy rain
 - decidido fora de campo — Desportivo da Lunda Sul Carmona (2025-03-15): awarded 3-0, Carmona dns
-- abandonado/suspenso, sem valer — Carmona Escolinha Isaac (2025-05-03): abandoned at 0-0 in 34' due
-- abandonado/suspenso, sem valer — Santa Rita de Cássia Interclube (2025-05-11): abandoned at 0-1 in 36' due to
+- abandonado/suspenso, sem valer — Carmona Escolinha Isaac (2025-05-03): abandoned at 0-0 in 34' due to heavy rain
+- abandonado/suspenso, sem valer — Santa Rita de Cássia Interclube (2025-05-11): abandoned at 0-1 in 36' due to heavy rain
 
 ### 2025/26
 

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 110, de 1915/16 a 2025/26; 41 sem jogos.
-- **Jogos:** 11736 (11702 com placar); **gols:** 25105; **gols com autor:** 17 (0%); **cartões:** 0.
+- **Jogos:** 11738 (11702 com placar); **gols:** 25105; **gols com autor:** 17 (0%); **cartões:** 0.
 - **Clubes:** 99; **artilheiros:** 69 edições com artilheiro (77 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1161 linhas.
-- **No banco:** sim; **último commit do pacote:** fa64f1cd.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** 1ª divisão marroquina (hoje Botola Pro) de 1915/16 a 2025/26, com a era colonial (campeonato da USFSA e, desde 1922/23, da Liga do Marrocos), que a federação marroquina conta no palmarès. Sem 1955/56 (sem competição) e sem a "Ligue libre" (1946-1956, liga paralela dos clubes marroquinos); 1942/43 (abandonado) entra sem campeão. Pontos 3-2-1 (vitória, empate, derrota) até 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -51,8 +51,8 @@ Pontos: 3-2-1 (vitória, empate, derrota) até 1994/95, como as tabelas da RSSSF
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 35.
-- **Edições com alguma tabela divergente** (20; motivo no relatório, na edição): 1933/34, 1941/42, 1947/48, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1965/66, 1966/67, 1967/68, 1980/81, 1989/90, 1999/00, 2003/04, 2008/09, 2010/11.
+- **Edições em que todas as tabelas fecham com os jogos:** 36.
+- **Edições com alguma tabela divergente** (19; motivo no relatório, na edição): 1941/42, 1947/48, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1965/66, 1966/67, 1967/68, 1980/81, 1989/90, 1999/00, 2003/04, 2008/09, 2010/11.
 - **Edições sem tabela para conferir** (55): 1915/16, 1916/17, 1917/18, 1918/19, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1931/32, 1932/33, 1939/40, 1940/41, 1942/43, 1943/44, 1944/45, 1945/46, 1948/49, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1991/92, 1992/93, 1993/94, 1994/95.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1910s | 5 | 9 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 10 | 17 | 94% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 10 | 431 | 99% | 0% | 91% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 10 | 433 | 98% | 0% | 91% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 10 | 536 | 97% | 0% | 84% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 9 | 803 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1638 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -473,7 +473,7 @@ Registradas em `coleta/mar-1/explicacoes.py`; cada uma também aparece no relat�
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 22)
 
-- **1933/34:** dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª) e ficam de fora, como no ven-1; por isso esses quatro clubes têm um jogo e um empate a menos que a tabela
+- **1933/34:** dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª): entram como empate sem placar (resultado especial "emp", RC5-084)
 - **1954/55:** a tabela é a publicada na época, que a própria RSSSF diz estar "cheia de absurdos" (as linhas não fecham com o sistema 3-2-1); entra como está, só como classificação
 - **1959/60:** Kénitra, FAR e Raja terminaram empatados em pontos; o triangular do título virou um jogo só (KAC Kénitra 3-1 FAR), porque o Raja se recusou a jogar, dizendo que o título era dele pelo goal average
 - **1959/60:** a tabela de confrontos e a tabela final da página não concordam em alguns resultados (vitórias, empates e derrotas diferentes com os mesmos gols, o que indica pontos dados fora de campo ou erro de digitação numa das duas); não há terceira fonte para esses anos (os artigos da Wikipédia são só esboços). Os jogos são os da tabela de confrontos; a classificação é a tabela publicada

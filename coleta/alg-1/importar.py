@@ -82,7 +82,7 @@ def id_edicao(e: Edicao) -> str:
 
 
 def especial(esp: str) -> str:
-    return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p"}.get(esp, "")
+    return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p", "emp": "emp"}.get(esp, "")
 
 
 def wiki_por_clube(e: Edicao) -> dict[str, list[int]]:
@@ -353,6 +353,11 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
+            elif x and j["esp"] == "awd" and j["gm"] is None:   # derrota dada aos dois ("awarded 0-3 against both")
+                obs.append("decidido fora de campo")
+            if j["esp"] == "emp":   # "A drw B": empate sem placar conhecido (RC5-084)
+                obs.append("empate sem placar conhecido (a página diz só que foi empate)")
+                gm = gv = None
             if j["esp"] == "abd":
                 obs.append(f"abandonado ou suspenso{f' com {x.gm}-{x.gv}' if x and x.gm is not None else ''}; não vale na tabela")
                 gm = gv = None

@@ -32,7 +32,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 | 1930/31 | 6 | 6 (6) | 20 | 0 | 0 / 0 | Stade Marocain | jogos incompletos (só o mata-mata final) |
 | 1931/32 | 14 | 11 (11) | 47 | 0 | 0 / 0 | US Marocaine | jogos incompletos (dois grupos com os resultados conhecidos e a final) |
 | 1932/33 | 8 | 29 (29) | 110 | 0 | 0 / 0 | US Marocaine | jogos incompletos (resultados conhecidos; classificação em 20/02 com jogos e pontos) |
-| 1933/34 | 10 | 61 (61) | 223 | 0 | 0 / 1 | US Marocaine | pontos corridos |
+| 1933/34 | 10 | 63 (63) | 223 | 0 | 1 / 0 | US Marocaine | pontos corridos |
 | 1934/35 | 8 | 55 (55) | 213 | 0 | 1 / 0 | US Marocaine | pontos corridos |
 | 1935/36 | 8 | 58 (58) | 186 | 0 | 1 / 0 | Olympique Marocain | pontos corridos + desempate + mata-mata |
 | 1936/37 | 8 | 57 (57) | 235 | 0 | 1 / 0 | Olympique Marocain | pontos corridos + desempate |
@@ -213,11 +213,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 ### 1933/34
 
-- dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª) e ficam de fora, como no ven-1; por isso esses quatro clubes têm um jogo e um empate a menos que a tabela
-- tabela publicada x jogos — maro34:108: Racing Casablanca tabela [14, 6, 5, 3, 24, 17] jogos [13, 6, 4, 3, 24, 17] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — maro34:108: SA Marrakech tabela [14, 5, 3, 6, 27, 32] jogos [13, 5, 2, 6, 27, 32] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — maro34:108: ASPTT Casablanca tabela [14, 5, 1, 8, 19, 30] jogos [13, 5, 0, 8, 19, 30] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — maro34:108: Roches Noires tabela [14, 2, 5, 7, 17, 29] jogos [13, 2, 4, 7, 17, 29] — faltam 1 jogo(s) do clube na fonte dos jogos
+- dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª): entram como empate sem placar (resultado especial "emp", RC5-084)
 - W.O./pontos para o visitante — Olympique Marocain US Marocaine (s/d): lt
 - W.O./pontos para o visitante — USA Casablanca Stade Marocain (s/d): lt
 - W.O./pontos para o mandante — Roches Noires US Marocaine (1934-04-01): bt
@@ -625,7 +621,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 
 - tabela publicada x jogos — maro04:15: Raja Casablanca tabela [30, 15, 11, 4, 36, 18] jogos [30, 14, 12, 4, 36, 18] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — maro04:15: RS Settat tabela [30, 6, 9, 15, 15, 28] jogos [30, 6, 10, 14, 15, 28] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- decidido fora de campo — Raja Casablanca RS Settat (2003-10-26): awarded 0-0 win to Raja; RS Settat
+- decidido fora de campo — Raja Casablanca RS Settat (2003-10-26): awarded 0-0 win to Raja; RS Settat forfeited due to player strike
 
 ### 2004/05
 
@@ -639,7 +635,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 - placar diferente no ogol — IZ Khémisset x Union Touarga (2005-09-04): RSSSF 1-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Olympic Safi x Raja Casablanca (2006-05-28): RSSSF 3-2, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Olympic Safi x Union Touarga (2006-06-07): RSSSF 0-1, ogol 1-0; fica o da RSSSF
-- decidido fora de campo — Union Touarga IZ Khémisset (2006-02-08): awarded 0-2; US Touarga dns;
+- decidido fora de campo — Union Touarga IZ Khémisset (2006-02-08): awarded 0-2; US Touarga dns; 2 points deducted
 
 ### 2006/07
 
@@ -678,7 +674,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 - placar diferente no ogol — MAS Fès x Moghreb Tétouan (2009-03-22): RSSSF 2-2, ogol 0-1; fica o da RSSSF
 - data diferente no ogol — IZ Khémisset x DH El Jadida: RSSSF 2009-05-10, ogol 2009-05-02; fica a da RSSSF
 - decidido fora de campo — Wydad Casablanca OC Khouribga (2008-09-28): awarded 0-1, originally 1-0
-- decidido fora de campo — JS Massira DH El Jadida (2008-11-09): awarded 0-1; JS El Massira
+- decidido fora de campo — JS Massira DH El Jadida (2008-11-09): awarded 0-1; JS El Massira dns and have 2 points deducted
 
 ### 2009/10
 
@@ -710,7 +706,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 - ogol: 240 jogos casados (edição 62291 do ogol, 240 jogos)
 - placar diferente no ogol — MAS Fès x Kawkab Marrakech (2013-11-08): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - decidido fora de campo — DH El Jadida Chabab Rif Hoceima (2013-12-02): awarded 3-0; originally 2-1, CRA used 4 foreign players
-- decidido fora de campo — OC Khouribga FUS Rabat (2013-12-08): awarded 0-3; originally 1-1, OCK
+- decidido fora de campo — OC Khouribga FUS Rabat (2013-12-08): awarded 0-3; originally 1-1, OCK did not provide for television transmission
 - decidido fora de campo — Wydad Fès OC Khouribga (2014-03-07): awarded 3-0
 
 ### 2014/15

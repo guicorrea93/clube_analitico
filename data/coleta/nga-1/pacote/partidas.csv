@@ -94,26 +94,27 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0093,1998,Fase única,,12,1998-04-04,,Plateau United,Bendel Insurance,2,1,,,,,,,RSSSF,rsssf:nig98:181,,
 1998-0094,1998,Fase única,,12,1998-04-04,,Kwara United,Gombe United,2,1,,,,,,,RSSSF,rsssf:nig98:182,,
 1998-0095,1998,Fase única,,12,1998-04-04,,Enugu Rangers,El-Kanemi Warriors,2,1,,,,,,,RSSSF,rsssf:nig98:183,,
-1998-0096,1998,Fase única,,13,1998-04-11,,Katsina United,Kano Pillars,0,2,,,,,,,RSSSF,rsssf:nig98:187,,
-1998-0097,1998,Fase única,,14,1998-04-18,,Julius Berger,Heartland,1,0,,,,,,,RSSSF,rsssf:nig98:190,,
-1998-0098,1998,Fase única,,14,1998-04-18,,Kano Pillars,Udoji United,2,0,,,,,,,RSSSF,rsssf:nig98:192,,
-1998-0099,1998,Fase única,,14,1998-04-18,,Kwara United,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig98:195,,
-1998-0100,1998,Fase única,,14,1998-04-18,,Enyimba,NITEL Vasco,1,0,,,,,,,RSSSF,rsssf:nig98:196,,
-1998-0101,1998,Fase única,,15,1998-04-25,,Katsina United,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig98:199,,
-1998-0102,1998,Fase única,,16,1998-05-02,,Shooting Stars,Udoji United,1,0,,,,,,,RSSSF,rsssf:nig98:205,,
-1998-0103,1998,Fase única,,16,1998-05-02,,Jasper United,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig98:206,,
-1998-0104,1998,Fase única,,16,1998-05-02,,Julius Berger,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig98:207,,
-1998-0105,1998,Fase única,,16,1998-05-02,,Kano Pillars,NITEL Vasco,4,2,,,,,,,RSSSF,rsssf:nig98:208,,
-1998-0106,1998,Fase única,,16,1998-05-02,,Heartland,Sharks,2,1,,,,,,,RSSSF,rsssf:nig98:209,,
-1998-0107,1998,Fase única,,16,1998-05-02,,Gombe United,Dolphin,3,0,,,,,,,RSSSF,rsssf:nig98:211,,
-1998-0108,1998,Fase única,,16,1998-05-02,,BCC Lions,Heartland,1,1,,,,,,,RSSSF,rsssf:nig98:212,,
-1998-0109,1998,Fase única,,17,1998-05-09,,Enugu Rangers,Sharks,2,0,,,,,,,RSSSF,rsssf:nig98:215,,
-1998-0110,1998,Fase única,,17,1998-05-09,,El-Kanemi Warriors,BCC Lions,1,0,,,,,,,RSSSF,rsssf:nig98:216,,
-1998-0111,1998,Fase única,,17,1998-05-09,,NITEL Vasco,Gombe United,0,0,,,,,,,RSSSF,rsssf:nig98:217,,
-1998-0112,1998,Fase única,,17,1998-05-09,,Bendel Insurance,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig98:218,,
-1998-0113,1998,Fase única,,17,1998-05-09,,Plateau United,Julius Berger,0,0,,,,,,,RSSSF,rsssf:nig98:219,,
-1998-0114,1998,Fase única,,17,1998-05-09,,Heartland,Kano Pillars,4,2,,,,,,,RSSSF,rsssf:nig98:220,,
-1998-0115,1998,Fase única,,17,1998-05-09,,Udoji United,Katsina United,3,1,,,,,,,RSSSF,rsssf:nig98:221,,
+1998-0096,1998,Fase única,,13,1998-04-11,,NITEL Vasco,Julius Berger,,,,,emp,,,,RSSSF,rsssf:nig98:186,,empate sem placar conhecido (a página diz só que foi empate)
+1998-0097,1998,Fase única,,13,1998-04-11,,Katsina United,Kano Pillars,0,2,,,,,,,RSSSF,rsssf:nig98:187,,
+1998-0098,1998,Fase única,,14,1998-04-18,,Julius Berger,Heartland,1,0,,,,,,,RSSSF,rsssf:nig98:190,,
+1998-0099,1998,Fase única,,14,1998-04-18,,Kano Pillars,Udoji United,2,0,,,,,,,RSSSF,rsssf:nig98:192,,
+1998-0100,1998,Fase única,,14,1998-04-18,,Kwara United,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig98:195,,
+1998-0101,1998,Fase única,,14,1998-04-18,,Enyimba,NITEL Vasco,1,0,,,,,,,RSSSF,rsssf:nig98:196,,
+1998-0102,1998,Fase única,,15,1998-04-25,,Katsina United,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig98:199,,
+1998-0103,1998,Fase única,,16,1998-05-02,,Shooting Stars,Udoji United,1,0,,,,,,,RSSSF,rsssf:nig98:205,,
+1998-0104,1998,Fase única,,16,1998-05-02,,Jasper United,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig98:206,,
+1998-0105,1998,Fase única,,16,1998-05-02,,Julius Berger,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig98:207,,
+1998-0106,1998,Fase única,,16,1998-05-02,,Kano Pillars,NITEL Vasco,4,2,,,,,,,RSSSF,rsssf:nig98:208,,
+1998-0107,1998,Fase única,,16,1998-05-02,,Heartland,Sharks,2,1,,,,,,,RSSSF,rsssf:nig98:209,,
+1998-0108,1998,Fase única,,16,1998-05-02,,Gombe United,Dolphin,3,0,,,,,,,RSSSF,rsssf:nig98:211,,
+1998-0109,1998,Fase única,,16,1998-05-02,,BCC Lions,Heartland,1,1,,,,,,,RSSSF,rsssf:nig98:212,,
+1998-0110,1998,Fase única,,17,1998-05-09,,Enugu Rangers,Sharks,2,0,,,,,,,RSSSF,rsssf:nig98:215,,
+1998-0111,1998,Fase única,,17,1998-05-09,,El-Kanemi Warriors,BCC Lions,1,0,,,,,,,RSSSF,rsssf:nig98:216,,
+1998-0112,1998,Fase única,,17,1998-05-09,,NITEL Vasco,Gombe United,0,0,,,,,,,RSSSF,rsssf:nig98:217,,
+1998-0113,1998,Fase única,,17,1998-05-09,,Bendel Insurance,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig98:218,,
+1998-0114,1998,Fase única,,17,1998-05-09,,Plateau United,Julius Berger,0,0,,,,,,,RSSSF,rsssf:nig98:219,,
+1998-0115,1998,Fase única,,17,1998-05-09,,Heartland,Kano Pillars,4,2,,,,,,,RSSSF,rsssf:nig98:220,,
+1998-0116,1998,Fase única,,17,1998-05-09,,Udoji United,Katsina United,3,1,,,,,,,RSSSF,rsssf:nig98:221,,
 1999-0001,1999,Primeira fase,,1,1999-01-24,,Wikki Tourists,Julius Berger,2,1,,,,,,,RSSSF,rsssf:nig99:43,,
 1999-0002,1999,Primeira fase,,1,1999-01-24,,Lobi Stars,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig99:44,,inferred
 1999-0003,1999,Primeira fase,,1,1999-01-24,,Dolphin,Shooting Stars,0,1,,,,,,,RSSSF,rsssf:nig99:45,,"inferred, played later"
@@ -391,7 +392,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0089,2000,Primeira fase,,12,,,Plateau United,Gombe United,1,0,,,,,,,RSSSF,rsssf:nig00:163,,inferred
 2000-0090,2000,Primeira fase,,12,,,Kwara Stars,Ifeanyi Ubah,1,0,,,,,,,RSSSF,rsssf:nig00:164,,inferred
 2000-0091,2000,Primeira fase,,12,,,Udoji United,Kwara United,1,0,,,,,,,RSSSF,rsssf:nig00:165,,inferred
-2000-0092,2000,Primeira fase,,12,,,Wikki Tourists,Sharks,2,0,,,,,,,RSSSF,rsssf:nig00:166,,played later; inferred;
+2000-0092,2000,Primeira fase,,12,,,Wikki Tourists,Sharks,2,0,,,,,,,RSSSF,rsssf:nig00:166,,played later; inferred; could also be 1-0
 2000-0093,2000,Primeira fase,,13,2000-03-08,,Julius Berger,Udoji United,2,0,,,,,,,RSSSF,rsssf:nig00:173,,
 2000-0094,2000,Primeira fase,,13,2000-03-08,,Kwara United,Kwara Stars,1,0,,,,,,,RSSSF,rsssf:nig00:174,,
 2000-0095,2000,Primeira fase,,13,2000-03-08,,Lobi Stars,Enyimba,2,1,,,,,,,RSSSF,rsssf:nig00:175,,
@@ -486,7 +487,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0184,2000,Primeira fase,,30,2000-05-31,,Kwara United,Udoji United,1,2,,,,,,,RSSSF,rsssf:nig00:355,,
 2000-0185,2000,Primeira fase,,30,2000-06-28,,Jigawa Golden Stars,Enyimba,3,0,,,,,,,RSSSF,rsssf:nig00:360,,
 2000-0186,2000,Primeira fase,,31,2000-06-03,,Kwara Stars,Kwara United,1,0,,,,,,,RSSSF,rsssf:nig00:366,,
-2000-0187,2000,Primeira fase,,32,2000-06-14,,Ifeanyi Ubah,Plateau United,0,3,,,awd,,,,RSSSF,rsssf:nig00:378,,decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide Austin
+2000-0187,2000,Primeira fase,,32,2000-06-14,,Ifeanyi Ubah,Plateau United,0,3,,,awd,,,,RSSSF,rsssf:nig00:378,,decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide Austin -  Jasper United    and Ereku David not considered eligible for Gabro
 2000-0188,2000,Primeira fase,,32,2000-06-14,,Kwara United,Wikki Tourists,0,1,,,,,,,RSSSF,rsssf:nig00:380,,
 2000-0189,2000,Primeira fase,,32,2000-06-14,,Lobi Stars,Bendel Insurance,3,0,,,,,,,RSSSF,rsssf:nig00:382,,
 2000-0190,2000,Primeira fase,,32,2000-06-14,,Enugu Rangers,Enyimba,2,2,,,,,,,RSSSF,rsssf:nig00:383,,
@@ -739,28 +740,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0227,2001,Fase única,,28,2001-06-03,,Gombe United,Jigawa Golden Stars,3,0,,,,,,,RSSSF,rsssf:nig01:469,,
 2001-0228,2001,Fase única,,29,2001-06-06,,Sharks,Wikki Tourists,0,0,,,,,,,RSSSF,rsssf:nig01:473,,reported also as 3-0 on Jun 11??
 2001-0229,2001,Fase única,,29,2001-06-09,,Julius Berger,Bendel Insurance,3,2,,,,,,,RSSSF,rsssf:nig01:475,,
-2001-0230,2001,Fase única,,29,2001-06-09,,Jigawa Golden Stars,Jasper United,4,0,,,,,,,RSSSF,rsssf:nig01:477,,
-2001-0231,2001,Fase única,,29,2001-06-10,,Ifeanyi Ubah,Katsina United,3,0,,,awd,,,,RSSSF,rsssf:nig01:479,,decidido fora de campo; awarded 3-0; Katsina dns
-2001-0232,2001,Fase única,,29,2001-06-10,,Gombe United,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig01:480,,
-2001-0233,2001,Fase única,,29,2001-06-10,,Nigerian Ports Authority,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig01:481,,
-2001-0234,2001,Fase única,,29,2001-06-10,,Heartland,Lobi Stars,1,1,,,,,,,RSSSF,rsssf:nig01:482,,reported as 1-0?
-2001-0235,2001,Fase única,,30,2001-06-17,,Jasper United,Ifeanyi Ubah,4,3,,,,,,,RSSSF,rsssf:nig01:486,,
-2001-0236,2001,Fase única,,30,2001-06-17,,Katsina United,El-Kanemi Warriors,0,1,,,,,,,RSSSF,rsssf:nig01:487,,
-2001-0237,2001,Fase única,,30,2001-06-17,,Plateau United,Sharks,2,0,,,,,,,RSSSF,rsssf:nig01:488,,
-2001-0238,2001,Fase única,,30,2001-06-17,,Wikki Tourists,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig01:489,,
-2001-0239,2001,Fase única,,30,2001-06-17,,Bendel Insurance,Heartland,3,0,,,,,,,RSSSF,rsssf:nig01:490,,
-2001-0240,2001,Fase única,,30,2001-06-17,,Lobi Stars,Gombe United,2,0,,,,,,,RSSSF,rsssf:nig01:491,,
-2001-0241,2001,Fase única,,30,2001-06-17,,Enugu Rangers,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig01:492,,
-2001-0242,2001,Fase única,,30,2001-06-18,,Enyimba,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig01:494,,
-2001-0243,2001,Fase única,B,30,2001-12-05,,Plateau United,Jasper United,,,,,wo,,,,RSSSF,rsssf:nig01:561,,vitória do Plateau United sem placar conhecido (a página diz só quem venceu)
-2001-0244,2001,Fase única,B,30,2001-12-05,,Jasper United,Bendel United,2,1,,,,,,,RSSSF,rsssf:nig01:562,,
-2001-0245,2001,Fase única,B,30,2001-12-05,,Plateau United,Bendel United,1,1,,,,,,,RSSSF,rsssf:nig01:563,,
-2001-0246,2001,Fase única,B,1,2001-07-03,,Gombe United,Enyimba,1,2,,,,,,,RSSSF,rsssf:nig01:590,,
-2001-0247,2001,Fase única,B,1,2001-07-03,,Nigerian Ports Authority,Enugu Rangers,1,1,,,,,,,RSSSF,rsssf:nig01:591,,
-2001-0248,2001,Fase única,B,2,2001-07-05,,Enugu Rangers,Gombe United,0,2,,,,,,,RSSSF,rsssf:nig01:594,,
-2001-0249,2001,Fase única,B,2,2001-07-05,,Nigerian Ports Authority,Enyimba,0,1,,,,,,,RSSSF,rsssf:nig01:595,,
-2001-0250,2001,Fase única,B,3,2001-07-08,,Enugu Rangers,Enyimba,0,1,,,,,,,RSSSF,rsssf:nig01:598,,
-2001-0251,2001,Fase única,B,3,2001-07-08,,Gombe United,Nigerian Ports Authority,1,2,,,,,,,RSSSF,rsssf:nig01:599,,
+2001-0230,2001,Fase única,,29,2001-06-09,,El-Kanemi Warriors,Plateau United,,,,,emp,,,,RSSSF,rsssf:nig01:476,,empate sem placar conhecido (a página diz só que foi empate); reported as 1-0??
+2001-0231,2001,Fase única,,29,2001-06-09,,Jigawa Golden Stars,Jasper United,4,0,,,,,,,RSSSF,rsssf:nig01:477,,
+2001-0232,2001,Fase única,,29,2001-06-10,,Ifeanyi Ubah,Katsina United,3,0,,,awd,,,,RSSSF,rsssf:nig01:479,,decidido fora de campo; awarded 3-0; Katsina dns
+2001-0233,2001,Fase única,,29,2001-06-10,,Gombe United,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig01:480,,
+2001-0234,2001,Fase única,,29,2001-06-10,,Nigerian Ports Authority,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig01:481,,
+2001-0235,2001,Fase única,,29,2001-06-10,,Heartland,Lobi Stars,1,1,,,,,,,RSSSF,rsssf:nig01:482,,reported as 1-0?
+2001-0236,2001,Fase única,,30,2001-06-17,,Jasper United,Ifeanyi Ubah,4,3,,,,,,,RSSSF,rsssf:nig01:486,,
+2001-0237,2001,Fase única,,30,2001-06-17,,Katsina United,El-Kanemi Warriors,0,1,,,,,,,RSSSF,rsssf:nig01:487,,
+2001-0238,2001,Fase única,,30,2001-06-17,,Plateau United,Sharks,2,0,,,,,,,RSSSF,rsssf:nig01:488,,
+2001-0239,2001,Fase única,,30,2001-06-17,,Wikki Tourists,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig01:489,,
+2001-0240,2001,Fase única,,30,2001-06-17,,Bendel Insurance,Heartland,3,0,,,,,,,RSSSF,rsssf:nig01:490,,
+2001-0241,2001,Fase única,,30,2001-06-17,,Lobi Stars,Gombe United,2,0,,,,,,,RSSSF,rsssf:nig01:491,,
+2001-0242,2001,Fase única,,30,2001-06-17,,Enugu Rangers,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig01:492,,
+2001-0243,2001,Fase única,,30,2001-06-18,,Enyimba,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig01:494,,
+2001-0244,2001,Fase única,B,30,2001-12-05,,Plateau United,Jasper United,,,,,wo,,,,RSSSF,rsssf:nig01:561,,vitória do Plateau United sem placar conhecido (a página diz só quem venceu)
+2001-0245,2001,Fase única,B,30,2001-12-05,,Jasper United,Bendel United,2,1,,,,,,,RSSSF,rsssf:nig01:562,,
+2001-0246,2001,Fase única,B,30,2001-12-05,,Plateau United,Bendel United,1,1,,,,,,,RSSSF,rsssf:nig01:563,,
+2001-0247,2001,Fase única,B,1,2001-07-03,,Gombe United,Enyimba,1,2,,,,,,,RSSSF,rsssf:nig01:590,,
+2001-0248,2001,Fase única,B,1,2001-07-03,,Nigerian Ports Authority,Enugu Rangers,1,1,,,,,,,RSSSF,rsssf:nig01:591,,
+2001-0249,2001,Fase única,B,2,2001-07-05,,Enugu Rangers,Gombe United,0,2,,,,,,,RSSSF,rsssf:nig01:594,,
+2001-0250,2001,Fase única,B,2,2001-07-05,,Nigerian Ports Authority,Enyimba,0,1,,,,,,,RSSSF,rsssf:nig01:595,,
+2001-0251,2001,Fase única,B,3,2001-07-08,,Enugu Rangers,Enyimba,0,1,,,,,,,RSSSF,rsssf:nig01:598,,
+2001-0252,2001,Fase única,B,3,2001-07-08,,Gombe United,Nigerian Ports Authority,1,2,,,,,,,RSSSF,rsssf:nig01:599,,
 2002-0001,2002,Fase única,,1,2002-12-16,,Heartland,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig02:48,,
 2002-0002,2002,Fase única,,1,2002-12-16,,Gombe United,Enyimba,0,2,,,,,,,RSSSF,rsssf:nig02:49,,
 2002-0003,2002,Fase única,,1,2002-12-16,,Julius Berger,Enugu Rangers,3,2,,,,,,,RSSSF,rsssf:nig02:50,,
@@ -845,8 +847,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0082,2002,Fase única,,13,2002-03-13,,Ifeanyi Ubah,Julius Berger,2,0,,,,,,,RSSSF,rsssf:nig02:177,,
 2002-0083,2002,Fase única,,14,2002-03-16,,Sharks,Yobe Desert Stars,2,0,,,,,,,RSSSF,rsssf:nig02:181,,
 2002-0084,2002,Fase única,,14,2002-03-16,,Jasper United,Bendel Insurance,1,1,,,,,,,RSSSF,rsssf:nig02:182,,
-2002-0085,2002,Fase única,,14,2002-03-16,,Heartland,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig02:183,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' after referee was
-2002-0086,2002,Fase única,,14,2002-03-16,,Enugu Rangers,Kano Pillars,3,1,,,,,,,RSSSF,rsssf:nig02:184,,attacked by Nationale fans following a red card]
+2002-0085,2002,Fase única,,14,2002-03-16,,Heartland,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig02:183,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' after referee was attacked by Nationale fans following a red card
+2002-0086,2002,Fase única,,14,2002-03-16,,Enugu Rangers,Kano Pillars,3,1,,,,,,,RSSSF,rsssf:nig02:184,,
 2002-0087,2002,Fase única,,14,2002-03-16,,Julius Berger,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig02:185,,
 2002-0088,2002,Fase única,,14,2002-03-16,,El-Kanemi Warriors,Sunshine Stars,1,0,,,,,,,RSSSF,rsssf:nig02:186,,
 2002-0089,2002,Fase única,,14,2002-03-16,,Nigerian Ports Authority,Ifeanyi Ubah,3,1,,,,,,,RSSSF,rsssf:nig02:187,,
@@ -940,99 +942,101 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0177,2002,Fase única,,24,2002-06-30,,Heartland,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig02:307,,
 2002-0178,2002,Fase única,,24,2002-06-30,,Jigawa Golden Stars,Kano Pillars,,,,,abd,,,,RSSSF,rsssf:nig02:308,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0
 2002-0179,2002,Fase única,,24,2002-06-30,,Wikki Tourists,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig02:309,,
-2002-0180,2002,Fase única,,24,2002-06-30,,Lobi Stars,Enyimba,0,3,,,awd,,,,RSSSF,rsssf:nig02:310,,decidido fora de campo; awarded 0-3? to Enyimba; originally 1-0 but
-2002-0181,2002,Fase única,,24,2002-06-30,,El-Kanemi Warriors,Julius Berger,0,0,,,,,,,RSSSF,rsssf:nig02:311,,protest Enyimba on lack of security upheld]
+2002-0180,2002,Fase única,,24,2002-06-30,,Lobi Stars,Enyimba,0,3,,,awd,,,,RSSSF,rsssf:nig02:310,,decidido fora de campo; awarded 0-3? to Enyimba; originally 1-0 but protest Enyimba on lack of security upheld
+2002-0181,2002,Fase única,,24,2002-06-30,,El-Kanemi Warriors,Julius Berger,0,0,,,,,,,RSSSF,rsssf:nig02:311,,
 2002-0182,2002,Fase única,,24,2002-06-30,,Plateau United,Sharks,1,0,,,,,,,RSSSF,rsssf:nig02:312,,
 2002-0183,2002,Fase única,,24,2002-06-30,,Sunshine Stars,Yobe Desert Stars,2,0,,,,,,,RSSSF,rsssf:nig02:313,,
-2002-0184,2002,Fase única,,25,2002-07-03,,Enugu Rangers,Jigawa Golden Stars,3,0,,,,,,,RSSSF,rsssf:nig02:319,,
-2002-0185,2002,Fase única,,25,2002-07-03,,Jasper United,Ifeanyi Ubah,2,3,,,,,,,RSSSF,rsssf:nig02:320,,
-2002-0186,2002,Fase única,,25,2002-07-03,,Sharks,Gombe United,,,,,awd,,,,RSSSF,rsssf:nig02:321,,abandoned at 2-0 in 30' when Gombe withdrew
-2002-0187,2002,Fase única,,25,2002-07-03,,Nigerian Ports Authority,Enyimba,3,0,,,awd,,,,RSSSF,rsssf:nig02:322,,"placar em campo 1-1; in protest to refereeing, awarded 3-0?]"
-2002-0188,2002,Fase única,,25,2002-07-03,,Yobe Desert Stars,Lobi Stars,2,2,,,,,,,RSSSF,rsssf:nig02:323,,
-2002-0189,2002,Fase única,,25,2002-07-03,,Kano Pillars,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:324,,
-2002-0190,2002,Fase única,,25,2002-07-03,,Heartland,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig02:325,,
-2002-0191,2002,Fase única,,25,2002-07-03,,Bendel Insurance,Sunshine Stars,2,0,,,,,,,RSSSF,rsssf:nig02:326,,
-2002-0192,2002,Fase única,,25,2002-07-03,,Julius Berger,Plateau United,,,,,wo,,,,RSSSF,rsssf:nig02:328,,vitória do Julius Berger sem placar conhecido (a página diz só quem venceu)
-2002-0193,2002,Fase única,,26,2002-07-07,,Ifeanyi Ubah,Sharks,2,2,,,,,,,RSSSF,rsssf:nig02:331,,
-2002-0194,2002,Fase única,,26,2002-07-07,,El-Kanemi Warriors,Nigerian Ports Authority,1,1,,,,,,,RSSSF,rsssf:nig02:332,,
-2002-0195,2002,Fase única,,26,2002-07-07,,Enyimba,Yobe Desert Stars,1,0,,,,,,,RSSSF,rsssf:nig02:333,,
-2002-0196,2002,Fase única,,26,2002-07-07,,Jigawa Golden Stars,Jasper United,3,0,,,,,,,RSSSF,rsssf:nig02:334,,
-2002-0197,2002,Fase única,,26,2002-07-07,,Gombe United,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig02:335,,
-2002-0198,2002,Fase única,,26,2002-07-07,,Plateau United,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:336,,
-2002-0199,2002,Fase única,,26,2002-07-07,,Lobi Stars,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig02:337,,
-2002-0200,2002,Fase única,,26,2002-07-07,,Sunshine Stars,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig02:338,,
-2002-0201,2002,Fase única,,26,2002-07-07,,Wikki Tourists,Enugu Rangers,2,1,,,,,,,RSSSF,rsssf:nig02:339,,
-2002-0202,2002,Fase única,,27,2002-07-10,,Nigerian Ports Authority,Yobe Desert Stars,1,0,,,,,,,RSSSF,rsssf:nig02:343,,
-2002-0203,2002,Fase única,,27,2002-07-10,,Heartland,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig02:344,,
-2002-0204,2002,Fase única,,27,2002-07-10,,Bendel Insurance,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig02:345,,
-2002-0205,2002,Fase única,,27,2002-07-10,,Enugu Rangers,Sunshine Stars,1,1,,,,,,,RSSSF,rsssf:nig02:346,,
-2002-0206,2002,Fase única,,27,2002-07-10,,Jasper United,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:347,,
-2002-0207,2002,Fase única,,27,2002-07-10,,Sharks,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig02:348,,
-2002-0208,2002,Fase única,,27,2002-07-10,,Kano Pillars,Lobi Stars,1,1,,,,,,,RSSSF,rsssf:nig02:349,,
-2002-0209,2002,Fase única,,27,2002-07-30,,Julius Berger,Ifeanyi Ubah,,,,,wo,,,,RSSSF,rsssf:nig02:351,,vitória do Julius Berger sem placar conhecido (a página diz só quem venceu)
-2002-0210,2002,Fase única,,27,2002-07-30,,El-Kanemi Warriors,Plateau United,,,,,wo,,,,RSSSF,rsssf:nig02:353,,vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu)
-2002-0211,2002,Fase única,,28,2002-07-14,,Lobi Stars,Enugu Rangers,0,0,,,,,,,RSSSF,rsssf:nig02:357,,
-2002-0212,2002,Fase única,,28,2002-07-14,,Ifeanyi Ubah,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:358,,
-2002-0213,2002,Fase única,,28,2002-07-14,,Yobe Desert Stars,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig02:359,,
-2002-0214,2002,Fase única,,28,2002-07-14,,Plateau United,Nigerian Ports Authority,2,1,,,,,,,RSSSF,rsssf:nig02:360,,
-2002-0215,2002,Fase única,,28,2002-07-14,,Gombe United,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig02:361,,
-2002-0216,2002,Fase única,,28,2002-07-14,,Sunshine Stars,Jasper United,2,0,,,,,,,RSSSF,rsssf:nig02:362,,
-2002-0217,2002,Fase única,,28,2002-07-14,,Enyimba,Kano Pillars,2,1,,,,,,,RSSSF,rsssf:nig02:363,,
-2002-0218,2002,Fase única,,28,2002-07-14,,Jigawa Golden Stars,Julius Berger,2,0,,,,,,,RSSSF,rsssf:nig02:364,,
-2002-0219,2002,Fase única,,28,2002-07-14,,Wikki Tourists,Sharks,,,,,wo,,,,RSSSF,rsssf:nig02:366,,vitória do Wikki Tourists sem placar conhecido (a página diz só quem venceu)
-2002-0220,2002,Fase única,,29,2002-07-21,,Jasper United,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig02:369,,
-2002-0221,2002,Fase única,,29,2002-07-21,,Sharks,Sunshine Stars,2,1,,,,,,,RSSSF,rsssf:nig02:370,,
-2002-0222,2002,Fase única,,29,2002-07-21,,Enugu Rangers,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig02:371,,
-2002-0223,2002,Fase única,,29,2002-07-21,,Nigerian Ports Authority,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig02:372,,
-2002-0224,2002,Fase única,,29,2002-07-21,,Heartland,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig02:373,,
-2002-0225,2002,Fase única,,29,2002-07-21,,Plateau United,Gombe United,1,0,,,,,,,RSSSF,rsssf:nig02:374,,
-2002-0226,2002,Fase única,,29,2002-07-21,,Julius Berger,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:375,,
-2002-0227,2002,Fase única,,29,2002-07-21,,El-Kanemi Warriors,Ifeanyi Ubah,3,1,,,,,,,RSSSF,rsssf:nig02:376,,
-2002-0228,2002,Fase única,,29,2002-07-21,,Kano Pillars,Yobe Desert Stars,2,0,,,,,,,RSSSF,rsssf:nig02:377,,
-2002-0229,2002,Fase única,,30,2002-07-24,,Sunshine Stars,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig02:380,,
-2002-0230,2002,Fase única,,30,2002-07-24,,Bendel Insurance,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig02:381,,
-2002-0231,2002,Fase única,,30,2002-07-24,,Enyimba,Jasper United,2,0,,,,,,,RSSSF,rsssf:nig02:382,,
-2002-0232,2002,Fase única,,30,2002-07-24,,Lobi Stars,Sharks,3,2,,,,,,,RSSSF,rsssf:nig02:383,,
-2002-0233,2002,Fase única,,30,2002-07-24,,Gombe United,Nigerian Ports Authority,2,1,,,,,,,RSSSF,rsssf:nig02:384,,
-2002-0234,2002,Fase única,,30,2002-07-24,,Jigawa Golden Stars,El-Kanemi Warriors,3,1,,,,,,,RSSSF,rsssf:nig02:385,,
-2002-0235,2002,Fase única,,30,2002-07-24,,Yobe Desert Stars,Enugu Rangers,2,0,,,,,,,RSSSF,rsssf:nig02:386,,
-2002-0236,2002,Fase única,,30,2002-07-24,,Wikki Tourists,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:387,,
-2002-0237,2002,Fase única,,30,2002-07-24,,Ifeanyi Ubah,Plateau United,2,0,,,,,,,RSSSF,rsssf:nig02:388,,
-2002-0238,2002,Fase única,,31,2002-07-28,,Sharks,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig02:392,,
-2002-0239,2002,Fase única,,31,2002-07-28,,Enugu Rangers,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig02:393,,
-2002-0240,2002,Fase única,,31,2002-07-28,,Jasper United,Yobe Desert Stars,2,1,,,,,,,RSSSF,rsssf:nig02:394,,
-2002-0241,2002,Fase única,,31,2002-07-28,,Julius Berger,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig02:395,,
-2002-0242,2002,Fase única,,31,2002-07-28,,Gombe United,Ifeanyi Ubah,1,0,,,,,,,RSSSF,rsssf:nig02:396,,
-2002-0243,2002,Fase única,,31,2002-07-28,,Plateau United,Jigawa Golden Stars,2,0,,,,,,,RSSSF,rsssf:nig02:397,,
-2002-0244,2002,Fase única,,31,2002-07-28,,Heartland,Sunshine Stars,3,1,,,,,,,RSSSF,rsssf:nig02:398,,
-2002-0245,2002,Fase única,,31,2002-07-28,,El-Kanemi Warriors,Wikki Tourists,,,,,wo,,,,RSSSF,rsssf:nig02:400,,vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu)
-2002-0246,2002,Fase única,,32,2002-07-31,,Kano Pillars,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig02:405,,
-2002-0247,2002,Fase única,,32,2002-07-31,,Lobi Stars,Heartland,2,0,,,,,,,RSSSF,rsssf:nig02:406,,
-2002-0248,2002,Fase única,,32,2002-07-31,,Wikki Tourists,Plateau United,3,1,,,,,,,RSSSF,rsssf:nig02:407,,
-2002-0249,2002,Fase única,,32,2002-07-31,,Sunshine Stars,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig02:408,,
-2002-0250,2002,Fase única,,32,2002-07-31,,Yobe Desert Stars,Sharks,2,0,,,,,,,RSSSF,rsssf:nig02:409,,
-2002-0251,2002,Fase única,,32,2002-07-31,,Ifeanyi Ubah,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig02:410,,
-2002-0252,2002,Fase única,,32,2002-07-31,,Jigawa Golden Stars,Gombe United,2,0,,,,,,,RSSSF,rsssf:nig02:411,,
-2002-0253,2002,Fase única,,32,2002-07-31,,Bendel Insurance,Jasper United,2,0,,,,,,,RSSSF,rsssf:nig02:412,,
-2002-0254,2002,Fase única,,32,2002-07-31,,Enyimba,Julius Berger,,,,,wo,,,,RSSSF,rsssf:nig02:414,,vitória do Enyimba sem placar conhecido (a página diz só quem venceu)
-2002-0255,2002,Fase única,,33,2002-08-04,,Heartland,Enyimba,2,0,,,,,,,RSSSF,rsssf:nig02:418,,
-2002-0256,2002,Fase única,,33,2002-08-04,,Jasper United,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig02:419,,
-2002-0257,2002,Fase única,,33,2002-08-04,,Ifeanyi Ubah,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig02:420,,
-2002-0258,2002,Fase única,,33,2002-08-04,,Plateau United,Sunshine Stars,1,0,,,,,,,RSSSF,rsssf:nig02:421,,
-2002-0259,2002,Fase única,,33,2002-08-04,,Nigerian Ports Authority,Enugu Rangers,0,0,,,,,,,RSSSF,rsssf:nig02:422,,
-2002-0260,2002,Fase única,,33,2002-08-04,,Julius Berger,Yobe Desert Stars,2,0,,,,,,,RSSSF,rsssf:nig02:423,,
-2002-0261,2002,Fase única,,33,2002-08-04,,Gombe United,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:424,,
-2002-0262,2002,Fase única,,33,2002-08-04,,El-Kanemi Warriors,Lobi Stars,2,0,,,,,,,RSSSF,rsssf:nig02:425,,
-2002-0263,2002,Fase única,,33,2002-08-06,,Sharks,Bendel Insurance,2,2,,,,,,,RSSSF,rsssf:nig02:427,,
-2002-0264,2002,Fase única,,34,2002-08-11,,Yobe Desert Stars,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:430,,
-2002-0265,2002,Fase única,,34,2002-08-11,,Kano Pillars,Sharks,2,0,,,,,,,RSSSF,rsssf:nig02:431,,
-2002-0266,2002,Fase única,,34,2002-08-11,,Wikki Tourists,Ifeanyi Ubah,2,0,,,,,,,RSSSF,rsssf:nig02:432,,
-2002-0267,2002,Fase única,,34,2002-08-11,,Bendel Insurance,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig02:433,,
-2002-0268,2002,Fase única,,34,2002-08-11,,Lobi Stars,Plateau United,1,0,,,,,,,RSSSF,rsssf:nig02:434,,
-2002-0269,2002,Fase única,,34,2002-08-11,,Enugu Rangers,Jasper United,3,1,,,,,,,RSSSF,rsssf:nig02:435,,
-2002-0270,2002,Fase única,,34,2002-08-11,,Enyimba,El-Kanemi Warriors,2,1,,,,,,,RSSSF,rsssf:nig02:436,,
-2002-0271,2002,Fase única,,34,2002-08-11,,Jigawa Golden Stars,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig02:437,,
-2002-0272,2002,Fase única,,34,2002-08-11,,Sunshine Stars,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig02:438,,
+2002-0184,2002,Fase única,,24,2002-06-30,,Jigawa Golden Stars,Kano Pillars,,,,,emp,,,,RSSSF,rsssf:nig02:315,,empate sem placar conhecido (a página diz só que foi empate); jogo repetido (o primeiro foi suspenso)
+2002-0185,2002,Fase única,,25,2002-07-03,,Enugu Rangers,Jigawa Golden Stars,3,0,,,,,,,RSSSF,rsssf:nig02:319,,
+2002-0186,2002,Fase única,,25,2002-07-03,,Jasper United,Ifeanyi Ubah,2,3,,,,,,,RSSSF,rsssf:nig02:320,,
+2002-0187,2002,Fase única,,25,2002-07-03,,Sharks,Gombe United,3,0,,,awd,,,,RSSSF,rsssf:nig02:321,,"decidido fora de campo; abandoned at 2-0 in 30' when Gombe withdrew in protest to refereeing, awarded 3-0?"
+2002-0188,2002,Fase única,,25,2002-07-03,,Nigerian Ports Authority,Enyimba,1,1,,,,,,,RSSSF,rsssf:nig02:322,,
+2002-0189,2002,Fase única,,25,2002-07-03,,Yobe Desert Stars,Lobi Stars,2,2,,,,,,,RSSSF,rsssf:nig02:323,,
+2002-0190,2002,Fase única,,25,2002-07-03,,Kano Pillars,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:324,,
+2002-0191,2002,Fase única,,25,2002-07-03,,Heartland,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig02:325,,
+2002-0192,2002,Fase única,,25,2002-07-03,,Bendel Insurance,Sunshine Stars,2,0,,,,,,,RSSSF,rsssf:nig02:326,,
+2002-0193,2002,Fase única,,25,2002-07-03,,Julius Berger,Plateau United,,,,,wo,,,,RSSSF,rsssf:nig02:328,,vitória do Julius Berger sem placar conhecido (a página diz só quem venceu)
+2002-0194,2002,Fase única,,26,2002-07-07,,Ifeanyi Ubah,Sharks,2,2,,,,,,,RSSSF,rsssf:nig02:331,,
+2002-0195,2002,Fase única,,26,2002-07-07,,El-Kanemi Warriors,Nigerian Ports Authority,1,1,,,,,,,RSSSF,rsssf:nig02:332,,
+2002-0196,2002,Fase única,,26,2002-07-07,,Enyimba,Yobe Desert Stars,1,0,,,,,,,RSSSF,rsssf:nig02:333,,
+2002-0197,2002,Fase única,,26,2002-07-07,,Jigawa Golden Stars,Jasper United,3,0,,,,,,,RSSSF,rsssf:nig02:334,,
+2002-0198,2002,Fase única,,26,2002-07-07,,Gombe United,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig02:335,,
+2002-0199,2002,Fase única,,26,2002-07-07,,Plateau United,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:336,,
+2002-0200,2002,Fase única,,26,2002-07-07,,Lobi Stars,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig02:337,,
+2002-0201,2002,Fase única,,26,2002-07-07,,Sunshine Stars,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig02:338,,
+2002-0202,2002,Fase única,,26,2002-07-07,,Wikki Tourists,Enugu Rangers,2,1,,,,,,,RSSSF,rsssf:nig02:339,,
+2002-0203,2002,Fase única,,27,2002-07-10,,Nigerian Ports Authority,Yobe Desert Stars,1,0,,,,,,,RSSSF,rsssf:nig02:343,,
+2002-0204,2002,Fase única,,27,2002-07-10,,Heartland,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig02:344,,
+2002-0205,2002,Fase única,,27,2002-07-10,,Bendel Insurance,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig02:345,,
+2002-0206,2002,Fase única,,27,2002-07-10,,Enugu Rangers,Sunshine Stars,1,1,,,,,,,RSSSF,rsssf:nig02:346,,
+2002-0207,2002,Fase única,,27,2002-07-10,,Jasper United,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:347,,
+2002-0208,2002,Fase única,,27,2002-07-10,,Sharks,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig02:348,,
+2002-0209,2002,Fase única,,27,2002-07-10,,Kano Pillars,Lobi Stars,1,1,,,,,,,RSSSF,rsssf:nig02:349,,
+2002-0210,2002,Fase única,,27,2002-07-30,,Julius Berger,Ifeanyi Ubah,,,,,wo,,,,RSSSF,rsssf:nig02:351,,vitória do Julius Berger sem placar conhecido (a página diz só quem venceu)
+2002-0211,2002,Fase única,,27,2002-07-30,,El-Kanemi Warriors,Plateau United,,,,,wo,,,,RSSSF,rsssf:nig02:353,,vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu)
+2002-0212,2002,Fase única,,28,2002-07-14,,Lobi Stars,Enugu Rangers,0,0,,,,,,,RSSSF,rsssf:nig02:357,,
+2002-0213,2002,Fase única,,28,2002-07-14,,Ifeanyi Ubah,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:358,,
+2002-0214,2002,Fase única,,28,2002-07-14,,Yobe Desert Stars,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig02:359,,
+2002-0215,2002,Fase única,,28,2002-07-14,,Plateau United,Nigerian Ports Authority,2,1,,,,,,,RSSSF,rsssf:nig02:360,,
+2002-0216,2002,Fase única,,28,2002-07-14,,Gombe United,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig02:361,,
+2002-0217,2002,Fase única,,28,2002-07-14,,Sunshine Stars,Jasper United,2,0,,,,,,,RSSSF,rsssf:nig02:362,,
+2002-0218,2002,Fase única,,28,2002-07-14,,Enyimba,Kano Pillars,2,1,,,,,,,RSSSF,rsssf:nig02:363,,
+2002-0219,2002,Fase única,,28,2002-07-14,,Jigawa Golden Stars,Julius Berger,2,0,,,,,,,RSSSF,rsssf:nig02:364,,
+2002-0220,2002,Fase única,,28,2002-07-14,,Wikki Tourists,Sharks,,,,,wo,,,,RSSSF,rsssf:nig02:366,,vitória do Wikki Tourists sem placar conhecido (a página diz só quem venceu)
+2002-0221,2002,Fase única,,29,2002-07-21,,Jasper United,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig02:369,,
+2002-0222,2002,Fase única,,29,2002-07-21,,Sharks,Sunshine Stars,2,1,,,,,,,RSSSF,rsssf:nig02:370,,
+2002-0223,2002,Fase única,,29,2002-07-21,,Enugu Rangers,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig02:371,,
+2002-0224,2002,Fase única,,29,2002-07-21,,Nigerian Ports Authority,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig02:372,,
+2002-0225,2002,Fase única,,29,2002-07-21,,Heartland,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig02:373,,
+2002-0226,2002,Fase única,,29,2002-07-21,,Plateau United,Gombe United,1,0,,,,,,,RSSSF,rsssf:nig02:374,,
+2002-0227,2002,Fase única,,29,2002-07-21,,Julius Berger,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:375,,
+2002-0228,2002,Fase única,,29,2002-07-21,,El-Kanemi Warriors,Ifeanyi Ubah,3,1,,,,,,,RSSSF,rsssf:nig02:376,,
+2002-0229,2002,Fase única,,29,2002-07-21,,Kano Pillars,Yobe Desert Stars,2,0,,,,,,,RSSSF,rsssf:nig02:377,,
+2002-0230,2002,Fase única,,30,2002-07-24,,Sunshine Stars,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig02:380,,
+2002-0231,2002,Fase única,,30,2002-07-24,,Bendel Insurance,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig02:381,,
+2002-0232,2002,Fase única,,30,2002-07-24,,Enyimba,Jasper United,2,0,,,,,,,RSSSF,rsssf:nig02:382,,
+2002-0233,2002,Fase única,,30,2002-07-24,,Lobi Stars,Sharks,3,2,,,,,,,RSSSF,rsssf:nig02:383,,
+2002-0234,2002,Fase única,,30,2002-07-24,,Gombe United,Nigerian Ports Authority,2,1,,,,,,,RSSSF,rsssf:nig02:384,,
+2002-0235,2002,Fase única,,30,2002-07-24,,Jigawa Golden Stars,El-Kanemi Warriors,3,1,,,,,,,RSSSF,rsssf:nig02:385,,
+2002-0236,2002,Fase única,,30,2002-07-24,,Yobe Desert Stars,Enugu Rangers,2,0,,,,,,,RSSSF,rsssf:nig02:386,,
+2002-0237,2002,Fase única,,30,2002-07-24,,Wikki Tourists,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:387,,
+2002-0238,2002,Fase única,,30,2002-07-24,,Ifeanyi Ubah,Plateau United,2,0,,,,,,,RSSSF,rsssf:nig02:388,,
+2002-0239,2002,Fase única,,31,2002-07-28,,Sharks,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig02:392,,
+2002-0240,2002,Fase única,,31,2002-07-28,,Enugu Rangers,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig02:393,,
+2002-0241,2002,Fase única,,31,2002-07-28,,Jasper United,Yobe Desert Stars,2,1,,,,,,,RSSSF,rsssf:nig02:394,,
+2002-0242,2002,Fase única,,31,2002-07-28,,Julius Berger,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig02:395,,
+2002-0243,2002,Fase única,,31,2002-07-28,,Gombe United,Ifeanyi Ubah,1,0,,,,,,,RSSSF,rsssf:nig02:396,,
+2002-0244,2002,Fase única,,31,2002-07-28,,Plateau United,Jigawa Golden Stars,2,0,,,,,,,RSSSF,rsssf:nig02:397,,
+2002-0245,2002,Fase única,,31,2002-07-28,,Heartland,Sunshine Stars,3,1,,,,,,,RSSSF,rsssf:nig02:398,,
+2002-0246,2002,Fase única,,31,2002-07-28,,El-Kanemi Warriors,Wikki Tourists,,,,,wo,,,,RSSSF,rsssf:nig02:400,,vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu)
+2002-0247,2002,Fase única,,31,2002-07-28,,Nigerian Ports Authority,Kano Pillars,,,,,emp,,,,RSSSF,rsssf:nig02:401,,empate sem placar conhecido (a página diz só que foi empate)
+2002-0248,2002,Fase única,,32,2002-07-31,,Kano Pillars,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig02:405,,
+2002-0249,2002,Fase única,,32,2002-07-31,,Lobi Stars,Heartland,2,0,,,,,,,RSSSF,rsssf:nig02:406,,
+2002-0250,2002,Fase única,,32,2002-07-31,,Wikki Tourists,Plateau United,3,1,,,,,,,RSSSF,rsssf:nig02:407,,
+2002-0251,2002,Fase única,,32,2002-07-31,,Sunshine Stars,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig02:408,,
+2002-0252,2002,Fase única,,32,2002-07-31,,Yobe Desert Stars,Sharks,2,0,,,,,,,RSSSF,rsssf:nig02:409,,
+2002-0253,2002,Fase única,,32,2002-07-31,,Ifeanyi Ubah,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig02:410,,
+2002-0254,2002,Fase única,,32,2002-07-31,,Jigawa Golden Stars,Gombe United,2,0,,,,,,,RSSSF,rsssf:nig02:411,,
+2002-0255,2002,Fase única,,32,2002-07-31,,Bendel Insurance,Jasper United,2,0,,,,,,,RSSSF,rsssf:nig02:412,,
+2002-0256,2002,Fase única,,32,2002-07-31,,Enyimba,Julius Berger,,,,,wo,,,,RSSSF,rsssf:nig02:414,,vitória do Enyimba sem placar conhecido (a página diz só quem venceu)
+2002-0257,2002,Fase única,,33,2002-08-04,,Heartland,Enyimba,2,0,,,,,,,RSSSF,rsssf:nig02:418,,
+2002-0258,2002,Fase única,,33,2002-08-04,,Jasper United,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig02:419,,
+2002-0259,2002,Fase única,,33,2002-08-04,,Ifeanyi Ubah,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig02:420,,
+2002-0260,2002,Fase única,,33,2002-08-04,,Plateau United,Sunshine Stars,1,0,,,,,,,RSSSF,rsssf:nig02:421,,
+2002-0261,2002,Fase única,,33,2002-08-04,,Nigerian Ports Authority,Enugu Rangers,0,0,,,,,,,RSSSF,rsssf:nig02:422,,
+2002-0262,2002,Fase única,,33,2002-08-04,,Julius Berger,Yobe Desert Stars,2,0,,,,,,,RSSSF,rsssf:nig02:423,,
+2002-0263,2002,Fase única,,33,2002-08-04,,Gombe United,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig02:424,,
+2002-0264,2002,Fase única,,33,2002-08-04,,El-Kanemi Warriors,Lobi Stars,2,0,,,,,,,RSSSF,rsssf:nig02:425,,
+2002-0265,2002,Fase única,,33,2002-08-06,,Sharks,Bendel Insurance,2,2,,,,,,,RSSSF,rsssf:nig02:427,,
+2002-0266,2002,Fase única,,34,2002-08-11,,Yobe Desert Stars,Heartland,1,0,,,,,,,RSSSF,rsssf:nig02:430,,
+2002-0267,2002,Fase única,,34,2002-08-11,,Kano Pillars,Sharks,2,0,,,,,,,RSSSF,rsssf:nig02:431,,
+2002-0268,2002,Fase única,,34,2002-08-11,,Wikki Tourists,Ifeanyi Ubah,2,0,,,,,,,RSSSF,rsssf:nig02:432,,
+2002-0269,2002,Fase única,,34,2002-08-11,,Bendel Insurance,Julius Berger,1,0,,,,,,,RSSSF,rsssf:nig02:433,,
+2002-0270,2002,Fase única,,34,2002-08-11,,Lobi Stars,Plateau United,1,0,,,,,,,RSSSF,rsssf:nig02:434,,
+2002-0271,2002,Fase única,,34,2002-08-11,,Enugu Rangers,Jasper United,3,1,,,,,,,RSSSF,rsssf:nig02:435,,
+2002-0272,2002,Fase única,,34,2002-08-11,,Enyimba,El-Kanemi Warriors,2,1,,,,,,,RSSSF,rsssf:nig02:436,,
+2002-0273,2002,Fase única,,34,2002-08-11,,Jigawa Golden Stars,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig02:437,,
+2002-0274,2002,Fase única,,34,2002-08-11,,Sunshine Stars,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig02:438,,
 2003-0001,2003,Fase única,,1,2003-02-01,,Jigawa Golden Stars,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig03:37,,
 2003-0002,2003,Fase única,,1,2003-02-01,,Wikki Tourists,Sunshine Stars,1,1,,,,,,,RSSSF,rsssf:nig03:38,,
 2003-0003,2003,Fase única,,1,2003-02-01,,Kwara United,Kano Pillars,4,2,,,,,,,RSSSF,rsssf:nig03:39,,
@@ -1135,8 +1139,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0100,2003,Fase única,,11,2003-03-09,,Lobi Stars,Sunshine Stars,3,0,,,,,,,RSSSF,rsssf:nig03:170,,
 2003-0101,2003,Fase única,,12,2003-03-12,,Plateau United,Julius Berger,1,1,,,,,,,RSSSF,rsssf:nig03:174,,
 2003-0102,2003,Fase única,,12,2003-03-12,,Sunshine Stars,Niger Tornadoes,2,1,,,,,,,RSSSF,rsssf:nig03:175,,
-2003-0103,2003,Fase única,,12,2003-03-12,,Kano Pillars,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig03:176,,abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 70' after police fired
-2003-0104,2003,Fase única,,12,2003-03-12,,Wikki Tourists,Ifeanyi Ubah,0,0,,,,,,,RSSSF,rsssf:nig03:177,,tear gas at rioting Pillars' fans]
+2003-0103,2003,Fase única,,12,2003-03-12,,Kano Pillars,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig03:176,,abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 70' after police fired tear gas at rioting Pillars' fans
+2003-0104,2003,Fase única,,12,2003-03-12,,Wikki Tourists,Ifeanyi Ubah,0,0,,,,,,,RSSSF,rsssf:nig03:177,,
 2003-0105,2003,Fase única,,12,2003-03-12,,Kwara United,Enyimba,0,1,,,,,,,RSSSF,rsssf:nig03:178,,
 2003-0106,2003,Fase única,,12,2003-03-12,,Heartland,Bendel Insurance,1,0,,,,,,,RSSSF,rsssf:nig03:179,,
 2003-0107,2003,Fase única,,12,2003-03-12,,Sharks,Jigawa Golden Stars,1,2,,,,,,,RSSSF,rsssf:nig03:180,,
@@ -1362,12 +1366,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0172,2004,Fase única,,20,2004-06-05,,Shooting Stars,Kwara United,3,1,,,,,,,RSSSF,rsssf:nig04:334,,
 2004-0173,2004,Fase única,,20,2004-06-05,,Mighty Jets,Enyimba,2,2,,,,,,,RSSSF,rsssf:nig04:335,,
 2004-0174,2004,Fase única,,20,2004-06-05,,Julius Berger,Nigerian Ports Authority,1,0,,,,,,,RSSSF,rsssf:nig04:336,,
-2004-0175,2004,Fase única,,20,2004-06-05,,El-Kanemi Warriors,Wikki Tourists,0,3,,,awd,,,,RSSSF,rsssf:nig04:337,,decidido fora de campo; awarded 0-3; abandoned at 1-1 around 75' when
-2004-0176,2004,Fase única,,20,2004-06-05,,Niger Tornadoes,Plateau United,1,0,,,,,,,RSSSF,rsssf:nig04:339,,"officials and the visiting team, who had at least"
-2004-0177,2004,Fase única,,20,2004-06-05,,Enugu Rangers,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig04:340,,five players injured; match was played at Damataru]
-2004-0178,2004,Fase única,,20,2004-06-05,,Ifeanyi Ubah,Bendel Insurance,0,0,,,,,,,RSSSF,rsssf:nig04:341,,
-2004-0179,2004,Fase única,,20,2004-06-05,,Gombe United,Dolphin,2,1,,,,,,,RSSSF,rsssf:nig04:342,,
-2004-0180,2004,Fase única,,20,2004-06-05,,Heartland,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig04:343,,
+2004-0175,2004,Fase única,,20,2004-06-05,,El-Kanemi Warriors,Wikki Tourists,0,3,,,awd,,,,RSSSF,rsssf:nig04:337,,"decidido fora de campo; awarded 0-3; abandoned at 1-1 around 75' when home fans stormed the pitch attacking match officials and the visiting team, who had at least five players injured; match was played at Damataru"
+2004-0176,2004,Fase única,,20,2004-06-06,,Niger Tornadoes,Plateau United,1,0,,,,,,,RSSSF,rsssf:nig04:339,,
+2004-0177,2004,Fase única,,20,2004-06-06,,Enugu Rangers,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig04:340,,
+2004-0178,2004,Fase única,,20,2004-06-06,,Ifeanyi Ubah,Bendel Insurance,0,0,,,,,,,RSSSF,rsssf:nig04:341,,
+2004-0179,2004,Fase única,,20,2004-06-06,,Gombe United,Dolphin,2,1,,,,,,,RSSSF,rsssf:nig04:342,,
+2004-0180,2004,Fase única,,20,2004-06-06,,Heartland,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig04:343,,
 2004-0181,2004,Fase única,,21,2004-06-12,,Nigerian Ports Authority,El-Kanemi Warriors,2,1,,,,,,,RSSSF,rsssf:nig04:347,,
 2004-0182,2004,Fase única,,21,2004-06-12,,Kano Pillars,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig04:348,,
 2004-0183,2004,Fase única,,21,2004-06-12,,Plateau United,Ifeanyi Ubah,2,0,,,,,,,RSSSF,rsssf:nig04:349,,
@@ -1386,8 +1390,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0196,2004,Fase única,,22,2004-06-20,,Enugu Rangers,Nigerian Ports Authority,2,0,,,,,,,RSSSF,rsssf:nig04:368,,
 2004-0197,2004,Fase única,,22,2004-06-20,,Ifeanyi Ubah,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig04:369,,
 2004-0198,2004,Fase única,,22,2004-06-20,,Gombe United,Plateau United,3,0,,,awd,,,,RSSSF,rsssf:nig04:370,,decidido fora de campo; awarded 3-0; abandoned at 0-1 the appeal committee of NFA have awarded Gombe United the match 3-0
-2004-0199,2004,Fase única,,23,2004-06-26,,Bendel Insurance,El-Kanemi Warriors,3,0,,,awd,,,,RSSSF,rsssf:nig04:378,,decidido fora de campo; awarded 3-0; originally abandoned at
-2004-0200,2004,Fase única,,23,2004-06-26,,Kano Pillars,Kwara United,1,0,,,,,,,RSSSF,rsssf:nig04:379,,4-0 (!); El-Kanemi walked off]
+2004-0199,2004,Fase única,,23,2004-06-26,,Bendel Insurance,El-Kanemi Warriors,3,0,,,awd,,,,RSSSF,rsssf:nig04:378,,decidido fora de campo; awarded 3-0; originally abandoned at 4-0 (!); El-Kanemi walked off
+2004-0200,2004,Fase única,,23,2004-06-26,,Kano Pillars,Kwara United,1,0,,,,,,,RSSSF,rsssf:nig04:379,,
 2004-0201,2004,Fase única,,23,2004-06-26,,Plateau United,Julius Berger,2,2,,,,,,,RSSSF,rsssf:nig04:380,,
 2004-0202,2004,Fase única,,23,2004-06-26,,Nigerian Ports Authority,Shooting Stars,4,1,,,,,,,RSSSF,rsssf:nig04:381,,
 2004-0203,2004,Fase única,,23,2004-06-26,,Wikki Tourists,Enyimba,2,0,,,,,,,RSSSF,rsssf:nig04:382,,
@@ -1490,10 +1494,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0300,2004,Fase única,,34,2004-09-22,,Kano Pillars,Gombe United,7,1,,,,,,,RSSSF,rsssf:nig04:528,,
 2004-0301,2004,Fase única,,34,2004-09-22,,Wikki Tourists,Ifeanyi Ubah,3,0,,,,,,,RSSSF,rsssf:nig04:529,,
 2004-0302,2004,Fase única,,34,2004-09-22,,Dolphin,Heartland,4,0,,,,,,,RSSSF,rsssf:nig04:530,,
-2004-0303,2004,Fase única,,34,2004-09-22,,Bendel Insurance,Lobi Stars,4,0,,,,,,,RSSSF,rsssf:nig04:531,,protest Lobi against margin of defeat; they
-2004-0304,2004,Fase única,,34,2004-09-22,,Kwara United,Julius Berger,2,1,,,,,,,RSSSF,rsssf:nig04:532,,said they walked out at 0-3 and were forced
-2004-0305,2004,Fase única,,34,2004-09-22,,Enyimba,El-Kanemi Warriors,3,0,,,,,,,RSSSF,rsssf:nig04:533,,back on the pitch by guns for Insurance to
-2004-0306,2004,Fase única,,34,2004-09-22,,Shooting Stars,Enugu Rangers,2,1,,,,,,,RSSSF,rsssf:nig04:534,,score the extra goal qualifying them to the
+2004-0303,2004,Fase única,,34,2004-09-22,,Bendel Insurance,Lobi Stars,4,0,,,,,,,RSSSF,rsssf:nig04:531,,protest Lobi against margin of defeat; they said they walked out at 0-3 and were forced back on the pitch by guns for Insurance to score the extra goal qualifying them to the
+2004-0304,2004,Fase única,,34,2004-09-22,,Kwara United,Julius Berger,2,1,,,,,,,RSSSF,rsssf:nig04:532,,
+2004-0305,2004,Fase única,,34,2004-09-22,,Enyimba,El-Kanemi Warriors,3,0,,,,,,,RSSSF,rsssf:nig04:533,,
+2004-0306,2004,Fase única,,34,2004-09-22,,Shooting Stars,Enugu Rangers,2,1,,,,,,,RSSSF,rsssf:nig04:534,,
 2005-0001,2005,Fase única,,1,2005-02-12,,Kwara United,Heartland,3,0,,,,,,,RSSSF,rsssf:nig05:44,,
 2005-0002,2005,Fase única,,1,2005-02-12,,Niger Tornadoes,Enyimba,1,1,,,,,,,RSSSF,rsssf:nig05:45,,
 2005-0003,2005,Fase única,,1,2005-02-12,,Nigerian Ports Authority,Kano Pillars,1,1,,,,,,,RSSSF,rsssf:nig05:46,,
@@ -1765,7 +1769,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0269,2005,Fase única,,27,2005-09-03,,Bendel Insurance,Nigerian Ports Authority,2,1,,,,,,,RSSSF,rsssf:nig05:446,,
 2005-0270,2005,Fase única,,27,2005-09-03,,El-Kanemi Warriors,Zamfara United,2,2,,,,,,,RSSSF,rsssf:nig05:447,,
 2005-0271,2005,Fase única,,27,2005-09-03,,Gateway,Sharks,,,,,abd,,,,RSSSF,rsssf:nig05:448,,"decidido fora de campo; abandonado ou suspenso; não vale na tabela; abandonado com 1-1 (os oficiais foram ameaçados com uma arma); o 0-2 dado ao Sharks foi revogado e o jogo, repetido em 16/11 (0-4)"
-2005-0272,2005,Fase única,,27,2005-09-03,,Kwara United,Gombe United,0,0,,,,,,,RSSSF,rsssf:nig05:449,,officials were intimidated with a gun; later revoked]
+2005-0272,2005,Fase única,,27,2005-09-03,,Kwara United,Gombe United,0,0,,,,,,,RSSSF,rsssf:nig05:449,,
 2005-0273,2005,Fase única,,27,2005-09-04,,Wikki Tourists,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig05:451,,
 2005-0274,2005,Fase única,,27,2005-09-04,,Lobi Stars,Niger Tornadoes,1,0,,,,,,,RSSSF,rsssf:nig05:452,,
 2005-0275,2005,Fase única,,27,2005-09-04,,Heartland,Shooting Stars,2,0,,,,,,,RSSSF,rsssf:nig05:453,,
@@ -2174,12 +2178,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0102,2007,Primeira fase,A,11,2007-03-03,,Adamawa United,Enugu Rangers,0,0,,,,,,,RSSSF,rsssf:nig07:227,,
 2007-0103,2007,Primeira fase,A,11,2007-03-04,,Ocean Boys,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig07:229,,
 2007-0104,2007,Primeira fase,A,11,2007-03-04,,Heartland,Kaduna United,1,1,,,,,,,RSSSF,rsssf:nig07:230,,
-2007-0105,2007,Primeira fase,A,11,2007-04-28,,Niger Tornadoes,Kwara United,0,3,,,awd,,,,RSSSF,rsssf:nig07:232,,decidido fora de campo; awarded 0-3; abandoned at 1-2 in 80'
-2007-0106,2007,Primeira fase,A,11,2007-03-04,,Akwa United,Bendel Insurance,1,1,,,,,,,RSSSF,rsssf:nig07:235,,
-2007-0107,2007,Primeira fase,A,11,2007-03-04,,Zamfara United,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig07:236,,
-2007-0108,2007,Primeira fase,A,11,2007-03-04,,Lobi Stars,Gombe United,1,0,,,,,,,RSSSF,rsssf:nig07:237,,
-2007-0109,2007,Primeira fase,A,11,2007-03-04,,Enyimba,Bayelsa United,3,0,,,,,,,RSSSF,rsssf:nig07:238,,
-2007-0110,2007,Primeira fase,A,11,2007-05-09,,Dolphin,Nasarawa United,2,1,,,,,,,RSSSF,rsssf:nig07:240,,
+2007-0105,2007,Primeira fase,A,11,2007-04-28,,Niger Tornadoes,Kwara United,0,3,,,awd,,,,RSSSF,rsssf:nig07:232,,decidido fora de campo; awarded 0-3; abandoned at 1-2 in 80' due to crowd trouble
+2007-0106,2007,Primeira fase,B,11,2007-03-04,,Akwa United,Bendel Insurance,1,1,,,,,,,RSSSF,rsssf:nig07:235,,
+2007-0107,2007,Primeira fase,B,11,2007-03-04,,Zamfara United,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig07:236,,
+2007-0108,2007,Primeira fase,B,11,2007-03-04,,Lobi Stars,Gombe United,1,0,,,,,,,RSSSF,rsssf:nig07:237,,
+2007-0109,2007,Primeira fase,B,11,2007-03-04,,Enyimba,Bayelsa United,3,0,,,,,,,RSSSF,rsssf:nig07:238,,
+2007-0110,2007,Primeira fase,B,11,2007-05-09,,Dolphin,Nasarawa United,2,1,,,,,,,RSSSF,rsssf:nig07:240,,
 2007-0111,2007,Primeira fase,A,12,2007-03-07,,Kaduna United,Niger Tornadoes,1,0,,,,,,,RSSSF,rsssf:nig07:244,,
 2007-0112,2007,Primeira fase,A,12,2007-03-07,,Kwara United,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig07:245,,
 2007-0113,2007,Primeira fase,A,12,2007-03-07,,Wikki Tourists,Adamawa United,2,1,,,,,,,RSSSF,rsssf:nig07:246,,
@@ -2218,8 +2222,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0146,2007,Primeira fase,B,15,2007-03-25,,El-Kanemi Warriors,Gombe United,2,1,,,,,,,RSSSF,rsssf:nig07:307,,
 2007-0147,2007,Primeira fase,B,15,2007-03-25,,Bendel Insurance,Nasarawa United,2,0,,,,,,,RSSSF,rsssf:nig07:308,,
 2007-0148,2007,Primeira fase,B,15,2007-03-25,,Zamfara United,Dolphin,1,0,,,,,,,RSSSF,rsssf:nig07:309,,
-2007-0149,2007,Primeira fase,B,15,2007-03-25,,Akwa United,Enyimba,,,,,abd,,,,RSSSF,rsssf:nig07:310,,"abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to crowd trouble,"
-2007-0150,2007,Primeira fase,B,15,2007-03-25,,Lobi Stars,Bayelsa United,1,0,,,,,,,RSSSF,rsssf:nig07:311,,killing 2 people]
+2007-0149,2007,Primeira fase,B,15,2007-03-25,,Akwa United,Enyimba,,,,,abd,,,,RSSSF,rsssf:nig07:310,,"abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to crowd trouble, killing 2 people"
+2007-0150,2007,Primeira fase,B,15,2007-03-25,,Lobi Stars,Bayelsa United,1,0,,,,,,,RSSSF,rsssf:nig07:311,,
 2007-0151,2007,Primeira fase,B,,2007-05-13,,Akwa United,Enyimba,,,,,abd,,,,RSSSF,rsssf:nig07:313,,abandonado ou suspenso; não vale na tabela; abandoned after 30' due to torrential rain; jogo repetido (o primeiro foi suspenso)
 2007-0152,2007,Primeira fase,B,,2007-05-14,,Akwa United,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig07:315,,jogo repetido (o primeiro foi suspenso)
 2007-0153,2007,Primeira fase,A,16,2007-04-07,,Niger Tornadoes,Ocean Boys,0,1,,,,,,,RSSSF,rsssf:nig07:320,,
@@ -2241,7 +2245,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0169,2007,Primeira fase,B,17,2007-05-02,,Bendel Insurance,Enyimba,2,0,,,,,,,RSSSF,rsssf:nig07:346,,
 2007-0170,2007,Primeira fase,B,17,2007-05-02,,Nasarawa United,Gombe United,1,0,,,,,,,RSSSF,rsssf:nig07:347,,
 2007-0171,2007,Primeira fase,B,17,2007-05-02,,Akwa United,Zamfara United,1,1,,,,,,,RSSSF,rsssf:nig07:348,,
-2007-0172,2007,Primeira fase,B,17,2007-05-13,,Lobi Stars,Dolphin,2,0,,,,,,,RSSSF,rsssf:nig07:350,,protest Dolphin against 2 allegedly
+2007-0172,2007,Primeira fase,B,17,2007-05-13,,Lobi Stars,Dolphin,2,0,,,,,,,RSSSF,rsssf:nig07:350,,protest Dolphin against 2 allegedly ineligible players Lobi
 2007-0173,2007,Primeira fase,A,18,2007-05-16,,Kano Pillars,Adamawa United,4,0,,,,,,,RSSSF,rsssf:nig07:354,,Adamawa walked off
 2007-0174,2007,Primeira fase,A,18,2007-05-16,,Niger Tornadoes,Wikki Tourists,0,1,,,,,,,RSSSF,rsssf:nig07:355,,
 2007-0175,2007,Primeira fase,A,18,2007-05-16,,Heartland,Prime,2,1,,,,,,,RSSSF,rsssf:nig07:356,,
@@ -2564,8 +2568,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0304,2007/08,Fase única,,32,2008-03-30,,Akwa United,Nasarawa United,1,1,,,,,,,RSSSF,rsssf:nig08:526,,
 2007-08-0305,2007/08,Fase única,,32,2008-03-30,,Lobi Stars,Jigawa Golden Stars,1,0,,,,,,,RSSSF,rsssf:nig08:527,,
 2007-08-0306,2007/08,Fase única,,33,2008-04-04,,Nasarawa United,Niger Tornadoes,2,2,,,,,,,RSSSF,rsssf:nig08:531,,
-2007-08-0307,2007/08,Fase única,,33,2008-04-05,,Sunshine Stars,Sharks,3,0,,,awd,,,,RSSSF,rsssf:nig08:533,,"decidido fora de campo; awarded 3-0; originally 0-0,"
-2007-08-0308,2007/08,Fase única,,33,2008-04-05,,JUTH,Heartland,1,0,,,,,,,RSSSF,rsssf:nig08:534,,Sharks used ineligible player]
+2007-08-0307,2007/08,Fase única,,33,2008-04-05,,Sunshine Stars,Sharks,3,0,,,awd,,,,RSSSF,rsssf:nig08:533,,"decidido fora de campo; awarded 3-0; originally 0-0, Sharks used ineligible player"
+2007-08-0308,2007/08,Fase única,,33,2008-04-05,,JUTH,Heartland,1,0,,,,,,,RSSSF,rsssf:nig08:534,,
 2007-08-0309,2007/08,Fase única,,33,2008-04-05,,Kano Pillars,Zamfara United,1,0,,,,,,,RSSSF,rsssf:nig08:535,,
 2007-08-0310,2007/08,Fase única,,33,2008-04-05,,Akwa United,Lobi Stars,2,1,,,,,,,RSSSF,rsssf:nig08:536,,
 2007-08-0311,2007/08,Fase única,,33,2008-04-06,,Bayelsa United,Prime,2,1,,,,,,,RSSSF,rsssf:nig08:538,,
@@ -2584,13 +2588,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0324,2007/08,Fase única,,34,2008-04-13,,Lobi Stars,Nasarawa United,5,2,,,,,,,RSSSF,rsssf:nig08:558,,
 2007-08-0325,2007/08,Fase única,,35,2008-04-19,,Jigawa Golden Stars,Sharks,1,0,,,,,,,RSSSF,rsssf:nig08:562,,
 2007-08-0326,2007/08,Fase única,,35,2008-04-19,,Sunshine Stars,Heartland,1,0,,,,,,,RSSSF,rsssf:nig08:563,,
-2007-08-0327,2007/08,Fase única,,35,2008-04-19,,Nasarawa United,Kano Pillars,1,1,,,,,,,RSSSF,rsssf:nig08:564,,award of 0-3 revoked; replay
-2007-08-0328,2007/08,Fase única,,35,2008-04-19,,Gombe United,Wikki Tourists,2,0,,,,,,,RSSSF,rsssf:nig08:566,,original result stood]
-2007-08-0329,2007/08,Fase única,,35,2008-04-19,,JUTH,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig08:567,,
-2007-08-0330,2007/08,Fase única,,35,2008-04-19,,Lobi Stars,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig08:568,,
-2007-08-0331,2007/08,Fase única,,35,2008-04-19,,Akwa United,Ocean Boys,1,0,,,,,,,RSSSF,rsssf:nig08:569,,
-2007-08-0332,2007/08,Fase única,,35,2008-04-19,,Bayelsa United,Zamfara United,2,0,,,,,,,RSSSF,rsssf:nig08:571,,
-2007-08-0333,2007/08,Fase única,,35,2008-04-19,,Kwara United,Niger Tornadoes,3,0,,,awd,,,,RSSSF,rsssf:nig08:572,,"decidido fora de campo; awarded 3-0, Tornadoes walked off at 1-1; later replay ordered"
+2007-08-0327,2007/08,Fase única,,35,2008-04-19,,Nasarawa United,Kano Pillars,1,1,,,,,,,RSSSF,rsssf:nig08:564,,award of 0-3 revoked; replay ordered but also revoked; original result stood
+2007-08-0328,2007/08,Fase única,,35,2008-04-20,,Gombe United,Wikki Tourists,2,0,,,,,,,RSSSF,rsssf:nig08:566,,
+2007-08-0329,2007/08,Fase única,,35,2008-04-20,,JUTH,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig08:567,,
+2007-08-0330,2007/08,Fase única,,35,2008-04-20,,Lobi Stars,Bendel Insurance,2,0,,,,,,,RSSSF,rsssf:nig08:568,,
+2007-08-0331,2007/08,Fase única,,35,2008-04-20,,Akwa United,Ocean Boys,1,0,,,,,,,RSSSF,rsssf:nig08:569,,
+2007-08-0332,2007/08,Fase única,,35,2008-04-20,,Bayelsa United,Zamfara United,2,0,,,,,,,RSSSF,rsssf:nig08:571,,
+2007-08-0333,2007/08,Fase única,,35,2008-04-20,,Kwara United,Niger Tornadoes,3,0,,,awd,,,,RSSSF,rsssf:nig08:572,,"decidido fora de campo; awarded 3-0, Tornadoes walked off at 1-1; later replay ordered"
 2007-08-0334,2007/08,Fase única,,35,2008-05-15,,Kwara United,Niger Tornadoes,3,1,,,,,,,RSSSF,rsssf:nig08:574,,
 2007-08-0335,2007/08,Fase única,,36,2008-04-26,,Sharks,Akwa United,3,0,,,,,,,RSSSF,rsssf:nig08:578,,
 2007-08-0336,2007/08,Fase única,,36,2008-04-26,,Prime,Sunshine Stars,0,0,,,,,,,RSSSF,rsssf:nig08:579,,
@@ -2835,9 +2839,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0212,2008/09,Fase única,,23,2009-02-14,,JUTH,Gombe United,0,0,,,,,,,RSSSF,rsssf:nig09:374 ogol:654278,,
 2008-09-0213,2008/09,Fase única,,23,2009-02-14,,Wikki Tourists,Kaduna United,0,0,,,,,,,RSSSF,rsssf:nig09:375 ogol:654277,,
 2008-09-0214,2008/09,Fase única,,23,2009-02-14,,Niger Tornadoes,Gateway,2,0,,,,,,,RSSSF,rsssf:nig09:376 ogol:654276,,
-2008-09-0215,2008/09,Fase única,,23,2009-02-15,,Lobi Stars,Enugu Rangers,3,0,,,awd,,,,RSSSF,rsssf:nig09:378 ogol:654282,,"decidido fora de campo; awarded 3-0, originally 1-1;"
-2008-09-0216,2008/09,Fase única,,23,2009-02-15,,Akwa United,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig09:379 ogol:654281,,Rangers played with 12 players
-2008-09-0217,2008/09,Fase única,,23,2009-02-15,,FC Abuja,Bayelsa United,0,0,,,,,,,RSSSF,rsssf:nig09:380 ogol:654284,,for 2 minutes after a mix-up
+2008-09-0215,2008/09,Fase única,,23,2009-02-15,,Lobi Stars,Enugu Rangers,3,0,,,awd,,,,RSSSF,rsssf:nig09:378 ogol:654282,,"decidido fora de campo; awarded 3-0, originally 1-1; Rangers played with 12 players for 2 minutes after a mix-up"
+2008-09-0216,2008/09,Fase única,,23,2009-02-15,,Akwa United,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig09:379 ogol:654281,,
+2008-09-0217,2008/09,Fase única,,23,2009-02-15,,FC Abuja,Bayelsa United,0,0,,,,,,,RSSSF,rsssf:nig09:380 ogol:654284,,
 2008-09-0218,2008/09,Fase única,,23,2009-02-15,,Nasarawa United,Warri Wolves,2,1,,,,a substitution],,,RSSSF,rsssf:nig09:381 ogol:654283,,
 2008-09-0219,2008/09,Fase única,,23,2009-04-08,,Kano Pillars,Zamfara United,2,1,,,,,,,RSSSF,rsssf:nig09:383 ogol:654275,,
 2008-09-0220,2008/09,Fase única,,23,2009-05-07,,Ocean Boys,Heartland,1,0,,,,,,,RSSSF,rsssf:nig09:385,,
@@ -4213,8 +4217,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0069,2013,Fase única,,7,2013-04-14,,Nembe City,Kaduna United,1,0,,,,,,,RSSSF,rsssf:nig2013:144 ogol:2785384,,
 2013-0070,2013,Fase única,,7,2013-04-14,,Warri Wolves,El-Kanemi Warriors,4,1,,,,,,,RSSSF,rsssf:nig2013:145 ogol:2785385,,
 2013-0071,2013,Fase única,,8,2013-04-24,,El-Kanemi Warriors,Shooting Stars,2,0,,,,,,,RSSSF,rsssf:nig2013:149 ogol:2785390,,
-2013-0072,2013,Fase única,,8,2013-04-24,,Kano Pillars,Heartland,,,,,abd,,,,RSSSF,rsssf:nig2013:150,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 28' due
-2013-0073,2013,Fase única,,8,2013-04-24,,Kwara United,Nembe City,2,0,,,,,,,RSSSF,rsssf:nig2013:151 ogol:2785389,,to crowd trouble]
+2013-0072,2013,Fase única,,8,2013-04-24,,Kano Pillars,Heartland,,,,,abd,,,,RSSSF,rsssf:nig2013:150,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 28' due to crowd trouble
+2013-0073,2013,Fase única,,8,2013-04-24,,Kwara United,Nembe City,2,0,,,,,,,RSSSF,rsssf:nig2013:151 ogol:2785389,,
 2013-0074,2013,Fase única,,8,2013-04-24,,Wikki Tourists,Sharks,1,1,,,,,,,RSSSF,rsssf:nig2013:152 ogol:2785386,,
 2013-0075,2013,Fase única,,8,2013-04-25,,Akwa United,ABS,2,2,,,,,,,RSSSF,rsssf:nig2013:154 ogol:2785391,,
 2013-0076,2013,Fase única,,8,2013-04-25,,Bayelsa United,Sunshine Stars,1,0,,,,,,,RSSSF,rsssf:nig2013:155 ogol:2785392,,
@@ -4297,9 +4301,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0153,2013,Fase única,,16,2013-06-05,,Wikki Tourists,Kwara United,2,1,,,,,,,RSSSF,rsssf:nig2013:260 ogol:2785467,,
 2013-0154,2013,Fase única,,16,2013-06-05,,Kano Pillars,Gombe United,4,0,,,,,,,RSSSF,rsssf:nig2013:261 ogol:2785468,,
 2013-0155,2013,Fase única,,16,2013-06-05,,ABS,Enyimba,3,0,,,,,,,RSSSF,rsssf:nig2013:262 ogol:2785472,,
-2013-0156,2013,Fase única,,16,2013-06-05,,Akwa United,Warri Wolves,,,,,abd,,,,RSSSF,rsssf:nig2013:263 ogol:2785473,,abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 45' after
-2013-0157,2013,Fase única,,16,2013-06-05,,Bayelsa United,Kaduna United,2,0,,,,,,,RSSSF,rsssf:nig2013:264 ogol:2785474,,referee claimed to be attacked
-2013-0158,2013,Fase única,,16,2013-06-05,,El-Kanemi Warriors,Heartland,1,0,,,,,,,RSSSF,rsssf:nig2013:265 ogol:2785469,,by home fans]
+2013-0156,2013,Fase única,,16,2013-06-05,,Akwa United,Warri Wolves,,,,,abd,,,,RSSSF,rsssf:nig2013:263 ogol:2785473,,abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 45' after referee claimed to be attacked by home fans
+2013-0157,2013,Fase única,,16,2013-06-05,,Bayelsa United,Kaduna United,2,0,,,,,,,RSSSF,rsssf:nig2013:264 ogol:2785474,,
+2013-0158,2013,Fase única,,16,2013-06-05,,El-Kanemi Warriors,Heartland,1,0,,,,,,,RSSSF,rsssf:nig2013:265 ogol:2785469,,
 2013-0159,2013,Fase única,,16,2013-06-05,,Lobi Stars,Dolphin,1,0,,,,,,,RSSSF,rsssf:nig2013:266 ogol:2785475,,
 2013-0160,2013,Fase única,,16,2013-06-06,,Sunshine Stars,Nasarawa United,3,0,,,,,,,RSSSF,rsssf:nig2013:268 ogol:2785471,,
 2013-0161,2013,Fase única,,16,2013-06-23,,Sharks,Enugu Rangers,1,0,,,,,,,RSSSF,rsssf:nig2013:270 ogol:2785470,,
@@ -4363,7 +4367,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0219,2013,Fase única,,22,2013-07-21,,Heartland,Warri Wolves,1,0,,,,,,,RSSSF,rsssf:nig2013:347 ogol:2785532,,
 2013-0220,2013,Fase única,,22,2013-07-21,,Enugu Rangers,Nembe City,2,0,,,,,,,RSSSF,rsssf:nig2013:348 ogol:2785533,,
 2013-0221,2013,Fase única,,22,2013-07-21,,Nasarawa United,Enyimba,1,1,,,,,,,RSSSF,rsssf:nig2013:349 ogol:2785534,,
-2013-0222,2013,Fase única,,22,2013-07-21,,Wikki Tourists,El-Kanemi Warriors,0,3,,,awd,,,,RSSSF,rsssf:nig2013:350 ogol:2785535,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85'
+2013-0222,2013,Fase única,,22,2013-07-21,,Wikki Tourists,El-Kanemi Warriors,0,3,,,awd,,,,RSSSF,rsssf:nig2013:350 ogol:2785535,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85' due to crowd trouble
 2013-0223,2013,Fase única,,23,2013-08-03,,Kwara United,Sharks,0,0,,,,,,,RSSSF,rsssf:nig2013:354 ogol:2785539,,
 2013-0224,2013,Fase única,,23,2013-08-03,,Dolphin,ABS,2,0,,,,,,,RSSSF,rsssf:nig2013:355 ogol:2785538,,
 2013-0225,2013,Fase única,,23,2013-08-04,,El-Kanemi Warriors,Enyimba,2,0,,,,,,,RSSSF,rsssf:nig2013:357 ogol:2785540,,
@@ -4430,8 +4434,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0286,2013,Fase única,,29,2013-09-01,,Akwa United,Sunshine Stars,4,0,,,,,,,RSSSF,rsssf:nig2013:441 ogol:2785602,,
 2013-0287,2013,Fase única,,29,2013-09-01,,Bayelsa United,Sharks,1,0,,,,,,,RSSSF,rsssf:nig2013:442 ogol:2785603,,
 2013-0288,2013,Fase única,,29,2013-09-01,,Gombe United,Nembe City,1,0,,,,,,,RSSSF,rsssf:nig2013:443 ogol:2785605,,
-2013-0289,2013,Fase única,,29,2013-09-01,,Kwara United,Warri Wolves,0,3,,,awd,,,,RSSSF,rsssf:nig2013:444 ogol:2785600,,decidido fora de campo; awarded 0-3; abandoned at 0-0
-2013-0290,2013,Fase única,,29,2013-09-01,,Lobi Stars,Nasarawa United,1,0,,,,,,,RSSSF,rsssf:nig2013:445 ogol:2785604,,due to crowd trouble]
+2013-0289,2013,Fase única,,29,2013-09-01,,Kwara United,Warri Wolves,0,3,,,awd,,,,RSSSF,rsssf:nig2013:444 ogol:2785600,,decidido fora de campo; awarded 0-3; abandoned at 0-0 due to crowd trouble
+2013-0290,2013,Fase única,,29,2013-09-01,,Lobi Stars,Nasarawa United,1,0,,,,,,,RSSSF,rsssf:nig2013:445 ogol:2785604,,
 2013-0291,2013,Fase única,,29,2013-09-01,,Shooting Stars,ABS,1,1,,,,,,,RSSSF,rsssf:nig2013:446 ogol:2785596,,
 2013-0292,2013,Fase única,,29,2013-09-01,,Wikki Tourists,Heartland,0,1,,,,,,,RSSSF,rsssf:nig2013:447 ogol:2785597,,
 2013-0293,2013,Fase única,,30,2013-09-08,,ABS,El-Kanemi Warriors,0,0,,,,,,,RSSSF,rsssf:nig2013:450 ogol:2785615,,
@@ -5262,8 +5266,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0355,2015,Fase única,,36,2015-11-01,,Enugu Rangers,Akwa United,2,2,,,,,,,RSSSF,rsssf:nig2015:567 ogol:4621135,,
 2015-0356,2015,Fase única,,36,2015-11-01,,Heartland,Giwa,3,2,,,,,,,RSSSF,rsssf:nig2015:568 ogol:4621128,,
 2015-0357,2015,Fase única,,36,2015-11-01,,Kwara United,FC Taraba,1,0,,,,,,,RSSSF,rsssf:nig2015:569 ogol:4621131,,
-2015-0358,2015,Fase única,,36,2015-11-01,,Nasarawa United,Sharks,3,0,,,awd,,,,RSSSF,rsssf:nig2015:570 ogol:4621130,,decidido fora de campo; awarded 3-0; abandoned at 2-2 in 55' after
-2015-0359,2015,Fase única,,36,2015-11-01,,Shooting Stars,Ifeanyi Ubah,2,1,,,,,,,RSSSF,rsssf:nig2015:571 ogol:4621129,,Sharks walked off]
+2015-0358,2015,Fase única,,36,2015-11-01,,Nasarawa United,Sharks,3,0,,,awd,,,,RSSSF,rsssf:nig2015:570 ogol:4621130,,decidido fora de campo; awarded 3-0; abandoned at 2-2 in 55' after Sharks walked off
+2015-0359,2015,Fase única,,36,2015-11-01,,Shooting Stars,Ifeanyi Ubah,2,1,,,,,,,RSSSF,rsssf:nig2015:571 ogol:4621129,,
 2015-0360,2015,Fase única,,36,2015-11-01,,Sunshine Stars,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig2015:572,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 77'
 2015-0361,2015,Fase única,,36,2015-11-01,,Warri Wolves,Bayelsa United,4,0,,,,,,,RSSSF,rsssf:nig2015:573 ogol:4621133,,
 2015-0362,2015,Fase única,,36,2015-11-01,,Wikki Tourists,Dolphin,2,0,,,,,,,RSSSF,rsssf:nig2015:574 ogol:4621127,,
@@ -5283,8 +5287,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0376,2015,Fase única,,38,2015-11-15,,Enugu Rangers,Bayelsa United,3,1,,,,,,,RSSSF,rsssf:nig2015:594 ogol:4621153,,
 2015-0377,2015,Fase única,,38,2015-11-15,,Heartland,El-Kanemi Warriors,2,1,,,,,,,RSSSF,rsssf:nig2015:595 ogol:4621147,,
 2015-0378,2015,Fase única,,38,2015-11-15,,Kwara United,Ifeanyi Ubah,2,0,,,,,,,RSSSF,rsssf:nig2015:596 ogol:4621150,,
-2015-0379,2015,Fase única,,38,2015-11-15,,Nasarawa United,Giwa,3,0,,,awd,,,,RSSSF,rsssf:nig2015:597 ogol:4621149,,decidido fora de campo; awarded 3-0; abandoned at 2-0 in 35' after
-2015-0380,2015,Fase única,,38,2015-11-15,,Shooting Stars,Dolphin,2,2,,,,,,,RSSSF,rsssf:nig2015:598 ogol:4621148,,Giwa walked off]
+2015-0379,2015,Fase única,,38,2015-11-15,,Nasarawa United,Giwa,3,0,,,awd,,,,RSSSF,rsssf:nig2015:597 ogol:4621149,,decidido fora de campo; awarded 3-0; abandoned at 2-0 in 35' after Giwa walked off
+2015-0380,2015,Fase única,,38,2015-11-15,,Shooting Stars,Dolphin,2,2,,,,,,,RSSSF,rsssf:nig2015:598 ogol:4621148,,
 2015-0381,2015,Fase única,,38,2015-11-15,,Sunshine Stars,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig2015:599 ogol:4621156,,
 2015-0382,2015,Fase única,,38,2015-11-15,,Wikki Tourists,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig2015:600 ogol:4621155,,
 2015-0383,2015,Fase única,,38,2015-11-16,,Warri Wolves,FC Taraba,5,1,,,,,,,RSSSF,rsssf:nig2015:602 ogol:4621152,,
@@ -5402,8 +5406,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0112,2016,Fase única,,12,2016-04-15,,MFM,Wikki Tourists,1,0,,,,,,,RSSSF,rsssf:nig2016:217 ogol:5163249,,
 2016-0113,2016,Fase única,,12,2016-04-16,,Nasarawa United,Plateau United,2,1,,,,,,,RSSSF,rsssf:nig2016:219 ogol:5163250,,
 2016-0114,2016,Fase única,,12,2016-04-16,,Shooting Stars,Heartland,2,1,,,,,,,RSSSF,rsssf:nig2016:220 ogol:5163251,,
-2016-0115,2016,Fase única,,12,2016-04-17,,Giwa,Enugu Rangers,,,,,n/p,,,,RSSSF,rsssf:nig2016:222,,jogo anulado; abandoned at 0-1 in 74' due to; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
-2016-0116,2016,Fase única,,12,2016-04-17,,Ifeanyi Ubah,Warri Wolves,1,0,,,,,,,RSSSF,rsssf:nig2016:223 ogol:5163255,,crowd trouble]
+2016-0115,2016,Fase única,,12,2016-04-17,,Giwa,Enugu Rangers,,,,,n/p,,,,RSSSF,rsssf:nig2016:222,,jogo anulado; abandoned at 0-1 in 74' due to crowd trouble; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
+2016-0116,2016,Fase única,,12,2016-04-17,,Ifeanyi Ubah,Warri Wolves,1,0,,,,,,,RSSSF,rsssf:nig2016:223 ogol:5163255,,
 2016-0117,2016,Fase única,,12,2016-04-17,,Lobi Stars,Akwa United,1,0,,,,,,,RSSSF,rsssf:nig2016:224 ogol:5163256,,
 2016-0118,2016,Fase única,,12,2016-04-17,,Niger Tornadoes,Ikorodu United,2,0,,,,,,,RSSSF,rsssf:nig2016:225 ogol:5163257,,
 2016-0119,2016,Fase única,,12,2016-04-17,,Rivers United,Kano Pillars,1,0,,,,,,,RSSSF,rsssf:nig2016:226 ogol:5163253,,
@@ -5423,8 +5427,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0133,2016,Fase única,,14,2016-04-30,,Ikorodu United,Heartland,3,1,,,,,,,RSSSF,rsssf:nig2016:250 ogol:5163269,,
 2016-0134,2016,Fase única,,14,2016-04-30,,MFM,Akwa United,3,0,,,,,,,RSSSF,rsssf:nig2016:251 ogol:5163270,,
 2016-0135,2016,Fase única,,14,2016-05-01,,Enyimba,Lobi Stars,2,2,,,,,,,RSSSF,rsssf:nig2016:253 ogol:5163277,,
-2016-0136,2016,Fase única,,14,2016-05-01,,Giwa,Wikki Tourists,,,,,n/p,,,,RSSSF,rsssf:nig2016:254 ogol:5163271,,decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
-2016-0137,2016,Fase única,,14,2016-05-01,,Ifeanyi Ubah,Abia Warriors,0,0,,,,,,,RSSSF,rsssf:nig2016:255 ogol:5163276,,to show for the match fixtured in Ilorin]
+2016-0136,2016,Fase única,,14,2016-05-01,,Giwa,Wikki Tourists,,,,,n/p,,,,RSSSF,rsssf:nig2016:254 ogol:5163271,,decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed to show for the match fixtured in Ilorin; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
+2016-0137,2016,Fase única,,14,2016-05-01,,Ifeanyi Ubah,Abia Warriors,0,0,,,,,,,RSSSF,rsssf:nig2016:255 ogol:5163276,,
 2016-0138,2016,Fase única,,14,2016-05-01,,Nasarawa United,Warri Wolves,2,0,,,,,,,RSSSF,rsssf:nig2016:256 ogol:5163275,,
 2016-0139,2016,Fase única,,14,2016-05-01,,Niger Tornadoes,El-Kanemi Warriors,1,0,,,,,,,RSSSF,rsssf:nig2016:257 ogol:5163278,,
 2016-0140,2016,Fase única,,14,2016-05-01,,Rivers United,Enugu Rangers,3,1,,,,,,,RSSSF,rsssf:nig2016:258 ogol:5163274,,
@@ -5440,8 +5444,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0150,2016,Fase única,,15,2016-05-08,,Plateau United,Sunshine Stars,0,0,,,,,,,RSSSF,rsssf:nig2016:272 ogol:5163282,,
 2016-0151,2016,Fase única,,15,2016-05-08,,Warri Wolves,Rivers United,0,1,,,,,,,RSSSF,rsssf:nig2016:273 ogol:5163284,,
 2016-0152,2016,Fase única,,15,2016-05-08,,Wikki Tourists,Nasarawa United,2,1,,,,,,,RSSSF,rsssf:nig2016:274 ogol:5163285,,
-2016-0153,2016,Fase única,,16,2016-05-11,,Giwa,Akwa United,,,,,n/p,,,,RSSSF,rsssf:nig2016:278 ogol:5163294,,decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
-2016-0154,2016,Fase única,,16,2016-05-11,,Ifeanyi Ubah,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig2016:279 ogol:5163295,,to show for the match fixtured in Ilorin]
+2016-0153,2016,Fase única,,16,2016-05-11,,Giwa,Akwa United,,,,,n/p,,,,RSSSF,rsssf:nig2016:278 ogol:5163294,,decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed to show for the match fixtured in Ilorin; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
+2016-0154,2016,Fase única,,16,2016-05-11,,Ifeanyi Ubah,Lobi Stars,1,0,,,,,,,RSSSF,rsssf:nig2016:279 ogol:5163295,,
 2016-0155,2016,Fase única,,16,2016-05-11,,Ikorodu United,Plateau United,2,2,,,,,,,RSSSF,rsssf:nig2016:280 ogol:5163289,,
 2016-0156,2016,Fase única,,16,2016-05-11,,MFM,Enyimba,0,0,,,,,,,RSSSF,rsssf:nig2016:281 ogol:5163296,,
 2016-0157,2016,Fase única,,16,2016-05-11,,Nasarawa United,Abia Warriors,3,2,,,,,,,RSSSF,rsssf:nig2016:282 ogol:5163293,,
@@ -5460,8 +5464,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0170,2016,Fase única,,17,2016-05-15,,Wikki Tourists,Shooting Stars,4,0,,,,,,,RSSSF,rsssf:nig2016:300 ogol:5163304,,
 2016-0171,2016,Fase única,,17,2016-05-15,,Lobi Stars,Giwa,,,,,n/p,,,,RSSSF,rsssf:nig2016:301 ogol:5163307,,jogo anulado (2-0); annulled; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
 2016-0172,2016,Fase única,,17,2016-05-16,,MFM,Niger Tornadoes,2,0,,,,,,,RSSSF,rsssf:nig2016:303 ogol:5163308,,
-2016-0173,2016,Fase única,,18,2016-05-18,,Giwa,Enyimba,,,,,n/p,,,,RSSSF,rsssf:nig2016:307 ogol:5163309,,decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
-2016-0174,2016,Fase única,,18,2016-05-18,,Heartland,Plateau United,0,0,,,,,,,RSSSF,rsssf:nig2016:308 ogol:5163310,,to show for the match fixtured in Ilorin]
+2016-0173,2016,Fase única,,18,2016-05-18,,Giwa,Enyimba,,,,,n/p,,,,RSSSF,rsssf:nig2016:307 ogol:5163309,,decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed to show for the match fixtured in Ilorin; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados
+2016-0174,2016,Fase única,,18,2016-05-18,,Heartland,Plateau United,0,0,,,,,,,RSSSF,rsssf:nig2016:308 ogol:5163310,,
 2016-0175,2016,Fase única,,18,2016-05-18,,Ikorodu United,Warri Wolves,1,0,,,,,,,RSSSF,rsssf:nig2016:309 ogol:5163311,,
 2016-0176,2016,Fase única,,18,2016-05-18,,Nasarawa United,Lobi Stars,2,1,,,,,,,RSSSF,rsssf:nig2016:310 ogol:5163315,,
 2016-0177,2016,Fase única,,18,2016-05-18,,Rivers United,Akwa United,1,0,,,,,,,RSSSF,rsssf:nig2016:311 ogol:5163314,,
@@ -5648,8 +5652,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0358,2016,Fase única,,38,2016-10-02,,Kano Pillars,Niger Tornadoes,1,1,,,,,,,RSSSF,rsssf:nig2016:605 ogol:5163518,,
 2016-0359,2016,Fase única,,38,2016-10-02,,Lobi Stars,Nasarawa United,2,0,,,,,,,RSSSF,rsssf:nig2016:606 ogol:5163516,,
 2016-0360,2016,Fase única,,38,2016-10-02,,MFM,Ifeanyi Ubah,1,0,,,,,,,RSSSF,rsssf:nig2016:607 ogol:5163517,,
-2016-0361,2016,Fase única,,38,2016-10-02,,Plateau United,Heartland,3,0,,,awd,,,,RSSSF,rsssf:nig2016:608 ogol:5163510,,decidido fora de campo; awarded 3-0; abandoned at 1-1 in 80';
-2016-0362,2016,Fase única,,38,2016-10-02,,Warri Wolves,Ikorodu United,1,0,,,,,,,RSSSF,rsssf:nig2016:609 ogol:5163512,,Heartland walked off]
+2016-0361,2016,Fase única,,38,2016-10-02,,Plateau United,Heartland,3,0,,,awd,,,,RSSSF,rsssf:nig2016:608 ogol:5163510,,decidido fora de campo; awarded 3-0; abandoned at 1-1 in 80'; Heartland walked off
+2016-0362,2016,Fase única,,38,2016-10-02,,Warri Wolves,Ikorodu United,1,0,,,,,,,RSSSF,rsssf:nig2016:609 ogol:5163512,,
 2016-0363,2016,Fase única,,38,2016-10-02,,Wikki Tourists,Sunshine Stars,2,0,,,,,,,RSSSF,rsssf:nig2016:610 ogol:5163513,,
 2017-0001,2017,Fase única,,1,2017-01-14,,Kano Pillars,Ifeanyi Ubah,3,0,,,awd,,,,RSSSF,rsssf:nig2017:46 ogol:5267437,,decidido fora de campo; awarded 3-0; abandoned at 1-0 in 50' as Ifeanyi Ubah walked off
 2017-0002,2017,Fase única,,1,2017-01-15,,Rivers United,El-Kanemi Warriors,2,1,,,,,,,RSSSF,rsssf:nig2017:48 ogol:5267441,,
@@ -7403,10 +7407,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0222,2021/22,Fase única,,23,2022-04-16,,Dakkada,Heartland,2,1,,,,,,,RSSSF,rsssf:nig2022:388 ogol:8443386,,
 2021-22-0223,2021/22,Fase única,,23,2022-04-16,,Enugu Rangers,Sunshine Stars,0,0,,,,,,,RSSSF,rsssf:nig2022:389 ogol:8443382,,
 2021-22-0224,2021/22,Fase única,,23,2022-04-16,,Gombe United,Akwa United,1,1,,,,,,,RSSSF,rsssf:nig2022:390 ogol:8443378,,
-2021-22-0225,2021/22,Fase única,,23,2022-04-16,,Kano Pillars,Katsina United,,,,,abd,,,,RSSSF,rsssf:nig2022:391,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 79' due to crowd
-2021-22-0226,2021/22,Fase única,,23,2022-04-16,,Nasarawa United,Remo Stars,1,1,,,,,,,RSSSF,rsssf:nig2022:392 ogol:8443387,,trouble; Kano 3 points deducted; this
-2021-22-0227,2021/22,Fase única,,23,2022-04-16,,Shooting Stars,Lobi Stars,3,0,,,,,,,RSSSF,rsssf:nig2022:393 ogol:8443379,,was the first match in two years which
-2021-22-0228,2021/22,Fase única,,23,2022-04-16,,Wikki Tourists,Kwara United,1,1,,,,,,,RSSSF,rsssf:nig2022:394 ogol:8443384,,Kano had been allowed to stage at home]
+2021-22-0225,2021/22,Fase única,,23,2022-04-16,,Kano Pillars,Katsina United,,,,,abd,,,,RSSSF,rsssf:nig2022:391,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 79' due to crowd trouble; Kano 3 points deducted; this was the first match in two years which Kano had been allowed to stage at home
+2021-22-0226,2021/22,Fase única,,23,2022-04-16,,Nasarawa United,Remo Stars,1,1,,,,,,,RSSSF,rsssf:nig2022:392 ogol:8443387,,
+2021-22-0227,2021/22,Fase única,,23,2022-04-16,,Shooting Stars,Lobi Stars,3,0,,,,,,,RSSSF,rsssf:nig2022:393 ogol:8443379,,
+2021-22-0228,2021/22,Fase única,,23,2022-04-16,,Wikki Tourists,Kwara United,1,1,,,,,,,RSSSF,rsssf:nig2022:394 ogol:8443384,,
 2021-22-0229,2021/22,Fase única,,23,2022-04-17,,Plateau United,MFM,2,0,,,,,,,RSSSF,rsssf:nig2022:396 ogol:8443385,,
 2021-22-0230,2021/22,Fase única,,23,2022-04-18,,Rivers United,Enyimba,2,0,,,,,,,RSSSF,rsssf:nig2022:398 ogol:8443381,,
 2021-22-0231,2021/22,Fase única,,23,2022-05-26,,Kano Pillars,Katsina United,1,0,,,,,,,RSSSF,rsssf:nig2022:400 ogol:8443380,,remaining 11'; jogo repetido (o primeiro foi suspenso)
@@ -7475,9 +7479,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0294,2021/22,Fase única,,30,2022-05-28,,Heartland,Shooting Stars,3,1,,,,,,,RSSSF,rsssf:nig2022:492 ogol:8443452,,
 2021-22-0295,2021/22,Fase única,,30,2022-05-28,,Kwara United,Akwa United,1,0,,,,,,,RSSSF,rsssf:nig2022:493 ogol:8443450,,
 2021-22-0296,2021/22,Fase única,,30,2022-05-28,,MFM,Gombe United,3,1,,,,,,,RSSSF,rsssf:nig2022:494 ogol:8443451,,
-2021-22-0297,2021/22,Fase única,,30,2022-05-28,,Niger Tornadoes,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig2022:495,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to crowd
-2021-22-0298,2021/22,Fase única,,30,2022-05-28,,Plateau United,Enugu Rangers,4,0,,,,,,,RSSSF,rsssf:nig2022:496 ogol:8443455,,trouble; Niger Tornadoes 2 points deducted;
-2021-22-0299,2021/22,Fase única,,30,2022-05-28,,Remo Stars,Kano Pillars,1,3,,,,,,,RSSSF,rsssf:nig2022:497 ogol:8443453,,points deduction later revoked]
+2021-22-0297,2021/22,Fase única,,30,2022-05-28,,Niger Tornadoes,Lobi Stars,,,,,abd,,,,RSSSF,rsssf:nig2022:495,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to crowd trouble; Niger Tornadoes 2 points deducted; points deduction later revoked
+2021-22-0298,2021/22,Fase única,,30,2022-05-28,,Plateau United,Enugu Rangers,4,0,,,,,,,RSSSF,rsssf:nig2022:496 ogol:8443455,,
+2021-22-0299,2021/22,Fase única,,30,2022-05-28,,Remo Stars,Kano Pillars,1,3,,,,,,,RSSSF,rsssf:nig2022:497 ogol:8443453,,
 2021-22-0300,2021/22,Fase única,,30,2022-05-28,,Sunshine Stars,Katsina United,2,0,,,,,,,RSSSF,rsssf:nig2022:498 ogol:8443448,,
 2021-22-0301,2021/22,Fase única,,30,2022-05-28,,Wikki Tourists,Abia Warriors,1,0,,,,,,,RSSSF,rsssf:nig2022:499 ogol:8443456,,
 2021-22-0302,2021/22,Fase única,,30,2022-06-22,,Niger Tornadoes,Lobi Stars,0,1,,,,,,,RSSSF,rsssf:nig2022:501 ogol:8443449,,second half; jogo repetido (o primeiro foi suspenso)
@@ -7618,8 +7622,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0055,2023,Primeira fase,A,11,2023-03-29,,El-Kanemi Warriors,Remo Stars,1,2,,,,,,,RSSSF,rsssf:nig2023:155 ogol:9386870,,
 2023-0056,2023,Primeira fase,A,12,2023-04-01,,Nasarawa United,El-Kanemi Warriors,1,2,,,,,,,RSSSF,rsssf:nig2023:159 ogol:9386885,,
 2023-0057,2023,Primeira fase,A,12,2023-04-02,,Akwa United,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig2023:161 ogol:9386879,,
-2023-0058,2023,Primeira fase,A,12,2023-04-02,,Remo Stars,Gombe United,,,,,abd,,,,RSSSF,rsssf:nig2023:162,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due
-2023-0059,2023,Primeira fase,A,12,2023-04-02,,Plateau United,Bendel Insurance,1,1,,,,,,,RSSSF,rsssf:nig2023:163 ogol:9386882,,to crowd trouble]
+2023-0058,2023,Primeira fase,A,12,2023-04-02,,Remo Stars,Gombe United,,,,,abd,,,,RSSSF,rsssf:nig2023:162,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to crowd trouble
+2023-0059,2023,Primeira fase,A,12,2023-04-02,,Plateau United,Bendel Insurance,1,1,,,,,,,RSSSF,rsssf:nig2023:163 ogol:9386882,,
 2023-0060,2023,Primeira fase,A,12,2023-04-02,,Kwara United,Shooting Stars,0,1,,,,,,,RSSSF,rsssf:nig2023:164 ogol:9386880,,
 2023-0061,2023,Primeira fase,A,12,2023-04-03,,Remo Stars,Gombe United,0,0,,,,,,,RSSSF,rsssf:nig2023:166 ogol:9386884,,second half; jogo repetido (o primeiro foi suspenso)
 2023-0062,2023,Primeira fase,A,13,2023-04-08,,Bendel Insurance,Kwara United,1,1,,,,,,,RSSSF,rsssf:nig2023:170 ogol:9386890,,
@@ -7717,8 +7721,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0154,2023,Primeira fase,B,13,2023-04-09,,Sunshine Stars,Enugu Rangers,1,1,,,,,,,RSSSF,rsssf:nig2023:381 ogol:9386889,,
 2023-0155,2023,Primeira fase,B,13,2023-04-09,,Wikki Tourists,Bayelsa United,1,2,,,,,,,RSSSF,rsssf:nig2023:382 ogol:9386888,,
 2023-0156,2023,Primeira fase,B,13,2023-04-09,,Niger Tornadoes,Rivers United,0,0,,,,,,,RSSSF,rsssf:nig2023:383 ogol:9386894,,
-2023-0157,2023,Primeira fase,B,14,2023-04-16,,Rivers United,Dakkada,,,,,abd,,,,RSSSF,rsssf:nig2023:387,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52'
-2023-0158,2023,Primeira fase,B,14,2023-04-16,,Bayelsa United,Lobi Stars,3,0,,,,,,,RSSSF,rsssf:nig2023:388 ogol:9386898,,due to heavy rain]
+2023-0157,2023,Primeira fase,B,14,2023-04-16,,Rivers United,Dakkada,,,,,abd,,,,RSSSF,rsssf:nig2023:387,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52' due to heavy rain
+2023-0158,2023,Primeira fase,B,14,2023-04-16,,Bayelsa United,Lobi Stars,3,0,,,,,,,RSSSF,rsssf:nig2023:388 ogol:9386898,,
 2023-0159,2023,Primeira fase,B,14,2023-04-16,,Enugu Rangers,Niger Tornadoes,2,2,,,,,,,RSSSF,rsssf:nig2023:389 ogol:9386900,,
 2023-0160,2023,Primeira fase,B,14,2023-04-16,,Abia Warriors,Sunshine Stars,2,1,,,,,,,RSSSF,rsssf:nig2023:390 ogol:9386899,,
 2023-0161,2023,Primeira fase,B,14,2023-04-16,,Doma United,Wikki Tourists,2,0,,,,,,,RSSSF,rsssf:nig2023:391 ogol:9386901,,
@@ -7920,9 +7924,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0160,2023/24,Fase única,,16,2023-12-28,,Rivers United,Bendel Insurance,1,1,,,,,,,RSSSF,rsssf:nig2024:288 ogol:9762075,,
 2023-24-0161,2023/24,Fase única,,17,2024-01-06,,Doma United,Katsina United,2,0,,,,,,,RSSSF,rsssf:nig2024:292 ogol:9762088,,
 2023-24-0162,2023/24,Fase única,,17,2024-01-06,,Bendel Insurance,Enugu Rangers,2,0,,,,,,,RSSSF,rsssf:nig2024:293 ogol:9762085,,
-2023-24-0163,2023/24,Fase única,,17,2024-01-07,,Gombe United,Rivers United,1,1,,,,,,,RSSSF,rsssf:nig2024:295 ogol:9762086,,Gombe United 3 points and 3 goals
-2023-24-0164,2023/24,Fase única,,17,2024-01-07,,Enyimba,Sporting Lagos,2,0,,,,,,,RSSSF,rsssf:nig2024:296 ogol:9762083,,deducted due to fan misconduct
-2023-24-0165,2023/24,Fase única,,17,2024-01-07,,Akwa United,Abia Warriors,3,1,,,,,,,RSSSF,rsssf:nig2024:297 ogol:9762087,,(assault on match officials)]
+2023-24-0163,2023/24,Fase única,,17,2024-01-07,,Gombe United,Rivers United,1,1,,,,,,,RSSSF,rsssf:nig2024:295 ogol:9762086,,Gombe United 3 points and 3 goals deducted due to fan misconduct (assault on match officials)
+2023-24-0164,2023/24,Fase única,,17,2024-01-07,,Enyimba,Sporting Lagos,2,0,,,,,,,RSSSF,rsssf:nig2024:296 ogol:9762083,,
+2023-24-0165,2023/24,Fase única,,17,2024-01-07,,Akwa United,Abia Warriors,3,1,,,,,,,RSSSF,rsssf:nig2024:297 ogol:9762087,,
 2023-24-0166,2023/24,Fase única,,17,2024-01-07,,Remo Stars,Sunshine Stars,2,0,,,,,,,RSSSF,rsssf:nig2024:298 ogol:9762089,,
 2023-24-0167,2023/24,Fase única,,17,2024-01-07,,Kano Pillars,Plateau United,2,1,,,,,,,RSSSF,rsssf:nig2024:299 ogol:9762092,,
 2023-24-0168,2023/24,Fase única,,17,2024-01-07,,Kwara United,Lobi Stars,0,2,,,,,,,RSSSF,rsssf:nig2024:300 ogol:9762091,,
@@ -7995,9 +7999,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0235,2023/24,Fase única,,24,2024-03-09,,Rivers United,Kano Pillars,1,1,,,,,,,RSSSF,rsssf:nig2024:430 ogol:9762153,,
 2023-24-0236,2023/24,Fase única,,24,2024-03-10,,Enugu Rangers,Kwara United,0,0,,,,,,,RSSSF,rsssf:nig2024:432 ogol:9762157,,
 2023-24-0237,2023/24,Fase única,,24,2024-03-10,,Abia Warriors,Lobi Stars,1,1,,,,,,,RSSSF,rsssf:nig2024:433 ogol:9762156,,
-2023-24-0238,2023/24,Fase única,,24,2024-03-10,,Enyimba,Doma United,0,0,,,,,,,RSSSF,rsssf:nig2024:434 ogol:9762160,,originally 1-0; disciplinary
+2023-24-0238,2023/24,Fase única,,24,2024-03-10,,Enyimba,Doma United,0,0,,,,,,,RSSSF,rsssf:nig2024:434 ogol:9762160,,originally 1-0; disciplinary committee annulled a change of decision taken by referee after restart of the game
 2023-24-0239,2023/24,Fase única,,24,2024-03-10,,Sporting Lagos,Remo Stars,4,1,,,,,,,RSSSF,rsssf:nig2024:435 ogol:9762159,,
-2023-24-0240,2023/24,Fase única,,24,2024-03-10,,Shooting Stars,Akwa United,3,0,,,,,,,RSSSF,rsssf:nig2024:436 ogol:9762161,,decision taken by referee
+2023-24-0240,2023/24,Fase única,,24,2024-03-10,,Shooting Stars,Akwa United,3,0,,,,,,,RSSSF,rsssf:nig2024:436 ogol:9762161,,
 2023-24-0241,2023/24,Fase única,,25,2024-03-13,,Plateau United,Gombe United,4,0,,,,,,,RSSSF,rsssf:nig2024:439 ogol:9762172,,
 2023-24-0242,2023/24,Fase única,,25,2024-03-13,,Remo Stars,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig2024:440 ogol:9762170,,
 2023-24-0243,2023/24,Fase única,,25,2024-03-13,,Heartland,Abia Warriors,2,0,,,,,,,RSSSF,rsssf:nig2024:441 ogol:9762165,,
@@ -8010,9 +8014,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0250,2023/24,Fase única,,25,2024-03-13,,Kwara United,Bayelsa United,1,0,,,,,,,RSSSF,rsssf:nig2024:448 ogol:9762168,,
 2023-24-0251,2023/24,Fase única,,26,2024-03-17,,Rivers United,Heartland,1,0,,,,,,,RSSSF,rsssf:nig2024:451 ogol:9762175,,
 2023-24-0252,2023/24,Fase única,,26,2024-03-17,,Abia Warriors,Sunshine Stars,0,0,,,,,,,RSSSF,rsssf:nig2024:452 ogol:9762174,,
-2023-24-0253,2023/24,Fase única,,26,2024-03-17,,Gombe United,Akwa United,1,1,,,,,,,RSSSF,rsssf:nig2024:453 ogol:9762181,,Gombe United 3 points and 3 goals
-2023-24-0254,2023/24,Fase única,,26,2024-03-17,,Katsina United,Plateau United,2,1,,,,,,,RSSSF,rsssf:nig2024:454 ogol:9762182,,deducted due to fan misconduct
-2023-24-0255,2023/24,Fase única,,26,2024-03-17,,Sporting Lagos,Kwara United,2,0,,,,,,,RSSSF,rsssf:nig2024:455 ogol:9762178,,(assault on match officials)]
+2023-24-0253,2023/24,Fase única,,26,2024-03-17,,Gombe United,Akwa United,1,1,,,,,,,RSSSF,rsssf:nig2024:453 ogol:9762181,,Gombe United 3 points and 3 goals deducted due to fan misconduct (assault on match officials)
+2023-24-0254,2023/24,Fase única,,26,2024-03-17,,Katsina United,Plateau United,2,1,,,,,,,RSSSF,rsssf:nig2024:454 ogol:9762182,,
+2023-24-0255,2023/24,Fase única,,26,2024-03-17,,Sporting Lagos,Kwara United,2,0,,,,,,,RSSSF,rsssf:nig2024:455 ogol:9762178,,
 2023-24-0256,2023/24,Fase única,,26,2024-03-17,,Enugu Rangers,Lobi Stars,2,1,,,,,,,RSSSF,rsssf:nig2024:456 ogol:9762176,,
 2023-24-0257,2023/24,Fase única,,26,2024-03-17,,Bendel Insurance,Doma United,4,0,,,,,,,RSSSF,rsssf:nig2024:457 ogol:9762173,,
 2023-24-0258,2023/24,Fase única,,26,2024-03-17,,Bayelsa United,Kano Pillars,2,1,,,,,,,RSSSF,rsssf:nig2024:458 ogol:9762177,,
@@ -8108,7 +8112,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0348,2023/24,Fase única,,35,2024-06-09,,Bayelsa United,Sporting Lagos,2,2,,,,,,,RSSSF,rsssf:nig2024:592,,
 2023-24-0349,2023/24,Fase única,,35,2024-06-09,,Heartland,Doma United,3,1,,,,,,,RSSSF,rsssf:nig2024:593,,
 2023-24-0350,2023/24,Fase única,,35,2024-06-09,,Rivers United,Shooting Stars,1,0,,,,,,,RSSSF,rsssf:nig2024:594 ogol:9762265,,
-2023-24-0351,2023/24,Fase única,,35,2024-06-09,,Enugu Rangers,Enyimba,3,0,,,awd,,,,RSSSF,rsssf:nig2024:595 ogol:9762264,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in injury
+2023-24-0351,2023/24,Fase única,,35,2024-06-09,,Enugu Rangers,Enyimba,3,0,,,awd,,,,RSSSF,rsssf:nig2024:595 ogol:9762264,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in injury time; Enyimba walked off after penalty was awarded to Rangers
 2023-24-0352,2023/24,Fase única,,36,2024-06-12,,Gombe United,Abia Warriors,1,3,,,,,,,RSSSF,rsssf:nig2024:599 ogol:9762277,,
 2023-24-0353,2023/24,Fase única,,36,2024-06-12,,Sporting Lagos,Plateau United,1,2,,,,,,,RSSSF,rsssf:nig2024:600 ogol:9762282,,
 2023-24-0354,2023/24,Fase única,,36,2024-06-12,,Kwara United,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig2024:601 ogol:9762281,,
@@ -8398,8 +8402,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0257,2024/25,Fase única,,26,2025-02-26,,Plateau United,Bayelsa United,1,0,,,,,,,RSSSF,rsssf:nig2025:431 ogol:10788769,,
 2024-25-0258,2024/25,Fase única,,26,2025-02-26,,Heartland,El-Kanemi Warriors,0,0,,,,,,,RSSSF,rsssf:nig2025:432 ogol:10788773,,
 2024-25-0259,2024/25,Fase única,,26,2025-02-26,,Enugu Rangers,Sunshine Stars,3,0,,,,,,,RSSSF,rsssf:nig2025:433 ogol:10788768,,
-2024-25-0260,2024/25,Fase única,,26,2025-02-27,,Rivers United,Katsina United,,,,,abd,,,,RSSSF,rsssf:nig2025:435,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time
-2024-25-0261,2024/25,Fase única,,26,2025-02-27,,Bendel Insurance,Ikorodu City,2,1,,,,,,,RSSSF,rsssf:nig2025:436 ogol:10788772,,due to heavy rain]
+2024-25-0260,2024/25,Fase única,,26,2025-02-27,,Rivers United,Katsina United,,,,,abd,,,,RSSSF,rsssf:nig2025:435,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due to heavy rain
+2024-25-0261,2024/25,Fase única,,26,2025-02-27,,Bendel Insurance,Ikorodu City,2,1,,,,,,,RSSSF,rsssf:nig2025:436 ogol:10788772,,
 2024-25-0262,2024/25,Fase única,,26,2025-02-28,,Rivers United,Katsina United,1,0,,,,,,,RSSSF,rsssf:nig2025:438 ogol:10788775,,second half; jogo repetido (o primeiro foi suspenso)
 2024-25-0263,2024/25,Fase única,,27,2025-03-01,,Sunshine Stars,Kwara United,4,2,,,,,,,RSSSF,rsssf:nig2025:442 ogol:10788777,,
 2024-25-0264,2024/25,Fase única,,27,2025-03-02,,Abia Warriors,Nasarawa United,1,1,,,,,,,RSSSF,rsssf:nig2025:444 ogol:10788781,,
@@ -8595,8 +8599,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0072,2025/26,Fase única,,8,2025-10-12,,Warri Wolves,Niger Tornadoes,1,1,,,,,,,RSSSF,rsssf:nig2026:159 ogol:11254279,,
 2025-26-0073,2025/26,Fase única,,8,2025-10-12,,Abia Warriors,El-Kanemi Warriors,2,0,,,,,,,RSSSF,rsssf:nig2026:160 ogol:11254283,,
 2025-26-0074,2025/26,Fase única,,8,2025-10-12,,Kun Khalifat,Enyimba,1,0,,,,,,,RSSSF,rsssf:nig2026:161 ogol:11254278,,
-2025-26-0075,2025/26,Fase única,,8,2025-10-12,,Kano Pillars,Shooting Stars,1,1,,,,,,,RSSSF,rsssf:nig2026:162 ogol:11254276,,"due to crowd trouble in this match, Kano"
-2025-26-0076,2025/26,Fase única,,8,2025-10-12,,Wikki Tourists,Kwara United,1,1,,,,,,,RSSSF,rsssf:nig2026:163 ogol:11254284,,Pillars had 3 points and 3 goals deducted]
+2025-26-0075,2025/26,Fase única,,8,2025-10-12,,Kano Pillars,Shooting Stars,1,1,,,,,,,RSSSF,rsssf:nig2026:162 ogol:11254276,,"due to crowd trouble in this match, Kano Pillars had 3 points and 3 goals deducted"
+2025-26-0076,2025/26,Fase única,,8,2025-10-12,,Wikki Tourists,Kwara United,1,1,,,,,,,RSSSF,rsssf:nig2026:163 ogol:11254284,,
 2025-26-0077,2025/26,Fase única,,8,2025-10-12,,Plateau United,Barau,2,0,,,,,,,RSSSF,rsssf:nig2026:164 ogol:11254285,,
 2025-26-0078,2025/26,Fase única,,8,2025-10-12,,Nasarawa United,Enugu Rangers,2,1,,,,,,,RSSSF,rsssf:nig2026:165 ogol:11254277,,
 2025-26-0079,2025/26,Fase única,,8,2025-10-12,,Katsina United,Remo Stars,3,1,,,,,,,RSSSF,rsssf:nig2026:166 ogol:11254280,,
@@ -8741,7 +8745,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0218,2025/26,Fase única,,22,2026-01-25,,Wikki Tourists,Kano Pillars,2,0,,,,,,,RSSSF,rsssf:nig2026:373 ogol:11414939,,
 2025-26-0219,2025/26,Fase única,,22,2026-01-25,,Enugu Rangers,Warri Wolves,4,2,,,,,,,RSSSF,rsssf:nig2026:374 ogol:11414935,,
 2025-26-0220,2025/26,Fase única,,22,2026-01-26,,Remo Stars,Kun Khalifat,1,1,,,,,,,RSSSF,rsssf:nig2026:376 ogol:11414941,,
-2025-26-0221,2025/26,Fase única,,22,2026-02-18,,Kwara United,Rivers United,1,1,,,,,,,RSSSF,rsssf:nig2026:378 ogol:11414936,,"due to crowd trouble in this match, Kwara"
+2025-26-0221,2025/26,Fase única,,22,2026-02-18,,Kwara United,Rivers United,1,1,,,,,,,RSSSF,rsssf:nig2026:378 ogol:11414936,,"due to crowd trouble in this match, Kwara United had 3 points and 3 goals deducted"
 2025-26-0222,2025/26,Fase única,,23,2026-01-28,,Kano Pillars,Katsina United,1,0,,,,,,,RSSSF,rsssf:nig2026:382 ogol:11414951,,
 2025-26-0223,2025/26,Fase única,,23,2026-01-28,,Nasarawa United,Enyimba,1,1,,,,,,,RSSSF,rsssf:nig2026:383 ogol:11414946,,
 2025-26-0224,2025/26,Fase única,,23,2026-01-28,,Abia Warriors,Wikki Tourists,1,1,,,,,,,RSSSF,rsssf:nig2026:384 ogol:11414952,,

@@ -92,46 +92,48 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-34-0019,1933/34,Fase única,,5,1933-10-19,,US Marocaine,Roches Noires,5,2,,,,,,,RSSSF,rsssf:maro34:42,,
 1933-34-0020,1933/34,Fase única,,5,1933-10-19,,Stade Marocain,SA Marrakech,2,1,,,,,,,RSSSF,rsssf:maro34:43,,
 1933-34-0021,1933/34,Fase única,,6,,,Olympique Marocain,US Marocaine,,,,,wo,,,,RSSSF,rsssf:maro34:46,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu)
-1933-34-0022,1933/34,Fase única,,6,,,USA Casablanca,Stade Marocain,,,,,wo,,,,RSSSF,rsssf:maro34:49,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
-1933-34-0023,1933/34,Fase única,,7,1933-12-10,,ASPTT Casablanca,US Marocaine,0,6,,,,,,,RSSSF,rsssf:maro34:52,,
-1933-34-0024,1933/34,Fase única,,7,1933-12-10,,Stade Marocain,Racing Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:53,,
-1933-34-0025,1933/34,Fase única,,7,1933-12-10,,Olympique Marocain,Roches Noires,3,2,,,,,,,RSSSF,rsssf:maro34:54,,
-1933-34-0026,1933/34,Fase única,,7,1933-12-10,,SA Marrakech,USA Casablanca,3,2,,,,,,,RSSSF,rsssf:maro34:55,,
-1933-34-0027,1933/34,Fase única,,8,1933-12-17,,Stade Marocain,US Marocaine,1,2,,,,,,,RSSSF,rsssf:maro34:59,,
-1933-34-0028,1933/34,Fase única,,8,1933-12-17,,Olympique Marocain,USA Casablanca,1,0,,,,,,,RSSSF,rsssf:maro34:60,,
-1933-34-0029,1933/34,Fase única,,8,1933-12-17,,SA Marrakech,Roches Noires,4,3,,,,,,,RSSSF,rsssf:maro34:61,,
-1933-34-0030,1933/34,Fase única,,8,1934-01-28,,ASPTT Casablanca,Racing Casablanca,1,0,,,,,,,RSSSF,rsssf:maro34:63,,
-1933-34-0031,1933/34,Fase única,,9,1934-01-14,,USA Casablanca,US Marocaine,0,8,,,,,,,RSSSF,rsssf:maro34:66,,
-1933-34-0032,1933/34,Fase única,,9,1934-01-14,,Roches Noires,Racing Casablanca,2,2,,,,,,,RSSSF,rsssf:maro34:67,,
-1933-34-0033,1933/34,Fase única,,9,1934-01-14,,ASPTT Casablanca,SA Marrakech,4,2,,,,,,,RSSSF,rsssf:maro34:68,,
-1933-34-0034,1933/34,Fase única,,9,1934-01-14,,Stade Marocain,Olympique Marocain,3,1,,,,,,,RSSSF,rsssf:maro34:69,,
-1933-34-0035,1933/34,Fase única,,10,1934-01-21,,Racing Casablanca,US Marocaine,1,0,,,,,,,RSSSF,rsssf:maro34:72,,
-1933-34-0036,1933/34,Fase única,,10,1934-01-21,,USA Casablanca,Roches Noires,1,0,,,,,,,RSSSF,rsssf:maro34:73,,
-1933-34-0037,1933/34,Fase única,,10,1934-01-21,,Stade Marocain,ASPTT Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:74,,
-1933-34-0038,1933/34,Fase única,,10,1934-01-21,,SA Marrakech,Olympique Marocain,3,4,,,,,,,RSSSF,rsssf:maro34:75,,
-1933-34-0039,1933/34,Fase única,,11,1934-02-11,,US Marocaine,SA Marrakech,4,2,,,,,,,RSSSF,rsssf:maro34:78,,
-1933-34-0040,1933/34,Fase única,,11,1934-02-11,,ASPTT Casablanca,USA Casablanca,1,4,,,,,,,RSSSF,rsssf:maro34:79,,
-1933-34-0041,1933/34,Fase única,,11,1934-02-11,,Roches Noires,Stade Marocain,1,2,,,,,,,RSSSF,rsssf:maro34:80,,
-1933-34-0042,1933/34,Fase única,,11,1934-02-11,,Olympique Marocain,Racing Casablanca,2,0,,,,,,,RSSSF,rsssf:maro34:81,,
-1933-34-0043,1933/34,Fase única,,12,1934-02-25,,SA Marrakech,Stade Marocain,4,0,,,,,,,RSSSF,rsssf:maro34:85,,
-1933-34-0044,1933/34,Fase única,,12,1934-02-25,,USA Casablanca,Racing Casablanca,1,4,,,,,,,RSSSF,rsssf:maro34:86,,
-1933-34-0045,1933/34,Fase única,,12,1934-04-01,,Olympique Marocain,ASPTT Casablanca,1,2,,,,,,,RSSSF,rsssf:maro34:88,Apr ?,
-1933-34-0046,1933/34,Fase única,,12,1934-04-01,,Roches Noires,US Marocaine,,,,,wo,,,,RSSSF,rsssf:maro34:90,,vitória do Roches Noires sem placar conhecido (a página diz só quem venceu)
-1933-34-0047,1933/34,Fase única,,13,1934-03-11,,US Marocaine,Olympique Marocain,1,4,,,,,,,RSSSF,rsssf:maro34:93,,
-1933-34-0048,1933/34,Fase única,,13,1934-03-11,,Roches Noires,ASPTT Casablanca,0,5,,,,,,,RSSSF,rsssf:maro34:94,,
-1933-34-0049,1933/34,Fase única,,13,1934-03-11,,Racing Casablanca,SA Marrakech,2,2,,,,,,,RSSSF,rsssf:maro34:95,,
-1933-34-0050,1933/34,Fase única,,13,1934-03-11,,Stade Marocain,USA Casablanca,0,4,,,,,,,RSSSF,rsssf:maro34:96,,
-1933-34-0051,1933/34,Fase única,,14,1934-03-04,,Racing Casablanca,Stade Marocain,3,3,,,,,,,RSSSF,rsssf:maro34:100,,
-1933-34-0052,1933/34,Fase única,,14,1934-03-18,,US Marocaine,ASPTT Casablanca,4,1,,,,,,,RSSSF,rsssf:maro34:102,,
-1933-34-0053,1933/34,Fase única,,14,1934-03-18,,SA Marrakech,USA Casablanca,2,1,,,,,,,RSSSF,rsssf:maro34:103,,
-1933-34-0054,1933/34,Fase única,,14,1934-03-18,,Olympique Marocain,Roches Noires,2,1,,,,,,,RSSSF,rsssf:maro34:104,,
-1933-34-0055,1933/34,Fase única,,,1934-05-14,,Roches Noires,AS Marrakech,3,1,,,,,,,RSSSF,rsssf:maro34:123,,
-1933-34-0056,1933/34,Fase única,,,1934-05-14,,AS Tanger-Fès,USA Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:124,,
-1933-34-0057,1933/34,Fase única,,,1934-05-20,,Roches Noires,AS Tanger-Fès,0,0,,,,,,,RSSSF,rsssf:maro34:126,,aet
-1933-34-0058,1933/34,Fase única,,,1934-05-21,,USA Casablanca,AS Marrakech,3,0,,,,,,,RSSSF,rsssf:maro34:128,,
-1933-34-0059,1933/34,Fase única,,,1934-05-27,,AS Tanger-Fès,Roches Noires,1,1,,,,,,,RSSSF,rsssf:maro34:130,,aet
-1933-34-0060,1933/34,Fase única,,,1934-06-03,,AS Tanger-Fès,Roches Noires,0,1,,,,,,,RSSSF,rsssf:maro34:132,,
-1933-34-0061,1933/34,Fase única,,,1934-06-10,,USA Casablanca,AS Tanger-Fès,1,2,,,,,,,RSSSF,rsssf:maro34:134,,
+1933-34-0022,1933/34,Fase única,,6,,,ASPTT Casablanca,Roches Noires,,,,,emp,,,,RSSSF,rsssf:maro34:47,,empate sem placar conhecido (a página diz só que foi empate)
+1933-34-0023,1933/34,Fase única,,6,,,SA Marrakech,Racing Casablanca,,,,,emp,,,,RSSSF,rsssf:maro34:48,,empate sem placar conhecido (a página diz só que foi empate)
+1933-34-0024,1933/34,Fase única,,6,,,USA Casablanca,Stade Marocain,,,,,wo,,,,RSSSF,rsssf:maro34:49,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
+1933-34-0025,1933/34,Fase única,,7,1933-12-10,,ASPTT Casablanca,US Marocaine,0,6,,,,,,,RSSSF,rsssf:maro34:52,,
+1933-34-0026,1933/34,Fase única,,7,1933-12-10,,Stade Marocain,Racing Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:53,,
+1933-34-0027,1933/34,Fase única,,7,1933-12-10,,Olympique Marocain,Roches Noires,3,2,,,,,,,RSSSF,rsssf:maro34:54,,
+1933-34-0028,1933/34,Fase única,,7,1933-12-10,,SA Marrakech,USA Casablanca,3,2,,,,,,,RSSSF,rsssf:maro34:55,,
+1933-34-0029,1933/34,Fase única,,8,1933-12-17,,Stade Marocain,US Marocaine,1,2,,,,,,,RSSSF,rsssf:maro34:59,,
+1933-34-0030,1933/34,Fase única,,8,1933-12-17,,Olympique Marocain,USA Casablanca,1,0,,,,,,,RSSSF,rsssf:maro34:60,,
+1933-34-0031,1933/34,Fase única,,8,1933-12-17,,SA Marrakech,Roches Noires,4,3,,,,,,,RSSSF,rsssf:maro34:61,,
+1933-34-0032,1933/34,Fase única,,8,1934-01-28,,ASPTT Casablanca,Racing Casablanca,1,0,,,,,,,RSSSF,rsssf:maro34:63,,
+1933-34-0033,1933/34,Fase única,,9,1934-01-14,,USA Casablanca,US Marocaine,0,8,,,,,,,RSSSF,rsssf:maro34:66,,
+1933-34-0034,1933/34,Fase única,,9,1934-01-14,,Roches Noires,Racing Casablanca,2,2,,,,,,,RSSSF,rsssf:maro34:67,,
+1933-34-0035,1933/34,Fase única,,9,1934-01-14,,ASPTT Casablanca,SA Marrakech,4,2,,,,,,,RSSSF,rsssf:maro34:68,,
+1933-34-0036,1933/34,Fase única,,9,1934-01-14,,Stade Marocain,Olympique Marocain,3,1,,,,,,,RSSSF,rsssf:maro34:69,,
+1933-34-0037,1933/34,Fase única,,10,1934-01-21,,Racing Casablanca,US Marocaine,1,0,,,,,,,RSSSF,rsssf:maro34:72,,
+1933-34-0038,1933/34,Fase única,,10,1934-01-21,,USA Casablanca,Roches Noires,1,0,,,,,,,RSSSF,rsssf:maro34:73,,
+1933-34-0039,1933/34,Fase única,,10,1934-01-21,,Stade Marocain,ASPTT Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:74,,
+1933-34-0040,1933/34,Fase única,,10,1934-01-21,,SA Marrakech,Olympique Marocain,3,4,,,,,,,RSSSF,rsssf:maro34:75,,
+1933-34-0041,1933/34,Fase única,,11,1934-02-11,,US Marocaine,SA Marrakech,4,2,,,,,,,RSSSF,rsssf:maro34:78,,
+1933-34-0042,1933/34,Fase única,,11,1934-02-11,,ASPTT Casablanca,USA Casablanca,1,4,,,,,,,RSSSF,rsssf:maro34:79,,
+1933-34-0043,1933/34,Fase única,,11,1934-02-11,,Roches Noires,Stade Marocain,1,2,,,,,,,RSSSF,rsssf:maro34:80,,
+1933-34-0044,1933/34,Fase única,,11,1934-02-11,,Olympique Marocain,Racing Casablanca,2,0,,,,,,,RSSSF,rsssf:maro34:81,,
+1933-34-0045,1933/34,Fase única,,12,1934-02-25,,SA Marrakech,Stade Marocain,4,0,,,,,,,RSSSF,rsssf:maro34:85,,
+1933-34-0046,1933/34,Fase única,,12,1934-02-25,,USA Casablanca,Racing Casablanca,1,4,,,,,,,RSSSF,rsssf:maro34:86,,
+1933-34-0047,1933/34,Fase única,,12,1934-04-01,,Olympique Marocain,ASPTT Casablanca,1,2,,,,,,,RSSSF,rsssf:maro34:88,Apr ?,
+1933-34-0048,1933/34,Fase única,,12,1934-04-01,,Roches Noires,US Marocaine,,,,,wo,,,,RSSSF,rsssf:maro34:90,,vitória do Roches Noires sem placar conhecido (a página diz só quem venceu)
+1933-34-0049,1933/34,Fase única,,13,1934-03-11,,US Marocaine,Olympique Marocain,1,4,,,,,,,RSSSF,rsssf:maro34:93,,
+1933-34-0050,1933/34,Fase única,,13,1934-03-11,,Roches Noires,ASPTT Casablanca,0,5,,,,,,,RSSSF,rsssf:maro34:94,,
+1933-34-0051,1933/34,Fase única,,13,1934-03-11,,Racing Casablanca,SA Marrakech,2,2,,,,,,,RSSSF,rsssf:maro34:95,,
+1933-34-0052,1933/34,Fase única,,13,1934-03-11,,Stade Marocain,USA Casablanca,0,4,,,,,,,RSSSF,rsssf:maro34:96,,
+1933-34-0053,1933/34,Fase única,,14,1934-03-04,,Racing Casablanca,Stade Marocain,3,3,,,,,,,RSSSF,rsssf:maro34:100,,
+1933-34-0054,1933/34,Fase única,,14,1934-03-18,,US Marocaine,ASPTT Casablanca,4,1,,,,,,,RSSSF,rsssf:maro34:102,,
+1933-34-0055,1933/34,Fase única,,14,1934-03-18,,SA Marrakech,USA Casablanca,2,1,,,,,,,RSSSF,rsssf:maro34:103,,
+1933-34-0056,1933/34,Fase única,,14,1934-03-18,,Olympique Marocain,Roches Noires,2,1,,,,,,,RSSSF,rsssf:maro34:104,,
+1933-34-0057,1933/34,Fase única,,,1934-05-14,,Roches Noires,AS Marrakech,3,1,,,,,,,RSSSF,rsssf:maro34:123,,
+1933-34-0058,1933/34,Fase única,,,1934-05-14,,AS Tanger-Fès,USA Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:124,,
+1933-34-0059,1933/34,Fase única,,,1934-05-20,,Roches Noires,AS Tanger-Fès,0,0,,,,,,,RSSSF,rsssf:maro34:126,,aet
+1933-34-0060,1933/34,Fase única,,,1934-05-21,,USA Casablanca,AS Marrakech,3,0,,,,,,,RSSSF,rsssf:maro34:128,,
+1933-34-0061,1933/34,Fase única,,,1934-05-27,,AS Tanger-Fès,Roches Noires,1,1,,,,,,,RSSSF,rsssf:maro34:130,,aet
+1933-34-0062,1933/34,Fase única,,,1934-06-03,,AS Tanger-Fès,Roches Noires,0,1,,,,,,,RSSSF,rsssf:maro34:132,,
+1933-34-0063,1933/34,Fase única,,,1934-06-10,,USA Casablanca,AS Tanger-Fès,1,2,,,,,,,RSSSF,rsssf:maro34:134,,
 1934-35-0001,1934/35,Fase única,,1,1934-10-07,,US Marocaine,SA Marrakech,8,1,,,,,,,RSSSF,rsssf:maro35:16,,
 1934-35-0002,1934/35,Fase única,,1,1934-10-07,,ASPTT Casablanca,Racing Casablanca,2,2,,,,,,,RSSSF,rsssf:maro35:17,,
 1934-35-0003,1934/35,Fase única,,1,1934-10-07,,Olympique Marocain,Roches Noires,4,1,,,,,,,RSSSF,rsssf:maro35:18,,
@@ -617,7 +619,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1944-45-0035,1944/45,Quartas de final,,,1945-05-13,,USD Meknès,Racing Casablanca,2,4,,,,,,,RSSSF,rsssf:maro3944:799,,
 1944-45-0036,1944/45,Semifinal,,,1945-05-27,,US Marocaine,Ideal Casablanca,5,3,,,,,,,RSSSF,rsssf:maro3944:802,,
 1944-45-0037,1944/45,Semifinal,,,1945-05-27,,Racing Casablanca,SA Marrakech,1,0,,,,,,,RSSSF,rsssf:maro3944:803,,
-1944-45-0038,1944/45,Final,,,1945-06-03,,Racing Casablanca,US Marocaine,,,,,awd,,,,RSSSF,rsssf:maro3944:806,,USM forfeited
+1944-45-0038,1944/45,Final,,,1945-06-03,,Racing Casablanca,US Marocaine,,,,,awd,,,,RSSSF,rsssf:maro3944:806,,decidido fora de campo; USM forfeited
 1944-45-0039,1944/45,Final,,,1945-06-10,,Racing Casablanca,US Marocaine,3,1,,,,,,,RSSSF,rsssf:maro3944:812,,
 1945-46-0001,1945/46,Primeira fase,,,1946-04-28,,AS Tanger-Fès,US Petitjean,1,1,,,,,,,RSSSF,rsssf:maro46:19,,
 1945-46-0002,1945/46,Primeira fase,,,1946-04-28,,US Oujda,Stade Meknès,2,0,,,,,,,RSSSF,rsssf:maro46:20,,
@@ -6263,8 +6265,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0047,2003/04,Fase única,,6,2003-12-03,,Kawkab Marrakech,Raja Casablanca,0,0,,,,,,,RSSSF,rsssf:maro04:110,,
 2003-04-0048,2003/04,Fase única,,6,2004-01-04,,Chabab Mohammédia,Wydad Casablanca,0,2,,,,,,,RSSSF,rsssf:maro04:112,,
 2003-04-0049,2003/04,Fase única,,7,2003-10-25,,Chabab Mohammédia,FAR Rabat,0,4,,,,,,,RSSSF,rsssf:maro04:116,,
-2003-04-0050,2003/04,Fase única,,7,2003-10-26,,Raja Casablanca,RS Settat,0,0,,,awd,,,,RSSSF,rsssf:maro04:118,,decidido fora de campo; awarded 0-0 win to Raja; RS Settat
-2003-04-0051,2003/04,Fase única,,7,2003-10-26,,MAS Fès,IZ Khémisset,0,0,,,,,,,RSSSF,rsssf:maro04:119,,forfeited due to player strike]
+2003-04-0050,2003/04,Fase única,,7,2003-10-26,,Raja Casablanca,RS Settat,0,0,,,awd,,,,RSSSF,rsssf:maro04:118,,decidido fora de campo; awarded 0-0 win to Raja; RS Settat forfeited due to player strike
+2003-04-0051,2003/04,Fase única,,7,2003-10-26,,MAS Fès,IZ Khémisset,0,0,,,,,,,RSSSF,rsssf:maro04:119,,
 2003-04-0052,2003/04,Fase única,,7,2003-10-26,,JS Massira,Wydad Casablanca,0,1,,,,,,,RSSSF,rsssf:maro04:120,,
 2003-04-0053,2003/04,Fase única,,7,2003-10-26,,MC Oujda,CODM Meknès,0,1,,,,,,,RSSSF,rsssf:maro04:121,,
 2003-04-0054,2003/04,Fase única,,7,2003-10-26,,IR Tanger,Kawkab Marrakech,0,1,,,,,,,RSSSF,rsssf:maro04:122,,
@@ -6821,7 +6823,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0125,2005/06,Fase única,,16,2006-01-29,,Chabab Mohammédia,Wydad Casablanca,0,1,,,,,,,RSSSF,rsssf:maro06:228 ogol:10145796,,
 2005-06-0126,2005/06,Fase única,,16,2006-01-29,,DH El Jadida,MC Oujda,1,0,,,,,,,RSSSF,rsssf:maro06:229 ogol:10145793,,
 2005-06-0127,2005/06,Fase única,,16,2006-02-08,,OC Khouribga,FAR Rabat,2,1,,,,,,,RSSSF,rsssf:maro06:231 ogol:10145801,,
-2005-06-0128,2005/06,Fase única,,16,2006-02-08,,Union Touarga,IZ Khémisset,0,2,,,awd,,,,RSSSF,rsssf:maro06:232,,decidido fora de campo; awarded 0-2; US Touarga dns;
+2005-06-0128,2005/06,Fase única,,16,2006-02-08,,Union Touarga,IZ Khémisset,0,2,,,awd,,,,RSSSF,rsssf:maro06:232,,decidido fora de campo; awarded 0-2; US Touarga dns; 2 points deducted
 2005-06-0129,2005/06,Fase única,,17,2006-02-04,,FAR Rabat,CODM Meknès,3,1,,,,,,,RSSSF,rsssf:maro06:236 ogol:10145798,,
 2005-06-0130,2005/06,Fase única,,17,2006-02-04,,Olympic Safi,OC Khouribga,2,0,,,,,,,RSSSF,rsssf:maro06:237 ogol:10145799,,
 2005-06-0131,2005/06,Fase única,,17,2006-02-05,,JS Massira,IR Tanger,1,1,,,,,,,RSSSF,rsssf:maro06:239 ogol:10145805,,
@@ -7488,8 +7490,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0072,2008/09,Fase única,,9,2008-11-05,,KAC Kénitra,IZ Khémisset,1,1,,,,,,,RSSSF,rsssf:maro09:188 ogol:612516,,
 2008-09-0073,2008/09,Fase única,,10,2008-11-09,,Hassania Agadir,KAC Kénitra,2,1,,,,,,,RSSSF,rsssf:maro09:191 ogol:612525,,
 2008-09-0074,2008/09,Fase única,,10,2008-11-09,,AS Salé,Wydad Casablanca,0,0,,,,,,,RSSSF,rsssf:maro09:192 ogol:612523,,
-2008-09-0075,2008/09,Fase única,,10,2008-11-09,,JS Massira,DH El Jadida,0,1,,,awd,,,,RSSSF,rsssf:maro09:193 ogol:612527,,decidido fora de campo; awarded 0-1; JS El Massira
-2008-09-0076,2008/09,Fase única,,10,2008-11-09,,Olympic Safi,Chabab Mohammédia,2,1,,,,,,,RSSSF,rsssf:maro09:194 ogol:612529,,dns and have 2 points deducted]
+2008-09-0075,2008/09,Fase única,,10,2008-11-09,,JS Massira,DH El Jadida,0,1,,,awd,,,,RSSSF,rsssf:maro09:193 ogol:612527,,decidido fora de campo; awarded 0-1; JS El Massira dns and have 2 points deducted
+2008-09-0076,2008/09,Fase única,,10,2008-11-09,,Olympic Safi,Chabab Mohammédia,2,1,,,,,,,RSSSF,rsssf:maro09:194 ogol:612529,,
 2008-09-0077,2008/09,Fase única,,10,2008-11-09,,FAR Rabat,Kawkab Marrakech,2,0,,,,,,,RSSSF,rsssf:maro09:195 ogol:612524,,
 2008-09-0078,2008/09,Fase única,,10,2008-11-09,,Moghreb Tétouan,OC Khouribga,1,1,,,,,,,RSSSF,rsssf:maro09:196 ogol:612528,,
 2008-09-0079,2008/09,Fase única,,10,2008-11-09,,Raja Casablanca,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro09:197 ogol:612530,,
@@ -8705,9 +8707,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0089,2013/14,Fase única,,12,2013-12-06,,Olympic Safi,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro2014:222 ogol:3029295,,
 2013-14-0090,2013/14,Fase única,,12,2013-12-07,,Moghreb Tétouan,KAC Kénitra,0,0,,,,,,,RSSSF,rsssf:maro2014:224 ogol:3029294,,
 2013-14-0091,2013/14,Fase única,,12,2013-12-07,,Wydad Fès,AS Salé,1,0,,,,,,,RSSSF,rsssf:maro2014:225 ogol:3029301,,
-2013-14-0092,2013/14,Fase única,,12,2013-12-08,,OC Khouribga,FUS Rabat,0,3,,,awd,,,,RSSSF,rsssf:maro2014:227 ogol:3029296,,"decidido fora de campo; awarded 0-3; originally 1-1, OCK"
-2013-14-0093,2013/14,Fase única,,12,2013-12-08,,RS Berkane,Hassania Agadir,1,0,,,,,,,RSSSF,rsssf:maro2014:228 ogol:3029298,,did not provide for television
-2013-14-0094,2013/14,Fase única,,12,2013-12-08,,Chabab Rif Hoceima,Wydad Casablanca,2,0,,,,,,,RSSSF,rsssf:maro2014:229 ogol:3029299,,transmission]
+2013-14-0092,2013/14,Fase única,,12,2013-12-08,,OC Khouribga,FUS Rabat,0,3,,,awd,,,,RSSSF,rsssf:maro2014:227 ogol:3029296,,"decidido fora de campo; awarded 0-3; originally 1-1, OCK did not provide for television transmission"
+2013-14-0093,2013/14,Fase única,,12,2013-12-08,,RS Berkane,Hassania Agadir,1,0,,,,,,,RSSSF,rsssf:maro2014:228 ogol:3029298,,
+2013-14-0094,2013/14,Fase única,,12,2013-12-08,,Chabab Rif Hoceima,Wydad Casablanca,2,0,,,,,,,RSSSF,rsssf:maro2014:229 ogol:3029299,,
 2013-14-0095,2013/14,Fase única,,12,2013-12-08,,FAR Rabat,DH El Jadida,1,0,,,,,,,RSSSF,rsssf:maro2014:230 ogol:3029300,,
 2013-14-0096,2013/14,Fase única,,12,2014-01-02,,Raja Casablanca,Kawkab Marrakech,0,0,,,,,,,RSSSF,rsssf:maro2014:232 ogol:3029297,,
 2013-14-0097,2013/14,Fase única,,13,2013-12-13,,KAC Kénitra,AS Salé,1,1,,,,,,,RSSSF,rsssf:maro2014:236 ogol:3029309,,

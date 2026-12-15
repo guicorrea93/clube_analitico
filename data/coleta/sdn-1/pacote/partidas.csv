@@ -917,8 +917,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0018,2009,Primeira fase,,3,2009-02-28,,Al-Amal de Atbara,Hay Al-Arab,0,1,,,,,,,RSSSF,rsssf:soed09:79 ogol:735914,,
 2009-0019,2009,Primeira fase,,4,2009-03-09,,Al-Nil de Hasahisa,Al-Hilal de Kaduqli,2,0,,,,,,,RSSSF,rsssf:soed09:84 ogol:735919,,
 2009-0020,2009,Primeira fase,,4,2009-03-09,,Al-Merghani,Al-Amal de Atbara,1,1,,,,,,,RSSSF,rsssf:soed09:85 ogol:735917,,
-2009-0021,2009,Primeira fase,,4,2009-03-09,,Al-Shimali de Atbara,Al-Hilal de Port Sudan,0,2,,,awd,,,,RSSSF,rsssf:soed09:86 ogol:735920,,"decidido fora de campo; awarded 0-2, originally 1-0;"
-2009-0022,2009,Primeira fase,,4,2009-03-09,,Hay Al-Arab,Al-Mawrada,2,1,,,,,,,RSSSF,rsssf:soed09:87 ogol:735915,,Shimali used suspended player]
+2009-0021,2009,Primeira fase,,4,2009-03-09,,Al-Shimali de Atbara,Al-Hilal de Port Sudan,0,2,,,awd,,,,RSSSF,rsssf:soed09:86 ogol:735920,,"decidido fora de campo; awarded 0-2, originally 1-0; Shimali used suspended player"
+2009-0022,2009,Primeira fase,,4,2009-03-09,,Hay Al-Arab,Al-Mawrada,2,1,,,,,,,RSSSF,rsssf:soed09:87 ogol:735915,,
 2009-0023,2009,Primeira fase,,4,2009-03-09,,Al-Khartoum,Al-Ittihad de Wad Medani,2,0,,,,,,,RSSSF,rsssf:soed09:88 ogol:735916,,
 2009-0024,2009,Primeira fase,,4,2009-03-10,,Al-Ahli de Wad Medani,Al-Hilal de Omdurman,2,5,,,,,,,RSSSF,rsssf:soed09:90 ogol:735918,,
 2009-0025,2009,Primeira fase,,5,2009-03-13,,Al-Khartoum,Al-Amal de Atbara,1,0,,,,,,,RSSSF,rsssf:soed09:95 ogol:735921,,
@@ -1072,9 +1072,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0015,2010,Fase única,,3,2010-03-05,,Al-Merghani,Jazeerat Al-Feel,1,3,,,,,,,RSSSF,rsssf:soed2010:65 ogol:1659242,,
 2010-0016,2010,Fase única,,3,2010-03-05,,Al-Ahli de Cartum,Al-Khartoum,2,2,,,,,,,RSSSF,rsssf:soed2010:66 ogol:1659241,,
 2010-0017,2010,Fase única,,3,2010-03-06,,Al-Nil de Hasahisa,Al-Ittihad de Wad Medani,2,0,,,,,,,RSSSF,rsssf:soed2010:68 ogol:1659244,,
-2010-0018,2010,Fase única,,3,2010-03-06,,Al-Merreikh,Al-Amal de Atbara,,,,,abd,,,,RSSSF,rsssf:soed2010:69,,abandonado ou suspenso; não vale na tabela; abandoned after Endurance Idahor (Merreikh)
-2010-0019,2010,Fase única,,3,2010-03-06,,Hay Al-Arab,Al-Mawrada,1,1,,,,,,,RSSSF,rsssf:soed2010:70 ogol:1659246,,"collapsed on the field and died, 25 years"
-2010-0020,2010,Fase única,,3,2010-03-06,,Al-Hilal de Kaduqli,Al-Hilal de Port Sudan,1,2,,,,,,,RSSSF,rsssf:soed2010:71 ogol:1659245,,"young, shortly after. RIP]"
+2010-0018,2010,Fase única,,3,2010-03-06,,Al-Merreikh,Al-Amal de Atbara,,,,,abd,,,,RSSSF,rsssf:soed2010:69,,"abandonado ou suspenso; não vale na tabela; abandoned after Endurance Idahor (Merreikh) collapsed on the field and died, 25 years young, shortly after. RIP"
+2010-0019,2010,Fase única,,3,2010-03-06,,Hay Al-Arab,Al-Mawrada,1,1,,,,,,,RSSSF,rsssf:soed2010:70 ogol:1659246,,
+2010-0020,2010,Fase única,,3,2010-03-06,,Al-Hilal de Kaduqli,Al-Hilal de Port Sudan,1,2,,,,,,,RSSSF,rsssf:soed2010:71 ogol:1659245,,
 2010-0021,2010,Fase única,,3,2010-03-06,,Al-Ahli de Wad Medani,Al-Hilal de Omdurman,1,2,,,,,,,RSSSF,rsssf:soed2010:72 ogol:1659243,,
 2010-0022,2010,Fase única,,3,2010-05-17,,Al-Merreikh,Al-Amal de Atbara,3,0,,,,,,,RSSSF,rsssf:soed2010:74 ogol:1659247,,replay; jogo repetido (o primeiro foi suspenso)
 2010-0023,2010,Fase única,,4,2010-03-11,,Al-Hilal de Omdurman,Al-Hilal de Port Sudan,2,0,,,,,,,RSSSF,rsssf:soed2010:78 ogol:1659248,,
@@ -1890,8 +1890,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0104,2014,Fase única,,15,2014-08-05,,Al-Merreikh de Al-Fasher,Al-Ahli de Shendi,1,0,,,,,,,RSSSF,rsssf:soed2014:244,,
 2014-0105,2014,Fase única,,15,2014-08-09,,Al-Hilal de Kaduqli,Al-Khartoum,0,3,,,,,,,RSSSF,rsssf:soed2014:246,,
 2014-0106,2014,Fase única,,16,2014-07-20,,Al-Ittihad de Wad Medani,Al-Ahli de Shendi,0,1,,,,,,,RSSSF,rsssf:soed2014:250,,
-2014-0107,2014,Fase única,,16,2014-07-20,,Al-Nil de Hasahisa,Al-Khartoum,0,3,,,awd,,,,RSSSF,rsssf:soed2014:251,,"decidido fora de campo; awarded 0-3; originally 0-0,"
-2014-0108,2014,Fase única,,16,2014-07-20,,Al-Rabta de Kosti,Al-Nsor,1,0,,,,,,,RSSSF,rsssf:soed2014:252,,Nil used suspended player]
+2014-0107,2014,Fase única,,16,2014-07-20,,Al-Nil de Hasahisa,Al-Khartoum,0,3,,,awd,,,,RSSSF,rsssf:soed2014:251,,"decidido fora de campo; awarded 0-3; originally 0-0, Nil used suspended player"
+2014-0108,2014,Fase única,,16,2014-07-20,,Al-Rabta de Kosti,Al-Nsor,1,0,,,,,,,RSSSF,rsssf:soed2014:252,,
 2014-0109,2014,Fase única,,16,2014-08-08,,Al-Hilal de Al-Fasher,Al-Ahli de Atbara,1,1,,,,,,,RSSSF,rsssf:soed2014:254,,
 2014-0110,2014,Fase única,,16,2014-08-12,,Al-Amal de Atbara,Al-Ahli de Cartum,1,1,,,,,,,RSSSF,rsssf:soed2014:256,,
 2014-0111,2014,Fase única,,16,2014-08-14,,Al-Hilal de Omdurman,Al-Hilal de Kaduqli,2,1,,,,,,,RSSSF,rsssf:soed2014:258,,
@@ -1962,8 +1962,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0176,2014,Fase única,,26,2014-10-22,,Al-Rabta de Kosti,Al-Nil de Hasahisa,4,0,,,,,,,RSSSF,rsssf:soed2014:388,,
 2014-0177,2014,Fase única,,26,2014-10-22,,Al-Hilal de Omdurman,Al-Ahli de Atbara,3,0,,,,,,,RSSSF,rsssf:soed2014:389,,
 2014-0178,2014,Fase única,,26,2014-10-22,,Al-Merreikh de Al-Fasher,Al-Ittihad de Wad Medani,1,0,,,,,,,RSSSF,rsssf:soed2014:390,,
-2014-0179,2014,Fase única,,26,2014-10-22,,Al-Nsor,Al-Ahli de Cartum,3,0,,,awd,,,,RSSSF,rsssf:soed2014:391,,decidido fora de campo; awarded 3-0; originally 0-0; Ahli
-2014-0180,2014,Fase única,,26,2014-10-22,,Al-Amal de Atbara,Al-Hilal de Kaduqli,2,0,,,,,,,RSSSF,rsssf:soed2014:392,,fielded suspended player]
+2014-0179,2014,Fase única,,26,2014-10-22,,Al-Nsor,Al-Ahli de Cartum,3,0,,,awd,,,,RSSSF,rsssf:soed2014:391,,decidido fora de campo; awarded 3-0; originally 0-0; Ahli fielded suspended player
+2014-0180,2014,Fase única,,26,2014-10-22,,Al-Amal de Atbara,Al-Hilal de Kaduqli,2,0,,,,,,,RSSSF,rsssf:soed2014:392,,
 2014-0181,2014,Fase única,,26,2014-10-23,,Al-Merreikh,Al-Hilal de Al-Fasher,3,0,,,,,,,RSSSF,rsssf:soed2014:394,,
 2014-0182,2014,Fase única,,26,2014-10-24,,Al-Khartoum,Al-Ahli de Shendi,2,0,,,,,,,RSSSF,rsssf:soed2014:396,,
 2015-0001,2015,Fase única,,1,2015-01-26,,Al-Amal de Atbara,Al-Ahli de Wad Medani,1,0,,,,,,,RSSSF,rsssf:soed2015:42,,
@@ -3076,8 +3076,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0285,2018,Fase final,,13,2018-09-25,,Al-Ahli de Merowe,Al-Merreikh de Al-Fasher,0,0,,,,,,,RSSSF,rsssf:soed2018:445 ogol:6394050,,
 2018-0286,2018,Fase final,,13,2018-09-25,,Al-Khartoum,Al-Hilal de El Obeid,1,0,,,,,,,RSSSF,rsssf:soed2018:446 ogol:6394051,,
 2018-0287,2018,Fase final,,14,2018-10-01,,Al-Khartoum,Hay Al-Arab,2,0,,,,,,,RSSSF,rsssf:soed2018:450 ogol:6394052,,
-2018-0288,2018,Fase final,,14,2018-10-03,,Al-Merreikh de Al-Fasher,Al-Merreikh,0,2,,,awd,,,,RSSSF,rsssf:soed2018:452 ogol:6394053,,decidido fora de campo; awarded 0-2 by CAS on 20 Feb 2020 due to suspended
-2018-0289,2018,Fase final,,14,2018-10-03,,Al-Hilal de El Obeid,Al-Hilal de Omdurman,0,1,,,,,,,RSSSF,rsssf:soed2018:453 ogol:6394054,,player Merreikh Al-Fasher; originally 2-1]
+2018-0288,2018,Fase final,,14,2018-10-03,,Al-Merreikh de Al-Fasher,Al-Merreikh,0,2,,,awd,,,,RSSSF,rsssf:soed2018:452 ogol:6394053,,decidido fora de campo; awarded 0-2 by CAS on 20 Feb 2020 due to suspended player Merreikh Al-Fasher; originally 2-1
+2018-0289,2018,Fase final,,14,2018-10-03,,Al-Hilal de El Obeid,Al-Hilal de Omdurman,0,1,,,,,,,RSSSF,rsssf:soed2018:453 ogol:6394054,,
 2018-0290,2018,Fase final,,14,2018-10-03,,Al-Ahli de Merowe,Al-Ahli de Shendi,0,2,,,,,,,RSSSF,rsssf:soed2018:454 ogol:6394055,,
 2018-19-0001,2018/19,Primeira fase,A,1,2018-11-22,,Al-Ahli de Merowe,Al-Amal de Atbara,1,2,,,,,,,RSSSF,rsssf:soed2019:40,,
 2018-19-0002,2018/19,Primeira fase,A,1,2018-11-23,,Al-Mawrada,Al-Hilal de El Obeid,2,0,,,,,,,RSSSF,rsssf:soed2019:42,,
@@ -3480,10 +3480,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0231,2019/20,Fase única,,29,2020-09-28,,Al-Hilal de Al-Fasher,Hay Al-Wadi,1,2,,,,,,,RSSSF,rsssf:soed2020:503 ogol:8675967,,
 2019-20-0232,2019/20,Fase única,,29,2020-09-28,,Hay Al-Arab,Al-Khartoum,1,1,,,,,,,RSSSF,rsssf:soed2020:504 ogol:8675968,,
 2019-20-0233,2019/20,Fase única,,30,2020-10-01,,Al-Hilal de Omdurman,Al-Khartoum,0,1,,,,,,,RSSSF,rsssf:soed2020:509 ogol:8675969,,
-2019-20-0234,2019/20,Fase única,,30,2020-10-01,,Al-Hilal de Kaduqli,Al-Hilal de Al-Fasher,2,0,,,awd,,,,RSSSF,rsssf:soed2020:510 ogol:8675970,,"decidido fora de campo; awarded 2-0; originally 2-2, Hilal Al-Fasher"
-2019-20-0235,2019/20,Fase única,,30,2020-10-01,,Al-Ahli de Shendi,Al-Ahli de Merowe,3,0,,,,,,,RSSSF,rsssf:soed2020:511 ogol:8675971,,used ineligible player]
-2019-20-0236,2019/20,Fase única,,30,2020-10-01,,Al-Hilal de El Obeid,Al-Merreikh de Al-Fasher,2,0,,,awd,,,,RSSSF,rsssf:soed2020:512 ogol:8675972,,"decidido fora de campo; awarded 2-0; originally 1-1, Merreikh Al-Fasher"
-2019-20-0237,2019/20,Fase única,,30,2020-10-01,,Al-Amal de Atbara,Hay Al-Arab,3,0,,,,,,,RSSSF,rsssf:soed2020:513 ogol:8675973,,used ineligible player]
+2019-20-0234,2019/20,Fase única,,30,2020-10-01,,Al-Hilal de Kaduqli,Al-Hilal de Al-Fasher,2,0,,,awd,,,,RSSSF,rsssf:soed2020:510 ogol:8675970,,"decidido fora de campo; awarded 2-0; originally 2-2, Hilal Al-Fasher used ineligible player"
+2019-20-0235,2019/20,Fase única,,30,2020-10-01,,Al-Ahli de Shendi,Al-Ahli de Merowe,3,0,,,,,,,RSSSF,rsssf:soed2020:511 ogol:8675971,,
+2019-20-0236,2019/20,Fase única,,30,2020-10-01,,Al-Hilal de El Obeid,Al-Merreikh de Al-Fasher,2,0,,,awd,,,,RSSSF,rsssf:soed2020:512 ogol:8675972,,"decidido fora de campo; awarded 2-0; originally 1-1, Merreikh Al-Fasher used ineligible player"
+2019-20-0237,2019/20,Fase única,,30,2020-10-01,,Al-Amal de Atbara,Hay Al-Arab,3,0,,,,,,,RSSSF,rsssf:soed2020:513 ogol:8675973,,
 2019-20-0238,2019/20,Fase única,,30,2020-10-01,,Al-Falah de Atbara,Al-Merreikh,0,2,,,,,,,RSSSF,rsssf:soed2020:514 ogol:8675974,,
 2019-20-0239,2019/20,Fase única,,30,2020-10-01,,Al-Rabta de Kosti,Hay Al-Wadi,0,2,,,,,,,RSSSF,rsssf:soed2020:515 ogol:8675975,,
 2019-20-0240,2019/20,Fase única,,30,2020-10-02,,Al-Ahli de Atbara,Al-Ahli de Cartum,0,2,,,,,,,RSSSF,rsssf:soed2020:517 ogol:8675976,,
@@ -3533,8 +3533,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0012,2020/21,Fase única,,2,2020-12-31,,Al-Hilal de Port Sudan,Al-Ahli de Shendi,0,1,,,,,,,RSSSF,rsssf:soed2021:58 ogol:8676079,,
 2020-21-0013,2020/21,Fase única,,2,2021-01-01,,Al-Hilal de El Obeid,Al-Shorta Al-Qadarif,2,2,,,,,,,RSSSF,rsssf:soed2021:60 ogol:8676080,,
 2020-21-0014,2020/21,Fase única,,2,2021-01-01,,Tuti,Al-Khartoum,1,3,,,,,,,RSSSF,rsssf:soed2021:61 ogol:8676081,,
-2020-21-0015,2020/21,Fase única,,2,2021-01-01,,Al-Hilal de Kaduqli,Hay Al-Wadi,0,2,,,awd,,,,RSSSF,rsssf:soed2021:62 ogol:8676082,,decidido fora de campo; awarded 0-2; originally 0-0; Hilal Kd
-2020-21-0016,2020/21,Fase única,,2,2021-01-01,,Al-Ahli de Merowe,Al-Hilal de Omdurman,2,2,,,,,,,RSSSF,rsssf:soed2021:63 ogol:8676083,,used suspended player]
+2020-21-0015,2020/21,Fase única,,2,2021-01-01,,Al-Hilal de Kaduqli,Hay Al-Wadi,0,2,,,awd,,,,RSSSF,rsssf:soed2021:62 ogol:8676082,,decidido fora de campo; awarded 0-2; originally 0-0; Hilal Kd used suspended player
+2020-21-0016,2020/21,Fase única,,2,2021-01-01,,Al-Ahli de Merowe,Al-Hilal de Omdurman,2,2,,,,,,,RSSSF,rsssf:soed2021:63 ogol:8676083,,
 2020-21-0017,2020/21,Fase única,,3,2021-01-11,,Al-Ahli de Cartum,Al-Hilal de El Obeid,1,0,,,,,,,RSSSF,rsssf:soed2021:67 ogol:8676084,,
 2020-21-0018,2020/21,Fase única,,3,2021-01-11,,Al-Hilal de Al-Fasher,Al-Hilal de Kaduqli,2,1,,,,,,,RSSSF,rsssf:soed2021:68 ogol:8676085,,
 2020-21-0019,2020/21,Fase única,,3,2021-01-11,,Al-Merreikh,Al-Ahli de Merowe,1,0,,,,,,,RSSSF,rsssf:soed2021:69 ogol:8676086,,
@@ -4275,7 +4275,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0038,2025,Primeira fase,2,5,2025-01-28,,Haidub,Al-Merreikh de Nyala,0,1,,,,,,,RSSSF,rsssf:soed2025:184 ogol:11109822,,
 2025-0039,2025,Primeira fase,2,6,2025-02-02,,Haidub,Al-Rabta de Kosti,0,1,,,,,,,RSSSF,rsssf:soed2025:199 ogol:11109826,,
 2025-0040,2025,Primeira fase,2,6,2025-02-03,,Al-Hilal de Al-Fasher,Al-Merreikh de El Obeid,3,1,,,,,,,RSSSF,rsssf:soed2025:201,,
-2025-0041,2025,Primeira fase,2,6,2025-02-04,,Al-Merreikh de Nyala,Al-Zamala,0,3,,,awd,,,,RSSSF,rsssf:soed2025:203,,decidido fora de campo; awarded 0-3; originally 1-1; Nyala
+2025-0041,2025,Primeira fase,2,6,2025-02-04,,Al-Merreikh de Nyala,Al-Zamala,0,3,,,awd,,,,RSSSF,rsssf:soed2025:203,,decidido fora de campo; awarded 0-3; originally 1-1; Nyala fielded ineligible player
 2025-0042,2025,Primeira fase,2,7,2025-02-06,,Al-Merreikh de El Obeid,Haidub,0,1,,,,,,,RSSSF,rsssf:soed2025:207 ogol:11109828,,
 2025-0043,2025,Primeira fase,2,7,2025-02-07,,Al-Zamala,Al-Rabta de Kosti,1,1,,,,,,,RSSSF,rsssf:soed2025:209 ogol:11109830,,
 2025-0044,2025,Primeira fase,2,7,2025-02-07,,Al-Merreikh de Nyala,Al-Hilal de Al-Fasher,1,1,,,,,,,RSSSF,rsssf:soed2025:210 ogol:11109829,,
@@ -4324,8 +4324,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0087,2025,Fase final,,1,2025-07-04,,Hay Al-Wadi,Al-Zamala,0,1,,,,,,,RSSSF,rsssf:soed2025:436 ogol:11109910,,
 2025-0088,2025,Fase final,,1,2025-07-04,,Al-Amal de Atbara,Al-Merreikh de El Obeid,3,1,,,,,,,RSSSF,rsssf:soed2025:438 ogol:11109912,,
 2025-0089,2025,Fase final,,1,2025-07-04,,Al-Merreikh,Al-Ahli de Wad Medani,1,0,,,,,,,RSSSF,rsssf:soed2025:439 ogol:11109913,,
-2025-0090,2025,Fase final,,2,2025-07-07,,Al-Merreikh de El Obeid,Al-Merreikh,0,3,,,awd,,,,RSSSF,rsssf:soed2025:443 ogol:11109917,,"decidido fora de campo; awarded 0-3; originally 1-1, Merreikh Obayed fielded"
-2025-0091,2025,Fase final,,2,2025-07-07,,Al-Ahli de Wad Medani,Al-Amal de Atbara,1,0,,,,,,,RSSSF,rsssf:soed2025:444 ogol:11109916,,ineligible player (Muhammad Al-Tayeb Muhammad Ahmed)]
+2025-0090,2025,Fase final,,2,2025-07-07,,Al-Merreikh de El Obeid,Al-Merreikh,0,3,,,awd,,,,RSSSF,rsssf:soed2025:443 ogol:11109917,,"decidido fora de campo; awarded 0-3; originally 1-1, Merreikh Obayed fielded ineligible player (Muhammad Al-Tayeb Muhammad Ahmed)"
+2025-0091,2025,Fase final,,2,2025-07-07,,Al-Ahli de Wad Medani,Al-Amal de Atbara,1,0,,,,,,,RSSSF,rsssf:soed2025:444 ogol:11109916,,
 2025-0092,2025,Fase final,,2,2025-07-07,,Al-Merghani,Hay Al-Wadi,0,0,,,,,,,RSSSF,rsssf:soed2025:446 ogol:11109915,,
 2025-0093,2025,Fase final,,2,2025-07-07,,Al-Zamala,Al-Hilal de Omdurman,0,1,,,,,,,RSSSF,rsssf:soed2025:447 ogol:11109914,,
 2025-0094,2025,Fase final,,3,2025-07-10,,Al-Hilal de Omdurman,Al-Ahli de Wad Medani,0,0,,,,,,,RSSSF,rsssf:soed2025:451 ogol:11109918,,

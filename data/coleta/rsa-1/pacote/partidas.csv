@@ -1186,8 +1186,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0082,1998/99,Fase única,,10,1998-10-24,,Seven Stars,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf99:136,,
 1998-99-0083,1998/99,Fase única,,10,1998-10-24,,Mamelodi Sundowns,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf99:137,,
 1998-99-0084,1998/99,Fase única,,10,1998-10-24,,Orlando Pirates,Bloemfontein Celtic,3,0,,,,,,,RSSSF,rsssf:zaf99:138,,
-1998-99-0085,1998/99,Fase única,,10,1998-10-24,,Moroka Swallows,Jomo Cosmos,2,2,,,,,,,RSSSF,rsssf:zaf99:139,,abandoned at 0-2 in 78' due to lightning;
-1998-99-0086,1998/99,Fase única,,10,1998-10-24,,AmaZulu,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf99:140,,replayed Nov 4]
+1998-99-0085,1998/99,Fase única,,10,1998-10-24,,Moroka Swallows,Jomo Cosmos,2,2,,,,,,,RSSSF,rsssf:zaf99:139,,abandoned at 0-2 in 78' due to lightning; replayed Nov 4
+1998-99-0086,1998/99,Fase única,,10,1998-10-24,,AmaZulu,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf99:140,,
 1998-99-0087,1998/99,Fase única,,10,1998-10-24,,Vaal Professionals,Kaizer Chiefs,3,3,,,,,,,RSSSF,rsssf:zaf99:141,,
 1998-99-0088,1998/99,Fase única,,10,1998-10-24,,Cape Town Spurs,Free State Stars,1,1,,,,,,,RSSSF,rsssf:zaf99:142,,
 1998-99-0089,1998/99,Fase única,,10,1998-11-18,,Dynamos (África do Sul),SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:143,,
@@ -3162,7 +3162,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0111,2005/06,Fase única,,,2005-11-23,,Bush Bucks,Santos (África do Sul),0,0,,,,,,,RSSSF,rsssf:zaf06:327 ogol:2451502,,
 2005-06-0112,2005/06,Fase única,,,2005-11-23,,Tembisa Classic,Moroka Swallows,0,0,,,,,,,RSSSF,rsssf:zaf06:328 ogol:2451501,,
 2005-06-0113,2005/06,Fase única,,,2005-11-25,,Cape Town Spurs,Black Leopards,1,0,,,,,,,RSSSF,rsssf:zaf06:331 ogol:2451503,,
-2005-06-0114,2005/06,Fase única,,,2005-11-26,,Free State Stars,Dynamos (África do Sul),,,,,abd,,,,RSSSF,rsssf:zaf06:334,Sifiso Vilakazi 3,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 2nd
+2005-06-0114,2005/06,Fase única,,,2005-11-26,,Free State Stars,Dynamos (África do Sul),,,,,abd,,,,RSSSF,rsssf:zaf06:334,Sifiso Vilakazi 3,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 2nd half due to bad weather
 2005-06-0115,2005/06,Fase única,,,2005-11-26,,Orlando Pirates,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf06:336 ogol:2451505,,
 2005-06-0116,2005/06,Fase única,,,2005-11-26,,Platinum Stars,Bloemfontein Celtic,2,1,,,,,,,RSSSF,rsssf:zaf06:338 ogol:2451504,,
 2005-06-0117,2005/06,Fase única,,,2005-11-27,,SuperSport United,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf06:341 ogol:2451506,,
@@ -3180,7 +3180,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0129,2005/06,Fase única,,,2005-12-07,,Tembisa Classic,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf06:372 ogol:2451519,,
 2005-06-0130,2005/06,Fase única,,,2005-12-07,,Kaizer Chiefs,Free State Stars,5,2,,,,,,,RSSSF,rsssf:zaf06:374 ogol:2451520,,
 2005-06-0131,2005/06,Fase única,,,2005-12-07,,Bloemfontein Celtic,Orlando Pirates,0,2,,,,,,,RSSSF,rsssf:zaf06:377 ogol:2451516,,
-2005-06-0132,2005/06,Fase única,,,2005-12-07,,Black Leopards,Jomo Cosmos,,,,,abd,,,,RSSSF,rsssf:zaf06:379,Gert Lewele 44,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half
+2005-06-0132,2005/06,Fase única,,,2005-12-07,,Black Leopards,Jomo Cosmos,,,,,abd,,,,RSSSF,rsssf:zaf06:379,Gert Lewele 44,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half time due to light failure
 2005-06-0133,2005/06,Fase única,,,2005-12-10,,Orlando Pirates,Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf06:383 ogol:2451523,,
 2005-06-0134,2005/06,Fase única,,,2005-12-10,,Bush Bucks,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf06:385 ogol:2451521,,
 2005-06-0135,2005/06,Fase única,,,2005-12-10,,Cape Town Spurs,Dynamos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf06:387 ogol:2451522,,
@@ -3315,11 +3315,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0021,2006/07,Fase única,,,2006-09-14,,Black Leopards,Platinum Stars,0,0,,,,,,,RSSSF,rsssf:zaf07:87 ogol:251601,,
 2006-07-0022,2006/07,Fase única,,4,2006-09-16,,AmaZulu,Golden Arrows,2,1,,,,,,,RSSSF,rsssf:zaf07:90 ogol:251602,,
 2006-07-0023,2006/07,Fase única,,4,2006-09-16,,Mamelodi Sundowns,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf07:92 ogol:251603,,
-2006-07-0024,2006/07,Fase única,,,2006-09-16,,Maritzburg United,SuperSport United,,,,,abd,,,,RSSSF,rsssf:zaf07:94,,abandonado ou suspenso; não vale na tabela; abandoned at half-time
-2006-07-0025,2006/07,Fase única,,,2006-09-16,,Thanda Royal Zulu,Moroka Swallows,0,0,,,,,,,RSSSF,rsssf:zaf07:96 ogol:251606,,replay Oct 28]
-2006-07-0026,2006/07,Fase única,,4,2006-09-16,,Jomo Cosmos,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf07:97 ogol:251605,,
-2006-07-0027,2006/07,Fase única,,,2006-09-16,,Platinum Stars,Santos (África do Sul),5,2,,,,,,,RSSSF,rsssf:zaf07:99 ogol:251607,,
-2006-07-0028,2006/07,Fase única,,,2006-09-16,,Cape Town Spurs,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf07:102 ogol:251604,,
+2006-07-0024,2006/07,Fase única,,,2006-09-16,,Maritzburg United,SuperSport United,,,,,abd,,,,RSSSF,rsssf:zaf07:94,,abandonado ou suspenso; não vale na tabela; abandoned at half-time due to waterlogged pitch; replay Oct 28
+2006-07-0025,2006/07,Fase única,,,2006-09-17,,Thanda Royal Zulu,Moroka Swallows,0,0,,,,,,,RSSSF,rsssf:zaf07:96 ogol:251606,,
+2006-07-0026,2006/07,Fase única,,4,2006-09-17,,Jomo Cosmos,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf07:97 ogol:251605,,
+2006-07-0027,2006/07,Fase única,,,2006-09-17,,Platinum Stars,Santos (África do Sul),5,2,,,,,,,RSSSF,rsssf:zaf07:99 ogol:251607,,
+2006-07-0028,2006/07,Fase única,,,2006-09-17,,Cape Town Spurs,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf07:102 ogol:251604,,
 2006-07-0029,2006/07,Fase única,,5,2006-09-20,,Moroka Swallows,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf07:105 ogol:251609,,
 2006-07-0030,2006/07,Fase única,,5,2006-09-20,,Santos (África do Sul),Jomo Cosmos,1,0,,,,,,,RSSSF,rsssf:zaf07:107 ogol:251615,,
 2006-07-0031,2006/07,Fase única,,,2006-09-20,,Platinum Stars,AmaZulu,2,0,,,,,,,RSSSF,rsssf:zaf07:109 ogol:251613,,
@@ -3342,7 +3342,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0048,2006/07,Fase única,,,2006-10-14,,Maritzburg United,AmaZulu,2,2,,,,,,,RSSSF,rsssf:zaf07:149 ogol:251626,,
 2006-07-0049,2006/07,Fase única,,,2006-10-15,,Bloemfontein Celtic,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf07:152 ogol:251629,,
 2006-07-0050,2006/07,Fase única,,7,2006-10-15,,Moroka Swallows,Jomo Cosmos,1,2,,,,,,,RSSSF,rsssf:zaf07:154 ogol:251628,,
-2006-07-0051,2006/07,Fase única,,,2006-10-20,,Wits University,Bloemfontein Celtic,,,,,abd,,,,RSSSF,rsssf:zaf07:158,"Essau Mtsweni 5, Abrahm Raselemane 13",abandonado ou suspenso; não vale na tabela; abandoned at 2-1 at 57'
+2006-07-0051,2006/07,Fase única,,,2006-10-20,,Wits University,Bloemfontein Celtic,,,,,abd,,,,RSSSF,rsssf:zaf07:158,"Essau Mtsweni 5, Abrahm Raselemane 13;",abandonado ou suspenso; não vale na tabela; abandoned at 2-1 at 57' due to rain and threat of Moses Spandeel 14]                              lightning
 2006-07-0052,2006/07,Fase única,,,2006-10-21,,Cape Town Spurs,Santos (África do Sul),1,1,,,,,,,RSSSF,rsssf:zaf07:162 ogol:251631,,
 2006-07-0053,2006/07,Fase única,,,2006-10-21,,Orlando Pirates,Platinum Stars,2,0,,,,,,,RSSSF,rsssf:zaf07:164 ogol:251630,,
 2006-07-0054,2006/07,Fase única,,8,2006-10-22,,Mamelodi Sundowns,Black Leopards,3,0,,,,,,,RSSSF,rsssf:zaf07:167 ogol:251633,,
@@ -3420,7 +3420,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0126,2006/07,Fase única,,17,2007-01-14,,Bloemfontein Celtic,Orlando Pirates,3,1,,,,,,,RSSSF,rsssf:zaf07:349 ogol:251705,,
 2006-07-0127,2006/07,Fase única,,17,2007-01-14,,Wits University,Jomo Cosmos,0,4,,,,,,,RSSSF,rsssf:zaf07:352 ogol:251703,,
 2006-07-0128,2006/07,Fase única,,,2007-01-17,,Golden Arrows,Cape Town Spurs,0,2,,,,,,,RSSSF,rsssf:zaf07:357 ogol:251706,,
-2006-07-0129,2006/07,Fase única,,,2007-01-17,,Orlando Pirates,Black Leopards,,,,,abd,,,,RSSSF,rsssf:zaf07:359,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 1st
+2006-07-0129,2006/07,Fase única,,,2007-01-17,,Orlando Pirates,Black Leopards,,,,,abd,,,,RSSSF,rsssf:zaf07:359,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 1st half due to weather
 2006-07-0130,2006/07,Fase única,,,2007-01-19,,Maritzburg United,Santos (África do Sul),0,0,,,,,,,RSSSF,rsssf:zaf07:362 ogol:251707,,
 2006-07-0131,2006/07,Fase única,,,2007-01-20,,Cape Town Spurs,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf07:364 ogol:251708,,
 2006-07-0132,2006/07,Fase única,,18,2007-01-20,,Mamelodi Sundowns,Golden Arrows,3,0,,,,,,,RSSSF,rsssf:zaf07:366 ogol:251709,,
@@ -4241,9 +4241,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0221,2009/10,Fase única,,28,2010-02-17,,AmaZulu,Free State Stars,1,0,,,,,,,RSSSF,rsssf:zaf2010:595 ogol:855194,,
 2009-10-0222,2009/10,Fase única,,28,2010-02-17,,Maritzburg United,Orlando Pirates,2,1,,,,,,,RSSSF,rsssf:zaf2010:597 ogol:855193,,
 2009-10-0223,2009/10,Fase única,,28,2010-02-17,,Platinum Stars,SuperSport United,0,1,,,,,,,RSSSF,rsssf:zaf2010:599 ogol:855191,,
-2009-10-0224,2009/10,Fase única,,28,2010-02-17,,Mamelodi Sundowns,Moroka Swallows,,,,,abd,,,,RSSSF,rsssf:zaf2010:601,"Siyabonga Nomvethe 9, Phaladi Vincent Kobola 31",abandonado ou suspenso; não vale na tabela; abandoned at 0-2 in 35'
+2009-10-0224,2009/10,Fase única,,28,2010-02-17,,Mamelodi Sundowns,Moroka Swallows,,,,,abd,,,,RSSSF,rsssf:zaf2010:601,"Siyabonga Nomvethe 9, Phaladi Vincent Kobola 31",abandonado ou suspenso; não vale na tabela; abandoned at 0-2 in 35' due to floodlight failure
 2009-10-0225,2009/10,Fase única,,28,2010-02-17,,Wits University,Santos (África do Sul),0,3,,,,,,,RSSSF,rsssf:zaf2010:603 ogol:855195,,
-2009-10-0226,2009/10,Fase única,,28,2010-02-17,,Kaizer Chiefs,Mpumalanga Black Aces,,,,,abd,,,,RSSSF,rsssf:zaf2010:605,Mandla Masango 12,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 35'
+2009-10-0226,2009/10,Fase única,,28,2010-02-17,,Kaizer Chiefs,Mpumalanga Black Aces,,,,,abd,,,,RSSSF,rsssf:zaf2010:605,Mandla Masango 12,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 35' due to rain
 2009-10-0227,2009/10,Fase única,,28,2010-02-19,,Mamelodi Sundowns,Moroka Swallows,3,3,,,,,,,RSSSF,rsssf:zaf2010:608 ogol:855190,,remaining 55'; jogo repetido (o primeiro foi suspenso)
 2009-10-0228,2009/10,Fase única,,28,2010-02-24,,Kaizer Chiefs,Mpumalanga Black Aces,2,0,,,,,,,RSSSF,rsssf:zaf2010:612 ogol:855192,,remaining 55'; jogo repetido (o primeiro foi suspenso)
 2009-10-0229,2009/10,Fase única,,29,2010-02-20,,Orlando Pirates,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf2010:617 ogol:855200,,
@@ -6043,8 +6043,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0098,2017/18,Fase única,,13,2017-12-05,,Orlando Pirates,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf2018:207 ogol:5587376,,
 2017-18-0099,2017/18,Fase única,,13,2017-12-05,,Cape Town City,Maritzburg United,2,4,,,,,,,RSSSF,rsssf:zaf2018:208 ogol:5587374,,
 2017-18-0100,2017/18,Fase única,,13,2017-12-06,,Free State Stars,Golden Arrows,2,1,,,,,,,RSSSF,rsssf:zaf2018:210 ogol:5587380,,
-2017-18-0101,2017/18,Fase única,,13,2017-12-06,,AmaZulu,Bloemfontein Celtic,,,,,abd,,,,RSSSF,rsssf:zaf2018:211,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 15' due
-2017-18-0102,2017/18,Fase única,,13,2017-12-06,,Wits University,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf2018:212 ogol:5587378,,to unplayable pitch]
+2017-18-0101,2017/18,Fase única,,13,2017-12-06,,AmaZulu,Bloemfontein Celtic,,,,,abd,,,,RSSSF,rsssf:zaf2018:211,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 15' due to unplayable pitch
+2017-18-0102,2017/18,Fase única,,13,2017-12-06,,Wits University,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf2018:212 ogol:5587378,,
 2017-18-0103,2017/18,Fase única,,13,2017-12-06,,Chippa United,Kaizer Chiefs,1,0,,,,,,,RSSSF,rsssf:zaf2018:213 ogol:5587379,,
 2017-18-0104,2017/18,Fase única,,13,2017-12-06,,Polokwane City,Platinum Stars,0,1,,,,,,,RSSSF,rsssf:zaf2018:214 ogol:5587381,,
 2017-18-0105,2017/18,Fase única,,13,2018-01-24,,AmaZulu,Bloemfontein Celtic,0,0,,,,,,,RSSSF,rsssf:zaf2018:216 ogol:5587377,,jogo repetido (o primeiro foi suspenso)
@@ -6072,8 +6072,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0127,2017/18,Fase única,,16,2018-01-06,,Platinum Stars,Cape Town City,0,1,,,,,,,RSSSF,rsssf:zaf2018:252 ogol:5587403,,
 2017-18-0128,2017/18,Fase única,,16,2018-01-07,,AmaZulu,Chippa United,0,2,,,,,,,RSSSF,rsssf:zaf2018:254 ogol:5587404,,
 2017-18-0129,2017/18,Fase única,,16,2018-01-07,,Bloemfontein Celtic,Golden Arrows,2,1,,,,,,,RSSSF,rsssf:zaf2018:255 ogol:5587405,,
-2017-18-0130,2017/18,Fase única,,17,2018-01-12,,Cape Town Spurs,Platinum Stars,0,3,,,awd,,,,RSSSF,rsssf:zaf2018:259 ogol:5587406,,"decidido fora de campo; awarded 0-3, originally 3-1; Ajax"
-2017-18-0131,2017/18,Fase única,,17,2018-01-12,,Maritzburg United,Bloemfontein Celtic,4,0,,,,,,,RSSSF,rsssf:zaf2018:260 ogol:5587407,,fielded ineligible player (Tendai Ndoro)]
+2017-18-0130,2017/18,Fase única,,17,2018-01-12,,Cape Town Spurs,Platinum Stars,0,3,,,awd,,,,RSSSF,rsssf:zaf2018:259 ogol:5587406,,"decidido fora de campo; awarded 0-3, originally 3-1; Ajax fielded ineligible player (Tendai Ndoro)"
+2017-18-0131,2017/18,Fase única,,17,2018-01-12,,Maritzburg United,Bloemfontein Celtic,4,0,,,,,,,RSSSF,rsssf:zaf2018:260 ogol:5587407,,
 2017-18-0132,2017/18,Fase única,,17,2018-01-13,,Mamelodi Sundowns,Orlando Pirates,1,3,,,,,,,RSSSF,rsssf:zaf2018:262 ogol:5587409,,
 2017-18-0133,2017/18,Fase única,,17,2018-01-13,,Kaizer Chiefs,Polokwane City,2,1,,,,,,,RSSSF,rsssf:zaf2018:263 ogol:5587411,,
 2017-18-0134,2017/18,Fase única,,17,2018-01-13,,Free State Stars,Cape Town City,1,0,,,,,,,RSSSF,rsssf:zaf2018:264 ogol:5587410,,
@@ -6103,7 +6103,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0158,2017/18,Fase única,,20,2018-02-03,,AmaZulu,Golden Arrows,2,1,,,,,,,RSSSF,rsssf:zaf2018:303 ogol:5587434,,
 2017-18-0159,2017/18,Fase única,,20,2018-02-03,,Orlando Pirates,Maritzburg United,2,1,,,,,,,RSSSF,rsssf:zaf2018:304 ogol:5587435,,
 2017-18-0160,2017/18,Fase única,,20,2018-02-04,,Chippa United,Platinum Stars,3,3,,,,,,,RSSSF,rsssf:zaf2018:306 ogol:5587436,,
-2017-18-0161,2017/18,Fase única,,20,2018-02-04,,Polokwane City,Cape Town Spurs,3,0,,,awd,,,,RSSSF,rsssf:zaf2018:307 ogol:5587437,,"decidido fora de campo; awarded 3-0, originally 1-1; Ajax"
+2017-18-0161,2017/18,Fase única,,20,2018-02-04,,Polokwane City,Cape Town Spurs,3,0,,,awd,,,,RSSSF,rsssf:zaf2018:307 ogol:5587437,,"decidido fora de campo; awarded 3-0, originally 1-1; Ajax fielded ineligible player (Tendai Ndoro)"
 2017-18-0162,2017/18,Fase única,,20,2018-01-31,,Cape Town Spurs,Orlando Pirates,3,0,,,,,,,RSSSF,rsssf:zaf2018:311 ogol:5587438,,
 2017-18-0163,2017/18,Fase única,,20,2018-02-16,,Maritzburg United,AmaZulu,2,0,,,,,,,RSSSF,rsssf:zaf2018:313 ogol:5587439,,
 2017-18-0164,2017/18,Fase única,,20,2018-02-17,,Baroka,Chippa United,0,0,,,,,,,RSSSF,rsssf:zaf2018:315 ogol:5587440,,
@@ -6389,8 +6389,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0203,2018/19,Fase única,,26,2019-04-13,,Highlands Park,Maritzburg United,1,0,,,,,,,RSSSF,rsssf:zaf2019:394 ogol:6106963,,
 2018-19-0204,2018/19,Fase única,,26,2019-04-13,,Orlando Pirates,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf2019:395 ogol:6106962,,
 2018-19-0205,2018/19,Fase única,,26,2019-04-13,,SuperSport United,Polokwane City,0,0,,,,,,,RSSSF,rsssf:zaf2019:396 ogol:6106961,,
-2018-19-0206,2018/19,Fase única,,26,2019-04-14,,Bloemfontein Celtic,Cape Town City,0,3,,,awd,,,,RSSSF,rsssf:zaf2019:398 ogol:6106965,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 23'
-2018-19-0207,2018/19,Fase única,,26,2019-04-14,,Golden Arrows,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf2019:399 ogol:6106959,,due to crowd trouble]
+2018-19-0206,2018/19,Fase única,,26,2019-04-14,,Bloemfontein Celtic,Cape Town City,0,3,,,awd,,,,RSSSF,rsssf:zaf2019:398 ogol:6106965,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 23' due to crowd trouble
+2018-19-0207,2018/19,Fase única,,26,2019-04-14,,Golden Arrows,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf2019:399 ogol:6106959,,
 2018-19-0208,2018/19,Fase única,,26,2019-04-20,,Baroka,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf2019:401 ogol:6106964,,
 2018-19-0209,2018/19,Fase única,,27,2019-04-23,,Mamelodi Sundowns,Chippa United,3,2,,,,,,,RSSSF,rsssf:zaf2019:405 ogol:6106968,,
 2018-19-0210,2018/19,Fase única,,27,2019-04-23,,Cape Town City,Highlands Park,1,1,,,,,,,RSSSF,rsssf:zaf2019:406 ogol:6106966,,
@@ -6973,8 +6973,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0067,2021/22,Fase única,,9,2021-11-02,,TS Galaxy,Baroka,2,1,,,,,,,RSSSF,rsssf:zaf2022:156 ogol:8103245,,
 2021-22-0068,2021/22,Fase única,,9,2021-11-02,,Royal AM,SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf2022:157 ogol:8103240,,
 2021-22-0069,2021/22,Fase única,,9,2021-11-02,,Orlando Pirates,Sekhukhune United,2,1,,,,,,,RSSSF,rsssf:zaf2022:158 ogol:8103244,,
-2021-22-0070,2021/22,Fase única,,9,2021-11-03,,AmaZulu,Marumo Gallants,,,,,abd,,,,RSSSF,rsssf:zaf2022:160,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 9' due
-2021-22-0071,2021/22,Fase única,,9,2021-11-03,,Cape Town City,Chippa United,1,0,,,,,,,RSSSF,rsssf:zaf2022:161 ogol:8103241,,to colour clash kits]
+2021-22-0070,2021/22,Fase única,,9,2021-11-03,,AmaZulu,Marumo Gallants,,,,,abd,,,,RSSSF,rsssf:zaf2022:160,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 9' due to colour clash kits
+2021-22-0071,2021/22,Fase única,,9,2021-11-03,,Cape Town City,Chippa United,1,0,,,,,,,RSSSF,rsssf:zaf2022:161 ogol:8103241,,
 2021-22-0072,2021/22,Fase única,,9,2021-11-03,,Mamelodi Sundowns,Maritzburg United,1,0,,,,,,,RSSSF,rsssf:zaf2022:162 ogol:8103247,,
 2021-22-0073,2021/22,Fase única,,9,2021-11-04,,AmaZulu,Marumo Gallants,0,0,,,,,,,RSSSF,rsssf:zaf2022:164 ogol:8103246,,replay; jogo repetido (o primeiro foi suspenso)
 2021-22-0074,2021/22,Fase única,,10,2021-11-05,,SuperSport United,TS Galaxy,2,1,,,,,,,RSSSF,rsssf:zaf2022:168 ogol:8103248,,
@@ -7776,8 +7776,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0149,2024/25,Fase única,,19,2025-02-22,,Mamelodi Sundowns,TS Galaxy,4,1,,,,,,,RSSSF,rsssf:zaf2025:301 ogol:10361688,,
 2024-25-0150,2024/25,Fase única,,19,2025-02-22,,AmaZulu,Magesi,3,0,,,,,,,RSSSF,rsssf:zaf2025:302 ogol:10361670,,
 2024-25-0151,2024/25,Fase única,,19,2025-02-23,,Marumo Gallants,Polokwane City,0,0,,,,,,,RSSSF,rsssf:zaf2025:304 ogol:10361636,,
-2024-25-0152,2024/25,Fase única,,19,2025-02-23,,SuperSport United,Golden Arrows,,,,,abd,,,,RSSSF,rsssf:zaf2025:305,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to
-2024-25-0153,2024/25,Fase única,,19,2025-02-23,,Royal AM,Kaizer Chiefs,,,,,n/p,,,,RSSSF,rsssf:zaf2025:306 ogol:10361586,,"jogo anulado; load shedding]; Royal AM excluído do campeonato; todos os seus resultados anulados (""excluded; all results annulled"")"
+2024-25-0152,2024/25,Fase única,,19,2025-02-23,,SuperSport United,Golden Arrows,,,,,abd,,,,RSSSF,rsssf:zaf2025:305,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to load shedding
+2024-25-0153,2024/25,Fase única,,19,2025-02-23,,Royal AM,Kaizer Chiefs,,,,,n/p,,,,RSSSF,rsssf:zaf2025:306 ogol:10361586,,"jogo anulado; Royal AM excluído do campeonato; todos os seus resultados anulados (""excluded; all results annulled"")"
 2024-25-0154,2024/25,Fase única,,19,2025-05-29,,SuperSport United,Golden Arrows,1,1,,,,,,,RSSSF,rsssf:zaf2025:308 ogol:10361673,,second half; jogo repetido (o primeiro foi suspenso)
 2024-25-0155,2024/25,Fase única,,20,2025-02-28,,Stellenbosch,Polokwane City,1,1,,,,,,,RSSSF,rsssf:zaf2025:312 ogol:10361691,,
 2024-25-0156,2024/25,Fase única,,20,2025-03-01,,Magesi,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf2025:314 ogol:10361708,,

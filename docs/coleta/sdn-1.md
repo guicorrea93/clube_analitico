@@ -184,7 +184,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 ### 1988
 
 - As Wikipédias en, fr e ar dão o Al-Mawrada campeão; a RSSSF dá o Al-Hilal de Omdurman, com o Al-Merreikh vice. Fica a RSSSF (decisão D-44 do Guilherme, 09/12/2026), com esta nota.
-- a RSSSF só traz o campeão (e o vice, quando a lista o dá)
+- a RSSSF só traz o campeão (e o vice, quando a lista o dá); as Wikipédias en, fr e ar dão o Al-Mawrada (Al-Mourada) campeão; aqui vale a RSSSF (Al-Hilal de Omdurman, com o Al-Merreikh vice), decisão D-44
 - campeão diferente na Wikipédia: Al-Mawrada (RSSSF: Al-Hilal de Omdurman)
 
 ### 1989
@@ -277,12 +277,12 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - data diferente no ogol — Al-Nil de Hasahisa x Al-Ittihad de Wad Medani: RSSSF 2009-04-18, ogol 2009-04-09; fica a da RSSSF
 - data diferente no ogol — Al-Hilal de Kaduqli x Al-Ahli de Wad Medani: RSSSF 2009-04-09, ogol 2009-04-18; fica a da RSSSF
 - placar diferente no ogol — Al-Ahli de Wad Medani x Hay Al-Arab (2009-08-19): RSSSF 1-1, ogol 1-0; fica o da RSSSF
-- decidido fora de campo — Al-Shimali de Atbara Al-Hilal de Port Sudan (2009-03-09): awarded 0-2, originally 1-0;
+- decidido fora de campo — Al-Shimali de Atbara Al-Hilal de Port Sudan (2009-03-09): awarded 0-2, originally 1-0; Shimali used suspended player
 
 ### 2010
 
 - ogol: 182 jogos casados (edição 21487 do ogol, 182 jogos)
-- abandonado/suspenso, sem valer — Al-Merreikh Al-Amal de Atbara (2010-03-06): abandoned after Endurance Idahor (Merreikh)
+- abandonado/suspenso, sem valer — Al-Merreikh Al-Amal de Atbara (2010-03-06): abandoned after Endurance Idahor (Merreikh) collapsed on the field and died, 25 years young, shortly after. RIP
 
 ### 2011
 
@@ -298,8 +298,8 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 ### 2014
 
-- decidido fora de campo — Al-Nil de Hasahisa Al-Khartoum (2014-07-20): awarded 0-3; originally 0-0,
-- decidido fora de campo — Al-Nsor Al-Ahli de Cartum (2014-10-22): awarded 3-0; originally 0-0; Ahli
+- decidido fora de campo — Al-Nil de Hasahisa Al-Khartoum (2014-07-20): awarded 0-3; originally 0-0, Nil used suspended player
+- decidido fora de campo — Al-Nsor Al-Ahli de Cartum (2014-10-22): awarded 3-0; originally 0-0; Ahli fielded suspended player
 
 ### 2015
 
@@ -327,7 +327,7 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - data diferente no ogol — Al-Merreikh x Al-Khartoum: RSSSF 2018-08-19, ogol 2018-08-10; fica a da RSSSF
 - decidido fora de campo — Al-Hilal de El Obeid Hay Al-Wadi (2018-05-21): awarded 3-0, Hay Al-Wadi dns or walked off
 - decidido fora de campo — Al-Hilal de Omdurman Al-Ahli de Merowe (2018-08-23): awarded 3-0
-- decidido fora de campo — Al-Merreikh de Al-Fasher Al-Merreikh (2018-10-03): awarded 0-2 by CAS on 20 Feb 2020 due to suspended
+- decidido fora de campo — Al-Merreikh de Al-Fasher Al-Merreikh (2018-10-03): awarded 0-2 by CAS on 20 Feb 2020 due to suspended player Merreikh Al-Fasher; originally 2-1
 
 ### 2018/19
 
@@ -344,13 +344,13 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 
 - ogol: 271 jogos casados (edição 164768 do ogol, 272 jogos)
 - decidido fora de campo — Al-Merreikh Al-Hilal de Omdurman (2019-11-23): awarded 2-0; abandoned at 2-1
-- decidido fora de campo — Al-Hilal de Kaduqli Al-Hilal de Al-Fasher (2020-10-01): awarded 2-0; originally 2-2, Hilal Al-Fasher
-- decidido fora de campo — Al-Hilal de El Obeid Al-Merreikh de Al-Fasher (2020-10-01): awarded 2-0; originally 1-1, Merreikh Al-Fasher
+- decidido fora de campo — Al-Hilal de Kaduqli Al-Hilal de Al-Fasher (2020-10-01): awarded 2-0; originally 2-2, Hilal Al-Fasher used ineligible player
+- decidido fora de campo — Al-Hilal de El Obeid Al-Merreikh de Al-Fasher (2020-10-01): awarded 2-0; originally 1-1, Merreikh Al-Fasher used ineligible player
 
 ### 2020/21
 
 - ogol: 240 jogos casados (edição 164769 do ogol, 240 jogos)
-- decidido fora de campo — Al-Hilal de Kaduqli Hay Al-Wadi (2021-01-01): awarded 0-2; originally 0-0; Hilal Kd
+- decidido fora de campo — Al-Hilal de Kaduqli Hay Al-Wadi (2021-01-01): awarded 0-2; originally 0-0; Hilal Kd used suspended player
 - decidido fora de campo — Hay Al-Arab Al-Hilal de Port Sudan (2021-02-03): awarded 2-0; originally 2-2
 - decidido fora de campo — Tuti Al-Hilal de Omdurman (2021-08-12): awarded 0-2; originally 2-2, Tuti fielded ineligible player
 - decidido fora de campo — Al-Merreikh de Al-Fasher Al-Merreikh (2021-09-24): awarded 0-2, Merreikh Fa forfeited
@@ -387,9 +387,9 @@ Gerado por `python coleta/sdn-1/importar.py`. Pacote em `data/coleta/sdn-1/pacot
 - não jogado — Wad Nobawi Al-Shorta Al-Qadarif (2025-01-14): annulled; Wad Nobawi forfeited
 - não jogado — Al-Hilal de Port Sudan Wad Nobawi (2025-01-18): annulled; Wad Nobawi forfeited
 - decidido fora de campo — Al-Rabta de Kosti Al-Merreikh de El Obeid (2025-01-27): awarded 0-3; originally 1-0; Rabta fielded suspended player
-- decidido fora de campo — Al-Merreikh de Nyala Al-Zamala (2025-02-04): awarded 0-3; originally 1-1; Nyala
+- decidido fora de campo — Al-Merreikh de Nyala Al-Zamala (2025-02-04): awarded 0-3; originally 1-1; Nyala fielded ineligible player
 - decidido fora de campo — Al-Ahli de Wad Medani Al-Ahli de Cartum (2025-01-16): awarded 2-0, Ahli Khartoum dns
-- decidido fora de campo — Al-Merreikh de El Obeid Al-Merreikh (2025-07-07): awarded 0-3; originally 1-1, Merreikh Obayed fielded
+- decidido fora de campo — Al-Merreikh de El Obeid Al-Merreikh (2025-07-07): awarded 0-3; originally 1-1, Merreikh Obayed fielded ineligible player (Muhammad Al-Tayeb Muhammad Ahmed)
 
 ### 2026
 

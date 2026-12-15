@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -226,9 +226,30 @@ PENDENCIAS: dict[str, list[str]] = {
         "conta o título de 2024/25 como o 24º do clube, e as Wikipédias en e fr contam 1993/94; decisão D-45). "
         "1990/91 fica sem campeão (anulado pelo golpe de Estado), embora a Wikipédia dê o AS Réal. O título do AS Réal em 1980 é \"não confirmado\" na RSSSF.",
         "2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses "
-        "gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.",
+        "gols) e um Police x ASKO que entra como empate sem placar (\"drw\", RC5-084). 2023/24: um placar (AFE x Black Stars) que só a tabela indica.",
         "Autores dos gols só em parte de 2007/08 a 2009/10; cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência). Artilheiros só onde a "
         "página da RSSSF traz (9 temporadas, de 1998/99 a 2021/22).",
+    ],
+    "civ-1": [
+        "1960 a 1996: quase só o campeão da RSSSF (o vice só em 1976); a tabela final de 1981 e 1991, a da fase final "
+        "(\"Super Division\") de 1994 e 1995 e a final de 1963/64 e de 1984. 1986/87 só com a última rodada e a tabela de "
+        "pontos; 1987/88 só com duas rodadas (a classificação fica só com o campeão). Fonte que resolveria: o jornal "
+        "Fraternité Matin (Abidjan) ou o arquivo da FIF.",
+        "1997 e 1999: os grupos da 1ª fase só têm pontos e saldo (ou só a ordem): os clubes fora da \"Super Division\" "
+        "ficam na ordem calculada com os jogos; os rebaixados vêm da página. 2011 e 2012: só as tabelas (1ª fase, grupo "
+        "do título e grupo do rebaixamento).",
+        "Divergências sem terceira fonte (o placar fica o da página; o jogo provável está no relatório): 1999 (Korhogo x "
+        "Bassam), 2000 (Alliance; a própria página duvida do SOA 4-4 Alliance), 2003 (ASEC x SOA), 2005 (Stade e "
+        "Stella). 2006: os 5 gols descontados do Africa Sports só estão na tabela.",
+        "W.O. com dois placares (1998 a 2016: 2-0 ou 3-0 para o vencedor e 0-5 contra o perdedor): o jogo fica com o "
+        "placar do vencedor; os 0-5 estão na observação e na conferência.",
+        "Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Nos nomes dos jogadores, o "
+        "apóstrofo vira espaço (\"N Da Kouadio\"), como no mli-1. Artilheiros em 15 temporadas (1992 a 2011), onde a "
+        "lista da RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. "
+        "O ogol e a ESPN não têm a liga.",
+        "Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o \"ASI Abengourou Issia-Wazzi\" de "
+        "1991 e 1993 entrou como AS Indenié; \"San Pedro\" até 2014 é o Séwé Sport e depois o FC San-Pédro; \"Bouaké\" "
+        "até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.",
     ],
 }
 

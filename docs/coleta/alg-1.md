@@ -50,7 +50,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 | 1995/96 | 16 | 240 (240) | 502 | 0 | 0 / 1 | USM Alger | pontos corridos |
 | 1996/97 | 16 | 240 (240) | 562 | 0 | 0 / 1 | CS Constantine | pontos corridos |
 | 1997/98 | 16 | 116 (116) | 220 | 182 | 0 / 2 | USM El Harrach | 2 grupos + desempate + jogos de classificação + mata-mata |
-| 1998/99 | 28 | 365 (365) | 751 | 661 | 0 / 2 | MC Alger | 2 grupos + mata-mata |
+| 1998/99 | 28 | 365 (365) | 754 | 661 | 0 / 2 | MC Alger | 2 grupos + mata-mata |
 | 1999/00 | 12 | 132 (132) | 316 | 120 | 1 / 0 | CR Belouizdad | pontos corridos |
 | 2000/01 | 16 | 240 (240) | 553 | 501 | 0 / 1 | CR Belouizdad | pontos corridos |
 | 2001/02 | 17 | 240 (240) | 516 | 410 | 0 / 1 | USM Alger | pontos corridos |
@@ -61,7 +61,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 | 2006/07 | 16 | 240 (240) | 480 | 0 | 1 / 0 | ES Sétif | pontos corridos |
 | 2007/08 | 16 | 240 (240) | 492 | 0 | 1 / 0 | JS Kabylie | pontos corridos |
 | 2008/09 | 17 | 272 (272) | 567 | 0 | 1 / 0 | ES Sétif | pontos corridos |
-| 2009/10 | 18 | 306 (306) | 683 | 0 | 0 / 1 | MC Alger | pontos corridos |
+| 2009/10 | 18 | 306 (306) | 684 | 0 | 0 / 1 | MC Alger | pontos corridos |
 | 2010/11 | 16 | 240 (240) | 514 | 0 | 1 / 0 | ASO Chlef | pontos corridos |
 | 2011/12 | 16 | 240 (240) | 565 | 0 | 1 / 0 | ES Sétif | pontos corridos |
 | 2012/13 | 16 | 240 (240) | 480 | 0 | 1 / 0 | ES Sétif | pontos corridos |
@@ -103,7 +103,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - decidido fora de campo — GC Mascara WA Tlemcen (1963-10-13): awarded 3-0, forfait WAT
 - decidido fora de campo — WA Tlemcen GS Perrégaux (1963-12-29): awarded 0-3, WAT suspended
 - decidido fora de campo — EM Oran CA Planteurs (1964-01-05): awarded 3-0
-- decidido fora de campo — WA Tlemcen CR Témouchent (1964-01-26): awarded 0-3, abandoned at 1-2 in 80' due to pitch invasion,
+- decidido fora de campo — WA Tlemcen CR Témouchent (1964-01-26): awarded 0-3, abandoned at 1-2 in 80' due to pitch invasion, WAT suspended for several matches
 - decidido fora de campo — WA Tlemcen CA Planteurs (1964-02-09): awarded 0-3
 - decidido fora de campo — RC Oran WA Tlemcen (1964-02-16): awarded 3-0
 - decidido fora de campo — WA Tlemcen 0-3 CC Sig (1964-03-01): awarded 0-3
@@ -564,7 +564,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg87:26: MC Saïda tabela [38, 5, 18, 15, 22, 42] jogos [38, 5, 18, 15, 22, 41] — a Wikipédia traz [38, 8, 15, 15, 20, 38]
 - tabela publicada x jogos — alg87:26: WA Boufarik tabela [38, 6, 15, 17, 22, 49] jogos [38, 6, 15, 17, 22, 47] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - decidido fora de campo — WA Tlemcen CS Constantine (1986-10-31): awarded 3-0; ineligible player Benabderrahmane Adlane; originally 2-2
-- decidido fora de campo — CS Constantine WA Tlemcen (1987-03-26): awarded 0-3, CMC didn't appear on the field in protest
+- decidido fora de campo — CS Constantine WA Tlemcen (1987-03-26): awarded 0-3, CMC didn't appear on the field in protest of the point defalacation in the first leg
 
 ### 1987/88
 
@@ -719,7 +719,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg95:27: NA Hussein Dey tabela [30, 8, 9, 13, 32, 48] jogos [30, 8, 9, 13, 32, 49] — a Wikipédia traz [30, 8, 9, 13, 33, 48]
 - tabela publicada x jogos — alg95:27: ASO Chlef tabela [30, 6, 9, 15, 31, 39] jogos [29, 6, 10, 13, 30, 37] — a Wikipédia traz [30, 6, 9, 15, 30, 39]
 - provável jogo da diferença: JS Bordj Ménaïel 0-0 CA Batna (1994-09-26, alg95:73); com 1-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- decidido fora de campo — NA Hussein Dey CS Constantine (1994-11-03): awarded 3-0 because of ineligible player CSC,
+- decidido fora de campo — NA Hussein Dey CS Constantine (1994-11-03): awarded 3-0 because of ineligible player CSC, originally 0-1; CSC 1 point deducted
 - decidido fora de campo — US Chaouia JS Kabylie (1995-03-30): awarded 3-0 US Chaouia; JSK refused played match for insecurity in the stadium
 
 ### 1995/96
@@ -752,7 +752,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg97:27: CA Batna tabela [30, 11, 6, 13, 28, 35] jogos [30, 11, 6, 13, 29, 35] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg97:27: US Chaouia tabela [30, 11, 5, 14, 27, 45] jogos [30, 11, 5, 14, 28, 46] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg97:27: WA Boufarik tabela [30, 10, 7, 13, 35, 36] jogos [30, 10, 7, 13, 33, 34] — a Wikipédia traz [30, 10, 7, 13, 34, 36]
-- decidido fora de campo — NA Hussein Dey CR Belouizdad (1996-10-14): awarded 3-0; ineligible CRB player
+- decidido fora de campo — NA Hussein Dey CR Belouizdad (1996-10-14): awarded 3-0; ineligible CRB player Boukallal; originally 0-1
 
 ### 1997/98
 
@@ -768,9 +768,9 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg98:44: USM Blida tabela [14, 1, 9, 4, 9, 13] jogos [13, 0, 9, 4, 6, 13] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - data diferente no ogol — WA Boufarik x USM Blida: RSSSF 1998-06-11, ogol 1998-06-18; fica a da RSSSF
 - decidido fora de campo — CS Constantine MO Constantine (1998-01-01): CSC withdrew; awarded 0-3
-- decidido fora de campo — MC Oran CS Constantine (1998-01-08): awarded 0-3, because of ineligible players MCO
-- decidido fora de campo — MO Constantine CS Constantine (1998-04-16): Apr 17; awarded 0-3, because of ineligible players MOC
-- decidido fora de campo — US Chaouia CA Batna (1998-05-14): awarded 0-3 because of ineligible player USC,
+- decidido fora de campo — MC Oran CS Constantine (1998-01-08): awarded 0-3, because of ineligible players MCO Amrane and Ait Zeggache; orginally 2-0
+- decidido fora de campo — MO Constantine CS Constantine (1998-04-16): Apr 17; awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0
+- decidido fora de campo — US Chaouia CA Batna (1998-05-14): awarded 0-3 because of ineligible player USC, Allaoua Edhaoui, originally 1-0: Allaoua 80'
 - abandonado/suspenso, sem valer — USM El Harrach CS Constantine (1998-06-11): awarded 3-0, abandoned in 80' at 1-0
 - abandonado/suspenso, sem valer — USM Blida JS Kabylie (1998-06-11): awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'
 - não jogado — CS Constantine JS Kabylie (1998-06-22)
@@ -781,14 +781,14 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - ogol: 354 jogos casados (edição 27420 do ogol, 365 jogos)
 - tabela publicada x jogos — alg99:28: JS Kabylie tabela [26, 16, 4, 6, 49, 17] jogos [26, 16, 4, 6, 49, 16] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - tabela publicada x jogos — alg99:47: CR Belouizdad tabela [26, 16, 5, 5, 44, 22] jogos [26, 16, 5, 5, 44, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg99:47: WA Tlemcen tabela [25, 14, 5, 6, 37, 17] jogos [24, 13, 5, 6, 34, 18] — a Wikipédia traz [26, 15, 5, 6, 40, 17]
+- tabela publicada x jogos — alg99:47: WA Tlemcen tabela [25, 14, 5, 6, 37, 17] jogos [25, 14, 5, 6, 37, 18] — a Wikipédia traz [26, 15, 5, 6, 40, 17]
 - tabela publicada x jogos — alg99:47: MC Oran tabela [26, 12, 7, 7, 44, 25] jogos [26, 12, 7, 7, 42, 25] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg99:47: JSM Tiaret tabela [26, 6, 11, 9, 22, 18] jogos [26, 6, 11, 9, 22, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg99:47: RC Kouba tabela [26, 7, 7, 12, 16, 25] jogos [26, 7, 7, 12, 17, 25] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg99:47: WA Boufarik tabela [25, 3, 7, 15, 16, 46] jogos [24, 3, 7, 14, 16, 43] — a Wikipédia traz [26, 3, 7, 16, 16, 49]
 - provável jogo da diferença: MC Oran 2-1 CR Belouizdad (1998-12-04, alg99:387); com 4-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: CR Belouizdad 3-0 MC Oran (1999-04-22, alg99:798); com 3-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- decidido fora de campo — WA Boufarik WA Tlemcen (1998-12-17): abandoned at 0-0 in 81' due to attacks by some WA Boufarik players
+- provável jogo da diferença: WA Tlemcen 3-1 RC Kouba (1999-04-22, alg99:800); com 3-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- decidido fora de campo — WA Boufarik WA Tlemcen (1998-12-17): abandoned at 0-0 in 81' due to attacks by some WA Boufarik players on referee; awarded 0-3
 - decidido fora de campo — CA Batna ES Sétif (1999-02-01): postponed Feb 1 due to bad weather, apparently later awarded 3-0
 - decidido fora de campo — JS Kabylie NA Hussein Dey (1999-03-11): abandoned at 1-0 in 55', score: Saib Ramzi, awarded 3-0
 - decidido fora de campo — AS Aïn M'lila JS Kabylie (1999-03-18): abandoned at 0-0 in 28', awarded 0-3
@@ -809,7 +809,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - provável jogo da diferença: USM Blida 1-0 CS Constantine (2000-10-16, alg01:108); com 2-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: CS Constantine 2-0 USM Blida (2001-02-08, alg01:375); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - decidido fora de campo — CS Constantine MC Oran (2000-10-19): awarded 0-3; originally 3-1
-- decidido fora de campo — USM El Harrach 1-0 CS Constantine (2001-02-01): abandoned in 85' due to throwing of projectiles; awarded 1-0
+- decidido fora de campo — USM El Harrach 1-0 CS Constantine (2001-02-01): abandoned in 85' due to throwing of projectiles; awarded 1-0 or later finished with that score
 - decidido fora de campo — CR Belouizdad JSM Béjaïa (2001-06-07): awarded 3-0, forfait JSM Bejaia
 - decidido fora de campo — USM Alger JS Kabylie (2001-06-21): awarded 3-0, forfait JS Kabylie
 - decidido fora de campo — JS Kabylie WA Tlemcen (2001-06-25): awarded 0-3, forfait JS Kabylie
@@ -822,7 +822,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg02:27: MC Oran tabela [30, 13, 6, 11, 31, 28] jogos [30, 13, 6, 11, 31, 31] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg02:27: ES Sétif tabela [30, 12, 4, 14, 27, 30] jogos [30, 12, 4, 14, 30, 30] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg02:27: JSM Béjaïa tabela [30, 9, 11, 10, 21, 27] jogos [29, 9, 10, 10, 21, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- decidido fora de campo — MC Oran ES Sétif (2001-09-10): awarded 0-3, because of ineligible player MCO
+- decidido fora de campo — MC Oran ES Sétif (2001-09-10): awarded 0-3, because of ineligible player MCO Moumene; orginally 2-0
 - decidido fora de campo — JS Kabylie CR Belouizdad (2001-09-13): awarded 3-0, CR Bélouizdad dns
 - decidido fora de campo — CR Belouizdad AS Aïn M'lila (2001-10-30): awarded 3-0, ASAM showed late
 - decidido fora de campo — CA Batna MC Alger (2002-06-24): awarded 3-0; MCA abandoned
@@ -830,12 +830,12 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 2002/03
 
 - ogol: 240 jogos casados (edição 27416 do ogol, 240 jogos)
-- decidido fora de campo — USM Blida NA Hussein Dey (2003-01-20): awarded 3-0; abandoned at 1-0 in 65'
+- decidido fora de campo — USM Blida NA Hussein Dey (2003-01-20): awarded 3-0; abandoned at 1-0 in 65' when NAHD were in numerical inferiority
 
 ### 2003/04
 
-- ogol: 239 jogos casados (edição 27443 do ogol, 240 jogos)
-- decidido fora de campo — MC Oran NA Hussein Dey (2003-10-09): awarded 0-3; MCO turned up with two teams, led by
+- ogol: 240 jogos casados (edição 27443 do ogol, 240 jogos)
+- decidido fora de campo — MC Oran NA Hussein Dey (2003-10-09): awarded 0-3; MCO turned up with two teams, led by two different coaches, following internal strife at the club, and forcing the referee to call off the match
 
 ### 2004/05
 
@@ -847,7 +847,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - placar diferente no ogol — WA Tlemcen x JS Kabylie (2005-06-02): RSSSF 3-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — CR Belouizdad x USM Annaba (2005-06-02): RSSSF 4-0, ogol 3-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — CS Constantine MC Oran (2005-02-17): 0-0; abd at 46' due to snow
-- decidido fora de campo — US Chaouia WA Tlemcen (2005-04-18): awarded 0-3; originally 1-1;
+- decidido fora de campo — US Chaouia WA Tlemcen (2005-04-18): awarded 0-3; originally 1-1; Chaouia fielded ineligible player; Chaouia 3 pts deducted
 
 ### 2005/06
 
@@ -870,21 +870,20 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 
 - ogol: 258 jogos casados (edição 2391 do ogol, 272 jogos)
 - data diferente no ogol — RC Kouba x USM El Harrach: RSSSF 2009-01-19, ogol 2009-01-09; fica a da RSSSF
-- data diferente no ogol — USM Blida x RC Kouba: RSSSF 2009-05-14, ogol 2009-05-08; fica a da RSSSF
+- data diferente no ogol — USM Blida x RC Kouba: RSSSF 2009-05-18, ogol 2009-05-08; fica a da RSSSF
 - data diferente no ogol — JSM Béjaïa x USM Alger: RSSSF 2009-05-14, ogol 2009-05-08; fica a da RSSSF
 - decidido fora de campo — USM El Harrach ES Sétif (2009-01-30): awarded 0-3; abandoned at 1-2 in 60'
 - decidido fora de campo — ES Sétif CA Bordj Bou Arréridj (2009-03-09): awarded 3-0; CABBA dns
-- decidido fora de campo — ASO Chlef JS Kabylie (2009-05-14): awarded 0-3; abandoned
+- decidido fora de campo — ASO Chlef JS Kabylie (2009-05-14): awarded 0-3; abandoned at 1-1 in 71' due to crowd trouble
 
 ### 2009/10
 
 - CA Bordj Bou Arréridj x MC Alger (14/08/2009): abandonado aos 72' com 1-0 e "awarded loss to both" (derrota dada aos dois); a tabela da RSSSF conta derrota para os dois, a da Wikipédia a vitória do CA Bordj Bou Arréridj; o jogo fica sem placar e a classificação é a tabela publicada
 - ogol: 304 jogos casados (edição 9426 do ogol, 306 jogos)
-- tabela publicada x jogos — alg2010:67: MC Alger tabela [34, 18, 12, 4, 50, 23] jogos [33, 18, 12, 3, 50, 22] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — alg2010:67: CA Bordj Bou Arréridj tabela [34, 12, 10, 12, 41, 45] jogos [33, 12, 10, 11, 40, 45] — a Wikipédia traz [34, 13, 10, 11, 41, 45]
+- tabela publicada x jogos — alg2010:67: CA Bordj Bou Arréridj tabela [34, 12, 10, 12, 41, 45] jogos [34, 13, 10, 11, 41, 45] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - data diferente no ogol — MC El Eulma x AS Khroub: RSSSF 2009-12-15, ogol 2009-12-19; fica a da RSSSF
 - data diferente no ogol — USM Alger x MC Oran: RSSSF 2009-12-15, ogol 2009-12-19; fica a da RSSSF
-- decidido fora de campo — CA Bordj Bou Arréridj MC Alger (2009-08-14): awarded loss to both; Aug 15]                                    abandoned at 1-0 in 72'
+- decidido fora de campo — CA Bordj Bou Arréridj MC Alger (2009-08-14): awarded loss to both; abandoned at 1-0 in 72' due to crowd trouble; 1-0 scoreline remains
 
 ### 2010/11
 
@@ -909,8 +908,8 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 
 - ogol: 238 jogos casados (edição 59388 do ogol, 240 jogos)
 - placar diferente no ogol — JS Saoura x MC El Eulma (2014-02-08): RSSSF 3-2, ogol 3-0; fica o da RSSSF
-- decidido fora de campo — CRB Aïn Fakroun USM El Harrach (2013-10-05): awarded 0-3; abandoned at 1-2 in 72'
-- decidido fora de campo — MO Béjaïa USM Alger (2014-01-18): awarded 0-3; abandoned at 0-1 in 13' due to
+- decidido fora de campo — CRB Aïn Fakroun USM El Harrach (2013-10-05): awarded 0-3; abandoned at 1-2 in 72' due to crowd violence
+- decidido fora de campo — MO Béjaïa USM Alger (2014-01-18): awarded 0-3; abandoned at 0-1 in 13' due to floodlight problems
 
 ### 2014/15
 
@@ -928,18 +927,18 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - data diferente no ogol — MC Alger x JS Kabylie: RSSSF 2017-03-25, ogol 2017-04-01; fica a da RSSSF
 - data diferente no ogol — CS Constantine x MC Alger: RSSSF 2017-05-20, ogol 2017-05-27; fica a da RSSSF
 - decidido fora de campo — RC Relizane NA Hussein Dey (2016-08-20): awarded 0-3; Relizane dns
-- decidido fora de campo — JS Saoura MO Béjaïa (2017-06-10): awarded 3-0; abandoned at 3-0 in 52' as
+- decidido fora de campo — JS Saoura MO Béjaïa (2017-06-10): awarded 3-0; abandoned at 3-0 in 52' as MO Béjaïa had only 6 players left; MOB 1 point deducted
 
 ### 2017/18
 
 - ogol: 238 jogos casados (edição 111558 do ogol, 240 jogos)
 - data diferente no ogol — DRB Tadjenant x USM Bel-Abbès: RSSSF 2018-04-07, ogol 2018-04-13; fica a da RSSSF
-- decidido fora de campo — MC Oran CR Belouizdad (2018-04-13): awarded 0-3, abandoned at 0-2 in 78' due to
+- decidido fora de campo — MC Oran CR Belouizdad (2018-04-13): awarded 0-3, abandoned at 0-2 in 78' due to crowd trouble
 
 ### 2018/19
 
 - ogol: 240 jogos casados (edição 125693 do ogol, 240 jogos)
-- decidido fora de campo — CR Belouizdad AS Aïn M'lila (2018-08-11): awarded 0-3, CRB suspended due to
+- decidido fora de campo — CR Belouizdad AS Aïn M'lila (2018-08-11): awarded 0-3, CRB suspended due to non-payment of fees
 
 ### 2019/20
 
@@ -948,9 +947,9 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - parada em 15/03/2020 pela Covid-19; a federação declarou o CR Belouizdad campeão pela média de pontos por jogo, sem rebaixamento
 - ogol: 172 jogos casados (edição 138491 do ogol, 240 jogos)
 - data diferente no ogol — MC Oran x NC Magra: RSSSF 2019-11-09, ogol 2019-11-02; fica a da RSSSF
-- decidido fora de campo — MC Alger USM Alger (2019-10-12): awarded 3-0, USMA forfeited;
-- decidido fora de campo — JS Kabylie CR Belouizdad (2019-09-24): awarded 0-3; abandoned at 0-3 in 79'
-- decidido fora de campo — US Biskra MC Alger (2019-10-30): awarded 0-3 due to crowd trouble;
+- decidido fora de campo — MC Alger USM Alger (2019-10-12): awarded 3-0, USMA forfeited; USMA 3 points deducted
+- decidido fora de campo — JS Kabylie CR Belouizdad (2019-09-24): awarded 0-3; abandoned at 0-3 in 79' due to crowd trouble
+- decidido fora de campo — US Biskra MC Alger (2019-10-30): awarded 0-3 due to crowd trouble; originally 0-0
 
 ### 2020/21
 
@@ -960,8 +959,8 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg2021:26: JS Saoura tabela [38, 20, 9, 9, 62, 30] jogos [38, 21, 9, 8, 62, 30] — a Wikipédia traz [38, 20, 9, 9, 60, 30]
 - tabela publicada x jogos — alg2021:26: RC Relizane tabela [38, 13, 11, 14, 37, 52] jogos [38, 13, 11, 14, 37, 51] — a Wikipédia traz [38, 13, 12, 13, 35, 49]
 - placar diferente no ogol — Olympique Médéa x ES Sétif (2021-07-04): RSSSF 3-0, ogol 3-1; fica o da RSSSF
-- decidido fora de campo — RC Relizane ES Sétif (2021-05-16): awarded 0-2 loss against Sétif for
-- decidido fora de campo — AS Aïn M'lila JS Kabylie (2021-05-30): awarded 0-3, originally 1-1; ASAM fielded
+- decidido fora de campo — RC Relizane ES Sétif (2021-05-16): awarded 0-2 loss against Sétif for not providing Covid-19 protocol and 0-3 loss against Relizane for fielding ineligible player; original score 2-2;
+- decidido fora de campo — AS Aïn M'lila JS Kabylie (2021-05-30): awarded 0-3, originally 1-1; ASAM fielded ineligible player and had 3 points deducted
 
 ### 2021/22
 
@@ -974,7 +973,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 2023/24
 
 - ogol: 239 jogos casados (edição 177582 do ogol, 240 jogos)
-- decidido fora de campo — US Souf ES Ben Aknoun (2024-03-02): awarded 0-3; abandoned at 0-1 at half-time as
+- decidido fora de campo — US Souf ES Ben Aknoun (2024-03-02): awarded 0-3; abandoned at 0-1 at half-time as referee felt threatened by officials Souf
 
 ### 2024/25
 

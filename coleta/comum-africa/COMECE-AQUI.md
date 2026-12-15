@@ -85,9 +85,9 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 8 | 8 |  | RD Congo (COD) | `cod-1` | pronto |
 | 9 | 9 |  | Sudão (SDN) | `sdn-1` | pronto |
 | 10 | 10 |  | Mali (MLI) | `mli-1` | pronto |
-| 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` | **próximo** |
+| 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` | pronto |
 | 12 | 12 |  | Nigéria (NGA) | `nga-1` | pronto |
-| 13 | 13 |  | Líbia (LBY) | `lby-1` |  |
+| 13 | 13 |  | Líbia (LBY) | `lby-1` | **próximo** |
 | 14 | 14 |  | Congo (CGO) | `cgo-1` |  |
 | 15 | 15 |  | Zâmbia (ZAM) | `zam-1` |  |
 | 16 | 16 |  | Gana (GHA) | `gha-1` | pronto |
@@ -145,6 +145,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cod-1` Campeonato da RD Congo | 63 (1964–2025/26) | 4.451 | 126 | ce3dedc8 (no GitHub) | sim |
 | `sdn-1` Sudanês | 61 (1962–2026) | 4.497 | 53 | c5fe5c56 (no GitHub) | não |
 | `mli-1` Maliano | 56 (1966–2025/26) | 4.554 | 52 | "Coleta Mali (mli-1)..." (02/12; teste OK) | não |
+| `civ-1` Marfinense | 67 (1960–2025/26) | 5.007 | 58 | pronto em 15/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -172,8 +173,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     Camarões, RD Congo, Angola, Sudão, Mali e Tanzânia em 10/12 (registro de cada bloco no fim de
     `docs/coleta/pedidos-africa.md`). Sudão 2026: conferir de tempos em tempos se o CAS decidiu (D-28).
     Reconferência da revisão (10/12, `docs/revisao/reconferencia-2026-12-10.md`): os 3 consertos de antes de voltar a
-    coletar (datas, autores, regressões) feitos em 11/12; o resto ("junto com a próxima liga") vai com a `civ-1`. Depois, `civ-1` (Costa do Marfim): escopo proposto em 09/12 (1960 a 2025/26, 67
-    edições, RSSSF = Wikipédia), sem resposta do Guilherme.
+    coletar (datas, autores, regressões) feitos em 11/12; o resto ("junto com a próxima liga") vai com a `civ-1`
+    (RC5-084, o empate sem placar, feito em 15/12; os outros ids, registro no fim de `docs/coleta/pedidos-africa.md`).
+13a. `civ-1` (Costa do Marfim): escopo aprovado pelo Guilherme em 15/12 (1960 a 2025/26, 67 edições, a lista da RSSSF =
+    Wikipédia; fora 1956 e 1958, da era colonial). Pacote pronto em 15/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `lby-1` (Líbia): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -231,7 +235,18 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
   grafias soltas ("Djabelkheir34", "71o.g", "82owngoal", "37epn", "~45", "35 seconds!"). O `gols_texto` (quando os
   autores não fecham) é gravado sem a nota (`autores.sem_nota`).
 - **Nota em duas colunas** ("[Jun 16]        Police players, awarded 2-0 to Bandari?]"): a data vale para os jogos de
-  baixo e o resto completa a nota do jogo de cima, que ficou com o "[" aberto (RC5-087).
+  baixo e o resto completa a nota do jogo de cima, que ficou com o "[" aberto (RC5-087). Desde 15/12 (civ-1), o resto
+  também é tirado de: a linha do jogo de baixo ("Sabé  0-0 Séwé    awarded 0-5 against Stade but..." era nota do Sabé x
+  Séwé e virava 0-5); a linha de autores ("  [Nguessan N'dechi 60,        against loss to Daloa]" e a continuação
+  "   Rodrigue Tahi 88]      crowd trouble; ..."); um título ("Poule B      for Stade stood]"); a linha só com o resto,
+  bem recuada (20 espaços). Fica o texto depois da última lacuna larga ("1º de Agosto  bye      on request of..."). Nas
+  14 ligas, isso completou umas 500 notas, acertou a data de ~40 jogos (o "[Jul 15]   failure; award of 0-3" era
+  engolido pela nota) e alguns placares dados (nga 2002, cod 2003, cmr 2001, alg 1998/99).
+- **"awarded 1-0 to Stade"** (o clube nomeado é o vencedor, mesmo visitante): `oficial()` dá a vitória a ele; também
+  "2-0 win (actual score) to JCAT" e "for Bingerville as a 2-0 win". **"against both"/"against them"** (derrota para
+  os dois: "awarded a 0-0 loss against them") sai sem placar, sozinho (antes só pelo `CORRIGE`), e o `importar` escreve
+  "decidido fora de campo". **"refused to continue"** não é jogo continuado (o `_continuados` juntava o abandonado ao
+  replay); jogo "awd" também não entra nessa junção.
 - **Campeão em duas fontes:** `wiki_tabelas.campeoes()` lê a lista do artigo da liga (`_LISTA`: arquivo e seção;
   `TEMPORADA_WIKI` para rótulo que as regras não casam). O `importar.py` **para** quando o campeão da lista da RSSSF não é
   reconhecido e põe no log "campeão diferente na Wikipédia" ou "campeão da Wikipédia não reconhecido": toda divergência
@@ -399,6 +414,19 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
 
+**Costa do Marfim (`civ-1`):**
+- **Escopo (pesquisa de 09/12; o Guilherme aprovou em 15/12):** o campeonato nacional de 1960 a 2025/26 (67 edições),
+  como a lista da RSSSF ("since independence") e a da Wikipédia (as 67 batem). Ano civil até 2012 (com três páginas de
+  duas metades: 1963/64, 1986/87 e 1987/88) e duas metades de 2012/13 em diante. Fora: 1956 e 1958 ("before
+  independence"), 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
+- RSSSF: lista em `tablesi/ivochamp.html` (o vice só em 1976); páginas `ivo64`, `ivo81` ... `ivo99`, `ivo00` ... `ivo09`,
+  `ivo2010` ... `ivo2026`, e `ivotops.html` (artilheiros de 1992 a 2004). Até 1996 quase só o campeão (tabelas de 1981,
+  1991, 1994 e 1995; a final de 1963/64 e de 1984; 1986/87 e 1987/88 com uma ou duas rodadas); jogos de 1997 em diante;
+  2011 e 2012 só as tabelas.
+- Pontos: 3-2-1 até 1989 (as páginas anotam "3-2-1 points system"), 2-1-0 de 1990 a 1994, 3-1-0 desde 1995.
+- O ogol e a ESPN não têm a liga. Wikipédia: "AAAA Ligue 1 (Ivory Coast)" / "AAAA–AA Ligue 1 (Ivory Coast)", lista de
+  campeões e de artilheiros (1992 em diante) no artigo da liga.
+
 **Sudão (`sdn-1`):**
 - **Escopo (pesquisa de 02/12; o Guilherme aprovou em 02/12):** o campeonato nacional de 1962 a 2026 (61 edições), como a
   lista da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois.
@@ -501,8 +529,8 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Tabela de confrontos com siglas repetidas** ("KAC" é o Kawkab de Marrakech e o Kénitra na mesma página) e sigla longa
   ("LARACHE"): cada linha da matriz é ligada ao clube da tabela pela campanha mais parecida, e a ordem desempata. Tire da
   conta a linha do clube que desistiu (vários "n/p"), senão a ligação troca clubes de mesma campanha (1959/60).
-- **"A bt B" / "A lt B"** (venceu / perdeu sem placar): viram vitória sem placar, com a nota; "drw" (empate sem placar) fica
-  de fora. Placar no fim da linha ("COD Meknes  - SA Sale   5-2", anos 1990) volta ao formato comum em `linhas()`.
+- **"A bt B" / "A lt B"** (venceu / perdeu sem placar): viram vitória sem placar, com a nota; "drw", "tie" e "draw" (empate
+  sem placar) entram com o resultado especial "emp", sem gols (a conferência conta o empate; RC5-084, 15/12). Placar no fim da linha ("COD Meknes  - SA Sale   5-2", anos 1990) volta ao formato comum em `linhas()`.
 - **Notas de outra fonte com placares** ("OC Khouribga   38-21 instead of 40-22"): eram lidas como jogos; saem em `_limpa()`.
 - **Classificação só com pontos** ("2.USD Meknes  22   59"): `ler_rsssf.parcial()`; o nome acaba no primeiro número.
 - **Copa no meio da página** com título "Morocco Cup ..." ou "XVIIIth edition of the Coupe du Trone": no `FIM_PADRAO`.
@@ -638,8 +666,21 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Derrota para os dois** (2002, boicote; 2009/10, rodada 14 "awarded 0-2 against both"): `CORRIGE` com "awd" sem
   placar; o `conferir.soma` conta um jogo e uma derrota para cada.
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
-- Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw" (empate sem placar) fica de fora.
+- Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Costa do Marfim):**
+- **W.O. com dois placares** (1998 a 2016: "awarded 2-0 to the winners and 0-5 against the losers"): o jogo fica com o
+  placar do vencedor e `Jogo.gc_perdedor` = 5; o `conferir.soma` conta os 5 gols sofridos do perdedor
+  (`ler_rsssf._regra_do_perdedor`). Com "result ... stood" / "(actual score)", vale o placar de campo para o vencedor.
+- **Grupos da 1ª fase só com pontos e saldo** (1997) ou só a ordem (1999): não entram como tabela; a ordem dos clubes
+  fora da "Super Division" é calculada e os rebaixados vão no `SITUACAO_FIXA`.
+- **Autores sem colchetes, numa coluna** (fase final de 1999: "Africa  11-0 Korhogo   Fadel Kéita (2), ..."):
+  `AUTORES_EM_COLUNA` no `ler_rsssf`.
+- **Classificação só com pontos e empatados sem número** (1986/87: "   USY    30    57"): `parcial` com a posição de
+  cima. 1987/88 (duas rodadas): `SO_CAMPEAO` no `importar`.
+- "Bouake" nos jogos de 1998 é o Alliance (`Edicao.nomes`); "San Pedro" até 2014 é o Séwé; "ASI" é o AS Indenié.
+- O grupo do rebaixamento de 2011 e 2012 (11º a 14º) fecha a classificação (`TABELAS_FIM`).
 
 **RSSSF (Sudão):**
 - **A lista de campeões tirava a cidade** ("Al-Merreikh (Obayed)" virava o de Omdurman; o Al-Hilal de Port Sudan,

@@ -233,16 +233,16 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 - ogol: 240 jogos casados (edição 51062 do ogol, 240 jogos)
 - rodada do ogol ignorada: não fecha (rodada com mais jogos do que cabem)
 - placar diferente no ogol — Free State Stars x Golden Arrows (2005-08-06): RSSSF 2-2, ogol 2-1; fica o da RSSSF
-- abandonado/suspenso, sem valer — Free State Stars Dynamos (África do Sul) (2005-11-26): abandoned at 1-0 in 2nd
-- abandonado/suspenso, sem valer — Black Leopards Jomo Cosmos (2005-12-07): abandoned at 1-0 at half
+- abandonado/suspenso, sem valer — Free State Stars Dynamos (África do Sul) (2005-11-26): abandoned at 1-0 in 2nd half due to bad weather
+- abandonado/suspenso, sem valer — Black Leopards Jomo Cosmos (2005-12-07): abandoned at 1-0 at half time due to light failure
 - não jogado — Bloemfontein Celtic Cape Town Spurs (2005-12-18): pitch not properly marked
 
 ### 2006/07
 
 - ogol: 239 jogos casados (edição 1459 do ogol, 239 jogos)
-- abandonado/suspenso, sem valer — Maritzburg United SuperSport United (2006-09-16): abandoned at half-time
-- abandonado/suspenso, sem valer — Wits University Bloemfontein Celtic (2006-10-20): abandoned at 2-1 at 57'
-- abandonado/suspenso, sem valer — Orlando Pirates Black Leopards (2007-01-17): abandoned at 0-0 in 1st
+- abandonado/suspenso, sem valer — Maritzburg United SuperSport United (2006-09-16): abandoned at half-time due to waterlogged pitch; replay Oct 28
+- abandonado/suspenso, sem valer — Wits University Bloemfontein Celtic (2006-10-20): abandoned at 2-1 at 57' due to rain and threat of Moses Spandeel 14]                              lightning
+- abandonado/suspenso, sem valer — Orlando Pirates Black Leopards (2007-01-17): abandoned at 0-0 in 1st half due to weather
 
 ### 2007/08
 
@@ -263,8 +263,8 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 - ogol: 238 jogos casados (edição 8883 do ogol, 240 jogos)
 - abandonado/suspenso, sem valer — Kaizer Chiefs AmaZulu (2009-12-02): abandoned at 0-0
 - abandonado/suspenso, sem valer — Mamelodi Sundowns Santos (África do Sul) (2009-12-02): abandoned at 1-0
-- abandonado/suspenso, sem valer — Mamelodi Sundowns Moroka Swallows (2010-02-17): abandoned at 0-2 in 35'
-- abandonado/suspenso, sem valer — Kaizer Chiefs Mpumalanga Black Aces (2010-02-17): abandoned at 1-0 in 35'
+- abandonado/suspenso, sem valer — Mamelodi Sundowns Moroka Swallows (2010-02-17): abandoned at 0-2 in 35' due to floodlight failure
+- abandonado/suspenso, sem valer — Kaizer Chiefs Mpumalanga Black Aces (2010-02-17): abandoned at 1-0 in 35' due to rain
 
 ### 2010/11
 
@@ -309,16 +309,16 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 - data diferente no ogol — AmaZulu x Free State Stars: RSSSF 2017-08-29, ogol 2017-08-19; fica a da RSSSF
 - data diferente no ogol — Orlando Pirates x Chippa United: RSSSF 2017-08-29, ogol 2017-08-19; fica a da RSSSF
 - data diferente no ogol — Cape Town Spurs x Golden Arrows: RSSSF 2017-08-29, ogol 2017-08-19; fica a da RSSSF
-- abandonado/suspenso, sem valer — AmaZulu Bloemfontein Celtic (2017-12-06): abandoned at 0-0 in 15' due
-- decidido fora de campo — Cape Town Spurs Platinum Stars (2018-01-12): awarded 0-3, originally 3-1; Ajax
-- decidido fora de campo — Polokwane City Cape Town Spurs (2018-02-04): awarded 3-0, originally 1-1; Ajax
+- abandonado/suspenso, sem valer — AmaZulu Bloemfontein Celtic (2017-12-06): abandoned at 0-0 in 15' due to unplayable pitch
+- decidido fora de campo — Cape Town Spurs Platinum Stars (2018-01-12): awarded 0-3, originally 3-1; Ajax fielded ineligible player (Tendai Ndoro)
+- decidido fora de campo — Polokwane City Cape Town Spurs (2018-02-04): awarded 3-0, originally 1-1; Ajax fielded ineligible player (Tendai Ndoro)
 - decidido fora de campo — Cape Town Spurs SuperSport United (2018-02-28): awarded 0-3, originally 2-0; Ajax fielded ineligible player (Tendai Ndoro)
 
 ### 2018/19
 
 - ogol: 240 jogos casados (edição 125698 do ogol, 240 jogos)
 - placar diferente no ogol — SuperSport United x Highlands Park (2019-05-11): RSSSF 0-2, ogol 0-1; fica o da RSSSF
-- decidido fora de campo — Bloemfontein Celtic Cape Town City (2019-04-14): awarded 0-3; abandoned at 0-0 in 23'
+- decidido fora de campo — Bloemfontein Celtic Cape Town City (2019-04-14): awarded 0-3; abandoned at 0-0 in 23' due to crowd trouble
 
 ### 2019/20
 
@@ -331,7 +331,7 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 ### 2021/22
 
 - ogol: 232 jogos casados (edição 156785 do ogol, 240 jogos)
-- abandonado/suspenso, sem valer — AmaZulu Marumo Gallants (2021-11-03): abandoned at 0-0 in 9' due
+- abandonado/suspenso, sem valer — AmaZulu Marumo Gallants (2021-11-03): abandoned at 0-0 in 9' due to colour clash kits
 
 ### 2022/23
 
@@ -370,8 +370,8 @@ Gerado por `python coleta/rsa-1/importar.py`. Pacote em `data/coleta/rsa-1/pacot
 - anulado — Royal AM Stellenbosch (2025-02-05): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
 - anulado — Golden Arrows Royal AM (2025-02-09): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
 - anulado — Richards Bay Royal AM (2025-05-06): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
-- abandonado/suspenso, sem valer — SuperSport United Golden Arrows (2025-02-23): abandoned at 1-1 at half-time due to
-- anulado — Royal AM Kaizer Chiefs (2025-02-23): load shedding]; Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
+- abandonado/suspenso, sem valer — SuperSport United Golden Arrows (2025-02-23): abandoned at 1-1 at half-time due to load shedding
+- anulado — Royal AM Kaizer Chiefs (2025-02-23): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
 - anulado — Sekhukhune United Royal AM (2025-03-02): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
 - anulado — Polokwane City Royal AM (2025-03-05): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")
 - anulado — Royal AM Chippa United (2025-03-12): Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")

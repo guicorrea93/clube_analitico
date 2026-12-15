@@ -1035,3 +1035,84 @@ em duas colunas.
 - RC5-083 + TAN1-001 + RSA1-009;
 - RC5-084, RC5-077, RC5-086, RC5-082, EGY1-008 (2000/01), NGA1-003, COD1-009, CMR1-004, RC5-076, RC5-078;
 - a busca no archive.org das páginas da RSSSF que a fr cita para a Tunísia (TUN1-002).
+
+## Recado de fim de coleta — civ-1 — 15/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `civ-1` (Campeonato Marfinense), 67 edições de 1960 a 2025/26; 5.007 jogos (todos da RSSSF; 26
+   decididos fora de campo, 53 W.O. ou vitória sem placar, 33 empates sem placar, 13 abandonados); 10.372 gols, 218 com
+   autor; 0 cartões; 58 clubes, todos novos; artilheiros em 15 temporadas. Fontes: RSSSF (lista de campeões, com o vice
+   só em 1976; página de cada ano; lista de artilheiros de 1992 a 2004), Wikipédia em inglês (lista de campeões, de
+   artilheiros e tabela das temporadas que têm artigo). O ogol e a ESPN não têm a liga.
+2. **Commit:** o deste recado (`Coleta Costa do Marfim (civ-1): 67 edições, 5.007 jogos`).
+3. **Teste de carga:** `civ-1: 67 edições, 5007 jogos, 58 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `civ-1`; **país novo: CIV (Costa do Marfim, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil até 2012, com três páginas de duas metades (1963/64, 1986/87 e 1987/88); duas metades de
+     2012/13 em diante;
+   - **pontos**: 3-2-1 (vitória, empate, derrota) até 1989; 2-1-0 de 1990 a 1994; 3-1-0 desde 1995;
+   - **35 edições "sem jogos"** (28 só com o campeão, 1976 com o campeão e o vice, 6 só com a tabela: 1981, 1991, 1994,
+     1995, 2011 e 2012) e **4 com "jogos incompletos"** (a final de 1963/64 e de 1984; 1986/87 só com a última rodada,
+     e a classificação é a tabela de pontos da página; 1987/88 só com duas rodadas, e a classificação só tem o campeão);
+   - **empate sem placar** ("drw", resultado especial **"emp"**, sem gols): 33 jogos aqui e 38 nas outras ligas
+     (RC5-084, seção abaixo). O painel hoje mostra "sem placar" (o `SEM_PLACAR` do `painel/index.html` não tem "emp");
+     se quiser, um rótulo "empate".
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional de 1960 a 2025/26, como a lista da RSSSF e a da Wikipédia (as 67 batem; o Guilherme
+     aprovou em 15/12); fora 1956 e 1958 (era colonial), 2026/27 (em andamento), a copa, a supercopa e as divisões de
+     baixo;
+   - nomes: o nome mais usado no país, com a sigla ("ASEC Mimosas", "Africa Sports", "Stade d'Abidjan", "SOA", "AS
+     Indenié"); USC Bassam = Onze Frères (campeão de 1960 e 1961); "San Pedro" até 2014 é o Séwé Sport, depois o FC
+     San-Pédro; "Bouaké" até 2013 é o ASC Bouaké (o Alliance nos jogos de 1998) e depois o Bouaké FC;
+   - **W.O. com dois placares** (regra da federação de 1998 a 2016: "2-0 to the winners and 0-5 against the losers"): o
+     jogo fica com o placar do vencedor e a observação diz os 0-5; a tabela da RSSSF conta 0-5 para o perdedor, e a
+     conferência também;
+   - 1997 e 1999: os grupos da 1ª fase só têm pontos e saldo (ou só a ordem): a ordem dos clubes fora da "Super
+     Division" é calculada; os rebaixados vêm da página; 2011 e 2012: o grupo do rebaixamento fecha a classificação;
+   - artilheiros só onde duas fontes se conferem (como na Tanzânia): a lista da RSSSF ou a página da temporada e a
+     Wikipédia; as outras linhas da Wikipédia (2006, 2010, 2012/13 em diante) ficaram de fora.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1960 a 1996 (fora as finais de 1963/64 e 1984 e três rodadas de 1986/87 e 1987/88) e os de 2011 e
+     2012. Fonte que resolveria: o jornal Fraternité Matin (Abidjan) ou o arquivo da FIF;
+   - o vice de 1960 a 1996, menos 1976 e os anos com tabela;
+   - autores dos gols fora da fase final de 1999 e de 2008 (parte de 2009); cartões, nenhum.
+7. **Onde a revisão deve olhar primeiro:** as divergências sem terceira fonte (1999 Korhogo x Bassam, 2000 SOA 4-4
+   Alliance, 2003 ASEC x SOA, 2005 Stade e Stella; 2006, os 5 gols descontados do Africa); os W.O. com dois placares
+   (1998, 2003, 2004, 2008, 2009, 2012/13, 2015/16); a ordem calculada de 1997 e 1999; os nomes dos jogadores com
+   apóstrofo, que sai como espaço ("N Da Kouadio", como no mli-1).
+8. **Próxima competição:** `lby-1` (Líbia), depois da decisão do Guilherme sobre o escopo.
+
+## Reconferência da revisão (10/12) — grupo "junto com a próxima liga", parte 1 — 15/12/2026
+
+Para o agente de revisão e o agente 1.
+
+**Pedido ao banco:** recarregar as 13 ligas (`egy-1`, `mar-1`, `tun-1`, `alg-1`, `rsa-1`, `nga-1`, `gha-1`, `cmr-1`,
+`tan-1`, `ang-1`, `cod-1`, `sdn-1`, `mli-1`) com a `civ-1`: as mudanças são do código comum ou das 14 cópias de
+`conferir.py`/`importar.py`. Teste de carga das 14 numa cópia do banco: todas "-> OK".
+
+**RC5-084 (empate sem placar):** "A drw B" (e "tie", "draw") entra como jogo, com o resultado especial **"emp"** e sem
+gols; a conferência conta o empate (sem gols). 71 jogos nas 14 ligas: mar 2, nga 4, cmr 1, tan 16, cod 1, mli 14, civ 33.
+Os exemplos do parecer entraram: mali00:83-86, tanz02:73, tanz03:386, maro34:47/48. O esquema do banco não restringe o
+`resultado_especial`; o painel põe o jogo na aba Jogos, fora das contas (como os outros sem gols, D-36).
+
+**Leitor comum (achado com a `civ-1`, vale para as 14):**
+- nota em duas colunas: o resto da nota do jogo de cima também vem na linha do jogo de baixo, na de autores, num título
+  ou sozinho bem recuado; antes ele virava nota do jogo errado (ex.: Costa do Marfim 2004, Sabé 0-0 Séwé virava 0-5).
+  Completou umas 500 observações cortadas, acertou a data de ~40 jogos (o cabeçalho "[Jul 15]   failure; award of 0-3"
+  era engolido pela nota) e alguns placares dados: nga 2002 (Ports 1-1 Enyimba voltou; Sharks 3-0 Gombe dado), cod 2003
+  (Lupopo 3-0 St Luc, que estava como abandonado), cmr 2001 (Coton 3-0 Kumbo dado), alg 1998/99 (Boufarik 0-3 Tlemcen);
+- "awarded 1-0 to X": a vitória é do clube nomeado (antes ia para o mandante);
+- "against both" / "against them" (derrota para os dois) sai sem placar sozinho: ang 2000, cmr 2014 (antes 0-0, contado
+  como empate), cod 2013, 2015/16, 2016/17, 2023/24, 2025/26;
+- "refused to continue" não é "jogo continuado" (gha 1999: o Okwahu x Goldfields abandonado voltou, com o replay).
+- Divergências com a tabela publicada só caíram: mar 107 → 103, alg 367 → 365, cmr 29 → 25, cod 23 → 22, mli 13 → 12;
+  as outras, iguais.
+
+**RC5-104 / D-44 (aviso 10 do agente 1):** a observação da edição de 1988 do `sdn-1` agora diz que as Wikipédias en,
+fr e ar dão o Al-Mawrada (Al-Mourada) campeão e que vale a RSSSF (Al-Hilal de Omdurman, Al-Merreikh vice). Recarregar
+o `sdn-1` (já está na lista acima).
+
+**Ainda por fazer neste grupo:** RC5-083 + TAN1-001 + RSA1-009; RC5-077, RC5-086, RC5-082, EGY1-008, NGA1-003,
+COD1-009, CMR1-004, RC5-076, RC5-078; a busca no archive.org para a Tunísia (TUN1-002).

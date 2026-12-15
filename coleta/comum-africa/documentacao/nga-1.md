@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1972 a 2025/26; 26 sem jogos.
-- **Jogos:** 8905 (8833 com placar); **gols:** 17816; **gols com autor:** 78 (0%); **cartões:** 0.
+- **Jogos:** 8909 (8834 com placar); **gols:** 17818; **gols com autor:** 78 (0%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 802 linhas.
-- **No banco:** sim; **último commit do pacote:** fa64f1cd.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** 1ª divisão nigeriana (hoje Nigeria Premier Football League) desde a criação da liga nacional, de 1972 a 2025/26. Sem a Amachree Gold Cup de 1971 (torneio anterior à liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1989; de 1990 a 1994, 3 por vitória, 2 por empate com gols e 1 por empate sem gols; 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -61,8 +61,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 301 | 92% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 3082 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
+| 1990s | 10 | 302 | 92% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 3085 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2010s | 10 | 3417 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 2105 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

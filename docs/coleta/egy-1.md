@@ -353,8 +353,8 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 - ogol: 182 jogos casados (edição 37344 do ogol, 182 jogos)
 - placar diferente no ogol — Zamalek x Aswan (1999-04-23): RSSSF 2-5, ogol 5-2; fica o da RSSSF
-- decidido fora de campo — Ghazl El-Mahalla Aswan (1998-12-04): awarded 0-2; originally 1-1 but Mahalla used
-- decidido fora de campo — Al-Ahly Zamalek (1999-04-09): awarded 2-0 after Zamalek left the pitch after
+- decidido fora de campo — Ghazl El-Mahalla Aswan (1998-12-04): awarded 0-2; originally 1-1 but Mahalla used a suspended player
+- decidido fora de campo — Al-Ahly Zamalek (1999-04-09): awarded 2-0 after Zamalek left the pitch after five minutes (referee was Marc Batta of France)
 
 ### 1999/00
 
@@ -416,7 +416,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 - placar diferente no ogol — Baladiyat El-Mahalla x Telecom Egypt (2007-09-14): RSSSF 0-2, ogol 1-2; fica o da RSSSF
 - data diferente no ogol — Telecom Egypt x Al-Mokawloon Al-Arab: RSSSF 2007-12-07, ogol 2007-12-12; fica a da RSSSF
 - placar diferente no ogol — Al-Masry x El-Gaish (2008-02-23): RSSSF 1-1, ogol 1-0; fica o da RSSSF
-- decidido fora de campo — Al-Masry Zamalek (2007-10-27): awarded 0-2; abandoned at 0-1 in 85'
+- decidido fora de campo — Al-Masry Zamalek (2007-10-27): awarded 0-2; abandoned at 0-1 in 85' due to crowd trouble
 
 ### 2008/09
 
@@ -426,7 +426,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 ### 2009/10
 
 - ogol: 238 jogos casados (edição 9496 do ogol, 240 jogos)
-- decidido fora de campo — El-Gouna Ghazl El-Mahalla (2009-12-03): awarded 0-2; originally 1-0,
+- decidido fora de campo — El-Gouna Ghazl El-Mahalla (2009-12-03): awarded 0-2; originally 1-0, Gouna fielded suspended player
 
 ### 2010/11
 
@@ -461,7 +461,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 ### 2013/14
 
 - ogol: 227 jogos casados (edição 66069 do ogol, 227 jogos)
-- decidido fora de campo — Zamalek Haras El-Hodoud (2014-01-19): awarded 0-2; originally 1-1 but Zamalek had
+- decidido fora de campo — Zamalek Haras El-Hodoud (2014-01-19): awarded 0-2; originally 1-1 but Zamalek had admitted fans in spite of all matches being closed doors
 
 ### 2014/15
 

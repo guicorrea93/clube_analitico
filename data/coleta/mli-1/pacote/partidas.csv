@@ -44,14 +44,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0043,1998/99,Fase única,,13,1999-05-02,,Stade Malien,AS Nianan,3,1,,,,,,,RSSSF,rsssf:mali99:141,,
 1998-99-0044,1998/99,Fase única,,13,1999-05-02,,AS Tata National,AS Réal,2,1,,,,,,,RSSSF,rsssf:mali99:142,,
 1998-99-0045,1998/99,Fase única,,13,1999-05-02,,AS Baoulé,Djoliba AC,0,2,,,,,,,RSSSF,rsssf:mali99:143,,played later
-1998-99-0046,1998/99,Fase única,,17,1999-05-30,,USFAS,AS Baoulé,2,0,,,,,,,RSSSF,rsssf:mali99:178,,
-1998-99-0047,1998/99,Fase única,,17,1999-05-30,,AS Tata National,AS Sigui,0,2,,,,,,,RSSSF,rsssf:mali99:179,,
-1998-99-0048,1998/99,Fase única,,17,1999-05-30,,Stade Malien,AS Mandé,0,3,,,,,,,RSSSF,rsssf:mali99:180,,
-1998-99-0049,1998/99,Fase única,,17,1999-05-30,,Mamahira AC,AS Réal,2,0,,,,,,,RSSSF,rsssf:mali99:181,,
-1998-99-0050,1998/99,Fase única,,17,1999-05-30,,Djoliba AC,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali99:182,,W.O.: vitória do Djoliba AC (a tabela conta a vitória sem gols); played later]  [bt
-1998-99-0051,1998/99,Fase única,,20,1999-08-08,,Djoliba AC,USFAS,2,0,,,,,,,RSSSF,rsssf:mali99:213,,
-1998-99-0052,1998/99,Fase única,,22,1999-08-28,,Centre Salif Keita,Djoliba AC,2,3,,,,,,,RSSSF,rsssf:mali99:225,,
-1998-99-0053,1998/99,Fase única,,22,1999-08-28,,USFAS,AS Tata National,2,1,,,,,,,RSSSF,rsssf:mali99:226,,
+1998-99-0046,1998/99,Fase única,,14,,,Djoliba AC,AS Sigui,,,,,emp,,,,RSSSF,rsssf:mali99:162,,empate sem placar conhecido (a página diz só que foi empate)
+1998-99-0047,1998/99,Fase única,,15,,,AS Mandé,Djoliba AC,,,,,emp,,,,RSSSF,rsssf:mali99:168,,empate sem placar conhecido (a página diz só que foi empate)
+1998-99-0048,1998/99,Fase única,,17,1999-05-30,,USFAS,AS Baoulé,2,0,,,,,,,RSSSF,rsssf:mali99:178,,
+1998-99-0049,1998/99,Fase única,,17,1999-05-30,,AS Tata National,AS Sigui,0,2,,,,,,,RSSSF,rsssf:mali99:179,,
+1998-99-0050,1998/99,Fase única,,17,1999-05-30,,Stade Malien,AS Mandé,0,3,,,,,,,RSSSF,rsssf:mali99:180,,
+1998-99-0051,1998/99,Fase única,,17,1999-05-30,,Mamahira AC,AS Réal,2,0,,,,,,,RSSSF,rsssf:mali99:181,,
+1998-99-0052,1998/99,Fase única,,17,1999-05-30,,Djoliba AC,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali99:182,,W.O.: vitória do Djoliba AC (a tabela conta a vitória sem gols); played later]  [bt
+1998-99-0053,1998/99,Fase única,,20,1999-08-08,,Djoliba AC,USFAS,2,0,,,,,,,RSSSF,rsssf:mali99:213,,
+1998-99-0054,1998/99,Fase única,,22,1999-08-28,,Centre Salif Keita,Djoliba AC,2,3,,,,,,,RSSSF,rsssf:mali99:225,,
+1998-99-0055,1998/99,Fase única,,22,1999-08-28,,USFAS,AS Tata National,2,1,,,,,,,RSSSF,rsssf:mali99:226,,
 1999-00-0001,1999/00,Fase única,,1,1999-12-26,,AS Commune II,AS Réal,2,1,,,,,,,RSSSF,rsssf:mali00:35,,
 1999-00-0002,1999/00,Fase única,,1,1999-12-26,,AS Mandé,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:36,,vitória do AS Mandé sem placar conhecido (a página diz só quem venceu)
 1999-00-0003,1999/00,Fase única,,1,1999-12-26,,AS Sigui,Stade Malien,2,4,,,,,,,RSSSF,rsssf:mali00:37,,
@@ -66,90 +68,101 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0012,1999/00,Fase única,,2,2000-01-02,,CO Bamako,AS Réal,2,1,,,,,,,RSSSF,rsssf:mali00:48,,
 1999-00-0013,1999/00,Fase única,,3,2000-01-09,,CO Bamako,AS Mandé,,,,,wo,,,,RSSSF,rsssf:mali00:51,,vitória do AS Mandé sem placar conhecido (a página diz só quem venceu)
 1999-00-0014,1999/00,Fase única,,3,2000-01-09,,USFAS,AS Sigui,,,,,wo,,,,RSSSF,rsssf:mali00:52,,vitória do USFAS sem placar conhecido (a página diz só quem venceu)
-1999-00-0015,1999/00,Fase única,,3,2000-01-09,,AS Baoulé,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali00:54,,vitória do Djoliba AC sem placar conhecido (a página diz só quem venceu)
-1999-00-0016,1999/00,Fase única,,3,2000-01-09,,AS Réal,Etoile Filante,,,,,wo,,,,RSSSF,rsssf:mali00:55,,vitória do AS Réal sem placar conhecido (a página diz só quem venceu)
-1999-00-0017,1999/00,Fase única,,3,2000-01-09,,AS Commune II,Stade Malien,,,,,wo,,,,RSSSF,rsssf:mali00:56,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
-1999-00-0018,1999/00,Fase única,,4,2000-01-16,,AS Réal,AS Baoulé,1,1,,,,,,,RSSSF,rsssf:mali00:59,,
-1999-00-0019,1999/00,Fase única,,4,2000-01-16,,Centre Salif Keita,AS Commune II,3,2,,,,,,,RSSSF,rsssf:mali00:60,,
-1999-00-0020,1999/00,Fase única,,4,2000-01-16,,Djoliba AC,AS Sigui,5,0,,,,,,,RSSSF,rsssf:mali00:61,,
-1999-00-0021,1999/00,Fase única,,4,2000-01-16,,Stade Malien,CO Bamako,3,1,,,,,,,RSSSF,rsssf:mali00:62,,
-1999-00-0022,1999/00,Fase única,,4,2000-01-16,,Etoile Filante,AS Mandé,0,2,,,,,,,RSSSF,rsssf:mali00:63,,
-1999-00-0023,1999/00,Fase única,,4,2000-01-16,,AS Nianan,USFAS,0,2,,,,,,,RSSSF,rsssf:mali00:64,,
-1999-00-0024,1999/00,Fase única,,5,2000-01-19,,Stade Malien,Etoile Filante,5,0,,,,,,,RSSSF,rsssf:mali00:67,,
-1999-00-0025,1999/00,Fase única,,5,2000-01-19,,Centre Salif Keita,CO Bamako,4,0,,,,,,,RSSSF,rsssf:mali00:68,,
-1999-00-0026,1999/00,Fase única,,5,2000-01-19,,AS Mandé,AS Baoulé,0,2,,,,,,,RSSSF,rsssf:mali00:69,,
-1999-00-0027,1999/00,Fase única,,5,2000-01-19,,AS Sigui,AS Réal,3,0,,,,,,,RSSSF,rsssf:mali00:70,,
-1999-00-0028,1999/00,Fase única,,5,2000-01-19,,USFAS,AS Commune II,0,1,,,,,,,RSSSF,rsssf:mali00:71,,
-1999-00-0029,1999/00,Fase única,,5,2000-01-19,,AS Nianan,Djoliba AC,1,2,,,,,,,RSSSF,rsssf:mali00:72,,
-1999-00-0030,1999/00,Fase única,,6,2000-01-30,,Djoliba AC,AS Commune II,3,0,,,,,,,RSSSF,rsssf:mali00:75,,
-1999-00-0031,1999/00,Fase única,,6,2000-01-30,,CO Bamako,USFAS,2,0,,,,,,,RSSSF,rsssf:mali00:76,,
-1999-00-0032,1999/00,Fase única,,6,2000-01-30,,AS Baoulé,Stade Malien,1,2,,,,,,,RSSSF,rsssf:mali00:77,,
-1999-00-0033,1999/00,Fase única,,6,2000-01-30,,Etoile Filante,Centre Salif Keita,0,4,,,,,,,RSSSF,rsssf:mali00:78,,
-1999-00-0034,1999/00,Fase única,,6,2000-01-30,,AS Mandé,AS Sigui,1,0,,,,,,,RSSSF,rsssf:mali00:79,,
-1999-00-0035,1999/00,Fase única,,6,2000-01-30,,AS Réal,AS Nianan,1,1,,,,,,,RSSSF,rsssf:mali00:80,,
-1999-00-0036,1999/00,Fase única,,7,2000-02-06,,Centre Salif Keita,AS Réal,,,,,wo,,,,RSSSF,rsssf:mali00:87,,vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu)
-1999-00-0037,1999/00,Fase única,,7,2000-02-06,,AS Nianan,Etoile Filante,,,,,wo,,,,RSSSF,rsssf:mali00:88,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
-1999-00-0038,1999/00,Fase única,,8,2000-02-13,,USFAS,Centre Salif Keita,,,,,wo,,,,RSSSF,rsssf:mali00:91,,vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu)
-1999-00-0039,1999/00,Fase única,,8,2000-02-13,,AS Mandé,Stade Malien,,,,,wo,,,,RSSSF,rsssf:mali00:93,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
-1999-00-0040,1999/00,Fase única,,8,2000-02-13,,CO Bamako,Etoile Filante,,,,,wo,,,,RSSSF,rsssf:mali00:94,,vitória do CO Bamako sem placar conhecido (a página diz só quem venceu)
-1999-00-0041,1999/00,Fase única,,8,2000-02-13,,AS Commune II,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:95,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
-1999-00-0042,1999/00,Fase única,,8,2000-02-13,,AS Sigui,AS Baoulé,,,,,wo,,,,RSSSF,rsssf:mali00:96,,vitória do AS Baoulé sem placar conhecido (a página diz só quem venceu)
-1999-00-0043,1999/00,Fase única,,9,2000-02-20,,Centre Salif Keita,Stade Malien,,,,,wo,,,,RSSSF,rsssf:mali00:99,,vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu)
-1999-00-0044,1999/00,Fase única,,9,2000-02-20,,AS Mandé,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali00:100,,vitória do AS Mandé sem placar conhecido (a página diz só quem venceu)
-1999-00-0045,1999/00,Fase única,,9,2000-02-20,,AS Réal,USFAS,,,,,wo,,,,RSSSF,rsssf:mali00:101,,vitória do USFAS sem placar conhecido (a página diz só quem venceu)
-1999-00-0046,1999/00,Fase única,,9,2000-02-20,,CO Bamako,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:102,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
-1999-00-0047,1999/00,Fase única,,9,2000-02-20,,AS Sigui,AS Commune II,,,,,wo,,,,RSSSF,rsssf:mali00:103,,vitória do AS Commune II sem placar conhecido (a página diz só quem venceu)
-1999-00-0048,1999/00,Fase única,,10,2000-02-27,,USFAS,Stade Malien,1,2,,,,,,,RSSSF,rsssf:mali00:107,,
-1999-00-0049,1999/00,Fase única,,10,2000-02-27,,AS Mandé,AS Réal,1,2,,,,,,,RSSSF,rsssf:mali00:108,,
-1999-00-0050,1999/00,Fase única,,10,2000-02-27,,Djoliba AC,Centre Salif Keita,1,0,,,,,,,RSSSF,rsssf:mali00:109,,
-1999-00-0051,1999/00,Fase única,,10,2000-02-27,,CO Bamako,AS Baoulé,2,1,,,,,,,RSSSF,rsssf:mali00:110,,
-1999-00-0052,1999/00,Fase única,,10,2000-02-27,,AS Nianan,AS Sigui,3,0,,,,,,,RSSSF,rsssf:mali00:111,,
-1999-00-0053,1999/00,Fase única,,10,2000-02-27,,Etoile Filante,AS Commune II,0,0,,,,,,,RSSSF,rsssf:mali00:112,,
-1999-00-0054,1999/00,Fase única,,11,2000-03-09,,USFAS,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali00:115,,
-1999-00-0055,1999/00,Fase única,,11,2000-03-07,,Centre Salif Keita,AS Mandé,1,1,,,,,,,RSSSF,rsssf:mali00:116,,
-1999-00-0056,1999/00,Fase única,,11,2000-03-09,,AS Réal,Stade Malien,0,0,,,,,,,RSSSF,rsssf:mali00:117,,
-1999-00-0057,1999/00,Fase única,,11,2000-03-07,,CO Bamako,AS Commune II,1,1,,,,,,,RSSSF,rsssf:mali00:118,,
-1999-00-0058,1999/00,Fase única,,11,2000-03-09,,AS Nianan,AS Baoulé,1,1,,,,,,,RSSSF,rsssf:mali00:119,,
-1999-00-0059,1999/00,Fase única,,11,2000-03-07,,AS Sigui,Etoile Filante,2,2,,,,,,,RSSSF,rsssf:mali00:120,,
-1999-00-0060,1999/00,Fase única,,12,2000-03-26,,CO Bamako,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali00:123,,
-1999-00-0061,1999/00,Fase única,,12,2000-03-26,,Stade Malien,AS Sigui,3,2,,,,,,,RSSSF,rsssf:mali00:124,,
-1999-00-0062,1999/00,Fase única,,12,2000-03-26,,AS Baoulé,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali00:125,,
-1999-00-0063,1999/00,Fase única,,12,2000-03-26,,AS Nianan,AS Mandé,3,0,,,,,,,RSSSF,rsssf:mali00:126,,
-1999-00-0064,1999/00,Fase única,,12,2000-03-26,,USFAS,Etoile Filante,3,2,,,,,,,RSSSF,rsssf:mali00:127,,
-1999-00-0065,1999/00,Fase única,,12,2000-03-26,,AS Réal,AS Commune II,2,1,,,,,,,RSSSF,rsssf:mali00:128,,
-1999-00-0066,1999/00,Fase única,,13,2000-04-02,,AS Commune II,AS Mandé,,,,,wo,,,,RSSSF,rsssf:mali00:131,,vitória do AS Commune II sem placar conhecido (a página diz só quem venceu)
-1999-00-0067,1999/00,Fase única,,13,2000-04-02,,Stade Malien,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:132,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
-1999-00-0068,1999/00,Fase única,,13,2000-04-02,,Centre Salif Keita,AS Sigui,0,1,,,,,,,RSSSF,rsssf:mali00:133,,
-1999-00-0069,1999/00,Fase única,,13,2000-04-02,,AS Baoulé,USFAS,,,,,wo,,,,RSSSF,rsssf:mali00:134,,vitória do USFAS sem placar conhecido (a página diz só quem venceu)
-1999-00-0070,1999/00,Fase única,,13,2000-04-02,,Djoliba AC,Etoile Filante,7,0,,,,,,,RSSSF,rsssf:mali00:135,,
-1999-00-0071,1999/00,Fase única,,14,2000-04-09,,Djoliba AC,AS Baoulé,4,0,,,,,,,RSSSF,rsssf:mali00:139,,
-1999-00-0072,1999/00,Fase única,,14,2000-04-09,,Stade Malien,AS Commune II,3,1,,,,,,,RSSSF,rsssf:mali00:140,,
-1999-00-0073,1999/00,Fase única,,14,2000-04-09,,Etoile Filante,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali00:141,,
-1999-00-0074,1999/00,Fase única,,14,2000-04-09,,AS Nianan,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali00:142,,
-1999-00-0075,1999/00,Fase única,,14,2000-04-09,,AS Mandé,CO Bamako,0,4,,,,,,,RSSSF,rsssf:mali00:144,,
-1999-00-0076,1999/00,Fase única,,18,,,AS Mandé,USFAS,1,0,,,,,,,RSSSF,rsssf:mali00:187,,
-1999-00-0077,1999/00,Fase única,,18,,,AS Sigui,CO Bamako,,,,,wo,,,,RSSSF,rsssf:mali00:188,,vitória do AS Sigui sem placar conhecido (a página diz só quem venceu)
-1999-00-0078,1999/00,Fase única,,18,,,AS Commune II,AS Baoulé,2,1,,,,,,,RSSSF,rsssf:mali00:189,,
-1999-00-0079,1999/00,Fase única,,18,,,Djoliba AC,Stade Malien,2,0,,,,,,,RSSSF,rsssf:mali00:190,,
-1999-00-0080,1999/00,Fase única,,18,,,AS Réal,Centre Salif Keita,0,0,,,,,,,RSSSF,rsssf:mali00:191,,
-1999-00-0081,1999/00,Fase única,,18,,,Etoile Filante,AS Nianan,1,2,,,,,,,RSSSF,rsssf:mali00:192,,
-1999-00-0082,1999/00,Fase única,,19,,,AS Réal,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali00:210,,vitória do Djoliba AC sem placar conhecido (a página diz só quem venceu)
-1999-00-0083,1999/00,Fase única,,19,,,Stade Malien,AS Mandé,,,,,wo,,,,RSSSF,rsssf:mali00:211,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
-1999-00-0084,1999/00,Fase única,,19,,,Etoile Filante,CO Bamako,,,,,wo,,,,RSSSF,rsssf:mali00:212,,vitória do CO Bamako sem placar conhecido (a página diz só quem venceu)
-1999-00-0085,1999/00,Fase única,,19,,,AS Baoulé,AS Sigui,1,1,,,,,,,RSSSF,rsssf:mali00:214,,
-1999-00-0086,1999/00,Fase única,,20,2000-07-23,,Stade Malien,Centre Salif Keita,1,1,,,,,,,RSSSF,rsssf:mali00:217,,
-1999-00-0087,1999/00,Fase única,,20,2000-07-23,,Djoliba AC,AS Mandé,3,1,,,,,,,RSSSF,rsssf:mali00:218,,
-1999-00-0088,1999/00,Fase única,,20,2000-07-23,,USFAS,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali00:219,,
-1999-00-0089,1999/00,Fase única,,20,2000-07-23,,AS Nianan,CO Bamako,1,0,,,,,,,RSSSF,rsssf:mali00:220,,
-1999-00-0090,1999/00,Fase única,,21,2000-08-06,,Stade Malien,USFAS,4,0,,,,,,,RSSSF,rsssf:mali00:239,,
-1999-00-0091,1999/00,Fase única,,21,2000-08-06,,AS Réal,AS Mandé,2,0,,,,,,,RSSSF,rsssf:mali00:240,,
-1999-00-0092,1999/00,Fase única,,21,2000-08-06,,Centre Salif Keita,Djoliba AC,1,3,,,,,,,RSSSF,rsssf:mali00:241,,
-1999-00-0093,1999/00,Fase única,,21,2000-08-06,,AS Baoulé,CO Bamako,1,0,,,,,,,RSSSF,rsssf:mali00:242,,
-1999-00-0094,1999/00,Fase única,,21,2000-08-06,,AS Sigui,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:243,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
-1999-00-0095,1999/00,Fase única,,22,2000-08-20,,Stade Malien,AS Réal,3,0,,,,,,,RSSSF,rsssf:mali00:247,,
-1999-00-0096,1999/00,Fase única,,22,2000-08-20,,Djoliba AC,USFAS,1,1,,,,,,,RSSSF,rsssf:mali00:248,,
-1999-00-0097,1999/00,Fase única,,22,2000-08-20,,AS Mandé,Centre Salif Keita,,,,,wo,,,,RSSSF,rsssf:mali00:249,,vitória do AS Mandé sem placar conhecido (a página diz só quem venceu)
-1999-00-0098,1999/00,Fase única,,22,2000-08-20,,AS Commune II,CO Bamako,,,,,wo,,,,RSSSF,rsssf:mali00:250,,vitória do AS Commune II sem placar conhecido (a página diz só quem venceu)
+1999-00-0015,1999/00,Fase única,,3,2000-01-09,,Centre Salif Keita,AS Nianan,,,,,emp,,,,RSSSF,rsssf:mali00:53,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0016,1999/00,Fase única,,3,2000-01-09,,AS Baoulé,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali00:54,,vitória do Djoliba AC sem placar conhecido (a página diz só quem venceu)
+1999-00-0017,1999/00,Fase única,,3,2000-01-09,,AS Réal,Etoile Filante,,,,,wo,,,,RSSSF,rsssf:mali00:55,,vitória do AS Réal sem placar conhecido (a página diz só quem venceu)
+1999-00-0018,1999/00,Fase única,,3,2000-01-09,,AS Commune II,Stade Malien,,,,,wo,,,,RSSSF,rsssf:mali00:56,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
+1999-00-0019,1999/00,Fase única,,4,2000-01-16,,AS Réal,AS Baoulé,1,1,,,,,,,RSSSF,rsssf:mali00:59,,
+1999-00-0020,1999/00,Fase única,,4,2000-01-16,,Centre Salif Keita,AS Commune II,3,2,,,,,,,RSSSF,rsssf:mali00:60,,
+1999-00-0021,1999/00,Fase única,,4,2000-01-16,,Djoliba AC,AS Sigui,5,0,,,,,,,RSSSF,rsssf:mali00:61,,
+1999-00-0022,1999/00,Fase única,,4,2000-01-16,,Stade Malien,CO Bamako,3,1,,,,,,,RSSSF,rsssf:mali00:62,,
+1999-00-0023,1999/00,Fase única,,4,2000-01-16,,Etoile Filante,AS Mandé,0,2,,,,,,,RSSSF,rsssf:mali00:63,,
+1999-00-0024,1999/00,Fase única,,4,2000-01-16,,AS Nianan,USFAS,0,2,,,,,,,RSSSF,rsssf:mali00:64,,
+1999-00-0025,1999/00,Fase única,,5,2000-01-19,,Stade Malien,Etoile Filante,5,0,,,,,,,RSSSF,rsssf:mali00:67,,
+1999-00-0026,1999/00,Fase única,,5,2000-01-19,,Centre Salif Keita,CO Bamako,4,0,,,,,,,RSSSF,rsssf:mali00:68,,
+1999-00-0027,1999/00,Fase única,,5,2000-01-19,,AS Mandé,AS Baoulé,0,2,,,,,,,RSSSF,rsssf:mali00:69,,
+1999-00-0028,1999/00,Fase única,,5,2000-01-19,,AS Sigui,AS Réal,3,0,,,,,,,RSSSF,rsssf:mali00:70,,
+1999-00-0029,1999/00,Fase única,,5,2000-01-19,,USFAS,AS Commune II,0,1,,,,,,,RSSSF,rsssf:mali00:71,,
+1999-00-0030,1999/00,Fase única,,5,2000-01-19,,AS Nianan,Djoliba AC,1,2,,,,,,,RSSSF,rsssf:mali00:72,,
+1999-00-0031,1999/00,Fase única,,6,2000-01-30,,Djoliba AC,AS Commune II,3,0,,,,,,,RSSSF,rsssf:mali00:75,,
+1999-00-0032,1999/00,Fase única,,6,2000-01-30,,CO Bamako,USFAS,2,0,,,,,,,RSSSF,rsssf:mali00:76,,
+1999-00-0033,1999/00,Fase única,,6,2000-01-30,,AS Baoulé,Stade Malien,1,2,,,,,,,RSSSF,rsssf:mali00:77,,
+1999-00-0034,1999/00,Fase única,,6,2000-01-30,,Etoile Filante,Centre Salif Keita,0,4,,,,,,,RSSSF,rsssf:mali00:78,,
+1999-00-0035,1999/00,Fase única,,6,2000-01-30,,AS Mandé,AS Sigui,1,0,,,,,,,RSSSF,rsssf:mali00:79,,
+1999-00-0036,1999/00,Fase única,,6,2000-01-30,,AS Réal,AS Nianan,1,1,,,,,,,RSSSF,rsssf:mali00:80,,
+1999-00-0037,1999/00,Fase única,,7,2000-02-06,,USFAS,AS Mandé,,,,,emp,,,,RSSSF,rsssf:mali00:83,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0038,1999/00,Fase única,,7,2000-02-06,,CO Bamako,AS Sigui,,,,,emp,,,,RSSSF,rsssf:mali00:84,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0039,1999/00,Fase única,,7,2000-02-06,,AS Baoulé,AS Commune II,,,,,emp,,,,RSSSF,rsssf:mali00:85,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0040,1999/00,Fase única,,7,2000-02-06,,Stade Malien,Djoliba AC,,,,,emp,,,,RSSSF,rsssf:mali00:86,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0041,1999/00,Fase única,,7,2000-02-06,,Centre Salif Keita,AS Réal,,,,,wo,,,,RSSSF,rsssf:mali00:87,,vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu)
+1999-00-0042,1999/00,Fase única,,7,2000-02-06,,AS Nianan,Etoile Filante,,,,,wo,,,,RSSSF,rsssf:mali00:88,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
+1999-00-0043,1999/00,Fase única,,8,2000-02-13,,USFAS,Centre Salif Keita,,,,,wo,,,,RSSSF,rsssf:mali00:91,,vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu)
+1999-00-0044,1999/00,Fase única,,8,2000-02-13,,Djoliba AC,AS Réal,,,,,emp,,,,RSSSF,rsssf:mali00:92,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0045,1999/00,Fase única,,8,2000-02-13,,AS Mandé,Stade Malien,,,,,wo,,,,RSSSF,rsssf:mali00:93,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
+1999-00-0046,1999/00,Fase única,,8,2000-02-13,,CO Bamako,Etoile Filante,,,,,wo,,,,RSSSF,rsssf:mali00:94,,vitória do CO Bamako sem placar conhecido (a página diz só quem venceu)
+1999-00-0047,1999/00,Fase única,,8,2000-02-13,,AS Commune II,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:95,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
+1999-00-0048,1999/00,Fase única,,8,2000-02-13,,AS Sigui,AS Baoulé,,,,,wo,,,,RSSSF,rsssf:mali00:96,,vitória do AS Baoulé sem placar conhecido (a página diz só quem venceu)
+1999-00-0049,1999/00,Fase única,,9,2000-02-20,,Centre Salif Keita,Stade Malien,,,,,wo,,,,RSSSF,rsssf:mali00:99,,vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu)
+1999-00-0050,1999/00,Fase única,,9,2000-02-20,,AS Mandé,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali00:100,,vitória do AS Mandé sem placar conhecido (a página diz só quem venceu)
+1999-00-0051,1999/00,Fase única,,9,2000-02-20,,AS Réal,USFAS,,,,,wo,,,,RSSSF,rsssf:mali00:101,,vitória do USFAS sem placar conhecido (a página diz só quem venceu)
+1999-00-0052,1999/00,Fase única,,9,2000-02-20,,CO Bamako,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:102,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
+1999-00-0053,1999/00,Fase única,,9,2000-02-20,,AS Sigui,AS Commune II,,,,,wo,,,,RSSSF,rsssf:mali00:103,,vitória do AS Commune II sem placar conhecido (a página diz só quem venceu)
+1999-00-0054,1999/00,Fase única,,9,2000-02-20,,Etoile Filante,AS Baoulé,,,,,emp,,,,RSSSF,rsssf:mali00:104,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0055,1999/00,Fase única,,10,2000-02-27,,USFAS,Stade Malien,1,2,,,,,,,RSSSF,rsssf:mali00:107,,
+1999-00-0056,1999/00,Fase única,,10,2000-02-27,,AS Mandé,AS Réal,1,2,,,,,,,RSSSF,rsssf:mali00:108,,
+1999-00-0057,1999/00,Fase única,,10,2000-02-27,,Djoliba AC,Centre Salif Keita,1,0,,,,,,,RSSSF,rsssf:mali00:109,,
+1999-00-0058,1999/00,Fase única,,10,2000-02-27,,CO Bamako,AS Baoulé,2,1,,,,,,,RSSSF,rsssf:mali00:110,,
+1999-00-0059,1999/00,Fase única,,10,2000-02-27,,AS Nianan,AS Sigui,3,0,,,,,,,RSSSF,rsssf:mali00:111,,
+1999-00-0060,1999/00,Fase única,,10,2000-02-27,,Etoile Filante,AS Commune II,0,0,,,,,,,RSSSF,rsssf:mali00:112,,
+1999-00-0061,1999/00,Fase única,,11,2000-03-09,,USFAS,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali00:115,,
+1999-00-0062,1999/00,Fase única,,11,2000-03-07,,Centre Salif Keita,AS Mandé,1,1,,,,,,,RSSSF,rsssf:mali00:116,,
+1999-00-0063,1999/00,Fase única,,11,2000-03-09,,AS Réal,Stade Malien,0,0,,,,,,,RSSSF,rsssf:mali00:117,,
+1999-00-0064,1999/00,Fase única,,11,2000-03-07,,CO Bamako,AS Commune II,1,1,,,,,,,RSSSF,rsssf:mali00:118,,
+1999-00-0065,1999/00,Fase única,,11,2000-03-09,,AS Nianan,AS Baoulé,1,1,,,,,,,RSSSF,rsssf:mali00:119,,
+1999-00-0066,1999/00,Fase única,,11,2000-03-07,,AS Sigui,Etoile Filante,2,2,,,,,,,RSSSF,rsssf:mali00:120,,
+1999-00-0067,1999/00,Fase única,,12,2000-03-26,,CO Bamako,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali00:123,,
+1999-00-0068,1999/00,Fase única,,12,2000-03-26,,Stade Malien,AS Sigui,3,2,,,,,,,RSSSF,rsssf:mali00:124,,
+1999-00-0069,1999/00,Fase única,,12,2000-03-26,,AS Baoulé,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali00:125,,
+1999-00-0070,1999/00,Fase única,,12,2000-03-26,,AS Nianan,AS Mandé,3,0,,,,,,,RSSSF,rsssf:mali00:126,,
+1999-00-0071,1999/00,Fase única,,12,2000-03-26,,USFAS,Etoile Filante,3,2,,,,,,,RSSSF,rsssf:mali00:127,,
+1999-00-0072,1999/00,Fase única,,12,2000-03-26,,AS Réal,AS Commune II,2,1,,,,,,,RSSSF,rsssf:mali00:128,,
+1999-00-0073,1999/00,Fase única,,13,2000-04-02,,AS Commune II,AS Mandé,,,,,wo,,,,RSSSF,rsssf:mali00:131,,vitória do AS Commune II sem placar conhecido (a página diz só quem venceu)
+1999-00-0074,1999/00,Fase única,,13,2000-04-02,,Stade Malien,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:132,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
+1999-00-0075,1999/00,Fase única,,13,2000-04-02,,Centre Salif Keita,AS Sigui,0,1,,,,,,,RSSSF,rsssf:mali00:133,,
+1999-00-0076,1999/00,Fase única,,13,2000-04-02,,AS Baoulé,USFAS,,,,,wo,,,,RSSSF,rsssf:mali00:134,,vitória do USFAS sem placar conhecido (a página diz só quem venceu)
+1999-00-0077,1999/00,Fase única,,13,2000-04-02,,Djoliba AC,Etoile Filante,7,0,,,,,,,RSSSF,rsssf:mali00:135,,
+1999-00-0078,1999/00,Fase única,,13,2000-04-02,,AS Réal,CO Bamako,,,,,emp,,,,RSSSF,rsssf:mali00:136,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0079,1999/00,Fase única,,14,2000-04-09,,Djoliba AC,AS Baoulé,4,0,,,,,,,RSSSF,rsssf:mali00:139,,
+1999-00-0080,1999/00,Fase única,,14,2000-04-09,,Stade Malien,AS Commune II,3,1,,,,,,,RSSSF,rsssf:mali00:140,,
+1999-00-0081,1999/00,Fase única,,14,2000-04-09,,Etoile Filante,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali00:141,,
+1999-00-0082,1999/00,Fase única,,14,2000-04-09,,AS Nianan,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali00:142,,
+1999-00-0083,1999/00,Fase única,,14,2000-04-09,,AS Mandé,CO Bamako,0,4,,,,,,,RSSSF,rsssf:mali00:144,,
+1999-00-0084,1999/00,Fase única,,18,,,AS Mandé,USFAS,1,0,,,,,,,RSSSF,rsssf:mali00:187,,
+1999-00-0085,1999/00,Fase única,,18,,,AS Sigui,CO Bamako,,,,,wo,,,,RSSSF,rsssf:mali00:188,,vitória do AS Sigui sem placar conhecido (a página diz só quem venceu)
+1999-00-0086,1999/00,Fase única,,18,,,AS Commune II,AS Baoulé,2,1,,,,,,,RSSSF,rsssf:mali00:189,,
+1999-00-0087,1999/00,Fase única,,18,,,Djoliba AC,Stade Malien,2,0,,,,,,,RSSSF,rsssf:mali00:190,,
+1999-00-0088,1999/00,Fase única,,18,,,AS Réal,Centre Salif Keita,0,0,,,,,,,RSSSF,rsssf:mali00:191,,
+1999-00-0089,1999/00,Fase única,,18,,,Etoile Filante,AS Nianan,1,2,,,,,,,RSSSF,rsssf:mali00:192,,
+1999-00-0090,1999/00,Fase única,,19,,,Centre Salif Keita,USFAS,,,,,emp,,,,RSSSF,rsssf:mali00:209,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0091,1999/00,Fase única,,19,,,AS Réal,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali00:210,,vitória do Djoliba AC sem placar conhecido (a página diz só quem venceu)
+1999-00-0092,1999/00,Fase única,,19,,,Stade Malien,AS Mandé,,,,,wo,,,,RSSSF,rsssf:mali00:211,,vitória do Stade Malien sem placar conhecido (a página diz só quem venceu)
+1999-00-0093,1999/00,Fase única,,19,,,Etoile Filante,CO Bamako,,,,,wo,,,,RSSSF,rsssf:mali00:212,,vitória do CO Bamako sem placar conhecido (a página diz só quem venceu)
+1999-00-0094,1999/00,Fase única,,19,,,AS Baoulé,AS Sigui,1,1,,,,,,,RSSSF,rsssf:mali00:214,,
+1999-00-0095,1999/00,Fase única,,20,2000-07-23,,Stade Malien,Centre Salif Keita,1,1,,,,,,,RSSSF,rsssf:mali00:217,,
+1999-00-0096,1999/00,Fase única,,20,2000-07-23,,Djoliba AC,AS Mandé,3,1,,,,,,,RSSSF,rsssf:mali00:218,,
+1999-00-0097,1999/00,Fase única,,20,2000-07-23,,USFAS,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali00:219,,
+1999-00-0098,1999/00,Fase única,,20,2000-07-23,,AS Nianan,CO Bamako,1,0,,,,,,,RSSSF,rsssf:mali00:220,,
+1999-00-0099,1999/00,Fase única,,21,2000-08-06,,Stade Malien,USFAS,4,0,,,,,,,RSSSF,rsssf:mali00:239,,
+1999-00-0100,1999/00,Fase única,,21,2000-08-06,,AS Réal,AS Mandé,2,0,,,,,,,RSSSF,rsssf:mali00:240,,
+1999-00-0101,1999/00,Fase única,,21,2000-08-06,,Centre Salif Keita,Djoliba AC,1,3,,,,,,,RSSSF,rsssf:mali00:241,,
+1999-00-0102,1999/00,Fase única,,21,2000-08-06,,AS Baoulé,CO Bamako,1,0,,,,,,,RSSSF,rsssf:mali00:242,,
+1999-00-0103,1999/00,Fase única,,21,2000-08-06,,AS Sigui,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali00:243,,vitória do AS Nianan sem placar conhecido (a página diz só quem venceu)
+1999-00-0104,1999/00,Fase única,,21,2000-08-06,,AS Commune II,Etoile Filante,,,,,emp,,,,RSSSF,rsssf:mali00:244,,empate sem placar conhecido (a página diz só que foi empate)
+1999-00-0105,1999/00,Fase única,,22,2000-08-20,,Stade Malien,AS Réal,3,0,,,,,,,RSSSF,rsssf:mali00:247,,
+1999-00-0106,1999/00,Fase única,,22,2000-08-20,,Djoliba AC,USFAS,1,1,,,,,,,RSSSF,rsssf:mali00:248,,
+1999-00-0107,1999/00,Fase única,,22,2000-08-20,,AS Mandé,Centre Salif Keita,,,,,wo,,,,RSSSF,rsssf:mali00:249,,vitória do AS Mandé sem placar conhecido (a página diz só quem venceu)
+1999-00-0108,1999/00,Fase única,,22,2000-08-20,,AS Commune II,CO Bamako,,,,,wo,,,,RSSSF,rsssf:mali00:250,,vitória do AS Commune II sem placar conhecido (a página diz só quem venceu)
+1999-00-0109,1999/00,Fase única,,22,2000-08-20,,AS Baoulé,AS Nianan,,,,,emp,,,,RSSSF,rsssf:mali00:251,,empate sem placar conhecido (a página diz só que foi empate)
 2000-01-0001,2000/01,Fase única,,1,2000-12-02,,Stade Malien,AS Sigui,3,1,,,,,,,RSSSF,rsssf:mali01:37,,
 2000-01-0002,2000/01,Fase única,,1,2000-12-02,,ES Darsalam,AS Mandé,2,1,,,,,,,RSSSF,rsssf:mali01:38,,
 2000-01-0003,2000/01,Fase única,,1,2000-12-03,,Djoliba AC,AS Commune II,1,0,,,,,,,RSSSF,rsssf:mali01:40,,
@@ -200,7 +213,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0048,2000/01,Fase única,,10,2001-02-18,,AS Nianan,AS Sigui,1,2,,,,,,,RSSSF,rsssf:mali01:101,,
 2000-01-0049,2000/01,Fase única,,11,,,AS Commune II,Stade Malien,0,3,,,,,,,RSSSF,rsssf:mali01:105,,
 2000-01-0050,2000/01,Fase única,,12,2001-05-08,,USFAS,Djoliba AC,,,,,wo,,,,RSSSF,rsssf:mali01:111,,vitória do Djoliba AC sem placar conhecido (a página diz só quem venceu)
-2000-01-0051,2000/01,Fase única,,12,,,AS Sigui,CO Bamako,,,,,awd,,,,RSSSF,rsssf:mali01:114,,COB forfait; decision taken on Apr 20
+2000-01-0051,2000/01,Fase única,,12,,,AS Sigui,CO Bamako,,,,,awd,,,,RSSSF,rsssf:mali01:114,,decidido fora de campo; COB forfait; decision taken on Apr 20
 2000-01-0052,2000/01,Fase única,,13,2001-04-21,,Djoliba AC,Centre Salif Keita,3,1,,,,,,,RSSSF,rsssf:mali01:118,,
 2000-01-0053,2000/01,Fase única,,13,2001-04-22,,Stade Malien,ES Darsalam,5,0,,,,,,,RSSSF,rsssf:mali01:120,,
 2000-01-0054,2000/01,Fase única,,13,2001-04-22,,AS Réal,AS Tata National,3,1,,,,,,,RSSSF,rsssf:mali01:121,,
@@ -287,13 +300,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0019,2002,Fase única,,3,2002-03-04,,Mamahira AC,USFAS,0,0,,,,,,,RSSSF,rsssf:mali02:69,,
 2002-0020,2002,Fase única,,3,2002-03-04,,AS Bamako,AS Nianan,3,1,,,,,,,RSSSF,rsssf:mali02:70,,
 2002-0021,2002,Fase única,,3,2002-03-04,,Centre Salif Keita,AS Biton,5,2,,,,,,,RSSSF,rsssf:mali02:71,,
-2002-0022,2002,Fase única,,4,2002-03-08,,AS Commune II,ES Darsalam,,,,,awd,,,,RSSSF,rsssf:mali02:75,,derrota dada aos dois (boicote dos clubes)
-2002-0023,2002,Fase única,,4,2002-03-08,,Centre Salif Keita,CO Bamako,,,,,awd,,,,RSSSF,rsssf:mali02:76,,derrota dada aos dois (boicote dos clubes)
-2002-0024,2002,Fase única,,4,2002-03-09,,USFAS,AS Mandé,,,,,awd,,,,RSSSF,rsssf:mali02:78,,derrota dada aos dois (boicote dos clubes)
-2002-0025,2002,Fase única,,4,2002-03-09,,AS Biton,AS Réal,,,,,awd,,,,RSSSF,rsssf:mali02:79,,derrota dada aos dois (boicote dos clubes)
+2002-0022,2002,Fase única,,4,2002-03-08,,AS Commune II,ES Darsalam,,,,,awd,,,,RSSSF,rsssf:mali02:75,,decidido fora de campo; derrota dada aos dois (boicote dos clubes)
+2002-0023,2002,Fase única,,4,2002-03-08,,Centre Salif Keita,CO Bamako,,,,,awd,,,,RSSSF,rsssf:mali02:76,,decidido fora de campo; derrota dada aos dois (boicote dos clubes)
+2002-0024,2002,Fase única,,4,2002-03-09,,USFAS,AS Mandé,,,,,awd,,,,RSSSF,rsssf:mali02:78,,decidido fora de campo; derrota dada aos dois (boicote dos clubes)
+2002-0025,2002,Fase única,,4,2002-03-09,,AS Biton,AS Réal,,,,,awd,,,,RSSSF,rsssf:mali02:79,,decidido fora de campo; derrota dada aos dois (boicote dos clubes)
 2002-0026,2002,Fase única,,4,2002-03-09,,AS Sigui,AS Nianan,,,,,wo,,,,RSSSF,rsssf:mali02:80,,W.O.: vitória do AS Nianan (a tabela conta a vitória sem gols); o Sigui não compareceu; vitória dada ao Nianan
-2002-0027,2002,Fase única,,4,2002-03-09,,Stade Malien,Djoliba AC,,,,,awd,,,,RSSSF,rsssf:mali02:82,,derrota dada aos dois (boicote dos clubes)
-2002-0028,2002,Fase única,,4,2002-03-09,,Mamahira AC,AS Bamako,,,,,awd,,,,RSSSF,rsssf:mali02:83,*,derrota dada aos dois (boicote dos clubes)
+2002-0027,2002,Fase única,,4,2002-03-09,,Stade Malien,Djoliba AC,,,,,awd,,,,RSSSF,rsssf:mali02:82,,decidido fora de campo; derrota dada aos dois (boicote dos clubes)
+2002-0028,2002,Fase única,,4,2002-03-09,,Mamahira AC,AS Bamako,,,,,awd,,,,RSSSF,rsssf:mali02:83,*,decidido fora de campo; derrota dada aos dois (boicote dos clubes)
 2002-0029,2002,Fase única,,5,2002-03-15,,AS Commune II,USFAS,1,0,,,,,,,RSSSF,rsssf:mali02:92,,
 2002-0030,2002,Fase única,,5,2002-03-16,,AS Réal,Centre Salif Keita,3,3,,,,,,,RSSSF,rsssf:mali02:94,,
 2002-0031,2002,Fase única,,5,2002-03-16,,ES Darsalam,Mamahira AC,0,1,,,,,,,RSSSF,rsssf:mali02:95,,
@@ -548,11 +561,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0098,2002/03,Fase única,,14,2003-04-20,,ES Darsalam,AS Nianan,0,2,,,,,,,RSSSF,rsssf:mali03:194,,
 2002-03-0099,2002/03,Fase única,,15,2003-05-02,,USFAS,AS Bamako,1,0,,,,,,,RSSSF,rsssf:mali03:198,,
 2002-03-0100,2002/03,Fase única,,15,2003-05-02,,Centre Salif Keita,ES Darsalam,4,1,,,,,,,RSSSF,rsssf:mali03:199,,
-2002-03-0101,2002/03,Fase única,,15,2003-05-03,,AS Mandé,CO Bamako,0,1,,,,,,,RSSSF,rsssf:mali03:201,,abandoned at 0-1 in 53'; result
-2002-03-0102,2002/03,Fase única,,15,2003-05-03,,Stade Malien,AS Commune II,5,0,,,,,,,RSSSF,rsssf:mali03:202,,stood]
+2002-03-0101,2002/03,Fase única,,15,2003-05-03,,AS Mandé,CO Bamako,0,1,,,,,,,RSSSF,rsssf:mali03:201,,abandoned at 0-1 in 53'; result stood
+2002-03-0102,2002/03,Fase única,,15,2003-05-03,,Stade Malien,AS Commune II,5,0,,,,,,,RSSSF,rsssf:mali03:202,,
 2002-03-0103,2002/03,Fase única,,15,2003-05-04,,AS Tata National,AS Biton,0,1,,,,,,,RSSSF,rsssf:mali03:204,,
-2002-03-0104,2002/03,Fase única,,15,2003-05-04,,AS Nianan,Renaissance de Ségou,,,,,n/p,,,,RSSSF,rsssf:mali03:205,,result (2-2) annulled due to
-2002-03-0105,2002/03,Fase única,,15,2003-05-04,,AS Réal,Djoliba AC,0,0,,,,,,,RSSSF,rsssf:mali03:206,,refereeing error]
+2002-03-0104,2002/03,Fase única,,15,2003-05-04,,AS Nianan,Renaissance de Ségou,,,,,n/p,,,,RSSSF,rsssf:mali03:205,,result (2-2) annulled due to refereeing error
+2002-03-0105,2002/03,Fase única,,15,2003-05-04,,AS Réal,Djoliba AC,0,0,,,,,,,RSSSF,rsssf:mali03:206,,
 2002-03-0106,2002/03,Fase única,,15,2003-06-08,,AS Nianan,Renaissance de Ségou,5,1,,,,,,,RSSSF,rsssf:mali03:208,,replay
 2002-03-0107,2002/03,Fase única,,16,2003-05-09,,AS Bamako,AS Réal,2,4,,,,,,,RSSSF,rsssf:mali03:212,,
 2002-03-0108,2002/03,Fase única,,16,2003-05-09,,CO Bamako,USFAS,1,1,,,,,,,RSSSF,rsssf:mali03:213,,
@@ -631,16 +644,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0181,2002/03,Fase única,,26,2003-08-09,,Centre Salif Keita,AS Mandé,1,0,,,,,,,RSSSF,rsssf:mali03:344,,
 2002-03-0182,2002/03,Fase única,,26,2003-08-10,,USFAS,Stade Malien,0,0,,,,,,,RSSSF,rsssf:mali03:346,,
 2002-03-0183,2002/03,Fase única,,26,2003-08-10,,AS Commune II,Djoliba AC,1,0,,,,,,,RSSSF,rsssf:mali03:347,,
-2004-0001,2004,Fase única,,1,2004-02-28,,CO Bamako,AS Biton,0,1,,,awd,,,,RSSSF,rsssf:mali04:36,,decidido fora de campo; awarded 0-1; originally 2-1; COB were punished
-2004-0002,2004,Fase única,,1,2004-02-28,,Stade Malien,AS Commune II,4,0,,,,,,,RSSSF,rsssf:mali04:37,,for having their president in the dug-out in
+2004-0001,2004,Fase única,,1,2004-02-28,,CO Bamako,AS Biton,0,1,,,awd,,,,RSSSF,rsssf:mali04:36,,decidido fora de campo; awarded 0-1; originally 2-1; COB were punished for having their president in the dug-out in spite of him being suspended
+2004-0002,2004,Fase única,,1,2004-02-28,,Stade Malien,AS Commune II,4,0,,,,,,,RSSSF,rsssf:mali04:37,,
 2004-0003,2004,Fase única,,1,2004-02-29,,AS Bamako,AS Nianan,2,0,,,,,,,RSSSF,rsssf:mali04:39,,
 2004-0004,2004,Fase única,,1,2004-02-29,,Djoliba AC,USFAS,0,1,,,,,,,RSSSF,rsssf:mali04:40,,
 2004-0005,2004,Fase única,,1,2004-02-29,,AS Moribabougou,AS Réal,0,1,,,,,,,RSSSF,rsssf:mali04:41,,
 2004-0006,2004,Fase única,,1,2004-02-29,,AS Tata National,Centre Salif Keita,0,2,,,,,,,RSSSF,rsssf:mali04:42,,
 2004-0007,2004,Fase única,,1,2004-02-29,,AS Sigui,AS Mandé,1,0,,,,,,,RSSSF,rsssf:mali04:43,,
 2004-0008,2004,Fase única,,2,2004-03-04,,USFAS,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali04:47,,
-2004-0009,2004,Fase única,,2,2004-03-04,,CO Bamako,AS Réal,0,1,,,awd,,,,RSSSF,rsssf:mali04:48,,decidido fora de campo; awarded 0-1; originally 0-0; COB were punished
-2004-0010,2004,Fase única,,2,2004-03-04,,AS Moribabougou,AS Bamako,1,2,,,,,,,RSSSF,rsssf:mali04:50,,spite of him being suspended]
+2004-0009,2004,Fase única,,2,2004-03-04,,CO Bamako,AS Réal,0,1,,,awd,,,,RSSSF,rsssf:mali04:48,,decidido fora de campo; awarded 0-1; originally 0-0; COB were punished for having their president in the dug-out in spite of him being suspended
+2004-0010,2004,Fase única,,2,2004-03-06,,AS Moribabougou,AS Bamako,1,2,,,,,,,RSSSF,rsssf:mali04:50,,
 2004-0011,2004,Fase única,,2,2004-03-07,,AS Sigui,AS Commune II,2,3,,,,,,,RSSSF,rsssf:mali04:52,,
 2004-0012,2004,Fase única,,2,2004-03-07,,AS Biton,AS Nianan,0,1,,,awd,,,,RSSSF,rsssf:mali04:53,,decidido fora de campo; awarded 0-1; originally 1-0; Biton fielded ineligible player
 2004-0013,2004,Fase única,,2,2004-03-10,,Djoliba AC,AS Tata National,4,1,,,,,,,RSSSF,rsssf:mali04:55,,
@@ -687,8 +700,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0054,2004,Fase única,,8,2004-04-22,,CO Bamako,AS Mandé,0,0,,,,,,,RSSSF,rsssf:mali04:129,,
 2004-0055,2004,Fase única,,8,2004-04-22,,AS Biton,AS Sigui,1,0,,,,,,,RSSSF,rsssf:mali04:130,,
 2004-0056,2004,Fase única,,8,2004-04-22,,AS Moribabougou,Djoliba AC,0,3,,,,,,,RSSSF,rsssf:mali04:131,,
-2004-0057,2004,Fase única,,9,2004-04-24,,AS Réal,USFAS,1,0,,,awd,,,,RSSSF,rsssf:mali04:135,,decidido fora de campo; awarded 1-0; originally 0-0; USFAS fielded
-2004-0058,2004,Fase única,,9,2004-04-24,,AS Commune II,AS Mandé,1,0,,,,,,,RSSSF,rsssf:mali04:136,,ineligible player]
+2004-0057,2004,Fase única,,9,2004-04-24,,AS Réal,USFAS,1,0,,,awd,,,,RSSSF,rsssf:mali04:135,,decidido fora de campo; awarded 1-0; originally 0-0; USFAS fielded ineligible player
+2004-0058,2004,Fase única,,9,2004-04-24,,AS Commune II,AS Mandé,1,0,,,,,,,RSSSF,rsssf:mali04:136,,
 2004-0059,2004,Fase única,,9,2004-04-25,,Stade Malien,Djoliba AC,0,3,,,,,,,RSSSF,rsssf:mali04:138,,
 2004-0060,2004,Fase única,,9,2004-04-25,,AS Tata National,AS Biton,2,0,,,,,,,RSSSF,rsssf:mali04:139,,
 2004-0061,2004,Fase única,,9,2004-04-26,,CO Bamako,AS Nianan,4,0,,,,,,,RSSSF,rsssf:mali04:141,,
@@ -704,8 +717,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0071,2004,Fase única,,11,2004-05-02,,USFAS,CO Bamako,0,2,,,,,,,RSSSF,rsssf:mali04:159,,
 2004-0072,2004,Fase única,,11,2004-05-02,,AS Tata National,AS Nianan,0,0,,,,,,,RSSSF,rsssf:mali04:160,,
 2004-0073,2004,Fase única,,11,2004-05-03,,AS Mandé,Djoliba AC,2,4,,,,,,,RSSSF,rsssf:mali04:162,,
-2004-0074,2004,Fase única,,11,2004-05-03,,Centre Salif Keita,Stade Malien,1,0,,,awd,,,,RSSSF,rsssf:mali04:163,,decidido fora de campo; awarded 1-0;abandoned at 1-1 in 86' due to
-2004-0075,2004,Fase única,,11,2004-05-03,,AS Biton,AS Bamako,1,0,,,,,,,RSSSF,rsssf:mali04:164,,incidents caused by Stade supporters]
+2004-0074,2004,Fase única,,11,2004-05-03,,Centre Salif Keita,Stade Malien,1,0,,,awd,,,,RSSSF,rsssf:mali04:163,,decidido fora de campo; awarded 1-0;abandoned at 1-1 in 86' due to incidents caused by Stade supporters
+2004-0075,2004,Fase única,,11,2004-05-03,,AS Biton,AS Bamako,1,0,,,,,,,RSSSF,rsssf:mali04:164,,
 2004-0076,2004,Fase única,,11,2004-05-03,,AS Moribabougou,AS Commune II,0,5,,,,,,,RSSSF,rsssf:mali04:165,,
 2004-0077,2004,Fase única,,11,2004-05-04,,AS Réal,AS Sigui,5,0,,,,,,,RSSSF,rsssf:mali04:167,,
 2004-0078,2004,Fase única,,12,2004-05-08,,AS Commune II,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali04:171,,
@@ -817,8 +830,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0002,2005,Fase única,,1,2005-01-07,,AS Mandé,AS Commune II,0,1,,,,,,,RSSSF,rsssf:mali05:38,,
 2005-0003,2005,Fase única,,1,2005-01-08,,Stade Malien,AS Réal,0,0,,,,,,,RSSSF,rsssf:mali05:40,,
 2005-0004,2005,Fase única,,1,2005-01-08,,Centre Salif Keita,USFAS,0,1,,,,,,,RSSSF,rsssf:mali05:41,,
-2005-0005,2005,Fase única,,1,2005-01-09,,AS Sigui,AS Biton,0,1,,,awd,,,,RSSSF,rsssf:mali05:43,,decidido fora de campo; awarded 0-1; originally 2-1;
-2005-0006,2005,Fase única,,1,2005-01-09,,AS Tata National,CO Bamako,0,0,,,,,,,RSSSF,rsssf:mali05:44,,Sigui fielded ineligible player]
+2005-0005,2005,Fase única,,1,2005-01-09,,AS Sigui,AS Biton,0,1,,,awd,,,,RSSSF,rsssf:mali05:43,,decidido fora de campo; awarded 0-1; originally 2-1; Sigui fielded ineligible player
+2005-0006,2005,Fase única,,1,2005-01-09,,AS Tata National,CO Bamako,0,0,,,,,,,RSSSF,rsssf:mali05:44,,
 2005-0007,2005,Fase única,,1,2005-01-09,,Débo Club,AS Nianan,1,2,,,,,,,RSSSF,rsssf:mali05:45,,
 2005-0008,2005,Fase única,,2,2005-01-14,,AS Bamako,AS Mandé,0,0,,,,,,,RSSSF,rsssf:mali05:49,,
 2005-0009,2005,Fase única,,2,2005-01-15,,CO Bamako,Stade Malien,0,1,,,,,,,RSSSF,rsssf:mali05:51,,
@@ -847,7 +860,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0032,2005,Fase única,,5,2005-02-06,,AS Nianan,AS Biton,6,0,,,,,,,RSSSF,rsssf:mali05:89,,
 2005-0033,2005,Fase única,,5,2005-02-06,,AS Tata National,USFAS,2,0,,,,,,,RSSSF,rsssf:mali05:90,,
 2005-0034,2005,Fase única,,5,2005-02-06,,Débo Club,AS Commune II,,,,,wo,,,,RSSSF,rsssf:mali05:91,,"W.O.: vitória do AS Commune II (a tabela conta a vitória sem gols); decidido fora de campo; vitória dada ao Commune II, sem gols"
-2005-0035,2005,Fase única,,5,2005-02-06,,Stade Malien,AS Bamako,0,0,,,,,,,RSSSF,rsssf:mali05:92,,Débo fielded ineligible player]
+2005-0035,2005,Fase única,,5,2005-02-06,,Stade Malien,AS Bamako,0,0,,,,,,,RSSSF,rsssf:mali05:92,,
 2005-0036,2005,Fase única,,6,2005-02-11,,USFAS,Stade Malien,1,2,,,,,,,RSSSF,rsssf:mali05:96,,
 2005-0037,2005,Fase única,,6,2005-02-12,,AS Bamako,Débo Club,2,1,,,,,,,RSSSF,rsssf:mali05:98,,
 2005-0038,2005,Fase única,,6,2005-02-13,,AS Biton,AS Réal,0,0,,,,,,,RSSSF,rsssf:mali05:100,,
@@ -862,8 +875,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0047,2005,Fase única,,7,2005-03-06,,AS Tata National,AS Mandé,0,1,,,,,,,RSSSF,rsssf:mali05:115,,
 2005-0048,2005,Fase única,,7,2005-03-06,,Débo Club,USFAS,1,1,,,,,,,RSSSF,rsssf:mali05:116,,
 2005-0049,2005,Fase única,,7,2005-03-06,,Stade Malien,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali05:117,,
-2005-0050,2005,Fase única,,8,2005-03-11,,Djoliba AC,Débo Club,0,1,,,awd,,,,RSSSF,rsssf:mali05:121,,decidido fora de campo; awarded 0-1; originally 3-1;
-2005-0051,2005,Fase única,,8,2005-03-11,,USFAS,AS Nianan,1,1,,,,,,,RSSSF,rsssf:mali05:122,,Djoliba fielded ineligible player]
+2005-0050,2005,Fase única,,8,2005-03-11,,Djoliba AC,Débo Club,0,1,,,awd,,,,RSSSF,rsssf:mali05:121,,decidido fora de campo; awarded 0-1; originally 3-1; Djoliba fielded ineligible player
+2005-0051,2005,Fase única,,8,2005-03-11,,USFAS,AS Nianan,1,1,,,,,,,RSSSF,rsssf:mali05:122,,
 2005-0052,2005,Fase única,,8,2005-03-12,,AS Mandé,Stade Malien,0,2,,,,,,,RSSSF,rsssf:mali05:124,,
 2005-0053,2005,Fase única,,8,2005-03-12,,AS Commune II,CO Bamako,0,0,,,,,,,RSSSF,rsssf:mali05:125,,
 2005-0054,2005,Fase única,,8,2005-03-12,,AS Sigui,AS Tata National,1,0,,,,,,,RSSSF,rsssf:mali05:126,,
@@ -1207,12 +1220,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0025,2007,Fase única,,4,2007-02-04,,Centre Salif Keita,Djoliba AC,3,1,,,,,,,RSSSF,rsssf:mali07:79,,
 2007-0026,2007,Fase única,,4,2007-02-04,,AS Bamako,CO Bamako,1,2,,,,,,,RSSSF,rsssf:mali07:80,,
 2007-0027,2007,Fase única,,4,2007-02-04,,Stade Malien de Sikasso,AS Sigui,0,1,,,,,,,RSSSF,rsssf:mali07:81,,
-2007-0028,2007,Fase única,,4,2007-02-04,,AS Nianan,CS Duguwolofila,,,,,awd,,,,RSSSF,rsssf:mali07:82,,pontos para o AS Nianan (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to Nianan; originally
+2007-0028,2007,Fase única,,4,2007-02-04,,AS Nianan,CS Duguwolofila,,,,,awd,,,,RSSSF,rsssf:mali07:82,,pontos para o AS Nianan (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to Nianan; originally 1-2; Duguwolofila fielded ineligible players
 2007-0029,2007,Fase única,,5,2007-02-09,,AS Korofina,Djoliba AC,1,0,,,,,,,RSSSF,rsssf:mali07:86,,
 2007-0030,2007,Fase única,,5,2007-02-09,,Centre Salif Keita,USFAS,1,0,,,,,,,RSSSF,rsssf:mali07:87,,
 2007-0031,2007,Fase única,,5,2007-02-11,,AS Sigui,AS Commune II,0,1,,,,,,,RSSSF,rsssf:mali07:89,,
-2007-0032,2007,Fase única,,5,2007-02-11,,CS Duguwolofila,CO Bamako,,,,,awd,,,,RSSSF,rsssf:mali07:90,,pontos para o CO Bamako (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to COB; originally
-2007-0033,2007,Fase única,,5,2007-02-11,,AS Réal,AS Bakaridjan,0,0,,,,,,,RSSSF,rsssf:mali07:91,,1-1; Duguwolofila fielded ineligible
+2007-0032,2007,Fase única,,5,2007-02-11,,CS Duguwolofila,CO Bamako,,,,,awd,,,,RSSSF,rsssf:mali07:90,,pontos para o CO Bamako (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to COB; originally 1-1; Duguwolofila fielded ineligible players
+2007-0033,2007,Fase única,,5,2007-02-11,,AS Réal,AS Bakaridjan,0,0,,,,,,,RSSSF,rsssf:mali07:91,,
 2007-0034,2007,Fase única,,5,2007-02-14,,AS Nianan,AS Bamako,0,0,,,,,,,RSSSF,rsssf:mali07:93,,
 2007-0035,2007,Fase única,,5,2007-02-15,,Stade Malien,Stade Malien de Sikasso,4,0,,,,,,,RSSSF,rsssf:mali07:95,,
 2007-0036,2007,Fase única,,6,2007-02-17,,Centre Salif Keita,CS Duguwolofila,1,1,,,,,,,RSSSF,rsssf:mali07:99,,
@@ -1672,8 +1685,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0126,2008/09,Fase única,,18,2009-04-23,,CO Bamako,Stade Malien,1,0,,,,,,,RSSSF,rsssf:mali09:339 ogol:854301,,
 2008-09-0127,2008/09,Fase única,,19,2009-04-27,,AS Bamako,Jeanne d'Arc FC,1,4,,,,,,,RSSSF,rsssf:mali09:344 ogol:854303,,
 2008-09-0128,2008/09,Fase única,,19,2009-04-27,,AS Korofina,USFAS,0,0,,,,,,,RSSSF,rsssf:mali09:347 ogol:854305,,
-2008-09-0129,2008/09,Fase única,,19,2009-04-27,,Al-Farouk,AS Bakaridjan,0,2,,,awd,,,,RSSSF,rsssf:mali09:348 ogol:854308,,decidido fora de campo; awarded 0-2; originally 1-1;
-2008-09-0130,2008/09,Fase única,,19,2009-04-27,,CS Duguwolofila,Stade Malien de Sikasso,0,0,,,,,,,RSSSF,rsssf:mali09:349 ogol:854307,,Al-Farouk fielded ineligible
+2008-09-0129,2008/09,Fase única,,19,2009-04-27,,Al-Farouk,AS Bakaridjan,0,2,,,awd,,,,RSSSF,rsssf:mali09:348 ogol:854308,,decidido fora de campo; awarded 0-2; originally 1-1; Al-Farouk fielded ineligible player
+2008-09-0130,2008/09,Fase única,,19,2009-04-27,,CS Duguwolofila,Stade Malien de Sikasso,0,0,,,,,,,RSSSF,rsssf:mali09:349 ogol:854307,,
 2008-09-0131,2008/09,Fase única,,19,2009-04-28,,Stade Malien,Onze Créateurs,3,1,,,,,,,RSSSF,rsssf:mali09:351 ogol:854304,,
 2008-09-0132,2008/09,Fase única,,19,2009-04-28,,CO Bamako,AS Réal,1,2,,,,,,,RSSSF,rsssf:mali09:354 ogol:854306,,
 2008-09-0133,2008/09,Fase única,,19,2009-06-10,,Djoliba AC,Centre Salif Keita,0,0,,,,,,,RSSSF,rsssf:mali09:357,,
@@ -1811,8 +1824,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0083,2009/10,Fase única,,12,2010-03-09,,CO Bamako,Jeanne d'Arc FC,1,0,,,,,,,RSSSF,rsssf:mali2010:226 ogol:1155372,,
 2009-10-0084,2009/10,Fase única,,12,2010-03-09,,Onze Créateurs,Djoliba AC,1,2,,,,,,,RSSSF,rsssf:mali2010:228 ogol:1155375,,
 2009-10-0085,2009/10,Fase única,,13,2010-03-14,,AS Sigui,AS Bakaridjan,0,2,,,,,,,RSSSF,rsssf:mali2010:233 ogol:1155380,,
-2009-10-0086,2009/10,Fase única,,13,2010-03-14,,Onze Créateurs,USFAS,0,1,,,,,,,RSSSF,rsssf:mali2010:234 ogol:1155379,,abandoned at 0-1 due to power cut;
-2009-10-0087,2009/10,Fase única,,13,2010-03-14,,AS Réal,Centre Salif Keita,2,0,,,,,,,RSSSF,rsssf:mali2010:235 ogol:1155377,,result apparently stood]
+2009-10-0086,2009/10,Fase única,,13,2010-03-14,,Onze Créateurs,USFAS,0,1,,,,,,,RSSSF,rsssf:mali2010:234 ogol:1155379,,abandoned at 0-1 due to power cut; result apparently stood
+2009-10-0087,2009/10,Fase única,,13,2010-03-14,,AS Réal,Centre Salif Keita,2,0,,,,,,,RSSSF,rsssf:mali2010:235 ogol:1155377,,
 2009-10-0088,2009/10,Fase única,,13,2010-03-14,,Stade Malien de Sikasso,AS Korofina,1,1,,,,,,,RSSSF,rsssf:mali2010:236 ogol:1155381,,
 2009-10-0089,2009/10,Fase única,,13,2010-03-14,,Jeanne d'Arc FC,CS Duguwolofila,1,0,,,,,,,RSSSF,rsssf:mali2010:237 ogol:1155382,,
 2009-10-0090,2009/10,Fase única,,13,2010-03-16,,Djoliba AC,AS Police,1,1,,,,,,,RSSSF,rsssf:mali2010:239 ogol:1155378,,
@@ -1872,41 +1885,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0144,2009/10,Fase única,,21,2010-06-26,,AS Sigui,Stade Malien de Sikasso,0,3,,,,,,,RSSSF,rsssf:mali2010:355 ogol:1155437,,
 2009-10-0145,2009/10,Fase única,,21,2010-06-26,,Centre Salif Keita,CS Duguwolofila,1,0,,,,,,,RSSSF,rsssf:mali2010:357 ogol:1155434,,
 2009-10-0146,2009/10,Fase única,,21,2010-07-09,,Djoliba AC,AS Réal,1,0,,,,,,,RSSSF,rsssf:mali2010:359 ogol:1155436,,
-2009-10-0147,2009/10,Fase única,,22,2010-06-30,,Onze Créateurs,AS Sigui,5,1,,,,,,,RSSSF,rsssf:mali2010:364 ogol:1155440,,
-2009-10-0148,2009/10,Fase única,,22,2010-06-30,,USFAS,Stade Malien,0,1,,,,,,,RSSSF,rsssf:mali2010:365 ogol:1155442,,
-2009-10-0149,2009/10,Fase única,,22,2010-07-01,,Centre Salif Keita,AS Police,1,1,,,,,,,RSSSF,rsssf:mali2010:367 ogol:1155441,,
-2009-10-0150,2009/10,Fase única,,22,2010-07-01,,CO Bamako,Djoliba AC,0,0,,,,,,,RSSSF,rsssf:mali2010:368 ogol:1155444,,
-2009-10-0151,2009/10,Fase única,,22,2010-07-01,,CS Duguwolofila,AS Bakaridjan,1,1,,,,,,,RSSSF,rsssf:mali2010:369 ogol:1155443,,
-2009-10-0152,2009/10,Fase única,,22,2010-07-01,,Stade Malien de Sikasso,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali2010:370 ogol:1155445,,
-2009-10-0153,2009/10,Fase única,,22,2010-07-02,,AS Korofina,Jeanne d'Arc FC,0,0,,,,,,,RSSSF,rsssf:mali2010:372 ogol:1155439,,
-2009-10-0154,2009/10,Fase única,,23,2010-07-09,,Jeanne d'Arc FC,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali2010:376 ogol:1155452,,
-2009-10-0155,2009/10,Fase única,,23,2010-07-09,,CO Bamako,CS Duguwolofila,2,0,,,,,,,RSSSF,rsssf:mali2010:377 ogol:1155447,,
-2009-10-0156,2009/10,Fase única,,23,2010-07-10,,USFAS,AS Sigui,2,2,,,,,,,RSSSF,rsssf:mali2010:379 ogol:1155448,,
-2009-10-0157,2009/10,Fase única,,23,2010-07-12,,Djoliba AC,Stade Malien de Sikasso,3,0,,,,,,,RSSSF,rsssf:mali2010:381 ogol:1155450,,
-2009-10-0158,2009/10,Fase única,,23,2010-07-12,,AS Réal,Onze Créateurs,3,0,,,,,,,RSSSF,rsssf:mali2010:382 ogol:1155451,,
-2009-10-0159,2009/10,Fase única,,23,2010-07-13,,AS Bakaridjan,AS Police,2,0,,,,,,,RSSSF,rsssf:mali2010:384 ogol:1155449,,
-2009-10-0160,2009/10,Fase única,,23,2010-07-15,,Stade Malien,AS Korofina,2,0,,,,,,,RSSSF,rsssf:mali2010:386 ogol:1155446,,
-2009-10-0161,2009/10,Fase única,,24,2010-07-18,,Onze Créateurs,Stade Malien de Sikasso,2,0,,,awd,,,,RSSSF,rsssf:mali2010:390 ogol:1155453,,"decidido fora de campo; awarded 2-0, originally 0-1"
-2009-10-0162,2009/10,Fase única,,24,2010-07-18,,AS Sigui,AS Korofina,1,0,,,,,,,RSSSF,rsssf:mali2010:391 ogol:1155457,,
-2009-10-0163,2009/10,Fase única,,24,2010-07-18,,Centre Salif Keita,Stade Malien,2,0,,,,,,,RSSSF,rsssf:mali2010:392 ogol:1155456,,
-2009-10-0164,2009/10,Fase única,,24,2010-07-18,,CO Bamako,AS Police,0,1,,,,,,,RSSSF,rsssf:mali2010:393 ogol:1155455,,
-2009-10-0165,2009/10,Fase única,,24,2010-07-19,,USFAS,AS Réal,2,2,,,,,,,RSSSF,rsssf:mali2010:395 ogol:1155458,,
-2009-10-0166,2009/10,Fase única,,24,2010-07-22,,CS Duguwolofila,Djoliba AC,0,3,,,,,,,RSSSF,rsssf:mali2010:397 ogol:1155454,,
-2009-10-0167,2009/10,Fase única,,24,2010-07-22,,Jeanne d'Arc FC,AS Bakaridjan,1,5,,,,,,,RSSSF,rsssf:mali2010:398 ogol:1155459,,
-2009-10-0168,2009/10,Fase única,,25,2010-07-25,,AS Sigui,Centre Salif Keita,0,2,,,,,,,RSSSF,rsssf:mali2010:402 ogol:1155464,,also reported 0-1
-2009-10-0169,2009/10,Fase única,,25,2010-07-25,,Stade Malien de Sikasso,USFAS,0,1,,,,,,,RSSSF,rsssf:mali2010:403 ogol:1155465,,
-2009-10-0170,2009/10,Fase única,,25,2010-07-26,,Djoliba AC,Onze Créateurs,1,0,,,,,,,RSSSF,rsssf:mali2010:405 ogol:1155461,,
-2009-10-0171,2009/10,Fase única,,25,2010-07-26,,AS Réal,AS Korofina,0,1,,,,,,,RSSSF,rsssf:mali2010:407 ogol:1155460,,
-2009-10-0172,2009/10,Fase única,,25,2010-07-26,,Jeanne d'Arc FC,CO Bamako,1,2,,,,,,,RSSSF,rsssf:mali2010:408 ogol:1155463,,
-2009-10-0173,2009/10,Fase única,,25,2010-07-26,,AS Police,CS Duguwolofila,3,2,,,,,,,RSSSF,rsssf:mali2010:409 ogol:1155466,,
-2009-10-0174,2009/10,Fase única,,25,2010-07-28,,Stade Malien,AS Bakaridjan,2,0,,,,,,,RSSSF,rsssf:mali2010:411 ogol:1155462,,
-2009-10-0175,2009/10,Fase única,,26,2010-08-08,,AS Korofina,Stade Malien de Sikasso,1,1,,,,,,,RSSSF,rsssf:mali2010:415 ogol:1155467,,
-2009-10-0176,2009/10,Fase única,,26,2010-08-08,,USFAS,Onze Créateurs,0,0,,,,,,,RSSSF,rsssf:mali2010:416 ogol:1155469,,
-2009-10-0177,2009/10,Fase única,,26,2010-08-08,,AS Bakaridjan,AS Sigui,4,2,,,,,,,RSSSF,rsssf:mali2010:417 ogol:1155473,,
-2009-10-0178,2009/10,Fase única,,26,2010-08-08,,CS Duguwolofila,Jeanne d'Arc FC,1,1,,,,,,,RSSSF,rsssf:mali2010:418 ogol:1155472,,
-2009-10-0179,2009/10,Fase única,,26,2010-08-10,,CO Bamako,Stade Malien,2,3,,,,,,,RSSSF,rsssf:mali2010:420 ogol:1155471,,stade Amary Daou de Ségou
-2009-10-0180,2009/10,Fase única,,26,2010-08-10,,AS Police,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali2010:423 ogol:1155470,,stade municipal de Bougouni
-2009-10-0181,2009/10,Fase única,,26,2010-08-11,,Centre Salif Keita,AS Réal,3,0,,,,,,,RSSSF,rsssf:mali2010:426 ogol:1155468,,
+2009-10-0147,2009/10,Fase única,,21,2010-07-09,,AS Police,AS Korofina,,,,,emp,,,,RSSSF,rsssf:mali2010:360,,empate sem placar conhecido (a página diz só que foi empate)
+2009-10-0148,2009/10,Fase única,,22,2010-06-30,,Onze Créateurs,AS Sigui,5,1,,,,,,,RSSSF,rsssf:mali2010:364 ogol:1155440,,
+2009-10-0149,2009/10,Fase única,,22,2010-06-30,,USFAS,Stade Malien,0,1,,,,,,,RSSSF,rsssf:mali2010:365 ogol:1155442,,
+2009-10-0150,2009/10,Fase única,,22,2010-07-01,,Centre Salif Keita,AS Police,1,1,,,,,,,RSSSF,rsssf:mali2010:367 ogol:1155441,,
+2009-10-0151,2009/10,Fase única,,22,2010-07-01,,CO Bamako,Djoliba AC,0,0,,,,,,,RSSSF,rsssf:mali2010:368 ogol:1155444,,
+2009-10-0152,2009/10,Fase única,,22,2010-07-01,,CS Duguwolofila,AS Bakaridjan,1,1,,,,,,,RSSSF,rsssf:mali2010:369 ogol:1155443,,
+2009-10-0153,2009/10,Fase única,,22,2010-07-01,,Stade Malien de Sikasso,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali2010:370 ogol:1155445,,
+2009-10-0154,2009/10,Fase única,,22,2010-07-02,,AS Korofina,Jeanne d'Arc FC,0,0,,,,,,,RSSSF,rsssf:mali2010:372 ogol:1155439,,
+2009-10-0155,2009/10,Fase única,,23,2010-07-09,,Jeanne d'Arc FC,Centre Salif Keita,1,2,,,,,,,RSSSF,rsssf:mali2010:376 ogol:1155452,,
+2009-10-0156,2009/10,Fase única,,23,2010-07-09,,CO Bamako,CS Duguwolofila,2,0,,,,,,,RSSSF,rsssf:mali2010:377 ogol:1155447,,
+2009-10-0157,2009/10,Fase única,,23,2010-07-10,,USFAS,AS Sigui,2,2,,,,,,,RSSSF,rsssf:mali2010:379 ogol:1155448,,
+2009-10-0158,2009/10,Fase única,,23,2010-07-12,,Djoliba AC,Stade Malien de Sikasso,3,0,,,,,,,RSSSF,rsssf:mali2010:381 ogol:1155450,,
+2009-10-0159,2009/10,Fase única,,23,2010-07-12,,AS Réal,Onze Créateurs,3,0,,,,,,,RSSSF,rsssf:mali2010:382 ogol:1155451,,
+2009-10-0160,2009/10,Fase única,,23,2010-07-13,,AS Bakaridjan,AS Police,2,0,,,,,,,RSSSF,rsssf:mali2010:384 ogol:1155449,,
+2009-10-0161,2009/10,Fase única,,23,2010-07-15,,Stade Malien,AS Korofina,2,0,,,,,,,RSSSF,rsssf:mali2010:386 ogol:1155446,,
+2009-10-0162,2009/10,Fase única,,24,2010-07-18,,Onze Créateurs,Stade Malien de Sikasso,2,0,,,awd,,,,RSSSF,rsssf:mali2010:390 ogol:1155453,,"decidido fora de campo; awarded 2-0, originally 0-1"
+2009-10-0163,2009/10,Fase única,,24,2010-07-18,,AS Sigui,AS Korofina,1,0,,,,,,,RSSSF,rsssf:mali2010:391 ogol:1155457,,
+2009-10-0164,2009/10,Fase única,,24,2010-07-18,,Centre Salif Keita,Stade Malien,2,0,,,,,,,RSSSF,rsssf:mali2010:392 ogol:1155456,,
+2009-10-0165,2009/10,Fase única,,24,2010-07-18,,CO Bamako,AS Police,0,1,,,,,,,RSSSF,rsssf:mali2010:393 ogol:1155455,,
+2009-10-0166,2009/10,Fase única,,24,2010-07-19,,USFAS,AS Réal,2,2,,,,,,,RSSSF,rsssf:mali2010:395 ogol:1155458,,
+2009-10-0167,2009/10,Fase única,,24,2010-07-22,,CS Duguwolofila,Djoliba AC,0,3,,,,,,,RSSSF,rsssf:mali2010:397 ogol:1155454,,
+2009-10-0168,2009/10,Fase única,,24,2010-07-22,,Jeanne d'Arc FC,AS Bakaridjan,1,5,,,,,,,RSSSF,rsssf:mali2010:398 ogol:1155459,,
+2009-10-0169,2009/10,Fase única,,25,2010-07-25,,AS Sigui,Centre Salif Keita,0,2,,,,,,,RSSSF,rsssf:mali2010:402 ogol:1155464,,also reported 0-1
+2009-10-0170,2009/10,Fase única,,25,2010-07-25,,Stade Malien de Sikasso,USFAS,0,1,,,,,,,RSSSF,rsssf:mali2010:403 ogol:1155465,,
+2009-10-0171,2009/10,Fase única,,25,2010-07-26,,Djoliba AC,Onze Créateurs,1,0,,,,,,,RSSSF,rsssf:mali2010:405 ogol:1155461,,
+2009-10-0172,2009/10,Fase única,,25,2010-07-26,,AS Réal,AS Korofina,0,1,,,,,,,RSSSF,rsssf:mali2010:407 ogol:1155460,,
+2009-10-0173,2009/10,Fase única,,25,2010-07-26,,Jeanne d'Arc FC,CO Bamako,1,2,,,,,,,RSSSF,rsssf:mali2010:408 ogol:1155463,,
+2009-10-0174,2009/10,Fase única,,25,2010-07-26,,AS Police,CS Duguwolofila,3,2,,,,,,,RSSSF,rsssf:mali2010:409 ogol:1155466,,
+2009-10-0175,2009/10,Fase única,,25,2010-07-28,,Stade Malien,AS Bakaridjan,2,0,,,,,,,RSSSF,rsssf:mali2010:411 ogol:1155462,,
+2009-10-0176,2009/10,Fase única,,26,2010-08-08,,AS Korofina,Stade Malien de Sikasso,1,1,,,,,,,RSSSF,rsssf:mali2010:415 ogol:1155467,,
+2009-10-0177,2009/10,Fase única,,26,2010-08-08,,USFAS,Onze Créateurs,0,0,,,,,,,RSSSF,rsssf:mali2010:416 ogol:1155469,,
+2009-10-0178,2009/10,Fase única,,26,2010-08-08,,AS Bakaridjan,AS Sigui,4,2,,,,,,,RSSSF,rsssf:mali2010:417 ogol:1155473,,
+2009-10-0179,2009/10,Fase única,,26,2010-08-08,,CS Duguwolofila,Jeanne d'Arc FC,1,1,,,,,,,RSSSF,rsssf:mali2010:418 ogol:1155472,,
+2009-10-0180,2009/10,Fase única,,26,2010-08-10,,CO Bamako,Stade Malien,2,3,,,,,,,RSSSF,rsssf:mali2010:420 ogol:1155471,,stade Amary Daou de Ségou
+2009-10-0181,2009/10,Fase única,,26,2010-08-10,,AS Police,Djoliba AC,1,1,,,,,,,RSSSF,rsssf:mali2010:423 ogol:1155470,,stade municipal de Bougouni
+2009-10-0182,2009/10,Fase única,,26,2010-08-11,,Centre Salif Keita,AS Réal,3,0,,,,,,,RSSSF,rsssf:mali2010:426 ogol:1155468,,
 2012-13-0001,2012/13,Fase única,,1,2012-11-23,,AS Korofina,Jeanne d'Arc FC,0,0,,,,,,,RSSSF,rsssf:mali2013:42,,
 2012-13-0002,2012/13,Fase única,,1,2012-11-23,,Onze Créateurs,Centre Salif Keita,1,0,,,,,,,RSSSF,rsssf:mali2013:43,,
 2012-13-0003,2012/13,Fase única,,1,2012-11-24,,CO Bamako,CS Duguwolofila,1,0,,,,,,,RSSSF,rsssf:mali2013:45,,
@@ -2157,9 +2171,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0008,2013/14,Fase única,,1,2013-11-25,,AS Bamako,USFAS,1,0,,,,,,,RSSSF,rsssf:mali2014:53,,
 2013-14-0009,2013/14,Fase única,,2,2013-11-29,,AS Réal,Centre Salif Keita,0,0,,,,,,,RSSSF,rsssf:mali2014:57,,
 2013-14-0010,2013/14,Fase única,,2,2013-11-29,,Elwidj FC,AS Police,3,2,,,,,,,RSSSF,rsssf:mali2014:58,,
-2013-14-0011,2013/14,Fase única,,2,2013-11-30,,Onze Créateurs,Djoliba AC,2,0,,,awd,,,,RSSSF,rsssf:mali2014:60,,decidido fora de campo; awarded 2-0; abandoned at 0-0 in
-2013-14-0012,2013/14,Fase única,,2,2013-11-30,,AS Nianan,USFAS,1,3,,,,,,,RSSSF,rsssf:mali2014:61,,88' due to crowd trouble caused by
-2013-14-0013,2013/14,Fase única,,2,2013-11-30,,AS Bakaridjan,Débo Club,2,1,,,,,,,RSSSF,rsssf:mali2014:62,,Djoliba fans]
+2013-14-0011,2013/14,Fase única,,2,2013-11-30,,Onze Créateurs,Djoliba AC,2,0,,,awd,,,,RSSSF,rsssf:mali2014:60,,decidido fora de campo; awarded 2-0; abandoned at 0-0 in 88' due to crowd trouble caused by Djoliba fans
+2013-14-0012,2013/14,Fase única,,2,2013-11-30,,AS Nianan,USFAS,1,3,,,,,,,RSSSF,rsssf:mali2014:61,,
+2013-14-0013,2013/14,Fase única,,2,2013-11-30,,AS Bakaridjan,Débo Club,2,1,,,,,,,RSSSF,rsssf:mali2014:62,,
 2013-14-0014,2013/14,Fase única,,2,2013-11-30,,AS Olympique de Messira,Office du Niger Sports,2,0,,,,,,,RSSSF,rsssf:mali2014:63,,
 2013-14-0015,2013/14,Fase única,,2,2013-12-01,,Stade Malien,CS Duguwolofila,1,0,,,,,,,RSSSF,rsssf:mali2014:65,,
 2013-14-0016,2013/14,Fase única,,2,2013-12-01,,CO Bamako,AS Bamako,1,1,,,,,,,RSSSF,rsssf:mali2014:66,,
@@ -2490,7 +2504,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0100,2014/15,Fase única,,13,2015-04-22,,AS Réal,Stade Malien,2,0,,,,,,,RSSSF,rsssf:mali2015:217,,
 2014-15-0101,2014/15,Fase única,,13,2015-04-22,,AS Olympique de Messira,CS Duguwolofila,1,0,,,awd,,,,RSSSF,rsssf:mali2015:218,,decidido fora de campo; awarded 1-0; Duguwolofila dns
 2014-15-0102,2014/15,Fase única,,13,2015-04-22,,AS Police,USFAS,1,2,,,,,,,RSSSF,rsssf:mali2015:219,,
-2014-15-0103,2014/15,Fase única,,13,2015-04-23,,CO Bamako,Djoliba AC,,,,,n/p,,,,RSSSF,rsssf:mali2015:221,,"decidido fora de campo; jogo anulado; awarded 0-1 against both; neither showed; annulled; desclassificado no meio do campeonato, com todos os jogos anulados (""disqualified and all their matches were annulled""); rebaixado à força e readmitido no início de 2016; desclassificado no meio do campeonato, com todos os jogos anulados (""disqualified and all their matches were annulled""); rebaixado à força e readmitido no início de 2016"
+2014-15-0103,2014/15,Fase única,,13,2015-04-23,,CO Bamako,Djoliba AC,,,,,n/p,,,,RSSSF,rsssf:mali2015:221,,"jogo anulado; awarded 0-1 against both; neither showed; annulled; desclassificado no meio do campeonato, com todos os jogos anulados (""disqualified and all their matches were annulled""); rebaixado à força e readmitido no início de 2016; desclassificado no meio do campeonato, com todos os jogos anulados (""disqualified and all their matches were annulled""); rebaixado à força e readmitido no início de 2016"
 2014-15-0104,2014/15,Fase única,,13,2015-04-23,,AS Bamako,Centre Salif Keita,,,,,n/p,,,,RSSSF,rsssf:mali2015:222,,"decidido fora de campo; jogo anulado; awarded 1-0; Centre Salif Kéïta dns; annulled; desclassificado no meio do campeonato, com todos os jogos anulados (""disqualified and all their matches were annulled""); rebaixado à força e readmitido no início de 2016"
 2014-15-0105,2014/15,Fase única,,14,2015-04-26,,AS Sabana,AS Réal,0,0,,,,,,,RSSSF,rsssf:mali2015:229,,
 2014-15-0106,2014/15,Fase única,,14,2015-04-26,,AS Avenir de Tombouctou,CS Duguwolofila,,,,,n/p,,,,RSSSF,rsssf:mali2015:230,,"decidido fora de campo; jogo anulado; awarded 0-1; AS Avenir dns; annulled; desclassificado no meio do campeonato, com todos os jogos anulados (""disqualified and all their matches were annulled""); rebaixado à força e readmitido no início de 2016"
@@ -3558,8 +3572,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0159,2021/22,Fase única,,18,2022-04-03,,Stade Malien,AS Korofina,0,0,,,,,,,RSSSF,rsssf:mali2022:319 ogol:8644598,,
 2021-22-0160,2021/22,Fase única,,18,2022-04-03,,Onze Créateurs,AS Douanes de Sikasso,2,1,,,,,,,RSSSF,rsssf:mali2022:320 ogol:8644599,,
 2021-22-0161,2021/22,Fase única,,18,2022-04-04,,Lafia Club,AS Black Stars,1,0,,,,,,,RSSSF,rsssf:mali2022:322 ogol:8644601,,
-2021-22-0162,2021/22,Fase única,,18,2022-04-04,,USFAS,CO Bamako,,,,,n/p,,,,RSSSF,rsssf:mali2022:323,,not played due to boycot referees aggrieved
-2021-22-0163,2021/22,Fase única,,18,2022-04-04,,AS Police,US Bougouba,0,2,,,,,,,RSSSF,rsssf:mali2022:325 ogol:8644595,,the referees in round 17]
+2021-22-0162,2021/22,Fase única,,18,2022-04-04,,USFAS,CO Bamako,,,,,n/p,,,,RSSSF,rsssf:mali2022:323,,not played due to boycot referees aggrieved by the aggression of USFAS supporters towards the referees in round 17
+2021-22-0163,2021/22,Fase única,,18,2022-04-05,,AS Police,US Bougouba,0,2,,,,,,,RSSSF,rsssf:mali2022:325 ogol:8644595,,
 2021-22-0164,2021/22,Fase única,,18,2022-04-19,,USFAS,CO Bamako,1,3,,,,,,,RSSSF,rsssf:mali2022:327 ogol:8644602,,
 2021-22-0165,2021/22,Fase única,,19,2022-04-15,,AS Police,Yeelen Olympique,2,3,,,,,,,RSSSF,rsssf:mali2022:331 ogol:8654319,,
 2021-22-0166,2021/22,Fase única,,19,2022-04-15,,AS Korofina,Afrique Football Elite,2,2,,,,,,,RSSSF,rsssf:mali2022:332 ogol:8654320,,
@@ -4031,8 +4045,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0080,2023/24,Fase única,,10,2023-12-23,,US Bougouba,AS Police,2,0,,,,,,,RSSSF,rsssf:mali2024:168 ogol:9845655,,
 2023-24-0081,2023/24,Fase única,,11,2023-12-26,,AS Bakaridjan,US Bougouni,3,0,,,,,,,RSSSF,rsssf:mali2024:172 ogol:9879837,,
 2023-24-0082,2023/24,Fase única,,11,2023-12-26,,AS Police,Binga FC,0,0,,,,,,,RSSSF,rsssf:mali2024:173 ogol:9879842,,
-2023-24-0083,2023/24,Fase única,,11,2023-12-26,,Stade Malien,AS Black Stars,,,,,awd,,,,RSSSF,rsssf:mali2024:174 ogol:9879843,,pontos para o AS Black Stars (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to Black Stars; abandoned at 0-0
-2023-24-0084,2023/24,Fase única,,11,2023-12-26,,Djoliba AC,AS Korofina,1,0,,,,,,,RSSSF,rsssf:mali2024:175 ogol:9879841,,in injury time with Black Stars to take a penalty]
+2023-24-0083,2023/24,Fase única,,11,2023-12-26,,Stade Malien,AS Black Stars,,,,,awd,,,,RSSSF,rsssf:mali2024:174 ogol:9879843,,pontos para o AS Black Stars (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to Black Stars; abandoned at 0-0 in injury time with Black Stars to take a penalty
+2023-24-0084,2023/24,Fase única,,11,2023-12-26,,Djoliba AC,AS Korofina,1,0,,,,,,,RSSSF,rsssf:mali2024:175 ogol:9879841,,
 2023-24-0085,2023/24,Fase única,,11,2023-12-27,,Afrique Football Elite,USFAS,0,1,,,,,,,RSSSF,rsssf:mali2024:177 ogol:9879838,,
 2023-24-0086,2023/24,Fase única,,11,2023-12-27,,CO Bamako,Onze Créateurs,0,1,,,,,,,RSSSF,rsssf:mali2024:178 ogol:9879840,,
 2023-24-0087,2023/24,Fase única,,11,2023-12-27,,ATS Koro,USC Kita,1,0,,,,,,,RSSSF,rsssf:mali2024:179 ogol:9879839,,
@@ -4337,9 +4351,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0146,2024/25,Fase única,,21,2025-05-11,,Djoliba AC,Onze Créateurs,1,1,,,,,,,RSSSF,rsssf:mali2025:315 ogol:10935115,,
 2024-25-0147,2024/25,Fase única,,21,2025-05-11,,AS Police,AS Korofina,0,1,,,,,,,RSSSF,rsssf:mali2025:316 ogol:10935114,,
 2024-25-0148,2024/25,Fase única,,22,2025-05-14,,US Bougouni,USFAS,0,0,,,,,,,RSSSF,rsssf:mali2025:320 ogol:10935583,,
-2024-25-0149,2024/25,Fase única,,22,2025-05-14,,US Bougouba,Onze Créateurs,2,3,,,,,,,RSSSF,rsssf:mali2025:321 ogol:10935582,,"towards the end of the match, Bougouba player"
-2024-25-0150,2024/25,Fase única,,22,2025-05-14,,AS Police,Djoliba AC,0,5,,,,,,,RSSSF,rsssf:mali2025:322 ogol:10935580,,Mamadou Mery Koné collapsed due to a cardiac
-2024-25-0151,2024/25,Fase única,,22,2025-05-14,,Binga FC,Afrique Football Elite,1,2,,,,,,,RSSSF,rsssf:mali2025:323 ogol:10935581,,failure and later died in hospital. RIP]
+2024-25-0149,2024/25,Fase única,,22,2025-05-14,,US Bougouba,Onze Créateurs,2,3,,,,,,,RSSSF,rsssf:mali2025:321 ogol:10935582,,"towards the end of the match, Bougouba player Mamadou Mery Koné collapsed due to a cardiac failure and later died in hospital. RIP"
+2024-25-0150,2024/25,Fase única,,22,2025-05-14,,AS Police,Djoliba AC,0,5,,,,,,,RSSSF,rsssf:mali2025:322 ogol:10935580,,
+2024-25-0151,2024/25,Fase única,,22,2025-05-14,,Binga FC,Afrique Football Elite,1,2,,,,,,,RSSSF,rsssf:mali2025:323 ogol:10935581,,
 2024-25-0152,2024/25,Fase única,,22,2025-05-15,,AS Bakaridjan,Etoiles du Mandé,1,0,,,,,,,RSSSF,rsssf:mali2025:325 ogol:10935579,,
 2024-25-0153,2024/25,Fase única,,22,2025-05-15,,FC Diarra,Stade Malien,0,3,,,,,,,RSSSF,rsssf:mali2025:326 ogol:10935584,,
 2024-25-0154,2024/25,Fase única,,22,2025-05-15,,AS Korofina,AS Réal,1,1,,,,,,,RSSSF,rsssf:mali2025:327 ogol:10935585,,

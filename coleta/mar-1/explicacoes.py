@@ -24,8 +24,8 @@ EXPLICACOES: dict[str, list[str]] = {}
 
 EXPLICACOES.update({
     "1933/34": ["dois jogos da página não têm placar (\"drw\", empate sem placar conhecido: Racing Casablanca x SA Marrakech na "
-                "6ª rodada e ASPTT Casablanca x Roches Noires na 12ª) e ficam de fora, como no ven-1; por isso esses quatro "
-                "clubes têm um jogo e um empate a menos que a tabela"],
+                "6ª rodada e ASPTT Casablanca x Roches Noires na 12ª): entram como empate sem placar (resultado especial "
+                "\"emp\", RC5-084)"],
     "1954/55": ["a tabela é a publicada na época, que a própria RSSSF diz estar \"cheia de absurdos\" (as linhas não fecham "
                 "com o sistema 3-2-1); entra como está, só como classificação"],
     "1959/60": ["Kénitra, FAR e Raja terminaram empatados em pontos; o triangular do título virou um jogo só (KAC Kénitra 3-1 "

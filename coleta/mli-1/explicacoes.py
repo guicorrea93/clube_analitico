@@ -48,5 +48,5 @@ EXPLICACOES: dict[str, list[str]] = {
                 "como derrota para os dois (\"awarded 0-2 losses against both clubs\"). A tabela conta os 2 gols sofridos "
                 "de cada lado; o pacote, sem placar, não conta gols nesses jogos (as linhas de gols sofridos dos dez "
                 "clubes ficam com 2 a menos). O AS Police x ASKO da rodada 21 está como \"drw\" (empate sem placar) e "
-                "fica de fora."],
+                "entra como empate sem placar (resultado especial \"emp\", RC5-084)."],
 }

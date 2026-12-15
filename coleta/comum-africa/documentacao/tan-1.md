@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 62, de 1965 a 2025/26; 32 sem jogos.
-- **Jogos:** 5929 (5817 com placar); **gols:** 12332; **gols com autor:** 1310 (11%); **cartões:** 0.
+- **Jogos:** 5945 (5817 com placar); **gols:** 12332; **gols com autor:** 1310 (11%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 6 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 592 linhas.
-- **No banco:** sim; **último commit do pacote:** 2be0daa3.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** 1ª divisão tanzaniana: a liga do continente (hoje Ligi Kuu Tanzania Bara) de 1965 a 2025/26, com o campeão do continente em todos os anos (a lista que a federação e os clubes contam); sem a Union League de 1982 a 2003 (com Zanzibar) e sem a liga de Dar es Salaam (1921 a 1964). Pontos 2-1-0 (vitória, empate, derrota) até 1995 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 122 | 0% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 236 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 1708 | 95% | 0% | 67% | 0% | 0% | 0% | 26% | 0.0 |
+| 2000s | 11 | 1724 | 95% | 0% | 67% | 0% | 0% | 0% | 26% | 0.0 |
 | 2010s | 10 | 2346 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 1517 | 100% | 0% | 100% | 0% | 0% | 0% | 9% | 0.0 |
 

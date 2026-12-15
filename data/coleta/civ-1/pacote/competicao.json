@@ -1,0 +1,16 @@
+{
+ "slug": "civ-1",
+ "nome": "Campeonato Marfinense",
+ "nome_curto": "Marfinense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CIV",
+ "pais_nome": "Costa do Marfim",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Marfinense",
+ "menu_painel": "Costa do Marfim · 1ª divisão",
+ "do_painel": "do Campeonato Marfinense",
+ "o_painel": "o Campeonato Marfinense",
+ "observacao": "Campeonato nacional da Costa do Marfim de 1960 a 2025/26, como a lista de campeões da RSSSF (Championnat National; Ligue 1 desde 2008): ano civil até 2012, duas metades de 2012/13 em diante. Sem a era colonial (1956 e 1958)."
+}

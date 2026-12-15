@@ -4832,8 +4832,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0105,1998/99,Primeira fase,,15,1998-11-27,,Aswan,El-Qanah,4,1,,,,,,,RSSSF,rsssf:egy99:176 ogol:11797567,,
 1998-99-0106,1998/99,Primeira fase,,16,1998-12-04,,El-Sharkia,Al-Masry,2,1,,,,,,,RSSSF,rsssf:egy99:179 ogol:11797575,,
 1998-99-0107,1998/99,Primeira fase,,16,1998-12-04,,Ismaily,Baladiyat El-Mahalla,1,0,,,,,,,RSSSF,rsssf:egy99:180 ogol:11797572,,
-1998-99-0108,1998/99,Primeira fase,,16,1998-12-04,,Ghazl El-Mahalla,Aswan,0,2,,,awd,,,,RSSSF,rsssf:egy99:181 ogol:11797574,,decidido fora de campo; awarded 0-2; originally 1-1 but Mahalla used
-1998-99-0109,1998/99,Primeira fase,,16,1998-12-04,,El-Mansoura,Zamalek,1,0,,,,,,,RSSSF,rsssf:egy99:182 ogol:11797569,,a suspended player]
+1998-99-0108,1998/99,Primeira fase,,16,1998-12-04,,Ghazl El-Mahalla,Aswan,0,2,,,awd,,,,RSSSF,rsssf:egy99:181 ogol:11797574,,decidido fora de campo; awarded 0-2; originally 1-1 but Mahalla used a suspended player
+1998-99-0109,1998/99,Primeira fase,,16,1998-12-04,,El-Mansoura,Zamalek,1,0,,,,,,,RSSSF,rsssf:egy99:182 ogol:11797569,,
 1998-99-0110,1998/99,Primeira fase,,16,1998-12-04,,El-Koroum,Dina Farms,1,1,,,,,,,RSSSF,rsssf:egy99:183 ogol:11797573,,
 1998-99-0111,1998/99,Primeira fase,,16,1998-12-04,,Al-Mokawloon Al-Arab,Al-Ittihad de Alexandria,2,0,,,,,,,RSSSF,rsssf:egy99:184 ogol:11797571,,
 1998-99-0112,1998/99,Primeira fase,,16,1998-12-04,,Al-Ahly,El-Qanah,2,0,,,,,,,RSSSF,rsssf:egy99:185 ogol:11797570,,
@@ -4893,8 +4893,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0166,1998/99,Primeira fase,,24,1999-03-19,,El-Sharkia,El-Koroum,1,0,,,,,,,RSSSF,rsssf:egy99:272 ogol:11797630,,
 1998-99-0167,1998/99,Primeira fase,,24,1999-03-19,,Baladiyat El-Mahalla,Ghazl El-Mahalla,1,1,,,,,,,RSSSF,rsssf:egy99:274 ogol:11797628,,
 1998-99-0168,1998/99,Primeira fase,,24,1999-03-19,,Dina Farms,Zamalek,2,1,,,,,,,RSSSF,rsssf:egy99:276 ogol:11797631,,
-1998-99-0169,1998/99,Primeira fase,,25,1999-04-09,,Al-Ahly,Zamalek,2,0,,,awd,,,,RSSSF,rsssf:egy99:280 ogol:11797632,,decidido fora de campo; awarded 2-0 after Zamalek left the pitch after
-1998-99-0170,1998/99,Primeira fase,,25,1999-04-09,,Aswan,Dina Farms,0,0,,,,,,,RSSSF,rsssf:egy99:281 ogol:11797638,,five minutes (referee was Marc Batta of France)]
+1998-99-0169,1998/99,Primeira fase,,25,1999-04-09,,Al-Ahly,Zamalek,2,0,,,awd,,,,RSSSF,rsssf:egy99:280 ogol:11797632,,decidido fora de campo; awarded 2-0 after Zamalek left the pitch after five minutes (referee was Marc Batta of France)
+1998-99-0170,1998/99,Primeira fase,,25,1999-04-09,,Aswan,Dina Farms,0,0,,,,,,,RSSSF,rsssf:egy99:281 ogol:11797638,,
 1998-99-0171,1998/99,Primeira fase,,25,1999-04-09,,El-Qanah,Al-Ittihad de Alexandria,0,1,,,,,,,RSSSF,rsssf:egy99:282 ogol:11797637,,
 1998-99-0172,1998/99,Primeira fase,,25,1999-04-09,,Ghazl El-Mahalla,Al-Masry,1,0,,,,,,,RSSSF,rsssf:egy99:284 ogol:11797635,,
 1998-99-0173,1998/99,Primeira fase,,25,1999-04-09,,El-Mansoura,Baladiyat El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy99:286 ogol:11797636,,
@@ -6484,8 +6484,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0058,2007/08,Fase única,,8,2007-10-26,,Aluminium,Haras El-Hodoud,1,2,,,,,,,RSSSF,rsssf:egy08:128 ogol:275186,,
 2007-08-0059,2007/08,Fase única,,8,2007-10-26,,Ghazl El-Mahalla,Al-Mokawloon Al-Arab,0,0,,,,,,,RSSSF,rsssf:egy08:129 ogol:275187,,
 2007-08-0060,2007/08,Fase única,,8,2007-10-26,,Suez Cement,Tersana,2,1,,,,,,,RSSSF,rsssf:egy08:130 ogol:275188,,
-2007-08-0061,2007/08,Fase única,,8,2007-10-27,,Al-Masry,Zamalek,0,2,,,awd,,,,RSSSF,rsssf:egy08:132 ogol:275189,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85'
-2007-08-0062,2007/08,Fase única,,8,2007-10-27,,El-Gaish,Telecom Egypt,1,0,,,,,,,RSSSF,rsssf:egy08:133 ogol:275190,,due to crowd trouble]
+2007-08-0061,2007/08,Fase única,,8,2007-10-27,,Al-Masry,Zamalek,0,2,,,awd,,,,RSSSF,rsssf:egy08:132 ogol:275189,,decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85' due to crowd trouble
+2007-08-0062,2007/08,Fase única,,8,2007-10-27,,El-Gaish,Telecom Egypt,1,0,,,,,,,RSSSF,rsssf:egy08:133 ogol:275190,,
 2007-08-0063,2007/08,Fase única,,8,2007-10-27,,ENPPI,Ismaily,1,1,,,,,,,RSSSF,rsssf:egy08:134 ogol:275191,,
 2007-08-0064,2007/08,Fase única,,8,2007-12-10,,Al-Ahly,Petrojet,2,0,,,,,,,RSSSF,rsssf:egy08:136 ogol:275192,,
 2007-08-0065,2007/08,Fase única,,9,2007-10-31,,Petrojet,El-Gaish,2,1,,,,,,,RSSSF,rsssf:egy08:140 ogol:275193,,
@@ -6985,8 +6985,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0078,2009/10,Fase única,,10,2009-11-29,,Ghazl El-Mahalla,Ismaily,0,1,,,,,,,RSSSF,rsssf:egy2010:166 ogol:910802,,
 2009-10-0079,2009/10,Fase única,,10,2009-11-29,,Ittihad El-Shorta,Zamalek,2,0,,,,,,,RSSSF,rsssf:egy2010:167 ogol:910801,,
 2009-10-0080,2009/10,Fase única,,10,2009-11-29,,Al-Ahly,Al-Mokawloon Al-Arab,2,0,,,,,,,RSSSF,rsssf:egy2010:168 ogol:910807,,
-2009-10-0081,2009/10,Fase única,,11,2009-12-03,,El-Gouna,Ghazl El-Mahalla,0,2,,,awd,,,,RSSSF,rsssf:egy2010:171 ogol:910812,,"decidido fora de campo; awarded 0-2; originally 1-0,"
-2009-10-0082,2009/10,Fase única,,11,2009-12-03,,Petrojet,Asyut Petroleum,1,1,,,,,,,RSSSF,rsssf:egy2010:172 ogol:910810,,Gouna fielded suspended player]
+2009-10-0081,2009/10,Fase única,,11,2009-12-03,,El-Gouna,Ghazl El-Mahalla,0,2,,,awd,,,,RSSSF,rsssf:egy2010:171 ogol:910812,,"decidido fora de campo; awarded 0-2; originally 1-0, Gouna fielded suspended player"
+2009-10-0082,2009/10,Fase única,,11,2009-12-03,,Petrojet,Asyut Petroleum,1,1,,,,,,,RSSSF,rsssf:egy2010:172 ogol:910810,,
 2009-10-0083,2009/10,Fase única,,11,2009-12-03,,Ismaily,Ittihad El-Shorta,1,0,,,,,,,RSSSF,rsssf:egy2010:173 ogol:910816,,
 2009-10-0084,2009/10,Fase única,,11,2009-12-03,,Al-Mokawloon Al-Arab,Al-Masry,1,1,,,,,,,RSSSF,rsssf:egy2010:174 ogol:910813,,
 2009-10-0085,2009/10,Fase única,,11,2009-12-03,,El-Entag El-Harby,El-Gaish,1,2,,,,,,,RSSSF,rsssf:egy2010:175 ogol:910809,,
@@ -7798,8 +7798,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0131,2013/14,Primeira fase,B,5,2014-01-19,,El-Qanah,Petrojet,1,0,,,,,,,RSSSF,rsssf:egy2014:337 ogol:3301725,,
 2013-14-0132,2013/14,Primeira fase,B,5,2014-01-19,,Ittihad El-Shorta,El-Gaish,0,0,,,,,,,RSSSF,rsssf:egy2014:338 ogol:3301723,,
 2013-14-0133,2013/14,Primeira fase,B,5,2014-01-19,,Telephonat Beni Suef,El-Minya,2,1,,,,,,,RSSSF,rsssf:egy2014:339 ogol:3301721,,
-2013-14-0134,2013/14,Primeira fase,B,5,2014-01-19,,Zamalek,Haras El-Hodoud,0,2,,,awd,,,,RSSSF,rsssf:egy2014:340 ogol:3301724,,decidido fora de campo; awarded 0-2; originally 1-1 but Zamalek had
-2013-14-0135,2013/14,Primeira fase,B,5,2014-01-19,,Al-Masry,Ismaily,0,2,,,,,,,RSSSF,rsssf:egy2014:342 ogol:3301722,,closed doors]
+2013-14-0134,2013/14,Primeira fase,B,5,2014-01-19,,Zamalek,Haras El-Hodoud,0,2,,,awd,,,,RSSSF,rsssf:egy2014:340 ogol:3301724,,decidido fora de campo; awarded 0-2; originally 1-1 but Zamalek had admitted fans in spite of all matches being closed doors
+2013-14-0135,2013/14,Primeira fase,B,5,2014-01-20,,Al-Masry,Ismaily,0,2,,,,,,,RSSSF,rsssf:egy2014:342 ogol:3301722,,
 2013-14-0136,2013/14,Primeira fase,B,6,2014-01-28,,Petrojet,Telephonat Beni Suef,2,0,,,,,,,RSSSF,rsssf:egy2014:347 ogol:3301726,,
 2013-14-0137,2013/14,Primeira fase,B,6,2014-01-29,,El-Gaish,Al-Masry,0,2,,,,,,,RSSSF,rsssf:egy2014:349 ogol:3301730,,
 2013-14-0138,2013/14,Primeira fase,B,6,2014-01-29,,El-Minya,Zamalek,0,1,,,,,,,RSSSF,rsssf:egy2014:350 ogol:3301727,,

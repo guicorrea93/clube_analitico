@@ -10,7 +10,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 **Clubes:** o nome curto mais usado, com a sigla ("AS Réal", "Djoliba AC", "CO Bamako"); "Stade Malien" é o de Bamako e o de Sikasso é "Stade Malien de Sikasso". Regras em `coleta/mli-1/clubes_mli.py`.
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw") fica de fora.
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
@@ -45,8 +45,8 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 1995/96 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a classificação incompleta) |
 | 1996/97 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só o campeão) |
 | 1997/98 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a classificação incompleta) |
-| 1998/99 | 12 | 53 (53) | 115 | 0 | 0 / 0 | Djoliba AC | jogos incompletos (parte sem placar ou sem resultado) |
-| 1999/00 | 12 | 98 (98) | 181 | 0 | 0 / 0 | Stade Malien | jogos incompletos (parte sem placar ou sem resultado) |
+| 1998/99 | 12 | 55 (55) | 115 | 0 | 0 / 0 | Djoliba AC | jogos incompletos (parte sem placar ou sem resultado) |
+| 1999/00 | 12 | 109 (109) | 181 | 0 | 0 / 0 | Stade Malien | jogos incompletos (parte sem placar ou sem resultado) |
 | 2000/01 | 14 | 116 (116) | 237 | 1 | 0 / 0 | Stade Malien | jogos incompletos (faltam as rodadas 2 a 4 e parte dos resultados) |
 | 2002 | 14 | 182 (182) | 519 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2002/03 | 14 | 183 (183) | 427 | 0 | 1 / 0 | Stade Malien | pontos corridos |
@@ -56,7 +56,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 | 2007 | 14 | 182 (182) | 387 | 0 | 1 / 0 | Stade Malien | pontos corridos |
 | 2007/08 | 14 | 182 (182) | 373 | 127 | 1 / 0 | Djoliba AC | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 421 | 199 | 1 / 0 | Djoliba AC | pontos corridos |
-| 2009/10 | 14 | 181 (182) | 390 | 107 | 0 / 1 | Stade Malien | pontos corridos |
+| 2009/10 | 14 | 182 (182) | 390 | 107 | 0 / 1 | Stade Malien | pontos corridos |
 | 2010/11 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Stade Malien | sem jogos (só a tabela final) |
 | 2011/12 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Djoliba AC | sem jogos (só a tabela final) |
 | 2012/13 | 16 | 240 (240) | 516 | 0 | 1 / 0 | Stade Malien | pontos corridos |
@@ -274,26 +274,26 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 ### 2002/03
 
 - W.O./pontos para o visitante — AS Mandé Centre Salif Keita (2003-03-24): by 2 goals]  [lt
-- não jogado — AS Nianan Renaissance de Ségou (2003-05-04): result (2-2) annulled due to
+- não jogado — AS Nianan Renaissance de Ségou (2003-05-04): result (2-2) annulled due to refereeing error
 - W.O./pontos para o mandante — AS Mandé ES Darsalam (2003-08-01): bt
 
 ### 2004
 
-- decidido fora de campo — CO Bamako AS Biton (2004-02-28): awarded 0-1; originally 2-1; COB were punished
-- decidido fora de campo — CO Bamako AS Réal (2004-03-04): awarded 0-1; originally 0-0; COB were punished
+- decidido fora de campo — CO Bamako AS Biton (2004-02-28): awarded 0-1; originally 2-1; COB were punished for having their president in the dug-out in spite of him being suspended
+- decidido fora de campo — CO Bamako AS Réal (2004-03-04): awarded 0-1; originally 0-0; COB were punished for having their president in the dug-out in spite of him being suspended
 - decidido fora de campo — AS Biton AS Nianan (2004-03-07): awarded 0-1; originally 1-0; Biton fielded ineligible player
-- decidido fora de campo — AS Réal USFAS (2004-04-24): awarded 1-0; originally 0-0; USFAS fielded
-- decidido fora de campo — Centre Salif Keita Stade Malien (2004-05-03): awarded 1-0;abandoned at 1-1 in 86' due to
+- decidido fora de campo — AS Réal USFAS (2004-04-24): awarded 1-0; originally 0-0; USFAS fielded ineligible player
+- decidido fora de campo — Centre Salif Keita Stade Malien (2004-05-03): awarded 1-0;abandoned at 1-1 in 86' due to incidents caused by Stade supporters
 - decidido fora de campo — Centre Salif Keita AS Tata National (2004-06-13): awarded 3-0; Tata dns
 
 ### 2005
 
 - corrigido — Débo Club x AS Commune II (2005-02-06): "0-0 awarded; originally 1-0": a tabela conta vitória do Commune II (é o 0-0 de vitória dada, como o "awarded 0-0 win to" das outras páginas), não empate
 - corrigido — AS Réal x AS Commune II (2005-03-05): "0-0 awarded; originally 1-0": a tabela conta vitória do Commune II (é o 0-0 de vitória dada, como o "awarded 0-0 win to" das outras páginas), não empate
-- decidido fora de campo — AS Sigui AS Biton (2005-01-09): awarded 0-1; originally 2-1;
+- decidido fora de campo — AS Sigui AS Biton (2005-01-09): awarded 0-1; originally 2-1; Sigui fielded ineligible player
 - W.O./pontos para o visitante — Débo Club AS Commune II (2005-02-06): vitória dada ao Commune II, sem gols
 - W.O./pontos para o visitante — AS Réal AS Commune II (2005-03-05): vitória dada ao Commune II, sem gols
-- decidido fora de campo — Djoliba AC Débo Club (2005-03-11): awarded 0-1; originally 3-1;
+- decidido fora de campo — Djoliba AC Débo Club (2005-03-11): awarded 0-1; originally 3-1; Djoliba fielded ineligible player
 - decidido fora de campo — Djoliba AC AS Nianan (2005-03-15): awarded 0-2; originally 3-2; Djoliba fielded ineligible player
 - abandonado/suspenso, sem valer — USFAS AS Commune II (2005-04-03): abandoned at 1-0 in 45' due to darkness
 - W.O./pontos para o visitante — Débo Club AS Sigui (2005-09-04)
@@ -308,8 +308,8 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 ### 2007
 
-- W.O./pontos para o mandante — AS Nianan CS Duguwolofila (2007-02-04): awarded 0-0 win to Nianan; originally
-- W.O./pontos para o visitante — CS Duguwolofila CO Bamako (2007-02-11): awarded 0-0 win to COB; originally
+- W.O./pontos para o mandante — AS Nianan CS Duguwolofila (2007-02-04): awarded 0-0 win to Nianan; originally 1-2; Duguwolofila fielded ineligible players
+- W.O./pontos para o visitante — CS Duguwolofila CO Bamako (2007-02-11): awarded 0-0 win to COB; originally 1-1; Duguwolofila fielded ineligible players
 
 ### 2007/08
 
@@ -324,19 +324,18 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - data diferente no ogol — USFAS x AS Bamako: RSSSF 2009-04-15, ogol 2009-04-11; fica a da RSSSF
 - data diferente no ogol — USFAS x Djoliba AC: RSSSF 2009-05-07, ogol 2009-05-02; fica a da RSSSF
 - data diferente no ogol — Stade Malien de Sikasso x Stade Malien: RSSSF 2009-05-07, ogol 2009-05-02; fica a da RSSSF
-- decidido fora de campo — Al-Farouk AS Bakaridjan (2009-04-27): awarded 0-2; originally 1-1;
+- decidido fora de campo — Al-Farouk AS Bakaridjan (2009-04-27): awarded 0-2; originally 1-1; Al-Farouk fielded ineligible player
 
 ### 2009/10
 
-- Na rodada 14 só o Onze Créateurs, o USFAS e o Djoliba não boicotaram: os outros cinco jogos foram dados como derrota para os dois ("awarded 0-2 losses against both clubs"). A tabela conta os 2 gols sofridos de cada lado; o pacote, sem placar, não conta gols nesses jogos (as linhas de gols sofridos dos dez clubes ficam com 2 a menos). O AS Police x ASKO da rodada 21 está como "drw" (empate sem placar) e fica de fora.
+- Na rodada 14 só o Onze Créateurs, o USFAS e o Djoliba não boicotaram: os outros cinco jogos foram dados como derrota para os dois ("awarded 0-2 losses against both clubs"). A tabela conta os 2 gols sofridos de cada lado; o pacote, sem placar, não conta gols nesses jogos (as linhas de gols sofridos dos dez clubes ficam com 2 a menos). O AS Police x ASKO da rodada 21 está como "drw" (empate sem placar) e entra como empate sem placar (resultado especial "emp", RC5-084).
 - ogol: 179 jogos casados (edição 13090 do ogol, 182 jogos)
 - tabela publicada x jogos — mali2010:26: Stade Malien tabela [26, 20, 1, 5, 48, 17] jogos [26, 20, 1, 5, 48, 15] — a Wikipédia traz [26, 20, 2, 4, 48, 17]
 - tabela publicada x jogos — mali2010:26: Centre Salif Keita tabela [26, 14, 4, 8, 31, 21] jogos [26, 14, 4, 8, 31, 19] — a Wikipédia traz [26, 14, 5, 7, 31, 21]
 - tabela publicada x jogos — mali2010:26: CO Bamako tabela [26, 12, 3, 11, 33, 29] jogos [26, 12, 3, 11, 33, 27] — a Wikipédia traz [26, 12, 4, 10, 33, 29]
 - tabela publicada x jogos — mali2010:26: Jeanne d'Arc FC tabela [26, 11, 4, 11, 32, 29] jogos [26, 11, 4, 11, 32, 27] — a Wikipédia traz [26, 11, 5, 10, 32, 29]
 - tabela publicada x jogos — mali2010:26: AS Réal tabela [26, 8, 11, 7, 28, 23] jogos [26, 8, 11, 7, 28, 21] — a Wikipédia traz [26, 8, 12, 6, 28, 23]
-- tabela publicada x jogos — mali2010:26: AS Police tabela [26, 8, 8, 10, 23, 34] jogos [25, 8, 7, 10, 23, 32] — a Wikipédia traz [26, 8, 9, 9, 23, 34]
-- tabela publicada x jogos — mali2010:26: AS Korofina tabela [26, 8, 7, 11, 24, 26] jogos [25, 8, 6, 11, 24, 26] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — mali2010:26: AS Police tabela [26, 8, 8, 10, 23, 34] jogos [26, 8, 8, 10, 23, 32] — a Wikipédia traz [26, 8, 9, 9, 23, 34]
 - tabela publicada x jogos — mali2010:26: CS Duguwolofila tabela [26, 7, 7, 12, 20, 30] jogos [26, 7, 7, 12, 20, 28] — a Wikipédia traz [26, 7, 8, 11, 20, 30]
 - tabela publicada x jogos — mali2010:26: AS Bakaridjan tabela [26, 6, 7, 13, 25, 31] jogos [26, 6, 7, 13, 25, 29] — a Wikipédia traz [26, 6, 8, 12, 25, 31]
 - tabela publicada x jogos — mali2010:26: AS Sigui tabela [26, 5, 6, 15, 19, 45] jogos [26, 5, 6, 15, 19, 43] — a Wikipédia traz [26, 5, 7, 14, 19, 45]
@@ -392,7 +391,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 
 ### 2013/14
 
-- decidido fora de campo — Onze Créateurs Djoliba AC (2013-11-30): awarded 2-0; abandoned at 0-0 in
+- decidido fora de campo — Onze Créateurs Djoliba AC (2013-11-30): awarded 2-0; abandoned at 0-0 in 88' due to crowd trouble caused by Djoliba fans
 - decidido fora de campo — Centre Salif Keita Débo Club (2014-02-08): awarded 2-0, originally 0-0
 - abandonado/suspenso, sem valer — Onze Créateurs Débo Club (2014-04-02): abandoned at 3-1 in 65' due to power failure
 
@@ -510,7 +509,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - placar diferente no ogol — AS Black Stars x AS Police (2022-01-08): RSSSF 1-2, ogol 0-2; fica o da RSSSF
 - data diferente no ogol — AS Réal x AS Korofina: RSSSF 2022-05-04, ogol 2022-04-24; fica a da RSSSF
 - abandonado/suspenso, sem valer — Onze Créateurs Afrique Football Elite (2022-02-28): abandoned at 0-0 in 48' due to power cut
-- não jogado — USFAS CO Bamako (2022-04-04): not played due to boycot referees aggrieved
+- não jogado — USFAS CO Bamako (2022-04-04): not played due to boycot referees aggrieved by the aggression of USFAS supporters towards the referees in round 17
 - abandonado/suspenso, sem valer — AS Police Afrique Football Elite (2022-04-28): abandoned at 0-0 in 51' due to power cut
 - abandonado/suspenso, sem valer — CO Bamako Afrique Football Elite (2022-05-20): abandoned at 0-0 in 74' due to power cut
 
@@ -537,7 +536,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - placar diferente no ogol — Stade Malien x US Bougouba (2024-05-09): RSSSF 1-0, ogol 0-0; fica o da RSSSF
 - W.O./pontos para o visitante — AS Bakaridjan AS Korofina (2023-11-02): awarded 0-0 win to ASKO; originally 0-0
 - W.O./pontos para o mandante — AS Korofina AS Police (2023-11-11): awarded 0-0 win to ASKO; originally 0-1
-- W.O./pontos para o visitante — Stade Malien AS Black Stars (2023-12-26): awarded 0-0 win to Black Stars; abandoned at 0-0
+- W.O./pontos para o visitante — Stade Malien AS Black Stars (2023-12-26): awarded 0-0 win to Black Stars; abandoned at 0-0 in injury time with Black Stars to take a penalty
 - decidido fora de campo — AS Black Stars 2-1 Afrique Football Elite (2024-02-09): possibly later awarded 2-0
 
 ### 2024/25

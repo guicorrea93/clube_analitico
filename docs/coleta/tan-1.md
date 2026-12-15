@@ -51,11 +51,11 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 | 1999 | 16 | 236 (236) | 503 | 0 | 1 / 0 | Mtibwa Sugar | pontos corridos |
 | 2000 | 20 | 133 (133) | 305 | 0 | 0 / 0 | Mtibwa Sugar | jogos incompletos (três jogos dos grupos sem resultado na página) |
 | 2001 | 24 | 273 (273) | 600 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
-| 2002 | 24 | 148 (148) | 302 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
-| 2003 | 24 | 127 (127) | 242 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
+| 2002 | 24 | 156 (156) | 302 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
+| 2003 | 24 | 132 (132) | 242 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
 | 2004 | 20 | 165 (165) | 229 | 101 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
 | 2005 | 16 | 195 (195) | 421 | 215 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
-| 2006 | 16 | 161 (161) | 375 | 2 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
+| 2006 | 16 | 164 (164) | 375 | 2 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
 | 2007 | 13 | 57 (57) | 121 | 80 | 5 / 0 | Simba | 3 grupos + fase final + mata-mata |
 | 2007/08 | 14 | 183 (183) | 345 | 256 | 1 / 0 | Young Africans | pontos corridos |
 | 2008/09 | 12 | 134 (134) | 318 | 133 | 1 / 0 | Young Africans | pontos corridos |
@@ -260,9 +260,9 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Kariakoo Arusha FC (1999-07-24): awarded 2-0, AFC dns
 - decidido fora de campo — Arusha FC Lipuli (1999-08-02): awarded 2-0, Lipuli dns
 - decidido fora de campo — Tukuyu Stars Milambo (1999-08-04): awarded 2-0
-- decidido fora de campo — Simba Pamba (1999-08-21): awarded 2-0; abandoned in 26' after Pamba
+- decidido fora de campo — Simba Pamba (1999-08-21): awarded 2-0; abandoned in 26' after Pamba disputed a penalty given to Simba
 - decidido fora de campo — Tanzania Prisons Pamba (1999-09-03): awarded 2-0; Pamba dns
-- decidido fora de campo — Mtibwa Sugar Simba (1999-09-11): awarded 2-0; abandoned in 38' when 2 Simba
+- decidido fora de campo — Mtibwa Sugar Simba (1999-09-11): awarded 2-0; abandoned in 38' when 2 Simba players refused to leave after seeing red
 - decidido fora de campo — Tanzania Prisons Kariakoo (1999-09-11): abandonado aos 78' com 2-0
 - decidido fora de campo — Tanzania Prisons Milambo (1999-09-18): awarded 2-0
 
@@ -292,8 +292,8 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Bandari Arusha FC (2001-03-03): awarded 2-0 in April
 - anulado — Tanzania Prisons 6-0 Kagera Stars (2001-03-07): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - abandonado/suspenso, sem valer — Mtibwa Sugar Nazareth (2001-03-07): abd at 0-0 in 58' due to rain
-- anulado — CDA Dodoma Kagera Stars (2001-03-10): awarded 2-0; abd at 0-1 in 70', four; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- anulado — Moro United 2-1 Reli Morogoro (2001-03-10): Kagera players sent off - annulled]
+- anulado — CDA Dodoma Kagera Stars (2001-03-10): awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- anulado — Moro United 2-1 Reli Morogoro (2001-03-10)
 - decidido fora de campo — Mji Mpwapwa Milambo (2001-03-10): abd at 4-1, awarded 2-0 (inferred)
 - anulado — Young Africans 4-0 Kagera Stars (2001-03-15): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — Arusha FC Milambo (2001-03-15): Milambo dns, awarded 2-0
@@ -328,7 +328,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - jogos incompletos (faltam resultados da 1ª fase e três do "Super 8")
 - campeão diferente na Wikipédia: Simba (RSSSF: Young Africans)
-- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-05-19): by 1 goal]  [lt
+- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-04-27): by 1 goal]  [lt
 - W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): by 1 goal]  [bt
 - W.O./pontos para o mandante — Arusha FC Nazareth (2002-05-08): bt
 - W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): by 1 goal]  [bt
@@ -459,20 +459,20 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 ### 2007
 
 - mini-liga de transição ("Ligi Ndogo") antes da mudança para temporadas de duas metades; a final (Simba x Young Africans, 1-1 e pênaltis) deu as vagas da CAF de 2008
-- decidido fora de campo — Simba Ashanti United (2007-04-21): awarded 0-2; abandoned in 42'
+- decidido fora de campo — Simba Ashanti United (2007-04-21): awarded 0-2; abandoned in 42' after crowd trouble
 - W.O./pontos para o mandante — JKT Tanzania Pan African (2007-05-02): bt
 
 ### 2007/08
 
 - ogol: 180 jogos casados (edição 53179 do ogol, 182 jogos)
-- decidido fora de campo — Simba Coastal Union (2008-01-27): awarded 0-2; originally 2-1, Nico Nyagawa 26, Musa Hassam 49;           Simba fielded suspended Uhuru Selemani 37]                         players
+- decidido fora de campo — Simba Coastal Union (2008-01-27): awarded 0-2; originally 2-1, Simba fielded suspended Uhuru Selemani 37]                         players
 - abandonado/suspenso, sem valer — Manyema Rangers Young Africans (2008-04-09): abandoned at 1-3 in 67'
 
 ### 2008/09
 
 - ogol: 132 jogos casados (edição 53177 do ogol, 132 jogos)
-- abandonado/suspenso, sem valer — Tanzania Prisons Kagera Sugar (2009-03-24): abandoned at 1-1 in 30' due
-- abandonado/suspenso, sem valer — Polisi Dodoma Young Africans (2009-04-11): abandoned at 0-1 in 70'
+- abandonado/suspenso, sem valer — Tanzania Prisons Kagera Sugar (2009-03-24): abandoned at 1-1 in 30' due to waterlogged pitch
+- abandonado/suspenso, sem valer — Polisi Dodoma Young Africans (2009-04-11): abandoned at 0-1 in 70' due to rain
 
 ### 2009/10
 
@@ -518,7 +518,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - ogol: 240 jogos casados (edição 92221 do ogol, 240 jogos)
 - placar diferente no ogol — Kagera Sugar x Coastal Union (2016-03-13): RSSSF 3-0, ogol 4-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — Mtibwa Sugar Stand United (2016-01-30): abandoned at 1-0 due to heavy rain
-- decidido fora de campo — Mbeya City Azam (2016-02-20): awarded 3-0; originally 0-3, Azam fielded
+- decidido fora de campo — Mbeya City Azam (2016-02-20): awarded 3-0; originally 0-3, Azam fielded suspended player
 
 ### 2016/17
 
@@ -562,7 +562,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 ### 2019/20
 
 - ogol: 342 jogos casados (edição 145642 do ogol, 380 jogos)
-- decidido fora de campo — Ruvu Shooting Tanzania Prisons (2020-02-11): awarded 0-3; Ruvu failed to provide
+- decidido fora de campo — Ruvu Shooting Tanzania Prisons (2020-02-11): awarded 0-3; Ruvu failed to provide ambulance
 - abandonado/suspenso, sem valer — KMC JKT Tanzania (2020-03-04): abandoned at 0-0 in 11' due to waterlogged pitch
 - abandonado/suspenso, sem valer — Polisi Tanzania Mtibwa Sugar (2020-03-10): abandoned at 0-0 due to rain
 

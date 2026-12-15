@@ -69,6 +69,8 @@ class Jogo:
     gm_of: int | None = None   # placar oficial quando difere do jogado (tribunal: "Awarded 2-0", "won the points (0-1)")
     gv_of: int | None = None
     ano_fixo: bool = False     # a página escreve o ano ("[Oct 18, 2020]"): o acerta_anos não mexe
+    gc_perdedor: int | None = None   # gols que a tabela conta contra o perdedor quando diferem do placar dado ao vencedor
+    # (civ-1: "awarded 2-0 to the winners and 0-5 against the losers")
 
 
 @dataclass
@@ -83,7 +85,7 @@ class Tabela:
 # ------------------------------------------------------------------------------------------------ padrões
 
 _PLACAR = r"(?P<gm>\d{1,2})\s*[-:]\s*(?P<gv>\d{1,2})"
-_ESPECIAL = r"(?P<esp>wp\s*[-:]\s*[l1]p|[l1]p\s*[-:]\s*wp|lw\s*[-:]\s*wp|wp\s*[-:]\s*lw|void|frib|w\s*[-:]\s*l|l\s*[-:]\s*w|\+\s*[-:]\s*-|-\s*[-:]\s*\+|w/o|awd\.?|n/p|abd\.?|susp\.?|ann\.?|canc\.?|p\s*[-:]\s*p|\?\s*[-:]\s*\?)"
+_ESPECIAL = r"(?P<esp>(?-i:drw|tie|draw)(?=\s)|wp\s*[-:]\s*[l1]p|[l1]p\s*[-:]\s*wp|lw\s*[-:]\s*wp|wp\s*[-:]\s*lw|void|frib|w\s*[-:]\s*l|l\s*[-:]\s*w|\+\s*[-:]\s*-|-\s*[-:]\s*\+|w/o|awd\.?|n/p|abd\.?|susp\.?|ann\.?|canc\.?|p\s*[-:]\s*p|\?\s*[-:]\s*\?)"
 # "Atlanta   3-3  San Lorenzo  [at Boca]"; "Racing Club 1:1 Belgrano"; "Estudiantes  wp-lp  Reformer"
 _JOGO = re.compile(rf"^(?P<a>\S.*?)(?:\s+|(?<=\)))(?:(?P<wl1>(?-i:wp|lp))\s+(?=\d))?(?:\[(?P<pk_m>\d{{1,2}})\]\s*)?(?:{_PLACAR}|{_ESPECIAL})(?:\s*\[(?P<pk_v>\d{{1,2}})\])?(?:\s+(?P<wl2>(?-i:wp|lp))\b)?(?P<x>\s*\(?(?:aet|a\.e\.t\.|et|pror\.?)\)?(?:\s*,?\s*(?:PK|pen\.?)\s*\d{{1,2}}\s*[-:]\s*\d{{1,2}})?)?(?:\s+awd\.?\s+(?P<awd_m>\d{{1,2}})\s*[-:]\s*(?P<awd_v>\d{{1,2}}))?(?:\s+(?P<b>\S.*?))?\s*$", re.I)
 _JOGO_FIM = re.compile(r"^(?P<a>[^\d\s\[(].*?)\s{2,}(?:v\s+)?(?P<b>[^\d\s\[(].*?)\s+"
@@ -278,7 +280,9 @@ def _jogo_base(s: str) -> dict | None:
         esp = esp.replace("1p", "lp")   # "wp-1p": erro de digitação da página
         if esp.startswith("fri"):
             return None   # amistoso citado na página
-        if esp == "void":
+        if esp in ("drw", "tie", "draw"):   # empate sem placar conhecido (RC5-084)
+            especial, gm, gv = "emp", None, None
+        elif esp == "void":
             especial = "anulado"
         elif esp in ("wp-lp", "wp:lp", "w-l", "w:l", "+-", "+:-", "wp-lw", "wp:lw"):
             especial, gm, gv = "wo_m", None, None
@@ -330,6 +334,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     tab: Tabela | None = None
     ult_jogo: Jogo | None = None
     ult_l = -10
+    aberta: Jogo | None = None   # jogo com a nota em aberto ("[" sem "]"): o resto vem à direita das linhas de baixo
+
+    def _aberta(j: Jogo | None) -> bool:
+        return j is not None and j.texto.count("[") > j.texto.count("]")
 
     def fixa_data(md: tuple[int, int, int | None]) -> str | None:
         nonlocal ano, ultimo_mes
@@ -363,8 +371,30 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if tab is not None and re.match(r"^[-=_\s]+$", s):
             continue   # traço dentro da tabela
         tab = None
+        # nota do jogo de cima em aberto e, nesta linha (que não é jogo nem começa com "["), o resto dela à direita:
+        # "   Rodrigue Tahi 88]                  crowd trouble; awarded 0-5 against", "Poule B      for Stade stood]", ou
+        # sozinho, bem recuado: "                                       to Africa]" (civ-1)
+        if _aberta(aberta) and i - aberta.linha <= 4 and not s.startswith("[") and not _jogo(l) and not data_com_texto(s):
+            if (mc := re.match(r"^\s{20,}([^\[\]]+\]?)\s*$", l)):
+                aberta.nota = f"{aberta.nota} {mc.group(1).rstrip(']').strip()}".strip()
+                aberta.texto = f"{aberta.texto} {mc.group(1)}"
+                continue
+            if (mc := re.match(r"^(\s*\S.*\S)\s{8,}(\S[^\[\]]*?\]?)\s*$", l)):   # o resto vem depois da última lacuna
+                aberta.nota = f"{aberta.nota} {mc.group(2).rstrip(']').strip()}".strip()
+                aberta.texto = f"{aberta.texto} {mc.group(2)}"
+                esq = mc.group(1).strip()
+                if esq.endswith("]") and "[" not in esq and ult_jogo is not None and ult_jogo.gols_texto:
+                    ult_jogo.gols_texto = f"{ult_jogo.gols_texto} {esq.rstrip(']').strip()}"   # autores que continuam
+                    ult_l = i
+                    continue
+                l, s = mc.group(1), esq
         # (cabeçalho de data logo abaixo dos autores, "[Oct 28, replay of match Sep 16]", é data do jogo de baixo, não nota)
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not data_com_texto(s):
+            if _aberta(aberta) and (mc := re.match(r"^(\s*\[.*?\S)\s{6,}(\S.*?)\s*$", l)) and "[" not in mc.group(2):
+                aberta.nota = f"{aberta.nota} {mc.group(2).rstrip(']').strip()}".strip()
+                aberta.texto = f"{aberta.texto} {mc.group(2)}"
+                fecha = "" if mc.group(1).endswith("]") else "]"
+                l, s = mc.group(1) + fecha, mc.group(1).strip() + fecha
             if _NOTA_KW.search(s):
                 ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
                 ult_l = i
@@ -417,9 +447,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             # página em duas colunas: "[Jun 16]        Police players, awarded 2-0 to Bandari?]" é a data dos jogos de baixo
             # e, à direita, o fim da nota do jogo de cima, que ficou com o "[" aberto (RC5-087)
             resto = s[s.index("]") + 1:].strip() if "]" in s else ""
-            if resto.endswith("]") and ult_jogo is not None and ult_jogo.texto.count("[") > ult_jogo.texto.count("]"):
-                ult_jogo.nota = f"{ult_jogo.nota} {resto.rstrip(']').strip()}".strip()
-                ult_jogo.texto = f"{ult_jogo.texto} {resto}"
+            alvo = aberta if _aberta(aberta) else ult_jogo
+            if resto.endswith("]") and _aberta(alvo):
+                alvo.nota = f"{alvo.nota} {resto.rstrip(']').strip()}".strip()
+                alvo.texto = f"{alvo.texto} {resto}"
             continue
         if (rd := rotulo_com_data(s)) and not _jogo(l):   # "First leg [Mar 2]": a data vale para os jogos de baixo
             data = fixa_data(rd[1])
@@ -436,10 +467,18 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", ""
             fixo = bool(d and d.endswith("!"))
             d = d.rstrip("!") if d else d
+            # página em duas colunas: "Sabé  0-0 Séwé   awarded 0-5 against Stade but for Bingerville" é o meio da nota
+            # do jogo de cima ("Stade awd Bingerville [abandoned at 0-2 ...; match"), não nota deste jogo (civ-1)
+            if j["nota"] and "[" not in s and _aberta(aberta) and i - aberta.linha <= 3:
+                aberta.nota = f"{aberta.nota} {j['nota'].rstrip(']').strip()}".strip()
+                aberta.texto = f"{aberta.texto} {j['nota']}"
+                j["nota"] = ""
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s, ano_fixo=fixo)
             jogos.append(ult_jogo)
             ult_l = i
+            if _aberta(ult_jogo):
+                aberta = ult_jogo
             continue
         # outra linha: título de seção (curto) ou texto
         if len(s) < 100 and not s.startswith("."):
@@ -650,9 +689,10 @@ def _continuados(jogos: list[Jogo]) -> None:
     """Jogo suspenso e continuado depois aparece duas vezes na página: fica a linha da continuação (placar final),
     com a nota da suspensão; a primeira vira "duplicado" e sai."""
     for i, j in enumerate(jogos):
-        if not re.search(r"suspend|interrupt|abandon", j.nota, re.I) or j.gm_of is not None:
-            continue
-        continuado = re.search(r"continu|resum|complet|finished on|played on", j.nota, re.I)
+        if not re.search(r"suspend|interrupt|abandon", j.nota, re.I) or j.gm_of is not None or j.especial == "awd":
+            continue   # (decidido fora de campo: não foi jogado de novo)
+        continuado = re.search(r"continu|resum|complet|finished on|played on", j.nota, re.I) and \
+            not re.search(r"(refus\w*|declined|unable|failed|not|n't) (to )?continu", j.nota, re.I)   # "refused to continue"
         for k in jogos[i + 1:i + 400]:
             if k.mandante == j.mandante and k.visitante == j.visitante and k.especial != "duplicado":
                 if continuado:   # a segunda linha traz o placar final do mesmo jogo
@@ -679,6 +719,29 @@ def oficial(j: Jogo) -> None:
     if m:
         j.especial = "wo_m" if m.group(1).lower().startswith("wp") else "wo_v"
         return
+    # derrota para os dois ("awarded a 0-0 loss against them", "awarded 0-3 against both clubs"): sem placar; a tabela
+    # conta um jogo e uma derrota para cada (cmr-1 2014)
+    if re.search(r"\bagainst (both|them)\b", j.nota, re.I) and re.search(r"award|loss", j.nota, re.I):
+        j.especial, j.gm_of, j.gv_of = "awd", None, None
+        if j.gm is not None:
+            j.nota = f"placar em campo {j.gm}-{j.gv}; {j.nota}"
+            j.gm = j.gv = None
+        return
+    for rx in (r"(\d{1,2})\s*-\s*(\d{1,2})\s+(?:win\s+)?(?:\([^)]*\)\s+)?to\s+([A-Z][\w'.-]+(?: [A-Z][\w'.-]+)?)",
+               r"for\s+([A-Z][\w'.-]+(?: [A-Z][\w'.-]+)?)\s+as\s+an?\s+(\d{1,2})\s*-\s*(\d{1,2})\s+win"):
+        m = re.search(rx, j.nota)
+        if not m or not re.search(r"award|won|given", j.nota, re.I):
+            continue
+        g = m.groups()
+        quem, a, b = (g[2], int(g[0]), int(g[1])) if g[0].isdigit() else (g[0], int(g[1]), int(g[2]))
+        q = chave(quem).split()
+        casa = bool(q) and q[0] in chave(j.mandante).split()
+        fora = bool(q) and q[0] in chave(j.visitante).split()
+        if casa != fora and a != b:
+            j.gm_of, j.gv_of = (max(a, b), min(a, b)) if casa else (min(a, b), max(a, b))
+            if not j.especial:
+                j.especial = "awd"
+            return
     m = re.search(r"(?:awarded|won the points|points? (?:were )?given|result(?:ed)? (?:as|in)|declared)\D{0,30}?\(?(\d{1,2})\s*[-:]\s*(\d{1,2})\)?",
                   j.nota, re.I)
     if m:

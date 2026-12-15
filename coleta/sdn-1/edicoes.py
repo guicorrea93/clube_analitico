@@ -93,6 +93,9 @@ _POR = {e.temporada: e for e in EDICOES}
 for _x in EDICOES:
     if not _x.trechos:
         _x.obs = "a RSSSF só traz o campeão (e o vice, quando a lista o dá)"
+# 1988: as Wikipédias dão outro campeão (D-44: fica a RSSSF, com a nota; RC5-104)
+_POR["1988"].obs += ("; as Wikipédias en, fr e ar dão o Al-Mawrada (Al-Mourada) campeão; aqui vale a RSSSF (Al-Hilal "
+                     "de Omdurman, com o Al-Merreikh vice), decisão D-44")
 
 # ------------------------------------------------------------------------------------------------ fonte de cada período
 # 1992 a 1994 e 1998: só os primeiros colocados ("Top Final Table")

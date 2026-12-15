@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 66, de 1961 a 2026; 37 sem jogos.
-- **Jogos:** 6804 (6751 com placar); **gols:** 13633; **gols com autor:** 1137 (8%); **cartões:** 0.
+- **Jogos:** 6805 (6752 com placar); **gols:** 13636; **gols com autor:** 1137 (8%); **cartões:** 0.
 - **Clubes:** 86; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 675 linhas.
-- **No banco:** sim; **último commit do pacote:** b062091f.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** 1ª divisão camaronesa (hoje Elite One) de 1961 a 2026, como a lista de campeões da RSSSF, sem o campeonato territorial da era colonial e sem as ligas do Camarões anglófono até 1972. Pontos 2-1-0 (vitória, empate, derrota) até 1987/88 e de 1991 a 1994; 3-1-0 em 1988/89, 1989/90 e desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -48,7 +48,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 22.
 - **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2001, 2014, 2015.
 - **Edições sem tabela para conferir** (41): 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1981, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2010/11.
-- **Edições com menos jogos que o esperado:** 2001 (239 de 240).
+- **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 43 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 194 | 71% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 2673 | 95% | 0% | 100% | 0% | 0% | 0% | 21% | 0.0 |
+| 2000s | 11 | 2674 | 95% | 0% | 100% | 0% | 0% | 0% | 21% | 0.0 |
 | 2010s | 10 | 2495 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1399 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -316,8 +316,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: Djerem Bertoua -3
 - 1999: Free Boys Bamenda -6
 - 2000: Union Douala +4
-- 2001: Coton Sport -3
-- 2001: Olympic Mvolyé -3
 - 2001: Dynamo Douala -3
 - 2004: Sable Batié -3
 - 2005: Sahel Maroua -2

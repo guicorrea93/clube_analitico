@@ -140,8 +140,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0022,2000,Fase final,,4,2000-09-20,,DC Motema Pembe,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire00:204,,
 2000-0023,2000,Fase final,,5,,,AS Vita Club,DC Motema Pembe,1,1,,,,,,,RSSSF,rsssf:zaire00:207,,
 2000-0024,2000,Fase final,,5,,,TP Mazembe,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire00:208,,
-2000-0025,2000,Fase final,,6,,,TP Mazembe,DC Motema Pembe,2,0,,,awd,,,,RSSSF,rsssf:zaire00:211,,decidido fora de campo; awarded 2-0; abd at 0-0 when DCMP
-2000-0026,2000,Fase final,,6,,,AS Vita Club,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire00:212,,refused to continue following injury
+2000-0025,2000,Fase final,,6,,,TP Mazembe,DC Motema Pembe,2,0,,,awd,,,,RSSSF,rsssf:zaire00:211,,decidido fora de campo; awarded 2-0; abd at 0-0 when DCMP refused to continue following injury to Mwamba
+2000-0026,2000,Fase final,,6,,,AS Vita Club,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire00:212,,
 2001-0001,2001,Primeira fase,,1,2001-06-19,,DC Motema Pembe,FC Lumière,,,,,abd,,,,RSSSF,rsssf:zaire01:39,,abandonado ou suspenso; não vale na tabela; abd at 1-0 in 76'; annulled?
 2001-0002,2001,Primeira fase,,,2001-07-29,,AS Vita Club,FC Lumière,,,,,n/p,,,,RSSSF,rsssf:zaire01:41,,
 2001-0003,2001,Primeira fase,,,,,DC Motema Pembe,FC Lumière,5,0,,,,,,,RSSSF,rsssf:zaire01:43,,
@@ -175,7 +175,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0031,2001,Semifinal,,6,2001-09-30,,DC Motema Pembe,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire01:155,,
 2001-0032,2001,Semifinal,,6,2001-10-11,,TP Mazembe,IC Onatra,0,0,,,,,,,RSSSF,rsssf:zaire01:157,,
 2001-0033,2001,Semifinal,,6,2001-10-14,,IC Onatra,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire01:161,,
-2001-0034,2001,Semifinal,,6,2001-10-14,,FC Saint-Eloi Lupopo,DC Motema Pembe,,,,,awd,,,,RSSSF,rsssf:zaire01:163,"the match was originally scheduled for Oct 14, but DCMP had asked for it",
+2001-0034,2001,Semifinal,,6,2001-10-14,,FC Saint-Eloi Lupopo,DC Motema Pembe,,,,,awd,,,,RSSSF,rsssf:zaire01:163,"the match was originally scheduled for Oct 14, but DCMP had asked for it",decidido fora de campo
 2001-0035,2001,Final,,6,2001-10-28,,FC Saint-Eloi Lupopo,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire01:177,,
 2001-0036,2001,Final,,6,2001-10-28,,TP Mazembe,FC Saint-Eloi Lupopo,3,1,,,,,,,RSSSF,rsssf:zaire01:180,,
 2002-0001,2002,Fase final,,1,2002-06-16,,AS Makinku,AS Saint-Luc,,,,,wo,,,,RSSSF,rsssf:zaire02:64,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
@@ -207,7 +207,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0027,2002,Fase final,,,2002-10-02,,AS Makinku,AS Vita Club,1,7,,,,,,,RSSSF,rsssf:zaire02:123,,
 2002-0028,2002,Fase final,,,2002-10-08,,AS Saint-Luc,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire02:125,,
 2002-0029,2002,Fase final,,,2002-10-22,,AS Vita Club,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire02:127,,
-2002-0030,2002,Fase final,,,2002-10-26,,TP Mazembe,AS Saint-Luc,2,0,,,awd,,,,RSSSF,rsssf:zaire02:129,,placar em campo 4-0; originally awarded 2-0 on Oct 23 as
+2002-0030,2002,Fase final,,,2002-10-26,,TP Mazembe,AS Saint-Luc,2,0,,,awd,,,,RSSSF,rsssf:zaire02:129,,placar em campo 4-0; originally awarded 2-0 on Oct 23 as St. Luc dns but LINAFOOT ordered replay
 2003-0001,2003,Primeira fase,,,2003-07-13,,SC Cilu,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire03:21,,
 2003-0002,2003,Primeira fase,,,2003-07-15,,AS Vita Club,CS Matiti Mabe,6,0,,,,,,,RSSSF,rsssf:zaire03:23,,
 2003-0003,2003,Primeira fase,,,2003-07-18,,SC Cilu,CS Matiti Mabe,5,1,,,,,,,RSSSF,rsssf:zaire03:25,,
@@ -216,8 +216,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0006,2003,Primeira fase,,,2003-07-13,,SM Sanga Balende,AS Saint-Luc,0,0,,,,,,,RSSSF,rsssf:zaire03:42,,
 2003-0007,2003,Primeira fase,,,2003-07-16,,FC Saint-Eloi Lupopo,SM Sanga Balende,3,0,,,,,,,RSSSF,rsssf:zaire03:44,,
 2003-0008,2003,Primeira fase,,,2003-07-18,,AS Saint-Luc,FC Saint-Eloi Lupopo,2,3,,,,,,,RSSSF,rsssf:zaire03:46,,
-2003-0009,2003,Primeira fase,,,2003-07-20,,SM Sanga Balende,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire03:48,,abandoned at 1-1; result apparently
-2003-0010,2003,Primeira fase,,,2003-07-20,,FC Saint-Eloi Lupopo,AS Saint-Luc,,,,,abd,,,,RSSSF,rsssf:zaire03:50,,abandonado ou suspenso com 3-0; não vale na tabela; responsible for abandonment]
+2003-0009,2003,Primeira fase,,,2003-07-20,,SM Sanga Balende,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire03:48,,abandoned at 1-1; result apparently stood although Sanga Balende were responsible for abandonment
+2003-0010,2003,Primeira fase,,,2003-07-22,,FC Saint-Eloi Lupopo,AS Saint-Luc,3,0,,,,,,,RSSSF,rsssf:zaire03:50,,
 2003-0011,2003,Primeira fase,,,2003-07-24,,AS Saint-Luc,SM Sanga Balende,,,,,wo,,,,RSSSF,rsssf:zaire03:52,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
 2003-0012,2003,Primeira fase,,,2003-07-13,,AC Dynamique,TS Malekesa,,,,,n/p,,,,RSSSF,rsssf:zaire03:62,,forfait Dynamique due to transportation problems
 2003-0013,2003,Primeira fase,,,2003-07-13,,OC Bukavu Dawa,US Bankin,4,0,,,,,,,RSSSF,rsssf:zaire03:63,,
@@ -230,24 +230,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0020,2003,Segunda fase,,1,2003-08-17,,AS Saint-Luc,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire03:102,,
 2003-0021,2003,Segunda fase,,1,2003-08-17,,TS Malekesa,OC Bukavu Dawa,1,2,,,,,,,RSSSF,rsssf:zaire03:103,,
 2003-0022,2003,Segunda fase,,2,2003-08-31,,FC Saint-Eloi Lupopo,AS Vita Club,1,0,,,,,,,RSSSF,rsssf:zaire03:106,,
-2003-0023,2003,Segunda fase,,2,2003-08-31,,SC Cilu,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire03:108,,decidido fora de campo; awarded 3-0; originally 0-0; Malekesa
-2003-0024,2003,Segunda fase,,2,2003-08-31,,AS Saint-Luc,OC Bukavu Dawa,1,0,,,,,,,RSSSF,rsssf:zaire03:109,,fielded ineligible player (Bakongolia)]
+2003-0023,2003,Segunda fase,,2,2003-08-31,,SC Cilu,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire03:108,,decidido fora de campo; awarded 3-0; originally 0-0; Malekesa fielded ineligible player (Bakongolia)
+2003-0024,2003,Segunda fase,,2,2003-08-31,,AS Saint-Luc,OC Bukavu Dawa,1,0,,,,,,,RSSSF,rsssf:zaire03:109,,
 2003-0025,2003,Segunda fase,,3,2003-09-07,,AS Vita Club,TS Malekesa,2,0,,,,,,,RSSSF,rsssf:zaire03:113,,
 2003-0026,2003,Segunda fase,,3,2003-09-07,,FC Saint-Eloi Lupopo,OC Bukavu Dawa,2,0,,,,,,,RSSSF,rsssf:zaire03:115,,
 2003-0027,2003,Segunda fase,,3,2003-09-07,,SC Cilu,AS Saint-Luc,1,0,,,,,,,RSSSF,rsssf:zaire03:116,,
 2003-0028,2003,Segunda fase,,4,2003-09-14,,AS Vita Club,AS Saint-Luc,3,0,,,,,,,RSSSF,rsssf:zaire03:120,,
 2003-0029,2003,Segunda fase,,4,2003-09-17,,OC Bukavu Dawa,SC Cilu,2,0,,,,,,,RSSSF,rsssf:zaire03:123,,also reported 1-0
-2003-0030,2003,Segunda fase,,4,2003-09-17,,TS Malekesa,FC Saint-Eloi Lupopo,0,3,,,awd,Kinshasa; awarded 0-3; originally 1-1;,,,RSSSF,rsssf:zaire03:124,Yanga 36; Eale 18,decidido fora de campo; at Kinshasa; awarded 0-3; originally 1-1;
+2003-0030,2003,Segunda fase,,4,2003-09-17,,TS Malekesa,FC Saint-Eloi Lupopo,0,3,,,awd,Kinshasa; awarded 0-3; originally 1-1;,,,RSSSF,rsssf:zaire03:124,Yanga 36; Eale 18,decidido fora de campo; at Kinshasa; awarded 0-3; originally 1-1; Malekesa fielded ineligible player (Bakongolia)
 2003-0031,2003,Segunda fase,,5,2003-09-21,,OC Bukavu Dawa,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire03:128,,
 2003-0032,2003,Segunda fase,,5,2003-09-21,,SC Cilu,FC Saint-Eloi Lupopo,3,0,,,awd,,,,RSSSF,rsssf:zaire03:130,Mampuya 84pen; Patrice Mungunu 56,decidido fora de campo; awarded 3-0; originally 1-1; at the end of the
-2003-0033,2003,Segunda fase,,5,2003-09-21,,TS Malekesa,AS Saint-Luc,0,3,,,awd,Kinshasa; awarded 0-3; originally 2-3;,,,RSSSF,rsssf:zaire03:132,,decidido fora de campo; at Kinshasa; awarded 0-3; originally 2-3;
+2003-0033,2003,Segunda fase,,5,2003-09-21,,TS Malekesa,AS Saint-Luc,0,3,,,awd,Kinshasa; awarded 0-3; originally 2-3;,,,RSSSF,rsssf:zaire03:132,,decidido fora de campo; at Kinshasa; awarded 0-3; originally 2-3; Malekesa fielded ineligible player (Bakongolia)
 2003-0034,2003,Segunda fase,,6,2003-09-28,,AS Vita Club,FC Saint-Eloi Lupopo,2,0,,,,,,,RSSSF,rsssf:zaire03:136,,
 2003-0035,2003,Segunda fase,,6,2003-09-28,,TS Malekesa,SC Cilu,0,3,,,awd,,,,RSSSF,rsssf:zaire03:138,,decidido fora de campo; awarded 0-3; originally 2-1; Malekesa fielded ineligible player (Bakongolia)
 2003-0036,2003,Segunda fase,,6,2003-10-01,,OC Bukavu Dawa,AS Saint-Luc,3,0,,,awd,,,,RSSSF,rsssf:zaire03:140,,decidido fora de campo; awarded 3-0; St Luc did not show
 2003-0037,2003,Segunda fase,,7,2003-10-05,,OC Bukavu Dawa,TS Malekesa,3,0,,,,,,,RSSSF,rsssf:zaire03:144,,
 2003-0038,2003,Segunda fase,,7,2003-10-19,,SC Cilu,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire03:146,,
-2003-0039,2003,Segunda fase,,7,2003-10-26,,FC Saint-Eloi Lupopo,AS Saint-Luc,3,0,,,awd,,,,RSSSF,rsssf:zaire03:148,,"decidido fora de campo; awarded 3-0, St Luc suspended; jogo repetido (o primeiro foi suspenso)"
-2003-0040,2003,Segunda fase,,8,2003-10-12,,TS Malekesa,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire03:152,Mayanga Baku 35,decidido fora de campo; awarded 0-3; originally 0-1; Malekesa
+2003-0039,2003,Segunda fase,,7,2003-10-26,,FC Saint-Eloi Lupopo,AS Saint-Luc,3,0,,,awd,,,,RSSSF,rsssf:zaire03:148,,"decidido fora de campo; awarded 3-0, St Luc suspended"
+2003-0040,2003,Segunda fase,,8,2003-10-12,,TS Malekesa,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire03:152,Mayanga Baku 35,decidido fora de campo; awarded 0-3; originally 0-1; Malekesa fielded ineligible player (Bakongolia)
 2003-0041,2003,Segunda fase,,8,2003-10-19,,OC Bukavu Dawa,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire03:155,,"also reported 0-1, 1-0"
 2003-0042,2003,Segunda fase,,8,2003-10-19,,AS Saint-Luc,SC Cilu,0,3,,,awd,,,,RSSSF,rsssf:zaire03:156,,decidido fora de campo; awarded 0-3
 2003-0043,2003,Segunda fase,,9,2003-11-09,,AS Saint-Luc,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire03:160,,decidido fora de campo; awarded 0-3
@@ -290,9 +290,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0032,2004,Segunda fase,,,2004-07-31,,AS Vita Club,AC Capaco,2,0,,,,,,,RSSSF,rsssf:zaire04:162,,
 2004-0033,2004,Segunda fase,,,2004-07-31,,FC Saint-Eloi Lupopo,SC Cilu,1,0,,,,,,,RSSSF,rsssf:zaire04:164,,
 2004-0034,2004,Segunda fase,,,2004-08-03,,AS Vita Club,SC Cilu,1,1,,,,,,,RSSSF,rsssf:zaire04:166,,
-2004-0035,2004,Segunda fase,,,2004-08-03,,FC Saint-Eloi Lupopo,AC Capaco,2,0,,,awd,,,,RSSSF,rsssf:zaire04:168,,decidido fora de campo; awarded 2-0; abandoned at 1-1 (or 2-1) when
-2004-0036,2004,Segunda fase,,,2004-08-03,,AC Capaco,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire04:170,,for off-side (scored after he had whistled)
-2004-0037,2004,Segunda fase,,,2004-08-03,,SC Cilu,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire04:171,,and then changed his mind (!) and gave the
+2004-0035,2004,Segunda fase,,,2004-08-03,,FC Saint-Eloi Lupopo,AC Capaco,2,0,,,awd,,,,RSSSF,rsssf:zaire04:168,,decidido fora de campo; awarded 2-0; abandoned at 1-1 (or 2-1) when referee first disallowed Lupopo's 2nd goal for off-side (scored after he had whistled) and then changed his mind (!) and gave the goal under protests of Capaco who walked off
+2004-0036,2004,Segunda fase,,,2004-08-05,,AC Capaco,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire04:170,,
+2004-0037,2004,Segunda fase,,,2004-08-05,,SC Cilu,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire04:171,,
 2004-0038,2004,Segunda fase,,,2004-08-08,,SC Cilu,AC Capaco,4,0,,,,,,,RSSSF,rsssf:zaire04:173,,
 2004-0039,2004,Segunda fase,,,2004-08-08,,AS Vita Club,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire04:174,,
 2004-0040,2004,Fase final,,1,2004-09-12,,FC Saint-Eloi Lupopo,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire04:196,,
@@ -483,7 +483,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0047,2006/07,Fase final,,2,2007-05-08,,AS Vita Club,DC Virunga,2,1,,,,,,,RSSSF,rsssf:zaire07:277,,
 2006-07-0048,2006/07,Fase final,,2,2007-07-08,,AS Kabasha,TP Mazembe,1,2,,,,,,,RSSSF,rsssf:zaire07:280,,
 2006-07-0049,2006/07,Fase final,,3,2007-05-13,,DC Motema Pembe,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire07:286,,
-2006-07-0050,2006/07,Fase final,,3,2007-05-13,,AS Kabasha,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire07:288,"Taddi Amisi 45, Djuma 55;         Kabasha fielded ineligible Kabengele 34","decidido fora de campo; awarded 0-3; originally 2-1,"
+2006-07-0050,2006/07,Fase final,,3,2007-05-13,,AS Kabasha,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire07:288,"Taddi Amisi 45, Djuma 55;","decidido fora de campo; awarded 0-3; originally 2-1, Kabasha fielded ineligible Kabengele 34]                     player Ikuku Ajiribonda"
 2006-07-0051,2006/07,Fase final,,3,2007-05-20,,DC Virunga,SC Cilu,0,1,,,,,,,RSSSF,rsssf:zaire07:292,,
 2006-07-0052,2006/07,Fase final,,4,2007-05-27,,DC Virunga,DC Motema Pembe,1,1,,,,,,,RSSSF,rsssf:zaire07:297,,
 2006-07-0053,2006/07,Fase final,,4,2007-05-27,,SC Cilu,AS Kabasha,0,0,,,,,,,RSSSF,rsssf:zaire07:299,,in Boma
@@ -499,8 +499,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0063,2006/07,Fase final,,7,2007-09-30,,TP Mazembe,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire07:333,,
 2006-07-0064,2006/07,Fase final,,9,2007-08-05,,DC Virunga,AS Vita Club,2,1,,,,,,,RSSSF,rsssf:zaire07:338,,
 2006-07-0065,2006/07,Fase final,,9,2007-08-12,,SC Cilu,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire07:341,,
-2006-07-0066,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:343,,DCMP were late for the match in Aug 12 due
-2006-07-0067,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:345,,refused to play on Aug 13]
+2006-07-0066,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:343,,DCMP were late for the match in Aug 12 due refused to play on Aug 13
+2006-07-0067,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:345,,
 2006-07-0068,2006/07,Fase final,,8,2007-08-26,,AS Vita Club,TP Mazembe,1,2,,,,,,,RSSSF,rsssf:zaire07:349,,
 2006-07-0069,2006/07,Fase final,,8,2007-08-26,,AS Kabasha,SC Cilu,2,0,,,,,,,RSSSF,rsssf:zaire07:351,,
 2006-07-0070,2006/07,Fase final,,8,2007-09-23,,DC Motema Pembe,DC Virunga,0,1,,,,,,,RSSSF,rsssf:zaire07:353,Mulenda Bwabedi 15 (other source credits goal to Kashionga),
@@ -519,7 +519,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0010,2007/08,Eliminatórias,,,2007-12-23,,Blessing FC,US Tshinkunku,1,1,,,,,,,RSSSF,rsssf:zaire08:124,,"stade de la Kenya, Lubumbashi"
 2007-08-0011,2007/08,Eliminatórias,,,2007-12-24,,AS Makinku,FC Saint-Eloi Lupopo,0,6,,,,,,,RSSSF,rsssf:zaire08:126,,"stade Tshikisha, Mbuji-Mayi"
 2007-08-0012,2007/08,Eliminatórias,,,2008-01-06,,AS Lokole,AS Dragons,0,1,,,,,,,RSSSF,rsssf:zaire08:130,,"stade Bakusu, Mbandaka"
-2007-08-0013,2007/08,Eliminatórias,,,2008-01-06,,AS Veti Club,AS Momekano,,,,,awd,,,,RSSSF,rsssf:zaire08:132,,"stade Lumumba, Matadi"
+2007-08-0013,2007/08,Eliminatórias,,,2008-01-06,,AS Veti Club,AS Momekano,,,,,awd,,,,RSSSF,rsssf:zaire08:132,,"decidido fora de campo; stade Lumumba, Matadi"
 2007-08-0014,2007/08,Eliminatórias,,,2008-01-06,,AS Aigle Rouge,FC Mwangaza,0,0,,,,,,,RSSSF,rsssf:zaire08:133,,"stade Lumumba, Kisangani"
 2007-08-0015,2007/08,Eliminatórias,,,2008-01-06,,AS Maïka,TS Malekesa,2,2,,,,,,,RSSSF,rsssf:zaire08:134,,"stade de la Concorde, Bukavu"
 2007-08-0016,2007/08,Eliminatórias,,,2008-01-06,,AS New Soger,AS Maniema Union,,,,,n/p,,,,RSSSF,rsssf:zaire08:135,match cancelled; both clubs progress to second stage (qualifying round),"stade de la Kenya, Lubumbashi"
@@ -568,7 +568,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0059,2007/08,Fase final,,1,2008-04-13,,DC Motema Pembe,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire08:355,,
 2007-08-0060,2007/08,Fase final,,1,2008-04-13,,TP Mazembe,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire08:357,,
 2007-08-0061,2007/08,Fase final,,1,2008-04-13,,SC Cilu,AS Veti Club,2,0,,,,,,,RSSSF,rsssf:zaire08:359,,
-2007-08-0062,2007/08,Fase final,,1,2008-04-13,,AS Maniema Union,AS New Soger,0,3,,,awd,,,,RSSSF,rsssf:zaire08:361,Kalume Banga 78,"decidido fora de campo; awarded 0-3; originally 1-0,"
+2007-08-0062,2007/08,Fase final,,1,2008-04-13,,AS Maniema Union,AS New Soger,0,3,,,awd,,,,RSSSF,rsssf:zaire08:361,Kalume Banga 78,"decidido fora de campo; awarded 0-3; originally 1-0, Maniema fielded ineligible player Kalume Banga"
 2007-08-0063,2007/08,Fase final,,2,2008-04-22,,AS Veti Club,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire08:366,,
 2007-08-0064,2007/08,Fase final,,2,2008-04-22,,SC Cilu,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire08:368,,
 2007-08-0065,2007/08,Fase final,,2,2008-04-22,,AS Vita Club,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire08:369,,
@@ -583,7 +583,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0074,2007/08,Fase final,,3,2008-06-07,,AS Veti Club,TP Mazembe,2,1,,,,,,,RSSSF,rsssf:zaire08:393,,
 2007-08-0075,2007/08,Fase final,,5,2008-06-14,,FC Saint-Eloi Lupopo,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire08:398,,
 2007-08-0076,2007/08,Fase final,,5,2008-06-15,,DC Motema Pembe,AS New Soger,4,1,,,,,,,RSSSF,rsssf:zaire08:401,,
-2007-08-0077,2007/08,Fase final,,5,2008-06-15,,AS Veti Club,AS Maniema Union,3,0,,,awd,,,,RSSSF,rsssf:zaire08:404,,"decidido fora de campo; awarded 3-0; originally 0-1, Embele 68]                        Maniema fielded suspended player"
+2007-08-0077,2007/08,Fase final,,5,2008-06-15,,AS Veti Club,AS Maniema Union,3,0,,,awd,,,,RSSSF,rsssf:zaire08:404,Embele 68,"decidido fora de campo; awarded 3-0; originally 0-1, Maniema fielded suspended player"
 2007-08-0078,2007/08,Fase final,,5,2008-06-15,,TP Mazembe,SC Cilu,1,0,,,,,,,RSSSF,rsssf:zaire08:406,,
 2007-08-0079,2007/08,Fase final,,6,2008-06-28,,FC Saint-Eloi Lupopo,AS New Soger,0,0,,,,,,,RSSSF,rsssf:zaire08:411,,
 2007-08-0080,2007/08,Fase final,,6,2008-06-29,,TP Mazembe,DC Motema Pembe,2,0,,,,,,,RSSSF,rsssf:zaire08:413,,
@@ -613,7 +613,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0104,2007/08,Fase final,,12,2008-09-17,,FC Saint-Eloi Lupopo,AS Veti Club,3,0,,,,,,,RSSSF,rsssf:zaire08:488,,
 2007-08-0105,2007/08,Fase final,,12,2008-09-21,,AS Maniema Union,AS Vita Club,0,5,,,,,,,RSSSF,rsssf:zaire08:490,"Sunda Pembele 27, Lofo Bongeli Serge 41, Botale Bosendu 49, 0-5, Mpele-Mpele 70",
 2007-08-0106,2007/08,Fase final,,12,2008-09-27,,DC Motema Pembe,TP Mazembe,3,2,,,,,,,RSSSF,rsssf:zaire08:494,,
-2007-08-0107,2007/08,Fase final,,13,2008-09-21,,SC Cilu,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire08:500,Bokungu Ndjoli 38,decidido fora de campo; awarded 0-3; abandoned at 0-1
+2007-08-0107,2007/08,Fase final,,13,2008-09-21,,SC Cilu,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire08:500,Bokungu Ndjoli 38,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 38' due to crowd trouble
 2007-08-0108,2007/08,Fase final,,13,2008-09-23,,TP Mazembe,AS Veti Club,3,0,,,,,,,RSSSF,rsssf:zaire08:503,,
 2007-08-0109,2007/08,Fase final,,13,2008-09-24,,AS Maniema Union,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire08:505,,
 2007-08-0110,2007/08,Fase final,,13,2008-09-28,,AS Vita Club,AS New Soger,1,2,,,,,,,RSSSF,rsssf:zaire08:508,,
@@ -628,13 +628,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0005,2008/09,Primeira fase,,,2009-01-25,,JS Likasi,AS Bantous,2,0,,,,,,,RSSSF,rsssf:zaire09:132,,
 2008-09-0006,2008/09,Primeira fase,,,2009-01-25,,TS Malekesa,AC Capaco,1,2,,,,,,,RSSSF,rsssf:zaire09:133,,
 2008-09-0007,2008/09,Primeira fase,,,2009-01-25,,AS Ibanda Sport,RC Etoile d'Or,1,0,,,,,,,RSSSF,rsssf:zaire09:134,,
-2008-09-0008,2008/09,Primeira fase,,,2009-01-26,,AC Nkoy Bilombe,OC Muungano,,,,,awd,,,,RSSSF,rsssf:zaire09:137,,Muungano disqualified due to colour clash
+2008-09-0008,2008/09,Primeira fase,,,2009-01-26,,AC Nkoy Bilombe,OC Muungano,,,,,awd,,,,RSSSF,rsssf:zaire09:137,,decidido fora de campo; Muungano disqualified due to colour clash
 2008-09-0009,2008/09,Primeira fase,,,2009-01-28,,AS Dragons,ASBS,3,1,,,,,,,RSSSF,rsssf:zaire09:139,,
 2008-09-0010,2008/09,Primeira fase,,,2009-02-08,,TC Elima,TP Molunge,3,1,,,,,,,RSSSF,rsssf:zaire09:150,,
 2008-09-0011,2008/09,Primeira fase,,,2009-02-08,,Etoile du Congo,AS Ndoki ya Ndombe,0,3,,,,,,,RSSSF,rsssf:zaire09:151,,also reported 0-2
 2008-09-0012,2008/09,Primeira fase,,,2009-02-08,,Canon Buromeca,AS Ndombe,4,0,,,,,,,RSSSF,rsssf:zaire09:152,,
 2008-09-0013,2008/09,Primeira fase,,,2009-02-08,,US Tshinkunku,RC Saint-Clément,0,3,,,awd,,,,RSSSF,rsssf:zaire09:153,,"decidido fora de campo; awarded 0-3, originally 1-0"
-2008-09-0014,2008/09,Primeira fase,,,2009-02-08,,SM Sanga Balende,AS Inter Forces,,,,,awd,,,,RSSSF,rsssf:zaire09:154,,
+2008-09-0014,2008/09,Primeira fase,,,2009-02-08,,SM Sanga Balende,AS Inter Forces,,,,,awd,,,,RSSSF,rsssf:zaire09:154,,decidido fora de campo
 2008-09-0015,2008/09,Primeira fase,,,2009-02-08,,AS Bantous,JS Likasi,3,2,,,,,,,RSSSF,rsssf:zaire09:155,,also reported 3-1
 2008-09-0016,2008/09,Primeira fase,,,2009-02-08,,AC Capaco,TS Malekesa,2,0,,,,,,,RSSSF,rsssf:zaire09:156,,
 2008-09-0017,2008/09,Primeira fase,,,2009-02-10,,ASBS,AS Dragons,0,2,,,,,,,RSSSF,rsssf:zaire09:160,,
@@ -787,12 +787,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0074,2010,Segunda fase,A,1,2010-03-07,,TS Malekesa,AS Nika,1,0,,,,,,,RSSSF,rsssf:zaire2010:347,,
 2010-0075,2010,Segunda fase,A,1,2010-03-16,,AS Vita Club,TC Elima,1,3,,,,,,,RSSSF,rsssf:zaire2010:350,,
 2010-0076,2010,Segunda fase,A,2,2010-03-21,,TS Malekesa,TC Elima,0,2,,,,,,,RSSSF,rsssf:zaire2010:355,,
-2010-0077,2010,Segunda fase,A,2,2010-04-09,,AS Nika,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2010:358,,"decidido fora de campo; awarded 0-3, originally 0-0;"
+2010-0077,2010,Segunda fase,A,2,2010-04-09,,AS Nika,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2010:358,,"decidido fora de campo; awarded 0-3, originally 0-0; Nika used ineligible player"
 2010-0078,2010,Segunda fase,A,3,2010-03-24,,AS Nika,TC Elima,1,1,,,,,,,RSSSF,rsssf:zaire2010:363,,
 2010-0079,2010,Segunda fase,A,3,2010-04-11,,TS Malekesa,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2010:365,,
 2010-0080,2010,Segunda fase,A,4,2010-04-18,,AS Nika,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2010:370,,"decidido fora de campo; awarded 3-0, originally 0-0; Malekesa used ineligible players"
 2010-0081,2010,Segunda fase,A,4,2010-05-19,,TC Elima,AS Vita Club,1,2,,,,,,,RSSSF,rsssf:zaire2010:372,,
-2010-0082,2010,Segunda fase,A,5,2010-05-23,,AS Vita Club,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2010:376,"Runo Inasawa 45, 62, Mbangi Ndaya 85",decidido fora de campo; awarded 3-0; abandoned at 3-0
+2010-0082,2010,Segunda fase,A,5,2010-05-23,,AS Vita Club,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2010:376,"Runo Inasawa 45, 62, Mbangi Ndaya 85","decidido fora de campo; awarded 3-0; abandoned at 3-0 in 87', Malekesa walked off"
 2010-0083,2010,Segunda fase,A,5,2010-05-23,,TC Elima,AS Nika,1,1,,,,,,,RSSSF,rsssf:zaire2010:378,,
 2010-0084,2010,Segunda fase,A,6,2010-05-27,,TC Elima,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2010:381,,"decidido fora de campo; awarded 3-0, Malekesa suspended"
 2010-0085,2010,Segunda fase,A,6,2010-05-27,,AS Vita Club,AS Nika,2,0,,,,,,,RSSSF,rsssf:zaire2010:382,,
@@ -814,7 +814,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0101,2010,Fase final,,2,2010-08-08,,TP Mazembe,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2010:471,,
 2010-0102,2010,Fase final,,3,2010-09-22,,AS Vita Club,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2010:474,,
 2010-0103,2010,Fase final,,3,2010-09-22,,TC Elima,FC Saint-Eloi Lupopo,3,2,,,,,,,RSSSF,rsssf:zaire2010:475,,
-2010-0104,2010,Fase final,,4,2010-09-26,,TP Mazembe,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire2010:480,,"match finished 1-1, result only trouble resulting in 1 death"
+2010-0104,2010,Fase final,,4,2010-09-26,,TP Mazembe,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire2010:480,,"match finished 1-1, result only homologated on Nov 3 due to crowd trouble resulting in 1 death"
 2010-0105,2010,Fase final,,4,2010-10-10,,FC Saint-Eloi Lupopo,TC Elima,3,0,,,,,,,RSSSF,rsssf:zaire2010:483,,
 2010-0106,2010,Fase final,,5,2010-10-20,,AS Vita Club,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2010:486,,
 2010-0107,2010,Fase final,,5,2010-10-20,,TC Elima,TP Mazembe,1,3,,,,,,,RSSSF,rsssf:zaire2010:487,,
@@ -856,8 +856,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0034,2011,Fase final,,3,2011-04-17,,CS Don Bosco,TS Malekesa,2,1,,,,,,,RSSSF,rsssf:zaire2011:144,,
 2011-0035,2011,Fase final,,3,2011-04-17,,FC Saint-Eloi Lupopo,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire2011:145,,
 2011-0036,2011,Fase final,,3,2011-05-17,,AS Vita Club,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2011:147,,
-2011-0037,2011,Fase final,,4,2011-05-01,,TC Elima,CS Don Bosco,3,0,,,awd,,,,RSSSF,rsssf:zaire2011:151,,"decidido fora de campo; awarded 3-0; originally 0-1, Don"
-2011-0038,2011,Fase final,,4,2011-05-01,,TP Mazembe,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire2011:152,,Bosco fielded ineligible player]
+2011-0037,2011,Fase final,,4,2011-05-01,,TC Elima,CS Don Bosco,3,0,,,awd,,,,RSSSF,rsssf:zaire2011:151,,"decidido fora de campo; awarded 3-0; originally 0-1, Don Bosco fielded ineligible player"
+2011-0038,2011,Fase final,,4,2011-05-01,,TP Mazembe,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire2011:152,,
 2011-0039,2011,Fase final,,4,2011-05-02,,Racing Club Kinshasa,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2011:154,,
 2011-0040,2011,Fase final,,4,2011-05-02,,TS Malekesa,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2011:155,,decidido fora de campo; awarded 0-3; abandoned at 1-2 in 88'
 2011-0041,2011,Fase final,,5,2011-05-05,,Racing Club Kinshasa,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2011:159,,
@@ -887,7 +887,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0065,2011,Fase final,,11,2011-09-11,,FC Saint-Eloi Lupopo,Racing Club Kinshasa,0,1,,,,,,,RSSSF,rsssf:zaire2011:210,,
 2011-0066,2011,Fase final,,11,2011-09-16,,CS Don Bosco,TC Elima,2,0,,,,,,,RSSSF,rsssf:zaire2011:212,,
 2011-0067,2011,Fase final,,11,2011-09-18,,AS Vita Club,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2011:214,,
-2011-0068,2011,Fase final,,11,2011-09-22,,DC Motema Pembe,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2011:216,,"decidido fora de campo; awarded 3-0, Malekesa suspended due to"
+2011-0068,2011,Fase final,,11,2011-09-22,,DC Motema Pembe,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2011:216,,"decidido fora de campo; awarded 3-0, Malekesa suspended due to no show on Sep 14"
 2011-0069,2011,Fase final,,12,2011-09-14,,AS Vita Club,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2011:220,,"decidido fora de campo; awarded 3-0, Malekesa dns"
 2011-0070,2011,Fase final,,12,2011-09-18,,FC Saint-Eloi Lupopo,TC Elima,2,0,,,,,,,RSSSF,rsssf:zaire2011:222,,
 2011-0071,2011,Fase final,,12,2011-09-19,,CS Don Bosco,Racing Club Kinshasa,1,2,,,,,,,RSSSF,rsssf:zaire2011:224,,
@@ -895,7 +895,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0073,2011,Fase final,,13,2011-09-22,,TP Mazembe,TC Elima,5,2,,,,,,,RSSSF,rsssf:zaire2011:230,,
 2011-0074,2011,Fase final,,13,2011-09-24,,Racing Club Kinshasa,TS Malekesa,3,0,,,awd,,,,RSSSF,rsssf:zaire2011:232,,"decidido fora de campo; awarded 3-0, Malekesa suspended due to no show on Sep 14"
 2011-0075,2011,Fase final,,13,2011-10-12,,DC Motema Pembe,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2011:234,,
-2011-0076,2011,Fase final,,13,2011-10-12,,FC Saint-Eloi Lupopo,AS Vita Club,0,2,,,awd,,,,RSSSF,rsssf:zaire2011:235,,decidido fora de campo; awarded 0-2; abandoned at 0-0 in 52' due to
+2011-0076,2011,Fase final,,13,2011-10-12,,FC Saint-Eloi Lupopo,AS Vita Club,0,2,,,awd,,,,RSSSF,rsssf:zaire2011:235,,decidido fora de campo; awarded 0-2; abandoned at 0-0 in 52' due to crowd trouble after penalty award to V. Club
 2011-0077,2011,Fase final,,14,2011-09-14,,TP Mazembe,Racing Club Kinshasa,4,0,,,,,,,RSSSF,rsssf:zaire2011:239,,
 2011-0078,2011,Fase final,,14,2011-09-28,,TC Elima,TS Malekesa,1,3,,,,,,,RSSSF,rsssf:zaire2011:241,,
 2011-0079,2011,Fase final,,14,2011-10-16,,AS Vita Club,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2011:243,,
@@ -1089,8 +1089,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0005,2013,Fase única,,1,2013-03-21,,CS Makiso,AS Dauphin Noir,0,2,,,,,,,RSSSF,rsssf:zaire2013:58,,
 2013-0006,2013,Fase única,,1,2013-03-21,,TC Elima,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:59,,decidido fora de campo; awarded 0-3; originally 0-1
 2013-0007,2013,Fase única,,1,2013-03-21,,FC Saint-Eloi Lupopo,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2013:60,,
-2013-0008,2013,Fase única,,2,2013-03-23,,AS Vita Club,TP Molunge,3,0,,,awd,,,,RSSSF,rsssf:zaire2013:64,,"decidido fora de campo; awarded 3-0, originally 2-0; Molunge"
-2013-0009,2013,Fase única,,2,2013-03-23,,FC Saint-Eloi Lupopo,Rojolu SC,2,0,,,,,,,RSSSF,rsssf:zaire2013:65,,fielded ineligible player Dongo Karim]
+2013-0008,2013,Fase única,,2,2013-03-23,,AS Vita Club,TP Molunge,3,0,,,awd,,,,RSSSF,rsssf:zaire2013:64,,"decidido fora de campo; awarded 3-0, originally 2-0; Molunge fielded ineligible player Dongo Karim"
+2013-0009,2013,Fase única,,2,2013-03-23,,FC Saint-Eloi Lupopo,Rojolu SC,2,0,,,,,,,RSSSF,rsssf:zaire2013:65,,
 2013-0010,2013,Fase única,,2,2013-03-23,,TC Elima,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:66,,decidido fora de campo; awarded 0-3; originally 1-1
 2013-0011,2013,Fase única,,2,2013-03-23,,US Tshinkunku,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire2013:67,,
 2013-0012,2013,Fase única,,2,2013-03-26,,OC Muungano,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2013:69,,
@@ -1099,14 +1099,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0015,2013,Fase única,,3,2013-03-30,,CS Don Bosco,US Tshinkunku,3,0,,,,,,,RSSSF,rsssf:zaire2013:76,,
 2013-0016,2013,Fase única,,3,2013-03-30,,Rojolu SC,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2013:77,,
 2013-0017,2013,Fase única,,3,2013-03-31,,TP Molunge,TC Elima,,,,,awd,,,,RSSSF,rsssf:zaire2013:79,,decidido fora de campo; derrota dada aos dois; 2-2 em campo
-2013-0018,2013,Fase única,,3,2013-03-31,,OC Muungano,CS Makiso,0,0,,,,,,,RSSSF,rsssf:zaire2013:80,,Molunge fielded ineligible player Dongo Karim]
+2013-0018,2013,Fase única,,3,2013-03-31,,OC Muungano,CS Makiso,0,0,,,,,,,RSSSF,rsssf:zaire2013:80,,
 2013-0019,2013,Fase única,,3,2013-03-31,,DC Virunga,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2013:81,,
 2013-0020,2013,Fase única,,3,2013-06-23,,TP Mazembe,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2013:83,,
 2013-0021,2013,Fase única,,3,2013-06-23,,AS Vita Club,DC Motema Pembe,0,0,,,,,,,RSSSF,rsssf:zaire2013:84,,
 2013-0022,2013,Fase única,,4,2013-04-07,,Rojolu SC,TC Elima,3,0,,,awd,,,,RSSSF,rsssf:zaire2013:88,,decidido fora de campo; awarded 3-0; originally 2-0
 2013-0023,2013,Fase única,,4,2013-04-07,,US Tshinkunku,FC Saint-Eloi Lupopo,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:89,,decidido fora de campo; awarded 0-3; originally 1-1
 2013-0024,2013,Fase única,,4,2013-04-09,,SM Sanga Balende,OC Muungano,1,0,,,,,,,RSSSF,rsssf:zaire2013:91,,
-2013-0025,2013,Fase única,,4,2013-04-10,,TP Molunge,DC Virunga,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:93,,decidido fora de campo; awarded 0-3 against both; originally 2-2
+2013-0025,2013,Fase única,,4,2013-04-10,,TP Molunge,DC Virunga,,,,,awd,,,,RSSSF,rsssf:zaire2013:93,,decidido fora de campo; awarded 0-3 against both; originally 2-2
 2013-0026,2013,Fase única,,4,2013-04-10,,AS Vita Club,CS Don Bosco,4,1,,,,,,,RSSSF,rsssf:zaire2013:94,,
 2013-0027,2013,Fase única,,4,2013-04-10,,CS Makiso,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2013:95,,
 2013-0028,2013,Fase única,,4,2013-04-11,,AS Dauphin Noir,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire2013:97,,
@@ -1150,8 +1150,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0066,2013,Fase única,,10,2013-05-19,,AS Dauphin Noir,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2013:173,,
 2013-0067,2013,Fase única,,10,2013-05-19,,TC Elima,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:174,,decidido fora de campo; awarded 0-3; originally 0-2
 2013-0068,2013,Fase única,,10,2013-05-22,,CS Don Bosco,DC Virunga,3,0,,,awd,,,,RSSSF,rsssf:zaire2013:176,,"decidido fora de campo; awarded 3-0, Virunga did not show"
-2013-0069,2013,Fase única,,10,2013-05-26,,FC Saint-Eloi Lupopo,OC Muungano,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:178,,decidido fora de campo; awarded 0-3 loss to both clubs; abandoned
-2013-0070,2013,Fase única,,10,2013-05-26,,TP Molunge,TP Mazembe,0,5,,,,,,,RSSSF,rsssf:zaire2013:180,,fan attempted to strangle their 'keeper]
+2013-0069,2013,Fase única,,10,2013-05-26,,FC Saint-Eloi Lupopo,OC Muungano,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:178,,decidido fora de campo; awarded 0-3 loss to both clubs; abandoned after Muungano walked off after a home fan attempted to strangle their 'keeper
+2013-0070,2013,Fase única,,10,2013-05-28,,TP Molunge,TP Mazembe,0,5,,,,,,,RSSSF,rsssf:zaire2013:180,,
 2013-0071,2013,Fase única,,10,2013-06-16,,CS Makiso,US Tshinkunku,0,3,,,awd,,,,RSSSF,rsssf:zaire2013:182,,decidido fora de campo; awarded 0-3 (inferred)
 2013-0072,2013,Fase única,,11,2013-05-06,,OC Muungano,TC Elima,3,0,,,awd,,,,RSSSF,rsssf:zaire2013:186,,decidido fora de campo; awarded 3-0; originally 2-0
 2013-0073,2013,Fase única,,11,2013-05-25,,AS Vita Club,SM Sanga Balende,3,2,,,,,,,RSSSF,rsssf:zaire2013:188,,
@@ -1244,8 +1244,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0068,2013/14,Primeira fase,B,3,2013-11-10,,DC Motema Pembe,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2014:247,,
 2013-14-0069,2013/14,Primeira fase,B,4,2013-11-16,,Rojolu SC,Lubumbashi Sport,0,2,,,,,,,RSSSF,rsssf:zaire2014:251,,
 2013-14-0070,2013/14,Primeira fase,B,4,2013-11-17,,Shark XI,US Tshinkunku,6,1,,,,,,,RSSSF,rsssf:zaire2014:253,,
-2013-14-0071,2013/14,Primeira fase,B,4,2013-11-17,,DC Motema Pembe,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2014:254,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in
-2013-14-0072,2013/14,Primeira fase,B,4,2013-11-17,,OC Muungano,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2014:255,,85' due to missiles being thrown]
+2013-14-0071,2013/14,Primeira fase,B,4,2013-11-17,,DC Motema Pembe,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2014:254,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 85' due to missiles being thrown
+2013-14-0072,2013/14,Primeira fase,B,4,2013-11-17,,OC Muungano,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2014:255,,
 2013-14-0073,2013/14,Primeira fase,B,5,2013-11-23,,AS Vita Club,Lubumbashi Sport,2,0,,,,,,,RSSSF,rsssf:zaire2014:259,,
 2013-14-0074,2013/14,Primeira fase,B,5,2013-11-24,,Rojolu SC,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2014:261,,
 2013-14-0075,2013/14,Primeira fase,B,5,2013-11-24,,US Tshinkunku,OC Muungano,1,1,,,,,,,RSSSF,rsssf:zaire2014:262,,also reported 1-0
@@ -1269,7 +1269,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0093,2013/14,Primeira fase,B,10,2014-02-16,,US Tshinkunku,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2014:316,,
 2013-14-0094,2013/14,Primeira fase,B,10,2014-02-16,,OC Muungano,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2014:317,,
 2013-14-0095,2013/14,Primeira fase,B,10,2014-02-19,,Rojolu SC,Shark XI,1,0,,,,,,,RSSSF,rsssf:zaire2014:319,,
-2013-14-0096,2013/14,Primeira fase,B,10,2014-02-23,,AS Vita Club,DC Motema Pembe,3,0,,,awd,,,,RSSSF,rsssf:zaire2014:321,,decidido fora de campo; awarded 3-0; abandoned at 1-0 due
+2013-14-0096,2013/14,Primeira fase,B,10,2014-02-23,,AS Vita Club,DC Motema Pembe,3,0,,,awd,,,,RSSSF,rsssf:zaire2014:321,,decidido fora de campo; awarded 3-0; abandoned at 1-0 due to crowd trouble
 2013-14-0097,2013/14,Primeira fase,B,11,2014-02-23,,US Tshinkunku,Shark XI,0,0,,,,,,,RSSSF,rsssf:zaire2014:325,,
 2013-14-0098,2013/14,Primeira fase,B,11,2014-02-26,,AS Vita Club,OC Muungano,2,0,,,,,,,RSSSF,rsssf:zaire2014:327,,
 2013-14-0099,2013/14,Primeira fase,B,11,2014-03-02,,SM Sanga Balende,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2014:329,,
@@ -1427,20 +1427,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0127,2014/15,Fase final,,8,2015-03-30,,FC MK Etanchéité,Shark XI,0,0,,,,,,,RSSSF,rsssf:zaire2015:387,,
 2014-15-0128,2014/15,Fase final,,8,2015-03-31,,JS Groupe Bazano,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire2015:389,,
 2014-15-0129,2014/15,Fase final,,8,2015-04-29,,TP Mazembe,DC Motema Pembe,3,0,,,,,,,RSSSF,rsssf:zaire2015:391,,
-2014-15-0130,2014/15,Fase final,,8,2015-05-10,,SM Sanga Balende,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2015:393,,decidido fora de campo; awarded 0-3; abandoned at 3-3 in injury time
+2014-15-0130,2014/15,Fase final,,8,2015-05-10,,SM Sanga Balende,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2015:393,,decidido fora de campo; awarded 0-3; abandoned at 3-3 in injury time due to crowd trouble following goal by V.Club
 2014-15-0131,2014/15,Fase final,,9,2015-03-26,,FC MK Etanchéité,JS Groupe Bazano,1,2,,,,,,,RSSSF,rsssf:zaire2015:397,,
 2014-15-0132,2014/15,Fase final,,9,2015-04-03,,CS Don Bosco,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire2015:399,,
 2014-15-0133,2014/15,Fase final,,9,2015-04-11,,Shark XI,TP Mazembe,2,1,,,,,,,RSSSF,rsssf:zaire2015:401,,
 2014-15-0134,2014/15,Fase final,,9,2015-04-12,,AS Vita Club,Lubumbashi Sport,0,0,,,,,,,RSSSF,rsssf:zaire2015:403,,
-2014-15-0135,2014/15,Fase final,,9,2015-04-12,,DC Motema Pembe,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2015:404,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85'
+2014-15-0135,2014/15,Fase final,,9,2015-04-12,,DC Motema Pembe,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2015:404,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85' due to crowd trouble
 2015-16-0001,2015/16,Primeira fase,Est,1,2015-09-20,,AS Dauphin Noir,AC Capaco,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:50,,"decidido fora de campo; awarded 3-0, originally 1-2"
 2015-16-0002,2015/16,Primeira fase,Est,1,2015-09-20,,CS Makiso,US Socozaki,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:51,,"decidido fora de campo; awarded 0-3, originally 2-2"
 2015-16-0003,2015/16,Primeira fase,Est,1,2015-09-20,,OC Muungano,AC Nkoy Bilombe,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:52,,placar em campo 4-0; possibly awarded 3-0
-2015-16-0004,2015/16,Primeira fase,Est,1,2015-09-20,,AS Nika,CS Eldorado,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:53,,"decidido fora de campo; awarded 0-3 against both, originally 1-0"
+2015-16-0004,2015/16,Primeira fase,Est,1,2015-09-20,,AS Nika,CS Eldorado,,,,,awd,,,,RSSSF,rsssf:zaire2016:53,,"decidido fora de campo; awarded 0-3 against both, originally 1-0"
 2015-16-0005,2015/16,Primeira fase,Est,2,2015-09-27,,CS Eldorado,OC Muungano,0,2,,,,,,,RSSSF,rsssf:zaire2016:58,,
 2015-16-0006,2015/16,Primeira fase,Est,2,2015-09-27,,AC Nkoy Bilombe,CS Makiso,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:59,,"decidido fora de campo; awarded 3-0, Makiso dns"
-2015-16-0007,2015/16,Primeira fase,Est,2,2015-09-29,,US Socozaki,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:61,,"decidido fora de campo; awarded 0-3, originally 1-1; Socozaki"
-2015-16-0008,2015/16,Primeira fase,Est,2,2015-09-29,,AC Capaco,AS Nika,2,1,,,,,,,RSSSF,rsssf:zaire2016:62,,fielded four ineligible players]
+2015-16-0007,2015/16,Primeira fase,Est,2,2015-09-29,,US Socozaki,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:61,,"decidido fora de campo; awarded 0-3, originally 1-1; Socozaki fielded four ineligible players"
+2015-16-0008,2015/16,Primeira fase,Est,2,2015-09-29,,AC Capaco,AS Nika,2,1,,,,,,,RSSSF,rsssf:zaire2016:62,,
 2015-16-0009,2015/16,Primeira fase,Est,3,2015-10-04,,AS Dauphin Noir,AC Nkoy Bilombe,1,0,,,,,,,RSSSF,rsssf:zaire2016:65,,
 2015-16-0010,2015/16,Primeira fase,Est,3,2015-10-04,,CS Makiso,OC Muungano,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:66,,"decidido fora de campo; awarded 0-3, Makiso dns"
 2015-16-0011,2015/16,Primeira fase,Est,3,2015-10-04,,AC Capaco,CS Eldorado,3,1,,,,,,,RSSSF,rsssf:zaire2016:67,,
@@ -1491,8 +1491,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0056,2015/16,Primeira fase,Ouest,1,2015-09-21,,Shark XI,AS Dragons,1,0,,,,,,,RSSSF,rsssf:zaire2016:219,,
 2015-16-0057,2015/16,Primeira fase,Ouest,2,2015-09-26,,Rojolu SC,Racing Club Kinshasa,0,0,,,,,,,RSSSF,rsssf:zaire2016:223,,
 2015-16-0058,2015/16,Primeira fase,Ouest,2,2015-09-27,,TC Elima,FC MK Etanchéité,0,1,,,,,,,RSSSF,rsssf:zaire2016:225,,
-2015-16-0059,2015/16,Primeira fase,Ouest,2,2015-09-27,,AS Vutuka,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:226,,"decidido fora de campo; awarded 0-3; originally 1-1, Vutuka used"
-2015-16-0060,2015/16,Primeira fase,Ouest,2,2015-09-27,,FC Nord Sport,Shark XI,1,1,,,,,,,RSSSF,rsssf:zaire2016:227,,ineligible player]
+2015-16-0059,2015/16,Primeira fase,Ouest,2,2015-09-27,,AS Vutuka,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:226,,"decidido fora de campo; awarded 0-3; originally 1-1, Vutuka used ineligible player"
+2015-16-0060,2015/16,Primeira fase,Ouest,2,2015-09-27,,FC Nord Sport,Shark XI,1,1,,,,,,,RSSSF,rsssf:zaire2016:227,,
 2015-16-0061,2015/16,Primeira fase,Ouest,2,2015-09-29,,AS Dragons,DC Motema Pembe,0,5,,,,,,,RSSSF,rsssf:zaire2016:229,,
 2015-16-0062,2015/16,Primeira fase,Ouest,3,2015-10-02,,Rojolu SC,AS Vutuka,1,0,,,,,,,RSSSF,rsssf:zaire2016:233,,
 2015-16-0063,2015/16,Primeira fase,Ouest,3,2015-10-03,,Racing Club Kinshasa,TC Elima,2,0,,,,,,,RSSSF,rsssf:zaire2016:235,,
@@ -1565,7 +1565,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0130,2015/16,Primeira fase,Ouest,17,2016-01-16,,FC MK Etanchéité,AS Vutuka,3,0,,,,,,,RSSSF,rsssf:zaire2016:382,,
 2015-16-0131,2015/16,Primeira fase,Ouest,17,2016-02-04,,Racing Club Kinshasa,DC Motema Pembe,0,0,,,,,,,RSSSF,rsssf:zaire2016:384,,
 2015-16-0132,2015/16,Primeira fase,Ouest,17,2016-02-08,,Rojolu SC,Shark XI,0,2,,,,,,,RSSSF,rsssf:zaire2016:386,,
-2015-16-0133,2015/16,Primeira fase,Ouest,17,2016-02-21,,TC Elima,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:388,,"decidido fora de campo; awarded 0-3, abandoned at 0-2 in 52' when"
+2015-16-0133,2015/16,Primeira fase,Ouest,17,2016-02-21,,TC Elima,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:388,,"decidido fora de campo; awarded 0-3, abandoned at 0-2 in 52' when Elima had only 6 players left"
 2015-16-0134,2015/16,Primeira fase,Ouest,18,2016-01-15,,Shark XI,TC Elima,3,0,,,,,,,RSSSF,rsssf:zaire2016:392,,
 2015-16-0135,2015/16,Primeira fase,Ouest,18,2016-01-19,,FC MK Etanchéité,Racing Club Kinshasa,1,1,,,,,,,RSSSF,rsssf:zaire2016:394,,
 2015-16-0136,2015/16,Primeira fase,Ouest,18,2016-01-20,,DC Motema Pembe,Rojolu SC,2,1,,,,,,,RSSSF,rsssf:zaire2016:396,,
@@ -1662,18 +1662,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0227,2015/16,Primeira fase,Centre-Sud,18,2016-01-24,,FC Saint-Eloi Lupopo,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2016:633,,remaining 72'; jogo repetido (o primeiro foi suspenso)
 2015-16-0228,2015/16,Primeira fase,Centre-Sud,18,2016-01-28,,CS Don Bosco,AS Bantous,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:635,,"decidido fora de campo; awarded 3-0, Bantous dns"
 2015-16-0229,2015/16,Primeira fase,Centre-Sud,18,2016-01-31,,TP Mazembe,US Tshinkunku,4,0,,,,,,,RSSSF,rsssf:zaire2016:637,,
-2015-16-0230,2015/16,Fase final,,1,2016-03-05,,OC Muungano,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:682,,decidido fora de campo; awarded 0-3; originally 2-0; Muungano fielded
-2015-16-0231,2015/16,Fase final,,1,2016-03-05,,AS Dauphin Noir,AS Vita Club,0,3,,,,,,,RSSSF,rsssf:zaire2016:683,,doubly registered player (Kabengele Ndikumana)]
+2015-16-0230,2015/16,Fase final,,1,2016-03-05,,OC Muungano,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:682,,decidido fora de campo; awarded 0-3; originally 2-0; Muungano fielded doubly registered player (Kabengele Ndikumana)
+2015-16-0231,2015/16,Fase final,,1,2016-03-05,,AS Dauphin Noir,AS Vita Club,0,3,,,,,,,RSSSF,rsssf:zaire2016:683,,
 2015-16-0232,2015/16,Fase final,,1,2016-03-06,,TP Mazembe,FC Saint-Eloi Lupopo,2,0,,,,,,,RSSSF,rsssf:zaire2016:685,,
 2015-16-0233,2015/16,Fase final,,1,2016-03-06,,SM Sanga Balende,Shark XI,1,0,,,,,,,RSSSF,rsssf:zaire2016:686,,
-2015-16-0234,2015/16,Fase final,,2,2016-03-10,,DC Motema Pembe,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:690,,"decidido fora de campo; awarded 0-3; originally 0-0, DCMP"
-2015-16-0235,2015/16,Fase final,,2,2016-03-10,,Shark XI,OC Muungano,5,1,,,,,,,RSSSF,rsssf:zaire2016:691,,hooligans attacked assistant referee]
+2015-16-0234,2015/16,Fase final,,2,2016-03-10,,DC Motema Pembe,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:690,,"decidido fora de campo; awarded 0-3; originally 0-0, DCMP hooligans attacked assistant referee"
+2015-16-0235,2015/16,Fase final,,2,2016-03-10,,Shark XI,OC Muungano,5,1,,,,,,,RSSSF,rsssf:zaire2016:691,,
 2015-16-0236,2015/16,Fase final,,2,2016-03-25,,FC Saint-Eloi Lupopo,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2016:693,,
 2015-16-0237,2015/16,Fase final,,2,2016-04-27,,AS Vita Club,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2016:695,,
 2015-16-0238,2015/16,Fase final,,3,2016-03-17,,AS Dauphin Noir,OC Muungano,1,0,,,,,,,RSSSF,rsssf:zaire2016:699,,
 2015-16-0239,2015/16,Fase final,,3,2016-03-28,,FC Saint-Eloi Lupopo,Shark XI,2,1,,,,,,,RSSSF,rsssf:zaire2016:701,,
-2015-16-0240,2015/16,Fase final,,3,2016-05-01,,TP Mazembe,DC Motema Pembe,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:703,,decidido fora de campo; awarded 3-0; originally 0-0; DCMP fielded
-2015-16-0241,2015/16,Fase final,,3,2016-05-01,,SM Sanga Balende,AS Vita Club,0,0,,,,,,,RSSSF,rsssf:zaire2016:704,,a suspended player (Mukoko Amale)]
+2015-16-0240,2015/16,Fase final,,3,2016-05-01,,TP Mazembe,DC Motema Pembe,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:703,,decidido fora de campo; awarded 3-0; originally 0-0; DCMP fielded a suspended player (Mukoko Amale)
+2015-16-0241,2015/16,Fase final,,3,2016-05-01,,SM Sanga Balende,AS Vita Club,0,0,,,,,,,RSSSF,rsssf:zaire2016:704,,
 2015-16-0242,2015/16,Fase final,,4,2016-03-15,,Shark XI,AS Dauphin Noir,3,0,,,,,,,RSSSF,rsssf:zaire2016:708,,
 2015-16-0243,2015/16,Fase final,,4,2016-03-31,,DC Motema Pembe,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:710,,decidido fora de campo; awarded 0-3; originally 2-2; DCMP fielded suspended player (Blaise Lelo Mbele)
 2015-16-0244,2015/16,Fase final,,4,2016-04-01,,AS Vita Club,FC Saint-Eloi Lupopo,2,0,,,,,,,RSSSF,rsssf:zaire2016:712,,
@@ -1683,8 +1683,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0248,2015/16,Fase final,,5,2016-04-07,,FC Saint-Eloi Lupopo,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2016:722,,
 2015-16-0249,2015/16,Fase final,,5,2016-04-08,,SM Sanga Balende,OC Muungano,5,0,,,,,,,RSSSF,rsssf:zaire2016:724,,
 2015-16-0250,2015/16,Fase final,,6,2016-04-13,,DC Motema Pembe,AS Vita Club,1,3,,,,,,,RSSSF,rsssf:zaire2016:728,,
-2015-16-0251,2015/16,Fase final,,6,2016-04-14,,AS Dauphin Noir,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:730,,decidido fora de campo; awarded 0-3; originally 1-0; Dauphin Noir
-2015-16-0252,2015/16,Fase final,,6,2016-04-14,,Shark XI,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2016:731,,fielded ineligible player]
+2015-16-0251,2015/16,Fase final,,6,2016-04-14,,AS Dauphin Noir,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:730,,decidido fora de campo; awarded 0-3; originally 1-0; Dauphin Noir fielded ineligible player
+2015-16-0252,2015/16,Fase final,,6,2016-04-14,,Shark XI,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2016:731,,
 2015-16-0253,2015/16,Fase final,,6,2016-04-15,,OC Muungano,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire2016:733,,
 2015-16-0254,2015/16,Fase final,,7,2016-04-10,,FC Saint-Eloi Lupopo,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2016:737,,
 2015-16-0255,2015/16,Fase final,,7,2016-04-17,,DC Motema Pembe,Shark XI,2,1,,,,,,,RSSSF,rsssf:zaire2016:739,,
@@ -1702,11 +1702,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0267,2015/16,Fase final,,10,2016-05-15,,AS Vita Club,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2016:766,,
 2015-16-0268,2015/16,Fase final,,10,2016-05-22,,OC Muungano,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2016:768,,
 2015-16-0269,2015/16,Fase final,,10,2016-05-22,,Shark XI,FC Saint-Eloi Lupopo,3,0,,,,,,,RSSSF,rsssf:zaire2016:769,,
-2015-16-0270,2015/16,Fase final,,10,2016-06-22,,DC Motema Pembe,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:771,,decidido fora de campo; awarded 0-3; abandoned at 1-3 in 90' due
+2015-16-0270,2015/16,Fase final,,10,2016-06-22,,DC Motema Pembe,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:771,,decidido fora de campo; awarded 0-3; abandoned at 1-3 in 90' due to crowd trouble
 2015-16-0271,2015/16,Fase final,,11,2016-05-19,,AS Dauphin Noir,Shark XI,1,1,,,,,,,RSSSF,rsssf:zaire2016:775,,
 2015-16-0272,2015/16,Fase final,,11,2016-05-20,,SM Sanga Balende,DC Motema Pembe,1,1,,,,,,,RSSSF,rsssf:zaire2016:777,,
 2015-16-0273,2015/16,Fase final,,11,2016-06-01,,FC Saint-Eloi Lupopo,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:779,,decidido fora de campo; awarded 0-3; originally 1-0; Lupopo fielded a player under false identity
-2015-16-0274,2015/16,Fase final,,11,2016-06-25,,TP Mazembe,OC Muungano,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:781,,decidido fora de campo; awarded 3-0; Muungano suspended due to
+2015-16-0274,2015/16,Fase final,,11,2016-06-25,,TP Mazembe,OC Muungano,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:781,,decidido fora de campo; awarded 3-0; Muungano suspended due to to incidents in round 12
 2015-16-0275,2015/16,Fase final,,12,2016-05-26,,DC Motema Pembe,FC Saint-Eloi Lupopo,2,1,,,,,,,RSSSF,rsssf:zaire2016:785,,
 2015-16-0276,2015/16,Fase final,,12,2016-06-09,,AS Dauphin Noir,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire2016:787,,
 2015-16-0277,2015/16,Fase final,,12,2016-06-12,,OC Muungano,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:789,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 15' when Muungano fans attacked referee
@@ -1717,8 +1717,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0282,2015/16,Fase final,,13,2016-06-28,,FC Saint-Eloi Lupopo,OC Muungano,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:800,,decidido fora de campo; awarded 3-0; Muungano dns
 2015-16-0283,2015/16,Fase final,,14,2016-06-16,,TP Mazembe,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2016:804,,
 2015-16-0284,2015/16,Fase final,,14,2016-06-18,,Shark XI,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2016:806,,
-2015-16-0285,2015/16,Fase final,,14,2016-06-19,,OC Muungano,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:808,,decidido fora de campo; awarded 0-3; Muungano suspended due to
-2015-16-0286,2015/16,Fase final,,14,2016-06-19,,AS Dauphin Noir,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire2016:809,,incidents round 12]
+2015-16-0285,2015/16,Fase final,,14,2016-06-19,,OC Muungano,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2016:808,,decidido fora de campo; awarded 0-3; Muungano suspended due to incidents round 12
+2015-16-0286,2015/16,Fase final,,14,2016-06-19,,AS Dauphin Noir,FC Saint-Eloi Lupopo,0,0,,,,,,,RSSSF,rsssf:zaire2016:809,,
 2016-17-0001,2016/17,Primeira fase,Est,1,2016-09-25,,DC Virunga,AC Nkoy Bilombe,2,1,,,,,,,RSSSF,rsssf:zaire2017:54,,
 2016-17-0002,2016/17,Primeira fase,Est,1,2016-09-27,,AS Nika,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:56,,decidido fora de campo; awarded 0-3; originally 1-2; annulled
 2016-17-0003,2016/17,Primeira fase,Est,1,2016-09-29,,OC Muungano,CS Makiso,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:58,,"decidido fora de campo; awarded 3-0, Makiso dns"
@@ -1726,10 +1726,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0005,2016/17,Primeira fase,Est,2,2016-10-01,,AC Capaco,OC Muungano,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:63,,decidido fora de campo; awarded 0-3; originally 0-1; Capaco failed to pay fees; annulled
 2016-17-0006,2016/17,Primeira fase,Est,2,2016-10-02,,AC Nkoy Bilombe,OC Bukavu Dawa,1,1,,,,,,,RSSSF,rsssf:zaire2017:65,,
 2016-17-0007,2016/17,Primeira fase,Est,2,2016-10-02,,DC Virunga,AS Nika,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:66,,"decidido fora de campo; awarded 3-0, Nika dns; annulled]"
-2016-17-0008,2016/17,Primeira fase,Est,2,2016-10-03,,CS Makiso,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:68,,decidido fora de campo; awarded 0-3; originally 1-2;
+2016-17-0008,2016/17,Primeira fase,Est,2,2016-10-03,,CS Makiso,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:68,,decidido fora de campo; awarded 0-3; originally 1-2; Makiso failed to pay fees
 2016-17-0009,2016/17,Primeira fase,Est,3,2016-10-08,,AS Dauphin Noir,AC Capaco,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:72,,decidido fora de campo; awarded 3-0; originally 2-1; Capaco failed to pay fees; annulled
 2016-17-0010,2016/17,Primeira fase,Est,3,2016-10-09,,OC Bukavu Dawa,DC Virunga,2,2,,,,,,,RSSSF,rsssf:zaire2017:74,,
-2016-17-0011,2016/17,Primeira fase,Est,3,2016-10-09,,CS Makiso,AS Nika,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:75,,decidido fora de campo; awarded 0-3 against both; Nika dns; Makiso failed to pay fees; annulled
+2016-17-0011,2016/17,Primeira fase,Est,3,2016-10-09,,CS Makiso,AS Nika,,,,,awd,,,,RSSSF,rsssf:zaire2017:75,,decidido fora de campo; awarded 0-3 against both; Nika dns; Makiso failed to pay fees; annulled
 2016-17-0012,2016/17,Primeira fase,Est,3,2016-10-10,,OC Muungano,AC Nkoy Bilombe,1,0,,,,,,,RSSSF,rsssf:zaire2017:77,,
 2016-17-0013,2016/17,Primeira fase,Est,4,2016-10-16,,AC Capaco,CS Makiso,,,,,n/p,,,,RSSSF,rsssf:zaire2017:80,,jogo anulado (1-1); annulled
 2016-17-0014,2016/17,Primeira fase,Est,4,2016-10-16,,AC Nkoy Bilombe,AS Dauphin Noir,1,2,,,,,,,RSSSF,rsssf:zaire2017:81,,
@@ -1764,8 +1764,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0043,2016/17,Primeira fase,Est,11,2017-02-22,,AC Nkoy Bilombe,CS Makiso,1,0,,,,,,,RSSSF,rsssf:zaire2017:151,,
 2016-17-0044,2016/17,Primeira fase,Est,11,2017-02-22,,AS Nika,AC Capaco,,,,,n/p,,,,RSSSF,rsssf:zaire2017:152,,
 2016-17-0045,2016/17,Primeira fase,Est,12,2017-02-16,,CS Makiso,DC Virunga,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:157,,"decidido fora de campo; awarded 3-0, Virunga dns"
-2016-17-0046,2016/17,Primeira fase,Est,12,2017-02-16,,AS Dauphin Noir,OC Bukavu Dawa,1,1,,,,,,,RSSSF,rsssf:zaire2017:158,,protest Dauphin Noir on ineligible player Bukavu Dawa
-2016-17-0047,2016/17,Primeira fase,Est,12,2017-02-16,,AC Capaco,AC Nkoy Bilombe,,,,,n/p,,,,RSSSF,rsssf:zaire2017:159,,rejected]
+2016-17-0046,2016/17,Primeira fase,Est,12,2017-02-16,,AS Dauphin Noir,OC Bukavu Dawa,1,1,,,,,,,RSSSF,rsssf:zaire2017:158,,protest Dauphin Noir on ineligible player Bukavu Dawa rejected
+2016-17-0047,2016/17,Primeira fase,Est,12,2017-02-16,,AC Capaco,AC Nkoy Bilombe,,,,,n/p,,,,RSSSF,rsssf:zaire2017:159,,
 2016-17-0048,2016/17,Primeira fase,Est,12,2017-02-16,,OC Muungano,AS Nika,,,,,n/p,,,,RSSSF,rsssf:zaire2017:160,,
 2016-17-0049,2016/17,Primeira fase,Est,13,2017-02-20,,OC Muungano,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2017:164,,
 2016-17-0050,2016/17,Primeira fase,Est,13,2017-02-27,,OC Bukavu Dawa,CS Makiso,2,1,,,,,,,RSSSF,rsssf:zaire2017:166,,
@@ -1812,8 +1812,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0091,2016/17,Primeira fase,Ouest,7,2016-10-30,,DC Motema Pembe,AS Vita Club,2,0,,,,,,,RSSSF,rsssf:zaire2017:283,,
 2016-17-0092,2016/17,Primeira fase,Ouest,8,2016-11-04,,Rojolu SC,AS Dragons,0,2,,,,,,,RSSSF,rsssf:zaire2017:287,,
 2016-17-0093,2016/17,Primeira fase,Ouest,8,2016-11-04,,FC MK Etanchéité,FC Renaissance du Congo,1,1,,,,,,,RSSSF,rsssf:zaire2017:288,,
-2016-17-0094,2016/17,Primeira fase,Ouest,8,2016-11-06,,AS Veti Club,Racing Club Kinshasa,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:290,,decidido fora de campo; awarded 0-3; Veti had changed venue of the match
-2016-17-0095,2016/17,Primeira fase,Ouest,8,2016-11-06,,AS Vita Club,Shark XI,0,0,,,,,,,RSSSF,rsssf:zaire2017:291,,to Nsanda without notifying league]
+2016-17-0094,2016/17,Primeira fase,Ouest,8,2016-11-06,,AS Veti Club,Racing Club Kinshasa,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:290,,decidido fora de campo; awarded 0-3; Veti had changed venue of the match to Nsanda without notifying league
+2016-17-0095,2016/17,Primeira fase,Ouest,8,2016-11-06,,AS Vita Club,Shark XI,0,0,,,,,,,RSSSF,rsssf:zaire2017:291,,
 2016-17-0096,2016/17,Primeira fase,Ouest,8,2016-11-06,,AS Ndombe,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2017:292,,
 2016-17-0097,2016/17,Primeira fase,Ouest,9,2016-11-10,,Rojolu SC,AS Ndombe,2,1,,,,,,,RSSSF,rsssf:zaire2017:296,,
 2016-17-0098,2016/17,Primeira fase,Ouest,9,2016-11-10,,AS Dragons,FC Renaissance du Congo,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:297,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 87' due to crowd trouble
@@ -1904,7 +1904,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0183,2016/17,Primeira fase,Centre-Sud,8,2016-10-29,,JS Groupe Bazano,Lubumbashi Sport,1,0,,,,,,,RSSSF,rsssf:zaire2017:526,,
 2016-17-0184,2016/17,Primeira fase,Centre-Sud,8,2016-10-29,,AS New Soger,CS Don Bosco,1,3,,,,,,,RSSSF,rsssf:zaire2017:527,,
 2016-17-0185,2016/17,Primeira fase,Centre-Sud,8,2016-10-30,,AC Dibumba,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2017:529,,
-2016-17-0186,2016/17,Primeira fase,Centre-Sud,8,2016-11-02,,AS Simba,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:531,,"decidido fora de campo; in Lubumbashi; awarded 0-3; originally 2-1, Simba fielded"
+2016-17-0186,2016/17,Primeira fase,Centre-Sud,8,2016-11-02,,AS Simba,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2017:531,,"decidido fora de campo; in Lubumbashi; awarded 0-3; originally 2-1, Simba fielded three ineligible players: Mujanayi Fabembi, Mpambani Makiadi and Mwanza Muzoyi"
 2016-17-0187,2016/17,Primeira fase,Centre-Sud,9,2016-10-25,,SM Sanga Balende,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2017:535,,
 2016-17-0188,2016/17,Primeira fase,Centre-Sud,9,2016-11-03,,Lubumbashi Sport,AS New Soger,1,0,,,,,,,RSSSF,rsssf:zaire2017:537,,
 2016-17-0189,2016/17,Primeira fase,Centre-Sud,9,2016-11-03,,CS Don Bosco,FC Océan Pacifique,5,0,,,,,,,RSSSF,rsssf:zaire2017:538,,
@@ -1934,7 +1934,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0213,2016/17,Primeira fase,Centre-Sud,14,2016-12-08,,Lubumbashi Sport,JS Groupe Bazano,2,1,,,,,,,RSSSF,rsssf:zaire2017:603,,
 2016-17-0214,2016/17,Primeira fase,Centre-Sud,14,2016-12-08,,FC Saint-Eloi Lupopo,FC Océan Pacifique,3,2,,,,,,,RSSSF,rsssf:zaire2017:604,,
 2016-17-0215,2016/17,Primeira fase,Centre-Sud,14,2016-12-08,,SM Sanga Balende,AC Dibumba,2,0,,,,,,,RSSSF,rsssf:zaire2017:605,,
-2016-17-0216,2016/17,Primeira fase,Centre-Sud,14,2016-12-09,,TP Mazembe,AS Simba,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:607,,decidido fora de campo; awarded 3-0; abandoned at 1-0 in 4' after Simba were
+2016-17-0216,2016/17,Primeira fase,Centre-Sud,14,2016-12-09,,TP Mazembe,AS Simba,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:607,,decidido fora de campo; awarded 3-0; abandoned at 1-0 in 4' after Simba were left with 6 players (having started the match with 7)
 2016-17-0217,2016/17,Primeira fase,Centre-Sud,15,2016-12-12,,TP Mazembe,SM Sanga Balende,1,2,,,,,,,RSSSF,rsssf:zaire2017:611,,
 2016-17-0218,2016/17,Primeira fase,Centre-Sud,15,2017-03-09,,FC Océan Pacifique,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2017:613,,
 2016-17-0219,2016/17,Primeira fase,Centre-Sud,15,2017-03-09,,AS Simba,JS Groupe Bazano,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:614,,"decidido fora de campo; awarded 3-0, Bazano suspended following no show Mar 1"
@@ -1982,8 +1982,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0261,2016/17,Fase final,,6,2017-05-27,,FC Renaissance du Congo,CS Don Bosco,4,2,,,,,,,RSSSF,rsssf:zaire2017:749,,
 2016-17-0262,2016/17,Fase final,,7,2017-05-05,,OC Bukavu Dawa,CS Don Bosco,1,1,,,,,,,RSSSF,rsssf:zaire2017:753,,
 2016-17-0263,2016/17,Fase final,,7,2017-05-07,,AS Vita Club,TP Mazembe,1,0,,,,,,,RSSSF,rsssf:zaire2017:755,,
-2016-17-0264,2016/17,Fase final,,7,2017-05-08,,DC Motema Pembe,FC Renaissance du Congo,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:757,,"decidido fora de campo; awarded 3-0; Renaissance ""fans"" had stolen three"
-2016-17-0265,2016/17,Fase final,,7,2017-05-08,,OC Muungano,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2017:759,,the ruling]
+2016-17-0264,2016/17,Fase final,,7,2017-05-08,,DC Motema Pembe,FC Renaissance du Congo,3,0,,,awd,,,,RSSSF,rsssf:zaire2017:757,,"decidido fora de campo; awarded 3-0; Renaissance ""fans"" had stolen three of the four corner flags; Renaissance appealed the ruling"
+2016-17-0265,2016/17,Fase final,,7,2017-05-11,,OC Muungano,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2017:759,,
 2016-17-0266,2016/17,Fase final,,8,2017-05-28,,AS Vita Club,SM Sanga Balende,2,0,,,,,,,RSSSF,rsssf:zaire2017:774,,
 2016-17-0267,2016/17,Fase final,,8,2017-05-29,,DC Motema Pembe,TP Mazembe,3,4,,,,,,,RSSSF,rsssf:zaire2017:776,,
 2016-17-0268,2016/17,Fase final,,8,2017-05-30,,FC Renaissance du Congo,OC Bukavu Dawa,3,0,,,,,,,RSSSF,rsssf:zaire2017:778,,
@@ -2029,13 +2029,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0015,2017/18,Primeira fase,Est,4,2017-12-11,,OC Muungano,Etoile du Kivu,2,1,,,,,,,RSSSF,rsssf:zaire2018:74,,
 2017-18-0016,2017/18,Primeira fase,Est,4,2017-12-11,,AS Maniema Union,CS Makiso,2,0,,,,,,,RSSSF,rsssf:zaire2018:75,,
 2017-18-0017,2017/18,Primeira fase,Est,5,2017-12-16,,DC Virunga,OC Bukavu Dawa,1,1,,,,,,,RSSSF,rsssf:zaire2018:79,,
-2017-18-0018,2017/18,Primeira fase,Est,5,2017-12-17,,AS Dauphin Noir,OC Muungano,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:81,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 84' after
-2017-18-0019,2017/18,Primeira fase,Est,5,2017-12-17,,CS Makiso,FC Mont Bleu,2,1,,,,,,,RSSSF,rsssf:zaire2018:82,,Muungano players attacked referee who had
-2017-18-0020,2017/18,Primeira fase,Est,5,2017-12-17,,AS Maniema Union,Etoile du Kivu,3,0,,,,,,,RSSSF,rsssf:zaire2018:83,,awarded a penalty to Dauphin Noir]
+2017-18-0018,2017/18,Primeira fase,Est,5,2017-12-17,,AS Dauphin Noir,OC Muungano,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:81,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 84' after Muungano players attacked referee who had awarded a penalty to Dauphin Noir
+2017-18-0019,2017/18,Primeira fase,Est,5,2017-12-17,,CS Makiso,FC Mont Bleu,2,1,,,,,,,RSSSF,rsssf:zaire2018:82,,
+2017-18-0020,2017/18,Primeira fase,Est,5,2017-12-17,,AS Maniema Union,Etoile du Kivu,3,0,,,,,,,RSSSF,rsssf:zaire2018:83,,
 2017-18-0021,2017/18,Primeira fase,Est,6,2017-11-15,,OC Bukavu Dawa,CS Makiso,1,0,,,,,,,RSSSF,rsssf:zaire2018:87,,
 2017-18-0022,2017/18,Primeira fase,Est,6,2017-12-13,,Etoile du Kivu,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2018:89,,
-2017-18-0023,2017/18,Primeira fase,Est,6,2017-12-22,,OC Muungano,DC Virunga,0,3,,,awd,,,,RSSSF,rsssf:zaire2018:91,,decidido fora de campo; awarded 0-3; Muungano suspended because of
-2017-18-0024,2017/18,Primeira fase,Est,6,2017-12-22,,FC Mont Bleu,AS Maniema Union,2,2,,,,,,,RSSSF,rsssf:zaire2018:92,,incidents in round 5 against Dauphin Noir]
+2017-18-0023,2017/18,Primeira fase,Est,6,2017-12-22,,OC Muungano,DC Virunga,0,3,,,awd,,,,RSSSF,rsssf:zaire2018:91,,decidido fora de campo; awarded 0-3; Muungano suspended because of incidents in round 5 against Dauphin Noir
+2017-18-0024,2017/18,Primeira fase,Est,6,2017-12-22,,FC Mont Bleu,AS Maniema Union,2,2,,,,,,,RSSSF,rsssf:zaire2018:92,,
 2017-18-0025,2017/18,Primeira fase,Est,7,2017-12-06,,FC Mont Bleu,Etoile du Kivu,3,2,,,,,,,RSSSF,rsssf:zaire2018:96,,
 2017-18-0026,2017/18,Primeira fase,Est,7,2017-12-28,,AS Dauphin Noir,DC Virunga,2,1,,,,,,,RSSSF,rsssf:zaire2018:98,,
 2017-18-0027,2017/18,Primeira fase,Est,7,2017-12-28,,AS Maniema Union,OC Bukavu Dawa,0,0,,,,,,,RSSSF,rsssf:zaire2018:99,,
@@ -2132,246 +2132,247 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0118,2017/18,Primeira fase,Ouest,14,2018-02-09,,DC Motema Pembe,FC Renaissance du Congo,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:382,,"decidido fora de campo; awarded 3-0, Renaissance suspended"
 2017-18-0119,2017/18,Primeira fase,Ouest,14,2018-02-10,,AC Rangers,AS Dragons,1,1,,,,,,,RSSSF,rsssf:zaire2018:384,,
 2017-18-0120,2017/18,Primeira fase,Ouest,14,2018-02-14,,AS Vita Club,Racing Club Kinshasa,0,0,,,,,,,RSSSF,rsssf:zaire2018:386,,
-2017-18-0121,2017/18,Primeira fase,Ouest,15,2018-01-19,,Racing Club Kinshasa,DC Motema Pembe,0,3,,,,,,,RSSSF,rsssf:zaire2018:393,,
-2017-18-0122,2017/18,Primeira fase,Ouest,15,2018-02-16,,FC MK Etanchéité,AC Rangers,1,1,,,,,,,RSSSF,rsssf:zaire2018:395,,
-2017-18-0123,2017/18,Primeira fase,Ouest,15,2018-02-17,,FC Renaissance du Congo,FC Nord Sport,1,1,,,,,,,RSSSF,rsssf:zaire2018:397,,
-2017-18-0124,2017/18,Primeira fase,Ouest,15,2018-02-17,,TP Molunge,AS Dragons,1,2,,,,,,,RSSSF,rsssf:zaire2018:398,,
-2017-18-0125,2017/18,Primeira fase,Ouest,16,2018-01-21,,TP Molunge,FC MK Etanchéité,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:403,,"decidido fora de campo; awarded 3-0, MK Etanchéité dns"
-2017-18-0126,2017/18,Primeira fase,Ouest,16,2018-02-24,,FC Nord Sport,AC Rangers,2,2,,,,,,,RSSSF,rsssf:zaire2018:405,,in Kinshasa
-2017-18-0127,2017/18,Primeira fase,Ouest,16,2018-02-24,,Racing Club Kinshasa,FC Renaissance du Congo,0,0,,,,,,,RSSSF,rsssf:zaire2018:406,,
-2017-18-0128,2017/18,Primeira fase,Ouest,16,2018-03-01,,AS Vita Club,AS Dragons,3,0,,,,,,,RSSSF,rsssf:zaire2018:408,,
-2017-18-0129,2017/18,Primeira fase,Ouest,17,2018-02-20,,Racing Club Kinshasa,FC Nord Sport,3,1,,,,,,,RSSSF,rsssf:zaire2018:413,,
-2017-18-0130,2017/18,Primeira fase,Ouest,17,2018-02-20,,AC Rangers,TP Molunge,4,0,,,,,,,RSSSF,rsssf:zaire2018:414,,
-2017-18-0131,2017/18,Primeira fase,Ouest,17,2018-02-21,,AS Dragons,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:416,,
-2017-18-0132,2017/18,Primeira fase,Ouest,17,2018-02-26,,FC MK Etanchéité,AS Vita Club,2,3,,,,,,,RSSSF,rsssf:zaire2018:418,,
-2017-18-0133,2017/18,Primeira fase,Ouest,18,2018-01-17,,FC Renaissance du Congo,AS Dragons,2,2,,,,,,,RSSSF,rsssf:zaire2018:423,,
-2017-18-0134,2017/18,Primeira fase,Ouest,18,2018-02-04,,FC Nord Sport,TP Molunge,2,2,,,,,,,RSSSF,rsssf:zaire2018:425,,
-2017-18-0135,2017/18,Primeira fase,Ouest,18,2018-02-04,,AS Vita Club,AC Rangers,1,2,,,,,,,RSSSF,rsssf:zaire2018:426,,
-2017-18-0136,2017/18,Primeira fase,Ouest,18,2018-03-10,,DC Motema Pembe,FC MK Etanchéité,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:428,,"decidido fora de campo; awarded 3-0, MK Etanchéité suspended"
-2017-18-0137,2017/18,Primeira fase,Centre-Sud,1,2017-11-12,,FC Océan Pacifique,US Tshinkunku,1,1,,,,,,,RSSSF,rsssf:zaire2018:473,,
-2017-18-0138,2017/18,Primeira fase,Centre-Sud,1,2017-11-12,,FC Saint-Eloi Lupopo,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2018:474,,
-2017-18-0139,2017/18,Primeira fase,Centre-Sud,1,2017-11-12,,SM Sanga Balende,AC Dibumba,1,1,,,,,,,RSSSF,rsssf:zaire2018:475,,
-2017-18-0140,2017/18,Primeira fase,Centre-Sud,1,2017-11-13,,CS Don Bosco,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:477,,
-2017-18-0141,2017/18,Primeira fase,Centre-Sud,1,2017-11-13,,TP Mazembe,Ecofoot Katumbi,2,0,,,,,,,RSSSF,rsssf:zaire2018:478,,
-2017-18-0142,2017/18,Primeira fase,Centre-Sud,2,2017-11-18,,AC Dibumba,CS Don Bosco,1,1,,,,,,,RSSSF,rsssf:zaire2018:482,,
-2017-18-0143,2017/18,Primeira fase,Centre-Sud,2,2017-11-20,,Ecofoot Katumbi,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2018:484,,
-2017-18-0144,2017/18,Primeira fase,Centre-Sud,2,2017-11-22,,Lubumbashi Sport,FC Océan Pacifique,4,1,,,,,,,RSSSF,rsssf:zaire2018:486,,
-2017-18-0145,2017/18,Primeira fase,Centre-Sud,2,2017-12-03,,US Tshinkunku,TP Mazembe,1,4,,,,,,,RSSSF,rsssf:zaire2018:488,,
-2017-18-0146,2017/18,Primeira fase,Centre-Sud,2,2018-01-07,,JS Groupe Bazano,FC Saint-Eloi Lupopo,2,5,,,,,,,RSSSF,rsssf:zaire2018:490,,
-2017-18-0147,2017/18,Primeira fase,Centre-Sud,3,2017-11-18,,FC Océan Pacifique,JS Groupe Bazano,0,1,,,,,,,RSSSF,rsssf:zaire2018:494,,
-2017-18-0148,2017/18,Primeira fase,Centre-Sud,3,2017-11-21,,FC Saint-Eloi Lupopo,AC Dibumba,3,1,,,,,,,RSSSF,rsssf:zaire2018:496,,
-2017-18-0149,2017/18,Primeira fase,Centre-Sud,3,2017-12-03,,CS Don Bosco,Ecofoot Katumbi,1,1,,,,,,,RSSSF,rsssf:zaire2018:498,,
-2017-18-0150,2017/18,Primeira fase,Centre-Sud,3,2017-12-10,,SM Sanga Balende,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:500,,
-2017-18-0151,2017/18,Primeira fase,Centre-Sud,3,2018-01-09,,Lubumbashi Sport,US Tshinkunku,2,1,,,,,,,RSSSF,rsssf:zaire2018:502,,
-2017-18-0152,2017/18,Primeira fase,Centre-Sud,4,2017-11-26,,Ecofoot Katumbi,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire2018:506,,
-2017-18-0153,2017/18,Primeira fase,Centre-Sud,4,2017-11-29,,JS Groupe Bazano,Lubumbashi Sport,0,1,,,,,,,RSSSF,rsssf:zaire2018:508,,
-2017-18-0154,2017/18,Primeira fase,Centre-Sud,4,2017-11-29,,TP Mazembe,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2018:509,,
-2017-18-0155,2017/18,Primeira fase,Centre-Sud,4,2017-12-10,,AC Dibumba,FC Océan Pacifique,2,1,,,,,,,RSSSF,rsssf:zaire2018:511,,
-2017-18-0156,2017/18,Primeira fase,Centre-Sud,4,2017-12-17,,US Tshinkunku,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2018:513,,
-2017-18-0157,2017/18,Primeira fase,Centre-Sud,5,2017-11-25,,CS Don Bosco,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2018:517,,
-2017-18-0158,2017/18,Primeira fase,Centre-Sud,5,2017-11-25,,Lubumbashi Sport,AC Dibumba,0,0,,,,,,,RSSSF,rsssf:zaire2018:518,,
-2017-18-0159,2017/18,Primeira fase,Centre-Sud,5,2017-11-26,,JS Groupe Bazano,US Tshinkunku,0,3,,,,,,,RSSSF,rsssf:zaire2018:520,,
-2017-18-0160,2017/18,Primeira fase,Centre-Sud,5,2017-11-30,,FC Océan Pacifique,Ecofoot Katumbi,0,0,,,,,,,RSSSF,rsssf:zaire2018:522,,
-2017-18-0161,2017/18,Primeira fase,Centre-Sud,5,2017-12-14,,FC Saint-Eloi Lupopo,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:524,,
-2017-18-0162,2017/18,Primeira fase,Centre-Sud,6,2017-11-21,,US Tshinkunku,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:528,,
-2017-18-0163,2017/18,Primeira fase,Centre-Sud,6,2017-11-30,,SM Sanga Balende,FC Saint-Eloi Lupopo,3,2,,,,,,,RSSSF,rsssf:zaire2018:530,,
-2017-18-0164,2017/18,Primeira fase,Centre-Sud,6,2017-12-08,,Ecofoot Katumbi,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2018:532,,
-2017-18-0165,2017/18,Primeira fase,Centre-Sud,6,2017-12-17,,AC Dibumba,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2018:534,,
-2017-18-0166,2017/18,Primeira fase,Centre-Sud,6,2017-12-17,,TP Mazembe,FC Océan Pacifique,7,0,,,,,,,RSSSF,rsssf:zaire2018:535,,
-2017-18-0167,2017/18,Primeira fase,Centre-Sud,7,2017-12-06,,FC Océan Pacifique,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire2018:539,,
-2017-18-0168,2017/18,Primeira fase,Centre-Sud,7,2017-12-10,,FC Saint-Eloi Lupopo,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:541,,
-2017-18-0169,2017/18,Primeira fase,Centre-Sud,7,2017-12-21,,Lubumbashi Sport,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:543,,
-2017-18-0170,2017/18,Primeira fase,Centre-Sud,7,2017-12-21,,AC Dibumba,US Tshinkunku,1,1,,,,,,,RSSSF,rsssf:zaire2018:544,,
-2017-18-0171,2017/18,Primeira fase,Centre-Sud,7,2017-12-24,,JS Groupe Bazano,Ecofoot Katumbi,0,0,,,,,,,RSSSF,rsssf:zaire2018:546,,
-2017-18-0172,2017/18,Primeira fase,Centre-Sud,8,2017-12-22,,CS Don Bosco,FC Océan Pacifique,1,0,,,,,,,RSSSF,rsssf:zaire2018:550,,
-2017-18-0173,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,Ecofoot Katumbi,AC Dibumba,1,0,,,,,,,RSSSF,rsssf:zaire2018:552,,
-2017-18-0174,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,SM Sanga Balende,Lubumbashi Sport,0,0,,,,,,,RSSSF,rsssf:zaire2018:553,,
-2017-18-0175,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,TP Mazembe,JS Groupe Bazano,3,1,,,,,,,RSSSF,rsssf:zaire2018:554,,
-2017-18-0176,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,US Tshinkunku,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:555,,
-2017-18-0177,2017/18,Primeira fase,Centre-Sud,9,2017-12-03,,FC Océan Pacifique,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:559,,
-2017-18-0178,2017/18,Primeira fase,Centre-Sud,9,2017-12-06,,AC Dibumba,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:561,,
-2017-18-0179,2017/18,Primeira fase,Centre-Sud,9,2018-01-03,,Lubumbashi Sport,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:563,,
-2017-18-0180,2017/18,Primeira fase,Centre-Sud,9,2018-01-03,,JS Groupe Bazano,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2018:564,,
-2017-18-0181,2017/18,Primeira fase,Centre-Sud,9,2018-01-06,,Ecofoot Katumbi,US Tshinkunku,1,0,,,,,,,RSSSF,rsssf:zaire2018:566,,
-2017-18-0182,2017/18,Primeira fase,Centre-Sud,10,2018-01-13,,Ecofoot Katumbi,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:585,,
-2017-18-0183,2017/18,Primeira fase,Centre-Sud,10,2018-01-14,,Lubumbashi Sport,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire2018:587,,
-2017-18-0184,2017/18,Primeira fase,Centre-Sud,10,2018-01-14,,JS Groupe Bazano,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2018:588,,
-2017-18-0185,2017/18,Primeira fase,Centre-Sud,10,2018-02-14,,AC Dibumba,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2018:590,,
-2017-18-0186,2017/18,Primeira fase,Centre-Sud,10,2018-02-21,,US Tshinkunku,FC Océan Pacifique,1,0,,,,,,,RSSSF,rsssf:zaire2018:592,,
-2017-18-0187,2017/18,Primeira fase,Centre-Sud,11,2018-01-17,,CS Don Bosco,AC Dibumba,2,1,,,,,,,RSSSF,rsssf:zaire2018:596,,
-2017-18-0188,2017/18,Primeira fase,Centre-Sud,11,2018-01-17,,TP Mazembe,US Tshinkunku,6,0,,,,,,,RSSSF,rsssf:zaire2018:597,,
-2017-18-0189,2017/18,Primeira fase,Centre-Sud,11,2018-01-18,,FC Saint-Eloi Lupopo,JS Groupe Bazano,0,2,,,,,,,RSSSF,rsssf:zaire2018:599,,
-2017-18-0190,2017/18,Primeira fase,Centre-Sud,11,2018-01-21,,SM Sanga Balende,Ecofoot Katumbi,2,0,,,,,,,RSSSF,rsssf:zaire2018:601,,
-2017-18-0191,2017/18,Primeira fase,Centre-Sud,11,2018-01-21,,FC Océan Pacifique,Lubumbashi Sport,1,0,,,,,,,RSSSF,rsssf:zaire2018:602,,
-2017-18-0192,2017/18,Primeira fase,Centre-Sud,12,2018-01-27,,Ecofoot Katumbi,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2018:606,,
-2017-18-0193,2017/18,Primeira fase,Centre-Sud,12,2018-01-27,,JS Groupe Bazano,FC Océan Pacifique,1,0,,,,,,,RSSSF,rsssf:zaire2018:607,,
-2017-18-0194,2017/18,Primeira fase,Centre-Sud,12,2018-01-28,,TP Mazembe,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2018:609,,
-2017-18-0195,2017/18,Primeira fase,Centre-Sud,12,2018-02-19,,AC Dibumba,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:611,,
-2017-18-0196,2017/18,Primeira fase,Centre-Sud,12,2018-03-02,,US Tshinkunku,Lubumbashi Sport,0,2,,,,,,,RSSSF,rsssf:zaire2018:613,,
-2017-18-0197,2017/18,Primeira fase,Centre-Sud,13,2018-02-03,,CS Don Bosco,TP Mazembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:617,,
-2017-18-0198,2017/18,Primeira fase,Centre-Sud,13,2018-02-04,,SM Sanga Balende,US Tshinkunku,1,0,,,,,,,RSSSF,rsssf:zaire2018:619,,
-2017-18-0199,2017/18,Primeira fase,Centre-Sud,13,2018-02-04,,FC Océan Pacifique,AC Dibumba,2,1,,,,,,,RSSSF,rsssf:zaire2018:620,,
-2017-18-0200,2017/18,Primeira fase,Centre-Sud,13,2018-02-04,,FC Saint-Eloi Lupopo,Ecofoot Katumbi,0,0,,,,,,,RSSSF,rsssf:zaire2018:621,,
-2017-18-0201,2017/18,Primeira fase,Centre-Sud,13,2018-02-21,,Lubumbashi Sport,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2018:623,,
-2017-18-0202,2017/18,Primeira fase,Centre-Sud,14,2018-01-30,,Ecofoot Katumbi,FC Océan Pacifique,1,1,,,,,,,RSSSF,rsssf:zaire2018:627,,
-2017-18-0203,2017/18,Primeira fase,Centre-Sud,14,2018-02-01,,AC Dibumba,Lubumbashi Sport,0,1,,,,,,,RSSSF,rsssf:zaire2018:629,,
-2017-18-0204,2017/18,Primeira fase,Centre-Sud,14,2018-02-10,,SM Sanga Balende,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2018:631,,
-2017-18-0205,2017/18,Primeira fase,Centre-Sud,14,2018-02-11,,TP Mazembe,FC Saint-Eloi Lupopo,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:633,,decidido fora de campo; awarded 3-0; abandoned at 1-0 in 79' due to pitch
-2017-18-0206,2017/18,Primeira fase,Centre-Sud,14,2018-02-11,,US Tshinkunku,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:634,,invasion by Lupopo supporters]
-2017-18-0207,2017/18,Primeira fase,Centre-Sud,15,2018-01-24,,CS Don Bosco,US Tshinkunku,2,0,,,,,,,RSSSF,rsssf:zaire2018:638,,
-2017-18-0208,2017/18,Primeira fase,Centre-Sud,15,2018-01-24,,JS Groupe Bazano,AC Dibumba,2,1,,,,,,,RSSSF,rsssf:zaire2018:639,,
-2017-18-0209,2017/18,Primeira fase,Centre-Sud,15,2018-01-31,,FC Saint-Eloi Lupopo,SM Sanga Balende,2,0,,,,,,,RSSSF,rsssf:zaire2018:641,,
-2017-18-0210,2017/18,Primeira fase,Centre-Sud,15,2018-02-16,,FC Océan Pacifique,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:643,,
-2017-18-0211,2017/18,Primeira fase,Centre-Sud,15,2018-02-18,,Lubumbashi Sport,Ecofoot Katumbi,0,1,,,,,,,RSSSF,rsssf:zaire2018:645,,
-2017-18-0212,2017/18,Primeira fase,Centre-Sud,16,2018-01-14,,SM Sanga Balende,FC Océan Pacifique,3,0,,,,,,,RSSSF,rsssf:zaire2018:649,,
-2017-18-0213,2017/18,Primeira fase,Centre-Sud,16,2018-02-07,,TP Mazembe,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2018:651,,
-2017-18-0214,2017/18,Primeira fase,Centre-Sud,16,2018-02-24,,CS Don Bosco,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:653,,
-2017-18-0215,2017/18,Primeira fase,Centre-Sud,16,2018-02-25,,Ecofoot Katumbi,JS Groupe Bazano,1,4,,,,,,,RSSSF,rsssf:zaire2018:655,,
-2017-18-0216,2017/18,Primeira fase,Centre-Sud,16,2018-02-25,,US Tshinkunku,AC Dibumba,1,0,,,,,,,RSSSF,rsssf:zaire2018:656,,
-2017-18-0217,2017/18,Primeira fase,Centre-Sud,17,2018-01-21,,JS Groupe Bazano,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:660,,
-2017-18-0218,2017/18,Primeira fase,Centre-Sud,17,2018-01-21,,FC Saint-Eloi Lupopo,US Tshinkunku,2,1,,,,,,,RSSSF,rsssf:zaire2018:661,,
-2017-18-0219,2017/18,Primeira fase,Centre-Sud,17,2018-02-11,,AC Dibumba,Ecofoot Katumbi,1,1,,,,,,,RSSSF,rsssf:zaire2018:663,,
-2017-18-0220,2017/18,Primeira fase,Centre-Sud,17,2018-02-13,,FC Océan Pacifique,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:665,,
-2017-18-0221,2017/18,Primeira fase,Centre-Sud,17,2018-02-24,,Lubumbashi Sport,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire2018:667,,
-2017-18-0222,2017/18,Primeira fase,Centre-Sud,18,2018-02-14,,US Tshinkunku,Ecofoot Katumbi,1,0,,,,,,,RSSSF,rsssf:zaire2018:671,,
-2017-18-0223,2017/18,Primeira fase,Centre-Sud,18,2018-02-27,,CS Don Bosco,Lubumbashi Sport,1,0,,,,,,,RSSSF,rsssf:zaire2018:673,,
-2017-18-0224,2017/18,Primeira fase,Centre-Sud,18,2018-02-28,,FC Saint-Eloi Lupopo,FC Océan Pacifique,3,1,,,,,,,RSSSF,rsssf:zaire2018:675,,
-2017-18-0225,2017/18,Primeira fase,Centre-Sud,18,2018-02-28,,SM Sanga Balende,JS Groupe Bazano,0,1,,,,,,,RSSSF,rsssf:zaire2018:676,,
-2017-18-0226,2017/18,Primeira fase,Centre-Sud,18,2018-03-03,,TP Mazembe,AC Dibumba,6,0,,,,,,,RSSSF,rsssf:zaire2018:678,,
-2017-18-0227,2017/18,Fase final,,1,2018-03-21,,TP Mazembe,AS Dragons,5,0,,,,,,,RSSSF,rsssf:zaire2018:726,,
-2017-18-0228,2017/18,Fase final,,1,2018-03-28,,FC Mont Bleu,JS Groupe Bazano,2,1,,,,,,,RSSSF,rsssf:zaire2018:728,,
-2017-18-0229,2017/18,Fase final,,1,2018-04-05,,FC Saint-Eloi Lupopo,AC Rangers,1,1,,,,,,,RSSSF,rsssf:zaire2018:730,,
-2017-18-0230,2017/18,Fase final,,1,2018-04-18,,SM Sanga Balende,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:732,,
-2017-18-0231,2017/18,Fase final,,1,2018-04-21,,CS Don Bosco,AS Vita Club,1,0,,,,,,,RSSSF,rsssf:zaire2018:734,,
-2017-18-0232,2017/18,Fase final,,1,2018-05-08,,AS Maniema Union,AS Dauphin Noir,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:736,,"decidido fora de campo; awarded 3-0, Dauphin Noir dns"
-2017-18-0233,2017/18,Fase final,,2,2018-03-21,,AS Dauphin Noir,FC Mont Bleu,1,0,,,,,,,RSSSF,rsssf:zaire2018:740,,
-2017-18-0234,2017/18,Fase final,,2,2018-03-28,,AS Dragons,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:742,,
-2017-18-0235,2017/18,Fase final,,2,2018-03-29,,AC Rangers,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2018:744,,
-2017-18-0236,2017/18,Fase final,,2,2018-03-29,,AS Vita Club,SM Sanga Balende,0,2,,,,,,,RSSSF,rsssf:zaire2018:745,,
-2017-18-0237,2017/18,Fase final,,2,2018-04-05,,JS Groupe Bazano,TP Mazembe,1,2,,,,,,,RSSSF,rsssf:zaire2018:747,,
-2017-18-0238,2017/18,Fase final,,2,2018-04-05,,DC Motema Pembe,AS Maniema Union,1,1,,,,,,,RSSSF,rsssf:zaire2018:748,,
-2017-18-0239,2017/18,Fase final,,3,2018-03-24,,AS Dauphin Noir,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:752 ogol:6081836,,
-2017-18-0240,2017/18,Fase final,,3,2018-03-25,,CS Don Bosco,AS Dragons,2,1,,,,,,,RSSSF,rsssf:zaire2018:754 ogol:6081837,,
-2017-18-0241,2017/18,Fase final,,3,2018-03-25,,FC Mont Bleu,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:755 ogol:6081838,,
-2017-18-0242,2017/18,Fase final,,3,2018-04-08,,SM Sanga Balende,AC Rangers,3,0,,,,,,,RSSSF,rsssf:zaire2018:757,,
-2017-18-0243,2017/18,Fase final,,3,2018-04-15,,FC Saint-Eloi Lupopo,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:759,,
-2017-18-0244,2017/18,Fase final,,3,2018-06-02,,AS Maniema Union,AS Vita Club,0,3,,,,,,,RSSSF,rsssf:zaire2018:761,,
-2017-18-0245,2017/18,Fase final,,4,2018-03-25,,AC Rangers,AS Maniema Union,2,3,,,,,,,RSSSF,rsssf:zaire2018:765 ogol:6081842,,
-2017-18-0246,2017/18,Fase final,,4,2018-04-01,,JS Groupe Bazano,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire2018:767 ogol:6081843,,
-2017-18-0247,2017/18,Fase final,,4,2018-04-02,,AS Dragons,SM Sanga Balende,0,2,,,,,,,RSSSF,rsssf:zaire2018:769 ogol:6081844,,
-2017-18-0248,2017/18,Fase final,,4,2018-04-02,,TP Mazembe,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2018:770 ogol:6081845,,
-2017-18-0249,2017/18,Fase final,,4,2018-04-02,,AS Vita Club,FC Mont Bleu,3,1,,,,,,,RSSSF,rsssf:zaire2018:771 ogol:6081846,,
-2017-18-0250,2017/18,Fase final,,4,2018-05-13,,DC Motema Pembe,AS Dauphin Noir,2,1,,,,,,,RSSSF,rsssf:zaire2018:773,,
-2017-18-0251,2017/18,Fase final,,5,2018-03-22,,CS Don Bosco,FC Saint-Eloi Lupopo,2,2,,,,,,,RSSSF,rsssf:zaire2018:777 ogol:6081848,,
-2017-18-0252,2017/18,Fase final,,5,2018-04-10,,DC Motema Pembe,JS Groupe Bazano,5,0,,,,,,,RSSSF,rsssf:zaire2018:779 ogol:6081849,,
-2017-18-0253,2017/18,Fase final,,5,2018-04-11,,AS Dauphin Noir,AS Vita Club,,,,,abd,,,,RSSSF,rsssf:zaire2018:781,,abandonado ou suspenso; não vale na tabela; abandoned at 0-4 at half-time due to heavy rain
-2017-18-0254,2017/18,Fase final,,5,2018-04-12,,AS Dauphin Noir,AS Vita Club,0,4,,,,,,,RSSSF,rsssf:zaire2018:783,,second half; jogo repetido (o primeiro foi suspenso)
-2017-18-0255,2017/18,Fase final,,5,2018-04-12,,SM Sanga Balende,TP Mazembe,,,,,abd,,,,RSSSF,rsssf:zaire2018:784,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to heavy rain
-2017-18-0256,2017/18,Fase final,,5,2018-04-13,,SM Sanga Balende,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:786,,second half; jogo repetido (o primeiro foi suspenso)
-2017-18-0257,2017/18,Fase final,,5,2018-05-12,,AS Maniema Union,AS Dragons,3,0,,,,,,,RSSSF,rsssf:zaire2018:788,,
-2017-18-0258,2017/18,Fase final,,5,2018-05-13,,FC Mont Bleu,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:790,,"decidido fora de campo; awarded 3-0, Rangers dns"
-2017-18-0259,2017/18,Fase final,,6,2018-04-05,,AS Dragons,FC Mont Bleu,2,2,,,,,,,RSSSF,rsssf:zaire2018:794 ogol:6081854,,
-2017-18-0260,2017/18,Fase final,,6,2018-04-18,,AC Rangers,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2018:796,,
-2017-18-0261,2017/18,Fase final,,6,2018-04-18,,TP Mazembe,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire2018:797,,
-2017-18-0262,2017/18,Fase final,,6,2018-04-22,,FC Saint-Eloi Lupopo,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2018:799,,
-2017-18-0263,2017/18,Fase final,,6,2018-05-06,,JS Groupe Bazano,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:801,,
-2017-18-0264,2017/18,Fase final,,6,2018-05-31,,AS Vita Club,DC Motema Pembe,2,1,,,,,,,RSSSF,rsssf:zaire2018:803,,
-2017-18-0265,2017/18,Fase final,,7,2018-04-15,,AS Dauphin Noir,AS Dragons,0,4,,,,,,,RSSSF,rsssf:zaire2018:807 ogol:6081860,,
-2017-18-0266,2017/18,Fase final,,7,2018-04-25,,AS Vita Club,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2018:809,,
-2017-18-0267,2017/18,Fase final,,7,2018-04-25,,SM Sanga Balende,CS Don Bosco,4,0,,,,,,,RSSSF,rsssf:zaire2018:810,,
-2017-18-0268,2017/18,Fase final,,7,2018-04-25,,FC Mont Bleu,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:811,,
-2017-18-0269,2017/18,Fase final,,7,2018-04-25,,DC Motema Pembe,AC Rangers,3,0,,,,,,,RSSSF,rsssf:zaire2018:812,,
-2017-18-0270,2017/18,Fase final,,7,2018-04-27,,AS Maniema Union,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:814,,
-2017-18-0271,2017/18,Fase final,,8,2018-03-21,,AC Rangers,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2018:818,,
-2017-18-0272,2017/18,Fase final,,8,2018-03-21,,JS Groupe Bazano,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire2018:819,,
-2017-18-0273,2017/18,Fase final,,8,2018-04-15,,CS Don Bosco,AS Maniema Union,0,2,,,,,,,RSSSF,rsssf:zaire2018:821 ogol:6081868,,
-2017-18-0274,2017/18,Fase final,,8,2018-04-19,,FC Saint-Eloi Lupopo,FC Mont Bleu,5,1,,,,,,,RSSSF,rsssf:zaire2018:823 ogol:6081869,,
-2017-18-0275,2017/18,Fase final,,8,2018-04-21,,TP Mazembe,AS Dauphin Noir,3,0,,,,,,,RSSSF,rsssf:zaire2018:825 ogol:6081870,,
-2017-18-0276,2017/18,Fase final,,8,2018-04-21,,AS Dragons,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:826 ogol:6081871,,
-2017-18-0277,2017/18,Fase final,,9,2018-04-13,,AC Rangers,JS Groupe Bazano,1,0,,,,,,,RSSSF,rsssf:zaire2018:830,,
-2017-18-0278,2017/18,Fase final,,9,2018-04-28,,AS Vita Club,AS Dragons,1,1,,,,,,,RSSSF,rsssf:zaire2018:832 ogol:6081873,,
-2017-18-0279,2017/18,Fase final,,9,2018-04-28,,DC Motema Pembe,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:833 ogol:6081874,,
-2017-18-0280,2017/18,Fase final,,9,2018-04-30,,AS Maniema Union,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2018:835 ogol:6081875,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 90+2' due
-2017-18-0281,2017/18,Fase final,,9,2018-04-30,,FC Mont Bleu,CS Don Bosco,2,0,,,,,,,RSSSF,rsssf:zaire2018:836 ogol:6081876,,to pitch invasion]
-2017-18-0282,2017/18,Fase final,,9,2018-04-30,,AS Dauphin Noir,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:837 ogol:6081877,,
-2017-18-0283,2017/18,Fase final,,10,2018-04-07,,CS Don Bosco,AS Dauphin Noir,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:841,,"decidido fora de campo; awarded 3-0, Dauphin Noir dns"
-2017-18-0284,2017/18,Fase final,,10,2018-04-22,,JS Groupe Bazano,AS Maniema Union,1,1,,,,,,,RSSSF,rsssf:zaire2018:843,,
-2017-18-0285,2017/18,Fase final,,10,2018-05-06,,AS Dragons,AC Rangers,1,2,,,,,,,RSSSF,rsssf:zaire2018:845 ogol:6081880,,
-2017-18-0286,2017/18,Fase final,,10,2018-05-06,,FC Saint-Eloi Lupopo,DC Motema Pembe,1,4,,,,,,,RSSSF,rsssf:zaire2018:846 ogol:6081881,,
-2017-18-0287,2017/18,Fase final,,10,2018-05-08,,FC Mont Bleu,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2018:848 ogol:6081882,,
-2017-18-0288,2017/18,Fase final,,10,2018-05-20,,TP Mazembe,AS Vita Club,0,0,,,,,,,RSSSF,rsssf:zaire2018:850,,
-2017-18-0289,2017/18,Fase final,,11,2018-04-18,,AS Dragons,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:854,,
-2017-18-0290,2017/18,Fase final,,11,2018-05-01,,AC Rangers,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire2018:856,,
-2017-18-0291,2017/18,Fase final,,11,2018-05-04,,AS Dauphin Noir,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2018:858 ogol:6081886,,
-2017-18-0292,2017/18,Fase final,,11,2018-05-09,,DC Motema Pembe,CS Don Bosco,2,0,,,,,,,RSSSF,rsssf:zaire2018:860 ogol:6081887,,
-2017-18-0293,2017/18,Fase final,,11,2018-05-11,,AS Vita Club,FC Saint-Eloi Lupopo,3,0,,,,,,,RSSSF,rsssf:zaire2018:862 ogol:6081888,,
-2017-18-0294,2017/18,Fase final,,11,2018-05-16,,FC Mont Bleu,AS Maniema Union,1,1,,,,,,,RSSSF,rsssf:zaire2018:864 ogol:6081889,,
-2017-18-0295,2017/18,Fase final,,12,2018-05-26,,AC Rangers,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:868 ogol:6081890,,
-2017-18-0296,2017/18,Fase final,,12,2018-05-31,,AS Dauphin Noir,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire2018:870,,
-2017-18-0297,2017/18,Fase final,,12,2018-05-31,,AS Dragons,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:871,,
-2017-18-0298,2017/18,Fase final,,12,2018-06-30,,JS Groupe Bazano,FC Mont Bleu,1,0,,,,,,,RSSSF,rsssf:zaire2018:873,,
-2017-18-0299,2017/18,Fase final,,12,2018-07-04,,AS Vita Club,CS Don Bosco,3,0,,,,,,,RSSSF,rsssf:zaire2018:875,,
-2017-18-0300,2017/18,Fase final,,12,2018-07-04,,DC Motema Pembe,SM Sanga Balende,2,0,,,,,,,RSSSF,rsssf:zaire2018:876,,
-2017-18-0301,2017/18,Fase final,,13,2018-06-26,,TP Mazembe,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2018:880,,
-2017-18-0302,2017/18,Fase final,,13,2018-06-27,,FC Saint-Eloi Lupopo,AS Dragons,3,0,,,,,,,RSSSF,rsssf:zaire2018:882,,
-2017-18-0303,2017/18,Fase final,,13,2018-06-27,,SM Sanga Balende,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2018:883,,
-2017-18-0304,2017/18,Fase final,,13,2018-06-27,,AS Maniema Union,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:884,,
-2017-18-0305,2017/18,Fase final,,13,2018-07-09,,CS Don Bosco,AC Rangers,0,2,,,,,,,RSSSF,rsssf:zaire2018:886,,
-2017-18-0306,2017/18,Fase final,,13,2018-07-14,,FC Mont Bleu,AS Dauphin Noir,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:888,,"decidido fora de campo; awarded 3-0, Dauphin Noir dns"
-2017-18-0307,2017/18,Fase final,,14,2018-06-03,,TP Mazembe,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire2018:892 ogol:6081902,,
-2017-18-0308,2017/18,Fase final,,14,2018-06-04,,DC Motema Pembe,FC Mont Bleu,3,0,,,,,,,RSSSF,rsssf:zaire2018:894 ogol:6081903,,
-2017-18-0309,2017/18,Fase final,,14,2018-06-07,,JS Groupe Bazano,AS Dauphin Noir,2,1,,,,,,,RSSSF,rsssf:zaire2018:896 ogol:6081904,,
-2017-18-0310,2017/18,Fase final,,14,2018-06-30,,AS Dragons,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2018:898,,
-2017-18-0311,2017/18,Fase final,,14,2018-07-01,,AC Rangers,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2018:900,,
-2017-18-0312,2017/18,Fase final,,14,2018-07-01,,AS Vita Club,AS Maniema Union,4,0,,,,,,,RSSSF,rsssf:zaire2018:901,,
-2017-18-0313,2017/18,Fase final,,15,2018-05-30,,FC Saint-Eloi Lupopo,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2018:905 ogol:6081908,,
-2017-18-0314,2017/18,Fase final,,15,2018-06-06,,CS Don Bosco,TP Mazembe,0,9,,,,,,,RSSSF,rsssf:zaire2018:907 ogol:6081909,,
-2017-18-0315,2017/18,Fase final,,15,2018-06-07,,FC Mont Bleu,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2018:909 ogol:6081910,,
-2017-18-0316,2017/18,Fase final,,15,2018-06-07,,AS Maniema Union,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:910 ogol:6081911,,"decidido fora de campo; awarded 3-0, Rangers dns"
-2017-18-0317,2017/18,Fase final,,15,2018-07-07,,AS Dauphin Noir,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:912,,
-2017-18-0318,2017/18,Fase final,,15,2018-07-08,,SM Sanga Balende,AS Dragons,6,0,,,,,,,RSSSF,rsssf:zaire2018:914,,
-2017-18-0319,2017/18,Fase final,,16,2018-06-23,,AS Vita Club,AS Dauphin Noir,8,0,,,,,,,RSSSF,rsssf:zaire2018:918 ogol:6081914,,
-2017-18-0320,2017/18,Fase final,,16,2018-06-23,,TP Mazembe,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2018:919 ogol:6081915,,
-2017-18-0321,2017/18,Fase final,,16,2018-06-24,,AS Dragons,AS Maniema Union,1,2,,,,,,,RSSSF,rsssf:zaire2018:921 ogol:6081916,,
-2017-18-0322,2017/18,Fase final,,16,2018-06-24,,JS Groupe Bazano,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:922 ogol:6081917,,
-2017-18-0323,2017/18,Fase final,,16,2018-07-03,,AC Rangers,FC Mont Bleu,5,2,,,,,,,RSSSF,rsssf:zaire2018:924,,
-2017-18-0324,2017/18,Fase final,,16,2018-07-07,,FC Saint-Eloi Lupopo,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:926,,
-2017-18-0325,2017/18,Fase final,,17,2018-05-27,,CS Don Bosco,JS Groupe Bazano,4,0,,,,,,,RSSSF,rsssf:zaire2018:930,,
-2017-18-0326,2017/18,Fase final,,17,2018-06-07,,SM Sanga Balende,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:932,,
-2017-18-0327,2017/18,Fase final,,17,2018-06-10,,FC Mont Bleu,AS Dragons,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:934,,"decidido fora de campo; awarded 3-0, Dragons dns"
-2017-18-0328,2017/18,Fase final,,17,2018-06-10,,AS Maniema Union,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:935,,
-2017-18-0329,2017/18,Fase final,,17,2018-06-20,,DC Motema Pembe,AS Vita Club,1,3,,,,,,,RSSSF,rsssf:zaire2018:937 ogol:6081924,,
-2017-18-0330,2017/18,Fase final,,17,2018-06-25,,AS Dauphin Noir,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2018:939 ogol:6081925,,played in Kinshasa
-2017-18-0331,2017/18,Fase final,,18,2018-06-10,,JS Groupe Bazano,AS Vita Club,1,3,,,,,,,RSSSF,rsssf:zaire2018:943,,
-2017-18-0332,2017/18,Fase final,,18,2018-06-20,,CS Don Bosco,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2018:945 ogol:6081927,,
-2017-18-0333,2017/18,Fase final,,18,2018-06-20,,TP Mazembe,FC Mont Bleu,1,0,,,,,,,RSSSF,rsssf:zaire2018:946 ogol:6081928,,
-2017-18-0334,2017/18,Fase final,,18,2018-06-20,,AS Dragons,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2018:947 ogol:6081929,,
-2017-18-0335,2017/18,Fase final,,18,2018-06-21,,FC Saint-Eloi Lupopo,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire2018:949 ogol:6081930,,
-2017-18-0336,2017/18,Fase final,,18,2018-07-14,,AC Rangers,DC Motema Pembe,0,3,,,,,,,RSSSF,rsssf:zaire2018:951,,
-2017-18-0337,2017/18,Fase final,,19,2018-06-13,,AS Dauphin Noir,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:955,,
-2017-18-0338,2017/18,Fase final,,19,2018-06-13,,SM Sanga Balende,JS Groupe Bazano,6,0,,,,,,,RSSSF,rsssf:zaire2018:956,,
-2017-18-0339,2017/18,Fase final,,19,2018-06-13,,AS Vita Club,AC Rangers,6,1,,,,,,,RSSSF,rsssf:zaire2018:957,,
-2017-18-0340,2017/18,Fase final,,19,2018-06-13,,AS Maniema Union,CS Don Bosco,2,0,,,,,,,RSSSF,rsssf:zaire2018:958,,
-2017-18-0341,2017/18,Fase final,,19,2018-06-13,,DC Motema Pembe,AS Dragons,4,1,,,,,,,RSSSF,rsssf:zaire2018:959,,
-2017-18-0342,2017/18,Fase final,,19,2018-06-16,,FC Mont Bleu,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:961,,
-2017-18-0343,2017/18,Fase final,,20,2018-06-10,,FC Saint-Eloi Lupopo,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2018:965,,
-2017-18-0344,2017/18,Fase final,,20,2018-06-23,,CS Don Bosco,FC Mont Bleu,0,0,,,,,,,RSSSF,rsssf:zaire2018:967,,
-2017-18-0345,2017/18,Fase final,,20,2018-06-30,,TP Mazembe,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:969,,
-2017-18-0346,2017/18,Fase final,,20,2018-07-11,,JS Groupe Bazano,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2018:971 ogol:6081941,,
-2017-18-0347,2017/18,Fase final,,20,2018-07-12,,AS Dragons,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2018:973 ogol:6081942,,
-2017-18-0348,2017/18,Fase final,,20,2018-07-14,,SM Sanga Balende,AS Maniema Union,3,0,,,n/p,,,,RSSSF,rsssf:zaire2018:975 ogol:6081943,,"decidido fora de campo; awarded 3-0, Maniema dns"
-2017-18-0349,2017/18,Fase final,,21,2018-06-01,,SM Sanga Balende,FC Mont Bleu,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:979,,decidido fora de campo; awarded 3-0; Mont Bleu dns as there were no flights from Kinshasa to Mbuji-Mayi
-2017-18-0350,2017/18,Fase final,,21,2018-06-04,,AC Rangers,AS Dragons,0,1,,,,,,,RSSSF,rsssf:zaire2018:981,,
-2017-18-0351,2017/18,Fase final,,21,2018-06-16,,AS Dauphin Noir,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2018:983,,
-2017-18-0352,2017/18,Fase final,,21,2018-06-16,,AS Maniema Union,JS Groupe Bazano,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:984,,"decidido fora de campo; awarded 3-0, Bazano dns"
-2017-18-0353,2017/18,Fase final,,21,2018-06-17,,AS Vita Club,TP Mazembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:986,,
-2017-18-0354,2017/18,Fase final,,21,2018-07-12,,DC Motema Pembe,FC Saint-Eloi Lupopo,2,0,,,,,,,RSSSF,rsssf:zaire2018:988 ogol:6081949,,
-2017-18-0355,2017/18,Fase final,,22,2018-06-03,,SM Sanga Balende,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2018:992,,
-2017-18-0356,2017/18,Fase final,,22,2018-06-09,,CS Don Bosco,DC Motema Pembe,1,2,,,,,,,RSSSF,rsssf:zaire2018:994,,
-2017-18-0357,2017/18,Fase final,,22,2018-07-03,,JS Groupe Bazano,AS Dragons,1,0,,,,,,,RSSSF,rsssf:zaire2018:996,,
-2017-18-0358,2017/18,Fase final,,22,2018-07-06,,TP Mazembe,AC Rangers,3,0,,,,,,,RSSSF,rsssf:zaire2018:998,,
-2017-18-0359,2017/18,Fase final,,22,2018-07-09,,FC Saint-Eloi Lupopo,AS Vita Club,0,3,,,,,,,RSSSF,rsssf:zaire2018:1000,,
-2017-18-0360,2017/18,Fase final,,22,2018-07-11,,AS Maniema Union,FC Mont Bleu,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:1002,,"decidido fora de campo; awarded 3-0, Mont Bleu dns"
+2017-18-0121,2017/18,Primeira fase,Ouest,14,2018-02-14,,FC Nord Sport,FC MK Etanchéité,,,,,emp,,,,RSSSF,rsssf:zaire2018:388,,empate sem placar conhecido (a página diz só que foi empate); 1-1?
+2017-18-0122,2017/18,Primeira fase,Ouest,15,2018-01-19,,Racing Club Kinshasa,DC Motema Pembe,0,3,,,,,,,RSSSF,rsssf:zaire2018:393,,
+2017-18-0123,2017/18,Primeira fase,Ouest,15,2018-02-16,,FC MK Etanchéité,AC Rangers,1,1,,,,,,,RSSSF,rsssf:zaire2018:395,,
+2017-18-0124,2017/18,Primeira fase,Ouest,15,2018-02-17,,FC Renaissance du Congo,FC Nord Sport,1,1,,,,,,,RSSSF,rsssf:zaire2018:397,,
+2017-18-0125,2017/18,Primeira fase,Ouest,15,2018-02-17,,TP Molunge,AS Dragons,1,2,,,,,,,RSSSF,rsssf:zaire2018:398,,
+2017-18-0126,2017/18,Primeira fase,Ouest,16,2018-01-21,,TP Molunge,FC MK Etanchéité,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:403,,"decidido fora de campo; awarded 3-0, MK Etanchéité dns"
+2017-18-0127,2017/18,Primeira fase,Ouest,16,2018-02-24,,FC Nord Sport,AC Rangers,2,2,,,,,,,RSSSF,rsssf:zaire2018:405,,in Kinshasa
+2017-18-0128,2017/18,Primeira fase,Ouest,16,2018-02-24,,Racing Club Kinshasa,FC Renaissance du Congo,0,0,,,,,,,RSSSF,rsssf:zaire2018:406,,
+2017-18-0129,2017/18,Primeira fase,Ouest,16,2018-03-01,,AS Vita Club,AS Dragons,3,0,,,,,,,RSSSF,rsssf:zaire2018:408,,
+2017-18-0130,2017/18,Primeira fase,Ouest,17,2018-02-20,,Racing Club Kinshasa,FC Nord Sport,3,1,,,,,,,RSSSF,rsssf:zaire2018:413,,
+2017-18-0131,2017/18,Primeira fase,Ouest,17,2018-02-20,,AC Rangers,TP Molunge,4,0,,,,,,,RSSSF,rsssf:zaire2018:414,,
+2017-18-0132,2017/18,Primeira fase,Ouest,17,2018-02-21,,AS Dragons,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:416,,
+2017-18-0133,2017/18,Primeira fase,Ouest,17,2018-02-26,,FC MK Etanchéité,AS Vita Club,2,3,,,,,,,RSSSF,rsssf:zaire2018:418,,
+2017-18-0134,2017/18,Primeira fase,Ouest,18,2018-01-17,,FC Renaissance du Congo,AS Dragons,2,2,,,,,,,RSSSF,rsssf:zaire2018:423,,
+2017-18-0135,2017/18,Primeira fase,Ouest,18,2018-02-04,,FC Nord Sport,TP Molunge,2,2,,,,,,,RSSSF,rsssf:zaire2018:425,,
+2017-18-0136,2017/18,Primeira fase,Ouest,18,2018-02-04,,AS Vita Club,AC Rangers,1,2,,,,,,,RSSSF,rsssf:zaire2018:426,,
+2017-18-0137,2017/18,Primeira fase,Ouest,18,2018-03-10,,DC Motema Pembe,FC MK Etanchéité,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:428,,"decidido fora de campo; awarded 3-0, MK Etanchéité suspended"
+2017-18-0138,2017/18,Primeira fase,Centre-Sud,1,2017-11-12,,FC Océan Pacifique,US Tshinkunku,1,1,,,,,,,RSSSF,rsssf:zaire2018:473,,
+2017-18-0139,2017/18,Primeira fase,Centre-Sud,1,2017-11-12,,FC Saint-Eloi Lupopo,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2018:474,,
+2017-18-0140,2017/18,Primeira fase,Centre-Sud,1,2017-11-12,,SM Sanga Balende,AC Dibumba,1,1,,,,,,,RSSSF,rsssf:zaire2018:475,,
+2017-18-0141,2017/18,Primeira fase,Centre-Sud,1,2017-11-13,,CS Don Bosco,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:477,,
+2017-18-0142,2017/18,Primeira fase,Centre-Sud,1,2017-11-13,,TP Mazembe,Ecofoot Katumbi,2,0,,,,,,,RSSSF,rsssf:zaire2018:478,,
+2017-18-0143,2017/18,Primeira fase,Centre-Sud,2,2017-11-18,,AC Dibumba,CS Don Bosco,1,1,,,,,,,RSSSF,rsssf:zaire2018:482,,
+2017-18-0144,2017/18,Primeira fase,Centre-Sud,2,2017-11-20,,Ecofoot Katumbi,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2018:484,,
+2017-18-0145,2017/18,Primeira fase,Centre-Sud,2,2017-11-22,,Lubumbashi Sport,FC Océan Pacifique,4,1,,,,,,,RSSSF,rsssf:zaire2018:486,,
+2017-18-0146,2017/18,Primeira fase,Centre-Sud,2,2017-12-03,,US Tshinkunku,TP Mazembe,1,4,,,,,,,RSSSF,rsssf:zaire2018:488,,
+2017-18-0147,2017/18,Primeira fase,Centre-Sud,2,2018-01-07,,JS Groupe Bazano,FC Saint-Eloi Lupopo,2,5,,,,,,,RSSSF,rsssf:zaire2018:490,,
+2017-18-0148,2017/18,Primeira fase,Centre-Sud,3,2017-11-18,,FC Océan Pacifique,JS Groupe Bazano,0,1,,,,,,,RSSSF,rsssf:zaire2018:494,,
+2017-18-0149,2017/18,Primeira fase,Centre-Sud,3,2017-11-21,,FC Saint-Eloi Lupopo,AC Dibumba,3,1,,,,,,,RSSSF,rsssf:zaire2018:496,,
+2017-18-0150,2017/18,Primeira fase,Centre-Sud,3,2017-12-03,,CS Don Bosco,Ecofoot Katumbi,1,1,,,,,,,RSSSF,rsssf:zaire2018:498,,
+2017-18-0151,2017/18,Primeira fase,Centre-Sud,3,2017-12-10,,SM Sanga Balende,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:500,,
+2017-18-0152,2017/18,Primeira fase,Centre-Sud,3,2018-01-09,,Lubumbashi Sport,US Tshinkunku,2,1,,,,,,,RSSSF,rsssf:zaire2018:502,,
+2017-18-0153,2017/18,Primeira fase,Centre-Sud,4,2017-11-26,,Ecofoot Katumbi,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire2018:506,,
+2017-18-0154,2017/18,Primeira fase,Centre-Sud,4,2017-11-29,,JS Groupe Bazano,Lubumbashi Sport,0,1,,,,,,,RSSSF,rsssf:zaire2018:508,,
+2017-18-0155,2017/18,Primeira fase,Centre-Sud,4,2017-11-29,,TP Mazembe,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2018:509,,
+2017-18-0156,2017/18,Primeira fase,Centre-Sud,4,2017-12-10,,AC Dibumba,FC Océan Pacifique,2,1,,,,,,,RSSSF,rsssf:zaire2018:511,,
+2017-18-0157,2017/18,Primeira fase,Centre-Sud,4,2017-12-17,,US Tshinkunku,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2018:513,,
+2017-18-0158,2017/18,Primeira fase,Centre-Sud,5,2017-11-25,,CS Don Bosco,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2018:517,,
+2017-18-0159,2017/18,Primeira fase,Centre-Sud,5,2017-11-25,,Lubumbashi Sport,AC Dibumba,0,0,,,,,,,RSSSF,rsssf:zaire2018:518,,
+2017-18-0160,2017/18,Primeira fase,Centre-Sud,5,2017-11-26,,JS Groupe Bazano,US Tshinkunku,0,3,,,,,,,RSSSF,rsssf:zaire2018:520,,
+2017-18-0161,2017/18,Primeira fase,Centre-Sud,5,2017-11-30,,FC Océan Pacifique,Ecofoot Katumbi,0,0,,,,,,,RSSSF,rsssf:zaire2018:522,,
+2017-18-0162,2017/18,Primeira fase,Centre-Sud,5,2017-12-14,,FC Saint-Eloi Lupopo,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:524,,
+2017-18-0163,2017/18,Primeira fase,Centre-Sud,6,2017-11-21,,US Tshinkunku,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:528,,
+2017-18-0164,2017/18,Primeira fase,Centre-Sud,6,2017-11-30,,SM Sanga Balende,FC Saint-Eloi Lupopo,3,2,,,,,,,RSSSF,rsssf:zaire2018:530,,
+2017-18-0165,2017/18,Primeira fase,Centre-Sud,6,2017-12-08,,Ecofoot Katumbi,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2018:532,,
+2017-18-0166,2017/18,Primeira fase,Centre-Sud,6,2017-12-17,,AC Dibumba,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2018:534,,
+2017-18-0167,2017/18,Primeira fase,Centre-Sud,6,2017-12-17,,TP Mazembe,FC Océan Pacifique,7,0,,,,,,,RSSSF,rsssf:zaire2018:535,,
+2017-18-0168,2017/18,Primeira fase,Centre-Sud,7,2017-12-06,,FC Océan Pacifique,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire2018:539,,
+2017-18-0169,2017/18,Primeira fase,Centre-Sud,7,2017-12-10,,FC Saint-Eloi Lupopo,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:541,,
+2017-18-0170,2017/18,Primeira fase,Centre-Sud,7,2017-12-21,,Lubumbashi Sport,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:543,,
+2017-18-0171,2017/18,Primeira fase,Centre-Sud,7,2017-12-21,,AC Dibumba,US Tshinkunku,1,1,,,,,,,RSSSF,rsssf:zaire2018:544,,
+2017-18-0172,2017/18,Primeira fase,Centre-Sud,7,2017-12-24,,JS Groupe Bazano,Ecofoot Katumbi,0,0,,,,,,,RSSSF,rsssf:zaire2018:546,,
+2017-18-0173,2017/18,Primeira fase,Centre-Sud,8,2017-12-22,,CS Don Bosco,FC Océan Pacifique,1,0,,,,,,,RSSSF,rsssf:zaire2018:550,,
+2017-18-0174,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,Ecofoot Katumbi,AC Dibumba,1,0,,,,,,,RSSSF,rsssf:zaire2018:552,,
+2017-18-0175,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,SM Sanga Balende,Lubumbashi Sport,0,0,,,,,,,RSSSF,rsssf:zaire2018:553,,
+2017-18-0176,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,TP Mazembe,JS Groupe Bazano,3,1,,,,,,,RSSSF,rsssf:zaire2018:554,,
+2017-18-0177,2017/18,Primeira fase,Centre-Sud,8,2017-12-27,,US Tshinkunku,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:555,,
+2017-18-0178,2017/18,Primeira fase,Centre-Sud,9,2017-12-03,,FC Océan Pacifique,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:559,,
+2017-18-0179,2017/18,Primeira fase,Centre-Sud,9,2017-12-06,,AC Dibumba,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:561,,
+2017-18-0180,2017/18,Primeira fase,Centre-Sud,9,2018-01-03,,Lubumbashi Sport,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:563,,
+2017-18-0181,2017/18,Primeira fase,Centre-Sud,9,2018-01-03,,JS Groupe Bazano,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2018:564,,
+2017-18-0182,2017/18,Primeira fase,Centre-Sud,9,2018-01-06,,Ecofoot Katumbi,US Tshinkunku,1,0,,,,,,,RSSSF,rsssf:zaire2018:566,,
+2017-18-0183,2017/18,Primeira fase,Centre-Sud,10,2018-01-13,,Ecofoot Katumbi,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:585,,
+2017-18-0184,2017/18,Primeira fase,Centre-Sud,10,2018-01-14,,Lubumbashi Sport,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire2018:587,,
+2017-18-0185,2017/18,Primeira fase,Centre-Sud,10,2018-01-14,,JS Groupe Bazano,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2018:588,,
+2017-18-0186,2017/18,Primeira fase,Centre-Sud,10,2018-02-14,,AC Dibumba,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2018:590,,
+2017-18-0187,2017/18,Primeira fase,Centre-Sud,10,2018-02-21,,US Tshinkunku,FC Océan Pacifique,1,0,,,,,,,RSSSF,rsssf:zaire2018:592,,
+2017-18-0188,2017/18,Primeira fase,Centre-Sud,11,2018-01-17,,CS Don Bosco,AC Dibumba,2,1,,,,,,,RSSSF,rsssf:zaire2018:596,,
+2017-18-0189,2017/18,Primeira fase,Centre-Sud,11,2018-01-17,,TP Mazembe,US Tshinkunku,6,0,,,,,,,RSSSF,rsssf:zaire2018:597,,
+2017-18-0190,2017/18,Primeira fase,Centre-Sud,11,2018-01-18,,FC Saint-Eloi Lupopo,JS Groupe Bazano,0,2,,,,,,,RSSSF,rsssf:zaire2018:599,,
+2017-18-0191,2017/18,Primeira fase,Centre-Sud,11,2018-01-21,,SM Sanga Balende,Ecofoot Katumbi,2,0,,,,,,,RSSSF,rsssf:zaire2018:601,,
+2017-18-0192,2017/18,Primeira fase,Centre-Sud,11,2018-01-21,,FC Océan Pacifique,Lubumbashi Sport,1,0,,,,,,,RSSSF,rsssf:zaire2018:602,,
+2017-18-0193,2017/18,Primeira fase,Centre-Sud,12,2018-01-27,,Ecofoot Katumbi,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2018:606,,
+2017-18-0194,2017/18,Primeira fase,Centre-Sud,12,2018-01-27,,JS Groupe Bazano,FC Océan Pacifique,1,0,,,,,,,RSSSF,rsssf:zaire2018:607,,
+2017-18-0195,2017/18,Primeira fase,Centre-Sud,12,2018-01-28,,TP Mazembe,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2018:609,,
+2017-18-0196,2017/18,Primeira fase,Centre-Sud,12,2018-02-19,,AC Dibumba,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:611,,
+2017-18-0197,2017/18,Primeira fase,Centre-Sud,12,2018-03-02,,US Tshinkunku,Lubumbashi Sport,0,2,,,,,,,RSSSF,rsssf:zaire2018:613,,
+2017-18-0198,2017/18,Primeira fase,Centre-Sud,13,2018-02-03,,CS Don Bosco,TP Mazembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:617,,
+2017-18-0199,2017/18,Primeira fase,Centre-Sud,13,2018-02-04,,SM Sanga Balende,US Tshinkunku,1,0,,,,,,,RSSSF,rsssf:zaire2018:619,,
+2017-18-0200,2017/18,Primeira fase,Centre-Sud,13,2018-02-04,,FC Océan Pacifique,AC Dibumba,2,1,,,,,,,RSSSF,rsssf:zaire2018:620,,
+2017-18-0201,2017/18,Primeira fase,Centre-Sud,13,2018-02-04,,FC Saint-Eloi Lupopo,Ecofoot Katumbi,0,0,,,,,,,RSSSF,rsssf:zaire2018:621,,
+2017-18-0202,2017/18,Primeira fase,Centre-Sud,13,2018-02-21,,Lubumbashi Sport,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2018:623,,
+2017-18-0203,2017/18,Primeira fase,Centre-Sud,14,2018-01-30,,Ecofoot Katumbi,FC Océan Pacifique,1,1,,,,,,,RSSSF,rsssf:zaire2018:627,,
+2017-18-0204,2017/18,Primeira fase,Centre-Sud,14,2018-02-01,,AC Dibumba,Lubumbashi Sport,0,1,,,,,,,RSSSF,rsssf:zaire2018:629,,
+2017-18-0205,2017/18,Primeira fase,Centre-Sud,14,2018-02-10,,SM Sanga Balende,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2018:631,,
+2017-18-0206,2017/18,Primeira fase,Centre-Sud,14,2018-02-11,,TP Mazembe,FC Saint-Eloi Lupopo,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:633,,decidido fora de campo; awarded 3-0; abandoned at 1-0 in 79' due to pitch invasion by Lupopo supporters
+2017-18-0207,2017/18,Primeira fase,Centre-Sud,14,2018-02-11,,US Tshinkunku,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:634,,
+2017-18-0208,2017/18,Primeira fase,Centre-Sud,15,2018-01-24,,CS Don Bosco,US Tshinkunku,2,0,,,,,,,RSSSF,rsssf:zaire2018:638,,
+2017-18-0209,2017/18,Primeira fase,Centre-Sud,15,2018-01-24,,JS Groupe Bazano,AC Dibumba,2,1,,,,,,,RSSSF,rsssf:zaire2018:639,,
+2017-18-0210,2017/18,Primeira fase,Centre-Sud,15,2018-01-31,,FC Saint-Eloi Lupopo,SM Sanga Balende,2,0,,,,,,,RSSSF,rsssf:zaire2018:641,,
+2017-18-0211,2017/18,Primeira fase,Centre-Sud,15,2018-02-16,,FC Océan Pacifique,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:643,,
+2017-18-0212,2017/18,Primeira fase,Centre-Sud,15,2018-02-18,,Lubumbashi Sport,Ecofoot Katumbi,0,1,,,,,,,RSSSF,rsssf:zaire2018:645,,
+2017-18-0213,2017/18,Primeira fase,Centre-Sud,16,2018-01-14,,SM Sanga Balende,FC Océan Pacifique,3,0,,,,,,,RSSSF,rsssf:zaire2018:649,,
+2017-18-0214,2017/18,Primeira fase,Centre-Sud,16,2018-02-07,,TP Mazembe,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2018:651,,
+2017-18-0215,2017/18,Primeira fase,Centre-Sud,16,2018-02-24,,CS Don Bosco,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:653,,
+2017-18-0216,2017/18,Primeira fase,Centre-Sud,16,2018-02-25,,Ecofoot Katumbi,JS Groupe Bazano,1,4,,,,,,,RSSSF,rsssf:zaire2018:655,,
+2017-18-0217,2017/18,Primeira fase,Centre-Sud,16,2018-02-25,,US Tshinkunku,AC Dibumba,1,0,,,,,,,RSSSF,rsssf:zaire2018:656,,
+2017-18-0218,2017/18,Primeira fase,Centre-Sud,17,2018-01-21,,JS Groupe Bazano,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:660,,
+2017-18-0219,2017/18,Primeira fase,Centre-Sud,17,2018-01-21,,FC Saint-Eloi Lupopo,US Tshinkunku,2,1,,,,,,,RSSSF,rsssf:zaire2018:661,,
+2017-18-0220,2017/18,Primeira fase,Centre-Sud,17,2018-02-11,,AC Dibumba,Ecofoot Katumbi,1,1,,,,,,,RSSSF,rsssf:zaire2018:663,,
+2017-18-0221,2017/18,Primeira fase,Centre-Sud,17,2018-02-13,,FC Océan Pacifique,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:665,,
+2017-18-0222,2017/18,Primeira fase,Centre-Sud,17,2018-02-24,,Lubumbashi Sport,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire2018:667,,
+2017-18-0223,2017/18,Primeira fase,Centre-Sud,18,2018-02-14,,US Tshinkunku,Ecofoot Katumbi,1,0,,,,,,,RSSSF,rsssf:zaire2018:671,,
+2017-18-0224,2017/18,Primeira fase,Centre-Sud,18,2018-02-27,,CS Don Bosco,Lubumbashi Sport,1,0,,,,,,,RSSSF,rsssf:zaire2018:673,,
+2017-18-0225,2017/18,Primeira fase,Centre-Sud,18,2018-02-28,,FC Saint-Eloi Lupopo,FC Océan Pacifique,3,1,,,,,,,RSSSF,rsssf:zaire2018:675,,
+2017-18-0226,2017/18,Primeira fase,Centre-Sud,18,2018-02-28,,SM Sanga Balende,JS Groupe Bazano,0,1,,,,,,,RSSSF,rsssf:zaire2018:676,,
+2017-18-0227,2017/18,Primeira fase,Centre-Sud,18,2018-03-03,,TP Mazembe,AC Dibumba,6,0,,,,,,,RSSSF,rsssf:zaire2018:678,,
+2017-18-0228,2017/18,Fase final,,1,2018-03-21,,TP Mazembe,AS Dragons,5,0,,,,,,,RSSSF,rsssf:zaire2018:726,,
+2017-18-0229,2017/18,Fase final,,1,2018-03-28,,FC Mont Bleu,JS Groupe Bazano,2,1,,,,,,,RSSSF,rsssf:zaire2018:728,,
+2017-18-0230,2017/18,Fase final,,1,2018-04-05,,FC Saint-Eloi Lupopo,AC Rangers,1,1,,,,,,,RSSSF,rsssf:zaire2018:730,,
+2017-18-0231,2017/18,Fase final,,1,2018-04-18,,SM Sanga Balende,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:732,,
+2017-18-0232,2017/18,Fase final,,1,2018-04-21,,CS Don Bosco,AS Vita Club,1,0,,,,,,,RSSSF,rsssf:zaire2018:734,,
+2017-18-0233,2017/18,Fase final,,1,2018-05-08,,AS Maniema Union,AS Dauphin Noir,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:736,,"decidido fora de campo; awarded 3-0, Dauphin Noir dns"
+2017-18-0234,2017/18,Fase final,,2,2018-03-21,,AS Dauphin Noir,FC Mont Bleu,1,0,,,,,,,RSSSF,rsssf:zaire2018:740,,
+2017-18-0235,2017/18,Fase final,,2,2018-03-28,,AS Dragons,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:742,,
+2017-18-0236,2017/18,Fase final,,2,2018-03-29,,AC Rangers,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2018:744,,
+2017-18-0237,2017/18,Fase final,,2,2018-03-29,,AS Vita Club,SM Sanga Balende,0,2,,,,,,,RSSSF,rsssf:zaire2018:745,,
+2017-18-0238,2017/18,Fase final,,2,2018-04-05,,JS Groupe Bazano,TP Mazembe,1,2,,,,,,,RSSSF,rsssf:zaire2018:747,,
+2017-18-0239,2017/18,Fase final,,2,2018-04-05,,DC Motema Pembe,AS Maniema Union,1,1,,,,,,,RSSSF,rsssf:zaire2018:748,,
+2017-18-0240,2017/18,Fase final,,3,2018-03-24,,AS Dauphin Noir,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:752 ogol:6081836,,
+2017-18-0241,2017/18,Fase final,,3,2018-03-25,,CS Don Bosco,AS Dragons,2,1,,,,,,,RSSSF,rsssf:zaire2018:754 ogol:6081837,,
+2017-18-0242,2017/18,Fase final,,3,2018-03-25,,FC Mont Bleu,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:755 ogol:6081838,,
+2017-18-0243,2017/18,Fase final,,3,2018-04-08,,SM Sanga Balende,AC Rangers,3,0,,,,,,,RSSSF,rsssf:zaire2018:757,,
+2017-18-0244,2017/18,Fase final,,3,2018-04-15,,FC Saint-Eloi Lupopo,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:759,,
+2017-18-0245,2017/18,Fase final,,3,2018-06-02,,AS Maniema Union,AS Vita Club,0,3,,,,,,,RSSSF,rsssf:zaire2018:761,,
+2017-18-0246,2017/18,Fase final,,4,2018-03-25,,AC Rangers,AS Maniema Union,2,3,,,,,,,RSSSF,rsssf:zaire2018:765 ogol:6081842,,
+2017-18-0247,2017/18,Fase final,,4,2018-04-01,,JS Groupe Bazano,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire2018:767 ogol:6081843,,
+2017-18-0248,2017/18,Fase final,,4,2018-04-02,,AS Dragons,SM Sanga Balende,0,2,,,,,,,RSSSF,rsssf:zaire2018:769 ogol:6081844,,
+2017-18-0249,2017/18,Fase final,,4,2018-04-02,,TP Mazembe,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2018:770 ogol:6081845,,
+2017-18-0250,2017/18,Fase final,,4,2018-04-02,,AS Vita Club,FC Mont Bleu,3,1,,,,,,,RSSSF,rsssf:zaire2018:771 ogol:6081846,,
+2017-18-0251,2017/18,Fase final,,4,2018-05-13,,DC Motema Pembe,AS Dauphin Noir,2,1,,,,,,,RSSSF,rsssf:zaire2018:773,,
+2017-18-0252,2017/18,Fase final,,5,2018-03-22,,CS Don Bosco,FC Saint-Eloi Lupopo,2,2,,,,,,,RSSSF,rsssf:zaire2018:777 ogol:6081848,,
+2017-18-0253,2017/18,Fase final,,5,2018-04-10,,DC Motema Pembe,JS Groupe Bazano,5,0,,,,,,,RSSSF,rsssf:zaire2018:779 ogol:6081849,,
+2017-18-0254,2017/18,Fase final,,5,2018-04-11,,AS Dauphin Noir,AS Vita Club,,,,,abd,,,,RSSSF,rsssf:zaire2018:781,,abandonado ou suspenso; não vale na tabela; abandoned at 0-4 at half-time due to heavy rain
+2017-18-0255,2017/18,Fase final,,5,2018-04-12,,AS Dauphin Noir,AS Vita Club,0,4,,,,,,,RSSSF,rsssf:zaire2018:783,,second half; jogo repetido (o primeiro foi suspenso)
+2017-18-0256,2017/18,Fase final,,5,2018-04-12,,SM Sanga Balende,TP Mazembe,,,,,abd,,,,RSSSF,rsssf:zaire2018:784,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to heavy rain
+2017-18-0257,2017/18,Fase final,,5,2018-04-13,,SM Sanga Balende,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:786,,second half; jogo repetido (o primeiro foi suspenso)
+2017-18-0258,2017/18,Fase final,,5,2018-05-12,,AS Maniema Union,AS Dragons,3,0,,,,,,,RSSSF,rsssf:zaire2018:788,,
+2017-18-0259,2017/18,Fase final,,5,2018-05-13,,FC Mont Bleu,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:790,,"decidido fora de campo; awarded 3-0, Rangers dns"
+2017-18-0260,2017/18,Fase final,,6,2018-04-05,,AS Dragons,FC Mont Bleu,2,2,,,,,,,RSSSF,rsssf:zaire2018:794 ogol:6081854,,
+2017-18-0261,2017/18,Fase final,,6,2018-04-18,,AC Rangers,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2018:796,,
+2017-18-0262,2017/18,Fase final,,6,2018-04-18,,TP Mazembe,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire2018:797,,
+2017-18-0263,2017/18,Fase final,,6,2018-04-22,,FC Saint-Eloi Lupopo,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2018:799,,
+2017-18-0264,2017/18,Fase final,,6,2018-05-06,,JS Groupe Bazano,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:801,,
+2017-18-0265,2017/18,Fase final,,6,2018-05-31,,AS Vita Club,DC Motema Pembe,2,1,,,,,,,RSSSF,rsssf:zaire2018:803,,
+2017-18-0266,2017/18,Fase final,,7,2018-04-15,,AS Dauphin Noir,AS Dragons,0,4,,,,,,,RSSSF,rsssf:zaire2018:807 ogol:6081860,,
+2017-18-0267,2017/18,Fase final,,7,2018-04-25,,AS Vita Club,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2018:809,,
+2017-18-0268,2017/18,Fase final,,7,2018-04-25,,SM Sanga Balende,CS Don Bosco,4,0,,,,,,,RSSSF,rsssf:zaire2018:810,,
+2017-18-0269,2017/18,Fase final,,7,2018-04-25,,FC Mont Bleu,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:811,,
+2017-18-0270,2017/18,Fase final,,7,2018-04-25,,DC Motema Pembe,AC Rangers,3,0,,,,,,,RSSSF,rsssf:zaire2018:812,,
+2017-18-0271,2017/18,Fase final,,7,2018-04-27,,AS Maniema Union,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:814,,
+2017-18-0272,2017/18,Fase final,,8,2018-03-21,,AC Rangers,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2018:818,,
+2017-18-0273,2017/18,Fase final,,8,2018-03-21,,JS Groupe Bazano,SM Sanga Balende,1,3,,,,,,,RSSSF,rsssf:zaire2018:819,,
+2017-18-0274,2017/18,Fase final,,8,2018-04-15,,CS Don Bosco,AS Maniema Union,0,2,,,,,,,RSSSF,rsssf:zaire2018:821 ogol:6081868,,
+2017-18-0275,2017/18,Fase final,,8,2018-04-19,,FC Saint-Eloi Lupopo,FC Mont Bleu,5,1,,,,,,,RSSSF,rsssf:zaire2018:823 ogol:6081869,,
+2017-18-0276,2017/18,Fase final,,8,2018-04-21,,TP Mazembe,AS Dauphin Noir,3,0,,,,,,,RSSSF,rsssf:zaire2018:825 ogol:6081870,,
+2017-18-0277,2017/18,Fase final,,8,2018-04-21,,AS Dragons,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:826 ogol:6081871,,
+2017-18-0278,2017/18,Fase final,,9,2018-04-13,,AC Rangers,JS Groupe Bazano,1,0,,,,,,,RSSSF,rsssf:zaire2018:830,,
+2017-18-0279,2017/18,Fase final,,9,2018-04-28,,AS Vita Club,AS Dragons,1,1,,,,,,,RSSSF,rsssf:zaire2018:832 ogol:6081873,,
+2017-18-0280,2017/18,Fase final,,9,2018-04-28,,DC Motema Pembe,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2018:833 ogol:6081874,,
+2017-18-0281,2017/18,Fase final,,9,2018-04-30,,AS Maniema Union,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2018:835 ogol:6081875,,decidido fora de campo; awarded 0-3; abandoned at 0-1 in 90+2' due to pitch invasion
+2017-18-0282,2017/18,Fase final,,9,2018-04-30,,FC Mont Bleu,CS Don Bosco,2,0,,,,,,,RSSSF,rsssf:zaire2018:836 ogol:6081876,,
+2017-18-0283,2017/18,Fase final,,9,2018-04-30,,AS Dauphin Noir,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:837 ogol:6081877,,
+2017-18-0284,2017/18,Fase final,,10,2018-04-07,,CS Don Bosco,AS Dauphin Noir,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:841,,"decidido fora de campo; awarded 3-0, Dauphin Noir dns"
+2017-18-0285,2017/18,Fase final,,10,2018-04-22,,JS Groupe Bazano,AS Maniema Union,1,1,,,,,,,RSSSF,rsssf:zaire2018:843,,
+2017-18-0286,2017/18,Fase final,,10,2018-05-06,,AS Dragons,AC Rangers,1,2,,,,,,,RSSSF,rsssf:zaire2018:845 ogol:6081880,,
+2017-18-0287,2017/18,Fase final,,10,2018-05-06,,FC Saint-Eloi Lupopo,DC Motema Pembe,1,4,,,,,,,RSSSF,rsssf:zaire2018:846 ogol:6081881,,
+2017-18-0288,2017/18,Fase final,,10,2018-05-08,,FC Mont Bleu,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2018:848 ogol:6081882,,
+2017-18-0289,2017/18,Fase final,,10,2018-05-20,,TP Mazembe,AS Vita Club,0,0,,,,,,,RSSSF,rsssf:zaire2018:850,,
+2017-18-0290,2017/18,Fase final,,11,2018-04-18,,AS Dragons,JS Groupe Bazano,1,1,,,,,,,RSSSF,rsssf:zaire2018:854,,
+2017-18-0291,2017/18,Fase final,,11,2018-05-01,,AC Rangers,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire2018:856,,
+2017-18-0292,2017/18,Fase final,,11,2018-05-04,,AS Dauphin Noir,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2018:858 ogol:6081886,,
+2017-18-0293,2017/18,Fase final,,11,2018-05-09,,DC Motema Pembe,CS Don Bosco,2,0,,,,,,,RSSSF,rsssf:zaire2018:860 ogol:6081887,,
+2017-18-0294,2017/18,Fase final,,11,2018-05-11,,AS Vita Club,FC Saint-Eloi Lupopo,3,0,,,,,,,RSSSF,rsssf:zaire2018:862 ogol:6081888,,
+2017-18-0295,2017/18,Fase final,,11,2018-05-16,,FC Mont Bleu,AS Maniema Union,1,1,,,,,,,RSSSF,rsssf:zaire2018:864 ogol:6081889,,
+2017-18-0296,2017/18,Fase final,,12,2018-05-26,,AC Rangers,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2018:868 ogol:6081890,,
+2017-18-0297,2017/18,Fase final,,12,2018-05-31,,AS Dauphin Noir,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire2018:870,,
+2017-18-0298,2017/18,Fase final,,12,2018-05-31,,AS Dragons,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:871,,
+2017-18-0299,2017/18,Fase final,,12,2018-06-30,,JS Groupe Bazano,FC Mont Bleu,1,0,,,,,,,RSSSF,rsssf:zaire2018:873,,
+2017-18-0300,2017/18,Fase final,,12,2018-07-04,,AS Vita Club,CS Don Bosco,3,0,,,,,,,RSSSF,rsssf:zaire2018:875,,
+2017-18-0301,2017/18,Fase final,,12,2018-07-04,,DC Motema Pembe,SM Sanga Balende,2,0,,,,,,,RSSSF,rsssf:zaire2018:876,,
+2017-18-0302,2017/18,Fase final,,13,2018-06-26,,TP Mazembe,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2018:880,,
+2017-18-0303,2017/18,Fase final,,13,2018-06-27,,FC Saint-Eloi Lupopo,AS Dragons,3,0,,,,,,,RSSSF,rsssf:zaire2018:882,,
+2017-18-0304,2017/18,Fase final,,13,2018-06-27,,SM Sanga Balende,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2018:883,,
+2017-18-0305,2017/18,Fase final,,13,2018-06-27,,AS Maniema Union,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:884,,
+2017-18-0306,2017/18,Fase final,,13,2018-07-09,,CS Don Bosco,AC Rangers,0,2,,,,,,,RSSSF,rsssf:zaire2018:886,,
+2017-18-0307,2017/18,Fase final,,13,2018-07-14,,FC Mont Bleu,AS Dauphin Noir,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:888,,"decidido fora de campo; awarded 3-0, Dauphin Noir dns"
+2017-18-0308,2017/18,Fase final,,14,2018-06-03,,TP Mazembe,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire2018:892 ogol:6081902,,
+2017-18-0309,2017/18,Fase final,,14,2018-06-04,,DC Motema Pembe,FC Mont Bleu,3,0,,,,,,,RSSSF,rsssf:zaire2018:894 ogol:6081903,,
+2017-18-0310,2017/18,Fase final,,14,2018-06-07,,JS Groupe Bazano,AS Dauphin Noir,2,1,,,,,,,RSSSF,rsssf:zaire2018:896 ogol:6081904,,
+2017-18-0311,2017/18,Fase final,,14,2018-06-30,,AS Dragons,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2018:898,,
+2017-18-0312,2017/18,Fase final,,14,2018-07-01,,AC Rangers,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2018:900,,
+2017-18-0313,2017/18,Fase final,,14,2018-07-01,,AS Vita Club,AS Maniema Union,4,0,,,,,,,RSSSF,rsssf:zaire2018:901,,
+2017-18-0314,2017/18,Fase final,,15,2018-05-30,,FC Saint-Eloi Lupopo,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2018:905 ogol:6081908,,
+2017-18-0315,2017/18,Fase final,,15,2018-06-06,,CS Don Bosco,TP Mazembe,0,9,,,,,,,RSSSF,rsssf:zaire2018:907 ogol:6081909,,
+2017-18-0316,2017/18,Fase final,,15,2018-06-07,,FC Mont Bleu,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2018:909 ogol:6081910,,
+2017-18-0317,2017/18,Fase final,,15,2018-06-07,,AS Maniema Union,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:910 ogol:6081911,,"decidido fora de campo; awarded 3-0, Rangers dns"
+2017-18-0318,2017/18,Fase final,,15,2018-07-07,,AS Dauphin Noir,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:912,,
+2017-18-0319,2017/18,Fase final,,15,2018-07-08,,SM Sanga Balende,AS Dragons,6,0,,,,,,,RSSSF,rsssf:zaire2018:914,,
+2017-18-0320,2017/18,Fase final,,16,2018-06-23,,AS Vita Club,AS Dauphin Noir,8,0,,,,,,,RSSSF,rsssf:zaire2018:918 ogol:6081914,,
+2017-18-0321,2017/18,Fase final,,16,2018-06-23,,TP Mazembe,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2018:919 ogol:6081915,,
+2017-18-0322,2017/18,Fase final,,16,2018-06-24,,AS Dragons,AS Maniema Union,1,2,,,,,,,RSSSF,rsssf:zaire2018:921 ogol:6081916,,
+2017-18-0323,2017/18,Fase final,,16,2018-06-24,,JS Groupe Bazano,DC Motema Pembe,0,2,,,,,,,RSSSF,rsssf:zaire2018:922 ogol:6081917,,
+2017-18-0324,2017/18,Fase final,,16,2018-07-03,,AC Rangers,FC Mont Bleu,5,2,,,,,,,RSSSF,rsssf:zaire2018:924,,
+2017-18-0325,2017/18,Fase final,,16,2018-07-07,,FC Saint-Eloi Lupopo,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2018:926,,
+2017-18-0326,2017/18,Fase final,,17,2018-05-27,,CS Don Bosco,JS Groupe Bazano,4,0,,,,,,,RSSSF,rsssf:zaire2018:930,,
+2017-18-0327,2017/18,Fase final,,17,2018-06-07,,SM Sanga Balende,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:932,,
+2017-18-0328,2017/18,Fase final,,17,2018-06-10,,FC Mont Bleu,AS Dragons,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:934,,"decidido fora de campo; awarded 3-0, Dragons dns"
+2017-18-0329,2017/18,Fase final,,17,2018-06-10,,AS Maniema Union,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:935,,
+2017-18-0330,2017/18,Fase final,,17,2018-06-20,,DC Motema Pembe,AS Vita Club,1,3,,,,,,,RSSSF,rsssf:zaire2018:937 ogol:6081924,,
+2017-18-0331,2017/18,Fase final,,17,2018-06-25,,AS Dauphin Noir,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2018:939 ogol:6081925,,played in Kinshasa
+2017-18-0332,2017/18,Fase final,,18,2018-06-10,,JS Groupe Bazano,AS Vita Club,1,3,,,,,,,RSSSF,rsssf:zaire2018:943,,
+2017-18-0333,2017/18,Fase final,,18,2018-06-20,,CS Don Bosco,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2018:945 ogol:6081927,,
+2017-18-0334,2017/18,Fase final,,18,2018-06-20,,TP Mazembe,FC Mont Bleu,1,0,,,,,,,RSSSF,rsssf:zaire2018:946 ogol:6081928,,
+2017-18-0335,2017/18,Fase final,,18,2018-06-20,,AS Dragons,AS Dauphin Noir,1,1,,,,,,,RSSSF,rsssf:zaire2018:947 ogol:6081929,,
+2017-18-0336,2017/18,Fase final,,18,2018-06-21,,FC Saint-Eloi Lupopo,AS Maniema Union,1,0,,,,,,,RSSSF,rsssf:zaire2018:949 ogol:6081930,,
+2017-18-0337,2017/18,Fase final,,18,2018-07-14,,AC Rangers,DC Motema Pembe,0,3,,,,,,,RSSSF,rsssf:zaire2018:951,,
+2017-18-0338,2017/18,Fase final,,19,2018-06-13,,AS Dauphin Noir,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2018:955,,
+2017-18-0339,2017/18,Fase final,,19,2018-06-13,,SM Sanga Balende,JS Groupe Bazano,6,0,,,,,,,RSSSF,rsssf:zaire2018:956,,
+2017-18-0340,2017/18,Fase final,,19,2018-06-13,,AS Vita Club,AC Rangers,6,1,,,,,,,RSSSF,rsssf:zaire2018:957,,
+2017-18-0341,2017/18,Fase final,,19,2018-06-13,,AS Maniema Union,CS Don Bosco,2,0,,,,,,,RSSSF,rsssf:zaire2018:958,,
+2017-18-0342,2017/18,Fase final,,19,2018-06-13,,DC Motema Pembe,AS Dragons,4,1,,,,,,,RSSSF,rsssf:zaire2018:959,,
+2017-18-0343,2017/18,Fase final,,19,2018-06-16,,FC Mont Bleu,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire2018:961,,
+2017-18-0344,2017/18,Fase final,,20,2018-06-10,,FC Saint-Eloi Lupopo,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2018:965,,
+2017-18-0345,2017/18,Fase final,,20,2018-06-23,,CS Don Bosco,FC Mont Bleu,0,0,,,,,,,RSSSF,rsssf:zaire2018:967,,
+2017-18-0346,2017/18,Fase final,,20,2018-06-30,,TP Mazembe,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:969,,
+2017-18-0347,2017/18,Fase final,,20,2018-07-11,,JS Groupe Bazano,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2018:971 ogol:6081941,,
+2017-18-0348,2017/18,Fase final,,20,2018-07-12,,AS Dragons,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2018:973 ogol:6081942,,
+2017-18-0349,2017/18,Fase final,,20,2018-07-14,,SM Sanga Balende,AS Maniema Union,3,0,,,n/p,,,,RSSSF,rsssf:zaire2018:975 ogol:6081943,,"decidido fora de campo; awarded 3-0, Maniema dns"
+2017-18-0350,2017/18,Fase final,,21,2018-06-01,,SM Sanga Balende,FC Mont Bleu,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:979,,decidido fora de campo; awarded 3-0; Mont Bleu dns as there were no flights from Kinshasa to Mbuji-Mayi
+2017-18-0351,2017/18,Fase final,,21,2018-06-04,,AC Rangers,AS Dragons,0,1,,,,,,,RSSSF,rsssf:zaire2018:981,,
+2017-18-0352,2017/18,Fase final,,21,2018-06-16,,AS Dauphin Noir,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2018:983,,
+2017-18-0353,2017/18,Fase final,,21,2018-06-16,,AS Maniema Union,JS Groupe Bazano,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:984,,"decidido fora de campo; awarded 3-0, Bazano dns"
+2017-18-0354,2017/18,Fase final,,21,2018-06-17,,AS Vita Club,TP Mazembe,1,0,,,,,,,RSSSF,rsssf:zaire2018:986,,
+2017-18-0355,2017/18,Fase final,,21,2018-07-12,,DC Motema Pembe,FC Saint-Eloi Lupopo,2,0,,,,,,,RSSSF,rsssf:zaire2018:988 ogol:6081949,,
+2017-18-0356,2017/18,Fase final,,22,2018-06-03,,SM Sanga Balende,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2018:992,,
+2017-18-0357,2017/18,Fase final,,22,2018-06-09,,CS Don Bosco,DC Motema Pembe,1,2,,,,,,,RSSSF,rsssf:zaire2018:994,,
+2017-18-0358,2017/18,Fase final,,22,2018-07-03,,JS Groupe Bazano,AS Dragons,1,0,,,,,,,RSSSF,rsssf:zaire2018:996,,
+2017-18-0359,2017/18,Fase final,,22,2018-07-06,,TP Mazembe,AC Rangers,3,0,,,,,,,RSSSF,rsssf:zaire2018:998,,
+2017-18-0360,2017/18,Fase final,,22,2018-07-09,,FC Saint-Eloi Lupopo,AS Vita Club,0,3,,,,,,,RSSSF,rsssf:zaire2018:1000,,
+2017-18-0361,2017/18,Fase final,,22,2018-07-11,,AS Maniema Union,FC Mont Bleu,3,0,,,awd,,,,RSSSF,rsssf:zaire2018:1002,,"decidido fora de campo; awarded 3-0, Mont Bleu dns"
 2018-19-0001,2018/19,Fase única,,1,2018-10-02,,TP Mazembe,Lubumbashi Sport,4,0,,,,,,,RSSSF,rsssf:zaire2019:52 ogol:6949524,,
 2018-19-0002,2018/19,Fase única,,1,2018-10-09,,AS Vita Club,OC Muungano,4,1,,,,,,,RSSSF,rsssf:zaire2019:54 ogol:6949525,,
 2018-19-0003,2018/19,Fase única,,1,2018-10-10,,DC Motema Pembe,AS Nyuki,1,0,,,,,,,RSSSF,rsssf:zaire2019:56 ogol:6949526,,
@@ -2396,8 +2397,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0022,2018/19,Fase única,,3,2018-09-23,,AS Maniema Union,AS Dragons,3,0,,,awd,,,,RSSSF,rsssf:zaire2019:89 ogol:6949545,,"decidido fora de campo; awarded 3-0, Dragons dns"
 2018-19-0023,2018/19,Fase única,,3,2018-09-28,,DC Motema Pembe,OC Muungano,3,0,,,awd,,,,RSSSF,rsssf:zaire2019:91 ogol:6949546,,"decidido fora de campo; awarded 3-0, Muungano dns"
 2018-19-0024,2018/19,Fase única,,3,2018-11-04,,TP Mazembe,AS Vita Club,3,2,,,,,,,RSSSF,rsssf:zaire2019:93,,
-2018-19-0025,2018/19,Fase única,,4,2018-10-05,,OC Muungano,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2019:97 ogol:6949548,,"decidido fora de campo; awarded 0-3; originally 1-0,"
-2018-19-0026,2018/19,Fase única,,4,2018-10-05,,AS Nyuki,AS Maniema Union,0,2,,,,,,,RSSSF,rsssf:zaire2019:98 ogol:6949549,,Muungano used ineligible players]
+2018-19-0025,2018/19,Fase única,,4,2018-10-05,,OC Muungano,SM Sanga Balende,0,3,,,awd,,,,RSSSF,rsssf:zaire2019:97 ogol:6949548,,"decidido fora de campo; awarded 0-3; originally 1-0, Muungano used ineligible players"
+2018-19-0026,2018/19,Fase única,,4,2018-10-05,,AS Nyuki,AS Maniema Union,0,2,,,,,,,RSSSF,rsssf:zaire2019:98 ogol:6949549,,
 2018-19-0027,2018/19,Fase única,,4,2018-10-06,,FC Renaissance du Congo,TP Mazembe,0,6,,,,,,,RSSSF,rsssf:zaire2019:100 ogol:6949550,,
 2018-19-0028,2018/19,Fase única,,4,2018-10-06,,JS Groupe Bazano,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2019:101 ogol:6949551,,
 2018-19-0029,2018/19,Fase única,,4,2018-10-07,,AS Dauphin Noir,CS Don Bosco,3,2,,,,,,,RSSSF,rsssf:zaire2019:103 ogol:6949552,,
@@ -2495,10 +2496,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0121,2018/19,Fase única,,16,2019-01-26,,DC Motema Pembe,CS Don Bosco,1,1,,,,,,,RSSSF,rsssf:zaire2019:314 ogol:6949644,,
 2018-19-0122,2018/19,Fase única,,16,2019-01-26,,AS Vita Club,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2019:315 ogol:6949645,,
 2018-19-0123,2018/19,Fase única,,16,2019-01-26,,Lubumbashi Sport,AS Dragons,3,0,,,awd,,,,RSSSF,rsssf:zaire2019:316 ogol:6949646,,"decidido fora de campo; awarded 3-0, Dragons forfeited"
-2018-19-0124,2018/19,Fase única,,16,2019-01-26,,TP Mazembe,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2019:317 ogol:6949647,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 19' when
-2018-19-0125,2018/19,Fase única,,16,2019-01-26,,FC Saint-Eloi Lupopo,AS Maniema Union,0,1,,,,,,,RSSSF,rsssf:zaire2019:319 ogol:6949648,,"injury, having started the match with 7]"
-2018-19-0126,2018/19,Fase única,,16,2019-01-26,,FC Renaissance du Congo,AS Nyuki,0,0,,,,,,,RSSSF,rsssf:zaire2019:320 ogol:6949649,,
-2018-19-0127,2018/19,Fase única,,16,2019-01-26,,OC Muungano,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2019:321 ogol:6949650,,decidido fora de campo; awarded 0-3
+2018-19-0124,2018/19,Fase única,,16,2019-01-26,,TP Mazembe,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2019:317 ogol:6949647,,"decidido fora de campo; awarded 3-0; abandoned at 0-0 in 19' when Rangers were left with 6 players due to injury, having started the match with 7"
+2018-19-0125,2018/19,Fase única,,16,2019-01-27,,FC Saint-Eloi Lupopo,AS Maniema Union,0,1,,,,,,,RSSSF,rsssf:zaire2019:319 ogol:6949648,,
+2018-19-0126,2018/19,Fase única,,16,2019-01-27,,FC Renaissance du Congo,AS Nyuki,0,0,,,,,,,RSSSF,rsssf:zaire2019:320 ogol:6949649,,
+2018-19-0127,2018/19,Fase única,,16,2019-01-27,,OC Muungano,AS Dauphin Noir,0,3,,,awd,,,,RSSSF,rsssf:zaire2019:321 ogol:6949650,,decidido fora de campo; awarded 0-3
 2018-19-0128,2018/19,Fase única,,16,2019-05-26,,SM Sanga Balende,FC Mont Bleu,2,0,,,,,,,RSSSF,rsssf:zaire2019:323 ogol:6949651,,
 2018-19-0129,2018/19,Fase única,,17,2019-01-29,,AS Vita Club,CS Don Bosco,4,1,,,,,,,RSSSF,rsssf:zaire2019:327 ogol:6949652,,
 2018-19-0130,2018/19,Fase única,,17,2019-01-30,,Lubumbashi Sport,JS Groupe Bazano,1,2,,,,,,,RSSSF,rsssf:zaire2019:329 ogol:6949653,,
@@ -2976,8 +2977,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0185,2020/21,Fase única,,,2021-04-25,,FC Renaissance du Congo,DC Motema Pembe,2,1,,,,,,,RSSSF,rsssf:zaire2021:361 ogol:8346872,,
 2020-21-0186,2020/21,Fase única,,,2021-04-28,,JS Groupe Bazano,JS Kinshasa,2,0,,,,,,,RSSSF,rsssf:zaire2021:363 ogol:8346877,,
 2020-21-0187,2020/21,Fase única,,,2021-04-28,,SM Sanga Balende,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire2021:364 ogol:8346875,,match from first half season
-2020-21-0188,2020/21,Fase única,,,2021-04-28,,AS Vita Club,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2021:365 ogol:8346876,,award of 0-3 overturned by CAS
-2020-21-0189,2020/21,Fase única,,,2021-04-28,,DC Motema Pembe,Blessing FC,3,2,,,,,,,RSSSF,rsssf:zaire2021:366 ogol:8346874,,on Oct 8]
+2020-21-0188,2020/21,Fase única,,,2021-04-28,,AS Vita Club,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2021:365 ogol:8346876,,award of 0-3 overturned by CAS on Oct 8
+2020-21-0189,2020/21,Fase única,,,2021-04-28,,DC Motema Pembe,Blessing FC,3,2,,,,,,,RSSSF,rsssf:zaire2021:366 ogol:8346874,,
 2020-21-0190,2020/21,Fase única,,,2021-05-02,,CS Don Bosco,AS Dauphin Noir,4,1,,,,,,,RSSSF,rsssf:zaire2021:369 ogol:8346878,,
 2020-21-0191,2020/21,Fase única,,,2021-05-02,,TP Mazembe,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2021:370 ogol:8346879,,
 2020-21-0192,2020/21,Fase única,,,2021-05-03,,AS Simba,Blessing FC,0,1,,,,,,,RSSSF,rsssf:zaire2021:372 ogol:8346880,,
@@ -2992,16 +2993,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0201,2020/21,Fase única,,,2021-05-09,,FC Saint-Eloi Lupopo,SM Sanga Balende,2,0,,,,,,,RSSSF,rsssf:zaire2021:386 ogol:8346890,,
 2020-21-0202,2020/21,Fase única,,,2021-05-09,,DC Motema Pembe,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire2021:387 ogol:8346888,,
 2020-21-0203,2020/21,Fase única,,,2021-05-11,,JS Kinshasa,AS Simba,2,0,,,,,,,RSSSF,rsssf:zaire2021:389 ogol:8346891,,
-2020-21-0204,2020/21,Fase única,,,2021-05-12,,CS Don Bosco,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2021:391 ogol:8346892,,award of 3-0 overturned by CAS
-2020-21-0205,2020/21,Fase única,,,2021-05-12,,TP Mazembe,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2021:392 ogol:8346895,,on Oct 8]
+2020-21-0204,2020/21,Fase única,,,2021-05-12,,CS Don Bosco,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire2021:391 ogol:8346892,,award of 3-0 overturned by CAS on Oct 8
+2020-21-0205,2020/21,Fase única,,,2021-05-12,,TP Mazembe,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2021:392 ogol:8346895,,
 2020-21-0206,2020/21,Fase única,,,2021-05-12,,FC Saint-Eloi Lupopo,AS Maniema Union,0,0,,,,,,,RSSSF,rsssf:zaire2021:393 ogol:8346894,,
 2020-21-0207,2020/21,Fase única,,,2021-05-12,,FC Renaissance du Congo,AC Rangers,0,0,,,,,,,RSSSF,rsssf:zaire2021:394 ogol:8346893,,
 2020-21-0208,2020/21,Fase única,,,2021-05-13,,Lubumbashi Sport,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2021:396 ogol:8346896,,
 2020-21-0209,2020/21,Fase única,,,2021-05-14,,FC Saint-Eloi Lupopo,AS Simba,3,0,,,awd,,,,RSSSF,rsssf:zaire2021:398 ogol:8346897,,"decidido fora de campo; awarded 3-0, Simba dns"
 2020-21-0210,2020/21,Fase única,,,2021-05-15,,Racing Club Kinshasa,FC Renaissance du Congo,3,1,,,,,,,RSSSF,rsssf:zaire2021:400 ogol:8346898,,
 2020-21-0211,2020/21,Fase única,,,2021-05-16,,Blessing FC,FC Saint-Eloi Lupopo,0,2,,,,,,,RSSSF,rsssf:zaire2021:402 ogol:8346899,,
-2020-21-0212,2020/21,Fase única,,,2021-05-16,,TP Mazembe,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2021:403 ogol:8346901,,"decidido fora de campo; awarded 0-3; originally 3-1,"
-2020-21-0213,2020/21,Fase única,,,2021-05-16,,AS Simba,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2021:404 ogol:8346902,,TP Mazembe fielded suspended player]
+2020-21-0212,2020/21,Fase única,,,2021-05-16,,TP Mazembe,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2021:403 ogol:8346901,,"decidido fora de campo; awarded 0-3; originally 3-1, TP Mazembe fielded suspended player"
+2020-21-0213,2020/21,Fase única,,,2021-05-16,,AS Simba,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2021:404 ogol:8346902,,
 2020-21-0214,2020/21,Fase única,,,2021-05-16,,AC Rangers,AS Maniema Union,0,2,,,,,,,RSSSF,rsssf:zaire2021:405 ogol:8346900,,
 2020-21-0215,2020/21,Fase única,,,2021-05-17,,AS Dauphin Noir,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2021:407 ogol:8346903,,
 2020-21-0216,2020/21,Fase única,,,2021-05-18,,FC Renaissance du Congo,JS Kinshasa,0,0,,,,,,,RSSSF,rsssf:zaire2021:409 ogol:8346904,,
@@ -3074,8 +3075,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0042,2021/22,Fase única,,,2021-10-24,,FC Saint-Eloi Lupopo,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2022:114 ogol:8890876,,
 2021-22-0043,2021/22,Fase única,,,2021-10-24,,Blessing FC,AS Simba,0,1,,,,,,,RSSSF,rsssf:zaire2022:115 ogol:8890877,,
 2021-22-0044,2021/22,Fase única,,,2021-10-24,,US Panda B52,Lubumbashi Sport,0,0,,,,,,,RSSSF,rsssf:zaire2022:116 ogol:8890880,,
-2021-22-0045,2021/22,Fase única,,,2021-10-26,,JS Kinshasa,Racing Club Kinshasa,0,3,,,awd,,,,RSSSF,rsssf:zaire2022:118 ogol:8890878,,decidido fora de campo; awarded 0-3; originally 2-0; JSK used
-2021-22-0046,2021/22,Fase única,,,2021-10-26,,FC Renaissance du Congo,AC Kuya Sport,1,1,,,,,,,RSSSF,rsssf:zaire2022:119 ogol:8890879,,ineligible player]
+2021-22-0045,2021/22,Fase única,,,2021-10-26,,JS Kinshasa,Racing Club Kinshasa,0,3,,,awd,,,,RSSSF,rsssf:zaire2022:118 ogol:8890878,,decidido fora de campo; awarded 0-3; originally 2-0; JSK used ineligible player
+2021-22-0046,2021/22,Fase única,,,2021-10-26,,FC Renaissance du Congo,AC Kuya Sport,1,1,,,,,,,RSSSF,rsssf:zaire2022:119 ogol:8890879,,
 2021-22-0047,2021/22,Fase única,,,2021-10-27,,JS Groupe Bazano,Lubumbashi Sport,1,2,,,,,,,RSSSF,rsssf:zaire2022:121 ogol:8890882,,
 2021-22-0048,2021/22,Fase única,,,2021-10-27,,AC Rangers,Etoile du Kivu,1,0,,,,,,,RSSSF,rsssf:zaire2022:122 ogol:8890881,,
 2021-22-0049,2021/22,Fase única,,,2021-10-27,,CS Don Bosco,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire2022:123 ogol:8890858,,
@@ -3086,8 +3087,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0054,2021/22,Fase única,,,2021-11-03,,JS Groupe Bazano,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire2022:132 ogol:8890846,,
 2021-22-0055,2021/22,Fase única,,,2021-11-03,,Racing Club Kinshasa,AS Maniema Union,1,3,,,,,,,RSSSF,rsssf:zaire2022:133 ogol:8890885,,
 2021-22-0056,2021/22,Fase única,,,2021-11-04,,AC Kuya Sport,Etoile du Kivu,2,1,,,,,,,RSSSF,rsssf:zaire2022:135 ogol:8890905,,
-2021-22-0057,2021/22,Fase única,,,2021-11-04,,AS Vita Club,JS Kinshasa,3,0,,,awd,,,,RSSSF,rsssf:zaire2022:136 ogol:8890854,,decidido fora de campo; awarded 3-0; originally 1-1; JSK used
-2021-22-0058,2021/22,Fase única,,,2021-11-04,,DC Motema Pembe,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2022:137 ogol:8890855,,ineligible player]
+2021-22-0057,2021/22,Fase única,,,2021-11-04,,AS Vita Club,JS Kinshasa,3,0,,,awd,,,,RSSSF,rsssf:zaire2022:136 ogol:8890854,,decidido fora de campo; awarded 3-0; originally 1-1; JSK used ineligible player
+2021-22-0058,2021/22,Fase única,,,2021-11-04,,DC Motema Pembe,AC Rangers,1,0,,,,,,,RSSSF,rsssf:zaire2022:137 ogol:8890855,,
 2021-22-0059,2021/22,Fase única,,,2021-11-05,,US Tshinkunku,FC Renaissance du Congo,0,2,,,,,,,RSSSF,rsssf:zaire2022:139 ogol:8890886,,
 2021-22-0060,2021/22,Fase única,,,2021-11-07,,US Panda B52,JS Groupe Bazano,0,1,,,,,,,RSSSF,rsssf:zaire2022:141 ogol:8890889,,
 2021-22-0061,2021/22,Fase única,,,2021-11-07,,Lubumbashi Sport,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire2022:142 ogol:8890866,,
@@ -3136,8 +3137,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0104,2021/22,Fase única,,,2021-12-23,,AS Maniema Union,JS Groupe Bazano,0,1,,,,,,,RSSSF,rsssf:zaire2022:214 ogol:8890928,,
 2021-22-0105,2021/22,Fase única,,,2021-12-23,,Etoile du Kivu,AS Simba,0,0,,,,,,,RSSSF,rsssf:zaire2022:215 ogol:8890911,,
 2021-22-0106,2021/22,Fase única,,,2021-12-26,,AS Vita Club,Blessing FC,2,1,,,,,,,RSSSF,rsssf:zaire2022:217 ogol:8890920,,
-2021-22-0107,2021/22,Fase única,,,2021-12-26,,AC Rangers,FC Renaissance du Congo,3,0,,,awd,,,,RSSSF,rsssf:zaire2022:218 ogol:8890926,,"decidido fora de campo; awarded 3-0, Renaissance showed with"
-2021-22-0108,2021/22,Fase única,,,2021-12-26,,AS Maniema Union,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2022:219 ogol:8890835,,"two teams, both insisting to play]"
+2021-22-0107,2021/22,Fase única,,,2021-12-26,,AC Rangers,FC Renaissance du Congo,3,0,,,awd,,,,RSSSF,rsssf:zaire2022:218 ogol:8890926,,"decidido fora de campo; awarded 3-0, Renaissance showed with two teams, both insisting to play"
+2021-22-0108,2021/22,Fase única,,,2021-12-26,,AS Maniema Union,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire2022:219 ogol:8890835,,
 2021-22-0109,2021/22,Fase única,,,2021-12-28,,AS Dauphin Noir,JS Groupe Bazano,1,0,,,,,,,RSSSF,rsssf:zaire2022:221 ogol:8890948,,
 2021-22-0110,2021/22,Fase única,,,2021-12-28,,JS Kinshasa,US Panda B52,0,1,,,,,,,RSSSF,rsssf:zaire2022:222 ogol:8890929,,
 2021-22-0111,2021/22,Fase única,,,2021-12-28,,SM Sanga Balende,AS Simba,1,1,,,,,,,RSSSF,rsssf:zaire2022:223 ogol:8890930,,in Kinshasa
@@ -3212,8 +3213,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0180,2021/22,Fase única,,,2022-06-16,,FC Saint-Eloi Lupopo,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire2022:346 ogol:8890988,,
 2021-22-0181,2021/22,Fase única,,,2022-06-17,,JS Groupe Bazano,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2022:348 ogol:8890933,,
 2021-22-0182,2021/22,Fase única,,,2022-06-17,,TP Mazembe,Racing Club Kinshasa,4,0,,,,,,,RSSSF,rsssf:zaire2022:349 ogol:8890961,,
-2021-22-0183,2021/22,Fase única,,,2022-06-19,,AS Maniema Union,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2022:351 ogol:8890819,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 5' when
-2021-22-0184,2021/22,Fase única,,,2022-06-19,,CS Don Bosco,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2022:353 ogol:8890953,,started the match with seven]
+2021-22-0183,2021/22,Fase única,,,2022-06-19,,AS Maniema Union,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2022:351 ogol:8890819,,"decidido fora de campo; awarded 3-0; abandoned at 0-0 in 5' when Rangers were left with six players, having started the match with seven"
+2021-22-0184,2021/22,Fase única,,,2022-06-20,,CS Don Bosco,SM Sanga Balende,1,1,,,,,,,RSSSF,rsssf:zaire2022:353 ogol:8890953,,
 2021-22-0185,2021/22,Fase única,,,2022-06-22,,DC Motema Pembe,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2022:355 ogol:8890970,,"decidido fora de campo; awarded 0-3, DCMP forfeited"
 2021-22-0186,2021/22,Fase única,,,2022-06-26,,SM Sanga Balende,US Panda B52,2,0,,,,,,,RSSSF,rsssf:zaire2022:357 ogol:8890836,,
 2021-22-0187,2021/22,Fase única,,,2022-06-26,,AS Vita Club,FC Renaissance du Congo,3,1,,,,,,,RSSSF,rsssf:zaire2022:358 ogol:8890966,,
@@ -3402,7 +3403,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0091,2023/24,Primeira fase,2,,2023-08-23,,Etoile du Kivu,Céleste FC,0,1,,,,,,,RSSSF,rsssf:zaire2024:245,,
 2023-24-0092,2023/24,Primeira fase,2,,2023-08-23,,Les Aigles du Congo,AS Maniema Union,0,1,,,,,,,RSSSF,rsssf:zaire2024:246,,
 2023-24-0093,2023/24,Primeira fase,2,,2023-08-24,,OC Renaissance du Congo,AC Rangers,3,0,,,awd,,,,RSSSF,rsssf:zaire2024:248,,"decidido fora de campo; awarded 3-0, Rangers forfeited"
-2023-24-0094,2023/24,Primeira fase,2,,2023-08-24,,DC Motema Pembe,AC Kuya Sport,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:249,,"decidido fora de campo; awarded 0-3 against both, both forfeited"
+2023-24-0094,2023/24,Primeira fase,2,,2023-08-24,,DC Motema Pembe,AC Kuya Sport,,,,,awd,,,,RSSSF,rsssf:zaire2024:249,,"decidido fora de campo; awarded 0-3 against both, both forfeited"
 2023-24-0095,2023/24,Primeira fase,2,,2023-08-26,,AS Dauphin Noir,Céleste FC,0,0,,,,,,,RSSSF,rsssf:zaire2024:251 ogol:9999669,,
 2023-24-0096,2023/24,Primeira fase,2,,2023-08-26,,Les Aigles du Congo,AC Rangers,0,0,,,,,,,RSSSF,rsssf:zaire2024:252,,
 2023-24-0097,2023/24,Primeira fase,2,,2023-09-03,,DC Motema Pembe,Les Aigles du Congo,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:255,,"decidido fora de campo; awarded 0-3; originally 1-0, DCMP used ineligible player"
@@ -3488,7 +3489,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0177,2023/24,Primeira fase,2,,2024-01-10,,AS Maniema Union,Céleste FC,3,0,,,awd,,,,RSSSF,rsssf:zaire2024:420 ogol:9999649,,"decidido fora de campo; awarded 3-0, Céleste dns"
 2023-24-0178,2023/24,Primeira fase,2,,2024-01-12,,Les Aigles du Congo,DC Motema Pembe,0,1,,,,,,,RSSSF,rsssf:zaire2024:422,,
 2023-24-0179,2023/24,Primeira fase,2,,2024-01-17,,AS Dauphin Noir,OC Renaissance du Congo,3,0,,,awd,,,,RSSSF,rsssf:zaire2024:424,,"decidido fora de campo; awarded 3-0, Renaissance dns"
-2023-24-0180,2023/24,Primeira fase,2,,2024-01-24,,DC Motema Pembe,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:426 ogol:9999631,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 42'
+2023-24-0180,2023/24,Primeira fase,2,,2024-01-24,,DC Motema Pembe,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:426 ogol:9999631,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in 42' due to crowd trouble
 2023-24-0181,2023/24,Grupo do rebaixamento,A,1,2024-04-26,,Blessing FC,JS Groupe Bazano,1,0,,,,,,,RSSSF,rsssf:zaire2024:635 ogol:9999668,,
 2023-24-0182,2023/24,Grupo do rebaixamento,A,1,2024-04-30,,US Panda B52,US Tshinkunku,3,6,,,,,,,RSSSF,rsssf:zaire2024:637 ogol:9999599,,
 2023-24-0183,2023/24,Grupo do rebaixamento,A,1,2024-05-21,,AS Simba,SM Sanga Balende,0,0,,,,,,,RSSSF,rsssf:zaire2024:639 ogol:9999587,,
@@ -3550,7 +3551,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0239,2023/24,Fase final,,8,2024-04-13,,AS Dauphin Noir,AS Maniema Union,0,4,,,,,,,RSSSF,rsssf:zaire2024:533 ogol:9999814,,
 2023-24-0240,2023/24,Fase final,,8,2024-04-14,,CS Don Bosco,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire2024:535 ogol:9999826,,
 2023-24-0241,2023/24,Fase final,,8,2024-04-17,,Les Aigles du Congo,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire2024:537,,
-2023-24-0242,2023/24,Fase final,,8,2024-05-04,,Lubumbashi Sport,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:539 ogol:9999829,,"decidido fora de campo; awarded 0-3, originally 0-0;"
+2023-24-0242,2023/24,Fase final,,8,2024-05-04,,Lubumbashi Sport,TP Mazembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:539 ogol:9999829,,"decidido fora de campo; awarded 0-3, originally 0-0; Lubumbashi fielded ineligible player"
 2023-24-0243,2023/24,Fase final,,9,2024-04-21,,AS Vita Club,Lubumbashi Sport,2,1,,,,,,,RSSSF,rsssf:zaire2024:543 ogol:9999819,,
 2023-24-0244,2023/24,Fase final,,9,2024-04-22,,AS Maniema Union,CS Don Bosco,3,1,,,,,,,RSSSF,rsssf:zaire2024:545 ogol:9999828,,
 2023-24-0245,2023/24,Fase final,,9,2024-05-18,,TP Mazembe,AS Dauphin Noir,6,0,,,,,,,RSSSF,rsssf:zaire2024:547 ogol:9999820,,
@@ -3795,8 +3796,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0218,2024/25,Primeira fase,2,15,2025-02-19,,OC Renaissance du Congo,AC Rangers,1,1,,,,,,,RSSSF,rsssf:zaire2025:614,,
 2024-25-0219,2024/25,Primeira fase,2,15,2025-02-20,,DC Motema Pembe,AC Kuya Sport,4,1,,,,,,,RSSSF,rsssf:zaire2025:616,,
 2024-25-0220,2024/25,Primeira fase,2,15,2025-02-23,,Les Aigles du Congo,FC New Jak,2,1,,,,,,,RSSSF,rsssf:zaire2025:618,,
-2024-25-0221,2024/25,Primeira fase,2,15,2025-02-23,,AS Vita Club,AF Anges Verts,,,,,abd,,,,RSSSF,rsssf:zaire2025:619,,abandonado ou suspenso com 0-1; não vale na tabela; result temporarily suspended due to
-2024-25-0222,2024/25,Primeira fase,2,15,2025-02-23,,Etoile du Kivu,Céleste FC,,,,,n/p,,,,RSSSF,rsssf:zaire2025:620,,incidents caused by Vita supporters]
+2024-25-0221,2024/25,Primeira fase,2,15,2025-02-23,,AS Vita Club,AF Anges Verts,,,,,abd,,,,RSSSF,rsssf:zaire2025:619,,abandonado ou suspenso com 0-1; não vale na tabela; result temporarily suspended due to incidents caused by Vita supporters
+2024-25-0222,2024/25,Primeira fase,2,15,2025-02-23,,Etoile du Kivu,Céleste FC,,,,,n/p,,,,RSSSF,rsssf:zaire2025:620,,
 2024-25-0223,2024/25,Primeira fase,2,15,2025-02-23,,AS Dauphin Noir,OC Bukavu Dawa,,,,,n/p,,,,RSSSF,rsssf:zaire2025:621,,
 2024-25-0224,2024/25,Primeira fase,2,16,2025-02-27,,AS Maniema Union,Les Aigles du Congo,1,0,,,,,,,RSSSF,rsssf:zaire2025:626,,
 2024-25-0225,2024/25,Primeira fase,2,16,2025-02-27,,FC New Jak,AS Vita Club,1,1,,,,,,,RSSSF,rsssf:zaire2025:627,,
@@ -3954,7 +3955,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0377,2024/25,Fase final,,15,2025-06-18,,Les Aigles du Congo,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2025:996,,
 2024-25-0378,2024/25,Fase final,,15,2025-06-24,,FC Saint-Eloi Lupopo,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire2025:998,,
 2024-25-0379,2024/25,Fase final,,15,2025-06-24,,AS Simba,AS Vita Club,0,0,,,,,,,RSSSF,rsssf:zaire2025:999,,
-2024-25-0380,2024/25,Fase final,,15,2025-06-24,,AS Maniema Union,DC Motema Pembe,3,0,,,awd,,,,RSSSF,rsssf:zaire2025:1000,,decidido fora de campo; awarded 3-0; abandoned at 2-0 in 64' due
+2024-25-0380,2024/25,Fase final,,15,2025-06-24,,AS Maniema Union,DC Motema Pembe,3,0,,,awd,,,,RSSSF,rsssf:zaire2025:1000,,"decidido fora de campo; awarded 3-0; abandoned at 2-0 in 64' due to crowd trouble by DCMP ""fans"""
 2024-25-0381,2024/25,Fase final,,16,2025-06-24,,CS Don Bosco,SM Sanga Balende,3,0,,,awd,,,,RSSSF,rsssf:zaire2025:1004,,"decidido fora de campo; awarded 3-0, Sanga Balende forfeited"
 2024-25-0382,2024/25,Fase final,,16,2025-06-27,,FC Tanganyika,AS Simba,0,2,,,,,,,RSSSF,rsssf:zaire2025:1006,,
 2024-25-0383,2024/25,Fase final,,16,2025-06-27,,AF Anges Verts,AC Rangers,3,3,,,,,,,RSSSF,rsssf:zaire2025:1007,,
@@ -3963,8 +3964,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0386,2024/25,Fase final,,16,2025-06-27,,DC Motema Pembe,AS Vita Club,1,0,,,,,,,RSSSF,rsssf:zaire2025:1010,,
 2025-26-0001,2025/26,Primeira fase,1,,2025-10-22,,Blessing FC,CS Don Bosco,1,1,,,,,,,RSSSF,rsssf:zaire2026:61 ogol:12170127,,
 2025-26-0002,2025/26,Primeira fase,1,,2025-10-22,,US Tshinkunku,AS Malole,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:62 ogol:12170102,,"decidido fora de campo; awarded 0-3, Tshinkunku forfeited"
-2025-26-0003,2025/26,Primeira fase,1,,2025-10-23,,FC Tshisekedi Kasalu,SM Sanga Balende,,,,,abd,,,,RSSSF,rsssf:zaire2026:64,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to
-2025-26-0004,2025/26,Primeira fase,1,,2025-10-23,,TP Mazembe,CS Manika,3,1,,,,,,,RSSSF,rsssf:zaire2026:65 ogol:12170059,,insufficient light]
+2025-26-0003,2025/26,Primeira fase,1,,2025-10-23,,FC Tshisekedi Kasalu,SM Sanga Balende,,,,,abd,,,,RSSSF,rsssf:zaire2026:64,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to insufficient light
+2025-26-0004,2025/26,Primeira fase,1,,2025-10-23,,TP Mazembe,CS Manika,3,1,,,,,,,RSSSF,rsssf:zaire2026:65 ogol:12170059,,
 2025-26-0005,2025/26,Primeira fase,1,,2025-10-24,,FC Tshisekedi Kasalu,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2026:67 ogol:12170073,,second half; jogo repetido (o primeiro foi suspenso)
 2025-26-0006,2025/26,Primeira fase,1,,2025-10-24,,FC Tanganyika,Lubumbashi Sport,0,0,,,,,,,RSSSF,rsssf:zaire2026:68 ogol:12170063,,
 2025-26-0007,2025/26,Primeira fase,1,,2025-10-26,,US Panda B52,AS Malole,1,3,,,,,,,RSSSF,rsssf:zaire2026:70 ogol:12170006,,
@@ -3994,8 +3995,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0031,2025/26,Primeira fase,1,,2025-11-11,,AS Simba,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire2026:105 ogol:12170014,,
 2025-26-0032,2025/26,Primeira fase,1,,2025-11-12,,US Tshinkunku,US Panda B52,2,0,,,,,,,RSSSF,rsssf:zaire2026:107 ogol:12170148,,
 2025-26-0033,2025/26,Primeira fase,1,,2025-11-14,,SM Sanga Balende,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire2026:109 ogol:12170118,,
-2025-26-0034,2025/26,Primeira fase,1,,2025-11-15,,US Tshinkunku,FC Tanganyika,3,0,,,awd,,,,RSSSF,rsssf:zaire2026:111 ogol:12170072,,"decidido fora de campo; awarded 3-0, Tanganyika had requested postponement,"
-2025-26-0035,2025/26,Primeira fase,1,,2025-11-15,,AS Malole,AS Saint-Luc,1,0,,,,,,,RSSSF,rsssf:zaire2026:112 ogol:12170032,,"which initially had been granted; however, later the"
+2025-26-0034,2025/26,Primeira fase,1,,2025-11-15,,US Tshinkunku,FC Tanganyika,3,0,,,awd,,,,RSSSF,rsssf:zaire2026:111 ogol:12170072,,"decidido fora de campo; awarded 3-0, Tanganyika had requested postponement, which initially had been granted; however, later the match was awarded to Tshinkunku"
+2025-26-0035,2025/26,Primeira fase,1,,2025-11-15,,AS Malole,AS Saint-Luc,1,0,,,,,,,RSSSF,rsssf:zaire2026:112 ogol:12170032,,
 2025-26-0036,2025/26,Primeira fase,1,,2025-11-16,,JS Groupe Bazano,US Panda B52,1,0,,,,,,,RSSSF,rsssf:zaire2026:114 ogol:12169997,,
 2025-26-0037,2025/26,Primeira fase,1,,2025-11-16,,FC Tshisekedi Kasalu,Blessing FC,3,3,,,,,,,RSSSF,rsssf:zaire2026:115 ogol:12170186,,
 2025-26-0038,2025/26,Primeira fase,1,,2025-11-16,,CS Manika,CS Don Bosco,0,0,,,,,,,RSSSF,rsssf:zaire2026:116 ogol:12170049,,
@@ -4139,8 +4140,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0176,2025/26,Primeira fase,1,,2026-03-01,,JS Groupe Bazano,CS Don Bosco,2,1,,,,,,,RSSSF,rsssf:zaire2026:356 ogol:12169993,,
 2025-26-0177,2025/26,Primeira fase,1,,2026-03-01,,FC Tshisekedi Kasalu,AS Simba,1,0,,,,,,,RSSSF,rsssf:zaire2026:357,,
 2025-26-0178,2025/26,Primeira fase,1,,2026-03-01,,Lubumbashi Sport,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire2026:358 ogol:12170117,,
-2025-26-0179,2025/26,Primeira fase,1,,2026-03-01,,AS Saint-Luc,AS New Soger,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:359 ogol:12170157,,"decidido fora de campo; awarded 0-3; originally 1-0, Saint-Luc"
-2025-26-0180,2025/26,Primeira fase,1,,2026-03-01,,AS Malole,US Panda B52,2,0,,,,,,,RSSSF,rsssf:zaire2026:360,,fielded two ineligible players]
+2025-26-0179,2025/26,Primeira fase,1,,2026-03-01,,AS Saint-Luc,AS New Soger,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:359 ogol:12170157,,"decidido fora de campo; awarded 0-3; originally 1-0, Saint-Luc fielded two ineligible players"
+2025-26-0180,2025/26,Primeira fase,1,,2026-03-01,,AS Malole,US Panda B52,2,0,,,,,,,RSSSF,rsssf:zaire2026:360,,
 2025-26-0181,2025/26,Primeira fase,1,,2026-03-04,,TP Mazembe,JS Groupe Bazano,1,0,,,,,,,RSSSF,rsssf:zaire2026:362 ogol:12170152,,
 2025-26-0182,2025/26,Primeira fase,1,,2026-03-04,,Lubumbashi Sport,SM Sanga Balende,2,1,,,,,,,RSSSF,rsssf:zaire2026:363 ogol:12169999,,
 2025-26-0183,2025/26,Primeira fase,1,,2026-03-04,,FC Tanganyika,CS Don Bosco,0,1,,,,,,,RSSSF,rsssf:zaire2026:364 ogol:12170151,,
@@ -4148,7 +4149,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0185,2025/26,Primeira fase,1,,2026-03-04,,FC Tshisekedi Kasalu,US Panda B52,1,0,,,,,,,RSSSF,rsssf:zaire2026:366,,
 2025-26-0186,2025/26,Primeira fase,1,,2026-03-07,,SM Sanga Balende,US Panda B52,2,0,,,,,,,RSSSF,rsssf:zaire2026:368 ogol:12170009,,
 2025-26-0187,2025/26,Primeira fase,1,,2026-03-07,,AS Simba,Lubumbashi Sport,1,2,,,,,,,RSSSF,rsssf:zaire2026:369 ogol:12170082,,
-2025-26-0188,2025/26,Primeira fase,1,,2026-03-08,,TP Mazembe,FC Saint-Eloi Lupopo,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:371 ogol:12170084,,decidido fora de campo; awarded 0-3 loss against both; abandoned at 0-0 at half-time due to crowd trouble
+2025-26-0188,2025/26,Primeira fase,1,,2026-03-08,,TP Mazembe,FC Saint-Eloi Lupopo,,,,,awd,,,,RSSSF,rsssf:zaire2026:371 ogol:12170084,,decidido fora de campo; awarded 0-3 loss against both; abandoned at 0-0 at half-time due to crowd trouble
 2025-26-0189,2025/26,Primeira fase,1,,2026-03-10,,CS Manika,AS New Soger,2,0,,,,,,,RSSSF,rsssf:zaire2026:373 ogol:12170160,,
 2025-26-0190,2025/26,Primeira fase,1,,2026-03-10,,Blessing FC,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2026:374 ogol:12170191,,
 2025-26-0191,2025/26,Primeira fase,1,,2026-03-11,,TP Mazembe,US Panda B52,3,0,,,,,,,RSSSF,rsssf:zaire2026:376 ogol:12170195,,
@@ -4216,8 +4217,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0253,2025/26,Primeira fase,2,,2025-10-26,,Etoile du Kivu,AF Anges Verts,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:530 ogol:12170372,,decidido fora de campo; awarded 0-3; originally 3-2
 2025-26-0254,2025/26,Primeira fase,2,,2025-10-26,,OC Bukavu Dawa,DC Motema Pembe,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:531 ogol:12170263,,"decidido fora de campo; awarded 0-3, Bukavu Dawa forfeited"
 2025-26-0255,2025/26,Primeira fase,2,,2025-10-26,,AS Martin Pêcheur,AS Vita Club,,,,,n/p,,,,RSSSF,rsssf:zaire2026:532 ogol:12170376,,annulled; Martin Pêcheur forfeited
-2025-26-0256,2025/26,Primeira fase,2,,2025-10-26,,FC Renaissance du Congo,Les Aigles du Congo,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:533,,"decidido fora de campo; awarded 0-3; originally 1-1, FC Renaissance"
-2025-26-0257,2025/26,Primeira fase,2,,2025-10-26,,FC MK Etanchéité,AC Rangers,1,3,,,,,,,RSSSF,rsssf:zaire2026:534 ogol:12170383,,fielded suspended player]
+2025-26-0256,2025/26,Primeira fase,2,,2025-10-26,,FC Renaissance du Congo,Les Aigles du Congo,0,3,,,awd,,,,RSSSF,rsssf:zaire2026:533,,"decidido fora de campo; awarded 0-3; originally 1-1, FC Renaissance fielded suspended player"
+2025-26-0257,2025/26,Primeira fase,2,,2025-10-26,,FC MK Etanchéité,AC Rangers,1,3,,,,,,,RSSSF,rsssf:zaire2026:534 ogol:12170383,,
 2025-26-0258,2025/26,Primeira fase,2,,2025-10-29,,AS Vita Club,FC MK Etanchéité,2,0,,,,,,,RSSSF,rsssf:zaire2026:536 ogol:12170323,,
 2025-26-0259,2025/26,Primeira fase,2,,2025-10-30,,AC Rangers,FC Renaissance du Congo,1,1,,,,,,,RSSSF,rsssf:zaire2026:538 ogol:12170252,,
 2025-26-0260,2025/26,Primeira fase,2,,2025-10-30,,Céleste FC,OC Bukavu Dawa,5,0,,,,,,,RSSSF,rsssf:zaire2026:539 ogol:12170251,,

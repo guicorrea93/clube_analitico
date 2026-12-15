@@ -1,11 +1,11 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 1997-98-0001,1997/98,Fase única,,1,1997-12-07,,Ebusua Dwarfs,Afienya United,0,0,,,,,,,RSSSF,rsssf:gha98:13,,
 1997-98-0002,1997/98,Fase única,,1,1997-12-07,,GHAPOHA Readers,Hearts of Oak,1,0,,,,,,,RSSSF,rsssf:gha98:14,,
-1997-98-0003,1997/98,Fase única,,1,1997-12-07,,Asante Kotoko,Dawu Youngstars,,,,,awd,,,,RSSSF,rsssf:gha98:15,,"apparently awarded to Kotoko, originally reported 2-3"
+1997-98-0003,1997/98,Fase única,,1,1997-12-07,,Asante Kotoko,Dawu Youngstars,,,,,awd,,,,RSSSF,rsssf:gha98:15,,"decidido fora de campo; apparently awarded to Kotoko, originally reported 2-3"
 1997-98-0004,1997/98,Fase única,,1,1997-12-07,,Ashanti Gold,Eleven Wise,3,0,,,,,,,RSSSF,rsssf:gha98:16,,
 1997-98-0005,1997/98,Fase única,,1,1997-12-07,,Hasaacas,Okwahu United,1,0,,,,,,,RSSSF,rsssf:gha98:17,,
 1997-98-0006,1997/98,Fase única,,1,1997-12-07,,Real Tamale United,King Faisal Babes,3,1,,,,,,,RSSSF,rsssf:gha98:18,,
-1997-98-0007,1997/98,Fase única,,1,1997-12-07,,Great Olympics,Swedru All Blacks,,,,,awd,,,,RSSSF,rsssf:gha98:19,,"apparently home win, originally reported 0-1"
+1997-98-0007,1997/98,Fase única,,1,1997-12-07,,Great Olympics,Swedru All Blacks,,,,,awd,,,,RSSSF,rsssf:gha98:19,,"decidido fora de campo; apparently home win, originally reported 0-1"
 1997-98-0008,1997/98,Fase única,,2,1997-12-14,,Hearts of Oak,Ebusua Dwarfs,2,1,,,,,,,RSSSF,rsssf:gha98:22,,
 1997-98-0009,1997/98,Fase única,,2,1997-12-14,,Dawu Youngstars,GHAPOHA Readers,1,0,,,,,,,RSSSF,rsssf:gha98:23,,
 1997-98-0010,1997/98,Fase única,,2,1997-12-14,,Eleven Wise,Asante Kotoko,0,1,,,,,,,RSSSF,rsssf:gha98:24,,
@@ -370,9 +370,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0219,1999,Fase única,,28,1999-09-26,,King Faisal Babes,Liberty Professionals,1,0,,,,,,,RSSSF,rsssf:gha99:313,,
 1999-0220,1999,Fase única,,28,1999-09-26,,Hasaacas,Asante Kotoko,0,1,,,,,,,RSSSF,rsssf:gha99:314,,
 1999-0221,1999,Fase única,,28,1999-09-26,,Real Tamale United,Tano Bofoakwa,4,0,,,,,,,RSSSF,rsssf:gha99:315,,
-1999-0222,1999,Fase única,,28,1999-09-26,,Okwahu United,Ashanti Gold,,,,,abd,,,,RSSSF,rsssf:gha99:316,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 80' when Goldfields
-1999-0223,1999,Fase única,,28,1999-09-26,,Dawu Youngstars,Afienya United,1,0,,,,,,,RSSSF,rsssf:gha99:317,,refused to continue following crowd
-1999-0224,1999,Fase única,,28,1999-09-26,,GHAPOHA Readers,Power FC,1,1,,,,,,,RSSSF,rsssf:gha99:318,,disturbances]
+1999-0222,1999,Fase única,,28,1999-09-26,,Okwahu United,Ashanti Gold,,,,,abd,,,,RSSSF,rsssf:gha99:316,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 80' when Goldfields refused to continue following crowd disturbances
+1999-0223,1999,Fase única,,28,1999-09-26,,Dawu Youngstars,Afienya United,1,0,,,,,,,RSSSF,rsssf:gha99:317,,
+1999-0224,1999,Fase única,,28,1999-09-26,,GHAPOHA Readers,Power FC,1,1,,,,,,,RSSSF,rsssf:gha99:318,,
 1999-0225,1999,Fase única,,28,1999-10-01,,Okwahu United,Ashanti Gold,2,0,,,,,,,RSSSF,rsssf:gha99:320,,jogo repetido (o primeiro foi suspenso)
 1999-0226,1999,Fase única,,29,1999-09-29,,Great Olympics,Real Tamale United,0,2,,,,,,,RSSSF,rsssf:gha99:323,,
 1999-0227,1999,Fase única,,29,1999-09-29,,Asante Kotoko,Okwahu United,2,0,,,,,,,RSSSF,rsssf:gha99:324,,
@@ -771,9 +771,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0139,2001,Fase única,,18,2001-09-09,,Kwaebibirem United,Maxbees,3,0,,,,,,,RSSSF,rsssf:gha01:236,,also reported 1-1
 2001-0140,2001,Fase única,,18,2001-09-09,,Okwahu United,Liberty Professionals,2,1,,,,,,,RSSSF,rsssf:gha01:237,,
 2001-0141,2001,Fase única,,18,2001-09-09,,GHAPOHA Readers,Real Tamale United,2,0,,,,,,,RSSSF,rsssf:gha01:238,,
-2001-0142,2001,Fase única,,18,2001-09-09,,Tano Bofoakwa,Asante Kotoko,3,0,,,awd,,,,RSSSF,rsssf:gha01:239,,"decidido fora de campo; awarded 3-0 to Bofoakwa, Kotoko 3 points deducted; Sep 12]                         abandoned at 0-0 in 75' after a 'fan' attacked"
-2001-0143,2001,Fase única,,18,2001-09-09,,Hearts of Oak,Ashanti Gold,3,0,,,,,,,RSSSF,rsssf:gha01:241,,the referee]
-2001-0144,2001,Fase única,,18,2001-09-09,,Adansiman,Berekum Arsenal,0,1,,,,,,,RSSSF,rsssf:gha01:242,,
+2001-0142,2001,Fase única,,18,2001-09-09,,Tano Bofoakwa,Asante Kotoko,3,0,,,awd,,,,RSSSF,rsssf:gha01:239,,"decidido fora de campo; awarded 3-0 to Bofoakwa, Kotoko 3 points deducted; abandoned at 0-0 in 75' after a 'fan' attacked the referee"
+2001-0143,2001,Fase única,,18,2001-09-12,,Hearts of Oak,Ashanti Gold,3,0,,,,,,,RSSSF,rsssf:gha01:241,,
+2001-0144,2001,Fase única,,18,2001-09-12,,Adansiman,Berekum Arsenal,0,1,,,,,,,RSSSF,rsssf:gha01:242,,
 2001-0145,2001,Fase única,,19,2001-09-16,,Great Olympics,Tano Bofoakwa,1,1,,,,,,,RSSSF,rsssf:gha01:245,,
 2001-0146,2001,Fase única,,19,2001-09-16,,Berekum Arsenal,King Faisal Babes,0,0,,,,,,,RSSSF,rsssf:gha01:246,,
 2001-0147,2001,Fase única,,19,2001-09-16,,Dawu Youngstars,Adansiman,1,0,,,,,,,RSSSF,rsssf:gha01:247,,
@@ -1117,7 +1117,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0005,2003,Fase única,,1,2003-05-11,,Brong Ahafo United,Prestea Mine Stars,0,0,,,,,,,RSSSF,rsssf:gha03:67,,
 2003-0006,2003,Fase única,,1,2003-05-11,,Hasaacas,Tano Bofoakwa,3,2,,,,,,,RSSSF,rsssf:gha03:68,,
 2003-0007,2003,Fase única,,1,2003-05-11,,Ashanti Gold,Berekum Arsenal,0,3,,,awd,,,,RSSSF,rsssf:gha03:69,,decidido fora de campo; 0-3 dado (1-0 em campo)
-2003-0008,2003,Fase única,,1,2003-05-11,,Stay Cool,Okwahu United,0,0,,,,,,,RSSSF,rsssf:gha03:70,,used ineligible player]
+2003-0008,2003,Fase única,,1,2003-05-11,,Stay Cool,Okwahu United,0,0,,,,,,,RSSSF,rsssf:gha03:70,,
 2003-0009,2003,Fase única,,2,2003-05-18,,Okwahu United,Great Olympics,1,3,,,,,,,RSSSF,rsssf:gha03:74,,
 2003-0010,2003,Fase única,,2,2003-05-18,,Prestea Mine Stars,Stay Cool,2,0,,,,,,,RSSSF,rsssf:gha03:75,,
 2003-0011,2003,Fase única,,2,2003-05-18,,Heart of Lions,Brong Ahafo United,2,1,,,,,,,RSSSF,rsssf:gha03:76,,
@@ -1130,7 +1130,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0018,2003,Fase única,,3,2003-05-25,,King Faisal Babes,Asante Kotoko,0,1,,,,,,,RSSSF,rsssf:gha03:89,,
 2003-0019,2003,Fase única,,3,2003-05-25,,Hasaacas,Liberty Professionals,2,2,,,,,,,RSSSF,rsssf:gha03:90,,
 2003-0020,2003,Fase única,,3,2003-05-25,,Brong Ahafo United,Berekum Arsenal,0,3,,,awd,,,,RSSSF,rsssf:gha03:91,,decidido fora de campo; 0-3 dado (1-0; revogado? em campo)
-2003-0021,2003,Fase única,,3,2003-05-25,,Real Tamale United,Hearts of Oak,0,1,,,,,,,RSSSF,rsssf:gha03:92,,used ineligible player; award revoked?]
+2003-0021,2003,Fase única,,3,2003-05-25,,Real Tamale United,Hearts of Oak,0,1,,,,,,,RSSSF,rsssf:gha03:92,,
 2003-0022,2003,Fase única,,3,2003-05-25,,Stay Cool,Heart of Lions,0,1,,,,,,,RSSSF,rsssf:gha03:93,,
 2003-0023,2003,Fase única,,3,2003-05-25,,Ashanti Gold,Tano Bofoakwa,1,0,,,,,,,RSSSF,rsssf:gha03:94,,
 2003-0024,2003,Fase única,,3,2003-05-25,,Great Olympics,Prestea Mine Stars,1,0,,,,,,,RSSSF,rsssf:gha03:95,,
@@ -1202,7 +1202,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0090,2003,Fase única,,12,2003-08-06,,Power FC,Brong Ahafo United,1,0,,,,,,,RSSSF,rsssf:gha03:197,,
 2003-0091,2003,Fase única,,12,2003-08-06,,Hearts of Oak,Berekum Arsenal,1,0,,,,,,,RSSSF,rsssf:gha03:198,,
 2003-0092,2003,Fase única,,12,2003-08-06,,Ashanti Gold,Great Olympics,0,3,,,awd,,,,RSSSF,rsssf:gha03:199,,decidido fora de campo; 0-3 dado (3-1 em campo)
-2003-0093,2003,Fase única,,12,2003-08-06,,King Faisal Babes,Stay Cool,3,1,,,,,,,RSSSF,rsssf:gha03:200,,dispute on Valentine Atem]
+2003-0093,2003,Fase única,,12,2003-08-06,,King Faisal Babes,Stay Cool,3,1,,,,,,,RSSSF,rsssf:gha03:200,,
 2003-0094,2003,Fase única,,12,2003-08-06,,Hasaacas,Prestea Mine Stars,1,0,,,,,,,RSSSF,rsssf:gha03:201,,
 2003-0095,2003,Fase única,,12,2003-08-06,,Tano Bofoakwa,Asante Kotoko,0,2,,,,,,,RSSSF,rsssf:gha03:202,,
 2003-0096,2003,Fase única,,12,2003-08-07,,Liberty Professionals,Heart of Lions,2,0,,,,,,,RSSSF,rsssf:gha03:204,,
@@ -1275,7 +1275,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0163,2003,Fase única,,21,2003-09-14,,Stay Cool,Real Tamale United,1,0,,,,,,,RSSSF,rsssf:gha03:306,,
 2003-0164,2003,Fase única,,21,2003-09-14,,King Faisal Babes,Power FC,2,0,,,,,,,RSSSF,rsssf:gha03:307,,
 2003-0165,2003,Fase única,,21,2003-09-14,,Prestea Mine Stars,Hearts of Oak,0,3,,,awd,,,,RSSSF,rsssf:gha03:308,,decidido fora de campo; 0-3 dado (1-1 em campo)
-2003-0166,2003,Fase única,,21,2003-09-14,,Brong Ahafo United,Ashanti Gold,1,0,,,,,,,RSSSF,rsssf:gha03:309,,Stars fielded ineligible player]
+2003-0166,2003,Fase única,,21,2003-09-14,,Brong Ahafo United,Ashanti Gold,1,0,,,,,,,RSSSF,rsssf:gha03:309,,
 2003-0167,2003,Fase única,,21,2003-09-14,,Okwahu United,Liberty Professionals,2,0,,,,,,,RSSSF,rsssf:gha03:310,,
 2003-0168,2003,Fase única,,21,2003-09-14,,Berekum Arsenal,Asante Kotoko,0,1,,,,,,,RSSSF,rsssf:gha03:311,,
 2003-0169,2003,Fase única,,22,2003-09-20,,Liberty Professionals,Great Olympics,0,0,,,,,,,RSSSF,rsssf:gha03:315,,
@@ -1696,8 +1696,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0226,2005,Fase única,,29,2005-11-06,,Hearts of Oak,Hotspurs,5,1,,,,,,,RSSSF,rsssf:gha05:351,,
 2005-0227,2005,Fase única,,29,2005-11-06,,Feyenoord Academy,Power FC,1,1,,,,,,,RSSSF,rsssf:gha05:353,,
 2005-0228,2005,Fase única,,29,2005-11-06,,Hasaacas,Tano Bofoakwa,3,0,,,,,,,RSSSF,rsssf:gha05:354,,
-2005-0229,2005,Fase única,,29,2005-11-06,,Real Tamale United,Asante Kotoko,0,3,,,awd,,,,RSSSF,rsssf:gha05:356,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in second
-2005-0230,2005,Fase única,,29,2005-11-06,,Berekum Arsenal,Okwahu United,1,0,,,,,,,RSSSF,rsssf:gha05:357,,half (79') due to crowd violence]
+2005-0229,2005,Fase única,,29,2005-11-06,,Real Tamale United,Asante Kotoko,0,3,,,awd,,,,RSSSF,rsssf:gha05:356,,decidido fora de campo; awarded 0-3; abandoned at 0-0 in second half (79') due to crowd violence
+2005-0230,2005,Fase única,,29,2005-11-06,,Berekum Arsenal,Okwahu United,1,0,,,,,,,RSSSF,rsssf:gha05:357,,
 2005-0231,2005,Fase única,,29,2005-11-06,,Ashanti Gold,Ebusua Dwarfs,1,0,,,,,,,RSSSF,rsssf:gha05:358,,
 2005-0232,2005,Fase única,,29,2005-11-06,,King Faisal Babes,Heart of Lions,5,1,,,,,,,RSSSF,rsssf:gha05:360,,
 2005-0233,2005,Fase única,,30,2005-11-13,,Power FC,Hasaacas,2,1,,,,,,,RSSSF,rsssf:gha05:365,,
@@ -1713,8 +1713,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0003,2006/07,Fase única,,1,2006-08-20,,Berekum Arsenal,Hearts of Oak,1,0,,,,,,,RSSSF,rsssf:gha07:45,,
 2006-07-0004,2006/07,Fase única,,1,2006-08-20,,Ashanti Gold,Feyenoord Academy,4,1,,,,,,,RSSSF,rsssf:gha07:46,,
 2006-07-0005,2006/07,Fase única,,1,2006-08-20,,Heart of Lions,Power FC,3,0,,,,,,,RSSSF,rsssf:gha07:47,,
-2006-07-0006,2006/07,Fase única,,1,2006-08-20,,King Faisal Babes,Tano Bofoakwa,0,3,,,awd,,,,RSSSF,rsssf:gha07:48,,decidido fora de campo; awarded 0-3; originally 1-0;
-2006-07-0007,2006/07,Fase única,,1,2006-08-20,,Great Olympics,Asante Kotoko,0,0,,,,,,,RSSSF,rsssf:gha07:49,,Faisal fielded ineligible player]
+2006-07-0006,2006/07,Fase única,,1,2006-08-20,,King Faisal Babes,Tano Bofoakwa,0,3,,,awd,,,,RSSSF,rsssf:gha07:48,,decidido fora de campo; awarded 0-3; originally 1-0; Faisal fielded ineligible player
+2006-07-0007,2006/07,Fase única,,1,2006-08-20,,Great Olympics,Asante Kotoko,0,0,,,,,,,RSSSF,rsssf:gha07:49,,
 2006-07-0008,2006/07,Fase única,,1,2006-08-20,,Real Sportive,Real Tamale United,1,0,,,,,,,RSSSF,rsssf:gha07:50,,
 2006-07-0009,2006/07,Fase única,,2,2006-09-02,,Hearts of Oak,Swedru All Blacks,1,0,,,,,,,RSSSF,rsssf:gha07:54,,
 2006-07-0010,2006/07,Fase única,,2,2006-09-03,,Tano Bofoakwa,Real Sportive,0,0,,,,,,,RSSSF,rsssf:gha07:56,,
@@ -1756,8 +1756,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0046,2006/07,Fase única,,6,2006-10-15,,Power FC,Great Olympics,1,1,,,,,,,RSSSF,rsssf:gha07:107,,
 2006-07-0047,2006/07,Fase única,,6,2006-10-15,,Liberty Professionals,Tema Youth,1,0,,,,,,,RSSSF,rsssf:gha07:108,,
 2006-07-0048,2006/07,Fase única,,6,2006-10-15,,Asante Kotoko,Heart of Lions,0,1,,,,,,,RSSSF,rsssf:gha07:109,,
-2006-07-0049,2006/07,Fase única,,7,2006-10-21,,Tema Youth,Hearts of Oak,3,0,,,n/p,,,,RSSSF,rsssf:gha07:113,,"decidido fora de campo; awarded 3-0, Hearts of Oak dns;"
-2006-07-0050,2006/07,Fase única,,7,2006-10-21,,King Faisal Babes,Heart of Lions,1,1,,,,,,,RSSSF,rsssf:gha07:114,,Hearts of Oak 3 points deducted;
+2006-07-0049,2006/07,Fase única,,7,2006-10-21,,Tema Youth,Hearts of Oak,3,0,,,n/p,,,,RSSSF,rsssf:gha07:113,,"decidido fora de campo; awarded 3-0, Hearts of Oak dns; Hearts of Oak 3 points deducted; decision revoked on appeal"
+2006-07-0050,2006/07,Fase única,,7,2006-10-21,,King Faisal Babes,Heart of Lions,1,1,,,,,,,RSSSF,rsssf:gha07:114,,
 2006-07-0051,2006/07,Fase única,,7,2006-10-22,,Real Sportive,Swedru All Blacks,2,0,,,,,,,RSSSF,rsssf:gha07:116,,
 2006-07-0052,2006/07,Fase única,,7,2006-10-22,,Ashanti Gold,Berekum Arsenal,5,2,,,,,,,RSSSF,rsssf:gha07:117,,
 2006-07-0053,2006/07,Fase única,,7,2006-10-22,,Great Olympics,Liberty Professionals,1,0,,,,,,,RSSSF,rsssf:gha07:118,,
@@ -2012,7 +2012,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0205,2007/08,Fase única,,26,2008-06-18,,Great Olympics,Asante Kotoko,2,0,,,,,,,RSSSF,rsssf:gha08:369,,
 2007-08-0206,2007/08,Fase única,,26,2008-06-18,,Ashanti Gold,Real Tamale United,0,0,,,,,,,RSSSF,rsssf:gha08:370,,
 2007-08-0207,2007/08,Fase única,,26,2008-06-18,,Kessben,Tema Youth,3,1,,,,,,,RSSSF,rsssf:gha08:371,,
-2007-08-0208,2007/08,Fase única,,26,2008-06-18,,Real Sportive,Zaytuna United,0,3,,,awd,,,,RSSSF,rsssf:gha08:372,,decidido fora de campo; awarded 0-3; originally 1-0;
+2007-08-0208,2007/08,Fase única,,26,2008-06-18,,Real Sportive,Zaytuna United,0,3,,,awd,,,,RSSSF,rsssf:gha08:372,,decidido fora de campo; awarded 0-3; originally 1-0; Sportive fielded ineligible player Joel Adjei
 2007-08-0209,2007/08,Fase única,,27,2008-06-21,,Asante Kotoko,Real Sportive,2,1,,,,,,,RSSSF,rsssf:gha08:375,,
 2007-08-0210,2007/08,Fase única,,27,2008-06-21,,Kessben,Swedru All Blacks,1,1,,,,,,,RSSSF,rsssf:gha08:376,,
 2007-08-0211,2007/08,Fase única,,27,2008-06-21,,Zaytuna United,Wa All Stars,1,0,,,,,,,RSSSF,rsssf:gha08:377,,
@@ -2025,8 +2025,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0218,2007/08,Fase única,,28,2008-06-25,,Ashanti Gold,Heart of Lions,1,2,,,,,,,RSSSF,rsssf:gha08:387,,
 2007-08-0219,2007/08,Fase única,,28,2008-06-25,,Hasaacas,Hearts of Oak,3,2,,,,,,,RSSSF,rsssf:gha08:388,,
 2007-08-0220,2007/08,Fase única,,28,2008-06-25,,Liberty Professionals,Kessben,1,1,,,,,,,RSSSF,rsssf:gha08:389,,
-2007-08-0221,2007/08,Fase única,,28,2008-06-25,,Wa All Stars,Asante Kotoko,,,,,abd,,,,RSSSF,rsssf:gha08:390,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 36' due to
-2007-08-0222,2007/08,Fase única,,28,2008-06-25,,Real Sportive,Real Tamale United,2,0,,,,,,,RSSSF,rsssf:gha08:391,,soggy pitch]
+2007-08-0221,2007/08,Fase única,,28,2008-06-25,,Wa All Stars,Asante Kotoko,,,,,abd,,,,RSSSF,rsssf:gha08:390,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 36' due to soggy pitch
+2007-08-0222,2007/08,Fase única,,28,2008-06-25,,Real Sportive,Real Tamale United,2,0,,,,,,,RSSSF,rsssf:gha08:391,,
 2007-08-0223,2007/08,Fase única,,28,2008-06-25,,King Faisal Babes,Tema Youth,2,2,,,,,,,RSSSF,rsssf:gha08:392,,
 2007-08-0224,2007/08,Fase única,,28,2008-06-25,,Swedru All Blacks,Zaytuna United,2,0,,,,,,,RSSSF,rsssf:gha08:393,,
 2007-08-0225,2007/08,Fase única,,28,2008-06-26,,Wa All Stars,Asante Kotoko,0,2,,,,,,,RSSSF,rsssf:gha08:395,,replay; jogo repetido (o primeiro foi suspenso)
@@ -2180,8 +2180,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0132,2008/09,Fase única,,17,2009-05-10,,Wa All Stars,King Faisal Babes,1,0,,,,,,,RSSSF,rsssf:gha09:258 ogol:811448,,
 2008-09-0133,2008/09,Fase única,,17,2009-05-10,,Real Tamale United,Swedru All Blacks,1,0,,,,,,,RSSSF,rsssf:gha09:259 ogol:811447,,
 2008-09-0134,2008/09,Fase única,,17,2009-05-10,,Asante Kotoko,Kessben,1,1,,,,,,,RSSSF,rsssf:gha09:260 ogol:811446,,
-2008-09-0135,2008/09,Fase única,,17,2009-05-10,,Tema Youth,Berekum Arsenal,0,3,,,awd,,,,RSSSF,rsssf:gha09:261 ogol:811445,,"decidido fora de campo; awarded 0-3; originally 6-0,"
-2008-09-0136,2008/09,Fase única,,17,2009-05-10,,Eleven Wise,Heart of Lions,2,1,,,,,,,RSSSF,rsssf:gha09:262 ogol:811444,,Tema fielded ineligible player
+2008-09-0135,2008/09,Fase única,,17,2009-05-10,,Tema Youth,Berekum Arsenal,0,3,,,awd,,,,RSSSF,rsssf:gha09:261 ogol:811445,,"decidido fora de campo; awarded 0-3; originally 6-0, Tema fielded ineligible player Emmanuel Clottey"
+2008-09-0136,2008/09,Fase única,,17,2009-05-10,,Eleven Wise,Heart of Lions,2,1,,,,,,,RSSSF,rsssf:gha09:262 ogol:811444,,
 2008-09-0137,2008/09,Fase única,,18,2009-05-13,,Hearts of Oak,Eleven Wise,2,2,,,,,,,RSSSF,rsssf:gha09:265 ogol:849848,,
 2008-09-0138,2008/09,Fase única,,18,2009-05-13,,Heart of Lions,Tema Youth,2,0,,,,,,,RSSSF,rsssf:gha09:266 ogol:849847,,
 2008-09-0139,2008/09,Fase única,,18,2009-05-13,,Berekum Arsenal,Asante Kotoko,3,1,,,,,,,RSSSF,rsssf:gha09:267 ogol:849846,,
@@ -2195,8 +2195,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0147,2008/09,Fase única,,19,2009-05-17,,Real Tamale United,Berekum Arsenal,2,0,,,,,,,RSSSF,rsssf:gha09:278 ogol:849852,,
 2008-09-0148,2008/09,Fase única,,19,2009-05-17,,Asante Kotoko,Heart of Lions,0,1,,,,,,,RSSSF,rsssf:gha09:279 ogol:849853,,
 2008-09-0149,2008/09,Fase única,,19,2009-05-17,,Hasaacas,Hearts of Oak,1,1,,,,,,,RSSSF,rsssf:gha09:280 ogol:849854,,
-2008-09-0150,2008/09,Fase única,,19,2009-05-17,,Tema Youth,Eleven Wise,0,3,,,awd,,,,RSSSF,rsssf:gha09:281 ogol:849855,,"decidido fora de campo; awarded 0-3; originally 1-0,"
-2008-09-0151,2008/09,Fase única,,19,2009-05-17,,Liberty Professionals,Ashanti Gold,0,1,,,,,,,RSSSF,rsssf:gha09:282 ogol:849856,,Tema fielded ineligible player
+2008-09-0150,2008/09,Fase única,,19,2009-05-17,,Tema Youth,Eleven Wise,0,3,,,awd,,,,RSSSF,rsssf:gha09:281 ogol:849855,,"decidido fora de campo; awarded 0-3; originally 1-0, Tema fielded ineligible player Emmanuel Clottey"
+2008-09-0151,2008/09,Fase única,,19,2009-05-17,,Liberty Professionals,Ashanti Gold,0,1,,,,,,,RSSSF,rsssf:gha09:282 ogol:849856,,
 2008-09-0152,2008/09,Fase única,,19,2009-05-18,,Saint Mirren (Gana),King Faisal Babes,0,0,,,,,,,RSSSF,rsssf:gha09:284 ogol:849857,,
 2008-09-0153,2008/09,Fase única,,20,2009-05-24,,Heart of Lions,Real Tamale United,1,1,,,,,,,RSSSF,rsssf:gha09:287 ogol:849861,,
 2008-09-0154,2008/09,Fase única,,20,2009-05-24,,Berekum Arsenal,Wa All Stars,1,0,,,,,,,RSSSF,rsssf:gha09:288 ogol:849860,,
@@ -2977,8 +2977,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0209,2012/13,Fase única,,26,2013-05-12,,Medeama,Real Tamale United,3,0,,,,,,,RSSSF,rsssf:gha2013:348,,
 2012-13-0210,2012/13,Fase única,,27,2013-05-19,,Asante Kotoko,Aduana Stars,1,1,,,,,,,RSSSF,rsssf:gha2013:351,,
 2012-13-0211,2012/13,Fase única,,27,2013-05-19,,Amidaus Professionals,Ashanti Gold,1,0,,,,,,,RSSSF,rsssf:gha2013:352,,
-2012-13-0212,2012/13,Fase única,,27,2013-05-19,,Real Tamale United,Berekum Arsenal,0,3,,,awd,,,,RSSSF,rsssf:gha2013:353,,"decidido fora de campo; awarded 0-3; originally 2-2, RTU"
-2012-13-0213,2012/13,Fase única,,27,2013-05-19,,Liberty Professionals,Heart of Lions,3,1,,,,,,,RSSSF,rsssf:gha2013:354,,fielded ineligible players]
+2012-13-0212,2012/13,Fase única,,27,2013-05-19,,Real Tamale United,Berekum Arsenal,0,3,,,awd,,,,RSSSF,rsssf:gha2013:353,,"decidido fora de campo; awarded 0-3; originally 2-2, RTU fielded ineligible players"
+2012-13-0213,2012/13,Fase única,,27,2013-05-19,,Liberty Professionals,Heart of Lions,3,1,,,,,,,RSSSF,rsssf:gha2013:354,,
 2012-13-0214,2012/13,Fase única,,27,2013-05-19,,Wa All Stars,Hearts of Oak,0,0,,,,,,,RSSSF,rsssf:gha2013:355,,
 2012-13-0215,2012/13,Fase única,,27,2013-05-19,,New Edubiase United,King Faisal Babes,1,0,,,,,,,RSSSF,rsssf:gha2013:356,,
 2012-13-0216,2012/13,Fase única,,27,2013-05-19,,Berekum Chelsea,Medeama,3,0,,,,,,,RSSSF,rsssf:gha2013:357,,
@@ -3445,9 +3445,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0195,2015,Fase única,,25,2015-08-02,,Wa All Stars,New Edubiase United,1,0,,,,,,,RSSSF,rsssf:gha2015:337 ogol:4832704,,
 2015-0196,2015,Fase única,,25,2015-08-02,,Ashanti Gold,Liberty Professionals,1,0,,,,,,,RSSSF,rsssf:gha2015:338 ogol:4832700,,
 2015-0197,2015,Fase única,,25,2015-08-02,,Brong Ahafo United,Aduana Stars,0,1,,,,,,,RSSSF,rsssf:gha2015:339,,
-2015-0198,2015,Fase única,,25,2015-08-02,,Hearts of Oak,Asante Kotoko,3,0,,,awd,,,,RSSSF,rsssf:gha2015:340 ogol:4832702,,"decidido fora de campo; awarded 3-0, originally 1-2; Kotoko"
-2015-0199,2015,Fase única,,25,2015-08-02,,Hasaacas,Great Olympics,1,1,,,,,,,RSSSF,rsssf:gha2015:341 ogol:4832701,,"used ineligible player; in addition,"
-2015-0200,2015,Fase única,,25,2015-08-02,,Berekum Chelsea,Medeama,1,1,,,,,,,RSSSF,rsssf:gha2015:342 ogol:4832703,,Kotoko are deducted 3 points and 3 goals]
+2015-0198,2015,Fase única,,25,2015-08-02,,Hearts of Oak,Asante Kotoko,3,0,,,awd,,,,RSSSF,rsssf:gha2015:340 ogol:4832702,,"decidido fora de campo; awarded 3-0, originally 1-2; Kotoko used ineligible player; in addition, Kotoko are deducted 3 points and 3 goals"
+2015-0199,2015,Fase única,,25,2015-08-02,,Hasaacas,Great Olympics,1,1,,,,,,,RSSSF,rsssf:gha2015:341 ogol:4832701,,
+2015-0200,2015,Fase única,,25,2015-08-02,,Berekum Chelsea,Medeama,1,1,,,,,,,RSSSF,rsssf:gha2015:342 ogol:4832703,,
 2015-0201,2015,Fase única,,26,2015-08-05,,Aduana Stars,Hasaacas,2,0,,,,,,,RSSSF,rsssf:gha2015:345 ogol:4832712,,
 2015-0202,2015,Fase única,,26,2015-08-05,,Asante Kotoko,Wa All Stars,3,1,,,,,,,RSSSF,rsssf:gha2015:346 ogol:4832711,,
 2015-0203,2015,Fase única,,26,2015-08-05,,Bechem United,Ashanti Gold,0,0,,,,,,,RSSSF,rsssf:gha2015:347 ogol:4832707,,
@@ -3685,8 +3685,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0195,2016,Fase única,,25,2016-08-17,,Bechem United,Medeama,2,0,,,,,,,RSSSF,rsssf:gha2016:359 ogol:4886238,,
 2016-0196,2016,Fase única,,25,2016-08-17,,Berekum Chelsea,Hasaacas,1,0,,,,,,,RSSSF,rsssf:gha2016:360 ogol:4886239,,
 2016-0197,2016,Fase única,,25,2016-08-17,,Inter Allies,Ebusua Dwarfs,2,2,,,,,,,RSSSF,rsssf:gha2016:361 ogol:4886240,,
-2016-0198,2016,Fase única,,25,2016-08-17,,Techiman City,New Edubiase United,3,0,,,awd,,,,RSSSF,rsssf:gha2016:362 ogol:4886241,,decidido fora de campo; awarded 3-0; originally 1-2; New Edubiase
-2016-0199,2016,Fase única,,25,2016-08-17,,Wa All Stars,Hearts of Oak,1,1,,,,,,,RSSSF,rsssf:gha2016:363 ogol:4886242,,fielded suspended player]
+2016-0198,2016,Fase única,,25,2016-08-17,,Techiman City,New Edubiase United,3,0,,,awd,,,,RSSSF,rsssf:gha2016:362 ogol:4886241,,decidido fora de campo; awarded 3-0; originally 1-2; New Edubiase fielded suspended player
+2016-0199,2016,Fase única,,25,2016-08-17,,Wa All Stars,Hearts of Oak,1,1,,,,,,,RSSSF,rsssf:gha2016:363 ogol:4886242,,
 2016-0200,2016,Fase única,,25,2016-08-17,,WAFA,Dreams FC,1,0,,,,,,,RSSSF,rsssf:gha2016:364 ogol:4886243,,
 2016-0201,2016,Fase única,,26,2016-08-20,,Ebusua Dwarfs,Bechem United,0,2,,,,,,,RSSSF,rsssf:gha2016:368 ogol:4886246,,
 2016-0202,2016,Fase única,,26,2016-08-21,,Aduana Stars,Ashanti Gold,2,0,,,,,,,RSSSF,rsssf:gha2016:370 ogol:4886244,,
@@ -3754,8 +3754,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0024,2017,Fase única,,3,2017-03-26,,Wa All Stars,WAFA,1,4,,,,,,,RSSSF,rsssf:gha2017:77 ogol:5302554,,
 2017-0025,2017,Fase única,,4,2017-02-25,,WAFA,Aduana Stars,1,1,,,,,,,RSSSF,rsssf:gha2017:81 ogol:5302562,,
 2017-0026,2017,Fase única,,4,2017-02-26,,Bechem United,Berekum Chelsea,1,1,,,,,,,RSSSF,rsssf:gha2017:83 ogol:5302556,,
-2017-0027,2017,Fase única,,4,2017-02-26,,Bolga All Stars,Great Olympics,0,3,,,awd,,,,RSSSF,rsssf:gha2017:84 ogol:5302557,,"decidido fora de campo; awarded 0-3, originally 1-0; Bolga failed to"
-2017-0028,2017,Fase única,,4,2017-02-26,,Hearts of Oak,Wa All Stars,2,1,,,,,,,RSSSF,rsssf:gha2017:85 ogol:5302559,,pay officiating fees for previous season]
+2017-0027,2017,Fase única,,4,2017-02-26,,Bolga All Stars,Great Olympics,0,3,,,awd,,,,RSSSF,rsssf:gha2017:84 ogol:5302557,,"decidido fora de campo; awarded 0-3, originally 1-0; Bolga failed to pay officiating fees for previous season"
+2017-0028,2017,Fase única,,4,2017-02-26,,Hearts of Oak,Wa All Stars,2,1,,,,,,,RSSSF,rsssf:gha2017:85 ogol:5302559,,
 2017-0029,2017,Fase única,,4,2017-02-26,,Elmina Sharks,Tema Youth,1,0,,,,,,,RSSSF,rsssf:gha2017:86 ogol:5302558,,
 2017-0030,2017,Fase única,,4,2017-02-26,,Inter Allies,Ebusua Dwarfs,2,1,,,,,,,RSSSF,rsssf:gha2017:87 ogol:5302560,,
 2017-0031,2017,Fase única,,4,2017-02-26,,Liberty Professionals,Medeama,3,2,,,,,,,RSSSF,rsssf:gha2017:88 ogol:5302561,,
@@ -4030,8 +4030,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0058,2018,Fase única,,8,2018-04-18,,Bechem United,Wa All Stars,2,1,,,,,,,RSSSF,rsssf:gha2018:133 ogol:5950712,,
 2018-0059,2018,Fase única,,8,2018-04-18,,Inter Allies,Eleven Wonders,1,0,,,,,,,RSSSF,rsssf:gha2018:134 ogol:5950714,,
 2018-0060,2018,Fase única,,8,2018-04-18,,Karela United,Hearts of Oak,3,1,,,,,,,RSSSF,rsssf:gha2018:135 ogol:5950715,,
-2018-0061,2018,Fase única,,8,2018-04-18,,Elmina Sharks,Medeama,,,,,abd,,,,RSSSF,rsssf:gha2018:136 ogol:5950713,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in second half due
-2018-0062,2018,Fase única,,8,2018-04-18,,WAFA,Ashanti Gold,1,1,,,,,,,RSSSF,rsssf:gha2018:137 ogol:5950717,,to injured referee]
+2018-0061,2018,Fase única,,8,2018-04-18,,Elmina Sharks,Medeama,,,,,abd,,,,RSSSF,rsssf:gha2018:136 ogol:5950713,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in second half due to injured referee
+2018-0062,2018,Fase única,,8,2018-04-18,,WAFA,Ashanti Gold,1,1,,,,,,,RSSSF,rsssf:gha2018:137 ogol:5950717,,
 2018-0063,2018,Fase única,,8,2018-04-19,,Liberty Professionals,Dreams FC,0,1,,,,,,,RSSSF,rsssf:gha2018:139 ogol:5950716,,
 2018-0064,2018,Fase única,,8,2018-04-19,,Aduana Stars,Ebusua Dwarfs,,,,,n/p,,,,RSSSF,rsssf:gha2018:140,,
 2018-0065,2018,Fase única,,9,2018-04-21,,Ashanti Gold,Inter Allies,1,0,,,,,,,RSSSF,rsssf:gha2018:144 ogol:5950718,,
@@ -4197,7 +4197,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0105,2019/20,Fase única,,12,2020-03-01,,Hearts of Oak,Elmina Sharks,1,1,,,,,,,RSSSF,rsssf:gha2020:206 ogol:7270752,,
 2019-20-0106,2019/20,Fase única,,12,2020-03-01,,Liberty Professionals,Karela United,1,0,,,,,,,RSSSF,rsssf:gha2020:207 ogol:7270753,,
 2019-20-0107,2019/20,Fase única,,12,2020-03-01,,WAFA,Ashanti Gold,6,1,,,,,,,RSSSF,rsssf:gha2020:208 ogol:7270756,,
-2019-20-0108,2019/20,Fase única,,12,2020-03-02,,Medeama,Great Olympics,0,3,,,awd,,,,RSSSF,rsssf:gha2020:210 ogol:7270754,,"decidido fora de campo; awarded 0-3; originally 1-0,"
+2019-20-0108,2019/20,Fase única,,12,2020-03-02,,Medeama,Great Olympics,0,3,,,awd,,,,RSSSF,rsssf:gha2020:210 ogol:7270754,,"decidido fora de campo; awarded 0-3; originally 1-0, Medeama fielded suspended player"
 2019-20-0109,2019/20,Fase única,,13,2020-03-06,,Karela United,Asante Kotoko,0,1,,,,,,,RSSSF,rsssf:gha2020:214 ogol:7270763,,
 2019-20-0110,2019/20,Fase única,,13,2020-03-06,,Legon Cities,WAFA,4,1,,,,,,,RSSSF,rsssf:gha2020:215 ogol:7270765,,
 2019-20-0111,2019/20,Fase única,,13,2020-03-07,,Elmina Sharks,Liberty Professionals,3,1,,,,,,,RSSSF,rsssf:gha2020:217 ogol:7270760,,
@@ -4425,8 +4425,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0198,2020/21,Fase única,,22,2021-05-02,,Bechem United,Inter Allies,2,1,,,,,,,RSSSF,rsssf:gha2021:364 ogol:7729217,,
 2020-21-0199,2020/21,Fase única,,23,2021-05-07,,WAFA,Great Olympics,2,3,,,,,,,RSSSF,rsssf:gha2021:368 ogol:7729221,,
 2020-21-0200,2020/21,Fase única,,23,2021-05-08,,Asante Kotoko,Dreams FC,3,1,,,,,,,RSSSF,rsssf:gha2021:370 ogol:7729220,,
-2020-21-0201,2020/21,Fase única,,23,2021-05-09,,Ebusua Dwarfs,Legon Cities,0,3,,,awd,,,,RSSSF,rsssf:gha2021:372 ogol:7729223,,decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time
-2020-21-0202,2020/21,Fase única,,23,2021-05-09,,Aduana Stars,Berekum Chelsea,1,0,,,,,,,RSSSF,rsssf:gha2021:373 ogol:7729226,,after referee was threatened]
+2020-21-0201,2020/21,Fase única,,23,2021-05-09,,Ebusua Dwarfs,Legon Cities,0,3,,,awd,,,,RSSSF,rsssf:gha2021:372 ogol:7729223,,decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time after referee was threatened
+2020-21-0202,2020/21,Fase única,,23,2021-05-09,,Aduana Stars,Berekum Chelsea,1,0,,,,,,,RSSSF,rsssf:gha2021:373 ogol:7729226,,
 2020-21-0203,2020/21,Fase única,,23,2021-05-09,,Liberty Professionals,Medeama,0,0,,,,,,,RSSSF,rsssf:gha2021:374 ogol:7729225,,
 2020-21-0204,2020/21,Fase única,,23,2021-05-09,,Hearts of Oak,King Faisal Babes,2,0,,,,,,,RSSSF,rsssf:gha2021:375 ogol:7729224,,
 2020-21-0205,2020/21,Fase única,,23,2021-05-09,,Inter Allies,Elmina Sharks,2,0,,,,,,,RSSSF,rsssf:gha2021:376 ogol:7729219,,
@@ -5048,8 +5048,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0209,2022/23,Fase única,,24,2023-03-29,,Bechem United,Dreams FC,1,0,,,,,,,RSSSF,rsssf:gha2023:397 ogol:8899348,,
 2022-23-0210,2022/23,Fase única,,24,2023-03-29,,Berekum Chelsea,Aduana Stars,1,1,,,,,,,RSSSF,rsssf:gha2023:398 ogol:8899340,,
 2022-23-0211,2022/23,Fase única,,24,2023-03-29,,King Faisal Babes,Karela United,3,2,,,,,,,RSSSF,rsssf:gha2023:399 ogol:8899344,,
-2022-23-0212,2022/23,Fase única,,24,2023-03-29,,Medeama,Bibiani Gold Stars,,,,,abd,,,,RSSSF,rsssf:gha2023:400,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time
-2022-23-0213,2022/23,Fase única,,24,2023-03-29,,Samartex,Kotoku Royals,2,1,,,,,,,RSSSF,rsssf:gha2023:401 ogol:8899346,,due to heavy rain]
+2022-23-0212,2022/23,Fase única,,24,2023-03-29,,Medeama,Bibiani Gold Stars,,,,,abd,,,,RSSSF,rsssf:gha2023:400,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to heavy rain
+2022-23-0213,2022/23,Fase única,,24,2023-03-29,,Samartex,Kotoku Royals,2,1,,,,,,,RSSSF,rsssf:gha2023:401 ogol:8899346,,
 2022-23-0214,2022/23,Fase única,,24,2023-03-29,,Tamale City,Nsoatreman,2,1,,,,,,,RSSSF,rsssf:gha2023:402 ogol:8899342,,
 2022-23-0215,2022/23,Fase única,,24,2023-03-29,,Hearts of Oak,Accra Lions,1,0,,,,,,,RSSSF,rsssf:gha2023:403 ogol:8899343,,
 2022-23-0216,2022/23,Fase única,,24,2023-03-30,,Medeama,Bibiani Gold Stars,1,0,,,,,,,RSSSF,rsssf:gha2023:405 ogol:8899347,,second half; jogo repetido (o primeiro foi suspenso)
@@ -5519,8 +5519,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0065,2024/25,Fase única,,8,2024-10-27,,Samartex,Berekum Chelsea,1,0,,,,,,,RSSSF,rsssf:gha2025:153 ogol:10309004,,
 2024-25-0066,2024/25,Fase única,,8,2024-10-27,,Hearts of Oak,Bibiani Gold Stars,0,1,,,,,,,RSSSF,rsssf:gha2025:154 ogol:10308998,,
 2024-25-0067,2024/25,Fase única,,8,2024-10-27,,Heart of Lions,Nsoatreman,1,0,,,,,,,RSSSF,rsssf:gha2025:155 ogol:10309002,,
-2024-25-0068,2024/25,Fase única,,8,2024-10-27,,Aduana Stars,Medeama,,,,,abd,,,,RSSSF,rsssf:gha2025:156,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 87' due to
-2024-25-0069,2024/25,Fase única,,8,2024-10-27,,Young Apostles,Dreams FC,1,0,,,,,,,RSSSF,rsssf:gha2025:157 ogol:10309003,,heavy rain]
+2024-25-0068,2024/25,Fase única,,8,2024-10-27,,Aduana Stars,Medeama,,,,,abd,,,,RSSSF,rsssf:gha2025:156,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 87' due to heavy rain
+2024-25-0069,2024/25,Fase única,,8,2024-10-27,,Young Apostles,Dreams FC,1,0,,,,,,,RSSSF,rsssf:gha2025:157 ogol:10309003,,
 2024-25-0070,2024/25,Fase única,,8,2024-10-27,,Bechem United,Karela United,0,0,,,,,,,RSSSF,rsssf:gha2025:158 ogol:10309000,,
 2024-25-0071,2024/25,Fase única,,8,2024-10-27,,Basake Holy Stars,Asante Kotoko,1,1,,,,,,,RSSSF,rsssf:gha2025:159 ogol:10309001,,
 2024-25-0072,2024/25,Fase única,,8,2024-10-27,,Nations FC,Vision FC,3,0,,,,,,,RSSSF,rsssf:gha2025:160 ogol:10308999,,
@@ -5745,8 +5745,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0291,2024/25,Fase única,,33,2025-06-01,,Asante Kotoko,Medeama,3,2,,,,,,,RSSSF,rsssf:gha2025:512 ogol:10309234,,
 2024-25-0292,2024/25,Fase única,,33,2025-06-01,,Berekum Chelsea,Bibiani Gold Stars,2,3,,,,,,,RSSSF,rsssf:gha2025:513 ogol:10309226,,
 2024-25-0293,2024/25,Fase única,,33,2025-06-01,,Heart of Lions,Bechem United,2,1,,,,,,,RSSSF,rsssf:gha2025:514 ogol:10309230,,
-2024-25-0294,2024/25,Fase única,,33,2025-06-01,,Basake Holy Stars,Nations FC,3,0,,,awd,,,,RSSSF,rsssf:gha2025:515 ogol:10309233,,"decidido fora de campo; awarded 3-0, abandoned at 1-0 in 73',"
-2024-25-0295,2024/25,Fase única,,33,2025-06-01,,Karela United,Young Apostles,3,0,,,,,,,RSSSF,rsssf:gha2025:516 ogol:10309229,,Nations walked off]
+2024-25-0294,2024/25,Fase única,,33,2025-06-01,,Basake Holy Stars,Nations FC,3,0,,,awd,,,,RSSSF,rsssf:gha2025:515 ogol:10309233,,"decidido fora de campo; awarded 3-0, abandoned at 1-0 in 73', Nations walked off"
+2024-25-0295,2024/25,Fase única,,33,2025-06-01,,Karela United,Young Apostles,3,0,,,,,,,RSSSF,rsssf:gha2025:516 ogol:10309229,,
 2024-25-0296,2024/25,Fase única,,33,2025-06-01,,Legon Cities,Hearts of Oak,0,2,,,,,,,RSSSF,rsssf:gha2025:517 ogol:10309227,,
 2024-25-0297,2024/25,Fase única,,33,2025-06-01,,Nsoatreman,Vision FC,0,3,,,awd,,,,RSSSF,rsssf:gha2025:518 ogol:10309232,,"decidido fora de campo; awarded 0-3, Nsoatreman forfeited"
 2024-25-0298,2024/25,Fase única,,33,2025-06-01,,Samartex,Aduana Stars,2,1,,,,,,,RSSSF,rsssf:gha2025:519 ogol:10309231,,

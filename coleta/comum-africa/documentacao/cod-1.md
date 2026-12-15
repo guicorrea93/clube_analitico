@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 63, de 1964 a 2025/26; 21 sem jogos.
-- **Jogos:** 4450 (4290 com placar); **gols:** 9976; **gols com autor:** 643 (6%); **cartões:** 0.
+- **Jogos:** 4451 (4286 com placar); **gols:** 9964; **gols com autor:** 643 (6%); **cartões:** 0.
 - **Clubes:** 126; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 620 linhas.
-- **No banco:** sim; **último commit do pacote:** 06674630.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -50,8 +50,8 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 20.
-- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 2002, 2003, 2004, 2011, 2013, 2015/16, 2017/18, 2023/24, 2024/25, 2025/26.
+- **Edições em que todas as tabelas fecham com os jogos:** 21.
+- **Edições com alguma tabela divergente** (9; motivo no relatório, na edição): 2002, 2004, 2011, 2013, 2015/16, 2017/18, 2023/24, 2024/25, 2025/26.
 - **Edições sem tabela para conferir** (33): 1964, 1965, 1969, 1970, 1971, 1972/73, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1999, 2001.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 14 | 57% | 0% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 1990s | 10 | 39 | 38% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 595 | 98% | 0% | 34% | 0% | 0% | 0% | 36% | 0.0 |
-| 2010s | 11 | 2078 | 99% | 0% | 99% | 0% | 0% | 0% | 2% | 0.0 |
+| 2010s | 11 | 2079 | 99% | 0% | 99% | 0% | 0% | 0% | 2% | 0.0 |
 | 2020s | 6 | 1660 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.

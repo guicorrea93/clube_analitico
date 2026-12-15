@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 57, de 1966 a 2025/26; 33 sem jogos.
-- **Jogos:** 4554 (4412 com placar); **gols:** 9569; **gols com autor:** 445 (5%); **cartões:** 0.
+- **Jogos:** 4568 (4412 com placar); **gols:** 9569; **gols com autor:** 445 (5%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 387 linhas.
-- **No banco:** sim; **último commit do pacote:** 2be0daa3.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** Campeonato nacional do Mali de 1966 a 2025/26, como a lista de campeões da RSSSF: de 1966 a 1980 entre os clubes de Bamako; desde 1980/81, o Championnat National (Ligue 1 desde 2021/22). 1990/91 (golpe de Estado) e 2017 (abandonado) sem campeão; 1977, 1978, 1993/94 e 2018 sem campeonato.
 
 ## 2. Edições, fontes e regras
@@ -42,7 +42,7 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 
 **Clubes:** o nome curto mais usado, com a sigla ("AS Réal", "Djoliba AC", "CO Bamako"); "Stade Malien" é o de Bamako e o de Sikasso é "Stade Malien de Sikasso". Regras em `coleta/mli-1/clubes_mli.py`.
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw") fica de fora.
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
 ## 3. Conferência
 
@@ -51,7 +51,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 19.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2009/10, 2023/24.
 - **Edições sem tabela para conferir** (36): 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2010/11, 2011/12.
-- **Edições com menos jogos que o esperado:** 2009/10 (181 de 182).
+- **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 
@@ -62,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 11 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 151 | 85% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1757 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
+| 1990s | 10 | 164 | 84% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1758 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
 | 2010s | 8 | 1298 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1348 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -291,7 +291,7 @@ Registradas em `coleta/mli-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **2000/01:** Faltam as rodadas 2 a 4 ("Rounds 2-4 missing") e parte dos resultados; a classificação é a tabela final da página. Na rodada 5, "CESFA 0-1 Nianan" tem um clube que não existe na tabela (erro de digitação sem como saber qual): o jogo fica de fora.
 - **2002:** Na rodada 4 os clubes boicotaram (pediam apoio de 10 milhões de FCFA cada à federação): todos levaram derrota, menos o Nianan, que foi a Kayes e ganhou os pontos do Sigui. A página traz os jogos como "n/p"; no pacote são derrota para os dois (e vitória do Nianan, sem gols).
-- **2009/10:** Na rodada 14 só o Onze Créateurs, o USFAS e o Djoliba não boicotaram: os outros cinco jogos foram dados como derrota para os dois ("awarded 0-2 losses against both clubs"). A tabela conta os 2 gols sofridos de cada lado; o pacote, sem placar, não conta gols nesses jogos (as linhas de gols sofridos dos dez clubes ficam com 2 a menos). O AS Police x ASKO da rodada 21 está como "drw" (empate sem placar) e fica de fora.
+- **2009/10:** Na rodada 14 só o Onze Créateurs, o USFAS e o Djoliba não boicotaram: os outros cinco jogos foram dados como derrota para os dois ("awarded 0-2 losses against both clubs"). A tabela conta os 2 gols sofridos de cada lado; o pacote, sem placar, não conta gols nesses jogos (as linhas de gols sofridos dos dez clubes ficam com 2 a menos). O AS Police x ASKO da rodada 21 está como "drw" (empate sem placar) e entra como empate sem placar (resultado especial "emp", RC5-084).
 
 ### Identidade dos clubes
 
@@ -326,7 +326,7 @@ ano_inicio da temporada.
 - 1966 a 1997/98: só o campeão da RSSSF (a lista não dá o vice); de 1980/81 a 1997/98, em seis anos, a ordem dos primeiros colocados. Os poucos jogos soltos dessas páginas ficaram de fora. Fonte que resolveria: jornais de Bamako (L'Essor) ou o arquivo da FEMAFOOT.
 - 1998/99 a 2000/01: jogos incompletos (resultados sem placar, "bt"/"lt"/"drw", e rodadas que faltam); a classificação é a tabela da página. 2010/11 e 2011/12: só a tabela final.
 - Lista de campeões: 1993/94 entra só com o campeão, o Stade Malien (a RSSSF dá a temporada como não disputada; a FIFA conta o título de 2024/25 como o 24º do clube, e as Wikipédias en e fr contam 1993/94; decisão D-45). 1990/91 fica sem campeão (anulado pelo golpe de Estado), embora a Wikipédia dê o AS Réal. O título do AS Réal em 1980 é "não confirmado" na RSSSF.
-- 2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses gols) e um Police x ASKO sem placar. 2023/24: um placar (AFE x Black Stars) que só a tabela indica.
+- 2009/10: a tabela conta 2 gols sofridos por clube nas derrotas dadas aos dois da rodada 14 (o pacote não tem esses gols) e um Police x ASKO que entra como empate sem placar ("drw", RC5-084). 2023/24: um placar (AFE x Black Stars) que só a tabela indica.
 - Autores dos gols só em parte de 2007/08 a 2009/10; cartões, nenhum. O ogol só tem jogos das temporadas mais recentes (conferência). Artilheiros só onde a página da RSSSF traz (9 temporadas, de 1998/99 a 2021/22).
 
 ## 10. Arquivos e comandos

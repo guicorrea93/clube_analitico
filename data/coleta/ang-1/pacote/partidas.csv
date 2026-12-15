@@ -574,7 +574,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0102,1999,Fase única,,15,1999-07-25,,Atlético do Namibe,Cambondo,2,0,,,,,,,RSSSF,rsssf:ango99:231 ogol:7375608,,
 1999-0103,1999,Fase única,,15,1999-07-25,,Sporting de Cabinda,Sagrada Esperança,2,1,,,,,,,RSSSF,rsssf:ango99:232 ogol:7375609,,
 1999-0104,1999,Fase única,,15,1999-07-25,,Interclube,Bravos do Maqui,1,1,,,,,,,RSSSF,rsssf:ango99:233 ogol:7375610,,
-1999-0105,1999,Fase única,,15,1999-07-25,,Petro do Huambo,Independente do Tômbwa,3,0,,,awd,,,,RSSSF,rsssf:ango99:234 ogol:7375611,,"decidido fora de campo; awarded 3-0, Independente dns"
+1999-0105,1999,Fase única,,15,1999-07-25,,Petro do Huambo,Independente do Tômbwa,3,0,,,awd,,,,RSSSF,rsssf:ango99:234 ogol:7375611,,"decidido fora de campo; awarded 3-0, Independente dns on Aug 8 nor on Aug 11"
 1999-0106,1999,Fase única,,16,1999-08-14,,Rangol,Interclube,1,2,,,,,,,RSSSF,rsssf:ango99:240 ogol:7375612,,
 1999-0107,1999,Fase única,,16,1999-08-14,,Progresso do Sambizanga,FC Cabinda,1,3,,,,,,,RSSSF,rsssf:ango99:241 ogol:7375613,,
 1999-0108,1999,Fase única,,16,1999-08-15,,Petro do Huambo,Sagrada Esperança,1,0,,,,,,,RSSSF,rsssf:ango99:243 ogol:7375614,,
@@ -735,7 +735,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0052,2000,Fase única,,8,2000-05-31,,FC Cabinda,1º de Agosto,1,0,,,,,,,RSSSF,rsssf:ango00:113 ogol:7372849,,
 2000-0053,2000,Fase única,,8,2000-05-29,,Petro de Luanda,Académica do Lobito,6,1,,,,,,,RSSSF,rsssf:ango00:115 ogol:7372850,,
 2000-0054,2000,Fase única,,8,2000-06-18,,Petro do Huambo,Interclube,1,1,,,,,,,RSSSF,rsssf:ango00:117,,
-2000-0055,2000,Fase única,,8,2000-05-28,,Sporting do Bié,Sagrada Esperança,0,0,,,awd,,,,RSSSF,rsssf:ango00:118 ogol:7372851,,decidido fora de campo; awarded 0-0 loss against both
+2000-0055,2000,Fase única,,8,2000-05-28,,Sporting do Bié,Sagrada Esperança,,,,,awd,,,,RSSSF,rsssf:ango00:118 ogol:7372851,,decidido fora de campo; awarded 0-0 loss against both
 2000-0056,2000,Fase única,,8,2000-05-27,,ARA da Gabela,Benfica de Luanda,1,2,,,,,,,RSSSF,rsssf:ango00:119,,
 2000-0057,2000,Fase única,,9,2000-06-02,,ASA de Luanda,Atlético do Namibe,2,0,,,,,,,RSSSF,rsssf:ango00:122,,
 2000-0058,2000,Fase única,,9,2000-06-04,,Bravos do Maqui,FC Cabinda,2,1,,,,,,,RSSSF,rsssf:ango00:123 ogol:7372852,,played later
@@ -1683,7 +1683,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0090,2005,Fase única,,13,2005-05-22,,Académica do Lobito,Sporting do Bié,2,0,,,,,,,RSSSF,rsssf:ango05:263 ogol:181993,,
 2005-0091,2005,Fase única,,13,2005-05-23,,Sporting de Cabinda,Atlético do Namibe,1,0,,,,,,,RSSSF,rsssf:ango05:266 ogol:181992,,
 2005-0092,2005,Fase única,,14,2005-06-24,,Progresso do Sambizanga,1º de Maio,0,0,,,,,,,RSSSF,rsssf:ango05:271 ogol:189145,,
-2005-0093,2005,Fase única,,14,2005-06-25,,1º de Agosto,Sagrada Esperança,3,0,,,awd,,,,RSSSF,rsssf:ango05:273 ogol:189150,Bakala 85pen; Chinho 81,"decidido fora de campo; awarded 3-0; originally 1-1, Sagrada"
+2005-0093,2005,Fase única,,14,2005-06-25,,1º de Agosto,Sagrada Esperança,3,0,,,awd,,,,RSSSF,rsssf:ango05:273 ogol:189150,Bakala 85pen; Chinho 81,"decidido fora de campo; awarded 3-0; originally 1-1, Sagrada Esperança fielded ineligible player"
 2005-0094,2005,Fase única,,14,2005-06-26,,ASA de Luanda,Petro de Luanda,2,0,,,,,,,RSSSF,rsssf:ango05:276 ogol:189144,,
 2005-0095,2005,Fase única,,14,2005-06-26,,Petro do Huambo,Atlético do Namibe,2,0,,,,,,,RSSSF,rsssf:ango05:278 ogol:189146,,
 2005-0096,2005,Fase única,,14,2005-06-26,,Desportivo da Huíla,Interclube,2,1,,,,,,,RSSSF,rsssf:ango05:279 ogol:189147,,
@@ -2069,11 +2069,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0112,2007,Fase única,,16,2007-07-10,,Santos de Luanda,Benfica do Lubango,0,0,,,,,,,RSSSF,rsssf:ango07:235 ogol:248243,,
 2007-0113,2007,Fase única,,17,2007-07-14,,Interclube,Desportivo da Huíla,0,0,,,,,,,RSSSF,rsssf:ango07:239 ogol:248254,,
 2007-0114,2007,Fase única,,17,2007-07-14,,Petro de Luanda,Santos de Luanda,2,1,,,,,,,RSSSF,rsssf:ango07:240 ogol:248250,,
-2007-0115,2007,Fase única,,17,2007-07-14,,ASA de Luanda,1º de Agosto,,,,,n/p,,,,RSSSF,rsssf:ango07:241,,not played due to light Jul 15]                                       failure; award of 0-3
-2007-0116,2007,Fase única,,17,2007-07-14,,Benfica do Lubango,Sagrada Esperança,2,1,,,,,,,RSSSF,rsssf:ango07:243 ogol:248251,,revoked]
-2007-0117,2007,Fase única,,17,2007-07-14,,Petro do Huambo,Académica do Soyo,2,0,,,,,,,RSSSF,rsssf:ango07:244 ogol:248252,,
-2007-0118,2007,Fase única,,17,2007-07-14,,Juventude do Moxico,Atlético do Namibe,0,1,,,,,,,RSSSF,rsssf:ango07:245 ogol:248253,,
-2007-0119,2007,Fase única,,17,2007-07-14,,1º de Maio,Benfica de Luanda,1,0,,,,,,,RSSSF,rsssf:ango07:246 ogol:248249,,
+2007-0115,2007,Fase única,,17,2007-07-14,,ASA de Luanda,1º de Agosto,,,,,n/p,,,,RSSSF,rsssf:ango07:241,,not played due to light failure; award of 0-3 revoked
+2007-0116,2007,Fase única,,17,2007-07-15,,Benfica do Lubango,Sagrada Esperança,2,1,,,,,,,RSSSF,rsssf:ango07:243 ogol:248251,,
+2007-0117,2007,Fase única,,17,2007-07-15,,Petro do Huambo,Académica do Soyo,2,0,,,,,,,RSSSF,rsssf:ango07:244 ogol:248252,,
+2007-0118,2007,Fase única,,17,2007-07-15,,Juventude do Moxico,Atlético do Namibe,0,1,,,,,,,RSSSF,rsssf:ango07:245 ogol:248253,,
+2007-0119,2007,Fase única,,17,2007-07-15,,1º de Maio,Benfica de Luanda,1,0,,,,,,,RSSSF,rsssf:ango07:246 ogol:248249,,
 2007-0120,2007,Fase única,,17,2007-10-05,,ASA de Luanda,1º de Agosto,0,2,,,,,,,RSSSF,rsssf:ango07:248 ogol:248255,,
 2007-0121,2007,Fase única,,18,2007-07-20,,Santos de Luanda,Benfica de Luanda,0,1,,,,,,,RSSSF,rsssf:ango07:252 ogol:248256,,
 2007-0122,2007,Fase única,,18,2007-07-21,,1º de Agosto,Interclube,0,0,,,,,,,RSSSF,rsssf:ango07:254 ogol:248261,,
@@ -2830,7 +2830,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0085,2011,Fase única,,11,2011-05-28,,Sagrada Esperança,Petro de Luanda,2,2,,,,,,,RSSSF,rsssf:ango2011:197 ogol:1625281,,
 2011-0086,2011,Fase única,,11,2011-05-29,,Recreativo da Caála,Bravos do Maqui,3,1,,,,,,,RSSSF,rsssf:ango2011:199 ogol:1625275,,
 2011-0087,2011,Fase única,,11,2011-05-29,,Progresso do Sambizanga,Benfica de Luanda,2,0,,,,,,,RSSSF,rsssf:ango2011:200 ogol:1625277,,
-2011-0088,2011,Fase única,,11,2011-05-29,,Académica do Lobito,Académica do Soyo,0,3,,,awd,,,,RSSSF,rsssf:ango2011:201 ogol:1625279,,decidido fora de campo; awarded 0-3; originally 1-0; Acad.
+2011-0088,2011,Fase única,,11,2011-05-29,,Académica do Lobito,Académica do Soyo,0,3,,,awd,,,,RSSSF,rsssf:ango2011:201 ogol:1625279,,decidido fora de campo; awarded 0-3; originally 1-0; Acad. Lobito fielded ineligible player
 2011-0089,2011,Fase única,,12,2011-06-07,,Interclube,Sagrada Esperança,1,0,,,,,,,RSSSF,rsssf:ango2011:205 ogol:1625282,,
 2011-0090,2011,Fase única,,12,2011-06-10,,Benfica de Luanda,FC Cabinda,1,1,,,,,,,RSSSF,rsssf:ango2011:207 ogol:1625285,,
 2011-0091,2011,Fase única,,12,2011-06-11,,Bravos do Maqui,ASA de Luanda,1,0,,,,,,,RSSSF,rsssf:ango2011:209 ogol:1625283,,
@@ -3560,8 +3560,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0095,2014,Fase única,,12,2014-05-18,,Petro de Luanda,Bravos do Maqui,1,1,,,,,,,RSSSF,rsssf:ango2014:196 ogol:3361691,,
 2014-0096,2014,Fase única,,12,2014-05-18,,Progresso do Sambizanga,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2014:197 ogol:3361692,,
 2014-0097,2014,Fase única,,13,2014-05-24,,Recreativo do Libolo,ASA de Luanda,1,0,,,,,,,RSSSF,rsssf:ango2014:200 ogol:3361696,,
-2014-0098,2014,Fase única,,13,2014-05-24,,Sporting de Cabinda,União do Uíge,3,0,,,awd,,,,RSSSF,rsssf:ango2014:201 ogol:3361700,,decidido fora de campo; awarded 3-0; originally 1-1
-2014-0099,2014,Fase única,,13,2014-05-24,,Sagrada Esperança,Benfica de Luanda,1,1,,,,,,,RSSSF,rsssf:ango2014:202 ogol:3361697,,União fielded ineligible player]
+2014-0098,2014,Fase única,,13,2014-05-24,,Sporting de Cabinda,União do Uíge,3,0,,,awd,,,,RSSSF,rsssf:ango2014:201 ogol:3361700,,decidido fora de campo; awarded 3-0; originally 1-1 União fielded ineligible player
+2014-0099,2014,Fase única,,13,2014-05-24,,Sagrada Esperança,Benfica de Luanda,1,1,,,,,,,RSSSF,rsssf:ango2014:202 ogol:3361697,,
 2014-0100,2014,Fase única,,13,2014-05-24,,1º de Agosto,Interclube,3,0,,,,,,,RSSSF,rsssf:ango2014:203 ogol:3361693,,
 2014-0101,2014,Fase única,,13,2014-05-24,,Kabuscorp,Benfica do Lubango,1,0,,,,,,,RSSSF,rsssf:ango2014:204 ogol:3361698,,
 2014-0102,2014,Fase única,,13,2014-05-24,,Desportivo da Huíla,Petro de Luanda,2,1,,,,,,,RSSSF,rsssf:ango2014:205 ogol:3361694,,
@@ -3630,7 +3630,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0165,2014,Fase única,,21,2014-08-23,,1º de Maio,1º de Agosto,2,1,,,,,,,RSSSF,rsssf:ango2014:300 ogol:3361757,,
 2014-0166,2014,Fase única,,21,2014-08-24,,Recreativo da Caála,ASA de Luanda,2,2,,,,,,,RSSSF,rsssf:ango2014:302 ogol:3361762,,
 2014-0167,2014,Fase única,,21,2014-08-24,,Benfica do Lubango,Interclube,1,2,,,,,,,RSSSF,rsssf:ango2014:303 ogol:3361760,,
-2014-0168,2014,Fase única,,21,2014-08-24,,Progresso do Sambizanga,União do Uíge,3,0,,,awd,,,,RSSSF,rsssf:ango2014:304 ogol:3361764,,"decidido fora de campo; awarded 3-0; originally 1-1,"
+2014-0168,2014,Fase única,,21,2014-08-24,,Progresso do Sambizanga,União do Uíge,3,0,,,awd,,,,RSSSF,rsssf:ango2014:304 ogol:3361764,,"decidido fora de campo; awarded 3-0; originally 1-1, União fielded ineligible player"
 2014-0169,2014,Fase única,,22,2014-08-27,,Interclube,Petro de Luanda,2,1,,,,,,,RSSSF,rsssf:ango2014:308 ogol:3361767,,
 2014-0170,2014,Fase única,,22,2014-08-27,,Benfica de Luanda,Progresso do Sambizanga,2,1,,,,,,,RSSSF,rsssf:ango2014:309 ogol:3361766,,
 2014-0171,2014,Fase única,,22,2014-08-27,,ASA de Luanda,Bravos do Maqui,0,0,,,,,,,RSSSF,rsssf:ango2014:310 ogol:3361771,,
@@ -3638,7 +3638,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0173,2014,Fase única,,22,2014-08-27,,Sporting de Cabinda,Kabuscorp,0,1,,,,,,,RSSSF,rsssf:ango2014:312 ogol:3361769,,
 2014-0174,2014,Fase única,,22,2014-08-27,,Benfica do Lubango,1º de Maio,3,2,,,,,,,RSSSF,rsssf:ango2014:313 ogol:3361768,,
 2014-0175,2014,Fase única,,22,2014-08-27,,Recreativo do Libolo,Desportivo da Huíla,1,0,,,,,,,RSSSF,rsssf:ango2014:314 ogol:3361770,,
-2014-0176,2014,Fase única,,22,2014-08-28,,União do Uíge,Recreativo da Caála,0,3,,,awd,,,,RSSSF,rsssf:ango2014:316 ogol:3361772,,"decidido fora de campo; awarded 0-3; originally 0-0,"
+2014-0176,2014,Fase única,,22,2014-08-28,,União do Uíge,Recreativo da Caála,0,3,,,awd,,,,RSSSF,rsssf:ango2014:316 ogol:3361772,,"decidido fora de campo; awarded 0-3; originally 0-0, União fielded ineligible player"
 2014-0177,2014,Fase única,,23,2014-09-13,,1º de Agosto,Sporting de Cabinda,2,0,,,,,,,RSSSF,rsssf:ango2014:320 ogol:3361774,,
 2014-0178,2014,Fase única,,23,2014-09-13,,Petro de Luanda,Benfica do Lubango,1,1,,,,,,,RSSSF,rsssf:ango2014:321 ogol:3361779,,
 2014-0179,2014,Fase única,,23,2014-09-14,,Bravos do Maqui,União do Uíge,5,0,,,,,,,RSSSF,rsssf:ango2014:323 ogol:3361780,,
@@ -4391,8 +4391,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0204,2017,Fase única,,26,2017-10-01,,Desportivo da Huíla,Petro de Luanda,2,0,,,,,,,RSSSF,rsssf:ango2017:437 ogol:5302495,,
 2017-0205,2017,Fase única,,26,2017-10-01,,Bravos do Maqui,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2017:438 ogol:5302498,,
 2017-0206,2017,Fase única,,26,2017-10-01,,Académica do Lobito,Progresso do Sambizanga,1,0,,,,,,,RSSSF,rsssf:ango2017:439 ogol:5302496,,
-2017-0207,2017,Fase única,,26,2017-10-01,,Recreativo da Caála,Interclube,0,3,,,awd,,,,RSSSF,rsssf:ango2017:440 ogol:5302494,,decidido fora de campo; awarded 0-3; Caála dns for financial
-2017-0208,2017,Fase única,,26,2017-10-01,,1º de Agosto,Recreativo do Libolo,1,0,,,,,,,RSSSF,rsssf:ango2017:441 ogol:5302493,,reasons]
+2017-0207,2017,Fase única,,26,2017-10-01,,Recreativo da Caála,Interclube,0,3,,,awd,,,,RSSSF,rsssf:ango2017:440 ogol:5302494,,decidido fora de campo; awarded 0-3; Caála dns for financial reasons
+2017-0208,2017,Fase única,,26,2017-10-01,,1º de Agosto,Recreativo do Libolo,1,0,,,,,,,RSSSF,rsssf:ango2017:441 ogol:5302493,,
 2017-0209,2017,Fase única,,27,2017-10-13,,1º de Maio,Kabuscorp,1,1,,,,,,,RSSSF,rsssf:ango2017:445 ogol:5302503,,
 2017-0210,2017,Fase única,,27,2017-10-13,,Progresso do Sambizanga,Desportivo da Huíla,1,2,,,,,,,RSSSF,rsssf:ango2017:446 ogol:5302502,,
 2017-0211,2017,Fase única,,27,2017-10-14,,ASA de Luanda,JGM,2,1,,,,,,,RSSSF,rsssf:ango2017:448 ogol:5302501,,
@@ -4414,9 +4414,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0227,2017,Fase única,,29,2017-10-28,,Progresso do Sambizanga,Sagrada Esperança,1,0,,,,,,,RSSSF,rsssf:ango2017:473 ogol:5302521,,
 2017-0228,2017,Fase única,,29,2017-10-29,,ASA de Luanda,1º de Agosto,0,1,,,,,,,RSSSF,rsssf:ango2017:475 ogol:5302520,,
 2017-0229,2017,Fase única,,29,2017-10-29,,Petro de Luanda,Santa Rita de Cássia,4,2,,,,,,,RSSSF,rsssf:ango2017:476 ogol:5302522,,
-2017-0230,2017,Fase única,,29,2017-10-29,,Progresso da Lunda Sul,Académica do Lobito,3,2,,,,,,,RSSSF,rsssf:ango2017:477 ogol:5302515,,Progresso Lunda Sul fielded ineligible
-2017-0231,2017,Fase única,,29,2017-10-29,,Recreativo do Libolo,Bravos do Maqui,2,1,,,,,,,RSSSF,rsssf:ango2017:478 ogol:5302519,,"player (Manuel Rui de Abreu ""Cabibi"")"
-2017-0232,2017,Fase única,,29,2017-10-29,,1º de Maio,JGM,2,4,,,,,,,RSSSF,rsssf:ango2017:479 ogol:5302517,,and were disqualified; result stood]
+2017-0230,2017,Fase única,,29,2017-10-29,,Progresso da Lunda Sul,Académica do Lobito,3,2,,,,,,,RSSSF,rsssf:ango2017:477 ogol:5302515,,"Progresso Lunda Sul fielded ineligible player (Manuel Rui de Abreu ""Cabibi"") and were disqualified; result stood"
+2017-0231,2017,Fase única,,29,2017-10-29,,Recreativo do Libolo,Bravos do Maqui,2,1,,,,,,,RSSSF,rsssf:ango2017:478 ogol:5302519,,
+2017-0232,2017,Fase única,,29,2017-10-29,,1º de Maio,JGM,2,4,,,,,,,RSSSF,rsssf:ango2017:479 ogol:5302517,,
 2017-0233,2017,Fase única,,30,2017-11-04,,Académica do Lobito,ASA de Luanda,4,1,,,,,,,RSSSF,rsssf:ango2017:483 ogol:5302523,,
 2017-0234,2017,Fase única,,30,2017-11-04,,Desportivo da Huíla,Progresso da Lunda Sul,0,1,,,,,,,RSSSF,rsssf:ango2017:484 ogol:5302529,,
 2017-0235,2017,Fase única,,30,2017-11-04,,Bravos do Maqui,Interclube,1,1,,,,,,,RSSSF,rsssf:ango2017:485 ogol:5302527,,
@@ -4780,8 +4780,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0131,2018/19,Fase única,,17,2019-03-02,,Recreativo do Libolo,Saurimo,2,1,,,,,,,RSSSF,rsssf:ango2019:312 ogol:6382188,,
 2018-19-0132,2018/19,Fase única,,17,2019-03-02,,ASA de Luanda,Bravos do Maqui,2,1,,,,,,,RSSSF,rsssf:ango2019:313 ogol:6382187,,
 2018-19-0133,2018/19,Fase única,,17,2019-03-02,,Interclube,Kabuscorp,1,0,,,,,,,RSSSF,rsssf:ango2019:314 ogol:6382191,,
-2018-19-0134,2018/19,Fase única,,17,2019-03-03,,Desportivo da Huíla,1º de Agosto,3,3,,,,,,,RSSSF,rsssf:ango2019:316 ogol:6382190,,both clubs had 3 points deducted for arranging
-2018-19-0135,2018/19,Fase única,,17,2019-03-03,,Santa Rita de Cássia,Sagrada Esperança,1,2,,,,,,,RSSSF,rsssf:ango2019:317 ogol:6382194,,the result of this match]
+2018-19-0134,2018/19,Fase única,,17,2019-03-03,,Desportivo da Huíla,1º de Agosto,3,3,,,,,,,RSSSF,rsssf:ango2019:316 ogol:6382190,,both clubs had 3 points deducted for arranging the result of this match
+2018-19-0135,2018/19,Fase única,,17,2019-03-03,,Santa Rita de Cássia,Sagrada Esperança,1,2,,,,,,,RSSSF,rsssf:ango2019:317 ogol:6382194,,
 2018-19-0136,2018/19,Fase única,,17,2019-03-03,,Académica do Lobito,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2019:318 ogol:6382192,,
 2018-19-0137,2018/19,Fase única,,17,2019-03-03,,Progresso do Sambizanga,Sporting de Cabinda,1,1,,,,,,,RSSSF,rsssf:ango2019:319 ogol:6382193,,
 2018-19-0138,2018/19,Fase única,,17,2019-03-06,,Cuando Cubango,Petro de Luanda,0,1,,,,,,,RSSSF,rsssf:ango2019:321 ogol:6382189,,
@@ -5080,8 +5080,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0187,2019/20,Fase única,,25,2020-03-22,,Santa Rita de Cássia,Wiliete,2,0,,,,,,,RSSSF,rsssf:ango2020:450 ogol:6971775,,
 2019-20-0188,2019/20,Fase única,,25,2020-03-22,,Ferrovia do Huambo,Progresso do Sambizanga,0,0,,,,,,,RSSSF,rsssf:ango2020:451 ogol:6971776,,
 2020-21-0001,2020/21,Fase única,,1,2020-12-26,,Académica do Lobito,Sagrada Esperança,1,1,,,,,,,RSSSF,rsssf:ango2021:68 ogol:7809540,,
-2020-21-0002,2020/21,Fase única,,1,2020-12-27,,Cuando Cubango,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:70,,"decidido fora de campo; awarded 3-0; originally 1-1,"
-2020-21-0003,2020/21,Fase única,,1,2020-12-27,,Recreativo da Caála,Baixa de Cassanje,4,0,,,,,,,RSSSF,rsssf:ango2021:71 ogol:7809543,,Ferrovia fielded ineligible player]
+2020-21-0002,2020/21,Fase única,,1,2020-12-27,,Cuando Cubango,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:70,,"decidido fora de campo; awarded 3-0; originally 1-1, Ferrovia fielded ineligible player"
+2020-21-0003,2020/21,Fase única,,1,2020-12-27,,Recreativo da Caála,Baixa de Cassanje,4,0,,,,,,,RSSSF,rsssf:ango2021:71 ogol:7809543,,
 2020-21-0004,2020/21,Fase única,,1,2020-12-27,,Wiliete,Santa Rita de Cássia,1,1,,,,,,,RSSSF,rsssf:ango2021:72 ogol:7809544,,
 2020-21-0005,2020/21,Fase única,,1,2020-12-28,,Petro de Luanda,Bravos do Maqui,3,1,,,,,,,RSSSF,rsssf:ango2021:74 ogol:7809541,,
 2020-21-0006,2020/21,Fase única,,1,2020-12-29,,1º de Agosto,Interclube,1,0,,,,,,,RSSSF,rsssf:ango2021:76 ogol:7809545,,
@@ -5090,8 +5090,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0009,2020/21,Fase única,,2,2021-01-02,,Baixa de Cassanje,Progresso do Sambizanga,0,0,,,,,,,RSSSF,rsssf:ango2021:84 ogol:7809551,,
 2020-21-0010,2020/21,Fase única,,2,2021-01-02,,Académica do Lobito,Bravos do Maqui,0,1,,,,,,,RSSSF,rsssf:ango2021:85 ogol:7809549,,
 2020-21-0011,2020/21,Fase única,,2,2021-01-02,,Petro de Luanda,Recreativo do Libolo,3,0,,,,,,,RSSSF,rsssf:ango2021:86 ogol:7809550,,
-2020-21-0012,2020/21,Fase única,,2,2021-01-03,,Desportivo da Huíla,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:88 ogol:7809547,,"decidido fora de campo; awarded 3-0; originally 2-2,"
-2020-21-0013,2020/21,Fase única,,2,2021-01-03,,Santa Rita de Cássia,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2021:89 ogol:7809552,,Ferrovia fielded ineligible player]
+2020-21-0012,2020/21,Fase única,,2,2021-01-03,,Desportivo da Huíla,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:88 ogol:7809547,,"decidido fora de campo; awarded 3-0; originally 2-2, Ferrovia fielded ineligible player"
+2020-21-0013,2020/21,Fase única,,2,2021-01-03,,Santa Rita de Cássia,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2021:89 ogol:7809552,,
 2020-21-0014,2020/21,Fase única,,2,2021-01-03,,Interclube,Wiliete,1,0,,,,,,,RSSSF,rsssf:ango2021:90 ogol:7809553,,
 2020-21-0015,2020/21,Fase única,,2,2021-03-20,,Cuando Cubango,1º de Agosto,0,2,,,,,,,RSSSF,rsssf:ango2021:92 ogol:7809546,,
 2020-21-0016,2020/21,Fase única,,2,2021-03-31,,Sagrada Esperança,Sporting de Cabinda,1,0,,,,,,,RSSSF,rsssf:ango2021:94 ogol:7809548,,
@@ -5099,21 +5099,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0018,2020/21,Fase única,,3,2021-01-09,,Académica do Lobito,Recreativo do Libolo,0,0,,,,,,,RSSSF,rsssf:ango2021:99 ogol:7809557,,
 2020-21-0019,2020/21,Fase única,,3,2021-01-09,,Progresso do Sambizanga,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2021:100 ogol:7809559,,
 2020-21-0020,2020/21,Fase única,,3,2021-01-10,,Cuando Cubango,Desportivo da Huíla,2,2,,,,,,,RSSSF,rsssf:ango2021:102 ogol:7809554,,
-2020-21-0021,2020/21,Fase única,,3,2021-01-10,,Ferrovia do Huambo,Sagrada Esperança,0,3,,,awd,,,,RSSSF,rsssf:ango2021:103 ogol:7809555,,"decidido fora de campo; awarded 0-3; originally 1-0,"
-2020-21-0022,2020/21,Fase única,,3,2021-01-10,,Recreativo da Caála,Interclube,2,2,,,,,,,RSSSF,rsssf:ango2021:104 ogol:7809560,,Ferrovia fielded ineligible player]
+2020-21-0021,2020/21,Fase única,,3,2021-01-10,,Ferrovia do Huambo,Sagrada Esperança,0,3,,,awd,,,,RSSSF,rsssf:ango2021:103 ogol:7809555,,"decidido fora de campo; awarded 0-3; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0022,2020/21,Fase única,,3,2021-01-10,,Recreativo da Caála,Interclube,2,2,,,,,,,RSSSF,rsssf:ango2021:104 ogol:7809560,,
 2020-21-0023,2020/21,Fase única,,3,2021-01-12,,Petro de Luanda,Baixa de Cassanje,5,1,,,,,,,RSSSF,rsssf:ango2021:106 ogol:7809558,,
 2020-21-0024,2020/21,Fase única,,3,2021-04-18,,1º de Agosto,Wiliete,2,2,,,,,,,RSSSF,rsssf:ango2021:108 ogol:7809561,,
 2020-21-0025,2020/21,Fase única,,4,2021-01-15,,Interclube,Progresso do Sambizanga,1,0,,,,,,,RSSSF,rsssf:ango2021:112 ogol:7809568,,
-2020-21-0026,2020/21,Fase única,,4,2021-01-16,,Bravos do Maqui,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:114 ogol:7809564,,"decidido fora de campo; awarded 3-0; originally 0-0,"
-2020-21-0027,2020/21,Fase única,,4,2021-01-16,,Sagrada Esperança,Cuando Cubango,3,0,,,,,,,RSSSF,rsssf:ango2021:115 ogol:7809563,,Ferrovia fielded ineligible player]
+2020-21-0026,2020/21,Fase única,,4,2021-01-16,,Bravos do Maqui,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:114 ogol:7809564,,"decidido fora de campo; awarded 3-0; originally 0-0, Ferrovia fielded ineligible player"
+2020-21-0027,2020/21,Fase única,,4,2021-01-16,,Sagrada Esperança,Cuando Cubango,3,0,,,,,,,RSSSF,rsssf:ango2021:115 ogol:7809563,,
 2020-21-0028,2020/21,Fase única,,4,2021-01-16,,Baixa de Cassanje,Académica do Lobito,0,1,,,,,,,RSSSF,rsssf:ango2021:116 ogol:7809566,,
 2020-21-0029,2020/21,Fase única,,4,2021-01-17,,Santa Rita de Cássia,Petro de Luanda,2,1,,,,,,,RSSSF,rsssf:ango2021:118 ogol:7809567,,
 2020-21-0030,2020/21,Fase única,,4,2021-01-17,,Wiliete,Recreativo da Caála,1,0,,,,,,,RSSSF,rsssf:ango2021:119 ogol:7809569,,
 2020-21-0031,2020/21,Fase única,,4,2021-01-27,,Recreativo do Libolo,Sporting de Cabinda,1,0,,,,,,,RSSSF,rsssf:ango2021:121 ogol:7809565,,
 2020-21-0032,2020/21,Fase única,,4,2021-03-17,,Desportivo da Huíla,1º de Agosto,0,0,,,,,,,RSSSF,rsssf:ango2021:123 ogol:7809562,,
 2020-21-0033,2020/21,Fase única,,5,2021-01-20,,Académica do Lobito,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2021:127 ogol:7809574,,
-2020-21-0034,2020/21,Fase única,,5,2021-01-20,,Ferrovia do Huambo,Recreativo do Libolo,0,3,,,awd,,,,RSSSF,rsssf:ango2021:128 ogol:7809572,,"decidido fora de campo; awarded 0-3; originally 1-0,"
-2020-21-0035,2020/21,Fase única,,5,2021-01-20,,Progresso do Sambizanga,Wiliete,0,0,,,,,,,RSSSF,rsssf:ango2021:129 ogol:7809576,,Ferrovia fielded ineligible player]
+2020-21-0034,2020/21,Fase única,,5,2021-01-20,,Ferrovia do Huambo,Recreativo do Libolo,0,3,,,awd,,,,RSSSF,rsssf:ango2021:128 ogol:7809572,,"decidido fora de campo; awarded 0-3; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0035,2020/21,Fase única,,5,2021-01-20,,Progresso do Sambizanga,Wiliete,0,0,,,,,,,RSSSF,rsssf:ango2021:129 ogol:7809576,,
 2020-21-0036,2020/21,Fase única,,5,2021-01-20,,Petro de Luanda,Interclube,1,0,,,,,,,RSSSF,rsssf:ango2021:130 ogol:7809575,,
 2020-21-0037,2020/21,Fase única,,5,2021-02-24,,Cuando Cubango,Bravos do Maqui,0,1,,,,,,,RSSSF,rsssf:ango2021:132 ogol:7809571,,
 2020-21-0038,2020/21,Fase única,,5,2021-02-24,,Desportivo da Huíla,Sagrada Esperança,0,1,,,,,,,RSSSF,rsssf:ango2021:133 ogol:7809570,,
@@ -5147,25 +5147,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0066,2020/21,Fase única,,9,2021-02-06,,Sporting de Cabinda,Recreativo da Caála,1,1,,,,,,,RSSSF,rsssf:ango2021:182,,
 2020-21-0067,2020/21,Fase única,,9,2021-02-06,,Académica do Lobito,Progresso do Sambizanga,2,1,,,,,,,RSSSF,rsssf:ango2021:183 ogol:7809608,,
 2020-21-0068,2020/21,Fase única,,9,2021-02-07,,Cuando Cubango,Interclube,0,0,,,,,,,RSSSF,rsssf:ango2021:185 ogol:7809605,,
-2020-21-0069,2020/21,Fase única,,9,2021-02-07,,Ferrovia do Huambo,Wiliete,0,3,,,awd,,,,RSSSF,rsssf:ango2021:186 ogol:7809606,,"decidido fora de campo; awarded 0-3; originally 2-0,"
-2020-21-0070,2020/21,Fase única,,9,2021-02-07,,Desportivo da Huíla,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2021:187 ogol:7809604,,Ferrovia fielded ineligible player]
+2020-21-0069,2020/21,Fase única,,9,2021-02-07,,Ferrovia do Huambo,Wiliete,0,3,,,awd,,,,RSSSF,rsssf:ango2021:186 ogol:7809606,,"decidido fora de campo; awarded 0-3; originally 2-0, Ferrovia fielded ineligible player"
+2020-21-0070,2020/21,Fase única,,9,2021-02-07,,Desportivo da Huíla,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2021:187 ogol:7809604,,
 2020-21-0071,2020/21,Fase única,,9,2021-02-07,,Sagrada Esperança,Baixa de Cassanje,3,0,,,,,,,RSSSF,rsssf:ango2021:188 ogol:7809603,,
 2020-21-0072,2020/21,Fase única,,9,2021-02-07,,1º de Agosto,Petro de Luanda,1,0,,,,,,,RSSSF,rsssf:ango2021:189 ogol:7809609,,
 2020-21-0073,2020/21,Fase única,,10,2021-02-13,,Baixa de Cassanje,Bravos do Maqui,3,3,,,,,,,RSSSF,rsssf:ango2021:193 ogol:7809611,,
 2020-21-0074,2020/21,Fase única,,10,2021-02-13,,Interclube,Desportivo da Huíla,3,0,,,,,,,RSSSF,rsssf:ango2021:194 ogol:7809613,,
 2020-21-0075,2020/21,Fase única,,10,2021-02-13,,Progresso do Sambizanga,Sporting de Cabinda,3,0,,,,,,,RSSSF,rsssf:ango2021:195 ogol:7809616,,
 2020-21-0076,2020/21,Fase única,,10,2021-02-14,,Santa Rita de Cássia,Sagrada Esperança,0,1,,,,,,,RSSSF,rsssf:ango2021:197 ogol:7809612,,
-2020-21-0077,2020/21,Fase única,,10,2021-02-14,,Recreativo da Caála,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:198 ogol:7809615,,"decidido fora de campo; awarded 3-0; originally 2-0,"
-2020-21-0078,2020/21,Fase única,,10,2021-02-14,,Wiliete,Cuando Cubango,2,2,,,,,,,RSSSF,rsssf:ango2021:199 ogol:7809614,,Ferrovia fielded ineligible player]
+2020-21-0077,2020/21,Fase única,,10,2021-02-14,,Recreativo da Caála,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:198 ogol:7809615,,"decidido fora de campo; awarded 3-0; originally 2-0, Ferrovia fielded ineligible player"
+2020-21-0078,2020/21,Fase única,,10,2021-02-14,,Wiliete,Cuando Cubango,2,2,,,,,,,RSSSF,rsssf:ango2021:199 ogol:7809614,,
 2020-21-0079,2020/21,Fase única,,10,2021-04-03,,Recreativo do Libolo,1º de Agosto,2,2,,,,,,,RSSSF,rsssf:ango2021:201 ogol:7809610,,
 2020-21-0080,2020/21,Fase única,,10,2021-04-20,,Petro de Luanda,Académica do Lobito,1,0,,,,,,,RSSSF,rsssf:ango2021:203 ogol:7809617,,
-2020-21-0081,2020/21,Fase única,,11,2021-02-17,,Santa Rita de Cássia,Bravos do Maqui,0,3,,,awd,,,,RSSSF,rsssf:ango2021:206 ogol:7809619,,decidido fora de campo; awarded 0-3; not played due to positive
-2020-21-0082,2020/21,Fase única,,11,2021-02-17,,Recreativo do Libolo,Baixa de Cassanje,1,2,,,,,,,RSSSF,rsssf:ango2021:207 ogol:7809618,,test Santa Rita player on Covid-19]
+2020-21-0081,2020/21,Fase única,,11,2021-02-17,,Santa Rita de Cássia,Bravos do Maqui,0,3,,,awd,,,,RSSSF,rsssf:ango2021:206 ogol:7809619,,decidido fora de campo; awarded 0-3; not played due to positive test Santa Rita player on Covid-19
+2020-21-0082,2020/21,Fase única,,11,2021-02-17,,Recreativo do Libolo,Baixa de Cassanje,1,2,,,,,,,RSSSF,rsssf:ango2021:207 ogol:7809618,,
 2020-21-0083,2020/21,Fase única,,11,2021-02-17,,Interclube,Sagrada Esperança,2,2,,,,,,,RSSSF,rsssf:ango2021:208 ogol:7809620,,
 2020-21-0084,2020/21,Fase única,,11,2021-02-17,,Sporting de Cabinda,Petro de Luanda,3,0,,,,,,,RSSSF,rsssf:ango2021:209 ogol:7809624,,
 2020-21-0085,2020/21,Fase única,,11,2021-02-17,,Cuando Cubango,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2021:210 ogol:7809622,,
-2020-21-0086,2020/21,Fase única,,11,2021-02-17,,Ferrovia do Huambo,Progresso do Sambizanga,0,3,,,awd,,,,RSSSF,rsssf:ango2021:211 ogol:7809623,,"decidido fora de campo; awarded 0-3; originally 0-0,"
-2020-21-0087,2020/21,Fase única,,11,2021-02-17,,Desportivo da Huíla,Wiliete,1,0,,,,,,,RSSSF,rsssf:ango2021:212 ogol:7809621,,Ferrovia fielded ineligible player]
+2020-21-0086,2020/21,Fase única,,11,2021-02-17,,Ferrovia do Huambo,Progresso do Sambizanga,0,3,,,awd,,,,RSSSF,rsssf:ango2021:211 ogol:7809623,,"decidido fora de campo; awarded 0-3; originally 0-0, Ferrovia fielded ineligible player"
+2020-21-0087,2020/21,Fase única,,11,2021-02-17,,Desportivo da Huíla,Wiliete,1,0,,,,,,,RSSSF,rsssf:ango2021:212 ogol:7809621,,
 2020-21-0088,2020/21,Fase única,,11,2021-02-17,,1º de Agosto,Académica do Lobito,2,0,,,,,,,RSSSF,rsssf:ango2021:213 ogol:7809625,,
 2020-21-0089,2020/21,Fase única,,12,2021-02-20,,Interclube,Bravos do Maqui,3,1,,,,,,,RSSSF,rsssf:ango2021:217 ogol:7809628,,
 2020-21-0090,2020/21,Fase única,,12,2021-02-20,,Progresso do Sambizanga,Cuando Cubango,0,0,,,,,,,RSSSF,rsssf:ango2021:218 ogol:7809631,,
@@ -5179,8 +5179,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0098,2020/21,Fase única,,13,2021-02-27,,Baixa de Cassanje,Santa Rita de Cássia,2,0,,,,,,,RSSSF,rsssf:ango2021:231 ogol:7809634,,
 2020-21-0099,2020/21,Fase única,,13,2021-02-28,,Bravos do Maqui,Wiliete,2,1,,,,,,,RSSSF,rsssf:ango2021:233 ogol:7809636,,
 2020-21-0100,2020/21,Fase única,,13,2021-02-28,,Cuando Cubango,Petro de Luanda,0,2,,,,,,,RSSSF,rsssf:ango2021:234 ogol:7809639,,
-2020-21-0101,2020/21,Fase única,,13,2021-02-28,,Ferrovia do Huambo,Académica do Lobito,0,3,,,awd,,,,RSSSF,rsssf:ango2021:235 ogol:7809640,,"decidido fora de campo; awarded 0-3; originally 1-0,"
-2020-21-0102,2020/21,Fase única,,13,2021-02-28,,Desportivo da Huíla,Progresso do Sambizanga,0,1,,,,,,,RSSSF,rsssf:ango2021:236 ogol:7809638,,Ferrovia fielded ineligible player]
+2020-21-0101,2020/21,Fase única,,13,2021-02-28,,Ferrovia do Huambo,Académica do Lobito,0,3,,,awd,,,,RSSSF,rsssf:ango2021:235 ogol:7809640,,"decidido fora de campo; awarded 0-3; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0102,2020/21,Fase única,,13,2021-02-28,,Desportivo da Huíla,Progresso do Sambizanga,0,1,,,,,,,RSSSF,rsssf:ango2021:236 ogol:7809638,,
 2020-21-0103,2020/21,Fase única,,13,2021-02-28,,Sagrada Esperança,Recreativo da Caála,1,1,,,,,,,RSSSF,rsssf:ango2021:237 ogol:7809637,,
 2020-21-0104,2020/21,Fase única,,13,2021-03-01,,1º de Agosto,Sporting de Cabinda,2,1,,,,,,,RSSSF,rsssf:ango2021:239 ogol:7809641,,
 2020-21-0105,2020/21,Fase única,,14,2021-03-06,,Sporting de Cabinda,Ferrovia do Huambo,4,0,,,,,,,RSSSF,rsssf:ango2021:243 ogol:7809649,,
@@ -5193,17 +5193,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0112,2020/21,Fase única,,14,2021-03-31,,Petro de Luanda,Desportivo da Huíla,2,1,,,,,,,RSSSF,rsssf:ango2021:252 ogol:7809647,,
 2020-21-0113,2020/21,Fase única,,15,2021-03-13,,Recreativo do Libolo,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2021:256 ogol:7809652,,
 2020-21-0114,2020/21,Fase única,,15,2021-03-13,,Bravos do Maqui,Progresso do Sambizanga,3,0,,,,,,,RSSSF,rsssf:ango2021:257 ogol:7809653,,
-2020-21-0115,2020/21,Fase única,,15,2021-03-14,,Santa Rita de Cássia,Interclube,1,2,,,,,,,RSSSF,rsssf:ango2021:259 ogol:7809650,,award of 3-0 revoked; Interclube
-2020-21-0116,2020/21,Fase única,,15,2021-03-14,,Cuando Cubango,Sporting de Cabinda,5,0,,,,,,,RSSSF,rsssf:ango2021:260 ogol:7809656,,played without showing licenses]
-2020-21-0117,2020/21,Fase única,,15,2021-03-14,,Ferrovia do Huambo,1º de Agosto,0,3,,,awd,,,,RSSSF,rsssf:ango2021:261 ogol:7809657,,"decidido fora de campo; awarded 0-3; originally 1-2,"
-2020-21-0118,2020/21,Fase única,,15,2021-03-14,,Baixa de Cassanje,Wiliete,1,1,,,,,,,RSSSF,rsssf:ango2021:262 ogol:7809651,,Ferrovia fielded ineligible player]
+2020-21-0115,2020/21,Fase única,,15,2021-03-14,,Santa Rita de Cássia,Interclube,1,2,,,,,,,RSSSF,rsssf:ango2021:259 ogol:7809650,,award of 3-0 revoked; Interclube played without showing licenses
+2020-21-0116,2020/21,Fase única,,15,2021-03-14,,Cuando Cubango,Sporting de Cabinda,5,0,,,,,,,RSSSF,rsssf:ango2021:260 ogol:7809656,,
+2020-21-0117,2020/21,Fase única,,15,2021-03-14,,Ferrovia do Huambo,1º de Agosto,0,3,,,awd,,,,RSSSF,rsssf:ango2021:261 ogol:7809657,,"decidido fora de campo; awarded 0-3; originally 1-2, Ferrovia fielded ineligible player"
+2020-21-0118,2020/21,Fase única,,15,2021-03-14,,Baixa de Cassanje,Wiliete,1,1,,,,,,,RSSSF,rsssf:ango2021:262 ogol:7809651,,
 2020-21-0119,2020/21,Fase única,,15,2021-03-14,,Desportivo da Huíla,Académica do Lobito,2,0,,,,,,,RSSSF,rsssf:ango2021:263 ogol:7809655,,
 2020-21-0120,2020/21,Fase única,,15,2021-04-23,,Sagrada Esperança,Petro de Luanda,1,0,,,,,,,RSSSF,rsssf:ango2021:265 ogol:7809654,,
 2020-21-0121,2020/21,Fase única,,16,2021-04-24,,Recreativo do Libolo,Progresso do Sambizanga,1,0,,,,,,,RSSSF,rsssf:ango2021:289 ogol:7809662,,
 2020-21-0122,2020/21,Fase única,,16,2021-04-24,,Baixa de Cassanje,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2021:290 ogol:7809663,,
 2020-21-0123,2020/21,Fase única,,16,2021-04-24,,Interclube,1º de Agosto,0,1,,,,,,,RSSSF,rsssf:ango2021:291 ogol:7809665,,
-2020-21-0124,2020/21,Fase única,,16,2021-04-25,,Ferrovia do Huambo,Cuando Cubango,0,3,,,awd,,,,RSSSF,rsssf:ango2021:293,,"decidido fora de campo; awarded 0-3; originally 2-1,"
-2020-21-0125,2020/21,Fase única,,16,2021-04-25,,Santa Rita de Cássia,Wiliete,0,0,,,,,,,RSSSF,rsssf:ango2021:294 ogol:7809664,,Ferrovia fielded ineligible player]
+2020-21-0124,2020/21,Fase única,,16,2021-04-25,,Ferrovia do Huambo,Cuando Cubango,0,3,,,awd,,,,RSSSF,rsssf:ango2021:293,,"decidido fora de campo; awarded 0-3; originally 2-1, Ferrovia fielded ineligible player"
+2020-21-0125,2020/21,Fase única,,16,2021-04-25,,Santa Rita de Cássia,Wiliete,0,0,,,,,,,RSSSF,rsssf:ango2021:294 ogol:7809664,,
 2020-21-0126,2020/21,Fase única,,16,2021-04-27,,Bravos do Maqui,Petro de Luanda,1,1,,,,,,,RSSSF,rsssf:ango2021:296 ogol:7809661,,
 2020-21-0127,2020/21,Fase única,,16,2021-04-27,,Sagrada Esperança,Académica do Lobito,2,1,,,,,,,RSSSF,rsssf:ango2021:297 ogol:7809660,,
 2020-21-0128,2020/21,Fase única,,16,2021-05-06,,Desportivo da Huíla,Sporting de Cabinda,1,0,,,,,,,RSSSF,rsssf:ango2021:299 ogol:7809659,,
@@ -5217,22 +5217,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0136,2020/21,Fase única,,17,2021-05-02,,1º de Agosto,Cuando Cubango,2,0,,,,,,,RSSSF,rsssf:ango2021:311 ogol:7809666,,
 2020-21-0137,2020/21,Fase única,,18,2021-05-08,,Bravos do Maqui,Sporting de Cabinda,1,0,,,,,,,RSSSF,rsssf:ango2021:315 ogol:7809676,,
 2020-21-0138,2020/21,Fase única,,18,2021-05-08,,Recreativo do Libolo,Académica do Lobito,1,2,,,,,,,RSSSF,rsssf:ango2021:316 ogol:7809677,,
-2020-21-0139,2020/21,Fase única,,18,2021-05-08,,Sagrada Esperança,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:317 ogol:7809675,,"decidido fora de campo; awarded 3-0; originally 1-0,"
-2020-21-0140,2020/21,Fase única,,18,2021-05-08,,Baixa de Cassanje,Petro de Luanda,1,2,,,,,,,RSSSF,rsssf:ango2021:318 ogol:7809678,,Ferrovia fielded ineligible player]
+2020-21-0139,2020/21,Fase única,,18,2021-05-08,,Sagrada Esperança,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:317 ogol:7809675,,"decidido fora de campo; awarded 3-0; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0140,2020/21,Fase única,,18,2021-05-08,,Baixa de Cassanje,Petro de Luanda,1,2,,,,,,,RSSSF,rsssf:ango2021:318 ogol:7809678,,
 2020-21-0141,2020/21,Fase única,,18,2021-05-08,,Interclube,Recreativo da Caála,2,1,,,,,,,RSSSF,rsssf:ango2021:319 ogol:7809680,,
 2020-21-0142,2020/21,Fase única,,18,2021-05-09,,Santa Rita de Cássia,Progresso do Sambizanga,1,1,,,,,,,RSSSF,rsssf:ango2021:321 ogol:7809679,,
 2020-21-0143,2020/21,Fase única,,18,2021-05-09,,Desportivo da Huíla,Cuando Cubango,3,0,,,,,,,RSSSF,rsssf:ango2021:322 ogol:7809674,,
 2020-21-0144,2020/21,Fase única,,18,2021-05-09,,Wiliete,1º de Agosto,1,1,,,,,,,RSSSF,rsssf:ango2021:323 ogol:7809681,,
-2020-21-0145,2020/21,Fase única,,19,2021-05-12,,Ferrovia do Huambo,Bravos do Maqui,0,3,,,awd,,,,RSSSF,rsssf:ango2021:327 ogol:7809684,,"decidido fora de campo; awarded 0-3; originally 2-0,"
-2020-21-0146,2020/21,Fase única,,19,2021-05-12,,Recreativo da Caála,Wiliete,2,0,,,,,,,RSSSF,rsssf:ango2021:328 ogol:7809689,,Ferrovia fielded ineligible player]
+2020-21-0145,2020/21,Fase única,,19,2021-05-12,,Ferrovia do Huambo,Bravos do Maqui,0,3,,,awd,,,,RSSSF,rsssf:ango2021:327 ogol:7809684,,"decidido fora de campo; awarded 0-3; originally 2-0, Ferrovia fielded ineligible player"
+2020-21-0146,2020/21,Fase única,,19,2021-05-12,,Recreativo da Caála,Wiliete,2,0,,,,,,,RSSSF,rsssf:ango2021:328 ogol:7809689,,
 2020-21-0147,2020/21,Fase única,,19,2021-05-12,,Sporting de Cabinda,Recreativo do Libolo,1,0,,,,,,,RSSSF,rsssf:ango2021:329 ogol:7809685,,
 2020-21-0148,2020/21,Fase única,,19,2021-05-12,,Académica do Lobito,Baixa de Cassanje,2,1,,,,,,,RSSSF,rsssf:ango2021:330 ogol:7809686,,
 2020-21-0149,2020/21,Fase única,,19,2021-05-12,,Petro de Luanda,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2021:331 ogol:7809687,,
 2020-21-0150,2020/21,Fase única,,19,2021-05-12,,Progresso do Sambizanga,Interclube,1,1,,,,,,,RSSSF,rsssf:ango2021:332 ogol:7809688,,
 2020-21-0151,2020/21,Fase única,,19,2021-05-12,,1º de Agosto,Desportivo da Huíla,2,0,,,,,,,RSSSF,rsssf:ango2021:333 ogol:7809682,,
 2020-21-0152,2020/21,Fase única,,19,2021-06-09,,Cuando Cubango,Sagrada Esperança,0,0,,,,,,,RSSSF,rsssf:ango2021:335 ogol:7809683,,
-2020-21-0153,2020/21,Fase única,,20,2021-05-15,,Recreativo do Libolo,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:339 ogol:7809692,,"decidido fora de campo; awarded 3-0; originally 1-0,"
-2020-21-0154,2020/21,Fase única,,20,2021-05-15,,Sagrada Esperança,Desportivo da Huíla,2,0,,,,,,,RSSSF,rsssf:ango2021:340 ogol:7809690,,Ferrovia fielded ineligible player]
+2020-21-0153,2020/21,Fase única,,20,2021-05-15,,Recreativo do Libolo,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:339 ogol:7809692,,"decidido fora de campo; awarded 3-0; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0154,2020/21,Fase única,,20,2021-05-15,,Sagrada Esperança,Desportivo da Huíla,2,0,,,,,,,RSSSF,rsssf:ango2021:340 ogol:7809690,,
 2020-21-0155,2020/21,Fase única,,20,2021-05-16,,Interclube,Petro de Luanda,0,1,,,,,,,RSSSF,rsssf:ango2021:342 ogol:7809695,,
 2020-21-0156,2020/21,Fase única,,20,2021-05-16,,Recreativo da Caála,1º de Agosto,1,2,,,,,,,RSSSF,rsssf:ango2021:343 ogol:7809697,,
 2020-21-0157,2020/21,Fase única,,20,2021-05-16,,Wiliete,Progresso do Sambizanga,2,0,,,,,,,RSSSF,rsssf:ango2021:344 ogol:7809696,,
@@ -5241,18 +5241,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0160,2020/21,Fase única,,20,2021-07-03,,Bravos do Maqui,Cuando Cubango,3,1,,,,,,,RSSSF,rsssf:ango2021:350 ogol:7809691,,
 2020-21-0161,2020/21,Fase única,,21,2021-05-22,,Sporting de Cabinda,Santa Rita de Cássia,1,0,,,,,,,RSSSF,rsssf:ango2021:354 ogol:7809702,,
 2020-21-0162,2020/21,Fase única,,21,2021-05-22,,Petro de Luanda,Wiliete,2,0,,,,,,,RSSSF,rsssf:ango2021:355 ogol:7809704,,
-2020-21-0163,2020/21,Fase única,,21,2021-05-23,,Ferrovia do Huambo,Baixa de Cassanje,0,3,,,awd,,,,RSSSF,rsssf:ango2021:357 ogol:7809701,,"decidido fora de campo; awarded 0-3; originally 1-0,"
-2020-21-0164,2020/21,Fase única,,21,2021-05-23,,Desportivo da Huíla,Bravos do Maqui,1,1,,,,,,,RSSSF,rsssf:ango2021:358 ogol:7809699,,Ferrovia fielded ineligible player]
+2020-21-0163,2020/21,Fase única,,21,2021-05-23,,Ferrovia do Huambo,Baixa de Cassanje,0,3,,,awd,,,,RSSSF,rsssf:ango2021:357 ogol:7809701,,"decidido fora de campo; awarded 0-3; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0164,2020/21,Fase única,,21,2021-05-23,,Desportivo da Huíla,Bravos do Maqui,1,1,,,,,,,RSSSF,rsssf:ango2021:358 ogol:7809699,,
 2020-21-0165,2020/21,Fase única,,21,2021-05-23,,1º de Agosto,Sagrada Esperança,0,0,,,,,,,RSSSF,rsssf:ango2021:359 ogol:7809698,,
 2020-21-0166,2020/21,Fase única,,21,2021-05-24,,Progresso do Sambizanga,Recreativo da Caála,0,3,,,,,,,RSSSF,rsssf:ango2021:361 ogol:7809705,,
 2020-21-0167,2020/21,Fase única,,21,2021-07-03,,Académica do Lobito,Interclube,1,1,,,,,,,RSSSF,rsssf:ango2021:363 ogol:7809703,,
-2020-21-0168,2020/21,Fase única,,21,2021-07-06,,Cuando Cubango,Recreativo do Libolo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:365 ogol:7809700,,"decidido fora de campo; awarded 3-0, Rec. Libolo refused to play after"
+2020-21-0168,2020/21,Fase única,,21,2021-07-06,,Cuando Cubango,Recreativo do Libolo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:365 ogol:7809700,,"decidido fora de campo; awarded 3-0, Rec. Libolo refused to play after Cuando Cubango did not provide valid Covid-19 protocol"
 2020-21-0169,2020/21,Fase única,,22,2021-05-29,,Bravos do Maqui,Sagrada Esperança,0,1,,,,,,,RSSSF,rsssf:ango2021:369 ogol:7809706,,
 2020-21-0170,2020/21,Fase única,,22,2021-05-29,,Recreativo do Libolo,Desportivo da Huíla,2,1,,,,,,,RSSSF,rsssf:ango2021:370 ogol:7809707,,
 2020-21-0171,2020/21,Fase única,,22,2021-05-29,,Sporting de Cabinda,Interclube,1,4,,,,,,,RSSSF,rsssf:ango2021:371 ogol:7809710,,
 2020-21-0172,2020/21,Fase única,,22,2021-05-29,,Progresso do Sambizanga,1º de Agosto,0,1,,,,,,,RSSSF,rsssf:ango2021:372 ogol:7809713,,
-2020-21-0173,2020/21,Fase única,,22,2021-05-30,,Santa Rita de Cássia,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:374 ogol:7809709,,"decidido fora de campo; awarded 3-0; originally 1-0,"
-2020-21-0174,2020/21,Fase única,,22,2021-05-30,,Recreativo da Caála,Petro de Luanda,0,1,,,,,,,RSSSF,rsssf:ango2021:375 ogol:7809712,,Ferrovia fielded ineligible player]
+2020-21-0173,2020/21,Fase única,,22,2021-05-30,,Santa Rita de Cássia,Ferrovia do Huambo,3,0,,,awd,,,,RSSSF,rsssf:ango2021:374 ogol:7809709,,"decidido fora de campo; awarded 3-0; originally 1-0, Ferrovia fielded ineligible player"
+2020-21-0174,2020/21,Fase única,,22,2021-05-30,,Recreativo da Caála,Petro de Luanda,0,1,,,,,,,RSSSF,rsssf:ango2021:375 ogol:7809712,,
 2020-21-0175,2020/21,Fase única,,22,2021-05-30,,Wiliete,Académica do Lobito,7,3,,,,,,,RSSSF,rsssf:ango2021:376 ogol:7809711,,
 2020-21-0176,2020/21,Fase única,,22,2021-06-01,,Baixa de Cassanje,Cuando Cubango,2,1,,,,,,,RSSSF,rsssf:ango2021:378 ogol:7809708,,
 2020-21-0177,2020/21,Fase única,,23,2021-06-05,,Bravos do Maqui,1º de Agosto,0,0,,,,,,,RSSSF,rsssf:ango2021:382 ogol:7809714,,
@@ -5260,8 +5260,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0179,2020/21,Fase única,,23,2021-06-05,,Sporting de Cabinda,Wiliete,2,3,,,,,,,RSSSF,rsssf:ango2021:384 ogol:7809719,,
 2020-21-0180,2020/21,Fase única,,23,2021-06-06,,Petro de Luanda,Progresso do Sambizanga,3,1,,,,,,,RSSSF,rsssf:ango2021:386 ogol:7809721,,
 2020-21-0181,2020/21,Fase única,,23,2021-06-06,,Cuando Cubango,Santa Rita de Cássia,0,0,,,,,,,RSSSF,rsssf:ango2021:387 ogol:7809717,,
-2020-21-0182,2020/21,Fase única,,23,2021-06-06,,Ferrovia do Huambo,Interclube,0,3,,,awd,,,,RSSSF,rsssf:ango2021:388 ogol:7809718,,"decidido fora de campo; awarded 0-3; originally 0-2,"
-2020-21-0183,2020/21,Fase única,,23,2021-06-06,,Desportivo da Huíla,Baixa de Cassanje,0,1,,,,,,,RSSSF,rsssf:ango2021:389 ogol:7809716,,Ferrovia fielded ineligible player]
+2020-21-0182,2020/21,Fase única,,23,2021-06-06,,Ferrovia do Huambo,Interclube,0,3,,,awd,,,,RSSSF,rsssf:ango2021:388 ogol:7809718,,"decidido fora de campo; awarded 0-3; originally 0-2, Ferrovia fielded ineligible player"
+2020-21-0183,2020/21,Fase única,,23,2021-06-06,,Desportivo da Huíla,Baixa de Cassanje,0,1,,,,,,,RSSSF,rsssf:ango2021:389 ogol:7809716,,
 2020-21-0184,2020/21,Fase única,,23,2021-07-10,,Sagrada Esperança,Recreativo do Libolo,2,0,,,,,,,RSSSF,rsssf:ango2021:391 ogol:7809715,,
 2020-21-0185,2020/21,Fase única,,24,2021-06-12,,Baixa de Cassanje,Sagrada Esperança,1,3,,,,,,,RSSSF,rsssf:ango2021:395 ogol:7809723,,
 2020-21-0186,2020/21,Fase única,,24,2021-06-12,,Interclube,Cuando Cubango,1,1,,,,,,,RSSSF,rsssf:ango2021:396 ogol:7809725,,
@@ -5275,8 +5275,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0194,2020/21,Fase única,,25,2021-06-19,,Sagrada Esperança,Santa Rita de Cássia,2,0,,,,,,,RSSSF,rsssf:ango2021:409 ogol:7809732,,
 2020-21-0195,2020/21,Fase única,,25,2021-06-20,,Desportivo da Huíla,Interclube,2,0,,,,,,,RSSSF,rsssf:ango2021:411 ogol:7809733,,
 2020-21-0196,2020/21,Fase única,,25,2021-06-20,,Cuando Cubango,Wiliete,0,0,,,,,,,RSSSF,rsssf:ango2021:412 ogol:7809734,,
-2020-21-0197,2020/21,Fase única,,25,2021-06-20,,Ferrovia do Huambo,Recreativo da Caála,0,3,,,awd,,,,RSSSF,rsssf:ango2021:413 ogol:7809735,,"decidido fora de campo; awarded 0-3; originally 1-2,"
-2020-21-0198,2020/21,Fase única,,25,2021-06-20,,Académica do Lobito,Petro de Luanda,0,1,,,,,,,RSSSF,rsssf:ango2021:414 ogol:7809737,,Ferrovia fielded ineligible player]
+2020-21-0197,2020/21,Fase única,,25,2021-06-20,,Ferrovia do Huambo,Recreativo da Caála,0,3,,,awd,,,,RSSSF,rsssf:ango2021:413 ogol:7809735,,"decidido fora de campo; awarded 0-3; originally 1-2, Ferrovia fielded ineligible player"
+2020-21-0198,2020/21,Fase única,,25,2021-06-20,,Académica do Lobito,Petro de Luanda,0,1,,,,,,,RSSSF,rsssf:ango2021:414 ogol:7809737,,
 2020-21-0199,2020/21,Fase única,,25,2021-06-20,,Sporting de Cabinda,Progresso do Sambizanga,3,0,,,awd,,,,RSSSF,rsssf:ango2021:415 ogol:7809736,,"decidido fora de campo; awarded 3-0, Progresso dns"
 2020-21-0200,2020/21,Fase única,,25,2021-07-16,,1º de Agosto,Recreativo do Libolo,1,1,,,,,,,RSSSF,rsssf:ango2021:417 ogol:7809730,,
 2020-21-0201,2020/21,Fase única,,26,2021-06-26,,Sagrada Esperança,Interclube,1,0,,,,,,,RSSSF,rsssf:ango2021:421 ogol:7809740,,
@@ -5292,8 +5292,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0211,2020/21,Fase única,,27,2021-06-30,,Desportivo da Huíla,Recreativo da Caála,0,0,,,,,,,RSSSF,rsssf:ango2021:435 ogol:7809750,,
 2020-21-0212,2020/21,Fase única,,27,2021-06-30,,Cuando Cubango,Progresso do Sambizanga,1,1,,,,,,,RSSSF,rsssf:ango2021:436 ogol:7809751,,
 2020-21-0213,2020/21,Fase única,,27,2021-06-30,,Recreativo do Libolo,Santa Rita de Cássia,0,0,,,,,,,RSSSF,rsssf:ango2021:437 ogol:7809747,,
-2020-21-0214,2020/21,Fase única,,27,2021-06-30,,Ferrovia do Huambo,Petro de Luanda,0,3,,,awd,,,,RSSSF,rsssf:ango2021:438 ogol:7809752,,"decidido fora de campo; awarded 0-3; originally 0-2,"
-2020-21-0215,2020/21,Fase única,,27,2021-06-30,,Sporting de Cabinda,Académica do Lobito,0,2,,,,,,,RSSSF,rsssf:ango2021:439 ogol:7809753,,Ferrovia fielded ineligible player]
+2020-21-0214,2020/21,Fase única,,27,2021-06-30,,Ferrovia do Huambo,Petro de Luanda,0,3,,,awd,,,,RSSSF,rsssf:ango2021:438 ogol:7809752,,"decidido fora de campo; awarded 0-3; originally 0-2, Ferrovia fielded ineligible player"
+2020-21-0215,2020/21,Fase única,,27,2021-06-30,,Sporting de Cabinda,Académica do Lobito,0,2,,,,,,,RSSSF,rsssf:ango2021:439 ogol:7809753,,
 2020-21-0216,2020/21,Fase única,,27,2021-06-30,,1º de Agosto,Baixa de Cassanje,3,0,,,,,,,RSSSF,rsssf:ango2021:440 ogol:7809746,,
 2020-21-0217,2020/21,Fase única,,28,2021-07-17,,Académica do Lobito,Ferrovia do Huambo,0,0,,,,,,,RSSSF,rsssf:ango2021:444 ogol:7809760,,
 2020-21-0218,2020/21,Fase única,,28,2021-07-17,,Progresso do Sambizanga,Desportivo da Huíla,2,1,,,,,,,RSSSF,rsssf:ango2021:445 ogol:7809758,,
@@ -5326,7 +5326,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0005,2021/22,Fase única,,1,2021-10-02,,Cuando Cubango,Petro de Luanda,0,2,,,,,,,RSSSF,rsssf:ango2022:80 ogol:8246413,,
 2021-22-0006,2021/22,Fase única,,1,2021-10-02,,Recreativo da Caála,Sporting de Benguela,3,0,,,,,,,RSSSF,rsssf:ango2022:81 ogol:8246412,,
 2021-22-0007,2021/22,Fase única,,1,2021-10-02,,1º de Agosto,Académica do Lobito,1,0,,,,,,,RSSSF,rsssf:ango2022:82 ogol:8246411,,
-2021-22-0008,2021/22,Fase única,,1,2021-10-03,,Desportivo da Huíla,Progresso do Sambizanga,3,0,,,awd,,,,RSSSF,rsssf:ango2022:84 ogol:8246408,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 9';
+2021-22-0008,2021/22,Fase única,,1,2021-10-03,,Desportivo da Huíla,Progresso do Sambizanga,3,0,,,awd,,,,RSSSF,rsssf:ango2022:84 ogol:8246408,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 9'; Progresso only had 6 players
 2021-22-0009,2021/22,Fase única,,2,2021-10-09,,Progresso do Sambizanga,Bravos do Maqui,0,0,,,,,,,RSSSF,rsssf:ango2022:88 ogol:8246416,,
 2021-22-0010,2021/22,Fase única,,2,2021-10-09,,Sporting de Cabinda,Desportivo da Huíla,0,0,,,,,,,RSSSF,rsssf:ango2022:89 ogol:8246417,,
 2021-22-0011,2021/22,Fase única,,2,2021-10-09,,Académica do Lobito,Desportivo da Lunda Sul,1,1,,,,,,,RSSSF,rsssf:ango2022:90 ogol:8246419,,
@@ -5593,8 +5593,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0031,2022/23,Fase única,,4,2022-10-19,,Bravos do Maqui,Sagrada Esperança,0,0,,,,,,,RSSSF,rsssf:ango2023:124 ogol:8897863,,
 2022-23-0032,2022/23,Fase única,,4,2023-02-01,,Desportivo da Lunda Sul,1º de Agosto,0,1,,,,,,,RSSSF,rsssf:ango2023:126 ogol:8897865,,
 2022-23-0033,2022/23,Fase única,,5,2022-10-22,,Recreativo do Libolo,Sporting de Benguela,0,0,,,,,,,RSSSF,rsssf:ango2023:130 ogol:8897875,,
-2022-23-0034,2022/23,Fase única,,5,2022-10-22,,Interclube,Cuando Cubango,,,,,n/p,,,,RSSSF,rsssf:ango2023:131 ogol:8897869,,decidido fora de campo; jogo anulado; annulled; originally awarded 3-0;; o Cuando Cubango desistiu; todos os seus resultados foram anulados
-2022-23-0035,2022/23,Fase única,,5,2022-10-22,,Escolinha Isaac,Sporting de Cabinda,0,1,,,,,,,RSSSF,rsssf:ango2023:132 ogol:8897876,,Cuando Cubango dns]
+2022-23-0034,2022/23,Fase única,,5,2022-10-22,,Interclube,Cuando Cubango,,,,,n/p,,,,RSSSF,rsssf:ango2023:131 ogol:8897869,,decidido fora de campo; jogo anulado; annulled; originally awarded 3-0; Cuando Cubango dns; o Cuando Cubango desistiu; todos os seus resultados foram anulados
+2022-23-0035,2022/23,Fase única,,5,2022-10-22,,Escolinha Isaac,Sporting de Cabinda,0,1,,,,,,,RSSSF,rsssf:ango2023:132 ogol:8897876,,
 2022-23-0036,2022/23,Fase única,,5,2022-10-23,,Desportivo da Lunda Sul,Académica do Lobito,1,0,,,,,,,RSSSF,rsssf:ango2023:134 ogol:8897872,,
 2022-23-0037,2022/23,Fase única,,5,2022-10-23,,ASK Dragão,1º de Agosto,0,1,,,,,,,RSSSF,rsssf:ango2023:135 ogol:8897873,,
 2022-23-0038,2022/23,Fase única,,5,2022-10-23,,Sagrada Esperança,Santa Rita de Cássia,3,0,,,,,,,RSSSF,rsssf:ango2023:136 ogol:8897871,,
@@ -5687,7 +5687,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-23-0125,2022/23,Fase única,,16,2023-02-05,,Bravos do Maqui,Petro de Luanda,1,1,,,,,,,RSSSF,rsssf:ango2023:328 ogol:8897960,,
 2022-23-0126,2022/23,Fase única,,16,2023-02-05,,Santa Rita de Cássia,Sporting de Benguela,1,0,,,,,,,RSSSF,rsssf:ango2023:329 ogol:8897961,,
 2022-23-0127,2022/23,Fase única,,16,2023-02-05,,Wiliete,Sagrada Esperança,1,1,,,,,,,RSSSF,rsssf:ango2023:330 ogol:8897957,,
-2022-23-0128,2022/23,Fase única,,16,2023-03-21,,Desportivo da Lunda Sul,Sporting de Cabinda,2,0,,,,,,,RSSSF,rsssf:ango2023:332 ogol:8897962,,award of 3-0 due to no-show Cabinda revoked
+2022-23-0128,2022/23,Fase única,,16,2023-03-21,,Desportivo da Lunda Sul,Sporting de Cabinda,2,0,,,,,,,RSSSF,rsssf:ango2023:332 ogol:8897962,,award of 3-0 due to no-show Cabinda revoked on request of Lunda-Sul; Cabinda would have been relegated after their second no show (after that in round 9)
 2022-23-0129,2022/23,Fase única,,17,2023-02-08,,Wiliete,Escolinha Isaac,0,0,,,,,,,RSSSF,rsssf:ango2023:337 ogol:8897965,,
 2022-23-0130,2022/23,Fase única,,17,2023-02-08,,Sagrada Esperança,Interclube,1,0,,,,,,,RSSSF,rsssf:ango2023:338 ogol:8897966,,
 2022-23-0131,2022/23,Fase única,,17,2023-02-08,,1º de Agosto,Bravos do Maqui,2,1,,,,,,,RSSSF,rsssf:ango2023:339 ogol:8897968,,
@@ -5791,8 +5791,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0003,2023/24,Fase única,,1,2023-10-29,,São Salvador,União de Malanje,4,1,,,,,,,RSSSF,rsssf:ango2024:73 ogol:9747766,,
 2023-24-0004,2023/24,Fase única,,1,2023-10-29,,Santa Rita de Cássia,Sagrada Esperança,0,2,,,,,,,RSSSF,rsssf:ango2024:74 ogol:9747769,,
 2023-24-0005,2023/24,Fase única,,1,2023-10-29,,Desportivo da Huíla,Interclube,1,0,,,,,,,RSSSF,rsssf:ango2024:75 ogol:9747770,,
-2023-24-0006,2023/24,Fase única,,1,2023-10-29,,1º de Agosto,Petro de Luanda,0,3,,,awd,,,,RSSSF,rsssf:ango2024:76 ogol:9747768,,"decidido fora de campo; awarded 0-3; originally 1-1,"
-2023-24-0007,2023/24,Fase única,,1,2023-10-29,,Wiliete,Recreativo do Libolo,2,0,,,,,,,RSSSF,rsssf:ango2024:77 ogol:9747773,,Primeiro de Agosto fielded ineligible player]
+2023-24-0006,2023/24,Fase única,,1,2023-10-29,,1º de Agosto,Petro de Luanda,0,3,,,awd,,,,RSSSF,rsssf:ango2024:76 ogol:9747768,,"decidido fora de campo; awarded 0-3; originally 1-1, Primeiro de Agosto fielded ineligible player"
+2023-24-0007,2023/24,Fase única,,1,2023-10-29,,Wiliete,Recreativo do Libolo,2,0,,,,,,,RSSSF,rsssf:ango2024:77 ogol:9747773,,
 2023-24-0008,2023/24,Fase única,,2,2023-11-03,,Sagrada Esperança,São Salvador,2,0,,,,,,,RSSSF,rsssf:ango2024:82 ogol:9747776,,played in Luanda
 2023-24-0009,2023/24,Fase única,,2,2023-11-04,,União de Malanje,Académica do Lobito,1,0,,,,,,,RSSSF,rsssf:ango2024:84 ogol:9747775,,
 2023-24-0010,2023/24,Fase única,,2,2023-11-04,,Recreativo do Libolo,Bravos do Maqui,0,1,,,,,,,RSSSF,rsssf:ango2024:85 ogol:9747779,,
@@ -6212,8 +6212,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0209,2024/25,Fase única,,26,2025-04-27,,Wiliete,Interclube,1,1,,,,,,,RSSSF,rsssf:ango2025:418 ogol:10780480,,
 2024-25-0210,2024/25,Fase única,,27,2025-05-03,,Desportivo da Lunda Sul,Wiliete,1,0,,,,,,,RSSSF,rsssf:ango2025:422 ogol:10780481,,
 2024-25-0211,2024/25,Fase única,,27,2025-05-03,,Recreativo do Libolo,Santa Rita de Cássia,0,1,,,,,,,RSSSF,rsssf:ango2025:423 ogol:10780484,,
-2024-25-0212,2024/25,Fase única,,27,2025-05-03,,Carmona,Escolinha Isaac,,,,,abd,,,,RSSSF,rsssf:ango2025:424,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 34' due
-2024-25-0213,2024/25,Fase única,,27,2025-05-03,,Interclube,Kabuscorp,0,1,,,,,,,RSSSF,rsssf:ango2025:425 ogol:10780487,,to heavy rain]
+2024-25-0212,2024/25,Fase única,,27,2025-05-03,,Carmona,Escolinha Isaac,,,,,abd,,,,RSSSF,rsssf:ango2025:424,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 34' due to heavy rain
+2024-25-0213,2024/25,Fase única,,27,2025-05-03,,Interclube,Kabuscorp,0,1,,,,,,,RSSSF,rsssf:ango2025:425 ogol:10780487,,
 2024-25-0214,2024/25,Fase única,,27,2025-05-04,,Carmona,Escolinha Isaac,0,1,,,,,,,RSSSF,rsssf:ango2025:427 ogol:10780483,,remaining 56'; jogo repetido (o primeiro foi suspenso)
 2024-25-0215,2024/25,Fase única,,27,2025-05-04,,Sagrada Esperança,São Salvador,1,0,,,,,,,RSSSF,rsssf:ango2025:428 ogol:10780485,,
 2024-25-0216,2024/25,Fase única,,27,2025-05-04,,Luanda City,Desportivo da Huíla,0,2,,,,,,,RSSSF,rsssf:ango2025:429 ogol:10780488,,
@@ -6225,8 +6225,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0222,2024/25,Fase única,,28,2025-05-10,,Escolinha Isaac,Desportivo da Huíla,0,1,,,,,,,RSSSF,rsssf:ango2025:439 ogol:10780491,,
 2024-25-0223,2024/25,Fase única,,28,2025-05-10,,Kabuscorp,Desportivo da Lunda Sul,1,1,,,,,,,RSSSF,rsssf:ango2025:440 ogol:10780489,,
 2024-25-0224,2024/25,Fase única,,28,2025-05-10,,Petro de Luanda,1º de Agosto,0,1,,,,,,,RSSSF,rsssf:ango2025:441 ogol:10780494,,
-2024-25-0225,2024/25,Fase única,,28,2025-05-11,,Santa Rita de Cássia,Interclube,,,,,abd,,,,RSSSF,rsssf:ango2025:443,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 36' due to
-2024-25-0226,2024/25,Fase única,,28,2025-05-11,,Wiliete,Académica do Lobito,2,1,,,,,,,RSSSF,rsssf:ango2025:444 ogol:10780496,,heavy rain]
+2024-25-0225,2024/25,Fase única,,28,2025-05-11,,Santa Rita de Cássia,Interclube,,,,,abd,,,,RSSSF,rsssf:ango2025:443,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 36' due to heavy rain
+2024-25-0226,2024/25,Fase única,,28,2025-05-11,,Wiliete,Académica do Lobito,2,1,,,,,,,RSSSF,rsssf:ango2025:444 ogol:10780496,,
 2024-25-0227,2024/25,Fase única,,28,2025-05-12,,Santa Rita de Cássia,Interclube,0,1,,,,,,,RSSSF,rsssf:ango2025:446 ogol:10780495,,remaining 54'; jogo repetido (o primeiro foi suspenso)
 2024-25-0228,2024/25,Fase única,,29,2025-05-17,,Carmona,Bravos do Maqui,0,4,,,,,,,RSSSF,rsssf:ango2025:450 ogol:10780497,,
 2024-25-0229,2024/25,Fase única,,29,2025-05-17,,Desportivo da Lunda Sul,Santa Rita de Cássia,0,2,,,,Dundo,,,RSSSF,rsssf:ango2025:451 ogol:10780498,,at Dundo

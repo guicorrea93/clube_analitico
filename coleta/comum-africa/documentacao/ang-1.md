@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 48, de 1979 a 2025/26; 17 sem jogos.
-- **Jogos:** 6488 (6398 com placar); **gols:** 13984; **gols com autor:** 436 (3%); **cartões:** 0.
+- **Jogos:** 6488 (6397 com placar); **gols:** 13984; **gols com autor:** 436 (3%); **cartões:** 0.
 - **Clubes:** 88; **artilheiros:** 47 edições com artilheiro (48 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 710 linhas.
-- **No banco:** sim; **último commit do pacote:** 7dab8aae.
+- **No banco:** sim; **último commit do pacote:** c2b02e7a.
 - **Observação da competição:** 1ª divisão angolana: o Girabola de 1979 a 2025/26, como a federação o numera (2025/26 é o XLVIII Girabola); sem o Campeonato Provincial da era colonial (1941 a 1974). 2019/20 abandonado (Covid-19), sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
