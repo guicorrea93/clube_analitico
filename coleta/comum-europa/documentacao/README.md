@@ -27,6 +27,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Suíço | 127 (1898/99–2025/26) | 21965 | 8232 | 12960 | 66 | 261 / 63 | 0 | [sui-1](sui-1.md) |
 | Campeonato Austríaco | 114 (1911/12–2025/26) | 18673 | 8349 | 12751 | 81 | 239 / 13 | 0 | [aut-1](aut-1.md) |
 | Campeonato Húngaro | 124 (1901–2025/26) | 23938 | 0 | 0 | 115 | 185 / 61 | 0 | [hun-1](hun-1.md) |
+| Campeonato Croata | 35 (1992–2025/26) | 7010 | 0 | 0 | 41 | 78 / 3 | 0 | [cro-1](cro-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -117,6 +118,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **hun-1:** Fase nacional da era amadora (1908/09, 1922/23 a 1925/26) pela RSSSF, sem data e sem mando.
 - **hun-1:** Rebaixados sem a marca da Wikipédia (Postás 1905, Phöbus 1938/39, Dorog e Soroksár 1946/47, Vörös Meteor 1973/74, SZEOL 1976/77, Gázszer 1998/99): a confirmar se foi fusão ou retirada.
 - **hun-1:** Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).
+- **cro-1:** Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem os autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.
+- **cro-1:** 1995/96: as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF; uma delas está errada, sem 3ª fonte (a Wikipédia croata respondeu 429 em 09/12/2026).
+- **cro-1:** Datas: algumas datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol.
+- **cro-1:** Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra (1940/41 a 1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, os play-offs de rebaixamento e 2026/27 (em andamento).
 
 ## Com o agente de revisão
 
@@ -165,6 +170,10 @@ Decisões da coleta que a revisão confere.
 - **hun-1:** W.O. ("+:-" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na matriz só quando os dois clubes passam a fechar com as duas tabelas (2 jogos).
 - **hun-1:** 2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo par e o placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de rebaixamento, confrontos de colocação de 1970).
 - **hun-1:** Era amadora: a fase nacional entra inteira em 1924/25 e 1925/26 (o torneio com os campeões regionais), com os clubes do interior no fim da classificação.
+- **cro-1:** Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; Varteks = Varaždin (1931-2015), separado do Varaždin (2012); Istra (antigo) separado do Istra 1961 (NK Pula, Pula 1856); Vukovar '91 separado do Vukovar 1991; Radnik Velika Gorica separado do Gorica (2009). O código 12437 do ogol ("Pomorac") é o Primorac Stobreč em 1993/94 e 1994/95.
+- **cro-1:** 1995/96: a 2ª fase da liga A entra inteira (grupo do título e play-off da liga A), com os dois clubes da liga B que a jogaram (Hrvatski Dragovoljac e Suhopolje) só com esses jogos; a liga B fica de fora. Classificação: o grupo do título, depois o play-off; pontos de bônus da fase regular em ajuste_pontos.
+- **cro-1:** Placar ou mando do ogol trocados pelo da RSSSF quando a matriz da Wikipédia concorda com ela e as tabelas não fecham pior (2008/09, 2014/15, 2016/17, 2017/18, 2018/19); W.O. pela RSSSF com o placar dado pela federação (2013/14 Dinamo x Hajduk 3-0, abandonado com 1-0).
+- **cro-1:** 2011/12: o Varaždin, excluído depois de não jogar duas partidas, fica como rebaixado (foi mandado à liga do condado), com os 30 jogos (os 8 que faltavam ficaram 3-0 para os adversários), como a tabela da RSSSF; a da Wikipédia dá a ele só os 24 jogados.
 
 ## Próximas ligas
 

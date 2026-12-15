@@ -2133,3 +2133,47 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** as temporadas com tabela divergente (lista no fim de `docs/coleta/hun-1.md`),
    a fase nacional de 1924/25 e 1925/26, a identidade do Dunaújváros (1952 x PASE) e de Nagykanizsa, e 2000/01-2001/02.
 8. **Próxima tarefa:** a Croácia (rank 19), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — cro-1 — 09/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `cro-1`, Campeonato Croata (1ª divisão, Prva HNL; desde 2022/23 SuperSport HNL), de 1992 a 2025/26:
+   os 35 títulos desde a independência, como a lista da RSSSF (escopo aprovado pelo Guilherme em 09/12/2026). Ficam de
+   fora os regionais antes de 1941, os campeonatos da guerra (1940/41 a 1943/44), 1946 e as ligas da república dentro
+   da Iugoslávia, e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Croata (cro-1), 1992 a 2025/26").
+3. **Números:** 35 edições, 7.010 jogos (todos com data), 18.487 gols, 41 clubes; 32 temporadas fecham com as duas
+   tabelas publicadas (Wikipédia e RSSSF); nas outras 3 (2006/07, 2010/11, 2011/12) a RSSSF tem um erro e a outra fecha
+   (explicado no relatório). Títulos iguais aos da RSSSF: Dinamo Zagreb 26, Hajduk Split 6, Rijeka 2, NK Zagreb 1. Teste
+   de carga "-> OK"; varreduras da revisão: só 8 avisos "clube 2 jogos no mesmo dia" em 28/04/1996 (item 6).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `cro-1` (pacote em `data/coleta/cro-1/pacote/`); país novo: CRO;
+   - sem autores dos gols e cartões: a Artilharia do painel vem da lista de artilheiros (RSSSF, nomes sem acento);
+   - escudos: os do ogol (calendários em `data/cache/ogol-cro-1/`, todas as temporadas);
+   - 1992 é temporada de ano civil (rótulo "1992"; as outras são "1992/93" em diante).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol em todas as temporadas; tabelas e matrizes da Wikipédia; a página de cada temporada da RSSSF
+     (jogos com data desde 1997/98) para conferir;
+   - (b) **ogol x RSSSF:** placar ou mando do ogol trocados pelos da RSSSF quando a matriz da Wikipédia concorda com ela e
+     as tabelas não fecham pior: 2014/15 Slaven x Osijek 2-0, 2016/17 Dinamo x Rijeka 5-2, 2017/18 Cibalia x Istra 1961
+     1-4 (placar); 2008/09, 2017/18 e 2018/19 (mando, em clubes que dividem estádio); e uma data (2015/16 Lokomotiva x
+     Hajduk, 20/02/2016, que o ogol dá em 20/03, dia da 28ª rodada);
+   - (c) **W.O.:** marcados `awd` pela RSSSF, com o placar dado pela federação (2013/14 Dinamo x Hajduk 3-0, abandonado
+     com 1-0; 2014/15 Dinamo x Hajduk 3-0, o Hajduk não foi; 1995/96 dois do Marsonia; 2011/12 os 8 do Varaždin);
+   - (d) **1995/96:** liga A + a 2ª fase inteira (grupo do título e play-off da liga A, aqui "Grupo de rebaixamento"),
+     com os dois clubes da liga B que a jogaram (Hrvatski Dragovoljac e Suhopolje) só com esses jogos; liga B fora;
+     pontos de bônus em `ajuste_pontos`; ninguém caiu;
+   - (e) **grupos finais:** 1997/98 e 1998/99 com a metade dos pontos da fase regular (arredondada para cima); 2000/01 a
+     2005/06 somando os pontos;
+   - (f) **identidade:** pelos links da Wikipédia (Croatia Zagreb = Dinamo; Varteks = Varaždin de 1931, separado do
+     Varaždin de 2012; Istra antigo separado do Istra 1961; Vukovar '91 separado do Vukovar 1991); o código 12437 do ogol
+     ("Pomorac") é o Primorac Stobreč em 1993/94 e 1994/95;
+   - (g) **2011/12:** o Varaždin, excluído (não jogou duas partidas), fica como rebaixado, com os 30 jogos, como a RSSSF.
+6. **O que não deu para fazer:**
+   - autores dos gols e cartões (sem ESPN e football-data; a RSSSF não traz);
+   - 1995/96: as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF; uma está errada,
+     sem 3ª fonte (a Wikipédia croata respondeu 429).
+7. **Onde a revisão deve olhar primeiro:** 1995/96 (o formato com as ligas A e B), as trocas de placar e de mando pela
+   RSSSF (item 5 b), 2011/12 (Varaždin) e a identidade dos clubes de mesmo nome (Varaždin, Istra, Vukovar).
+8. **Próxima tarefa:** a Suécia (rank 20), com o escopo para o Guilherme antes.

@@ -625,6 +625,20 @@ MANUAL: dict[str, str | None] = {
     "Vasas were deducted 2 points due unauthorized play of Haris Mehmedagić":
         "Vasas: 2 pontos a menos por escalar Haris Mehmedagić sem condição de jogo",
     "Újpest were deducted three points due to federation decision": "Újpest: 3 pontos a menos por decisão da federação",
+    # Croácia (cro-1)
+    "Croatia Sesvete were docked 1 point due to unpaid debts to Imotski over player Darko Vučić":
+        "Croatia Sesvete: 1 ponto a menos por dívida com o Imotski pela transferência de Darko Vučić",
+    "Despite finishing 14th NK Zagreb eventually avoided relegation as only two second level clubs were granted first "
+    "division licences by the Croatian Football Federation":
+        "o NK Zagreb terminou em 14º, mas não caiu: só dois clubes da 2ª divisão receberam a licença da federação para a 1ª",
+    "Hajduk Split were deducted 3 points for not showing up for the match against Dinamo Zagreb in the 16th round":
+        "Hajduk Split: 3 pontos a menos por não comparecer ao jogo com o Dinamo Zagreb na 16ª rodada",
+    "Head to head points (GD) = Rijeka 5 (+3), Dinamo Zagreb 5 (-3)":
+        "confronto direto: Rijeka 5 pontos (saldo +3), Dinamo Zagreb 5 (saldo -3)",
+    "Karlovac were deducted 1 point after they failed to appear on the match against Rijeka":
+        "Karlovac: 1 ponto a menos por não comparecer ao jogo com o Rijeka",
+    "Varaždin were deducted 1 point after they failed to play the match against Rijeka due to suspension":
+        "Varaždin: 1 ponto a menos por não jogar a partida com o Rijeka (estava suspenso)",
 }
 
 

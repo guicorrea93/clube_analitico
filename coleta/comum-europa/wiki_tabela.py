@@ -97,12 +97,13 @@ def tabelas(texto: str) -> list[dict]:
     return res
 
 
-def resultados(texto: str) -> list[dict]:
+def resultados(texto: str, pernas: bool = False) -> list[dict]:
     """Matrizes de resultados do módulo "Sports results" ({{#invoke:sports results|main ... |match_ABE_AIR=4–1 ...}}).
 
     Cada matriz: {"nomes": {código: nome visível}, "jogos": {(código mandante, código visitante): [(g, g), ...]}}. Uma
     célula pode trazer mais de um placar (ligas em que o par se enfrenta 3 ou 4 vezes); células vazias ou sem placar ficam
-    de fora.
+    de fora. Com pernas=True, lê também o formato "legs=2" ("match1_DIN_HAJ", "match2_DIN_HAJ": um placar por perna, na
+    ordem das pernas; cro-1).
     """
     res = []
     for m in re.finditer(r"\{\{\s*#invoke:\s*sports results\s*\|", texto, flags=re.I):
@@ -118,13 +119,14 @@ def resultados(texto: str) -> list[dict]:
             if re.match(r"^team\d+$", k) and v.strip() not in nomes:
                 nomes[v.strip()] = v.strip()
         jogos: dict[tuple, list] = {}
-        for k, v in params.items():
-            mm = re.match(r"^match_([^_]+)_([^_]+)$", k)
+        padrao = r"^match(\d*)_([^_]+)_([^_]+)$" if pernas else r"^match()_([^_]+)_([^_]+)$"
+        for k, v in sorted(params.items(), key=lambda kv: kv[0].split("_", 1)[0]):
+            mm = re.match(padrao, k)
             if not mm:
                 continue
             placares = [(int(a), int(b)) for a, b in re.findall(r"(\d+)\s*[–-]\s*(\d+)", re.sub(r"<ref.*?(?:/>|</ref>)", "", v))]
             if placares:
-                jogos[(mm.group(1), mm.group(2))] = placares
+                jogos.setdefault((mm.group(2), mm.group(3)), []).extend(placares)
         if jogos:
             res.append({"nomes": nomes, "jogos": jogos})
     return res

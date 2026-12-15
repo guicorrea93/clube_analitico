@@ -229,7 +229,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 16 | Suíça | **pronta** `sui-1` (02/12) |
    | 17 | Áustria | **pronta** `aut-1` (02/12) |
    | 18 | Hungria | **pronta** `hun-1` (09/12) |
-   | 19 | Croácia |  |
+   | 19 | Croácia | **pronta** `cro-1` (09/12) |
    | 20 | Suécia |  |
    | 21 | Escócia | **pronta** `sco-1` |
    | 22 | Romênia |  |
@@ -313,7 +313,16 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    não separa, com as datas dele); ogol desde 2002/03; sem ESPN e football-data (sem autores e cartões); tabelas da
    RSSSF por década (honghist1900 a honghist1980) e por temporada desde 1992/93; W.O. "+:-" da matriz = 3-0 sem gols.
 
-   **Próxima: a Croácia** (rank 19). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Croácia (`cro-1`), escopo aprovado pelo Guilherme em 09/12/2026:** de 1992 a 2025/26, os 35 títulos da 1ª divisão
+   desde a independência (RSSSF, tablesk/kroachamp.html). Ficam de fora os regionais antes de 1941, os campeonatos da
+   guerra (1940/41 a 1943/44, que a RSSSF lista fora da contagem), 1946 e as ligas da república dentro da Iugoslávia, e
+   2026/27. Pronta em 09/12/2026: 35 edições, 7.010 jogos, 41 clubes; base no ogol (todas as temporadas; 1992 = "1991/92"
+   no ogol), tabelas e matrizes da Wikipédia (matrizes "legs=2" lidas com `wiki_tabela.resultados(..., pernas=True)`),
+   páginas da RSSSF por temporada (UTF-16 desde 2009/10; jogos com data desde 1997/98, usados para corrigir placar,
+   mando e W.O. quando a matriz concorda); sem ESPN e football-data (sem autores e cartões). 1995/96: liga A + 2ª fase
+   inteira (grupo do título e play-off da liga A, com os dois clubes da liga B que a jogaram), liga B fora.
+
+   **Próxima: a Suécia** (rank 20). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

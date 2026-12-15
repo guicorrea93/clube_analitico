@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -239,6 +239,16 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os "
         "campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).",
     ],
+    "cro-1": [
+        "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem os "
+        "autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.",
+        "1995/96: as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF; uma delas está "
+        "errada, sem 3ª fonte (a Wikipédia croata respondeu 429 em 09/12/2026).",
+        "Datas: algumas datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol.",
+        "Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra (1940/41 a "
+        "1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, os play-offs de "
+        "rebaixamento e 2026/27 (em andamento).",
+    ],
 }
 
 # decisões que a coleta tomou e entregou ao agente de revisão para conferir (não é pendência da coleta)
@@ -372,6 +382,21 @@ REVISAO: dict[str, list[str]] = {
         "colocação de 1970).",
         "Era amadora: a fase nacional entra inteira em 1924/25 e 1925/26 (o torneio com os campeões regionais), com os "
         "clubes do interior no fim da classificação.",
+    ],
+    "cro-1": [
+        "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; Varteks = "
+        "Varaždin (1931-2015), separado do Varaždin (2012); Istra (antigo) separado do Istra 1961 (NK Pula, Pula 1856); "
+        "Vukovar '91 separado do Vukovar 1991; Radnik Velika Gorica separado do Gorica (2009). O código 12437 do ogol "
+        "(\"Pomorac\") é o Primorac Stobreč em 1993/94 e 1994/95.",
+        "1995/96: a 2ª fase da liga A entra inteira (grupo do título e play-off da liga A), com os dois clubes da liga B que "
+        "a jogaram (Hrvatski Dragovoljac e Suhopolje) só com esses jogos; a liga B fica de fora. Classificação: o grupo do "
+        "título, depois o play-off; pontos de bônus da fase regular em ajuste_pontos.",
+        "Placar ou mando do ogol trocados pelo da RSSSF quando a matriz da Wikipédia concorda com ela e as tabelas não "
+        "fecham pior (2008/09, 2014/15, 2016/17, 2017/18, 2018/19); W.O. pela RSSSF com o placar dado pela federação "
+        "(2013/14 Dinamo x Hajduk 3-0, abandonado com 1-0).",
+        "2011/12: o Varaždin, excluído depois de não jogar duas partidas, fica como rebaixado (foi mandado à liga do "
+        "condado), com os 30 jogos (os 8 que faltavam ficaram 3-0 para os adversários), como a tabela da RSSSF; a da "
+        "Wikipédia dá a ele só os 24 jogados.",
     ],
     "tur-1": [
         "Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o "

@@ -1,0 +1,885 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992,Liga,,1,Hajduk Split,Hajduk Split,22,16,4,2,44,14,36,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,2,NK Zagreb,NK Zagreb,22,14,5,3,34,9,33,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,3,Osijek,Osijek,22,12,3,7,33,28,27,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,4,Inker Zaprešić,Inter Zaprešić,22,10,6,6,37,19,26,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,5,HAŠK Građanski,Dinamo Zagreb,22,11,4,7,32,21,26,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,6,Rijeka,Rijeka,22,10,5,7,26,22,25,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,7,Istra Pula,Istra,22,8,5,9,22,27,21,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,8,Varteks,Varaždin,22,7,6,9,32,25,20,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,9,Cibalia,Cibalia,22,3,9,10,13,24,15,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,10,Zadar,Zadar,22,4,5,13,20,49,13,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,11,Dubrovnik,Dubrovnik,22,2,7,13,4,36,11,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992,Liga,,12,Šibenik,Šibenik,22,2,7,13,18,41,11,https://en.wikipedia.org/wiki/1992_Prva_HNL
+1992/93,Liga,,1,Croatia Zagreb,Dinamo Zagreb,30,21,7,2,84,27,49,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,2,Hajduk Split,Hajduk Split,30,16,10,4,53,27,42,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,3,NK Zagreb,NK Zagreb,30,15,10,5,50,27,40,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,4,Rijeka,Rijeka,30,14,11,5,41,24,39,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,5,Cibalia,Cibalia,30,11,9,10,31,30,31,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,6,Osijek,Osijek,30,11,7,12,40,42,29,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,7,Varteks,Varaždin,30,10,9,11,38,47,29,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,8,Istra Pula,Istra,30,12,4,14,32,35,28,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,9,Inker Zaprešić,Inter Zaprešić,30,9,9,12,35,31,27,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,10,Segesta,Segesta,30,10,5,15,31,44,25,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,11,Pazinka,Pazinka,30,7,11,12,20,28,25,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,12,Zadar,Zadar,30,9,7,14,30,48,25,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,13,Radnik Velika Gorica,Radnik Velika Gorica,30,9,7,14,30,52,25,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,14,Dubrovnik,Dubrovnik,30,9,7,14,24,37,25,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,15,Belišće,Belišće,30,8,9,13,34,50,25,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,16,Šibenik,Šibenik,30,4,8,18,21,45,16,https://en.wikipedia.org/wiki/1992–93_Prva_HNL
+1992/93,Liga,,1,Croatia Zagreb,Dinamo Zagreb,30,21,7,2,84,27,49,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,2,Hajduk Split,Hajduk Split,30,16,10,4,53,27,42,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,3,NK Zagreb,NK Zagreb,30,15,10,5,50,27,40,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,4,NK Rijeka,Rijeka,30,14,11,5,41,24,39,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,5,Cibalia Vinkovci,Cibalia,30,11,9,10,31,30,31,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,6,NK Osijek,Osijek,30,11,7,12,40,42,29,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,7,Varteks Varazdin,Varaždin,30,10,9,11,38,47,29,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,8,Istra Pula,Istra,30,12,4,14,32,35,28,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,9,INKER Zapresic,Inter Zaprešić,30,9,9,12,35,31,27,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,10,Segesta Sisak,Segesta,30,10,5,15,31,44,25,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,11,Pazinka Pazin,Pazinka,30,7,11,12,20,28,25,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,12,NK Zadar,Zadar,30,9,7,14,30,48,25,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,13,Radnik Velika Gorica,Radnik Velika Gorica,30,9,7,14,30,52,25,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,14,HNK Dubrovnik,Dubrovnik,30,9,7,14,24,37,25,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,15,Belisce,Belišće,30,8,9,13,34,50,25,https://www.rsssf.org/tablesk/kroa93.html
+1992/93,Liga,,16,NK Sibenik,Šibenik,30,4,8,18,21,45,16,https://www.rsssf.org/tablesk/kroa93.html
+1993/94,Liga,,1,Hajduk Split,Hajduk Split,34,22,6,6,84,36,50,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,2,NK Zagreb,NK Zagreb,34,20,9,5,58,30,49,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,3,Croatia Zagreb,Dinamo Zagreb,34,20,8,6,98,34,48,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,4,Inker Zaprešić,Inter Zaprešić,34,17,8,9,48,34,42,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,5,Varteks,Varaždin,34,16,9,9,51,31,41,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,6,Rijeka,Rijeka,34,11,17,6,40,27,39,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,7,Cibalia,Cibalia,34,11,13,10,37,27,35,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,8,Osijek,Osijek,34,12,11,11,56,58,35,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,9,Segesta,Segesta,34,12,10,12,48,44,34,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,10,Istra Pula,Istra,34,13,8,13,40,36,34,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,11,Zadar,Zadar,34,8,17,9,24,36,33,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,12,Belišće,Belišće,34,12,8,14,55,51,32,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,13,Šibenik,Šibenik,34,12,8,14,36,42,32,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,14,Primorac,Primorac Stobreč,34,11,7,16,42,54,29,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,15,Pazinka,Pazinka,34,8,9,17,51,67,25,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,16,Dubrovnik,Dubrovnik,34,7,9,18,26,60,23,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,17,Dubrava,Dubrava,34,7,9,18,28,63,23,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1993/94,Liga,,18,Radnik Velika Gorica,Radnik Velika Gorica,34,3,2,29,17,109,8,https://en.wikipedia.org/wiki/1993–94_Prva_HNL
+1994/95,Liga,,1,Hajduk Split,Hajduk Split,30,19,8,3,68,26,65,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,2,Croatia Zagreb,Dinamo Zagreb,30,19,7,4,53,26,64,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,3,Osijek,Osijek,30,16,11,3,65,30,59,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,4,NK Zagreb,NK Zagreb,30,14,11,5,41,26,53,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,5,Marsonia,Marsonia,30,13,8,9,42,32,47,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,6,Varteks,Varaždin,30,11,10,9,35,27,43,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,7,Inker Zaprešić,Inter Zaprešić,30,11,6,13,41,41,39,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,8,Segesta,Segesta,30,10,8,12,32,31,38,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,9,Šibenik,Šibenik,30,9,10,11,44,46,37,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,10,Cibalia,Cibalia,30,9,10,11,26,33,37,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,11,Rijeka,Rijeka,30,8,10,12,22,32,34,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,12,Istra Pula,Istra,30,8,8,14,30,46,32,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,13,Zadar,Zadar,30,7,10,13,33,47,31,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,14,Primorac,Primorac Stobreč,30,7,10,13,27,49,31,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,15,Neretva,Neretva,30,4,11,15,20,44,23,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1994/95,Liga,,16,Belišće,Belišće,30,4,4,22,26,69,16,https://en.wikipedia.org/wiki/1994–95_Prva_HNL
+1995/96,Fase regular,,1,Croatia Zagreb,Dinamo Zagreb,22,14,5,3,46,13,47,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,2,Hajduk Split,Hajduk Split,22,12,6,4,41,19,42,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,3,Osijek,Osijek,22,12,4,6,38,19,40,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,4,Varteks,Varaždin,22,11,6,5,29,19,39,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,5,NK Zagreb,NK Zagreb,22,7,8,7,24,25,29,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,6,Segesta,Segesta,22,8,4,10,32,35,28,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,7,Cibalia,Cibalia,22,6,9,7,26,37,27,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,8,Inker Zaprešić,Inter Zaprešić,22,7,6,9,28,38,27,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,9,Šibenik,Šibenik,22,7,6,9,25,28,27,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,10,Marsonia,Marsonia,22,6,3,13,14,33,21,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,11,Rijeka,Rijeka,22,4,5,13,25,42,17,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Fase regular,,12,Istra Pula,Istra,22,3,8,11,16,36,17,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo do título,,1,Croatia Zagreb,Dinamo Zagreb,10,7,0,3,28,14,26,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo do título,,2,Hajduk Split,Hajduk Split,10,7,1,2,25,14,26,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo do título,,3,Varteks,Varaždin,10,7,1,2,15,7,24,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo do título,,4,Osijek,Osijek,10,4,0,6,13,13,15,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo do título,,5,Hrvatski Dragovoljac,Hrvatski Dragovoljac,10,1,3,6,8,23,7,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo do título,,6,NK Zagreb,NK Zagreb,10,1,1,8,7,25,5,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,1,Šibenik,Šibenik,14,8,0,6,19,15,28,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,2,Segesta,Segesta,14,6,3,5,19,18,28,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,3,Rijeka,Rijeka,14,7,3,4,21,14,26,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,4,Mladost 127,Suhopolje,14,7,3,4,22,14,25,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,5,Istra Pula,Istra,14,7,2,5,17,17,24,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,6,Cibalia,Cibalia,14,5,3,6,17,18,24,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,7,Inker Zaprešić,Inter Zaprešić,14,2,5,7,10,15,16,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1995/96,Grupo de rebaixamento,,8,Marsonia,Marsonia,14,3,3,8,12,26,15,https://en.wikipedia.org/wiki/1995–96_Prva_HNL
+1996/97,Liga,,1,Croatia Zagreb,Dinamo Zagreb,30,26,3,1,90,23,81,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,2,Hajduk Split,Hajduk Split,30,18,6,6,53,22,60,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,3,Hrvatski Dragovoljac,Hrvatski Dragovoljac,30,13,10,7,51,37,49,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,4,Rijeka,Rijeka,30,13,7,10,44,32,46,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,5,NK Zagreb,NK Zagreb,30,13,6,11,43,39,45,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,6,Varteks,Varaždin,30,12,6,12,34,35,42,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,7,Šibenik,Šibenik,30,11,8,11,35,30,41,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,8,Osijek,Osijek,30,12,5,13,40,38,41,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,9,Mladost 127,Suhopolje,30,10,10,10,37,36,40,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,10,Zadarkomerc,Zadar,30,11,7,12,39,45,40,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,11,Segesta,Segesta,30,9,12,9,35,34,39,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,12,Marsonia,Marsonia,30,11,5,14,38,50,38,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,13,Cibalia,Cibalia,30,11,0,19,35,56,33,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,14,Orijent,Orijent,30,5,11,14,28,53,26,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,15,Istra Pula,Istra,30,6,7,17,25,54,25,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,16,Inker Zaprešić,Inter Zaprešić,30,6,3,21,22,65,21,https://en.wikipedia.org/wiki/1996–97_Prva_HNL
+1996/97,Liga,,1,Croatia Zagreb,Dinamo Zagreb,30,26,3,1,90,23,81,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,2,Hajduk Split,Hajduk Split,30,18,6,6,53,22,60,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,3,Hrvatski dragovoljac Zagreb*,Hrvatski Dragovoljac,30,13,10,7,51,37,49,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,4,Rijeka,Rijeka,30,13,7,10,44,32,46,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,5,Zagreb,NK Zagreb,30,13,6,11,43,39,45,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,6,Varteks Varazdin,Varaždin,30,12,6,12,34,35,42,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,7,Sibenik,Šibenik,30,11,8,11,35,30,41,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,8,Osijek,Osijek,30,12,5,13,40,38,41,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,9,Mladost 127 Suhopolje,Suhopolje,30,10,10,10,37,36,40,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,10,Zadarkomerc,Zadar,30,11,7,12,39,45,40,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,11,Segesta Sisak,Segesta,30,9,12,9,35,34,39,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,12,Marsonia Slavonski Brod,Marsonia,30,11,5,14,38,50,38,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,13,Cibalia Vinkovci,Cibalia,30,11,0,19,35,56,33,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,14,Orijent Rijeka,Orijent,30,5,11,14,28,53,26,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,15,Istra Pula,Istra,30,6,7,17,25,54,25,https://www.rsssf.org/tablesk/kroa97.html
+1996/97,Liga,,16,Inker Zapresic,Inter Zaprešić,30,6,3,21,22,65,21,https://www.rsssf.org/tablesk/kroa97.html
+1997/98,Fase regular,,1,Croatia Zagreb,Dinamo Zagreb,22,15,4,3,46,18,49,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,2,Hajduk Split,Hajduk Split,22,13,4,5,36,20,43,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,3,NK Zagreb,NK Zagreb,22,12,5,5,35,23,41,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,4,Hrvatski Dragovoljac,Hrvatski Dragovoljac,22,10,6,6,31,18,36,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,5,Osijek,Osijek,22,9,5,8,29,26,32,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,6,Zadarkomerc,Zadar,22,8,4,10,25,24,28,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,7,Rijeka,Rijeka,22,5,11,6,20,24,26,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,8,Varteks,Varaždin,22,6,6,10,24,32,24,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,9,Slaven Belupo,Slaven Belupo,22,6,5,11,20,43,23,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,10,Mladost 127,Suhopolje,22,6,5,11,17,24,23,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,11,Samobor,Samobor,22,6,4,12,23,35,22,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Fase regular,,12,Šibenik,Šibenik,22,4,5,13,19,38,17,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo do título,,1,Croatia Zagreb,Dinamo Zagreb,10,7,3,0,28,10,49,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo do título,,2,Hajduk Split,Hajduk Split,10,4,2,4,17,16,36,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo do título,,3,Osijek,Osijek,10,5,1,4,13,12,32,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo do título,,4,Hrvatski Dragovoljac,Hrvatski Dragovoljac,10,4,2,4,7,12,32,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo do título,,5,NK Zagreb,NK Zagreb,10,2,3,5,16,16,30,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo do título,,6,Zadarkomerc,Zadar,10,2,1,7,11,26,21,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo de rebaixamento,,1,Rijeka,Rijeka,10,4,3,3,16,13,28,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo de rebaixamento,,2,Šibenik,Šibenik,10,5,3,2,16,8,27,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo de rebaixamento,,3,Slaven Belupo,Slaven Belupo,10,5,0,5,11,13,27,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo de rebaixamento,,4,Varteks,Varaždin,10,4,2,4,10,12,26,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo de rebaixamento,,5,Mladost 127,Suhopolje,10,4,1,5,13,11,25,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1997/98,Grupo de rebaixamento,,6,Samobor,Samobor,10,3,1,6,11,20,21,https://en.wikipedia.org/wiki/1997–98_Prva_HNL
+1998/99,Fase regular,,1,Croatia Zagreb,Dinamo Zagreb,22,17,2,3,44,14,53,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,2,Rijeka,Rijeka,22,17,1,4,35,18,52,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,3,Hajduk Split,Hajduk Split,22,12,6,4,38,17,42,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,4,Osijek,Osijek,22,11,3,8,37,23,36,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,5,Varteks,Varaždin,22,9,3,10,40,36,30,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,6,Hrvatski Dragovoljac,Hrvatski Dragovoljac,22,6,7,9,17,23,25,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,7,Šibenik,Šibenik,22,7,3,12,27,45,24,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,8,Cibalia,Cibalia,22,6,5,11,22,29,23,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,9,NK Zagreb,NK Zagreb,22,5,8,9,28,37,23,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,10,Zadarkomerc,Zadar,22,5,6,11,27,40,21,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,11,Slaven Belupo,Slaven Belupo,22,5,6,11,24,37,21,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,12,Mladost 127,Suhopolje,22,5,4,13,22,42,19,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Fase regular,,1,Croatia Zagreb,Dinamo Zagreb,22,17,2,3,44,14,53,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,2,NK Rijeka,Rijeka,22,17,1,4,35,18,52,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,3,Hajduk Split,Hajduk Split,22,12,6,4,38,17,42,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,4,NK Osijek,Osijek,22,11,3,8,37,23,36,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,5,Varteks Varazdin,Varaždin,22,9,3,10,40,36,30,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,6,Hrvatski dragovoljac Zagreb,Hrvatski Dragovoljac,22,6,7,9,17,23,25,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,7,NK Sibenik,Šibenik,22,7,3,12,27,45,24,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,8,Cibalia Vinkovci,Cibalia,22,6,5,11,22,29,23,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,9,NK Zagreb,NK Zagreb,22,5,8,9,28,37,23,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,10,Zadarkomerc Zadar,Zadar,22,5,6,11,27,40,21,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,11,Slaven Belupo Koprivnica,Slaven Belupo,22,5,6,11,24,37,21,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Fase regular,,12,Mladost 127. Suhopolje,Suhopolje,22,5,4,13,22,42,19,https://www.rsssf.org/tablesk/kroa99.html
+1998/99,Grupo do título,,1,Croatia Zagreb,Dinamo Zagreb,10,5,3,2,11,6,45,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo do título,,2,Rijeka,Rijeka,10,5,3,2,18,15,44,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo do título,,3,Hajduk Split,Hajduk Split,10,5,3,2,24,15,39,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo do título,,4,Osijek,Osijek,10,3,3,4,14,16,30,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo do título,,5,Hrvatski Dragovoljac,Hrvatski Dragovoljac,10,3,1,6,15,21,23,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo do título,,6,Varteks,Varaždin,10,2,1,7,10,19,22,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo de rebaixamento,,1,Slaven Belupo,Slaven Belupo,10,5,3,2,15,7,29,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo de rebaixamento,,2,Šibenik,Šibenik,10,5,2,3,21,14,29,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo de rebaixamento,,3,Cibalia,Cibalia,10,4,2,4,12,15,26,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo de rebaixamento,,4,NK Zagreb,NK Zagreb,10,4,1,5,19,16,25,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo de rebaixamento,,5,Zadarkomerc,Zadar,10,4,1,5,13,14,24,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1998/99,Grupo de rebaixamento,,6,Mladost 127,Suhopolje,10,2,3,5,8,22,19,https://en.wikipedia.org/wiki/1998–99_Prva_HNL
+1999/00,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,23,6,4,83,25,75,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,2,Hajduk Split,Hajduk Split,33,17,10,6,58,30,61,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,3,Osijek,Osijek,33,15,8,10,55,49,53,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,4,Rijeka,Rijeka,33,14,7,12,54,39,49,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,5,Slaven Belupo,Slaven Belupo,33,12,13,8,34,34,49,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,6,Cibalia,Cibalia,33,11,12,10,42,39,45,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,7,Varteks,Varaždin,33,10,10,13,32,44,40,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,8,NK Zagreb,NK Zagreb,33,9,12,12,42,49,39,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,9,Šibenik,Šibenik,33,8,10,15,33,50,34,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,10,Hrvatski Dragovoljac,Hrvatski Dragovoljac,33,8,9,16,36,58,33,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,11,Istra Pula,Istra,33,8,6,19,33,61,30,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,12,Vukovar '91,Vukovar '91,33,7,9,17,32,56,30,https://en.wikipedia.org/wiki/1999–2000_Croatian_First_Football_League
+1999/00,Liga,,1,Dinamo (Zagreb),Dinamo Zagreb,33,23,6,4,83,25,75,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,2,Hajduk (Split),Hajduk Split,33,17,10,6,58,30,61,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,3,NK Osijek,Osijek,33,15,8,10,55,49,53,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,4,HNK Rijeka,Rijeka,33,14,7,12,54,39,49,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,5,Slaven Belupo (Koprivnica),Slaven Belupo,33,12,13,8,34,34,49,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,6,Cibalia (Vinkovci),Cibalia,33,11,12,10,42,39,45,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,7,Varteks (Varazdin),Varaždin,33,10,10,13,32,44,40,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,8,NK Zagreb,NK Zagreb,33,9,12,12,42,49,39,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,9,HNK Sibenik,Šibenik,33,8,10,15,33,50,34,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,10,Hrvatski dragovoljac (Zagreb),Hrvatski Dragovoljac,33,8,9,16,36,58,33,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,11,Vukovar '91,Vukovar '91,33,7,9,17,32,56,30,https://www.rsssf.org/tablesk/kroa00.html
+1999/00,Liga,,12,Istra (Pula),Istra,33,8,6,19,33,61,30,https://www.rsssf.org/tablesk/kroa00.html
+2000/01,Fase regular,,1,Dinamo Zagreb,Dinamo Zagreb,22,13,7,2,49,23,46,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,2,Osijek,Osijek,22,13,5,4,49,28,44,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,3,Hajduk Split,Hajduk Split,22,12,5,5,39,16,41,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,4,NK Zagreb,NK Zagreb,22,10,4,8,43,38,34,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,5,Varteks,Varaždin,22,8,8,6,42,36,32,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,6,Slaven Belupo,Slaven Belupo,22,8,8,6,28,23,32,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,7,Čakovec,Čakovec,22,7,6,9,19,28,27,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,8,Šibenik,Šibenik,22,7,5,10,21,30,26,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,9,Hrvatski Dragovoljac,Hrvatski Dragovoljac,22,6,5,11,28,45,23,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,10,Cibalia,Cibalia,22,3,11,8,23,38,20,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,11,Rijeka,Rijeka,22,5,4,13,17,32,19,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,12,Marsonia,Marsonia,22,4,4,14,28,49,16,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Fase regular,,1,Dinamo (Zagreb),Dinamo Zagreb,22,13,7,2,49,23,46,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,2,NK Osijek,Osijek,22,13,5,4,49,28,44,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,3,Hajduk (Split),Hajduk Split,22,12,5,5,39,16,41,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,4,NK Zagreb,NK Zagreb,22,10,4,8,43,38,34,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,5,Varteks (Varazdin),Varaždin,22,8,8,6,42,36,32,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,6,Slaven Belupo (Koprivnica),Slaven Belupo,22,8,8,6,28,23,32,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,7,Cakovec,Čakovec,22,7,6,9,19,28,27,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,8,HNK Sibenik,Šibenik,22,7,5,10,21,30,26,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,9,Hrvatski dragovoljac (Zagreb),Hrvatski Dragovoljac,22,6,5,11,28,45,23,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,10,Cibalia (Vinkovci),Cibalia,22,3,11,8,23,38,20,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,11,HNK Rijeka,Rijeka,22,5,4,13,17,32,19,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Fase regular,,12,Marsonia (Slavonski Brod),Marsonia,22,4,4,14,28,49,16,https://www.rsssf.org/tablesk/kroa01.html
+2000/01,Grupo do título,,1,Hajduk Split,Hajduk Split,32,20,6,6,66,23,66,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo do título,,2,Dinamo Zagreb,Dinamo Zagreb,32,19,8,5,70,36,65,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo do título,,3,Osijek,Osijek,32,17,6,9,61,47,57,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo do título,,4,Varteks,Varaždin,32,12,9,11,56,56,45,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo do título,,5,Slaven Belupo,Slaven Belupo,32,11,11,10,39,37,44,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo do título,,6,NK Zagreb,NK Zagreb,32,11,5,16,51,58,38,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo de rebaixamento,,1,Šibenik,Šibenik,32,12,7,13,40,40,43,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo de rebaixamento,,2,Čakovec,Čakovec,32,10,9,13,28,37,39,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo de rebaixamento,,3,Cibalia,Cibalia,32,5,18,9,31,45,33,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo de rebaixamento,,4,Rijeka,Rijeka,32,9,6,17,30,44,33,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo de rebaixamento,,5,Hrvatski Dragovoljac,Hrvatski Dragovoljac,32,8,9,15,35,57,33,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2000/01,Grupo de rebaixamento,,6,Marsonia,Marsonia,32,7,8,17,41,68,29,https://en.wikipedia.org/wiki/2000–01_Prva_HNL
+2001/02,Liga,,1,NK Zagreb,NK Zagreb,30,20,7,3,71,24,67,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,2,Hajduk Split,Hajduk Split,30,20,5,5,61,28,65,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,3,Dinamo Zagreb,Dinamo Zagreb,30,18,5,7,58,30,59,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,4,Varteks,Varaždin,30,17,6,7,58,40,57,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,5,Rijeka,Rijeka,30,15,6,9,46,37,51,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,6,Slaven Belupo,Slaven Belupo,30,11,9,10,34,36,42,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,7,Pomorac,Pomorac,30,12,4,14,36,41,40,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,8,Osijek,Osijek,30,11,4,15,45,48,37,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,9,Zadar,Zadar,30,9,9,12,43,47,36,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,10,Cibalia,Cibalia,30,9,9,12,34,37,36,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,11,Šibenik,Šibenik,30,10,6,14,33,36,36,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,12,Kamen Ingrad,Kamen Ingrad,30,9,8,13,28,46,35,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,13,Hrvatski Dragovoljac,Hrvatski Dragovoljac,30,9,7,14,34,45,34,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,14,Čakovec,Čakovec,30,9,5,16,31,44,32,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,15,Marsonia,Marsonia,30,8,6,16,37,46,30,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,16,TŠK Topolovac,TŠK Topolovac,30,4,2,24,31,95,14,https://en.wikipedia.org/wiki/2001–02_Prva_HNL
+2001/02,Liga,,1,Zagreb,NK Zagreb,30,20,7,3,71,24,67,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,2,Hajduk (Split),Hajduk Split,30,20,5,5,61,28,65,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,3,Dinamo (Zagreb),Dinamo Zagreb,30,18,5,7,58,30,59,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,4,Varteks (Varazdin),Varaždin,30,17,6,7,58,40,57,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,5,Rijeka,Rijeka,30,15,6,9,46,37,51,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,6,Slaven Belupo (Koprivnica),Slaven Belupo,30,11,9,10,34,36,42,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,7,Pomorac (Kostrena),Pomorac,30,12,4,14,36,41,40,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,8,Osijek,Osijek,30,11,4,15,45,48,37,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,9,Zadar,Zadar,30,9,9,12,43,47,36,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,10,Cibalia (Vinkovci),Cibalia,30,9,9,12,34,37,36,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,11,Sibenik,Šibenik,30,10,6,14,33,36,36,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,12,Kamen Ingrad (Velika),Kamen Ingrad,30,9,8,13,28,46,35,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,13,Hrvatski dragovoljac (Zagreb),Hrvatski Dragovoljac,30,9,7,14,34,45,34,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,14,Cakovec,Čakovec,30,9,5,16,31,44,32,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,15,Marsonia (Slavonski Brod),Marsonia,30,8,6,16,37,46,30,https://www.rsssf.org/tablesk/kroa02.html
+2001/02,Liga,,16,TSK (Topolovac),TŠK Topolovac,30,4,2,24,31,95,14,https://www.rsssf.org/tablesk/kroa02.html
+2002/03,Fase regular,,1,Dinamo Zagreb,Dinamo Zagreb,22,18,3,1,51,17,57,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,2,Hajduk Split,Hajduk Split,22,16,2,4,42,14,50,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,3,Varteks,Varaždin,22,15,0,7,40,21,45,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,4,Cibalia,Cibalia,22,9,5,8,28,28,32,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,5,Kamen Ingrad,Kamen Ingrad,22,7,9,6,23,22,30,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,6,NK Zagreb,NK Zagreb,22,8,6,8,28,30,30,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,7,Slaven Belupo,Slaven Belupo,22,9,2,11,24,26,29,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,8,Osijek,Osijek,22,6,5,11,21,39,23,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,9,Zadar,Zadar,22,5,6,11,21,40,21,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,10,Rijeka,Rijeka,22,5,3,14,23,33,18,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,11,Pomorac,Pomorac,22,3,8,11,26,41,17,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,12,Šibenik,Šibenik,22,4,5,13,23,39,17,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Fase regular,,1,Dinamo (Zagreb),Dinamo Zagreb,22,18,3,1,51,17,57,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,2,Hajduk (Split),Hajduk Split,22,16,2,4,42,14,50,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,3,Varteks (Varazdin),Varaždin,22,15,0,7,40,21,45,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,4,Cibalia (Vinkovci),Cibalia,22,9,5,8,28,28,32,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,5,Kamen Ingrad (Velika),Kamen Ingrad,22,7,9,6,23,22,30,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,6,Zagreb,NK Zagreb,22,8,6,8,28,30,30,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,7,Slaven Belupo (Koprivnica),Slaven Belupo,22,9,2,11,24,26,29,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,8,Osijek,Osijek,22,6,5,11,21,39,23,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,9,Zadar,Zadar,22,5,6,11,21,40,21,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,10,Rijeka,Rijeka,22,5,3,14,23,33,18,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,11,Pomorac (Kostrena),Pomorac,22,3,8,11,26,41,17,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Fase regular,,12,Sibenik,Šibenik,22,4,5,13,23,39,17,https://www.rsssf.org/tablesk/kroa03.html
+2002/03,Grupo do título,,1,Dinamo Zagreb,Dinamo Zagreb,32,25,3,4,76,27,78,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo do título,,2,Hajduk Split,Hajduk Split,32,22,4,6,56,22,70,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo do título,,3,Varteks,Varaždin,32,18,3,11,52,38,57,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo do título,,4,Kamen Ingrad,Kamen Ingrad,32,11,11,10,34,34,44,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo do título,,5,Cibalia,Cibalia,32,12,7,13,39,44,43,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo do título,,6,NK Zagreb,NK Zagreb,32,9,9,14,40,52,36,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo de rebaixamento,,1,Slaven Belupo,Slaven Belupo,32,12,4,16,37,36,40,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo de rebaixamento,,2,Osijek,Osijek,32,10,9,13,32,51,39,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo de rebaixamento,,3,Rijeka,Rijeka,32,9,6,17,40,41,33,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo de rebaixamento,,4,Zadar,Zadar,32,9,6,17,36,71,33,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo de rebaixamento,,5,Pomorac,Pomorac,32,7,11,14,42,52,32,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2002/03,Grupo de rebaixamento,,6,Šibenik,Šibenik,32,8,7,17,37,53,31,https://en.wikipedia.org/wiki/2002–03_Prva_HNL
+2003/04,Fase regular,,1,Hajduk Split,Hajduk Split,22,18,1,3,46,18,55,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,2,Dinamo Zagreb,Dinamo Zagreb,22,15,5,2,47,16,50,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,3,Rijeka,Rijeka,22,8,7,7,26,25,31,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,4,Osijek,Osijek,22,8,5,9,36,40,29,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,5,Varteks,Varaždin,22,7,8,7,21,25,29,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,6,Zadar,Zadar,22,7,7,8,37,44,28,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,7,Kamen Ingrad,Kamen Ingrad,22,8,4,10,32,27,28,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,8,Inter Zaprešić,Inter Zaprešić,22,6,9,7,22,23,27,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,9,Slaven Belupo,Slaven Belupo,22,6,8,8,22,27,26,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,10,Cibalia,Cibalia,22,5,5,12,25,35,20,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,11,NK Zagreb,NK Zagreb,22,3,10,9,21,32,19,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,12,Marsonia,Marsonia,22,4,5,13,25,48,17,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Fase regular,,1,Hajduk (Split),Hajduk Split,22,18,1,3,46,18,55,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,2,Dinamo (Zagreb),Dinamo Zagreb,22,15,5,2,47,16,50,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,3,Rijeka,Rijeka,22,8,7,7,26,25,31,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,4,Osijek,Osijek,22,8,5,9,36,40,29,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,5,Varteks (Varazdin),Varaždin,22,7,8,7,21,25,29,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,6,Zadar,Zadar,22,7,7,8,37,44,28,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,7,Kamen Ingrad (Velika),Kamen Ingrad,22,8,4,10,32,27,28,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,8,Inker (Zapresic),Inter Zaprešić,22,6,9,7,22,23,27,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,9,Slaven Belupo (Koprivnica),Slaven Belupo,22,6,8,8,22,27,26,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,10,Cibalia (Vinkovci),Cibalia,22,5,5,12,25,35,20,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,11,Zagreb,NK Zagreb,22,3,10,9,21,32,19,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Fase regular,,12,Marsonia Slavonski Brod,Marsonia,22,4,5,13,25,48,17,https://www.rsssf.org/tablesk/kroa04.html
+2003/04,Grupo do título,,1,Hajduk Split,Hajduk Split,32,25,3,4,63,24,78,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo do título,,2,Dinamo Zagreb,Dinamo Zagreb,32,23,7,2,77,25,76,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo do título,,3,Rijeka,Rijeka,32,11,9,12,36,41,42,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo do título,,4,Osijek,Osijek,32,11,6,15,50,57,39,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo do título,,5,Varteks,Varaždin,32,9,11,12,33,42,38,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo do título,,6,Zadar,Zadar,32,7,11,14,46,71,32,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo de rebaixamento,,1,Kamen Ingrad,Kamen Ingrad,32,13,7,12,45,36,46,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo de rebaixamento,,2,Inter Zaprešić,Inter Zaprešić,32,11,9,12,40,38,42,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo de rebaixamento,,3,Slaven Belupo,Slaven Belupo,32,10,10,12,37,39,40,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo de rebaixamento,,4,NK Zagreb,NK Zagreb,32,8,12,12,33,41,36,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo de rebaixamento,,5,Cibalia,Cibalia,32,8,7,17,39,53,31,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2003/04,Grupo de rebaixamento,,6,Marsonia,Marsonia,32,5,10,17,32,64,25,https://en.wikipedia.org/wiki/2003–04_Prva_HNL
+2004/05,Fase regular,,1,Hajduk Split,Hajduk Split,22,13,3,6,39,23,42,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,2,Rijeka,Rijeka,22,10,8,4,37,23,38,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,3,Slaven Belupo,Slaven Belupo,22,11,4,7,29,25,37,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,4,Inter Zaprešić,Inter Zaprešić,22,10,5,7,25,22,35,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,5,Varteks,Varaždin,22,11,1,10,39,30,34,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,6,NK Zagreb,NK Zagreb,22,10,3,9,27,24,33,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,7,Dinamo Zagreb,Dinamo Zagreb,22,9,6,7,38,30,33,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,8,Kamen Ingrad,Kamen Ingrad,22,10,2,10,30,28,32,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,9,Osijek,Osijek,22,7,9,6,29,32,30,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,10,Pula 1856,Istra 1961,22,6,8,8,21,23,26,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,11,Zadar,Zadar,22,5,1,16,25,55,16,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,12,Međimurje,Međimurje,22,3,4,15,18,42,13,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Fase regular,,1,Hajduk (Split),Hajduk Split,22,13,3,6,39,23,42,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,2,Rijeka,Rijeka,22,10,8,4,37,23,38,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,3,Slaven Belupo (Koprivnica),Slaven Belupo,22,11,4,7,29,25,37,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,4,Inter Zapreic,Inter Zaprešić,22,10,5,7,25,22,35,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,5,Varteks (Varazdin),Varaždin,22,11,1,10,39,30,34,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,6,Zagreb,NK Zagreb,22,10,3,9,27,24,33,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,7,Dinamo (Zagreb),Dinamo Zagreb,22,9,6,7,38,30,33,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,8,Kamen Ingrad (Velika),Kamen Ingrad,22,10,2,10,30,28,32,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,9,Osijek,Osijek,22,7,9,6,29,32,30,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,10,Pula 1856,Istra 1961,22,6,8,8,21,23,26,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,11,Zadar,Zadar,22,5,1,16,25,55,16,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Fase regular,,12,Medimurje (Cakovec),Međimurje,22,3,4,15,18,42,13,https://www.rsssf.org/tablesk/kroa05.html
+2004/05,Grupo do título,,1,Hajduk Split,Hajduk Split,32,16,8,8,58,33,56,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo do título,,2,Inter Zaprešić,Inter Zaprešić,32,15,9,8,44,39,54,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo do título,,3,NK Zagreb,NK Zagreb,32,15,5,12,50,42,50,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo do título,,4,Rijeka,Rijeka,32,11,14,7,52,40,47,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo do título,,5,Varteks,Varaždin,32,14,3,15,53,50,45,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo do título,,6,Slaven Belupo,Slaven Belupo,32,12,9,11,37,41,45,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo de rebaixamento,,1,Dinamo Zagreb,Dinamo Zagreb,32,12,11,9,55,37,47,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo de rebaixamento,,2,Osijek,Osijek,32,9,14,9,41,45,41,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo de rebaixamento,,3,Kamen Ingrad,Kamen Ingrad,32,12,5,15,36,39,41,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo de rebaixamento,,4,Pula 1856,Istra 1961,32,7,14,11,28,31,35,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo de rebaixamento,,5,Međimurje,Međimurje,32,9,6,17,29,52,33,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2004/05,Grupo de rebaixamento,,6,Zadar,Zadar,32,10,2,20,36,70,32,https://en.wikipedia.org/wiki/2004–05_Prva_HNL
+2005/06,Fase regular,,1,Dinamo Zagreb,Dinamo Zagreb,22,18,2,2,61,11,56,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,2,Rijeka,Rijeka,22,14,3,5,42,28,45,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,3,Osijek,Osijek,22,10,4,8,25,32,34,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,4,Varteks,Varaždin,22,10,1,11,34,35,31,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,5,Hajduk Split,Hajduk Split,22,7,8,7,28,21,29,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,6,Kamen Ingrad,Kamen Ingrad,22,8,5,9,26,30,29,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,7,Pula Staro Češko,Istra 1961,22,8,4,10,29,26,28,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,8,NK Zagreb,NK Zagreb,22,8,3,11,19,27,27,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,9,Cibalia,Cibalia,22,7,5,10,24,35,26,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,10,Slaven Belupo,Slaven Belupo,22,5,7,10,29,38,22,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,11,Inter Zaprešić,Inter Zaprešić,22,6,4,12,17,34,22,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,12,Međimurje,Međimurje,22,5,6,11,26,43,21,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Fase regular,,1,Dinamo Zagreb,Dinamo Zagreb,22,18,2,2,61,11,56,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,2,NK Rijeka,Rijeka,22,14,3,5,42,28,45,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,3,NK Osijek,Osijek,22,10,4,8,25,32,34,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,4,Varteks Varadin,Varaždin,22,10,1,11,34,35,31,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,5,Hajduk Split,Hajduk Split,22,7,8,7,28,21,29,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,6,Kamen Ingrad Velika,Kamen Ingrad,22,8,5,9,26,30,29,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,7,Pula Staro ceko,Istra 1961,22,8,4,10,29,26,28,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,8,NK Zagreb,NK Zagreb,22,8,3,11,19,27,27,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,9,Cibalia Vinkovci,Cibalia,22,7,5,10,24,35,26,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,10,Slaven Belupo Koprivnica,Slaven Belupo,22,5,7,10,29,38,22,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,11,Inter Zapreic,Inter Zaprešić,22,6,4,12,17,34,22,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Fase regular,,12,Medimurje Cakovec,Međimurje,22,5,6,11,26,43,21,https://www.rsssf.org/tablesk/kroa06.html
+2005/06,Grupo do título,,1,Dinamo Zagreb,Dinamo Zagreb,32,24,4,4,78,21,76,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo do título,,2,Rijeka,Rijeka,32,20,5,7,61,36,65,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo do título,,3,Varteks,Varaždin,32,15,2,15,51,48,47,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo do título,,4,Osijek,Osijek,32,13,5,14,31,48,44,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo do título,,5,Hajduk Split,Hajduk Split,32,10,10,12,40,35,40,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo do título,,6,Kamen Ingrad,Kamen Ingrad,32,11,5,16,33,47,38,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo de rebaixamento,,1,Pula Staro Češko,Istra 1961,32,13,6,13,44,36,45,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo de rebaixamento,,2,Slaven Belupo,Slaven Belupo,32,10,11,11,46,48,41,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo de rebaixamento,,3,Cibalia,Cibalia,32,9,10,13,33,47,37,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo de rebaixamento,,4,NK Zagreb,NK Zagreb,32,11,4,17,26,43,37,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo de rebaixamento,,5,Međimurje,Međimurje,32,9,9,14,40,51,36,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2005/06,Grupo de rebaixamento,,6,Inter Zaprešić,Inter Zaprešić,32,8,7,17,30,53,31,https://en.wikipedia.org/wiki/2005–06_Prva_HNL
+2006/07,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,30,2,1,84,22,92,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,2,Hajduk Split,Hajduk Split,33,22,6,5,60,25,72,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,3,NK Zagreb,NK Zagreb,33,18,4,11,57,40,58,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,4,Šibenik,Šibenik,33,14,7,12,50,47,49,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,5,Slaven Belupo,Slaven Belupo,33,14,7,12,40,37,49,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,6,Osijek,Osijek,33,11,10,12,42,45,43,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,7,Rijeka,Rijeka,33,12,6,15,51,53,42,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,8,Varteks,Varaždin,33,12,6,15,49,62,42,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,9,Međimurje,Međimurje,33,11,4,18,40,60,37,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,10,Cibalia,Cibalia,33,9,5,19,33,53,32,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,11,Pula,Istra 1961,33,6,11,16,28,40,29,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,12,Kamen Ingrad,Kamen Ingrad,33,3,4,26,27,77,11,https://en.wikipedia.org/wiki/2006–07_Prva_HNL
+2006/07,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,30,2,1,84,22,92,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,2,Hajduk Split,Hajduk Split,33,22,6,5,60,25,72,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,3,NK Zagreb,NK Zagreb,33,18,4,11,57,40,58,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,4,NK Šibenik,Šibenik,33,14,7,12,50,47,49,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,5,Slaven Belupo Koprivnica,Slaven Belupo,33,14,7,12,40,37,49,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,6,NK Osijek,Osijek,33,11,10,12,42,45,43,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,7,NK Rijeka,Rijeka,33,12,6,15,51,53,42,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,8,Varteks Varaždin,Varaždin,33,12,6,15,49,62,42,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,9,Međimurje Čakovec,Međimurje,33,11,4,18,40,60,37,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,10,Cibalia Vinkovci,Cibalia,33,9,5,19,33,53,32,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,11,Pula Staro češko,Istra 1961,33,6,11,16,28,40,29,https://www.rsssf.org/tablesk/kroa07.html
+2006/07,Liga,,12,Kamen Ingrad Velika,Kamen Ingrad,33,3,4,26,27,77,13,https://www.rsssf.org/tablesk/kroa07.html
+2007/08,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,26,4,3,91,34,82,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,2,Slaven Belupo,Slaven Belupo,33,16,6,11,45,29,54,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,3,Osijek,Osijek,33,16,6,11,43,34,54,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,4,Rijeka,Rijeka,33,14,11,8,53,41,53,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,5,Hajduk Split,Hajduk Split,33,14,10,9,57,41,52,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,6,NK Zagreb,NK Zagreb,33,11,11,11,51,40,44,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,7,Varteks,Varaždin,33,11,7,15,46,53,40,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,8,Cibalia,Cibalia,33,11,7,15,40,48,40,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,9,Zadar,Zadar,33,11,7,15,49,61,40,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,10,Šibenik,Šibenik,33,9,12,12,34,52,39,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,11,Inter Zaprešić,Inter Zaprešić,33,8,9,16,27,59,33,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,12,Međimurje,Međimurje,33,3,6,24,37,81,15,https://en.wikipedia.org/wiki/2007–08_Prva_HNL
+2007/08,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,26,4,3,91,34,82,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,2,Slaven Belupo Koprivnica,Slaven Belupo,33,16,6,11,45,29,54,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,3,NK Osijek,Osijek,33,16,6,11,43,34,54,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,4,NK Rijeka,Rijeka,33,14,11,8,53,41,53,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,5,Hajduk Split,Hajduk Split,33,14,10,9,57,41,52,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,6,NK Zagreb,NK Zagreb,33,11,11,11,51,40,44,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,7,Varteks Varaždin,Varaždin,33,11,7,15,46,53,40,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,8,Cibalia Vinkovci,Cibalia,33,11,7,15,40,48,40,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,9,NK Zadar,Zadar,33,11,7,15,49,61,40,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,10,NK Šibenik,Šibenik,33,9,12,12,34,52,39,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,11,Inter Zaprešic,Inter Zaprešić,33,8,9,16,27,59,33,https://www.rsssf.org/tablesk/kroa08.html
+2007/08,Liga,,12,Međimurje Čakovec,Međimurje,33,3,6,24,37,81,15,https://www.rsssf.org/tablesk/kroa08.html
+2008/09,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,23,5,5,71,26,74,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,2,Hajduk Split,Hajduk Split,33,21,5,7,59,25,68,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,3,Rijeka,Rijeka,33,17,5,11,50,44,56,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,4,Slaven Belupo,Slaven Belupo,33,16,7,10,46,39,55,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,5,NK Zagreb,NK Zagreb,33,13,8,12,38,39,47,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,6,Šibenik,Šibenik,33,13,7,13,44,35,46,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,7,Osijek,Osijek,33,10,11,12,40,41,41,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,8,Cibalia,Cibalia,33,10,8,15,33,53,38,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,9,Inter Zaprešić,Inter Zaprešić,33,9,9,15,41,50,36,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,10,Varteks,Varaždin,33,10,5,18,41,55,35,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,11,Zadar,Zadar,33,7,8,18,28,49,29,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,12,Croatia Sesvete,Croatia Sesvete,33,6,8,19,31,66,25,https://en.wikipedia.org/wiki/2008–09_Prva_HNL
+2008/09,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,23,5,5,71,26,74,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,2,Hajduk Split,Hajduk Split,33,21,5,7,59,25,68,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,3,NK Rijeka,Rijeka,33,17,5,11,50,44,56,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,4,Slaven Belupo Koprivnica,Slaven Belupo,33,16,7,10,46,39,55,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,5,NK Zagreb,NK Zagreb,33,13,8,12,38,39,47,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,6,NK Šibenik,Šibenik,33,13,7,13,44,35,46,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,7,NK Osijek,Osijek,33,10,11,12,40,41,41,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,8,Cibalia Vinkovci,Cibalia,33,10,8,15,33,53,38,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,9,Inter Zaprešic,Inter Zaprešić,33,9,9,15,41,50,36,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,10,Varteks Varaždin,Varaždin,33,10,5,18,41,55,35,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,11,NK Zadar,Zadar,33,7,8,18,28,49,29,https://www.rsssf.org/tablesk/kroa09.html
+2008/09,Liga,,12,Croatia Sesvete,Croatia Sesvete,33,6,8,19,31,66,25,https://www.rsssf.org/tablesk/kroa09.html
+2009/10,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,30,18,8,4,70,20,62,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,2,Hajduk Split,Hajduk Split,30,17,7,6,50,21,58,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,3,Cibalia,Cibalia,30,16,9,5,46,20,57,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,4,Šibenik,Šibenik,30,14,8,8,34,37,50,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,5,Osijek,Osijek,30,13,8,9,49,36,47,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,6,Karlovac,Karlovac,30,12,11,7,32,23,47,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,7,Slaven Belupo,Slaven Belupo,30,11,10,9,44,45,43,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,8,Lokomotiva,Lokomotiva Zagreb,30,12,6,12,35,38,42,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,9,Rijeka,Rijeka,30,10,10,10,49,44,40,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,10,Varteks,Varaždin,30,9,9,12,36,43,36,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,11,Istra 1961,Istra 1961,30,9,8,13,31,40,35,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,12,Zadar,Zadar,30,9,7,14,27,41,34,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,13,Inter Zaprešić,Inter Zaprešić,30,10,3,17,36,50,33,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,14,NK Zagreb,NK Zagreb,30,9,6,15,43,49,33,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,15,Međimurje,Međimurje,30,8,5,17,37,61,29,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,16,Croatia Sesvete,Croatia Sesvete,30,3,5,22,30,81,14,https://en.wikipedia.org/wiki/2009–10_Prva_HNL
+2009/10,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,30,18,8,4,70,20,62,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,2,Hajduk Split,Hajduk Split,30,17,7,6,50,21,58,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,3,Cibalia Vinkovci,Cibalia,30,16,9,5,46,20,57,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,4,NK Šibenik,Šibenik,30,14,8,8,34,37,50,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,5,NK Osijek,Osijek,30,13,8,9,49,36,47,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,6,NK Karlovac,Karlovac,30,12,11,7,32,23,47,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,30,11,10,9,44,45,43,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,8,Lokomotiva Zagreb,Lokomotiva Zagreb,30,12,6,12,35,38,42,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,9,NK Rijeka,Rijeka,30,10,10,10,49,44,40,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,10,Varteks Varaždin,Varaždin,30,9,9,12,36,43,36,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,11,Istra 1961 Pula,Istra 1961,30,9,8,13,31,40,35,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,12,NK Zadar,Zadar,30,9,7,14,27,41,34,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,13,Inter Zaprešic,Inter Zaprešić,30,10,3,17,36,50,33,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,14,NK Zagreb,NK Zagreb,30,9,6,15,43,49,33,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,15,Međimurje Čakovec,Međimurje,30,8,5,17,37,61,29,https://www.rsssf.org/tablesk/kroa2010.html
+2009/10,Liga,,16,Croatia Sesvete,Croatia Sesvete,30,3,5,22,30,81,14,https://www.rsssf.org/tablesk/kroa2010.html
+2010/11,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,30,22,6,2,52,12,72,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,2,Hajduk Split,Hajduk Split,30,16,7,7,54,32,55,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,3,RNK Split,RNK Split,30,16,5,9,38,22,53,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,4,Cibalia,Cibalia,30,12,8,10,33,24,44,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,5,Inter Zaprešić,Inter Zaprešić,30,12,6,12,31,35,42,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,6,Karlovac,Karlovac,30,11,8,11,25,27,41,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,7,Slaven Belupo,Slaven Belupo,30,10,10,10,34,30,40,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,8,Osijek,Osijek,30,9,12,9,31,29,39,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,9,Rijeka,Rijeka,30,9,12,9,29,35,39,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,10,Zadar,Zadar,30,11,5,14,31,34,38,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,11,Varaždin,Varaždin,30,9,9,12,32,38,36,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,12,Šibenik,Šibenik,30,8,11,11,37,38,35,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,13,NK Zagreb,NK Zagreb,30,9,8,13,32,39,35,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,14,Lokomotiva,Lokomotiva Zagreb,30,8,9,13,24,37,33,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,15,Istra 1961,Istra 1961,30,9,4,17,24,44,31,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,16,Hrvatski Dragovoljac,Hrvatski Dragovoljac,30,5,8,17,24,55,23,https://en.wikipedia.org/wiki/2010–11_Prva_HNL
+2010/11,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,30,22,6,2,52,12,72,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,2,Hajduk Split,Hajduk Split,30,16,7,7,54,32,55,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,3,Radnički Split,RNK Split,30,16,5,9,38,22,53,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,4,Cibalia Vinkovci,Cibalia,30,12,8,10,33,24,44,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,5,Inter Zaprešić,Inter Zaprešić,30,12,6,12,31,35,42,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,6,Karlovac,Karlovac,30,11,8,11,25,27,41,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,30,10,10,10,34,30,40,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,8,Osijek,Osijek,30,9,12,9,31,29,39,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,9,Rijeka,Rijeka,30,9,12,9,29,35,39,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,10,Zadar,Zadar,30,11,5,14,30,34,38,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,11,Varaždin,Varaždin,30,9,9,12,32,37,36,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,12,Šibenik,Šibenik,30,8,11,11,37,38,35,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,13,Zagreb,NK Zagreb,30,9,8,13,32,39,35,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,14,Lokomotiva Zagreb,Lokomotiva Zagreb,30,8,9,13,24,37,33,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,15,Istra 1961 Pula,Istra 1961,30,9,4,17,24,44,31,https://www.rsssf.org/tablesk/kroa2011.html
+2010/11,Liga,,16,Hrvatski dragovoljac Zagreb,Hrvatski Dragovoljac,30,5,8,17,24,55,23,https://www.rsssf.org/tablesk/kroa2011.html
+2011/12,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,30,23,6,1,73,11,75,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,2,Hajduk Split,Hajduk Split,30,16,6,8,50,24,54,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,3,Slaven Belupo,Slaven Belupo,30,14,10,6,41,27,52,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,4,RNK Split,RNK Split,30,14,8,8,43,32,50,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,5,Cibalia,Cibalia,30,13,6,11,35,35,45,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,6,NK Zagreb,NK Zagreb,30,13,6,11,36,42,45,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,7,Lokomotiva,Lokomotiva Zagreb,30,12,8,10,33,33,44,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,8,Osijek,Osijek,30,11,10,9,45,38,43,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,9,Istra 1961,Istra 1961,30,11,9,10,35,33,42,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,10,Zadar,Zadar,30,11,7,12,29,44,40,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,11,Inter Zaprešić,Inter Zaprešić,30,11,5,14,33,33,38,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,12,Rijeka,Rijeka,30,9,11,10,29,29,38,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,13,Lučko,Lučko,30,6,13,11,29,36,31,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,14,Šibenik,Šibenik,30,6,9,15,27,39,27,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,15,Karlovac,Karlovac,30,6,7,17,25,53,24,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,16,Varaždin,Varaždin,24,2,3,19,16,52,8,https://en.wikipedia.org/wiki/2011–12_Prva_HNL
+2011/12,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,30,23,6,1,73,11,75,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,2,Hajduk Split,Hajduk Split,30,16,6,8,50,24,54,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,3,Slaven Belupo Koprivnica,Slaven Belupo,30,14,10,6,41,27,52,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,4,Radnički Split,RNK Split,30,14,8,8,43,32,50,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,5,Cibalia Vinkovci,Cibalia,30,13,6,11,35,35,45,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,6,Zagreb,NK Zagreb,30,13,6,11,36,42,45,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,7,Lokomotiva Zagreb,Lokomotiva Zagreb,30,12,8,10,33,33,44,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,8,Osijek,Osijek,30,11,10,9,45,38,43,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,9,Istra 1961 Pula,Istra 1961,30,11,9,10,35,33,42,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,10,Zadar,Zadar,30,11,7,12,29,44,40,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,11,Inter Zaprešić,Inter Zaprešić,30,11,5,14,33,33,38,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,12,Rijeka,Rijeka,30,9,11,10,29,29,38,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,13,Lučko,Lučko,30,6,13,11,29,36,31,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,14,Šibenik,Šibenik,30,6,9,15,27,39,27,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,15,Karlovac,Karlovac,30,6,7,17,25,53,24,https://www.rsssf.org/tablesk/kroa2012.html
+2011/12,Liga,,16,Varaždin,Varaždin,30,2,3,25,16,70,8,https://www.rsssf.org/tablesk/kroa2012.html
+2012/13,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,24,5,4,68,20,77,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,2,Lokomotiva,Lokomotiva Zagreb,33,16,9,8,54,38,57,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,3,Rijeka,Rijeka,33,15,8,10,46,42,53,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,4,Hajduk Split,Hajduk Split,33,14,10,9,45,31,52,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,5,RNK Split,RNK Split,33,15,7,11,49,37,52,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,6,Istra 1961,Istra 1961,33,11,11,11,35,32,44,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,7,Osijek,Osijek,33,9,12,12,25,33,39,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,8,Slaven Belupo,Slaven Belupo,33,10,9,14,35,50,39,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,9,Zadar,Zadar,33,9,9,15,39,61,36,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,10,Inter Zaprešić,Inter Zaprešić,33,8,11,14,36,41,35,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,11,Cibalia,Cibalia,33,9,5,19,29,44,32,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,12,NK Zagreb,NK Zagreb,33,7,6,20,28,60,27,https://en.wikipedia.org/wiki/2012–13_Prva_HNL
+2012/13,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,33,24,5,4,68,20,77,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,2,Lokomotiva Zagreb,Lokomotiva Zagreb,33,16,9,8,54,38,57,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,3,Rijeka,Rijeka,33,15,8,10,46,42,53,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,4,Hajduk Split,Hajduk Split,33,14,10,9,45,31,52,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,5,Radnički Split,RNK Split,33,15,7,11,49,37,52,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,6,Istra 1961 Pula,Istra 1961,33,11,11,11,35,32,44,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,7,Osijek,Osijek,33,9,12,12,25,33,39,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,8,Slaven Belupo Koprivnica,Slaven Belupo,33,10,9,14,35,50,39,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,9,Zadar,Zadar,33,9,9,15,39,61,36,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,10,Inter Zaprešić,Inter Zaprešić,33,8,11,14,36,41,35,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,11,Cibalia Vinkovci,Cibalia,33,9,5,19,29,44,32,https://www.rsssf.org/tablesk/kroa2013.html
+2012/13,Liga,,12,Zagreb,NK Zagreb,33,7,6,20,28,60,27,https://www.rsssf.org/tablesk/kroa2013.html
+2013/14,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,6,4,83,26,84,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,2,Rijeka,Rijeka,36,21,10,5,72,35,73,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,3,Hajduk Split,Hajduk Split,36,17,11,8,58,44,62,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,4,RNK Split,RNK Split,36,14,10,12,41,41,52,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,5,Lokomotiva,Lokomotiva Zagreb,36,15,7,14,57,59,52,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,6,Istra 1961,Istra 1961,36,12,8,16,45,56,44,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,7,Zadar,Zadar,36,10,5,21,35,67,35,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,8,Osijek,Osijek,36,8,9,19,38,62,33,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,9,Slaven Belupo,Slaven Belupo,36,7,11,18,46,65,32,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,10,Hrvatski Dragovoljac,Hrvatski Dragovoljac,36,7,9,20,41,61,30,https://en.wikipedia.org/wiki/2013–14_Prva_HNL
+2013/14,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,6,4,83,26,84,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,2,Rijeka,Rijeka,36,21,10,5,72,35,73,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,3,Hajduk Split,Hajduk Split,36,17,11,8,58,44,62,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,4,Radnički Split,RNK Split,36,14,10,12,41,41,52,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,5,Lokomotiva Zagreb,Lokomotiva Zagreb,36,15,7,14,57,59,52,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,6,Istra 1961 Pula,Istra 1961,36,12,8,16,45,56,44,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,7,Zadar,Zadar,36,10,5,21,35,67,35,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,8,Osijek,Osijek,36,8,9,19,38,62,33,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,9,Slaven Belupo Koprivnica,Slaven Belupo,36,7,11,18,46,65,32,https://www.rsssf.org/tablesk/kroa2014.html
+2013/14,Liga,,10,Hrvatski dragovoljac Zagreb,Hrvatski Dragovoljac,36,7,9,20,41,61,30,https://www.rsssf.org/tablesk/kroa2014.html
+2014/15,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,10,0,85,21,88,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,2,Rijeka,Rijeka,36,22,9,5,76,29,75,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,3,Hajduk Split,Hajduk Split,36,15,8,13,59,56,50,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,4,Lokomotiva,Lokomotiva Zagreb,36,13,7,16,59,68,46,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,5,NK Zagreb,NK Zagreb,36,13,7,16,45,54,46,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,6,Slaven Belupo,Slaven Belupo,36,11,9,16,38,49,42,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,7,RNK Split,RNK Split,36,9,14,13,42,49,41,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,8,Osijek,Osijek,36,10,6,20,42,59,36,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,9,Istra 1961,Istra 1961,36,7,14,15,36,59,35,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,10,Zadar,Zadar,36,8,8,20,37,75,32,https://en.wikipedia.org/wiki/2014–15_Prva_HNL
+2014/15,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,10,0,85,21,88,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,2,Rijeka,Rijeka,36,22,9,5,76,29,75,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,3,Hajduk Split,Hajduk Split,36,15,8,13,59,56,50,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,4,Lokomotiva Zagreb,Lokomotiva Zagreb,36,13,7,16,59,68,46,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,5,Zagreb,NK Zagreb,36,13,7,16,45,54,46,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,6,Slaven Belupo Koprivnica,Slaven Belupo,36,11,9,16,38,49,42,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,7,Radnički Split,RNK Split,36,9,14,13,42,49,41,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,8,Osijek,Osijek,36,10,6,20,42,59,36,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,9,Istra 1961 Pula,Istra 1961,36,7,14,15,36,59,35,https://www.rsssf.org/tablesk/kroa2015.html
+2014/15,Liga,,10,Zadar,Zadar,36,8,8,20,37,75,32,https://www.rsssf.org/tablesk/kroa2015.html
+2015/16,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,7,3,67,19,85,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,2,Rijeka,Rijeka,36,21,14,1,56,20,77,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,3,Hajduk Split,Hajduk Split,36,17,10,9,46,28,61,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,4,Lokomotiva,Lokomotiva Zagreb,36,16,4,16,56,53,52,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,5,Inter Zaprešić,Inter Zaprešić,36,11,14,11,39,48,47,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,6,RNK Split,RNK Split,36,10,16,10,28,29,46,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,7,Slaven Belupo,Slaven Belupo,36,10,12,14,41,42,42,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,8,Osijek,Osijek,36,7,13,16,27,49,34,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,9,Istra 1961,Istra 1961,36,4,12,20,23,58,24,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,10,NK Zagreb,NK Zagreb,36,3,8,25,27,64,17,https://en.wikipedia.org/wiki/2015–16_Croatian_First_Football_League
+2015/16,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,7,3,67,19,85,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,2,Rijeka,Rijeka,36,21,14,1,56,20,77,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,3,Hajduk Split,Hajduk Split,36,17,10,9,46,28,61,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,4,Lokomotiva Zagreb,Lokomotiva Zagreb,36,16,4,16,56,53,52,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,5,Inter Zaprešić,Inter Zaprešić,36,11,14,11,39,48,47,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,6,Radnički Split,RNK Split,36,10,16,10,28,29,46,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,10,12,14,41,42,42,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,8,Osijek,Osijek,36,7,13,16,27,49,34,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,9,Istra 1961 Pula,Istra 1961,36,4,12,20,23,58,24,https://www.rsssf.org/tablesk/kroa2016.html
+2015/16,Liga,,10,Zagreb,NK Zagreb,36,3,8,25,27,64,17,https://www.rsssf.org/tablesk/kroa2016.html
+2016/17,Liga,,1,Rijeka,Rijeka,36,27,7,2,71,23,88,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,2,Dinamo Zagreb,Dinamo Zagreb,36,27,5,4,68,24,86,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,3,Hajduk Split,Hajduk Split,36,20,9,7,70,31,69,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,4,Osijek,Osijek,36,20,6,10,52,37,66,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,5,Lokomotiva,Lokomotiva Zagreb,36,12,8,16,41,38,44,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,6,Istra 1961,Istra 1961,36,10,9,17,33,49,39,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,7,Slaven Belupo,Slaven Belupo,36,9,11,16,36,45,38,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,8,Inter Zaprešić,Inter Zaprešić,36,5,13,18,26,57,28,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,9,Cibalia,Cibalia,36,4,9,23,26,79,21,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,10,RNK Split,RNK Split,36,3,9,24,12,52,18,https://en.wikipedia.org/wiki/2016–17_Croatian_First_Football_League
+2016/17,Liga,,1,Rijeka,Rijeka,36,27,7,2,71,23,88,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,2,Dinamo Zagreb,Dinamo Zagreb,36,27,5,4,68,24,86,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,3,Hajduk Split,Hajduk Split,36,20,9,7,70,31,69,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,4,Osijek,Osijek,36,20,6,10,52,37,66,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,5,Lokomotiva Zagreb,Lokomotiva Zagreb,36,12,8,16,41,38,44,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,6,Istra 1961 Pula,Istra 1961,36,10,9,17,33,49,39,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,9,11,16,36,45,38,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,8,Inter Zaprešić,Inter Zaprešić,36,5,13,18,26,57,28,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,9,Cibalia Vinkovci,Cibalia,36,4,9,23,26,79,21,https://www.rsssf.org/tablesk/kroa2017.html
+2016/17,Liga,,10,Radnički Split,RNK Split,36,3,9,24,12,52,18,https://www.rsssf.org/tablesk/kroa2017.html
+2017/18,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,22,7,7,68,34,73,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,2,Rijeka,Rijeka,36,22,4,10,75,32,70,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,3,Hajduk Split,Hajduk Split,36,19,9,8,70,38,66,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,4,Osijek,Osijek,36,14,14,8,53,38,56,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,5,Lokomotiva,Lokomotiva Zagreb,36,14,9,13,47,48,51,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,6,Slaven Belupo,Slaven Belupo,36,11,10,15,35,45,43,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,7,Inter Zaprešić,Inter Zaprešić,36,11,10,15,43,64,43,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,8,Rudeš,Rudeš,36,10,10,16,41,62,40,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,9,Istra 1961,Istra 1961,36,6,9,21,28,60,27,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,10,Cibalia,Cibalia,36,6,8,22,36,75,26,https://en.wikipedia.org/wiki/2017–18_Croatian_First_Football_League
+2017/18,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,22,7,7,68,34,73,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,2,Rijeka,Rijeka,36,22,4,10,75,32,70,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,3,Hajduk Split,Hajduk Split,36,19,9,8,70,38,66,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,4,Osijek,Osijek,36,14,14,8,53,38,56,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,5,Lokomotiva Zagreb,Lokomotiva Zagreb,36,14,9,13,47,48,51,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,6,Slaven Belupo Koprivnica,Slaven Belupo,36,11,10,15,35,45,43,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,7,Inter Zaprešić,Inter Zaprešić,36,11,10,15,43,64,43,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,8,Rudeš Zagreb,Rudeš,36,10,10,16,41,62,40,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,9,Istra 1961 Pula,Istra 1961,36,6,9,21,28,60,27,https://www.rsssf.org/tablesk/kroa2018.html
+2017/18,Liga,,10,Cibalia Vinkovci,Cibalia,36,6,8,22,36,75,26,https://www.rsssf.org/tablesk/kroa2018.html
+2018/19,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,29,5,2,74,20,92,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,2,Rijeka,Rijeka,36,19,10,7,70,36,67,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,3,Osijek,Osijek,36,18,8,10,61,36,62,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,4,Hajduk Split,Hajduk Split,36,17,11,8,59,39,62,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,5,Gorica,Gorica,36,17,8,11,57,46,59,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,6,Lokomotiva,Lokomotiva Zagreb,36,13,10,13,51,43,49,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,7,Slaven Belupo,Slaven Belupo,36,7,16,13,41,53,37,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,8,Inter Zaprešić,Inter Zaprešić,36,9,4,23,40,84,31,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,9,Istra 1961,Istra 1961,36,6,7,23,31,73,25,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,10,Rudeš,Rudeš,36,3,5,28,26,80,14,https://en.wikipedia.org/wiki/2018–19_Croatian_First_Football_League
+2018/19,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,29,5,2,74,20,92,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,2,Rijeka,Rijeka,36,19,10,7,70,36,67,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,3,Osijek,Osijek,36,18,8,10,61,36,62,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,4,Hajduk Split,Hajduk Split,36,17,11,8,59,39,62,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,5,Gorica,Gorica,36,17,8,11,57,46,59,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,6,Lokomotiva Zagreb,Lokomotiva Zagreb,36,13,10,13,51,43,49,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,7,16,13,41,53,37,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,8,Inter Zaprešić,Inter Zaprešić,36,9,4,23,40,84,31,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,9,Istra 1961 Pula,Istra 1961,36,6,7,23,31,73,25,https://www.rsssf.org/tablesk/kroa2019.html
+2018/19,Liga,,10,Rudeš Zagreb,Rudeš,36,3,5,28,26,80,14,https://www.rsssf.org/tablesk/kroa2019.html
+2019/20,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,25,5,6,62,20,80,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,2,Lokomotiva,Lokomotiva Zagreb,36,19,8,9,57,38,65,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,3,Rijeka,Rijeka,36,19,7,10,58,42,64,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,4,Osijek,Osijek,36,17,11,8,47,29,62,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,5,Hajduk Split,Hajduk Split,36,18,6,12,60,41,60,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,6,Gorica,Gorica,36,12,13,11,44,48,49,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,7,Slaven Belupo,Slaven Belupo,36,10,9,17,34,51,39,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,8,Varaždin,Varaždin (2012),36,9,9,18,29,50,36,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,9,Istra 1961,Istra 1961,36,5,10,21,27,59,25,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,10,Inter Zaprešić,Inter Zaprešić,36,3,8,25,32,72,17,https://en.wikipedia.org/wiki/2019–20_Croatian_First_Football_League
+2019/20,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,25,5,6,62,20,80,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,2,Lokomotiva Zagreb,Lokomotiva Zagreb,36,19,8,9,57,38,65,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,3,Rijeka,Rijeka,36,19,7,10,58,42,64,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,4,Osijek,Osijek,36,17,11,8,47,29,62,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,5,Hajduk Split,Hajduk Split,36,18,6,12,60,41,60,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,6,Gorica,Gorica,36,12,13,11,44,48,49,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,10,9,17,34,51,39,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,8,Varaždin,Varaždin (2012),36,9,9,18,29,50,36,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,9,Istra 1961 Pula,Istra 1961,36,5,10,21,27,59,25,https://www.rsssf.org/tablesk/kroa2020.html
+2019/20,Liga,,10,Inter Zaprešić,Inter Zaprešić,36,3,8,25,32,72,17,https://www.rsssf.org/tablesk/kroa2020.html
+2020/21,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,7,3,84,28,85,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,2,Osijek,Osijek,36,23,8,5,59,25,77,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,3,Rijeka,Rijeka,36,18,7,11,51,46,61,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,4,Hajduk Split,Hajduk Split,36,18,6,12,48,37,60,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,5,Gorica,Gorica,36,17,8,11,60,47,59,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,6,Šibenik,Šibenik,36,9,8,19,32,47,35,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,7,Slaven Belupo,Slaven Belupo,36,7,13,16,36,53,34,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,8,Lokomotiva,Lokomotiva Zagreb,36,7,9,20,29,60,30,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,9,Istra 1961,Istra 1961,36,7,8,21,27,52,29,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,10,Varaždin,Varaždin (2012),36,6,10,20,30,61,28,https://en.wikipedia.org/wiki/2020–21_Croatian_First_Football_League
+2020/21,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,26,7,3,84,28,85,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,2,Osijek,Osijek,36,23,8,5,59,25,77,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,3,Rijeka,Rijeka,36,18,7,11,51,46,61,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,4,Hajduk Split,Hajduk Split,36,18,6,12,48,37,60,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,5,Gorica,Gorica,36,17,8,11,60,47,59,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,6,Šibenik,Šibenik,36,9,8,19,32,47,35,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,7,13,16,36,53,34,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,8,Lokomotiva Zagreb,Lokomotiva Zagreb,36,7,9,20,29,60,30,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,9,Istra 1961 Pula,Istra 1961,36,7,8,21,27,52,29,https://www.rsssf.org/tablesk/kroa2021.html
+2020/21,Liga,,10,Varaždin,Varaždin (2012),36,6,10,20,30,61,28,https://www.rsssf.org/tablesk/kroa2021.html
+2021/22,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,24,7,5,68,22,79,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,2,Hajduk Split,Hajduk Split,36,21,9,6,64,31,72,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,3,Osijek,Osijek,36,19,12,5,49,29,69,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,4,Rijeka,Rijeka,36,20,5,11,71,51,65,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,5,Lokomotiva,Lokomotiva Zagreb,36,12,13,11,55,50,49,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,6,Gorica,Gorica,36,12,9,15,43,50,45,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,7,Slaven Belupo,Slaven Belupo,36,9,9,18,35,54,36,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,8,Šibenik,Šibenik,36,9,5,22,46,75,32,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,9,Istra 1961,Istra 1961,36,7,10,19,42,67,31,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,10,Hrvatski Dragovoljac,Hrvatski Dragovoljac,36,4,7,25,31,75,19,https://en.wikipedia.org/wiki/2021–22_Croatian_First_Football_League
+2021/22,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,24,7,5,68,22,79,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,2,Hajduk Split,Hajduk Split,36,21,9,6,64,31,72,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,3,Osijek,Osijek,36,19,12,5,49,29,69,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,4,Rijeka,Rijeka,36,20,5,11,71,51,65,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,5,Lokomotiva Zagreb,Lokomotiva Zagreb,36,12,13,11,55,50,49,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,6,Gorica,Gorica,36,12,9,15,43,50,45,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,9,9,18,35,54,36,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,8,Šibenik,Šibenik,36,9,5,22,46,75,32,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,9,Istra 1961 Pula,Istra 1961,36,7,10,19,42,67,31,https://www.rsssf.org/tablesk/kroa2022.html
+2021/22,Liga,,10,Hrvatski dragovoljac Zagreb,Hrvatski Dragovoljac,36,4,7,25,31,75,19,https://www.rsssf.org/tablesk/kroa2022.html
+2022/23,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,24,9,3,81,28,81,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,2,Hajduk Split,Hajduk Split,36,21,8,7,65,41,71,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,3,Osijek,Osijek,36,13,11,12,46,41,50,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,4,Rijeka,Rijeka,36,14,7,15,44,44,49,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,5,Istra 1961,Istra 1961,36,11,13,12,36,38,46,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,6,Varaždin,Varaždin (2012),36,12,10,14,41,51,46,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,7,Lokomotiva,Lokomotiva Zagreb,36,11,10,15,45,50,43,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,8,Slaven Belupo,Slaven Belupo,36,10,13,13,27,46,43,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,9,Gorica,Gorica,36,7,11,18,36,50,32,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,10,Šibenik,Šibenik,36,5,12,19,24,56,27,https://en.wikipedia.org/wiki/2022–23_Croatian_Football_League
+2022/23,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,24,9,3,81,28,81,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,2,Hajduk Split,Hajduk Split,36,21,8,7,65,41,71,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,3,Osijek,Osijek,36,13,11,12,46,41,50,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,4,Rijeka,Rijeka,36,14,7,15,44,44,49,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,5,Istra 1961 Pula,Istra 1961,36,11,13,12,36,38,46,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,6,Varaždin,Varaždin (2012),36,12,10,14,41,51,46,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,7,Lokomotiva Zagreb,Lokomotiva Zagreb,36,11,10,15,45,50,43,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,8,Slaven Belupo Koprivnica,Slaven Belupo,36,10,13,13,27,46,43,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,9,Gorica,Gorica,36,7,11,18,36,50,32,https://www.rsssf.org/tablesk/kroa2023.html
+2022/23,Liga,,10,Šibenik,Šibenik,36,5,12,19,24,56,27,https://www.rsssf.org/tablesk/kroa2023.html
+2023/24,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,25,7,4,67,30,82,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,2,Rijeka,Rijeka,36,23,5,8,69,30,74,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,3,Hajduk Split,Hajduk Split,36,21,5,10,54,26,68,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,4,Osijek,Osijek,36,16,9,11,62,43,57,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,5,Lokomotiva,Lokomotiva Zagreb,36,12,15,9,52,45,51,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,6,Varaždin,Varaždin (2012),36,10,12,14,39,47,42,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,7,Gorica,Gorica,36,11,8,17,35,50,41,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,8,Istra 1961,Istra 1961,36,10,11,15,36,54,41,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,9,Slaven Belupo,Slaven Belupo,36,9,6,21,43,69,33,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,10,Rudeš,Rudeš,36,1,6,29,22,85,9,https://en.wikipedia.org/wiki/2023–24_Croatian_Football_League
+2023/24,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,25,7,4,67,30,82,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,2,Rijeka,Rijeka,36,23,5,8,69,30,74,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,3,Hajduk Split,Hajduk Split,36,21,5,10,54,26,68,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,4,Osijek,Osijek,36,16,9,11,62,43,57,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,5,Lokomotiva Zagreb,Lokomotiva Zagreb,36,12,15,9,52,45,51,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,6,Varaždin,Varaždin (2012),36,10,12,14,39,47,42,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,7,Gorica,Gorica,36,11,8,17,35,50,41,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,8,Istra 1961 Pula,Istra 1961,36,10,11,15,36,54,41,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,9,Slaven Belupo Koprivnica,Slaven Belupo,36,9,6,21,43,69,33,https://www.rsssf.org/tablesk/kroa2024.html
+2023/24,Liga,,10,Rudeš Zagreb,Rudeš,36,1,6,29,22,85,9,https://www.rsssf.org/tablesk/kroa2024.html
+2024/25,Liga,,1,Rijeka,Rijeka,36,18,11,7,49,21,65,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,2,Dinamo Zagreb,Dinamo Zagreb,36,19,8,9,69,41,65,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,3,Hajduk Split,Hajduk Split,36,17,12,7,49,34,63,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,4,Varaždin,Varaždin (2012),36,11,16,9,28,24,49,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,5,Slaven Belupo,Slaven Belupo,36,13,9,14,42,45,48,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,6,Istra 1961,Istra 1961,36,11,15,10,39,42,48,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,7,Osijek,Osijek,36,11,9,16,46,52,42,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,8,Lokomotiva,Lokomotiva Zagreb,36,10,9,17,45,54,39,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,9,Gorica,Gorica,36,9,10,17,29,51,37,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,10,Šibenik,Šibenik,36,7,9,20,28,60,30,https://en.wikipedia.org/wiki/2024–25_Croatian_Football_League
+2024/25,Liga,,1,Rijeka,Rijeka,36,18,11,7,49,21,65,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,2,Dinamo Zagreb,Dinamo Zagreb,36,19,8,9,69,41,65,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,3,Hajduk Split,Hajduk Split,36,17,12,7,49,34,63,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,4,Varaždin,Varaždin (2012),36,11,16,9,28,24,49,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,5,Slaven Belupo Koprivnica,Slaven Belupo,36,13,9,14,42,45,48,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,6,Istra 1961 Pula,Istra 1961,36,11,15,10,39,42,48,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,7,Osijek,Osijek,36,11,9,16,46,52,42,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,8,Lokomotiva Zagreb,Lokomotiva Zagreb,36,10,9,17,45,54,39,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,9,Gorica,Gorica,36,9,10,17,29,51,37,https://www.rsssf.org/tablesk/kroa2025.html
+2024/25,Liga,,10,Šibenik,Šibenik,36,7,9,20,28,60,30,https://www.rsssf.org/tablesk/kroa2025.html
+2025/26,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,27,5,4,93,28,86,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,2,Hajduk Split,Hajduk Split,36,20,8,8,61,36,68,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,3,Varaždin,Varaždin (2012),36,15,9,12,47,46,54,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,4,Rijeka,Rijeka,36,14,11,11,49,36,53,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,5,Lokomotiva,Lokomotiva Zagreb,36,10,14,12,40,52,44,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,6,Istra 1961,Istra 1961,36,12,7,17,39,50,43,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,7,Gorica,Gorica,36,11,8,17,40,48,41,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,8,Slaven Belupo,Slaven Belupo,36,10,11,15,46,61,41,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,9,Osijek,Osijek,36,8,11,17,27,49,35,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,10,Vukovar 1991,Vukovar 1991,36,6,10,20,37,73,28,https://en.wikipedia.org/wiki/2025–26_Croatian_Football_League
+2025/26,Liga,,1,Dinamo Zagreb,Dinamo Zagreb,36,27,5,4,93,28,86,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,2,Hajduk Split,Hajduk Split,36,20,8,8,61,36,68,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,3,Varaždin,Varaždin (2012),36,15,9,12,47,46,54,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,4,Rijeka,Rijeka,36,14,11,11,49,36,53,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,5,Lokomotiva Zagreb,Lokomotiva Zagreb,36,10,14,12,40,52,44,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,6,Istra 1961 Pula,Istra 1961,36,12,7,17,39,50,43,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,7,Slaven Belupo Koprivnica,Slaven Belupo,36,10,11,15,46,61,41,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,8,Gorica,Gorica,36,11,8,17,40,48,41,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,9,Osijek,Osijek,36,8,11,17,27,49,35,https://www.rsssf.org/tablesk/kroa2026.html
+2025/26,Liga,,10,Vukovar 1991,Vukovar 1991,36,6,10,20,37,73,28,https://www.rsssf.org/tablesk/kroa2026.html

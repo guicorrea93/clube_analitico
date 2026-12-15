@@ -1,0 +1,16 @@
+{
+ "slug": "cro-1",
+ "nome": "Campeonato Croata",
+ "nome_curto": "Croata",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CRO",
+ "pais_nome": "Croácia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Croata",
+ "menu_painel": "Croácia · 1ª divisão",
+ "do_painel": "do Campeonato Croata",
+ "o_painel": "o Campeonato Croata",
+ "observacao": "Os 35 títulos da 1ª divisão croata (Prva HNL; desde 2022/23 SuperSport HNL) desde a independência, de 1992 a 2025/26. Não inclui os campeonatos da guerra (1940/41 a 1943/44) nem as ligas regionais da Croácia dentro da Iugoslávia."
+}
