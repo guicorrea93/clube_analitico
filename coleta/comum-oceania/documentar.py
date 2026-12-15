@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
-PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam"}   # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["nzl-1", "tah-1", "ncl-1", "fij-1", "png-1", "sol-1", "van-1", "cok-1", "sam-1", "asa-1"]   # as competições da Oceania, na ordem da coleta (nzl-1, tah-1, ...)
+PAIS: dict[str, str] = {"nzl-1": "nzl", "tah-1": "tah", "ncl-1": "ncl", "fij-1": "fij", "png-1": "png", "sol-1": "sol", "van-1": "van", "cok-1": "cok", "sam-1": "sam", "asa-1": "asa"}   # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -119,6 +119,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "Cidade (vila) desconhecida de vários clubes; autores dos gols só em 2004; artilheiros, cartões, estádio e público "
         "não coletados.",
     ],
+    "asa-1": [
+        "1976, 1981-1983, 1992, 1999, 2001-2003 só com o campeão (2002 com o vice); 1997, 2000 e 2005 com um ou dois jogos; "
+        "2008, 2015 e 2017 com parte dos jogos; 2011 só as tabelas dos grupos e o mata-mata; 2025 só a tabela; 1977-80, "
+        "1984-91, 1993-96, 1998, 2004 e 2006 sem campeão conhecido (não entram); 2020 não houve.",
+        "Campeões duvidosos, com a observação: 1976 Tafuna Jets (a RSSSF dá o clube como fundado em 1987) e 2003 Manumea "
+        "(\"assumed\" pela RSSSF, por um anúncio do primeiro-ministro de Samoa).",
+        "2000: título dividido entre PanSa e Wild Wild West: sem campeão (como a D-31); o Wild Wild West não está entre os 8 "
+        "participantes que a RSSSF lista.",
+        "2016: o grupo inferior não terminou (3 jogos sem placar; a ordem final da RSSSF, sem os números).",
+        "Cidade (vila) desconhecida de alguns clubes; autores dos gols só no mata-mata de 2018; artilheiros, cartões, estádio e "
+        "público não coletados.",
+    ],
 }
 
 # rótulo de cada dicionário de explicacoes.py
@@ -129,6 +141,11 @@ DICIONARIOS = {
     "TERCEIROS": "3º lugar de disputa sem placar na página",
     "TABELAS_FORA": "Tabelas da página que não são da edição",
     "EXPLICACOES": "Divergências entre fontes já explicadas",
+    "VICES": "Vice dado pela página sem jogos nem tabela",
+    "ORDEM_FINAL": "Ordem final de uma fase sem a tabela final",
+    "SITUACOES": "Situação do clube que a tabela não diz",
+    "OGOL": "Conferência dos jogos com o ogol",
+    "OUTRAS_FONTES": "Conferência com outras fontes",
 }
 
 CAMPOS_COBERTURA = [("data", "data"), ("hora", "hora"), ("rodada", "rodada"), ("estadio", "estádio"), ("cidade", "cidade"),
@@ -188,6 +205,8 @@ def texto_correcao(v) -> str:
         outros = {k: x for k, x in v.items() if k not in ("descartar", "esp", "gm_of", "gv_of", "motivo")}
         o_que += [f"{k} = {x}" for k, x in outros.items()]
         return (f"[{', '.join(o_que)}] " if o_que else "") + str(v.get("motivo", ""))
+    if isinstance(v, tuple) and len(v) == 2 and isinstance(v[0], (str, list)):   # VICES, ORDEM_FINAL, SITUACOES (asa-1)
+        return f"{', '.join(v[0]) if isinstance(v[0], list) else v[0]}: {v[1]}"
     return str(v)
 
 

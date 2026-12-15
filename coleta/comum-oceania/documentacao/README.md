@@ -6,15 +6,16 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 99 | 46 / 9 | não | 58ed993b | 1 | [nzl-1](nzl-1.md) |
-| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | não | cb624823 | 1 | [tah-1](tah-1.md) |
-| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | não | cb624823 | 0 | [ncl-1](ncl-1.md) |
-| Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | cb624823 | 0 | [fij-1](fij-1.md) |
-| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | não | 94abeb92 | 1 | [png-1](png-1.md) |
-| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | não | cb624823 | 0 | [sol-1](sol-1.md) |
+| Campeonato Neozelandês | 55 (1970–2025) | 0 | 7481 | 2894 | 0 | 99 | 46 / 9 | não | 1f28933d | 1 | [nzl-1](nzl-1.md) |
+| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 112 | 0 | 35 | 23 / 0 | não | 1f28933d | 1 | [tah-1](tah-1.md) |
+| Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | não | 1f28933d | 0 | [ncl-1](ncl-1.md) |
+| Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 191 | 0 | 17 | 20 / 1 | sim | 1f28933d | 0 | [fij-1](fij-1.md) |
+| Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | não | 1f28933d | 1 | [png-1](png-1.md) |
+| Campeonato Salomonense | 25 (2000–2025) | 4 | 1464 | 104 | 0 | 62 | 16 / 4 | não | 1f28933d | 0 | [sol-1](sol-1.md) |
 | Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | não | cb624823 | 0 | [van-1](van-1.md) |
-| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | cb624823 | 0 | [cok-1](cok-1.md) |
-| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | não | cb624823 | 0 | [sam-1](sam-1.md) |
+| Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | 1f28933d | 0 | [cok-1](cok-1.md) |
+| Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | não | 1f28933d | 0 | [sam-1](sam-1.md) |
+| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | não | — | 0 | [asa-1](asa-1.md) |
 
 ## Pendências de todas as competições
 
@@ -65,6 +66,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sam-1:** 2005: o Tuanaimoto Breeze tratado como o Lepea (decisão do Guilherme; a RSSSF de 2005 tem dúvida e o ogol separa).
 - **sam-1:** 2026: a Wikipédia em espanhol dá o Lupe ole Soaga; vale a RSSSF (Vaipuna).
 - **sam-1:** Cidade (vila) desconhecida de vários clubes; autores dos gols só em 2004; artilheiros, cartões, estádio e público não coletados.
+- **asa-1:** 1976, 1981-1983, 1992, 1999, 2001-2003 só com o campeão (2002 com o vice); 1997, 2000 e 2005 com um ou dois jogos; 2008, 2015 e 2017 com parte dos jogos; 2011 só as tabelas dos grupos e o mata-mata; 2025 só a tabela; 1977-80, 1984-91, 1993-96, 1998, 2004 e 2006 sem campeão conhecido (não entram); 2020 não houve.
+- **asa-1:** Campeões duvidosos, com a observação: 1976 Tafuna Jets (a RSSSF dá o clube como fundado em 1987) e 2003 Manumea ("assumed" pela RSSSF, por um anúncio do primeiro-ministro de Samoa).
+- **asa-1:** 2000: título dividido entre PanSa e Wild Wild West: sem campeão (como a D-31); o Wild Wild West não está entre os 8 participantes que a RSSSF lista.
+- **asa-1:** 2016: o grupo inferior não terminou (3 jogos sem placar; a ordem final da RSSSF, sem os números).
+- **asa-1:** Cidade (vila) desconhecida de alguns clubes; autores dos gols só no mata-mata de 2018; artilheiros, cartões, estádio e público não coletados.
 
 ## Próximas competições
 

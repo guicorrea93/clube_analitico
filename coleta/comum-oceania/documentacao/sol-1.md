@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1464 (1459 com placar); **gols:** 5857; **gols com autor:** 104 (2%); **cartões:** 0.
 - **Clubes:** 62; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 214 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cb624823.
+- **No banco:** ainda não; **último commit do pacote:** 1f28933d.
 - **Observação da competição:** 1ª divisão das Ilhas Salomão desde 2000, uma edição por título, como na lista de campeões da RSSSF: o campeonato nacional de clubes (2000 a 2009/10: grupos e mata-mata, com os melhores de Honiara e os campeões das províncias) e a Telekom S-League (2010/11 em diante, pontos corridos; S-League em 2025). 2000-2002 só com o campeão; 2012/13 não houve. A liga de Honiara (1947-1999) não entra.
 
 ## 2. Edições, fontes e regras
@@ -224,7 +224,7 @@ Registradas em `coleta/sol-1/explicacoes.py`; cada uma também aparece no relat�
 
 ### 3º lugar de disputa sem placar na página (`TERCEIROS`, 1)
 
-- **2015/16:** ('KOSSA', 'a disputa do 3º lugar está na página como "KOSSA bt Solomon Warriors" (vitória, placar desconhecido)')
+- **2015/16:** KOSSA: a disputa do 3º lugar está na página como "KOSSA bt Solomon Warriors" (vitória, placar desconhecido)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
 

@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 02/12/2026.
+Última atualização: 15/12/2026 (Samoa Americana, `asa-1`).
 
 ## 1. Escopo e regras
 
@@ -40,6 +40,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `van-1` Vanuatuense | 16 (2010–2026, sem 2017 e 2022; duas em 2023) | 259 | 78 | "Campeonato Vanuatuense (van-1)" | não |
 | `cok-1` Cookense | 53 (1950–2026; 1950-1991 não oficiais; 28 com jogos) | 817 | 11 | "Campeonato Cookense (cok-1)" | não |
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
+| `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)" | não |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -64,8 +65,8 @@ mais, como manda o plano).
 | 7 | 167 | Papua-Nova Guiné | 969,14 | `png-1` | pronto (60aaa017) |
 | 8 | 188 | Ilhas Cook | 877,87 | `cok-1` | pronto (02/12, commit "Campeonato Cookense (cok-1)") |
 | 9 | 189 | Samoa | 876,41 | `sam-1` | pronto (02/12, commit "Campeonato Samoano (sam-1)") |
-| 10 | 191 | Samoa Americana | 871,61 | `asa-1` | **próximo** (escopo antes) |
-| 11 | 198 | Tonga | 835,64 | `tga-1` | falta |
+| 10 | 191 | Samoa Americana | 871,61 | `asa-1` | pronto (15/12, commit "Campeonato Samoano-Americano (asa-1)") |
+| 11 | 198 | Tonga | 835,64 | `tga-1` | **próximo** (escopo antes) |
 | — | — | Tuvalu, Kiribati | sem ranking (não são da FIFA) | `tuv-1`, `kir-1` | só no fim da fase 1, se houver fonte |
 
 Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem.
@@ -120,7 +121,12 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
    1994 sem data). Pedidos antes de voltar a coletar, feitos: RC5-047 e RC5-048 (linhas de data com texto, no leitor comum),
    RC5-049 (fonte das linhas do Lae City e do Admiralty na tabela de PNG 2014) e RC5-050 ("placar em campo None-None"); as 9
    ligas reimportadas (mesmos jogos) e testadas; varreduras 361 -> 351 alertas, nenhum novo. Ids no fim de
-   `docs/coleta/pedidos-oceania.md`. **Próximo:** esperar a reconferência do agente de revisão; depois `asa-1` (escopo antes).
+   `docs/coleta/pedidos-oceania.md`. Commit 1f28933d (15/12, no GitHub); a reconferência do agente de revisão ainda não
+   voltou.
+15. **Samoa Americana (`asa-1`): pacote pronto em 15/12** (escopo aprovado; decisões abaixo, em "Samoa Americana: escopo");
+   teste de carga OK; varreduras da revisão no banco de teste sem alerta novo de erro (só os esperados: edições só com o
+   campeão ou só a tabela, 1997 e 2000 com jogos sem tabela, e o 3º lugar no mesmo dia da final); recado no fim de
+   `docs/coleta/pedidos-oceania.md`. **Próxima: Tonga (`tga-1`)**, com pesquisa a fundo e escopo antes.
 
 ### Decisões do Guilherme (23/11)
 
@@ -233,6 +239,26 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
   2025; sem páginas para 1979-83, 1986-96, 2011/12 e 2013/14); ogol "Liga Samoa" (2875; rótulos deslocados; jogos só em
   2010/11 e 2018-2023); site da federação invadido (não usar).
 
+### Samoa Americana: escopo (aprovado pelo Guilherme em 15/12/2026, depois de pesquisa a fundo)
+
+- `asa-1` = a liga da federação (ASFA Soccer League; FFAS Senior League de 2008 a 2015, com a Divisão 1 de 2012 a 2015;
+  FFAS National League desde 2016), de 1976 a 2025, uma edição por título da lista da RSSSF (amsamoachamp; bate com a
+  Wikipédia); fora os anos sem campeão conhecido (1977-80, 1984-91, 1993-96, 1998, 2004, 2006), 2020 (não houve), 2026 (sem
+  resultado), a Divisão 2, a President's Cup, o torneio de 7 contra 7 de 2006, a liga dissidente de 2002 e as ligas
+  escolares e de base.
+- 2000: título dividido (PanSa e Wild Wild West): sem campeão, sem vice e sem classificação (como a D-31), com o único
+  jogo conhecido. 1976 (Tafuna Jets, fundado em 1987 pela RSSSF) e 2003 (Manumea, "assumed" pela RSSSF por um anúncio do
+  primeiro-ministro de Samoa) ficam, com a observação.
+- Clubes: times B separados (Pago Youth B, Lion Heart B, Atu'u Broncos B, Vaiala Tongan B, Tafuna Jets B); o time A com o
+  nome do clube; "Konica (Samoa Americana)" (o Konica FC de 2007; há um Konica em Samoa), "Konica Machine" (1996-2005) e
+  "Konica Airbase" separados; "PanSa" (Pansa Men's, PanSa East), "Fagatogo Blue" (Fagatogo), "Fagasa Youth" (Fagasa
+  CCCAS Youth; o Tupulaga Fagasa de 2024 é outro); o "Pago Boys" do ogol de 2013 é o Pago Youth B.
+- Fontes: RSSSF em `tablesa/` (o arquivo nem sempre é o ano: amsamoa97 = 1996/97, amsamoa00 = 1999/2000, amsamoa05 =
+  2004/05, amsamoa07a = 2007, amsamoa07 = o 7 contra 7 de 2006; não há páginas de 1976-96, 1998, 1999, 2001 e 2020); ogol
+  "Liga Samoa Americana" (753; jogos só em 2009, 2013, 2014, 2018, 2021-2023; a "2015" repete 2014; em 2023 o ano das datas
+  está errado; 2014 e 2018 com placares de preenchimento): só a grafia para os escudos e a conferência; Sofascore (21134)
+  conferiu a tabela de 2025.
+
 ### Como a NZ foi feita (modelo para as próximas)
 
 | Arquivo (`coleta/nzl-1/`) | O que faz |
@@ -295,6 +321,14 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   data em vigor, com "data desconhecida (RSSSF: ...)"; "[Feb 26]          unplayable pitch]" é a data mais o fim da nota do
   jogo de cima (antes o resto ia para os autores). Um "?" aceito pode fazer o jogo de baixo herdar uma data errada: olhe a
   linha seguinte.
+- **Samoa Americana (15/12):**
+  - data com "?" no título da rodada ("Round 8 [Oct 11?]"): o leitor comum fica com a data e perde o "?"; o `ler` da asa-1
+    põe "data aproximada (RSSSF)" nos jogos da rodada (pode acontecer nas outras ligas: não mexi no leitor comum);
+  - tabela sem os gols ("Reported Final Table", 2015 e 2017) não é achada pelo leitor comum: `ler._SEM_GOLS` lê;
+  - "[Cup Match; X retain Cup]" é o troféu de desafio disputado dentro da liga: a nota sai;
+  - "awarded 0-0 loss to both" e "double forfeit" = `derrota_ambos` pelo `CORRIGE`;
+  - grupos do título e inferior que somam a fase regular (2019, 2023): `acumula`, conferidos com os jogos das duas fases;
+  - no Git Bash, o heredoc come barras invertidas (`\\b` vira o caractere de controle): código com regex só pelo Edit/Write.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

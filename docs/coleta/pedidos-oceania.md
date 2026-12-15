@@ -447,3 +447,46 @@ coletar, pediu os quatro abaixo; feitos, com as 9 ligas reimportadas (mesmos jog
   datas herdadas: fij-1 2006, nzl-1 2000, sol-1 2009/10, tah-1 2004/05). Datas repetidas: 21 -> 18 edições.
 
 **Para o agente 1:** recarregar as 9 ligas. **Para o agente de revisão:** pode reconferir.
+
+## Recado de fim de coleta — asa-1 — 15/12/2026
+
+1. **O que foi feito:** Campeonato Samoano-Americano (`asa-1`), a liga da federação da Samoa Americana (ASFA Soccer League,
+   FFAS Senior League, FFAS National League): 30 edições (1976 a 2025, só os anos com campeão conhecido), 20 com jogos; 958
+   jogos, 39 clubes, 5481 gols, 9 com autor, nenhum cartão. Fontes: RSSSF (lista de campeões e páginas por temporada),
+   Wikipédia em inglês (2ª fonte do campeão: bate em todos os anos) e ogol (grafia para os escudos, 14 dos 39 clubes, e
+   conferência dos jogos). Conferência: as 20 tabelas conferidas fecham com a soma dos jogos, sem nenhuma divergência; as
+   edições com parte dos jogos (2008, 2015, 2017) não são conferidas. Jogos x ogol: iguais em 2009, 2021, 2022 e 2023; em
+   2013 mesmos placares com 12 mandos invertidos; em 2014 (5) e 2018 (8) o ogol tem placares de preenchimento. Tabela de
+   2025 x Sofascore: igual em posição, jogos, saldo e pontos.
+2. **Commit:** o deste recado ("Coleta Oceania: Campeonato Samoano-Americano (asa-1)").
+3. **Teste de carga:** `asa-1: 30 edições, 958 jogos, 39 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `asa-1`; país novo `ASA` (Samoa Americana, OFC). Nunca foi à Copa: **falta a bandeira**;
+   - competição "Campeonato Samoano-Americano" (menu "Samoa Americana · 1ª divisão"); pontuação 3-1-0;
+   - **2000: edição sem campeão** (título dividido entre PanSa e Wild Wild West): `campeao` vazio, sem vice e sem
+     classificação, com 1 jogo (como a D-31);
+   - 2016, 2019 e 2023 com fase regular e dois grupos (título e inferior); em 2019 e 2023 os grupos somam a fase regular;
+     2010 com grupos, fase preliminar, quartas, semifinal, 3º lugar e final;
+   - times B como clubes (Pago Youth B, Lion Heart B, Atu'u Broncos B, Vaiala Tongan B, Tafuna Jets B);
+   - homônimo: "Konica (Samoa Americana)" (há o "Konica" de Samoa); região = ilha (Tutuila), cidade = vila; escudos:
+     calendários do ogol em `data/cache/ogol-asa-1/`.
+5. **Decisões** (Guilherme, 15/12, depois de pesquisa a fundo): `asa-1` de 1976 a 2025 pela lista de campeões da RSSSF;
+   fora os anos sem campeão conhecido, 2020 (não houve), 2026, a Divisão 2 (2012-2015), a President's Cup, o 7 contra 7 de
+   2006, a liga dissidente de 2002 e as ligas escolares; 2000 sem campeão; 1976 (Tafuna Jets) e 2003 (Manumea) ficam com a
+   observação da dúvida; times B separados. Correções com motivo em `coleta/asa-1/explicacoes.py`. Nada esperando o
+   Guilherme.
+6. **O que não deu para coletar:** jogos de 1976-1992, 1999 e 2001-2003; parte dos jogos de 1997, 2000, 2005, 2008, 2015 e
+   2017; os jogos dos grupos de 2011 e de 2025 (só as tabelas); o fim do grupo inferior de 2016; o playoff de rebaixamento
+   (2012, 2013); autores dos gols (só o mata-mata de 2018), artilheiros, cartões, estádio e público; a vila de alguns clubes.
+7. **Onde a revisão deve olhar primeiro:** 2003 (Manumea: a RSSSF tira o título de um anúncio do primeiro-ministro de
+   Samoa, e o Manumea pode ser um clube de Samoa); 1976 (Tafuna Jets antes da fundação dada pela RSSSF); 2000 sem campeão;
+   2016 (ordem final do grupo inferior sem números); a varredura acusa "pódio x final" em 2010, 2011 e 2018 porque o 3º
+   lugar foi no mesmo dia da final (a ordem das fases está certa) e "jogou e não está na classificação" em 1997 e 2000
+   (jogos sem tabela, esperado).
+8. **Próxima competição:** Tonga (`tga-1`), pela ordem do ranking FIFA, com pesquisa a fundo e escopo antes.
+
+Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer agora):
+- sam-1: 8 linhas da classificação dizem "campanha na grupo do título" (concordância; o importador da asa-1 já diz "no
+  grupo").
+- leitor comum: a data com "?" no título da rodada ("Round 8 [Oct 11?]") perde o "?" (na asa-1 tratei no `ler`); pode
+  haver o mesmo nas outras ligas.
