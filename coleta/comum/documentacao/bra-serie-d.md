@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 18, de 2009 a 2026.
-- **Jogos:** 6032; **gols:** 14536; **gols com autor:** 11255 (77%); **cartões:** 0.
+- **Jogos:** 6032; **gols:** 14527; **gols com autor:** 11255 (77%); **cartões:** 0.
 - **Clubes:** 333; **artilheiros:** 18 temporadas com artilheiro (23 linhas, com empates).
 - **Classificação final:** 18 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1541 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (18 edições, 6032 jogos).
 - **Observação da competição:** Quarta divisão nacional, disputada desde 2009.
 
 ## 2. Fontes e regras
@@ -20,8 +20,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 429 tabelas fecham com os jogos e 6 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 2009, 2010, 2020, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 427 tabelas fecham com os jogos e 8 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 2009, 2010, 2014, 2020, 2024.
 - Temporadas sem tabela para conferir: 2021, 2023, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -156,9 +156,9 @@ Registradas nos módulos de `coleta/bra-serie-d/`; cada uma também aparece no r
 - **2021 · Ferroviária-SP · Atlético Cearense · 2021-10-17:** [pm=3, pv=4] pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001)
 - **2024 · Princesa · Manaus FC · 2024-05-11:** [gm=3, gv=3] ogol e Wikipédia: 3-3 (revisão SD-010)
 - **2016 · CSA · Volta Redonda · 2016-09-29:** [data=2016-09-25] a ida da final foi em 25/09 (borderô da CBF; revisão SD-012)
-- **2014 · Itaporã · Villa Nova-MG · 2014-09-07:** [especial=w.o.] W.O.: o Itaporã abandonou a competição (revisão SD-013)
-- **2014 · Anapolina · Itaporã · 2014-09-21:** [especial=w.o.] W.O.: o Itaporã abandonou a competição (revisão SD-013)
-- **2014 · Barueri · CEOV Operário · 2014-08-15:** [especial=w.o.] W.O. (revisão SD-013)
+- **2014 · Itaporã · Villa Nova-MG · 2014-09-07:** [gm=None, gv=None, especial=wo-v] W.O.: o Itaporã abandonou a competição (revisão SD-013)
+- **2014 · Anapolina · Itaporã · 2014-09-21:** [gm=None, gv=None, especial=wo-m] W.O.: o Itaporã abandonou a competição (revisão SD-013)
+- **2014 · Barueri · CEOV Operário · 2014-08-15:** [gm=None, gv=None, especial=wo-v] W.O. (revisão SD-013)
 
 ### Punições em pontos (`importar.AJUSTE_MANUAL`)
 

@@ -135,7 +135,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1964,2,1º Turno,liga,,pontos_corridos,
 1964,3,2º Turno,liga,,pontos_corridos,
 1964,4,Desempate do 2º turno,mata_mata,,ida_volta,
-1964,5,Fase final,mata_mata,,ida_volta,
+1964,5,Fase final,liga,,pontos_corridos,
 1965,1,Primeira fase,liga,,pontos_corridos,
 1965,2,Segunda fase,liga,1,pontos_corridos,
 1965,3,Desempate do rebaixamento,liga,,pontos_corridos,

@@ -2025,3 +2025,69 @@ Para o agente 1 e o agente de revisão. O Guilherme aceitou as recomendações d
 8. **Plano da revisão de 03/12 da coleta Brasil concluído.** Próximo: o Potiguar (`bra-rn-1`), só com o ok do Guilherme.
 
 **Ajuste de 10/12/2026 (aviso 9 do agente 1):** o clube "Torino" de SC (1964, Futebol Nacional) passou a se chamar "Torino-SC" (`MANUAL_NOVO` em `coleta/bra-sc-1/clubes_sc1.py` e no cadastro comum), porque o carregador não aceita o mesmo nome do Torino FC da Itália. Teste de carga do `bra-sc-1` OK. Falta o agente 1 recarregar o `bra-sc-1` e a `ita-1`.
+
+## Parecer de 11/12 (itens 1 a 4) e aviso 10 do agente 1 — coleta Brasil — 15/12/2026
+
+Para o agente de revisão (reconferir) e o agente 1 (recarregar). Ainda faltam os outros ids abertos do parecer, o RC5-100,
+o RC5-091 e a D-67: vêm numa seção própria.
+
+1. **Código comum (item 1 do parecer):**
+   - **RC5-002, RC5-003, RC5-004 (volta apagada):** o `sem_repetidos` não junta mais o jogo com o mando trocado e o placar
+     espelhado da mesma fonte: é a volta, não uma cópia. Voltaram: RJ 2000 +2; MG 1940 +1 (1º jogo da final), 1973 +1,
+     1982 +1; RS 1980 +1 e 1995 +1. RS 1978: as datas certas vêm do Futebol Nacional (`datas_corrigidas.csv`), e o
+     Inter 1-0 Esportivo de 04/10, só no ogol, era o mesmo jogo com o mando trocado e saiu.
+   - **RC5-014 (D-02):** os eliminados ficam por pontos no total, depois vitórias e saldo, nas 13 `classificacao()`.
+     Mudaram muitos 3º lugares (ex.: CE 2025 Maracanã 16 p > Ferroviário 14; BA 2004 Poções à frente da Catuense no saldo).
+   - **RC5-005 e RC5-006 (título dividido):** o 3º não vira mais "vice" (RJ 1907, MG 1956). Onde a fonte dá o vice, ele
+     fica (D-07: SP 1973, BA 1999).
+   - **BRAL1-003 e RC5-019 (jogos cancelados):** o ogol não traz de volta o que a RSSSF cancela. AL 2008: 94 → 85 jogos,
+     sem o Penedense, que foi expulso.
+2. **Vices sem fonte (item 2):**
+   - **RC5-012:** BA 1916, Fluminense de Salvador.
+   - **RC5-013:** CE 1946, Ferroviário.
+   - **RC5-008:** PR 1964, Seleto, com a fase final (+5 jogos).
+   - **RC5-007:** SC 1964 Internacional-SC e 1966 Comercial-SC.
+   - **RC5-001 = RC5-020:** RJ 1999, os 8 jogos da seletiva voltam para o Cabofriense (AD, de 1997).
+3. **Clubes em dobro (item 3):**
+   - **RC5-101 (RS 14 de Julho):** o de Passo Fundo fica em 1930, 1969, 1971, 1972 e 1977 a 1979. O de Livramento fica
+     em 1927, 1934, 1949, 1952, 1958, 1960, 1996 e 1997, pelas páginas ("14 de Julho (Livramento)"). RS 1979: 474 → 437
+     jogos (37 cópias saíram; o Futebol Nacional tem 499, e isso é a D-67).
+   - **RC5-102 (PR, dois Guaranis):** clube novo "Guarani (Bandeirantes)" em 1961, 1963 e 1964. PR 1963: −1 (cópia).
+4. **Altos (item 4):**
+   - **BRARJ1-002:** os clubes da repescagem e da Série B saíram de baixo do campeão (1915, 1921 a 1923, 1998, 2017).
+   - **BRASC1-004:** SC 1976, final nova Juventus de Rio do Sul x Joinville; a final cancelada saiu.
+   - **BRAL1-003:** item 1.
+   - **BRPA1-002 e BRPA1-003:** PA 2004 a 2007, as cópias do ogol com o ano errado saíram e as datas da RSSSF ficaram.
+     PA 2006: o Re-Pa de 21/07 (0-0, 3-4 pên.), que só o ogol tem, ficou fora (`OGOL_IGNORAR`). Era três meses depois da
+     final, e em julho os dois jogavam a Série B. Com isso a "Final" voltou a ter 2 jogos (Paysandu campeão, Ananindeua
+     vice).
+5. **Aviso 10 do agente 1:**
+   - **RC5-089:** "Brasília EC" virou "Brasília" no cadastro comum (`data/coleta/comum/clubes_ogol.json`) e no
+     `datas_corrigidas.csv` da Série D. Os três pacotes (Copa, Série C, Série D) agora gravam "Brasília", como as Séries A e B.
+   - **RC-005 (D-59 A):** os 3 W.O. da Série D 2014 ficaram sem gols ("awd", `wo-m`/`wo-v`): Itaporã x Villa Nova-MG,
+     Anapolina x Itaporã, Barueri x CEOV Operário. A tabela de 2014 perdeu esses gols; o Itaporã passou o Goianésia (28º).
+   - **Série C, achado ao reimportar:**
+     - **1994:** os pênaltis das voltas das oitavas estavam invertidos. O leitor tomava "[pen 2-4]" por data e não
+       invertia; antes o bug do RC5-002 apagava a volta, e o ogol a repunha certa. Agora: Maruinense e Ituano passam.
+     - **1999:** com o Módulo Amarelo de 2000 no banco como Série B (D-10), 11 convidados viravam "acesso". Fica só
+       Fluminense e São Raimundo.
+     - **2009 a 2021:** voltaram os 28 "rebaixado" que estão no pacote de 03/12. O commit da Copa 2026 (1d570c32) os
+       perdeu, porque o banco estava incompleto na hora: o pacote da Série C tira a Série D seguinte do banco.
+6. **Para reconferir:**
+   - **RS 1979:** o Futebol Nacional põe dois jogos do 14 de Julho em 01/04. Para o Novo Hamburgo 1-0 14 de Julho fica a
+     data do ogol (05/04).
+   - **RS 1995:** o segundo Ypiranga 1-0 Internacional fica em 19/07 (ogol); o Futebol Nacional dá 21/07. O
+     `datas_corrigidas.csv` não aceita duas linhas para o mesmo jogo.
+   - **RS 1995 x 03/12:** o pacote de 03/12 tinha o Veranópolis 1-0 São Luiz de 12/04 duas vezes; agora é uma, como no
+     Futebol Nacional.
+   - **RS 1978:** as datas seguem o Futebol Nacional, mas os códigos do ogol dos dois Esportivo 0-1 Internacional estão
+     trocados entre si.
+   - **RJ 2006:** a súmula "BOTAFOGO 3 x 1 AM�RICA" (letra estragada) agora casa pelas consoantes; 75 → 74 jogos lidos
+     das súmulas, sem jogo em dobro.
+   - **PR 1964:** o 1º turno tem 40 jogos com data de 1965 (já estava assim; é o BRAPR1-004).
+7. **Conferência:** os 13 estaduais, a Copa, a Série C e a Série D reimportados; teste de carga OK em todos; comparados
+   com o pacote de 03/12 (`fd10782e`) e o HEAD, cada mudança explicada acima.
+   **Pedido ao agente 1:** recarregar bra-al-1, bra-am-1, bra-ba-1, bra-ce-1, bra-go-1, bra-mg-1, bra-mt-1, bra-pa-1,
+   bra-pe-1, bra-pr-1, bra-rj-1, bra-rs-1, bra-sc-1, bra-copa-do-brasil, bra-serie-c e bra-serie-d.
+8. **Próximo:** os outros ids abertos do parecer (RJ, RS, MG, PR, CE, BA, PE, AL, PA, AM, SP, A2, CL4), o RC5-100, o
+   RC5-091 e a D-67. O Potiguar só depois, com o ok do Guilherme.

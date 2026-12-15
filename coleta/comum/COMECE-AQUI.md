@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 25/11/2026 (Gaúcho coletado; plano único de coleta e ranking da CBF na seção 3).
+Última atualização: 15/12/2026 (parecer da revisão de 11/12, itens 1 a 4, e aviso 10 do agente 1; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -155,8 +155,16 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    e a Copa do Brasil 2026 incluída (registros no fim de `pedidos.md`). D-60 e D-63 feitas em 09/12 (o Guilherme
    aceitou as recomendações; registro "D-60 e D-63" no fim de `pedidos.md`): PE 1990-1993, BA (as edições sem jogos que o
    Futebol Nacional tem e 1991), SC (17 anos de 1964 a 1993), GO 1945 e 1995 e CE 1974 e 1995 vêm do Futebol Nacional
-   (`coleta/comum/futebol_nacional.py`, `edicoes.FUTEBOL_NACIONAL`). **Plano da revisão de 03/12 concluído.** Próximo: o
-   Potiguar (`bra-rn-1`, 15º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
+   (`coleta/comum/futebol_nacional.py`, `edicoes.FUTEBOL_NACIONAL`). **Plano da revisão de 03/12 concluído.**
+   **Parecer da revisão de 11/12 (`docs/revisao/reconferencia-2026-12-10.md`):** em 15/12, itens 1 a 4 feitos (código
+   comum: volta apagada, ordem dos eliminados, título dividido, cancelados; vices sem fonte; 14 de Julho e Guaranis; os
+   altos), junto com o aviso 10 do agente 1 (Brasília, W.O. da Série D 2014) e os pênaltis da Série C 1994. Registro
+   "Parecer de 11/12 (itens 1 a 4) e aviso 10" no fim de `pedidos.md`. **Falta:** os outros ids abertos do parecer (lista
+   no item 8 desse registro), o RC5-100 (114 linhas de clube com 2 jogos no mesmo dia, lista em `revisao/RC5/T3/`), o
+   RC5-091 (Espírito Santo FC: cidade Anchieta) e a D-67 (completar RJ, RS, PR e MG pelo Futebol Nacional, critério da
+   D-60). Depois, o Potiguar (`bra-rn-1`, 15º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
+   **Atenção:** o pacote da Série C tira o acesso e o rebaixamento das Séries B e D do banco (`pacote.serie_b_por_ano`).
+   Reimporte a Série C só com o banco completo, ou ela perde os "rebaixado" (aconteceu no commit 1d570c32).
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**
    - 1914 a 2026, 110 edições (a conta da RSSSF Brasil e da Federação Amazonense, pela Wikipédia). O campeão bate entre a
      RSSSF e a Wikipédia em todos os anos.

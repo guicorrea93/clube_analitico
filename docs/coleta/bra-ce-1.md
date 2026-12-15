@@ -52,7 +52,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1943 | RSSSF | 5 | 22 (0) | 100 | 0 | 3 / 0 | Maguari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1944 | RSSSF | 6 | 22 (0) | 136 | 0 | 2 / 0 | Maguari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 5 | 18 (0) | 84 | 0 | 0 / 2 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1946 | RSSSF | 5 | 20 (0) | 100 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1946 | RSSSF | 5 | 20 (0) | 100 | 0 | 1 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 6 | 32 (0) | 164 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 8 | 55 (0) | 281 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF + ogol | 6 | 33 (33) | 135 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -372,6 +372,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Flamengo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Flamengo-CE)
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 - Luso — clube que o ogol não tem; entra só pela RSSSF
+- vice pela Wikipédia: Ferroviário-CE (Classificação Final da página (2º Ferroviário, 10 pontos e saldo 13; 3º Ceará, saldo 8) e Wikipédia (Ferroviário); o Futebol Nacional dá o vice dividido entre Ceará e Ferroviário (RC5-013))
 
 ### 1947
 

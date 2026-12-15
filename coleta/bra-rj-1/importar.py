@@ -150,6 +150,8 @@ def nomes_ogol(ano: int, og: list[dict]) -> dict[str, set[str]]:
 
 # nomes da RSSSF que o casamento automático não acerta (ano, nome) -> código do ogol, com o motivo
 NOME_MANUAL: dict[tuple[str, str], tuple[str, str]] = {
+    ("1999", "Cabofriense"): ("3161", "AD Cabofriense, fundada em 1997 (Série B carioca de 1998); a AA Cabofriense se licenciou "
+                                      "em 1993 (Wikipédia; RC5-001 e RC5-020)"),
     ("1906", "F. & Athletic"): ("98591", "o Football & Athletic de Niterói escrito abreviado num jogo da página"),
     ("1916", "Carioca"): ("98437", "Carioca FC, o mesmo dos anos seguintes no ogol (o calendário de 1916 não o tem)"),
     ("1917", "CATTETE"): ("98582", "Cattete FC (o do ogol em 1912 AFRJ)"), ("1917", "Cattete"): ("98582", "Cattete FC"),
@@ -476,7 +478,9 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         p.hora = p.hora or o.get("hora")
         p.rodada = p.rodada or o.get("rodada")
     for p in sorted(partidas, key=lambda p: (p.data is None, p.data or "")):
-        if p.fonte_id:
+        # jogo não disputado ("n/p") não casa com o ogol: o jogo do ogol daquele dia é outro (Mineiro 1940: "Atlético n/p
+        # Palestra Itália" na liga e o 1-3 da 1ª final, no mesmo 29/12; o n/p levava o placar e a final sumia)
+        if p.fonte_id or p.especial == "n/p":
             continue
         cands = [o for o in por_par.get((p.mandante, p.visitante), []) if o["id"] not in usados]
         if not cands:
@@ -945,7 +949,16 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         for c in (p.mandante, p.visitante):
             if ordem_fase[p.fase] == alcance[c]:
                 na_ultima[c].append(p)
+    # ... só quando ela é de liga (algum clube enfrenta dois ou mais): quem caiu no mata-mata (semifinal, quartas) fica pelos
+    # pontos da campanha (D-02 A; RC5-014: o Limoeiro de 2004 do Cearense, 27 pontos, tinha caído de 3º para 6º)
+    rivais: dict[tuple, set] = defaultdict(set)
+    for p in partidas:
+        rivais[(p.fase, p.mandante)].add(p.visitante)
+        rivais[(p.fase, p.visitante)].add(p.mandante)
+    fases_liga = {f for (f, _), r in rivais.items() if len(r) >= 2}
     def pts_ultima(c):
+        if not any(p.fase in fases_liga for p in na_ultima[c]):
+            return 0
         x = campanha(na_ultima[c]).get(c)
         return pv * x[1] + x[2] if x else 0
     def chave(c):
@@ -1002,7 +1015,10 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
          "Desempate do vice": 9.5}
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento; a Taça Rio
 # dos clubes de baixo em 2016)
-FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Taça Rio - Semifinal", "Taça Rio - Final", "Torneio extra"}
+FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Taça Rio - Semifinal", "Taça Rio - Final", "Torneio extra",
+                   "Série B", "Série B - Desempate do último lugar"}
+# edições da LMDT com a Série B (2ª divisão) na mesma página, como grupo (BRARJ1-002)
+SERIE_B_JUNTO = {"1921", "1922", "1923"}
 # turnos: valem como a 1ª fase para a fase alcançada (a ordem entre eles sai dos pontos)
 TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final": 1, "2º Turno": 1, "2º Turno - Semifinal": 1,
                  "2º Turno - Final": 1, "3º Turno": 1, "4º Turno": 1, "Primeira fase - Desempate": 1}
@@ -1183,9 +1199,20 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     fases_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)   # fase de cada jogo pelo FN (2017-2020; BRARJ1-004)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
-    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
+    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
+    # 1921-1923 (LMDT): a Série B é a 2ª divisão jogada junto; a tabela geral da página põe toda a Série A em cima e a B
+    # embaixo ("Overall Table (Série A + Série B)"): a B vira fase própria fora do alcance. 1921: a "Fase final" é a
+    # repescagem do último da A com o campeão da B (Fluminense 3-1 Villa Isabel) e a "Final", a decisão do último lugar da B
+    # (Americano 1-0 Palmeiras) (BRARJ1-002)
+    if str(ano) in SERIE_B_JUNTO:
+        for x in [*partidas, *(tb for tb, _, _ in tabs)]:
+            if x.grupo == "Série B":
+                x.fase, x.grupo = "Série B", ""
+            elif str(ano) == "1921" and x.fase in ("Fase final", "Final"):
+                x.fase = "Repescagem" if x.fase == "Fase final" else "Série B - Desempate do último lugar"
+        log.append(f"{ano}: Série B (2ª divisão da LMDT) como fase própria, abaixo da Série A na classificação (BRARJ1-002)")
     # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)
     grupos_da_fase: dict[str, set] = defaultdict(set)
     for p in partidas:

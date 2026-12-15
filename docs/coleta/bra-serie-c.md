@@ -153,15 +153,11 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 - placar diferente no ogol — América-PB x Vitória-PE (1994-10-23): RSSSF 0-3, ogol 2-0; fica o da RSSSF
 - placar corrigido pelo ogol — Valeriodoce x América-RJ (1994-10-30): RSSSF 1-1, ogol 1-0; fica o do ogol, que fecha com a tabela publicada
 - placar corrigido pelo ogol — Caldas x Vila Nova-GO (1994-10-23): RSSSF 0-3, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 25 jogos (ex.: Vitória-ES x Villa Nova-MG, ogol 1994-10-30); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 28 jogos (ex.: Vitória-ES x Villa Nova-MG, ogol 1994-10-30); fica a do ogol
 - adversário diferente no ogol — RSSSF ABC 3-0 Vitória-PE, ogol ABC 3-0 Vitória-ES (1994-11-10); fica a RSSSF
-- jogo só no ogol, incluído em Round of 32: Juventus-SP 1-0 Figueirense (1994-10-29)
-- jogo só no ogol, incluído em Round of 16: Vitória-ES 0-0 Maruinense (1994-11-10)
-- jogo só no ogol, incluído em Round of 16: Ituano 0-0 Esportivo-MG (1994-11-10)
 - ida e volta de Sousa x CSA vinham com a mesma data (1994-10-27); ficam 1994-10-28, 1994-10-30 (do ogol)
 - ida e volta de Valeriodoce x Juventus-SP vinham com a mesma data (1994-11-06); ficam 1994-11-06, 1994-11-09 (do ogol)
 - ida e volta de Vitória-PE x ABC vinham com a mesma data (1994-11-06); ficam 1994-11-06, 1994-11-10 (do ogol)
-- 2 disputas de pênaltis tiradas do placar do ogol ou da nota da página (revisão CB-008)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Blumenau x Joinville 1994-09-17 -> 1994-09-18, ogol e Bola n@ Área contra a RSSSF (QC-006))
 
 ### 1995

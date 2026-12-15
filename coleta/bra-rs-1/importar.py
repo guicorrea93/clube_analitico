@@ -119,6 +119,9 @@ CORRIGE_OGOL: dict[tuple[str, str], tuple[str, str]] = {
     **{(str(_a), "70071"): ("241325", "Sociedade Esportiva São Borja (ficha 241325 do ogol, já no cadastro pela Série C); a "
                                       "ficha que o calendário usa é a da AE São Borja, de 2009")
        for _a in range(1919, 2009)},
+    # 1977 e 1978: o calendário do ogol põe o 14 de Julho de Livramento; a página dá o de Passo Fundo nos participantes
+    # ("Grêmio Esportivo e Recreativo 14 de Julho (Passo Fundo)"; RC5-101)
+    **{(_a, "24898"): ("92589", "GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)") for _a in ("1977", "1978")},
 }
 
 
@@ -257,6 +260,16 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
        for _a in ("1955", "1956", "1959") for _n in ("Cruzeiro", "CRUZEIRO")},
     **{(str(_a), _n): ("15853", "EC Cruzeiro, de Porto Alegre") for _a in range(1919, 1977) for _n in ("Cruzeiro", "CRUZEIRO")
        if str(_a) not in ("1955", "1956", "1959")},
+    # "14 de Julho" / "XIV DE JULHO": o de Livramento, menos nos anos em que os participantes da página dão o de Passo Fundo
+    # (1930, 1969-1972 e 1977-1979; em 1979 a RSSSF e o ogol davam dois clubes com os mesmos 34 jogos; RC5-101)
+    **{(_a, _n): ("92589", "GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)")
+       for _a in ("1930", "1969", "1970", "1971", "1972", "1977", "1978", "1979")
+       for _n in ("14 de Julho", "14 DE JULHO", "XIV DE JULHO", "XIV de Julho")},
+    # nos outros anos sem ogol (1927-1960), o de Livramento ("14 de Julho (Livramento)", "14 Livramento", "14 de Julho/L"
+    # nas páginas); sem isto, o nome lido em 1930 (Passo Fundo) passava para os anos seguintes
+    **{(str(_a), _n): ("24898", "14 de Julho, de Livramento (participantes da página da RSSSF)")
+       for _a in range(1919, 1969) if str(_a) != "1930"
+       for _n in ("14 de Julho", "14 DE JULHO", "XIV DE JULHO", "XIV de Julho", "14 Livramento", "14 de Julho/L")},
 }
 NOME_ANO.update(NOME_ANO_SEPARADOS)
 # 1975: "Rio-Grandense" é o Football Club Rio-Grandense, de Rio Grande (participantes da página; BRARS1-010)
@@ -566,7 +579,9 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         p.hora = p.hora or o.get("hora")
         p.rodada = p.rodada or o.get("rodada")
     for p in sorted(partidas, key=lambda p: (p.data is None, p.data or "")):
-        if p.fonte_id:
+        # jogo não disputado ("n/p") não casa com o ogol: o jogo do ogol daquele dia é outro (Mineiro 1940: "Atlético n/p
+        # Palestra Itália" na liga e o 1-3 da 1ª final, no mesmo 29/12; o n/p levava o placar e a final sumia)
+        if p.fonte_id or p.especial == "n/p":
             continue
         cands = [o for o in por_par.get((p.mandante, p.visitante), []) if o["id"] not in usados]
         if not cands:
@@ -1046,7 +1061,16 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         for c in (p.mandante, p.visitante):
             if ordem_fase[p.fase] == alcance[c]:
                 na_ultima[c].append(p)
+    # ... só quando ela é de liga (algum clube enfrenta dois ou mais): quem caiu no mata-mata (semifinal, quartas) fica pelos
+    # pontos da campanha (D-02 A; RC5-014: o Limoeiro de 2004 do Cearense, 27 pontos, tinha caído de 3º para 6º)
+    rivais: dict[tuple, set] = defaultdict(set)
+    for p in partidas:
+        rivais[(p.fase, p.mandante)].add(p.visitante)
+        rivais[(p.fase, p.visitante)].add(p.mandante)
+    fases_liga = {f for (f, _), r in rivais.items() if len(r) >= 2}
     def pts_ultima(c):
+        if not any(p.fase in fases_liga for p in na_ultima[c]):
+            return 0
         x = campanha(na_ultima[c]).get(c)
         return pv * x[1] + x[2] if x else 0
     def chave(c):
@@ -1242,7 +1266,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         log.append(f"{ano}: jogo anulado ou cancelado fica de fora: {j.mandante} {j.gm if j.gm is not None else ''}-"
                    f"{j.gv if j.gv is not None else ''} {j.visitante} ({j.data}) [{j.nota}]")
     # D-04 a: repescagem contra clube de fora da divisão (o campeão da 2ª divisão) fica só na observação da edição
-    tirados += repescagem_fora(ano, rs, log) + fora_total
+    # cancelados na própria linha da página (rsssf.CANCELADOS): só para tirar o mesmo jogo do ogol (RC5-019)
+    tirados += repescagem_fora(ano, rs, log) + fora_total + rsssf.CANCELADOS.get(int(str(ano)[:4]), [])
     rs = [j for j in rs if j not in tirados]
     og = [o for o in ler_ogol(ano) if not mesmo_jogo_tirado(o, tirados, ano, log)]
     rs_ok = ano not in BASE_OGOL
@@ -1315,7 +1340,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
-    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
+    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
     # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)

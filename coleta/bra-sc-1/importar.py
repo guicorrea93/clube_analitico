@@ -29,6 +29,7 @@ import clubes_sc1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_sc1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import placares_corrigidos  # noqa: E402
 import futebol_nacional  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
@@ -535,7 +536,9 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         p.hora = p.hora or o.get("hora")
         p.rodada = p.rodada or o.get("rodada")
     for p in sorted(partidas, key=lambda p: (p.data is None, p.data or "")):
-        if p.fonte_id:
+        # jogo não disputado ("n/p") não casa com o ogol: o jogo do ogol daquele dia é outro (Mineiro 1940: "Atlético n/p
+        # Palestra Itália" na liga e o 1-3 da 1ª final, no mesmo 29/12; o n/p levava o placar e a final sumia)
+        if p.fonte_id or p.especial == "n/p":
             continue
         cands = [o for o in por_par.get((p.mandante, p.visitante), []) if o["id"] not in usados]
         if not cands:
@@ -1040,7 +1043,16 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         for c in (p.mandante, p.visitante):
             if ordem_fase[p.fase] == alcance[c]:
                 na_ultima[c].append(p)
+    # ... só quando ela é de liga (algum clube enfrenta dois ou mais): quem caiu no mata-mata (semifinal, quartas) fica pelos
+    # pontos da campanha (D-02 A; RC5-014: o Limoeiro de 2004 do Cearense, 27 pontos, tinha caído de 3º para 6º)
+    rivais: dict[tuple, set] = defaultdict(set)
+    for p in partidas:
+        rivais[(p.fase, p.mandante)].add(p.visitante)
+        rivais[(p.fase, p.visitante)].add(p.mandante)
+    fases_liga = {f for (f, _), r in rivais.items() if len(r) >= 2}
     def pts_ultima(c):
+        if not any(p.fase in fases_liga for p in na_ultima[c]):
+            return 0
         x = campanha(na_ultima[c]).get(c)
         return pv * x[1] + x[2] if x else 0
     def chave(c):
@@ -1169,6 +1181,10 @@ def codigo_podio(c: str) -> str:
 # vice sem final de dois clubes, quando o 2º da tabela e o vice da Wikipédia divergem (revisão de 03/12): a decisão
 # pelo Futebol Nacional (temporada -> motivo); sem decisão, a importação para (classificacao, PARAR)
 VICE_PELA_WIKI: dict[str, str] = {
+    "1964": "Wikipédia (Inter de Lages); o Futebol Nacional dá o vice dividido entre Hercílio Luz e Internacional; nenhuma "
+            "fonte dá o Metropol, 2º da ordem calculada (RC5-007)",
+    "1966": "Wikipédia (Comercial) e o critério do quadrangular final do Futebol Nacional (6 pontos para os dois; Comercial com "
+            "3 vitórias, Metropol com 2); o Futebol Nacional dá o vice dividido entre Comercial e Metropol (RC5-007)",
     "1939": "Futebol Nacional e Wikipédia (Pery Ferroviário); o 2º da tabela é o Hercílio Luz",
     "1924": "Futebol Nacional (Trabalhista) e Wikipédia (Trabalhista); o 2º da tabela é o Continental",
     "1927": "Futebol Nacional (Brasil) e Wikipédia (Blumenau); o 2º da tabela é o Figueirense",
@@ -1196,8 +1212,6 @@ VICE_PELA_WIKI: dict[str, str] = {
     "2026": "Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Criciúma",
 }
 VICE_PELA_TABELA: dict[str, str] = {
-    "1964": "tabela (Metropol); o Futebol Nacional dá o vice dividido entre Hercílio Luz e Internacional; a Wikipédia, o Inter de Lages",
-    "1966": "tabela (Metropol); o Futebol Nacional dá o vice dividido entre Comercial e Metropol; a Wikipédia, o Comercial",
     "1973": "tabela e Futebol Nacional (Juventus(RS)); a Wikipédia dá Atlético Alto Vale",
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
@@ -1216,6 +1230,10 @@ NO_FIM: dict[str, dict[str, str]] = {}
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
+    "1964": ["vice: Internacional (Lages) pela Wikipédia; o Futebol Nacional dá o vice dividido entre Hercílio Luz e "
+             "Internacional (RC5-007)"],
+    "1966": ["vice: Comercial pela Wikipédia e pelo critério do quadrangular final (6 pontos para os dois, Comercial com "
+             "mais vitórias); o Futebol Nacional dá o vice dividido entre Comercial e Metropol (RC5-007)"],
     "1933": ["o campeonato não terminou e não teve campeão (RSSSF e Wikipédia)"],
     "1935": ["só o campeonato da FCD, reconhecido pela FCF; o da ACD (clubes de Joinville), paralelo, fica fora"],
     "1976": ["o Juventus de Rio do Sul ganhou no recurso os pontos do 1-1 contra o Figueirense (08/08, 1-0 por convenção) e o "
@@ -1317,7 +1335,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         log.append(f"{ano}: jogo anulado ou cancelado fica de fora: {j.mandante} {j.gm if j.gm is not None else ''}-"
                    f"{j.gv if j.gv is not None else ''} {j.visitante} ({j.data}) [{j.nota}]")
     # D-04 a: repescagem contra clube de fora da divisão (o campeão da 2ª divisão) fica só na observação da edição
-    tirados += repescagem_fora(ano, rs, log) + fora_total
+    # cancelados na própria linha da página (rsssf.CANCELADOS): só para tirar o mesmo jogo do ogol (RC5-019)
+    tirados += repescagem_fora(ano, rs, log) + fora_total + rsssf.CANCELADOS.get(int(str(ano)[:4]), [])
     rs = [j for j in rs if j not in tirados]
     og = [o for o in ler_ogol(ano) if not mesmo_jogo_tirado(o, tirados, ano, log)]
     rs_ok = ano not in BASE_OGOL
@@ -1392,9 +1411,12 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # (nos anos do Futebol Nacional, não: as datas corrigidas desses anos vieram do próprio Futebol Nacional; SC 1989)
     if not fn:
         datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 1976, os pontos do Juventus x Figueirense
+    # de 08/08 dados no recurso ao Juventus (BRASC1-004)
+    placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
-    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
+    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
     # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)

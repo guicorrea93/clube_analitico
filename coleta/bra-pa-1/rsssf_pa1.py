@@ -582,7 +582,9 @@ FASE_ANO: dict[str, dict[str, str]] = {}
 _TURNOS = ["1º Turno", "1º Turno - Semifinal", "1º Turno - Final", "2º Turno", "2º Turno - Semifinal", "2º Turno - Final",
            "Final"]
 FASE_SEQ: dict[str, list[str]] = {
-    "2004": ["Fase preliminar", "1º Turno", "2º Turno"],   # o "Final Match" sai como anulado (BRPA1-003)
+    # 2004: o "Final Match" repete a última partida do 2º turno (Paysandu 0-2 Remo, 04/04); sai no sem_repetidos do fim do
+    # importador (BRPA1-003)
+    "2004": ["Fase preliminar", "1º Turno", "2º Turno", "2º Turno"],
     "2005": ["Fase preliminar", "1º Turno", "1º Turno - Final", "2º Turno", "2º Turno - Final"],
     "2006": ["Fase preliminar", "1º Turno", "2º Turno", "2º Turno - Final", "Final"],
     "2007": ["Fase preliminar", *_TURNOS],

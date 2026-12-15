@@ -2900,11 +2900,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0244,1961,Fase única,ZONA SUL - FINAL,,1961-06-25,,Arapongas FC,Paranavaí,1,0,,,,,,,RSSSF Brasil,,,
 1961-0245,1961,Fase única,ZONA SUL - FINAL,,1961-06-25,,Comercial-PR,Portuguesa Londrinense,5,1,,,,,,,RSSSF Brasil,,,
 1961-0246,1961,Fase única,ZONA SUL - FINAL,,1961-06-25,,Ribeirão Claro,Tavorense,3,3,,,,,,,RSSSF Brasil,,,
-1961-0247,1961,Fase única,ZONA SUL - FINAL,,1961-06-25,,Cambaraense,Guarani-PR,0,1,,,,,,,RSSSF Brasil,,,
+1961-0247,1961,Fase única,ZONA SUL - FINAL,,1961-06-25,,Cambaraense,Guarani (Bandeirantes),0,1,,,,,,,RSSSF Brasil,,,
 1961-0248,1961,Fase única,ZONA SUL - FINAL,,1961-06-25,,Pindorama-PR,Jacarezinho,0,1,,,,,,,RSSSF Brasil,,,
 1961-0249,1961,Fase única,ZONA SUL - FINAL,,1961-07-02,,Tavorense,Pindorama-PR,2,2,,,,,,,RSSSF Brasil,,,
 1961-0250,1961,Fase única,ZONA SUL - FINAL,,1961-07-02,,Jacarezinho,Cambaraense,6,1,,,,,,,RSSSF Brasil,,,
-1961-0251,1961,Fase única,ZONA SUL - FINAL,,1961-07-02,,Guarani-PR,Ribeirão Claro,1,3,,,,,,,RSSSF Brasil,,,
+1961-0251,1961,Fase única,ZONA SUL - FINAL,,1961-07-02,,Guarani (Bandeirantes),Ribeirão Claro,1,3,,,,,,,RSSSF Brasil,,,
 1961-0252,1961,Fase única,ZONA SUL - FINAL,,1961-07-02,,Operário-PR,Santa Mariana,3,5,,,,,,,RSSSF Brasil,,,
 1961-0253,1961,Fase única,ZONA SUL - FINAL,,1961-07-09,,Independente-PR,Arapongas FC,4,0,,,,,,,RSSSF Brasil,,,
 1961-0254,1961,Fase única,ZONA SUL - FINAL,,1961-07-09,,Mandaguari,Londrina,1,1,,,,,,,RSSSF Brasil,,,
@@ -2924,7 +2924,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0268,1961,Fase única,ZONA SUL - FINAL,,1961-07-16,,Jacarezinho,Araucaria/SAP,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-16)
 1961-0269,1961,Fase única,ZONA SUL - FINAL,,1961-07-16,,Operário-PR,Cambaraense,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-16)
 1961-0270,1961,Fase única,ZONA SUL - FINAL,,1961-07-16,,Tavorense,Santa Mariana,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-16)
-1961-0271,1961,Fase única,ZONA SUL - FINAL,,1961-07-16,,Guarani-PR,Pindorama-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-16)
+1961-0271,1961,Fase única,ZONA SUL - FINAL,,1961-07-16,,Guarani (Bandeirantes),Pindorama-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-16)
 1961-0272,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Arapongas FC,Mandaguari,1,2,,,,,,,RSSSF Brasil,,,
 1961-0273,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Paranavaí,Londrina,0,0,,,,,,,RSSSF Brasil,,,
 1961-0274,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Nova Esperança,Comercial-PR,1,3,,,,,,,RSSSF Brasil,,,
@@ -2935,7 +2935,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0279,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Cambaraense,VII de Setembro,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-23)
 1961-0280,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Pindorama-PR,Operário-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-23)
 1961-0281,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Araucaria/SAP,Tavorense,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-23)
-1961-0282,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Santa Mariana,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-23)
+1961-0282,1961,Fase única,ZONA SUL - FINAL,,1961-07-23,,Santa Mariana,Guarani (Bandeirantes),1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-23)
 1961-0283,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Arapongas FC,Comercial-PR,2,2,,,,,,,RSSSF Brasil,,,
 1961-0284,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Londrina,Nacional-PR,1,1,,,,,,,RSSSF Brasil,,,
 1961-0285,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Apucarana,Cambé,3,0,,,,,,,RSSSF Brasil,,,
@@ -2943,7 +2943,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0287,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Mandaguari,Paranavaí,0,0,,,,,,,RSSSF Brasil,,,
 1961-0288,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Nova Esperança,Portuguesa Londrinense,5,1,,,,,,,RSSSF Brasil,,,
 1961-0289,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Operário-PR,Tavorense,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-30)
-1961-0290,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Guarani-PR,Jacarezinho,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-30)
+1961-0290,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Guarani (Bandeirantes),Jacarezinho,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-30)
 1961-0291,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Araucaria/SAP,Pindorama-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-30)
 1961-0292,1961,Fase única,ZONA SUL - FINAL,,1961-07-30,,Ribeirão Claro,Santa Mariana,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-07-30)
 1961-0293,1961,Fase única,ZONA SUL - FINAL,,1961-08-06,,Mandaguari,Cambé,4,0,,,,,,,RSSSF Brasil,,,
@@ -2961,7 +2961,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0305,1961,Fase única,ZONA SUL - FINAL,,1961-08-13,,Independente-PR,Nova Esperança,1,0,,,,,,,RSSSF Brasil,,,
 1961-0306,1961,Fase única,ZONA SUL - FINAL,,1961-08-13,,Ribeirão Claro,Cambaraense,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-13)
 1961-0307,1961,Fase única,ZONA SUL - FINAL,,1961-08-13,,Tavorense,VII de Setembro,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-13)
-1961-0308,1961,Fase única,ZONA SUL - FINAL,,1961-08-13,,Operário-PR,Guarani-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-13)
+1961-0308,1961,Fase única,ZONA SUL - FINAL,,1961-08-13,,Operário-PR,Guarani (Bandeirantes),1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-13)
 1961-0309,1961,Fase única,ZONA SUL - FINAL,,1961-08-13,,Araucaria/SAP,Santa Mariana,2,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-13)
 1961-0310,1961,Fase única,ZONA SUL - FINAL,,1961-08-16,,Mandaguari,Paranavaí,2,1,,,,,,,RSSSF Brasil,,,
 1961-0311,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,Comercial-PR,Independente-PR,0,0,,,,,,,RSSSF Brasil,,,
@@ -2971,7 +2971,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0315,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,Nova Esperança,Mandaguari,1,2,,,,,,,RSSSF Brasil,,,
 1961-0316,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,Pindorama-PR,Ribeirão Claro,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-20)
 1961-0317,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,VII de Setembro,Jacarezinho,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-20)
-1961-0318,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,Guarani-PR,Tavorense,6,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-20)
+1961-0318,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,Guarani (Bandeirantes),Tavorense,6,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-20)
 1961-0319,1961,Fase única,ZONA SUL - FINAL,,1961-08-20,,Cambaraense,Santa Mariana,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-20)
 1961-0320,1961,Fase única,ZONA SUL - FINAL,,1961-08-27,,Paranavaí,Nova Esperança,1,1,,,,,,,RSSSF Brasil,,,
 1961-0321,1961,Fase única,ZONA SUL - FINAL,,1961-08-27,,Londrina,Cambé,4,1,,,,,,,RSSSF Brasil,,,
@@ -2984,14 +2984,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0328,1961,Fase única,ZONA SUL - FINAL,,1961-08-27,,Pindorama-PR,Cambaraense,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-08-27)
 1961-0329,1961,Fase única,ZONA SUL - FINAL,,1961-09-07,,Portuguesa Londrinense,Cambé,0,3,,,,,,,RSSSF Brasil,,,
 1961-0330,1961,Fase única,ZONA SUL - FINAL,,1961-09-07,,Pindorama-PR,VII de Setembro,6,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-07)
-1961-0331,1961,Fase única,ZONA SUL - FINAL,,1961-09-07,,Araucaria/SAP,Guarani-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-07)
+1961-0331,1961,Fase única,ZONA SUL - FINAL,,1961-09-07,,Araucaria/SAP,Guarani (Bandeirantes),1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-07)
 1961-0332,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Cambé,Comercial-PR,1,2,,,,,,,RSSSF Brasil,,,
 1961-0333,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Apucarana,Londrina,2,1,,,,,,,RSSSF Brasil,,,
 1961-0334,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Arapongas FC,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,
 1961-0335,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Astorga,Nova Esperança,1,1,,,,,,,RSSSF Brasil,,,
 1961-0336,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Independente-PR,Paranavaí,1,2,,,,,,,RSSSF Brasil,,,
 1961-0337,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Tavorense,Ribeirão Claro,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-10-09)
-1961-0338,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Guarani-PR,Cambaraense,5,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-10-09)
+1961-0338,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Guarani (Bandeirantes),Cambaraense,5,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-10-09)
 1961-0339,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Jacarezinho,Pindorama-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-10-09)
 1961-0340,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Londrina,Nova Esperança,2,0,,,,,,,RSSSF Brasil,,,
 1961-0341,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Independente-PR,Cambé,3,3,,,,,,,RSSSF Brasil,,,
@@ -3000,7 +3000,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0344,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Arapongas FC,Astorga,3,1,,,,,,,RSSSF Brasil,,,
 1961-0345,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Ribeirão Claro,Pindorama-PR,6,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-17)
 1961-0346,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Jacarezinho,VII de Setembro,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-17)
-1961-0347,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Tavorense,Guarani-PR,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-17)
+1961-0347,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Tavorense,Guarani (Bandeirantes),3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-17)
 1961-0348,1961,Fase única,ZONA SUL - FINAL,,1961-09-17,,Santa Mariana,Cambaraense,6,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-17)
 1961-0349,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Cambé,Nova Esperança,3,0,,,,,,,RSSSF Brasil,,,
 1961-0350,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Independente-PR,Londrina,2,3,,,,,,,RSSSF Brasil,,,
@@ -3009,7 +3009,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0353,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Paranavaí,Arapongas FC,3,2,,,,,,,RSSSF Brasil,,,
 1961-0354,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Cambaraense,Ribeirão Claro,2,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-24)
 1961-0355,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,VII de Setembro,Tavorense,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-24)
-1961-0356,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Guarani-PR,Operário-PR,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-24)
+1961-0356,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Guarani (Bandeirantes),Operário-PR,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-24)
 1961-0357,1961,Fase única,ZONA SUL - FINAL,,1961-09-24,,Santa Mariana,Araucaria/SAP,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-24)
 1961-0358,1961,Fase única,ZONA SUL - FINAL,,1961-10-01,,Arapongas FC,Independente-PR,2,0,,,,,,,RSSSF Brasil,,,
 1961-0359,1961,Fase única,ZONA SUL - FINAL,,1961-10-01,,Londrina,Mandaguari,2,2,,,,,,,RSSSF Brasil,,,
@@ -3028,7 +3028,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0372,1961,Fase única,ZONA SUL - FINAL,,1961-10-18,,Ribeirão Claro,Jacarezinho,0,1,,,,,,,RSSSF Brasil,,,
 1961-0373,1961,Fase única,ZONA SUL - FINAL,,1961-10-18,,VII de Setembro,Cambaraense,6,1,,,,,,,RSSSF Brasil,,,
 1961-0374,1961,Fase única,ZONA SUL - FINAL,,1961-10-18,,Operário-PR,Pindorama-PR,2,2,,,,,,,RSSSF Brasil,,,
-1961-0375,1961,Fase única,ZONA SUL - FINAL,,1961-10-18,,Guarani-PR,Santa Mariana,1,0,,,,,,,RSSSF Brasil,,,
+1961-0375,1961,Fase única,ZONA SUL - FINAL,,1961-10-18,,Guarani (Bandeirantes),Santa Mariana,1,0,,,,,,,RSSSF Brasil,,,
 1961-0376,1961,Fase única,ZONA SUL - FINAL,,1961-10-18,,Tavorense,Araucaria/SAP,4,0,,,,,,,RSSSF Brasil,,,
 1961-0377,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,Mandaguari,Arapongas FC,1,1,,,,,,,RSSSF Brasil,,,
 1961-0378,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,Londrina,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,
@@ -3039,7 +3039,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0383,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,VII de Setembro,Pindorama-PR,3,3,,,,,,,RSSSF Brasil,,,
 1961-0384,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,Operário-PR,Ribeirão Claro,4,0,,,,,,,RSSSF Brasil,,,
 1961-0385,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,Tavorense,Cambaraense,7,3,,,,,,,RSSSF Brasil,,,
-1961-0386,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,Guarani-PR,Araucaria/SAP,0,0,,,,,,,RSSSF Brasil,,,
+1961-0386,1961,Fase única,ZONA SUL - FINAL,,1961-10-22,,Guarani (Bandeirantes),Araucaria/SAP,0,0,,,,,,,RSSSF Brasil,,,
 1961-0387,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Comercial-PR,Arapongas FC,1,0,,,,,,,RSSSF Brasil,,,
 1961-0388,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Nacional-PR,Londrina,2,1,,,,,,,RSSSF Brasil,,,
 1961-0389,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Cambé,Apucarana,2,0,,,,,,,RSSSF Brasil,,,
@@ -3049,10 +3049,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0393,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Araucaria/SAP,Jacarezinho,0,1,,,,,,,RSSSF Brasil,,,
 1961-0394,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Operário-PR,Cambaraense,3,2,,,,,,,RSSSF Brasil,,,
 1961-0395,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Santa Mariana,Tavorense,2,0,,,,,,,RSSSF Brasil,,,
-1961-0396,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Pindorama-PR,Guarani-PR,3,3,,,,,,,RSSSF Brasil,,,
+1961-0396,1961,Fase única,ZONA SUL - FINAL,,1961-10-29,,Pindorama-PR,Guarani (Bandeirantes),3,3,,,,,,,RSSSF Brasil,,,
 1961-0397,1961,Fase única,ZONA SUL - FINAL,,1961-11-01,,Pindorama-PR,Tavorense,3,2,,,,,,,RSSSF Brasil,,,
 1961-0398,1961,Fase única,ZONA SUL - FINAL,,1961-11-01,,Cambaraense,Jacarezinho,1,3,,,,,,,RSSSF Brasil,,,
-1961-0399,1961,Fase única,ZONA SUL - FINAL,,1961-11-01,,Ribeirão Claro,Guarani-PR,3,1,,,,,,,RSSSF Brasil,,,
+1961-0399,1961,Fase única,ZONA SUL - FINAL,,1961-11-01,,Ribeirão Claro,Guarani (Bandeirantes),3,1,,,,,,,RSSSF Brasil,,,
 1961-0400,1961,Fase única,ZONA SUL - FINAL,,1961-11-01,,Santa Mariana,Operário-PR,2,1,,,,,,,RSSSF Brasil,,,
 1961-0401,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Cambé,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,
 1961-0402,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Apucarana,Nacional-PR,3,2,,,,,,,RSSSF Brasil,,,
@@ -3060,7 +3060,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0404,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Nova Esperança,Arapongas FC,0,1,,,,,,,RSSSF Brasil,,,
 1961-0405,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Londrina,Astorga,7,1,,,,,,,RSSSF Brasil,,,
 1961-0406,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Tavorense,Operário-PR,6,1,,,,,,,RSSSF Brasil,,,
-1961-0407,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Jacarezinho,Guarani-PR,2,0,,,,,,,RSSSF Brasil,,,
+1961-0407,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Jacarezinho,Guarani (Bandeirantes),2,0,,,,,,,RSSSF Brasil,,,
 1961-0408,1961,Fase única,ZONA SUL - FINAL,,1961-11-05,,Santa Mariana,Ribeirão Claro,7,0,,,,,,,RSSSF Brasil,,,
 1961-0409,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Operário-PR,VII de Setembro,3,1,,,,,,,RSSSF Brasil,,,
 1961-0410,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Araucaria/SAP,Ribeirão Claro,2,0,,,,,,,RSSSF Brasil,,,
@@ -3071,13 +3071,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0415,1961,Fase única,ZONA SUL - FINAL,,1961-12-10,,Coritiba,Operário-PR,3,0,,,,,,,RSSSF Brasil,,,
 1961-0416,1961,Fase única,ZONA SUL - FINAL,,1961-12-10,,Comercial-PR,Mandaguari,0,0,,,,,,,RSSSF Brasil,,,
 1961-0417,1961,Fase única,ZONA SUL - FINAL,,1961-12-17,,Mandaguari,Comercial-PR,1,2,,,,,,,RSSSF Brasil,,,
-1961-0418,1961,Fase única,ZONA SUL - FINAL,,1962-01-10,,Guarani-PR,VII de Setembro,2,0,,,,,,,RSSSF Brasil,,,
+1961-0418,1961,Fase única,ZONA SUL - FINAL,,1962-01-10,,Guarani (Bandeirantes),VII de Setembro,2,0,,,,,,,RSSSF Brasil,,,
 1961-0419,1961,Fase única,ZONA SUL - FINAL,,1962-01-10,,Araucaria/SAP,Cambaraense,6,1,,,,,,,RSSSF Brasil,,,
 1961-0420,1961,Fase única,ZONA SUL - FINAL,,1962-01-11,,Araucaria/SAP,VII de Setembro,3,1,,,,,,,RSSSF Brasil,,,
 1961-0421,1961,Fase única,ZONA SUL - FINAL,,1962-01-14,,Comercial-PR,Mandaguari,2,1,,,,,,,RSSSF Brasil,,,
 1961-0422,1961,Fase única,ZONA SUL - FINAL,,1962-02-07,,VII de Setembro,Araucaria/SAP,4,1,,,,,,,RSSSF Brasil,,,
 1961-0423,1961,Fase única,ZONA SUL - FINAL,,1962-05-11,,Pindorama-PR,Araucaria/SAP,3,0,,,,,,,RSSSF Brasil,,,
-1961-0424,1961,Fase única,ZONA SUL - FINAL,,1962-06-08,,VII de Setembro,Guarani-PR,2,0,,,,,,,RSSSF Brasil,,,
+1961-0424,1961,Fase única,ZONA SUL - FINAL,,1962-06-08,,VII de Setembro,Guarani (Bandeirantes),2,0,,,,,,,RSSSF Brasil,,,
 1961-0425,1961,Fase única,ZONA SUL - FINAL,,1962-06-08,,Cambaraense,Araucaria/SAP,1,1,,,,,,,RSSSF Brasil,,,
 1961-0426,1961,Fase única,ZONA SUL - FINAL,,1962-06-25,,Araucaria/SAP,Operário-PR,4,3,,,,,,,RSSSF Brasil,,,
 1961-0427,1961,Fase única,ZONA SUL - FINAL,,1962-06-25,,Santa Mariana,VII de Setembro,4,1,,,,,,,RSSSF Brasil,,,
@@ -3528,397 +3528,396 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1962-0439,1962,Fase final,,,1963-04-17,,Coritiba,Cambaraense,4,0,,,,,,,RSSSF Brasil,,,
 1962-0440,1962,Fase final,,,1963-04-21,,Coritiba,Londrina,2,4,,,,,,,RSSSF Brasil,,,
 1962-0441,1962,Fase final,,,1963-04-24,,Londrina,Cambaraense,4,1,,,,,,,RSSSF Brasil,,,
-1963-0001,1963,1º Turno,Norte Novo,,1963-07-07,,Arapongas FC,Comercial-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0002,1963,1º Turno,Norte Novo,,1963-07-07,,Mandaguari,Nova Esperança,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0003,1963,1º Turno,Norte Novo,,1963-07-07,,Independente-PR,Cambé,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0004,1963,1º Turno,Norte Novo,,1963-07-07,,Grêmio Maringá,Nacional-PR,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0005,1963,1º Turno,Norte Novo,,1963-07-07,,Londrina,Paranavaí,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0006,1963,1º Turno,Norte Novo,,1963-07-14,,Mandaguari,Arapongas FC,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-14)
-1963-0007,1963,1º Turno,Norte Novo,,1963-07-14,,Comercial-PR,Independente-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-14)
-1963-0008,1963,1º Turno,Norte Novo,,1963-07-14,,Cambé,Nova Esperança,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-14)
-1963-0009,1963,1º Turno,Norte Novo,,1963-07-14,,Paranavaí,Grêmio Maringá,2,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-14)
-1963-0010,1963,1º Turno,Norte Novo,,1963-07-14,,Nacional-PR,Apucarana,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-14)
-1963-0011,1963,1º Turno,Norte Novo,,1963-07-21,,Cambé,Arapongas FC,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0012,1963,1º Turno,Norte Novo,,1963-07-21,,Nova Esperança,Independente-PR,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0013,1963,1º Turno,Norte Novo,,1963-07-21,,Comercial-PR,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0014,1963,1º Turno,Norte Novo,,1963-07-21,,Apucarana,Londrina,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0015,1963,1º Turno,Norte Novo,,1963-07-21,,Nacional-PR,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0016,1963,1º Turno,Norte Novo,,1963-07-28,,Independente-PR,Arapongas FC,3,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0017,1963,1º Turno,Norte Novo,,1963-07-28,,Nova Esperança,Comercial-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0018,1963,1º Turno,Norte Novo,,1963-07-28,,Cambé,Mandaguari,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0019,1963,1º Turno,Norte Novo,,1963-07-28,,Apucarana,Grêmio Maringá,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0020,1963,1º Turno,Norte Novo,,1963-07-28,,Londrina,Nacional-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0021,1963,1º Turno,Norte Novo,,1963-08-04,,Arapongas FC,Nova Esperança,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0022,1963,1º Turno,Norte Novo,,1963-08-04,,Mandaguari,Independente-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0023,1963,1º Turno,Norte Novo,,1963-08-04,,Comercial-PR,Cambé,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0024,1963,1º Turno,Norte Novo,,1963-08-04,,Grêmio Maringá,Londrina,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0025,1963,1º Turno,Norte Novo,,1963-08-04,,Paranavaí,Apucarana,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0026,1963,1º Turno,Norte Novo,,1964-05-25,,Mandaguari,Paranavaí,4,0,,,,,,,RSSSF Brasil,,,
-1963-0027,1963,1º Turno,Norte Novo,,1964-05-25,,Independente-PR,Apucarana,1,2,,,,,,,RSSSF Brasil,,,
-1963-0028,1963,1º Turno,Norte Novo,,1964-05-25,,Nova Esperança,Londrina,1,3,,,,,,,RSSSF Brasil,,,
-1963-0029,1963,1º Turno,Norte Novo,,1964-05-25,,Comercial-PR,Nacional-PR,1,0,,,,,,,RSSSF Brasil,,,
-1963-0030,1963,1º Turno,Norte Novo,,1964-05-25,,Arapongas FC,Grêmio Maringá,1,0,,,,,,,RSSSF Brasil,,,
-1963-0031,1963,1º Turno,Norte Novo,,1964-06-02,,Nacional-PR,Arapongas FC,1,2,,,,,,,RSSSF Brasil,,,
-1963-0032,1963,1º Turno,Norte Novo,,1964-06-02,,Londrina,Comercial-PR,1,1,,,,,,,RSSSF Brasil,,,
-1963-0033,1963,1º Turno,Norte Novo,,1964-06-02,,Paranavaí,Nova Esperança,2,1,,,,,,,RSSSF Brasil,,,
-1963-0034,1963,1º Turno,Norte Novo,,1964-06-02,,Apucarana,Mandaguari,2,1,,,,,,,RSSSF Brasil,,,
-1963-0035,1963,1º Turno,Norte Novo,,1964-06-02,,Grêmio Maringá,Cambé,2,0,,,,,,,RSSSF Brasil,,,
-1963-0036,1963,1º Turno,Norte Novo,,1964-06-09,,Arapongas FC,Londrina,1,4,,,,,,,RSSSF Brasil,,,
-1963-0037,1963,1º Turno,Norte Novo,,1964-06-09,,Comercial-PR,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,
-1963-0038,1963,1º Turno,Norte Novo,,1964-06-09,,Nova Esperança,Apucarana,0,1,,,,,,,RSSSF Brasil,,,
-1963-0039,1963,1º Turno,Norte Novo,,1964-06-09,,Independente-PR,Grêmio Maringá,1,4,,,,,,,RSSSF Brasil,,,
-1963-0040,1963,1º Turno,Norte Novo,,1964-06-09,,Cambé,Nacional-PR,2,2,,,,,,,RSSSF Brasil,,,
-1963-0041,1963,1º Turno,Norte Novo,,1964-06-16,,Paranavaí,Arapongas FC,0,0,,,,,,,RSSSF Brasil,,,
-1963-0042,1963,1º Turno,Norte Novo,,1964-06-16,,Apucarana,Comercial-PR,2,1,,,,,,,RSSSF Brasil,,,
-1963-0043,1963,1º Turno,Norte Novo,,1964-06-16,,Grêmio Maringá,Mandaguari,2,0,,,,,,,RSSSF Brasil,,,
-1963-0044,1963,1º Turno,Norte Novo,,1964-06-16,,Nacional-PR,Independente-PR,3,1,,,,,,,RSSSF Brasil,,,
-1963-0045,1963,1º Turno,Norte Novo,,1964-06-16,,Londrina,Cambé,2,2,,,,,,,RSSSF Brasil,,,
-1963-0046,1963,1º Turno,Norte Novo,,1964-06-23,,Arapongas FC,Apucarana,0,1,,,,,,,RSSSF Brasil,,,
-1963-0047,1963,1º Turno,Norte Novo,,1964-06-23,,Nova Esperança,Grêmio Maringá,1,2,,,,,,,RSSSF Brasil,,,
-1963-0048,1963,1º Turno,Norte Novo,,1964-06-23,,Mandaguari,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,
-1963-0049,1963,1º Turno,Norte Novo,,1964-06-23,,Independente-PR,Londrina,2,0,,,,,,,RSSSF Brasil,,,
-1963-0050,1963,1º Turno,Norte Novo,,1964-06-23,,Cambé,Paranavaí,3,1,,,,,,,RSSSF Brasil,,,
-1963-0051,1963,1º Turno,Norte Novo,,1964-06-30,,Grêmio Maringá,Comercial-PR,5,1,,,,,,,RSSSF Brasil,,,
-1963-0052,1963,1º Turno,Norte Novo,,1964-06-30,,Nacional-PR,Nova Esperança,2,2,,,,,,,RSSSF Brasil,,,
-1963-0053,1963,1º Turno,Norte Novo,,1964-06-30,,Londrina,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,
-1963-0054,1963,1º Turno,Norte Novo,,1964-06-30,,Paranavaí,Independente-PR,2,2,,,,,,,RSSSF Brasil,,,
-1963-0055,1963,1º Turno,Norte Novo,,1964-06-30,,Apucarana,Cambé,2,2,,,,,,,RSSSF Brasil,,,
-1963-0056,1963,1º Turno,Norte Novo,,,,Guarani-PR,Cambará,1,3,,,,,,,RSSSF Brasil,,,
-1963-0057,1963,1º Turno,Norte Velho,,1963-06-16,,Sertaneja,Cambará,1,2,,,,,,,RSSSF Brasil,,,
-1963-0058,1963,1º Turno,Norte Velho,,1963-06-16,,Santa Mariana,Ribeirão Claro,4,1,,,,,,,RSSSF Brasil,,,
-1963-0059,1963,1º Turno,Norte Velho,,1963-06-16,,Uraí,Guarani-PR,2,0,,,,,,,RSSSF Brasil,,,
-1963-0060,1963,1º Turno,Norte Velho,,1963-06-23,,Platinense,Andiraense,1,1,,,,,,,RSSSF Brasil,,,
-1963-0061,1963,1º Turno,Norte Velho,,1963-06-23,,Sertaneja,Jacarezinho,1,2,,,,,,,RSSSF Brasil,,,
-1963-0062,1963,1º Turno,Norte Velho,,1963-06-23,,Cambará,Guarani-PR,5,0,,,,,,,RSSSF Brasil,,,
-1963-0063,1963,1º Turno,Norte Velho,,1963-06-23,,Uraí,Santa Mariana,2,1,,,,,,,RSSSF Brasil,,,
-1963-0064,1963,1º Turno,Norte Velho,,1963-06-30,,Ribeirão Claro,Uraí,0,2,,,,,,,RSSSF Brasil,,,
-1963-0065,1963,1º Turno,Norte Velho,,1963-06-30,,Andiraense,Sertaneja,1,1,,,,,,,RSSSF Brasil,,,
-1963-0066,1963,1º Turno,Norte Velho,,1963-06-30,,Santa Mariana,Jacarezinho,1,1,,,,,,,RSSSF Brasil,,,
-1963-0067,1963,1º Turno,Norte Velho,,1963-06-30,,Platinense,Cambará,2,2,,,,,,,RSSSF Brasil,,,
-1963-0068,1963,1º Turno,Norte Velho,,1963-07-07,,Andiraense,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,
-1963-0069,1963,1º Turno,Norte Velho,,1963-07-07,,Jacarezinho,Uraí,3,1,,,,,,,RSSSF Brasil,,,
-1963-0070,1963,1º Turno,Norte Velho,,1963-07-07,,Ribeirão Claro,Platinense,0,3,,,,,,,RSSSF Brasil,,,
-1963-0071,1963,1º Turno,Norte Velho,,1963-07-07,,Santa Mariana,Cambará,2,1,,,,,,,RSSSF Brasil,,,
-1963-0072,1963,1º Turno,Norte Velho,,1963-07-14,,Platinense,Santa Mariana,2,0,,,,,,,RSSSF Brasil,,,
-1963-0073,1963,1º Turno,Norte Velho,,1963-07-14,,Guarani-PR,Sertaneja,1,3,,,,,,,RSSSF Brasil,,,
-1963-0074,1963,1º Turno,Norte Velho,,1963-07-14,,Jacarezinho,Andiraense,5,1,,,,,,,RSSSF Brasil,,,
-1963-0075,1963,1º Turno,Norte Velho,,1963-07-21,,Cambará,Andiraense,9,0,,,,,,,RSSSF Brasil,,,
-1963-0076,1963,1º Turno,Norte Velho,,1963-07-21,,Jacarezinho,Ribeirão Claro,4,0,,,,,,,RSSSF Brasil,,,
-1963-0077,1963,1º Turno,Norte Velho,,1963-07-21,,Sertaneja,Uraí,3,2,,,,,,,RSSSF Brasil,,,
-1963-0078,1963,1º Turno,Norte Velho,,1963-07-28,,Jacarezinho,Platinense,4,2,,,,,,,RSSSF Brasil,,,
-1963-0079,1963,1º Turno,Norte Velho,,1963-07-28,,Guarani-PR,Santa Mariana,2,1,,,,,,,RSSSF Brasil,,,
-1963-0080,1963,1º Turno,Norte Velho,,1963-07-28,,Cambará,Ribeirão Claro,7,0,,,,,,,RSSSF Brasil,,,
-1963-0081,1963,1º Turno,Norte Velho,,1963-08-04,,Guarani-PR,Platinense,0,2,,,,,,,RSSSF Brasil,,,
-1963-0082,1963,1º Turno,Norte Velho,,1963-08-04,,Santa Mariana,Sertaneja,0,4,,,,,,,RSSSF Brasil,,,
-1963-0083,1963,1º Turno,Norte Velho,,1963-08-04,,Cambará,Uraí,4,0,,,,,,,RSSSF Brasil,,,
-1963-0084,1963,1º Turno,Norte Velho,,1963-08-04,,Ribeirão Claro,Andiraense,1,1,,,,,,,RSSSF Brasil,,,
-1963-0085,1963,1º Turno,Norte Velho,,1963-08-11,,Andiraense,Santa Mariana,1,1,,,,,,,RSSSF Brasil,,,
-1963-0086,1963,1º Turno,Norte Velho,,1963-08-11,,Uraí,Platinense,1,2,,,,,,,RSSSF Brasil,,,
-1963-0087,1963,1º Turno,Norte Velho,,1963-08-11,,Sertaneja,Ribeirão Claro,3,2,,,,,,,RSSSF Brasil,,,
-1963-0088,1963,1º Turno,Norte Velho,,1963-08-11,,Guarani-PR,Jacarezinho,2,3,,,,,,,RSSSF Brasil,,,
-1963-0089,1963,1º Turno,Norte Velho,,1963-08-18,,Uraí,Andiraense,4,1,,,,,,,RSSSF Brasil,,,
-1963-0090,1963,1º Turno,Norte Velho,,1963-08-18,,Ribeirão Claro,Guarani-PR,6,2,,,,,,,RSSSF Brasil,,,
-1963-0091,1963,1º Turno,Norte Velho,,1963-08-18,,Platinense,Sertaneja,3,0,,,,,,,RSSSF Brasil,,,
-1963-0092,1963,1º Turno,Norte Velho,,1963-08-18,,Cambará,Jacarezinho,3,1,,,,,,,RSSSF Brasil,,,
-1963-0093,1963,1º Turno,Zona Sul,,1963-07-06,,Palestra Itália,Caramuru,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-06)
-1963-0094,1963,1º Turno,Zona Sul,,1963-07-07,,Seleto,Rio Branco-PR,0,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0095,1963,1º Turno,Zona Sul,,1963-07-07,,Guarani-PR,Operário-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-07)
-1963-0096,1963,1º Turno,Zona Sul,,1963-07-11,,Britânia,Coritiba,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-11)
-1963-0097,1963,1º Turno,Zona Sul,,1963-07-11,,Guarani-PR,Seleto,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-11)
-1963-0098,1963,1º Turno,Zona Sul,,1963-07-11,,Rio Branco-PR,Palestra Itália,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-11)
-1963-0099,1963,1º Turno,Zona Sul,,1963-07-11,,Bloco Morgenau,Caramuru,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-11)
-1963-0100,1963,1º Turno,Zona Sul,,1963-07-11,,União Olímpico,Ferroviário-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-11)
-1963-0101,1963,1º Turno,Zona Sul,,1963-07-11,,Athletico-PR,Operário-PR,7,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-11)
-1963-0102,1963,1º Turno,Zona Sul,,1963-07-13,,Água Verde,Primavera-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-13)
-1963-0103,1963,1º Turno,Zona Sul,,1963-07-18,,Palestra Itália,Seleto,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-18)
-1963-0104,1963,1º Turno,Zona Sul,,1963-07-20,,Ferroviário-PR,Rio Branco-PR,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-20)
-1963-0105,1963,1º Turno,Zona Sul,,1963-07-21,,Iraty,Guarani-PR,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0106,1963,1º Turno,Zona Sul,,1963-07-21,,Operário-PR,Bloco Morgenau,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0107,1963,1º Turno,Zona Sul,,1963-07-21,,Athletico-PR,União Olímpico,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0108,1963,1º Turno,Zona Sul,,1963-07-21,,Primavera-PR,Britânia,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0109,1963,1º Turno,Zona Sul,,1963-07-21,,Caramuru,Água Verde,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-21)
-1963-0110,1963,1º Turno,Zona Sul,,1963-07-27,,Britânia,Athletico-PR,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-27)
-1963-0111,1963,1º Turno,Zona Sul,,1963-07-27,,Água Verde,Bloco Morgenau,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-27)
-1963-0112,1963,1º Turno,Zona Sul,,1963-07-28,,Coritiba,Ferroviário-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0113,1963,1º Turno,Zona Sul,,1963-07-28,,Guarani-PR,Caramuru,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0114,1963,1º Turno,Zona Sul,,1963-07-28,,Iraty,Operário-PR,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0115,1963,1º Turno,Zona Sul,,1963-07-28,,Primavera-PR,Palestra Itália,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0116,1963,1º Turno,Zona Sul,,1963-07-28,,Seleto,União Olímpico,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-07-28)
-1963-0117,1963,1º Turno,Zona Sul,,1963-08-03,,Ferroviário-PR,Britânia,5,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-03)
-1963-0118,1963,1º Turno,Zona Sul,,1963-08-03,,Palestra Itália,Coritiba,0,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-03)
-1963-0119,1963,1º Turno,Zona Sul,,1963-08-04,,Athletico-PR,Água Verde,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0120,1963,1º Turno,Zona Sul,,1963-08-04,,Operário-PR,Seleto,5,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0121,1963,1º Turno,Zona Sul,,1963-08-04,,Caramuru,Iraty,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0122,1963,1º Turno,Zona Sul,,1963-08-04,,Primavera-PR,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0123,1963,1º Turno,Zona Sul,,1963-08-04,,União Olímpico,Rio Branco-PR,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-04)
-1963-0124,1963,1º Turno,Zona Sul,,1963-08-10,,Britânia,Iraty,0,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-10)
-1963-0125,1963,1º Turno,Zona Sul,,1963-08-10,,Rio Branco-PR,Primavera-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-10)
-1963-0126,1963,1º Turno,Zona Sul,,1963-08-10,,Água Verde,Guarani-PR,3,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-10)
-1963-0127,1963,1º Turno,Zona Sul,,1963-08-11,,Athletico-PR,Ferroviário-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-11)
-1963-0128,1963,1º Turno,Zona Sul,,1963-08-11,,Caramuru,União Olímpico,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-11)
-1963-0129,1963,1º Turno,Zona Sul,,1963-08-11,,Bloco Morgenau,Palestra Itália,6,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-11)
-1963-0130,1963,1º Turno,Zona Sul,,1963-08-11,,Seleto,Coritiba,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-11)
-1963-0131,1963,1º Turno,Zona Sul,,1963-08-15,,Palestra Itália,Água Verde,2,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-15)
-1963-0132,1963,1º Turno,Zona Sul,,1963-08-17,,Primavera-PR,Seleto,2,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-17)
-1963-0133,1963,1º Turno,Zona Sul,,1963-08-18,,Coritiba,Iraty,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-18)
-1963-0134,1963,1º Turno,Zona Sul,,1963-08-18,,União Olímpico,Operário-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-18)
-1963-0135,1963,1º Turno,Zona Sul,,1963-08-18,,Ferroviário-PR,Bloco Morgenau,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-18)
-1963-0136,1963,1º Turno,Zona Sul,,1963-08-18,,Rio Branco-PR,Caramuru,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-18)
-1963-0137,1963,1º Turno,Zona Sul,,1963-08-18,,Guarani-PR,Britânia,5,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-18)
-1963-0138,1963,1º Turno,Zona Sul,,1963-08-24,,Bloco Morgenau,Iraty,0,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-24)
-1963-0139,1963,1º Turno,Zona Sul,,1963-08-24,,Água Verde,Seleto,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-24)
-1963-0140,1963,1º Turno,Zona Sul,,1963-08-25,,Operário-PR,Primavera-PR,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-25)
-1963-0141,1963,1º Turno,Zona Sul,,1963-08-25,,Athletico-PR,Guarani-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-25)
-1963-0142,1963,1º Turno,Zona Sul,,1963-08-25,,União Olímpico,Coritiba,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-25)
-1963-0143,1963,1º Turno,Zona Sul,,1963-08-25,,Rio Branco-PR,Britânia,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-25)
-1963-0144,1963,1º Turno,Zona Sul,,1964-05-18,,Coritiba,Rio Branco-PR,1,1,,,,,,,RSSSF Brasil,,,
-1963-0145,1963,1º Turno,Zona Sul,,1964-05-18,,Primavera-PR,União Olímpico,1,2,,,,,,,RSSSF Brasil,,,
-1963-0146,1963,1º Turno,Zona Sul,,1964-05-19,,Caramuru,Operário-PR,1,1,,,,,,,RSSSF Brasil,,,
-1963-0147,1963,1º Turno,Zona Sul,,1964-05-19,,Palestra Itália,Athletico-PR,2,2,,,,,,,RSSSF Brasil,,,
-1963-0148,1963,1º Turno,Zona Sul,,1964-05-19,,Guarani-PR,Bloco Morgenau,5,1,,,,,,,RSSSF Brasil,,,
-1963-0149,1963,1º Turno,Zona Sul,,1964-05-19,,Água Verde,Iraty,3,1,,,,,,,RSSSF Brasil,,,
-1963-0150,1963,1º Turno,Zona Sul,,1964-05-19,,Seleto,Britânia,1,0,,,,,,,RSSSF Brasil,,,
-1963-0151,1963,1º Turno,Zona Sul,,1964-05-25,,Athletico-PR,Primavera-PR,4,1,,,,,,,RSSSF Brasil,,,
-1963-0152,1963,1º Turno,Zona Sul,,1964-05-25,,Bloco Morgenau,Coritiba,0,2,,,,,,,RSSSF Brasil,,,
-1963-0153,1963,1º Turno,Zona Sul,,1964-05-26,,Água Verde,Britânia,3,1,,,,,,,RSSSF Brasil,,,
-1963-0154,1963,1º Turno,Zona Sul,,1964-05-26,,Rio Branco-PR,Iraty,1,1,,,,,,,RSSSF Brasil,,,
-1963-0155,1963,1º Turno,Zona Sul,,1964-05-26,,União Olímpico,Guarani-PR,2,2,,,,,,,RSSSF Brasil,,,
-1963-0156,1963,1º Turno,Zona Sul,,1964-05-26,,Operário-PR,Palestra Itália,3,0,,,,,,,RSSSF Brasil,,,
-1963-0157,1963,1º Turno,Zona Sul,,1964-05-26,,Ferroviário-PR,Caramuru,6,1,,,,,,,RSSSF Brasil,,,
-1963-0158,1963,1º Turno,Zona Sul,,1964-06-01,,Coritiba,Guarani-PR,2,1,,,,,,,RSSSF Brasil,,,
-1963-0159,1963,1º Turno,Zona Sul,,1964-06-01,,Bloco Morgenau,Athletico-PR,1,4,,,,,,,RSSSF Brasil,,,
-1963-0160,1963,1º Turno,Zona Sul,,1964-06-02,,Rio Branco-PR,Operário-PR,4,2,,,,,,,RSSSF Brasil,,,
-1963-0161,1963,1º Turno,Zona Sul,,1964-06-02,,Caramuru,Seleto,0,0,,,,,,,RSSSF Brasil,,,
-1963-0162,1963,1º Turno,Zona Sul,,1964-06-02,,Ferroviário-PR,Água Verde,2,0,,,,,,,RSSSF Brasil,,,
-1963-0163,1963,1º Turno,Zona Sul,,1964-06-02,,Britânia,Palestra Itália,0,2,,,,,,,RSSSF Brasil,,,
-1963-0164,1963,1º Turno,Zona Sul,,1964-06-02,,Iraty,Primavera-PR,4,3,,,,,,,RSSSF Brasil,,,
-1963-0165,1963,1º Turno,Zona Sul,,1964-06-08,,Palestra Itália,Guarani-PR,2,3,,,,,,,RSSSF Brasil,,,
-1963-0166,1963,1º Turno,Zona Sul,,1964-06-09,,Caramuru,Coritiba,0,1,,,,,,,RSSSF Brasil,,,
-1963-0167,1963,1º Turno,Zona Sul,,1964-06-09,,Ferroviário-PR,Iraty,2,2,,,,,,,RSSSF Brasil,,,
-1963-0168,1963,1º Turno,Zona Sul,,1964-06-09,,Operário-PR,Britânia,2,0,,,,,,,RSSSF Brasil,,,
-1963-0169,1963,1º Turno,Zona Sul,,1964-06-09,,Seleto,Athletico-PR,2,2,,,,,,,RSSSF Brasil,,,
-1963-0170,1963,1º Turno,Zona Sul,,1964-06-09,,União Olímpico,Água Verde,2,0,,,,,,,RSSSF Brasil,,,
-1963-0171,1963,1º Turno,Zona Sul,,1964-06-09,,Bloco Morgenau,Rio Branco-PR,1,4,,,,,,,RSSSF Brasil,,,
-1963-0172,1963,1º Turno,Zona Sul,,1964-06-15,,Água Verde,Rio Branco-PR,1,0,,,,,,,RSSSF Brasil,,,
-1963-0173,1963,1º Turno,Zona Sul,,1964-06-15,,Britânia,União Olímpico,1,0,,,,,,,RSSSF Brasil,,,
-1963-0174,1963,1º Turno,Zona Sul,,1964-06-16,,Primavera-PR,Caramuru,1,1,,,,,,,RSSSF Brasil,,,
-1963-0175,1963,1º Turno,Zona Sul,,1964-06-16,,Guarani-PR,Ferroviário-PR,0,3,,,,,,,RSSSF Brasil,,,
-1963-0176,1963,1º Turno,Zona Sul,,1964-06-16,,Coritiba,Operário-PR,5,2,,,,,,,RSSSF Brasil,,,
-1963-0177,1963,1º Turno,Zona Sul,,1964-06-16,,Iraty,Athletico-PR,3,1,,,,,,,RSSSF Brasil,,,
-1963-0178,1963,1º Turno,Zona Sul,,1964-06-16,,Seleto,Bloco Morgenau,4,1,,,,,,,RSSSF Brasil,,,
-1963-0179,1963,1º Turno,Zona Sul,,1964-06-22,,Ferroviário-PR,Operário-PR,2,0,,,,,,,RSSSF Brasil,,,
-1963-0180,1963,1º Turno,Zona Sul,,1964-06-22,,Palestra Itália,União Olímpico,1,3,,,,,,,RSSSF Brasil,,,
-1963-0181,1963,1º Turno,Zona Sul,,1964-06-23,,Primavera-PR,Bloco Morgenau,1,3,,,,,,,RSSSF Brasil,,,
-1963-0182,1963,1º Turno,Zona Sul,,1964-06-23,,Iraty,Seleto,2,1,,,,,,,RSSSF Brasil,,,
-1963-0183,1963,1º Turno,Zona Sul,,1964-06-23,,Coritiba,Água Verde,2,3,,,,,,,RSSSF Brasil,,,
-1963-0184,1963,1º Turno,Zona Sul,,1964-06-23,,Rio Branco-PR,Guarani-PR,3,1,,,,,,,RSSSF Brasil,,,
-1963-0185,1963,1º Turno,Zona Sul,,1964-06-23,,Caramuru,Athletico-PR,2,2,,,,,,,RSSSF Brasil,,,
-1963-0186,1963,1º Turno,Zona Sul,,1964-06-29,,Coritiba,Primavera-PR,1,1,,,,,,,RSSSF Brasil,,,
-1963-0187,1963,1º Turno,Zona Sul,,1964-06-29,,Bloco Morgenau,União Olímpico,1,2,,,,,,,RSSSF Brasil,,,
-1963-0188,1963,1º Turno,Zona Sul,,1964-06-30,,Iraty,Palestra Itália,4,0,,,,,,,RSSSF Brasil,,,
-1963-0189,1963,1º Turno,Zona Sul,,1964-06-30,,Britânia,Caramuru,1,3,,,,,,,RSSSF Brasil,,,
-1963-0190,1963,1º Turno,Zona Sul,,1964-06-30,,Seleto,Ferroviário-PR,3,1,,,,,,,RSSSF Brasil,,,
-1963-0191,1963,1º Turno,Zona Sul,,1964-06-30,,Operário-PR,Água Verde,0,2,,,,,,,RSSSF Brasil,,,
-1963-0192,1963,1º Turno,Zona Sul,,1964-06-30,,Athletico-PR,Rio Branco-PR,3,2,,,,,,,RSSSF Brasil,,,
-1963-0193,1963,2º Turno,Norte Novo,,1963-09-08,,Grêmio Maringá,Arapongas FC,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0194,1963,2º Turno,Norte Novo,,1963-09-08,,Nacional-PR,Comercial-PR,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0195,1963,2º Turno,Norte Novo,,1963-09-08,,Londrina,Nova Esperança,7,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0196,1963,2º Turno,Norte Novo,,1963-09-08,,Paranavaí,Mandaguari,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0197,1963,2º Turno,Norte Novo,,1963-09-08,,Apucarana,Independente-PR,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0198,1963,2º Turno,Norte Novo,,1963-09-15,,Arapongas FC,Nacional-PR,3,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0199,1963,2º Turno,Norte Novo,,1963-09-15,,Comercial-PR,Londrina,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0200,1963,2º Turno,Norte Novo,,1963-09-15,,Nova Esperança,Paranavaí,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0201,1963,2º Turno,Norte Novo,,1963-09-15,,Mandaguari,Apucarana,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0202,1963,2º Turno,Norte Novo,,1963-09-15,,Cambé,Grêmio Maringá,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0203,1963,2º Turno,Norte Novo,,1963-09-22,,Londrina,Arapongas FC,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0204,1963,2º Turno,Norte Novo,,1963-09-22,,Paranavaí,Comercial-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0205,1963,2º Turno,Norte Novo,,1963-09-22,,Apucarana,Nova Esperança,5,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0206,1963,2º Turno,Norte Novo,,1963-09-22,,Grêmio Maringá,Independente-PR,5,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0207,1963,2º Turno,Norte Novo,,1963-09-22,,Nacional-PR,Cambé,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0208,1963,2º Turno,Norte Novo,,1963-09-29,,Arapongas FC,Paranavaí,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0209,1963,2º Turno,Norte Novo,,1963-09-29,,Comercial-PR,Apucarana,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0210,1963,2º Turno,Norte Novo,,1963-09-29,,Mandaguari,Grêmio Maringá,2,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0211,1963,2º Turno,Norte Novo,,1963-09-29,,Independente-PR,Nacional-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0212,1963,2º Turno,Norte Novo,,1963-09-29,,Cambé,Londrina,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0213,1963,2º Turno,Norte Novo,,1963-10-13,,Apucarana,Arapongas FC,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0214,1963,2º Turno,Norte Novo,,1963-10-13,,Grêmio Maringá,Nova Esperança,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0215,1963,2º Turno,Norte Novo,,1963-10-13,,Nacional-PR,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0216,1963,2º Turno,Norte Novo,,1963-10-13,,Londrina,Independente-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0217,1963,2º Turno,Norte Novo,,1963-10-13,,Paranavaí,Cambé,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0218,1963,2º Turno,Norte Novo,,1963-10-20,,Comercial-PR,Grêmio Maringá,1,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0219,1963,2º Turno,Norte Novo,,1963-10-20,,Nova Esperança,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0220,1963,2º Turno,Norte Novo,,1963-10-20,,Independente-PR,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0221,1963,2º Turno,Norte Novo,,1963-10-20,,Cambé,Apucarana,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0222,1963,2º Turno,Norte Novo,,1963-10-27,,Nova Esperança,Mandaguari,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0223,1963,2º Turno,Norte Novo,,1963-10-27,,Cambé,Independente-PR,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0224,1963,2º Turno,Norte Novo,,1963-10-27,,Nacional-PR,Grêmio Maringá,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0225,1963,2º Turno,Norte Novo,,1963-10-27,,Paranavaí,Londrina,5,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0226,1963,2º Turno,Norte Novo,,1963-11-03,,Arapongas FC,Mandaguari,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0227,1963,2º Turno,Norte Novo,,1963-11-03,,Nova Esperança,Cambé,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0228,1963,2º Turno,Norte Novo,,1963-11-03,,Grêmio Maringá,Paranavaí,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0229,1963,2º Turno,Norte Novo,,1963-11-03,,Apucarana,Nacional-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0230,1963,2º Turno,Norte Novo,,1963-11-10,,Arapongas FC,Cambé,5,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0231,1963,2º Turno,Norte Novo,,1963-11-10,,Independente-PR,Nova Esperança,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0232,1963,2º Turno,Norte Novo,,1963-11-10,,Londrina,Apucarana,4,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0233,1963,2º Turno,Norte Novo,,1963-11-10,,Paranavaí,Nacional-PR,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0234,1963,2º Turno,Norte Novo,,1963-11-17,,Arapongas FC,Independente-PR,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0235,1963,2º Turno,Norte Novo,,1963-11-17,,Comercial-PR,Nova Esperança,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0236,1963,2º Turno,Norte Novo,,1963-11-17,,Mandaguari,Cambé,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0237,1963,2º Turno,Norte Novo,,1963-11-17,,Grêmio Maringá,Apucarana,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0238,1963,2º Turno,Norte Novo,,1963-11-17,,Nacional-PR,Londrina,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0239,1963,2º Turno,Norte Novo,,1963-11-24,,Nova Esperança,Arapongas FC,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0240,1963,2º Turno,Norte Novo,,1963-11-24,,Independente-PR,Mandaguari,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0241,1963,2º Turno,Norte Novo,,1963-11-24,,Cambé,Comercial-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0242,1963,2º Turno,Norte Novo,,1963-11-24,,Londrina,Grêmio Maringá,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0243,1963,2º Turno,Norte Novo,,1963-11-24,,Apucarana,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0244,1963,2º Turno,Norte Novo,,1963-12-01,,Mandaguari,Londrina,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-01)
-1963-0245,1963,2º Turno,Norte Velho,,1963-09-08,,Ribeirão Claro,Santa Mariana,2,2,,,,,,,RSSSF Brasil,,,
-1963-0246,1963,2º Turno,Norte Velho,,1963-09-08,,Cambará,Sertaneja,6,1,,,,,,,RSSSF Brasil,,,
-1963-0247,1963,2º Turno,Norte Velho,,1963-09-08,,Guarani-PR,Uraí,1,2,,,,,,,RSSSF Brasil,,,
-1963-0248,1963,2º Turno,Norte Velho,,1963-09-15,,Andiraense,Platinense,1,3,,,,,,,RSSSF Brasil,,,
-1963-0249,1963,2º Turno,Norte Velho,,1963-09-15,,Jacarezinho,Sertaneja,7,1,,,,,,,RSSSF Brasil,,,
-1963-0250,1963,2º Turno,Norte Velho,,1963-09-15,,Guarani-PR,Cambará,1,3,,,,,,,RSSSF Brasil,,,
-1963-0251,1963,2º Turno,Norte Velho,,1963-09-15,,Santa Mariana,Uraí,4,0,,,,,,,RSSSF Brasil,,,
-1963-0252,1963,2º Turno,Norte Velho,,1963-09-22,,Uraí,Ribeirão Claro,2,3,,,,,,,RSSSF Brasil,,,
-1963-0253,1963,2º Turno,Norte Velho,,1963-09-22,,Sertaneja,Andiraense,1,0,,,,,,,RSSSF Brasil,,,
-1963-0254,1963,2º Turno,Norte Velho,,1963-09-22,,Jacarezinho,Santa Mariana,1,0,,,,,,,RSSSF Brasil,,,
-1963-0255,1963,2º Turno,Norte Velho,,1963-09-22,,Cambará,Platinense,1,2,,,,,,,RSSSF Brasil,,,
-1963-0256,1963,2º Turno,Norte Velho,,1963-09-29,,Guarani-PR,Andiraense,4,2,,,,,,,RSSSF Brasil,,,
-1963-0257,1963,2º Turno,Norte Velho,,1963-09-29,,Uraí,Jacarezinho,1,1,,,,,,,RSSSF Brasil,,,
-1963-0258,1963,2º Turno,Norte Velho,,1963-09-29,,Platinense,Ribeirão Claro,2,1,,,,,,,RSSSF Brasil,,,
-1963-0259,1963,2º Turno,Norte Velho,,1963-10-13,,Santa Mariana,Platinense,2,0,,,,,,,RSSSF Brasil,,,
-1963-0260,1963,2º Turno,Norte Velho,,1963-10-13,,Sertaneja,Guarani-PR,2,5,,,,,,,RSSSF Brasil,,,
-1963-0261,1963,2º Turno,Norte Velho,,1963-10-13,,Andiraense,Jacarezinho,0,2,,,,,,,RSSSF Brasil,,,
-1963-0262,1963,2º Turno,Norte Velho,,1963-10-20,,Andiraense,Cambará,1,2,,,,,,,RSSSF Brasil,,,
-1963-0263,1963,2º Turno,Norte Velho,,1963-10-20,,Ribeirão Claro,Jacarezinho,1,2,,,,,,,RSSSF Brasil,,,
-1963-0264,1963,2º Turno,Norte Velho,,1963-10-20,,Uraí,Sertaneja,3,0,,,,,,,RSSSF Brasil,,,
-1963-0265,1963,2º Turno,Norte Velho,,1963-10-27,,Platinense,Jacarezinho,2,2,,,,,,,RSSSF Brasil,,,
-1963-0266,1963,2º Turno,Norte Velho,,1963-10-27,,Ribeirão Claro,Cambará,0,1,,,,,,,RSSSF Brasil,,,
-1963-0267,1963,2º Turno,Norte Velho,,1963-10-27,,Santa Mariana,Guarani-PR,1,3,,,,,,,RSSSF Brasil,,,
-1963-0268,1963,2º Turno,Norte Velho,,1963-11-03,,Platinense,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,
-1963-0269,1963,2º Turno,Norte Velho,,1963-11-03,,Sertaneja,Santa Mariana,1,2,,,,,,,RSSSF Brasil,,,
-1963-0270,1963,2º Turno,Norte Velho,,1963-11-03,,Uraí,Cambará,1,2,,,,,,,RSSSF Brasil,,,
-1963-0271,1963,2º Turno,Norte Velho,,1963-11-03,,Andiraense,Ribeirão Claro,0,2,,,,,,,RSSSF Brasil,,,
-1963-0272,1963,2º Turno,Norte Velho,,1963-11-10,,Santa Mariana,Andiraense,3,2,,,,,,,RSSSF Brasil,,,
-1963-0273,1963,2º Turno,Norte Velho,,1963-11-10,,Platinense,Uraí,2,0,,,,,,,RSSSF Brasil,,,
-1963-0274,1963,2º Turno,Norte Velho,,1963-11-10,,Ribeirão Claro,Sertaneja,0,0,,,,,,,RSSSF Brasil,,,
-1963-0275,1963,2º Turno,Norte Velho,,1963-11-10,,Jacarezinho,Guarani-PR,1,0,,,,,,,RSSSF Brasil,,,
-1963-0276,1963,2º Turno,Norte Velho,,1963-11-17,,Uraí,Andiraense,2,0,,,,,,,RSSSF Brasil,,,
-1963-0277,1963,2º Turno,Norte Velho,,1963-11-17,,Cambará,Jacarezinho,2,0,,,,,,,RSSSF Brasil,,,
-1963-0278,1963,2º Turno,Norte Velho,,1963-11-17,,Guarani-PR,Ribeirão Claro,3,2,,,,,,,RSSSF Brasil,,,
-1963-0279,1963,2º Turno,Norte Velho,,1963-11-17,,Sertaneja,Platinense,1,1,,,,,,,RSSSF Brasil,,[date unknowed],
-1963-0280,1963,2º Turno,Norte Velho,,1963-11-17,,Guarani-PR,Cambará,1,3,,,,,,,RSSSF Brasil,,,
-1963-0281,1963,2º Turno,Zona Sul,,1963-08-31,,Britânia,Seleto,0,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-31)
-1963-0282,1963,2º Turno,Zona Sul,,1963-08-31,,União Olímpico,Primavera-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-08-31)
-1963-0283,1963,2º Turno,Zona Sul,,1963-09-01,,Iraty,Água Verde,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-01)
-1963-0284,1963,2º Turno,Zona Sul,,1963-09-01,,Athletico-PR,Palestra Itália,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-01)
-1963-0285,1963,2º Turno,Zona Sul,,1963-09-01,,Rio Branco-PR,Coritiba,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-01)
-1963-0286,1963,2º Turno,Zona Sul,,1963-09-01,,Operário-PR,Caramuru,5,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-01)
-1963-0287,1963,2º Turno,Zona Sul,,1963-09-01,,Bloco Morgenau,Guarani-PR,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-01)
-1963-0288,1963,2º Turno,Zona Sul,,1963-09-07,,Britânia,Água Verde,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-07)
-1963-0289,1963,2º Turno,Zona Sul,,1963-09-07,,Primavera-PR,Athletico-PR,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-07)
-1963-0290,1963,2º Turno,Zona Sul,,1963-09-08,,Coritiba,Bloco Morgenau,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0291,1963,2º Turno,Zona Sul,,1963-09-08,,Palestra Itália,Operário-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0292,1963,2º Turno,Zona Sul,,1963-09-08,,Guarani-PR,União Olímpico,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0293,1963,2º Turno,Zona Sul,,1963-09-08,,Caramuru,Ferroviário-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0294,1963,2º Turno,Zona Sul,,1963-09-08,,Iraty,Rio Branco-PR,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-08)
-1963-0295,1963,2º Turno,Zona Sul,,1963-09-14,,Primavera-PR,Iraty,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-14)
-1963-0296,1963,2º Turno,Zona Sul,,1963-09-14,,Água Verde,Ferroviário-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-14)
-1963-0297,1963,2º Turno,Zona Sul,,1963-09-14,,Guarani-PR,Coritiba,2,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-14)
-1963-0298,1963,2º Turno,Zona Sul,,1963-09-14,,Operário-PR,Rio Branco-PR,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-14)
-1963-0299,1963,2º Turno,Zona Sul,,1963-09-14,,Seleto,Caramuru,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-14)
-1963-0300,1963,2º Turno,Zona Sul,,1963-09-15,,Palestra Itália,Britânia,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0301,1963,2º Turno,Zona Sul,,1963-09-15,,Athletico-PR,Bloco Morgenau,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-15)
-1963-0302,1963,2º Turno,Zona Sul,,1963-09-21,,Britânia,Operário-PR,5,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-21)
-1963-0303,1963,2º Turno,Zona Sul,,1963-09-21,,Água Verde,União Olímpico,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-21)
-1963-0304,1963,2º Turno,Zona Sul,,1963-09-22,,Coritiba,Caramuru,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0305,1963,2º Turno,Zona Sul,,1963-09-22,,Guarani-PR,Palestra Itália,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0306,1963,2º Turno,Zona Sul,,1963-09-22,,Athletico-PR,Seleto,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0307,1963,2º Turno,Zona Sul,,1963-09-22,,Iraty,Ferroviário-PR,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0308,1963,2º Turno,Zona Sul,,1963-09-22,,Rio Branco-PR,Bloco Morgenau,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-22)
-1963-0309,1963,2º Turno,Zona Sul,,1963-09-28,,Bloco Morgenau,Seleto,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-28)
-1963-0310,1963,2º Turno,Zona Sul,,1963-09-28,,Ferroviário-PR,Guarani-PR,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-28)
-1963-0311,1963,2º Turno,Zona Sul,,1963-09-29,,Caramuru,Primavera-PR,3,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0312,1963,2º Turno,Zona Sul,,1963-09-29,,Operário-PR,Coritiba,1,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0313,1963,2º Turno,Zona Sul,,1963-09-29,,Athletico-PR,Iraty,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0314,1963,2º Turno,Zona Sul,,1963-09-29,,União Olímpico,Britânia,6,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0315,1963,2º Turno,Zona Sul,,1963-09-29,,Rio Branco-PR,Água Verde,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-09-29)
-1963-0316,1963,2º Turno,Zona Sul,,1963-10-12,,Operário-PR,Ferroviário-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-12)
-1963-0317,1963,2º Turno,Zona Sul,,1963-10-12,,Athletico-PR,Caramuru,6,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-12)
-1963-0318,1963,2º Turno,Zona Sul,,1963-10-13,,Bloco Morgenau,Primavera-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0319,1963,2º Turno,Zona Sul,,1963-10-13,,Água Verde,Coritiba,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0320,1963,2º Turno,Zona Sul,,1963-10-13,,Seleto,Iraty,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0321,1963,2º Turno,Zona Sul,,1963-10-13,,Guarani-PR,Rio Branco-PR,2,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0322,1963,2º Turno,Zona Sul,,1963-10-13,,União Olímpico,Palestra Itália,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-13)
-1963-0323,1963,2º Turno,Zona Sul,,1963-10-19,,Primavera-PR,Coritiba,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-19)
-1963-0324,1963,2º Turno,Zona Sul,,1963-10-19,,Ferroviário-PR,Seleto,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-19)
-1963-0325,1963,2º Turno,Zona Sul,,1963-10-20,,Palestra Itália,Iraty,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0326,1963,2º Turno,Zona Sul,,1963-10-20,,Caramuru,Britânia,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0327,1963,2º Turno,Zona Sul,,1963-10-20,,Água Verde,Operário-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0328,1963,2º Turno,Zona Sul,,1963-10-20,,Rio Branco-PR,Athletico-PR,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0329,1963,2º Turno,Zona Sul,,1963-10-20,,União Olímpico,Bloco Morgenau,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-20)
-1963-0330,1963,2º Turno,Zona Sul,,1963-10-26,,Ferroviário-PR,Primavera-PR,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-26)
-1963-0331,1963,2º Turno,Zona Sul,,1963-10-27,,Bloco Morgenau,Britânia,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0332,1963,2º Turno,Zona Sul,,1963-10-27,,Rio Branco-PR,Seleto,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0333,1963,2º Turno,Zona Sul,,1963-10-27,,Athletico-PR,Coritiba,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0334,1963,2º Turno,Zona Sul,,1963-10-27,,Caramuru,Palestra Itália,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-27)
-1963-0335,1963,2º Turno,Zona Sul,,1963-10-30,,União Olímpico,Iraty,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-30)
-1963-0336,1963,2º Turno,Zona Sul,,1963-10-30,,Operário-PR,Guarani-PR,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-10-30)
-1963-0337,1963,2º Turno,Zona Sul,,1963-11-01,,Coritiba,Britânia,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-01)
-1963-0338,1963,2º Turno,Zona Sul,,1963-11-02,,Primavera-PR,Água Verde,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-02)
-1963-0339,1963,2º Turno,Zona Sul,,1963-11-02,,Ferroviário-PR,União Olímpico,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-02)
-1963-0340,1963,2º Turno,Zona Sul,,1963-11-03,,Seleto,Guarani-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0341,1963,2º Turno,Zona Sul,,1963-11-03,,Palestra Itália,Rio Branco-PR,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0342,1963,2º Turno,Zona Sul,,1963-11-03,,Caramuru,Bloco Morgenau,5,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0343,1963,2º Turno,Zona Sul,,1963-11-03,,Operário-PR,Athletico-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-03)
-1963-0344,1963,2º Turno,Zona Sul,,1963-11-09,,Britânia,Primavera-PR,2,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-09)
-1963-0345,1963,2º Turno,Zona Sul,,1963-11-10,,Guarani-PR,Iraty,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0346,1963,2º Turno,Zona Sul,,1963-11-10,,Seleto,Palestra Itália,4,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0347,1963,2º Turno,Zona Sul,,1963-11-10,,Água Verde,Caramuru,7,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0348,1963,2º Turno,Zona Sul,,1963-11-10,,Rio Branco-PR,Ferroviário-PR,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0349,1963,2º Turno,Zona Sul,,1963-11-10,,Bloco Morgenau,Operário-PR,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0350,1963,2º Turno,Zona Sul,,1963-11-10,,União Olímpico,Athletico-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-10)
-1963-0351,1963,2º Turno,Zona Sul,,1963-11-16,,União Olímpico,Seleto,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-16)
-1963-0352,1963,2º Turno,Zona Sul,,1963-11-16,,Palestra Itália,Primavera-PR,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-16)
-1963-0353,1963,2º Turno,Zona Sul,,1963-11-17,,Caramuru,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0354,1963,2º Turno,Zona Sul,,1963-11-17,,Athletico-PR,Britânia,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0355,1963,2º Turno,Zona Sul,,1963-11-17,,Operário-PR,Iraty,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0356,1963,2º Turno,Zona Sul,,1963-11-17,,Bloco Morgenau,Água Verde,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-17)
-1963-0357,1963,2º Turno,Zona Sul,,1963-11-19,,Ferroviário-PR,Coritiba,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-19)
-1963-0358,1963,2º Turno,Zona Sul,,1963-11-23,,Britânia,Ferroviário-PR,1,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-23)
-1963-0359,1963,2º Turno,Zona Sul,,1963-11-23,,Rio Branco-PR,União Olímpico,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-23)
-1963-0360,1963,2º Turno,Zona Sul,,1963-11-24,,Água Verde,Athletico-PR,3,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0361,1963,2º Turno,Zona Sul,,1963-11-24,,Seleto,Operário-PR,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0362,1963,2º Turno,Zona Sul,,1963-11-24,,Coritiba,Palestra Itália,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0363,1963,2º Turno,Zona Sul,,1963-11-24,,Iraty,Caramuru,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0364,1963,2º Turno,Zona Sul,,1963-11-24,,Guarani-PR,Primavera-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-24)
-1963-0365,1963,2º Turno,Zona Sul,,1963-11-30,,Ferroviário-PR,Athletico-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-30)
-1963-0366,1963,2º Turno,Zona Sul,,1963-11-30,,Coritiba,Seleto,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-11-30)
-1963-0367,1963,2º Turno,Zona Sul,,1963-12-01,,Palestra Itália,Bloco Morgenau,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-01)
-1963-0368,1963,2º Turno,Zona Sul,,1963-12-01,,Primavera-PR,Rio Branco-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-01)
-1963-0369,1963,2º Turno,Zona Sul,,1963-12-01,,Guarani-PR,Água Verde,1,7,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-01)
-1963-0370,1963,2º Turno,Zona Sul,,1963-12-01,,Iraty,Britânia,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-01)
-1963-0371,1963,2º Turno,Zona Sul,,1963-12-07,,Rio Branco-PR,Caramuru,7,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-07)
-1963-0372,1963,2º Turno,Zona Sul,,1963-12-07,,Bloco Morgenau,Ferroviário-PR,1,8,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-07)
-1963-0373,1963,2º Turno,Zona Sul,,1963-12-08,,Seleto,Primavera-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-08)
-1963-0374,1963,2º Turno,Zona Sul,,1963-12-08,,Britânia,Guarani-PR,4,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-08)
-1963-0375,1963,2º Turno,Zona Sul,,1963-12-08,,Operário-PR,União Olímpico,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-08)
-1963-0376,1963,2º Turno,Zona Sul,,1963-12-08,,Água Verde,Palestra Itália,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-08)
-1963-0377,1963,2º Turno,Zona Sul,,1963-12-12,,Palestra Itália,Ferroviário-PR,2,6,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-12)
-1963-0378,1963,2º Turno,Zona Sul,,1963-12-14,,Britânia,Rio Branco-PR,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-14)
-1963-0379,1963,2º Turno,Zona Sul,,1963-12-15,,Coritiba,União Olímpico,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-15)
-1963-0380,1963,2º Turno,Zona Sul,,1963-12-15,,Primavera-PR,Operário-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-15)
-1963-0381,1963,2º Turno,Zona Sul,,1963-12-15,,Seleto,Água Verde,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1964-12-15)
-1963-0382,1963,2º Turno - Final,,,1964-01-19,,Água Verde,Ferroviário-PR,3,3,,,,,,,RSSSF Brasil,,,
-1963-0383,1963,2º Turno - Final,,,1964-01-26,,Ferroviário-PR,Água Verde,1,0,,,,,,,RSSSF Brasil,,,
-1963-0384,1963,Primeira fase - Final,,,1964-02-02,,Iraty,Ferroviário-PR,0,3,,,,,,,RSSSF Brasil,,,
-1963-0385,1963,Primeira fase - Final,,,1964-02-06,,Ferroviário-PR,Iraty,3,1,,,,,,,RSSSF Brasil,,,
-1963-0386,1963,Fase final,,,1964-02-23,,Grêmio Maringá,Ferroviário-PR,3,2,,,,,,,RSSSF Brasil,,,
-1963-0387,1963,Fase final,,,1964-03-01,,Cambará,Grêmio Maringá,2,3,,,,,,,RSSSF Brasil,,,
-1963-0388,1963,Fase final,,,1964-03-08,,Cambará,Ferroviário-PR,2,3,,,,,,,RSSSF Brasil,,,
-1963-0389,1963,Fase final,,,1964-03-15,,Grêmio Maringá,Cambará,3,1,,,,,,,RSSSF Brasil,,,
-1963-0390,1963,Fase final,,,1964-03-22,,Ferroviário-PR,Cambará,4,2,,,,,,,RSSSF Brasil,,,
-1963-0391,1963,Fase final,,,1964-03-29,,Ferroviário-PR,Grêmio Maringá,2,2,,,,,,,RSSSF Brasil,,,
+1963-0001,1963,1º Turno,Norte Novo,,1963-05-25,,Mandaguari,Paranavaí,4,0,,,,,,,RSSSF Brasil,,,
+1963-0002,1963,1º Turno,Norte Novo,,1963-05-25,,Independente-PR,Apucarana,1,2,,,,,,,RSSSF Brasil,,,
+1963-0003,1963,1º Turno,Norte Novo,,1963-05-25,,Nova Esperança,Londrina,1,3,,,,,,,RSSSF Brasil,,,
+1963-0004,1963,1º Turno,Norte Novo,,1963-05-25,,Comercial-PR,Nacional-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0005,1963,1º Turno,Norte Novo,,1963-05-25,,Arapongas FC,Grêmio Maringá,1,0,,,,,,,RSSSF Brasil,,,
+1963-0006,1963,1º Turno,Norte Novo,,1963-06-02,,Nacional-PR,Arapongas FC,1,2,,,,,,,RSSSF Brasil,,,
+1963-0007,1963,1º Turno,Norte Novo,,1963-06-02,,Londrina,Comercial-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0008,1963,1º Turno,Norte Novo,,1963-06-02,,Paranavaí,Nova Esperança,2,1,,,,,,,RSSSF Brasil,,,
+1963-0009,1963,1º Turno,Norte Novo,,1963-06-02,,Apucarana,Mandaguari,2,1,,,,,,,RSSSF Brasil,,,
+1963-0010,1963,1º Turno,Norte Novo,,1963-06-02,,Grêmio Maringá,Cambé,2,0,,,,,,,RSSSF Brasil,,,
+1963-0011,1963,1º Turno,Norte Novo,,1963-06-09,,Arapongas FC,Londrina,1,4,,,,,,,RSSSF Brasil,,,
+1963-0012,1963,1º Turno,Norte Novo,,1963-06-09,,Comercial-PR,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,
+1963-0013,1963,1º Turno,Norte Novo,,1963-06-09,,Nova Esperança,Apucarana,0,1,,,,,,,RSSSF Brasil,,,
+1963-0014,1963,1º Turno,Norte Novo,,1963-06-09,,Independente-PR,Grêmio Maringá,1,4,,,,,,,RSSSF Brasil,,,
+1963-0015,1963,1º Turno,Norte Novo,,1963-06-09,,Cambé,Nacional-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0016,1963,1º Turno,Norte Novo,,1963-06-16,,Paranavaí,Arapongas FC,0,0,,,,,,,RSSSF Brasil,,,
+1963-0017,1963,1º Turno,Norte Novo,,1963-06-16,,Apucarana,Comercial-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0018,1963,1º Turno,Norte Novo,,1963-06-16,,Grêmio Maringá,Mandaguari,2,0,,,,,,,RSSSF Brasil,,,
+1963-0019,1963,1º Turno,Norte Novo,,1963-06-16,,Nacional-PR,Independente-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0020,1963,1º Turno,Norte Novo,,1963-06-16,,Londrina,Cambé,2,2,,,,,,,RSSSF Brasil,,,
+1963-0021,1963,1º Turno,Norte Novo,,1963-06-23,,Arapongas FC,Apucarana,0,1,,,,,,,RSSSF Brasil,,,
+1963-0022,1963,1º Turno,Norte Novo,,1963-06-23,,Nova Esperança,Grêmio Maringá,1,2,,,,,,,RSSSF Brasil,,,
+1963-0023,1963,1º Turno,Norte Novo,,1963-06-23,,Mandaguari,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0024,1963,1º Turno,Norte Novo,,1963-06-23,,Independente-PR,Londrina,2,0,,,,,,,RSSSF Brasil,,,
+1963-0025,1963,1º Turno,Norte Novo,,1963-06-23,,Cambé,Paranavaí,3,1,,,,,,,RSSSF Brasil,,,
+1963-0026,1963,1º Turno,Norte Novo,,1963-06-30,,Grêmio Maringá,Comercial-PR,5,1,,,,,,,RSSSF Brasil,,,
+1963-0027,1963,1º Turno,Norte Novo,,1963-06-30,,Nacional-PR,Nova Esperança,2,2,,,,,,,RSSSF Brasil,,,
+1963-0028,1963,1º Turno,Norte Novo,,1963-06-30,,Londrina,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,
+1963-0029,1963,1º Turno,Norte Novo,,1963-06-30,,Paranavaí,Independente-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0030,1963,1º Turno,Norte Novo,,1963-06-30,,Apucarana,Cambé,2,2,,,,,,,RSSSF Brasil,,,
+1963-0031,1963,1º Turno,Norte Novo,,1963-07-07,,Arapongas FC,Comercial-PR,1,2,,,,,,,RSSSF Brasil,,,
+1963-0032,1963,1º Turno,Norte Novo,,1963-07-07,,Mandaguari,Nova Esperança,3,1,,,,,,,RSSSF Brasil,,,
+1963-0033,1963,1º Turno,Norte Novo,,1963-07-07,,Independente-PR,Cambé,1,1,,,,,,,RSSSF Brasil,,,
+1963-0034,1963,1º Turno,Norte Novo,,1963-07-07,,Grêmio Maringá,Nacional-PR,2,0,,,,,,,RSSSF Brasil,,,
+1963-0035,1963,1º Turno,Norte Novo,,1963-07-07,,Londrina,Paranavaí,3,0,,,,,,,RSSSF Brasil,,,
+1963-0036,1963,1º Turno,Norte Novo,,1963-07-14,,Mandaguari,Arapongas FC,1,0,,,,,,,RSSSF Brasil,,,
+1963-0037,1963,1º Turno,Norte Novo,,1963-07-14,,Comercial-PR,Independente-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0038,1963,1º Turno,Norte Novo,,1963-07-14,,Cambé,Nova Esperança,3,0,,,,,,,RSSSF Brasil,,,
+1963-0039,1963,1º Turno,Norte Novo,,1963-07-14,,Paranavaí,Grêmio Maringá,2,3,,,,,,,RSSSF Brasil,,,
+1963-0040,1963,1º Turno,Norte Novo,,1963-07-14,,Nacional-PR,Apucarana,0,0,,,,,,,RSSSF Brasil,,,
+1963-0041,1963,1º Turno,Norte Novo,,1963-07-21,,Cambé,Arapongas FC,2,0,,,,,,,RSSSF Brasil,,,
+1963-0042,1963,1º Turno,Norte Novo,,1963-07-21,,Nova Esperança,Independente-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0043,1963,1º Turno,Norte Novo,,1963-07-21,,Comercial-PR,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,
+1963-0044,1963,1º Turno,Norte Novo,,1963-07-21,,Apucarana,Londrina,1,3,,,,,,,RSSSF Brasil,,,
+1963-0045,1963,1º Turno,Norte Novo,,1963-07-21,,Nacional-PR,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,
+1963-0046,1963,1º Turno,Norte Novo,,1963-07-28,,Independente-PR,Arapongas FC,3,3,,,,,,,RSSSF Brasil,,,
+1963-0047,1963,1º Turno,Norte Novo,,1963-07-28,,Nova Esperança,Comercial-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0048,1963,1º Turno,Norte Novo,,1963-07-28,,Cambé,Mandaguari,2,0,,,,,,,RSSSF Brasil,,,
+1963-0049,1963,1º Turno,Norte Novo,,1963-07-28,,Apucarana,Grêmio Maringá,1,2,,,,,,,RSSSF Brasil,,,
+1963-0050,1963,1º Turno,Norte Novo,,1963-07-28,,Londrina,Nacional-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0051,1963,1º Turno,Norte Novo,,1963-08-04,,Arapongas FC,Nova Esperança,2,0,,,,,,,RSSSF Brasil,,,
+1963-0052,1963,1º Turno,Norte Novo,,1963-08-04,,Mandaguari,Independente-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0053,1963,1º Turno,Norte Novo,,1963-08-04,,Comercial-PR,Cambé,1,0,,,,,,,RSSSF Brasil,,,
+1963-0054,1963,1º Turno,Norte Novo,,1963-08-04,,Grêmio Maringá,Londrina,2,1,,,,,,,RSSSF Brasil,,,
+1963-0055,1963,1º Turno,Norte Novo,,1963-08-04,,Paranavaí,Apucarana,3,1,,,,,,,RSSSF Brasil,,,
+1963-0056,1963,1º Turno,Norte Velho,,1963-06-16,,Sertaneja,Cambará,1,2,,,,,,,RSSSF Brasil,,,
+1963-0057,1963,1º Turno,Norte Velho,,1963-06-16,,Santa Mariana,Ribeirão Claro,4,1,,,,,,,RSSSF Brasil,,,
+1963-0058,1963,1º Turno,Norte Velho,,1963-06-16,,Uraí,Guarani (Bandeirantes),2,0,,,,,,,RSSSF Brasil,,,
+1963-0059,1963,1º Turno,Norte Velho,,1963-06-23,,Platinense,Andiraense,1,1,,,,,,,RSSSF Brasil,,,
+1963-0060,1963,1º Turno,Norte Velho,,1963-06-23,,Sertaneja,Jacarezinho,1,2,,,,,,,RSSSF Brasil,,,
+1963-0061,1963,1º Turno,Norte Velho,,1963-06-23,,Cambará,Guarani (Bandeirantes),5,0,,,,,,,RSSSF Brasil,,,
+1963-0062,1963,1º Turno,Norte Velho,,1963-06-23,,Uraí,Santa Mariana,2,1,,,,,,,RSSSF Brasil,,,
+1963-0063,1963,1º Turno,Norte Velho,,1963-06-30,,Ribeirão Claro,Uraí,0,2,,,,,,,RSSSF Brasil,,,
+1963-0064,1963,1º Turno,Norte Velho,,1963-06-30,,Andiraense,Sertaneja,1,1,,,,,,,RSSSF Brasil,,,
+1963-0065,1963,1º Turno,Norte Velho,,1963-06-30,,Santa Mariana,Jacarezinho,1,1,,,,,,,RSSSF Brasil,,,
+1963-0066,1963,1º Turno,Norte Velho,,1963-06-30,,Platinense,Cambará,2,2,,,,,,,RSSSF Brasil,,,
+1963-0067,1963,1º Turno,Norte Velho,,1963-07-07,,Andiraense,Guarani (Bandeirantes),1,1,,,,,,,RSSSF Brasil,,,
+1963-0068,1963,1º Turno,Norte Velho,,1963-07-07,,Jacarezinho,Uraí,3,1,,,,,,,RSSSF Brasil,,,
+1963-0069,1963,1º Turno,Norte Velho,,1963-07-07,,Ribeirão Claro,Platinense,0,3,,,,,,,RSSSF Brasil,,,
+1963-0070,1963,1º Turno,Norte Velho,,1963-07-07,,Santa Mariana,Cambará,2,1,,,,,,,RSSSF Brasil,,,
+1963-0071,1963,1º Turno,Norte Velho,,1963-07-14,,Platinense,Santa Mariana,2,0,,,,,,,RSSSF Brasil,,,
+1963-0072,1963,1º Turno,Norte Velho,,1963-07-14,,Guarani (Bandeirantes),Sertaneja,1,3,,,,,,,RSSSF Brasil,,,
+1963-0073,1963,1º Turno,Norte Velho,,1963-07-14,,Jacarezinho,Andiraense,5,1,,,,,,,RSSSF Brasil,,,
+1963-0074,1963,1º Turno,Norte Velho,,1963-07-21,,Cambará,Andiraense,9,0,,,,,,,RSSSF Brasil,,,
+1963-0075,1963,1º Turno,Norte Velho,,1963-07-21,,Jacarezinho,Ribeirão Claro,4,0,,,,,,,RSSSF Brasil,,,
+1963-0076,1963,1º Turno,Norte Velho,,1963-07-21,,Sertaneja,Uraí,3,2,,,,,,,RSSSF Brasil,,,
+1963-0077,1963,1º Turno,Norte Velho,,1963-07-28,,Jacarezinho,Platinense,4,2,,,,,,,RSSSF Brasil,,,
+1963-0078,1963,1º Turno,Norte Velho,,1963-07-28,,Guarani (Bandeirantes),Santa Mariana,2,1,,,,,,,RSSSF Brasil,,,
+1963-0079,1963,1º Turno,Norte Velho,,1963-07-28,,Cambará,Ribeirão Claro,7,0,,,,,,,RSSSF Brasil,,,
+1963-0080,1963,1º Turno,Norte Velho,,1963-08-04,,Guarani (Bandeirantes),Platinense,0,2,,,,,,,RSSSF Brasil,,,
+1963-0081,1963,1º Turno,Norte Velho,,1963-08-04,,Santa Mariana,Sertaneja,0,4,,,,,,,RSSSF Brasil,,,
+1963-0082,1963,1º Turno,Norte Velho,,1963-08-04,,Cambará,Uraí,4,0,,,,,,,RSSSF Brasil,,,
+1963-0083,1963,1º Turno,Norte Velho,,1963-08-04,,Ribeirão Claro,Andiraense,1,1,,,,,,,RSSSF Brasil,,,
+1963-0084,1963,1º Turno,Norte Velho,,1963-08-11,,Andiraense,Santa Mariana,1,1,,,,,,,RSSSF Brasil,,,
+1963-0085,1963,1º Turno,Norte Velho,,1963-08-11,,Uraí,Platinense,1,2,,,,,,,RSSSF Brasil,,,
+1963-0086,1963,1º Turno,Norte Velho,,1963-08-11,,Sertaneja,Ribeirão Claro,3,2,,,,,,,RSSSF Brasil,,,
+1963-0087,1963,1º Turno,Norte Velho,,1963-08-11,,Guarani (Bandeirantes),Jacarezinho,2,3,,,,,,,RSSSF Brasil,,,
+1963-0088,1963,1º Turno,Norte Velho,,1963-08-18,,Uraí,Andiraense,4,1,,,,,,,RSSSF Brasil,,,
+1963-0089,1963,1º Turno,Norte Velho,,1963-08-18,,Ribeirão Claro,Guarani (Bandeirantes),6,2,,,,,,,RSSSF Brasil,,,
+1963-0090,1963,1º Turno,Norte Velho,,1963-08-18,,Platinense,Sertaneja,3,0,,,,,,,RSSSF Brasil,,,
+1963-0091,1963,1º Turno,Norte Velho,,1963-08-18,,Cambará,Jacarezinho,3,1,,,,,,,RSSSF Brasil,,,
+1963-0092,1963,1º Turno,Zona Sul,,1963-05-18,,Coritiba,Rio Branco-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0093,1963,1º Turno,Zona Sul,,1963-05-18,,Primavera-PR,União Olímpico,1,2,,,,,,,RSSSF Brasil,,,
+1963-0094,1963,1º Turno,Zona Sul,,1963-05-19,,Caramuru,Operário-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0095,1963,1º Turno,Zona Sul,,1963-05-19,,Palestra Itália,Athletico-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0096,1963,1º Turno,Zona Sul,,1963-05-19,,Guarani-PR,Bloco Morgenau,5,1,,,,,,,RSSSF Brasil,,,
+1963-0097,1963,1º Turno,Zona Sul,,1963-05-19,,Água Verde,Iraty,3,1,,,,,,,RSSSF Brasil,,,
+1963-0098,1963,1º Turno,Zona Sul,,1963-05-19,,Seleto,Britânia,1,0,,,,,,,RSSSF Brasil,,,
+1963-0099,1963,1º Turno,Zona Sul,,1963-05-25,,Athletico-PR,Primavera-PR,4,1,,,,,,,RSSSF Brasil,,,
+1963-0100,1963,1º Turno,Zona Sul,,1963-05-25,,Bloco Morgenau,Coritiba,0,2,,,,,,,RSSSF Brasil,,,
+1963-0101,1963,1º Turno,Zona Sul,,1963-05-26,,Água Verde,Britânia,3,1,,,,,,,RSSSF Brasil,,,
+1963-0102,1963,1º Turno,Zona Sul,,1963-05-26,,Rio Branco-PR,Iraty,1,1,,,,,,,RSSSF Brasil,,,
+1963-0103,1963,1º Turno,Zona Sul,,1963-05-26,,União Olímpico,Guarani-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0104,1963,1º Turno,Zona Sul,,1963-05-26,,Operário-PR,Palestra Itália,3,0,,,,,,,RSSSF Brasil,,,
+1963-0105,1963,1º Turno,Zona Sul,,1963-05-26,,Ferroviário-PR,Caramuru,6,1,,,,,,,RSSSF Brasil,,,
+1963-0106,1963,1º Turno,Zona Sul,,1963-06-01,,Coritiba,Guarani-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0107,1963,1º Turno,Zona Sul,,1963-06-01,,Bloco Morgenau,Athletico-PR,1,4,,,,,,,RSSSF Brasil,,,
+1963-0108,1963,1º Turno,Zona Sul,,1963-06-02,,Rio Branco-PR,Operário-PR,4,2,,,,,,,RSSSF Brasil,,,
+1963-0109,1963,1º Turno,Zona Sul,,1963-06-02,,Caramuru,Seleto,0,0,,,,,,,RSSSF Brasil,,,
+1963-0110,1963,1º Turno,Zona Sul,,1963-06-02,,Ferroviário-PR,Água Verde,2,0,,,,,,,RSSSF Brasil,,,
+1963-0111,1963,1º Turno,Zona Sul,,1963-06-02,,Britânia,Palestra Itália,0,2,,,,,,,RSSSF Brasil,,,
+1963-0112,1963,1º Turno,Zona Sul,,1963-06-02,,Iraty,Primavera-PR,4,3,,,,,,,RSSSF Brasil,,,
+1963-0113,1963,1º Turno,Zona Sul,,1963-06-08,,Palestra Itália,Guarani-PR,2,3,,,,,,,RSSSF Brasil,,,
+1963-0114,1963,1º Turno,Zona Sul,,1963-06-09,,Caramuru,Coritiba,0,1,,,,,,,RSSSF Brasil,,,
+1963-0115,1963,1º Turno,Zona Sul,,1963-06-09,,Ferroviário-PR,Iraty,2,2,,,,,,,RSSSF Brasil,,,
+1963-0116,1963,1º Turno,Zona Sul,,1963-06-09,,Operário-PR,Britânia,2,0,,,,,,,RSSSF Brasil,,,
+1963-0117,1963,1º Turno,Zona Sul,,1963-06-09,,Seleto,Athletico-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0118,1963,1º Turno,Zona Sul,,1963-06-09,,União Olímpico,Água Verde,2,0,,,,,,,RSSSF Brasil,,,
+1963-0119,1963,1º Turno,Zona Sul,,1963-06-09,,Bloco Morgenau,Rio Branco-PR,1,4,,,,,,,RSSSF Brasil,,,
+1963-0120,1963,1º Turno,Zona Sul,,1963-06-15,,Água Verde,Rio Branco-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0121,1963,1º Turno,Zona Sul,,1963-06-15,,Britânia,União Olímpico,1,0,,,,,,,RSSSF Brasil,,,
+1963-0122,1963,1º Turno,Zona Sul,,1963-06-16,,Primavera-PR,Caramuru,1,1,,,,,,,RSSSF Brasil,,,
+1963-0123,1963,1º Turno,Zona Sul,,1963-06-16,,Guarani-PR,Ferroviário-PR,0,3,,,,,,,RSSSF Brasil,,,
+1963-0124,1963,1º Turno,Zona Sul,,1963-06-16,,Coritiba,Operário-PR,5,2,,,,,,,RSSSF Brasil,,,
+1963-0125,1963,1º Turno,Zona Sul,,1963-06-16,,Iraty,Athletico-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0126,1963,1º Turno,Zona Sul,,1963-06-16,,Seleto,Bloco Morgenau,4,1,,,,,,,RSSSF Brasil,,,
+1963-0127,1963,1º Turno,Zona Sul,,1963-06-22,,Ferroviário-PR,Operário-PR,2,0,,,,,,,RSSSF Brasil,,,
+1963-0128,1963,1º Turno,Zona Sul,,1963-06-22,,Palestra Itália,União Olímpico,1,3,,,,,,,RSSSF Brasil,,,
+1963-0129,1963,1º Turno,Zona Sul,,1963-06-23,,Primavera-PR,Bloco Morgenau,1,3,,,,,,,RSSSF Brasil,,,
+1963-0130,1963,1º Turno,Zona Sul,,1963-06-23,,Iraty,Seleto,2,1,,,,,,,RSSSF Brasil,,,
+1963-0131,1963,1º Turno,Zona Sul,,1963-06-23,,Coritiba,Água Verde,2,3,,,,,,,RSSSF Brasil,,,
+1963-0132,1963,1º Turno,Zona Sul,,1963-06-23,,Rio Branco-PR,Guarani-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0133,1963,1º Turno,Zona Sul,,1963-06-23,,Caramuru,Athletico-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0134,1963,1º Turno,Zona Sul,,1963-06-29,,Coritiba,Primavera-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0135,1963,1º Turno,Zona Sul,,1963-06-29,,Bloco Morgenau,União Olímpico,1,2,,,,,,,RSSSF Brasil,,,
+1963-0136,1963,1º Turno,Zona Sul,,1963-06-30,,Iraty,Palestra Itália,4,0,,,,,,,RSSSF Brasil,,,
+1963-0137,1963,1º Turno,Zona Sul,,1963-06-30,,Britânia,Caramuru,1,3,,,,,,,RSSSF Brasil,,,
+1963-0138,1963,1º Turno,Zona Sul,,1963-06-30,,Seleto,Ferroviário-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0139,1963,1º Turno,Zona Sul,,1963-06-30,,Operário-PR,Água Verde,0,2,,,,,,,RSSSF Brasil,,,
+1963-0140,1963,1º Turno,Zona Sul,,1963-06-30,,Athletico-PR,Rio Branco-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0141,1963,1º Turno,Zona Sul,,1963-07-06,,Palestra Itália,Caramuru,0,2,,,,,,,RSSSF Brasil,,,
+1963-0142,1963,1º Turno,Zona Sul,,1963-07-07,,Seleto,Rio Branco-PR,0,3,,,,,,,RSSSF Brasil,,,
+1963-0143,1963,1º Turno,Zona Sul,,1963-07-07,,Guarani-PR,Operário-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0144,1963,1º Turno,Zona Sul,,1963-07-11,,Britânia,Coritiba,3,2,,,,,,,RSSSF Brasil,,,
+1963-0145,1963,1º Turno,Zona Sul,,1963-07-11,,Guarani-PR,Seleto,2,2,,,,,,,RSSSF Brasil,,,
+1963-0146,1963,1º Turno,Zona Sul,,1963-07-11,,Rio Branco-PR,Palestra Itália,4,2,,,,,,,RSSSF Brasil,,,
+1963-0147,1963,1º Turno,Zona Sul,,1963-07-11,,Bloco Morgenau,Caramuru,0,1,,,,,,,RSSSF Brasil,,,
+1963-0148,1963,1º Turno,Zona Sul,,1963-07-11,,União Olímpico,Ferroviário-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0149,1963,1º Turno,Zona Sul,,1963-07-11,,Athletico-PR,Operário-PR,7,1,,,,,,,RSSSF Brasil,,,
+1963-0150,1963,1º Turno,Zona Sul,,1963-07-13,,Água Verde,Primavera-PR,1,2,,,,,,,RSSSF Brasil,,,
+1963-0151,1963,1º Turno,Zona Sul,,1963-07-18,,Palestra Itália,Seleto,0,0,,,,,,,RSSSF Brasil,,,
+1963-0152,1963,1º Turno,Zona Sul,,1963-07-20,,Ferroviário-PR,Rio Branco-PR,2,0,,,,,,,RSSSF Brasil,,,
+1963-0153,1963,1º Turno,Zona Sul,,1963-07-21,,Iraty,Guarani-PR,0,2,,,,,,,RSSSF Brasil,,,
+1963-0154,1963,1º Turno,Zona Sul,,1963-07-21,,Operário-PR,Bloco Morgenau,3,1,,,,,,,RSSSF Brasil,,,
+1963-0155,1963,1º Turno,Zona Sul,,1963-07-21,,Athletico-PR,União Olímpico,0,1,,,,,,,RSSSF Brasil,,,
+1963-0156,1963,1º Turno,Zona Sul,,1963-07-21,,Primavera-PR,Britânia,2,2,,,,,,,RSSSF Brasil,,,
+1963-0157,1963,1º Turno,Zona Sul,,1963-07-21,,Caramuru,Água Verde,1,1,,,,,,,RSSSF Brasil,,,
+1963-0158,1963,1º Turno,Zona Sul,,1963-07-27,,Britânia,Athletico-PR,0,1,,,,,,,RSSSF Brasil,,,
+1963-0159,1963,1º Turno,Zona Sul,,1963-07-27,,Água Verde,Bloco Morgenau,3,1,,,,,,,RSSSF Brasil,,,
+1963-0160,1963,1º Turno,Zona Sul,,1963-07-28,,Coritiba,Ferroviário-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0161,1963,1º Turno,Zona Sul,,1963-07-28,,Guarani-PR,Caramuru,2,0,,,,,,,RSSSF Brasil,,,
+1963-0162,1963,1º Turno,Zona Sul,,1963-07-28,,Iraty,Operário-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0163,1963,1º Turno,Zona Sul,,1963-07-28,,Primavera-PR,Palestra Itália,1,2,,,,,,,RSSSF Brasil,,,
+1963-0164,1963,1º Turno,Zona Sul,,1963-07-28,,Seleto,União Olímpico,1,1,,,,,,,RSSSF Brasil,,,
+1963-0165,1963,1º Turno,Zona Sul,,1963-08-03,,Ferroviário-PR,Britânia,5,0,,,,,,,RSSSF Brasil,,,
+1963-0166,1963,1º Turno,Zona Sul,,1963-08-03,,Palestra Itália,Coritiba,0,5,,,,,,,RSSSF Brasil,,,
+1963-0167,1963,1º Turno,Zona Sul,,1963-08-04,,Athletico-PR,Água Verde,3,2,,,,,,,RSSSF Brasil,,,
+1963-0168,1963,1º Turno,Zona Sul,,1963-08-04,,Operário-PR,Seleto,5,2,,,,,,,RSSSF Brasil,,,
+1963-0169,1963,1º Turno,Zona Sul,,1963-08-04,,Caramuru,Iraty,1,3,,,,,,,RSSSF Brasil,,,
+1963-0170,1963,1º Turno,Zona Sul,,1963-08-04,,Primavera-PR,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0171,1963,1º Turno,Zona Sul,,1963-08-04,,União Olímpico,Rio Branco-PR,2,0,,,,,,,RSSSF Brasil,,,
+1963-0172,1963,1º Turno,Zona Sul,,1963-08-10,,Britânia,Iraty,0,3,,,,,,,RSSSF Brasil,,,
+1963-0173,1963,1º Turno,Zona Sul,,1963-08-10,,Rio Branco-PR,Primavera-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0174,1963,1º Turno,Zona Sul,,1963-08-10,,Água Verde,Guarani-PR,3,3,,,,,,,RSSSF Brasil,,,
+1963-0175,1963,1º Turno,Zona Sul,,1963-08-11,,Athletico-PR,Ferroviário-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0176,1963,1º Turno,Zona Sul,,1963-08-11,,Caramuru,União Olímpico,1,3,,,,,,,RSSSF Brasil,,,
+1963-0177,1963,1º Turno,Zona Sul,,1963-08-11,,Bloco Morgenau,Palestra Itália,6,2,,,,,,,RSSSF Brasil,,,
+1963-0178,1963,1º Turno,Zona Sul,,1963-08-11,,Seleto,Coritiba,2,0,,,,,,,RSSSF Brasil,,,
+1963-0179,1963,1º Turno,Zona Sul,,1963-08-15,,Palestra Itália,Água Verde,2,4,,,,,,,RSSSF Brasil,,,
+1963-0180,1963,1º Turno,Zona Sul,,1963-08-17,,Primavera-PR,Seleto,2,3,,,,,,,RSSSF Brasil,,,
+1963-0181,1963,1º Turno,Zona Sul,,1963-08-18,,Coritiba,Iraty,0,1,,,,,,,RSSSF Brasil,,,
+1963-0182,1963,1º Turno,Zona Sul,,1963-08-18,,União Olímpico,Operário-PR,1,2,,,,,,,RSSSF Brasil,,,
+1963-0183,1963,1º Turno,Zona Sul,,1963-08-18,,Ferroviário-PR,Bloco Morgenau,2,0,,,,,,,RSSSF Brasil,,,
+1963-0184,1963,1º Turno,Zona Sul,,1963-08-18,,Rio Branco-PR,Caramuru,0,0,,,,,,,RSSSF Brasil,,,
+1963-0185,1963,1º Turno,Zona Sul,,1963-08-18,,Guarani-PR,Britânia,5,5,,,,,,,RSSSF Brasil,,,
+1963-0186,1963,1º Turno,Zona Sul,,1963-08-24,,Bloco Morgenau,Iraty,0,3,,,,,,,RSSSF Brasil,,,
+1963-0187,1963,1º Turno,Zona Sul,,1963-08-24,,Água Verde,Seleto,4,1,,,,,,,RSSSF Brasil,,,
+1963-0188,1963,1º Turno,Zona Sul,,1963-08-25,,Operário-PR,Primavera-PR,4,1,,,,,,,RSSSF Brasil,,,
+1963-0189,1963,1º Turno,Zona Sul,,1963-08-25,,Athletico-PR,Guarani-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0190,1963,1º Turno,Zona Sul,,1963-08-25,,União Olímpico,Coritiba,4,1,,,,,,,RSSSF Brasil,,,
+1963-0191,1963,1º Turno,Zona Sul,,1963-08-25,,Rio Branco-PR,Britânia,1,1,,,,,,,RSSSF Brasil,,,
+1963-0192,1963,2º Turno,Norte Novo,,1963-09-08,,Grêmio Maringá,Arapongas FC,1,0,,,,,,,RSSSF Brasil,,,
+1963-0193,1963,2º Turno,Norte Novo,,1963-09-08,,Nacional-PR,Comercial-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0194,1963,2º Turno,Norte Novo,,1963-09-08,,Londrina,Nova Esperança,7,1,,,,,,,RSSSF Brasil,,,
+1963-0195,1963,2º Turno,Norte Novo,,1963-09-08,,Paranavaí,Mandaguari,2,0,,,,,,,RSSSF Brasil,,,
+1963-0196,1963,2º Turno,Norte Novo,,1963-09-08,,Apucarana,Independente-PR,3,0,,,,,,,RSSSF Brasil,,,
+1963-0197,1963,2º Turno,Norte Novo,,1963-09-15,,Arapongas FC,Nacional-PR,3,3,,,,,,,RSSSF Brasil,,,
+1963-0198,1963,2º Turno,Norte Novo,,1963-09-15,,Comercial-PR,Londrina,1,2,,,,,,,RSSSF Brasil,,,
+1963-0199,1963,2º Turno,Norte Novo,,1963-09-15,,Nova Esperança,Paranavaí,1,0,,,,,,,RSSSF Brasil,,,
+1963-0200,1963,2º Turno,Norte Novo,,1963-09-15,,Mandaguari,Apucarana,1,0,,,,,,,RSSSF Brasil,,,
+1963-0201,1963,2º Turno,Norte Novo,,1963-09-15,,Cambé,Grêmio Maringá,0,0,,,,,,,RSSSF Brasil,,,
+1963-0202,1963,2º Turno,Norte Novo,,1963-09-22,,Londrina,Arapongas FC,1,2,,,,,,,RSSSF Brasil,,,
+1963-0203,1963,2º Turno,Norte Novo,,1963-09-22,,Paranavaí,Comercial-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0204,1963,2º Turno,Norte Novo,,1963-09-22,,Apucarana,Nova Esperança,5,2,,,,,,,RSSSF Brasil,,,
+1963-0205,1963,2º Turno,Norte Novo,,1963-09-22,,Grêmio Maringá,Independente-PR,5,1,,,,,,,RSSSF Brasil,,,
+1963-0206,1963,2º Turno,Norte Novo,,1963-09-22,,Nacional-PR,Cambé,0,1,,,,,,,RSSSF Brasil,,,
+1963-0207,1963,2º Turno,Norte Novo,,1963-09-29,,Arapongas FC,Paranavaí,1,0,,,,,,,RSSSF Brasil,,,
+1963-0208,1963,2º Turno,Norte Novo,,1963-09-29,,Comercial-PR,Apucarana,1,2,,,,,,,RSSSF Brasil,,,
+1963-0209,1963,2º Turno,Norte Novo,,1963-09-29,,Mandaguari,Grêmio Maringá,2,3,,,,,,,RSSSF Brasil,,,
+1963-0210,1963,2º Turno,Norte Novo,,1963-09-29,,Independente-PR,Nacional-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0211,1963,2º Turno,Norte Novo,,1963-09-29,,Cambé,Londrina,2,1,,,,,,,RSSSF Brasil,,,
+1963-0212,1963,2º Turno,Norte Novo,,1963-10-13,,Apucarana,Arapongas FC,0,0,,,,,,,RSSSF Brasil,,,
+1963-0213,1963,2º Turno,Norte Novo,,1963-10-13,,Grêmio Maringá,Nova Esperança,2,0,,,,,,,RSSSF Brasil,,,
+1963-0214,1963,2º Turno,Norte Novo,,1963-10-13,,Nacional-PR,Mandaguari,1,1,,,,,,,RSSSF Brasil,,,
+1963-0215,1963,2º Turno,Norte Novo,,1963-10-13,,Londrina,Independente-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0216,1963,2º Turno,Norte Novo,,1963-10-13,,Paranavaí,Cambé,2,0,,,,,,,RSSSF Brasil,,,
+1963-0217,1963,2º Turno,Norte Novo,,1963-10-20,,Comercial-PR,Grêmio Maringá,1,4,,,,,,,RSSSF Brasil,,,
+1963-0218,1963,2º Turno,Norte Novo,,1963-10-20,,Nova Esperança,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0219,1963,2º Turno,Norte Novo,,1963-10-20,,Independente-PR,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,
+1963-0220,1963,2º Turno,Norte Novo,,1963-10-20,,Cambé,Apucarana,4,2,,,,,,,RSSSF Brasil,,,
+1963-0221,1963,2º Turno,Norte Novo,,1963-10-27,,Nova Esperança,Mandaguari,1,0,,,,,,,RSSSF Brasil,,,
+1963-0222,1963,2º Turno,Norte Novo,,1963-10-27,,Cambé,Independente-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0223,1963,2º Turno,Norte Novo,,1963-10-27,,Nacional-PR,Grêmio Maringá,1,3,,,,,,,RSSSF Brasil,,,
+1963-0224,1963,2º Turno,Norte Novo,,1963-10-27,,Paranavaí,Londrina,5,1,,,,,,,RSSSF Brasil,,,
+1963-0225,1963,2º Turno,Norte Novo,,1963-11-03,,Arapongas FC,Mandaguari,3,0,,,,,,,RSSSF Brasil,,,
+1963-0226,1963,2º Turno,Norte Novo,,1963-11-03,,Nova Esperança,Cambé,2,0,,,,,,,RSSSF Brasil,,,
+1963-0227,1963,2º Turno,Norte Novo,,1963-11-03,,Grêmio Maringá,Paranavaí,2,2,,,,,,,RSSSF Brasil,,,
+1963-0228,1963,2º Turno,Norte Novo,,1963-11-03,,Apucarana,Nacional-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0229,1963,2º Turno,Norte Novo,,1963-11-10,,Arapongas FC,Cambé,5,0,,,,,,,RSSSF Brasil,,,
+1963-0230,1963,2º Turno,Norte Novo,,1963-11-10,,Independente-PR,Nova Esperança,0,0,,,,,,,RSSSF Brasil,,,
+1963-0231,1963,2º Turno,Norte Novo,,1963-11-10,,Londrina,Apucarana,4,3,,,,,,,RSSSF Brasil,,,
+1963-0232,1963,2º Turno,Norte Novo,,1963-11-10,,Paranavaí,Nacional-PR,0,1,,,,,,,RSSSF Brasil,,,
+1963-0233,1963,2º Turno,Norte Novo,,1963-11-17,,Arapongas FC,Independente-PR,4,2,,,,,,,RSSSF Brasil,,,
+1963-0234,1963,2º Turno,Norte Novo,,1963-11-17,,Comercial-PR,Nova Esperança,1,1,,,,,,,RSSSF Brasil,,,
+1963-0235,1963,2º Turno,Norte Novo,,1963-11-17,,Mandaguari,Cambé,1,1,,,,,,,RSSSF Brasil,,,
+1963-0236,1963,2º Turno,Norte Novo,,1963-11-17,,Grêmio Maringá,Apucarana,2,1,,,,,,,RSSSF Brasil,,,
+1963-0237,1963,2º Turno,Norte Novo,,1963-11-17,,Nacional-PR,Londrina,1,1,,,,,,,RSSSF Brasil,,,
+1963-0238,1963,2º Turno,Norte Novo,,1963-11-24,,Nova Esperança,Arapongas FC,2,1,,,,,,,RSSSF Brasil,,,
+1963-0239,1963,2º Turno,Norte Novo,,1963-11-24,,Independente-PR,Mandaguari,3,2,,,,,,,RSSSF Brasil,,,
+1963-0240,1963,2º Turno,Norte Novo,,1963-11-24,,Cambé,Comercial-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0241,1963,2º Turno,Norte Novo,,1963-11-24,,Londrina,Grêmio Maringá,3,0,,,,,,,RSSSF Brasil,,,
+1963-0242,1963,2º Turno,Norte Novo,,1963-11-24,,Apucarana,Paranavaí,1,1,,,,,,,RSSSF Brasil,,,
+1963-0243,1963,2º Turno,Norte Novo,,1963-12-01,,Mandaguari,Londrina,2,1,,,,,,,RSSSF Brasil,,,
+1963-0244,1963,2º Turno,Norte Velho,,1963-09-08,,Ribeirão Claro,Santa Mariana,2,2,,,,,,,RSSSF Brasil,,,
+1963-0245,1963,2º Turno,Norte Velho,,1963-09-08,,Cambará,Sertaneja,6,1,,,,,,,RSSSF Brasil,,,
+1963-0246,1963,2º Turno,Norte Velho,,1963-09-08,,Guarani (Bandeirantes),Uraí,1,2,,,,,,,RSSSF Brasil,,,
+1963-0247,1963,2º Turno,Norte Velho,,1963-09-15,,Andiraense,Platinense,1,3,,,,,,,RSSSF Brasil,,,
+1963-0248,1963,2º Turno,Norte Velho,,1963-09-15,,Jacarezinho,Sertaneja,7,1,,,,,,,RSSSF Brasil,,,
+1963-0249,1963,2º Turno,Norte Velho,,1963-09-15,,Guarani (Bandeirantes),Cambará,1,3,,,,,,,RSSSF Brasil,,,
+1963-0250,1963,2º Turno,Norte Velho,,1963-09-15,,Santa Mariana,Uraí,4,0,,,,,,,RSSSF Brasil,,,
+1963-0251,1963,2º Turno,Norte Velho,,1963-09-22,,Uraí,Ribeirão Claro,2,3,,,,,,,RSSSF Brasil,,,
+1963-0252,1963,2º Turno,Norte Velho,,1963-09-22,,Sertaneja,Andiraense,1,0,,,,,,,RSSSF Brasil,,,
+1963-0253,1963,2º Turno,Norte Velho,,1963-09-22,,Jacarezinho,Santa Mariana,1,0,,,,,,,RSSSF Brasil,,,
+1963-0254,1963,2º Turno,Norte Velho,,1963-09-22,,Cambará,Platinense,1,2,,,,,,,RSSSF Brasil,,,
+1963-0255,1963,2º Turno,Norte Velho,,1963-09-29,,Guarani (Bandeirantes),Andiraense,4,2,,,,,,,RSSSF Brasil,,,
+1963-0256,1963,2º Turno,Norte Velho,,1963-09-29,,Uraí,Jacarezinho,1,1,,,,,,,RSSSF Brasil,,,
+1963-0257,1963,2º Turno,Norte Velho,,1963-09-29,,Platinense,Ribeirão Claro,2,1,,,,,,,RSSSF Brasil,,,
+1963-0258,1963,2º Turno,Norte Velho,,1963-10-13,,Santa Mariana,Platinense,2,0,,,,,,,RSSSF Brasil,,,
+1963-0259,1963,2º Turno,Norte Velho,,1963-10-13,,Sertaneja,Guarani (Bandeirantes),2,5,,,,,,,RSSSF Brasil,,,
+1963-0260,1963,2º Turno,Norte Velho,,1963-10-13,,Andiraense,Jacarezinho,0,2,,,,,,,RSSSF Brasil,,,
+1963-0261,1963,2º Turno,Norte Velho,,1963-10-20,,Andiraense,Cambará,1,2,,,,,,,RSSSF Brasil,,,
+1963-0262,1963,2º Turno,Norte Velho,,1963-10-20,,Ribeirão Claro,Jacarezinho,1,2,,,,,,,RSSSF Brasil,,,
+1963-0263,1963,2º Turno,Norte Velho,,1963-10-20,,Uraí,Sertaneja,3,0,,,,,,,RSSSF Brasil,,,
+1963-0264,1963,2º Turno,Norte Velho,,1963-10-27,,Platinense,Jacarezinho,2,2,,,,,,,RSSSF Brasil,,,
+1963-0265,1963,2º Turno,Norte Velho,,1963-10-27,,Ribeirão Claro,Cambará,0,1,,,,,,,RSSSF Brasil,,,
+1963-0266,1963,2º Turno,Norte Velho,,1963-10-27,,Santa Mariana,Guarani (Bandeirantes),1,3,,,,,,,RSSSF Brasil,,,
+1963-0267,1963,2º Turno,Norte Velho,,1963-11-03,,Platinense,Guarani (Bandeirantes),1,1,,,,,,,RSSSF Brasil,,,
+1963-0268,1963,2º Turno,Norte Velho,,1963-11-03,,Sertaneja,Santa Mariana,1,2,,,,,,,RSSSF Brasil,,,
+1963-0269,1963,2º Turno,Norte Velho,,1963-11-03,,Uraí,Cambará,1,2,,,,,,,RSSSF Brasil,,,
+1963-0270,1963,2º Turno,Norte Velho,,1963-11-03,,Andiraense,Ribeirão Claro,0,2,,,,,,,RSSSF Brasil,,,
+1963-0271,1963,2º Turno,Norte Velho,,1963-11-10,,Santa Mariana,Andiraense,3,2,,,,,,,RSSSF Brasil,,,
+1963-0272,1963,2º Turno,Norte Velho,,1963-11-10,,Platinense,Uraí,2,0,,,,,,,RSSSF Brasil,,,
+1963-0273,1963,2º Turno,Norte Velho,,1963-11-10,,Ribeirão Claro,Sertaneja,0,0,,,,,,,RSSSF Brasil,,,
+1963-0274,1963,2º Turno,Norte Velho,,1963-11-10,,Jacarezinho,Guarani (Bandeirantes),1,0,,,,,,,RSSSF Brasil,,,
+1963-0275,1963,2º Turno,Norte Velho,,1963-11-17,,Uraí,Andiraense,2,0,,,,,,,RSSSF Brasil,,,
+1963-0276,1963,2º Turno,Norte Velho,,1963-11-17,,Cambará,Jacarezinho,2,0,,,,,,,RSSSF Brasil,,,
+1963-0277,1963,2º Turno,Norte Velho,,1963-11-17,,Guarani (Bandeirantes),Ribeirão Claro,3,2,,,,,,,RSSSF Brasil,,,
+1963-0278,1963,2º Turno,Norte Velho,,1963-11-17,,Sertaneja,Platinense,1,1,,,,,,,RSSSF Brasil,,[date unknowed],
+1963-0279,1963,2º Turno,Norte Velho,,1963-11-17,,Guarani (Bandeirantes),Cambará,1,3,,,,,,,RSSSF Brasil,,,
+1963-0280,1963,2º Turno,Zona Sul,,1963-08-31,,Britânia,Seleto,0,5,,,,,,,RSSSF Brasil,,,
+1963-0281,1963,2º Turno,Zona Sul,,1963-08-31,,União Olímpico,Primavera-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0282,1963,2º Turno,Zona Sul,,1963-09-01,,Iraty,Água Verde,4,1,,,,,,,RSSSF Brasil,,,
+1963-0283,1963,2º Turno,Zona Sul,,1963-09-01,,Athletico-PR,Palestra Itália,1,1,,,,,,,RSSSF Brasil,,,
+1963-0284,1963,2º Turno,Zona Sul,,1963-09-01,,Rio Branco-PR,Coritiba,2,1,,,,,,,RSSSF Brasil,,,
+1963-0285,1963,2º Turno,Zona Sul,,1963-09-01,,Operário-PR,Caramuru,5,0,,,,,,,RSSSF Brasil,,,
+1963-0286,1963,2º Turno,Zona Sul,,1963-09-01,,Bloco Morgenau,Guarani-PR,1,3,,,,,,,RSSSF Brasil,,,
+1963-0287,1963,2º Turno,Zona Sul,,1963-09-07,,Britânia,Água Verde,4,1,,,,,,,RSSSF Brasil,,,
+1963-0288,1963,2º Turno,Zona Sul,,1963-09-07,,Primavera-PR,Athletico-PR,0,1,,,,,,,RSSSF Brasil,,,
+1963-0289,1963,2º Turno,Zona Sul,,1963-09-08,,Coritiba,Bloco Morgenau,1,2,,,,,,,RSSSF Brasil,,,
+1963-0290,1963,2º Turno,Zona Sul,,1963-09-08,,Palestra Itália,Operário-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0291,1963,2º Turno,Zona Sul,,1963-09-08,,Guarani-PR,União Olímpico,4,2,,,,,,,RSSSF Brasil,,,
+1963-0292,1963,2º Turno,Zona Sul,,1963-09-08,,Caramuru,Ferroviário-PR,1,2,,,,,,,RSSSF Brasil,,,
+1963-0293,1963,2º Turno,Zona Sul,,1963-09-08,,Iraty,Rio Branco-PR,4,0,,,,,,,RSSSF Brasil,,,
+1963-0294,1963,2º Turno,Zona Sul,,1963-09-14,,Primavera-PR,Iraty,3,2,,,,,,,RSSSF Brasil,,,
+1963-0295,1963,2º Turno,Zona Sul,,1963-09-14,,Água Verde,Ferroviário-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0296,1963,2º Turno,Zona Sul,,1963-09-14,,Guarani-PR,Coritiba,2,3,,,,,,,RSSSF Brasil,,,
+1963-0297,1963,2º Turno,Zona Sul,,1963-09-14,,Operário-PR,Rio Branco-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0298,1963,2º Turno,Zona Sul,,1963-09-14,,Seleto,Caramuru,2,1,,,,,,,RSSSF Brasil,,,
+1963-0299,1963,2º Turno,Zona Sul,,1963-09-15,,Palestra Itália,Britânia,1,1,,,,,,,RSSSF Brasil,,,
+1963-0300,1963,2º Turno,Zona Sul,,1963-09-15,,Athletico-PR,Bloco Morgenau,4,1,,,,,,,RSSSF Brasil,,,
+1963-0301,1963,2º Turno,Zona Sul,,1963-09-21,,Britânia,Operário-PR,5,3,,,,,,,RSSSF Brasil,,,
+1963-0302,1963,2º Turno,Zona Sul,,1963-09-21,,Água Verde,União Olímpico,0,2,,,,,,,RSSSF Brasil,,,
+1963-0303,1963,2º Turno,Zona Sul,,1963-09-22,,Coritiba,Caramuru,2,1,,,,,,,RSSSF Brasil,,,
+1963-0304,1963,2º Turno,Zona Sul,,1963-09-22,,Guarani-PR,Palestra Itália,4,1,,,,,,,RSSSF Brasil,,,
+1963-0305,1963,2º Turno,Zona Sul,,1963-09-22,,Athletico-PR,Seleto,3,1,,,,,,,RSSSF Brasil,,,
+1963-0306,1963,2º Turno,Zona Sul,,1963-09-22,,Iraty,Ferroviário-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0307,1963,2º Turno,Zona Sul,,1963-09-22,,Rio Branco-PR,Bloco Morgenau,4,0,,,,,,,RSSSF Brasil,,,
+1963-0308,1963,2º Turno,Zona Sul,,1963-09-28,,Bloco Morgenau,Seleto,1,1,,,,,,,RSSSF Brasil,,,
+1963-0309,1963,2º Turno,Zona Sul,,1963-09-28,,Ferroviário-PR,Guarani-PR,4,0,,,,,,,RSSSF Brasil,,,
+1963-0310,1963,2º Turno,Zona Sul,,1963-09-29,,Caramuru,Primavera-PR,3,4,,,,,,,RSSSF Brasil,,,
+1963-0311,1963,2º Turno,Zona Sul,,1963-09-29,,Operário-PR,Coritiba,1,4,,,,,,,RSSSF Brasil,,,
+1963-0312,1963,2º Turno,Zona Sul,,1963-09-29,,Athletico-PR,Iraty,2,0,,,,,,,RSSSF Brasil,,,
+1963-0313,1963,2º Turno,Zona Sul,,1963-09-29,,União Olímpico,Britânia,6,2,,,,,,,RSSSF Brasil,,,
+1963-0314,1963,2º Turno,Zona Sul,,1963-09-29,,Rio Branco-PR,Água Verde,3,2,,,,,,,RSSSF Brasil,,,
+1963-0315,1963,2º Turno,Zona Sul,,1963-10-12,,Operário-PR,Ferroviário-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0316,1963,2º Turno,Zona Sul,,1963-10-12,,Athletico-PR,Caramuru,6,0,,,,,,,RSSSF Brasil,,,
+1963-0317,1963,2º Turno,Zona Sul,,1963-10-13,,Bloco Morgenau,Primavera-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0318,1963,2º Turno,Zona Sul,,1963-10-13,,Água Verde,Coritiba,3,2,,,,,,,RSSSF Brasil,,,
+1963-0319,1963,2º Turno,Zona Sul,,1963-10-13,,Seleto,Iraty,2,1,,,,,,,RSSSF Brasil,,,
+1963-0320,1963,2º Turno,Zona Sul,,1963-10-13,,Guarani-PR,Rio Branco-PR,2,3,,,,,,,RSSSF Brasil,,,
+1963-0321,1963,2º Turno,Zona Sul,,1963-10-13,,União Olímpico,Palestra Itália,1,1,,,,,,,RSSSF Brasil,,,
+1963-0322,1963,2º Turno,Zona Sul,,1963-10-19,,Primavera-PR,Coritiba,1,0,,,,,,,RSSSF Brasil,,,
+1963-0323,1963,2º Turno,Zona Sul,,1963-10-19,,Ferroviário-PR,Seleto,2,0,,,,,,,RSSSF Brasil,,,
+1963-0324,1963,2º Turno,Zona Sul,,1963-10-20,,Palestra Itália,Iraty,2,1,,,,,,,RSSSF Brasil,,,
+1963-0325,1963,2º Turno,Zona Sul,,1963-10-20,,Caramuru,Britânia,2,1,,,,,,,RSSSF Brasil,,,
+1963-0326,1963,2º Turno,Zona Sul,,1963-10-20,,Água Verde,Operário-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0327,1963,2º Turno,Zona Sul,,1963-10-20,,Rio Branco-PR,Athletico-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0328,1963,2º Turno,Zona Sul,,1963-10-20,,União Olímpico,Bloco Morgenau,3,0,,,,,,,RSSSF Brasil,,,
+1963-0329,1963,2º Turno,Zona Sul,,1963-10-26,,Ferroviário-PR,Primavera-PR,4,1,,,,,,,RSSSF Brasil,,,
+1963-0330,1963,2º Turno,Zona Sul,,1963-10-27,,Bloco Morgenau,Britânia,1,3,,,,,,,RSSSF Brasil,,,
+1963-0331,1963,2º Turno,Zona Sul,,1963-10-27,,Rio Branco-PR,Seleto,3,2,,,,,,,RSSSF Brasil,,,
+1963-0332,1963,2º Turno,Zona Sul,,1963-10-27,,Athletico-PR,Coritiba,1,1,,,,,,,RSSSF Brasil,,,
+1963-0333,1963,2º Turno,Zona Sul,,1963-10-27,,Caramuru,Palestra Itália,0,2,,,,,,,RSSSF Brasil,,,
+1963-0334,1963,2º Turno,Zona Sul,,1963-10-30,,União Olímpico,Iraty,0,1,,,,,,,RSSSF Brasil,,,
+1963-0335,1963,2º Turno,Zona Sul,,1963-10-30,,Operário-PR,Guarani-PR,4,0,,,,,,,RSSSF Brasil,,,
+1963-0336,1963,2º Turno,Zona Sul,,1963-11-01,,Coritiba,Britânia,3,1,,,,,,,RSSSF Brasil,,,
+1963-0337,1963,2º Turno,Zona Sul,,1963-11-02,,Primavera-PR,Água Verde,2,2,,,,,,,RSSSF Brasil,,,
+1963-0338,1963,2º Turno,Zona Sul,,1963-11-02,,Ferroviário-PR,União Olímpico,1,0,,,,,,,RSSSF Brasil,,,
+1963-0339,1963,2º Turno,Zona Sul,,1963-11-03,,Seleto,Guarani-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0340,1963,2º Turno,Zona Sul,,1963-11-03,,Palestra Itália,Rio Branco-PR,0,0,,,,,,,RSSSF Brasil,,,
+1963-0341,1963,2º Turno,Zona Sul,,1963-11-03,,Caramuru,Bloco Morgenau,5,4,,,,,,,RSSSF Brasil,,,
+1963-0342,1963,2º Turno,Zona Sul,,1963-11-03,,Operário-PR,Athletico-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0343,1963,2º Turno,Zona Sul,,1963-11-09,,Britânia,Primavera-PR,2,5,,,,,,,RSSSF Brasil,,,
+1963-0344,1963,2º Turno,Zona Sul,,1963-11-10,,Guarani-PR,Iraty,3,1,,,,,,,RSSSF Brasil,,,
+1963-0345,1963,2º Turno,Zona Sul,,1963-11-10,,Seleto,Palestra Itália,4,3,,,,,,,RSSSF Brasil,,,
+1963-0346,1963,2º Turno,Zona Sul,,1963-11-10,,Água Verde,Caramuru,7,0,,,,,,,RSSSF Brasil,,,
+1963-0347,1963,2º Turno,Zona Sul,,1963-11-10,,Rio Branco-PR,Ferroviário-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0348,1963,2º Turno,Zona Sul,,1963-11-10,,Bloco Morgenau,Operário-PR,1,3,,,,,,,RSSSF Brasil,,,
+1963-0349,1963,2º Turno,Zona Sul,,1963-11-10,,União Olímpico,Athletico-PR,1,2,,,,,,,RSSSF Brasil,,,
+1963-0350,1963,2º Turno,Zona Sul,,1963-11-16,,União Olímpico,Seleto,1,1,,,,,,,RSSSF Brasil,,,
+1963-0351,1963,2º Turno,Zona Sul,,1963-11-16,,Palestra Itália,Primavera-PR,1,2,,,,,,,RSSSF Brasil,,,
+1963-0352,1963,2º Turno,Zona Sul,,1963-11-17,,Caramuru,Guarani-PR,1,1,,,,,,,RSSSF Brasil,,,
+1963-0353,1963,2º Turno,Zona Sul,,1963-11-17,,Athletico-PR,Britânia,2,2,,,,,,,RSSSF Brasil,,,
+1963-0354,1963,2º Turno,Zona Sul,,1963-11-17,,Operário-PR,Iraty,4,0,,,,,,,RSSSF Brasil,,,
+1963-0355,1963,2º Turno,Zona Sul,,1963-11-17,,Bloco Morgenau,Água Verde,0,2,,,,,,,RSSSF Brasil,,,
+1963-0356,1963,2º Turno,Zona Sul,,1963-11-19,,Ferroviário-PR,Coritiba,4,2,,,,,,,RSSSF Brasil,,,
+1963-0357,1963,2º Turno,Zona Sul,,1963-11-23,,Britânia,Ferroviário-PR,1,4,,,,,,,RSSSF Brasil,,,
+1963-0358,1963,2º Turno,Zona Sul,,1963-11-23,,Rio Branco-PR,União Olímpico,2,2,,,,,,,RSSSF Brasil,,,
+1963-0359,1963,2º Turno,Zona Sul,,1963-11-24,,Água Verde,Athletico-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0360,1963,2º Turno,Zona Sul,,1963-11-24,,Seleto,Operário-PR,3,0,,,,,,,RSSSF Brasil,,,
+1963-0361,1963,2º Turno,Zona Sul,,1963-11-24,,Coritiba,Palestra Itália,2,1,,,,,,,RSSSF Brasil,,,
+1963-0362,1963,2º Turno,Zona Sul,,1963-11-24,,Iraty,Caramuru,3,1,,,,,,,RSSSF Brasil,,,
+1963-0363,1963,2º Turno,Zona Sul,,1963-11-24,,Guarani-PR,Primavera-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0364,1963,2º Turno,Zona Sul,,1963-11-30,,Ferroviário-PR,Athletico-PR,3,1,,,,,,,RSSSF Brasil,,,
+1963-0365,1963,2º Turno,Zona Sul,,1963-11-30,,Coritiba,Seleto,2,0,,,,,,,RSSSF Brasil,,,
+1963-0366,1963,2º Turno,Zona Sul,,1963-12-01,,Palestra Itália,Bloco Morgenau,2,2,,,,,,,RSSSF Brasil,,,
+1963-0367,1963,2º Turno,Zona Sul,,1963-12-01,,Primavera-PR,Rio Branco-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0368,1963,2º Turno,Zona Sul,,1963-12-01,,Guarani-PR,Água Verde,1,7,,,,,,,RSSSF Brasil,,,
+1963-0369,1963,2º Turno,Zona Sul,,1963-12-01,,Iraty,Britânia,3,0,,,,,,,RSSSF Brasil,,,
+1963-0370,1963,2º Turno,Zona Sul,,1963-12-07,,Rio Branco-PR,Caramuru,7,0,,,,,,,RSSSF Brasil,,,
+1963-0371,1963,2º Turno,Zona Sul,,1963-12-07,,Bloco Morgenau,Ferroviário-PR,1,8,,,,,,,RSSSF Brasil,,,
+1963-0372,1963,2º Turno,Zona Sul,,1963-12-08,,Seleto,Primavera-PR,2,2,,,,,,,RSSSF Brasil,,,
+1963-0373,1963,2º Turno,Zona Sul,,1963-12-08,,Britânia,Guarani-PR,4,3,,,,,,,RSSSF Brasil,,,
+1963-0374,1963,2º Turno,Zona Sul,,1963-12-08,,Operário-PR,União Olímpico,1,2,,,,,,,RSSSF Brasil,,,
+1963-0375,1963,2º Turno,Zona Sul,,1963-12-08,,Água Verde,Palestra Itália,2,0,,,,,,,RSSSF Brasil,,,
+1963-0376,1963,2º Turno,Zona Sul,,1963-12-12,,Palestra Itália,Ferroviário-PR,2,6,,,,,,,RSSSF Brasil,,,
+1963-0377,1963,2º Turno,Zona Sul,,1963-12-14,,Britânia,Rio Branco-PR,1,0,,,,,,,RSSSF Brasil,,,
+1963-0378,1963,2º Turno,Zona Sul,,1963-12-15,,Coritiba,União Olímpico,3,0,,,,,,,RSSSF Brasil,,,
+1963-0379,1963,2º Turno,Zona Sul,,1963-12-15,,Primavera-PR,Operário-PR,2,1,,,,,,,RSSSF Brasil,,,
+1963-0380,1963,2º Turno,Zona Sul,,1963-12-15,,Seleto,Água Verde,2,2,,,,,,,RSSSF Brasil,,,
+1963-0381,1963,2º Turno - Final,,,1964-01-19,,Água Verde,Ferroviário-PR,3,3,,,,,,,RSSSF Brasil,,,
+1963-0382,1963,2º Turno - Final,,,1964-01-26,,Ferroviário-PR,Água Verde,1,0,,,,,,,RSSSF Brasil,,,
+1963-0383,1963,Primeira fase - Final,,,1964-02-02,,Iraty,Ferroviário-PR,0,3,,,,,,,RSSSF Brasil,,,
+1963-0384,1963,Primeira fase - Final,,,1964-02-06,,Ferroviário-PR,Iraty,3,1,,,,,,,RSSSF Brasil,,,
+1963-0385,1963,Fase final,,,1964-02-23,,Grêmio Maringá,Ferroviário-PR,3,2,,,,,,,RSSSF Brasil,,,
+1963-0386,1963,Fase final,,,1964-03-01,,Cambará,Grêmio Maringá,2,3,,,,,,,RSSSF Brasil,,,
+1963-0387,1963,Fase final,,,1964-03-08,,Cambará,Ferroviário-PR,2,3,,,,,,,RSSSF Brasil,,,
+1963-0388,1963,Fase final,,,1964-03-15,,Grêmio Maringá,Cambará,3,1,,,,,,,RSSSF Brasil,,,
+1963-0389,1963,Fase final,,,1964-03-22,,Ferroviário-PR,Cambará,4,2,,,,,,,RSSSF Brasil,,,
+1963-0390,1963,Fase final,,,1964-03-29,,Ferroviário-PR,Grêmio Maringá,2,2,,,,,,,RSSSF Brasil,,,
 1964-0001,1964,Primeira fase,,,1964-05-16,,Bloco Morgenau,Seleto,1,1,,,,,,,RSSSF Brasil,,,
 1964-0002,1964,Primeira fase,,,1964-05-17,,Athletico-PR,Britânia,1,2,,,,,,,RSSSF Brasil,,,
 1964-0003,1964,Primeira fase,,,1964-05-23,,Palestra Itália,Coritiba,1,3,,,,,,,RSSSF Brasil,,,
@@ -4001,7 +4000,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0080,1964,1º Turno,,,1964-07-19,,Comercial-PR,Jandaia,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
 1964-0081,1964,1º Turno,,,1964-07-19,,Nacional-PR,Bela Vista (Bela Vista do Paraíso),6,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
 1964-0082,1964,1º Turno,,,1964-07-19,,São Paulo-PR,Paranavaí,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
-1964-0083,1964,1º Turno,,,1964-07-19,,Jacarezinho,Guarani-PR,7,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
+1964-0083,1964,1º Turno,,,1964-07-19,,Jacarezinho,Guarani (Bandeirantes),7,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
 1964-0084,1964,1º Turno,,,1964-07-19,,Cambará,VII de Setembro,8,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
 1964-0085,1964,1º Turno,,,1964-07-19,,Pindorama-PR,XV de Novembro,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-19)
 1964-0086,1964,1º Turno,,,1964-07-26,,Gera,São Paulo-PR,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-26)
@@ -4013,7 +4012,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0092,1964,1º Turno,,,1964-07-26,,Paranavaí,Arapongas FC,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-26)
 1964-0093,1964,1º Turno,,,1964-07-26,,Ribeirão Claro,Jacarezinho,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-26)
 1964-0094,1964,1º Turno,,,1964-07-26,,XV de Novembro,VII de Setembro,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-26)
-1964-0095,1964,1º Turno,,,1964-07-26,,Guarani-PR,Pindorama-PR,5,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-26)
+1964-0095,1964,1º Turno,,,1964-07-26,,Guarani (Bandeirantes),Pindorama-PR,5,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-07-26)
 1964-0096,1964,1º Turno,,,1964-08-02,,Gera,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0097,1964,1º Turno,,,1964-08-02,,Arapongas FC,Comercial-PR,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0098,1964,1º Turno,,,1964-08-02,,Cambé,Bela Vista (Bela Vista do Paraíso),9,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
@@ -4021,7 +4020,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0100,1964,1º Turno,,,1964-08-02,,Mandaguari,São Paulo-PR,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0101,1964,1º Turno,,,1964-08-02,,Grêmio Maringá,Jandaia,6,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0102,1964,1º Turno,,,1964-08-02,,Paranavaí,Estrela do Norte-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
-1964-0103,1964,1º Turno,,,1964-08-02,,VII de Setembro,Guarani-PR,5,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
+1964-0103,1964,1º Turno,,,1964-08-02,,VII de Setembro,Guarani (Bandeirantes),5,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0104,1964,1º Turno,,,1964-08-02,,Pindorama-PR,Cambará,2,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0105,1964,1º Turno,,,1964-08-02,,XV de Novembro,Ribeirão Claro,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-02)
 1964-0106,1964,1º Turno,,,1964-08-09,,Arapongas FC,São Paulo-PR,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-09)
@@ -4041,17 +4040,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0120,1964,1º Turno,,,1964-08-16,,São Paulo-PR,Estrela do Norte-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-16)
 1964-0121,1964,1º Turno,,,1964-08-16,,Pindorama-PR,Jacarezinho,2,6,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-16)
 1964-0122,1964,1º Turno,,,1964-08-16,,XV de Novembro,Cambará,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-16)
-1964-0123,1964,1º Turno,,,1964-08-16,,Ribeirão Claro,Guarani-PR,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-16)
+1964-0123,1964,1º Turno,,,1964-08-16,,Ribeirão Claro,Guarani (Bandeirantes),4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-16)
 1964-0124,1964,1º Turno,,,1964-08-23,,Bela Vista (Bela Vista do Paraíso),Gera,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-23)
 1964-0125,1964,1º Turno,,,1964-08-23,,Grêmio Maringá,Mandaguari,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-23)
 1964-0126,1964,1º Turno,,,1964-08-23,,Jacarezinho,VII de Setembro,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-23)
-1964-0127,1964,1º Turno,,,1964-08-23,,Guarani-PR,Cambará,1,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-23)
+1964-0127,1964,1º Turno,,,1964-08-23,,Guarani (Bandeirantes),Cambará,1,5,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-23)
 1964-0128,1964,1º Turno,,,1964-08-23,,Ribeirão Claro,Pindorama-PR,5,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-23)
 1964-0129,1964,1º Turno,,,1964-08-26,,Mandaguari,Gera,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-26)
 1964-0130,1964,1º Turno,,,1964-08-30,,Londrina,Grêmio Maringá,1,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-30)
 1964-0131,1964,1º Turno,,,1964-08-30,,Cambará,Jacarezinho,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-30)
 1964-0132,1964,1º Turno,,,1964-08-30,,VII de Setembro,Ribeirão Claro,1,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-30)
-1964-0133,1964,1º Turno,,,1964-08-30,,Guarani-PR,XV de Novembro,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-30)
+1964-0133,1964,1º Turno,,,1964-08-30,,Guarani (Bandeirantes),XV de Novembro,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-08-30)
 1964-0134,1964,1º Turno,,,1964-09-06,,Grêmio Maringá,Comercial-PR,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-09-06)
 1964-0135,1964,1º Turno,,,1964-09-12,,Britânia,Iraty,3,0,,,,,,,RSSSF Brasil,,,
 1964-0136,1964,1º Turno,,,1964-09-16,,Athletico-PR,Guarani-PR,4,0,,,,,,,RSSSF Brasil,,,
@@ -4157,7 +4156,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0236,1964,2º Turno,,,1964-10-11,,Cambé,Mandaguari,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
 1964-0237,1964,2º Turno,,,1964-10-11,,São Paulo-PR,Bela Vista (Bela Vista do Paraíso),2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
 1964-0238,1964,2º Turno,,,1964-10-11,,Arapongas FC,Grêmio Maringá,1,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
-1964-0239,1964,2º Turno,,,1964-10-11,,Guarani-PR,Jacarezinho,2,6,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
+1964-0239,1964,2º Turno,,,1964-10-11,,Guarani (Bandeirantes),Jacarezinho,2,6,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
 1964-0240,1964,2º Turno,,,1964-10-11,,VII de Setembro,Cambará,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
 1964-0241,1964,2º Turno,,,1964-10-11,,Pindorama-PR,Ribeirão Claro,2,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-11)
 1964-0242,1964,2º Turno,,,1964-10-18,,Paranavaí,Gera,1,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
@@ -4166,7 +4165,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0245,1964,2º Turno,,,1964-10-18,,Estrela do Norte-PR,Cambé,0,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
 1964-0246,1964,2º Turno,,,1964-10-18,,Grêmio Maringá,Astorga,11,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
 1964-0247,1964,2º Turno,,,1964-10-18,,Mandaguari,Bela Vista (Bela Vista do Paraíso),2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
-1964-0248,1964,2º Turno,,,1964-10-18,,Guarani-PR,VII de Setembro,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
+1964-0248,1964,2º Turno,,,1964-10-18,,Guarani (Bandeirantes),VII de Setembro,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
 1964-0249,1964,2º Turno,,,1964-10-18,,Cambará,Pindorama-PR,3,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
 1964-0250,1964,2º Turno,,,1964-10-18,,Ribeirão Claro,XV de Novembro,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-18)
 1964-0251,1964,2º Turno,,,1964-10-25,,Gera,Mandaguari,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-25)
@@ -4176,7 +4175,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0255,1964,2º Turno,,,1964-10-25,,Jandaia,Estrela do Norte-PR,4,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-25)
 1964-0256,1964,2º Turno,,,1964-10-25,,Paranavaí,Cambé,3,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-25)
 1964-0257,1964,2º Turno,,,1964-10-25,,VII de Setembro,XV de Novembro,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-25)
-1964-0258,1964,2º Turno,,,1964-10-25,,Pindorama-PR,Guarani-PR,,,,,awd,,,,RSSSF Brasil,,,W.O.; ano da data da página trocado (1965-10-25)
+1964-0258,1964,2º Turno,,,1964-10-25,,Pindorama-PR,Guarani (Bandeirantes),,,,,awd,,,,RSSSF Brasil,,,W.O.; ano da data da página trocado (1965-10-25)
 1964-0259,1964,2º Turno,,,1964-10-25,,Jacarezinho,Ribeirão Claro,2,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-10-25)
 1964-0260,1964,2º Turno,,,1964-11-01,,Astorga,Mandaguari,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
 1964-0261,1964,2º Turno,,,1964-11-01,,Londrina,Cambé,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
@@ -4186,7 +4185,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0265,1964,2º Turno,,,1964-11-01,,Paranavaí,São Paulo-PR,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
 1964-0266,1964,2º Turno,,,1964-11-01,,Jacarezinho,Pindorama-PR,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
 1964-0267,1964,2º Turno,,,1964-11-01,,Cambará,XV de Novembro,5,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
-1964-0268,1964,2º Turno,,,1964-11-01,,Guarani-PR,Ribeirão Claro,0,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
+1964-0268,1964,2º Turno,,,1964-11-01,,Guarani (Bandeirantes),Ribeirão Claro,0,4,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-01)
 1964-0269,1964,2º Turno,,,1964-11-08,,São Paulo-PR,Gera,1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
 1964-0270,1964,2º Turno,,,1964-11-08,,Arapongas FC,Paranavaí,4,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
 1964-0271,1964,2º Turno,,,1964-11-08,,Cambé,Grêmio Maringá,0,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
@@ -4194,9 +4193,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0273,1964,2º Turno,,,1964-11-08,,Mandaguari,Londrina,0,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
 1964-0274,1964,2º Turno,,,1964-11-08,,Nacional-PR,Jandaia,2,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
 1964-0275,1964,2º Turno,,,1964-11-08,,VII de Setembro,Jacarezinho,0,3,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
-1964-0276,1964,2º Turno,,,1964-11-08,,Cambará,Guarani-PR,9,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
+1964-0276,1964,2º Turno,,,1964-11-08,,Cambará,Guarani (Bandeirantes),9,0,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
 1964-0277,1964,2º Turno,,,1964-11-08,,XV de Novembro,Pindorama-PR,4,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-08)
-1964-0278,1964,2º Turno,,,1964-11-11,,XV de Novembro,Guarani-PR,3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-11)
+1964-0278,1964,2º Turno,,,1964-11-11,,XV de Novembro,Guarani (Bandeirantes),3,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-11)
 1964-0279,1964,2º Turno,,,1964-11-14,,Athletico-PR,Operário-PR,3,0,,,,,,,RSSSF Brasil,,,
 1964-0280,1964,2º Turno,,,1964-11-15,,Água Verde,Primavera-PR,2,2,,,,,,,RSSSF Brasil,,,
 1964-0281,1964,2º Turno,,,1964-11-15,,Guarani-PR,Iraty,0,1,,,,,,,RSSSF Brasil,,,
@@ -4272,8 +4271,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0351,1964,Fase final,,,1964-11-29,,Ribeirão Claro,Cambará,2,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-11-29)
 1964-0352,1964,Fase final,,,1964-12-05,,Cambará,Ribeirão Claro,6,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-12-05)
 1964-0353,1964,Fase final,,,1964-12-12,,Cambará,Ribeirão Claro,7,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1965-12-12)
-1964-0354,1964,Fase final,,,,,São Paulo-PR,Grêmio Maringá,1,2,,,,,,,RSSSF Brasil,,[31/jan/65],
-1964-0355,1964,Fase final,,,,,Grêmio Maringá,São Paulo-PR,2,0,,,,,,,RSSSF Brasil,,,
+1964-0354,1964,Fase final,,,1965-03-14,,Grêmio Maringá,Cambará,2,1,,,,,,,RSSSF Brasil,,,
+1964-0355,1964,Fase final,,,1965-03-21,,Seleto,Cambará,3,1,,,,,,,RSSSF Brasil,,,
+1964-0356,1964,Fase final,,,1965-03-28,,Seleto,Grêmio Maringá,2,2,,,,,,,RSSSF Brasil,,,
+1964-0357,1964,Fase final,,,1965-04-04,,Cambará,Grêmio Maringá,0,1,,,,,,,RSSSF Brasil,,,
+1964-0358,1964,Fase final,,,1965-04-11,,Grêmio Maringá,Seleto,2,0,,,,,,,RSSSF Brasil,,,
+1964-0359,1964,Fase final,,,,,São Paulo-PR,Grêmio Maringá,1,2,,,,,,,RSSSF Brasil,,[31/jan/65],
+1964-0360,1964,Fase final,,,,,Grêmio Maringá,São Paulo-PR,2,0,,,,,,,RSSSF Brasil,,,
 1965-0001,1965,Primeira fase,,,1965-05-01,,Grêmio Maringá,CAFE,4,0,,,,,,,RSSSF Brasil,,,
 1965-0002,1965,Primeira fase,,,1965-05-02,,Arapongas FC,Cambará,0,0,,,,,,,RSSSF Brasil,,,
 1965-0003,1965,Primeira fase,,,1965-05-02,,Cambé,Estrela do Norte-PR,2,2,,,,,,,RSSSF Brasil,,,
@@ -11974,7 +11978,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0082,2004,Segunda fase,Grupo D,4,2004-03-14,,Francisco Beltrão,ADAP,1,2,,,,,,,RSSSF Brasil,ogol:8678557,,
 2004-0083,2004,Segunda fase,Grupo D,4,2004-03-14,,Paranavaí,Rio Branco-PR,3,1,,,,,,,RSSSF Brasil,ogol:8678558,,
 2004-0084,2004,Segunda fase,Grupo D,5,2004-03-21,,Coritiba,Paranavaí,2,0,,,,,,,RSSSF Brasil,ogol:8678559,,
-2004-0085,2004,Segunda fase,Grupo D,5,2004-03-21,,Rio Branco-PR,Francisco Beltrão,0,0,,,n/p,,,,RSSSF Brasil,ogol:8678560,,
+2004-0085,2004,Segunda fase,Grupo D,5,2004-03-21,,Rio Branco-PR,Francisco Beltrão,,,,,n/p,,,,RSSSF Brasil,ogol:8678560,,
 2004-0086,2004,Segunda fase,Grupo D,5,2004-03-21,,ADAP,Londrina,1,2,,,,,,,RSSSF Brasil,ogol:8678561,,
 2004-0087,2004,Torneio de rebaixamento,,1,2004-02-29,,Nacional-PR,Paraná,3,1,,,,,,,RSSSF Brasil,ogol:8678400,,
 2004-0088,2004,Torneio de rebaixamento,,1,2004-02-29,,Grêmio Maringá,Prudentópolis EC,0,1,,,,,,,RSSSF Brasil,ogol:8678401,,

@@ -507,7 +507,9 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
         p.hora = p.hora or o.get("hora")
         p.rodada = p.rodada or o.get("rodada")
     for p in sorted(partidas, key=lambda p: (p.data is None, p.data or "")):
-        if p.fonte_id:
+        # jogo não disputado ("n/p") não casa com o ogol: o jogo do ogol daquele dia é outro (Mineiro 1940: "Atlético n/p
+        # Palestra Itália" na liga e o 1-3 da 1ª final, no mesmo 29/12; o n/p levava o placar e a final sumia)
+        if p.fonte_id or p.especial == "n/p":
             continue
         cands = [o for o in por_par.get((p.mandante, p.visitante), []) if o["id"] not in usados]
         if not cands:
@@ -1009,7 +1011,16 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         for c in (p.mandante, p.visitante):
             if ordem_fase[p.fase] == alcance[c]:
                 na_ultima[c].append(p)
+    # ... só quando ela é de liga (algum clube enfrenta dois ou mais): quem caiu no mata-mata (semifinal, quartas) fica pelos
+    # pontos da campanha (D-02 A; RC5-014: o Limoeiro de 2004 do Cearense, 27 pontos, tinha caído de 3º para 6º)
+    rivais: dict[tuple, set] = defaultdict(set)
+    for p in partidas:
+        rivais[(p.fase, p.mandante)].add(p.visitante)
+        rivais[(p.fase, p.visitante)].add(p.mandante)
+    fases_liga = {f for (f, _), r in rivais.items() if len(r) >= 2}
     def pts_ultima(c):
+        if not any(p.fase in fases_liga for p in na_ultima[c]):
+            return 0
         x = campanha(na_ultima[c]).get(c)
         return pv * x[1] + x[2] if x else 0
     def chave(c):
@@ -1113,6 +1124,8 @@ VICES_WIKI: dict[str, str] = {}
 # vice sem final de dois clubes, quando o 2º da tabela e o vice da Wikipédia divergem (revisão de 03/12): a decisão
 # pelo Futebol Nacional (temporada -> motivo); sem decisão, a importação para (classificacao, PARAR)
 VICE_PELA_WIKI: dict[str, str] = {
+    "1946": "Classificação Final da página (2º Ferroviário, 10 pontos e saldo 13; 3º Ceará, saldo 8) e Wikipédia (Ferroviário); "
+            "o Futebol Nacional dá o vice dividido entre Ceará e Ferroviário (RC5-013)",
     "1922": "Futebol Nacional e Wikipédia (Fortaleza); o 2º da tabela é o Guarany de Fortaleza",
     "1956": "Wikipédia pt e en (Usina Ceará); o Futebol Nacional dá o Calouros do Ar e o 2º da tabela é o América-CE",
     "1920": "Futebol Nacional (Guarany(F)) e Wikipédia (Guarany); o 2º da tabela é o Ceará",
@@ -1124,7 +1137,6 @@ VICE_PELA_WIKI: dict[str, str] = {
 }
 VICE_PELA_TABELA: dict[str, str] = {
     "1915": "tabela (Stela); a Wikipédia diz \"Indefinido\"",
-    "1946": "tabela (Ceará); o Futebol Nacional dá o vice dividido entre Ceará e Ferroviário; a Wikipédia, o Ferroviário",
     "1993": "tabela e Futebol Nacional (Fortaleza); a Wikipédia dá Icasa EC",
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
@@ -1163,6 +1175,8 @@ NO_FIM: dict[str, dict[str, str]] = {}
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
+    "1946": ["vice dividido entre Ceará e Ferroviário no Futebol Nacional; fica o Ferroviário, 2º da Classificação Final da "
+             "página da RSSSF e vice na Wikipédia (RC5-013)"],
     "1979": ["vice Ceará pela tabela da RSSSF (2º, 3 pontos, à frente do Fortaleza no saldo), pelo Futebol Nacional e pela "
              "Wikipédia en; a Wikipédia pt dá o Fortaleza: o Ceará não foi ao jogo de 19/09 e perdeu por W.O., \"cedendo o "
              "vice-campeonato ao rival\" (D-56 a)"],
@@ -1264,7 +1278,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         log.append(f"{ano}: jogo anulado ou cancelado fica de fora: {j.mandante} {j.gm if j.gm is not None else ''}-"
                    f"{j.gv if j.gv is not None else ''} {j.visitante} ({j.data}) [{j.nota}]")
     # D-04 a: repescagem contra clube de fora da divisão (o campeão da 2ª divisão) fica só na observação da edição
-    tirados += repescagem_fora(ano, rs, log) + fora_total
+    # cancelados na própria linha da página (rsssf.CANCELADOS): só para tirar o mesmo jogo do ogol (RC5-019)
+    tirados += repescagem_fora(ano, rs, log) + fora_total + rsssf.CANCELADOS.get(int(str(ano)[:4]), [])
     rs = [j for j in rs if j not in tirados]
     og = [o for o in ler_ogol(ano) if not mesmo_jogo_tirado(o, tirados, ano, log)]
     rs_ok = ano not in BASE_OGOL
@@ -1343,7 +1358,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
-    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]))
+    partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)
     if len(partidas) < antes:
         log.append(f"{ano}: {antes - len(partidas)} jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)")
     # um grupo só numa fase não é grupo (os "Grupo C" das edições de turno único do Carioca; BRARJ1-019)

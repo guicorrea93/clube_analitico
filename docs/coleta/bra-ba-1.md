@@ -29,7 +29,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1913 | RSSSF | 4 | 12 (0) | 32 | 0 | 2 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
 | 1914 | RSSSF | 5 | 18 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1915 | RSSSF | 5 | 17 (0) | 38 | 0 | 0 / 1 | Fluminense de Salvador | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | RSSSF (classificação geral publicada) |
 | 1917 | RSSSF | 6 | 26 (0) | 59 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1918 | RSSSF | 5 | 18 (0) | 66 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1919 | RSSSF | 6 | 31 (0) | 90 | 0 | 0 / 1 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -271,6 +271,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
 - República — clube que o ogol não tem; entra só pela RSSSF
 - Sul América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sul América-BA)
+- vice pela Wikipédia: Fluminense de Salvador (tabela publicada da página (2. Fluminense, 11 pontos), Futebol Nacional (Fluminense(S)) e Wikipédia (Fluminense); a ordem calculada só pelo 2º turno dava o Internacional de Cricket (RC5-012))
 
 ### 1917
 
@@ -1696,6 +1697,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 1 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Fluminense 1-1 Galícia
 - placar diferente no ogol — Poções x Vitória (1999-05-09): RSSSF 1-2, ogol 1-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Bahia x Camaçari, ogol 1999-05-15); fica a do ogol
+- só na RSSSF (não achado no ogol): Vitória None-None Bahia (1999-06-13)
 
 ### 2000
 

@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 379; **artilheiros:** 34 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 39 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2117 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (39 edições, 8703 jogos).
 - **Observação da competição:** Inclui a Taça de Bronze (1981) e, como edições não oficiais (coluna oficial = não em edicoes.csv; decisão D-10), 1987 (Módulos Azul e Branco da Copa União) e 2000 (Módulos Verde e Branco da Copa João Havelange), que a CBF, a RSSSF e a Wikipédia não contam como Série C.
 
 ## 2. Fontes e regras
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1772 | 100% | 100% | 51% | 55% | 53% | 0% | 69% | 0.0 |
 | 2020s | 1492 | 100% | 100% | 68% | 43% | 43% | 0% | 69% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 7683; Bola n@ Área: 582; ogol: 438.
+**Fonte de cada jogo:** RSSSF Brasil: 7686; Bola n@ Área: 582; ogol: 435.
 
 ## 5. Formato ao longo do tempo
 
@@ -157,7 +157,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** 79 no total; quem mais teve: ABC (4), Ferroviária-SP (3), Botafogo-SP (3), Paysandu (3), Sampaio Corrêa (3), Londrina (3), Gama (2), Mogi Mirim (2).
 
-**Rebaixamentos:** 43 no total; quem mais teve: Campinense (2), Brasil de Pelotas (2), Ferroviário-CE (2), Alecrim (1), Juventude (1), Gama (1), São Raimundo-PA (1), Marília (1).
+**Rebaixamentos:** 71 no total; quem mais teve: Sampaio Corrêa (2), Confiança (2), Campinense (2), Brasil de Pelotas (2), Salgueiro (2), Tupi (2), Treze (2), América-RN (2).
 
 **Punições em pontos:**
 

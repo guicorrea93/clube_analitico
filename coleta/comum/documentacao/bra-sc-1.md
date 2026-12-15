@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 102, de 1924 a 2026; sem nenhum jogo: 1925, 1926, 1928, 1933, 1934, 1943, 1945.
-- **Jogos:** 10322; **gols:** 25722; **gols com autor:** 4189 (16%); **cartões:** 0.
+- **Jogos:** 10322; **gols:** 25720; **gols com autor:** 4189 (16%); **cartões:** 0.
 - **Clubes:** 130; **artilheiros:** 79 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1435 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (102 edições, 10322 jogos).
 - **Observação da competição:** 1ª divisão de Santa Catarina, de 1924 a 2026 (sem 1946, não disputado). 1924-1926 e 1934-1936: campeonatos da capital homologados como estaduais pela FCF. 1933 não terminou e fica sem campeão.
 
 ## 2. Fontes e regras
@@ -206,6 +206,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1935: só o campeonato da FCD, reconhecido pela FCF; o da ACD (clubes de Joinville), paralelo, fica fora
 - 1943: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1945: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1964: vice: Internacional (Lages) pela Wikipédia; o Futebol Nacional dá o vice dividido entre Hercílio Luz e Internacional (RC5-007)
+- 1966: vice: Comercial pela Wikipédia e pelo critério do quadrangular final (6 pontos para os dois, Comercial com mais vitórias); o Futebol Nacional dá o vice dividido entre Comercial e Metropol (RC5-007)
 - 1976: o Juventus de Rio do Sul ganhou no recurso os pontos do 1-1 contra o Figueirense (08/08, 1-0 por convenção) e o 1º lugar da Série D; a final Joinville x Figueirense (19 e 22/08: 1-0 e 0-0) foi cancelada e fica fora; a nova final foi Juventus x Joinville (RSSSF; BRASC1-004)
 
 ## 6. Campeões, acessos, rebaixados e punições
@@ -252,6 +254,8 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
+- **1964:** vice: Internacional (Lages) pela Wikipédia; o Futebol Nacional dá o vice dividido entre Hercílio Luz e Internacional (RC5-007)
+- **1966:** vice: Comercial pela Wikipédia e pelo critério do quadrangular final (6 pontos para os dois, Comercial com mais vitórias); o Futebol Nacional dá o vice dividido entre Comercial e Metropol (RC5-007)
 - **1933:** o campeonato não terminou e não teve campeão (RSSSF e Wikipédia)
 - **1935:** só o campeonato da FCD, reconhecido pela FCF; o da ACD (clubes de Joinville), paralelo, fica fora
 - **1976:** o Juventus de Rio do Sul ganhou no recurso os pontos do 1-1 contra o Figueirense (08/08, 1-0 por convenção) e o 1º lugar da Série D; a final Joinville x Figueirense (19 e 22/08: 1-0 e 0-0) foi cancelada e fica fora; a nova final foi Juventus x Joinville (RSSSF; BRASC1-004)
@@ -295,6 +299,7 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 - **60858:** [GE Novorizontino] Grêmio Esportivo Novorizontino (1973-1999, campeão de 1994): outro clube; o 'Novorizontino' do banco fica com o Grêmio Novorizontino, fundado em 2010 (decisão do Guilherme, 20/11/2026)
 - **20122:** [Linhares EC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
 - **9783:** [Linhares FC] dois clubes de Linhares-ES: o EC (anos 1990) e o FC (anos 2000); o sufixo já distingue
+- **rs-sc1-torino:** [Torino-SC] Torino de 1964 (Futebol Nacional, D-60): o carregador não aceita o mesmo nome do Torino FC da Itália (aviso 9 do agente 1, 10/12/2026)
 
 ### Nomes da página casados à mão com o clube (todas as temporadas) (`importar.NOME_CODIGO`)
 

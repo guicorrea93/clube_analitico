@@ -885,7 +885,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Mixto 1-0 Atlético Sorriso (2004-05-20)
 - só na RSSSF (não achado no ogol): Atlético Sorriso 1-3 Mixto (2004-05-22)
 - vencedor da final pelos jogos (Mixto) diferente do campeão oficial (Cuiabá); fica o oficial
-- vice pela Wikipédia: União-MT (Futebol Nacional (União) e Wikipédia (União Rondonópolis); o 2º da tabela é o Mixto)
 
 ### 2005
 
@@ -937,6 +936,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Tangará 0-4 Vila Aurora, ogol Vila Aurora 4-0 Tangará (2008-04-03); fica a RSSSF
 - placar diferente no ogol — Luverdense x Cacerense (2008-04-24): RSSSF 3-1, ogol 3-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Rondonópolis x EC Primavera-MT, ogol 2008-01-20); fica a do ogol
+- só na RSSSF (não achado no ogol): Grêmio Jaciara None-None Sinop (2008-04-06)
 
 ### 2009
 
@@ -975,6 +975,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Araguaia x Rondonópolis (2010-03-31): RSSSF 0-3, ogol 0-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Sinop x Cáceres, ogol 2010-03-01); fica a do ogol
+- só na RSSSF (não achado no ogol): Cacerense None-None Cáceres (2010-03-28)
 
 ### 2011
 

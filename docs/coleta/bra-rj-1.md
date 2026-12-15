@@ -125,7 +125,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1997 | RSSSF + ogol | 12 | 113 (112) | 295 | 1 | 3 / 4 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 12 | 85 (56) | 221 | 0 | 0 / 3 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 13 | 112 (92) | 306 | 3 | 6 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 14 | 151 (113) | 449 | 3 | 6 / 3 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 14 | 153 (113) | 454 | 3 | 8 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 16 | 131 (101) | 397 | 0 | 5 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 148 (146) | 468 | 0 | 4 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 193 | 147 | 0 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -414,7 +414,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 1921
 
 - o desempate Flamengo x América foi 1-1 no tempo normal e 1-0 na prorrogação: fica 2-1 para o Flamengo
-- tabela publicada x jogos — Final / -: Americano FC Rio tabela [12, 2, 4, 6, 17, 25] jogos [12, 3, 4, 5, 17, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Série B - Desempate do último lugar / -: Americano FC Rio tabela [12, 2, 4, 6, 17, 25] jogos [12, 3, 4, 5, 17, 25] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carioca
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mackenzie
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mangueira
@@ -468,15 +468,15 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Vasco 2-0 Americano FC Rio (1921-08-28)
 - só na RSSSF (não achado no ogol): Villa Isabel 1-0 Carioca FC (1921-08-28)
 - só na RSSSF (não achado no ogol): Americano FC Rio 1-0 Palmeiras-RJ (1921-09-25)
-- vencedor da final pelos jogos (Americano FC Rio) diferente do campeão oficial (Flamengo); fica o oficial
-- vice pela Wikipédia: América-RJ (Futebol Nacional e Wikipédia (America); o 2º da tabela é o Americano FC Rio (BRARJ1-001))
+- Série B (2ª divisão da LMDT) como fase própria, abaixo da Série A na classificação (BRARJ1-002)
+- campeão pela lista oficial, Flamengo; o 1º pela soma dos jogos da última fase é Americano FC Rio (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1922
 
 - tabela publicada x jogos — Primeira fase / Série A: América-RJ tabela [12, 9, 0, 3, 19, 7] jogos [12, 9, 1, 2, 19, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Série A: Fluminense tabela [12, 7, 2, 3, 24, 12] jogos [12, 6, 3, 3, 24, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Série B: Carioca FC tabela [12, 5, 2, 5, 26, 34] jogos [12, 4, 2, 6, 26, 34] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Série B: Mackenzie-RJ tabela [12, 0, 4, 8, 17, 27] jogos [12, 1, 4, 7, 17, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Série B / -: Carioca FC tabela [12, 5, 2, 5, 26, 34] jogos [12, 4, 2, 6, 26, 34] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Série B / -: Mackenzie-RJ tabela [12, 0, 4, 8, 17, 27] jogos [12, 1, 4, 7, 17, 27] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carioca
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mackenzie
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mangueira
@@ -531,8 +531,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Mackenzie-RJ 1-4 Americano FC Rio (1922-07-23)
 - só na RSSSF (não achado no ogol): Palmeiras-RJ 0-5 Vasco (1922-07-23)
 - W.O. do ogol incluído: Fluminense x América-RJ (1922-09-01), vitória do Fluminense pela tabela publicada
+- Série B (2ª divisão da LMDT) como fase própria, abaixo da Série A na classificação (BRARJ1-002)
 - campeão pela lista oficial, América-RJ; o 1º pela soma dos jogos da última fase é Vasco (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia: Flamengo (Futebol Nacional (Flamengo) e Wikipédia (Flamengo); o 2º da tabela é o Vasco)
 
 ### 1923
 
@@ -614,7 +614,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - W.O. do ogol incluído: Andarahy x Botafogo (1923-08-26), vitória do Andarahy pela tabela publicada
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Andarahy x America-RJ (1923-04-29)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Andarahy x Fluminense (1923-07-22)
-- vice pela Wikipédia: Flamengo (Futebol Nacional (Flamengo) e Wikipédia (Flamengo); o 2º da tabela é o Villa Isabel)
+- Série B (2ª divisão da LMDT) como fase própria, abaixo da Série A na classificação (BRARJ1-002)
 
 ### 1924 LMDT
 
@@ -2585,47 +2585,39 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1999
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabofriense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Volta Redonda
-- Cabofriense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (AA Cabofriense)
 - Volta Redonda — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Volta Redonda)
 - mando invertido no ogol — RSSSF Flamengo 0-2 Fluminense, ogol Fluminense 2-0 Flamengo (1999-05-23); fica a RSSSF
 - jogo só no ogol, incluído em First Stage - First Phase: Bangu 2-2 Americano-RJ (1999-03-31)
 - só na RSSSF (não achado no ogol): Olaria 2-3 Itaperuna (1999-01-31)
 - só na RSSSF (não achado no ogol): Volta Redonda 2-0 América-RJ (1999-01-31)
 - só na RSSSF (não achado no ogol): Itaperuna 1-0 Volta Redonda (1999-02-03)
-- só na RSSSF (não achado no ogol): AA Cabofriense 1-1 Olaria (1999-02-03)
+- só na RSSSF (não achado no ogol): Cabofriense 1-1 Olaria (1999-02-03)
 - só na RSSSF (não achado no ogol): Olaria 1-1 Volta Redonda (1999-02-07)
-- só na RSSSF (não achado no ogol): AA Cabofriense 2-0 América-RJ (1999-02-07)
-- só na RSSSF (não achado no ogol): Volta Redonda 1-0 AA Cabofriense (1999-02-10)
+- só na RSSSF (não achado no ogol): Cabofriense 2-0 América-RJ (1999-02-07)
+- só na RSSSF (não achado no ogol): Volta Redonda 1-0 Cabofriense (1999-02-10)
 - só na RSSSF (não achado no ogol): América-RJ 0-2 Itaperuna (1999-02-10)
-- só na RSSSF (não achado no ogol): Itaperuna 2-1 AA Cabofriense (1999-02-13)
+- só na RSSSF (não achado no ogol): Itaperuna 2-1 Cabofriense (1999-02-13)
 - só na RSSSF (não achado no ogol): América-RJ 0-2 Olaria (1999-02-13)
 - só na RSSSF (não achado no ogol): Itaperuna 0-0 Olaria (1999-02-18)
 - só na RSSSF (não achado no ogol): América-RJ 0-2 Volta Redonda (1999-02-18)
-- só na RSSSF (não achado no ogol): Olaria 3-0 AA Cabofriense (1999-02-21)
+- só na RSSSF (não achado no ogol): Olaria 3-0 Cabofriense (1999-02-21)
 - só na RSSSF (não achado no ogol): Volta Redonda 1-0 Itaperuna (1999-02-21)
 - só na RSSSF (não achado no ogol): Volta Redonda 1-0 Olaria (1999-02-24)
-- só na RSSSF (não achado no ogol): AA Cabofriense 2-0 América-RJ (1999-02-24)
-- só na RSSSF (não achado no ogol): AA Cabofriense 3-2 Volta Redonda (1999-02-28)
+- só na RSSSF (não achado no ogol): Cabofriense 2-0 América-RJ (1999-02-24)
+- só na RSSSF (não achado no ogol): Cabofriense 3-2 Volta Redonda (1999-02-28)
 - só na RSSSF (não achado no ogol): Itaperuna 2-0 América-RJ (1999-02-28)
-- só na RSSSF (não achado no ogol): AA Cabofriense 1-1 Itaperuna (1999-03-03)
+- só na RSSSF (não achado no ogol): Cabofriense 1-1 Itaperuna (1999-03-03)
 - só na RSSSF (não achado no ogol): Olaria 2-0 América-RJ (1999-03-03)
 
 ### 2000
 
-- tabela publicada x jogos — 1º Turno / -: Madureira tabela [11, 3, 4, 4, 14, 18] jogos [9, 2, 3, 4, 11, 16] — a tabela conta 11 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: América-RJ tabela [11, 2, 5, 4, 11, 18] jogos [10, 2, 4, 4, 10, 17] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — 1º Turno / -: Bangu tabela [11, 3, 2, 6, 11, 19] jogos [10, 3, 2, 5, 10, 17] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — 1º Turno / -: Madureira tabela [11, 3, 4, 4, 14, 18] jogos [9, 2, 3, 4, 11, 16] — a tabela conta 11 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: América-RJ tabela [11, 2, 5, 4, 11, 18] jogos [10, 2, 4, 4, 10, 17] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — 1º Turno / -: Bangu tabela [11, 3, 2, 6, 11, 19] jogos [10, 3, 2, 5, 10, 17] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / -: Americano-RJ tabela [20, 7, 5, 8, 29, 36] jogos [28, 12, 6, 10, 41, 43] — a tabela conta 20 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Olaria tabela [20, 7, 2, 11, 27, 41] jogos [28, 10, 3, 15, 39, 56] — a tabela conta 20 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Bangu tabela [20, 5, 6, 9, 24, 35] jogos [27, 6, 9, 12, 32, 45] — a tabela conta 20 jogos e as fontes trazem 27
-- tabela publicada x jogos — 2º Turno / -: América-RJ tabela [20, 4, 8, 8, 23, 35] jogos [27, 7, 11, 9, 37, 43] — a tabela conta 20 jogos e as fontes trazem 27
+- tabela publicada x jogos — 2º Turno / -: Bangu tabela [20, 5, 6, 9, 24, 35] jogos [28, 6, 9, 13, 33, 47] — a tabela conta 20 jogos e as fontes trazem 28
+- tabela publicada x jogos — 2º Turno / -: América-RJ tabela [20, 4, 8, 8, 23, 35] jogos [28, 7, 12, 9, 38, 44] — a tabela conta 20 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Friburguense tabela [20, 4, 8, 8, 19, 31] jogos [28, 8, 10, 10, 32, 38] — a tabela conta 20 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Madureira tabela [20, 4, 6, 10, 19, 34] jogos [26, 8, 7, 11, 32, 42] — a tabela conta 20 jogos e as fontes trazem 26
+- tabela publicada x jogos — 2º Turno / -: Madureira tabela [20, 4, 6, 10, 19, 34] jogos [28, 9, 8, 11, 35, 44] — a tabela conta 20 jogos e as fontes trazem 28
 - tabela publicada x jogos — 2º Turno / -: Volta Redonda tabela [11, 1, 3, 7, 9, 19] jogos [19, 4, 4, 11, 16, 28] — a tabela conta 11 jogos e as fontes trazem 19
 - tabela publicada x jogos — 2º Turno / -: Cabofriense tabela [11, 0, 5, 6, 4, 21] jogos [19, 2, 7, 10, 11, 32] — a tabela conta 11 jogos e as fontes trazem 19
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabo Frio
@@ -2680,8 +2672,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Madureira 1-1 América-RJ (2000-04-12)
 - só na RSSSF (não achado no ogol): Madureira 4-1 Olaria (2000-04-16)
 - só na RSSSF (não achado no ogol): Madureira 2-1 Bangu (2000-04-22)
-- 3 datas corrigidas (datas_corrigidas.csv; ex.: Bangu x América-RJ 2000-03-29 -> 2000-02-19, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
-- 2 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- 5 datas corrigidas (datas_corrigidas.csv; ex.: Bangu x América-RJ 2000-03-29 -> 2000-02-19, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2001
 
@@ -2794,8 +2785,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Final / -: Nova Iguaçu tabela [11, 4, 1, 6, 15, 24] jogos [11, 4, 1, 6, 18, 25] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF América-RJ 1-3 Botafogo, ogol Botafogo 3-1 América-RJ (2006-02-12); fica a RSSSF
 - mando invertido no ogol — RSSSF Madureira 1-0 Americano-RJ, ogol Americano-RJ 0-1 Madureira (2006-03-30); fica a RSSSF
-- só na RSSSF (não achado no ogol): Botafogo 3-1 América-RJ (2006-02-12)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 2007
 

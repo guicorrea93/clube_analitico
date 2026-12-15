@@ -100,7 +100,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1969,Fase preliminar,GRUPO B,1,GRÊMIO,Grêmio,16,10,4,2,24,7,24,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,2,FLAMENGO,Flamengo-RS,16,9,2,5,19,17,20,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,3,BRASIL,Brasil de Pelotas,16,8,3,5,25,20,19,https://rsssfbrasil.com/tablesr/rs1969.htm
-1969,Fase preliminar,GRUPO B,4,XIV DE JULHO,14 de Julho,16,7,3,6,23,24,17,https://rsssfbrasil.com/tablesr/rs1969.htm
+1969,Fase preliminar,GRUPO B,4,XIV DE JULHO,14 de Julho-PF,16,7,3,6,23,24,17,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,5,AIMORÉ,Aimoré,16,6,5,5,17,15,17,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,6,Internacional (SM),Inter de Santa Maria,16,7,2,7,21,19,16,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,Fase preliminar,GRUPO B,7,YPIRANGA,Ypiranga-RS,16,5,2,9,20,23,12,https://rsssfbrasil.com/tablesr/rs1969.htm
@@ -111,7 +111,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1969,2º Turno,,4,CRUZEIRO,Cruzeiro-RS,14,4,5,5,12,9,13,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,2º Turno,,5,GAÚCHO,Gaúcho,14,2,4,8,8,23,8,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,2º Turno,,6,BRASIL,Brasil de Pelotas,14,4,4,6,16,19,12,https://rsssfbrasil.com/tablesr/rs1969.htm
-1969,2º Turno,,7,XIV DE JULHO,14 de Julho,14,2,8,4,10,18,12,https://rsssfbrasil.com/tablesr/rs1969.htm
+1969,2º Turno,,7,XIV DE JULHO,14 de Julho-PF,14,2,8,4,10,18,12,https://rsssfbrasil.com/tablesr/rs1969.htm
 1969,2º Turno,,8,SANTA CRUZ,Santa Cruz-RS,14,3,4,7,17,24,10,https://rsssfbrasil.com/tablesr/rs1969.htm
 1970,Fase preliminar,CHAVE CENTRO,1,GRÊMIO,Grêmio,16,10,2,4,28,12,22,https://rsssfbrasil.com/tablesr/rs1970.htm
 1970,Fase preliminar,CHAVE CENTRO,2,FLAMENGO,Flamengo-RS,16,7,5,4,16,14,19,https://rsssfbrasil.com/tablesr/rs1970.htm
@@ -460,7 +460,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1979,1º Turno,,5,ESPORTIVO,Esportivo-RS,19,9,8,2,32,18,26,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,1º Turno,,6,NOVO HAMBURGO,Novo Hamburgo,19,10,5,4,23,18,25,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,1º Turno,,7,BRASIL,Brasil de Pelotas,19,9,6,4,17,11,24,https://rsssfbrasil.com/tablesr/rs1979.htm
-1979,1º Turno,,8,XIV DE JULHO,14 de Julho,19,8,4,7,21,12,20,https://rsssfbrasil.com/tablesr/rs1979.htm
+1979,1º Turno,,8,XIV DE JULHO,14 de Julho-PF,19,8,4,7,21,12,20,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,1º Turno,,9,Internacional (SM),Inter de Santa Maria,19,6,7,6,16,16,19,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,1º Turno,,10,SÃO PAULO,São Paulo-RS,19,6,5,8,19,18,17,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,1º Turno,,11,GAÚCHO,Gaúcho,19,4,9,6,17,22,17,https://rsssfbrasil.com/tablesr/rs1979.htm
@@ -483,7 +483,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1979,2º Turno,,9,BRASIL,Brasil de Pelotas,19,6,8,5,18,17,20,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,2º Turno,,10,PELOTAS,Pelotas,19,6,8,5,17,16,20,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,2º Turno,,11,FARROUPILHA,Farroupilha,19,6,8,5,18,21,20,https://rsssfbrasil.com/tablesr/rs1979.htm
-1979,2º Turno,,12,XIV DE JULHO,14 de Julho,19,6,6,7,19,21,18,https://rsssfbrasil.com/tablesr/rs1979.htm
+1979,2º Turno,,12,XIV DE JULHO,14 de Julho-PF,19,6,6,7,19,21,18,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,2º Turno,,13,NOVO HAMBURGO,Novo Hamburgo,19,5,8,6,15,20,18,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,2º Turno,,14,SÃO BORJA,SE São Borja,19,4,5,10,13,27,13,https://rsssfbrasil.com/tablesr/rs1979.htm
 1979,2º Turno,,15,BAGÉ,Bagé,19,3,7,9,4,12,13,https://rsssfbrasil.com/tablesr/rs1979.htm

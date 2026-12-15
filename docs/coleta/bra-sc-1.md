@@ -69,7 +69,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 10 | 134 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 12 | 95 (0) | 207 | 158 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 14 | 208 (0) | 413 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 14 | 208 (0) | 411 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 6 / 12 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 14 | 298 (0) | 619 | 245 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -672,6 +672,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Vasco da Gama(C) — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Videirense — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Ypiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ypiranga-SC)
+- vice pela Wikipédia: Internacional-SC (Wikipédia (Inter de Lages); o Futebol Nacional dá o vice dividido entre Hercílio Luz e Internacional; nenhuma fonte dá o Metropol, 2º da ordem calculada (RC5-007))
 
 ### 1965
 
@@ -786,6 +787,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sadia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sadia)
 - União Timbó — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Timbó)
 - Vasco da Gama(C) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco da Gama-SC)
+- vice pela Wikipédia: Comercial-SC (Wikipédia (Comercial) e o critério do quadrangular final do Futebol Nacional (6 pontos para os dois; Comercial com 3 vitórias, Metropol com 2); o Futebol Nacional dá o vice dividido entre Comercial e Metropol (RC5-007))
 
 ### 1967
 
@@ -1027,6 +1029,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- 1 placares corrigidos (placares_corrigidos.csv, RSSSF (sc1976): o Juventus (RSU) ganhou os pontos da partida contra o Figueirense disputada em 08 Ago; o Futebol Nacional dá só o 1-1 de campo (BRASC1-004))
 
 ### 1977
 

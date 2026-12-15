@@ -208,22 +208,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0090,Uberlândia,Reginaldo,66,,normal,RSSSF
 2009-0090,Uberlândia,Rena,70,,normal,RSSSF
 2009-0090,Uberlândia,Rena,78,,normal,RSSSF
-2009-0091,Brasília EC,Adriano,47,,normal,RSSSF
+2009-0091,Brasília,Adriano,47,,normal,RSSSF
 2009-0091,CRAC,Léo Andrade,54,,penalti,RSSSF
 2009-0092,Anapolina,Marco Antônio,8,,normal,RSSSF
 2009-0092,Araguaia,Diogo,35,,normal,RSSSF
 2009-0093,Araguaia,Wagner,53,,normal,RSSSF
 2009-0093,Araguaia,Valtinho,67,,normal,RSSSF
 2009-0093,Araguaia,Dinei,80,,normal,RSSSF
-2009-0093,Brasília EC,Wellington Dias,59,,normal,RSSSF
-2009-0093,Brasília EC,Djalminha,87,,penalti,RSSSF
+2009-0093,Brasília,Wellington Dias,59,,normal,RSSSF
+2009-0093,Brasília,Djalminha,87,,penalti,RSSSF
 2009-0095,Araguaia,Dinei,50,,normal,RSSSF
-2009-0097,Brasília EC,Cássius,36,,normal,RSSSF
-2009-0097,Brasília EC,Wellington Dias,90,,normal,RSSSF
+2009-0097,Brasília,Cássius,36,,normal,RSSSF
+2009-0097,Brasília,Wellington Dias,90,,normal,RSSSF
 2009-0098,CRAC,Clodoaldo,69,,normal,RSSSF
 2009-0098,Araguaia,Thiago Fofão,39,,normal,RSSSF
 2009-0098,Araguaia,Pezão,90,,normal,RSSSF
-2009-0099,Brasília EC,Edmar,48,,normal,RSSSF
+2009-0099,Brasília,Edmar,48,,normal,RSSSF
 2009-0099,Araguaia,Pezão,64,,normal,RSSSF
 2009-0099,Araguaia,Dinei,65,,normal,RSSSF
 2009-0100,Anapolina,Marco Antônio,25,,normal,RSSSF
@@ -233,8 +233,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0100,CRAC,Danilo Santos,87,,normal,RSSSF
 2009-0102,CRAC,Edu Valinhos,28,,normal,RSSSF
 2009-0102,CRAC,Clodoaldo,29,,normal,RSSSF
-2009-0102,Brasília EC,Edicarlos,53,,normal,RSSSF
-2009-0102,Brasília EC,Jheckson,77,,normal,RSSSF
+2009-0102,Brasília,Edicarlos,53,,normal,RSSSF
+2009-0102,Brasília,Jheckson,77,,normal,RSSSF
 2009-0104,Naviraiense,Tático,43,,normal,RSSSF
 2009-0105,Ypiranga-RS,Guto,55,,normal,RSSSF
 2009-0106,Chapecoense,Waldison,41,,normal,RSSSF
@@ -271,9 +271,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0114,Ypiranga-RS,Vinícius,20,,normal,RSSSF
 2009-0114,Ypiranga-RS,Sharlei,79,,normal,RSSSF
 2009-0114,Ypiranga-RS,Augusto,89,,normal,RSSSF
-2009-0115,Brasília EC,Edicarlos,32,,penalti,RSSSF
-2009-0115,Brasília EC,Edicarlos,72,,normal,RSSSF
-2009-0115,Brasília EC,Bira,44,,normal,RSSSF
+2009-0115,Brasília,Edicarlos,32,,penalti,RSSSF
+2009-0115,Brasília,Edicarlos,72,,normal,RSSSF
+2009-0115,Brasília,Bira,44,,normal,RSSSF
 2009-0115,Uberaba,Gabriel,18,,normal,RSSSF
 2009-0115,Uberaba,Rafael Ipuã,29,,normal,RSSSF
 2009-0116,Chapecoense,Kléber Goiano,34,,normal,RSSSF
@@ -565,14 +565,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0072,River Plate-SE,Fabiano,67,,normal,RSSSF
 2010-0073,Ceilândia,Dimba,31,,normal,RSSSF
 2010-0073,Ceilândia,Dimba,68,,normal,RSSSF
-2010-0075,Brasília EC,Zé Ricardo,21,,normal,RSSSF
-2010-0075,Brasília EC,Thiago Silva,42,,normal,RSSSF
+2010-0075,Brasília,Zé Ricardo,21,,normal,RSSSF
+2010-0075,Brasília,Thiago Silva,42,,normal,RSSSF
 2010-0075,Botafogo-DF,Felipe,26,,normal,RSSSF
 2010-0076,Araguaína,Martony,11,,normal,RSSSF
 2010-0076,Araguaína,Jocion,55,,normal,RSSSF
 2010-0076,Ceilândia,Dimba,3,,penalti,RSSSF
-2010-0077,Brasília EC,Thiago Silva,61,,normal,RSSSF
-2010-0077,Brasília EC,Iron,85,,normal,RSSSF
+2010-0077,Brasília,Thiago Silva,61,,normal,RSSSF
+2010-0077,Brasília,Iron,85,,normal,RSSSF
 2010-0077,Araguaína,Ederson,12,,normal,RSSSF
 2010-0077,Araguaína,Marquinhos,15,,normal,RSSSF
 2010-0078,Ceilândia,Dimba,56,,normal,RSSSF
@@ -582,10 +582,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0079,Botafogo-DF,Fábio Luís,40,,normal,RSSSF
 2010-0079,Ceilândia,Dimba,34,,normal,RSSSF
 2010-0080,Araguaína,Ederson,90,,normal,RSSSF
-2010-0080,Brasília EC,Maninho,32,,normal,RSSSF
+2010-0080,Brasília,Maninho,32,,normal,RSSSF
 2010-0082,Ceilândia,Dimba,36,,normal,RSSSF
-2010-0083,Brasília EC,Maninho,33,,normal,RSSSF
-2010-0083,Brasília EC,Thiago,77,,normal,RSSSF
+2010-0083,Brasília,Maninho,33,,normal,RSSSF
+2010-0083,Brasília,Thiago,77,,normal,RSSSF
 2010-0084,Araguaína,Paulo,10,,normal,RSSSF
 2010-0085,Camaçari,Maicon,4,,penalti,RSSSF
 2010-0085,Rio Branco-ES,Emerson,16,,normal,RSSSF
@@ -708,9 +708,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0131,Rio Branco-ES,Emílio,90,,normal,RSSSF
 2010-0133,Guarany,Danilo Pitbull,19,,normal,RSSSF
 2010-0133,Guarany,Leo Olinda,78,,normal,RSSSF
-2010-0134,Brasília EC,Piu,10,,normal,RSSSF
-2010-0134,Brasília EC,Thiago Silva,56,,normal,RSSSF
-2010-0134,Brasília EC,Thiago Silva,69,,normal,RSSSF
+2010-0134,Brasília,Piu,10,,normal,RSSSF
+2010-0134,Brasília,Thiago Silva,56,,normal,RSSSF
+2010-0134,Brasília,Thiago Silva,69,,normal,RSSSF
 2010-0135,Uberaba,André Nascimento,21,,penalti,RSSSF
 2010-0135,Uberaba,André Nascimento,79,,normal,RSSSF
 2010-0137,Metropolitano,Fabinho,35,,normal,RSSSF
@@ -738,9 +738,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0142,Araguaína,Ederson,82,,normal,RSSSF
 2010-0142,Araguaína,Ederson,84,,normal,RSSSF
 2010-0142,Araguaína,Dequinha,71,,normal,RSSSF
-2010-0142,Brasília EC,Kaká,12,,normal,RSSSF
-2010-0142,Brasília EC,Thiago Silva,45,,normal,RSSSF
-2010-0142,Brasília EC,Claudionor,51,,normal,RSSSF
+2010-0142,Brasília,Kaká,12,,normal,RSSSF
+2010-0142,Brasília,Thiago Silva,45,,normal,RSSSF
+2010-0142,Brasília,Claudionor,51,,normal,RSSSF
 2010-0145,América-AM,Batista,57,,penalti,RSSSF
 2010-0147,Joinville,Fernando,40,,normal,RSSSF
 2010-0149,Sampaio Corrêa,Celio Codó,6,,normal,RSSSF
@@ -1482,30 +1482,30 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0084,Águia Negra,Kleber,84,,normal,RSSSF
 2013-0084,Mixto,Odail Junior,82,,normal,RSSSF
 2013-0085,Mixto,Geovani,50,,normal,RSSSF
-2013-0086,Brasília EC,Cassius,88,,normal,RSSSF
+2013-0086,Brasília,Cassius,88,,normal,RSSSF
 2013-0086,Águia Negra,Netinho,39,,normal,RSSSF
 2013-0087,Aparecidense,Geovane,83,,normal,RSSSF
 2013-0087,Goianésia,Lusmar,50,,normal,RSSSF
-2013-0088,Brasília EC,Clecio,49,,normal,RSSSF
+2013-0088,Brasília,Clecio,49,,normal,RSSSF
 2013-0088,Mixto,Geovani,47,,normal,RSSSF
 2013-0088,Mixto,Paty,81,,normal,RSSSF
 2013-0089,Goianésia,Romerito,9,,normal,RSSSF
-2013-0091,Brasília EC,Felipe,45,,normal,RSSSF
+2013-0091,Brasília,Felipe,45,,normal,RSSSF
 2013-0092,Aparecidense,Guto,56,,normal,RSSSF
 2013-0093,Aparecidense,Valnei,46,,contra,RSSSF
 2013-0093,Aparecidense,Guto,63,,normal,RSSSF
 2013-0093,Aparecidense,Andre,66,,normal,RSSSF
-2013-0094,Brasília EC,Kaka,51,,normal,RSSSF
-2013-0094,Brasília EC,Danilo,66,,normal,RSSSF
+2013-0094,Brasília,Kaka,51,,normal,RSSSF
+2013-0094,Brasília,Danilo,66,,normal,RSSSF
 2013-0094,Goianésia,Moises,19,,normal,RSSSF
 2013-0094,Goianésia,Moises,76,,normal,RSSSF
 2013-0094,Goianésia,Moises,80,,normal,RSSSF
 2013-0095,Mixto,Felipe Blau,8,,normal,RSSSF
 2013-0096,Águia Negra,Filipe Panek,87,,normal,RSSSF
-2013-0096,Brasília EC,Gilberto,82,,normal,RSSSF
+2013-0096,Brasília,Gilberto,82,,normal,RSSSF
 2013-0097,Mixto,Paty,78,,normal,RSSSF
-2013-0098,Brasília EC,Abuda,13,,contra,RSSSF
-2013-0098,Brasília EC,Filipe Cirne,64,,normal,RSSSF
+2013-0098,Brasília,Abuda,13,,contra,RSSSF
+2013-0098,Brasília,Filipe Cirne,64,,normal,RSSSF
 2013-0098,Aparecidense,Pedro Henrique,39,,normal,RSSSF
 2013-0098,Aparecidense,Diego Lira,71,,normal,RSSSF
 2013-0098,Aparecidense,Leonardy,88,,normal,RSSSF

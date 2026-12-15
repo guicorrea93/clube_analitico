@@ -3182,7 +3182,7 @@
   ]
  },
  "3158": {
-  "clube": "Brasília EC",
+  "clube": "Brasília",
   "uf": "DF",
   "cidade": "Brasília",
   "competicoes": [
@@ -11233,6 +11233,14 @@
   "clube": "Guarani-PR",
   "uf": "PR",
   "cidade": "Ponta Grossa",
+  "competicoes": [
+   "bra-pr-1"
+  ]
+ },
+ "rs-pr1-guarani-bandeirantes": {
+  "clube": "Guarani (Bandeirantes)",
+  "uf": "PR",
+  "cidade": "Bandeirantes",
   "competicoes": [
    "bra-pr-1"
   ]

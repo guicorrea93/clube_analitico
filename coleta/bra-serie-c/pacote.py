@@ -39,9 +39,12 @@ def serie_b_por_ano(slug: str = "bra-serie-b") -> dict[int, set[str]]:
 
 
 # anos em que a Série B seguinte não foi por acesso (convite ou estaduais): só sobe quem está aqui (revisão SC-005)
-ACESSO_SO_ESTES: dict[int, set[str]] = {1981: {"Olaria"}, 1988: set(), 1990: set(), 1992: set()}
-# acesso que nem o infobox nem a Série B seguinte mostram (a Série B de 2000 foi o Módulo Amarelo da Copa João Havelange)
-ACESSO_MANUAL: dict[int, set[str]] = {1999: {"Fluminense", "São Raimundo"}}
+# 1999: a Série B de 2000 do banco é o Módulo Amarelo da Copa João Havelange (D-10), com os convidados da Série C;
+# subiram de campo só o campeão e o vice
+ACESSO_SO_ESTES: dict[int, set[str]] = {1981: {"Olaria"}, 1988: set(), 1990: set(), 1992: set(),
+                                        1999: {"Fluminense", "São Raimundo"}}
+# acesso que nem o infobox nem a Série B seguinte mostram
+ACESSO_MANUAL: dict[int, set[str]] = {}
 # rebaixados que não jogaram a Série D seguinte (licenciados ou desistentes), pela Wikipédia (revisão SC-004)
 REBAIXADO_MANUAL: dict[int, set[str]] = {2016: {"Guaratinguetá"}, 2019: {"Luverdense"}}
 

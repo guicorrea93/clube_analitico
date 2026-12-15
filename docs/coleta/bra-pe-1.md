@@ -1906,13 +1906,11 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2010
 
 - vencedor da final pelos jogos (Salgueiro) diferente do campeão oficial (Sport); fica o oficial
-- vice pela Wikipédia: Náutico (Futebol Nacional (Náutico) e Wikipédia (Náutico); o 2º da tabela é o Salgueiro)
 
 ### 2011
 
 - placar corrigido pelo ogol — Araripina x Vitória das Tabocas (2011-04-03): RSSSF 2-3, ogol 2-0; fica o do ogol, que fecha com a tabela publicada
 - vencedor da final pelos jogos (Araripina) diferente do campeão oficial (Santa Cruz); fica o oficial
-- vice pela Wikipédia: Sport (Futebol Nacional e Wikipédia (Sport); o 2º da tabela é o Araripina)
 
 ### 2012
 

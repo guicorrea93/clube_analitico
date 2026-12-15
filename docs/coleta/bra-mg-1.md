@@ -53,7 +53,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1937 | RSSSF + ogol | 6 | 34 (33) | 99 | 92 | 0 / 2 | Siderúrgica | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF + ogol | 5 | 22 (30) | 82 | 73 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF + ogol | 7 | 52 (52) | 217 | 214 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF + ogol | 6 | 30 (36) | 105 | 89 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF + ogol | 6 | 30 (30) | 105 | 97 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
@@ -86,7 +86,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 8 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 10 / 7 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF + ogol | 16 | 124 (125) | 268 | 203 | 10 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 12 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 6 / 3 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF + ogol | 16 | 106 (106) | 249 | 228 | 2 / 8 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF + ogol | 23 | 189 (251) | 468 | 445 | 10 / 8 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -95,7 +95,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1979 | RSSSF + ogol | 16 | 273 (273) | 651 | 644 | 0 / 7 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 8 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF + ogol | 12 | 162 (162) | 343 | 312 | 4 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF + ogol | 12 | 199 (201) | 390 | 366 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 4 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF + ogol | 12 | 192 (191) | 420 | 412 | 1 / 9 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 4 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF + ogol | 14 | 211 (207) | 371 | 236 | 2 / 7 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -517,11 +517,9 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1940
 
-- tabela publicada x jogos — Fase única / -: Atlético-MG tabela [7, 4, 3, 0, 21, 7] jogos [8, 4, 3, 1, 22, 10] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase única / -: Cruzeiro tabela [7, 5, 1, 1, 18, 9] jogos [8, 5, 1, 2, 21, 10] — a tabela conta 7 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase única / -: Cruzeiro tabela [7, 5, 1, 1, 18, 9] jogos [7, 4, 1, 2, 18, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: América-MG tabela [8, 2, 1, 5, 13, 20] jogos [8, 3, 1, 4, 13, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Atlético-MG tabela [7, 4, 3, 0, 21, 7] jogos [8, 4, 3, 1, 22, 10] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase única / -: Cruzeiro tabela [7, 5, 1, 1, 18, 9] jogos [8, 5, 1, 2, 21, 10] — a tabela conta 7 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase única / -: Cruzeiro tabela [7, 5, 1, 1, 18, 9] jogos [7, 4, 1, 2, 18, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: América-MG tabela [8, 2, 1, 5, 13, 20] jogos [8, 3, 1, 4, 13, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo anulado ou cancelado fica de fora: Sete de Setembro 1-4 Atlético (1940-05-19) [annulled]
 - jogo anulado ou cancelado fica de fora: Palestra Itália 4-1 Sete de Setembro (1940-06-09) [annulled]
@@ -532,8 +530,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo anulado ou cancelado fica de fora: Villa Nova 5-1 Sete de Setembro (1940-11-03) [annulled]
 - jogo anulado ou cancelado fica de fora: Atlético 2-0 Sete de Setembro (1940-12-15) [annulled]
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Siderúrgica x Villa Nova-MG, ogol 1940-06-21); fica a do ogol
-- só na RSSSF (não achado no ogol): Atlético-MG 1-3 Cruzeiro (1940-12-29)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- só na RSSSF (não achado no ogol): Atlético-MG None-None Cruzeiro (1940-12-29)
 
 ### 1941
 
@@ -884,16 +881,11 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1973
 
-- tabela publicada x jogos — Primeira fase / Grupo B: Valeriodoce tabela [10, 3, 5, 2, 9, 6] jogos [9, 2, 5, 2, 7, 6] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / Grupo B: Nacional Atl. Muriaé tabela [10, 0, 2, 8, 5, 25] jogos [9, 0, 2, 7, 5, 23] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / Grupo B: Valeriodoce tabela [10, 3, 5, 2, 9, 6] jogos [9, 2, 5, 2, 7, 6] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / Grupo B: Nacional Atl. Muriaé tabela [10, 0, 2, 8, 5, 25] jogos [9, 0, 2, 7, 5, 23] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — Segunda fase / Grupo A: Atlético-MG tabela [8, 4, 3, 1, 8, 6] jogos [8, 2, 4, 2, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / Grupo A: Atlético-MG tabela [8, 4, 3, 1, 8, 6] jogos [8, 2, 4, 2, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Uberaba 1-3 Atlético-MG, ogol Atlético-MG 3-1 Uberaba (1973-07-22); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 30 jogos (ex.: Araguari x União Tijucana, ogol 1972-10-29); fica a do ogol
-- 25 datas corrigidas (datas_corrigidas.csv; ex.: Nacional Atl. Muriaé x Uberaba 1973-03-31 -> 1973-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- 27 datas corrigidas (datas_corrigidas.csv; ex.: Nacional Atl. Muriaé x Uberaba 1973-03-31 -> 1973-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1974
 
@@ -1120,16 +1112,11 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Primeira fase / -: Tupi tabela [22, 6, 5, 11, 18, 27] jogos [22, 6, 4, 12, 17, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Uberlândia tabela [22, 12, 7, 3, 26, 12] jogos [22, 12, 7, 3, 27, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Tupi tabela [22, 6, 5, 11, 18, 27] jogos [22, 6, 4, 12, 17, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Torneio de rebaixamento / -: Valeriodoce tabela [6, 3, 1, 2, 7, 5] jogos [5, 2, 1, 2, 5, 4] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Torneio de rebaixamento / -: Caldense tabela [6, 2, 1, 3, 5, 6] jogos [5, 2, 1, 2, 4, 4] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Torneio de rebaixamento / -: Valeriodoce tabela [6, 3, 1, 2, 7, 5] jogos [5, 2, 1, 2, 5, 4] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Torneio de rebaixamento / -: Caldense tabela [6, 2, 1, 3, 5, 6] jogos [5, 2, 1, 2, 4, 4] — a tabela conta 6 jogos e as fontes trazem 5
 - 3 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Fluminense 2-1 Caldense (20/02/1983); Caldense None-None Fluminense (25/02/1983); Caldense 0-0 Fluminense (27/02/1983)
 - jogo do ogol tirado junto com o da RSSSF: Fluminense-MG 2-1 Caldense (1983-02-20)
 - jogo do ogol tirado junto com o da RSSSF: Caldense 0-0 Fluminense-MG (1983-02-27)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 20 jogos (ex.: Villa Nova-MG x Cruzeiro, ogol 1982-10-21); fica a do ogol
-- 17 datas corrigidas (datas_corrigidas.csv; ex.: Tupi x Caldense 1982-10-31 -> 1982-11-07, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- 19 datas corrigidas (datas_corrigidas.csv; ex.: Tupi x Caldense 1982-10-31 -> 1982-11-07, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1983
 

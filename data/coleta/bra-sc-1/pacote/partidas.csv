@@ -2041,7 +2041,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0198,1976,Segunda fase,Grupo B,,1976-07-29,,Juventus de Rio do Sul,Blumenau,0,0,,,,,,,Futebol Nacional,,,
 1976-0199,1976,Segunda fase,Grupo B,,1976-08-01,,Figueirense,Blumenau,0,0,,,,,,,Futebol Nacional,,,
 1976-0200,1976,Segunda fase,Grupo B,,1976-08-01,,Carlos Renaux,Juventus de Rio do Sul,2,1,,,,,,,Futebol Nacional,,,
-1976-0201,1976,Segunda fase,Grupo B,,1976-08-08,,Juventus de Rio do Sul,Figueirense,1,1,,,,,,,Futebol Nacional,,,
+1976-0201,1976,Segunda fase,Grupo B,,1976-08-08,,Juventus de Rio do Sul,Figueirense,,,,,awd,,,,Futebol Nacional,,,placar de campo 1-1; pontos dados fora de campo; RSSSF (sc1976): o Juventus (RSU) ganhou os pontos da partida contra o Figueirense disputada em 08 Ago; o Futebol Nacional dá só o 1-1 de campo (BRASC1-004)
 1976-0202,1976,Segunda fase,Grupo B,,1976-08-08,,Carlos Renaux,Blumenau,0,0,,,,,,,Futebol Nacional,,,
 1976-0203,1976,Segunda fase,Grupo B,,1976-08-11,,Figueirense,Carlos Renaux,2,1,,,,,,,Futebol Nacional,,,
 1976-0204,1976,Segunda fase,Grupo B,,1976-08-11,,Blumenau,Juventus de Rio do Sul,0,1,,,,,,,Futebol Nacional,,,

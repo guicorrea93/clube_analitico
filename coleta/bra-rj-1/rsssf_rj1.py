@@ -298,8 +298,9 @@ def _caixa_alta(n: str) -> bool:
 def sem_sumulas(jogos: list) -> list:
     """A página traz, depois dos jogos decisivos, a súmula do jogo com os nomes em caixa alta ("BOTAFOGO 4 x 2 FLUMINENSE",
     "Data - ...", "Local - ...", "Árbitro - ..."). É o mesmo jogo da lista: sai a súmula quando há um jogo em letra normal
-    com os mesmos clubes e o mesmo placar (1952 e 1953, com a página inteira em caixa alta, ficam como estão)."""
-    chave = lambda s: re.sub(r"[^a-z]", "", rsssf.chave(s).lower())[:6]
+    com os mesmos clubes e o mesmo placar (1952 e 1953, com a página inteira em caixa alta, ficam como estão). Os nomes se
+    comparam pelas consoantes: a súmula de 2006 traz "AM�RICA", com a letra acentuada estragada na página."""
+    chave = lambda s: re.sub(r"[^b-df-hj-np-tv-z]", "", rsssf.chave(s).lower())[:5]
     normais = [j for j in jogos if not (_caixa_alta(j.mandante) and _caixa_alta(j.visitante))]
     saida = []
     for j in jogos:

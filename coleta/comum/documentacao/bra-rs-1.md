@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 107, de 1918 a 2026; sem nenhum jogo: 1918.
-- **Jogos:** 12626; **gols:** 29867; **gols com autor:** 3843 (13%); **cartões:** 0.
+- **Jogos:** 12591; **gols:** 29799; **gols com autor:** 3843 (13%); **cartões:** 0.
 - **Clubes:** 119; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 20 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2163 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (107 edições, 12626 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Sul, de 1919 a 2026 (1923 e 1924 não foram disputados). Até 1960 o campeonato era por regiões: os campeões regionais disputavam a fase estadual; a Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET.
 
 ## 2. Fontes e regras
@@ -22,10 +22,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 208 tabelas fecham com os jogos e 142 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 215 tabelas fecham com os jogos e 135 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
 - Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 2013, 2025, 2026.
-- Temporadas com menos jogos do que o ogol: 1980 (269 de 270), 2011 (135 de 136).
+- Temporadas com menos jogos do que o ogol: 2011 (135 de 136).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -39,14 +39,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 77 | 86% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
 | 1950s | 104 | 97% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
 | 1960s | 1294 | 85% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2922 | 91% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
-| 1980s | 2140 | 99% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2738 | 97% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 2885 | 91% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
+| 1980s | 2141 | 99% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2739 | 97% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1518 | 100% | 9% | 96% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1140 | 100% | 100% | 78% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 502 | 100% | 100% | 66% | 14% | 1% | 0% | 57% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 12298; ogol: 328.
+**Fonte de cada jogo:** RSSSF Brasil: 12301; ogol: 290.
 
 ## 5. Formato ao longo do tempo
 
@@ -98,8 +98,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975: 33 clubes
 - 1976: 32 clubes
 - 1977: 24 clubes
-- 1978: 20 clubes
-- 1979: 21 clubes
+- 1978 a 1979: 20 clubes
 - 1980: 16 clubes
 - 1981 a 1983: 12 clubes
 - 1984 a 1990: 14 clubes
@@ -247,6 +246,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **1981 · 999999:** [3468] o calendário do ogol de 1981 traz o São Paulo de Rio Grande com um código provisório
 - **1919-1988 · 3453:** [rs:AE Santo Ângelo] Associação Esportiva Santo Ângelo (antes da fusão de 1989)
 - **1919-2008 · 70071:** [241325] Sociedade Esportiva São Borja (ficha 241325 do ogol, já no cadastro pela Série C); a ficha que o calendário usa é a da AE São Borja, de 2009
+- **1977-1978 · 24898:** [92589] GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)
 
 ### Nome da página casado à mão com o clube (`importar.NOME_MANUAL`)
 
@@ -435,6 +435,16 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **1955, 1956, 1959 · CRUZEIRO:** [rs:Cruzeiro (São Gabriel)] EC Cruzeiro, de São Gabriel (participantes da RSSSF)
 - **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1957, 1958, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976 · Cruzeiro:** [15853] EC Cruzeiro, de Porto Alegre
 - **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1957, 1958, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976 · CRUZEIRO:** [15853] EC Cruzeiro, de Porto Alegre
+- **1930, 1969, 1970, 1971, 1972, 1977, 1978, 1979 · 14 de Julho:** [92589] GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)
+- **1930, 1969, 1970, 1971, 1972, 1977, 1978, 1979 · 14 DE JULHO:** [92589] GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)
+- **1930, 1969, 1970, 1971, 1972, 1977, 1978, 1979 · XIV DE JULHO:** [92589] GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)
+- **1930, 1969, 1970, 1971, 1972, 1977, 1978, 1979 · XIV de Julho:** [92589] GER 14 de Julho, de Passo Fundo (participantes da página da RSSSF)
+- **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968 · 14 de Julho:** [24898] 14 de Julho, de Livramento (participantes da página da RSSSF)
+- **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968 · 14 DE JULHO:** [24898] 14 de Julho, de Livramento (participantes da página da RSSSF)
+- **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968 · XIV DE JULHO:** [24898] 14 de Julho, de Livramento (participantes da página da RSSSF)
+- **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968 · XIV de Julho:** [24898] 14 de Julho, de Livramento (participantes da página da RSSSF)
+- **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968 · 14 Livramento:** [24898] 14 de Julho, de Livramento (participantes da página da RSSSF)
+- **1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968 · 14 de Julho/L:** [24898] 14 de Julho, de Livramento (participantes da página da RSSSF)
 - **1919-1988 · Santo Ângelo:** [rs:AE Santo Ângelo] antes da fusão de 1989
 - **1919-1988 · Santo Angelo:** [rs:AE Santo Ângelo] antes da fusão de 1989
 - **1919-1988 · SANTO ÂNGELO:** [rs:AE Santo Ângelo] antes da fusão de 1989

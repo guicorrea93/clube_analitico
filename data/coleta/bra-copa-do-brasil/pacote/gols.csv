@@ -1693,8 +1693,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0033,Atlético-MG,Obina,80,,normal,RSSSF
 2010-0033,Atlético-MG,Obina,90,,normal,RSSSF
 2010-0033,Atlético-MG,Marques,50,,normal,RSSSF
-2010-0034,Brasília EC,Gauchinho,15,,normal,RSSSF
-2010-0034,Brasília EC,Gauchinho,60,,normal,RSSSF
+2010-0034,Brasília,Gauchinho,15,,normal,RSSSF
+2010-0034,Brasília,Gauchinho,60,,normal,RSSSF
 2010-0034,Sport,Ciro,23,,normal,RSSSF
 2010-0034,Sport,Ciro,68,,normal,RSSSF
 2010-0034,Sport,Ciro,28,,normal,RSSSF
@@ -2693,7 +2693,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0069,Bahia,Henrique,62,,normal,RSSSF
 2014-0069,Bahia,Maxi Biancucchi,73,,penalti,RSSSF
 2014-0070,Ceará,Nikão,1,,normal,RSSSF
-2014-0071,Brasília EC,Kaká,80,,normal,RSSSF
+2014-0071,Brasília,Kaká,80,,normal,RSSSF
 2014-0071,Sport,Leonardo,34,,penalti,RSSSF
 2014-0071,Sport,Augusto César,39,,normal,RSSSF
 2014-0071,Sport,Ananias,59,,normal,RSSSF

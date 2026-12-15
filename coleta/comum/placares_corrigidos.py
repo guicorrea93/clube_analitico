@@ -32,6 +32,16 @@ def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
         r = por_chave.get(k)
         if not r or k in usados:
             continue
+        # "wo-m" / "wo-v": pontos dados fora de campo (recurso), vitória sem gols como o W.O. (plano de coleta, "Decidido fora
+        # de campo"; o mesmo do futebol_nacional.py); o placar de campo vai para a nota (Catarinense 1976, BRASC1-004)
+        if r["placar_certo"] in ("wo-m", "wo-v"):
+            usados.add(k)
+            nota = f"[placar de campo {p.gm}-{p.gv}] pontos dados fora de campo; {r['fonte']}"
+            p.especial, p.gm, p.gv = r["placar_certo"], None, None
+            if getattr(p, "gols", None):
+                p.gols = []
+            p.obs = f"{p.obs}; {nota}" if p.obs else nota
+            continue
         m = re.fullmatch(r"(\d+)-(\d+)", r["placar_certo"])
         gols = getattr(p, "gols", None) or []
         # coluna opcional gols_trocam_de_lado = "sim": a página deu os autores ao outro time (Cearense 2022, os cinco

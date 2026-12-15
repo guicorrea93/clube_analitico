@@ -222,6 +222,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                           "fonte", "fonte_id", "gols_texto", "observacao"], linhas_p)
     _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], linhas_g)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    # "vice" na classificação só para o vice de edicoes.csv: no título dividido sem vice, o 3º não leva (D-07; RC5-005 e
+    # RC5-006: o Paysandu do Carioca de 1907 e o Democrata do Mineiro de 1956)
+    vice_ed = {r[0]: r[8] for r in linhas_e}
+    for r in linhas_cf:
+        if r[11] == "vice" and r[2] != vice_ed.get(r[0]):
+            r[11] = ""
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro", "gols_contra",
                                      "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], linhas_cf)
     _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias", "empates", "derrotas",

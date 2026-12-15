@@ -613,9 +613,12 @@ CORRECAO_JOGO: dict[tuple, dict] = {
     (2021, "Ferroviária-SP", "Atlético Cearense", "2021-10-17"): {"pm": 3, "pv": 4, "motivo": "pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001)"},
     (2024, "Princesa", "Manaus FC", "2024-05-11"): {"gm": 3, "gv": 3, "motivo": "ogol e Wikipédia: 3-3 (revisão SD-010)"},
     (2016, "CSA", "Volta Redonda", "2016-09-29"): {"data": "2016-09-25", "motivo": "a ida da final foi em 25/09 (borderô da CBF; revisão SD-012)"},
-    (2014, "Itaporã", "Villa Nova-MG", "2014-09-07"): {"especial": "w.o.", "motivo": "W.O.: o Itaporã abandonou a competição (revisão SD-013)"},
-    (2014, "Anapolina", "Itaporã", "2014-09-21"): {"especial": "w.o.", "motivo": "W.O.: o Itaporã abandonou a competição (revisão SD-013)"},
-    (2014, "Barueri", "CEOV Operário", "2014-08-15"): {"especial": "w.o.", "motivo": "W.O. (revisão SD-013)"},
+    # W.O. sem os gols, como nos estaduais (D-15, D-59 A; RC-005): a vitória conta, o 3-0 do ogol não
+    (2014, "Itaporã", "Villa Nova-MG", "2014-09-07"): {"gm": None, "gv": None, "especial": "wo-v",
+                                                     "motivo": "W.O.: o Itaporã abandonou a competição (revisão SD-013)"},
+    (2014, "Anapolina", "Itaporã", "2014-09-21"): {"gm": None, "gv": None, "especial": "wo-m",
+                                                 "motivo": "W.O.: o Itaporã abandonou a competição (revisão SD-013)"},
+    (2014, "Barueri", "CEOV Operário", "2014-08-15"): {"gm": None, "gv": None, "especial": "wo-v", "motivo": "W.O. (revisão SD-013)"},
 }
 
 
@@ -626,7 +629,7 @@ def corrigir_jogos(ano, partidas: list, log: list[str]) -> None:
             continue
         if "gm" in c:
             p.gm, p.gv = c["gm"], c["gv"]
-            if p.gols and len(p.gols) != p.gm + p.gv:
+            if p.gols and (p.gm is None or len(p.gols) != p.gm + p.gv):
                 p.gols = []
         if "pm" in c:   # disputa de pênaltis que falta (achado QC-001)
             p.pen_m, p.pen_v = c["pm"], c["pv"]

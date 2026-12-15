@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 416; **artilheiros:** 38 temporadas com artilheiro (63 linhas, com empates).
 - **Classificação final:** 38 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 154 linhas.
-- **No banco (`db/futebol.db`):** sim (37 edições, 4010 jogos).
+- **No banco (`db/futebol.db`):** sim (38 edições, 4165 jogos).
 - **Observação da competição:** Copa nacional disputada desde 1989. A Taça Brasil (1959-1968) já está no banco como parte da Série A.
 
 ## 2. Fontes e regras

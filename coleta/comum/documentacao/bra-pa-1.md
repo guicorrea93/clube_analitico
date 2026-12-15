@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971.
-- **Jogos:** 4664; **gols:** 13262; **gols com autor:** 3581 (27%); **cartões:** 0.
+- **Jogos:** 4659; **gols:** 13255; **gols com autor:** 3581 (27%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
-- **Classificação final:** 76 temporadas; **rodada a rodada:** 28 temporadas.
+- **Classificação final:** 76 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2250 linhas.
 - **No banco (`db/futebol.db`):** sim (114 edições, 4664 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
@@ -22,10 +22,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 271 tabelas fecham com os jogos e 113 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1968, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2005, 2006, 2007, 2008, 2012, 2013, 2016, 2018.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 275 tabelas fecham com os jogos e 109 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1968, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2005, 2006, 2008, 2012, 2013, 2016, 2018.
 - Temporadas sem tabela para conferir: 1910, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971, 1992, 1994, 2000, 2025.
-- Temporadas com menos jogos do que o ogol: nenhuma.
+- Temporadas com menos jogos do que o ogol: 2004 (101 de 102).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -43,11 +43,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 508 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 826 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 695 | 90% | 0% | 55% | 0% | 0% | 0% | 13% | 0.0 |
-| 2000s | 1107 | 91% | 7% | 86% | 0% | 0% | 0% | 38% | 0.0 |
+| 2000s | 1102 | 91% | 7% | 87% | 0% | 0% | 0% | 38% | 0.0 |
 | 2010s | 791 | 100% | 80% | 83% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 409 | 100% | 100% | 65% | 0% | 0% | 0% | 76% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 4537; ogol: 127.
+**Fonte de cada jogo:** RSSSF Brasil: 4539; ogol: 120.
 
 ## 5. Formato ao longo do tempo
 
@@ -253,6 +253,10 @@ Registradas nos módulos de `coleta/bra-pa-1/`; cada uma também aparece no rela
 - **1916:** vice pela Wikipédia (o Brazil Sport, na tabela de campeões do artigo; a tabela de títulos do mesmo artigo dá o Paysandu); a lista da RSSSF não traz o vice
 - **1928:** vice pela lista da RSSSF (Remo); a Wikipédia dá o União Sportiva
 - **1933:** vice pela Wikipédia (final Remo 1x0 Paysandu); a lista da RSSSF não traz o vice
+
+### Jogos do ogol ignorados (`importar.OGOL_IGNORAR`)
+
+- **8801583:** 2006, 21/07: Remo 0-0 Paysandu (3-4 pên.) só no ogol, depois da final; não é jogo do estadual
 
 ### Clube do ogol casado à mão com o nome do banco (`clubes_pa1.MANUAL_DB`)
 

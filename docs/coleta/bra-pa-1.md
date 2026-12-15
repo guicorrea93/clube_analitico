@@ -109,10 +109,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 14 | 120 (120) | 363 | 0 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 14 | 107 (107) | 289 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 197 | 6 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 102 (102) | 305 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 2 / 5 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 14 | 106 (105) | 325 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 14 | 145 (143) | 371 | 172 | 2 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 14 | 104 (104) | 323 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 14 | 143 (143) | 368 | 172 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 4 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -955,6 +955,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1984
 
@@ -1393,241 +1394,53 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2003
 
-- tabela publicada x jogos — Primeira fase / -: Carajás tabela [9, 5, 3, 1, 20, 10] jogos [9, 5, 3, 1, 22, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Carajás tabela [9, 5, 3, 1, 20, 10] jogos [9, 5, 3, 1, 22, 10] — há jogo do clube sem conferência no ogol
-- ano errado na data da RSSSF — Carajás 5-2 Vênus-PA: RSSSF 2002-11-23, ogol 2003-11-23; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 1-1 Bragantino-PA: RSSSF 2002-11-23, ogol 2003-11-23; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 0-1 Águia: RSSSF 2002-11-24, ogol 2003-11-24; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 1-3 Vila Rica: RSSSF 2002-11-24, ogol 2003-11-24; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 1-1 Sport Belém: RSSSF 2002-11-25, ogol 2003-11-25; fica a do ogol
-- ano errado na data da RSSSF — Águia 1-1 Vênus-PA: RSSSF 2002-11-27, ogol 2003-11-27; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 4-3 Pedreira-PA: RSSSF 2002-11-28, ogol 2003-11-28; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 1-5 Carajás: RSSSF 2002-11-28, ogol 2003-11-28; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 4-1 Tiradentes-PA: RSSSF 2002-11-28, ogol 2003-11-28; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 0-0 São Raimundo-PA: RSSSF 2002-11-28, ogol 2003-11-28; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 2-2 Bragantino-PA: RSSSF 2002-11-30, ogol 2003-11-30; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 0-4 Sport Belém: RSSSF 2002-12-01, ogol 2003-12-01; fica a do ogol
-- ano errado na data da RSSSF — Carajás 2-0 Águia: RSSSF 2002-12-01, ogol 2003-12-01; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 1-0 Vila Rica: RSSSF 2002-12-01, ogol 2003-12-01; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 3-1 Castanhal: RSSSF 2002-12-01, ogol 2003-12-01; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 0-5 Águia: RSSSF 2002-12-04, ogol 2003-12-04; fica a do ogol
-- ano errado na data da RSSSF — Carajás 0-0 Pedreira-PA: RSSSF 2002-12-04, ogol 2003-12-04; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 2-2 Vênus-PA: RSSSF 2002-12-04, ogol 2003-12-04; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 2-7 Tiradentes-PA: RSSSF 2002-12-04, ogol 2003-12-04; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 1-2 São Raimundo-PA: RSSSF 2002-12-04, ogol 2003-12-04; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 1-0 Castanhal: RSSSF 2002-12-07, ogol 2003-12-07; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 5-2 Sport Belém: RSSSF 2002-12-07, ogol 2003-12-07; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 1-0 Vila Rica: RSSSF 2002-12-07, ogol 2003-12-07; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 2-4 Carajás: RSSSF 2002-12-08, ogol 2003-12-08; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 2-4 Águia: RSSSF 2002-12-08, ogol 2003-12-08; fica a do ogol
-- ano errado na data da RSSSF — Águia 1-3 São Raimundo-PA: RSSSF 2002-12-11, ogol 2003-12-11; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 0-0 Bragantino-PA: RSSSF 2002-12-11, ogol 2003-12-11; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 1-1 Tiradentes-PA: RSSSF 2002-12-11, ogol 2003-12-11; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 2-2 Carajás: RSSSF 2002-12-11, ogol 2003-12-11; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 1-1 Vênus-PA: RSSSF 2002-12-12, ogol 2003-12-12; fica a do ogol
-- ano errado na data da RSSSF — Águia 0-0 Bragantino-PA: RSSSF 2002-12-14, ogol 2003-12-14; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 3-2 Vila Rica: RSSSF 2002-12-15, ogol 2003-12-15; fica a do ogol
-- ano errado na data da RSSSF — Carajás 0-1 Sport Belém: RSSSF 2002-12-15, ogol 2003-12-15; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 4-1 Pedreira-PA: RSSSF 2002-12-15, ogol 2003-12-15; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 3-1 Vênus-PA: RSSSF 2002-12-16, ogol 2003-12-16; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 0-2 Sport Belém: RSSSF 2002-12-18, ogol 2003-12-18; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 2-1 Castanhal: RSSSF 2002-12-18, ogol 2003-12-18; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 0-1 Águia: RSSSF 2002-12-18, ogol 2003-12-18; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 1-0 São Raimundo-PA: RSSSF 2002-12-19, ogol 2003-12-19; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 1-1 Carajás: RSSSF 2002-12-19, ogol 2003-12-19; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 5-1 Tiradentes-PA: RSSSF 2002-12-22, ogol 2003-12-22; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 2-2 Pedreira-PA: RSSSF 2002-12-22, ogol 2003-12-22; fica a do ogol
-- ano errado na data da RSSSF — Águia 1-0 Vila Rica: RSSSF 2002-12-22, ogol 2003-12-22; fica a do ogol
-- ano errado na data da RSSSF — Carajás 3-1 Bragantino-PA: RSSSF 2002-12-22, ogol 2003-12-22; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 0-0 Castanhal: RSSSF 2002-12-22, ogol 2003-12-22; fica a do ogol
+- tabela publicada x jogos — Primeira fase / -: Carajás tabela [9, 5, 3, 1, 20, 10] jogos [9, 5, 3, 1, 22, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Carajás tabela [9, 5, 3, 1, 20, 10] jogos [9, 5, 3, 1, 22, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- fase preliminar com o ano da temporada no ogol em 45 jogos (ex.: Carajás x Vênus-PA, 2002-11-23); fica a data da RSSSF
 
 ### 2004
 
-- placar diferente no ogol — Carajás x Castanhal (2004-01-25): RSSSF 2-0, ogol 0-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Carajás x Castanhal, ogol 2004-01-25); fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 1-1 Sport Belém: RSSSF 2003-12-21, ogol 2004-12-21; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 1-3 Pedreira-PA: RSSSF 2003-12-21, ogol 2004-12-21; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 0-0 São Raimundo-PA: RSSSF 2003-12-21, ogol 2004-12-21; fica a do ogol
-- ano errado na data da RSSSF — Carajás 3-0 Tiradentes-PA: RSSSF 2003-12-21, ogol 2004-12-21; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 1-0 Ananindeua: RSSSF 2003-12-21, ogol 2004-12-21; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 0-1 Carajás: RSSSF 2003-12-23, ogol 2004-12-23; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 1-4 Bragantino-PA: RSSSF 2003-12-23, ogol 2004-12-23; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 2-1 Vênus-PA: RSSSF 2003-12-23, ogol 2004-12-23; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 0-1 Vila Rica: RSSSF 2003-12-23, ogol 2004-12-23; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 2-3 Castanhal: RSSSF 2003-12-23, ogol 2004-12-23; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 2-1 Pedreira-PA: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 4-0 Vila Rica: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 4-1 Tiradentes-PA: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 0-0 Bragantino-PA: RSSSF 2003-12-28, ogol 2004-12-28; fica a do ogol
-- jogo só no ogol, incluído em 2º Turno: Paysandu 0-2 Remo (2004-04-04)
-- jogo só no ogol, incluído em Fase preliminar: Carajás 2-0 Castanhal (2004-12-28)
-- só na RSSSF (não achado no ogol): Carajás 0-2 Castanhal (2004-01-25)
+- fase preliminar com o ano da temporada no ogol em 15 jogos (ex.: Vênus-PA x Sport Belém, 2003-12-21); fica a data da RSSSF
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
-- campeão pela lista oficial, Remo; o 1º pela soma dos jogos da última fase é Carajás (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 2005
 
 - tabela publicada x jogos — 1º Turno / Grupo A: Castanhal tabela [7, 1, 2, 4, 8, 11] jogos [7, 2, 2, 3, 9, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Pedreira-PA tabela [7, 1, 2, 4, 11, 17] jogos [7, 2, 1, 4, 11, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo A: Pedreira-PA tabela [7, 1, 2, 4, 10, 16] jogos [6, 1, 2, 3, 9, 14] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 2º Turno / Grupo B: Abaeté tabela [7, 3, 3, 1, 6, 4] jogos [6, 2, 3, 1, 4, 3] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — Segunda fase / -: Abaeté tabela [14, 5, 6, 3, 17, 17] jogos [23, 10, 10, 3, 29, 21] — a tabela conta 14 jogos e as fontes trazem 23
 - tabela publicada x jogos — Segunda fase / -: São Raimundo-PA tabela [14, 6, 2, 6, 24, 21] jogos [23, 12, 3, 8, 39, 31] — a tabela conta 14 jogos e as fontes trazem 23
 - tabela publicada x jogos — Segunda fase / -: Águia tabela [14, 5, 2, 7, 15, 17] jogos [23, 9, 6, 8, 33, 32] — a tabela conta 14 jogos e as fontes trazem 23
 - tabela publicada x jogos — Segunda fase / -: Castanhal tabela [14, 5, 2, 7, 16, 23] jogos [14, 6, 2, 6, 17, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Pedreira-PA tabela [14, 2, 4, 8, 21, 33] jogos [23, 9, 3, 11, 37, 40] — a tabela conta 14 jogos e as fontes trazem 23
-- tabela publicada x jogos — Segunda fase / -: Águia tabela [23, 9, 5, 9, 33, 32] jogos [23, 9, 6, 8, 33, 32] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Pedreira-PA tabela [23, 8, 4, 11, 37, 41] jogos [23, 9, 3, 11, 37, 40] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Águia tabela [23, 9, 5, 9, 33, 32] jogos [23, 9, 6, 8, 33, 32] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Pedreira-PA tabela [23, 8, 4, 11, 37, 41] jogos [23, 9, 3, 11, 37, 40] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Castanhal tabela [14, 5, 2, 7, 16, 23] jogos [14, 6, 2, 6, 17, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Remo 0-0 Paysandu, ogol Paysandu 0-0 Remo (2005-04-03); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Pedreira-PA x Abaeté, ogol 2005-03-13); fica a do ogol
-- ano errado na data da RSSSF — Abaeté 0-0 Vênus-PA: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
-- ano errado na data da RSSSF — Independente Tucuruí 0-1 Sport Belém: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 0-2 Pedreira-PA: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
-- ano errado na data da RSSSF — Carajás 2-2 Tuna Luso: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 4-1 Águia: RSSSF 2004-12-08, ogol 2005-12-08; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 1-2 Pedreira-PA: RSSSF 2004-12-11, ogol 2005-12-11; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 0-2 Carajás: RSSSF 2004-12-11, ogol 2005-12-11; fica a do ogol
-- ano errado na data da RSSSF — Águia 3-0 Independente Tucuruí: RSSSF 2004-12-12, ogol 2005-12-12; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 1-2 São Raimundo-PA: RSSSF 2004-12-12, ogol 2005-12-12; fica a do ogol
-- ano errado na data da RSSSF — Abaeté 2-1 Bragantino-PA: RSSSF 2004-12-12, ogol 2005-12-12; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 2-1 Águia: RSSSF 2004-12-15, ogol 2005-12-15; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 1-3 Abaeté: RSSSF 2004-12-15, ogol 2005-12-15; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 2-0 Carajás: RSSSF 2004-12-15, ogol 2005-12-15; fica a do ogol
-- ano errado na data da RSSSF — Independente Tucuruí 1-2 São Raimundo-PA: RSSSF 2004-12-15, ogol 2005-12-15; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 3-1 Vênus-PA: RSSSF 2004-12-16, ogol 2005-12-16; fica a do ogol
-- ano errado na data da RSSSF — Carajás 1-1 Independente Tucuruí: RSSSF 2004-12-18, ogol 2005-12-18; fica a do ogol
-- ano errado na data da RSSSF — Águia 3-2 Pedreira-PA: RSSSF 2004-12-19, ogol 2005-12-19; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 2-1 Tuna Luso: RSSSF 2004-12-19, ogol 2005-12-19; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 3-2 Vênus-PA: RSSSF 2004-12-19, ogol 2005-12-19; fica a do ogol
-- ano errado na data da RSSSF — Abaeté 1-0 Sport Belém: RSSSF 2004-12-19, ogol 2005-12-19; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 2-1 Independente Tucuruí: RSSSF 2004-12-22, ogol 2005-12-22; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 2-1 Bragantino-PA: RSSSF 2004-12-22, ogol 2005-12-22; fica a do ogol
-- ano errado na data da RSSSF — Carajás 6-0 Sport Belém: RSSSF 2004-12-23, ogol 2005-12-23; fica a do ogol
-- ano errado na data da RSSSF — Águia 1-1 Tuna Luso: RSSSF 2004-12-23, ogol 2005-12-23; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 3-2 Independente Tucuruí: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
-- ano errado na data da RSSSF — Carajás 0-0 Abaeté: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 0-0 Vênus-PA: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 1-0 Pedreira-PA: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
-- ano errado na data da RSSSF — Águia 3-1 Sport Belém: RSSSF 2004-12-29, ogol 2005-12-29; fica a do ogol
-- jogo só no ogol, incluído em Fase preliminar: Pedreira-PA 1-2 Abaeté (2005-12-22)
-- só na RSSSF (não achado no ogol): Pedreira-PA 1-2 Abaeté (2005-03-13)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
-- campeão pela lista oficial, Paysandu; o 1º pela soma dos jogos da última fase é Abaeté (desempate, jogo extra ou pontos tirados fora de campo)
+- fase preliminar com o ano da temporada no ogol em 30 jogos (ex.: Abaeté x Vênus-PA, 2004-12-08); fica a data da RSSSF
+- campeão pela lista oficial, Paysandu; o 1º pela soma dos jogos da última fase é Remo (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 2006
 
 - tabela publicada x jogos — Fase preliminar / -: Castanhal tabela [9, 6, 3, 0, 22, 11] jogos [9, 6, 3, 0, 22, 10] — placar diverge entre RSSSF e ogol em Castanhal x Tiradentes-PA (2-2 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase preliminar / -: Águia tabela [9, 5, 2, 2, 14, 9] jogos [9, 5, 2, 2, 13, 10] — placar diverge entre RSSSF e ogol em Águia x Ananindeua (0-2 x 0-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase preliminar / -: Izabelense tabela [9, 0, 2, 7, 9, 19] jogos [9, 0, 2, 7, 10, 19] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase preliminar / -: Águia tabela [9, 5, 2, 2, 14, 9] jogos [9, 5, 2, 2, 13, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase preliminar / -: Izabelense tabela [9, 0, 2, 7, 9, 19] jogos [9, 0, 2, 7, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Abaeté tabela [7, 3, 2, 2, 14, 13] jogos [7, 3, 2, 2, 14, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 1º Turno / Grupo B: Ananindeua tabela [7, 2, 2, 3, 10, 12] jogos [7, 2, 3, 2, 10, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / Grupo B: Ananindeua tabela [7, 2, 2, 3, 10, 12] jogos [7, 2, 3, 2, 10, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo B: São Raimundo-PA tabela [7, 1, 3, 3, 10, 13] jogos [7, 1, 3, 3, 12, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: Águia tabela [7, 0, 3, 4, 9, 18] jogos [7, 0, 3, 4, 9, 16] — há jogo do clube sem conferência no ogol
+- jogo do ogol ignorado — 21/07: Remo 0-0 Paysandu (3-4 pên.) só no ogol, depois da final; não é jogo do estadual
 - mando invertido no ogol — RSSSF Ananindeua 1-1 Castanhal, ogol Castanhal 1-1 Ananindeua (2006-03-29); fica a RSSSF
-- placar diferente no ogol — Águia x Ananindeua (2006-01-22): RSSSF 0-2, ogol 0-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Águia x Ananindeua, ogol 2006-01-22); fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 0-1 Sport Belém: RSSSF 2005-11-26, ogol 2006-11-26; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 1-1 Pedreira-PA: RSSSF 2005-11-26, ogol 2006-11-26; fica a do ogol
-- ano errado na data da RSSSF — Izabelense 0-2 Tuna Luso: RSSSF 2005-11-27, ogol 2006-11-27; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 1-0 Bragantino-PA: RSSSF 2005-11-27, ogol 2006-11-27; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 3-1 Águia: RSSSF 2005-11-27, ogol 2006-11-27; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 1-1 Castanhal: RSSSF 2005-11-30, ogol 2006-11-30; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 1-1 Águia: RSSSF 2005-11-30, ogol 2006-11-30; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 1-1 Izabelense: RSSSF 2005-11-30, ogol 2006-11-30; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 0-3 Ananindeua: RSSSF 2005-12-01, ogol 2006-12-01; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 0-1 Bragantino-PA: RSSSF 2005-12-01, ogol 2006-12-01; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 3-2 Tuna Luso: RSSSF 2005-12-03, ogol 2006-12-03; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 2-1 Ananindeua: RSSSF 2005-12-03, ogol 2006-12-03; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 2-1 Izabelense: RSSSF 2005-12-03, ogol 2006-12-03; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 1-1 Tiradentes-PA: RSSSF 2005-12-03, ogol 2006-12-03; fica a do ogol
-- ano errado na data da RSSSF — Águia 2-1 Vênus-PA: RSSSF 2005-12-04, ogol 2006-12-04; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 1-1 Tuna Luso: RSSSF 2005-12-07, ogol 2006-12-07; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 4-3 Vênus-PA: RSSSF 2005-12-07, ogol 2006-12-07; fica a do ogol
-- ano errado na data da RSSSF — Águia 2-0 Tiradentes-PA: RSSSF 2005-12-07, ogol 2006-12-07; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 4-1 Pedreira-PA: RSSSF 2005-12-07, ogol 2006-12-07; fica a do ogol
-- ano errado na data da RSSSF — Izabelense 0-1 Sport Belém: RSSSF 2005-12-08, ogol 2006-12-08; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 0-1 Bragantino-PA: RSSSF 2005-12-10, ogol 2006-12-10; fica a do ogol
-- ano errado na data da RSSSF — Águia 1-0 Sport Belém: RSSSF 2005-12-10, ogol 2006-12-10; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 0-4 Tuna Luso: RSSSF 2005-12-10, ogol 2006-12-10; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 1-3 Castanhal: RSSSF 2005-12-10, ogol 2006-12-10; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 4-2 Izabelense: RSSSF 2005-12-11, ogol 2006-12-11; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 0-1 Pedreira-PA: RSSSF 2005-12-14, ogol 2006-12-14; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 0-0 Vênus-PA: RSSSF 2005-12-14, ogol 2006-12-14; fica a do ogol
-- ano errado na data da RSSSF — Águia 3-2 Izabelense: RSSSF 2005-12-14, ogol 2006-12-14; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 1-0 Sport Belém: RSSSF 2005-12-15, ogol 2006-12-15; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 0-3 Castanhal: RSSSF 2005-12-18, ogol 2006-12-18; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 4-2 Tiradentes-PA: RSSSF 2005-12-18, ogol 2006-12-18; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 2-1 Izabelense: RSSSF 2005-12-18, ogol 2006-12-18; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 2-1 Sport Belém: RSSSF 2005-12-18, ogol 2006-12-18; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 3-3 Vênus-PA: RSSSF 2005-12-21, ogol 2006-12-21; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 0-2 Águia: RSSSF 2005-12-21, ogol 2006-12-21; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 0-0 Pedreira-PA: RSSSF 2005-12-21, ogol 2006-12-21; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 2-2 Castanhal: RSSSF 2005-12-21, ogol 2006-12-21; fica a do ogol
-- ano errado na data da RSSSF — Izabelense 1-2 Ananindeua: RSSSF 2005-12-21, ogol 2006-12-21; fica a do ogol
-- ano errado na data da RSSSF — Izabelense 2-2 Tiradentes-PA: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 1-1 Águia: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
-- ano errado na data da RSSSF — Ananindeua 1-2 Tuna Luso: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 2-4 Vênus-PA: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
-- ano errado na data da RSSSF — Castanhal 2-1 Bragantino-PA: RSSSF 2005-12-28, ogol 2006-12-28; fica a do ogol
+- fase preliminar com o ano da temporada no ogol em 44 jogos (ex.: Tiradentes-PA x Sport Belém, 2005-11-26); fica a data da RSSSF
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 3-2 Vênus-PA (2006-03-15)
 - jogo só no ogol, incluído em 2º Turno / Group B: Remo 1-0 Ananindeua (2006-03-19)
 - jogo só no ogol, incluído em 2º Turno / Group A: Castanhal 2-1 Águia (2006-03-19)
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 0-3 Remo (2006-03-26)
-- jogo só no ogol, incluído em Fase preliminar: Remo 0-0 Paysandu (2006-07-21)
-- jogo só no ogol, incluído em Fase preliminar: Águia 0-2 Ananindeua (2006-12-18)
-- só na RSSSF (não achado no ogol): Águia 0-1 Ananindeua (2006-01-22)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Paysandu
 
 ### 2007
 
-- tabela publicada x jogos — 1º Turno / -: Águia tabela [9, 4, 1, 4, 12, 9] jogos [8, 3, 1, 4, 10, 9] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / -: Pedreira-PA tabela [9, 1, 2, 6, 6, 14] jogos [8, 1, 2, 5, 6, 12] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: Águia tabela [27, 10, 8, 9, 41, 31] jogos [26, 9, 8, 9, 39, 31] — a tabela conta 27 jogos e as fontes trazem 26
-- tabela publicada x jogos — Fase final / -: Pedreira-PA tabela [27, 5, 5, 17, 20, 45] jogos [26, 5, 5, 16, 20, 43] — a tabela conta 27 jogos e as fontes trazem 26
 - mando invertido no ogol — RSSSF Paysandu 0-2 Remo, ogol Remo 2-0 Paysandu (2007-04-22); fica a RSSSF
-- placar diferente no ogol — Vênus-PA x Bragantino-PA (2007-01-17): RSSSF 0-2, ogol 1-2; fica o da RSSSF
-- placar diferente no ogol — Águia x Bragantino-PA (2007-01-24): RSSSF 0-1, ogol 2-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Águia x Pedreira-PA, ogol 2007-01-31); fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 1-1 Bragantino-PA: RSSSF 2006-12-02, ogol 2007-12-02; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 1-0 Tuna Luso: RSSSF 2006-12-03, ogol 2007-12-03; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 1-0 Sport Belém: RSSSF 2006-12-03, ogol 2007-12-03; fica a do ogol
-- ano errado na data da RSSSF — Abaeté 0-0 Vênus-PA: RSSSF 2006-12-03, ogol 2007-12-03; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 1-0 Tiradentes-PA: RSSSF 2006-12-05, ogol 2007-12-05; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 4-1 Abaeté: RSSSF 2006-12-06, ogol 2007-12-06; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 2-1 Pedreira-PA: RSSSF 2006-12-06, ogol 2007-12-06; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 0-0 Águia: RSSSF 2006-12-06, ogol 2007-12-06; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 0-0 Tuna Luso: RSSSF 2006-12-06, ogol 2007-12-06; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 1-0 Águia: RSSSF 2006-12-09, ogol 2007-12-09; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 0-1 Vila Rica: RSSSF 2006-12-09, ogol 2007-12-09; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 1-0 Sport Belém: RSSSF 2006-12-09, ogol 2007-12-09; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 2-1 Bragantino-PA: RSSSF 2006-12-10, ogol 2007-12-10; fica a do ogol
-- ano errado na data da RSSSF — Abaeté 2-1 Tiradentes-PA: RSSSF 2006-12-10, ogol 2007-12-10; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 2-0 Tuna Luso: RSSSF 2006-12-13, ogol 2007-12-13; fica a do ogol
-- ano errado na data da RSSSF — Bragantino-PA 1-1 Tiradentes-PA: RSSSF 2006-12-13, ogol 2007-12-13; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 2-1 Águia: RSSSF 2006-12-13, ogol 2007-12-13; fica a do ogol
-- ano errado na data da RSSSF — Abaeté 2-0 São Raimundo-PA: RSSSF 2006-12-13, ogol 2007-12-13; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 0-0 Vênus-PA: RSSSF 2006-12-14, ogol 2007-12-14; fica a do ogol
-- ano errado na data da RSSSF — Vila Rica 2-5 Tuna Luso: RSSSF 2006-12-17, ogol 2007-12-17; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 2-0 São Raimundo-PA: RSSSF 2006-12-17, ogol 2007-12-17; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 1-0 Sport Belém: RSSSF 2006-12-17, ogol 2007-12-17; fica a do ogol
-- ano errado na data da RSSSF — Águia 2-2 Abaeté: RSSSF 2006-12-17, ogol 2007-12-17; fica a do ogol
-- ano errado na data da RSSSF — Tiradentes-PA 1-1 Vênus-PA: RSSSF 2006-12-20, ogol 2007-12-20; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 1-0 São Raimundo-PA: RSSSF 2006-12-20, ogol 2007-12-20; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 0-1 Pedreira-PA: RSSSF 2006-12-20, ogol 2007-12-20; fica a do ogol
-- ano errado na data da RSSSF — Abaeté 4-0 Vila Rica: RSSSF 2006-12-20, ogol 2007-12-20; fica a do ogol
-- ano errado na data da RSSSF — Tuna Luso 1-0 Abaeté: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
-- ano errado na data da RSSSF — Vênus-PA 1-1 Águia: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
-- ano errado na data da RSSSF — Pedreira-PA 2-1 Tiradentes-PA: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
-- ano errado na data da RSSSF — São Raimundo-PA 0-3 Bragantino-PA: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
-- ano errado na data da RSSSF — Sport Belém 1-0 Vila Rica: RSSSF 2006-12-23, ogol 2007-12-23; fica a do ogol
-- jogo só no ogol, incluído em Fase preliminar: Águia 2-0 Pedreira-PA (2007-12-03)
-- jogo só no ogol, incluído em Fase preliminar: Vênus-PA 0-2 Bragantino-PA (2007-12-17)
-- jogo só no ogol, incluído em Fase preliminar: Águia 0-1 Bragantino-PA (2007-12-20)
-- só na RSSSF (não achado no ogol): Vênus-PA 1-2 Bragantino-PA (2007-01-17)
-- só na RSSSF (não achado no ogol): Águia 2-0 Bragantino-PA (2007-01-24)
-- só na RSSSF (não achado no ogol): Águia 2-0 Pedreira-PA (2007-01-31)
-- 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- fase preliminar com o ano da temporada no ogol em 35 jogos (ex.: Vila Rica x Bragantino-PA, 2006-12-02); fica a data da RSSSF
 
 ### 2008
 

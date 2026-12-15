@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 57; **artilheiros:** 102 temporadas com artilheiro (110 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1891 linhas.
-- **No banco (`db/futebol.db`):** sim (112 edições, 8499 jogos).
+- **No banco (`db/futebol.db`):** sim (112 edições, 8598 jogos).
 - **Observação da competição:** 1ª divisão do Ceará, de 1915 a 2026 (1915-1919: torneios da Liga Metropolitana, reconhecidos pela FCF em 2008). 17 edições sem jogos em nenhuma fonte entram só com campeão e vice. 1992 teve título dividido entre quatro clubes; em 2004 não houve final (o STJD deu o título ao Fortaleza).
 
 ## 2. Fontes e regras
@@ -192,6 +192,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1936: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1937: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1938: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1946: vice dividido entre Ceará e Ferroviário no Futebol Nacional; fica o Ferroviário, 2º da Classificação Final da página da RSSSF e vice na Wikipédia (RC5-013)
 - 1979: vice Ceará pela tabela da RSSSF (2º, 3 pontos, à frente do Fortaleza no saldo), pelo Futebol Nacional e pela Wikipédia en; a Wikipédia pt dá o Fortaleza: o Ceará não foi ao jogo de 19/09 e perdeu por W.O., "cedendo o vice-campeonato ao rival" (D-56 a)
 - 1992: título dividido em comum acordo entre Fortaleza, Ceará, Tiradentes e Icasa (D-07)
 - 2004: não houve a final entre os vencedores dos turnos (Fortaleza e Ceará): uma liminar suspendeu os jogos finais e o STJD deu o título ao Fortaleza
@@ -224,6 +225,7 @@ Registradas nos módulos de `coleta/bra-ce-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
+- **1946:** vice dividido entre Ceará e Ferroviário no Futebol Nacional; fica o Ferroviário, 2º da Classificação Final da página da RSSSF e vice na Wikipédia (RC5-013)
 - **1979:** vice Ceará pela tabela da RSSSF (2º, 3 pontos, à frente do Fortaleza no saldo), pelo Futebol Nacional e pela Wikipédia en; a Wikipédia pt dá o Fortaleza: o Ceará não foi ao jogo de 19/09 e perdeu por W.O., "cedendo o vice-campeonato ao rival" (D-56 a)
 - **1992:** título dividido em comum acordo entre Fortaleza, Ceará, Tiradentes e Icasa (D-07)
 - **2004:** não houve a final entre os vencedores dos turnos (Fortaleza e Ceará): uma liminar suspendeu os jogos finais e o STJD deu o título ao Fortaleza

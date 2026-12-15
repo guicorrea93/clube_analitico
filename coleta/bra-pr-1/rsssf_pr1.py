@@ -160,7 +160,52 @@ for _t in TEMPORADAS:
                                   "\"Classificação Final - Primeira Fase:\" é o título da tabela, não uma fase nova"))
     rsssf.CORRECOES[_arq].append((_empatados, None, "linha de tabela de clube empatado sem o número da posição"))
 
-MESES_PT = "jan fev mar abr mai jun jul ago set out nov dez".split()
+
+def _fase_final_1964(t: str) -> str:
+    """1964: a "FASE FINAL" (março e abril de 1965) vem em súmulas ("14/03/1965" numa linha, "Grêmio Maringá 2 x 1 Cambará"
+    na outra, depois juiz, renda e escalações) e ficava fora; vira uma linha por jogo com a data (RC5-008). A página traz 5
+    dos 6 jogos (falta Cambará x Seleto, que o Futebol Nacional também não tem)."""
+    m = re.search(r"(?m)^FASE FINAL[ \t]*\n(.*?)^Artilheiros:", t, re.S)
+    if not m:
+        return t
+    jogos = re.findall(r"(?m)^(\d{2})/(\d{2})/(\d{4})[ \t]*\n([^\n]*?\S)[ \t]+(\d+)[ \t]*[xX][ \t]*(\d+)[ \t]+([^\n]*?\S)[ \t]*$",
+                       m[1])
+    linhas = [f"[{MESES_EN[int(mes) - 1]} {int(dia)}, {a}]\n{c1}  {g1}-{g2}  {c2}" for dia, mes, a, c1, g1, g2, c2 in jogos]
+    return t[:m.start(1)] + "\n".join(linhas) + "\n\n" + t[m.end(1):]
+
+
+rsssf.CORRECOES["pr1964.htm"].insert(0, (_fase_final_1964, None, "fase final de 1964 em súmulas: uma linha por jogo (RC5-008)"))
+
+
+def _guarani_norte(inicio: str, fim: str):
+    """1961 e 1963: "Guarani" é o de Ponta Grossa na Zona Sul e o de Bandeirantes na Zona Norte Velho; entre os dois títulos,
+    vira "Guarani Bandeirantes" (importar.NOME_ANO; RC5-102). Em 1961 as tabelas o chamam "Guarani (Arapoti)" (a lista de
+    participantes diz Bandeirantes), também na tabela do triangular final."""
+    def trocar(t: str) -> str:
+        t = re.sub(r"\bGuarani \(Arapoti\)", "Guarani Bandeirantes", t)
+        i = t.find(inicio)
+        j = t.find(fim, i + 1) if i >= 0 else -1
+        if i < 0 or j < 0:
+            return t
+        return t[:i] + re.sub(r"\bGuarani\b(?! Bandeirantes)", "Guarani Bandeirantes", t[i:j]) + t[j:]
+    return trocar
+
+
+rsssf.CORRECOES["pr1961.htm"].insert(0, (_guarani_norte("ZONA NORTE VELHO - 1º", "FINAL ESTADUAL"), None,
+                                         "o Guarani da Zona Norte Velho é o de Bandeirantes (RC5-102)"))
+def _sem_copia_1963(t: str) -> str:
+    """1963: a página repete os 74 jogos do Norte Velho (turno e returno) debaixo do título "TURNO NORTE NOVO", antes dos
+    jogos do Norte Novo ("[may 25]"); a cópia sai (o sem_repetidos só tira o jogo repetido na mesma fase)."""
+    i = t.find("TURNO NORTE NOVO")
+    j = t.find("[may 25]", i)
+    return t if i < 0 or j < 0 else t[:i] + "TURNO NORTE NOVO\n" + t[j:]
+
+
+rsssf.CORRECOES["pr1963.htm"].insert(0, (_guarani_norte("TURNO NORTE VELHO", "TURNO NORTE NOVO"), None,
+                                         "o Guarani da Zona Norte Velho é o de Bandeirantes (RC5-102)"))
+rsssf.CORRECOES["pr1963.htm"].insert(0, (_sem_copia_1963, None, "cópia dos jogos do Norte Velho no Norte Novo"))
+
+MESES_PT ="jan fev mar abr mai jun jul ago set out nov dez".split()
 
 
 def _data_barra_mes(t: str) -> str:

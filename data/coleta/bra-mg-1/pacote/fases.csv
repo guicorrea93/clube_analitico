@@ -35,7 +35,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1938,1,Fase única,liga,,pontos_corridos,
 1939,1,Fase única,liga,,pontos_corridos,
 1940,1,Fase única,liga,,pontos_corridos,
-1940,2,Final,mata_mata,,ida_volta,
+1940,2,Final,mata_mata,,melhor_de_3,
 1941,1,Fase única,liga,,pontos_corridos,
 1941,2,Segunda fase,liga,,pontos_corridos,
 1941,3,Final,mata_mata,,ida_volta,

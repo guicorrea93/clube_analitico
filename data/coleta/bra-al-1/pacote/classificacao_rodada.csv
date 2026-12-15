@@ -897,6 +897,96 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2007,Segunda fase,10,Penedense,4,12,10,3,3,4,11,15,meio
 2007,Segunda fase,10,ASA,5,10,10,2,4,4,18,21,meio
 2007,Segunda fase,10,Murici,6,7,10,1,4,5,7,18,meio
+2008,1º Turno,1,Coruripe,1,3,1,1,0,0,6,1,meio
+2008,1º Turno,1,CSA,2,3,1,1,0,0,4,0,meio
+2008,1º Turno,1,Corinthians-AL,3,3,1,1,0,0,3,0,meio
+2008,1º Turno,1,ASA,4,0,0,0,0,0,0,0,meio
+2008,1º Turno,1,CRB,5,0,0,0,0,0,0,0,meio
+2008,1º Turno,1,Murici,6,0,0,0,0,0,0,0,meio
+2008,1º Turno,1,Ipanema-AL,7,0,1,0,0,1,0,3,meio
+2008,1º Turno,1,Igaci,8,0,1,0,0,1,0,4,meio
+2008,1º Turno,1,Santa Rita,9,0,1,0,0,1,1,6,rebaixamento
+2008,1º Turno,2,Corinthians-AL,1,6,2,2,0,0,5,1,meio
+2008,1º Turno,2,Coruripe,2,3,2,1,0,1,6,2,meio
+2008,1º Turno,2,CSA,3,3,1,1,0,0,4,0,meio
+2008,1º Turno,2,Murici,4,3,1,1,0,0,1,0,meio
+2008,1º Turno,2,Igaci,5,3,2,1,0,1,3,6,meio
+2008,1º Turno,2,CRB,6,0,0,0,0,0,0,0,meio
+2008,1º Turno,2,ASA,7,0,1,0,0,1,1,2,meio
+2008,1º Turno,2,Ipanema-AL,8,0,1,0,0,1,0,3,meio
+2008,1º Turno,2,Santa Rita,9,0,2,0,0,2,3,9,rebaixamento
+2008,1º Turno,3,CSA,1,6,2,2,0,0,7,2,meio
+2008,1º Turno,3,Corinthians-AL,2,6,2,2,0,0,5,1,meio
+2008,1º Turno,3,Igaci,3,6,3,2,0,1,4,6,meio
+2008,1º Turno,3,Coruripe,4,3,2,1,0,1,6,2,meio
+2008,1º Turno,3,Murici,5,3,2,1,0,1,1,1,meio
+2008,1º Turno,3,CRB,6,0,0,0,0,0,0,0,meio
+2008,1º Turno,3,ASA,7,0,1,0,0,1,1,2,meio
+2008,1º Turno,3,Ipanema-AL,8,0,1,0,0,1,0,3,meio
+2008,1º Turno,3,Santa Rita,9,0,3,0,0,3,5,12,rebaixamento
+2008,1º Turno,4,CSA,1,7,3,2,1,0,8,3,meio
+2008,1º Turno,4,Corinthians-AL,2,7,3,2,1,0,7,3,meio
+2008,1º Turno,4,Igaci,3,6,3,2,0,1,4,6,meio
+2008,1º Turno,4,Coruripe,4,4,3,1,1,1,7,3,meio
+2008,1º Turno,4,Murici,5,3,3,1,0,2,3,4,meio
+2008,1º Turno,4,Santa Rita,6,3,4,1,0,3,8,14,meio
+2008,1º Turno,4,CRB,7,1,1,0,1,0,2,2,meio
+2008,1º Turno,4,ASA,8,1,2,0,1,1,1,2,meio
+2008,1º Turno,4,Ipanema-AL,9,1,2,0,1,1,0,3,rebaixamento
+2008,1º Turno,5,CSA,1,7,4,2,1,1,8,4,meio
+2008,1º Turno,5,Corinthians-AL,2,7,3,2,1,0,7,3,meio
+2008,1º Turno,5,Igaci,3,7,4,2,1,1,6,8,meio
+2008,1º Turno,5,Murici,4,6,4,2,0,2,4,4,meio
+2008,1º Turno,5,Coruripe,5,5,4,1,2,1,9,5,meio
+2008,1º Turno,5,Santa Rita,6,3,4,1,0,3,8,14,meio
+2008,1º Turno,5,CRB,7,2,2,0,2,0,3,3,meio
+2008,1º Turno,5,ASA,8,2,3,0,2,1,2,3,meio
+2008,1º Turno,5,Ipanema-AL,9,1,2,0,1,1,0,3,rebaixamento
+2008,1º Turno,6,Corinthians-AL,1,10,4,3,1,0,11,5,meio
+2008,1º Turno,6,Igaci,2,10,5,3,1,1,8,9,meio
+2008,1º Turno,6,CSA,3,7,5,2,1,2,9,6,meio
+2008,1º Turno,6,Murici,4,6,4,2,0,2,4,4,meio
+2008,1º Turno,6,Santa Rita,5,6,5,2,0,3,10,14,meio
+2008,1º Turno,6,Coruripe,6,5,5,1,2,2,9,7,meio
+2008,1º Turno,6,CRB,7,2,2,0,2,0,3,3,meio
+2008,1º Turno,6,ASA,8,2,3,0,2,1,2,3,meio
+2008,1º Turno,6,Ipanema-AL,9,1,3,0,1,2,2,7,rebaixamento
+2008,1º Turno,7,Igaci,1,13,6,4,1,1,10,10,meio
+2008,1º Turno,7,Corinthians-AL,2,10,5,3,1,1,11,6,meio
+2008,1º Turno,7,Coruripe,3,8,6,2,2,2,14,7,meio
+2008,1º Turno,7,CSA,4,7,5,2,1,2,9,6,meio
+2008,1º Turno,7,Santa Rita,5,6,6,2,0,4,11,16,meio
+2008,1º Turno,7,Murici,6,6,5,2,0,3,4,9,meio
+2008,1º Turno,7,ASA,7,5,4,1,2,1,3,3,meio
+2008,1º Turno,7,CRB,8,2,2,0,2,0,3,3,meio
+2008,1º Turno,7,Ipanema-AL,9,1,3,0,1,2,2,7,rebaixamento
+2008,1º Turno,8,Igaci,1,14,7,4,2,1,11,11,meio
+2008,1º Turno,8,CSA,2,10,6,3,1,2,13,6,meio
+2008,1º Turno,8,Corinthians-AL,3,10,5,3,1,1,11,6,meio
+2008,1º Turno,8,Coruripe,4,8,6,2,2,2,14,7,meio
+2008,1º Turno,8,Murici,5,7,6,2,1,3,5,10,meio
+2008,1º Turno,8,Santa Rita,6,6,7,2,0,5,11,20,meio
+2008,1º Turno,8,ASA,7,5,4,1,2,1,3,3,meio
+2008,1º Turno,8,CRB,8,3,3,0,3,0,4,4,meio
+2008,1º Turno,8,Ipanema-AL,9,2,4,0,2,2,3,8,rebaixamento
+2008,1º Turno,9,Igaci,1,14,7,4,2,1,11,11,meio
+2008,1º Turno,9,CSA,2,13,7,4,1,2,15,6,meio
+2008,1º Turno,9,Corinthians-AL,3,11,6,3,2,1,12,7,meio
+2008,1º Turno,9,Santa Rita,4,9,8,3,0,5,14,22,meio
+2008,1º Turno,9,Coruripe,5,8,7,2,2,3,14,9,meio
+2008,1º Turno,9,Murici,6,7,7,2,1,4,7,13,meio
+2008,1º Turno,9,ASA,7,5,5,1,2,2,4,5,meio
+2008,1º Turno,9,Ipanema-AL,8,5,5,1,2,2,5,9,meio
+2008,1º Turno,9,CRB,9,4,4,0,4,0,5,5,rebaixamento
+2008,1º Turno,10,Igaci,1,15,8,4,3,1,13,13,meio
+2008,1º Turno,10,CSA,2,13,8,4,1,3,15,8,meio
+2008,1º Turno,10,Corinthians-AL,3,11,6,3,2,1,12,7,meio
+2008,1º Turno,10,Murici,4,10,8,3,1,4,9,13,meio
+2008,1º Turno,10,Santa Rita,5,9,8,3,0,5,14,22,meio
+2008,1º Turno,10,Coruripe,6,9,8,2,3,3,16,11,meio
+2008,1º Turno,10,ASA,7,8,6,2,2,2,9,7,meio
+2008,1º Turno,10,Ipanema-AL,8,5,5,1,2,2,5,9,meio
+2008,1º Turno,10,CRB,9,4,5,0,4,1,7,10,rebaixamento
 2008,2º Turno,1,CRB,1,3,1,1,0,0,2,1,meio
 2008,2º Turno,1,CSA,2,3,1,1,0,0,1,0,meio
 2008,2º Turno,1,Ipanema-AL,3,3,1,1,0,0,1,0,meio
@@ -905,7 +995,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,1,Murici,6,0,0,0,0,0,0,0,meio
 2008,2º Turno,1,Coruripe,7,0,1,0,0,1,1,2,meio
 2008,2º Turno,1,ASA,8,0,1,0,0,1,0,1,meio
-2008,2º Turno,1,Igaci,9,0,1,0,0,1,0,1,meio
+2008,2º Turno,1,Igaci,9,0,1,0,0,1,0,1,rebaixamento
 2008,2º Turno,2,CRB,1,6,2,2,0,0,3,1,meio
 2008,2º Turno,2,CSA,2,6,2,2,0,0,3,1,meio
 2008,2º Turno,2,ASA,3,3,2,1,0,1,5,2,meio
@@ -914,7 +1004,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,2,Santa Rita,6,1,1,0,1,0,4,4,meio
 2008,2º Turno,2,Corinthians-AL,7,1,2,0,1,1,5,6,meio
 2008,2º Turno,2,Murici,8,0,1,0,0,1,0,1,meio
-2008,2º Turno,2,Igaci,9,0,2,0,0,2,1,6,meio
+2008,2º Turno,2,Igaci,9,0,2,0,0,2,1,6,rebaixamento
 2008,2º Turno,3,CSA,1,9,3,3,0,0,6,2,meio
 2008,2º Turno,3,CRB,2,6,3,2,0,1,5,4,meio
 2008,2º Turno,3,ASA,3,4,3,1,1,1,8,5,meio
@@ -923,7 +1013,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,3,Ipanema-AL,6,3,3,1,0,2,3,5,meio
 2008,2º Turno,3,Igaci,7,3,3,1,0,2,4,8,meio
 2008,2º Turno,3,Santa Rita,8,2,2,0,2,0,7,7,meio
-2008,2º Turno,3,Murici,9,0,2,0,0,2,0,2,meio
+2008,2º Turno,3,Murici,9,0,2,0,0,2,0,2,rebaixamento
 2008,2º Turno,4,CSA,1,9,3,3,0,0,6,2,meio
 2008,2º Turno,4,CRB,2,7,4,2,1,1,6,5,meio
 2008,2º Turno,4,Coruripe,3,6,3,2,0,1,7,5,meio
@@ -932,7 +1022,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,4,Ipanema-AL,6,4,4,1,1,2,5,7,meio
 2008,2º Turno,4,Igaci,7,4,4,1,1,2,5,9,meio
 2008,2º Turno,4,Santa Rita,8,3,3,0,3,0,8,8,meio
-2008,2º Turno,4,Murici,9,1,3,0,1,2,2,4,meio
+2008,2º Turno,4,Murici,9,1,3,0,1,2,2,4,rebaixamento
 2008,2º Turno,5,CSA,1,10,4,3,1,0,7,3,meio
 2008,2º Turno,5,CRB,2,8,5,2,2,1,7,6,meio
 2008,2º Turno,5,Coruripe,3,7,4,2,1,1,8,6,meio
@@ -941,7 +1031,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,5,ASA,6,5,5,1,2,2,10,9,meio
 2008,2º Turno,5,Igaci,7,4,4,1,1,2,5,9,meio
 2008,2º Turno,5,Ipanema-AL,8,4,5,1,1,3,5,9,meio
-2008,2º Turno,5,Murici,9,2,4,0,2,2,2,4,meio
+2008,2º Turno,5,Murici,9,2,4,0,2,2,2,4,rebaixamento
 2008,2º Turno,6,CRB,1,11,6,3,2,1,10,7,meio
 2008,2º Turno,6,CSA,2,10,5,3,1,1,7,4,meio
 2008,2º Turno,6,Corinthians-AL,3,9,6,2,3,1,9,8,meio
@@ -950,7 +1040,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,6,Ipanema-AL,6,7,6,2,1,3,8,10,meio
 2008,2º Turno,6,Santa Rita,7,6,5,1,3,1,10,9,meio
 2008,2º Turno,6,Igaci,8,4,5,1,1,3,6,12,meio
-2008,2º Turno,6,Murici,9,2,4,0,2,2,2,4,meio
+2008,2º Turno,6,Murici,9,2,4,0,2,2,2,4,rebaixamento
 2008,2º Turno,7,CRB,1,14,7,4,2,1,16,8,meio
 2008,2º Turno,7,Corinthians-AL,2,12,7,3,3,1,12,8,meio
 2008,2º Turno,7,ASA,3,11,7,3,2,2,13,9,meio
@@ -959,7 +1049,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,7,Coruripe,6,7,6,2,1,3,9,11,meio
 2008,2º Turno,7,Santa Rita,7,6,6,1,3,2,11,15,meio
 2008,2º Turno,7,Igaci,8,4,6,1,1,4,6,15,meio
-2008,2º Turno,7,Murici,9,2,5,0,2,3,5,8,meio
+2008,2º Turno,7,Murici,9,2,5,0,2,3,5,8,rebaixamento
 2008,2º Turno,8,CRB,1,17,8,5,2,1,19,8,meio
 2008,2º Turno,8,ASA,2,14,8,4,2,2,15,10,meio
 2008,2º Turno,8,CSA,3,13,6,4,1,1,10,4,meio
@@ -968,7 +1058,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,8,Coruripe,6,7,6,2,1,3,9,11,meio
 2008,2º Turno,8,Santa Rita,7,6,7,1,3,3,12,17,meio
 2008,2º Turno,8,Murici,8,5,6,1,2,3,7,9,meio
-2008,2º Turno,8,Igaci,9,4,7,1,1,5,6,18,meio
+2008,2º Turno,8,Igaci,9,4,7,1,1,5,6,18,rebaixamento
 2008,2º Turno,9,CRB,1,17,9,5,2,2,20,11,meio
 2008,2º Turno,9,ASA,2,17,9,5,2,2,17,11,meio
 2008,2º Turno,9,Corinthians-AL,3,15,9,4,3,2,17,13,meio
@@ -977,7 +1067,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,9,Ipanema-AL,6,10,9,3,1,5,12,18,meio
 2008,2º Turno,9,Murici,7,8,7,2,2,3,10,10,meio
 2008,2º Turno,9,Santa Rita,8,6,7,1,3,3,12,17,meio
-2008,2º Turno,9,Igaci,9,4,8,1,1,6,7,20,meio
+2008,2º Turno,9,Igaci,9,4,8,1,1,6,7,20,rebaixamento
 2008,2º Turno,10,ASA,1,20,10,6,2,2,21,11,meio
 2008,2º Turno,10,CRB,2,18,10,5,3,2,21,12,meio
 2008,2º Turno,10,Corinthians-AL,3,18,10,5,3,2,20,15,meio
@@ -986,7 +1076,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2008,2º Turno,10,Coruripe,6,10,8,3,1,4,13,14,meio
 2008,2º Turno,10,Murici,7,8,8,2,2,4,10,14,meio
 2008,2º Turno,10,Santa Rita,8,6,8,1,3,4,13,19,meio
-2008,2º Turno,10,Igaci,9,4,8,1,1,6,7,20,meio
+2008,2º Turno,10,Igaci,9,4,8,1,1,6,7,20,rebaixamento
 2009,1º Turno,1,CRB,1,3,1,1,0,0,3,1,meio
 2009,1º Turno,1,CSA,2,3,1,1,0,0,3,1,meio
 2009,1º Turno,1,Corinthians-AL,3,3,1,1,0,0,2,1,meio

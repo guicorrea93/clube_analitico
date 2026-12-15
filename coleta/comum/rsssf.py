@@ -148,6 +148,10 @@ CORRECOES: dict[str, list[tuple[str, str, str]]] = {}
 # 03/12, BRAL1-003, BRPA1-006, BRMT1-009). O jogo refeito ("(replay)") fica. TIRADOS guarda (ano, linha) para o log.
 CANCELADO = re.compile(r"\([^()]*\b(cancell?ed|anulad[oa]|annulled)\b[^()]*\)", re.I)
 TIRADOS: list[tuple[int, str]] = []
+# os mesmos jogos cancelados lidos como jogo, por ano: a junção com o ogol tira o jogo de mesma data e placar
+# (mesmo_jogo_tirado dos importadores; RC5-019 e BRAL1-003: o ogol trazia de volta os jogos do Penedense de 2008)
+CANCELADOS: dict[int, list[Jogo]] = {}
+JOGO_CANCELADO = re.compile(r"^(?P<m>\S.*?)\s+(?P<gm>\d+)\s*-\s*(?P<gv>\d+)\s+(?P<v>\S.*?)\s*\(")
 
 
 def ler_planilha(bruta: str) -> dict | None:
@@ -301,6 +305,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
     ultimo: Jogo | None = None
     iniciou = False
     ficha = False   # dentro da ficha técnica de um jogo ("First leg (Dec 16, 1989):"): o placar ali repete o jogo
+    CANCELADOS[ano] = []
 
     def ler_data(txt: str) -> bool:
         """Aplica a data de "[Sep 12]", "[Nov 04, 12]" (ida e volta), "[09 Outubro]", "[16 Oct]" ou "[xx Oct]"."""
@@ -370,6 +375,9 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             continue
         if CANCELADO.search(s) and not re.search(r"replay|refeito|remarcad", s, re.I) and re.search(r"\d\s*-\s*\d|\bawd\b", s):
             TIRADOS.append((ano, s))   # jogo cancelado ou anulado: fora
+            if mc := JOGO_CANCELADO.match(s):
+                CANCELADOS[ano].append(Jogo(fase, grupo, rodada, data, limpar_nome(mc["m"]), limpar_nome(mc["v"]),
+                                            int(mc["gm"]), int(mc["gv"]), s, linha=n))
             ultimo = None
             continue
         # data na mesma linha do jogo: "[16 Oct] Moto Club  2-2  Santa Cruz" (1994), "[Nov 04, 12]  A  1-1  1-1  B" (1989)
@@ -488,26 +496,36 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
     return sem_repetidos(jogos, ano), tabelas
 
 
-def sem_repetidos(jogos: list["Jogo"], ano: int) -> list["Jogo"]:
+def sem_repetidos(jogos: list["Jogo"], ano: int, entre_fases: bool = False) -> list["Jogo"]:
     """O mesmo jogo lido duas vezes da página (a página do Paranaense de 1920 repete a 1ª rodada; revisão de 03/12), ou da
     RSSSF e do ogol depois de juntar as duas (os importadores chamam de novo no fim de cada edição): o mesmo confronto na
     mesma data, com o mesmo placar e os mesmos pênaltis (o mando trocado com o placar espelhado também). Dias diferentes são
     jogos diferentes (as finais do Paulista de 1980: São Paulo 1-0 Santos em 16/11 e em 19/11). Fica o 1º; o outro vai para
-    TIRADOS."""
+    TIRADOS. Da mesma fonte, o mando trocado com o placar espelhado não é o mesmo jogo: ida e volta com a mesma data (errada
+    ou herdada da rodada) são dois (RC5-003 e 004: o Gre-Nal de 23/11/1980 tinha sumido); o mando trocado só vale entre a
+    RSSSF e o ogol. Fase diferente, da mesma fonte: na leitura da página, dois jogos (a seletiva e o 1º turno do Carioca de
+    2000, com a data errada: RC5-002; as datas_corrigidas vêm depois); no fim do importador (entre_fases), depois das datas
+    corrigidas, o mesmo jogo (a página do Paraense de 2004 repete a última partida do 2º turno como "Final Match")."""
     def pens(j):
         if getattr(j, "pen_m", None) is not None:
             return (j.pen_m, j.pen_v)
         m = re.search(r"pen\w*\s*(\d+)\s*-\s*(\d+)", getattr(j, "nota", "") or "", re.I)
         return (int(m[1]), int(m[2])) if m else (None, None)
+
+    def de_ogol(j):
+        return getattr(j, "fonte", "") == "ogol"
     saida: list[Jogo] = []
-    vistos: set[tuple] = set()
+    vistos: dict[tuple, list] = defaultdict(list)   # confronto -> [(do ogol, fase)]
     for j in jogos:
         if j.data and j.gm is not None:
             pm, pv = pens(j)
-            if (j.data, j.mandante, j.visitante, j.gm, j.gv, pm, pv) in vistos or                     (j.data, j.visitante, j.mandante, j.gv, j.gm, pv, pm) in vistos:
+            chave, espelho = (j.data, j.mandante, j.visitante, j.gm, j.gv, pm, pv), (j.data, j.visitante, j.mandante, j.gv, j.gm, pv, pm)
+            iguais = [(og, fase, False) for og, fase in vistos.get(chave, ())] + \
+                     [(og, fase, True) for og, fase in vistos.get(espelho, ())]
+            if any(og != de_ogol(j) or ((entre_fases or fase == j.fase) and not espelhado) for og, fase, espelhado in iguais):
                 TIRADOS.append((ano, f"repetido: {j.data} {j.mandante} {j.gm}-{j.gv} {j.visitante}"))
                 continue
-            vistos.add((j.data, j.mandante, j.visitante, j.gm, j.gv, pm, pv))
+            vistos[chave].append((de_ogol(j), j.fase))
         saida.append(j)
     return saida
 

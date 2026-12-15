@@ -105,7 +105,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 9 | 128 (128) | 388 | 272 | 0 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 162 (162) | 444 | 403 | 0 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 120 (120) | 342 | 336 | 2 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 10 | 94 (94) | 295 | 250 | 2 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 9 | 85 (79) | 272 | 250 | 2 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 102 (102) | 295 | 213 | 5 / 0 | ASA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 3 / 0 | Murici | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 300 | 26 | 2 / 0 | ASA | RSSSF (classificação geral publicada) |
@@ -781,6 +781,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — São Domingos x ASA (1998-04-22): RSSSF 0-2, ogol 0-1; fica o da RSSSF
 - mando invertido no ogol — RSSSF CSA 2-2 CRB, ogol CRB 2-2 CSA (1998-06-21); fica a RSSSF
+- só na RSSSF (não achado no ogol): Capela None-None Corinthians-AL (1998-06-14)
 
 ### 1999
 
@@ -918,28 +919,42 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- tabela publicada x jogos — Fase única / -: ASA tabela [24, 10, 8, 6, 45, 29] jogos [28, 10, 10, 8, 46, 34] — a tabela conta 24 jogos e as fontes trazem 28
+- tabela publicada x jogos — Fase única / -: ASA tabela [24, 10, 8, 6, 45, 29] jogos [26, 10, 8, 8, 45, 33] — a tabela conta 24 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase única / -: CSA tabela [22, 10, 5, 7, 37, 25] jogos [24, 12, 5, 7, 42, 26] — a tabela conta 22 jogos e as fontes trazem 24
-- tabela publicada x jogos — Fase única / -: CRB tabela [18, 5, 9, 4, 37, 30] jogos [20, 6, 10, 4, 37, 30] — a tabela conta 18 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase única / -: Ipanema-AL tabela [16, 6, 3, 7, 24, 33] jogos [18, 6, 4, 8, 24, 33] — a tabela conta 16 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 15, 22] jogos [18, 5, 5, 8, 21, 37] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Coruripe tabela [18, 5, 5, 8, 33, 29] jogos [18, 5, 5, 8, 31, 28] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase única / -: Santa Rita tabela [16, 4, 3, 9, 29, 42] jogos [16, 4, 3, 9, 27, 41] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase única / -: CRB tabela [18, 5, 9, 4, 37, 30] jogos [17, 5, 9, 3, 31, 25] — a tabela conta 18 jogos e as fontes trazem 17
+- tabela publicada x jogos — Fase única / -: Ipanema-AL tabela [16, 6, 3, 7, 24, 33] jogos [15, 5, 3, 7, 19, 28] — a tabela conta 16 jogos e as fontes trazem 15
+- tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 15, 22] jogos [18, 5, 5, 8, 21, 37] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Coruripe tabela [18, 5, 5, 8, 33, 29] jogos [18, 5, 5, 8, 31, 28] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Santa Rita tabela [16, 4, 3, 9, 29, 42] jogos [16, 4, 3, 9, 27, 41] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / Grupo A: Corinthians-AL tabela [6, 3, 2, 1, 16, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 1º Turno / Grupo A: ASA tabela [6, 2, 2, 2, 10, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 1º Turno / Grupo A: Ipanema-AL tabela [6, 2, 2, 2, 10, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 1º Turno / Grupo A: CRB tabela [6, 0, 4, 2, 13, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 2º Turno / -: Coruripe tabela [8, 3, 1, 4, 15, 15] jogos [8, 3, 1, 4, 13, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / -: Coruripe tabela [8, 3, 1, 4, 15, 15] jogos [8, 3, 1, 4, 13, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Santa Rita tabela [8, 1, 3, 4, 15, 20] jogos [16, 4, 3, 9, 27, 41] — a tabela conta 8 jogos e as fontes trazem 16
+- 1 jogos do Penedense ficam de fora: o Penedense foi expulso pela FAF e todos os seus jogos foram anulados (nota [1] da página da RSSSF)
+- jogo do ogol tirado junto com o da RSSSF: Penedense 1-1 CRB (2008-01-12)
+- jogo do ogol tirado junto com o da RSSSF: Ipanema 0-0 Penedense (2008-01-16)
+- jogo do ogol tirado junto com o da RSSSF: Penedense 0-0 ASA (2008-01-20)
+- jogo do ogol tirado junto com o da RSSSF: CRB 3-4 Ipanema (2008-01-20)
+- jogo do ogol tirado junto com o da RSSSF: Corinthians-AL 2-1 Penedense (2008-01-27)
+- jogo do ogol tirado junto com o da RSSSF: CRB 2-0 Penedense (2008-01-30)
+- jogo do ogol tirado junto com o da RSSSF: Santa Rita 2-0 Coruripe (2008-01-30)
+- jogo do ogol tirado junto com o da RSSSF: Penedense 2-1 Ipanema (2008-02-07)
+- jogo do ogol tirado junto com o da RSSSF: Igaci 2-1 Santa Rita (2008-02-07)
+- jogo do ogol tirado junto com o da RSSSF: Ipanema 1-1 CRB (2008-02-10)
+- jogo do ogol tirado junto com o da RSSSF: ASA 1-1 Penedense (2008-02-10)
+- jogo do ogol tirado junto com o da RSSSF: Murici 1-1 Igaci (2008-02-10)
+- jogo do ogol tirado junto com o da RSSSF: Penedense 1-3 Corinthians-AL (2008-02-17)
+- jogo do ogol tirado junto com o da RSSSF: CSA 2-1 Corinthians-AL (2008-03-13)
+- jogo do ogol tirado junto com o da RSSSF: Coruripe 2-1 Ipanema (2008-03-13)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: ASA x Corinthians-AL, ogol 2008-03-02); fica a do ogol
-- jogo só no ogol, incluído em 1. Turno / Group A: Penedense 1-1 CRB (2008-01-12)
-- jogo só no ogol, incluído em 1. Turno / Group A: Ipanema-AL 0-0 Penedense (2008-01-16)
-- jogo só no ogol, incluído em 1. Turno / Group A: CRB 3-4 Ipanema-AL (2008-01-20)
-- jogo só no ogol, incluído em 1. Turno / Group A: Corinthians-AL 2-1 Penedense (2008-01-27)
-- jogo só no ogol, incluído em 1. Turno / Group A: CRB 2-0 Penedense (2008-01-30)
-- jogo só no ogol, incluído em 1. Turno / Group A: Penedense 2-1 Ipanema-AL (2008-02-07)
-- jogo só no ogol, incluído em 1. Turno / Group A: ASA 1-1 Penedense (2008-02-10)
-- jogo só no ogol, incluído em 1. Turno / Group A: Penedense 1-3 Corinthians-AL (2008-02-17)
+- só na RSSSF (não achado no ogol): Ipanema-AL 1-1 CRB (2008-02-10)
+- só na RSSSF (não achado no ogol): Santa Rita 2-0 Coruripe (2008-01-30)
+- só na RSSSF (não achado no ogol): Igaci 2-1 Santa Rita (2008-02-07)
+- só na RSSSF (não achado no ogol): Murici 1-1 Igaci (2008-02-10)
+- só na RSSSF (não achado no ogol): CSA 2-1 Corinthians-AL (2008-03-13)
+- só na RSSSF (não achado no ogol): Coruripe 2-1 Ipanema-AL (2008-03-13)
 
 ### 2009
 
@@ -1178,7 +1193,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2024
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CSA x CSE, ogol 2024-04-12); fica a do ogol
-- vice pela Wikipédia: ASA (Futebol Nacional (ASA) e Wikipédia (ASA); o 2º da tabela é o CSE)
 
 ### 2025
 

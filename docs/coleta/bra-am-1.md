@@ -369,6 +369,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Nacional-AM tabela [2, 1, 1, 0, 5, 3] jogos [3, 2, 1, 0, 8, 3] — a tabela conta 2 jogos e as fontes trazem 3
 - tabela publicada x jogos — Fase final / -: América-AM tabela [2, 1, 1, 0, 3, 2] jogos [3, 1, 1, 1, 3, 5] — a tabela conta 2 jogos e as fontes trazem 3
 - placar diferente no ogol — América-AM x Rio Negro-AM (1964-01-22): RSSSF 2-2, ogol 3-2; fica o da RSSSF
+- só na RSSSF (não achado no ogol): Auto Esporte-AM None-None Sul América (1964-01-11)
 
 ### 1964
 

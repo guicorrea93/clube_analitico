@@ -29,7 +29,7 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 | 2011 | RSSSF + ogol | 40 | 190 (190) | 493 | 483 | 10 / 0 | Tupi | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 40 | 190 (190) | 483 | 0 | 9 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 40 | 190 (190) | 475 | 469 | 17 / 0 | Botafogo-PB | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 41 | 200 (200) | 515 | 506 | 23 / 0 | Tombense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 41 | 200 (200) | 506 | 506 | 21 / 2 | Tombense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 40 | 190 (190) | 427 | 423 | 23 / 0 | Botafogo-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 68 | 266 (266) | 669 | 650 | 48 / 0 | Volta Redonda | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 68 | 266 (266) | 631 | 617 | 48 / 0 | Operário-PR | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -87,6 +87,11 @@ posição no grupo dela e a campanha toda. A ordem geral da RSSSF, quando existe
 
 ### 2014
 
+- tabela publicada x jogos — Primeira fase / Grupo A5: Anapolina tabela [8, 3, 4, 1, 12, 8] jogos [8, 3, 4, 1, 9, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo A5: Itaporã tabela [8, 2, 1, 5, 5, 16] jogos [8, 2, 1, 5, 5, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo A5: Villa Nova-MG tabela [8, 1, 2, 5, 11, 13] jogos [8, 1, 2, 5, 8, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo A6: CEOV Operário tabela [8, 5, 1, 2, 12, 6] jogos [8, 5, 1, 2, 9, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / Grupo A6: Barueri tabela [8, 1, 0, 7, 4, 15] jogos [8, 1, 0, 7, 4, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo corrigido à mão — Itaporã x Villa Nova-MG: W.O.: o Itaporã abandonou a competição (revisão SD-013)
 - jogo corrigido à mão — Anapolina x Itaporã: W.O.: o Itaporã abandonou a competição (revisão SD-013)
 - jogo corrigido à mão — Barueri x CEOV Operário: W.O. (revisão SD-013)

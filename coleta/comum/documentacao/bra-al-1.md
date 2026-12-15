@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 105, de 1918 a 2026; sem nenhum jogo: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1928, 1929, 1930, 1933, 1935, 1936, 1937, 1939, 1941, 1944, 1945, 1946, 1948, 1949, 1950, 1951, 1952, 1953, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1974, 1975, 1976, 1978, 1979, 1981, 1982, 1989, 1990, 1991, 1992, 1993, 1994.
-- **Jogos:** 3929; **gols:** 10583; **gols com autor:** 2902 (27%); **cartões:** 0.
+- **Jogos:** 3920; **gols:** 10560; **gols com autor:** 2902 (27%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 87 temporadas com artilheiro (97 linhas, com empates).
 - **Classificação final:** 48 temporadas; **rodada a rodada:** 20 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1094 linhas.
-- **No banco (`db/futebol.db`):** sim (105 edições, 3930 jogos).
+- **No banco (`db/futebol.db`):** sim (105 edições, 3929 jogos).
 - **Observação da competição:** 1ª divisão de Alagoas, de 1918 a 2026 (1918-1926: os campeonatos da Liga, reconhecidos pela CBF em 2026). Não houve campeonato em 1931, 1932, 1934 e 1943. 1953 teve título dividido (ASA e Ferroviário). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -40,11 +40,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 264 | 39% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 712 | 99% | 0% | 8% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 753 | 100% | 0% | 65% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1000 | 100% | 47% | 86% | 0% | 0% | 0% | 59% | 0.0 |
+| 2000s | 991 | 100% | 47% | 87% | 0% | 0% | 0% | 60% | 0.0 |
 | 2010s | 813 | 100% | 95% | 72% | 0% | 0% | 0% | 49% | 0.0 |
 | 2020s | 261 | 100% | 100% | 67% | 0% | 0% | 0% | 25% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3762; ogol: 167.
+**Fonte de cada jogo:** RSSSF Brasil: 3761; ogol: 159.
 
 ## 5. Formato ao longo do tempo
 
@@ -81,7 +81,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2000: 9 clubes
 - 2001 a 2004: 8 clubes
 - 2005: 9 clubes
-- 2006 a 2014: 10 clubes
+- 2006 a 2007: 10 clubes
+- 2008: 9 clubes
+- 2009 a 2014: 10 clubes
 - 2015: 9 clubes
 - 2016 a 2017: 10 clubes
 - 2018: 9 clubes
@@ -268,6 +270,10 @@ Registradas nos módulos de `coleta/bra-al-1/`; cada uma também aparece no rela
 - **1988:** seis empates sem placar na página da RSSSF ficam fora; as vitórias sem placar entram como "awd"
 - **1922:** campeonato da Liga Alagoana; título reconhecido pela CBF em 2026 (Resolução da Diretoria nº 01/2026) / a Liga definiu como campeão quem mais ganhasse torneios no ano; o Torneio Centenário (Santa Cruz de Penedo) não é reconhecido pela FAF
 - **1953:** título dividido entre ASA e Ferroviário (lista de campeões da FAF; D-07); a RSSSF dá só o ASA (final por W.O.)
+
+### Clubes com todos os jogos fora (`importar.RSSSF_FORA`)
+
+- **2008 · Penedense:** o Penedense foi expulso pela FAF e todos os seus jogos foram anulados (nota [1] da página da RSSSF)
 
 ### Fases da página renomeadas (por temporada) (`rsssf_al1.FASE_ANO`)
 
