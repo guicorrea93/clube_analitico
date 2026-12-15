@@ -244,7 +244,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- 69 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 90 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Pas Tehran: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - RSSSF: 239 placares iguais, 0 diferentes.
 
@@ -252,7 +252,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
-- 207 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 239 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Persepolis: -6 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Sepahan: -3 ponto(s) na tabela da RSSSF (punição ou bônus).
 - RSSSF: 306 placares iguais, 0 diferentes.
@@ -266,7 +266,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Damash Gilan x Aboomoslem: placar da RSSSF (o ogol dá 0-0).
 - Mes Kerman x Damash Gilan: placar da RSSSF (o ogol dá 0-0).
 - Esteghlal Ahvaz x Mes Kerman: placar da RSSSF (o ogol dá 2-0).
-- 74 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 111 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 306 placares iguais, 0 diferentes.
 
 ### 2009/10
@@ -274,7 +274,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
 - Steel Azin x Esteghlal Ahvaz: placar da RSSSF (o ogol dá 1-1).
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 304 placares iguais, 0 diferentes.
 
 ### 2010/11
@@ -282,7 +282,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
 - Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os demais jogos dos dois batem no ogol, no transfermarkt e na Wikipédia en: a diferença deve ser da tabela da RSSSF..
-- 7 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 7 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Diferenças: tabela, Zob Ahan: RSSSF {'jogos': 34, 'vitorias': 18, 'empates': 9, 'derrotas': 7, 'gols_pro': 49, 'gols_contra': 30}, jogos {'jogos': 34, 'vitorias': 18, 'empates': 9, 'derrotas': 7, 'gols_pro': 49, 'gols_contra': 31}; tabela, Naft Tehran: RSSSF {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 37, 'gols_contra': 44}, jogos {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 38, 'gols_contra': 44}.
 
 ### 2011/12
@@ -296,7 +296,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
-- 13 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 13 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 306 placares iguais, 0 diferentes.
 
 ### 2013/14
@@ -304,7 +304,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - Mes Kerman x Rah Ahan: placar da RSSSF (o ogol dá 2-1).
-- 31 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 31 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Persepolis: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Esteghlal: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Tractor: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
@@ -316,14 +316,14 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- 8 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 8 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 240 placares iguais, 0 diferentes.
 
 ### 2015/16
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 240 placares iguais, 0 diferentes.
 
 ### 2016/17
@@ -336,7 +336,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- 28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 29 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Shahr Khodro: -6 ponto(s) na tabela da RSSSF (punição ou bônus).
 - RSSSF: 240 placares iguais, 0 diferentes.
 
@@ -345,6 +345,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3).
+- 40 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus).
 - RSSSF: 239 placares iguais, 0 diferentes.
 
@@ -360,7 +361,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 2 jogo(s) sem placar no ogol entraram pela RSSSF.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 238 placares iguais, 0 diferentes.
 
 ### 2021/22
@@ -369,14 +370,14 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - 2 jogo(s) sem placar no ogol entraram pela RSSSF.
 - Persepolis x Mes Rafsanjan: placar da RSSSF (o ogol dá 2-1).
-- 3 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 233 placares iguais, 0 diferentes.
 
 ### 2022/23
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 2 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 240 placares iguais, 0 diferentes.
 
 ### 2023/24
@@ -398,5 +399,5 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão.
 - A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela..
 - 22 jogos marcados para depois da parada (adiados no ogol) não foram jogados.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - Diferenças: tabela na parada, Gol Gohar: RSSSF 23 jogos 24-24, jogos do ogol 23 jogos 26-19; tabela na parada, Chadormalou: RSSSF 22 jogos 27-19, jogos do ogol 22 jogos 22-21.

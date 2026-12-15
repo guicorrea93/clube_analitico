@@ -190,24 +190,34 @@ def edicao(of: dict) -> dict:
                 else:
                     j["gm"], j["gv"] = antes
     # data do transfermarkt nos jogos do ogol (o ogol grava o dia seguinte nos jogos da noite; revisão de 03/12/2026,
-    # IRN1-002 e UAE1-006): vale quando o par aparece uma vez na página e a data fica a até 3 dias da do ogol (ou a do
+    # IRN1-002 e UAE1-006): vale quando o par aparece uma vez na página e a data fica a até 3 dias da do ogol ou o placar é o mesmo
+    # (reconferência de 10/12: rodadas inteiras com a data da seguinte no ogol, Irã 2018/19), ou a do
     # ogol cai fora da temporada, como em 2006/07, com o ano errado)
     if r["fonte_jogos"] == "ogol":
-        tm = TM.datas("uae-1", fim, liga)
+        tm = TM.jogos("uae-1", fim, liga)
+        por_rsssf = {(x["mandante"], x["visitante"]): x for x in liga_r}
         trocadas = Counter()
         for j in liga:
             if j["fonte"] != "ogol" or not j["data"]:
                 continue
             fora = not (f"{fim - 1}-07-01" <= j["data"] <= f"{fim}-08-31")
-            nova, fonte = tm.get((j["mandante"], j["visitante"])), "transfermarkt"
-            if nova and not fora and abs((date.fromisoformat(nova) - date.fromisoformat(j["data"])).days) > 3:
-                nova = None   # outro jogo do mesmo par (adiado, mando trocado): fica a do ogol
+            t_tm = tm.get((j["mandante"], j["visitante"]))
+            nova, fonte = (t_tm["data"] if t_tm else None), "transfermarkt"
+            x_r = por_rsssf.get((j["mandante"], j["visitante"]))
+            if nova and not (f"{fim - 1}-07-01" <= nova <= f"{fim}-08-31"):
+                nova = None   # o transfermarkt também erra o ano (Emirados 2013/14 e 2020/21): fica a do ogol
+            elif nova and not fora and abs((date.fromisoformat(nova) - date.fromisoformat(j["data"])).days) > 3:
+                if (t_tm["gm"], t_tm["gv"]) != (j["gm"], j["gv"]):
+                    nova = None   # longe e com outro placar: outro jogo do mesmo par (mando trocado); fica a do ogol
+                elif x_r and x_r["data"] == j["data"]:
+                    nova = None   # a RSSSF tem a data do jogo e é a do ogol
             if nova and nova != j["data"]:
                 j["obs"].append(f"data do {fonte} (o ogol dá {j['data']})")
                 j["data"] = nova
                 trocadas[fonte] += 1
         for fonte, qtd in trocadas.items():
-            r["obs"].append(f"{qtd} data(s) do {fonte} no lugar das do ogol (dia seguinte nos jogos da noite)")
+            r["obs"].append(f"{qtd} data(s) do {fonte} no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da "
+                            "rodada seguinte)")
     # placares RSSSF x ogol
     if r["fonte_jogos"] == "ogol" and liga_r:
         idx = {(x["mandante"], x["visitante"]): x for x in liga_r}

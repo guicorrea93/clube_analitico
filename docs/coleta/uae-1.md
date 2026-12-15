@@ -323,7 +323,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2013/14
@@ -331,7 +331,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2014/15
@@ -350,7 +350,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2017/18
@@ -371,7 +371,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Jogos: ogol.
 - temporada abandonada pela covid (lista oficial: cancelada); jogos e tabela até a parada, sem campeão.
 - 0 jogo(s) que faltam no ogol entraram pela RSSSF.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 133 placares iguais, 0 diferentes.
 
 ### 2020/21
@@ -385,28 +385,28 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 1 jogo(s) que faltam no ogol entraram pela RSSSF.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2022/23
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 181 placares iguais, 0 diferentes.
 
 ### 2023/24
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- 28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2024/25
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- 4 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite).
+- 4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - RSSSF: 182 placares iguais, 0 diferentes.
 
 ### 2025/26

@@ -406,3 +406,28 @@ Teste de carga OK: `ksa-1` (69 edições, 5.968 jogos), `uae-1` (53, 4.581), `ir
 mesmo dia (2004/05 e 2018/19; os de 2018/19 são o IRN1-002, a seguir).
 
 **Ao agente 1:** recarregar `ksa-1`, `uae-1` e `irn-1`.
+
+## Reconferência de 10/12 — KSA1-007, IRN1-002 e IRN1-007 — 15/12/2026
+
+- **KSA1-007 (3ª fonte da revisão: Wikipédia en "1996–97 Saudi Premier League", com a ar):** a RSSSF inverteu o mando
+  dos dois jogos da semifinal Al-Hilal x Al-Nassr (põe os gols de Mansour Al-Muwain, do Al-Hilal, no lado do Al-Nassr):
+  ida Al-Hilal 2-2 Al-Nassr (23/05, os autores da RSSSF no lado certo) e volta Al-Nassr 1-3 Al-Hilal (30/05; a RSSSF dava
+  3-2), com os autores da Wikipédia en; 3º lugar Al-Nassr 1-0 Al-Shabab (a RSSSF dava 4-0; gol de Khaled Al-Dhaidh); a
+  final Al-Ittihad 2-0 Al-Hilal fica (en e RSSSF concordam no mando), com os autores. Estádios dos 4 jogos. O campeão não
+  muda. `RSSSF_CORRIGE` aceita agora `trocar_mando`, `gols`, `estadio` e `cidade`.
+- **IRN1-002:** a data do transfermarkt também entra quando difere mais de 3 dias da do ogol, se o placar for o mesmo
+  (`transfermarkt.jogos()`), menos quando a RSSSF tem a data do jogo e ela é a do ogol, e nunca fora da janela da
+  temporada (o transfermarkt também erra o ano: Emirados 2013/14 e 2020/21). Irã: 131 datas novas (2006/07 21, 2007/08
+  32, 2008/09 37, 2017/18 1, 2018/19 40; ex.: Esteghlal 0-0 Persepolis em 27/09/2018); a RSSSF confirma 130, e a outra
+  (Saipa x Sepahan 2007/08) fica a 1 dia da RSSSF. Saíram os 5 casos de 2 jogos no mesmo dia de 2018/19. Emirados: 1 data
+  nova (Al-Nasr 4-0 Dibba, 03/11/2016).
+- **IRN1-007:** "Sha. Sari" -> "Shahrdari Sari" (شهرداری ساری na tabela da Qods League 1989/90 da Wikipédia fa, com os
+  mesmos números). "Pas Hamedan (anos 1970)" = Pas Hamedan atual (decisão do Guilherme de 15/12, D-29 a): o artigo da
+  Wikipédia fa diz que o clube foi fundado em 1953, e em 2007 ele só recebeu a vaga do Pas Tehran (Pas Tehran ≠ Pas
+  Hamedan continua). A Wikipédia en dá 2007 como fundação: **falta uma terceira fonte**, para a revisão conferir.
+
+Teste de carga OK: `ksa-1` (69 edições, 5.968 jogos), `uae-1` (53, 4.581), `irn-1` (44, 6.754). Varreduras: Irã com só os
+2 casos de 2004/05 (já existiam), Emirados só as edições sem jogos.
+
+**Ao agente 1:** recarregar `ksa-1`, `uae-1` e `irn-1` (clube renomeado: "Sha. Sari" -> "Shahrdari Sari"; "Pas Hamedan (anos 1970)" sai, juntado ao Pas
+Hamedan).

@@ -6,11 +6,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Japonês | 61 (1965–2026) | 0 | 12390 | 28086 | 31790 | 41 | 58 / 3 | não | 69852980 | 1 | [jpn-1](jpn-1.md) |
-| Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18559 | 25492 | 26 | 38 / 6 | não | fd24e348 | 0 | [kor-1](kor-1.md) |
-| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7355 | 4801 | 43 | 37 / 6 | não | 5a88e4fb | 2 | [ksa-1](ksa-1.md) |
-| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | acad6911 | 1 | [uae-1](uae-1.md) |
-| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | não | b495999e | 3 | [irn-1](irn-1.md) |
+| Campeonato Japonês | 61 (1965–2026) | 0 | 12390 | 28086 | 31790 | 41 | 58 / 3 | sim | 69852980 | 1 | [jpn-1](jpn-1.md) |
+| Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18559 | 25492 | 26 | 38 / 6 | sim | fd24e348 | 0 | [kor-1](kor-1.md) |
+| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7362 | 4801 | 43 | 37 / 6 | sim | 55f87865 | 2 | [ksa-1](ksa-1.md) |
+| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | não | 55f87865 | 1 | [uae-1](uae-1.md) |
+| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 107 | 24 / 4 | sim | 55f87865 | 3 | [irn-1](irn-1.md) |
 
 ## Pendências de todas as competições
 
@@ -38,7 +38,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **irn-1:** 1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; 1994/95 com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de grupos e mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas Tehran x Tractor de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da época (Keyhan Varzeshi).
 - **irn-1:** 2010/11 e 2011/12: a RSSSF não tem os jogos; com as correções do transfermarkt e da Wikipédia en, sobram 2 clubes com 1 gol de diferença em cada temporada (2010/11: Zob Ahan e Naft Tehran, cujos jogos batem nas 3 fontes); 2010/11 Rah Ahan x Shahrdari Tabriz com mando e placar diferentes nas 3 fontes. 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa).
 - **irn-1:** Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com 11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da liga (iranleague.ir), o Varzesh3 ou o FBref.
-- **irn-1:** Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si). Nomes sem a forma completa: "Sha. Sari" (abreviação da RSSSF, 1989/90) e "Pas Hamedan (anos 1970)" (sem o ano de fundação); fonte que resolveria: a Wikipédia fa da Qods League de 1989/90 e a história da PAS.
+- **irn-1:** Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si). Pas Hamedan da Local League de 1971/72 = o atual (decisão do Guilherme de 15/12/2026, D-29 a), pela Wikipédia fa (fundado em 1953); a Wikipédia en dá 2007 (quando recebeu a vaga do Pas Tehran): falta uma terceira fonte.
 
 ## Próximas competições
 

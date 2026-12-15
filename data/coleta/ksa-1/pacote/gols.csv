@@ -1097,10 +1097,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0001,Al-Ittihad,A.Bahja,5,,normal,RSSSF
 1997-0001,Al-Ittihad,A.Bahja,26,,penalti,RSSSF
 1997-0001,Al-Ittihad,A.Bahja,87,,penalti,RSSSF
-1997-0002,Al-Nassr,M.Muweineh,25,,normal,RSSSF
-1997-0002,Al-Nassr,M.Muweineh,47,,normal,RSSSF
-1997-0002,Al-Hilal,O.Kennedy,61,,normal,RSSSF
-1997-0002,Al-Hilal,O.Kennedy,67,,normal,RSSSF
+1997-0002,Al-Hilal,M.Muweineh,25,,normal,RSSSF
+1997-0002,Al-Hilal,M.Muweineh,47,,normal,RSSSF
+1997-0002,Al-Nassr,O.Kennedy,61,,normal,RSSSF
+1997-0002,Al-Nassr,O.Kennedy,67,,normal,RSSSF
+1997-0004,Al-Hilal,Abdullah Al-Sharida,30,,normal,Wikipédia
+1997-0004,Al-Hilal,Khamis Al-Owairan,44,,normal,Wikipédia
+1997-0004,Al-Nassr,Victor Diagne,81,,normal,Wikipédia
+1997-0004,Al-Hilal,Sami Al-Jaber,86,,normal,Wikipédia
+1997-0005,Al-Nassr,Khaled Al-Dhaidh,88,,normal,Wikipédia
+1997-0006,Al-Ittihad,Jabar Al-Shamrani,13,,normal,Wikipédia
+1997-0006,Al-Ittihad,Jari Al-Qarni,90,,normal,Wikipédia
 1999-0001,Al-Hilal,Elija Litana,42,,normal,RSSSF
 1999-0002,Al-Wehda de Meca,Hamed Meshhen,24,,normal,RSSSF
 1999-0002,Al-Wehda de Meca,Obaid al-Dossari,60,,normal,RSSSF

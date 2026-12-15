@@ -9,7 +9,8 @@ Os nomes do transfermarkt são ligados aos do pacote por votos: jogo do transfer
 diferença) e o mesmo placar de um jogo do pacote dá um voto a cada par de nomes; vale o mais votado.
 
 Uso: datas(slug, fim, jogos) -> {(mandante, visitante): data do transfermarkt} para os jogos do pacote (dicts com
-"mandante", "visitante", "gm", "gv", "data") cujo par aparece uma vez só na página.
+"mandante", "visitante", "gm", "gv", "data") cujo par aparece uma vez só na página; jogos(slug, fim, jogos) -> o mesmo,
+com o jogo inteiro do transfermarkt ({"data", "gm", "gv", ...}), para conferir o placar antes de trocar a data.
 """
 from __future__ import annotations
 
@@ -52,7 +53,11 @@ def _perto(a: str | None, b: str | None, dias: int) -> bool:
     return bool(a and b) and abs((datetime.date.fromisoformat(a) - datetime.date.fromisoformat(b)).days) <= dias
 
 
-def datas(slug: str, fim: int, jogos: list[dict]) -> dict[tuple[str, str], str]:
+def datas(slug: str, fim: int, jogos_: list[dict]) -> dict[tuple[str, str], str]:
+    return {par: t["data"] for par, t in jogos(slug, fim, jogos_).items()}
+
+
+def jogos(slug: str, fim: int, jogos: list[dict]) -> dict[tuple[str, str], dict]:
     arq = RAIZ / "data" / "coleta" / slug / "transfermarkt" / f"{fim - 1}.json"
     if not arq.exists():
         return {}
@@ -67,7 +72,7 @@ def datas(slug: str, fim: int, jogos: list[dict]) -> dict[tuple[str, str], str]:
     por_par = collections.defaultdict(list)
     for t in tm:
         por_par[(mapa.get(t["m"]), mapa.get(t["v"]))].append(t)
-    return {par: ts[0]["data"] for par, ts in por_par.items() if None not in par and len(ts) == 1}
+    return {par: ts[0] for par, ts in por_par.items() if None not in par and len(ts) == 1}
 
 
 if __name__ == "__main__":

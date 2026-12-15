@@ -203,6 +203,10 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     for j in playoff:
         a, txt = autores_rsssf(j)
         j["gols"], j["gols_texto"] = a, (txt if not a else "")
+        if j.get("gols_fonte"):   # autores de outra fonte (explicacoes.RSSSF_CORRIGE)
+            j["gols"] = [{"clube": c, "jogador": n, "minuto": mi, "acrescimo": None, "tipo": "normal", "fonte": "Wikipédia"}
+                         for c, n, mi in j["gols_fonte"]]
+            j["gols_texto"] = ""
     for x in EXTRAS.get(fim, []):   # finais que a página da RSSSF não tem (explicacoes.EXTRAS)
         playoff.append({"mandante": x["mandante"], "visitante": x["visitante"], "gm": x["gm"], "gv": x["gv"], "pm": None,
                         "pv": None, "prorrogacao": False, "gol_de_ouro": False, "data": x["data"], "hora": None,

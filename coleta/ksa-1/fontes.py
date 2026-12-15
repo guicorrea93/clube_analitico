@@ -66,9 +66,14 @@ def _data_rsssf(jogos: list[dict], fim: int) -> list[dict]:
             j["obs"].append(("data fora da RSSSF: " if d["data"] else "sem data: ") + d["motivo"])
         c = RSSSF_CORRIGE.get(chave)
         if c:
-            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "prorrogacao")}
+            if c.get("trocar_mando"):   # os autores da página seguem o lado: ficam com o clube certo
+                j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"])
+            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "prorrogacao", "estadio", "cidade")}
             j.update(muda)
-            j["obs"].append(("corrigido: " if "gm" in muda else "divergência: " if not muda else "") + c["motivo"])
+            if "gols" in c:
+                j["gols_fonte"] = c["gols"]
+            corrige = "gm" in muda or c.get("trocar_mando") or "gols" in c
+            j["obs"].append(("corrigido: " if corrige else "divergência: " if not muda else "") + c["motivo"])
     return jogos
 
 

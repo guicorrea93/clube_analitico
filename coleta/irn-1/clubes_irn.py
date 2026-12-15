@@ -2,7 +2,7 @@
 
 Nome de exibição: o nome atual do clube, na grafia mais comum (Esteghlal, Persepolis, Tractor, Shahr Khodro), com a
 cidade quando a fonte a usa para distinguir (Pas Tehran, Esteghlal Ahvaz, Mes Kerman). Clube antigo homônimo de um
-atual leva o ano de fundação ou a década (Paykan (1967), Pas Hamedan (anos 1970)).
+atual leva o ano de fundação (Paykan (1967)).
 
 Identidade (plano único: na mesma cidade, a troca de nome é o mesmo clube; mudança de cidade, compra de vaga e refundação
 geram outro clube). Decisões do Guilherme (02/12/2026): Taj = Esteghlal; Persepolis = Piroozi; Pas Tehran ≠ Pas Hamedan;
@@ -24,7 +24,8 @@ pelos artigos dos clubes na Wikipédia em inglês (data/coleta/irn-1/wikipedia/c
   Mashhad em 2013: o Mes Sarcheshmeh fica separado;
 - Payam Mashhad = Payam Gach Khorasan (1992-1996) = Payam-Moghavemat = Payam Khorasan (nomes de patrocinador);
 - Fajr Sepasi = Moghavemat Sepasi (2006-2011); Shahin Bushehr = Shahin Pars Jonoubi; Rah Ahan (Tehran) um só;
-- Pas Hamedan (anos 1970), o clube da PAS em Hamedan na Local League, ≠ Pas Hamedan (2007, vaga do Pas Tehran);
+- Pas Hamedan: o da Local League de 1971/72 é o atual (decisão do Guilherme de 15/12/2026, D-29 a: o artigo da Wikipédia
+  fa diz que o clube foi fundado em 1953; em 2007 ele só recebeu a vaga do Pas Tehran; a Wikipédia en dá 2007);
 - Bahman (Karaj, 1994-2000) um só (a RSSSF ora escreve Tehran, ora Karaj); Kheybar Khorramabad (1984) um só;
 - Siah Jamegan: o ogol chama de "Mashhad FC" em 2016/17 e 2017/18;
 - "Aluminium" (RSSSF, sem cidade): o Aluminium Hormozgan em 2012/13 e o Aluminium Arak de 2020/21 em diante.
@@ -108,7 +109,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Naft Qaem Shahr": ("Qaem Shahr", "Mazandaran"),
     "Qods Sari": ("Sari", "Mazandaran"),
     "Vahdat Sari": ("Sari", "Mazandaran"),
-    "Sha. Sari": ("Sari", "Mazandaran"),
+    "Shahrdari Sari": ("Sari", "Mazandaran"),   # "Sha. Sari" na RSSSF; شهرداری ساری na Wikipédia fa (Qods League 1989/90)
     "Shamoushak": ("Noshahr", "Mazandaran"),
     "Irsotter Noshahr": ("Noshahr", "Mazandaran"),
     "Taj Noshahr": ("Noshahr", "Mazandaran"),
@@ -142,7 +143,6 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Chadormalou": ("Ardakan", "Yazd"),
     # oeste e centro
     "Pas Hamedan": ("Hamedan", "Hamedan"),
-    "Pas Hamedan (anos 1970)": ("Hamedan", "Hamedan"),
     "Shirin Faraz": ("Kermanshah", "Kermanshah"),
     "Pas Kermanshah": ("Kermanshah", "Kermanshah"),
     "Taj Sanandaj": ("Sanandaj", "Curdistão"),
@@ -237,7 +237,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^esteghamat yazd$", "Esteghamat Yazd"),
     (r"^kaveh bandar abas$", "Kaveh Bandar Abbas"),
     (r"^tam isfahan$", "Tam Isfahan"),
-    (r"^sha sari$", "Sha. Sari"),
+    (r"^(sha|shahrdari) sari$", "Shahrdari Sari"),
     (r"^pas bushehr$", "Pas Bushehr"),
     (r"^pakdis uromiah$", "Pakdis Urmia"),
     # Local League (1970/71 e 1971/72)
@@ -275,7 +275,6 @@ CIDADE_POR_ANO: dict[str, list[tuple[int, int, str]]] = {
 
 # grafia -> (nome até o ano, nome depois); ano = ano em que a temporada termina
 POR_ANO: dict[str, tuple[int, str, str]] = {
-    "Pas Hamedan": (1972, "Pas Hamedan (anos 1970)", "Pas Hamedan"),
     "Paykan": (1971, "Paykan (1967)", "Paykan"),
     "Saba": (2008, "Saba Battery", "Saba Qom"),
     "Aluminium Arak": (2013, "Aluminium Hormozgan", "Aluminium Arak"),   # "Aluminium" curto da RSSSF em 2012/13

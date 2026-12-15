@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 3158 (22%); **cartões:** 0.
 - **Clubes:** 23; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 522 linhas.
-- **No banco:** ainda não; **último commit do pacote:** acad6911.
+- **No banco:** ainda não; **último commit do pacote:** 55f87865.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
 ## 2. Edições, fontes e regras
@@ -149,14 +149,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2007/08: Hatta x Al-Dhafra: placar da RSSSF (o ogol dá 2-1)
 - 2008/09: Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)
 - 2009/10: Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)
-- 2012/13: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2013/14: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2016/17: 2 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2012/13: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2013/14: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2016/17: 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
 - 2019/20: temporada cancelada (sem campeão)
-- 2021/22: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2022/23: 1 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2023/24: 28 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
-- 2024/25: 4 data(s) do transfermarkt no lugar das do ogol (dia seguinte nos jogos da noite)
+- 2021/22: 1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2022/23: 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2023/24: 28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
+- 2024/25: 4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 

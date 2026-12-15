@@ -4,8 +4,10 @@
   resultados do artigo da temporada na Wikipédia em inglês e a tabela final da RSSSF, que fecham com a correção.
 - DATA_RSSSF: datas que a página da RSSSF não tem: chave (ano em que a temporada termina, fase, mandante, visitante) ->
   {"data", "motivo"}.
-- RSSSF_CORRIGE: jogos da página da RSSSF com erro ou com divergência sem terceira fonte, mesma chave -> {"gm", "gv",
-  "prorrogacao" (todos opcionais), "motivo"}; sem campo a mudar, só a observação com a divergência.
+- RSSSF_CORRIGE: jogos da página da RSSSF com erro ou com divergência sem terceira fonte, mesma chave (o mando da
+  página) -> {"trocar_mando" (inverte mandante e visitante, com os gols e os autores da página), "gm", "gv" (já no mando
+  certo), "prorrogacao", "gols" ([(clube, jogador, minuto)] de outra fonte, no lugar dos da página), "estadio", "cidade"
+  (todos opcionais), "motivo"}; sem campo a mudar, só a observação com a divergência.
 - EXTRAS: jogos que a página da RSSSF não tem (finais do playoff), por ano em que a temporada termina, com a fonte.
 """
 from __future__ import annotations
@@ -84,15 +86,29 @@ RSSSF_CORRIGE = {
         "motivo": "prorrogação, que a RSSSF não marca: a Wikipédia ar dá o gol aos 113' (KSA1-006)"},
     (1996, "Disputa do 3º lugar", "Al-Ittihad", "Al-Nassr"): {
         "prorrogacao": True, "motivo": "prorrogação, que a RSSSF não marca, pela Wikipédia ar (KSA1-006)"},
-    # 1996/97: a Wikipédia ar diverge da RSSSF; sem terceira fonte (Arab News, jornal Al-Riyadh, Kooora), fica a RSSSF
-    # com a divergência na observação; o campeão não muda (KSA1-007)
+    # 1996/97: a Wikipédia ar e a Wikipédia en (1996–97 Saudi Premier League, terceira fonte achada pela revisão em
+    # 10/12/2026; cópia em data/cache/revisao/RC5/AS/) concordam contra a RSSSF; o campeão não muda (KSA1-007)
+    (1997, "Semifinal", "Al-Nassr", "Al-Hilal"): {
+        "trocar_mando": True, "estadio": "Estádio Rei Fahd", "cidade": "Riad",
+        "motivo": "a RSSSF dá o Al-Nassr como mandante, mas põe os 2 gols de Mansour Al-Muwain, do Al-Hilal, no lado do "
+                  "mandante; a Wikipédia en dá Al-Hilal 2-2 Al-Nassr (Al-Muwain 25' e 46'; Ohene Kennedy 60' e 67'): mando "
+                  "invertido (KSA1-007)"},
     (1997, "Semifinal", "Al-Hilal", "Al-Nassr"): {
-        "motivo": "a Wikipédia ar (الدوري السعودي الممتاز 1996–97) dá 3-1; fica o 3-2 da RSSSF até uma terceira fonte (KSA1-007)"},
+        "trocar_mando": True, "gm": 1, "gv": 3, "estadio": "Estádio Rei Fahd", "cidade": "Riad",
+        "gols": [("Al-Hilal", "Abdullah Al-Sharida", 30), ("Al-Hilal", "Khamis Al-Owairan", 44),
+                 ("Al-Nassr", "Victor Diagne", 81), ("Al-Hilal", "Sami Al-Jaber", 86)],
+        "motivo": "a RSSSF dá Al-Hilal 3-2 Al-Nassr; a Wikipédia ar e a en dão 3-1 para o Al-Hilal, e a en, Al-Nassr 1-3 "
+                  "Al-Hilal, com os autores (o mando da RSSSF está invertido nos dois jogos, ver o de ida) (KSA1-007)"},
     (1997, "Disputa do 3º lugar", "Al-Nassr", "Al-Shabab"): {
-        "motivo": "a Wikipédia ar dá 1-0; fica o 4-0 da RSSSF até uma terceira fonte (KSA1-007)"},
+        "gm": 1, "gv": 0, "estadio": "Estádio Príncipe Faisal bin Fahd", "cidade": "Riad",
+        "gols": [("Al-Nassr", "Khaled Al-Dhaidh", 88)],
+        "motivo": "a RSSSF dá 4-0 (a própria página marca \"[4-0?]\" num jogo vizinho); a Wikipédia ar e a en dão 1-0, a en "
+                  "com o gol de Khaled Al-Dhaidh aos 88' (KSA1-007)"},
     (1997, "Final", "Al-Ittihad", "Al-Hilal"): {
-        "motivo": "a Wikipédia ar dá Al-Hilal 0-2 Al-Ittihad, em campo neutro; fica o mando da RSSSF até uma terceira fonte "
-                  "(KSA1-007)"},
+        "estadio": "Estádio Príncipe Abdullah Al-Faisal", "cidade": "Jeddah",
+        "gols": [("Al-Ittihad", "Jabar Al-Shamrani", 13), ("Al-Ittihad", "Jari Al-Qarni", 90)],
+        "motivo": "a Wikipédia en confirma o placar e o mando da RSSSF (no estádio do Al-Ittihad, em Jeddah), com os "
+                  "autores; a Wikipédia ar põe o Al-Hilal na frente (KSA1-007)"},
 }
 
 # finais do playoff que a página da RSSSF não tem (revisão de 03/12/2026, KSA1-006): Wikipédia ar, página da temporada

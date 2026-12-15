@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18559 (99%); **cartões:** 25492.
 - **Clubes:** 26; **artilheiros:** 44 edições com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fd24e348.
+- **No banco:** sim; **último commit do pacote:** fd24e348.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
 ## 2. Edições, fontes e regras

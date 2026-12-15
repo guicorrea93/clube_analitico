@@ -1642,103 +1642,103 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0021,2006/07,Liga,,3,2006-09-22,,Paykan,Malavan,1,1,,,,,,,ogol,ogol:746908,,
 2007-0022,2006/07,Liga,,3,2006-09-22,,Esteghlal Ahvaz,Rah Ahan,1,0,,,,,,,ogol,ogol:746909,,
 2007-0023,2006/07,Liga,,3,2006-09-22,,Bargh Shiraz,Aboomoslem,1,1,,,,,,,ogol,ogol:746910,,
-2007-0024,2006/07,Liga,,3,2006-09-22,,Sepahan,Persepolis,0,0,,,,,,,ogol,ogol:746911,,
-2007-0025,2006/07,Liga,,4,2006-09-28,,Aboomoslem,Sepahan,2,0,,,,,,,ogol,ogol:746912,,
-2007-0026,2006/07,Liga,,4,2006-09-28,,Malavan,Saipa,0,0,,,,,,,ogol,ogol:746913,,
-2007-0027,2006/07,Liga,,4,2006-09-28,,Saba Battery,Pas Tehran,0,0,,,,,,,ogol,ogol:746914,,
-2007-0028,2006/07,Liga,,4,2006-09-28,,Zob Ahan,Bargh Shiraz,1,1,,,,,,,ogol,ogol:746915,,
-2007-0029,2006/07,Liga,,4,2006-09-28,,Persepolis,Esteghlal Ahvaz,4,0,,,,,,,ogol,ogol:746916,,
-2007-0030,2006/07,Liga,,4,2006-09-28,,Rah Ahan,Paykan,1,2,,,,,,,ogol,ogol:746917,,
-2007-0031,2006/07,Liga,,4,2006-09-28,,Foolad,Esteghlal,0,0,,,,,,,ogol,ogol:746918,,
-2007-0032,2006/07,Liga,,4,2006-09-28,,Fajr Sepasi,Mes Kerman,0,0,,,,,,,ogol,ogol:746919,,
-2007-0033,2006/07,Liga,,5,2006-10-02,,Paykan,Persepolis,0,2,,,,,,,ogol,ogol:746920,,
-2007-0034,2006/07,Liga,,5,2006-10-02,,Pas Tehran,Malavan,1,2,,,,,,,ogol,ogol:746921,,
-2007-0035,2006/07,Liga,,5,2006-10-02,,Sepahan,Bargh Shiraz,3,1,,,,,,,ogol,ogol:746922,,
-2007-0036,2006/07,Liga,,5,2006-10-02,,Saipa,Rah Ahan,3,1,,,,,,,ogol,ogol:746923,,
-2007-0037,2006/07,Liga,,5,2006-10-02,,Esteghlal Ahvaz,Aboomoslem,2,1,,,,,,,ogol,ogol:746925,,
-2007-0038,2006/07,Liga,,5,2006-10-02,,Fajr Sepasi,Zob Ahan,1,0,,,,,,,ogol,ogol:746926,,
-2007-0039,2006/07,Liga,,5,2006-10-02,,Mes Kerman,Foolad,1,1,,,,,,,ogol,ogol:746927,,
-2007-0040,2006/07,Liga,,5,2006-10-03,,Esteghlal,Saba Battery,1,1,,,,,,,ogol,ogol:746924,,data do transfermarkt (o ogol dá 2006-10-02)
-2007-0041,2006/07,Liga,,6,2006-10-17,,Sepahan,Zob Ahan,2,0,,,,,,,ogol,ogol:746928,,
-2007-0042,2006/07,Liga,,6,2006-10-17,,Persepolis,Saipa,2,2,,,,,,,ogol,ogol:746929,,
-2007-0043,2006/07,Liga,,6,2006-10-17,,Rah Ahan,Pas Tehran,1,2,,,,,,,ogol,ogol:746930,,
-2007-0044,2006/07,Liga,,6,2006-10-17,,Aboomoslem,Paykan,2,1,,,,,,,ogol,ogol:746931,,
-2007-0045,2006/07,Liga,,6,2006-10-17,,Foolad,Fajr Sepasi,0,3,,,,,,,ogol,ogol:746932,,
-2007-0046,2006/07,Liga,,6,2006-10-17,,Saba Battery,Mes Kerman,4,1,,,,,,,ogol,ogol:746933,,
-2007-0047,2006/07,Liga,,6,2006-10-17,,Bargh Shiraz,Esteghlal Ahvaz,1,0,,,,,,,ogol,ogol:746934,,
-2007-0048,2006/07,Liga,,6,2006-10-18,,Malavan,Esteghlal,0,1,,,,,,,ogol,ogol:746935,,data do transfermarkt (o ogol dá 2006-10-17)
-2007-0049,2006/07,Liga,,7,2006-10-25,,Zob Ahan,Foolad,3,0,,,,,,,ogol,ogol:746936,,data do transfermarkt (o ogol dá 2006-10-27)
-2007-0050,2006/07,Liga,,7,2006-10-25,,Esteghlal,Rah Ahan,1,1,,,,,,,ogol,ogol:746937,,data do transfermarkt (o ogol dá 2006-10-27)
-2007-0051,2006/07,Liga,,7,2006-10-27,,Pas Tehran,Persepolis,1,1,,,,,,,ogol,ogol:746938,,
-2007-0052,2006/07,Liga,,7,2006-10-27,,Saipa,Aboomoslem,2,1,,,,,,,ogol,ogol:746939,,
-2007-0053,2006/07,Liga,,7,2006-10-27,,Mes Kerman,Malavan,1,0,,,,,,,ogol,ogol:746940,,
-2007-0054,2006/07,Liga,,7,2006-10-27,,Paykan,Bargh Shiraz,1,3,,,,,,,ogol,ogol:746941,,
-2007-0055,2006/07,Liga,,7,2006-10-27,,Fajr Sepasi,Saba Battery,1,1,,,,,,,ogol,ogol:746942,,
-2007-0056,2006/07,Liga,,7,2006-10-27,,Esteghlal Ahvaz,Sepahan,2,1,,,,,,,ogol,ogol:746943,,
-2007-0057,2006/07,Liga,,8,2006-11-02,,Esteghlal Ahvaz,Zob Ahan,1,1,,,,,,,ogol,ogol:746944,,
-2007-0058,2006/07,Liga,,8,2006-11-02,,Aboomoslem,Pas Tehran,3,2,,,,,,,ogol,ogol:746945,,
-2007-0059,2006/07,Liga,,8,2006-11-02,,Rah Ahan,Mes Kerman,1,2,,,,,,,ogol,ogol:746946,,
-2007-0060,2006/07,Liga,,8,2006-11-02,,Bargh Shiraz,Saipa,1,2,,,,,,,ogol,ogol:746947,,
-2007-0061,2006/07,Liga,,8,2006-11-02,,Malavan,Fajr Sepasi,1,0,,,,,,,ogol,ogol:746948,,
-2007-0062,2006/07,Liga,,8,2006-11-02,,Sepahan,Paykan,2,1,,,,,,,ogol,ogol:746949,,
-2007-0063,2006/07,Liga,,8,2006-11-03,,Persepolis,Esteghlal,2,1,,,,,,,ogol,ogol:746950,,data do transfermarkt (o ogol dá 2006-11-02)
-2007-0064,2006/07,Liga,,8,2006-11-03,,Saba Battery,Foolad,0,0,,,,,,,ogol,ogol:746951,,data do transfermarkt (o ogol dá 2006-11-02)
-2007-0065,2006/07,Liga,,9,2006-11-07,,Zob Ahan,Saba Battery,1,0,,,,,,,ogol,ogol:746952,,
-2007-0066,2006/07,Liga,,9,2006-11-07,,Fajr Sepasi,Rah Ahan,2,2,,,,,,,ogol,ogol:746953,,
-2007-0067,2006/07,Liga,,9,2006-11-07,,Pas Tehran,Bargh Shiraz,2,2,,,,,,,ogol,ogol:746954,,
-2007-0068,2006/07,Liga,,9,2006-11-07,,Saipa,Sepahan,4,2,,,,,,,ogol,ogol:746955,,
-2007-0069,2006/07,Liga,,9,2006-11-07,,Foolad,Malavan,0,0,,,,,,,ogol,ogol:746956,,
-2007-0070,2006/07,Liga,,9,2006-11-07,,Paykan,Esteghlal Ahvaz,3,2,,,,,,,ogol,ogol:746957,,
-2007-0071,2006/07,Liga,,9,2006-11-07,,Mes Kerman,Persepolis,0,0,,,,,,,ogol,ogol:746958,,
-2007-0072,2006/07,Liga,,9,2006-11-07,,Esteghlal,Aboomoslem,1,0,,,,,,,ogol,ogol:746959,,
-2007-0073,2006/07,Liga,,10,2006-11-21,,Esteghlal Ahvaz,Saipa,2,0,,,,,,,ogol,ogol:746960,,
-2007-0074,2006/07,Liga,,10,2006-11-21,,Malavan,Saba Battery,2,3,,,,,,,ogol,ogol:746961,,
-2007-0075,2006/07,Liga,,10,2006-11-21,,Aboomoslem,Mes Kerman,1,1,,,,,,,ogol,ogol:746962,,
-2007-0076,2006/07,Liga,,10,2006-11-21,,Paykan,Zob Ahan,2,1,,,,,,,ogol,ogol:746963,,
-2007-0077,2006/07,Liga,,10,2006-11-21,,Sepahan,Pas Tehran,1,0,,,,,,,ogol,ogol:746964,,
-2007-0078,2006/07,Liga,,10,2006-11-21,,Bargh Shiraz,Esteghlal,1,2,,,,,,,ogol,ogol:746965,,
-2007-0079,2006/07,Liga,,10,2006-11-21,,Persepolis,Fajr Sepasi,2,2,,,,,,,ogol,ogol:746966,,
-2007-0080,2006/07,Liga,,10,2006-11-21,,Rah Ahan,Foolad,1,1,,,,,,,ogol,ogol:746967,,
-2007-0081,2006/07,Liga,,11,2006-12-01,,Zob Ahan,Malavan,2,0,,,,,,,ogol,ogol:746968,,
-2007-0082,2006/07,Liga,,11,2006-12-01,,Pas Tehran,Esteghlal Ahvaz,1,0,,,,,,,ogol,ogol:746969,,
-2007-0083,2006/07,Liga,,11,2006-12-01,,Saipa,Paykan,2,1,,,,,,,ogol,ogol:746970,,
-2007-0084,2006/07,Liga,,11,2006-12-01,,Fajr Sepasi,Aboomoslem,2,0,,,,,,,ogol,ogol:746971,,
-2007-0085,2006/07,Liga,,11,2006-12-01,,Mes Kerman,Bargh Shiraz,2,1,,,,,,,ogol,ogol:746972,,
-2007-0086,2006/07,Liga,,11,2006-12-01,,Esteghlal,Sepahan,2,1,,,,,,,ogol,ogol:746973,,
-2007-0087,2006/07,Liga,,11,2006-12-01,,Saba Battery,Rah Ahan,1,1,,,,,,,ogol,ogol:746974,,
-2007-0088,2006/07,Liga,,11,2006-12-01,,Foolad,Persepolis,0,0,,,,,,,ogol,ogol:746975,,
-2007-0089,2006/07,Liga,,12,2006-12-10,,Saipa,Zob Ahan,2,1,,,,,,,ogol,ogol:746976,,
-2007-0090,2006/07,Liga,,12,2006-12-10,,Paykan,Pas Tehran,2,1,,,,,,,ogol,ogol:746977,,
-2007-0091,2006/07,Liga,,12,2006-12-10,,Rah Ahan,Malavan,0,0,,,,,,,ogol,ogol:746978,,
-2007-0092,2006/07,Liga,,12,2006-12-10,,Esteghlal Ahvaz,Esteghlal,0,1,,,,,,,ogol,ogol:746979,,
-2007-0093,2006/07,Liga,,12,2006-12-10,,Aboomoslem,Foolad,1,0,,,,,,,ogol,ogol:746980,,
-2007-0094,2006/07,Liga,,12,2006-12-10,,Bargh Shiraz,Fajr Sepasi,1,1,,,,,,,ogol,ogol:746981,,
-2007-0095,2006/07,Liga,,12,2006-12-10,,Sepahan,Mes Kerman,1,1,,,,,,,ogol,ogol:746982,,
-2007-0096,2006/07,Liga,,12,2006-12-10,,Persepolis,Saba Battery,1,0,,,,,,,ogol,ogol:746983,,
-2007-0097,2006/07,Liga,,13,2006-12-17,,Esteghlal,Paykan,0,1,,,,,,,ogol,ogol:746984,,data do transfermarkt (o ogol dá 2006-12-18)
-2007-0098,2006/07,Liga,,13,2006-12-17,,Saba Battery,Aboomoslem,1,1,,,,,,,ogol,ogol:746985,,data do transfermarkt (o ogol dá 2006-12-18)
-2007-0099,2006/07,Liga,,13,2006-12-18,,Malavan,Persepolis,0,0,,,,,,,ogol,ogol:746986,,
-2007-0100,2006/07,Liga,,13,2006-12-18,,Fajr Sepasi,Sepahan,1,1,,,,,,,ogol,ogol:746987,,
-2007-0101,2006/07,Liga,,13,2006-12-18,,Mes Kerman,Esteghlal Ahvaz,3,1,,,,,,,ogol,ogol:746988,,
-2007-0102,2006/07,Liga,,13,2006-12-18,,Foolad,Bargh Shiraz,1,2,,,,,,,ogol,ogol:746989,,
-2007-0103,2006/07,Liga,,13,2006-12-18,,Pas Tehran,Saipa,1,2,,,,,,,ogol,ogol:746990,,
-2007-0104,2006/07,Liga,,13,2006-12-18,,Zob Ahan,Rah Ahan,4,3,,,,,,,ogol,ogol:746991,,
-2007-0105,2006/07,Liga,,14,2006-12-29,,Bargh Shiraz,Saba Battery,0,0,,,,,,,ogol,ogol:746992,,data do transfermarkt (o ogol dá 2006-12-30)
-2007-0106,2006/07,Liga,,14,2006-12-29,,Esteghlal Ahvaz,Fajr Sepasi,1,0,,,,,,,ogol,ogol:746993,,data do transfermarkt (o ogol dá 2006-12-30)
-2007-0107,2006/07,Liga,,14,2006-12-29,,Persepolis,Rah Ahan,1,2,,,,,,,ogol,ogol:746994,,data do transfermarkt (o ogol dá 2006-12-30)
-2007-0108,2006/07,Liga,,14,2006-12-30,,Aboomoslem,Malavan,3,2,,,,,,,ogol,ogol:746995,,
-2007-0109,2006/07,Liga,,14,2006-12-30,,Pas Tehran,Zob Ahan,1,1,,,,,,,ogol,ogol:746996,,
-2007-0110,2006/07,Liga,,14,2006-12-31,,Saipa,Esteghlal,3,1,,,,,,,ogol,ogol:746997,,data do transfermarkt (o ogol dá 2006-12-30)
-2007-0111,2006/07,Liga,,14,2006-12-31,,Paykan,Mes Kerman,4,2,,,,,,,ogol,ogol:746998,,data do transfermarkt (o ogol dá 2006-12-30)
-2007-0112,2006/07,Liga,,14,2006-12-31,,Sepahan,Foolad,2,1,,,,,,,ogol,ogol:746999,,data do transfermarkt (o ogol dá 2006-12-30)
-2007-0113,2006/07,Liga,,15,2007-01-04,,Zob Ahan,Persepolis,2,3,,,,,,,ogol,ogol:747000,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0114,2006/07,Liga,,15,2007-01-04,,Rah Ahan,Aboomoslem,0,0,,,,,,,ogol,ogol:747001,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0115,2006/07,Liga,,15,2007-01-05,,Esteghlal,Pas Tehran,2,1,,,,,,,ogol,ogol:747002,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0116,2006/07,Liga,,15,2007-01-05,,Mes Kerman,Saipa,2,2,,,,,,,ogol,ogol:747003,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0117,2006/07,Liga,,15,2007-01-05,,Malavan,Bargh Shiraz,2,1,,,,,,,ogol,ogol:747004,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0118,2006/07,Liga,,15,2007-01-05,,Fajr Sepasi,Paykan,1,0,,,,,,,ogol,ogol:747005,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0119,2006/07,Liga,,15,2007-01-05,,Saba Battery,Sepahan,0,0,,,,,,,ogol,ogol:747006,,data do transfermarkt (o ogol dá 2006-01-05)
-2007-0120,2006/07,Liga,,15,2007-01-06,,Foolad,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747007,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0024,2006/07,Liga,,4,2006-09-28,,Aboomoslem,Sepahan,2,0,,,,,,,ogol,ogol:746912,,
+2007-0025,2006/07,Liga,,4,2006-09-28,,Malavan,Saipa,0,0,,,,,,,ogol,ogol:746913,,
+2007-0026,2006/07,Liga,,4,2006-09-28,,Saba Battery,Pas Tehran,0,0,,,,,,,ogol,ogol:746914,,
+2007-0027,2006/07,Liga,,4,2006-09-28,,Zob Ahan,Bargh Shiraz,1,1,,,,,,,ogol,ogol:746915,,
+2007-0028,2006/07,Liga,,4,2006-09-28,,Persepolis,Esteghlal Ahvaz,4,0,,,,,,,ogol,ogol:746916,,
+2007-0029,2006/07,Liga,,4,2006-09-28,,Rah Ahan,Paykan,1,2,,,,,,,ogol,ogol:746917,,
+2007-0030,2006/07,Liga,,5,2006-10-02,,Paykan,Persepolis,0,2,,,,,,,ogol,ogol:746920,,
+2007-0031,2006/07,Liga,,5,2006-10-02,,Pas Tehran,Malavan,1,2,,,,,,,ogol,ogol:746921,,
+2007-0032,2006/07,Liga,,5,2006-10-02,,Sepahan,Bargh Shiraz,3,1,,,,,,,ogol,ogol:746922,,
+2007-0033,2006/07,Liga,,5,2006-10-02,,Saipa,Rah Ahan,3,1,,,,,,,ogol,ogol:746923,,
+2007-0034,2006/07,Liga,,5,2006-10-03,,Esteghlal,Saba Battery,1,1,,,,,,,ogol,ogol:746924,,data do transfermarkt (o ogol dá 2006-10-02)
+2007-0035,2006/07,Liga,,6,2006-10-17,,Sepahan,Zob Ahan,2,0,,,,,,,ogol,ogol:746928,,
+2007-0036,2006/07,Liga,,6,2006-10-17,,Persepolis,Saipa,2,2,,,,,,,ogol,ogol:746929,,
+2007-0037,2006/07,Liga,,6,2006-10-17,,Rah Ahan,Pas Tehran,1,2,,,,,,,ogol,ogol:746930,,
+2007-0038,2006/07,Liga,,6,2006-10-17,,Aboomoslem,Paykan,2,1,,,,,,,ogol,ogol:746931,,
+2007-0039,2006/07,Liga,,6,2006-10-17,,Foolad,Fajr Sepasi,0,3,,,,,,,ogol,ogol:746932,,
+2007-0040,2006/07,Liga,,6,2006-10-17,,Saba Battery,Mes Kerman,4,1,,,,,,,ogol,ogol:746933,,
+2007-0041,2006/07,Liga,,6,2006-10-17,,Bargh Shiraz,Esteghlal Ahvaz,1,0,,,,,,,ogol,ogol:746934,,
+2007-0042,2006/07,Liga,,6,2006-10-18,,Malavan,Esteghlal,0,1,,,,,,,ogol,ogol:746935,,data do transfermarkt (o ogol dá 2006-10-17)
+2007-0043,2006/07,Liga,,3,2006-10-22,,Sepahan,Persepolis,0,0,,,,,,,ogol,ogol:746911,,data do transfermarkt (o ogol dá 2006-09-22)
+2007-0044,2006/07,Liga,,5,2006-10-22,,Esteghlal Ahvaz,Aboomoslem,2,1,,,,,,,ogol,ogol:746925,,data do transfermarkt (o ogol dá 2006-10-02)
+2007-0045,2006/07,Liga,,7,2006-10-25,,Zob Ahan,Foolad,3,0,,,,,,,ogol,ogol:746936,,data do transfermarkt (o ogol dá 2006-10-27)
+2007-0046,2006/07,Liga,,7,2006-10-25,,Esteghlal,Rah Ahan,1,1,,,,,,,ogol,ogol:746937,,data do transfermarkt (o ogol dá 2006-10-27)
+2007-0047,2006/07,Liga,,7,2006-10-27,,Pas Tehran,Persepolis,1,1,,,,,,,ogol,ogol:746938,,
+2007-0048,2006/07,Liga,,7,2006-10-27,,Saipa,Aboomoslem,2,1,,,,,,,ogol,ogol:746939,,
+2007-0049,2006/07,Liga,,7,2006-10-27,,Mes Kerman,Malavan,1,0,,,,,,,ogol,ogol:746940,,
+2007-0050,2006/07,Liga,,7,2006-10-27,,Paykan,Bargh Shiraz,1,3,,,,,,,ogol,ogol:746941,,
+2007-0051,2006/07,Liga,,7,2006-10-27,,Fajr Sepasi,Saba Battery,1,1,,,,,,,ogol,ogol:746942,,
+2007-0052,2006/07,Liga,,7,2006-10-27,,Esteghlal Ahvaz,Sepahan,2,1,,,,,,,ogol,ogol:746943,,
+2007-0053,2006/07,Liga,,4,2006-10-29,,Foolad,Esteghlal,0,0,,,,,,,ogol,ogol:746918,,data do transfermarkt (o ogol dá 2006-09-28)
+2007-0054,2006/07,Liga,,8,2006-11-02,,Esteghlal Ahvaz,Zob Ahan,1,1,,,,,,,ogol,ogol:746944,,
+2007-0055,2006/07,Liga,,8,2006-11-02,,Aboomoslem,Pas Tehran,3,2,,,,,,,ogol,ogol:746945,,
+2007-0056,2006/07,Liga,,8,2006-11-02,,Rah Ahan,Mes Kerman,1,2,,,,,,,ogol,ogol:746946,,
+2007-0057,2006/07,Liga,,8,2006-11-02,,Bargh Shiraz,Saipa,1,2,,,,,,,ogol,ogol:746947,,
+2007-0058,2006/07,Liga,,8,2006-11-02,,Malavan,Fajr Sepasi,1,0,,,,,,,ogol,ogol:746948,,
+2007-0059,2006/07,Liga,,8,2006-11-02,,Sepahan,Paykan,2,1,,,,,,,ogol,ogol:746949,,
+2007-0060,2006/07,Liga,,8,2006-11-03,,Persepolis,Esteghlal,2,1,,,,,,,ogol,ogol:746950,,data do transfermarkt (o ogol dá 2006-11-02)
+2007-0061,2006/07,Liga,,8,2006-11-03,,Saba Battery,Foolad,0,0,,,,,,,ogol,ogol:746951,,data do transfermarkt (o ogol dá 2006-11-02)
+2007-0062,2006/07,Liga,,9,2006-11-07,,Zob Ahan,Saba Battery,1,0,,,,,,,ogol,ogol:746952,,
+2007-0063,2006/07,Liga,,9,2006-11-07,,Fajr Sepasi,Rah Ahan,2,2,,,,,,,ogol,ogol:746953,,
+2007-0064,2006/07,Liga,,9,2006-11-07,,Pas Tehran,Bargh Shiraz,2,2,,,,,,,ogol,ogol:746954,,
+2007-0065,2006/07,Liga,,9,2006-11-07,,Saipa,Sepahan,4,2,,,,,,,ogol,ogol:746955,,
+2007-0066,2006/07,Liga,,9,2006-11-07,,Foolad,Malavan,0,0,,,,,,,ogol,ogol:746956,,
+2007-0067,2006/07,Liga,,9,2006-11-07,,Paykan,Esteghlal Ahvaz,3,2,,,,,,,ogol,ogol:746957,,
+2007-0068,2006/07,Liga,,9,2006-11-07,,Mes Kerman,Persepolis,0,0,,,,,,,ogol,ogol:746958,,
+2007-0069,2006/07,Liga,,9,2006-11-07,,Esteghlal,Aboomoslem,1,0,,,,,,,ogol,ogol:746959,,
+2007-0070,2006/07,Liga,,5,2006-11-14,,Fajr Sepasi,Zob Ahan,1,0,,,,,,,ogol,ogol:746926,,data do transfermarkt (o ogol dá 2006-10-02)
+2007-0071,2006/07,Liga,,10,2006-11-21,,Esteghlal Ahvaz,Saipa,2,0,,,,,,,ogol,ogol:746960,,
+2007-0072,2006/07,Liga,,10,2006-11-21,,Malavan,Saba Battery,2,3,,,,,,,ogol,ogol:746961,,
+2007-0073,2006/07,Liga,,10,2006-11-21,,Aboomoslem,Mes Kerman,1,1,,,,,,,ogol,ogol:746962,,
+2007-0074,2006/07,Liga,,10,2006-11-21,,Paykan,Zob Ahan,2,1,,,,,,,ogol,ogol:746963,,
+2007-0075,2006/07,Liga,,10,2006-11-21,,Sepahan,Pas Tehran,1,0,,,,,,,ogol,ogol:746964,,
+2007-0076,2006/07,Liga,,10,2006-11-21,,Bargh Shiraz,Esteghlal,1,2,,,,,,,ogol,ogol:746965,,
+2007-0077,2006/07,Liga,,10,2006-11-21,,Persepolis,Fajr Sepasi,2,2,,,,,,,ogol,ogol:746966,,
+2007-0078,2006/07,Liga,,4,2006-11-26,,Fajr Sepasi,Mes Kerman,0,0,,,,,,,ogol,ogol:746919,,data do transfermarkt (o ogol dá 2006-09-28)
+2007-0079,2006/07,Liga,,10,2006-11-26,,Rah Ahan,Foolad,1,1,,,,,,,ogol,ogol:746967,,data do transfermarkt (o ogol dá 2006-11-21)
+2007-0080,2006/07,Liga,,11,2006-12-01,,Zob Ahan,Malavan,2,0,,,,,,,ogol,ogol:746968,,
+2007-0081,2006/07,Liga,,11,2006-12-01,,Pas Tehran,Esteghlal Ahvaz,1,0,,,,,,,ogol,ogol:746969,,
+2007-0082,2006/07,Liga,,11,2006-12-01,,Saipa,Paykan,2,1,,,,,,,ogol,ogol:746970,,
+2007-0083,2006/07,Liga,,11,2006-12-01,,Fajr Sepasi,Aboomoslem,2,0,,,,,,,ogol,ogol:746971,,
+2007-0084,2006/07,Liga,,11,2006-12-01,,Mes Kerman,Bargh Shiraz,2,1,,,,,,,ogol,ogol:746972,,
+2007-0085,2006/07,Liga,,11,2006-12-01,,Esteghlal,Sepahan,2,1,,,,,,,ogol,ogol:746973,,
+2007-0086,2006/07,Liga,,11,2006-12-01,,Saba Battery,Rah Ahan,1,1,,,,,,,ogol,ogol:746974,,
+2007-0087,2006/07,Liga,,11,2006-12-01,,Foolad,Persepolis,0,0,,,,,,,ogol,ogol:746975,,
+2007-0088,2006/07,Liga,,12,2006-12-10,,Saipa,Zob Ahan,2,1,,,,,,,ogol,ogol:746976,,
+2007-0089,2006/07,Liga,,12,2006-12-10,,Paykan,Pas Tehran,2,1,,,,,,,ogol,ogol:746977,,
+2007-0090,2006/07,Liga,,12,2006-12-10,,Rah Ahan,Malavan,0,0,,,,,,,ogol,ogol:746978,,
+2007-0091,2006/07,Liga,,12,2006-12-10,,Esteghlal Ahvaz,Esteghlal,0,1,,,,,,,ogol,ogol:746979,,
+2007-0092,2006/07,Liga,,12,2006-12-10,,Aboomoslem,Foolad,1,0,,,,,,,ogol,ogol:746980,,
+2007-0093,2006/07,Liga,,12,2006-12-10,,Bargh Shiraz,Fajr Sepasi,1,1,,,,,,,ogol,ogol:746981,,
+2007-0094,2006/07,Liga,,12,2006-12-10,,Sepahan,Mes Kerman,1,1,,,,,,,ogol,ogol:746982,,
+2007-0095,2006/07,Liga,,12,2006-12-10,,Persepolis,Saba Battery,1,0,,,,,,,ogol,ogol:746983,,
+2007-0096,2006/07,Liga,,13,2006-12-17,,Esteghlal,Paykan,0,1,,,,,,,ogol,ogol:746984,,data do transfermarkt (o ogol dá 2006-12-18)
+2007-0097,2006/07,Liga,,13,2006-12-17,,Saba Battery,Aboomoslem,1,1,,,,,,,ogol,ogol:746985,,data do transfermarkt (o ogol dá 2006-12-18)
+2007-0098,2006/07,Liga,,13,2006-12-18,,Malavan,Persepolis,0,0,,,,,,,ogol,ogol:746986,,
+2007-0099,2006/07,Liga,,13,2006-12-18,,Fajr Sepasi,Sepahan,1,1,,,,,,,ogol,ogol:746987,,
+2007-0100,2006/07,Liga,,13,2006-12-18,,Mes Kerman,Esteghlal Ahvaz,3,1,,,,,,,ogol,ogol:746988,,
+2007-0101,2006/07,Liga,,13,2006-12-18,,Foolad,Bargh Shiraz,1,2,,,,,,,ogol,ogol:746989,,
+2007-0102,2006/07,Liga,,13,2006-12-18,,Pas Tehran,Saipa,1,2,,,,,,,ogol,ogol:746990,,
+2007-0103,2006/07,Liga,,5,2006-12-26,,Mes Kerman,Foolad,1,1,,,,,,,ogol,ogol:746927,,data do transfermarkt (o ogol dá 2006-10-02)
+2007-0104,2006/07,Liga,,14,2006-12-29,,Bargh Shiraz,Saba Battery,0,0,,,,,,,ogol,ogol:746992,,data do transfermarkt (o ogol dá 2006-12-30)
+2007-0105,2006/07,Liga,,14,2006-12-29,,Esteghlal Ahvaz,Fajr Sepasi,1,0,,,,,,,ogol,ogol:746993,,data do transfermarkt (o ogol dá 2006-12-30)
+2007-0106,2006/07,Liga,,14,2006-12-29,,Persepolis,Rah Ahan,1,2,,,,,,,ogol,ogol:746994,,data do transfermarkt (o ogol dá 2006-12-30)
+2007-0107,2006/07,Liga,,14,2006-12-30,,Aboomoslem,Malavan,3,2,,,,,,,ogol,ogol:746995,,
+2007-0108,2006/07,Liga,,14,2006-12-30,,Pas Tehran,Zob Ahan,1,1,,,,,,,ogol,ogol:746996,,
+2007-0109,2006/07,Liga,,14,2006-12-31,,Saipa,Esteghlal,3,1,,,,,,,ogol,ogol:746997,,data do transfermarkt (o ogol dá 2006-12-30)
+2007-0110,2006/07,Liga,,14,2006-12-31,,Paykan,Mes Kerman,4,2,,,,,,,ogol,ogol:746998,,data do transfermarkt (o ogol dá 2006-12-30)
+2007-0111,2006/07,Liga,,14,2006-12-31,,Sepahan,Foolad,2,1,,,,,,,ogol,ogol:746999,,data do transfermarkt (o ogol dá 2006-12-30)
+2007-0112,2006/07,Liga,,15,2007-01-04,,Zob Ahan,Persepolis,2,3,,,,,,,ogol,ogol:747000,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0113,2006/07,Liga,,15,2007-01-04,,Rah Ahan,Aboomoslem,0,0,,,,,,,ogol,ogol:747001,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0114,2006/07,Liga,,15,2007-01-05,,Esteghlal,Pas Tehran,2,1,,,,,,,ogol,ogol:747002,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0115,2006/07,Liga,,15,2007-01-05,,Mes Kerman,Saipa,2,2,,,,,,,ogol,ogol:747003,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0116,2006/07,Liga,,15,2007-01-05,,Malavan,Bargh Shiraz,2,1,,,,,,,ogol,ogol:747004,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0117,2006/07,Liga,,15,2007-01-05,,Fajr Sepasi,Paykan,1,0,,,,,,,ogol,ogol:747005,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0118,2006/07,Liga,,15,2007-01-05,,Saba Battery,Sepahan,0,0,,,,,,,ogol,ogol:747006,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0119,2006/07,Liga,,15,2007-01-06,,Foolad,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747007,,data do transfermarkt (o ogol dá 2006-01-05)
+2007-0120,2006/07,Liga,,13,2007-01-08,,Zob Ahan,Rah Ahan,4,3,,,,,,,ogol,ogol:746991,,data do transfermarkt (o ogol dá 2006-12-18)
 2007-0121,2006/07,Liga,,16,2007-01-25,,Persepolis,Aboomoslem,3,4,,,,,,,ogol,ogol:747008,,data do transfermarkt (o ogol dá 2006-01-26)
 2007-0122,2006/07,Liga,,16,2007-01-26,,Mes Kerman,Pas Tehran,0,1,,,,,,,ogol,ogol:747009,,data do transfermarkt (o ogol dá 2006-01-26)
 2007-0123,2006/07,Liga,,16,2007-01-26,,Malavan,Sepahan,0,2,,,,,,,ogol,ogol:747010,,data do transfermarkt (o ogol dá 2006-01-26)
@@ -1776,81 +1776,81 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0155,2006/07,Liga,,20,2007-02-23,,Bargh Shiraz,Sepahan,2,1,,,,,,,ogol,ogol:747042,,
 2007-0156,2006/07,Liga,,20,2007-02-23,,Rah Ahan,Saipa,0,0,,,,,,,ogol,ogol:747043,,
 2007-0157,2006/07,Liga,,20,2007-02-23,,Saba Battery,Esteghlal,2,3,,,,,,,ogol,ogol:747044,,
-2007-0158,2006/07,Liga,,20,2007-02-23,,Malavan,Pas Tehran,2,2,,,,,,,ogol,ogol:747046,,
-2007-0159,2006/07,Liga,,20,2007-02-23,,Aboomoslem,Esteghlal Ahvaz,3,4,,,,,,,ogol,ogol:747047,,
-2007-0160,2006/07,Liga,,20,2007-02-25,,Persepolis,Paykan,3,4,,,,,,,ogol,ogol:747045,,data do transfermarkt (o ogol dá 2007-02-23)
-2007-0161,2006/07,Liga,,21,2007-02-28,,Zob Ahan,Sepahan,2,1,,,,,,,ogol,ogol:747048,,data do transfermarkt (o ogol dá 2007-03-02)
-2007-0162,2006/07,Liga,,21,2007-03-02,,Pas Tehran,Rah Ahan,2,2,,,,,,,ogol,ogol:747049,,
-2007-0163,2006/07,Liga,,21,2007-03-02,,Esteghlal Ahvaz,Bargh Shiraz,0,0,,,,,,,ogol,ogol:747050,,
-2007-0164,2006/07,Liga,,21,2007-03-02,,Fajr Sepasi,Foolad,0,0,,,,,,,ogol,ogol:747051,,
-2007-0165,2006/07,Liga,,21,2007-03-02,,Paykan,Aboomoslem,2,2,,,,,,,ogol,ogol:747052,,
-2007-0166,2006/07,Liga,,21,2007-03-02,,Mes Kerman,Saba Battery,2,3,,,,,,,ogol,ogol:747053,,
-2007-0167,2006/07,Liga,,21,2007-03-02,,Saipa,Persepolis,2,2,,,,,,,ogol,ogol:747054,,
-2007-0168,2006/07,Liga,,21,2007-03-02,,Esteghlal,Malavan,2,1,,,,,,,ogol,ogol:747055,,
-2007-0169,2006/07,Liga,,22,2007-03-08,,Foolad,Zob Ahan,1,1,,,,,,,ogol,ogol:747056,,
-2007-0170,2006/07,Liga,,22,2007-03-08,,Bargh Shiraz,Paykan,2,1,,,,,,,ogol,ogol:747057,,
-2007-0171,2006/07,Liga,,22,2007-03-08,,Saba Battery,Fajr Sepasi,0,1,,,,,,,ogol,ogol:747058,,
-2007-0172,2006/07,Liga,,22,2007-03-08,,Rah Ahan,Esteghlal,1,2,,,,,,,ogol,ogol:747060,,
-2007-0173,2006/07,Liga,,22,2007-03-08,,Malavan,Mes Kerman,2,1,,,,,,,ogol,ogol:747061,,
-2007-0174,2006/07,Liga,,22,2007-03-08,,Persepolis,Pas Tehran,1,1,,,,,,,ogol,ogol:747062,,
-2007-0175,2006/07,Liga,,22,2007-03-08,,Sepahan,Esteghlal Ahvaz,4,0,,,,,,,ogol,ogol:747063,,
-2007-0176,2006/07,Liga,,22,2007-03-11,,Aboomoslem,Saipa,1,1,,,,,,,ogol,ogol:747059,,data do transfermarkt (o ogol dá 2007-03-08)
-2007-0177,2006/07,Liga,,23,2007-03-29,,Saipa,Bargh Shiraz,1,1,,,,,,,ogol,ogol:747064,,
-2007-0178,2006/07,Liga,,23,2007-03-29,,Mes Kerman,Rah Ahan,1,1,,,,,,,ogol,ogol:747065,,
-2007-0179,2006/07,Liga,,23,2007-03-29,,Fajr Sepasi,Malavan,2,0,,,,,,,ogol,ogol:747066,,
-2007-0180,2006/07,Liga,,23,2007-03-29,,Paykan,Sepahan,0,4,,,,,,,ogol,ogol:747067,,
-2007-0181,2006/07,Liga,,23,2007-03-29,,Foolad,Saba Battery,0,1,,,,,,,ogol,ogol:747068,,
-2007-0182,2006/07,Liga,,23,2007-03-30,,Pas Tehran,Aboomoslem,1,1,,,,,,,ogol,ogol:747069,,data do transfermarkt (o ogol dá 2007-03-29)
-2007-0183,2006/07,Liga,,23,2007-03-30,,Zob Ahan,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747070,,data do transfermarkt (o ogol dá 2007-03-29)
-2007-0184,2006/07,Liga,,23,2007-03-30,,Esteghlal,Persepolis,1,1,,,,,,,ogol,ogol:747071,,data do transfermarkt (o ogol dá 2007-03-29)
-2007-0185,2006/07,Liga,,24,2007-04-04,,Sepahan,Saipa,1,0,,,,,,,ogol,ogol:747072,,data do transfermarkt (o ogol dá 2007-04-06)
-2007-0186,2006/07,Liga,,24,2007-04-04,,Bargh Shiraz,Pas Tehran,1,0,,,,,,,ogol,ogol:747073,,data do transfermarkt (o ogol dá 2007-04-06)
-2007-0187,2006/07,Liga,,24,2007-04-04,,Esteghlal Ahvaz,Paykan,1,0,,,,,,,ogol,ogol:747074,,data do transfermarkt (o ogol dá 2007-04-06)
-2007-0188,2006/07,Liga,,24,2007-04-04,,Aboomoslem,Esteghlal,1,1,,,,,,,ogol,ogol:747075,,data do transfermarkt (o ogol dá 2007-04-06)
-2007-0189,2006/07,Liga,,24,2007-04-06,,Saba Battery,Zob Ahan,1,2,,,,,,,ogol,ogol:747076,,
-2007-0190,2006/07,Liga,,24,2007-04-06,,Rah Ahan,Fajr Sepasi,1,1,,,,,,,ogol,ogol:747077,,
-2007-0191,2006/07,Liga,,24,2007-04-06,,Malavan,Foolad,1,1,,,,,,,ogol,ogol:747078,,
-2007-0192,2006/07,Liga,,24,2007-04-06,,Persepolis,Mes Kerman,4,1,,,,,,,ogol,ogol:747079,,
-2007-0193,2006/07,Liga,,25,2007-04-12,,Saba Battery,Malavan,1,0,,,,,,,ogol,ogol:747080,,data do transfermarkt (o ogol dá 2007-04-13)
-2007-0194,2006/07,Liga,,25,2007-04-13,,Saipa,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747081,,
-2007-0195,2006/07,Liga,,25,2007-04-13,,Mes Kerman,Aboomoslem,0,0,,,,,,,ogol,ogol:747082,,
-2007-0196,2006/07,Liga,,25,2007-04-13,,Zob Ahan,Paykan,2,2,,,,,,,ogol,ogol:747083,,
-2007-0197,2006/07,Liga,,25,2007-04-13,,Foolad,Rah Ahan,3,1,,,,,,,ogol,ogol:747084,,
-2007-0198,2006/07,Liga,,25,2007-04-13,,Esteghlal,Bargh Shiraz,3,0,,,,,,,ogol,ogol:747085,,
-2007-0199,2006/07,Liga,,25,2007-04-15,,Fajr Sepasi,Persepolis,1,1,,,,,,,ogol,ogol:747086,,data do transfermarkt (o ogol dá 2007-04-13)
-2007-0200,2006/07,Liga,,25,2007-04-15,,Pas Tehran,Sepahan,0,0,,,,,,,ogol,ogol:747087,,data do transfermarkt (o ogol dá 2007-04-13)
-2007-0201,2006/07,Liga,,26,2007-04-20,,Rah Ahan,Saba Battery,0,0,,,,,,,ogol,ogol:747088,,
-2007-0202,2006/07,Liga,,26,2007-04-20,,Sepahan,Esteghlal,1,0,,,,,,,ogol,ogol:747089,,
-2007-0203,2006/07,Liga,,26,2007-04-20,,Malavan,Zob Ahan,1,0,,,,,,,ogol,ogol:747090,,
-2007-0204,2006/07,Liga,,26,2007-04-20,,Aboomoslem,Fajr Sepasi,1,0,,,,,,,ogol,ogol:747091,,
-2007-0205,2006/07,Liga,,26,2007-04-20,,Bargh Shiraz,Mes Kerman,1,4,,,,,,,ogol,ogol:747092,,
-2007-0206,2006/07,Liga,,26,2007-04-22,,Esteghlal Ahvaz,Pas Tehran,3,1,,,,,,,ogol,ogol:747093,,data do transfermarkt (o ogol dá 2007-04-20)
-2007-0207,2006/07,Liga,,26,2007-04-22,,Persepolis,Foolad,2,1,,,,,,,ogol,ogol:747094,,data do transfermarkt (o ogol dá 2007-04-20)
-2007-0208,2006/07,Liga,,26,2007-04-22,,Paykan,Saipa,2,0,,,,,,,ogol,ogol:747095,,data do transfermarkt (o ogol dá 2007-04-20)
-2007-0209,2006/07,Liga,,27,2007-04-27,,Zob Ahan,Saipa,0,2,,,,,,,ogol,ogol:747096,,
-2007-0210,2006/07,Liga,,27,2007-04-27,,Pas Tehran,Paykan,3,0,,,,,,,ogol,ogol:747097,,
-2007-0211,2006/07,Liga,,27,2007-04-27,,Malavan,Rah Ahan,2,1,,,,,,,ogol,ogol:747098,,
-2007-0212,2006/07,Liga,,27,2007-04-27,,Foolad,Aboomoslem,1,0,,,,,,,ogol,ogol:747099,,
-2007-0213,2006/07,Liga,,27,2007-04-27,,Fajr Sepasi,Bargh Shiraz,1,3,,,,,,,ogol,ogol:747100,,
-2007-0214,2006/07,Liga,,27,2007-04-27,,Esteghlal,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:747101,,
-2007-0215,2006/07,Liga,,27,2007-04-29,,Mes Kerman,Sepahan,2,1,,,,,,,ogol,ogol:747102,,data do transfermarkt (o ogol dá 2007-04-27)
-2007-0216,2006/07,Liga,,27,2007-04-29,,Saba Battery,Persepolis,0,1,,,,,,,ogol,ogol:747103,,data do transfermarkt (o ogol dá 2007-04-27)
+2007-0158,2006/07,Liga,,20,2007-02-25,,Persepolis,Paykan,3,4,,,,,,,ogol,ogol:747045,,data do transfermarkt (o ogol dá 2007-02-23)
+2007-0159,2006/07,Liga,,21,2007-02-28,,Zob Ahan,Sepahan,2,1,,,,,,,ogol,ogol:747048,,data do transfermarkt (o ogol dá 2007-03-02)
+2007-0160,2006/07,Liga,,21,2007-03-02,,Pas Tehran,Rah Ahan,2,2,,,,,,,ogol,ogol:747049,,
+2007-0161,2006/07,Liga,,21,2007-03-02,,Esteghlal Ahvaz,Bargh Shiraz,0,0,,,,,,,ogol,ogol:747050,,
+2007-0162,2006/07,Liga,,21,2007-03-02,,Fajr Sepasi,Foolad,0,0,,,,,,,ogol,ogol:747051,,
+2007-0163,2006/07,Liga,,21,2007-03-02,,Paykan,Aboomoslem,2,2,,,,,,,ogol,ogol:747052,,
+2007-0164,2006/07,Liga,,21,2007-03-02,,Mes Kerman,Saba Battery,2,3,,,,,,,ogol,ogol:747053,,
+2007-0165,2006/07,Liga,,21,2007-03-02,,Saipa,Persepolis,2,2,,,,,,,ogol,ogol:747054,,
+2007-0166,2006/07,Liga,,20,2007-03-06,,Malavan,Pas Tehran,2,2,,,,,,,ogol,ogol:747046,,data do transfermarkt (o ogol dá 2007-02-23)
+2007-0167,2006/07,Liga,,20,2007-03-06,,Aboomoslem,Esteghlal Ahvaz,3,4,,,,,,,ogol,ogol:747047,,data do transfermarkt (o ogol dá 2007-02-23)
+2007-0168,2006/07,Liga,,22,2007-03-08,,Foolad,Zob Ahan,1,1,,,,,,,ogol,ogol:747056,,
+2007-0169,2006/07,Liga,,22,2007-03-08,,Bargh Shiraz,Paykan,2,1,,,,,,,ogol,ogol:747057,,
+2007-0170,2006/07,Liga,,22,2007-03-08,,Saba Battery,Fajr Sepasi,0,1,,,,,,,ogol,ogol:747058,,
+2007-0171,2006/07,Liga,,21,2007-03-11,,Esteghlal,Malavan,2,1,,,,,,,ogol,ogol:747055,,data do transfermarkt (o ogol dá 2007-03-02)
+2007-0172,2006/07,Liga,,22,2007-03-11,,Aboomoslem,Saipa,1,1,,,,,,,ogol,ogol:747059,,data do transfermarkt (o ogol dá 2007-03-08)
+2007-0173,2006/07,Liga,,22,2007-03-16,,Rah Ahan,Esteghlal,1,2,,,,,,,ogol,ogol:747060,,data do transfermarkt (o ogol dá 2007-03-08)
+2007-0174,2006/07,Liga,,22,2007-03-16,,Malavan,Mes Kerman,2,1,,,,,,,ogol,ogol:747061,,data do transfermarkt (o ogol dá 2007-03-08)
+2007-0175,2006/07,Liga,,23,2007-03-16,,Saipa,Bargh Shiraz,1,1,,,,,,,ogol,ogol:747064,,data do transfermarkt (o ogol dá 2007-03-29)
+2007-0176,2006/07,Liga,,22,2007-03-19,,Persepolis,Pas Tehran,1,1,,,,,,,ogol,ogol:747062,,data do transfermarkt (o ogol dá 2007-03-08)
+2007-0177,2006/07,Liga,,23,2007-03-29,,Mes Kerman,Rah Ahan,1,1,,,,,,,ogol,ogol:747065,,
+2007-0178,2006/07,Liga,,23,2007-03-29,,Fajr Sepasi,Malavan,2,0,,,,,,,ogol,ogol:747066,,
+2007-0179,2006/07,Liga,,23,2007-03-29,,Paykan,Sepahan,0,4,,,,,,,ogol,ogol:747067,,
+2007-0180,2006/07,Liga,,23,2007-03-29,,Foolad,Saba Battery,0,1,,,,,,,ogol,ogol:747068,,
+2007-0181,2006/07,Liga,,23,2007-03-30,,Pas Tehran,Aboomoslem,1,1,,,,,,,ogol,ogol:747069,,data do transfermarkt (o ogol dá 2007-03-29)
+2007-0182,2006/07,Liga,,23,2007-03-30,,Zob Ahan,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747070,,data do transfermarkt (o ogol dá 2007-03-29)
+2007-0183,2006/07,Liga,,23,2007-03-30,,Esteghlal,Persepolis,1,1,,,,,,,ogol,ogol:747071,,data do transfermarkt (o ogol dá 2007-03-29)
+2007-0184,2006/07,Liga,,24,2007-04-04,,Sepahan,Saipa,1,0,,,,,,,ogol,ogol:747072,,data do transfermarkt (o ogol dá 2007-04-06)
+2007-0185,2006/07,Liga,,24,2007-04-04,,Bargh Shiraz,Pas Tehran,1,0,,,,,,,ogol,ogol:747073,,data do transfermarkt (o ogol dá 2007-04-06)
+2007-0186,2006/07,Liga,,24,2007-04-04,,Esteghlal Ahvaz,Paykan,1,0,,,,,,,ogol,ogol:747074,,data do transfermarkt (o ogol dá 2007-04-06)
+2007-0187,2006/07,Liga,,24,2007-04-04,,Aboomoslem,Esteghlal,1,1,,,,,,,ogol,ogol:747075,,data do transfermarkt (o ogol dá 2007-04-06)
+2007-0188,2006/07,Liga,,24,2007-04-06,,Saba Battery,Zob Ahan,1,2,,,,,,,ogol,ogol:747076,,
+2007-0189,2006/07,Liga,,24,2007-04-06,,Rah Ahan,Fajr Sepasi,1,1,,,,,,,ogol,ogol:747077,,
+2007-0190,2006/07,Liga,,24,2007-04-06,,Malavan,Foolad,1,1,,,,,,,ogol,ogol:747078,,
+2007-0191,2006/07,Liga,,24,2007-04-06,,Persepolis,Mes Kerman,4,1,,,,,,,ogol,ogol:747079,,
+2007-0192,2006/07,Liga,,25,2007-04-12,,Saba Battery,Malavan,1,0,,,,,,,ogol,ogol:747080,,data do transfermarkt (o ogol dá 2007-04-13)
+2007-0193,2006/07,Liga,,25,2007-04-13,,Saipa,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747081,,
+2007-0194,2006/07,Liga,,25,2007-04-13,,Mes Kerman,Aboomoslem,0,0,,,,,,,ogol,ogol:747082,,
+2007-0195,2006/07,Liga,,25,2007-04-13,,Zob Ahan,Paykan,2,2,,,,,,,ogol,ogol:747083,,
+2007-0196,2006/07,Liga,,25,2007-04-13,,Foolad,Rah Ahan,3,1,,,,,,,ogol,ogol:747084,,
+2007-0197,2006/07,Liga,,25,2007-04-13,,Esteghlal,Bargh Shiraz,3,0,,,,,,,ogol,ogol:747085,,
+2007-0198,2006/07,Liga,,25,2007-04-15,,Fajr Sepasi,Persepolis,1,1,,,,,,,ogol,ogol:747086,,data do transfermarkt (o ogol dá 2007-04-13)
+2007-0199,2006/07,Liga,,25,2007-04-15,,Pas Tehran,Sepahan,0,0,,,,,,,ogol,ogol:747087,,data do transfermarkt (o ogol dá 2007-04-13)
+2007-0200,2006/07,Liga,,26,2007-04-20,,Rah Ahan,Saba Battery,0,0,,,,,,,ogol,ogol:747088,,
+2007-0201,2006/07,Liga,,26,2007-04-20,,Sepahan,Esteghlal,1,0,,,,,,,ogol,ogol:747089,,
+2007-0202,2006/07,Liga,,26,2007-04-20,,Malavan,Zob Ahan,1,0,,,,,,,ogol,ogol:747090,,
+2007-0203,2006/07,Liga,,26,2007-04-20,,Aboomoslem,Fajr Sepasi,1,0,,,,,,,ogol,ogol:747091,,
+2007-0204,2006/07,Liga,,26,2007-04-20,,Bargh Shiraz,Mes Kerman,1,4,,,,,,,ogol,ogol:747092,,
+2007-0205,2006/07,Liga,,26,2007-04-22,,Esteghlal Ahvaz,Pas Tehran,3,1,,,,,,,ogol,ogol:747093,,data do transfermarkt (o ogol dá 2007-04-20)
+2007-0206,2006/07,Liga,,26,2007-04-22,,Persepolis,Foolad,2,1,,,,,,,ogol,ogol:747094,,data do transfermarkt (o ogol dá 2007-04-20)
+2007-0207,2006/07,Liga,,26,2007-04-22,,Paykan,Saipa,2,0,,,,,,,ogol,ogol:747095,,data do transfermarkt (o ogol dá 2007-04-20)
+2007-0208,2006/07,Liga,,27,2007-04-27,,Zob Ahan,Saipa,0,2,,,,,,,ogol,ogol:747096,,
+2007-0209,2006/07,Liga,,27,2007-04-27,,Pas Tehran,Paykan,3,0,,,,,,,ogol,ogol:747097,,
+2007-0210,2006/07,Liga,,27,2007-04-27,,Malavan,Rah Ahan,2,1,,,,,,,ogol,ogol:747098,,
+2007-0211,2006/07,Liga,,27,2007-04-27,,Foolad,Aboomoslem,1,0,,,,,,,ogol,ogol:747099,,
+2007-0212,2006/07,Liga,,27,2007-04-27,,Fajr Sepasi,Bargh Shiraz,1,3,,,,,,,ogol,ogol:747100,,
+2007-0213,2006/07,Liga,,27,2007-04-27,,Esteghlal,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:747101,,
+2007-0214,2006/07,Liga,,27,2007-04-29,,Mes Kerman,Sepahan,2,1,,,,,,,ogol,ogol:747102,,data do transfermarkt (o ogol dá 2007-04-27)
+2007-0215,2006/07,Liga,,27,2007-04-29,,Saba Battery,Persepolis,0,1,,,,,,,ogol,ogol:747103,,data do transfermarkt (o ogol dá 2007-04-27)
+2007-0216,2006/07,Liga,,22,2007-05-04,,Sepahan,Esteghlal Ahvaz,4,0,,,,,,,ogol,ogol:747063,,data do transfermarkt (o ogol dá 2007-03-08)
 2007-0217,2006/07,Liga,,28,2007-05-04,,Rah Ahan,Zob Ahan,1,2,,,,,,,ogol,ogol:747104,,
 2007-0218,2006/07,Liga,,28,2007-05-04,,Aboomoslem,Saba Battery,2,0,,,,,,,ogol,ogol:747105,,
 2007-0219,2006/07,Liga,,28,2007-05-04,,Bargh Shiraz,Foolad,2,4,,,,,,,ogol,ogol:747106,,
 2007-0220,2006/07,Liga,,28,2007-05-04,,Persepolis,Malavan,1,0,,,,,,,ogol,ogol:747107,,
-2007-0221,2006/07,Liga,,28,2007-05-04,,Sepahan,Fajr Sepasi,1,2,,,,,,,ogol,ogol:747108,,
-2007-0222,2006/07,Liga,,28,2007-05-04,,Esteghlal Ahvaz,Mes Kerman,1,1,,,,,,,ogol,ogol:747109,,
-2007-0223,2006/07,Liga,,28,2007-05-04,,Paykan,Esteghlal,2,1,,,,,,,ogol,ogol:747110,,
-2007-0224,2006/07,Liga,,28,2007-05-04,,Saipa,Pas Tehran,1,1,,,,,,,ogol,ogol:747111,,
-2007-0225,2006/07,Liga,,29,2007-05-18,,Zob Ahan,Pas Tehran,3,2,,,,,,,ogol,ogol:747112,,
-2007-0226,2006/07,Liga,,29,2007-05-18,,Rah Ahan,Persepolis,1,2,,,,,,,ogol,ogol:747113,,
-2007-0227,2006/07,Liga,,29,2007-05-18,,Malavan,Aboomoslem,0,0,,,,,,,ogol,ogol:747114,,
-2007-0228,2006/07,Liga,,29,2007-05-18,,Saba Battery,Bargh Shiraz,3,0,,,,,,,ogol,ogol:747115,,
-2007-0229,2006/07,Liga,,29,2007-05-18,,Mes Kerman,Paykan,1,1,,,,,,,ogol,ogol:747116,,
-2007-0230,2006/07,Liga,,29,2007-05-18,,Foolad,Sepahan,0,0,,,,,,,ogol,ogol:747119,,
-2007-0231,2006/07,Liga,,29,2007-05-20,,Fajr Sepasi,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747117,,data do transfermarkt (o ogol dá 2007-05-18)
-2007-0232,2006/07,Liga,,29,2007-05-20,,Esteghlal,Saipa,1,2,,,,,,,ogol,ogol:747118,,data do transfermarkt (o ogol dá 2007-05-18)
+2007-0221,2006/07,Liga,,28,2007-05-14,,Sepahan,Fajr Sepasi,1,2,,,,,,,ogol,ogol:747108,,data do transfermarkt (o ogol dá 2007-05-04)
+2007-0222,2006/07,Liga,,29,2007-05-18,,Zob Ahan,Pas Tehran,3,2,,,,,,,ogol,ogol:747112,,
+2007-0223,2006/07,Liga,,29,2007-05-18,,Rah Ahan,Persepolis,1,2,,,,,,,ogol,ogol:747113,,
+2007-0224,2006/07,Liga,,29,2007-05-18,,Malavan,Aboomoslem,0,0,,,,,,,ogol,ogol:747114,,
+2007-0225,2006/07,Liga,,29,2007-05-18,,Saba Battery,Bargh Shiraz,3,0,,,,,,,ogol,ogol:747115,,
+2007-0226,2006/07,Liga,,29,2007-05-18,,Mes Kerman,Paykan,1,1,,,,,,,ogol,ogol:747116,,
+2007-0227,2006/07,Liga,,29,2007-05-20,,Fajr Sepasi,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:747117,,data do transfermarkt (o ogol dá 2007-05-18)
+2007-0228,2006/07,Liga,,29,2007-05-20,,Esteghlal,Saipa,1,2,,,,,,,ogol,ogol:747118,,data do transfermarkt (o ogol dá 2007-05-18)
+2007-0229,2006/07,Liga,,28,2007-05-24,,Esteghlal Ahvaz,Mes Kerman,1,1,,,,,,,ogol,ogol:747109,,data do transfermarkt (o ogol dá 2007-05-04)
+2007-0230,2006/07,Liga,,28,2007-05-24,,Paykan,Esteghlal,2,1,,,,,,,ogol,ogol:747110,,data do transfermarkt (o ogol dá 2007-05-04)
+2007-0231,2006/07,Liga,,28,2007-05-24,,Saipa,Pas Tehran,1,1,,,,,,,ogol,ogol:747111,,data do transfermarkt (o ogol dá 2007-05-04)
+2007-0232,2006/07,Liga,,29,2007-05-25,,Foolad,Sepahan,0,0,,,,,,,ogol,ogol:747119,,data do transfermarkt (o ogol dá 2007-05-18)
 2007-0233,2006/07,Liga,,30,2007-05-25,,Aboomoslem,Rah Ahan,1,3,,,,,,,ogol,ogol:747120,,data do transfermarkt (o ogol dá 2007-05-28)
 2007-0234,2006/07,Liga,,30,2007-05-27,,Persepolis,Zob Ahan,3,1,,,,,,,ogol,ogol:747121,,data do transfermarkt (o ogol dá 2007-05-28)
 2007-0235,2006/07,Liga,,30,2007-05-28,,Sepahan,Saba Battery,3,2,,,,,,,ogol,ogol:747122,,
@@ -1906,184 +1906,184 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0045,2007/08,Liga,,5,2007-09-16,,Rah Ahan,Persepolis,0,0,,,,,,,ogol,ogol:744288,,data do transfermarkt (o ogol dá 2007-09-13)
 2008-0046,2007/08,Liga,,6,2007-09-20,,Saba Battery,Zob Ahan,1,0,,,,,,,ogol,ogol:744289,,
 2008-0047,2007/08,Liga,,6,2007-09-20,,Bargh Shiraz,Esteghlal,1,1,,,,,,,ogol,ogol:744290,,
-2008-0048,2007/08,Liga,,6,2007-09-20,,Sepahan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744297,,
-2008-0049,2007/08,Liga,,6,2007-09-21,,Sanat Naft,Mes Kerman,1,2,,,,,,,ogol,ogol:744291,,data do transfermarkt (o ogol dá 2007-09-20)
-2008-0050,2007/08,Liga,,6,2007-09-21,,Saipa,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744292,,data do transfermarkt (o ogol dá 2007-09-20)
-2008-0051,2007/08,Liga,,6,2007-09-21,,Damash Gilan,Rah Ahan,0,0,,,,,,,ogol,ogol:744293,,data do transfermarkt (o ogol dá 2007-09-20)
-2008-0052,2007/08,Liga,,6,2007-09-21,,Shirin Faraz,Malavan,2,1,,,,,,,ogol,ogol:744294,,data do transfermarkt (o ogol dá 2007-09-20)
-2008-0053,2007/08,Liga,,6,2007-09-21,,Aboomoslem,Paykan,0,0,,,,,,,ogol,ogol:744295,,data do transfermarkt (o ogol dá 2007-09-20)
-2008-0054,2007/08,Liga,,6,2007-09-21,,Persepolis,Fajr Sepasi,3,3,,,,,,,ogol,ogol:744296,,data do transfermarkt (o ogol dá 2007-09-20)
-2008-0055,2007/08,Liga,,7,2007-09-27,,Pas Hamedan,Persepolis,1,2,,,,,,,ogol,ogol:744298,,
-2008-0056,2007/08,Liga,,7,2007-09-27,,Zob Ahan,Sepahan,1,0,,,,,,,ogol,ogol:744306,,
-2008-0057,2007/08,Liga,,7,2007-09-28,,Paykan,Sanat Naft,0,0,,,,,,,ogol,ogol:744299,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0058,2007/08,Liga,,7,2007-09-28,,Esteghlal,Saba Battery,1,1,,,,,,,ogol,ogol:744300,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0059,2007/08,Liga,,7,2007-09-28,,Esteghlal Ahvaz,Bargh Shiraz,2,0,,,,,,,ogol,ogol:744301,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0060,2007/08,Liga,,7,2007-09-28,,Fajr Sepasi,Damash Gilan,2,0,,,,,,,ogol,ogol:744302,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0061,2007/08,Liga,,7,2007-09-28,,Malavan,Saipa,1,2,,,,,,,ogol,ogol:744303,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0062,2007/08,Liga,,7,2007-09-28,,Rah Ahan,Aboomoslem,2,0,,,,,,,ogol,ogol:744304,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0063,2007/08,Liga,,7,2007-09-28,,Mes Kerman,Shirin Faraz,1,2,,,,,,,ogol,ogol:744305,,data do transfermarkt (o ogol dá 2007-09-27)
-2008-0064,2007/08,Liga,,8,2007-10-04,,Saipa,Mes Kerman,0,0,,,,,,,ogol,ogol:744315,,
-2008-0065,2007/08,Liga,,8,2007-10-05,,Sanat Naft,Shirin Faraz,2,1,,,,,,,ogol,ogol:744307,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0066,2007/08,Liga,,8,2007-10-05,,Persepolis,Zob Ahan,2,1,,,,,,,ogol,ogol:744308,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0067,2007/08,Liga,,8,2007-10-05,,Saba Battery,Esteghlal Ahvaz,2,2,,,,,,,ogol,ogol:744309,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0068,2007/08,Liga,,8,2007-10-05,,Damash Gilan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744310,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0069,2007/08,Liga,,8,2007-10-05,,Bargh Shiraz,Malavan,0,2,,,,,,,ogol,ogol:744311,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0070,2007/08,Liga,,8,2007-10-05,,Aboomoslem,Fajr Sepasi,3,1,,,,,,,ogol,ogol:744312,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0071,2007/08,Liga,,8,2007-10-05,,Paykan,Rah Ahan,2,2,,,,,,,ogol,ogol:744313,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0072,2007/08,Liga,,8,2007-10-07,,Sepahan,Esteghlal,2,1,,,,,,,ogol,ogol:744314,,data do transfermarkt (o ogol dá 2007-10-04)
-2008-0073,2007/08,Liga,,9,2007-10-13,,Esteghlal Ahvaz,Sepahan,3,2,,,,,,,ogol,ogol:744316,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0074,2007/08,Liga,,9,2007-10-13,,Zob Ahan,Damash Gilan,2,2,,,,,,,ogol,ogol:744317,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0075,2007/08,Liga,,9,2007-10-13,,Malavan,Saba Battery,1,1,,,,,,,ogol,ogol:744318,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0076,2007/08,Liga,,9,2007-10-13,,Pas Hamedan,Aboomoslem,3,0,,,,,,,ogol,ogol:744319,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0077,2007/08,Liga,,9,2007-10-13,,Mes Kerman,Bargh Shiraz,1,3,,,,,,,ogol,ogol:744320,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0078,2007/08,Liga,,9,2007-10-13,,Fajr Sepasi,Paykan,1,1,,,,,,,ogol,ogol:744321,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0079,2007/08,Liga,,9,2007-10-13,,Shirin Faraz,Saipa,1,1,,,,,,,ogol,ogol:744322,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0080,2007/08,Liga,,9,2007-10-14,,Esteghlal,Persepolis,1,1,,,,,,,ogol,ogol:744323,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0081,2007/08,Liga,,9,2007-10-14,,Rah Ahan,Sanat Naft,1,1,,,,,,,ogol,ogol:744324,,data do transfermarkt (o ogol dá 2007-10-11)
-2008-0082,2007/08,Liga,,10,2007-10-18,,Sepahan,Malavan,3,2,,,,,,,ogol,ogol:744325,,
-2008-0083,2007/08,Liga,,10,2007-10-18,,Paykan,Pas Hamedan,2,1,,,,,,,ogol,ogol:744326,,
-2008-0084,2007/08,Liga,,10,2007-10-18,,Saba Battery,Mes Kerman,0,1,,,,,,,ogol,ogol:744327,,
-2008-0085,2007/08,Liga,,10,2007-10-19,,Damash Gilan,Esteghlal,0,1,,,,,,,ogol,ogol:744328,,data do transfermarkt (o ogol dá 2007-10-18)
-2008-0086,2007/08,Liga,,10,2007-10-19,,Aboomoslem,Zob Ahan,3,2,,,,,,,ogol,ogol:744329,,data do transfermarkt (o ogol dá 2007-10-18)
-2008-0087,2007/08,Liga,,10,2007-10-19,,Bargh Shiraz,Shirin Faraz,1,0,,,,,,,ogol,ogol:744330,,data do transfermarkt (o ogol dá 2007-10-18)
-2008-0088,2007/08,Liga,,10,2007-10-19,,Rah Ahan,Fajr Sepasi,1,1,,,,,,,ogol,ogol:744331,,data do transfermarkt (o ogol dá 2007-10-18)
-2008-0089,2007/08,Liga,,10,2007-10-19,,Sanat Naft,Saipa,2,0,,,,,,,ogol,ogol:744332,,data do transfermarkt (o ogol dá 2007-10-18)
-2008-0090,2007/08,Liga,,10,2007-10-19,,Persepolis,Esteghlal Ahvaz,3,2,,,,,,,ogol,ogol:744333,,data do transfermarkt (o ogol dá 2007-10-18)
-2008-0091,2007/08,Liga,,11,2007-10-25,,Malavan,Persepolis,1,1,,,,,,,ogol,ogol:744334,,
-2008-0092,2007/08,Liga,,11,2007-10-25,,Esteghlal Ahvaz,Damash Gilan,3,2,,,,,,,ogol,ogol:744335,,
-2008-0093,2007/08,Liga,,11,2007-10-25,,Mes Kerman,Sepahan,1,1,,,,,,,ogol,ogol:744342,,
-2008-0094,2007/08,Liga,,11,2007-10-26,,Zob Ahan,Paykan,1,0,,,,,,,ogol,ogol:744336,,data do transfermarkt (o ogol dá 2007-10-25)
-2008-0095,2007/08,Liga,,11,2007-10-26,,Shirin Faraz,Saba Battery,1,1,,,,,,,ogol,ogol:744337,,data do transfermarkt (o ogol dá 2007-10-25)
-2008-0096,2007/08,Liga,,11,2007-10-26,,Pas Hamedan,Rah Ahan,3,2,,,,,,,ogol,ogol:744338,,data do transfermarkt (o ogol dá 2007-10-25)
-2008-0097,2007/08,Liga,,11,2007-10-26,,Esteghlal,Aboomoslem,1,1,,,,,,,ogol,ogol:744339,,data do transfermarkt (o ogol dá 2007-10-25)
-2008-0098,2007/08,Liga,,11,2007-10-26,,Fajr Sepasi,Sanat Naft,2,0,,,,,,,ogol,ogol:744340,,data do transfermarkt (o ogol dá 2007-10-25)
-2008-0099,2007/08,Liga,,11,2007-10-28,,Saipa,Bargh Shiraz,0,1,,,,,,,ogol,ogol:744341,,data do transfermarkt (o ogol dá 2007-10-25)
-2008-0100,2007/08,Liga,,12,2007-10-31,,Paykan,Esteghlal,3,2,,,,,,,ogol,ogol:744343,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0101,2007/08,Liga,,12,2007-11-01,,Sepahan,Shirin Faraz,1,0,,,,,,,ogol,ogol:744344,,
-2008-0102,2007/08,Liga,,12,2007-11-02,,Saba Battery,Saipa,2,1,,,,,,,ogol,ogol:744345,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0103,2007/08,Liga,,12,2007-11-02,,Rah Ahan,Zob Ahan,2,1,,,,,,,ogol,ogol:744346,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0104,2007/08,Liga,,12,2007-11-02,,Fajr Sepasi,Pas Hamedan,1,1,,,,,,,ogol,ogol:744347,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0105,2007/08,Liga,,12,2007-11-02,,Aboomoslem,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744348,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0106,2007/08,Liga,,12,2007-11-02,,Damash Gilan,Malavan,0,0,,,,,,,ogol,ogol:744349,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0107,2007/08,Liga,,12,2007-11-02,,Sanat Naft,Bargh Shiraz,1,3,,,,,,,ogol,ogol:744350,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0108,2007/08,Liga,,12,2007-11-02,,Persepolis,Mes Kerman,1,0,,,,,,,ogol,ogol:744351,,data do transfermarkt (o ogol dá 2007-11-01)
-2008-0109,2007/08,Liga,,13,2007-11-08,,Shirin Faraz,Persepolis,0,0,,,,,,,ogol,ogol:744352,,
-2008-0110,2007/08,Liga,,13,2007-11-08,,Esteghlal Ahvaz,Paykan,1,2,,,,,,,ogol,ogol:744353,,
-2008-0111,2007/08,Liga,,13,2007-11-08,,Bargh Shiraz,Saba Battery,1,1,,,,,,,ogol,ogol:744354,,
-2008-0112,2007/08,Liga,,13,2007-11-08,,Saipa,Sepahan,1,0,,,,,,,ogol,ogol:744360,,
-2008-0113,2007/08,Liga,,13,2007-11-09,,Mes Kerman,Damash Gilan,2,0,,,,,,,ogol,ogol:744355,,data do transfermarkt (o ogol dá 2007-11-08)
-2008-0114,2007/08,Liga,,13,2007-11-09,,Pas Hamedan,Sanat Naft,1,0,,,,,,,ogol,ogol:744356,,data do transfermarkt (o ogol dá 2007-11-08)
-2008-0115,2007/08,Liga,,13,2007-11-09,,Zob Ahan,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744357,,data do transfermarkt (o ogol dá 2007-11-08)
-2008-0116,2007/08,Liga,,13,2007-11-09,,Malavan,Aboomoslem,2,1,,,,,,,ogol,ogol:744358,,data do transfermarkt (o ogol dá 2007-11-08)
-2008-0117,2007/08,Liga,,13,2007-11-09,,Esteghlal,Rah Ahan,2,1,,,,,,,ogol,ogol:744359,,data do transfermarkt (o ogol dá 2007-11-08)
-2008-0118,2007/08,Liga,,14,2007-11-15,,Paykan,Malavan,0,1,,,,,,,ogol,ogol:744361,,
-2008-0119,2007/08,Liga,,14,2007-11-15,,Fajr Sepasi,Esteghlal,1,2,,,,,,,ogol,ogol:744362,,
-2008-0120,2007/08,Liga,,14,2007-11-15,,Sepahan,Bargh Shiraz,4,0,,,,,,,ogol,ogol:744369,,
-2008-0121,2007/08,Liga,,14,2007-11-16,,Aboomoslem,Mes Kerman,2,1,,,,,,,ogol,ogol:744363,,data do transfermarkt (o ogol dá 2007-11-15)
-2008-0122,2007/08,Liga,,14,2007-11-16,,Rah Ahan,Esteghlal Ahvaz,2,2,,,,,,,ogol,ogol:744364,,data do transfermarkt (o ogol dá 2007-11-15)
-2008-0123,2007/08,Liga,,14,2007-11-16,,Pas Hamedan,Zob Ahan,1,1,,,,,,,ogol,ogol:744365,,data do transfermarkt (o ogol dá 2007-11-15)
-2008-0124,2007/08,Liga,,14,2007-11-16,,Damash Gilan,Shirin Faraz,0,0,,,,,,,ogol,ogol:744366,,data do transfermarkt (o ogol dá 2007-11-15)
-2008-0125,2007/08,Liga,,14,2007-11-16,,Sanat Naft,Saba Battery,2,3,,,,,,,ogol,ogol:744367,,data do transfermarkt (o ogol dá 2007-11-15)
-2008-0126,2007/08,Liga,,14,2007-11-16,,Persepolis,Saipa,1,0,,,,,,,ogol,ogol:744368,,data do transfermarkt (o ogol dá 2007-11-15)
-2008-0127,2007/08,Liga,,15,2007-11-27,,Zob Ahan,Sanat Naft,2,1,,,,,,,ogol,ogol:744370,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0128,2007/08,Liga,,15,2007-11-27,,Saba Battery,Sepahan,0,1,,,,,,,ogol,ogol:744371,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0129,2007/08,Liga,,15,2007-11-29,,Bargh Shiraz,Persepolis,0,1,,,,,,,ogol,ogol:744372,,
-2008-0130,2007/08,Liga,,15,2007-11-30,,Shirin Faraz,Aboomoslem,0,2,,,,,,,ogol,ogol:744373,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0131,2007/08,Liga,,15,2007-11-30,,Malavan,Rah Ahan,2,1,,,,,,,ogol,ogol:744374,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0132,2007/08,Liga,,15,2007-11-30,,Saipa,Damash Gilan,1,2,,,,,,,ogol,ogol:744375,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0133,2007/08,Liga,,15,2007-11-30,,Esteghlal Ahvaz,Fajr Sepasi,4,1,,,,,,,ogol,ogol:744376,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0134,2007/08,Liga,,15,2007-11-30,,Esteghlal,Pas Hamedan,0,1,,,,,,,ogol,ogol:744377,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0135,2007/08,Liga,,15,2007-11-30,,Mes Kerman,Paykan,2,3,,,,,,,ogol,ogol:744378,,data do transfermarkt (o ogol dá 2007-11-29)
-2008-0136,2007/08,Liga,,16,2007-12-06,,Sanat Naft,Sepahan,2,2,,,,,,,ogol,ogol:744379,,
-2008-0137,2007/08,Liga,,16,2007-12-07,,Paykan,Shirin Faraz,2,0,,,,,,,ogol,ogol:744380,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0138,2007/08,Liga,,16,2007-12-07,,Rah Ahan,Mes Kerman,3,1,,,,,,,ogol,ogol:744381,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0139,2007/08,Liga,,16,2007-12-07,,Aboomoslem,Saipa,1,0,,,,,,,ogol,ogol:744382,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0140,2007/08,Liga,,16,2007-12-07,,Damash Gilan,Bargh Shiraz,2,2,,,,,,,ogol,ogol:744383,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0141,2007/08,Liga,,16,2007-12-07,,Pas Hamedan,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744384,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0142,2007/08,Liga,,16,2007-12-07,,Fajr Sepasi,Malavan,2,1,,,,,,,ogol,ogol:744385,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0143,2007/08,Liga,,16,2007-12-07,,Zob Ahan,Esteghlal,0,1,,,,,,,ogol,ogol:744386,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0144,2007/08,Liga,,16,2007-12-07,,Persepolis,Saba Battery,2,2,,,,,,,ogol,ogol:744387,,data do transfermarkt (o ogol dá 2007-12-06)
-2008-0145,2007/08,Liga,,17,2007-12-13,,Mes Kerman,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744388,,
-2008-0146,2007/08,Liga,,17,2007-12-13,,Saba Battery,Damash Gilan,1,0,,,,,,,ogol,ogol:744389,,
-2008-0147,2007/08,Liga,,17,2007-12-13,,Malavan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744394,,
-2008-0148,2007/08,Liga,,17,2007-12-13,,Esteghlal Ahvaz,Zob Ahan,1,1,,,,,,,ogol,ogol:744395,,
-2008-0149,2007/08,Liga,,17,2007-12-13,,Sepahan,Persepolis,2,1,,,,,,,ogol,ogol:744396,,
-2008-0150,2007/08,Liga,,17,2007-12-14,,Bargh Shiraz,Aboomoslem,1,0,,,,,,,ogol,ogol:744390,,data do transfermarkt (o ogol dá 2007-12-13)
-2008-0151,2007/08,Liga,,17,2007-12-14,,Shirin Faraz,Rah Ahan,1,1,,,,,,,ogol,ogol:744391,,data do transfermarkt (o ogol dá 2007-12-13)
-2008-0152,2007/08,Liga,,17,2007-12-14,,Saipa,Paykan,2,0,,,,,,,ogol,ogol:744392,,data do transfermarkt (o ogol dá 2007-12-13)
-2008-0153,2007/08,Liga,,17,2007-12-14,,Esteghlal,Sanat Naft,2,3,,,,,,,ogol,ogol:744393,,data do transfermarkt (o ogol dá 2007-12-13)
-2008-0154,2007/08,Liga,,18,2008-01-17,,Sepahan,Damash Gilan,3,1,,,,,,,ogol,ogol:744397,,
-2008-0155,2007/08,Liga,,18,2008-01-17,,Bargh Shiraz,Paykan,1,1,,,,,,,ogol,ogol:744398,,
-2008-0156,2007/08,Liga,,18,2008-01-17,,Saba Battery,Aboomoslem,0,1,,,,,,,ogol,ogol:744399,,
-2008-0157,2007/08,Liga,,18,2008-01-17,,Mes Kerman,Pas Hamedan,2,0,,,,,,,ogol,ogol:744400,,
-2008-0158,2007/08,Liga,,18,2008-01-17,,Shirin Faraz,Fajr Sepasi,0,1,,,,,,,ogol,ogol:744401,,
-2008-0159,2007/08,Liga,,18,2008-01-17,,Saipa,Rah Ahan,2,2,,,,,,,ogol,ogol:744402,,
-2008-0160,2007/08,Liga,,18,2008-01-17,,Persepolis,Sanat Naft,1,0,,,,,,,ogol,ogol:744403,,
-2008-0161,2007/08,Liga,,18,2008-01-17,,Esteghlal Ahvaz,Esteghlal,1,2,,,,,,,ogol,ogol:744404,,
-2008-0162,2007/08,Liga,,18,2008-01-17,,Malavan,Zob Ahan,1,1,,,,,,,ogol,ogol:744405,,
-2008-0163,2007/08,Liga,,19,2008-01-24,,Esteghlal,Malavan,2,0,,,,,,,ogol,ogol:744414,,
-2008-0164,2007/08,Liga,,19,2008-01-27,,Paykan,Saba Battery,0,1,,,,,,,ogol,ogol:744406,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0165,2007/08,Liga,,19,2008-01-27,,Fajr Sepasi,Saipa,1,1,,,,,,,ogol,ogol:744407,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0166,2007/08,Liga,,19,2008-01-27,,Zob Ahan,Mes Kerman,0,0,,,,,,,ogol,ogol:744408,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0167,2007/08,Liga,,19,2008-01-27,,Pas Hamedan,Shirin Faraz,0,0,,,,,,,ogol,ogol:744409,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0168,2007/08,Liga,,19,2008-01-27,,Rah Ahan,Bargh Shiraz,2,2,,,,,,,ogol,ogol:744410,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0169,2007/08,Liga,,19,2008-01-27,,Aboomoslem,Sepahan,2,1,,,,,,,ogol,ogol:744411,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0170,2007/08,Liga,,19,2008-01-27,,Sanat Naft,Esteghlal Ahvaz,2,3,,,,,,,ogol,ogol:744412,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0171,2007/08,Liga,,19,2008-01-27,,Damash Gilan,Persepolis,1,0,,,,,,,ogol,ogol:744413,,data do transfermarkt (o ogol dá 2008-01-24)
-2008-0172,2007/08,Liga,,20,2008-02-08,,Bargh Shiraz,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744415,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0173,2007/08,Liga,,20,2008-02-08,,Sanat Naft,Damash Gilan,0,1,,,,,,,ogol,ogol:744416,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0174,2007/08,Liga,,20,2008-02-08,,Shirin Faraz,Zob Ahan,1,1,,,,,,,ogol,ogol:744417,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0175,2007/08,Liga,,20,2008-02-08,,Malavan,Esteghlal Ahvaz,0,2,,,,,,,ogol,ogol:744418,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0176,2007/08,Liga,,20,2008-02-08,,Saba Battery,Rah Ahan,2,0,,,,,,,ogol,ogol:744419,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0177,2007/08,Liga,,20,2008-02-08,,Saipa,Pas Hamedan,1,0,,,,,,,ogol,ogol:744420,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0178,2007/08,Liga,,20,2008-02-10,,Sepahan,Paykan,1,1,,,,,,,ogol,ogol:744421,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0179,2007/08,Liga,,20,2008-02-10,,Mes Kerman,Esteghlal,1,0,,,,,,,ogol,ogol:744422,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0180,2007/08,Liga,,20,2008-02-10,,Persepolis,Aboomoslem,3,3,,,,,,,ogol,ogol:744423,,data do transfermarkt (o ogol dá 2008-02-07)
-2008-0181,2007/08,Liga,,21,2008-02-14,,Pas Hamedan,Bargh Shiraz,3,0,,,,,,,ogol,ogol:744432,,
-2008-0182,2007/08,Liga,,21,2008-02-15,,Fajr Sepasi,Saba Battery,3,1,,,,,,,ogol,ogol:744424,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0183,2007/08,Liga,,21,2008-02-15,,Rah Ahan,Sepahan,0,1,,,,,,,ogol,ogol:744425,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0184,2007/08,Liga,,21,2008-02-15,,Esteghlal Ahvaz,Mes Kerman,2,2,,,,,,,ogol,ogol:744426,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0185,2007/08,Liga,,21,2008-02-15,,Zob Ahan,Saipa,0,0,,,,,,,ogol,ogol:744427,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0186,2007/08,Liga,,21,2008-02-15,,Aboomoslem,Damash Gilan,3,1,,,,,,,ogol,ogol:744428,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0187,2007/08,Liga,,21,2008-02-15,,Malavan,Sanat Naft,0,0,,,,,,,ogol,ogol:744429,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0188,2007/08,Liga,,21,2008-02-15,,Paykan,Persepolis,1,2,,,,,,,ogol,ogol:744430,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0189,2007/08,Liga,,21,2008-02-17,,Esteghlal,Shirin Faraz,2,1,,,,,,,ogol,ogol:744431,,data do transfermarkt (o ogol dá 2008-02-14)
-2008-0190,2007/08,Liga,,22,2008-02-20,,Persepolis,Rah Ahan,1,2,,,,,,,ogol,ogol:744433,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0191,2007/08,Liga,,22,2008-02-22,,Sanat Naft,Aboomoslem,2,0,,,,,,,ogol,ogol:744434,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0192,2007/08,Liga,,22,2008-02-22,,Saba Battery,Pas Hamedan,1,0,,,,,,,ogol,ogol:744435,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0193,2007/08,Liga,,22,2008-02-22,,Shirin Faraz,Esteghlal Ahvaz,0,3,,,,,,,ogol,ogol:744436,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0194,2007/08,Liga,,22,2008-02-22,,Damash Gilan,Paykan,0,1,,,,,,,ogol,ogol:744437,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0195,2007/08,Liga,,22,2008-02-22,,Sepahan,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744438,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0196,2007/08,Liga,,22,2008-02-22,,Saipa,Esteghlal,0,0,,,,,,,ogol,ogol:744439,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0197,2007/08,Liga,,22,2008-02-24,,Bargh Shiraz,Zob Ahan,0,0,,,,,,,ogol,ogol:744440,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0198,2007/08,Liga,,22,2008-02-24,,Mes Kerman,Malavan,1,0,,,,,,,ogol,ogol:744441,,data do transfermarkt (o ogol dá 2008-02-21)
-2008-0199,2007/08,Liga,,23,2008-02-29,,Zob Ahan,Saba Battery,2,1,,,,,,,ogol,ogol:744442,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0200,2007/08,Liga,,23,2008-02-29,,Mes Kerman,Sanat Naft,0,1,,,,,,,ogol,ogol:744443,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0201,2007/08,Liga,,23,2008-02-29,,Rah Ahan,Damash Gilan,0,1,,,,,,,ogol,ogol:744444,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0202,2007/08,Liga,,23,2008-02-29,,Malavan,Shirin Faraz,2,2,,,,,,,ogol,ogol:744445,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0203,2007/08,Liga,,23,2008-02-29,,Esteghlal Ahvaz,Saipa,1,2,,,,,,,ogol,ogol:744446,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0204,2007/08,Liga,,23,2008-02-29,,Paykan,Aboomoslem,0,0,,,,,,,ogol,ogol:744447,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0205,2007/08,Liga,,23,2008-02-29,,Esteghlal,Bargh Shiraz,4,2,,,,,,,ogol,ogol:744448,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0206,2007/08,Liga,,23,2008-03-02,,Pas Hamedan,Sepahan,3,1,,,,,,,ogol,ogol:744449,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0207,2007/08,Liga,,23,2008-03-02,,Fajr Sepasi,Persepolis,0,2,,,,,,,ogol,ogol:744450,,data do transfermarkt (o ogol dá 2008-02-28)
-2008-0208,2007/08,Liga,,24,2008-03-05,,Sepahan,Zob Ahan,2,2,,,,,,,ogol,ogol:744451,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0209,2007/08,Liga,,24,2008-03-05,,Bargh Shiraz,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744452,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0210,2007/08,Liga,,24,2008-03-05,,Saipa,Malavan,2,1,,,,,,,ogol,ogol:744453,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0211,2007/08,Liga,,24,2008-03-05,,Aboomoslem,Rah Ahan,1,0,,,,,,,ogol,ogol:744454,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0212,2007/08,Liga,,24,2008-03-05,,Sanat Naft,Paykan,2,1,,,,,,,ogol,ogol:744455,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0213,2007/08,Liga,,24,2008-03-05,,Saba Battery,Esteghlal,0,0,,,,,,,ogol,ogol:744456,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0214,2007/08,Liga,,24,2008-03-06,,Damash Gilan,Fajr Sepasi,0,1,,,,,,,ogol,ogol:744459,,
-2008-0215,2007/08,Liga,,24,2008-03-09,,Shirin Faraz,Mes Kerman,0,3,,,,,,,ogol,ogol:744457,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0216,2007/08,Liga,,24,2008-03-09,,Persepolis,Pas Hamedan,1,1,,,,,,,ogol,ogol:744458,,data do transfermarkt (o ogol dá 2008-03-06)
-2008-0217,2007/08,Liga,,25,2008-03-11,,Rah Ahan,Paykan,5,0,,,,,,,ogol,ogol:744460,,data do transfermarkt (o ogol dá 2008-03-13)
-2008-0218,2007/08,Liga,,25,2008-03-13,,Shirin Faraz,Sanat Naft,0,0,,,,,,,ogol,ogol:744461,,
-2008-0219,2007/08,Liga,,25,2008-03-13,,Esteghlal Ahvaz,Saba Battery,4,1,,,,,,,ogol,ogol:744462,,
-2008-0220,2007/08,Liga,,25,2008-03-13,,Pas Hamedan,Damash Gilan,3,1,,,,,,,ogol,ogol:744463,,
-2008-0221,2007/08,Liga,,25,2008-03-13,,Malavan,Bargh Shiraz,1,1,,,,,,,ogol,ogol:744464,,
-2008-0222,2007/08,Liga,,25,2008-03-13,,Fajr Sepasi,Aboomoslem,2,1,,,,,,,ogol,ogol:744465,,
-2008-0223,2007/08,Liga,,25,2008-03-13,,Zob Ahan,Persepolis,2,0,,,,,,,ogol,ogol:744466,,
-2008-0224,2007/08,Liga,,25,2008-03-13,,Esteghlal,Sepahan,0,1,,,,,,,ogol,ogol:744467,,
-2008-0225,2007/08,Liga,,25,2008-03-13,,Mes Kerman,Saipa,2,1,,,,,,,ogol,ogol:744468,,
+2008-0048,2007/08,Liga,,6,2007-09-21,,Sanat Naft,Mes Kerman,1,2,,,,,,,ogol,ogol:744291,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0049,2007/08,Liga,,6,2007-09-21,,Saipa,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744292,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0050,2007/08,Liga,,6,2007-09-21,,Damash Gilan,Rah Ahan,0,0,,,,,,,ogol,ogol:744293,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0051,2007/08,Liga,,6,2007-09-21,,Shirin Faraz,Malavan,2,1,,,,,,,ogol,ogol:744294,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0052,2007/08,Liga,,6,2007-09-21,,Aboomoslem,Paykan,0,0,,,,,,,ogol,ogol:744295,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0053,2007/08,Liga,,6,2007-09-21,,Persepolis,Fajr Sepasi,3,3,,,,,,,ogol,ogol:744296,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0054,2007/08,Liga,,7,2007-09-27,,Pas Hamedan,Persepolis,1,2,,,,,,,ogol,ogol:744298,,
+2008-0055,2007/08,Liga,,7,2007-09-28,,Paykan,Sanat Naft,0,0,,,,,,,ogol,ogol:744299,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0056,2007/08,Liga,,7,2007-09-28,,Esteghlal,Saba Battery,1,1,,,,,,,ogol,ogol:744300,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0057,2007/08,Liga,,7,2007-09-28,,Esteghlal Ahvaz,Bargh Shiraz,2,0,,,,,,,ogol,ogol:744301,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0058,2007/08,Liga,,7,2007-09-28,,Fajr Sepasi,Damash Gilan,2,0,,,,,,,ogol,ogol:744302,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0059,2007/08,Liga,,7,2007-09-28,,Malavan,Saipa,1,2,,,,,,,ogol,ogol:744303,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0060,2007/08,Liga,,7,2007-09-28,,Rah Ahan,Aboomoslem,2,0,,,,,,,ogol,ogol:744304,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0061,2007/08,Liga,,7,2007-09-28,,Mes Kerman,Shirin Faraz,1,2,,,,,,,ogol,ogol:744305,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0062,2007/08,Liga,,8,2007-10-05,,Sanat Naft,Shirin Faraz,2,1,,,,,,,ogol,ogol:744307,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0063,2007/08,Liga,,8,2007-10-05,,Persepolis,Zob Ahan,2,1,,,,,,,ogol,ogol:744308,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0064,2007/08,Liga,,8,2007-10-05,,Saba Battery,Esteghlal Ahvaz,2,2,,,,,,,ogol,ogol:744309,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0065,2007/08,Liga,,8,2007-10-05,,Damash Gilan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744310,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0066,2007/08,Liga,,8,2007-10-05,,Bargh Shiraz,Malavan,0,2,,,,,,,ogol,ogol:744311,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0067,2007/08,Liga,,8,2007-10-05,,Aboomoslem,Fajr Sepasi,3,1,,,,,,,ogol,ogol:744312,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0068,2007/08,Liga,,8,2007-10-05,,Paykan,Rah Ahan,2,2,,,,,,,ogol,ogol:744313,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0069,2007/08,Liga,,8,2007-10-07,,Sepahan,Esteghlal,2,1,,,,,,,ogol,ogol:744314,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0070,2007/08,Liga,,9,2007-10-13,,Esteghlal Ahvaz,Sepahan,3,2,,,,,,,ogol,ogol:744316,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0071,2007/08,Liga,,9,2007-10-13,,Zob Ahan,Damash Gilan,2,2,,,,,,,ogol,ogol:744317,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0072,2007/08,Liga,,9,2007-10-13,,Malavan,Saba Battery,1,1,,,,,,,ogol,ogol:744318,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0073,2007/08,Liga,,9,2007-10-13,,Pas Hamedan,Aboomoslem,3,0,,,,,,,ogol,ogol:744319,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0074,2007/08,Liga,,9,2007-10-13,,Mes Kerman,Bargh Shiraz,1,3,,,,,,,ogol,ogol:744320,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0075,2007/08,Liga,,9,2007-10-13,,Fajr Sepasi,Paykan,1,1,,,,,,,ogol,ogol:744321,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0076,2007/08,Liga,,9,2007-10-13,,Shirin Faraz,Saipa,1,1,,,,,,,ogol,ogol:744322,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0077,2007/08,Liga,,9,2007-10-14,,Esteghlal,Persepolis,1,1,,,,,,,ogol,ogol:744323,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0078,2007/08,Liga,,9,2007-10-14,,Rah Ahan,Sanat Naft,1,1,,,,,,,ogol,ogol:744324,,data do transfermarkt (o ogol dá 2007-10-11)
+2008-0079,2007/08,Liga,,10,2007-10-18,,Sepahan,Malavan,3,2,,,,,,,ogol,ogol:744325,,
+2008-0080,2007/08,Liga,,10,2007-10-18,,Paykan,Pas Hamedan,2,1,,,,,,,ogol,ogol:744326,,
+2008-0081,2007/08,Liga,,10,2007-10-18,,Saba Battery,Mes Kerman,0,1,,,,,,,ogol,ogol:744327,,
+2008-0082,2007/08,Liga,,10,2007-10-19,,Damash Gilan,Esteghlal,0,1,,,,,,,ogol,ogol:744328,,data do transfermarkt (o ogol dá 2007-10-18)
+2008-0083,2007/08,Liga,,10,2007-10-19,,Aboomoslem,Zob Ahan,3,2,,,,,,,ogol,ogol:744329,,data do transfermarkt (o ogol dá 2007-10-18)
+2008-0084,2007/08,Liga,,10,2007-10-19,,Bargh Shiraz,Shirin Faraz,1,0,,,,,,,ogol,ogol:744330,,data do transfermarkt (o ogol dá 2007-10-18)
+2008-0085,2007/08,Liga,,10,2007-10-19,,Rah Ahan,Fajr Sepasi,1,1,,,,,,,ogol,ogol:744331,,data do transfermarkt (o ogol dá 2007-10-18)
+2008-0086,2007/08,Liga,,10,2007-10-19,,Sanat Naft,Saipa,2,0,,,,,,,ogol,ogol:744332,,data do transfermarkt (o ogol dá 2007-10-18)
+2008-0087,2007/08,Liga,,10,2007-10-19,,Persepolis,Esteghlal Ahvaz,3,2,,,,,,,ogol,ogol:744333,,data do transfermarkt (o ogol dá 2007-10-18)
+2008-0088,2007/08,Liga,,8,2007-10-23,,Saipa,Mes Kerman,0,0,,,,,,,ogol,ogol:744315,,data do transfermarkt (o ogol dá 2007-10-04)
+2008-0089,2007/08,Liga,,11,2007-10-25,,Malavan,Persepolis,1,1,,,,,,,ogol,ogol:744334,,
+2008-0090,2007/08,Liga,,11,2007-10-25,,Esteghlal Ahvaz,Damash Gilan,3,2,,,,,,,ogol,ogol:744335,,
+2008-0091,2007/08,Liga,,11,2007-10-26,,Zob Ahan,Paykan,1,0,,,,,,,ogol,ogol:744336,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0092,2007/08,Liga,,11,2007-10-26,,Shirin Faraz,Saba Battery,1,1,,,,,,,ogol,ogol:744337,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0093,2007/08,Liga,,11,2007-10-26,,Pas Hamedan,Rah Ahan,3,2,,,,,,,ogol,ogol:744338,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0094,2007/08,Liga,,11,2007-10-26,,Esteghlal,Aboomoslem,1,1,,,,,,,ogol,ogol:744339,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0095,2007/08,Liga,,11,2007-10-26,,Fajr Sepasi,Sanat Naft,2,0,,,,,,,ogol,ogol:744340,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0096,2007/08,Liga,,11,2007-10-28,,Saipa,Bargh Shiraz,0,1,,,,,,,ogol,ogol:744341,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0097,2007/08,Liga,,12,2007-10-31,,Paykan,Esteghlal,3,2,,,,,,,ogol,ogol:744343,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0098,2007/08,Liga,,12,2007-11-01,,Sepahan,Shirin Faraz,1,0,,,,,,,ogol,ogol:744344,,
+2008-0099,2007/08,Liga,,12,2007-11-02,,Saba Battery,Saipa,2,1,,,,,,,ogol,ogol:744345,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0100,2007/08,Liga,,12,2007-11-02,,Rah Ahan,Zob Ahan,2,1,,,,,,,ogol,ogol:744346,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0101,2007/08,Liga,,12,2007-11-02,,Fajr Sepasi,Pas Hamedan,1,1,,,,,,,ogol,ogol:744347,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0102,2007/08,Liga,,12,2007-11-02,,Aboomoslem,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744348,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0103,2007/08,Liga,,12,2007-11-02,,Damash Gilan,Malavan,0,0,,,,,,,ogol,ogol:744349,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0104,2007/08,Liga,,12,2007-11-02,,Sanat Naft,Bargh Shiraz,1,3,,,,,,,ogol,ogol:744350,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0105,2007/08,Liga,,12,2007-11-02,,Persepolis,Mes Kerman,1,0,,,,,,,ogol,ogol:744351,,data do transfermarkt (o ogol dá 2007-11-01)
+2008-0106,2007/08,Liga,,13,2007-11-08,,Shirin Faraz,Persepolis,0,0,,,,,,,ogol,ogol:744352,,
+2008-0107,2007/08,Liga,,13,2007-11-08,,Esteghlal Ahvaz,Paykan,1,2,,,,,,,ogol,ogol:744353,,
+2008-0108,2007/08,Liga,,13,2007-11-08,,Bargh Shiraz,Saba Battery,1,1,,,,,,,ogol,ogol:744354,,
+2008-0109,2007/08,Liga,,13,2007-11-09,,Mes Kerman,Damash Gilan,2,0,,,,,,,ogol,ogol:744355,,data do transfermarkt (o ogol dá 2007-11-08)
+2008-0110,2007/08,Liga,,13,2007-11-09,,Pas Hamedan,Sanat Naft,1,0,,,,,,,ogol,ogol:744356,,data do transfermarkt (o ogol dá 2007-11-08)
+2008-0111,2007/08,Liga,,13,2007-11-09,,Zob Ahan,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744357,,data do transfermarkt (o ogol dá 2007-11-08)
+2008-0112,2007/08,Liga,,13,2007-11-09,,Malavan,Aboomoslem,2,1,,,,,,,ogol,ogol:744358,,data do transfermarkt (o ogol dá 2007-11-08)
+2008-0113,2007/08,Liga,,13,2007-11-09,,Esteghlal,Rah Ahan,2,1,,,,,,,ogol,ogol:744359,,data do transfermarkt (o ogol dá 2007-11-08)
+2008-0114,2007/08,Liga,,14,2007-11-15,,Paykan,Malavan,0,1,,,,,,,ogol,ogol:744361,,
+2008-0115,2007/08,Liga,,14,2007-11-15,,Fajr Sepasi,Esteghlal,1,2,,,,,,,ogol,ogol:744362,,
+2008-0116,2007/08,Liga,,14,2007-11-16,,Aboomoslem,Mes Kerman,2,1,,,,,,,ogol,ogol:744363,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0117,2007/08,Liga,,14,2007-11-16,,Rah Ahan,Esteghlal Ahvaz,2,2,,,,,,,ogol,ogol:744364,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0118,2007/08,Liga,,14,2007-11-16,,Pas Hamedan,Zob Ahan,1,1,,,,,,,ogol,ogol:744365,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0119,2007/08,Liga,,14,2007-11-16,,Damash Gilan,Shirin Faraz,0,0,,,,,,,ogol,ogol:744366,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0120,2007/08,Liga,,14,2007-11-16,,Sanat Naft,Saba Battery,2,3,,,,,,,ogol,ogol:744367,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0121,2007/08,Liga,,14,2007-11-16,,Persepolis,Saipa,1,0,,,,,,,ogol,ogol:744368,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0122,2007/08,Liga,,14,2007-11-19,,Sepahan,Bargh Shiraz,4,0,,,,,,,ogol,ogol:744369,,data do transfermarkt (o ogol dá 2007-11-15)
+2008-0123,2007/08,Liga,,6,2007-11-23,,Sepahan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744297,,data do transfermarkt (o ogol dá 2007-09-20)
+2008-0124,2007/08,Liga,,15,2007-11-27,,Zob Ahan,Sanat Naft,2,1,,,,,,,ogol,ogol:744370,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0125,2007/08,Liga,,15,2007-11-27,,Saba Battery,Sepahan,0,1,,,,,,,ogol,ogol:744371,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0126,2007/08,Liga,,15,2007-11-29,,Bargh Shiraz,Persepolis,0,1,,,,,,,ogol,ogol:744372,,
+2008-0127,2007/08,Liga,,15,2007-11-30,,Shirin Faraz,Aboomoslem,0,2,,,,,,,ogol,ogol:744373,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0128,2007/08,Liga,,15,2007-11-30,,Malavan,Rah Ahan,2,1,,,,,,,ogol,ogol:744374,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0129,2007/08,Liga,,15,2007-11-30,,Saipa,Damash Gilan,1,2,,,,,,,ogol,ogol:744375,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0130,2007/08,Liga,,15,2007-11-30,,Esteghlal Ahvaz,Fajr Sepasi,4,1,,,,,,,ogol,ogol:744376,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0131,2007/08,Liga,,15,2007-11-30,,Esteghlal,Pas Hamedan,0,1,,,,,,,ogol,ogol:744377,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0132,2007/08,Liga,,15,2007-11-30,,Mes Kerman,Paykan,2,3,,,,,,,ogol,ogol:744378,,data do transfermarkt (o ogol dá 2007-11-29)
+2008-0133,2007/08,Liga,,16,2007-12-01,,Sanat Naft,Sepahan,2,2,,,,,,,ogol,ogol:744379,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0134,2007/08,Liga,,16,2007-12-07,,Paykan,Shirin Faraz,2,0,,,,,,,ogol,ogol:744380,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0135,2007/08,Liga,,16,2007-12-07,,Rah Ahan,Mes Kerman,3,1,,,,,,,ogol,ogol:744381,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0136,2007/08,Liga,,16,2007-12-07,,Aboomoslem,Saipa,1,0,,,,,,,ogol,ogol:744382,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0137,2007/08,Liga,,16,2007-12-07,,Damash Gilan,Bargh Shiraz,2,2,,,,,,,ogol,ogol:744383,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0138,2007/08,Liga,,16,2007-12-07,,Pas Hamedan,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744384,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0139,2007/08,Liga,,16,2007-12-07,,Fajr Sepasi,Malavan,2,1,,,,,,,ogol,ogol:744385,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0140,2007/08,Liga,,16,2007-12-07,,Zob Ahan,Esteghlal,0,1,,,,,,,ogol,ogol:744386,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0141,2007/08,Liga,,16,2007-12-07,,Persepolis,Saba Battery,2,2,,,,,,,ogol,ogol:744387,,data do transfermarkt (o ogol dá 2007-12-06)
+2008-0142,2007/08,Liga,,17,2007-12-13,,Mes Kerman,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744388,,
+2008-0143,2007/08,Liga,,17,2007-12-13,,Saba Battery,Damash Gilan,1,0,,,,,,,ogol,ogol:744389,,
+2008-0144,2007/08,Liga,,17,2007-12-14,,Bargh Shiraz,Aboomoslem,1,0,,,,,,,ogol,ogol:744390,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0145,2007/08,Liga,,17,2007-12-14,,Shirin Faraz,Rah Ahan,1,1,,,,,,,ogol,ogol:744391,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0146,2007/08,Liga,,17,2007-12-14,,Saipa,Paykan,2,0,,,,,,,ogol,ogol:744392,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0147,2007/08,Liga,,17,2007-12-14,,Esteghlal,Sanat Naft,2,3,,,,,,,ogol,ogol:744393,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0148,2007/08,Liga,,7,2007-12-16,,Zob Ahan,Sepahan,1,0,,,,,,,ogol,ogol:744306,,data do transfermarkt (o ogol dá 2007-09-27)
+2008-0149,2007/08,Liga,,17,2007-12-17,,Malavan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744394,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0150,2007/08,Liga,,11,2007-12-21,,Mes Kerman,Sepahan,1,1,,,,,,,ogol,ogol:744342,,data do transfermarkt (o ogol dá 2007-10-25)
+2008-0151,2007/08,Liga,,13,2007-12-26,,Saipa,Sepahan,1,0,,,,,,,ogol,ogol:744360,,data do transfermarkt (o ogol dá 2007-11-08)
+2008-0152,2007/08,Liga,,17,2007-12-28,,Esteghlal Ahvaz,Zob Ahan,1,1,,,,,,,ogol,ogol:744395,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0153,2007/08,Liga,,17,2007-12-31,,Sepahan,Persepolis,2,1,,,,,,,ogol,ogol:744396,,data do transfermarkt (o ogol dá 2007-12-13)
+2008-0154,2007/08,Liga,,18,2008-01-22,,Sepahan,Damash Gilan,3,1,,,,,,,ogol,ogol:744397,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0155,2007/08,Liga,,18,2008-01-22,,Bargh Shiraz,Paykan,1,1,,,,,,,ogol,ogol:744398,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0156,2007/08,Liga,,18,2008-01-22,,Saba Battery,Aboomoslem,0,1,,,,,,,ogol,ogol:744399,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0157,2007/08,Liga,,18,2008-01-22,,Mes Kerman,Pas Hamedan,2,0,,,,,,,ogol,ogol:744400,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0158,2007/08,Liga,,18,2008-01-22,,Shirin Faraz,Fajr Sepasi,0,1,,,,,,,ogol,ogol:744401,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0159,2007/08,Liga,,18,2008-01-22,,Saipa,Rah Ahan,2,2,,,,,,,ogol,ogol:744402,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0160,2007/08,Liga,,18,2008-01-22,,Persepolis,Sanat Naft,1,0,,,,,,,ogol,ogol:744403,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0161,2007/08,Liga,,18,2008-01-22,,Esteghlal Ahvaz,Esteghlal,1,2,,,,,,,ogol,ogol:744404,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0162,2007/08,Liga,,19,2008-01-27,,Paykan,Saba Battery,0,1,,,,,,,ogol,ogol:744406,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0163,2007/08,Liga,,19,2008-01-27,,Fajr Sepasi,Saipa,1,1,,,,,,,ogol,ogol:744407,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0164,2007/08,Liga,,19,2008-01-27,,Zob Ahan,Mes Kerman,0,0,,,,,,,ogol,ogol:744408,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0165,2007/08,Liga,,19,2008-01-27,,Pas Hamedan,Shirin Faraz,0,0,,,,,,,ogol,ogol:744409,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0166,2007/08,Liga,,19,2008-01-27,,Rah Ahan,Bargh Shiraz,2,2,,,,,,,ogol,ogol:744410,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0167,2007/08,Liga,,19,2008-01-27,,Aboomoslem,Sepahan,2,1,,,,,,,ogol,ogol:744411,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0168,2007/08,Liga,,19,2008-01-27,,Sanat Naft,Esteghlal Ahvaz,2,3,,,,,,,ogol,ogol:744412,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0169,2007/08,Liga,,19,2008-01-27,,Damash Gilan,Persepolis,1,0,,,,,,,ogol,ogol:744413,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0170,2007/08,Liga,,20,2008-02-08,,Bargh Shiraz,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744415,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0171,2007/08,Liga,,20,2008-02-08,,Sanat Naft,Damash Gilan,0,1,,,,,,,ogol,ogol:744416,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0172,2007/08,Liga,,20,2008-02-08,,Shirin Faraz,Zob Ahan,1,1,,,,,,,ogol,ogol:744417,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0173,2007/08,Liga,,20,2008-02-08,,Malavan,Esteghlal Ahvaz,0,2,,,,,,,ogol,ogol:744418,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0174,2007/08,Liga,,20,2008-02-08,,Saba Battery,Rah Ahan,2,0,,,,,,,ogol,ogol:744419,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0175,2007/08,Liga,,20,2008-02-08,,Saipa,Pas Hamedan,1,0,,,,,,,ogol,ogol:744420,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0176,2007/08,Liga,,20,2008-02-10,,Sepahan,Paykan,1,1,,,,,,,ogol,ogol:744421,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0177,2007/08,Liga,,20,2008-02-10,,Mes Kerman,Esteghlal,1,0,,,,,,,ogol,ogol:744422,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0178,2007/08,Liga,,20,2008-02-10,,Persepolis,Aboomoslem,3,3,,,,,,,ogol,ogol:744423,,data do transfermarkt (o ogol dá 2008-02-07)
+2008-0179,2007/08,Liga,,21,2008-02-15,,Fajr Sepasi,Saba Battery,3,1,,,,,,,ogol,ogol:744424,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0180,2007/08,Liga,,21,2008-02-15,,Rah Ahan,Sepahan,0,1,,,,,,,ogol,ogol:744425,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0181,2007/08,Liga,,21,2008-02-15,,Esteghlal Ahvaz,Mes Kerman,2,2,,,,,,,ogol,ogol:744426,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0182,2007/08,Liga,,21,2008-02-15,,Zob Ahan,Saipa,0,0,,,,,,,ogol,ogol:744427,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0183,2007/08,Liga,,21,2008-02-15,,Aboomoslem,Damash Gilan,3,1,,,,,,,ogol,ogol:744428,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0184,2007/08,Liga,,21,2008-02-15,,Malavan,Sanat Naft,0,0,,,,,,,ogol,ogol:744429,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0185,2007/08,Liga,,21,2008-02-15,,Paykan,Persepolis,1,2,,,,,,,ogol,ogol:744430,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0186,2007/08,Liga,,21,2008-02-17,,Esteghlal,Shirin Faraz,2,1,,,,,,,ogol,ogol:744431,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0187,2007/08,Liga,,18,2008-02-19,,Malavan,Zob Ahan,1,1,,,,,,,ogol,ogol:744405,,data do transfermarkt (o ogol dá 2008-01-17)
+2008-0188,2007/08,Liga,,22,2008-02-20,,Persepolis,Rah Ahan,1,2,,,,,,,ogol,ogol:744433,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0189,2007/08,Liga,,22,2008-02-22,,Sanat Naft,Aboomoslem,2,0,,,,,,,ogol,ogol:744434,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0190,2007/08,Liga,,22,2008-02-22,,Saba Battery,Pas Hamedan,1,0,,,,,,,ogol,ogol:744435,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0191,2007/08,Liga,,22,2008-02-22,,Shirin Faraz,Esteghlal Ahvaz,0,3,,,,,,,ogol,ogol:744436,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0192,2007/08,Liga,,22,2008-02-22,,Damash Gilan,Paykan,0,1,,,,,,,ogol,ogol:744437,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0193,2007/08,Liga,,22,2008-02-22,,Sepahan,Fajr Sepasi,0,0,,,,,,,ogol,ogol:744438,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0194,2007/08,Liga,,22,2008-02-22,,Saipa,Esteghlal,0,0,,,,,,,ogol,ogol:744439,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0195,2007/08,Liga,,22,2008-02-24,,Bargh Shiraz,Zob Ahan,0,0,,,,,,,ogol,ogol:744440,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0196,2007/08,Liga,,22,2008-02-24,,Mes Kerman,Malavan,1,0,,,,,,,ogol,ogol:744441,,data do transfermarkt (o ogol dá 2008-02-21)
+2008-0197,2007/08,Liga,,23,2008-02-29,,Zob Ahan,Saba Battery,2,1,,,,,,,ogol,ogol:744442,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0198,2007/08,Liga,,23,2008-02-29,,Mes Kerman,Sanat Naft,0,1,,,,,,,ogol,ogol:744443,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0199,2007/08,Liga,,23,2008-02-29,,Rah Ahan,Damash Gilan,0,1,,,,,,,ogol,ogol:744444,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0200,2007/08,Liga,,23,2008-02-29,,Malavan,Shirin Faraz,2,2,,,,,,,ogol,ogol:744445,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0201,2007/08,Liga,,23,2008-02-29,,Esteghlal Ahvaz,Saipa,1,2,,,,,,,ogol,ogol:744446,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0202,2007/08,Liga,,23,2008-02-29,,Paykan,Aboomoslem,0,0,,,,,,,ogol,ogol:744447,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0203,2007/08,Liga,,23,2008-02-29,,Esteghlal,Bargh Shiraz,4,2,,,,,,,ogol,ogol:744448,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0204,2007/08,Liga,,23,2008-03-02,,Pas Hamedan,Sepahan,3,1,,,,,,,ogol,ogol:744449,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0205,2007/08,Liga,,23,2008-03-02,,Fajr Sepasi,Persepolis,0,2,,,,,,,ogol,ogol:744450,,data do transfermarkt (o ogol dá 2008-02-28)
+2008-0206,2007/08,Liga,,24,2008-03-05,,Sepahan,Zob Ahan,2,2,,,,,,,ogol,ogol:744451,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0207,2007/08,Liga,,24,2008-03-05,,Bargh Shiraz,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:744452,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0208,2007/08,Liga,,24,2008-03-05,,Saipa,Malavan,2,1,,,,,,,ogol,ogol:744453,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0209,2007/08,Liga,,24,2008-03-05,,Aboomoslem,Rah Ahan,1,0,,,,,,,ogol,ogol:744454,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0210,2007/08,Liga,,24,2008-03-05,,Sanat Naft,Paykan,2,1,,,,,,,ogol,ogol:744455,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0211,2007/08,Liga,,24,2008-03-05,,Saba Battery,Esteghlal,0,0,,,,,,,ogol,ogol:744456,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0212,2007/08,Liga,,24,2008-03-09,,Shirin Faraz,Mes Kerman,0,3,,,,,,,ogol,ogol:744457,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0213,2007/08,Liga,,24,2008-03-09,,Persepolis,Pas Hamedan,1,1,,,,,,,ogol,ogol:744458,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0214,2007/08,Liga,,24,2008-03-10,,Damash Gilan,Fajr Sepasi,0,1,,,,,,,ogol,ogol:744459,,data do transfermarkt (o ogol dá 2008-03-06)
+2008-0215,2007/08,Liga,,19,2008-03-11,,Esteghlal,Malavan,2,0,,,,,,,ogol,ogol:744414,,data do transfermarkt (o ogol dá 2008-01-24)
+2008-0216,2007/08,Liga,,25,2008-03-11,,Rah Ahan,Paykan,5,0,,,,,,,ogol,ogol:744460,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0217,2007/08,Liga,,25,2008-03-17,,Shirin Faraz,Sanat Naft,0,0,,,,,,,ogol,ogol:744461,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0218,2007/08,Liga,,25,2008-03-17,,Esteghlal Ahvaz,Saba Battery,4,1,,,,,,,ogol,ogol:744462,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0219,2007/08,Liga,,25,2008-03-17,,Pas Hamedan,Damash Gilan,3,1,,,,,,,ogol,ogol:744463,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0220,2007/08,Liga,,25,2008-03-17,,Malavan,Bargh Shiraz,1,1,,,,,,,ogol,ogol:744464,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0221,2007/08,Liga,,25,2008-03-17,,Fajr Sepasi,Aboomoslem,2,1,,,,,,,ogol,ogol:744465,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0222,2007/08,Liga,,21,2008-03-29,,Pas Hamedan,Bargh Shiraz,3,0,,,,,,,ogol,ogol:744432,,data do transfermarkt (o ogol dá 2008-02-14)
+2008-0223,2007/08,Liga,,25,2008-03-29,,Zob Ahan,Persepolis,2,0,,,,,,,ogol,ogol:744466,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0224,2007/08,Liga,,25,2008-03-29,,Esteghlal,Sepahan,0,1,,,,,,,ogol,ogol:744467,,data do transfermarkt (o ogol dá 2008-03-13)
+2008-0225,2007/08,Liga,,25,2008-03-29,,Mes Kerman,Saipa,2,1,,,,,,,ogol,ogol:744468,,data do transfermarkt (o ogol dá 2008-03-13)
 2008-0226,2007/08,Liga,,26,2008-04-03,,Persepolis,Esteghlal,1,1,,,,,,,ogol,ogol:744469,,
 2008-0227,2007/08,Liga,,26,2008-04-03,,Damash Gilan,Zob Ahan,1,0,,,,,,,ogol,ogol:744470,,
 2008-0228,2007/08,Liga,,26,2008-04-03,,Saba Battery,Malavan,3,0,,,,,,,ogol,ogol:744471,,
@@ -2129,15 +2129,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0268,2007/08,Liga,,30,2008-05-01,,Fajr Sepasi,Zob Ahan,1,4,,,,,,,ogol,ogol:744511,,
 2008-0269,2007/08,Liga,,30,2008-05-02,,Sanat Naft,Pas Hamedan,1,2,,,,,,,ogol,ogol:744512,,data do transfermarkt (o ogol dá 2008-05-01)
 2008-0270,2007/08,Liga,,30,2008-05-02,,Rah Ahan,Esteghlal,0,3,,,,,,,ogol,ogol:744513,,data do transfermarkt (o ogol dá 2008-05-01)
-2008-0271,2007/08,Liga,,31,2008-05-05,,Saba Battery,Sanat Naft,3,1,,,,,,,ogol,ogol:744516,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0272,2007/08,Liga,,31,2008-05-05,,Zob Ahan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744517,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0273,2007/08,Liga,,31,2008-05-05,,Shirin Faraz,Damash Gilan,0,2,,,,,,,ogol,ogol:744518,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0274,2007/08,Liga,,31,2008-05-05,,Malavan,Paykan,0,1,,,,,,,ogol,ogol:744519,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0275,2007/08,Liga,,31,2008-05-05,,Mes Kerman,Aboomoslem,1,1,,,,,,,ogol,ogol:744520,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0276,2007/08,Liga,,31,2008-05-05,,Esteghlal Ahvaz,Rah Ahan,2,3,,,,,,,ogol,ogol:744521,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0277,2007/08,Liga,,31,2008-05-05,,Esteghlal,Fajr Sepasi,1,1,,,,,,,ogol,ogol:744522,,data do transfermarkt (o ogol dá 2008-05-08)
-2008-0278,2007/08,Liga,,31,2008-05-08,,Bargh Shiraz,Sepahan,3,3,,,,,,,ogol,ogol:744514,,
-2008-0279,2007/08,Liga,,31,2008-05-08,,Saipa,Persepolis,0,1,,,,,,,ogol,ogol:744515,,
+2008-0271,2007/08,Liga,,31,2008-05-03,,Bargh Shiraz,Sepahan,3,3,,,,,,,ogol,ogol:744514,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0272,2007/08,Liga,,31,2008-05-03,,Saipa,Persepolis,0,1,,,,,,,ogol,ogol:744515,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0273,2007/08,Liga,,31,2008-05-05,,Saba Battery,Sanat Naft,3,1,,,,,,,ogol,ogol:744516,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0274,2007/08,Liga,,31,2008-05-05,,Zob Ahan,Pas Hamedan,0,0,,,,,,,ogol,ogol:744517,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0275,2007/08,Liga,,31,2008-05-05,,Shirin Faraz,Damash Gilan,0,2,,,,,,,ogol,ogol:744518,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0276,2007/08,Liga,,31,2008-05-05,,Malavan,Paykan,0,1,,,,,,,ogol,ogol:744519,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0277,2007/08,Liga,,31,2008-05-05,,Mes Kerman,Aboomoslem,1,1,,,,,,,ogol,ogol:744520,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0278,2007/08,Liga,,31,2008-05-05,,Esteghlal Ahvaz,Rah Ahan,2,3,,,,,,,ogol,ogol:744521,,data do transfermarkt (o ogol dá 2008-05-08)
+2008-0279,2007/08,Liga,,31,2008-05-05,,Esteghlal,Fajr Sepasi,1,1,,,,,,,ogol,ogol:744522,,data do transfermarkt (o ogol dá 2008-05-08)
 2008-0280,2007/08,Liga,,32,2008-05-11,,Pas Hamedan,Esteghlal,1,1,,,,,,,ogol,ogol:744523,,
 2008-0281,2007/08,Liga,,32,2008-05-11,,Sanat Naft,Zob Ahan,1,1,,,,,,,ogol,ogol:744524,,
 2008-0282,2007/08,Liga,,32,2008-05-11,,Sepahan,Saba Battery,2,2,,,,,,,ogol,ogol:744525,,
@@ -2181,160 +2181,160 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0014,2008/09,Liga,,2,2008-08-09,,Paykan,Zob Ahan,1,2,,,,,,,ogol,ogol:670863,,
 2009-0015,2008/09,Liga,,2,2008-08-09,,Mes Kerman,Esteghlal Ahvaz,4,0,,,,,,,ogol,ogol:670864,,
 2009-0016,2008/09,Liga,,2,2008-08-09,,Persepolis,Pas Hamedan,3,1,,,,,,,ogol,ogol:670865,,
-2009-0017,2008/09,Liga,,2,2008-08-09,,Foolad,Saipa,1,1,,,,,,,ogol,ogol:670866,,
-2009-0018,2008/09,Liga,,2,2008-08-09,,Sepahan,Payam Mashhad,3,2,,,,,,,ogol,ogol:670867,,
-2009-0019,2008/09,Liga,,3,2008-08-17,,Malavan,Persepolis,2,2,,,,,,,ogol,ogol:670868,,
-2009-0020,2008/09,Liga,,3,2008-08-17,,Pas Hamedan,Aboomoslem,2,1,,,,,,,ogol,ogol:670869,,
-2009-0021,2008/09,Liga,,3,2008-08-17,,Fajr Sepasi,Mes Kerman,2,0,,,,,,,ogol,ogol:670870,,
-2009-0022,2008/09,Liga,,3,2008-08-17,,Payam Mashhad,Foolad,1,2,,,,,,,ogol,ogol:670871,,
-2009-0023,2008/09,Liga,,3,2008-08-17,,Saipa,Paykan,0,1,,,,,,,ogol,ogol:670872,,
-2009-0024,2008/09,Liga,,3,2008-08-17,,Zob Ahan,Damash Gilan,2,1,,,,,,,ogol,ogol:670873,,
-2009-0025,2008/09,Liga,,3,2008-08-17,,Esteghlal Ahvaz,Rah Ahan,1,1,,,,,,,ogol,ogol:670874,,
-2009-0026,2008/09,Liga,,3,2008-08-17,,Esteghlal,Sepahan,1,1,,,,,,,ogol,ogol:670875,,
-2009-0027,2008/09,Liga,,3,2008-08-18,,Saba Qom,Bargh Shiraz,2,2,,,,,,,ogol,ogol:670876,,data do transfermarkt (o ogol dá 2008-08-17)
-2009-0028,2008/09,Liga,,4,2008-08-24,,Mes Kerman,Esteghlal,1,0,,,,,,,ogol,ogol:670877,,
-2009-0029,2008/09,Liga,,4,2008-08-24,,Damash Gilan,Payam Mashhad,1,1,,,,,,,ogol,ogol:670878,,
-2009-0030,2008/09,Liga,,4,2008-08-24,,Aboomoslem,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:670879,,
-2009-0031,2008/09,Liga,,4,2008-08-24,,Bargh Shiraz,Pas Hamedan,2,0,,,,,,,ogol,ogol:670880,,
-2009-0032,2008/09,Liga,,4,2008-08-24,,Paykan,Fajr Sepasi,2,2,,,,,,,ogol,ogol:670881,,
-2009-0033,2008/09,Liga,,4,2008-08-24,,Sepahan,Saba Qom,2,0,,,,,,,ogol,ogol:670882,,
-2009-0034,2008/09,Liga,,4,2008-08-24,,Rah Ahan,Saipa,1,2,,,,,,,ogol,ogol:670883,,
-2009-0035,2008/09,Liga,,4,2008-08-24,,Foolad,Malavan,0,1,,,,,,,ogol,ogol:670884,,
-2009-0036,2008/09,Liga,,4,2008-08-24,,Persepolis,Zob Ahan,2,2,,,,,,,ogol,ogol:670885,,
-2009-0037,2008/09,Liga,,5,2008-09-11,,Bargh Shiraz,Foolad,1,1,,,,,,,ogol,ogol:670886,,
-2009-0038,2008/09,Liga,,5,2008-09-11,,Persepolis,Mes Kerman,0,1,,,,,,,ogol,ogol:670887,,
-2009-0039,2008/09,Liga,,5,2008-09-11,,Damash Gilan,Saipa,1,1,,,,,,,ogol,ogol:670888,,
-2009-0040,2008/09,Liga,,5,2008-09-12,,Esteghlal Ahvaz,Fajr Sepasi,1,1,,,,,,,ogol,ogol:670889,,data do transfermarkt (o ogol dá 2008-09-11)
-2009-0041,2008/09,Liga,,5,2008-09-12,,Aboomoslem,Zob Ahan,4,0,,,,,,,ogol,ogol:670890,,data do transfermarkt (o ogol dá 2008-09-11)
-2009-0042,2008/09,Liga,,5,2008-09-12,,Rah Ahan,Paykan,1,4,,,,,,,ogol,ogol:670891,,data do transfermarkt (o ogol dá 2008-09-11)
-2009-0043,2008/09,Liga,,5,2008-09-12,,Sepahan,Malavan,0,0,,,,,,,ogol,ogol:670892,,data do transfermarkt (o ogol dá 2008-09-11)
-2009-0044,2008/09,Liga,,5,2008-09-12,,Pas Hamedan,Payam Mashhad,1,0,,,,,,,ogol,ogol:670893,,data do transfermarkt (o ogol dá 2008-09-11)
-2009-0045,2008/09,Liga,,5,2008-09-12,,Saba Qom,Esteghlal,3,1,,,,,,,ogol,ogol:670894,,data do transfermarkt (o ogol dá 2008-09-11)
-2009-0046,2008/09,Liga,,6,2008-09-16,,Payam Mashhad,Persepolis,1,2,,,,,,,ogol,ogol:670895,,
-2009-0047,2008/09,Liga,,6,2008-09-16,,Saipa,Bargh Shiraz,2,2,,,,,,,ogol,ogol:670903,,
-2009-0048,2008/09,Liga,,6,2008-09-18,,Damash Gilan,Rah Ahan,2,2,,,,,,,ogol,ogol:670896,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0049,2008/09,Liga,,6,2008-09-18,,Foolad,Aboomoslem,0,0,,,,,,,ogol,ogol:670897,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0050,2008/09,Liga,,6,2008-09-18,,Zob Ahan,Sepahan,2,1,,,,,,,ogol,ogol:670898,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0051,2008/09,Liga,,6,2008-09-18,,Paykan,Malavan,3,1,,,,,,,ogol,ogol:670899,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0052,2008/09,Liga,,6,2008-09-18,,Fajr Sepasi,Saba Qom,1,1,,,,,,,ogol,ogol:670900,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0053,2008/09,Liga,,6,2008-09-18,,Mes Kerman,Pas Hamedan,2,0,,,,,,,ogol,ogol:670901,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0054,2008/09,Liga,,6,2008-09-18,,Esteghlal,Esteghlal Ahvaz,6,0,,,,,,,ogol,ogol:670902,,data do transfermarkt (o ogol dá 2008-09-16)
-2009-0055,2008/09,Liga,,7,2008-09-25,,Bargh Shiraz,Mes Kerman,4,1,,,,,,,ogol,ogol:670904,,
-2009-0056,2008/09,Liga,,7,2008-09-25,,Esteghlal Ahvaz,Paykan,2,3,,,,,,,ogol,ogol:670905,,
-2009-0057,2008/09,Liga,,7,2008-09-25,,Sepahan,Foolad,2,0,,,,,,,ogol,ogol:670906,,
-2009-0058,2008/09,Liga,,7,2008-09-25,,Pas Hamedan,Zob Ahan,2,2,,,,,,,ogol,ogol:670907,,
-2009-0059,2008/09,Liga,,7,2008-09-25,,Saba Qom,Payam Mashhad,0,0,,,,,,,ogol,ogol:670908,,
-2009-0060,2008/09,Liga,,7,2008-09-25,,Persepolis,Damash Gilan,2,0,,,,,,,ogol,ogol:670909,,
-2009-0061,2008/09,Liga,,7,2008-09-25,,Aboomoslem,Fajr Sepasi,1,2,,,,,,,ogol,ogol:670910,,
-2009-0062,2008/09,Liga,,7,2008-09-27,,Esteghlal,Rah Ahan,2,1,,,,,,,ogol,ogol:670911,,data do transfermarkt (o ogol dá 2008-09-25)
-2009-0063,2008/09,Liga,,7,2008-09-28,,Malavan,Saipa,2,2,,,,,,,ogol,ogol:670912,,data do transfermarkt (o ogol dá 2008-09-25)
-2009-0064,2008/09,Liga,,8,2008-10-02,,Fajr Sepasi,Bargh Shiraz,0,1,,,,,,,ogol,ogol:670913,,data do transfermarkt (o ogol dá 2008-10-03)
-2009-0065,2008/09,Liga,,8,2008-10-02,,Foolad,Esteghlal Ahvaz,0,2,,,,,,,ogol,ogol:670914,,data do transfermarkt (o ogol dá 2008-10-03)
-2009-0066,2008/09,Liga,,8,2008-10-02,,Payam Mashhad,Paykan,1,1,,,,,,,ogol,ogol:670915,,data do transfermarkt (o ogol dá 2008-10-03)
-2009-0067,2008/09,Liga,,8,2008-10-02,,Damash Gilan,Saba Qom,1,2,,,,,,,ogol,ogol:670916,,data do transfermarkt (o ogol dá 2008-10-03)
-2009-0068,2008/09,Liga,,8,2008-10-03,,Persepolis,Esteghlal,1,1,,,,,,,ogol,ogol:670917,,
-2009-0069,2008/09,Liga,,8,2008-10-03,,Mes Kerman,Aboomoslem,3,1,,,,,,,ogol,ogol:670918,,
-2009-0070,2008/09,Liga,,8,2008-10-03,,Zob Ahan,Saipa,6,3,,,,,,,ogol,ogol:670919,,
-2009-0071,2008/09,Liga,,8,2008-10-03,,Pas Hamedan,Malavan,0,0,,,,,,,ogol,ogol:670920,,
-2009-0072,2008/09,Liga,,8,2008-10-03,,Rah Ahan,Sepahan,0,1,,,,,,,ogol,ogol:670921,,
-2009-0073,2008/09,Liga,,9,2008-10-07,,Bargh Shiraz,Sepahan,1,1,,,,,,,ogol,ogol:670922,,
-2009-0074,2008/09,Liga,,9,2008-10-07,,Zob Ahan,Rah Ahan,1,0,,,,,,,ogol,ogol:670923,,
-2009-0075,2008/09,Liga,,9,2008-10-07,,Saba Qom,Esteghlal Ahvaz,2,0,,,,,,,ogol,ogol:670924,,
-2009-0076,2008/09,Liga,,9,2008-10-07,,Esteghlal,Fajr Sepasi,5,2,,,,,,,ogol,ogol:670925,,
-2009-0077,2008/09,Liga,,9,2008-10-07,,Paykan,Damash Gilan,2,0,,,,,,,ogol,ogol:670926,,
-2009-0078,2008/09,Liga,,9,2008-10-07,,Malavan,Payam Mashhad,0,1,,,,,,,ogol,ogol:670927,,
-2009-0079,2008/09,Liga,,9,2008-10-07,,Saipa,Pas Hamedan,1,3,,,,,,,ogol,ogol:670928,,
-2009-0080,2008/09,Liga,,9,2008-10-07,,Foolad,Mes Kerman,2,2,,,,,,,ogol,ogol:670929,,
-2009-0081,2008/09,Liga,,9,2008-10-08,,Aboomoslem,Persepolis,4,3,,,,,,,ogol,ogol:670930,,data do transfermarkt (o ogol dá 2008-10-07)
-2009-0082,2008/09,Liga,,10,2008-10-17,,Paykan,Aboomoslem,2,0,,,,,,,ogol,ogol:670931,,
-2009-0083,2008/09,Liga,,10,2008-10-17,,Malavan,Mes Kerman,1,0,,,,,,,ogol,ogol:670932,,
-2009-0084,2008/09,Liga,,10,2008-10-17,,Fajr Sepasi,Damash Gilan,1,1,,,,,,,ogol,ogol:670933,,
-2009-0085,2008/09,Liga,,10,2008-10-17,,Pas Hamedan,Rah Ahan,1,0,,,,,,,ogol,ogol:670934,,
-2009-0086,2008/09,Liga,,10,2008-10-17,,Payam Mashhad,Esteghlal Ahvaz,2,1,,,,,,,ogol,ogol:670935,,
-2009-0087,2008/09,Liga,,10,2008-10-17,,Zob Ahan,Saba Qom,2,2,,,,,,,ogol,ogol:670936,,
-2009-0088,2008/09,Liga,,10,2008-10-17,,Esteghlal,Bargh Shiraz,1,1,,,,,,,ogol,ogol:670937,,
-2009-0089,2008/09,Liga,,10,2008-10-18,,Saipa,Sepahan,1,1,,,,,,,ogol,ogol:670938,,data do transfermarkt (o ogol dá 2008-10-17)
-2009-0090,2008/09,Liga,,10,2008-10-18,,Foolad,Persepolis,3,2,,,,,,,ogol,ogol:670939,,data do transfermarkt (o ogol dá 2008-10-17)
-2009-0091,2008/09,Liga,,11,2008-10-21,,Pas Hamedan,Esteghlal,2,4,,,,,,,ogol,ogol:670940,,
-2009-0092,2008/09,Liga,,11,2008-10-21,,Payam Mashhad,Aboomoslem,1,0,,,,,,,ogol,ogol:670941,,
-2009-0093,2008/09,Liga,,11,2008-10-21,,Fajr Sepasi,Zob Ahan,0,2,,,,,,,ogol,ogol:670942,,
-2009-0094,2008/09,Liga,,11,2008-10-21,,Rah Ahan,Saba Qom,1,1,,,,,,,ogol,ogol:670943,,
-2009-0095,2008/09,Liga,,11,2008-10-21,,Esteghlal Ahvaz,Malavan,3,0,,,,,,,ogol,ogol:670944,,
-2009-0096,2008/09,Liga,,11,2008-10-22,,Damash Gilan,Foolad,0,1,,,,,,,ogol,ogol:670945,,data do transfermarkt (o ogol dá 2008-10-21)
-2009-0097,2008/09,Liga,,11,2008-10-22,,Sepahan,Paykan,2,4,,,,,,,ogol,ogol:670946,,data do transfermarkt (o ogol dá 2008-10-21)
-2009-0098,2008/09,Liga,,11,2008-10-22,,Mes Kerman,Saipa,1,1,,,,,,,ogol,ogol:670947,,data do transfermarkt (o ogol dá 2008-10-21)
-2009-0099,2008/09,Liga,,11,2008-10-22,,Persepolis,Bargh Shiraz,3,1,,,,,,,ogol,ogol:670948,,data do transfermarkt (o ogol dá 2008-10-21)
-2009-0100,2008/09,Liga,,12,2008-10-26,,Saipa,Fajr Sepasi,0,2,,,,,,,ogol,ogol:670949,,
-2009-0101,2008/09,Liga,,12,2008-10-26,,Zob Ahan,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:670950,,
-2009-0102,2008/09,Liga,,12,2008-10-26,,Mes Kerman,Payam Mashhad,3,3,,,,,,,ogol,ogol:670951,,
-2009-0103,2008/09,Liga,,12,2008-10-26,,Bargh Shiraz,Rah Ahan,0,1,,,,,,,ogol,ogol:670952,,
-2009-0104,2008/09,Liga,,12,2008-10-26,,Aboomoslem,Damash Gilan,3,2,,,,,,,ogol,ogol:670953,,
-2009-0105,2008/09,Liga,,12,2008-10-26,,Foolad,Pas Hamedan,5,1,,,,,,,ogol,ogol:670954,,
-2009-0106,2008/09,Liga,,12,2008-10-26,,Persepolis,Sepahan,3,2,,,,,,,ogol,ogol:670955,,
-2009-0107,2008/09,Liga,,12,2008-10-26,,Malavan,Saba Qom,1,1,,,,,,,ogol,ogol:670957,,
-2009-0108,2008/09,Liga,,12,2008-10-27,,Esteghlal,Paykan,3,2,,,,,,,ogol,ogol:670956,,data do transfermarkt (o ogol dá 2008-10-26)
-2009-0109,2008/09,Liga,,13,2008-10-30,,Payam Mashhad,Saipa,1,3,,,,,,,ogol,ogol:670958,,
-2009-0110,2008/09,Liga,,13,2008-10-30,,Saba Qom,Foolad,1,1,,,,,,,ogol,ogol:670959,,
-2009-0111,2008/09,Liga,,13,2008-10-30,,Sepahan,Mes Kerman,1,0,,,,,,,ogol,ogol:670960,,
-2009-0112,2008/09,Liga,,13,2008-10-30,,Fajr Sepasi,Persepolis,1,0,,,,,,,ogol,ogol:670961,,
-2009-0113,2008/09,Liga,,13,2008-10-31,,Damash Gilan,Malavan,1,2,,,,,,,ogol,ogol:670962,,data do transfermarkt (o ogol dá 2008-10-30)
-2009-0114,2008/09,Liga,,13,2008-10-31,,Esteghlal Ahvaz,Pas Hamedan,0,0,,,,,,,ogol,ogol:670963,,data do transfermarkt (o ogol dá 2008-10-30)
-2009-0115,2008/09,Liga,,13,2008-10-31,,Paykan,Bargh Shiraz,1,0,,,,,,,ogol,ogol:670964,,data do transfermarkt (o ogol dá 2008-10-30)
-2009-0116,2008/09,Liga,,13,2008-10-31,,Rah Ahan,Aboomoslem,3,0,,,,,,,ogol,ogol:670965,,data do transfermarkt (o ogol dá 2008-10-30)
-2009-0117,2008/09,Liga,,13,2008-10-31,,Esteghlal,Zob Ahan,2,0,,,,,,,ogol,ogol:670966,,data do transfermarkt (o ogol dá 2008-10-30)
-2009-0118,2008/09,Liga,,14,2008-11-06,,Malavan,Esteghlal,2,2,,,,,,,ogol,ogol:670967,,
-2009-0119,2008/09,Liga,,14,2008-11-06,,Persepolis,Saba Qom,2,2,,,,,,,ogol,ogol:670968,,
-2009-0120,2008/09,Liga,,14,2008-11-07,,Foolad,Paykan,2,2,,,,,,,ogol,ogol:670969,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0121,2008/09,Liga,,14,2008-11-07,,Sepahan,Damash Gilan,1,1,,,,,,,ogol,ogol:670970,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0122,2008/09,Liga,,14,2008-11-07,,Pas Hamedan,Fajr Sepasi,1,1,,,,,,,ogol,ogol:670971,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0123,2008/09,Liga,,14,2008-11-07,,Payam Mashhad,Zob Ahan,1,3,,,,,,,ogol,ogol:670972,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0124,2008/09,Liga,,14,2008-11-07,,Mes Kerman,Rah Ahan,2,1,,,,,,,ogol,ogol:670973,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0125,2008/09,Liga,,14,2008-11-07,,Bargh Shiraz,Aboomoslem,2,2,,,,,,,ogol,ogol:670974,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0126,2008/09,Liga,,14,2008-11-07,,Saipa,Esteghlal Ahvaz,3,2,,,,,,,ogol,ogol:670975,,data do transfermarkt (o ogol dá 2008-11-06)
-2009-0127,2008/09,Liga,,15,2008-11-21,,Fajr Sepasi,Malavan,2,2,,,,,,,ogol,ogol:670976,,
-2009-0128,2008/09,Liga,,15,2008-11-21,,Esteghlal Ahvaz,Sepahan,1,3,,,,,,,ogol,ogol:670977,,
-2009-0129,2008/09,Liga,,15,2008-11-21,,Damash Gilan,Mes Kerman,2,2,,,,,,,ogol,ogol:670978,,
-2009-0130,2008/09,Liga,,15,2008-11-21,,Rah Ahan,Payam Mashhad,0,0,,,,,,,ogol,ogol:670979,,
-2009-0131,2008/09,Liga,,15,2008-11-21,,Saba Qom,Pas Hamedan,3,1,,,,,,,ogol,ogol:670980,,
-2009-0132,2008/09,Liga,,15,2008-11-21,,Esteghlal,Foolad,0,1,,,,,,,ogol,ogol:670981,,
-2009-0133,2008/09,Liga,,15,2008-11-21,,Aboomoslem,Saipa,0,0,,,,,,,ogol,ogol:670983,,
-2009-0134,2008/09,Liga,,15,2008-11-21,,Zob Ahan,Bargh Shiraz,2,1,,,,,,,ogol,ogol:670984,,
-2009-0135,2008/09,Liga,,15,2008-11-22,,Paykan,Persepolis,2,2,,,,,,,ogol,ogol:670982,,data do transfermarkt (o ogol dá 2008-11-21)
+2009-0017,2008/09,Liga,,3,2008-08-17,,Malavan,Persepolis,2,2,,,,,,,ogol,ogol:670868,,
+2009-0018,2008/09,Liga,,3,2008-08-17,,Pas Hamedan,Aboomoslem,2,1,,,,,,,ogol,ogol:670869,,
+2009-0019,2008/09,Liga,,3,2008-08-17,,Fajr Sepasi,Mes Kerman,2,0,,,,,,,ogol,ogol:670870,,
+2009-0020,2008/09,Liga,,3,2008-08-17,,Payam Mashhad,Foolad,1,2,,,,,,,ogol,ogol:670871,,
+2009-0021,2008/09,Liga,,3,2008-08-17,,Saipa,Paykan,0,1,,,,,,,ogol,ogol:670872,,
+2009-0022,2008/09,Liga,,3,2008-08-17,,Zob Ahan,Damash Gilan,2,1,,,,,,,ogol,ogol:670873,,
+2009-0023,2008/09,Liga,,3,2008-08-17,,Esteghlal Ahvaz,Rah Ahan,1,1,,,,,,,ogol,ogol:670874,,
+2009-0024,2008/09,Liga,,3,2008-08-17,,Esteghlal,Sepahan,1,1,,,,,,,ogol,ogol:670875,,
+2009-0025,2008/09,Liga,,3,2008-08-18,,Saba Qom,Bargh Shiraz,2,2,,,,,,,ogol,ogol:670876,,data do transfermarkt (o ogol dá 2008-08-17)
+2009-0026,2008/09,Liga,,4,2008-08-24,,Mes Kerman,Esteghlal,1,0,,,,,,,ogol,ogol:670877,,
+2009-0027,2008/09,Liga,,4,2008-08-24,,Damash Gilan,Payam Mashhad,1,1,,,,,,,ogol,ogol:670878,,
+2009-0028,2008/09,Liga,,4,2008-08-24,,Aboomoslem,Esteghlal Ahvaz,0,1,,,,,,,ogol,ogol:670879,,
+2009-0029,2008/09,Liga,,4,2008-08-24,,Bargh Shiraz,Pas Hamedan,2,0,,,,,,,ogol,ogol:670880,,
+2009-0030,2008/09,Liga,,4,2008-08-24,,Paykan,Fajr Sepasi,2,2,,,,,,,ogol,ogol:670881,,
+2009-0031,2008/09,Liga,,4,2008-08-24,,Sepahan,Saba Qom,2,0,,,,,,,ogol,ogol:670882,,
+2009-0032,2008/09,Liga,,4,2008-08-24,,Rah Ahan,Saipa,1,2,,,,,,,ogol,ogol:670883,,
+2009-0033,2008/09,Liga,,4,2008-08-24,,Foolad,Malavan,0,1,,,,,,,ogol,ogol:670884,,
+2009-0034,2008/09,Liga,,4,2008-08-24,,Persepolis,Zob Ahan,2,2,,,,,,,ogol,ogol:670885,,
+2009-0035,2008/09,Liga,,5,2008-09-11,,Bargh Shiraz,Foolad,1,1,,,,,,,ogol,ogol:670886,,
+2009-0036,2008/09,Liga,,5,2008-09-11,,Persepolis,Mes Kerman,0,1,,,,,,,ogol,ogol:670887,,
+2009-0037,2008/09,Liga,,5,2008-09-11,,Damash Gilan,Saipa,1,1,,,,,,,ogol,ogol:670888,,
+2009-0038,2008/09,Liga,,5,2008-09-12,,Esteghlal Ahvaz,Fajr Sepasi,1,1,,,,,,,ogol,ogol:670889,,data do transfermarkt (o ogol dá 2008-09-11)
+2009-0039,2008/09,Liga,,5,2008-09-12,,Aboomoslem,Zob Ahan,4,0,,,,,,,ogol,ogol:670890,,data do transfermarkt (o ogol dá 2008-09-11)
+2009-0040,2008/09,Liga,,5,2008-09-12,,Rah Ahan,Paykan,1,4,,,,,,,ogol,ogol:670891,,data do transfermarkt (o ogol dá 2008-09-11)
+2009-0041,2008/09,Liga,,5,2008-09-12,,Sepahan,Malavan,0,0,,,,,,,ogol,ogol:670892,,data do transfermarkt (o ogol dá 2008-09-11)
+2009-0042,2008/09,Liga,,5,2008-09-12,,Pas Hamedan,Payam Mashhad,1,0,,,,,,,ogol,ogol:670893,,data do transfermarkt (o ogol dá 2008-09-11)
+2009-0043,2008/09,Liga,,5,2008-09-12,,Saba Qom,Esteghlal,3,1,,,,,,,ogol,ogol:670894,,data do transfermarkt (o ogol dá 2008-09-11)
+2009-0044,2008/09,Liga,,6,2008-09-16,,Payam Mashhad,Persepolis,1,2,,,,,,,ogol,ogol:670895,,
+2009-0045,2008/09,Liga,,6,2008-09-18,,Damash Gilan,Rah Ahan,2,2,,,,,,,ogol,ogol:670896,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0046,2008/09,Liga,,6,2008-09-18,,Foolad,Aboomoslem,0,0,,,,,,,ogol,ogol:670897,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0047,2008/09,Liga,,6,2008-09-18,,Zob Ahan,Sepahan,2,1,,,,,,,ogol,ogol:670898,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0048,2008/09,Liga,,6,2008-09-18,,Paykan,Malavan,3,1,,,,,,,ogol,ogol:670899,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0049,2008/09,Liga,,6,2008-09-18,,Fajr Sepasi,Saba Qom,1,1,,,,,,,ogol,ogol:670900,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0050,2008/09,Liga,,6,2008-09-18,,Mes Kerman,Pas Hamedan,2,0,,,,,,,ogol,ogol:670901,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0051,2008/09,Liga,,6,2008-09-18,,Esteghlal,Esteghlal Ahvaz,6,0,,,,,,,ogol,ogol:670902,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0052,2008/09,Liga,,7,2008-09-25,,Bargh Shiraz,Mes Kerman,4,1,,,,,,,ogol,ogol:670904,,
+2009-0053,2008/09,Liga,,7,2008-09-25,,Esteghlal Ahvaz,Paykan,2,3,,,,,,,ogol,ogol:670905,,
+2009-0054,2008/09,Liga,,7,2008-09-25,,Sepahan,Foolad,2,0,,,,,,,ogol,ogol:670906,,
+2009-0055,2008/09,Liga,,7,2008-09-25,,Pas Hamedan,Zob Ahan,2,2,,,,,,,ogol,ogol:670907,,
+2009-0056,2008/09,Liga,,7,2008-09-25,,Saba Qom,Payam Mashhad,0,0,,,,,,,ogol,ogol:670908,,
+2009-0057,2008/09,Liga,,7,2008-09-25,,Persepolis,Damash Gilan,2,0,,,,,,,ogol,ogol:670909,,
+2009-0058,2008/09,Liga,,7,2008-09-25,,Aboomoslem,Fajr Sepasi,1,2,,,,,,,ogol,ogol:670910,,
+2009-0059,2008/09,Liga,,7,2008-09-27,,Esteghlal,Rah Ahan,2,1,,,,,,,ogol,ogol:670911,,data do transfermarkt (o ogol dá 2008-09-25)
+2009-0060,2008/09,Liga,,7,2008-09-28,,Malavan,Saipa,2,2,,,,,,,ogol,ogol:670912,,data do transfermarkt (o ogol dá 2008-09-25)
+2009-0061,2008/09,Liga,,8,2008-10-02,,Fajr Sepasi,Bargh Shiraz,0,1,,,,,,,ogol,ogol:670913,,data do transfermarkt (o ogol dá 2008-10-03)
+2009-0062,2008/09,Liga,,8,2008-10-02,,Foolad,Esteghlal Ahvaz,0,2,,,,,,,ogol,ogol:670914,,data do transfermarkt (o ogol dá 2008-10-03)
+2009-0063,2008/09,Liga,,8,2008-10-02,,Payam Mashhad,Paykan,1,1,,,,,,,ogol,ogol:670915,,data do transfermarkt (o ogol dá 2008-10-03)
+2009-0064,2008/09,Liga,,8,2008-10-02,,Damash Gilan,Saba Qom,1,2,,,,,,,ogol,ogol:670916,,data do transfermarkt (o ogol dá 2008-10-03)
+2009-0065,2008/09,Liga,,8,2008-10-03,,Persepolis,Esteghlal,1,1,,,,,,,ogol,ogol:670917,,
+2009-0066,2008/09,Liga,,8,2008-10-03,,Mes Kerman,Aboomoslem,3,1,,,,,,,ogol,ogol:670918,,
+2009-0067,2008/09,Liga,,8,2008-10-03,,Zob Ahan,Saipa,6,3,,,,,,,ogol,ogol:670919,,
+2009-0068,2008/09,Liga,,8,2008-10-03,,Pas Hamedan,Malavan,0,0,,,,,,,ogol,ogol:670920,,
+2009-0069,2008/09,Liga,,8,2008-10-03,,Rah Ahan,Sepahan,0,1,,,,,,,ogol,ogol:670921,,
+2009-0070,2008/09,Liga,,9,2008-10-07,,Bargh Shiraz,Sepahan,1,1,,,,,,,ogol,ogol:670922,,
+2009-0071,2008/09,Liga,,9,2008-10-07,,Zob Ahan,Rah Ahan,1,0,,,,,,,ogol,ogol:670923,,
+2009-0072,2008/09,Liga,,9,2008-10-07,,Saba Qom,Esteghlal Ahvaz,2,0,,,,,,,ogol,ogol:670924,,
+2009-0073,2008/09,Liga,,9,2008-10-07,,Esteghlal,Fajr Sepasi,5,2,,,,,,,ogol,ogol:670925,,
+2009-0074,2008/09,Liga,,9,2008-10-07,,Paykan,Damash Gilan,2,0,,,,,,,ogol,ogol:670926,,
+2009-0075,2008/09,Liga,,9,2008-10-07,,Malavan,Payam Mashhad,0,1,,,,,,,ogol,ogol:670927,,
+2009-0076,2008/09,Liga,,9,2008-10-07,,Saipa,Pas Hamedan,1,3,,,,,,,ogol,ogol:670928,,
+2009-0077,2008/09,Liga,,9,2008-10-07,,Foolad,Mes Kerman,2,2,,,,,,,ogol,ogol:670929,,
+2009-0078,2008/09,Liga,,9,2008-10-08,,Aboomoslem,Persepolis,4,3,,,,,,,ogol,ogol:670930,,data do transfermarkt (o ogol dá 2008-10-07)
+2009-0079,2008/09,Liga,,10,2008-10-17,,Paykan,Aboomoslem,2,0,,,,,,,ogol,ogol:670931,,
+2009-0080,2008/09,Liga,,10,2008-10-17,,Malavan,Mes Kerman,1,0,,,,,,,ogol,ogol:670932,,
+2009-0081,2008/09,Liga,,10,2008-10-17,,Fajr Sepasi,Damash Gilan,1,1,,,,,,,ogol,ogol:670933,,
+2009-0082,2008/09,Liga,,10,2008-10-17,,Pas Hamedan,Rah Ahan,1,0,,,,,,,ogol,ogol:670934,,
+2009-0083,2008/09,Liga,,10,2008-10-17,,Payam Mashhad,Esteghlal Ahvaz,2,1,,,,,,,ogol,ogol:670935,,
+2009-0084,2008/09,Liga,,10,2008-10-17,,Zob Ahan,Saba Qom,2,2,,,,,,,ogol,ogol:670936,,
+2009-0085,2008/09,Liga,,10,2008-10-17,,Esteghlal,Bargh Shiraz,1,1,,,,,,,ogol,ogol:670937,,
+2009-0086,2008/09,Liga,,10,2008-10-18,,Saipa,Sepahan,1,1,,,,,,,ogol,ogol:670938,,data do transfermarkt (o ogol dá 2008-10-17)
+2009-0087,2008/09,Liga,,10,2008-10-18,,Foolad,Persepolis,3,2,,,,,,,ogol,ogol:670939,,data do transfermarkt (o ogol dá 2008-10-17)
+2009-0088,2008/09,Liga,,11,2008-10-21,,Pas Hamedan,Esteghlal,2,4,,,,,,,ogol,ogol:670940,,
+2009-0089,2008/09,Liga,,11,2008-10-21,,Payam Mashhad,Aboomoslem,1,0,,,,,,,ogol,ogol:670941,,
+2009-0090,2008/09,Liga,,11,2008-10-21,,Fajr Sepasi,Zob Ahan,0,2,,,,,,,ogol,ogol:670942,,
+2009-0091,2008/09,Liga,,11,2008-10-21,,Rah Ahan,Saba Qom,1,1,,,,,,,ogol,ogol:670943,,
+2009-0092,2008/09,Liga,,11,2008-10-21,,Esteghlal Ahvaz,Malavan,3,0,,,,,,,ogol,ogol:670944,,
+2009-0093,2008/09,Liga,,11,2008-10-22,,Damash Gilan,Foolad,0,1,,,,,,,ogol,ogol:670945,,data do transfermarkt (o ogol dá 2008-10-21)
+2009-0094,2008/09,Liga,,11,2008-10-22,,Sepahan,Paykan,2,4,,,,,,,ogol,ogol:670946,,data do transfermarkt (o ogol dá 2008-10-21)
+2009-0095,2008/09,Liga,,11,2008-10-22,,Mes Kerman,Saipa,1,1,,,,,,,ogol,ogol:670947,,data do transfermarkt (o ogol dá 2008-10-21)
+2009-0096,2008/09,Liga,,11,2008-10-22,,Persepolis,Bargh Shiraz,3,1,,,,,,,ogol,ogol:670948,,data do transfermarkt (o ogol dá 2008-10-21)
+2009-0097,2008/09,Liga,,12,2008-10-26,,Saipa,Fajr Sepasi,0,2,,,,,,,ogol,ogol:670949,,
+2009-0098,2008/09,Liga,,12,2008-10-26,,Zob Ahan,Esteghlal Ahvaz,1,1,,,,,,,ogol,ogol:670950,,
+2009-0099,2008/09,Liga,,12,2008-10-26,,Mes Kerman,Payam Mashhad,3,3,,,,,,,ogol,ogol:670951,,
+2009-0100,2008/09,Liga,,12,2008-10-26,,Bargh Shiraz,Rah Ahan,0,1,,,,,,,ogol,ogol:670952,,
+2009-0101,2008/09,Liga,,12,2008-10-26,,Aboomoslem,Damash Gilan,3,2,,,,,,,ogol,ogol:670953,,
+2009-0102,2008/09,Liga,,12,2008-10-26,,Foolad,Pas Hamedan,5,1,,,,,,,ogol,ogol:670954,,
+2009-0103,2008/09,Liga,,12,2008-10-26,,Persepolis,Sepahan,3,2,,,,,,,ogol,ogol:670955,,
+2009-0104,2008/09,Liga,,12,2008-10-27,,Esteghlal,Paykan,3,2,,,,,,,ogol,ogol:670956,,data do transfermarkt (o ogol dá 2008-10-26)
+2009-0105,2008/09,Liga,,13,2008-10-30,,Payam Mashhad,Saipa,1,3,,,,,,,ogol,ogol:670958,,
+2009-0106,2008/09,Liga,,13,2008-10-30,,Saba Qom,Foolad,1,1,,,,,,,ogol,ogol:670959,,
+2009-0107,2008/09,Liga,,13,2008-10-30,,Sepahan,Mes Kerman,1,0,,,,,,,ogol,ogol:670960,,
+2009-0108,2008/09,Liga,,13,2008-10-30,,Fajr Sepasi,Persepolis,1,0,,,,,,,ogol,ogol:670961,,
+2009-0109,2008/09,Liga,,13,2008-10-31,,Damash Gilan,Malavan,1,2,,,,,,,ogol,ogol:670962,,data do transfermarkt (o ogol dá 2008-10-30)
+2009-0110,2008/09,Liga,,13,2008-10-31,,Esteghlal Ahvaz,Pas Hamedan,0,0,,,,,,,ogol,ogol:670963,,data do transfermarkt (o ogol dá 2008-10-30)
+2009-0111,2008/09,Liga,,13,2008-10-31,,Paykan,Bargh Shiraz,1,0,,,,,,,ogol,ogol:670964,,data do transfermarkt (o ogol dá 2008-10-30)
+2009-0112,2008/09,Liga,,13,2008-10-31,,Rah Ahan,Aboomoslem,3,0,,,,,,,ogol,ogol:670965,,data do transfermarkt (o ogol dá 2008-10-30)
+2009-0113,2008/09,Liga,,13,2008-10-31,,Esteghlal,Zob Ahan,2,0,,,,,,,ogol,ogol:670966,,data do transfermarkt (o ogol dá 2008-10-30)
+2009-0114,2008/09,Liga,,2,2008-11-03,,Foolad,Saipa,1,1,,,,,,,ogol,ogol:670866,,data do transfermarkt (o ogol dá 2008-08-09)
+2009-0115,2008/09,Liga,,2,2008-11-03,,Sepahan,Payam Mashhad,3,2,,,,,,,ogol,ogol:670867,,data do transfermarkt (o ogol dá 2008-08-09)
+2009-0116,2008/09,Liga,,14,2008-11-06,,Malavan,Esteghlal,2,2,,,,,,,ogol,ogol:670967,,
+2009-0117,2008/09,Liga,,14,2008-11-06,,Persepolis,Saba Qom,2,2,,,,,,,ogol,ogol:670968,,
+2009-0118,2008/09,Liga,,14,2008-11-07,,Foolad,Paykan,2,2,,,,,,,ogol,ogol:670969,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0119,2008/09,Liga,,14,2008-11-07,,Sepahan,Damash Gilan,1,1,,,,,,,ogol,ogol:670970,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0120,2008/09,Liga,,14,2008-11-07,,Pas Hamedan,Fajr Sepasi,1,1,,,,,,,ogol,ogol:670971,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0121,2008/09,Liga,,14,2008-11-07,,Payam Mashhad,Zob Ahan,1,3,,,,,,,ogol,ogol:670972,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0122,2008/09,Liga,,14,2008-11-07,,Mes Kerman,Rah Ahan,2,1,,,,,,,ogol,ogol:670973,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0123,2008/09,Liga,,14,2008-11-07,,Bargh Shiraz,Aboomoslem,2,2,,,,,,,ogol,ogol:670974,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0124,2008/09,Liga,,14,2008-11-07,,Saipa,Esteghlal Ahvaz,3,2,,,,,,,ogol,ogol:670975,,data do transfermarkt (o ogol dá 2008-11-06)
+2009-0125,2008/09,Liga,,6,2008-11-21,,Saipa,Bargh Shiraz,2,2,,,,,,,ogol,ogol:670903,,data do transfermarkt (o ogol dá 2008-09-16)
+2009-0126,2008/09,Liga,,15,2008-11-21,,Fajr Sepasi,Malavan,2,2,,,,,,,ogol,ogol:670976,,
+2009-0127,2008/09,Liga,,15,2008-11-21,,Esteghlal Ahvaz,Sepahan,1,3,,,,,,,ogol,ogol:670977,,
+2009-0128,2008/09,Liga,,15,2008-11-21,,Damash Gilan,Mes Kerman,2,2,,,,,,,ogol,ogol:670978,,
+2009-0129,2008/09,Liga,,15,2008-11-21,,Rah Ahan,Payam Mashhad,0,0,,,,,,,ogol,ogol:670979,,
+2009-0130,2008/09,Liga,,15,2008-11-21,,Saba Qom,Pas Hamedan,3,1,,,,,,,ogol,ogol:670980,,
+2009-0131,2008/09,Liga,,15,2008-11-21,,Esteghlal,Foolad,0,1,,,,,,,ogol,ogol:670981,,
+2009-0132,2008/09,Liga,,15,2008-11-22,,Paykan,Persepolis,2,2,,,,,,,ogol,ogol:670982,,data do transfermarkt (o ogol dá 2008-11-21)
+2009-0133,2008/09,Liga,,12,2008-11-25,,Malavan,Saba Qom,1,1,,,,,,,ogol,ogol:670957,,data do transfermarkt (o ogol dá 2008-10-26)
+2009-0134,2008/09,Liga,,15,2008-11-25,,Aboomoslem,Saipa,0,0,,,,,,,ogol,ogol:670983,,data do transfermarkt (o ogol dá 2008-11-21)
+2009-0135,2008/09,Liga,,15,2008-11-25,,Zob Ahan,Bargh Shiraz,2,1,,,,,,,ogol,ogol:670984,,data do transfermarkt (o ogol dá 2008-11-21)
 2009-0136,2008/09,Liga,,16,2008-11-25,,Foolad,Rah Ahan,2,3,,,,,,,ogol,ogol:670985,,
-2009-0137,2008/09,Liga,,16,2008-11-25,,Bargh Shiraz,Damash Gilan,1,1,,,,,,,ogol,ogol:670988,,
-2009-0138,2008/09,Liga,,16,2008-11-25,,Payam Mashhad,Fajr Sepasi,0,1,,,,,,,ogol,ogol:670989,,
-2009-0139,2008/09,Liga,,16,2008-11-25,,Malavan,Zob Ahan,1,1,,,,,,,ogol,ogol:670990,,
-2009-0140,2008/09,Liga,,16,2008-11-25,,Sepahan,Aboomoslem,2,1,,,,,,,ogol,ogol:670991,,
-2009-0141,2008/09,Liga,,16,2008-11-25,,Saipa,Esteghlal,0,2,,,,,,,ogol,ogol:670992,,
-2009-0142,2008/09,Liga,,16,2008-11-25,,Mes Kerman,Saba Qom,3,1,,,,,,,ogol,ogol:670993,,
-2009-0143,2008/09,Liga,,16,2008-11-26,,Pas Hamedan,Paykan,2,0,,,,,,,ogol,ogol:670986,,data do transfermarkt (o ogol dá 2008-11-25)
-2009-0144,2008/09,Liga,,16,2008-11-26,,Persepolis,Esteghlal Ahvaz,1,0,,,,,,,ogol,ogol:670987,,data do transfermarkt (o ogol dá 2008-11-25)
-2009-0145,2008/09,Liga,,17,2008-11-29,,Aboomoslem,Malavan,2,2,,,,,,,ogol,ogol:670994,,
-2009-0146,2008/09,Liga,,17,2008-11-29,,Esteghlal,Payam Mashhad,5,0,,,,,,,ogol,ogol:670995,,
-2009-0147,2008/09,Liga,,17,2008-11-29,,Damash Gilan,Pas Hamedan,1,0,,,,,,,ogol,ogol:670996,,
-2009-0148,2008/09,Liga,,17,2008-11-29,,Fajr Sepasi,Sepahan,1,0,,,,,,,ogol,ogol:670997,,
-2009-0149,2008/09,Liga,,17,2008-11-29,,Esteghlal Ahvaz,Bargh Shiraz,1,0,,,,,,,ogol,ogol:670998,,
-2009-0150,2008/09,Liga,,17,2008-11-29,,Paykan,Mes Kerman,1,1,,,,,,,ogol,ogol:670999,,
-2009-0151,2008/09,Liga,,17,2008-11-29,,Saba Qom,Saipa,2,0,,,,,,,ogol,ogol:671000,,
-2009-0152,2008/09,Liga,,17,2008-11-29,,Zob Ahan,Foolad,2,2,,,,,,,ogol,ogol:671001,,
-2009-0153,2008/09,Liga,,17,2008-11-29,,Rah Ahan,Persepolis,1,2,,,,,,,ogol,ogol:671002,,
-2009-0154,2008/09,Liga,,18,2008-12-04,,Mes Kerman,Zob Ahan,2,2,,,,,,,ogol,ogol:671004,,
-2009-0155,2008/09,Liga,,18,2008-12-04,,Damash Gilan,Esteghlal Ahvaz,2,4,,,,,,,ogol,ogol:671005,,
-2009-0156,2008/09,Liga,,18,2008-12-04,,Sepahan,Pas Hamedan,2,2,,,,,,,ogol,ogol:671006,,
-2009-0157,2008/09,Liga,,18,2008-12-04,,Paykan,Saba Qom,0,1,,,,,,,ogol,ogol:671007,,
-2009-0158,2008/09,Liga,,18,2008-12-04,,Rah Ahan,Malavan,1,0,,,,,,,ogol,ogol:671008,,
-2009-0159,2008/09,Liga,,18,2008-12-04,,Foolad,Fajr Sepasi,0,1,,,,,,,ogol,ogol:671009,,
-2009-0160,2008/09,Liga,,18,2008-12-04,,Persepolis,Saipa,1,1,,,,,,,ogol,ogol:671010,,
-2009-0161,2008/09,Liga,,18,2008-12-07,,Aboomoslem,Esteghlal,0,2,,,,,,,ogol,ogol:671003,,data do transfermarkt (o ogol dá 2008-12-04)
-2009-0162,2008/09,Liga,,19,2008-12-08,,Fajr Sepasi,Rah Ahan,1,3,,,,,,,ogol,ogol:671012,,
-2009-0163,2008/09,Liga,,19,2008-12-08,,Payam Mashhad,Sepahan,2,2,,,,,,,ogol,ogol:671013,,
-2009-0164,2008/09,Liga,,19,2008-12-08,,Esteghlal Ahvaz,Mes Kerman,1,0,,,,,,,ogol,ogol:671014,,placar da RSSSF (1-0; o ogol dá 2-0): a tabela da RSSSF fecha com ele
-2009-0165,2008/09,Liga,,19,2008-12-08,,Malavan,Bargh Shiraz,1,0,,,,,,,ogol,ogol:671015,,
-2009-0166,2008/09,Liga,,19,2008-12-08,,Saba Qom,Aboomoslem,1,0,,,,,,,ogol,ogol:671016,,
-2009-0167,2008/09,Liga,,19,2008-12-08,,Zob Ahan,Paykan,2,0,,,,,,,ogol,ogol:671017,,
-2009-0168,2008/09,Liga,,19,2008-12-08,,Esteghlal,Damash Gilan,4,2,,,,,,,ogol,ogol:671018,,
-2009-0169,2008/09,Liga,,19,2008-12-08,,Pas Hamedan,Persepolis,0,3,,,,,,,ogol,ogol:671019,,
-2009-0170,2008/09,Liga,,19,2008-12-08,,Saipa,Foolad,3,2,,,,,,,ogol,ogol:671020,,
+2009-0137,2008/09,Liga,,16,2008-11-26,,Pas Hamedan,Paykan,2,0,,,,,,,ogol,ogol:670986,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0138,2008/09,Liga,,16,2008-11-26,,Persepolis,Esteghlal Ahvaz,1,0,,,,,,,ogol,ogol:670987,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0139,2008/09,Liga,,16,2008-11-29,,Bargh Shiraz,Damash Gilan,1,1,,,,,,,ogol,ogol:670988,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0140,2008/09,Liga,,16,2008-11-29,,Payam Mashhad,Fajr Sepasi,0,1,,,,,,,ogol,ogol:670989,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0141,2008/09,Liga,,16,2008-11-29,,Malavan,Zob Ahan,1,1,,,,,,,ogol,ogol:670990,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0142,2008/09,Liga,,16,2008-11-29,,Sepahan,Aboomoslem,2,1,,,,,,,ogol,ogol:670991,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0143,2008/09,Liga,,16,2008-11-29,,Saipa,Esteghlal,0,2,,,,,,,ogol,ogol:670992,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0144,2008/09,Liga,,16,2008-11-30,,Mes Kerman,Saba Qom,3,1,,,,,,,ogol,ogol:670993,,data do transfermarkt (o ogol dá 2008-11-25)
+2009-0145,2008/09,Liga,,17,2008-12-03,,Aboomoslem,Malavan,2,2,,,,,,,ogol,ogol:670994,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0146,2008/09,Liga,,17,2008-12-03,,Esteghlal,Payam Mashhad,5,0,,,,,,,ogol,ogol:670995,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0147,2008/09,Liga,,17,2008-12-04,,Damash Gilan,Pas Hamedan,1,0,,,,,,,ogol,ogol:670996,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0148,2008/09,Liga,,17,2008-12-04,,Fajr Sepasi,Sepahan,1,0,,,,,,,ogol,ogol:670997,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0149,2008/09,Liga,,17,2008-12-04,,Esteghlal Ahvaz,Bargh Shiraz,1,0,,,,,,,ogol,ogol:670998,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0150,2008/09,Liga,,17,2008-12-04,,Paykan,Mes Kerman,1,1,,,,,,,ogol,ogol:670999,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0151,2008/09,Liga,,17,2008-12-04,,Saba Qom,Saipa,2,0,,,,,,,ogol,ogol:671000,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0152,2008/09,Liga,,17,2008-12-04,,Zob Ahan,Foolad,2,2,,,,,,,ogol,ogol:671001,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0153,2008/09,Liga,,17,2008-12-04,,Rah Ahan,Persepolis,1,2,,,,,,,ogol,ogol:671002,,data do transfermarkt (o ogol dá 2008-11-29)
+2009-0154,2008/09,Liga,,18,2008-12-07,,Aboomoslem,Esteghlal,0,2,,,,,,,ogol,ogol:671003,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0155,2008/09,Liga,,18,2008-12-08,,Mes Kerman,Zob Ahan,2,2,,,,,,,ogol,ogol:671004,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0156,2008/09,Liga,,18,2008-12-08,,Damash Gilan,Esteghlal Ahvaz,2,4,,,,,,,ogol,ogol:671005,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0157,2008/09,Liga,,18,2008-12-08,,Sepahan,Pas Hamedan,2,2,,,,,,,ogol,ogol:671006,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0158,2008/09,Liga,,18,2008-12-08,,Paykan,Saba Qom,0,1,,,,,,,ogol,ogol:671007,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0159,2008/09,Liga,,18,2008-12-08,,Rah Ahan,Malavan,1,0,,,,,,,ogol,ogol:671008,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0160,2008/09,Liga,,18,2008-12-08,,Foolad,Fajr Sepasi,0,1,,,,,,,ogol,ogol:671009,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0161,2008/09,Liga,,18,2008-12-09,,Persepolis,Saipa,1,1,,,,,,,ogol,ogol:671010,,data do transfermarkt (o ogol dá 2008-12-04)
+2009-0162,2008/09,Liga,,19,2008-12-12,,Fajr Sepasi,Rah Ahan,1,3,,,,,,,ogol,ogol:671012,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0163,2008/09,Liga,,19,2008-12-12,,Payam Mashhad,Sepahan,2,2,,,,,,,ogol,ogol:671013,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0164,2008/09,Liga,,19,2008-12-12,,Esteghlal Ahvaz,Mes Kerman,1,0,,,,,,,ogol,ogol:671014,,placar da RSSSF (1-0; o ogol dá 2-0): a tabela da RSSSF fecha com ele; data do transfermarkt (o ogol dá 2008-12-08)
+2009-0165,2008/09,Liga,,19,2008-12-12,,Malavan,Bargh Shiraz,1,0,,,,,,,ogol,ogol:671015,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0166,2008/09,Liga,,19,2008-12-12,,Saba Qom,Aboomoslem,1,0,,,,,,,ogol,ogol:671016,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0167,2008/09,Liga,,19,2008-12-12,,Zob Ahan,Paykan,2,0,,,,,,,ogol,ogol:671017,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0168,2008/09,Liga,,19,2008-12-12,,Esteghlal,Damash Gilan,4,2,,,,,,,ogol,ogol:671018,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0169,2008/09,Liga,,19,2008-12-13,,Pas Hamedan,Persepolis,0,3,,,,,,,ogol,ogol:671019,,data do transfermarkt (o ogol dá 2008-12-08)
+2009-0170,2008/09,Liga,,19,2008-12-13,,Saipa,Foolad,3,2,,,,,,,ogol,ogol:671020,,data do transfermarkt (o ogol dá 2008-12-08)
 2009-0171,2008/09,Liga,,20,2008-12-29,,Aboomoslem,Pas Hamedan,2,1,,,,,,,ogol,ogol:671021,,
 2009-0172,2008/09,Liga,,20,2008-12-29,,Rah Ahan,Esteghlal Ahvaz,2,2,,,,,,,ogol,ogol:671026,,
 2009-0173,2008/09,Liga,,20,2008-12-29,,Foolad,Payam Mashhad,3,0,,,,,,,ogol,ogol:671028,,
@@ -4742,9 +4742,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0085,2017/18,Liga,,11,2017-11-02,,Esteghlal Khuzestan,Siah Jamegan,2,1,,,,,,,ogol,ogol:5590230,,data do transfermarkt (o ogol dá 2017-11-01)
 2018-0086,2017/18,Liga,,11,2017-11-02,,Pars Jonoubi Jam,Sepidrood,3,1,,,,,,,ogol,ogol:5590232,,data do transfermarkt (o ogol dá 2017-11-01)
 2018-0087,2017/18,Liga,,11,2017-11-03,,Sanat Naft,Gostaresh Foolad,0,1,,,,,,,ogol,ogol:5590234,,
-2018-0088,2017/18,Liga,,12,2017-11-14,,Siah Jamegan,Esteghlal,0,0,,,,,,,ogol,ogol:5590244,,
-2018-0089,2017/18,Liga,,12,2017-11-15,,Gostaresh Foolad,Esteghlal Khuzestan,2,1,,,,,,,ogol,ogol:5590238,,
-2018-0090,2017/18,Liga,,12,2017-11-15,,Paykan,Sanat Naft,1,1,,,,,,,ogol,ogol:5590240,,
+2018-0088,2017/18,Liga,,12,2017-11-15,,Gostaresh Foolad,Esteghlal Khuzestan,2,1,,,,,,,ogol,ogol:5590238,,
+2018-0089,2017/18,Liga,,12,2017-11-15,,Paykan,Sanat Naft,1,1,,,,,,,ogol,ogol:5590240,,
+2018-0090,2017/18,Liga,,12,2017-11-20,,Siah Jamegan,Esteghlal,0,0,,,,,,,ogol,ogol:5590244,,data do transfermarkt (o ogol dá 2017-11-14)
 2018-0091,2017/18,Liga,,12,2017-11-20,,Sepidrood,Zob Ahan,1,2,,,,,,,ogol,ogol:5590243,,
 2018-0092,2017/18,Liga,,12,2017-11-20,,Sepahan,Tractor,3,0,,,,,,,ogol,ogol:5590242,,
 2018-0093,2017/18,Liga,,12,2017-11-20,,Naft Tehran,Saipa,0,1,,,,,,,ogol,ogol:5590239,,
@@ -4950,44 +4950,44 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0053,2018/19,Liga,,7,2018-09-22,,Nassaji Mazandaran,Esteghlal,0,0,,,,,,,ogol,ogol:6091843,,
 2019-0054,2018/19,Liga,,7,2018-09-23,,Shahr Khodro,Tractor,0,0,,,,,,,ogol,ogol:6091846,,
 2019-0055,2018/19,Liga,,7,2018-09-23,,Persepolis,Sepidrood,1,0,,,,,,,ogol,ogol:6091845,,
-2019-0056,2018/19,Liga,,6,2018-10-06,,Naft Masjed Soleyman,Esteghlal,1,2,,,,,,,ogol,ogol:6091834,,
-2019-0057,2018/19,Liga,,8,2018-10-18,,Esteghlal,Persepolis,0,0,,,,,,,ogol,ogol:6091847,,
-2019-0058,2018/19,Liga,,8,2018-10-19,,Tractor,Esteghlal Khuzestan,6,0,,,,,,,ogol,ogol:6091848,,
-2019-0059,2018/19,Liga,,8,2018-10-19,,Zob Ahan,Sanat Naft,2,2,,,,,,,ogol,ogol:6091849,,
-2019-0060,2018/19,Liga,,8,2018-10-19,,Nassaji Mazandaran,Saipa,1,1,,,,,,,ogol,ogol:6091850,,
-2019-0061,2018/19,Liga,,8,2018-10-19,,Naft Masjed Soleyman,Sepahan,0,2,,,,,,,ogol,ogol:6091851,,
-2019-0062,2018/19,Liga,,8,2018-10-19,,Pars Jonoubi Jam,Shahr Khodro,1,1,,,,,,,ogol,ogol:6091852,,
-2019-0063,2018/19,Liga,,8,2018-10-19,,Paykan,Sepidrood,1,0,,,,,,,ogol,ogol:6091853,,
-2019-0064,2018/19,Liga,,8,2018-10-20,,Foolad,Machine Sazi,1,1,,,,,,,ogol,ogol:6091854,,
-2019-0065,2018/19,Liga,,9,2018-10-20,,Sanat Naft,Tractor,2,1,,,,,,,ogol,ogol:6091859,,corrigido: o ogol dá Tractor 1-2 Sanat Naft em 27/10/2018 (o Tractor mandante nos dois turnos); a RSSSF e o transfermarkt dão Sanat Naft 2-1 Tractor em 20/10/2018 (IRN1-005)
-2019-0066,2018/19,Liga,,9,2018-10-27,,Saipa,Esteghlal,1,2,,,,,,,ogol,ogol:6091855,,
-2019-0067,2018/19,Liga,,9,2018-10-27,,Machine Sazi,Naft Masjed Soleyman,1,1,,,,,,,ogol,ogol:6091856,,
-2019-0068,2018/19,Liga,,9,2018-10-27,,Shahr Khodro,Foolad,2,0,,,,,,,ogol,ogol:6091857,,
-2019-0069,2018/19,Liga,,9,2018-10-27,,Sepidrood,Zob Ahan,0,0,,,,,,,ogol,ogol:6091858,,
-2019-0070,2018/19,Liga,,9,2018-10-27,,Sepahan,Nassaji Mazandaran,3,2,,,,,,,ogol,ogol:6091861,,
-2019-0071,2018/19,Liga,,9,2018-10-27,,Esteghlal Khuzestan,Pars Jonoubi Jam,0,2,,,,,,,ogol,ogol:6091862,,
-2019-0072,2018/19,Liga,,10,2018-11-03,,Zob Ahan,Paykan,1,1,,,,,,,ogol,ogol:6091863,,
-2019-0073,2018/19,Liga,,10,2018-11-03,,Nassaji Mazandaran,Machine Sazi,0,0,,,,,,,ogol,ogol:6091864,,
-2019-0074,2018/19,Liga,,10,2018-11-03,,Saipa,Persepolis,1,1,,,,,,,ogol,ogol:6091865,,
-2019-0075,2018/19,Liga,,10,2018-11-03,,Naft Masjed Soleyman,Shahr Khodro,0,1,,,,,,,ogol,ogol:6091866,,
-2019-0076,2018/19,Liga,,10,2018-11-04,,Tractor,Sepidrood,2,1,,,,,,,ogol,ogol:6091867,,
-2019-0077,2018/19,Liga,,10,2018-11-04,,Esteghlal,Sepahan,0,1,,,,,,,ogol,ogol:6091868,,
-2019-0078,2018/19,Liga,,10,2018-11-04,,Pars Jonoubi Jam,Sanat Naft,2,2,,,,,,,ogol,ogol:6091869,,
-2019-0079,2018/19,Liga,,10,2018-11-04,,Foolad,Esteghlal Khuzestan,0,0,,,,,,,ogol,ogol:6091870,,
-2019-0080,2018/19,Liga,,11,2018-11-09,,Sepahan,Saipa,3,0,,,,,,,ogol,ogol:6091872,,
-2019-0081,2018/19,Liga,,12,2018-11-09,,Tractor,Zob Ahan,4,1,,,,,,,ogol,ogol:6091884,,
-2019-0082,2018/19,Liga,,11,2018-11-13,,Esteghlal Khuzestan,Naft Masjed Soleyman,1,2,,,,,,,ogol,ogol:6091871,,
-2019-0083,2018/19,Liga,,11,2018-11-13,,Paykan,Tractor,1,2,,,,,,,ogol,ogol:6091873,,
-2019-0084,2018/19,Liga,,11,2018-11-14,,Sanat Naft,Foolad,0,0,,,,,,,ogol,ogol:6091874,,
-2019-0085,2018/19,Liga,,11,2018-11-14,,Machine Sazi,Esteghlal,0,0,,,,,,,ogol,ogol:6091875,,
-2019-0086,2018/19,Liga,,11,2018-11-14,,Shahr Khodro,Nassaji Mazandaran,3,0,,,,,,,ogol,ogol:6091876,,
-2019-0087,2018/19,Liga,,11,2018-11-14,,Sepidrood,Pars Jonoubi Jam,1,0,,,,,,,ogol,ogol:6091877,,
-2019-0088,2018/19,Liga,,9,2018-11-19,,Persepolis,Paykan,2,1,,,,,,,ogol,ogol:6091860,,
-2019-0089,2018/19,Liga,,12,2018-11-22,,Nassaji Mazandaran,Esteghlal Khuzestan,2,0,,,,,,,ogol,ogol:6091879,,
-2019-0090,2018/19,Liga,,12,2018-11-22,,Naft Masjed Soleyman,Sanat Naft,1,1,,,,,,,ogol,ogol:6091880,,
-2019-0091,2018/19,Liga,,12,2018-11-22,,Pars Jonoubi Jam,Paykan,3,0,,,,,,,ogol,ogol:6091881,,
-2019-0092,2018/19,Liga,,12,2018-11-23,,Saipa,Machine Sazi,0,0,,,,,,,ogol,ogol:6091882,,
-2019-0093,2018/19,Liga,,12,2018-11-23,,Foolad,Sepidrood,0,1,,,,,,,ogol,ogol:6091885,,
+2019-0056,2018/19,Liga,,8,2018-09-27,,Esteghlal,Persepolis,0,0,,,,,,,ogol,ogol:6091847,,data do transfermarkt (o ogol dá 2018-10-18)
+2019-0057,2018/19,Liga,,8,2018-09-27,,Naft Masjed Soleyman,Sepahan,0,2,,,,,,,ogol,ogol:6091851,,data do transfermarkt (o ogol dá 2018-10-19)
+2019-0058,2018/19,Liga,,8,2018-09-28,,Tractor,Esteghlal Khuzestan,6,0,,,,,,,ogol,ogol:6091848,,data do transfermarkt (o ogol dá 2018-10-19)
+2019-0059,2018/19,Liga,,8,2018-09-28,,Zob Ahan,Sanat Naft,2,2,,,,,,,ogol,ogol:6091849,,data do transfermarkt (o ogol dá 2018-10-19)
+2019-0060,2018/19,Liga,,8,2018-09-28,,Nassaji Mazandaran,Saipa,1,1,,,,,,,ogol,ogol:6091850,,data do transfermarkt (o ogol dá 2018-10-19)
+2019-0061,2018/19,Liga,,8,2018-09-28,,Pars Jonoubi Jam,Shahr Khodro,1,1,,,,,,,ogol,ogol:6091852,,data do transfermarkt (o ogol dá 2018-10-19)
+2019-0062,2018/19,Liga,,8,2018-09-28,,Paykan,Sepidrood,1,0,,,,,,,ogol,ogol:6091853,,data do transfermarkt (o ogol dá 2018-10-19)
+2019-0063,2018/19,Liga,,8,2018-09-29,,Foolad,Machine Sazi,1,1,,,,,,,ogol,ogol:6091854,,data do transfermarkt (o ogol dá 2018-10-20)
+2019-0064,2018/19,Liga,,6,2018-10-06,,Naft Masjed Soleyman,Esteghlal,1,2,,,,,,,ogol,ogol:6091834,,
+2019-0065,2018/19,Liga,,9,2018-10-18,,Shahr Khodro,Foolad,2,0,,,,,,,ogol,ogol:6091857,,data do transfermarkt (o ogol dá 2018-10-27)
+2019-0066,2018/19,Liga,,9,2018-10-19,,Saipa,Esteghlal,1,2,,,,,,,ogol,ogol:6091855,,data do transfermarkt (o ogol dá 2018-10-27)
+2019-0067,2018/19,Liga,,9,2018-10-19,,Machine Sazi,Naft Masjed Soleyman,1,1,,,,,,,ogol,ogol:6091856,,data do transfermarkt (o ogol dá 2018-10-27)
+2019-0068,2018/19,Liga,,9,2018-10-19,,Sepidrood,Zob Ahan,0,0,,,,,,,ogol,ogol:6091858,,data do transfermarkt (o ogol dá 2018-10-27)
+2019-0069,2018/19,Liga,,9,2018-10-19,,Sepahan,Nassaji Mazandaran,3,2,,,,,,,ogol,ogol:6091861,,data do transfermarkt (o ogol dá 2018-10-27)
+2019-0070,2018/19,Liga,,9,2018-10-19,,Esteghlal Khuzestan,Pars Jonoubi Jam,0,2,,,,,,,ogol,ogol:6091862,,data do transfermarkt (o ogol dá 2018-10-27)
+2019-0071,2018/19,Liga,,9,2018-10-20,,Sanat Naft,Tractor,2,1,,,,,,,ogol,ogol:6091859,,corrigido: o ogol dá Tractor 1-2 Sanat Naft em 27/10/2018 (o Tractor mandante nos dois turnos); a RSSSF e o transfermarkt dão Sanat Naft 2-1 Tractor em 20/10/2018 (IRN1-005)
+2019-0072,2018/19,Liga,,10,2018-10-25,,Zob Ahan,Paykan,1,1,,,,,,,ogol,ogol:6091863,,data do transfermarkt (o ogol dá 2018-11-03)
+2019-0073,2018/19,Liga,,10,2018-10-25,,Nassaji Mazandaran,Machine Sazi,0,0,,,,,,,ogol,ogol:6091864,,data do transfermarkt (o ogol dá 2018-11-03)
+2019-0074,2018/19,Liga,,10,2018-10-25,,Naft Masjed Soleyman,Shahr Khodro,0,1,,,,,,,ogol,ogol:6091866,,data do transfermarkt (o ogol dá 2018-11-03)
+2019-0075,2018/19,Liga,,10,2018-10-26,,Tractor,Sepidrood,2,1,,,,,,,ogol,ogol:6091867,,data do transfermarkt (o ogol dá 2018-11-04)
+2019-0076,2018/19,Liga,,10,2018-10-26,,Esteghlal,Sepahan,0,1,,,,,,,ogol,ogol:6091868,,data do transfermarkt (o ogol dá 2018-11-04)
+2019-0077,2018/19,Liga,,10,2018-10-26,,Pars Jonoubi Jam,Sanat Naft,2,2,,,,,,,ogol,ogol:6091869,,data do transfermarkt (o ogol dá 2018-11-04)
+2019-0078,2018/19,Liga,,10,2018-10-26,,Foolad,Esteghlal Khuzestan,0,0,,,,,,,ogol,ogol:6091870,,data do transfermarkt (o ogol dá 2018-11-04)
+2019-0079,2018/19,Liga,,10,2018-10-27,,Saipa,Persepolis,1,1,,,,,,,ogol,ogol:6091865,,data do transfermarkt (o ogol dá 2018-11-03)
+2019-0080,2018/19,Liga,,11,2018-11-02,,Esteghlal Khuzestan,Naft Masjed Soleyman,1,2,,,,,,,ogol,ogol:6091871,,data do transfermarkt (o ogol dá 2018-11-13)
+2019-0081,2018/19,Liga,,11,2018-11-02,,Paykan,Tractor,1,2,,,,,,,ogol,ogol:6091873,,data do transfermarkt (o ogol dá 2018-11-13)
+2019-0082,2018/19,Liga,,11,2018-11-02,,Shahr Khodro,Nassaji Mazandaran,3,0,,,,,,,ogol,ogol:6091876,,data do transfermarkt (o ogol dá 2018-11-14)
+2019-0083,2018/19,Liga,,11,2018-11-02,,Sepidrood,Pars Jonoubi Jam,1,0,,,,,,,ogol,ogol:6091877,,data do transfermarkt (o ogol dá 2018-11-14)
+2019-0084,2018/19,Liga,,11,2018-11-03,,Sanat Naft,Foolad,0,0,,,,,,,ogol,ogol:6091874,,data do transfermarkt (o ogol dá 2018-11-14)
+2019-0085,2018/19,Liga,,11,2018-11-05,,Machine Sazi,Esteghlal,0,0,,,,,,,ogol,ogol:6091875,,data do transfermarkt (o ogol dá 2018-11-14)
+2019-0086,2018/19,Liga,,11,2018-11-09,,Sepahan,Saipa,3,0,,,,,,,ogol,ogol:6091872,,
+2019-0087,2018/19,Liga,,12,2018-11-09,,Tractor,Zob Ahan,4,1,,,,,,,ogol,ogol:6091884,,
+2019-0088,2018/19,Liga,,12,2018-11-09,,Nassaji Mazandaran,Esteghlal Khuzestan,2,0,,,,,,,ogol,ogol:6091879,,data do transfermarkt (o ogol dá 2018-11-22)
+2019-0089,2018/19,Liga,,12,2018-11-09,,Pars Jonoubi Jam,Paykan,3,0,,,,,,,ogol,ogol:6091881,,data do transfermarkt (o ogol dá 2018-11-22)
+2019-0090,2018/19,Liga,,12,2018-11-10,,Foolad,Sepidrood,0,1,,,,,,,ogol,ogol:6091885,,data do transfermarkt (o ogol dá 2018-11-23)
+2019-0091,2018/19,Liga,,12,2018-11-11,,Naft Masjed Soleyman,Sanat Naft,1,1,,,,,,,ogol,ogol:6091880,,data do transfermarkt (o ogol dá 2018-11-22)
+2019-0092,2018/19,Liga,,12,2018-11-14,,Saipa,Machine Sazi,0,0,,,,,,,ogol,ogol:6091882,,data do transfermarkt (o ogol dá 2018-11-23)
+2019-0093,2018/19,Liga,,9,2018-11-19,,Persepolis,Paykan,2,1,,,,,,,ogol,ogol:6091860,,
 2019-0094,2018/19,Liga,,13,2018-11-23,,Paykan,Foolad,2,3,,,,,,,ogol,ogol:6091887,,
 2019-0095,2018/19,Liga,,13,2018-11-23,,Machine Sazi,Sepahan,1,1,,,,,,,ogol,ogol:6091888,,
 2019-0096,2018/19,Liga,,13,2018-11-23,,Sepidrood,Naft Masjed Soleyman,0,1,,,,,,,ogol,ogol:6091891,,
@@ -4996,20 +4996,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0099,2018/19,Liga,,13,2018-11-25,,Persepolis,Tractor,0,0,,,,,,,ogol,ogol:6091893,,
 2019-0100,2018/19,Liga,,13,2018-11-25,,Shahr Khodro,Saipa,1,0,,,,,,,ogol,ogol:6091892,,
 2019-0101,2018/19,Liga,,13,2018-11-25,,Esteghlal Khuzestan,Esteghlal,0,1,,,,,,,ogol,ogol:6091890,,
-2019-0102,2018/19,Liga,,14,2018-11-30,,Saipa,Esteghlal Khuzestan,1,1,,,,,,,ogol,ogol:6091898,,
-2019-0103,2018/19,Liga,,14,2018-12-01,,Pars Jonoubi Jam,Tractor,0,1,,,,,,,ogol,ogol:6091896,,
-2019-0104,2018/19,Liga,,11,2018-12-04,,Persepolis,Zob Ahan,1,0,,,,,,,ogol,ogol:6091878,,
-2019-0105,2018/19,Liga,,14,2018-12-06,,Nassaji Mazandaran,Sepidrood,2,2,,,,,,,ogol,ogol:6091895,,
-2019-0106,2018/19,Liga,,14,2018-12-06,,Foolad,Zob Ahan,1,1,,,,,,,ogol,ogol:6091897,,
-2019-0107,2018/19,Liga,,15,2018-12-06,,Paykan,Nassaji Mazandaran,0,1,,,,,,,ogol,ogol:6091905,,
-2019-0108,2018/19,Liga,,14,2018-12-07,,Machine Sazi,Persepolis,0,1,,,,,,,ogol,ogol:6091899,,placar da RSSSF (0-1; o ogol dá 0-3): a tabela da RSSSF fecha com ele
-2019-0109,2018/19,Liga,,14,2018-12-07,,Sepahan,Shahr Khodro,1,0,,,,,,,ogol,ogol:6091900,,
-2019-0110,2018/19,Liga,,14,2018-12-07,,Naft Masjed Soleyman,Paykan,1,0,,,,,,,ogol,ogol:6091901,,
-2019-0111,2018/19,Liga,,14,2018-12-07,,Esteghlal,Sanat Naft,3,0,,,,,,,ogol,ogol:6091902,,
+2019-0102,2018/19,Liga,,14,2018-11-28,,Foolad,Zob Ahan,1,1,,,,,,,ogol,ogol:6091897,,data do transfermarkt (o ogol dá 2018-12-06)
+2019-0103,2018/19,Liga,,14,2018-11-29,,Nassaji Mazandaran,Sepidrood,2,2,,,,,,,ogol,ogol:6091895,,data do transfermarkt (o ogol dá 2018-12-06)
+2019-0104,2018/19,Liga,,14,2018-11-29,,Machine Sazi,Persepolis,0,1,,,,,,,ogol,ogol:6091899,,placar da RSSSF (0-1; o ogol dá 0-3): a tabela da RSSSF fecha com ele; data do transfermarkt (o ogol dá 2018-12-07)
+2019-0105,2018/19,Liga,,14,2018-11-29,,Esteghlal,Sanat Naft,3,0,,,,,,,ogol,ogol:6091902,,data do transfermarkt (o ogol dá 2018-12-07)
+2019-0106,2018/19,Liga,,14,2018-11-30,,Saipa,Esteghlal Khuzestan,1,1,,,,,,,ogol,ogol:6091898,,
+2019-0107,2018/19,Liga,,14,2018-11-30,,Sepahan,Shahr Khodro,1,0,,,,,,,ogol,ogol:6091900,,data do transfermarkt (o ogol dá 2018-12-07)
+2019-0108,2018/19,Liga,,14,2018-11-30,,Naft Masjed Soleyman,Paykan,1,0,,,,,,,ogol,ogol:6091901,,data do transfermarkt (o ogol dá 2018-12-07)
+2019-0109,2018/19,Liga,,14,2018-12-01,,Pars Jonoubi Jam,Tractor,0,1,,,,,,,ogol,ogol:6091896,,
+2019-0110,2018/19,Liga,,11,2018-12-04,,Persepolis,Zob Ahan,1,0,,,,,,,ogol,ogol:6091878,,
+2019-0111,2018/19,Liga,,15,2018-12-06,,Paykan,Nassaji Mazandaran,0,1,,,,,,,ogol,ogol:6091905,,
 2019-0112,2018/19,Liga,,15,2018-12-07,,Sepidrood,Esteghlal,0,5,,,,,,,ogol,ogol:6091904,,
-2019-0113,2018/19,Liga,,12,2018-12-09,,Sepahan,Persepolis,1,1,,,,,,,ogol,ogol:6091883,,
-2019-0114,2018/19,Liga,,15,2018-12-12,,Zob Ahan,Naft Masjed Soleyman,0,0,,,,,,,ogol,ogol:6091903,,
-2019-0115,2018/19,Liga,,15,2018-12-12,,Shahr Khodro,Machine Sazi,2,2,,,,,,,ogol,ogol:6091908,,
+2019-0113,2018/19,Liga,,15,2018-12-07,,Shahr Khodro,Machine Sazi,2,2,,,,,,,ogol,ogol:6091908,,data do transfermarkt (o ogol dá 2018-12-12)
+2019-0114,2018/19,Liga,,12,2018-12-09,,Sepahan,Persepolis,1,1,,,,,,,ogol,ogol:6091883,,
+2019-0115,2018/19,Liga,,15,2018-12-12,,Zob Ahan,Naft Masjed Soleyman,0,0,,,,,,,ogol,ogol:6091903,,
 2019-0116,2018/19,Liga,,12,2018-12-13,,Esteghlal,Shahr Khodro,0,0,,,,,,,ogol,ogol:6091886,,
 2019-0117,2018/19,Liga,,15,2018-12-14,,Tractor,Foolad,1,2,,,,,,,ogol,ogol:6091906,,
 2019-0118,2018/19,Liga,,15,2018-12-14,,Sanat Naft,Saipa,2,1,,,,,,,ogol,ogol:6091909,,
