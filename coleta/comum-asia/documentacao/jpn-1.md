@@ -372,10 +372,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição). A chave é o nome em 
 - 1977 a 1979: os empates foram decididos nos pênaltis e a página não diz quem ganhou cada disputa.
 - J1: a J.League não marca os gols de pênalti (ficam como 'normal') nem dá o nome de quem fez gol contra.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/jpn-1.md`):
-
-- RC5-054 (baixa) C datas (leitor da JSL) — 1965 a 1991/92: coleta/jpn-1/ler_jsl.py ainda usa o regex velho '[(\w{3})\w*\.? (\d{1,2})]' (linhas 118 e 143): '[Marcelo 74]' viraria 'Mar 74' e um nome que não é mês daria KeyError; não passou pela função comum datas_rsssf.mes_dia com
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/jpn-1/`:

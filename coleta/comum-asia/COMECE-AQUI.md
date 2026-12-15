@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 02/12/2026 (irn-1 no GitHub, 8703b7f1; qat-1 com escopo aprovado, coleta em andamento).
+Última atualização: 15/12/2026 (qat-1 pronto; Al-Oruba ≠ Qatar SC, decisão do Guilherme; próximo: o \b dos leitores do Irã e dos Emirados).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -52,7 +52,9 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `jpn-1` Japonês | 61 (1965–2026; 2026 não oficial) | 12.390 | 41 | revisão de 03/12 (no GitHub) | 2026 falta carregar |
 | `kor-1` Sul-Coreano | 44 (1983–2026) | 7.391 | 26 | revisão de 03/12 (no GitHub) | 2026 falta carregar |
 | `ksa-1` Saudita | 69 (1957/58–2025/26) | 5.965 | 43 | 204e7d6d (no GitHub) | sim |
-| `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | sem commit (espera o ok) | não |
+| `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | e0afcd3a (no GitHub) | recarregar (agente 1) |
+| `irn-1` Iraniano | 44 (1970/71–2025/26) | 6.754 | 108 | e0afcd3a (no GitHub) | recarregar (agente 1) |
+| `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -72,7 +74,7 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 3 | Coreia do Sul | 79,237 | `kor-1` | pronto (e04507f), no banco |
 | 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (fedf051f), no GitHub |
 | 5 | Irã | 64,050 | `irn-1` | pronto (8703b7f1), no GitHub |
-| 6 | Catar | 62,552 | `qat-1` | **em andamento** (escopo aprovado 02/12) |
+| 6 | Catar | 62,552 | `qat-1` | pronto (15/12), **sem commit** |
 | 7 | Tailândia | 56,197 | `tha-1` | |
 | 8 | Malásia | 45,642 | `mas-1` | |
 | 9 | Austrália | 46,078 | `aus-1` | (ao chegar: cidade nos australianos que colidem com as Ilhas Salomão, plano 2.2) |
@@ -144,12 +146,26 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      fora de campo (a RSSSF completa; o Tractor x Malavan de 2025/26 entra pelo `AWD` do `explicacoes.py`);
    - a troca de placar ogol -> RSSSF é feita em várias passadas (o erro de um clube se compensa entre dois jogos).
 
-4. **Catar (`qat-1`): escopo aprovado em 02/12** (seção 7); coleta em andamento. Fontes: RSSSF em `tablesq/`
-   (`qatchamp.html`, só campeões; páginas `qatNN.html`/`qatNNNN.html` de 1979/80, 1983/84, 1984/85, 1991/92, 1993/94 e
-   de 1995/96 a 2025/26, com jogos de 1998/99 a 2009/10 e de 2012/13 a 2024/25), ogol "liga-catari" (edições no seletor
-   da página "temporada-a-temporada"; jogos de 2008/09 a 2025/26, 132 a 182 por ano), Wikipédia ("Qatar Stars League";
-   os artigos de temporada antigos não têm tabela nem vice). A ESPN não tem a liga. **Onde parou (02/12):**
-   `coleta/qat-1/baixar_rsssf.py` e `baixar_ogol.py` rodados; falta tudo do leitor em diante (receita do Irã).
+4. **Catar (`qat-1`): pronto em 15/12**, sem commit (teste de carga OK: 62 edições, 3.606 jogos, 20 clubes). Escopo
+   na seção 7. Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesq/` (`qatchamp.html`, campeões,
+   com a marca "unofficial"/"official"; páginas `qatNN.html`/`qatNNNN.html` de 1979/80, 1983/84, 1984/85, 1991/92,
+   1993/94 e de 1995/96 a 2025/26, com jogos de 1996/97 (4 rodadas), 1998/99 a 2009/10 e 2012/13 a 2024/25), ogol
+   "liga-catari" (edições no seletor da página "temporada-a-temporada"; jogos de 2008/09 a 2025/26), Wikipédia (títulos
+   por clube, artigos dos clubes e 6 temporadas como terceira fonte, `coleta/qat-1/baixar_wikipedia.py`). A ESPN não tem
+   a liga; o transfermarkt não foi baixado. Arquivos como no Irã, com `campeoes.py` (RSSSF, conferida com a Wikipédia)
+   no lugar do `campeoes_wiki.py`. O que a liga tem de diferente:
+   - a página da RSSSF põe as copas depois da liga: o leitor marca `fora` pelos títulos das copas (Golden Four,
+     Combined Tournament, Sheikh Jassem/Qassim, Prince Cup, Second Level, a repescagem), também quando a data vem na
+     mesma linha do título ("Promotion/Relegation Playoff [Apr 10]"); "Arabi bye" e "Maitheer bt Mseimeer" não são
+     título; "[date?]" zera a data (o jogo de baixo herdava a de cima);
+   - a tabela vem repetida embaixo das rodadas (2002/03 em diante): vale a primeira; a cidade entre colchetes sai da
+     observação; em 2010/11 o Al-Ahli vem sem posição (`CONSERTA_TEXTO`);
+   - três turnos (27 rodadas) de 2004/05 a 2008/09: o ogol e a RSSSF são casados pelo par e pela data mais perto
+     (`casar()` no `importar.py`), e não só pelo par;
+   - jogos de desempate em fase própria: "Desempate do título" (1979/80, o único jogo da temporada) e "Desempate do
+     rebaixamento" (2010/11; a varredura acusa "pódio x final", falso positivo);
+   - a RSSSF repete o mandante em vários pares (2001/02-2003/04, 2006/07): aviso automático na edição;
+   - 2025/26: dois jogos "DA" no ogol entram pelo `AWD` (a tabela da RSSSF e a da Wikipédia fecham com eles).
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -342,7 +358,9 @@ vêm trocadas (rodar de novo o ano).
 - Temporada saudita vai de agosto a julho (há finais em julho).
 
 **Python no Windows:** editar arquivo por heredoc com `python - <<'EOF'` estraga `\b` e às vezes `\n`. Para regex, use o
-Edit e confira com `grep -c $'\x08'`.
+Edit e confira com `grep -c $'\x08'`. Em 15/12 o `grep` achou um `\x08` no lugar de `\b` (`group [ab]\b`, regra do
+bloco) nos `ler_rsssf.py` do Irã e dos Emirados, de antes: corrigido só no Catar (lá não mudou nada); no Irã e nos
+Emirados a correção muda a leitura dos blocos e pede reimportar e comparar (espera o Guilherme).
 
 ## 7. Decisões do Guilherme já tomadas
 

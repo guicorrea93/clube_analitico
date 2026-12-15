@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17190; **gols com autor:** 7362 (43%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** 55f87865.
+- **No banco:** sim; **último commit do pacote:** e0afcd3a.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -360,11 +360,6 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 - Autores dos gols só onde a RSSSF tem (1974/75-2005/06, com falhas: 1997/98 sem nenhum, 2003/04 66%) e a ESPN (2022/23-2025/26, 98-100%); 2006/07-2021/22 sem autores nem cartões. Fonte que resolveria: as súmulas do site da Saudi Pro League ou o FBref/Transfermarkt.
 - Placares diferentes entre a RSSSF e o ogol em uns 2 a 8 jogos por ano (listados em cada edição); ficou a fonte dos jogos do ano, conferida com a tabela da RSSSF. 1997/98, 2003/04, 2011/12: diferenças de 1 gol entre os jogos e a tabela da RSSSF.
 - Datas: 36 jogos sem data (finais antigas e playoffs da RSSSF sem data).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
-
-- KSA1-007 (baixa) C placares (playoff) — 1996/97: Wikipédia ar (الدوري السعودي الممتاز 1996–97): Al-Hilal 3-1 Al-Nassr (30/05); 3º lugar Al-Nassr 1-0 Al-Shabab (04/06); final Al-Hilal 0-2 Al-Ittihad (06/06, campo neutro). Sem terceira fonte; o campeão não muda. | SUGEST
-- RC5-051 (alta) C datas (ano da data; regressão do bloco Antes da próxima coleta) — 1974/75; 1999/00; 2000/01; 2002/03; 2005/06: Causa: ano_na_temporada() usa a última data lida (_ULTIMA = max(...)); um jogo remarcado no meio da página ('[Mar 23]' na rodada 2 de 1999/00, '[Feb 3]' na rodada 1 de 2000/01, '[Mar 13]' em 2005/06, '[Mar 7]' antes de '
 
 ## 10. Arquivos e comandos
 

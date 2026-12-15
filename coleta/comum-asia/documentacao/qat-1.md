@@ -1,0 +1,333 @@
+# Campeonato Catariano (`qat-1`) — documentação
+
+Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/coleta/qat-1/pacote/`, do código `coleta/qat-1/` e do relatório `docs/coleta/qat-1.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 62, de 1963/64 a 2025/26; 32 sem jogos.
+- **Jogos:** 3606 (3606 com placar); **gols:** 11201; **gols com autor:** 1950 (17%); **cartões:** 0.
+- **Clubes:** 20; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
+- **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 370 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** Qatar League (1963/64 em diante; não oficial até 1971/72) e Qatar Stars League (2009/10 em diante)
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+
+```
+
+**Edições:** 62, de 1963/64 a 2025/26 (escopo aprovado pelo Guilherme em 02/12/2026): as 9 de 1963/64 a 1971/72 não oficiais (`oficial` = "não", só o campeão; RSSSF e Wikipédia) e as oficiais de 1972/73 em diante (Qatar League; Qatar Stars League de 2009/10 em diante). 1974/75 sem campeonato (sem edição). Campeão: a lista da RSSSF (`qatchamp.html`), igual à da Wikipédia em inglês ("Qatar Stars League", títulos por clube) nas 53 oficiais; nas não oficiais, a Wikipédia dá ao Qatar SC os 5 títulos do Al-Oruba (1966/67 a 1970/71), e a RSSSF os conta à parte (ver Clubes). Vice: o 2º da tabela da RSSSF (sem a página da temporada, só o campeão). Títulos oficiais: Al-Sadd 18, Al-Rayyan 8, Al-Duhail 8, Al-Arabi de Doha 7, Al-Gharafa 7, Qatar SC 3, Al-Wakrah 2.
+
+**Fontes:** RSSSF (`data/coleta/qat-1/rsssf/`, pasta `tablesq/` do site: campeões de todos os anos; páginas de 1979/80, 1983/84, 1984/85, 1991/92, 1993/94 e de 1995/96 em diante; jogos de 1996/97 (4 rodadas), de 1998/99 a 2009/10 e de 2012/13 a 2024/25; autores dos gols de 1999/00 a 2005/06); ogol (competição "liga-catari", jogos de 2008/09 a 2025/26: `data/coleta/qat-1/ogol/` e `data/cache/ogol-qat-1/`); Wikipédia em inglês (títulos por clube, a identidade dos clubes e, como terceira fonte, as temporadas 2003/04, 2009/10, 2010/11, 2011/12, 2016/17 e 2025/26, em `data/coleta/qat-1/wikipedia/`). A ESPN não tem a liga; o transfermarkt não foi baixado.
+
+**Clubes:** 20. Nome atual, na grafia da Wikipédia em inglês, com hífen; homônimo de clube de outro país leva a cidade (Al-Ahli de Doha, Al-Arabi de Doha, Al-Oruba de Doha). Identidade (escopo, 02/12): Al-Duhail = Lekhwiya = Al-Shorta (o El Jaish, que se juntou a ele em 2017, fica separado); Qatar SC = Al-Esteqlal; Al-Gharafa = Al-Ittihad. Do agente, pelos artigos dos clubes: Al-Khor = Al-Taawun; Al-Markhiya = Al-Ittifaq; Al-Oruba ≠ Qatar SC (a fusão de 1972 com o Al-Nasour fez um clube novo; decisão do Guilherme de 15/12, D-29 a). Regras em `coleta/qat-1/clubes_qat.py`.
+
+**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2007/08 e do ogol de 2008/09 em diante; o ogol e a RSSSF são casados pelo par de clubes e pela data mais perto (o par se repete nos três turnos de 2004/05 a 2008/09); onde os dois discordam, fica o placar que fecha a tabela da RSSSF, e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova em `coleta/qat-1/explicacoes.py`. Jogos de desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor do desempate). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 27.
+- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2003/04.
+- **Edições sem tabela para conferir** (34): 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98.
+- **Edições com menos jogos que o esperado:** 1996/97 (17 de 72), 2010/11 (133 de 132).
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1960s | 7 | 0 | — | — | — | — | — | — | — | — |
+| 1970s | 9 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
+| 1990s | 10 | 161 | 92% | 0% | 99% | 0% | 0% | 0% | 40% | 0.0 |
+| 2000s | 10 | 1131 | 100% | 17% | 100% | 0% | 0% | 0% | 51% | 0.0 |
+| 2010s | 10 | 1521 | 100% | 84% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 792 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+
+Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1963/64 a 1982/83:  clubes
+- 1983/84 a 1984/85: 7 clubes
+- 1985/86 a 1990/91:  clubes
+- 1991/92: 9 clubes
+- 1992/93 a 1994/95:  clubes
+- 1995/96 a 2001/02: 9 clubes
+- 2002/03 a 2008/09: 10 clubes
+- 2009/10 a 2012/13: 12 clubes
+- 2013/14 a 2016/17: 14 clubes
+- 2017/18 a 2025/26: 12 clubes
+
+**Pontos por vitória:**
+
+- 1963/64 a 1982/83: 
+- 1983/84 a 1984/85: 2
+- 1985/86 a 1990/91: 
+- 1991/92: 2
+- 1992/93 a 1994/95: 
+- 1995/96 a 2025/26: 3
+
+**Nome oficial:**
+
+- 1963/64 a 2008/09: Qatar League <ano>
+- 2009/10 a 2025/26: Qatar Stars League <ano>
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1963/64 a 1978/79: sem tabela nem jogos: só o campeão
+- 1979/80: pontos corridos (sem a tabela: só o jogo de desempate do título)
+- 1980/81 a 1982/83: sem tabela nem jogos: só o campeão
+- 1983/84 a 1984/85: pontos corridos, 7 clubes (sem jogos: só a tabela final)
+- 1985/86 a 1990/91: sem tabela nem jogos: só o campeão
+- 1991/92: pontos corridos, 9 clubes (sem jogos: só a tabela final)
+- 1992/93: sem tabela nem jogos: só o campeão
+- 1993/94: pontos corridos (sem jogos; a RSSSF só dá os dois primeiros da tabela)
+- 1994/95: sem tabela nem jogos: só o campeão
+- 1995/96: pontos corridos, 9 clubes (sem jogos: só a tabela final)
+- 1996/97: pontos corridos, 9 clubes (jogos incompletos)
+- 1997/98: pontos corridos, 9 clubes (sem jogos: só a tabela final)
+- 1998/99 a 2001/02: pontos corridos, 9 clubes
+- 2002/03 a 2003/04: pontos corridos, 10 clubes
+- 2004/05 a 2008/09: pontos corridos, 10 clubes, 27 rodadas (três turnos)
+- 2009/10 a 2012/13: pontos corridos, 12 clubes
+- 2013/14 a 2016/17: pontos corridos, 14 clubes
+- 2017/18 a 2025/26: pontos corridos, 12 clubes
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 1979/80: Liga (liga); Desempate do título (mata_mata, jogo_unico)
+- 2010/11: Liga (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- RSSSF: 36 edições
+- lista de campeões: 26 edições
+
+**Observações das edições:**
+
+- 1963/64: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1964/65: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1965/66: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1966/67: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1967/68: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1968/69: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1969/70: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1970/71: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1971/72: campeonato não oficial (RSSSF e Wikipédia; o primeiro oficial é o de 1972/73)
+- 1979/80: os dois primeiros empataram em pontos e o título foi decidido num jogo de desempate; a RSSSF não tem a tabela
+- 1995/96: Al-Khor: +1 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 1997/98: Al-Gharafa: -3 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 1998/99: a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 1999/00: a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 2001/02: a RSSSF repete o mandante em 6 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 2002/03: a RSSSF repete o mandante em 10 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável; Qatar SC: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 2003/04: Os jogos da RSSSF dão ao Al-Sadd 1 gol marcado a mais (39) e ao Al-Khor 1 gol sofrido a mais (26) do que a tabela da RSSSF e a da Wikipédia en (38 e 25): deve ser um dos dois Al-Sadd x Al-Khor (2-0 em 17/10/2003, com os autores, e 3-0 em 05/02/2004, sem eles; a RSSSF dá o Al-Sadd mandante nos dois). Sem outra fonte com os jogos, ficam os da RSSSF.; a RSSSF repete o mandante em 16 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 2004/05: a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 2005/06: a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 2006/07: a RSSSF repete o mandante em 17 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável
+- 2008/09: Qatar SC x Al-Khor: placar da RSSSF (o ogol dá 2-0)
+- 2009/10: Al-Kharaitiyat x Al-Sadd (2009-09-25): corrigido: o ogol dá o Al-Kharaitiyat mandante; a RSSSF (qat2010) e a tabela de resultados da Wikipédia en (2009–10 Qatar Stars League) dão Al-Sadd 1-1 Al-Kharaitiyat (o Al-Kharaitiyat 0-2 Al-Sadd é o do returno); Al-Wakrah x Qatar SC: placar da RSSSF (o ogol dá 1-1); Al-Sailiya x Umm Salal: placar da RSSSF (o ogol dá 0-2); 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2010/11: Al-Khor x Qatar SC (2010-09-20): corrigido: o ogol dá 2-5; a tabela de resultados da Wikipédia en (2010–11 Qatar Stars League) dá 3-5, e com ele o Al-Khor e o Qatar SC fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada); Al-Sadd x Al-Sailiya (2011-02-05): divergência: o ogol dá este jogo na rodada 12 (7 jogos; a 13 tem 5), no mesmo dia do Al-Sailiya 0-2 Al-Duhail e do Al-Rayyan 1-1 Al-Sadd: deve ser da rodada 13, com outra data; sem outra fonte com a data (a RSSSF não tem os jogos desta temporada), fica a do ogol; Al-Ahli de Doha e Al-Sailiya empataram em pontos no fim da tabela e jogaram o desempate do rebaixamento (Al-Ahli de Doha 1-0 Al-Sailiya); o Al-Sailiya caiu
+- 2011/12: Al-Gharafa x Al-Wakrah (2012-02-18): corrigido: o ogol dá 3-1; a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) dá 2-1, e com ele o Al-Gharafa e o Al-Wakrah fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)
+- 2012/13: 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2014/15: 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2015/16: 5 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2016/17: Umm Salal x Al-Kharaitiyat (2016-11-04): corrigido: o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá Al-Kharaitiyat 0-2 Umm Salal em 03/11/2016
+- 2018/19: 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2025/26: Qatar SC 3-0 Al-Wakrah (2026-04-03), decidido fora de campo: jogo de 03/04/2026 marcado "DA" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá o 1-4 de campo, mas a tabela final da RSSSF e a da própria Wikipédia (Qatar SC 9-5-8, 34-32; Al-Wakrah 7-6-9, 32-36) só fecham com 3-0 para o Qatar SC; Al-Shamal 3-0 Qatar SC (2026-04-13), decidido fora de campo: jogo marcado "DA" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá 3-0 com a nota "Original match ended 0–2, but due to a regulatory violation by Qatar (fielding an ineligible foreign player), Al-Shamal's protest was accepted and the result was overturned to a 3–0 administrative win for Al-Shamal" (Al Jazeera, 19/04/2026)
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Al-Sadd: 19
+- Al-Rayyan: 8
+- Al-Duhail: 8
+- Al-Arabi de Doha: 7
+- Al-Gharafa: 7
+- Al-Oruba de Doha: 5
+- Al-Maref: 3
+- Qatar SC: 3
+- Al-Wakrah: 2
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1963/64 | Al-Maref | — |
+| 1964/65 | Al-Maref | — |
+| 1965/66 | Al-Maref | — |
+| 1966/67 | Al-Oruba de Doha | — |
+| 1967/68 | Al-Oruba de Doha | — |
+| 1968/69 | Al-Oruba de Doha | — |
+| 1969/70 | Al-Oruba de Doha | — |
+| 1970/71 | Al-Oruba de Doha | — |
+| 1971/72 | Al-Sadd | — |
+| 1972/73 | Qatar SC | — |
+| 1973/74 | Al-Sadd | — |
+| 1975/76 | Al-Rayyan | — |
+| 1976/77 | Qatar SC | — |
+| 1977/78 | Al-Rayyan | — |
+| 1978/79 | Al-Sadd | — |
+| 1979/80 | Al-Sadd | Al-Arabi de Doha |
+| 1980/81 | Al-Sadd | — |
+| 1981/82 | Al-Rayyan | — |
+| 1982/83 | Al-Arabi de Doha | — |
+| 1983/84 | Al-Rayyan | Al-Ahli de Doha |
+| 1984/85 | Al-Arabi de Doha | Qatar SC |
+| 1985/86 | Al-Rayyan | — |
+| 1986/87 | Al-Sadd | — |
+| 1987/88 | Al-Sadd | — |
+| 1988/89 | Al-Sadd | — |
+| 1989/90 | Al-Rayyan | — |
+| 1990/91 | Al-Arabi de Doha | — |
+| 1991/92 | Al-Gharafa | Qatar SC |
+| 1992/93 | Al-Arabi de Doha | — |
+| 1993/94 | Al-Arabi de Doha | Al-Rayyan |
+| 1994/95 | Al-Rayyan | — |
+| 1995/96 | Al-Arabi de Doha | Al-Rayyan |
+| 1996/97 | Al-Arabi de Doha | Al-Rayyan |
+| 1997/98 | Al-Gharafa | Al-Rayyan |
+| 1998/99 | Al-Wakrah | Al-Gharafa |
+| 1999/00 | Al-Sadd | Al-Rayyan |
+| 2000/01 | Al-Wakrah | Al-Arabi de Doha |
+| 2001/02 | Al-Gharafa | Qatar SC |
+| 2002/03 | Qatar SC | Al-Sadd |
+| 2003/04 | Al-Sadd | Qatar SC |
+| 2004/05 | Al-Gharafa | Al-Rayyan |
+| 2005/06 | Al-Sadd | Qatar SC |
+| 2006/07 | Al-Sadd | Al-Gharafa |
+| 2007/08 | Al-Gharafa | Al-Sadd |
+| 2008/09 | Al-Gharafa | Al-Sadd |
+| 2009/10 | Al-Gharafa | Al-Sadd |
+| 2010/11 | Al-Duhail | Al-Gharafa |
+| 2011/12 | Al-Duhail | El Jaish |
+| 2012/13 | Al-Sadd | Al-Duhail |
+| 2013/14 | Al-Duhail | El Jaish |
+| 2014/15 | Al-Duhail | Al-Sadd |
+| 2015/16 | Al-Rayyan | El Jaish |
+| 2016/17 | Al-Duhail | Al-Sadd |
+| 2017/18 | Al-Duhail | Al-Sadd |
+| 2018/19 | Al-Sadd | Al-Duhail |
+| 2019/20 | Al-Duhail | Al-Rayyan |
+| 2020/21 | Al-Sadd | Al-Duhail |
+| 2021/22 | Al-Sadd | Al-Duhail |
+| 2022/23 | Al-Duhail | Al-Arabi de Doha |
+| 2023/24 | Al-Sadd | Al-Rayyan |
+| 2024/25 | Al-Sadd | Al-Duhail |
+| 2025/26 | Al-Sadd | Al-Shamal |
+
+**Rebaixados marcados na classificação:** 30 em 25 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Shamal (4), Al-Sailiya (4), Al-Kharaitiyat (3), Muaither (3), Al-Shahania (3).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- 1995/96: Al-Khor +1
+- 1997/98: Al-Gharafa -3
+- 2002/03: Qatar SC -1
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/qat-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+
+- **2011 · 1:** «Al-Ahli       22   4  3 15» → «12.Al-Ahli       22   4  3 15»: a RSSSF (qat2011) deixa o Al-Ahli sem posição, empatado em pontos com o Al-Siliya (11º): os dois jogaram o desempate do rebaixamento ("Playoff against Relegation"); sem o número a linha não é lida
+
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 1)
+
+- **2004:** Os jogos da RSSSF dão ao Al-Sadd 1 gol marcado a mais (39) e ao Al-Khor 1 gol sofrido a mais (26) do que a tabela da RSSSF e a da Wikipédia en (38 e 25): deve ser um dos dois Al-Sadd x Al-Khor (2-0 em 17/10/2003, com os autores, e 3-0 em 05/02/2004, sem eles; a RSSSF dá o Al-Sadd mandante nos dois). Sem outra fonte com os jogos, ficam os da RSSSF.
+
+### Jogos decididos fora de campo (placar oficial; o de campo no gols_texto) (`AWD`, 2)
+
+- **2026 · Al-Shamal · Qatar SC:** [gm = 3, gv = 0, campo = (0, 2)] jogo marcado "DA" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá 3-0 com a nota "Original match ended 0–2, but due to a regulatory violation by Qatar (fielding an ineligible foreign player), Al-Shamal's protest was accepted and the result was overturned to a 3–0 administrative win for Al-Shamal" (Al Jazeera, 19/04/2026)
+- **2026 · Qatar SC · Al-Wakrah:** [gm = 3, gv = 0, campo = (1, 4)] jogo de 03/04/2026 marcado "DA" (decisão administrativa) no calendário do ogol; a tabela de resultados da Wikipédia en (2025–26 Qatar Stars League) dá o 1-4 de campo, mas a tabela final da RSSSF e a da própria Wikipédia (Qatar SC 9-5-8, 34-32; Al-Wakrah 7-6-9, 32-36) só fecham com 3-0 para o Qatar SC
+
+### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 5)
+
+- **2010 · 2009-09-25 · Al-Kharaitiyat · Al-Sadd:** [mandante = Al-Sadd, visitante = Al-Kharaitiyat] o ogol dá o Al-Kharaitiyat mandante; a RSSSF (qat2010) e a tabela de resultados da Wikipédia en (2009–10 Qatar Stars League) dão Al-Sadd 1-1 Al-Kharaitiyat (o Al-Kharaitiyat 0-2 Al-Sadd é o do returno)
+- **2011 · 2010-09-20 · Al-Khor · Qatar SC:** [gm = 3] o ogol dá 2-5; a tabela de resultados da Wikipédia en (2010–11 Qatar Stars League) dá 3-5, e com ele o Al-Khor e o Qatar SC fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)
+- **2012 · 2012-02-18 · Al-Gharafa · Al-Wakrah:** [gm = 2] o ogol dá 3-1; a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) dá 2-1, e com ele o Al-Gharafa e o Al-Wakrah fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada)
+- **2011 · 2011-02-05 · Al-Sadd · Al-Sailiya:** o ogol dá este jogo na rodada 12 (7 jogos; a 13 tem 5), no mesmo dia do Al-Sailiya 0-2 Al-Duhail e do Al-Rayyan 1-1 Al-Sadd: deve ser da rodada 13, com outra data; sem outra fonte com a data (a RSSSF não tem os jogos desta temporada), fica a do ogol
+- **2017 · 2016-11-04 · Umm Salal · Al-Kharaitiyat:** [mandante = Al-Kharaitiyat, visitante = Umm Salal, gm = 0, gv = 2, data = 2016-11-03] o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá Al-Kharaitiyat 0-2 Umm Salal em 03/11/2016
+
+### Identidade dos clubes
+
+Regras em `coleta/qat-1/clubes_qat.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Identidade dos clubes da liga do Catar: cada grafia de cada fonte (RSSSF, ogol) aponta para um clube.
+
+Nome de exibição: o nome atual do clube, na grafia da Wikipédia em inglês, com hífen (Al-Sadd, Al-Gharafa, Al-Wakrah);
+homônimo de clube de outro país leva a cidade (Al-Ahli de Doha, Al-Arabi de Doha, Al-Oruba de Doha; regra dos nomes
+árabes, coleta/comum-asia/COMECE-AQUI.md, seção 5).
+
+Identidade (regra D-29 a: na mesma cidade, a troca de nome é o mesmo clube; a fusão só continua um clube quando o novo
+fica com a história dele). Decisões do escopo (Guilherme, 02/12/2026): Al-Duhail = Lekhwiya = Al-Shorta (Lekhwiya em
+2009, Al-Duhail em 2017 com o El Jaish, que fica separado); Al-Esteqlal = Qatar SC (1981); Al-Ittihad = Al-Gharafa
+(2004). Do agente, pelos artigos dos clubes na Wikipédia em inglês (data/coleta/qat-1/wikipedia/clubes/, consulta de
+15/12/2026):
+- Al-Khor = Al-Taawun ("known as Al-Taawun" de 1964 até a troca de nome; a RSSSF escreve "Al Taawon [Khor]" em 1998/99);
+- Al-Markhiya = Al-Ittifaq ("founded in 1995 as Al-Ittifaq, but was renamed to Al-Markhiya in 2004"; RSSSF 2002/03:
+  "Al-Ittifaq [Markheya]");
+- Al-Oruba ≠ Qatar SC (decisão do Guilherme de 15/12/2026, D-29 a): em 1972 o Al-Oruba e o Al-Nasour se juntaram
+  num clube novo, o Al-Esteqlal, que não ficou com a história de nenhum dos dois (a RSSSF conta os 5 títulos não
+  oficiais do Al-Oruba à parte dos do Qatar SC; a Wikipédia en, "Qatar Stars League", os dá ao Qatar SC);
+- Al-Maref: desfeito em 1966/67 (RSSSF qatchamp).
+```
+
+## 8. O que não deu para coletar
+
+- **Fora do pacote:** as copas (Emir/Amir Cup, Crown Prince Cup, Sheikh Jassem/Qassim Cup, Qatar Cup, a "Golden Four" de 1995/96, o "Combined Tournament" da 1ª e da 2ª divisão de 2002/03 e 2003/04), a 2ª divisão e a repescagem contra ela.
+- **Edições sem jogos:** 32 (1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1975/76, 1976/77, 1977/78, 1978/79, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997/98).
+- **Edições sem jogos** (32): 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1975/76, 1976/77, 1977/78, 1978/79, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997/98.
+- **Décadas com menos da metade dos gols com autor:** 1970s, 1990s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1990s, 2000s, 2010s, 2020s.
+- Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
+
+## 9. Pendências e próximos passos
+
+- Identidade: o Al-Oruba, campeão não oficial de 1966/67 a 1970/71, fica separado do Qatar SC (decisão do Guilherme de 15/12/2026, D-29 a), como a RSSSF (títulos à parte) e o artigo do clube (a fusão com o Al-Nasour em 1972 fez um clube novo, o Al-Esteqlal); a Wikipédia en ("Qatar Stars League") dá os 5 títulos ao Qatar SC.
+- Só o campeão em 26 edições (1963/64 a 1978/79, 1980/81 a 1982/83, 1985/86 a 1990/91, 1992/93, 1994/95): a RSSSF não tem a página da temporada; 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. Sem os jogos também em 1983/84, 1984/85, 1991/92, 1995/96, 1997/98, 2010/11 e 2011/12 (estas duas vêm do ogol) e 1996/97 com 4 rodadas. Fonte que resolveria: o arquivo da federação (qfa.qa) ou o site da liga (qsl.qa).
+- Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e 1 confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor nos jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). 2010/11: Al-Sadd x Al-Sailiya com a data errada no ogol (2 jogos dos dois clubes no mesmo dia).
+- Autores dos gols só onde a RSSSF tem (1996/97 em parte e 1999/00 a 2005/06); 2006/07 em diante sem autores nem cartões; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Os artilheiros que a RSSSF publica ("Topscorers") não foram lidos. Fonte que resolveria: o site da liga (qsl.qa) ou o FBref.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/qat-1/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `baixar_ogol.py` | Baixa o calendário de cada edição da liga do Catar no ogol ("liga-catari") para data/coleta/qat-1/ogol/<fim>.json |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF da 1ª divisão do Catar para data/coleta/qat-1/rsssf/: a lista de campeões |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em inglês, para data/coleta/qat-1/wikipedia/: |
+| `campeoes.py` | Campeão de cada temporada da liga do Catar pela lista da RSSSF (data/coleta/qat-1/rsssf/qatchamp.html), conferido |
+| `clubes_qat.py` | Identidade dos clubes da liga do Catar: cada grafia de cada fonte (RSSSF, ogol) aponta para um clube. |
+| `explicacoes.py` | Correções e casos especiais da liga do Catar, com a prova de cada um. |
+| `fontes.py` | Jogos e tabelas de cada fonte da liga do Catar, já com o nome de exibição dos clubes (clubes_qat.py). |
+| `importar.py` | Monta o pacote do Campeonato Catariano (qat-1) em data/coleta/qat-1/pacote/. |
+| `ler_rsssf.py` | Lê as páginas da RSSSF do Catar (data/coleta/qat-1/rsssf/qatNN.html e qatNNNN.html, uma por temporada; o nome é o |
+| `relatorio.py` | Escreve o relatório da coleta (docs/coleta/qat-1.md) a partir do pacote e de data/coleta/qat-1/conferencia_detalhe.json. |
+
+- Fontes baixadas: `data/coleta/qat-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-qat-1/`.
+- Pacote: `data/coleta/qat-1/pacote/`; relatório: `docs/coleta/qat-1.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/qat-1/baixar_ogol.py
+python coleta/qat-1/baixar_rsssf.py
+python coleta/qat-1/baixar_wikipedia.py
+python coleta/qat-1/importar.py
+python coleta/qat-1/conferir.py [-v temporada]   # divergências
+python coleta/comum-asia/testar_carga.py qat-1 <scratchpad>
+python coleta/comum-asia/documentar.py
+```
+

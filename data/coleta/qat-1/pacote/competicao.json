@@ -1,0 +1,16 @@
+{
+ "slug": "qat-1",
+ "nome": "Campeonato Catariano",
+ "nome_curto": "Catariano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "QAT",
+ "pais_nome": "Catar",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Catariano",
+ "menu_painel": "Catar · 1ª divisão",
+ "do_painel": "do Campeonato Catariano",
+ "o_painel": "o Campeonato Catariano",
+ "observacao": "Qatar League (1963/64 em diante; não oficial até 1971/72) e Qatar Stars League (2009/10 em diante)"
+}

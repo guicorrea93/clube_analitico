@@ -26,8 +26,8 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1"]                # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
-PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn"}  # slug -> sufixo do clubes_<pais>.py
+LIGAS: list[str] = ["jpn-1", "kor-1", "ksa-1", "uae-1", "irn-1", "qat-1"]              # slugs prontos, na ordem da coleta (jpn-1, kor-1, ...)
+PAIS: dict[str, str] = {"jpn-1": "jpn", "kor-1": "kor", "ksa-1": "ksa", "uae-1": "uae", "irn-1": "irn", "qat-1": "qat"}  # slug -> sufixo do clubes_<pais>.py
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -105,6 +105,23 @@ PENDENCIAS: dict[str, list[str]] = {
         "entre si). Pas Hamedan da Local League de 1971/72 = o atual (decisão do Guilherme de 15/12/2026, D-29 a), pela "
         "Wikipédia fa (fundado em 1953); a Wikipédia en dá 2007 (quando recebeu a vaga do Pas Tehran): falta uma "
         "terceira fonte.",
+    ],
+    "qat-1": [
+        "Identidade: o Al-Oruba, campeão não oficial de 1966/67 a 1970/71, fica separado do Qatar SC (decisão do "
+        "Guilherme de 15/12/2026, D-29 a), como a RSSSF (títulos à parte) e o artigo do clube (a fusão com o Al-Nasour em "
+        "1972 fez um clube novo, o Al-Esteqlal); a Wikipédia en (\"Qatar Stars League\") dá os 5 títulos ao Qatar SC.",
+        "Só o campeão em 26 edições (1963/64 a 1978/79, 1980/81 a 1982/83, 1985/86 a 1990/91, 1992/93, 1994/95): a RSSSF "
+        "não tem a página "
+        "da temporada; 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. Sem os jogos "
+        "também em 1983/84, 1984/85, 1991/92, 1995/96, 1997/98, 2010/11 e 2011/12 (estas duas vêm do ogol) e 1996/97 com "
+        "4 rodadas. Fonte que resolveria: o arquivo da federação (qfa.qa) ou o site da liga (qsl.qa).",
+        "Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e "
+        "1 confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor "
+        "nos jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). 2010/11: Al-Sadd x Al-Sailiya com a data errada no "
+        "ogol (2 jogos dos dois clubes no mesmo dia).",
+        "Autores dos gols só onde a RSSSF tem (1996/97 em parte e 1999/00 a 2005/06); 2006/07 em diante sem autores nem "
+        "cartões; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Os artilheiros que a "
+        "RSSSF publica (\"Topscorers\") não foram lidos. Fonte que resolveria: o site da liga (qsl.qa) ou o FBref.",
     ],
 }
 

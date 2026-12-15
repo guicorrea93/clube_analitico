@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 3158 (22%); **cartões:** 0.
 - **Clubes:** 23; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 522 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 55f87865.
+- **No banco:** ainda não; **último commit do pacote:** e0afcd3a.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
 ## 2. Edições, fontes e regras
@@ -303,10 +303,6 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 - 2004/05: a RSSSF tem 160 dos 182 jogos (o ogol não tem o ano); a tabela não é conferida.
 - Autores dos gols só onde a RSSSF tem (1997/98-2005/06); sem cartões, estádio e público (a ESPN não tem a liga). Fonte que resolveria: o site da UAE Pro League (uaeproleague.ae) ou o FBref.
 - Diferenças de 1 gol entre os jogos e a tabela da RSSSF em 1998/99 e 2010/11; placares do ogol que não batem com a RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uae-1.md`):
-
-- RC5-052 (alta) C datas (ano da data; regressão do bloco Antes da próxima coleta) — 2005/06: Mesma causa do AS-N01: em uae06 o '[Jan 1]' (jogo remarcado) antes de 'Round 4 [Oct 6]' leva a última data a 2006-01-01 e o Oct 6 vira 2006. | SUGESTÃO: a mesma correção do ano_na_temporada (janela da temporada; última d
 
 ## 10. Arquivos e comandos
 

@@ -431,3 +431,36 @@ Teste de carga OK: `ksa-1` (69 edições, 5.968 jogos), `uae-1` (53, 4.581), `ir
 
 **Ao agente 1:** recarregar `ksa-1`, `uae-1` e `irn-1` (clube renomeado: "Sha. Sari" -> "Shahrdari Sari"; "Pas Hamedan (anos 1970)" sai, juntado ao Pas
 Hamedan).
+
+## Recado de fim de coleta — `qat-1` — 15/12/2026
+
+1. **Feito:** Campeonato Catariano, 62 edições de 1963/64 a 2025/26 (escopo de 02/12): as 9 de 1963/64 a 1971/72 não
+   oficiais (`oficial` = "não", só o campeão) e as oficiais de 1972/73 em diante; 1974/75 sem campeonato (sem edição).
+   3.606 jogos, 20 clubes, 1.950 gols com autor (1996/97 em parte e 1999/00 a 2005/06), sem cartões. Fontes: RSSSF
+   (`tablesq/`: campeões, tabelas e jogos), ogol "liga-catari" (jogos de 2008/09 em diante), Wikipédia en (títulos por
+   clube, artigos dos clubes e 6 temporadas como terceira fonte). Relatório em `docs/coleta/qat-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py qat-1` -> OK (62 edições, 3.606 jogos, 20 clubes novos). Varreduras da revisão
+   no banco de teste: só "na classificação sem jogar" nas edições sem jogos (esperado), "pódio x final" e
+   "classificação x final" em 2010/11 (falso positivo: a última fase é o desempate do rebaixamento) e 2 clubes com 2
+   jogos no mesmo dia em 2010/11 (data do ogol, explicado no jogo).
+4. **Ao agente 1:** carregar `qat-1` (país novo: `QAT`, Catar, AFC). Coluna `oficial` como no `jpn-1` de 2026 (9 edições
+   "não", com o campeão). Fases novas por liga: "Desempate do título" (1979/80, o único jogo da edição; sem tabela, a
+   classificação tem só os dois clubes) e "Desempate do rebaixamento" (2010/11). 26 edições só com o campeão (uma linha
+   na classificação, sem números). Homônimos com a cidade: Al-Ahli de Doha, Al-Arabi de Doha, Al-Oruba de Doha.
+5. **Decisões:** do agente: Al-Khor = Al-Taawun e Al-Markhiya = Al-Ittifaq (troca de nome na mesma cidade, pelos
+   artigos dos clubes); o vice é o 2º da tabela da RSSSF (a Wikipédia não tem vice); a repescagem contra a 2ª divisão
+   fica de fora; correções com prova em `coleta/qat-1/explicacoes.py`: 4 jogos do ogol (2009/10 mando; 2010/11 e
+   2011/12 placares, pela Wikipédia, que fecham a tabela da RSSSF; 2016/17 mando, pela RSSSF) e 2 jogos de 2025/26
+   decididos fora de campo (Al-Shamal 3-0 Qatar SC, com a nota da Wikipédia; Qatar SC 3-0 Al-Wakrah, pela tabela da
+   RSSSF e da Wikipédia, que só fecham com ele). **Do Guilherme (15/12, D-29 a):** o Al-Oruba (campeão não oficial de
+   1966/67 a 1970/71) fica separado do Qatar SC, como a RSSSF e o artigo do clube contam (fusão em clube novo em 1972);
+   a Wikipédia en dá os 5 títulos ao Qatar SC.
+6. **Não deu:** 26 edições sem a página da RSSSF (só o campeão) e 9 só com a tabela; mando não confiável onde a RSSSF
+   repete o mandante (2001/02 a 2003/04 e 2006/07, com aviso na edição); 2003/04 com 1 gol a mais do Al-Sadd contra o
+   Al-Khor nos jogos; os artilheiros publicados pela RSSSF não foram lidos; o transfermarkt não foi baixado. Fonte que
+   resolveria: o site da liga (qsl.qa), o arquivo da federação (qfa.qa) ou o FBref.
+7. **Onde a revisão deve olhar primeiro:** os três turnos de 2004/05 a 2008/09 (casamento ogol x RSSSF pela data);
+   as 4 correções do ogol e os 2 jogos "DA" de 2025/26; o desempate do rebaixamento de 2010/11 (Al-Ahli 11º, Al-Siliya
+   12º e rebaixado); as identidades (Al-Khor, Al-Markhiya, Al-Duhail x El Jaish, Al-Oruba).
+8. **Próximo:** Tailândia (`tha-1`), com o escopo antes.

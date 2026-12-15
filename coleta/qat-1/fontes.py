@@ -1,0 +1,116 @@
+"""Jogos e tabelas de cada fonte da liga do Catar, já com o nome de exibição dos clubes (clubes_qat.py).
+
+- rsssf_jogos(fim): jogos da página da RSSSF do ano que são da 1ª divisão (as copas, a 2ª divisão e a repescagem contra
+  ela ficam fora; ler_rsssf.py). Fase "Liga", menos o jogo de desempate do título de 1979/80 ("Championship Playoff") e
+  o de desempate do rebaixamento de 2010/11 ("Playoff against Relegation", entre os dois últimos);
+- rsssf_tabelas(fim): a tabela final da liga (a primeira da página; as de baixo são a repetição, a do meio do
+  campeonato e as das copas), com a cidade entre colchetes tirada da observação;
+- ogol(fim): jogos do calendário do ogol (2008/09 em diante; só a fase de liga, R1, R2...; sem os jogos sem placar).
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import ler_rsssf  # noqa: E402
+from clubes_qat import clube  # noqa: E402
+from explicacoes import OGOL_CORRIGE  # noqa: E402
+
+DADOS = AQUI.parent.parent / "data" / "coleta" / "qat-1"
+FASE_DA_SECAO = {"championship playoff": "Desempate do título", "playoff against relegation": "Desempate do rebaixamento"}
+
+
+def _c(nome: str, fim: int) -> str:
+    c = clube(nome, fim)
+    if c is None:
+        raise SystemExit(f"clube sem regra: {nome!r} ({fim}; acrescente em clubes_qat.REGRAS)")
+    return c
+
+
+def _penaltis(obs: str) -> tuple[int | None, int | None]:
+    m = re.search(r"(\d+)\s*-\s*(\d+)\s*(?:pen|p\b)", obs or "")
+    return (int(m.group(1)), int(m.group(2))) if m else (None, None)
+
+
+def _publico(autores: str) -> tuple[int | None, str]:
+    """"[Ali Daei 10; att: 12,000]" -> (12000, "[Ali Daei 10]")."""
+    m = re.search(r"[;,]?\s*att\s*:\s*([\d,.]+)", autores or "")
+    if not m:
+        return None, autores
+    n = int(re.sub(r"\D", "", m.group(1)) or 0) or None
+    resto = (autores[:m.start()] + autores[m.end():]).strip()
+    return n, ("" if re.fullmatch(r"\[\s*\]?", resto) else resto)
+
+
+def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
+    j = {"mandante": m, "visitante": v, "gm": gm, "gv": gv, "pm": None, "pv": None, "prorrogacao": False, "data": data,
+         "hora": None, "rodada": None, "fase": "Liga", "grupo": "", "estadio": None, "publico": None, "fonte": fonte,
+         "fonte_id": fonte_id, "autores": "", "obs_fonte": "", "perna": None, "secao": "", "bloco": "", "etapa": "",
+         "gols": [], "cartoes": [], "obs": [], "awd": False, "wo": False, "campo": None}
+    j.update(extra)
+    return j
+
+
+def rsssf_jogos(fim: int) -> list[dict]:
+    saida = []
+    for j in ler_rsssf.pagina(fim)["jogos"]:
+        if j["fora"]:
+            continue
+        m, v = _c(j["mandante"], fim), _c(j["visitante"], fim)
+        pm, pv = _penaltis(j["obs"])
+        publico, autores = _publico(j.get("autores", ""))
+        rod = re.match(r"(?i)(?:round|week)\s+(\d+)", j["secao"])
+        fase = next((f for k, f in FASE_DA_SECAO.items() if j["secao"].lower().startswith(k)), "Liga")
+        saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", f"qat{fim}", pm=pm, pv=pv,
+                           prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
+                           rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
+                           obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
+                           wo=j.get("wo", False), campo=j.get("campo")))
+    return saida
+
+
+def rsssf_tabelas(fim: int) -> list[list[dict]]:
+    """A tabela final da liga: a primeira da página (as de baixo são a repetição dela, a do meio do campeonato e as das
+    copas). A cidade entre colchetes ("[Doha-Gharrafa]", "[aka Internal Security Force]") sai da observação."""
+    brutas = []
+    for x in ler_rsssf.pagina(fim)["tabelas"]:
+        if x["fora"]:
+            continue
+        if x["pos"] == 1 or not brutas:
+            brutas.append([])
+        brutas[-1].append(x)
+    tabs = [[dict(x, clube=_c(x["nome"], fim), obs=re.sub(r"\[[^\]]*\]", "", x["obs"]).strip()) for x in t]
+            for t in brutas[:1]]
+    for t in tabs:
+        clubes = [x["clube"] for x in t]
+        assert len(set(clubes)) == len(clubes), (fim, t[0]["secao"], clubes)   # duas grafias no mesmo clube: regra errada
+    return tabs
+
+
+def ogol(fim: int) -> list[dict]:
+    arq = DADOS / "ogol" / f"{fim}.json"
+    if not arq.exists():
+        return []
+    saida = []
+    for o in json.loads(arq.read_text(encoding="utf-8")):
+        if not re.match(r"^R\d+$", o.get("fase") or "") or o.get("gols_mandante") is None:
+            continue
+        m, v = (OGOL_CORRIGE.get((fim, n), {}).get("clube") or _c(n, fim) for n in (o["mandante"], o["visitante"]))
+        saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           secao=o.get("fase")))
+    return saida
+
+
+def ogol_sem_placar(fim: int) -> list[dict]:
+    """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
+    arq = DADOS / "ogol" / f"{fim}.json"
+    if not arq.exists():
+        return []
+    return [dict(o, mandante=_c(o["mandante"], fim), visitante=_c(o["visitante"], fim))
+            for o in json.loads(arq.read_text(encoding="utf-8"))
+            if re.match(r"^R\d+$", o.get("fase") or "") and o.get("gols_mandante") is None]
