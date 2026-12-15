@@ -283,9 +283,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/png-1.md`):
 
-- PNG1-001 (media) C jogos / B classificação — 2014: Wikipédia en "2014 Papua New Guinea National Soccer League": o jogo abandonado aos 89' "was replayed later" e Lae venceu; tabela Lae FC 7-1-4 20-18, Admiralty 2-4-6 16-26 (12 jogos); ogol: Admiralty 1-2 Lae City Dwellers
-- PNG1-002 (media) E identidade (decisão) — 2014: Prova nova: o ogol chama o time de 2014 de "Lae City Dwellers FC" (os mesmos 12 jogos, data a data: data/coleta/png-1/ogol/2014.json); Wikipédia en "Lae City F.C.": fundado em 2014, "formal successor of Lae F.C." (diz ta
-- PNG1-003 (baixa) E identidade/escudo — 2014-2026: Mesmo escudo e mesma província; o ogol chama os dois de "Admiralty"; não achei fonte que ligue ou separe | SUGESTÃO: conferir na Wikipédia/ogol se é o mesmo clube; se for, juntar (decisão do Guilherme); fonte: https://ww
+- RC5-049 (baixa) B tabela publicada (fonte) — 2014: RSSSF png2014 (linhas 27-31): 'Lae FC (Lae) 11 6 1 4 18-17 19' e 'Admiralty Palaiau FC 11 2 4 5 15-24 10'; os 12 jogos são da Wikipédia en; a tabela publicada deixou de ser a da fonte citada e a conferência de 2014 fecha
 
 ## 10. Arquivos e comandos
 

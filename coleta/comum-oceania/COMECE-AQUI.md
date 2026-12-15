@@ -116,7 +116,11 @@ Depois da fase 1 inteira: fase 2 (copas nacionais, `<pais>-copa`) na mesma ordem
      placar dele na observação; 2025: o jogo que faltava na Central (Petone 2-1 Wellington Phoenix Reserves) e Wanaka 0-5
      Nelson Suburbs entram (`explicacoes.JOGOS_SA`), e o Dunedin x Coastal Spirit repetido do ogol sai; 7 datas do ogol
      trocadas pelas dele (um dia de diferença). As tabelas de 2022, 2023 e 2025 Central fecham.
-   - Depois: `asa-1` (escopo antes).
+14. **11/12 — parecer da revisão (reconferência de 10/12):** 13 dos 14 ids corrigidos (aberto só o NZL1-004, mata-mata de
+   1994 sem data). Pedidos antes de voltar a coletar, feitos: RC5-047 e RC5-048 (linhas de data com texto, no leitor comum),
+   RC5-049 (fonte das linhas do Lae City e do Admiralty na tabela de PNG 2014) e RC5-050 ("placar em campo None-None"); as 9
+   ligas reimportadas (mesmos jogos) e testadas; varreduras 361 -> 351 alertas, nenhum novo. Ids no fim de
+   `docs/coleta/pedidos-oceania.md`. **Próximo:** esperar a reconferência do agente de revisão; depois `asa-1` (escopo antes).
 
 ### Decisões do Guilherme (23/11)
 
@@ -284,6 +288,13 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   de resultados às vezes erradas ou incompletas (2023-2025): confira com a tabela da RSSSF antes de usar.
 - **ogol**: o calendário de uma edição pode juntar ligas regionais e fase nacional (NZ 2025): separe pelos clubes de cada
   grupo e pela data do primeiro jogo entre regiões.
+- **Parecer de 11/12 (RC5-047, RC5-048), vale para todas as ligas:** linha de data com texto dentro do colchete
+  (`rsssf_oce._data_com_texto`): "[Jun 8, replay]", "[Feb 15 - postponed from Feb 1]", "[Sep 22? (postponed ...)]" valem
+  como data, e o texto vai para a observação do primeiro jogo de baixo; "[Nov 15 or 16]" deixa o jogo sem data, com
+  "data: 15 ou 16/11 (RSSSF)"; "[May ?]", "[Oct/Nov ?]", "[date unknown, ...]", "[tba]" e "[postponed from Jun 7]" zeram a
+  data em vigor, com "data desconhecida (RSSSF: ...)"; "[Feb 26]          unplayable pitch]" é a data mais o fim da nota do
+  jogo de cima (antes o resto ia para os autores). Um "?" aceito pode fazer o jogo de baixo herdar uma data errada: olhe a
+  linha seguinte.
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

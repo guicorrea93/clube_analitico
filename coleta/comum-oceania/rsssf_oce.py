@@ -162,6 +162,39 @@ def _linha_de_data(l: str) -> bool:
     return not resto.strip()
 
 
+_MES_DIA = r"(?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?)"
+
+
+def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, str, str] | None:
+    """Linha de data entre colchetes que _linha_de_data não aceita (revisão de 03/12, RC5-047 e RC5-048) ->
+    (tipo, data, nota, continuação):
+    - "data": "[Jun 8, replay]", "[Feb 15 - postponed from Feb 1]", "[Sep 22? (postponed from Sep 11)]": vale a data
+      ("?" logo depois do dia = aproximada, tipo "aprox"); o texto vai para a nota do jogo de baixo;
+    - "zera": "[Nov 15 or 16]", "[May ?]", "[Oct/Nov ?]", "[date unknown, ...]", "[tba]", "[postponed from Jun 7]": o jogo
+      de baixo fica sem data, com a nota;
+    - "[Feb 26]          unplayable pitch]": a data, e o resto é a continuação da nota do jogo de cima."""
+    s = s.strip()
+    if not s.startswith("["):
+        return None
+    m = re.match(r"^\[([^\]]+)\]\s{2,}(\S.*)\]\s*$", s)
+    if m and _linha_de_data("[" + m.group(1) + "]") and (md := achar_data(m.group(1))):
+        return ("aprox" if m.group(1).strip().endswith("?") else "data"), md, "", m.group(2).strip()
+    if not s.endswith("]") or s.count("[") != 1:
+        return None
+    dentro = s[1:-1].strip()
+    if (m := re.fullmatch(r"(" + _MES_DIA + r")\s+or\s+(\d{1,2})", dentro)) and (md := achar_data(m.group(1))):
+        return "zera", None, f"data: {md[1]} ou {m.group(2)}/{md[0]:02d} (RSSSF)", ""
+    if (re.fullmatch(r"[A-Za-z]{3,9}(?:/[A-Za-z]{3,9})?\s*\?", dentro) and _mes(dentro.split("/")[0].rstrip(" ?"))) or \
+            re.match(r"(date unknown|tba\b|postponed from)", dentro, re.I):
+        return "zera", None, f"data desconhecida (RSSSF: \"{dentro}\")", ""
+    m = re.fullmatch(r"(" + _MES_DIA + r"(?:,?\s*\d{4})?)(\?)?\s*(?:[,;]|\s[-–]|\()\s*(.+?)\)?", dentro)
+    palavras = re.sub(r"\b(" + "|".join(MESES) + r"|mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?|[\d\W_]", " ", m.group(3) if m else "",
+                      flags=re.I)
+    if m and (md := achar_data(m.group(1))) and re.search(r"[A-Za-z]{3}", palavras):   # texto de verdade, não outra data
+        return ("aprox" if m.group(2) else "data"), md, m.group(3).strip(), ""
+    return None
+
+
 _GRUPO = re.compile(r"^\s*(?:\d\.\d\.\s*)?(?:Table\s*[-–]?\s*)?(?:(?P<inter>Inter\s*-?\s*(?:group|zonal|zone)s?\b.*|Group [A-Z] vs\.? Group [A-Z].*|Interzonal.*)"
                     r"|(?:Group|Grupo|Zona|Zone|Serie)\s+(?P<g>[A-Z0-9]{1,2}|Even|Odd|Par|Impar|Norte|Sur|North|South)\b[^:\[]{0,25}?)\s*:?\s*$", re.I)
 _NOTA_FIM = re.compile(r"\s*(\[[^\]]*\]?|\((?!\s*\d+\s*-\s*\d+\s*pen)[^)]*\)\s*$)\s*$")
@@ -302,7 +335,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     secao, fase, grupo = "", "", ""
     rodada: int | None = None
     data: str | None = None
-    data_aprox = False   # a data em vigor veio de "[May 18?]"
+    data_obs = ""   # nota dos jogos sem data própria: "data aproximada (RSSSF)" ("[May 18?]") ou a data desconhecida
+    nota_uma = ""   # texto da linha de data ("[Jun 8, replay]"): só para o primeiro jogo de baixo
     ano = ano_ini
     ultimo_mes: int | None = None
     tab: Tabela | None = None
@@ -344,6 +378,14 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if tab is not None and re.match(r"^[-=_\s]+$", s):
             continue   # traço dentro da tabela
         tab = None
+        if s.startswith("[") and not _linha_de_data(s) and (dt := _data_com_texto(s)):
+            tipo, md, txt, cont = dt
+            if cont and ult_jogo is not None:   # o fim da nota do jogo de cima, na mesma linha da data
+                ult_jogo.nota = (ult_jogo.nota + " " + cont).strip()
+            data = fixa_data(md) if md else None
+            data_obs = "data aproximada (RSSSF)" if tipo == "aprox" else txt if tipo == "zera" else ""
+            nota_uma = txt if tipo != "zera" else ""
+            continue
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2:
             if _NOTA_KW.search(s):
                 ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
@@ -373,7 +415,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if len(s) < 70 and not s.startswith(("[", "NB", "(")) and not _jogo(l) and \
                 (mt := _DATA_TITULO.search(s)) and (md := achar_data(mt.group(1))):
             data = fixa_data(md)
-            data_aprox = False
+            data_obs, nota_uma = "", ""
         mg = _GRUPO.match(s)
         if mg:
             grupo = "Interzonal" if mg.group("inter") else mg.group("g").upper()
@@ -392,20 +434,24 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 fase = ""
             md = achar_data(resto)
             data = fixa_data(md) if md else None
-            data_aprox = False
+            data_obs, nota_uma = "", ""
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if _linha_de_data(s):
             md = achar_data(s)
             data = fixa_data(md) if md else data
-            data_aprox = bool(md) and s.rstrip("]): ").endswith("?")
+            data_obs = "data aproximada (RSSSF)" if md and s.rstrip("]): ").endswith("?") else ""
+            nota_uma = ""
             continue
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
             nota = j["nota"]
-            if data_aprox and not j["data"] and d:
-                nota = (nota + "; " if nota else "") + "data aproximada (RSSSF)"
+            if not j["data"]:
+                for x in (nota_uma, data_obs if d or not data_obs.startswith("data aproximada") else ""):
+                    if x:
+                        nota = (nota + "; " if nota else "") + x
+                nota_uma = ""
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], nota, j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s)
             jogos.append(ult_jogo)

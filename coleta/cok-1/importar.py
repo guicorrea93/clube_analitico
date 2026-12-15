@@ -202,7 +202,7 @@ def placar_oficial(j) -> tuple:
         gm = gv = None
         esp = "awd"
     elif j.especial == "anulado":
-        obs.append(f"jogo anulado ({j.gm}-{j.gv}) e jogado de novo")
+        obs.append(f"jogo anulado ({j.gm}-{j.gv}) e jogado de novo" if j.gm is not None else "jogo anulado e jogado de novo")
         gm = gv = None
         esp = "n/p"
     elif j.gm_of is not None and (j.gm_of, j.gv_of) != (j.gm, j.gv):

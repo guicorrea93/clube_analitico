@@ -164,7 +164,8 @@ def placar_oficial(j) -> tuple:
         gm = gv = None
         esp = "awd" if j.gm is not None else "wo"
     elif j.gm_of is not None and (j.gm_of, j.gv_of) != (j.gm, j.gv):
-        obs.append(f"placar em campo {j.gm}-{j.gv}")
+        # sem placar em campo na fonte (só "awd"): não escrever "None-None" (revisão de 03/12, RC5-050)
+        obs.append(f"placar em campo {j.gm}-{j.gv}" if j.gm is not None else "decidido fora de campo")
         gm, gv, esp = j.gm_of, j.gv_of, "awd"
     elif j.especial == "abd":
         obs.append(f"abandonado{f' com {j.gm}-{j.gv}' if j.gm is not None else ''}; não vale na tabela")

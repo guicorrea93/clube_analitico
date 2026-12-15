@@ -422,3 +422,28 @@ Pesquisa a fundo de 09/12 (2 agentes web); o Guilherme aprovou as recomendaçõe
 
 **Para o agente 1:** recarregar nzl-1; fonte nova nas partidas: "soccerassociation.com" (2 jogos) e "... + soccerassociation.com
 (data)".
+
+## Parecer da revisão de 11/12 (reconferência de 10/12): RC5-047 a RC5-050 — 11/12/2026
+
+O parecer: 13 dos 14 ids corrigidos; aberto só o NZL1-004 (mata-mata de 1994 sem data, nenhuma fonte). Antes de voltar a
+coletar, pediu os quatro abaixo; feitos, com as 9 ligas reimportadas (mesmos jogos) e o teste de carga OK.
+- **RC5-047:** tah-1 2003/04, Vénus 0-1 Pirae sem data, com "data: 15 ou 16/11 (RSSSF)" (antes herdava o "[Oct 26?]").
+- **RC5-048:** o leitor comum (`rsssf_oce._data_com_texto`) lê as linhas de data com texto dentro do colchete. Datas que
+  mudaram: tah-1 10, ncl-1 11, fij-1 3, cok-1 3, sol-1 4, sam-1 2, nzl-1 1. Exemplos: ncl-1 2002 replay Poya 0-1 Auteuil em
+  08/06; 2002/03 rodada 12 em 15/02 ("postponed from Feb 1" na observação); 2004/05 replay RS Koumac 1-0 CA Saint-Louis em
+  26/02; 2023 Wetr x Lössi e Gaïca x Magenta em 06/08; tah-1 2006/07 rodada 15 em 29/01 (aproximada); 2002/03 Vénus 1-0
+  Manu-Ura em 03/04; 2008/09 rodada 18 (o replay Tefana 1-1 Pirae incluído) em 07/02; 2024/25 Pirae 4-1 Pueu em 10/12/2024 (o
+  replay); cok-1 2004 Tupapa 11-1 Titikaveka em 22/09 (aproximada); fij-1 2003 Olympians 6-0 Navua em 02/04; sol-1 2009/10 a
+  rodada adiada em 25/05; nzl-1 2000 Christchurch City 1-1 Napier em 02/07. Ficam sem data, com "data desconhecida (RSSSF:
+  ...)": "[May ?]", "[Apr ?]", "[Nov ?]", "[Oct/Nov ?]", "[date unknown, ...]", "[tba]" (tah-1 2000/01, 2002/03, 2004/05,
+  2006/07, 1968; cok-1 2001; fij-1 2006; nzl-1 1999; sam-1 2023 "[postponed from Jun 7]"). O texto das linhas de data saiu dos
+  autores de 11 jogos (ex.: ncl-1 2023 Tiga x Horizon Patho; fij-1 2006 Tavua x Suva) e o fim das notas partidas voltou ao
+  jogo certo; nzl-1 2000 Mount Wellington 3-3 Napier ganhou os 6 gols com autor.
+- **RC5-049:** png-1 2014, as linhas do Lae City e do Admiralty Island (tabela publicada e classificação) citam agora
+  "Wikipédia (en), 2014 Papua New Guinea National Soccer League (a RSSSF não conta o replay)" (`explicacoes.FONTE_LINHA_TABELA`).
+- **RC5-050:** os 85 jogos "awd" sem placar em campo dizem "decidido fora de campo" (fij-1, ncl-1, tah-1, nzl-1); "jogo
+  anulado" sem placar também não escreve "None-None" (todas as ligas).
+- **Varreduras** (nos bancos de teste das 9 ligas): 361 -> 351 alertas, nenhum novo (saem 10 "2 jogos no mesmo dia" que eram
+  datas herdadas: fij-1 2006, nzl-1 2000, sol-1 2009/10, tah-1 2004/05). Datas repetidas: 21 -> 18 edições.
+
+**Para o agente 1:** recarregar as 9 ligas. **Para o agente de revisão:** pode reconferir.

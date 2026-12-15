@@ -22,6 +22,11 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("png2014", 131): ("11   2  4  5  15-24  10", "12   2  4  6  16-26  10", "a mesma tabela, repetida no fim da fase regular"),
 }
 
+# linhas de tabela que o CONSERTA_TEXTO trocou pelos números de outra fonte: (página, clube) -> fonte citada no pacote
+# (revisão de 03/12, RC5-049: a linha citava a RSSSF com os números da Wikipédia)
+_W2014 = "Wikipédia (en), 2014 Papua New Guinea National Soccer League (a RSSSF não conta o replay)"
+FONTE_LINHA_TABELA: dict[tuple[str, str], str] = {("png2014", "Lae City"): _W2014, ("png2014", "Admiralty Island"): _W2014}
+
 # Jogos que a página da RSSSF não traz, de outra fonte: temporada -> [(fase, mandante, visitante, gm, gv, data, fonte, fonte_id,
 # motivo)]. A data fica vazia quando nenhuma fonte a dá.
 JOGOS_FORA_DA_PAGINA: dict[str, list[tuple]] = {

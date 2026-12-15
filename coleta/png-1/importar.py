@@ -155,7 +155,7 @@ def classificacao(d: dict) -> list[dict]:
     for f in (GRUPOS, REGIONAL, LIGA, REBAIX, UNICA, TITULO):   # a última tabela que traz o clube dá a campanha
         for t in [t for t in tabs if t.fase == f]:
             for r in t.linhas:
-                linha_de[r["clube"]] = (r, f"RSSSF ({t.pagina}, linha {t.linha})", f"campanha na {f.lower()}" if f != UNICA else "")
+                linha_de[r["clube"]] = (r, fonte_linha(t, r), f"campanha na {f.lower()}" if f != UNICA else "")
     for c in (d["campeao"], d["vice"], d["terceiro"]):
         add(c, *linha_de.get(c, (None, "", "")))
     for t in [t for t in tabs if t.fase == TITULO][-1:]:
@@ -195,6 +195,12 @@ def situacao(r: dict, d: dict) -> str:
     return ""
 
 
+def fonte_linha(t, r) -> str:
+    """Fonte de uma linha de tabela: a RSSSF, salvo as linhas trocadas por outra fonte (explicacoes.FONTE_LINHA_TABELA)."""
+    from explicacoes import FONTE_LINHA_TABELA
+    return FONTE_LINHA_TABELA.get((t.pagina, r["clube"]), f"RSSSF ({t.pagina}, linha {t.linha})")
+
+
 def placar_oficial(j) -> tuple:
     obs = []
     gm, gv, esp = j.gm, j.gv, ""
@@ -208,7 +214,7 @@ def placar_oficial(j) -> tuple:
         gm = gv = None
         esp = "awd"
     elif j.especial == "anulado":
-        obs.append(f"jogo anulado ({j.gm}-{j.gv}) e jogado de novo")
+        obs.append(f"jogo anulado ({j.gm}-{j.gv}) e jogado de novo" if j.gm is not None else "jogo anulado e jogado de novo")
         gm = gv = None
         esp = "n/p"
     elif j.gm_of is not None and (j.gm_of, j.gv_of) != (j.gm, j.gv):
@@ -325,7 +331,7 @@ def gravar(eds: list[dict]) -> None:
         for t in d["tabelas"]:
             for k, r in enumerate(t.linhas, 1):
                 tp_l.append([e.temporada, t.fase, t.grupo, r["pos"] or k, r["nome"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"],
-                             r["gc"], r["pts"], f"RSSSF ({t.pagina}, linha {t.linha})"])
+                             r["gc"], r["pts"], fonte_linha(t, r)])
         clubes_ed = {j.mandante for j in jogos} | {j.visitante for j in jogos} | {r["clube"] for r in cls}
         obs = [x for x in (e.obs, e.incompleta) if x]
         ed_l.append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(clubes_ed), e.pontos[0] if e.pontos else "",

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 79, de 1948 a 2025/26; 48 sem jogos.
-- **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 113 (1%); **cartões:** 0.
+- **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 112 (1%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 79 edições; **tabelas publicadas guardadas para conferência:** 413 linhas.
 - **No banco:** ainda não; **último commit do pacote:** cb624823.
@@ -476,7 +476,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-1.md`):
 
-- TAH1-001 (baixa) C data do replay — 1971: RSSSF tahiti71 linha 150: "[Jul 3 or 4]" antes do replay | SUGESTÃO: replay em 1971-07-03 com observação "3 ou 4/07 (RSSSF)" e gols_texto do anulado vazio; fonte: https://www.rsssf.org/tablest/tahiti71.html ; mexer em: c
+- RC5-047 (media) C datas (regressão do FIJ1-002) — 2003/04: RSSSF tahiti04 (linhas 85-90 do texto): '[Oct 26?]' vale para Tamarii Faa'a x Arue, Tefana x Manu Ura e PTT x Dragon; logo acima de Vénus x Pirae vem '[Nov 15 or 16]', que o leitor não aceita, e o jogo herda o 26/10 do '
 
 ## 10. Arquivos e comandos
 

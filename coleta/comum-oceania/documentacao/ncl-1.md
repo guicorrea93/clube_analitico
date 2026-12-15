@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 6 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 17 | 59% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 740 | 99% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
+| 2000s | 11 | 740 | 100% | 0% | 94% | 0% | 0% | 0% | 5% | 0.0 |
 | 2010s | 10 | 1142 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 564 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -469,11 +469,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 1963 e 1964: Club Sportif Militaire pela RSSSF atual; a versão antiga (USC, JS Vallée du Tir), copiada pela Wikipédia e pelo ogol, fica registrada. Um jornal da época (La France Australe) resolveria de vez.
 - Identidades com evidência parcial: Entente Gélima, Wé-Luécilla, AS Auteuil x FC Auteuil (separados).
 - Jogos sem placar ("bt", "drw", "lt") em 2004/05, 2013 e 2015; ligas das províncias e torneio das ilhas fora.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-1.md`):
-
-- NCL1-001 (alta) C jogos / B classificação (final) — 1998: RSSSF newcal98: "Semifinals: AS Poum 0-1 3-1 Wé-Luecilla; JS Traput 4-0 0-1 JS Baco / Final: AS Poum 4-2 JS Traput"; Wikipédia fr igual ("1998 : AS Poum 4-2 JS Traput"). Causa: ler.linhas() desdobra "ida e volta na mesma
-- NCL1-002 (media) C jogos (abandonado e repetido) — 2001: RSSSF newcal01: "Baco 1-1 Poya [abd in extra time due to poor light] / Second Leg Replay [Koné, Nov 3]: Baco 3-2 Poya" | SUGESTÃO: jogo abandonado com resultado_especial "n/p" (sem placar, motivo na observação, como o Ta
 
 ## 10. Arquivos e comandos
 

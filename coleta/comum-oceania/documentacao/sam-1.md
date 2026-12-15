@@ -296,11 +296,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2026: a Wikipédia em espanhol dá o Lupe ole Soaga; vale a RSSSF (Vaipuna).
 - Cidade (vila) desconhecida de vários clubes; autores dos gols só em 2004; artilheiros, cartões, estádio e público não coletados.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sam-1.md`):
-
-- SAM1-001 (media) B classificação (excluídos) — 2009/10; 2018; 2024: RSSSF lista todos no fim da tabela com "-.": samoa2010 "Central United 11 2 0 9 20-44 6", "USP 11 0 1 10 12-42 1"; samoa2018 "Vaimoso 11 0 0 11 6-75 0 Relegated"; samoa2025 "Kiwi 11 5 0 6 21-20 15 Excluded", "Sogi 11 4 0
-- SAM1-002 (media) B classificação (critério 2024) — 2024: RSSSF samoa2025: "Vaipuna reportedly overall champions based on aggregate table of all stages"; somando fase regular e grupos do Top-8: Vaipuna 46 pts (saldo +114), Vaivase-Tai 46 (+67), Lupe 39 | SUGESTÃO: classificação
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/sam-1/`:

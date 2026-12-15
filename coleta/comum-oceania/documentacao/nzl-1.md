@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 55, de 1970 a 2025; 0 sem jogos.
-- **Jogos:** 7481 (7479 com placar); **gols:** 26367; **gols com autor:** 2888 (11%); **cartões:** 0.
+- **Jogos:** 7481 (7479 com placar); **gols:** 26367; **gols com autor:** 2894 (11%); **cartões:** 0.
 - **Clubes:** 99; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 792 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 94abeb92.
+- **No banco:** ainda não; **último commit do pacote:** 58ed993b.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2025, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2025: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -405,9 +405,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-1.md`):
 
-- NZL1-001 (media) E clube duplicado — 2001-2003; 2024-2025: Wikipédia en "Tauranga City AFC": fundado em 1964, chamou-se Tauranga City United de 2000 a 2017 e voltou a Tauranga City AFC; mesmo clube, mesma cidade (plano 2.2: troca de nome na mesma cidade = mesmo clube) | SUGESTÃO
-- NZL1-002 (media) E clube duplicado — 1981; 2022-2023: Wikipédia en "Takapuna AFC": "founded as Takapuna City AFC in 1964... entered the New Zealand National Soccer League for the first time in 1981"; mesmo clube | SUGESTÃO: um clube só ("Takapuna"); fonte: https://en.wikipe
-- NZL1-003 (baixa) C datas (falta) — 2025: O calendário do ogol que a coleta já baixou (data/coleta/nzl-1/ogol/2025.json) tem 102 desses jogos com o mesmo mando e placar, com data (e 2 de 2022) | SUGESTÃO: pôr a data do ogol quando mandante, visitante e placar ba
 - NZL1-004 (baixa) C finais (data e prorrogação) — 1993, 1994, 1996, 1996/97, 1997/98, 2001, 2003; 1993, 2012/13, 2015/16, 2024: RSSSF nz93/nz94/nz97/nz01/nz03 só dão o estádio; Wikipédia fr (palmarès) marca "a.p." em 1993, 2012/13 e 2015/16; RSSSF nz2024 e Wikipédia en 2024 "[aet]" | SUGESTÃO: observação "após prorrogação" nessas 4 finais; datas 
 
 ## 10. Arquivos e comandos

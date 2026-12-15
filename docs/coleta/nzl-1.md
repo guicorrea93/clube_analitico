@@ -4,7 +4,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 
 ## Resumo
 
-- 55 edições (1970-2025), 7481 jogos, 26367 gols, 2888 com autor.
+- 55 edições (1970-2025), 7481 jogos, 26367 gols, 2894 com autor.
 - Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2025) entram como 1ª fase; o time reserva do Wellington Phoenix (e o do Auckland FC em 2025) leva "Reserves" no nome.
 - Classificação final: a tabela da fase de liga (ou nacional) na ordem oficial, com campeão e vice no topo; os clubes que caíram na fase regional vêm depois, pela posição no grupo, com a campanha da fase regional.
 
@@ -91,7 +91,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 | 1996/97 | fase de liga (10 clubes) + semifinais + final preliminar + final | 94 | 94 | 335 | 328 | Waitakere City | Napier City Rovers | RSSSF |  |
 | 1997/98 | fase de liga (11 clubes) + semifinais + final | 112 | 112 | 503 | 0 | Napier City Rovers | Central United | RSSSF |  |
 | 1999 | ligas regionais (2 grupos, 20 clubes) + final | 189 | 189 | 796 | 4 | Central United | Dunedin Technical | RSSSF |  |
-| 2000 | fase de liga (10 clubes) + semifinais + final | 94 | 94 | 317 | 311 | Napier City Rovers | Mount Wellington | RSSSF |  |
+| 2000 | fase de liga (10 clubes) + semifinais + final | 94 | 94 | 317 | 317 | Napier City Rovers | Mount Wellington | RSSSF |  |
 | 2001 | fase de liga (10 clubes) + semifinais + final preliminar + final | 94 | 94 | 374 | 374 | Central United | Miramar Rangers | RSSSF |  |
 | 2002 | fase de liga (10 clubes) + semifinais + final preliminar + final | 94 | 94 | 332 | 325 | Miramar Rangers | Napier City Rovers | RSSSF |  |
 | 2003 | fase de liga (10 clubes) + semifinais + final preliminar + final | 94 | 94 | 331 | 331 | Miramar Rangers | East Auckland | RSSSF |  |

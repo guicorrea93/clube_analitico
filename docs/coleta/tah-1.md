@@ -4,7 +4,7 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 
 ## Resumo
 
-- 79 edições (1948 a 2025/26), 31 com jogos; 2647 jogos, 11748 gols, 113 com autor.
+- 79 edições (1948 a 2025/26), 31 com jogos; 2647 jogos, 11748 gols, 112 com autor.
 - Escopo aprovado pelo Guilherme em 24/11/2026 (docstring de `coleta/tah-1/edicoes.py`): desde 1948, até 2025/26, "2025/26" nas temporadas que cruzam o ano, nomes com "AS", em 1956, 1957 e 1961 vale a RSSSF.
 - Pontuação: 4-2-1 (vitória, empate, derrota) na maior parte dos anos recentes, 3-2-1 em 1969-1971 e 2007/08, 3-1-0 de 1998/99 a 2002/03. A classificação traz os pontos oficiais; `ajuste_pontos` = bônus e punições.
 - Classificação final: playoff do título, grupo do rebaixamento e o resto pela fase regular; campeão e vice no topo.
@@ -81,7 +81,7 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 | 1999/00 | jogos incompletos: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 18 | 18 | 48 | 0 | AS Vénus | AS Pirae | a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
 | 2000/01 | jogos incompletos: pontos corridos; 3 pontos por vitória, 1 por empate e 0 por derrota | 19 | 19 | 71 | 0 | AS Pirae |  | a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
 | 2001/02 | jogos incompletos: fase regular + playoff do título (5 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 27 | 27 | 96 | 0 | AS Vénus | AS Pirae | o Juventus abandonou o campeonato no meio da temporada; a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
-| 2002/03 | jogos incompletos: fase regular (10 clubes) + playoff do título (5 clubes) + grupo do rebaixamento (5 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 86 | 86 | 300 | 32 | AS Pirae | AS Manu-Ura | a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
+| 2002/03 | jogos incompletos: fase regular (10 clubes) + playoff do título (5 clubes) + grupo do rebaixamento (5 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 86 | 86 | 300 | 31 | AS Pirae | AS Manu-Ura | a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
 | 2003/04 | jogos incompletos: fase regular (8 clubes) + playoff do título (4 clubes) + grupo do rebaixamento (4 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 73 | 73 | 274 | 11 | AS Manu-Ura | AS Pirae | a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
 | 2004/05 | jogos incompletos: fase regular + playoff do título + grupo do rebaixamento; 4 pontos por vitória, 2 por empate e 1 por derrota | 19 | 19 | 87 | 0 | AS Tefana | AS Pirae | a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais |
 | 2005/06 | fase regular (9 clubes) + playoff do título (5 clubes) + grupo do rebaixamento (4 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 106 | 106 | 354 | 0 | AS Pirae | AS Tefana |  |

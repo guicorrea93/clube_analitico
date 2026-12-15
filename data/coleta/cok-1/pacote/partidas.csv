@@ -19,14 +19,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0002,2001,Fase única,,,2001-10-09,,Nikao Sokattak,Tupapa Maraerenga,1,1,,,,,,,RSSSF,rsssf:cook02:44,,data aproximada (RSSSF)
 2001-0003,2001,Fase única,,,2001-10-09,,Puaikura,Avatiu,0,7,,,,,,,RSSSF,rsssf:cook02:45,,data aproximada (RSSSF)
 2001-0004,2001,Fase única,,,2001-10-09,,Matavera,Takuvaine,3,1,,,,,,,RSSSF,rsssf:cook02:46,,data aproximada (RSSSF)
-2001-0005,2001,Fase única,,,2001-11-08,,Tupapa Maraerenga,Nikao Sokattak,4,0,,,,,,,RSSSF,rsssf:cook02:64,,
-2001-0006,2001,Fase única,,,2001-11-08,,Puaikura,Avatiu,2,1,,,,,,,RSSSF,rsssf:cook02:65,,
+2001-0005,2001,Fase única,,,,,Tupapa Maraerenga,Nikao Sokattak,4,0,,,,,,,RSSSF,rsssf:cook02:64,,"data desconhecida (RSSSF: ""Nov ?"")"
+2001-0006,2001,Fase única,,,,,Puaikura,Avatiu,2,1,,,,,,,RSSSF,rsssf:cook02:65,,"data desconhecida (RSSSF: ""Nov ?"")"
 2002-0001,2002,Fase única,,,2002-11-23,,Tupapa Maraerenga,Avatiu,3,1,,,,,,,RSSSF,rsssf:cook03:62,,
-2004-0001,2004,Fase única,,1,2004-09-04,,Tupapa Maraerenga,Puaikura,13,0,,,,,,,RSSSF,rsssf:cook05:20,Sep 4? (before Sep 11),
-2004-0002,2004,Fase única,,1,2004-09-04,,Matavera,Titikaveka,7,0,,,,,,,RSSSF,rsssf:cook05:22,,
+2004-0001,2004,Fase única,,1,2004-09-04,,Tupapa Maraerenga,Puaikura,13,0,,,,,,,RSSSF,rsssf:cook05:20,,
+2004-0002,2004,Fase única,,1,2004-09-04,,Matavera,Titikaveka,7,0,,,,,,,RSSSF,rsssf:cook05:22,,before Sep 11; data aproximada (RSSSF)
 2004-0003,2004,Fase única,,2,2004-09-11,,Matavera,Takuvaine,1,1,,,,,,,RSSSF,rsssf:cook05:32,,
-2004-0004,2004,Fase única,,2,2004-09-11,,Nikao Sokattak,Puaikura,8,0,,,,,,,RSSSF,rsssf:cook05:33,,Sep 22? (postponed from Sep 11)
-2004-0005,2004,Fase única,,2,2004-09-11,,Tupapa Maraerenga,Titikaveka,11,1,,,,,,,RSSSF,rsssf:cook05:35,,
+2004-0004,2004,Fase única,,2,2004-09-11,,Nikao Sokattak,Puaikura,8,0,,,,,,,RSSSF,rsssf:cook05:33,,
+2004-0005,2004,Fase única,,2,2004-09-22,,Tupapa Maraerenga,Titikaveka,11,1,,,,,,,RSSSF,rsssf:cook05:35,,postponed from Sep 11; data aproximada (RSSSF)
 2004-0006,2004,Fase única,,2,2004-09-15,,Avatiu,Matavera,4,0,,,,,,,RSSSF,rsssf:cook05:39,,
 2004-0007,2004,Fase única,,3,2004-09-18,,Tupapa Maraerenga,Matavera,6,1,,,,,,,RSSSF,rsssf:cook05:45,,last previous meeting finished 0-0
 2004-0008,2004,Fase única,,3,2004-09-18,,Puaikura,Avatiu,0,3,,,,,,,RSSSF,rsssf:cook05:47,,
