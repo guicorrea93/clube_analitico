@@ -321,22 +321,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0012,1999,Primeira fase,A,2,1999-02-10,,RFC Daoukro,Alliance Bouaké,,,,,emp,,,,RSSSF,rsssf:ivo99:71,,empate sem placar conhecido (a página diz só que foi empate)
 1999-0013,1999,Primeira fase,A,2,1999-02-10,,Séwé Sport,Réveil Club de Daloa,1,0,,,,,,,RSSSF,rsssf:ivo99:72,,inferred
 1999-0014,1999,Primeira fase,A,2,1999-02-10,,AS Indenié,USC Bassam,0,1,,,,,,,RSSSF,rsssf:ivo99:73,,inferred
-1999-0015,1999,Primeira fase,A,2,1999-02-10,,FC Man,SC Gagnoa,,,,,wo,,,,RSSSF,rsssf:ivo99:74,,W.O.: vitória do FC Man (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0015,1999,Primeira fase,A,2,1999-02-10,,FC Man,SC Gagnoa,,,,,wo,,,,RSSSF,rsssf:ivo99:74,,vitória do FC Man sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0016,1999,Primeira fase,B,2,1999-02-10,,SOA,Africa Sports,2,2,,,,,,,RSSSF,rsssf:ivo99:76,,
 1999-0017,1999,Primeira fase,B,2,1999-02-10,,Sabé Sports,Stella Club d'Adjamé,,,,,emp,,,,RSSSF,rsssf:ivo99:77,,empate sem placar conhecido (a página diz só que foi empate); inferred
 1999-0018,1999,Primeira fase,B,2,1999-02-10,,Issia Wazi,Rio Sports d'Anyama,,,,,emp,,,,RSSSF,rsssf:ivo99:78,,empate sem placar conhecido (a página diz só que foi empate); inferred
-1999-0019,1999,Primeira fase,B,2,1999-02-10,,AS Oumé,Satellite FC,,,,,wo,,,,RSSSF,rsssf:ivo99:79,,W.O.: vitória do AS Oumé (a tabela conta a vitória sem gols); inferred (by 2 goals)]  [bt
-1999-0020,1999,Primeira fase,B,2,1999-02-10,,ASC Bouaké,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:80,,W.O.: vitória do ASC Bouaké (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0019,1999,Primeira fase,B,2,1999-02-10,,AS Oumé,Satellite FC,,,,,wo,,,,RSSSF,rsssf:ivo99:79,,vitória do AS Oumé sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)
+1999-0020,1999,Primeira fase,B,2,1999-02-10,,ASC Bouaké,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:80,,vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0021,1999,Primeira fase,A,3,1999-02-13,,FC Man,Séwé Sport,0,0,,,,,,,RSSSF,rsssf:ivo99:84,,inferred
-1999-0022,1999,Primeira fase,A,3,1999-02-13,,Alliance Bouaké,SC Gagnoa,,,,,wo,,,,RSSSF,rsssf:ivo99:85,,W.O.: vitória do SC Gagnoa (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [lt
+1999-0022,1999,Primeira fase,A,3,1999-02-13,,Alliance Bouaké,SC Gagnoa,,,,,wo,,,,RSSSF,rsssf:ivo99:85,,vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0023,1999,Primeira fase,A,3,1999-02-13,,Réveil Club de Daloa,RFC Daoukro,,,,,emp,,,,RSSSF,rsssf:ivo99:86,,empate sem placar conhecido (a página diz só que foi empate)
-1999-0024,1999,Primeira fase,A,3,1999-02-13,,AS Indenié,Stade d'Abidjan,,,,,wo,,,,RSSSF,rsssf:ivo99:87,,W.O.: vitória do Stade d'Abidjan (a tabela conta a vitória sem gols); inferred (by 3 goals)]  [lt
+1999-0024,1999,Primeira fase,A,3,1999-02-13,,AS Indenié,Stade d'Abidjan,,,,,wo,,,,RSSSF,rsssf:ivo99:87,,vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 3 goals)
 1999-0025,1999,Primeira fase,A,3,1999-02-13,,ASEC Mimosas,USC Bassam,3,0,,,,,,,RSSSF,rsssf:ivo99:88,,inferred
 1999-0026,1999,Primeira fase,B,3,1999-02-13,,Rio Sports d'Anyama,ASC Bouaké,0,1,,,,,,,RSSSF,rsssf:ivo99:90,,
-1999-0027,1999,Primeira fase,B,3,1999-02-13,,Sabé Sports,Satellite FC,,,,,wo,,,,RSSSF,rsssf:ivo99:91,,W.O.: vitória do Sabé Sports (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0027,1999,Primeira fase,B,3,1999-02-13,,Sabé Sports,Satellite FC,,,,,wo,,,,RSSSF,rsssf:ivo99:91,,vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0028,1999,Primeira fase,B,3,1999-02-13,,AS Oumé,Stella Club d'Adjamé,,,,,emp,,,,RSSSF,rsssf:ivo99:92,,empate sem placar conhecido (a página diz só que foi empate); inferred
 1999-0029,1999,Primeira fase,B,3,1999-02-13,,Africa Sports,Issia Wazi,4,0,,,,,,,RSSSF,rsssf:ivo99:93,,
-1999-0030,1999,Primeira fase,B,3,1999-02-13,,CO Korhogo,SOA,,,,,wo,,,,RSSSF,rsssf:ivo99:94,,W.O.: vitória do CO Korhogo (a tabela conta a vitória sem gols); inferred (by 2 goals)]  [bt
+1999-0030,1999,Primeira fase,B,3,1999-02-13,,CO Korhogo,SOA,,,,,wo,,,,RSSSF,rsssf:ivo99:94,,vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)
 1999-0031,1999,Primeira fase,A,4,1999-03-06,,SC Gagnoa,Stade d'Abidjan,1,2,,,,,,,RSSSF,rsssf:ivo99:98,,
 1999-0032,1999,Primeira fase,A,4,1999-03-06,,Réveil Club de Daloa,Alliance Bouaké,1,1,,,,,,,RSSSF,rsssf:ivo99:99,,
 1999-0033,1999,Primeira fase,A,4,1999-03-06,,Séwé Sport,ASEC Mimosas,1,1,,,,,,,RSSSF,rsssf:ivo99:100,,
@@ -358,14 +358,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0049,1999,Primeira fase,B,5,1999-03-20,,Rio Sports d'Anyama,SOA,1,0,,,,,,,RSSSF,rsssf:ivo99:121,,
 1999-0050,1999,Primeira fase,B,5,1999-03-20,,ASC Bouaké,AS Oumé,4,1,,,,,,,RSSSF,rsssf:ivo99:122,,
 1999-0051,1999,Primeira fase,A,6,1999-04-24,,RFC Daoukro,ASEC Mimosas,2,3,,,,,,,RSSSF,rsssf:ivo99:126,,
-1999-0052,1999,Primeira fase,A,6,1999-04-24,,FC Man,AS Indenié,,,,,wo,,,,RSSSF,rsssf:ivo99:127,,W.O.: vitória do AS Indenié (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [lt
-1999-0053,1999,Primeira fase,A,6,1999-04-24,,SC Gagnoa,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:128,,W.O.: vitória do SC Gagnoa (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0052,1999,Primeira fase,A,6,1999-04-24,,FC Man,AS Indenié,,,,,wo,,,,RSSSF,rsssf:ivo99:127,,vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
+1999-0053,1999,Primeira fase,A,6,1999-04-24,,SC Gagnoa,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:128,,vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0054,1999,Primeira fase,A,6,1999-04-24,,Alliance Bouaké,USC Bassam,1,0,,,,,,,RSSSF,rsssf:ivo99:129,,inferred
 1999-0055,1999,Primeira fase,A,6,1999-04-28,,Stade d'Abidjan,Séwé Sport,1,2,,,,,,,RSSSF,rsssf:ivo99:130,,
 1999-0056,1999,Primeira fase,B,6,1999-04-24,,ASC Bouaké,Africa Sports,1,4,,,,,,,RSSSF,rsssf:ivo99:132,,
 1999-0057,1999,Primeira fase,B,6,1999-04-24,,Stella Club d'Adjamé,SOA,2,2,,,,,,,RSSSF,rsssf:ivo99:133,,
-1999-0058,1999,Primeira fase,B,6,1999-04-24,,CO Korhogo,AS Oumé,,,,,wo,,,,RSSSF,rsssf:ivo99:134,,W.O.: vitória do CO Korhogo (a tabela conta a vitória sem gols); inferred (by 2 goals)]  [bt
-1999-0059,1999,Primeira fase,B,6,1999-04-24,,Sabé Sports,Issia Wazi,,,,,wo,,,,RSSSF,rsssf:ivo99:135,,W.O.: vitória do Sabé Sports (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0058,1999,Primeira fase,B,6,1999-04-24,,CO Korhogo,AS Oumé,,,,,wo,,,,RSSSF,rsssf:ivo99:134,,vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)
+1999-0059,1999,Primeira fase,B,6,1999-04-24,,Sabé Sports,Issia Wazi,,,,,wo,,,,RSSSF,rsssf:ivo99:135,,vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0060,1999,Primeira fase,B,6,1999-04-24,,Satellite FC,Rio Sports d'Anyama,3,0,,,,,,,RSSSF,rsssf:ivo99:136,,
 1999-0061,1999,Primeira fase,A,7,1999-05-08,,Réveil Club de Daloa,ASEC Mimosas,1,2,,,,,,,RSSSF,rsssf:ivo99:140,,
 1999-0062,1999,Primeira fase,A,7,1999-05-08,,Séwé Sport,SC Gagnoa,2,2,,,,,,,RSSSF,rsssf:ivo99:141,,
@@ -396,10 +396,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0087,1999,Primeira fase,B,9,1999-05-25,,AS Oumé,Sabé Sports,,,,,emp,,,,RSSSF,rsssf:ivo99:180,,empate sem placar conhecido (a página diz só que foi empate); inferred
 1999-0088,1999,Primeira fase,B,9,1999-05-25,,ASC Bouaké,Issia Wazi,2,1,,,,,,,RSSSF,rsssf:ivo99:181,,incorrectly reported as 1-2
 1999-0089,1999,Primeira fase,B,9,1999-05-25,,Stella Club d'Adjamé,Rio Sports d'Anyama,2,0,,,,,,,RSSSF,rsssf:ivo99:182,,
-1999-0090,1999,Primeira fase,B,9,1999-05-25,,SOA,Satellite FC,,,,,wo,,,,RSSSF,rsssf:ivo99:183,,W.O.: vitória do SOA (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0090,1999,Primeira fase,B,9,1999-05-25,,SOA,Satellite FC,,,,,wo,,,,RSSSF,rsssf:ivo99:183,,vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0091,1999,Primeira fase,A,10,1999-06-05,,ASEC Mimosas,Alliance Bouaké,6,0,,,,,,,RSSSF,rsssf:ivo99:187,,
 1999-0092,1999,Primeira fase,A,10,1999-05-29,,Séwé Sport,RFC Daoukro,5,1,,,,,,,RSSSF,rsssf:ivo99:188,,
-1999-0093,1999,Primeira fase,A,10,1999-05-29,,AS Indenié,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:189,,W.O.: vitória do AS Indenié (a tabela conta a vitória sem gols); inferred (by 2 goals)]  [bt
+1999-0093,1999,Primeira fase,A,10,1999-05-29,,AS Indenié,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:189,,vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)
 1999-0094,1999,Primeira fase,A,10,1999-05-29,,SC Gagnoa,USC Bassam,,,,,emp,,,,RSSSF,rsssf:ivo99:190,,empate sem placar conhecido (a página diz só que foi empate)
 1999-0095,1999,Primeira fase,A,10,1999-05-29,,FC Man,Stade d'Abidjan,0,0,,,,,,,RSSSF,rsssf:ivo99:191,,
 1999-0096,1999,Primeira fase,B,10,1999-05-29,,ASC Bouaké,Satellite FC,1,2,,,,,,,RSSSF,rsssf:ivo99:193,,also reported 0-1
@@ -418,23 +418,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0109,1999,Primeira fase,B,11,1999-06-10,,Satellite FC,AS Oumé,5,0,,,,,,,RSSSF,rsssf:ivo99:211,,
 1999-0110,1999,Primeira fase,A,12,1999-06-26,,Séwé Sport,FC Man,3,2,,,,,,,RSSSF,rsssf:ivo99:215,,
 1999-0111,1999,Primeira fase,A,12,1999-06-26,,SC Gagnoa,Alliance Bouaké,0,1,,,,,,,RSSSF,rsssf:ivo99:216,,
-1999-0112,1999,Primeira fase,A,12,1999-06-26,,RFC Daoukro,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:217,,W.O.: vitória do RFC Daoukro (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
-1999-0113,1999,Primeira fase,A,12,1999-06-26,,Stade d'Abidjan,AS Indenié,,,,,wo,,,,RSSSF,rsssf:ivo99:218,,W.O.: vitória do Stade d'Abidjan (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0112,1999,Primeira fase,A,12,1999-06-26,,RFC Daoukro,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:217,,vitória do RFC Daoukro sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
+1999-0113,1999,Primeira fase,A,12,1999-06-26,,Stade d'Abidjan,AS Indenié,,,,,wo,,,,RSSSF,rsssf:ivo99:218,,vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0114,1999,Primeira fase,A,12,1999-06-24,,USC Bassam,ASEC Mimosas,0,1,,,,,,,RSSSF,rsssf:ivo99:219,,
-1999-0115,1999,Primeira fase,B,12,1999-06-26,,ASC Bouaké,Rio Sports d'Anyama,,,,,wo,,,,RSSSF,rsssf:ivo99:221,,W.O.: vitória do ASC Bouaké (a tabela conta a vitória sem gols); inferred (by 5 goals?)]  [bt
+1999-0115,1999,Primeira fase,B,12,1999-06-26,,ASC Bouaké,Rio Sports d'Anyama,,,,,wo,,,,RSSSF,rsssf:ivo99:221,,vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); inferred (by 5 goals?)
 1999-0116,1999,Primeira fase,B,12,1999-06-24,,Satellite FC,Sabé Sports,1,3,,,,,,,RSSSF,rsssf:ivo99:222,,
-1999-0117,1999,Primeira fase,B,12,1999-06-26,,Stella Club d'Adjamé,AS Oumé,,,,,wo,,,,RSSSF,rsssf:ivo99:223,,W.O.: vitória do Stella Club d'Adjamé (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
+1999-0117,1999,Primeira fase,B,12,1999-06-26,,Stella Club d'Adjamé,AS Oumé,,,,,wo,,,,RSSSF,rsssf:ivo99:223,,vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0118,1999,Primeira fase,B,12,1999-06-26,,Issia Wazi,Africa Sports,0,0,,,,,,,RSSSF,rsssf:ivo99:224,,
-1999-0119,1999,Primeira fase,B,12,1999-06-26,,SOA,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:225,,W.O.: vitória do CO Korhogo (a tabela conta a vitória sem gols); inferred (by 2 goals)]  [lt
+1999-0119,1999,Primeira fase,B,12,1999-06-26,,SOA,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:225,,vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)
 1999-0120,1999,Primeira fase,A,13,1999-07-07,,Stade d'Abidjan,SC Gagnoa,3,1,,,,,,,RSSSF,rsssf:ivo99:229,,
 1999-0121,1999,Primeira fase,A,13,1999-07-04,,Alliance Bouaké,Réveil Club de Daloa,,,,,wo,,,,RSSSF,rsssf:ivo99:230,,vitória do Alliance Bouaké sem placar conhecido (a página diz só quem venceu)
 1999-0122,1999,Primeira fase,A,13,1999-06-30,,ASEC Mimosas,Séwé Sport,3,0,,,,,,,RSSSF,rsssf:ivo99:231,,
-1999-0123,1999,Primeira fase,A,13,1999-07-04,,AS Indenié,RFC Daoukro,,,,,wo,,,,RSSSF,rsssf:ivo99:232,,W.O.: vitória do RFC Daoukro (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [lt
+1999-0123,1999,Primeira fase,A,13,1999-07-04,,AS Indenié,RFC Daoukro,,,,,wo,,,,RSSSF,rsssf:ivo99:232,,vitória do RFC Daoukro sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
 1999-0124,1999,Primeira fase,A,13,1999-07-04,,USC Bassam,FC Man,,,,,wo,,,,RSSSF,rsssf:ivo99:233,,vitória do USC Bassam sem placar conhecido (a página diz só quem venceu)
 1999-0125,1999,Primeira fase,B,13,1999-07-04,,Rio Sports d'Anyama,Africa Sports,0,1,,,,,,,RSSSF,rsssf:ivo99:235,,
 1999-0126,1999,Primeira fase,B,13,1999-07-04,,AS Oumé,Issia Wazi,,,,,emp,,,,RSSSF,rsssf:ivo99:236,,empate sem placar conhecido (a página diz só que foi empate); inferred
-1999-0127,1999,Primeira fase,B,13,1999-07-04,,Satellite FC,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:237,,W.O.: vitória do Satellite FC (a tabela conta a vitória sem gols); inferred (by 3 goals)]  [bt
-1999-0128,1999,Primeira fase,B,13,1999-07-04,,Stella Club d'Adjamé,ASC Bouaké,,,,,wo,,,,RSSSF,rsssf:ivo99:238,,W.O.: vitória do Stella Club d'Adjamé (a tabela conta a vitória sem gols); inferred (by 5 goals?)]  [bt
+1999-0127,1999,Primeira fase,B,13,1999-07-04,,Satellite FC,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:237,,vitória do Satellite FC sem placar conhecido (a página diz só quem venceu); inferred (by 3 goals)
+1999-0128,1999,Primeira fase,B,13,1999-07-04,,Stella Club d'Adjamé,ASC Bouaké,,,,,wo,,,,RSSSF,rsssf:ivo99:238,,vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred (by 5 goals?)
 1999-0129,1999,Primeira fase,B,13,1999-07-04,,Sabé Sports,SOA,,,,,emp,,,,RSSSF,rsssf:ivo99:239,,empate sem placar conhecido (a página diz só que foi empate); inferred
 1999-0130,1999,Primeira fase,A,14,1999-07-17,,RFC Daoukro,USC Bassam,1,1,,,,,,,RSSSF,rsssf:ivo99:243,,
 1999-0131,1999,Primeira fase,A,14,1999-07-17,,Séwé Sport,Alliance Bouaké,0,1,,,,,,,RSSSF,rsssf:ivo99:244,,
@@ -467,12 +467,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0158,1999,Primeira fase,B,16,1999-07-31,,AS Oumé,Rio Sports d'Anyama,0,0,,,,,,,RSSSF,rsssf:ivo99:281,* The match originally ended in a 0-0 tie; Gagnoa,
 1999-0159,1999,Primeira fase,A,17,1999-08-14,,SC Gagnoa,ASEC Mimosas,0,1,,,,,,,RSSSF,rsssf:ivo99:289,,
 1999-0160,1999,Primeira fase,A,17,1999-08-14,,Stade d'Abidjan,RFC Daoukro,2,4,,,,,,,RSSSF,rsssf:ivo99:290,,
-1999-0161,1999,Primeira fase,A,17,1999-08-14,,Réveil Club de Daloa,USC Bassam,,,,,wo,,,,RSSSF,rsssf:ivo99:292,,W.O.: vitória do Réveil Club de Daloa (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [bt
-1999-0162,1999,Primeira fase,A,17,1999-08-14,,Séwé Sport,AS Indenié,,,,,wo,,,,RSSSF,rsssf:ivo99:293,,W.O.: vitória do Séwé Sport (a tabela conta a vitória sem gols); inferred]  [bt
+1999-0161,1999,Primeira fase,A,17,1999-08-14,,Réveil Club de Daloa,USC Bassam,,,,,wo,,,,RSSSF,rsssf:ivo99:292,,vitória do Réveil Club de Daloa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
+1999-0162,1999,Primeira fase,A,17,1999-08-14,,Séwé Sport,AS Indenié,,,,,wo,,,,RSSSF,rsssf:ivo99:293,,vitória do Séwé Sport sem placar conhecido (a página diz só quem venceu); inferred
 1999-0163,1999,Primeira fase,B,17,1999-08-14,,Africa Sports,Satellite FC,3,0,,,,,,,RSSSF,rsssf:ivo99:295,,
-1999-0164,1999,Primeira fase,B,17,1999-08-14,,Rio Sports d'Anyama,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:296,,W.O.: vitória do CO Korhogo (a tabela conta a vitória sem gols); inferred (by 1 goal)]  [lt
-1999-0165,1999,Primeira fase,B,17,1999-08-14,,SOA,AS Oumé,,,,,wo,,,,RSSSF,rsssf:ivo99:297,,W.O.: vitória do SOA (a tabela conta a vitória sem gols); inferred]  [bt
-1999-0166,1999,Primeira fase,B,17,1999-08-14,,Stella Club d'Adjamé,Issia Wazi,,,,,wo,,,,RSSSF,rsssf:ivo99:298,,W.O.: vitória do Stella Club d'Adjamé (a tabela conta a vitória sem gols); inferred]  [bt
+1999-0164,1999,Primeira fase,B,17,1999-08-14,,Rio Sports d'Anyama,CO Korhogo,,,,,wo,,,,RSSSF,rsssf:ivo99:296,,vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)
+1999-0165,1999,Primeira fase,B,17,1999-08-14,,SOA,AS Oumé,,,,,wo,,,,RSSSF,rsssf:ivo99:297,,vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred
+1999-0166,1999,Primeira fase,B,17,1999-08-14,,Stella Club d'Adjamé,Issia Wazi,,,,,wo,,,,RSSSF,rsssf:ivo99:298,,vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred
 1999-0167,1999,Primeira fase,B,17,1999-08-14,,ASC Bouaké,Sabé Sports,,,,,emp,,,,RSSSF,rsssf:ivo99:299,,empate sem placar conhecido (a página diz só que foi empate); inferred
 1999-0168,1999,Primeira fase,A,18,1999-08-17,,ASEC Mimosas,AS Indenié,1,0,,,,,,,RSSSF,rsssf:ivo99:303,,
 1999-0169,1999,Primeira fase,A,18,1999-08-22,,Alliance Bouaké,Stade d'Abidjan,1,3,,,,,,,RSSSF,rsssf:ivo99:306,,
@@ -764,7 +764,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0111,2001,Fase única,,19,2001-09-22,,Stade d'Abidjan,RFC Daoukro,1,1,,,,,,,RSSSF,rsssf:ivo01:196,,
 2001-0112,2001,Fase única,,19,2001-09-23,,Réveil Club de Daloa,ASEC Mimosas,1,5,,,,,,,RSSSF,rsssf:ivo01:198,,
 2001-0113,2001,Fase única,,19,2001-09-23,,Africa Sports,CO Korhogo,3,1,,,,,,,RSSSF,rsssf:ivo01:199,,
-2001-0114,2001,Fase única,,19,2001-09-23,,FC Man,Alliance Bouaké,,,,,wo,,,,RSSSF,rsssf:ivo01:201,,W.O.: vitória do Alliance Bouaké (a tabela conta a vitória sem gols); by 1 goal?]  [lt
+2001-0114,2001,Fase única,,19,,,FC Man,Alliance Bouaké,,,,,wo,,,,RSSSF,rsssf:ivo01:201,,vitória do Alliance Bouaké sem placar conhecido (a página diz só quem venceu); inferred; by 1 goal?
 2001-0115,2001,Fase única,,20,2001-09-30,,Réveil Club de Daloa,Alliance Bouaké,2,3,,,,,,,RSSSF,rsssf:ivo01:204,,
 2001-0116,2001,Fase única,,20,2001-09-30,,CO Bouaflé,Sabé Sports,1,0,,,,,,,RSSSF,rsssf:ivo01:205,,
 2001-0117,2001,Fase única,,20,2001-09-30,,Toumodi FC,FC Man,0,2,,,,,,,RSSSF,rsssf:ivo01:206,,
@@ -834,7 +834,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0049,2002,Primeira fase,A,7,2002-04-07,,Stade d'Abidjan,Toumodi FC,0,1,,,,,,,RSSSF,rsssf:ivo02:130,,
 2002-0050,2002,Primeira fase,A,7,2002-04-07,,Stella Club d'Adjamé,FC Man,,,,,emp,,,,RSSSF,rsssf:ivo02:131,,empate sem placar conhecido (a página diz só que foi empate)
 2002-0051,2002,Primeira fase,A,7,2002-04-07,,ASEC Mimosas,Alliance Bouaké,1,0,,,,,,,RSSSF,rsssf:ivo02:132,,
-2002-0052,2002,Primeira fase,A,7,2002-04-07,,Rio Sports d'Anyama,RFC Daoukro,,,,,wo,,,,RSSSF,rsssf:ivo02:133,,W.O.: vitória do Rio Sports d'Anyama (a tabela conta a vitória sem gols); by 2 goals]  [bt
+2002-0052,2002,Primeira fase,A,7,2002-04-07,,Rio Sports d'Anyama,RFC Daoukro,,,,,wo,,,,RSSSF,rsssf:ivo02:133,,vitória do Rio Sports d'Anyama sem placar conhecido (a página diz só quem venceu); by 2 goals
 2002-0053,2002,Primeira fase,B,7,2002-04-07,,Satellite FC,Sabé Sports,0,0,,,,,,,RSSSF,rsssf:ivo02:135,,
 2002-0054,2002,Primeira fase,B,7,2002-04-07,,Réveil Club de Daloa,Jeunesse Club d'Abidjan,1,0,,,,,,,RSSSF,rsssf:ivo02:136,,
 2002-0055,2002,Primeira fase,B,7,2002-04-07,,ASC Bouaké,Africa Sports,1,3,,,,,,,RSSSF,rsssf:ivo02:137,,

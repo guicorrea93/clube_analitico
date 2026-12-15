@@ -53,8 +53,8 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 | 2001 | 24 | 273 (273) | 600 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
 | 2002 | 24 | 156 (156) | 302 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
 | 2003 | 24 | 132 (132) | 242 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
-| 2004 | 20 | 165 (165) | 229 | 101 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
-| 2005 | 16 | 195 (195) | 421 | 215 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
+| 2004 | 20 | 165 (165) | 229 | 100 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
+| 2005 | 16 | 195 (195) | 421 | 212 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
 | 2006 | 16 | 164 (164) | 375 | 2 | 0 / 0 | Young Africans | jogos incompletos (só os resultados que a página traz) |
 | 2007 | 13 | 57 (57) | 121 | 80 | 5 / 0 | Simba | 3 grupos + fase final + mata-mata |
 | 2007/08 | 14 | 183 (183) | 345 | 256 | 1 / 0 | Young Africans | pontos corridos |
@@ -259,12 +259,12 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Lipuli Milambo (1999-07-22): awarded 2-0, Milambo dns
 - decidido fora de campo — Kariakoo Arusha FC (1999-07-24): awarded 2-0, AFC dns
 - decidido fora de campo — Arusha FC Lipuli (1999-08-02): awarded 2-0, Lipuli dns
-- decidido fora de campo — Tukuyu Stars Milambo (1999-08-04): awarded 2-0
+- decidido fora de campo — Tukuyu Stars Milambo (s/d): awarded 2-0
 - decidido fora de campo — Simba Pamba (1999-08-21): awarded 2-0; abandoned in 26' after Pamba disputed a penalty given to Simba
 - decidido fora de campo — Tanzania Prisons Pamba (1999-09-03): awarded 2-0; Pamba dns
 - decidido fora de campo — Mtibwa Sugar Simba (1999-09-11): awarded 2-0; abandoned in 38' when 2 Simba players refused to leave after seeing red
 - decidido fora de campo — Tanzania Prisons Kariakoo (1999-09-11): abandonado aos 78' com 2-0
-- decidido fora de campo — Tanzania Prisons Milambo (1999-09-18): awarded 2-0
+- decidido fora de campo — Tanzania Prisons Milambo (s/d): awarded 2-0
 
 ### 2000
 
@@ -300,14 +300,14 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - anulado — Singida United 6-0 Kagera Stars (2001-03-25): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - anulado — Kagera Stars 1-1 Pamba (2001-04-04): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — Toto Africans Maji Maji (2001-04-04): Majimaji dns, awarded 2-0
-- anulado — Kariakoo Kagera Stars (2001-04-04): Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- anulado — Kariakoo Kagera Stars (s/d): inferred, home/away unknown; Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - anulado — KJ977 Meru Warriors Kagera Stars (2001-04-07): Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — KJ44 Karume Rangers Milambo (2001-04-07): awarded 2-0
 - decidido fora de campo — Coastal Union Arusha FC (2001-04-28): awarded 2-0, originally 1-2
-- anulado — Young Africans 5-1 Kagera Stars (2001-04-28): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
+- anulado — Young Africans 5-1 Kagera Stars (s/d): inferred, home/away unknown; annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — Bandari Milambo (2001-05-05): Milambo dns, awd 2-0
 - anulado — Reli Morogoro Kagera Stars (2001-05-07): Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- abandonado/suspenso, sem valer — Arusha FC KJ44 Karume Rangers (2001-05-07)
+- abandonado/suspenso, sem valer — Arusha FC KJ44 Karume Rangers (s/d)
 - abandonado/suspenso, sem valer — Mtibwa Sugar Nazareth (2001-05-17): abd at 0-0 in 58' due to rain
 - decidido fora de campo — Tanzania Prisons Singida United (2001-06-13): Singida dns; awarded 2-0
 - decidido fora de campo — Tanzania Prisons CDA Dodoma (2001-06-16): CDA dns; awarded 2-0
@@ -317,7 +317,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Arusha FC Mtibwa Sugar (2001-07-01): awarded 2-0, Mtibwa dns
 - decidido fora de campo — Coastal Union Mtibwa Sugar (2001-07-04): awarded 2-0, Mtibwa dns
 - decidido fora de campo — Singida United Lipuli (2001-07-04): awarded 2-0, Lipuli dns
-- decidido fora de campo — Arusha FC Coastal Union (2001-07-04): awarded 0-2, originally 2-1
+- decidido fora de campo — Arusha FC Coastal Union (s/d): awarded 0-2, originally 2-1
 - decidido fora de campo — Tanzania Prisons CDA Dodoma (2001-07-17): awarded 2-0, CDA dns
 - decidido fora de campo — Coastal Union Tanzania Prisons (2001-08-18): awarded 2-0, Prisons arrived late
 - decidido fora de campo — KJ977 Meru Warriors Tanzania Prisons (2001-08-22): awarded 2-0; abd at 1-0 in 87' after
@@ -328,14 +328,14 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - A lista de campeões da Wikipédia (Tanzanian Premier League) dá, de 1984 a 2002, o campeão da Union League (com os clubes de Zanzibar), que a RSSSF lista na 1ª coluna e que ficou fora do escopo; o pacote é a liga do continente (2ª coluna da RSSSF).
 - jogos incompletos (faltam resultados da 1ª fase e três do "Super 8")
 - campeão diferente na Wikipédia: Simba (RSSSF: Young Africans)
-- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-04-27): by 1 goal]  [lt
-- W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): by 1 goal]  [bt
+- W.O./pontos para o visitante — KJ977 Meru Warriors Polisi Morogoro (2002-04-27): lt; by 1 goal
+- W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): bt; by 1 goal
 - W.O./pontos para o mandante — Arusha FC Nazareth (2002-05-08): bt
-- W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): by 1 goal]  [bt
-- W.O./pontos para o mandante — Simba Polisi Morogoro (2002-05-11): May 25; by 1 goal]  [bt
+- W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): bt; by 1 goal
+- W.O./pontos para o mandante — Simba Polisi Morogoro (2002-05-11): bt; May 25; by 1 goal
 - W.O./pontos para o mandante — Arusha FC Reli Morogoro (2002-06-01): bt
 - W.O./pontos para o visitante — KJ44 Karume Rangers Vijana (2002-06-01): lt
-- W.O./pontos para o mandante — KJ977 Meru Warriors CDA Dodoma (2002-06-07): by 1 goal]  [bt
+- W.O./pontos para o mandante — KJ977 Meru Warriors CDA Dodoma (2002-06-07): bt; by 1 goal
 - W.O./pontos para o mandante — Nazareth Kariakoo (2002-06-07): bt
 - decidido fora de campo — Tukuyu Stars Coastal Union (2002-06-10): awarded 2-0, Coastal U. dns
 - decidido fora de campo — Bandari Polisi Morogoro (2002-06-15): abd in 88' due to referee attack by Police players, awarded 2-0 to Bandari?
@@ -358,16 +358,16 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - W.O./pontos para o mandante — Mji Mpwapwa Arusha FC (2003-07-19): bt
 - W.O./pontos para o mandante — Pallsons Vijana (2003-07-19): bt
 - não jogado — Nazareth Mtibwa Sugar (2003-08-02)
-- W.O./pontos para o visitante — Kahama United Mtibwa Sugar (2003-11-02): lt
-- W.O./pontos para o mandante — Tanzania Prisons Kahama United (2003-11-02): bt
-- W.O./pontos para o mandante — Pallsons Tanzania Prisons (2003-11-02): bt
-- W.O./pontos para o visitante — Twiga Sports Tanzania Prisons (2003-11-02): lt
-- W.O./pontos para o mandante — Tanzania Prisons Arusha FC (2003-11-02): bt
-- W.O./pontos para o visitante — Kahama United Twiga Sports (2003-11-02): lt
-- W.O./pontos para o mandante — Arusha FC Twiga Sports (2003-11-02): probably awarded 2-0]  [bt
-- W.O./pontos para o mandante — Pallsons Twiga Sports (2003-11-02): probably awarded 2-0]  [bt
-- W.O./pontos para o mandante — Mtibwa Sugar Pallsons (2003-11-02): bt
-- W.O./pontos para o visitante — Pallsons Arusha FC (2003-11-02): lt
+- W.O./pontos para o visitante — Kahama United Mtibwa Sugar (s/d): lt
+- W.O./pontos para o mandante — Tanzania Prisons Kahama United (s/d): bt
+- W.O./pontos para o mandante — Pallsons Tanzania Prisons (s/d): bt
+- W.O./pontos para o visitante — Twiga Sports Tanzania Prisons (s/d): lt
+- W.O./pontos para o mandante — Tanzania Prisons Arusha FC (s/d): bt
+- W.O./pontos para o visitante — Kahama United Twiga Sports (s/d): lt
+- W.O./pontos para o mandante — Arusha FC Twiga Sports (s/d): bt; probably awarded 2-0
+- W.O./pontos para o mandante — Pallsons Twiga Sports (s/d): bt; probably awarded 2-0
+- W.O./pontos para o mandante — Mtibwa Sugar Pallsons (s/d): bt
+- W.O./pontos para o visitante — Pallsons Arusha FC (s/d): lt
 - W.O./pontos para o visitante — Kahama United Arusha FC (2003-11-17): lt
 - W.O./pontos para o visitante — Kahama United Pallsons (2003-11-20): lt
 - W.O./pontos para o mandante — Simba Twiga Sports (2003-11-22): bt
@@ -405,7 +405,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - anulado — KJ44 Karume Rangers 3-0 Reli Kigoma (2004-05-08): inferred; 3-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — JKT Tanzania 2-0 Kariakoo (2004-05-23): annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Tukuyu Stars 3-1 Pallsons (2004-05-09): annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
-- anulado — Bandari 2-0 Reli Kigoma (2004-05-12): 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
+- anulado — Bandari 2-0 Reli Kigoma (s/d): inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Kariakoo 0-1 Simba (2004-06-06): annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Reli Kigoma 2-0 Maji Maji (2004-05-18): annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Pallsons Kariakoo (2004-05-19): neither team showed; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada; o Pallsons desistiu em 3/6; a campanha foi anulada
@@ -440,7 +440,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - decidido fora de campo — Kagera Sugar Maji Maji (2005-06-01): awarded 2-0, Majimaji dns
 - decidido fora de campo — Kagera Sugar Twiga Sports (2005-06-09): awarded 2-0, Twiga dns
 - W.O./pontos para o visitante — Tanzania Prisons Ashanti United (2005-06-12): lt
-- W.O./pontos para o mandante — Kagera Sugar Kahama United (2005-07-20): ?]  [bt
+- W.O./pontos para o mandante — Kagera Sugar Kahama United (s/d): bt; ?
 - decidido fora de campo — Tanzania Prisons Mji Mpwapwa (2005-09-10): awarded 2-0, Mji dns
 
 ### 2006
@@ -449,7 +449,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - W.O./pontos para o mandante — Kagera Sugar Ashanti United (2006-02-25): bt
 - W.O./pontos para o mandante — Kahama United Polisi Dodoma (2006-02-25): bt
 - W.O./pontos para o mandante — Kagera Sugar Polisi Dodoma (2006-03-01): bt
-- W.O./pontos para o mandante — JKT Tanzania Kahama United (2006-03-15): inferred]  [bt
+- W.O./pontos para o mandante — JKT Tanzania Kahama United (2006-03-15): bt; inferred
 - decidido fora de campo — Kagera Sugar Simba (2006-06-03): awarded 2-0 on Oct 30, originally 1-0
 - W.O./pontos para o mandante — JKT Tanzania Mtibwa Sugar (2006-06-18): bt
 - W.O./pontos para o visitante — Bandari Twiga Sports (2006-06-21): lt

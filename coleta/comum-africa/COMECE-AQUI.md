@@ -174,7 +174,7 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     `docs/coleta/pedidos-africa.md`). Sudão 2026: conferir de tempos em tempos se o CAS decidiu (D-28).
     Reconferência da revisão (10/12, `docs/revisao/reconferencia-2026-12-10.md`): os 3 consertos de antes de voltar a
     coletar (datas, autores, regressões) feitos em 11/12; o resto ("junto com a próxima liga") vai com a `civ-1`
-    (RC5-084, o empate sem placar, feito em 15/12; os outros ids, registro no fim de `docs/coleta/pedidos-africa.md`).
+    (RC5-084, o empate sem placar, e RC5-083 + TAN1-001 + RSA1-009, o cabeçalho sem dia, feitos em 15/12; os outros ids, registro no fim de `docs/coleta/pedidos-africa.md`).
 13a. `civ-1` (Costa do Marfim): escopo aprovado pelo Guilherme em 15/12 (1960 a 2025/26, 67 edições, a lista da RSSSF =
     Wikipédia; fora 1956 e 1958, da era colonial). Pacote pronto em 15/12 (teste de carga OK; recado no fim de
     `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `lby-1` (Líbia): escopo antes.
@@ -226,6 +226,15 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
 - **Data com texto:** `rsssf_africa.data_com_texto` ("[Mar 26, Lukala]", "[Oct 28, replay of match Sep 16]", cabeçalho
   que continua na linha de baixo) e `rotulo_com_data` ("First leg [Mar 2]", "Final [Mar 23, ...]"); "[?]" deixa os jogos
   sem data. O cabeçalho de data vem antes da nota do jogo de cima.
+- **Cabeçalho sem dia** (RC5-083, TAN1-001, 15/12): `rsssf_africa.cabecalho_sem_dia` ("[later]", "[played later?]",
+  "[dates unknown]", "[date?; postponed due to ...]", "[no date available]", "[replay]", "[May ?]", "[later9"; o rótulo
+  "Postponed Matches", "Moved Matches [inferred, home/away unknown]", "Inferred Results [home/away unclear; Apr/May]",
+  "Second Replay [May ?]"; e o título de mata-mata sem data, "Semifinals", `_MATA_SEM_DATA`), com jogo logo abaixo (o
+  "Group A" no meio não conta): os jogos de baixo ficam **sem data** (antes herdavam a de cima; o ogol preenche quando
+  tem). O que o cabeçalho diz além da data (`resto_sem_dia`: "postponed due to ...", "inferred", "home/away not known")
+  vai para a nota dos jogos de baixo, até a próxima data ou rodada. Nas 14 ligas: 172 jogos sem a data falsa (tan 75,
+  rsa 36, nga 14, cod 12...); na tan-1, os clubes com 2 ou mais jogos no mesmo dia caíram de 55 para 7. O RSA1-009 (os
+  8 "[data]" seguidos da continuação da nota) já tinha saído com a nota em duas colunas.
 - **Autores:** `autores._limpa_jogador` separa minuto, acréscimo e pênalti ("90+1 pen", "51Pen", "41 (2 pen)") e anula o
   jogo quando o "autor" é nota: melhor sem autor que com autor falso. Revisto em 11/12 (RC5-079/080): a aspa do apelido
   fica quando tem par ('"Patou" Kabangu Mulota', 'Mohamed Abdel Rahman "Henkesh"'); data de cabeçalho só com nome de
@@ -529,7 +538,10 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Tabela de confrontos com siglas repetidas** ("KAC" é o Kawkab de Marrakech e o Kénitra na mesma página) e sigla longa
   ("LARACHE"): cada linha da matriz é ligada ao clube da tabela pela campanha mais parecida, e a ordem desempata. Tire da
   conta a linha do clube que desistiu (vários "n/p"), senão a ligação troca clubes de mesma campanha (1959/60).
-- **"A bt B" / "A lt B"** (venceu / perdeu sem placar): viram vitória sem placar, com a nota; "drw", "tie" e "draw" (empate
+- **"A bt B" / "A lt B"** (venceu / perdeu sem placar): viram vitória sem placar, com a nota. A marca e a nota ficam
+  juntas ("[lt; by 1 goal?]"; `rsssf_africa.so_vencedor` e `sem_marca`): até 15/12 o "[bt]" ia depois da nota da linha
+  e o jogo saía como W.O., com a nota embaralhada ("by 1 goal?]  [lt"; 55 jogos em 7 ligas, civ 28). O "V-D"/"D-V"
+  (mli-1, civ-1) usa a mesma marca. "drw", "tie" e "draw" (empate
   sem placar) entram com o resultado especial "emp", sem gols (a conferência conta o empate; RC5-084, 15/12). Placar no fim da linha ("COD Meknes  - SA Sale   5-2", anos 1990) volta ao formato comum em `linhas()`.
 - **Notas de outra fonte com placares** ("OC Khouribga   38-21 instead of 40-22"): eram lidas como jogos; saem em `_limpa()`.
 - **Classificação só com pontos** ("2.USD Meknes  22   59"): `ler_rsssf.parcial()`; o nome acaba no primeiro número.

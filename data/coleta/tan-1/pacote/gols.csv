@@ -89,7 +89,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0141,Simba,Boniface Pawasa,40,,penalti,RSSSF
 2004-0141,Simba,Athumani Machupa,68,,normal,RSSSF
 2004-0141,Tukuyu Stars,Hassan Kibakuli,13,,normal,RSSSF
-2004-0146,Maji Maji,dates,,,normal,RSSSF
 2004-0154,Kahama United,Hemedi Matobango,70,,penalti,RSSSF
 2004-0160,Polisi Dodoma,Doto Ligamba,73,,normal,RSSSF
 2004-0160,Polisi Dodoma,Doto Ligamba,75,,normal,RSSSF
@@ -269,9 +268,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0161,Kahama United,Kassim Ally,27,,normal,RSSSF
 2005-0162,Young Africans,George Lucas,62,,normal,RSSSF
 2005-0163,Simba,Yahya Akilimali,48,,normal,RSSSF
-2005-0164,Transit Camp,dates unknown,,,normal,RSSSF
-2005-0164,Transit Camp,inferred,,,normal,RSSSF
-2005-0164,Twiga Sports,home/away unclear,,,normal,RSSSF
 2005-0166,Polisi Dodoma,Abdalah Seif,50,,normal,RSSSF
 2005-0171,Simba,Mussa Ngosi,21,,normal,RSSSF
 2005-0171,Simba,Nicodemus Nyagawa,35,,normal,RSSSF

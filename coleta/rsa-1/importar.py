@@ -29,7 +29,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import EXPLICACOES  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
-from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
+from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
@@ -351,7 +351,7 @@ def gravar(eds: list[dict]) -> None:
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
                     esp = "awd"
                 else:
-                    if x and x.nota in ("bt", "lt"):   # "A bt B": a página diz só quem venceu
+                    if x and so_vencedor(x.nota):   # "A bt B": a página diz só quem venceu
                         obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
                     else:
                         obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
@@ -369,8 +369,8 @@ def gravar(eds: list[dict]) -> None:
             if j["esp"] == "anulado":
                 obs.append(f"jogo anulado{f' ({x.gm}-{x.gv})' if x and x.gm is not None else ''}")
                 gm = gv = None
-            if x and x.nota and x.nota not in ("bt", "lt"):
-                obs.append(x.nota)
+            if x and sem_marca(x.nota):
+                obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
             texto_autores = x.gols_texto if x else ""

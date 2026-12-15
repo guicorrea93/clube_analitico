@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5007 (4907 com placar); **gols:** 10372; **gols com autor:** 218 (2%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 504 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** b92c5b59.
 - **Observação da competição:** Campeonato nacional da Costa do Marfim de 1960 a 2025/26, como a lista de campeões da RSSSF (Championnat National; Ligue 1 desde 2008): ano civil até 2012, duas metades de 2012/13 em diante. Sem a era colonial (1956 e 1958).
 
 ## 2. Edições, fontes e regras

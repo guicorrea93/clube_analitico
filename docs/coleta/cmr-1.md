@@ -242,7 +242,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - abandonado/suspenso, sem valer — Free Boys Bamenda Panthère du Ndé (1999-03-10): heavy rain
 - abandonado/suspenso, sem valer — Panthère du Ndé Union Douala (1999-06-16)
 - abandonado/suspenso, sem valer — Dynamo Douala Aigle Royal du Moungo (1999-06-28)
-- W.O./pontos para o mandante — Coton Sport Free Boys Bamenda (1999-06-28): ?]  [bt
+- W.O./pontos para o mandante — Coton Sport Free Boys Bamenda (1999-06-28): bt; ?
 - W.O./pontos para o mandante — Coton Sport Racing Bafoussam (1999-08-18): bt
 
 ### 2000
@@ -287,10 +287,10 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - decidido fora de campo — Coton Sport Kumbo Strikers (s/d): Kumbo dns, claiming transportation problems; awarded 3-0
 - abandonado/suspenso, sem valer — Unisport du Haut-Nkam Union Douala (2001-02-28): both teams 1 point deducted for the abandonment
 - decidido fora de campo — Mount Cameroon Unisport du Haut-Nkam (2001-06-03): originally 1-1; awarded 3-0 to Mt Cameroon as Unisport fielded ineligible player
-- W.O./pontos para o mandante — Racing Bafoussam Dynamo Douala (2001-08-06): inferred]  [bt
+- W.O./pontos para o mandante — Racing Bafoussam Dynamo Douala (2001-08-06): bt; inferred
 - decidido fora de campo — Union Douala Dynamo Douala (2001-08-09): awarded 3-0 to Union, abandoned in 48' at 2-0
-- W.O./pontos para o mandante — Racing Bafoussam Cintra Yaoundé (2001-08-30): inferred]  [bt
-- W.O./pontos para o visitante — Girondins Ngaoundéré Unisport du Haut-Nkam (2001-08-30): inferred]  [lt
+- W.O./pontos para o mandante — Racing Bafoussam Cintra Yaoundé (2001-08-30): bt; inferred
+- W.O./pontos para o visitante — Girondins Ngaoundéré Unisport du Haut-Nkam (2001-08-30): lt; inferred
 - decidido fora de campo — Mount Cameroon Coton Sport (s/d): originally 2-0, awarded 0-3 to Cotonsport as Mt Cameroon fielded a player who changed his surname (Ndong Mpesa)?!
 - decidido fora de campo — Dynamo Douala Mount Cameroon (2001-10-07)
 - abandonado/suspenso, sem valer — Tonnerre Yaoundé Racing Bafoussam (2001-10-21): abandoned due to poor light at 2-0

@@ -183,6 +183,64 @@ def data_com_texto(l: str) -> tuple[int, int, int | None] | None:
     return achar_data(dentro)
 
 
+# cabeçalho sem dia (RC5-083, TAN1-001): "[later]", "[played later?]", "[dates unknown]", "[date?; postponed due to ...]",
+# "[replay]", "[later9" (sem o "]"); rótulo "Postponed Matches", "Moved Matches [inferred, home/away unknown]", "Inferred
+# Results [home/away unclear; Apr/May]", "Second Replay [May ?]"
+_SEM_DIA_KW = re.compile(r"\b(later|dates?|unknown|replay(ed)?|inferred|postponed|moved|re-?scheduled|unplayed)(?![a-z])", re.I)
+_ROTULO_SEM_DIA = re.compile(r"^(postponed|moved|re-?scheduled|inferred|unplayed|other|later|replayed)\s+(matche?s?|results?|games?|"
+                             r"fixtures?)\b", re.I)
+_DIA = re.compile(rf"{_MES_RX}\s*\d{{1,2}}\b|\b\d{{1,2}}\s*(?:de\s+)?{_MES_RX}|\b\d{{1,2}}/\d{{1,2}}\b", re.I)
+
+
+# título de mata-mata sem data ("Semifinals" depois de "Quarterfinal Replay [Apr 21]"): a data de cima é a de outra fase
+_MATA_SEM_DATA = re.compile(r"^(semi-?finals?|quarter-?finals?|finals?|third place( match| play-?off)?|play-?offs?|"
+                            r"replays?|second replay)\s*:?$", re.I)
+
+
+def cabecalho_sem_dia(l: str) -> bool:
+    """Linha de cabeçalho que diz que a data não é conhecida ou não é a de cima (os jogos de baixo ficam sem data, não
+    herdam a anterior); a linha de autores ("[Gulla Joshua 2, 28]") e a nota de jogo não são isso."""
+    s = l.strip()
+    if _DIA.search(s):
+        return False
+    if s.startswith("[") and s.count("[") == 1 and (s.endswith("]") or "]" not in s) and len(s) <= 80:
+        if re.fullmatch(rf"\s*{_MES_RX}\s*\?\s*", s[1:].rstrip("]"), re.I):
+            return True   # "[May ?]": o mês sem o dia
+        return bool(_SEM_DIA_KW.search(s[1:].rstrip("]"))) and not re.search(r"\d\s*-\s*\d|\d'", s)
+    m = _ROTULO_DATA.match(s)
+    rot = m.group("rot").strip() if m else s
+    if len(rot) > 40 or re.search(r"\d\s*-\s*\d|\s(bt|lt|drw|awd|ppd|n/p|w/o)\s", f" {rot} ", re.I):
+        return False
+    if _ROTULO_SEM_DIA.match(rot):
+        return True
+    return bool(m and re.search(r"\b(replay|semi-?finals?|finals?|play-?offs?|leg|match)\b", rot, re.I)
+                and re.search(r"\?", m.group("dentro")))
+
+
+def so_vencedor(nota: str | None) -> bool:
+    """A nota começa pela marca do leitor "bt"/"lt" ("A bt B": a página diz só quem venceu; "bt; by 1 goal?")."""
+    return bool(re.match(r"^(bt|lt)(;|$)", nota or ""))
+
+
+def sem_marca(nota: str | None) -> str:
+    """A nota sem a marca "bt"/"lt" do começo (o texto que vai para a observação)."""
+    return re.sub(r"^(bt|lt)(;\s*|$)", "", nota or "")
+
+
+def resto_sem_dia(l: str) -> str:
+    """O que o cabeçalho sem dia diz além de "a data não é conhecida": "[date?; postponed due to ...]" -> "postponed due to
+    ...", "[later, inferred]" -> "inferred", "Inferred Results [home/away unclear; Apr/May]" -> "home/away unclear; Apr/May";
+    "" se não sobra nada ("[later]", "[dates unknown]")."""
+    s = l.strip()
+    m = _ROTULO_DATA.match(s)
+    dentro = m.group("dentro") if m else s[1:].rstrip("]") if s.startswith("[") else ""
+    dentro = _ROTULO_SEM_DIA.sub(" ", dentro)   # "[Moved Matches]" é só o rótulo
+    dentro = re.sub(r"\b(?:played\s+)?later(?![a-z])\s*\??|\bno date available\b|\bdates?\s*(?:unknown\b|\?)|\b(?:date|day)\s+"
+                    r"unknown\b|\bunknown dates?\b", " ", dentro, flags=re.I)
+    dentro = re.sub(r"\s+", " ", dentro).strip(" ,;:.-9")
+    return "" if re.fullmatch(rf"{_MES_RX}\s*\??", dentro, re.I) else dentro   # "Second Replay [May ?]": só o mês
+
+
 def rotulo_com_data(l: str) -> tuple[str, tuple[int, int, int | None]] | None:
     """Rótulo com a data entre colchetes ("First leg [Mar 2]", "Final [Mar 23, Estádio ...]", "Intermediate Half-Round 2
     [Apr 4]", "Third Place Match [Sep 3, ...]"): (rótulo, data); None se não é isso (jogo, nota)."""
@@ -334,6 +392,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     tab: Tabela | None = None
     ult_jogo: Jogo | None = None
     ult_l = -10
+    nota_cab = ""   # resto do cabeçalho sem dia ("postponed due to ..."): nota dos jogos de baixo, até a próxima data
     aberta: Jogo | None = None   # jogo com a nota em aberto ("[" sem "]"): o resto vem à direita das linhas de baixo
 
     def _aberta(j: Jogo | None) -> bool:
@@ -388,6 +447,16 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                     ult_l = i
                     continue
                 l, s = mc.group(1), esq
+        # cabeçalho sem dia ("[later]", "Postponed Matches", "[replay]"), com jogo logo abaixo: os jogos de baixo ficam sem
+        # data (antes herdavam a de cima; RC5-083, TAN1-001). O rótulo sem colchete segue (pode ser título de seção).
+        # ("Moved Matches [inferred, ...]" e, embaixo, "Group A" antes dos jogos: o título do grupo não conta)
+        if (cabecalho_sem_dia(s) or _MATA_SEM_DATA.match(s)) and not _jogo(l) and \
+                (prox := next((x for x in linhas[i + 1:i + 5] if x.strip() and not _GRUPO.match(x.strip())), None)) \
+                and _jogo(prox):
+            data = None
+            nota_cab = resto_sem_dia(s)
+            if s.startswith("["):
+                continue
         # (cabeçalho de data logo abaixo dos autores, "[Oct 28, replay of match Sep 16]", é data do jogo de baixo, não nota)
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not data_com_texto(s):
             if _aberta(aberta) and (mc := re.match(r"^(\s*\[.*?\S)\s{6,}(\S.*?)\s*$", l)) and "[" not in mc.group(2):
@@ -423,6 +492,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             continue
         mr = _RODADA.match(s)
         if mr:
+            nota_cab = ""
             rodada = int(mr.group("n1") or mr.group("n2"))
             resto = mr.group("resto") or ""
             # "Round 3. 1: Championship playoff - 1st. leg." muda a fase; rodada nova depois de um desempate volta à fase de liga
@@ -473,6 +543,12 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 aberta.nota = f"{aberta.nota} {j['nota'].rstrip(']').strip()}".strip()
                 aberta.texto = f"{aberta.texto} {j['nota']}"
                 j["nota"] = ""
+            if d:
+                nota_cab = ""
+            elif nota_cab:   # (depois da marca "bt"/"lt", que fica no começo)
+                marca, resto = (j["nota"][:2], sem_marca(j["nota"])) if so_vencedor(j["nota"]) else ("", j["nota"])
+                nova = f"{nota_cab}; {resto}" if resto else nota_cab
+                j["nota"] = f"{marca}; {nova}" if marca else nova
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s, ano_fixo=fixo)
             jogos.append(ult_jogo)
@@ -616,8 +692,7 @@ def _sem_data_impossivel(jogos: list[Jogo]) -> None:
             date.fromisoformat(x.data)
         except ValueError:
             aviso = f"a página da RSSSF dá a data {x.data[8:10]}/{x.data[5:7]}/{x.data[:4]}, que não existe"
-            if x.nota not in ("bt", "lt"):   # "bt"/"lt" é marca do leitor (só quem venceu), não texto
-                x.nota = f"{x.nota}; {aviso}" if x.nota else aviso
+            x.nota = f"{x.nota}; {aviso}" if x.nota else aviso   # (a marca "bt"/"lt" fica no começo)
             x.data = None
 
 

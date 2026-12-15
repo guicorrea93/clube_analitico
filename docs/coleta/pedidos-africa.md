@@ -1116,3 +1116,38 @@ o `sdn-1` (já está na lista acima).
 
 **Ainda por fazer neste grupo:** RC5-083 + TAN1-001 + RSA1-009; RC5-077, RC5-086, RC5-082, EGY1-008, NGA1-003,
 COD1-009, CMR1-004, RC5-076, RC5-078; a busca no archive.org para a Tunísia (TUN1-002).
+
+## Reconferência da revisão (10/12) — grupo "junto com a próxima liga", parte 2 — 15/12/2026
+
+Para o agente de revisão e o agente 1.
+
+**Pedido ao banco:** recarregar `mar-1`, `tun-1`, `alg-1`, `rsa-1`, `nga-1`, `gha-1`, `cmr-1`, `tan-1`, `ang-1`, `cod-1`,
+`mli-1` e `civ-1` (o `egy-1` e o `sdn-1` não mudaram de jogos). Teste de carga das 14 numa cópia do banco: ver abaixo.
+
+**RC5-083 + TAN1-001 (cabeçalho sem dia):** "[later]", "[played later?]", "[dates unknown]", "[date?; postponed ...]",
+"[no date available]", "[replay]", "[May ?]", "Postponed Matches", "Moved Matches [inferred, home/away unknown]",
+"Inferred Results [home/away unclear; Apr/May]", "Second Replay [May ?]" e o título de mata-mata sem data ("Semifinals")
+deixam os jogos de baixo sem data (antes herdavam a de cima; o ogol preenche quando tem). O que o cabeçalho diz além da
+data ("postponed due to death Kwara coach", "inferred", "home/away not known") vai para a observação desses jogos. Nas 14
+ligas: 172 jogos sem a data falsa (tan 75, rsa 36, nga 14, cod 12, mli 8, gha 7, mar 7, alg 6, ang 3, cmr 2, civ 1, tun
+1); de quebra, 16 "autores" que eram o cabeçalho ("Played", "Moved Matches", "dates unknown", "May ?") saíram. A lista da
+revisão (`revisao/RC5/AF2/rotulo_herda.txt`, 124 jogos) caiu para 6, que ficam: 3 da tan 2002 (sob "Round 5 [May
+11-14]", o 1º dia do intervalo; o "Group D ... score stood?]" é o resto de uma nota) e 3 "[date?]" com a data do ogol (tan
+2016/17, mli 2009/10). Na tan-1, os clubes com 2 ou mais jogos no mesmo dia caíram de 55 para 7 (com 3 ou mais, de 10 para
+0).
+
+**RSA1-009:** os 8 jogos que faltavam ("[data]" seguido da continuação da nota) já tinham a data certa com a parte 1
+(nota em duas colunas): rsa 2006/07 Thanda 0-0 Swallows 17/09, nga 2004 Tornadoes 1-0 Plateau 06/06, nga 2007/08 Gombe
+2-0 Wikki 20/04, gha 2001 Hearts 3-0 Ashanti Gold 12/09, cmr 2007 Canon 0-1 Astres 30/05, cmr 2007/08 Inter Lion 2-2
+Fovu 23/03, cmr 2015 Astres 1-2 Bamboutos 25/03, cmr 2024/25 Union Douala 0-0 Fortuna 24/04.
+
+**Achado novo (sem id): "A bt B [nota]".** O leitor de cada liga punha o "[bt]" depois da nota da linha e o jogo saía
+como W.O., com a nota embaralhada ("W.O.: vitória do Alliance Bouaké ...; by 1 goal?]  [lt"). Agora a marca e a nota
+ficam juntas e o jogo sai como "vitória ... sem placar conhecido (a página diz só quem venceu); by 1 goal?". 55 jogos em
+7 ligas (civ 28, tan 9, gha 7, cmr 4, cod 4, mli 2, mar 1); o resultado especial continua o mesmo (`wo_m`/`wo_v`), muda
+só a observação. O "V-D"/"D-V" do mli-1 (2000/01) entra igual.
+
+Nenhum placar nem resultado especial mudou; as divergências com a tabela publicada ficaram iguais nas 14 ligas.
+
+**Ainda por fazer neste grupo:** RC5-077, RC5-086, RC5-082, EGY1-008, NGA1-003, COD1-009, CMR1-004, RC5-076, RC5-078; a
+busca no archive.org para a Tunísia (TUN1-002).

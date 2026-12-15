@@ -661,7 +661,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0029,2001,Fase única,,4,2001-05-09,,Okwahu United,Real Tamale United,1,0,,,,,,,RSSSF,rsssf:gha01:88,,
 2001-0030,2001,Fase única,,4,2001-05-09,,GHAPOHA Readers,Ashanti Gold,0,1,,,,,,,RSSSF,rsssf:gha01:89,,
 2001-0031,2001,Fase única,,4,2001-05-09,,Hearts of Oak,Asante Kotoko,2,1,,,,,,,RSSSF,rsssf:gha01:90,,"after the match, crowd disturbances caused by"
-2001-0032,2001,Fase única,,4,2001-05-09,,Kwaebibirem United,Liberty Professionals,0,2,,,,,,,RSSSF,rsssf:gha01:94,,
+2001-0032,2001,Fase única,,4,,,Kwaebibirem United,Liberty Professionals,0,2,,,,,,,RSSSF,rsssf:gha01:94,,
 2001-0033,2001,Fase única,,5,2001-06-10,,Berekum Arsenal,Great Olympics,0,2,,,,,,,RSSSF,rsssf:gha01:100,,
 2001-0034,2001,Fase única,,5,2001-06-10,,Dawu Youngstars,King Faisal Babes,2,0,,,,,,,RSSSF,rsssf:gha01:101,,
 2001-0035,2001,Fase única,,5,2001-06-10,,Maxbees,Adansiman,2,2,,,,,,,RSSSF,rsssf:gha01:102,,
@@ -685,7 +685,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0053,2001,Fase única,,7,2001-07-05,,Asante Kotoko,Kwaebibirem United,2,0,,,,,,,RSSSF,rsssf:gha01:124,,
 2001-0054,2001,Fase única,,7,2001-07-05,,Hearts of Oak,Okwahu United,3,2,,,,,,,RSSSF,rsssf:gha01:125,,
 2001-0055,2001,Fase única,,7,2001-07-05,,GHAPOHA Readers,Tano Bofoakwa,0,0,,,,,,,RSSSF,rsssf:gha01:126,,
-2001-0056,2001,Fase única,,7,2001-07-05,,Adansiman,Real Tamale United,,,,,wo,,,,RSSSF,rsssf:gha01:127,,W.O.: vitória do Real Tamale United (a tabela conta a vitória sem gols); by 2 so 0-2 or 1-3...]  [lt
+2001-0056,2001,Fase única,,7,2001-07-05,,Adansiman,Real Tamale United,,,,,wo,,,,RSSSF,rsssf:gha01:127,,vitória do Real Tamale United sem placar conhecido (a página diz só quem venceu); by 2 so 0-2 or 1-3...
 2001-0057,2001,Fase única,,8,2001-07-08,,Adansiman,Ashanti Gold,1,4,,,,,,,RSSSF,rsssf:gha01:130,,
 2001-0058,2001,Fase única,,8,2001-07-08,,King Faisal Babes,Real Tamale United,1,1,,,,,,,RSSSF,rsssf:gha01:131,,
 2001-0059,2001,Fase única,,8,2001-07-08,,Great Olympics,Liberty Professionals,0,1,,,,,,,RSSSF,rsssf:gha01:132,,
@@ -699,9 +699,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0067,2001,Fase única,,9,2001-07-11,,Real Tamale United,Great Olympics,1,0,,,,,,,RSSSF,rsssf:gha01:143,,
 2001-0068,2001,Fase única,,9,2001-07-11,,GHAPOHA Readers,Kwaebibirem United,2,0,,,,,,,RSSSF,rsssf:gha01:144,,
 2001-0069,2001,Fase única,,9,2001-07-11,,Okwahu United,Tano Bofoakwa,2,0,,,,,,,RSSSF,rsssf:gha01:145,,
-2001-0070,2001,Fase única,,9,2001-07-11,,Hearts of Oak,Hasaacas,1,0,,,,,,,RSSSF,rsssf:gha01:147,,
-2001-0071,2001,Fase única,,9,2001-07-11,,Ashanti Gold,King Faisal Babes,,,,,wo,,,,RSSSF,rsssf:gha01:148,,W.O.: vitória do Ashanti Gold (a tabela conta a vitória sem gols); by 3 goals?]  [bt
-2001-0072,2001,Fase única,,9,2001-07-11,,Asante Kotoko,Adansiman,,,,,wo,,,,RSSSF,rsssf:gha01:149,,W.O.: vitória do Asante Kotoko (a tabela conta a vitória sem gols); by 1 goal]  [bt
+2001-0070,2001,Fase única,,9,,,Hearts of Oak,Hasaacas,1,0,,,,,,,RSSSF,rsssf:gha01:147,,
+2001-0071,2001,Fase única,,9,,,Ashanti Gold,King Faisal Babes,,,,,wo,,,,RSSSF,rsssf:gha01:148,,vitória do Ashanti Gold sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2001-0072,2001,Fase única,,9,,,Asante Kotoko,Adansiman,,,,,wo,,,,RSSSF,rsssf:gha01:149,,vitória do Asante Kotoko sem placar conhecido (a página diz só quem venceu); by 1 goal
 2001-0073,2001,Fase única,,10,2001-07-18,,Berekum Arsenal,Real Tamale United,1,1,,,,,,,RSSSF,rsssf:gha01:152,,
 2001-0074,2001,Fase única,,10,2001-07-18,,Tano Bofoakwa,Maxbees,3,0,,,,,,,RSSSF,rsssf:gha01:153,,
 2001-0075,2001,Fase única,,10,2001-07-18,,Kwaebibirem United,Okwahu United,1,1,,,,,,,RSSSF,rsssf:gha01:154,,
@@ -741,7 +741,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0109,2001,Fase única,,14,2001-08-08,,Maxbees,Asante Kotoko,0,4,,,,,,,RSSSF,rsssf:gha01:196,,
 2001-0110,2001,Fase única,,14,2001-08-08,,Berekum Arsenal,GHAPOHA Readers,1,0,,,,,,,RSSSF,rsssf:gha01:197,,
 2001-0111,2001,Fase única,,14,2001-08-08,,Tano Bofoakwa,Real Tamale United,1,0,,,,,,,RSSSF,rsssf:gha01:198,,
-2001-0112,2001,Fase única,,14,2001-08-08,,Liberty Professionals,Ashanti Gold,,,,,wo,,,,RSSSF,rsssf:gha01:199,,W.O.: vitória do Liberty Professionals (a tabela conta a vitória sem gols); by 1 goal]  [bt
+2001-0112,2001,Fase única,,14,2001-08-08,,Liberty Professionals,Ashanti Gold,,,,,wo,,,,RSSSF,rsssf:gha01:199,,vitória do Liberty Professionals sem placar conhecido (a página diz só quem venceu); by 1 goal
 2001-0113,2001,Fase única,,15,2001-08-12,,Hearts of Oak,Maxbees,5,0,,,,,,,RSSSF,rsssf:gha01:202,,
 2001-0114,2001,Fase única,,15,2001-08-12,,Asante Kotoko,Liberty Professionals,2,0,,,,,,,RSSSF,rsssf:gha01:203,,
 2001-0115,2001,Fase única,,15,2001-08-12,,Tano Bofoakwa,Adansiman,3,2,,,,,,,RSSSF,rsssf:gha01:204,,
@@ -749,7 +749,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0117,2001,Fase única,,15,2001-08-12,,Kwaebibirem United,Great Olympics,0,0,,,,,,,RSSSF,rsssf:gha01:206,,
 2001-0118,2001,Fase única,,15,2001-08-12,,Okwahu United,Berekum Arsenal,3,0,,,,,,,RSSSF,rsssf:gha01:207,,
 2001-0119,2001,Fase única,,15,2001-08-12,,Hasaacas,King Faisal Babes,1,0,,,,,,,RSSSF,rsssf:gha01:208,,
-2001-0120,2001,Fase única,,15,2001-08-12,,Ashanti Gold,Real Tamale United,,,,,wo,,,,RSSSF,rsssf:gha01:209,,W.O.: vitória do Ashanti Gold (a tabela conta a vitória sem gols); by 1 goal]  [bt
+2001-0120,2001,Fase única,,15,2001-08-12,,Ashanti Gold,Real Tamale United,,,,,wo,,,,RSSSF,rsssf:gha01:209,,vitória do Ashanti Gold sem placar conhecido (a página diz só quem venceu); by 1 goal
 2001-0121,2001,Fase única,,16,2001-09-02,,Hasaacas,Great Olympics,0,0,,,,,,,RSSSF,rsssf:gha01:212,,
 2001-0122,2001,Fase única,,16,2001-09-02,,Adansiman,King Faisal Babes,1,0,,,,,,,RSSSF,rsssf:gha01:213,,
 2001-0123,2001,Fase única,,16,2001-09-02,,Kwaebibirem United,Berekum Arsenal,3,1,,,,,,,RSSSF,rsssf:gha01:214,,
@@ -789,7 +789,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0157,2001,Fase única,,20,2001-09-23,,Hasaacas,Liberty Professionals,3,1,,,,,,,RSSSF,rsssf:gha01:261,,
 2001-0158,2001,Fase única,,20,2001-09-23,,Kwaebibirem United,Real Tamale United,2,1,,,,,,,RSSSF,rsssf:gha01:262,,
 2001-0159,2001,Fase única,,20,2001-09-23,,Tano Bofoakwa,Hearts of Oak,1,1,,,,,,,RSSSF,rsssf:gha01:263,,
-2001-0160,2001,Fase única,,20,2001-09-23,,Okwahu United,Ashanti Gold,3,0,,,awd,,,,RSSSF,rsssf:gha01:265,,"decidido fora de campo; awarded 3-0 to Okwawu, forfeit Goldfields"
+2001-0160,2001,Fase única,,20,,,Okwahu United,Ashanti Gold,3,0,,,awd,,,,RSSSF,rsssf:gha01:265,,"decidido fora de campo; awarded 3-0 to Okwawu, forfeit Goldfields"
 2001-0161,2001,Fase única,,21,2001-09-30,,Liberty Professionals,Adansiman,6,0,,,,,,,RSSSF,rsssf:gha01:268,,
 2001-0162,2001,Fase única,,21,2001-09-30,,Maxbees,King Faisal Babes,1,0,,,,,,,RSSSF,rsssf:gha01:269,,
 2001-0163,2001,Fase única,,21,2001-09-30,,Dawu Youngstars,Great Olympics,0,2,,,,,,,RSSSF,rsssf:gha01:270,,
@@ -809,7 +809,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0177,2001,Fase única,,23,2001-10-14,,Ashanti Gold,Adansiman,0,1,,,,,,,RSSSF,rsssf:gha01:288,,
 2001-0178,2001,Fase única,,23,2001-10-14,,Real Tamale United,King Faisal Babes,1,1,,,,,,,RSSSF,rsssf:gha01:289,,
 2001-0179,2001,Fase única,,23,2001-10-14,,Liberty Professionals,Great Olympics,0,0,,,,,,,RSSSF,rsssf:gha01:290,,
-2001-0180,2001,Fase única,,23,2001-10-14,,Maxbees,Berekum Arsenal,,,,,wo,,,,RSSSF,rsssf:gha01:291,,W.O.: vitória do Maxbees (a tabela conta a vitória sem gols); wrongly reported 0-2 (or awarded)]  [bt
+2001-0180,2001,Fase única,,23,2001-10-14,,Maxbees,Berekum Arsenal,,,,,wo,,,,RSSSF,rsssf:gha01:291,,vitória do Maxbees sem placar conhecido (a página diz só quem venceu); wrongly reported 0-2 (or awarded)
 2001-0181,2001,Fase única,,23,2001-10-14,,GHAPOHA Readers,Okwahu United,1,0,,,,,,,RSSSF,rsssf:gha01:292,,
 2001-0182,2001,Fase única,,23,2001-10-14,,Hearts of Oak,Kwaebibirem United,2,0,,,,,,,RSSSF,rsssf:gha01:293,,
 2001-0183,2001,Fase única,,23,2001-10-14,,Asante Kotoko,Hasaacas,3,3,,,,,,,RSSSF,rsssf:gha01:294,,
@@ -841,7 +841,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0209,2001,Fase única,,27,2001-11-11,,Okwahu United,Adansiman,2,0,,,,,,,RSSSF,rsssf:gha01:328,,
 2001-0210,2001,Fase única,,27,2001-11-11,,GHAPOHA Readers,King Faisal Babes,1,1,,,,,,,RSSSF,rsssf:gha01:329,,
 2001-0211,2001,Fase única,,27,2001-11-11,,Hearts of Oak,Great Olympics,0,0,,,,,,,RSSSF,rsssf:gha01:330,,
-2001-0212,2001,Fase única,,27,2001-11-11,,Asante Kotoko,Berekum Arsenal,,,,,wo,,,,RSSSF,rsssf:gha01:331,,W.O.: vitória do Asante Kotoko (a tabela conta a vitória sem gols); wrongly reported 1-1 (or awarded)]  [bt
+2001-0212,2001,Fase única,,27,2001-11-11,,Asante Kotoko,Berekum Arsenal,,,,,wo,,,,RSSSF,rsssf:gha01:331,,vitória do Asante Kotoko sem placar conhecido (a página diz só quem venceu); wrongly reported 1-1 (or awarded)
 2001-0213,2001,Fase única,,27,2001-11-11,,Ashanti Gold,Dawu Youngstars,2,0,,,,,,,RSSSF,rsssf:gha01:332,,
 2001-0214,2001,Fase única,,27,2001-11-11,,Real Tamale United,Maxbees,3,0,,,,,,,RSSSF,rsssf:gha01:333,,
 2001-0215,2001,Fase única,,27,2001-11-11,,Kwaebibirem United,Hasaacas,0,0,,,,,,,RSSSF,rsssf:gha01:334,,
@@ -884,8 +884,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0012,2002,Fase única,,2,2002-04-14,,Okwahu United,Brong Ahafo United,1,0,,,,,,,RSSSF,rsssf:gha02:52,,
 2002-0013,2002,Fase única,,2,2002-04-14,,Great Olympics,Maxbees,2,1,,,,,,,RSSSF,rsssf:gha02:53,,
 2002-0014,2002,Fase única,,2,2002-04-14,,Power FC,Hearts of Oak,0,1,,,,,,,RSSSF,rsssf:gha02:54,,
-2002-0015,2002,Fase única,,2,2002-04-14,,Prestea Mine Stars,Ashanti Gold,0,1,,,,,,,RSSSF,rsssf:gha02:56,,
-2002-0016,2002,Fase única,,2,2002-04-14,,Asante Kotoko,Real Tamale United,5,0,,,,,,,RSSSF,rsssf:gha02:57,,
+2002-0015,2002,Fase única,,2,,,Prestea Mine Stars,Ashanti Gold,0,1,,,,,,,RSSSF,rsssf:gha02:56,,
+2002-0016,2002,Fase única,,2,,,Asante Kotoko,Real Tamale United,5,0,,,,,,,RSSSF,rsssf:gha02:57,,
 2002-0017,2002,Fase única,,3,2002-04-20,,Liberty Professionals,Power FC,0,0,,,,,,,RSSSF,rsssf:gha02:61,,
 2002-0018,2002,Fase única,,3,2002-04-21,,Hearts of Oak,Great Olympics,2,0,,,,,,,RSSSF,rsssf:gha02:63,,
 2002-0019,2002,Fase única,,3,2002-04-21,,Ashanti Gold,Asante Kotoko,3,1,,,,,,,RSSSF,rsssf:gha02:64,,

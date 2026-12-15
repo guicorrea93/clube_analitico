@@ -245,7 +245,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0202,1963/64,Primeira fase,,6,1963-10-13,,RC Oran,EM Oran,2,2,,,,,,,RSSSF,rsssf:alg64:451,,
 1963-64-0203,1963/64,Primeira fase,,6,1963-10-13,,GC Mascara,WA Tlemcen,3,0,,,awd,,,,RSSSF,rsssf:alg64:452,,"decidido fora de campo; awarded 3-0, forfait WAT"
 1963-64-0204,1963/64,Primeira fase,,6,1963-10-13,,MC Oran,USM Bel-Abbès,1,1,,,,,,,RSSSF,rsssf:alg64:453,,
-1963-64-0205,1963/64,Primeira fase,,6,1963-10-13,,MC Oran,USM Bel-Abbès,4,2,,,,,,,RSSSF,rsssf:alg64:455,,
+1963-64-0205,1963/64,Primeira fase,,6,,,MC Oran,USM Bel-Abbès,4,2,,,,,,,RSSSF,rsssf:alg64:455,,
 1963-64-0206,1963/64,Primeira fase,,7,1963-10-27,,CC Sig,MC Saïda,0,3,,,,,,,RSSSF,rsssf:alg64:459,,
 1963-64-0207,1963/64,Primeira fase,,7,1963-10-27,,CA Planteurs,ASM Oran,0,7,,,,,,,RSSSF,rsssf:alg64:460,,
 1963-64-0208,1963/64,Primeira fase,,7,1963-10-27,,EM Oran,RC Relizane,1,1,,,,,,,RSSSF,rsssf:alg64:461,,
@@ -404,7 +404,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0361,1963/64,Primeira fase,,26,1964-04-26,,USM Bel-Abbès,EM Oran,2,1,,,,,,,RSSSF,rsssf:alg64:685,,
 1963-64-0362,1963/64,Primeira fase,,26,1964-04-26,,CC Sig,GS Perrégaux,0,0,,,,,,,RSSSF,rsssf:alg64:686,,
 1963-64-0363,1963/64,Primeira fase,,26,1964-04-26,,ES Mostaganem,CR Témouchent,3,0,,,awd,,,,RSSSF,rsssf:alg64:687,,decidido fora de campo; awarded 3-0
-1963-64-0364,1963/64,Primeira fase,,26,1964-04-26,,MC Saïda,RC Oran,5,1,,,,,,,RSSSF,rsssf:alg64:689,,
+1963-64-0364,1963/64,Primeira fase,,26,,,MC Saïda,RC Oran,5,1,,,,,,,RSSSF,rsssf:alg64:689,,
 1963-64-0365,1963/64,Primeira fase,,27,1964-05-03,,RC Oran,ASM Oran,1,3,,,,,,,RSSSF,rsssf:alg64:693,,
 1963-64-0366,1963/64,Primeira fase,,27,1964-05-03,,SCM Oran,USM Bel-Abbès,1,1,,,,,,,RSSSF,rsssf:alg64:694,,
 1963-64-0367,1963/64,Primeira fase,,27,1964-05-03,,CC Sig,GC Mascara,1,1,,,,,,,RSSSF,rsssf:alg64:695,,
@@ -412,7 +412,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0369,1963/64,Primeira fase,,27,1964-05-03,,ES Mostaganem,CA Planteurs,2,1,,,,,,,RSSSF,rsssf:alg64:697,,
 1963-64-0370,1963/64,Primeira fase,,27,1964-05-03,,EM Oran,CR Témouchent,3,0,,,awd,,,,RSSSF,rsssf:alg64:698,,decidido fora de campo; awarded 3-0
 1963-64-0371,1963/64,Primeira fase,,27,1964-05-03,,WA Tlemcen,RC Relizane,0,3,,,awd,,,,RSSSF,rsssf:alg64:699,,decidido fora de campo; awarded 0-3
-1963-64-0372,1963/64,Primeira fase,,27,1964-05-03,,JSM Tiaret,MC Saïda,2,2,,,,,,,RSSSF,rsssf:alg64:701,,
+1963-64-0372,1963/64,Primeira fase,,27,,,JSM Tiaret,MC Saïda,2,2,,,,,,,RSSSF,rsssf:alg64:701,,
 1963-64-0373,1963/64,Primeira fase,,28,1964-05-10,,ASM Oran,MC Saïda,1,0,,,,,,,RSSSF,rsssf:alg64:705,,
 1963-64-0374,1963/64,Primeira fase,,28,1964-05-10,,OM Arzew,MC Oran,1,2,,,,,,,RSSSF,rsssf:alg64:706,,
 1963-64-0375,1963/64,Primeira fase,,28,1964-05-10,,JSM Tiaret,CA Planteurs,2,0,,,,,,,RSSSF,rsssf:alg64:707,,
@@ -460,7 +460,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-64-0417,1963/64,Primeira fase,,33,1964-06-06,,GS Perrégaux,JSM Tiaret,3,2,,,,,,,RSSSF,rsssf:alg64:764,,
 1963-64-0418,1963/64,Primeira fase,,33,1964-06-06,,OM Arzew,GC Mascara,0,0,,,,,,,RSSSF,rsssf:alg64:765,,
 1963-64-0419,1963/64,Primeira fase,,33,1964-06-06,,CA Planteurs,WA Tlemcen,1,1,,,,,,,RSSSF,rsssf:alg64:766,,
-1963-64-0420,1963/64,Primeira fase,,33,1964-06-06,,ES Mostaganem,SCM Oran,2,1,,,,,,,RSSSF,rsssf:alg64:768,,
+1963-64-0420,1963/64,Primeira fase,,33,,,ES Mostaganem,SCM Oran,2,1,,,,,,,RSSSF,rsssf:alg64:768,,
 1963-64-0421,1963/64,Primeira fase,,34,1964-06-14,,MC Saïda,ES Mostaganem,2,1,,,,,,,RSSSF,rsssf:alg64:772,,
 1963-64-0422,1963/64,Primeira fase,,34,1964-06-14,,GC Mascara,RC Relizane,3,0,,,,,,,RSSSF,rsssf:alg64:773,,
 1963-64-0423,1963/64,Primeira fase,,34,1964-06-14,,SCM Oran,CR Témouchent,1,0,,,,,,,RSSSF,rsssf:alg64:774,,
@@ -2034,9 +2034,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-73-0179,1972/73,Fase única,,23,1973-04-22,,JS Kabylie,RC Kouba,2,1,,,,,,,RSSSF,rsssf:alg73:283,,
 1972-73-0180,1972/73,Fase única,,23,1973-04-22,,JS Djijel,USM Blida,1,1,,,,,,,RSSSF,rsssf:alg73:284,,
 1972-73-0181,1972/73,Fase única,,23,1973-04-22,,NA Hussein Dey,JSM Tiaret,1,1,,,,,,,RSSSF,rsssf:alg73:285,,
-1972-73-0182,1972/73,Fase única,,23,1973-04-22,,MC Oran,GC Mascara,4,1,,,,,,,RSSSF,rsssf:alg73:286,Played,
-1972-73-0183,1972/73,Fase única,,23,1973-04-22,,CR Belouizdad,Hamra Annaba,0,0,,,,,,,RSSSF,rsssf:alg73:288,,
-1972-73-0184,1972/73,Fase única,,23,1973-04-22,,USM Bel-Abbès,ASM Oran,2,1,,,,,,,RSSSF,rsssf:alg73:289,,
+1972-73-0182,1972/73,Fase única,,23,1973-04-22,,MC Oran,GC Mascara,4,1,,,,,,,RSSSF,rsssf:alg73:286,,
+1972-73-0183,1972/73,Fase única,,23,,,CR Belouizdad,Hamra Annaba,0,0,,,,,,,RSSSF,rsssf:alg73:288,,
+1972-73-0184,1972/73,Fase única,,23,,,USM Bel-Abbès,ASM Oran,2,1,,,,,,,RSSSF,rsssf:alg73:289,,
 1972-73-0185,1972/73,Fase única,,24,1973-04-29,,MC Alger,CS Constantine,4,0,,,,,,,RSSSF,rsssf:alg73:292,,"Draoui 37, 77, Bachi 52, Bousri 54"
 1972-73-0186,1972/73,Fase única,,24,1973-04-29,,RC Kouba,ES Sétif,2,0,,,,,,,RSSSF,rsssf:alg73:293,,
 1972-73-0187,1972/73,Fase única,,24,1973-04-29,,ASM Oran,JS Kabylie,1,2,,,,,,,RSSSF,rsssf:alg73:294,,

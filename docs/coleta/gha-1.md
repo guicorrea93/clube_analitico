@@ -260,15 +260,15 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 2001
 
 - decidido fora de campo — Tano Bofoakwa King Faisal Babes (2001-04-22): awarded 3-0 to Bofoakwa as Faisal used ineligible player; originally 2-2
-- W.O./pontos para o visitante — Adansiman Real Tamale United (2001-07-05): by 2 so 0-2 or 1-3...]  [lt
-- W.O./pontos para o mandante — Ashanti Gold King Faisal Babes (2001-07-11): by 3 goals?]  [bt
-- W.O./pontos para o mandante — Asante Kotoko Adansiman (2001-07-11): by 1 goal]  [bt
-- W.O./pontos para o mandante — Liberty Professionals Ashanti Gold (2001-08-08): by 1 goal]  [bt
-- W.O./pontos para o mandante — Ashanti Gold Real Tamale United (2001-08-12): by 1 goal]  [bt
+- W.O./pontos para o visitante — Adansiman Real Tamale United (2001-07-05): lt; by 2 so 0-2 or 1-3...
+- W.O./pontos para o mandante — Ashanti Gold King Faisal Babes (s/d): bt; by 3 goals?
+- W.O./pontos para o mandante — Asante Kotoko Adansiman (s/d): bt; by 1 goal
+- W.O./pontos para o mandante — Liberty Professionals Ashanti Gold (2001-08-08): bt; by 1 goal
+- W.O./pontos para o mandante — Ashanti Gold Real Tamale United (2001-08-12): bt; by 1 goal
 - decidido fora de campo — Tano Bofoakwa Asante Kotoko (2001-09-09): awarded 3-0 to Bofoakwa, Kotoko 3 points deducted; abandoned at 0-0 in 75' after a 'fan' attacked the referee
-- decidido fora de campo — Okwahu United Ashanti Gold (2001-09-23): awarded 3-0 to Okwawu, forfeit Goldfields
-- W.O./pontos para o mandante — Maxbees Berekum Arsenal (2001-10-14): wrongly reported 0-2 (or awarded)]  [bt
-- W.O./pontos para o mandante — Asante Kotoko Berekum Arsenal (2001-11-11): wrongly reported 1-1 (or awarded)]  [bt
+- decidido fora de campo — Okwahu United Ashanti Gold (s/d): awarded 3-0 to Okwawu, forfeit Goldfields
+- W.O./pontos para o mandante — Maxbees Berekum Arsenal (2001-10-14): bt; wrongly reported 0-2 (or awarded)
+- W.O./pontos para o mandante — Asante Kotoko Berekum Arsenal (2001-11-11): bt; wrongly reported 1-1 (or awarded)
 
 ### 2002
 

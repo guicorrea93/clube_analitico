@@ -102,8 +102,10 @@ def linhas(pagina: str) -> tuple[str, ...]:
             if m:
                 l = f"{m.group(1)}  {m.group(3)}  {m.group(2)}{m.group(4)}"
             # "A   bt  B" / "A   lt  B": venceu / perdeu, sem placar conhecido (como no ven-1); a nota "[bt]" fica no jogo
-            l = re.sub(r"^(\S.*?)\s+bt\s+(\S.*?)\s*$", r"\1  w-l  \2  [bt]", l)
-            l = re.sub(r"^(\S.*?)\s+lt\s+(\S.*?)\s*$", r"\1  l-w  \2  [lt]", l)
+            # (com nota: "Man  lt  Alliance   [by 1 goal?]" -> "[lt; by 1 goal?]", a marca e a nota juntas)
+            l = re.sub(r"^(\S.*?)\s+(bt|lt)\s+(\S.*?)\s*(?:\[([^\[\]]*?)(\]?))?\s*$",
+                       lambda m: f"{m[1]}  {'w-l' if m[2] == 'bt' else 'l-w'}  {m[3]}  [{m[2]}"
+                                 f"{'; ' + m[4].strip() if m[4] and m[4].strip() else ''}{m[5] if m[4] is not None else ']'}", l)
             # "[0-3 awarded; abd at 1-2]": o leitor comum só pega o placar dado quando vem depois de "awarded"
             l = re.sub(r"\[(\d{1,2})-(\d{1,2}) awarded", r"[awarded \1-\2", l)
             # "Groupe A" (francês): o leitor comum só conhece "Group"

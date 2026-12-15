@@ -284,35 +284,35 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - tabela publicada x jogos — ivo99:361: USC Bassam tabela [10, 3, 1, 6, 8, 21] jogos [10, 2, 1, 7, 5, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — ivo99:361: CO Korhogo tabela [10, 2, 1, 7, 8, 26] jogos [10, 3, 1, 6, 11, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - provável jogo da diferença: CO Korhogo 4-1 USC Bassam (1999-11-30, ivo99:440); com 1-4 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- W.O./pontos para o mandante — FC Man SC Gagnoa (1999-02-10): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — AS Oumé Satellite FC (1999-02-10): inferred (by 2 goals)]  [bt
-- W.O./pontos para o mandante — ASC Bouaké CO Korhogo (1999-02-10): inferred (by 1 goal)]  [bt
-- W.O./pontos para o visitante — Alliance Bouaké SC Gagnoa (1999-02-13): inferred (by 1 goal)]  [lt
-- W.O./pontos para o visitante — AS Indenié Stade d'Abidjan (1999-02-13): inferred (by 3 goals)]  [lt
-- W.O./pontos para o mandante — Sabé Sports Satellite FC (1999-02-13): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — CO Korhogo SOA (1999-02-13): inferred (by 2 goals)]  [bt
-- W.O./pontos para o visitante — FC Man AS Indenié (1999-04-24): inferred (by 1 goal)]  [lt
-- W.O./pontos para o mandante — SC Gagnoa Réveil Club de Daloa (1999-04-24): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — CO Korhogo AS Oumé (1999-04-24): inferred (by 2 goals)]  [bt
-- W.O./pontos para o mandante — Sabé Sports Issia Wazi (1999-04-24): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — SOA Satellite FC (1999-05-25): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — AS Indenié Réveil Club de Daloa (1999-05-29): inferred (by 2 goals)]  [bt
-- W.O./pontos para o mandante — RFC Daoukro Réveil Club de Daloa (1999-06-26): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — Stade d'Abidjan AS Indenié (1999-06-26): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — ASC Bouaké Rio Sports d'Anyama (1999-06-26): inferred (by 5 goals?)]  [bt
-- W.O./pontos para o mandante — Stella Club d'Adjamé AS Oumé (1999-06-26): inferred (by 1 goal)]  [bt
-- W.O./pontos para o visitante — SOA CO Korhogo (1999-06-26): inferred (by 2 goals)]  [lt
+- W.O./pontos para o mandante — FC Man SC Gagnoa (1999-02-10): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — AS Oumé Satellite FC (1999-02-10): bt; inferred (by 2 goals)
+- W.O./pontos para o mandante — ASC Bouaké CO Korhogo (1999-02-10): bt; inferred (by 1 goal)
+- W.O./pontos para o visitante — Alliance Bouaké SC Gagnoa (1999-02-13): lt; inferred (by 1 goal)
+- W.O./pontos para o visitante — AS Indenié Stade d'Abidjan (1999-02-13): lt; inferred (by 3 goals)
+- W.O./pontos para o mandante — Sabé Sports Satellite FC (1999-02-13): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — CO Korhogo SOA (1999-02-13): bt; inferred (by 2 goals)
+- W.O./pontos para o visitante — FC Man AS Indenié (1999-04-24): lt; inferred (by 1 goal)
+- W.O./pontos para o mandante — SC Gagnoa Réveil Club de Daloa (1999-04-24): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — CO Korhogo AS Oumé (1999-04-24): bt; inferred (by 2 goals)
+- W.O./pontos para o mandante — Sabé Sports Issia Wazi (1999-04-24): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — SOA Satellite FC (1999-05-25): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — AS Indenié Réveil Club de Daloa (1999-05-29): bt; inferred (by 2 goals)
+- W.O./pontos para o mandante — RFC Daoukro Réveil Club de Daloa (1999-06-26): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — Stade d'Abidjan AS Indenié (1999-06-26): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — ASC Bouaké Rio Sports d'Anyama (1999-06-26): bt; inferred (by 5 goals?)
+- W.O./pontos para o mandante — Stella Club d'Adjamé AS Oumé (1999-06-26): bt; inferred (by 1 goal)
+- W.O./pontos para o visitante — SOA CO Korhogo (1999-06-26): lt; inferred (by 2 goals)
 - W.O./pontos para o mandante — Alliance Bouaké Réveil Club de Daloa (1999-07-04): bt
-- W.O./pontos para o visitante — AS Indenié RFC Daoukro (1999-07-04): inferred (by 1 goal)]  [lt
+- W.O./pontos para o visitante — AS Indenié RFC Daoukro (1999-07-04): lt; inferred (by 1 goal)
 - W.O./pontos para o mandante — USC Bassam FC Man (1999-07-04): bt
-- W.O./pontos para o mandante — Satellite FC CO Korhogo (1999-07-04): inferred (by 3 goals)]  [bt
-- W.O./pontos para o mandante — Stella Club d'Adjamé ASC Bouaké (1999-07-04): inferred (by 5 goals?)]  [bt
+- W.O./pontos para o mandante — Satellite FC CO Korhogo (1999-07-04): bt; inferred (by 3 goals)
+- W.O./pontos para o mandante — Stella Club d'Adjamé ASC Bouaké (1999-07-04): bt; inferred (by 5 goals?)
 - decidido fora de campo — SC Gagnoa Séwé Sport (1999-07-31): awarded*
-- W.O./pontos para o mandante — Réveil Club de Daloa USC Bassam (1999-08-14): inferred (by 1 goal)]  [bt
-- W.O./pontos para o mandante — Séwé Sport AS Indenié (1999-08-14): inferred]  [bt
-- W.O./pontos para o visitante — Rio Sports d'Anyama CO Korhogo (1999-08-14): inferred (by 1 goal)]  [lt
-- W.O./pontos para o mandante — SOA AS Oumé (1999-08-14): inferred]  [bt
-- W.O./pontos para o mandante — Stella Club d'Adjamé Issia Wazi (1999-08-14): inferred]  [bt
+- W.O./pontos para o mandante — Réveil Club de Daloa USC Bassam (1999-08-14): bt; inferred (by 1 goal)
+- W.O./pontos para o mandante — Séwé Sport AS Indenié (1999-08-14): bt; inferred
+- W.O./pontos para o visitante — Rio Sports d'Anyama CO Korhogo (1999-08-14): lt; inferred (by 1 goal)
+- W.O./pontos para o mandante — SOA AS Oumé (1999-08-14): bt; inferred
+- W.O./pontos para o mandante — Stella Club d'Adjamé Issia Wazi (1999-08-14): bt; inferred
 
 ### 2000
 
@@ -322,12 +322,12 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 2001
 
-- W.O./pontos para o visitante — FC Man Alliance Bouaké (2001-09-23): by 1 goal?]  [lt
+- W.O./pontos para o visitante — FC Man Alliance Bouaké (s/d): lt; inferred; by 1 goal?
 
 ### 2002
 
 - corrigido — Jeunesse Club d'Abidjan x Réveil Club de Daloa (2002-05-26): "awarded to Daloa; originally 3-1" sem placar: vitória do Daloa sem gols, como a tabela conta ("[*14] w/o goals awarded match round 14")
-- W.O./pontos para o mandante — Rio Sports d'Anyama RFC Daoukro (2002-04-07): by 2 goals]  [bt
+- W.O./pontos para o mandante — Rio Sports d'Anyama RFC Daoukro (2002-04-07): bt; by 2 goals
 - W.O./pontos para o visitante — Jeunesse Club d'Abidjan Réveil Club de Daloa (2002-05-26): awarded to Daloa; originally 3-1 but JCA had a suspended keeper coach on the trainer bank!
 
 ### 2003

@@ -202,7 +202,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0158,1999,Fase única,,25,1999-06-28,,Panthère du Ndé,Racing Bafoussam,0,0,,,,,,,RSSSF,rsssf:kam99:252,,
 1999-0159,1999,Fase única,,25,1999-06-28,,Fovu Baham,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam99:253,,
 1999-0160,1999,Fase única,,25,1999-06-28,,Dynamo Douala,Aigle Royal du Moungo,,,,,abd,,,,RSSSF,rsssf:kam99:254,,abandonado ou suspenso; não vale na tabela
-1999-0161,1999,Fase única,,25,1999-06-28,,Coton Sport,Free Boys Bamenda,,,,,wo,,,,RSSSF,rsssf:kam99:255,,W.O.: vitória do Coton Sport (a tabela conta a vitória sem gols); ?]  [bt
+1999-0161,1999,Fase única,,25,1999-06-28,,Coton Sport,Free Boys Bamenda,,,,,wo,,,,RSSSF,rsssf:kam99:255,,vitória do Coton Sport sem placar conhecido (a página diz só quem venceu); ?
 1999-0162,1999,Fase única,,26,1999-07-05,,Girondins Ngaoundéré,Racing Bafoussam,0,1,,,,,,,RSSSF,rsssf:kam99:258,,
 1999-0163,1999,Fase única,,26,1999-07-05,,Kumbo Strikers,Sable Batié,0,1,,,,,,,RSSSF,rsssf:kam99:259,,
 1999-0164,1999,Fase única,,26,1999-07-05,,Fovu Baham,Coton Sport,1,1,,,,,,,RSSSF,rsssf:kam99:260,,
@@ -364,14 +364,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0126,2000,Fase única,,16,2000-05-31,,Tonnerre Yaoundé,Sable Batié,1,2,,,,,,,RSSSF,rsssf:kam00:191,,
 2000-0127,2000,Fase única,,16,2000-06-07,,Coton Sport,Caïman Douala,2,1,,,,,,,RSSSF,rsssf:kam00:192,,
 2000-0128,2000,Fase única,,16,2000-05-28,,Kumbo Strikers,Canon Yaoundé,2,0,,,,,,,RSSSF,rsssf:kam00:193,,
-2000-0129,2000,Fase única,,17,,,Cintra Yaoundé,Girondins Ngaoundéré,0,0,,,,,,,RSSSF,rsssf:kam00:197,,
-2000-0130,2000,Fase única,,17,,,Fovu Baham,Espérance Guider,2,1,,,,,,,RSSSF,rsssf:kam00:198,remainder,
-2000-0131,2000,Fase única,,17,,,Coton Sport,Tonnerre Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam00:200,,
-2000-0132,2000,Fase única,,17,,,Caïman Douala,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam00:201,,
-2000-0133,2000,Fase única,,17,,,Port FC Douala,Racing Bafoussam,1,0,,,,,,,RSSSF,rsssf:kam00:202,,
-2000-0134,2000,Fase única,,17,,,Canon Yaoundé,Stade Bandjoun,2,2,,,,,,,RSSSF,rsssf:kam00:203,,
-2000-0135,2000,Fase única,,17,,,Kumbo Strikers,Union Douala,1,1,,,,,,,RSSSF,rsssf:kam00:204,,
-2000-0136,2000,Fase única,,17,,,Panthère du Ndé,Olympic Mvolyé,0,1,,,,,,,RSSSF,rsssf:kam00:205,,
+2000-0129,2000,Fase única,,17,,,Cintra Yaoundé,Girondins Ngaoundéré,0,0,,,,,,,RSSSF,rsssf:kam00:197,,matches moved forward
+2000-0130,2000,Fase única,,17,,,Fovu Baham,Espérance Guider,2,1,,,,,,,RSSSF,rsssf:kam00:198,remainder,matches moved forward
+2000-0131,2000,Fase única,,17,,,Coton Sport,Tonnerre Yaoundé,0,1,,,,,,,RSSSF,rsssf:kam00:200,,matches moved forward
+2000-0132,2000,Fase única,,17,,,Caïman Douala,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam00:201,,matches moved forward
+2000-0133,2000,Fase única,,17,,,Port FC Douala,Racing Bafoussam,1,0,,,,,,,RSSSF,rsssf:kam00:202,,matches moved forward
+2000-0134,2000,Fase única,,17,,,Canon Yaoundé,Stade Bandjoun,2,2,,,,,,,RSSSF,rsssf:kam00:203,,matches moved forward
+2000-0135,2000,Fase única,,17,,,Kumbo Strikers,Union Douala,1,1,,,,,,,RSSSF,rsssf:kam00:204,,matches moved forward
+2000-0136,2000,Fase única,,17,,,Panthère du Ndé,Olympic Mvolyé,0,1,,,,,,,RSSSF,rsssf:kam00:205,,matches moved forward
 2000-0137,2000,Fase única,,18,,,Union Douala,Canon Yaoundé,2,0,,,,,,,RSSSF,rsssf:kam00:208,,
 2000-0138,2000,Fase única,,18,,,Cintra Yaoundé,Kumbo Strikers,2,1,,,,,,,RSSSF,rsssf:kam00:209,,
 2000-0139,2000,Fase única,,18,,,Espérance Guider,Caïman Douala,2,0,,,,,,,RSSSF,rsssf:kam00:210,,
@@ -642,7 +642,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0174,2001,Fase única,,22,2001-08-05,,Cintra Yaoundé,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam01:293,,
 2001-0175,2001,Fase única,,22,2001-08-05,,Olympic Mvolyé,Stade Bandjoun,4,0,,,,,,,RSSSF,rsssf:kam01:294,,
 2001-0176,2001,Fase única,,22,2001-08-05,,Girondins Ngaoundéré,Coton Sport,1,0,,,,,,,RSSSF,rsssf:kam01:295,,
-2001-0177,2001,Fase única,,22,2001-08-06,,Racing Bafoussam,Dynamo Douala,,,,,wo,,,,RSSSF,rsssf:kam01:297,,W.O.: vitória do Racing Bafoussam (a tabela conta a vitória sem gols); inferred]  [bt
+2001-0177,2001,Fase única,,22,2001-08-06,,Racing Bafoussam,Dynamo Douala,,,,,wo,,,,RSSSF,rsssf:kam01:297,,vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred
 2001-0178,2001,Fase única,,23,2001-08-08,,Olympic Mvolyé,Tonnerre Yaoundé,0,3,,,,,,,RSSSF,rsssf:kam01:301,,
 2001-0179,2001,Fase única,,23,2001-08-08,,Racing Bafoussam,Mount Cameroon,2,0,,,,,,,RSSSF,rsssf:kam01:302,,
 2001-0180,2001,Fase única,,23,2001-08-08,,Kumbo Strikers,Girondins Ngaoundéré,2,0,,,,,,,RSSSF,rsssf:kam01:303,,
@@ -673,8 +673,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0205,2001,Fase única,,26,2001-08-29,,Canon Yaoundé,Union Douala,1,2,,,,,,,RSSSF,rsssf:kam01:338,,
 2001-0206,2001,Fase única,,26,2001-08-29,,Dynamo Douala,Coton Sport,2,0,,,,,,,RSSSF,rsssf:kam01:339,,
 2001-0207,2001,Fase única,,26,2001-08-29,,Fovu Baham,Olympic Mvolyé,0,0,,,,,,,RSSSF,rsssf:kam01:340,,
-2001-0208,2001,Fase única,,26,2001-08-30,,Racing Bafoussam,Cintra Yaoundé,,,,,wo,,,,RSSSF,rsssf:kam01:342,,W.O.: vitória do Racing Bafoussam (a tabela conta a vitória sem gols); inferred]  [bt
-2001-0209,2001,Fase única,,26,2001-08-30,,Girondins Ngaoundéré,Unisport du Haut-Nkam,,,,,wo,,,,RSSSF,rsssf:kam01:343,,W.O.: vitória do Unisport du Haut-Nkam (a tabela conta a vitória sem gols); inferred]  [lt
+2001-0208,2001,Fase única,,26,2001-08-30,,Racing Bafoussam,Cintra Yaoundé,,,,,wo,,,,RSSSF,rsssf:kam01:342,,vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred
+2001-0209,2001,Fase única,,26,2001-08-30,,Girondins Ngaoundéré,Unisport du Haut-Nkam,,,,,wo,,,,RSSSF,rsssf:kam01:343,,vitória do Unisport du Haut-Nkam sem placar conhecido (a página diz só quem venceu); inferred
 2001-0210,2001,Fase única,,27,,,Cintra Yaoundé,Olympic Mvolyé,1,0,,,,,,,RSSSF,rsssf:kam01:346,,
 2001-0211,2001,Fase única,,27,,,Mount Cameroon,Coton Sport,0,3,,,awd,,,,RSSSF,rsssf:kam01:347,,"decidido fora de campo; originally 2-0, awarded 0-3 to Cotonsport as Mt Cameroon fielded a player who changed his surname (Ndong Mpesa)?!"
 2001-0212,2001,Fase única,,27,,,Union Douala,Espérance Guider,3,1,,,,,,,RSSSF,rsssf:kam01:348,,
@@ -721,7 +721,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0013,2002,Fase única,,2,2002-02-03,,AS Mairie de Yaoundé,Sable Batié,1,2,,,,,,,RSSSF,rsssf:kam02:82,,
 2002-0014,2002,Fase única,,2,2002-02-03,,Canon Yaoundé,Victoria United,1,0,,,,,,,RSSSF,rsssf:kam02:83,,
 2002-0015,2002,Fase única,,2,2002-02-03,,Fovu Baham,Tonnerre Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam02:84,,
-2002-0016,2002,Fase única,,2,2002-02-03,,Espérance Guider,Stade Bandjoun,1,0,,,,,,,RSSSF,rsssf:kam02:86,,
+2002-0016,2002,Fase única,,2,,,Espérance Guider,Stade Bandjoun,1,0,,,,,,,RSSSF,rsssf:kam02:86,,
 2002-0017,2002,Fase única,,3,2002-02-09,,Kumbo Strikers,Unisport du Haut-Nkam,0,1,,,,,,,RSSSF,rsssf:kam02:89,,
 2002-0018,2002,Fase única,,3,2002-02-09,,Fovu Baham,Bamboutos Mbouda,2,0,,,,,,,RSSSF,rsssf:kam02:90,,also reported 2-1
 2002-0019,2002,Fase única,,3,2002-02-09,,Sable Batié,Canon Yaoundé,0,0,,,,,,,RSSSF,rsssf:kam02:91,,
@@ -3994,8 +3994,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0251,2015,Fase única,,28,2015-08-03,,Tonnerre Yaoundé,Njalla Quan,0,1,,,,,,,RSSSF,rsssf:kam2015:436,,
 2015-0252,2015,Fase única,,28,2015-08-03,,Canon Yaoundé,UMS de Loum,0,0,,,,,,,RSSSF,rsssf:kam2015:437,,
 2015-0253,2015,Fase única,,28,2015-08-03,,Unisport du Haut-Nkam,Coton Sport,1,2,,,,,,,RSSSF,rsssf:kam2015:438,,
-2015-0254,2015,Fase única,,28,2015-08-03,,Cosmos Bafia,YOSA Bamenda,,,,,abd,,,,RSSSF,rsssf:kam2015:439,Aug ?,abandonado ou suspenso; não vale na tabela; abandoned in 2nd half due to heavy rain
-2015-0255,2015,Fase única,,28,2015-08-03,,Cosmos Bafia,YOSA Bamenda,2,0,,,,,,,RSSSF,rsssf:kam2015:441,,replay; jogo repetido (o primeiro foi suspenso)
+2015-0254,2015,Fase única,,28,2015-08-03,,Cosmos Bafia,YOSA Bamenda,,,,,abd,,,,RSSSF,rsssf:kam2015:439,,abandonado ou suspenso; não vale na tabela; abandoned in 2nd half due to heavy rain
+2015-0255,2015,Fase única,,28,,,Cosmos Bafia,YOSA Bamenda,2,0,,,,,,,RSSSF,rsssf:kam2015:441,,replay; jogo repetido (o primeiro foi suspenso)
 2015-0256,2015,Fase única,,29,2015-08-06,,Union Douala,Coton Sport,2,0,,,,,,,RSSSF,rsssf:kam2015:445,,
 2015-0257,2015,Fase única,,29,2015-08-06,,Tonnerre Yaoundé,Les Astres,0,0,,,,,,,RSSSF,rsssf:kam2015:446,,
 2015-0258,2015,Fase única,,29,2015-08-12,,Dragon Yaoundé,Cosmos Bafia,0,0,,,,,,,RSSSF,rsssf:kam2015:448,,

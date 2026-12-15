@@ -203,7 +203,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - decidido fora de campo — Plateau United El-Kanemi Warriors (2001-02-03): temporarily awarded 0-3; originally 2-0
 - não jogado — Ifeanyi Ubah El-Kanemi Warriors (2001-03-11): annulled; finished 1-0
 - decidido fora de campo — Ifeanyi Ubah Heartland (2001-04-12): abandoned at 1-1; apparently awarded 3-0 to Gabros
-- W.O./pontos para o mandante — Nigerian Ports Authority Julius Berger (2001-04-18): bt
+- W.O./pontos para o mandante — Nigerian Ports Authority Julius Berger (s/d): bt
 - decidido fora de campo — Jasper United Enyimba (2001-05-06): awarded 0-3 (inferred); abandoned at 0-1
 - W.O./pontos para o mandante — Plateau United Ifeanyi Ubah (2001-06-02): bt
 - decidido fora de campo — Ifeanyi Ubah Katsina United (2001-06-10): awarded 3-0; Katsina dns
@@ -217,12 +217,12 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 - abandonado/suspenso, sem valer — Jigawa Golden Stars Kano Pillars (2002-06-30): abandoned at 0-0
 - decidido fora de campo — Lobi Stars Enyimba (2002-06-30): awarded 0-3? to Enyimba; originally 1-0 but protest Enyimba on lack of security upheld
 - decidido fora de campo — Sharks Gombe United (2002-07-03): abandoned at 2-0 in 30' when Gombe withdrew in protest to refereeing, awarded 3-0?
-- W.O./pontos para o mandante — Julius Berger Plateau United (2002-07-03): bt
+- W.O./pontos para o mandante — Julius Berger Plateau United (s/d): bt
 - W.O./pontos para o mandante — Julius Berger Ifeanyi Ubah (2002-07-30): bt
-- W.O./pontos para o mandante — El-Kanemi Warriors Plateau United (2002-07-30): bt
-- W.O./pontos para o mandante — Wikki Tourists Sharks (2002-07-14): bt
-- W.O./pontos para o mandante — El-Kanemi Warriors Wikki Tourists (2002-07-28): bt
-- W.O./pontos para o mandante — Enyimba Julius Berger (2002-07-31): bt
+- W.O./pontos para o mandante — El-Kanemi Warriors Plateau United (s/d): bt; inferred
+- W.O./pontos para o mandante — Wikki Tourists Sharks (s/d): bt
+- W.O./pontos para o mandante — El-Kanemi Warriors Wikki Tourists (s/d): bt; inferred
+- W.O./pontos para o mandante — Enyimba Julius Berger (s/d): bt
 
 ### 2003
 
@@ -233,7 +233,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 
 ### 2004
 
-- decidido fora de campo — Julius Berger Kano Pillars (2004-06-23): awarded 0-3
+- decidido fora de campo — Julius Berger Kano Pillars (s/d): awarded 0-3
 - decidido fora de campo — El-Kanemi Warriors Wikki Tourists (2004-06-05): awarded 0-3; abandoned at 1-1 around 75' when home fans stormed the pitch attacking match officials and the visiting team, who had at least five players injured; match was played at Damataru
 - decidido fora de campo — Gombe United Plateau United (2004-06-20): awarded 3-0; abandoned at 0-1 the appeal committee of NFA have awarded Gombe United the match 3-0
 - decidido fora de campo — Bendel Insurance El-Kanemi Warriors (2004-06-26): awarded 3-0; originally abandoned at 4-0 (!); El-Kanemi walked off

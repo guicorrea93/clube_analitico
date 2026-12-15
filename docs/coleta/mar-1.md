@@ -200,7 +200,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1930/31
 
 - jogos incompletos (só o mata-mata final)
-- W.O./pontos para o mandante — Stade Marocain US Marocaine (1931-05-24): bt
+- W.O./pontos para o mandante — Stade Marocain US Marocaine (s/d): bt
 
 ### 1931/32
 
@@ -216,7 +216,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 - dois jogos da página não têm placar ("drw", empate sem placar conhecido: Racing Casablanca x SA Marrakech na 6ª rodada e ASPTT Casablanca x Roches Noires na 12ª): entram como empate sem placar (resultado especial "emp", RC5-084)
 - W.O./pontos para o visitante — Olympique Marocain US Marocaine (s/d): lt
 - W.O./pontos para o visitante — USA Casablanca Stade Marocain (s/d): lt
-- W.O./pontos para o mandante — Roches Noires US Marocaine (1934-04-01): bt
+- W.O./pontos para o mandante — Roches Noires US Marocaine (s/d): bt
 
 ### 1934/35
 
@@ -281,7 +281,7 @@ Gerado por `python coleta/mar-1/importar.py`. Pacote em `data/coleta/mar-1/pacot
 ### 1946/47
 
 - campeão: USA Casablanca, que venceu o desempate do título (página da temporada e Wikipédia); a lista de campeões da RSSSF põe a US Marocaine, 3ª colocada (erro da lista)
-- W.O./pontos para o mandante — US Marocaine US Fès (1947-05-04): by 2 goals?]  [bt
+- W.O./pontos para o mandante — US Marocaine US Fès (1947-05-04): bt; by 2 goals?
 - decidido fora de campo — AS Tanger-Fès Wydad Casablanca (1947-03-16): awarded 0-3; originally 1-2
 
 ### 1947/48

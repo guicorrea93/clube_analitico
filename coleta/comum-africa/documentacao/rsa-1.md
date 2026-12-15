@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4924 (27%); **cartões:** 0.
 - **Clubes:** 90; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 878 linhas.
-- **No banco:** sim; **último commit do pacote:** c2b02e7a.
+- **No banco:** sim; **último commit do pacote:** b92c5b59.
 - **Observação da competição:** 1ª divisão sul-africana na linha que a RSSSF e a imprensa contam: NPSL (1971 a 1984), NSL (1985 a 1995) e Premier Soccer League (desde 1996/97). Sem as ligas separadas por raça do apartheid (NFL dos brancos, SASL/FPL), a NPSL paralela depois de 1985 e o torneio de transição de 1996. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 196 | 0% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1519 | 65% | 0% | 86% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 1519 | 63% | 0% | 86% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2548 | 100% | 0% | 50% | 0% | 0% | 0% | 71% | 0.0 |
 | 2010s | 10 | 2402 | 100% | 0% | 100% | 0% | 0% | 0% | 13% | 0.0 |
 | 2020s | 6 | 1443 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
