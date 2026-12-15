@@ -143,6 +143,10 @@ COMPETICAO = {
 }
 
 
+# punição que só a tabela da RSSSF traz, confirmada por uma 2ª fonte (RC5-040): (temporada, clube) -> (pontos, fonte). Sem
+# a 2ª fonte o ajuste não entra (fica a ocorrência no relatório)
+PUNICOES_RSSSF: dict[tuple[str, str], tuple[int, str]] = {}
+
 def ler_csv(arq: Path) -> list[dict]:
     with arq.open(encoding="utf-8-sig", errors="replace") as f:
         return list(csv.DictReader(f))
@@ -709,8 +713,13 @@ def main() -> None:
                 c = ref.get(x["clube"])
                 if c and [x["jogos"], x["vitorias"], x["empates"], x["derrotas"], x["gols_pro"], x["gols_contra"]] == c[:6] \
                         and x["pontos"] < c[6] and x["clube"] not in ajuste:
-                    ajuste[x["clube"]] = x["pontos"] - c[6]
-                    ocorr[a].append(f"punição tirada da tabela da RSSSF: {x['clube']} {x['pontos'] - c[6]:+d} pontos")
+                    v_rs = x["pontos"] - c[6]
+                    if PUNICOES_RSSSF.get((T, x["clube"]), (None,))[0] == v_rs:
+                        ajuste[x["clube"]] = v_rs
+                        ocorr[a].append(f"punição da tabela da RSSSF confirmada ({PUNICOES_RSSSF[(T, x['clube'])][1]}): "
+                                        f"{x['clube']} {v_rs:+d} pontos")
+                    else:
+                        ocorr[a].append(f"a tabela da RSSSF dá {v_rs:+d} pontos ao {x['clube']}, sem 2ª fonte: fica sem ajuste")
         conferidas = divergentes = 0
         confere = {}
         publicadas = []

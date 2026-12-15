@@ -4,7 +4,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 **Edições:** 33, de 1993/94 a 2025/26 (a liga da República Tcheca). A liga tchecoslovaca e a do Protetorado ficam na competição da Tchecoslováquia.
 
-**Total:** 8234 jogos, 21097 gols, 7121 gols com autor (RSSSF, 1998/99 a 2011/12), 35 clubes. Sem cartões (nenhuma fonte em lote cobre a Tchéquia).
+**Total:** 8234 jogos, 21097 gols, 7247 gols com autor (RSSSF, 1998/99 a 2011/12), 35 clubes. Sem cartões (nenhuma fonte em lote cobre a Tchéquia).
 
 **Fontes:**
 - ogol (zerozero): base dos jogos, com data e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-cze-1/` para os escudos;
@@ -22,12 +22,12 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 | 1995/96 | 16 | 240 | 634 | 0 | 2 / 0 | Slavia Praga | — |
 | 1996/97 | 16 | 240 | 571 | 0 | 2 / 0 | Sparta Praga | — |
 | 1997/98 | 16 | 240 | 585 | 0 | 2 / 0 | Sparta Praga | — |
-| 1998/99 | 16 | 240 | 625 | 545 | 2 / 0 | Sparta Praga | — |
-| 1999/00 | 16 | 240 | 570 | 536 | 2 / 0 | Sparta Praga | — |
-| 2000/01 | 16 | 240 | 613 | 580 | 1 / 0 | Sparta Praga | — |
-| 2001/02 | 16 | 240 | 590 | 546 | 2 / 0 | Slovan Liberec | — |
+| 1998/99 | 16 | 240 | 625 | 568 | 2 / 0 | Sparta Praga | — |
+| 1999/00 | 16 | 240 | 570 | 566 | 2 / 0 | Sparta Praga | — |
+| 2000/01 | 16 | 240 | 613 | 612 | 1 / 0 | Sparta Praga | — |
+| 2001/02 | 16 | 240 | 590 | 584 | 2 / 0 | Slovan Liberec | — |
 | 2002/03 | 16 | 240 | 592 | 512 | 2 / 0 | Sparta Praga | — |
-| 2003/04 | 16 | 240 | 578 | 572 | 2 / 0 | Baník Ostrava | — |
+| 2003/04 | 16 | 240 | 578 | 575 | 2 / 0 | Baník Ostrava | — |
 | 2004/05 | 16 | 240 | 531 | 523 | 1 / 0 | Sparta Praga | Slovan Liberec -6 pontos; Slovácko -12 pontos; Opava -6 pontos |
 | 2005/06 | 16 | 240 | 567 | 516 | 2 / 0 | Slovan Liberec | — |
 | 2006/07 | 16 | 240 | 534 | 525 | 2 / 0 | Sparta Praga | — |
@@ -82,22 +82,22 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 1998/99
 
-- 44 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 50 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 1999/00
 
-- 64 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 62 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2000/01
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Teplice', 'Bohemians 1905'])
-- 79 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 78 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2001/02
 
 - placar diferente na matriz da Wikipédia — Příbram x Opava: ogol 2-0; Wikipédia 0-0 (RSSSF = ogol)
-- 69 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 58 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2002/03
 
@@ -107,7 +107,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 ### 2003/04
 
 - placar diferente na matriz da Wikipédia — Viktoria Žižkov x Chmel Blšany: ogol 2-0; Wikipédia 2-2 (RSSSF = ogol)
-- 79 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 81 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 2004/05
 

@@ -31,17 +31,17 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 | 1938/39 | RSSSF + Wikipédia | 2 | 2 | 10 | 0 | 0 / 0 | AEK Atenas | — |
 | 1939/40 | RSSSF + Wikipédia | 2 | 2 | 8 | 0 | 0 / 0 | AEK Atenas | — |
 | 1945/46 | RSSSF + Wikipédia | 3 | 6 | 13 | 13 | 2 / 0 | Aris Salônica | — |
-| 1946/47 | RSSSF + Wikipédia | 6 | 30 | 109 | 0 | 0 / 2 | Olympiacos | Iraklis -1 pontos; Makedonikos -2 pontos |
+| 1946/47 | RSSSF + Wikipédia | 6 | 30 | 109 | 0 | 0 / 2 | Olympiacos | — |
 | 1947/48 | RSSSF + Wikipédia | 3 | 6 | 14 | 0 | 2 / 0 | Olympiacos | — |
-| 1948/49 | RSSSF + Wikipédia | 3 | 6 | 24 | 0 | 2 / 0 | Panathinaikos | Panathinaikos -1 pontos; Aris Salônica -1 pontos |
-| 1950/51 | RSSSF + Wikipédia | 3 | 6 | 19 | 0 | 2 / 0 | Olympiacos | Iraklis -1 pontos |
+| 1948/49 | RSSSF + Wikipédia | 3 | 6 | 24 | 0 | 2 / 0 | Panathinaikos | — |
+| 1950/51 | RSSSF + Wikipédia | 3 | 6 | 19 | 0 | 2 / 0 | Olympiacos | — |
 | 1952/53 | RSSSF + Wikipédia | 3 | 6 | 8 | 0 | 1 / 1 | Panathinaikos | — |
 | 1953/54 | RSSSF + Wikipédia | 6 | 30 | 89 | 0 | 1 / 1 | Olympiacos | — |
 | 1954/55 | RSSSF + Wikipédia | 6 | 30 | 113 | 0 | 0 / 2 | Olympiacos | — |
 | 1955/56 | RSSSF + Wikipédia | 6 | 32 | 83 | 0 | 0 / 2 | Olympiacos | — |
-| 1956/57 | RSSSF + Wikipédia | 10 | 92 | 290 | 1 | 2 / 0 | Olympiacos | Ethnikos Piraeus -4 pontos; Panargiakos -2 pontos |
+| 1956/57 | RSSSF + Wikipédia | 10 | 92 | 290 | 1 | 2 / 0 | Olympiacos | — |
 | 1957/58 | RSSSF + Wikipédia | 12 | 132 | 373 | 0 | 1 / 1 | Olympiacos | Ethnikos Piraeus -2 pontos |
-| 1958/59 | RSSSF + Wikipédia | 10 | 90 | 249 | 0 | 2 / 0 | Olympiacos | Apollon Kalamarias -1 pontos |
+| 1958/59 | RSSSF + Wikipédia | 10 | 90 | 249 | 0 | 2 / 0 | Olympiacos | — |
 | 1959/60 | RSSSF + Wikipédia | 16 | 244 | 627 | 3 | 2 / 0 | Panathinaikos | — |
 | 1960/61 | RSSSF + Wikipédia | 16 | 242 | 680 | 0 | 2 / 0 | Panathinaikos | AEK Atenas -1 pontos; Atromitos Piraeus -1 pontos |
 | 1961/62 | RSSSF + Wikipédia | 16 | 245 | 709 | 0 | 2 / 0 | Panathinaikos | Panionios -1 pontos; Apollon Kalamarias -1 pontos |
@@ -198,12 +198,12 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 ### 1946/47
 
-- a tabela da RSSSF dá ao Makedonikos 0-0-8 em 10 jogos (erro de digitação: são 10 derrotas) e 8 pontos (10 menos os 2 de punição); a da Wikipédia dá AEK 0-1 Iraklis, e a RSSSF (matriz e tabela) 2-0. Fica a RSSSF
-- punição tirada da tabela da RSSSF: Iraklis -1 pontos
+- a tabela da RSSSF dá ao Makedonikos 0-0-8 em 10 jogos (erro de digitação: são 10 derrotas) e 8 pontos (10 menos as 2 derrotas por W.O.); a da Wikipédia dá AEK 0-1 Iraklis, e a RSSSF (matriz e tabela) 2-0. Fica a RSSSF. A Wikipédia grega dá os dois zerados nesse jogo (0-2 e 0 ponto para cada um: AEK 16 pontos, 13-16 em gols); sem 3ª fonte, a AEK fica com a vitória da RSSSF
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Iraklis -1 pontos (derrota por W.O. contra a AEK (0 ponto em vez de 1; Wikipédia grega: os dois zerados no jogo))
 - tabela da RSSSF x jogos — Makedonikos tabela [10, 0, 0, 8, 13, 36, 8] jogos [10, 0, 0, 10, 13, 36, 10]
 - tabela da Wikipédia x jogos — AEK Atenas tabela [10, 3, 1, 6, 13, 16] jogos [10, 4, 1, 5, 15, 14]
 - placar diferente na matriz da Wikipédia — AEK Atenas x Iraklis: RSSSF 2-0; Wikipédia 0-1
-- punição pela nota da RSSSF: Makedonikos -2 pontos
+- ajuste pela nota da RSSSF e pela Wikipédia grega: Makedonikos -2 pontos
 
 ### 1947/48
 
@@ -211,12 +211,12 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 ### 1948/49
 
-- punição tirada da tabela da RSSSF: Panathinaikos -1 pontos
-- punição tirada da tabela da RSSSF: Aris Salônica -1 pontos
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Panathinaikos -1 pontos (derrota por W.O. contra o Olympiacos (jogo interrompido aos 80' com 1-0, dado 2-0; Wikipédia grega))
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Aris Salônica -1 pontos (derrota por W.O. contra o Panathinaikos (jogo interrompido aos 74' com 2-0; Wikipédia grega))
 
 ### 1950/51
 
-- punição tirada da tabela da RSSSF: Iraklis -1 pontos
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Iraklis -1 pontos (derrota por W.O. contra o Panionios (Wikipédia grega: "αφαίρεση ενός βαθμού"))
 
 ### 1952/53
 
@@ -226,6 +226,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 ### 1953/54
 
 - a tabela da RSSSF dá 1 gol a menos ao Panathinaikos e ao Panachaiki; a da Wikipédia fecha com os jogos (3-0 no Panathinaikos x Panachaiki, da matriz da Wikipédia; a da RSSSF dá 2-0)
+- a tabela da RSSSF dá -1 pontos ao Panachaiki, sem 2ª fonte: fica sem ajuste
 - Panathinaikos x PAOK: fica 1-1 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 1-0
 - Panathinaikos x Panachaiki: fica 3-0 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 2-0
 - PAOK x Panathinaikos: fica 0-1 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 1-1
@@ -260,6 +261,8 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 ### 1956/57
 
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Ethnikos Piraeus -4 pontos (4 derrotas por W.O. (Wikipédia grega))
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Panargiakos -2 pontos (2 derrotas por W.O. (Wikipédia grega))
 - PAOK x Panathinaikos: fica 0-1 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 0-2
 - Panionios x Proodeftiki: fica 2-2 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 2-1
 - punição tirada da tabela da RSSSF: Ethnikos Piraeus -4 pontos
@@ -316,6 +319,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 
 ### 1958/59
 
+- ajuste da tabela da RSSSF confirmado na Wikipédia grega: Apollon Kalamarias -1 pontos (derrota por W.O. (Wikipédia grega))
 - PAOK x Ethnikos Piraeus: fica 2-2 (matriz da Wikipédia), que fecha com as tabelas; a matriz da RSSSF dá 0-2
 - punição tirada da tabela da RSSSF: Apollon Kalamarias -1 pontos
 - placar diferente na matriz da Wikipédia — Olympiacos x Doxa Drama: RSSSF 3-1; Wikipédia 4-1

@@ -21,6 +21,7 @@ from __future__ import annotations
 import html
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent.parent / "gre-1"))   # leitor de tabela do grego, sem passar na frente dos módulos daqui
@@ -42,6 +43,26 @@ def texto(arq: Path) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\r", "")
 
 
+NOMES_MES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november",
+             "december"]
+
+
+def mes_de(palavra: str) -> int | None:
+    """Número do mês pela palavra inteira: a abreviação de 3 letras, "Sept" ou o nome completo (inglês)."""
+    p = palavra.lower()
+    for i, n in enumerate(NOMES_MES, 1):
+        if p in (n, n[:3]) or (i == 9 and p == "sept"):
+            return i
+    return None
+
+
+def data_valida(a: int, m: int, d: int) -> str | None:
+    try:
+        return date(a, m, d).isoformat()
+    except ValueError:
+        return None
+
+
 def jogos(t: str, ano: int) -> list[dict]:
     res, rodada, data = [], None, None
     em_rodadas = False
@@ -55,10 +76,12 @@ def jogos(t: str, ano: int) -> list[dict]:
             continue
         if em_rodadas and FIM_LIGA.match(s):
             break
-        m = re.match(r"^\[([A-Za-z]{3})\w*\s+(\d{1,2})\]$", s)
-        if m and em_rodadas:
-            mes = MESES.get(m.group(1).lower())
-            data = f"{ano + (1 if mes and mes < 7 else 0)}-{mes:02d}-{int(m.group(2)):02d}" if mes else None
+        # "[Sep 26]", "[Sept. 26]", "[September 26]"; a palavra tem de ser o nome do mês (RC5-041: "[Janda 82]" é o autor
+        # de um gol, não "Jan 82") e a data tem de existir
+        m = re.match(r"^\[([A-Za-z]+)\.?\s+(\d{1,2})\]$", s)
+        if m and em_rodadas and mes_de(m.group(1)):
+            mes = mes_de(m.group(1))
+            data = data_valida(ano + (1 if mes < 7 else 0), mes, int(m.group(2)))
             continue
         if not em_rodadas or rodada is None:
             continue

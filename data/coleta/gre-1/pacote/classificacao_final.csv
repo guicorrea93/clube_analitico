@@ -1160,20 +1160,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1945/46,2,AEK Atenas,4,1,2,1,3,5,8,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1945/46,3,Olympiacos,4,1,1,2,4,2,7,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1946/47,1,Olympiacos,10,7,1,2,27,11,25,0,campeao,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1946/47,2,Iraklis,10,6,3,1,19,10,24,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1946/47,2,Iraklis,10,6,3,1,19,10,24,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais; -1 ponto: derrota por W.O. contra a AEK (0 ponto em vez de 1; Wikipédia grega: os dois zerados no jogo)
 1946/47,3,Panionios,10,6,1,3,23,17,23,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1946/47,4,AEK Atenas,10,4,1,5,15,14,19,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1946/47,5,Atromitos Piraeus,10,3,2,5,12,21,18,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1946/47,6,Makedonikos,10,0,0,10,13,36,8,-2,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1946/47,6,Makedonikos,10,0,0,10,13,36,8,-2,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais; -2 pontos: 2 derrotas por W.O. (não viajou a Atenas para os 2 últimos jogos; Wikipédia grega e nota da RSSSF)
 1947/48,1,Olympiacos,4,3,1,0,8,3,11,0,campeao,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1947/48,2,Apollon Smyrnis,4,1,2,1,4,4,8,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1947/48,3,PAOK,4,0,1,3,2,7,5,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1948/49,1,Panathinaikos,4,3,0,1,7,4,9,-1,campeao,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1948/49,1,Panathinaikos,4,3,0,1,7,4,9,-1,campeao,RSSSF (tabela da fase nacional),"fase nacional entre os campeões regionais; -1 ponto: derrota por W.O. contra o Olympiacos (jogo interrompido aos 80' com 1-0, dado 2-0; Wikipédia grega)"
 1948/49,2,Olympiacos,4,2,1,1,12,8,9,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1948/49,3,Aris Salônica,4,0,1,3,5,12,4,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1948/49,3,Aris Salônica,4,0,1,3,5,12,4,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais; -1 ponto: derrota por W.O. contra o Panathinaikos (jogo interrompido aos 74' com 2-0; Wikipédia grega)
 1950/51,1,Olympiacos,4,4,0,0,12,3,12,0,campeao,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1950/51,2,Panionios,4,1,0,3,3,6,6,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1950/51,3,Iraklis,4,1,0,3,4,10,5,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1950/51,3,Iraklis,4,1,0,3,4,10,5,-1,,RSSSF (tabela da fase nacional),"fase nacional entre os campeões regionais; -1 ponto: derrota por W.O. contra o Panionios (Wikipédia grega: ""αφαίρεση ενός βαθμού"")"
 1952/53,1,Panathinaikos,4,2,2,0,3,1,10,0,campeao,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1952/53,2,Olympiacos,4,1,3,0,4,2,9,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1952/53,3,Aris Salônica,4,0,1,3,1,5,5,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
@@ -1200,11 +1200,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1956/57,3,Apollon Smyrnis,18,11,2,5,38,23,42,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1956/57,4,PAOK,18,9,1,8,28,25,37,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1956/57,5,Doxa Drama,18,5,7,6,31,31,35,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1956/57,6,Ethnikos Piraeus,18,9,2,7,23,22,34,-4,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1956/57,6,Ethnikos Piraeus,18,9,2,7,23,22,34,-4,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais; -4 pontos: 4 derrotas por W.O. (Wikipédia grega)
 1956/57,7,Aris Salônica,18,5,6,7,23,24,34,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1956/57,8,Panionios,18,6,3,9,30,28,33,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1956/57,9,Proodeftiki,18,4,5,9,26,36,31,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1956/57,10,Panargiakos,18,0,0,18,7,76,16,-2,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1956/57,10,Panargiakos,18,0,0,18,7,76,16,-2,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais; -2 pontos: 2 derrotas por W.O. (Wikipédia grega)
 1957/58,1,Olympiacos,22,14,5,3,40,14,55,0,campeao,RSSSF (tabela da fase nacional); Wikipédia grega (a RSSSF dá 39 ao Apollon e o põe atrás do Ethnikos; os jogos dão 40; GRE1-007),fase nacional entre os campeões regionais
 1957/58,2,AEK Atenas,22,11,9,2,39,19,53,0,,RSSSF (tabela da fase nacional); Wikipédia grega (a RSSSF dá 39 ao Apollon e o põe atrás do Ethnikos; os jogos dão 40; GRE1-007),fase nacional entre os campeões regionais
 1957/58,3,Panathinaikos,22,12,7,3,35,19,53,0,,RSSSF (tabela da fase nacional); Wikipédia grega (a RSSSF dá 39 ao Apollon e o põe atrás do Ethnikos; os jogos dão 40; GRE1-007),fase nacional entre os campeões regionais
@@ -1225,5 +1225,5 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1958/59,6,Aris Salônica,18,7,2,9,22,24,34,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1958/59,7,Ethnikos Piraeus,18,5,4,9,23,29,32,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
 1958/59,8,PAOK,18,5,4,9,14,34,32,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
-1958/59,9,Apollon Kalamarias,18,6,1,11,16,23,30,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais
+1958/59,9,Apollon Kalamarias,18,6,1,11,16,23,30,-1,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais; -1 ponto: derrota por W.O. (Wikipédia grega)
 1958/59,10,Panegialios,18,2,7,9,15,29,29,0,,RSSSF (tabela da fase nacional),fase nacional entre os campeões regionais

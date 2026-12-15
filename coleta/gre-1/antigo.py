@@ -74,13 +74,31 @@ ORDEM_EL = {1957: (["Apollon Smyrnis", "Iraklis", "Ethnikos Piraeus"],
 FINAIS = {1933, 1938, 1939}
 # punição que a tabela da RSSSF não deixa tirar sozinha (linha com erro de digitação): (ano, clube) -> pontos
 AJUSTES = {(1946, "Makedonikos"): -2}
+# ajuste que só a tabela da RSSSF traz (a Wikipédia inglesa não tem a tabela), confirmado na Wikipédia grega da temporada
+# (RC5-040): (ano, clube) -> (pontos, motivo). No sistema 3-2-1 a derrota por W.O. vale 0 em vez de 1: não é punição. Sem
+# a 2ª fonte, o ajuste da RSSSF não entra (fica a nota)
+CONFIRMADOS = {
+    (1946, "Iraklis"): (-1, "derrota por W.O. contra a AEK (0 ponto em vez de 1; Wikipédia grega: os dois zerados no jogo)"),
+    (1946, "Makedonikos"): (-2, "2 derrotas por W.O. (não viajou a Atenas para os 2 últimos jogos; Wikipédia grega e nota da "
+                                "RSSSF)"),
+    (1948, "Panathinaikos"): (-1, "derrota por W.O. contra o Olympiacos (jogo interrompido aos 80' com 1-0, dado 2-0; "
+                                  "Wikipédia grega)"),
+    (1948, "Aris Salônica"): (-1, "derrota por W.O. contra o Panathinaikos (jogo interrompido aos 74' com 2-0; Wikipédia "
+                                  "grega)"),
+    (1950, "Iraklis"): (-1, "derrota por W.O. contra o Panionios (Wikipédia grega: \"αφαίρεση ενός βαθμού\")"),
+    (1956, "Ethnikos Piraeus"): (-4, "4 derrotas por W.O. (Wikipédia grega)"),
+    (1956, "Panargiakos"): (-2, "2 derrotas por W.O. (Wikipédia grega)"),
+    (1958, "Apollon Kalamarias"): (-1, "derrota por W.O. (Wikipédia grega)"),
+}
 EXPLICACOES: dict[int, list[str]] = {
     1932: ["AEK 1-2 Aris em Atenas e Aris x AEK não disputado, pelas Wikipédias grega e inglesa e pelas listas de "
            "campeões (Aris vice); a RSSSF inverte os dois jogos (GRE1-002)"],
     1935: ["a tabela da RSSSF não fecha nem com a matriz da própria RSSSF; com os placares da matriz da Wikipédia onde as duas "
            "discordam, os jogos fecham com a tabela da Wikipédia"],
-    1946: ["a tabela da RSSSF dá ao Makedonikos 0-0-8 em 10 jogos (erro de digitação: são 10 derrotas) e 8 pontos (10 menos os "
-           "2 de punição); a da Wikipédia dá AEK 0-1 Iraklis, e a RSSSF (matriz e tabela) 2-0. Fica a RSSSF"],
+    1946: ["a tabela da RSSSF dá ao Makedonikos 0-0-8 em 10 jogos (erro de digitação: são 10 derrotas) e 8 pontos (10 menos as "
+           "2 derrotas por W.O.); a da Wikipédia dá AEK 0-1 Iraklis, e a RSSSF (matriz e tabela) 2-0. Fica a RSSSF. A Wikipédia "
+           "grega dá os dois zerados nesse jogo (0-2 e 0 ponto para cada um: AEK 16 pontos, 13-16 em gols); sem 3ª fonte, a AEK "
+           "fica com a vitória da RSSSF"],
     1952: ["a tabela da RSSSF dá ao Aris 0-2-3 em 4 jogos (erro de digitação: são 0-1-3); a da Wikipédia fecha"],
     1953: ["a tabela da RSSSF dá 1 gol a menos ao Panathinaikos e ao Panachaiki; a da Wikipédia fecha com os jogos (3-0 no "
            "Panathinaikos x Panachaiki, da matriz da Wikipédia; a da RSSSF dá 2-0)"],
@@ -223,8 +241,14 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                 c = calc.get(x["clube"])
                 pub = [x["jogos"], x["vitorias"], x["empates"], x["derrotas"], x["gols_pro"], x["gols_contra"]]
                 if c and pub == c[:6] and x["pontos"] != c[6]:
-                    ajuste[x["clube"]] = x["pontos"] - c[6]
-                    ocorr[a].append(f"punição tirada da tabela da RSSSF: {x['clube']} {x['pontos'] - c[6]:+d} pontos")
+                    v_rs = x["pontos"] - c[6]
+                    conf = CONFIRMADOS.get((a, x["clube"]))
+                    if conf and conf[0] == v_rs:
+                        ajuste[x["clube"]] = v_rs
+                        ocorr[a].append(f"ajuste da tabela da RSSSF confirmado na Wikipédia grega: {x['clube']} {v_rs:+d} pontos "
+                                        f"({conf[1]})")
+                    elif (a, x["clube"]) not in AJUSTES:
+                        ocorr[a].append(f"a tabela da RSSSF dá {v_rs:+d} pontos ao {x['clube']}, sem 2ª fonte: fica sem ajuste")
                 if not c or pub + [x["pontos"]] != c[:6] + [c[6] + ajuste.get(x["clube"], 0)]:
                     erro.append(f"{x['clube']} tabela {pub + [x['pontos']]} jogos {c[:6] + [c[6]] if c else None}")
                 tab["tabelas_publicadas"].append({
@@ -394,7 +418,7 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
         for (b_, c_), v_ in AJUSTES.items():
             if b_ == a:
                 ajuste[c_] = v_
-                ocorr[a].append(f"punição pela nota da RSSSF: {c_} {v_:+d} pontos")
+                ocorr[a].append(f"ajuste pela nota da RSSSF e pela Wikipédia grega: {c_} {v_:+d} pontos")
 
         # ---- classificação final
         campeao = camp.get(a)
@@ -428,7 +452,9 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + ajuste.get(c, 0), "ajuste_pontos": ajuste.get(c, 0),
                 "situacao": "campeao" if pos == 1 else None, "fonte": fonte_cl,
                 "observacao": "fase nacional entre os campeões regionais" + ("; campeão pela soma dos dois jogos da final"
-                                                                             if a in FINAIS and pos == 1 else "")})
+                                                                             if a in FINAIS and pos == 1 else "")
+                + (f"; {ajuste[c]:+d} ponto{'s' if abs(ajuste[c]) > 1 else ''}: {CONFIRMADOS[(a, c)][1]}"
+                   if ajuste.get(c) and (a, c) in CONFIRMADOS else "")})
 
         # ---- partidas e gols
         for j in jogos:   # datas da Wikipédia grega (jornais da época) contra as fichas da inglesa
@@ -461,7 +487,9 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
         formato = ("final de ida e volta entre os campeões de Atenas/Pireu e de Salônica" if a in FINAIS else
                    f"fase nacional em pontos corridos entre {n} clubes (campeões e classificados das ligas regionais)")
         sist = "2 pontos por vitória" if pts == (2, 1, 0) else "3 pontos por vitória, 2 por empate e 1 por derrota"
-        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in ajuste.items())
+        wo = {c for c in ajuste if (a, c) in CONFIRMADOS}   # derrotas por W.O., não punições
+        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in ajuste.items() if c not in wo)
+        pun_wo = "; ".join(f"{c} {v:+d}" for c, v in ajuste.items() if c in wo)
         tab["edicoes"].append({"temporada": T, "ano_inicio": a, "ano_fim": a + 1, "nome_oficial": nome_oficial(a), "num_clubes": n,
                                "pontos_vitoria": pts[0], "pontos_empate": pts[1] if pts == (3, 2, 1) else None,
                                "pontos_derrota": pts[2] if pts == (3, 2, 1) else None, "formato": formato,
@@ -469,7 +497,9 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                                "vice": clubes.exibicao(ordem[1]), "fontes": "RSSSF + Wikipédia",
                                "observacao": "; ".join(x for x in ("só a fase nacional; as ligas regionais ficam de fora",
                                                                     sist if pts == (3, 2, 1) else "",
-                                                                    f"punições: {pun}" if pun else "") if x)})
+                                                                    f"punições: {pun}" if pun else "",
+                                                                    f"pontos a menos por derrotas por W.O. (0 ponto em vez de 1): "
+                                                                    f"{pun_wo}" if pun_wo else "") if x)})
         tab["fases"].append({"temporada": T, "ordem": 1, "fase": fase, "tipo": "mata_mata" if a in FINAIS else "liga",
                              "num_grupos": None, "formato_serie": "ida_volta" if a in FINAIS else "pontos_corridos",
                              "criterio": "soma dos placares" if a in FINAIS else "pontos"})

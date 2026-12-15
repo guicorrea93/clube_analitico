@@ -44,6 +44,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0017,Slavia Praga,P. Horvath,,,normal,RSSSF
 1998-0017,Zbrojovka Brno,Kolomaznik,,,normal,RSSSF
 1998-0018,Viktoria Plzeň,T. Dosek,18,,normal,RSSSF
+1998-0019,Chmel Blšany,Prucha,64,,normal,RSSSF
 1998-0020,Drnovice,Tuma,45,,penalti,RSSSF
 1998-0020,Drnovice,Tuma,68,,normal,RSSSF
 1998-0020,Drnovice,Tuma,81,,normal,RSSSF
@@ -65,6 +66,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0025,Baník Ostrava,Lukes,90,,normal,RSSSF
 1998-0025,Chmel Blšany,Vrabec,72,,normal,RSSSF
 1998-0025,Chmel Blšany,Jindra,88,,normal,RSSSF
+1998-0027,Jablonec,Vejprava,74,,normal,RSSSF
 1998-0029,Sparta Praga,Lokvenc,44,,normal,RSSSF
 1998-0029,Sparta Praga,M. Hasek,55,,normal,RSSSF
 1998-0029,Sparta Praga,H. Siegl,57,,normal,RSSSF
@@ -110,15 +112,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0047,Chmel Blšany,M. Pospisil,78,,normal,RSSSF
 1998-0048,Zbrojovka Brno,Svancara,,,normal,RSSSF
 1998-0048,Příbram,Seman,,,normal,RSSSF
-1998-0051,Baník Ostrava,Milan Postulka,,,normal,RSSSF
-1998-0052,Chmel Blšany,Bittengel,21,,normal,RSSSF
-1998-0052,Chmel Blšany,Hogen,28,,normal,RSSSF
-1998-0052,Chmel Blšany,Prucha,90,,normal,RSSSF
-1998-0053,Opava,J. Baranek,,,normal,RSSSF
-1998-0053,Opava,Hendrych,,,normal,RSSSF
-1998-0053,Karviná,Slachta,,,normal,RSSSF
-1998-0055,Teplice,Verbir,45,,normal,RSSSF
-1998-0055,Sparta Praga,Obajdin,34,,normal,RSSSF
+1998-0050,Slavia Praga,Vagner,13,,normal,RSSSF
+1998-0051,Teplice,Verbir,45,,normal,RSSSF
+1998-0051,Sparta Praga,Obajdin,34,,normal,RSSSF
+1998-0052,Baník Ostrava,Milan Postulka,,,normal,RSSSF
+1998-0053,Chmel Blšany,Bittengel,21,,normal,RSSSF
+1998-0053,Chmel Blšany,Hogen,28,,normal,RSSSF
+1998-0053,Chmel Blšany,Prucha,90,,normal,RSSSF
+1998-0054,Opava,J. Baranek,,,normal,RSSSF
+1998-0054,Opava,Hendrych,,,normal,RSSSF
+1998-0054,Karviná,Slachta,,,normal,RSSSF
+1998-0055,Slovan Liberec,Hrbek,37,,normal,RSSSF
 1998-0056,Viktoria Žižkov,Zelenka,,,normal,RSSSF
 1998-0058,Teplice,M. Bilek,,,normal,RSSSF
 1998-0058,Teplice,Jindracek,,,normal,RSSSF
@@ -134,6 +138,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0063,Slavia Praga,T. Kucera,8,,normal,RSSSF
 1998-0064,Viktoria Žižkov,Sebesta,,,normal,RSSSF
 1998-0064,Baník Ostrava,Samec,,,normal,RSSSF
+1998-0065,Slavia Praga,Vagner,33,,normal,RSSSF
 1998-0067,Chmel Blšany,Jindra,28,,normal,RSSSF
 1998-0067,Chmel Blšany,Gedeon,61,,normal,RSSSF
 1998-0067,Chmel Blšany,Simak,84,,normal,RSSSF
@@ -173,6 +178,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0083,Karviná,Slachta,88,,normal,RSSSF
 1998-0084,Slovan Liberec,Lexa,63,,normal,RSSSF
 1998-0084,Sigma Olomouc,S. Vlcek,35,,normal,RSSSF
+1998-0085,Sparta Praga,Obajdin,65,,normal,RSSSF
 1998-0086,Drnovice,Otepka,55,,normal,RSSSF
 1998-0086,Drnovice,Tuma,87,,normal,RSSSF
 1998-0087,Hradec Králové,Jukl,,,normal,RSSSF
@@ -250,6 +256,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0114,Chmel Blšany,Cihak,10,,normal,RSSSF
 1998-0114,Slavia Praga,P. Horvath,49,,normal,RSSSF
 1998-0114,Slavia Praga,Vagner,65,,normal,RSSSF
+1998-0116,Příbram,Seman,26,,normal,RSSSF
 1998-0117,Sparta Praga,P. Novotny,17,,normal,RSSSF
 1998-0117,Sparta Praga,M. Baranek,26,,normal,RSSSF
 1998-0117,Sparta Praga,Lokvenc,65,,normal,RSSSF
@@ -275,11 +282,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0124,Slavia Praga,Dostalek,68,,normal,RSSSF
 1998-0125,Sparta Praga,Gabriel,59,,normal,RSSSF
 1998-0125,Sparta Praga,Prohaszka,80,,normal,RSSSF
+1998-0126,Drnovice,Kulic,54,,normal,RSSSF
 1998-0127,Zbrojovka Brno,Pacanda,30,,penalti,RSSSF
 1998-0127,Zbrojovka Brno,Palinek,45,,normal,RSSSF
 1998-0127,Zbrojovka Brno,P. Siegl,56,,normal,RSSSF
 1998-0127,Zbrojovka Brno,Krivanek,58,,normal,RSSSF
 1998-0127,Opava,Vychodil,12,,normal,RSSSF
+1998-0128,Sigma Olomouc,Hapal,73,,normal,RSSSF
 1998-0129,Chmel Blšany,Lib. Dosek,8,,normal,RSSSF
 1998-0129,Chmel Blšany,Drsek,11,,normal,RSSSF
 1998-0129,Chmel Blšany,Hogen,89,,normal,RSSSF
@@ -300,13 +309,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0138,Hradec Králové,Koubek,19,,normal,RSSSF
 1998-0138,Hradec Králové,Koubek,58,,normal,RSSSF
 1998-0138,Hradec Králové,Koubek,72,,normal,RSSSF
+1998-0139,Jablonec,Hapiak,82,,normal,RSSSF
 1998-0140,Příbram,Seman,6,,normal,RSSSF
 1998-0140,Příbram,Vyskocil,56,,normal,RSSSF
 1998-0141,Sigma Olomouc,Heinz,63,,normal,RSSSF
 1998-0141,Viktoria Plzeň,T. Dosek,72,,normal,RSSSF
+1998-0142,Sparta Praga,Obajdin,10,,normal,RSSSF
 1998-0143,Slovan Liberec,Capek,31,,normal,RSSSF
 1998-0143,Slovan Liberec,Kincl,68,,normal,RSSSF
 1998-0143,Slovan Liberec,Zakostelsky,89,,normal,RSSSF
+1998-0144,Zbrojovka Brno,Svancara,24,,normal,RSSSF
 1998-0145,Chmel Blšany,Simak,83,,normal,RSSSF
 1998-0145,Baník Ostrava,Sionko,29,,normal,RSSSF
 1998-0145,Baník Ostrava,Sionko,84,,normal,RSSSF
@@ -332,6 +344,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0153,Baník Ostrava,Sionko,42,,normal,RSSSF
 1998-0153,Příbram,Saidl,64,,normal,RSSSF
 1998-0153,Příbram,Saidl,76,,normal,RSSSF
+1998-0154,Hradec Králové,Zalesky,59,,normal,RSSSF
 1998-0155,Sigma Olomouc,Stefka,45,,normal,RSSSF
 1998-0155,Sigma Olomouc,Heinz,53,,normal,RSSSF
 1998-0156,Viktoria Plzeň,Diepold,16,,normal,RSSSF
@@ -339,6 +352,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0157,Viktoria Žižkov,Gibala,59,,penalti,RSSSF
 1998-0157,Viktoria Žižkov,T. Kucera,85,,normal,RSSSF
 1998-0158,Zbrojovka Brno,Pavel Holomek,24,,normal,RSSSF
+1998-0159,Sparta Praga,Prohaszka,86,,normal,RSSSF
 1998-0160,Baník Ostrava,Ruman,46,,normal,RSSSF
 1998-0160,Sigma Olomouc,Hapal,16,,penalti,RSSSF
 1998-0161,Chmel Blšany,M. Pospisil,70,,normal,RSSSF
@@ -362,9 +376,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0168,Jablonec,Slezak,76,,normal,RSSSF
 1998-0168,Slavia Praga,Dostalek,3,,normal,RSSSF
 1998-0168,Slavia Praga,Malar,60,,normal,RSSSF
+1998-0169,Jablonec,Prochazka,88,,normal,RSSSF
 1998-0170,Karviná,Marek Postulka,9,,normal,RSSSF
 1998-0170,Karviná,Maslej,41,,normal,RSSSF
 1998-0170,Opava,Nohavica,88,,normal,RSSSF
+1998-0171,Drnovice,Kaufman,66,,normal,RSSSF
 1998-0172,Sparta Praga,Prohaszka,90,,normal,RSSSF
 1998-0172,Sparta Praga,H. Siegl,90,,penalti,RSSSF
 1998-0173,Viktoria Plzeň,T. Dosek,61,,normal,RSSSF
@@ -428,6 +444,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0195,Slavia Praga,Malar,45,,normal,RSSSF
 1998-0196,Chmel Blšany,Simak,51,,normal,RSSSF
 1998-0196,Viktoria Plzeň,Drenovac,55,,normal,RSSSF
+1998-0197,Slovan Liberec,Kincl,70,,normal,RSSSF
 1998-0198,Teplice,Fousek,48,,normal,RSSSF
 1998-0198,Teplice,Fousek,72,,normal,RSSSF
 1998-0198,Teplice,Rampacek,69,,normal,RSSSF
@@ -440,6 +457,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0201,Teplice,Tesarik,24,,normal,RSSSF
 1998-0202,Baník Ostrava,Marcel Licka,51,,penalti,RSSSF
 1998-0202,Baník Ostrava,Marcel Licka,90,,penalti,RSSSF
+1998-0203,Viktoria Žižkov,Chihuri,77,,normal,RSSSF
 1998-0204,Karviná,Marek Postulka,11,,normal,RSSSF
 1998-0204,Karviná,Maslej,73,,normal,RSSSF
 1998-0205,Sigma Olomouc,Mucha,6,,normal,RSSSF
@@ -457,45 +475,50 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0208,Slavia Praga,Vagner,6,,normal,RSSSF
 1998-0208,Slavia Praga,Dostalek,52,,normal,RSSSF
 1998-0208,Slavia Praga,P. Vlcek,69,,normal,RSSSF
-1998-0210,Chmel Blšany,Hogen,25,,normal,RSSSF
-1998-0210,Chmel Blšany,Hogen,42,,normal,RSSSF
-1998-0210,Chmel Blšany,Hogen,73,,normal,RSSSF
-1998-0210,Drnovice,J. Pospisil,88,,normal,RSSSF
-1998-0211,Jablonec,Barteska,7,,normal,RSSSF
-1998-0211,Jablonec,Fukal,20,,normal,RSSSF
-1998-0211,Jablonec,Fukal,85,,normal,RSSSF
-1998-0211,Sigma Olomouc,Kotulek,11,,normal,RSSSF
-1998-0211,Sigma Olomouc,Hapal,15,,normal,RSSSF
-1998-0212,Příbram,D. Nehoda,43,,normal,RSSSF
-1998-0212,Příbram,Seman,44,,normal,RSSSF
-1998-0212,Příbram,Seman,73,,normal,RSSSF
-1998-0212,Karviná,Maslej,77,,normal,RSSSF
-1998-0213,Teplice,Fousek,6,,normal,RSSSF
-1998-0213,Teplice,Verbir,28,,normal,RSSSF
-1998-0213,Teplice,Jindracek,31,,normal,RSSSF
-1998-0213,Teplice,P. Brabec,52,,normal,RSSSF
-1998-0214,Viktoria Žižkov,Valkoun,79,,normal,RSSSF
-1998-0214,Sparta Praga,M. Baranek,29,,normal,RSSSF
-1998-0214,Sparta Praga,H. Siegl,47,,normal,RSSSF
-1998-0214,Sparta Praga,H. Siegl,90,,normal,RSSSF
-1998-0214,Sparta Praga,Lokvenc,59,,normal,RSSSF
-1998-0214,Sparta Praga,Prohaszka,61,,normal,RSSSF
-1998-0214,Sparta Praga,Hornak,87,,normal,RSSSF
-1998-0217,Drnovice,Cervenka,87,,normal,RSSSF
-1998-0217,Příbram,R. Cizek,48,,normal,RSSSF
-1998-0217,Příbram,Vyskocil,90,,normal,RSSSF
-1998-0219,Karviná,Duhan,11,,normal,RSSSF
-1998-0219,Baník Ostrava,Lukes,37,,normal,RSSSF
-1998-0219,Baník Ostrava,Lukes,57,,normal,RSSSF
-1998-0219,Baník Ostrava,Lukes,58,,normal,RSSSF
-1998-0220,Opava,Nohavica,8,,normal,RSSSF
-1998-0220,Chmel Blšany,Fencl,36,,contra,RSSSF
-1998-0221,Sigma Olomouc,Hapal,67,,normal,RSSSF
-1998-0221,Slavia Praga,Skala,64,,normal,RSSSF
-1998-0222,Sparta Praga,H. Siegl,59,,penalti,RSSSF
-1998-0222,Sparta Praga,H. Siegl,88,,normal,RSSSF
-1998-0223,Viktoria Plzeň,T. Dosek,28,,normal,RSSSF
-1998-0223,Viktoria Plzeň,Velkoborsky,45,,normal,RSSSF
+1998-0209,Viktoria Plzeň,Purkart,50,,normal,RSSSF
+1998-0210,Jablonec,Barteska,7,,normal,RSSSF
+1998-0210,Jablonec,Fukal,20,,normal,RSSSF
+1998-0210,Jablonec,Fukal,85,,normal,RSSSF
+1998-0210,Sigma Olomouc,Kotulek,11,,normal,RSSSF
+1998-0210,Sigma Olomouc,Hapal,15,,normal,RSSSF
+1998-0211,Příbram,D. Nehoda,43,,normal,RSSSF
+1998-0211,Příbram,Seman,44,,normal,RSSSF
+1998-0211,Příbram,Seman,73,,normal,RSSSF
+1998-0211,Karviná,Maslej,77,,normal,RSSSF
+1998-0212,Viktoria Žižkov,Valkoun,79,,normal,RSSSF
+1998-0212,Sparta Praga,M. Baranek,29,,normal,RSSSF
+1998-0212,Sparta Praga,H. Siegl,47,,normal,RSSSF
+1998-0212,Sparta Praga,H. Siegl,90,,normal,RSSSF
+1998-0212,Sparta Praga,Lokvenc,59,,normal,RSSSF
+1998-0212,Sparta Praga,Prohaszka,61,,normal,RSSSF
+1998-0212,Sparta Praga,Hornak,87,,normal,RSSSF
+1998-0213,Hradec Králové,Dvorak,50,,normal,RSSSF
+1998-0214,Chmel Blšany,Hogen,25,,normal,RSSSF
+1998-0214,Chmel Blšany,Hogen,42,,normal,RSSSF
+1998-0214,Chmel Blšany,Hogen,73,,normal,RSSSF
+1998-0214,Drnovice,J. Pospisil,88,,normal,RSSSF
+1998-0215,Slavia Praga,Vagner,51,,normal,RSSSF
+1998-0216,Teplice,Fousek,6,,normal,RSSSF
+1998-0216,Teplice,Verbir,28,,normal,RSSSF
+1998-0216,Teplice,Jindracek,31,,normal,RSSSF
+1998-0216,Teplice,P. Brabec,52,,normal,RSSSF
+1998-0217,Viktoria Žižkov,Gibala,80,,normal,RSSSF
+1998-0218,Karviná,Duhan,11,,normal,RSSSF
+1998-0218,Baník Ostrava,Lukes,37,,normal,RSSSF
+1998-0218,Baník Ostrava,Lukes,57,,normal,RSSSF
+1998-0218,Baník Ostrava,Lukes,58,,normal,RSSSF
+1998-0219,Sparta Praga,H. Siegl,59,,penalti,RSSSF
+1998-0219,Sparta Praga,H. Siegl,88,,normal,RSSSF
+1998-0220,Viktoria Plzeň,T. Dosek,28,,normal,RSSSF
+1998-0220,Viktoria Plzeň,Velkoborsky,45,,normal,RSSSF
+1998-0221,Drnovice,Cervenka,87,,normal,RSSSF
+1998-0221,Příbram,R. Cizek,48,,normal,RSSSF
+1998-0221,Příbram,Vyskocil,90,,normal,RSSSF
+1998-0222,Opava,Nohavica,8,,normal,RSSSF
+1998-0222,Chmel Blšany,Fencl,36,,contra,RSSSF
+1998-0223,Sigma Olomouc,Hapal,67,,normal,RSSSF
+1998-0223,Slavia Praga,Skala,64,,normal,RSSSF
+1998-0224,Teplice,Divecky,5,,normal,RSSSF
 1998-0225,Baník Ostrava,Milan Postulka,53,,normal,RSSSF
 1998-0225,Baník Ostrava,Lukes,62,,normal,RSSSF
 1998-0225,Drnovice,Holenak,50,,normal,RSSSF
@@ -561,12 +584,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0006,Viktoria Žižkov,Navratil,59,,normal,RSSSF
 1999-0007,Teplice,Tesarik,31,,normal,RSSSF
 1999-0007,Opava,Nezmar,60,,normal,RSSSF
+1999-0008,Zbrojovka Brno,Krivanek,35,,normal,RSSSF
 1999-0009,Jablonec,Fukal,38,,normal,RSSSF
 1999-0009,Jablonec,Fukal,73,,normal,RSSSF
 1999-0009,Jablonec,Chaloupka,85,,normal,RSSSF
 1999-0009,Teplice,Kolomaznik,18,,normal,RSSSF
 1999-0010,Opava,Onderka,45,,normal,RSSSF
 1999-0010,Sparta Praga,Sionko,26,,normal,RSSSF
+1999-0011,Chmel Blšany,Sykora,33,,normal,RSSSF
 1999-0012,Příbram,Seman,90,,normal,RSSSF
 1999-0012,Slovan Liberec,Hrbek,62,,normal,RSSSF
 1999-0014,Slavia Praga,Kuchar,45,,normal,RSSSF
@@ -583,6 +608,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0018,Bohemians 1905,Matuszny,50,,normal,RSSSF
 1999-0018,Bohemians 1905,Kulig,53,,normal,RSSSF
 1999-0018,Drnovice,Tuma,86,,normal,RSSSF
+1999-0019,Dynamo České Budějovice,Obsitnik,20,,normal,RSSSF
+1999-0020,Slavia Praga,Vagner,16,,normal,RSSSF
 1999-0021,Slovan Liberec,Kincl,10,,normal,RSSSF
 1999-0021,Chmel Blšany,Lib. Dosek,27,,normal,RSSSF
 1999-0022,Sparta Praga,Lokvenc,66,,normal,RSSSF
@@ -601,9 +628,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0025,Opava,Nezmar,87,,normal,RSSSF
 1999-0025,Opava,Nezmar,90,,normal,RSSSF
 1999-0025,Zbrojovka Brno,Marosi,64,,normal,RSSSF
+1999-0026,Drnovice,Grygera,84,,normal,RSSSF
 1999-0027,Jablonec,Skuhravy,11,,normal,RSSSF
 1999-0027,Jablonec,Barteska,45,,normal,RSSSF
 1999-0027,Dynamo České Budějovice,Lengyel,75,,normal,RSSSF
+1999-0028,Příbram,Seman,69,,normal,RSSSF
 1999-0029,Sigma Olomouc,Kovar,84,,normal,RSSSF
 1999-0029,Sigma Olomouc,Kucera,90,,normal,RSSSF
 1999-0029,Hradec Králové,E. Necas,42,,contra,RSSSF
@@ -620,6 +649,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0032,Bohemians 1905,Flachbart,78,,penalti,RSSSF
 1999-0033,Baník Ostrava,Samec,63,,normal,RSSSF
 1999-0033,Viktoria Žižkov,Gibala,4,,normal,RSSSF
+1999-0034,Bohemians 1905,Vasicek,43,,normal,RSSSF
 1999-0035,Chmel Blšany,Simak,50,,normal,RSSSF
 1999-0035,Chmel Blšany,Gedeon,65,,normal,RSSSF
 1999-0035,Slavia Praga,T. Dosek,51,,normal,RSSSF
@@ -648,6 +678,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0043,Baník Ostrava,Slachta,81,,normal,RSSSF
 1999-0044,Příbram,Kulic,10,,normal,RSSSF
 1999-0044,Slavia Praga,Zelenka,44,,normal,RSSSF
+1999-0045,Chmel Blšany,Simak,19,,normal,RSSSF
 1999-0046,Sparta Praga,Lokvenc,2,,normal,RSSSF
 1999-0046,Sparta Praga,Lokvenc,9,,normal,RSSSF
 1999-0046,Sparta Praga,Rosicky,7,,normal,RSSSF
@@ -679,168 +710,178 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0054,Opava,Onderka,77,,normal,RSSSF
 1999-0056,Slavia Praga,T. Dosek,63,,normal,RSSSF
 1999-0056,Slavia Praga,Zelenka,86,,normal,RSSSF
-1999-0058,Sigma Olomouc,Kotulek,9,,normal,RSSSF
-1999-0058,Sigma Olomouc,Kucera,77,,normal,RSSSF
-1999-0060,Viktoria Žižkov,Kincl,3,,normal,RSSSF
-1999-0060,Chmel Blšany,Sykora,5,,normal,RSSSF
-1999-0061,Sparta Praga,M. Baranek,33,,normal,RSSSF
-1999-0061,Sparta Praga,M. Baranek,89,,normal,RSSSF
-1999-0061,Sparta Praga,Jarosik,60,,normal,RSSSF
-1999-0064,Hradec Králové,Pitak,38,,normal,RSSSF
-1999-0064,Hradec Králové,Homolac,72,,normal,RSSSF
-1999-0065,Sigma Olomouc,Mucha,17,,normal,RSSSF
-1999-0065,Drnovice,Muller,72,,normal,RSSSF
-1999-0065,Drnovice,Cupak,90,,normal,RSSSF
-1999-0066,Slavia Praga,Horvath,5,,normal,RSSSF
-1999-0066,Slavia Praga,Zelenka,13,,normal,RSSSF
-1999-0066,Slavia Praga,Ulich,22,,normal,RSSSF
-1999-0066,Viktoria Žižkov,Kincl,51,,normal,RSSSF
-1999-0069,Dynamo České Budějovice,Janda,15,,normal,RSSSF
-1999-0069,Dynamo České Budějovice,Fujdiar,71,,normal,RSSSF
-1999-0069,Baník Ostrava,Baros,20,,normal,RSSSF
-1999-0069,Baník Ostrava,Zurek,63,,normal,RSSSF
-1999-0070,Jablonec,Slezak,2,,normal,RSSSF
-1999-0070,Jablonec,Barteska,53,,normal,RSSSF
-1999-0070,Jablonec,Vejprava,86,,penalti,RSSSF
-1999-0070,Jablonec,Holub,90,,normal,RSSSF
-1999-0070,Chmel Blšany,Simak,44,,normal,RSSSF
-1999-0070,Chmel Blšany,Smarda,62,,penalti,RSSSF
-1999-0072,Příbram,Seman,51,,normal,RSSSF
-1999-0072,Drnovice,Formanek,14,,normal,RSSSF
-1999-0073,Sparta Praga,Obajdin,25,,normal,RSSSF
-1999-0073,Sparta Praga,M. Baranek,45,,normal,RSSSF
-1999-0073,Sparta Praga,Fukal,61,,normal,RSSSF
-1999-0073,Hradec Králové,Kraus,59,,normal,RSSSF
-1999-0075,Viktoria Žižkov,Kincl,23,,normal,RSSSF
-1999-0075,Viktoria Žižkov,Kincl,24,,normal,RSSSF
-1999-0075,Viktoria Žižkov,Kincl,67,,normal,RSSSF
-1999-0075,Sigma Olomouc,Mucha,12,,normal,RSSSF
-1999-0075,Sigma Olomouc,Fabus,15,,normal,RSSSF
-1999-0075,Sigma Olomouc,Kovar,40,,penalti,RSSSF
-1999-0076,Zbrojovka Brno,Marosi,5,,penalti,RSSSF
-1999-0076,Bohemians 1905,Zdrahal,90,,normal,RSSSF
-1999-0078,Slovan Liberec,Lazzaro Liuni,49,,normal,RSSSF
-1999-0078,Sparta Praga,Obajdin,31,,normal,RSSSF
-1999-0078,Sparta Praga,Fukal,90,,normal,RSSSF
-1999-0079,Bohemians 1905,Zdrahal,23,,normal,RSSSF
-1999-0079,Bohemians 1905,Novak,28,,normal,RSSSF
-1999-0080,Drnovice,E. Brabec,73,,normal,RSSSF
-1999-0082,Sigma Olomouc,Mucha,1,,normal,RSSSF
-1999-0082,Sigma Olomouc,Barborik,47,,normal,RSSSF
-1999-0082,Opava,Stefka,28,,normal,RSSSF
-1999-0083,Teplice,Verbir,14,,normal,RSSSF
-1999-0083,Teplice,Verbir,90,,normal,RSSSF
-1999-0084,Slavia Praga,T. Dosek,38,,normal,RSSSF
-1999-0084,Slavia Praga,Skala,43,,normal,RSSSF
-1999-0084,Slavia Praga,Luk. Dosek,61,,normal,RSSSF
-1999-0084,Slavia Praga,R. Cerny,88,,penalti,RSSSF
-1999-0085,Zbrojovka Brno,Kocman,87,,normal,RSSSF
-1999-0085,Hradec Králové,P. Cerny,64,,normal,RSSSF
-1999-0085,Hradec Králové,Kraus,67,,normal,RSSSF
-1999-0089,Opava,Kolinek,48,,normal,RSSSF
-1999-0089,Opava,Onderka,65,,normal,RSSSF
-1999-0090,Příbram,Mynar,6,,normal,RSSSF
-1999-0090,Příbram,Mynar,63,,normal,RSSSF
-1999-0090,Příbram,Jarolim,45,,normal,RSSSF
-1999-0090,Příbram,Kulic,67,,normal,RSSSF
-1999-0090,Příbram,Podzemsky,82,,penalti,RSSSF
-1999-0090,Viktoria Žižkov,Kincl,29,,normal,RSSSF
-1999-0090,Viktoria Žižkov,Kincl,49,,normal,RSSSF
-1999-0091,Sparta Praga,Labant,13,,penalti,RSSSF
-1999-0091,Sparta Praga,Obajdin,26,,normal,RSSSF
-1999-0091,Sparta Praga,M. Baranek,70,,normal,RSSSF
-1999-0091,Chmel Blšany,Lib. Dosek,77,,normal,RSSSF
-1999-0092,Teplice,Verbir,35,,penalti,RSSSF
-1999-0092,Slavia Praga,Horvath,47,,penalti,RSSSF
-1999-0093,Baník Ostrava,P. Vesely,56,,normal,RSSSF
-1999-0093,Baník Ostrava,Slachta,74,,normal,RSSSF
-1999-0094,Chmel Blšany,Lib. Dosek,27,,normal,RSSSF
-1999-0094,Chmel Blšany,Smarda,42,,penalti,RSSSF
-1999-0094,Chmel Blšany,M. Pospisil,57,,normal,RSSSF
-1999-0094,Dynamo České Budějovice,Vozabal,51,,normal,RSSSF
-1999-0094,Dynamo České Budějovice,Penner,69,,normal,RSSSF
-1999-0095,Drnovice,Tuma,37,,normal,RSSSF
-1999-0095,Drnovice,Tuma,77,,normal,RSSSF
-1999-0095,Drnovice,Valnoha,88,,normal,RSSSF
-1999-0096,Hradec Králové,Pitak,40,,normal,RSSSF
-1999-0096,Bohemians 1905,Jun,20,,normal,RSSSF
-1999-0096,Bohemians 1905,Jun,45,,normal,RSSSF
-1999-0097,Zbrojovka Brno,Marek,49,,contra,RSSSF
-1999-0098,Viktoria Žižkov,Kincl,9,,normal,RSSSF
-1999-0098,Viktoria Žižkov,Kincl,84,,normal,RSSSF
-1999-0098,Viktoria Žižkov,Pikl,31,,normal,RSSSF
-1999-0098,Opava,Onderka,58,,normal,RSSSF
-1999-0098,Opava,Nezmar,90,,normal,RSSSF
-1999-0099,Sigma Olomouc,S. Vlcek,41,,normal,RSSSF
-1999-0099,Sigma Olomouc,S. Vlcek,62,,normal,RSSSF
-1999-0099,Teplice,Bilek,9,,normal,RSSSF
-1999-0099,Teplice,Divecky,86,,normal,RSSSF
-1999-0100,Slavia Praga,Horvath,15,,normal,RSSSF
-1999-0100,Slavia Praga,Vagner,85,,normal,RSSSF
-1999-0100,Sparta Praga,P. Novotny,63,,normal,RSSSF
-1999-0101,Baník Ostrava,Lukes,24,,normal,RSSSF
-1999-0101,Baník Ostrava,Lukes,45,,normal,RSSSF
-1999-0101,Hradec Králové,P. Cerny,57,,normal,RSSSF
-1999-0101,Hradec Králové,Bouska,84,,normal,RSSSF
-1999-0102,Bohemians 1905,Zdrahal,4,,normal,RSSSF
-1999-0102,Bohemians 1905,Vasicek,90,,normal,RSSSF
-1999-0103,Slavia Praga,T. Dosek,34,,normal,RSSSF
-1999-0104,Jablonec,Holub,30,,normal,RSSSF
-1999-0104,Jablonec,Holub,86,,normal,RSSSF
-1999-0104,Jablonec,R. Necas,37,,normal,RSSSF
-1999-0105,Příbram,R. Cizek,39,,normal,RSSSF
-1999-0106,Sparta Praga,M. Baranek,11,,normal,RSSSF
-1999-0106,Sparta Praga,H. Siegl,28,,normal,RSSSF
-1999-0106,Sparta Praga,H. Siegl,41,,normal,RSSSF
-1999-0106,Sparta Praga,Lokvenc,51,,normal,RSSSF
-1999-0106,Sparta Praga,Bolf,86,,normal,RSSSF
-1999-0106,Sparta Praga,Fukal,90,,normal,RSSSF
-1999-0107,Teplice,Pavel Holomek,19,,normal,RSSSF
-1999-0107,Teplice,Pavel Holomek,49,,normal,RSSSF
-1999-0107,Drnovice,Tuma,68,,normal,RSSSF
-1999-0107,Drnovice,Holenak,80,,normal,RSSSF
-1999-0108,Zbrojovka Brno,P. Siegl,19,,normal,RSSSF
-1999-0108,Zbrojovka Brno,Svancara,28,,normal,RSSSF
-1999-0108,Zbrojovka Brno,Patrik Holomek,70,,normal,RSSSF
-1999-0109,Sigma Olomouc,S. Vlcek,73,,normal,RSSSF
-1999-0109,Dynamo České Budějovice,Obsitnik,3,,normal,RSSSF
-1999-0112,Hradec Králové,P. Cerny,68,,normal,RSSSF
-1999-0112,Příbram,Mynar,82,,normal,RSSSF
-1999-0113,Opava,Onderka,54,,normal,RSSSF
-1999-0113,Opava,Janousek,90,,normal,RSSSF
-1999-0114,Slovan Liberec,Lazzaro Liuni,40,,normal,RSSSF
-1999-0115,Viktoria Žižkov,Hromadko,35,,normal,RSSSF
-1999-0115,Viktoria Žižkov,Pikl,83,,normal,RSSSF
-1999-0115,Viktoria Žižkov,Straceny,88,,penalti,RSSSF
-1999-0115,Teplice,Verbir,19,,penalti,RSSSF
-1999-0116,Slavia Praga,T. Dosek,25,,normal,RSSSF
-1999-0116,Slavia Praga,T. Dosek,45,,normal,RSSSF
-1999-0116,Slavia Praga,Dostalek,64,,normal,RSSSF
-1999-0116,Zbrojovka Brno,Krivanek,23,,normal,RSSSF
-1999-0117,Slavia Praga,T. Dosek,23,,normal,RSSSF
-1999-0117,Slavia Praga,Zelenka,50,,normal,RSSSF
-1999-0118,Viktoria Žižkov,Kincl,27,,normal,RSSSF
-1999-0118,Viktoria Žižkov,Kincl,51,,normal,RSSSF
-1999-0118,Sparta Praga,Z. Svoboda,45,,penalti,RSSSF
-1999-0118,Sparta Praga,Lokvenc,70,,normal,RSSSF
-1999-0118,Sparta Praga,Lokvenc,87,,normal,RSSSF
-1999-0120,Drnovice,Tuma,12,,penalti,RSSSF
-1999-0120,Drnovice,Cupak,58,,normal,RSSSF
-1999-0121,Opava,Grussmann,50,,normal,RSSSF
-1999-0121,Teplice,Divecky,67,,normal,RSSSF
-1999-0122,Příbram,Seman,2,,normal,RSSSF
-1999-0122,Příbram,Masek,19,,normal,RSSSF
-1999-0122,Jablonec,Holub,25,,normal,RSSSF
-1999-0123,Sigma Olomouc,S. Vlcek,20,,normal,RSSSF
-1999-0123,Zbrojovka Brno,P. Siegl,65,,penalti,RSSSF
-1999-0124,Slovan Liberec,Lazzaro Liuni,26,,normal,RSSSF
-1999-0125,Slavia Praga,P. Vlcek,83,,normal,RSSSF
-1999-0127,Opava,Nezmar,5,,normal,RSSSF
-1999-0127,Opava,Nezmar,57,,normal,RSSSF
-1999-0127,Opava,Nezmar,69,,normal,RSSSF
-1999-0127,Slovan Liberec,Klago,20,,normal,RSSSF
-1999-0128,Baník Ostrava,Samec,63,,normal,RSSSF
-1999-0128,Baník Ostrava,Baros,90,,normal,RSSSF
+1999-0057,Slavia Praga,P. Vlcek,83,,normal,RSSSF
+1999-0058,Dynamo České Budějovice,Janda,82,,normal,RSSSF
+1999-0060,Opava,Nezmar,5,,normal,RSSSF
+1999-0060,Opava,Nezmar,57,,normal,RSSSF
+1999-0060,Opava,Nezmar,69,,normal,RSSSF
+1999-0060,Slovan Liberec,Klago,20,,normal,RSSSF
+1999-0061,Sigma Olomouc,Kotulek,9,,normal,RSSSF
+1999-0061,Sigma Olomouc,Kucera,77,,normal,RSSSF
+1999-0063,Baník Ostrava,Samec,63,,normal,RSSSF
+1999-0063,Baník Ostrava,Baros,90,,normal,RSSSF
+1999-0064,Viktoria Žižkov,Kincl,3,,normal,RSSSF
+1999-0064,Chmel Blšany,Sykora,5,,normal,RSSSF
+1999-0065,Sparta Praga,M. Baranek,33,,normal,RSSSF
+1999-0065,Sparta Praga,M. Baranek,89,,normal,RSSSF
+1999-0065,Sparta Praga,Jarosik,60,,normal,RSSSF
+1999-0066,Dynamo České Budějovice,Drahorad,76,,normal,RSSSF
+1999-0067,Chmel Blšany,Simak,9,,normal,RSSSF
+1999-0068,Hradec Králové,Pitak,38,,normal,RSSSF
+1999-0068,Hradec Králové,Homolac,72,,normal,RSSSF
+1999-0069,Sigma Olomouc,Mucha,17,,normal,RSSSF
+1999-0069,Drnovice,Muller,72,,normal,RSSSF
+1999-0069,Drnovice,Cupak,90,,normal,RSSSF
+1999-0070,Slavia Praga,Horvath,5,,normal,RSSSF
+1999-0070,Slavia Praga,Zelenka,13,,normal,RSSSF
+1999-0070,Slavia Praga,Ulich,22,,normal,RSSSF
+1999-0070,Viktoria Žižkov,Kincl,51,,normal,RSSSF
+1999-0073,Dynamo České Budějovice,Janda,15,,normal,RSSSF
+1999-0073,Dynamo České Budějovice,Fujdiar,71,,normal,RSSSF
+1999-0073,Baník Ostrava,Baros,20,,normal,RSSSF
+1999-0073,Baník Ostrava,Zurek,63,,normal,RSSSF
+1999-0074,Jablonec,Slezak,2,,normal,RSSSF
+1999-0074,Jablonec,Barteska,53,,normal,RSSSF
+1999-0074,Jablonec,Vejprava,86,,penalti,RSSSF
+1999-0074,Jablonec,Holub,90,,normal,RSSSF
+1999-0074,Chmel Blšany,Simak,44,,normal,RSSSF
+1999-0074,Chmel Blšany,Smarda,62,,penalti,RSSSF
+1999-0076,Příbram,Seman,51,,normal,RSSSF
+1999-0076,Drnovice,Formanek,14,,normal,RSSSF
+1999-0077,Sparta Praga,Obajdin,25,,normal,RSSSF
+1999-0077,Sparta Praga,M. Baranek,45,,normal,RSSSF
+1999-0077,Sparta Praga,Fukal,61,,normal,RSSSF
+1999-0077,Hradec Králové,Kraus,59,,normal,RSSSF
+1999-0078,Teplice,Jindracek,86,,normal,RSSSF
+1999-0079,Viktoria Žižkov,Kincl,23,,normal,RSSSF
+1999-0079,Viktoria Žižkov,Kincl,24,,normal,RSSSF
+1999-0079,Viktoria Žižkov,Kincl,67,,normal,RSSSF
+1999-0079,Sigma Olomouc,Mucha,12,,normal,RSSSF
+1999-0079,Sigma Olomouc,Fabus,15,,normal,RSSSF
+1999-0079,Sigma Olomouc,Kovar,40,,penalti,RSSSF
+1999-0080,Zbrojovka Brno,Marosi,5,,penalti,RSSSF
+1999-0080,Bohemians 1905,Zdrahal,90,,normal,RSSSF
+1999-0081,Baník Ostrava,Licka,3,,normal,RSSSF
+1999-0082,Slovan Liberec,Lazzaro Liuni,49,,normal,RSSSF
+1999-0082,Sparta Praga,Obajdin,31,,normal,RSSSF
+1999-0082,Sparta Praga,Fukal,90,,normal,RSSSF
+1999-0083,Bohemians 1905,Zdrahal,23,,normal,RSSSF
+1999-0083,Bohemians 1905,Novak,28,,normal,RSSSF
+1999-0084,Drnovice,E. Brabec,73,,normal,RSSSF
+1999-0085,Hradec Králové,Bouska,88,,normal,RSSSF
+1999-0086,Sigma Olomouc,Mucha,1,,normal,RSSSF
+1999-0086,Sigma Olomouc,Barborik,47,,normal,RSSSF
+1999-0086,Opava,Stefka,28,,normal,RSSSF
+1999-0087,Teplice,Verbir,14,,normal,RSSSF
+1999-0087,Teplice,Verbir,90,,normal,RSSSF
+1999-0088,Slavia Praga,T. Dosek,38,,normal,RSSSF
+1999-0088,Slavia Praga,Skala,43,,normal,RSSSF
+1999-0088,Slavia Praga,Luk. Dosek,61,,normal,RSSSF
+1999-0088,Slavia Praga,R. Cerny,88,,penalti,RSSSF
+1999-0089,Zbrojovka Brno,Kocman,87,,normal,RSSSF
+1999-0089,Hradec Králové,P. Cerny,64,,normal,RSSSF
+1999-0089,Hradec Králové,Kraus,67,,normal,RSSSF
+1999-0091,Slovan Liberec,Michalik,66,,normal,RSSSF
+1999-0093,Opava,Kolinek,48,,normal,RSSSF
+1999-0093,Opava,Onderka,65,,normal,RSSSF
+1999-0094,Příbram,Mynar,6,,normal,RSSSF
+1999-0094,Příbram,Mynar,63,,normal,RSSSF
+1999-0094,Příbram,Jarolim,45,,normal,RSSSF
+1999-0094,Příbram,Kulic,67,,normal,RSSSF
+1999-0094,Příbram,Podzemsky,82,,penalti,RSSSF
+1999-0094,Viktoria Žižkov,Kincl,29,,normal,RSSSF
+1999-0094,Viktoria Žižkov,Kincl,49,,normal,RSSSF
+1999-0095,Sparta Praga,Labant,13,,penalti,RSSSF
+1999-0095,Sparta Praga,Obajdin,26,,normal,RSSSF
+1999-0095,Sparta Praga,M. Baranek,70,,normal,RSSSF
+1999-0095,Chmel Blšany,Lib. Dosek,77,,normal,RSSSF
+1999-0096,Teplice,Verbir,35,,penalti,RSSSF
+1999-0096,Slavia Praga,Horvath,47,,penalti,RSSSF
+1999-0097,Baník Ostrava,P. Vesely,56,,normal,RSSSF
+1999-0097,Baník Ostrava,Slachta,74,,normal,RSSSF
+1999-0098,Chmel Blšany,Lib. Dosek,27,,normal,RSSSF
+1999-0098,Chmel Blšany,Smarda,42,,penalti,RSSSF
+1999-0098,Chmel Blšany,M. Pospisil,57,,normal,RSSSF
+1999-0098,Dynamo České Budějovice,Vozabal,51,,normal,RSSSF
+1999-0098,Dynamo České Budějovice,Penner,69,,normal,RSSSF
+1999-0099,Drnovice,Tuma,37,,normal,RSSSF
+1999-0099,Drnovice,Tuma,77,,normal,RSSSF
+1999-0099,Drnovice,Valnoha,88,,normal,RSSSF
+1999-0100,Hradec Králové,Pitak,40,,normal,RSSSF
+1999-0100,Bohemians 1905,Jun,20,,normal,RSSSF
+1999-0100,Bohemians 1905,Jun,45,,normal,RSSSF
+1999-0101,Zbrojovka Brno,Marek,49,,contra,RSSSF
+1999-0102,Viktoria Žižkov,Kincl,9,,normal,RSSSF
+1999-0102,Viktoria Žižkov,Kincl,84,,normal,RSSSF
+1999-0102,Viktoria Žižkov,Pikl,31,,normal,RSSSF
+1999-0102,Opava,Onderka,58,,normal,RSSSF
+1999-0102,Opava,Nezmar,90,,normal,RSSSF
+1999-0103,Sigma Olomouc,S. Vlcek,41,,normal,RSSSF
+1999-0103,Sigma Olomouc,S. Vlcek,62,,normal,RSSSF
+1999-0103,Teplice,Bilek,9,,normal,RSSSF
+1999-0103,Teplice,Divecky,86,,normal,RSSSF
+1999-0104,Slavia Praga,Horvath,15,,normal,RSSSF
+1999-0104,Slavia Praga,Vagner,85,,normal,RSSSF
+1999-0104,Sparta Praga,P. Novotny,63,,normal,RSSSF
+1999-0105,Baník Ostrava,Lukes,24,,normal,RSSSF
+1999-0105,Baník Ostrava,Lukes,45,,normal,RSSSF
+1999-0105,Hradec Králové,P. Cerny,57,,normal,RSSSF
+1999-0105,Hradec Králové,Bouska,84,,normal,RSSSF
+1999-0106,Bohemians 1905,Zdrahal,4,,normal,RSSSF
+1999-0106,Bohemians 1905,Vasicek,90,,normal,RSSSF
+1999-0107,Slavia Praga,T. Dosek,34,,normal,RSSSF
+1999-0108,Jablonec,Holub,30,,normal,RSSSF
+1999-0108,Jablonec,Holub,86,,normal,RSSSF
+1999-0108,Jablonec,R. Necas,37,,normal,RSSSF
+1999-0109,Příbram,R. Cizek,39,,normal,RSSSF
+1999-0110,Sparta Praga,M. Baranek,11,,normal,RSSSF
+1999-0110,Sparta Praga,H. Siegl,28,,normal,RSSSF
+1999-0110,Sparta Praga,H. Siegl,41,,normal,RSSSF
+1999-0110,Sparta Praga,Lokvenc,51,,normal,RSSSF
+1999-0110,Sparta Praga,Bolf,86,,normal,RSSSF
+1999-0110,Sparta Praga,Fukal,90,,normal,RSSSF
+1999-0111,Teplice,Pavel Holomek,19,,normal,RSSSF
+1999-0111,Teplice,Pavel Holomek,49,,normal,RSSSF
+1999-0111,Drnovice,Tuma,68,,normal,RSSSF
+1999-0111,Drnovice,Holenak,80,,normal,RSSSF
+1999-0112,Zbrojovka Brno,P. Siegl,19,,normal,RSSSF
+1999-0112,Zbrojovka Brno,Svancara,28,,normal,RSSSF
+1999-0112,Zbrojovka Brno,Patrik Holomek,70,,normal,RSSSF
+1999-0113,Sigma Olomouc,S. Vlcek,73,,normal,RSSSF
+1999-0113,Dynamo České Budějovice,Obsitnik,3,,normal,RSSSF
+1999-0114,Chmel Blšany,Gedeon,57,,normal,RSSSF
+1999-0115,Sparta Praga,Lokvenc,33,,normal,RSSSF
+1999-0116,Hradec Králové,P. Cerny,68,,normal,RSSSF
+1999-0116,Příbram,Mynar,82,,normal,RSSSF
+1999-0117,Opava,Onderka,54,,normal,RSSSF
+1999-0117,Opava,Janousek,90,,normal,RSSSF
+1999-0118,Slovan Liberec,Lazzaro Liuni,40,,normal,RSSSF
+1999-0119,Viktoria Žižkov,Hromadko,35,,normal,RSSSF
+1999-0119,Viktoria Žižkov,Pikl,83,,normal,RSSSF
+1999-0119,Viktoria Žižkov,Straceny,88,,penalti,RSSSF
+1999-0119,Teplice,Verbir,19,,penalti,RSSSF
+1999-0120,Slavia Praga,T. Dosek,25,,normal,RSSSF
+1999-0120,Slavia Praga,T. Dosek,45,,normal,RSSSF
+1999-0120,Slavia Praga,Dostalek,64,,normal,RSSSF
+1999-0120,Zbrojovka Brno,Krivanek,23,,normal,RSSSF
+1999-0121,Slavia Praga,T. Dosek,23,,normal,RSSSF
+1999-0121,Slavia Praga,Zelenka,50,,normal,RSSSF
+1999-0122,Viktoria Žižkov,Kincl,27,,normal,RSSSF
+1999-0122,Viktoria Žižkov,Kincl,51,,normal,RSSSF
+1999-0122,Sparta Praga,Z. Svoboda,45,,penalti,RSSSF
+1999-0122,Sparta Praga,Lokvenc,70,,normal,RSSSF
+1999-0122,Sparta Praga,Lokvenc,87,,normal,RSSSF
+1999-0123,Chmel Blšany,Gedeon,34,,normal,RSSSF
+1999-0124,Drnovice,Tuma,12,,penalti,RSSSF
+1999-0124,Drnovice,Cupak,58,,normal,RSSSF
+1999-0125,Opava,Grussmann,50,,normal,RSSSF
+1999-0125,Teplice,Divecky,67,,normal,RSSSF
+1999-0126,Příbram,Seman,2,,normal,RSSSF
+1999-0126,Příbram,Masek,19,,normal,RSSSF
+1999-0126,Jablonec,Holub,25,,normal,RSSSF
+1999-0127,Sigma Olomouc,S. Vlcek,20,,normal,RSSSF
+1999-0127,Zbrojovka Brno,P. Siegl,65,,penalti,RSSSF
+1999-0128,Slovan Liberec,Lazzaro Liuni,26,,normal,RSSSF
 1999-0129,Baník Ostrava,Marek Postulka,58,,normal,RSSSF
 1999-0129,Slavia Praga,T. Dosek,18,,normal,RSSSF
 1999-0129,Slavia Praga,Ulich,35,,normal,RSSSF
@@ -869,6 +910,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0138,Slavia Praga,Kuchar,50,,normal,RSSSF
 1999-0138,Slavia Praga,I. Svoboda,75,,normal,RSSSF
 1999-0138,Slavia Praga,Horvath,82,,normal,RSSSF
+1999-0139,Chmel Blšany,Hogen,27,,normal,RSSSF
 1999-0140,Sparta Praga,Hapal,40,,penalti,RSSSF
 1999-0140,Sparta Praga,Lokvenc,82,,normal,RSSSF
 1999-0141,Opava,Kanik,15,,contra,RSSSF
@@ -884,37 +926,41 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0143,Sigma Olomouc,Urbanek,50,,normal,RSSSF
 1999-0143,Sigma Olomouc,Heinz,67,,normal,RSSSF
 1999-0143,Baník Ostrava,Jankulovski,90,,penalti,RSSSF
-1999-0146,Baník Ostrava,Jankulovski,14,,normal,RSSSF
-1999-0146,Baník Ostrava,Jankulovski,85,,normal,RSSSF
-1999-0146,Baník Ostrava,Cap,22,,normal,RSSSF
-1999-0146,Drnovice,Cervenka,27,,normal,RSSSF
-1999-0147,Sparta Praga,M. Baranek,1,,normal,RSSSF
-1999-0147,Sparta Praga,M. Baranek,9,,normal,RSSSF
-1999-0147,Sparta Praga,Fukal,90,,normal,RSSSF
-1999-0147,Teplice,Verbir,76,,normal,RSSSF
-1999-0147,Teplice,Pavel Holomek,80,,normal,RSSSF
+1999-0144,Viktoria Žižkov,Buryan,33,,normal,RSSSF
+1999-0145,Bohemians 1905,Snajdr,18,,normal,RSSSF
+1999-0146,Slavia Praga,Horvath,90,,normal,RSSSF
+1999-0147,Baník Ostrava,Jankulovski,14,,normal,RSSSF
+1999-0147,Baník Ostrava,Jankulovski,85,,normal,RSSSF
+1999-0147,Baník Ostrava,Cap,22,,normal,RSSSF
+1999-0147,Drnovice,Cervenka,27,,normal,RSSSF
+1999-0148,Sparta Praga,M. Baranek,1,,normal,RSSSF
+1999-0148,Sparta Praga,M. Baranek,9,,normal,RSSSF
+1999-0148,Sparta Praga,Fukal,90,,normal,RSSSF
+1999-0148,Teplice,Verbir,76,,normal,RSSSF
+1999-0148,Teplice,Pavel Holomek,80,,normal,RSSSF
 1999-0149,Chmel Blšany,Tichota,31,,normal,RSSSF
 1999-0149,Chmel Blšany,M. Pospisil,44,,normal,RSSSF
 1999-0149,Příbram,R. Cizek,85,,normal,RSSSF
 1999-0150,Dynamo České Budějovice,Janda,52,,normal,RSSSF
 1999-0150,Dynamo České Budějovice,Janda,75,,normal,RSSSF
 1999-0152,Zbrojovka Brno,Lib. Dosek,70,,normal,RSSSF
+1999-0153,Drnovice,Tuma,32,,normal,RSSSF
 1999-0156,Příbram,Kulic,74,,normal,RSSSF
 1999-0156,Sparta Praga,Z. Svoboda,45,,normal,RSSSF
 1999-0156,Sparta Praga,Lokvenc,80,,normal,RSSSF
 1999-0156,Sparta Praga,Lokvenc,90,,normal,RSSSF
-1999-0157,Slavia Praga,Zelenka,6,,normal,RSSSF
-1999-0157,Slavia Praga,Dostalek,67,,normal,RSSSF
-1999-0157,Chmel Blšany,Hogen,81,,normal,RSSSF
-1999-0158,Teplice,Divecky,4,,normal,RSSSF
-1999-0158,Teplice,P. Brabec,64,,normal,RSSSF
-1999-0158,Teplice,Tesarik,69,,normal,RSSSF
-1999-0159,Viktoria Žižkov,Straceny,48,,normal,RSSSF
-1999-0159,Viktoria Žižkov,Pikl,73,,normal,RSSSF
-1999-0159,Viktoria Žižkov,Kincl,90,,normal,RSSSF
-1999-0159,Baník Ostrava,Kisa,23,,normal,RSSSF
-1999-0160,Sigma Olomouc,S. Vlcek,63,,normal,RSSSF
-1999-0160,Slovan Liberec,Lazzaro Liuni,45,,normal,RSSSF
+1999-0157,Sigma Olomouc,S. Vlcek,63,,normal,RSSSF
+1999-0157,Slovan Liberec,Lazzaro Liuni,45,,normal,RSSSF
+1999-0158,Slavia Praga,Zelenka,6,,normal,RSSSF
+1999-0158,Slavia Praga,Dostalek,67,,normal,RSSSF
+1999-0158,Chmel Blšany,Hogen,81,,normal,RSSSF
+1999-0159,Teplice,Divecky,4,,normal,RSSSF
+1999-0159,Teplice,P. Brabec,64,,normal,RSSSF
+1999-0159,Teplice,Tesarik,69,,normal,RSSSF
+1999-0160,Viktoria Žižkov,Straceny,48,,normal,RSSSF
+1999-0160,Viktoria Žižkov,Pikl,73,,normal,RSSSF
+1999-0160,Viktoria Žižkov,Kincl,90,,normal,RSSSF
+1999-0160,Baník Ostrava,Kisa,23,,normal,RSSSF
 1999-0161,Baník Ostrava,Cap,41,,normal,RSSSF
 1999-0161,Baník Ostrava,Cap,90,,normal,RSSSF
 1999-0161,Opava,Onderka,37,,normal,RSSSF
@@ -926,6 +972,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0162,Sparta Praga,Lokvenc,79,,normal,RSSSF
 1999-0163,Bohemians 1905,Zdrahal,12,,normal,RSSSF
 1999-0163,Bohemians 1905,Vomacka,78,,normal,RSSSF
+1999-0164,Chmel Blšany,Velkoborsky,21,,normal,RSSSF
 1999-0167,Zbrojovka Brno,Kocman,8,,normal,RSSSF
 1999-0167,Zbrojovka Brno,Svancara,44,,normal,RSSSF
 1999-0167,Teplice,Divecky,58,,normal,RSSSF
@@ -960,10 +1007,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0183,Slavia Praga,Ulich,21,,normal,RSSSF
 1999-0183,Slavia Praga,Zelenka,82,,normal,RSSSF
 1999-0183,Drnovice,Cupak,27,,normal,RSSSF
+1999-0184,Slovan Liberec,Stajner,51,,normal,RSSSF
 1999-0185,Viktoria Žižkov,Sabou,37,,normal,RSSSF
 1999-0185,Viktoria Žižkov,Straceny,72,,normal,RSSSF
 1999-0185,Viktoria Žižkov,Pikl,80,,normal,RSSSF
 1999-0185,Slavia Praga,Horvath,57,,normal,RSSSF
+1999-0186,Drnovice,Tuma,16,,normal,RSSSF
 1999-0187,Dynamo České Budějovice,Pejsa,52,,normal,RSSSF
 1999-0187,Bohemians 1905,Klago,66,,normal,RSSSF
 1999-0187,Bohemians 1905,Klago,76,,normal,RSSSF
@@ -1035,6 +1084,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0218,Sparta Praga,J. Novotny,66,,normal,RSSSF
 1999-0218,Slavia Praga,Dostalek,19,,normal,RSSSF
 1999-0219,Bohemians 1905,M. Petrous,84,,normal,RSSSF
+1999-0220,Jablonec,Jirousek,83,,normal,RSSSF
+1999-0221,Viktoria Žižkov,Kincl,35,,normal,RSSSF
 1999-0222,Příbram,Seman,75,,normal,RSSSF
 1999-0222,Příbram,Otepka,77,,normal,RSSSF
 1999-0223,Teplice,Verbir,11,,penalti,RSSSF
@@ -1050,6 +1101,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0227,Baník Ostrava,Jankulovski,25,,normal,RSSSF
 1999-0227,Baník Ostrava,Samec,45,,normal,RSSSF
 1999-0227,Baník Ostrava,Baros,49,,normal,RSSSF
+1999-0228,Příbram,Kulic,18,,normal,RSSSF
 1999-0229,Sigma Olomouc,Kovar,47,,normal,RSSSF
 1999-0229,Sparta Praga,M. Baranek,57,,normal,RSSSF
 1999-0230,Slavia Praga,Ulich,34,,normal,RSSSF
@@ -1071,6 +1123,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0236,Jablonec,Skuhravy,32,,penalti,RSSSF
 1999-0236,Jablonec,Kordule,54,,normal,RSSSF
 1999-0236,Jablonec,Papousek,85,,normal,RSSSF
+1999-0237,Příbram,Kulic,69,,normal,RSSSF
 1999-0238,Sparta Praga,H. Siegl,47,,normal,RSSSF
 1999-0238,Sparta Praga,H. Siegl,77,,normal,RSSSF
 1999-0238,Sparta Praga,Lokvenc,57,,normal,RSSSF
@@ -1110,417 +1163,434 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0011,Slavia Praga,Luk. Dosek,66,,normal,RSSSF
 2000-0011,Slavia Praga,Sedlacek,90,,normal,RSSSF
 2000-0011,Viktoria Plzeň,Kastak,7,,normal,RSSSF
-2000-0013,Jablonec,Skuhravy,12,,normal,RSSSF
-2000-0013,Slovan Liberec,Michalik,5,,normal,RSSSF
-2000-0013,Slovan Liberec,Liuni,73,,normal,RSSSF
-2000-0013,Slovan Liberec,Liuni,90,,normal,RSSSF
-2000-0015,Viktoria Žižkov,Mikulik,40,,normal,RSSSF
-2000-0015,Baník Ostrava,Palenik,6,,normal,RSSSF
-2000-0015,Baník Ostrava,Nemeth,76,,normal,RSSSF
-2000-0016,Slovan Liberec,Stajner,31,,normal,RSSSF
-2000-0016,Slovan Liberec,Stajner,60,,normal,RSSSF
-2000-0017,Baník Ostrava,Baros,7,,normal,RSSSF
-2000-0017,Jablonec,Lukas,55,,normal,RSSSF
-2000-0018,Sigma Olomouc,Zdrahal,34,,normal,RSSSF
-2000-0018,Sigma Olomouc,Hapal,74,,normal,RSSSF
-2000-0018,Sigma Olomouc,Kobylik,90,,normal,RSSSF
-2000-0018,Příbram,Kulic,60,,normal,RSSSF
-2000-0018,Příbram,Otepka,78,,normal,RSSSF
-2000-0021,Teplice,Holomek,60,,normal,RSSSF
-2000-0021,Zbrojovka Brno,P. Siegl,55,,normal,RSSSF
-2000-0022,Bohemians 1905,Cincala,45,,normal,RSSSF
-2000-0022,Slavia Praga,T. Dosek,36,,normal,RSSSF
-2000-0023,Viktoria Plzeň,Kraus,8,,normal,RSSSF
-2000-0023,Viktoria Plzeň,Kraus,86,,normal,RSSSF
-2000-0023,Drnovice,Tuma,90,,normal,RSSSF
-2000-0025,Slovácko,Nemcicky,44,,normal,RSSSF
-2000-0025,Slovácko,Kowalik,46,,normal,RSSSF
-2000-0025,Slovácko,Kowalik,53,,normal,RSSSF
-2000-0025,Slovácko,Kowalik,68,,normal,RSSSF
-2000-0025,Slovácko,Malar,70,,normal,RSSSF
-2000-0026,Sigma Olomouc,Vlcek,42,,normal,RSSSF
-2000-0026,Sigma Olomouc,Kobylik,90,,normal,RSSSF
-2000-0027,Sparta Praga,Obajdin,18,,normal,RSSSF
-2000-0027,Sparta Praga,J. Novotny,46,,normal,RSSSF
-2000-0027,Sparta Praga,Kincl,83,,normal,RSSSF
-2000-0028,Chmel Blšany,Sykora,60,,normal,RSSSF
-2000-0028,Příbram,Kucera,28,,normal,RSSSF
-2000-0029,Drnovice,Tuma,34,,normal,RSSSF
-2000-0029,Drnovice,Ujlaky,90,,normal,RSSSF
-2000-0029,Bohemians 1905,Janacek,85,,normal,RSSSF
-2000-0031,Viktoria Žižkov,Smarda,63,,normal,RSSSF
-2000-0031,Viktoria Žižkov,Chihuri,71,,normal,RSSSF
-2000-0031,Teplice,Kolomaznik,35,,normal,RSSSF
-2000-0032,Baník Ostrava,Licka,9,,normal,RSSSF
-2000-0032,Slavia Praga,Ulich,33,,normal,RSSSF
-2000-0032,Slavia Praga,Ulich,65,,normal,RSSSF
-2000-0032,Slavia Praga,Dostalek,63,,normal,RSSSF
-2000-0033,Bohemians 1905,Hartig,43,,normal,RSSSF
-2000-0033,Slovácko,Malar,19,,normal,RSSSF
-2000-0034,Příbram,Zustak,27,,normal,RSSSF
-2000-0034,Příbram,R. Novak,35,,normal,RSSSF
-2000-0034,Příbram,Kucera,78,,normal,RSSSF
-2000-0035,Sigma Olomouc,Hapal,26,,normal,RSSSF
-2000-0035,Sigma Olomouc,Hapal,35,,normal,RSSSF
-2000-0035,Sigma Olomouc,Urbanek,41,,normal,RSSSF
-2000-0035,Sigma Olomouc,Vlcek,90,,normal,RSSSF
-2000-0035,Viktoria Žižkov,Straceny,90,,normal,RSSSF
-2000-0036,Sparta Praga,J. Novotny,3,,normal,RSSSF
-2000-0036,Sparta Praga,J. Novotny,78,,normal,RSSSF
-2000-0036,Sparta Praga,Jarosik,9,,normal,RSSSF
-2000-0036,Sparta Praga,P. Novotny,42,,normal,RSSSF
-2000-0036,Sparta Praga,Bolf,69,,normal,RSSSF
-2000-0036,Dynamo České Budějovice,J. Pospisil,68,,normal,RSSSF
-2000-0037,Teplice,Fousek,48,,normal,RSSSF
-2000-0037,Teplice,M. Rada,70,,normal,RSSSF
-2000-0037,Jablonec,Weber,15,,normal,RSSSF
-2000-0038,Viktoria Plzeň,Pechoucek,17,,normal,RSSSF
-2000-0038,Chmel Blšany,Gedeon,64,,normal,RSSSF
-2000-0039,Slovan Liberec,Stajner,44,,normal,RSSSF
-2000-0039,Slovan Liberec,Liuni,80,,normal,RSSSF
-2000-0040,Drnovice,Cupak,17,,normal,RSSSF
-2000-0040,Drnovice,Tuma,30,,normal,RSSSF
-2000-0040,Drnovice,Cervenka,59,,normal,RSSSF
-2000-0041,Jablonec,Vodehnal,45,,normal,RSSSF
-2000-0041,Jablonec,Holub,60,,normal,RSSSF
-2000-0041,Sigma Olomouc,Konig,68,,normal,RSSSF
-2000-0042,Slovácko,Kowalik,44,,normal,RSSSF
-2000-0042,Slovácko,Kowalik,60,,normal,RSSSF
-2000-0042,Slovan Liberec,Liuni,42,,normal,RSSSF
-2000-0042,Slovan Liberec,Neumann,80,,normal,RSSSF
-2000-0043,Viktoria Plzeň,Mraz,53,,normal,RSSSF
-2000-0043,Bohemians 1905,Cincala,67,,normal,RSSSF
-2000-0044,Viktoria Žižkov,Chihuri,33,,normal,RSSSF
-2000-0044,Viktoria Žižkov,M. Pospisil,64,,normal,RSSSF
-2000-0044,Příbram,R. Novak,75,,normal,RSSSF
-2000-0046,Bohemians 1905,Cincala,49,,normal,RSSSF
-2000-0046,Bohemians 1905,Navrat,64,,normal,RSSSF
-2000-0046,Bohemians 1905,Kulig,76,,penalti,RSSSF
-2000-0046,Bohemians 1905,M. Petrous,85,,penalti,RSSSF
-2000-0047,Příbram,R. Novak,60,,normal,RSSSF
-2000-0048,Slovan Liberec,Michalik,4,,normal,RSSSF
-2000-0048,Slovan Liberec,Michalik,58,,normal,RSSSF
-2000-0049,Sparta Praga,Formanek,11,,normal,RSSSF
-2000-0049,Sparta Praga,Kincl,19,,normal,RSSSF
-2000-0049,Sparta Praga,Kincl,71,,normal,RSSSF
-2000-0050,Drnovice,Tuma,45,,normal,RSSSF
-2000-0050,Drnovice,Cervenka,46,,normal,RSSSF
-2000-0050,Drnovice,Holenak,90,,normal,RSSSF
-2000-0050,Teplice,Vagner,53,,normal,RSSSF
-2000-0053,Viktoria Plzeň,I. Svoboda,52,,normal,RSSSF
-2000-0053,Baník Ostrava,Licka,88,,penalti,RSSSF
-2000-0054,Sigma Olomouc,Mucha,13,,normal,RSSSF
-2000-0054,Sigma Olomouc,Kobylik,53,,normal,RSSSF
-2000-0055,Baník Ostrava,Kisa,90,,normal,RSSSF
-2000-0055,Bohemians 1905,Matuzsny,85,,normal,RSSSF
-2000-0056,Příbram,R. Novak,70,,normal,RSSSF
-2000-0056,Příbram,R. Novak,78,,normal,RSSSF
-2000-0056,Slavia Praga,Kuka,39,,normal,RSSSF
-2000-0057,Sparta Praga,Jarosik,12,,normal,RSSSF
-2000-0057,Sparta Praga,Jarosik,34,,normal,RSSSF
-2000-0057,Sparta Praga,Mynar,19,,normal,RSSSF
-2000-0057,Sparta Praga,Sionko,32,,normal,RSSSF
-2000-0057,Sparta Praga,Sionko,73,,normal,RSSSF
-2000-0057,Viktoria Plzeň,Kozisek,30,,normal,RSSSF
-2000-0058,Teplice,Semenik,29,,normal,RSSSF
-2000-0058,Teplice,Verbir,70,,penalti,RSSSF
-2000-0058,Slovácko,Kowalik,41,,normal,RSSSF
-2000-0059,Viktoria Žižkov,Sebesta,6,,normal,RSSSF
-2000-0059,Viktoria Žižkov,Straceny,33,,normal,RSSSF
-2000-0059,Jablonec,Barteska,38,,normal,RSSSF
-2000-0059,Jablonec,Chaloupka,45,,normal,RSSSF
-2000-0060,Zbrojovka Brno,Krivanek,30,,normal,RSSSF
-2000-0060,Zbrojovka Brno,Pacanda,60,,normal,RSSSF
-2000-0060,Zbrojovka Brno,Polak,64,,normal,RSSSF
-2000-0061,Slovan Liberec,Michalik,3,,normal,RSSSF
-2000-0061,Slovan Liberec,Jun,59,,normal,RSSSF
-2000-0062,Dynamo České Budějovice,Vacha,13,,normal,RSSSF
-2000-0062,Dynamo České Budějovice,Klinka,27,,normal,RSSSF
-2000-0062,Viktoria Žižkov,Sebesta,45,,normal,RSSSF
-2000-0062,Viktoria Žižkov,Janousek,66,,normal,RSSSF
-2000-0063,Bohemians 1905,Kisel,20,,normal,RSSSF
-2000-0063,Bohemians 1905,Balaz,28,,normal,RSSSF
-2000-0063,Bohemians 1905,Balaz,89,,normal,RSSSF
-2000-0063,Bohemians 1905,Bolf,60,,contra,RSSSF
-2000-0063,Sparta Praga,Mynar,25,,normal,RSSSF
-2000-0063,Sparta Praga,Obajdin,43,,normal,RSSSF
-2000-0064,Slavia Praga,T. Dosek,40,,normal,RSSSF
-2000-0064,Slavia Praga,Ulich,64,,normal,RSSSF
-2000-0064,Zbrojovka Brno,Krsko,68,,normal,RSSSF
-2000-0065,Chmel Blšany,Selinka,16,,normal,RSSSF
-2000-0065,Chmel Blšany,Devaty,39,,normal,RSSSF
-2000-0065,Chmel Blšany,Devaty,48,,normal,RSSSF
-2000-0065,Chmel Blšany,Vachousek,61,,normal,RSSSF
-2000-0067,Slovan Liberec,Nezmar,59,,normal,RSSSF
-2000-0067,Slovan Liberec,Nezmar,81,,normal,RSSSF
-2000-0067,Slovan Liberec,Kozuch,83,,normal,RSSSF
-2000-0068,Slovácko,Kowalik,59,,normal,RSSSF
-2000-0068,Slovácko,Malar,74,,normal,RSSSF
-2000-0068,Slovácko,Blaha,82,,normal,RSSSF
-2000-0068,Sigma Olomouc,Hapal,6,,normal,RSSSF
-2000-0069,Teplice,Frydek,32,,normal,RSSSF
-2000-0069,Teplice,Fousek,74,,normal,RSSSF
-2000-0070,Dynamo České Budějovice,Vacha,70,,normal,RSSSF
-2000-0070,Dynamo České Budějovice,Fujdiar,86,,normal,RSSSF
-2000-0070,Teplice,Fousek,45,,normal,RSSSF
-2000-0070,Teplice,Semenik,56,,normal,RSSSF
-2000-0071,Viktoria Žižkov,Chihuri,23,,normal,RSSSF
-2000-0071,Slavia Praga,Kuka,17,,normal,RSSSF
-2000-0071,Slavia Praga,Ulich,37,,normal,RSSSF
-2000-0072,Sparta Praga,Rosicky,8,,normal,RSSSF
-2000-0072,Sparta Praga,Rosicky,87,,normal,RSSSF
-2000-0072,Sparta Praga,Kincl,21,,normal,RSSSF
-2000-0072,Sparta Praga,Bolf,90,,normal,RSSSF
-2000-0072,Slovan Liberec,Stajner,43,,normal,RSSSF
-2000-0073,Baník Ostrava,Nemeth,50,,normal,RSSSF
-2000-0073,Chmel Blšany,Vachousek,32,,normal,RSSSF
-2000-0074,Jablonec,Cizek,40,,normal,RSSSF
-2000-0074,Dynamo České Budějovice,Pejsa,73,,normal,RSSSF
-2000-0075,Příbram,Kulic,43,,normal,RSSSF
-2000-0075,Příbram,Kulic,48,,normal,RSSSF
-2000-0075,Příbram,Jarolim,51,,normal,RSSSF
-2000-0075,Příbram,Zustak,89,,normal,RSSSF
-2000-0075,Slovácko,Lysacek,69,,normal,RSSSF
-2000-0076,Sigma Olomouc,Hapal,15,,normal,RSSSF
-2000-0076,Sigma Olomouc,Kucera,19,,normal,RSSSF
-2000-0076,Sigma Olomouc,Urbanek,52,,normal,RSSSF
-2000-0076,Sigma Olomouc,Vlcek,55,,normal,RSSSF
-2000-0077,Teplice,Vorisek,39,,normal,RSSSF
-2000-0077,Teplice,Verbir,59,,normal,RSSSF
-2000-0077,Teplice,Kolomaznik,80,,normal,RSSSF
-2000-0079,Bohemians 1905,Hartig,26,,normal,RSSSF
-2000-0079,Bohemians 1905,Dolezal,90,,normal,RSSSF
-2000-0079,Sigma Olomouc,Vlcek,43,,normal,RSSSF
-2000-0079,Sigma Olomouc,Hapal,87,,normal,RSSSF
-2000-0080,Baník Ostrava,Baros,90,,normal,RSSSF
-2000-0080,Sparta Praga,Labant,38,,normal,RSSSF
-2000-0080,Sparta Praga,Jarosik,43,,normal,RSSSF
-2000-0080,Sparta Praga,Obajdin,49,,normal,RSSSF
-2000-0080,Sparta Praga,J. Novotny,84,,normal,RSSSF
-2000-0080,Sparta Praga,Siegl,90,,normal,RSSSF
-2000-0081,Chmel Blšany,Selicha,3,,normal,RSSSF
-2000-0081,Chmel Blšany,P. Penicka,78,,contra,RSSSF
-2000-0081,Chmel Blšany,Velkoborsky,86,,normal,RSSSF
-2000-0081,Dynamo České Budějovice,Janda,88,,normal,RSSSF
-2000-0082,Drnovice,Tuma,30,,normal,RSSSF
-2000-0082,Drnovice,Holenak,38,,normal,RSSSF
-2000-0082,Viktoria Žižkov,Kadlec,1,,contra,RSSSF
-2000-0082,Viktoria Žižkov,Pikl,76,,normal,RSSSF
-2000-0084,Slovácko,Kowalik,63,,normal,RSSSF
-2000-0084,Slovácko,Malar,73,,normal,RSSSF
-2000-0084,Zbrojovka Brno,Lib. Dosek,49,,normal,RSSSF
-2000-0085,Viktoria Plzeň,Svoboda,12,,normal,RSSSF
-2000-0085,Příbram,Kucera,13,,normal,RSSSF
-2000-0086,Teplice,Kolomaznik,63,,normal,RSSSF
-2000-0086,Teplice,Kolomaznik,76,,normal,RSSSF
-2000-0086,Teplice,Fousek,88,,normal,RSSSF
-2000-0088,Jablonec,Holub,12,,normal,RSSSF
-2000-0088,Jablonec,Holub,79,,penalti,RSSSF
-2000-0088,Zbrojovka Brno,Krap,22,,normal,RSSSF
-2000-0090,Dynamo České Budějovice,Janda,8,,normal,RSSSF
-2000-0090,Dynamo České Budějovice,Janda,39,,normal,RSSSF
-2000-0090,Dynamo České Budějovice,Vacha,14,,normal,RSSSF
-2000-0090,Slavia Praga,Luk. Dosek,26,,normal,RSSSF
-2000-0090,Slavia Praga,Svancara,53,,normal,RSSSF
-2000-0092,Příbram,Zapotocny,10,,normal,RSSSF
-2000-0092,Příbram,Zapotocny,16,,normal,RSSSF
-2000-0092,Příbram,Kulic,41,,normal,RSSSF
-2000-0093,Sigma Olomouc,Mucha,77,,normal,RSSSF
-2000-0093,Slovan Liberec,Kozuch,6,,normal,RSSSF
-2000-0094,Teplice,Kukol,7,,normal,RSSSF
-2000-0094,Teplice,Kolomaznik,66,,normal,RSSSF
-2000-0094,Teplice,Kolomaznik,90,,normal,RSSSF
-2000-0094,Teplice,Semenik,79,,normal,RSSSF
-2000-0095,Viktoria Žižkov,Chihuri,8,,normal,RSSSF
-2000-0095,Viktoria Žižkov,Chihuri,80,,normal,RSSSF
-2000-0095,Viktoria Žižkov,Janousek,37,,normal,RSSSF
-2000-0095,Slovácko,Malar,90,,normal,RSSSF
-2000-0096,Zbrojovka Brno,Lib. Dosek,83,,normal,RSSSF
-2000-0097,Baník Ostrava,Baros,39,,normal,RSSSF
-2000-0097,Sigma Olomouc,Kovar,65,,penalti,RSSSF
-2000-0098,Sparta Praga,Kolousek,30,,normal,RSSSF
-2000-0098,Sparta Praga,Kolousek,81,,normal,RSSSF
-2000-0098,Teplice,Semenik,78,,normal,RSSSF
-2000-0099,Bohemians 1905,Palinek,62,,contra,RSSSF
-2000-0099,Bohemians 1905,Matuszny,89,,normal,RSSSF
-2000-0100,Chmel Blšany,Vachousek,84,,normal,RSSSF
-2000-0100,Chmel Blšany,Zakostelsky,90,,normal,RSSSF
-2000-0100,Slavia Praga,Kuka,60,,normal,RSSSF
-2000-0101,Drnovice,Tuma,45,,normal,RSSSF
-2000-0101,Drnovice,Cupak,82,,normal,RSSSF
-2000-0102,Slovácko,Zapletal,50,,normal,RSSSF
-2000-0102,Jablonec,Barteska,80,,normal,RSSSF
-2000-0104,Slovan Liberec,Stajner,52,,penalti,RSSSF
-2000-0104,Příbram,R. Novak,28,,normal,RSSSF
-2000-0104,Příbram,Kucera,66,,normal,RSSSF
-2000-0104,Příbram,Seman,81,,normal,RSSSF
-2000-0107,Dynamo České Budějovice,Klinka,6,,normal,RSSSF
-2000-0107,Slovácko,Kowalik,80,,normal,RSSSF
-2000-0108,Jablonec,Holub,18,,normal,RSSSF
-2000-0108,Jablonec,Vodehnal,75,,normal,RSSSF
-2000-0109,Příbram,Rychlik,8,,normal,RSSSF
-2000-0109,Baník Ostrava,Nemeth,10,,normal,RSSSF
-2000-0109,Baník Ostrava,Lukes,23,,normal,RSSSF
-2000-0109,Baník Ostrava,Caha,54,,normal,RSSSF
-2000-0110,Teplice,Verbir,60,,normal,RSSSF
-2000-0110,Teplice,Kolomaznik,71,,normal,RSSSF
-2000-0110,Teplice,Kolomaznik,79,,normal,RSSSF
-2000-0110,Chmel Blšany,Gedeon,58,,normal,RSSSF
-2000-0111,Viktoria Žižkov,Chihuri,14,,normal,RSSSF
-2000-0111,Viktoria Žižkov,Sabou,45,,normal,RSSSF
-2000-0111,Bohemians 1905,Kulig,12,,normal,RSSSF
-2000-0112,Zbrojovka Brno,Lib. Dosek,47,,normal,RSSSF
-2000-0112,Zbrojovka Brno,Krsko,58,,normal,RSSSF
-2000-0112,Zbrojovka Brno,Penicka,64,,normal,RSSSF
-2000-0112,Slovan Liberec,Stajner,84,,normal,RSSSF
-2000-0113,Slovácko,J. Novotny,81,,contra,RSSSF
-2000-0113,Slovácko,Malar,88,,normal,RSSSF
-2000-0113,Sparta Praga,Jarosik,90,,normal,RSSSF
-2000-0115,Sigma Olomouc,Kucera,16,,normal,RSSSF
-2000-0115,Sigma Olomouc,Kucera,69,,normal,RSSSF
-2000-0115,Sigma Olomouc,Zdrahal,17,,normal,RSSSF
-2000-0115,Teplice,Rada,22,,normal,RSSSF
-2000-0117,Dynamo České Budějovice,Janda,23,,normal,RSSSF
-2000-0117,Dynamo České Budějovice,Janda,51,,normal,RSSSF
-2000-0117,Dynamo České Budějovice,Klinka,31,,normal,RSSSF
-2000-0117,Dynamo České Budějovice,Klinka,56,,normal,RSSSF
-2000-0117,Viktoria Plzeň,Plesko,52,,normal,RSSSF
-2000-0117,Viktoria Plzeň,Zapomel,77,,normal,RSSSF
-2000-0117,Viktoria Plzeň,Kraus,90,,normal,RSSSF
-2000-0119,Příbram,Kulic,14,,normal,RSSSF
-2000-0119,Sparta Praga,Obajdin,20,,normal,RSSSF
-2000-0120,Viktoria Žižkov,Janousek,32,,normal,RSSSF
-2000-0120,Viktoria Žižkov,Straceny,63,,penalti,RSSSF
-2000-0122,Zbrojovka Brno,Pacanda,70,,normal,RSSSF
-2000-0122,Viktoria Žižkov,Straceny,17,,normal,RSSSF
-2000-0122,Viktoria Žižkov,Janousek,89,,normal,RSSSF
-2000-0123,Sigma Olomouc,Hapal,65,,normal,RSSSF
-2000-0123,Sigma Olomouc,Vlcek,72,,normal,RSSSF
-2000-0123,Dynamo České Budějovice,Jukl,90,,penalti,RSSSF
-2000-0124,Slavia Praga,Kuka,22,,normal,RSSSF
-2000-0124,Sparta Praga,Hasek,37,,normal,RSSSF
-2000-0124,Sparta Praga,Jarosik,78,,normal,RSSSF
-2000-0124,Sparta Praga,Kolousek,83,,normal,RSSSF
-2000-0126,Slavia Praga,Kuka,74,,normal,RSSSF
-2000-0126,Slavia Praga,Svancara,84,,normal,RSSSF
-2000-0126,Sigma Olomouc,Kobylik,9,,normal,RSSSF
-2000-0126,Sigma Olomouc,Vlcek,20,,normal,RSSSF
-2000-0127,Teplice,Kolomaznik,84,,normal,RSSSF
-2000-0127,Příbram,Kulic,45,,normal,RSSSF
-2000-0127,Příbram,Otepka,49,,normal,RSSSF
-2000-0128,Baník Ostrava,Bolf,39,,normal,RSSSF
-2000-0128,Baník Ostrava,Lukes,80,,normal,RSSSF
-2000-0128,Viktoria Žižkov,M. Pospisil,29,,normal,RSSSF
-2000-0128,Viktoria Žižkov,Holota,89,,normal,RSSSF
-2000-0129,Bohemians 1905,M. Petrous,52,,normal,RSSSF
-2000-0129,Bohemians 1905,Janacek,64,,normal,RSSSF
-2000-0129,Bohemians 1905,Mares,66,,normal,RSSSF
-2000-0129,Bohemians 1905,Melecky,90,,normal,RSSSF
-2000-0129,Dynamo České Budějovice,Klinka,9,,normal,RSSSF
-2000-0129,Dynamo České Budějovice,Jukl,22,,normal,RSSSF
-2000-0129,Dynamo České Budějovice,Janda,90,,normal,RSSSF
-2000-0130,Sigma Olomouc,Hapal,11,,normal,RSSSF
-2000-0130,Sigma Olomouc,Vlcek,31,,normal,RSSSF
-2000-0130,Sigma Olomouc,P. Siegl,43,,penalti,RSSSF
-2000-0131,Slovan Liberec,Stajner,35,,normal,RSSSF
-2000-0131,Slovan Liberec,Holenak,56,,normal,RSSSF
-2000-0131,Slovan Liberec,Nezmar,69,,normal,RSSSF
-2000-0131,Jablonec,Seman,40,,normal,RSSSF
-2000-0132,Slovácko,Malar,39,,normal,RSSSF
-2000-0132,Drnovice,Tuma,50,,normal,RSSSF
-2000-0132,Drnovice,Zemanek,79,,normal,RSSSF
-2000-0133,Viktoria Plzeň,Vomacka,66,,normal,RSSSF
-2000-0133,Slavia Praga,Kuka,4,,normal,RSSSF
-2000-0133,Slavia Praga,Luk. Dosek,40,,normal,RSSSF
-2000-0133,Slavia Praga,Suskavcevic,70,,normal,RSSSF
-2000-0135,Slovan Liberec,Johana,90,,normal,RSSSF
-2000-0135,Slavia Praga,Kuka,30,,normal,RSSSF
-2000-0136,Teplice,Semenik,58,,normal,RSSSF
-2000-0136,Viktoria Žižkov,Scasny,12,,normal,RSSSF
-2000-0136,Viktoria Žižkov,M. Pospisil,40,,normal,RSSSF
-2000-0137,Baník Ostrava,Dvornik,52,,normal,RSSSF
-2000-0137,Baník Ostrava,Lukes,69,,normal,RSSSF
-2000-0138,Drnovice,Cupak,12,,normal,RSSSF
-2000-0138,Drnovice,Tuma,18,,normal,RSSSF
-2000-0138,Drnovice,Tuma,86,,normal,RSSSF
-2000-0139,Příbram,H. Siegl,53,,normal,RSSSF
-2000-0139,Příbram,H. Siegl,62,,normal,RSSSF
-2000-0139,Příbram,H. Siegl,89,,penalti,RSSSF
-2000-0140,Sigma Olomouc,Vlcek,17,,normal,RSSSF
-2000-0140,Sigma Olomouc,Hapal,46,,normal,RSSSF
-2000-0140,Sigma Olomouc,Hapal,71,,normal,RSSSF
-2000-0141,Viktoria Plzeň,Plesko,10,,penalti,RSSSF
-2000-0142,Sparta Praga,Holub,13,,normal,RSSSF
-2000-0142,Sparta Praga,Kincl,42,,normal,RSSSF
-2000-0143,Teplice,Verbir,25,,normal,RSSSF
-2000-0143,Teplice,Dolezal,89,,normal,RSSSF
-2000-0144,Dynamo České Budějovice,Klinka,21,,normal,RSSSF
-2000-0144,Sparta Praga,Obajdin,8,,normal,RSSSF
-2000-0144,Sparta Praga,Obajdin,82,,normal,RSSSF
-2000-0144,Sparta Praga,Jarosik,53,,normal,RSSSF
-2000-0144,Sparta Praga,Holub,60,,normal,RSSSF
-2000-0145,Chmel Blšany,Velkoborsky,62,,normal,RSSSF
-2000-0145,Chmel Blšany,Zakostelecky,82,,normal,RSSSF
-2000-0145,Viktoria Plzeň,Horak,36,,normal,RSSSF
-2000-0146,Drnovice,Zemanek,56,,normal,RSSSF
-2000-0146,Drnovice,Cupak,82,,normal,RSSSF
-2000-0146,Slovan Liberec,Nezmar,36,,normal,RSSSF
-2000-0148,Viktoria Žižkov,Pikl,45,,normal,RSSSF
-2000-0148,Viktoria Žižkov,Sabou,71,,normal,RSSSF
-2000-0148,Sigma Olomouc,Hapal,36,,normal,RSSSF
-2000-0148,Sigma Olomouc,Vlcek,84,,normal,RSSSF
-2000-0152,Sparta Praga,Jarosik,8,,normal,RSSSF
-2000-0152,Sparta Praga,Kincl,40,,normal,RSSSF
-2000-0152,Sparta Praga,Obajdin,60,,normal,RSSSF
-2000-0152,Sparta Praga,Holub,82,,normal,RSSSF
-2000-0152,Slavia Praga,Kuka,51,,normal,RSSSF
-2000-0152,Slavia Praga,Kuka,58,,normal,RSSSF
-2000-0152,Slavia Praga,Kuka,74,,normal,RSSSF
-2000-0152,Slavia Praga,Kuchar,89,,normal,RSSSF
-2000-0153,Baník Ostrava,Nemeth,13,,normal,RSSSF
-2000-0153,Baník Ostrava,Bolf,43,,normal,RSSSF
-2000-0154,Bohemians 1905,Hartig,4,,normal,RSSSF
-2000-0154,Bohemians 1905,Melecky,49,,normal,RSSSF
-2000-0154,Bohemians 1905,Dvorak,74,,normal,RSSSF
-2000-0154,Viktoria Plzeň,Kastak,54,,normal,RSSSF
-2000-0155,Příbram,H. Siegl,2,,normal,RSSSF
-2000-0155,Příbram,Kucera,74,,normal,RSSSF
-2000-0155,Viktoria Žižkov,Sabou,36,,normal,RSSSF
-2000-0156,Sigma Olomouc,P. Siegl,70,,normal,RSSSF
-2000-0157,Teplice,Fousek,40,,penalti,RSSSF
-2000-0157,Teplice,Vachousek,60,,normal,RSSSF
-2000-0157,Teplice,Semenik,90,,normal,RSSSF
-2000-0157,Teplice,Semenik,90,,normal,RSSSF
-2000-0157,Dynamo České Budějovice,Vacha,20,,normal,RSSSF
-2000-0159,Slovan Liberec,Nemcicky,75,,contra,RSSSF
-2000-0159,Slovan Liberec,Kozuch,90,,normal,RSSSF
-2000-0159,Slovácko,Kopacka,84,,penalti,RSSSF
-2000-0161,Dynamo České Budějovice,I. Svoboda,34,,normal,RSSSF
-2000-0161,Dynamo České Budějovice,I. Svoboda,89,,normal,RSSSF
-2000-0161,Dynamo České Budějovice,Klinka,37,,normal,RSSSF
-2000-0161,Sigma Olomouc,Hapal,13,,normal,RSSSF
-2000-0162,Jablonec,Homola,55,,normal,RSSSF
-2000-0162,Jablonec,Masek,78,,normal,RSSSF
-2000-0162,Příbram,Cizek,86,,normal,RSSSF
-2000-0163,Slavia Praga,Kuchar,21,,penalti,RSSSF
-2000-0163,Slavia Praga,Kuka,82,,normal,RSSSF
-2000-0163,Slavia Praga,Dostalek,83,,normal,RSSSF
-2000-0164,Slovácko,Polach,27,,normal,RSSSF
-2000-0164,Slovácko,Polach,30,,normal,RSSSF
-2000-0164,Baník Ostrava,Palenik,90,,normal,RSSSF
-2000-0165,Slovácko,Kowalik,10,,normal,RSSSF
-2000-0165,Slovácko,Kowalik,79,,normal,RSSSF
+2000-0012,Slovácko,Kowalik,10,,normal,RSSSF
+2000-0012,Slovácko,Kowalik,79,,normal,RSSSF
+2000-0013,Bohemians 1905,Mares,69,,normal,RSSSF
+2000-0014,Jablonec,Skuhravy,12,,normal,RSSSF
+2000-0014,Slovan Liberec,Michalik,5,,normal,RSSSF
+2000-0014,Slovan Liberec,Liuni,73,,normal,RSSSF
+2000-0014,Slovan Liberec,Liuni,90,,normal,RSSSF
+2000-0015,Teplice,Tesarik,78,,normal,RSSSF
+2000-0016,Viktoria Žižkov,Mikulik,40,,normal,RSSSF
+2000-0016,Baník Ostrava,Palenik,6,,normal,RSSSF
+2000-0016,Baník Ostrava,Nemeth,76,,normal,RSSSF
+2000-0017,Slovan Liberec,Stajner,31,,normal,RSSSF
+2000-0017,Slovan Liberec,Stajner,60,,normal,RSSSF
+2000-0018,Baník Ostrava,Baros,7,,normal,RSSSF
+2000-0018,Jablonec,Lukas,55,,normal,RSSSF
+2000-0019,Sigma Olomouc,Zdrahal,34,,normal,RSSSF
+2000-0019,Sigma Olomouc,Hapal,74,,normal,RSSSF
+2000-0019,Sigma Olomouc,Kobylik,90,,normal,RSSSF
+2000-0019,Příbram,Kulic,60,,normal,RSSSF
+2000-0019,Příbram,Otepka,78,,normal,RSSSF
+2000-0020,Slovácko,Soldan,57,,normal,RSSSF
+2000-0021,Sparta Praga,Obajdin,17,,normal,RSSSF
+2000-0022,Teplice,Holomek,60,,normal,RSSSF
+2000-0022,Zbrojovka Brno,P. Siegl,55,,normal,RSSSF
+2000-0023,Bohemians 1905,Cincala,45,,normal,RSSSF
+2000-0023,Slavia Praga,T. Dosek,36,,normal,RSSSF
+2000-0024,Viktoria Plzeň,Kraus,8,,normal,RSSSF
+2000-0024,Viktoria Plzeň,Kraus,86,,normal,RSSSF
+2000-0024,Drnovice,Tuma,90,,normal,RSSSF
+2000-0025,Slavia Praga,Zelenka,67,,normal,RSSSF
+2000-0026,Slovácko,Nemcicky,44,,normal,RSSSF
+2000-0026,Slovácko,Kowalik,46,,normal,RSSSF
+2000-0026,Slovácko,Kowalik,53,,normal,RSSSF
+2000-0026,Slovácko,Kowalik,68,,normal,RSSSF
+2000-0026,Slovácko,Malar,70,,normal,RSSSF
+2000-0027,Sigma Olomouc,Vlcek,42,,normal,RSSSF
+2000-0027,Sigma Olomouc,Kobylik,90,,normal,RSSSF
+2000-0028,Sparta Praga,Obajdin,18,,normal,RSSSF
+2000-0028,Sparta Praga,J. Novotny,46,,normal,RSSSF
+2000-0028,Sparta Praga,Kincl,83,,normal,RSSSF
+2000-0029,Chmel Blšany,Sykora,60,,normal,RSSSF
+2000-0029,Příbram,Kucera,28,,normal,RSSSF
+2000-0030,Drnovice,Tuma,34,,normal,RSSSF
+2000-0030,Drnovice,Ujlaky,90,,normal,RSSSF
+2000-0030,Bohemians 1905,Janacek,85,,normal,RSSSF
+2000-0031,Dynamo České Budějovice,Jukl,2,,normal,RSSSF
+2000-0032,Viktoria Žižkov,Smarda,63,,normal,RSSSF
+2000-0032,Viktoria Žižkov,Chihuri,71,,normal,RSSSF
+2000-0032,Teplice,Kolomaznik,35,,normal,RSSSF
+2000-0033,Baník Ostrava,Licka,9,,normal,RSSSF
+2000-0033,Slavia Praga,Ulich,33,,normal,RSSSF
+2000-0033,Slavia Praga,Ulich,65,,normal,RSSSF
+2000-0033,Slavia Praga,Dostalek,63,,normal,RSSSF
+2000-0034,Bohemians 1905,Hartig,43,,normal,RSSSF
+2000-0034,Slovácko,Malar,19,,normal,RSSSF
+2000-0035,Příbram,Zustak,27,,normal,RSSSF
+2000-0035,Příbram,R. Novak,35,,normal,RSSSF
+2000-0035,Příbram,Kucera,78,,normal,RSSSF
+2000-0036,Sigma Olomouc,Hapal,26,,normal,RSSSF
+2000-0036,Sigma Olomouc,Hapal,35,,normal,RSSSF
+2000-0036,Sigma Olomouc,Urbanek,41,,normal,RSSSF
+2000-0036,Sigma Olomouc,Vlcek,90,,normal,RSSSF
+2000-0036,Viktoria Žižkov,Straceny,90,,normal,RSSSF
+2000-0037,Sparta Praga,J. Novotny,3,,normal,RSSSF
+2000-0037,Sparta Praga,J. Novotny,78,,normal,RSSSF
+2000-0037,Sparta Praga,Jarosik,9,,normal,RSSSF
+2000-0037,Sparta Praga,P. Novotny,42,,normal,RSSSF
+2000-0037,Sparta Praga,Bolf,69,,normal,RSSSF
+2000-0037,Dynamo České Budějovice,J. Pospisil,68,,normal,RSSSF
+2000-0038,Teplice,Fousek,48,,normal,RSSSF
+2000-0038,Teplice,M. Rada,70,,normal,RSSSF
+2000-0038,Jablonec,Weber,15,,normal,RSSSF
+2000-0039,Viktoria Plzeň,Pechoucek,17,,normal,RSSSF
+2000-0039,Chmel Blšany,Gedeon,64,,normal,RSSSF
+2000-0040,Slovan Liberec,Stajner,44,,normal,RSSSF
+2000-0040,Slovan Liberec,Liuni,80,,normal,RSSSF
+2000-0041,Drnovice,Cupak,17,,normal,RSSSF
+2000-0041,Drnovice,Tuma,30,,normal,RSSSF
+2000-0041,Drnovice,Cervenka,59,,normal,RSSSF
+2000-0042,Jablonec,Vodehnal,45,,normal,RSSSF
+2000-0042,Jablonec,Holub,60,,normal,RSSSF
+2000-0042,Sigma Olomouc,Konig,68,,normal,RSSSF
+2000-0043,Slovácko,Kowalik,44,,normal,RSSSF
+2000-0043,Slovácko,Kowalik,60,,normal,RSSSF
+2000-0043,Slovan Liberec,Liuni,42,,normal,RSSSF
+2000-0043,Slovan Liberec,Neumann,80,,normal,RSSSF
+2000-0044,Viktoria Plzeň,Mraz,53,,normal,RSSSF
+2000-0044,Bohemians 1905,Cincala,67,,normal,RSSSF
+2000-0045,Viktoria Žižkov,Chihuri,33,,normal,RSSSF
+2000-0045,Viktoria Žižkov,M. Pospisil,64,,normal,RSSSF
+2000-0045,Příbram,R. Novak,75,,normal,RSSSF
+2000-0047,Bohemians 1905,Cincala,49,,normal,RSSSF
+2000-0047,Bohemians 1905,Navrat,64,,normal,RSSSF
+2000-0047,Bohemians 1905,Kulig,76,,penalti,RSSSF
+2000-0047,Bohemians 1905,M. Petrous,85,,penalti,RSSSF
+2000-0048,Příbram,R. Novak,60,,normal,RSSSF
+2000-0049,Slovan Liberec,Michalik,4,,normal,RSSSF
+2000-0049,Slovan Liberec,Michalik,58,,normal,RSSSF
+2000-0050,Sparta Praga,Formanek,11,,normal,RSSSF
+2000-0050,Sparta Praga,Kincl,19,,normal,RSSSF
+2000-0050,Sparta Praga,Kincl,71,,normal,RSSSF
+2000-0051,Drnovice,Tuma,45,,normal,RSSSF
+2000-0051,Drnovice,Cervenka,46,,normal,RSSSF
+2000-0051,Drnovice,Holenak,90,,normal,RSSSF
+2000-0051,Teplice,Vagner,53,,normal,RSSSF
+2000-0053,Viktoria Žižkov,Chihuri,70,,normal,RSSSF
+2000-0054,Viktoria Plzeň,I. Svoboda,52,,normal,RSSSF
+2000-0054,Baník Ostrava,Licka,88,,penalti,RSSSF
+2000-0055,Sigma Olomouc,Mucha,13,,normal,RSSSF
+2000-0055,Sigma Olomouc,Kobylik,53,,normal,RSSSF
+2000-0056,Baník Ostrava,Kisa,90,,normal,RSSSF
+2000-0056,Bohemians 1905,Matuzsny,85,,normal,RSSSF
+2000-0057,Příbram,R. Novak,70,,normal,RSSSF
+2000-0057,Příbram,R. Novak,78,,normal,RSSSF
+2000-0057,Slavia Praga,Kuka,39,,normal,RSSSF
+2000-0058,Sparta Praga,Jarosik,12,,normal,RSSSF
+2000-0058,Sparta Praga,Jarosik,34,,normal,RSSSF
+2000-0058,Sparta Praga,Mynar,19,,normal,RSSSF
+2000-0058,Sparta Praga,Sionko,32,,normal,RSSSF
+2000-0058,Sparta Praga,Sionko,73,,normal,RSSSF
+2000-0058,Viktoria Plzeň,Kozisek,30,,normal,RSSSF
+2000-0059,Teplice,Semenik,29,,normal,RSSSF
+2000-0059,Teplice,Verbir,70,,penalti,RSSSF
+2000-0059,Slovácko,Kowalik,41,,normal,RSSSF
+2000-0060,Viktoria Žižkov,Sebesta,6,,normal,RSSSF
+2000-0060,Viktoria Žižkov,Straceny,33,,normal,RSSSF
+2000-0060,Jablonec,Barteska,38,,normal,RSSSF
+2000-0060,Jablonec,Chaloupka,45,,normal,RSSSF
+2000-0061,Zbrojovka Brno,Krivanek,30,,normal,RSSSF
+2000-0061,Zbrojovka Brno,Pacanda,60,,normal,RSSSF
+2000-0061,Zbrojovka Brno,Polak,64,,normal,RSSSF
+2000-0062,Slovan Liberec,Michalik,3,,normal,RSSSF
+2000-0062,Slovan Liberec,Jun,59,,normal,RSSSF
+2000-0063,Dynamo České Budějovice,Vacha,13,,normal,RSSSF
+2000-0063,Dynamo České Budějovice,Klinka,27,,normal,RSSSF
+2000-0063,Viktoria Žižkov,Sebesta,45,,normal,RSSSF
+2000-0063,Viktoria Žižkov,Janousek,66,,normal,RSSSF
+2000-0064,Bohemians 1905,Kisel,20,,normal,RSSSF
+2000-0064,Bohemians 1905,Balaz,28,,normal,RSSSF
+2000-0064,Bohemians 1905,Balaz,89,,normal,RSSSF
+2000-0064,Bohemians 1905,Bolf,60,,contra,RSSSF
+2000-0064,Sparta Praga,Mynar,25,,normal,RSSSF
+2000-0064,Sparta Praga,Obajdin,43,,normal,RSSSF
+2000-0065,Slavia Praga,T. Dosek,40,,normal,RSSSF
+2000-0065,Slavia Praga,Ulich,64,,normal,RSSSF
+2000-0065,Zbrojovka Brno,Krsko,68,,normal,RSSSF
+2000-0066,Chmel Blšany,Selinka,16,,normal,RSSSF
+2000-0066,Chmel Blšany,Devaty,39,,normal,RSSSF
+2000-0066,Chmel Blšany,Devaty,48,,normal,RSSSF
+2000-0066,Chmel Blšany,Vachousek,61,,normal,RSSSF
+2000-0067,Příbram,Kulic,40,,normal,RSSSF
+2000-0068,Slovan Liberec,Nezmar,59,,normal,RSSSF
+2000-0068,Slovan Liberec,Nezmar,81,,normal,RSSSF
+2000-0068,Slovan Liberec,Kozuch,83,,normal,RSSSF
+2000-0069,Slovácko,Kowalik,59,,normal,RSSSF
+2000-0069,Slovácko,Malar,74,,normal,RSSSF
+2000-0069,Slovácko,Blaha,82,,normal,RSSSF
+2000-0069,Sigma Olomouc,Hapal,6,,normal,RSSSF
+2000-0070,Teplice,Frydek,32,,normal,RSSSF
+2000-0070,Teplice,Fousek,74,,normal,RSSSF
+2000-0071,Dynamo České Budějovice,Vacha,70,,normal,RSSSF
+2000-0071,Dynamo České Budějovice,Fujdiar,86,,normal,RSSSF
+2000-0071,Teplice,Fousek,45,,normal,RSSSF
+2000-0071,Teplice,Semenik,56,,normal,RSSSF
+2000-0072,Viktoria Žižkov,Chihuri,23,,normal,RSSSF
+2000-0072,Slavia Praga,Kuka,17,,normal,RSSSF
+2000-0072,Slavia Praga,Ulich,37,,normal,RSSSF
+2000-0073,Sparta Praga,Rosicky,8,,normal,RSSSF
+2000-0073,Sparta Praga,Rosicky,87,,normal,RSSSF
+2000-0073,Sparta Praga,Kincl,21,,normal,RSSSF
+2000-0073,Sparta Praga,Bolf,90,,normal,RSSSF
+2000-0073,Slovan Liberec,Stajner,43,,normal,RSSSF
+2000-0074,Baník Ostrava,Nemeth,50,,normal,RSSSF
+2000-0074,Chmel Blšany,Vachousek,32,,normal,RSSSF
+2000-0075,Jablonec,Cizek,40,,normal,RSSSF
+2000-0075,Dynamo České Budějovice,Pejsa,73,,normal,RSSSF
+2000-0076,Příbram,Kulic,43,,normal,RSSSF
+2000-0076,Příbram,Kulic,48,,normal,RSSSF
+2000-0076,Příbram,Jarolim,51,,normal,RSSSF
+2000-0076,Příbram,Zustak,89,,normal,RSSSF
+2000-0076,Slovácko,Lysacek,69,,normal,RSSSF
+2000-0077,Sigma Olomouc,Hapal,15,,normal,RSSSF
+2000-0077,Sigma Olomouc,Kucera,19,,normal,RSSSF
+2000-0077,Sigma Olomouc,Urbanek,52,,normal,RSSSF
+2000-0077,Sigma Olomouc,Vlcek,55,,normal,RSSSF
+2000-0078,Teplice,Vorisek,39,,normal,RSSSF
+2000-0078,Teplice,Verbir,59,,normal,RSSSF
+2000-0078,Teplice,Kolomaznik,80,,normal,RSSSF
+2000-0080,Bohemians 1905,Hartig,26,,normal,RSSSF
+2000-0080,Bohemians 1905,Dolezal,90,,normal,RSSSF
+2000-0080,Sigma Olomouc,Vlcek,43,,normal,RSSSF
+2000-0080,Sigma Olomouc,Hapal,87,,normal,RSSSF
+2000-0081,Baník Ostrava,Baros,90,,normal,RSSSF
+2000-0081,Sparta Praga,Labant,38,,normal,RSSSF
+2000-0081,Sparta Praga,Jarosik,43,,normal,RSSSF
+2000-0081,Sparta Praga,Obajdin,49,,normal,RSSSF
+2000-0081,Sparta Praga,J. Novotny,84,,normal,RSSSF
+2000-0081,Sparta Praga,Siegl,90,,normal,RSSSF
+2000-0082,Chmel Blšany,Selicha,3,,normal,RSSSF
+2000-0082,Chmel Blšany,P. Penicka,78,,contra,RSSSF
+2000-0082,Chmel Blšany,Velkoborsky,86,,normal,RSSSF
+2000-0082,Dynamo České Budějovice,Janda,88,,normal,RSSSF
+2000-0083,Drnovice,Tuma,30,,normal,RSSSF
+2000-0083,Drnovice,Holenak,38,,normal,RSSSF
+2000-0083,Viktoria Žižkov,Kadlec,1,,contra,RSSSF
+2000-0083,Viktoria Žižkov,Pikl,76,,normal,RSSSF
+2000-0085,Slovácko,Kowalik,63,,normal,RSSSF
+2000-0085,Slovácko,Malar,73,,normal,RSSSF
+2000-0085,Zbrojovka Brno,Lib. Dosek,49,,normal,RSSSF
+2000-0086,Viktoria Plzeň,Svoboda,12,,normal,RSSSF
+2000-0086,Příbram,Kucera,13,,normal,RSSSF
+2000-0087,Teplice,Kolomaznik,63,,normal,RSSSF
+2000-0087,Teplice,Kolomaznik,76,,normal,RSSSF
+2000-0087,Teplice,Fousek,88,,normal,RSSSF
+2000-0089,Jablonec,Holub,12,,normal,RSSSF
+2000-0089,Jablonec,Holub,79,,penalti,RSSSF
+2000-0089,Zbrojovka Brno,Krap,22,,normal,RSSSF
+2000-0090,Sparta Praga,Rosicky,56,,normal,RSSSF
+2000-0091,Dynamo České Budějovice,Janda,8,,normal,RSSSF
+2000-0091,Dynamo České Budějovice,Janda,39,,normal,RSSSF
+2000-0091,Dynamo České Budějovice,Vacha,14,,normal,RSSSF
+2000-0091,Slavia Praga,Luk. Dosek,26,,normal,RSSSF
+2000-0091,Slavia Praga,Svancara,53,,normal,RSSSF
+2000-0093,Příbram,Zapotocny,10,,normal,RSSSF
+2000-0093,Příbram,Zapotocny,16,,normal,RSSSF
+2000-0093,Příbram,Kulic,41,,normal,RSSSF
+2000-0094,Sigma Olomouc,Mucha,77,,normal,RSSSF
+2000-0094,Slovan Liberec,Kozuch,6,,normal,RSSSF
+2000-0095,Teplice,Kukol,7,,normal,RSSSF
+2000-0095,Teplice,Kolomaznik,66,,normal,RSSSF
+2000-0095,Teplice,Kolomaznik,90,,normal,RSSSF
+2000-0095,Teplice,Semenik,79,,normal,RSSSF
+2000-0096,Viktoria Žižkov,Chihuri,8,,normal,RSSSF
+2000-0096,Viktoria Žižkov,Chihuri,80,,normal,RSSSF
+2000-0096,Viktoria Žižkov,Janousek,37,,normal,RSSSF
+2000-0096,Slovácko,Malar,90,,normal,RSSSF
+2000-0097,Zbrojovka Brno,Lib. Dosek,83,,normal,RSSSF
+2000-0098,Baník Ostrava,Baros,39,,normal,RSSSF
+2000-0098,Sigma Olomouc,Kovar,65,,penalti,RSSSF
+2000-0099,Sparta Praga,Kolousek,30,,normal,RSSSF
+2000-0099,Sparta Praga,Kolousek,81,,normal,RSSSF
+2000-0099,Teplice,Semenik,78,,normal,RSSSF
+2000-0100,Bohemians 1905,Palinek,62,,contra,RSSSF
+2000-0100,Bohemians 1905,Matuszny,89,,normal,RSSSF
+2000-0101,Chmel Blšany,Vachousek,84,,normal,RSSSF
+2000-0101,Chmel Blšany,Zakostelsky,90,,normal,RSSSF
+2000-0101,Slavia Praga,Kuka,60,,normal,RSSSF
+2000-0102,Drnovice,Tuma,45,,normal,RSSSF
+2000-0102,Drnovice,Cupak,82,,normal,RSSSF
+2000-0103,Slovácko,Zapletal,50,,normal,RSSSF
+2000-0103,Jablonec,Barteska,80,,normal,RSSSF
+2000-0105,Slovan Liberec,Stajner,52,,penalti,RSSSF
+2000-0105,Příbram,R. Novak,28,,normal,RSSSF
+2000-0105,Příbram,Kucera,66,,normal,RSSSF
+2000-0105,Příbram,Seman,81,,normal,RSSSF
+2000-0106,Sparta Praga,Kincl,80,,normal,RSSSF
+2000-0108,Dynamo České Budějovice,Klinka,6,,normal,RSSSF
+2000-0108,Slovácko,Kowalik,80,,normal,RSSSF
+2000-0109,Jablonec,Holub,18,,normal,RSSSF
+2000-0109,Jablonec,Vodehnal,75,,normal,RSSSF
+2000-0110,Příbram,Rychlik,8,,normal,RSSSF
+2000-0110,Baník Ostrava,Nemeth,10,,normal,RSSSF
+2000-0110,Baník Ostrava,Lukes,23,,normal,RSSSF
+2000-0110,Baník Ostrava,Caha,54,,normal,RSSSF
+2000-0111,Teplice,Verbir,60,,normal,RSSSF
+2000-0111,Teplice,Kolomaznik,71,,normal,RSSSF
+2000-0111,Teplice,Kolomaznik,79,,normal,RSSSF
+2000-0111,Chmel Blšany,Gedeon,58,,normal,RSSSF
+2000-0112,Viktoria Žižkov,Chihuri,14,,normal,RSSSF
+2000-0112,Viktoria Žižkov,Sabou,45,,normal,RSSSF
+2000-0112,Bohemians 1905,Kulig,12,,normal,RSSSF
+2000-0113,Zbrojovka Brno,Lib. Dosek,47,,normal,RSSSF
+2000-0113,Zbrojovka Brno,Krsko,58,,normal,RSSSF
+2000-0113,Zbrojovka Brno,Penicka,64,,normal,RSSSF
+2000-0113,Slovan Liberec,Stajner,84,,normal,RSSSF
+2000-0114,Slovácko,J. Novotny,81,,contra,RSSSF
+2000-0114,Slovácko,Malar,88,,normal,RSSSF
+2000-0114,Sparta Praga,Jarosik,90,,normal,RSSSF
+2000-0115,Zbrojovka Brno,Palinek,86,,normal,RSSSF
+2000-0116,Sigma Olomouc,Kucera,16,,normal,RSSSF
+2000-0116,Sigma Olomouc,Kucera,69,,normal,RSSSF
+2000-0116,Sigma Olomouc,Zdrahal,17,,normal,RSSSF
+2000-0116,Teplice,Rada,22,,normal,RSSSF
+2000-0118,Dynamo České Budějovice,Janda,23,,normal,RSSSF
+2000-0118,Dynamo České Budějovice,Janda,51,,normal,RSSSF
+2000-0118,Dynamo České Budějovice,Klinka,31,,normal,RSSSF
+2000-0118,Dynamo České Budějovice,Klinka,56,,normal,RSSSF
+2000-0118,Viktoria Plzeň,Plesko,52,,normal,RSSSF
+2000-0118,Viktoria Plzeň,Zapomel,77,,normal,RSSSF
+2000-0118,Viktoria Plzeň,Kraus,90,,normal,RSSSF
+2000-0119,Jablonec,Masek,88,,normal,RSSSF
+2000-0120,Příbram,Kulic,14,,normal,RSSSF
+2000-0120,Sparta Praga,Obajdin,20,,normal,RSSSF
+2000-0121,Viktoria Žižkov,Janousek,32,,normal,RSSSF
+2000-0121,Viktoria Žižkov,Straceny,63,,penalti,RSSSF
+2000-0123,Zbrojovka Brno,Pacanda,70,,normal,RSSSF
+2000-0123,Viktoria Žižkov,Straceny,17,,normal,RSSSF
+2000-0123,Viktoria Žižkov,Janousek,89,,normal,RSSSF
+2000-0124,Sigma Olomouc,Hapal,65,,normal,RSSSF
+2000-0124,Sigma Olomouc,Vlcek,72,,normal,RSSSF
+2000-0124,Dynamo České Budějovice,Jukl,90,,penalti,RSSSF
+2000-0125,Slavia Praga,Kuka,22,,normal,RSSSF
+2000-0125,Sparta Praga,Hasek,37,,normal,RSSSF
+2000-0125,Sparta Praga,Jarosik,78,,normal,RSSSF
+2000-0125,Sparta Praga,Kolousek,83,,normal,RSSSF
+2000-0126,Zbrojovka Brno,Polak,65,,normal,RSSSF
+2000-0127,Slavia Praga,Kuka,74,,normal,RSSSF
+2000-0127,Slavia Praga,Svancara,84,,normal,RSSSF
+2000-0127,Sigma Olomouc,Kobylik,9,,normal,RSSSF
+2000-0127,Sigma Olomouc,Vlcek,20,,normal,RSSSF
+2000-0128,Teplice,Kolomaznik,84,,normal,RSSSF
+2000-0128,Příbram,Kulic,45,,normal,RSSSF
+2000-0128,Příbram,Otepka,49,,normal,RSSSF
+2000-0129,Baník Ostrava,Bolf,39,,normal,RSSSF
+2000-0129,Baník Ostrava,Lukes,80,,normal,RSSSF
+2000-0129,Viktoria Žižkov,M. Pospisil,29,,normal,RSSSF
+2000-0129,Viktoria Žižkov,Holota,89,,normal,RSSSF
+2000-0130,Bohemians 1905,M. Petrous,52,,normal,RSSSF
+2000-0130,Bohemians 1905,Janacek,64,,normal,RSSSF
+2000-0130,Bohemians 1905,Mares,66,,normal,RSSSF
+2000-0130,Bohemians 1905,Melecky,90,,normal,RSSSF
+2000-0130,Dynamo České Budějovice,Klinka,9,,normal,RSSSF
+2000-0130,Dynamo České Budějovice,Jukl,22,,normal,RSSSF
+2000-0130,Dynamo České Budějovice,Janda,90,,normal,RSSSF
+2000-0131,Sigma Olomouc,Hapal,11,,normal,RSSSF
+2000-0131,Sigma Olomouc,Vlcek,31,,normal,RSSSF
+2000-0131,Sigma Olomouc,P. Siegl,43,,penalti,RSSSF
+2000-0132,Slovan Liberec,Stajner,35,,normal,RSSSF
+2000-0132,Slovan Liberec,Holenak,56,,normal,RSSSF
+2000-0132,Slovan Liberec,Nezmar,69,,normal,RSSSF
+2000-0132,Jablonec,Seman,40,,normal,RSSSF
+2000-0133,Slovácko,Malar,39,,normal,RSSSF
+2000-0133,Drnovice,Tuma,50,,normal,RSSSF
+2000-0133,Drnovice,Zemanek,79,,normal,RSSSF
+2000-0134,Sparta Praga,Kincl,27,,normal,RSSSF
+2000-0135,Viktoria Plzeň,Vomacka,66,,normal,RSSSF
+2000-0135,Slavia Praga,Kuka,4,,normal,RSSSF
+2000-0135,Slavia Praga,Luk. Dosek,40,,normal,RSSSF
+2000-0135,Slavia Praga,Suskavcevic,70,,normal,RSSSF
+2000-0136,Slovan Liberec,Johana,90,,normal,RSSSF
+2000-0136,Slavia Praga,Kuka,30,,normal,RSSSF
+2000-0137,Teplice,Semenik,58,,normal,RSSSF
+2000-0137,Viktoria Žižkov,Scasny,12,,normal,RSSSF
+2000-0137,Viktoria Žižkov,M. Pospisil,40,,normal,RSSSF
+2000-0138,Baník Ostrava,Dvornik,52,,normal,RSSSF
+2000-0138,Baník Ostrava,Lukes,69,,normal,RSSSF
+2000-0139,Drnovice,Cupak,12,,normal,RSSSF
+2000-0139,Drnovice,Tuma,18,,normal,RSSSF
+2000-0139,Drnovice,Tuma,86,,normal,RSSSF
+2000-0140,Příbram,H. Siegl,53,,normal,RSSSF
+2000-0140,Příbram,H. Siegl,62,,normal,RSSSF
+2000-0140,Příbram,H. Siegl,89,,penalti,RSSSF
+2000-0141,Sigma Olomouc,Vlcek,17,,normal,RSSSF
+2000-0141,Sigma Olomouc,Hapal,46,,normal,RSSSF
+2000-0141,Sigma Olomouc,Hapal,71,,normal,RSSSF
+2000-0142,Viktoria Plzeň,Plesko,10,,penalti,RSSSF
+2000-0143,Sparta Praga,Holub,13,,normal,RSSSF
+2000-0143,Sparta Praga,Kincl,42,,normal,RSSSF
+2000-0144,Teplice,Verbir,25,,normal,RSSSF
+2000-0144,Teplice,Dolezal,89,,normal,RSSSF
+2000-0145,Dynamo České Budějovice,Klinka,21,,normal,RSSSF
+2000-0145,Sparta Praga,Obajdin,8,,normal,RSSSF
+2000-0145,Sparta Praga,Obajdin,82,,normal,RSSSF
+2000-0145,Sparta Praga,Jarosik,53,,normal,RSSSF
+2000-0145,Sparta Praga,Holub,60,,normal,RSSSF
+2000-0146,Chmel Blšany,Velkoborsky,62,,normal,RSSSF
+2000-0146,Chmel Blšany,Zakostelecky,82,,normal,RSSSF
+2000-0146,Viktoria Plzeň,Horak,36,,normal,RSSSF
+2000-0147,Drnovice,Zemanek,56,,normal,RSSSF
+2000-0147,Drnovice,Cupak,82,,normal,RSSSF
+2000-0147,Slovan Liberec,Nezmar,36,,normal,RSSSF
+2000-0148,Jablonec,Homola,37,,normal,RSSSF
+2000-0149,Viktoria Žižkov,Pikl,45,,normal,RSSSF
+2000-0149,Viktoria Žižkov,Sabou,71,,normal,RSSSF
+2000-0149,Sigma Olomouc,Hapal,36,,normal,RSSSF
+2000-0149,Sigma Olomouc,Vlcek,84,,normal,RSSSF
+2000-0153,Sparta Praga,Jarosik,8,,normal,RSSSF
+2000-0153,Sparta Praga,Kincl,40,,normal,RSSSF
+2000-0153,Sparta Praga,Obajdin,60,,normal,RSSSF
+2000-0153,Sparta Praga,Holub,82,,normal,RSSSF
+2000-0153,Slavia Praga,Kuka,51,,normal,RSSSF
+2000-0153,Slavia Praga,Kuka,58,,normal,RSSSF
+2000-0153,Slavia Praga,Kuka,74,,normal,RSSSF
+2000-0153,Slavia Praga,Kuchar,89,,normal,RSSSF
+2000-0154,Baník Ostrava,Nemeth,13,,normal,RSSSF
+2000-0154,Baník Ostrava,Bolf,43,,normal,RSSSF
+2000-0155,Bohemians 1905,Hartig,4,,normal,RSSSF
+2000-0155,Bohemians 1905,Melecky,49,,normal,RSSSF
+2000-0155,Bohemians 1905,Dvorak,74,,normal,RSSSF
+2000-0155,Viktoria Plzeň,Kastak,54,,normal,RSSSF
+2000-0156,Příbram,H. Siegl,2,,normal,RSSSF
+2000-0156,Příbram,Kucera,74,,normal,RSSSF
+2000-0156,Viktoria Žižkov,Sabou,36,,normal,RSSSF
+2000-0157,Sigma Olomouc,P. Siegl,70,,normal,RSSSF
+2000-0158,Teplice,Fousek,40,,penalti,RSSSF
+2000-0158,Teplice,Vachousek,60,,normal,RSSSF
+2000-0158,Teplice,Semenik,90,,normal,RSSSF
+2000-0158,Teplice,Semenik,90,,normal,RSSSF
+2000-0158,Dynamo České Budějovice,Vacha,20,,normal,RSSSF
+2000-0160,Slovan Liberec,Nemcicky,75,,contra,RSSSF
+2000-0160,Slovan Liberec,Kozuch,90,,normal,RSSSF
+2000-0160,Slovácko,Kopacka,84,,penalti,RSSSF
+2000-0162,Dynamo České Budějovice,I. Svoboda,34,,normal,RSSSF
+2000-0162,Dynamo České Budějovice,I. Svoboda,89,,normal,RSSSF
+2000-0162,Dynamo České Budějovice,Klinka,37,,normal,RSSSF
+2000-0162,Sigma Olomouc,Hapal,13,,normal,RSSSF
+2000-0163,Jablonec,Homola,55,,normal,RSSSF
+2000-0163,Jablonec,Masek,78,,normal,RSSSF
+2000-0163,Příbram,Cizek,86,,normal,RSSSF
+2000-0164,Slavia Praga,Kuchar,21,,penalti,RSSSF
+2000-0164,Slavia Praga,Kuka,82,,normal,RSSSF
+2000-0164,Slavia Praga,Dostalek,83,,normal,RSSSF
+2000-0165,Slovácko,Polach,27,,normal,RSSSF
+2000-0165,Slovácko,Polach,30,,normal,RSSSF
+2000-0165,Baník Ostrava,Palenik,90,,normal,RSSSF
+2000-0166,Viktoria Plzeň,Sedivec,6,,normal,RSSSF
 2000-0167,Viktoria Žižkov,M. Pospisil,17,,normal,RSSSF
 2000-0167,Zbrojovka Brno,Zboncak,11,,normal,RSSSF
 2000-0168,Drnovice,Cupak,31,,normal,RSSSF
 2000-0168,Sparta Praga,Holub,11,,normal,RSSSF
-2000-0170,Chmel Blšany,Hogen,47,,normal,RSSSF
-2000-0170,Chmel Blšany,Gedeon,89,,penalti,RSSSF
-2000-0170,Slovácko,Kowalik,15,,normal,RSSSF
-2000-0170,Slovácko,Soldan,35,,normal,RSSSF
-2000-0172,Jablonec,Cizek,37,,normal,RSSSF
-2000-0172,Jablonec,Masek,75,,normal,RSSSF
-2000-0172,Baník Ostrava,Bolf,67,,normal,RSSSF
+2000-0170,Slavia Praga,Skala,90,,normal,RSSSF
+2000-0171,Chmel Blšany,Hogen,47,,normal,RSSSF
+2000-0171,Chmel Blšany,Gedeon,89,,penalti,RSSSF
+2000-0171,Slovácko,Kowalik,15,,normal,RSSSF
+2000-0171,Slovácko,Soldan,35,,normal,RSSSF
+2000-0173,Jablonec,Cizek,37,,normal,RSSSF
+2000-0173,Jablonec,Masek,75,,normal,RSSSF
+2000-0173,Baník Ostrava,Bolf,67,,normal,RSSSF
 2000-0174,Zbrojovka Brno,Pacanda,3,,normal,RSSSF
 2000-0174,Zbrojovka Brno,Jirikovsky,62,,normal,RSSSF
 2000-0175,Drnovice,Tuma,32,,normal,RSSSF
@@ -1540,19 +1610,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0179,Baník Ostrava,Baros,13,,normal,RSSSF
 2000-0179,Baník Ostrava,Vesely,45,,normal,RSSSF
 2000-0179,Baník Ostrava,Prohaszka,88,,normal,RSSSF
+2000-0180,Příbram,Otepka,16,,normal,RSSSF
 2000-0181,Slovan Liberec,Baffour,31,,normal,RSSSF
 2000-0181,Slovan Liberec,Pilny,45,,normal,RSSSF
 2000-0181,Slovan Liberec,Nezmar,86,,normal,RSSSF
+2000-0182,Drnovice,Schindler,13,,normal,RSSSF
+2000-0183,Viktoria Žižkov,Pikl,33,,normal,RSSSF
 2000-0184,Sparta Praga,Lazzaro,71,,normal,RSSSF
 2000-0184,Sparta Praga,Obajdin,74,,normal,RSSSF
 2000-0186,Bohemians 1905,Janacek,77,,normal,RSSSF
 2000-0186,Bohemians 1905,Janacek,78,,normal,RSSSF
+2000-0187,Chmel Blšany,Drobny,47,,normal,RSSSF
 2000-0188,Drnovice,Tuma,57,,normal,RSSSF
 2000-0188,Sigma Olomouc,Rozehnal,16,,normal,RSSSF
 2000-0188,Sigma Olomouc,Kobylik,36,,normal,RSSSF
 2000-0189,Dynamo České Budějovice,I. Svoboda,31,,normal,RSSSF
 2000-0189,Dynamo České Budějovice,Vacha,63,,normal,RSSSF
 2000-0189,Zbrojovka Brno,Zboncak,16,,normal,RSSSF
+2000-0191,Teplice,Verbir,50,,normal,RSSSF
 2000-0192,Viktoria Plzeň,D. Novak,10,,normal,RSSSF
 2000-0192,Viktoria Plzeň,Smisek,41,,normal,RSSSF
 2000-0192,Sparta Praga,Holub,18,,normal,RSSSF
@@ -1560,106 +1635,117 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0192,Sparta Praga,Jun,82,,normal,RSSSF
 2000-0193,Příbram,Macha,61,,normal,RSSSF
 2000-0193,Drnovice,Gibala,87,,normal,RSSSF
-2000-0194,Chmel Blšany,Zakostelsky,8,,normal,RSSSF
-2000-0194,Chmel Blšany,Gedeon,78,,penalti,RSSSF
-2000-0195,Sigma Olomouc,Hapal,6,,normal,RSSSF
-2000-0195,Sigma Olomouc,Hapal,54,,normal,RSSSF
-2000-0195,Sigma Olomouc,Kovar,34,,penalti,RSSSF
-2000-0195,Slovácko,Soldan,2,,penalti,RSSSF
-2000-0195,Slovácko,Vesely,83,,normal,RSSSF
-2000-0197,Teplice,Vachousek,6,,normal,RSSSF
-2000-0197,Teplice,Frydek,45,,normal,RSSSF
-2000-0197,Teplice,Semenik,71,,normal,RSSSF
-2000-0197,Teplice,Kolomaznik,73,,normal,RSSSF
-2000-0197,Teplice,Dolezal,90,,normal,RSSSF
-2000-0197,Viktoria Plzeň,Zapomel,76,,normal,RSSSF
-2000-0198,Příbram,H. Siegl,38,,normal,RSSSF
-2000-0200,Chmel Blšany,Gedeon,33,,penalti,RSSSF
-2000-0200,Chmel Blšany,Gedeon,56,,normal,RSSSF
-2000-0200,Chmel Blšany,Hogen,68,,normal,RSSSF
-2000-0201,Drnovice,Formanek,27,,normal,RSSSF
-2000-0201,Drnovice,Tuma,67,,normal,RSSSF
-2000-0201,Zbrojovka Brno,M. Penicka,43,,normal,RSSSF
-2000-0201,Zbrojovka Brno,Polak,62,,normal,RSSSF
-2000-0202,Dynamo České Budějovice,Vacha,50,,normal,RSSSF
-2000-0202,Dynamo České Budějovice,Vacha,66,,normal,RSSSF
-2000-0202,Jablonec,Jirousek,89,,normal,RSSSF
-2000-0203,Slovan Liberec,Baffour,18,,normal,RSSSF
-2000-0203,Sparta Praga,Papousek,90,,normal,RSSSF
-2000-0204,Viktoria Plzeň,Sedivec,17,,normal,RSSSF
-2000-0204,Sigma Olomouc,Kovar,89,,penalti,RSSSF
-2000-0205,Bohemians 1905,Hartig,67,,normal,RSSSF
-2000-0205,Bohemians 1905,Dvorak,88,,normal,RSSSF
-2000-0205,Teplice,Vagner,90,,normal,RSSSF
-2000-0206,Jablonec,Masek,79,,normal,RSSSF
-2000-0206,Slavia Praga,Kuchar,14,,normal,RSSSF
-2000-0206,Slavia Praga,Kuka,61,,normal,RSSSF
-2000-0207,Příbram,Jarolim,43,,normal,RSSSF
-2000-0207,Příbram,Otepka,48,,penalti,RSSSF
-2000-0207,Příbram,H. Siegl,63,,normal,RSSSF
-2000-0207,Viktoria Plzeň,Kral,21,,normal,RSSSF
-2000-0209,Sparta Praga,Jun,41,,normal,RSSSF
-2000-0209,Sparta Praga,Jun,72,,normal,RSSSF
-2000-0209,Sparta Praga,Holub,30,,normal,RSSSF
-2000-0209,Sparta Praga,Kincl,53,,normal,RSSSF
-2000-0209,Baník Ostrava,Baros,83,,normal,RSSSF
-2000-0211,Viktoria Žižkov,Chihuri,16,,normal,RSSSF
-2000-0211,Viktoria Žižkov,Chihuri,41,,normal,RSSSF
-2000-0211,Viktoria Žižkov,Holota,90,,normal,RSSSF
-2000-0211,Drnovice,Sninsky,76,,normal,RSSSF
-2000-0212,Slovácko,Nemcicky,55,,normal,RSSSF
-2000-0212,Slovácko,Mil,70,,normal,RSSSF
-2000-0213,Dynamo České Budějovice,Vacha,68,,normal,RSSSF
-2000-0213,Chmel Blšany,Sourada,26,,normal,RSSSF
-2000-0214,Slovan Liberec,Stajner,26,,normal,RSSSF
-2000-0214,Slovan Liberec,Stajner,48,,normal,RSSSF
-2000-0215,Baník Ostrava,Baros,58,,normal,RSSSF
-2000-0215,Baník Ostrava,Cervenka,90,,normal,RSSSF
-2000-0217,Chmel Blšany,Hogen,15,,normal,RSSSF
-2000-0217,Chmel Blšany,Hogen,35,,penalti,RSSSF
-2000-0217,Sparta Praga,Jun,40,,normal,RSSSF
-2000-0217,Sparta Praga,Papousek,52,,normal,RSSSF
-2000-0218,Drnovice,Sninsky,50,,normal,RSSSF
-2000-0218,Drnovice,Tuma,88,,normal,RSSSF
-2000-0218,Jablonec,Cizek,75,,normal,RSSSF
-2000-0219,Slovácko,Blaha,54,,normal,RSSSF
-2000-0219,Viktoria Žižkov,Sabou,72,,normal,RSSSF
-2000-0220,Viktoria Plzeň,Sedivec,38,,normal,RSSSF
-2000-0220,Zbrojovka Brno,Krap,25,,normal,RSSSF
-2000-0224,Příbram,Riegel,51,,normal,RSSSF
-2000-0224,Slovan Liberec,Divecky,88,,normal,RSSSF
-2000-0226,Slavia Praga,Zelenka,17,,normal,RSSSF
-2000-0226,Slavia Praga,Kuka,81,,penalti,RSSSF
-2000-0226,Chmel Blšany,Sourada,31,,normal,RSSSF
-2000-0226,Chmel Blšany,Sourada,35,,normal,RSSSF
-2000-0226,Chmel Blšany,Devaty,82,,normal,RSSSF
-2000-0227,Teplice,Semenik,74,,normal,RSSSF
-2000-0227,Teplice,Mynar,80,,contra,RSSSF
-2000-0227,Sparta Praga,Holub,6,,normal,RSSSF
-2000-0227,Sparta Praga,Lengyel,49,,normal,RSSSF
-2000-0227,Sparta Praga,Liuni,82,,normal,RSSSF
-2000-0228,Viktoria Žižkov,Prasil,59,,normal,RSSSF
-2000-0228,Viktoria Žižkov,Sebesta,77,,normal,RSSSF
-2000-0228,Viktoria Žižkov,Sebesta,90,,normal,RSSSF
-2000-0228,Viktoria Plzeň,Montezine,47,,normal,RSSSF
-2000-0228,Viktoria Plzeň,Smisek,49,,normal,RSSSF
-2000-0228,Viktoria Plzeň,Svejnoha,80,,normal,RSSSF
-2000-0232,Chmel Blšany,Gedeon,10,,penalti,RSSSF
-2000-0232,Chmel Blšany,Sourada,45,,normal,RSSSF
-2000-0232,Chmel Blšany,Sourada,50,,normal,RSSSF
-2000-0232,Teplice,Verbir,48,,normal,RSSSF
-2000-0233,Drnovice,Randa,71,,normal,RSSSF
-2000-0233,Slavia Praga,Ulich,27,,normal,RSSSF
-2000-0233,Slavia Praga,Zelenka,78,,normal,RSSSF
-2000-0235,Slovácko,Soldan,15,,normal,RSSSF
-2000-0235,Slovácko,Soldan,49,,normal,RSSSF
-2000-0237,Viktoria Plzeň,Horak,45,,normal,RSSSF
-2000-0237,Viktoria Plzeň,Smisek,85,,normal,RSSSF
-2000-0237,Jablonec,Vodehnal,11,,normal,RSSSF
-2000-0239,Viktoria Žižkov,Pikl,15,,normal,RSSSF
-2000-0239,Viktoria Žižkov,M. Pospisil,84,,normal,RSSSF
-2000-0240,Slavia Praga,Zelenka,78,,normal,RSSSF
-2000-0240,Slavia Praga,Svancara,88,,normal,RSSSF
+2000-0194,Slovan Liberec,Nezmar,2,,normal,RSSSF
+2000-0195,Chmel Blšany,Zakostelsky,8,,normal,RSSSF
+2000-0195,Chmel Blšany,Gedeon,78,,penalti,RSSSF
+2000-0196,Sigma Olomouc,Hapal,6,,normal,RSSSF
+2000-0196,Sigma Olomouc,Hapal,54,,normal,RSSSF
+2000-0196,Sigma Olomouc,Kovar,34,,penalti,RSSSF
+2000-0196,Slovácko,Soldan,2,,penalti,RSSSF
+2000-0196,Slovácko,Vesely,83,,normal,RSSSF
+2000-0198,Teplice,Vachousek,6,,normal,RSSSF
+2000-0198,Teplice,Frydek,45,,normal,RSSSF
+2000-0198,Teplice,Semenik,71,,normal,RSSSF
+2000-0198,Teplice,Kolomaznik,73,,normal,RSSSF
+2000-0198,Teplice,Dolezal,90,,normal,RSSSF
+2000-0198,Viktoria Plzeň,Zapomel,76,,normal,RSSSF
+2000-0199,Viktoria Žižkov,Pikl,15,,normal,RSSSF
+2000-0199,Viktoria Žižkov,M. Pospisil,84,,normal,RSSSF
+2000-0200,Slavia Praga,Zelenka,78,,normal,RSSSF
+2000-0200,Slavia Praga,Svancara,88,,normal,RSSSF
+2000-0201,Příbram,H. Siegl,38,,normal,RSSSF
+2000-0202,Slavia Praga,Kuchar,17,,normal,RSSSF
+2000-0203,Chmel Blšany,Gedeon,33,,penalti,RSSSF
+2000-0203,Chmel Blšany,Gedeon,56,,normal,RSSSF
+2000-0203,Chmel Blšany,Hogen,68,,normal,RSSSF
+2000-0204,Drnovice,Formanek,27,,normal,RSSSF
+2000-0204,Drnovice,Tuma,67,,normal,RSSSF
+2000-0204,Zbrojovka Brno,M. Penicka,43,,normal,RSSSF
+2000-0204,Zbrojovka Brno,Polak,62,,normal,RSSSF
+2000-0205,Dynamo České Budějovice,Vacha,50,,normal,RSSSF
+2000-0205,Dynamo České Budějovice,Vacha,66,,normal,RSSSF
+2000-0205,Jablonec,Jirousek,89,,normal,RSSSF
+2000-0206,Slovan Liberec,Baffour,18,,normal,RSSSF
+2000-0206,Sparta Praga,Papousek,90,,normal,RSSSF
+2000-0207,Viktoria Plzeň,Sedivec,17,,normal,RSSSF
+2000-0207,Sigma Olomouc,Kovar,89,,penalti,RSSSF
+2000-0208,Bohemians 1905,Hartig,67,,normal,RSSSF
+2000-0208,Bohemians 1905,Dvorak,88,,normal,RSSSF
+2000-0208,Teplice,Vagner,90,,normal,RSSSF
+2000-0209,Jablonec,Masek,79,,normal,RSSSF
+2000-0209,Slavia Praga,Kuchar,14,,normal,RSSSF
+2000-0209,Slavia Praga,Kuka,61,,normal,RSSSF
+2000-0210,Příbram,Jarolim,43,,normal,RSSSF
+2000-0210,Příbram,Otepka,48,,penalti,RSSSF
+2000-0210,Příbram,H. Siegl,63,,normal,RSSSF
+2000-0210,Viktoria Plzeň,Kral,21,,normal,RSSSF
+2000-0211,Sigma Olomouc,Kucera,74,,normal,RSSSF
+2000-0212,Sparta Praga,Jun,41,,normal,RSSSF
+2000-0212,Sparta Praga,Jun,72,,normal,RSSSF
+2000-0212,Sparta Praga,Holub,30,,normal,RSSSF
+2000-0212,Sparta Praga,Kincl,53,,normal,RSSSF
+2000-0212,Baník Ostrava,Baros,83,,normal,RSSSF
+2000-0214,Viktoria Žižkov,Chihuri,16,,normal,RSSSF
+2000-0214,Viktoria Žižkov,Chihuri,41,,normal,RSSSF
+2000-0214,Viktoria Žižkov,Holota,90,,normal,RSSSF
+2000-0214,Drnovice,Sninsky,76,,normal,RSSSF
+2000-0215,Slovácko,Nemcicky,55,,normal,RSSSF
+2000-0215,Slovácko,Mil,70,,normal,RSSSF
+2000-0216,Dynamo České Budějovice,Vacha,68,,normal,RSSSF
+2000-0216,Chmel Blšany,Sourada,26,,normal,RSSSF
+2000-0217,Slovan Liberec,Stajner,26,,normal,RSSSF
+2000-0217,Slovan Liberec,Stajner,48,,normal,RSSSF
+2000-0218,Baník Ostrava,Baros,58,,normal,RSSSF
+2000-0218,Baník Ostrava,Cervenka,90,,normal,RSSSF
+2000-0219,Bohemians 1905,Sirl,40,,normal,RSSSF
+2000-0220,Chmel Blšany,Hogen,15,,normal,RSSSF
+2000-0220,Chmel Blšany,Hogen,35,,penalti,RSSSF
+2000-0220,Sparta Praga,Jun,40,,normal,RSSSF
+2000-0220,Sparta Praga,Papousek,52,,normal,RSSSF
+2000-0221,Drnovice,Sninsky,50,,normal,RSSSF
+2000-0221,Drnovice,Tuma,88,,normal,RSSSF
+2000-0221,Jablonec,Cizek,75,,normal,RSSSF
+2000-0222,Slovácko,Blaha,54,,normal,RSSSF
+2000-0222,Viktoria Žižkov,Sabou,72,,normal,RSSSF
+2000-0223,Viktoria Plzeň,Sedivec,38,,normal,RSSSF
+2000-0223,Zbrojovka Brno,Krap,25,,normal,RSSSF
+2000-0224,Slavia Praga,Sedlacek,4,,normal,RSSSF
+2000-0225,Drnovice,Sninsky,45,,normal,RSSSF
+2000-0226,Jablonec,Seman,44,,normal,RSSSF
+2000-0227,Příbram,Riegel,51,,normal,RSSSF
+2000-0227,Slovan Liberec,Divecky,88,,normal,RSSSF
+2000-0229,Slavia Praga,Zelenka,17,,normal,RSSSF
+2000-0229,Slavia Praga,Kuka,81,,penalti,RSSSF
+2000-0229,Chmel Blšany,Sourada,31,,normal,RSSSF
+2000-0229,Chmel Blšany,Sourada,35,,normal,RSSSF
+2000-0229,Chmel Blšany,Devaty,82,,normal,RSSSF
+2000-0230,Teplice,Semenik,74,,normal,RSSSF
+2000-0230,Teplice,Mynar,80,,contra,RSSSF
+2000-0230,Sparta Praga,Holub,6,,normal,RSSSF
+2000-0230,Sparta Praga,Lengyel,49,,normal,RSSSF
+2000-0230,Sparta Praga,Liuni,82,,normal,RSSSF
+2000-0231,Viktoria Žižkov,Prasil,59,,normal,RSSSF
+2000-0231,Viktoria Žižkov,Sebesta,77,,normal,RSSSF
+2000-0231,Viktoria Žižkov,Sebesta,90,,normal,RSSSF
+2000-0231,Viktoria Plzeň,Montezine,47,,normal,RSSSF
+2000-0231,Viktoria Plzeň,Smisek,49,,normal,RSSSF
+2000-0231,Viktoria Plzeň,Svejnoha,80,,normal,RSSSF
+2000-0233,Příbram,Kulic,28,,normal,RSSSF
+2000-0234,Bohemians 1905,Hartig,75,,normal,RSSSF
+2000-0235,Chmel Blšany,Gedeon,10,,penalti,RSSSF
+2000-0235,Chmel Blšany,Sourada,45,,normal,RSSSF
+2000-0235,Chmel Blšany,Sourada,50,,normal,RSSSF
+2000-0235,Teplice,Verbir,48,,normal,RSSSF
+2000-0236,Drnovice,Randa,71,,normal,RSSSF
+2000-0236,Slavia Praga,Ulich,27,,normal,RSSSF
+2000-0236,Slavia Praga,Zelenka,78,,normal,RSSSF
+2000-0238,Slovácko,Soldan,15,,normal,RSSSF
+2000-0238,Slovácko,Soldan,49,,normal,RSSSF
+2000-0239,Sigma Olomouc,Mucha,88,,normal,RSSSF
+2000-0240,Viktoria Plzeň,Horak,45,,normal,RSSSF
+2000-0240,Viktoria Plzeň,Smisek,85,,normal,RSSSF
+2000-0240,Jablonec,Vodehnal,11,,normal,RSSSF
+2001-0001,Sigma Olomouc,Urbanek,37,,normal,RSSSF
 2001-0002,Baník Ostrava,Prohaszka,16,,normal,RSSSF
 2001-0002,Baník Ostrava,Matusovic,70,,normal,RSSSF
 2001-0002,Viktoria Žižkov,Pikl,32,,normal,RSSSF
@@ -1738,6 +1824,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0024,Viktoria Žižkov,M. Pospisil,2,,normal,RSSSF
 2001-0024,Viktoria Žižkov,M. Pospisil,13,,normal,RSSSF
 2001-0024,Viktoria Žižkov,Smarda,80,,normal,RSSSF
+2001-0026,Drnovice,Gomes,24,,normal,RSSSF
 2001-0027,Hradec Králové,Skacel,72,,normal,RSSSF
 2001-0027,Hradec Králové,Zoubek,81,,normal,RSSSF
 2001-0029,Příbram,Podzemsky,41,,normal,RSSSF
@@ -1751,359 +1838,386 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0032,Opava,Kolinek,45,,normal,RSSSF
 2001-0032,Sparta Praga,Kincl,27,,normal,RSSSF
 2001-0032,Sparta Praga,Papousek,34,,normal,RSSSF
+2001-0033,Sparta Praga,Holub,37,,normal,RSSSF
 2001-0034,Teplice,Divecky,9,,normal,RSSSF
 2001-0034,Slavia Praga,T. Dosek,73,,normal,RSSSF
 2001-0034,Slavia Praga,T. Dosek,80,,normal,RSSSF
-2001-0037,Sparta Praga,Hartig,32,,normal,RSSSF
-2001-0037,Sparta Praga,Sionko,60,,normal,RSSSF
-2001-0037,Sparta Praga,Jarosik,85,,normal,RSSSF
-2001-0038,Teplice,Divecky,10,,normal,RSSSF
-2001-0038,Teplice,Verbir,42,,normal,RSSSF
-2001-0039,Viktoria Žižkov,Sabou,47,,normal,RSSSF
-2001-0039,Viktoria Žižkov,Sabou,80,,normal,RSSSF
-2001-0039,Chmel Blšany,Zakostelsky,56,,normal,RSSSF
-2001-0039,Chmel Blšany,Zakostelsky,82,,normal,RSSSF
-2001-0040,Drnovice,Zemanek,8,,normal,RSSSF
-2001-0040,Slovácko,Polach,84,,normal,RSSSF
-2001-0041,Hradec Králové,Vozabal,19,,normal,RSSSF
-2001-0041,Hradec Králové,Pitak,47,,normal,RSSSF
-2001-0043,Příbram,Nezmar,4,,normal,RSSSF
-2001-0043,Slovan Liberec,H. Siegl,45,,normal,RSSSF
-2001-0044,Slavia Praga,T. Dosek,44,,normal,RSSSF
-2001-0044,Zbrojovka Brno,Dostalek,17,,contra,RSSSF
-2001-0045,Zbrojovka Brno,Zivny,26,,normal,RSSSF
-2001-0045,Baník Ostrava,Baros,83,,penalti,RSSSF
-2001-0046,Sparta Praga,Hartig,28,,normal,RSSSF
-2001-0046,Sparta Praga,Labant,30,,normal,RSSSF
-2001-0047,Chmel Blšany,Selicha,38,,normal,RSSSF
-2001-0047,Drnovice,Tuma,35,,normal,RSSSF
-2001-0047,Drnovice,Zemanek,53,,normal,RSSSF
-2001-0047,Drnovice,Gomes,63,,normal,RSSSF
-2001-0048,Opava,Hampel,61,,normal,RSSSF
-2001-0048,Příbram,H. Siegl,24,,normal,RSSSF
-2001-0048,Příbram,H. Siegl,84,,normal,RSSSF
-2001-0049,Slovan Liberec,Stajner,16,,penalti,RSSSF
-2001-0049,Slovan Liberec,Pilny,27,,normal,RSSSF
-2001-0049,Slovan Liberec,Baffour,90,,normal,RSSSF
-2001-0049,Sigma Olomouc,Rozehnal,18,,normal,RSSSF
-2001-0049,Sigma Olomouc,P. Siegl,75,,penalti,RSSSF
-2001-0049,Sigma Olomouc,Latal,78,,normal,RSSSF
-2001-0051,Teplice,Divecky,39,,normal,RSSSF
-2001-0051,Teplice,Divecky,42,,normal,RSSSF
-2001-0051,Teplice,Verbir,11,,penalti,RSSSF
-2001-0051,Teplice,Kolomaznik,55,,normal,RSSSF
-2001-0051,Hradec Králové,Skacel,28,,normal,RSSSF
-2001-0051,Hradec Králové,Skacel,90,,normal,RSSSF
-2001-0051,Hradec Králové,Pitak,45,,normal,RSSSF
-2001-0053,Sparta Praga,Kincl,56,,normal,RSSSF
-2001-0053,Sparta Praga,Kincl,76,,normal,RSSSF
-2001-0054,Teplice,Verbir,59,,normal,RSSSF
-2001-0054,Teplice,Vachosek,60,,normal,RSSSF
-2001-0054,Zbrojovka Brno,Pacanda,10,,normal,RSSSF
-2001-0054,Zbrojovka Brno,Lib. Dosek,86,,normal,RSSSF
-2001-0055,Baník Ostrava,Prohaszka,53,,normal,RSSSF
-2001-0055,Bohemians 1905,Horak,71,,normal,RSSSF
-2001-0057,Jablonec,Seman,65,,penalti,RSSSF
-2001-0059,Sigma Olomouc,Kovac,13,,normal,RSSSF
-2001-0059,Sigma Olomouc,Vlcek,28,,normal,RSSSF
-2001-0059,Sigma Olomouc,Vlcek,42,,normal,RSSSF
-2001-0059,Opava,Rozsypal,77,,normal,RSSSF
-2001-0061,Sparta Praga,Hrotek,67,,contra,RSSSF
-2001-0062,Chmel Blšany,Velkoborsky,65,,normal,RSSSF
-2001-0062,Slavia Praga,T. Dosek,8,,normal,RSSSF
-2001-0062,Slavia Praga,Sedlacek,90,,normal,RSSSF
-2001-0064,Příbram,Kulic,24,,normal,RSSSF
-2001-0064,Sigma Olomouc,Vlcek,55,,normal,RSSSF
-2001-0065,Baník Ostrava,Pospech,4,,normal,RSSSF
-2001-0065,Baník Ostrava,Lukes,6,,normal,RSSSF
-2001-0065,Baník Ostrava,Bolf,36,,normal,RSSSF
-2001-0065,Baník Ostrava,Baros,62,,normal,RSSSF
-2001-0066,Zbrojovka Brno,Pacanda,22,,normal,RSSSF
-2001-0066,Zbrojovka Brno,Kadlec,64,,penalti,RSSSF
-2001-0066,Hradec Králové,Dvorak,88,,normal,RSSSF
-2001-0067,Slovan Liberec,Baffour,4,,normal,RSSSF
-2001-0067,Drnovice,Gomes,23,,normal,RSSSF
-2001-0068,Viktoria Žižkov,Straceny,29,,normal,RSSSF
-2001-0068,Viktoria Žižkov,Sebesta,45,,normal,RSSSF
-2001-0070,Baník Ostrava,Hogen,24,,contra,RSSSF
-2001-0070,Baník Ostrava,Baros,64,,normal,RSSSF
-2001-0070,Baník Ostrava,Baros,76,,normal,RSSSF
-2001-0070,Chmel Blšany,Hogen,79,,normal,RSSSF
-2001-0071,Drnovice,Lasota,29,,normal,RSSSF
-2001-0071,Drnovice,Tuma,66,,normal,RSSSF
-2001-0071,Drnovice,Gomes,67,,normal,RSSSF
-2001-0073,Slovan Liberec,Johana,12,,normal,RSSSF
-2001-0073,Slovan Liberec,Jun,88,,normal,RSSSF
-2001-0073,Slovan Liberec,Kozuch,89,,normal,RSSSF
-2001-0074,Teplice,Verbir,65,,penalti,RSSSF
-2001-0074,Slovácko,Nemcicky,45,,normal,RSSSF
-2001-0075,Viktoria Žižkov,Smarda,6,,normal,RSSSF
-2001-0075,Viktoria Žižkov,Chihuri,70,,normal,RSSSF
-2001-0076,Bohemians 1905,Sirl,20,,normal,RSSSF
-2001-0076,Bohemians 1905,Balaz,73,,normal,RSSSF
-2001-0076,Bohemians 1905,Balaz,87,,normal,RSSSF
-2001-0077,Viktoria Žižkov,Pikl,66,,normal,RSSSF
-2001-0077,Viktoria Žižkov,Straceny,80,,normal,RSSSF
-2001-0078,Sparta Praga,Jarosik,20,,normal,RSSSF
-2001-0078,Sparta Praga,Jarosik,90,,normal,RSSSF
-2001-0078,Sparta Praga,Novotny,49,,normal,RSSSF
-2001-0078,Sparta Praga,Holub,64,,normal,RSSSF
-2001-0079,Bohemians 1905,Balaz,33,,normal,RSSSF
-2001-0079,Bohemians 1905,Horak,90,,normal,RSSSF
-2001-0079,Hradec Králové,Skacel,29,,normal,RSSSF
-2001-0079,Hradec Králové,Vozabal,58,,normal,RSSSF
-2001-0080,Chmel Blšany,Selicha,50,,normal,RSSSF
-2001-0080,Teplice,Rampacek,1,,normal,RSSSF
-2001-0080,Teplice,Verbir,32,,penalti,RSSSF
-2001-0080,Teplice,Vachousek,68,,normal,RSSSF
-2001-0082,Příbram,Otepka,90,,penalti,RSSSF
-2001-0083,Slovan Liberec,Suskavcevic,17,,contra,RSSSF
-2001-0083,Slovan Liberec,Lukas,57,,normal,RSSSF
-2001-0084,Slovácko,Meduna,7,,normal,RSSSF
-2001-0084,Zbrojovka Brno,Pacanda,57,,normal,RSSSF
-2001-0084,Zbrojovka Brno,Pacanda,67,,normal,RSSSF
-2001-0087,Bohemians 1905,Kisel,26,,normal,RSSSF
-2001-0087,Bohemians 1905,M. Petrous,90,,normal,RSSSF
-2001-0087,Slovácko,Malar,45,,penalti,RSSSF
-2001-0089,Hradec Králové,Vozabal,35,,normal,RSSSF
-2001-0089,Viktoria Žižkov,Sabou,70,,normal,RSSSF
-2001-0089,Viktoria Žižkov,Janousek,89,,normal,RSSSF
-2001-0091,Slavia Praga,M. Muller,14,,normal,RSSSF
-2001-0091,Slavia Praga,A. Petrous,45,,normal,RSSSF
-2001-0091,Slavia Praga,A. Petrous,85,,normal,RSSSF
-2001-0091,Slavia Praga,A. Petrous,90,,penalti,RSSSF
-2001-0091,Slavia Praga,Zelenka,64,,normal,RSSSF
-2001-0091,Opava,Broulik,35,,normal,RSSSF
-2001-0091,Opava,Cernin,87,,normal,RSSSF
-2001-0092,Zbrojovka Brno,Sustr,36,,normal,RSSSF
-2001-0092,Zbrojovka Brno,Kotulek,73,,normal,RSSSF
-2001-0092,Chmel Blšany,D. Muller,90,,normal,RSSSF
-2001-0094,Bohemians 1905,Horak,8,,normal,RSSSF
-2001-0094,Bohemians 1905,Horak,32,,normal,RSSSF
-2001-0095,Baník Ostrava,Prohaszka,32,,normal,RSSSF
-2001-0095,Baník Ostrava,Zurek,45,,normal,RSSSF
-2001-0096,Příbram,Otepka,25,,normal,RSSSF
-2001-0096,Příbram,Macha,40,,normal,RSSSF
-2001-0096,Slavia Praga,Gedeon,26,,normal,RSSSF
-2001-0096,Slavia Praga,T. Dosek,43,,normal,RSSSF
-2001-0096,Slavia Praga,Zelenka,66,,normal,RSSSF
-2001-0097,Slovan Liberec,Stajner,32,,normal,RSSSF
-2001-0097,Slovan Liberec,Stajner,48,,normal,RSSSF
-2001-0097,Slovan Liberec,Stajner,65,,penalti,RSSSF
-2001-0097,Slovan Liberec,Lukas,77,,normal,RSSSF
-2001-0097,Teplice,Divecky,90,,normal,RSSSF
-2001-0098,Slovácko,Malar,8,,normal,RSSSF
-2001-0098,Slovácko,Blaha,90,,normal,RSSSF
-2001-0099,Sparta Praga,Kincl,26,,normal,RSSSF
-2001-0099,Sparta Praga,Kincl,31,,normal,RSSSF
-2001-0099,Sparta Praga,Holub,30,,normal,RSSSF
-2001-0099,Sparta Praga,Holub,39,,normal,RSSSF
-2001-0099,Sparta Praga,Jarosik,80,,normal,RSSSF
-2001-0099,Sparta Praga,Sionko,85,,normal,RSSSF
-2001-0100,Viktoria Žižkov,Chihuri,49,,normal,RSSSF
-2001-0100,Viktoria Žižkov,Sabou,82,,normal,RSSSF
-2001-0100,Viktoria Žižkov,Hunal,85,,normal,RSSSF
-2001-0100,Drnovice,Tuma,18,,normal,RSSSF
-2001-0100,Drnovice,Tuma,52,,penalti,RSSSF
-2001-0101,Bohemians 1905,Melecky,48,,normal,RSSSF
-2001-0101,Bohemians 1905,Balaz,50,,normal,RSSSF
-2001-0101,Sparta Praga,Labant,45,,penalti,RSSSF
-2001-0102,Baník Ostrava,Baros,56,,penalti,RSSSF
-2001-0102,Příbram,H. Siegl,12,,normal,RSSSF
-2001-0108,Slovan Liberec,Lukas,7,,normal,RSSSF
-2001-0108,Slovan Liberec,Nezmar,39,,normal,RSSSF
-2001-0108,Slovan Liberec,Stajner,79,,normal,RSSSF
-2001-0109,Sigma Olomouc,Reiter,5,,normal,RSSSF
-2001-0109,Sigma Olomouc,Vlcek,7,,normal,RSSSF
-2001-0109,Baník Ostrava,Baros,30,,normal,RSSSF
-2001-0110,Hradec Králové,Zoubek,43,,normal,RSSSF
-2001-0110,Hradec Králové,Cerny,90,,normal,RSSSF
-2001-0111,Drnovice,Gomes,60,,penalti,RSSSF
-2001-0111,Jablonec,T. Cizek,56,,normal,RSSSF
-2001-0112,Opava,Suchanek,32,,normal,RSSSF
-2001-0112,Opava,Diepold,71,,normal,RSSSF
-2001-0112,Zbrojovka Brno,Pacanda,51,,normal,RSSSF
-2001-0114,Slovan Liberec,Nezmar,10,,normal,RSSSF
-2001-0114,Slovan Liberec,Stajner,69,,normal,RSSSF
-2001-0114,Slovan Liberec,Stajner,90,,penalti,RSSSF
-2001-0114,Bohemians 1905,Melecky,54,,penalti,RSSSF
-2001-0114,Bohemians 1905,Senkerik,78,,normal,RSSSF
-2001-0115,Sparta Praga,Sionko,16,,normal,RSSSF
-2001-0115,Sparta Praga,Holub,78,,normal,RSSSF
-2001-0115,Sparta Praga,Hartig,82,,normal,RSSSF
-2001-0115,Slovácko,Blaha,54,,normal,RSSSF
-2001-0116,Viktoria Žižkov,Straceny,68,,penalti,RSSSF
-2001-0117,Drnovice,Gomes,49,,normal,RSSSF
-2001-0117,Drnovice,Pergl,62,,normal,RSSSF
-2001-0117,Slavia Praga,Zelenka,77,,normal,RSSSF
-2001-0117,Slavia Praga,Zelenka,81,,normal,RSSSF
-2001-0118,Sparta Praga,Kincl,18,,normal,RSSSF
-2001-0118,Sparta Praga,Sionko,53,,normal,RSSSF
-2001-0118,Sparta Praga,Holub,66,,normal,RSSSF
-2001-0118,Sparta Praga,Holub,90,,normal,RSSSF
-2001-0120,Hradec Králové,Zemanek,20,,normal,RSSSF
-2001-0120,Hradec Králové,Skacel,58,,normal,RSSSF
-2001-0120,Jablonec,Masek,10,,normal,RSSSF
-2001-0120,Jablonec,Seman,89,,normal,RSSSF
-2001-0121,Bohemians 1905,M. Petrous,44,,normal,RSSSF
-2001-0122,Příbram,Rychlik,72,,normal,RSSSF
-2001-0122,Zbrojovka Brno,Lib. Dosek,13,,normal,RSSSF
-2001-0122,Zbrojovka Brno,Valnoha,57,,normal,RSSSF
-2001-0123,Teplice,Vachosek,57,,normal,RSSSF
-2001-0123,Teplice,Divecky,68,,normal,RSSSF
-2001-0124,Slovan Liberec,Nezmar,9,,normal,RSSSF
-2001-0124,Slovan Liberec,Nezmar,58,,normal,RSSSF
-2001-0124,Slovan Liberec,Stajner,44,,normal,RSSSF
-2001-0124,Slovan Liberec,Stajner,60,,normal,RSSSF
-2001-0124,Slovácko,Kopacka,31,,penalti,RSSSF
-2001-0125,Teplice,Divecky,15,,normal,RSSSF
-2001-0125,Viktoria Žižkov,Oravec,31,,normal,RSSSF
-2001-0125,Viktoria Žižkov,Smarda,42,,normal,RSSSF
-2001-0125,Viktoria Žižkov,Chihuri,68,,normal,RSSSF
-2001-0127,Bohemians 1905,Balaz,44,,normal,RSSSF
-2001-0127,Bohemians 1905,Snajdr,75,,normal,RSSSF
-2001-0128,Chmel Blšany,Janda,84,,normal,RSSSF
-2001-0128,Slovan Liberec,Janu,24,,normal,RSSSF
-2001-0128,Slovan Liberec,Stajner,71,,normal,RSSSF
-2001-0129,Slavia Praga,Dostalek,38,,normal,RSSSF
-2001-0129,Slavia Praga,Kuchar,76,,normal,RSSSF
-2001-0129,Jablonec,Jun,25,,normal,RSSSF
-2001-0129,Jablonec,Petras,54,,normal,RSSSF
-2001-0131,Sparta Praga,Sionko,2,,normal,RSSSF
-2001-0131,Sparta Praga,T. Cizek,26,,normal,RSSSF
-2001-0132,Zbrojovka Brno,Kotulek,14,,normal,RSSSF
-2001-0132,Zbrojovka Brno,Pacanda,47,,normal,RSSSF
-2001-0132,Sigma Olomouc,Reiter,83,,normal,RSSSF
-2001-0134,Drnovice,Lasota,76,,normal,RSSSF
-2001-0134,Teplice,Vorisek,50,,normal,RSSSF
-2001-0136,Jablonec,Masek,42,,normal,RSSSF
-2001-0136,Jablonec,Homola,90,,normal,RSSSF
-2001-0136,Baník Ostrava,Matusovic,54,,normal,RSSSF
-2001-0136,Baník Ostrava,Bolf,65,,normal,RSSSF
-2001-0137,Chmel Blšany,Zakostelsky,24,,normal,RSSSF
-2001-0137,Chmel Blšany,Plesko,37,,normal,RSSSF
-2001-0139,Sigma Olomouc,Kucera,90,,normal,RSSSF
-2001-0139,Bohemians 1905,Dvorak,80,,normal,RSSSF
-2001-0140,Viktoria Žižkov,Pikl,64,,penalti,RSSSF
-2001-0140,Viktoria Žižkov,M. Pospisil,84,,normal,RSSSF
-2001-0140,Zbrojovka Brno,Kotulek,49,,normal,RSSSF
-2001-0141,Bohemians 1905,Senkerik,68,,normal,RSSSF
-2001-0141,Viktoria Žižkov,Hunal,45,,normal,RSSSF
-2001-0144,Slovan Liberec,Stajner,14,,normal,RSSSF
-2001-0144,Slovan Liberec,Nezmar,23,,normal,RSSSF
-2001-0145,Slovácko,Krupnik,6,,normal,RSSSF
-2001-0145,Slovácko,Kowalik,34,,normal,RSSSF
-2001-0145,Sigma Olomouc,P. Siegl,75,,normal,RSSSF
-2001-0146,Sparta Praga,T. Cizek,36,,normal,RSSSF
-2001-0146,Sparta Praga,Kincl,39,,normal,RSSSF
-2001-0146,Sparta Praga,Sionko,62,,normal,RSSSF
-2001-0146,Sparta Praga,Zelenka,72,,normal,RSSSF
-2001-0146,Opava,J. Baranek,49,,normal,RSSSF
-2001-0147,Zbrojovka Brno,Lib. Dosek,54,,normal,RSSSF
-2001-0147,Zbrojovka Brno,Sustr,84,,normal,RSSSF
-2001-0147,Drnovice,Krivanek,44,,contra,RSSSF
-2001-0148,Slavia Praga,Kuka,40,,normal,RSSSF
-2001-0148,Slavia Praga,Kuka,50,,normal,RSSSF
-2001-0148,Slavia Praga,Skacel,56,,normal,RSSSF
-2001-0150,Drnovice,Pergl,78,,normal,RSSSF
-2001-0150,Drnovice,Tuma,90,,normal,RSSSF
-2001-0151,Hradec Králové,Kriz,53,,normal,RSSSF
-2001-0151,Baník Ostrava,Prohaszka,8,,normal,RSSSF
-2001-0151,Baník Ostrava,Latal,16,,penalti,RSSSF
-2001-0151,Baník Ostrava,Zurek,83,,normal,RSSSF
-2001-0152,Zbrojovka Brno,Lib. Dosek,50,,normal,RSSSF
-2001-0152,Zbrojovka Brno,Valnoha,57,,normal,RSSSF
-2001-0153,Opava,Slachta,20,,normal,RSSSF
-2001-0153,Slovan Liberec,Zboncak,64,,normal,RSSSF
-2001-0153,Slovan Liberec,Nezmar,90,,normal,RSSSF
-2001-0154,Sigma Olomouc,Reiter,8,,normal,RSSSF
-2001-0154,Sigma Olomouc,Reiter,53,,normal,RSSSF
-2001-0154,Sigma Olomouc,Mucha,36,,normal,RSSSF
-2001-0154,Chmel Blšany,Selicha,14,,normal,RSSSF
-2001-0155,Viktoria Žižkov,Pikl,45,,penalti,RSSSF
-2001-0158,Bohemians 1905,Senkerik,21,,normal,RSSSF
-2001-0158,Jablonec,Michalek,47,,normal,RSSSF
-2001-0158,Jablonec,Hrotek,86,,normal,RSSSF
-2001-0160,Sparta Praga,Sionko,80,,penalti,RSSSF
-2001-0161,Teplice,Zelenka,13,,normal,RSSSF
-2001-0161,Teplice,Divecky,15,,normal,RSSSF
-2001-0161,Teplice,Horvath,37,,penalti,RSSSF
-2001-0161,Teplice,Vachousek,78,,normal,RSSSF
-2001-0163,Slovan Liberec,Johana,45,,normal,RSSSF
-2001-0163,Slovan Liberec,Nezmar,62,,normal,RSSSF
-2001-0164,Slovácko,Kowalik,28,,penalti,RSSSF
-2001-0164,Slovácko,Kowalik,59,,penalti,RSSSF
-2001-0164,Slovácko,Cincala,63,,normal,RSSSF
-2001-0164,Drnovice,Gomes,35,,normal,RSSSF
-2001-0165,Slavia Praga,A. Petrous,31,,normal,RSSSF
-2001-0165,Slavia Praga,Skacel,51,,normal,RSSSF
-2001-0165,Bohemians 1905,Sirl,12,,normal,RSSSF
-2001-0165,Bohemians 1905,Senkerik,29,,normal,RSSSF
-2001-0166,Baník Ostrava,Bolf,79,,normal,RSSSF
-2001-0166,Zbrojovka Brno,Pacanda,85,,normal,RSSSF
-2001-0167,Drnovice,Lasota,35,,normal,RSSSF
-2001-0167,Drnovice,Tuma,39,,normal,RSSSF
-2001-0168,Hradec Králové,Klapka,6,,normal,RSSSF
-2001-0168,Hradec Králové,Klapka,44,,normal,RSSSF
-2001-0168,Hradec Králové,Lesak,55,,normal,RSSSF
-2001-0169,Jablonec,Michalek,47,,normal,RSSSF
-2001-0169,Slovácko,Polach,53,,normal,RSSSF
-2001-0169,Slovácko,Meduna,61,,normal,RSSSF
-2001-0170,Příbram,Jarolim,73,,normal,RSSSF
-2001-0170,Příbram,Otepka,75,,normal,RSSSF
-2001-0172,Viktoria Žižkov,M. Pospisil,5,,normal,RSSSF
-2001-0172,Sparta Praga,Horak,30,,normal,RSSSF
-2001-0173,Baník Ostrava,Cervenka,5,,normal,RSSSF
-2001-0173,Baník Ostrava,Cervenka,90,,normal,RSSSF
-2001-0173,Baník Ostrava,Lukes,71,,normal,RSSSF
-2001-0173,Baník Ostrava,Zurek,88,,normal,RSSSF
-2001-0174,Chmel Blšany,Koubek,4,,normal,RSSSF
-2001-0174,Jablonec,Hrzan,71,,normal,RSSSF
-2001-0175,Opava,Suchanek,55,,normal,RSSSF
-2001-0175,Sigma Olomouc,Vlcek,18,,normal,RSSSF
-2001-0177,Slovácko,Meduna,22,,normal,RSSSF
-2001-0177,Slavia Praga,Vachousek,19,,normal,RSSSF
-2001-0177,Slavia Praga,Pitak,70,,normal,RSSSF
-2001-0177,Slavia Praga,Skacel,90,,normal,RSSSF
-2001-0178,Sparta Praga,J. Novotny,42,,normal,RSSSF
-2001-0178,Sparta Praga,J. Novotny,79,,normal,RSSSF
-2001-0178,Sparta Praga,Jarosik,77,,normal,RSSSF
-2001-0179,Zbrojovka Brno,Lib. Dosek,16,,normal,RSSSF
-2001-0179,Zbrojovka Brno,Kadlec,90,,penalti,RSSSF
-2001-0179,Teplice,Verbir,82,,normal,RSSSF
-2001-0181,Drnovice,Tuma,55,,normal,RSSSF
-2001-0181,Slovan Liberec,Baffour,32,,normal,RSSSF
-2001-0181,Slovan Liberec,Johana,45,,normal,RSSSF
-2001-0181,Slovan Liberec,Nezmar,77,,normal,RSSSF
-2001-0182,Jablonec,Petras,8,,normal,RSSSF
-2001-0182,Jablonec,Masek,23,,normal,RSSSF
-2001-0183,Sigma Olomouc,Reiter,55,,normal,RSSSF
-2001-0183,Příbram,Smejkal,28,,normal,RSSSF
-2001-0183,Příbram,Riegel,68,,normal,RSSSF
-2001-0184,Slavia Praga,Dostalek,43,,normal,RSSSF
-2001-0184,Slavia Praga,Dostalek,71,,normal,RSSSF
-2001-0184,Slavia Praga,Vachousek,90,,normal,RSSSF
-2001-0184,Chmel Blšany,Toth,13,,normal,RSSSF
-2001-0185,Baník Ostrava,Drozd,32,,normal,RSSSF
-2001-0185,Slovácko,Vajda,69,,normal,RSSSF
-2001-0187,Teplice,Skala,4,,normal,RSSSF
-2001-0187,Teplice,Rampacek,48,,normal,RSSSF
-2001-0187,Teplice,Zelenka,76,,normal,RSSSF
-2001-0187,Bohemians 1905,Senkerik,30,,normal,RSSSF
-2001-0187,Bohemians 1905,Senkerik,64,,normal,RSSSF
-2001-0188,Chmel Blšany,Hogen,41,,normal,RSSSF
-2001-0188,Chmel Blšany,Hogen,67,,normal,RSSSF
-2001-0188,Chmel Blšany,Vladyka,84,,normal,RSSSF
-2001-0188,Sigma Olomouc,Hapal,44,,normal,RSSSF
-2001-0189,Slovan Liberec,Stajner,69,,penalti,RSSSF
-2001-0189,Opava,Suchanek,90,,normal,RSSSF
-2001-0190,Viktoria Žižkov,M. Pospisil,38,,normal,RSSSF
-2001-0191,Zbrojovka Brno,Pacanda,60,,normal,RSSSF
-2001-0191,Zbrojovka Brno,Sustr,70,,normal,RSSSF
+2001-0035,Baník Ostrava,Bolf,34,,normal,RSSSF
+2001-0036,Bohemians 1905,Mares,90,,normal,RSSSF
+2001-0037,Chmel Blšany,Hogen,41,,normal,RSSSF
+2001-0037,Chmel Blšany,Hogen,67,,normal,RSSSF
+2001-0037,Chmel Blšany,Vladyka,84,,normal,RSSSF
+2001-0037,Sigma Olomouc,Hapal,44,,normal,RSSSF
+2001-0038,Slovan Liberec,Stajner,69,,penalti,RSSSF
+2001-0038,Opava,Suchanek,90,,normal,RSSSF
+2001-0039,Viktoria Žižkov,M. Pospisil,38,,normal,RSSSF
+2001-0040,Zbrojovka Brno,Pacanda,60,,normal,RSSSF
+2001-0040,Zbrojovka Brno,Sustr,70,,normal,RSSSF
+2001-0041,Sparta Praga,Hartig,32,,normal,RSSSF
+2001-0041,Sparta Praga,Sionko,60,,normal,RSSSF
+2001-0041,Sparta Praga,Jarosik,85,,normal,RSSSF
+2001-0042,Teplice,Divecky,10,,normal,RSSSF
+2001-0042,Teplice,Verbir,42,,normal,RSSSF
+2001-0043,Viktoria Žižkov,Sabou,47,,normal,RSSSF
+2001-0043,Viktoria Žižkov,Sabou,80,,normal,RSSSF
+2001-0043,Chmel Blšany,Zakostelsky,56,,normal,RSSSF
+2001-0043,Chmel Blšany,Zakostelsky,82,,normal,RSSSF
+2001-0044,Drnovice,Zemanek,8,,normal,RSSSF
+2001-0044,Slovácko,Polach,84,,normal,RSSSF
+2001-0045,Hradec Králové,Vozabal,19,,normal,RSSSF
+2001-0045,Hradec Králové,Pitak,47,,normal,RSSSF
+2001-0047,Příbram,Nezmar,4,,normal,RSSSF
+2001-0047,Slovan Liberec,H. Siegl,45,,normal,RSSSF
+2001-0048,Slavia Praga,T. Dosek,44,,normal,RSSSF
+2001-0048,Zbrojovka Brno,Dostalek,17,,contra,RSSSF
+2001-0049,Zbrojovka Brno,Zivny,26,,normal,RSSSF
+2001-0049,Baník Ostrava,Baros,83,,penalti,RSSSF
+2001-0050,Sparta Praga,Hartig,28,,normal,RSSSF
+2001-0050,Sparta Praga,Labant,30,,normal,RSSSF
+2001-0051,Chmel Blšany,Selicha,38,,normal,RSSSF
+2001-0051,Drnovice,Tuma,35,,normal,RSSSF
+2001-0051,Drnovice,Zemanek,53,,normal,RSSSF
+2001-0051,Drnovice,Gomes,63,,normal,RSSSF
+2001-0052,Opava,Hampel,61,,normal,RSSSF
+2001-0052,Příbram,H. Siegl,24,,normal,RSSSF
+2001-0052,Příbram,H. Siegl,84,,normal,RSSSF
+2001-0053,Slovan Liberec,Stajner,16,,penalti,RSSSF
+2001-0053,Slovan Liberec,Pilny,27,,normal,RSSSF
+2001-0053,Slovan Liberec,Baffour,90,,normal,RSSSF
+2001-0053,Sigma Olomouc,Rozehnal,18,,normal,RSSSF
+2001-0053,Sigma Olomouc,P. Siegl,75,,penalti,RSSSF
+2001-0053,Sigma Olomouc,Latal,78,,normal,RSSSF
+2001-0055,Teplice,Divecky,39,,normal,RSSSF
+2001-0055,Teplice,Divecky,42,,normal,RSSSF
+2001-0055,Teplice,Verbir,11,,penalti,RSSSF
+2001-0055,Teplice,Kolomaznik,55,,normal,RSSSF
+2001-0055,Hradec Králové,Skacel,28,,normal,RSSSF
+2001-0055,Hradec Králové,Skacel,90,,normal,RSSSF
+2001-0055,Hradec Králové,Pitak,45,,normal,RSSSF
+2001-0056,Bohemians 1905,Cincala,68,,normal,RSSSF
+2001-0057,Sparta Praga,Kincl,56,,normal,RSSSF
+2001-0057,Sparta Praga,Kincl,76,,normal,RSSSF
+2001-0058,Teplice,Verbir,59,,normal,RSSSF
+2001-0058,Teplice,Vachosek,60,,normal,RSSSF
+2001-0058,Zbrojovka Brno,Pacanda,10,,normal,RSSSF
+2001-0058,Zbrojovka Brno,Lib. Dosek,86,,normal,RSSSF
+2001-0059,Baník Ostrava,Prohaszka,53,,normal,RSSSF
+2001-0059,Bohemians 1905,Horak,71,,normal,RSSSF
+2001-0060,Hradec Králové,Zoubek,17,,normal,RSSSF
+2001-0061,Jablonec,Seman,65,,penalti,RSSSF
+2001-0062,Slovácko,Blaha,64,,normal,RSSSF
+2001-0063,Sigma Olomouc,Kovac,13,,normal,RSSSF
+2001-0063,Sigma Olomouc,Vlcek,28,,normal,RSSSF
+2001-0063,Sigma Olomouc,Vlcek,42,,normal,RSSSF
+2001-0063,Opava,Rozsypal,77,,normal,RSSSF
+2001-0064,Bohemians 1905,Petrous,72,,normal,RSSSF
+2001-0065,Sparta Praga,Hrotek,67,,contra,RSSSF
+2001-0066,Chmel Blšany,Velkoborsky,65,,normal,RSSSF
+2001-0066,Slavia Praga,T. Dosek,8,,normal,RSSSF
+2001-0066,Slavia Praga,Sedlacek,90,,normal,RSSSF
+2001-0067,Viktoria Žižkov,Sabou,54,,normal,RSSSF
+2001-0068,Příbram,Kulic,24,,normal,RSSSF
+2001-0068,Sigma Olomouc,Vlcek,55,,normal,RSSSF
+2001-0069,Baník Ostrava,Pospech,4,,normal,RSSSF
+2001-0069,Baník Ostrava,Lukes,6,,normal,RSSSF
+2001-0069,Baník Ostrava,Bolf,36,,normal,RSSSF
+2001-0069,Baník Ostrava,Baros,62,,normal,RSSSF
+2001-0070,Zbrojovka Brno,Pacanda,22,,normal,RSSSF
+2001-0070,Zbrojovka Brno,Kadlec,64,,penalti,RSSSF
+2001-0070,Hradec Králové,Dvorak,88,,normal,RSSSF
+2001-0071,Slovan Liberec,Baffour,4,,normal,RSSSF
+2001-0071,Drnovice,Gomes,23,,normal,RSSSF
+2001-0072,Viktoria Žižkov,Straceny,29,,normal,RSSSF
+2001-0072,Viktoria Žižkov,Sebesta,45,,normal,RSSSF
+2001-0073,Hradec Králové,Vozabal,35,,normal,RSSSF
+2001-0074,Sparta Praga,Jarosik,80,,normal,RSSSF
+2001-0075,Baník Ostrava,Hogen,24,,contra,RSSSF
+2001-0075,Baník Ostrava,Baros,64,,normal,RSSSF
+2001-0075,Baník Ostrava,Baros,76,,normal,RSSSF
+2001-0075,Chmel Blšany,Hogen,79,,normal,RSSSF
+2001-0076,Drnovice,Lasota,29,,normal,RSSSF
+2001-0076,Drnovice,Tuma,66,,normal,RSSSF
+2001-0076,Drnovice,Gomes,67,,normal,RSSSF
+2001-0077,Slovan Liberec,Johana,12,,normal,RSSSF
+2001-0077,Slovan Liberec,Jun,88,,normal,RSSSF
+2001-0077,Slovan Liberec,Kozuch,89,,normal,RSSSF
+2001-0078,Teplice,Verbir,65,,penalti,RSSSF
+2001-0078,Slovácko,Nemcicky,45,,normal,RSSSF
+2001-0079,Viktoria Žižkov,Smarda,6,,normal,RSSSF
+2001-0079,Viktoria Žižkov,Chihuri,70,,normal,RSSSF
+2001-0080,Bohemians 1905,Sirl,20,,normal,RSSSF
+2001-0080,Bohemians 1905,Balaz,73,,normal,RSSSF
+2001-0080,Bohemians 1905,Balaz,87,,normal,RSSSF
+2001-0081,Viktoria Žižkov,Pikl,66,,normal,RSSSF
+2001-0081,Viktoria Žižkov,Straceny,80,,normal,RSSSF
+2001-0082,Sparta Praga,Jarosik,20,,normal,RSSSF
+2001-0082,Sparta Praga,Jarosik,90,,normal,RSSSF
+2001-0082,Sparta Praga,Novotny,49,,normal,RSSSF
+2001-0082,Sparta Praga,Holub,64,,normal,RSSSF
+2001-0083,Bohemians 1905,Balaz,33,,normal,RSSSF
+2001-0083,Bohemians 1905,Horak,90,,normal,RSSSF
+2001-0083,Hradec Králové,Skacel,29,,normal,RSSSF
+2001-0083,Hradec Králové,Vozabal,58,,normal,RSSSF
+2001-0084,Chmel Blšany,Selicha,50,,normal,RSSSF
+2001-0084,Teplice,Rampacek,1,,normal,RSSSF
+2001-0084,Teplice,Verbir,32,,penalti,RSSSF
+2001-0084,Teplice,Vachousek,68,,normal,RSSSF
+2001-0085,Opava,Kutty,13,,normal,RSSSF
+2001-0086,Příbram,Otepka,90,,penalti,RSSSF
+2001-0087,Slovan Liberec,Suskavcevic,17,,contra,RSSSF
+2001-0087,Slovan Liberec,Lukas,57,,normal,RSSSF
+2001-0088,Slovácko,Meduna,7,,normal,RSSSF
+2001-0088,Zbrojovka Brno,Pacanda,57,,normal,RSSSF
+2001-0088,Zbrojovka Brno,Pacanda,67,,normal,RSSSF
+2001-0089,Sparta Praga,Sionko,8,,normal,RSSSF
+2001-0091,Bohemians 1905,Kisel,26,,normal,RSSSF
+2001-0091,Bohemians 1905,M. Petrous,90,,normal,RSSSF
+2001-0091,Slovácko,Malar,45,,penalti,RSSSF
+2001-0092,Sigma Olomouc,Mucha,86,,normal,RSSSF
+2001-0093,Hradec Králové,Vozabal,35,,normal,RSSSF
+2001-0093,Viktoria Žižkov,Sabou,70,,normal,RSSSF
+2001-0093,Viktoria Žižkov,Janousek,89,,normal,RSSSF
+2001-0094,Jablonec,Seman,64,,normal,RSSSF
+2001-0095,Slavia Praga,M. Muller,14,,normal,RSSSF
+2001-0095,Slavia Praga,A. Petrous,45,,normal,RSSSF
+2001-0095,Slavia Praga,A. Petrous,85,,normal,RSSSF
+2001-0095,Slavia Praga,A. Petrous,90,,penalti,RSSSF
+2001-0095,Slavia Praga,Zelenka,64,,normal,RSSSF
+2001-0095,Opava,Broulik,35,,normal,RSSSF
+2001-0095,Opava,Cernin,87,,normal,RSSSF
+2001-0096,Zbrojovka Brno,Sustr,36,,normal,RSSSF
+2001-0096,Zbrojovka Brno,Kotulek,73,,normal,RSSSF
+2001-0096,Chmel Blšany,D. Muller,90,,normal,RSSSF
+2001-0098,Bohemians 1905,Horak,8,,normal,RSSSF
+2001-0098,Bohemians 1905,Horak,32,,normal,RSSSF
+2001-0099,Baník Ostrava,Prohaszka,32,,normal,RSSSF
+2001-0099,Baník Ostrava,Zurek,45,,normal,RSSSF
+2001-0100,Příbram,Otepka,25,,normal,RSSSF
+2001-0100,Příbram,Macha,40,,normal,RSSSF
+2001-0100,Slavia Praga,Gedeon,26,,normal,RSSSF
+2001-0100,Slavia Praga,T. Dosek,43,,normal,RSSSF
+2001-0100,Slavia Praga,Zelenka,66,,normal,RSSSF
+2001-0101,Slovan Liberec,Stajner,32,,normal,RSSSF
+2001-0101,Slovan Liberec,Stajner,48,,normal,RSSSF
+2001-0101,Slovan Liberec,Stajner,65,,penalti,RSSSF
+2001-0101,Slovan Liberec,Lukas,77,,normal,RSSSF
+2001-0101,Teplice,Divecky,90,,normal,RSSSF
+2001-0102,Slovácko,Malar,8,,normal,RSSSF
+2001-0102,Slovácko,Blaha,90,,normal,RSSSF
+2001-0103,Sparta Praga,Kincl,26,,normal,RSSSF
+2001-0103,Sparta Praga,Kincl,31,,normal,RSSSF
+2001-0103,Sparta Praga,Holub,30,,normal,RSSSF
+2001-0103,Sparta Praga,Holub,39,,normal,RSSSF
+2001-0103,Sparta Praga,Jarosik,80,,normal,RSSSF
+2001-0103,Sparta Praga,Sionko,85,,normal,RSSSF
+2001-0104,Viktoria Žižkov,Chihuri,49,,normal,RSSSF
+2001-0104,Viktoria Žižkov,Sabou,82,,normal,RSSSF
+2001-0104,Viktoria Žižkov,Hunal,85,,normal,RSSSF
+2001-0104,Drnovice,Tuma,18,,normal,RSSSF
+2001-0104,Drnovice,Tuma,52,,penalti,RSSSF
+2001-0105,Bohemians 1905,Melecky,48,,normal,RSSSF
+2001-0105,Bohemians 1905,Balaz,50,,normal,RSSSF
+2001-0105,Sparta Praga,Labant,45,,penalti,RSSSF
+2001-0106,Baník Ostrava,Baros,56,,penalti,RSSSF
+2001-0106,Příbram,H. Siegl,12,,normal,RSSSF
+2001-0107,Hradec Králové,Klapka,23,,normal,RSSSF
+2001-0108,Jablonec,Homola,61,,normal,RSSSF
+2001-0110,Chmel Blšany,Hogen,24,,normal,RSSSF
+2001-0111,Teplice,Rampacek,69,,normal,RSSSF
+2001-0112,Slovan Liberec,Lukas,7,,normal,RSSSF
+2001-0112,Slovan Liberec,Nezmar,39,,normal,RSSSF
+2001-0112,Slovan Liberec,Stajner,79,,normal,RSSSF
+2001-0113,Sigma Olomouc,Reiter,5,,normal,RSSSF
+2001-0113,Sigma Olomouc,Vlcek,7,,normal,RSSSF
+2001-0113,Baník Ostrava,Baros,30,,normal,RSSSF
+2001-0114,Hradec Králové,Zoubek,43,,normal,RSSSF
+2001-0114,Hradec Králové,Cerny,90,,normal,RSSSF
+2001-0115,Drnovice,Gomes,60,,penalti,RSSSF
+2001-0115,Jablonec,T. Cizek,56,,normal,RSSSF
+2001-0116,Opava,Suchanek,32,,normal,RSSSF
+2001-0116,Opava,Diepold,71,,normal,RSSSF
+2001-0116,Zbrojovka Brno,Pacanda,51,,normal,RSSSF
+2001-0117,Příbram,Kulic,23,,normal,RSSSF
+2001-0118,Slovan Liberec,Nezmar,10,,normal,RSSSF
+2001-0118,Slovan Liberec,Stajner,69,,normal,RSSSF
+2001-0118,Slovan Liberec,Stajner,90,,penalti,RSSSF
+2001-0118,Bohemians 1905,Melecky,54,,penalti,RSSSF
+2001-0118,Bohemians 1905,Senkerik,78,,normal,RSSSF
+2001-0119,Sparta Praga,Sionko,16,,normal,RSSSF
+2001-0119,Sparta Praga,Holub,78,,normal,RSSSF
+2001-0119,Sparta Praga,Hartig,82,,normal,RSSSF
+2001-0119,Slovácko,Blaha,54,,normal,RSSSF
+2001-0120,Viktoria Žižkov,Straceny,68,,penalti,RSSSF
+2001-0121,Drnovice,Gomes,49,,normal,RSSSF
+2001-0121,Drnovice,Pergl,62,,normal,RSSSF
+2001-0121,Slavia Praga,Zelenka,77,,normal,RSSSF
+2001-0121,Slavia Praga,Zelenka,81,,normal,RSSSF
+2001-0122,Sparta Praga,Kincl,18,,normal,RSSSF
+2001-0122,Sparta Praga,Sionko,53,,normal,RSSSF
+2001-0122,Sparta Praga,Holub,66,,normal,RSSSF
+2001-0122,Sparta Praga,Holub,90,,normal,RSSSF
+2001-0123,Hradec Králové,Zemanek,20,,normal,RSSSF
+2001-0123,Hradec Králové,Skacel,58,,normal,RSSSF
+2001-0123,Jablonec,Masek,10,,normal,RSSSF
+2001-0123,Jablonec,Seman,89,,normal,RSSSF
+2001-0124,Bohemians 1905,M. Petrous,44,,normal,RSSSF
+2001-0125,Příbram,Rychlik,72,,normal,RSSSF
+2001-0125,Zbrojovka Brno,Lib. Dosek,13,,normal,RSSSF
+2001-0125,Zbrojovka Brno,Valnoha,57,,normal,RSSSF
+2001-0126,Teplice,Vachosek,57,,normal,RSSSF
+2001-0126,Teplice,Divecky,68,,normal,RSSSF
+2001-0127,Slovan Liberec,Nezmar,9,,normal,RSSSF
+2001-0127,Slovan Liberec,Nezmar,58,,normal,RSSSF
+2001-0127,Slovan Liberec,Stajner,44,,normal,RSSSF
+2001-0127,Slovan Liberec,Stajner,60,,normal,RSSSF
+2001-0127,Slovácko,Kopacka,31,,penalti,RSSSF
+2001-0128,Viktoria Žižkov,Janousek,69,,normal,RSSSF
+2001-0129,Teplice,Divecky,15,,normal,RSSSF
+2001-0129,Viktoria Žižkov,Oravec,31,,normal,RSSSF
+2001-0129,Viktoria Žižkov,Smarda,42,,normal,RSSSF
+2001-0129,Viktoria Žižkov,Chihuri,68,,normal,RSSSF
+2001-0130,Baník Ostrava,Drozd,53,,normal,RSSSF
+2001-0131,Bohemians 1905,Balaz,44,,normal,RSSSF
+2001-0131,Bohemians 1905,Snajdr,75,,normal,RSSSF
+2001-0132,Chmel Blšany,Janda,84,,normal,RSSSF
+2001-0132,Slovan Liberec,Janu,24,,normal,RSSSF
+2001-0132,Slovan Liberec,Stajner,71,,normal,RSSSF
+2001-0133,Slavia Praga,Dostalek,38,,normal,RSSSF
+2001-0133,Slavia Praga,Kuchar,76,,normal,RSSSF
+2001-0133,Jablonec,Jun,25,,normal,RSSSF
+2001-0133,Jablonec,Petras,54,,normal,RSSSF
+2001-0134,Slovácko,Polach,29,,normal,RSSSF
+2001-0135,Sparta Praga,Sionko,2,,normal,RSSSF
+2001-0135,Sparta Praga,T. Cizek,26,,normal,RSSSF
+2001-0136,Zbrojovka Brno,Kotulek,14,,normal,RSSSF
+2001-0136,Zbrojovka Brno,Pacanda,47,,normal,RSSSF
+2001-0136,Sigma Olomouc,Reiter,83,,normal,RSSSF
+2001-0137,Slovan Liberec,Kolousek,62,,normal,RSSSF
+2001-0138,Drnovice,Lasota,76,,normal,RSSSF
+2001-0138,Teplice,Vorisek,50,,normal,RSSSF
+2001-0140,Jablonec,Masek,42,,normal,RSSSF
+2001-0140,Jablonec,Homola,90,,normal,RSSSF
+2001-0140,Baník Ostrava,Matusovic,54,,normal,RSSSF
+2001-0140,Baník Ostrava,Bolf,65,,normal,RSSSF
+2001-0141,Chmel Blšany,Zakostelsky,24,,normal,RSSSF
+2001-0141,Chmel Blšany,Plesko,37,,normal,RSSSF
+2001-0142,Příbram,Siegl,37,,normal,RSSSF
+2001-0143,Sigma Olomouc,Kucera,90,,normal,RSSSF
+2001-0143,Bohemians 1905,Dvorak,80,,normal,RSSSF
+2001-0144,Viktoria Žižkov,Pikl,64,,penalti,RSSSF
+2001-0144,Viktoria Žižkov,M. Pospisil,84,,normal,RSSSF
+2001-0144,Zbrojovka Brno,Kotulek,49,,normal,RSSSF
+2001-0145,Bohemians 1905,Senkerik,68,,normal,RSSSF
+2001-0145,Viktoria Žižkov,Hunal,45,,normal,RSSSF
+2001-0147,Příbram,Jarolim,7,,normal,RSSSF
+2001-0148,Slovan Liberec,Stajner,14,,normal,RSSSF
+2001-0148,Slovan Liberec,Nezmar,23,,normal,RSSSF
+2001-0149,Slovácko,Krupnik,6,,normal,RSSSF
+2001-0149,Slovácko,Kowalik,34,,normal,RSSSF
+2001-0149,Sigma Olomouc,P. Siegl,75,,normal,RSSSF
+2001-0150,Sparta Praga,T. Cizek,36,,normal,RSSSF
+2001-0150,Sparta Praga,Kincl,39,,normal,RSSSF
+2001-0150,Sparta Praga,Sionko,62,,normal,RSSSF
+2001-0150,Sparta Praga,Zelenka,72,,normal,RSSSF
+2001-0150,Opava,J. Baranek,49,,normal,RSSSF
+2001-0151,Zbrojovka Brno,Lib. Dosek,54,,normal,RSSSF
+2001-0151,Zbrojovka Brno,Sustr,84,,normal,RSSSF
+2001-0151,Drnovice,Krivanek,44,,contra,RSSSF
+2001-0152,Slavia Praga,Kuka,40,,normal,RSSSF
+2001-0152,Slavia Praga,Kuka,50,,normal,RSSSF
+2001-0152,Slavia Praga,Skacel,56,,normal,RSSSF
+2001-0154,Drnovice,Pergl,78,,normal,RSSSF
+2001-0154,Drnovice,Tuma,90,,normal,RSSSF
+2001-0155,Hradec Králové,Kriz,53,,normal,RSSSF
+2001-0155,Baník Ostrava,Prohaszka,8,,normal,RSSSF
+2001-0155,Baník Ostrava,Latal,16,,penalti,RSSSF
+2001-0155,Baník Ostrava,Zurek,83,,normal,RSSSF
+2001-0156,Zbrojovka Brno,Lib. Dosek,50,,normal,RSSSF
+2001-0156,Zbrojovka Brno,Valnoha,57,,normal,RSSSF
+2001-0157,Opava,Slachta,20,,normal,RSSSF
+2001-0157,Slovan Liberec,Zboncak,64,,normal,RSSSF
+2001-0157,Slovan Liberec,Nezmar,90,,normal,RSSSF
+2001-0158,Sigma Olomouc,Reiter,8,,normal,RSSSF
+2001-0158,Sigma Olomouc,Reiter,53,,normal,RSSSF
+2001-0158,Sigma Olomouc,Mucha,36,,normal,RSSSF
+2001-0158,Chmel Blšany,Selicha,14,,normal,RSSSF
+2001-0159,Viktoria Žižkov,Pikl,45,,penalti,RSSSF
+2001-0162,Bohemians 1905,Senkerik,21,,normal,RSSSF
+2001-0162,Jablonec,Michalek,47,,normal,RSSSF
+2001-0162,Jablonec,Hrotek,86,,normal,RSSSF
+2001-0164,Sparta Praga,Sionko,80,,penalti,RSSSF
+2001-0165,Teplice,Zelenka,13,,normal,RSSSF
+2001-0165,Teplice,Divecky,15,,normal,RSSSF
+2001-0165,Teplice,Horvath,37,,penalti,RSSSF
+2001-0165,Teplice,Vachousek,78,,normal,RSSSF
+2001-0167,Slovan Liberec,Johana,45,,normal,RSSSF
+2001-0167,Slovan Liberec,Nezmar,62,,normal,RSSSF
+2001-0168,Slovácko,Kowalik,28,,penalti,RSSSF
+2001-0168,Slovácko,Kowalik,59,,penalti,RSSSF
+2001-0168,Slovácko,Cincala,63,,normal,RSSSF
+2001-0168,Drnovice,Gomes,35,,normal,RSSSF
+2001-0169,Slavia Praga,A. Petrous,31,,normal,RSSSF
+2001-0169,Slavia Praga,Skacel,51,,normal,RSSSF
+2001-0169,Bohemians 1905,Sirl,12,,normal,RSSSF
+2001-0169,Bohemians 1905,Senkerik,29,,normal,RSSSF
+2001-0170,Baník Ostrava,Bolf,79,,normal,RSSSF
+2001-0170,Zbrojovka Brno,Pacanda,85,,normal,RSSSF
+2001-0171,Drnovice,Lasota,35,,normal,RSSSF
+2001-0171,Drnovice,Tuma,39,,normal,RSSSF
+2001-0172,Hradec Králové,Klapka,6,,normal,RSSSF
+2001-0172,Hradec Králové,Klapka,44,,normal,RSSSF
+2001-0172,Hradec Králové,Lesak,55,,normal,RSSSF
+2001-0173,Jablonec,Michalek,47,,normal,RSSSF
+2001-0173,Slovácko,Polach,53,,normal,RSSSF
+2001-0173,Slovácko,Meduna,61,,normal,RSSSF
+2001-0174,Příbram,Jarolim,73,,normal,RSSSF
+2001-0174,Příbram,Otepka,75,,normal,RSSSF
+2001-0176,Viktoria Žižkov,M. Pospisil,5,,normal,RSSSF
+2001-0176,Sparta Praga,Horak,30,,normal,RSSSF
+2001-0177,Baník Ostrava,Cervenka,5,,normal,RSSSF
+2001-0177,Baník Ostrava,Cervenka,90,,normal,RSSSF
+2001-0177,Baník Ostrava,Lukes,71,,normal,RSSSF
+2001-0177,Baník Ostrava,Zurek,88,,normal,RSSSF
+2001-0178,Chmel Blšany,Koubek,4,,normal,RSSSF
+2001-0178,Jablonec,Hrzan,71,,normal,RSSSF
+2001-0179,Opava,Suchanek,55,,normal,RSSSF
+2001-0179,Sigma Olomouc,Vlcek,18,,normal,RSSSF
+2001-0181,Slovácko,Meduna,22,,normal,RSSSF
+2001-0181,Slavia Praga,Vachousek,19,,normal,RSSSF
+2001-0181,Slavia Praga,Pitak,70,,normal,RSSSF
+2001-0181,Slavia Praga,Skacel,90,,normal,RSSSF
+2001-0182,Sparta Praga,J. Novotny,42,,normal,RSSSF
+2001-0182,Sparta Praga,J. Novotny,79,,normal,RSSSF
+2001-0182,Sparta Praga,Jarosik,77,,normal,RSSSF
+2001-0183,Zbrojovka Brno,Lib. Dosek,16,,normal,RSSSF
+2001-0183,Zbrojovka Brno,Kadlec,90,,penalti,RSSSF
+2001-0183,Teplice,Verbir,82,,normal,RSSSF
+2001-0184,Slovan Liberec,Nezmar,90,,normal,RSSSF
+2001-0185,Drnovice,Tuma,55,,normal,RSSSF
+2001-0185,Slovan Liberec,Baffour,32,,normal,RSSSF
+2001-0185,Slovan Liberec,Johana,45,,normal,RSSSF
+2001-0185,Slovan Liberec,Nezmar,77,,normal,RSSSF
+2001-0186,Jablonec,Petras,8,,normal,RSSSF
+2001-0186,Jablonec,Masek,23,,normal,RSSSF
+2001-0187,Sigma Olomouc,Reiter,55,,normal,RSSSF
+2001-0187,Příbram,Smejkal,28,,normal,RSSSF
+2001-0187,Příbram,Riegel,68,,normal,RSSSF
+2001-0188,Slavia Praga,Dostalek,43,,normal,RSSSF
+2001-0188,Slavia Praga,Dostalek,71,,normal,RSSSF
+2001-0188,Slavia Praga,Vachousek,90,,normal,RSSSF
+2001-0188,Chmel Blšany,Toth,13,,normal,RSSSF
+2001-0189,Baník Ostrava,Drozd,32,,normal,RSSSF
+2001-0189,Slovácko,Vajda,69,,normal,RSSSF
+2001-0191,Teplice,Skala,4,,normal,RSSSF
+2001-0191,Teplice,Rampacek,48,,normal,RSSSF
+2001-0191,Teplice,Zelenka,76,,normal,RSSSF
+2001-0191,Bohemians 1905,Senkerik,30,,normal,RSSSF
+2001-0191,Bohemians 1905,Senkerik,64,,normal,RSSSF
 2001-0192,Viktoria Žižkov,Pikl,4,,penalti,RSSSF
 2001-0192,Viktoria Žižkov,Sabou,57,,normal,RSSSF
 2001-0193,Sparta Praga,Jun,44,,normal,RSSSF
 2001-0193,Slavia Praga,Dostalek,86,,normal,RSSSF
+2001-0194,Bohemians 1905,Dvorak,58,,normal,RSSSF
 2001-0195,Chmel Blšany,Sourada,15,,normal,RSSSF
 2001-0195,Chmel Blšany,Zemlik,43,,normal,RSSSF
 2001-0195,Chmel Blšany,Licka,56,,penalti,RSSSF
@@ -2122,6 +2236,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0200,Slovan Liberec,Nezmar,35,,normal,RSSSF
 2001-0200,Slovan Liberec,Petras,41,,contra,RSSSF
 2001-0200,Slovan Liberec,Stajner,90,,normal,RSSSF
+2001-0201,Baník Ostrava,Bolf,63,,normal,RSSSF
+2001-0202,Příbram,Pergl,11,,normal,RSSSF
 2001-0203,Hradec Králové,Kraus,1,,normal,RSSSF
 2001-0203,Hradec Králové,Janacek,33,,contra,RSSSF
 2001-0204,Jablonec,Weber,10,,penalti,RSSSF
@@ -2136,6 +2252,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0206,Teplice,Tesarik,58,,normal,RSSSF
 2001-0206,Teplice,Tesarik,80,,normal,RSSSF
 2001-0206,Chmel Blšany,Zemlik,12,,normal,RSSSF
+2001-0207,Viktoria Žižkov,Oravec,60,,normal,RSSSF
+2001-0209,Slovan Liberec,Baffour,84,,normal,RSSSF
 2001-0210,Sparta Praga,Horak,10,,normal,RSSSF
 2001-0210,Sparta Praga,Mares,26,,normal,RSSSF
 2001-0210,Teplice,Dolezal,22,,normal,RSSSF
@@ -2165,16 +2283,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0218,Baník Ostrava,Gill,11,,contra,RSSSF
 2001-0218,Opava,Suchanek,40,,normal,RSSSF
 2001-0218,Opava,Hampel,68,,normal,RSSSF
+2001-0219,Chmel Blšany,Sourada,63,,normal,RSSSF
 2001-0220,Drnovice,Lasota,25,,normal,RSSSF
 2001-0220,Viktoria Žižkov,Sebesta,3,,normal,RSSSF
 2001-0220,Viktoria Žižkov,Oravec,13,,normal,RSSSF
 2001-0221,Hradec Králové,Zoubek,6,,normal,RSSSF
 2001-0221,Hradec Králové,Kriz,45,,normal,RSSSF
 2001-0221,Slovácko,P. Sloncik,80,,normal,RSSSF
+2001-0222,Sigma Olomouc,Reiter,10,,normal,RSSSF
 2001-0224,Sparta Praga,Grygera,55,,penalti,RSSSF
 2001-0225,Chmel Blšany,Sourada,34,,normal,RSSSF
 2001-0225,Chmel Blšany,Zemlik,45,,normal,RSSSF
 2001-0225,Slovácko,Trousil,53,,normal,RSSSF
+2001-0226,Drnovice,Riegel,37,,normal,RSSSF
 2001-0227,Teplice,Sigmun,73,,normal,RSSSF
 2001-0227,Teplice,Sigmun,76,,normal,RSSSF
 2001-0228,Příbram,H. Siegl,32,,normal,RSSSF
@@ -2196,13 +2317,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0232,Viktoria Žižkov,Pikl,90,,normal,RSSSF
 2001-0232,Jablonec,Vodehnal,10,,normal,RSSSF
 2001-0233,Sigma Olomouc,P. Siegl,49,,normal,RSSSF
-2001-0234,Hradec Králové,Bouska,81,,normal,RSSSF
-2001-0234,Chmel Blšany,Koubek,51,,normal,RSSSF
-2001-0235,Jablonec,Lastovka,12,,normal,RSSSF
-2001-0235,Jablonec,Vodehnal,24,,normal,RSSSF
-2001-0238,Bohemians 1905,Kolar,10,,normal,RSSSF
-2001-0238,Bohemians 1905,Sirl,33,,normal,RSSSF
-2001-0238,Slovan Liberec,Kolousek,45,,normal,RSSSF
+2001-0234,Bohemians 1905,Kolar,10,,normal,RSSSF
+2001-0234,Bohemians 1905,Sirl,33,,normal,RSSSF
+2001-0234,Slovan Liberec,Kolousek,45,,normal,RSSSF
+2001-0235,Hradec Králové,Bouska,81,,normal,RSSSF
+2001-0235,Chmel Blšany,Koubek,51,,normal,RSSSF
+2001-0236,Jablonec,Lastovka,12,,normal,RSSSF
+2001-0236,Jablonec,Vodehnal,24,,normal,RSSSF
+2001-0237,Slavia Praga,Kuka,86,,normal,RSSSF
+2001-0239,Teplice,Divecky,81,,normal,RSSSF
 2001-0240,Zbrojovka Brno,Pacanda,36,,normal,RSSSF
 2001-0240,Opava,Cerny,17,,normal,RSSSF
 2001-0240,Opava,Cerny,73,,normal,RSSSF
@@ -2727,52 +2850,54 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0002,Sigma Olomouc,P. Siegl,90,,normal,RSSSF
 2003-0003,Slavia Praga,Pitak,45,,normal,RSSSF
 2003-0003,Slavia Praga,Skacel,47,,normal,RSSSF
-2003-0004,Slovácko,Malar,53,,normal,RSSSF
-2003-0004,Slovácko,Kowalik,87,,normal,RSSSF
-2003-0004,Viktoria Plzeň,Kostka,8,,contra,RSSSF
-2003-0004,Viktoria Plzeň,Barteska,76,,normal,RSSSF
-2003-0005,Teplice,Horvath,80,,normal,RSSSF
-2003-0005,Sparta Praga,Glusevic,45,,normal,RSSSF
-2003-0006,Baník Ostrava,Zurek,3,,normal,RSSSF
-2003-0006,Baník Ostrava,Drozd,20,,normal,RSSSF
-2003-0006,Baník Ostrava,Cizek,21,,normal,RSSSF
-2003-0006,Dynamo České Budějovice,Bolf,88,,contra,RSSSF
-2003-0007,Baník Ostrava,Heinz,56,,normal,RSSSF
-2003-0007,Slovan Liberec,Papousek,90,,normal,RSSSF
-2003-0008,Slavia Praga,Vorel,29,,contra,RSSSF
-2003-0008,Slavia Praga,Kuka,86,,normal,RSSSF
-2003-0009,Sigma Olomouc,Hudec,67,,normal,RSSSF
-2003-0009,Sigma Olomouc,Urbanek,88,,normal,RSSSF
-2003-0010,Sparta Praga,Poborsky,19,,penalti,RSSSF
-2003-0010,Sparta Praga,Poborsky,90,,normal,RSSSF
-2003-0010,Sparta Praga,Jezek,52,,normal,RSSSF
-2003-0010,Sparta Praga,Kincl,77,,normal,RSSSF
-2003-0011,Viktoria Žižkov,Scasny,53,,normal,RSSSF
-2003-0011,Viktoria Žižkov,Hottek,64,,normal,RSSSF
-2003-0012,Zbrojovka Brno,Libor Dosek,25,,normal,RSSSF
-2003-0012,Zbrojovka Brno,Libor Dosek,51,,normal,RSSSF
-2003-0012,Zbrojovka Brno,Pacanda,38,,normal,RSSSF
-2003-0012,Slovácko,M. Abrham,85,,normal,RSSSF
+2003-0004,Teplice,Horvath,80,,normal,RSSSF
+2003-0004,Sparta Praga,Glusevic,45,,normal,RSSSF
+2003-0005,Baník Ostrava,Zurek,3,,normal,RSSSF
+2003-0005,Baník Ostrava,Drozd,20,,normal,RSSSF
+2003-0005,Baník Ostrava,Cizek,21,,normal,RSSSF
+2003-0005,Dynamo České Budějovice,Bolf,88,,contra,RSSSF
+2003-0006,Baník Ostrava,Heinz,56,,normal,RSSSF
+2003-0006,Slovan Liberec,Papousek,90,,normal,RSSSF
+2003-0007,Slavia Praga,Vorel,29,,contra,RSSSF
+2003-0007,Slavia Praga,Kuka,86,,normal,RSSSF
+2003-0008,Sigma Olomouc,Hudec,67,,normal,RSSSF
+2003-0008,Sigma Olomouc,Urbanek,88,,normal,RSSSF
+2003-0009,Sparta Praga,Poborsky,19,,penalti,RSSSF
+2003-0009,Sparta Praga,Poborsky,90,,normal,RSSSF
+2003-0009,Sparta Praga,Jezek,52,,normal,RSSSF
+2003-0009,Sparta Praga,Kincl,77,,normal,RSSSF
+2003-0010,Viktoria Žižkov,Scasny,53,,normal,RSSSF
+2003-0010,Viktoria Žižkov,Hottek,64,,normal,RSSSF
+2003-0011,Zbrojovka Brno,Libor Dosek,25,,normal,RSSSF
+2003-0011,Zbrojovka Brno,Libor Dosek,51,,normal,RSSSF
+2003-0011,Zbrojovka Brno,Pacanda,38,,normal,RSSSF
+2003-0011,Slovácko,M. Abrham,85,,normal,RSSSF
+2003-0012,Teplice,Divecky,19,,normal,RSSSF
 2003-0013,Zlín,Mucha,67,,normal,RSSSF
 2003-0013,Zlín,Gomes,82,,normal,RSSSF
-2003-0015,Opava,Dos Santos,19,,normal,RSSSF
-2003-0015,Jablonec,Senkerik,31,,normal,RSSSF
-2003-0017,Slavia Praga,Dostalek,56,,normal,RSSSF
-2003-0017,Slavia Praga,Fort,65,,normal,RSSSF
-2003-0018,Slovan Liberec,Pospisil,25,,normal,RSSSF
-2003-0018,Slovan Liberec,Pospisil,30,,normal,RSSSF
-2003-0018,Slovan Liberec,Kisel,66,,normal,RSSSF
-2003-0018,Viktoria Plzeň,Blaha,33,,normal,RSSSF
-2003-0019,Baník Ostrava,Pospech,62,,normal,RSSSF
-2003-0019,Baník Ostrava,R. Sloncik,81,,normal,RSSSF
-2003-0020,Zbrojovka Brno,Mezlik,22,,normal,RSSSF
-2003-0020,Zbrojovka Brno,Pacanda,28,,normal,RSSSF
-2003-0021,Viktoria Žižkov,Sabou,23,,normal,RSSSF
-2003-0021,Viktoria Žižkov,Oravec,24,,normal,RSSSF
-2003-0022,Sigma Olomouc,P.Siegl,88,,normal,RSSSF
-2003-0022,Teplice,Tesarik,45,,normal,RSSSF
-2003-0022,Teplice,Tesarik,79,,normal,RSSSF
-2003-0022,Teplice,Divecky,51,,normal,RSSSF
+2003-0014,Opava,Dos Santos,19,,normal,RSSSF
+2003-0014,Jablonec,Senkerik,31,,normal,RSSSF
+2003-0016,Slavia Praga,Dostalek,56,,normal,RSSSF
+2003-0016,Slavia Praga,Fort,65,,normal,RSSSF
+2003-0017,Slovan Liberec,Pospisil,25,,normal,RSSSF
+2003-0017,Slovan Liberec,Pospisil,30,,normal,RSSSF
+2003-0017,Slovan Liberec,Kisel,66,,normal,RSSSF
+2003-0017,Viktoria Plzeň,Blaha,33,,normal,RSSSF
+2003-0018,Baník Ostrava,Pospech,62,,normal,RSSSF
+2003-0018,Baník Ostrava,R. Sloncik,81,,normal,RSSSF
+2003-0019,Zbrojovka Brno,Mezlik,22,,normal,RSSSF
+2003-0019,Zbrojovka Brno,Pacanda,28,,normal,RSSSF
+2003-0020,Viktoria Žižkov,Sabou,23,,normal,RSSSF
+2003-0020,Viktoria Žižkov,Oravec,24,,normal,RSSSF
+2003-0021,Sigma Olomouc,P.Siegl,88,,normal,RSSSF
+2003-0021,Teplice,Tesarik,45,,normal,RSSSF
+2003-0021,Teplice,Tesarik,79,,normal,RSSSF
+2003-0021,Teplice,Divecky,51,,normal,RSSSF
+2003-0022,Slovan Liberec,Kolousek,49,,normal,RSSSF
+2003-0023,Slovácko,Malar,53,,normal,RSSSF
+2003-0023,Slovácko,Kowalik,87,,normal,RSSSF
+2003-0023,Viktoria Plzeň,Kostka,8,,contra,RSSSF
+2003-0023,Viktoria Plzeň,Barteska,76,,normal,RSSSF
 2003-0024,Zbrojovka Brno,L. Dosek,14,,normal,RSSSF
 2003-0024,Zbrojovka Brno,Pacanda,31,,normal,RSSSF
 2003-0025,Baník Ostrava,Licka,22,,normal,RSSSF
@@ -2782,6 +2907,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0025,Baník Ostrava,Prohaszka,90,,normal,RSSSF
 2003-0025,Chmel Blšany,Michal,15,,normal,RSSSF
 2003-0025,Chmel Blšany,Polodna,21,,normal,RSSSF
+2003-0026,Jablonec,Senkerik,8,,normal,RSSSF
 2003-0027,Příbram,Zemlik,69,,normal,RSSSF
 2003-0027,Sigma Olomouc,Reiter,59,,normal,RSSSF
 2003-0028,Teplice,Bencik,65,,normal,RSSSF

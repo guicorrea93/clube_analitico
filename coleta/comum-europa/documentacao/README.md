@@ -18,7 +18,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Turco | 97 (1924 (Şampiyonası)–2025/26) | 20971 | 13890 | 23395 | 168 | 129 / 28 | 0 | [tur-1](tur-1.md) |
 | Campeonato da Alemanha Oriental | 44 (1948–1990/91) | 8067 | 0 | 0 | 52 | 66 / 18 | 0 | [gdr-1](gdr-1.md) |
 | Campeonato Grego | 90 (1927/28–2025/26) | 18689 | 8900 | 20025 | 69 | 164 / 31 | 0 | [gre-1](gre-1.md) |
-| Campeonato Tcheco | 33 (1993/94–2025/26) | 8234 | 7121 | 0 | 35 | 75 / 1 | 0 | [cze-1](cze-1.md) |
+| Campeonato Tcheco | 33 (1993/94–2025/26) | 8234 | 7247 | 0 | 35 | 75 / 1 | 0 | [cze-1](cze-1.md) |
 | Campeonato Tchecoslovaco | 68 (1925–1992/93) | 11792 | 0 | 0 | 66 | 121 / 17 | 0 | [tch-1](tch-1.md) |
 | Campeonato Polonês | 98 (1921–2025/26) | 19667 | 0 | 0 | 103 | 139 / 74 | 0 | [pol-1](pol-1.md) |
 | Campeonato Norueguês | 80 (1937/38–2025) | 12368 | 14832 | 11952 | 128 | 116 / 4 | 0 | [nor-1](nor-1.md) |

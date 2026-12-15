@@ -200,17 +200,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1938/39: só a fase nacional; as ligas regionais ficam de fora
 - 1939/40: só a fase nacional; as ligas regionais ficam de fora
 - 1945/46: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota
-- 1946/47: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; punições: Iraklis -1 pontos; Makedonikos -2 pontos
+- 1946/47: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; pontos a menos por derrotas por W.O. (0 ponto em vez de 1): Iraklis -1; Makedonikos -2
 - 1947/48: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota
-- 1948/49: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; punições: Panathinaikos -1 pontos; Aris Salônica -1 pontos
-- 1950/51: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; punições: Iraklis -1 pontos
+- 1948/49: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; pontos a menos por derrotas por W.O. (0 ponto em vez de 1): Panathinaikos -1; Aris Salônica -1
+- 1950/51: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; pontos a menos por derrotas por W.O. (0 ponto em vez de 1): Iraklis -1
 - 1952/53: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota
 - 1953/54: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota
 - 1954/55: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota
 - 1955/56: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota
-- 1956/57: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; punições: Ethnikos Piraeus -4 pontos; Panargiakos -2 pontos
+- 1956/57: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; pontos a menos por derrotas por W.O. (0 ponto em vez de 1): Ethnikos Piraeus -4; Panargiakos -2
 - 1957/58: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; punições: Ethnikos Piraeus -2 pontos
-- 1958/59: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; punições: Apollon Kalamarias -1 pontos
+- 1958/59: só a fase nacional; as ligas regionais ficam de fora; 3 pontos por vitória, 2 por empate e 1 por derrota; pontos a menos por derrotas por W.O. (0 ponto em vez de 1): Apollon Kalamarias -1
 
 ## 6. Campeões, rebaixados e punições
 

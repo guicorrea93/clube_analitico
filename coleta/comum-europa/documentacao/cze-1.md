@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 33, de 1993/94 a 2025/26.
-- **Jogos:** 8234; **gols:** 21097; **gols com autor:** 7121 (34%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 8234; **gols:** 21097; **gols com autor:** 7247 (34%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 35; **artilheiros:** 33 temporadas com artilheiro (36 linhas, com empates).
 - **Classificação final:** 33 temporadas; **rodada a rodada:** 33 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1080 linhas, de 62 tabelas.
@@ -36,8 +36,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 1680 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 26% | 0.0 |
-| 2000s | 2400 | 100% | 59% | 100% | 0% | 0% | 0% | 0% | 95% | 0.0 |
+| 1990s | 1680 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 27% | 0.0 |
+| 2000s | 2400 | 100% | 59% | 100% | 0% | 0% | 0% | 0% | 96% | 0.0 |
 | 2010s | 2467 | 100% | 99% | 97% | 0% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 1687 | 100% | 100% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 

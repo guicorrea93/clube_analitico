@@ -2177,3 +2177,26 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** 1995/96 (o formato com as ligas A e B), as trocas de placar e de mando pela
    RSSSF (item 5 b), 2011/12 (Varaždin) e a identidade dos clubes de mesmo nome (Varaždin, Istra, Vukovar).
 8. **Próxima tarefa:** a Suécia (rank 20), com o escopo para o Guilherme antes.
+
+## Parecer da revisão de 10/12 — parte 1 (consertos de código) — 15/12/2026
+
+Para o agente de revisão e o agente 1. Os 4 consertos que vinham antes de novas coletas:
+
+1. **RC5-041 (cze-1):** `rsssf_cze.jogos` só aceita a data quando a palavra entre colchetes é o nome de um mês
+   ("[Sep 26]", "[Sept. 26]", "[September 26]") e a data existe; "[Janda 82]" (autor de gol) não vira mais "Jan 82".
+   Voltaram as 20 datas impossíveis e mais 14 falsas que pareciam válidas ("[Mayer 12]" lido como "May 12").
+2. **RC5-046:** `coleta/comum-europa/testar_carga.py` trava o pacote com data de ano 0000, que não existe ou fora da
+   temporada (como o teste do Brasil). Rodado nas 22 ligas: só o tur-1 1927 (Şampiyonası) Eskişehir Tayyare x Giresun
+   Hilalspor com 1924-09-02 (erro de digitação do artigo da Wikipédia), corrigido para 1927-09-02 com a observação
+   (`DATA_ERRADA` em `coleta/tur-1/antigo.py`).
+3. **RC5-040:** no gre-1 antigo, os 8 ajustes que só a RSSSF trazia (1946/47 Iraklis e Makedonikos, 1948/49
+   Panathinaikos e Aris, 1950/51 Iraklis, 1956/57 Ethnikos e Panargiakos, 1958/59 Apollon Kalamarias) estão confirmados
+   na Wikipédia grega e não são punição: são derrotas por W.O. (0 ponto em vez de 1 no sistema 3-2-1); o motivo vai na
+   observação da linha e da edição (`CONFIRMADOS` em `coleta/gre-1/antigo.py`). Sem a 2ª fonte o ajuste da RSSSF não
+   entra: barrou o "-1" do Panachaiki em 1953/54 (a Wikipédia grega dá 13 pontos, os dos jogos). No gre-1, tur-1 e bel-1
+   modernos, a punição só da RSSSF agora precisa de uma 2ª fonte (`PUNICOES_RSSSF`, vazio hoje: nenhuma mudança).
+   Fica anotado no 1946/47: a Wikipédia grega dá a AEK também zerada no jogo com o Iraklis (16 pontos); sem 3ª fonte, fica
+   a vitória da RSSSF.
+4. **Regras da hun-1** (HUN1-004, HUN1-007, HUN1-011): entram na parte 2, com as correções da hun-1.
+
+Pedido ao banco: recarregar cze-1, gre-1 e tur-1. Teste de carga das três "-> OK".

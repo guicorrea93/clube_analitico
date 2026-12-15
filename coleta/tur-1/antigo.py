@@ -66,6 +66,11 @@ EDICOES = [
 PONTOS_2_1_0 = {"1943 (Millî Küme)", "1944 (Millî Küme)", "1944 (Şampiyonası)", "1947 (Şampiyonası)",
                 "1956/57 (Federasyon Kupası)", "1957/58 (Federasyon Kupası)"}
 # explicação das divergências que sobram (vai para o relatório)
+# datas erradas no artigo da Wikipédia: (temporada, data do artigo) -> (data certa, motivo)
+DATA_ERRADA = {
+    ("1927 (Şampiyonası)", "1924-09-02"): ("1927-09-02", "o artigo da Wikipédia dá 2 September 1924, erro de digitação: o "
+                                           "torneio foi de 2 a 10/09/1927 (a 1ª fase começa no mesmo dia)"),
+}
 EXPLICACOES = {
     "1938 (Millî Küme)": ["o Fenerbahçe abandonou a liga depois da 4ª rodada; os jogos que faltavam valeram 3-0 e os "
                           "pontos para os adversários (sem ponto para o Fenerbahçe), e as tabelas contam os gols de outro jeito"],
@@ -291,6 +296,10 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                 "fonte": "Wikipédia (en) e RSSSF" + ("" if comp == MK else "; ordem montada (vencedor, vice e fase alcançada)"),
                 "observacao": obs})
         # ---- partidas e gols
+        for j in jogos:
+            if (T, j["data"]) in DATA_ERRADA:
+                j["data"], motivo = DATA_ERRADA[(T, j["data"])]
+                j["extra"] = (j["extra"] + "; " if j["extra"] else "") + motivo
         jogos.sort(key=lambda j: (j["data"] or "9999", fases_ordem.index((j["fase"], j["grupo"]))))
         suf = {TFS: "s", MK: "m", FK: "f"}[comp]
         autor = 0
