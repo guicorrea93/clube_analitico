@@ -541,10 +541,6 @@ ano_inicio da temporada.
 - Identidade a conferir: Racing Casablanca (colonial) = Racing AC = ADM Casablanca (como a RSSSF conta); AS Salé = SA Salé = Sporting Salé; JS Massira = Forces Auxiliaires (a página de 1994/95 diz que o clube mudou para El Ayoun); "ASM" (1957/58) sem nome completo; "US Casablanca" = USA Casablanca.
 - 1946/47: campeão USA Casablanca (página da temporada e Wikipédia); a lista de campeões da RSSSF põe a US Marocaine (erro da lista; avisar a RSSSF?).
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mar-1.md`):
-
-- MAR1-003 (media) C datas (ano errado) — 1931/32, 1934/35, 1938/39, 1943/44, 1944/45, 2002/03, 2003/04, 2005/06 a 2008/09, 2013/14, 2017/18 a 2019/20, 2021/22, 2023/24: Mesmo defeito do egy-1 (leitor avança o ano no jogo adiado); as temporadas da amostra do transfermarkt sem o defeito batem (2010/11 193 de 210 datas iguais; 2024/25 207 de 210) | SUGESTÃO: acerto de ano pelo mês (_acerta
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/mar-1/`:

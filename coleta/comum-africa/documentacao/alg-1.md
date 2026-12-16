@@ -467,10 +467,6 @@ ano_inicio da temporada.
 - 2009/10: CA Bordj Bou Arréridj x MC Alger com "derrota para os dois" (o formato do pacote não representa; jogo sem placar).
 - Identidade a conferir: DNC Alger = OC Alger = CS DNC Alger = JH Djazaïr (nome de exibição "DNC Alger"); WKF Collo = Entente Collo; o USM Annaba até 1979 é o Hamra Annaba; "US Constantine" de 1996/97 = US Chaouia; MB Rouissat = Olympique Rouissat (2025/26).
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/alg-1.md`):
-
-- RC5-074 (media) C datas (ano errado em temporada que terminou depois de setembro) — 1990/91; 1991/92; 1992/93: RSSSF alg91: 'championship was suspended in May 1991 and restarted in september' (Round 28 [Sep 18], 29 [Sep 21], 30 [Oct 1]); alg92: Round 30 [Oct 12] depois da 29 [Sep 26]; alg93: Round 28 [Oct 11], 29 [Oct 14], 30 [Oc
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/alg-1/`:

@@ -544,8 +544,7 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tun-1.md`):
 
-- TUN1-001 (media) C datas (ano errado) — 2001/02, 2007/08, 2010/11, 2011/12, 2012/13, 2018/19, 2019/20, 2020/21, 2022/23, 2024/25: transfermarkt: 2010/11 106 de 182 jogos só com o ano diferente, 2020/21 132 de 156, 2024/25 118 de 210; nas temporadas sem o defeito as datas batem (2005/06 181 de 182, 2015/16 238 de 240) | SUGESTÃO: acerto de ano pelo 
-- RC5-073 (media) C datas (ano errado; regressão do acerto de ano) — 2010/11; 2019/20; 1986/87: tm TUN1 2010: 'CA Bizertin x CS Hammam-Lif 2011-07-03' (21 casados só com o ano diferente); tm TUN1 2019 e RSSSF tun2020 (rodada 18 '[Aug 8]' depois da parada da Covid): 54 casados em 2020; RSSSF tun87 'Round 26: 04/07/8
+- RC5-122 (baixa) C observação (nota em duas colunas leva o autor para a observação; regressão) — tun-1 2010/11; rsa-1 2006/07; cod-1 2006/07; tan-1 2007/08: a regra nova de nota em duas colunas (b92c5b59) junta a linha de autores da coluna da esquerda com a nota da direita; ex. tun2011 linhas 447-449: 'AS Marsa awd Stade Tunisien [awarded 0-2; actual score 1-1' / '[Bilel Ben
 
 ## 10. Arquivos e comandos
 

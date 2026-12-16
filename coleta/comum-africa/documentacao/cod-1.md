@@ -396,7 +396,7 @@ ano_inicio da temporada.
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cod-1.md`):
 
 - COD1-009 (baixa) D artilheiros — 2000-2014/15: A RSSSF tem 'Topscorer' em 9 páginas (zaire00 a zaire09); a Wikipédia fr tem a lista de artilheiros de 2000 a 2014/15 (ex.: 2005 Tresor Mputu 22; 2012 Mbwana Samatta 23) | SUGESTÃO: preencher artilheiros.csv; fonte: http
-- RC5-078 (baixa) C datas (cabeçalho com texto lido ao pé da letra) — 2001; 2002; 2003: RSSSF zaire01 'First Leg [Oct 28]' e 'Second Leg (Replay?) [Lubumbashi, Oct 30]'; zaire02 '[played before Jul 14]'; zaire03 '[Jul 24 - moved forward to a date before Jul 22]' | SUGESTÃO: 2ª mão da final de 2001 em 2001-1
+- RC5-124 (baixa) C jogo repetido (mesmo dia, mesmos clubes) — 2006/07: RSSSF zaire07: 'Kabasha n/p DCMP [DCMP were late for the match in Aug 12 due' / '[Oct 3, in Lukala, closed doors]  to a delay with their flight; Kabasha' / 'Kabasha n/p DCMP  refused to play on Aug 13]': é o mesmo jogo m
 
 ## 10. Arquivos e comandos
 

@@ -1,0 +1,373 @@
+# Campeonato Congolês (`cgo-1`) — documentação
+
+Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/coleta/cgo-1/pacote/`, do código `coleta/cgo-1/` e do relatório `docs/coleta/cgo-1.md` (que tem o detalhe edição a edição).
+
+## 1. O que temos
+
+- **Edições:** 53, de 1961 a 2025; 21 sem jogos.
+- **Jogos:** 3290 (3205 com placar); **gols:** 7187; **gols com autor:** 300 (4%); **cartões:** 0.
+- **Clubes:** 93; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
+- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **Observação da competição:** Campeonato nacional do Congo (Brazzaville) de 1961 a 2025, como a lista de campeões da RSSSF: 49 campeões e 4 edições sem campeão (1994, 2014 e 2015 abandonados; 2025, um torneio "ad hoc" abandonado); playoff entre os campeões regionais ou liga nacional, conforme o ano. Sem o campeonato do Moyen-Congo (1953 e 1958) e o Stanley Pool, de antes da independência.
+
+## 2. Edições, fontes e regras
+
+**Como as edições foram definidas** (docstring de `edicoes.py`):
+
+```
+Edições do campeonato nacional do Congo (Brazzaville) (cgo-1): de 1961 a 2025, como a lista de campeões da RSSSF.
+
+Escopo (pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12; registrada em coleta/comum-africa/COMECE-AQUI.md): o
+campeonato nacional desde a independência, como a lista da RSSSF (kongchamp.html, "since independence"): 49 campeões e
+4 edições sem campeão (1994, abandonado pela guerra civil; 2014 e 2015, abandonados; 2025, o "ad hoc tournament"
+abandonado), 53 edições. Os anos sem campeonato (1962-66, 1972, 1974, 1992-93, 1999) não são edição. Ficam de fora o
+campeonato do Moyen-Congo (1953 e 1958, "prior to independence"), o Stanley Pool (1923-50), os regionais, a copa, a
+supercopa e as divisões de baixo.
+
+Formato: playoff entre os campeões regionais (1961 a 1977/78, 1995 a 2008, 2010 a 2012) ou liga nacional (1979 a 1991,
+2009, 2013 em diante). Temporadas como a lista: ano civil, fora 1970/71, 1977/78, 1981/82, 1982/83, 2018/19, 2019/20,
+2021/22, 2022/23 e 2023/24.
+
+Fontes dos jogos por edição:
+- trechos: [(página da RSSSF, linha inicial, linha final)]: cada página traz também a liga de Brazzaville (LIFOBRA), as
+  ligas regionais, a copa e as repescagens; o trecho do campeonato nacional vai com as linhas de cada página.
+- parcial: a classificação só com a ordem e os pontos ("Final Standings", 1979 a 1991; "Final Ranking" de 2002).
+Pontos: como as tabelas da RSSSF contam (Edicao.pontos): 3-1-0.
+```
+
+**Edições:** 53, de 1961 a 2025, como a lista de campeões da RSSSF (`kongchamp.html`, "since independence"): 49 campeões e 4 sem campeão (1994, 2014 e 2015 abandonados; 2025, o "ad hoc tournament" abandonado). Ano civil, fora 1970/71, 1977/78, 1981/82, 1982/83 e de 2018/19 a 2023/24. Pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12.
+
+**Fontes:** RSSSF (lista de campeões, com o vice e, de 1967 a 1977/78, o 3º; página de cada temporada de 1976 em diante: jogos, tabelas, classificação só com pontos de 1979 a 1991); Wikipédia em inglês (lista de campeões, 2ª fonte). O ogol não tem a liga.
+
+**Clubes:** o nome mais usado (a RSSSF recente), com a cidade quando o nome se repete ("Inter Club de Brazzaville", "AS Cheminots de Pointe-Noire"). Regras em `coleta/cgo-1/clubes_cgo.py`.
+
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
+
+## 3. Conferência
+
+Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
+
+- **Edições em que todas as tabelas fecham com os jogos:** 14.
+- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
+- **Edições sem tabela para conferir** (39): 1961, 1967, 1968, 1969, 1970/71, 1973, 1975, 1976, 1977/78, 1979, 1980, 1981/82, 1982/83, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012, 2015.
+- **Edições com menos jogos que o esperado:** nenhuma.
+
+## 4. Cobertura de cada campo, por década
+
+Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos gols). Década pelo ano de início da edição.
+
+| Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1960s | 4 | 0 | — | — | — | — | — | — | — | — |
+| 1970s | 6 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 30 | 3% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 7 | 2 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 499 | 93% | 0% | 85% | 0% | 0% | 0% | 23% | 0.0 |
+| 2010s | 11 | 1918 | 99% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 5 | 840 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+
+Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
+
+## 5. Formato do campeonato ao longo do tempo
+
+**Número de clubes:**
+
+- 1961: 2 clubes
+- 1967 a 1975: 3 clubes
+- 1976: 2 clubes
+- 1977/78: 3 clubes
+- 1979: 13 clubes
+- 1980: 12 clubes
+- 1981/82: 13 clubes
+- 1982/83: 14 clubes
+- 1983 a 1984: 10 clubes
+- 1985 a 1990: 12 clubes
+- 1991: 14 clubes
+- 1994: 0 clubes
+- 1995 a 1998: 2 clubes
+- 2000: 3 clubes
+- 2001: 9 clubes
+- 2002: 15 clubes
+- 2003: 17 clubes
+- 2004: 3 clubes
+- 2005: 18 clubes
+- 2006: 9 clubes
+- 2007: 16 clubes
+- 2008: 23 clubes
+- 2009: 18 clubes
+- 2010: 8 clubes
+- 2011: 23 clubes
+- 2012: 27 clubes
+- 2013: 18 clubes
+- 2014: 16 clubes
+- 2015 a 2016: 20 clubes
+- 2017: 18 clubes
+- 2018: 16 clubes
+- 2018/19 a 2023/24: 14 clubes
+- 2025: 26 clubes
+
+**Pontos por vitória:**
+
+- 1961 a 2025: 3
+
+**Nome oficial:**
+
+- 1961 a 2012: Championnat National
+- 2013 a 2025: Ligue 1
+
+**Formato** (fases na ordem, do edicoes.csv):
+
+- 1961 a 1975: sem jogos (só o campeão e o vice)
+- 1976: mata-mata
+- 1977/78: sem jogos (só o campeão e o vice)
+- 1979 a 1981/82: sem jogos (só a classificação incompleta)
+- 1982/83: jogos incompletos (só os resultados que a página traz)
+- 1983 a 1987: sem jogos (só a classificação incompleta)
+- 1988 a 1989: jogos incompletos (só os resultados que a página traz)
+- 1990: sem jogos (só a classificação incompleta)
+- 1991: jogos incompletos (só os resultados que a página traz)
+- 1994: temporada não terminada
+- 1995 a 1997: sem jogos (só o campeão e o vice)
+- 1998: pontos corridos
+- 2000: jogos incompletos (só os resultados conhecidos)
+- 2001: pontos corridos + jogos de classificação + mata-mata
+- 2002: jogos incompletos (faltam os jogos do Patronage d'Impfondo no grupo D)
+- 2003: jogos incompletos (faltam 4 jogos dos grupos A e B)
+- 2004: mata-mata
+- 2005: pontos corridos + jogos de classificação + mata-mata
+- 2006: pontos corridos + mata-mata
+- 2007: 2 grupos + jogos de classificação + mata-mata
+- 2008: jogos incompletos (falta o Inter Club de Brazzaville x Engouali d'Ewo da poule D)
+- 2009: jogos incompletos (falta 1 jogo, de Inter Club de Nkayi x JS Bougainvillées)
+- 2010: 2 grupos + mata-mata
+- 2011 a 2012: jogos incompletos (só o playoff do título; as poules só com as tabelas)
+- 2013: pontos corridos
+- 2014 a 2015: temporada não terminada
+- 2016 a 2023/24: pontos corridos
+- 2025: temporada não terminada
+
+**Fases e grupos de cada edição com mais de uma fase:**
+
+- 2001: Primeira fase (liga); Jogos de classificação (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2002: Primeira fase (grupos, 4 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2003: Primeira fase (grupos, 4 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2004: Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2005: Primeira fase (liga); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2006: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2007: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2008: Primeira fase (grupos, 4 grupos); Desempate do grupo (mata_mata, jogo_unico); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2010: Primeira fase (grupos, 2 grupos); Final (mata_mata, jogo_unico)
+- 2011: Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2012: Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+
+**Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
+
+- RSSSF: 34 edições
+- lista de campeões da RSSSF: 11 edições
+- calculada com os jogos que a página traz: 6 edições
+- calculada: 1 edições
+
+**Observações das edições:**
+
+- 1961: a RSSSF só traz o campeão e o vice
+- 1967: a RSSSF só traz o campeão e o vice
+- 1968: a RSSSF só traz o campeão e o vice
+- 1969: a RSSSF só traz o campeão e o vice
+- 1970/71: a RSSSF só traz o campeão e o vice
+- 1973: a RSSSF só traz o campeão e o vice
+- 1975: a RSSSF só traz o campeão e o vice
+- 1977/78: a RSSSF só traz o campeão e o vice
+- 1979: a RSSSF só traz a classificação final com os pontos
+- 1980: a RSSSF só traz a classificação final com os pontos
+- 1981/82: a RSSSF só traz a classificação final com os pontos
+- 1982/83: a RSSSF só traz a classificação final com os pontos
+- 1983: a RSSSF só traz a classificação final com os pontos
+- 1984: a RSSSF só traz a classificação final com os pontos
+- 1985: a RSSSF só traz a classificação final com os pontos
+- 1986: a RSSSF só traz a classificação final com os pontos
+- 1987: a RSSSF só traz a classificação final com os pontos
+- 1988: a RSSSF só traz a classificação final com os pontos
+- 1989: a RSSSF só traz a classificação final com os pontos
+- 1990: a RSSSF só traz a classificação final com os pontos
+- 1991: a RSSSF só traz a classificação final com os pontos
+- 1994: abandonado na metade (guerra civil), sem campeão; a página traz depois um torneio de copa ("precise name and status not known") com fase final: não é o campeonato e fica fora
+- 1995: a RSSSF só traz o campeão e o vice
+- 1996: a RSSSF só traz o campeão e o vice
+- 1997: a RSSSF só traz o campeão e o vice
+- 2014: abandonado, sem campeão
+- 2015: abandonado, sem campeão
+- 2025: torneio "ad hoc" em duas zonas, abandonado, sem campeão
+
+## 6. Campeões, rebaixados e ajustes de pontos
+
+**Títulos:**
+
+- Etoile du Congo de Brazzaville: 11
+- Diables Noirs: 7
+- CARA: 6
+- AS Otohô: 6
+- AC Léopards de Dolisie: 5
+- Patronage Sainte-Anne: 2
+- V.Club Mokanda: 2
+- Inter Club de Brazzaville: 2
+- Munisport: 2
+- AS Police de Brazzaville: 2
+- Saint Michel de Ouenzé: 2
+- Kotoko Mfoa: 1
+- AS Cheminots de Pointe-Noire: 1
+- Sem campeão: 1994, 2014, 2015, 2025
+
+**Campeão e vice de cada edição:**
+
+| Edição | Campeão | Vice |
+|---|---|---|
+| 1961 | Diables Noirs | AS Cheminots de Pointe-Noire |
+| 1967 | Etoile du Congo de Brazzaville | AC Léopards de Dolisie |
+| 1968 | Patronage Sainte-Anne | Abeilles |
+| 1969 | CARA | Abeilles |
+| 1970/71 | V.Club Mokanda | CARA |
+| 1973 | CARA | V.Club Mokanda |
+| 1975 | CARA | AS Cheminots de Pointe-Noire |
+| 1976 | Diables Noirs | V.Club Mokanda |
+| 1977/78 | Etoile du Congo de Brazzaville | AS Cheminots de Pointe-Noire |
+| 1979 | Etoile du Congo de Brazzaville | CARA |
+| 1980 | Etoile du Congo de Brazzaville | CARA |
+| 1981/82 | CARA | AS Cheminots de Pointe-Noire |
+| 1982/83 | Kotoko Mfoa | Etoile du Congo de Brazzaville |
+| 1983 | Etoile du Congo de Brazzaville | Telesport |
+| 1984 | CARA | Etoile du Congo de Brazzaville |
+| 1985 | Etoile du Congo de Brazzaville | Inter Club de Brazzaville |
+| 1986 | Patronage Sainte-Anne | Diables Noirs |
+| 1987 | Etoile du Congo de Brazzaville | Diables Noirs |
+| 1988 | Inter Club de Brazzaville | Patronage Sainte-Anne |
+| 1989 | Etoile du Congo de Brazzaville | Inter Club de Brazzaville |
+| 1990 | Inter Club de Brazzaville | Patronage Sainte-Anne |
+| 1991 | Diables Noirs | Etoile du Congo de Brazzaville |
+| 1994 | — | — |
+| 1995 | AS Cheminots de Pointe-Noire | Patronage Sainte-Anne |
+| 1996 | Munisport | AS Cheminots de Pointe-Noire |
+| 1997 | Munisport | Union Sport Mbingui |
+| 1998 | V.Club Mokanda | Etoile du Congo de Brazzaville |
+| 2000 | Etoile du Congo de Brazzaville | CS La Mancha |
+| 2001 | Etoile du Congo de Brazzaville | CS La Mancha |
+| 2002 | AS Police de Brazzaville | Etoile du Congo de Brazzaville |
+| 2003 | Saint Michel de Ouenzé | CS La Mancha |
+| 2004 | Diables Noirs | AS Police de Brazzaville |
+| 2005 | AS Police de Brazzaville | Saint Michel de Ouenzé |
+| 2006 | Etoile du Congo de Brazzaville | CS La Mancha |
+| 2007 | Diables Noirs | AS Ponténégrine |
+| 2008 | CARA | FC Bilombé |
+| 2009 | Diables Noirs | AC Léopards de Dolisie |
+| 2010 | Saint Michel de Ouenzé | AC Léopards de Dolisie |
+| 2011 | Diables Noirs | AC Léopards de Dolisie |
+| 2012 | AC Léopards de Dolisie | Diables Noirs |
+| 2013 | AC Léopards de Dolisie | Diables Noirs |
+| 2014 | — | — |
+| 2015 | — | — |
+| 2016 | AC Léopards de Dolisie | Diables Noirs |
+| 2017 | AC Léopards de Dolisie | AS Otohô |
+| 2018 | AS Otohô | CS La Mancha |
+| 2018/19 | AS Otohô | Etoile du Congo de Brazzaville |
+| 2019/20 | AS Otohô | Diables Noirs |
+| 2021 | AS Otohô | Diables Noirs |
+| 2021/22 | AS Otohô | Diables Noirs |
+| 2022/23 | AS Otohô | Diables Noirs |
+| 2023/24 | AC Léopards de Dolisie | AS Otohô |
+| 2025 | — | — |
+
+**Rebaixados marcados na classificação:** 35 em 20 edições (só onde a tabela publicada marca a queda); quem mais caiu: AC Léopards de Dolisie (4), V.Club Mokanda (2), US Saint-Pierre (2), Munisport (2), Inter Club de Pointe-Noire (1).
+
+**Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
+
+- 2009: Diables Noirs -2
+- 2009: AC Léopards de Dolisie -1
+- 2009: Etoile du Congo de Brazzaville -1
+- 2009: V.Club Mokanda -2
+- 2009: AS Cheminots de Pointe-Noire -2
+- 2009: Inter Club de Nkayi -1
+- 2014: Diables Noirs -1
+- 2017: Etoile du Congo de Brazzaville -1
+- 2017: Diables Noirs -1
+- 2017: FC Nathaly's -1
+- 2017: Jeunes Fauves de Dolisie -1
+- 2017: AS Kimbonguéla de Kinkala -1
+- 2018: Etoile du Congo de Brazzaville -1
+- 2019/20: Etoile du Congo de Brazzaville -1
+
+## 7. Correções e decisões (com o motivo)
+
+Registradas em `coleta/cgo-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Identidade dos clubes
+
+Regras em `coleta/cgo-1/clubes_cgo.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+
+```
+Identidade dos clubes do Congo (Brazzaville): cada grafia de cada fonte (RSSSF, Wikipédia) -> um nome de exibição.
+
+- o nome de exibição é o nome mais usado (a RSSSF recente), com a cidade quando o nome se repete no país ou em outro
+  ("Inter Club de Brazzaville", "Inter Club de Dolisie", "AS Cheminots de Pointe-Noire", "AS Cheminots de Dolisie",
+  "CARA" (Brazzaville) e "CARA de Djambala", "AS Police de Brazzaville");
+- as páginas abreviam e mudam a grafia ("Etoile", "Diables", "Patronage", "Inter", "SMO", "JSB", "ASP", "EPB", "SUCO",
+  "V. Club", "Mancha"): cada grafia na regra do clube; "Inter Club B/D/N" (2009) = de Brazzaville, Dolisie, Nkayi;
+- o mesmo clube com outro nome é um só (decisão D-29 a): V.Club Mokanda = Victoria Club Mokanda = Vita Club Mokanda ("[includes
+  Victoria Club]" na lista); CS La Mancha = Manchester ("Cercle Sportif La Mancha (aka Manchester)"); Tongo FC = Tongo FC
+  Jambon = FC Jambon; AS Ponténégrine = ASP; JS Bougainvillées = JSB; Saint Michel de Ouenzé = SMO; Union Sport Mbingui =
+  Union Sport = US Mbingui; AS Jeunesse Unie de Kintélé = AS JUK; Arc-en-Ciel Morandzambé = ACM;
+- ficaram separados (sem fonte que os junte): AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante); Elecsport de Bouansa
+  (1985 a 1991) e Elecsport de Nkayi (2003, 2005); Olympic de Nkayi, de Pokola, de Mouyondzi e Olympic Vision;
+- "Olympic" e "CARA" sozinhos em 2002 e 2003: vão no Edicao.nomes.
+
+REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
+ano_inicio da temporada.
+```
+
+## 8. O que não deu para coletar
+
+- **Fora do pacote:** o campeonato do Moyen-Congo (1953 e 1958) e o Stanley Pool (1923-50), de antes da independência; os anos sem campeonato (1962-66, 1972, 1974, 1992-93, 1999); as ligas regionais (a de Brazzaville, LIFOBRA, e as departamentais), a copa, a supercopa, as divisões de baixo e as repescagens.
+- **Edições sem jogos** (21): 1961, 1967, 1968, 1969, 1970/71, 1973, 1975, 1977/78, 1979, 1980, 1981/82, 1983, 1984, 1985, 1986, 1987, 1990, 1994, 1995, 1996, 1997.
+- **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- Árbitro e estatísticas de jogo: nenhuma fonte em lote.
+
+## 9. Pendências e próximos passos
+
+- Edições sem jogos: 1961 a 1977/78 (fora 1976, só a final) e 1995 a 1997 (só o campeão e o vice da lista; o 3º de 1967 a 1977/78); 1979 a 1991: só a classificação final com os pontos (os jogos de 1982/83, 1988, 1989 e 1991 em parte). Fonte que resolveria: o blog gabiotahotaho (fonte das páginas da RSSSF dos anos 1980), o arquivo da FECOFOOT ou o jornal La Semaine Africaine.
+- Jogos incompletos (a página não traz todos): 2000, 2002, 2003, 2008, 2009 (um jogo), 2011 e 2012 (as poules só com as tabelas). 1994: abandonado; o torneio de copa da mesma página fica fora.
+- Cada página traz também a liga de Brazzaville (LIFOBRA), as ligas regionais, a copa e as repescagens: o trecho do campeonato nacional vai com as linhas de cada página (edicoes._TRECHO); conferir quando a RSSSF mudar a página.
+- Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros, nenhum conferido. O ogol não tem a liga; a Wikipédia en só tem a lista de campeões.
+- Identidade a conferir: AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante) separados; Elecsport de Bouansa e de Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "Olympic" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o "CARA" de 2002 é o de Djambala.
+
+## 10. Arquivos e comandos
+
+Código em `coleta/cgo-1/`:
+
+| Arquivo | O que faz |
+|---|---|
+| `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF do campeonato nacional do Congo (Brazzaville) para data/coleta/cgo-1/rsssf/: a lista de |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em inglês (wikitexto, pela API) o artigo da liga ("Congo Ligue 1") e o de cada temporada |
+| `clubes_cgo.py` | Identidade dos clubes do Congo (Brazzaville): cada grafia de cada fonte (RSSSF, Wikipédia) -> um nome de exibição. |
+| `conferir.py` | Conferência de cada edição: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `edicoes.py` | Edições do campeonato nacional do Congo (Brazzaville) (cgo-1): de 1961 a 2025, como a lista de campeões da RSSSF. |
+| `explicacoes.py` | Correções e explicações da coleta da 1ª divisão do Congo (Brazzaville), edição a edição (entram no relatório). |
+| `importar.py` | Junta as fontes do campeonato nacional do Congo (Brazzaville) e grava o pacote em data/coleta/cgo-1/pacote/ e o |
+| `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/cgo-1/rsssf/) com o leitor comum (rsssf_africa), |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
+| `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cgo-1/wikipedia/en_<temporada>.txt). A |
+
+- Fontes baixadas: `data/coleta/cgo-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Pacote: `data/coleta/cgo-1/pacote/`; relatório: `docs/coleta/cgo-1.md`.
+- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
+
+```
+python coleta/cgo-1/baixar_rsssf.py
+python coleta/cgo-1/baixar_wikipedia.py
+python coleta/cgo-1/importar.py
+python coleta/cgo-1/conferir.py [-v temporada]   # divergências
+python coleta/comum-africa/testar_carga.py cgo-1 <scratchpad>
+python coleta/comum-africa/documentar.py
+```
+

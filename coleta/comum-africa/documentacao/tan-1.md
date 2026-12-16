@@ -370,11 +370,6 @@ ano_inicio da temporada.
 - Autores dos gols só em parte (2004 a 2010/11 e alguns anos depois de 2020); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2007/08 em diante). Artilheiros só de 2005, 2008/09 e 2020/21 a 2023/24 (RSSSF, ou a Wikipédia fr onde a linha cita fonte); as outras linhas da fr não se conferem. 2001: o grupo de cada jogo sai das tabelas (a página troca o rótulo em 21 jogos; TAN1-002).
 - Identidade a conferir: Moro United = Kajumulo = Sigara (a RSSSF registra as trocas de nome, mas o clube parece ter mudado de cidade); JKT Tanzania = JKT Ruvu; Kahama United = KJ82 Rangers; Pamba = Pamba Jiji; Singida Fountain Gate = Singida Big Stars; o Singida Black Stars ficou separado do Ihefu.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tan-1.md`):
-
-- TAN1-001 (media) C datas (cabeçalho com texto) — 2001; 2003; 2004; 2005; 2007: RSSSF tanz01/tanz03/tanz04/tanz05/tanz07 (os cabeçalhos citados) | SUGESTÃO: cada jogo com a data do seu cabeçalho (final de 2007: 2007-07-08); fonte: https://www.rsssf.org/tablest/tanz07.html ; mexer em: coleta/comum-af
-- RC5-087 (baixa) C placar dado (regressão) — 2002: RSSSF tanz02, linhas 237-238: 'Bandari awd Police [abd in 88' due to referee attack by' / '[Jun 16] Police players, awarded 2-0 to Bandari?]': a nota continua na linha que começa com a data seguinte | SUGESTÃO: placar da
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/tan-1/`:

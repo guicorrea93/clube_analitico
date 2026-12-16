@@ -412,6 +412,7 @@ ano_inicio da temporada.
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gha-1.md`):
 
 - RC5-085 (media) C datas (ano errado e data herdada) — 2004/05: RSSSF gha04 ('Ghana 2004'): Round 1 [May 23] (2004), Round 4 [Sep 18]...; 'Championship Playoff [Apr 3, 2005, Ohene Djan...; att: 40,000]' (cabeçalho partido em duas linhas); 'Relegation Playoff [Dec 19, ...]' depois da 
+- RC5-121 (media) C datas (ano errado; regressão do acerto de ano de 15/12) — 2004/05: RSSSF gha04 ('Ghana 2004'): Round 1 [May 23], Round 4 [Sep 18] ... Round 14 [Nov 20-21] de 2004; 'Relegation Playoff [Dec 19' antes do 'Promotion/Relegation Playoff [Mar 18'; 'Championship Playoff [Apr 3, 2005' (a ficha 
 
 ## 10. Arquivos e comandos
 

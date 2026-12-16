@@ -421,12 +421,6 @@ ano_inicio da temporada.
 - Autores dos gols quase nenhum; artilheiros, nenhum. Fonte que resolveria: o ogol jogo a jogo (2008/09 em diante).
 - Identidade a conferir: Heartland = Iwuanyanwu Nationale; Dolphin = Eagle Cement; Ifeanyi Ubah = Gabros International; ABS = Bukola Babes; NITEL Vasco = P&T Vasco da Gama; o "Akwa Star..." do ogol de 2011/12 = Akwa United.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nga-1.md`):
-
-- NGA1-003 (media) A método (campeão em duas fontes) — todas (e tan-1, ang-1, cod-1, sdn-1, mli-1): data/coleta/<slug>/pacote/conferencia.csv (observação 'campeão X (RSSSF: X; Wikipédia: -)'); coleta/<slug>/wiki_tabelas.py campeoes() devolve {} ('sem lista de campeões da Wikipédia'). Há listas: Wikipédia en 'Nigeria Pr
-- RC5-082 (baixa) A nota do vice (D-57 b) — 1995: D-57 b: 'vice Gombe United, com a nota "tabela antes do fim"'; RSSSF nig95: tabela 'just before end of season' | SUGESTÃO: observação da edição 1995 (e da linha do Gombe United) com 'tabela de antes do fim da temporada (
-- RC5-086 (media) B classificação / C jogos (barragem dentro da liga) — 2001: RSSSF nig01: 'In October 2001, it was decided to extend the league to 18 clubs... the last four of first division will play with seconds of Division II. Barrages [Dec 5, 6, 7, Aper Aku Stadium, Makurdi]'; a tabela final 
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/nga-1/`:

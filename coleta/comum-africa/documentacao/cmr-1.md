@@ -472,6 +472,10 @@ ano_inicio da temporada.
 - Identidade a conferir: os dois Aigle Royal ("Aigle" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = Unisport de Bafang. O Botafogo de Buéa (2004) e o de Douala (2015-2016) são dois clubes (D-66 b).
 - Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o acesso. Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cmr-1.md`):
+
+- RC5-125 (baixa) B classificação (pontos do campeão mudaram sem explicação) — 2001: RSSSF kam01 'Official Table from FECAFOOT' linha 44: '1. Cotonsport Garoua 30 19 4 7 41 17 58 Champions' e '14. Olympic Mvolyé 30 7 10 13 30 29 28 Relegated'; a Wikipédia en 2001 (data/coleta/cmr-1/wikipedia/en_2001.txt)
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/cmr-1/`:

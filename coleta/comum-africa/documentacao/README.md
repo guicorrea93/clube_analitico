@@ -7,20 +7,21 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 43 / 11 | sim | dfcdd90f | 3 | [egy-1](egy-1.md) |
-| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11738 | 17 | 0 | 99 | 36 / 19 | sim | 1127f788 | 1 | [mar-1](mar-1.md) |
-| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 777 | 0 | 73 | 34 / 11 | sim | 1127f788 | 2 | [tun-1](tun-1.md) |
-| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3833 | 0 | 81 | 22 / 39 | sim | 1127f788 | 1 | [alg-1](alg-1.md) |
-| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4924 | 0 | 90 | 28 / 1 | sim | dfcdd90f | 2 | [rsa-1](rsa-1.md) |
-| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 78 | 0 | 82 | 13 / 8 | sim | dfcdd90f | 3 | [nga-1](nga-1.md) |
-| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 295 | 0 | 137 | 20 / 4 | sim | 1127f788 | 1 | [gha-1](gha-1.md) |
-| Campeonato Camaronês | 66 (1961–2026) | 37 | 6805 | 1137 | 0 | 86 | 22 / 3 | sim | 1127f788 | 0 | [cmr-1](cmr-1.md) |
-| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5945 | 1306 | 0 | 82 | 21 / 1 | sim | 1127f788 | 2 | [tan-1](tan-1.md) |
-| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 436 | 0 | 88 | 27 / 3 | sim | dfcdd90f | 1 | [ang-1](ang-1.md) |
+| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11738 | 17 | 0 | 99 | 36 / 19 | sim | 1127f788 | 0 | [mar-1](mar-1.md) |
+| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 777 | 0 | 73 | 34 / 11 | sim | 1127f788 | 1 | [tun-1](tun-1.md) |
+| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3833 | 0 | 81 | 22 / 39 | sim | 1127f788 | 0 | [alg-1](alg-1.md) |
+| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4924 | 0 | 90 | 28 / 1 | sim | dfcdd90f | 0 | [rsa-1](rsa-1.md) |
+| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 78 | 0 | 82 | 13 / 8 | sim | dfcdd90f | 0 | [nga-1](nga-1.md) |
+| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 295 | 0 | 137 | 20 / 4 | sim | 1127f788 | 2 | [gha-1](gha-1.md) |
+| Campeonato Camaronês | 66 (1961–2026) | 37 | 6805 | 1137 | 0 | 86 | 22 / 3 | sim | 1127f788 | 1 | [cmr-1](cmr-1.md) |
+| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5945 | 1306 | 0 | 82 | 21 / 1 | sim | 1127f788 | 0 | [tan-1](tan-1.md) |
+| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 436 | 0 | 88 | 27 / 3 | sim | dfcdd90f | 0 | [ang-1](ang-1.md) |
 | Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | dfcdd90f | 2 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | dfcdd90f | 1 | [sdn-1](sdn-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | dfcdd90f | 0 | [sdn-1](sdn-1.md) |
 | Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | 1127f788 | 0 | [mli-1](mli-1.md) |
-| Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | não | 1127f788 | 0 | [civ-1](civ-1.md) |
-| Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | não | — | 0 | [lby-1](lby-1.md) |
+| Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | não | 1127f788 | 23 | [civ-1](civ-1.md) |
+| Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | não | cc1fde25 | 20 | [lby-1](lby-1.md) |
+| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | não | — | 0 | [cgo-1](cgo-1.md) |
 
 ## Pendências de todas as competições
 
@@ -107,6 +108,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **lby-1:** 2005/06: dois clubes da 2ª divisão (Al-Soukour e Al-Harati) jogaram o grupo de acesso e rebaixamento e entram na classificação. 2007/08: a repescagem com clubes da 2ª divisão ficou fora. 1978/79: sem campeão (RSSSF); a Wikipédia dá o Darnes por votação da LFF (decisão do Guilherme, 16/12).
 - **lby-1:** Autores dos gols quase só nos jogos do título (as páginas não trazem); cartões, nenhum; artilheiros, nenhum conferido. O ogol só tem jogos de 2009/10 e de 2020/21 em diante (conferência e, em 2025/26, a base).
 - **lby-1:** Identidade a conferir: "Al-Ahli" sozinho é o de Trípoli ou o de Benghazi pela tabela do ano (1998/99: Benghazi; 2001/02 a 2004/05: Trípoli); Al-Shurta = Ittihad Al-Shurta = Polic; Al-Ittihad Al-Askari = Military Union (ogol); Al-Bashaer (1982/83) e Al-Bashayer (2023/24) ficaram separados; Al-Wiffak de Benghazi (1998/99) e Al-Wifaq de Sabratha separados; Al-Tahra (2001/02, "[Tarhurah?]") e Al-Thahra (2021/22) separados.
+- **cgo-1:** Edições sem jogos: 1961 a 1977/78 (fora 1976, só a final) e 1995 a 1997 (só o campeão e o vice da lista; o 3º de 1967 a 1977/78); 1979 a 1991: só a classificação final com os pontos (os jogos de 1982/83, 1988, 1989 e 1991 em parte). Fonte que resolveria: o blog gabiotahotaho (fonte das páginas da RSSSF dos anos 1980), o arquivo da FECOFOOT ou o jornal La Semaine Africaine.
+- **cgo-1:** Jogos incompletos (a página não traz todos): 2000, 2002, 2003, 2008, 2009 (um jogo), 2011 e 2012 (as poules só com as tabelas). 1994: abandonado; o torneio de copa da mesma página fica fora.
+- **cgo-1:** Cada página traz também a liga de Brazzaville (LIFOBRA), as ligas regionais, a copa e as repescagens: o trecho do campeonato nacional vai com as linhas de cada página (edicoes._TRECHO); conferir quando a RSSSF mudar a página.
+- **cgo-1:** Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros, nenhum conferido. O ogol não tem a liga; a Wikipédia en só tem a lista de campeões.
+- **cgo-1:** Identidade a conferir: AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante) separados; Elecsport de Bouansa e de Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "Olympic" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o "CARA" de 2002 é o de Djambala.
 
 ## Próximas competições
 

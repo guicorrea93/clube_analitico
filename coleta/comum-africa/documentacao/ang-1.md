@@ -304,10 +304,6 @@ ano_inicio da temporada.
 - Autores dos gols só em poucos anos (2001, 2005 e alguns jogos de outros); cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (1999 em diante). Artilheiros: a lista da Wikipédia pt (Girabola), conferida com a RSSSF; onde diferem, vale a RSSSF (wiki_tabelas.ART_RSSSF).
 - Identidade a conferir: Atlético do Namibe = Desportivo Sonangol do Namibe = Atlético Petróleos do Namibe; Santa Rita do Namibe = GD Welwitschia; "Progresso" sozinho como o do Sambizanga; Bravos do Maqui = Onze Bravos. Juntados pela D-66 c: ASA = Desportivo da TAAG; Sporting de Luanda = Diabos Verdes = Leões de Luanda; Benfica do Huambo = Estrela Vermelha = Mambroa.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ang-1.md`):
-
-- RC5-077 (media) B classificação / rebaixamento (linha da tabela não lida) — 2007: RSSSF ango07: '13. Atlético Namibe 25 4 4 18 20-41 16 Relegated' e '14. Juventude Moxico 26 0 6 20 8-53 6 Relegated' (a linha do Namibe tem J 25 e V+E+D 26 e não é lida; mesmo defeito do EGY1-002/003) | SUGESTÃO: 13º Atl
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/ang-1/`:

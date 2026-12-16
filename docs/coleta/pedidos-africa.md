@@ -1237,3 +1237,47 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `cgo-1` (Congo), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Líbia (LBY).
+
+## Recado de fim de coleta — cgo-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `cgo-1` (Campeonato Congolês, Congo-Brazzaville), 53 edições de 1961 a 2025 (49 com campeão e 4
+   sem campeão: 1994, 2014 e 2015 abandonados; 2025, o "ad hoc tournament" abandonado); 3.290 jogos (todos da RSSSF; 39
+   decididos fora de campo, 16 W.O. ou vitória sem placar, 9 empates sem placar, 11 abandonados, 49 não jogados); 7.187
+   gols, 114 jogos com autor; 0 cartões; 93 clubes, todos novos; nenhum artilheiro. Fontes: RSSSF (lista de campeões, com
+   o vice e, de 1967 a 1977/78, o 3º; página de cada temporada de 1976 em diante), Wikipédia em inglês (lista de
+   campeões, 52 de 53 iguais). O ogol não tem a liga.
+2. **Commit:** o deste recado (`Coleta Congo (cgo-1): 53 edições, 3.290 jogos`).
+3. **Teste de carga:** `cgo-1: 53 edições, 3290 jogos, 93 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `cgo-1`; **país novo: CGO (Congo, CAF)**, criado pelo `competicao.json` (conferir a bandeira e que não se
+     confunda com a RD Congo, COD);
+   - **temporadas**: ano civil, fora 1970/71, 1977/78, 1981/82, 1982/83, 2018/19, 2019/20, 2021/22, 2022/23 e 2023/24;
+   - **20 edições "sem jogos"** (1961 a 1977/78 fora 1976 e 1995 a 1997: campeão e vice da lista, e o 3º de 1967 a
+     1977/78; 1979 a 1991 fora 1982/83, 1988, 1989 e 1991: a classificação só com os pontos), **11 com "jogos
+     incompletos"** (1982/83, 1988, 1989, 1991, 2000, 2002, 2003, 2008, 2009, 2011, 2012) e **4 sem campeão** (1994 sem
+     jogos; 2014, 2015 e 2025 com os jogos até o abandono);
+   - classificação "incompleta" de 1979 a 1991 (posição e pontos, sem vitórias e gols): o painel deve mostrar só o que há;
+   - o clube "Etoile du Congo de Brazzaville" não é o "Etoile du Congo" da RD Congo (cod-1, Kinshasa).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional desde a independência, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); 2025
+     (o "ad hoc tournament" abandonado, que substituiu o campeonato) entra como edição sem campeão, como 1994, 2014 e
+     2015; fora o Moyen-Congo (1953 e 1958), o Stanley Pool, os regionais (a liga de Brazzaville, LIFOBRA, e as
+     departamentais), a copa, a supercopa, as divisões de baixo e as repescagens;
+   - 1994: o torneio de copa que a mesma página traz depois do abandono ("precise name and status not known") fica fora;
+   - nomes: a RSSSF recente, com a cidade quando o nome se repete ("Inter Club de Brazzaville", "Inter Club de Dolisie",
+     "AS Cheminots de Pointe-Noire", "AS Cheminots de Dolisie", "CARA" e "CARA de Djambala"); V.Club Mokanda = Victoria
+     Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon;
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1961 a 1991 (fora a final de 1976 e parte de 1982/83, 1988, 1989 e 1991) e
+   de 1995 a 1997 (fonte que resolveria: o blog gabiotahotaho, citado pela RSSSF, o arquivo da FECOFOOT ou o jornal La
+   Semaine Africaine); as vitórias, empates e gols da classificação de 1979 a 1991 (só os pontos); parte dos jogos de
+   2000 a 2012; os autores dos gols fora das finais; cartões, nenhum.
+7. **Onde a revisão deve olhar primeiro:** o trecho do campeonato em cada página (`edicoes._TRECHO`: as páginas misturam
+   a liga de Brazzaville, as regionais, a copa e as repescagens); 2008 (só a fase nacional, de "Championnat National
+   2008" em diante); a identidade do AS Kondzo x FC Kondzo e do Elecsport de Bouansa x de Nkayi, que ficaram separados;
+   o "Olympic" sozinho (Nkayi em 2002 e 2003, Mouyondzi em 2008); o mando repetido de 2009, que é da própria página.
+8. **Próxima competição:** `zam-1` (Zâmbia), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Congo (CGO).

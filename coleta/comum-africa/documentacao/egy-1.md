@@ -420,7 +420,7 @@ ano_inicio da temporada.
 
 - EGY1-001 (media) C datas (ano errado) — 1999/00, 2001/02, 2002/03, 2005/06, 2007/08, 2008/09, 2013/14 a 2020/21, 2023/24, 2024/25: RSSSF egy2016: rodadas de out/2015 em diante, com '[Jan 5]', '[Feb 3]' (adiados) antes de '[Dec 6]' (o leitor passa o ano de novo); transfermarkt (calendário completo): 2015/16 258 de 306 jogos só com o ano diferente, 20
 - EGY1-008 (baixa) C placares (amostra transfermarkt) — 2000/01, 2010/11, 2015/16, 2020/21: transfermarkt gesamtspielplan EGY1 | SUGESTÃO: conferir as 13 linhas com uma 3ª fonte (ogol, página do jogo) antes de mudar; parte pode ser mando trocado; mexer em: coleta/egy-1/explicacoes.py CORRIGE | RECONF 10/12: 201
-- RC5-072 (media) C datas (ano errado; regressão do acerto de ano) — 2019/20: transfermarkt EGY1 saison 2019 (cache em data/cache/revisao/RC5/AF1/tm_EGY1_2019.html): 91 jogos casados com só o ano diferente, todos em 2020 (Aswan x Zamalek 2020-09-18); a liga parou em março/2020 (Covid) e voltou em 
+- RC5-123 (baixa) D autores (nota da página gravada como jogador) — 1999/00: RSSSF egy00 linha 211: '[Walid Abdullatif 52, 57, one scorer missing; Majdi Mohamed 87]' | SUGESTÃO: gol sem autor (não gravar 'one scorer missing' como jogador), como o RC5-080 pede para 'result stood'; fonte: https://w
 
 ## 10. Arquivos e comandos
 

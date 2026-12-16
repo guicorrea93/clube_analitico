@@ -1,0 +1,301 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2002-0029,AS Police de Brazzaville,Lepaye,6,,normal,RSSSF
+2002-0029,AS Police de Brazzaville,Beaullia,13,,normal,RSSSF
+2002-0029,Etoile du Congo de Brazzaville,Endzanga,80,,normal,RSSSF
+2006-0008,Etoile du Congo de Brazzaville,Eder Lébali,18,,normal,RSSSF
+2007-0029,Saint Michel de Ouenzé,Niemba,61,,normal,RSSSF
+2007-0030,Etoile du Congo de Brazzaville,Gildas Ockakas Otolo,41,,normal,RSSSF
+2007-0030,Etoile du Congo de Brazzaville,Clément Antoine Bayema,90,,normal,RSSSF
+2007-0030,JS Bougainvillées,Bouraïma Ichao,74,,normal,RSSSF
+2007-0060,Diables Noirs,Toussaint Mayembi,78,,normal,RSSSF
+2007-0060,Diables Noirs,Sidoine Beaullia,87,,normal,RSSSF
+2008-0031,CARA,Rochel Osséré,70,,normal,RSSSF
+2008-0032,Saint Michel de Ouenzé,Jonathan Mbou,3,,normal,RSSSF
+2008-0032,FC Bilombé,Oteye Bienvenu Monzélé,85,,normal,RSSSF
+2009-0001,Inter Club de Brazzaville,Charvely Bitsindou,31,,normal,RSSSF
+2009-0001,Inter Club de Brazzaville,Christ Bobia,60,,normal,RSSSF
+2009-0001,Inter Club de Brazzaville,Éric Judicaël Yoka,71,,normal,RSSSF
+2009-0001,Tout Puissant Zala,Vignol Ngakéné,19,,normal,RSSSF
+2009-0002,Saint Michel de Ouenzé,Mafuta Mbumba,54,,normal,RSSSF
+2009-0002,Diables Noirs,Wilfrid Etondo,90,2,penalti,RSSSF
+2009-0006,Patronage Sainte-Anne,Matou,43,,normal,RSSSF
+2009-0006,CARA,Rochel Osséré,70,,normal,RSSSF
+2009-0007,Etoile du Congo de Brazzaville,Kedet Hadhé Douniama,34,,normal,RSSSF
+2009-0008,AC Léopards de Dolisie,Dimi Mounkali,,,normal,RSSSF
+2009-0008,AC Léopards de Dolisie,Dimi Mounkali,,,normal,RSSSF
+2009-0012,Saint Michel de Ouenzé,Ulrich Lépaye,12,,normal,RSSSF
+2009-0012,Saint Michel de Ouenzé,Nganiono,,,normal,RSSSF
+2009-0014,AC Léopards de Dolisie,Dimi Mounkali,,,normal,RSSSF
+2009-0014,AC Léopards de Dolisie,Dimi Mounkali,,,normal,RSSSF
+2009-0014,AC Léopards de Dolisie,Dimi Mounkali,,,normal,RSSSF
+2009-0015,CARA,Rochel Osséré,76,,normal,RSSSF
+2009-0015,CARA,Rochel Osséré,89,,normal,RSSSF
+2009-0019,Etoile du Congo de Brazzaville,Yannick Tchissambou,21,,normal,RSSSF
+2009-0020,Diables Noirs,Boukama Nkaya,60,,normal,RSSSF
+2009-0021,Etoile du Congo de Brazzaville,Kedet Hadhé Douniama,15,,normal,RSSSF
+2009-0021,Etoile du Congo de Brazzaville,Yahnn Ahoungou,80,,normal,RSSSF
+2009-0021,Etoile du Congo de Brazzaville,Guelor Rudy Bebhey-Ndey,90,,normal,RSSSF
+2009-0023,AS Police de Brazzaville,Moungabio,67,,normal,RSSSF
+2009-0023,Saint Michel de Ouenzé,Essanga Komaki,84,,normal,RSSSF
+2009-0032,AS Cheminots de Pointe-Noire,Soumbidi,77,,normal,RSSSF
+2009-0035,Diables Noirs,Anusca Ondzongo,,,normal,RSSSF
+2009-0035,Diables Noirs,Boukama-Nkaya,,,normal,RSSSF
+2009-0035,Diables Noirs,Boukama-Nkaya,,,normal,RSSSF
+2009-0035,Diables Noirs,Février Kitsoukou,,,normal,RSSSF
+2009-0047,Tout Puissant Zala,Armel Mizélé,6,,normal,RSSSF
+2009-0051,Patronage Sainte-Anne,Ewazi,16,,normal,RSSSF
+2009-0051,Patronage Sainte-Anne,Mafou,17,,normal,RSSSF
+2009-0051,Patronage Sainte-Anne,Okiélé,83,,normal,RSSSF
+2009-0052,Diables Noirs,Landry Djimbi,23,,penalti,RSSSF
+2009-0056,Diables Noirs,Babindamana,70,,normal,RSSSF
+2009-0056,Diables Noirs,Jourdan Ondzongo Anouchka,87,,normal,RSSSF
+2009-0056,FC Bilombé,Blanchard Louvouenzo,2,,normal,RSSSF
+2009-0056,FC Bilombé,Siasia,5,,normal,RSSSF
+2009-0061,AC Léopards de Dolisie,Baby Bayiya,,,normal,RSSSF
+2009-0061,AC Léopards de Dolisie,Augustin Mbandza,51,,normal,RSSSF
+2009-0064,Patronage Sainte-Anne,Okiélé,,,normal,RSSSF
+2009-0065,Diables Noirs,Dadou,7,,normal,RSSSF
+2009-0065,Diables Noirs,Dadou,39,,normal,RSSSF
+2009-0065,Diables Noirs,Makosso,56,,normal,RSSSF
+2009-0065,Diables Noirs,Niemba,64,,normal,RSSSF
+2009-0065,Diables Noirs,Babindamana,81,,normal,RSSSF
+2009-0065,Diables Noirs,Losseni Komara,90,,normal,RSSSF
+2009-0067,Patronage Sainte-Anne,Okielé,,,normal,RSSSF
+2009-0070,Saint Michel de Ouenzé,Ulrich Lepaye,6,,normal,RSSSF
+2009-0073,CARA,Issambo Inanga,55,,normal,RSSSF
+2009-0073,JS Bougainvillées,Kanga Molowai (aka Elie Kankan,26,,normal,RSSSF
+2009-0076,Saint Michel de Ouenzé,Massa,20,,normal,RSSSF
+2009-0076,Saint Michel de Ouenzé,Mukengué,25,,normal,RSSSF
+2009-0076,Saint Michel de Ouenzé,Kolo,48,,normal,RSSSF
+2009-0076,JS Bougainvillées,Elvis Mouko,45,,normal,RSSSF
+2009-0077,Diables Noirs,Eric Niemba,,,normal,RSSSF
+2009-0077,Diables Noirs,Michel Mboungou,,,normal,RSSSF
+2009-0080,Patronage Sainte-Anne,Okiélé,8,,penalti,RSSSF
+2009-0082,Tout Puissant Zala,Mayala,75,,normal,RSSSF
+2009-0083,Saint Michel de Ouenzé,Mukengué,,,normal,RSSSF
+2009-0083,Saint Michel de Ouenzé,Ganiono,,,normal,RSSSF
+2009-0083,Saint Michel de Ouenzé,Ibara,,,normal,RSSSF
+2009-0083,Saint Michel de Ouenzé,Kolo,,,normal,RSSSF
+2009-0089,AS Ponténégrine,Lemina Malonga,21,,normal,RSSSF
+2009-0089,AS Ponténégrine,Harris Tchilimbou,52,,normal,RSSSF
+2009-0090,Etoile du Congo de Brazzaville,Aymar Ngavouka,41,,normal,RSSSF
+2009-0090,Etoile du Congo de Brazzaville,Gildas Renauld Ockakas,47,,penalti,RSSSF
+2009-0094,Diables Noirs,Eric Niemba,21,,normal,RSSSF
+2009-0094,Diables Noirs,Eric Niemba,75,,normal,RSSSF
+2009-0094,Diables Noirs,Nganio,83,,normal,RSSSF
+2009-0094,Diables Noirs,Babindamana,88,,penalti,RSSSF
+2009-0098,Saint Michel de Ouenzé,Ibara,52,,normal,RSSSF
+2009-0100,Inter Club de Brazzaville,Ewolo,41,,normal,RSSSF
+2009-0100,Inter Club de Brazzaville,Ewolo,68,,normal,RSSSF
+2009-0100,Inter Club de Brazzaville,Christ Bobia,74,,normal,RSSSF
+2009-0100,CARA,Christian Nguimbi,6,,normal,RSSSF
+2009-0100,CARA,Yemweni,40,,normal,RSSSF
+2009-0100,CARA,Rochel Osséré,59,,normal,RSSSF
+2009-0100,CARA,Sakidi,70,,normal,RSSSF
+2009-0100,CARA,Ulrich Kapolongo de Souza,89,,normal,RSSSF
+2009-0101,FC Bilombé,Arsène Malongané,26,,normal,RSSSF
+2009-0101,FC Bilombé,Mbala Ngoma,48,,normal,RSSSF
+2009-0103,AS Police de Brazzaville,Mbama,29,,normal,RSSSF
+2009-0103,AS Police de Brazzaville,Botalé,46,,normal,RSSSF
+2009-0103,AS Police de Brazzaville,Bela Mvoué,69,,normal,RSSSF
+2009-0103,V.Club Mokanda,Ndouli Fouti,23,,normal,RSSSF
+2009-0105,Inter Club de Brazzaville,Ewolo,35,,normal,RSSSF
+2009-0105,AC Léopards de Dolisie,Baby,,,penalti,RSSSF
+2009-0105,AC Léopards de Dolisie,Davy Yanga,48,,normal,RSSSF
+2009-0105,AC Léopards de Dolisie,Mangayi,84,,normal,RSSSF
+2009-0109,Diables Noirs,Eric Niemba,11,,normal,RSSSF
+2009-0109,Diables Noirs,Eric Niemba,56,,normal,RSSSF
+2009-0109,CARA,Rochel Osséré,5,,normal,RSSSF
+2009-0110,Etoile du Congo de Brazzaville,Guelor Bebhey Ndey,30,,normal,RSSSF
+2009-0110,Etoile du Congo de Brazzaville,Sidoine Beaullia,52,,normal,RSSSF
+2009-0110,AS Cheminots de Pointe-Noire,Okemba,44,,normal,RSSSF
+2009-0119,Etoile du Congo de Brazzaville,Rudy Guelor Bebhey Ndey,90,2,normal,RSSSF
+2009-0122,AS Ponténégrine,Abédi-Mola,,,normal,RSSSF
+2009-0122,AS Ponténégrine,Lémina-Malonga,,,normal,RSSSF
+2009-0122,AS Ponténégrine,Itoua,,,normal,RSSSF
+2009-0122,Diables Noirs,Losséni Koumara,2,,normal,RSSSF
+2009-0122,Diables Noirs,Eric Niemba,62,,normal,RSSSF
+2009-0126,Inter Club de Brazzaville,Hasser Mpoutou,19,,normal,RSSSF
+2009-0126,Inter Club de Brazzaville,Bodzabi-Mbandza,62,,normal,RSSSF
+2009-0127,AS Police de Brazzaville,Giresse Moungabio,87,,normal,RSSSF
+2009-0129,Patronage Sainte-Anne,Ewazi,2,,normal,RSSSF
+2009-0129,Patronage Sainte-Anne,Okiélé,19,,penalti,RSSSF
+2009-0132,Inter Club de Nkayi,Didier Nkokolo,43,,normal,RSSSF
+2009-0133,AS Police de Brazzaville,Giresse Moungabio,6,,normal,RSSSF
+2009-0134,AC Léopards de Dolisie,Mizélé,63,,normal,RSSSF
+2009-0134,AC Léopards de Dolisie,Claude Gandzé,67,,normal,RSSSF
+2009-0134,Diables Noirs,Losséni Koumara,47,,normal,RSSSF
+2009-0136,CARA,Christian Nguimbi,49,,normal,RSSSF
+2009-0136,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,23,,normal,RSSSF
+2009-0136,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,37,,normal,RSSSF
+2009-0138,CARA,Ulrich Kapolongolo de Souza,2,,normal,RSSSF
+2009-0139,Tout Puissant Zala,Tchicaya Nkoutou,,,normal,RSSSF
+2009-0139,Tout Puissant Zala,Arnold Mayala,,,normal,RSSSF
+2009-0139,AS Police de Brazzaville,Jean de Buisson,,,penalti,RSSSF
+2009-0145,Etoile du Congo de Brazzaville,Mazaza,61,,normal,RSSSF
+2009-0145,Etoile du Congo de Brazzaville,Balekitha,68,,normal,RSSSF
+2009-0155,Diables Noirs,Maloumbi,39,,penalti,RSSSF
+2009-0161,JS Bougainvillées,Junior Lukombo,,,normal,RSSSF
+2009-0162,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,7,,normal,RSSSF
+2009-0162,AS Police de Brazzaville,Mesmin Mbama,65,,normal,RSSSF
+2009-0163,Inter Club de Brazzaville,Ewolo,16,,normal,RSSSF
+2009-0163,Inter Club de Brazzaville,Bobia,67,,normal,RSSSF
+2009-0164,CARA,Christian Nguimbi,8,,normal,RSSSF
+2009-0165,Tout Puissant Zala,Papy Mayamba,7,,normal,RSSSF
+2009-0165,Tout Puissant Zala,Gael Lebaly,55,,normal,RSSSF
+2009-0165,AS Police de Brazzaville,Jean de Buisson,85,,penalti,RSSSF
+2009-0170,Diables Noirs,Éric Niemba,42,,normal,RSSSF
+2009-0171,Etoile du Congo de Brazzaville,Ntongo Sengi,16,,normal,RSSSF
+2009-0171,Etoile du Congo de Brazzaville,Sidoine Beaullia,68,,normal,RSSSF
+2009-0171,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,81,,normal,RSSSF
+2009-0171,Saint Michel de Ouenzé,Mobié,88,,normal,RSSSF
+2009-0174,Diables Noirs,Losséni Koumara,29,,normal,RSSSF
+2009-0174,Diables Noirs,Losséni Koumara,61,,normal,RSSSF
+2009-0174,Diables Noirs,Losséni Koumara,66,,normal,RSSSF
+2009-0174,Tout Puissant Zala,Nong-Ndjepel,6,,normal,RSSSF
+2009-0175,CARA,Nlong,5,,normal,RSSSF
+2009-0180,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey,85,,normal,RSSSF
+2009-0184,CARA,Guicha Bomaniaye,8,,normal,RSSSF
+2009-0184,CARA,Guicha Bomaniaye,81,,normal,RSSSF
+2009-0184,CARA,Christian Nguimbi,12,,normal,RSSSF
+2009-0184,CARA,Mabika-Bikouta,23,,normal,RSSSF
+2009-0184,CARA,Nong-Ndjepel,31,,normal,RSSSF
+2009-0184,Inter Club de Brazzaville,Éric Yoka,19,,normal,RSSSF
+2009-0185,Diables Noirs,Éric Niemba,10,,normal,RSSSF
+2009-0185,Diables Noirs,Éric Niemba,15,,normal,RSSSF
+2009-0185,Diables Noirs,Fusu Ndumbé,67,,contra,RSSSF
+2009-0185,Diables Noirs,Losseni Komara,88,,normal,RSSSF
+2009-0186,AC Léopards de Dolisie,Dimi Moukali,,,normal,RSSSF
+2009-0186,AC Léopards de Dolisie,Bienvenu Kombo,,,normal,RSSSF
+2009-0186,AC Léopards de Dolisie,Arouna,,,normal,RSSSF
+2009-0190,AS Ponténégrine,Lémina-Malonga,89,,normal,RSSSF
+2009-0196,CARA,Guicha Bomaniaye,9,,normal,RSSSF
+2009-0196,CARA,Patrick Bukasa,41,,normal,RSSSF
+2009-0196,CARA,Patrick Bukasa,77,,normal,RSSSF
+2009-0197,Diables Noirs,Landry Djimbi,53,,normal,RSSSF
+2009-0197,Diables Noirs,Landry Djimbi,65,,normal,RSSSF
+2009-0197,Diables Noirs,Losséni Koumara,67,,normal,RSSSF
+2009-0199,CARA,Alex Nlong,,,normal,RSSSF
+2009-0199,Inter Club de Nkayi,Joseph Sinda,72,,normal,RSSSF
+2009-0200,Saint Michel de Ouenzé,Ganiono,4,,normal,RSSSF
+2009-0200,Saint Michel de Ouenzé,Ganiono,34,,normal,RSSSF
+2009-0200,Saint Michel de Ouenzé,Ganiono,37,,normal,RSSSF
+2009-0200,Saint Michel de Ouenzé,Nkolo,39,,normal,RSSSF
+2009-0200,Saint Michel de Ouenzé,Nkolo,70,,normal,RSSSF
+2009-0200,Saint Michel de Ouenzé,Nowa,80,,normal,RSSSF
+2009-0200,Inter Club de Dolisie,Kefair Bongo,80,,penalti,RSSSF
+2009-0202,Etoile du Congo de Brazzaville,Balekita,10,,normal,RSSSF
+2009-0202,Etoile du Congo de Brazzaville,Balekita,45,,normal,RSSSF
+2009-0202,Etoile du Congo de Brazzaville,Balekita,57,,normal,RSSSF
+2009-0202,Etoile du Congo de Brazzaville,Balekita,75,,normal,RSSSF
+2009-0202,Etoile du Congo de Brazzaville,Mourri Moudachirou,49,,normal,RSSSF
+2009-0202,Pigeon Vert,Camara Lanssana,14,,contra,RSSSF
+2009-0202,Pigeon Vert,Gégé Ibouanga,51,,normal,RSSSF
+2009-0202,Pigeon Vert,Mpoueté,69,,normal,RSSSF
+2009-0204,Diables Noirs,Éric Niemba,69,,normal,RSSSF
+2009-0204,Diables Noirs,Losseni Komara,77,,normal,RSSSF
+2009-0206,AS Police de Brazzaville,Botalé,65,,normal,RSSSF
+2009-0206,AS Police de Brazzaville,Botalé,66,,normal,RSSSF
+2009-0208,CARA,Chaméri Mabika-Bikouta,86,,normal,RSSSF
+2009-0208,Inter Club de Dolisie,Wilfried Djimbi,60,,normal,RSSSF
+2009-0208,Inter Club de Dolisie,Clairdon Ondaye,89,,normal,RSSSF
+2009-0210,Patronage Sainte-Anne,Okiéli,,,normal,RSSSF
+2009-0210,Patronage Sainte-Anne,Okiéli,,,normal,RSSSF
+2009-0211,AS Police de Brazzaville,Moungabio,89,,normal,RSSSF
+2009-0211,AC Léopards de Dolisie,Dimitri Mounkali,4,,normal,RSSSF
+2009-0211,AC Léopards de Dolisie,Dimitri Mounkali,67,,normal,RSSSF
+2009-0212,Etoile du Congo de Brazzaville,Balekita,12,,normal,RSSSF
+2009-0212,Etoile du Congo de Brazzaville,Sidoine Beaullia,73,,normal,RSSSF
+2009-0213,JS Bougainvillées,Dodou,90,,normal,RSSSF
+2009-0213,Tout Puissant Zala,Tongui,65,,normal,RSSSF
+2009-0213,Tout Puissant Zala,Didier,78,,normal,RSSSF
+2009-0216,AS Ponténégrine,Itoua Ndinga,50,,normal,RSSSF
+2009-0216,AS Ponténégrine,Princelin Koyou,76,,normal,RSSSF
+2009-0218,Saint Michel de Ouenzé,Mukengué,2,,normal,RSSSF
+2009-0218,Saint Michel de Ouenzé,Nkolo,4,,normal,RSSSF
+2009-0218,Saint Michel de Ouenzé,Nkounga,31,,normal,RSSSF
+2009-0218,Saint Michel de Ouenzé,Makolo,69,,normal,RSSSF
+2009-0219,Etoile du Congo de Brazzaville,Mazaza,38,,normal,RSSSF
+2009-0219,Etoile du Congo de Brazzaville,Mazaza,56,,normal,RSSSF
+2009-0219,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,53,,normal,RSSSF
+2009-0219,V.Club Mokanda,Loemba,71,,normal,RSSSF
+2009-0234,Saint Michel de Ouenzé,Ulrich Lepaye,10,,normal,RSSSF
+2009-0234,AC Léopards de Dolisie,Bienvenu Kombo,23,,normal,RSSSF
+2009-0237,Inter Club de Brazzaville,Christ Bobia,13,,normal,RSSSF
+2009-0237,Inter Club de Brazzaville,Ngankama,42,,normal,RSSSF
+2009-0237,Inter Club de Brazzaville,Ngankama,48,,normal,RSSSF
+2009-0237,Inter Club de Brazzaville,Akouala,52,,normal,RSSSF
+2009-0237,FC Bilombé,Mafoundou,12,,normal,RSSSF
+2009-0237,FC Bilombé,Mafoundou,32,,normal,RSSSF
+2009-0237,FC Bilombé,Mbala Ngoma,19,,normal,RSSSF
+2009-0237,FC Bilombé,Tathy,23,,normal,RSSSF
+2009-0237,FC Bilombé,Nsangou,31,,normal,RSSSF
+2009-0239,Saint Michel de Ouenzé,Mankoussou,,,normal,RSSSF
+2009-0241,Diables Noirs,Eric Niemba,70,,normal,RSSSF
+2009-0241,JS Bougainvillées,Nkodia,61,,normal,RSSSF
+2009-0242,AS Police de Brazzaville,Alain Botalé,52,,normal,RSSSF
+2009-0242,AS Police de Brazzaville,Michel Debuisson,53,,normal,RSSSF
+2009-0243,Etoile du Congo de Brazzaville,Sidoine Beaullia,,,normal,RSSSF
+2009-0243,Etoile du Congo de Brazzaville,Sidoine Beaullia,,,normal,RSSSF
+2009-0243,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,,,normal,RSSSF
+2009-0244,Saint Michel de Ouenzé,Mukengué,,,normal,RSSSF
+2009-0244,Saint Michel de Ouenzé,Ulrich Lépaye,,,normal,RSSSF
+2009-0245,Inter Club de Brazzaville,Christ Bobia,31,,normal,RSSSF
+2009-0245,JS Bougainvillées,Dimitry Mapaka,49,,normal,RSSSF
+2009-0246,CARA,Jean-Baptiste Dallé,,,normal,RSSSF
+2009-0246,CARA,Alex Nlong,,,normal,RSSSF
+2009-0246,CARA,Guicha Bomaniaye,,,penalti,RSSSF
+2009-0246,Pigeon Vert,Ibouanga,32,,normal,RSSSF
+2009-0246,Pigeon Vert,Ibouanga,65,,normal,RSSSF
+2009-0247,Diables Noirs,Eric Niemba,35,,normal,RSSSF
+2009-0247,Diables Noirs,Babindamana,85,,normal,RSSSF
+2009-0247,AS Cheminots de Pointe-Noire,Christ Bongo,23,,normal,RSSSF
+2009-0258,Pigeon Vert,Germain Kouanga,53,,normal,RSSSF
+2009-0258,Pigeon Vert,Stany Pouété,56,,normal,RSSSF
+2009-0259,CARA,Rochel Osséré,13,,normal,RSSSF
+2009-0259,CARA,Varèze Elinga,23,,normal,RSSSF
+2009-0259,Diables Noirs,Eric Niemba,34,,normal,RSSSF
+2009-0259,Diables Noirs,Babindamana,48,,normal,RSSSF
+2009-0273,CARA,Samba,15,,normal,RSSSF
+2009-0273,CARA,Christian Nguimbi,32,,normal,RSSSF
+2009-0273,V.Club Mokanda,certain Bobato,61,,normal,RSSSF
+2009-0277,Diables Noirs,Babindamana,5,,normal,RSSSF
+2009-0277,Diables Noirs,Eric Niemba,90,2,penalti,RSSSF
+2009-0280,Diables Noirs,Babindamana,7,,normal,RSSSF
+2009-0280,Diables Noirs,Babindamana,89,,normal,RSSSF
+2009-0280,Diables Noirs,Tsoumou Likibi,27,,normal,RSSSF
+2009-0280,Diables Noirs,Eric Niemba,44,,penalti,RSSSF
+2009-0280,Diables Noirs,Eric Niemba,65,,normal,RSSSF
+2009-0280,Diables Noirs,Madila Mfoutou,55,,normal,RSSSF
+2009-0280,Diables Noirs,Losseni Komara,75,,normal,RSSSF
+2009-0281,CARA,Christian Nguimbi,16,,normal,RSSSF
+2009-0281,CARA,Christian Nguimbi,70,,normal,RSSSF
+2009-0281,CARA,Guicha Bomaniaye,81,,normal,RSSSF
+2009-0281,FC Bilombé,Mbayo Mbala,63,,normal,RSSSF
+2009-0281,FC Bilombé,Mbayo Mbala,69,,normal,RSSSF
+2009-0287,Patronage Sainte-Anne,Okiélé,53,,normal,RSSSF
+2009-0287,Etoile du Congo de Brazzaville,Mazaza,33,,normal,RSSSF
+2009-0287,Etoile du Congo de Brazzaville,Mazaza,72,,normal,RSSSF
+2009-0287,Etoile du Congo de Brazzaville,Balekita,47,,normal,RSSSF
+2009-0289,Inter Club de Brazzaville,Mounkassa,56,,normal,RSSSF
+2009-0289,Saint Michel de Ouenzé,Diafouka,73,,normal,RSSSF
+2009-0290,Diables Noirs,Losseni Komara,20,,normal,RSSSF
+2009-0290,Diables Noirs,Eric Niemba,69,,normal,RSSSF
+2009-0290,Etoile du Congo de Brazzaville,Rudy Guelord Bhebey Ndey,52,,normal,RSSSF
+2009-0290,Etoile du Congo de Brazzaville,Balekita,73,,normal,RSSSF
+2009-0298,AC Léopards de Dolisie,Dimitri Mounkali,38,,normal,RSSSF
+2009-0298,AC Léopards de Dolisie,Césaire Ngandze,65,,normal,RSSSF
+2009-0301,Diables Noirs,Éric Niemba,85,,normal,RSSSF
+2010-0013,Saint Michel de Ouenzé,Lorry Nkolo,8,,normal,RSSSF
+2010-0013,Saint Michel de Ouenzé,Lorry Nkolo,22,,normal,RSSSF
+2010-0013,Saint Michel de Ouenzé,Bitsindou,,,normal,RSSSF
+2010-0013,AC Léopards de Dolisie,Bienvenu Nkombo,53,,normal,RSSSF
+2010-0013,AC Léopards de Dolisie,Guelord Bebhey Ndey,78,,normal,RSSSF
+2012-0001,JS Talangaï,Caël Mampouya,87,,penalti,RSSSF
+2012-0001,AC Léopards de Dolisie,Rudy Guelord Bhebey Ndey,60,,normal,RSSSF
+2012-0003,AC Léopards de Dolisie,Rudy Guelord Bhebey Ndey,65,,normal,RSSSF
+2012-0003,AC Léopards de Dolisie,Césaire Gandzé,76,,normal,RSSSF
+2012-0004,Diables Noirs,Guelord Diafouka,68,,penalti,RSSSF
+2012-0004,Diables Noirs,Bel Ange (Stevy) Epako,75,,normal,RSSSF
+2012-0005,AC Léopards de Dolisie,Rudy Guelord Bhebey Ndey,68,,normal,RSSSF
+2012-0005,Diables Noirs,Landry Djimbi,48,,normal,RSSSF

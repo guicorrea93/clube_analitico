@@ -337,11 +337,6 @@ ano_inicio da temporada.
 - Autores dos gols só onde a RSSSF traz; artilheiros de poucas temporadas (contagem dos gols com autor). Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - Identidade a conferir: Cape Town Spurs = Ajax Cape Town (fusão de 1999 e volta ao nome em 2020); SuperSport United = Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars = Fairway Stars (D-66 b); Durban Bush Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank Aces = Total Aces.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/rsa-1.md`):
-
-- RSA1-006 (baixa) B classificação (clube excluído) — 2024/25: RSSSF zaf2025: Royal AM excluído e resultados anulados (a coleta aplicou ANULA_CLUBE); a tabela final tem 15 clubes. | SUGESTÃO: tirar o Royal AM da classificação ou marcar situação 'excluído' com a observação 'excluído 
-- RC5-081 (baixa) B situação na classificação (regressão) — 1993: RSSSF zaf93: 'Relegated: Dynamos, Jomo Cosmos, ..., Welkom Eagles'; o SITUACAO_FIXA de 1993 ainda nomeia 'Highlands Park (1959)', que a D-66 b tirou de 1993 | SUGESTÃO: 20º Welkom Eagles 'rebaixado'; fonte: https://www.r
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/rsa-1/`:

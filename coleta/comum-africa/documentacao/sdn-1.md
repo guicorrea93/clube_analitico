@@ -358,10 +358,6 @@ ano_inicio da temporada.
 - Autores dos gols só em 21 gols de 2009; artilheiros e cartões, nenhum. O ogol só tem jogos de 2008 a 2010, 2017 e 2018 em diante.
 - Identidade a conferir: Hay Al-Arab "(Omdurman)" nas tabelas de 2008 a 2011 (tratado como o de Port Sudan); Al-Nil de Hasahisa = Al-Nil de Wad Medani; Al-Khartoum = Khartoum-3; "Ahli" sozinho em 2006 = Al-Ahli de Atbara.
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sdn-1.md`):
-
-- RC5-075 (media) C datas (ano errado; temporada com parada da Covid) — 2019/20: RSSSF soed2020: 'NB: ... postponed match round 9, which was eventually drawn 0-0 on Oct 18, 2020'; Round 27 [Sep 16], 28 [Sep 19], 29 [Sep 28], 32 [Oct 6], 33 [Oct 16] depois da parada da Covid; '1/8 Finals [cancelled du
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/sdn-1/`:

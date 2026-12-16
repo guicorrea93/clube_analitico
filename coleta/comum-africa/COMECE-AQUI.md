@@ -88,8 +88,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` | pronto |
 | 12 | 12 |  | Nigéria (NGA) | `nga-1` | pronto |
 | 13 | 13 |  | Líbia (LBY) | `lby-1` | pronto |
-| 14 | 14 |  | Congo (CGO) | `cgo-1` | **próximo** |
-| 15 | 15 |  | Zâmbia (ZAM) | `zam-1` |  |
+| 14 | 14 |  | Congo (CGO) | `cgo-1` | pronto |
+| 15 | 15 |  | Zâmbia (ZAM) | `zam-1` | **próximo** |
 | 16 | 16 |  | Gana (GHA) | `gha-1` | pronto |
 | 17 | 17 |  | Guiné (GUI) | `gui-1` |  |
 | 18 | 18 | 118 | Mauritânia (MTN) | `mtn-1` |  |
@@ -146,7 +146,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `sdn-1` Sudanês | 61 (1962–2026) | 4.497 | 53 | c5fe5c56 (no GitHub) | não |
 | `mli-1` Maliano | 56 (1966–2025/26) | 4.554 | 52 | "Coleta Mali (mli-1)..." (02/12; teste OK) | não |
 | `civ-1` Marfinense | 67 (1960–2025/26) | 5.007 | 58 | "Coleta Costa do Marfim (civ-1)..." (15/12; teste OK) | não |
-| `lby-1` Líbio | 54 (1963/64–2025/26) | 5.859 | 76 | pronto em 16/12, sem commit (teste de carga OK) | não |
+| `lby-1` Líbio | 54 (1963/64–2025/26) | 5.859 | 76 | "Coleta Líbia (lby-1)..." (16/12; teste OK) | não |
+| `cgo-1` Congolês | 53 (1961–2025) | 3.290 | 93 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -181,8 +182,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     `docs/coleta/pedidos-africa.md`); no GitHub (b92c5b59).
 13b. `lby-1` (Líbia): escopo aprovado pelo Guilherme em 16/12 (1963/64 a 2025/26, 54 edições: 51 campeões e 3 não
     terminadas; 1978/79 sem campeão, com a nota do Darnes por votação da LFF). Pacote pronto em 16/12 (teste de carga
-    OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `cgo-1`
-    (Congo): escopo antes.
+    OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (cc1fde25).
+13c. `cgo-1` (Congo-Brazzaville): escopo aprovado pelo Guilherme em 16/12 (1961 a 2025, 53 edições: 49 campeões e 4
+    sem campeão, 1994, 2014, 2015 e o "ad hoc tournament" de 2025). Pacote pronto em 16/12 (teste de carga OK; recado
+    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `zam-1` (Zâmbia): escopo
+    antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -440,6 +444,18 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Congo (`cgo-1`):**
+- **Escopo (pesquisa de 16/12; o Guilherme aprovou em 16/12):** o campeonato nacional desde a independência, como a
+  lista da RSSSF (`kongchamp.html`, "since independence"): 49 campeões e 4 sem campeão (1994, abandonado pela guerra
+  civil; 2014 e 2015, abandonados; 2025, o "ad hoc tournament" abandonado), 53 edições. Os anos sem campeonato
+  (1962-66, 1972, 1974, 1992-93, 1999) não são edição. Fora: o Moyen-Congo (1953 e 1958) e o Stanley Pool (1923-50), de
+  antes da independência; os regionais, a copa, a supercopa, as divisões de baixo.
+- Formato: playoff entre os campeões regionais (1961 a 1977/78, 1995 a 2008, 2010 a 2012) ou liga nacional (1979 a
+  1991, 2009, 2013 em diante). A lista dá o vice de quase todos os anos e o 3º de 1967 a 1977/78 (`ler_rsssf.TERCEIROS`,
+  que entra na classificação das edições sem jogos).
+- O ogol não tem a liga. Wikipédia en: lista "Previous winners" (o campeão em negrito; de 2013 em diante o rótulo é um
+  link), 52 de 53 iguais à RSSSF (2025 não está nela).
 
 **Líbia (`lby-1`):**
 - **Escopo (pesquisa de 15/12; o Guilherme aprovou em 16/12):** o campeonato nacional de 1963/64 a 2025/26, como a lista
@@ -715,6 +731,17 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Congo):**
+- Cada página traz o campeonato nacional junto com a liga de Brazzaville (LIFOBRA), as ligas regionais e
+  departamentais, a copa, a supercopa e as repescagens; de 2010 em diante o topo tem um índice ("Coupe du Congo",
+  "Ligue 2"). O trecho do campeonato vai com a linha inicial e a final de cada página (`edicoes._TRECHO`); 2008: a
+  fase nacional começa em "Championnat National 2008" (as fases zonais e departamentais ficam fora).
+- 1979 a 1991: a classificação só com a ordem e os pontos ("Final Standings", `Edicao.parcial`); 2002: o "Final Ranking"
+  dos 15 clubes; 2000: só os 3 primeiros ("Top of Final Table").
+- Nomes: a cidade vem entre parênteses depois dos números na tabela ("4.Olympic ... (Nkayi)"); "Poule de Brazzaville"
+  e "Poule de Pointe-Noire" (2010 a 2012) viram os grupos A e B; fases em francês ("Première Phase", "Deuxième Phase",
+  "Finale").
 
 **RSSSF (Líbia):**
 - A 1ª divisão começa em "First level" (até 1987), "League Division 1" (2006/07 a 2021/22) ou "Premier League" (2004/05,

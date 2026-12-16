@@ -1,0 +1,16 @@
+{
+ "slug": "cgo-1",
+ "nome": "Campeonato Congolês",
+ "nome_curto": "Congolês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CGO",
+ "pais_nome": "Congo",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Congolês",
+ "menu_painel": "Congo · 1ª divisão",
+ "do_painel": "do Campeonato Congolês",
+ "o_painel": "o Campeonato Congolês",
+ "observacao": "Campeonato nacional do Congo (Brazzaville) de 1961 a 2025, como a lista de campeões da RSSSF: 49 campeões e 4 edições sem campeão (1994, 2014 e 2015 abandonados; 2025, um torneio \"ad hoc\" abandonado); playoff entre os campeões regionais ou liga nacional, conforme o ano. Sem o campeonato do Moyen-Congo (1953 e 1958) e o Stanley Pool, de antes da independência."
+}
