@@ -744,3 +744,7 @@ iguais às da recarga da manhã.
   altos (ZAM1-001 a 005), pur-1 está em revisão, cub-1 e gui-1 sem revisão. mas-1, cgo-1 e skn-1 entraram no site em
   b8565d9f antes da regra chegar ao agente 1 (mas-1 com 2 altos, cgo-1 com 4, skn-1 sem revisão): esperam decisão do
   Guilherme (tirar ou manter).
+- Decisão do Guilherme (16/12): mas-1, cgo-1 e skn-1 saem da LIBERADAS até a 1ª revisão e os altos consertados;
+  painel/dados/mas-1.js, cgo-1.js e skn-1.js apagados (o gerador não apaga os de liga que sai). Carregado também o
+  fij-copa (8212d77b, 35 edições, 518 jogos, 0 clubes novos, "-> OK"). 111 competições no site; 290 telas, 0 com erro.
+- Esperando: bol-2 (recado chegou, pacote ainda sem commit) e aus-1 (480d940d, só quando a revisão liberar).
