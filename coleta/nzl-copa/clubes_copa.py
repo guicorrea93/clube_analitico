@@ -56,7 +56,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Belmont": ("Auckland", AK), "Blockhouse Bay": ("Auckland", AK), "Bon Accord": ("Auckland", AK),
     "Invercargill Brigadiers": ("Invercargill", SL), "Brooklyn (Wellington)": ("Wellington", WN),
     "University of Canterbury": ("Christchurch", CH), "Cashmere Wanderers": ("Christchurch", CH), "Caversham": ("Dunedin", OT),
-    "Celtic (Auckland)": ("Auckland", AK), "Celtic (Christchurch)": ("Christchurch", CH), "Malvern (Canterbury)": ("", CH), "Northern United (Northland)": ("", NO), "Western United (Auckland)": ("Auckland", AK), "Shamrock (Hawke's Bay)": ("", HB), "Chelsea (Auckland)": ("Auckland", AK), "Christchurch City AFC": ("Christchurch", CH),
+    "Celtic (Auckland)": ("Auckland", AK), "Celtic (Christchurch)": ("Christchurch", CH), "Malvern (Canterbury)": ("", CH), "Northern United (Northland)": ("", NO), "Western United (Auckland)": ("Auckland", AK), "Independiente (Waikato)": ("", WK), "Uni-Mount Bohemian": ("Auckland", AK), "Shamrock (Hawke's Bay)": ("", HB), "Chelsea (Auckland)": ("Auckland", AK), "Christchurch City AFC": ("Christchurch", CH),
     "Christchurch High School Old Boys": ("Christchurch", CH), "Christchurch Rangers": ("Christchurch", CH),
     "Christchurch Technical": ("Christchurch", CH), "Christchurch Technical B": ("Christchurch", CH),
     "Christchurch Thistle": ("Christchurch", CH), "Claudelands Rovers": ("Hamilton", WK), "Cobden": ("Cobden", WE),
@@ -212,10 +212,19 @@ REGRAS_ANO: list[tuple[str, str, int, int]] = [   # (regex sobre a chave, nome, 
     (r"^central$", "Central United", 1962, 2100),   # o Central United (Auckland) nasceu como "Central" em 1962
     (r"^old boys$", "Invercargill Old Boys", 1965, 2100),   # Ultimate NZ Soccer: sempre contra clubes de Southland
     (r"^johnsonville$", "North Wellington", 1972, 2100),   # RSSSF "Johnsonville" = Ultimate NZ Soccer "North Wellington"
+    # o "Diamond" de 1965-1967 (Ultimate NZ Soccer) é o "Wellington Diamond" da RSSSF, depois Wellington Diamond United
+    # (1968) e Wellington United: um clube só, como na nzl-1 (o Diamond dos anos 1920 fica separado)
+    (r"^diamonds?$", "Wellington United", 1965, 2100),
+    # University-Mount Wellington (fusão de 2000) entra como Mount Wellington, como na nzl-1 (que só vai até 2002)
+    (r"^(uni|university) (mt|mount) wellington$", "Mount Wellington", 1998, 2015),
+    # de 2016 em diante o Ultimate NZ Soccer tem o "Uni-Mount Bohemian" (o Bohemian Celtic segue à parte) e a Wikipédia
+    # chama o mesmo clube de "Uni-Mt Wellington": um clube só, com o nome do Ultimate NZ Soccer
+    (r"^(uni|university) (mt|mount) (wellington|bohemian( celtic)?)$", "Uni-Mount Bohemian", 2016, 2100),
     # homônimos de clubes de outros países: com a região (pelos adversários no Ultimate NZ Soccer)
     (r"^malvern$", "Malvern (Canterbury)", 1965, 2100),
     (r"^northern united$", "Northern United (Northland)", 1965, 2100),
     (r"^western united$", "Western United (Auckland)", 1965, 2100),
+    (r"^independiente$", "Independiente (Waikato)", 1965, 2100),   # 2019, contra o Otorohanga; há o da Argentina
     (r"^celtic$", "Celtic (Christchurch)", 1965, 2100),     # 1967: contra Northern Hearts, Canterbury University, Western
 ]
 ERROS = {   # erros de digitação das fontes -> a grafia certa
@@ -239,6 +248,10 @@ ERROS = {   # erros de digitação das fontes -> a grafia certa
     "bnu": "Brooklyn Northern United", "i cargill thistle": "Invercargill Thistle", "for hill milford": "Forrest Hill-Milford United",
     "burndale utd": "Burndale United", "canterbury uni": "University of Canterbury", "queens s park": "Queens Park",
     "southland s hsob": "Southland High School Old Boys", "napier tech": "Napier Technical", "cyfa": "Christian Youth",
+    # parte 3
+    "nz celtic supporters nsu": "NZ Celtic Supporters",   # 2008: o mesmo clube nas 3ª e 4ª fases
+    "fc twenty11": "FC Twenty 11", "canterbury universities": "University of Canterbury", "paekakariri": "Paekakariki",
+    "fc nelson": "Nelson Suburbs",   # o Nelson Suburbs com outro nome (2014): a Wikipédia dá Nelson Suburbs no mesmo jogo
 }
 _ABREV = [(r"\bHSOB\b", "High School Old Boys"), (r"\bBHS\b", "Boys High School"), (r"\bCOB\b", "College Old Boys"),
           (r"\bOB\b", "Old Boys"), (r"\bHS\b", "High School"), (r"\bTech\.", "Technical"), (r"\bMt\.?\s", "Mount "),

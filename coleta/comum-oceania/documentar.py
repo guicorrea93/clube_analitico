@@ -146,16 +146,14 @@ PENDENCIAS: dict[str, list[str]] = {
         "público não coletados.",
     ],
     "nzl-copa": [
-        "Por enquanto as partes 1 (1923-1964) e 2 (1965-1997); 1998-2026 entra na parte 3.",
-        "1965-1997: data, estádio e autores só nos jogos que a Wikipédia tem; 13 placares divergentes entre as fontes "
-        "(regra: duas fontes; sem isso a RSSSF; sem ela a Wikipédia; e o vencedor que joga a fase seguinte); 254 clubes "
-        "sem cidade nem região (os automáticos, que não estão na nzl-1 nem na parte 1).",
-        "1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz; em vários anos só o caminho "
-        "de um finalista); jogos sem placar na Wikipédia ficam de fora.",
-        "Finais das ilhas (semifinais) com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 1923, 1925, 1930, "
-        "1931, 1934, 1935, 1936 e 1964: vale a Wikipédia (cita os jornais da época); a RSSSF não tem esses jogos.",
-        "1952 sem campeão (taça dividida, D-31). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) "
-        "ficaram separados quando não há prova de que é o mesmo clube.",
+        "Completa: 98 edições, de 1923 a 2026 (sem 1937, 1941-1944 e 2020), em três partes.",
+        "1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz); finais das ilhas com placar "
+        "diferente entre a Wikipédia e o Ultimate NZ Soccer em 8 anos (vale a Wikipédia, que cita os jornais).",
+        "1965-2026: todas as fases pelo Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia; 52 placares divergentes "
+        "(regra: duas fontes; sem isso a RSSSF; sem ela a Wikipédia; e o vencedor que joga a fase seguinte); data, estádio e "
+        "autores só nos jogos que a Wikipédia tem (quase nunca antes de 2009).",
+        "1952 sem campeão (taça dividida, D-31). 435 clubes sem cidade nem região (os automáticos, que só jogam a copa). "
+        "Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) ficaram separados quando não há prova.",
     ],
 }
 

@@ -46,6 +46,33 @@ def fase_unzs(rot: str) -> str:
 def _notas_unzs(j, notas: list[tuple[str, str]]) -> list:
     """Interpreta as notas do Ultimate NZ Soccer; devolve os jogos a mais (o empate antes do jogo repetido)."""
     extras, sobra = [], []
+    if (bf := next(((l, m) for l, t in notas if (m := re.search(r"won (\d+)-(\d+) but fielded (?:an )?ineligible", t, re.I))),
+                   None)):
+        # "won 4-0 but fielded an ineligible player": o placar da página é o oficial (dado pela federação); o vencedor em
+        # campo foi desclassificado (2005, 2008, 2021; quem joga a fase seguinte é o vencedor pelo placar oficial)
+        _, m = bf
+        if j.gm is not None and j.gm != j.gv:
+            perdeu = j.visitante if j.gm > j.gv else j.mandante
+            j.nota = "; ".join(x for x in (j.nota, f"placar dado pela federação; em campo, o {perdeu} venceu por "
+                                                    f"{m.group(1)}-{m.group(2)}, mas usou jogador irregular") if x)
+        return extras
+    if (wd := next((l for l, t in notas if re.search(r"withdrew", t, re.I)), None)):   # "withdrew due to Covid 19 issues"
+        j.especial = "wo_m" if wd == "v" else "wo_v"
+        saiu = j.visitante if wd == "v" else j.mandante
+        j.nota = "; ".join(x for x in (j.nota, f"o {saiu} desistiu (covid-19)") if x)
+        return extras
+    if (df := next((l for l, t in notas if re.search(r"won by default", t, re.I)), None)):   # "* won by default"
+        j.especial = "wo_m" if df == "m" else "wo_v"
+        return extras
+    if any(re.search(r"fielded (?:an )?ineligible|disqualif", t, re.I) for _, t in notas):
+        # "Caversham * fielded ineligible player -" + "disqualified": o time da nota foi desclassificado, o outro passou
+        lado = next(l for l, t in notas if re.search(r"fielded (?:an )?ineligible|disqualif", t, re.I))
+        fora = j.mandante if lado == "m" else j.visitante
+        j.especial = "wo_v" if lado == "m" else "wo_m"
+        campo = f"placar em campo {j.gm}-{j.gv}; " if j.gm is not None else ""
+        j.nota = "; ".join(x for x in (j.nota, f"{campo}o {fora} usou jogador irregular e foi "
+                                                f"desclassificado") if x)
+        return extras
     for lado, t in notas:
         dono = j.mandante if lado == "m" else j.visitante
         if (m := re.search(r"(\d+)-(\d+) on pens", t, re.I)):
@@ -89,6 +116,8 @@ def ler_unzs(ano: int):
 
 
 def _pagina_rsssf(ano: int) -> Path:
+    if ano == 2021:
+        return RSSSF / "nz2021a.html"   # a copa de 2021 (final em março de 2022) tem página própria
     return RSSSF / (f"nz{ano}.html" if ano < 1950 or ano >= 2010 else f"nz{ano % 100:02d}.html")
 
 
@@ -99,14 +128,16 @@ def ler_rsssf(ano: int, pagina: Path | None = None):
     if not p.exists():
         return []
     ls = rsssf_oce.texto(p)
-    ini = [k for k, l in enumerate(ls) if re.match(r"^\s*Chatham Cup", l)]
+    ini = [k for k, l in enumerate(ls) if re.match(r"^\s*(New Zealand\s+)?Chatham Cup", l)]   # 2000, 2004: "New Zealand Chatham Cup"
     if not ini:
         return []
     trecho = list(ls[ini[-1]:])
     # a seção acaba no título da próxima competição ("Air New Zealand Tournament", "Northern League") ou no rodapé
     fim = next((k for k, l in enumerate(trecho) if k and (re.search(r"About this document|^\s*\d{4}\.\s*$|list of champions", l)
-                or re.match(r"^(?!Chatham)[A-Z][\w' &/().-]*(Tournament|League|Trophy|Shield|Cup|Championship|Trophies|LEAGUES)"
-                            r"(\s+\d{4})?\s*$", l)
+                or re.match(r"^(?!Chatham)[A-Z][\w' &/().-]*(Tournament|League|Trophy|Shield|Cup|Championship|Trophies|LEAGUES|"
+                            r"Level|Division|Zone|Leagues)(\s+\d{4})?\s*$", l)
+                or re.match(r"^New Zealand\s", l)
+                or re.match(r"^(Final Tables?:|(Division|Premier Division|Premier League) (One|Two|Three|\d)\b)", l)
                 or re.match(r"^\d{4}\s+(?!Chatham)[A-Z].*(Championship|Trophy|League|Tournament)", l))),
                len(trecho))
     trecho = trecho[:fim]
@@ -151,14 +182,18 @@ def _compat(nome: str, ano: int, alvo: str | None, base_nomes: dict[str, set[str
     limpo igual; 2 = um nome é o começo do outro ("Onehunga-Mangere" e Onehunga-Mangere United); 1 = só a primeira palavra
     igual ("Sparta United" e Sparta Newmarket). base_nomes: clube -> chaves dos nomes dele na base (o limpo e o da fonte)."""
     from clubes_copa import limpa
+    from difflib import SequenceMatcher
     out: dict[str, int] = {}
     r = clube(nome, ano, alvo)
-    k = chave(limpa(re.sub(r"\s*\([^)]*\)\s*$", "", nome)))
+    k_todo = chave(limpa(re.sub(r"\s*\([^)]*\)\s*$", "", nome)))
+    k = re.sub(r"^(a ?f ?c|f ?c) (?=\w)", "", k_todo)   # "AFC Bohemian Celtic (SUN)"
     k1 = k.split(" ")[0] if k else ""
     for c, ks in base_nomes.items():
         if c == r or chave(limpa(nome)) in ks:
             out[c] = 3
-        elif any(x == k or x.startswith(k + " ") or k.startswith(x + " ") for x in ks):
+        elif any(x == kk or x.startswith(kk + " ") or kk.startswith(x + " ") for x in ks for kk in {k, k_todo}):
+            out[c] = 2
+        elif len(k) > 6 and any(SequenceMatcher(None, x, k).ratio() >= 0.88 for x in ks):   # erro de digitação
             out[c] = 2
         elif k1 and len(k1) > 3 and any(x.split(" ")[0] == k1 for x in ks):
             out[c] = 1
@@ -172,6 +207,11 @@ def juntar(ano: int):
     from explicacoes import CORRIGE
     from ler import ler_wikipedia
     base = [b for b in ler_unzs(ano) if CORRIGE.get(b.ref, ...) is not None]   # None: linha da base descartada (motivo lá)
+    for b in base:   # correções na base antes de casar (o nome com a nota grudada, 2014)
+        if (c := CORRIGE.get(b.ref)):
+            for campo, valor in c[0].items():
+                setattr(b, campo, valor)
+            b.correcao = c[1]
     base_nomes: dict[str, set[str]] = {}
     for b in base:
         for c, n in ((b.mandante, b.nome_m), (b.visitante, b.nome_v)):
@@ -226,6 +266,12 @@ def juntar(ano: int):
             else:
                 sobra.append(s)
     for s in sobra:
+        # a mesma linha repetida na fonte (RSSSF de 2001): igual (par e placar) a um jogo da base já casado com ela
+        if any(s.fonte in {o.fonte for o in b.__dict__.get("outras", [])} and
+               any(cm_ >= 2 for cm_ in (compat[id(s)][0].get(b.mandante, 0), compat[id(s)][0].get(b.visitante, 0))) and
+               any(cv_ >= 2 for cv_ in (compat[id(s)][1].get(b.mandante, 0), compat[id(s)][1].get(b.visitante, 0))) and
+               {(s.gm, s.gv), (s.gv, s.gm)} & {(b.gm, b.gv)} for b in base):
+            continue
         m = _resolve(s.mandante, ano, s.alvo_m, {chave(c): c for c in base_nomes})
         v = _resolve(s.visitante, ano, s.alvo_v, {chave(c): c for c in base_nomes})
         if m is None or v is None:
@@ -296,6 +342,22 @@ def _combina(b) -> None:
         if s.especial in ("wo_m", "wo_v") and not b.especial:
             venc = s.mandante if s.especial == "wo_m" else s.visitante
             b.especial = "wo_m" if venc == b.mandante else "wo_v"
+    # a RSSSF às vezes soma os pênaltis ao placar ("6-5" = 1-1 e 5-4 nos pênaltis) ou dá só o dos pênaltis ("3-4" para o
+    # 2-2 e 3-4 nos pênaltis): é o mesmo placar da base
+    if b.gm is not None and b.gm == b.gv and b.pen_m is not None:
+        for f, p in list(vistos.items()):
+            if p in ((b.gm + b.pen_m, b.gv + b.pen_v), (b.pen_m, b.pen_v)):
+                vistos[f] = (b.gm, b.gv)
+    # o mesmo, sem os pênaltis na base: só a RSSSF e o Ultimate NZ Soccer, ele com empate e ela com mais gols dos dois
+    # lados e sem falar em pênaltis (2000: "3-4" para o 2-2): ela somou; fica o empate, com os pênaltis pela diferença
+    r = next((s for s in outras if s.fonte == "rsssf"), None)
+    if (r is not None and set(vistos) == {"unzs", "rsssf"} and b.gm is not None and b.gm == b.gv and b.pen_m is None
+            and vistos["rsssf"][0] is not None and vistos["rsssf"] != (b.gm, b.gv) and not re.search(r"pen", r.nota or "", re.I)
+            and min(vistos["rsssf"]) >= b.gm and vistos["rsssf"][0] != vistos["rsssf"][1]):
+        a, c = vistos["rsssf"]
+        b.pen_m, b.pen_v = a - b.gm, c - b.gv
+        b.nota = "; ".join(x for x in (b.nota, f"a RSSSF dá {a}-{c}, a soma do empate com os pênaltis") if x)
+        vistos["rsssf"] = (b.gm, b.gv)
     b.fontes = sorted(vistos)
     b.placar_unzs = vistos["unzs"]
     placares = [v for v in vistos.values() if v[0] is not None]
@@ -310,7 +372,7 @@ def _combina(b) -> None:
         art = {"unzs": "o Ultimate NZ Soccer", "rsssf": "a RSSSF", "wikipedia": "a Wikipédia"}
         com = " e ".join(do[f] for f, p in vistos.items() if p == escolha)
         outros = "; ".join(f"{art[f]} dá {p[0]}-{p[1]}" for f, p in vistos.items() if p != escolha and p[0] is not None)
-        b.divergencia = f"placar {com}; {outros}"
+        b.divergencia = f"placar {escolha[0]}-{escolha[1]} {com}; {outros}"
         b.gm, b.gv = escolha
 
 

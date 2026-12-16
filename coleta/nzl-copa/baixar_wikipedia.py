@@ -30,6 +30,15 @@ def main() -> None:
         print(chave, titulo, "-" if txt is None else len(txt), flush=True)
         if txt:
             arq.write_text(txt, encoding="utf-8")
+    # a final em artigo próprio, puxado na página da edição ("{{:2026 Chatham Cup final}}": 2024 em diante)
+    for arq in sorted(DEST.glob("[0-9][0-9][0-9][0-9].wiki")):
+        a = arq.stem
+        final = DEST / f"{a}-final.wiki"
+        if f"{{{{:{a} Chatham Cup final}}}}" in arq.read_text(encoding="utf-8") and not final.exists():
+            txt = wikitexto("en", f"{a} Chatham Cup final")
+            print(final.name, "-" if txt is None else len(txt), flush=True)
+            if txt:
+                final.write_text(txt, encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -173,6 +173,12 @@ def jogos(ano: int) -> list[dict]:
     if not arq.exists():
         return []
     txt = arq.read_text(encoding="utf-8")
+    final = PASTA / f"{ano}-final.wiki"   # a final em artigo próprio (2024 em diante), no lugar do "{{:2026 Chatham Cup final}}"
+    if final.exists():
+        corpo = final.read_text(encoding="utf-8")
+        corpo = re.sub(r"\{\{\s*(?:Infobox|football kit)[^{}]*(?:\{\{[^{}]*\}\}[^{}]*)*\}\}", "", corpo, flags=re.I | re.S)
+        corpo = re.sub(r"^=+.*?=+\s*$", "", corpo, flags=re.M)   # os títulos do artigo da final ("Match") não trocam a fase
+        txt = txt.replace(f"{{{{:{ano} Chatham Cup final}}}}", corpo)
     out = []
     for m in _CAIXA.finditer(txt):
         fim = _fecha(txt, m.start())
@@ -190,6 +196,21 @@ def jogos(ano: int) -> list[dict]:
                     "arbitro": nome(c.get("referee", "")) or None,
                     "nota": " ".join(x for x in (_limpa(c.get("scorenote", "")), _limpa(c.get("event", ""))) if x),
                     "nota_placar": _limpa(c.get("scorenote", "")), "evento": _limpa(c.get("event", ""))})
+    # {{OneLegResult|time 1||placar|time 2}} (2015): só os times e o placar, numa linha
+    for m in re.finditer(r"\{\{\s*OneLegResult\s*\|", txt, re.I):
+        fim = _fecha(txt, m.start())
+        corpo = txt[m.end():fim - 2]
+        partes = [p for p in re.split(r"\|(?![^\[]*\]\])", corpo)]
+        partes = [p for p in partes if p.strip() != ""]
+        if len(partes) < 3:
+            continue
+        t1, sc, t2 = partes[0], partes[1], partes[2]
+        secoes = re.findall(r"^(=+)\s*(.*?)\s*=+\s*$", txt[:m.start()], re.M)
+        p = placar(sc)
+        out.append({"ano": ano, "pos": m.start(), "linha": txt.count("\n", 0, m.start()) + 1,
+                    "secao": secoes[-1][1] if secoes else "", "data": None, "mandante": nome(t1), "visitante": nome(t2),
+                    "alvo_m": alvo(t1), "alvo_v": alvo(t2), **p, "gols_m": [], "gols_v": [], "estadio": None, "cidade": None,
+                    "publico": None, "arbitro": None, "nota": "", "nota_placar": "", "evento": ""})
     return out
 
 

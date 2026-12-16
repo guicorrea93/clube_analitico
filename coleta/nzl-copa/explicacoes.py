@@ -84,6 +84,33 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
                        "a RSSSF dá 7-6, a soma do 2-2 com os pênaltis (5-4, como no Ultimate NZ Soccer)"),
     "wikipedia:1988:336": None,   # Wikipédia: Tawa 0-3 Lower Hutt City; o Ultimate NZ Soccer dá 2-1 e o Tawa na 3ª fase
                                   # (onde perdeu de 0-3 para o Nelson United): a Wikipédia trocou os jogos
+    # parte 3
+    "rsssf:nz99:558": None,   # RSSSF: North Shore 5-5 Papakura City (North Shore nos pênaltis); o Ultimate NZ Soccer e a
+                              # Wikipédia dão 5-2
+    "unzs:2014:47:1": ({"visitante": "Hamilton Wanderers", "nome_v": "Hamilton Wanderers", "gm": 3, "gv": 3, "pen_m": 5,
+                        "pen_v": 4, "especial": "wo_v",
+                        "nota": "o Mangere United ganhou nos pênaltis (3-3, 5-4), mas usou jogador irregular; passou o "
+                                "Hamilton Wanderers"},
+                       "a nota grudou no nome (\"Hamilton Wanderers Mangere won tie 5-4 on pens after 3-3 draw, but fielded "
+                       "ineligible player\") e o placar é o dado (0-3*); a RSSSF dá o mesmo (3-3, 5-4, Mangere desclassificado)"),
+    "rsssf:nz2014:267": ({"visitante": "Hamilton Wanderers", "mandante": "Mangere United"}, "o mesmo jogo do Ultimate NZ Soccer"),
+    "wikipedia:2017:115": ({"visitante": "Bohemian Celtic"},
+                           "a Wikipédia dá o Uni-Mount Bohemian Celtic; o Ultimate NZ Soccer dá Warkworth 2-0 Bohemian Celtic, e "
+                           "o Uni-Mount Bohemian joga a 2ª e a 3ª fase"),
+    "unzs:2026:80:1": None,   # página de 2026 do Ultimate NZ Soccer: "Cashmere Technical 1-3 Eastern Suburbs", contra as próprias
+                              # semifinais; a página de finais dele e a Wikipédia dão Cashmere Technical 1-2 Fencibles United
+    "unzs:2013:12:1": ({"especial": "", "nota": "os dois foram desclassificados (jogadores sem registro): nenhum passou"},
+                       "o Ultimate NZ Soccer marca só a desclassificação do University of Canterbury, mas o FC Twenty 11 também "
+                       "não joga a fase seguinte; a RSSSF: \"both sides used unregistered players and were disqualified\""),
+    "rsssf:nz2023:269": ({"visitante": "Uni-Mount Bohemian"},
+                         "a RSSSF dá \"Bohemian Celtic\"; o Ultimate NZ Soccer dá Otumoetai 4-2 Uni-Mount Bohemian (o Bohemian "
+                         "Celtic perdeu de 0-9 para o Tauranga City na mesma fase)"),
+    "rsssf:nz2023:334": ({"visitante": "FC Western"}, "o \"Western\" da RSSSF é o FC Western (Ultimate NZ Soccer: Petone 3-0 FC "
+                                                      "Western)"),
+    "wikipedia:2026:311": ({"visitante": "Blenheim Rangers"}, "o \"Rangers\" da Wikipédia é o Blenheim Rangers (Ultimate NZ "
+                                                              "Soccer: Golden Bay 0-5 Blenheim Rangers)"),
+    "wikipedia:2026:960": ({"visitante": "Blenheim Rangers"}, "o \"Rangers\" da Wikipédia é o Blenheim Rangers (o mesmo de "
+                                                              "Golden Bay 0-5 Blenheim Rangers)"),
 }
 
 # jogos que a Wikipédia não tem; cada um com a fonte, a ref e o motivo

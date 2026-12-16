@@ -73,7 +73,8 @@ def ano(a: int) -> list[dict]:
             continue
         if c[0].strip():
             fase = c[0].strip()
-        for col in (1, 5):
+        # o 2º jogo começa na coluna 5 (depois de uma coluna vazia) ou na 4 (2014: tabela de 7 colunas, sem a vazia)
+        for col in (1, 5 if len(c) >= 8 else 4):
             if len(c) < col + 3:
                 continue
             m, p, v = c[col].strip(), c[col + 1].strip(), c[col + 2].strip()
@@ -82,8 +83,8 @@ def ano(a: int) -> list[dict]:
             notas = []
             for lado in ("m", "v"):
                 t = m if lado == "m" else v
-                mn = re.search(r"\s+((?:won|replay|replayed|result|disqualified|awarded|withdrew|scratched|\d+-\d+ on|on pen|"
-                               r"after|w/o|walkover|by default|conceded|forfeit|defaulted|\(?aet).*)$", t, re.I)
+                mn = re.search(r"\s+((?:\*|fielded|won|replay|replayed|result|disqualified|awarded|withdrew|scratched|\d+-\d+ on|"
+                               r"on pen|after|w/o|walkover|by default|conceded|forfeit|defaulted|\(?aet).*)$", t, re.I)
                 if mn:
                     notas.append((lado, mn.group(1).strip()))
                     t = t[:mn.start()].strip()

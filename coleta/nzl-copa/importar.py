@@ -26,7 +26,7 @@ sys.path.insert(0, str(AQUI))
 import conferir as conf  # noqa: E402
 import unzs  # noqa: E402
 from clubes_copa import CLUBES, clube  # noqa: E402
-from edicoes import ANOS, PACOTE, RELATORIO, SEM_CAMPEAO, SEM_EDICAO, SLUG  # noqa: E402
+from edicoes import ANO_FIM, ANOS, PACOTE, RELATORIO, SEM_CAMPEAO, SEM_EDICAO, SLUG  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler import FASES, ler  # noqa: E402
 
@@ -210,7 +210,7 @@ def gravar() -> list[dict]:
         obs_ed = [SEM_CAMPEAO[ano]] if ano in SEM_CAMPEAO else []
         obs_ed.append("jogos das fases regionais incompletos (só os que a Wikipédia tem)" if ano < 1965 else
                       "todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem")
-        ed_l.append([ano, ano, ano, f"Chatham Cup {ano}", len(clubes_ed), "", "mata-mata", camp or "", vice or "", "",
+        ed_l.append([ano, ano, ANO_FIM.get(ano, ano), f"Chatham Cup {ano}", len(clubes_ed), "", "mata-mata", camp or "", vice or "", "",
                      "Wikipédia + Ultimate NZ Soccer + RSSSF", "; ".join(obs_ed), ""])
         ob = [f"campeão {camp or '(sem campeão)'} ({txt_camp})"]
         if difs:
@@ -245,10 +245,10 @@ def gravar() -> list[dict]:
     comp = {"slug": SLUG, "nome": "Chatham Cup", "nome_curto": "Chatham Cup", "tipo": "copa", "nivel": None, "pais": "NZL",
             "pais_nome": "Nova Zelândia", "regiao": None, "confederacao": "OFC", "rotulo_painel": "Chatham Cup",
             "menu_painel": "Nova Zelândia · Chatham Cup", "do_painel": "da Chatham Cup", "o_painel": "a Chatham Cup",
-            "observacao": "Copa nacional da Nova Zelândia, desde 1923 (sem 1937, 1941-1944 e 2020). Por enquanto, de 1923 a 1997. "
-                          "De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou "
-                          "das finais das ilhas, em diante quase completos); de 1965 a 1997, todas as fases (Ultimate NZ Soccer, "
-                          "conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida)."}
+            "observacao": "Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final "
+                          "em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais "
+                          "incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas "
+                          "as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida)."}
     (PACOTE / "competicao.json").write_text(json.dumps(comp, ensure_ascii=False, indent=1), encoding="utf-8")
     return resumo
 
@@ -256,11 +256,11 @@ def gravar() -> list[dict]:
 def relatorio(resumo: list[dict]) -> None:
     out = ["# Coleta: Chatham Cup (`nzl-copa`)", "",
            "Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa/pacote/`.", "", "## Resumo", "",
-           f"- Partes 1 e 2: {len(resumo)} edições (1923 a 1997, sem {', '.join(str(a) for a in SEM_EDICAO if a < 1998)}); "
+           f"- {len(resumo)} edições (1923 a 2026, sem {', '.join(str(a) for a in SEM_EDICAO)}); "
            f"{sum(r['jogos'] for r in resumo)} jogos, {sum(r['gols'] for r in resumo)} gols, "
            f"{sum(r['autor'] for r in resumo)} com autor.",
            *[f"  - parte {k} ({a}-{b}): {len(rs)} edições, {sum(r['jogos'] for r in rs)} jogos, {sum(r['gols'] for r in rs)} gols, "
-             f"{sum(r['autor'] for r in rs)} com autor;" for k, a, b in ((1, 1923, 1964), (2, 1965, 1997))
+             f"{sum(r['autor'] for r in rs)} com autor;" for k, a, b in ((1, 1923, 1964), (2, 1965, 1997), (3, 1998, 2026))
              for rs in [[r for r in resumo if a <= r['ano'] <= b]]],
            "- Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as "
            "fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 sem campeão (D-31); escanteios e "
@@ -285,7 +285,7 @@ def relatorio(resumo: list[dict]) -> None:
             "jogo, fica o da Wikipédia, que tem data e estádio e cita os jornais da época.", ""]
     for a, v in EXPLICACOES.items():
         out.append(f"- **{a}:** {v}.")
-    out += ["", "Parte 2 (1965-1997): cada jogo do Ultimate NZ Soccer foi casado com o da RSSSF e o da Wikipédia (mesmo par "
+    out += ["", "Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RSSSF e o da Wikipédia (mesmo par "
             "de clubes; o placar desempata o par que se repete). Placar diferente: vale o que duas fontes dão; sem isso, a "
             "RSSSF; sem a RSSSF, a Wikipédia. Os jogos em que isso aconteceu (a observação diz o placar de cada fonte):", ""]
     out += [f"- {x}" for x in DIVERGENCIAS_P2] or ["- nenhum"]
@@ -300,9 +300,10 @@ def relatorio(resumo: list[dict]) -> None:
                    f"{'final e semifinais iguais nas fontes' if not r['difs'] else 'divergência explicada'} |")
     out += ["", "## O que não deu para coletar", "",
             "- 1923-1964: as eliminatórias regionais quase todas (só as que a Wikipédia traz; em vários anos, nenhuma, ou só o "
-            "caminho de um finalista, como em 1952). 1998-2026: a parte 3.",
-            "- 1965-1997: a data, o estádio e os autores só nos jogos que a Wikipédia tem (em geral da 3ª fase em diante); a "
-            "cidade e a região dos clubes automáticos (os que não estão na nzl-1 nem na parte 1).",
+            "caminho de um finalista, como em 1952).",
+            "- 1965-2026: a data, o estádio e os autores só nos jogos que a Wikipédia tem (antes de 2009, quase nunca a data; "
+            "de 2013 em diante, quase todos os jogos); a cidade e a região dos clubes automáticos (os que não estão na nzl-1 "
+            "nem na parte 1).",
             "- Jogos sem placar na Wikipédia (\"? – ?\", adiados) ficam de fora.",
             "- Minuto dos gols (só os autores), cartões e, na maioria dos jogos antes das finais, o público.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")

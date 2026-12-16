@@ -602,3 +602,37 @@ Achados meus, de outras ligas, para a próxima vez que mexer nelas (sem mexer ag
    - os 54 nomes da RSSSF e da Wikipédia que não casaram (o relatório só conta): pode haver jogo que ficou sem a segunda
      fonte por grafia.
 8. **Próxima competição:** a parte 3 da Chatham Cup (1998-2026).
+
+## Recado de fim de coleta — nzl-copa, parte 3 (1998-2026) e a Chatham Cup completa — 16/12/2026
+
+1. **O que foi feito:** Chatham Cup (`nzl-copa`), parte 3: 28 edições (1998 a 2026, sem 2020), todas as fases; 3593
+   jogos, 16381 gols, 2586 com autor; data em 1720 e estádio em 1544 (Wikipédia). A Chatham Cup está completa: 98
+   edições (1923-2026), 8360 jogos, 36782 gols, 4501 com autor, 673 clubes. Fontes: Ultimate NZ Soccer (a base), RSSSF
+   (o mesmo jogo em 3052 da parte 3) e Wikipédia (2464; de 2024 em diante a final vem do artigo próprio dela). A final bate
+   nas três fontes em todos os anos (a de 2026 com a página de finais do Ultimate NZ Soccer: a página do ano dele traz
+   outra, errada); 41 placares divergem entre as fontes, decididos pela regra (lista no relatório).
+   **Correção da parte 2 (já no GitHub, 89b2c888):** o "Diamond" de 1965-1967 é o Wellington United (o "Wellington
+   Diamond" da RSSSF); antes ficavam 9 jogos em dobro (1965: 6; 1966, 1967 e 1982: 1 cada). A parte 2 passa de 4199 para
+   4190 jogos; os placares que a RSSSF soma com os pênaltis passaram a ser reconhecidos (de 13 para 11 divergências).
+2. **Commit:** o deste recado ("Coleta Oceania: Chatham Cup, parte 3 (nzl-copa)").
+3. **Teste de carga:** `nzl-copa: 98 edições, 8360 jogos, 183 clubes novos -> OK`.
+4. **Pedidos ao banco e ao painel:**
+   - **recarregar `nzl-copa`** (o banco tem a parte 1; a parte 2 ainda não tinha sido carregada, ou foi carregada com os
+     9 jogos em dobro): entram 1965-2026;
+   - 2021 com `ano_fim` 2022 (a final foi em 06/03/2022);
+   - 435 clubes sem cidade nem região (os que só jogam a copa); homônimo novo com a região: "Independiente (Waikato)" (há
+     o da Argentina); o University-Mount Wellington (até 2015) é o Mount Wellington, como na nzl-1;
+   - W.O. por desistência (2021, North Shore United na semifinal, covid), por "won by default" e por desclassificação, com o
+     placar de campo na observação.
+5. **Decisões:** as do escopo de 16/12. Novas, do agente, no código e no relatório: a RSSSF que soma os pênaltis ao placar
+   ou dá só o dos pênaltis é reconhecida como o mesmo placar; "won 4-0 but fielded an ineligible player" = o placar da
+   página é o oficial e o vencedor em campo foi desclassificado; o "Uni-Mt Wellington" da Wikipédia de 2016 em diante é o
+   Uni-Mount Bohemian. Nada esperando o Guilherme.
+6. **O que não deu para coletar:** a data e o estádio de metade dos jogos de 1998-2026 (e de quase todos antes de 2009);
+   autores de parte dos gols; a cidade e a região de 435 clubes; cartões.
+7. **Onde a revisão deve olhar primeiro:**
+   - os 52 placares divergentes de 1965 a 2026 (relatório), sobretudo os em que só duas fontes têm o jogo;
+   - 2013, University of Canterbury x FC Twenty 11: os dois desclassificados (fica o placar de campo, nenhum passou);
+   - clubes automáticos parecidos (Massey e Massey University; Central City e Central United; Northern (Wellington), North
+     Wellington e Brooklyn Northern United; Bohemian Celtic e Uni-Mount Bohemian).
+8. **Próxima competição:** a copa das Ilhas Salomão (`sol-copa`), 2ª da fase 2 pelo ranking, com pesquisa e escopo antes.

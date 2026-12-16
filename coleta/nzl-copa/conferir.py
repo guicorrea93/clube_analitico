@@ -99,7 +99,8 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     from ler import ler
     a0, a1 = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (1923, 1964)
-    for a in range(a0, a1 + 1):
+    from edicoes import SEM_EDICAO
+    for a in (x for x in range(a0, a1 + 1) if x not in SEM_EDICAO):
         js, falta = ler(a)
         if not js:
             continue

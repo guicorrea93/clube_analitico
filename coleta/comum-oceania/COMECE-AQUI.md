@@ -4,7 +4,7 @@ Para o agente de coleta Oceania (países da OFC) que for continuar este trabalho
 `docs/agentes-internacionais-COMECE-AQUI.md` (formato do pacote, pastas de cada agente, identidade dos clubes e as regras
 da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Chatham Cup, `nzl-copa`, parte 2: 1965-1997).
+Última atualização: 16/12/2026 (Chatham Cup, `nzl-copa`, parte 3: 1998-2026; a copa está completa).
 
 ## 1. Escopo e regras
 
@@ -42,7 +42,7 @@ da casa na seção 10). Este arquivo diz o que já foi feito, como foi feito e d
 | `sam-1` Samoano | 36 (1979–2026, sem 1986-96; 23 com jogos) | 1451 | 41 | "Campeonato Samoano (sam-1)" | não |
 | `asa-1` Samoano-Americano | 30 (1976–2025, só anos com campeão conhecido; 20 com jogos) | 958 | 39 | "Campeonato Samoano-Americano (asa-1)", no GitHub (5bcde1eb) | não |
 | `tga-1` Tonganês | 43 (1969/70–2025, só anos com campeão conhecido, mais 1991; 21 com jogos ou tabela) | 201 | 46 | "Campeonato Tonganês (tga-1)", no GitHub (e955be10) | não |
-| `nzl-copa` Chatham Cup (copa) | 70 (partes 1 e 2: 1923–1997; parte 3, 1998–2026, por fazer) | 4.776 | 474 | parte 1 e5a7c3af; parte 2 "Chatham Cup, parte 2 (nzl-copa)" | parte 1 |
+| `nzl-copa` Chatham Cup (copa) | 98 (1923–2026, sem 1937, 1941-44 e 2020) | 8.360 | 673 | parte 1 e5a7c3af; parte 2 89b2c888; parte 3 "Chatham Cup, parte 3 (nzl-copa)" | parte 1 |
 
 Números de gols, conferência e cobertura: `coleta/comum-oceania/documentacao/` (gerada por `documentar.py`). Detalhe edição a
 edição: `docs/coleta/nzl-1.md`. Números de 09/12, depois das correções da revisão de 03/12 (item 12 abaixo).
@@ -76,8 +76,9 @@ Kiribati para o fim e passar às copas):
 
 | OFC | Seleção | Copa | Slug | Estado |
 |---|---|---|---|---|
-| 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | **em andamento:** parte 1 (1923-1964) no GitHub (e5a7c3af); parte 2 (1965-1997) pronta em 16/12; parte 3 (1998-2026) por fazer |
-| 2-11 | Ilhas Salomão ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
+| 1 | Nova Zelândia | Chatham Cup | `nzl-copa` | pronta em 16/12: partes 1 (e5a7c3af), 2 (89b2c888) e 3 (1998-2026, commit "Chatham Cup, parte 3") |
+| 2 | Ilhas Salomão | a copa nacional, se houver | `sol-copa` | **próxima** (pesquisa e escopo antes) |
+| 3-11 | Fiji ... Tonga | a copa de cada um, se houver | `<pais>-copa` | pesquisa e escopo antes de cada uma |
 
 ### Estado de cada competição
 
@@ -146,11 +147,14 @@ Kiribati para o fim e passar às copas):
    com o Ultimate NZ Soccer e a RSSSF (`coleta/nzl-copa/conferir.py`); as divergências que ficam estão em
    `explicacoes.EXPLICACOES`; recado no fim de `docs/coleta/pedidos-oceania.md`. No GitHub (e5a7c3af), e o agente 1 já
    carregou. **Parte 2 (1965-1997) pronta em 16/12:** 33 edições, 4199 jogos, todas as fases (`unzs.ano` + `ler_moderno.py`:
-   cada jogo do Ultimate NZ Soccer casado com o da RSSSF e o da Wikipédia); 13 placares divergentes, decididos pela regra
-   (em `docs/coleta/nzl-copa.md`); finais das três fontes iguais; teste de carga OK; recado no fim de
-   `docs/coleta/pedidos-oceania.md`. **Próximo: parte 3 (1998-2026)**, com o mesmo `ler_moderno` (a RSSSF tem todas as
-   fases de 1998 a 2023; a Wikipédia, de 2009 em diante; 2021 com a final em 2022; a final de 2026 do Ultimate NZ Soccer
-   está errada na página do ano: vale a de `finais.htm`).
+   cada jogo do Ultimate NZ Soccer casado com o da RSSSF e o da Wikipédia); 13 placares divergentes (11 depois dos acertos
+   da parte 3), decididos pela regra (em `docs/coleta/nzl-copa.md`); finais das três fontes iguais; teste de carga OK; recado no fim de
+   `docs/coleta/pedidos-oceania.md`. No GitHub (89b2c888). **Parte 3 (1998-2026) pronta em 16/12:** 28 edições, 3593 jogos;
+   o mesmo `ler_moderno` (RSSSF em quase todos; Wikipédia com data e estádio em metade); 41 placares divergentes, pela
+   regra; a final de 2026 da Wikipédia (a da página do ano do Ultimate NZ Soccer está errada); 2021 com `ano_fim` 2022.
+   A parte 3 corrigiu também a parte 2: o "Diamond" de 1965-1967 é o Wellington United (9 jogos em dobro saíram).
+   **A Chatham Cup está completa** (98 edições, 8.360 jogos). **Próxima: a copa das Ilhas Salomão** (pesquisa e escopo
+   antes).
 
 ### Decisões do Guilherme (23/11)
 
@@ -421,6 +425,18 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   - desclassificações (1979, 1984, 1985) e resultado invertido (1982): só a RSSSF tem o jogo; entram como W.O. com o
     placar de campo na observação e a fase pelo Ultimate NZ Soccer (`fase_certa`);
   - placar que troca o vencedor do Ultimate NZ Soccer: se só o vencedor dele joga a fase seguinte, fica o dele.
+- **Chatham Cup, parte 3 (16/12):**
+  - Ultimate NZ Soccer 2014: tabela de 7 colunas (sem a coluna vazia entre os dois jogos): `unzs.ano` acha a coluna;
+  - RSSSF: "New Zealand Chatham Cup 2000" (2000, 2004) no título; a seção acaba também em "Division Two", "Final Tables:"
+    e "New Zealand Second Level"; 2021 = `nz2021a.html`; a RSSSF às vezes perde o número do nome ("FC Twenty 11" vira
+    "FC Twenty") e repete a mesma linha (2001);
+  - Wikipédia: 2015 em {{OneLegResult}} (só times e placar); de 2024 em diante a final num artigo próprio
+    ("{{:2026 Chatham Cup final}}", baixado como `<ano>-final.wiki`); muitos erros de digitação nos nomes recentes: o
+    casamento aceita nomes quase iguais (`difflib`, 0,88);
+  - notas do Ultimate NZ Soccer: "won 4-0 but fielded an ineligible player" = o placar da página é o oficial e o
+    vencedor em campo foi desclassificado; "* won by default" e "withdrew" = W.O.;
+  - University-Mount Wellington = Mount Wellington até 2015; o "Uni-Mt Wellington" da Wikipédia de 2016 em diante é o
+    Uni-Mount Bohemian (o Bohemian Celtic segue à parte).
 - **Revisão de 03/12 (09/12), vale para todas as ligas:**
   - data com "?" ("[May 18?]") era descartada e o jogo de baixo herdava a data do anterior (o "?" ia até para os autores):
     o leitor comum aceita e põe "data aproximada (RSSSF)" na observação; o ano da data não passa de `ano_fim`;

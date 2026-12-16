@@ -4,12 +4,12 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 1. O que temos
 
-- **Edições:** 70, de 1923 a 1997; 0 sem jogos.
-- **Jogos:** 4776 (4753 com placar); **gols:** 20445; **gols com autor:** 1915 (9%); **cartões:** 0.
-- **Clubes:** 474; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 69 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** e5a7c3af.
-- **Observação da competição:** Copa nacional da Nova Zelândia, desde 1923 (sem 1937, 1941-1944 e 2020). Por enquanto, de 1923 a 1997. De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 1997, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
+- **Edições:** 98, de 1923 a 2026; 0 sem jogos.
+- **Jogos:** 8360 (8327 com placar); **gols:** 36782; **gols com autor:** 4501 (12%); **cartões:** 0.
+- **Clubes:** 673; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 97 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
+- **No banco:** sim; **último commit do pacote:** 89b2c888.
+- **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 sem campeão (taça dividida).
 
 ## 2. Edições, fontes e regras
 
@@ -26,8 +26,9 @@ Edições da Chatham Cup (nzl-copa), a copa nacional da Nova Zelândia, de 1923 
   de ida e volta (1986-1988) são jogos separados.
 Coleta em três partes, cada uma com o seu commit: 1923-1964 (fonte principal: Wikipédia), 1965-1997 e 1998-2026 (fonte
 principal: Ultimate NZ Soccer, com data, estádio e autores da RSSSF e da Wikipédia). Parte 1 no GitHub em 16/12 (e5a7c3af);
-parte 2 (1965-1997) pronta em 16/12; as finais de ida e volta (1986-1988) entram como os dois jogos (o Ultimate NZ Soccer
-dá o agregado numa linha só, que sai).
+parte 2 (1965-1997) no GitHub em 16/12 (89b2c888); parte 3 (1998-2026) pronta em 16/12. As finais de ida e volta
+(1986-1988) entram como os dois jogos (o Ultimate NZ Soccer dá o agregado numa linha só, que sai); a final de 2026 vem da
+Wikipédia e da página de finais do Ultimate NZ Soccer (a página do ano dele traz outra, errada).
 ```
 
 ## 3. Conferência
@@ -36,7 +37,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 
 - **Edições em que todas as tabelas fecham com os jogos:** 0.
 - **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1923, 1925, 1930, 1931, 1934, 1935, 1936, 1964.
-- **Edições sem tabela para conferir** (62): 1924, 1926, 1927, 1928, 1929, 1932, 1933, 1938, 1939, 1940, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997.
+- **Edições sem tabela para conferir** (90): 1924, 1926, 1927, 1928, 1929, 1932, 1933, 1938, 1939, 1940, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -49,10 +50,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 9 | 93 | 100% | 0% | 0% | 100% | 92% | 6% | 84% | 0.0 |
 | 1940s | 6 | 74 | 97% | 0% | 0% | 95% | 66% | 4% | 41% | 0.0 |
 | 1950s | 10 | 74 | 99% | 0% | 0% | 97% | 62% | 4% | 34% | 0.0 |
-| 1960s | 10 | 620 | 23% | 0% | 0% | 18% | 5% | 1% | 14% | 0.0 |
+| 1960s | 10 | 612 | 24% | 0% | 0% | 18% | 5% | 1% | 14% | 0.0 |
 | 1970s | 10 | 1199 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
-| 1980s | 10 | 1373 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
-| 1990s | 8 | 1149 | 0% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
+| 1980s | 10 | 1372 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
+| 1990s | 10 | 1409 | 1% | 0% | 0% | 1% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 1305 | 9% | 0% | 0% | 2% | 0% | 0% | 7% | 0.0 |
+| 2010s | 10 | 1278 | 67% | 0% | 0% | 62% | 0% | 0% | 16% | 0.0 |
+| 2020s | 6 | 750 | 97% | 0% | 0% | 98% | 81% | 1% | 35% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -89,9 +93,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962: 25 clubes
 - 1963: 24 clubes
 - 1964: 57 clubes
-- 1965: 102 clubes
-- 1966: 91 clubes
-- 1967: 94 clubes
+- 1965: 101 clubes
+- 1966: 90 clubes
+- 1967: 93 clubes
 - 1968 a 1969: 88 clubes
 - 1970: 104 clubes
 - 1971: 96 clubes
@@ -105,7 +109,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979: 130 clubes
 - 1980: 136 clubes
 - 1981: 123 clubes
-- 1982: 126 clubes
+- 1982: 125 clubes
 - 1983: 139 clubes
 - 1984: 127 clubes
 - 1985: 141 clubes
@@ -121,18 +125,44 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: 141 clubes
 - 1996: 127 clubes
 - 1997: 135 clubes
+- 1998: 132 clubes
+- 1999: 131 clubes
+- 2000: 127 clubes
+- 2001 a 2002: 136 clubes
+- 2003: 131 clubes
+- 2004: 134 clubes
+- 2005: 129 clubes
+- 2006: 137 clubes
+- 2007: 123 clubes
+- 2008: 131 clubes
+- 2009: 129 clubes
+- 2010: 134 clubes
+- 2011: 119 clubes
+- 2012: 123 clubes
+- 2013: 132 clubes
+- 2014: 127 clubes
+- 2015: 125 clubes
+- 2016: 132 clubes
+- 2017: 126 clubes
+- 2018: 136 clubes
+- 2019: 131 clubes
+- 2021: 126 clubes
+- 2022: 129 clubes
+- 2023: 128 clubes
+- 2024: 127 clubes
+- 2025 a 2026: 120 clubes
 
 **Pontos por vitória:**
 
-- 1923 a 1997: 
+- 1923 a 2026: 
 
 **Nome oficial:**
 
-- 1923 a 1997: Chatham Cup <ano>
+- 1923 a 2026: Chatham Cup <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1923 a 1997: mata-mata
+- 1923 a 2026: mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -206,10 +236,38 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1996: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1997: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1998: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1999: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2000: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2001: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2002: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2003: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2004: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2005: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2006: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2007: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2008: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2009: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2010: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2011: Fase preliminar (mata_mata, jogo_unico); 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2012: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2013: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2014: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2015: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2016: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2017: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2018: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2019: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2021: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2022: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2023: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2024: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2025: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2026: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); 3ª fase (mata_mata, jogo_unico); 4ª fase (mata_mata, jogo_unico); 5ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 69 edições
+- calculada: 97 edições
 
 **Observações das edições:**
 
@@ -283,26 +341,59 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
 - 1996: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
 - 1997: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1998: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 1999: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2000: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2001: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2002: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2003: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2004: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2005: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2006: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2007: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2008: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2009: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2010: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2011: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2012: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2013: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2014: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2015: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2016: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2017: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2018: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2019: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2021: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2022: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2023: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2024: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2025: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
+- 2026: todas as fases pelo Ultimate NZ Soccer; a data, o estádio e os autores só nos jogos que a Wikipédia tem
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
-- Christchurch United: 6
-- Eastern Suburbs: 5
+- Christchurch United: 7
+- Mount Wellington: 7
+- Eastern Suburbs: 6
 - North Shore United: 5
-- Mount Wellington: 5
+- Napier City Rovers: 5
+- Central United: 5
 - Waterside: 4
+- Miramar Rangers: 4
 - Petone: 3
 - Western AFC: 3
 - Waitakere City: 3
+- Wellington Olympic: 3
+- Cashmere Technical: 3
 - Ponsonby: 2
 - Wellington Marist: 2
 - Seatoun: 2
 - Northern AFC: 2
-- Miramar Rangers: 2
+- Western Suburbs: 2
 - Manurewa: 2
-- Napier City Rovers: 2
+- Birkenhead United: 2
 - Seacliff: 1
 - Auckland Harbour Board: 1
 - Wellington YMCA: 1
@@ -318,12 +409,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Hamilton Technical Old Boys: 1
 - Mount Roskill: 1
 - Blockhouse Bay: 1
-- Western Suburbs: 1
 - Nelson United: 1
 - Dunedin City: 1
 - Gisborne City: 1
 - Waikato United: 1
-- Central United: 1
+- Dunedin Technical: 1
+- East Coast Bays: 1
+- Wairarapa United: 1
+- Onehunga Sports: 1
+- Auckland City: 1
+- Fencibles United: 1
 - Sem campeão: 1952
 
 **Campeão e vice de cada edição:**
@@ -400,6 +495,34 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1995 | Waitakere City | North Shore United |
 | 1996 | Waitakere City | Mount Wellington |
 | 1997 | Central United | Napier City Rovers |
+| 1998 | Central United | Dunedin Technical |
+| 1999 | Dunedin Technical | Waitakere City |
+| 2000 | Napier City Rovers | Central United |
+| 2001 | Mount Wellington | Central United |
+| 2002 | Napier City Rovers | Tauranga City |
+| 2003 | Mount Wellington | Melville United |
+| 2004 | Miramar Rangers | Waitakere City |
+| 2005 | Central United | Marist Palmerston North |
+| 2006 | Western Suburbs | Eastern Suburbs |
+| 2007 | Central United | Western Suburbs |
+| 2008 | East Coast Bays | Dunedin Technical |
+| 2009 | Wellington Olympic | Three Kings United |
+| 2010 | Miramar Rangers | Bay Olympic |
+| 2011 | Wairarapa United | Napier City Rovers |
+| 2012 | Central United | Lower Hutt City |
+| 2013 | Cashmere Technical | Waitakere City |
+| 2014 | Cashmere Technical | Central United |
+| 2015 | Eastern Suburbs | Napier City Rovers |
+| 2016 | Birkenhead United | Waitakere City |
+| 2017 | Onehunga Sports | Central United |
+| 2018 | Birkenhead United | Western Suburbs |
+| 2019 | Napier City Rovers | Melville United |
+| 2021 | Cashmere Technical | Miramar Rangers |
+| 2022 | Auckland City | Eastern Suburbs |
+| 2023 | Christchurch United | Melville United |
+| 2024 | Wellington Olympic | Auckland City |
+| 2025 | Wellington Olympic | Auckland United |
+| 2026 | Fencibles United | Cashmere Technical |
 
 **Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
 
@@ -411,7 +534,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 34)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 44)
 
 - **wikipedia:1925:491:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1925:571:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
@@ -447,6 +570,16 @@ Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no rel
 - **rsssf:nz77:66:** None
 - **rsssf:nz80:125:** ({'gm': 2, 'gv': 2, 'prorrogacao': True}, 'a RSSSF dá 7-6, a soma do 2-2 com os pênaltis (5-4, como no Ultimate NZ Soccer)')
 - **wikipedia:1988:336:** None
+- **rsssf:nz99:558:** None
+- **unzs:2014:47:1:** ({'visitante': 'Hamilton Wanderers', 'nome_v': 'Hamilton Wanderers', 'gm': 3, 'gv': 3, 'pen_m': 5, 'pen_v': 4, 'especial': 'wo_v', 'nota': 'o Mangere United ganhou nos pênaltis (3-3, 5-4), mas usou jogador irregular; passou o Hamilton Wanderers'}, 'a nota grudou no nome ("Hamilton Wanderers Mangere won tie 5-4 on pens after 3-3 draw, but fielded ineligible player") e o placar é o dado (0-3*); a RSSSF dá o mesmo (3-3, 5-4, Mangere desclassificado)')
+- **rsssf:nz2014:267:** ({'visitante': 'Hamilton Wanderers', 'mandante': 'Mangere United'}, 'o mesmo jogo do Ultimate NZ Soccer')
+- **wikipedia:2017:115:** ({'visitante': 'Bohemian Celtic'}, 'a Wikipédia dá o Uni-Mount Bohemian Celtic; o Ultimate NZ Soccer dá Warkworth 2-0 Bohemian Celtic, e o Uni-Mount Bohemian joga a 2ª e a 3ª fase')
+- **unzs:2026:80:1:** None
+- **unzs:2013:12:1:** ({'especial': '', 'nota': 'os dois foram desclassificados (jogadores sem registro): nenhum passou'}, 'o Ultimate NZ Soccer marca só a desclassificação do University of Canterbury, mas o FC Twenty 11 também não joga a fase seguinte; a RSSSF: "both sides used unregistered players and were disqualified"')
+- **rsssf:nz2023:269:** ({'visitante': 'Uni-Mount Bohemian'}, 'a RSSSF dá "Bohemian Celtic"; o Ultimate NZ Soccer dá Otumoetai 4-2 Uni-Mount Bohemian (o Bohemian Celtic perdeu de 0-9 para o Tauranga City na mesma fase)')
+- **rsssf:nz2023:334:** ({'visitante': 'FC Western'}, 'o "Western" da RSSSF é o FC Western (Ultimate NZ Soccer: Petone 3-0 FC Western)')
+- **wikipedia:2026:311:** ({'visitante': 'Blenheim Rangers'}, 'o "Rangers" da Wikipédia é o Blenheim Rangers (Ultimate NZ Soccer: Golden Bay 0-5 Blenheim Rangers)')
+- **wikipedia:2026:960:** ({'visitante': 'Blenheim Rangers'}, 'o "Rangers" da Wikipédia é o Blenheim Rangers (o mesmo de Golden Bay 0-5 Blenheim Rangers)')
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 5)
 
@@ -514,17 +647,16 @@ Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo 
 ## 8. O que não deu para coletar
 
 - **Edições sem jogos** (0): nenhuma.
-- **Décadas com menos da metade dos gols com autor:** 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
+- **Décadas com menos da metade dos gols com autor:** 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
 
-- Por enquanto as partes 1 (1923-1964) e 2 (1965-1997); 1998-2026 entra na parte 3.
-- 1965-1997: data, estádio e autores só nos jogos que a Wikipédia tem; 13 placares divergentes entre as fontes (regra: duas fontes; sem isso a RSSSF; sem ela a Wikipédia; e o vencedor que joga a fase seguinte); 254 clubes sem cidade nem região (os automáticos, que não estão na nzl-1 nem na parte 1).
-- 1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz; em vários anos só o caminho de um finalista); jogos sem placar na Wikipédia ficam de fora.
-- Finais das ilhas (semifinais) com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 1923, 1925, 1930, 1931, 1934, 1935, 1936 e 1964: vale a Wikipédia (cita os jornais da época); a RSSSF não tem esses jogos.
-- 1952 sem campeão (taça dividida, D-31). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) ficaram separados quando não há prova de que é o mesmo clube.
+- Completa: 98 edições, de 1923 a 2026 (sem 1937, 1941-1944 e 2020), em três partes.
+- 1923-1964: as eliminatórias regionais quase todas faltam (só as que a Wikipédia traz); finais das ilhas com placar diferente entre a Wikipédia e o Ultimate NZ Soccer em 8 anos (vale a Wikipédia, que cita os jornais).
+- 1965-2026: todas as fases pelo Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia; 52 placares divergentes (regra: duas fontes; sem isso a RSSSF; sem ela a Wikipédia; e o vencedor que joga a fase seguinte); data, estádio e autores só nos jogos que a Wikipédia tem (quase nunca antes de 2009).
+- 1952 sem campeão (taça dividida, D-31). 435 clubes sem cidade nem região (os automáticos, que só jogam a copa). Clubes que a Wikipédia liga a um clube atual (fusão ou troca de nome) ficaram separados quando não há prova.
 
 ## 10. Arquivos e comandos
 
