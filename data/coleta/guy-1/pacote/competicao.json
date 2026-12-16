@@ -1,0 +1,16 @@
+{
+ "slug": "guy-1",
+ "nome": "Campeonato Guianense",
+ "nome_curto": "Guianense",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "GUY",
+ "pais_nome": "Guiana",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Guianense",
+ "menu_painel": "Guiana · 1ª divisão",
+ "do_painel": "do Campeonato Guianense",
+ "o_painel": "o Campeonato Guianense",
+ "observacao": "Campeonato nacional de clubes da Guiana de 1977/78 a 2025, uma edição por título, como a lista de campeões da RSSSF (22 títulos): Champions of Champions (1977/78 a 1992), Carib League (1994/95 a 1997), NBIC (1998), National Football League, Super League e Premier League (2000/01 a 2013/14) e Elite League (2015/16 em diante). Os anos sem campeonato não têm edição."
+}

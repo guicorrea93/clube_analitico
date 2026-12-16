@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4678 (4664 com placar); **gols:** 13676; **gols com autor:** 3389 (25%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 542 linhas.
-- **No banco:** sim; **último commit do pacote:** ecc107eb.
+- **No banco:** sim; **último commit do pacote:** da9789de.
 - **Observação da competição:** Campeonato Nacional da Nicarágua de 1933 ao Clausura 2026, uma edição por título, como a lista de campeões da RSSSF (94 títulos): um campeão por ano até 2002/03 (de 1933 a 1984 só o campeão; anos sem campeonato sem edição), Apertura e Clausura em 2003/04 e 2004/05, um título por temporada de 2005/06 a 2016/17 (final entre os campeões do Apertura e do Clausura) e Apertura e Clausura de 2017/18 em diante.
 
 ## 2. Edições, fontes e regras

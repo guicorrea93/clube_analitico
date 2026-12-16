@@ -19,8 +19,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 992 | 0 | 53 | 31 / 3 | sim | 48550716 | 1 | [hai-1](hai-1.md) |
 | Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2577 | 265 | 0 | 60 | 18 / 3 | sim | 48550716 | 0 | [tri-1](tri-1.md) |
 | Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4857 | 1472 | 0 | 102 | 28 / 3 | sim | 48550716 | 7 | [sur-1](sur-1.md) |
-| Campeonato Nicaraguense | 94 (1933–2026 Clausura) | 46 | 4678 | 3389 | 0 | 48 | 37 / 0 | sim | ecc107eb | 0 | [nca-1](nca-1.md) |
-| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | não | — | 0 | [dom-1](dom-1.md) |
+| Campeonato Nicaraguense | 94 (1933–2026 Clausura) | 46 | 4678 | 3389 | 0 | 48 | 37 / 0 | sim | da9789de | 0 | [nca-1](nca-1.md) |
+| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | sim | da9789de | 0 | [dom-1](dom-1.md) |
+| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | não | — | 0 | [guy-1](guy-1.md) |
 
 ## Pendências de todas as competições
 
@@ -94,9 +95,15 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **dom-1:** Identidades pelas notas da RSSSF: Don Bosco (Moca) = Moca FC (os 13 títulos da nota de 2015); Don Bosco (Jarabacoa) = SDB Jarabacoa = Jarabacoa FC; Romana FC = Delfines del Este; Escuela Jorge Bauger = Bauger FC. Separados sem fonte de continuidade: San Cristóbal FC e Atlético San Cristóbal, Domingo Savio e Atlético Vega Real, Puerto Plata e Atlántico FC, Baninter e Jarabacoa FC.
 - **dom-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-dom-1/).
 - **dom-1:** A 2026/27 (domrep2027.html) entra depois da final.
+- **guy-1:** 4 edições só com o campeão (1977/78, 1990, 1996, 1997); 1996 e 1997: as páginas da Carib Brewery League são das seleções regionais, e os campeões da lista (Omai Gold Seekers, Topp XX) não estão nelas. Fonte que resolveria: Stabroek News / Kaieteur News da época ou a GFF.
+- **guy-1:** 1991/92, 1994/95 e 1995/96 com parte dos jogos; 2000/01 e 2012 com a tabela publicada e parte dos jogos.
+- **guy-1:** 2013/14: empates decididos nos pênaltis (ponto extra ao vencedor), no ajuste de pontos.
+- **guy-1:** Dois Beacons: YSM Beacons (Bartica) e Beacon FC (Georgetown), separados pelo que as páginas dizem de cada ano.
+- **guy-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-guy-1/).
+- **guy-1:** A 2026/27 (guyana2027.html) entra depois da final.
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é a Guiana (`guy-1`); depois São Cristóvão e Névis... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é São Cristóvão e Névis (`skn-1`); depois Porto Rico... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

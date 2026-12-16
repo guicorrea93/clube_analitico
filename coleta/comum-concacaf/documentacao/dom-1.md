@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1623 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** da9789de.
 - **Observação da competição:** 1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -325,7 +325,7 @@ Código em `coleta/dom-1/`:
 | Arquivo | O que faz |
 |---|---|
 | `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado (copiado de coleta/jam-1/autores.py em 15/12/2026, com |
-| `baixar_rsssf.py` | Baixa as páginas da RSSSF da 1ª divisão da Nicarágua para data/coleta/dom-1/rsssf/: a lista de campeões |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF da 1ª divisão da República Dominicana para data/coleta/dom-1/rsssf/: a lista de campeões |
 | `clubes_dom.py` | Identidade dos clubes da 1ª divisão da República Dominicana: cada grafia -> nome de exibição único no mundo. |
 | `conferir.py` | Conferência de cada edição: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições da 1ª divisão da República Dominicana (dom-1), uma por título, como na lista de campeões da RSSSF |

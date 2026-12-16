@@ -1,0 +1,470 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2009-10-0001,Victoria Kings,Winston Pompey,68,,normal,RSSSF
+2009-10-0001,Rosignol United,Delroy Fraser,26,,normal,RSSSF
+2009-10-0001,Rosignol United,Cornel Taylor,72,,normal,RSSSF
+2009-10-0002,Camptown,Lance Rawlston,80,,normal,RSSSF
+2009-10-0002,Alpha United,Dwight Peters,8,,normal,RSSSF
+2009-10-0002,Alpha United,Edison Gomes,31,,normal,RSSSF
+2009-10-0002,Alpha United,Issa Mc Pherson,37,,normal,RSSSF
+2009-10-0006,Rosignol United,Gladwin Johnson,30,,normal,RSSSF
+2009-10-0006,Rosignol United,Rawl Scott,51,,normal,RSSSF
+2009-10-0007,Liquid Gold,Whitney Welcome,81,,normal,RSSSF
+2009-10-0008,Milerock,Richie Richards,34,,contra,RSSSF
+2009-10-0008,Camptown,Kwame La Fleur,65,,normal,RSSSF
+2009-10-0009,Seawall United,Ike Garraway,89,,penalti,RSSSF
+2009-10-0009,Alpha United,Anthony Harding,24,,normal,RSSSF
+2009-10-0010,Victoria Kings,Mortimer Murray,88,,normal,RSSSF
+2009-10-0011,Seawall United,Clement Brown,67,,normal,RSSSF
+2009-10-0011,Seawall United,Clement Brown,90,1,normal,RSSSF
+2009-10-0012,Alpha United,Gordon Henry,36,,normal,RSSSF
+2009-10-0012,Alpha United,Howard Lowe,90,,normal,RSSSF
+2009-10-0012,Buxton United,Jamal Phyll,63,,normal,RSSSF
+2009-10-0012,Buxton United,Clive Andries,75,,normal,RSSSF
+2009-10-0013,Camptown,Nigel Codrington,26,,normal,RSSSF
+2009-10-0013,Camptown,Kwame LaFleur,35,,normal,RSSSF
+2009-10-0014,Topp XX,Delon McAllister,15,,normal,RSSSF
+2009-10-0014,Topp XX,Jamie Wilson,60,,normal,RSSSF
+2009-10-0014,Topp XX,Jamaine Caster,90,,normal,RSSSF
+2009-10-0014,Rosignol United,Clifford Campbell,3,,penalti,RSSSF
+2009-10-0015,Milerock,Jermaine Mc Bean,80,,normal,RSSSF
+2009-10-0017,Alpha United,Elso Diaz,52,,normal,RSSSF
+2009-10-0017,Alpha United,Elso Diaz,76,,normal,RSSSF
+2009-10-0017,Alpha United,Quincy Madramootoo,55,,normal,RSSSF
+2009-10-0017,Alpha United,Howard Lowe,86,,normal,RSSSF
+2009-10-0017,Topp XX,Jamie Wilson,27,,normal,RSSSF
+2009-10-0018,Seawall United,Gavin Brown,16,,normal,RSSSF
+2009-10-0018,Camptown,Bevon Moseley,31,,normal,RSSSF
+2009-10-0020,Buxton United,Eson Hamer,78,,normal,RSSSF
+2009-10-0020,Victoria Kings,Orin Elias,81,,normal,RSSSF
+2009-10-0021,Seawall United,Delon Layne,79,,normal,RSSSF
+2009-10-0021,Buxton United,Clive Andries,45,,normal,RSSSF
+2009-10-0021,Buxton United,Colwin Barnwell,85,,normal,RSSSF
+2009-10-0023,Rosignol United,Gladwin Johnson,2,,normal,RSSSF
+2009-10-0023,Rosignol United,Gladwin Johnson,18,,normal,RSSSF
+2009-10-0023,Camptown,Reshawn Sandiford,43,,normal,RSSSF
+2009-10-0024,Topp XX,Delon McAllister,31,,normal,RSSSF
+2009-10-0024,Topp XX,Jamie Wilson,35,,normal,RSSSF
+2009-10-0024,Topp XX,Jamie Wilson,44,,normal,RSSSF
+2009-10-0025,Alpha United,Shawn Bishop,58,,normal,RSSSF
+2009-10-0025,Alpha United,Leon Grumble,61,,normal,RSSSF
+2009-10-0026,Guyana Defence Force,Marlon Benjamin,37,,normal,RSSSF
+2009-10-0027,Alpha United,Andrew Murray,30,,normal,RSSSF
+2009-10-0027,Alpha United,Anthony Harding,38,,normal,RSSSF
+2009-10-0027,Alpha United,Anthony Harding,71,,normal,RSSSF
+2009-10-0027,Alpha United,Dwayne Jacobs,58,,normal,RSSSF
+2009-10-0027,Alpha United,Dwayne Jacobs,81,,normal,RSSSF
+2009-10-0027,Alpha United,Dwayne Jacobs,89,,normal,RSSSF
+2009-10-0028,Victoria Kings,Kwesi De Souza,49,,normal,RSSSF
+2009-10-0028,Camptown,Telson McKinnon,3,,normal,RSSSF
+2009-10-0028,Camptown,Kester Alleyne,30,,normal,RSSSF
+2009-10-0028,Camptown,Delon Johnson,90,1,normal,RSSSF
+2009-10-0029,Rosignol United,Gladwin Johnson,,,normal,RSSSF
+2009-10-0029,Milerock,Jermaine Mc Bean,13,,normal,RSSSF
+2009-10-0029,Milerock,Jermaine Mc Bean,32,,normal,RSSSF
+2009-10-0033,Rosignol United,Gladwin Johnson,26,,normal,RSSSF
+2009-10-0033,Alpha United,Wendell St. Hill,,,normal,RSSSF
+2009-10-0033,Alpha United,Abassi McPherson,90,1,normal,RSSSF
+2009-10-0034,Liquid Gold,Whitney Welcome,58,,normal,RSSSF
+2009-10-0034,Seawall United,Clement Browne,31,,normal,RSSSF
+2009-10-0034,Seawall United,Darivs Garraway,67,,penalti,RSSSF
+2009-10-0036,Camptown,Nigel Codrington,33,,normal,RSSSF
+2009-10-0036,Camptown,Nigel Codrington,87,,normal,RSSSF
+2009-10-0036,Camptown,Telson McKennon,55,,normal,RSSSF
+2009-10-0036,Camptown,Troy Prescod,90,1,normal,RSSSF
+2009-10-0036,Liquid Gold,John Joseph,53,,normal,RSSSF
+2009-10-0036,Liquid Gold,Ryan Andries,60,,normal,RSSSF
+2009-10-0036,Liquid Gold,Whitney Welcome,73,,normal,RSSSF
+2009-10-0036,Liquid Gold,Whitney Welcome,77,,normal,RSSSF
+2009-10-0037,Alpha United,Howard Lowe,45,,normal,RSSSF
+2009-10-0037,Alpha United,Andrew Murray,80,,normal,RSSSF
+2009-10-0038,Buxton United,Charles Critchlow,86,,normal,RSSSF
+2009-10-0039,Milerock,Ray Bobb-Semple,3,,normal,RSSSF
+2009-10-0040,Guyana Defence Force,Eusi Phillips,54,,normal,RSSSF
+2009-10-0047,Guyana Defence Force,Delroy Dean,53,,normal,RSSSF
+2009-10-0047,Guyana Defence Force,Eusi Phillips,62,,normal,RSSSF
+2009-10-0047,Guyana Defence Force,Marlon Benjamin,82,,normal,RSSSF
+2009-10-0048,Camptown,Chris Comacho,6,,normal,RSSSF
+2009-10-0048,Camptown,Norris Carter,90,,normal,RSSSF
+2009-10-0048,Milerock,Detrol Dainty,25,,normal,RSSSF
+2009-10-0049,Alpha United,Dwayne Jacobs,44,,normal,RSSSF
+2009-10-0049,Alpha United,Dwight Peters,90,1,normal,RSSSF
+2009-10-0049,Guyana Defence Force,Delroy Dean,28,,normal,RSSSF
+2010-0001,Guyana Defence Force,Stellon David,79,,normal,RSSSF
+2010-0002,Alpha United,Dwight Peters,60,,normal,RSSSF
+2010-0007,Liquid Gold,Leon Canterbury,62,,normal,RSSSF
+2010-0007,Liquid Gold,Leon Canterbury,69,,normal,RSSSF
+2010-0007,Liquid Gold,Mark Richards,78,,normal,RSSSF
+2010-0008,Victoria Kings,Seon Robinson,36,,normal,RSSSF
+2010-0008,Victoria Kings,Seon Robinson,69,,normal,RSSSF
+2010-0008,Alpha United,Dwain Jacobs,56,,normal,RSSSF
+2010-0008,Alpha United,Dwain Jacobs,77,,normal,RSSSF
+2010-0008,Alpha United,Shawn Bishop,70,,normal,RSSSF
+2010-0009,Buxton United,Clive Andries,45,,normal,RSSSF
+2010-0009,Buxton United,Robin Phillips,78,,normal,RSSSF
+2010-0009,Camptown,Lance Rawlston,88,,normal,RSSSF
+2010-0010,Guyana Defence Force,Warren Gilkes,67,,normal,RSSSF
+2010-0010,Rosignol United,Clifford Campbell,70,,normal,RSSSF
+2010-0013,Victoria Kings,Pierre Joseph,45,,normal,RSSSF
+2010-0013,Buxton United,Clive Andries,75,,penalti,RSSSF
+2010-0014,Camptown,Devon Forde,33,,normal,RSSSF
+2010-0014,Camptown,Devon Forde,83,,normal,RSSSF
+2010-0014,Camptown,Lance Rolston,,,normal,RSSSF
+2010-0014,Guyana Defence Force,Delroy Deen,24,,normal,RSSSF
+2010-0014,Guyana Defence Force,Hubert Pedro,65,,normal,RSSSF
+2010-0017,Guyana Defence Force,Warren Gilkes,,,normal,RSSSF
+2010-0017,Guyana Defence Force,Hubert Pedro,,,normal,RSSSF
+2010-0017,Guyana Defence Force,Peter Parks,,,normal,RSSSF
+2010-0018,Camptown,Ryan O'Selmo,11,,normal,RSSSF
+2010-0018,Victoria Kings,Aubrey Gibson,24,,normal,RSSSF
+2010-0018,Victoria Kings,Pierre Joseph,58,,normal,RSSSF
+2010-0018,Victoria Kings,Calvin DeSouza,67,,normal,RSSSF
+2010-0018,Victoria Kings,Orin Elias,73,,normal,RSSSF
+2010-0022,Rosignol United,Olvis Mitchell,81,,normal,RSSSF
+2010-0024,Victoria Kings,Seon Robinson,9,,normal,RSSSF
+2010-0024,Victoria Kings,Pierre Joseph,16,,normal,RSSSF
+2010-0024,Victoria Kings,Pierre Joseph,80,,normal,RSSSF
+2010-0024,Victoria Kings,Aubrey Gibson,42,,normal,RSSSF
+2010-0024,Victoria Kings,Kwesi DeSouza,87,,normal,RSSSF
+2010-0024,Liquid Gold,Dwayne Blake,63,,normal,RSSSF
+2010-0025,Guyana Defence Force,Delroy Deen,15,,normal,RSSSF
+2010-0025,Guyana Defence Force,Stellon David,32,,normal,RSSSF
+2010-0031,Alpha United,Leon Grumble,17,,normal,RSSSF
+2010-0031,Alpha United,Anthony Abrams,80,,normal,RSSSF
+2010-0031,Alpha United,Dwain Jacobs,87,,normal,RSSSF
+2010-0036,Alpha United,Oneka Ford,20,,normal,RSSSF
+2010-0036,Alpha United,Troylan Williams,44,,normal,RSSSF
+2010-0036,Alpha United,Anthony Abrams,61,,normal,RSSSF
+2010-0036,Alpha United,Dwayne Jacobs,82,,normal,RSSSF
+2010-0036,Guyana Defence Force,Hubert Pedro,62,,normal,RSSSF
+2010-0037,Rosignol United,Delroy Fraser,5,,normal,RSSSF
+2010-0037,Rosignol United,Delroy Fraser,14,,normal,RSSSF
+2010-0037,Rosignol United,Delroy Fraser,47,,normal,RSSSF
+2010-0038,Buxton United,Jamaul Phyll,24,,normal,RSSSF
+2010-0038,Buxton United,Clive Andries,29,,normal,RSSSF
+2010-0042,Camptown,Devon Forde,8,,normal,RSSSF
+2010-0042,Alpha United,Anthony Abrams,32,,normal,RSSSF
+2013-14-0001,Riddim Squad,Sceyon Hope,66,,normal,RSSSF
+2013-14-0001,Riddim Squad,Amos Ramsay,70,,normal,RSSSF
+2013-14-0002,Guyana Defence Force,Sherwin Caesar,77,,normal,RSSSF
+2013-14-0002,Guyana Defence Force,Delwyn Fraser,90,,normal,RSSSF
+2013-14-0003,Young Achievers,Dexroy Adams,52,,normal,RSSSF
+2013-14-0003,Mahaica Determinators,Sherwin Hermonstine,6,,normal,RSSSF
+2013-14-0003,Mahaica Determinators,Quincy Holder,19,,normal,RSSSF
+2013-14-0007,Alpha United,Manasseh Primo,16,,normal,RSSSF
+2013-14-0007,Alpha United,Gregory Richardson,47,,normal,RSSSF
+2013-14-0007,New Amsterdam United,Kevin Joseph,42,,normal,RSSSF
+2013-14-0009,Guyana Defence Force,Delwyn Fraser,88,,normal,RSSSF
+2013-14-0012,Mahaica Determinators,Azuma Roberts,16,,normal,RSSSF
+2013-14-0012,Rosignol United,Delroy Fraser,7,,normal,RSSSF
+2013-14-0013,Buxton United,Denver Dennis,65,,normal,RSSSF
+2013-14-0013,Buxton United,Stedman Martin,72,,normal,RSSSF
+2013-14-0014,Silver Shattas,Robin Adams,12,,normal,RSSSF
+2013-14-0014,Silver Shattas,Colwyn David,58,,normal,RSSSF
+2013-14-0014,Silver Shattas,John Waldron,79,,normal,RSSSF
+2013-14-0016,Alpha United,Anthony Abrams,38,,normal,RSSSF
+2013-14-0016,Alpha United,Anthony Abrams,79,,normal,RSSSF
+2013-14-0016,Alpha United,Andrew Murray,30,,normal,RSSSF
+2013-14-0016,Alpha United,Dwight Peters,47,,normal,RSSSF
+2013-14-0017,Riddim Squad,Linden Pickett,42,,normal,RSSSF
+2013-14-0017,Mahaica Determinators,Delon Charles,56,,normal,RSSSF
+2013-14-0018,Santos (Guiana),Jermaine Fraser,7,,normal,RSSSF
+2013-14-0018,Santos (Guiana),Jermaine Fraser,55,,normal,RSSSF
+2013-14-0018,Grove Hi-Tech,Domini Garnett,36,,normal,RSSSF
+2013-14-0018,Grove Hi-Tech,Domini Garnett,76,,normal,RSSSF
+2013-14-0025,Guyana Defence Force,Kevin Lewis,53,,normal,RSSSF
+2013-14-0025,Guyana Defence Force,Selwyn Williams,60,,normal,RSSSF
+2013-14-0025,Guyana Defence Force,Stevie Petrie,72,,normal,RSSSF
+2013-14-0025,Winners Connection,Rene Gibbons,3,,normal,RSSSF
+2013-14-0025,Winners Connection,Rene Gibbons,16,,normal,RSSSF
+2015-16-0057,Slingerz FC,Vurlon Mills,82,,normal,RSSSF
+2015-16-0057,Slingerz FC,Anthony Abrams,90,3,normal,RSSSF
+2015-16-0058,Pele FC,Gregory Richardson,65,,normal,RSSSF
+2015-16-0058,Alpha United,Kithson Bain,17,,normal,RSSSF
+2015-16-0058,Alpha United,Dwight Peters,44,,normal,RSSSF
+2015-16-0058,Alpha United,Delon Lanferman,59,,normal,RSSSF
+2015-16-0059,Pele FC,Omallo Williams,58,,normal,RSSSF
+2015-16-0060,Slingerz FC,Julian Wade,4,,normal,RSSSF
+2015-16-0060,Slingerz FC,Julian Wade,74,,normal,RSSSF
+2015-16-0060,Slingerz FC,Devon Millington,90,1,normal,RSSSF
+2015-16-0060,Alpha United,Daniel Wilson,23,,normal,RSSSF
+2015-16-0060,Alpha United,Daniel Wilson,47,,normal,RSSSF
+2015-16-0061,Fruta Conquerors,Shaquille Agard,66,,normal,RSSSF
+2015-16-0061,Alpha United,Darren Harris,36,,normal,RSSSF
+2015-16-0062,Slingerz FC,Tichard Joseph,32,,penalti,RSSSF
+2015-16-0065,Fruta Conquerors,Jahaal Greaves,18,,normal,RSSSF
+2015-16-0065,Fruta Conquerors,Shaquille Agard,67,,normal,RSSSF
+2015-16-0065,Buxton United,Raphael Edwards,86,,contra,RSSSF
+2015-16-0066,Slingerz FC,Vurlon Mills,23,,normal,RSSSF
+2015-16-0066,Slingerz FC,Clive De Nobrega,32,,normal,RSSSF
+2015-16-0066,Slingerz FC,Trayon Bobb,40,,normal,RSSSF
+2015-16-0066,Slingerz FC,Julian Wade,,,normal,RSSSF
+2015-16-0066,Slingerz FC,Tishard Joseph,60,,normal,RSSSF
+2015-16-0066,Slingerz FC,Domini Garnett,69,,normal,RSSSF
+2015-16-0066,Slingerz FC,Devon Millington,87,,normal,RSSSF
+2015-16-0066,Guyana Defence Force,Olvis Mitchell,67,,normal,RSSSF
+2015-16-0067,Pele FC,Jackie Richardson,35,,normal,RSSSF
+2015-16-0067,Pele FC,Runnel Gordon,64,,normal,RSSSF
+2015-16-0067,Monedderlust,Pierre Joseph,37,,normal,RSSSF
+2015-16-0068,Georgetown FC,Dorville Stewart,89,,normal,RSSSF
+2015-16-0068,Alpha United,Anthony Abrams,13,,normal,RSSSF
+2015-16-0068,Alpha United,Dellon Lanferman,58,,normal,RSSSF
+2015-16-0068,Alpha United,Dellon Lanferman,88,,normal,RSSSF
+2015-16-0069,Alpha United,Anthony Abrams,10,,normal,RSSSF
+2015-16-0069,Alpha United,Anthony Abrams,38,,normal,RSSSF
+2015-16-0069,Alpha United,Anthony Abrams,42,,normal,RSSSF
+2015-16-0069,Alpha United,Dwight Peters,82,,normal,RSSSF
+2015-16-0071,Guyana Defence Force,Delroy Fraser,68,,normal,RSSSF
+2015-16-0071,Fruta Conquerors,Jahall Greaves,18,,normal,RSSSF
+2015-16-0071,Fruta Conquerors,Shaquille Agard,35,,normal,RSSSF
+2015-16-0072,Slingerz FC,Vurlon Mills,26,,normal,RSSSF
+2015-16-0072,Slingerz FC,Trayon Bobb,43,,normal,RSSSF
+2015-16-0073,Georgetown FC,Peter Parks,22,,normal,RSSSF
+2015-16-0073,Georgetown FC,Linden Pickett,52,,normal,RSSSF
+2015-16-0073,Buxton United,Dillon Wright,19,,normal,RSSSF
+2015-16-0073,Buxton United,Dillon Wright,79,,normal,RSSSF
+2015-16-0073,Buxton United,Tyrone Harper,62,,normal,RSSSF
+2015-16-0074,Guyana Defence Force,Alden Lawrence,42,,normal,RSSSF
+2015-16-0075,Alpha United,Anthony Abrams,60,,normal,RSSSF
+2015-16-0075,Slingerz FC,Julian Wade,,,normal,RSSSF
+2015-16-0075,Slingerz FC,Trayon Bobb,,,normal,RSSSF
+2015-16-0117,Slingerz FC,Clive Nobrega,15,,normal,RSSSF
+2015-16-0117,Slingerz FC,Julian Wade,48,,normal,RSSSF
+2015-16-0117,Slingerz FC,Trayon Bobb,52,,normal,RSSSF
+2015-16-0117,Pele FC,Kester Jacobs,11,,contra,RSSSF
+2015-16-0118,Alpha United,Anthony Abrams,26,,normal,RSSSF
+2015-16-0118,Alpha United,Andrew Murray,29,,normal,RSSSF
+2015-16-0118,Alpha United,Delon Lanferman,86,,normal,RSSSF
+2015-16-0118,Alpha United,Daniel Wilson,90,3,normal,RSSSF
+2015-16-0119,Fruta Conquerors,Eon Alleyne,5,,normal,RSSSF
+2015-16-0119,Fruta Conquerors,Dennis Edwards,49,,normal,RSSSF
+2015-16-0119,Fruta Conquerors,Jermine Junior,69,,normal,RSSSF
+2015-16-0119,Pele FC,Gregory Richardson,38,,normal,RSSSF
+2015-16-0119,Pele FC,Devon Charles,90,,normal,RSSSF
+2015-16-0121,Slingerz FC,Devon Millington,73,,normal,RSSSF
+2016-17-0001,Fruta Conquerors,Germaine Junior,,,normal,RSSSF
+2016-17-0001,Fruta Conquerors,Germaine Junior,,,normal,RSSSF
+2016-17-0001,Fruta Conquerors,Kwame LaFleur,,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Delroy Fraser,20,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Jeffrey Perreira,22,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Olvis Mitchell,30,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Eusi Phillips,50,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Sherwyn Caesar,78,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Sherwyn Caesar,87,,normal,RSSSF
+2016-17-0002,Guyana Defence Force,Sherwyn Caesar,90,,normal,RSSSF
+2016-17-0002,Victoria Kings,Martis Johnson,85,,normal,RSSSF
+2016-17-0003,Buxton United,Dillon Wright,17,,normal,RSSSF
+2016-17-0003,Buxton United,Dillon Wright,32,,normal,RSSSF
+2016-17-0003,Buxton United,Denver Dennis,65,,normal,RSSSF
+2016-17-0003,Monedderlust,Teron McDonald,13,,normal,RSSSF
+2016-17-0003,Monedderlust,Kenston Lindley,45,1,normal,RSSSF
+2016-17-0005,Monedderlust,Kenston Lindley,21,,normal,RSSSF
+2016-17-0005,Monedderlust,Akemo Watts,29,,normal,RSSSF
+2016-17-0005,Topp XX,Terrence Aarron,12,,normal,RSSSF
+2016-17-0006,Guyana Defence Force,Delroy Fraser,9,,normal,RSSSF
+2016-17-0006,Guyana Defence Force,Delroy Fraser,20,,normal,RSSSF
+2016-17-0006,Guyana Defence Force,Delwin Fraser,28,,normal,RSSSF
+2016-17-0006,Guyana Defence Force,Sherwyn Caesar,86,,normal,RSSSF
+2017-18-0001,Fruta Conquerors,Eon Alleyne,78,,normal,RSSSF
+2017-18-0002,Guyana Defence Force,Carlus Adams,13,,normal,RSSSF
+2017-18-0002,Western Tigers (Guiana),Andrew Murray Jr,27,,normal,RSSSF
+2017-18-0003,Buxton United,Dillon Wright,61,,penalti,RSSSF
+2017-18-0004,Victoria Kings,Aubrey Gibson,19,,normal,RSSSF
+2017-18-0004,Victoria Kings,Kenneth Opera,47,,normal,RSSSF
+2017-18-0004,Milerock,Akeem Greene,11,,normal,RSSSF
+2017-18-0006,Guyana Defence Force,Jerome Richardson,45,,normal,RSSSF
+2017-18-0006,Guyana Defence Force,Delroy Ferdinand,74,,normal,RSSSF
+2017-18-0007,Fruta Conquerors,Jermaine Junor,2,,normal,RSSSF
+2017-18-0007,Fruta Conquerors,Anthony Abrams,79,,normal,RSSSF
+2017-18-0007,Fruta Conquerors,Eon Alleyne,94,,normal,RSSSF
+2017-18-0008,Western Tigers (Guiana),Andrew Murray,43,,normal,RSSSF
+2017-18-0008,Western Tigers (Guiana),Andrew Murray,69,,normal,RSSSF
+2017-18-0008,Milerock,Kester Randolph,5,,normal,RSSSF
+2017-18-0009,Victoria Kings,Aubrey Gibson,10,,normal,RSSSF
+2017-18-0009,Victoria Kings,Aubrey Gibson,60,,normal,RSSSF
+2017-18-0009,Victoria Kings,Calvin De Souza,38,,normal,RSSSF
+2017-18-0009,Victoria Kings,Obessie Johnson,63,,normal,RSSSF
+2017-18-0009,Cougars,Mark Wronge,13,,normal,RSSSF
+2017-18-0010,Buxton United,Phyll Hugh,83,,normal,RSSSF
+2017-18-0010,Buxton United,Kobe Durant,92,,normal,RSSSF
+2017-18-0010,Den Amstel,Kevaughn Ward,64,,normal,RSSSF
+2017-18-0010,Den Amstel,Gavin Graham,72,,normal,RSSSF
+2017-18-0010,Den Amstel,Keswin Fraser,78,,normal,RSSSF
+2017-18-0010,Den Amstel,Morgan Denny,89,,normal,RSSSF
+2017-18-0011,Guyana Defence Force,Amumchi Benjamin,,,normal,RSSSF
+2017-18-0011,Guyana Defence Force,Amumchi Benjamin,88,,normal,RSSSF
+2017-18-0011,Den Amstel,Delon Lanfernman,69,,normal,RSSSF
+2017-18-0012,Western Tigers (Guiana),Colin Nelson,42,,normal,RSSSF
+2017-18-0012,Western Tigers (Guiana),Andrew Murray Jr,53,,normal,RSSSF
+2017-18-0012,Fruta Conquerors,Gregory Richardson,,,normal,RSSSF
+2017-18-0013,Ann's Grove United,William Europe,81,,normal,RSSSF
+2017-18-0014,Victoria Kings,Aubrey Gibson,43,,normal,RSSSF
+2017-18-0014,Victoria Kings,Aubrey Gibson,47,,normal,RSSSF
+2017-18-0020,Guyana Defence Force,Delwin Fraser,,,normal,RSSSF
+2017-18-0020,Guyana Defence Force,Delwin Fraser,,,normal,RSSSF
+2017-18-0020,Guyana Defence Force,Delroy Fraser,,,normal,RSSSF
+2017-18-0020,Guyana Defence Force,Delroy Ferdinand,,,normal,RSSSF
+2017-18-0020,Guyana Defence Force,Amos Ramsay,,,normal,RSSSF
+2017-18-0021,Victoria Kings,Aubrey Gibson,1,,normal,RSSSF
+2017-18-0021,Victoria Kings,Alden Lawrence,36,,normal,RSSSF
+2017-18-0021,Victoria Kings,Alden Lawrence,66,,normal,RSSSF
+2017-18-0022,Buxton United,Keavon Durant,43,,normal,RSSSF
+2017-18-0034,Milerock,Randy Jerome,48,,penalti,RSSSF
+2017-18-0036,Cougars,Devon James,60,,normal,RSSSF
+2017-18-0036,Cougars,Dane Johnson,94,,normal,RSSSF
+2017-18-0043,New Amsterdam United,Leonardo Adams,,,normal,RSSSF
+2017-18-0043,New Amsterdam United,Jamaul Butts,,,normal,RSSSF
+2017-18-0043,Ann's Grove United,Dwight Peters,,,normal,RSSSF
+2017-18-0043,Ann's Grove United,Dwight Peters,,,normal,RSSSF
+2017-18-0043,Ann's Grove United,William Europe,,,normal,RSSSF
+2017-18-0043,Ann's Grove United,Quincy Barry,,,normal,RSSSF
+2017-18-0043,Ann's Grove United,Maxton Adams,,,normal,RSSSF
+2017-18-0044,Den Amstel,Gideon Payne,,,normal,RSSSF
+2017-18-0044,Den Amstel,Gideon Payne,,,normal,RSSSF
+2017-18-0044,Den Amstel,Delon Lanferman,,,normal,RSSSF
+2017-18-0044,Den Amstel,Jamal Pereira,,,normal,RSSSF
+2017-18-0045,Guyana Defence Force,Benjamin Opara,56,,normal,RSSSF
+2017-18-0045,Guyana Defence Force,Benjamin Opara,75,,normal,RSSSF
+2017-18-0045,Ann's Grove United,Maxton Adams,45,,normal,RSSSF
+2017-18-0046,Cougars,Dane Johnson,34,,normal,RSSSF
+2017-18-0046,Victoria Kings,Nkosie Denny,8,,normal,RSSSF
+2017-18-0046,Victoria Kings,Nkosie Denny,57,,normal,RSSSF
+2017-18-0046,Victoria Kings,Aubrey Gibson,16,,normal,RSSSF
+2017-18-0046,Victoria Kings,Randel Gardner,90,,normal,RSSSF
+2019-0002,Guyana Defence Force,Sherwin Caesar,16,,normal,RSSSF
+2019-0002,Guyana Defence Force,Jerome Richardson,77,,normal,RSSSF
+2019-0004,Den Amstel,Delon Lanferman,15,,normal,RSSSF
+2019-0004,Den Amstel,Delon Lanferman,26,,normal,RSSSF
+2019-0004,Den Amstel,Delon Lanferman,76,,normal,RSSSF
+2019-0004,Den Amstel,Kester Jacobs,83,,normal,RSSSF
+2019-0004,Den Amstel,Jamaal Harvey,85,,normal,RSSSF
+2019-0005,Fruta Conquerors,Jahall Greaves,24,,normal,RSSSF
+2019-0005,Fruta Conquerors,Dennis Edwards,27,,normal,RSSSF
+2019-0005,Fruta Conquerors,Simon Moore,71,,normal,RSSSF
+2019-0005,Fruta Conquerors,Eon Alleyne,85,,normal,RSSSF
+2019-0006,Santos (Guiana),Orin Yarde,1,,normal,RSSSF
+2019-0006,Santos (Guiana),David George,44,,normal,RSSSF
+2019-0007,Guyana Police Force,Travis Jones,53,,normal,RSSSF
+2019-0007,Guyana Police Force,Stefon Ramsey,83,,normal,RSSSF
+2019-0007,Fruta Conquerors,Nicholas McArthur,55,,normal,RSSSF
+2019-0007,Fruta Conquerors,Nicholas McArthur,90,,normal,RSSSF
+2019-0007,Fruta Conquerors,Vurlon Mills,78,,normal,RSSSF
+2019-0007,Fruta Conquerors,Eon Alleyne,88,,normal,RSSSF
+2019-0009,Western Tigers (Guiana),Randolph Wagner,17,,normal,RSSSF
+2019-0009,Western Tigers (Guiana),Colin Nelson,52,,normal,RSSSF
+2019-0009,Victoria Kings,Randy Stoby,24,,normal,RSSSF
+2019-0009,Victoria Kings,Trevor Fraser,28,,normal,RSSSF
+2019-0010,Den Amstel,Kester Jacobs,73,,normal,RSSSF
+2019-0011,Western Tigers (Guiana),Andrew Murray,40,,normal,RSSSF
+2019-0011,Western Tigers (Guiana),Andrew Murray,44,,normal,RSSSF
+2019-0011,Western Tigers (Guiana),Randolph Wagner,62,,normal,RSSSF
+2019-0013,Santos (Guiana),David George,73,,normal,RSSSF
+2019-0014,Guyana Police Force,Cordel Johnson,81,,normal,RSSSF
+2019-0014,Milerock,Keon Sears,29,,normal,RSSSF
+2019-0016,Santos (Guiana),David George,31,,normal,RSSSF
+2019-0016,Santos (Guiana),David George,39,,normal,RSSSF
+2019-0016,Western Tigers (Guiana),Randolph Wagner,55,,normal,RSSSF
+2019-0016,Western Tigers (Guiana),Randolph Wagner,88,,normal,RSSSF
+2019-0017,Guyana Defence Force,Benjamin Opara,30,,normal,RSSSF
+2019-0017,Den Amstel,Delon Lanferman,89,,normal,RSSSF
+2019-0029,Ann's Grove United,Steve Francis,69,,normal,RSSSF
+2019-0029,Guyana Defence Force,Kenneth Opara,16,,normal,RSSSF
+2019-0029,Guyana Defence Force,Opara Benjamin,93,,normal,RSSSF
+2019-0029,Guyana Defence Force,Olvis Mitchell,94,,normal,RSSSF
+2019-0030,Guyana Police Force,Damien Thomas,9,,normal,RSSSF
+2019-0030,Guyana Police Force,Lerone Charles,63,,normal,RSSSF
+2019-0031,Victoria Kings,Kemroy Alfred,46,,normal,RSSSF
+2019-0031,Victoria Kings,Alden Lawrence,48,,normal,RSSSF
+2019-0031,Den Amstel,Andre Hector,9,,normal,RSSSF
+2019-0031,Den Amstel,Gideon Payne,27,,normal,RSSSF
+2019-0031,Den Amstel,Chris Macey,29,,normal,RSSSF
+2019-0031,Den Amstel,Chris Macey,83,,normal,RSSSF
+2019-0031,Den Amstel,Chris Macey,86,,normal,RSSSF
+2019-0031,Den Amstel,Delon Lanferman,42,,normal,RSSSF
+2019-0031,Den Amstel,Ruben Dainty,66,,normal,RSSSF
+2019-0031,Den Amstel,Kester Jacobs,81,,normal,RSSSF
+2019-0032,Fruta Conquerors,Eon Alleyne,27,,normal,RSSSF
+2019-0032,Fruta Conquerors,Eon Alleyne,45,,normal,RSSSF
+2019-0032,Fruta Conquerors,Ryan Hackett,86,,normal,RSSSF
+2019-0033,Milerock,Denzil Fordyce,23,,normal,RSSSF
+2019-0033,Santos (Guiana),Trevor Lewis,81,,normal,RSSSF
+2019-0033,Santos (Guiana),Alex Murray,92,,normal,RSSSF
+2019-0034,Ann's Grove United,Nikosie Denny,73,,normal,RSSSF
+2019-0035,Buxton United,Shemar Fraser,71,,normal,RSSSF
+2019-0036,Victoria Kings,Alden Laurence,42,,normal,RSSSF
+2019-0036,Victoria Kings,Aubrey Gibson,94,,normal,RSSSF
+2019-0036,Santos (Guiana),Ryan Dowding,85,,normal,RSSSF
+2019-0038,Milerock,Josh Parvattan,46,,normal,RSSSF
+2019-0039,Western Tigers (Guiana),Cleyon Forrester,13,,normal,RSSSF
+2019-0039,Western Tigers (Guiana),Andrew Murray,37,,normal,RSSSF
+2019-0039,Western Tigers (Guiana),Pernel Schultz,70,,normal,RSSSF
+2019-0039,Western Tigers (Guiana),Randolph Wagner,73,,penalti,RSSSF
+2019-0039,Guyana Defence Force,Delwin Fraser,3,,normal,RSSSF
+2019-0039,Guyana Defence Force,Delwin Fraser,74,,normal,RSSSF
+2019-0040,Fruta Conquerors,Domini Garnett,9,,normal,RSSSF
+2019-0040,Fruta Conquerors,Vurlon Mills,26,,normal,RSSSF
+2019-0040,Fruta Conquerors,Gregory Richardson,74,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Daniel Wilson,3,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Daniel Wilson,50,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Daniel Wilson,83,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Hubert Pedro,31,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Jorrell Tyrrell,33,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Curtez Kellman,44,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Andrew Murray,58,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Malchi Grannum,71,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Trayon Bobb,80,,normal,RSSSF
+2023-0001,Western Tigers (Guiana),Jermain Beckles,90,2,normal,RSSSF
+2023-0002,Guyana Police Force,Nicholas MacArthur,28,,normal,RSSSF
+2023-0002,Guyana Police Force,Nicholas MacArthur,83,,normal,RSSSF
+2023-0003,Santos (Guiana),Earl Gill,12,,normal,RSSSF
+2023-0003,Santos (Guiana),Akil Plass,20,,normal,RSSSF
+2023-0003,Santos (Guiana),Stefan Reynolds,32,,normal,RSSSF
+2023-0003,Santos (Guiana),David George,43,,normal,RSSSF
+2023-0003,Santos (Guiana),Shane Jones,57,,normal,RSSSF
+2023-0003,Santos (Guiana),Shane Jones,68,,normal,RSSSF
+2023-0003,Santos (Guiana),Jamal Coddington,75,,normal,RSSSF
+2023-0005,Buxton United,Seon Haywood,55,,normal,RSSSF
+2023-0005,Buxton United,Lennox O'Dean,76,,normal,RSSSF
+2023-0006,Santos (Guiana),Stephon Reynolds,74,,normal,RSSSF
+2023-0006,Santos (Guiana),Daniel Ross,88,,normal,RSSSF
+2023-0006,Santos (Guiana),Jamal Coddington,90,,normal,RSSSF
+2023-0007,Western Tigers (Guiana),Dean Daniels,56,,contra,RSSSF
+2023-0007,Western Tigers (Guiana),Eusi Phillips,72,,normal,RSSSF
+2023-0007,Buxton United,Samuel Johnson,45,1,normal,RSSSF
+2023-0009,Ann's Grove United,Shemar Beckles,80,,normal,RSSSF
+2023-0009,Fruta Conquerors,Neron Barrow,77,,normal,RSSSF
+2023-0009,Fruta Conquerors,Samuel Garnett,86,,normal,RSSSF
+2023-0010,Guyana Police Force,Ronaldo Dover,18,,normal,RSSSF
+2023-0010,Guyana Police Force,Nicholas McArthur,20,,normal,RSSSF
+2023-0010,Guyana Police Force,Nicholas McArthur,33,,normal,RSSSF
+2023-0010,Guyana Police Force,Nicholas McArthur,39,,normal,RSSSF
+2023-0010,Guyana Police Force,Nicholas McArthur,41,,normal,RSSSF
+2023-0010,Guyana Police Force,Keswin Fraser,57,,normal,RSSSF
+2023-0010,Guyana Police Force,Ravi Coates,84,,normal,RSSSF
+2023-0011,Ann's Grove United,Kevon Barry,20,,normal,RSSSF
+2023-0011,Buxton United,Samuel Johnson,55,,normal,RSSSF
+2023-0012,Guyana Defence Force,Delon Fraser,69,,normal,RSSSF
+2023-0012,Guyana Defence Force,Ryan Hackett,75,,normal,RSSSF
+2023-0013,Fruta Conquerors,Jermaine Padmore,59,,normal,RSSSF
+2023-0013,Fruta Conquerors,Neron Barrow,74,,normal,RSSSF
+2023-0014,Western Tigers (Guiana),Randolph Wagner,4,,normal,RSSSF
+2023-0014,Western Tigers (Guiana),Hubert Pedro,67,,normal,RSSSF
+2023-0014,Western Tigers (Guiana),La Vaughan Enniss,87,,normal,RSSSF
+2023-0014,Victoria Kings,Travis Eversley,23,,normal,RSSSF
+2023-0015,Guyana Police Force,Nicholas McArthur,38,,normal,RSSSF
+2023-0015,Guyana Police Force,Nicholas McArthur,40,,normal,RSSSF
+2023-0015,Guyana Police Force,Nicholas McArthur,43,,normal,RSSSF
+2023-0015,Guyana Police Force,Nicholas McArthur,54,,normal,RSSSF
+2023-0015,Guyana Police Force,Dorwin George,61,,normal,RSSSF
+2023-0015,Guyana Police Force,Dorwin George,67,,normal,RSSSF
+2023-0015,Guyana Police Force,Dorwin George,85,,normal,RSSSF
+2023-0015,Guyana Police Force,Keswin Fraser,64,,normal,RSSSF
+2023-0015,Guyana Police Force,Adrian Aaron,90,,normal,RSSSF
+2023-0016,Buxton United,Dean Daniels,45,2,normal,RSSSF
+2023-0017,Den Amstel,Tyrek Grant,16,,normal,RSSSF
+2023-0017,Den Amstel,Tyrek Grant,77,,normal,RSSSF
+2023-0017,Den Amstel,Keanu Laurence,73,,normal,RSSSF
+2023-0017,Ann's Grove United,Alden Lawrence,81,,normal,RSSSF
+2023-0017,Ann's Grove United,Ryan Seals,83,,normal,RSSSF
+2023-0021,Fruta Conquerors,Dennis Edwards,53,,normal,RSSSF
+2023-0021,Victoria Kings,Inceford Charles,20,,normal,RSSSF
+2023-0021,Victoria Kings,Kevin Williams,34,,normal,RSSSF

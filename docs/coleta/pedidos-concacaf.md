@@ -1069,3 +1069,43 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    achados, todos esperados (29 edições só com o campeão; 2005, 2006 e 2023 com o 3º lugar no mesmo dia da final ou depois
    dela; clubes de 2005 e 2006 fora da classificação de campeão e vice); nenhum clube com dois jogos no mesmo dia.
 8. **Próxima competição:** Guiana (`guy-1`), com o escopo antes.
+
+## Recado de fim de coleta — guy-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Guianense (`guy-1`), 22 edições, uma por título do "National Championship" da lista de
+   campeões da RSSSF (`guyanachamp.html`), de 1977/78 a 2025: Champions of Champions, Carib League, NBIC, National Football
+   League / Super League / Premier League e Elite League. 1.036 jogos, 45 clubes, 3.548 gols (469 com autor), sem cartões.
+   Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em `data/cache/ogol-guy-1/`). Campeão batendo com a lista
+   em todas as edições (Alpha United 5; Santos, Fruta Conquerors e GDF 3); tabelas conferidas com os jogos, nenhuma
+   divergente (a acumulada de 2015/16, sem os playoffs, fica fora).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Guianense (guy-1), 22 edições`).
+3. **Teste de carga:** `guy-1: 22 edições, 1036 jogos, 45 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/guy-1/pacote/`;
+   - **país novo: Guiana (`GUY`)**, em `paises.csv`; **baixar a bandeira** (não há bandeira da Guiana em
+     `painel/bandeiras/`);
+   - escudos: 18 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 4 edições sem jogos (1977/78, 1990, 1996, 1997: só o campeão) e 5 com parte dos jogos (1991/92, 1994/95, 1995/96, 2000/01,
+     2012);
+   - 2013/14: empate decidido nos pênaltis com ponto extra ao vencedor: `ajuste_pontos` na classificação (como em Honduras
+     1974, HON1-005);
+   - vitórias sem placar ("bt"/"lt"): `resultado_especial` = `wo` sem gols, como no `sur-1`.
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 22 títulos da lista; as ligas regionais ficam de
+   fora; 1996 e 1997 só com o campeão (as páginas da Carib Brewery League desses anos são das seleções regionais); 1998 = o
+   NBIC de 1998/99 (final em 24/01/1999); sem os classificatórios (2000/01, 2009/10, 2012, 2012/13) e sem os playoffs de
+   acesso; 2015/16 com o Genesis e o Finale como fases e o Championship Playoff decidindo; 2016/17 só a fase de liga (o
+   "League Leaders Tournament" e o "Big Four" não valiam o título). Identidades pelas tabelas: Conquerors = Fruta
+   Conquerors, GDF = Guyana Defence Force, Police = Guyana Police Force, Bakewell Topp XX = Topp XX, Real Victoria Kings =
+   Victoria Kings; dois Beacons (YSM Beacons de Bartica e Beacon FC de Georgetown, pelo que a página diz de cada ano).
+   Homônimos com o país: Arsenal, Botafogo, Santos e Western Tigers (Guiana).
+6. **O que não deu para coletar:** os jogos de 1977/78, 1990, 1996 e 1997; a 1ª fase completa de 1991/92, 1994/95 e 1995/96;
+   parte dos jogos de 2000/01 e 2012; artilheiros; hora, estádio e cartões. Fonte que resolveria: Stabroek News / Kaieteur
+   News da época ou a GFF.
+7. **Onde a revisão deve olhar primeiro:** os dois Beacons (1992 a 2000/01), 1996 e 1997 (campeões da lista sem a página do
+   torneio), 1998 (o título é o NBIC de 1998/99), 2013/14 (pontos dos pênaltis). Varreduras do revisor (`varredura.py` e
+   `datas_repetidas.py`, numa cópia do banco): 13 achados, e um virou conserto (datas "[Oct ?]" e "[Jul ?]" herdavam a data
+   de cima: 2 clubes com dois jogos no mesmo dia); o resto é esperado (edições só com o campeão ou com parte dos jogos;
+   2009/10 com o 3º lugar no dia da final).
+8. **Próxima competição:** São Cristóvão e Névis (`skn-1`), com o escopo antes.

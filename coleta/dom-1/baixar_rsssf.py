@@ -1,4 +1,4 @@
-"""Baixa as páginas da RSSSF da 1ª divisão da Nicarágua para data/coleta/dom-1/rsssf/: a lista de campeões
+"""Baixa as páginas da RSSSF da 1ª divisão da República Dominicana para data/coleta/dom-1/rsssf/: a lista de campeões
 (domrepchamp.html) e as páginas de temporada que ela liga (domrep*.html).
 
 Uso: python coleta/dom-1/baixar_rsssf.py

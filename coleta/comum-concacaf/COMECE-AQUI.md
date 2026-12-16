@@ -57,7 +57,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `tri-1` Trinidad e Tobago | 113 (Port of Spain FL 1908–1973, National League 1974–2025/26) | 2.577 | 53 | 7c84c702 (no GitHub) | não |
 | `sur-1` Surinamês | 89 (1923/24–2025/26) | 4.874 | 103 | bad78986 (no GitHub) | não |
 | `nca-1` Nicaraguense | 94 (1933–2026 Clausura) | 4.678 | 48 | ecc107eb (16/12) | não |
-| `dom-1` Dominicano | 48 (Nacional 1970–2000/01, 2005–2006; Liga Mayor 2001/02–2014; LDF 2015–2025/26) | 1.623 | 45 | sem commit (16/12, espera o ok) | não |
+| `dom-1` Dominicano | 48 (Nacional 1970–2000/01, 2005–2006; Liga Mayor 2001/02–2014; LDF 2015–2025/26) | 1.623 | 45 | da9789de (16/12) | não |
+| `guy-1` Guianense | 22 (1977/78–2025: Champions of Champions, Carib League, NBIC, NFL, Elite League) | 1.036 | 45 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -92,8 +93,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 12 | Trinidad e Tobago (104) | `tri-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 13 | Suriname (128) | `sur-1` | pronto, no GitHub (falta o agente 1 carregar) |
 | 14 | Nicarágua (132) | `nca-1` | no GitHub ecc107eb (16/12) |
-| 15 | República Dominicana (136) | `dom-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
-| 16 | Guiana (140) | `guy-1` | |
+| 15 | República Dominicana (136) | `dom-1` | no GitHub da9789de (16/12) |
+| 16 | Guiana (140) | `guy-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | |
 | 18 | Porto Rico (155) | `pur-1` | |
 | 19 | Cuba (162) | `cub-1` | |
@@ -134,9 +135,12 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    2026, 94 edições), no GitHub ecc107eb (16/12); o Apertura 2026 (`nica2027.html`) entra depois da final. Recado de fim de coleta no fim
    de `docs/coleta/pedidos-concacaf.md`.
    **República Dominicana (`dom-1`):** pronta em 16/12 (escopo A aprovado nesse dia: o Campeonato Nacional de 1970 a 2000/01
-   e de 2005 e 2006, a Liga Mayor de 2001/02 a 2014 e a LDF de 2015 a 2025/26, 48 edições), sem commit; a 2026/27
+   e de 2005 e 2006, a Liga Mayor de 2001/02 a 2014 e a LDF de 2015 a 2025/26, 48 edições), no GitHub da9789de (16/12); a 2026/27
    (`domrep2027.html`) entra depois da final. Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
-   **Próxima pelo ranking: Guiana (`guy-1`)**, com o escopo antes; depois São Cristóvão e Névis...
+   **Guiana (`guy-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 22 títulos da lista da RSSSF, 1977/78 a 2025),
+   sem commit; a 2026/27 (`guyana2027.html`) entra depois da final. Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: São Cristóvão e Névis (`skn-1`)**, com o escopo antes;
+   depois Porto Rico...
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -539,6 +543,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45; regionais, como a Liga Capitalina da Guatemala, embora
   a tradição às vezes os conte), 1947 (parou depois de duas rodadas) e a Copa Pilsener 1998/99. O Clausura 2023 (cancelado
   depois da tragédia no Cuscatlán) entra sem campeão.
+- **Guiana (16/12, opção A, escolhida pelo Guilherme):** os 22 títulos do "National Championship" da lista da RSSSF
+  (`guyanachamp.html`), uma edição por título: Champions of Champions (1977/78, 1990, 1991/92, 1992), Carib League (1994/95
+  a 1997; 1996 e 1997 só com o campeão, porque as páginas são da liga das seleções regionais), NBIC (1998 = o torneio de
+  1998/99), NFL / Super League / Premier League (2000/01 a 2013/14, sem os classificatórios) e Elite League (2015/16 a 2025;
+  2015/16 com o Genesis e o Finale como fases e o Championship Playoff; 2016/17 só a fase de liga; sem os playoffs de
+  acesso). As ligas regionais ficam de fora. Identidades pelas tabelas: Conquerors = Fruta Conquerors, GDF = Guyana Defence
+  Force, Police = Guyana Police Force, Bakewell Topp XX = Topp XX; dois Beacons (YSM Beacons de Bartica e Beacon FC de
+  Georgetown). Homônimos com o país: Arsenal, Botafogo, Santos e Western Tigers (Guiana).
 - **República Dominicana (16/12, opção A, escolhida pelo Guilherme):** uma edição por título da lista de campeões da
   RSSSF (`domrepchamp.html`): o Campeonato Nacional de 1970 a 2000/01 (só o campeão; os anos "not known" e o "no
   competition" de 1996 sem edição), a Liga Mayor de 2001/02 a 2014, o Campeonato Nacional de 2005 e 2006 (o mais alto nos
