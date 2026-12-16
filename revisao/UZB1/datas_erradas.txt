@@ -1,0 +1,91 @@
+# Revisão UZB1 (16/12/2026): datas do pacote a corrigir (de datas3.py, comparar_tm.py e comparar_ru.py)
+# A) 74 jogos com a data do ogol contra a RSSSF e o transfermarkt (iguais entre si; em 2020 também a Wikipédia ru): usar a data da RSSSF
+2010 PACOTE contra RSSSF e tm | 2010-08-28 Neftchi Fergana 3-2 Dinamo Samarqand | tm 2010-08-26 | RSSSF 2010-08-26 | fonte ogol 
+2010 PACOTE contra RSSSF e tm | 2010-08-28 Andijon 2-1 Qizilqum | tm 2010-08-26 | RSSSF 2010-08-26 | fonte ogol 
+2010 PACOTE contra RSSSF e tm | 2010-08-28 Bunyodkor 2-0 Navbahor Namangan | tm 2010-08-26 | RSSSF 2010-08-26 | fonte ogol 
+2010 PACOTE contra RSSSF e tm | 2010-08-28 Nasaf 4-0 OKMK | tm 2010-08-26 | RSSSF 2010-08-26 | fonte ogol 
+2016 PACOTE contra RSSSF e tm | 2016-11-26 Bunyodkor 0-1 Lokomotiv Tashkent | tm 2016-11-23 | RSSSF 2016-11-23 | fonte ogol 
+2017 PACOTE contra RSSSF e tm | 2017-05-23 Lokomotiv Tashkent 2-0 Qizilqum | tm 2017-05-13 | RSSSF 2017-05-13 | fonte ogol 
+2017 PACOTE contra RSSSF e tm | 2017-06-30 Dinamo Samarqand 0-0 Mash'al Mubarek | tm 2017-06-25 | RSSSF 2017-06-25 | fonte ogol 
+2017 as três diferentes | 2017-12-04 Lokomotiv Tashkent 3-2 Bunyodkor | tm 2017-11-26 | RSSSF 2017-11-25 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-03-10 Qizilqum 0-2 Kokand 1912 | tm 2018-03-08 | RSSSF 2018-03-08 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-03-10 OKMK 1-2 Navbahor Namangan | tm 2018-03-08 | RSSSF 2018-03-08 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-04-28 Nasaf 1-2 Sogdiana Jizzakh | tm 2018-04-30 | RSSSF 2018-04-30 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-12 Kokand 1912 1-1 Neftchi Fergana | tm 2018-05-10 | RSSSF 2018-05-10 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-12 Metallurg Bekabad 0-1 OKMK | tm 2018-05-10 | RSSSF 2018-05-10 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-19 Nasaf 2-0 Neftchi Fergana | tm 2018-05-14 | RSSSF 2018-05-14 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-19 Navbahor Namangan 3-0 Metallurg Bekabad | tm 2018-05-15 | RSSSF 2018-05-15 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-19 OKMK 1-2 Bunyodkor | tm 2018-05-15 | RSSSF 2018-05-15 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-19 Sogdiana Jizzakh 0-1 Pakhtakor | tm 2018-05-15 | RSSSF 2018-05-15 | fonte ogol 
+2018 PACOTE contra RSSSF e tm | 2018-05-30 OKMK 0-0 Nasaf | tm 2018-04-26 | RSSSF 2018-04-26 | fonte ogol 
+2019 PACOTE contra RSSSF e tm | 2019-09-22 Dinamo Samarqand 0-1 Andijon | tm 2019-09-20 | RSSSF 2019-09-20 | fonte ogol 
+2019 PACOTE contra RSSSF e tm | 2019-09-22 Surkhon Termez 1-0 OKMK | tm 2019-09-20 | RSSSF 2019-09-20 | fonte ogol 
+2019 PACOTE contra RSSSF e tm | 2019-09-22 Kokand 1912 1-1 Lokomotiv Tashkent | tm 2019-09-20 | RSSSF 2019-09-20 | fonte ogol 
+2019 PACOTE contra RSSSF e tm | 2019-11-22 Surkhon Termez 1-0 Sogdiana Jizzakh | tm 2019-11-24 | RSSSF 2019-11-24 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-02-27 Mash'al Mubarek 3-0 Sogdiana Jizzakh | tm 2020-02-29 | RSSSF 2020-02-29 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-02-27 OKMK 1-1 Metallurg Bekabad | tm 2020-02-29 | RSSSF 2020-02-29 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-02-27 Surkhon Termez 1-3 Bunyodkor | tm 2020-03-01 | RSSSF 2020-03-01 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-02-27 Qizilqum 1-3 Nasaf | tm 2020-03-01 | RSSSF 2020-03-01 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-05 Bunyodkor 1-0 Mash'al Mubarek | tm 2020-03-07 | RSSSF 2020-03-07 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-05 Qizilqum 1-2 Surkhon Termez | tm 2020-03-07 | RSSSF 2020-03-07 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-05 Sogdiana Jizzakh 1-1 OKMK | tm 2020-03-07 | RSSSF 2020-03-07 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-05 Nasaf 2-1 Andijon | tm 2020-03-08 | RSSSF 2020-03-08 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-05 Pakhtakor 3-0 Bukhara | tm 2020-03-08 | RSSSF 2020-03-08 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-12 Kokand 1912 2-1 Sogdiana Jizzakh | tm 2020-03-14 | RSSSF 2020-03-14 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-12 Mash'al Mubarek 1-1 Qizilqum | tm 2020-03-14 | RSSSF 2020-03-14 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-12 Pakhtakor 4-1 Metallurg Bekabad | tm 2020-03-14 | RSSSF 2020-03-14 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-12 Andijon 0-0 Navbahor Namangan | tm 2020-03-15 | RSSSF 2020-03-15 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-03-12 Lokomotiv Tashkent 3-0 Bukhara | tm 2020-03-15 | RSSSF 2020-03-15 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Bunyodkor 1-0 Kokand 1912 | tm 2020-06-13 | RSSSF 2020-06-13 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Qizilqum 0-1 OKMK | tm 2020-06-13 | RSSSF 2020-06-13 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Sogdiana Jizzakh 1-0 Pakhtakor | tm 2020-06-14 | RSSSF 2020-06-14 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Nasaf 2-2 Navbahor Namangan | tm 2020-06-14 | RSSSF 2020-06-14 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Surkhon Termez 2-2 Mash'al Mubarek | tm 2020-06-15 | RSSSF 2020-06-15 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Bukhara 2-2 Andijon | tm 2020-06-15 | RSSSF 2020-06-15 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-11 Lokomotiv Tashkent 0-3 Metallurg Bekabad | tm 2020-06-15 | RSSSF 2020-06-15 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-18 Lokomotiv Tashkent 1-2 Sogdiana Jizzakh | tm 2020-06-20 | RSSSF 2020-06-20 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-18 Navbahor Namangan 2-0 Bukhara | tm 2020-06-20 | RSSSF 2020-06-20 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-18 OKMK 1-0 Surkhon Termez | tm 2020-06-20 | RSSSF 2020-06-20 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-18 Andijon 0-2 Metallurg Bekabad | tm 2020-06-21 | RSSSF 2020-06-21 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-18 Mash'al Mubarek 0-0 Nasaf | tm 2020-06-21 | RSSSF 2020-06-21 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-25 OKMK 1-0 Mash'al Mubarek | tm 2020-06-27 | RSSSF 2020-06-27 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-06-25 Metallurg Bekabad 1-3 Navbahor Namangan | tm 2020-06-27 | RSSSF 2020-06-27 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-07-13 Bukhara 1-1 Bunyodkor | tm 2020-08-14 | RSSSF 2020-08-14 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-08-17 Surkhon Termez 1-1 Navbahor Namangan | tm 2020-08-19 | RSSSF 2020-08-19 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-08-20 Navbahor Namangan 0-1 Mash'al Mubarek | tm 2020-08-22 | RSSSF 2020-08-22 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-08-20 Bukhara 1-0 Surkhon Termez | tm 2020-08-22 | RSSSF 2020-08-22 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-08-20 Metallurg Bekabad 1-2 Qizilqum | tm 2020-08-22 | RSSSF 2020-08-22 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-10 Navbahor Namangan 1-1 Pakhtakor | tm 2020-09-01 | RSSSF 2020-09-01 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-10 Metallurg Bekabad 1-0 OKMK | tm 2020-09-12 | RSSSF 2020-09-12 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-10 Bunyodkor 2-1 Surkhon Termez | tm 2020-09-12 | RSSSF 2020-09-12 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-15 Bukhara 0-4 Pakhtakor | tm 2020-09-05 | RSSSF 2020-09-05 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-15 Surkhon Termez 0-0 Qizilqum | tm 2020-09-17 | RSSSF 2020-09-17 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-15 OKMK 1-1 Sogdiana Jizzakh | tm 2020-09-17 | RSSSF 2020-09-17 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-21 Metallurg Bekabad 0-3 Pakhtakor | tm 2020-09-08 | RSSSF 2020-09-08 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-09-26 Pakhtakor 2-0 Sogdiana Jizzakh | tm 2020-10-21 | RSSSF 2020-10-21 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-10-02 Metallurg Bekabad 1-1 Andijon | tm 2020-09-30 | RSSSF 2020-09-30 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-10-02 Bunyodkor 3-2 Pakhtakor | tm 2020-11-05 | RSSSF 2020-11-05 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-10-22 Surkhon Termez 0-6 Pakhtakor | tm 2020-10-24 | RSSSF 2020-10-24 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-10-22 Sogdiana Jizzakh 1-0 Navbahor Namangan | tm 2020-10-24 | RSSSF 2020-10-24 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-10-27 Bukhara 2-5 Sogdiana Jizzakh | tm 2020-10-29 | RSSSF 2020-10-29 | fonte ogol 
+2020 PACOTE contra RSSSF e tm | 2020-11-02 Nasaf 1-0 Kokand 1912 | tm 2020-10-31 | RSSSF 2020-10-31 | fonte ogol 
+2024 PACOTE contra RSSSF e tm | 2024-10-16 Pakhtakor 4-2 Dinamo Samarqand | tm 2024-10-06 | RSSSF 2024-10-06 | fonte ogol 
+2025 PACOTE contra RSSSF e tm | 2025-04-25 Dinamo Samarqand 0-2 Neftchi Fergana | tm 2025-07-02 | RSSSF 2025-07-02 | fonte ogol 
+2025 PACOTE contra RSSSF e tm | 2025-09-19 Andijon 2-2 Sogdiana Jizzakh | tm 2025-09-21 | RSSSF 2025-09-21 | fonte ogol 
+2025 PACOTE contra RSSSF e tm | 2025-09-19 Qizilqum 0-1 Nasaf | tm 2025-09-21 | RSSSF 2025-09-21 | fonte ogol 
+2025 PACOTE contra RSSSF e tm | 2025-12-30 Khorazm 2-0 Neftchi Fergana | tm 2025-11-30 | RSSSF 2025-11-30 | fonte ogol 
+
+# B) 7 jogos de 2015 (rodada de 15-16/08): a coleta pôs a data da RSSSF ("dia seguinte"), mas o ogol, o transfermarkt e a Wikipédia ru dão a outra: voltar à data do ogol
+2015 pacote = RSSSF, tm diferente | 2015-08-15 Kokand 1912 1-3 Nasaf | tm 2015-08-16 | RSSSF 2015-08-15 | fonte ogol | ogol 2015-08-16
+2015 pacote = RSSSF, tm diferente | 2015-08-15 Shurtan Guzar 0-0 Bunyodkor | tm 2015-08-16 | RSSSF 2015-08-15 | fonte ogol | ogol 2015-08-16
+2015 pacote = RSSSF, tm diferente | 2015-08-15 Bukhara 0-2 Pakhtakor | tm 2015-08-16 | RSSSF 2015-08-15 | fonte ogol | ogol 2015-08-16
+2015 pacote = RSSSF, tm diferente | 2015-08-16 Andijon 2-4 OKMK | tm 2015-08-15 | RSSSF 2015-08-16 | fonte ogol | ogol 2015-08-15
+2015 pacote = RSSSF, tm diferente | 2015-08-16 Navbahor Namangan 1-0 Neftchi Fergana | tm 2015-08-15 | RSSSF 2015-08-16 | fonte ogol | ogol 2015-08-15
+2015 pacote = RSSSF, tm diferente | 2015-08-16 Mash'al Mubarek 1-1 Metallurg Bekabad | tm 2015-08-15 | RSSSF 2015-08-16 | fonte ogol | ogol 2015-08-15
+2015 pacote = RSSSF, tm diferente | 2015-08-16 Qizilqum 1-0 Dinamo Samarqand | tm 2015-08-15 | RSSSF 2015-08-16 | fonte ogol | ogol 2015-08-15
+
+# C) 4 jogos (2 pares): o ogol inverte o mando nos dois turnos e a coleta trocou os placares em vez do mando; as datas ficaram trocadas entre os dois jogos do par (transfermarkt; em 2019 também RSSSF e Wikipédia ru)
+2019 PACOTE contra RSSSF e tm | 2019-05-18 Kokand 1912 1-0 Nasaf | tm 2019-08-27 | RSSSF 2019-08-27 | fonte ogol 
+2019 PACOTE contra RSSSF e tm | 2019-08-27 Nasaf 2-0 Kokand 1912 | tm 2019-05-18 | RSSSF 2019-05-18 | fonte ogol 
+2011 2011-10-22 Bunyodkor 3-1 Metallurg Bekabad ogol | DATA tm 2011-03-20 (+216) | placar da Wikipédia (3-1; o ogol dá 1-2): a tabela da RSSSF fecha com ele
+2011 2011-03-20 Metallurg Bekabad 2-1 Bunyodkor ogol | DATA tm 2011-10-23 (-217) | placar da Wikipédia (2-1; o ogol dá 3-1): a tabela da RSSSF fecha com ele

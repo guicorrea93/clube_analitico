@@ -1,0 +1,14 @@
+jogos lidos na Wikipédia en: 114
+{'sem par (±1 dia)': 10, 'casados': 104, 'data igual': 104, 'placar igual': 103, 'mando trocado': 3, 'placar diferente': 1}
+nomes sem mapa: []
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Bayamon FC | Quintana FC | (4, 0) | [('2013', '2013-04-05', 'Bayamón FC', '4', '0'), ('2013', '2013-06-28', 'Academia Quintana', '0', '2'), ('2013', '2013-09-22', 'Academia Quintana', '1', '2')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Sevilla FC | Alianza Indios Yaguez | (5, 0) | [('2013', '2013-04-06', 'Sevilla FC (Porto Rico)', '5', '0'), ('2013', '2013-06-29', 'Alianza Indios-Yagüez', '1', '5')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Atléticos de Levittown FC | Leones de Maunabo | (4, 1) | [('2013', '2013-04-13', 'Atléticos de Levittown', '4', '1'), ('2013', '2013-07-13', 'Leones de Maunabo', '3', '0')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Sevilla FC | Quintana FC | (2, 2) | [('2013', '2013-04-13', 'Sevilla FC (Porto Rico)', '2', '2'), ('2013', '2013-07-14', 'Academia Quintana', '1', '3')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Universitarios FC | Alianza Indios Yaguez | (1, 1) | [('2013', '2013-04-14', 'Universitarios FC', '1', '1'), ('2013', '2013-07-13', 'Alianza Indios-Yagüez', '0', '3')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Criollos de Caguas FC | Guayama FC | (3, 0) | [('2013', '2013-04-14', 'Criollos de Caguas', '3', '0'), ('2013', '2013-07-12', 'Guayama FC', '1', '1')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Criollos de Caguas FC | Leones de Maunabo | None | [('2013', '2013-04-28', 'Leones de Maunabo', '0', '4'), ('2013', '2013-08-14', 'Criollos de Caguas', '3', '2')]
+sem par | en_2013_Liga_Nacional_de_Fútbol_de_Puerto_Rico.json | 2013-04-20 | Quintana FC | Guayama FC | None | [('2013', '2013-04-28', 'Academia Quintana', '6', '4'), ('2013', '2013-08-03', 'Guayama FC', '5', '2'), ('2013', '2013-09-16', 'Academia Quintana', '3', '0')]
+sem par | en_2024_25_Liga_Puerto_Rico_Pro_season.json | 2025-11-19 | Academia Quintana | Metropolitan FA | (0, 3) | [('2024', '2024-11-09', 'Academia Quintana', '3', '1'), ('2024', '2024-12-15', 'Academia Quintana', '2', '1'), ('2025', '2025-04-05', 'Academia Quintana', '2', '2')]
+sem par | en_2025_26_Liga_Puerto_Rico_Pro_season.json | 2026-11-04 | Academia Quintana | Ponce FC | (2, 0) | [('2025 Apertura', '2025-10-11', 'Academia Quintana', '2', '2'), ('2026 Clausura', '2026-02-22', 'Ponce FC', '0', '0'), ('2026 Clausura', '2026-04-25', 'Academia Quintana', '3', '0')]
+placar | en_2026_27_Liga_Puerto_Rico_Pro_season.json | 2026 Apertura | 2026-10-28 | Caguas Sporting FC | Academia Quintana | pacote 5-0 | wiki 2-3 | awd | decidido fora de campo; awarded 5-0, originally 2-3

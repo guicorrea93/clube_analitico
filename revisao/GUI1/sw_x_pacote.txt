@@ -1,0 +1,197 @@
+{'sw': 1346, 'casados': 1321, 'placar_igual': 1315, 'data_igual': 1236, 'data_longe': 25, 'mando_inv': 35, 'data_dif': 85, 'placar_dif': 4, 'pacote_sem_placar': 2}
+   2013/14 {'sw': 103, 'casados': 100, 'placar_igual': 100, 'data_igual': 87}
+   2014/15 {'sw': 106, 'casados': 106, 'placar_igual': 105, 'data_igual': 101}
+   2015/16 {'sw': 104, 'casados': 102, 'placar_igual': 102, 'data_igual': 93}
+   2016/17 {'sw': 103, 'casados': 97, 'placar_igual': 96, 'data_igual': 85}
+   2017/18 {'sw': 105, 'casados': 105, 'placar_igual': 104, 'data_igual': 94}
+   2018/19 {'sw': 105, 'casados': 103, 'placar_igual': 101, 'data_igual': 86}
+   2019/20 {'sw': 94, 'casados': 93, 'placar_igual': 93, 'data_igual': 89}
+   2020/21 {'sw': 104, 'casados': 101, 'placar_igual': 101, 'data_igual': 95}
+   2021/22 {'sw': 105, 'casados': 104, 'placar_igual': 104, 'data_igual': 99}
+   2022/23 {'sw': 104, 'casados': 97, 'placar_igual': 97, 'data_igual': 96}
+   2023/24 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 104}
+   2024/25 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 103}
+   2025/26 {'sw': 104, 'casados': 104, 'placar_igual': 103, 'data_igual': 104}
+('2013/14', 'DATA') 13
+('2013/14', 'DATA LONGE (>4 d)') 3
+('2013/14', 'MANDO INVERTIDO') 2
+('2014/15', 'DATA') 5
+('2014/15', 'PLACAR') 1
+('2015/16', 'DATA') 9
+('2015/16', 'DATA LONGE (>4 d)') 2
+('2015/16', 'MANDO INVERTIDO') 1
+('2016/17', 'DATA') 12
+('2016/17', 'DATA LONGE (>4 d)') 6
+('2016/17', 'MANDO INVERTIDO') 2
+('2016/17', 'PACOTE SEM PLACAR') 1
+('2017/18', 'DATA') 11
+('2017/18', 'MANDO INVERTIDO') 1
+('2017/18', 'PLACAR') 1
+('2018/19', 'DATA') 17
+('2018/19', 'DATA LONGE (>4 d)') 2
+('2018/19', 'MANDO INVERTIDO') 26
+('2018/19', 'PLACAR') 2
+('2019/20', 'DATA') 4
+('2019/20', 'DATA LONGE (>4 d)') 1
+('2019/20', 'MANDO INVERTIDO') 2
+('2020/21', 'DATA') 6
+('2020/21', 'DATA LONGE (>4 d)') 3
+('2020/21', 'MANDO INVERTIDO') 1
+('2021/22', 'DATA') 5
+('2021/22', 'DATA LONGE (>4 d)') 1
+('2022/23', 'DATA') 1
+('2022/23', 'DATA LONGE (>4 d)') 7
+('2023/24', 'DATA') 1
+('2024/25', 'DATA') 1
+('2025/26', 'PACOTE SEM PLACAR') 1
+2013/14 | DATA LONGE (>4 d) | 2014-07-19 | Atlético Coléah | Ashanti GB | (2, 3) | Round 21 | pacote: [('2013-12-29', 'Ashanti GB', '1', '2'), ('2014-07-26', 'Atlético Coléah', '2', '3')]
+2013/14 | DATA LONGE (>4 d) | 2014-07-18 | FC Séquence | Espoir de Labé | (0, 0) | Round 21 | pacote: [('2013-12-29', 'Espoir de Labé', '0', '1'), ('2014-07-26', 'FC Séquence', '0', '0')]
+2013/14 | MANDO INVERTIDO | 2014-06-29 | Fello Star | Atlético Coléah | (1, 1) | Round 19 | pacote 2014-06-29 Atlético Coléah 1-1 Fello Star  RSSSF
+2013/14 | DATA | 2014-06-14 | AS Baté Nafadji | Horoya AC | (3, 0) | Round 17 | pacote 2014-06-15 (RSSSF)
+2013/14 | DATA | 2014-06-08 | Soumba FC | Santoba FC | (2, 1) | Round 16 | pacote 2014-06-09 (RSSSF)
+2013/14 | DATA | 2014-05-25 | AS Kaloum Star | CI Kamsar | (2, 0) | Round 15 | pacote 2014-05-26 (RSSSF)
+2013/14 | DATA | 2014-05-16 | FC Séquence | Fello Star | (2, 0) | Round 14 | pacote 2014-05-19 (RSSSF)
+2013/14 | DATA | 2014-05-13 | FC Séquence | Satellite FC de Conakry | (1, 0) | Round 15 | pacote 2014-05-14 (RSSSF)
+2013/14 | DATA | 2014-05-11 | CI Kamsar | Espoir de Labé | (1, 2) | Round 13 | pacote 2014-05-14 (RSSSF)
+2013/14 | DATA | 2014-05-09 | AS Kaloum Star | Espoir de Labé | (5, 0) | Round 16 | pacote 2014-05-10 (RSSSF)
+2013/14 | DATA | 2014-05-03 | Espoir de Labé | Horoya AC | (0, 1) | Round 9 | pacote 2014-05-02 (RSSSF)
+2013/14 | MANDO INVERTIDO | 2014-03-09 | Espoir de Labé | Soumba FC | (1, 4) | Round 11 | pacote 2014-03-09 Soumba FC 4-1 Espoir de Labé  RSSSF
+2013/14 | DATA | 2014-03-08 | AS Baté Nafadji | AS Kaloum Star | (1, 3) | Round 11 | pacote 2014-03-09 (RSSSF)
+2013/14 | DATA | 2014-02-22 | Atlético Coléah | Santoba FC | (1, 1) | Round 10 | pacote 2014-02-23 (RSSSF)
+2013/14 | DATA | 2014-02-20 | Soumba FC | Horoya AC | (1, 0) | Round 8 | pacote 2014-02-19 (RSSSF)
+2013/14 | DATA LONGE (>4 d) | 2014-02-14 | FC Séquence | Horoya AC | (1, 2) | Round 1 | pacote: [('2014-03-14', 'FC Séquence', '1', '2'), ('2014-07-31', 'Horoya AC', '3', '0')]
+2013/14 | DATA | 2014-02-09 | Fello Star | Santoba FC | (2, 0) | Round 8 | pacote 2014-02-10 (RSSSF)
+2013/14 | DATA | 2014-02-05 | Atlético Coléah | AS Baté Nafadji | (0, 0) | Round 8 | pacote 2014-02-06 (RSSSF)
+2014/15 | DATA | 2015-07-26 | Soumba FC | AS Kaloum Star | (0, 1) | Round 20 | pacote 2015-07-28 (RSSSF)
+2014/15 | DATA | 2015-05-28 | Hafia FC | Fello Star | (2, 0) | Round 15 | pacote 2015-05-31 (RSSSF)
+2014/15 | PLACAR | 2015-05-21 | AS Kaloum Star | CI Kamsar | (1, 0) | Round 12 | pacote 2015-05-24 AS Kaloum Star 2-0 CI Kamsar  RSSSF 
+2014/15 | DATA | 2015-05-21 | AS Kaloum Star | CI Kamsar | (1, 0) | Round 12 | pacote 2015-05-24 (RSSSF)
+2014/15 | DATA | 2015-05-03 | Ashanti GB | Horoya AC | (0, 3) | Round 12 | pacote 2015-05-04 (RSSSF)
+2014/15 | DATA | 2015-02-28 | Santoba FC | Atlético Coléah | (2, 1) | Round 8 | pacote 2015-03-02 (RSSSF)
+2015/16 | DATA | 2016-07-23 | CI Kamsar | Hafia FC | (0, 0) | Round 22 | pacote 2016-07-26 (RSSSF)
+2015/16 | DATA | 2016-07-23 | Satellite FC de Conakry | Fello Star | (0, 2) | Round 22 | pacote 2016-07-26 (RSSSF)
+2015/16 | MANDO INVERTIDO | 2016-07-15 | Horoya AC | Atlético Coléah | (2, 0) | Round 21 | pacote 2016-07-15 Atlético Coléah 0-2 Horoya AC  RSSSF
+2015/16 | DATA | 2016-07-01 | ASFAG | Gangan FC | (1, 0) | Round 19 | pacote 2016-06-30 (RSSSF)
+2015/16 | DATA | 2016-07-01 | Fello Star | Ashanti GB | (2, 1) | Round 19 | pacote 2016-06-30 (RSSSF)
+2015/16 | DATA | 2016-07-01 | Satellite FC de Conakry | Hafia FC | (0, 2) | Round 19 | pacote 2016-06-29 (RSSSF)
+2015/16 | DATA | 2016-07-01 | Soumba FC | Flamme Olympique | (3, 0) | Round 19 | pacote 2016-06-29 (RSSSF)
+2015/16 | DATA | 2016-05-22 | Ashanti GB | Soumba FC | (2, 1) | Round 14 | pacote 2016-05-23 (RSSSF)
+2015/16 | DATA LONGE (>4 d) | 2016-04-15 | Flamme Olympique | Hafia FC | (0, 0) | Round 11 | pacote: [('2016-05-17', 'Flamme Olympique', '0', '0'), ('2016-05-08', 'Hafia FC', '0', '0')]
+2015/16 | DATA | 2016-03-24 | Flamme Olympique | Horoya AC | (0, 1) | Round 9 | pacote 2016-03-28 (RSSSF)
+2015/16 | DATA LONGE (>4 d) | 2016-03-13 | Fello Star | Horoya AC | (1, 1) | Round 8 | pacote: [('2016-03-24', 'Fello Star', '1', '1'), ('2016-06-10', 'Horoya AC', '4', '0')]
+2015/16 | DATA | 2016-03-05 | ASFAG | Satellite FC de Conakry | (1, 1) | Round 7 | pacote 2016-03-06 (RSSSF)
+2016/17 | DATA LONGE (>4 d) | 2017-09-08 | Gangan FC | Atlético Coléah | (3, 2) | Round 26 | pacote: [('2016-12-17', 'Atlético Coléah', '0', '0'), ('2017-06-08', 'Gangan FC', '3', '2')]
+2016/17 | DATA LONGE (>4 d) | 2017-09-08 | Hafia FC | AS Kaloum Star | (1, 1) | Round 26 | pacote: [('2016-12-16', 'AS Kaloum Star', '0', '2'), ('2017-06-08', 'Hafia FC', '1', '1')]
+2016/17 | DATA LONGE (>4 d) | 2017-09-08 | Soumba FC | ASFAG | (0, 0) | Round 26 | pacote: [('2016-12-17', 'ASFAG', '3', '0'), ('2017-06-08', 'Soumba FC', '0', '0')]
+2016/17 | DATA | 2017-08-23 | Hafia FC | CI Kamsar | (1, 1) | Round 24 | pacote 2017-08-24 (RSSSF)
+2016/17 | DATA LONGE (>4 d) | 2017-06-20 | Fello Star | CI Kamsar | (2, 2) | Round 23 | pacote: [('2017-01-10', 'CI Kamsar', '3', '0'), ('2017-06-29', 'Fello Star', '2', '2')]
+2016/17 | DATA LONGE (>4 d) | 2017-06-20 | Horoya AC | Satellite FC de Conakry | (2, 0) | Round 19 | pacote: [('2017-02-04', 'Satellite FC de Conakry', '0', '1'), ('2017-08-05', 'Horoya AC', '2', '0')]
+2016/17 | DATA | 2017-06-20 | Soumba FC | Académie SOAR | (0, 1) | Round 23 | pacote 2017-06-23 (RSSSF)
+2016/17 | DATA | 2017-06-17 | Satellite FC de Conakry | Fello Star | (0, 1) | Round 22 | pacote 2017-06-18 (RSSSF)
+2016/17 | DATA | 2017-06-16 | CI Kamsar | Soumba FC | (1, 1) | Round 22 | pacote 2017-06-18 (RSSSF)
+2016/17 | DATA LONGE (>4 d) | 2017-06-16 | Gangan FC | AS Kaloum Star | (1, 0) | Round 22 | pacote: [('2017-01-15', 'AS Kaloum Star', '3', '2'), ('2017-06-23', 'Gangan FC', '1', '0')]
+2016/17 | DATA | 2017-06-16 | Académie SOAR | Hafia FC | (1, 3) | Round 22 | pacote 2017-06-18 (RSSSF)
+2016/17 | MANDO INVERTIDO | 2017-06-12 | Fello Star | AS Kaloum Star | (1, 1) | Round 21 | pacote 2017-06-12 AS Kaloum Star 1-1 Fello Star  RSSSF
+2016/17 | DATA | 2017-06-11 | FC Renaissance de Conakry | Ashanti GB | (1, 3) | Round 22 | pacote 2017-06-15 (RSSSF)
+2016/17 | DATA | 2017-06-08 | Académie SOAR | Ashanti GB | (0, 2) | Round 21 | pacote 2017-06-11 (RSSSF)
+2016/17 | DATA | 2017-06-07 | Satellite FC de Conakry | Hafia FC | (1, 4) | Round 21 | pacote 2017-06-11 (RSSSF)
+2016/17 | DATA | 2017-06-04 | Fello Star | Gangan FC | (1, 0) | Round 20 | pacote 2017-06-08 (RSSSF)
+2016/17 | PACOTE SEM PLACAR | 2017-05-26 | Gangan FC | CI Kamsar | (2, 2) | Round 18 | pacote 2017-05-27 abd abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 75' due to rain RSSSF
+2016/17 | DATA | 2017-05-26 | Gangan FC | CI Kamsar | (2, 2) | Round 18 | pacote 2017-05-27 (RSSSF)
+2016/17 | MANDO INVERTIDO | 2017-05-15 | Fello Star | Atlético Coléah | (1, 1) | Round 16 | pacote 2017-05-15 Atlético Coléah 1-1 Fello Star  RSSSF
+2016/17 | DATA | 2017-05-06 | Atlético Coléah | Ashanti GB | (0, 1) | Round 14 | pacote 2017-05-07 (RSSSF)
+2016/17 | DATA | 2017-04-20 | Horoya AC | FC Renaissance de Conakry | (3, 0) | Round 12 | pacote 2017-04-21 (RSSSF)
+2017/18 | DATA | 2018-06-06 | ASFAG | Fello Star | (1, 2) | Round 26 | pacote 2018-06-07 (RSSSF)
+2017/18 | DATA | 2018-06-06 | Hafia FC | Eléphant Coléah | (5, 0) | Round 26 | pacote 2018-06-07 (RSSSF)
+2017/18 | MANDO INVERTIDO | 2018-06-05 | CI Kamsar | Wakriya AC | (3, 2) | Round 26 | pacote 2018-06-05 Wakriya AC 2-3 CI Kamsar  RSSSF
+2017/18 | DATA | 2018-05-31 | Eléphant Coléah | Horoya AC | (1, 4) | Round 25 | pacote 2018-05-30 (RSSSF)
+2017/18 | DATA | 2018-05-13 | CI Kamsar | Ashanti GB | (2, 0) | Round 23 | pacote 2018-05-12 (RSSSF)
+2017/18 | DATA | 2018-05-12 | Atlético Coléah | Wakriya AC | (0, 2) | Round 23 | pacote 2018-05-13 (RSSSF)
+2017/18 | DATA | 2018-03-11 | Satellite FC de Conakry | Eléphant Coléah | (0, 1) | Round 18 | pacote 2018-03-10 (RSSSF)
+2017/18 | DATA | 2018-03-09 | Atlético Coléah | Gangan FC | (1, 1) | Round 17 | pacote 2018-03-08 (RSSSF)
+2017/18 | DATA | 2018-03-02 | Gangan FC | Horoya AC | (2, 1) | Round 16 | pacote 2018-03-01 (RSSSF)
+2017/18 | DATA | 2018-03-02 | Wakriya AC | Hafia FC | (1, 1) | Round 16 | pacote 2018-03-01 (RSSSF)
+2017/18 | DATA | 2018-02-27 | AS Kaloum Star | FC Renaissance de Conakry | (1, 0) | Round 16 | pacote 2018-02-26 (RSSSF)
+2017/18 | PLACAR | 2018-02-26 | CI Kamsar | Atlético Coléah | (1, 2) | Round 16 | pacote 2018-02-25 CI Kamsar 2-3 Atlético Coléah  RSSSF also reported 1-2
+2017/18 | DATA | 2018-02-26 | CI Kamsar | Atlético Coléah | (1, 2) | Round 16 | pacote 2018-02-25 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-06-16 | Fello Star | FC Renaissance de Conakry | (3, 2) | Round 26 | pacote 2019-06-16 FC Renaissance de Conakry 2-3 Fello Star  RSSSF
+2018/19 | DATA | 2019-06-16 | Horoya AC | Satellite FC de Conakry | (4, 1) | Round 26 | pacote 2019-06-15 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-06-15 | CI Kamsar | Eléphant Coléah | (1, 1) | Round 26 | pacote 2019-06-15 Eléphant Coléah 1-1 CI Kamsar  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-06-11 | Santoba FC | Académie SOAR | (2, 2) | Round 25 | pacote 2019-06-11 Académie SOAR 2-2 Santoba FC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-06-10 | Hafia FC | Horoya AC | (1, 0) | Round 11 | pacote 2019-06-10 Horoya AC 0-1 Hafia FC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-06-10 | FC Renaissance de Conakry | Satellite FC de Conakry | (2, 0) | Round 25 | pacote 2019-06-10 Satellite FC de Conakry 0-2 FC Renaissance de Conakry  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-06-07 | Horoya AC | FC Renaissance de Conakry | (1, 1) | Round 24 | pacote 2019-06-07 FC Renaissance de Conakry 1-1 Horoya AC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-06-03 | Horoya AC | Ashanti GB | (1, 0) | Round 23 | pacote 2019-06-03 Ashanti GB 0-1 Horoya AC  RSSSF
+2018/19 | DATA | 2019-05-26 | Ashanti GB | Santoba FC | (0, 0) | Round 24 | pacote 2019-05-27 (RSSSF)
+2018/19 | DATA | 2019-05-23 | AS Kaloum Star | ASFAG | (1, 0) | Round 23 | pacote 2019-05-22 (RSSSF)
+2018/19 | PLACAR | 2019-05-20 | Santoba FC | Gangan FC | (1, 2) | Round 23 | pacote 2019-05-20 Santoba FC 2-1 Gangan FC  RSSSF 
+2018/19 | MANDO INVERTIDO | 2019-05-16 | Wakriya AC | FC Renaissance de Conakry | (6, 1) | Round 18 | pacote 2019-05-16 FC Renaissance de Conakry 1-6 Wakriya AC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-05-12 | Horoya AC | AS Kaloum Star | (3, 2) | Round 18 | pacote 2019-05-12 AS Kaloum Star 2-3 Horoya AC  RSSSF
+2018/19 | PLACAR | 2019-05-09 | CI Kamsar | Fello Star | (0, 1) | Round 21 | pacote 2019-05-09 CI Kamsar 0-0 Fello Star  RSSSF 
+2018/19 | DATA | 2019-05-09 | Gangan FC | Horoya AC | (0, 1) | Round 10 | pacote 2019-05-08 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-05-06 | Wakriya AC | Satellite FC de Conakry | (1, 1) | Round 21 | pacote 2019-05-06 Satellite FC de Conakry 1-1 Wakriya AC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-05-04 | Hafia FC | FC Renaissance de Conakry | (1, 1) | Round 21 | pacote 2019-05-04 FC Renaissance de Conakry 1-1 Hafia FC  RSSSF
+2018/19 | DATA LONGE (>4 d) | 2019-05-02 | ASFAG | Satellite FC de Conakry | (1, 0) | Round 20 | pacote: [('2019-01-30', 'Satellite FC de Conakry', '2', '1'), ('', 'ASFAG', '1', '0')]
+2018/19 | DATA LONGE (>4 d) | 2019-05-02 | Eléphant Coléah | AS Kaloum Star | (1, 1) | Round 20 | pacote: [('2019-01-21', 'AS Kaloum Star', '2', '4'), ('', 'Eléphant Coléah', '1', '1')]
+2018/19 | MANDO INVERTIDO | 2019-04-30 | Horoya AC | Santoba FC | (1, 0) | Round 21 | pacote 2019-04-30 Santoba FC 0-1 Horoya AC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-04-30 | Académie SOAR | Ashanti GB | (0, 2) | Round 21 | pacote 2019-04-30 Ashanti GB 2-0 Académie SOAR  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-04-28 | CI Kamsar | Wakriya AC | (0, 0) | Round 20 | pacote 2019-04-28 Wakriya AC 0-0 CI Kamsar  RSSSF
+2018/19 | DATA | 2019-04-28 | Horoya AC | ASFAG | (2, 1) | Round 19 | pacote 2019-04-27 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-04-25 | Académie SOAR | Fello Star | (1, 0) | Round 19 | pacote 2019-04-25 Fello Star 0-1 Académie SOAR  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-04-23 | Ashanti GB | Hafia FC | (1, 1) | Round 19 | pacote 2019-04-23 Hafia FC 1-1 Ashanti GB  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-04-22 | Eléphant Coléah | Académie SOAR | (1, 1) | Round 18 | pacote 2019-04-22 Académie SOAR 1-1 Eléphant Coléah  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-04-21 | Horoya AC | Wakriya AC | (0, 1) | Round 15 | pacote 2019-04-21 Wakriya AC 1-0 Horoya AC  RSSSF
+2018/19 | DATA | 2019-04-14 | Fello Star | ASFAG | (1, 1) | Round 18 | pacote 2019-04-13 (RSSSF)
+2018/19 | DATA | 2019-03-31 | Eléphant Coléah | Gangan FC | (1, 1) | Round 16 | pacote 2019-03-29 (RSSSF)
+2018/19 | DATA | 2019-03-31 | Fello Star | Wakriya AC | (2, 1) | Round 16 | pacote 2019-03-30 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-03-31 | Santoba FC | FC Renaissance de Conakry | (3, 1) | Round 16 | pacote 2019-03-30 FC Renaissance de Conakry 1-3 Santoba FC  RSSSF
+2018/19 | DATA | 2019-03-31 | Santoba FC | FC Renaissance de Conakry | (3, 1) | Round 16 | pacote 2019-03-30 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-03-30 | Horoya AC | Hafia FC | (4, 0) | Round 11 | pacote 2019-03-31 Hafia FC 0-4 Horoya AC  RSSSF
+2018/19 | DATA | 2019-03-30 | Horoya AC | Hafia FC | (4, 0) | Round 11 | pacote 2019-03-31 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-03-17 | Hafia FC | Académie SOAR | (1, 1) | Round 15 | pacote 2019-03-17 Académie SOAR 1-1 Hafia FC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-03-16 | Santoba FC | ASFAG | (2, 1) | Round 15 | pacote 2019-03-16 ASFAG 1-2 Santoba FC  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-03-09 | CI Kamsar | ASFAG | (3, 1) | Round 14 | pacote 2019-03-09 ASFAG 1-3 CI Kamsar  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-02-28 | Horoya AC | ASFAG | (3, 0) | Round 8 | pacote 2019-02-28 ASFAG 0-3 Horoya AC  RSSSF
+2018/19 | DATA | 2019-02-25 | Horoya AC | Santoba FC | (4, 1) | Round 6 | pacote 2019-02-21 (RSSSF)
+2018/19 | DATA | 2019-02-23 | CI Kamsar | Horoya AC | (1, 0) | Round 5 | pacote 2019-02-24 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-02-23 | Ashanti GB | Satellite FC de Conakry | (0, 1) | Round 13 | pacote 2019-02-22 Satellite FC de Conakry 1-0 Ashanti GB  RSSSF
+2018/19 | DATA | 2019-02-23 | Ashanti GB | Satellite FC de Conakry | (0, 1) | Round 13 | pacote 2019-02-22 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-02-23 | FC Renaissance de Conakry | Eléphant Coléah | (2, 2) | Round 13 | pacote 2019-02-24 Eléphant Coléah 2-2 FC Renaissance de Conakry  RSSSF
+2018/19 | DATA | 2019-02-23 | FC Renaissance de Conakry | Eléphant Coléah | (2, 2) | Round 13 | pacote 2019-02-24 (RSSSF)
+2018/19 | DATA | 2019-02-23 | Santoba FC | AS Kaloum Star | (2, 1) | Round 13 | pacote 2019-02-24 (RSSSF)
+2018/19 | DATA | 2019-02-23 | Wakriya AC | Hafia FC | (1, 0) | Round 13 | pacote 2019-02-22 (RSSSF)
+2018/19 | DATA | 2019-02-20 | Académie SOAR | Gangan FC | (4, 1) | Round 13 | pacote 2019-02-21 (RSSSF)
+2019/20 | DATA | 2020-02-21 | Ashanti GB | Santoba FC | (0, 0) | Round 13 | pacote 2020-02-22 (RSSSF)
+2019/20 | DATA | 2020-02-17 | Hafia FC | Satellite FC de Conakry | (2, 1) | Round 12 | pacote 2020-02-18 (RSSSF)
+2019/20 | MANDO INVERTIDO | 2020-01-30 | Wakriya AC | ASFAG | (1, 0) | Round 9 | pacote 2020-01-30 ASFAG 0-1 Wakriya AC  RSSSF
+2019/20 | MANDO INVERTIDO | 2020-01-24 | Hafia FC | Fello Star | (1, 0) | Round 9 | pacote 2020-01-24 Fello Star 0-1 Hafia FC  RSSSF
+2019/20 | DATA | 2020-01-23 | AS Kaloum Star | Flamme Olympique | (1, 0) | Round 8 | pacote 2020-01-22 (RSSSF)
+2019/20 | DATA | 2019-11-09 | Ashanti GB | Académie SOAR | (1, 0) | Round 3 | pacote 2019-11-11 (RSSSF)
+2019/20 | DATA LONGE (>4 d) | 2019-10-30 | Horoya AC | Ashanti GB | (1, 0) | Round 1 | pacote: [('2019-11-07', 'Horoya AC', '1', '0')]
+2020/21 | DATA LONGE (>4 d) | 2021-06-18 | Académie SOAR | Flamme Olympique | (0, 2) | Round 25 | pacote: [('2021-03-18', 'Flamme Olympique', '0', '1'), ('2021-06-24', 'Académie SOAR', '0', '2')]
+2020/21 | DATA LONGE (>4 d) | 2021-06-17 | Santoba FC | Hafia FC | (0, 2) | Round 25 | pacote: [('2021-04-03', 'Hafia FC', '3', '1'), ('2021-06-23', 'Santoba FC', '0', '2')]
+2020/21 | DATA | 2021-06-03 | Fello Star | CI Kamsar | (0, 1) | Round 24 | pacote 2021-06-04 (RSSSF)
+2020/21 | DATA | 2021-05-30 | Flamme Olympique | CI Kamsar | (1, 4) | Round 21 | pacote 2021-05-31 (RSSSF)
+2020/21 | DATA | 2021-05-29 | AS Kaloum Star | Académie SOAR | (0, 2) | Round 21 | pacote 2021-05-30 (RSSSF)
+2020/21 | DATA | 2021-05-22 | Horoya AC | CI Kamsar | (1, 0) | Round 17 | pacote 2021-05-24 (RSSSF)
+2020/21 | DATA | 2021-05-20 | Ashanti GB | Académie SOAR | (1, 0) | Round 20 | pacote 2021-05-21 (RSSSF)
+2020/21 | DATA LONGE (>4 d) | 2021-05-16 | Flamme Olympique | Santoba FC | (0, 2) | Round 19 | pacote: [('2020-12-18', 'Santoba FC', '1', '1'), ('2021-05-21', 'Flamme Olympique', '0', '2')]
+2020/21 | MANDO INVERTIDO | 2021-05-11 | Eléphant Coléah | Satellite FC de Conakry | (1, 1) | Round 19 | pacote 2021-05-11 Satellite FC de Conakry 1-1 Eléphant Coléah  RSSSF
+2020/21 | DATA | 2021-05-06 | Flamme Olympique | Ashanti GB | (0, 0) | Round 18 | pacote 2021-05-07 (RSSSF)
+2021/22 | DATA | 2022-04-03 | Académie SOAR | Loubha FC | (2, 1) | Round 21 | pacote 2022-04-02 (RSSSF)
+2021/22 | DATA | 2022-03-12 | Flamme Olympique | Eléphant Coléah | (2, 3) | Round 19 | pacote 2022-03-13 (RSSSF)
+2021/22 | DATA | 2022-03-12 | Satellite FC de Conakry | Académie SOAR | (1, 2) | Round 19 | pacote 2022-03-13 (RSSSF)
+2021/22 | DATA | 2022-03-07 | Fello Star | Wakriya AC | (0, 1) | Round 19 | pacote 2022-03-06 (RSSSF)
+2021/22 | DATA | 2022-03-07 | Loubha FC | CI Kamsar | (0, 4) | Round 19 | pacote 2022-03-06 (RSSSF)
+2021/22 | DATA LONGE (>4 d) | 2022-02-10 | Eléphant Coléah | Loubha FC | (4, 2) | Round 16 | pacote: [('2021-11-08', 'Loubha FC', '2', '1'), ('2022-02-19', 'Eléphant Coléah', '4', '2')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-28 | Ashanti GB | ASM Sangarédi | (1, 1) | Round 22 | pacote: [('2022-12-29', 'ASM Sangarédi', '1', '0'), ('2023-04-28', 'Ashanti GB', '1', '1')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-28 | Hafia FC | CI Kamsar | (2, 0) | Round 22 | pacote: [('2022-12-25', 'CI Kamsar', '1', '0'), ('2023-04-28', 'Hafia FC', '2', '0')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-28 | Horoya AC | Académie SOAR | (2, 0) | Round 22 | pacote: [('2022-12-25', 'Académie SOAR', '0', '1'), ('2023-04-28', 'Horoya AC', '2', '0')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-27 | Flamme Olympique | FC Séquence | (3, 0) | Round 22 | pacote: [('2022-12-24', 'FC Séquence', '1', '3'), ('2023-04-27', 'Flamme Olympique', '3', '0')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-27 | Milo FC de Kankan | Fello Star | (3, 0) | Round 22 | pacote: [('2022-12-29', 'Fello Star', '2', '0'), ('2023-04-27', 'Milo FC de Kankan', '3', '0')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-27 | Satellite FC de Conakry | Wakriya AC | (0, 3) | Round 22 | pacote: [('2022-12-24', 'Wakriya AC', '0', '0'), ('2023-04-27', 'Satellite FC de Conakry', '0', '3')]
+2022/23 | DATA LONGE (>4 d) | 2023-05-26 | FC Renaissance de Conakry | AS Kaloum Star | (1, 1) | Round 22 | pacote: [('2022-12-25', 'AS Kaloum Star', '0', '0'), ('2023-04-26', 'FC Renaissance de Conakry', '1', '1')]
+2022/23 | DATA | 2023-04-19 | Fello Star | Satellite FC de Conakry | (1, 1) | Round 19 | pacote 2023-04-18 (RSSSF)
+2023/24 | DATA | 2024-04-06 | Horoya AC | Académie SOAR | (1, 0) | Round 12 | pacote 2024-04-05 (RSSSF)
+2024/25 | DATA | 2025-06-21 | Académie SOAR | RCC Kamsar | (1, 0) | Round 24 | pacote 2025-06-22 (RSSSF)
+2025/26 | PACOTE SEM PLACAR | 2025-12-26 | Guinée Foot Elite | AS Kaloum Star | (2, 1) | Round 12 | pacote 2025-12-26 abd abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 67' due to crowd RSSSF

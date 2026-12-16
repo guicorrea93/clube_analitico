@@ -1,0 +1,108 @@
+2000/01 (próx. ven-2 2001/02, ven-1 2001/02) campeão Deportivo Galicia, vice Portuguesa FC
+   sobem: ['Deportivo Galicia', 'Portuguesa FC']
+   somem (caíram ou saíram): ['Atlético La Victoria', 'La Trinidad (Venezuela)', 'Llaneros de Guanare']; marcados rebaixado: []
+   da ven-1 2000/01 para a ven-2 2001/02: ['Atlético Monagas', 'Carabobo FC', 'Zulianos']
+2001/02 (próx. ven-2 2002/03, ven-1 2002/03) campeão Zulianos, vice Carabobo FC
+   sobem: ['Carabobo FC', 'Unión Atlético Maracaibo']
+   somem (caíram ou saíram): ['Atlético Monagas', 'Diorca Oriente', 'FA San Cristóbal']; marcados rebaixado: []
+   da ven-1 2001/02 para a ven-2 2002/03: ['Portuguesa FC']
+2002/03 (próx. ven-2 2003/04, ven-1 2003/04) campeão Unión Atlético El Vigía, vice Unión Lara
+   sobem: ['Unión Atlético El Vigía']
+   somem (caíram ou saíram): ['Caracas FC (reservas)', 'Zulianos']; marcados rebaixado: []
+   da ven-1 2002/03 para a ven-2 2003/04: ['Nacional Táchira']
+2003/04 (próx. ven-2 2004/05, ven-1 2004/05) campeão UD Marítimo, vice Deportivo Anzoátegui
+   sobem: []
+   somem (caíram ou saíram): ['Atlético El Piñal', 'Nacional Táchira', 'UD Aragua de Maturín', 'UD Marítimo', 'UPEL Andina', 'Universidad Central']; marcados rebaixado: []
+   da ven-1 2003/04 para a ven-2 2004/05: ['Unión Atlético El Vigía']
+2004/05 (próx. ven-2 2005/06, ven-1 2005/06) campeão Aragua FC, vice Deportivo Maracaibo
+   sobem: ['Aragua FC']
+   somem (caíram ou saíram): []; marcados rebaixado: []
+   da ven-1 2004/05 para a ven-2 2005/06: ['Deportivo Italia']
+2005/06 (próx. ven-2 2006/07, ven-1 2006/07) campeão Portuguesa FC, vice Atlético Zamora
+   sobem: ['Portuguesa FC']
+   somem (caíram ou saíram): ['Atlético Zamora', 'Deportivo Maracaibo', 'Hermandad Gallega', 'Nueva Cádiz', 'UPEL Nacional', 'Unión Atlético El Vigía']; marcados rebaixado: []
+   da ven-1 2005/06 para a ven-2 2006/07: ['Estudiantes de Mérida']
+2006/07 (próx. ven-2 2007/08, ven-1 2007/08) campeão Atlético El Vigía, vice Guaros de Lara
+   sobem: ['Atlético El Vigía', 'Deportivo Anzoátegui', 'Deportivo Italia', 'Estrella Roja', 'Estudiantes de Mérida', 'Guaros de Lara', 'Llaneros de Guanare', 'Unión Lara']
+   somem (caíram ou saíram): ['Deportivo Galicia', 'EF San Tomé', 'Iberoamericano FC', 'Unión Atlético Maracaibo (reservas)']; marcados rebaixado: []
+   da ven-1 2006/07 para a ven-2 2007/08: []
+2007/08 (próx. ven-2 2008/09, ven-1 2008/09) campeão Zulia FC, vice Minervén
+   sobem: ['Minervén', 'Zulia FC']
+   somem (caíram ou saíram): ['América FC (Venezuela)', 'Atlético PDVSA Gas', 'Atlético Turén']; marcados rebaixado: ['América FC (Venezuela)', 'Atlético Turén']
+   da ven-1 2007/08 para a ven-2 2008/09: ['Trujillanos', 'Unión Lara']
+2008/09 (próx. ven-2 2009/10, ven-1 2009/10) campeão Unión Atlético Trujillo, vice SD Centro Ítalo
+   sobem: ['Real Esppor', 'SD Centro Ítalo', 'Trujillanos', 'Yaracuyanos']
+   somem (caíram ou saíram): ['Atlético Varyná', 'Baralt FC', 'Policía de Lara', 'UCLA FC', 'UNEFA FC', 'Unión Atlético Trujillo', 'Unión Lara']; marcados rebaixado: []
+   da ven-1 2008/09 para a ven-2 2009/10: ['Estrella Roja', 'Portuguesa FC', 'Unión Atlético Maracaibo']
+2009/10 (próx. ven-2 2010/11, ven-1 2010/11) campeão Atlético Venezuela, vice Caracas FC (reservas)
+   sobem: ['Atlético Venezuela', 'Caroní FC']
+   somem (caíram ou saíram): ['Atlético Nacional (Venezuela)', 'Deportivo Barinas', 'Hermandad Gallega']; marcados rebaixado: []
+   da ven-1 2009/10 para a ven-2 2010/11: ['Llaneros de Guanare', 'SD Centro Ítalo']
+2010/11 (próx. ven-2 2011/12, ven-1 2011/12) campeão Llaneros de Guanare, vice Tucanes de Amazonas
+   sobem: ['Llaneros de Guanare', 'Tucanes de Amazonas']
+   somem (caíram ou saíram): ['SD Centro Ítalo', 'Unión Atlético Maracaibo', 'Unión Atlético Piar', 'Unión Atlético San Antonio']; marcados rebaixado: []
+   da ven-1 2010/11 para a ven-2 2011/12: ['Atlético Venezuela', 'Caroní FC']
+2011/12 (próx. ven-2 2012/13, ven-1 2012/13) campeão Atlético Venezuela, vice Portuguesa FC
+   sobem: ['Atlético Venezuela', 'Portuguesa FC']
+   somem (caíram ou saíram): ['Atlético Socopó', 'Caroní FC', 'Deportivo Anzoátegui (reservas)', 'Deportivo Lara (reservas)', 'Fundación Cesarger', 'Lara FC', 'Minasoro', 'Real Bolívar', 'UA Aragua']; marcados rebaixado: []
+   da ven-1 2011/12 para a ven-2 2012/13: ['Carabobo FC', 'Tucanes de Amazonas']
+2012/13 (próx. ven-2 2013/14, ven-1 2013/14) campeão Tucanes de Amazonas, vice Carabobo FC
+   sobem: ['Carabobo FC', 'Tucanes de Amazonas']
+   somem (caíram ou saíram): ['Atlético Miranda', 'Deportivo Metropolitano', 'Deportivo Táchira (reservas)', 'Estrella Roja', 'Monagas SC (reservas)']; marcados rebaixado: []
+   da ven-1 2012/13 para a ven-2 2013/14: ['Monagas SC', 'Portuguesa FC']
+2013/14 (próx. ven-2 2014/15, ven-1 2014/15) campeão Portuguesa FC, vice Metropolitanos
+   sobem: ['Metropolitanos', 'Portuguesa FC']
+   somem (caíram ou saíram): ['Caracas FC (reservas)', 'Deportivo San Antonio', 'Estudiantes de Caroní', 'Guatire FC', 'Lotería del Táchira', 'Real Anzoátegui', 'SC Guaraní (Venezuela)', 'Universidad de Los Andes']; marcados rebaixado: []
+   da ven-1 2013/14 para a ven-2 2014/15: ['Atlético El Vigía', 'Yaracuyanos']
+2014/15 (próx. ven-2 2015, ven-1 2015) campeão Ureña SC, vice Estudiantes de Caracas SC
+   sobem: ['Estudiantes de Caracas SC', 'Ureña SC']
+   somem (caíram ou saíram): ['Carabobo FC (reservas)', 'Deportivo Anzoátegui (reservas)', 'Unión Lara', 'Zamora FC (reservas)']; marcados rebaixado: []
+   da ven-1 2014/15 para a ven-2 2015: []
+2015 (próx. ven-2 2016, ven-1 2016) campeão Monagas SC, vice Deportivo JBL Zulia
+   sobem: ['Deportivo JBL Zulia', 'Monagas SC']
+   somem (caíram ou saíram): ['Angostura FC', 'Arroceros de Calabozo', 'Diamantes de Guayana', 'GV Maracay', 'Margarita FC', 'Mineros de Guayana (reservas)', 'Policía de Lara', 'Potros de Barinas', 'REDI Colón', 'Universidad Central']; marcados rebaixado: []
+   da ven-1 2015 para a ven-2 2016: ['Metropolitanos']
+2016 (próx. ven-2 2017, ven-1 2017) campeão Metropolitanos, vice Atlético Socopó
+   sobem: ['Atlético Socopó', 'Metropolitanos']
+   somem (caíram ou saíram): []; marcados rebaixado: []
+   da ven-1 2016 para a ven-2 2017: ['Deportivo Italia', 'Estudiantes de Caracas SC', 'Llaneros de Guanare', 'Ureña SC']
+2017 (próx. ven-2 2018, ven-1 2018) campeão Estudiantes de Caracas SC, vice GV Maracay
+   sobem: ['Academia Puerto Cabello', 'Estudiantes de Caracas SC']
+   somem (caíram ou saíram): ['Atlético Guanare', 'Atlético Venezuela (reservas)', 'Caracas FC (reservas)', 'Tucanes de Amazonas', 'Zamora FC (reservas)']; marcados rebaixado: []
+   da ven-1 2017 para a ven-2 2018: ['Deportivo JBL Zulia']
+2018 (próx. ven-2 2019, ven-1 2019) campeão Llaneros de Guanare, vice LALA FC
+   sobem: ['LALA FC', 'Llaneros de Guanare']
+   somem (caíram ou saíram): ['Margarita FC', 'Unión Atlético Falcón']; marcados rebaixado: []
+   da ven-1 2018 para a ven-2 2019: []
+2019 (próx. ven-2 2020, ven-1 2020) campeão Yaracuyanos, vice GV Maracay
+   sobem: ['GV Maracay', 'Yaracuyanos']
+   somem (caíram ou saíram): ['Atlético Furrial', 'Chicó de Guayana', 'Ciudad Vinotinto', 'Deportivo Italia', 'Dynamo Puerto', 'Libertador FC', 'Petroleros de Anzoátegui', 'Titanes FC']; marcados rebaixado: []
+   da ven-1 2019 para a ven-2 2020: ['Llaneros de Guanare']
+2020 (próx. ven-2 2021, ven-1 2021) campeão Hermanos Colmenárez, vice Universidad Central
+   sobem: ['Hermanos Colmenárez', 'Universidad Central']
+   somem (caíram ou saíram): []; marcados rebaixado: []
+   da ven-1 2020 para a ven-2 2021: []
+2021 (próx. ven-2 2022, ven-1 2022) campeão Titanes FC, vice Atlético La Cruz
+   sobem: []
+   somem (caíram ou saíram): ['Deportivo JBL Zulia', 'Minervén', 'Yaracuy FC']; marcados rebaixado: []
+   da ven-1 2021 para a ven-2 2022: ['Trujillanos', 'Yaracuyanos']
+2022 (próx. ven-2 2023, ven-1 2023) campeão Angostura FC, vice Anzoátegui FC
+   sobem: ['Angostura FC', 'Deportivo Rayo Zuliano']
+   somem (caíram ou saíram): ['Deportivo Italia', 'Libertador FC', 'Llaneros de Guanare', 'Universidad de Los Andes']; marcados rebaixado: []
+   da ven-1 2022 para a ven-2 2023: []
+2023 (próx. ven-2 2024, ven-1 2024) campeão Ureña SC, vice Bolívar SC
+   sobem: []
+   somem (caíram ou saíram): ['Titanes FC']; marcados rebaixado: []
+   da ven-1 2023 para a ven-2 2024: []
+2024 (próx. ven-2 2025, ven-1 2025) campeão Yaracuyanos, vice Anzoátegui FC
+   sobem: ['Anzoátegui FC', 'Yaracuyanos']
+   somem (caíram ou saíram): ['Atlético La Cruz', 'Fundación AIFI', 'Nueva Esparta FC']; marcados rebaixado: []
+   da ven-1 2024 para a ven-2 2025: ['Angostura FC']
+2025 (próx. ven-2 2026, ven-1 None) campeão Trujillanos, vice Titanes FC
+   sobem: []
+   somem (caíram ou saíram): ['Angostura FC', 'Héroes de Falcón', 'Titanes FC', 'Trujillanos']; marcados rebaixado: []
+   da ven-1 2025 para a ven-2 2026: ['Yaracuyanos']
+2026 (próx. ven-2 None, ven-1 None) campeão Barquisimeto SC, vice Deportivo Lara
+   sobem: []
+   somem (caíram ou saíram): []; marcados rebaixado: []
+   da ven-1 None para a ven-2 None: []

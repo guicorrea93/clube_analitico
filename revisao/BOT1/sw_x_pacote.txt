@@ -1,0 +1,66 @@
+{'sw': 1609, 'casados': 1600, 'placar_igual': 1596, 'data_igual': 1585, 'data_dif': 15, 'mando_inv': 6, 'placar_dif': 3, 'data_longe': 9, 'pacote_sem_placar': 1}
+   2010/11 {'sw': 106, 'casados': 106, 'placar_igual': 105, 'data_igual': 102}
+   2011/12 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 103}
+   2012/13 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 105}
+   2013/14 {'sw': 107, 'casados': 99, 'placar_igual': 99, 'data_igual': 98}
+   2014/15 {'sw': 113, 'casados': 112, 'placar_igual': 112, 'data_igual': 106}
+   2015/16 {'sw': 106, 'casados': 106, 'placar_igual': 105, 'data_igual': 105}
+   2016/17 {'sw': 107, 'casados': 107, 'placar_igual': 107, 'data_igual': 107}
+   2017/18 {'sw': 107, 'casados': 107, 'placar_igual': 107, 'data_igual': 106}
+   2018/19 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 104}
+   2019/20 {'sw': 110, 'casados': 110, 'placar_igual': 110, 'data_igual': 110}
+   2021/22 {'sw': 111, 'casados': 111, 'placar_igual': 111, 'data_igual': 111}
+   2022/23 {'sw': 106, 'casados': 106, 'placar_igual': 105, 'data_igual': 106}
+   2023/24 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 106}
+   2024/25 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 106}
+   2025/26 {'sw': 110, 'casados': 110, 'placar_igual': 109, 'data_igual': 110}
+('2010/11', 'DATA') 4
+('2010/11', 'MANDO INVERTIDO') 3
+('2010/11', 'PLACAR') 1
+('2011/12', 'DATA') 2
+('2013/14', 'DATA') 1
+('2013/14', 'DATA LONGE (>4 d)') 8
+('2014/15', 'DATA') 6
+('2014/15', 'DATA LONGE (>4 d)') 1
+('2015/16', 'DATA') 1
+('2015/16', 'MANDO INVERTIDO') 1
+('2015/16', 'PLACAR') 1
+('2016/17', 'MANDO INVERTIDO') 1
+('2017/18', 'DATA') 1
+('2018/19', 'MANDO INVERTIDO') 1
+('2022/23', 'PACOTE SEM PLACAR') 1
+('2025/26', 'PLACAR') 1
+2010/11 | DATA | 2011-05-21 | Gaborone United | Notwane FC | (1, 4) | Round 30 | pacote 2011-05-20 (RSSSF)
+2010/11 | MANDO INVERTIDO | 2011-04-22 | Police XI | Notwane FC | (1, 1) | Round 27 | pacote 2011-04-22 Notwane FC 1-1 Police XI  RSSSF
+2010/11 | MANDO INVERTIDO | 2011-04-22 | TASC | ECCO City Greens | (1, 1) | Round 27 | pacote 2011-04-22 ECCO City Greens 1-1 TASC  RSSSF
+2010/11 | MANDO INVERTIDO | 2011-03-13 | Union Flamengo Santos | Police XI | (3, 1) | Round 24 | pacote 2011-03-13 Police XI 1-3 Union Flamengo Santos  RSSSF
+2010/11 | PLACAR | 2011-02-13 | Union Flamengo Santos | Black Peril | (5, 2) | Round 22 | pacote 2011-02-13 Union Flamengo Santos 5-3 Black Peril  RSSSF 
+2010/11 | DATA | 2011-02-06 | Nico United | Police XI | (1, 1) | Round 21 | pacote 2011-02-04 (RSSSF)
+2010/11 | DATA | 2011-01-28 | Gaborone United | Township Rollers | (0, 1) | Round 20 | pacote 2011-01-29 (RSSSF)
+2010/11 | DATA | 2011-01-21 | Mochudi Centre Chiefs | Gaborone United | (3, 0) | Round 19 | pacote 2011-01-22 (RSSSF)
+2011/12 | DATA | 2012-07-03 | Mogoditshane Fighters | Gaborone United | (0, 4) | Round 29 | pacote 2012-07-07 (ogol)
+2011/12 | DATA | 2012-07-03 | Township Rollers | Gilport Lions | (0, 0) | Round 29 | pacote 2012-07-04 (ogol)
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | ECCO City Greens | Orapa United | (2, 2) | Round 28 | pacote: [('2013-12-14', 'Orapa United', '1', '3'), ('2014-03-12', 'ECCO City Greens', '2', '2')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | Extension Gunners | Gaborone United | (0, 2) | Round 28 | pacote: [('2013-12-14', 'Gaborone United', '2', '1'), ('2014-03-12', 'Extension Gunners', '0', '2')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | Miscellaneous | Mochudi Centre Chiefs | (0, 2) | Round 28 | pacote: [('2013-12-15', 'Mochudi Centre Chiefs', '1', '2'), ('2014-03-12', 'Miscellaneous', '0', '2')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | Motlakase Power Dynamos | Union Flamengo Santos | (1, 2) | Round 28 | pacote: [('2013-12-14', 'Union Flamengo Santos', '1', '2'), ('2014-03-12', 'Motlakase Power Dynamos', '1', '2')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | Notwane FC | Gilport Lions | (1, 0) | Round 28 | pacote: [('2013-12-14', 'Gilport Lions', '1', '0'), ('2014-03-12', 'Notwane FC', '1', '0')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | FC Satmos | BDF XI | (0, 1) | Round 28 | pacote: [('2013-12-14', 'BDF XI', '1', '2'), ('2014-03-12', 'FC Satmos', '0', '1')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-12 | Township Rollers | TAFIC | (3, 1) | Round 28 | pacote: [('2013-12-14', 'TAFIC', '0', '1'), ('2014-03-12', 'Township Rollers', '3', '1')]
+2013/14 | DATA LONGE (>4 d) | 2014-04-11 | Nico United | Police XI | (2, 0) | Round 28 | pacote: [('2013-12-13', 'Police XI', '2', '1'), ('2014-03-11', 'Nico United', '2', '0')]
+2013/14 | DATA | 2014-03-15 | Miscellaneous | FC Satmos | (1, 2) | Round 24 | pacote 2014-03-14 (RSSSF)
+2014/15 | DATA LONGE (>4 d) | 2015-06-10 | Notwane FC | FC Satmos | (4, 6) | Final | pacote: [('2014-12-20', 'FC Satmos', '1', '3'), ('2015-05-16', 'Notwane FC', '1', '2')]
+2014/15 | DATA | 2015-03-31 | ECCO City Greens | Mochudi Centre Chiefs | (0, 2) | Round 24 | pacote 2015-04-01 (RSSSF)
+2014/15 | DATA | 2015-03-31 | Extension Gunners | Gilport Lions | (0, 0) | Round 24 | pacote 2015-04-01 (RSSSF)
+2014/15 | DATA | 2015-03-31 | Gaborone United | Motlakase Power Dynamos | (0, 1) | Round 24 | pacote 2015-04-01 (RSSSF)
+2014/15 | DATA | 2015-03-31 | Sankoyo Bush Bucks | MR Highlanders | (0, 1) | Round 24 | pacote 2015-04-01 (RSSSF)
+2014/15 | DATA | 2015-03-31 | FC Satmos | BDF XI | (0, 0) | Round 24 | pacote 2015-04-01 (RSSSF)
+2014/15 | DATA | 2015-03-30 | Police XI | Orapa United | (1, 1) | Round 24 | pacote 2015-04-01 (RSSSF)
+2015/16 | MANDO INVERTIDO | 2016-08-11 | Township Rollers | Mochudi Centre Chiefs | (5, 1) | Final | pacote 2016-08-11 Mochudi Centre Chiefs 1-5 Township Rollers  RSSSF
+2015/16 | DATA | 2016-05-01 | Miscellaneous | Jwaneng Galaxy | (2, 2) |  | pacote 2016-04-30 (RSSSF)
+2015/16 | PLACAR | 2016-04-16 | Township Rollers | Police XI | (0, 2) |  | pacote 2016-04-16 Township Rollers 1-0 Police XI  RSSSF award of 0-2 later revoked
+2016/17 | MANDO INVERTIDO | 2017-04-09 | Mochudi Centre Chiefs | Gaborone United | (1, 1) | Round 22 | pacote 2017-04-09 Gaborone United 1-1 Mochudi Centre Chiefs  RSSSF
+2017/18 | DATA | 2018-02-25 | Gaborone United | Gilport Lions | (3, 1) |  | pacote 2018-02-24 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-03-14 | Gaborone United | Notwane FC | (3, 2) |  | pacote 2019-03-14 Notwane FC 2-3 Gaborone United  RSSSF
+2022/23 | PACOTE SEM PLACAR | 2023-05-19 | Security Systems | Sua Flamingoes | (1, 2) | Round 28 | pacote 2023-05-19 abd abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 63' due to flood RSSSF
+2025/26 | PLACAR | 2026-04-25 | Township Rollers | Police XI | (2, 0) | Round 27 | pacote 2026-04-25 Township Rollers 2-1 Police XI  RSSSF 

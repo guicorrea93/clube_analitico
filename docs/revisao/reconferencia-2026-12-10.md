@@ -251,10 +251,15 @@ Force) e da Suécia (`swe-1`, 78b3208c: 19 achados, 1 alto, semifinais da copa d
 site. Depois: Malásia (`mas-1`, f3bef587: 27 achados, 2 altos), Guiana (`guy-1`, e3514d61: 21, nenhum alto; já no site
 desde da747571, fica pela D-101), Congo (`cgo-1`, d85d18d2: 29, 4 altos) e Zâmbia (`zam-1`, 882db7c4: 30, 5 altos), as três
 fora do site. O agente 1 publicou também a swe-1 (da747571), com o alto SWE1-001. Decisões D-75 a D-108 respondidas em 16/12
-(recomendação em todas). A CONCACAF ainda não fez os consertos de 15/12 e
+(recomendação em todas).
+À tarde, mais dez 1ªs revisões, nenhuma no site: Cuba (`cub-1`, 25 achados, 5 altos), Guiné (`gui-1`, 22, 2), Porto Rico
+(`pur-1`, 25, 0), Austrália (`aus-1`, 32, 2), 2ª venezuelana (`ven-2`, 28, 5), 2ª boliviana (`bol-2`, 25, 1), Santa Lúcia
+(`lca-1`, 20, 1), Uzbequistão (`uzb-1`, 30, 1), Antígua (`atg-1`, 25, 1) e Botsuana (`bot-1`, 20, 4). Os altos são quase
+todos de rebaixados que faltam e de classificação pela D-02, defeitos de código comum que cada coleta repete liga após liga.
+Decisões D-109 a D-142 respondidas em 16/12 (recomendação; D-125 B). A CONCACAF ainda não fez os consertos de 15/12 e
 coletou a nca-1, a dom-1 e a guy-1 com o código antigo; a lby-1 (África, cc1fde25) está em 1ª revisão.
 
-`achados.csv` em 16/12: 1715 achados, 423 abertos (35 altos, 185 médios, 203 baixos), 1125 corrigidos,
-167 `nao-e-erro`. Abertos por dono: banco e painel 81, Brasil 70, CONCACAF 46, África 108,
-Europa 48, América do Sul 26, Oceania 5, Ásia 39. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
+`achados.csv` em 16/12: 1967 achados, 636 abertos (57 altos, 280 médios, 299 baixos), 1125 corrigidos,
+206 `nao-e-erro`. Abertos por dono: banco e painel 88, Brasil 70, CONCACAF 119, África 142,
+Europa 48, América do Sul 73, Oceania 5, Ásia 91. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
 Scripts: `revisao/RC6/<grupo>/`, `revisao/CIV1`, `revisao/CRO1`, `revisao/DOM1`; brutos: `revisao/RC6/brutos/`.

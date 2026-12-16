@@ -165,6 +165,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   dimos só onde fecha com a RSSSF, com aviso; D-99 juntar; D-100 "YSM Beacons" = Georgetown, "Beacons (Bartica)", NBIC 1998
   com o de Bartica e nota; D-101 a guy-1 continua no site; D-102 2005 sem vice, com nota; D-103 juntar; D-104 A nas três;
   D-105 escopo confirmado e aviso em 2025; D-106 A nas 8 partes; D-107 City of Lusaka; D-108 listas da RSSSF com nota.
+- **D-109 a D-142 (dez ligas da tarde):** recomendação em todas (ver a tabela da seção "Decisões novas (16/12/2026, dez
+  ligas da tarde)"; D-125 é B: Brisbane Lions e Brisbane Roar separados).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -1547,6 +1549,535 @@ Pacote do commit d85d18d2 (coleta África). A `cgo-1` está no banco local e nã
   Nos outros anos (1962, 1972, 1995, 2002, 2013 a 2015, 2018, 2019, 2019/20, 2020/21) as listas são da liga e entram
   sem decisão pela D-75.
 - **Ids:** ZAM1-012.
+
+## Decisões novas (16/12/2026, dez ligas da tarde)
+
+1ªs revisões de Cuba (`cub-1`), Guiné (`gui-1`), Porto Rico (`pur-1`), Austrália (`aus-1`), 2ª venezuelana (`ven-2`), 2ª
+boliviana (`bol-2`), Santa Lúcia (`lca-1`), Uzbequistão (`uzb-1`), Antígua (`atg-1`) e Botsuana (`bot-1`). **Todas
+respondidas em 16/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-109 | Cuba | La Habana FC (1916) e a "Habana" de 1965 a 1970/71 são o mesmo clube? | A: separar (**respondida 16/12: recomendação**) |
+| D-110 | Cuba | O Azucareros de 2004/05 é o Azucareros campeão de 1974 e 1976? | A: separar (**respondida 16/12: recomendação**) |
+| D-111 | Cuba | O Industriales de 1963-1977 é o Industriales (La Habana) de 1999/00 a 2009/10? | A: separar até 2ª fonte (**respondida 16/12: recomendação**) |
+| D-112 | Cuba | Campeões de 1913, 1914, 1916 e 1918 (e 1930): manter os da RSSSF, com nota? | A: manter, com nota (**respondida 16/12: recomendação**) |
+| D-113 | Cuba | 1980: os 6 de baixo, mandados para a Segunda División de 1981, contam como rebaixados? | A: rebaixados (**respondida 16/12: recomendação**) |
+| D-114 | Guiné | Confirmar o escopo, a lista da RSSSF contra a Wikipédia, 2004 e 2019/20 | A: confirmar (**respondida 16/12: recomendação**) |
+| D-115 | Guiné | Vices das finais da lista de campeões (1965, 1980, 1982, 1983) | A: gravar os vices das finais (**respondida 16/12: recomendação**) |
+| D-116 | Guiné | Hafia FC e Horoya AC "dissolvidos em 1980 e refundados em 1983": um clube só? | A: um clube só, com nota (**respondida 16/12: recomendação**) |
+| D-117 | Porto Rico | A temporada 2010 da PRSL é a Supercopa DirecTV? Importar os 31 jogos? | A: importar (**respondida 16/12: recomendação**) |
+| D-118 | Porto Rico | Entram as edições de 1982 (Brujos de Guayama) e 1990 (Guayama Cruz Azul)? | A: criar 1982 e 1990 (**respondida 16/12: recomendação**) |
+| D-119 | Porto Rico | O San Juan FC (campeão de 1915 e 1920) é o Real San Juan FC (campeão de 1922, 1926 e 1936)? | A: juntar (**respondida 16/12: recomendação**) |
+| D-120 | Porto Rico | Interguayamés, Atlético Guayamés e Brujos de Guayama são o Guayama FC? | A: juntar (**respondida 16/12: recomendação**) |
+| D-121 | Porto Rico | Os Vaqueros de Bayamón (2005) são o Bayamón FC? | A: juntar (**respondida 16/12: recomendação**) |
+| D-122 | Porto Rico | O "Guaynabo" do Apertura 2023 é o Guaynabo Gol (e não o Guaynabo FC)? | A: Guaynabo Gol (**respondida 16/12: recomendação**) |
+| D-123 | Porto Rico | O "Club de Fútbol (Maunabo)" de 2001/02 é o Leones de Maunabo? | A: separado (**respondida 16/12: recomendação**) |
+| D-124 | Austrália | Aceitar o ozfootball.net para os jogos que faltam (1984 a 1993/94) e para conferir datas, mandos e artilheiros | A: só onde fecha com a RSSSF, com aviso (**respondida 16/12: recomendação**) |
+| D-125 | Austrália | O Brisbane Lions da NSL (1977-1988) é o Brisbane Roar da A-League? | B: separados (**respondida 16/12: recomendação**) |
+| D-126 | Austrália | Três identidades da NSL (partes a, b, c) | A nas três (**respondida 16/12: recomendação**) |
+| D-127 | 2ª venezuelana | Os "El Vigía": El Vigía FC (anos 1990) e Unión Atlético El Vigía (2001-2006) são o mesmo clube? | A: separados até 2ª fonte (**respondida 16/12: recomendação**) |
+| D-128 | 2ª venezuelana | Torneo de Adecuación 2015 da 2ª divisão: conta título? | A: conta (**respondida 16/12: recomendação**) |
+| D-129 | 2ª venezuelana | Peninsulares de Araya e Salineros de Araya: um clube só? | A: separados até 2ª fonte (**respondida 16/12: recomendação**) |
+| D-130 | 2ª boliviana | O "31 de Octubre" de 2010 é qual clube? | A: 31 de Octubre de Oruro, separado do Huanuni (**respondida 16/12: recomendação**) |
+| D-131 | 2ª boliviana | Universidad Cruceña e "Universidad Santa Cruz" (bol-1, 1969-1972) são o mesmo clube? | A: juntar (**respondida 16/12: recomendação**) |
+| D-132 | 2ª boliviana | O "Francesa" da bol-1 (1975) é a Fancesa? | A: juntar (**respondida 16/12: recomendação**) |
+| D-133 | Santa Lúcia | O Platinum FC campeão de 2018, 2019 e 2021 é o "FC Platinum" de Babonneau de 2005/06? | A: separados, com nota (**respondida 16/12: recomendação**) |
+| D-134 | Santa Lúcia | 2010 e 2016: como marcar os rebaixados que estão fora da classificação parcial? | A: D-02 em 2010 e lista D-38 em 2016 (**respondida 16/12: recomendação**) |
+| D-135 | Uzbequistão | Identidade de quatro clubes que a coleta marcou "a confirmar" | A nas quatro partes (**respondida 16/12: recomendação**) |
+| D-136 | Uzbequistão | Aceitar a matriz de resultados da Wikipédia ru para os jogos que faltam e para consertar 2001? | A: só onde fecha com a RSSSF, com aviso (**respondida 16/12: recomendação**) |
+| D-137 | Antígua | Celtics (2012/13) = Smitty (Goldsmitty)? | A: juntar (**respondida 16/12: recomendação**) |
+| D-138 | Antígua | Villa Lions = Aston Villa? (a) o clube atual; (b) o Aston Villa de 1974/75 | a) A juntar; b) A (**respondida 16/12: recomendação**) |
+| D-139 | Antígua | 2011/12: importar os 90 jogos do ogol? | A: importar (**respondida 16/12: recomendação**) |
+| D-140 | Antígua | 2000/01: Police e Lion Hill Spliff, rebaixados ou não? | A: sem a marca, com nota (**respondida 16/12: recomendação**) |
+| D-141 | Botsuana | 1999 (mini liga de transição): conta como título? | A: título com nota (**respondida 16/12: recomendação**) |
+| D-142 | Botsuana | 2003/04: como mostrar a classificação, se a página só tem a tabela "reportada"? | A: classificação incompleta (**respondida 16/12: recomendação**) |
+
+As identidades e o escopo da "opção A" de 16/12 não estão em docs/revisao/decisoes-guilherme.md (só no COMECE-AQUI da
+coleta CONCACAF). Julguei cada uma pela D-29 a e pelo caso Pas Hamedan (sem prova de continuidade = separado). Certas pela
+prova, sem pergunta: Ciudad de La Habana (até 2010) = La Habana (2011 em diante), a capital; a antiga província = Provincia
+de La Habana; Artemisa e Mayabeque (fundados em 2011) separados; Real Iberia inclui o Iberia FBC; Granjeros separado do
+Camagüey (CUB1-022).
+
+#### D-109 (CUB1-D1) La Habana FC (1916) e a "Habana" de 1965 a 1970/71 são o mesmo clube?
+- **Hoje:** a "Habana" das páginas de 1965 a 1970/71 está no cadastro "La Habana FC", o clube campeão de 1916. São 4 títulos:
+  1916, 1965, 1966 e 1967.
+- **Opções:** A) separar: um clube novo "Habana (seleção provincial)" de 1965 a 1970/71, com 1965, 1966 e 1967, e o La Habana FC
+  só com 1916; B) como está (a RSSSF conta os dois juntos).
+- **Prova:** https://www.rsssf.org/tablesc/cuba67.html ("Centrales, Occidentales and Orientales all were regional
+  selections": Habana, Oriente e Las Villas eram seleções das províncias); https://www.rsssf.org/tablesc/cubachamp.html
+  ("La Habana (includes La Habana FC) (until 1978)", só a contagem, sem prova); https://en.wikipedia.org/wiki/Liga_Nacional_de_Cuba
+  (junta também com o FC La Habana de hoje). Os clubes privados acabaram em 1961, e o campeonato de 1962 não houve.
+- **Recomendação:** A. Uma seleção provincial de 1965 não continua um clube privado de 1916. Só a contagem da RSSSF os liga,
+  sem prova, como no Pas Hamedan.
+- **Ids:** CUB1-014.
+
+#### D-110 (CUB1-D2) O Azucareros de 2004/05 é o Azucareros campeão de 1974 e 1976?
+- **Hoje:** estão num cadastro só, "Azucareros (Cuba)", de 1966 a 2004/05.
+- **Opções:** A) separar: "Azucareros (2004)", o 2º time da província de Villa Clara, que entrou no lugar do Guantánamo;
+  B) como está.
+- **Prova:** https://www.rsssf.org/tablesc/cuba03a.html (l.185-186: "Guantánamo relegated or excluded for 2004 and replaced by
+  Azucareros (2nd team from Villa Clara province)"). Nenhuma fonte o liga ao time dos anos 1960 e 1970.
+- **Recomendação:** A. Pela D-29 a (2), time criado para ocupar uma vaga é outro clube.
+- **Ids:** CUB1-015.
+
+#### D-111 (CUB1-D3) O Industriales de 1963-1977 é o Industriales (La Habana) de 1999/00 a 2009/10?
+- **Hoje:** os dois estão no mesmo cadastro. O time antigo tem os títulos de 1963, 1964, 1972 e 1973.
+- **Opções:** A) separar até aparecer uma 2ª fonte (Jit, Granma); B) como está.
+- **Prova:** https://en.wikipedia.org/wiki/FC_Industriales (artigo marcado como "one source": dá os 4 títulos ao time de
+  2007/08 e "fundado em 29/11/1912", sem fonte para isso); https://www.rsssf.org/tablesc/cuba00.html ("apart from Industriales
+  all teams are provincial selections"). Entre 1977 e 1999 o time não aparece.
+- **Recomendação:** A. O nome e a cidade são os mesmos, mas só uma Wikipédia sem fonte liga os dois. Se a imprensa cubana
+  confirmar que é o mesmo time, juntar.
+- **Ids:** CUB1-016.
+
+#### D-112 (CUB1-D4) Campeões de 1913, 1914, 1916 e 1918 (e 1930): manter os da RSSSF, com nota?
+- **Hoje:** os campeões da lista da RSSSF (CD Hatüey, Rovers AC, La Habana FC e Real Iberia; Deportivo Español em 1930), sem
+  nota.
+- **Opções:** A) manter e pôr a nota "o [Pra 13] dá X como líder do campeonato" na observação; B) trocar pelos da Wikipédia es
+  (Euskeria SC em 1913 e 1914, CD Hispano-América em 1916, Fortuna SC em 1918).
+- **Prova:** https://www.rsssf.org/tablesc/cubachamp.html (notas [*1] a [*5]);
+  https://es.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba (a tabela "Títulos nacionales por años").
+- **Recomendação:** A. O escopo aprovado é a lista da RSSSF, e a en também a segue. A es copia o "championship leader" das
+  notas.
+- **Ids:** CUB1-017.
+
+#### D-113 (CUB1-D5) 1980: os 6 de baixo, mandados para a Segunda División de 1981, contam como rebaixados?
+- **Hoje:** não há rebaixado em 1980.
+- **Opções:** A) marcar como rebaixados os 6 (Santiago de Cuba, Holguín, Sancti Spíritus, Matanzas, Ciego de Ávila e
+  Granma), com a nota "a liga passou de 14 para 8"; B) sem marca, só a nota.
+- **Prova:** https://www.rsssf.org/tablesc/cuba80.html ("top eight teams to comprise the Primera División 1981; bottom six
+  teams the Segunda División"; o Guantánamo ficou com a 8ª vaga por W.O. sobre o Santiago).
+- **Recomendação:** A. Os 6 jogaram a 2ª divisão no ano seguinte por causa da posição na tabela. Em 2009/10 a página diz
+  "relegated" com todas as letras, e isso dispensa decisão.
+- **Ids:** CUB1-002.
+
+#### D-114 (GUI1-D1) Confirmar o escopo, a lista da RSSSF contra a Wikipédia, 2004 e 2019/20
+- **Hoje:** 55 edições de 1965 a 2025/26, os 54 campeões da lista da RSSSF e 1997 cancelado. Onde a Wikipédia diverge
+  (1965, 1970 e 1982; os títulos de 1969 e de 1973 a 1977, anos sem edição na RSSSF) fica a RSSSF, com nota. 2004 entra
+  sem jogos, com o Fello Star (vencedor da copa, "considered champions by the federation"). 2019/20 (abandonado) fica com
+  o Horoya AC, o líder. A coleta escreveu "decisão do Guilherme, 16/12", mas não há registro em `decisoes-guilherme.md`
+  nem em `pedidos-africa.md`.
+- **Opções:** A) confirmar como está (lista da RSSSF, com aviso nas edições em que as Wikipédias divergem; 2004 e 2019/20
+  com a nota da federação e o aviso de que a fr e a en não contam 2004); B) seguir a Wikipédia (fr = en: 59 títulos, com
+  1969 e 1973-77; 2004 sem campeão).
+- **Prova:** https://www.rsssf.org/tablesg/guineachamp.html (notas [*1] e [*2]; "1973-77 not held");
+  https://fr.wikipedia.org/wiki/Championnat_de_Guin%C3%A9e_de_football (palmarès; 2019-20: "aucun titre ne sera décerné"
+  segundo o presidente da LGFP, footrdc.com de 30/04/2020, mas o palmarès conta o Horoya);
+  https://en.wikipedia.org/wiki/Guin%C3%A9e_Championnat_National ("Champions").
+- **Recomendação:** A. É a D-44 A (Sudão: lista da RSSSF, com aviso) e o que a coleta já fez; as 50 outras edições batem
+  com as duas Wikipédias. A Wikipédia não tem fonte para 1973-77 e a RSSSF diz "not held".
+- **Ids:** GUI1-019, GUI1-020.
+
+#### D-115 (GUI1-D2) Vices das finais da lista de campeões (1965, 1980, 1982, 1983)
+- **Hoje:** essas 4 edições ficam sem vice; a final está só na observação. Em 1968/69, com a mesma forma na lista ("4-0
+  Kankan (Milo FC)"), o pacote grava o vice (Milo FC de Kankan).
+- **Opções:** A) gravar o perdedor da final como vice em 1980 (Gbessia FC), 1982 (Kakimbo FC) e 1983 (Horoya AC), com
+  a final na observação (Gbessia FC e Kakimbo FC entram como clubes novos, sem jogos); 1965 sem vice, com nota (o
+  "Kindia" é a seleção do distrito, que só depois virou clube); B) como está (sem vice, só a nota).
+- **Prova:** https://www.rsssf.org/tablesg/guineachamp.html ("1965 Conakry II 2-1 Kindia", "1980 AS Kaloum Star 1-0 Gbessia
+  FC", "1982 AS Kaloum Star 2-1 Kakimbo FC", "1983 Hafia FC 1-1 3-3 1-0 Horoya AC"; e "between independence and 1970,
+  teams were formed at district level ... Sily Club de Kindia to Gangan"). Não há 2ª fonte para essas finais.
+- **Recomendação:** A. É o que a lista dá, na mesma forma da 1968/69, que já tem vice. 2001 e 2002 (finais que estão nos
+  jogos do pacote) não precisam de decisão: vão no GUI1-003.
+- **Ids:** GUI1-003.
+
+#### D-116 (GUI1-D3) Hafia FC e Horoya AC "dissolvidos em 1980 e refundados em 1983": um clube só?
+- **Hoje:** um cadastro cada, de 1965 (Hafia, com o Conakry II) e de 1986 (Horoya) até hoje; os 11 títulos do Hafia
+  juntos.
+- **Opções:** A) um clube só cada, com a nota da dissolução na observação; B) separar antes e depois de 1980-1983 (D-29 a
+  (2): refundação = outro clube).
+- **Prova:** https://www.rsssf.org/tablesg/guineachamp.html (NB: "Hafia FC and Horoya AC were dissolved in 1980 and
+  refounded in 1983", e na mesma página "11 Hafia FC [includes Conakry II]"); https://en.wikipedia.org/wiki/Hafia_FC
+  (16 títulos, Copa dos Campeões da CAF de 1980, 1983 e 1984 com o nome);
+  https://fr.wikipedia.org/wiki/Horoya_Athletic_Club (em 1984 o Estado "se désengage" dos clubes; o Horoya passa a
+  "Conakry 3").
+- **Recomendação:** A. As três fontes contam a história como uma só (a própria RSSSF soma os títulos); a "refundação" foi
+  a reorganização dos clubes pelo Estado, com o mesmo nome. Fica como exceção registrada à D-29 a (2).
+- **Ids:** GUI1-017.
+
+Pacote do commit 2fd710ea. Relatório: `docs/revisao/pur-1.md`. As identidades e o escopo da "opção A" não estão em
+`docs/revisao/decisoes-guilherme.md`. Julguei pela D-29 a e pela regra do Pas Hamedan: com prova de continuidade, um clube só;
+sem prova, clubes separados.
+
+#### D-117 (PUR1-D1) A temporada 2010 da PRSL é a Supercopa DirecTV? Importar os 31 jogos?
+- **Hoje:** a edição 2010 tem só o campeão, River Plate Ponce. Não tem vice nem jogos. A observação diz que "a página p-rico2010 é
+  da Supercopa DirecTV".
+- **Opções:**
+  - A) importar a p-rico2010 como a edição 2010. São 31 jogos: grupos A e B, semifinais, 3º lugar e a final River Plate 1-0 e 2-0
+    Puerto Rico Islanders. O vice passa a ser o Puerto Rico Islanders, que entra como clube novo de Porto Rico.
+  - B) deixar como está, só com o campeão.
+- **Prova:** https://en.wikipedia.org/wiki/2010_Puerto_Rico_Soccer_League_season ("The 2010 Puerto Rico Soccer League season
+  (officially known as the SúperCopa DirecTV 2010)"); https://es.wikipedia.org/wiki/Temporada_2010_de_la_PRSL (diz o mesmo);
+  https://www.rsssf.org/tablesp/p-rico2010.html (os 31 jogos e as tabelas);
+  https://en.wikipedia.org/wiki/List_of_Puerto_Rican_football_champions (2010: River Plate 3-0 no agregado sobre o Islanders).
+- **Recomendação:** A. Duas Wikipédias dizem que a Supercopa foi a temporada da liga, e a página da RSSSF já está baixada.
+- **Ids:** PUR1-001.
+
+#### D-118 (PUR1-D2) Entram as edições de 1982 (Brujos de Guayama) e 1990 (Guayama Cruz Azul)?
+- **Hoje:** não há edição de 1982 (a lista da RSSSF diz "not known") nem de 1990 (a lista não tem a linha). O escopo A segue a lista
+  da RSSSF.
+- **Opções:**
+  - A) criar as edições 1982 e 1990, só com o campeão e uma observação com as fontes. Em 1994 fica só o Don Bosco, com uma nota de que
+    a Wikipédia dá também o "Rafael Santiago".
+  - B) manter a lista da RSSSF e pôr os dois títulos só na observação.
+- **Prova:** https://futbolboricua.co/historia-clubes-pr/ (a fonte que a própria lista da RSSSF cita, com recortes do El Nuevo Día e
+  do El Vocero) traz "1982 – Brujos de Guayama" e "1990 – Guayama Cruz Azul".
+  https://en.wikipedia.org/wiki/List_of_Puerto_Rican_football_champions traz 1982 "Guayama FC" e 1990 "Cruz Azul (Guayama)".
+  https://es.wikipedia.org/wiki/Liga_de_f%C3%BAtbol_de_Puerto_Rico traz "1990-91 Cruz Azul (Guayama)". O "Rafael Santiago" de
+  1994 aparece só nas Wikipédias en e es.
+- **Recomendação:** A. As duas edições têm duas ou três fontes que concordam, e a lista da RSSSF não tem a linha de 1990.
+- **Ids:** PUR1-002.
+
+#### D-119 (PUR1-D3) O San Juan FC (campeão de 1915 e 1920) é o Real San Juan FC (campeão de 1922, 1926 e 1936)?
+- **Hoje:** são dois cadastros, "San Juan FC (1915–1920)" e "Real San Juan FC".
+- **Opções:**
+  - A) juntar num cadastro "Real San Juan FC", com "San Juan FC" como nome de época até 1920 (D-03). O clube fica com 5 títulos.
+  - B) manter separados.
+- **Prova:** https://futbolboricua.co/se-redescubre-el-edicto-real-del-real-san-juan/ publica o edito de 20/01/1921 do Palácio
+  Real, que concede o título de Real à "Sociedad Deportiva San Juan Foot-Ball Club". https://futbolboricua.co/historia-clubes-pr/
+  lista os 5 títulos num clube só.
+- **Recomendação:** A. É só uma troca de nome na mesma cidade, a regra 3 da D-29 a.
+- **Ids:** PUR1-003.
+
+#### D-120 (PUR1-D4) Interguayamés, Atlético Guayamés e Brujos de Guayama são o Guayama FC?
+- **Hoje:** Guayama tem quatro cadastros:
+  - Interguayamés FC (1964);
+  - Atlético Guayamés (1976 e 1977);
+  - Brujos de Guayama (1983, 1985 e 1987);
+  - Guayama FC (1971, 1974, 1991 e de 2012 em diante).
+- **Opções:**
+  - A) um cadastro só, "Guayama FC", com os nomes de época (D-03). Ficam 9 títulos, ou 11 com a PUR1-D2.
+  - B) manter os quatro cadastros.
+- **Prova:** https://futbolboricua.co/historia-clubes-pr/ (verbete "Guayama FC": "1964 – Interguayamés FC ... 1976 – Atlético
+  Guayamés ... 1982 a 1987 – Brujos de Guayama, 1990 – Guayama Cruz Azul, 1991 – Guayama").
+  https://en.wikipedia.org/wiki/Guayama_FC (fundado em 1959, apelido "Los Brujos": "won their first league title in the 1963/64
+  season under the name of Interguayames FC"; a página erra o ano de 1981).
+- **Recomendação:** A. São duas fontes, é a mesma cidade e só o nome muda (regra 3 da D-29 a).
+- **Ids:** PUR1-004.
+
+#### D-121 (PUR1-D5) Os Vaqueros de Bayamón (2005) são o Bayamón FC?
+- **Hoje:** são dois cadastros. A regra do `clubes_pur.py` os separa sem dar prova.
+- **Opções:**
+  - A) juntar, com "Vaqueros de Bayamón" como nome de época em 2005.
+  - B) manter separados.
+- **Prova:** https://en.wikipedia.org/wiki/Bayam%C3%B3n_FC ("formed on May 15, 1999 ... Liga Mayor ... champions in the years 2000
+  and 2002 ... inactive from 2006 to 2008"). Os campeões da Liga Mayor de 2000 e 2002 na lista da RSSSF são os "Vaqueros
+  (Bayamón)". https://futbolboricua.co/historia-clubes-pr/ põe no Bayamón FC "2000 (Liga Mayor) Vaqueros Bayamón".
+- **Recomendação:** A. O Bayamón-Lincoln, que jogou o torneio oficial até 2002, continua separado.
+- **Ids:** PUR1-005.
+
+#### D-122 (PUR1-D6) O "Guaynabo" do Apertura 2023 é o Guaynabo Gol (e não o Guaynabo FC)?
+- **Hoje:** os 7 jogos e a linha da tabela estão no cadastro "Guaynabo FC", o clube do Clausura 2024 em diante.
+- **Opções:**
+  - A) passar para o "Guaynabo Gol", que já tem 2018/19, 2021 e 2022.
+  - B) deixar no Guaynabo FC, como a tabela da RSSSF escreve.
+- **Prova:** https://en.wikipedia.org/wiki/2023%E2%80%9324_Liga_Puerto_Rico_season põe o Guaynabo Gol SC no Apertura 2023 e o
+  Guaynabo FC só no Clausura 2024. O ogol dá os 7 jogos ao Guaynabo Gol:
+  https://www.ogol.com.br/jogo/2023-09-02-metropolitan-fa-guaynabo-gol/9745577 .
+- **Recomendação:** A, com duas fontes contra uma.
+- **Ids:** PUR1-006.
+
+#### D-123 (PUR1-D7) O "Club de Fútbol (Maunabo)" de 2001/02 é o Leones de Maunabo?
+- **Hoje:** está no cadastro do Leones de Maunabo. Os Leones são da Liga Mayor dissidente, onde foram campeões em 1997.
+- **Opções:**
+  - A) cadastro próprio, "CF Maunabo", em 2001/02.
+  - B) deixar como está.
+- **Prova:** https://www.rsssf.org/tablesp/p-rico02.html (a tabela de 2001/02 escreve "Club de Fútbol (Maunabo)");
+  https://www.rsssf.org/tablesp/p-rico98.html ("Leones (Maunabo)" na Liga Mayor de 1998). Nenhuma fonte liga os dois.
+- **Recomendação:** A. Sem prova de continuidade, os clubes ficam separados (regra do Pas Hamedan).
+- **Ids:** PUR1-017.
+
+#### D-124 (AUS1-D1) Aceitar o ozfootball.net para os jogos que faltam (1984 a 1993/94) e para conferir datas, mandos e artilheiros?
+- **Hoje:** a aus-1 não tem os jogos da fase regular de 1984 a 1995/96 (menos 30 de 1987) nem a fase final de 1986, 1989/90 e
+  1990/91; 436 jogos estão sem data; não há artilheiros de verdade (AUS1-005). A coleta já sugeria o ozfootball no recado.
+- **Opções:**
+  - A) aceitar o ozfootball (arquivo de John Punshon e Greg Stock, com a fonte de cada temporada, ex. "National Soccer
+    League Season Guide 2002/3 by Andrew Howe"): importar os 2.259 jogos da fase regular de 1984 a 1993/94 e os 23 da fase
+    final de 1986, 1989/90 e 1990/91, só nas temporadas em que a tabela calculada fecha com a da RSSSF, com a fonte no jogo
+    e um aviso na edição; usar as datas dele onde o pacote não tem; usar a lista de artilheiros onde ela confere com a
+    Wikipédia ou a RSSSF (D-75);
+  - B) não usar (as edições seguem só com a tabela e a fase final).
+- **Prova:** https://www.ozfootball.net/ark/NSL/NSL.shtml (índice); exemplo https://www.ozfootball.net/ark/NSL/1984/1984NSLResults.html
+  (cada jogo com data, estádio, árbitro, público, escalações e autores). Na amostra desta revisão: as tabelas do ozfootball
+  batem com as da RSSSF em 279 de 287 linhas (1977 a 1993/94; nas 8 diferentes o erro é do ozfootball em 5 e da RSSSF ou
+  do pacote em 3); dos 1.446 jogos de 1977 a 1983, os placares batem com o ogol em todos menos 5 (e nesses 5 as tabelas
+  fecham com o pacote); nos 781 jogos de 1996/97 a 2000/01, nenhum placar diferente da RSSSF. Os campeões da lista dele
+  batem 28 de 28.
+- **Recomendação:** A. É a única fonte com os jogos de 1984 a 1993/94, já conferida por amostra grande contra duas fontes
+  (RSSSF e ogol), e é a que a Wikipédia en cita para as tabelas. O mesmo critério da D-98 (dimos na Malásia: só onde fecha
+  com a RSSSF, com aviso).
+- **Ids:** AUS1-018, AUS1-004, AUS1-005, AUS1-019.
+
+#### D-125 (AUS1-D2) O Brisbane Lions da NSL (1977-1988) é o Brisbane Roar da A-League?
+- **Hoje:** dois clubes: "Brisbane Lions" (12 temporadas da NSL, de 1977 a 1988) e "Brisbane Roar" (A-League desde 2005/06,
+  3 títulos). A coleta marcou o caso como "a confirmar" em coleta/aus-1/clubes_aus.py, mas o recado diz "nada espera o
+  Guilherme".
+- **Opções:**
+  - A) juntar: o Roar é o time do Lions que entrou na A-League (o clube conta a fundação em 1957 como Hollandia-Inala; o ogol
+    já trata os dois como um só e põe "Brisbane Roar" na NSL de 1977 a 1983);
+  - B) separados (como está): o Lions FC de 1957 continua existindo (NPL Queensland), com a sua própria história da NSL; o Roar
+    foi a franquia nova da A-League, que o Lions dirigiu por três anos e depois largou ("relinquished ownership").
+- **Prova:** https://en.wikipedia.org/wiki/Brisbane_Roar_FC ("founded 1957 as Hollandia-Inala"; "Queensland Lions ... withdrew
+  their senior men's team from local competition to enter it as Queensland Roar ... after three financially challenging years,
+  Queensland Lions relinquished ownership of the Roar and reformed their men's team in the local senior men's competition");
+  https://en.wikipedia.org/wiki/Lions_FC (clube de 1957 em atividade; "for the A-League Men team formerly operated by the
+  Queensland Lions SC, see Brisbane Roar"); ogol: os JSON da coleta (data/coleta/aus-1/ogol/) com "Brisbane Roar" de 1977 a
+  1983.
+- **Recomendação:** B. O clube que jogou a NSL é o Lions FC, que segue vivo com o nome e a história; o Roar é uma franquia
+  nova da A-League (D-29 a 2: franquia que cria time novo = outro clube; parecido com a D-90, em que a vaga passou a outro
+  dono). Muda pouco no painel (o Lions não tem título da NSL). Se escolher A, o "Brisbane Lions" vira nome de época do Roar.
+- **Ids:** AUS1-021.
+
+#### D-126 (AUS1-D3) Três identidades da NSL (partes a, b, c)
+- **a) Newcastle Breakers (1991-2000) x Newcastle United / Newcastle Jets (2000 em diante)**
+  - Hoje: separados.
+  - Opções: A) como está (o Newcastle United de 2000 é clube novo, de Con Constantine, depois que a licença dos Breakers foi
+    cassada); B) juntar (a RSSSF escreve "Newcastle Breakers were renamed Newcastle United").
+  - Prova: https://www.rsssf.org/tablesa/aus01.html (NB da tabela); https://en.wikipedia.org/wiki/Newcastle_Jets_FC ("formed in
+    2000 by Con Constantine from the remnants of the Newcastle Breakers. The Breakers were dissolved when Soccer Australia
+    revoked its NSL license"); https://en.wikipedia.org/wiki/Newcastle_Breakers_FC ("dissolved 2000").
+  - Recomendação: A (licença cassada e clube novo = outro clube, D-29 a 2).
+  - Ids: AUS1-022.
+- **b) Football Kingz (NSL 1999/00-2003/04) x New Zealand Knights (A-League 2005/06-2006/07)**
+  - Hoje: separados.
+  - Opções: A) como está; B) juntar (a Wikipédia en diz que os Knights foram "formed from the Football Kingz").
+  - Prova: https://en.wikipedia.org/wiki/New_Zealand_Knights_FC ("founded 2004 (from disestablished Football Kingz FC)");
+    https://en.wikipedia.org/wiki/Football_Kingz_FC ("dissolved 2004 (replaced by New Zealand Knights FC)").
+  - Recomendação: A (o Kingz foi desfeito e substituído por uma licença nova da A-League; nenhuma fonte conta os dois como um
+    só clube com uma história contínua).
+  - Ids: AUS1-023.
+- **c) Nome do clube de Morwell/Gippsland na NSL (1992/93 a 2000/01)**
+  - Hoje: "Falcons 2000" (o nome do clube refundado em 2001, que nunca jogou a NSL), com Morwell Falcons, Gippsland Falcons e
+    Eastern Pride de nomes de época.
+  - Opções: A) "Eastern Pride" (o último nome do clube que jogou a NSL, como manda a regra da coleta para clube desfeito),
+    com os nomes de época; B) como está.
+  - Prova: https://en.wikipedia.org/wiki/Falcons_2000_SC ("dissolved = 2001 as Eastern Pride"; "The club was re-established in
+    2001 as Falcons 2000 and rejoined the Tier 9 Latrobe Valley Soccer League").
+  - Recomendação: A (refundação = outro clube, D-29 a 2; muda só o nome de exibição).
+  - Ids: AUS1-024.
+
+#### D-127 (VEN2-D1) Os "El Vigía": El Vigía FC (anos 1990) e Unión Atlético El Vigía (2001-2006) são o mesmo clube?
+- **Hoje:** três cadastros: "El Vigía FC" (ven-1 até 2000/01; campeão da 2ª em 1992/93), "Unión Atlético El Vigía"
+  (2ª de 2001/02 a 2005/06, campeão em 2002/03; nos jogos de 2001/02 a RSSSF o chama só de "El Vigía") e "Atlético El Vigía"
+  (2006/07 em diante; comprou a licença do Deportivo ItalMaracaibo, RSSSF venez07, e está separado pela D-29 a, certo).
+- **Opções:** A) como está (três cadastros); B) juntar El Vigía FC e UA El Vigía (troca de nome na mesma cidade, D-29 a 3),
+  com o Atlético El Vigía à parte.
+- **Prova:** o El Vigía FC sai da ven-1 depois de 2000/01 e um "El Vigía" aparece na 2ª de 2001/02
+  (https://www.rsssf.org/tablesv/venez01.html , https://www.rsssf.org/tablesv/venez02.html); a Wikipédia es e a en contam os
+  títulos de 1992/93, 2002/03 e 2006/07 como de um clube só (https://en.wikipedia.org/wiki/Venezuelan_Segunda_Divisi%C3%B3n ,
+  "Atlético El Vigía 3 títulos"), mas a en junta também o Atlético, que a RSSSF diz ter comprado outra licença.
+  https://www.rsssf.org/tablesv/venez07.html ("Atlético El Vigía FC bought the license of Deportivo ItalMaracaibo").
+- **Recomendação:** A até achar uma 2ª fonte que diga que a UA El Vigía é o El Vigía FC renomeado (a queda de 2000/01 sugere,
+  mas não prova). Qualquer que seja a resposta, a ven-copa precisa ligar o "El Vigía" de 2017-2025 ao Atlético El Vigía, como a
+  ven-1 e a ven-2 (VEN2-009).
+- **Ids:** VEN2-009.
+
+#### D-128 (VEN2-D2) Torneo de Adecuación 2015 da 2ª divisão: conta título?
+- **Hoje:** conta (Monagas SC campeão, Deportivo JBL Zulia vice). Na 1ª divisão a D-47 deixou a Adecuación 2015 com aviso e
+  sem título.
+- **Opções:** A) conta (como está), com nota de que a D-47 é da 1ª; B) edição com aviso, sem título (como a D-47).
+- **Prova:** a lista da RSSSF (https://www.rsssf.org/tablesv/venez2champ.html), o historial da Wikipédia es ("36.º",
+  https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Venezuela) e a lista da en (nº 36) contam o título; o argumento da D-47
+  ("as duas Wikipédias não contam") não vale para a 2ª.
+- **Recomendação:** A. As três fontes contam, e na 2ª o torneio deu acesso (Monagas e JBL subiram para 2016).
+- **Ids:** VEN2-024.
+
+#### D-129 (VEN2-D3) Peninsulares de Araya e Salineros de Araya: um clube só?
+- **Hoje:** dois cadastros em Araya (Sucre): Peninsulares de Araya (vice em 1986/87) e Salineros de Araya (campeão em 1990/91).
+- **Opções:** A) separados (como está); B) juntar (troca de nome na mesma cidade, D-29 a 3).
+- **Prova:** Wikipédia en, "Titles by team": "Peninsulares — 1 título (1990–91), vice 1986–87"
+  (https://en.wikipedia.org/wiki/Venezuelan_Segunda_Divisi%C3%B3n); a RSSSF (venez2champ) e a Wikipédia es dão os dois nomes sem
+  ligação.
+- **Recomendação:** A, até uma 2ª fonte (a en sozinha não basta).
+- **Ids:** VEN2-023.
+
+#### D-130 (BOL2-D1) O "31 de Octubre" de 2010 é qual clube?
+- **Hoje:** o "31 de Octubre-Huanuni [Oruro]" de 2010 está ligado ao 31 de Octubre de La Paz (o da bol-1 de 1966). A própria coleta deixou "a conferir".
+- **Opções:**
+  - A) 2010 = "31 de Octubre de Oruro" (o clube de Huanuni que a bol-1 já tem em 1975), separado do Empresa Minera Huanuni, porque o clube foi refundado em 2012 (D-29 a (2): refundação = outro clube).
+  - B) Um clube só, do "31 de Octubre de Oruro" de 1975 ao Empresa Minera Huanuni de 2012 em diante, com os nomes de época (o artigo da Wikipédia trata como o mesmo clube e põe "Club 31 de Octubre (anterior)" na ficha).
+- **Prova:** https://www.rsssf.org/tablesb/bol2010.html (linha 1189: "31 de Octubre-Huanuni ... [Oruro]"); https://es.wikipedia.org/wiki/Copa_Sim%C3%B3n_Bol%C3%ADvar_2010_(Bolivia) (o clube é ligado ao artigo do Empresa Minera Huanuni); https://es.wikipedia.org/wiki/Club_Empresa_Minera_Huanuni ("hasta el año 2012 conocido bajo el nombre de 31 de Octubre", "Fue refundado en 2012", "El Club perdería su personería jurídica poco después, renovándola a inicios de 2012 con un nuevo nombre", "Temporadas en Primera División: 1 (1975)").
+- **Recomendação:** A. Ligar ao de La Paz está errado com certeza (a página diz Oruro). Juntar ao Empresa Minera Huanuni só com prova de continuidade além da Wikipédia, que fala em refundação depois de perder a personalidade jurídica: é o caso do Pas Hamedan (D-90), sem prova = separado.
+- **Ids:** BOL2-015.
+
+#### D-131 (BOL2-D2) Universidad Cruceña e "Universidad Santa Cruz" (bol-1, 1969-1972) são o mesmo clube?
+- **Hoje:** dois cadastros. Universidad Cruceña na bol-2 (campeão de 1990, vice de 1989 e 1996, Nacional B 2011/12 e 2013/14, 2018, 2023); "Universidad Santa Cruz" na bol-1 (1969-1972).
+- **Opções:** A) juntar, com "Universidad Santa Cruz" como nome de época; B) separados (como está).
+- **Prova:** https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_Cruce%C3%B1a (clube da Universidade Gabriel René Moreno, Santa Cruz de la Sierra, fundado em 24/04/1954; "Temporadas en Primera División: 1 (1972)"); https://en.wikipedia.org/wiki/Club_Deportivo_Universidad_Cruce%C3%B1a (fundado em 1954); a RSSSF escreve "Universidad (Santa Cruz)", "Universidad GRM" e "Universidad SC" para o mesmo clube na bol-2 (2001-2008).
+- **Recomendação:** A. Mesma cidade, mesma universidade, a Wikipédia conta a temporada de 1972 na 1ª divisão como do clube: é troca de nome (D-29 a (3)).
+- **Ids:** BOL2-016.
+
+#### D-132 (BOL2-D3) O "Francesa" da bol-1 (1975) é a Fancesa?
+- **Hoje:** "Francesa" (Sucre, 1975) é um cadastro à parte da Fancesa (Sucre) da bol-2.
+- **Opções:** A) juntar ("Francesa" é erro de digitação da fonte); B) separados (como está).
+- **Prova:** https://www.rsssf.org/tablesb/bolhist.html (linha 807: "5. Francesa Sucre"); a mesma RSSSF escreve "Francesa" para a Fancesa em 2013/14 (https://www.rsssf.org/tablesb/bol2014.html, linha 892), que a coleta já trata como erro de grafia; https://en.wikipedia.org/wiki/Academia_Deportiva_Fancesa (fundada em 10/03/1965, Sucre).
+- **Recomendação:** A. Não há clube "Francesa" em Sucre em nenhuma fonte; a Fancesa já existia em 1975 e a RSSSF repete a grafia errada.
+- **Ids:** BOL2-017.
+
+#### D-133 (LCA1-D1) O Platinum FC campeão de 2018, 2019 e 2021 é o "FC Platinum" de Babonneau de 2005/06?
+- **Hoje:** dois cadastros: "FC Platinum (Babonneau)" (2005/06, zona Norte, rebaixado) e "Platinum FC" (Vieux Fort; 2015 a 2023,
+  campeão de 2018, 2019 e 2021).
+- **Opções:** A) manter separados (hoje), com a divergência das fontes na observação dos dois; B) juntar num clube só (de
+  Babonneau, fundado em 2005, como dizem o ogol e a lista de fundações da RSSSF).
+- **Prova:**
+  - pelo clube de Vieux Fort: a lista de campeões da RSSSF ("Platinum FC (Vieux Fort North)",
+    https://www.rsssf.org/tabless/stluciachamp.html); a RSSSF de 2015 põe o Platinum FC na Southern Zone
+    (https://www.rsssf.org/tabless/stlucia2015.html); a Wikipédia en diz "based in Vieux Fort", com o Philip Marcellin Grounds e,
+    em 2016, o George Odlum Stadium, os dois em Vieux Fort (https://en.wikipedia.org/wiki/Platinum_FC ;
+    https://en.wikipedia.org/wiki/2016_SLFA_First_Division); o The Voice de 20/07/2017 conta o Platinum FC campeão da competição
+    de Vieux Fort South, no Marcellin Grounds
+    (https://thevoiceslu.com/2017/07/platinum-fc-wins-o-b-sadoo-football-competition/);
+  - pelo clube de Babonneau: a lista de fundações da RSSSF ("2005 Platinum FC (Babonneau)",
+    https://www.rsssf.org/tabless/stluciafound.html) e o ogol ("FC Platinum Babonneau", fundação 2005, cidade Babonneau,
+    https://www.ogol.com.br/equipe/fc-platinum-babonneau/29125). Mas o ogol põe nessa equipe os jogos de 2018 a 2023 do campeão de
+    Vieux Fort;
+  - o "FC Platinum" de 2005/06 é o da liga de Babonneau ("Babonneau 0-3 Platinum", https://www.rsssf.org/tabless/stlucia05.html), e
+    um "FC Platinum" joga a Silver Division de 2010 e 2011 com clubes de Castries (Choppers, Faux-a-Chaux, Pioneers;
+    https://www.rsssf.org/tabless/stlucia2011.html e stlucia2012.html).
+- **Recomendação:** A. Quatro fontes independentes põem o campeão em Vieux Fort, no sul da ilha. Babonneau fica no norte, no
+  distrito de Castries. As duas fontes de Babonneau dão a mesma data de 2005, que é a do clube da liga de Babonneau. Pela regra do
+  Pas Hamedan, sem prova de continuidade os dois ficam separados. Não usar o escudo do ogol no Platinum FC sem conferir com o logo da
+  Wikipédia (LCA1-016).
+- **Ids:** LCA1-006, LCA1-016.
+
+#### D-134 (LCA1-D2) 2010 e 2016: como marcar os rebaixados que estão fora da classificação parcial?
+- **Hoje:** em 2010 a classificação tem só os 4 semifinalistas. Em 2016 tem só os 3 primeiros. Os rebaixados que a página dá não
+  aparecem: em 2010, Roots Alley Ballers e GSYO; em 2016, Ciceron Seagulls e Rovers United. O Rovers United de 2016 nem está no
+  pacote, porque só tem jogos sem placar.
+- **Opções:**
+  - A) 2010 pela D-02: do 1º ao 4º pelo mata-mata, como está; do 5º ao 8º os eliminados na 1ª fase, pela tabela de 23/08 (Rovers
+    United, Challengers, Roots Alley Ballers e GSYO, com a nota "tabela parcial"). Roots Alley Ballers e GSYO ficam marcados como
+    rebaixados. Em 2016, Ciceron Seagulls e Rovers United entram sem posição, na lista embaixo da D-38, com a marca de rebaixado;
+  - B) só uma nota na edição ("Rebaixados: ..."), sem linha na classificação;
+  - C) como está.
+- **Prova:** RSSSF stlucia2011, linha 92: "Relegated: Roots Alley Ballers FC, GSYO FC" (é a página de 2010), e a tabela "Reported
+  Table (Aug 23)" (https://www.rsssf.org/tabless/stlucia2011.html); RSSSF stlucia2016, linha 53: "Relegated: Ciceron Seagulls,
+  Rovers United" (https://www.rsssf.org/tabless/stlucia2016.html). Nenhum dos quatro joga a edição seguinte (2011: os 8 da
+  stlucia2012; 2017: os 7 da stlucia2017).
+- **Recomendação:** A. A D-02 já manda ordenar pela fase alcançada, e a D-38 já tem a lista embaixo para quem está fora da tabela.
+  Rebaixamento é dado de título e de classificação (gravidade alta). O mesmo defeito do código comum (CUB1-002, LBY1-001) é o que
+  esconde esses rebaixados.
+- **Ids:** LCA1-001.
+
+#### D-135 (UZB1-D1) Identidade de quatro clubes que a coleta marcou "a confirmar"
+- **Hoje:** a) "Kokand" (1992-2003) e "Kokand 1912" (2015-2026) separados; b) "Kimyogar Chirchiq" é um clube só com o
+  Chirchiq FK de 1992-1995 e o Kimyogar de 2000-2001; c) o "FK Guliston" de 2000 está no Guliston (Shifokor de 1993-1994);
+  d) Kimyogar Olmaliq (1992) separado do OKMK.
+- **Opções:**
+  - a) Kokand: A) separados, como está (refundação: o clube "pulou as temporadas 2010-2011, deixando de existir, e foi
+    revivido em 2012"); B) juntar (as três fontes contam uma história só, e o nome "Qo'qon 1912" já existia em 2002).
+  - b) Chirchiq: A) separar: "Chirchiq" (1992-1995) e "Kimyogar Chirchiq" (2000-2001); B) como está.
+  - c) Guliston 2000: A) como está (no Guliston), com a nota da RSSSF; B) no Yangiyer (mudança de cidade = mesmo clube,
+    D-29 a 1).
+  - d) Kimyogar Olmaliq x OKMK: A) separados, como está; B) juntar.
+- **Prova:**
+  - a) https://ru.wikipedia.org/wiki/Коканд_1912_(футбольный_клуб) ("сезоны-2010—2011 клуб пропустил, фактически перестав
+    существовать. В 2012 году он был возрождён под названием «Коканд 1912»"; nomes "2002—2006 «Коканд 1912»");
+    https://en.wikipedia.org/wiki/FC_Kokand_1912 ("In 2010–2011, the club actually ceased to exist. In 2012, the club was
+    revived"); https://www.rsssf.org/tableso/oez-names.html ("QO'QON 1912 FK 1992-01 TEMIRYO'LCHI Qo'qon").
+  - b) https://ru.wikipedia.org/wiki/Чирчик_(футбольный_клуб) (fundado em 1988 como "Сельмашевец", "Чирчик" de 1990 a
+    1995, extinto em 1995, 12º da Oliy Liga em 1992) e https://ru.wikipedia.org/wiki/Кимёгар_(футбольный_клуб,_Чирчик)
+    (fundado em 1953 como "Химик", "Кимёгар" de 1992 a 2008; em 1992 foi o 2º da fase final da Segunda Liga, no mesmo ano
+    em que o Chirchiq FK jogava a Oliy Liga; Oliy Liga em 2000-2001).
+  - c) https://www.rsssf.org/tableso/oez99.html ("FK Yangier moved to Gulistan and renamed FK Gulistan"; "No teams were
+    relegated"); https://en.wikipedia.org/wiki/FK_Guliston (conta 2000 como temporada dele; "In 2001 FK Guliston and FK
+    Yangiyer merged into FK Sirdaryo"); https://ru.wikipedia.org/wiki/Гулистан_(футбольный_клуб) ("1994—2004 —
+    «Гулистан»", sem falar do Yangiyer); a RSSSF de 2000 ainda tem um "FK Yangiyer" na copa (oez00).
+  - d) https://ru.wikipedia.org/wiki/Кимёгар_(футбольный_клуб,_Алмалык) (1990-1994, extinto) e
+    https://ru.wikipedia.org/wiki/АГМК_(футбольный_клуб) ("основан в 2004 году ... как преемник расформированных в 1994 и
+    1988 годах"); a RSSSF oez-names liga os dois ("OLMALIQ FK 1992- KIMYOGAR Olmaliq").
+- **Recomendação:** a) A, com a nota "o clube atual se diz o mesmo" nos dois: é refundação depois de dois anos sem time
+  (D-29 a 2; o caso Pas Hamedan de 15/12: sem prova de continuidade, separado). b) A: são dois clubes com fundação,
+  nomes e divisões diferentes no mesmo ano de 1992 (não é troca de nome). c) A: as provas se dividem (a RSSSF diz mudança;
+  as duas Wikipédias contam o ano no Guliston); a nota da RSSSF fica na observação. d) A: dez anos entre a extinção e a
+  fundação do AGMK.
+- **Ids:** UZB1-024 (a), UZB1-010 (b), UZB1-025 (c), UZB1-027 (d).
+
+#### D-136 (UZB1-D2) Aceitar a matriz de resultados da Wikipédia ru para os jogos que faltam e para consertar 2001?
+- **Hoje:** faltam 3 jogos em 1996, 64 em 1997 (rodadas 1 a 7), 1 em 1999, 10 em 2000 e 11 em 2001 ("nenhuma fonte
+  acessível tem"); em 2001 a RSSSF tem também jogos trocados (UZB1-002) e a tabela refeita dos jogos do pacote fecha com a
+  da RSSSF em só 4 de 18 clubes.
+- **Opções:**
+  - A) importar da matriz da Wikipédia ru os jogos que faltam (placar e mando, sem data), com a fonte no jogo e aviso na
+    edição, só nas edições em que a tabela refeita fecha com a da RSSSF, e usar a mesma matriz para escolher o jogo certo
+    nos casos trocados de 2001;
+  - B) não usar (as edições seguem com "jogos incompletos").
+- **Prova:** https://ru.wikipedia.org/wiki/Чемпионат_Узбекистана_по_футболу_1997 (e 1996, 1999, 2000, 2001: seção
+  "Результаты матчей"). A tabela refeita da matriz ru fecha com a da RSSSF em 16 de 16 clubes em 1996, 16 de 18 em 1997 (os
+  outros 2 são erros de digitação da RSSSF, UZB1-015), 16 de 16 em 1999, 15 de 20 em 2000 e 17 de 18 em 2001
+  (revisao/UZB1/ru_matriz_tabela.txt). No resto do pacote a matriz ru bate com os jogos em 6.826 dos 7.045 casados.
+- **Recomendação:** A. É a única fonte com esses jogos e fecha com a RSSSF; é o mesmo critério da D-98 (dimos, só onde
+  fecha com a RSSSF, com aviso) e da AUS1-D1.
+- **Ids:** UZB1-014, UZB1-002 (e o 2000 de UZB1-003).
+
+#### D-137 (ATG1-D1) Celtics (2012/13) = Smitty (Goldsmitty)?
+- **Hoje:** o Celtics de 2012/13 é um clube à parte do Smitty (Goldsmitty em 2009/10, Smitty em 2010/11). A coleta diz que "a RSSSF não liga os dois".
+- **Opções:** A) um clube só, com os nomes de época Goldsmitty (2009/10), Smitty (2010/11) e Celtics (2012/13); B) como está, separados.
+- **Prova:** https://www.rsssf.org/tablesa/antig2012.html ("Promoted: Celtics (formerly Goldsmitty and Smitty), Fort Road"); o ogol chama o clube de "Goldsmitty Celtic" de 2009/10 a 2012/13 (https://www.ogol.com.br/jogo/2009-11-27-sap-fc-goldsmitty-celtic/1241316); a Wikipédia en de 2011-12 o chama de "A&R Smitty FC" (https://en.wikipedia.org/wiki/2011%E2%80%9312_Antigua_and_Barbuda_Premier_Division).
+- **Recomendação:** A. A própria página da RSSSF que a coleta usou diz "formerly Goldsmitty and Smitty". O ogol concorda, e é troca só de nome (D-29 a, item 3).
+- **Ids:** ATG1-002.
+
+#### D-138 (ATG1-D2) Villa Lions = Aston Villa? (a) o clube atual; (b) o Aston Villa de 1974/75
+- **Hoje:** o Villa Lions (campeão em 1983/84 e 1985/86, na 1ª até 2010/11) e o Aston Villa (Antígua) (de 2018/19 em diante) são dois clubes. O Aston Villa de 1974/75 está junto do de 2018/19.
+- **Opções:**
+  - a) A: juntar o Villa Lions e o Aston Villa (Antígua), com os nomes de época; B: como está;
+  - b) A: o Aston Villa de 1974/75 fica no mesmo clube, com a dúvida na observação; B: separá-lo como "Aston Villa (1974)", até achar prova.
+- **Prova:** https://www.rsssf.org/tablesa/antig2017.html (First Division 2016/17: "[*] Villa Lions were renamed Aston Villa"); https://en.wikipedia.org/wiki/F.C._Aston_Villa_(Antigua_and_Barbuda) ("Football Club Aston Villa or Villa Lions ... founded in 1968 ... as the Villa Lions", com os títulos de 1983-84 e 1985-86); a lista de campeões da en liga o Villa Lions ao F.C. Aston Villa (https://en.wikipedia.org/wiki/Antigua_and_Barbuda_Premier_Division); o ogol chama o clube atual de "Aston Villa Lions".
+- **Recomendação:** a) A. São duas fontes, e é troca de nome na mesma cidade (St. John's; D-29 a, item 3). b) A. A en dá o clube como fundado em 1968 com os dois nomes, então o Aston Villa de 1974/75 cabe na mesma linha. Se preferir a regra estrita do Pas Hamedan, a opção é B, porque nenhuma fonte cita 1974/75.
+- **Ids:** ATG1-003 (e ATG1-016, a cidade).
+
+#### D-139 (ATG1-D3) 2011/12: importar os 90 jogos do ogol?
+- **Hoje:** a edição tem só a tabela final da RSSSF (a página não tem os jogos).
+- **Opções:** A) importar os 90 jogos do ogol (cache da coleta) com fonte "ogol", com a tabela da RSSSF como classificação e a diferença de 1 gol na observação; B) como está, só a tabela.
+- **Prova:** `data/cache/ogol-atg-1/40804.json` (jogos de 15/10/2011 a 22/02/2012, por exemplo https://www.ogol.com.br/jogo/2011-10-15-pigotts-bullets-sea-view-farm/2142568). A soma dá a tabela da RSSSF (https://www.rsssf.org/tablesa/antig2012.html) em 7 dos 10 clubes; nos outros 3 a diferença é de 1 gol (um placar). Nas outras 16 temporadas, o ogol deu 1.524 de 1.558 placares iguais ao pacote (`revisao/ATG1/comparar_ogol.txt`). Precedente: a D-78 (civ-1, Soccerway conferido com as tabelas).
+- **Recomendação:** A. É a mesma regra da D-78, e o ogol fecha com a tabela quase toda. Uma ressalva: as datas do ogol nas temporadas antigas erram por 1 dia (em 2009/10, todas). Recomendo guardar as datas com uma nota de "data do ogol".
+- **Ids:** ATG1-009.
+
+#### D-140 (ATG1-D4) 2000/01: Police e Lion Hill Spliff, rebaixados ou não?
+- **Hoje:** sem a marca de rebaixado, como diz a nota da página.
+- **Opções:** A) como está (sem a marca), com a contradição na observação da edição; B) marcar os dois como rebaixados, porque não jogam a 1ª de 2001/02.
+- **Prova:** https://www.rsssf.org/tablesa/antig01.html ("after the season, the relegation of Police and Lion Hill was annulled; they remain at the 1st level"); https://www.rsssf.org/tablesa/antig02.html (os 12 clubes de 2001/02 não incluem os dois; "Promoted: Liberta and Lion Hill" da 2ª divisão em 2002).
+- **Recomendação:** A. A frase da página manda, pela regra das frases negadas (RC5-108). A ausência no ano seguinte não basta para marcar (é o defeito que a revisão já apontou no código comum). A observação explica o que a 2ª página mostra.
+- **Ids:** ATG1-019.
+
+#### D-141 (BOT1-D1) 1999 (mini liga de transição): conta como título?
+- **Hoje:** a 1999 entra como edição, com o título do Mogoditshane Fighters e a nota da RSSSF ("this title may not be
+  official"). A coleta escreveu que isso foi "decisão do Guilherme, 16/12, opção A". Essa decisão não está registrada em
+  `docs/revisao/decisoes-guilherme.md` nem em `docs/coleta/pedidos-africa.md`, só no COMECE-AQUI da coleta.
+- **Opções:**
+  - A) manter como está: título com a nota. É o que fazem a lista da RSSSF e as 5 Wikipédias (Mogoditshane com 4 títulos).
+  - B) edição não oficial pela D-10: entra com aviso e sem título. O Mogoditshane fica com 3 títulos.
+- **Prova:**
+  - https://www.rsssf.org/tablesb/botschamp.html ("[*1] includes 1999 transitional mini league without
+    promotion/relegation; this title may not be official");
+  - https://www.rsssf.org/tablesb/bots99.html (turno único, 11 jogos por clube, "no relegation");
+  - prova nova: na Liga dos Campeões da CAF de 2000 o Botswana foi representado pelo Notwane FC, campeão de 1998, e não
+    pelo Mogoditshane: https://en.wikipedia.org/wiki/2000_CAF_Champions_League ("Notwane FC|BOT"). Isso indica que a
+    federação não tratou a mini liga como o campeonato.
+- **Recomendação:** A, com a nota. Todas as listas contam o título, e a própria RSSSF o soma. A prova da CAF não basta para
+  tirá-lo. Se o Guilherme preferir a D-10, a opção B custa uma linha em `coleta/bot-1/edicoes.py`.
+- **Ids:** BOT1-017.
+
+#### D-142 (BOT1-D2) 2003/04: como mostrar a classificação, se a página só tem a tabela "reportada"?
+- **Hoje:** a classificação é a "Reported Table" (20 a 22 jogos por clube), com o campeão BDF XI (38 pts) e o vice Police
+  XI (33) puxados para 1º e 2º. Fica assim:
+  - o TASC em 3º, com 39 pts;
+  - o Jwaneng Comets em 9º e "rebaixado", acima de três clubes que não caíram (TAFIC, Prisons XI e Centre Chiefs).
+- **Opções:**
+  - A) classificação incompleta, como em 1994:
+    - 1º BDF XI e 2º Police XI;
+    - no fim, os dois da repescagem: Jwaneng Comets (rebaixado) e Mochudi Centre Chiefs (ficou);
+    - os outros 8 sem posição, com os números da tabela reportada na observação.
+  - B) a tabela reportada na ordem da página (TASC 1º), com o campeão e o vice só marcados. Isso contraria a regra
+    "campeão em 1º".
+  - C) como está.
+- **Prova:** https://www.rsssf.org/tablesb/bots04.html, onde a página diz:
+  - "Reported Table (progressed with known results since May 10)";
+  - "Champions: Botswane Defence Force / Runners-Up: Police XI / Relegation Playoff: Comets, Centre Chiefs";
+  - "obviously there must be a mistake in either Comets' or TAFIC's record".
+- **Recomendação:** A. É o único jeito de não mostrar uma ordem que a fonte não tem.
+- **Ids:** BOT1-003.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
