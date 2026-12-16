@@ -2174,3 +2174,38 @@ ven-1.
    Aspirantes, linha 1401) e 2005/06 (o corte no Torneo de Ascenso y Permanencia, linha 1295); os times B sem "B"; as
    cidades novas da ven-copa.
 8. **Próxima competição:** `chi-2` (2ª divisão do Chile), pelo ranking FIFA; escopo antes.
+
+## Recado de fim de coleta — chi-2 — 16/12/2026
+
+1. **O que foi feito:** 2ª divisão chilena (`chi-2`), o 2º nível de cada época de 1935 a 2026 (escopo A, ok do Guilherme
+   em 16/12): Serie B (1935-1941, sem torneio em 1939) e División de Honor Amateur (1943-1949, sem torneio em 1946), só
+   com o campeão; Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025-2026), uma edição por título
+   (lista da RSSSF `chile2champ.html` até 2020; historial da Wikipédia em espanhol de 2021 a 2026, D-30). 1997 com Apertura
+   e Clausura; os torneios de Transición de 2013 e 2017 à parte. 89 edições (67 com jogos), 14.187 jogos, 80 clubes, 6.407
+   gols com autor. Fontes: RSSSF (seção da 2ª divisão das páginas anuais da chi-1: jogos de 1952-1983, das liguillas de
+   1987-1991 e de 1996-2013; tabelas; o resumo da Primera B de 2012 em diante) e Wikipédia em espanhol (jogos de 2012 em
+   diante; ficha como 2ª fonte do campeão e do vice e fonte do artilheiro).
+2. **Commit:** o deste recado (`Coleta 2ª divisão chilena (chi-2): 89 edições, 14.187 jogos`).
+3. **Teste de carga:** OK nos dois testes (12 clubes novos: América de Rancagua, Instituto O'Higgins, La Cruz FC,
+   Maestranza Central, Super Lo Miranda, Deportes Laja, Deportes Victoria, Iván Mayo, Deportivo Flecha, Bernardo
+   O'Higgins, Walter Müller e o Magallanes (reservas)). 1 clube sem cidade (Iván Mayo).
+4. **Pedidos ao banco/painel (agente 1):** carregar `chi-2` (`tipo` liga, `nivel` 2). Nenhum outro pacote mudou. 22
+   edições sem jogos (12 só com o campeão de 1935-1949, 1992; 1984-1986 e 1993-1995 com as tabelas).
+5. **Decisões:** escopo A. 1974: Santiago Morning campeão (a lista da RSSSF dá o Everton, que foi o vice; a página da
+   temporada da RSSSF e a Wikipédia, com as duas finais, dão o Santiago Morning). Fora do escopo: o "Campeonato de
+   Apertura de la Segunda División" (1969-1990, sem título; o trecho começa no Campeonato Oficial) e a copa curta de 1983;
+   a Regional (1962) e a Tercera (1996, 1998) das páginas; a "Segunda División Profesional" (2012 em diante, 3º nível). A
+   promoção contra clubes da 1ª é a fase "Desempate da promoção". Identidade pela chi-1 e pela chi-copa e pelos links da
+   Wikipédia: "Deportes Talcahuano" (1996-2003) = Naval de Talcahuano; "Talagante Ferro" = Ferroviarios; "Iberia-Puente
+   Alto" e "Iberia Biobío" = Iberia; "Ñuble Unido" (1983) = Ñublense; Deportes Arica = San Marcos de Arica (D-25 b);
+   Municipal Iquique = Deportes Iquique; Magallanes B (1941) como "(reservas)". De 2012 em diante a Wikipédia é a base e
+   da RSSSF ficam as tabelas e os jogos que ela não traz (o mesmo jogo com outro nome de fase sai).
+6. **O que não deu (limite de fonte):** sem jogos de 1935 a 1949, 1984-1986, 1992 e 1993-1995; 1987-1991 só com as
+   liguillas; 2012 e 2013/14 só com as fases finais; 2018 com 143 dos 240 jogos da fase regular. Artilheiros só em 11
+   edições (ficha da Wikipédia); as listas "Topscorers" da RSSSF não entraram. Sem autores dos gols de 2012 em diante.
+   Conferência: 37 edições fecham, 30 com divergência explicada (quase sempre 1 gol ou um resultado entre a tabela e os
+   jogos da própria página), 22 sem tabela. Fonte que resolveria: o ogol (zerozero) para 1984-1995 e 2012-2014.
+7. **Onde a revisão deve olhar primeiro:** 1974 (o campeão); os cortes no Campeonato Oficial de 1969-1983 e os limites
+   de 1962, 1996 e 1998; Deportes Talcahuano = Naval (5 dos 23 links da Wikipédia vão a um artigo à parte); 2015/16 (o
+   jogo repetido da RSSSF que sai pela comparação com a Wikipédia); 2018 (fase regular incompleta).
+8. **Próxima competição:** `per-2` (2ª divisão do Peru), pelo ranking FIFA; escopo antes.

@@ -1,0 +1,143 @@
+"""Edições da 2ª divisão chilena (chi-2): o 2º nível de cada época (escopo A, aprovado pelo Guilherme em 16/12/2026), 89
+edições de 1935 a 2026.
+
+- Serie B (1935-1941; sem torneio em 1939): a divisão de baixo da liga profissional (lista de campeões da RSSSF,
+  chile2champ.html);
+- División de Honor Amateur, DIVHA (1943-1949; sem torneio em 1946): liga amadora cujo campeão subiu em 1945 e em 1949
+  (RSSSF);
+- Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante): uma edição por título da lista
+  da RSSSF (até 2020) e do historial do artigo "Liga de Ascenso de Chile" da Wikipédia em espanhol (2021 a 2026, D-30).
+  1997 teve dois torneios com campeão (Apertura e Clausura); 2013 e 2017, os torneios de Transición, à parte. O
+  "Campeonato de Apertura de la Segunda División" (1969-1990, sem título) fica de fora.
+A "Segunda División Profesional" (2012 em diante) é o 3º nível: fica de fora, como a Tercera División.
+
+Fontes dos jogos por edição:
+- trechos: [(página da RSSSF, linha inicial, linha final)] na seção da 2ª divisão das páginas anuais da chi-1
+  (data/coleta/chi-1/rsssf/, só leitura), com as linhas do texto puro (rsssf_sul.texto);
+- wiki: chave da página da Wikipédia em espanhol (data/coleta/chi-2/wikipedia/es_<chave>.txt); wiki_fases "*": a
+  Wikipédia é a base e da RSSSF ficam só as fases que ela não tem (de 2012 em diante a RSSSF só resume a Primera B);
+- tabelas: trechos da RSSSF lidos só pelas tabelas (edições sem jogos).
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent.parent
+SLUG = "chi-2"
+PASTA_DADOS = RAIZ / "data" / "coleta" / SLUG
+PASTA_CHI1 = RAIZ / "data" / "coleta" / "chi-1" / "rsssf"
+PACOTE = PASTA_DADOS / "pacote"
+RELATORIO = RAIZ / "docs" / "coleta" / f"{SLUG}.md"
+
+# título que encerra o trecho numa página (quando a edição não diz a linha final)
+FIM_PADRAO = r"^(Third (Level|Division)|Tercera|Segunda Divisi[oó]n Profesional|Copa |list of|About this document)"
+
+
+@dataclass
+class Edicao:
+    temporada: str                      # "1935", "1997 Apertura", "2013 Transición", "2013/14"
+    ano_inicio: int
+    ano_fim: int
+    trechos: list[tuple[str, int, int | None]]
+    nome_oficial: str
+    campeao_rsssf: str = ""             # como está em chile2champ.html ("" = o da lista pela temporada)
+    obs: str = ""
+    fases: list[tuple[str, str]] = field(default_factory=list)   # (regex do título, nome da fase), além do padrão
+    nomes: dict[str, str] = field(default_factory=dict)          # grafia -> clube, quando a regra geral erra nesta edição
+    soma_de: list[str] = field(default_factory=list)              # (não usado; mantido para o código comum)
+    wiki: str | None = None             # chave da página da Wikipédia em espanhol
+    wiki_fases: set[str] | str | None = None   # com trechos: fases que vêm da Wikipédia ("*": todas as que ela tem)
+    hist: str = ""                      # (não usado)
+    ogol: int | None = None             # (não usado)
+    espn: tuple[str, str] | None = None  # (não usado)
+    tabelas: list[tuple[str, int, int | None]] = field(default_factory=list)   # trechos lidos só pelas tabelas
+    ranking: tuple[str, int, int] | None = None   # (não usado)
+    torneio: str = ""                   # (não usado)
+    chave_wiki: str = ""                # página da Wikipédia da ficha (campeão, vice, artilheiro), quando não é a temporada
+
+    @property
+    def pontos_vitoria(self) -> int:
+        """2 pontos até 1994; 3 a partir de 1995 (como na 1ª divisão)."""
+        return 3 if self.ano_inicio >= 1995 else 2
+
+    @property
+    def sem_jogos(self) -> bool:
+        return not self.trechos and self.wiki is None
+
+
+def _e(temporada, ini, fim, trechos, nome, **kw):
+    return Edicao(temporada, ini, fim, trechos, nome, **kw)
+
+
+_SD, _PB = "Segunda División", "Primera B"
+_SO_CAMPEAO = "só o campeão (lista da RSSSF); sem jogos nas fontes"
+# seção da 2ª divisão nas páginas anuais da RSSSF (1952-1983, 1987-1991, 1996-2011)
+# (de 1969 a 1983 a seção abre com o "Campeonato de Apertura", sem título, e a copa curta de 1983: o trecho começa no
+# "Campeonato Oficial")
+# (1962, 1996 e 1998: o trecho para antes do nível de baixo da página, "Regional Zona Central (Fourth Level)",
+# "Chile Third Division", "Chile Third Level")
+_TRECHOS = {
+    1952: ("chile52", 309, 474), 1953: ("chile53", 282, 441), 1954: ("chile54", 422, 602), 1955: ("chile55", 422, 592),
+    1956: ("chile56", 286, 455), 1957: ("chile57", 301, 536), 1958: ("chile58", 387, 621), 1959: ("chile59", 372, 595),
+    1960: ("chile60", 412, 635), 1961: ("chile61", 386, 624), 1962: ("chile62", 485, 703), 1963: ("chile63", 434, 718),
+    1964: ("chile64", 434, 836), 1965: ("chile65", 437, 840), 1966: ("chile66", 434, 788), 1967: ("chile67", 434, 724),
+    1968: ("chile68", 662, 1139), 1969: ("chile69", 710, 997), 1970: ("chile70", 912, 1205), 1971: ("chile71", 619, 902),
+    1972: ("chile72", 433, 832), 1973: ("chile73", 434, 717), 1974: ("chile74", 1045, 1352), 1975: ("chile75", 583, 937),
+    1976: ("chile76", 473, 1039), 1977: ("chile77", 467, 936), 1978: ("chile78", 863, 1416), 1979: ("chile79", 921, 1476),
+    1980: ("chile80", 984, 1629), 1981: ("chile81", 892, 1536), 1982: ("chile82", 929, 1571), 1983: ("chile83", 1646, 2378),
+    1987: ("chile87", 92, 163), 1988: ("chile88", 146, 267), 1989: ("chile89", 142, 262), 1990: ("chile90", 283, 398),
+    1991: ("chile91", 742, 838),
+    1996: ("chile96", 798, 1177), 1998: ("chile98", 604, 1002), 1999: ("chile99", 730, 1373), 2000: ("chile00", 845, 1321),
+    2001: ("chile01", 721, 1208), 2002: ("chile02", 1138, 2204), 2003: ("chile03", 1226, 2141), 2004: ("chile04", 1424, 2372),
+    2005: ("chile05", 1409, 2262), 2006: ("chile06", 1360, 2073), 2007: ("chile07", 1479, 2218), 2008: ("chile08", 1447, 2334),
+    2009: ("chile09", 1454, 2443), 2010: ("chile2010", 1428, 2217), 2011: ("chile2011", 1032, 1514),
+}
+# resumo da Primera B nas páginas de 2012 em diante (tabelas e o playoff de promoção): a Wikipédia é a base
+_RESUMO = {"2012": ("chile2012", 200, 301), "2013/14": ("chile2014", 690, 760), "2014/15": ("chile2015", 741, 771),
+           "2015/16": ("chile2016", 664, 761), "2016/17": ("chile2017", 588, 624), "2017 Transición": ("chile2017a", 340, 389),
+           "2018": ("chile2018", 562, 631), "2019": ("chile2019", 610, 664), "2020": ("chile2020", 656, 718),
+           "2021": ("chile2021", 687, 746), "2022": ("chile2022", 549, 619), "2023": ("chile2023", 574, 648),
+           "2024": ("chile2024", 788, 865), "2025": ("chile2025", 118, 189)}
+_SERIE_B = "a divisão de baixo da liga profissional (RSSSF: só o campeão)"
+_DIVHA = "División de Honor Amateur: liga amadora; o campeão subiu à 1ª divisão em 1945 e em 1949 (RSSSF)"
+EDICOES: list[Edicao] = [
+    *[_e(str(a), a, a, [], f"Serie B {a}", obs=_SERIE_B) for a in (1935, 1936, 1937, 1938, 1940, 1941)],
+    *[_e(str(a), a, a, [], f"División de Honor Amateur {a}", obs=_DIVHA) for a in (1943, 1944, 1945, 1947, 1948, 1949)],
+    *[_e(str(a), a, a, [_TRECHOS[a]], f"{_SD} {a}") for a in range(1952, 1984)],
+    _e("1984", 1984, 1984, [], f"{_SD} 1984", tabelas=[("chilecup84", 112, 160)], obs="só as tabelas (RSSSF)"),
+    _e("1985", 1985, 1985, [], f"{_SD} 1985", tabelas=[("chilecup85", 117, 200)], obs="só as tabelas (RSSSF)"),
+    _e("1986", 1986, 1986, [], f"{_SD} 1986", tabelas=[("chilecup86", 117, 164)], obs="só as tabelas (RSSSF)"),
+    *[_e(str(a), a, a, [_TRECHOS[a]], f"{_SD} {a}", obs="a fase regular só com as tabelas; jogos das liguillas (RSSSF)")
+      for a in range(1987, 1992)],
+    _e("1992", 1992, 1992, [], f"{_SD} 1992", obs=_SO_CAMPEAO),
+    _e("1993", 1993, 1993, [], f"{_SD} 1993", tabelas=[("chile93", 696, 729)], obs="só as tabelas (RSSSF)"),
+    _e("1994", 1994, 1994, [], f"{_SD} 1994", tabelas=[("chile94", 730, 756)], obs="só as tabelas (RSSSF)"),
+    _e("1995", 1995, 1995, [], f"{_SD} 1995", tabelas=[("chile95", 385, 415)], obs="só as tabelas (RSSSF)"),
+    _e("1996", 1996, 1996, [_TRECHOS[1996]], f"{_PB} 1996"),
+    _e("1997 Apertura", 1997, 1997, [("chile97", 495, 697)], f"{_PB} 1997 (Torneo Apertura)", chave_wiki="1997-A"),
+    _e("1997 Clausura", 1997, 1997, [("chile97", 703, 896)], f"{_PB} 1997 (Torneo Clausura)", chave_wiki="1997-C"),
+    *[_e(str(a), a, a, [_TRECHOS[a]], f"{_PB} {a}") for a in range(1998, 2012)],
+    _e("2012", 2012, 2012, [_RESUMO["2012"]], f"{_PB} 2012", wiki="2012", wiki_fases="*",
+       obs="a RSSSF e a Wikipédia só têm as tabelas e as fases finais"),
+    _e("2013 Transición", 2013, 2013, [("chile2013", 763, 1037)], f"{_PB} 2013 (Torneo de Transición)", chave_wiki="2013-T"),
+    *[_e(f"{a}/{(a + 1) % 100:02d}", a, a + 1, [_RESUMO[f"{a}/{(a + 1) % 100:02d}"]], f"{_PB} {a}/{(a + 1) % 100:02d}",
+         wiki=f"{a}-{(a + 1) % 100:02d}", wiki_fases="*") for a in range(2013, 2017)],
+    _e("2017 Transición", 2017, 2017, [_RESUMO["2017 Transición"]], f"{_PB} 2017 (Torneo de Transición)", wiki="2017-T",
+       wiki_fases="*"),
+    *[_e(str(a), a, a, [_RESUMO[str(a)]], f"{_PB} {a}", wiki=str(a), wiki_fases="*") for a in range(2018, 2025)],
+    _e("2025", 2025, 2025, [_RESUMO["2025"]], "Liga de Ascenso 2025", wiki="2025", wiki_fases="*",
+       campeao_rsssf="Universidad de Concepción", obs="campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2020)"),
+    _e("2026", 2026, 2026, [], "Liga de Ascenso 2026", wiki="2026", campeao_rsssf="Cobreloa",
+       obs="campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2020; D-30: a temporada terminou em 13/12/2026)"),
+]
+# 2021 a 2024: o campeão da lista da Wikipédia (a lista da RSSSF vai até 2020, com 2021 em branco)
+for _ed, _c in (("2021", "Coquimbo Unido"), ("2022", "Magallanes"), ("2023", "Cobreloa"), ("2024", "Deportes La Serena")):
+    next(x for x in EDICOES if x.temporada == _ed).campeao_rsssf = _c
+assert len(EDICOES) == 89, len(EDICOES)
+# 1974: a lista da RSSSF (chile2champ) dá o Everton; a página da temporada da própria RSSSF (chile74, "Final Table": Santiago
+# Morning "Champions", Everton 2º) e a Wikipédia em espanhol (as duas finais, com a revista Estadio) dão o Santiago Morning
+_74 = next(x for x in EDICOES if x.temporada == "1974")
+_74.campeao_rsssf = "Santiago Morning"
+_74.obs = ("campeão Santiago Morning pela página da temporada da RSSSF (chile74) e pela Wikipédia em espanhol; a lista de "
+           "campeões da RSSSF dá o Everton, que foi o vice")

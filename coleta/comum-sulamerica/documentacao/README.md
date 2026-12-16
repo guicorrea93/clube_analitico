@@ -20,7 +20,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | sim | ae42712e | 0 | [uru-2](uru-2.md) |
 | Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5403 | 0 | 0 | 88 | 14 / 14 | sim | 8c2778dd | 2 | [ecu-2](ecu-2.md) |
 | Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4879 | 1530 | 0 | 78 | 9 / 15 | sim | 558f0bc7 | 3 | [par-2](par-2.md) |
-| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | não | — | 0 | [ven-2](ven-2.md) |
+| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4259 | 2670 | 0 | 147 | 16 / 9 | sim | 1cc43352 | 0 | [ven-2](ven-2.md) |
+| Segunda Divisão Chilena | 89 (1935–2026) | 19 | 14187 | 6407 | 0 | 80 | 37 / 30 | não | — | 0 | [chi-2](chi-2.md) |
 
 ## Pendências de todas as competições
 
@@ -89,6 +90,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **ven-2:** Terceira fonte pedida: como foi decidido o título de 2026 (1-1 no agregado da final, sem pênaltis na Wikipédia); o campeão de 1962 (só a Wikipédia); o vice de 1980 (RSSSF Unión Deportiva Valera, Wikipédia Unión Deportiva Lara).
 - **ven-2:** Artilheiros só de 2002/03 a 2016 (ficha da Wikipédia); de 2017 em diante a ficha não traz.
 - **ven-2:** Sem autores dos gols de 2008/09 em diante (a RSSSF e a Wikipédia não trazem); a ESPN e o ogol não têm a 2ª divisão.
+- **chi-2:** Coletada em 16/12/2026 (fase 3 do plano único, 2ª divisão do Chile; escopo A: o 2º nível de cada época, 1935-2026). Ainda não está no banco.
+- **chi-2:** Sem jogos: 1935-1949 (Serie B e DIVHA, só o campeão), 1984-1986 e 1993-1995 (só as tabelas da RSSSF) e 1992 (só o campeão). Jogos parciais: 1987-1991 (só as liguillas), 2012 e 2013/14 (só as fases finais), 2018 (143 dos 240 jogos da fase regular na Wikipédia). Fonte que resolveria: o ogol (zerozero) para 1984-1995 e 2012-2014, não baixado.
+- **chi-2:** Artilheiros só onde a ficha da Wikipédia traz (11 edições); as listas "Topscorers" da RSSSF não entraram.
+- **chi-2:** Sem autores dos gols nas edições da Wikipédia (2012 em diante); a ESPN não entra.
 
 ## Próximas competições
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4259 (4244 com placar); **gols:** 11614; **gols com autor:** 2670 (23%); **cartões:** 0.
 - **Clubes:** 147; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 614 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** 1cc43352.
 - **Observação da competição:** 2ª divisão venezuelana (Segunda División, hoje Liga FUTVE 2) de 1944 a 2026: a Segunda División amadora de 1944 e o título de 1962 (só o campeão), e a profissional desde 1979, uma edição por título da lista da RSSSF (1983, 1995/96 e 1999/00 sem torneio); 2025 e 2026 pela Wikipédia em espanhol. Times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 2000/01 em diante (2010/11 sem o Clausura; 2015, 2016, 2018, 2019, 2024 e 2025 só com as fases finais); antes, o campeão e o vice, com as tabelas de 1991/92 a 1993/94.
 
 ## 2. Edições, fontes e regras

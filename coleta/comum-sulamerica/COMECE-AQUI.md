@@ -160,7 +160,8 @@ correção de cada um está no `docs/revisao/achados.csv`, depois de "SUGESTÃO:
 - **10/12: Marte Atlético em Luque na par-1 (e na par-2).** Só o `clubes.csv` das duas muda.
 - **11/12: parecer da revisão de 10/12 (`docs/revisao/reconferencia-2026-12-10.md`).** Ordem dada pela revisão: 1) regressões, 2) código comum, 3) notas das decisões, 4) altos que restam; depois o resto dos abertos e a par-2; só então a `ven-2`. Bloco 1 (regressões) no GitHub (0633c0d5). Blocos 2 e 3 feitos (leitor de datas: intervalo, texto depois da data, "[dates?]", fase nova sem herdar data; D-02 no par-1, uru-1 e per-1 1981/1983; "Relegation Playoff" não é queda em todas as ligas; rebaixados da par-2 pela Wikipédia; notas D-26, D-29 f, D-54, D-18 a), mais PE-003, VEN1-001, PAR2-004 e PAR2-005 do bloco 4; detalhe no fim de `pedidos-sulamerica.md`. Falta do bloco 4: CO-004 (1966 sem fonte), CH-007 (3ª fonte); aberto novo: D-02 no per-1 2002-2023 e no arg-1. Novo: `ordem_fases` deixou de depender da ordem de um `set`; heredoc do Bash vira `\b` em backspace: patch de regex sempre por arquivo (Write) e conferir caracteres de controle.
 - **15/12: parecer de 10/12, par-2 e parte do resto.** Blocos 2 e 3 no GitHub (ae42712e). Feitos: os 15 ids da par-2 (D-68 e D-69 nas observações; Meilicke = General Caballero e C.A.L.T. = Atlético Corrales; Soccerway como 3ª fonte, `coleta/par-2/soccerway.py`, com 112 jogos novos em 2017; tabelas da RSSSF que caíam como repetidas; artilheiros da lista da RSSSF; edição 2026), CHICOPA-003 (campo "resultado penalti" no `wiki_copas.py`; 2011 em fase de pontos), BOL1-012, RC5-026, RC5-027, RC5-032 e RC5-034. No GitHub (558f0bc7). Parte 2 dos abertos (15/12): datas impossíveis (o `rsssf_sul` deixa vazia data que não existe; per-1 1950; o teste do Brasil, `coleta/comum/testar_carga.py`, pega essas), chi-1 2020 (rodadas de fev-mar/2020 com o ano escrito; `acerta_ano` desligado), AR-023, CO-019, CH-014, CH-018, RC4-021, PN4-016, PARCOPA-003, VEN1-009, COL2-003 (col-2 2026), COL2-004, ECU2-006 (parte), ARGCOPA-003. No GitHub (8c2778dd, 16/12). Ficam: 3ª fonte (CO-015, PE-017, CH-013, QU-005, BOL1-013, VEN1-007, ARG2-012, ECU2-005, EC-017, CH-007), trabalho grande (CO-016, CO-020, CO-022, CH-028), CO-004 e ARG2-013 (depois de 19/12); depois avisar a revisão; só então a `ven-2`. Heredoc com aspas (`<<'X'`) e string Python comum também transformou `\b` em backspace (chi-copa): patch de regex só pelo Write.
-- **16/12: `ven-2` coletada (escopo A, ok do Guilherme em 16/12).** Recado no fim de `pedidos-sulamerica.md`. Mexeu também na `ven-copa` (só `clubes_copa.py` e o pacote: cidades de 23 clubes; Academia Rey = Barquisimeto SC; TFC Maracaibo = Titanes FC). Próxima: `chi-2` (escopo antes).
+- **16/12: `ven-2` coletada (escopo A, ok do Guilherme em 16/12).** No GitHub (1cc43352). Recado no fim de `pedidos-sulamerica.md`. Mexeu também na `ven-copa` (só `clubes_copa.py` e o pacote: cidades de 23 clubes; Academia Rey = Barquisimeto SC; TFC Maracaibo = Titanes FC). Próxima: `chi-2` (escopo antes).
+- **16/12: `chi-2` coletada (escopo A, ok do Guilherme em 16/12).** Recado no fim de `pedidos-sulamerica.md`. Próxima: `per-2` (escopo antes).
 
 **Vale acima de tudo: `docs/coleta/plano-de-coleta.md` (Guilherme, 25/11).** Fases: 1) 1ªs divisões; 2) copas
 nacionais; 3) 2ªs divisões; 4) o resto (3ª divisão e abaixo, supercopa e copa da liga, regionais). Sempre na ordem do
@@ -181,7 +182,7 @@ ranking abaixo, uma competição por vez, com proposta de escopo e ok do Guilher
 | 5 | Equador (24º) | pronta `ecu-1` | pronta `ecu-copa` | pronta `ecu-2` (no GitHub, 02/12) |
 | 6 | Paraguai (31º) | pronta `par-1` | pronta `par-copa` | pronta `par-2` (09/12) |
 | 7 | Venezuela (50º) | pronta `ven-1` | pronta `ven-copa` | pronta `ven-2` (16/12) |
-| 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | falta |
+| 8 | Chile (51º) | pronta `chi-1` | pronta `chi-copa` | pronta `chi-2` (16/12) |
 | 9 | Peru (52º) | pronta `per-1` | sem copa (decisão de 24/11) | falta |
 | 10 | Bolívia (79º) | pronta `bol-1` | sem copa (decisão de 24/11) | falta |
 
@@ -404,6 +405,19 @@ abaixo são o histórico; o que está em aberto é esta lista.
       título seguinte; fase só com tabela entra na campanha da classificação (`so_tabela`, fora da conferência). Times B:
       "(reservas)", também sem o "B" quando o time principal estava na 1ª (`edicoes._RESERVAS`; Caracas 2000-2011).
       Pendências na ficha (`documentacao/ven-2.md`).
+    - **`chi-2` PRONTA (16/12/2026; escopo A, ok do Guilherme em 16/12).** O 2º nível de cada época, 1935-2026: Serie B
+      (1935-1941) e DIVHA (1943-1949), só com o campeão; Segunda División (1952-1995), Primera B (1996-2024) e Liga de
+      Ascenso (2025-2026), uma edição por título (`chile2champ.html` até 2020; historial da Wikipédia depois); 1997 com
+      Apertura e Clausura; Transición de 2013 e 2017 à parte. 1974: Santiago Morning (a lista da RSSSF dá o Everton; a
+      página da temporada e a Wikipédia, o Santiago Morning). Código em `coleta/chi-2/`: copiado da ven-2, com o leitor da
+      RSSSF montado do da chi-1 (coluna de bônus da Copa Polla). Números: 89 edições (22 sem jogos), 14.187 jogos, 80
+      clubes, 6.407 gols com autor (RSSSF). Fontes: RSSSF (seção da 2ª divisão das páginas anuais da chi-1: 1952-1983,
+      liguillas de 1987-1991, 1996-2013 e o resumo de 2012 em diante) e Wikipédia em espanhol (jogos de 2012 em diante,
+      "Local / Resultado / Visita"). Fora: o "Campeonato de Apertura" (1969-1990, sem título) e a copa curta de 1983; a
+      Regional e a Tercera das páginas; a "Segunda División Profesional" (3º nível). Mecanismos novos: Apertura e Clausura
+      como torneio do ano no leitor da chi-1; "Promotion Group", "Regional/National Stage"; `wiki_fases = "*"` (Wikipédia
+      como base, sem o jogo que ela já traz com outro nome de fase); conferência da tabela do torneio inteiro; data sem ano
+      em temporada de dois anos (jan-jun no segundo ano). Pendências na ficha (`documentacao/chi-2.md`).
 - **Ordem sugerida (24/11):** o Guilherme responde C1-C3 e avisa o agente 1 (A1); depois D2 e D3 (conferências de
   autores); depois D1, D4 e D5 conforme ele mandar; por último D6.
 
