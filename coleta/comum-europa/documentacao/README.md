@@ -30,6 +30,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Croata | 35 (1992–2025/26) | 7010 | 0 | 0 | 41 | 78 / 3 | 0 | [cro-1](cro-1.md) |
 | Campeonato Sueco | 132 (1896–2026) | 17507 | 12053 | 14876 | 170 | 188 / 17 | 0 | [swe-1](swe-1.md) |
 | Campeonato Romeno | 108 (1909/10–2025/26) | 21657 | 30 | 0 | 143 | 215 / 11 | 0 | [rou-1](rou-1.md) |
+| Campeonato Ucraniano | 35 (1992–2025/26) | 7944 | 0 | 0 | 50 | 84 / 4 | 0 | [ukr-1](ukr-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -131,6 +132,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **rou-1:** Datas do ogol sem 3ª fonte: dois jogos do mesmo clube no mesmo dia em 1961/62, 1981/82, 1989/90 e as rodadas 29 e 30 de 1994/95 (20/05/1995); cinco datas fora da temporada corrigidas para o mesmo dia e mês no ano dela e uma pelo football-data.
 - **rou-1:** 1920/21: campeão o Unirea Tricolor, pela Wikipédia (a lista da RSSSF dá o Venus, com dúvida); algumas temporadas da matriz (1933/34, 1940/41) não fecham com as tabelas: ficam os números publicados.
 - **rou-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a 1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.
+- **ukr-1:** Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga ucraniana (fonte possível: a ficha de cada jogo no ogol ou no site da UPL).
+- **ukr-1:** Sem data os 14 jogos anulados do Arsenal Kyiv em 2013/14 (o ogol não os tem; a Wikipédia só tem a matriz).
+- **ukr-1:** 1999/00 e 2001/02: empates no confronto direto desfeitos pelos gols fora de casa nele (nota da Wikipédia), critério que o cálculo não tem. Tabelas da RSSSF que não fecham (a da Wikipédia fecha): 1993/94 (Zorya), 2008/09 (FC Kharkiv, sem a punição) e 2016/17 (Dnipro x Volyn, interrompido e dado 0-3).
+- **ukr-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): os campeonatos da república soviética da Ucrânia (1921 a 1991), as barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.
 
 ## Com o agente de revisão
 
@@ -191,6 +196,10 @@ Decisões da coleta que a revisão confere.
 - **rou-1:** 1932/33, 1933/34 e 1937/38: dois grupos (matriz da Wikipédia) e final de ida e volta (RSSSF, sem data); o campeão e o vice pela final, os outros pela posição no grupo. Desde 2015/16, play-off e play-out com a metade dos pontos da fase regular (em ajuste_pontos).
 - **rou-1:** Identidade 1 (16/12/2026): FCSB = CCA/Steaua; Universitatea Craiova (CS) e FC U Craiova 1948; Farul antigo e FCV Farul (Viitorul); o Dinamo Orașul Stalin e o Dinamo Cluj juntos (Dinamo Brașov); os Politehnica Timișoara de 2002 a 2011 juntos com o FC Politehnica; o ogol de 1997/98 dá o Universitatea Cluj como CFR Cluj; o de 1954 a 1956, o Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.
 - **rou-1:** W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).
+- **ukr-1:** 1992: dois grupos de 10 (matriz da Wikipédia, datas do ogol), final e disputa do 3º lugar em jogo único (RSSSF, datas do ogol); do 1º ao 4º pelos dois jogos, os outros pela posição no grupo. 2021/22: interrompida na 18ª rodada (invasão russa), sem campeão e sem rebaixamento.
+- **ukr-1:** W.O. e jogos decididos fora de campo: "ANU", "DA" e "WO" no ogol levam o placar da matriz (marca awd); até 2004/05, em 2015/16 (Metalurh Zaporizhzhia desistiu) e em 2019/20 (Karpaty excluído), o 3-0 sem os gols nas tabelas. 2013/14: o Arsenal Kyiv desistiu e os 14 jogos dele ficam anulados (n/p), ele no fim sem números.
+- **ukr-1:** Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: os dois Kryvbas juntos (o artigo hoje é um só), Metalist e Metalist 1925 separados (este hoje se chama FC Kharkiv), o FC Kharkiv de 2005 a 2009 à parte; Dnipro e Dnipro-1 separados.
+- **ukr-1:** Não caiu (D-18): fusões (Metalurh Donetsk 2015, Veres 2018), desistências e exclusões (Metalurh Zaporizhzhia 2016, Karpaty 2020, Dnipro-1 2024, Rukh 2026) e a guerra (Desna e Mariupol, 2022). 1992/93: o rebaixamento foi cancelado.
 
 ## Próximas ligas
 

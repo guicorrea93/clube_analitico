@@ -233,7 +233,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 20 | Suécia | **pronta** `swe-1` (16/12) |
    | 21 | Escócia | **pronta** `sco-1` |
    | 22 | Romênia | **pronta** `rou-1` (16/12) |
-   | 23 | Ucrânia |  |
+   | 23 | Ucrânia | **pronta** `ukr-1` (16/12) |
    | 24 | Azerbaijão |  |
    | 25 | Israel |  |
    | 26 | Eslovênia |  |
@@ -344,10 +344,19 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    `coleta/rou-1/rsssf_rou.py`) e a Divizia A / Liga I desde 1932/33 (matriz até 1940/41 e em 1954; ogol desde
    1946/47). Cadastro em `clubes_rou.py`, com a regra da temporada (`por_temporada`) para Craiova, Farul, Târgu Mureș,
    Iași e os códigos do ogol divididos; o ogol de 1954-1956 com o ano seguinte (`OGOL_ROTULO` em `edicoes.py`). O
-   importador veio do da swe-1. Recado de fim de coleta no fim de `docs/coleta/pedidos-europa.md` (1920/21 a confirmar
-   com o Guilherme).
+   importador veio do da swe-1. Recado de fim de coleta no fim de `docs/coleta/pedidos-europa.md` (1920/21 confirmado
+   pelo Guilherme: Tricolor).
 
-   **Próxima: a Ucrânia** (rank 23). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Ucrânia (`ukr-1`), pronta em 16/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 35 temporadas
+   da Vyshcha Liha / Premier League, de 1992 a 2025/26 (2021/22 interrompida, sem campeão). Base no ogol
+   ("liga-ucraniana"; 1992 = a edição "1991/92"), conferido com a matriz da Wikipédia; 1992 em dois grupos pela matriz,
+   com a final e o 3º lugar da RSSSF e as datas do ogol. As páginas da RSSSF desde 2022/23 vêm em UTF-16
+   (`texto_rsssf`). "ANU" no ogol é o jogo decidido fora de campo (fica com o placar da matriz), menos as rodadas que
+   não houve depois da interrupção de 2021/22. W.O. sem os gols nas tabelas (até 2004/05, 2015/16, 2019/20). Cadastro
+   em `clubes_ukr.py` (um clube por artigo, seguindo os redirecionamentos: os dois Kryvbas juntos). O importador veio
+   do da rou-1, sem as partes antigas. Recado de fim de coleta no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: o Azerbaijão** (rank 24). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

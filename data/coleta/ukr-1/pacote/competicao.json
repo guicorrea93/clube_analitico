@@ -1,0 +1,16 @@
+{
+ "slug": "ukr-1",
+ "nome": "Campeonato Ucraniano",
+ "nome_curto": "Ucraniano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "UKR",
+ "pais_nome": "Ucrânia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Ucraniano",
+ "menu_painel": "Ucrânia · 1ª divisão",
+ "do_painel": "do Campeonato Ucraniano",
+ "o_painel": "o Campeonato Ucraniano",
+ "observacao": "A liga da Ucrânia independente: a Vyshcha Liha de 1992 a 2007/08 e a Premier League desde 2008/09. 2021/22 foi interrompida na 18ª rodada pela invasão russa, sem campeão. Não inclui os campeonatos da república soviética da Ucrânia (1921 a 1991), abaixo da liga soviética."
+}

@@ -143,6 +143,108 @@ MANUAL: dict[str, str | None] = {
         'à frente pelos pontos no confronto direto: Politehnica Iași 4, Botoșani 1',
     'Botoșani is ahead of Csíkszereda Miercurea Ciuc on points from the regular season':
         'à frente do Csíkszereda Miercurea Ciuc pelos pontos da fase regular',
+    # Ucrânia (ukr-1)
+    'Participant of the 1992 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1992',
+    'Participant of the 1993 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1993',
+    'Participant of the 1994 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1994',
+    'Participant of the 1995 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1995',
+    'Participant of the 1996 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1996',
+    'Participant of the 1997 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1997',
+    'Participants of the 1998 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1998',
+    'Participant of the 1999 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 1999',
+    'Participant of the 2000 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 2000',
+    'Participant of the 2001 Ukrainian Cup Final': 'finalista da Copa da Ucrânia de 2001',
+    'Dynamo Kyiv is the winner of the 2025–26 Ukrainian Cup': 'campeão da Copa da Ucrânia de 2025/26',
+    'Even on head-to-head points, away goals scored: Metalist +1, M. Zaporizhia 0':
+        'empate nos pontos do confronto direto; à frente pelos gols fora nele: Metalist +1, Metalurh Zaporizhzhia 0',
+    'Head to Head: Mariupol – Zorya +3=0-1, advantage Mariupol':
+        'confronto direto: Mariupol 1 vitória, 0 empate e 1 derrota contra o Zorya (+3 no saldo), vantagem do Mariupol',
+    'Head-to-head goal difference: Lviv +1, Oleksandriya -1':
+        'à frente pelo saldo no confronto direto: FC Lviv +1, Oleksandriya -1',
+    'Head-to-head points: Metalurh 7 pts, Metalist 9 pts, Dnipro 1 pt; On decision of the FFU executive committee, Metalurh '
+    'had better head-to-head record with both Metalist and Dnipro separately (see #European qualifications case)':
+        'pontos no confronto direto: Metalurh 7, Metalist 9, Dnipro 1; por decisão do comitê executivo da FFU, o Metalurh '
+        'ficou à frente por ter o melhor confronto direto com o Metalist e com o Dnipro, separadamente',
+    'Ranked on head-to-head points: Veres Rivne 4, Obolon Kyiv 1':
+        'à frente pelos pontos no confronto direto: Veres Rivne 4, Obolon Kyiv 1',
+    'Tied on head-to-head points, head-to-head goal difference, head-to-head goals scored':
+        'empate nos pontos, no saldo e nos gols do confronto direto',
+    'Between Round 26 and Round 28 Dynamo Kyiv and Shakhtar Donetsk had accumulated the same number of points. With the '
+    'possibility that both teams could finish the competition on the same number of points, the administration of the '
+    'Premier League decided on 2 May 2012 before Round 29, that if a Golden Match was to be played to decide the championship '
+    'winner, the encounter would have taken place on 13 May 2012 in Zaporizhzhia at Slavutych Arena':
+        'o Dynamo Kyiv e o Shakhtar Donetsk estavam empatados nos pontos entre as rodadas 26 e 28; a liga marcou um "jogo de '
+        'ouro" para 13/05/2012 em Zaporizhzhia, caso terminassem empatados (não foi preciso)',
+    'Chornomorets were docked 6 points for failing to satisfy contractual obligations with the Bosnian player Đorđe Inđić':
+        '6 pontos a menos por não cumprir o contrato com o jogador bósnio Đorđe Inđić',
+    'Desna Chernihiv and Mariupol confirmed that they cannot compete next season due to destroyed infrastructure and the '
+    'difficult situation in their cities':
+        'o Desna Chernihiv e o Mariupol não puderam disputar a temporada seguinte: estádios destruídos e a situação das '
+        'cidades na guerra',
+    'FC Dnipro was deducted a total of 12 points (six points by the FIFA Disciplinary Committee for failing to clear their '
+    'debts with former coach Juande Ramos and his assistants, and six points by the Ukrainian Premier League for failing to '
+    'comply with the decision of FIFA Disciplinary Committee to pay debts to former player Danilo Sousa Campos)':
+        '12 pontos a menos: 6 da FIFA por dívidas com o ex-técnico Juande Ramos e os auxiliares, e 6 da liga por não pagar o '
+        'ex-jogador Danilo Sousa Campos, como a FIFA mandou',
+    'FC Dnipro was deducted a total of 24 points (six points by the FIFA Disciplinary Committee for failing to clear their '
+    'debts with former coach Juande Ramos and his assistants, six points by the Ukrainian Premier League for failing to '
+    'comply with the decision of FIFA Disciplinary Committee to pay debts to former player Danilo Sousa Campos, three more '
+    'points by the FFU Control and Disciplinary Committee for failing execute one of the decisions of the committee, and 9 '
+    'more points on 9 June 2017, after the end of the tournament.). On the decision of FIFA, FFU enforced relegation of FC '
+    'Dnipro straight to the Second League, skipping the First League. In a near future FFU will adopt a decision which team '
+    'will be replacing Dnipro in the First League':
+        '24 pontos a menos: 6 da FIFA (dívidas com Juande Ramos), 6 da liga (dívida com Danilo Sousa Campos), 3 do comitê '
+        'disciplinar da FFU e 9 em 09/06/2017, depois do fim do campeonato; por decisão da FIFA, rebaixado direto para a 3ª '
+        'divisão',
+    'Hoverla Uzhhorod had nine points deducted due to not complying with decisions of the FFU Control and Disciplinary '
+    'Committee (CDC)': '9 pontos a menos por não cumprir decisões do comitê disciplinar da FFU',
+    'Karpaty Lviv was deducted six points according to a decision by FIFA Disciplinary Committee on 4 March 2016':
+        '6 pontos a menos por decisão do comitê disciplinar da FIFA de 04/03/2016',
+    'Karpaty Lviv was expelled from the league for failing to appear to two games':
+        'excluído da liga por não comparecer a dois jogos',
+    'Karpaty Lviv were deducted a total of 9 points. Initially three points were deducted and then additional 6 points for '
+    'non compliance with contractual agreements with player agents (regarding Martin Bogatinov)':
+        '9 pontos a menos (3 e depois mais 6) por não cumprir acordos com empresários de jogadores (caso Martin Bogatinov)',
+    'Metalist Kharkiv was stripped of their bronze award for this season by the Court of Arbitration for Sport in Lausanne '
+    'in August 2013 for fixing of the match Karpaty Lviv – Metalist (of 19 April 2008)':
+        'perdeu a medalha de bronze por decisão do CAS (agosto de 2013), pela manipulação do jogo Karpaty Lviv x Metalist de '
+        '19/04/2008',
+    'Metalurh Donetsk were deducted a total of 6 points on decision of the FIFA Disciplinary Committee (9 September 2014). '
+    'After the season completed the president of FC Stal Dniprodzerzhynsk announced that the club will be merged with FC '
+    'Metalurh Donetsk and replace them in the Premier League for the 2015&ndash;16 season. (14 June 2015)':
+        '6 pontos a menos por decisão do comitê disciplinar da FIFA (09/09/2014); depois da temporada, fundiu-se com o Stal '
+        'Dniprodzerzhynsk, que ficou com a vaga dele na Premier League de 2015/16 (14/06/2015)',
+    'Oleksandriya were selected for the relegation play-offs as the replacement for the withdrawn Rukh Lviv. Officially, '
+    'Rukh withdrew to concentrate on the youth football only, but rumors had that Rukh Lviv will be competing in the '
+    'Ukrainian Second League. Later, they were indeed accepted to the Ukrainian Second League':
+        'foi para a barragem de rebaixamento no lugar do Rukh Lviv, que desistiu (oficialmente, para se dedicar à base; '
+        'depois foi aceito na 3ª divisão)',
+    'On 20 May 2014, FC Volyn Lutsk were deducted three points by the FFU for breach of financial rules':
+        '3 pontos a menos (FFU, 20/05/2014) por violar as regras financeiras',
+    'On 6 May 2009 FC Kharkiv were docked 3 points by the Disciplinary Committee of the FPL (application fees)':
+        '3 pontos a menos (comitê disciplinar da liga, 06/05/2009), por taxas de inscrição',
+    'Tavria Simferopol were deducted 3 points for non compliance with contractual agreements with player agents (regarding '
+    'Makhach Gadzhiyev)': '3 pontos a menos por não cumprir acordos com empresários de jogadores (caso Makhach Gadzhiyev)',
+    'Volyn Lutsk was deducted six points on the request of Football Federation of Ukraine which received a letter from the '
+    'FIFA Disciplinary Committee on 11 May 2017 urging to implement its decision of 15 March 2017, due to debts with former '
+    'player Saša Stević':
+        '6 pontos a menos, a pedido da FFU, para cumprir a decisão da FIFA de 15/03/2017 (dívidas com o ex-jogador Saša '
+        'Stević)',
+    'Volyn Lutsk were deducted a total of 9 points on decision of the FFU Control and Disciplinary Committee (24 February '
+    '2015)': '9 pontos a menos por decisão do comitê disciplinar da FFU (24/02/2015)',
+    'Volyn Lutsk were deducted a total of eighteen points. Twelve points were deducted initially by FIFA for non-payment of '
+    'wages owed to former players (Issa Ndoye and Dušan Savić). An additional six points were deducted by the Football '
+    'Federation of Ukraine due to the club not complying with FIFA directives. On 30 May 2016 some Ukrainian media announced '
+    'that Volyn was issued the attestation for the next season without financial guarantees. Later same day a FFU '
+    'representative confirmed that Volyn managed to provide financial guarantees and made all required pre pays on time':
+        '18 pontos a menos: 12 da FIFA por salários não pagos a ex-jogadores (Issa Ndoye e Dušan Savić) e 6 da FFU por não '
+        'cumprir a FIFA',
+    'Vorskla Poltava was awarded the UPL Prestige Trophy for winning the consolation tournament':
+        'ganhou o Troféu de Prestígio da liga, por vencer o grupo de rebaixamento',
+    'Zorya Luhansk were initially deducted a total of 3 points on decision of the FFU Control Disciplinary Committee on 18 '
+    'February 2015, but the decision was reversed and the FFU reinstated the three points to Zorya Luhansk. (17 June 2015)':
+        'perdeu 3 pontos por decisão do comitê disciplinar da FFU (18/02/2015), mas a decisão foi revertida e os pontos '
+        'devolvidos (17/06/2015)',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

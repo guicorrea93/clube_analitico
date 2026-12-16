@@ -1,0 +1,69 @@
+{{#invoke:sports table|main|style=WDL
+|show_limit=5
+|res_col_header=QR
+
+|team1=SHA|name_SHA=[[FC Shakhtar Donetsk|Shakhtar&nbsp;Donetsk]]
+|team2=MET|name_MET=[[FC Metalist Kharkiv|Metalist Kharkiv]]
+|team3=DYK|name_DYK=[[FC Dynamo Kyiv|Dynamo Kyiv]]
+|team4=DNI|name_DNI=[[FC Dnipro|Dnipro Dnipropetrovsk]]
+|team5=MDO|name_MDO=[[FC Metalurh Donetsk|Metalurh Donetsk]]
+|team6=CHO|name_CHO=[[FC Chornomorets Odesa|Chornomorets Odesa]]
+|team7=KRY|name_KRY=[[FC Kryvbas Kryvyi Rih (1959–2013)|Kryvbas Kryvyi Rih]]
+|team8=ARK|name_ARK=[[FC Arsenal Kyiv|Arsenal Kyiv]]
+|team9=ILL|name_ILL=[[FC Mariupol|Illichivets Mariupol]]
+|team10=ZOR|name_ZOR=[[FC Zorya Luhansk|Zorya Luhansk]]
+|team11=TAV|name_TAV=[[SC Tavriya Simferopol|Tavriya Simferopol]]
+|team12=VOR|name_VOR=[[FC Vorskla Poltava|Vorskla Poltava]]
+|team13=VOL|name_VOL=[[FC Volyn Lutsk|Volyn Lutsk]]
+|team14=KAR|name_KAR=[[FC Karpaty Lviv|Karpaty Lviv]]
+|team15=HOV|name_HOV=[[FC Hoverla Uzhhorod|Hoverla Uzhhorod]]
+|team16=MZA|name_MZA=[[FC Metalurh Zaporizhya|Metalurh Zaporizhya]]
+
+|win_SHA=25|draw_SHA=4|loss_SHA=1|gf_SHA=82|ga_SHA=18|status_SHA=C
+|win_MET=20|draw_MET=6|loss_MET=4|gf_MET=59|ga_MET=25
+|win_DYK=20|draw_DYK=2|loss_DYK=8|gf_DYK=55|ga_DYK=23
+|win_DNI=16|draw_DNI=8|loss_DNI=6|gf_DNI=54|ga_DNI=27
+|win_MDO=14|draw_MDO=7|loss_MDO=9|gf_MDO=45|ga_MDO=35
+|win_CHO=12|draw_CHO=7|loss_CHO=11|gf_CHO=32|ga_CHO=36
+|win_KRY=12|draw_KRY=7|loss_KRY=11|gf_KRY=36|ga_KRY=41|status_KRY=D
+|win_ARK=10|draw_ARK=9|loss_ARK=11|gf_ARK=34|ga_ARK=41
+|win_ILL=10|draw_ILL=8|loss_ILL=12|gf_ILL=30|ga_ILL=32
+|win_ZOR=10|draw_ZOR=7|loss_ZOR=13|gf_ZOR=32|ga_ZOR=43
+|win_TAV=10|draw_TAV=5|loss_TAV=15|gf_TAV=27|ga_TAV=46|adjust_points_TAV=-3
+|win_VOR=8|draw_VOR=7|loss_VOR=15|gf_VOR=31|ga_VOR=36
+|win_VOL=7|draw_VOL=8|loss_VOL=15|gf_VOL=26|ga_VOL=45
+|win_KAR=7|draw_KAR=6|loss_KAR=17|gf_KAR=37|ga_KAR=52
+|win_HOV=5|draw_HOV=7|loss_HOV=18|gf_HOV=29|ga_HOV=57
+|win_MZA=1|draw_MZA=8|loss_MZA=21|gf_MZA=12|ga_MZA=64
+
+|hth_TAV=[[SC Tavriya Simferopol|Tavria Simferopol]] were deducted 3 points for non compliance with contractual agreements with player agents (regarding [[Makhach Gadzhiyev]]).<ref>{{in lang|uk}} {{cite web|url=http://www.ua-football.com/ukrainian/high/51a366cc.html|title=З "Таврії" зняли три очки|trans-title=Three points deducted from Tavria|date=27 May 2013|access-date= 27 May 2013|publisher=ua-football.com|work=[[Football Federation of Ukraine]]}}</ref>
+
+|col_CLGS=green1|text_CLGS=Qualification for the [[2013–14 UEFA Champions League#Group stage|Champions League group stage]]
+|result1=CLGS
+
+|col_CL3Q=green2|text_CL3Q=Qualification for the [[2013–14 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|result2=CL3Q
+
+|col_ELPO=blue1|text_ELPO=Qualification for the [[2013–14 UEFA Europa League#Play-off round|Europa League play-off round]]
+|result3=ELPO|result4=ELPO
+
+|col_EL3Q=blue2|text_EL3Q=Qualification for the [[2013–14 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|result5=EL3Q
+
+|col_EL2Q=blue3|text_EL2Q=Qualification for the [[2013–14 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|result6=EL2Q
+
+|col_EXP=#CCCCCC|text_EXP=Club expelled after season
+|note_res_EXP=[[FC Kryvbas Kryvyi Rih (1959–2013)|Kryvbas Kryvyi Rih]] were denied a license for the 2013–14 season due to financial problems and were expelled.<ref>{{in lang|ru}} {{cite web|url=http://sport.ua/news/191207|title=ФФУ лишила Кривбасс лицензии|date=31 May 2013|access-date=31 May 2013|publisher=sport.ua}}</ref>
+|result7=EXP
+
+|col_NREL=inherit|text_NREL=Not relegated
+|note_res_NREL=Both [[FC Hoverla Uzhhorod|Hoverla Uzhhorod]] and [[FC Metalurh Zaporizhya|Metalurh Zaporizhya]] were to be relegated from the Premier League. Number of clubs refused promotion leaving two vacant positions which were awarded to the relegating clubs.<ref name="attestation">{{in lang|uk}}{{cite web|url=http://www.ua-football.com/ukrainian/high/51bb05ca.html | title=ФФУ аттестовала запорожский "Металлург" для участия в Премьер-лиге|trans-title=FFU passed attestation for Matalurh Zaporizhya to compete in the Premier League|publisher=uafootball.com |access-date=14 June 2013 |date=14 June 2013}}</ref><ref name="oleksandria">{{in lang|uk}}{{cite web|url=http://www.ua-football.com/ukrainian/high/51b9c244.html | title=ПФК "Александрия" официально отказалась от Премьер-лиги|trans-title=PFC Oleksandria has officially refused to play in the Premier League|publisher=uafootball.com |access-date=16 June 2013 |date=13 June 2013}}</ref><ref name="bukovina">{{in lang|uk}}{{cite web|url=http://www.ua-football.com/ukrainian/high/51bb26cd.html | title=Стороженко: "Буковина" не подавала заявку на получение лицензии в УПЛ|trans-title=Storozhenko: Bukovina did not submit an application to receive a license in the Ukrainian Premier League|publisher=uafootball.com |access-date=16 June 2013 |date=14 June 2013}}</ref>
+
+|class_rules=1st points; 2nd goal difference; 3rd goals scored; 4th head-to-head points; 5th head-to-head goal difference; 6th head-to-head goals scored; 7th fair play; 8th draw [http://fpl.ua/img/docs/1213/reglament_2012_2013.pdf (Regulation, p.52-53)].
+|update=complete
+|source=[http://uafootball.net.ua/chemp_2012-13.htm uafootball.net.ua]
+}}<noinclude>
+{{Template reference list}}
+[[Category:Ukraine football standings templates]]
+</noinclude>

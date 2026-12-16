@@ -1,0 +1,78 @@
+{{#invoke:Sports table|main|style=WDL
+|update=complete
+|show_limit=5
+|source=[http://uafootball.net.ua/chemp_2014-15.htm uafootball.net.ua]
+
+<!-- Team positions -->
+|team1=DYK |team2=SHA |team3=DNI |team4=ZOR |team5=VOR |team6=MET |team7=MZA |team8=OLD |team9=VOL |team10=MDO |team11=CHO |team12=HOV |team13=KAR |team14=ILL
+
+<!-- Team statistics -->
+|win_CHO=3  |draw_CHO=11 |loss_CHO=11 |gf_CHO=15 |ga_CHO=31
+|win_DNI=16 |draw_DNI=6  |loss_DNI=4  |gf_DNI=47 |ga_DNI=17
+|win_DYK=20 |draw_DYK=6  |loss_DYK=0  |gf_DYK=65 |ga_DYK=12
+|win_HOV=3  |draw_HOV=10 |loss_HOV=13 |gf_HOV=22 |ga_HOV=47
+|win_ILL=3  |draw_ILL=5  |loss_ILL=18 |gf_ILL=25 |ga_ILL=55
+|win_KAR=5  |draw_KAR=9  |loss_KAR=12 |gf_KAR=22 |ga_KAR=31
+|win_MET=8  |draw_MET=11 |loss_MET=6  |gf_MET=34 |ga_MET=32
+|win_MDO=6  |draw_MDO=10 |loss_MDO=10 |gf_MDO=27 |ga_MDO=38
+|win_MZA=6  |draw_MZA=8  |loss_MZA=12 |gf_MZA=20 |ga_MZA=40
+|win_OLD=7  |draw_OLD=5  |loss_OLD=14 |gf_OLD=24 |ga_OLD=64
+|win_SHA=17 |draw_SHA=5  |loss_SHA=4  |gf_SHA=71 |ga_SHA=21
+|win_VOL=9  |draw_VOL=7  |loss_VOL=10 |gf_VOL=38 |ga_VOL=44
+|win_VOR=11 |draw_VOR=9  |loss_VOR=6  |gf_VOR=35 |ga_VOR=22
+|win_ZOR=13 |draw_ZOR=6  |loss_ZOR=7  |gf_ZOR=40 |ga_ZOR=31
+
+<!-- Points modification -->
+|startpoints_KAR=-9
+|startpoints_VOL=-9
+|startpoints_MDO=-6
+
+<!-- Status -->
+|status_DYK=C
+|status_ILL=R
+|status_MDO=
+
+<!-- Notes -->
+|note_KAR=[[Karpaty Lviv]] were deducted a total of 9 points. Initially three points were deducted<ref>{{in lang|uk}} {{cite web|url=http://www.fpl.ua/ukr/news/news_fpl/5879/|title="Карпати" позбавлені трьох турнірних очок|trans-title=Karpaty were deducted three tournament points|date=23 September 2014|access-date= 23 September 2014|publisher=Premier League of Ukraine website|work=[[Premier League of Ukraine]]}}</ref> and then additional 6 points for non compliance with contractual agreements with player agents (regarding [[Martin Bogatinov]]).<ref>{{in lang|uk}} {{cite web|url=http://www.fpl.ua/ukr/news/news_fpl/5964/|title="Карпати" позбавлені шести турнірних очок|trans-title=Karpaty were stripped of six tournament points|date=4 November 2014|access-date= 4 November 2014|publisher=Premier League of Ukraine website|work=[[Premier League of Ukraine]]}}</ref>
+|note_ZOR=[[Zorya Luhansk]] were initially deducted a total of 3 points on decision of the FFU Control Disciplinary Committee on 18 February 2015,<ref name=zorvolmdo>{{in lang|uk}} {{cite web|url=http://www.ua-football.com/ukrainian/high/1434134193-zorya-volin-i-metalurg-d-pozbavleni-turnirnih-ochok.html|title=Зоря, Волинь і Металург Д позбавлені турнірних очок|trans-title=Zorya, Volyn, and Metalurh D were stripped of tournament points|date=12 June 2015|access-date= 12 June 2015|publisher=UA-Football|work=[[Premier League of Ukraine]]}}</ref> but the decision was reversed and the FFU reinstated the three points to Zorya Luhansk''. (17 June 2015)'' <ref>{{cite web |url=http://www.fpl.ua/ukr/news/news_fpl/6366/ |title="Зорі" повернули 3 очки |trans-title="Zorya" returned 3 points |language=uk |date=17 June 2015 |access-date=18 June 2015}}</ref>
+|note_VOL=[[Volyn Lutsk]] were deducted a total of 9 points on decision of the FFU Control and Disciplinary Committee ''(24 February 2015)''<ref name=zorvolmdo>{{in lang|uk}} {{cite web|url=http://www.ua-football.com/ukrainian/high/1434134193-zorya-volin-i-metalurg-d-pozbavleni-turnirnih-ochok.html|title=Зоря, Волинь і Металург Д позбавлені турнірних очок|trans-title=Zorya, Volyn, and Metalurh D were stripped of tournament points|date=12 June 2015|access-date= 12 June 2015|publisher=UA-Football|work=[[Premier League of Ukraine]]}}</ref>
+|note_MDO=[[Metalurh Donetsk]] were deducted a total of 6 points on decision of the FIFA Disciplinary Committee ''(9 September 2014)''.<ref name=zorvolmdo>{{in lang|uk}} {{cite web|url=http://www.ua-football.com/ukrainian/high/1434134193-zorya-volin-i-metalurg-d-pozbavleni-turnirnih-ochok.html|title=Зоря, Волинь і Металург Д позбавлені турнірних очок|trans-title=Zorya, Volyn, and Metalurh D were stripped of tournament points|date=12 June 2015|access-date= 12 June 2015|publisher=UA-Football|work=[[Premier League of Ukraine]]}}</ref> <br/>After the season completed the president of [[FC Stal Dniprodzerzhynsk]] announced that the club will be merged with [[FC Metalurh Donetsk]] and replace them in the Premier League for the 2015&ndash;16 season. ''(14 June 2015)''<ref>{{cite web |url=http://www.ukrinform.ua/ukr/news/donetskiy_metalurg_rozchinivsya_u_stali_ostatochno_2063661 |title=Донецький "Металург" розчинився у "Сталі". Остаточно |trans-title=Metalurh Donetsk dissolved in Stal. Finally. |language=uk |date=14 June 2015 |access-date=14 June 2015|publisher=[[Ukrinform]] |work=Dzerzhynsky Dnieper Metallurgy Combine}}</ref><ref>{{in lang|ru}} {{cite web |url=http://www.ua-football.com/ukrainian/high/1434547272-stal-izvesten-kalendar-chempionata-ukrainy-2015-16.html |title=Стал известен календарь Чемпионата Украины-2015/16 |trans-title=The schedule for the Ukrainian Championship 2015&ndash;16 is known |date=17 June 2015 |access-date=24 June 2015|publisher=UA-Football|work=[[Premier League of Ukraine]]}}</ref>
+
+<!-- Teams -->
+|name_CHO=[[FC Chornomorets Odesa|Chornomorets Odesa]]   
+|name_DNI=[[FC Dnipro Dnipropetrovsk|Dnipro Dnipropetrovsk]]           
+|name_DYK=[[FC Dynamo Kyiv|Dynamo Kyiv]]                 
+|name_HOV=[[FC Hoverla Uzhhorod|Hoverla Uzhhorod]]                           
+|name_ILL=[[FC Illichivets Mariupol|Illichivets Mariupol]]                                  
+|name_KAR=[[FC Karpaty Lviv|Karpaty Lviv]]         
+|name_MET=[[FC Metalist Kharkiv|Metalist Kharkiv]]                            
+|name_MDO=[[FC Metalurh Donetsk|Metalurh Donetsk]]                    
+|name_MZA=[[FC Metalurh Zaporizhya|Metalurh Zaporizhya]]                        
+|name_OLD=[[FC Olimpik Donetsk|Olimpik Donetsk]] 
+|name_SHA=[[FC Shakhtar Donetsk|Shakhtar Donetsk]]   
+|name_VOL=[[FC Volyn Lutsk|Volyn Lutsk]]           
+|name_VOR=[[FC Vorskla Poltava|Vorskla Poltava]]                     
+|name_ZOR=[[FC Zorya Luhansk|Zorya Luhansk]]
+
+<!-- Rules -->
+|class_rules = 1) points; 2) goal difference; 3) goals scored; 4) head-to-head points; 5) head-to-head goal difference; 6) head-to-head goals scored; 7) fair play rating
+
+<!-- Qualifications -->
+|result1=CLGS |result2=CL3Q |result3=ELGS |result4=EL3Q |result5=EL3Q  | result10=EXP | result14=REL
+
+<!-- Result column -->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2015–16 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q=Qualification for the [[2015–16 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2015–16 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification for the [[2015–16 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_REL=red1    |text_REL=Relegation to [[2015–16 Ukrainian First League|Ukrainian First League]]
+|col_EXP=black1  |text_EXP=Club folded after the season
+
+<!-- Result notes -->
+|note_res_ELGS=Since winners of [[2014–15 Ukrainian Cup]], [[FC Dynamo Kyiv|Dynamo Kyiv]], qualified for the [[2015–16 UEFA Champions League]], the place in the [[2015–16 UEFA Europa League#Group stage|Europa League group stage]] for the cup winner will be given to the third-placed team and the spots to [[2015–16 UEFA Europa League#Third qualifying round|Europa League third qualifying round]] will be given to the fourth-placed and fifth-placed teams.
+|note_res_EL3Q=ELGS
+}}<noinclude>
+{{template reference list}}
+[[Category:Ukraine football standings templates]]
+</noinclude>

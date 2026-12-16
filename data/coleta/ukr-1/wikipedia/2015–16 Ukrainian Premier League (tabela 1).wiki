@@ -1,0 +1,78 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://uafootball.net.ua/chemp_2015-16.htm uafootball.net.ua]
+
+<!--Update team positions here-->
+|team1=DYK |team2=SHA |team3=DNI |team4=ZOR |team5=VOR |team6=OLK |team7=KAR |team8=STD |team9=OLD |team10=MET |team11=CHO |team12=VOL |team13=HOV |team14=MZA
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CL3Q |result4=ELGS |result5=EL3Q |result6=EL3Q |result10=EXC1 |result13=EXC1 |result14=EXC
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_CHO=4 |draw_CHO=10|loss_CHO=12|gf_CHO=20|ga_CHO=39<!-- Chornomorets Odesa -->
+|win_DNI=16|draw_DNI=5 |loss_DNI=5 |gf_DNI=50|ga_DNI=22<!-- Dnipro Dnipropetrovsk -->
+|win_DYK=23|draw_DYK=1 |loss_DYK=2 |gf_DYK=54|ga_DYK=11<!-- Dynamo Kyiv -->
+|win_HOV=3 |draw_HOV=7 |loss_HOV=16|gf_HOV=13|ga_HOV=45<!-- Hoverla Uzhhorod -->
+|win_KAR=8 |draw_KAR=6 |loss_KAR=12|gf_KAR=26|ga_KAR=37<!-- Karpaty Lviv -->
+|win_MET=5 |draw_MET=9 |loss_MET=12|gf_MET=19|ga_MET=46<!-- Metalist Kharkiv -->
+|win_MZA=0 |draw_MZA=3 |loss_MZA=23|gf_MZA=7 |ga_MZA=50<!-- Metalurh Zaporizhya -->
+|win_OLK=10|draw_OLK=8 |loss_OLK=8 |gf_OLK=30|ga_OLK=29<!-- Oleksandriya -->
+|win_OLD=6 |draw_OLD=7 |loss_OLD=13|gf_OLD=22|ga_OLD=35<!-- Olimpik Donetsk -->
+|win_SHA=20|draw_SHA=3 |loss_SHA=3 |gf_SHA=76|ga_SHA=25<!-- Shakhtar Donetsk -->
+|win_STD=7 |draw_STD=8 |loss_STD=11|gf_STD=22|ga_STD=31<!-- Stal Dniprodzerzhynsk -->
+|win_VOL=10|draw_VOL=8 |loss_VOL=8 |gf_VOL=36|ga_VOL=36<!-- Volyn Lutsk -->
+|win_VOR=11|draw_VOR=9 |loss_VOR=6 |gf_VOR=32|ga_VOR=26<!-- Vorskla Poltava -->
+|win_ZOR=14|draw_ZOR=6 |loss_ZOR=6 |gf_ZOR=51|ga_ZOR=26<!-- Zorya Luhansk -->
+
+<!--Status-->
+|status_DYK=C
+|status_MZA=D
+
+<!--Point adjustment-->
+|adjust_points_VOL=-18
+|adjust_points_HOV=-9
+|note_VOL=[[FC Volyn Lutsk|Volyn Lutsk]] were deducted a total of eighteen points. Twelve points were deducted initially by FIFA for non-payment of wages owed to former players ([[Issa Ndoye]] and [[Dušan Savić (footballer, born 1985)|Dušan Savić]]).<ref>{{cite web |url=http://futbolgrad.com/fifa-punishes-volyn-lutsk-over-unpaid-debts/ |title=FIFA Punishes Volyn Lutsk Over Unpaid Debts |publisher=Futbolgrad |date=25 January 2016 |access-date=27 February 2016}}</ref> An additional six points were deducted by the Football Federation of Ukraine due to the club not complying with FIFA directives.<ref>{{cite web |url=http://www.ua-football.com/ua/ukrainian/high/1457544130-volin-pozbavlena-shesti-ochok.html |title=Волинь позбавлена ще шести очок |publisher=ua-football.com |language=uk |date=9 March 2016 |access-date=9 March 2016|trans-title=Volyn deducted another 6 points}}</ref> On 30 May 2016 some Ukrainian media announced that Volyn was issued the attestation for the next season without financial guarantees.<ref name=vli>{{cite web |url=https://web.archive.org/web/20160601034432/http://ua.tribuna.com/football/1040580548.html |trans-title="Depo": Volyn received attestation for the next season despite its debts |publisher=ua.tribuna.com |date=30 May 2016 |access-date=31 May 2016 |language=ru |title=«Депо»: «Волынь» получила аттестат на следующий сезон, несмотря на долги}}</ref><ref>{{cite web |url=https://web.archive.org/web/20160601035105/http://ua.tribuna.com/football/1040325218.html |trans-title=Ihor Kolomoisky tries to safe Volyn |publisher=ua.tribuna.com |date=23 May 2016 |access-date=31 May 2016 |language=ru |title=Спасти «Волынь» пытается Игорь Коломойский}}</ref> Later same day a FFU representative confirmed that Volyn managed to provide financial guarantees and made all required pre pays on time.<ref>{{cite web |url=https://web.archive.org/web/20160601040735/http://ua.tribuna.com/football/1040599323.html |trans-title=Artem Frankov: "Volyn provided to the UPL its financial guarantees and was able to provide pre pays on time" |publisher=ua.tribuna.com |date=30 May 2016 |access-date=31 May 2016 |language=ru |title=Артем Франков: «Волынь» предоставила УПЛ финансовые гарантии и успела сделать проплаты»}}</ref>
+|note_DNI=On 31 March 2016, the Adjudicatory Chamber of the UEFA Club Financial Control Body (CFCB) announced that [[FC Dnipro Dnipropetrovsk|Dnipro Dnipropetrovsk]] will be excluded from participating in the next UEFA club competition for which they would otherwise qualify in the next three (3) seasons (i.e. the 2016&ndash;17, 2017&ndash;18 and 2018&ndash;19 seasons).<ref>{{cite web |url=http://www.uefa.org/protecting-the-game/club-licensing-and-financial-fair-play/news/newsid=2347734.html |title=CFCB adjudicatory chamber orders |publisher=uefa.org |date=31 March 2016 |access-date=31 March 2016}}</ref>
+|note_HOV=[[FC Hoverla Uzhhorod|Hoverla Uzhhorod]] had nine points deducted due to not complying with decisions of the [[Football Federation of Ukraine|FFU]] Control and Disciplinary Committee (CDC).<ref name=hoverla>[https://web.archive.org/web/20160422130243/http://www.fpl.ua/ukr/news/news_fpl/7033/ Hoverla had 9 points deducted]. [[Ukrainian Premier League]]. 22 April 2016</ref>
+
+<!--Team definitions (wikilinks in table)-->
+|name_CHO=[[FC Chornomorets Odesa|Chornomorets Odesa]]
+|name_DNI=[[FC Dnipro Dnipropetrovsk|Dnipro Dnipropetrovsk]]
+|name_DYK=[[FC Dynamo Kyiv|Dynamo Kyiv]]
+|name_HOV=[[FC Hoverla Uzhhorod|Hoverla Uzhhorod]]
+|name_KAR=[[FC Karpaty Lviv|Karpaty Lviv]]
+|name_MET=[[FC Metalist Kharkiv|Metalist Kharkiv]]
+|name_MZA=[[FC Metalurh Zaporizhya|Metalurh Zaporizhya]]
+|name_OLK=[[FC Oleksandriya]]
+|name_OLD=[[FC Olimpik Donetsk|Olimpik Donetsk]]
+|name_SHA=[[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|name_STD=[[FC Stal Dniprodzerzhynsk|Stal Dniprodzerzhynsk]]
+|name_VOL=[[FC Volyn Lutsk|Volyn Lutsk]]
+|name_VOR=[[FC Vorskla Poltava|Vorskla Poltava]]
+|name_ZOR=[[FC Zorya Luhansk|Zorya Luhansk]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Goal difference; 3) Goals scored; 4) Head-to-head points; 5) Head-to-head goal difference; 6) Head-to-head goals scored; 7) Fairplay ranking; 8) Draw.<ref>{{cite web|url=http://www.scoresway.com/?sport=soccer&page=season&id=11840&view=rules |title=Premier League 2015/2016 - Season rules |publisher=Scoresway |access-date=14 July 2015}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification to [[2016–17 UEFA Champions League#Group stage|Champions League group stage]]
+|col_CL3Q=green2 |text_CL3Q=Qualification to [[2016–17 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
+|col_ELGS=blue1  |text_ELGS=Qualification to [[2016–17 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL3Q=blue2  |text_EL3Q=Qualification to [[2016–17 UEFA Europa League#Third qualifying round|Europa League third qualifying round]]
+|col_REL =red1   |text_REL =Relegation
+|col_EXC =black1 |text_EXC =Expelled from competition during the season
+|col_EXC1=black1 |text_EXC1=Failed to receive attestation for the next season
+
+|note_res_CL3Q=[[FC Shakhtar Donetsk|Shakhtar Donetsk]] qualified for the [[2016–17 UEFA Europa League#Group stage|Europa League group stage]] by winning the [[2015–16 Ukrainian Cup]]. However, since they already qualified for European competition based on their league position, the spot awarded to the cup winners was passed down the league.
+|note_res_EXC=On 7 October 2015 [[FC Metalurh Zaporizhia]] petitioned to the Premier Liha to withdraw the club from the competition's participation due to the lack of financing.<ref name="MZ_cancelled">{{in lang|uk}} {{cite web|url=http://www.ua-football.com/ukrainian/high/1456925672-premer-liga-otmenila-blizhayshie-matchi-s-uchastiem-zaporozhskogo-metallurga.html |trans-title=Premier Liha cancelled the next upcoming games with participation of Metalurh Zaporizhia] |publisher=UA-Football |date=2 March 2016 |work=[[Ukrainian Premier League]] |title=Прем'єр-ліги відмінила найближчі матчі запорізькоо Металурга |url-status=dead |archive-url=https://web.archive.org/web/20160302144623/http://www.ua-football.com/ukrainian/high/1456925672-premer-liga-otmenila-blizhayshie-matchi-s-uchastiem-zaporozhskogo-metallurga.html |archive-date=March 2, 2016 }}</ref> On 24 November 2015 Metalurh Zaporizhia informed the Premier Liha about decision of a deliberate assembly of the Metalurh Zaporizhia members in regards to liquidation of the club. [[FC Metalurh Zaporizhia|Metalurh Zaporizhia]] were expelled from the competition after the winter break. Technical victories will be awarded to their opponents for the rest of season.<ref name=metalurh>{{cite web |url=http://www.ua-football.com/ua/ukrainian/high/1458293345-metalurg-viklyucheniy-zi-zmagan-pid-egidoyu-upl.html |trans-title=Metalurh is excluded from competition sponsored by the UPL |publisher=UA-Football |date=18 March 2016 |access-date=18 March 2016 |language=uk|title=Металург виключений зі змагань під егідою УПЛ }}</ref> In late April, it was announced that the team had not received a license for next season.<ref name="nolicense" /><ref name="nolicense2" /> On 2 March 2016 the Premier Liha cancelled the 17th round game for Metalurh Zaporizhia due to the fact that there are only four players were registered for the second half and only five more are allowed to be registered outside of a [[transfer window]]. Also the club failed to inform the league and the visiting team about place and time of the upcoming game.<ref name="MZ_cancelled"/>
+|note_res_EXC1=On 22 April 2016, the FFU Committee announced that Metalist Kharkiv and Hoverla Uzhhorod would not be allowed to participate in the professional competitions because of their debts to their players as well as Volyn Lutsk due to the fact that they had not even applied for a license for the following season.<ref name="nolicense">[https://web.archive.org/web/20160425225853/http://uafootball.segodnya.ua/chua_news/chlen-ispolkoma-ffu-dnepr-poluchil-attestat-reshili-hvatit-s-nih-i-evropeyskoy-diskvalifikacii-710784.html Dnipro received license for the next season. It is enough for them the European disqualification]. Segodnia. 25 April 2016</ref><ref name=nolicense2>{{cite web |url=http://www.ua-football.com/ua/ukrainian/high/1461575689-metalistu-goverli-i-volini-vidmovleno-v-atestaciyi-dnipro-dopuscheniy-do-chempionatu.html |trans-title=Metalist, Hoverla and Volyn denied certification, Dnipro - admitted to the Championship |publisher=UA-Football |date=25 April 2016 |access-date=26 April 2016 |language=uk |title=Металісту, Говерлі і Волині відмовлено в атестації, Дніпро - допущений до чемпіонату}}</ref> On 16 May 2016 the FFU Appeal Committee adopted decision to leave in force the decision of the FFU Football Clubs Attestation Committee of 22 April 2016 and refuse in issuing attestation for the next season for Hoverla Uzhhorod and Metalist Kharkiv by declining their appeals.<ref>{{cite web |url=https://web.archive.org/web/20160516130830/http://www.ffu.org.ua/ukr/ffu/about/ffu_news/15094/ |trans-title=The FFU Appeal Committee decline appeals of Hoverla and Metalist |publisher=[[Football Federation of Ukraine]] |date=16 May 2016 |access-date=16 May 2016 |language=uk |title=Апеляційний комітет ФФУ відхилив апеляції «Металіста» та «Говерли»}}</ref> 
+
+}}<noinclude>
+
+{{Template reference list}}
+[[Category:Ukraine football standings templates]]
+[[Category:Templates that generate named references]]
+</noinclude>

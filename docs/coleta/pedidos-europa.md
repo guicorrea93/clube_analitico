@@ -2440,8 +2440,8 @@ Para o agente 1 (banco e painel) e o agente de revisão.
      football-data desde 2012/13; o mata-mata pela RSSSF (roemhist.html), com data, mando, estádio, árbitro e gols das
      fichas da Wikipédia quando ela tem o jogo; sem ESPN (a liga não está lá);
    - (b) **1920/21:** campeão o Unirea Tricolor București, como a Wikipédia e a lista de campeões dela (a pesquisa do
-     Romeo Ionescu: vitória na final sobre o Venus, 3-2); a lista da RSSSF dá o Venus, com dúvida. **Pedir a confirmação
-     do Guilherme;**
+     Romeo Ionescu: vitória na final sobre o Venus, 3-2); a lista da RSSSF dá o Venus, com dúvida. **Confirmado pelo
+     Guilherme em 16/12/2026;**
    - (c) **identidade (além do aprovado):** o Dinamo Orașul Stalin e o Dinamo Cluj de 1957/58 são um clube só ("Dinamo
      Brasov becomes Dinamo Cluj", RSSSF; a Wikipédia liga os dois ao mesmo artigo); os Politehnica Timișoara de 2002 a 2011
      (AEK, FCU) juntos com o FC Politehnica (a Wikipédia liga as mesmas temporadas ora a um artigo, ora ao outro); FC
@@ -2470,3 +2470,63 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    Timișoara, Craiova e Farul), o mata-mata (o vencedor dos W.O. pela fase seguinte; mando sem ficha pela ordem da RSSSF)
    e os anos de dois grupos com final.
 8. **Próxima tarefa:** a Ucrânia (rank 23), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — ukr-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `ukr-1`, Campeonato Ucraniano, de 1992 a 2025/26: a Vyshcha Liha (1992 a 2007/08) e a Premier
+   League (desde 2008/09), as 35 temporadas da Ucrânia independente (escopo A e identidade 1, aprovados pelo Guilherme
+   em 16/12/2026). Ficam de fora os campeonatos da república soviética da Ucrânia (1921 a 1991, abaixo da liga
+   soviética), as barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Ucraniano (ukr-1), 1992 a 2025/26").
+3. **Números:** 35 edições, 7.944 jogos (7.930 com data), 19.503 gols, 0 com autor, 50 clubes; as 35 temporadas fecham
+   com a tabela da Wikipédia (84 tabelas conferidas, 4 da RSSSF divergem: item 6). 34 campeões iguais aos da RSSSF e da
+   Wikipédia (Dynamo Kyiv 17, Shakhtar Donetsk 16, Tavriya Simferopol 1); 2021/22 sem campeão. Teste de carga "-> OK";
+   varreduras da revisão: só os casos do item 6.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `ukr-1` (pacote em `data/coleta/ukr-1/pacote/`); país: UKR (os clubes da Crimeia, Tavriya e Sevastopol,
+     também);
+   - 2021/22: edição sem campeão e sem vice (interrompida na 18ª rodada pela invasão russa), como as outras edições sem
+     campeão do banco;
+   - 1992: fase "Primeira fase" com os grupos "Grupo A" e "Grupo B", e as fases "Final" e "Disputa do 3º lugar" (jogo
+     único); os dois jogos fora dos números da classificação;
+   - de 2016/17 a 2019/20: "Fase regular", "Grupo do título" e "Grupo de rebaixamento" (os grupos levam os pontos da fase
+     regular; a punição da edição é a total, como a de 24 pontos do Dnipro em 2016/17);
+   - 2013/14: os 14 jogos do Arsenal Kyiv anulados ficam no pacote sem placar ("n/p"), e ele no fim da classificação,
+     sem números;
+   - nomes da época (D-03) nas entradas `epoca:` do `nomes_fonte` (CSKA Kyiv no Arsenal, Illichivets e Metalurh no
+     Mariupol, Zakarpattia no Hoverla, Prykarpattia no Spartak Ivano-Frankivsk, Dnipro Dnipropetrovsk...);
+   - escudos: os do ogol (calendários em `data/cache/ogol-ukr-1/`).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol (data, hora e rodada), conferido com a matriz da Wikipédia (en); fica o placar que fecha com as
+     tabelas; 1992 pela matriz, com as datas do ogol e a final e o 3º lugar da RSSSF; sem ESPN e sem football-data (não
+     têm a liga);
+   - (b) **pontos:** 2-1-0 até 1993/94 e 3-1-0 desde 1994/95 (a Wikipédia e a RSSSF dão 3 pontos já em 1994/95);
+   - (c) **identidade (regra aprovada, um clube por artigo da Wikipédia, seguindo os redirecionamentos de 16/12/2026):**
+     os dois **Kryvbas** (1959-2013 e 2020) ficam **juntos**, porque os links "(1959–2013)" e "(2020)" das temporadas hoje
+     caem no mesmo artigo (na proposta eu tinha dito que ficariam separados, pelos links antigos da lista de campeões);
+     o **Metalist 1925** (que hoje se chama FC Kharkiv) separado do **Metalist Kharkiv** (o de 1925 e o refundado em 2019
+     são um artigo só) e do **FC Kharkiv** de 2005/06 a 2008/09 (outro clube, dissolvido em 2010); Dnipro e Dnipro-1
+     separados; o Karpaty Lviv é um só;
+   - (d) **jogos decididos fora de campo:** "ANU", "DA" e "WO" no ogol (sem placar) ficam com o placar da matriz e a marca
+     "awd"; menos os "ANU" que a matriz e as tabelas não têm (não jogados: Chornomorets x Metalist em 2014/15, Inhulets
+     x Rukh em 2021/22) e as rodadas 19 a 30 de 2021/22; W.O. que as tabelas contam sem os gols (o 3-0 com os gols de
+     campo 0-0): até 2004/05, os de 2015/16 (o Metalurh Zaporizhzhia desistiu) e os de 2019/20 (o Karpaty foi excluído);
+   - (e) **2013/14:** o Arsenal Kyiv desistiu na 14ª rodada e os resultados dele foram anulados (fora das tabelas);
+   - (f) **não caiu** (D-18; 8 casos, com o motivo e a fonte): fusões (Metalurh Donetsk 2014/15, Veres Rivne 2017/18),
+     desistências e exclusões (Metalurh Zaporizhzhia 2015/16, Karpaty 2019/20, Dnipro-1 2023/24, Rukh Lviv 2025/26) e a
+     guerra (Desna e Mariupol, 2021/22); 1992/93: o rebaixamento foi cancelado depois da temporada;
+   - (g) **desempate:** o número de vitórias antes do saldo em 1992, 1992/93, 1993/94, 2002/03 e 2008/09, como as regras
+     das tabelas da Wikipédia.
+6. **O que não deu para fazer:**
+   - autores dos gols e cartões (sem a ESPN e o football-data); datas dos 14 jogos anulados do Arsenal Kyiv;
+   - 1999/00 e 2001/02: a ordem oficial usa os gols fora de casa no confronto direto, critério que o cálculo não tem
+     (anotado);
+   - tabelas da RSSSF que não fecham, com a da Wikipédia fechando: 1993/94 (Zorya, um empate a mais), 2008/09 (FC
+     Kharkiv sem a punição de 3 pontos) e 2016/17 (Dnipro x Volyn, interrompido e dado 0-3, fora da conta da RSSSF);
+   - a varredura marca: "Grupo Grupo" em 1992 (como no hun-1) e "fase fora de ordem" em 2018/19 (o grupo de
+     rebaixamento começou um dia antes do título).
+7. **Onde a revisão deve olhar primeiro:** a identidade (item 5 c: os Kryvbas, os Metalist e os dois FC Kharkiv), os
+   jogos decididos fora de campo (item 5 d) e 2021/22 sem campeão.
+8. **Próxima tarefa:** o Azerbaijão (rank 24), com o escopo para o Guilherme antes.

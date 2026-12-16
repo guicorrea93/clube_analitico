@@ -1,0 +1,1183 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992,Primeira fase,Grupo A,1,Tavriya Simferopol,Tavriya Simferopol,18,11,6,1,30,9,28,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,2,Shakhtar Donetsk,Shakhtar Donetsk,18,10,6,2,31,10,26,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,3,Chornomorets Odesa,Chornomorets Odesa,18,9,7,2,30,12,25,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,4,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,18,6,7,5,21,16,19,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,5,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,18,6,6,6,20,19,18,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,6,Karpaty Lviv,Karpaty Lviv,18,5,6,7,15,18,16,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,7,Kremin Kremenchuk,Kremin Kremenchuk,18,4,8,6,17,23,16,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,8,Nyva Vinnytsia,Nyva Vinnytsia,18,5,4,9,18,33,14,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,9,Evis Mykolaiv,Mykolaiv,18,3,4,11,12,29,10,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,10,Temp Shepetivka,Temp Shepetivka,18,2,4,12,9,34,8,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo A,1,Tavria Simpheropol,Tavriya Simferopol,18,11,6,1,30,9,28,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,2,Shahter Donezk,Shakhtar Donetsk,18,10,6,2,31,10,26,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,3,Chernomorez Odessa,Chornomorets Odesa,18,9,7,2,30,12,25,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,4,Torpedo Zaporozhe,Torpedo Zaporizhzhia,18,6,7,5,21,16,19,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,5,Metallurg Zaporozhe,Metalurh Zaporizhzhia,18,6,6,6,20,19,18,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,6,Karpaty Lviv,Karpaty Lviv,18,5,6,7,15,18,16,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,7,Kremen Kremenchug,Kremin Kremenchuk,18,4,8,6,17,23,16,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,8,Niva Vinniza,Nyva Vinnytsia,18,5,4,9,18,33,14,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,9,Evis Nikolaev,Mykolaiv,18,3,4,11,12,29,10,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo A,10,Temp Shepetovka,Temp Shepetivka,18,2,4,12,9,34,8,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,1,Dynamo Kyiv,Dynamo Kyiv,18,13,4,1,31,13,30,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,2,Dnipro Dnipropetrovsk,Dnipro,18,10,3,5,26,15,23,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,3,Metalist Kharkiv,Metalist Kharkiv,18,8,5,5,21,16,21,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,4,Nyva Ternopil,Nyva Ternopil,18,8,5,5,16,12,21,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,5,Volyn Lutsk,Volyn Lutsk,18,8,2,8,24,21,18,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,6,Bukovyna Chernivtsi,Bukovyna Chernivtsi,18,7,4,7,17,16,18,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,7,Zorya-MALS Luhansk,Zorya Luhansk,18,6,5,7,23,23,17,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,8,Naftovyk Okhtyrka,Naftovyk Okhtyrka,18,5,3,10,12,28,13,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,9,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,18,3,6,9,9,18,12,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,10,Odesa,SC Odesa,18,3,1,14,15,32,7,https://en.wikipedia.org/wiki/1992_Vyshcha_Liha
+1992,Primeira fase,Grupo B,1,Dinamo Kiev,Dynamo Kyiv,18,13,4,1,31,13,30,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,2,Dnepr Dnepropetrovsk,Dnipro,18,10,3,5,26,15,23,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,3,Metallist Harkow,Metalist Kharkiv,18,8,5,5,21,16,21,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,4,Niva Ternopol,Nyva Ternopil,18,8,5,5,16,12,21,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,5,Volyn Luzk,Volyn Lutsk,18,8,2,8,24,21,18,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,6,Bukovina Chernovzy,Bukovyna Chernivtsi,18,7,4,7,17,16,18,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,7,Zaria-MALS Lugansk,Zorya Luhansk,18,6,5,7,23,23,17,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,8,Neftianik Ahtyrka,Naftovyk Okhtyrka,18,5,3,10,12,28,13,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,9,Prikarpate Iv.-Frankovsk,Spartak Ivano-Frankivsk,18,3,6,9,9,18,12,https://www.rsssf.org/tableso/oekr92.html
+1992,Primeira fase,Grupo B,10,SKA Odessa,SC Odesa,18,3,1,14,15,32,7,https://www.rsssf.org/tableso/oekr92.html
+1992/93,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,18,8,4,59,14,44,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,2,Dnipro Dnipropetrovsk,Dnipro,30,18,8,4,51,20,44,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,3,Chornomorets Odesa,Chornomorets Odesa,30,17,4,9,43,31,38,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,4,Shakhtar Donetsk,Shakhtar Donetsk,30,11,12,7,44,32,34,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,30,12,7,11,37,34,31,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,6,Karpaty Lviv,Karpaty Lviv,30,10,10,10,37,38,30,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,7,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,10,9,11,38,35,29,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,8,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,8,11,11,27,40,27,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,9,Kremin Kremenchuk,Kremin Kremenchuk,30,8,11,11,23,40,27,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,10,Tavriya Simferopol,Tavriya Simferopol,30,11,4,15,30,39,26,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,11,Volyn Lutsk,Volyn Lutsk,30,10,6,14,37,54,26,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,12,Bukovyna Chernivtsi,Bukovyna Chernivtsi,30,9,8,13,27,32,26,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,13,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,30,9,7,14,32,40,25,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,14,Nyva Ternopil,Nyva Ternopil,30,8,9,13,22,25,25,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,15,Zorya-MALS Luhansk,Zorya Luhansk,30,10,4,16,26,46,24,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,16,Veres Rivne,Veres Rivne,30,9,6,15,29,42,24,https://en.wikipedia.org/wiki/1992–93_Vyshcha_Liha
+1992/93,Liga,,1,Dynamo Kyyiv,Dynamo Kyiv,30,18,8,4,59,14,44,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,2,Dnipro Dnipropetrovsk,Dnipro,30,18,8,4,51,20,44,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,3,Chornomorets Odesa,Chornomorets Odesa,30,17,4,9,43,31,38,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,4,Shahtar Donetsk,Shakhtar Donetsk,30,11,12,7,44,32,34,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,30,12,7,11,37,34,31,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,6,Karpaty Lviv,Karpaty Lviv,30,10,10,10,37,38,30,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,7,Metalurg Zaporozhzhia,Metalurh Zaporizhzhia,30,10,9,11,38,35,29,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,8,Kryvbas Kryvy-Rig,Kryvbas Kryvyi Rih,30,8,11,11,27,40,27,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,9,Kremin Kremenchuk,Kremin Kremenchuk,30,8,11,11,23,40,27,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,10,Tavria Simferopil,Tavriya Simferopol,30,11,4,15,30,39,26,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,11,Volyn Lutsk,Volyn Lutsk,30,10,6,14,37,54,26,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,12,Bukovyna Chernivtsi,Bukovyna Chernivtsi,30,9,8,13,27,32,26,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,13,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,30,9,7,14,32,40,25,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,14,Nyva Ternopil,Nyva Ternopil,30,8,9,13,22,25,25,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,15,Zoria-MALS Luhansk,Zorya Luhansk,30,10,4,16,26,46,24,https://www.rsssf.org/tableso/oekr93.html
+1992/93,Liga,,16,Veres Rivne,Veres Rivne,30,9,6,15,29,42,24,https://www.rsssf.org/tableso/oekr93.html
+1993/94,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,34,23,10,1,61,21,56,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,34,20,9,5,64,32,49,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,3,Chornomorets Odesa,Chornomorets Odesa,34,20,8,6,52,23,48,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,34,16,9,9,53,35,41,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,5,Karpaty Lviv,Karpaty Lviv,34,16,8,10,37,30,40,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,6,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,34,14,8,12,26,26,36,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,7,Nyva Ternopil,Nyva Ternopil,34,13,10,11,44,26,36,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,8,Tavriya Simferopol,Tavriya Simferopol,34,12,10,12,41,34,34,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,9,Temp Shepetivka,Temp Shepetivka,34,12,8,14,39,38,32,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,10,Nyva Vinnytsia,Nyva Vinnytsia,34,12,8,14,37,45,32,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,11,Volyn Lutsk,Volyn Lutsk,34,10,12,12,27,30,32,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,12,Veres Rivne,Veres Rivne,34,10,12,12,32,36,32,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,13,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,34,9,10,15,27,39,28,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,14,Zorya-MALS Luhansk,Zorya Luhansk,34,10,6,18,24,46,26,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,15,Kremin Kremenchuk,Kremin Kremenchuk,34,9,8,17,26,39,26,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,16,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,34,9,6,19,26,49,24,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,17,Bukovyna Chernivtsi,Bukovyna Chernivtsi,34,7,6,21,25,51,20,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,18,Metalist Kharkiv,Metalist Kharkiv,34,6,8,20,22,63,20,https://en.wikipedia.org/wiki/1993–94_Vyshcha_Liha
+1993/94,Liga,,1,Dynamo Kyyiv,Dynamo Kyiv,34,23,10,1,61,21,56,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,2,Shahtar Donets'k,Shakhtar Donetsk,34,20,9,5,64,32,49,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,3,Chornomorets' Odesa,Chornomorets Odesa,34,20,8,6,52,23,48,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,34,16,9,9,53,35,41,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,5,Karpaty L'viv,Karpaty Lviv,34,16,8,10,37,30,40,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,6,Kryvbas Kryvy-Rig,Kryvbas Kryvyi Rih,34,14,8,12,26,26,36,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,7,Nyva Ternopil',Nyva Ternopil,34,13,10,11,44,26,36,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,8,Tavria Simferopil',Tavriya Simferopol,34,12,10,12,41,34,34,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,9,Temp Shepetivka,Temp Shepetivka,34,12,8,14,39,38,32,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,10,Nyva Vinnytsia,Nyva Vinnytsia,34,12,8,14,37,45,32,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,11,Volyn Luts'k,Volyn Lutsk,34,10,12,12,27,30,32,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,12,Veres Rivne,Veres Rivne,34,10,12,12,32,36,32,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,13,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,34,9,10,15,27,39,28,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,14,Zoria-MALS Luhans'k,Zorya Luhansk,34,10,5,18,24,46,26,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,15,Kremin Kremenchuk,Kremin Kremenchuk,34,9,8,17,26,39,26,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,16,Metalurg Zaporozhzhia,Metalurh Zaporizhzhia,34,9,6,19,26,49,24,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,17,Bukovyna Chernivtsi,Bukovyna Chernivtsi,34,7,6,21,25,51,20,https://www.rsssf.org/tableso/oekr94.html
+1993/94,Liga,,18,Metalist Kharkiv,Metalist Kharkiv,34,6,8,20,22,63,20,https://www.rsssf.org/tableso/oekr94.html
+1994/95,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,34,25,8,1,87,24,83,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,2,Chornomorets Odesa,Chornomorets Odesa,34,22,7,5,62,29,73,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,34,19,8,7,60,33,65,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,4,Shakhtar Donetsk,Shakhtar Donetsk,34,18,8,8,52,29,62,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,5,Tavriya Simferopol,Tavriya Simferopol,34,17,8,9,61,37,59,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,6,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,34,13,9,12,35,30,48,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,7,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,34,15,3,16,49,49,48,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,8,Karpaty Lviv,Karpaty Lviv,34,12,9,13,32,36,45,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,9,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,34,11,10,13,47,42,43,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,10,Kremin Kremenchuk,Kremin Kremenchuk,34,12,6,16,42,54,42,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,11,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,34,11,8,15,40,52,41,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,12,Nyva Ternopil,Nyva Ternopil,34,11,5,18,40,44,38,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,13,SC Mykolaiv,Mykolaiv,34,11,5,18,33,59,38,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,14,Nyva Vinnytsia,Nyva Vinnytsia,34,10,7,17,38,51,37,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,15,Volyn Lutsk,Volyn Lutsk,34,11,3,20,29,58,36,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,16,Zorya-MALS Luhansk,Zorya Luhansk,34,10,5,19,35,70,35,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,17,Temp Shepetivka,Temp Shepetivka,34,10,4,20,31,41,34,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,18,Veres Rivne,Veres Rivne,34,8,7,19,28,63,31,https://en.wikipedia.org/wiki/1994–95_Vyshcha_Liha
+1994/95,Liga,,1,Dynamo,Dynamo Kyiv,34,25,8,1,87,24,83,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,2,Chornomorets,Chornomorets Odesa,34,22,7,5,62,29,73,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,3,Dnipro,Dnipro,34,19,8,7,60,33,65,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,4,Shahtar,Shakhtar Donetsk,34,18,8,8,52,29,62,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,5,Tavriya,Tavriya Simferopol,34,17,8,9,61,37,59,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,6,Kryvbas,Kryvbas Kryvyi Rih,34,13,9,12,35,30,48,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,7,Torpedo,Torpedo Zaporizhzhia,34,15,3,16,49,49,48,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,8,Karpaty,Karpaty Lviv,34,12,9,13,32,36,45,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,9,Metalurg,Metalurh Zaporizhzhia,34,11,10,13,47,42,43,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,10,Kremin',Kremin Kremenchuk,34,12,6,16,42,54,42,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,11,Prikarpattya,Spartak Ivano-Frankivsk,34,11,8,15,40,52,41,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,12,Nyva Tr,Nyva Ternopil,34,11,5,18,40,44,38,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,13,SK Mykolajv,Mykolaiv,34,11,5,18,33,59,38,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,14,Nyva Vn,Nyva Vinnytsia,34,10,7,17,38,51,37,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,15,Volyn',Volyn Lutsk,34,11,3,20,29,58,36,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,16,Zorya-MALS,Zorya Luhansk,34,10,5,19,35,70,35,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,17,Temp,Temp Shepetivka,34,10,4,20,31,41,34,https://www.rsssf.org/tableso/oekr95.html
+1994/95,Liga,,18,Veres,Veres Rivne,34,8,7,19,28,63,31,https://www.rsssf.org/tableso/oekr95.html
+1995/96,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,34,24,7,3,65,17,79,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,2,Chornomorets Odesa,Chornomorets Odesa,34,22,7,5,56,25,73,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,34,19,6,9,65,34,63,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,4,CSKA-Borysfen Kyiv,Arsenal Kyiv,34,15,11,8,47,27,56,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,5,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,34,16,4,14,49,42,52,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,6,Zirka-NIBAS Kirovohrad,Zirka Kropyvnytskyi,34,14,8,12,37,33,50,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,7,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,34,15,3,16,40,46,48,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,8,Karpaty Lviv,Karpaty Lviv,34,12,10,12,39,39,46,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,9,Kremin Kremenchuk,Kremin Kremenchuk,34,14,4,16,46,56,46,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,10,Shakhtar Donetsk,Shakhtar Donetsk,34,13,6,15,44,43,45,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,11,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,34,12,8,14,49,49,44,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,12,Tavriya Simferopol,Tavriya Simferopol,34,12,8,14,46,46,44,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,13,Nyva Ternopil,Nyva Ternopil,34,13,3,18,37,42,42,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,14,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,34,11,9,14,43,52,42,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,15,Nyva Vinnytsia,Nyva Vinnytsia,34,11,7,16,28,36,40,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,16,SC Mykolaiv,Mykolaiv,34,10,8,16,37,53,38,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,17,Volyn Lutsk,Volyn Lutsk,34,9,7,18,34,58,34,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,18,Zorya Luhansk,Zorya Luhansk,34,4,4,26,16,80,16,https://en.wikipedia.org/wiki/1995–96_Vyshcha_Liha
+1995/96,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,34,24,7,3,65,17,79,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,2,Chornomorets Odesa,Chornomorets Odesa,34,22,7,5,56,25,73,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,34,19,6,9,65,34,63,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,4,CSKA-Borisphen Kyiv,Arsenal Kyiv,34,15,11,8,47,27,56,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,5,Metalurg Zaporozhzhye,Metalurh Zaporizhzhia,34,16,4,14,49,42,52,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,6,Zirka-Nibas Kyrovohrad,Zirka Kropyvnytskyi,34,14,8,12,37,33,50,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,7,Torpedo Zaporozhzhye,Torpedo Zaporizhzhia,34,15,3,16,40,46,48,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,8,Karpaty L'viv,Karpaty Lviv,34,12,10,12,39,39,46,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,9,Kremin' Kreminchuk,Kremin Kremenchuk,34,14,4,16,46,56,46,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,10,Shahtar Donetsk,Shakhtar Donetsk,34,13,6,15,44,43,45,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,11,Prikarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,34,12,8,14,49,49,44,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,12,Tavriya Simferopil',Tavriya Simferopol,34,12,8,14,46,46,44,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,13,Nyva Ternopil,Nyva Ternopil,34,13,3,18,37,42,42,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,14,Kryvbas Kryvy Ryh,Kryvbas Kryvyi Rih,34,11,9,14,43,52,42,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,15,Nyva Vynnitsa,Nyva Vinnytsia,34,11,7,16,28,36,40,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,16,SK Mykolajv,Mykolaiv,34,10,8,16,37,53,38,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,17,Volyn' Lutsk,Volyn Lutsk,34,9,7,18,34,58,34,https://www.rsssf.org/tableso/oekr96.html
+1995/96,Liga,,18,Zorya Luhansk,Zorya Luhansk,34,4,4,26,16,80,16,https://www.rsssf.org/tableso/oekr96.html
+1996/97,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,69,20,73,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,19,5,6,72,28,62,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,3,Vorskla Poltava,Vorskla Poltava,30,17,7,6,50,26,58,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,14,13,3,48,19,55,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,5,Karpaty Lviv,Karpaty Lviv,30,15,7,8,36,23,52,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,6,Tavriya Simferopol,Tavriya Simferopol,30,13,5,12,36,46,44,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,7,Chornomorets Odesa,Chornomorets Odesa,30,12,6,12,36,31,42,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,8,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,12,5,13,48,44,41,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,9,Nyva Ternopil,Nyva Ternopil,30,11,6,13,34,37,39,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,10,Zirka-NIBAS Kirovohrad,Zirka Kropyvnytskyi,30,11,3,16,31,55,36,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,11,CSKA Kyiv,Arsenal Kyiv,30,9,8,13,33,35,35,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,12,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,9,6,15,24,48,33,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,13,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,8,7,15,33,49,31,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,14,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,30,8,5,17,25,56,29,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,15,Kremin Kremenchuk,Kremin Kremenchuk,30,7,3,20,28,57,24,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,16,Nyva Vinnytsia,Nyva Vinnytsia,30,4,6,20,19,48,18,https://en.wikipedia.org/wiki/1996–97_Vyshcha_Liha
+1996/97,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,69,20,73,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,19,5,6,72,28,62,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,3,Vorskla Poltava,Vorskla Poltava,30,17,7,6,50,26,58,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,14,13,3,48,19,55,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,5,Karpaty L'viv,Karpaty Lviv,30,15,7,8,36,23,52,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,6,Tavria Simferopil',Tavriya Simferopol,30,13,5,12,36,46,44,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,7,Chornomorets Odesa,Chornomorets Odesa,30,12,6,12,36,31,42,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,8,Metalurh Zaporozhzhye,Metalurh Zaporizhzhia,30,12,5,13,48,44,41,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,9,Nyva Ternopil',Nyva Ternopil,30,11,6,13,34,37,39,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,10,Zirka-NIBAS Kyrovohrad,Zirka Kropyvnytskyi,30,11,3,16,31,55,36,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,11,CSCA Kyiv,Arsenal Kyiv,30,9,8,13,33,35,35,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,12,Kryvbas Kryvy Ryh,Kryvbas Kryvyi Rih,30,9,6,15,24,48,33,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,13,Prykarpattja Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,8,7,15,33,49,31,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,14,Torpedo Zaporozhzhye,Torpedo Zaporizhzhia,30,8,5,17,25,56,29,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,15,Kremin' Kreminchuk,Kremin Kremenchuk,30,7,3,20,28,57,24,https://www.rsssf.org/tableso/oekr97.html
+1996/97,Liga,,16,Nyva Vynnitsa,Nyva Vinnytsia,30,4,6,20,19,48,18,https://www.rsssf.org/tableso/oekr97.html
+1997/98,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,3,4,70,15,72,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,20,7,3,61,25,67,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,3,Karpaty Lviv,Karpaty Lviv,30,16,9,5,36,20,57,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,17,4,9,47,27,55,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,5,Vorskla Poltava,Vorskla Poltava,30,15,4,11,41,46,49,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,6,Metalurh Donetsk,Metalurh Donetsk,30,11,7,12,28,27,40,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,7,Nyva Ternopil,Nyva Ternopil,30,12,4,14,37,39,40,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,8,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,10,9,11,34,33,39,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,9,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,10,7,13,40,44,37,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,10,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,8,9,13,33,41,33,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,11,Zirka Kirovohrad,Zirka Kropyvnytskyi,30,9,6,15,27,48,33,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,12,Metalurh Mariupol,Mariupol,30,8,9,13,27,48,33,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,13,CSKA Kyiv,Arsenal Kyiv,30,9,6,15,30,35,33,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,14,Tavriya Simferopol,Tavriya Simferopol,30,8,9,13,35,41,33,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,15,Chornomorets Odesa,Chornomorets Odesa,30,8,8,14,31,39,32,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,16,Torpedo Zaporizhzhia,Torpedo Zaporizhzhia,30,2,7,21,20,69,13,https://en.wikipedia.org/wiki/1997–98_Vyshcha_Liha
+1997/98,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,3,4,70,15,72,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,20,7,3,61,25,67,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,3,Karpaty L'viv,Karpaty Lviv,30,16,9,5,36,20,57,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,17,4,9,47,27,55,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,5,Vorskla Poltava,Vorskla Poltava,30,15,4,11,41,46,49,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,6,Metalurh Donetsk,Metalurh Donetsk,30,11,7,12,28,27,40,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,7,Nyva Ternopil',Nyva Ternopil,30,12,4,14,37,39,40,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,8,Kryvbas Kryvy Ryh,Kryvbas Kryvyi Rih,30,10,9,11,34,33,39,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,9,Metalurh Zaporozhzhye,Metalurh Zaporizhzhia,30,10,7,13,40,44,37,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,10,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,8,9,13,33,41,33,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,11,Zirka-NIBAS Kyrovohrad,Zirka Kropyvnytskyi,30,9,6,15,27,48,33,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,12,Metalurh Mariupil',Mariupol,30,8,9,13,27,48,33,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,13,CSCA Kyiv,Arsenal Kyiv,30,9,6,15,30,35,33,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,14,Tavriya Simferopil',Tavriya Simferopol,30,8,9,13,35,41,33,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,15,Chornomorets Odesa,Chornomorets Odesa,30,8,8,14,31,39,32,https://www.rsssf.org/tableso/oekr98.html
+1997/98,Liga,,16,Torpedo Zaporozhzhye,Torpedo Zaporizhzhia,30,2,7,21,20,69,13,https://www.rsssf.org/tableso/oekr98.html
+1998/99,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,5,2,75,17,74,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,20,5,5,70,25,65,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,3,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,16,11,3,43,18,59,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,4,Karpaty Lviv,Karpaty Lviv,30,15,10,5,54,34,55,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,5,Metalurh Mariupol,Mariupol,30,14,6,10,35,27,48,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,6,Metalist Kharkiv,Metalist Kharkiv,30,14,5,11,31,32,47,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,7,CSKA Kyiv,Arsenal Kyiv,30,11,10,9,37,35,43,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,8,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,12,6,12,46,43,42,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,9,Tavriya Simferopol,Tavriya Simferopol,30,10,7,13,33,39,37,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,10,Vorskla Poltava,Vorskla Poltava,30,10,5,15,36,43,35,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,11,Zirka Kirovohrad,Zirka Kropyvnytskyi,30,9,7,14,31,40,34,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,12,Dnipro Dnipropetrovsk,Dnipro,30,9,5,16,28,46,32,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,13,Nyva Ternopil,Nyva Ternopil,30,8,7,15,29,41,31,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,14,Metalurh Donetsk,Metalurh Donetsk,30,7,7,16,27,51,28,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,15,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,6,6,18,24,59,24,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,16,SC Mykolaiv,Mykolaiv,30,2,6,22,18,67,12,https://en.wikipedia.org/wiki/1998–99_Vyshcha_Liha
+1998/99,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,5,2,75,17,74,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,20,5,5,70,25,65,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,3,Kryvbas Kryvy Ryh,Kryvbas Kryvyi Rih,30,16,11,3,43,18,59,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,4,Karpaty L'viv,Karpaty Lviv,30,15,10,5,54,34,55,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,5,Metalurh Mariupil',Mariupol,30,14,6,10,35,27,48,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,6,Metalist Kharkiv,Metalist Kharkiv,30,14,5,11,31,32,47,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,7,CSCA Kyiv,Arsenal Kyiv,30,11,10,9,37,35,43,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,8,Metalurh Zaporozhzhye,Metalurh Zaporizhzhia,30,12,6,12,46,43,42,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,9,Tavriya Simferopil',Tavriya Simferopol,30,10,7,13,33,39,37,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,10,Vorskla Poltava,Vorskla Poltava,30,10,5,15,36,43,35,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,11,Zirka-NIBAS Kyrovohrad,Zirka Kropyvnytskyi,30,9,7,14,31,40,34,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,12,Dnipro Dnipropetrovsk,Dnipro,30,9,5,16,28,46,32,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,13,Nyva Ternopil',Nyva Ternopil,30,8,7,15,29,41,31,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,14,Metalurh Donetsk,Metalurh Donetsk,30,7,7,16,27,51,28,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,15,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,6,6,18,24,59,24,https://www.rsssf.org/tableso/oekr99.html
+1998/99,Liga,,16,SC Mykolaiv,Mykolaiv,30,2,6,22,18,67,12,https://www.rsssf.org/tableso/oekr99.html
+1999/00,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,27,3,0,85,18,84,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,21,3,6,60,16,66,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,3,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,18,6,6,54,30,60,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,4,Vorskla Poltava,Vorskla Poltava,30,14,7,9,50,34,49,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,30,12,8,10,41,39,44,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,6,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,12,8,10,43,35,44,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,7,Metalurh Donetsk,Metalurh Donetsk,30,11,10,9,39,35,43,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,8,Metalurh Mariupol,Mariupol,30,13,3,14,49,48,42,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,9,Karpaty Lviv,Karpaty Lviv,30,12,4,14,39,38,40,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,10,CSKA Kyiv,Arsenal Kyiv,30,9,8,13,31,36,35,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,11,Dnipro Dnipropetrovsk,Dnipro,30,8,9,13,26,52,33,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,12,Nyva Ternopil,Nyva Ternopil,30,7,10,13,40,57,31,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,13,Tavriya Simferopol,Tavriya Simferopol,30,7,8,15,32,51,29,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,14,Prykarpattya Ivano-Frankivsk,Spartak Ivano-Frankivsk,30,7,8,15,27,47,29,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,15,Chornomorets Odesa,Chornomorets Odesa,30,6,8,16,20,50,26,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,16,Zirka Kirovohrad,Zirka Kropyvnytskyi,30,0,9,21,16,66,9,https://en.wikipedia.org/wiki/1999–2000_Vyshcha_Liha
+1999/00,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,27,3,0,85,18,84,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,30,21,3,6,60,16,66,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,3,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,18,6,6,54,30,60,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,4,Vorskla Poltava,Vorskla Poltava,30,14,7,9,50,34,49,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,30,12,8,10,41,39,44,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,6,Metalurh Zaporizhzhya,Metalurh Zaporizhzhia,30,12,8,10,43,35,44,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,7,Metalurh Donets'k,Metalurh Donetsk,30,11,10,9,39,35,43,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,8,Metalurh Mariupol',Mariupol,30,13,3,14,49,48,42,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,9,Karpaty L'viv,Karpaty Lviv,30,12,4,14,39,38,40,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,10,CSCA Kyiv,Arsenal Kyiv,30,9,8,13,31,36,35,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,11,Dnipro Dnipropetrovs'k,Dnipro,30,8,9,13,26,52,33,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,12,Nyva Ternopil',Nyva Ternopil,30,7,10,13,40,57,31,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,13,Tavria Symferopol',Tavriya Simferopol,30,7,8,15,32,51,29,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,14,Prykarpattya Ivano-Frankivs'k,Spartak Ivano-Frankivsk,30,7,8,15,27,47,29,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,15,Chornomorets' Odesa,Chornomorets Odesa,30,6,8,16,20,50,26,https://www.rsssf.org/tableso/oekr00.html
+1999/00,Liga,,16,Zirka Kirovohrad,Zirka Kropyvnytskyi,30,0,9,21,16,66,9,https://www.rsssf.org/tableso/oekr00.html
+2000/01,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,20,4,2,58,17,64,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,26,19,6,1,71,21,63,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,26,17,4,5,37,18,55,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,4,Metalurh Mariupol,Mariupol,26,13,4,9,35,26,43,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,5,Metalurh Donetsk,Metalurh Donetsk,26,11,9,6,30,24,42,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,6,CSKA Kyiv,Arsenal Kyiv,26,10,10,6,30,23,40,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,7,Tavriya Simferopol,Tavriya Simferopol,26,8,9,9,24,31,33,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,8,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,26,8,8,10,27,31,32,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,9,Metalist Kharkiv,Metalist Kharkiv,26,8,7,11,27,37,31,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,10,Karpaty Lviv,Karpaty Lviv,26,9,3,14,33,42,30,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,11,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,26,6,6,14,22,36,24,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,12,Vorskla Poltava,Vorskla Poltava,26,6,5,15,16,29,23,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,13,Stal Alchevsk,Stal Alchevsk,26,3,6,17,19,49,15,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,14,Nyva Ternopil,Nyva Ternopil,26,2,3,21,20,65,9,https://en.wikipedia.org/wiki/2000–01_Vyshcha_Liha
+2000/01,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,20,4,2,58,17,64,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,26,19,6,1,71,21,63,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,3,Dnipro Dnipropetrovs'k,Dnipro,26,17,4,5,37,18,55,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,4,Metalurh Mariupol',Mariupol,26,13,4,9,35,26,43,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,5,Metalurh Donets'k,Metalurh Donetsk,26,11,9,6,30,24,42,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,6,CSCA Kyiv,Arsenal Kyiv,26,10,10,6,30,23,40,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,7,Tavria Symferopol',Tavriya Simferopol,26,8,9,9,24,31,33,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,8,Metalurh Zaporizhzhya,Metalurh Zaporizhzhia,26,8,8,10,27,31,32,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,9,Metalist Kharkiv,Metalist Kharkiv,26,8,7,11,27,37,31,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,10,Karpaty L'viv,Karpaty Lviv,26,9,3,14,33,42,30,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,11,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,26,6,6,14,22,36,24,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,12,Vorskla Poltava,Vorskla Poltava,26,6,5,15,16,29,23,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,13,Stal' Alchevsk,Stal Alchevsk,26,3,6,17,19,49,15,https://www.rsssf.org/tableso/oekr01.html
+2000/01,Liga,,14,Nyva Ternopil',Nyva Ternopil,26,2,3,21,20,65,9,https://www.rsssf.org/tableso/oekr01.html
+2001/02,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,26,20,6,0,49,10,66,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,26,20,5,1,62,9,65,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,3,Metalurh Donetsk,Metalurh Donetsk,26,12,6,8,38,28,42,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,4,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,26,11,7,8,25,22,40,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,26,11,7,8,35,36,40,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,6,Dnipro Dnipropetrovsk,Dnipro,26,11,7,8,30,20,40,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,7,Tavriya Simferopol,Tavriya Simferopol,26,8,6,12,27,36,30,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,8,Karpaty Lviv,Karpaty Lviv,26,7,8,11,19,31,29,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,9,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,26,6,10,10,28,40,28,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,10,Illichivets Mariupol,Mariupol,26,6,8,12,29,42,26,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,11,Vorskla Poltava,Vorskla Poltava,26,6,7,13,19,33,25,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,12,Arsenal Kyiv,Arsenal Kyiv,26,6,5,15,18,28,23,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,13,Polihraftekhnika,Oleksandriya,26,5,8,13,21,39,23,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,14,Zakarpattia Uzhhorod,Hoverla Uzhhorod,26,5,6,15,23,49,21,https://en.wikipedia.org/wiki/2001–02_Vyshcha_Liha
+2001/02,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,26,20,6,0,49,10,66,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,26,20,5,1,62,9,65,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,3,Metalurh Donets'k,Metalurh Donetsk,26,12,6,8,38,28,42,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,4,Metalurh Zaporizhzhya,Metalurh Zaporizhzhia,26,11,7,8,25,22,40,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,26,11,7,8,35,36,40,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,6,Dnipro Dnipropetrovs'k,Dnipro,26,11,7,8,30,20,40,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,7,Tavria Symferopol',Tavriya Simferopol,26,8,6,12,27,36,30,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,8,Karpaty L'viv,Karpaty Lviv,26,7,8,11,19,31,29,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,9,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,26,6,10,10,28,40,28,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,10,Metalurh Mariupol',Mariupol,26,6,8,12,29,42,26,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,11,Vorskla Poltava,Vorskla Poltava,26,6,7,13,19,33,25,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,12,Arsenal Kyiv,Arsenal Kyiv,26,6,5,15,18,28,23,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,13,Polihraftechnica Olexandria,Oleksandriya,26,5,8,13,21,39,23,https://www.rsssf.org/tableso/oekr02.html
+2001/02,Liga,,14,Zakarpattya Uzhhorod,Hoverla Uzhhorod,26,5,6,15,23,49,21,https://www.rsssf.org/tableso/oekr02.html
+2002/03,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,66,20,73,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,22,4,4,61,24,70,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,3,Metalurh Donetsk,Metalurh Donetsk,30,18,6,6,44,26,60,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,18,5,7,48,27,59,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,5,Arsenal Kyiv,Arsenal Kyiv,30,16,8,6,49,24,56,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,6,Volyn Lutsk,Volyn Lutsk,30,12,5,13,37,44,41,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,7,Karpaty Lviv,Karpaty Lviv,30,9,9,12,29,37,36,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,8,Chornomorets Odesa,Chornomorets Odesa,30,10,4,16,31,45,34,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,9,Tavriya Simferopol,Tavriya Simferopol,30,9,7,14,36,50,34,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,10,Illichivets Mariupol,Mariupol,30,8,10,12,34,38,34,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,11,Vorskla Poltava,Vorskla Poltava,30,8,8,14,26,41,32,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,12,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,8,7,15,25,37,31,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,13,PFC Oleksandriya,Oleksandriya,30,7,9,14,26,43,30,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,14,Obolon Kyiv,Obolon Kyiv,30,7,7,16,32,45,28,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,15,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,6,8,16,22,41,26,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,16,Metalist Kharkiv,Metalist Kharkiv,30,6,5,19,19,43,23,https://en.wikipedia.org/wiki/2002–03_Vyshcha_Liha
+2002/03,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,66,20,73,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,30,22,4,4,61,24,70,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,3,Metalurh Donets'k,Metalurh Donetsk,30,18,6,6,44,26,60,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,18,5,7,48,27,59,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,5,Arsenal Kyiv,Arsenal Kyiv,30,16,8,6,49,24,56,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,6,Volyn Lutsk,Volyn Lutsk,30,12,5,13,37,44,41,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,7,Karpaty L'viv,Karpaty Lviv,30,9,9,12,29,37,36,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,8,Chornomorets Odesa,Chornomorets Odesa,30,10,4,16,31,45,34,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,9,Tavria Symferopol',Tavriya Simferopol,30,9,7,14,36,50,34,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,10,Illichivets Mariupol',Mariupol,30,8,10,12,34,38,34,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,11,Vorskla Poltava,Vorskla Poltava,30,8,8,14,26,41,32,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,12,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,8,7,15,25,37,31,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,13,FC Olexandria,Oleksandriya,30,7,9,14,26,43,30,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,14,Obolon Kyiv,Obolon Kyiv,30,7,7,16,32,45,28,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,15,Metalurh Zaporizhzhya,Metalurh Zaporizhzhia,30,6,8,16,22,41,26,https://www.rsssf.org/tableso/oekr03.html
+2002/03,Liga,,16,Metalist Kharkiv,Metalist Kharkiv,30,6,5,19,19,43,23,https://www.rsssf.org/tableso/oekr03.html
+2003/04,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,68,20,73,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,22,4,4,62,19,70,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,30,16,9,5,44,23,57,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,4,Metalurh Donetsk,Metalurh Donetsk,30,14,10,6,51,34,52,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,5,Chornomorets Odesa,Chornomorets Odesa,30,11,12,7,38,33,45,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,6,Obolon Kyiv,Obolon Kyiv,30,11,8,11,34,35,41,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,7,Borysfen Boryspil,Borysfen Boryspil,30,11,8,11,25,29,41,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,8,Illichivets Mariupol,Mariupol,30,10,10,10,34,36,40,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,9,Arsenal Kyiv,Arsenal Kyiv,30,10,7,13,38,44,37,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,10,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,10,6,14,26,41,36,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,11,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,8,8,14,26,40,32,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,12,Tavriya Simferopol,Tavriya Simferopol,30,7,11,12,22,28,32,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,13,Volyn Lutsk,Volyn Lutsk,30,7,8,15,25,44,29,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,14,Vorskla-Naftohaz Poltava,Vorskla Poltava,30,6,9,15,26,49,27,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,15,Karpaty Lviv,Karpaty Lviv,30,6,8,16,22,39,26,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,16,Zirka Kirovohrad,Zirka Kropyvnytskyi,30,3,8,19,16,43,14,https://en.wikipedia.org/wiki/2003–04_Vyshcha_Liha
+2003/04,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,68,20,73,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,30,22,4,4,62,19,70,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,3,Dnipro Dnipropetrovs'k,Dnipro,30,16,9,5,44,23,57,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,4,Metalurh Donets'k,Metalurh Donetsk,30,14,10,6,51,34,52,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,5,Chornomorets' Odesa,Chornomorets Odesa,30,11,12,7,38,33,45,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,6,Obolon' Kyiv,Obolon Kyiv,30,11,8,11,34,35,41,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,7,Borysfen Boryspil',Borysfen Boryspil,30,11,8,11,25,29,41,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,8,Illichivets' Mariupol',Mariupol,30,10,10,10,34,36,40,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,9,Arsenal Kyiv,Arsenal Kyiv,30,10,7,13,38,44,37,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,10,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,10,6,14,26,41,36,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,11,Metalurh-Zaporizhzhja Zaporizhzhja,Metalurh Zaporizhzhia,30,8,8,14,26,40,32,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,12,Tavrija Simferopol',Tavriya Simferopol,30,7,11,12,22,28,32,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,13,Volyn' Luts'k,Volyn Lutsk,30,7,8,15,25,44,29,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,14,Vorskla-Naftohaz Poltava,Vorskla Poltava,30,6,9,15,26,49,27,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,15,Karpaty L'viv,Karpaty Lviv,30,6,8,16,22,39,26,https://www.rsssf.org/tableso/oekr04.html
+2003/04,Liga,,16,Zirka Kirovohrad,Zirka Kropyvnytskyi,30,3,8,19,16,43,14,https://www.rsssf.org/tableso/oekr04.html
+2004/05,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,26,2,2,63,19,80,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,58,14,73,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,3,Metalurh Donetsk,Metalurh Donetsk,30,14,7,9,38,35,49,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,13,9,8,38,34,48,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,5,Illichivets Mariupol,Mariupol,30,12,8,10,38,34,44,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,6,Chornomorets Odesa,Chornomorets Odesa,30,12,6,12,29,29,42,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,7,Tavriya Simferopol,Tavriya Simferopol,30,11,9,10,34,28,42,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,8,Volyn Lutsk,Volyn Lutsk,30,11,7,12,35,37,40,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,9,Arsenal Kyiv,Arsenal Kyiv,30,9,10,11,30,33,37,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,10,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,8,11,11,25,32,35,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,11,Metalist Kharkiv,Metalist Kharkiv,30,9,7,14,25,37,34,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,12,Zakarpattia Uzhhorod,Hoverla Uzhhorod,30,7,10,13,21,30,31,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,13,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,7,10,13,24,38,31,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,14,Vorskla-Naftohaz Poltava,Vorskla Poltava,30,8,6,16,18,35,30,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,15,Obolon Kyiv,Obolon Kyiv,30,4,9,17,18,43,21,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,16,Borysfen Boryspil,Borysfen Boryspil,30,3,11,16,15,31,20,https://en.wikipedia.org/wiki/2004–05_Vyshcha_Liha
+2004/05,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,26,2,2,63,19,80,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,23,4,3,58,14,73,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,3,Metalurh Donets'k,Metalurh Donetsk,30,14,7,9,38,35,49,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,13,9,8,38,34,48,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,5,Illichivets' Mariupol',Mariupol,30,12,8,10,38,34,44,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,6,Chornomorets' Odesa,Chornomorets Odesa,30,12,6,12,29,29,42,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,7,Tavrija Simferopol',Tavriya Simferopol,30,11,9,10,34,28,42,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,8,Volyn' Luts'k,Volyn Lutsk,30,11,7,12,35,37,40,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,9,Arsenal Kyiv,Arsenal Kyiv,30,9,10,11,30,33,37,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,10,Metalurh-Zaporizhzhja Zaporizhzhja,Metalurh Zaporizhzhia,30,8,11,11,25,32,35,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,11,Metalist Kharkiv,Metalist Kharkiv,30,9,7,14,25,37,34,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,12,Zakarpattja Uzhhorod,Hoverla Uzhhorod,30,7,10,13,21,30,31,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,13,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,7,10,13,24,38,31,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,14,Vorskla-Naftohaz Poltava,Vorskla Poltava,30,8,6,16,18,35,30,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,15,Obolon' Kyiv,Obolon Kyiv,30,4,9,17,18,43,21,https://www.rsssf.org/tableso/oekr05.html
+2004/05,Liga,,16,Borysfen Boryspil',Borysfen Boryspil,30,3,11,16,15,31,20,https://www.rsssf.org/tableso/oekr05.html
+2005/06,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,23,6,1,64,14,75,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,23,6,1,68,20,75,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,3,Chornomorets Odesa,Chornomorets Odesa,30,13,6,11,36,31,45,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,4,Illychivets Mariupol,Mariupol,30,12,7,11,30,34,43,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,30,12,7,11,35,42,43,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,6,Dnipro Dnipropetrovsk,Dnipro,30,11,10,9,33,23,43,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,7,Tavriya Simferopol,Tavriya Simferopol,30,11,6,13,29,31,39,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,8,Metalurh Zaporizhya,Metalurh Zaporizhzhia,30,11,6,13,32,40,39,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,9,Metalurh Donetsk,Metalurh Donetsk,30,10,9,11,35,35,39,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,10,Vorskla Poltava,Vorskla Poltava,30,9,10,11,28,34,37,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,11,Stal Alchevsk,Stal Alchevsk,30,9,9,12,26,39,36,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,12,Arsenal Kyiv,Arsenal Kyiv,30,9,8,13,31,39,35,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,13,FC Kharkiv,FC Kharkiv,30,9,6,15,29,36,33,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,14,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,9,6,15,27,35,33,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,15,Volyn Lutsk,Volyn Lutsk,30,9,6,15,31,45,33,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,16,Zakarpattia Uzhhorod,Hoverla Uzhhorod,30,3,6,21,17,53,15,https://en.wikipedia.org/wiki/2005–06_Vyshcha_Liha
+2005/06,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,23,6,1,64,14,75,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,23,6,1,68,20,75,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,3,Chornomorets' Odesa,Chornomorets Odesa,30,13,6,11,36,31,45,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,4,Illichivets' Mariupol',Mariupol,30,12,7,11,30,34,43,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,5,Metalist Kharkiv,Metalist Kharkiv,30,12,7,11,35,42,43,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,6,Dnipro Dnipropetrovs'k,Dnipro,30,11,10,9,33,23,43,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,7,Tavrija Simferopol',Tavriya Simferopol,30,11,6,13,29,31,39,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,8,Metalurh-Zaporizhzhja Zaporizhzhja,Metalurh Zaporizhzhia,30,11,6,13,32,40,39,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,9,Metalurh Donets'k,Metalurh Donetsk,30,10,9,11,35,35,39,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,10,Vorskla Poltava,Vorskla Poltava,30,9,10,11,28,34,37,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,11,Stal' Alchevs'k,Stal Alchevsk,30,9,9,12,26,39,36,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,12,Arsenal Kyiv,Arsenal Kyiv,30,9,8,13,31,39,35,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,13,FC Kharkiv,FC Kharkiv,30,9,6,15,29,36,33,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,14,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,9,6,15,27,35,33,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,15,Volyn' Luts'k,Volyn Lutsk,30,9,6,15,31,45,33,https://www.rsssf.org/tableso/oekr06.html
+2005/06,Liga,,16,Zakarpattja Uzhhorod,Hoverla Uzhhorod,30,3,6,21,17,53,15,https://www.rsssf.org/tableso/oekr06.html
+2006/07,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,22,8,0,67,23,74,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,19,6,5,57,20,63,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,18,7,5,40,20,61,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,11,14,5,32,24,47,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,5,Tavriya Simferopol,Tavriya Simferopol,30,12,6,12,32,30,42,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,6,Chornomorets Odesa,Chornomorets Odesa,30,11,8,11,36,33,41,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,7,Metalurh Zaporizhzhya,Metalurh Zaporizhzhia,30,10,10,10,25,32,40,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,8,Karpaty Lviv,Karpaty Lviv,30,9,10,11,26,32,37,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,9,Metalurh Donetsk,Metalurh Donetsk,30,9,9,12,26,35,36,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,10,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,7,14,9,29,36,35,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,11,Zorya Luhansk,Zorya Luhansk,30,9,7,14,23,43,34,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,12,FC Kharkiv,FC Kharkiv,30,8,9,13,26,38,33,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,13,Vorskla Poltava,Vorskla Poltava,30,7,10,13,23,28,31,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,14,Arsenal Kyiv,Arsenal Kyiv,30,7,9,14,28,44,30,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,15,Illichivets Mariupol,Mariupol,30,6,7,17,23,39,25,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,16,Stal Alchevsk,Stal Alchevsk,30,5,6,19,22,38,21,https://en.wikipedia.org/wiki/2006–07_Vyshcha_Liha
+2006/07,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,22,8,0,67,23,74,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,30,19,6,5,57,20,63,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,18,7,5,40,20,61,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,11,14,5,32,24,47,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,5,Tavrija Simferopol',Tavriya Simferopol,30,12,6,12,32,30,42,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,6,Chornomorets' Odesa,Chornomorets Odesa,30,11,8,11,36,33,41,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,7,Metalurh-Zaporizhzhja Zaporizhzhja,Metalurh Zaporizhzhia,30,10,10,10,25,32,40,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,8,Karpaty L'viv,Karpaty Lviv,30,9,10,11,26,32,37,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,9,Metalurh Donets'k,Metalurh Donetsk,30,9,9,12,26,35,36,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,10,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,7,14,9,29,36,35,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,11,Zorja Luhans'k,Zorya Luhansk,30,9,7,14,23,43,34,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,12,FC Kharkiv,FC Kharkiv,30,8,9,13,26,38,33,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,13,Vorskla Poltava,Vorskla Poltava,30,7,10,13,23,28,31,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,14,Arsenal Kyiv,Arsenal Kyiv,30,7,9,14,28,44,30,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,15,Illichivets' Mariupol',Mariupol,30,6,7,17,23,39,25,https://www.rsssf.org/tableso/oekr07.html
+2006/07,Liga,,16,Stal' Alchevs'k,Stal Alchevsk,30,5,6,19,22,38,21,https://www.rsssf.org/tableso/oekr07.html
+2007/08,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,24,2,4,75,24,74,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,22,5,3,65,26,71,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,19,6,5,51,27,63,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,18,5,7,40,27,59,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,5,Tavriya Simferopol,Tavriya Simferopol,30,13,8,9,38,40,47,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,6,Arsenal Kyiv,Arsenal Kyiv,30,11,9,10,42,36,42,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,7,Chornomorets Odesa,Chornomorets Odesa,30,11,5,14,27,33,38,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,8,Vorskla Poltava,Vorskla Poltava,30,9,9,12,28,30,36,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,9,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,9,9,12,24,32,36,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,10,Karpaty Lviv,Karpaty Lviv,30,9,6,15,29,41,33,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,11,Zorya Luhansk,Zorya Luhansk,30,9,4,17,24,43,31,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,12,Metalurh Donetsk,Metalurh Donetsk,30,6,13,11,34,39,31,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,13,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,7,9,14,29,39,30,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,14,FC Kharkiv,FC Kharkiv,30,6,9,15,20,32,27,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,15,Naftovyk-Ukrnafta Okhtyrka,Naftovyk Okhtyrka,30,6,8,16,18,38,26,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,16,Zakarpattia Uzhhorod,Hoverla Uzhhorod,30,3,9,18,17,54,18,https://en.wikipedia.org/wiki/2007–08_Vyshcha_Liha
+2007/08,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,24,2,4,75,24,74,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,22,5,3,65,26,71,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,19,6,5,51,27,63,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,18,5,7,40,27,59,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,5,Tavrija Simferopol',Tavriya Simferopol,30,13,8,9,38,40,47,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,6,Arsenal Kyiv,Arsenal Kyiv,30,11,9,10,42,36,42,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,7,Chornomorets' Odesa,Chornomorets Odesa,30,11,5,14,27,33,38,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,8,Vorskla Poltava,Vorskla Poltava,30,9,9,12,28,30,36,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,9,Metalurh-Zaporizhzhja Zaporizhzhja,Metalurh Zaporizhzhia,30,9,9,12,24,32,36,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,10,Karpaty L'viv,Karpaty Lviv,30,9,6,15,29,41,33,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,11,Zorja Luhans'k,Zorya Luhansk,30,9,4,17,24,43,31,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,12,Metalurh Donets'k,Metalurh Donetsk,30,6,13,11,34,39,31,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,13,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,7,9,14,29,39,30,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,14,FC Kharkiv,FC Kharkiv,30,6,9,15,20,32,27,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,15,Naftovyk-Ukrnafta Okhtyrka,Naftovyk Okhtyrka,30,6,8,16,18,38,26,https://www.rsssf.org/tableso/oekr08.html
+2007/08,Liga,,16,Zakarpattja Uzhhorod,Hoverla Uzhhorod,30,3,9,18,17,54,18,https://www.rsssf.org/tableso/oekr08.html
+2008/09,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,26,1,3,71,19,79,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,30,19,7,4,47,16,64,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,17,8,5,44,25,59,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,4,Metalurh Donetsk,Metalurh Donetsk,30,14,7,9,36,27,49,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,5,Vorskla Poltava,Vorskla Poltava,30,14,7,9,32,26,49,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,6,Dnipro Dnipropetrovsk,Dnipro,30,13,9,8,34,25,48,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,7,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,12,9,9,29,30,45,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,8,Tavriya Simferopol,Tavriya Simferopol,30,10,7,13,41,45,37,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,9,Karpaty Lviv,Karpaty Lviv,30,8,10,12,33,39,34,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,10,Chornomorets Odesa,Chornomorets Odesa,30,12,2,16,34,42,32,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,11,Arsenal Kyiv,Arsenal Kyiv,30,8,8,14,26,33,32,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,12,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,8,8,14,21,36,32,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,13,Zorya Luhansk,Zorya Luhansk,30,8,7,15,29,45,31,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,14,Illichivets Mariupol,Mariupol,30,7,5,18,31,54,26,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,15,FC Lviv,FC Lviv,30,6,8,16,24,39,26,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,16,FC Kharkiv,FC Kharkiv,30,2,9,19,19,50,12,https://en.wikipedia.org/wiki/2008–09_Ukrainian_Premier_League
+2008/09,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,26,1,3,71,19,79,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,30,19,7,4,47,16,64,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,17,8,5,44,25,59,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,4,Metalurh Donets'k,Metalurh Donetsk,30,14,7,9,36,27,49,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,5,Vorskla Poltava,Vorskla Poltava,30,14,7,9,32,26,49,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,6,Dnipro Dnipropetrovs'k,Dnipro,30,13,9,8,34,25,48,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,7,Metalurh-Zaporizhzhja Zaporizhzhja,Metalurh Zaporizhzhia,30,12,9,9,29,30,45,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,8,Tavrija Simferopol',Tavriya Simferopol,30,10,7,13,41,45,37,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,9,Karpaty L'viv,Karpaty Lviv,30,8,10,12,33,39,34,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,10,Chornomorets' Odesa,Chornomorets Odesa,30,12,2,16,34,42,32,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,11,Arsenal Kyiv,Arsenal Kyiv,30,8,8,14,26,33,32,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,12,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,8,8,14,21,36,32,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,13,Zorja Luhans'k,Zorya Luhansk,30,8,7,15,29,45,31,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,14,Illichivets' Mariupol,Mariupol,30,7,5,18,31,54,26,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,15,FC L'viv,FC Lviv,30,6,8,16,24,39,26,https://www.rsssf.org/tableso/oekr09.html
+2008/09,Liga,,16,FC Kharkiv,FC Kharkiv,30,2,9,19,19,50,15,https://www.rsssf.org/tableso/oekr09.html
+2009/10,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,24,5,1,62,18,77,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,22,5,3,61,16,71,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,19,5,6,49,23,62,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,15,9,6,48,25,54,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,5,Karpaty Lviv,Karpaty Lviv,30,13,11,6,44,35,50,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,6,Tavriya Simferopol,Tavriya Simferopol,30,12,9,9,38,38,45,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,7,Arsenal Kyiv,Arsenal Kyiv,30,11,9,10,44,41,42,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,8,Metalurh Donetsk,Metalurh Donetsk,30,11,7,12,41,33,40,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,9,Metalurh Zaporizhya,Metalurh Zaporizhzhia,30,10,5,15,31,48,35,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,10,Vorskla Poltava,Vorskla Poltava,30,6,13,11,29,32,31,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,11,Obolon Kyiv,Obolon Kyiv,30,9,4,17,26,50,31,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,12,Illichivets Mariupol,Mariupol,30,7,8,15,31,56,29,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,13,Zorya Luhansk,Zorya Luhansk,30,7,7,16,23,47,28,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,14,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,7,4,19,31,47,25,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,15,Chornomorets Odesa,Chornomorets Odesa,30,5,9,16,21,44,24,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,16,Zakarpattia Uzhhorod,Hoverla Uzhhorod,30,5,4,21,18,44,19,https://en.wikipedia.org/wiki/2009–10_Ukrainian_Premier_League
+2009/10,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,24,5,1,62,18,77,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,22,5,3,61,16,71,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,19,5,6,49,23,62,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,15,9,6,48,25,54,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,5,Karpaty L'viv,Karpaty Lviv,30,13,11,6,44,35,50,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,6,Tavrija Simferopol',Tavriya Simferopol,30,12,9,9,38,38,45,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,7,Arsenal Kyiv,Arsenal Kyiv,30,11,9,10,44,41,42,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,8,Metalurh Donets'k,Metalurh Donetsk,30,11,7,12,41,33,40,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,9,Metalurh Zaporizhzhja,Metalurh Zaporizhzhia,30,10,5,15,31,48,35,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,10,Vorskla Poltava,Vorskla Poltava,30,6,13,11,29,32,31,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,11,Obolon' Kyiv,Obolon Kyiv,30,9,4,17,26,50,31,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,12,Illichivets' Mariupol,Mariupol,30,7,8,15,31,56,29,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,13,Zorja Luhans'k,Zorya Luhansk,30,7,7,16,23,47,28,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,14,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,7,4,19,31,47,25,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,15,Chornomorets' Odesa,Chornomorets Odesa,30,5,9,16,21,44,24,https://www.rsssf.org/tableso/oekr2010.html
+2009/10,Liga,,16,Zakarpattja Uzhhorod,Hoverla Uzhhorod,30,5,4,21,18,44,19,https://www.rsssf.org/tableso/oekr2010.html
+2010/11,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,23,3,4,53,16,72,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,20,5,5,60,24,65,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,18,6,6,58,26,60,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,16,9,5,46,20,57,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,5,Karpaty Lviv,Karpaty Lviv,30,13,9,8,41,34,48,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,6,Vorskla Poltava,Vorskla Poltava,30,10,9,11,37,32,39,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,7,Tavriya Simferopol,Tavriya Simferopol,30,10,9,11,44,46,39,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,8,Metalurh Donetsk,Metalurh Donetsk,30,11,5,14,36,45,38,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,9,Arsenal Kyiv,Arsenal Kyiv,30,10,7,13,36,38,37,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,10,Obolon Kyiv,Obolon Kyiv,30,9,7,14,26,38,34,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,11,Volyn Lutsk,Volyn Lutsk,30,9,7,14,27,49,34,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,12,Zorya Luhansk,Zorya Luhansk,30,7,9,14,28,40,30,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,13,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,6,11,13,27,45,29,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,14,Illichivets Mariupol,Mariupol,30,7,8,15,45,67,29,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,15,Sevastopol,Sevastopol,30,7,6,17,26,48,27,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,16,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,30,6,6,18,18,40,24,https://en.wikipedia.org/wiki/2010–11_Ukrainian_Premier_League
+2010/11,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,23,3,4,53,16,72,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,20,5,5,60,24,65,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,18,6,6,58,26,60,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,16,9,5,46,20,57,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,5,Karpaty L'viv,Karpaty Lviv,30,13,9,8,41,34,48,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,6,Vorskla Poltava,Vorskla Poltava,30,10,9,11,37,32,39,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,7,Tavrija Simferopol',Tavriya Simferopol,30,10,9,11,44,46,39,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,8,Metalurh Donets'k,Metalurh Donetsk,30,11,5,14,36,45,38,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,9,Arsenal Kyiv,Arsenal Kyiv,30,10,7,13,36,38,37,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,10,Obolon' Kyiv,Obolon Kyiv,30,9,7,14,26,38,34,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,11,Volyn' Luts'k,Volyn Lutsk,30,9,7,14,27,49,34,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,12,Zorja Luhans'k,Zorya Luhansk,30,7,9,14,28,40,30,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,13,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,6,11,13,27,45,29,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,14,Illichivets' Mariupol,Mariupol,30,7,8,15,45,67,29,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,15,PFC Sevastopol',Sevastopol,30,7,6,17,26,48,27,https://www.rsssf.org/tableso/oekr2011.html
+2010/11,Liga,,16,Metalurh Zaporizhzhja,Metalurh Zaporizhzhia,30,6,6,18,18,40,24,https://www.rsssf.org/tableso/oekr2011.html
+2011/12,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,25,4,1,80,18,79,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,23,6,1,56,12,75,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,16,11,3,54,32,59,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,15,7,8,52,35,52,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,5,Arsenal Kyiv,Arsenal Kyiv,30,14,9,7,44,27,51,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,6,Tavriya Simferopol,Tavriya Simferopol,30,12,9,9,43,36,45,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,7,Metalurh Donetsk,Metalurh Donetsk,30,12,6,12,35,34,42,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,8,Vorskla Poltava,Vorskla Poltava,30,9,10,11,38,43,37,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,9,Chornomorets Odesa,Chornomorets Odesa,30,10,7,13,32,42,37,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,10,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,9,6,15,22,38,33,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,11,Illichivets Mariupol,Mariupol,30,8,8,14,28,42,32,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,12,Volyn Lutsk,Volyn Lutsk,30,7,6,17,25,43,27,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,13,Zorya Luhansk,Zorya Luhansk,30,6,8,16,34,58,26,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,14,Karpaty Lviv,Karpaty Lviv,30,5,8,17,27,51,23,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,15,Obolon Kyiv,Obolon Kyiv,30,4,9,17,17,42,21,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,16,PFC Oleksandriya,Oleksandriya,30,4,8,18,24,58,20,https://en.wikipedia.org/wiki/2011–12_Ukrainian_Premier_League
+2011/12,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,25,4,1,80,18,79,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,23,6,1,56,12,75,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,30,16,11,3,54,32,59,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,15,7,8,52,35,52,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,5,Arsenal Kyiv,Arsenal Kyiv,30,14,9,7,44,27,51,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,6,Tavrija Simferopol',Tavriya Simferopol,30,12,9,9,43,36,45,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,7,Metalurh Donets'k,Metalurh Donetsk,30,12,6,12,35,34,42,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,8,Vorskla Poltava,Vorskla Poltava,30,9,10,11,38,43,37,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,9,Chornomorets' Odesa,Chornomorets Odesa,30,10,7,13,32,42,37,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,10,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,9,6,15,22,38,33,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,11,Illichivets' Mariupol,Mariupol,30,8,8,14,28,42,32,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,12,Volyn' Luts'k,Volyn Lutsk,30,7,6,17,25,43,27,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,13,Zorja Luhans'k,Zorya Luhansk,30,6,8,16,34,58,26,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,14,Karpaty L'viv,Karpaty Lviv,30,5,8,17,27,51,23,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,15,Obolon' Kyiv,Obolon Kyiv,30,4,9,17,17,42,21,https://www.rsssf.org/tableso/oekr2012.html
+2011/12,Liga,,16,PFC Oleksandrija,Oleksandriya,30,4,8,18,24,58,20,https://www.rsssf.org/tableso/oekr2012.html
+2012/13,Liga,,1,Shakhtar&nbsp;Donetsk,Shakhtar Donetsk,30,25,4,1,82,18,79,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,2,Metalist Kharkiv,Metalist Kharkiv,30,20,6,4,59,25,66,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,3,Dynamo Kyiv,Dynamo Kyiv,30,20,2,8,55,23,62,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,4,Dnipro Dnipropetrovsk,Dnipro,30,16,8,6,54,27,56,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,5,Metalurh Donetsk,Metalurh Donetsk,30,14,7,9,45,35,49,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,6,Chornomorets Odesa,Chornomorets Odesa,30,12,7,11,32,36,43,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,7,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,12,7,11,36,41,43,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,8,Arsenal Kyiv,Arsenal Kyiv,30,10,9,11,34,41,39,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,9,Illichivets Mariupol,Mariupol,30,10,8,12,30,32,38,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,10,Zorya Luhansk,Zorya Luhansk,30,10,7,13,32,43,37,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,11,Tavriya Simferopol,Tavriya Simferopol,30,10,5,15,27,46,32,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,12,Vorskla Poltava,Vorskla Poltava,30,8,7,15,31,36,31,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,13,Volyn Lutsk,Volyn Lutsk,30,7,8,15,26,45,29,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,14,Karpaty Lviv,Karpaty Lviv,30,7,6,17,37,52,27,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,15,Hoverla Uzhhorod,Hoverla Uzhhorod,30,5,7,18,29,57,22,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,16,Metalurh Zaporizhya,Metalurh Zaporizhzhia,30,1,8,21,12,64,11,https://en.wikipedia.org/wiki/2012–13_Ukrainian_Premier_League
+2012/13,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,30,25,4,1,82,18,79,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,2,Metalist Kharkiv,Metalist Kharkiv,30,20,6,4,59,25,66,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,3,Dynamo Kyiv,Dynamo Kyiv,30,20,2,8,55,23,62,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,4,Dnipro Dnipropetrovs'k,Dnipro,30,16,8,6,54,27,56,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,5,Metalurh Donets'k,Metalurh Donetsk,30,14,7,9,45,35,49,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,6,Chornomorets' Odesa,Chornomorets Odesa,30,12,7,11,32,36,43,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,7,Kryvbas Kryvyj Rih,Kryvbas Kryvyi Rih,30,12,7,11,36,41,43,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,8,Arsenal Kyiv,Arsenal Kyiv,30,10,9,11,34,41,39,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,9,Illichivets' Mariupol,Mariupol,30,10,8,12,30,32,38,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,10,Zorja Luhans'k,Zorya Luhansk,30,10,7,13,32,43,37,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,11,Tavrija Simferopol',Tavriya Simferopol,30,10,5,15,27,46,32,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,12,Vorskla Poltava,Vorskla Poltava,30,8,7,15,31,36,31,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,13,Volyn' Luts'k,Volyn Lutsk,30,7,8,15,26,45,29,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,14,Karpaty L'viv,Karpaty Lviv,30,7,6,17,37,52,27,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,15,Hoverla Uzhhorod,Hoverla Uzhhorod,30,5,7,18,29,57,22,https://www.rsssf.org/tableso/oekr2013.html
+2012/13,Liga,,16,Metalurh Zaporizhzhja,Metalurh Zaporizhzhia,30,1,8,21,12,64,11,https://www.rsssf.org/tableso/oekr2013.html
+2013/14,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,28,21,2,5,62,23,65,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,2,Dnipro Dnipropetrovsk,Dnipro,28,18,5,5,56,28,59,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,28,16,9,3,54,29,57,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,4,Dynamo Kyiv,Dynamo Kyiv,28,16,5,7,55,33,53,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,5,Chornomorets Odesa,Chornomorets Odesa,28,12,10,6,30,22,46,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,6,Metalurh Donetsk,Metalurh Donetsk,28,12,7,9,45,42,43,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,7,Zorya Luhansk,Zorya Luhansk,28,11,9,8,35,30,42,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,8,Vorskla Poltava,Vorskla Poltava,28,10,10,8,36,38,40,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,9,Sevastopol,Sevastopol,28,10,5,13,32,43,35,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,10,Illichivets Mariupol,Mariupol,28,10,4,14,27,33,34,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,11,Karpaty Lviv,Karpaty Lviv,28,7,11,10,33,39,32,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,12,Hoverla Uzhhorod,Hoverla Uzhhorod,28,7,5,16,26,39,26,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,13,Volyn Lutsk,Volyn Lutsk,28,7,6,15,25,51,24,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,14,Metalurh Zaporizhzhia,Metalurh Zaporizhzhia,28,2,6,20,19,54,12,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,15,Tavriya Simferopol,Tavriya Simferopol,28,2,4,22,15,46,10,https://en.wikipedia.org/wiki/2013–14_Ukrainian_Premier_League
+2013/14,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,28,21,2,5,62,23,65,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,2,Dnipro Dnipropetrovs'k,Dnipro,28,18,5,5,56,28,59,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,3,Metalist Kharkiv,Metalist Kharkiv,28,16,9,3,54,29,57,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,4,Dynamo Kyiv,Dynamo Kyiv,28,16,5,7,55,33,53,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,5,Chornomorets' Odesa,Chornomorets Odesa,28,12,10,6,30,22,46,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,6,Metalurh Donets'k,Metalurh Donetsk,28,12,7,9,45,42,43,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,7,Zorja Luhans'k,Zorya Luhansk,28,11,9,8,35,30,42,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,8,Vorskla Poltava,Vorskla Poltava,28,10,10,8,36,38,40,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,9,FC Sevastopol,Sevastopol,28,10,5,13,32,43,35,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,10,Illichivets' Mariupol,Mariupol,28,10,4,14,27,33,34,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,11,Karpaty L'viv,Karpaty Lviv,28,7,11,10,33,39,32,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,12,Hoverla Uzhhorod,Hoverla Uzhhorod,28,7,5,16,26,39,26,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,13,Volyn' Luts'k,Volyn Lutsk,28,7,6,15,25,51,24,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,14,Metalurh Zaporizhzhja,Metalurh Zaporizhzhia,28,2,6,20,19,54,12,https://www.rsssf.org/tableso/oekr2014.html
+2013/14,Liga,,15,Tavrija Simferopol',Tavriya Simferopol,28,2,4,22,15,46,10,https://www.rsssf.org/tableso/oekr2014.html
+2014/15,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,20,6,0,65,12,66,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,26,17,5,4,71,21,56,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,26,16,6,4,47,17,54,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,4,Zorya Luhansk,Zorya Luhansk,26,13,6,7,40,31,45,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,5,Vorskla Poltava,Vorskla Poltava,26,11,9,6,35,22,42,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,6,Metalist Kharkiv,Metalist Kharkiv,25,8,11,6,34,32,35,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,7,Metalurh Zaporizhya,Metalurh Zaporizhzhia,26,6,8,12,20,40,26,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,8,Olimpik Donetsk,Olimpik Donetsk,26,7,5,14,24,64,26,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,9,Volyn Lutsk,Volyn Lutsk,26,9,7,10,38,44,25,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,10,Metalurh Donetsk,Metalurh Donetsk,26,6,10,10,27,38,22,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,11,Chornomorets Odesa,Chornomorets Odesa,25,3,11,11,15,31,20,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,12,Hoverla Uzhhorod,Hoverla Uzhhorod,26,3,10,13,22,47,19,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,13,Karpaty Lviv,Karpaty Lviv,26,5,9,12,22,31,15,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,14,Illichivets Mariupol,Mariupol,26,3,5,18,25,55,14,https://en.wikipedia.org/wiki/2014–15_Ukrainian_Premier_League
+2014/15,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,20,6,0,65,12,66,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,26,17,5,4,71,21,56,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,3,Dnipro Dnipropetrovs'k,Dnipro,26,16,6,4,47,17,54,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,4,Zorja Luhans'k,Zorya Luhansk,26,13,6,7,40,31,45,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,5,Vorskla Poltava,Vorskla Poltava,26,11,9,6,35,22,42,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,6,Metalist Kharkiv,Metalist Kharkiv,25,8,11,6,34,32,35,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,7,Metalurh Zaporizhzhja,Metalurh Zaporizhzhia,26,6,8,12,20,40,26,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,8,Olimpik Donets'k,Olimpik Donetsk,26,7,5,14,24,64,26,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,9,Volyn' Luts'k,Volyn Lutsk,26,9,7,10,38,44,25,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,10,Metalurh Donets'k,Metalurh Donetsk,26,6,10,10,27,38,22,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,11,Chornomorets' Odesa,Chornomorets Odesa,25,3,11,11,15,31,20,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,12,Hoverla Uzhhorod,Hoverla Uzhhorod,26,3,10,13,22,47,19,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,13,Karpaty L'viv,Karpaty Lviv,26,5,9,12,22,31,15,https://www.rsssf.org/tableso/oekr2015.html
+2014/15,Liga,,14,Illichivets' Mariupol,Mariupol,26,3,5,18,25,55,14,https://www.rsssf.org/tableso/oekr2015.html
+2015/16,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,23,1,2,54,11,70,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,26,20,3,3,76,25,63,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,3,Dnipro Dnipropetrovsk,Dnipro,26,16,5,5,50,22,53,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,4,Zorya Luhansk,Zorya Luhansk,26,14,6,6,51,26,48,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,5,Vorskla Poltava,Vorskla Poltava,26,11,9,6,32,26,42,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,6,FC Oleksandriya,Oleksandriya,26,10,8,8,30,29,38,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,7,Karpaty Lviv,Karpaty Lviv,26,8,6,12,26,37,30,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,8,Stal Dniprodzerzhynsk,Stal Kamianske,26,7,8,11,22,31,29,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,9,Olimpik Donetsk,Olimpik Donetsk,26,6,7,13,22,35,25,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,10,Metalist Kharkiv,Metalist Kharkiv,26,5,9,12,19,46,24,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,11,Chornomorets Odesa,Chornomorets Odesa,26,4,10,12,20,39,22,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,12,Volyn Lutsk,Volyn Lutsk,26,10,8,8,36,36,20,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,13,Hoverla Uzhhorod,Hoverla Uzhhorod,26,3,7,16,13,45,7,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,14,Metalurh Zaporizhya,Metalurh Zaporizhzhia,26,0,3,23,7,50,3,https://en.wikipedia.org/wiki/2015–16_Ukrainian_Premier_League
+2015/16,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,23,1,2,54,11,70,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,26,20,3,3,76,25,63,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,3,Dnipro Dnipropetrovs'k,Dnipro,26,16,5,5,50,22,53,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,4,Zorja Luhans'k,Zorya Luhansk,26,14,6,6,51,26,48,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,5,Vorskla Poltava,Vorskla Poltava,26,11,9,6,32,26,42,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,6,FC Oleksandrija,Oleksandriya,26,10,8,8,30,29,38,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,7,Karpaty L'viv,Karpaty Lviv,26,8,6,12,26,37,30,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,8,Stal' Dniprodzerzhins'k,Stal Kamianske,26,7,8,11,22,31,29,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,9,Olimpik Donets'k,Olimpik Donetsk,26,6,7,13,22,35,25,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,10,Metalist Kharkiv,Metalist Kharkiv,26,5,9,12,19,46,24,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,11,Chornomorets' Odesa,Chornomorets Odesa,26,4,10,12,20,39,22,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,12,Volyn' Luts'k,Volyn Lutsk,26,10,8,8,36,36,20,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,13,Hoverla Uzhhorod,Hoverla Uzhhorod,26,3,7,16,13,45,7,https://www.rsssf.org/tableso/oekr2016.html
+2015/16,Liga,,14,Metalurh Zaporizhzhja,Metalurh Zaporizhzhia,26,0,3,23,7,50,3,https://www.rsssf.org/tableso/oekr2016.html
+2016/17,Fase regular,,1,Shakhtar Donetsk,Shakhtar Donetsk,22,19,3,0,47,14,60,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,14,4,4,43,23,46,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,3,Zorya Luhansk,Zorya Luhansk,22,12,4,6,34,21,40,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,4,Olimpik Donetsk,Olimpik Donetsk,22,9,7,6,28,30,34,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,5,FC Oleksandriya,Oleksandriya,22,9,6,7,37,28,33,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,6,Chornomorets Odesa,Chornomorets Odesa,22,7,6,9,17,23,27,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,7,Vorskla Poltava,Vorskla Poltava,22,6,6,10,24,28,24,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,8,Stal Kamianske,Stal Kamianske,22,6,6,10,20,25,24,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,9,Zirka Kropyvnytskyi,Zirka Kropyvnytskyi,22,6,5,11,20,33,23,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,10,Karpaty Lviv,Karpaty Lviv,22,4,7,11,21,30,13,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,11,FC Dnipro,Dnipro,22,4,10,8,21,30,10,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,12,Volyn Lutsk,Volyn Lutsk,22,2,4,16,13,40,10,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Fase regular,,1,Shakhtar Donets'k,Shakhtar Donetsk,22,19,3,0,47,14,60,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,14,4,4,43,23,46,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,3,Zorja Luhans'k,Zorya Luhansk,22,12,4,6,34,21,40,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,4,Olimpik Donets'k,Olimpik Donetsk,22,9,7,6,28,30,34,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,5,FC Oleksandrija,Oleksandriya,22,9,6,7,37,28,33,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,6,Chornomorets' Odesa,Chornomorets Odesa,22,7,6,9,17,23,27,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,7,Vorskla Poltava,Vorskla Poltava,22,6,6,10,24,28,24,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,8,Stal' Kamjans'ke,Stal Kamianske,22,6,6,10,20,25,24,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,9,Zirka Kropyvnyts'kyj,Zirka Kropyvnytskyi,22,6,5,11,20,33,23,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,10,Karpaty L'viv,Karpaty Lviv,22,4,7,11,21,30,13,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,11,Volyn' Luts'k,Volyn Lutsk,22,2,4,16,13,40,10,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Fase regular,,12,FC Dnipro,Dnipro,22,4,10,8,21,30,7,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo do título,,1,Shakhtar Donetsk,Shakhtar Donetsk,32,25,5,2,66,24,80,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,21,4,7,69,33,67,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo do título,,3,Zorya Luhansk,Zorya Luhansk,32,16,6,10,45,31,54,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo do título,,4,Olimpik Donetsk,Olimpik Donetsk,32,11,11,10,33,44,44,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo do título,,5,FC Oleksandriya,Oleksandriya,32,10,10,12,41,43,40,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo do título,,6,Chornomorets Odesa,Chornomorets Odesa,32,10,8,14,25,37,38,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo do título,,1,Shakhtar Donets'k,Shakhtar Donetsk,32,25,5,2,66,24,80,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,21,4,7,69,33,67,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo do título,,3,Zorja Luhans'k,Zorya Luhansk,32,16,6,10,45,31,54,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo do título,,4,Olimpik Donets'k,Olimpik Donetsk,32,11,11,10,33,44,44,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo do título,,5,FC Oleksandrija,Oleksandriya,32,10,10,12,41,43,40,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo do título,,6,Chornomorets' Odesa,Chornomorets Odesa,32,10,8,14,25,37,38,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo de rebaixamento,,1,Vorskla Poltava,Vorskla Poltava,32,11,9,12,32,32,42,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo de rebaixamento,,2,Stal Kamianske,Stal Kamianske,32,11,8,13,27,31,41,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo de rebaixamento,,3,Zirka Kropyvnytskyi,Zirka Kropyvnytskyi,32,9,7,16,29,43,34,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo de rebaixamento,,4,Karpaty Lviv,Karpaty Lviv,32,9,9,14,35,41,30,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo de rebaixamento,,5,FC Dnipro,Dnipro,32,8,13,11,31,40,13,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo de rebaixamento,,6,Volyn Lutsk,Volyn Lutsk,32,4,4,24,17,51,10,https://en.wikipedia.org/wiki/2016–17_Ukrainian_Premier_League
+2016/17,Grupo de rebaixamento,,7,Vorskla Poltava,Vorskla Poltava,32,11,9,12,32,32,42,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo de rebaixamento,,8,Stal' Kamjans'ke,Stal Kamianske,32,11,8,13,27,31,41,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo de rebaixamento,,9,Zirka Kropyvnyts'kyj,Zirka Kropyvnytskyi,32,9,7,16,29,43,34,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo de rebaixamento,,10,Karpaty L'viv,Karpaty Lviv,32,9,9,14,35,41,30,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo de rebaixamento,,11,FC Dnipro,Dnipro,31,8,13,10,31,37,13,https://www.rsssf.org/tableso/oekr2017.html
+2016/17,Grupo de rebaixamento,,12,Volyn' Luts'k,Volyn Lutsk,31,3,4,24,14,51,7,https://www.rsssf.org/tableso/oekr2017.html
+2017/18,Fase regular,,1,Shakhtar Donetsk,Shakhtar Donetsk,22,16,3,3,51,18,51,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,13,6,3,42,20,45,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,3,Vorskla Poltava,Vorskla Poltava,22,11,4,7,28,22,37,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,4,Zorya Luhansk,Zorya Luhansk,22,8,9,5,38,28,33,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,5,Veres Rivne,Veres Rivne,22,7,11,4,26,17,32,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,6,FC Mariupol,Mariupol,22,9,5,8,30,27,32,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,7,Olimpik Donetsk,Olimpik Donetsk,22,7,7,8,24,26,28,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,8,FC Oleksandriya,Oleksandriya,22,4,11,7,19,23,23,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,9,Zirka Kropyvnytskyi,Zirka Kropyvnytskyi,22,4,7,11,13,31,19,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,10,Karpaty Lviv,Karpaty Lviv,22,3,10,9,13,35,19,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,11,Chornomorets Odesa,Chornomorets Odesa,22,3,9,10,16,36,18,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,12,Stal Kamianske,Stal Kamianske,22,3,6,13,15,32,15,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Fase regular,,1,Shakhtar Donets'k,Shakhtar Donetsk,22,16,3,3,51,18,51,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,13,6,3,42,20,45,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,3,Vorskla Poltava,Vorskla Poltava,22,11,4,7,28,22,37,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,4,Zorja Luhans'k,Zorya Luhansk,22,8,9,5,38,28,33,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,5,Veres Rivne,Veres Rivne,22,7,11,4,26,17,32,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,6,FC Mariupol,Mariupol,22,9,5,8,30,27,32,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,7,Olimpik Donets'k,Olimpik Donetsk,22,7,7,8,24,26,28,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,8,FC Oleksandrija,Oleksandriya,22,4,11,7,19,23,23,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,9,Zirka Kropyvnyts'kyj,Zirka Kropyvnytskyi,22,4,7,11,13,31,19,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,10,Karpaty L'viv,Karpaty Lviv,22,3,10,9,13,35,19,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,11,Chornomorets' Odesa,Chornomorets Odesa,22,3,9,10,16,36,18,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Fase regular,,12,Stal' Kamjans'ke,Stal Kamianske,22,3,6,13,15,32,15,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo do título,,1,Shakhtar Donetsk,Shakhtar Donetsk,32,24,3,5,71,24,75,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,22,7,3,64,25,73,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo do título,,3,Vorskla Poltava,Vorskla Poltava,32,14,7,11,37,35,49,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo do título,,4,Zorya Luhansk,Zorya Luhansk,32,11,10,11,44,44,43,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo do título,,5,FC Mariupol,Mariupol,32,10,9,13,38,41,39,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo do título,,6,Veres Rivne,Veres Rivne,32,7,14,11,28,30,35,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo do título,,1,Shakhtar Donets'k,Shakhtar Donetsk,32,24,3,5,71,24,75,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,22,7,3,64,25,73,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo do título,,3,Vorskla Poltava,Vorskla Poltava,32,14,7,11,37,35,49,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo do título,,4,Zorja Luhans'k,Zorya Luhansk,32,11,10,11,44,44,43,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo do título,,5,FC Mariupol,Mariupol,32,10,9,13,38,41,39,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo do título,,6,Veres Rivne,Veres Rivne,32,7,14,11,28,30,35,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo de rebaixamento,,1,FC Oleksandriya,Oleksandriya,32,10,15,7,32,27,45,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo de rebaixamento,,2,Karpaty Lviv,Karpaty Lviv,32,8,13,11,28,45,37,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo de rebaixamento,,3,Olimpik Donetsk,Olimpik Donetsk,32,9,9,14,29,38,36,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo de rebaixamento,,4,Zirka Kropyvnytskyi,Zirka Kropyvnytskyi,32,7,10,15,22,40,31,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo de rebaixamento,,5,Chornomorets Odesa,Chornomorets Odesa,32,6,11,15,26,49,29,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo de rebaixamento,,6,Stal Kamianske,Stal Kamianske,32,6,8,18,23,44,26,https://en.wikipedia.org/wiki/2017–18_Ukrainian_Premier_League
+2017/18,Grupo de rebaixamento,,7,FC Oleksandrija,Oleksandriya,32,10,15,7,32,27,45,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo de rebaixamento,,8,Karpaty L'viv,Karpaty Lviv,32,8,13,11,28,45,37,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo de rebaixamento,,9,Olimpik Donets'k,Olimpik Donetsk,32,9,9,14,29,38,36,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo de rebaixamento,,10,Zirka Kropyvnyts'kyj,Zirka Kropyvnytskyi,32,7,10,15,22,40,31,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo de rebaixamento,,11,Chornomorets' Odesa,Chornomorets Odesa,32,6,11,15,26,49,29,https://www.rsssf.org/tableso/oekr2018.html
+2017/18,Grupo de rebaixamento,,12,Stal' Kamjans'ke,Stal Kamianske,32,6,8,18,23,44,26,https://www.rsssf.org/tableso/oekr2018.html
+2018/19,Fase regular,,1,Shakhtar Donetsk,Shakhtar Donetsk,22,18,3,1,52,9,57,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,16,2,4,40,11,50,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,3,FC Oleksandriya,Oleksandriya,22,12,5,5,31,19,41,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,4,Zorya Luhansk,Zorya Luhansk,22,8,8,6,28,20,32,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,5,FC Lviv,FC Lviv,22,7,9,6,19,20,30,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,6,FC Mariupol,Mariupol,22,8,6,8,24,33,30,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,7,Vorskla Poltava,Vorskla Poltava,22,9,2,11,18,28,29,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,8,Desna Chernihiv,Desna Chernihiv,22,8,4,10,23,24,28,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,9,Karpaty Lviv,Karpaty Lviv,22,5,6,11,26,37,21,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,10,Olimpik Donetsk,Olimpik Donetsk,22,4,8,10,25,33,20,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,11,Chornomorets Odesa,Chornomorets Odesa,22,4,4,14,12,34,16,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,12,Arsenal Kyiv,Arsenal Kyiv,22,3,3,16,12,42,12,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Fase regular,,1,Shakhtar Donets'k,Shakhtar Donetsk,22,18,3,1,52,9,57,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,16,2,4,40,11,50,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,3,FC Oleksandrija,Oleksandriya,22,12,5,5,31,19,41,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,4,Zorja Luhans'k,Zorya Luhansk,22,8,8,6,28,20,32,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,5,FC L'viv,FC Lviv,22,7,9,6,19,20,30,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,6,FC Mariupol,Mariupol,22,8,6,8,24,33,30,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,7,Vorskla Poltava,Vorskla Poltava,22,9,2,11,18,28,29,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,8,Desna Chernihiv,Desna Chernihiv,22,8,4,10,23,24,28,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,9,Karpaty L'viv,Karpaty Lviv,22,5,6,11,26,37,21,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,10,Olimpik Donets'k,Olimpik Donetsk,22,4,8,10,25,33,20,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,11,Chornomorets' Odesa,Chornomorets Odesa,22,4,4,14,12,34,16,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Fase regular,,12,Arsenal Kyiv,Arsenal Kyiv,22,3,3,16,12,42,12,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo do título,,1,Shakhtar Donetsk,Shakhtar Donetsk,32,26,5,1,73,11,83,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,22,6,4,54,18,72,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo do título,,3,FC Oleksandriya,Oleksandriya,32,14,7,11,39,34,49,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo do título,,4,FC Mariupol,Mariupol,32,12,7,13,36,47,43,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo do título,,5,Zorya Luhansk,Zorya Luhansk,32,11,10,11,39,34,43,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo do título,,6,FC Lviv,FC Lviv,32,8,10,14,25,40,34,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo do título,,1,Shakhtar Donets'k,Shakhtar Donetsk,32,26,5,1,73,11,83,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,22,6,4,54,18,72,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo do título,,3,FC Oleksandrija,Oleksandriya,32,14,7,11,39,34,49,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo do título,,4,FC Mariupol,Mariupol,32,12,7,13,36,47,43,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo do título,,5,Zorja Luhans'k,Zorya Luhansk,32,11,10,11,39,34,43,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo do título,,6,FC L'viv,FC Lviv,32,8,10,14,25,40,34,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo de rebaixamento,,1,Vorskla Poltava,Vorskla Poltava,32,12,6,14,31,43,42,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo de rebaixamento,,2,Desna Chernihiv,Desna Chernihiv,32,12,5,15,35,41,41,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo de rebaixamento,,3,Olimpik Donetsk,Olimpik Donetsk,32,7,13,12,41,48,34,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo de rebaixamento,,4,Karpaty Lviv,Karpaty Lviv,32,8,9,15,44,53,33,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo de rebaixamento,,5,Chornomorets Odesa,Chornomorets Odesa,32,8,7,17,31,49,31,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo de rebaixamento,,6,Arsenal Kyiv,Arsenal Kyiv,32,7,5,20,26,56,26,https://en.wikipedia.org/wiki/2018–19_Ukrainian_Premier_League
+2018/19,Grupo de rebaixamento,,7,Vorskla Poltava,Vorskla Poltava,32,12,6,14,31,43,42,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo de rebaixamento,,8,Desna Chernihiv,Desna Chernihiv,32,12,5,15,35,41,41,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo de rebaixamento,,9,Olimpik Donets'k,Olimpik Donetsk,32,7,13,12,41,48,34,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo de rebaixamento,,10,Karpaty L'viv,Karpaty Lviv,32,8,9,15,44,53,33,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo de rebaixamento,,11,Chornomorets' Odesa,Chornomorets Odesa,32,8,7,17,31,49,31,https://www.rsssf.org/tableso/oekr2019.html
+2018/19,Grupo de rebaixamento,,12,Arsenal Kyiv,Arsenal Kyiv,32,7,5,20,26,56,26,https://www.rsssf.org/tableso/oekr2019.html
+2019/20,Fase regular,,1,Shakhtar Donetsk,Shakhtar Donetsk,22,19,2,1,59,14,59,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,14,3,5,44,17,45,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,3,Zorya Luhansk,Zorya Luhansk,22,13,4,5,39,18,43,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,4,Desna Chernihiv,Desna Chernihiv,22,13,3,6,36,15,42,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,5,FC Oleksandriya,Oleksandriya,22,11,4,7,30,23,37,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,6,Kolos Kovalivka,Kolos Kovalivka,22,8,2,12,25,39,26,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,7,SC Dnipro-1,Dnipro-1,22,7,4,11,26,34,25,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,8,FC Mariupol,Mariupol,22,6,7,9,21,35,25,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,9,FC Lviv,FC Lviv,22,5,5,12,16,35,20,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,10,Vorskla Poltava,Vorskla Poltava,22,6,2,14,15,38,20,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,11,Olimpik Donetsk,Olimpik Donetsk,22,5,3,14,17,37,18,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,12,Karpaty Lviv,Karpaty Lviv,22,2,7,13,17,40,13,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Fase regular,,1,Shakhtar Donets'k,Shakhtar Donetsk,22,19,2,1,59,14,59,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,2,Dynamo Kyiv,Dynamo Kyiv,22,14,3,5,44,17,45,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,3,Zorja Luhans'k,Zorya Luhansk,22,13,4,5,39,18,43,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,4,Desna Chernihiv,Desna Chernihiv,22,13,3,6,36,15,42,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,5,FC Oleksandrija,Oleksandriya,22,11,4,7,30,23,37,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,6,Kolos Kovalivka,Kolos Kovalivka,22,8,2,12,25,39,26,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,7,SC Dnipro-1,Dnipro-1,22,7,4,11,26,34,25,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,8,FC Mariupol,Mariupol,22,6,7,9,21,35,25,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,9,FC L'viv,FC Lviv,22,5,5,12,16,35,20,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,10,Vorskla Poltava,Vorskla Poltava,22,6,2,14,15,38,20,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,11,Olimpik Donets'k,Olimpik Donetsk,22,5,3,14,17,37,18,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Fase regular,,12,Karpaty L'viv,Karpaty Lviv,22,2,7,13,17,40,13,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo do título,,1,Shakhtar Donetsk,Shakhtar Donetsk,32,26,4,2,80,26,82,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,18,5,9,65,35,59,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo do título,,3,Zorya Luhansk,Zorya Luhansk,32,17,7,8,50,29,58,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo do título,,4,Desna Chernihiv,Desna Chernihiv,32,17,5,10,59,33,56,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo do título,,5,FC Oleksandriya,Oleksandriya,32,14,7,11,49,47,49,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo do título,,6,Kolos Kovalivka,Kolos Kovalivka,32,10,2,20,33,59,32,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo do título,,1,Shakhtar Donets'k,Shakhtar Donetsk,32,26,4,2,80,26,82,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo do título,,2,Dynamo Kyiv,Dynamo Kyiv,32,18,5,9,65,35,59,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo do título,,3,Zorja Luhans'k,Zorya Luhansk,32,17,7,8,50,29,58,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo do título,,4,Desna Chernihiv,Desna Chernihiv,32,17,5,10,59,33,56,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo do título,,5,FC Oleksandrija,Oleksandriya,32,14,7,11,49,47,49,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo do título,,6,Kolos Kovalivka,Kolos Kovalivka,32,10,2,20,33,59,32,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo de rebaixamento,,1,SC Dnipro-1,Dnipro-1,32,15,4,13,42,42,49,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo de rebaixamento,,2,FC Mariupol,Mariupol,32,12,9,11,40,46,45,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo de rebaixamento,,3,Olimpik Donetsk,Olimpik Donetsk,32,10,6,16,32,47,36,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo de rebaixamento,,4,Vorskla Poltava,Vorskla Poltava,32,9,7,16,23,48,34,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo de rebaixamento,,5,FC Lviv,FC Lviv,32,5,9,18,25,57,24,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo de rebaixamento,,6,Karpaty Lviv,Karpaty Lviv,32,2,9,21,19,48,15,https://en.wikipedia.org/wiki/2019–20_Ukrainian_Premier_League
+2019/20,Grupo de rebaixamento,,7,SC Dnipro-1,Dnipro-1,32,15,4,13,42,42,49,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo de rebaixamento,,8,FC Mariupol,Mariupol,32,12,9,11,40,46,45,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo de rebaixamento,,9,Olimpik Donets'k,Olimpik Donetsk,32,10,6,16,32,47,36,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo de rebaixamento,,10,Vorskla Poltava,Vorskla Poltava,32,9,7,16,23,48,34,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo de rebaixamento,,11,FC L'viv,FC Lviv,32,5,9,18,25,57,24,https://www.rsssf.org/tableso/oekr2020.html
+2019/20,Grupo de rebaixamento,,12,Karpaty L'viv,Karpaty Lviv,32,2,9,21,19,48,15,https://www.rsssf.org/tableso/oekr2020.html
+2020/21,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,20,5,1,59,15,65,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,2,Shakhtar Donetsk,Shakhtar Donetsk,26,16,6,4,54,19,54,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,3,Zorya Luhansk,Zorya Luhansk,26,15,5,6,44,22,50,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,4,Kolos Kovalivka,Kolos Kovalivka,26,10,11,5,36,26,41,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,5,Vorskla Poltava,Vorskla Poltava,26,11,8,7,37,30,41,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,6,Desna Chernihiv,Desna Chernihiv,26,10,8,8,38,32,38,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,7,SC Dnipro-1,Dnipro-1,26,8,6,12,36,38,30,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,8,FC Lviv,FC Lviv,26,8,5,13,25,51,29,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,9,FC Oleksandriya,Oleksandriya,26,8,5,13,33,37,29,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,10,Rukh Lviv,Rukh Lviv,26,6,10,10,27,39,28,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,11,FC Mariupol,Mariupol,26,6,8,12,27,41,26,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,12,Inhulets Petrove,Inhulets Petrove,26,5,11,10,24,39,26,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,13,Olimpik Donetsk,Olimpik Donetsk,26,6,4,16,28,48,22,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,14,FC Mynai,Mynai,26,4,6,16,16,47,18,https://en.wikipedia.org/wiki/2020–21_Ukrainian_Premier_League
+2020/21,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,26,20,5,1,59,15,65,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,2,Shakhtar Donets'k,Shakhtar Donetsk,26,16,6,4,54,19,54,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,3,Zorja Luhans'k,Zorya Luhansk,26,15,5,6,44,22,50,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,4,Kolos Kovalivka,Kolos Kovalivka,26,10,11,5,36,26,41,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,5,Vorskla Poltava,Vorskla Poltava,26,11,8,7,37,30,41,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,6,Desna Chernihiv,Desna Chernihiv,26,10,8,8,38,32,38,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,7,SC Dnipro-1,Dnipro-1,26,8,6,12,36,38,30,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,8,FC L'viv,FC Lviv,26,8,5,13,25,51,29,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,9,FC Oleksandrija,Oleksandriya,26,8,5,13,33,37,29,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,10,Rux (L'viv),Rukh Lviv,26,6,10,10,27,39,28,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,11,FC Mariupol,Mariupol,26,6,8,12,27,41,26,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,12,Inhulets' (Petrove),Inhulets Petrove,26,5,11,10,24,39,26,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,13,Olimpik Donets'k,Olimpik Donetsk,26,6,4,16,28,48,22,https://www.rsssf.org/tableso/oekr2021.html
+2020/21,Liga,,14,FC Mynaj (Mynaj),Mynai,26,4,6,16,16,47,18,https://www.rsssf.org/tableso/oekr2021.html
+2021/22,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,18,15,2,1,49,10,47,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,18,14,3,1,47,9,45,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,3,Dnipro-1,Dnipro-1,18,13,1,4,35,17,40,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,4,Zorya Luhansk,Zorya Luhansk,18,11,3,4,37,19,36,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,5,Vorskla Poltava,Vorskla Poltava,18,9,6,3,30,18,33,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,6,Oleksandriya,Oleksandriya,18,7,5,6,19,16,26,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,7,Desna Chernihiv,Desna Chernihiv,18,7,4,7,22,27,25,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,8,Kolos Kovalivka,Kolos Kovalivka,18,7,3,8,14,23,24,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,9,Veres Rivne,Veres Rivne,18,6,5,7,15,20,23,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,10,Metalist 1925 Kharkiv,Metalist 1925 Kharkiv,18,6,1,11,17,29,19,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,11,Rukh Lviv,Rukh Lviv,17,4,6,7,16,21,18,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,12,Lviv,FC Lviv,18,4,5,9,14,30,17,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,13,Chornomorets Odesa,Chornomorets Odesa,18,3,5,10,20,40,14,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,14,Inhulets Petrove,Inhulets Petrove,17,3,4,10,13,28,13,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,15,Mynai,Mynai,18,1,7,10,12,30,10,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,16,Mariupol,Mariupol,18,2,2,14,21,44,8,https://en.wikipedia.org/wiki/2021–22_Ukrainian_Premier_League
+2021/22,Liga,,1,Shakhtar Donets'k,Shakhtar Donetsk,18,15,2,1,49,10,47,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,18,14,3,1,47,9,45,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,3,SC Dnipro-1,Dnipro-1,18,13,1,4,35,17,40,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,4,Zorja Luhans'k,Zorya Luhansk,18,11,3,4,37,19,36,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,5,Vorskla Poltava,Vorskla Poltava,18,9,6,3,30,18,33,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,6,FC Oleksandrija,Oleksandriya,18,7,5,6,19,16,26,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,7,Desna Chernihiv,Desna Chernihiv,18,7,4,7,22,27,25,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,8,Kolos Kovalivka,Kolos Kovalivka,18,7,3,8,14,23,24,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,9,Veres Rivne,Veres Rivne,18,6,5,7,15,20,23,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,10,Metalist 1925 Xarkiv,Metalist 1925 Kharkiv,18,6,1,11,17,29,19,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,11,Rux L'viv,Rukh Lviv,17,4,6,7,16,21,18,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,12,FC L'viv,FC Lviv,18,4,5,9,14,30,17,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,13,Chornomorets' Odesa,Chornomorets Odesa,18,3,5,10,20,40,14,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,14,Inhulets' Petrove,Inhulets Petrove,17,3,4,10,13,28,13,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,15,FC Mynaj,Mynai,18,1,7,10,12,30,10,https://www.rsssf.org/tableso/oekr2022.html
+2021/22,Liga,,16,FC Mariupol,Mariupol,18,2,2,14,21,44,8,https://www.rsssf.org/tableso/oekr2022.html
+2022/23,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,22,6,2,69,21,72,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,2,Dnipro-1,Dnipro-1,30,21,4,5,61,27,67,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,3,Zorya Luhansk,Zorya Luhansk,30,20,4,6,61,34,64,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,4,Dynamo Kyiv,Dynamo Kyiv,30,18,6,6,51,25,60,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,5,Vorskla Poltava,Vorskla Poltava,30,13,6,11,38,37,45,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,6,Oleksandriya,Oleksandriya,30,10,14,6,42,39,44,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,7,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,12,5,13,26,30,41,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,8,Mynai,Mynai,30,9,9,12,25,30,36,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,9,Kolos Kovalivka,Kolos Kovalivka,30,10,6,14,23,36,36,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,10,Chornomorets Odesa,Chornomorets Odesa,30,9,8,13,35,40,35,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,11,Rukh Lviv,Rukh Lviv,30,7,11,12,31,37,32,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,12,Metalist 1925 Kharkiv,Metalist 1925 Kharkiv,30,6,14,10,23,42,32,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,13,Veres Rivne,Veres Rivne,30,8,7,15,35,45,31,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,14,Inhulets Petrove,Inhulets Petrove,30,8,7,15,22,34,31,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,15,Metalist Kharkiv,Metalist Kharkiv,30,5,7,18,27,58,22,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,16,Lviv,FC Lviv,30,3,4,23,18,52,13,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,1,Shakhtar (Donetsk),Shakhtar Donetsk,30,22,6,2,69,21,72,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,2,SC Dnipro-1,Dnipro-1,30,21,4,5,61,27,67,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,3,Zoria (Luhansk),Zorya Luhansk,30,20,4,6,61,34,64,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,4,Dynamo (Kyiv),Dynamo Kyiv,30,18,6,6,51,25,60,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,5,Vorskla (Poltava),Vorskla Poltava,30,13,6,11,38,37,45,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,6,FC Olexandria,Oleksandriya,30,10,14,6,42,39,44,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,7,Kryvbas (Kryvyi Rih),Kryvbas Kryvyi Rih,30,12,5,13,26,30,41,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,8,FC Mynai,Mynai,30,9,9,12,25,30,36,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,9,Kolos (Kovalivka),Kolos Kovalivka,30,10,6,14,23,36,36,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,10,Chornomorets (Odesa),Chornomorets Odesa,30,9,8,13,35,40,35,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,11,Rukh (Lviv),Rukh Lviv,30,7,11,12,31,37,32,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,12,Metalist 1925 (Kharkiv),Metalist 1925 Kharkiv,30,6,14,10,23,42,32,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,13,Veres (Rivne),Veres Rivne,30,8,7,15,35,45,31,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,14,Inhulets (Petrove),Inhulets Petrove,30,8,7,15,22,34,31,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,15,Metalist (Kharkiv),Metalist Kharkiv,30,5,7,18,27,58,22,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,16,FC Lviv,FC Lviv,30,3,4,23,18,52,13,https://www.rsssf.org/tableso/oekr2023.html
+2023/24,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,22,5,3,63,24,71,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,22,3,5,72,28,69,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,3,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,17,6,7,51,30,57,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,4,Dnipro-1,Dnipro-1,30,14,10,6,40,27,52,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,5,Polissya Zhytomyr,Polissya Zhytomyr,30,14,8,8,39,30,50,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,6,Rukh Lviv,Rukh Lviv,30,12,13,5,44,31,49,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,7,LNZ Cherkasy,LNZ Cherkasy,30,11,8,11,31,34,41,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,8,Oleksandriya,Oleksandriya,30,8,10,12,30,38,34,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,9,Vorskla Poltava,Vorskla Poltava,30,9,6,15,30,46,33,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,10,Zorya Luhansk,Zorya Luhansk,30,7,11,12,29,37,32,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,11,Kolos Kovalivka,Kolos Kovalivka,30,7,11,12,22,31,32,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,12,Chornomorets Odesa,Chornomorets Odesa,30,10,2,18,38,47,32,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,13,Veres Rivne,Veres Rivne,30,6,10,14,31,46,28,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,14,Obolon Kyiv,Obolon Kyiv,30,5,11,14,18,41,26,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,15,Mynai,Mynai,30,5,10,15,27,50,25,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,16,Metalist 1925 Kharkiv,Metalist 1925 Kharkiv,30,5,8,17,32,57,23,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,1,Shakhtar (Donetsk),Shakhtar Donetsk,30,22,5,3,63,24,71,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,2,Dynamo (Kyiv),Dynamo Kyiv,30,22,3,5,72,28,69,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,3,Kryvbas (Kryvyi Rih),Kryvbas Kryvyi Rih,30,17,6,7,51,30,57,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,4,SC Dnipro-1,Dnipro-1,30,14,10,6,40,27,52,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,5,Polissia (Zhytomyr),Polissya Zhytomyr,30,14,8,8,39,30,50,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,6,Rukh (Lviv),Rukh Lviv,30,12,13,5,44,31,49,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,7,LNZ (Cherkasy),LNZ Cherkasy,30,11,8,11,31,34,41,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,8,FC Olexandria,Oleksandriya,30,8,10,12,30,38,34,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,9,Vorskla (Poltava),Vorskla Poltava,30,9,6,15,30,46,33,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,10,Zoria (Luhansk),Zorya Luhansk,30,7,11,12,29,37,32,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,11,Kolos (Kovalivka),Kolos Kovalivka,30,7,11,12,22,31,32,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,12,Chornomorets (Odesa),Chornomorets Odesa,30,10,2,18,38,47,32,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,13,Veres (Rivne),Veres Rivne,30,6,10,14,31,46,28,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,14,Obolon (Kyiv),Obolon Kyiv,30,5,11,14,18,41,26,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,15,FC Mynai,Mynai,30,5,10,15,27,50,25,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,16,Metalist 1925 (Kharkiv),Metalist 1925 Kharkiv,30,5,8,17,32,57,23,https://www.rsssf.org/tableso/oekr2024.html
+2024/25,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,20,10,0,61,19,70,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,2,Oleksandriya,Oleksandriya,30,20,7,3,46,22,67,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,3,Shakhtar Donetsk,Shakhtar Donetsk,30,18,8,4,69,26,62,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,4,Polissya Zhytomyr,Polissya Zhytomyr,30,12,12,6,38,28,48,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,5,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,13,8,9,34,26,47,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,6,Karpaty Lviv,Karpaty Lviv,30,13,7,10,42,36,46,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,7,Zorya Luhansk,Zorya Luhansk,30,12,4,14,34,39,40,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,8,Rukh Lviv,Rukh Lviv,30,9,11,10,30,27,38,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,9,Veres Rivne,Veres Rivne,30,9,9,12,33,44,36,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,10,Kolos Kovalivka,Kolos Kovalivka,30,8,12,10,27,25,36,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,11,Obolon Kyiv,Obolon Kyiv,30,8,8,14,19,43,32,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,12,LNZ Cherkasy,LNZ Cherkasy,30,7,10,13,25,37,31,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,13,Vorskla Poltava,Vorskla Poltava,30,6,9,15,24,38,27,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,14,Livyi Bereh Kyiv,Livyi Bereh Kyiv,30,7,5,18,18,39,26,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,15,Inhulets Petrove,Inhulets Petrove,30,5,9,16,21,47,24,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,16,Chornomorets Odesa,Chornomorets Odesa,30,6,5,19,20,45,23,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,1,Dynámo (Kýjiv),Dynamo Kyiv,30,20,10,0,61,19,70,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,2,FC Olexandríja,Oleksandriya,30,20,7,3,46,22,67,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,3,Šachtár (Donéćk),Shakhtar Donetsk,30,18,8,4,69,26,62,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,4,Políssja (Žytómyr),Polissya Zhytomyr,30,12,12,6,38,28,48,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,5,Kryvbás (Krývyj Ríh),Kryvbas Kryvyi Rih,30,13,8,9,34,26,47,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,6,Karpáty (Ľviv),Karpaty Lviv,30,13,7,10,42,36,46,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,7,Zórja (Luhánśk),Zorya Luhansk,30,12,4,14,34,39,40,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,8,Ruch (Ľviv),Rukh Lviv,30,9,11,10,30,27,38,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,9,Véres (Rívne),Veres Rivne,30,9,9,12,33,44,36,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,10,Kólos (Kovalívka),Kolos Kovalivka,30,8,12,10,27,25,36,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,11,Obolóń (Kýjiv),Obolon Kyiv,30,8,8,14,19,43,32,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,12,LNZ (Čerkásy),LNZ Cherkasy,30,7,10,13,25,37,31,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,13,Vorsklá (Poltáva),Vorskla Poltava,30,6,9,15,24,38,27,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,14,Lívyj Béreh (Kýjiv),Livyi Bereh Kyiv,30,7,5,18,18,39,26,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,15,Inhuléć (Petróve),Inhulets Petrove,30,5,9,16,21,47,24,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,16,Čornomóreć (Odésa),Chornomorets Odesa,30,6,5,19,20,45,23,https://www.rsssf.org/tableso/oekr2025.html
+2025/26,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,22,6,2,71,21,72,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,2,LNZ Cherkasy,LNZ Cherkasy,30,18,6,6,39,17,60,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,3,Polissya Zhytomyr,Polissya Zhytomyr,30,18,5,7,51,21,59,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,4,Dynamo Kyiv,Dynamo Kyiv,30,17,6,7,66,36,57,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,5,Metalist 1925 Kharkiv,Metalist 1925 Kharkiv,30,13,12,5,36,19,51,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,6,Kolos Kovalivka,Kolos Kovalivka,30,13,10,7,30,25,49,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,7,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,13,9,8,53,46,48,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,8,Zorya Luhansk,Zorya Luhansk,30,12,10,8,42,36,46,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,9,Karpaty Lviv,Karpaty Lviv,30,10,11,9,40,31,41,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,10,Epitsentr Kamianets-Podilskyi,Epitsentr Kamianets-Podilskyi,30,8,8,14,36,45,32,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,11,Veres Rivne,Veres Rivne,30,7,10,13,26,40,31,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,12,Obolon Kyiv,Obolon Kyiv,30,7,10,13,28,49,31,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,13,Kudrivka,Kudrivka,30,7,7,16,32,48,28,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,14,Rukh Lviv,Rukh Lviv,30,6,3,21,20,51,21,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,15,Oleksandriya,Oleksandriya,30,3,8,19,24,58,17,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,16,Poltava,Poltava,30,2,7,21,23,74,13,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,1,Šachtár (Donéćk),Shakhtar Donetsk,30,22,6,2,71,21,72,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,2,LNZ (Čerkásy),LNZ Cherkasy,30,18,6,6,39,17,60,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,3,Políssja (Žytómyr),Polissya Zhytomyr,30,18,5,7,51,21,59,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,4,Dynámo (Kýjiv),Dynamo Kyiv,30,17,6,7,66,36,57,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,5,Metalíst 1925 (Chárkiv),Metalist 1925 Kharkiv,30,13,12,5,36,19,51,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,6,Kólos (Kovalívka),Kolos Kovalivka,30,13,10,7,30,25,49,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,7,Kryvbás (Krývyj Ríh),Kryvbas Kryvyi Rih,30,13,9,8,53,46,48,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,8,Zórja (Luhánśk),Zorya Luhansk,30,12,10,8,42,36,46,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,9,Karpáty (Ĺviv),Karpaty Lviv,30,10,11,9,40,31,41,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,10,Epicenter (Kam'janéć-Pod.),Epitsentr Kamianets-Podilskyi,30,8,8,14,36,45,32,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,11,Véres (Rívne),Veres Rivne,30,7,10,13,26,40,31,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,12,Obolóń (Kýjiv),Obolon Kyiv,30,7,10,13,28,49,31,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,13,FC Kúdrivka,Kudrivka,30,7,7,16,32,48,28,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,14,Ruch (Ĺviv),Rukh Lviv,30,6,3,21,20,51,21,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,15,FC Olexandríja,Oleksandriya,30,3,8,19,24,58,17,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,16,SC Poltáva,Poltava,30,2,7,21,23,74,13,https://www.rsssf.org/tableso/oekr2026.html

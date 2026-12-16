@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -263,6 +263,16 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a "
         "1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.",
     ],
+    "ukr-1": [
+        "Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga ucraniana (fonte possível: a ficha de cada "
+        "jogo no ogol ou no site da UPL).",
+        "Sem data os 14 jogos anulados do Arsenal Kyiv em 2013/14 (o ogol não os tem; a Wikipédia só tem a matriz).",
+        "1999/00 e 2001/02: empates no confronto direto desfeitos pelos gols fora de casa nele (nota da Wikipédia), critério "
+        "que o cálculo não tem. Tabelas da RSSSF que não fecham (a da Wikipédia fecha): 1993/94 (Zorya), 2008/09 (FC Kharkiv, "
+        "sem a punição) e 2016/17 (Dnipro x Volyn, interrompido e dado 0-3).",
+        "Fora do escopo (decisão do Guilherme, 16/12/2026): os campeonatos da república soviética da Ucrânia (1921 a 1991), as "
+        "barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.",
+    ],
     "cro-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem os "
         "autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.",
@@ -439,6 +449,19 @@ REVISAO: dict[str, list[str]] = {
         "Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.",
         "W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da "
         "matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).",
+    ],
+    "ukr-1": [
+        "1992: dois grupos de 10 (matriz da Wikipédia, datas do ogol), final e disputa do 3º lugar em jogo único (RSSSF, "
+        "datas do ogol); do 1º ao 4º pelos dois jogos, os outros pela posição no grupo. 2021/22: interrompida na 18ª rodada "
+        "(invasão russa), sem campeão e sem rebaixamento.",
+        "W.O. e jogos decididos fora de campo: \"ANU\", \"DA\" e \"WO\" no ogol levam o placar da matriz (marca awd); "
+        "até 2004/05, em 2015/16 (Metalurh Zaporizhzhia desistiu) e em 2019/20 (Karpaty excluído), o 3-0 sem os gols nas "
+        "tabelas. 2013/14: o Arsenal Kyiv desistiu e os 14 jogos dele ficam anulados (n/p), ele no fim sem números.",
+        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: os dois Kryvbas juntos "
+        "(o artigo hoje é um só), Metalist e Metalist 1925 separados (este hoje se chama FC Kharkiv), o FC Kharkiv de 2005 a "
+        "2009 à parte; Dnipro e Dnipro-1 separados.",
+        "Não caiu (D-18): fusões (Metalurh Donetsk 2015, Veres 2018), desistências e exclusões (Metalurh Zaporizhzhia 2016, "
+        "Karpaty 2020, Dnipro-1 2024, Rukh 2026) e a guerra (Desna e Mariupol, 2022). 1992/93: o rebaixamento foi cancelado.",
     ],
     "cro-1": [
         "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; Varteks = "
