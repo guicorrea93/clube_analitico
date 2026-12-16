@@ -1,0 +1,290 @@
+######## alg-1: edições fd 64 / 773 64 / atual 64; jogos 15210 / 15226 / 15226
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1962/63: sem_data: 11 -> 9 -> 9; anos: {'1963': 31} -> {'1963': 33} -> {'1963': 33}; [HOJE fora=0 dia2=3]
+  1963/64: sem_data: 4 -> 7 -> 11; fora: 7 -> 0 -> 0; dia2: 5 -> 5 -> 3; anos: {'1963': 174, '1964': 254} -> {'1963': 167, '1964': 258} -> {'1963': 166, '1964': 255}; [HOJE fora=0 dia2=3]
+  1965/66: sem_data: 0 -> 16 -> 16; dia2: 16 -> 0 -> 0; anos: {'1965': 88, '1966': 152} -> {'1965': 72, '1966': 152} -> {'1965': 72, '1966': 152}
+  1966/67: [HOJE fora=0 dia2=2]
+  1972/73: sem_data: 0 -> 0 -> 2; anos: {'1972': 112, '1973': 128} -> {'1972': 112, '1973': 128} -> {'1972': 112, '1973': 126}
+  1974/75: jogos: 232 -> 240 -> 240; gols: 556 -> 586 -> 586; sem_data: 0 -> 8 -> 8; [HOJE fora=0 dia2=16]
+  1975/76: jogos: 232 -> 240 -> 240; gols: 677 -> 693 -> 693; sem_data: 0 -> 8 -> 8
+  1976/77: anos: {'1976': 91, '1977': 89} -> {'1976': 87, '1977': 93} -> {'1976': 87, '1977': 93}
+  1978/79: dia2: 0 -> 2 -> 2; anos: {'1978': 98, '1979': 84} -> {'1978': 97, '1979': 85} -> {'1978': 97, '1979': 85}; [HOJE fora=0 dia2=2]
+  1980/81: [HOJE fora=0 dia2=2]
+  1981/82: [HOJE fora=0 dia2=1]
+  1983/84: [HOJE fora=0 dia2=2]
+  1987/88: autores: 3 -> 0 -> 0; [HOJE fora=0 dia2=2]
+  1988/89: autores: 1 -> 0 -> 0; [HOJE fora=0 dia2=1]
+  1990/91: dia2: 3 -> 3 -> 1; anos: {'1990': 142, '1991': 97} -> {'1990': 142, '1991': 97} -> {'1990': 118, '1991': 121}; [HOJE fora=0 dia2=1]
+  1991/92: anos: {'1991': 129, '1992': 111} -> {'1991': 96, '1992': 144} -> {'1991': 88, '1992': 152}
+  1992/93: anos: {'1992': 128, '1993': 112} -> {'1992': 104, '1993': 136} -> {'1992': 80, '1993': 160}
+  1994/95: [HOJE fora=0 dia2=17]
+  1997/98: dia2: 7 -> 2 -> 2; autores: 182 -> 180 -> 182; [HOJE fora=0 dia2=2]
+  1998/99: gols: 751 -> 751 -> 754; autores: 659 -> 654 -> 661
+  1999/00: vice: 'MC Oran' -> 'MO Constantine' -> 'MO Constantine'; 3o: 'MO Constantine' -> 'MC Oran' -> 'MC Oran'; [HOJE fora=0 dia2=12]
+  2001/02: autores: 409 -> 409 -> 410
+  2002/03: autores: 439 -> 431 -> 439
+  2004/05: dia2: 2 -> 0 -> 0; autores: 525 -> 524 -> 530
+  2005/06: autores: 510 -> 503 -> 510
+  2008/09: dia2: 4 -> 1 -> 0; anos: {'2008': 121, '2009': 151} -> {'2008': 122, '2009': 150} -> {'2008': 122, '2009': 150}
+  2009/10: gols: 683 -> 683 -> 684
+  2010/11: fora: 1 -> 0 -> 0
+  2015/16: [HOJE fora=0 dia2=2]
+  2019/20: vice: 'ES Sétif' -> 'MC Alger' -> 'MC Alger'; 3o: 'MC Alger' -> 'ES Sétif' -> 'ES Sétif'
+  2025/26: [HOJE fora=0 dia2=3]
+  temporadas com mudança, por campo: {'sem_data': 6, 'anos': 10, 'fora': 2, 'dia2': 7, 'jogos': 2, 'gols': 4, 'autores': 8, 'vice': 2, '3o': 2}
+== jogo a jogo 773deb0b -> atual: {'gols_texto': 25, 'data': 68, 'obs': 62, 'autores_mudaram': 13, 'placar': 2}
+  -- gols_texto (25)
+    1963/64 CA Planteurs x WA Tlemcen: 'Later' -> ''
+    1963/64 ES Mostaganem x CR Témouchent: 'Later' -> ''
+    1963/64 WA Tlemcen x RC Relizane: 'Later' -> ''
+    1972/73 MC Oran x GC Mascara: 'Played Later' -> ''
+    1987/88 USM El Harrach x ASO Chlef: 'later' -> ''
+    1987/88 USM El Harrach x CR Belouizdad: 'later' -> ''
+    1987/88 USM El Harrach x USM Alger: 'later' -> ''
+    1987/88 USM El Harrach x USM Aïn Beïda: 'later' -> ''
+    1987/88 USM El Harrach x WA Tlemcen: 'later' -> ''
+    1987/88 WA Tlemcen x USM Alger: 'later' -> ''
+    1988/89 MC Alger x USM Annaba: 'Later' -> ''
+    1988/89 USM Annaba x USM Bel-Abbès: 'Later' -> ''
+    1997/98 USM Blida x WA Boufarik: 'Zane 36; Medjahed 71o.g' -> ''
+    1998/99 ES Sétif x JSM Tébessa: 'Mattem Réda 48, Bourahli Yessad 88; ?' -> ''
+    1998/99 JS Kabylie x CA Batna: 'Ait Tahar 35}, Nazef 62, Ghazi 65' -> ''
+    1998/99 MO Constantine x JS Kabylie: 'Boubrit 75, Ghazi 86}}' -> ''
+    2000/01 USM El Harrach x CS Constantine: 'Berguiga 2]                                      or later finished with that score' -> 'Berguiga 2'
+    2001/02 AS Aïn M'lila x JS Kabylie: 'Izzaoui 54pen; ?' -> ''
+    2002/03 MO Constantine x JS Kabylie: 'Azizane 52; Dob M.40' -> ''
+    2002/03 RC Kouba x CA Bordj Bou Arréridj: 'Khelfouni 6, Boukedjane 38, Zmit 65; Yontcha 20, 75 epn, Khellaf 51' -> ''
+    2002/03 USM Blida x NA Hussein Dey: 'Galoul 45+3 pen]                       when NAHD were in numerical inferiority' -> 'Galoul 45+3 pen'
+    2004/05 GC Mascara x MC Alger: "Ali Zouggach 82; Noureddine Deham 45, Karim Chaouch (77')" -> ''
+    2004/05 MC Oran x OMR El Annasser: 'Djelloul Ouhala 25, Nabil Hemani 45, 57]      result stood' -> ''
+    2005/06 CS Constantine x MC Oran: 'Derrahi 37epn, Fodhili 45pen' -> ''
+    2005/06 USM Annaba x CS Constantine: 'Athmani 7, 40, Bensaid 48, Ali Boudar 76; Djabelkheir34' -> ''
+  -- data (68)
+    1963/64 ES Mostaganem x SCM Oran r33 rsssf:alg64:768: '1964-06-06' -> ''
+    1963/64 JSM Tiaret x MC Saïda r27 rsssf:alg64:701: '1964-05-03' -> ''
+    1963/64 MC Oran x USM Bel-Abbès r6 rsssf:alg64:455: '1963-10-13' -> ''
+    1963/64 MC Saïda x RC Oran r26 rsssf:alg64:689: '1964-04-26' -> ''
+    1972/73 CR Belouizdad x Hamra Annaba r23 rsssf:alg73:288: '1973-04-22' -> ''
+    1972/73 USM Bel-Abbès x ASM Oran r23 rsssf:alg73:289: '1973-04-22' -> ''
+    1990/91 AS Aïn M'lila x JS Bordj Ménaïel r30 rsssf:alg91:354: '1990-10-01' -> '1991-10-01'
+    1990/91 ASM Oran x CR Belouizdad r29 rsssf:alg91:347: '1990-09-21' -> '1991-09-21'
+    1990/91 CR Belouizdad x ES Sétif r28 rsssf:alg91:335: '1990-09-18' -> '1991-09-18'
+    1990/91 CR Belouizdad x RC Kouba r30 rsssf:alg91:361: '1990-10-01' -> '1991-10-01'
+    1990/91 CS Constantine x MC Oran r29 rsssf:alg91:346: '1990-09-21' -> '1991-09-21'
+    1990/91 ES Sétif x MO Constantine r29 rsssf:alg91:348: '1990-09-21' -> '1991-09-21'
+    1990/91 JS Bordj Ménaïel x USM Annaba r29 rsssf:alg91:349: '1990-09-21' -> '1991-09-21'
+    1990/91 JS Kabylie x AS Aïn M'lila r28 rsssf:alg91:340: '1990-09-18' -> '1991-09-18'
+    1990/91 JS Kabylie x USM El Harrach r30 rsssf:alg91:360: '1990-10-01' -> '1991-10-01'
+    1990/91 JSM Tiaret x JS Kabylie r29 rsssf:alg91:344: '1990-09-21' -> '1991-09-21'
+    1990/91 MC Alger x CS Constantine r28 rsssf:alg91:337: '1990-09-18' -> '1991-09-18'
+    1990/91 MC Alger x JSM Tiaret r30 rsssf:alg91:359: '1990-10-01' -> '1991-10-01'
+    1990/91 MC Oran x ASM Oran r28 rsssf:alg91:336: '1990-09-18' -> '1991-09-18'
+    1990/91 MC Oran x USM Bel-Abbès r30 rsssf:alg91:358: '1990-10-01' -> '1991-10-01'
+    1990/91 MO Constantine x ASM Oran r30 rsssf:alg91:356: '1990-10-01' -> '1991-10-01'
+    1990/91 MO Constantine x JS Bordj Ménaïel r28 rsssf:alg91:334: '1990-09-18' -> '1991-09-18'
+    1990/91 RC Kouba x AS Aïn M'lila r29 rsssf:alg91:350: '1990-09-21' -> '1991-09-21'
+    1990/91 USM Annaba x ES Sétif r30 rsssf:alg91:355: '1990-10-01' -> '1991-10-01'
+    1990/91 USM Annaba x RC Kouba r28 rsssf:alg91:341: '1990-09-18' -> '1991-09-18'
+    1990/91 USM Bel-Abbès x MC Alger r29 rsssf:alg91:345: '1990-09-21' -> '1991-09-21'
+    1990/91 USM El Harrach x USM Bel-Abbès r28 rsssf:alg91:338: '1990-09-18' -> '1991-09-18'
+    1990/91 USM El Harrach x WA Tlemcen r29 rsssf:alg91:351: '1990-09-21' -> '1991-09-21'
+    1990/91 WA Tlemcen x CS Constantine r30 rsssf:alg91:357: '1990-10-01' -> '1991-10-01'
+    1990/91 WA Tlemcen x JSM Tiaret r28 rsssf:alg91:339: '1990-09-18' -> '1991-09-18'
+    1991/92 ASM Oran x AS Aïn M'lila r30 rsssf:alg92:346: '1991-10-12' -> '1992-10-12'
+    1991/92 CR Belouizdad x MC Alger r30 rsssf:alg92:341: '1991-10-12' -> '1992-10-12'
+    1991/92 ES Sétif x MC Oran r30 rsssf:alg92:342: '1991-10-12' -> '1992-10-12'
+    1991/92 JS Kabylie x ES Guelma r30 rsssf:alg92:344: '1991-10-12' -> '1992-10-12'
+    1991/92 JSM Tiaret x JS Bordj Ménaïel r30 rsssf:alg92:348: '1991-10-12' -> '1992-10-12'
+    1991/92 USM Bel-Abbès x USM Annaba r30 rsssf:alg92:345: '1991-10-12' -> '1992-10-12'
+    1991/92 USM El Harrach x NA Hussein Dey r30 rsssf:alg92:347: '1991-10-12' -> '1992-10-12'
+    1991/92 WA Tlemcen x MO Constantine r30 rsssf:alg92:343: '1991-10-12' -> '1992-10-12'
+    1992/93 AS Aïn M'lila x USM Annaba r29 rsssf:alg93:336: '1992-10-14' -> '1993-10-14'
+    1992/93 AS Aïn M'lila x WA Mostaganem r28 rsssf:alg93:323: '1992-10-11' -> '1993-10-11'
+    1992/93 ASM Oran x JS Bordj Ménaïel r29 rsssf:alg93:331: '1992-10-14' -> '1993-10-14'
+    1992/93 CR Belouizdad x MO Constantine r29 rsssf:alg93:329: '1992-10-14' -> '1993-10-14'
+    1992/93 ES Sétif x MC Alger r29 rsssf:alg93:335: '1992-10-14' -> '1993-10-14'
+    1992/93 JS Bordj Ménaïel x JS Kabylie r28 rsssf:alg93:321: '1992-10-11' -> '1993-10-11'
+    1992/93 JS Bordj Ménaïel x WA Mostaganem r30 rsssf:alg93:343: '1992-10-21' -> '1993-10-21'
+    1992/93 JS Kabylie x MC Oran r29 rsssf:alg93:332: '1992-10-14' -> '1993-10-14'
+    1992/93 MC Alger x USM El Harrach r30 rsssf:alg93:339: '1992-10-21' -> '1993-10-21'
+    1992/93 MC Oran x ES Sétif r30 rsssf:alg93:346: '1992-10-21' -> '1993-10-21'
+    1992/93 MC Oran x USM Blida r28 rsssf:alg93:320: '1992-10-11' -> '1993-10-11'
+    1992/93 MO Constantine x AS Aïn M'lila r30 rsssf:alg93:345: '1992-10-21' -> '1993-10-21'
+    1992/93 MO Constantine x MC Alger r28 rsssf:alg93:325: '1992-10-11' -> '1993-10-11'
+    1992/93 NA Hussein Dey x ES Sétif r28 rsssf:alg93:326: '1992-10-11' -> '1993-10-11'
+    1992/93 NA Hussein Dey x USM Blida r30 rsssf:alg93:340: '1992-10-21' -> '1993-10-21'
+    1992/93 US Chaouia x JS Kabylie r30 rsssf:alg93:341: '1992-10-21' -> '1993-10-21'
+    1992/93 US Chaouia x USM El Harrach r28 rsssf:alg93:319: '1992-10-11' -> '1993-10-11'
+    1992/93 USM Annaba x ASM Oran r30 rsssf:alg93:342: '1992-10-21' -> '1993-10-21'
+    1992/93 USM Annaba x CR Belouizdad r28 rsssf:alg93:324: '1992-10-11' -> '1993-10-11'
+    1992/93 USM Blida x US Chaouia r29 rsssf:alg93:333: '1992-10-14' -> '1993-10-14'
+    1992/93 USM El Harrach x NA Hussein Dey r29 rsssf:alg93:334: '1992-10-14' -> '1993-10-14'
+    1992/93 WA Mostaganem x WA Tlemcen r29 rsssf:alg93:330: '1992-10-14' -> '1993-10-14'
+    1992/93 WA Tlemcen x ASM Oran r28 rsssf:alg93:322: '1992-10-11' -> '1993-10-11'
+    1992/93 WA Tlemcen x CR Belouizdad r30 rsssf:alg93:344: '1992-10-21' -> '1993-10-21'
+    2003/04 CA Bordj Bou Arréridj x USM Annaba r8 rsssf:alg04:199: '2003-10-09' -> '2003-10-20'
+    2008/09 USM Blida x RC Kouba r31 rsssf:alg09:550: '2009-05-14' -> '2009-05-18'
+    2009/10 ASO Chlef x NA Hussein Dey r2 rsssf:alg2010:110: '2009-08-14' -> '2009-08-15'
+    2009/10 CR Belouizdad x JSM Béjaïa r2 rsssf:alg2010:107: '2009-08-14' -> '2009-08-15'
+    2009/10 JS Kabylie x USM El Harrach r2 rsssf:alg2010:109: '2009-08-14' -> '2009-08-15'
+    2009/10 USM Alger x WA Tlemcen r2 rsssf:alg2010:108: '2009-08-14' -> '2009-08-15'
+  -- obs (62)
+    1963/64 1964-01-26 WA Tlemcen x CR Témouchent: "decidido fora de campo; awarded 0-3, abandoned at 1-2 in 80' due to pitch invasion," -> "decidido fora de campo; awarded 0-3, abandoned at 1-2 in 80' due to pitch invasion, WAT suspended for several matches"
+    1964/65 1965-01-31 MC Alger x MC Oran: 'Aoudj 55, 89; Nehari 42; incident during the match, lost match' -> 'Aoudj 55, 89; Nehari 42; incident during the match, lost match and suspension for both teams'
+    1966/67 1966-10-02 USM Blida x MO Constantine: 'Metref 17; Abdenouri 15, Zefzef 37, 72] [Interchanged score.' -> 'Metref 17; Abdenouri 15, Zefzef 37, 72] [Interchanged score. Originally 3-1. Apparently a sanction against USMB'
+    1986/87 1987-03-26 CS Constantine x WA Tlemcen: "decidido fora de campo; awarded 0-3, CMC didn't appear on the field in protest" -> "decidido fora de campo; awarded 0-3, CMC didn't appear on the field in protest of the point defalacation in the first leg"
+    1994/95 1994-11-03 JS Bordj Ménaïel x ASO Chlef: 'originally 0-1; CSC 1 point deducted]' -> ''
+    1994/95 1994-11-03 NA Hussein Dey x CS Constantine: 'decidido fora de campo; awarded 3-0 because of ineligible player CSC,' -> 'decidido fora de campo; awarded 3-0 because of ineligible player CSC, originally 0-1; CSC 1 point deducted'
+    1996/97 1996-10-14 NA Hussein Dey x CR Belouizdad: 'decidido fora de campo; awarded 3-0; ineligible CRB player' -> 'decidido fora de campo; awarded 3-0; ineligible CRB player Boukallal; originally 0-1'
+    1997/98 1998-05-14 CS Constantine x WA Tlemcen: "Allaoua Edhaoui, originally 1-0: Allaoua 80']" -> ''
+    1997/98 1998-01-08 MC Oran x CS Constantine: 'decidido fora de campo; awarded 0-3, because of ineligible players MCO' -> 'decidido fora de campo; awarded 0-3, because of ineligible players MCO Amrane and Ait Zeggache; orginally 2-0'
+    1997/98 1998-04-16 MC Oran x US Chaouia: 'Berrahou and Senouci originally 0-0]' -> ''
+    1997/98 1998-04-16 MO Constantine x CS Constantine: 'decidido fora de campo; Apr 17; awarded 0-3, because of ineligible players MOC' -> 'decidido fora de campo; Apr 17; awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0'
+    1997/98 1998-05-14 US Chaouia x CA Batna: 'decidido fora de campo; awarded 0-3 because of ineligible player USC,' -> "decidido fora de campo; awarded 0-3 because of ineligible player USC, Allaoua Edhaoui, originally 1-0: Allaoua 80'"
+    1997/98 1998-01-08 USM El Harrach x MO Constantine: 'Amrane and Ait Zeggache; orginally 2-0]' -> ''
+    1998/99 1998-12-17 WA Boufarik x WA Tlemcen: "abandoned at 0-0 in 81' due to attacks by some WA Boufarik players" -> "decidido fora de campo; abandoned at 0-0 in 81' due to attacks by some WA Boufarik players on referee; awarded 0-3"
+    2000/01 2001-06-25 CA Batna x MO Constantine: 'match to be abandoned]' -> ''
+    2000/01 2001-06-25 CR Belouizdad x USM Blida: "match stopped in 19'; Blida showed up with only 9 players," -> "match stopped in 19'; Blida showed up with only 9 players, mostly juniors, and 3 of them feigned injury causing the match to be abandoned"
+    2000/01 2001-06-25 ES Sétif x MC Oran: 'mostly juniors, and 3 of them feigned injury causing the' -> ''
+    2000/01 2001-02-01 USM El Harrach x CS Constantine: "abandoned in 85' due to throwing of projectiles; awarded 1-0" -> "abandoned in 85' due to throwing of projectiles; awarded 1-0 or later finished with that score"
+    2001/02 2001-09-10 MC Oran x ES Sétif: 'decidido fora de campo; awarded 0-3, because of ineligible player MCO' -> 'decidido fora de campo; awarded 0-3, because of ineligible player MCO Moumene; orginally 2-0'
+    2001/02 2002-06-03 USM Alger x USM Annaba: "abandoned at 2-1 in 90'," -> "abandoned at 2-1 in 90', result stood"
+    2002/03 2003-01-16 CA Batna x RC Kouba: 'temporarily given to RC Kouba; later' -> 'temporarily given to RC Kouba; later revoked'
+    2002/03 2003-01-20 USM Blida x NA Hussein Dey: "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 65'" -> "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 65' when NAHD were in numerical inferiority"
+    2003/04 2003-10-20 CA Bordj Bou Arréridj x USM Annaba: 'club, and forcing the referee to call off the match]' -> ''
+    2003/04 2003-10-09 MC Oran x NA Hussein Dey: 'decidido fora de campo; awarded 0-3; MCO turned up with two teams, led by' -> 'decidido fora de campo; awarded 0-3; MCO turned up with two teams, led by two different coaches, following internal strife at the club, and forcing the referee '
+    2004/05 2005-04-18 CS Constantine x CR Belouizdad: 'player; Chaouia 3 pts deducted]' -> ''
+    2004/05 2005-01-13 MC Oran x OMR El Annasser: "abandoned in 81' at 0-3; match was abandoned as none of the balls provided by the hosts was" -> "abandoned in 81' at 0-3; result stood match was abandoned as none of the balls provided by the hosts was"
+    2004/05 2005-04-18 MC Oran x USM Blida: 'Chaouia fielded ineligible' -> ''
+    2004/05 2005-04-18 US Chaouia x WA Tlemcen: 'decidido fora de campo; awarded 0-3; originally 1-1;' -> 'decidido fora de campo; awarded 0-3; originally 1-1; Chaouia fielded ineligible player; Chaouia 3 pts deducted'
+    2008/09 2009-05-14 ASO Chlef x JS Kabylie: 'decidido fora de campo; awarded 0-3; abandoned' -> "decidido fora de campo; awarded 0-3; abandoned at 1-1 in 71' due to crowd trouble"
+    2008/09 2008-08-29 CA Bordj Bou Arréridj x ES Sétif: 'result stood]' -> ''
+    2008/09 2008-08-29 USM Annaba x USM Blida: "abandoned at 0-1 in 84';" -> "abandoned at 0-1 in 84'; result stood"
+    2008/09 2009-05-18 USM Blida x RC Kouba: 'crowd trouble]' -> ''
+    2008/09 2009-01-30 USM El Harrach x ES Sétif: 'decidido fora de campo; awarded 0-3; abandoned' -> "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 60'"
+    2009/10 2009-08-14 CA Bordj Bou Arréridj x MC Alger: "awarded loss to both; Aug 15]                                    abandoned at 1-0 in 72'" -> "decidido fora de campo; awarded loss to both; abandoned at 1-0 in 72' due to crowd trouble; 1-0 scoreline remains"
+    2009/10 2009-08-15 CR Belouizdad x JSM Béjaïa: 'due to crowd trouble;' -> ''
+    2009/10 2009-08-15 USM Alger x WA Tlemcen: '1-0 scoreline remains]' -> ''
+    2013/14 2013-10-05 CRB Aïn Fakroun x USM El Harrach: "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 72'" -> "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 72' due to crowd violence"
+    2013/14 2013-10-05 ES Sétif x MC Alger: 'due to crowd violence]' -> ''
+    2013/14 2014-01-18 JS Kabylie x MC El Eulma: 'floodlight problems]' -> ''
+    2013/14 2014-01-18 MO Béjaïa x USM Alger: "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 13' due to" -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 13' due to floodlight problems"
+    2016/17 2017-06-10 JS Saoura x MO Béjaïa: "decidido fora de campo; awarded 3-0; abandoned at 3-0 in 52' as" -> "decidido fora de campo; awarded 3-0; abandoned at 3-0 in 52' as MO Béjaïa had only 6 players left; MOB 1 point deducted"
+    2016/17 2017-06-10 MC Alger x Olympique Médéa: '1 point deducted]' -> ''
+    2016/17 2017-06-10 MC Oran x DRB Tadjenant: 'MO Béjaïa had only 6 players left; MOB' -> ''
+    2017/18 2018-04-13 MC Oran x CR Belouizdad: "decidido fora de campo; awarded 0-3, abandoned at 0-2 in 78' due to" -> "decidido fora de campo; awarded 0-3, abandoned at 0-2 in 78' due to crowd trouble"
+    2018/19 2018-08-11 CR Belouizdad x AS Aïn M'lila: 'decidido fora de campo; awarded 0-3, CRB suspended due to' -> 'decidido fora de campo; awarded 0-3, CRB suspended due to non-payment of fees'
+    2018/19 2018-08-11 Olympique Médéa x MO Béjaïa: 'non-payment of fees]' -> ''
+    2019/20 2019-09-24 CA Bordj Bou Arréridj x AS Aïn M'lila: 'due to crowd trouble]' -> ''
+    2019/20 2019-10-30 CA Bordj Bou Arréridj x MC Oran: 'originally 0-0]' -> ''
+    2019/20 2019-09-24 JS Kabylie x CR Belouizdad: "decidido fora de campo; awarded 0-3; abandoned at 0-3 in 79'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-3 in 79' due to crowd trouble"
+    2019/20 2019-10-12 JS Saoura x Paradou AC: 'USMA 3 points deducted]' -> ''
+    2019/20 2019-10-12 MC Alger x USM Alger: 'decidido fora de campo; awarded 3-0, USMA forfeited;' -> 'decidido fora de campo; awarded 3-0, USMA forfeited; USMA 3 points deducted'
+    2019/20 2019-10-30 US Biskra x MC Alger: 'decidido fora de campo; awarded 0-3 due to crowd trouble;' -> 'decidido fora de campo; awarded 0-3 due to crowd trouble; originally 0-0'
+    2020/21 2021-05-30 AS Aïn M'lila x JS Kabylie: 'decidido fora de campo; awarded 0-3, originally 1-1; ASAM fielded' -> 'decidido fora de campo; awarded 0-3, originally 1-1; ASAM fielded ineligible player and had 3 points deducted'
+    2020/21 2021-05-16 CS Constantine x Paradou AC: '0-3 loss against Relizane for fielding' -> ''
+    2020/21 2021-05-30 MC Alger x RC Relizane: 'ineligible player and had 3 points deducted]' -> ''
+    2020/21 2021-05-16 NA Hussein Dey x US Biskra: 'ineligible player; original score 2-2;' -> ''
+    2020/21 2021-03-17 Paradou AC x JS Saoura: 'awarded loss to both clubs (goals stood); JSS fielded' -> 'awarded loss to both clubs (goals stood); JSS fielded ineligible player; earlier 3-0 award revoked'
+    2020/21 2021-05-16 RC Relizane x ES Sétif: 'decidido fora de campo; awarded 0-2 loss against Sétif for' -> 'decidido fora de campo; awarded 0-2 loss against Sétif for not providing Covid-19 protocol and 0-3 loss against Relizane for fielding ineligible player; origina'
+    2020/21 2021-05-16 USM Bel-Abbès x CA Bordj Bou Arréridj: 'not providing Covid-19 protocol and' -> ''
+    2020/21 2021-03-17 WA Tlemcen x NA Hussein Dey: 'ineligible player; earlier 3-0 award revoked]' -> ''
+    2023/24 2024-03-02 ASO Chlef x MC El Bayadh: 'referee felt threatened by officials Souf]' -> ''
+    2023/24 2024-03-02 US Souf x ES Ben Aknoun: 'decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time as' -> 'decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time as referee felt threatened by officials Souf'
+  -- autores_mudaram (13)
+    1997/98 1998-03-06 USM Blida 1-1 WA Boufarik: saíram [] entraram [('Zane', '36'), ('Medjahed', '71')]
+    1998/99 1999-01-28 ES Sétif 2-1 JSM Tébessa: saíram [] entraram [('Bourahli Yessad', '88'), ('Mattem Réda', '48')]
+    1998/99 1998-09-17 JS Kabylie 3-0 CA Batna: saíram [] entraram [('Ait Tahar', '35'), ('Ghazi', '65'), ('Nazef', '62')]
+    1998/99 1998-10-22 MO Constantine 0-2 JS Kabylie: saíram [] entraram [('Boubrit', '75'), ('Ghazi', '86')]
+    2001/02 2001-10-18 AS Aïn M'lila 1-1 JS Kabylie: saíram [] entraram [('Izzaoui', '54')]
+    2001/02 2002-06-03 USM Alger 2-1 USM Annaba: saíram [('result stood', '')] entraram [('Ouichaoui', '63')]
+    2002/03 2003-01-16 CA Batna 1-0 RC Kouba: saíram [('revoked', '')] entraram [('Barka', '48')]
+    2002/03 2002-09-27 MO Constantine 1-1 JS Kabylie: saíram [] entraram [('Dob M.', '40'), ('Azizane', '52')]
+    2002/03 2003-05-05 RC Kouba 3-3 CA Bordj Bou Arréridj: saíram [] entraram [('Khellaf', '51'), ('Yontcha', '20'), ('Yontcha', '75'), ('Boukedjane', '38'), ('Khelfouni', '6'), ('Zmit', '65')]
+    2004/05 2004-08-20 GC Mascara 1-2 MC Alger: saíram [] entraram [('Ali Zouggach', '82'), ('Karim Chaouch', '77'), ('Noureddine Deham', '45')]
+    2004/05 2005-01-13 MC Oran 0-3 OMR El Annasser: saíram [] entraram [('Djelloul Ouhala', '25'), ('Nabil Hemani', '45'), ('Nabil Hemani', '57')]
+    2005/06 2006-05-15 CS Constantine 2-0 MC Oran: saíram [] entraram [('Derrahi', '37'), ('Fodhili', '45')]
+    2005/06 2006-02-02 USM Annaba 4-1 CS Constantine: saíram [] entraram [('Djabelkheir', '34'), ('Ali Boudar', '76'), ('Athmani', '40'), ('Athmani', '7'), ('Bensaid', '48')]
+  -- placar (2)
+    1998/99 1998-12-17 WA Boufarik x WA Tlemcen: - 'awd' -> 0-3 'awd'
+    2009/10 2009-08-14 CA Bordj Bou Arréridj x MC Alger: - 'awd' -> 1-0 'awd'
+== autores (linhas do gols.csv): fd 3829 / 773 3802 / atual 3833
+== autores suspeitos de lixo: 773 5 / atual 3 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+    ATUAL ES Sétif: 'bourahli'
+    ATUAL ES Sétif: 'bourahli'
+    ATUAL USM Alger: 'hamdoud'
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    2 jogos no mesmo dia: 1962/63 1963-05-26 MC Alger: MC Alger 4-0 OM Saint-Eugène (Primeira fase r3 ) | USM Alger 2-1 MC Alger (Primeira fase r5 )
+    2 jogos no mesmo dia: 1962/63 1963-05-26 OM Saint-Eugène: MC Alger 4-0 OM Saint-Eugène (Primeira fase r3 ) | NA Hussein Dey 6-3 OM Saint-Eugène (Primeira fase r5 )
+    2 jogos no mesmo dia: 1962/63 1963-05-26 USM Alger: USM Alger 3-2 ASO Chlef (Primeira fase r3 ) | USM Alger 2-1 MC Alger (Primeira fase r5 )
+    2 jogos no mesmo dia: 1963/64 1964-04-22 USM Bel-Abbès: CC Sig 2-2 USM Bel-Abbès (Primeira fase r11 ) | USM Bel-Abbès 0-3 WA Tlemcen (Primeira fase r25 awd)
+    2 jogos no mesmo dia: 1963/64 1964-05-17 OM Arzew: USM Bel-Abbès 2-0 OM Arzew (Primeira fase r7 ) | OM Arzew 3-0 CR Témouchent (Primeira fase r29 awd)
+    2 jogos no mesmo dia: 1963/64 1964-05-17 USM Bel-Abbès: USM Bel-Abbès 2-0 OM Arzew (Primeira fase r7 ) | USM Bel-Abbès 1-3 ES Mostaganem (Primeira fase r29 )
+    2 jogos no mesmo dia: 1966/67 1966-10-16 Hamra Annaba: Hamra Annaba 3-2 RC Kouba (Fase única r4 ) | NA Hussein Dey 0-0 Hamra Annaba (Fase única r4 )
+    2 jogos no mesmo dia: 1966/67 1966-10-16 RC Kouba: ASM Oran 4-1 RC Kouba (Fase única r4 ) | Hamra Annaba 3-2 RC Kouba (Fase única r4 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 CR Belouizdad: CR Belouizdad 1-1 MC Oran (Fase única r8 ) | CR Belouizdad 6-1 USM Khenchela (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 ES Sétif: ES Sétif 0-0 NA Hussein Dey (Fase única r8 ) | JS Kabylie 0-0 ES Sétif (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 Hamra Annaba: USM Bel-Abbès 2-2 Hamra Annaba (Fase única r8 ) | USM Alger 0-0 Hamra Annaba (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 JS Kabylie: JS Kabylie 1-0 MC Saïda (Fase única r8 ) | JS Kabylie 0-0 ES Sétif (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 MC Alger: USM Khenchela 0-1 MC Alger (Fase única r8 ) | MC Alger 1-1 NA Hussein Dey (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 MC Oran: CR Belouizdad 1-1 MC Oran (Fase única r8 ) | MC Saïda 1-1 MC Oran (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 MC Saïda: JS Kabylie 1-0 MC Saïda (Fase única r8 ) | MC Saïda 1-1 MC Oran (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 MO Constantine: MO Constantine 5-1 USM Sétif (Fase única r8 ) | WA Boufarik 2-1 MO Constantine (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 NA Hussein Dey: ES Sétif 0-0 NA Hussein Dey (Fase única r8 ) | MC Alger 1-1 NA Hussein Dey (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 RC Kouba: RC Kouba 5-1 USM Blida (Fase única r8 ) | USM Bel-Abbès 1-1 RC Kouba (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 USM Alger: WA Boufarik 2-0 USM Alger (Fase única r8 ) | USM Alger 0-0 Hamra Annaba (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 USM Bel-Abbès: USM Bel-Abbès 2-2 Hamra Annaba (Fase única r8 ) | USM Bel-Abbès 1-1 RC Kouba (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 USM Blida: RC Kouba 5-1 USM Blida (Fase única r8 ) | USM Sétif 3-1 USM Blida (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 USM Khenchela: USM Khenchela 0-1 MC Alger (Fase única r8 ) | CR Belouizdad 6-1 USM Khenchela (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 USM Sétif: MO Constantine 5-1 USM Sétif (Fase única r8 ) | USM Sétif 3-1 USM Blida (Fase única r13 )
+    2 jogos no mesmo dia: 1974/75 1974-10-20 WA Boufarik: WA Boufarik 2-0 USM Alger (Fase única r8 ) | WA Boufarik 2-1 MO Constantine (Fase única r13 )
+    2 jogos no mesmo dia: 1978/79 1979-02-02 MC Alger: NA Hussein Dey 1-2 MC Alger (Fase única r10 ) | DNC Alger 0-1 MC Alger (Fase única r18 )
+    2 jogos no mesmo dia: 1978/79 1979-02-02 NA Hussein Dey: NA Hussein Dey 1-2 MC Alger (Fase única r10 ) | NA Hussein Dey 2-2 USM El Harrach (Fase única r18 )
+    2 jogos no mesmo dia: 1980/81 1981-02-06 GC Mascara: RC Kouba 4-1 GC Mascara (Fase única r18 ) | USM Bel-Abbès 3-0 GC Mascara (Fase única r18 )
+    2 jogos no mesmo dia: 1980/81 1981-02-13 GC Mascara: GC Mascara 2-2 ASM Oran (Fase única r19 ) | GC Mascara 1-1 RC Kouba (Fase única r19 )
+    2 jogos no mesmo dia: 1981/82 1981-11-27 DNC Alger: ASM Oran 2-1 DNC Alger (Fase única r13 ) | RC Kouba 0-0 DNC Alger (Fase única r13 )
+    2 jogos no mesmo dia: 1983/84 1983-11-25 GC Mascara: RC Kouba 1-2 GC Mascara (Fase única r13 ) | CR Belouizdad 3-0 GC Mascara (Fase única r13 )
+    2 jogos no mesmo dia: 1983/84 1984-06-08 ASM Oran: ES Sétif 0-0 ASM Oran (Fase única r30 ) | ASM Oran 1-1 ES Guelma (Fase única r30 )
+    2 jogos no mesmo dia: 1987/88 1987-11-16 ES Sétif: JS Kabylie 1-1 ES Sétif (Fase única r1 ) | USM Aïn Beïda 2-0 ES Sétif (Fase única r11 )
+    2 jogos no mesmo dia: 1987/88 1987-11-16 JS Kabylie: JS Kabylie 1-1 ES Sétif (Fase única r1 ) | JS Kabylie 2-0 JSM Skikda (Fase única r11 )
+    2 jogos no mesmo dia: 1988/89 1988-11-10 AS Aïn M'lila: JSM Tiaret 1-0 AS Aïn M'lila (Fase única r6 ) | AS Aïn M'lila 1-1 MO Constantine (Fase única r6 )
+    2 jogos no mesmo dia: 1990/91 1990-11-09 JS Kabylie: ASM Oran 2-0 JS Kabylie (Fase única r9 ) | JS Kabylie 2-0 ES Sétif (Fase única r10 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 AS Aïn M'lila: AS Aïn M'lila 2-0 MC Alger (Fase única r8 ) | AS Aïn M'lila 2-1 US Chaouia (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 ASO Chlef: JS Bordj Ménaïel 2-0 ASO Chlef (Fase única r8 ) | ASO Chlef 0-0 CS Constantine (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 CA Batna: CA Batna 2-0 GC Mascara (Fase única r8 ) | WA Tlemcen 4-1 CA Batna (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 CR Belouizdad: US Chaouia 2-0 CR Belouizdad (Fase única r8 ) | CR Belouizdad 0-0 USM El Harrach (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 CS Constantine: NA Hussein Dey 3-0 CS Constantine (Fase única r8 awd) | ASO Chlef 0-0 CS Constantine (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 GC Mascara: CA Batna 2-0 GC Mascara (Fase única r8 ) | GC Mascara 0-0 JS Bordj Ménaïel (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 JS Bordj Ménaïel: JS Bordj Ménaïel 2-0 ASO Chlef (Fase única r8 ) | GC Mascara 0-0 JS Bordj Ménaïel (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 JS Kabylie: USM Blida 0-0 JS Kabylie (Fase única r8 ) | JS Kabylie 4-1 NA Hussein Dey (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 MC Alger: AS Aïn M'lila 2-0 MC Alger (Fase única r8 ) | WA Boufarik 0-1 MC Alger (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 MC Oran: MC Oran 2-0 WA Tlemcen (Fase única r8 ) | MC Oran 2-2 USM Blida (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 NA Hussein Dey: NA Hussein Dey 3-0 CS Constantine (Fase única r8 awd) | JS Kabylie 4-1 NA Hussein Dey (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 US Chaouia: US Chaouia 2-0 CR Belouizdad (Fase única r8 ) | AS Aïn M'lila 2-1 US Chaouia (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 USM Blida: USM Blida 0-0 JS Kabylie (Fase única r8 ) | MC Oran 2-2 USM Blida (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 USM El Harrach: USM El Harrach 1-1 WA Boufarik (Fase única r8 ) | CR Belouizdad 0-0 USM El Harrach (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 WA Boufarik: USM El Harrach 1-1 WA Boufarik (Fase única r8 ) | WA Boufarik 0-1 MC Alger (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1994-11-03 WA Tlemcen: MC Oran 2-0 WA Tlemcen (Fase única r8 ) | WA Tlemcen 4-1 CA Batna (Fase única r11 )
+    2 jogos no mesmo dia: 1994/95 1995-06-08 US Chaouia: WA Boufarik 1-0 US Chaouia (Fase única r27 ) | US Chaouia 1-1 USM Blida (Fase única r27 )
+    2 jogos no mesmo dia: 1997/98 1998-06-11 USM Blida: USM Blida - JS Kabylie (Primeira fase r14 abd) | WA Boufarik 0-2 USM Blida (Desempate do rebaixamento r14 )
+    2 jogos no mesmo dia: 1997/98 1998-06-11 WA Boufarik: MC Alger 0-0 WA Boufarik (Primeira fase r14 ) | WA Boufarik 0-2 USM Blida (Desempate do rebaixamento r14 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 CA Batna: CA Batna 3-1 MC Oran (Fase única r21 ) | CA Batna 0-0 USM Alger (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 CR Belouizdad: CR Belouizdad 2-1 MC Alger (Fase única r21 ) | ES Sétif 1-1 CR Belouizdad (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 ES Sétif: MO Constantine 3-0 ES Sétif (Fase única r21 ) | ES Sétif 1-1 CR Belouizdad (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 JS Kabylie: JS Kabylie 1-0 JSM Béjaïa (Fase única r21 ) | MC Alger 1-1 JS Kabylie (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 JSM Béjaïa: JS Kabylie 1-0 JSM Béjaïa (Fase única r21 ) | JSM Béjaïa 2-2 USM Blida (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 MC Alger: CR Belouizdad 2-1 MC Alger (Fase única r21 ) | MC Alger 1-1 JS Kabylie (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 MC Oran: CA Batna 3-1 MC Oran (Fase única r21 ) | MC Oran 6-0 USM Annaba (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 MO Constantine: MO Constantine 3-0 ES Sétif (Fase única r21 ) | WA Tlemcen 4-1 MO Constantine (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 USM Alger: USM Blida 2-1 USM Alger (Fase única r21 ) | CA Batna 0-0 USM Alger (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 USM Annaba: USM Annaba 1-1 WA Tlemcen (Fase única r21 ) | MC Oran 6-0 USM Annaba (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 USM Blida: USM Blida 2-1 USM Alger (Fase única r21 ) | JSM Béjaïa 2-2 USM Blida (Fase única r22 )
+    2 jogos no mesmo dia: 1999/00 2000-06-12 WA Tlemcen: USM Annaba 1-1 WA Tlemcen (Fase única r21 ) | WA Tlemcen 4-1 MO Constantine (Fase única r22 )
+    2 jogos no mesmo dia: 2015/16 2015-08-15 ES Sétif: ES Sétif 1-1 MC Oran (Fase única r1 ) | USM Alger 2-1 ES Sétif (Fase única r2 )
+    2 jogos no mesmo dia: 2015/16 2015-08-15 USM Alger: NA Hussein Dey 2-1 USM Alger (Fase única r1 ) | USM Alger 2-1 ES Sétif (Fase única r2 )
+    2 jogos no mesmo dia: 2025/26 2025-10-29 ES Sétif: ES Mostaganem 1-0 ES Sétif (Fase única r6 ) | ES Sétif 1-3 USM Alger (Fase única r9 )
+    2 jogos no mesmo dia: 2025/26 2025-10-29 USM Alger: USM Alger 1-1 MC El Bayadh (Fase única r6 ) | ES Sétif 1-3 USM Alger (Fase única r9 )
+    2 jogos no mesmo dia: 2025/26 2025-12-20 JS Saoura: JS Saoura 3-2 ES Mostaganem (Fase única r13 ) | JS Saoura 2-1 MC El Bayadh (Fase única r14 )
+    total clube com 2 jogos no mesmo dia: 71
+    nome estranho: 'RC Arbaâ'

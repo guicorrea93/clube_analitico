@@ -1,0 +1,294 @@
+######## rsa-1: edições fd 55 / 773 55 / atual 55; jogos 8108 / 8108 / 8108
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1990: rebaixados: 'Pimville United Brothers' -> 'Rangers (África do Sul)' -> 'Rangers (África do Sul)'
+  1991: 3o: 'Fairway Stars' -> 'Free State Stars' -> 'Free State Stars'
+  1992: sem_data: 0 -> 0 -> 9; autores: 2 -> 0 -> 0; anos: {'1992': 202} -> {'1992': 202} -> {'1992': 193}
+  1993: sem_data: 0 -> 0 -> 23; rebaixados: 'Dynamos (África do Sul),Highlands Park (1959),Jomo Cosmos,Santos (África do Sul)' -> 'Dynamos (África do Sul),Jomo Cosmos,Santos (África do Sul)' -> 'Dynamos (África do Sul),Jomo Cosmos,Santos (África do Sul),Welkom Eagles'; autores: 2 -> 0 -> 0; anos: {'1993': 173} -> {'1993': 173} -> {'1993': 150}
+  1998/99: anos: {'1998': 171, '1999': 135} -> {'1998': 163, '1999': 143} -> {'1998': 163, '1999': 143}
+  1999/00: [HOJE fora=0 dia2=2]
+  2000/01: sem_data: 0 -> 0 -> 4; dia2: 1 -> 2 -> 1; autores: 1 -> 0 -> 0; anos: {'2000': 168, '2001': 141} -> {'2000': 168, '2001': 141} -> {'2000': 164, '2001': 141}; [HOJE fora=0 dia2=1]
+  2002/03: autores: 469 -> 460 -> 544
+  2003/04: autores: 448 -> 437 -> 534; [HOJE fora=0 dia2=1]
+  2004/05: autores: 483 -> 483 -> 530
+  2006/07: dia2: 1 -> 0 -> 0
+  2007/08: dia2: 4 -> 0 -> 0
+  2008/09: dia2: 2 -> 0 -> 0
+  2019/20: dia2: 9 -> 0 -> 0; anos: {'2019': 169, '2020': 71} -> {'2019': 115, '2020': 125} -> {'2019': 115, '2020': 125}
+  temporadas com mudança, por campo: {'rebaixados': 2, '3o': 1, 'sem_data': 3, 'autores': 6, 'anos': 5, 'dia2': 5}
+== jogo a jogo 773deb0b -> atual: {'gols_texto': 115, 'data': 40, 'obs': 25, 'autores_mudaram': 83}
+  -- gols_texto (115)
+    1987 Free State Stars x Giant Blackpool: 'Moved Matches' -> ''
+    1987 Rangers (África do Sul) x Moroka Swallows: 'Moved Matches' -> ''
+    1987 Wits University x Durban City (1959): 'later' -> ''
+    1992 Bush Bucks x Highlands Park (1990): 'later' -> ''
+    1992 Mpumalanga Black Aces x AmaZulu: 'later' -> ''
+    1992 Mpumalanga Black Aces x Manning Rangers: 'later' -> ''
+    1992 Wits University x Bush Bucks: 'later' -> ''
+    1992 Wits University x Free State Stars: 'later' -> ''
+    1993 Bush Bucks x AmaZulu: 'later' -> ''
+    1993 Bush Bucks x Free State Stars: 'later' -> ''
+    1993 Bush Bucks x Hellenic: 'later' -> ''
+    1993 Bush Bucks x Jomo Cosmos: 'later' -> ''
+    1993 Bush Bucks x Orlando Pirates: 'later' -> ''
+    1993 Mpumalanga Black Aces x Dynamos (África do Sul): 'later' -> ''
+    1993 Vaal Professionals x Bush Bucks: 'later' -> ''
+    1993 Vaal Professionals x Chatsworth Rangers: 'later' -> ''
+    1993 Vaal Professionals x Hellenic: 'later' -> ''
+    2000/01 Hellenic x Ria Stars: 'dates?' -> ''
+    2002/03 African Wanderers x Black Leopards: 'Mduduzi Mdladla 17, Tholomuzzi Blose 43pen; Jaconia Cibi 11; Jaconia Cibi (BL) red card 40' -> ''
+    2002/03 African Wanderers x Jomo Cosmos: 'Andrew Rabutla 50og, Samuel Tabane 59; Russel Mwafurlirwa 45; Andrew Rabutla (J) red card 88' -> ''
+    2002/03 Black Leopards x Cape Town Spurs: 'Dingaan Masanabo 49, 90, Wonder Nhleko 64; red card: Anthony Baffoe (A) 18' -> ''
+    2002/03 Black Leopards x Dynamos (África do Sul): 'Papi Gama 76pen; Kenneth Motshumi 39, Joel Seroba 67; Christopher Netshidzivhe (L) red card 65' -> ''
+    2002/03 Black Leopards x Orlando Pirates: 'Christopher Netshidzivhe 75; Abednigo Netshodwe (P) red card 77' -> ''
+    2002/03 Cape Town Spurs x Black Leopards: 'Nathan Paulse 46, 58; Christopher Netshidzivhe 11pen, Sibusiso Dlamini 47, Jafta Mabosho 88; Shane Poggenpoel (A) red ca' -> ''
+    2002/03 Cape Town Spurs x Bush Bucks: 'red card: Sibusiso Dabi (B) 60' -> ''
+    2002/03 Cape Town Spurs x Mamelodi Sundowns: 'Nathan Paulse 16; Shane Poggenpoel (A) red card 40' -> ''
+    2002/03 Cape Town Spurs x Santos (África do Sul): 'Brent Carelse 76pen; Tyron Arendse 31, Junaid Hartley 43og, Jean-Marc Ithier 45; Brent Carelse (A) red card 90' -> ''
+    2002/03 Dynamos (África do Sul) x Golden Arrows: 'Josam Ndou 33, Luke Jukulile Petros 41; Siyabonga Khanyile 90pen; Luke Jukulile Petros (D) red card 78' -> ''
+    2002/03 Dynamos (África do Sul) x Orlando Pirates: 'Jimmy Kauleza 67; red card: Aime Kitenge (D) 61' -> ''
+    2002/03 Golden Arrows x Black Leopards: 'Siza Dlamini 69, 73; Sibusiso Dlamini 20pen, Richard Lishivha 25; Jaconia Cibi (L) red card 67' -> ''
+    2002/03 Golden Arrows x Bush Bucks: 'Thulani Ndlovu 80, Siyabonga Khanyile 84pen; Wilfred Mugeyi 46pen; Nhlanhla Mncube (GA) red card 60' -> ''
+    2002/03 Golden Arrows x Cape Town Spurs: 'Mabhuda Khanyeza 52; Nhlanhla Mncube 44og, Rowan Hendricks 83; Thembinkosi Ncube (GA) red card 38, Junaid Hartely (A) re' -> ''
+    2002/03 Golden Arrows x Dynamos (África do Sul): 'Effort Sithole 9, Mabhudi Khanyeza 88; Lucky Maleka 35; Lifa Gqosha (D) red card 90' -> ''
+    2002/03 Jomo Cosmos x African Wanderers: 'Essau Kanyenda 8, 17, 44, Manuel Bucuane 25; Eugene Balepa (W) red card 75' -> ''
+    2002/03 Jomo Cosmos x Manning Rangers: 'Essau Kanyenda 62; Regan Stuart 55, Sisa Nombe 61; red card: Abram Khwenenyane (R) 82' -> ''
+    2002/03 Jomo Cosmos x Santos (África do Sul): 'Essau Kanyenda 46, Sam Magalefa 71; Mxolisi Mchunu 37, David Notoane 54, Jean-Marc Ithier 82; Calvin Motloung (JC) red c' -> ''
+    2002/03 Kaizer Chiefs x Moroka Swallows: 'Stanton Fredericks 16, Kabamba Musasa 26, 90, Patrick Mabedi 85pen; Samuel Ngobeni 9, Gary McNab 52; Lucas Sebona (S) re' -> ''
+    2002/03 Mamelodi Sundowns x Bush Bucks: 'Victor dos Santos 80, Hareaipha Simba Marumo 87; Wilfred Mugeyi 85pen: Marvin Klaasen (B) red card 40' -> 'Victor dos Santos 80, Hareaipha Simba Marumo 87; Wilfred Mugeyi 85pen:'
+    2002/03 Mamelodi Sundowns x Dynamos (África do Sul): 'Joel Seroba 89 Godfrey Sapula (M) red card 25' -> ''
+    2002/03 Manning Rangers x African Wanderers: 'Sipho Ndzuzo 82, Gilbert Mushangazhike 90; James Mothibi 16; Welcome Mazibuko (W) red card 66, Alton Meiring (R) red car' -> ''
+    2002/03 Manning Rangers x SuperSport United: 'Orlin Powell 76; Phil Evans 15, Cavann Sibeko 66; red card: Phil Evans (S) 65' -> ''
+    2002/03 Moroka Swallows x African Wanderers: 'Gavin Manuel 6, Sbongakonke Ndlovu 39; Mondli Ndlovu (AW) red card 34' -> ''
+    2002/03 Moroka Swallows x SuperSport United: 'Japhet Zwane 19, Lucas Sebona 27, 90; Phil Evans 31pen; Kaitano Tembo (SU) red card 44' -> ''
+    2002/03 Orlando Pirates x African Wanderers: 'Jimmy Kauleza 18, Hleza Mofedi 38; James Mothibi 11; red card: "Mbulelo Old John" Mabizela (O) 23' -> ''
+    2002/03 Orlando Pirates x Santos (África do Sul): 'Lesley Manyathela 12, 26, Gift  Leremi 90; red card: Jeremy Jansen (S)' -> ''
+    2002/03 Santos (África do Sul) x Black Leopards: 'Tyrone Arendse 29, Peter Kirstein 80; Sibusiso Dlamini 66; NB: Leopards went' -> ''
+    2002/03 Santos (África do Sul) x Dynamos (África do Sul): 'Thokozani Xaba 29; Joel Seroba 53; Isaac Moemba (D) red card 80' -> ''
+    2002/03 SuperSport United x Mamelodi Sundowns: 'Hareaipha Simba Marumo 14, Carlo Scott 82; Themba Mnguni (S) red card 45' -> ''
+    2003/04 AmaZulu x Black Leopards: 'Jackie Ledwaba 58, Emmanuel Ngobese 73; Mulondo Sikhwivhilu 33, 60, 78 pen; red card: Joseph Bwalya (Z) 78' -> ''
+    2003/04 AmaZulu x Cape Town Spurs: 'Jacky "Styles" Ledwaba 78; red card: Shane Poggenpoel (A) 67' -> ''
+    2003/04 AmaZulu x Kaizer Chiefs: 'Patrick Mayo 28, Sam Nzama 42og, Stanton Fredericks 62, Sibusiso Dlamini 89; red card: Isaac Mabotsa (K) 81' -> ''
+    2003/04 AmaZulu x Mamelodi Sundowns: 'Phumlani Mkhize 79pen; Daniel Mudau 5; red card: Daniel Mudau (M) 74' -> ''
+    2003/04 Black Leopards x Dynamos (África do Sul): 'Mulondo Sikhiwivhilu 42, Wonder Nhleko 44; Simphiwe Mbambo 24, Joel Seroba 57pen; red card: Japie Motale (L) 52' -> ''
+    2003/04 Black Leopards x Platinum Stars: 'Wonder Nhleko 34, 45, Kelvin Mushangazhike 59; Manqoba Mkhize 43, Dingane Masanabo 80, 86; red card: Michael Khaile (S) ' -> ''
+    2003/04 Cape Town Spurs x Orlando Pirates: 'Nathan Paulse 37; Benedict Vilakazi 76, 82, Patrick Thwala 90; red cards: Moeneeb Joseph (A) 21, Ashley Opperman (A) 68' -> ''
+    2003/04 Dynamos (África do Sul) x AmaZulu: 'Joel Seroba 66; Jackie Ledwaba 50; red card: Old Gypter Itoua (Z) 77' -> ''
+    2003/04 Dynamos (África do Sul) x Black Leopards: 'Mulondo Sikhwivhilu 75, Rudzani Ramudzuli 78; red card: Gerald Raphahlela (D) 54' -> ''
+    2003/04 Dynamos (África do Sul) x Orlando Pirates: "Lucas Tlhomelang 8, Sibusiso Mazibuko 74; red card: Helder 'Mano-Mano' Muianga  (D) 52" -> ''
+    2003/04 Golden Arrows x Orlando Pirates: 'Benedict Vilakazi 75, 84; red card: Lucky Sibeko (A)' -> ''
+    2003/04 Hellenic x AmaZulu: 'Masixole May 52pen, 74pen; red cards: Moses Malabela (Z) 22, Thabiso Gopane (H) 24' -> ''
+    2003/04 Hellenic x Dynamos (África do Sul): 'red card: Jose Macamo (D) 63' -> ''
+    2003/04 Hellenic x Mamelodi Sundowns: "Ernest 'Chirwali' Mtawali 41; red card: Craig Bianchi (M) 51" -> ''
+    2003/04 Hellenic x Moroka Swallows: 'Sipho Ndzudzo 45; Goodman Mazibuko 17; red card: Masixolele May (H) 74' -> ''
+    2003/04 Jomo Cosmos x Cape Town Spurs: 'Wilfred Mugeyi 28; red card: Joseph Ngake (A) 48' -> ''
+    2003/04 Jomo Cosmos x Platinum Stars: "Manuel 'Tico-Tico' Bucuane 49; Edward Williams 46, Dingane Masanabo 59; red card: Morgan Gould (C) 16" -> ''
+    2003/04 Kaizer Chiefs x Black Leopards: 'Collins Mbesuma 16, Junior Khanye 23, Sbusiso Dlamini 34; Kelvin Mushangazike 27; red card: Japie Motale (L) 65' -> ''
+    2003/04 Kaizer Chiefs x Black Leopards: "John 'Shoes' Moshoeu 29, 38, 80, Sibusiso Dlamini 63, Arthur Zwane 88; red card: Ryan Hartslief (BL) 75" -> ''
+    2003/04 Mamelodi Sundowns x Platinum Stars: 'Manqoba Ngwenya 71; Surprise Moriri 90+1; red card: Adama Ouattarra (M) 84' -> ''
+    2003/04 Mamelodi Sundowns x Santos (África do Sul): 'Siaka Tiene 10, Rotson Kilambe 43; Sebastian Bax 57; red card: Siaka Tiene (M) 74' -> ''
+    2003/04 Manning Rangers x Cape Town Spurs: 'Karyn Jordan 25pen; Mulekelayi Kanku 13, Alfred Phiri 33; red cards: Bradley August (A) 28, Edson Minga (R) 48, Siyabong' -> ''
+    2003/04 Manning Rangers x Hellenic: 'Alton Meiring 27, Welcome Mazibuko 55; Russell Khuzwayo 52; red card: Dale Studinski (R) 30' -> ''
+    2003/04 Manning Rangers x Mamelodi Sundowns: "Lebohang Kukame 76pen, Paul O'Neil 83; Tumelo Mofokeng  61, Sashi Chalwe 63; red card: Liswa Nduti (R) 67" -> ''
+    2003/04 Moroka Swallows x Kaizer Chiefs: 'Collins Mbesuma 16, David Radebe 84; red card: Greg Etafia (S) 43;' -> ''
+    2003/04 Moroka Swallows x Manning Rangers: 'Lungisani Ndlela 4, 34, Dennis Lota 30; red card: Dale Studzinski (R) 90' -> ''
+    2003/04 Moroka Swallows x SuperSport United: 'Molefi Ntsoelengoe 4og, Peter Rabolele 40, Edzai Kasinauyo 84; red card: Shaun Permall (MS) 87' -> ''
+    2003/04 Orlando Pirates x Black Leopards: 'red card: Kelvin Mushangazike (BL) 75' -> ''
+    2003/04 Orlando Pirates x Cape Town Spurs: 'Edelbert Dinha 32; Joseph Ngake 45; red cards: Wilfred Mugeyi (A) 67, Papi Khomane (P) 82' -> ''
+    2003/04 Orlando Pirates x Dynamos (África do Sul): 'Bheka Phakathi 31, 60, Benedict Vilakazi 80, 83, 85; red card: Joel Seroba (D) 60' -> ''
+    2003/04 Orlando Pirates x Moroka Swallows: 'James Mothibi 78pen, Jimmy Kauleza 83; Samuel Ngobeni 19, Warren Lewis 42; red card: Albert Kometsi (S) 67' -> ''
+    2003/04 Platinum Stars x Cape Town Spurs: 'Wilfred Mugeyi 34, Shane Poggenpoel 76; red cards: Mangoba Mkhize (S) 66, Shane Poggenpoel (A) 84' -> ''
+    2003/04 Platinum Stars x Moroka Swallows: 'Alois Ngwerume 76; red card: Oscar Ntwagae (Stars) 68' -> ''
+    2003/04 Santos (África do Sul) x Black Leopards: 'Jean-Marc Ithier 42, Marawaan Bantam 89; Christopher Netshidzivhe 45pen; red card: Kamaal Sait (S) 45' -> ''
+    2003/04 SuperSport United x Cape Town Spurs: 'Tsholola Tshinyama 64; red card: Ashley Opperman (A) 88' -> ''
+    2003/04 SuperSport United x Kaizer Chiefs: 'Daniel Matsau 15, Tshweu Mokoro 21 Dennis Masina 37; red card: Nicholas Chazika (S) 71' -> 'Daniel Matsau 15, Tshweu Mokoro 21 Dennis Masina 37'
+    2003/04 Wits University x Golden Arrows: 'Benson Mhlongo 30, 67, Neil Winstanley 82; red card: Lucky Sibeko (A) 47' -> ''
+    2003/04 Wits University x Moroka Swallows: 'Sipho Mngomezulu 70; red card: Gert Schalkwyk (W) 16' -> ''
+    2004/05 Black Leopards x Golden Arrows: 'Mulundo Sikhwivhulu 22; Mabhuti Khanyeza 17; red card: Mabhuti Khanyeza (A) 88' -> ''
+    2004/05 Cape Town Spurs x Mamelodi Sundowns: 'Wilfred Mugeyi 89; Siaka Tienne 6; red card: Franklin Cale (A) 79' -> ''
+    2004/05 Cape Town Spurs x Platinum Stars: 'Mulekelayi Kanku 68; red card: Victor Dos Santos (S) 29' -> ''
+    2004/05 Golden Arrows x Wits University: 'Lesley Langa og 65; red card: Lucky Sibeko (A) 67' -> ''
+    2004/05 Jomo Cosmos x Kaizer Chiefs: 'Collins Mbesuma 7, Songwe Chalwe 25, Gerald Sibeko 40; red card: Russell Mwafulirwa (J) 73' -> ''
+    2004/05 Kaizer Chiefs x Manning Rangers: "Fabian McCarthy 32, 45+1, John 'Shoes' Moshoeu 55; red card: Thomas Sweswe (R) 22" -> ''
+    2004/05 Kaizer Chiefs x Moroka Swallows: 'Collins Mbesuma 47, 52; red card: Bhekithemba Ndlovu (M) 78' -> ''
+    2004/05 Kaizer Chiefs x Platinum Stars: 'John Moshoeu 35, Collins Mbesuma 66; Victor Dos Santos 86; red card: Stanley Kgatla (S) 53' -> ''
+    2004/05 Mamelodi Sundowns x Cape Town Spurs: 'Teboho Mokoena 37, Peter Ndlovu 46, Siaka Tiene 53, Bageta Dikilu 65og; red card: Franklyn Cale(A) 89' -> ''
+    2004/05 Mamelodi Sundowns x Jomo Cosmos: 'Siaka Tiene 5, Vuyo Mere 80; red card: Mokete Tsotetsi (C) 67' -> ''
+    2004/05 Mamelodi Sundowns x Moroka Swallows: 'Peter Ndlovu 64; Edzai Kasinauyo 10; red card: Rufus Mokoti (Sw) 50' -> ''
+    2004/05 Manning Rangers x Bloemfontein Celtic: 'Phumlani Mhkize 90+1; red card: Solly Nketle (C) 50' -> ''
+    2004/05 Moroka Swallows x SuperSport United: 'red card: Ashley Opperman (M) 35' -> ''
+    2004/05 Orlando Pirates x Bush Bucks: 'Sibusiso Dabi 12og; Manelisi Gcomoshe 86; red card: Thabang Molefe (P) 79' -> ''
+    2004/05 Orlando Pirates x Dynamos (África do Sul): 'Phumudzo Manenzhe 33, 51, Lucky Lekgwathi 81; Sandile Ndlovu 6; red card: Edelbert Dinha (P)' -> ''
+    2004/05 Orlando Pirates x Jomo Cosmos: 'Gift Leremi 51; red card: James Mothibi (P) 37' -> ''
+    2004/05 Platinum Stars x Golden Arrows: 'Koketso Mmotong 9, Francis Kombe 84; Siphesihle Ngobese 34; red card: Papi Zothwane (A) 76' -> ''
+    2004/05 Platinum Stars x SuperSport United: 'Mandla Zwane 25; red card: Peter Khoabane (SU) 75' -> ''
+    2004/05 Santos (África do Sul) x Black Leopards: 'Mxolisi Mchunu 49; Duncan Lechesa 19, Richard Lishivha 37, Mulondo Sikwivhilu 82; red card: Lebohang Kukame (S) 87' -> ''
+    2004/05 SuperSport United x Cape Town Spurs: 'red card: Moeneeb Josephs (A) 22' -> ''
+    2004/05 SuperSport United x Jomo Cosmos: 'Richard Rantjie 77; Mark Haskins 42; red cards: Morgan Gould (C) 45, Christopher Katongo (C) 79' -> ''
+    2004/05 SuperSport United x Moroka Swallows: 'Dikgang Mabalane 1, Ricardo Katza 90; Dennis Lota 31, Lungisani Ndlela 79; red card: Bhekithemba Ndlovu (M) 35' -> ''
+    2004/05 SuperSport United x Wits University: 'red card: Charles Yohane (W) 77' -> ''
+    2004/05 Wits University x Jomo Cosmos: "red card: Etiene Bito'o (W) 20" -> ''
+    2005/06 Black Leopards x Jomo Cosmos: 'Gert Lewele 44]                                  time due to light failure' -> 'Gert Lewele 44'
+    2005/06 Free State Stars x Dynamos (África do Sul): 'Sifiso Vilakazi 3]                               half due to bad weather' -> 'Sifiso Vilakazi 3'
+    2006/07 Wits University x Bloemfontein Celtic: 'Essau Mtsweni 5, Abrahm Raselemane 13;          due to rain and threat of Moses Spandeel 14]                            ' -> 'Essau Mtsweni 5, Abrahm Raselemane 13;'
+    2009/10 Kaizer Chiefs x Mpumalanga Black Aces: 'Mandla Masango 12]                                    due to rain' -> 'Mandla Masango 12'
+    2009/10 Mamelodi Sundowns x Moroka Swallows: 'Siyabonga Nomvethe 9, Phaladi Vincent Kobola 31]      due to floodlight failure' -> 'Siyabonga Nomvethe 9, Phaladi Vincent Kobola 31'
+  -- data (40)
+    1992 Bloemfontein Celtic x Dangerous Darkies r rsssf:zaf92:173: '1992-04-05' -> ''
+    1992 Bush Bucks x Free State Stars r rsssf:zaf92:221: '1992-04-26' -> ''
+    1992 Bush Bucks x Manning Rangers r rsssf:zaf92:71: '1992-02-23' -> ''
+    1992 Dynamos (África do Sul) x Moroka Swallows r rsssf:zaf92:217: '1992-04-26' -> ''
+    1992 Free State Stars x Dangerous Darkies r rsssf:zaf92:237: '1992-05-01' -> ''
+    1992 Highlands Park (1990) x Orlando Pirates r rsssf:zaf92:218: '1992-04-26' -> ''
+    1992 Jomo Cosmos x Cape Town Spurs r rsssf:zaf92:219: '1992-04-26' -> ''
+    1992 Kaizer Chiefs x Dangerous Darkies r rsssf:zaf92:220: '1992-04-26' -> ''
+    1992 Wits University x Vaal Reef Stars r rsssf:zaf92:122: '1992-03-15' -> ''
+    1993 AmaZulu x Kaizer Chiefs r1 rsssf:zaf93:61: '1993-02-07' -> ''
+    1993 Cape Town Spurs x Vaal Professionals r9 rsssf:zaf93:183: '1993-05-02' -> ''
+    1993 Chatsworth Rangers x D'Alberton Callies r1 rsssf:zaf93:63: '1993-02-07' -> ''
+    1993 D'Alberton Callies x Hellenic r9 rsssf:zaf93:184: '1993-05-02' -> ''
+    1993 D'Alberton Callies x Kaizer Chiefs r5 rsssf:zaf93:125: '1993-03-20' -> ''
+    1993 Hellenic x Cape Town Spurs r2 rsssf:zaf93:79: '1993-02-21' -> ''
+    1993 Jomo Cosmos x Bloemfontein Celtic r1 rsssf:zaf93:62: '1993-02-07' -> ''
+    1993 Jomo Cosmos x Cape Town Spurs r4 rsssf:zaf93:109: '1993-03-14' -> ''
+    1993 Mamelodi Sundowns x Hellenic r3 rsssf:zaf93:96: '1993-03-08' -> ''
+    1993 Moroka Swallows x Free State Stars r9 rsssf:zaf93:185: '1993-05-02' -> ''
+    1993 Moroka Swallows x Santos (África do Sul) r15 rsssf:zaf93:278: '1993-06-13' -> ''
+    1993 Mpumalanga Black Aces x Kaizer Chiefs r9 rsssf:zaf93:187: '1993-05-02' -> ''
+    1993 Mpumalanga Black Aces x Moroka Swallows r4 rsssf:zaf93:110: '1993-03-14' -> ''
+    1993 Mpumalanga Black Aces x Welkom Eagles r13 rsssf:zaf93:247: '1993-05-30' -> ''
+    1993 Orlando Pirates x Bloemfontein Celtic r3 rsssf:zaf93:95: '1993-03-08' -> ''
+    1993 Orlando Pirates x Dynamos (África do Sul) r9 rsssf:zaf93:186: '1993-05-02' -> ''
+    1993 Santos (África do Sul) x Jomo Cosmos r5 rsssf:zaf93:126: '1993-03-20' -> ''
+    1993 Santos (África do Sul) x Vaal Professionals r11 rsssf:zaf93:215: '1993-05-16' -> ''
+    1993 Vaal Professionals x Mamelodi Sundowns r4 rsssf:zaf93:111: '1993-03-14' -> ''
+    1993 Vaal Professionals x Welkom Eagles r18 rsssf:zaf93:324: '1993-07-04' -> ''
+    1993 Welkom Eagles x Cape Town Spurs r6 rsssf:zaf93:142: '1993-03-28' -> ''
+    1993 Wits University x Kaizer Chiefs r7 rsssf:zaf93:158: '1993-04-04' -> ''
+    1993 Wits University x Mpumalanga Black Aces r11 rsssf:zaf93:216: '1993-05-16' -> ''
+    2000/01 Bloemfontein Celtic x Cape Town Spurs r11 rsssf:zaf01:196: '2000-11-15' -> ''
+    2000/01 Golden Arrows x Moroka Swallows r11 rsssf:zaf01:197: '2000-11-15' -> ''
+    2000/01 Santos (África do Sul) x Free State Stars r11 rsssf:zaf01:194: '2000-11-15' -> ''
+    2000/01 Wits University x African Wanderers r11 rsssf:zaf01:195: '2000-11-15' -> ''
+    2006/07 Cape Town Spurs x Kaizer Chiefs r rsssf:zaf07:102: '2006-09-16' -> '2006-09-17'
+    2006/07 Jomo Cosmos x Bloemfontein Celtic r4 rsssf:zaf07:97: '2006-09-16' -> '2006-09-17'
+    2006/07 Platinum Stars x Santos (África do Sul) r rsssf:zaf07:99: '2006-09-16' -> '2006-09-17'
+    2006/07 Thanda Royal Zulu x Moroka Swallows r rsssf:zaf07:96: '2006-09-16' -> '2006-09-17'
+  -- obs (25)
+    1998/99 1998-10-24 AmaZulu x Santos (África do Sul): 'replayed Nov 4]' -> ''
+    1998/99 1998-10-24 Moroka Swallows x Jomo Cosmos: "abandoned at 0-2 in 78' due to lightning;" -> "abandoned at 0-2 in 78' due to lightning; replayed Nov 4"
+    2000/01 2001-04-11 Kaizer Chiefs x Orlando Pirates: "abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 33' following a stadium" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 33' following a stadium disaster in which 43 people were killed"
+    2005/06 2005-12-07 Black Leopards x Jomo Cosmos: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half time due to light failure'
+    2005/06 2005-11-26 Free State Stars x Dynamos (África do Sul): 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 2nd' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 2nd half due to bad weather'
+    2006/07 2006-09-16 Maritzburg United x SuperSport United: 'abandonado ou suspenso; não vale na tabela; abandoned at half-time' -> 'abandonado ou suspenso; não vale na tabela; abandoned at half-time due to waterlogged pitch; replay Oct 28'
+    2006/07 2007-01-17 Orlando Pirates x Black Leopards: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 1st' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 1st half due to weather'
+    2006/07 2006-09-17 Thanda Royal Zulu x Moroka Swallows: 'replay Oct 28]' -> ''
+    2006/07 2006-10-20 Wits University x Bloemfontein Celtic: "abandonado ou suspenso; não vale na tabela; abandoned at 2-1 at 57'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 2-1 at 57' due to rain and threat of Moses Spandeel 14]                              lightning"
+    2008/09 2009-01-31 Platinum Stars x Golden Arrows: "abandonado ou suspenso; não vale na tabela; abandoned in 13' due" -> "abandonado ou suspenso; não vale na tabela; abandoned in 13' due to storm"
+    2008/09 2008-11-05 Platinum Stars x Santos (África do Sul): "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 25' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 25' due to light malfunction"
+    2009/10 2010-02-17 Kaizer Chiefs x Mpumalanga Black Aces: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 35'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 35' due to rain"
+    2009/10 2010-02-17 Mamelodi Sundowns x Moroka Swallows: "abandonado ou suspenso; não vale na tabela; abandoned at 0-2 in 35'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-2 in 35' due to floodlight failure"
+    2017/18 2017-12-06 AmaZulu x Bloemfontein Celtic: "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 15' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 15' due to unplayable pitch"
+    2017/18 2018-01-12 Cape Town Spurs x Platinum Stars: 'decidido fora de campo; awarded 0-3, originally 3-1; Ajax' -> 'decidido fora de campo; awarded 0-3, originally 3-1; Ajax fielded ineligible player (Tendai Ndoro)'
+    2017/18 2018-02-28 Cape Town Spurs x SuperSport United: 'decidido fora de campo; awarded 0-3, originally 2-0; Ajax' -> 'decidido fora de campo; awarded 0-3, originally 2-0; Ajax fielded ineligible player (Tendai Ndoro)'
+    2017/18 2018-01-12 Maritzburg United x Bloemfontein Celtic: 'fielded ineligible player (Tendai Ndoro)]' -> ''
+    2017/18 2018-02-04 Polokwane City x Cape Town Spurs: 'decidido fora de campo; awarded 3-0, originally 1-1; Ajax' -> 'decidido fora de campo; awarded 3-0, originally 1-1; Ajax fielded ineligible player (Tendai Ndoro)'
+    2017/18 2017-12-06 Wits University x Cape Town Spurs: 'to unplayable pitch]' -> ''
+    2018/19 2019-04-14 Bloemfontein Celtic x Cape Town City: "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 23'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 23' due to crowd trouble"
+    2018/19 2019-04-14 Golden Arrows x AmaZulu: 'due to crowd trouble]' -> ''
+    2021/22 2021-11-03 AmaZulu x Marumo Gallants: "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 9' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 9' due to colour clash kits"
+    2021/22 2021-11-03 Cape Town City x Chippa United: 'to colour clash kits]' -> ''
+    2024/25 2025-02-23 Royal AM x Kaizer Chiefs: 'jogo anulado; load shedding]; Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; a' -> 'jogo anulado; Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results annulled")'
+    2024/25 2025-02-23 SuperSport United x Golden Arrows: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to load shedding'
+  -- autores_mudaram (83)
+    2002/03 2002-09-08 African Wanderers 2-1 Black Leopards: saíram [] entraram [('Mduduzi Mdladla', '17'), ('Tholomuzzi Blose', '43'), ('Jaconia Cibi', '11')]
+    2002/03 2003-01-25 African Wanderers 2-1 Jomo Cosmos: saíram [] entraram [('Andrew Rabutla', '50'), ('Samuel Tabane', '59'), ('Russel Mwafurlirwa', '45')]
+    2002/03 2003-03-28 Black Leopards 3-0 Cape Town Spurs: saíram [] entraram [('Dingaan Masanabo', '49'), ('Dingaan Masanabo', '90'), ('Wonder Nhleko', '64')]
+    2002/03 2002-12-21 Black Leopards 1-2 Dynamos (África do Sul): saíram [] entraram [('Papi Gama', '76'), ('Joel Seroba', '67'), ('Kenneth Motshumi', '39')]
+    2002/03 2003-02-01 Black Leopards 1-0 Orlando Pirates: saíram [] entraram [('Christopher Netshidzivhe', '75')]
+    2002/03 2002-11-29 Cape Town Spurs 2-3 Black Leopards: saíram [] entraram [('Christopher Netshidzivhe', '11'), ('Jafta Mabosho', '88'), ('Sibusiso Dlamini', '47'), ('Nathan Paulse', '46'), ('Nathan Paulse', '58')]
+    2002/03 2003-01-15 Cape Town Spurs 1-0 Mamelodi Sundowns: saíram [] entraram [('Nathan Paulse', '16')]
+    2002/03 2003-02-26 Cape Town Spurs 1-3 Santos (África do Sul): saíram [] entraram [('Brent Carelse', '76'), ('Jean-Marc Ithier', '45'), ('Junaid Hartley', '43'), ('Tyron Arendse', '31')]
+    2002/03 2002-11-13 Dynamos (África do Sul) 2-1 Golden Arrows: saíram [] entraram [('Josam Ndou', '33'), ('Luke Jukulile Petros', '41'), ('Siyabonga Khanyile', '90')]
+    2002/03 2003-04-12 Dynamos (África do Sul) 0-1 Orlando Pirates: saíram [] entraram [('Jimmy Kauleza', '67')]
+    2002/03 2003-01-11 Golden Arrows 2-2 Black Leopards: saíram [] entraram [('Richard Lishivha', '25'), ('Sibusiso Dlamini', '20'), ('Siza Dlamini', '69'), ('Siza Dlamini', '73')]
+    2002/03 2002-09-21 Golden Arrows 2-1 Bush Bucks: saíram [] entraram [('Wilfred Mugeyi', '46'), ('Siyabonga Khanyile', '84'), ('Thulani Ndlovu', '80')]
+    2002/03 2002-12-04 Golden Arrows 1-2 Cape Town Spurs: saíram [] entraram [('Nhlanhla Mncube', '44'), ('Rowan Hendricks', '83'), ('Mabhuda Khanyeza', '52')]
+    2002/03 2003-03-05 Golden Arrows 2-1 Dynamos (África do Sul): saíram [] entraram [('Lucky Maleka', '35'), ('Effort Sithole', '9'), ('Mabhudi Khanyeza', '88')]
+    2002/03 2002-09-15 Jomo Cosmos 4-0 African Wanderers: saíram [] entraram [('Essau Kanyenda', '17'), ('Essau Kanyenda', '44'), ('Essau Kanyenda', '8'), ('Manuel Bucuane', '25')]
+    2002/03 2003-03-09 Jomo Cosmos 1-2 Manning Rangers: saíram [] entraram [('Essau Kanyenda', '62'), ('Regan Stuart', '55'), ('Sisa Nombe', '61')]
+    2002/03 2002-08-25 Jomo Cosmos 2-3 Santos (África do Sul): saíram [] entraram [('Essau Kanyenda', '46'), ('Sam Magalefa', '71'), ('David Notoane', '54'), ('Jean-Marc Ithier', '82'), ('Mxolisi Mchunu', '37')]
+    2002/03 2003-02-26 Kaizer Chiefs 4-2 Moroka Swallows: saíram [] entraram [('Kabamba Musasa', '26'), ('Kabamba Musasa', '90'), ('Patrick Mabedi', '85'), ('Stanton Fredericks', '16'), ('Gary McNab', '52'), ('Samuel Ngobeni', '9')]
+    2002/03 2002-10-09 Mamelodi Sundowns 0-1 Dynamos (África do Sul): saíram [] entraram [('Joel Seroba', '89')]
+    2002/03 2003-01-31 Manning Rangers 2-1 African Wanderers: saíram [] entraram [('James Mothibi', '16'), ('Gilbert Mushangazhike', '90'), ('Sipho Ndzuzo', '82')]
+    2002/03 2003-03-15 Manning Rangers 1-2 SuperSport United: saíram [] entraram [('Orlin Powell', '76'), ('Cavann Sibeko', '66'), ('Phil Evans', '15')]
+    2002/03 2002-08-25 Moroka Swallows 2-0 African Wanderers: saíram [] entraram [('Gavin Manuel', '6'), ('Sbongakonke Ndlovu', '39')]
+    2002/03 2003-02-02 Moroka Swallows 3-1 SuperSport United: saíram [] entraram [('Japhet Zwane', '19'), ('Lucas Sebona', '27'), ('Lucas Sebona', '90'), ('Phil Evans', '31')]
+    2002/03 2003-05-07 Orlando Pirates 2-1 African Wanderers: saíram [] entraram [('James Mothibi', '11'), ('Hleza Mofedi', '38'), ('Jimmy Kauleza', '18')]
+    2002/03 2003-03-19 Orlando Pirates 3-0 Santos (África do Sul): saíram [] entraram [('Gift Leremi', '90'), ('Lesley Manyathela', '12'), ('Lesley Manyathela', '26')]
+    2002/03 2003-01-03 Santos (África do Sul) 2-1 Black Leopards: saíram [] entraram [('Sibusiso Dlamini', '66'), ('Peter Kirstein', '80'), ('Tyrone Arendse', '29')]
+    2002/03 2002-10-27 Santos (África do Sul) 1-1 Dynamos (África do Sul): saíram [] entraram [('Joel Seroba', '53'), ('Thokozani Xaba', '29')]
+    2002/03 2002-12-22 SuperSport United 0-2 Mamelodi Sundowns: saíram [] entraram [('Carlo Scott', '82'), ('Hareaipha Simba Marumo', '14')]
+    2003/04 2003-10-26 AmaZulu 2-3 Black Leopards: saíram [] entraram [('Emmanuel Ngobese', '73'), ('Jackie Ledwaba', '58'), ('Mulondo Sikhwivhilu', '33'), ('Mulondo Sikhwivhilu', '60'), ('Mulondo Sikhwivhilu', '78')]
+    2003/04 2004-04-11 AmaZulu 1-0 Cape Town Spurs: saíram [] entraram [('Jacky "Styles" Ledwaba', '78')]
+    2003/04 2003-12-17 AmaZulu 0-4 Kaizer Chiefs: saíram [] entraram [('Patrick Mayo', '28'), ('Sam Nzama', '42'), ('Sibusiso Dlamini', '89'), ('Stanton Fredericks', '62')]
+    2003/04 2004-03-21 AmaZulu 1-1 Mamelodi Sundowns: saíram [] entraram [('Phumlani Mkhize', '79'), ('Daniel Mudau', '5')]
+    2003/04 2004-01-04 Black Leopards 2-2 Dynamos (África do Sul): saíram [] entraram [('Mulondo Sikhiwivhilu', '42'), ('Wonder Nhleko', '44'), ('Joel Seroba', '57'), ('Simphiwe Mbambo', '24')]
+    2003/04 2004-01-24 Black Leopards 3-3 Platinum Stars: saíram [] entraram [('Kelvin Mushangazhike', '59'), ('Wonder Nhleko', '34'), ('Wonder Nhleko', '45'), ('Dingane Masanabo', '80'), ('Dingane Masanabo', '86'), ('Manqoba Mkhize', '43')]
+    2003/04 2004-06-09 Cape Town Spurs 1-3 Orlando Pirates: saíram [] entraram [('Nathan Paulse', '37'), ('Benedict Vilakazi', '76'), ('Benedict Vilakazi', '82'), ('Patrick Thwala', '90')]
+    2003/04 2004-02-01 Dynamos (África do Sul) 1-1 AmaZulu: saíram [] entraram [('Jackie Ledwaba', '50'), ('Joel Seroba', '66')]
+    2003/04 2004-05-02 Dynamos (África do Sul) 0-2 Black Leopards: saíram [] entraram [('Mulondo Sikhwivhilu', '75'), ('Rudzani Ramudzuli', '78')]
+    2003/04 2003-09-20 Dynamos (África do Sul) 0-2 Orlando Pirates: saíram [] entraram [('Lucas Tlhomelang', '8'), ('Sibusiso Mazibuko', '74')]
+    2003/04 2003-11-30 Golden Arrows 0-2 Orlando Pirates: saíram [] entraram [('Benedict Vilakazi', '75'), ('Benedict Vilakazi', '84')]
+    2003/04 2004-04-25 Hellenic 2-0 AmaZulu: saíram [] entraram [('Masixole May', '52'), ('Masixole May', '74')]
+    2003/04 2003-12-21 Hellenic 1-0 Mamelodi Sundowns: saíram [] entraram [("Ernest 'Chirwali' Mtawali", '41')]
+    2003/04 2004-05-16 Hellenic 1-1 Moroka Swallows: saíram [] entraram [('Sipho Ndzudzo', '45'), ('Goodman Mazibuko', '17')]
+    2003/04 2004-02-18 Jomo Cosmos 0-1 Cape Town Spurs: saíram [] entraram [('Wilfred Mugeyi', '28')]
+    2003/04 2003-11-28 Jomo Cosmos 1-2 Platinum Stars: saíram [] entraram [("Manuel 'Tico-Tico' Bucuane", '49'), ('Dingane Masanabo', '59'), ('Edward Williams', '46')]
+    2003/04 2004-03-06 Kaizer Chiefs 3-1 Black Leopards: saíram [] entraram [('Kelvin Mushangazike', '27'), ('Collins Mbesuma', '16'), ('Junior Khanye', '23'), ('Sbusiso Dlamini', '34')]
+    2003/04 2003-09-09 Kaizer Chiefs 5-0 Black Leopards: saíram [] entraram [('Arthur Zwane', '88'), ("John 'Shoes' Moshoeu", '29'), ("John 'Shoes' Moshoeu", '38'), ("John 'Shoes' Moshoeu", '80'), ('Sibusiso Dlamini', '63')]
+    2003/04 2003-09-10 Mamelodi Sundowns 1-1 Platinum Stars: saíram [] entraram [('Manqoba Ngwenya', '71'), ('Surprise Moriri', '90')]
+    2003/04 2004-03-14 Mamelodi Sundowns 2-1 Santos (África do Sul): saíram [] entraram [('Rotson Kilambe', '43'), ('Siaka Tiene', '10'), ('Sebastian Bax', '57')]
+    2003/04 2004-04-07 Manning Rangers 1-2 Cape Town Spurs: saíram [] entraram [('Alfred Phiri', '33'), ('Mulekelayi Kanku', '13'), ('Karyn Jordan', '25')]
+    2003/04 2003-09-06 Manning Rangers 2-1 Hellenic: saíram [] entraram [('Russell Khuzwayo', '52'), ('Alton Meiring', '27'), ('Welcome Mazibuko', '55')]
+    2003/04 2004-01-03 Manning Rangers 2-2 Mamelodi Sundowns: saíram [] entraram [('Sashi Chalwe', '63'), ('Tumelo Mofokeng', '61'), ('Lebohang Kukame', '76'), ("Paul O'Neil", '83')]
+    2003/04 2004-05-29 Moroka Swallows 0-2 Kaizer Chiefs: saíram [] entraram [('Collins Mbesuma', '16'), ('David Radebe', '84')]
+    2003/04 2004-02-07 Moroka Swallows 3-0 Manning Rangers: saíram [] entraram [('Dennis Lota', '30'), ('Lungisani Ndlela', '34'), ('Lungisani Ndlela', '4')]
+    2003/04 2003-09-14 Moroka Swallows 3-0 SuperSport United: saíram [] entraram [('Edzai Kasinauyo', '84'), ('Molefi Ntsoelengoe', '4'), ('Peter Rabolele', '40')]
+    2003/04 2003-12-07 Orlando Pirates 1-1 Cape Town Spurs: saíram [] entraram [('Joseph Ngake', '45'), ('Edelbert Dinha', '32')]
+    2003/04 2004-02-07 Orlando Pirates 5-0 Dynamos (África do Sul): saíram [] entraram [('Benedict Vilakazi', '80'), ('Benedict Vilakazi', '83'), ('Benedict Vilakazi', '85'), ('Bheka Phakathi', '31'), ('Bheka Phakathi', '60')]
+    2003/04 2004-01-10 Orlando Pirates 2-2 Moroka Swallows: saíram [] entraram [('Samuel Ngobeni', '19'), ('Warren Lewis', '42'), ('James Mothibi', '78'), ('Jimmy Kauleza', '83')]
+    2003/04 2004-03-21 Platinum Stars 0-2 Cape Town Spurs: saíram [] entraram [('Shane Poggenpoel', '76'), ('Wilfred Mugeyi', '34')]
+    2003/04 2003-10-12 Platinum Stars 0-1 Moroka Swallows: saíram [] entraram [('Alois Ngwerume', '76')]
+    2003/04 2003-09-21 Santos (África do Sul) 2-1 Black Leopards: saíram [] entraram [('Christopher Netshidzivhe', '45'), ('Jean-Marc Ithier', '42'), ('Marawaan Bantam', '89')]
+    2003/04 2003-10-26 SuperSport United 0-1 Cape Town Spurs: saíram [] entraram [('Tsholola Tshinyama', '64')]
+    2003/04 2003-09-24 Wits University 3-0 Golden Arrows: saíram [] entraram [('Benson Mhlongo', '30'), ('Benson Mhlongo', '67'), ('Neil Winstanley', '82')]
+    2003/04 2003-08-22 Wits University 1-0 Moroka Swallows: saíram [] entraram [('Sipho Mngomezulu', '70')]
+    2004/05 2005-04-09 Black Leopards 1-1 Golden Arrows: saíram [] entraram [('Mulundo Sikhwivhulu', '22'), ('Mabhuti Khanyeza', '17')]
+    2004/05 2005-05-22 Cape Town Spurs 1-1 Mamelodi Sundowns: saíram [] entraram [('Wilfred Mugeyi', '89'), ('Siaka Tienne', '6')]
+    2004/05 2004-09-25 Cape Town Spurs 1-0 Platinum Stars: saíram [] entraram [('Mulekelayi Kanku', '68')]
+    2004/05 2004-09-26 Golden Arrows 0-1 Wits University: saíram [] entraram [('Lesley Langa', '65')]
+    2004/05 2005-01-26 Jomo Cosmos 0-3 Kaizer Chiefs: saíram [] entraram [('Collins Mbesuma', '7'), ('Gerald Sibeko', '40'), ('Songwe Chalwe', '25')]
+    2004/05 2004-08-28 Kaizer Chiefs 3-0 Manning Rangers: saíram [] entraram [('Fabian McCarthy', '32'), ('Fabian McCarthy', '45'), ("John 'Shoes' Moshoeu", '55')]
+    2004/05 2005-05-07 Kaizer Chiefs 2-0 Moroka Swallows: saíram [] entraram [('Collins Mbesuma', '47'), ('Collins Mbesuma', '52')]
+    2004/05 2004-09-11 Kaizer Chiefs 2-1 Platinum Stars: saíram [] entraram [('Collins Mbesuma', '66'), ('John Moshoeu', '35'), ('Victor Dos Santos', '86')]
+    2004/05 2005-01-15 Mamelodi Sundowns 4-0 Cape Town Spurs: saíram [] entraram [('Bageta Dikilu', '65'), ('Peter Ndlovu', '46'), ('Siaka Tiene', '53'), ('Teboho Mokoena', '37')]
+    2004/05 2005-04-10 Mamelodi Sundowns 2-0 Jomo Cosmos: saíram [] entraram [('Siaka Tiene', '5'), ('Vuyo Mere', '80')]
+    2004/05 2004-08-29 Mamelodi Sundowns 1-1 Moroka Swallows: saíram [] entraram [('Peter Ndlovu', '64'), ('Edzai Kasinauyo', '10')]
+    2004/05 2005-02-12 Manning Rangers 1-0 Bloemfontein Celtic: saíram [] entraram [('Phumlani Mhkize', '90')]
+    2004/05 2005-05-22 Orlando Pirates 1-1 Bush Bucks: saíram [] entraram [('Manelisi Gcomoshe', '86'), ('Sibusiso Dabi', '12')]
+    2004/05 2005-03-06 Orlando Pirates 3-1 Dynamos (África do Sul): saíram [] entraram [('Sandile Ndlovu', '6'), ('Lucky Lekgwathi', '81'), ('Phumudzo Manenzhe', '33'), ('Phumudzo Manenzhe', '51')]
+    2004/05 2004-08-06 Orlando Pirates 1-0 Jomo Cosmos: saíram [] entraram [('Gift Leremi', '51')]
+    2004/05 2004-10-30 Platinum Stars 2-1 Golden Arrows: saíram [] entraram [('Siphesihle Ngobese', '34'), ('Francis Kombe', '84'), ('Koketso Mmotong', '9')]
+    2004/05 2005-05-24 Platinum Stars 0-1 SuperSport United: saíram [] entraram [('Mandla Zwane', '25')]
+    2004/05 2004-10-03 Santos (África do Sul) 1-3 Black Leopards: saíram [] entraram [('Duncan Lechesa', '19'), ('Mulondo Sikwivhilu', '82'), ('Richard Lishivha', '37'), ('Mxolisi Mchunu', '49')]
+    2004/05 2004-11-10 SuperSport United 1-1 Jomo Cosmos: saíram [] entraram [('Mark Haskins', '42'), ('Richard Rantjie', '77')]
+    2004/05 2004-11-03 SuperSport United 2-2 Moroka Swallows: saíram [] entraram [('Dennis Lota', '31'), ('Lungisani Ndlela', '79'), ('Dikgang Mabalane', '1'), ('Ricardo Katza', '90')]
+== autores (linhas do gols.csv): fd 4721 / 773 4696 / atual 4924
+== autores suspeitos de lixo: 773 0 / atual 0 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Jomo Cosmos: Jomo Cosmos 2-1 Mother City (Fase única r14 ) | Mother City 1-2 Jomo Cosmos (Fase única r31 )
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Mother City: Jomo Cosmos 2-1 Mother City (Fase única r14 ) | Mother City 1-2 Jomo Cosmos (Fase única r31 )
+    2 jogos no mesmo dia: 2000/01 2000-10-01 Tembisa Classic: Orlando Pirates 1-2 Tembisa Classic (Fase única r4 ) | Tembisa Classic 0-0 Jomo Cosmos (Fase única r10 )
+    2 jogos no mesmo dia: 2003/04 2004-03-21 Mamelodi Sundowns: Mamelodi Sundowns 0-2 Kaizer Chiefs (Fase única r ) | AmaZulu 1-1 Mamelodi Sundowns (Fase única r )
+    total clube com 2 jogos no mesmo dia: 4

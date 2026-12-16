@@ -1,0 +1,163 @@
+######## tun-1: edições fd 109 / 773 109 / atual 109; jogos 8092 / 8322 / 8322
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1907: sem_data: 2 -> 0 -> 1; anos: {} -> {'1907': 2} -> {'1907': 1}
+  1931/32: sem_data: 2 -> 0 -> 0; anos: {} -> {'1932': 2} -> {'1932': 2}
+  1938/39: sem_data: 2 -> 0 -> 0; anos: {} -> {'1939': 2} -> {'1939': 2}
+  1962/63: jogos: 0 -> 132 -> 132; gols: 0 -> 360 -> 360; sem_data: 0 -> 132 -> 132; 3o: 'Avenir Musulman' -> 'AS Marsa' -> 'AS Marsa'
+  1986/87: jogos: 0 -> 98 -> 98; gols: 0 -> 195 -> 195; anos: {} -> {'1986': 7, '1987': 91} -> {'1987': 98}
+  1996/97: sem_data: 91 -> 89 -> 89; anos: {'1997': 91} -> {'1996': 2, '1997': 91} -> {'1996': 2, '1997': 91}
+  2001/02: fora: 90 -> 0 -> 0; anos: {'2001': 41, '2002': 19, '2003': 72} -> {'2001': 59, '2002': 73} -> {'2001': 59, '2002': 73}
+  2007/08: fora: 106 -> 0 -> 0; dia2: 6 -> 0 -> 0; anos: {'2007': 79, '2008': 7, '2009': 100} -> {'2007': 104, '2008': 82} -> {'2007': 104, '2008': 82}
+  2010/11: fora: 112 -> 0 -> 0; autores: 376 -> 385 -> 382; anos: {'2010': 69, '2011': 22, '2012': 91} -> {'2010': 111, '2011': 71} -> {'2010': 90, '2011': 92}
+  2011/12: fora: 232 -> 0 -> 0; anos: {'2011': 7, '2012': 16, '2013': 217} -> {'2011': 46, '2012': 194} -> {'2011': 46, '2012': 194}
+  2012/13: fora: 74 -> 0 -> 0; anos: {'2012': 28, '2013': 56, '2014': 46} -> {'2012': 56, '2013': 74} -> {'2012': 56, '2013': 74}
+  2018/19: fora: 105 -> 0 -> 0; anos: {'2018': 76, '2019': 5, '2020': 101} -> {'2018': 84, '2019': 98} -> {'2018': 84, '2019': 98}
+  2019/20: fora: 140 -> 0 -> 0; dia2: 0 -> 2 -> 0; anos: {'2019': 27, '2020': 21, '2021': 134} -> {'2019': 147, '2020': 35} -> {'2019': 84, '2020': 98}
+  2020/21: fora: 154 -> 0 -> 0; anos: {'2020': 27, '2021': 6, '2022': 149} -> {'2020': 32, '2021': 150} -> {'2020': 32, '2021': 150}
+  2021/22: dia2: 2 -> 0 -> 0
+  2022/23: fora: 166 -> 0 -> 0; anos: {'2022': 31, '2023': 8, '2024': 159} -> {'2022': 54, '2023': 144} -> {'2022': 54, '2023': 144}
+  2023/24: dia2: 2 -> 0 -> 0
+  2024/25: fora: 137 -> 0 -> 0; anos: {'2024': 241} -> {'2024': 104, '2025': 137} -> {'2024': 104, '2025': 137}
+  temporadas com mudança, por campo: {'sem_data': 5, 'anos': 15, 'jogos': 2, 'gols': 2, '3o': 1, 'fora': 10, 'dia2': 4, 'autores': 1}
+== jogo a jogo 773deb0b -> atual: {'data': 92, 'obs': 33, 'gols_texto': 6, 'autores_todos_sairam': 1}
+  -- data (92)
+    1907 Racing Club de Tunis x Stade Maritime de Bizerte r rsssf:tun1907:32: '1907-06-09' -> ''
+    1986/87 CO Transports x AS Marsa r26 rsssf:tun87:157: '1986-07-04' -> '1987-07-04'
+    1986/87 CS Hammam-Lif x CS Sfaxien r26 rsssf:tun87:159: '1986-07-04' -> '1987-07-04'
+    1986/87 Club Africain x US Monastir r26 rsssf:tun87:156: '1986-07-04' -> '1987-07-04'
+    1986/87 Océan Club de Kerkennah x Espérance de Tunis r26 rsssf:tun87:160: '1986-07-04' -> '1987-07-04'
+    1986/87 Olympique Béja x JS Kairouan r26 rsssf:tun87:161: '1986-07-04' -> '1987-07-04'
+    1986/87 Sfax Railways Sports x CA Bizertin r26 rsssf:tun87:162: '1986-07-04' -> '1987-07-04'
+    1986/87 Étoile du Sahel x Stade Tunisien r26 rsssf:tun87:158: '1986-07-04' -> '1987-07-04'
+    2010/11 AS Gabès x CA Bizertin r25 rsssf:tun2011:484: '2010-07-06' -> '2011-07-06'
+    2010/11 AS Marsa x Espérance de Tunis r25 rsssf:tun2011:487: '2010-07-06' -> '2011-07-06'
+    2010/11 CA Bizertin x CS Hammam-Lif r24 rsssf:tun2011:469: '2010-07-03' -> '2011-07-03'
+    2010/11 CA Bizertin x JS Kairouan r26 rsssf:tun2011:503: '2010-07-10' -> '2011-07-10'
+    2010/11 CS Hammam-Lif x CS Sfaxien r25 rsssf:tun2011:492: '2010-07-06' -> '2011-07-06'
+    2010/11 CS Sfaxien x JS Kairouan r24 rsssf:tun2011:480: '2010-07-03' -> '2011-07-03'
+    2010/11 CS Sfaxien x Étoile du Sahel r26 rsssf:tun2011:505: '2010-07-10' -> '2011-07-10'
+    2010/11 Club Africain x EGS Gafsa r25 rsssf:tun2011:490: '2010-07-06' -> '2011-07-06'
+    2010/11 EGS Gafsa x AS Marsa r26 rsssf:tun2011:508: '2010-07-10' -> '2011-07-10'
+    2010/11 EGS Gafsa x Olympique Béja r24 rsssf:tun2011:474: '2010-07-03' -> '2011-07-03'
+    2010/11 ES Hammam-Sousse x AS Gabès r26 rsssf:tun2011:509: '2010-07-10' -> '2011-07-10'
+    2010/11 ES Hammam-Sousse x AS Marsa r24 rsssf:tun2011:472: '2010-07-03' -> '2011-07-03'
+    2010/11 ES Zarzis x Club Africain r26 rsssf:tun2011:511: '2010-07-10' -> '2011-07-10'
+    2010/11 ES Zarzis x Étoile du Sahel r24 rsssf:tun2011:478: '2010-07-03' -> '2011-07-03'
+    2010/11 Espérance de Tunis x AS Gabès r24 rsssf:tun2011:476: '2010-07-03' -> '2011-07-03'
+    2010/11 Espérance de Tunis x CS Hammam-Lif r26 rsssf:tun2011:512: '2010-07-10' -> '2011-07-10'
+    2010/11 JS Kairouan x ES Zarzis r25 rsssf:tun2011:496: '2010-07-06' -> '2011-07-06'
+    2010/11 Olympique Béja x ES Hammam-Sousse r25 rsssf:tun2011:498: '2010-07-06' -> '2011-07-06'
+    2010/11 Stade Tunisien x Club Africain r24 rsssf:tun2011:470: '2010-07-03' -> '2011-07-03'
+    2010/11 Stade Tunisien x Olympique Béja r26 rsssf:tun2011:514: '2010-07-10' -> '2011-07-10'
+    2010/11 Étoile du Sahel x Stade Tunisien r25 rsssf:tun2011:494: '2010-07-06' -> '2011-07-06'
+    2019/20 AS Solimane x Club Africain r23 rsssf:tun2020:327: '2019-08-30' -> '2020-08-30'
+    2019/20 AS Solimane x US Ben Guerdane r19 rsssf:tun2020:279: '2019-08-11' -> '2020-08-11'
+    2019/20 AS Solimane x US Monastir r25 rsssf:tun2020:345: '2019-09-10' -> '2020-09-10'
+    2019/20 AS Solimane x Étoile du Sahel r21 rsssf:tun2020:301: '2019-08-22' -> '2020-08-22'
+    2019/20 CA Bizertin x Club Africain r21 rsssf:tun2020:302: '2019-08-22' -> '2020-08-22'
+    2019/20 CA Bizertin x JS Kairouan r25 rsssf:tun2020:346: '2019-09-10' -> '2020-09-10'
+    2019/20 CA Bizertin x US Monastir r23 rsssf:tun2020:323: '2019-08-29' -> '2020-08-29'
+    2019/20 CA Bizertin x Étoile du Sahel r19 rsssf:tun2020:282: '2019-08-12' -> '2020-08-12'
+    2019/20 CS Chebba x AS Solimane r24 rsssf:tun2020:341: '2019-09-07' -> '2020-09-07'
+    2019/20 CS Chebba x CA Bizertin r22 rsssf:tun2020:315: '2019-08-26' -> '2020-08-26'
+    2019/20 CS Chebba x CS Sfaxien r26 rsssf:tun2020:354: '2019-09-13' -> '2020-09-13'
+    2019/20 CS Chebba x JS Kairouan r20 rsssf:tun2020:293: '2019-08-16' -> '2020-08-16'
+    2019/20 CS Chebba x US Monastir r18 rsssf:tun2020:270: '2019-08-08' -> '2020-08-08'
+    2019/20 CS Hammam-Lif x AS Solimane r18 rsssf:tun2020:271: '2019-08-08' -> '2020-08-08'
+    2019/20 CS Hammam-Lif x CS Sfaxien r22 rsssf:tun2020:312: '2019-08-25' -> '2020-08-25'
+    2019/20 CS Hammam-Lif x Stade Tunisien r26 rsssf:tun2020:355: '2019-09-13' -> '2020-09-13'
+    2019/20 CS Hammam-Lif x US Ben Guerdane r20 rsssf:tun2020:290: '2019-08-15' -> '2020-08-15'
+    2019/20 CS Hammam-Lif x Étoile du Sahel r24 rsssf:tun2020:334: '2019-09-05' -> '2020-09-05'
+    2019/20 CS Sfaxien x AS Solimane r20 rsssf:tun2020:294: '2019-08-16' -> '2020-08-16'
+    2019/20 CS Sfaxien x CA Bizertin r18 rsssf:tun2020:273: '2019-08-09' -> '2020-08-09'
+    2019/20 CS Sfaxien x Club Africain r25 rsssf:tun2020:347: '2019-09-10' -> '2020-09-10'
+    2019/20 CS Sfaxien x Étoile du Sahel r23 rsssf:tun2020:328: '2019-08-30' -> '2020-08-30'
+    2019/20 Club Africain x ES Métlaoui r18 rsssf:tun2020:275: '2019-08-09' -> '2020-08-09'
+    2019/20 Club Africain x Espérance de Tunis r22 rsssf:tun2020:318: '2019-08-26' -> '2020-08-26'
+    2019/20 Club Africain x US Ben Guerdane r24 rsssf:tun2020:337: '2019-09-05' -> '2020-09-05'
+    2019/20 Club Africain x US Tataouine r20 rsssf:tun2020:296: '2019-08-16' -> '2020-08-16'
+    2019/20 Club Africain x Étoile du Sahel r26 rsssf:tun2020:359: '2019-09-13' -> '2020-09-13'
+    2019/20 ES Métlaoui x AS Solimane r26 rsssf:tun2020:356: '2019-09-13' -> '2020-09-13'
+    2019/20 ES Métlaoui x CA Bizertin r24 rsssf:tun2020:335: '2019-09-05' -> '2020-09-05'
+    2019/20 ES Métlaoui x CS Chebba r19 rsssf:tun2020:283: '2019-08-12' -> '2020-08-12'
+    2019/20 ES Métlaoui x CS Hammam-Lif r21 rsssf:tun2020:303: '2019-08-22' -> '2020-08-22'
+    2019/20 ES Métlaoui x JS Kairouan r22 rsssf:tun2020:316: '2019-08-26' -> '2020-08-26'
+    2019/20 Espérance de Tunis x CS Chebba r23 rsssf:tun2020:330: '2019-08-30' -> '2020-08-30'
+    2019/20 Espérance de Tunis x CS Sfaxien r19 rsssf:tun2020:286: '2019-08-12' -> '2020-08-12'
+    2019/20 Espérance de Tunis x ES Métlaoui r25 rsssf:tun2020:348: '2019-09-10' -> '2020-09-10'
+    2019/20 Espérance de Tunis x Stade Tunisien r21 rsssf:tun2020:305: '2019-08-22' -> '2020-08-22'
+    2019/20 JS Kairouan x CS Hammam-Lif r23 rsssf:tun2020:324: '2019-08-29' -> '2020-08-29'
+    2019/20 JS Kairouan x Club Africain r19 rsssf:tun2020:284: '2019-08-12' -> '2020-08-12'
+    2019/20 JS Kairouan x Espérance de Tunis r26 rsssf:tun2020:357: '2019-09-13' -> '2020-09-13'
+    2019/20 JS Kairouan x US Monastir r21 rsssf:tun2020:307: '2019-08-23' -> '2020-08-23'
+    2019/20 JS Kairouan x US Tataouine r24 rsssf:tun2020:336: '2019-09-05' -> '2020-09-05'
+    2019/20 Stade Tunisien x AS Solimane r22 rsssf:tun2020:317: '2019-08-26' -> '2020-08-26'
+    2019/20 Stade Tunisien x CA Bizertin r20 rsssf:tun2020:295: '2019-08-16' -> '2020-08-16'
+    2019/20 Stade Tunisien x CS Sfaxien r24 rsssf:tun2020:339: '2019-09-06' -> '2020-09-06'
+    2019/20 Stade Tunisien x JS Kairouan r18 rsssf:tun2020:268: '2019-08-08' -> '2020-08-08'
+    2019/20 US Ben Guerdane x CS Chebba r25 rsssf:tun2020:350: '2019-09-10' -> '2020-09-10'
+    2019/20 US Ben Guerdane x CS Sfaxien r21 rsssf:tun2020:304: '2019-08-22' -> '2020-08-22'
+    2019/20 US Ben Guerdane x Espérance de Tunis r18 rsssf:tun2020:269: '2019-08-08' -> '2020-08-08'
+    2019/20 US Ben Guerdane x Stade Tunisien r23 rsssf:tun2020:329: '2019-08-30' -> '2020-08-30'
+    2019/20 US Monastir x CS Hammam-Lif r19 rsssf:tun2020:280: '2019-08-11' -> '2020-08-11'
+    2019/20 US Monastir x ES Métlaoui r20 rsssf:tun2020:297: '2019-08-16' -> '2020-08-16'
+    2019/20 US Monastir x Espérance de Tunis r24 rsssf:tun2020:342: '2019-09-07' -> '2020-09-07'
+    2019/20 US Monastir x US Ben Guerdane r26 rsssf:tun2020:360: '2019-09-13' -> '2020-09-13'
+    2019/20 US Monastir x US Tataouine r22 rsssf:tun2020:319: '2019-08-26' -> '2020-08-26'
+    2019/20 US Tataouine x CA Bizertin r26 rsssf:tun2020:358: '2019-09-13' -> '2020-09-13'
+    2019/20 US Tataouine x CS Chebba r21 rsssf:tun2020:308: '2019-08-23' -> '2020-08-23'
+    2019/20 US Tataouine x CS Hammam-Lif r25 rsssf:tun2020:351: '2019-09-10' -> '2020-09-10'
+    2019/20 US Tataouine x ES Métlaoui r23 rsssf:tun2020:325: '2019-08-29' -> '2020-08-29'
+    2019/20 US Tataouine x Stade Tunisien r19 rsssf:tun2020:285: '2019-08-12' -> '2020-08-12'
+    2019/20 Étoile du Sahel x Espérance de Tunis r20 rsssf:tun2020:291: '2019-08-15' -> '2020-08-15'
+    2019/20 Étoile du Sahel x Stade Tunisien r25 rsssf:tun2020:349: '2019-09-10' -> '2020-09-10'
+    2019/20 Étoile du Sahel x US Ben Guerdane r22 rsssf:tun2020:313: '2019-08-25' -> '2020-08-25'
+    2019/20 Étoile du Sahel x US Tataouine r18 rsssf:tun2020:274: '2019-08-09' -> '2020-08-09'
+  -- obs (33)
+    2004/05 2005-04-17 CA Bizertin x ES Zarzis: 'decidido fora de campo; awarded 0-2; originally 2-1, Bizerte' -> 'decidido fora de campo; awarded 0-2; originally 2-1, Bizerte fielded ineligible player'
+    2004/05 2005-03-06 EOG Kram x EGS Gafsa: 'decidido fora de campo; awarded 0-2; originally 1-0;' -> 'decidido fora de campo; awarded 0-2; originally 1-0; Kram fielded inelegible player'
+    2004/05 2005-04-24 Olympique Béja x Club Africain: "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85'" -> "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85' due to Béja fan violence against their own players"
+    2004/05 2004-08-27 Olympique Béja x EOG Kram: 'decidido fora de campo; awarded 0-2; originally 2-1;' -> 'decidido fora de campo; awarded 0-2; originally 2-1; Béjà fielded inelegible player'
+    2006/07 2007-01-21 ES Hammam-Sousse x Étoile du Sahel: 'Monastir fielded ineligible player]' -> ''
+    2007/08 2007-12-29 CS Sfaxien x Espérance de Tunis: "decidido fora de campo; awarded 0-2; abandoned at 0-2 in 85'," -> "decidido fora de campo; awarded 0-2; abandoned at 0-2 in 85', CSS walked off; CSS 2 points deducted"
+    2007/08 2007-12-29 Étoile du Sahel x Jendouba Sport: 'CSS walked off; CSS 2 points deducted]' -> ''
+    2009/10 2010-05-02 AS Kasserine x EGS Gafsa: "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 79'" -> "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 79' due to crowd trouble"
+    2009/10 2010-05-02 Stade Tunisien x CS Hammam-Lif: 'due to crowd trouble]' -> ''
+    2010/11 2011-06-29 AS Marsa x Stade Tunisien: 'decidido fora de campo; awarded 0-2; actual score 1-1' -> 'decidido fora de campo; awarded 0-2; actual score 1-1 but Marsa used ineligible Kwasy Marisal 70]                      player (Hassene Bejaoui)'
+    2010/11 2011-04-24 CA Bizertin x CS Sfaxien: "match abandoned at 0-3 in 20'" -> "match abandoned at 0-3 in 20' due to riots; result stood"
+    2010/11 2011-04-17 Olympique Béja x AS Marsa: "abandoned at 2-1 in 74';" -> "abandoned at 2-1 in 74'; result stood"
+    2013/14 2014-04-06 AS Marsa x CS Sfaxien: 'decidido fora de campo; awarded 0-2, originally 0-0;' -> 'decidido fora de campo; awarded 0-2, originally 0-0; Marsa fielded suspended player'
+    2013/14 2014-04-06 CA Bizertin x Club Africain: 'Marsa fielded suspended player]' -> ''
+    2013/14 2013-12-29 LPS Tozeur x AS Marsa: 'decidido fora de campo; awarded 0-2; abandoned at 0-1 due to crowd' -> 'decidido fora de campo; awarded 0-2; abandoned at 0-1 due to crowd trouble'
+    2013/14 2013-12-29 Olympique Béja x CA Bizertin: 'trouble]' -> ''
+    2015/16 2016-05-08 AS Kasserine x AS Marsa: 'decidido fora de campo; awarded 0-2; originally 3-1; AS Kasserine' -> 'decidido fora de campo; awarded 0-2; originally 3-1; AS Kasserine fielded ineligible player'
+    2015/16 2016-05-08 CA Bizertin x EGS Gafsa: 'fielded ineligible player]' -> ''
+    2015/16 2015-10-16 CA Bizertin x JS Kairouan: 'decidido fora de campo; awarded 2-0, originally 1-1; Kairouan used' -> 'decidido fora de campo; awarded 2-0, originally 1-1; Kairouan used ineligible player'
+    2015/16 2016-05-15 ES Zarzis x JS Kairouan: 'decidido fora de campo; awarded 0-2; originally 0-0; Espérance de Zarzis' -> 'decidido fora de campo; awarded 0-2; originally 0-0; Espérance de Zarzis fielded ineligible player'
+    2016/17 2017-03-29 JS Kairouan x AS Marsa: 'ineligible player revoked]' -> ''
+    2016/17 2017-03-29 US Tataouine x CA Bizertin: 'award of 0-2 due to Tataouine fielding an' -> 'award of 0-2 due to Tataouine fielding an ineligible player revoked'
+    2018/19 2019-05-18 JS Kairouan x ES Métlaoui: 'stone thrown from crowd]' -> ''
+    2018/19 2019-05-18 Stade Gabésien x US Ben Guerdane: "decidido fora de campo; awarded 0-2, abandoned at 1-0 in 85' after" -> "decidido fora de campo; awarded 0-2, abandoned at 1-0 in 85' after stone thrown from crowd"
+    2018/19 2019-05-30 Stade Tunisien x Étoile du Sahel: "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 42' due" -> "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 42' due to crowd trouble"
+    2018/19 2019-05-30 US Tataouine x US Monastir: 'to crowd trouble]' -> ''
+    2022/23 2023-02-02 AS Rejiche x Olympique Béja: 'to crowd trouble]' -> ''
+    2022/23 2023-05-31 Olympique Béja x Club Africain: 'decidido fora de campo; awarded 0-2; abandoned at 0-0' -> "decidido fora de campo; awarded 0-2; abandoned at 0-0 in 19' due to crowd trouble"
+    2022/23 2023-04-16 Olympique Béja x Espérance de Tunis: 'temporarily played with 5 foreigners]' -> ''
+    2022/23 2023-02-02 Stade Tunisien x Étoile du Sahel: "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 69' due" -> "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 69' due to crowd trouble"
+    2022/23 2023-04-16 US Ben Guerdane x CS Sfaxien: 'decidido fora de campo; awarded 2-0; originally 1-2, Sfaxien' -> 'decidido fora de campo; awarded 2-0; originally 1-2, Sfaxien temporarily played with 5 foreigners'
+    2024/25 2024-12-29 EGS Gafsa x Étoile du Sahel: 'placar em campo 1-1; jogo anulado (1-1); annulled; temporarily awarded 0-2' -> 'placar em campo 1-1; jogo anulado (1-1); annulled; temporarily awarded 0-2 but eventually replayed Apr 23'
+    2024/25 2024-12-29 Olympique Béja x ES Métlaoui: 'but eventually replayed Apr 23]' -> ''
+  -- gols_texto (6)
+    2004/05 CA Bizertin x ES Zarzis: 'Hassen Béjaoui 65, Zied Laâroussi 76;         fielded ineligible player' -> 'Hassen Béjaoui 65, Zied Laâroussi 76;'
+    2004/05 EOG Kram x EGS Gafsa: 'Lassina Traoré 60]                    Kram fielded inelegible player' -> 'Lassina Traoré 60'
+    2004/05 Olympique Béja x Club Africain: 'Hadj Ali 69]                       due to Béja fan violence against their' -> 'Hadj Ali 69'
+    2010/11 AS Marsa x Stade Tunisien: 'Bilel Ben Messaoud 63pen;             but Marsa used ineligible Kwasy Marisal 70]                      player (Hassene B' -> 'Bilel Ben Messaoud 63pen;'
+    2010/11 CA Bizertin x CS Sfaxien: 'Naby Soumah Kalabane 2,              due to riots; result stood' -> 'Naby Soumah Kalabane 2,'
+    2010/11 Olympique Béja x AS Marsa: '' -> 'Nidhal Nefzi 70, Fakhreddine Galbi 71;'
+  -- autores_todos_sairam (1)
+    2010/11 2011-04-17 Olympique Béja 2-1 AS Marsa: saíram ['result stood', 'Fakhreddine Galbi', 'Nidhal Nefzi'] | gols_texto 'Nidhal Nefzi 70, Fakhreddine Galbi 71;'
+== autores (linhas do gols.csv): fd 771 / 773 780 / atual 777
+== autores suspeitos de lixo: 773 1 / atual 0 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    total clube com 2 jogos no mesmo dia: 0

@@ -1,0 +1,76 @@
+######## cod-1: edições 63 -> 63; jogos 4450 -> 4451; clubes 126 -> 126
+  2002: sem_data: 0 -> 4
+  2003: gols: 114 -> 117; sem_data: 0 -> 1
+  2012: sem_data: 21 -> 24
+  2013: gols: 234 -> 231; sem_data: 0 -> 3
+  2015/16: gols: 612 -> 609; sem_data: 0 -> 3
+  2016/17: gols: 649 -> 646
+  2017/18: jogos: 360 -> 361; sem_data: 0 -> 1
+  2023/24: gols: 639 -> 636
+  2025/26: gols: 1003 -> 1000
+  edições com mudança por campo: {'sem_data': 6, 'gols': 6, 'autores': 4, 'jogos': 1}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 1 (lista no detalhe)
+  pares com nº de jogos diferente: 1; mando trocado: 0; placar diferente: 6; data diferente: 24
+    nº jogos do par 2017/18 ['FC MK Etanchéité', 'FC Nord Sport']: 1 -> 2
+    placar/mando 2003 ['AS Saint-Luc', 'FC Saint-Eloi Lupopo']: [('AS Saint-Luc', '0', '0', ''), ('AS Saint-Luc', '2', '3', ''), ('FC Saint-Eloi Lupopo', '', '', 'abd'), ('FC Saint-Eloi Lupopo', '3', '0', 'awd')] -> [('AS Saint-Luc', '0', '0', ''), ('AS Saint-Luc', '2', '3', ''), ('FC Saint-Eloi Lupopo', '3', '0', ''), ('FC Saint-Eloi Lupopo', '3', '0', 'awd')]
+    placar/mando 2013 ['DC Virunga', 'TP Molunge']: [('TP Molunge', '0', '3', 'awd')] -> [('TP Molunge', '', '', 'awd')]
+    placar/mando 2015/16 ['AS Nika', 'CS Eldorado']: [('AS Nika', '0', '3', 'awd'), ('CS Eldorado', '1', '1', '')] -> [('AS Nika', '', '', 'awd'), ('CS Eldorado', '1', '1', '')]
+    placar/mando 2016/17 ['AS Nika', 'CS Makiso']: [('CS Makiso', '', '', 'n/p'), ('CS Makiso', '0', '3', 'awd')] -> [('CS Makiso', '', '', 'awd'), ('CS Makiso', '', '', 'n/p')]
+    placar/mando 2023/24 ['AC Kuya Sport', 'DC Motema Pembe']: [('AC Kuya Sport', '0', '1', ''), ('AC Kuya Sport', '1', '0', ''), ('DC Motema Pembe', '0', '3', 'awd')] -> [('AC Kuya Sport', '0', '1', ''), ('AC Kuya Sport', '1', '0', ''), ('DC Motema Pembe', '', '', 'awd')]
+    placar/mando 2025/26 ['FC Saint-Eloi Lupopo', 'TP Mazembe']: [('FC Saint-Eloi Lupopo', '2', '1', ''), ('FC Saint-Eloi Lupopo', '2', '1', ''), ('TP Mazembe', '0', '0', ''), ('TP Mazembe', '0', '3', 'awd')] -> [('FC Saint-Eloi Lupopo', '2', '1', ''), ('FC Saint-Eloi Lupopo', '2', '1', ''), ('TP Mazembe', '', '', 'awd'), ('TP Mazembe', '0', '0', '')]
+  pares com data que existia e sumiu: 14
+    2002 ['AS Makinku', 'FC Saint-Eloi Lupopo']: ['2002-07-28', '2002-09-15'] -> ['2002-09-15'] | obs: ['vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)']
+    2002 ['AS Makinku', 'SC Cilu']: ['2002-07-14', '2002-09-05'] -> ['2002-09-05'] | obs: ['vitória do SC Cilu sem placar conhecido (a página diz só quem venceu); played before Jul 14']
+    2002 ['FC Saint-Eloi Lupopo', 'SC Cilu']: ['2002-07-28', '2002-09-01'] -> ['2002-09-01'] | obs: ['']
+    2002 ['FC Saint-Eloi Lupopo', 'TP Mazembe']: ['2002-07-14', '2002-08-11'] -> ['2002-08-11'] | obs: ['played before Jul 14']
+    2003 ['TS Malekesa', 'US Bankin']: ['2003-07-18', '2003-07-24'] -> ['2003-07-18'] | obs: ['Jul 24 - moved forward to a date before Jul 22']
+    2012 ['AC Nkoy Bilombe', 'AS Vita Club']: ['2012-06-27', '2012-08-09'] -> ['2012-08-09'] | obs: ['decidido fora de campo; awarded 3-0; Nkoy suspended for no show Jun 9']
+    2012 ['AC Nkoy Bilombe', 'TC Elima']: ['2012-06-22', '2012-09-23'] -> ['2012-09-23'] | obs: ['decidido fora de campo; awarded 3-0; Nkoy suspended for no show Jun 9']
+    2012 ['AS Saint-Luc', 'TP Mazembe']: ['2012-04-11', '2012-08-09'] -> ['2012-04-11'] | obs: ['decidido fora de campo; awarded 3-0']
+    2013 ['AS Vita Club', 'DC Virunga']: ['2013-06-26'] -> [] | obs: ['decidido fora de campo; awarded 0-3, Virunga suspended']
+    2013 ['DC Motema Pembe', 'DC Virunga']: ['2013-06-05'] -> [] | obs: ['decidido fora de campo; awarded 0-3, Virunga suspended']
+    2013 ['TP Molunge', 'US Tshinkunku']: ['2013-06-05'] -> [] | obs: ['decidido fora de campo; awarded 3-0, Tshinkunku suspended']
+    2015/16 ['AS Bantous', 'Lubumbashi Sport']: ['2015-09-27', '2015-12-10'] -> ['2015-09-27'] | obs: ['vitória do Lubumbashi Sport sem placar conhecido (a página diz só quem venceu); possibly awarded']
+    2015/16 ['AS Dauphin Noir', 'OC Muungano']: ['2015-10-11', '2015-12-17', '2016-03-17', '2016-05-22'] -> ['2015-10-11', '2016-03-17', '2016-05-22'] | obs: ['']
+    2015/16 ['AS Dragons', 'Shark XI']: ['2015-09-21', '2015-12-09'] -> ['2015-12-09'] | obs: ['']
+  jogos com data mudada: 14 em 9 edições (lista no detalhe)
+    contagem no pacote de 773deb0b: {'repetido': 1, 'mesmo dia': 49, 'fora da janela': 2}
+  -- varreduras no pacote atual (cod-1)
+    contagem: {'repetido': 1, 'mesmo dia': 38, 'fora da janela': 2}
+  -- linhas de varredura NOVAS (não estavam em 773deb0b): 0
+    jogo repetido: ('2006/07', '2007-08-12', 'AS Kabasha', 'DC Motema Pembe') x2
+    data fora da janela: 2007/08 2008-10-02 AS New Soger x TP Mazembe (Fase final)
+    data fora da janela: 2007/08 2008-10-02 AS Vita Club x DC Motema Pembe (Fase final)
+    2 jogos no mesmo dia: 2000 2000-09-13 AS Vita Club: SM Sanga Balende 2-0 AS Vita Club (Fase final ) | AS Vita Club 0-3 TP Mazembe (Fase final )
+    2 jogos no mesmo dia: 2000 2000-09-13 DC Motema Pembe: TP Mazembe 2-1 DC Motema Pembe (Fase final ) | SM Sanga Balende 0-0 DC Motema Pembe (Fase final )
+    2 jogos no mesmo dia: 2000 2000-09-13 SM Sanga Balende: SM Sanga Balende 2-0 AS Vita Club (Fase final ) | SM Sanga Balende 0-0 DC Motema Pembe (Fase final )
+    2 jogos no mesmo dia: 2000 2000-09-13 TP Mazembe: TP Mazembe 2-1 DC Motema Pembe (Fase final ) | AS Vita Club 0-3 TP Mazembe (Fase final )
+    2 jogos no mesmo dia: 2001 2001-09-02 AS Bantous: AS Bantous - SM Sanga Balende (Primeira fase 5) | AS Bantous 1-1 TP Mazembe (Primeira fase 5)
+    2 jogos no mesmo dia: 2001 2001-09-16 FC Saint-Eloi Lupopo: FC Saint-Eloi Lupopo 2-1 AS Saint-Luc (Primeira fase 5) | FC Saint-Eloi Lupopo - SM Sanga Balende (Primeira fase 6)
+    2 jogos no mesmo dia: 2003 2003-10-19 SC Cilu: SC Cilu 0-1 AS Vita Club (Segunda fase 7) | AS Saint-Luc 0-3 SC Cilu (Segunda fase 8)
+    2 jogos no mesmo dia: 2006/07 2007-08-12 AS Kabasha: AS Kabasha - DC Motema Pembe (Fase final 9) | AS Kabasha - DC Motema Pembe (Fase final 9)
+    2 jogos no mesmo dia: 2006/07 2007-08-12 DC Motema Pembe: AS Kabasha - DC Motema Pembe (Fase final 9) | AS Kabasha - DC Motema Pembe (Fase final 9)
+    2 jogos no mesmo dia: 2014/15 2014-12-04 AS Nika: Racing Club Kinshasa 1-1 AS Nika (Primeira fase 5) | Shark XI 3-0 AS Nika (Primeira fase 8)
+    2 jogos no mesmo dia: 2016/17 2017-03-05 AC Dibumba: AS New Soger 0-1 AC Dibumba (Primeira fase 10) | AC Dibumba 3-0 JS Groupe Bazano (Primeira fase 18)
+    2 jogos no mesmo dia: 2016/17 2017-06-29 FC Renaissance du Congo: FC Renaissance du Congo 0-3 OC Muungano (Fase final 10) | CS Don Bosco 3-0 FC Renaissance du Congo (Fase final 13) | FC Renaissance du Congo 0-3 DC Motema Pembe (Fase final 14)
+    2 jogos no mesmo dia: 2017/18 2018-02-04 AS Vita Club: FC Renaissance du Congo 0-3 AS Vita Club (Primeira fase 13) | AS Vita Club 1-2 AC Rangers (Primeira fase 18)
+    2 jogos no mesmo dia: 2018/19 2019-02-20 FC Saint-Eloi Lupopo: OC Muungano 0-3 FC Saint-Eloi Lupopo (Fase única 19) | AS Dauphin Noir 1-0 FC Saint-Eloi Lupopo (Fase única 25)
+    2 jogos no mesmo dia: 2018/19 2019-03-03 OC Muungano: OC Muungano 0-3 AC Rangers (Fase única 17) | OC Muungano 0-3 DC Motema Pembe (Fase única 23)
+    2 jogos no mesmo dia: 2018/19 2019-04-03 AS Vita Club: OC Muungano 0-3 AS Vita Club (Fase única 25) | FC Mont Bleu 0-1 AS Vita Club (Fase única 28)
+    2 jogos no mesmo dia: 2018/19 2019-04-06 Lubumbashi Sport: AS Nyuki 3-0 Lubumbashi Sport (Fase única 26) | Lubumbashi Sport 3-0 OC Muungano (Fase única 27)
+    2 jogos no mesmo dia: 2018/19 2019-04-06 OC Muungano: AS Dragons 3-0 OC Muungano (Fase única 26) | Lubumbashi Sport 3-0 OC Muungano (Fase única 27)
+    2 jogos no mesmo dia: 2018/19 2019-04-07 CS Don Bosco: CS Don Bosco 3-0 OC Muungano (Fase única 28) | FC Mont Bleu 1-1 CS Don Bosco (Fase única 30)
+    2 jogos no mesmo dia: 2018/19 2019-04-14 AS Nyuki: CS Don Bosco 1-1 AS Nyuki (Fase única 21) | OC Muungano 0-3 AS Nyuki (Fase única 29)
+    2 jogos no mesmo dia: 2018/19 2019-04-14 OC Muungano: TP Mazembe 3-0 OC Muungano (Fase única 24) | OC Muungano 0-3 AS Nyuki (Fase única 29)
+    2 jogos no mesmo dia: 2018/19 2019-05-28 FC Renaissance du Congo: AS Maniema Union 0-3 FC Renaissance du Congo (Fase única 26) | FC Renaissance du Congo 3-0 OC Muungano (Fase única 30)
+    2 jogos no mesmo dia: 2023/24 2024-01-13 SM Sanga Balende: SM Sanga Balende 3-0 JS Groupe Bazano (Primeira fase ) | SM Sanga Balende - TP Mazembe (Primeira fase )
+    2 jogos no mesmo dia: 2023/24 2024-01-13 TP Mazembe: TP Mazembe 5-1 Blessing FC (Primeira fase ) | SM Sanga Balende - TP Mazembe (Primeira fase ) | TP Mazembe - FC Saint-Eloi Lupopo (Primeira fase )
+    2 jogos no mesmo dia: 2024/25 2024-12-28 Etoile du Kivu: AS Maniema Union - Etoile du Kivu (Primeira fase 8) | Etoile du Kivu 1-0 DC Motema Pembe (Primeira fase 13)
+    2 jogos no mesmo dia: 2024/25 2025-03-06 DC Motema Pembe: DC Motema Pembe - OC Bukavu Dawa (Primeira fase 17) | AF Anges Verts 3-1 DC Motema Pembe (Primeira fase 18)
+    2 jogos no mesmo dia: 2024/25 2025-04-06 AF Anges Verts: Etoile du Kivu - AF Anges Verts (Primeira fase 19) | AS Maniema Union 3-0 AF Anges Verts (Primeira fase 26)
+    2 jogos no mesmo dia: 2024/25 2025-04-06 Les Aigles du Congo: AS Dauphin Noir - Les Aigles du Congo (Primeira fase 19) | AC Rangers 0-1 Les Aigles du Congo (Primeira fase 25)
+    2 jogos no mesmo dia: 2024/25 2025-04-09 AC Rangers: AC Rangers - OC Bukavu Dawa (Primeira fase 21) | AS Vita Club 0-1 AC Rangers (Primeira fase 26)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 AC Kuya Sport: OC Bukavu Dawa - AC Kuya Sport (Primeira fase 20) | AS Dauphin Noir - AC Kuya Sport (Primeira fase 26)
+    ... +8 mesmo dia

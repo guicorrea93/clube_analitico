@@ -1,0 +1,116 @@
+== nga-1: {'novo': 4, 'observacao': 93, 'data': 23, 'sumiu': 3, 'gols_mandante': 2, 'gols_visitante': 2, 'resultado_especial': 1}
+NOVO 1998 1998-04-11 NITEL Vasco - Julius Berger [emp] rsssf:nig98:186 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2000 Wikki Tourists x Sharks rsssf:nig00:166: observacao: 'played later; inferred;' -> 'played later; inferred; could also be 1-0'
+MUDOU 2000 Ifeanyi Ubah x Plateau United rsssf:nig00:378: observacao: 'decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide A' -> 'decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide A'
+MUDOU 2001 Lobi Stars x Heartland rsssf:nig01:266: observacao: 'inferred, played ca. Feb 4 replay' -> 'inferred, played ca. Feb 4'
+MUDOU 2001 Plateau United x El-Kanemi Warriors rsssf:nig01:268: data: '2001-02-03' -> ''; observacao: '' -> 'replay'
+MUDOU 2001 Nigerian Ports Authority x Julius Berger rsssf:nig01:394: data: '2001-04-18' -> ''
+MUDOU 2001 Enugu Rangers x El-Kanemi Warriors rsssf:nig01:408: data: '2001-05-01' -> ''
+NOVO 2001 2001-06-09 El-Kanemi Warriors - Plateau United [emp] rsssf:nig01:476 | empate sem placar conhecido (a página diz só que foi empate); reported as 1-0??
+SUMIU 2001 2001-12-05 Plateau United - Jasper United [wo] rsssf:nig01:561 | vitória do Plateau United sem placar conhecido (a página diz só quem venceu)
+SUMIU 2001 2001-12-05 Jasper United 2-1 Bendel United [] rsssf:nig01:562 | 
+SUMIU 2001 2001-12-05 Plateau United 1-1 Bendel United [] rsssf:nig01:563 | 
+MUDOU 2002 Ifeanyi Ubah x Julius Berger rsssf:nig02:177: data: '2002-03-13' -> ''
+MUDOU 2002 Heartland x Lobi Stars rsssf:nig02:183: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' af" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' af"
+MUDOU 2002 Enugu Rangers x Kano Pillars rsssf:nig02:184: observacao: 'attacked by Nationale fans following a red card]' -> ''
+MUDOU 2002 Lobi Stars x Enyimba rsssf:nig02:310: observacao: 'decidido fora de campo; awarded 0-3? to Enyimba; originally 1-0 but' -> 'decidido fora de campo; awarded 0-3? to Enyimba; originally 1-0 but pr'
+MUDOU 2002 El-Kanemi Warriors x Julius Berger rsssf:nig02:311: observacao: 'protest Enyimba on lack of security upheld]' -> ''
+NOVO 2002  Jigawa Golden Stars - Kano Pillars [emp] rsssf:nig02:315 | empate sem placar conhecido (a página diz só que foi empate); inferred; jogo repetido (o primeiro fo
+MUDOU 2002 Sharks x Gombe United rsssf:nig02:321: gols_mandante: '' -> '3'; gols_visitante: '' -> '0'; observacao: "abandoned at 2-0 in 30' when Gombe withdrew" -> "decidido fora de campo; abandoned at 2-0 in 30' when Gombe withdrew in"
+MUDOU 2002 Nigerian Ports Authority x Enyimba rsssf:nig02:322: gols_mandante: '3' -> '1'; gols_visitante: '0' -> '1'; resultado_especial: 'awd' -> ''; observacao: 'placar em campo 1-1; in protest to refereeing, awarded 3-0?]' -> ''
+MUDOU 2002 Julius Berger x Plateau United rsssf:nig02:328: data: '2002-07-03' -> ''
+MUDOU 2002 El-Kanemi Warriors x Plateau United rsssf:nig02:353: data: '2002-07-30' -> ''; observacao: 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só qu' -> 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só qu'
+MUDOU 2002 Wikki Tourists x Sharks rsssf:nig02:366: data: '2002-07-14' -> ''
+MUDOU 2002 El-Kanemi Warriors x Wikki Tourists rsssf:nig02:400: data: '2002-07-28' -> ''; observacao: 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só qu' -> 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só qu'
+NOVO 2002  Nigerian Ports Authority - Kano Pillars [emp] rsssf:nig02:401 | empate sem placar conhecido (a página diz só que foi empate); inferred
+MUDOU 2002 Enyimba x Julius Berger rsssf:nig02:414: data: '2002-07-31' -> ''
+MUDOU 2003 Kano Pillars x Lobi Stars rsssf:nig03:176: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 70' af" -> "abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 70' af"
+MUDOU 2003 Wikki Tourists x Ifeanyi Ubah rsssf:nig03:177: observacao: "tear gas at rioting Pillars' fans]" -> ''
+MUDOU 2004 Julius Berger x Kano Pillars rsssf:nig04:310: data: '2004-06-23' -> ''
+MUDOU 2004 El-Kanemi Warriors x Wikki Tourists rsssf:nig04:337: observacao: "decidido fora de campo; awarded 0-3; abandoned at 1-1 around 75' when" -> "decidido fora de campo; awarded 0-3; abandoned at 1-1 around 75' when "
+MUDOU 2004 Niger Tornadoes x Plateau United rsssf:nig04:339: data: '2004-06-05' -> '2004-06-06'; observacao: 'officials and the visiting team, who had at least' -> ''
+MUDOU 2004 Enugu Rangers x Kano Pillars rsssf:nig04:340: data: '2004-06-05' -> '2004-06-06'; observacao: 'five players injured; match was played at Damataru]' -> ''
+MUDOU 2004 Ifeanyi Ubah x Bendel Insurance rsssf:nig04:341: data: '2004-06-05' -> '2004-06-06'
+MUDOU 2004 Gombe United x Dolphin rsssf:nig04:342: data: '2004-06-05' -> '2004-06-06'
+MUDOU 2004 Heartland x Lobi Stars rsssf:nig04:343: data: '2004-06-05' -> '2004-06-06'
+MUDOU 2004 Bendel Insurance x El-Kanemi Warriors rsssf:nig04:378: observacao: 'decidido fora de campo; awarded 3-0; originally abandoned at' -> 'decidido fora de campo; awarded 3-0; originally abandoned at 4-0 (!); '
+MUDOU 2004 Kano Pillars x Kwara United rsssf:nig04:379: observacao: '4-0 (!); El-Kanemi walked off]' -> ''
+MUDOU 2004 Bendel Insurance x Lobi Stars rsssf:nig04:531: observacao: 'protest Lobi against margin of defeat; they' -> 'protest Lobi against margin of defeat; they said they walked out at 0-'
+MUDOU 2004 Kwara United x Julius Berger rsssf:nig04:532: observacao: 'said they walked out at 0-3 and were forced' -> ''
+MUDOU 2004 Enyimba x El-Kanemi Warriors rsssf:nig04:533: observacao: 'back on the pitch by guns for Insurance to' -> ''
+MUDOU 2004 Shooting Stars x Enugu Rangers rsssf:nig04:534: observacao: 'score the extra goal qualifying them to the' -> ''
+MUDOU 2005 Bendel Insurance x Dolphin rsssf:nig05:368: data: '2005-09-28' -> ''
+MUDOU 2005 Kwara United x Gombe United rsssf:nig05:449: observacao: 'officials were intimidated with a gun; later revoked]' -> ''
+MUDOU 2007 Niger Tornadoes x Kwara United rsssf:nig07:232: observacao: "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 80'" -> "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 80' due to cr"
+MUDOU 2007 Akwa United x Enyimba rsssf:nig07:310: observacao: 'abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to cr' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to cr'
+MUDOU 2007 Lobi Stars x Bayelsa United rsssf:nig07:311: observacao: 'killing 2 people]' -> ''
+MUDOU 2007 Lobi Stars x Dolphin rsssf:nig07:350: observacao: 'protest Dolphin against 2 allegedly' -> 'protest Dolphin against 2 allegedly ineligible players Lobi'
+MUDOU 2007/08 JUTH x Lobi Stars rsssf:nig08:183: observacao: 'decidido fora de campo; awarded 3-0; abandoned at 2-0' -> "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 78', Lobi wal"
+MUDOU 2007/08 Jigawa Golden Stars x Wikki Tourists rsssf:nig08:315: observacao: 'date?; postponed due to death Kwara coach Kafaru Alabi' -> ''
+MUDOU 2007/08 Kwara United x Kano Pillars rsssf:nig08:317: data: '2008-01-09' -> ''; observacao: '' -> 'postponed due to death Kwara coach Kafaru Alabi'
+MUDOU 2007/08 Gombe United x Jigawa Golden Stars rsssf:nig08:454: observacao: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0; replay' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0; replay o'
+MUDOU 2007/08 Sunshine Stars x Sharks rsssf:nig08:533: observacao: 'decidido fora de campo; awarded 3-0; originally 0-0,' -> 'decidido fora de campo; awarded 3-0; originally 0-0, Sharks used ineli'
+MUDOU 2007/08 JUTH x Heartland rsssf:nig08:534: observacao: 'Sharks used ineligible player]' -> ''
+MUDOU 2007/08 Nasarawa United x Kano Pillars rsssf:nig08:564: observacao: 'award of 0-3 revoked; replay' -> 'award of 0-3 revoked; replay ordered but also revoked; original result'
+MUDOU 2007/08 Gombe United x Wikki Tourists rsssf:nig08:566: data: '2008-04-19' -> '2008-04-20'; observacao: 'original result stood]' -> ''
+MUDOU 2007/08 JUTH x Enyimba rsssf:nig08:567: data: '2008-04-19' -> '2008-04-20'
+MUDOU 2007/08 Lobi Stars x Bendel Insurance rsssf:nig08:568: data: '2008-04-19' -> '2008-04-20'
+MUDOU 2007/08 Akwa United x Ocean Boys rsssf:nig08:569: data: '2008-04-19' -> '2008-04-20'
+MUDOU 2007/08 Bayelsa United x Zamfara United rsssf:nig08:571: data: '2008-04-19' -> '2008-04-20'
+MUDOU 2007/08 Kwara United x Niger Tornadoes rsssf:nig08:572: data: '2008-04-19' -> '2008-04-20'; observacao: 'decidido fora de campo; awarded 3-0, Tornadoes walked' -> 'decidido fora de campo; awarded 3-0, Tornadoes walked off at 1-1; late'
+MUDOU 2008/09 Nasarawa United x Bayelsa United rsssf:nig09:271 ogol:654192: observacao: 'decidido fora de campo; awarded 0-3; abandoned at' -> 'decidido fora de campo; awarded 0-3; abandoned at 1-1 due to crowd tro'
+MUDOU 2008/09 Lobi Stars x Enugu Rangers rsssf:nig09:378 ogol:654282: observacao: 'decidido fora de campo; awarded 3-0, originally 1-1;' -> 'decidido fora de campo; awarded 3-0, originally 1-1; Rangers played wi'
+MUDOU 2008/09 Akwa United x Enyimba rsssf:nig09:379 ogol:654281: observacao: 'Rangers played with 12 players' -> ''
+MUDOU 2008/09 FC Abuja x Bayelsa United rsssf:nig09:380 ogol:654284: observacao: 'for 2 minutes after a mix-up' -> ''
+MUDOU 2013 Kano Pillars x Heartland rsssf:nig2013:150: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 28' du" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 28' du"
+MUDOU 2013 Kwara United x Nembe City rsssf:nig2013:151 ogol:2785389: observacao: 'to crowd trouble]' -> ''
+MUDOU 2013 Akwa United x Warri Wolves rsssf:nig2013:263 ogol:2785473: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 45' af" -> "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 45' af"
+MUDOU 2013 Bayelsa United x Kaduna United rsssf:nig2013:264 ogol:2785474: observacao: 'referee claimed to be attacked' -> ''
+MUDOU 2013 El-Kanemi Warriors x Heartland rsssf:nig2013:265 ogol:2785469: observacao: 'by home fans]' -> ''
+MUDOU 2013 Wikki Tourists x El-Kanemi Warriors rsssf:nig2013:350 ogol:2785535: observacao: "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85' due to cr"
+MUDOU 2013 Kwara United x Warri Wolves rsssf:nig2013:444 ogol:2785600: observacao: 'decidido fora de campo; awarded 0-3; abandoned at 0-0' -> 'decidido fora de campo; awarded 0-3; abandoned at 0-0 due to crowd tro'
+MUDOU 2013 Lobi Stars x Nasarawa United rsssf:nig2013:445 ogol:2785604: observacao: 'due to crowd trouble]' -> ''
+MUDOU 2015 Nasarawa United x Sharks rsssf:nig2015:570 ogol:4621130: observacao: "decidido fora de campo; awarded 3-0; abandoned at 2-2 in 55' after" -> "decidido fora de campo; awarded 3-0; abandoned at 2-2 in 55' after Sha"
+MUDOU 2015 Shooting Stars x Ifeanyi Ubah rsssf:nig2015:571 ogol:4621129: observacao: 'Sharks walked off]' -> ''
+MUDOU 2015 Nasarawa United x Giwa rsssf:nig2015:597 ogol:4621149: observacao: "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 35' after" -> "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 35' after Giw"
+MUDOU 2015 Shooting Stars x Dolphin rsssf:nig2015:598 ogol:4621148: observacao: 'Giwa walked off]' -> ''
+MUDOU 2016 Giwa x Enugu Rangers rsssf:nig2016:222: observacao: "jogo anulado; abandoned at 0-1 in 74' due to; Giwa FC expulso por não " -> "jogo anulado; abandoned at 0-1 in 74' due to crowd trouble; Giwa FC ex"
+MUDOU 2016 Ifeanyi Ubah x Warri Wolves rsssf:nig2016:223 ogol:5163255: observacao: 'crowd trouble]' -> ''
+MUDOU 2016 Giwa x Enugu Rangers rsssf:nig2016:229: observacao: "jogo anulado (0-1); annulled; remaining 16'; Giwa failed to show;; jog" -> "jogo anulado (0-1); annulled; remaining 16'; Giwa failed to show; orig"
+MUDOU 2016 Giwa x Wikki Tourists rsssf:nig2016:254 ogol:5163271: observacao: 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giw' -> 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giw'
+MUDOU 2016 Ifeanyi Ubah x Abia Warriors rsssf:nig2016:255 ogol:5163276: observacao: 'to show for the match fixtured in Ilorin]' -> ''
+MUDOU 2016 Giwa x Akwa United rsssf:nig2016:278 ogol:5163294: observacao: 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giw' -> 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giw'
+MUDOU 2016 Ifeanyi Ubah x Lobi Stars rsssf:nig2016:279 ogol:5163295: observacao: 'to show for the match fixtured in Ilorin]' -> ''
+MUDOU 2016 Giwa x Enyimba rsssf:nig2016:307 ogol:5163309: observacao: 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giw' -> 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giw'
+MUDOU 2016 Heartland x Plateau United rsssf:nig2016:308 ogol:5163310: observacao: 'to show for the match fixtured in Ilorin]' -> ''
+MUDOU 2016 Ikorodu United x Shooting Stars rsssf:nig2016:491 ogol:5163435: observacao: "abandoned at 1-1 in 90' due to crowd trouble;" -> "abandoned at 1-1 in 90' due to crowd trouble; result allowed to stand"
+MUDOU 2016 Plateau United x Heartland rsssf:nig2016:608 ogol:5163510: observacao: "decidido fora de campo; awarded 3-0; abandoned at 1-1 in 80';" -> "decidido fora de campo; awarded 3-0; abandoned at 1-1 in 80'; Heartlan"
+MUDOU 2016 Warri Wolves x Ikorodu United rsssf:nig2016:609 ogol:5163512: observacao: 'Heartland walked off]' -> ''
+MUDOU 2017 Kano Pillars x Ifeanyi Ubah rsssf:nig2017:46 ogol:5267437: observacao: "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 50'" -> "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 50' as Ifeany"
+MUDOU 2021/22 Kano Pillars x Katsina United rsssf:nig2022:391: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 79' du" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 79' du"
+MUDOU 2021/22 Nasarawa United x Remo Stars rsssf:nig2022:392 ogol:8443387: observacao: 'trouble; Kano 3 points deducted; this' -> ''
+MUDOU 2021/22 Shooting Stars x Lobi Stars rsssf:nig2022:393 ogol:8443379: observacao: 'was the first match in two years which' -> ''
+MUDOU 2021/22 Wikki Tourists x Kwara United rsssf:nig2022:394 ogol:8443384: observacao: 'Kano had been allowed to stage at home]' -> ''
+MUDOU 2021/22 Niger Tornadoes x Lobi Stars rsssf:nig2022:495: observacao: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-t' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-t'
+MUDOU 2021/22 Plateau United x Enugu Rangers rsssf:nig2022:496 ogol:8443455: observacao: 'trouble; Niger Tornadoes 2 points deducted;' -> ''
+MUDOU 2021/22 Remo Stars x Kano Pillars rsssf:nig2022:497 ogol:8443453: observacao: 'points deduction later revoked]' -> ''
+MUDOU 2023 Remo Stars x Gombe United rsssf:nig2023:162: observacao: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-t' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-t'
+MUDOU 2023 Plateau United x Bendel Insurance rsssf:nig2023:163 ogol:9386882: observacao: 'to crowd trouble]' -> ''
+MUDOU 2023 Rivers United x Dakkada rsssf:nig2023:387: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52' du"
+MUDOU 2023 Bayelsa United x Lobi Stars rsssf:nig2023:388 ogol:9386898: observacao: 'due to heavy rain]' -> ''
+MUDOU 2023/24 Gombe United x Rivers United rsssf:nig2024:295 ogol:9762086: observacao: 'Gombe United 3 points and 3 goals' -> 'Gombe United 3 points and 3 goals deducted due to fan misconduct (assa'
+MUDOU 2023/24 Enyimba x Sporting Lagos rsssf:nig2024:296 ogol:9762083: observacao: 'deducted due to fan misconduct' -> ''
+MUDOU 2023/24 Akwa United x Abia Warriors rsssf:nig2024:297 ogol:9762087: observacao: '(assault on match officials)]' -> ''
+MUDOU 2023/24 Enyimba x Doma United rsssf:nig2024:434 ogol:9762160: observacao: 'originally 1-0; disciplinary' -> 'originally 1-0; disciplinary committee annulled a change of decision t'
+MUDOU 2023/24 Shooting Stars x Akwa United rsssf:nig2024:436 ogol:9762161: observacao: 'decision taken by referee' -> ''
+MUDOU 2023/24 Gombe United x Akwa United rsssf:nig2024:453 ogol:9762181: observacao: 'Gombe United 3 points and 3 goals' -> 'Gombe United 3 points and 3 goals deducted due to fan misconduct (assa'
+MUDOU 2023/24 Katsina United x Plateau United rsssf:nig2024:454 ogol:9762182: observacao: 'deducted due to fan misconduct' -> ''
+MUDOU 2023/24 Sporting Lagos x Kwara United rsssf:nig2024:455 ogol:9762178: observacao: '(assault on match officials)]' -> ''
+MUDOU 2023/24 Bayelsa United x Rivers United rsssf:nig2024:552: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 7' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 7' due"
+MUDOU 2023/24 Enugu Rangers x Enyimba rsssf:nig2024:595 ogol:9762264: observacao: 'decidido fora de campo; awarded 3-0; abandoned at 0-0 in injury' -> 'decidido fora de campo; awarded 3-0; abandoned at 0-0 in injury time; '
+MUDOU 2024/25 Enyimba x Katsina United rsssf:nig2025:122: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 3-0 in 72' du" -> "abandonado ou suspenso; não vale na tabela; abandoned at 3-0 in 72' du"
+MUDOU 2024/25 Rivers United x Katsina United rsssf:nig2025:435: observacao: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-t' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-t'
+MUDOU 2024/25 Bendel Insurance x Ikorodu City rsssf:nig2025:436 ogol:10788772: observacao: 'due to heavy rain]' -> ''
+MUDOU 2025/26 Kano Pillars x Shooting Stars rsssf:nig2026:162 ogol:11254276: observacao: 'due to crowd trouble in this match, Kano' -> 'due to crowd trouble in this match, Kano Pillars had 3 points and 3 go'
+MUDOU 2025/26 Wikki Tourists x Kwara United rsssf:nig2026:163 ogol:11254284: observacao: 'Pillars had 3 points and 3 goals deducted]' -> ''
+MUDOU 2025/26 Kwara United x Rivers United rsssf:nig2026:378 ogol:11414936: observacao: 'due to crowd trouble in this match, Kwara' -> 'due to crowd trouble in this match, Kwara United had 3 points and 3 go'

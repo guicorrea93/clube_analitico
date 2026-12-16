@@ -1,0 +1,44 @@
+===== col-1: edições 101 -> 101; clubes 42 -> 42
+  total jogos: 23536 -> 23528
+  total gols: 62801 -> 62787
+  total sem_data: 7377 -> 7377
+  total fora: 8 -> 8
+  total ncls: 1642 -> 1642
+-- por edição (só o que mudou):
+  1986: num_clubes: '8' -> '14'
+  1995/96: jogos: 208 -> 200; gols: 541 -> 527
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  1995/96: 16 linhas: Deportivo Cali 1º/26J/47p/campeao -> 1º/25J/47p/campeao; Millonarios 2º/26J/43p/vice -> 2º/25J/40p/vice; América de Cali 3º/26J/44p/ -> 3º/25J/41p/; Envigado 4º/26J/34p/ -> 4º/25J/34p/; Cortuluá 5º/26J/25p/ -> 5º/25J/25p/; Unión Magdalena 6º/26J/41p/ -> 6º/25J/38p/ ...
+-- jogos: só em 773deb0b 8, só no atual 0
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 América de Cali 1-0 Deportivo Cali
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 Atlético Bucaramanga 3-0 Envigado
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 Atlético Huila 0-1 Deportes Tolima
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 Atlético Nacional 2-1 Independiente Medellín
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 Cortuluá 0-1 Deportes Quindío
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 Millonarios 2-1 Independiente Santa Fe
+  SAIU: 1995/96 | Copa Mustang I | 1995-10-01 Once Caldas 0-0 Deportivo Pereira
+  SAIU: 1995/96 | Copa Mustang I | 1995-12-17 Unión Magdalena 1-0 Junior de Barranquilla
+-- placares mudados: 1
+  PLACAR: 1995/96 | Copa Mustang I | 1995-12-17 Unión Magdalena 2-0 -> 1-0 Junior de Barranquilla
+-- datas mudadas: 9 em 1 edições
+  1995/96 (9): 1995-10-01->1995-10-10 América de Cali x Deportivo Cali; 1995-10-01->1995-10-10 Atlético Bucaramanga x Envigado; 1995-10-01->1995-10-10 Atlético Huila x Deportes Tolima; 1995-10-01->1995-10-10 Atlético Nacional x Independiente Medellín; 1995-10-01->1995-10-10 Cortuluá x Deportes Quindío ...
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  data fora da temporada: 1957 1958-02-16 Cúcuta Deportivo 1-0 Deportes Tolima (Final dos hexagonais)
+  data fora da temporada: 1957 1958-02-23 Deportes Tolima 2-1 Cúcuta Deportivo (Final dos hexagonais)
+  data fora da temporada: 1957 1958-03-15 Cúcuta Deportivo 1-1 Deportes Tolima (Final dos hexagonais)
+  data fora da temporada: 1957 1958-03-19 Cúcuta Deportivo 3-4 Independiente Medellín (Final)
+  data fora da temporada: 1957 1958-03-23 Independiente Medellín 4-0 Cúcuta Deportivo (Final)
+  data fora da temporada: 1971 1972-01-30 Atlético Nacional 0-0 Independiente Santa Fe (Desempate do título)
+  data fora da temporada: 1971 1972-02-03 Independiente Santa Fe 0-0 Atlético Nacional (Desempate do título)
+  data fora da temporada: 1971 1972-02-10 Independiente Santa Fe 3-2 Atlético Nacional (Desempate do título)
+  clube com 2+ jogos no mesmo dia: 51 casos em 3 edições: 1956 (14), 1964 (11), 1975 (26)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 67 casos em 4 edições: 1956 (14), 1964 (11), 1975 (26), 1995/96 (16)
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 América de Cali x Deportivo Cali
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Atlético Nacional x Independiente Medellín
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Independiente Santa Fe x Millonarios
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Atlético Huila x Deportes Tolima
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Junior de Barranquilla x Unión Magdalena
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Deportivo Pereira x Once Caldas
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Atlético Bucaramanga x Envigado
+  [sumiu desde 773deb0b] jogo repetido (mesmo dia, mesmos clubes): 1995/96 1995-10-01 Cortuluá x Deportes Quindío

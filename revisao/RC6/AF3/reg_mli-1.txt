@@ -1,0 +1,122 @@
+######## mli-1: edições fd 56 / 773 57 / atual 57; jogos 4554 / 4554 / 4568
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1993/94: falta em ['fd']
+  1998/99: jogos: 53 -> 53 -> 55; sem_data: 13 -> 13 -> 18; dia2: 6 -> 6 -> 0; anos: {'1998': 6, '1999': 34} -> {'1998': 6, '1999': 34} -> {'1998': 6, '1999': 31}
+  1999/00: jogos: 98 -> 98 -> 109; sem_data: 10 -> 10 -> 11; anos: {'1999': 19, '2000': 69} -> {'1999': 6, '2000': 82} -> {'1999': 6, '2000': 92}
+  2000/01: sem_data: 8 -> 8 -> 9; autores: 1 -> 0 -> 0; anos: {'2000': 7, '2001': 101} -> {'2000': 7, '2001': 101} -> {'2000': 6, '2001': 101}
+  2002: sem_data: 0 -> 0 -> 2; anos: {'2002': 182} -> {'2002': 182} -> {'2002': 180}
+  2002/03: sem_data: 0 -> 0 -> 1; anos: {'2002': 26, '2003': 157} -> {'2002': 26, '2003': 157} -> {'2002': 26, '2003': 156}
+  2007/08: anos: {'2007': 25, '2008': 157} -> {'2007': 21, '2008': 161} -> {'2007': 21, '2008': 161}
+  2009/10: jogos: 181 -> 181 -> 182; autores: 107 -> 103 -> 107; anos: {'2009': 21, '2010': 160} -> {'2009': 21, '2010': 160} -> {'2009': 21, '2010': 161}
+  2013/14: anos: {'2013': 67, '2014': 174} -> {'2013': 48, '2014': 193} -> {'2013': 48, '2014': 193}
+  2014/15: anos: {'2014': 41, '2015': 145} -> {'2014': 32, '2015': 154} -> {'2014': 32, '2015': 154}
+  2019/20: dia2: 2 -> 0 -> 0; anos: {'2019': 160, '2020': 100} -> {'2019': 142, '2020': 118} -> {'2019': 131, '2020': 129}
+  temporadas com mudança, por campo: {'jogos': 3, 'sem_data': 5, 'dia2': 2, 'anos': 10, 'autores': 2}
+== jogo a jogo 773deb0b -> atual: {'data': 22, 'jogo_novo': 14, 'obs': 50, 'gols_texto': 7, 'autores_mudaram': 2}
+  -- data (22)
+    1998/99 AS Baoulé x Centre Salif Keita r5 rsssf:mali99:63: '1999-01-03' -> ''
+    1998/99 AS Réal x Stade Malien r5 rsssf:mali99:61: '1999-01-03' -> ''
+    1998/99 Djoliba AC x AS Commune II r5 rsssf:mali99:62: '1999-01-03' -> ''
+    2000/01 Centre Salif Keita x Mamahira AC r1 rsssf:mali01:45: '2000-12-03' -> ''
+    2002 Mamahira AC x AS Bamako r4 rsssf:mali02:83: '2002-03-09' -> ''
+    2002 Stade Malien x Djoliba AC r4 rsssf:mali02:82: '2002-03-09' -> ''
+    2002/03 AS Bamako x AS Nianan r21 rsssf:mali03:286: '2003-07-16' -> ''
+    2004 AS Moribabougou x AS Bamako r2 rsssf:mali04:50: '2004-03-04' -> '2004-03-06'
+    2009/10 AS Sigui x CO Bamako r14 rsssf:mali2010:255: '2010-03-30' -> '2010-03-29'
+    2009/10 Stade Malien x Centre Salif Keita r11 rsssf:mali2010:215: '2010-03-06' -> '2010-03-22'
+    2019/20 AS Avenir de Tombouctou x AS Nianan r22 rsssf:mali2020:480: '2019-08-22' -> '2020-08-22'
+    2019/20 AS Bakaridjan x AS Bamako r22 rsssf:mali2020:475: '2019-08-22' -> '2020-08-22'
+    2019/20 AS Black Stars x US Bougouni r22 rsssf:mali2020:484: '2019-08-23' -> '2020-08-23'
+    2019/20 AS Performance x CS Duguwolofila r22 rsssf:mali2020:476: '2019-08-22' -> '2020-08-22'
+    2019/20 AS Police x Djoliba AC r22 rsssf:mali2020:477: '2019-08-22' -> '2020-08-22'
+    2019/20 AS Réal x Lafia Club r22 rsssf:mali2020:478: '2019-08-22' -> '2020-08-22'
+    2019/20 AS Sabana x Stade Malien r22 rsssf:mali2020:473: '2019-08-21' -> '2020-08-21'
+    2019/20 CO Bamako x USC Kita r22 rsssf:mali2020:481: '2019-08-22' -> '2020-08-22'
+    2019/20 Onze Créateurs x Centre Salif Keita r22 rsssf:mali2020:485: '2019-08-23' -> '2020-08-23'
+    2019/20 Sonni AC x Mamahira AC r22 rsssf:mali2020:479: '2019-08-22' -> '2020-08-22'
+    2019/20 Yeelen Olympique x USFAS r22 rsssf:mali2020:482: '2019-08-22' -> '2020-08-22'
+    2021/22 AS Police x US Bougouba r18 rsssf:mali2022:325: '2022-04-04' -> '2022-04-05'
+  -- jogo_novo (14)
+    1998/99  AS Mandé - Djoliba AC (emp) rsssf:mali99:168
+    1998/99  Djoliba AC - AS Sigui (emp) rsssf:mali99:162
+    1999/00 2000-02-06 AS Baoulé - AS Commune II (emp) rsssf:mali00:85
+    1999/00 2000-08-20 AS Baoulé - AS Nianan (emp) rsssf:mali00:251
+    1999/00 2000-08-06 AS Commune II - Etoile Filante (emp) rsssf:mali00:244
+    1999/00 2000-04-02 AS Réal - CO Bamako (emp) rsssf:mali00:136
+    1999/00 2000-02-06 CO Bamako - AS Sigui (emp) rsssf:mali00:84
+    1999/00 2000-01-09 Centre Salif Keita - AS Nianan (emp) rsssf:mali00:53
+    1999/00  Centre Salif Keita - USFAS (emp) rsssf:mali00:209
+    1999/00 2000-02-13 Djoliba AC - AS Réal (emp) rsssf:mali00:92
+    1999/00 2000-02-20 Etoile Filante - AS Baoulé (emp) rsssf:mali00:104
+    1999/00 2000-02-06 Stade Malien - Djoliba AC (emp) rsssf:mali00:86
+    1999/00 2000-02-06 USFAS - AS Mandé (emp) rsssf:mali00:83
+    2009/10 2010-07-09 AS Police - AS Korofina (emp) rsssf:mali2010:360
+  -- obs (50)
+    1998/99 1999-05-30 Djoliba AC x AS Nianan: 'W.O.: vitória do Djoliba AC (a tabela conta a vitória sem gols); played later]  [bt' -> 'vitória do Djoliba AC sem placar conhecido (a página diz só quem venceu); played later'
+    1998/99  USFAS x Djoliba AC: 'W.O.: vitória do USFAS (a tabela conta a vitória sem gols); V-D' -> 'vitória do USFAS sem placar conhecido (a página diz só quem venceu)'
+    2000/01  AS Sigui x CO Bamako: 'COB forfait; decision taken on Apr 20' -> 'decidido fora de campo; COB forfait; decision taken on Apr 20'
+    2002 2002-03-09 AS Biton x AS Réal: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+    2002 2002-03-08 AS Commune II x ES Darsalam: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+    2002 2002-03-08 Centre Salif Keita x CO Bamako: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+    2002  Mamahira AC x AS Bamako: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+    2002  Stade Malien x Djoliba AC: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+    2002 2002-03-09 USFAS x AS Mandé: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+    2002/03 2003-05-03 AS Mandé x CO Bamako: "abandoned at 0-1 in 53'; result" -> "abandoned at 0-1 in 53'; result stood"
+    2002/03 2003-03-24 AS Mandé x Centre Salif Keita: 'W.O.: vitória do Centre Salif Keita (a tabela conta a vitória sem gols); by 2 goals]  [lt' -> 'vitória do Centre Salif Keita sem placar conhecido (a página diz só quem venceu); by 2 goals'
+    2002/03 2003-05-04 AS Nianan x Renaissance de Ségou: 'result (2-2) annulled due to' -> 'result (2-2) annulled due to refereeing error'
+    2002/03 2003-05-04 AS Réal x Djoliba AC: 'refereeing error]' -> ''
+    2002/03 2003-05-03 Stade Malien x AS Commune II: 'stood]' -> ''
+    2004 2004-05-03 AS Biton x AS Bamako: 'incidents caused by Stade supporters]' -> ''
+    2004 2004-03-07 AS Biton x AS Nianan: 'decidido fora de campo; awarded 0-1; originally 1-0; Biton fielded' -> 'decidido fora de campo; awarded 0-1; originally 1-0; Biton fielded ineligible player'
+    2004 2004-04-24 AS Commune II x AS Mandé: 'ineligible player]' -> ''
+    2004 2004-03-06 AS Moribabougou x AS Bamako: 'spite of him being suspended]' -> ''
+    2004 2004-04-24 AS Réal x USFAS: 'decidido fora de campo; awarded 1-0; originally 0-0; USFAS fielded' -> 'decidido fora de campo; awarded 1-0; originally 0-0; USFAS fielded ineligible player'
+    2004 2004-02-28 CO Bamako x AS Biton: 'decidido fora de campo; awarded 0-1; originally 2-1; COB were punished' -> 'decidido fora de campo; awarded 0-1; originally 2-1; COB were punished for having their president in the dug-out in spite of him being suspended'
+    2004 2004-03-04 CO Bamako x AS Réal: 'decidido fora de campo; awarded 0-1; originally 0-0; COB were punished' -> 'decidido fora de campo; awarded 0-1; originally 0-0; COB were punished for having their president in the dug-out in spite of him being suspended'
+    2004 2004-05-03 Centre Salif Keita x Stade Malien: "decidido fora de campo; awarded 1-0;abandoned at 1-1 in 86' due to" -> "decidido fora de campo; awarded 1-0;abandoned at 1-1 in 86' due to incidents caused by Stade supporters"
+    2004 2004-02-28 Stade Malien x AS Commune II: 'for having their president in the dug-out in' -> ''
+    2005 2005-01-09 AS Sigui x AS Biton: 'decidido fora de campo; awarded 0-1; originally 2-1;' -> 'decidido fora de campo; awarded 0-1; originally 2-1; Sigui fielded ineligible player'
+    2005 2005-01-09 AS Tata National x CO Bamako: 'Sigui fielded ineligible player]' -> ''
+    2005 2005-03-15 Djoliba AC x AS Nianan: 'decidido fora de campo; awarded 0-2; originally 3-2;' -> 'decidido fora de campo; awarded 0-2; originally 3-2; Djoliba fielded ineligible player'
+    2005 2005-03-11 Djoliba AC x Débo Club: 'decidido fora de campo; awarded 0-1; originally 3-1;' -> 'decidido fora de campo; awarded 0-1; originally 3-1; Djoliba fielded ineligible player'
+    2005 2005-02-06 Stade Malien x AS Bamako: 'Débo fielded ineligible player]' -> ''
+    2005 2005-03-11 USFAS x AS Nianan: 'Djoliba fielded ineligible player]' -> ''
+    2007 2007-02-04 AS Nianan x CS Duguwolofila: 'pontos para o AS Nianan (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win ' -> 'pontos para o AS Nianan (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to Nianan; originally 1-2; Duguwolofila fielded in'
+    2007 2007-02-11 AS Réal x AS Bakaridjan: '1-1; Duguwolofila fielded ineligible' -> ''
+    2007 2007-02-11 CS Duguwolofila x CO Bamako: 'pontos para o CO Bamako (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win ' -> 'pontos para o CO Bamako (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to COB; originally 1-1; Duguwolofila fielded ineli'
+    2008/09 2009-04-27 Al-Farouk x AS Bakaridjan: 'decidido fora de campo; awarded 0-2; originally 1-1;' -> 'decidido fora de campo; awarded 0-2; originally 1-1; Al-Farouk fielded ineligible player'
+    2008/09 2009-04-27 CS Duguwolofila x Stade Malien de Sikasso: 'Al-Farouk fielded ineligible' -> ''
+    2009/10 2010-03-14 AS Réal x Centre Salif Keita: 'result apparently stood]' -> ''
+    2009/10 2010-03-14 Onze Créateurs x USFAS: 'abandoned at 0-1 due to power cut;' -> 'abandoned at 0-1 due to power cut; result apparently stood'
+    2013/14 2013-11-30 AS Bakaridjan x Débo Club: 'Djoliba fans]' -> ''
+    2013/14 2013-11-30 AS Nianan x USFAS: "88' due to crowd trouble caused by" -> ''
+    2013/14 2013-11-30 Onze Créateurs x Djoliba AC: 'decidido fora de campo; awarded 2-0; abandoned at 0-0 in' -> "decidido fora de campo; awarded 2-0; abandoned at 0-0 in 88' due to crowd trouble caused by Djoliba fans"
+    2013/14 2014-04-02 Onze Créateurs x Débo Club: "abandonado ou suspenso; não vale na tabela; abandoned at 3-1 in 65'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 3-1 in 65' due to power failure"
+    2014/15 2015-04-23 CO Bamako x Djoliba AC: 'decidido fora de campo; jogo anulado; awarded 0-1 against both; neither showed; annulled; desclassificado no m' -> 'jogo anulado; awarded 0-1 against both; neither showed; annulled; desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all thei'
+    2017 2017-02-05 AS Bakaridjan x AS Bamako: 'abandoned at 2-0, AS Bamako walked off; result' -> 'abandoned at 2-0, AS Bamako walked off; result apparently stood'
+    2021/22 2022-04-05 AS Police x US Bougouba: 'the referees in round 17]' -> ''
+    2021/22 2022-04-04 USFAS x CO Bamako: 'not played due to boycot referees aggrieved' -> 'not played due to boycot referees aggrieved by the aggression of USFAS supporters towards the referees in round 17'
+    2023/24 2023-12-26 Djoliba AC x AS Korofina: 'in injury time with Black Stars to take a penalty]' -> ''
+    2023/24 2023-12-26 Stade Malien x AS Black Stars: 'pontos para o AS Black Stars (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0' -> 'pontos para o AS Black Stars (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded 0-0 win to Black Stars; abandoned at 0-0 in injury ti'
+    2024/25 2025-05-14 AS Police x Djoliba AC: 'Mamadou Mery Koné collapsed due to a cardiac' -> ''
+    2024/25 2025-05-14 Binga FC x Afrique Football Elite: 'failure and later died in hospital. RIP]' -> ''
+    2024/25 2025-02-17 Onze Créateurs x Binga FC: 'decidido fora de campo; awarded 3-0; originally 1-1, Binga fielded' -> 'decidido fora de campo; awarded 3-0; originally 1-1, Binga fielded ineligible player (Chaka Coulibaly)'
+    2024/25 2025-05-14 US Bougouba x Onze Créateurs: 'towards the end of the match, Bougouba player' -> 'towards the end of the match, Bougouba player Mamadou Mery Koné collapsed due to a cardiac failure and later died in hospital. RIP'
+  -- gols_texto (7)
+    2000/01 AS Nianan x AS Réal: 'played later' -> ''
+    2002 AS Sigui x AS Nianan: 'later' -> ''
+    2002 Mamahira AC x AS Bamako: '*] apart from Nianan, none of the teams showed, as they demanded a support of' -> '*'
+    2002/03 USFAS x AS Biton: 'later' -> ''
+    2009/10 AS Police x AS Bakaridjan: 'Boubacar Diamouténé 40, 55; ?' -> ''
+    2009/10 Djoliba AC x CS Duguwolofila: 'Stéphane N Gonlébé 19, Moussa Diop 70 date?' -> ''
+    2009/10 Stade Malien x CS Duguwolofila: 'date?' -> ''
+  -- autores_mudaram (2)
+    2009/10 2010-02-20 AS Police 2-1 AS Bakaridjan: saíram [] entraram [('Boubacar Diamouténé', '40'), ('Boubacar Diamouténé', '55')]
+    2009/10 2010-03-06 Djoliba AC 2-0 CS Duguwolofila: saíram [] entraram [('Moussa Diop', '70'), ('Stéphane N Gonlébé', '19')]
+== autores (linhas do gols.csv): fd 445 / 773 440 / atual 444
+== autores suspeitos de lixo: 773 2 / atual 2 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+    ATUAL AS Bamako: 'one scorer not known'
+    ATUAL USFAS: 'oumani Diabaté'
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    total clube com 2 jogos no mesmo dia: 0

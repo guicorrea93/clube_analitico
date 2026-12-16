@@ -1,0 +1,188 @@
+######## nga-1: edições fd 55 / 773 55 / atual 55; jogos 8906 / 8905 / 8906
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1985: campeao: '' -> 'New Nigerian Bank' -> 'New Nigerian Bank'; n_cla: 0 -> 1 -> 1
+  1995: campeao: '' -> 'Shooting Stars' -> 'Shooting Stars'; vice: '' -> 'Gombe United' -> 'Gombe United'; 3o: 'Gombe United' -> 'BCC Lions' -> 'BCC Lions'; n_cla: 15 -> 16 -> 16
+  1998: jogos: 116 -> 115 -> 116; gols: 250 -> 246 -> 246; campeao: '' -> 'Shooting Stars' -> 'Shooting Stars'; vice: '' -> 'Kwara United' -> 'Kwara United'; n_cla: 20 -> 18 -> 18; anos: {'1998': 107} -> {'1998': 106} -> {'1998': 107}; [HOJE fora=0 dia2=3]
+  1999: [HOJE fora=0 dia2=2]
+  2001: jogos: 251 -> 251 -> 249; gols: 488 -> 488 -> 483; sem_data: 0 -> 0 -> 3; dia2: 5 -> 5 -> 0; rebaixados: 'Jasper United,Jigawa Golden Stars,Katsina United,Plateau United' -> 'Jasper United,Jigawa Golden Stars,Katsina United,Plateau United' -> 'Katsina United'; n_cla: 17 -> 17 -> 16; anos: {'2001': 251} -> {'2001': 251} -> {'2001': 246}
+  2002: jogos: 272 -> 272 -> 274; gols: 533 -> 533 -> 535; sem_data: 0 -> 0 -> 8; anos: {'2002': 272} -> {'2002': 272} -> {'2002': 266}
+  2004: sem_data: 0 -> 0 -> 1; autores: 57 -> 57 -> 62; anos: {'2004': 306} -> {'2004': 306} -> {'2004': 305}
+  2005: sem_data: 0 -> 0 -> 1; anos: {'2005': 389} -> {'2005': 389} -> {'2005': 388}; [HOJE fora=0 dia2=6]
+  2007: dia2: 2 -> 0 -> 0
+  2007/08: sem_data: 0 -> 0 -> 1; dia2: 4 -> 0 -> 0; anos: {'2007': 143, '2008': 220} -> {'2007': 143, '2008': 220} -> {'2007': 143, '2008': 219}
+  2008/09: anos: {'2008': 157, '2009': 224} -> {'2008': 156, '2009': 225} -> {'2008': 156, '2009': 225}
+  2009/10: [HOJE fora=0 dia2=1]
+  2010/11: fora: 5 -> 3 -> 3; anos: {'2009': 2, '2010': 76, '2011': 302} -> {'2010': 78, '2011': 302} -> {'2010': 78, '2011': 302}; [HOJE fora=3 dia2=2]
+  2016: dia2: 1 -> 0 -> 0
+  2019/20: dia2: 2 -> 0 -> 0
+  2023/24: dia2: 2 -> 0 -> 0
+  2024/25: dia2: 2 -> 0 -> 0
+  temporadas com mudança, por campo: {'campeao': 3, 'n_cla': 4, 'vice': 2, '3o': 1, 'jogos': 3, 'gols': 3, 'anos': 8, 'sem_data': 5, 'dia2': 7, 'rebaixados': 1, 'autores': 1, 'fora': 1}
+== jogo a jogo 773deb0b -> atual: {'jogo_novo': 4, 'obs': 93, 'data': 23, 'jogo_sumiu': 3, 'gols_texto': 12, 'placar': 2, 'autores_mudaram': 3}
+  -- jogo_novo (4)
+    1998 1998-04-11 NITEL Vasco - Julius Berger (emp) rsssf:nig98:186
+    2001 2001-06-09 El-Kanemi Warriors - Plateau United (emp) rsssf:nig01:476
+    2002  Jigawa Golden Stars - Kano Pillars (emp) rsssf:nig02:315
+    2002  Nigerian Ports Authority - Kano Pillars (emp) rsssf:nig02:401
+  -- obs (93)
+    2000 2000-06-14 Ifeanyi Ubah x Plateau United: 'decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide Austin' -> 'decidido fora de campo; awarded 0-3; originally 0-0 on June 7; Ejide Austin -  Jasper United    and Ereku David not considered eligible for Gabro'
+    2000  Wikki Tourists x Sharks: 'played later; inferred;' -> 'played later; inferred; could also be 1-0'
+    2001 2001-02-03 Lobi Stars x Heartland: 'inferred, played ca. Feb 4 replay' -> 'inferred, played ca. Feb 4'
+    2001  Plateau United x El-Kanemi Warriors: '' -> 'replay'
+    2002 2002-06-30 El-Kanemi Warriors x Julius Berger: 'protest Enyimba on lack of security upheld]' -> ''
+    2002  El-Kanemi Warriors x Plateau United: 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu)' -> 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu); inferred'
+    2002  El-Kanemi Warriors x Wikki Tourists: 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu)' -> 'vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu); inferred'
+    2002 2002-03-16 Enugu Rangers x Kano Pillars: 'attacked by Nationale fans following a red card]' -> ''
+    2002 2002-03-16 Heartland x Lobi Stars: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' after referee was" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' after referee was attacked by Nationale fans following a red card"
+    2002 2002-06-30 Lobi Stars x Enyimba: 'decidido fora de campo; awarded 0-3? to Enyimba; originally 1-0 but' -> 'decidido fora de campo; awarded 0-3? to Enyimba; originally 1-0 but protest Enyimba on lack of security upheld'
+    2002 2002-07-03 Nigerian Ports Authority x Enyimba: 'placar em campo 1-1; in protest to refereeing, awarded 3-0?]' -> ''
+    2002 2002-07-03 Sharks x Gombe United: "abandoned at 2-0 in 30' when Gombe withdrew" -> "decidido fora de campo; abandoned at 2-0 in 30' when Gombe withdrew in protest to refereeing, awarded 3-0?"
+    2003 2003-03-12 Kano Pillars x Lobi Stars: "abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 70' after police fired" -> "abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 70' after police fired tear gas at rioting Pillars' fans"
+    2003 2003-03-12 Wikki Tourists x Ifeanyi Ubah: "tear gas at rioting Pillars' fans]" -> ''
+    2004 2004-06-26 Bendel Insurance x El-Kanemi Warriors: 'decidido fora de campo; awarded 3-0; originally abandoned at' -> 'decidido fora de campo; awarded 3-0; originally abandoned at 4-0 (!); El-Kanemi walked off'
+    2004 2004-09-22 Bendel Insurance x Lobi Stars: 'protest Lobi against margin of defeat; they' -> 'protest Lobi against margin of defeat; they said they walked out at 0-3 and were forced back on the pitch by guns for Insurance to score the extra goal qualifyi'
+    2004 2004-06-05 El-Kanemi Warriors x Wikki Tourists: "decidido fora de campo; awarded 0-3; abandoned at 1-1 around 75' when" -> "decidido fora de campo; awarded 0-3; abandoned at 1-1 around 75' when home fans stormed the pitch attacking match officials and the visiting team, who had at le"
+    2004 2004-06-06 Enugu Rangers x Kano Pillars: 'five players injured; match was played at Damataru]' -> ''
+    2004 2004-09-22 Enyimba x El-Kanemi Warriors: 'back on the pitch by guns for Insurance to' -> ''
+    2004 2004-06-26 Kano Pillars x Kwara United: '4-0 (!); El-Kanemi walked off]' -> ''
+    2004 2004-09-22 Kwara United x Julius Berger: 'said they walked out at 0-3 and were forced' -> ''
+    2004 2004-06-06 Niger Tornadoes x Plateau United: 'officials and the visiting team, who had at least' -> ''
+    2004 2004-09-22 Shooting Stars x Enugu Rangers: 'score the extra goal qualifying them to the' -> ''
+    2005 2005-09-03 Kwara United x Gombe United: 'officials were intimidated with a gun; later revoked]' -> ''
+    2007 2007-03-25 Akwa United x Enyimba: 'abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to crowd trouble,' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 2-1 due to crowd trouble, killing 2 people'
+    2007 2007-03-25 Lobi Stars x Bayelsa United: 'killing 2 people]' -> ''
+    2007 2007-05-13 Lobi Stars x Dolphin: 'protest Dolphin against 2 allegedly' -> 'protest Dolphin against 2 allegedly ineligible players Lobi'
+    2007 2007-04-28 Niger Tornadoes x Kwara United: "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 80'" -> "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 80' due to crowd trouble"
+    2007/08 2008-04-09 Gombe United x Jigawa Golden Stars: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0; replay' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0; replay ordered'
+    2007/08 2008-04-20 Gombe United x Wikki Tourists: 'original result stood]' -> ''
+    2007/08 2008-04-05 JUTH x Heartland: 'Sharks used ineligible player]' -> ''
+    2007/08 2007-10-27 JUTH x Lobi Stars: 'decidido fora de campo; awarded 3-0; abandoned at 2-0' -> "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 78', Lobi walked off"
+    2007/08 2008-01-09 Jigawa Golden Stars x Wikki Tourists: 'date?; postponed due to death Kwara coach Kafaru Alabi' -> ''
+    2007/08  Kwara United x Kano Pillars: '' -> 'postponed due to death Kwara coach Kafaru Alabi'
+    2007/08 2008-04-20 Kwara United x Niger Tornadoes: 'decidido fora de campo; awarded 3-0, Tornadoes walked' -> 'decidido fora de campo; awarded 3-0, Tornadoes walked off at 1-1; later replay ordered'
+    2007/08 2008-04-19 Nasarawa United x Kano Pillars: 'award of 0-3 revoked; replay' -> 'award of 0-3 revoked; replay ordered but also revoked; original result stood'
+    2007/08 2008-04-05 Sunshine Stars x Sharks: 'decidido fora de campo; awarded 3-0; originally 0-0,' -> 'decidido fora de campo; awarded 3-0; originally 0-0, Sharks used ineligible player'
+    2008/09 2009-02-15 Akwa United x Enyimba: 'Rangers played with 12 players' -> ''
+    2008/09 2009-02-15 FC Abuja x Bayelsa United: 'for 2 minutes after a mix-up' -> ''
+    2008/09 2009-02-15 Lobi Stars x Enugu Rangers: 'decidido fora de campo; awarded 3-0, originally 1-1;' -> 'decidido fora de campo; awarded 3-0, originally 1-1; Rangers played with 12 players for 2 minutes after a mix-up'
+    2008/09 2008-12-14 Nasarawa United x Bayelsa United: 'decidido fora de campo; awarded 0-3; abandoned at' -> 'decidido fora de campo; awarded 0-3; abandoned at 1-1 due to crowd trouble'
+    2013 2013-06-05 Akwa United x Warri Wolves: "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 45' after" -> "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 45' after referee claimed to be attacked by home fans"
+    2013 2013-06-05 Bayelsa United x Kaduna United: 'referee claimed to be attacked' -> ''
+    2013 2013-06-05 El-Kanemi Warriors x Heartland: 'by home fans]' -> ''
+    2013 2013-04-24 Kano Pillars x Heartland: "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 28' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 28' due to crowd trouble"
+    2013 2013-04-24 Kwara United x Nembe City: 'to crowd trouble]' -> ''
+    2013 2013-09-01 Kwara United x Warri Wolves: 'decidido fora de campo; awarded 0-3; abandoned at 0-0' -> 'decidido fora de campo; awarded 0-3; abandoned at 0-0 due to crowd trouble'
+    2013 2013-09-01 Lobi Stars x Nasarawa United: 'due to crowd trouble]' -> ''
+    2013 2013-07-21 Wikki Tourists x El-Kanemi Warriors: "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85' due to crowd trouble"
+    2015 2015-11-15 Nasarawa United x Giwa: "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 35' after" -> "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 35' after Giwa walked off"
+    2015 2015-11-01 Nasarawa United x Sharks: "decidido fora de campo; awarded 3-0; abandoned at 2-2 in 55' after" -> "decidido fora de campo; awarded 3-0; abandoned at 2-2 in 55' after Sharks walked off"
+    2015 2015-11-15 Shooting Stars x Dolphin: 'Giwa walked off]' -> ''
+    2015 2015-11-01 Shooting Stars x Ifeanyi Ubah: 'Sharks walked off]' -> ''
+    2016 2016-05-11 Giwa x Akwa United: 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não compar' -> 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed to show for the match fixtured in Ilorin; Giwa FC expulso por não comparecer a tr'
+    2016 2016-04-17 Giwa x Enugu Rangers: "jogo anulado; abandoned at 0-1 in 74' due to; Giwa FC expulso por não comparecer a três jogos; todos os seus r" -> "jogo anulado; abandoned at 0-1 in 74' due to crowd trouble; Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados"
+    2016 2016-04-27 Giwa x Enugu Rangers: "jogo anulado (0-1); annulled; remaining 16'; Giwa failed to show;; jogo repetido (o primeiro foi suspenso); Gi" -> "jogo anulado (0-1); annulled; remaining 16'; Giwa failed to show; originally result at abandonment Apr 17 stood; jogo repetido (o primeiro foi suspenso); Giwa F"
+    2016 2016-05-18 Giwa x Enyimba: 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não compar' -> 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed to show for the match fixtured in Ilorin; Giwa FC expulso por não comparecer a tr'
+    2016 2016-05-01 Giwa x Wikki Tourists: 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed; Giwa FC expulso por não compar' -> 'decidido fora de campo; jogo anulado; awarded 0-3; later annulled; Giwa failed to show for the match fixtured in Ilorin; Giwa FC expulso por não comparecer a tr'
+    2016 2016-05-18 Heartland x Plateau United: 'to show for the match fixtured in Ilorin]' -> ''
+    2016 2016-05-01 Ifeanyi Ubah x Abia Warriors: 'to show for the match fixtured in Ilorin]' -> ''
+    2016 2016-05-11 Ifeanyi Ubah x Lobi Stars: 'to show for the match fixtured in Ilorin]' -> ''
+    2016 2016-04-17 Ifeanyi Ubah x Warri Wolves: 'crowd trouble]' -> ''
+    2016 2016-08-07 Ikorodu United x Shooting Stars: "abandoned at 1-1 in 90' due to crowd trouble;" -> "abandoned at 1-1 in 90' due to crowd trouble; result allowed to stand"
+    2016 2016-10-02 Plateau United x Heartland: "decidido fora de campo; awarded 3-0; abandoned at 1-1 in 80';" -> "decidido fora de campo; awarded 3-0; abandoned at 1-1 in 80'; Heartland walked off"
+    2016 2016-10-02 Warri Wolves x Ikorodu United: 'Heartland walked off]' -> ''
+    2017 2017-01-14 Kano Pillars x Ifeanyi Ubah: "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 50'" -> "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 50' as Ifeanyi Ubah walked off"
+    2021/22 2022-04-16 Kano Pillars x Katsina United: "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 79' due to crowd" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 79' due to crowd trouble; Kano 3 points deducted; this was the first match in two years which Ka"
+    2021/22 2022-04-16 Nasarawa United x Remo Stars: 'trouble; Kano 3 points deducted; this' -> ''
+    2021/22 2022-05-28 Niger Tornadoes x Lobi Stars: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to crowd' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to crowd trouble; Niger Tornadoes 2 points deducted; points deduction later revoke'
+    2021/22 2022-05-28 Plateau United x Enugu Rangers: 'trouble; Niger Tornadoes 2 points deducted;' -> ''
+    2021/22 2022-05-28 Remo Stars x Kano Pillars: 'points deduction later revoked]' -> ''
+    2021/22 2022-04-16 Shooting Stars x Lobi Stars: 'was the first match in two years which' -> ''
+    2021/22 2022-04-16 Wikki Tourists x Kwara United: 'Kano had been allowed to stage at home]' -> ''
+    2023 2023-04-16 Bayelsa United x Lobi Stars: 'due to heavy rain]' -> ''
+    2023 2023-04-02 Plateau United x Bendel Insurance: 'to crowd trouble]' -> ''
+    2023 2023-04-02 Remo Stars x Gombe United: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to crowd trouble'
+    2023 2023-04-16 Rivers United x Dakkada: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52' due to heavy rain"
+    2023/24 2024-01-07 Akwa United x Abia Warriors: '(assault on match officials)]' -> ''
+    2023/24 2024-04-29 Bayelsa United x Rivers United: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 7' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 7' due to heavy rain"
+    2023/24 2024-06-09 Enugu Rangers x Enyimba: 'decidido fora de campo; awarded 3-0; abandoned at 0-0 in injury' -> 'decidido fora de campo; awarded 3-0; abandoned at 0-0 in injury time; Enyimba walked off after penalty was awarded to Rangers'
+    2023/24 2024-03-10 Enyimba x Doma United: 'originally 1-0; disciplinary' -> 'originally 1-0; disciplinary committee annulled a change of decision taken by referee after restart of the game'
+    2023/24 2024-01-07 Enyimba x Sporting Lagos: 'deducted due to fan misconduct' -> ''
+    2023/24 2024-03-17 Gombe United x Akwa United: 'Gombe United 3 points and 3 goals' -> 'Gombe United 3 points and 3 goals deducted due to fan misconduct (assault on match officials)'
+    2023/24 2024-01-07 Gombe United x Rivers United: 'Gombe United 3 points and 3 goals' -> 'Gombe United 3 points and 3 goals deducted due to fan misconduct (assault on match officials)'
+    2023/24 2024-03-17 Katsina United x Plateau United: 'deducted due to fan misconduct' -> ''
+    2023/24 2024-03-10 Shooting Stars x Akwa United: 'decision taken by referee' -> ''
+    2023/24 2024-03-17 Sporting Lagos x Kwara United: '(assault on match officials)]' -> ''
+    2024/25 2025-02-27 Bendel Insurance x Ikorodu City: 'due to heavy rain]' -> ''
+    2024/25 2024-10-06 Enyimba x Katsina United: "abandonado ou suspenso; não vale na tabela; abandoned at 3-0 in 72' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 3-0 in 72' due to floodlight failure"
+    2024/25 2025-02-27 Rivers United x Katsina United: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due to heavy rain'
+    2025/26 2025-10-12 Kano Pillars x Shooting Stars: 'due to crowd trouble in this match, Kano' -> 'due to crowd trouble in this match, Kano Pillars had 3 points and 3 goals deducted'
+    2025/26 2026-02-18 Kwara United x Rivers United: 'due to crowd trouble in this match, Kwara' -> 'due to crowd trouble in this match, Kwara United had 3 points and 3 goals deducted'
+    2025/26 2025-10-12 Wikki Tourists x Kwara United: 'Pillars had 3 points and 3 goals deducted]' -> ''
+  -- data (23)
+    2001 Enugu Rangers x El-Kanemi Warriors r24 rsssf:nig01:408: '2001-05-01' -> ''
+    2001 Nigerian Ports Authority x Julius Berger r23 rsssf:nig01:394: '2001-04-18' -> ''
+    2001 Plateau United x El-Kanemi Warriors r13 rsssf:nig01:268: '2001-02-03' -> ''
+    2002 El-Kanemi Warriors x Plateau United r27 rsssf:nig02:353: '2002-07-30' -> ''
+    2002 El-Kanemi Warriors x Wikki Tourists r31 rsssf:nig02:400: '2002-07-28' -> ''
+    2002 Enyimba x Julius Berger r32 rsssf:nig02:414: '2002-07-31' -> ''
+    2002 Ifeanyi Ubah x Julius Berger r13 rsssf:nig02:177: '2002-03-13' -> ''
+    2002 Julius Berger x Plateau United r25 rsssf:nig02:328: '2002-07-03' -> ''
+    2002 Wikki Tourists x Sharks r28 rsssf:nig02:366: '2002-07-14' -> ''
+    2004 Enugu Rangers x Kano Pillars r20 rsssf:nig04:340: '2004-06-05' -> '2004-06-06'
+    2004 Gombe United x Dolphin r20 rsssf:nig04:342: '2004-06-05' -> '2004-06-06'
+    2004 Heartland x Lobi Stars r20 rsssf:nig04:343: '2004-06-05' -> '2004-06-06'
+    2004 Ifeanyi Ubah x Bendel Insurance r20 rsssf:nig04:341: '2004-06-05' -> '2004-06-06'
+    2004 Julius Berger x Kano Pillars r18 rsssf:nig04:310: '2004-06-23' -> ''
+    2004 Niger Tornadoes x Plateau United r20 rsssf:nig04:339: '2004-06-05' -> '2004-06-06'
+    2005 Bendel Insurance x Dolphin r21 rsssf:nig05:368: '2005-09-28' -> ''
+    2007/08 Akwa United x Ocean Boys r35 rsssf:nig08:569: '2008-04-19' -> '2008-04-20'
+    2007/08 Bayelsa United x Zamfara United r35 rsssf:nig08:571: '2008-04-19' -> '2008-04-20'
+    2007/08 Gombe United x Wikki Tourists r35 rsssf:nig08:566: '2008-04-19' -> '2008-04-20'
+    2007/08 JUTH x Enyimba r35 rsssf:nig08:567: '2008-04-19' -> '2008-04-20'
+    2007/08 Kwara United x Kano Pillars r17 rsssf:nig08:317: '2008-01-09' -> ''
+    2007/08 Kwara United x Niger Tornadoes r35 rsssf:nig08:572: '2008-04-19' -> '2008-04-20'
+    2007/08 Lobi Stars x Bendel Insurance r35 rsssf:nig08:568: '2008-04-19' -> '2008-04-20'
+  -- jogo_sumiu (3)
+    2001 2001-12-05 Jasper United 2-1 Bendel United () rsssf:nig01:562
+    2001 2001-12-05 Plateau United 1-1 Bendel United () rsssf:nig01:563
+    2001 2001-12-05 Plateau United - Jasper United (wo) rsssf:nig01:561
+  -- gols_texto (12)
+    2001 Sharks x Heartland: 'later' -> ''
+    2002 Bendel Insurance x Jasper United: 'later' -> ''
+    2002 Bendel Insurance x Sunshine Stars: 'later' -> ''
+    2002 Heartland x Sunshine Stars: 'later, inferred' -> ''
+    2002 Jigawa Golden Stars x Julius Berger: 'later' -> ''
+    2002 Julius Berger x Ifeanyi Ubah: 'later, inferred' -> ''
+    2002 Sunshine Stars x Yobe Desert Stars: 'later?; inferred' -> ''
+    2004 Bendel Insurance x Ifeanyi Ubah: 'Ifeanyi Obidiah 65, Eguatu Collins 75; ?' -> ''
+    2004 Enugu Rangers x Enyimba: 'later' -> ''
+    2004 Niger Tornadoes x Lobi Stars: '?; Iliya Yahaya 55' -> ''
+    2004 Shooting Stars x Kano Pillars: 'Abiodun Sampson 19, Rafiu Fadaiya 77; ?' -> ''
+    2005 Enyimba x Niger Tornadoes: 'later' -> ''
+  -- placar (2)
+    2002 2002-07-03 Nigerian Ports Authority x Enyimba: 3-0 'awd' -> 1-1 ''
+    2002 2002-07-03 Sharks x Gombe United: - 'awd' -> 3-0 'awd'
+  -- autores_mudaram (3)
+    2004 2004-03-03 Bendel Insurance 2-2 Ifeanyi Ubah: saíram [] entraram [('Eguatu Collins', '75'), ('Ifeanyi Obidiah', '65')]
+    2004 2004-03-06 Niger Tornadoes 1-1 Lobi Stars: saíram [] entraram [('Iliya Yahaya', '55')]
+    2004 2004-03-06 Shooting Stars 2-1 Kano Pillars: saíram [] entraram [('Abiodun Sampson', '19'), ('Rafiu Fadaiya', '77')]
+== autores (linhas do gols.csv): fd 73 / 773 73 / atual 78
+== autores suspeitos de lixo: 773 0 / atual 0 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    jogo repetido: ('1999', '1999-03-17', 'Gombe United', 'Julius Berger') x2
+    2 jogos no mesmo dia: 1998 1998-04-04 Bendel Insurance: Bendel Insurance 2-2 Enugu Rangers (Fase única r12 ) | Plateau United 2-1 Bendel Insurance (Fase única r12 )
+    2 jogos no mesmo dia: 1998 1998-04-04 Enugu Rangers: Bendel Insurance 2-2 Enugu Rangers (Fase única r12 ) | Enugu Rangers 2-1 El-Kanemi Warriors (Fase única r12 )
+    2 jogos no mesmo dia: 1998 1998-05-02 Heartland: Heartland 2-1 Sharks (Fase única r16 ) | BCC Lions 1-1 Heartland (Fase única r16 )
+    2 jogos no mesmo dia: 1999 1999-03-17 Gombe United: Gombe United - Julius Berger (Primeira fase r14 abd) | Gombe United 1-2 Julius Berger (Primeira fase r14 )
+    2 jogos no mesmo dia: 1999 1999-03-17 Julius Berger: Gombe United - Julius Berger (Primeira fase r14 abd) | Gombe United 1-2 Julius Berger (Primeira fase r14 )
+    2 jogos no mesmo dia: 2005 2005-02-13 El-Kanemi Warriors: Lobi Stars 3-0 El-Kanemi Warriors (Fase única r1 ) | Gombe United 1-0 El-Kanemi Warriors (Fase única r5 )
+    2 jogos no mesmo dia: 2005 2005-02-13 Gombe United: Gombe United 2-1 Wikki Tourists (Fase única r1 ) | Gombe United 1-0 El-Kanemi Warriors (Fase única r5 )
+    2 jogos no mesmo dia: 2005 2005-02-13 Ifeanyi Ubah: Ifeanyi Ubah 1-1 Enugu Rangers (Fase única r1 ) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única r5 )
+    2 jogos no mesmo dia: 2005 2005-02-13 Lobi Stars: Lobi Stars 3-0 El-Kanemi Warriors (Fase única r1 ) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única r5 )
+    2 jogos no mesmo dia: 2005 2005-02-13 Nasarawa United: Shooting Stars 3-1 Nasarawa United (Fase única r1 ) | Nasarawa United 2-0 Gateway (Fase única r5 )
+    2 jogos no mesmo dia: 2005 2005-02-13 Zamfara United: Zamfara United 1-0 Sharks (Fase única r1 ) | Zamfara United 0-0 Bendel Insurance (Fase única r5 )
+    2 jogos no mesmo dia: 2009/10 2010-03-13 Heartland: Heartland 2-0 Warri Wolves (Fase única r22 ) | Gateway 0-0 Heartland (Fase única r23 )
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Crown: Dolphin 2-0 Crown (Fase única r29 ) | Enugu Rangers 2-1 Crown (Fase única r37 )
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Dolphin: Dolphin 2-0 Crown (Fase única r29 ) | ABS 0-1 Dolphin (Fase única r37 )
+    total clube com 2 jogos no mesmo dia: 14

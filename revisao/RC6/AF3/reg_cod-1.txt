@@ -1,0 +1,314 @@
+######## cod-1: edições fd 63 / 773 63 / atual 63; jogos 4451 / 4450 / 4451
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1972/73: sem_data: 2 -> 0 -> 0; anos: {} -> {'1973': 2} -> {'1973': 2}
+  1984: sem_data: 10 -> 6 -> 6; dia2: 2 -> 0 -> 0; anos: {'1984': 3} -> {'1984': 7} -> {'1984': 7}
+  1988: sem_data: 1 -> 0 -> 0; anos: {} -> {'1988': 1} -> {'1988': 1}
+  1994: sem_data: 6 -> 4 -> 4; anos: {} -> {'1994': 2} -> {'1994': 2}
+  1998: vice: 'TP Mazembe' -> 'AS Vita Club' -> 'AS Vita Club'
+  1999: sem_data: 5 -> 0 -> 0; anos: {} -> {'1999': 5} -> {'1999': 5}
+  2000: sem_data: 4 -> 9 -> 9; dia2: 7 -> 4 -> 4; anos: {'2000': 22} -> {'2000': 17} -> {'2000': 17}; [HOJE fora=0 dia2=4]
+  2001: sem_data: 1 -> 2 -> 2; dia2: 5 -> 4 -> 2; anos: {'2001': 35} -> {'2001': 34} -> {'2001': 34}; [HOJE fora=0 dia2=2]
+  2002: sem_data: 0 -> 0 -> 4; dia2: 6 -> 2 -> 0; autores: 1 -> 0 -> 0; anos: {'2002': 30} -> {'2002': 30} -> {'2002': 26}
+  2003: gols: 114 -> 114 -> 117; sem_data: 0 -> 0 -> 1; dia2: 5 -> 3 -> 1; anos: {'2003': 48} -> {'2003': 48} -> {'2003': 47}; [HOJE fora=0 dia2=1]
+  2004: dia2: 6 -> 4 -> 0
+  2005/06: jogos: 72 -> 71 -> 71; gols: 192 -> 190 -> 190; dia2: 10 -> 0 -> 0; n_cla: 21 -> 20 -> 20; autores: 58 -> 51 -> 57; anos: {'2005': 5, '2006': 67} -> {'2006': 71} -> {'2006': 71}
+  2006/07: anos: {'2006': 6, '2007': 67} -> {'2007': 73} -> {'2007': 73}; [HOJE fora=0 dia2=2]
+  2007/08: sem_data: 1 -> 0 -> 0; dia2: 2 -> 0 -> 0; autores: 137 -> 134 -> 137; anos: {'2007': 22, '2008': 91} -> {'2007': 11, '2008': 103} -> {'2007': 11, '2008': 103}
+  2008/09: dia2: 5 -> 0 -> 0; autores: 37 -> 41 -> 45
+  2010: dia2: 2 -> 0 -> 0; autores: 106 -> 106 -> 108
+  2012: sem_data: 21 -> 21 -> 24; autores: 3 -> 0 -> 0; anos: {'2012': 161} -> {'2012': 161} -> {'2012': 158}
+  2013: gols: 234 -> 234 -> 231; sem_data: 0 -> 0 -> 3; dia2: 1 -> 1 -> 0; anos: {'2013': 92} -> {'2013': 92} -> {'2013': 89}
+  2014/15: [HOJE fora=0 dia2=1]
+  2015/16: gols: 612 -> 612 -> 609; sem_data: 0 -> 0 -> 3; dia2: 4 -> 0 -> 0; autores: 1 -> 0 -> 0; anos: {'2015': 174, '2016': 112} -> {'2015': 174, '2016': 112} -> {'2015': 171, '2016': 112}
+  2016/17: gols: 649 -> 649 -> 646; [HOJE fora=0 dia2=2]
+  2017/18: jogos: 360 -> 360 -> 361; sem_data: 0 -> 0 -> 1; dia2: 5 -> 1 -> 1; [HOJE fora=0 dia2=1]
+  2018/19: dia2: 10 -> 9 -> 9; autores: 1 -> 0 -> 0; [HOJE fora=0 dia2=9]
+  2023/24: gols: 639 -> 639 -> 636; dia2: 3 -> 2 -> 2; [HOJE fora=0 dia2=2]
+  2024/25: dia2: 19 -> 14 -> 14; anos: {'2024': 142, '2025': 244} -> {'2024': 141, '2025': 245} -> {'2024': 141, '2025': 245}; [HOJE fora=0 dia2=14]
+  2025/26: gols: 1003 -> 1003 -> 1000; dia2: 3 -> 0 -> 0
+  temporadas com mudança, por campo: {'sem_data': 14, 'anos': 16, 'dia2': 17, 'vice': 1, 'autores': 8, 'gols': 7, 'jogos': 2, 'n_cla': 1}
+== jogo a jogo 773deb0b -> atual: {'obs': 165, 'data': 24, 'gols_texto': 26, 'placar': 6, 'autores_mudaram': 11, 'jogo_novo': 1}
+  -- obs (165)
+    2000  AS Vita Club x SM Sanga Balende: 'refused to continue following injury' -> ''
+    2000  TP Mazembe x DC Motema Pembe: 'decidido fora de campo; awarded 2-0; abd at 0-0 when DCMP' -> 'decidido fora de campo; awarded 2-0; abd at 0-0 when DCMP refused to continue following injury to Mwamba'
+    2001 2001-10-14 FC Saint-Eloi Lupopo x DC Motema Pembe: '' -> 'decidido fora de campo'
+    2002  SC Cilu x AS Makinku: 'vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)' -> 'vitória do SC Cilu sem placar conhecido (a página diz só quem venceu); played before Jul 14'
+    2002 2002-10-26 TP Mazembe x AS Saint-Luc: 'placar em campo 4-0; originally awarded 2-0 on Oct 23 as' -> 'placar em campo 4-0; originally awarded 2-0 on Oct 23 as St. Luc dns but LINAFOOT ordered replay'
+    2002  TP Mazembe x FC Saint-Eloi Lupopo: '' -> 'played before Jul 14'
+    2003 2003-08-31 AS Saint-Luc x OC Bukavu Dawa: 'fielded ineligible player (Bakongolia)]' -> ''
+    2003 2003-11-16 AS Saint-Luc x TS Malekesa: 'W.O.: vitória do AS Saint-Luc (a tabela conta a vitória sem gols); awarded?]  [bt' -> 'vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu); awarded?'
+    2003 2003-10-26 FC Saint-Eloi Lupopo x AS Saint-Luc: 'decidido fora de campo; awarded 3-0, St Luc suspended; jogo repetido (o primeiro foi suspenso)' -> 'decidido fora de campo; awarded 3-0, St Luc suspended'
+    2003 2003-07-22 FC Saint-Eloi Lupopo x AS Saint-Luc: 'abandonado ou suspenso com 3-0; não vale na tabela; responsible for abandonment]' -> ''
+    2003 2003-11-14 FC Saint-Eloi Lupopo x TS Malekesa: 'W.O.: vitória do FC Saint-Eloi Lupopo (a tabela conta a vitória sem gols); awarded?]  [bt' -> 'vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu); awarded?'
+    2003 2003-08-31 SC Cilu x TS Malekesa: 'decidido fora de campo; awarded 3-0; originally 0-0; Malekesa' -> 'decidido fora de campo; awarded 3-0; originally 0-0; Malekesa fielded ineligible player (Bakongolia)'
+    2003 2003-07-20 SM Sanga Balende x FC Saint-Eloi Lupopo: 'abandoned at 1-1; result apparently' -> 'abandoned at 1-1; result apparently stood although Sanga Balende were responsible for abandonment'
+    2003 2003-09-21 TS Malekesa x AS Saint-Luc: 'decidido fora de campo; at Kinshasa; awarded 0-3; originally 2-3;' -> 'decidido fora de campo; at Kinshasa; awarded 0-3; originally 2-3; Malekesa fielded ineligible player (Bakongolia)'
+    2003 2003-10-12 TS Malekesa x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 0-1; Malekesa' -> 'decidido fora de campo; awarded 0-3; originally 0-1; Malekesa fielded ineligible player (Bakongolia)'
+    2003 2003-09-17 TS Malekesa x FC Saint-Eloi Lupopo: 'decidido fora de campo; at Kinshasa; awarded 0-3; originally 1-1;' -> 'decidido fora de campo; at Kinshasa; awarded 0-3; originally 1-1; Malekesa fielded ineligible player (Bakongolia)'
+    2003 2003-09-28 TS Malekesa x SC Cilu: 'decidido fora de campo; awarded 0-3; originally 2-1; Malekesa' -> 'decidido fora de campo; awarded 0-3; originally 2-1; Malekesa fielded ineligible player (Bakongolia)'
+    2003  US Bankin x TS Malekesa: '' -> 'Jul 24 - moved forward to a date before Jul 22'
+    2004 2004-08-05 AC Capaco x AS Vita Club: 'for off-side (scored after he had whistled)' -> ''
+    2004 2004-08-03 FC Saint-Eloi Lupopo x AC Capaco: 'decidido fora de campo; awarded 2-0; abandoned at 1-1 (or 2-1) when' -> "decidido fora de campo; awarded 2-0; abandoned at 1-1 (or 2-1) when referee first disallowed Lupopo's 2nd goal for off-side (scored after he had whistled) and t"
+    2004 2004-08-05 SC Cilu x FC Saint-Eloi Lupopo: 'and then changed his mind (!) and gave the' -> ''
+    2006/07 2007-05-13 AS Kabasha x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 2-1,' -> 'decidido fora de campo; awarded 0-3; originally 2-1, Kabasha fielded ineligible Kabengele 34]                     player Ikuku Ajiribonda'
+    2006/07 2007-08-12 AS Kabasha x DC Motema Pembe: 'DCMP were late for the match in Aug 12 due' -> 'DCMP were late for the match in Aug 12 due refused to play on Aug 13'
+    2006/07 2007-08-12 AS Kabasha x DC Motema Pembe: 'refused to play on Aug 13]' -> ''
+    2007/08 2008-04-13 AS Maniema Union x AS New Soger: 'decidido fora de campo; awarded 0-3; originally 1-0,' -> 'decidido fora de campo; awarded 0-3; originally 1-0, Maniema fielded ineligible player Kalume Banga'
+    2007/08 2008-09-28 AS Maniema Union x AS Veti Club: 'decidido fora de campo; awarded 3-0; Veti dns because' -> 'decidido fora de campo; awarded 3-0; Veti dns because no flight was available'
+    2007/08 2008-06-15 AS Veti Club x AS Maniema Union: 'decidido fora de campo; awarded 3-0; originally 0-1, Embele 68]                        Maniema fielded suspend' -> 'decidido fora de campo; awarded 3-0; originally 0-1, Maniema fielded suspended player'
+    2007/08 2008-01-06 AS Veti Club x AS Momekano: 'stade Lumumba, Matadi' -> 'decidido fora de campo; stade Lumumba, Matadi'
+    2007/08 2008-09-21 SC Cilu x DC Motema Pembe: 'decidido fora de campo; awarded 0-3; abandoned at 0-1' -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 38' due to crowd trouble"
+    2008/09 2009-01-26 AC Nkoy Bilombe x OC Muungano: 'Muungano disqualified due' -> 'decidido fora de campo; Muungano disqualified due to colour clash'
+    2008/09 2009-06-16 DC Virunga x AS Vita Club: 'decidido fora de campo; awarded 0-3; abandoned at 1-1 in' -> 'decidido fora de campo; awarded 0-3; abandoned at 1-1 in injury time due to pitch invasion'
+    2008/09 2009-02-08 SM Sanga Balende x AS Inter Forces: '' -> 'decidido fora de campo'
+    2010 2010-04-09 AS Nika x AS Vita Club: 'decidido fora de campo; awarded 0-3, originally 0-0;' -> 'decidido fora de campo; awarded 0-3, originally 0-0; Nika used ineligible player'
+    2010 2010-04-18 AS Nika x TS Malekesa: 'decidido fora de campo; awarded 3-0, originally 0-0;' -> 'decidido fora de campo; awarded 3-0, originally 0-0; Malekesa used ineligible players'
+    2010 2010-05-23 AS Vita Club x TS Malekesa: 'decidido fora de campo; awarded 3-0; abandoned at 3-0' -> "decidido fora de campo; awarded 3-0; abandoned at 3-0 in 87', Malekesa walked off"
+    2010 2010-09-26 TP Mazembe x AS Vita Club: 'match finished 1-1, result only' -> 'match finished 1-1, result only homologated on Nov 3 due to crowd trouble resulting in 1 death'
+    2011 2011-09-22 DC Motema Pembe x TS Malekesa: 'decidido fora de campo; awarded 3-0, Malekesa suspended due to' -> 'decidido fora de campo; awarded 3-0, Malekesa suspended due to no show on Sep 14'
+    2011 2011-10-12 FC Saint-Eloi Lupopo x AS Vita Club: "decidido fora de campo; awarded 0-2; abandoned at 0-0 in 52' due to" -> "decidido fora de campo; awarded 0-2; abandoned at 0-0 in 52' due to crowd trouble after penalty award to V. Club"
+    2011 2011-04-16 Racing Club Kinshasa x TC Elima: 'decidido fora de campo; awarded 0-3; originally 1-0, RCK' -> 'decidido fora de campo; awarded 0-3; originally 1-0, RCK fielded ineligible player'
+    2011 2011-09-24 Racing Club Kinshasa x TS Malekesa: 'decidido fora de campo; awarded 3-0, Malekesa suspended due to' -> 'decidido fora de campo; awarded 3-0, Malekesa suspended due to no show on Sep 14'
+    2011 2011-05-01 TC Elima x CS Don Bosco: 'decidido fora de campo; awarded 3-0; originally 0-1, Don' -> 'decidido fora de campo; awarded 3-0; originally 0-1, Don Bosco fielded ineligible player'
+    2011 2011-05-01 TP Mazembe x AS Vita Club: 'Bosco fielded ineligible player]' -> ''
+    2013 2013-03-23 AS Vita Club x TP Molunge: 'decidido fora de campo; awarded 3-0, originally 2-0; Molunge' -> 'decidido fora de campo; awarded 3-0, originally 2-0; Molunge fielded ineligible player Dongo Karim'
+    2013 2013-03-20 DC Motema Pembe x TP Molunge: 'decidido fora de campo; awarded 3-0, originally 0-0; Molunge' -> 'decidido fora de campo; awarded 3-0, originally 0-0; Molunge fielded ineligible player Dongo Karim'
+    2013 2013-05-26 FC Saint-Eloi Lupopo x OC Muungano: 'decidido fora de campo; awarded 0-3 loss to both clubs; abandoned' -> "decidido fora de campo; awarded 0-3 loss to both clubs; abandoned after Muungano walked off after a home fan attempted to strangle their 'keeper"
+    2013 2013-03-23 FC Saint-Eloi Lupopo x Rojolu SC: 'fielded ineligible player Dongo Karim]' -> ''
+    2013 2013-03-31 OC Muungano x CS Makiso: 'Molunge fielded ineligible player Dongo Karim]' -> ''
+    2013 2013-04-14 TP Molunge x CS Don Bosco: 'decidido fora de campo; awarded 0-3, originally 1-1; Molunge' -> 'decidido fora de campo; awarded 0-3, originally 1-1; Molunge fielded ineligible player Dongo Karim'
+    2013 2013-05-28 TP Molunge x TP Mazembe: "fan attempted to strangle their 'keeper]" -> ''
+    2013/14 2014-02-22 AS Nika x AS Dauphin Noir: 'decidido fora de campo; awarded 0-3; originally 1-0,' -> 'decidido fora de campo; awarded 0-3; originally 1-0, Nika fielded suspended player'
+    2013/14 2014-03-18 AS Nika x CS Don Bosco: 'decidido fora de campo; awarded 0-3; abandoned at 0-1' -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 20' due to crowd trouble"
+    2013/14 2014-02-23 AS Vita Club x DC Motema Pembe: 'decidido fora de campo; awarded 3-0; abandoned at 1-0 due' -> 'decidido fora de campo; awarded 3-0; abandoned at 1-0 due to crowd trouble'
+    2013/14 2013-11-17 DC Motema Pembe x SM Sanga Balende: 'decidido fora de campo; awarded 0-3; abandoned at 0-0 in' -> "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 85' due to missiles being thrown"
+    2013/14 2013-11-17 OC Muungano x AS Vita Club: "85' due to missiles being thrown]" -> ''
+    2014/15 2015-04-12 DC Motema Pembe x SM Sanga Balende: "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 85' due to crowd trouble"
+    2014/15 2015-05-10 SM Sanga Balende x AS Vita Club: 'decidido fora de campo; awarded 0-3; abandoned at 3-3 in injury time' -> 'decidido fora de campo; awarded 0-3; abandoned at 3-3 in injury time due to crowd trouble following goal by V.Club'
+    2015/16 2015-09-29 AC Capaco x AS Nika: 'fielded four ineligible players]' -> ''
+    2015/16 2015-12-27 AS Bantous x US Tshinkunku: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to heavy rain'
+    2015/16 2016-03-05 AS Dauphin Noir x AS Vita Club: 'doubly registered player (Kabengele Ndikumana)]' -> ''
+    2015/16 2016-06-19 AS Dauphin Noir x FC Saint-Eloi Lupopo: 'incidents round 12]' -> ''
+    2015/16 2016-04-14 AS Dauphin Noir x SM Sanga Balende: 'decidido fora de campo; awarded 0-3; originally 1-0; Dauphin Noir' -> 'decidido fora de campo; awarded 0-3; originally 1-0; Dauphin Noir fielded ineligible player'
+    2015/16 2015-09-27 AS Vutuka x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 1-1, Vutuka used' -> 'decidido fora de campo; awarded 0-3; originally 1-1, Vutuka used ineligible player'
+    2015/16 2016-03-10 DC Motema Pembe x AS Dauphin Noir: 'decidido fora de campo; awarded 0-3; originally 0-0, DCMP' -> 'decidido fora de campo; awarded 0-3; originally 0-0, DCMP hooligans attacked assistant referee'
+    2015/16 2016-03-31 DC Motema Pembe x SM Sanga Balende: 'decidido fora de campo; awarded 0-3; originally 2-2; DCMP fielded' -> 'decidido fora de campo; awarded 0-3; originally 2-2; DCMP fielded suspended player (Blaise Lelo Mbele)'
+    2015/16 2016-06-22 DC Motema Pembe x TP Mazembe: "decidido fora de campo; awarded 0-3; abandoned at 1-3 in 90' due" -> "decidido fora de campo; awarded 0-3; abandoned at 1-3 in 90' due to crowd trouble"
+    2015/16 2015-09-27 FC Nord Sport x Shark XI: 'ineligible player]' -> ''
+    2015/16 2016-06-01 FC Saint-Eloi Lupopo x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 1-0; Lupopo fielded' -> 'decidido fora de campo; awarded 0-3; originally 1-0; Lupopo fielded a player under false identity'
+    2015/16  Lubumbashi Sport x AS Bantous: 'W.O.: vitória do Lubumbashi Sport (a tabela conta a vitória sem gols); possibly awarded]  [bt' -> 'vitória do Lubumbashi Sport sem placar conhecido (a página diz só quem venceu); possibly awarded'
+    2015/16 2016-06-19 OC Muungano x AS Vita Club: 'decidido fora de campo; awarded 0-3; Muungano suspended due to' -> 'decidido fora de campo; awarded 0-3; Muungano suspended due to incidents round 12'
+    2015/16 2016-03-05 OC Muungano x DC Motema Pembe: 'decidido fora de campo; awarded 0-3; originally 2-0; Muungano fielded' -> 'decidido fora de campo; awarded 0-3; originally 2-0; Muungano fielded doubly registered player (Kabengele Ndikumana)'
+    2015/16 2016-06-12 OC Muungano x SM Sanga Balende: "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 15' when" -> "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 15' when Muungano fans attacked referee"
+    2015/16 2016-05-29 SM Sanga Balende x AS Dauphin Noir: "abandoned at 4-0 in 75' when Dauphin Noir were" -> "abandoned at 4-0 in 75' when Dauphin Noir were left with 7 players; result stood"
+    2015/16 2016-05-01 SM Sanga Balende x AS Vita Club: 'a suspended player (Mukoko Amale)]' -> ''
+    2015/16 2016-03-10 Shark XI x OC Muungano: 'hooligans attacked assistant referee]' -> ''
+    2015/16 2016-04-14 Shark XI x TP Mazembe: 'fielded ineligible player]' -> ''
+    2015/16 2016-02-21 TC Elima x AS Vita Club: "decidido fora de campo; awarded 0-3, abandoned at 0-2 in 52' when" -> "decidido fora de campo; awarded 0-3, abandoned at 0-2 in 52' when Elima had only 6 players left"
+    2015/16 2016-05-01 TP Mazembe x DC Motema Pembe: 'decidido fora de campo; awarded 3-0; originally 0-0; DCMP fielded' -> 'decidido fora de campo; awarded 3-0; originally 0-0; DCMP fielded a suspended player (Mukoko Amale)'
+    2015/16 2016-06-25 TP Mazembe x OC Muungano: 'decidido fora de campo; awarded 3-0; Muungano suspended due to' -> 'decidido fora de campo; awarded 3-0; Muungano suspended due to to incidents in round 12'
+    2015/16 2015-09-29 US Socozaki x AS Dauphin Noir: 'decidido fora de campo; awarded 0-3, originally 1-1; Socozaki' -> 'decidido fora de campo; awarded 0-3, originally 1-1; Socozaki fielded four ineligible players'
+    2016/17 2017-02-16 AC Capaco x AC Nkoy Bilombe: 'rejected]' -> ''
+    2016/17 2016-10-01 AC Capaco x OC Muungano: 'decidido fora de campo; awarded 0-3; originally 0-1;' -> 'decidido fora de campo; awarded 0-3; originally 0-1; Capaco failed to pay fees; annulled'
+    2016/17 2016-10-08 AS Dauphin Noir x AC Capaco: 'decidido fora de campo; awarded 3-0; originally 2-1;' -> 'decidido fora de campo; awarded 3-0; originally 2-1; Capaco failed to pay fees; annulled'
+    2016/17 2017-02-16 AS Dauphin Noir x OC Bukavu Dawa: 'protest Dauphin Noir on ineligible player Bukavu Dawa' -> 'protest Dauphin Noir on ineligible player Bukavu Dawa rejected'
+    2016/17 2017-02-26 AS Simba x AS New Soger: 'first match Simba could host at the' -> 'first match Simba could host at the stade Manika in Kolwezi'
+    2016/17 2016-11-02 AS Simba x TP Mazembe: 'decidido fora de campo; in Lubumbashi; awarded 0-3; originally 2-1, Simba fielded' -> 'decidido fora de campo; in Lubumbashi; awarded 0-3; originally 2-1, Simba fielded three ineligible players: Mujanayi Fabembi, Mpambani Makiadi and Mwanza Muzoyi'
+    2016/17 2016-11-06 AS Veti Club x Racing Club Kinshasa: 'decidido fora de campo; awarded 0-3; Veti had changed venue of the match' -> 'decidido fora de campo; awarded 0-3; Veti had changed venue of the match to Nsanda without notifying league'
+    2016/17 2016-11-06 AS Vita Club x Shark XI: 'to Nsanda without notifying league]' -> ''
+    2016/17 2016-10-03 CS Makiso x AS Dauphin Noir: 'decidido fora de campo; awarded 0-3; originally 1-2;' -> 'decidido fora de campo; awarded 0-3; originally 1-2; Makiso failed to pay fees'
+    2016/17 2016-10-09 CS Makiso x AS Nika: 'decidido fora de campo; awarded 0-3 against both; Nika dns;' -> 'decidido fora de campo; awarded 0-3 against both; Nika dns; Makiso failed to pay fees; annulled'
+    2016/17 2017-05-08 DC Motema Pembe x FC Renaissance du Congo: 'decidido fora de campo; awarded 3-0; Renaissance "fans" had stolen three' -> 'decidido fora de campo; awarded 3-0; Renaissance "fans" had stolen three of the four corner flags; Renaissance appealed the ruling'
+    2016/17 2017-06-23 FC Renaissance du Congo x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 1-2, Renaissance' -> 'decidido fora de campo; awarded 0-3; originally 1-2, Renaissance punished for fan violence'
+    2016/17 2016-10-01 FC Saint-Eloi Lupopo x SM Sanga Balende: 'decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time' -> 'decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time after attack on Sanga Balende players'
+    2016/17 2017-05-11 OC Muungano x SM Sanga Balende: 'the ruling]' -> ''
+    2016/17 2016-12-09 TP Mazembe x AS Simba: "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 4' after Simba were" -> "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 4' after Simba were left with 6 players (having started the match with 7)"
+    2017/18 2017-11-22 AC Rangers x FC Renaissance du Congo: 'decidido fora de campo; awarded 3-0; originally 0-2, Renaissance' -> 'decidido fora de campo; awarded 3-0; originally 0-2, Renaissance fielded 3 ineligible players'
+    2017/18 2018-04-11 AS Dauphin Noir x AS Vita Club: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-4 at half-time due to' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-4 at half-time due to heavy rain'
+    2017/18 2017-12-17 AS Dauphin Noir x OC Muungano: "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 84' after" -> "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 84' after Muungano players attacked referee who had awarded a penalty to Dauphin Noir"
+    2017/18 2017-12-17 AS Maniema Union x Etoile du Kivu: 'awarded a penalty to Dauphin Noir]' -> ''
+    2017/18 2018-04-30 AS Maniema Union x SM Sanga Balende: "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 90+2' due" -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 90+2' due to pitch invasion"
+    2017/18 2017-12-17 CS Makiso x FC Mont Bleu: 'Muungano players attacked referee who had' -> ''
+    2017/18 2017-12-22 FC Mont Bleu x AS Maniema Union: 'incidents in round 5 against Dauphin Noir]' -> ''
+    2017/18 2018-04-30 FC Mont Bleu x CS Don Bosco: 'to pitch invasion]' -> ''
+    2017/18 2017-11-12 FC Renaissance du Congo x FC MK Etanchéité: 'decidido fora de campo; awarded 0-3; originally 1-0, Renaissance' -> 'decidido fora de campo; awarded 0-3; originally 1-0, Renaissance fielded ineligible players'
+    2017/18 2017-11-18 FC Renaissance du Congo x TP Molunge: 'decidido fora de campo; awarded 0-3; originally 2-0, Renaissance' -> 'decidido fora de campo; awarded 0-3; originally 2-0, Renaissance fielded ineligible players'
+    2017/18 2017-12-22 OC Muungano x DC Virunga: 'decidido fora de campo; awarded 0-3; Muungano suspended because of' -> 'decidido fora de campo; awarded 0-3; Muungano suspended because of incidents in round 5 against Dauphin Noir'
+    2017/18 2018-06-01 SM Sanga Balende x FC Mont Bleu: 'decidido fora de campo; awarded 3-0; Mont Bleu dns as there were no' -> 'decidido fora de campo; awarded 3-0; Mont Bleu dns as there were no flights from Kinshasa to Mbuji-Mayi'
+    2017/18 2018-04-12 SM Sanga Balende x TP Mazembe: 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to heavy rain'
+    2017/18 2018-02-11 TP Mazembe x FC Saint-Eloi Lupopo: "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 79' due to pitch" -> "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 79' due to pitch invasion by Lupopo supporters"
+    2017/18 2018-02-11 US Tshinkunku x JS Groupe Bazano: 'invasion by Lupopo supporters]' -> ''
+    2018/19 2018-10-05 AS Nyuki x AS Maniema Union: 'Muungano used ineligible players]' -> ''
+    2018/19 2019-01-04 FC Mont Bleu x AC Rangers: 'W.O.: vitória do FC Mont Bleu (a tabela conta a vitória sem gols); possibly awarded]  [bt' -> 'vitória do FC Mont Bleu sem placar conhecido (a página diz só quem venceu); possibly awarded'
+    2018/19 2019-01-27 FC Saint-Eloi Lupopo x AS Maniema Union: 'injury, having started the match with 7]' -> ''
+    2018/19 2018-10-05 OC Muungano x SM Sanga Balende: 'decidido fora de campo; awarded 0-3; originally 1-0,' -> 'decidido fora de campo; awarded 0-3; originally 1-0, Muungano used ineligible players'
+    2018/19 2019-01-26 TP Mazembe x AC Rangers: "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 19' when" -> "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 19' when Rangers were left with 6 players due to injury, having started the match with 7"
+    2018/19 2018-11-11 TP Mazembe x JS Groupe Bazano: 'decidido fora de campo; awarded 3-0; originally 0-1, Bazano' -> 'decidido fora de campo; awarded 3-0; originally 0-1, Bazano fielded ineligible player'
+    2020/21 2021-05-20 AS Dauphin Noir x TP Mazembe: 'decidido fora de campo; awarded 0-3; originally 2-0, Dauphin' -> 'decidido fora de campo; awarded 0-3; originally 2-0, Dauphin Noir suspended for failure to play debts'
+    2020/21 2021-05-16 AS Simba x DC Motema Pembe: 'TP Mazembe fielded suspended player]' -> ''
+    2020/21 2021-04-28 AS Vita Club x AS Dauphin Noir: 'award of 0-3 overturned by CAS' -> 'award of 0-3 overturned by CAS on Oct 8'
+    2020/21 2021-05-12 CS Don Bosco x AS Vita Club: 'award of 3-0 overturned by CAS' -> 'award of 3-0 overturned by CAS on Oct 8'
+    2020/21 2021-04-28 DC Motema Pembe x Blessing FC: 'on Oct 8]' -> ''
+    2020/21 2021-05-05 FC Renaissance du Congo x AS Vita Club: 'award of 3-0 overturned by CAS' -> 'award of 3-0 overturned by CAS on Oct 8'
+    2020/21 2021-05-16 TP Mazembe x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 3-1,' -> 'decidido fora de campo; awarded 0-3; originally 3-1, TP Mazembe fielded suspended player'
+    2020/21 2021-05-12 TP Mazembe x DC Motema Pembe: 'on Oct 8]' -> ''
+    2021/22 2021-12-26 AC Rangers x FC Renaissance du Congo: 'decidido fora de campo; awarded 3-0, Renaissance showed with' -> 'decidido fora de campo; awarded 3-0, Renaissance showed with two teams, both insisting to play'
+    2021/22 2022-06-19 AS Maniema Union x AC Rangers: "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 5' when" -> "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 5' when Rangers were left with six players, having started the match with seven"
+    2021/22 2021-12-26 AS Maniema Union x TP Mazembe: 'two teams, both insisting to play]' -> ''
+    2021/22 2021-10-09 AS Vita Club x AS Maniema Union: 'decidido fora de campo; awarded 3-0, originally 2-1;' -> 'decidido fora de campo; awarded 3-0, originally 2-1; Maniema fielded ineligible players'
+    2021/22 2021-11-04 AS Vita Club x JS Kinshasa: 'decidido fora de campo; awarded 3-0; originally 1-1; JSK used' -> 'decidido fora de campo; awarded 3-0; originally 1-1; JSK used ineligible player'
+    2021/22 2022-06-20 CS Don Bosco x SM Sanga Balende: 'started the match with seven]' -> ''
+    2021/22 2021-11-04 DC Motema Pembe x AC Rangers: 'ineligible player]' -> ''
+    2021/22 2021-10-26 FC Renaissance du Congo x AC Kuya Sport: 'ineligible player]' -> ''
+    2021/22 2022-02-09 JS Groupe Bazano x Etoile du Kivu: "decidido fora de campo; awarded 3-0; abandoned at 1-1 in 94'," -> "decidido fora de campo; awarded 3-0; abandoned at 1-1 in 94', Etoile walked off"
+    2021/22 2021-11-11 JS Kinshasa x FC Saint-Eloi Lupopo: 'decidido fora de campo; awarded 0-3; originally 1-1; JSK used' -> 'decidido fora de campo; awarded 0-3; originally 1-1; JSK used ineligible player'
+    2021/22 2021-10-26 JS Kinshasa x Racing Club Kinshasa: 'decidido fora de campo; awarded 0-3; originally 2-0; JSK used' -> 'decidido fora de campo; awarded 0-3; originally 2-0; JSK used ineligible player'
+    2021/22 2021-11-21 SM Sanga Balende x AS Maniema Union: 'decidido fora de campo; awarded 0-3; originally 1-1; home fans' -> 'decidido fora de campo; awarded 0-3; originally 1-1; home fans attacked the referees after the match'
+    2021/22 2022-01-16 TP Mazembe x AS Vita Club: 'protest Vita Club against player TPM' -> 'protest Vita Club against player TPM (Ngimbi Mvumbi)'
+    2023/24 2023-09-08 Céleste FC x DC Motema Pembe: 'decidido fora de campo; awarded 3-0; originally 1-3, DCMP used' -> 'decidido fora de campo; awarded 3-0; originally 1-3, DCMP used ineligible player'
+    2023/24 2024-01-24 DC Motema Pembe x AS Vita Club: "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 42'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-0 in 42' due to crowd trouble"
+    2023/24 2023-09-03 DC Motema Pembe x Les Aigles du Congo: 'decidido fora de campo; awarded 0-3; originally 1-0, DCMP used' -> 'decidido fora de campo; awarded 0-3; originally 1-0, DCMP used ineligible player'
+    2023/24 2024-05-04 Lubumbashi Sport x TP Mazembe: 'decidido fora de campo; awarded 0-3, originally 0-0;' -> 'decidido fora de campo; awarded 0-3, originally 0-0; Lubumbashi fielded ineligible player'
+    2023/24 2023-09-17 OC Renaissance du Congo x DC Motema Pembe: 'decidido fora de campo; awarded 3-0; originally 1-1, DCMP used' -> 'decidido fora de campo; awarded 3-0; originally 1-1, DCMP used ineligible player'
+    2024/25 2025-06-24 AS Maniema Union x DC Motema Pembe: "decidido fora de campo; awarded 3-0; abandoned at 2-0 in 64' due" -> 'decidido fora de campo; awarded 3-0; abandoned at 2-0 in 64\' due to crowd trouble by DCMP "fans"'
+    2024/25 2025-05-04 AS Maniema Union x TP Mazembe: 'decidido fora de campo; awarded 3-0; originally 0-1, Mazembe fielded' -> 'decidido fora de campo; awarded 3-0; originally 0-1, Mazembe fielded ineligible player (Patrick Mwaungulu)'
+    2024/25 2024-11-13 AS Simba x FC Saint-Eloi Lupopo: "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 59'" -> "decidido fora de campo; awarded 0-3; abandoned at 0-1 in 59' due to crowd trouble"
+    2024/25 2025-02-23 AS Vita Club x AF Anges Verts: 'abandonado ou suspenso com 0-1; não vale na tabela; result temporarily suspended due to' -> 'abandonado ou suspenso com 0-1; não vale na tabela; result temporarily suspended due to incidents caused by Vita supporters'
+    2024/25 2025-02-23 Etoile du Kivu x Céleste FC: 'incidents caused by Vita supporters]' -> ''
+    2024/25 2025-03-09 Les Aigles du Congo x AS Vita Club: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 53' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 53' due to floodlight failure"
+    2024/25 2025-04-23 Les Aigles du Congo x AS Vita Club: "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 19' due" -> "decidido fora de campo; awarded 3-0; abandoned at 1-0 in 19' due to crowd trouble"
+    2024/25 2025-04-30 Les Aigles du Congo x TP Mazembe: 'decidido fora de campo; awarded 3-0; originally 3-1, Mazembe fielded' -> 'decidido fora de campo; awarded 3-0; originally 3-1, Mazembe fielded ineligible player (Patrick Mwaungulu)'
+    2025/26 2025-11-15 AS Malole x AS Saint-Luc: 'which initially had been granted; however, later the' -> ''
+    2025/26 2026-03-01 AS Malole x US Panda B52: 'fielded two ineligible players]' -> ''
+    2025/26 2026-03-01 AS Saint-Luc x AS New Soger: 'decidido fora de campo; awarded 0-3; originally 1-0, Saint-Luc' -> 'decidido fora de campo; awarded 0-3; originally 1-0, Saint-Luc fielded two ineligible players'
+    2025/26 2026-02-19 AS Simba x FC Tanganyika: 'decidido fora de campo; awarded 0-3; originally 2-2, match was stopped' -> 'decidido fora de campo; awarded 0-3; originally 2-2, match was stopped for 10 minutes due to crowd trouble'
+    2025/26 2025-11-30 AS Vita Club x DC Motema Pembe: "abandoned at 1-1 in 90+2' due to crowd trouble;" -> "abandoned at 1-1 in 90+2' due to crowd trouble; result apparently stood"
+    2025/26 2026-05-21 AS Vita Club x Les Aigles du Congo: 'decidido fora de campo; in Kinshasa; awarded 0-3; abandoned' -> "decidido fora de campo; in Kinshasa; awarded 0-3; abandoned at 1-1 in 89' due to crowd trouble"
+    2025/26 2025-10-30 CS Manika x FC Saint-Eloi Lupopo: 'decidido fora de campo; awarded 3-0; originally 0-1, Lupopo fielded' -> 'decidido fora de campo; awarded 3-0; originally 0-1, Lupopo fielded ineligible player (Dramane Kambou)'
+    2025/26 2025-10-26 FC MK Etanchéité x AC Rangers: 'fielded suspended player]' -> ''
+    2025/26 2025-10-26 FC Renaissance du Congo x Les Aigles du Congo: 'decidido fora de campo; awarded 0-3; originally 1-1, FC Renaissance' -> 'decidido fora de campo; awarded 0-3; originally 1-1, FC Renaissance fielded suspended player'
+    2025/26 2025-12-08 FC Tanganyika x Blessing FC: 'decidido fora de campo; awarded 3-0; originally 0-0, Blessing' -> 'decidido fora de campo; awarded 3-0; originally 0-0, Blessing fielded suspended player'
+    2025/26 2025-10-23 FC Tshisekedi Kasalu x SM Sanga Balende: 'abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to' -> 'abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to insufficient light'
+    2025/26 2025-10-22 Les Aigles du Congo x FC MK Etanchéité: 'decidido fora de campo; awarded 3-0; originally 1-2, MK Etanchéité' -> 'decidido fora de campo; awarded 3-0; originally 1-2, MK Etanchéité fielded suspended player'
+    2025/26 2026-03-14 OC Renaissance du Congo x Les Aigles du Congo: "abandoned at 0-2 in 90+2' due to crowd trouble;" -> "abandoned at 0-2 in 90+2' due to crowd trouble; result apparently stood"
+    2025/26 2025-10-23 TP Mazembe x CS Manika: 'insufficient light]' -> ''
+    2025/26 2026-03-08 TP Mazembe x FC Saint-Eloi Lupopo: 'decidido fora de campo; awarded 0-3 loss against both; abandoned' -> 'decidido fora de campo; awarded 0-3 loss against both; abandoned at 0-0 at half-time due to crowd trouble'
+    2025/26 2025-11-15 US Tshinkunku x FC Tanganyika: 'decidido fora de campo; awarded 3-0, Tanganyika had requested postponement,' -> 'decidido fora de campo; awarded 3-0, Tanganyika had requested postponement, which initially had been granted; however, later the match was awarded to Tshinkunku'
+  -- data (24)
+    2001 TP Mazembe x FC Saint-Eloi Lupopo r6 rsssf:zaire01:180: '2001-10-28' -> '2001-10-30'
+    2002 AS Makinku x FC Saint-Eloi Lupopo r rsssf:zaire02:95: '2002-07-28' -> ''
+    2002 SC Cilu x AS Makinku r rsssf:zaire02:80: '2002-07-14' -> ''
+    2002 SC Cilu x FC Saint-Eloi Lupopo r rsssf:zaire02:96: '2002-07-28' -> ''
+    2002 TP Mazembe x FC Saint-Eloi Lupopo r rsssf:zaire02:81: '2002-07-14' -> ''
+    2003 FC Saint-Eloi Lupopo x AS Saint-Luc r rsssf:zaire03:50: '2003-07-20' -> '2003-07-22'
+    2003 US Bankin x TS Malekesa r rsssf:zaire03:69: '2003-07-24' -> ''
+    2004 AC Capaco x AS Vita Club r rsssf:zaire04:170: '2004-08-03' -> '2004-08-05'
+    2004 SC Cilu x FC Saint-Eloi Lupopo r rsssf:zaire04:171: '2004-08-03' -> '2004-08-05'
+    2012 AS Vita Club x AC Nkoy Bilombe r10 rsssf:zaire2012:177: '2012-06-27' -> ''
+    2012 TC Elima x AC Nkoy Bilombe r11 rsssf:zaire2012:191: '2012-06-22' -> ''
+    2012 TP Mazembe x AS Saint-Luc r14 rsssf:zaire2012:232: '2012-08-09' -> ''
+    2013 DC Virunga x AS Vita Club r13 rsssf:zaire2013:226: '2013-06-26' -> ''
+    2013 DC Virunga x DC Motema Pembe r12 rsssf:zaire2013:210: '2013-06-05' -> ''
+    2013 TP Molunge x TP Mazembe r10 rsssf:zaire2013:180: '2013-05-26' -> '2013-05-28'
+    2013 TP Molunge x US Tshinkunku r12 rsssf:zaire2013:211: '2013-06-05' -> ''
+    2015/16 AS Dauphin Noir x OC Muungano r11 rsssf:zaire2016:137: '2015-12-17' -> ''
+    2015/16 Lubumbashi Sport x AS Bantous r11 rsssf:zaire2016:551: '2015-12-10' -> ''
+    2015/16 Shark XI x AS Dragons r1 rsssf:zaire2016:219: '2015-09-21' -> ''
+    2016/17 OC Muungano x SM Sanga Balende r7 rsssf:zaire2017:759: '2017-05-08' -> '2017-05-11'
+    2018/19 FC Renaissance du Congo x AS Nyuki r16 rsssf:zaire2019:320: '2019-01-26' -> '2019-01-27'
+    2018/19 FC Saint-Eloi Lupopo x AS Maniema Union r16 rsssf:zaire2019:319: '2019-01-26' -> '2019-01-27'
+    2018/19 OC Muungano x AS Dauphin Noir r16 rsssf:zaire2019:321: '2019-01-26' -> '2019-01-27'
+    2021/22 CS Don Bosco x SM Sanga Balende r rsssf:zaire2022:353: '2022-06-19' -> '2022-06-20'
+  -- gols_texto (26)
+    2002 AS Vita Club x TP Mazembe: 'played before Jul 14' -> ''
+    2003 SC Cilu x FC Saint-Eloi Lupopo: 'Mampuya 84pen; Patrice Mungunu 56] match, Lupopo players attacked referee' -> 'Mampuya 84pen; Patrice Mungunu 56'
+    2003 TS Malekesa x AS Vita Club: 'Mayanga Baku 35]           fielded ineligible player (Bakongolia)' -> 'Mayanga Baku 35'
+    2003 TS Malekesa x FC Saint-Eloi Lupopo: 'Yanga 36; Eale 18]         Malekesa fielded ineligible player (Bakongolia)' -> 'Yanga 36; Eale 18'
+    2005 OC Mbongo Sport x US Tshinkunku: 'NB: in spite of scoring 2 away goals in a 4-4 aggregate tie, Mbongo' -> ''
+    2005/06 AC Mbilingos x TP Mazembe: '? (1st half); Mbokani 20, 60, Ilunga Mukadi 34, 58, 68, Ghislain Mvete' -> ''
+    2006/07 AS Kabasha x AS Vita Club: 'Taddi Amisi 45, Djuma 55;         Kabasha fielded ineligible Kabengele 34]                     player Ikuku Ajiribonda' -> 'Taddi Amisi 45, Djuma 55;'
+    2007/08 AS Maniema Union x AS New Soger: 'Kalume Banga 78]                  Maniema fielded ineligible' -> 'Kalume Banga 78'
+    2007/08 AS Maniema Union x TP Mazembe: 'Embele 4; Alain Kaluyitukadioko ~45, Kasongo Ngandu ~70' -> ''
+    2007/08 AS Veti Club x AS Maniema Union: '' -> 'Embele 68'
+    2007/08 SC Cilu x DC Motema Pembe: "Bokungu Ndjoli 38]                in 38' due to crowd trouble" -> 'Bokungu Ndjoli 38'
+    2008/09 TP Mazembe x DC Motema Pembe: 'Trésor Mputu Mabi 1, Alain Kaluyitukadioko 20, Déo Kanda-a-Mukok 31, Ebunga Simbi ~70og' -> ''
+    2010 AS Vita Club x TS Malekesa: "Runo Inasawa 45, 62, Mbangi Ndaya 85]         in 87', Malekesa walked off" -> 'Runo Inasawa 45, 62, Mbangi Ndaya 85'
+    2010 TP Mazembe x AS Vita Club: 'Alain Kaluyituka Dioko 85; Fongang 90+2]      homologated on Nov 3 due to crowd' -> ''
+    2012 AC Nkoy Bilombe x AS Vita Club: 'date?' -> ''
+    2012 AS Vutuka x TP Mazembe: 'date?' -> ''
+    2012 FC Saint-Eloi Lupopo x AS Vita Club: 'date?' -> ''
+    2013 TC Elima x AS Dauphin Noir: 'no date available' -> ''
+    2013 TC Elima x TP Mazembe: 'no date available' -> ''
+    2015/16 AS Nika x AC Nkoy Bilombe: 'date?' -> ''
+    2015/16 FC MK Etanchéité x Rojolu SC: 'date?' -> ''
+    2015/16 SM Sanga Balende x JS Groupe Bazano: 'date?' -> ''
+    2017/18 AS Vita Club x Racing Club Kinshasa: 'date?' -> ''
+    2018/19 Lubumbashi Sport x AS Nyuki: 'date?' -> ''
+    2019/20 FC Renaissance du Congo x SM Sanga Balende: 'NB: following serious violence from Renaissance supporters after the' -> ''
+    2023/24 AC Rangers x Les Aigles du Congo: "match initially stopped by referee after 87' due to error in time keeping;" -> "match initially stopped by referee after 87'"
+  -- placar (6)
+    2003 2003-07-22 FC Saint-Eloi Lupopo x AS Saint-Luc: - 'abd' -> 3-0 ''
+    2013 2013-04-10 TP Molunge x DC Virunga: 0-3 'awd' -> - 'awd'
+    2015/16 2015-09-20 AS Nika x CS Eldorado: 0-3 'awd' -> - 'awd'
+    2016/17 2016-10-09 CS Makiso x AS Nika: 0-3 'awd' -> - 'awd'
+    2023/24 2023-08-24 DC Motema Pembe x AC Kuya Sport: 0-3 'awd' -> - 'awd'
+    2025/26 2026-03-08 TP Mazembe x FC Saint-Eloi Lupopo: 0-3 'awd' -> - 'awd'
+  -- autores_mudaram (11)
+    2005/06 2006-03-03 AC Mbilingos 1-6 TP Mazembe: saíram [] entraram [('Ghislain Mvete', ''), ('Ilunga Mukadi', '34'), ('Ilunga Mukadi', '58'), ('Ilunga Mukadi', '68'), ('Mbokani', '20'), ('Mbokani', '60')]
+    2006/07 2007-08-26 AS Vita Club 1-2 TP Mazembe: saíram [('Patou" Kabangu Mulota', '31')] entraram [('"Patou" Kabangu Mulota', '31')]
+    2006/07 2007-07-15 DC Motema Pembe 1-0 SC Cilu: saíram [('Kalobo Mukendi "Nitendo', '78')] entraram [('Kalobo Mukendi "Nitendo"', '78')]
+    2006/07 2007-08-12 SC Cilu 0-3 TP Mazembe: saíram [('Patou" Kabangu Mulota', '29')] entraram [('"Patou" Kabangu Mulota', '29')]
+    2006/07 2007-09-16 TP Mazembe 3-0 AS Kabasha: saíram [('Patou" Kabangu Mulota', '18'), ('Patou" Kabangu Mulota', '26')] entraram [('"Patou" Kabangu Mulota', '18'), ('"Patou" Kabangu Mulota', '26')]
+    2006/07 2007-07-01 TP Mazembe 4-1 AS Vita Club: saíram [('Patou" Kabangu Mulota', '29'), ('Patou" Kabangu Mulota', '47'), ('Patou" Kabangu Mulota', '81')] entraram [('"Patou" Kabangu Mulota', '29'), ('"Patou" Kabangu Mulota', '47'), ('"Patou" Kabangu Mulota', '81')]
+    2007/08 2008-05-25 AS Maniema Union 1-2 TP Mazembe: saíram [] entraram [('Embele', '4'), ('Alain Kaluyitukadioko', '45'), ('Kasongo Ngandu', '70')]
+    2007/08 2008-05-06 TP Mazembe 3-0 AS New Soger: saíram [('Ghislain Mvete Luyeye "King', '64'), ('Ghislain Mvete Luyeye "King', '9')] entraram [('Ghislain Mvete Luyeye "King"', '64'), ('Ghislain Mvete Luyeye "King"', '9')]
+    2007/08 2008-04-13 TP Mazembe 1-1 FC Saint-Eloi Lupopo: saíram [('Ghislain Mvete Luyeye "King', '25')] entraram [('Ghislain Mvete Luyeye "King"', '25')]
+    2008/09 2009-08-20 TP Mazembe 4-0 DC Motema Pembe: saíram [] entraram [('Alain Kaluyitukadioko', '20'), ('Déo Kanda-a-Mukok', '31'), ('Ebunga Simbi', '70'), ('Trésor Mputu Mabi', '1')]
+    2010 2010-09-26 TP Mazembe 1-1 AS Vita Club: saíram [] entraram [('Fongang', '90'), ('Alain Kaluyituka Dioko', '85')]
+  -- jogo_novo (1)
+    2017/18  FC Nord Sport - FC MK Etanchéité (emp) rsssf:zaire2018:388
+== autores (linhas do gols.csv): fd 640 / 773 628 / atual 643
+== autores suspeitos de lixo: 773 0 / atual 0 (a mais no atual: 0); aspa sem par: 773 11 / atual 0
+== gols_texto com cara de nota no atual: 1
+    2023/24 AC Rangers x Les Aigles du Congo: "match initially stopped by referee after 87'"
+== varreduras no atual
+    jogo repetido: ('2006/07', '2007-08-12', 'AS Kabasha', 'DC Motema Pembe') x2
+    2 jogos no mesmo dia: 2000 2000-09-13 AS Vita Club: SM Sanga Balende 2-0 AS Vita Club (Fase final r ) | AS Vita Club 0-3 TP Mazembe (Fase final r )
+    2 jogos no mesmo dia: 2000 2000-09-13 DC Motema Pembe: TP Mazembe 2-1 DC Motema Pembe (Fase final r ) | SM Sanga Balende 0-0 DC Motema Pembe (Fase final r )
+    2 jogos no mesmo dia: 2000 2000-09-13 SM Sanga Balende: SM Sanga Balende 2-0 AS Vita Club (Fase final r ) | SM Sanga Balende 0-0 DC Motema Pembe (Fase final r )
+    2 jogos no mesmo dia: 2000 2000-09-13 TP Mazembe: TP Mazembe 2-1 DC Motema Pembe (Fase final r ) | AS Vita Club 0-3 TP Mazembe (Fase final r )
+    2 jogos no mesmo dia: 2001 2001-09-02 AS Bantous: AS Bantous - SM Sanga Balende (Primeira fase r5 n/p) | AS Bantous 1-1 TP Mazembe (Primeira fase r5 )
+    2 jogos no mesmo dia: 2001 2001-09-16 FC Saint-Eloi Lupopo: FC Saint-Eloi Lupopo 2-1 AS Saint-Luc (Primeira fase r5 ) | FC Saint-Eloi Lupopo - SM Sanga Balende (Primeira fase r6 n/p)
+    2 jogos no mesmo dia: 2003 2003-10-19 SC Cilu: SC Cilu 0-1 AS Vita Club (Segunda fase r7 ) | AS Saint-Luc 0-3 SC Cilu (Segunda fase r8 awd)
+    2 jogos no mesmo dia: 2006/07 2007-08-12 AS Kabasha: AS Kabasha - DC Motema Pembe (Fase final r9 n/p) | AS Kabasha - DC Motema Pembe (Fase final r9 n/p)
+    2 jogos no mesmo dia: 2006/07 2007-08-12 DC Motema Pembe: AS Kabasha - DC Motema Pembe (Fase final r9 n/p) | AS Kabasha - DC Motema Pembe (Fase final r9 n/p)
+    2 jogos no mesmo dia: 2014/15 2014-12-04 AS Nika: Racing Club Kinshasa 1-1 AS Nika (Primeira fase r5 ) | Shark XI 3-0 AS Nika (Primeira fase r8 awd)
+    2 jogos no mesmo dia: 2016/17 2017-03-05 AC Dibumba: AS New Soger 0-1 AC Dibumba (Primeira fase r10 ) | AC Dibumba 3-0 JS Groupe Bazano (Primeira fase r18 awd)
+    2 jogos no mesmo dia: 2016/17 2017-06-29 FC Renaissance du Congo: FC Renaissance du Congo 0-3 OC Muungano (Fase final r10 awd) | CS Don Bosco 3-0 FC Renaissance du Congo (Fase final r13 awd) | FC Renaissance du Congo 0-3 DC Motema Pembe (Fase final r14 awd)
+    2 jogos no mesmo dia: 2017/18 2018-02-04 AS Vita Club: FC Renaissance du Congo 0-3 AS Vita Club (Primeira fase r13 awd) | AS Vita Club 1-2 AC Rangers (Primeira fase r18 )
+    2 jogos no mesmo dia: 2018/19 2019-02-20 FC Saint-Eloi Lupopo: OC Muungano 0-3 FC Saint-Eloi Lupopo (Fase única r19 awd) | AS Dauphin Noir 1-0 FC Saint-Eloi Lupopo (Fase única r25 )
+    2 jogos no mesmo dia: 2018/19 2019-03-03 OC Muungano: OC Muungano 0-3 AC Rangers (Fase única r17 awd) | OC Muungano 0-3 DC Motema Pembe (Fase única r23 awd)
+    2 jogos no mesmo dia: 2018/19 2019-04-03 AS Vita Club: OC Muungano 0-3 AS Vita Club (Fase única r25 awd) | FC Mont Bleu 0-1 AS Vita Club (Fase única r28 )
+    2 jogos no mesmo dia: 2018/19 2019-04-06 Lubumbashi Sport: AS Nyuki 3-0 Lubumbashi Sport (Fase única r26 ) | Lubumbashi Sport 3-0 OC Muungano (Fase única r27 awd)
+    2 jogos no mesmo dia: 2018/19 2019-04-06 OC Muungano: AS Dragons 3-0 OC Muungano (Fase única r26 awd) | Lubumbashi Sport 3-0 OC Muungano (Fase única r27 awd)
+    2 jogos no mesmo dia: 2018/19 2019-04-07 CS Don Bosco: CS Don Bosco 3-0 OC Muungano (Fase única r28 awd) | FC Mont Bleu 1-1 CS Don Bosco (Fase única r30 )
+    2 jogos no mesmo dia: 2018/19 2019-04-14 AS Nyuki: CS Don Bosco 1-1 AS Nyuki (Fase única r21 ) | OC Muungano 0-3 AS Nyuki (Fase única r29 awd)
+    2 jogos no mesmo dia: 2018/19 2019-04-14 OC Muungano: TP Mazembe 3-0 OC Muungano (Fase única r24 awd) | OC Muungano 0-3 AS Nyuki (Fase única r29 awd)
+    2 jogos no mesmo dia: 2018/19 2019-05-28 FC Renaissance du Congo: AS Maniema Union 0-3 FC Renaissance du Congo (Fase única r26 awd) | FC Renaissance du Congo 3-0 OC Muungano (Fase única r30 awd)
+    2 jogos no mesmo dia: 2023/24 2024-01-13 SM Sanga Balende: SM Sanga Balende 3-0 JS Groupe Bazano (Primeira fase r awd) | SM Sanga Balende - TP Mazembe (Primeira fase r n/p)
+    2 jogos no mesmo dia: 2023/24 2024-01-13 TP Mazembe: TP Mazembe 5-1 Blessing FC (Primeira fase r ) | SM Sanga Balende - TP Mazembe (Primeira fase r n/p) | TP Mazembe - FC Saint-Eloi Lupopo (Primeira fase r n/p)
+    2 jogos no mesmo dia: 2024/25 2024-12-28 Etoile du Kivu: AS Maniema Union - Etoile du Kivu (Primeira fase r8 n/p) | Etoile du Kivu 1-0 DC Motema Pembe (Primeira fase r13 )
+    2 jogos no mesmo dia: 2024/25 2025-03-06 DC Motema Pembe: DC Motema Pembe - OC Bukavu Dawa (Primeira fase r17 n/p) | AF Anges Verts 3-1 DC Motema Pembe (Primeira fase r18 )
+    2 jogos no mesmo dia: 2024/25 2025-04-06 AF Anges Verts: Etoile du Kivu - AF Anges Verts (Primeira fase r19 n/p) | AS Maniema Union 3-0 AF Anges Verts (Primeira fase r26 awd)
+    2 jogos no mesmo dia: 2024/25 2025-04-06 Les Aigles du Congo: AS Dauphin Noir - Les Aigles du Congo (Primeira fase r19 n/p) | AC Rangers 0-1 Les Aigles du Congo (Primeira fase r25 )
+    2 jogos no mesmo dia: 2024/25 2025-04-09 AC Rangers: AC Rangers - OC Bukavu Dawa (Primeira fase r21 n/p) | AS Vita Club 0-1 AC Rangers (Primeira fase r26 )
+    2 jogos no mesmo dia: 2024/25 2025-04-13 AC Kuya Sport: OC Bukavu Dawa - AC Kuya Sport (Primeira fase r20 n/p) | AS Dauphin Noir - AC Kuya Sport (Primeira fase r26 n/p)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 AS Dauphin Noir: AS Vita Club - AS Dauphin Noir (Primeira fase r20 n/p) | Céleste FC - AS Dauphin Noir (Primeira fase r25 n/p) | AS Dauphin Noir - AC Kuya Sport (Primeira fase r26 n/p)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 AS Maniema Union: AS Maniema Union 1-2 DC Motema Pembe (Primeira fase r20 ) | OC Bukavu Dawa - AS Maniema Union (Primeira fase r25 n/p)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 Céleste FC: Céleste FC - AS Dauphin Noir (Primeira fase r25 n/p) | OC Renaissance du Congo 1-1 Céleste FC (Primeira fase r26 )
+    2 jogos no mesmo dia: 2024/25 2025-04-13 DC Motema Pembe: AS Maniema Union 1-2 DC Motema Pembe (Primeira fase r20 ) | DC Motema Pembe - Etoile du Kivu (Primeira fase r26 n/p)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 Etoile du Kivu: FC New Jak - Etoile du Kivu (Primeira fase r20 n/p) | Etoile du Kivu - OC Renaissance du Congo (Primeira fase r25 n/p) | DC Motema Pembe - Etoile du Kivu (Primeira fase r26 n/p)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 FC New Jak: FC New Jak - Etoile du Kivu (Primeira fase r20 n/p) | AF Anges Verts 3-1 FC New Jak (Primeira fase r25 )
+    2 jogos no mesmo dia: 2024/25 2025-04-13 OC Bukavu Dawa: OC Bukavu Dawa - AC Kuya Sport (Primeira fase r20 n/p) | OC Bukavu Dawa - AS Maniema Union (Primeira fase r25 n/p) | Les Aigles du Congo - OC Bukavu Dawa (Primeira fase r26 n/p)
+    2 jogos no mesmo dia: 2024/25 2025-04-13 OC Renaissance du Congo: Etoile du Kivu - OC Renaissance du Congo (Primeira fase r25 n/p) | OC Renaissance du Congo 1-1 Céleste FC (Primeira fase r26 )
+    total clube com 2 jogos no mesmo dia: 38

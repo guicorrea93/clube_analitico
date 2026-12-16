@@ -1,0 +1,356 @@
+=== 8c2778dd 2026-12-16 Coleta América do Sul: parecer de 10/12, resto dos abertos (parte 2)
+- rsssf_sul: data inexistente vira vazia (bol-1 29/02/1998); per-1: ano fora da
+  edição (1950 com 1943) e ordem estável das quartas de 1991
+- chi-1: artilheiros de 1968, 2013/14, 2014/15 e 2020 pela 3ª fonte; datas de
+  jan-mar/2020 em 2020; rebaixados de 1997; Green Cross na RM
+- col-2: temporada 2026 (2026-I e 2026-II); col-1: n_clubes (CO-019)
+- copas (ARGCOPA-003): col-copa 2014 Santa Fe 2-2 Quindío e 2020 Santa Fe 0-0
+  América; chi-copa 2019/20 Palestino x Santiago Morning W.O.; cidades de
+  Atlético Vinotinto, Orsomarso e 3 de Febrero
+- arg-1: datas herdadas da RSSSF em 1907 e 1920 ficam vazias; notas 1926/1929
+- ven-1: nota de 1986 (VEN1-009)
+- documentação, COMECE-AQUI e pedidos-sulamerica.md (ids abertos e recarga)
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/arg-1/explicacoes.py                        |   12 +
+ coleta/chi-1/clubes_chi.py                         |    2 +-
+ coleta/chi-1/conferir.py                           |    5 +-
+ coleta/chi-1/explicacoes.py                        |   19 +-
+ coleta/chi-1/importar.py                           |   30 +-
+ coleta/chi-copa/importar.py                        |    6 +-
+ coleta/col-1/importar.py                           |    4 +-
+ coleta/col-2/baixar_wikipedia.py                   |    4 +-
+ coleta/col-2/clubes_col2.py                        |    5 +
+ coleta/col-2/edicoes.py                            |   10 +-
+ coleta/col-copa/clubes_copa.py                     |    5 +-
+ coleta/col-copa/importar.py                        |   12 +-
+ coleta/comum-sulamerica/COMECE-AQUI.md             |    2 +-
+ coleta/comum-sulamerica/documentacao/README.md     |   18 +-
+ coleta/comum-sulamerica/documentacao/arg-1.md      |   12 +-
+ coleta/comum-sulamerica/documentacao/bol-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/chi-1.md      |   47 +-
+ coleta/comum-sulamerica/documentacao/col-1.md      |    4 +-
+ coleta/comum-sulamerica/documentacao/col-2.md      |   34 +-
+ coleta/comum-sulamerica/documentacao/par-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/par-2.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/per-1.md      |    4 +-
+ coleta/comum-sulamerica/documentacao/uru-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/uru-2.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/ven-1.md      |    5 +-
+ coleta/comum-sulamerica/rsssf_sul.py               |    6 +-
+ coleta/ecu-copa/clubes_copa.py                     |    3 +-
+ coleta/par-copa/clubes_copa.py                     |    4 +-
+ coleta/per-1/importar.py                           |    3 +-
+ coleta/per-1/wikipedia_jogos.py                    |    3 +
+ coleta/ven-1/explicacoes.py                        |    3 +
+ data/coleta/arg-1/pacote/partidas.csv              |   90 +-
+ data/coleta/arg-copa/wikipedia/es_2013-14.txt      | 1776 ++++++++
+ data/coleta/arg-copa/wikipedia/es_2014-15.txt      | 2014 ++++++++++
+ data/coleta/arg-copa/wikipedia/es_2015-16.txt      | 1315 ++++++
+ data/coleta/arg-copa/wikipedia/es_2018-19.txt      | 1565 +++++++
+ data/coleta/bol-1/pacote/partidas.csv              |    6 +-
+ data/coleta/chi-1/pacote/artilheiros.csv           |    7 +-
+ data/coleta/chi-1/pacote/cartoes.csv               |  135 +
+ data/coleta/chi-1/pacote/classificacao_final.csv   |    4 +-
+ data/coleta/chi-1/pacote/clubes.csv                |    2 +-
+ data/coleta/chi-1/pacote/conferencia.csv           |    2 +-
+ data/coleta/chi-1/pacote/gols.csv                  |   58 +
+ data/coleta/chi-1/pacote/partidas.csv              |   56 +-
+ .../coleta/chi-1/wikipedia/es_2013-14_clausura.txt | 3803 ++++++++++++++++++
+ .../coleta/chi-1/wikipedia/es_2014-15_apertura.txt | 3270 +++++++++++++++
+ .../coleta/chi-1/wikipedia/es_2014-15_clausura.txt | 4113 +++++++++++++++++++
+ data/coleta/chi-1/wikipedia/es_2020.txt            | 4250 ++++++++++++++++++++
+ data/coleta/chi-copa/pacote/clubes.csv             |    2 +-
+ data/coleta/chi-copa/pacote/conferencia.csv        |    2 +-
+ data/coleta/chi-copa/pacote/partidas.csv           |    2 +-
+ data/coleta/chi-copa/wikipedia/es_2019.txt         | 1257 ++++++
+ data/coleta/col-1/pacote/edicoes.csv               |    2 +-
+ data/coleta/col-2/pacote/classificacao_final.csv   |   32 +
+ data/coleta/col-2/pacote/clubes.csv                |   30 +-
+ data/coleta/col-2/pacote/conferencia.csv           |    2 +
+ data/coleta/col-2/pacote/edicoes.csv               |    2 +
+ data/coleta/col-2/pacote/fases.csv                 |    6 +
+ data/coleta/col-2/pacote/partidas.csv              |  292 ++
+ data/coleta/col-2/pacote/tabelas_publicadas.csv    |   32 +
+ data/coleta/col-2/wikipedia/es_2026.txt            | 3685 +++++++++++++++++
+ .../coleta/col-copa/pacote/classificacao_final.csv |    8 +-
+ data/coleta/col-copa/pacote/clubes.csv             |    2 +-
+ data/coleta/col-copa/pacote/conferencia.csv        |    4 +-
+ data/coleta/col-copa/pacote/edicoes.csv            |    4 +-
+ data/coleta/col-copa/pacote/partidas.csv           |    4 +-
+ data/coleta/ecu-2/pacote/clubes.csv                |    2 +-
+ data/coleta/ecu-copa/pacote/clubes.csv             |    2 +-
+ .../coleta/par-copa/pacote/classificacao_final.csv |   37 +-
+ data/coleta/par-copa/pacote/clubes.csv             |    4 +-
+ data/coleta/par-copa/pacote/edicoes.csv            |    2 +-
+ data/coleta/par-copa/pacote/partidas.csv           |    2 +-
+ data/coleta/per-1/pacote/fases.csv                 |    4 +-
+ data/coleta/per-1/pacote/partidas.csv              |   34 +-
+ docs/coleta/pedidos-sulamerica.md                  |   58 +
+ 75 files changed, 28030 insertions(+), 221 deletions(-)
+=== 558f0bc7 2026-12-15 coleta sul-americana: parecer de 10/12, par-2 e parte do resto dos abertos
+par-2 (PAR2-001, 008 a 021): D-68 e D-69 nas observações; Meilicke = General Caballero e
+C.A.L.T. = Atlético Corrales (também na par-1); Soccerway como 3ª fonte (placares, datas,
+protesto de 2011, 112 jogos de 2017); tabelas da RSSSF que caíam como repetidas; Ovetense
+2017; artilheiros da lista da RSSSF; desempates pela data; edição 2026 (D-30).
+CHICOPA-003 (pênaltis "resultado penalti" no wiki_copas; 2011 em fase de pontos), BOL1-012,
+RC5-026, RC5-027, RC5-032 e RC5-034. Detalhe no fim de docs/coleta/pedidos-sulamerica.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/bol-1/explicacoes.py                        |    3 +
+ coleta/bol-1/importar.py                           |    3 +
+ coleta/chi-copa/importar.py                        |   13 +-
+ coleta/comum-sulamerica/COMECE-AQUI.md             |    1 +
+ coleta/comum-sulamerica/documentacao/README.md     |   26 +-
+ coleta/comum-sulamerica/documentacao/arg-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/arg-2.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/bol-1.md      |    6 +-
+ coleta/comum-sulamerica/documentacao/chi-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/col-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/ecu-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/ecu-2.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/par-1.md      |    4 +-
+ coleta/comum-sulamerica/documentacao/par-2.md      |  142 +-
+ coleta/comum-sulamerica/documentacao/per-1.md      |   11 +-
+ coleta/comum-sulamerica/documentacao/uru-1.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/uru-2.md      |    2 +-
+ coleta/comum-sulamerica/documentacao/ven-1.md      |    7 +-
+ coleta/comum-sulamerica/wiki_copas.py              |    7 +-
+ coleta/par-1/clubes_par.py                         |    3 +-
+ coleta/par-1/importar.py                           |    7 +-
+ coleta/par-2/baixar_wikipedia.py                   |    4 +-
+ coleta/par-2/campeoes_wiki.py                      |    4 +-
+ coleta/par-2/clubes_par2.py                        |   10 +-
+ coleta/par-2/conferir.py                           |    6 +-
+ coleta/par-2/edicoes.py                            |   18 +-
+ coleta/par-2/explicacoes.py                        |  111 +-
+ coleta/par-2/importar.py                           |  102 +-
+ coleta/par-2/soccerway.py                          |   67 +
+ coleta/par-2/wiki_tabelas.py                       |    2 +-
+ coleta/par-copa/clubes_copa.py                     |    3 +-
+ coleta/per-1/importar.py                           |    4 +-
+ coleta/ven-1/importar.py                           |    6 +
+ coleta/ven-1/ler_rsssf.py                          |    5 +
+ data/coleta/bol-1/pacote/artilheiros.csv           |    2 +-
+ data/coleta/bol-1/pacote/gols.csv                  |    4 +-
+ .../coleta/chi-copa/pacote/classificacao_final.csv |   50 +-
+ data/coleta/chi-copa/pacote/edicoes.csv            |    2 +-
+ data/coleta/chi-copa/pacote/fases.csv              |    9 +-
+ data/coleta/chi-copa/pacote/partidas.csv           |   52 +-
+ data/coleta/par-1/pacote/classificacao_final.csv   |    2 +-
+ data/coleta/par-1/pacote/clubes.csv                |    3 +-
+ data/coleta/par-1/pacote/partidas.csv              |    4 +-
+ data/coleta/par-1/pacote/tabelas_publicadas.csv    |    2 +-
+ data/coleta/par-2/pacote/artilheiros.csv           |   17 +-
+ data/coleta/par-2/pacote/classificacao_final.csv   |  110 +-
+ data/coleta/par-2/pacote/clubes.csv                |   67 +-
+ data/coleta/par-2/pacote/competicao.json           |    2 +-
+ data/coleta/par-2/pacote/conferencia.csv           |   29 +-
+ data/coleta/par-2/pacote/edicoes.csv               |   33 +-
+ data/coleta/par-2/pacote/fases.csv                 |    9 +-
+ data/coleta/par-2/pacote/gols.csv                  |   48 +-
+ data/coleta/par-2/pacote/partidas.csv              |  406 +++-
+ data/coleta/par-2/pacote/tabelas_publicadas.csv    |  270 ++-
+ data/coleta/par-2/soccerway/sw_2010.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2011.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2012.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2013.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2014.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2015.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2016.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2017.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2018.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2019.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2021.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2022.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2023.txt            |    2 +
+ data/coleta/par-2/soccerway/sw_2024.txt            |    2 +
+ data/coleta/par-2/wikipedia/es_2026.txt            | 2274 ++++++++++++++++++++
+ data/coleta/par-copa/pacote/clubes.csv             |    2 +-
+ data/coleta/per-1/pacote/edicoes.csv               |   20 +-
+ data/coleta/ven-1/pacote/edicoes.csv               |    2 +-
+ data/coleta/ven-1/pacote/fases.csv                 |   10 +-
+ data/coleta/ven-1/pacote/partidas.csv              |  328 +--
+ docs/coleta/pedidos-sulamerica.md                  |   60 +
+ 75 files changed, 3846 insertions(+), 590 deletions(-)
+=== 33a203ec 2026-12-15 Coleta Brasil: parecer de 11/12 (itens 1 a 4) e aviso 10 do agente 1
+- Código comum: a volta com placar espelhado não é mais apagada (RC5-002, 003, 004); eliminados por pontos no total
+  (RC5-014, D-02); título dividido sem "vice" para o 3º (RC5-005, 006); o ogol não traz de volta os cancelados da
+  RSSSF (BRAL1-003, RC5-019).
+- Vices sem fonte: BA 1916, CE 1946, PR 1964 (com a fase final), SC 1964 e 1966, Cabofriense 1999 (RC5-001/020).
+- Clubes em dobro: 14 de Julho de Livramento x Passo Fundo (RC5-101); Guarani (Bandeirantes) no PR (RC5-102).
+- Altos: BRARJ1-002, BRASC1-004, BRPA1-002, BRPA1-003 (PA 2006 sem o Re-Pa de julho do ogol).
+- Aviso 10: "Brasília EC" vira "Brasília" na Copa, Séries C e D (RC5-089); W.O. da Série D 2014 sem gols (RC-005).
+- Série C: pênaltis das voltas de 1994 invertidos (leitor tomava "[pen 2-4]" por data); acesso de 1999 só Fluminense
+  e São Raimundo (Módulo Amarelo no banco); voltam os "rebaixado" de 2009 a 2021.
+- Recado no fim de docs/coleta/pedidos.md; documentação e COMECE-AQUI atualizados.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum/COMECE-AQUI.md                     | 14 +++++++---
+ coleta/comum/documentacao/README.md             | 34 ++++++++++++-------------
+ coleta/comum/documentacao/bra-al-1.md           | 16 ++++++++----
+ coleta/comum/documentacao/bra-ba-1.md           |  2 +-
+ coleta/comum/documentacao/bra-ce-1.md           |  4 ++-
+ coleta/comum/documentacao/bra-copa-do-brasil.md |  2 +-
+ coleta/comum/documentacao/bra-go-1.md           |  2 +-
+ coleta/comum/documentacao/bra-mg-1.md           | 16 ++++++------
+ coleta/comum/documentacao/bra-mt-1.md           |  2 +-
+ coleta/comum/documentacao/bra-pa-1.md           | 18 ++++++++-----
+ coleta/comum/documentacao/bra-pe-1.md           |  2 +-
+ coleta/comum/documentacao/bra-pr-1.md           | 30 ++++++++++++----------
+ coleta/comum/documentacao/bra-rj-1.md           | 17 +++++++------
+ coleta/comum/documentacao/bra-rs-1.md           | 30 ++++++++++++++--------
+ coleta/comum/documentacao/bra-sc-1.md           |  9 +++++--
+ coleta/comum/documentacao/bra-serie-c.md        |  6 ++---
+ coleta/comum/documentacao/bra-serie-d.md        | 14 +++++-----
+ coleta/comum/documentacao/bra-sp-1.md           |  2 +-
+ coleta/comum/documentacao/bra-sp-2.md           |  2 +-
+ coleta/comum/placares_corrigidos.py             | 10 ++++++++
+ coleta/comum/rsssf.py                           | 28 ++++++++++++++++----
+ 21 files changed, 164 insertions(+), 96 deletions(-)
+=== ae42712e 2026-12-15 coleta sul-americana: parecer de 10/12, blocos 2 e 3 (código comum e notas)
+Leitor de datas: intervalo (1º dia ou sem data), ida e volta no colchete,
+texto depois da data, "[dates?]", fase nova sem herdar data (RC5-033,
+BOL1-001, VENCOPA-001, CH-012, RC5-028). D-02 no par-1, uru-1 e per-1
+1981/1983 (RC5-025, UY-006). "Relegation Playoff" não é queda, com cada
+playoff conferido (PAR2-003); par-2: rebaixados pela Wikipédia, desempates
+fora da soma, tabela partida não é grupo, fase final na ordem (PAR2-002,
+004 a 007). Notas D-26, D-29 f, D-54, D-18 a. PE-003, VEN1-001.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/arg-1/importar.py                         |    3 +-
+ coleta/arg-2/importar.py                         |   12 +-
+ coleta/bol-1/baixar_wikipedia.py                 |    5 +-
+ coleta/bol-1/campeoes_wiki.py                    |   23 +
+ coleta/bol-1/importar.py                         |   26 +-
+ coleta/col-1/conferir.py                         |    9 +
+ coleta/col-1/importar.py                         |    3 +-
+ coleta/col-2/importar.py                         |    3 +-
+ coleta/comum-sulamerica/COMECE-AQUI.md           |    2 +-
+ coleta/comum-sulamerica/copa_rsssf.py            |   12 +-
+ coleta/comum-sulamerica/documentacao/README.md   |   12 +-
+ coleta/comum-sulamerica/documentacao/arg-1.md    |    4 +-
+ coleta/comum-sulamerica/documentacao/arg-2.md    |    1 +
+ coleta/comum-sulamerica/documentacao/bol-1.md    |   10 +-
+ coleta/comum-sulamerica/documentacao/chi-1.md    |    2 +-
+ coleta/comum-sulamerica/documentacao/col-1.md    |    4 +-
+ coleta/comum-sulamerica/documentacao/ecu-1.md    |    2 +-
+ coleta/comum-sulamerica/documentacao/ecu-2.md    |    2 +-
+ coleta/comum-sulamerica/documentacao/par-1.md    |    7 +-
+ coleta/comum-sulamerica/documentacao/par-2.md    |   12 +-
+ coleta/comum-sulamerica/documentacao/per-1.md    |    6 +-
+ coleta/comum-sulamerica/documentacao/uru-1.md    |    6 +-
+ coleta/comum-sulamerica/documentacao/uru-2.md    |    4 +-
+ coleta/comum-sulamerica/documentacao/ven-1.md    |   13 +-
+ coleta/comum-sulamerica/rsssf_sul.py             |   89 +-
+ coleta/ecu-1/importar.py                         |    8 +-
+ coleta/ecu-2/importar.py                         |   13 +-
+ coleta/par-1/importar.py                         |   18 +-
+ coleta/par-2/clubes_par2.py                      |    4 +-
+ coleta/par-2/edicoes.py                          |    3 +
+ coleta/par-2/importar.py                         |   72 +-
+ coleta/per-1/importar.py                         |   22 +-
+ coleta/uru-1/importar.py                         |   32 +-
+ coleta/uru-2/importar.py                         |    3 +-
+ coleta/ven-1/importar.py                         |    3 +-
+ coleta/ven-1/ler_rsssf.py                        |   12 +-
+ data/coleta/arg-1/pacote/classificacao_final.csv |    4 +-
+ data/coleta/arg-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/arg-1/pacote/gols.csv                |    1 -
+ data/coleta/arg-1/pacote/partidas.csv            |    2 +-
+ data/coleta/arg-2/pacote/classificacao_final.csv |    2 +-
+ data/coleta/arg-2/pacote/edicoes.csv             |    2 +-
+ data/coleta/arg-2/pacote/partidas.csv            |  160 +-
+ data/coleta/arg-copa/pacote/partidas.csv         |   72 +-
+ data/coleta/bol-1/pacote/classificacao_final.csv |    6 +-
+ data/coleta/bol-1/pacote/edicoes.csv             |   14 +-
+ data/coleta/bol-1/pacote/partidas.csv            |    8 +-
+ data/coleta/bol-1/wikipedia/es_campeoes.txt      | 2250 ++++++++++++++++++++
+ data/coleta/chi-1/pacote/partidas.csv            |    6 +-
+ data/coleta/chi-copa/pacote/partidas.csv         |  328 +--
+ data/coleta/chi-copa/wikipedia/es_2016.txt       | 2480 ++++++++++++++++++++++
+ data/coleta/col-1/pacote/classificacao_final.csv |   32 +-
+ data/coleta/col-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/col-1/pacote/partidas.csv            |  224 +-
+ data/coleta/ecu-1/pacote/classificacao_final.csv |   96 +-
+ data/coleta/ecu-2/pacote/classificacao_final.csv |    2 +-
+ data/coleta/ecu-2/pacote/edicoes.csv             |    2 +-
+ data/coleta/par-1/pacote/classificacao_final.csv |  552 ++---
+ data/coleta/par-1/pacote/partidas.csv            |    8 +-
+ data/coleta/par-2/pacote/classificacao_final.csv |  154 +-
+ data/coleta/par-2/pacote/edicoes.csv             |    4 +-
+ data/coleta/par-2/pacote/fases.csv               |    4 +-
+ data/coleta/par-2/pacote/partidas.csv            |  496 ++---
+ data/coleta/per-1/pacote/classificacao_final.csv |   68 +-
+ data/coleta/per-1/pacote/partidas.csv            |    8 +-
+ data/coleta/uru-1/pacote/classificacao_final.csv |  152 +-
+ data/coleta/uru-2/pacote/classificacao_final.csv |    2 +-
+ data/coleta/ven-1/pacote/classificacao_final.csv |    2 +-
+ data/coleta/ven-1/pacote/conferencia.csv         |    2 +-
+ data/coleta/ven-1/pacote/edicoes.csv             |    2 +-
+ data/coleta/ven-1/pacote/fases.csv               |    2 +-
+ data/coleta/ven-1/pacote/gols.csv                |    1 -
+ data/coleta/ven-1/pacote/partidas.csv            |  542 ++---
+ data/coleta/ven-1/pacote/tabelas_publicadas.csv  |   42 +-
+ data/coleta/ven-copa/pacote/gols.csv             |   76 +-
+ data/coleta/ven-copa/pacote/partidas.csv         |  650 +++---
+ docs/coleta/pedidos-sulamerica.md                |   77 +
+ 77 files changed, 7034 insertions(+), 1967 deletions(-)
+=== 0633c0d5 2026-12-11 coleta sul-americana: parecer de 10/12, bloco 1 (regressões)
+RC5-023 (ecu-1 1972 Emelec campeão em 1º), RC5-029 (ven-1 1969 vice
+Valencia), RC5-024 (chi-1 2020 rebaixados), RC5-030 (ven-1 2020 fases),
+RC5-031 (ven-copa datas da Wikipédia fora da janela), RC5-035 (uru-2
+1953 vice Progreso). Código comum: ordem_fases determinística (ecu-1
+1995 volta à ordem de 03/12); chi-1 1977 sem a data errada do ogol.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/chi-1/importar.py                         |  11 +-
+ coleta/comum-sulamerica/COMECE-AQUI.md           |   1 +
+ coleta/comum-sulamerica/copa_rsssf.py            |  21 +-
+ coleta/comum-sulamerica/documentacao/README.md   |  28 +-
+ coleta/comum-sulamerica/documentacao/arg-1.md    |   8 -
+ coleta/comum-sulamerica/documentacao/arg-2.md    |  13 +-
+ coleta/comum-sulamerica/documentacao/bol-1.md    |   7 -
+ coleta/comum-sulamerica/documentacao/chi-1.md    |  12 +-
+ coleta/comum-sulamerica/documentacao/col-1.md    |  11 +-
+ coleta/comum-sulamerica/documentacao/col-2.md    |   4 +-
+ coleta/comum-sulamerica/documentacao/ecu-1.md    |   7 +-
+ coleta/comum-sulamerica/documentacao/ecu-2.md    |   6 +-
+ coleta/comum-sulamerica/documentacao/par-1.md    |   9 +-
+ coleta/comum-sulamerica/documentacao/par-2.md    |  26 +-
+ coleta/comum-sulamerica/documentacao/per-1.md    |   8 +-
+ coleta/comum-sulamerica/documentacao/uru-1.md    |   5 -
+ coleta/comum-sulamerica/documentacao/uru-2.md    |   9 +-
+ coleta/comum-sulamerica/documentacao/ven-1.md    |  27 +-
+ coleta/comum-sulamerica/ordem_final.py           |   7 +-
+ coleta/ecu-1/importar.py                         |   4 +
+ coleta/uru-2/explicacoes.py                      |   3 +
+ coleta/uru-2/importar.py                         |   3 +
+ coleta/ven-1/conferir.py                         |   2 +-
+ coleta/ven-1/edicoes.py                          |   3 +
+ coleta/ven-1/explicacoes.py                      |   7 +
+ coleta/ven-1/importar.py                         |  15 +-
+ coleta/ven-1/ler_rsssf.py                        |   8 +-
+ data/coleta/chi-1/pacote/classificacao_final.csv |   4 +-
+ data/coleta/chi-1/pacote/partidas.csv            |   2 +-
+ data/coleta/ecu-1/pacote/classificacao_final.csv |  12 +-
+ data/coleta/uru-2/pacote/classificacao_final.csv |   2 +-
+ data/coleta/ven-1/pacote/classificacao_final.csv |   4 +-
+ data/coleta/ven-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/ven-1/pacote/edicoes.csv             |   4 +-
+ data/coleta/ven-1/pacote/fases.csv               |   6 +-
+ data/coleta/ven-1/pacote/partidas.csv            | 350 +++++++++++------------
+ data/coleta/ven-1/pacote/tabelas_publicadas.csv  |  34 +--
+ data/coleta/ven-copa/pacote/partidas.csv         |  36 +--
+ docs/coleta/pedidos-sulamerica.md                |  34 +++
+ 39 files changed, 408 insertions(+), 347 deletions(-)

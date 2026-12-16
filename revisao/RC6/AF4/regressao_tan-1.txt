@@ -1,0 +1,120 @@
+######## tan-1: edições 62 -> 62; jogos 5929 -> 5945; clubes 82 -> 82
+  1999: sem_data: 0 -> 7
+  2001: sem_data: 1 -> 32; autores: 1 -> 0
+  2002: jogos: 148 -> 156; gols: 300 -> 302; sem_data: 1 -> 2
+  2003: jogos: 127 -> 132; sem_data: 0 -> 16; sem_rodada: 75 -> 77
+  2004: sem_data: 5 -> 12; autores: 97 -> 100
+  2005: sem_data: 0 -> 10; autores: 209 -> 212
+  2006: jogos: 161 -> 164; sem_data: 1 -> 4; sem_rodada: 142 -> 145
+  edições com mudança por campo: {'sem_data': 7, 'autores': 7, 'jogos': 3, 'gols': 1, 'sem_rodada': 2}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 0 (lista no detalhe)
+  pares com nº de jogos diferente: 16; mando trocado: 0; placar diferente: 1; data diferente: 84
+    nº jogos do par 2002 ['Bandari', 'CDA Dodoma']: 1 -> 2
+    nº jogos do par 2002 ['Bandari', 'KJ977 Meru Warriors']: 1 -> 2
+    nº jogos do par 2002 ['CDA Dodoma', 'Simba']: 1 -> 2
+    nº jogos do par 2002 ['Coastal Union', 'JKT Tanzania']: 0 -> 1
+    nº jogos do par 2002 ['Coastal Union', 'Msimbazi Rovers']: 1 -> 2
+    nº jogos do par 2002 ['Coastal Union', 'Pallsons']: 0 -> 1
+    nº jogos do par 2002 ['Mji Mpwapwa', 'Reli Morogoro']: 1 -> 2
+    nº jogos do par 2002 ['Moro United', 'Simba']: 1 -> 2
+    nº jogos do par 2003 ['Arusha FC', 'Mtibwa Sugar']: 1 -> 2
+    nº jogos do par 2003 ['KJ977 Meru Warriors', 'Vijana']: 1 -> 2
+    nº jogos do par 2003 ['Kahama United', 'Tanzania Prisons']: 2 -> 3
+    nº jogos do par 2003 ['Maji Maji', 'Mji Mpwapwa']: 1 -> 2
+    nº jogos do par 2003 ['Mmbanga', 'Reli Morogoro']: 1 -> 2
+    nº jogos do par 2006 ['Ashanti United', 'Kahama United']: 0 -> 1
+    nº jogos do par 2006 ['Kagera Sugar', 'Moro United']: 1 -> 2
+    nº jogos do par 2006 ['Kagera Sugar', 'Young Africans']: 2 -> 3
+    placar/mando 2002 ['Bandari', 'Polisi Morogoro']: [('Bandari', '', '', 'awd'), ('Polisi Morogoro', '', '', 'wo')] -> [('Bandari', '2', '0', 'awd'), ('Polisi Morogoro', '', '', 'wo')]
+  pares com data que existia e sumiu: 71
+    1999 ['Arusha FC', 'Mtibwa Sugar']: ['1999-03-03', '1999-09-18'] -> ['1999-03-03'] | obs: ['']
+    1999 ['Kariakoo', 'Young Africans']: ['1999-04-21', '1999-08-04'] -> ['1999-04-21'] | obs: ['']
+    1999 ['Lipuli', 'Milambo']: ['1999-07-22', '1999-09-18'] -> ['1999-07-22'] | obs: ['']
+    1999 ['Maji Maji', 'Tukuyu Stars']: ['1999-08-04', '1999-09-12'] -> ['1999-09-12'] | obs: ['']
+    1999 ['Milambo', 'Tanzania Prisons']: ['1999-03-21', '1999-09-18'] -> ['1999-03-21'] | obs: ['decidido fora de campo; awarded 2-0']
+    1999 ['Milambo', 'Tukuyu Stars']: ['1999-04-07', '1999-08-04'] -> ['1999-04-07'] | obs: ['decidido fora de campo; awarded 2-0']
+    1999 ['Toto Africans', 'Tukuyu Stars']: ['1999-03-21', '1999-09-18'] -> ['1999-03-21'] | obs: ['']
+    2001 ['Arusha FC', 'Coastal Union']: ['2001-02-21', '2001-04-28', '2001-07-04'] -> ['2001-02-21', '2001-04-28'] | obs: ['decidido fora de campo; awarded 0-2, originally 2-1']
+    2001 ['Arusha FC', 'KJ44 Karume Rangers']: ['2001-02-24', '2001-05-07', '2001-07-04'] -> ['2001-02-24', '2001-07-04'] | obs: ['abandonado ou suspenso; não vale na tabela']
+    2001 ['Arusha FC', 'Mji Mpwapwa']: ['2001-03-25'] -> [] | obs: ['inferred; home/away unknown']
+    2001 ['Bandari', 'KJ977 Meru Warriors']: ['2001-08-04', '2001-09-05'] -> ['2001-09-05'] | obs: ['']
+    2001 ['Bandari', 'Mji Mpwapwa']: ['2001-03-17'] -> [] | obs: ['inferred; home/away unknown']
+    2001 ['Bandari', 'Nazareth']: ['2001-03-10', '2001-05-10'] -> ['2001-03-10'] | obs: ['inferred']
+    2001 ['CDA Dodoma', 'Pamba']: ['2001-03-28', '2001-06-30'] -> ['2001-06-30'] | obs: ['inferred; home/away unknown']
+    2001 ['CDA Dodoma', 'Singida United']: ['2001-02-28', '2001-05-10'] -> ['2001-02-28'] | obs: ['inferred; or vs KJ82 Rangers']
+    2001 ['CDA Dodoma', 'Tanzania Prisons']: ['2001-04-04', '2001-06-16', '2001-07-17'] -> ['2001-06-16', '2001-07-17'] | obs: ['inferred, home/away unknown']
+    2001 ['Coastal Union', 'KJ977 Meru Warriors']: ['2001-08-16', '2001-09-19'] -> ['2001-09-19'] | obs: ['home/away not known']
+    2001 ['Coastal Union', 'Maji Maji']: ['2001-03-07', '2001-05-10', '2001-05-17'] -> ['2001-03-07', '2001-05-17'] | obs: ['inferred']
+    2001 ['KJ44 Karume Rangers', 'Nazareth']: ['2001-03-03', '2001-04-28'] -> ['2001-03-03'] | obs: ['inferred, home/away unknown']
+    2001 ['KJ44 Karume Rangers', 'Tukuyu Stars']: ['2001-04-28', '2001-06-28'] -> ['2001-06-28'] | obs: ['inferred, home/away unknown']
+    2001 ['KJ977 Meru Warriors', 'Pamba']: ['2001-03-22'] -> [] | obs: ['inferred; home/away unknown']
+    2001 ['KJ977 Meru Warriors', 'Reli Morogoro']: ['2001-04-04', '2001-06-30'] -> ['2001-06-30'] | obs: ['inferred, home/away unknown']
+    2001 ['Kagera Stars', 'Kariakoo']: ['2001-04-04'] -> [] | obs: ['decidido fora de campo; jogo anulado; inferred, home/away unknown; Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados']
+    2001 ['Kagera Stars', 'Young Africans']: ['2001-03-15', '2001-04-28'] -> ['2001-03-15'] | obs: ['jogo anulado (5-1); inferred, home/away unknown; annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados']
+    2001 ['Kahama United', 'Moro United']: ['2001-02-28', '2001-05-10'] -> ['2001-02-28'] | obs: ['inferred; or vs CDA']
+    2001 ['Kariakoo', 'Singida United']: ['2001-04-04'] -> [] | obs: ['inferred, home/away unknown']
+    2001 ['Lipuli', 'Reli Morogoro']: ['2001-04-04', '2001-06-20'] -> ['2001-06-20'] | obs: ['inferred, home/away unknown']
+    2001 ['Maji Maji', 'Milambo']: ['2001-04-04', '2001-07-04'] -> ['2001-07-04'] | obs: ['inferred, home/away unknown']
+    2001 ['Maji Maji', 'Mji Mpwapwa']: ['2001-02-24', '2001-04-28'] -> ['2001-02-24'] | obs: ['inferred, home/away unknown']
+    2001 ['Milambo', 'Mtibwa Sugar']: ['2001-02-24', '2001-04-28'] -> ['2001-02-24'] | obs: ['inferred, home/away unknown']
+    2001 ['Milambo', 'Nazareth']: ['2001-04-04'] -> [] | obs: ['inferred, home/away unknown']
+    2001 ['Mji Mpwapwa', 'Nazareth']: ['2001-02-28', '2001-05-10'] -> ['2001-02-28'] | obs: ['inferred']
+    2001 ['Mji Mpwapwa', 'Tukuyu Stars']: ['2001-03-03', '2001-05-10'] -> ['2001-03-03'] | obs: ['inferred']
+    2001 ['Moro United', 'Tanzania Prisons']: ['2001-04-07', '2001-07-04', '2001-08-08', '2001-09-30'] -> ['2001-04-07', '2001-08-08', '2001-09-30'] | obs: ['']
+    2001 ['Pamba', 'Reli Morogoro']: ['2001-03-03', '2001-05-10'] -> ['2001-03-03'] | obs: ['inferred']
+    2001 ['Pamba', 'Singida United']: ['2001-04-04'] -> [] | obs: ['inferred, home/away unknown']
+    2001 ['Simba', 'Toto Africans']: ['2001-04-14', '2001-04-28'] -> ['2001-04-14'] | obs: ['inferred, home/away unknown']
+    2001 ['Singida United', 'Tanzania Prisons']: ['2001-03-22', '2001-06-13'] -> ['2001-06-13'] | obs: ['inferred; home/away unknown']
+    2002 ['Kahama United', 'Mtibwa Sugar']: ['2002-05-08', '2002-06-13', '2002-08-21', '2002-11-13'] -> ['2002-05-08', '2002-06-13', '2002-11-13'] | obs: ['']
+    2003 ['Arusha FC', 'Kahama United']: ['2003-09-13', '2003-11-17'] -> ['2003-11-17'] | obs: ['inferred']
+    2003 ['Arusha FC', 'Pallsons']: ['2003-08-27', '2003-11-02'] -> ['2003-08-27'] | obs: ['vitória do Arusha FC sem placar conhecido (a página diz só quem venceu)']
+    2003 ['Arusha FC', 'Tanzania Prisons']: ['2003-08-30', '2003-11-02'] -> ['2003-08-30'] | obs: ['vitória do Tanzania Prisons sem placar conhecido (a página diz só quem venceu)']
+    2003 ['Arusha FC', 'Twiga Sports']: ['2003-09-27', '2003-11-02'] -> ['2003-09-27'] | obs: ['pontos para o Arusha FC (decisão fora de campo); placar em campo 2-0; decidido fora de campo; probably awarded 2-0']
+    2003 ['Coastal Union', 'Maji Maji']: ['2003-05-28', '2003-07-13'] -> ['2003-07-13'] | obs: ['']
+    2003 ['Kahama United', 'Mtibwa Sugar']: ['2003-09-17', '2003-11-02'] -> ['2003-09-17'] | obs: ['vitória do Mtibwa Sugar sem placar conhecido (a página diz só quem venceu)']
+    2003 ['Kahama United', 'Reli Morogoro']: ['2003-06-06', '2003-07-06'] -> ['2003-07-06'] | obs: ['']
+    2003 ['Kahama United', 'Twiga Sports']: ['2003-09-15', '2003-11-02'] -> ['2003-09-15'] | obs: ['vitória do Twiga Sports sem placar conhecido (a página diz só quem venceu)']
+    2003 ['Mji Mpwapwa', 'Simba']: ['2003-06-18', '2003-07-10'] -> ['2003-06-18'] | obs: ['']
+    2003 ['Mtibwa Sugar', 'Nazareth']: ['2003-05-28', '2003-07-02', '2003-08-02'] -> ['2003-07-02', '2003-08-02'] | obs: ['']
+    2003 ['Mtibwa Sugar', 'Pallsons']: ['2003-09-03', '2003-11-02'] -> ['2003-09-03'] | obs: ['vitória do Mtibwa Sugar sem placar conhecido (a página diz só quem venceu)']
+    2003 ['Pallsons', 'Tanzania Prisons']: ['2003-09-17', '2003-11-02'] -> ['2003-09-17'] | obs: ['vitória do Pallsons sem placar conhecido (a página diz só quem venceu)']
+    2003 ['Pallsons', 'Twiga Sports']: ['2003-09-13', '2003-11-02'] -> ['2003-09-13'] | obs: ['pontos para o Pallsons (decisão fora de campo); placar em campo 2-0; decidido fora de campo; probably awarded 2-0']
+    2003 ['Tanzania Prisons', 'Twiga Sports']: ['2003-09-25', '2003-11-02'] -> ['2003-09-25'] | obs: ['vitória do Tanzania Prisons sem placar conhecido (a página diz só quem venceu)']
+    2004 ['Bandari', 'Reli Kigoma']: ['2004-05-12', '2004-06-06'] -> ['2004-06-06'] | obs: ['jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada']
+    2004 ['Bandari', 'Transit Camp']: ['2004-05-05', '2004-06-02'] -> ['2004-06-02'] | obs: ['inferred']
+    2004 ['KJ44 Karume Rangers', 'Transit Camp']: ['2004-05-12', '2004-06-05'] -> ['2004-06-05'] | obs: ['inferred']
+    2004 ['Kahama United', 'Mji Mpwapwa']: ['2004-05-01', '2004-07-03'] -> ['2004-05-01'] | obs: ['inferred']
+    2004 ['Polisi Dodoma', 'Transit Camp']: ['2004-04-17', '2004-07-03'] -> ['2004-04-17'] | obs: ['inferred; Jul 26?']
+    2004 ['Tanzania Prisons', 'Vijana']: ['2004-05-12', '2004-06-05'] -> ['2004-06-05'] | obs: ['inferred']
+    2004 ['Transit Camp', 'Vijana']: ['2004-04-22', '2004-07-03'] -> ['2004-04-22'] | obs: ['inferred']
+    2005 ['Ashanti United', 'Kagera Sugar']: ['2005-04-17', '2005-07-25'] -> ['2005-07-25'] | obs: ['home/away unclear; Apr/May']
+    2005 ['Ashanti United', 'Kahama United']: ['2005-04-17', '2005-07-27'] -> ['2005-07-27'] | obs: ['home/away unclear; Apr/May; 2-2?']
+    2005 ['Ashanti United', 'Mji Mpwapwa']: ['2005-04-17', '2005-09-17'] -> [] | obs: ['home/away unclear; Apr/May', 'inferred; home/away unclear']
+    2005 ['Ashanti United', 'Tanzania Prisons']: ['2005-04-17', '2005-06-12', '2005-10-19'] -> ['2005-06-12', '2005-10-19'] | obs: ['home/away unclear; Apr/May; 0-0?']
+    2005 ['Kagera Sugar', 'Kahama United']: ['2005-04-17', '2005-07-20'] -> [] | obs: ['home/away unclear; Apr/May; 1-0?', 'vitória do Kagera Sugar sem placar conhecido (a página diz só quem venceu); ?']
+    2005 ['Kagera Sugar', 'Maji Maji']: ['2005-04-17', '2005-06-01', '2005-10-15'] -> ['2005-06-01', '2005-10-15'] | obs: ['home/away unclear; Apr/May']
+    2005 ['Kagera Sugar', 'Tanzania Prisons']: ['2005-04-17'] -> [] | obs: ['home/away unclear; Apr/May; 1-1?']
+    2005 ['Kahama United', 'Moro United']: ['2005-04-17', '2005-06-12', '2005-10-15'] -> ['2005-06-12', '2005-10-15'] | obs: ['home/away unclear; Apr/May']
+    2006 ['JKT Tanzania', 'Transit Camp']: ['2006-03-01', '2006-03-22'] -> ['2006-03-22'] | obs: ['']
+    2006 ['Kahama United', 'Simba']: ['2006-03-20', '2006-09-06'] -> ['2006-09-06'] | obs: ['']
+    2006 ['Simba', 'Twiga Sports']: ['2006-05-01', '2006-10-25'] -> ['2006-10-25'] | obs: ['']
+  jogos com data mudada: 50 em 5 edições (lista no detalhe)
+    contagem no pacote de 773deb0b: {'repetido': 1, 'mesmo dia': 66}
+  -- varreduras no pacote atual (tan-1)
+    contagem: {'repetido': 1, 'mesmo dia': 7}
+  -- linhas de varredura NOVAS (não estavam em 773deb0b): 1
+    2 jogos no mesmo dia: 2002 2002-05-11 Reli Morogoro: Mji Mpwapwa - Reli Morogoro (Primeira fase 3) | Nazareth 0-3 Reli Morogoro (Primeira fase 5)
+    jogo repetido: ('2001', '2001-05-04', 'Mtibwa Sugar', 'Nazareth') x2
+    excluído/anulado: 2001 24º Kagera Stars J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulad'
+    excluído/anulado: 2004 18º Kariakoo J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kariakoo foi desclassificado em 5/7; a campanha foi anulada'
+    excluído/anulado: 2004 19º Pallsons J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Pallsons desistiu em 3/6; a campanha foi anulada'
+    excluído/anulado: 2004 20º Reli Kigoma J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Reli foi desclassificado em 5/7; a campanha foi anulada'
+    2 jogos no mesmo dia: 2001 2001-05-04 Mtibwa Sugar: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-04 Nazareth: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-06-16 Arusha FC: Maji Maji 0-2 Arusha FC (Primeira fase ) | Nazareth 2-1 Arusha FC (Primeira fase )
+    2 jogos no mesmo dia: 2002 2002-05-08 Bandari: Simba 1-1 Bandari (Primeira fase 3) | Polisi Morogoro - Bandari (Primeira fase 4)
+    2 jogos no mesmo dia: 2002 2002-05-11 Reli Morogoro: Mji Mpwapwa - Reli Morogoro (Primeira fase 3) | Nazareth 0-3 Reli Morogoro (Primeira fase 5)
+    2 jogos no mesmo dia: 2003 2003-06-25 Young Africans: KJ977 Meru Warriors 0-2 Young Africans (Primeira fase ) | Pallsons 0-3 Young Africans (Primeira fase )
+    2 jogos no mesmo dia: 2005 2005-10-19 Ashanti United: Young Africans 3-1 Ashanti United (Fase única ) | Tanzania Prisons 1-1 Ashanti United (Fase única )

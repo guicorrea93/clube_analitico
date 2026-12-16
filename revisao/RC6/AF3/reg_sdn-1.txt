@@ -1,0 +1,115 @@
+######## sdn-1: edições fd 61 / 773 61 / atual 61; jogos 4497 / 4497 / 4497
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1965: vice: '' -> 'Al-Shati de Atbara' -> 'Al-Shati de Atbara'; n_cla: 1 -> 2 -> 2
+  2000: fora: 0 -> 55 -> 0; dia2: 1 -> 0 -> 0; anos: {'2000': 104} -> {'2000': 49, '2001': 55} -> {'2000': 49, '2001': 55}
+  2007: sem_data: 1 -> 0 -> 0; anos: {'2007': 131} -> {'2007': 132} -> {'2007': 132}
+  2008: dia2: 2 -> 0 -> 0
+  2009: dia2: 2 -> 0 -> 0
+  2014: [HOJE fora=0 dia2=1]
+  2015: dia2: 1 -> 0 -> 0
+  2016: dia2: 1 -> 0 -> 0
+  2019/20: dia2: 20 -> 20 -> 0; anos: {'2019': 205, '2020': 67} -> {'2019': 205, '2020': 67} -> {'2019': 135, '2020': 137}
+  2020/21: anos: {'2020': 17, '2021': 223} -> {'2020': 12, '2021': 228} -> {'2020': 12, '2021': 228}
+  temporadas com mudança, por campo: {'vice': 1, 'n_cla': 1, 'fora': 1, 'dia2': 6, 'anos': 4, 'sem_data': 1}
+== jogo a jogo 773deb0b -> atual: {'obs': 23, 'data': 70}
+  -- obs (23)
+    2009 2009-03-09 Al-Shimali de Atbara x Al-Hilal de Port Sudan: 'decidido fora de campo; awarded 0-2, originally 1-0;' -> 'decidido fora de campo; awarded 0-2, originally 1-0; Shimali used suspended player'
+    2009 2009-03-09 Hay Al-Arab x Al-Mawrada: 'Shimali used suspended player]' -> ''
+    2010 2010-03-06 Al-Hilal de Kaduqli x Al-Hilal de Port Sudan: 'young, shortly after. RIP]' -> ''
+    2010 2010-03-06 Al-Merreikh x Al-Amal de Atbara: 'abandonado ou suspenso; não vale na tabela; abandoned after Endurance Idahor (Merreikh)' -> 'abandonado ou suspenso; não vale na tabela; abandoned after Endurance Idahor (Merreikh) collapsed on the field and died, 25 years young, shortly after. RIP'
+    2010 2010-03-06 Hay Al-Arab x Al-Mawrada: 'collapsed on the field and died, 25 years' -> ''
+    2014 2014-10-22 Al-Amal de Atbara x Al-Hilal de Kaduqli: 'fielded suspended player]' -> ''
+    2014 2014-07-20 Al-Nil de Hasahisa x Al-Khartoum: 'decidido fora de campo; awarded 0-3; originally 0-0,' -> 'decidido fora de campo; awarded 0-3; originally 0-0, Nil used suspended player'
+    2014 2014-10-22 Al-Nsor x Al-Ahli de Cartum: 'decidido fora de campo; awarded 3-0; originally 0-0; Ahli' -> 'decidido fora de campo; awarded 3-0; originally 0-0; Ahli fielded suspended player'
+    2014 2014-07-20 Al-Rabta de Kosti x Al-Nsor: 'Nil used suspended player]' -> ''
+    2015 2015-08-27 Al-Hilal de Kaduqli x Al-Merreikh: 'decidido fora de campo; awarded 0-2, originally 0-0; Hilal' -> 'decidido fora de campo; awarded 0-2, originally 0-0; Hilal used suspended player'
+    2016 2016-03-21 Al-Hilal de Al-Fasher x Al-Ahli de Wad Medani: 'decidido fora de campo; awarded 0-2; originally 1-1, Hilal used' -> 'decidido fora de campo; awarded 0-2; originally 1-1, Hilal used ineligible player'
+    2018 2018-10-03 Al-Hilal de El Obeid x Al-Hilal de Omdurman: 'player Merreikh Al-Fasher; originally 2-1]' -> ''
+    2018 2018-10-03 Al-Merreikh de Al-Fasher x Al-Merreikh: 'decidido fora de campo; awarded 0-2 by CAS on 20 Feb 2020 due to suspended' -> 'decidido fora de campo; awarded 0-2 by CAS on 20 Feb 2020 due to suspended player Merreikh Al-Fasher; originally 2-1'
+    2019/20 2020-10-01 Al-Ahli de Shendi x Al-Ahli de Merowe: 'used ineligible player]' -> ''
+    2019/20 2020-10-01 Al-Amal de Atbara x Hay Al-Arab: 'used ineligible player]' -> ''
+    2019/20 2020-10-01 Al-Hilal de El Obeid x Al-Merreikh de Al-Fasher: 'decidido fora de campo; awarded 2-0; originally 1-1, Merreikh Al-Fasher' -> 'decidido fora de campo; awarded 2-0; originally 1-1, Merreikh Al-Fasher used ineligible player'
+    2019/20 2020-10-01 Al-Hilal de Kaduqli x Al-Hilal de Al-Fasher: 'decidido fora de campo; awarded 2-0; originally 2-2, Hilal Al-Fasher' -> 'decidido fora de campo; awarded 2-0; originally 2-2, Hilal Al-Fasher used ineligible player'
+    2020/21 2021-01-01 Al-Ahli de Merowe x Al-Hilal de Omdurman: 'used suspended player]' -> ''
+    2020/21 2021-01-01 Al-Hilal de Kaduqli x Hay Al-Wadi: 'decidido fora de campo; awarded 0-2; originally 0-0; Hilal Kd' -> 'decidido fora de campo; awarded 0-2; originally 0-0; Hilal Kd used suspended player'
+    2025 2025-07-07 Al-Ahli de Wad Medani x Al-Amal de Atbara: 'ineligible player (Muhammad Al-Tayeb Muhammad Ahmed)]' -> ''
+    2025 2025-07-07 Al-Merreikh de El Obeid x Al-Merreikh: 'decidido fora de campo; awarded 0-3; originally 1-1, Merreikh Obayed fielded' -> 'decidido fora de campo; awarded 0-3; originally 1-1, Merreikh Obayed fielded ineligible player (Muhammad Al-Tayeb Muhammad Ahmed)'
+    2025 2025-02-04 Al-Merreikh de Nyala x Al-Zamala: 'decidido fora de campo; awarded 0-3; originally 1-1; Nyala' -> 'decidido fora de campo; awarded 0-3; originally 1-1; Nyala fielded ineligible player'
+    2025 2025-01-27 Al-Rabta de Kosti x Al-Merreikh de El Obeid: 'decidido fora de campo; awarded 0-3; originally 1-0; Rabta' -> 'decidido fora de campo; awarded 0-3; originally 1-0; Rabta fielded suspended player'
+  -- data (70)
+    2019/20 Al-Ahli de Atbara x Al-Ahli de Cartum r30 rsssf:soed2020:517: '2019-10-02' -> '2020-10-02'
+    2019/20 Al-Ahli de Atbara x Al-Hilal de Kaduqli r27 rsssf:soed2020:476: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Ahli de Atbara x Al-Rabta de Kosti r29 rsssf:soed2020:502: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Ahli de Atbara x Hay Al-Arab r34 rsssf:soed2020:557: '2019-10-13' -> '2020-10-13'
+    2019/20 Al-Ahli de Cartum x Al-Ahli de Shendi r33 rsssf:soed2020:547: '2019-10-16' -> '2020-10-16'
+    2019/20 Al-Ahli de Cartum x Al-Falah de Atbara r28 rsssf:soed2020:491: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Ahli de Cartum x Al-Hilal de Kaduqli r32 rsssf:soed2020:540: '2019-10-06' -> '2020-10-06'
+    2019/20 Al-Ahli de Cartum x Al-Hilal de Omdurman r31 rsssf:soed2020:525: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Ahli de Cartum x Al-Merreikh r29 rsssf:soed2020:497: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Ahli de Cartum x Al-Shorta Al-Qadarif r23 rsssf:soed2020:427: '2019-10-20' -> '2020-10-20'
+    2019/20 Al-Ahli de Merowe x Al-Ahli de Atbara r31 rsssf:soed2020:527: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Ahli de Merowe x Al-Amal de Atbara r28 rsssf:soed2020:488: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Ahli de Merowe x Al-Merreikh de Al-Fasher r29 rsssf:soed2020:500: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Ahli de Shendi x Al-Ahli de Merowe r30 rsssf:soed2020:511: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Ahli de Shendi x Al-Hilal de Kaduqli r31 rsssf:soed2020:528: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Ahli de Shendi x Al-Hilal de Omdurman r26 rsssf:soed2020:471: '2019-10-20' -> '2020-10-20'
+    2019/20 Al-Ahli de Shendi x Al-Shorta Al-Qadarif r29 rsssf:soed2020:498: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Amal de Atbara x Al-Ahli de Shendi r34 rsssf:soed2020:559: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Amal de Atbara x Al-Hilal de El Obeid r29 rsssf:soed2020:499: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Amal de Atbara x Hay Al-Arab r30 rsssf:soed2020:513: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Falah de Atbara x Al-Amal de Atbara r27 rsssf:soed2020:478: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Falah de Atbara x Al-Hilal de Al-Fasher r34 rsssf:soed2020:565: '2019-10-20' -> '2020-10-20'
+    2019/20 Al-Falah de Atbara x Al-Merreikh r30 rsssf:soed2020:514: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Hilal de Al-Fasher x Al-Ahli de Atbara r28 rsssf:soed2020:490: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Hilal de Al-Fasher x Al-Ahli de Merowe r33 rsssf:soed2020:549: '2019-10-16' -> '2020-10-16'
+    2019/20 Al-Hilal de Al-Fasher x Al-Amal de Atbara r32 rsssf:soed2020:535: '2019-10-06' -> '2020-10-06'
+    2019/20 Al-Hilal de Al-Fasher x Al-Hilal de Omdurman r9 rsssf:soed2020:187: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Hilal de Al-Fasher x Al-Rabta de Kosti r31 rsssf:soed2020:530: '2019-10-23' -> '2020-10-23'
+    2019/20 Al-Hilal de Al-Fasher x Hay Al-Wadi r29 rsssf:soed2020:503: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Hilal de El Obeid x Al-Hilal de Omdurman r33 rsssf:soed2020:548: '2019-10-16' -> '2020-10-16'
+    2019/20 Al-Hilal de El Obeid x Al-Merreikh de Al-Fasher r30 rsssf:soed2020:512: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Hilal de El Obeid x Hay Al-Arab r27 rsssf:soed2020:482: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Hilal de El Obeid x Hay Al-Wadi r34 rsssf:soed2020:561: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Hilal de Kaduqli x Al-Ahli de Merowe r34 rsssf:soed2020:560: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Hilal de Kaduqli x Al-Hilal de Al-Fasher r30 rsssf:soed2020:510: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Hilal de Kaduqli x Al-Hilal de Omdurman r29 rsssf:soed2020:501: '2019-09-28' -> '2020-09-28'
+    2019/20 Al-Hilal de Omdurman x Al-Ahli de Merowe r27 rsssf:soed2020:479: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Hilal de Omdurman x Al-Khartoum r30 rsssf:soed2020:509: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Hilal de Omdurman x Al-Merreikh r34 rsssf:soed2020:567: '2019-10-24' -> '2020-10-24'
+    2019/20 Al-Khartoum x Al-Ahli de Atbara r33 rsssf:soed2020:546: '2019-10-16' -> '2020-10-16'
+    2019/20 Al-Khartoum x Al-Hilal de El Obeid r28 rsssf:soed2020:493: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Khartoum x Al-Merreikh r27 rsssf:soed2020:475: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Khartoum x Al-Merreikh de Al-Fasher r31 rsssf:soed2020:524: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Khartoum x Al-Rabta de Kosti r32 rsssf:soed2020:534: '2019-10-06' -> '2020-10-06'
+    2019/20 Al-Merreikh x Al-Ahli de Atbara r32 rsssf:soed2020:536: '2019-10-06' -> '2020-10-06'
+    2019/20 Al-Merreikh x Al-Amal de Atbara r33 rsssf:soed2020:545: '2019-10-16' -> '2020-10-16'
+    2019/20 Al-Merreikh x Al-Hilal de El Obeid r31 rsssf:soed2020:522: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Merreikh x Al-Merreikh de Al-Fasher r23 rsssf:soed2020:425: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Merreikh x Al-Rabta de Kosti r28 rsssf:soed2020:492: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Merreikh x Hay Al-Wadi r26 rsssf:soed2020:470: '2019-10-20' -> '2020-10-20'
+    2019/20 Al-Merreikh de Al-Fasher x Al-Ahli de Cartum r27 rsssf:soed2020:477: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Merreikh de Al-Fasher x Al-Falah de Atbara r33 rsssf:soed2020:551: '2019-10-16' -> '2020-10-16'
+    2019/20 Al-Merreikh de Al-Fasher x Al-Hilal de Kaduqli r24 rsssf:soed2020:441: '2019-10-20' -> '2020-10-20'
+    2019/20 Al-Merreikh de Al-Fasher x Al-Hilal de Omdurman r32 rsssf:soed2020:537: '2019-10-06' -> '2020-10-06'
+    2019/20 Al-Merreikh de Al-Fasher x Al-Shorta Al-Qadarif r28 rsssf:soed2020:489: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Rabta de Kosti x Al-Ahli de Cartum r34 rsssf:soed2020:563: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Rabta de Kosti x Al-Ahli de Shendi r27 rsssf:soed2020:480: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Rabta de Kosti x Hay Al-Wadi r30 rsssf:soed2020:515: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Shorta Al-Qadarif x Al-Hilal de Al-Fasher r27 rsssf:soed2020:481: '2019-09-16' -> '2020-09-16'
+    2019/20 Al-Shorta Al-Qadarif x Al-Hilal de El Obeid r32 rsssf:soed2020:538: '2019-10-06' -> '2020-10-06'
+    2019/20 Al-Shorta Al-Qadarif x Al-Khartoum r34 rsssf:soed2020:562: '2019-10-18' -> '2020-10-18'
+    2019/20 Al-Shorta Al-Qadarif x Al-Rabta de Kosti r33 rsssf:soed2020:552: '2019-10-16' -> '2020-10-16'
+    2019/20 Hay Al-Arab x Al-Ahli de Shendi r32 rsssf:soed2020:539: '2019-10-06' -> '2020-10-06'
+    2019/20 Hay Al-Arab x Al-Falah de Atbara r31 rsssf:soed2020:523: '2019-10-04' -> '2020-10-04'
+    2019/20 Hay Al-Arab x Al-Hilal de Kaduqli r28 rsssf:soed2020:487: '2019-09-19' -> '2020-09-19'
+    2019/20 Hay Al-Arab x Al-Khartoum r29 rsssf:soed2020:504: '2019-09-28' -> '2020-09-28'
+    2019/20 Hay Al-Wadi x Al-Falah de Atbara r32 rsssf:soed2020:541: '2019-10-06' -> '2020-10-06'
+    2019/20 Hay Al-Wadi x Al-Hilal de Kaduqli r33 rsssf:soed2020:550: '2019-10-16' -> '2020-10-16'
+    2019/20 Hay Al-Wadi x Al-Hilal de Omdurman r28 rsssf:soed2020:486: '2019-09-19' -> '2020-09-19'
+    2019/20 Hay Al-Wadi x Al-Shorta Al-Qadarif r31 rsssf:soed2020:526: '2019-10-04' -> '2020-10-04'
+== autores (linhas do gols.csv): fd 21 / 773 21 / atual 21
+== autores suspeitos de lixo: 773 0 / atual 0 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    2 jogos no mesmo dia: 2014 2014-10-22 Al-Ittihad de Wad Medani: Al-Ittihad de Wad Medani 0-1 Al-Hilal de Al-Fasher (Fase única r21 ) | Al-Merreikh de Al-Fasher 1-0 Al-Ittihad de Wad Medani (Fase única r26 )
+    total clube com 2 jogos no mesmo dia: 1

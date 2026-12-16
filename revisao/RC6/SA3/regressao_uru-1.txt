@@ -1,0 +1,38 @@
+===== uru-1: edições 126 -> 126; clubes 84 -> 84
+  total jogos: 12456 -> 12456
+  total gols: 35118 -> 35118
+  total sem_data: 4827 -> 4827
+  total fora: 6 -> 6
+  total ncls: 1550 -> 1550
+-- por edição (só o que mudou):
+  1938: rebaixados: 'Liverpool de Montevideo' -> ''
+  1939: rebaixados: 'Bella Vista' -> ''
+  1940: rebaixados: 'Bella Vista' -> ''
+  1951: rebaixados: '' -> 'Montevideo Wanderers'
+  1994: rebaixados: 'Bella Vista, Rampla Juniors' -> 'Bella Vista'
+  2002: rebaixados: 'Bella Vista, Cerro, Juventud de Las Piedras, Paysandú Bella Vista, Progreso, Racing de Montevideo, River Plate de Montevideo, Tacuarembó' -> 'Paysandú Bella Vista, Progreso, Racing de Montevideo'
+  2006/07: rebaixados: 'Cerrito, Progreso, Rentistas, Rocha FC' -> 'Cerrito, Rentistas, Rocha FC'
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  1938: 1 linhas: Liverpool de Montevideo 11º/20J/7p/rebaixado -> 11º/20J/7p/
+  1939: 1 linhas: Bella Vista 11º/20J/15p/rebaixado -> 11º/20J/15p/
+  1940: 1 linhas: Bella Vista 11º/20J/8p/rebaixado -> 11º/20J/8p/
+  1951: 1 linhas: Montevideo Wanderers 10º/18J/11p/ -> 10º/18J/11p/rebaixado
+  1994: 1 linhas: Rampla Juniors 10º/24J/19p/rebaixado -> 10º/24J/19p/
+  2001: 14 linhas: Nacional 1º/17J/31p/campeao -> 1º/37J/74p/campeao; Danubio 2º/17J/38p/vice -> 2º/37J/79p/vice; Peñarol 3º/17J/39p/ -> 3º/35J/76p/; Defensor Sporting 4º/17J/36p/ -> 4º/35J/62p/; Montevideo Wanderers 7º/17J/27p/ -> 5º/35J/56p/; Fénix 6º/17J/29p/ -> 6º/35J/52p/ ...
+  2002: 15 linhas: Nacional 1º/17J/32p/campeao -> 1º/37J/77p/campeao; Danubio 2º/17J/32p/vice -> 2º/37J/63p/vice; Peñarol 3º/17J/36p/ -> 3º/35J/79p/; Fénix 4º/17J/32p/ -> 4º/35J/65p/; Defensor Sporting 6º/17J/31p/ -> 5º/35J/58p/; Plaza Colonia 5º/17J/32p/ -> 6º/35J/54p/ ...
+  2004: 13 linhas: Danubio 1º/17J/41p/campeao -> 1º/37J/84p/campeao; Nacional 2º/17J/29p/vice -> 2º/37J/68p/vice; Defensor Sporting 3º/17J/22p/ -> 3º/38J/66p/; Peñarol 5º/17J/32p/ -> 4º/35J/58p/; Liverpool de Montevideo 6º/17J/29p/ -> 5º/35J/57p/; Cerrito 4º/17J/33p/ -> 6º/35J/48p/ ...
+  2006/07: 1 linhas: Progreso 13º/30J/31p/rebaixado -> 13º/30J/31p/
+  2007/08: 16 linhas: Defensor Sporting 1º/60J/125p/campeao -> 1º/30J/66p/campeao; Peñarol 2º/60J/118p/vice -> 2º/30J/54p/vice; River Plate de Montevideo 3º/60J/97p/ -> 3º/30J/61p/; Nacional 5º/60J/100p/ -> 4º/30J/55p/; Rampla Juniors 9º/60J/79p/ -> 5º/30J/47p/; Danubio 4º/60J/112p/ -> 6º/30J/46p/ ...
+-- jogos: só em 773deb0b 0, só no atual 0
+-- placares mudados: 0
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  data fora da temporada: 1933 1934-05-27 Nacional 0-0 Peñarol (Desempate do título)
+  data fora da temporada: 1933 1934-09-02 Peñarol 0-0 Nacional (Desempate do título)
+  data fora da temporada: 1933 1934-11-18 Nacional 3-2 Peñarol (Desempate do título)
+  data fora da temporada: 1939 1940-04-28 Nacional 3-2 Peñarol (Desempate do título)
+  data fora da temporada: 1952 1953-02-25 Nacional 4-2 Peñarol (Desempate do título)
+  data fora da temporada: 1959 1960-03-20 Peñarol 2-0 Nacional (Desempate do título)
+  clube com 2+ jogos no mesmo dia: 2 casos em 1 edições: 1908 (2)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 2 casos em 1 edições: 1908 (2)

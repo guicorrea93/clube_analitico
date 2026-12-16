@@ -1,0 +1,45 @@
+===== par-1: edições 134 -> 134; clubes 50 -> 49
+  total jogos: 7823 -> 7823
+  total gols: 20900 -> 20900
+  total sem_data: 274 -> 277
+  total fora: 4 -> 4
+  total ncls: 1159 -> 1159
+  clube SUMIU: C.A.L.T.
+-- por edição (só o que mudou):
+  1998: p3: 'Sportivo Luqueño' -> 'Guaraní de Asunción'; sem_data: 18 -> 21
+  1999: p3: 'Sportivo Luqueño' -> 'Atlético Colegiales'
+  2000: p3: 'Sol de América' -> 'Cerro Porteño'
+  2003: p3: 'Cerro Porteño' -> 'Olimpia'
+  2005: p3: 'Guaraní de Asunción' -> 'Nacional de Asunción'
+  2020 Clausura: p3: '12 de Octubre' -> 'Sol de América'
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  1935: 2 linhas: Atlético Corrales Noneº/NoneJ/Nonep/None -> 6º/9J/9p/; C.A.L.T. 6º/9J/9p/ -> Noneº/NoneJ/Nonep/None
+  1961: 6 linhas: Cerro Porteño 1º/20J/28p/campeao -> 1º/24J/35p/campeao; Olimpia 2º/20J/28p/vice -> 2º/24J/33p/vice; Sportivo Luqueño 3º/20J/28p/ -> 3º/24J/28p/; Presidente Hayes 10º/20J/11p/ -> 9º/22J/14p/; Sol de América 9º/20J/13p/ -> 10º/20J/13p/; Atlético Tembetary 11º/20J/11p/ -> 11º/22J/12p/
+  1963: 5 linhas: Sportivo Luqueño 10º/20J/14p/ -> 7º/23J/18p/; Presidente Hayes 7º/20J/18p/ -> 8º/20J/18p/; Sol de América 8º/20J/17p/ -> 9º/20J/17p/; Sportivo San Lorenzo 9º/20J/16p/ -> 10º/20J/16p/; Atlético Tembetary 11º/20J/14p/ -> 11º/23J/16p/
+  1967: 4 linhas: Libertad 2º/24J/33p/vice -> 2º/26J/37p/vice; Olimpia 3º/24J/33p/ -> 3º/26J/33p/; River Plate de Asunción 8º/24J/17p/ -> 7º/24J/17p/; Nacional de Asunción 7º/24J/17p/ -> 8º/24J/17p/
+  1981: 6 linhas: Nacional de Asunción 6º/26J/27p/ -> 5º/26J/27p/; River Plate de Asunción 7º/26J/21p/ -> 6º/26J/21p/; Cerro Porteño 5º/28J/28p/ -> 7º/28J/28p/; Atlético Tembetary 9º/26J/18p/ -> 8º/26J/18p/; Sportivo Luqueño 10º/26J/16p/ -> 9º/26J/16p/; Resistencia 8º/27J/20p/rebaixado -> 10º/27J/20p/rebaixado
+  1998: 12 linhas: Olimpia 1º/11J/20p/campeao -> 1º/38J/64p/campeao; Cerro Porteño 2º/11J/25p/vice -> 2º/36J/79p/vice; Guaraní de Asunción 5º/11J/15p/ -> 3º/28J/44p/; Cerro Corá 8º/11J/12p/ -> 4º/30J/42p/; Sol de América 7º/11J/13p/ -> 5º/32J/37p/; 12 de Octubre 6º/11J/14p/ -> 6º/30J/34p/ ...
+  1999: 11 linhas: Olimpia 1º/10J/26p/campeao -> 1º/32J/71p/campeao; Cerro Porteño 2º/10J/19p/vice -> 2º/32J/61p/vice; Atlético Colegiales 7º/10J/13p/ -> 3º/30J/40p/; Cerro Corá 9º/10J/9p/ -> 4º/27J/28p/; Sportivo Luqueño 3º/10J/21p/ -> 5º/27J/44p/; 12 de Octubre 8º/10J/11p/ -> 6º/27J/37p/ ...
+  2000: 10 linhas: Olimpia 1º/18J/38p/campeao -> 1º/36J/76p/campeao; Guaraní de Asunción 2º/18J/32p/vice -> 2º/36J/59p/vice; Cerro Porteño 6º/18J/26p/ -> 3º/34J/56p/; 12 de Octubre 4º/18J/27p/ -> 4º/34J/55p/; Sol de América 3º/18J/32p/ -> 5º/33J/48p/; Atlético Colegiales 8º/18J/20p/ -> 6º/33J/38p/ ...
+  2001: 10 linhas: Cerro Porteño 1º/9J/12p/campeao -> 1º/24J/44p/campeao; Sportivo Luqueño 2º/9J/19p/vice -> 2º/24J/42p/vice; Libertad 3º/9J/20p/ -> 3º/22J/38p/; Olimpia 4º/9J/18p/ -> 4º/22J/32p/; Guaraní de Asunción 5º/9J/18p/ -> 5º/20J/31p/; Cerro Corá 7º/9J/9p/ -> 6º/20J/23p/ ...
+  2002: 10 linhas: Libertad 1º/9J/18p/campeao -> 1º/35J/66p/campeao; 12 de Octubre 2º/9J/19p/vice -> 2º/31J/52p/vice; Sportivo Luqueño 3º/9J/22p/ -> 3º/29J/49p/; Olimpia 7º/9J/11p/ -> 4º/31J/47p/; Cerro Porteño 4º/9J/15p/ -> 5º/33J/45p/; Guaraní de Asunción 8º/9J/9p/ -> 6º/31J/42p/ ...
+  2003: 10 linhas: Libertad 1º/9J/21p/campeao -> 1º/32J/63p/campeao; Guaraní de Asunción 2º/9J/12p/vice -> 2º/33J/50p/vice; Olimpia 4º/9J/16p/ -> 3º/35J/58p/; Cerro Porteño 3º/9J/18p/ -> 4º/32J/53p/; Sportivo Luqueño 7º/9J/11p/ -> 5º/30J/44p/; Sol de América 5º/9J/13p/ -> 6º/32J/36p/ ...
+  2004: 10 linhas: Cerro Porteño 1º/18J/41p/campeao -> 1º/36J/79p/campeao; Libertad 2º/18J/38p/vice -> 2º/36J/69p/vice; Tacuary 3º/18J/28p/ -> 3º/36J/52p/; Guaraní de Asunción 4º/18J/28p/ -> 4º/36J/51p/; Nacional de Asunción 6º/18J/20p/ -> 5º/36J/47p/; Sol de América 7º/18J/19p/rebaixado -> 6º/36J/39p/rebaixado ...
+  2005: 10 linhas: Cerro Porteño 1º/18J/36p/campeao -> 1º/36J/72p/campeao; Libertad 2º/18J/19p/vice -> 2º/36J/51p/vice; Nacional de Asunción 4º/18J/30p/ -> 3º/36J/57p/; 3 de Febrero 5º/18J/28p/ -> 4º/36J/56p/; Guaraní de Asunción 3º/18J/31p/ -> 5º/36J/51p/; Tacuary 7º/18J/23p/ -> 6º/36J/47p/ ...
+  2006: 11 linhas: Libertad 1º/20J/42p/campeao -> 1º/42J/87p/campeao; Cerro Porteño 2º/20J/40p/vice -> 2º/42J/93p/vice; Tacuary 3º/20J/34p/ -> 3º/40J/66p/; 2 de Mayo 7º/20J/25p/ -> 4º/40J/58p/; Sportivo Luqueño 4º/20J/33p/ -> 5º/40J/56p/; Nacional de Asunción 8º/20J/24p/ -> 6º/40J/53p/ ...
+  2007: 12 linhas: Libertad 1º/22J/40p/campeao -> 1º/46J/99p/campeao; Sportivo Luqueño 2º/22J/47p/vice -> 2º/46J/67p/vice; Cerro Porteño 3º/22J/43p/ -> 3º/44J/92p/; Olimpia 4º/22J/38p/ -> 4º/44J/76p/; Nacional de Asunción 6º/22J/26p/ -> 5º/44J/60p/; Sol de América 9º/22J/23p/ -> 6º/44J/57p/ ...
+  2008 Clausura: 1 linhas: Tacuary 6º/22J/31p/ -> 6º/22J/30p/
+  2015 Clausura: 2 linhas: Olimpia 1º/22J/44p/campeao -> 1º/23J/47p/campeao; Cerro Porteño 2º/22J/44p/vice -> 2º/23J/44p/vice
+  2020 Clausura: 8 linhas: Olimpia 1º/11J/17p/campeao -> 1º/14J/22p/campeao; Guaraní de Asunción 2º/11J/18p/vice -> 2º/14J/25p/vice; Sol de América 7º/11J/16p/ -> 3º/13J/19p/; Guaireña 8º/11J/14p/ -> 4º/13J/17p/; Cerro Porteño 5º/11J/19p/ -> 5º/12J/20p/; 12 de Octubre 3º/11J/20p/ -> 6º/12J/20p/ ...
+-- jogos: só em 773deb0b 0, só no atual 0
+-- placares mudados: 0
+-- datas mudadas: 3 em 1 edições
+  1998 (3): 1998-10-18->- Atlético Colegiales x Sol de América; 1998-10-18->- Guaraní de Asunción x Cerro Corá; 1998-10-18->- Olimpia x 12 de Octubre
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  data fora da temporada: 1963 1964-01-12 Sportivo Luqueño 3-1 Atlético Tembetary (Desempate do rebaixamento)
+  data fora da temporada: 1965 1966-01-09 Guaraní de Asunción 2-1 Olimpia (Desempate do título)
+  data fora da temporada: 1965 1966-01-16 Olimpia 4-1 Guaraní de Asunción (Desempate do título)
+  data fora da temporada: 1965 1966-01-23 Olimpia 2-1 Guaraní de Asunción (Desempate do título)
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [773deb0b] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 

@@ -1,0 +1,95 @@
+== mli-1: {'novo': 26, 'observacao': 50, 'data': 10, 'sumiu': 12}
+NOVO 1998/99  Djoliba AC - AS Sigui [emp] rsssf:mali99:162 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1998/99  AS Mandé - Djoliba AC [emp] rsssf:mali99:168 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 1998/99 Djoliba AC x AS Nianan rsssf:mali99:182: observacao: 'W.O.: vitória do Djoliba AC (a tabela conta a vitória sem gols); playe' -> 'vitória do Djoliba AC sem placar conhecido (a página diz só quem vence'
+MUDOU 1998/99 AS Réal x Stade Malien rsssf:mali99:61: data: '1999-01-03' -> ''
+MUDOU 1998/99 Djoliba AC x AS Commune II rsssf:mali99:62: data: '1999-01-03' -> ''
+MUDOU 1998/99 AS Baoulé x Centre Salif Keita rsssf:mali99:63: data: '1999-01-03' -> ''
+MUDOU 1998/99 USFAS x Djoliba AC rsssf:mali99:87: observacao: 'W.O.: vitória do USFAS (a tabela conta a vitória sem gols); V-D' -> 'vitória do USFAS sem placar conhecido (a página diz só quem venceu)'
+NOVO 1999/00 2000-02-20 Etoile Filante - AS Baoulé [emp] rsssf:mali00:104 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-04-02 AS Réal - CO Bamako [emp] rsssf:mali00:136 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00  Centre Salif Keita - USFAS [emp] rsssf:mali00:209 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-08-06 AS Commune II - Etoile Filante [emp] rsssf:mali00:244 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-08-20 AS Baoulé - AS Nianan [emp] rsssf:mali00:251 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-01-09 Centre Salif Keita - AS Nianan [emp] rsssf:mali00:53 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-02-06 USFAS - AS Mandé [emp] rsssf:mali00:83 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-02-06 CO Bamako - AS Sigui [emp] rsssf:mali00:84 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-02-06 AS Baoulé - AS Commune II [emp] rsssf:mali00:85 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-02-06 Stade Malien - Djoliba AC [emp] rsssf:mali00:86 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 1999/00 2000-02-13 Djoliba AC - AS Réal [emp] rsssf:mali00:92 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2000/01 AS Sigui x CO Bamako rsssf:mali01:114: observacao: 'COB forfait; decision taken on Apr 20' -> 'decidido fora de campo; COB forfait; decision taken on Apr 20'
+MUDOU 2000/01 Centre Salif Keita x Mamahira AC rsssf:mali01:45: data: '2000-12-03' -> ''
+MUDOU 2002 AS Commune II x ES Darsalam rsssf:mali02:75: observacao: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+MUDOU 2002 Centre Salif Keita x CO Bamako rsssf:mali02:76: observacao: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+MUDOU 2002 USFAS x AS Mandé rsssf:mali02:78: observacao: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+MUDOU 2002 AS Biton x AS Réal rsssf:mali02:79: observacao: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+MUDOU 2002 Stade Malien x Djoliba AC rsssf:mali02:82: data: '2002-03-09' -> ''; observacao: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+MUDOU 2002 Mamahira AC x AS Bamako rsssf:mali02:83: data: '2002-03-09' -> ''; observacao: 'derrota dada aos dois (boicote dos clubes)' -> 'decidido fora de campo; derrota dada aos dois (boicote dos clubes)'
+MUDOU 2002/03 AS Mandé x Centre Salif Keita rsssf:mali03:182: observacao: 'W.O.: vitória do Centre Salif Keita (a tabela conta a vitória sem gols' -> 'vitória do Centre Salif Keita sem placar conhecido (a página diz só qu'
+MUDOU 2002/03 AS Mandé x CO Bamako rsssf:mali03:201: observacao: "abandoned at 0-1 in 53'; result" -> "abandoned at 0-1 in 53'; result stood"
+MUDOU 2002/03 Stade Malien x AS Commune II rsssf:mali03:202: observacao: 'stood]' -> ''
+MUDOU 2002/03 AS Nianan x Renaissance de Ségou rsssf:mali03:205: observacao: 'result (2-2) annulled due to' -> 'result (2-2) annulled due to refereeing error'
+MUDOU 2002/03 AS Réal x Djoliba AC rsssf:mali03:206: observacao: 'refereeing error]' -> ''
+MUDOU 2002/03 AS Bamako x AS Nianan rsssf:mali03:286: data: '2003-07-16' -> ''
+MUDOU 2004 AS Réal x USFAS rsssf:mali04:135: observacao: 'decidido fora de campo; awarded 1-0; originally 0-0; USFAS fielded' -> 'decidido fora de campo; awarded 1-0; originally 0-0; USFAS fielded ine'
+MUDOU 2004 AS Commune II x AS Mandé rsssf:mali04:136: observacao: 'ineligible player]' -> ''
+MUDOU 2004 Centre Salif Keita x Stade Malien rsssf:mali04:163: observacao: "decidido fora de campo; awarded 1-0;abandoned at 1-1 in 86' due to" -> "decidido fora de campo; awarded 1-0;abandoned at 1-1 in 86' due to inc"
+MUDOU 2004 AS Biton x AS Bamako rsssf:mali04:164: observacao: 'incidents caused by Stade supporters]' -> ''
+MUDOU 2004 CO Bamako x AS Biton rsssf:mali04:36: observacao: 'decidido fora de campo; awarded 0-1; originally 2-1; COB were punished' -> 'decidido fora de campo; awarded 0-1; originally 2-1; COB were punished'
+MUDOU 2004 Stade Malien x AS Commune II rsssf:mali04:37: observacao: 'for having their president in the dug-out in' -> ''
+MUDOU 2004 CO Bamako x AS Réal rsssf:mali04:48: observacao: 'decidido fora de campo; awarded 0-1; originally 0-0; COB were punished' -> 'decidido fora de campo; awarded 0-1; originally 0-0; COB were punished'
+MUDOU 2004 AS Moribabougou x AS Bamako rsssf:mali04:50: data: '2004-03-04' -> '2004-03-06'; observacao: 'spite of him being suspended]' -> ''
+MUDOU 2004 AS Biton x AS Nianan rsssf:mali04:53: observacao: 'decidido fora de campo; awarded 0-1; originally 1-0; Biton fielded' -> 'decidido fora de campo; awarded 0-1; originally 1-0; Biton fielded ine'
+MUDOU 2005 Djoliba AC x Débo Club rsssf:mali05:121: observacao: 'decidido fora de campo; awarded 0-1; originally 3-1;' -> 'decidido fora de campo; awarded 0-1; originally 3-1; Djoliba fielded i'
+MUDOU 2005 USFAS x AS Nianan rsssf:mali05:122: observacao: 'Djoliba fielded ineligible player]' -> ''
+MUDOU 2005 Djoliba AC x AS Nianan rsssf:mali05:134: observacao: 'decidido fora de campo; awarded 0-2; originally 3-2;' -> 'decidido fora de campo; awarded 0-2; originally 3-2; Djoliba fielded i'
+MUDOU 2005 AS Sigui x AS Biton rsssf:mali05:43: observacao: 'decidido fora de campo; awarded 0-1; originally 2-1;' -> 'decidido fora de campo; awarded 0-1; originally 2-1; Sigui fielded ine'
+MUDOU 2005 AS Tata National x CO Bamako rsssf:mali05:44: observacao: 'Sigui fielded ineligible player]' -> ''
+MUDOU 2005 Stade Malien x AS Bamako rsssf:mali05:92: observacao: 'Débo fielded ineligible player]' -> ''
+MUDOU 2007 AS Nianan x CS Duguwolofila rsssf:mali07:82: observacao: 'pontos para o AS Nianan (decisão fora de campo); placar em campo 0-0; ' -> 'pontos para o AS Nianan (decisão fora de campo); placar em campo 0-0; '
+MUDOU 2007 CS Duguwolofila x CO Bamako rsssf:mali07:90: observacao: 'pontos para o CO Bamako (decisão fora de campo); placar em campo 0-0; ' -> 'pontos para o CO Bamako (decisão fora de campo); placar em campo 0-0; '
+MUDOU 2007 AS Réal x AS Bakaridjan rsssf:mali07:91: observacao: '1-1; Duguwolofila fielded ineligible' -> ''
+MUDOU 2008/09 Al-Farouk x AS Bakaridjan rsssf:mali09:348 ogol:854308: observacao: 'decidido fora de campo; awarded 0-2; originally 1-1;' -> 'decidido fora de campo; awarded 0-2; originally 1-1; Al-Farouk fielded'
+MUDOU 2008/09 CS Duguwolofila x Stade Malien de Sikasso rsssf:mali09:349 ogol:854307: observacao: 'Al-Farouk fielded ineligible' -> ''
+SUMIU 2009/10 2010-03-06 Stade Malien 0-2 Centre Salif Keita [] rsssf:mali2010:215 | possibly awarded
+NOVO 2009/10 2010-03-22 Stade Malien 0-2 Centre Salif Keita [] rsssf:mali2010:215 ogol:1155365 | possibly awarded
+MUDOU 2009/10 Onze Créateurs x USFAS rsssf:mali2010:234 ogol:1155379: observacao: 'abandoned at 0-1 due to power cut;' -> 'abandoned at 0-1 due to power cut; result apparently stood'
+MUDOU 2009/10 AS Réal x Centre Salif Keita rsssf:mali2010:235 ogol:1155377: observacao: 'result apparently stood]' -> ''
+MUDOU 2009/10 AS Sigui x CO Bamako rsssf:mali2010:255 ogol:1155388: data: '2010-03-30' -> '2010-03-29'
+NOVO 2009/10 2010-07-09 AS Police - AS Korofina [emp] rsssf:mali2010:360 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2013/14 Onze Créateurs x Débo Club rsssf:mali2014:199: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 3-1 in 65'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 3-1 in 65' du"
+MUDOU 2013/14 Onze Créateurs x Djoliba AC rsssf:mali2014:60: observacao: 'decidido fora de campo; awarded 2-0; abandoned at 0-0 in' -> "decidido fora de campo; awarded 2-0; abandoned at 0-0 in 88' due to cr"
+MUDOU 2013/14 AS Nianan x USFAS rsssf:mali2014:61: observacao: "88' due to crowd trouble caused by" -> ''
+MUDOU 2013/14 AS Bakaridjan x Débo Club rsssf:mali2014:62: observacao: 'Djoliba fans]' -> ''
+MUDOU 2014/15 CO Bamako x Djoliba AC rsssf:mali2015:221: observacao: 'decidido fora de campo; jogo anulado; awarded 0-1 against both; neithe' -> 'jogo anulado; awarded 0-1 against both; neither showed; annulled; desc'
+MUDOU 2017 AS Bakaridjan x AS Bamako rsssf:mali2017:56: observacao: 'abandoned at 2-0, AS Bamako walked off; result' -> 'abandoned at 2-0, AS Bamako walked off; result apparently stood'
+SUMIU 2019/20 2019-08-21 AS Sabana 1-2 Stade Malien [] rsssf:mali2020:473 | 
+NOVO 2019/20 2020-08-21 AS Sabana 1-2 Stade Malien [] rsssf:mali2020:473 ogol:8395815 | 
+SUMIU 2019/20 2019-08-22 AS Bakaridjan 1-0 AS Bamako [awd] rsssf:mali2020:475 | decidido fora de campo; awarded 1-0, AS Bamako forfeited
+NOVO 2019/20 2020-08-22 AS Bakaridjan 1-0 AS Bamako [awd] rsssf:mali2020:475 ogol:8395704 | decidido fora de campo; awarded 1-0, AS Bamako forfeited
+SUMIU 2019/20 2019-08-22 AS Performance 1-0 CS Duguwolofila [awd] rsssf:mali2020:476 | decidido fora de campo; awarded 1-0, Duguwolofila forfeited
+NOVO 2019/20 2020-08-22 AS Performance 1-0 CS Duguwolofila [awd] rsssf:mali2020:476 ogol:8395705 | decidido fora de campo; awarded 1-0, Duguwolofila forfeited
+SUMIU 2019/20 2019-08-22 AS Police 1-0 Djoliba AC [awd] rsssf:mali2020:477 | decidido fora de campo; awarded 1-0, Djoliba forfeited
+NOVO 2019/20 2020-08-22 AS Police 1-0 Djoliba AC [awd] rsssf:mali2020:477 ogol:8395709 | decidido fora de campo; awarded 1-0, Djoliba forfeited
+SUMIU 2019/20 2019-08-22 AS Réal 6-2 Lafia Club [] rsssf:mali2020:478 | 
+NOVO 2019/20 2020-08-22 AS Réal 6-2 Lafia Club [] rsssf:mali2020:478 ogol:8395706 | 
+SUMIU 2019/20 2019-08-22 Sonni AC 1-0 Mamahira AC [awd] rsssf:mali2020:479 | decidido fora de campo; awarded 1-0, Mamahira forfeited
+NOVO 2019/20 2020-08-22 Sonni AC 1-0 Mamahira AC [awd] rsssf:mali2020:479 ogol:8395707 | decidido fora de campo; awarded 1-0, Mamahira forfeited
+SUMIU 2019/20 2019-08-22 AS Avenir de Tombouctou 0-1 AS Nianan [awd] rsssf:mali2020:480 | decidido fora de campo; awarded 0-1, Avenir forfeited
+NOVO 2019/20 2020-08-22 AS Avenir de Tombouctou 0-1 AS Nianan [awd] rsssf:mali2020:480 ogol:8395708 | decidido fora de campo; awarded 0-1, Avenir forfeited
+SUMIU 2019/20 2019-08-22 CO Bamako 0-1 USC Kita [awd] rsssf:mali2020:481 | decidido fora de campo; awarded 0-1, COB forfeited
+NOVO 2019/20 2020-08-22 CO Bamako 0-1 USC Kita [awd] rsssf:mali2020:481 ogol:8395816 | decidido fora de campo; awarded 0-1, COB forfeited
+SUMIU 2019/20 2019-08-22 Yeelen Olympique 3-2 USFAS [] rsssf:mali2020:482 | 
+NOVO 2019/20 2020-08-22 Yeelen Olympique 3-2 USFAS [] rsssf:mali2020:482 ogol:8395817 | 
+SUMIU 2019/20 2019-08-23 AS Black Stars 2-0 US Bougouni [] rsssf:mali2020:484 | 
+NOVO 2019/20 2020-08-23 AS Black Stars 2-0 US Bougouni [] rsssf:mali2020:484 ogol:8395818 | 
+SUMIU 2019/20 2019-08-23 Onze Créateurs 1-0 Centre Salif Keita [awd] rsssf:mali2020:485 | decidido fora de campo; awarded 1-0, CSK forfeited
+NOVO 2019/20 2020-08-23 Onze Créateurs 1-0 Centre Salif Keita [awd] rsssf:mali2020:485 ogol:8395819 | decidido fora de campo; awarded 1-0, CSK forfeited
+MUDOU 2021/22 USFAS x CO Bamako rsssf:mali2022:323: observacao: 'not played due to boycot referees aggrieved' -> 'not played due to boycot referees aggrieved by the aggression of USFAS'
+MUDOU 2021/22 AS Police x US Bougouba rsssf:mali2022:325 ogol:8644595: data: '2022-04-04' -> '2022-04-05'; observacao: 'the referees in round 17]' -> ''
+MUDOU 2023/24 Stade Malien x AS Black Stars rsssf:mali2024:174 ogol:9879843: observacao: 'pontos para o AS Black Stars (decisão fora de campo); placar em campo ' -> 'pontos para o AS Black Stars (decisão fora de campo); placar em campo '
+MUDOU 2023/24 Djoliba AC x AS Korofina rsssf:mali2024:175 ogol:9879841: observacao: 'in injury time with Black Stars to take a penalty]' -> ''
+MUDOU 2024/25 Onze Créateurs x Binga FC rsssf:mali2025:195 ogol:10779386: observacao: 'decidido fora de campo; awarded 3-0; originally 1-1, Binga fielded' -> 'decidido fora de campo; awarded 3-0; originally 1-1, Binga fielded ine'
+MUDOU 2024/25 US Bougouba x Onze Créateurs rsssf:mali2025:321 ogol:10935582: observacao: 'towards the end of the match, Bougouba player' -> 'towards the end of the match, Bougouba player Mamadou Mery Koné collap'
+MUDOU 2024/25 AS Police x Djoliba AC rsssf:mali2025:322 ogol:10935580: observacao: 'Mamadou Mery Koné collapsed due to a cardiac' -> ''
+MUDOU 2024/25 Binga FC x Afrique Football Elite rsssf:mali2025:323 ogol:10935581: observacao: 'failure and later died in hospital. RIP]' -> ''

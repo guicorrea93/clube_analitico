@@ -1,0 +1,14 @@
+RC6 / EU4 (16/12/2026): regressão 773deb0b -> HEAD (887d7250), 15 ligas da coleta Europa que mudaram (fora hun-1 e cro-1)
+Scripts: regressoes.py (por edição e jogo a jogo), difcol.py, dois_dia.py, gols_fecham.py, cze_cabecalhos.py
+Campeão/3º/rebaixados/ajuste_pontos/clubes: sem mudança em nenhuma liga. Vice: só ned-1 2019/20, ita-1 2004/05, fra-1 1992/93 (RC5-042).
+aut-1, esp-1: só clubes.csv (epoca:, ES-013/AUT1-008) e nomes com acento (recado de 15/12); esp-1 edicoes só ganhou colunas vazias.
+cze-1: 34 datas (20 impossíveis voltaram, 14 falsas trocadas pela RSSSF), +126 autores (RC5-041); 0 datas impossíveis.
+  Achado EU4-N01: 20 jogos de 1999/00 R14/R17/R20 com a data herdada do bloco anterior (cabeçalho de 2 dias), 1 deles novo.
+den-1: 20 datas vazias (RC5-036), +1 autor (parte 3 item 14), formato de 8 edições. Clube 2 jogos/dia 11 -> 0.
+fra-1, ger-1, por-1: só nomes (RC5-044, RC5-045). Restos noutras ligas: EU4-N03, EU4-N04.
+gdr-1: 36 jogos de rodada (RC5-043). gre-1: observações dos 8 ajustes (RC5-040). tur-1: 1 data 1924->1927 (RC5-046).
+ita-1: +16 jogos, 99 datas (RC4-007), vice 2004/05, obs 2005/06 (RC5-095). Achado EU4-N02: 2 jogos duplicados (Giornata zero) e
+  Helvia x Ancona 1-2 -> 1-3 no 1921/22 (CCI); Ancona 2 jogos em 1922-02-19.
+ned-1: vice 2019/20. nor-1: 1996 0-0 awd (RC5-039), +4 autores 2000. pol-1: 2002/03 Legia x Wisła Płock (RC5-037), formato (RC5-038).
+sui-1: 27 datas (SUI1-004), observação "pontos de partida" 1995/96-2002/03 (SUI1-009). Clube 2 jogos/dia 76 -> 22 (falta 1954/55).
+Gols x placar: nenhum jogo com autor a mais ou a menos nas 10 ligas com gols mudados.

@@ -1,0 +1,210 @@
+######## egy-1: edições fd 73 / 773 73 / atual 73; jogos 11574 / 11574 / 11574
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1975/76: rebaixados: 'Belqas,Beni Suef,Damietta,El-Minya,El-Qanah,El-Sharkia,Ittihad El-Shorta,Tanta' -> 'Belqas,Beni Suef,Damietta,El-Minya,El-Qanah,El-Sharkia,Factory 36,Ittihad El-Shorta,Tanta' -> 'Belqas,Beni Suef,Damietta,El-Minya,El-Qanah,El-Sharkia,Factory 36,Ittihad El-Shorta,Tanta'; n_cla: 23 -> 24 -> 24
+  1977/78: rebaixados: 'Belbeis,Esco,Plastic' -> 'Belbeis,Esco,Factory 36,Plastic' -> 'Belbeis,Esco,Factory 36,Plastic'
+  1979/80: rebaixados: 'Damanhour,Suez,Tanta' -> 'Damanhour,Factory 36,Suez,Tanta' -> 'Damanhour,Factory 36,Suez,Tanta'
+  1991/92: [HOJE fora=0 dia2=1]
+  1993/94: rebaixados: 'El-Mansoura,Tersana' -> 'El-Mansoura,El-Merreikh de Port Said,Tersana' -> 'El-Mansoura,El-Merreikh de Port Said,Tersana'
+  1996/97: [HOJE fora=0 dia2=2]
+  1997/98: [HOJE fora=0 dia2=2]
+  1998/99: sem_data: 1 -> 0 -> 0; anos: {'1998': 126, '1999': 56} -> {'1998': 126, '1999': 57} -> {'1998': 126, '1999': 57}
+  1999/00: fora: 56 -> 0 -> 0; anos: {'1999': 182} -> {'1999': 91, '2000': 91} -> {'1999': 91, '2000': 91}
+  2001/02: fora: 119 -> 0 -> 0; anos: {'2001': 55, '2002': 21, '2003': 106} -> {'2001': 87, '2002': 95} -> {'2001': 87, '2002': 95}
+  2002/03: fora: 128 -> 0 -> 0; anos: {'2002': 55, '2003': 7, '2004': 122} -> {'2002': 68, '2003': 116} -> {'2002': 68, '2003': 116}; [HOJE fora=0 dia2=2]
+  2003/04: anos: {'2003': 69, '2004': 113} -> {'2003': 68, '2004': 114} -> {'2003': 68, '2004': 114}
+  2005/06: fora: 105 -> 0 -> 0; anos: {'2005': 76, '2006': 7, '2007': 99} -> {'2005': 88, '2006': 94} -> {'2005': 88, '2006': 94}
+  2007/08: fora: 1 -> 0 -> 0; anos: {'2007': 120, '2008': 120} -> {'2007': 119, '2008': 121} -> {'2007': 119, '2008': 121}
+  2008/09: fora: 170 -> 0 -> 0; anos: {'2008': 39, '2009': 40, '2010': 162} -> {'2008': 116, '2009': 125} -> {'2008': 116, '2009': 125}
+  2010/11: gols: 569 -> 571 -> 571
+  2013/14: fora: 117 -> 0 -> 0; anos: {'2013': 9, '2014': 111, '2015': 107} -> {'2013': 19, '2014': 208} -> {'2013': 19, '2014': 208}
+  2014/15: fora: 279 -> 0 -> 0; anos: {'2014': 99, '2015': 39, '2016': 242} -> {'2014': 145, '2015': 235} -> {'2014': 145, '2015': 235}
+  2015/16: fora: 261 -> 0 -> 0; anos: {'2015': 43, '2016': 8, '2017': 255} -> {'2015': 90, '2016': 216} -> {'2015': 90, '2016': 216}
+  2016/17: fora: 244 -> 0 -> 0; anos: {'2016': 44, '2017': 109, '2018': 153} -> {'2016': 151, '2017': 155} -> {'2016': 151, '2017': 155}
+  2017/18: fora: 244 -> 0 -> 0; anos: {'2017': 53, '2018': 18, '2019': 235} -> {'2017': 141, '2018': 165} -> {'2017': 141, '2018': 165}
+  2018/19: fora: 219 -> 0 -> 0; anos: {'2018': 79, '2019': 9, '2020': 218} -> {'2018': 153, '2019': 153} -> {'2018': 150, '2019': 156}
+  2019/20: fora: 265 -> 0 -> 0; dia2: 0 -> 16 -> 0; anos: {'2019': 35, '2020': 18, '2021': 253} -> {'2019': 193, '2020': 113} -> {'2019': 90, '2020': 216}
+  2020/21: fora: 279 -> 0 -> 0; anos: {'2020': 25, '2021': 9, '2022': 272} -> {'2020': 36, '2021': 270} -> {'2020': 36, '2021': 270}
+  2023/24: fora: 252 -> 0 -> 0; anos: {'2023': 44, '2024': 49, '2025': 213} -> {'2023': 83, '2024': 223} -> {'2023': 83, '2024': 223}; [HOJE fora=0 dia2=1]
+  2024/25: fora: 180 -> 0 -> 0; anos: {'2024': 44, '2025': 17, '2026': 164} -> {'2024': 60, '2025': 165} -> {'2024': 60, '2025': 165}
+  temporadas com mudança, por campo: {'rebaixados': 4, 'n_cla': 1, 'sem_data': 1, 'anos': 18, 'fora': 16, 'gols': 1, 'dia2': 1}
+== jogo a jogo 773deb0b -> atual: {'obs': 10, 'jogo_sumiu': 2, 'jogo_novo': 2, 'autores_mudaram': 30, 'data': 107}
+  -- obs (10)
+    1998/99 1999-04-09 Al-Ahly x Zamalek: 'decidido fora de campo; awarded 2-0 after Zamalek left the pitch after' -> 'decidido fora de campo; awarded 2-0 after Zamalek left the pitch after five minutes (referee was Marc Batta of France)'
+    1998/99 1999-04-09 Aswan x Dina Farms: 'five minutes (referee was Marc Batta of France)]' -> ''
+    1998/99 1998-12-04 El-Mansoura x Zamalek: 'a suspended player]' -> ''
+    1998/99 1998-12-04 Ghazl El-Mahalla x Aswan: 'decidido fora de campo; awarded 0-2; originally 1-1 but Mahalla used' -> 'decidido fora de campo; awarded 0-2; originally 1-1 but Mahalla used a suspended player'
+    2007/08 2007-10-27 Al-Masry x Zamalek: "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85'" -> "decidido fora de campo; awarded 0-2; abandoned at 0-1 in 85' due to crowd trouble"
+    2007/08 2007-10-27 El-Gaish x Telecom Egypt: 'due to crowd trouble]' -> ''
+    2009/10 2009-12-03 El-Gouna x Ghazl El-Mahalla: 'decidido fora de campo; awarded 0-2; originally 1-0,' -> 'decidido fora de campo; awarded 0-2; originally 1-0, Gouna fielded suspended player'
+    2009/10 2009-12-03 Petrojet x Asyut Petroleum: 'Gouna fielded suspended player]' -> ''
+    2013/14 2014-01-20 Al-Masry x Ismaily: 'closed doors]' -> ''
+    2013/14 2014-01-19 Zamalek x Haras El-Hodoud: 'decidido fora de campo; awarded 0-2; originally 1-1 but Zamalek had' -> 'decidido fora de campo; awarded 0-2; originally 1-1 but Zamalek had admitted fans in spite of all matches being closed doors'
+  -- jogo_sumiu (2)
+    2000/01 2000-09-28 Al-Masry 1-0 Dina Farms () rsssf:egy01:71
+    2000/01 2000-09-15 Al-Mokawloon Al-Arab 1-0 El-Qanah () rsssf:egy01:36
+  -- jogo_novo (2)
+    2000/01 2000-09-28 Dina Farms 0-1 Al-Masry () rsssf:egy01:71
+    2000/01 2000-09-15 El-Qanah 0-1 Al-Mokawloon Al-Arab () rsssf:egy01:36
+  -- autores_mudaram (30)
+    2003/04 2003-11-03 Al-Ahly 2-1 Baladiyat El-Mahalla: saíram [('Wael Reyadh "Shitos', '')] entraram [('Wael Reyadh "Shitos"', '')]
+    2003/04 2004-05-19 Al-Ahly 3-0 El-Mansoura: saíram [('Mohamed Abd Rabbou "Felix', '')] entraram [('Mohamed Abd Rabbou "Felix"', '')]
+    2003/04 2003-11-20 Al-Ittihad de Alexandria 2-1 El-Qanah: saíram [('Mohamed Morgan "Samara', '')] entraram [('Mohamed Morgan "Samara"', '')]
+    2003/04 2004-03-12 Al-Ittihad de Alexandria 1-0 Tersana: saíram [('Samir Ibrahim "Kamouna', '')] entraram [('Samir Ibrahim "Kamouna"', '')]
+    2003/04 2004-02-13 Baladiyat El-Mahalla 2-1 El-Koroum: saíram [('Mohamed Abdel Rahman "Henkesh', '')] entraram [('Mohamed Abdel Rahman "Henkesh"', '')]
+    2003/04 2004-03-05 ENPPI 3-2 El-Koroum: saíram [('Mohamed Abdel Rahman "Henkesh', '')] entraram [('Mohamed Abdel Rahman "Henkesh"', '')]
+    2003/04 2004-05-14 El-Koroum 3-3 Aswan: saíram [('Mohamed Abdel Fattah "Henkesh', '')] entraram [('Mohamed Abdel Fattah "Henkesh"', '')]
+    2003/04 2004-04-14 El-Koroum 1-2 El-Mansoura: saíram [('Mohamed Abdel Rahman "Henkesh', '')] entraram [('Mohamed Abdel Rahman "Henkesh"', '')]
+    2003/04 2004-05-07 El-Koroum 2-0 El-Qanah: saíram [('Mohamed Abdel Rahman "Henkesh', '')] entraram [('Mohamed Abdel Rahman "Henkesh"', '')]
+    2003/04 2004-05-14 Haras El-Hodoud 2-2 Al-Masry: saíram [('Salah Amin "Maradona', '')] entraram [('Salah Amin "Maradona"', '')]
+    2003/04 2004-06-10 Tersana 2-4 Al-Ahly: saíram [('Wael Reyadh "Sheetos', ''), ('Wael Reyadh "Sheetos', '')] entraram [('Wael Reyadh "Sheetos"', ''), ('Wael Reyadh "Sheetos"', '')]
+    2004/05 2004-12-31 Al-Masry 4-0 El-Gaish: saíram [('Samir Ibrahim "Kamouna', '75')] entraram [('Samir Ibrahim "Kamouna"', '75')]
+    2004/05 2005-01-14 Assiut Cement 2-2 ENPPI: saíram [('Ahmed Salah "Hamada Shannah', '43')] entraram [('Ahmed Salah "Hamada Shannah"', '43')]
+    2004/05 2004-11-17 ENPPI 1-2 Al-Ahly: saíram [('Mohamed Thabet "Saroukh', '3')] entraram [('Mohamed Thabet "Saroukh"', '3')]
+    2004/05 2005-01-28 ENPPI 3-0 El-Gaish: saíram [('Ahmed Salah "Hamada Shannah', '76'), ('Mohamed Thabet "Saroukh', '54')] entraram [('Ahmed Salah "Hamada Shannah"', '76'), ('Mohamed Thabet "Saroukh"', '54')]
+    2004/05 2005-02-18 ENPPI 1-0 Ismaily: saíram [('Ahmed Salah "Hamada Shannah', '72')] entraram [('Ahmed Salah "Hamada Shannah"', '72')]
+    2004/05 2005-02-10 Ismaily 2-0 Assiut Cement: saíram [('Mohamed Soliman "Hommos', '90')] entraram [('Mohamed Soliman "Hommos"', '90')]
+    2005/06 2006-02-28 Al-Mokawloon Al-Arab 0-1 Zamalek: saíram [('El-Motaz Bellah Mohamed "Eano', '60')] entraram [('El-Motaz Bellah Mohamed "Eano"', '60')]
+    2005/06 2006-03-22 Zamalek 1-0 Haras El-Hodoud: saíram [('El-Motaz Bellah Mohamed "Eano', '36')] entraram [('El-Motaz Bellah Mohamed "Eano"', '36')]
+    2005/06 2005-10-21 Zamalek 2-1 Ismaily: saíram [('Mohamed Abd Rabbou "Felix', '22'), ('El-Motaz Bellah Mohamed "Eano', '27')] entraram [('Mohamed Abd Rabbou "Felix"', '22'), ('El-Motaz Bellah Mohamed "Eano"', '27')]
+    2006/07 2006-09-25 Al-Ittihad de Alexandria 4-0 Al-Masry: saíram [('Mohamed Nagui "Geddo', '73')] entraram [('Mohamed Nagui "Geddo"', '73')]
+    2006/07 2007-02-02 ENPPI 1-0 Al-Mokawloon Al-Arab: saíram [('Celcio Halelio Abdul "Mano', '90')] entraram [('Celcio Halelio Abdul "Mano"', '90')]
+    2006/07 2007-01-02 ENPPI 1-2 Olympic Club: saíram [('Mahmoud El-Attar "Jackson', '88')] entraram [('Mahmoud El-Attar "Jackson"', '88')]
+    2006/07 2007-03-14 Haras El-Hodoud 1-2 ENPPI: saíram [('Celcio Halelio Abdul "Mano', '80')] entraram [('Celcio Halelio Abdul "Mano"', '80')]
+    2006/07 2007-05-12 Haras El-Hodoud 0-3 Zamalek: saíram [('Mahmoud Abdel Razek "Shikabala', '4'), ('Mahmoud Abdel Razek "Shikabala', '62')] entraram [('Mahmoud Abdel Razek "Shikabala"', '4'), ('Mahmoud Abdel Razek "Shikabala"', '62')]
+    2006/07 2007-03-29 Olympic Club 2-1 Asyut Petroleum: saíram [('Ahmed Said "Bougie', '25')] entraram [('Ahmed Said "Bougie"', '25')]
+    2006/07 2007-01-03 Tanta 0-1 Al-Ahly: saíram [('Ahmed Hassan "Estakoza', '70')] entraram [('Ahmed Hassan "Estakoza"', '70')]
+    2006/07 2007-03-28 Tanta 2-1 Ismaily: saíram [('Mohamed Abdel Fattah "Eto', '76')] entraram [('Mohamed Abdel Fattah "Eto"', '76')]
+    2006/07 2007-05-17 Tanta 3-1 Suez Cement: saíram [('Mohamed Abdel Fattah "Eto\'o', '53')] entraram [('Mohamed Abdel Fattah "Eto\'o"', '53')]
+    2006/07 2007-04-08 Tanta 0-2 Zamalek: saíram [('Mahmoud Abdel Razek "Shikabala', '23')] entraram [('Mahmoud Abdel Razek "Shikabala"', '23')]
+  -- data (107)
+    2013/14 Al-Masry x Ismaily r5 rsssf:egy2014:342: '2014-01-19' -> '2014-01-20'
+    2018/19 Al-Mokawloon Al-Arab x Al-Ahly r33 rsssf:egy2019:584: '2018-07-24' -> '2019-07-24'
+    2018/19 El-Gouna x Zamalek r33 rsssf:egy2019:582: '2018-07-21' -> '2019-07-21'
+    2018/19 Zamalek x Ismaily r27 rsssf:egy2019:489: '2018-07-24' -> '2019-07-24'
+    2019/20 Al-Ahly x Al-Mokawloon Al-Arab r31 rsssf:egy2020:515: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Ahly x Ismaily r26 rsssf:egy2020:436: '2019-09-11' -> '2020-09-11'
+    2019/20 Al-Ahly x Misr Lel Makkasa r28 rsssf:egy2020:462: '2019-09-19' -> '2020-09-19'
+    2019/20 Al-Ahly x Pyramids r33 rsssf:egy2020:536: '2019-10-11' -> '2020-10-11'
+    2019/20 Al-Ahly x Wadi Degla r24 rsssf:egy2020:410: '2019-09-04' -> '2020-09-04'
+    2019/20 Al-Ittihad de Alexandria x Al-Ahly r27 rsssf:egy2020:445: '2019-09-14' -> '2020-09-14'
+    2019/20 Al-Ittihad de Alexandria x Al-Masry r20 rsssf:egy2020:354: '2019-10-12' -> '2020-10-12'
+    2019/20 Al-Ittihad de Alexandria x ENPPI r29 rsssf:egy2020:485: '2019-09-25' -> '2020-09-25'
+    2019/20 Al-Ittihad de Alexandria x El-Entag El-Harby r33 rsssf:egy2020:547: '2019-10-17' -> '2020-10-17'
+    2019/20 Al-Ittihad de Alexandria x El-Gaish r31 rsssf:egy2020:514: '2019-10-04' -> '2020-10-04'
+    2019/20 Al-Ittihad de Alexandria x Misr Lel Makkasa r25 rsssf:egy2020:421: '2019-09-07' -> '2020-09-07'
+    2019/20 Al-Masry x ENPPI r25 rsssf:egy2020:417: '2019-09-06' -> '2020-09-06'
+    2019/20 Al-Masry x El-Entag El-Harby r29 rsssf:egy2020:479: '2019-09-24' -> '2020-09-24'
+    2019/20 Al-Masry x El-Gaish r27 rsssf:egy2020:453: '2019-09-17' -> '2020-09-17'
+    2019/20 Al-Masry x Ismaily r19 rsssf:egy2020:338: '2019-10-09' -> '2020-10-09'
+    2019/20 Al-Masry x Wadi Degla r34 rsssf:egy2020:562: '2019-10-30' -> '2020-10-30'
+    2019/20 Al-Masry x Zamalek r31 rsssf:egy2020:505: '2019-10-01' -> '2020-10-01'
+    2019/20 Al-Mokawloon Al-Arab x Al-Ittihad de Alexandria r28 rsssf:egy2020:465: '2019-09-20' -> '2020-09-20'
+    2019/20 Al-Mokawloon Al-Arab x Al-Masry r24 rsssf:egy2020:406: '2019-09-03' -> '2020-09-03'
+    2019/20 Al-Mokawloon Al-Arab x ENPPI r33 rsssf:egy2020:543: '2019-10-15' -> '2020-10-15'
+    2019/20 Al-Mokawloon Al-Arab x Haras El-Hodoud r26 rsssf:egy2020:429: '2019-09-10' -> '2020-09-10'
+    2019/20 Al-Mokawloon Al-Arab x ZED r30 rsssf:egy2020:498: '2019-09-29' -> '2020-09-29'
+    2019/20 Aswan x Al-Ittihad de Alexandria r34 rsssf:egy2020:557: '2019-10-29' -> '2020-10-29'
+    2019/20 Aswan x Al-Masry r30 rsssf:egy2020:496: '2019-09-28' -> '2020-09-28'
+    2019/20 Aswan x Haras El-Hodoud r32 rsssf:egy2020:526: '2019-10-08' -> '2020-10-08'
+    2019/20 Aswan x Smouha r25 rsssf:egy2020:414: '2019-09-05' -> '2020-09-05'
+    2019/20 Aswan x Tanta r27 rsssf:egy2020:444: '2019-09-14' -> '2020-09-14'
+    2019/20 Aswan x Zamalek r28 rsssf:egy2020:459: '2019-09-18' -> '2020-09-18'
+    2019/20 ENPPI x Al-Ahly r32 rsssf:egy2020:524: '2019-10-07' -> '2020-10-07'
+    2019/20 ENPPI x El-Gouna r24 rsssf:egy2020:401: '2019-09-02' -> '2020-09-02'
+    2019/20 ENPPI x Ismaily r28 rsssf:egy2020:467: '2019-09-21' -> '2020-09-21'
+    2019/20 ENPPI x Misr Lel Makkasa r30 rsssf:egy2020:499: '2019-09-29' -> '2020-09-29'
+    2019/20 ENPPI x Tanta r34 rsssf:egy2020:560: '2019-10-30' -> '2020-10-30'
+    2019/20 ENPPI x Wadi Degla r26 rsssf:egy2020:438: '2019-09-12' -> '2020-09-12'
+    2019/20 El-Entag El-Harby x Aswan r26 rsssf:egy2020:430: '2019-09-10' -> '2020-09-10'
+    2019/20 El-Entag El-Harby x El-Gouna r28 rsssf:egy2020:464: '2019-09-20' -> '2020-09-20'
+    2019/20 El-Entag El-Harby x Ismaily r32 rsssf:egy2020:521: '2019-10-06' -> '2020-10-06'
+    2019/20 El-Entag El-Harby x Misr Lel Makkasa r34 rsssf:egy2020:558: '2019-10-29' -> '2020-10-29'
+    2019/20 El-Entag El-Harby x Tanta r25 rsssf:egy2020:416: '2019-09-06' -> '2020-09-06'
+    2019/20 El-Entag El-Harby x Wadi Degla r30 rsssf:egy2020:494: '2019-09-28' -> '2020-09-28'
+    2019/20 El-Gaish x Al-Ahly r34 rsssf:egy2020:566: '2019-10-31' -> '2020-10-31'
+    2019/20 El-Gaish x Aswan r24 rsssf:egy2020:400: '2019-09-02' -> '2020-09-02'
+    2019/20 El-Gaish x El-Gouna r26 rsssf:egy2020:434: '2019-09-11' -> '2020-09-11'
+    2019/20 El-Gaish x Ismaily r30 rsssf:egy2020:495: '2019-09-28' -> '2020-09-28'
+    2019/20 El-Gaish x Misr Lel Makkasa r32 rsssf:egy2020:532: '2019-10-10' -> '2020-10-10'
+    2019/20 El-Gaish x Wadi Degla r28 rsssf:egy2020:468: '2019-09-21' -> '2020-09-21'
+    2019/20 El-Gouna x Al-Masry r32 rsssf:egy2020:519: '2019-10-05' -> '2020-10-05'
+    2019/20 El-Gouna x Aswan r29 rsssf:egy2020:480: '2019-09-24' -> '2020-09-24'
+    2019/20 El-Gouna x Haras El-Hodoud r34 rsssf:egy2020:561: '2019-10-30' -> '2020-10-30'
+    2019/20 El-Gouna x Pyramids r25 rsssf:egy2020:418: '2019-09-06' -> '2020-09-06'
+    2019/20 El-Gouna x Smouha r27 rsssf:egy2020:450: '2019-09-16' -> '2020-09-16'
+    2019/20 El-Gouna x Tanta r31 rsssf:egy2020:504: '2019-10-01' -> '2020-10-01'
+    2019/20 Haras El-Hodoud x Al-Ahly r25 rsssf:egy2020:424: '2019-09-07' -> '2020-09-07'
+    2019/20 Haras El-Hodoud x Al-Masry r18 rsssf:egy2020:319: '2019-09-14' -> '2020-09-14'
+    2019/20 Haras El-Hodoud x ENPPI r27 rsssf:egy2020:455: '2019-09-18' -> '2020-09-18'
+    2019/20 Haras El-Hodoud x El-Entag El-Harby r31 rsssf:egy2020:507: '2019-10-02' -> '2020-10-02'
+    2019/20 Haras El-Hodoud x El-Gaish r29 rsssf:egy2020:483: '2019-09-25' -> '2020-09-25'
+    2019/20 Haras El-Hodoud x Zamalek r33 rsssf:egy2020:538: '2019-10-12' -> '2020-10-12'
+    2019/20 Ismaily x Al-Mokawloon Al-Arab r27 rsssf:egy2020:448: '2019-09-15' -> '2020-09-15'
+    2019/20 Ismaily x Aswan r33 rsssf:egy2020:542: '2019-10-15' -> '2020-10-15'
+    2019/20 Ismaily x Pyramids r29 rsssf:egy2020:481: '2019-09-24' -> '2020-09-24'
+    2019/20 Ismaily x Smouha r31 rsssf:egy2020:508: '2019-10-02' -> '2020-10-02'
+    2019/20 Ismaily x ZED r25 rsssf:egy2020:422: '2019-09-07' -> '2020-09-07'
+    2019/20 Misr Lel Makkasa x Al-Mokawloon Al-Arab r29 rsssf:egy2020:484: '2019-09-25' -> '2020-09-25'
+    2019/20 Misr Lel Makkasa x Ismaily r24 rsssf:egy2020:409: '2019-09-04' -> '2020-09-04'
+    2019/20 Misr Lel Makkasa x Pyramids r31 rsssf:egy2020:512: '2019-10-03' -> '2020-10-03'
+    2019/20 Misr Lel Makkasa x Smouha r33 rsssf:egy2020:545: '2019-10-16' -> '2020-10-16'
+    2019/20 Misr Lel Makkasa x ZED r27 rsssf:egy2020:447: '2019-09-15' -> '2020-09-15'
+    2019/20 Pyramids x Al-Ittihad de Alexandria r30 rsssf:egy2020:500: '2019-09-29' -> '2020-09-29'
+    2019/20 Pyramids x Al-Masry r26 rsssf:egy2020:428: '2019-09-10' -> '2020-09-10'
+    2019/20 Pyramids x Al-Mokawloon Al-Arab r34 rsssf:egy2020:565: '2019-10-31' -> '2020-10-31'
+    2019/20 Pyramids x Haras El-Hodoud r28 rsssf:egy2020:470: '2019-09-21' -> '2020-09-21'
+    2019/20 Pyramids x ZED r32 rsssf:egy2020:523: '2019-10-07' -> '2020-10-07'
+    2019/20 Pyramids x Zamalek r24 rsssf:egy2020:407: '2019-09-03' -> '2020-09-03'
+    2019/20 Smouha x Al-Ittihad de Alexandria r32 rsssf:egy2020:530: '2019-10-09' -> '2020-10-09'
+    2019/20 Smouha x Al-Masry r28 rsssf:egy2020:469: '2019-09-21' -> '2020-09-21'
+    2019/20 Smouha x El-Entag El-Harby r24 rsssf:egy2020:402: '2019-09-02' -> '2020-09-02'
+    2019/20 Smouha x Haras El-Hodoud r30 rsssf:egy2020:493: '2019-09-28' -> '2020-09-28'
+    2019/20 Smouha x ZED r34 rsssf:egy2020:564: '2019-10-31' -> '2020-10-31'
+    2019/20 Smouha x Zamalek r26 rsssf:egy2020:431: '2019-09-10' -> '2020-09-10'
+    2019/20 Tanta x Al-Ahly r30 rsssf:egy2020:489: '2019-09-26' -> '2020-09-26'
+    2019/20 Tanta x Al-Ittihad de Alexandria r24 rsssf:egy2020:404: '2019-09-03' -> '2020-09-03'
+    2019/20 Tanta x Al-Masry r33 rsssf:egy2020:549: '2019-10-18' -> '2020-10-18'
+    2019/20 Tanta x Al-Mokawloon Al-Arab r32 rsssf:egy2020:529: '2019-10-09' -> '2020-10-09'
+    2019/20 Tanta x Misr Lel Makkasa r26 rsssf:egy2020:435: '2019-09-11' -> '2020-09-11'
+    2019/20 Tanta x ZED r28 rsssf:egy2020:461: '2019-09-19' -> '2020-09-19'
+    2019/20 Wadi Degla x Al-Mokawloon Al-Arab r25 rsssf:egy2020:423: '2019-09-07' -> '2020-09-07'
+    2019/20 Wadi Degla x Aswan r31 rsssf:egy2020:511: '2019-10-03' -> '2020-10-03'
+    2019/20 Wadi Degla x El-Gouna r33 rsssf:egy2020:540: '2019-10-14' -> '2020-10-14'
+    2019/20 Wadi Degla x Pyramids r27 rsssf:egy2020:451: '2019-09-16' -> '2020-09-16'
+    2019/20 Wadi Degla x Smouha r29 rsssf:egy2020:478: '2019-09-24' -> '2020-09-24'
+    2019/20 ZED x Al-Ahly r29 rsssf:egy2020:476: '2019-09-23' -> '2020-09-23'
+    2019/20 ZED x Al-Ittihad de Alexandria r26 rsssf:egy2020:433: '2019-09-11' -> '2020-09-11'
+    2019/20 ZED x ENPPI r31 rsssf:egy2020:510: '2019-10-03' -> '2020-10-03'
+    2019/20 ZED x El-Entag El-Harby r18 rsssf:egy2020:321: '2019-10-12' -> '2020-10-12'
+    2019/20 ZED x El-Gaish r33 rsssf:egy2020:551: '2019-10-19' -> '2020-10-19'
+    2019/20 ZED x Haras El-Hodoud r24 rsssf:egy2020:405: '2019-09-03' -> '2020-09-03'
+    2019/20 Zamalek x El-Entag El-Harby r27 rsssf:egy2020:442: '2019-09-13' -> '2020-09-13'
+    2019/20 Zamalek x El-Gaish r25 rsssf:egy2020:419: '2019-09-06' -> '2020-09-06'
+    2019/20 Zamalek x El-Gouna r30 rsssf:egy2020:491: '2019-09-27' -> '2020-09-27'
+    2019/20 Zamalek x Ismaily r34 rsssf:egy2020:555: '2019-10-26' -> '2020-10-26'
+    2019/20 Zamalek x Tanta r29 rsssf:egy2020:474: '2019-09-22' -> '2020-09-22'
+    2019/20 Zamalek x Wadi Degla r32 rsssf:egy2020:527: '2019-10-08' -> '2020-10-08'
+== autores (linhas do gols.csv): fd 3068 / 773 3068 / atual 3068
+== autores suspeitos de lixo: 773 11 / atual 11 (a mais no atual: 0); aspa sem par: 773 34 / atual 0
+    ATUAL Al-Ahly: 'ohamed Barakat'
+    ATUAL Al-Ahly: 'ohamed Seddeek'
+    ATUAL Al-Masry: 'ohamed Ashour El-Adham'
+    ATUAL El-Koroum: 'assem Abdel Sattar'
+    ATUAL El-Koroum: 'asser Farouq'
+    ATUAL El-Mansoura: 'one scorer missing'
+    ATUAL Haras El-Hodoud: 'bdel Hamid Bassiouny'
+    ATUAL Haras El-Hodoud: 'hmed Abdel Ghani'
+    ATUAL Tersana: 'amir Bo Allam'
+    ATUAL Zamalek: 'arek El-Sayed'
+    ATUAL Zamalek: 'arek El-Sayed'
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    2 jogos no mesmo dia: 1991/92 1992-04-26 Damanhour: Damanhour 0-0 El-Merreikh de Port Said (Fase única r10 ) | Damanhour 1-0 Tersana (Fase única r11 )
+    2 jogos no mesmo dia: 1996/97 1996-08-30 Al-Ahly: Aluminium 2-3 Al-Ahly (Fase única r2 ) | Al-Ahly 0-0 Ismaily (Fase única r3 )
+    2 jogos no mesmo dia: 1996/97 1996-08-30 Aluminium: Aluminium 2-3 Al-Ahly (Fase única r2 ) | Al-Masry 2-2 Aluminium (Fase única r3 )
+    2 jogos no mesmo dia: 1997/98 1998-06-09 Baladiyat El-Mahalla: Baladiyat El-Mahalla 2-1 Suez (Primeira fase r20 ) | Baladiyat El-Mahalla 2-1 Ghazl El-Suez (Desempate do rebaixamento r20 )
+    2 jogos no mesmo dia: 1997/98 1998-06-09 Ghazl El-Suez: Ghazl El-Suez 2-1 Ghazl El-Mahalla (Primeira fase r20 ) | Baladiyat El-Mahalla 2-1 Ghazl El-Suez (Desempate do rebaixamento r20 )
+    2 jogos no mesmo dia: 2002/03 2003-05-23 Aswan: Aswan 4-2 Goldy (Primeira fase r26 ) | Sohag 0-1 Aswan (Desempate do rebaixamento r26 ) | Aswan 3-0 Sohag (Desempate do rebaixamento r26 )
+    2 jogos no mesmo dia: 2002/03 2003-05-23 Sohag: Sohag 0-1 Aswan (Desempate do rebaixamento r26 ) | Aswan 3-0 Sohag (Desempate do rebaixamento r26 )
+    2 jogos no mesmo dia: 2023/24 2024-05-11 Al-Ittihad de Alexandria: Al-Mokawloon Al-Arab 0-1 Al-Ittihad de Alexandria (Fase única r22 ) | Al-Ittihad de Alexandria 0-2 Smouha (Fase única r23 )
+    total clube com 2 jogos no mesmo dia: 8

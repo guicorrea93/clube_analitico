@@ -1,0 +1,31 @@
+RC6 / SA4 (16/12/2026) — regressões: pacote de 773deb0b (banco e site) x pacote atual (HEAD 8c2778dd/e5a7c3af)
+Script: revisao/RC6/SA4/regressoes.py -> regressoes_saida.txt (detalhe por edição e jogo; varreduras com NOVO/SAIU)
+
+bol-1: 94 ed., 8.563 jogos (iguais). Mudou: obs 1963/1968 (D-55 b/a, nota que já estava no relatório), 1982/1983/1985/1991/1997
+  (D-54, subcampeón da FBF); 1994 4 datas 22/05 -> vazias (BOL1-001); 1998 3 datas 29/02 -> vazias (data impossível, 8c2778dd);
+  2025 ABB sem "rebaixado" (playoff ganho nos pênaltis, bol2025:806). Varredura: nada novo; saiu o jogo repetido de 22/05/1994.
+  Não feito: notas D-54 de 1981 e 1984 (BOL1-010).
+ven-1: 106 ed., 13.580 jogos (iguais). Mudou: 1945-1947 14 datas zeradas ("[dates?]"/fase sem herdar, ae42712e; 12 casos de 2 jogos
+  no dia saíram); 24 "(Forfeit)" com awd (RC5-034, inclui 1982); 1969 vice Valencia (RC5-029); 2004/05 ItalMaracaibo sem
+  "rebaixado" (venez05:625 "remain at 1st level"); 2020 4 fases (RC5-030); 2021 grupos da 1ª fase (VEN1-001); 2025 ordem (RC5-032).
+arg-2: 142 ed., 38.497 jogos (iguais). Mudou: 1970 notas (D-26); 80 datas: 1998/99 (54) e 1999/00 (20) do Reducido (RC5-033),
+  2005/06 Nueva Chicago x Belgrano 23/05 ("First Leg (May 23)", arg2-06:1146), 2006/07 Ben Hur x Instituto 05/06 ("[Jun 5 at
+  Newell's", arg2-07:1032), 2007/08 promoção 25 e 29/06. Varredura: saíram 40 jogos repetidos e 54 casos de 2 jogos no dia.
+col-2: +2026-I e 2026-II (COL2-003), 2 clubes novos, Orsomarso em Yumbo (COL2-004). Falta o repechaje de 2026 (SA4-N02).
+ecu-2: 1988 notas (D-29 f); Atlético Vinotinto em Quito (ECU2-006). Nada mais.
+uru-2: 1953 nota do vice (RC5-035); 1993 Cerrito sem "rebaixado" (uru93:93 "eventually were not relegated").
+par-2: tudo explicado pelos ids PAR2-001 a 021 (558f0bc7, ae42712e): +2026, 2017 +112 jogos (Soccerway), placares 2011/2012/
+  2014/2015/2023, datas 2012/2014, awd 2011, rebaixados 2000-2025, 2008 sem FdlM, desempates fora da soma, 2018/2019 sem grupo,
+  ordem 1999/2000/2001/2003/2013/2015, C.A.L.T. -> Atlético Corrales, Meilicke -> General Caballero. Clube novo 3 de Noviembre
+  sem cidade (SA4-N01).
+arg-copa: 2 datas +1 dia (2014/15, ESPN/es). chi-copa: datas 2009/2010/2014/2016/2017/2021 (intervalos e voltas, ae42712e),
+  2011 "Fase de pontos" (CHICOPA-003), 2019/20 W.O. Palestino (ARGCOPA-003), 2023 pên. 2-4 (CHICOPA-003), Green Cross RM.
+col-copa: 2014 Santa Fe 2-2 Quindío, 2020 Santa Fe 0-0 América (ARGCOPA-003), Orsomarso. ecu-copa: Atlético Vinotinto.
+par-copa: 2019 "3 de Februero FBC" -> 3 de Febrero de Asunción (PARCOPA-003). uru-copa: igual.
+ven-copa: 184 datas (VENCOPA-001, RC5-031): 2011-2016 ida da 1ª fase sem data; voltas 2007-2009 e 2018 com data; 3 datas fora
+  do ano saíram.
+Nenhum campeão/vice/3º trocado sem id; nenhum jogo sumido; nenhuma data que existia sumiu sem explicação.
+
+Varredura sem mudança (já estava em 773deb0b, não é regressão): a classificação soma os jogos das fases "Desempate" em bol-1 (19
+linhas), ven-1 (7), arg-2 (41), col-2 (7) e uru-2 (30) -> SA4-N03. Também já estavam: ven-copa 1948 La Salle x Pampero 2 jogos
+no mesmo dia; col-copa 2011 Real Santander x Águilas (COLCOPA-004); ven-1 1973 Aragua 8 W.O. no mesmo dia (VEN1-010).

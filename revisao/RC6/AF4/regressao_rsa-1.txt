@@ -1,0 +1,56 @@
+######## rsa-1: edições 55 -> 55; jogos 8108 -> 8108; clubes 90 -> 90
+  1992: sem_data: 0 -> 9
+  1993: sem_data: 0 -> 23
+  2000/01: sem_data: 0 -> 4
+  edições com mudança por campo: {'sem_data': 3, 'autores': 3}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 1 (lista no detalhe)
+  pares com nº de jogos diferente: 0; mando trocado: 0; placar diferente: 0; data diferente: 40
+  pares com data que existia e sumiu: 36
+    1992 ['Bloemfontein Celtic', 'Dangerous Darkies']: ['1992-04-05'] -> [] | obs: ['']
+    1992 ['Bush Bucks', 'Free State Stars']: ['1992-04-26'] -> [] | obs: ['']
+    1992 ['Bush Bucks', 'Manning Rangers']: ['1992-02-23'] -> [] | obs: ['']
+    1992 ['Cape Town Spurs', 'Jomo Cosmos']: ['1992-04-26'] -> [] | obs: ['']
+    1992 ['Dangerous Darkies', 'Free State Stars']: ['1992-05-01'] -> [] | obs: ['']
+    1992 ['Dangerous Darkies', 'Kaizer Chiefs']: ['1992-04-26'] -> [] | obs: ['']
+    1992 ['Dynamos (África do Sul)', 'Moroka Swallows']: ['1992-04-26'] -> [] | obs: ['']
+    1992 ['Highlands Park (1990)', 'Orlando Pirates']: ['1992-04-26'] -> [] | obs: ['']
+    1992 ['Vaal Reef Stars', 'Wits University']: ['1992-03-15'] -> [] | obs: ['']
+    1993 ['AmaZulu', 'Kaizer Chiefs']: ['1993-02-07'] -> [] | obs: ['']
+    1993 ['Bloemfontein Celtic', 'Jomo Cosmos']: ['1993-02-07'] -> [] | obs: ['']
+    1993 ['Bloemfontein Celtic', 'Orlando Pirates']: ['1993-03-08'] -> [] | obs: ['']
+    1993 ['Cape Town Spurs', 'Hellenic']: ['1993-02-21'] -> [] | obs: ['']
+    1993 ['Cape Town Spurs', 'Jomo Cosmos']: ['1993-03-14'] -> [] | obs: ['']
+    1993 ['Cape Town Spurs', 'Vaal Professionals']: ['1993-05-02'] -> [] | obs: ['']
+    1993 ['Cape Town Spurs', 'Welkom Eagles']: ['1993-03-28'] -> [] | obs: ['']
+    1993 ['Chatsworth Rangers', "D'Alberton Callies"]: ['1993-02-07'] -> [] | obs: ['']
+    1993 ["D'Alberton Callies", 'Hellenic']: ['1993-05-02'] -> [] | obs: ['']
+    1993 ["D'Alberton Callies", 'Kaizer Chiefs']: ['1993-03-20'] -> [] | obs: ['']
+    1993 ['Dynamos (África do Sul)', 'Orlando Pirates']: ['1993-05-02'] -> [] | obs: ['']
+    1993 ['Free State Stars', 'Moroka Swallows']: ['1993-05-02'] -> [] | obs: ['']
+    1993 ['Hellenic', 'Mamelodi Sundowns']: ['1993-03-08'] -> [] | obs: ['']
+    1993 ['Jomo Cosmos', 'Santos (África do Sul)']: ['1993-03-20'] -> [] | obs: ['']
+    1993 ['Kaizer Chiefs', 'Mpumalanga Black Aces']: ['1993-05-02'] -> [] | obs: ['']
+    1993 ['Kaizer Chiefs', 'Wits University']: ['1993-04-04'] -> [] | obs: ['']
+    1993 ['Mamelodi Sundowns', 'Vaal Professionals']: ['1993-03-14'] -> [] | obs: ['']
+    1993 ['Moroka Swallows', 'Mpumalanga Black Aces']: ['1993-03-14'] -> [] | obs: ['']
+    1993 ['Moroka Swallows', 'Santos (África do Sul)']: ['1993-06-13'] -> [] | obs: ['']
+    1993 ['Mpumalanga Black Aces', 'Welkom Eagles']: ['1993-05-30'] -> [] | obs: ['']
+    1993 ['Mpumalanga Black Aces', 'Wits University']: ['1993-05-16'] -> [] | obs: ['']
+    1993 ['Santos (África do Sul)', 'Vaal Professionals']: ['1993-05-16'] -> [] | obs: ['']
+    1993 ['Vaal Professionals', 'Welkom Eagles']: ['1993-07-04'] -> [] | obs: ['']
+    2000/01 ['African Wanderers', 'Wits University']: ['2000-11-15', '2001-03-11'] -> ['2001-03-11'] | obs: ['']
+    2000/01 ['Bloemfontein Celtic', 'Cape Town Spurs']: ['2000-11-15', '2001-05-06'] -> ['2001-05-06'] | obs: ['']
+    2000/01 ['Free State Stars', 'Santos (África do Sul)']: ['2000-11-15', '2001-03-11'] -> ['2001-03-11'] | obs: ['']
+    2000/01 ['Golden Arrows', 'Moroka Swallows']: ['2000-11-15', '2001-03-11'] -> ['2001-03-11'] | obs: ['']
+  jogos com data mudada: 4 em 1 edições (lista no detalhe)
+    contagem no pacote de 773deb0b: {'mesmo dia': 5}
+  -- varreduras no pacote atual (rsa-1)
+    contagem: {'mesmo dia': 4}
+  -- linhas de varredura NOVAS (não estavam em 773deb0b): 0
+    excluído/anulado: 2024/25 16º Royal AM J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results'
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Jomo Cosmos: Jomo Cosmos 2-1 Mother City (Fase única 14) | Mother City 1-2 Jomo Cosmos (Fase única 31)
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Mother City: Jomo Cosmos 2-1 Mother City (Fase única 14) | Mother City 1-2 Jomo Cosmos (Fase única 31)
+    2 jogos no mesmo dia: 2000/01 2000-10-01 Tembisa Classic: Orlando Pirates 1-2 Tembisa Classic (Fase única 4) | Tembisa Classic 0-0 Jomo Cosmos (Fase única 10)
+    2 jogos no mesmo dia: 2003/04 2004-03-21 Mamelodi Sundowns: Mamelodi Sundowns 0-2 Kaizer Chiefs (Fase única ) | AmaZulu 1-1 Mamelodi Sundowns (Fase única )

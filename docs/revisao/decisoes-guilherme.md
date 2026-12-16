@@ -151,6 +151,17 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   2007"; Wikipédia en e Hamshahri de 02/09/2007). A junção feita pela coleta Ásia em e0afcd3a como "decisão do Guilherme
   de 15/12" fica desfeita. A decisão de 02/12 (Pas Tehran ≠ Pas Hamedan) continua valendo.
 
+## Respostas do Guilherme (16/12/2026)
+
+- **D-75 a D-86:** recomendação em todas (seção "Decisões novas (16/12/2026)"): D-75 A (artilheiros só com duas fontes que
+  se conferem; confirma o que a coleta África fez no cod-1); D-76 A; D-77 a A e b A; D-78 A; D-79 A; D-80 A; D-81 A;
+  D-82 A; D-83 A; D-84 A; D-85 A; D-86 A.
+- **D-87 a D-89 (Líbia):** recomendação: D-87 a) b) c) juntar, d) e) separados (e a repescagem de 2021/22 fora); D-88 A;
+  D-89 A (escopo desde 1963/64 e 1978/79 sem campeão, com a votação do Darnes na observação).
+- **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
+  dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
+  nca-1, qat-1, tga-1).
+
 Nenhuma decisão esperando resposta.
 
 ## ERRADO NO AR (03/12/2026)
@@ -1026,6 +1037,176 @@ estão na D-29.
 - **Recomendação:** A. É o que as 3 fontes publicam e o que a coleta já faz em 2001/02 a 2003/04. Diferente da D-02 (soma de
   todos os jogos) só porque aqui a liga publica a tabela da fase final com bônus e pontos levados.
 - **Ids:** HUN1-001, HUN1-002. Id do revisor: HUN1-D5.
+
+## Decisões novas (16/12/2026)
+
+Reconferência de 16/12 e primeiras revisões da Costa do Marfim (`civ-1`), da Croácia (`cro-1`) e da República Dominicana
+(`dom-1`). **Todas respondidas em 16/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-75 | RD Congo | Artilheiros só onde duas fontes se conferem (a coleta diz que foi decisão de 16/12)? | A: sim (confirmar) (**respondida 16/12: recomendação**) |
+| D-76 | Costa do Marfim | O "Bassam" rebaixado em 1997 é o JS Bassam, não o USC Bassam? | A: JS Bassam à parte (**respondida 16/12: recomendação**) |
+| D-77 | Costa do Marfim | a) Gonfreville Alliance (1976) = Alliance Bouaké? b) "Bouaké" de 1981 segue ASC Bouaké? | a) A; b) A (**respondida 16/12: recomendação**) |
+| D-78 | Costa do Marfim | Importar 2011 e 2012 do Soccerway? | A: sim, conferido com as tabelas (**respondida 16/12: recomendação**) |
+| D-79 | Croácia | 2011/12 Varaždin (excluído): 30 jogos com a tabela oficial na observação? | A (**respondida 16/12: recomendação**) |
+| D-80 | Croácia | 1995/96 Dinamo x Cibalia: mando oficial da liga? | A (**respondida 16/12: recomendação**) |
+| D-81 | R. Dominicana | Separar o Don Bosco Jarabacoa (2005-2014) do Jarabacoa FC (2018+)? | A: separar (**respondida 16/12: recomendação**) |
+| D-82 | R. Dominicana | Juntar Bancredicard ao Barcelona Atlético (CBA)? | A: juntar (**respondida 16/12: recomendação**) |
+| D-83 | R. Dominicana | "La Romana" de 2005-2007 fora do Delfines del Este? | A: separar (**respondida 16/12: recomendação**) |
+| D-84 | R. Dominicana | 2006: equipes provinciais sem ligar a clube? | A (**respondida 16/12: recomendação**) |
+| D-85 | R. Dominicana | Baninter = SDB Jarabacoa? | A: separado até 2ª fonte (**respondida 16/12: recomendação**) |
+| D-86 | R. Dominicana | Salcedo (2005) = Salcedo FC? | A: separado (**respondida 16/12: recomendação**) |
+
+#### D-75 RD Congo: artilheiros só onde duas fontes se conferem
+- **Hoje:** o artilheiros.csv do cod-1 tem 2003, 2006/07, 2007/08, 2013 e 2015/16 (onde a Wikipédia fr se confere com outra
+  fonte); as outras temporadas da lista da fr ficaram de fora. A coleta África escreveu (16/12) que isso foi "decisão do
+  Guilherme de 16/12", sem registro aqui.
+- **Opções:** A) confirmar: artilheiro só com duas fontes que se conferem (como a leitura estrita da D-61 na TUN1-002);
+  B) aceitar a lista da Wikipédia fr sem fonte, com aviso.
+- **Recomendação:** A. É a mesma regra da D-61 já confirmada para a Tunísia. Ids: COD1-009.
+
+#### D-76 (D-CIV1-1) O "Bassam" rebaixado em 1997 é o USC Bassam?
+- **Hoje:** o "Bassam" da 1ª fase de 1997 (7º do grupo B, rebaixado) está no cadastro do USC Bassam, que aparece rebaixado
+  em 1997 e na Super Division de 1998.
+- **Opções:** A) clube próprio "JS Bassam" (Grand-Bassam) em 1997, com o rebaixamento; o USC Bassam sem a 1997 (estava
+  na 2ª divisão); B) como está.
+- **Prova:** https://fr.wikipedia.org/wiki/Championnat_de_C%C3%B4te_d%27Ivoire_de_football_1997 ("Relégués: ... JS
+  Bassam"; 1998: "Promus: USC Bassam, Alliance Bouaké, CO Korhogo, RFC Daoukro"); https://fr.wikipedia.org/wiki/Union_sportive_des_clubs_de_Bassam
+  ("après avoir remporté le championnat de deuxième division en 1997, devant l'Alliance Bouaké"); a RSSSF diz só
+  "Bassam" (https://www.rsssf.org/tablesi/ivo97.html).
+- **Recomendação:** A. Duas afirmações da fr que fecham entre si (o USC subiu em 1998 e o Alliance, vice da 2ª em 1997,
+  também), e o pacote hoje tem um rebaixado que joga a fase final no ano seguinte. Id: CIV1-003.
+
+#### D-77 (D-CIV1-2) Bouaké: Gonfreville Alliance (1976) e o "Bouaké" de 1981
+- **a) "Gonfreville Alliance de Bouaké" (vice de 1976):** A) o mesmo clube do Alliance Bouaké (troca de nome na mesma
+  cidade, D-29 a), com o nome da época na observação; B) cadastro à parte (hoje).
+- **b) "Bouaké" de 1981 (6º):** A) ASC Bouaké (hoje, regra "Bouaké sozinho até 2013"); B) Alliance Bouaké (como a fr).
+- **Prova:** https://www.rsssf.org/tablesi/ivochamp.html ("[runners-up: Gonfreville Alliance de Bouaké]");
+  https://fr.wikipedia.org/wiki/Alliance_Bouak%C3%A9 (finalista da Copa de 1977);
+  https://fr.wikipedia.org/wiki/Championnat_de_C%C3%B4te_d%27Ivoire_de_football_1981 ("Alliance Bouaké", sem fonte própria).
+- **Recomendação:** a) A; b) A até aparecer outra fonte. Id: CIV1-021.
+
+#### D-78 (D-CIV1-3) Importar 2011 e 2012 do Soccerway?
+- **Hoje:** 2011 e 2012 "sem jogos (só a tabela final)" (a RSSSF só tem as tabelas).
+- **Opções:** A) importar os 105 (2011) e 106 (2012) jogos do Soccerway, conferidos com as tabelas da RSSSF que o pacote
+  já guarda, com "jogos incompletos" onde faltar e a fonte escrita no jogo (como a D-61); B) deixar como está.
+- **Prova:** https://int.soccerway.com/ivory-coast/ligue-1-2011/results/ ; https://int.soccerway.com/ivory-coast/ligue-1-2012/results/ ;
+  nos outros anos o mesmo feed bateu 1.872 de 1.883 placares e 1.844 datas com o pacote (`revisao/CIV1/sw_x_pacote.txt`).
+- **Recomendação:** A. Fonte já testada na própria liga, custo baixo (2 páginas). Id: CIV1-023.
+
+#### D-79 (CRO1-D1) Croata 2011/12: números do Varaždin (excluído no meio da temporada)
+- Hoje: 30 jogos, 2-3-25, 16-70, 8 pts (os 8 jogos que não fez entram como derrotas 3-0, como na RSSSF; fecha com os jogos).
+- Opções: A) manter os 30 jogos e pôr na observação a tabela oficial (24 j, 2-3-19, 16-52); B) seguir a tabela oficial da
+  liga (24 j; os 3-0 só contam para os adversários, que ficam com 30).
+- Prova: https://hnl.hr/povijest/rezultati-i-poretci/?sid=21 ("VARAŽDIN (-1) *" 24 j); https://hr.wikipedia.org/wiki/1._HNL_2011./12.
+- Recomendação: A. A tabela fecha com os jogos do pacote e com o que o painel mostra na aba Jogos; a diferença fica escrita.
+- Ids: CRO1-012.
+
+#### D-80 (CRO1-D2) Croata 1995/96: mando de Dinamo x Cibalia
+- Hoje: Cibalia 0-3 Dinamo (agosto, jogado em Zagreb) e Dinamo 2-2 Cibalia (novembro, em Vinkovci), mando nominal da RSSSF e
+  do ogol.
+- Opções: A) o mando da liga (hnl.hr), da Wikipédia hr e da matriz da en: Dinamo 3-0 Cibalia e Cibalia 2-2 Dinamo, com o
+  mando nominal na observação; B) como está.
+- Prova: https://hnl.hr/povijest/rezultati-i-poretci/?sid=5 (2. kolo e 13. kolo); https://hr.wikipedia.org/wiki/1._HNL_1995./96.
+- Recomendação: A. É o que a federação publica, e é a regra que a coleta Europa já segue desde a hun-1 (HUN1-007).
+- Ids: CRO1-004.
+
+As identidades que a coleta chama de "opção A" só estão no COMECE-AQUI da coleta CONCACAF (decisões de escopo de 16/12); não há
+registro delas em docs/revisao/decisoes-guilherme.md. Abaixo, as que a prova nova contradiz ou que ficaram sem fonte, julgadas
+pela D-29 a.
+
+#### D-81 (DOM1-D1) Jarabacoa FC (LDF, 2018 em diante) é o Don Bosco/SDB Jarabacoa da Liga Mayor (2005-2014)?
+- Opções: A) separar: "Don Bosco Jarabacoa" (campeão do Nacional 2005, vice 2012/13 e 2014) e "Jarabacoa FC" (2018+); B) como está (um clube só).
+- Prova: https://en.wikipedia.org/wiki/Don_Bosco_Jarabacoa_FC ("Not to be confused with Jarabacoa FC"; fundado em 1986, hoje amador, jogou contra o Jarabacoa FC sub-23 em 30/09/2026); https://es.wikipedia.org/wiki/Jarabacoa_FC (fundado em 2017); https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Rep%C3%BAblica_Dominicana (vices 2012-13 e 2014: "SDB Jarabacoa"); https://www.rsssf.org/tablesd/domrep2017.html (o Jarabacoa FC na Serie B 2017).
+- Recomendação: A. Clube novo (D-29 a, 2); a fonte que a coleta citou diz o contrário do que ela leu. Id: DOM1-001 (e DOM1-018, escudo).
+
+#### D-82 (DOM1-D2) Bancredicard (1991, 1992, 1994) é o Barcelona Atlético / CBA Santo Domingo?
+- Opções: A) juntar, com "Bancredicard" como nome de época até 2003 (o clube fica com 5 títulos); B) como está (separados).
+- Prova: https://es.wikipedia.org/wiki/CBA_Santo_Domingo_F%C3%BAtbol_Club ("fundado en marzo de 1989 ... se llamaría Bancredicard FC ... en 2004, al desaparecer Bancrédito ... Club Barcelona Atlético (CBA)"); a Primera División es dá ao CBA os títulos de 1991, 1992, 1994 e 2007.
+- Recomendação: A. Troca de nome na mesma cidade = mesmo clube (D-29 a, 3). Id: DOM1-005.
+
+#### D-83 (DOM1-D3) "La Romana" de 2005 a 2007 é o Delfines del Este?
+- Opções: A) separar "La Romana" (2005-2007) e deixar no Delfines só o Romana FC de 2014; B) como está (tudo no Delfines).
+- Prova: https://es.wikipedia.org/wiki/Delfines_del_Este_FC (fundado em 2014, para a LDF); https://www.rsssf.org/tablesd/domrep2015.html ("Romana FC were renamed Delfines del Este").
+- Recomendação: A (sem fonte de continuidade antes de 2014, como Puerto Plata x Atlántico). Id: DOM1-006.
+
+#### D-84 (DOM1-D4) 2006 (Torneo Nacional por províncias): as equipes são seleções provinciais ou clubes?
+- Opções: A) todas com o nome da página, sem ligar a clube (o vice "San Cristóbal" deixa de ser o San Cristóbal FC); B) como está (San Cristóbal, La Romana, Puerto Plata, Bayaguana, Salcedo e Castillo nos clubes; La Vega, Santiago etc. à parte).
+- Prova: https://www.rsssf.org/tablesd/domrep07.html (zonas com "Distrito Nacional", "San Cristóbal", "Azua"...); a Wikipédia en dá o título de 2006 ao "Domingo Savio (La Vega)".
+- Recomendação: A, com nota da divergência da en no campeão; é o que a docstring de clubes_dom.py já diz. Id: DOM1-007.
+
+#### D-85 (DOM1-D5) Baninter (Jarabacoa) é o SDB Jarabacoa?
+- Opções: A) separado (como está); B) Baninter = nome de época do Don Bosco Jarabacoa (depende de DOM1-D1).
+- Prova: a Primera División es dá os títulos de 2001-02 e 2002-03 ao "SDB Jarabacoa" (sem citação); contra: a en diz que o Don Bosco ganhou o "first title in 2005".
+- Recomendação: A até uma 2ª fonte. Id: DOM1-016.
+
+#### D-86 (DOM1-D6) Salcedo (2005) é o Salcedo FC (fundado em 1992)?
+- Opções: A) separado (como está); B) juntar.
+- Prova: https://es.wikipedia.org/wiki/Liga_Dominicana_de_F%C3%BAtbol (fundação 1992).
+- Recomendação: A (só a data de fundação). Id: DOM1-017.
+
+## Decisões novas (16/12/2026, Líbia)
+
+1ª revisão do Campeonato Líbio (`lby-1`, cc1fde25). **Todas respondidas em 16/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-87 | Líbia | Identidade: a) Al-Amen Al-Aam = Al-Shurta; b) Al-Tahra = Al-Dhahra; c) Al-Bashaer = Al-Bashayer; d) Al-Wiffak de Benghazi x Wifaq de Sabratha; e) Al-Thahra x Al-Dhahra | a) juntar; b) juntar; c) juntar; d) separados; e) separados (e repescagem fora) (**respondida 16/12: recomendação**) |
+| D-88 | Líbia | Importar os 104 jogos de 2010/11 do Soccerway? | A: sim, como a D-78 (**respondida 16/12: recomendação**) |
+| D-89 | Líbia | Confirmar o escopo (nacional desde 1963/64) e 1978/79 sem campeão, com o Darnes "after a vote by the LFF" na observação | A: confirmar (D-31 e D-44) (**respondida 16/12: recomendação**) |
+
+#### D-87 (LBY1-D1) Identidade de cinco clubes líbios
+- **Hoje:** cadastros à parte para Al-Amen Al-Aam (2008/09), Al-Tahra (2001/02), Al-Bashaer (1982/83), Al-Wiffak de
+  Benghazi (1998/99) e Al-Thahra (2021/22).
+- **a) Al-Amen Al-Aam = Al-Shurta (Ittihad Al-Shurta, Polic)?** A) juntar, com o nome da época na observação (D-29 a:
+  troca só de nome na mesma cidade); B) separados (hoje).
+  - Prova: https://www.rsssf.org/tablesl/lib09.html (l.56: "Ittihad Al-Shurta (Police Unit) were renamed Ittihad
+    Al-Amen Al-'Aam (Public Security Unit) before the season"); https://www.rsssf.org/tablesl/lib08.html ("Promoted: ...
+    Ittihad Al-Shurta"); https://fr.wikipedia.org/wiki/Championnat_de_Libye_de_football_2008-2009 ("Ittihad Al-Shourta").
+  - Recomendação: **A** (a própria RSSSF diz que é troca de nome).
+- **b) Al-Tahra (2001/02) = Al-Dhahra (Trípoli)?** A) juntar ao Al-Dhahra; B) separados (hoje).
+  - Prova: https://www.rsssf.org/tablesl/lib02.html (11º "Al-Tahra [Tarhurah?]"; só sobem Al-Wahda e Al-Soukour) e
+    https://www.rsssf.org/tablesl/lib03.html (13º "Al-Dhahra [Tarhurah?]", o clube que continua);
+    https://fr.wikipedia.org/wiki/Championnat_de_Libye_de_football_2001-2002 (a mesma linha é "Al Dhahra Tripoli");
+    Wikipédia ar (الظهرة 16 temporadas = 14 + Tahra + Thahra).
+  - Recomendação: **A**.
+- **c) Al-Bashaer (1982/83) = Al-Bashayer (Misrata, 2023/24 e 2024/25)?** A) juntar (Misrata); B) separados (hoje).
+  - Prova: https://ar.wikipedia.org/wiki/الدوري_الليبي_الممتاز (tabela de participações: "نادي البشائر مصراتة" com 3
+    temporadas = as três do pacote); a RSSSF de 1982/83 não diz a cidade.
+  - Recomendação: **A** (fonte única, mas é a única que fala do clube de 1982/83).
+- **d) Al-Wiffak de Benghazi (1998/99) = Al-Wifaq de Sabratha?** A) separados (hoje); B) juntar ao Wifaq de Sabratha.
+  - Prova: https://www.rsssf.org/tablesl/lib99.html ("Al-Wiffak (Benghazi)");
+    https://fr.wikipedia.org/wiki/Championnat_de_Libye_de_football_1998-1999 (liga a "Wefaq Sabratha");
+    https://www.rsssf.org/tablesl/lib00.html (2ª divisão de 2000: "Al Wifak (promoted)" e "Al Wefaq", dois clubes).
+  - Recomendação: **A** até achar a cidade numa terceira fonte (as duas que há se contradizem).
+- **e) Al-Thahra (repescagem de 2021/22) = Al-Dhahra (Trípoli)?** A) separados (hoje); B) juntar.
+  - Prova: https://int.soccerway.com/libya/premier-league-2021-2022/results/ (o clube da repescagem tem o mesmo cadastro
+    do "Al Dahra" de 2024/25 e 2025/26); https://www.rsssf.org/tablesl/lib2022.html ("Al-Thahra"; a RSSSF tem um
+    "Thahrat Bani Walid" na 2ª divisão de 2003/04, 2004/05 e 2008/09). Se o LBY1-006 for feito (repescagem fora), o caso
+    some do pacote.
+  - Recomendação: **A** (e tirar a repescagem, LBY1-006).
+- **Ids:** LBY1-012, LBY1-013, LBY1-014.
+
+#### D-88 (LBY1-D2) Importar os jogos de 2010/11 (temporada abandonada)?
+- **Hoje:** 2010/11 só com a tabela no abandono (RSSSF), sem jogos.
+- **Opções:** A) importar os 104 jogos do Soccerway (até a rodada 15), conferidos com a tabela no abandono da RSSSF, com
+  "jogos incompletos" onde faltar e a fonte escrita no jogo (como a D-78 na civ-1); B) deixar como está.
+- **Prova:** https://int.soccerway.com/libya/premier-league-2010-2011/results/ ;
+  https://fr.wikipedia.org/wiki/Championnat_de_Libye_de_football_2010-2011 (tabela de confrontos: 102 dos 104 placares
+  iguais aos do Soccerway); nos outros anos o Soccerway bateu 1.648 de 1.657 placares com o pacote
+  (`revisao/LBY1/sw_x_pacote.txt`).
+- **Recomendação:** A. Fonte já testada na própria liga, uma página só.
+- **Ids:** LBY1-015.
+
+#### D-89 Líbia: escopo e 1978/79
+- **Hoje:** a coleta África escreveu que o escopo (o campeonato nacional desde 1963/64, como a lista da RSSSF; fora os
+  regionais de antes, a copa, a supercopa e a liga da base de Wheelus) foi "aprovado pelo Guilherme em 16/12" e que 1978/79
+  fica sem campeão ("not finished" na RSSSF) com o Darnes, que a Wikipédia dá "after a vote by the LFF", só na observação
+  ("decisão do Guilherme, 16/12, como a D-44"). Não há registro aqui.
+- **Opções:** A) confirmar as duas coisas; B) dar o título de 1978/79 ao Darnes.
+- **Prova:** https://www.rsssf.org/tablesl/libchamp.html ; a Wikipédia fr também dá "non terminé".
+- **Recomendação:** A (é a D-31 e a D-44; o revisor concorda). Ids: LBY1-022.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

@@ -1,0 +1,43 @@
+===== ecu-1: edições 68 -> 68; clubes 63 -> 63
+  total jogos: 14175 -> 14175
+  total gols: 37466 -> 37466
+  total sem_data: 3345 -> 3345
+  total fora: 23 -> 23
+  total ncls: 831 -> 831
+-- por edição (só o que mudou):
+  1972: p1: 'Barcelona de Guayaquil' -> 'Emelec'; p3: 'Emelec' -> 'Barcelona de Guayaquil'
+-- classificação: edições com ordem/números diferentes (posições que mudaram):
+  1972: 2 linhas: Emelec 3º/33J/42p/campeao -> 1º/33J/42p/campeao; Barcelona de Guayaquil 1º/33J/39p/ -> 3º/33J/39p/
+  1995: 4 linhas: Olmedo 11º/48J/59p/ -> 8º/48J/59p/; LDU de Portoviejo 10º/47J/57p/ -> 9º/47J/57p/; Deportivo Quito 8º/48J/54p/ -> 10º/48J/54p/; Delfín 9º/47J/32p/rebaixado -> 11º/47J/32p/rebaixado
+-- jogos: só em 773deb0b 0, só no atual 0
+-- placares mudados: 0
+-- datas mudadas: 0 em 0 edições
+-- artilheiros: saiu [] entrou []
+-- varreduras no pacote atual (NOVO = não havia em 773deb0b):
+  data fora da temporada: 1964 1965-01-14 Deportivo Quito 1-0 LDU de Quito (Desempate do título)
+  data fora da temporada: 1964 1965-01-17 Deportivo Quito 1-0 El Nacional (Desempate do título)
+  data fora da temporada: 1964 1965-01-20 El Nacional 3-2 LDU de Quito (Desempate do título)
+  data fora da temporada: 1982 1983-01-02 El Nacional 3-0 Barcelona de Guayaquil (Final)
+  data fora da temporada: 1982 1983-01-05 El Nacional 3-0 Barcelona de Guayaquil (Final)
+  data fora da temporada: 1990 1991-01-03 Barcelona de Guayaquil 4-2 Emelec (Desempate do 2º lugar)
+  data fora da temporada: 1993 1994-01-02 Green Cross 3-1 Delfín (Triangular do 2º lugar)
+  data fora da temporada: 1993 1994-01-05 Green Cross 1-0 Deportivo Cuenca (Triangular do 2º lugar)
+  data fora da temporada: 1997 1998-01-03 Deportivo Quito 3-1 LDU de Quito (Fase final)
+  data fora da temporada: 1997 1998-01-03 El Nacional 2-1 Emelec (Fase final)
+  data fora da temporada: 1997 1998-01-03 Barcelona de Guayaquil 3-1 Aucas (Fase final)
+  data fora da temporada: 1997 1998-01-10 El Nacional 4-1 Aucas (Fase final)
+  data fora da temporada: 1997 1998-01-10 LDU de Quito 3-2 Barcelona de Guayaquil (Fase final)
+  data fora da temporada: 1997 1998-01-10 Emelec 1-0 Deportivo Quito (Fase final)
+  data fora da temporada: 1997 1998-01-18 Barcelona de Guayaquil 2-2 Emelec (Fase final)
+  data fora da temporada: 1997 1998-01-18 Aucas 1-2 LDU de Quito (Fase final)
+  data fora da temporada: 1997 1998-01-18 El Nacional 1-2 Deportivo Quito (Fase final)
+  data fora da temporada: 1997 1998-01-21 El Nacional 2-3 Barcelona de Guayaquil (Fase final)
+  data fora da temporada: 1997 1998-01-21 Deportivo Quito 2-0 Aucas (Fase final)
+  data fora da temporada: 1997 1998-01-21 Emelec 5-3 LDU de Quito (Fase final)
+  data fora da temporada: 1997 1998-01-25 Aucas 2-2 Emelec (Fase final)
+  data fora da temporada: 1997 1998-01-25 LDU de Quito 2-1 El Nacional (Fase final)
+  data fora da temporada: 1997 1998-01-25 Barcelona de Guayaquil 3-0 Deportivo Quito (Fase final)
+  clube com 2+ jogos no mesmo dia: 2 casos em 1 edições: 1988 (2)
+  [773deb0b] clube com 2+ jogos no mesmo dia: 2 casos em 1 edições: 1988 (2)
+  [sumiu desde 773deb0b] campeão fora do 1º: 1972 posições ['3']
+  [sumiu desde 773deb0b] 1º da classificação != campeão da edição: 1972 1º Barcelona de Guayaquil campeão Emelec

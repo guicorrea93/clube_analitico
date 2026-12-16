@@ -1,0 +1,48 @@
+  1998: jogos: 115 -> 116
+  2001: jogos: 251 -> 249; gols: 488 -> 483; cla: 17 -> 16; sem_data: 0 -> 3; num_clubes: '17' -> '16'
+  2002: jogos: 272 -> 274; gols: 533 -> 535; sem_data: 0 -> 8
+  2004: sem_data: 0 -> 1; autores: 57 -> 62
+  2005: sem_data: 0 -> 1
+  2007/08: sem_data: 0 -> 1
+  -- classificação (posição/pontos/jogos/situação) que mudou
+    2001 Bendel United: SUMIU da classificação (17º 1 pts  calculada (fora das tabelas publicadas))
+    2001 Jasper United: situacao: 'rebaixado' -> ''
+    2001 Jigawa Golden Stars: situacao: 'rebaixado' -> ''
+    2001 Plateau United: situacao: 'rebaixado' -> ''
+  -- pares com nº de jogos diferente
+    nº jogos do par 1998 ['Julius Berger', 'NITEL Vasco']: 0 -> 1
+    nº jogos do par 2001 ['Bendel United', 'Jasper United']: 1 -> 0
+    nº jogos do par 2001 ['Bendel United', 'Plateau United']: 1 -> 0
+    nº jogos do par 2001 ['El-Kanemi Warriors', 'Plateau United']: 2 -> 3
+    nº jogos do par 2001 ['Jasper United', 'Plateau United']: 3 -> 2
+    nº jogos do par 2002 ['Jigawa Golden Stars', 'Kano Pillars']: 1 -> 2
+    nº jogos do par 2002 ['Kano Pillars', 'Nigerian Ports Authority']: 1 -> 2
+  -- placar/mando
+    placar/mando 2002 ['Enyimba', 'Nigerian Ports Authority']: [('Nigerian Ports Authority', '3', '0', 'awd')] -> [('Nigerian Ports Authority', '1', '1', '')]
+    placar/mando 2002 ['Gombe United', 'Sharks']: [('Sharks', '', '', 'awd')] -> [('Sharks', '3', '0', 'awd')]
+  -- jogos com data mudada, por edição
+    2002: 3
+    2004: 6
+    2005: 1
+    2007/08: 6
+  -- varreduras (todas as linhas)
+    jogo repetido: ('1999', '1999-03-17', 'Gombe United', 'Julius Berger') x2
+    2 jogos no mesmo dia: 1998 1998-04-04 Bendel Insurance: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Plateau United 2-1 Bendel Insurance (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-04-04 Enugu Rangers: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Enugu Rangers 2-1 El-Kanemi Warriors (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-05-02 Heartland: Heartland 2-1 Sharks (Fase única 16) | BCC Lions 1-1 Heartland (Fase única 16)
+    2 jogos no mesmo dia: 1999 1999-03-17 Gombe United: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 1999 1999-03-17 Julius Berger: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 2005 2005-02-13 El-Kanemi Warriors: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Gombe United: Gombe United 2-1 Wikki Tourists (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Ifeanyi Ubah: Ifeanyi Ubah 1-1 Enugu Rangers (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Lobi Stars: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Nasarawa United: Shooting Stars 3-1 Nasarawa United (Fase única 1) | Nasarawa United 2-0 Gateway (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Zamfara United: Zamfara United 1-0 Sharks (Fase única 1) | Zamfara United 0-0 Bendel Insurance (Fase única 5)
+    2 jogos no mesmo dia: 2009/10 2010-03-13 Heartland: Heartland 2-0 Warri Wolves (Fase única 22) | Gateway 0-0 Heartland (Fase única 23)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Crown: Dolphin 2-0 Crown (Fase única 29) | Enugu Rangers 2-1 Crown (Fase única 37)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Dolphin: Dolphin 2-0 Crown (Fase única 29) | ABS 0-1 Dolphin (Fase única 37)
+    data fora da janela: 2010/11 2011-10-23 Gombe United x Niger Tornadoes (Fase única)
+    data fora da janela: 2010/11 2011-11-02 Crown x Sharks (Fase única)
+    data fora da janela: 2010/11 2011-11-09 Crown x Plateau United (Fase única)
+    data fora da janela: 2010/11 2011-11-13 Gombe United x Kaduna United (Fase única)
+    excluído/anulado: 2016 20º Giwa J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados'

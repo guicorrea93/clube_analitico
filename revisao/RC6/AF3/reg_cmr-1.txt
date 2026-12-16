@@ -1,0 +1,149 @@
+######## cmr-1: edições fd 66 / 773 66 / atual 66; jogos 6804 / 6804 / 6805
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1967: vice: '' -> 'Caïman Douala' -> 'Caïman Douala'; n_cla: 1 -> 2 -> 2
+  1975/76: vice: '' -> 'Racing Bafoussam' -> 'Racing Bafoussam'; n_cla: 1 -> 2 -> 2
+  1976/77: vice: '' -> 'Caïman Douala' -> 'Caïman Douala'; n_cla: 1 -> 2 -> 2
+  2000: sem_data: 111 -> 110 -> 110; anos: {'2000': 119} -> {'2000': 120} -> {'2000': 120}; [HOJE fora=0 dia2=1]
+  2001: jogos: 239 -> 239 -> 240; gols: 482 -> 482 -> 485; sem_data: 22 -> 16 -> 16; anos: {'2001': 217} -> {'2001': 223} -> {'2001': 224}; [HOJE fora=0 dia2=2]
+  2002: sem_data: 8 -> 8 -> 9; dia2: 2 -> 0 -> 0; anos: {'2002': 235} -> {'2002': 235} -> {'2002': 234}
+  2004: rebaixados: 'Botafogo (Camarões),Cintra Yaoundé,Renaissance Ngoumou,Victoria United' -> 'Botafogo de Buéa,Cintra Yaoundé,Renaissance Ngoumou,Victoria United' -> 'Botafogo de Buéa,Cintra Yaoundé,Renaissance Ngoumou,Victoria United'
+  2005: autores: 602 -> 602 -> 603; [HOJE fora=0 dia2=1]
+  2007: dia2: 2 -> 2 -> 0; autores: 1 -> 0 -> 0
+  2013: autores: 1 -> 0 -> 0
+  2015: sem_data: 0 -> 0 -> 1; dia2: 4 -> 2 -> 0; anos: {'2015': 309} -> {'2015': 309} -> {'2015': 308}
+  2016: rebaixados: 'Botafogo (Camarões),Cosmos Bafia,Panthère du Ndé' -> 'Botafogo de Douala,Cosmos Bafia,Panthère du Ndé' -> 'Botafogo de Douala,Cosmos Bafia,Panthère du Ndé'
+  2019/20: [HOJE fora=0 dia2=18]
+  2020/21: dia2: 2 -> 0 -> 0
+  2022: dia2: 35 -> 0 -> 0
+  temporadas com mudança, por campo: {'vice': 3, 'n_cla': 3, 'sem_data': 4, 'anos': 4, 'jogos': 1, 'gols': 1, 'dia2': 5, 'rebaixados': 2, 'autores': 3}
+== jogo a jogo 773deb0b -> atual: {'obs': 81, 'placar': 1, 'jogo_novo': 1, 'data': 8, 'gols_texto': 4, 'autores_mudaram': 1}
+  -- obs (81)
+    1999 1999-06-28 Coton Sport x Free Boys Bamenda: 'W.O.: vitória do Coton Sport (a tabela conta a vitória sem gols); ?]  [bt' -> 'vitória do Coton Sport sem placar conhecido (a página diz só quem venceu); ?'
+    1999  Sable Batié x Aigle Royal du Moungo: 'originally abandoned at 1-0 due' -> 'originally abandoned at 1-0 due to rain'
+    2000  Canon Yaoundé x Stade Bandjoun: '' -> 'matches moved forward'
+    2000  Caïman Douala x Sable Batié: '' -> 'matches moved forward'
+    2000  Cintra Yaoundé x Girondins Ngaoundéré: '' -> 'matches moved forward'
+    2000  Coton Sport x Tonnerre Yaoundé: '' -> 'matches moved forward'
+    2000  Fovu Baham x Espérance Guider: '' -> 'matches moved forward'
+    2000  Kumbo Strikers x Union Douala: '' -> 'matches moved forward'
+    2000  Panthère du Ndé x Olympic Mvolyé: '' -> 'matches moved forward'
+    2000  Port FC Douala x Racing Bafoussam: '' -> 'matches moved forward'
+    2001 2001-06-03 Canon Yaoundé x Racing Bafoussam: 'Unisport fielded ineligible player]' -> ''
+    2001  Canon Yaoundé x Tonnerre Yaoundé: 'surname (Ndong Mpesa)?!]' -> ''
+    2001  Coton Sport x Kumbo Strikers: 'Kumbo dns, claiming transportation problems;' -> 'decidido fora de campo; Kumbo dns, claiming transportation problems; awarded 3-0'
+    2001 2001-10-07 Dynamo Douala x Mount Cameroon: '' -> 'decidido fora de campo'
+    2001 2001-08-30 Girondins Ngaoundéré x Unisport du Haut-Nkam: 'W.O.: vitória do Unisport du Haut-Nkam (a tabela conta a vitória sem gols); inferred]  [lt' -> 'vitória do Unisport du Haut-Nkam sem placar conhecido (a página diz só quem venceu); inferred'
+    2001  Mount Cameroon x Coton Sport: 'decidido fora de campo; originally 2-0, awarded 0-3 to Cotonsport as Mt' -> 'decidido fora de campo; originally 2-0, awarded 0-3 to Cotonsport as Mt Cameroon fielded a player who changed his surname (Ndong Mpesa)?!'
+    2001 2001-06-03 Mount Cameroon x Unisport du Haut-Nkam: 'decidido fora de campo; originally 1-1; awarded 3-0 to Mt Cameroon as' -> 'decidido fora de campo; originally 1-1; awarded 3-0 to Mt Cameroon as Unisport fielded ineligible player'
+    2001 2001-08-30 Racing Bafoussam x Cintra Yaoundé: 'W.O.: vitória do Racing Bafoussam (a tabela conta a vitória sem gols); inferred]  [bt' -> 'vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred'
+    2001 2001-08-06 Racing Bafoussam x Dynamo Douala: 'W.O.: vitória do Racing Bafoussam (a tabela conta a vitória sem gols); inferred]  [bt' -> 'vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred'
+    2001  Union Douala x Espérance Guider: 'Cameroon fielded a player who changed his' -> ''
+    2004 2004-11-04 Bamboutos Mbouda x Fovu Baham: 'due to Canon players attacking referee]' -> ''
+    2004 2004-11-04 Coton Sport x Canon Yaoundé: "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 79'" -> "decidido fora de campo; awarded 3-0; abandoned at 0-0 in 79' due to Canon players attacking referee"
+    2004 2004-10-06 Coton Sport x Union Douala: 'visibility and rain]' -> ''
+    2004 2004-08-11 Sable Batié x Union Douala: 'decidido fora de campo; awarded 0-3; Sable dns and have' -> 'decidido fora de campo; awarded 0-3; Sable dns and have 3 points deducted'
+    2004 2004-10-06 Tonnerre Yaoundé x Bamboutos Mbouda: "abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 80' due to poor" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 80' due to poor visibility and rain"
+    2005 2005-04-04 Espérance Guider x PWD Bamenda: 'later decision revoked; to be replayed]' -> ''
+    2005 2005-04-04 Kadji Sport Academy x Foudre Akonolinga: 'decidido fora de campo; awarded 3-0; Foudre dns; Foudre 3 pts deducted;' -> 'decidido fora de campo; awarded 3-0; Foudre dns; Foudre 3 pts deducted; later decision revoked; to be replayed'
+    2005 2005-08-07 Mount Cameroon x Union Douala: "abd in 87' at 0-1 due to pitch" -> "abd in 87' at 0-1 due to pitch invasion by home fans; result stood"
+    2005 2005-07-31 PWD Bamenda x Espérance Guider: "decidido fora de campo; awarded 0-1; abd in 86' at 1-1 due to pitch invasion" -> "decidido fora de campo; awarded 0-1; abd in 86' at 1-1 due to pitch invasion by home fans claiming a penalty"
+    2005 2005-08-10 Tonnerre Yaoundé x Coton Sport: "abd in 81' at 0-1 due to pitch invasion" -> "abd in 81' at 0-1 due to pitch invasion by home fans; result stood"
+    2005 2005-09-11 University FC Ngaoundéré x Canon Yaoundé: "decidido fora de campo; awarded 3-0; 1-0, abd 28' due to violence" -> "decidido fora de campo; awarded 3-0; 1-0, abd 28' due to violence against referee after Canon player was sent off; Canon 2 points deducted"
+    2007 2007-10-11 AS Cetef x Mount Cameroon: "in 78'; CPSB 3 points deducted]" -> ''
+    2007 2007-04-29 Aigle Royal de la Menoua x Inter Lion Ngoma: 'awarded to University but' -> ''
+    2007 2007-04-29 Bamboutos Mbouda x Fédéral du Noun: 'goals not changed]' -> ''
+    2007 2007-05-30 Canon Yaoundé x Les Astres: 'result stood]' -> ''
+    2007 2007-04-29 Canon Yaoundé x University FC Ngaoundéré: 'pontos para o University FC Ngaoundéré (decisão fora de campo); placar em campo 1-0; match finished 1-0 but Ca' -> 'pontos para o University FC Ngaoundéré (decisão fora de campo); placar em campo 1-0; match finished 1-0 but Canon used suspended coach; win awarded to Universit'
+    2007 2007-10-11 Espérance Guider x CPS Bertoua: 'decidido fora de campo; awarded 3-0; CPSB walked off at 1-0' -> "decidido fora de campo; awarded 3-0; CPSB walked off at 1-0 in 78'; CPSB 3 points deducted"
+    2007 2007-09-02 Fédéral du Noun x Mount Cameroon: "abandoned at 1-2 in 80' due" -> "abandoned at 1-2 in 80' due to darkness, following various interruptions due to crowd trouble; result stood"
+    2007 2007-09-02 Inter Lion Ngoma x Canon Yaoundé: 'interruptions due to crowd' -> ''
+    2007 2007-05-23 Sable Batié x Fédéral du Noun: 'abandoned at 1-0 in injury time due' -> 'abandoned at 1-0 in injury time due to pitch invasion Fédéral fans; result stood'
+    2007 2007-09-02 Sable Batié x Union Douala: 'trouble; result stood]' -> ''
+    2007 2007-04-29 Sahel Maroua x CPS Bertoua: 'used suspended coach; win' -> ''
+    2007 2007-09-02 Tonnerre Yaoundé x Foudre Akonolinga: 'to darkness, following various' -> ''
+    2007/08 2008-03-22 Caïman Douala x Unisport du Haut-Nkam: 'pontos para o Unisport du Haut-Nkam (decisão fora de campo); placar em campo 0-0; original score (0-0) stood b' -> 'pontos para o Unisport du Haut-Nkam (decisão fora de campo); placar em campo 0-0; original score (0-0) stood but points awarded to Unisport as Caïman fielded a '
+    2007/08 2008-03-23 Inter Lion Ngoma x Fovu Baham: 'a suspended player (Carlos Yimga)]' -> ''
+    2008/09 2009-05-10 Aigle Royal de la Menoua x Danay FC: 'an investigation on alleged' -> 'an investigation on alleged corruption in this match is going on'
+    2008/09 2008-12-03 Aigle Royal de la Menoua x Tiko United: 'decidido fora de campo; awarded 0-1 to Tiko; originally 1-0,' -> 'decidido fora de campo; awarded 0-1 to Tiko; originally 1-0, Aigle fielded ineligible player'
+    2008/09 2008-12-03 Les Astres x Coton Sport: 'Aigle fielded ineligible player]' -> ''
+    2008/09 2009-05-10 University FC Ngaoundéré x Union Douala: 'corruption in this match is going on]' -> ''
+    2009/10 2010-04-10 AS Matelots x Renaissance Ngoumou: 'originally 1-0]' -> ''
+    2009/10 2010-05-02 Canon Yaoundé x Union Douala: 'with false identity]' -> ''
+    2009/10 2010-04-11 Fovu Baham x Tiko United: 'originally 2-0]' -> ''
+    2009/10 2010-04-04 Renaissance Ngoumou x Canon Yaoundé: 'decidido fora de campo; awarded 2-0 win to Renaissance;' -> 'decidido fora de campo; awarded 2-0 win to Renaissance; originally 2-2'
+    2009/10 2010-05-02 Sable Batié x University FC Ngaoundéré: 'originally 2-1; Fovu used player' -> ''
+    2009/10 2010-04-04 University FC Ngaoundéré x Fovu Baham: 'originally 2-2]' -> ''
+    2013 2013-10-24 YOSA Bamenda x Panthère du Ndé: 'YOSA 3 points deducted for fielding' -> 'YOSA 3 points deducted for fielding ineligible player'
+    2014 2014-02-02 Bamboutos Mbouda x Coton Sport: 'Sable fielded ineligible player]' -> ''
+    2014 2014-02-24 Douala AC x Coton Sport: 'both clubs refused to play, both had' -> 'decidido fora de campo; both clubs refused to play, both had 3 points deducted and the match awarded a 0-0 loss against them'
+    2014 2014-02-02 UMS de Loum x Sable Batié: 'decidido fora de campo; awarded 1-0; originally 1-1,' -> 'decidido fora de campo; awarded 1-0; originally 1-1, Sable fielded ineligible player'
+    2015 2015-07-30 Coton Sport x Canon Yaoundé: 'decidido fora de campo; awarded 0-3; abandoned at 0-0 at half-time due to' -> 'decidido fora de campo; awarded 0-3; abandoned at 0-0 at half-time due to attack on referee; Coton Sport 3 points deducted'
+    2015 2015-03-15 Fovu Baham x Canon Yaoundé: 'placar em campo 1-1; awarded 3-0; originally 1-1, Canon used an Mar 25]                             ineligible' -> 'placar em campo 1-1; awarded 3-0; originally 1-1, Canon used an ineligible player (Kohn Jean Calvin); award revoked after the end of the season (sic)'
+    2015 2015-03-25 Les Astres x Bamboutos Mbouda: 'revoked after the end of the season (sic)]' -> ''
+    2018 2018-06-10 APEJES Academy x Bamboutos Mbouda: 'decidido fora de campo; awarded 0-3, originally 0-0; APEJES' -> 'decidido fora de campo; awarded 0-3, originally 0-0; APEJES fielded ineligible player (Maximilien Elimbi)'
+    2018 2018-06-10 Colombe Sportive x Stade Renard: 'Elimbi)]' -> ''
+    2018 2018-06-10 YOSA Bamenda x Coton Sport: 'fielded ineligible player (Maximilien' -> ''
+    2020/21 2021-08-13 Bamboutos Mbouda x Fovu Baham: 'fielded ineligible player]' -> ''
+    2020/21 2021-08-13 Dragon Yaoundé x Eding Sport: 'decidido fora de campo; awarded 3-0; originally 2-2, Eding' -> 'decidido fora de campo; awarded 3-0; originally 2-2, Eding fielded ineligible player'
+    2020/21 2021-08-29 Dragon Yaoundé x Stade Renard: 'decidido fora de campo; awarded 3-0; originally 1-2, Stade' -> 'decidido fora de campo; awarded 3-0; originally 1-2, Stade fielded ineligible player'
+    2020/21 2021-08-29 Yaoundé II FC x Eding Sport: 'fielded ineligible player]' -> ''
+    2022/23 2023-04-02 Eding Sport x PWD Bamenda: 'used unregistered player]' -> ''
+    2022/23 2023-04-02 UMS de Loum x Avion du Nkam: 'decidido fora de campo; awarded 0-3; originally 2-1, UMS' -> 'decidido fora de campo; awarded 0-3; originally 2-1, UMS used unregistered player'
+    2023/24 2024-02-18 Fauve Azur x UMS de Loum: 'ineligible players]' -> ''
+    2023/24 2023-10-21 Victoria United x APEJES Academy: 'decidido fora de campo; awarded 0-3, Victoria United dns; Victoria' -> 'decidido fora de campo; awarded 0-3, Victoria United dns; Victoria also had 3 points deducted'
+    2023/24 2024-02-18 Victoria United x Avion du Nkam: 'decidido fora de campo; awarded 1-0; originally 1-1, Avion fielded' -> 'decidido fora de campo; awarded 1-0; originally 1-1, Avion fielded ineligible players'
+    2023/24 2023-11-12 Victoria United x UMS de Loum: 'decidido fora de campo; awarded 0-2, originally 2-2, Victoria fielded' -> 'decidido fora de campo; awarded 0-2, originally 2-2, Victoria fielded ineligible player'
+    2024/25 2025-06-20 Coton Sport x Panthère du Ndé: 'walked off claiming crowd misbehaviour]' -> ''
+    2024/25 2025-05-04 Dynamo Douala x Aigle Royal du Moungo: 'Aigle Royal dns due to food poisoning numerous players;' -> 'Aigle Royal dns due to food poisoning numerous players; award of 3-0 annulled, match refixtured'
+    2024/25 2025-06-20 Gazelle FA x Dynamo Douala: "decidido fora de campo; awarded 0-3; abandoned at 2-1 in 54'; referee" -> "decidido fora de campo; awarded 0-3; abandoned at 2-1 in 54'; referee walked off claiming crowd misbehaviour"
+    2024/25 2025-04-23 Les Astres x Gazelle FA: 'to crowd trouble; originally the result stood Apr 24]                             and Stade Renard had one poi' -> ''
+    2024/25 2025-04-23 Stade Renard x Colombe Sportive: 'decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time due' -> 'decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time due to crowd trouble; originally the result stood and Stade Renard had one point deducted but'
+    2024/25 2025-04-24 Union Douala x AS Fortuna: 'that decision was revoked and a replay ordered;' -> ''
+  -- placar (1)
+    2001  Coton Sport x Kumbo Strikers: - 'awd' -> 3-0 'awd'
+  -- jogo_novo (1)
+    2001 2001-08-15 Girondins Ngaoundéré - Olympic Mvolyé (emp) rsssf:kam01:321
+  -- data (8)
+    2002 Espérance Guider x Stade Bandjoun r2 rsssf:kam02:86: '2002-02-03' -> ''
+    2007 Canon Yaoundé x Les Astres r16 rsssf:kam07:282: '2007-05-23' -> '2007-05-30'
+    2007 Coton Sport x Bamboutos Mbouda r16 rsssf:kam07:283: '2007-05-23' -> '2007-05-30'
+    2007/08 Inter Lion Ngoma x Fovu Baham r18 rsssf:kam08:251: '2008-03-22' -> '2008-03-23'
+    2015 Cosmos Bafia x YOSA Bamenda r28 rsssf:kam2015:441: '2015-08-03' -> ''
+    2015 Les Astres x Bamboutos Mbouda r6 rsssf:kam2015:127: '2015-03-15' -> '2015-03-25'
+    2015 UMS de Loum x Cosmos Bafia r6 rsssf:kam2015:128: '2015-03-15' -> '2015-03-25'
+    2024/25 Union Douala x AS Fortuna r20 rsssf:kam2025:310: '2025-04-23' -> '2025-04-24'
+  -- gols_texto (4)
+    2002 Fovu Baham x Tonnerre Yaoundé: 'later' -> ''
+    2005 Tonnerre Yaoundé x Coton Sport: 'Amungwa Emmanuel 62]                  by home fans; result stood' -> ''
+    2005 University FC Ngaoundéré x Canon Yaoundé: 'Moustapha Garou 14]           against referee after Canon player was sent' -> 'Moustapha Garou 14'
+    2015 Cosmos Bafia x YOSA Bamenda: 'Aug ?' -> ''
+  -- autores_mudaram (1)
+    2005 2005-08-10 Tonnerre Yaoundé 0-1 Coton Sport: saíram [] entraram [('Amungwa Emmanuel', '62')]
+== autores (linhas do gols.csv): fd 1138 / 773 1136 / atual 1137
+== autores suspeitos de lixo: 773 0 / atual 0 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    jogo repetido: ('2001', '2001-02-28', 'Unisport du Haut-Nkam', 'Union Douala') x2
+    2 jogos no mesmo dia: 2000 2000-02-29 Kumbo Strikers: Panthère du Ndé 1-0 Kumbo Strikers (Fase única r11 ) | Port FC Douala 1-2 Kumbo Strikers (Fase única r11 )
+    2 jogos no mesmo dia: 2001 2001-02-28 Union Douala: Unisport du Haut-Nkam - Union Douala (Fase única r4 abd) | Unisport du Haut-Nkam 3-2 Union Douala (Fase única r4 )
+    2 jogos no mesmo dia: 2001 2001-02-28 Unisport du Haut-Nkam: Unisport du Haut-Nkam - Union Douala (Fase única r4 abd) | Unisport du Haut-Nkam 3-2 Union Douala (Fase única r4 )
+    2 jogos no mesmo dia: 2005 2005-10-06 Fovu Baham: University FC Ngaoundéré 2-2 Fovu Baham (Fase única r29 ) | Unisport du Haut-Nkam 1-2 Fovu Baham (Fase única r31 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 APEJES Academy: Union Douala 2-1 APEJES Academy (Fase única r8 ) | APEJES Academy 0-0 Colombe Sportive (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 AS Fortuna: AS Fortuna 0-2 UMS de Loum (Fase única r8 ) | YOSA Bamenda 0-0 AS Fortuna (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Avion du Nkam: Djiko FC 0-1 Avion du Nkam (Fase única r8 ) | Avion du Nkam 1-0 Panthère du Ndé (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Bamboutos Mbouda: Bamboutos Mbouda 1-2 Tonnerre Yaoundé (Fase única r8 ) | Bamboutos Mbouda 0-1 Eding Sport (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Canon Yaoundé: Canon Yaoundé 0-1 YOSA Bamenda (Fase única r8 ) | UMS de Loum 0-1 Canon Yaoundé (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Colombe Sportive: Colombe Sportive 1-1 Fovu Baham (Fase única r8 ) | APEJES Academy 0-0 Colombe Sportive (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Coton Sport: Coton Sport 0-1 Dragon Yaoundé (Fase única r8 ) | Fovu Baham 0-2 Coton Sport (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Djiko FC: Djiko FC 0-1 Avion du Nkam (Fase única r8 ) | Tonnerre Yaoundé 0-0 Djiko FC (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Dragon Yaoundé: Coton Sport 0-1 Dragon Yaoundé (Fase única r8 ) | Dragon Yaoundé 2-3 PWD Bamenda (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Eding Sport: Eding Sport 2-1 PWD Bamenda (Fase única r8 ) | Bamboutos Mbouda 0-1 Eding Sport (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Fovu Baham: Colombe Sportive 1-1 Fovu Baham (Fase única r8 ) | Fovu Baham 0-2 Coton Sport (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 PWD Bamenda: Eding Sport 2-1 PWD Bamenda (Fase única r8 ) | Dragon Yaoundé 2-3 PWD Bamenda (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Panthère du Ndé: Panthère du Ndé 0-0 Stade Renard (Fase única r8 ) | Avion du Nkam 1-0 Panthère du Ndé (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Stade Renard: Panthère du Ndé 0-0 Stade Renard (Fase única r8 ) | Stade Renard 1-0 Union Douala (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Tonnerre Yaoundé: Bamboutos Mbouda 1-2 Tonnerre Yaoundé (Fase única r8 ) | Tonnerre Yaoundé 0-0 Djiko FC (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 UMS de Loum: AS Fortuna 0-2 UMS de Loum (Fase única r8 ) | UMS de Loum 0-1 Canon Yaoundé (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Union Douala: Union Douala 2-1 APEJES Academy (Fase única r8 ) | Stade Renard 1-0 Union Douala (Fase única r9 )
+    2 jogos no mesmo dia: 2019/20 2019-11-20 YOSA Bamenda: Canon Yaoundé 0-1 YOSA Bamenda (Fase única r8 ) | YOSA Bamenda 0-0 AS Fortuna (Fase única r9 )
+    total clube com 2 jogos no mesmo dia: 22

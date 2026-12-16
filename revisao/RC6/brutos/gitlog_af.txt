@@ -1,0 +1,310 @@
+=== dfcdd90f 2026-12-16 África: parecer de 10/12, grupo "junto com a próxima liga", parte 3
+- RC5-077: ang 2007 Atlético do Namibe 13º rebaixado (CONSERTA_TEXTO).
+- RC5-076: ano_fim 1980 (ang 1979) e 2001 (sdn 2000).
+- RC5-082: nota da D-57 b na edição de 1995 e na linha do Gombe United.
+- RC5-086: barragem de nga 2001 fora do pacote (16 clubes); Jigawa,
+  Plateau e Jasper sem "rebaixado" (a página diz que ficaram).
+- EGY1-008: mando de El-Qanah x Al-Mokawloon e Dina Farms x Al-Masry
+  (2000/01) pelo ogol e transfermarkt; Al-Ittihad x Sohag fica.
+- NGA1-003: campeão do rsa 1971-1995 conferido com a Wikipédia fr (25/25).
+- RC5-078: datas da final de 2001 e dos "played before"/"moved forward".
+- TUN1-002: archive.org sem cópia das páginas; COD1-009 decidido (16/12).
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/ang-1/edicoes.py                          |   4 +-
+ coleta/ang-1/explicacoes.py                      |   7 +-
+ coleta/comum-africa/COMECE-AQUI.md               |  18 +-
+ coleta/comum-africa/documentacao/README.md       |  24 +-
+ coleta/comum-africa/documentacao/alg-1.md        |   2 +-
+ coleta/comum-africa/documentacao/ang-1.md        |  11 +-
+ coleta/comum-africa/documentacao/civ-1.md        |   2 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |   2 +-
+ coleta/comum-africa/documentacao/cod-1.md        |   4 +-
+ coleta/comum-africa/documentacao/egy-1.md        |   7 +-
+ coleta/comum-africa/documentacao/gha-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mar-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mli-1.md        |   2 +-
+ coleta/comum-africa/documentacao/nga-1.md        |  14 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |   2 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   2 +-
+ coleta/comum-africa/documentacao/tun-1.md        |   2 +-
+ coleta/comum-africa/rsssf_africa.py              |  11 +-
+ coleta/egy-1/explicacoes.py                      |  13 +
+ coleta/nga-1/edicoes.py                          |   9 +
+ coleta/nga-1/importar.py                         |  11 +-
+ coleta/rsa-1/wiki_tabelas.py                     |  33 +-
+ coleta/sdn-1/edicoes.py                          |   2 +
+ data/coleta/ang-1/pacote/classificacao_final.csv |   4 +-
+ data/coleta/ang-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/ang-1/pacote/edicoes.csv             |   2 +-
+ data/coleta/ang-1/pacote/tabelas_publicadas.csv  |   3 +-
+ data/coleta/cod-1/pacote/partidas.csv            |  10 +-
+ data/coleta/egy-1/pacote/clubes.csv              |   8 +-
+ data/coleta/egy-1/pacote/partidas.csv            |   4 +-
+ data/coleta/nga-1/pacote/classificacao_final.csv |   9 +-
+ data/coleta/nga-1/pacote/clubes.csv              |   4 +-
+ data/coleta/nga-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/nga-1/pacote/edicoes.csv             |   4 +-
+ data/coleta/nga-1/pacote/partidas.csv            |  15 +-
+ data/coleta/nga-1/pacote/tabelas_publicadas.csv  |   8 +-
+ data/coleta/rsa-1/pacote/conferencia.csv         |  50 +--
+ data/coleta/rsa-1/wikipedia/fr_liga.txt          | 467 +++++++++++++++++++++++
+ data/coleta/sdn-1/pacote/edicoes.csv             |   2 +-
+ docs/coleta/pedidos-africa.md                    |  38 ++
+ 40 files changed, 710 insertions(+), 108 deletions(-)
+=== 1127f788 2026-12-15 África: cabeçalho sem dia não passa a data adiante (RC5-083, TAN1-001, RSA1-009)
+- rsssf_africa: "[later]", "[dates unknown]", "Postponed Matches", "[May ?]",
+  "Semifinals" sem data etc. deixam os jogos de baixo sem data (172 jogos em
+  12 ligas); o resto do cabeçalho ("postponed due to ...", "home/away not
+  known") vai para a observação. Lista da revisão: 124 -> 6 (os 6 certos).
+- RSA1-009: os 8 que faltavam já saíram com a nota em duas colunas.
+- "A bt B [nota]": marca e nota juntas (so_vencedor/sem_marca); 55 jogos em
+  7 ligas deixam de sair como W.O. com a nota embaralhada.
+- Nenhum placar ou resultado especial mudou; divergências iguais.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/importar.py                   |   8 +-
+ coleta/alg-1/ler_rsssf.py                  |   6 +-
+ coleta/ang-1/importar.py                   |   8 +-
+ coleta/ang-1/ler_rsssf.py                  |   6 +-
+ coleta/cmr-1/importar.py                   |   8 +-
+ coleta/cmr-1/ler_rsssf.py                  |   6 +-
+ coleta/cod-1/importar.py                   |   8 +-
+ coleta/cod-1/ler_rsssf.py                  |   6 +-
+ coleta/comum-africa/COMECE-AQUI.md         |  16 ++-
+ coleta/comum-africa/documentacao/README.md |  28 ++---
+ coleta/comum-africa/documentacao/alg-1.md  |   2 +-
+ coleta/comum-africa/documentacao/ang-1.md  |   4 +-
+ coleta/comum-africa/documentacao/civ-1.md  |   2 +-
+ coleta/comum-africa/documentacao/cmr-1.md  |   2 +-
+ coleta/comum-africa/documentacao/cod-1.md  |   2 +-
+ coleta/comum-africa/documentacao/egy-1.md  |   2 +-
+ coleta/comum-africa/documentacao/gha-1.md  |   2 +-
+ coleta/comum-africa/documentacao/mar-1.md  |   4 +-
+ coleta/comum-africa/documentacao/mli-1.md  |   8 +-
+ coleta/comum-africa/documentacao/nga-1.md  |   4 +-
+ coleta/comum-africa/documentacao/rsa-1.md  |   4 +-
+ coleta/comum-africa/documentacao/sdn-1.md  |   4 +-
+ coleta/comum-africa/documentacao/tan-1.md  |   8 +-
+ coleta/comum-africa/documentacao/tun-1.md  |   4 +-
+ coleta/comum-africa/rsssf_africa.py        |  79 ++++++++++++-
+ coleta/gha-1/importar.py                   |   8 +-
+ coleta/gha-1/ler_rsssf.py                  |   6 +-
+ coleta/mar-1/importar.py                   |   8 +-
+ coleta/mar-1/ler_rsssf.py                  |   6 +-
+ coleta/mli-1/importar.py                   |   8 +-
+ coleta/mli-1/ler_rsssf.py                  |  10 +-
+ coleta/nga-1/importar.py                   |   8 +-
+ coleta/nga-1/ler_rsssf.py                  |   6 +-
+ coleta/rsa-1/importar.py                   |   8 +-
+ coleta/rsa-1/ler_rsssf.py                  |   6 +-
+ coleta/sdn-1/importar.py                   |   8 +-
+ coleta/sdn-1/ler_rsssf.py                  |   6 +-
+ coleta/tan-1/importar.py                   |   8 +-
+ coleta/tan-1/ler_rsssf.py                  |   6 +-
+ coleta/tun-1/importar.py                   |   8 +-
+ coleta/tun-1/ler_rsssf.py                  |   6 +-
+ data/coleta/alg-1/pacote/partidas.csv      |  14 +--
+ data/coleta/ang-1/pacote/partidas.csv      |   6 +-
+ data/coleta/cmr-1/pacote/partidas.csv      |  30 ++---
+ data/coleta/cod-1/pacote/partidas.csv      |  34 +++---
+ data/coleta/gha-1/pacote/partidas.csv      |  24 ++--
+ data/coleta/mar-1/pacote/partidas.csv      |  20 ++--
+ data/coleta/mli-1/pacote/conferencia.csv   |   2 +-
+ data/coleta/mli-1/pacote/gols.csv          |   1 -
+ data/coleta/mli-1/pacote/partidas.csv      |  24 ++--
+ data/coleta/nga-1/pacote/partidas.csv      |  32 ++---
+ data/coleta/rsa-1/pacote/partidas.csv      |  78 ++++++------
+ data/coleta/tan-1/pacote/conferencia.csv   |   4 +-
+ data/coleta/tan-1/pacote/gols.csv          |   4 -
+ data/coleta/tan-1/pacote/partidas.csv      | 184 ++++++++++++++---------------
+ data/coleta/tun-1/pacote/partidas.csv      |   2 +-
+ docs/coleta/pedidos-africa.md              |  35 ++++++
+ 57 files changed, 491 insertions(+), 350 deletions(-)
+=== b92c5b59 2026-12-15 Coleta Costa do Marfim (civ-1): 67 edições, 5.007 jogos
+- civ-1: Campeonato Marfinense 1960 a 2025/26 (RSSSF + Wikipédia), 58 clubes
+  novos, país novo CIV; W.O. com dois placares (2-0 e 0-5) na conferência;
+  artilheiros em 15 temporadas.
+- Reconferência (10/12), grupo "junto com a próxima liga", parte 1:
+  RC5-084 (empate sem placar "drw" = resultado especial "emp") nas 14 ligas;
+  leitor comum: nota em duas colunas, "awarded 1-0 to X", "against both",
+  "refused to continue". Recarregar as 13 ligas da África com a civ-1.
+- RC5-104 / D-44: observação de 1988 do sdn-1 cita o Al-Mawrada (Al-Mourada).
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/conferir.py                         |   2 +
+ coleta/alg-1/importar.py                         |   7 +-
+ coleta/ang-1/conferir.py                         |   2 +
+ coleta/ang-1/importar.py                         |   7 +-
+ coleta/cmr-1/conferir.py                         |   2 +
+ coleta/cmr-1/importar.py                         |   7 +-
+ coleta/cod-1/conferir.py                         |   2 +
+ coleta/cod-1/importar.py                         |   7 +-
+ coleta/comum-africa/COMECE-AQUI.md               |  57 +-
+ coleta/comum-africa/documentacao/README.md       |  35 +-
+ coleta/comum-africa/documentacao/alg-1.md        |   4 +-
+ coleta/comum-africa/documentacao/ang-1.md        |   4 +-
+ coleta/comum-africa/documentacao/civ-1.md        | 391 ++++++++++
+ coleta/comum-africa/documentacao/cmr-1.md        |  10 +-
+ coleta/comum-africa/documentacao/cod-1.md        |  10 +-
+ coleta/comum-africa/documentacao/egy-1.md        |   2 +-
+ coleta/comum-africa/documentacao/gha-1.md        |   2 +-
+ coleta/comum-africa/documentacao/mar-1.md        |  12 +-
+ coleta/comum-africa/documentacao/mli-1.md        |  16 +-
+ coleta/comum-africa/documentacao/nga-1.md        |   8 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |   2 +-
+ coleta/comum-africa/documentacao/sdn-1.md        |   2 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   6 +-
+ coleta/comum-africa/documentacao/tun-1.md        |   2 +-
+ coleta/comum-africa/documentar.py                |  27 +-
+ coleta/comum-africa/rsssf_africa.py              |  79 +-
+ coleta/egy-1/conferir.py                         |   2 +
+ coleta/egy-1/importar.py                         |   7 +-
+ coleta/gha-1/conferir.py                         |   2 +
+ coleta/gha-1/importar.py                         |   7 +-
+ coleta/mar-1/conferir.py                         |   2 +
+ coleta/mar-1/explicacoes.py                      |   4 +-
+ coleta/mar-1/importar.py                         |   7 +-
+ coleta/mli-1/conferir.py                         |   2 +
+ coleta/mli-1/explicacoes.py                      |   2 +-
+ coleta/mli-1/importar.py                         |  10 +-
+ coleta/nga-1/conferir.py                         |   2 +
+ coleta/nga-1/importar.py                         |   7 +-
+ coleta/rsa-1/conferir.py                         |   2 +
+ coleta/rsa-1/importar.py                         |   7 +-
+ coleta/sdn-1/conferir.py                         |   2 +
+ coleta/sdn-1/edicoes.py                          |   3 +
+ coleta/sdn-1/importar.py                         |   7 +-
+ coleta/tan-1/conferir.py                         |   2 +
+ coleta/tan-1/importar.py                         |   7 +-
+ coleta/tun-1/conferir.py                         |   2 +
+ coleta/tun-1/importar.py                         |   7 +-
+ data/coleta/alg-1/pacote/classificacao_final.csv |   6 +-
+ data/coleta/alg-1/pacote/conferencia.csv         |   4 +-
+ data/coleta/alg-1/pacote/partidas.csv            | 126 ++--
+ data/coleta/ang-1/pacote/classificacao_final.csv |   4 +-
+ data/coleta/ang-1/pacote/partidas.csv            | 146 ++--
+ data/coleta/cmr-1/pacote/classificacao_final.csv |   8 +-
+ data/coleta/cmr-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/cmr-1/pacote/partidas.csv            | 221 +++---
+ data/coleta/cod-1/pacote/classificacao_final.csv |   2 +-
+ data/coleta/cod-1/pacote/conferencia.csv         |  14 +-
+ data/coleta/cod-1/pacote/partidas.csv            | 701 +++++++++---------
+ data/coleta/egy-1/pacote/partidas.csv            |  20 +-
+ data/coleta/gha-1/pacote/partidas.csv            |  90 +--
+ data/coleta/mar-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/mar-1/pacote/partidas.csv            | 100 +--
+ data/coleta/mli-1/pacote/conferencia.csv         |   6 +-
+ data/coleta/mli-1/pacote/gols.csv                |  14 +-
+ data/coleta/mli-1/pacote/partidas.csv            | 352 ++++-----
+ data/coleta/nga-1/pacote/conferencia.csv         |   6 +-
+ data/coleta/nga-1/pacote/partidas.csv            | 444 +++++------
+ data/coleta/rsa-1/pacote/partidas.csv            |  48 +-
+ data/coleta/sdn-1/pacote/edicoes.csv             |   2 +-
+ data/coleta/sdn-1/pacote/partidas.csv            |  40 +-
+ data/coleta/tan-1/pacote/conferencia.csv         |   6 +-
+ data/coleta/tan-1/pacote/gols.csv                |   4 +-
+ data/coleta/tan-1/pacote/partidas.csv            | 896 ++++++++++++-----------
+ data/coleta/tun-1/pacote/partidas.csv            |  62 +-
+ docs/coleta/pedidos-africa.md                    |  81 ++
+ 75 files changed, 2470 insertions(+), 1735 deletions(-)
+=== c2b02e7a 2026-12-15 Coleta África: reconferência da revisão (10/12), consertos de antes de voltar a coletar
+- Datas (comum): rodadas em ordem na temporada de 12 meses ou mais (retomada
+  depois da Covid ou de parada) e ano escrito no cabeçalho. RC5-072 a 075,
+  RC5-085, MAR1-003, TUN1-001, EGY1-001.
+- Autores (as 13 cópias): aspa do apelido com par, data só com nome de mês,
+  nota colada no fim sai sem anular o jogo, gols_texto sem nota. RC5-079, 080.
+- Regressões: RC5-081 (rsa 1993 Welkom Eagles rebaixado), RC5-087 (nota em
+  duas colunas; tan 2002 Bandari 2-0 e ~100 observações completas).
+- Registro e varreduras no fim de docs/coleta/pedidos-africa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/alg-1/autores.py                          |  64 ++++++-
+ coleta/alg-1/importar.py                         |   2 +-
+ coleta/ang-1/autores.py                          |  64 ++++++-
+ coleta/ang-1/importar.py                         |   2 +-
+ coleta/cmr-1/autores.py                          |  64 ++++++-
+ coleta/cmr-1/importar.py                         |   2 +-
+ coleta/cod-1/autores.py                          |  64 ++++++-
+ coleta/cod-1/importar.py                         |   2 +-
+ coleta/comum-africa/COMECE-AQUI.md               |  20 +-
+ coleta/comum-africa/documentacao/README.md       |  26 +--
+ coleta/comum-africa/documentacao/alg-1.md        |   9 +-
+ coleta/comum-africa/documentacao/ang-1.md        |  14 +-
+ coleta/comum-africa/documentacao/cmr-1.md        |  10 +-
+ coleta/comum-africa/documentacao/cod-1.md        |  13 +-
+ coleta/comum-africa/documentacao/egy-1.md        |   9 +-
+ coleta/comum-africa/documentacao/gha-1.md        |   8 +-
+ coleta/comum-africa/documentacao/mar-1.md        |  10 +-
+ coleta/comum-africa/documentacao/mli-1.md        |  10 +-
+ coleta/comum-africa/documentacao/nga-1.md        |   9 +-
+ coleta/comum-africa/documentacao/rsa-1.md        |  15 +-
+ coleta/comum-africa/documentacao/sdn-1.md        |   9 +-
+ coleta/comum-africa/documentacao/tan-1.md        |   9 +-
+ coleta/comum-africa/documentacao/tun-1.md        |   6 +-
+ coleta/comum-africa/rsssf_africa.py              |  71 ++++++-
+ coleta/egy-1/autores.py                          |  64 ++++++-
+ coleta/egy-1/importar.py                         |   2 +-
+ coleta/gha-1/autores.py                          |  64 ++++++-
+ coleta/gha-1/importar.py                         |   2 +-
+ coleta/mar-1/autores.py                          |  64 ++++++-
+ coleta/mar-1/importar.py                         |   2 +-
+ coleta/mli-1/autores.py                          |  64 ++++++-
+ coleta/mli-1/importar.py                         |   2 +-
+ coleta/nga-1/autores.py                          |  64 ++++++-
+ coleta/nga-1/importar.py                         |   2 +-
+ coleta/rsa-1/autores.py                          |  64 ++++++-
+ coleta/rsa-1/importar.py                         |   4 +-
+ coleta/sdn-1/autores.py                          |  64 ++++++-
+ coleta/sdn-1/importar.py                         |   2 +-
+ coleta/tan-1/autores.py                          |  64 ++++++-
+ coleta/tan-1/importar.py                         |   2 +-
+ coleta/tun-1/autores.py                          |  64 ++++++-
+ coleta/tun-1/importar.py                         |   2 +-
+ data/coleta/alg-1/pacote/conferencia.csv         |  12 +-
+ data/coleta/alg-1/pacote/gols.csv                |  35 +++-
+ data/coleta/alg-1/pacote/partidas.csv            | 164 ++++++++--------
+ data/coleta/ang-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/ang-1/pacote/gols.csv                |  12 ++
+ data/coleta/ang-1/pacote/partidas.csv            |  64 +++----
+ data/coleta/cmr-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/cmr-1/pacote/gols.csv                |   1 +
+ data/coleta/cmr-1/pacote/partidas.csv            |  14 +-
+ data/coleta/cod-1/pacote/conferencia.csv         |   8 +-
+ data/coleta/cod-1/pacote/gols.csv                |  37 ++--
+ data/coleta/cod-1/pacote/partidas.csv            | 148 +++++++--------
+ data/coleta/egy-1/pacote/gols.csv                |  68 +++----
+ data/coleta/egy-1/pacote/partidas.csv            | 212 ++++++++++-----------
+ data/coleta/gha-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/gha-1/pacote/gols.csv                |   3 +
+ data/coleta/gha-1/pacote/partidas.csv            | 192 +++++++++----------
+ data/coleta/mar-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/mar-1/pacote/gols.csv                |   4 +
+ data/coleta/mar-1/pacote/partidas.csv            | 134 ++++++-------
+ data/coleta/mli-1/pacote/conferencia.csv         |   4 +-
+ data/coleta/mli-1/pacote/gols.csv                |   5 +
+ data/coleta/mli-1/pacote/partidas.csv            |  46 ++---
+ data/coleta/nga-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/nga-1/pacote/gols.csv                |   5 +
+ data/coleta/nga-1/pacote/partidas.csv            |  42 ++--
+ data/coleta/rsa-1/pacote/classificacao_final.csv |   2 +-
+ data/coleta/rsa-1/pacote/conferencia.csv         |   6 +-
+ data/coleta/rsa-1/pacote/gols.csv                | 228 ++++++++++++++++++++++
+ data/coleta/rsa-1/pacote/partidas.csv            | 232 +++++++++++------------
+ data/coleta/sdn-1/pacote/partidas.csv            | 146 +++++++-------
+ data/coleta/tan-1/pacote/conferencia.csv         |  16 +-
+ data/coleta/tan-1/pacote/gols.csv                |  44 ++++-
+ data/coleta/tan-1/pacote/partidas.csv            |  62 +++---
+ data/coleta/tun-1/pacote/conferencia.csv         |   2 +-
+ data/coleta/tun-1/pacote/gols.csv                |   3 -
+ data/coleta/tun-1/pacote/partidas.csv            | 196 +++++++++----------
+ docs/coleta/pedidos-africa.md                    |  74 ++++++++
+ 80 files changed, 2185 insertions(+), 1154 deletions(-)

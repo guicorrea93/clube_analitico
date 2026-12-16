@@ -219,3 +219,37 @@ site; para as datas da Ásia, também contra o de 03/12).
 132 `nao-e-erro`. Abertos por dono: América do Sul 75, banco e painel 73, Brasil 70, Europa 47,
 África 26, CONCACAF 15, Oceania 5, Ásia 2. Scripts: `revisao/RC6/<grupo>/`, `revisao/RC6/consolidar.py`;
 brutos: `revisao/RC6/brutos/`.
+
+## 11. Reconferência dos consertos: África, Europa e América do Sul, e três primeiras revisões (16/12/2026)
+
+Seis revisores (AF3, AF4, EU3, EU4, SA3, SA4) conferiram no pacote, com regressão contra `773deb0b`; três fizeram a 1ª
+revisão de competições novas (CIV1, CRO1, DOM1).
+
+| Coleta | Ids | Corrigido | Aberto | Novos |
+|---|---|---|---|---|
+| África | 26 | 20 | 6 | 5 (RC5-121 a 125) |
+| Europa | 47 | 34 | 13 | 7 (RC5-126 a 132) |
+| América do Sul | 75 | 54 | 21 | 5 (RC5-133 a 137) |
+
+| 1ª revisão | Commit | Achados | Altos | Relatório |
+|---|---|---|---|---|
+| Costa do Marfim (`civ-1`) | b92c5b59 | 24 | 2 | `civ-1.md` |
+| Croácia (`cro-1`) | 7d7f3b5f | 18 | 2 | `cro-1.md` |
+| República Dominicana (`dom-1`) | da9789de | 24 | 3 | `dom-1.md` |
+
+Conferidos pelo revisor principal no pacote: gha-1 2004/05 com os 117 jogos em 2005 (90 estavam em 2004 em 10/12; RC5-121),
+o Vigor 0-1 Ancona em dobro na Itália 1921/22 (RC5-130), os nomes trocados no clubes.csv do hun-1 (RC5-128), o Equatoriano
+1972 e o Venezuelano 1969 de volta ao certo, o vice de 2000 da civ-1 (o Africa Sports ganhou o desempate; CIV1-001), o ajuste
+de -42 da Croácia 1995/96 (CRO1-001) e o cadastro único do Jarabacoa de 2005 a 2025 (DOM1-001).
+
+Mais tarde no mesmo dia: 1ª revisão da Líbia (`lby-1`, cc1fde25): 22 achados, 4 altos (relatório `lby-1.md`).
+O agente 1 publicou às 10h (087f7812) 9 ligas novas sem a 1ª revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1, nca-1,
+qat-1, tga-1) e recarregou as outras: os altos da civ-1, cro-1, dom-1 e lby-1, o RC5-128 do hun-1 e as regressões de hoje
+(ex.: RC5-121, RC5-130) estão no ar. O Guilherme decidiu em 16/12: liga nova só vai ao site depois da 1ª revisão.
+Decisões D-75 a D-89 respondidas em 16/12 (recomendação em todas). A CONCACAF ainda não fez os consertos de 15/12 e
+coletou a nca-1, a dom-1 e a guy-1 com o código antigo; a lby-1 (África, cc1fde25) está em 1ª revisão.
+
+`achados.csv` em 16/12: 1567 achados, 297 abertos (22 altos, 124 médios, 151 baixos), 1125 corrigidos,
+145 `nao-e-erro`. Abertos por dono: banco e painel 75, Brasil 70, CONCACAF 33, África 54,
+Europa 32, América do Sul 26, Oceania 5, Ásia 2. Recados: seções de 16/12 de `recado-rc6-2026-12-15.md`.
+Scripts: `revisao/RC6/<grupo>/`, `revisao/CIV1`, `revisao/CRO1`, `revisao/DOM1`; brutos: `revisao/RC6/brutos/`.

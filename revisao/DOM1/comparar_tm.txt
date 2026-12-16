@@ -1,0 +1,43 @@
+===== 2015 (transfermarkt saison 2014): pacote 96 jogos; transfermarkt 92
+  MANDO: pacote Primeira fase 2015-03-08 Bauger FC 0-0 Moca FC | tm 2015-03-08 Moca FC 0:0 Bauger FC
+  MANDO: pacote Primeira fase 2015-05-17 Moca FC 2-3 Bauger FC | tm 2015-05-17 Bauger FC 3:2 Moca FC
+  jogos do pacote sem par no transfermarkt: 4 (Final, Primeira fase, Semifinal)
+===== 2016 (transfermarkt saison 2015): pacote 95 jogos; transfermarkt 92
+  MANDO: pacote Primeira fase 2016-05-28 Cibao FC 1-1 Moca FC | tm 2016-05-28 Moca FC 1:1 Cibao FC
+  MANDO: pacote Primeira fase 2016-06-19 Atlético Pantoja 1-1 Moca FC | tm 2016-06-19 Moca FC 1:1 Atlético Pantoja
+  jogos do pacote sem par no transfermarkt: 3 (Final, Semifinal)
+===== 2017 (transfermarkt saison 2016): pacote 95 jogos; transfermarkt 92
+  MANDO: pacote Primeira fase 2017-06-11 Atlántico FC 0-1 Cibao FC | tm 2017-06-11 Cibao FC 1:0 Atlántico FC
+  MANDO: pacote Primeira fase 2017-07-16 Atlántico FC 1-1 Delfines del Este | tm 2017-07-16 Delfines del Este 1:1 Atlántico FC
+  jogos do pacote sem par no transfermarkt: 3 (Final, Semifinal)
+===== 2018 (transfermarkt saison 2017): pacote 152 jogos; transfermarkt 149
+  MANDO: pacote Primeira fase 2018-04-15 Universidad O&M 3-2 Atlético Pantoja | tm 2018-04-15 Atlético Pantoja 2:3 Universidad O&M
+  MANDO: pacote Primeira fase 2018-05-27 Atlético Pantoja 2-3 Atlético San Francisco | tm 2018-05-27 Atlético San Francisco 3:2 Atlético Pantoja
+  SEM PAR NO PACOTE: DO1P 2018-09-16 Atlético San Francisco 0:1 Atlético Vega Real
+  DATA (+2): pacote Fase final 2018-09-17 Atlético Pantoja 2-2 Moca FC | tm 2018-09-19
+  MANDO: pacote Fase final 2018-09-26 Universidad O&M 0-1 Atlético San Francisco | tm 2018-09-26 Atlético San Francisco 1:0 Universidad O&M
+  jogos do pacote sem par no transfermarkt: 4 (Fase final, Final, Semifinal)
+===== 2020 (transfermarkt saison 2019): pacote 32 jogos; transfermarkt 26
+  jogos do pacote sem par no transfermarkt: 6 (Final, Quartas de final, Semifinal)
+===== 2021 (transfermarkt saison 2020): pacote 126 jogos; transfermarkt 122
+  jogos do pacote sem par no transfermarkt: 4 (Final, Semifinal)
+===== 2022 (transfermarkt saison 2021): pacote 92 jogos; transfermarkt 88
+  DATA (-10): pacote Primeira fase 2022-04-20 Cibao FC 3-1 Atlético Vega Real | tm 2022-04-10
+  jogos do pacote sem par no transfermarkt: 4 (Final, Semifinal)
+===== 2023 (transfermarkt saison 2022): pacote 109 jogos; transfermarkt 104
+  MANDO: pacote Primeira fase 2023-04-12 Atlético Pantoja 1-1 Atlético Vega Real | tm 2023-04-12 Atlético Vega Real 1:1 Atlético Pantoja
+  MANDO: pacote Fase final 2023-08-05 Atlántico FC 1-1 Cibao FC | tm 2023-08-06 Cibao FC 1:1 Atlántico FC
+  MANDO: pacote Fase final 2023-08-12 Atlético Pantoja 0-0 Moca FC | tm 2023-08-12 Moca FC 0:0 Atlético Pantoja
+  MANDO: pacote Fase final 2023-09-23 Moca FC 1-0 Atlético Pantoja | tm 2023-09-24 Atlético Pantoja 0:1 Moca FC
+  jogos do pacote sem par no transfermarkt: 5 (Disputa do 3º lugar, Final, Semifinal)
+===== 2024 (transfermarkt saison 2023): pacote 121 jogos; transfermarkt 116
+  MANDO: pacote Primeira fase 2024-03-09 Moca FC 1-2 Universidad O&M | tm 2024-03-09 Universidad O&M 2:1 Moca FC
+  DATA (+2): pacote Primeira fase 2024-05-04 Atlético Vega Real 0-0 Moca FC | tm 2024-05-06
+  SEM PAR NO PACOTE: DO1P 2024-07-31 Atlántico FC 1:4 Atlético Pantoja
+  SEM PAR NO PACOTE: DO1P 2024-08-03 Delfines del Este 3:3 Atlético Pantoja
+  jogos do pacote sem par no transfermarkt: 7 (Fase final, Final, Primeira fase, Semifinal)
+===== 2025/26 (transfermarkt saison 2025): pacote 141 jogos; transfermarkt 137
+  DATA (-2): pacote Primeira fase 2025-12-07 Atlético San Cristóbal (República Dominicana) 0-3 Universidad O&M | tm 2025-12-05
+  SEM PAR NO PACOTE: DOM1 2025-12-07 Atlético San Cristóbal (República Dominicana) 0:3 Delfines del Este
+  jogos do pacote sem par no transfermarkt: 5 (Final, Primeira fase, Semifinal)
+{'casados': 1014, 'iguais': 770, 'mando': 14, 'data_+1': 229, 'pacote_sem_par': 45, 'data_-1': 11, 'tm_sem_par': 4, 'data_+2': 2, 'data_-10': 1, 'data_-2': 1}

@@ -1,0 +1,133 @@
+== tan-1: {'data': 88, 'observacao': 67, 'novo': 16, 'gols_mandante': 1, 'gols_visitante': 1}
+MUDOU 1999 Maji Maji x Tukuyu Stars rsssf:tanz99:358: data: '1999-08-04' -> ''
+MUDOU 1999 Young Africans x Kariakoo rsssf:tanz99:359: data: '1999-08-04' -> ''
+MUDOU 1999 Tukuyu Stars x Milambo rsssf:tanz99:360: data: '1999-08-04' -> ''
+MUDOU 1999 Simba x Pamba rsssf:tanz99:388: observacao: "decidido fora de campo; awarded 2-0; abandoned in 26' after Pamba" -> "decidido fora de campo; awarded 2-0; abandoned in 26' after Pamba disp"
+MUDOU 1999 Mtibwa Sugar x Simba rsssf:tanz99:412: observacao: "decidido fora de campo; awarded 2-0; abandoned in 38' when 2 Simba" -> "decidido fora de campo; awarded 2-0; abandoned in 38' when 2 Simba pla"
+MUDOU 1999 Mtibwa Sugar x Arusha FC rsssf:tanz99:430: data: '1999-09-18' -> ''
+MUDOU 1999 Tanzania Prisons x Milambo rsssf:tanz99:431: data: '1999-09-18' -> ''
+MUDOU 1999 Milambo x Lipuli rsssf:tanz99:432: data: '1999-09-18' -> ''
+MUDOU 1999 Toto Africans x Tukuyu Stars rsssf:tanz99:433: data: '1999-09-18' -> ''
+MUDOU 2001 CDA Dodoma x Kagera Stars rsssf:tanz01:148: observacao: "decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', " -> "decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', "
+MUDOU 2001 Moro United x Reli Morogoro rsssf:tanz01:149: observacao: 'jogo anulado (2-1); Kagera players sent off - annulled]' -> 'jogo anulado (2-1)'
+MUDOU 2001 Mji Mpwapwa x Bandari rsssf:tanz01:183: data: '2001-03-17' -> ''
+MUDOU 2001 Pamba x KJ977 Meru Warriors rsssf:tanz01:190: data: '2001-03-22' -> ''
+MUDOU 2001 Tanzania Prisons x Singida United rsssf:tanz01:191: data: '2001-03-22' -> ''
+MUDOU 2001 CDA Dodoma x Pamba rsssf:tanz01:212: data: '2001-03-28' -> ''
+MUDOU 2001 Mji Mpwapwa x Arusha FC rsssf:tanz01:220: data: '2001-03-25' -> ''
+MUDOU 2001 CDA Dodoma x Tanzania Prisons rsssf:tanz01:238: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Reli Morogoro x Lipuli rsssf:tanz01:239: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Singida United x Pamba rsssf:tanz01:240: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Singida United x Kariakoo rsssf:tanz01:241: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 KJ977 Meru Warriors x Reli Morogoro rsssf:tanz01:242: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Kariakoo x Kagera Stars rsssf:tanz01:243: data: '2001-04-04' -> ''; observacao: 'decidido fora de campo; jogo anulado; Kagera dns, awarded 2-0 - annull' -> 'decidido fora de campo; jogo anulado; inferred, home/away unknown; Kag'
+MUDOU 2001 Milambo x Maji Maji rsssf:tanz01:245: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Milambo x Nazareth rsssf:tanz01:246: data: '2001-04-04' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Young Africans x Kagera Stars rsssf:tanz01:304: data: '2001-04-28' -> ''; observacao: 'jogo anulado (5-1); annulled; o Kagera Stars foi excluído por não comp' -> 'jogo anulado (5-1); inferred, home/away unknown; annulled; o Kagera St'
+MUDOU 2001 Mtibwa Sugar x Milambo rsssf:tanz01:308: data: '2001-04-28' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 KJ44 Karume Rangers x Nazareth rsssf:tanz01:309: data: '2001-04-28' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Mji Mpwapwa x Maji Maji rsssf:tanz01:310: data: '2001-04-28' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Simba x Toto Africans rsssf:tanz01:311: data: '2001-04-28' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Tukuyu Stars x KJ44 Karume Rangers rsssf:tanz01:312: data: '2001-04-28' -> ''; observacao: '' -> 'inferred, home/away unknown'
+MUDOU 2001 Bandari x Milambo rsssf:tanz01:319: observacao: 'Milambo dns, awd 2-0' -> 'decidido fora de campo; Milambo dns, awd 2-0'
+MUDOU 2001 Arusha FC x KJ44 Karume Rangers rsssf:tanz01:326: data: '2001-05-07' -> ''
+MUDOU 2001 Reli Morogoro x Pamba rsssf:tanz01:334: data: '2001-05-10' -> ''; observacao: '' -> 'inferred'
+MUDOU 2001 Moro United x Kahama United rsssf:tanz01:335: data: '2001-05-10' -> ''; observacao: 'or vs CDA' -> 'inferred; or vs CDA'
+MUDOU 2001 Singida United x CDA Dodoma rsssf:tanz01:336: data: '2001-05-10' -> ''; observacao: 'or vs KJ82 Rangers' -> 'inferred; or vs KJ82 Rangers'
+MUDOU 2001 Maji Maji x Coastal Union rsssf:tanz01:338: data: '2001-05-10' -> ''; observacao: '' -> 'inferred'
+MUDOU 2001 Mji Mpwapwa x Tukuyu Stars rsssf:tanz01:339: data: '2001-05-10' -> ''; observacao: '' -> 'inferred'
+MUDOU 2001 Mji Mpwapwa x Nazareth rsssf:tanz01:340: data: '2001-05-10' -> ''; observacao: '' -> 'inferred'
+MUDOU 2001 Nazareth x Bandari rsssf:tanz01:341: data: '2001-05-10' -> ''; observacao: '' -> 'inferred'
+MUDOU 2001 Milambo x Arusha FC rsssf:tanz01:371: observacao: 'also reported 1-4; Toto African claim' -> 'also reported 1-4; Toto African claim match was not played'
+MUDOU 2001 Coastal Union x Nazareth rsssf:tanz01:437: observacao: 'Nazareth dns; awd 2-0' -> 'decidido fora de campo; Nazareth dns; awd 2-0'
+MUDOU 2001 Moro United x Tanzania Prisons rsssf:tanz01:470: data: '2001-07-04' -> ''
+MUDOU 2001 Arusha FC x Coastal Union rsssf:tanz01:471: data: '2001-07-04' -> ''
+MUDOU 2001 KJ977 Meru Warriors x Bandari rsssf:tanz01:571: data: '2001-08-04' -> ''
+MUDOU 2001 Coastal Union x KJ977 Meru Warriors rsssf:tanz01:592: data: '2001-08-16' -> ''; observacao: '' -> 'home/away not known'
+NOVO 2002 2002-05-11 Mji Mpwapwa - Reli Morogoro [emp] rsssf:tanz02:112 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2002 Kariakoo x Nazareth rsssf:tanz02:113: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 KJ44 Karume Rangers x Singida United rsssf:tanz02:116: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 Kahama United x Vijana rsssf:tanz02:117: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 Mmbanga x Mtibwa Sugar rsssf:tanz02:118: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 Coastal Union x Tukuyu Stars rsssf:tanz02:120: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 Msimbazi Rovers x Moro United rsssf:tanz02:121: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 JKT Tanzania x Pallsons rsssf:tanz02:122: data: '2002-05-11' -> '2002-05-04'
+MUDOU 2002 Polisi Morogoro x Bandari rsssf:tanz02:127: observacao: 'W.O.: vitória do Polisi Morogoro (a tabela conta a vitória sem gols); ' -> 'vitória do Polisi Morogoro sem placar conhecido (a página diz só quem '
+MUDOU 2002 Mji Mpwapwa x Kariakoo rsssf:tanz02:131: observacao: 'W.O.: vitória do Mji Mpwapwa (a tabela conta a vitória sem gols); by 1' -> 'vitória do Mji Mpwapwa sem placar conhecido (a página diz só quem venc'
+NOVO 2002 2002-05-17 Pallsons - Coastal Union [emp] rsssf:tanz02:140 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2002 Simba x Polisi Morogoro rsssf:tanz02:144: observacao: 'W.O.: vitória do Simba (a tabela conta a vitória sem gols); May 25; by' -> 'vitória do Simba sem placar conhecido (a página diz só quem venceu); M'
+MUDOU 2002 KJ44 Karume Rangers x Kahama United rsssf:tanz02:154: observacao: "abandoned at 2-1 in 89', apparently" -> "abandoned at 2-1 in 89', apparently score stood?"
+NOVO 2002 2002-05-11 Coastal Union - JKT Tanzania [emp] rsssf:tanz02:157 | empate sem placar conhecido (a página diz só que foi empate); inferred
+NOVO 2002 2002-06-01 CDA Dodoma - Simba [emp] rsssf:tanz02:162 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 2002 2002-06-01 KJ977 Meru Warriors - Bandari [emp] rsssf:tanz02:164 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 2002 2002-06-01 Coastal Union - Msimbazi Rovers [emp] rsssf:tanz02:174 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2002 KJ977 Meru Warriors x CDA Dodoma rsssf:tanz02:183: observacao: 'W.O.: vitória do KJ977 Meru Warriors (a tabela conta a vitória sem gol' -> 'vitória do KJ977 Meru Warriors sem placar conhecido (a página diz só q'
+MUDOU 2002 Bandari x Polisi Morogoro rsssf:tanz02:237: gols_mandante: '' -> '2'; gols_visitante: '' -> '0'; observacao: "abd in 88' due to referee attack by" -> "decidido fora de campo; abd in 88' due to referee attack by Police pla"
+MUDOU 2002 Mtibwa Sugar x Kahama United rsssf:tanz02:401: data: '2002-08-21' -> ''
+NOVO 2002 2002-08-26 Simba - Moro United [emp] rsssf:tanz02:403 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 2002 2002-05-19 Bandari - CDA Dodoma [emp] rsssf:tanz02:73 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2002 KJ977 Meru Warriors x Polisi Morogoro rsssf:tanz02:74: data: '2002-05-19' -> '2002-04-27'; observacao: 'W.O.: vitória do Polisi Morogoro (a tabela conta a vitória sem gols); ' -> 'vitória do Polisi Morogoro sem placar conhecido (a página diz só quem '
+MUDOU 2002 Young Africans x Kariakoo rsssf:tanz02:76: data: '2002-05-19' -> '2002-04-27'
+MUDOU 2002 Nazareth x Mji Mpwapwa rsssf:tanz02:77: data: '2002-05-19' -> '2002-04-27'
+MUDOU 2002 Mtibwa Sugar x Singida United rsssf:tanz02:81: data: '2002-05-19' -> '2002-04-27'
+MUDOU 2002 Pallsons x Moro United rsssf:tanz02:84: data: '2002-05-19' -> '2002-04-27'
+MUDOU 2002 Tukuyu Stars x JKT Tanzania rsssf:tanz02:85: data: '2002-05-19' -> '2002-04-27'
+MUDOU 2002 Msimbazi Rovers x Coastal Union rsssf:tanz02:86: data: '2002-05-19' -> '2002-04-27'
+NOVO 2003 2003-06-06 Vijana - KJ977 Meru Warriors [emp] rsssf:tanz03:106 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2003 Kahama United x Reli Morogoro rsssf:tanz03:110: data: '2003-06-06' -> ''
+NOVO 2003 2003-06-14 Mji Mpwapwa - Maji Maji [emp] rsssf:tanz03:121 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2003 Mji Mpwapwa x Simba rsssf:tanz03:182: data: '2003-07-10' -> ''
+MUDOU 2003 Young Africans x Pallsons rsssf:tanz03:189: observacao: 'Pallsons dns as match moved from Arusha to' -> 'Pallsons dns as match moved from Arusha to Dodoma at short notice, rep'
+MUDOU 2003 Arusha FC x Kahama United rsssf:tanz03:335: data: '2003-09-13' -> ''
+MUDOU 2003 Kahama United x Mtibwa Sugar rsssf:tanz03:378: data: '2003-11-02' -> ''
+MUDOU 2003 Tanzania Prisons x Kahama United rsssf:tanz03:379: data: '2003-11-02' -> ''
+MUDOU 2003 Pallsons x Tanzania Prisons rsssf:tanz03:380: data: '2003-11-02' -> ''
+MUDOU 2003 Twiga Sports x Tanzania Prisons rsssf:tanz03:381: data: '2003-11-02' -> ''
+MUDOU 2003 Tanzania Prisons x Arusha FC rsssf:tanz03:382: data: '2003-11-02' -> ''
+MUDOU 2003 Kahama United x Twiga Sports rsssf:tanz03:383: data: '2003-11-02' -> ''
+MUDOU 2003 Arusha FC x Twiga Sports rsssf:tanz03:384: data: '2003-11-02' -> ''; observacao: 'pontos para o Arusha FC (decisão fora de campo); placar em campo 2-0; ' -> 'pontos para o Arusha FC (decisão fora de campo); placar em campo 2-0; '
+MUDOU 2003 Pallsons x Twiga Sports rsssf:tanz03:385: data: '2003-11-02' -> ''; observacao: 'pontos para o Pallsons (decisão fora de campo); placar em campo 2-0; d' -> 'pontos para o Pallsons (decisão fora de campo); placar em campo 2-0; d'
+NOVO 2003  Arusha FC - Mtibwa Sugar [emp] rsssf:tanz03:386 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2003 Mtibwa Sugar x Pallsons rsssf:tanz03:387: data: '2003-11-02' -> ''
+MUDOU 2003 Pallsons x Arusha FC rsssf:tanz03:388: data: '2003-11-02' -> ''
+NOVO 2003 2003-05-24 Mmbanga - Reli Morogoro [emp] rsssf:tanz03:70 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 2003 2003-05-28 Tanzania Prisons - Kahama United [emp] rsssf:tanz03:82 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2003 Mtibwa Sugar x Nazareth rsssf:tanz03:91: data: '2003-05-28' -> ''
+MUDOU 2003 Maji Maji x Coastal Union rsssf:tanz03:94: data: '2003-05-28' -> ''
+MUDOU 2004 Bandari x Transit Camp rsssf:tanz04:172: data: '2004-05-05' -> ''; observacao: '' -> 'inferred'
+MUDOU 2004 Bandari x Reli Kigoma rsssf:tanz04:213: data: '2004-05-12' -> ''; observacao: 'jogo anulado (2-0); 2-1?; annulled; o Reli foi desclassificado em 5/7;' -> 'jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassifica'
+MUDOU 2004 Vijana x Tanzania Prisons rsssf:tanz04:214: data: '2004-05-12' -> ''; observacao: '' -> 'inferred'
+MUDOU 2004 KJ44 Karume Rangers x Transit Camp rsssf:tanz04:215: data: '2004-05-12' -> ''; observacao: '' -> 'inferred'
+MUDOU 2004 Maji Maji x Vijana rsssf:tanz04:291: observacao: "abandoned in 80' at 1-0 due to" -> "abandoned in 80' at 1-0 due to protest Vijana players; result stood?!"
+MUDOU 2004 Transit Camp x Maji Maji rsssf:tanz04:334: observacao: '' -> 'inferred'
+MUDOU 2004 Young Africans x Bandari rsssf:tanz04:335: observacao: '' -> 'inferred'
+MUDOU 2004 Polisi Dodoma x KJ44 Karume Rangers rsssf:tanz04:336: observacao: '' -> 'inferred'
+MUDOU 2004 Arusha FC x Vijana rsssf:tanz04:337: observacao: '' -> 'inferred'
+MUDOU 2004 Transit Camp x Polisi Dodoma rsssf:tanz04:395: data: '2004-07-03' -> ''
+MUDOU 2004 Vijana x Transit Camp rsssf:tanz04:396: data: '2004-07-03' -> ''
+MUDOU 2004 Kahama United x Mji Mpwapwa rsssf:tanz04:397: data: '2004-07-03' -> ''
+MUDOU 2005 Kagera Sugar x Maji Maji rsssf:tanz05:130: data: '2005-04-17' -> ''; observacao: '' -> 'home/away unclear; Apr/May'
+MUDOU 2005 Moro United x Kahama United rsssf:tanz05:131: data: '2005-04-17' -> ''; observacao: '' -> 'home/away unclear; Apr/May'
+MUDOU 2005 Ashanti United x Kagera Sugar rsssf:tanz05:132: data: '2005-04-17' -> ''; observacao: '' -> 'home/away unclear; Apr/May'
+MUDOU 2005 Ashanti United x Mji Mpwapwa rsssf:tanz05:133: data: '2005-04-17' -> ''; observacao: '' -> 'home/away unclear; Apr/May'
+MUDOU 2005 Tanzania Prisons x Ashanti United rsssf:tanz05:134: data: '2005-04-17' -> ''; observacao: '0-0?' -> 'home/away unclear; Apr/May; 0-0?'
+MUDOU 2005 Tanzania Prisons x Kagera Sugar rsssf:tanz05:135: data: '2005-04-17' -> ''; observacao: '1-1?' -> 'home/away unclear; Apr/May; 1-1?'
+MUDOU 2005 Ashanti United x Kahama United rsssf:tanz05:136: data: '2005-04-17' -> ''; observacao: '2-2?' -> 'home/away unclear; Apr/May; 2-2?'
+MUDOU 2005 Kagera Sugar x Kahama United rsssf:tanz05:137: data: '2005-04-17' -> ''; observacao: '1-0?' -> 'home/away unclear; Apr/May; 1-0?'
+MUDOU 2005 Kagera Sugar x Kahama United rsssf:tanz05:303: data: '2005-07-20' -> ''; observacao: 'W.O.: vitória do Kagera Sugar (a tabela conta a vitória sem gols); ?] ' -> 'vitória do Kagera Sugar sem placar conhecido (a página diz só quem ven'
+MUDOU 2005 Ashanti United x Mji Mpwapwa rsssf:tanz05:446: data: '2005-09-17' -> ''; observacao: '' -> 'inferred; home/away unclear'
+MUDOU 2006 Twiga Sports x Simba rsssf:tanz06:160: data: '2006-05-01' -> ''
+NOVO 2006 2006-06-21 Moro United - Kagera Sugar [emp] rsssf:tanz06:205 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 2006 2006-11-14 Young Africans - Kagera Sugar [emp] rsssf:tanz06:378 | empate sem placar conhecido (a página diz só que foi empate)
+NOVO 2006 2006-03-01 Kahama United - Ashanti United [emp] rsssf:tanz06:47 | empate sem placar conhecido (a página diz só que foi empate)
+MUDOU 2006 JKT Tanzania x Transit Camp rsssf:tanz06:51: data: '2006-03-01' -> ''
+MUDOU 2006 JKT Tanzania x Kahama United rsssf:tanz06:74: observacao: 'W.O.: vitória do JKT Tanzania (a tabela conta a vitória sem gols); inf' -> 'vitória do JKT Tanzania sem placar conhecido (a página diz só quem ven'
+MUDOU 2006 Simba x Kahama United rsssf:tanz06:88: data: '2006-03-20' -> ''
+MUDOU 2007 Simba x Ashanti United rsssf:tanz07:99: observacao: "decidido fora de campo; awarded 0-2; abandoned in 42'" -> "decidido fora de campo; awarded 0-2; abandoned in 42' after crowd trou"
+MUDOU 2007/08 Simba x Coastal Union rsssf:tanz08:292 ogol:2584199: observacao: 'decidido fora de campo; awarded 0-2; originally 2-1, Nico Nyagawa 26, ' -> 'decidido fora de campo; awarded 0-2; originally 2-1, Simba fielded sus'
+MUDOU 2008/09 Tanzania Prisons x Kagera Sugar rsssf:tanz09:285: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 30' du" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 30' du"
+MUDOU 2008/09 Polisi Dodoma x Young Africans rsssf:tanz09:323: observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 70'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 70' du"
+MUDOU 2015/16 Mbeya City x Azam rsssf:tanz2016:301 ogol:4793536: observacao: 'decidido fora de campo; awarded 3-0; originally 0-3, Azam fielded' -> 'decidido fora de campo; awarded 3-0; originally 0-3, Azam fielded susp'
+MUDOU 2015/16 JKT Mgambo x Tanzania Prisons rsssf:tanz2016:302 ogol:4793534: observacao: 'suspended player]' -> ''
+MUDOU 2019/20 Ruvu Shooting x Tanzania Prisons rsssf:tanz2020:376 ogol:7555606: observacao: 'decidido fora de campo; awarded 0-3; Ruvu failed to provide' -> 'decidido fora de campo; awarded 0-3; Ruvu failed to provide ambulance'
+MUDOU 2019/20 Biashara United x Mbao rsssf:tanz2020:377 ogol:7555605: observacao: 'ambulance]' -> ''

@@ -1,0 +1,14 @@
+2016/17 2017-03-12 Cibalia x Istra 1961: pacote rodada 33 | tm 24
+2016/17 2017-05-12 Istra 1961 x Cibalia: pacote rodada 24 | tm 33
+2023/24 2024-01-27 Osijek x Rudeš: pacote rodada 29 | tm 20
+2023/24 2024-04-05 Rudeš x Osijek: pacote rodada 20 | tm 29
+2024/25 2024-08-23 Lokomotiva Zagreb x Šibenik: pacote rodada 13 | tm 4
+2024/25 2024-11-08 Šibenik x Lokomotiva Zagreb: pacote rodada 4 | tm 13
+2025/26 2025-08-10 Hajduk Split x Gorica: pacote rodada 11 | tm 2
+2025/26 2025-08-22 Vukovar 1991 x Gorica: pacote rodada 13 | tm 4
+2025/26 2025-10-24 Gorica x Hajduk Split: pacote rodada 2 | tm 11
+2025/26 2025-11-07 Gorica x Vukovar 1991: pacote rodada 4 | tm 13
+2025/26 2026-01-26 Gorica x Varaždin (2012): pacote rodada 28 | tm 19
+2025/26 2026-04-03 Varaždin (2012) x Gorica: pacote rodada 19 | tm 28
+Counter({'igual': 6178, 'sem_ref': 350, 'diferente': 12})
+{'2016/17': {'dif': 2}, '2023/24': {'dif': 2}, '2024/25': {'dif': 2}, '2025/26': {'dif': 6}}

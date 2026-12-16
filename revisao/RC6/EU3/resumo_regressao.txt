@@ -1,0 +1,18 @@
+RC6 EU3 — hun-1: regressão do pacote 773deb0b (banco) x pacote atual (908f4d62), 16/12/2026
+
+Scripts (raiz do projeto): revisao/RC6/EU3/regressao_hun1.py (por edição), diff_jogos.py (jogo a jogo), conferir_ids.py,
+rodadas_tm.py, huwiki_3fonte.py; e os da 1ª revisão rodados sem editar (saídas *_atual.txt nesta pasta).
+
+Totais: 124 edições (igual); jogos 23.938 -> 24.015 (+75 grupos de rebaixamento 2001/02-2003/04, +2 anulados 1983/84);
+gols 75.637 -> 75.847; datas vazias 18.355 -> 18.340.
+Campeão, vice e 3º: nenhuma mudança em 124 edições.
+Jogos mudados: 221, todos explicados (HUN1-003, 006, 007, 008, 009, 011, 012, 015, 016, 022; D-70).
+Clubes na classificação: 1908/09 e 1922/23-1925/26 sem os do interior (D-72); 1945/46 29 -> 28 (D-71 b);
+1920/21 Zuglói AC -> VII. Kerületi SC e 1975/76-1976/77 Szegedi EOL -> Szegedi EAC (D-71 a, HUN1-005).
+Rebaixados: 14 "não caiu" (HUN1-004, D-70, D-73) e +8 em 1943/44 e 1955 (HUN1-021).
+Classificação x magyarfutball: 107 de 124 iguais (eram 85); as 17 que diferem são as que a coleta listou.
+Transfermarkt (1980/81-2025/26): "sem par" 105 -> 6; datas >1 dia 21 -> 7 (1 nova: 2001/02 Sopron x Vasas).
+Varreduras: 0 clube contra ele mesmo, 0 jogo repetido, 0 clube com 2 jogos no dia, 0 vice sem campeão, 0 data fora do ano,
+0 nome quebrado ou só com dígitos.
+Achados novos: EU3-N01 (2001/02, 3 datas e um W.O. no grupo de rebaixamento), EU3-N02 (16 rodadas trocadas, padrão do
+HUN1-022), EU3-N03 (nomes_fonte com o nome de outro clube depois das trocas; regressão).

@@ -1,0 +1,230 @@
+{'sw': 1779, 'sem_par': 115, 'casados': 1657, 'placar_igual': 1648, 'data_igual': 1636, 'data_dif': 21, 'placar_dif': 8, 'mando_inv': 31, 'data_longe': 7, 'pacote_sem_placar': 1}
+   2004/05 {'sw': 105, 'casados': 104, 'placar_igual': 104, 'data_igual': 103}
+   2005/06 {'sw': 104, 'casados': 96, 'placar_igual': 95, 'data_igual': 96}
+   2006/07 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 105}
+   2007/08 {'sw': 108, 'casados': 108, 'placar_igual': 108, 'data_igual': 108}
+   2008/09 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 104}
+   2009/10 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 104}
+   2010/11 {'sw': 104}
+   2013/14 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 96}
+   2016 {'sw': 104, 'casados': 103, 'placar_igual': 103, 'data_igual': 100}
+   2017/18 {'sw': 103, 'casados': 103, 'placar_igual': 103, 'data_igual': 101}
+   2018/19 {'sw': 103, 'casados': 102, 'placar_igual': 102, 'data_igual': 100}
+   2021 {'sw': 105, 'casados': 105, 'data_igual': 105, 'placar_igual': 103}
+   2021/22 {'sw': 105, 'casados': 103, 'placar_igual': 101, 'data_igual': 101}
+   2022/23 {'sw': 105, 'casados': 105, 'placar_igual': 103, 'data_igual': 105}
+   2023/24 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 105}
+   2024/25 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 105}
+   2025/26 {'sw': 106, 'casados': 101, 'data_igual': 98, 'placar_igual': 99}
+('2004/05', 'DATA') 1
+('2004/05', 'SEM PAR NO PACOTE') 1
+('2005/06', 'PLACAR') 1
+('2005/06', 'SEM PAR NO PACOTE') 8
+('2010/11', 'SEM PAR NO PACOTE') 104
+('2013/14', 'DATA') 8
+('2013/14', 'MANDO INVERTIDO') 3
+('2016', 'DATA') 3
+('2016', 'DATA LONGE (>4 d)') 1
+('2017/18', 'DATA') 2
+('2017/18', 'MANDO INVERTIDO') 1
+('2018/19', 'DATA') 2
+('2018/19', 'DATA LONGE (>4 d)') 1
+('2018/19', 'MANDO INVERTIDO') 9
+('2021', 'MANDO INVERTIDO') 1
+('2021', 'PLACAR') 2
+('2021/22', 'DATA') 2
+('2021/22', 'MANDO INVERTIDO') 8
+('2021/22', 'PLACAR') 2
+('2021/22', 'SEM PAR NO PACOTE') 2
+('2022/23', 'MANDO INVERTIDO') 1
+('2022/23', 'PACOTE SEM PLACAR') 1
+('2022/23', 'PLACAR') 1
+('2023/24', 'MANDO INVERTIDO') 4
+('2024/25', 'MANDO INVERTIDO') 1
+('2025/26', 'DATA') 3
+('2025/26', 'DATA LONGE (>4 d)') 5
+('2025/26', 'MANDO INVERTIDO') 3
+('2025/26', 'PLACAR') 2
+2004/05 | SEM PAR NO PACOTE | 2005-07-17 | Rafik de Sorman | Al-Wahda de Trípoli | (2, 0) | Final | 
+2004/05 | DATA | 2005-01-01 | Al-Mustaqbal | Al-Swihli | (4, 0) |  | pacote 2005-01-02 (RSSSF)
+2005/06 | PLACAR | 2006-04-18 | Al-Akhdar | Al-Ittihad de Trípoli | (0, 1) |  | pacote 2006-04-18 Al-Akhdar 0-2 Al-Ittihad de Trípoli awd RSSSF decidido fora de campo; awarded 0-2; 1 point deducted; 0-1, 
+2005/06 | SEM PAR NO PACOTE | 2006-03-25 | Al-Tahaddi | Al-Thahra | (2, 0) |  | 
+2005/06 | SEM PAR NO PACOTE | 2006-03-20 | Al-Thahra | Al-Mustaqbal | (0, 0) |  | 
+2005/06 | SEM PAR NO PACOTE | 2006-03-15 | Al-Ittihad de Trípoli | Al-Thahra | (2, 0) |  | 
+2005/06 | SEM PAR NO PACOTE | 2006-02-16 | Al-Thahra | Al-Charara | (0, 1) |  | 
+2005/06 | SEM PAR NO PACOTE | 2006-02-11 | Rafik de Sorman | Al-Thahra | (1, 1) |  | 
+2005/06 | SEM PAR NO PACOTE | 2006-02-02 | Al-Thahra | Al-Hilal de Benghazi | (0, 1) |  | 
+2005/06 | SEM PAR NO PACOTE | 2005-12-24 | Al-Madina de Trípoli | Al-Thahra | (4, 0) |  | 
+2005/06 | SEM PAR NO PACOTE | 2005-12-19 | Al-Thahra | Al-Ahli de Trípoli | (4, 2) |  | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-04 | Al-Tersana | Al-Nasr de Benghazi | (1, 0) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-03 | Al-Tahaddi | Al-Ittihad de Trípoli | (2, 2) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-03 | Al-Swihli | Al-Olympique | (0, 0) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-02 | Al-Najma | Al-Madina de Trípoli | (2, 1) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-02 | Al-Akhdar | Al-Ahli de Benghazi | (2, 0) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-02 | Al-Wahda de Trípoli | Al-Hilal de Benghazi | (0, 0) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-01 | Al-Shat | Al-Ahli de Trípoli | (0, 1) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-02-01 | Khaleej Surt | Darnes | (1, 3) | Round 15 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-28 | Al-Ittihad de Trípoli | Al-Najma | (3, 0) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-27 | Al-Ahli de Benghazi | Al-Tersana | (2, 1) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-27 | Al-Wahda de Trípoli | Al-Shat | (0, 2) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-26 | Al-Ahli de Trípoli | Al-Olympique | (3, 3) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-26 | Darnes | Al-Hilal de Benghazi | (1, 0) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-25 | Al-Madina de Trípoli | Khaleej Surt | (1, 1) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-25 | Al-Tahaddi | Al-Akhdar | (0, 0) | Round 14 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-23 | Al-Ittihad de Trípoli | Al-Nasr de Benghazi | (2, 1) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-19 | Al-Shat | Al-Tahaddi | (2, 3) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-19 | Al-Swihli | Al-Ahli de Trípoli | (0, 1) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-18 | Al-Ahli de Benghazi | Darnes | (2, 0) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-18 | Al-Olympique | Al-Ittihad de Trípoli | (0, 1) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-18 | Al-Tersana | Al-Wahda de Trípoli | (0, 0) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-17 | Al-Akhdar | Khaleej Surt | (4, 1) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-17 | Al-Nasr de Benghazi | Al-Madina de Trípoli | (1, 2) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-16 | Al-Najma | Al-Hilal de Benghazi | (0, 0) | Round 13 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-13 | Khaleej Surt | Al-Ittihad de Trípoli | (0, 6) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-12 | Al-Akhdar | Al-Nasr de Benghazi | (2, 1) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-09 | Al-Ahli de Trípoli | Al-Tersana | (2, 0) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-09 | Khaleej Surt | Al-Najma | (2, 1) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-08 | Al-Shat | Al-Ittihad de Trípoli | (0, 4) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-08 | Al-Swihli | Al-Akhdar | (1, 2) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-07 | Al-Hilal de Benghazi | Al-Tahaddi | (1, 0) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-07 | Darnes | Al-Nasr de Benghazi | (2, 0) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-06 | Al-Madina de Trípoli | Al-Olympique | (4, 0) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-06 | Al-Wahda de Trípoli | Al-Ahli de Benghazi | (0, 1) | Round 12 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-03 | Al-Ittihad de Trípoli | Al-Ahli de Trípoli | (1, 0) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-03 | Al-Tahaddi | Al-Swihli | (1, 1) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-02 | Al-Madina de Trípoli | Al-Wahda de Trípoli | (2, 1) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-02 | Al-Najma | Al-Tersana | (1, 1) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-01 | Al-Hilal de Benghazi | Al-Nasr de Benghazi | (0, 3) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2011-01-01 | Al-Olympique | Al-Shat | (2, 2) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-31 | Al-Ahli de Benghazi | Khaleej Surt | (1, 0) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-31 | Darnes | Al-Akhdar | (2, 1) | Round 11 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-27 | Al-Nasr de Benghazi | Al-Wahda de Trípoli | (2, 0) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-26 | Al-Akhdar | Al-Najma | (4, 1) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-26 | Al-Ittihad de Trípoli | Al-Hilal de Benghazi | (1, 0) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-25 | Al-Ahli de Trípoli | Al-Ahli de Benghazi | (1, 0) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-25 | Khaleej Surt | Al-Tahaddi | (1, 0) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-24 | Al-Olympique | Darnes | (1, 1) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-24 | Al-Shat | Al-Madina de Trípoli | (1, 0) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-23 | Al-Tersana | Al-Swihli | (2, 1) | Round 10 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-21 | Al-Ittihad de Trípoli | Al-Akhdar | (2, 0) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-20 | Al-Ahli de Trípoli | Al-Najma | (2, 0) | Round 1 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-15 | Al-Tahaddi | Al-Nasr de Benghazi | (1, 0) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-15 | Khaleej Surt | Al-Shat | (3, 1) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-14 | Al-Ahli de Benghazi | Al-Ittihad de Trípoli | (1, 1) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-14 | Al-Tersana | Al-Madina de Trípoli | (0, 0) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-13 | Al-Najma | Al-Olympique | (1, 0) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-13 | Al-Swihli | Darnes | (0, 0) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-12 | Al-Hilal de Benghazi | Al-Akhdar | (1, 1) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-12 | Al-Wahda de Trípoli | Al-Ahli de Trípoli | (1, 2) | Round 9 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-09 | Al-Madina de Trípoli | Al-Ittihad de Trípoli | (0, 1) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-06 | Al-Najma | Al-Shat | (1, 3) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-06 | Darnes | Al-Tersana | (0, 0) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-05 | Al-Ahli de Trípoli | Al-Akhdar | (1, 0) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-05 | Al-Hilal de Benghazi | Khaleej Surt | (2, 4) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-05 | Al-Wahda de Trípoli | Al-Swihli | (2, 2) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-04 | Al-Ahli de Benghazi | Al-Madina de Trípoli | (2, 1) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-04 | Al-Olympique | Al-Tahaddi | (2, 0) | Round 8 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-02 | Al-Ittihad de Trípoli | Al-Tersana | (1, 1) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-12-02 | Al-Nasr de Benghazi | Al-Najma | (2, 0) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-26 | Al-Swihli | Al-Ittihad de Trípoli | (0, 1) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-26 | Khaleej Surt | Al-Nasr de Benghazi | (4, 1) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-21 | Al-Madina de Trípoli | Al-Hilal de Benghazi | (4, 0) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-21 | Al-Nasr de Benghazi | Al-Ahli de Trípoli | (2, 1) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-21 | Al-Swihli | Al-Ahli de Benghazi | (1, 2) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-20 | Al-Akhdar | Al-Tersana | (2, 0) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-20 | Al-Olympique | Al-Wahda de Trípoli | (0, 0) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-20 | Al-Shat | Darnes | (0, 0) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-20 | Al-Tahaddi | Al-Najma | (1, 1) | Round 7 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-10 | Al-Wahda de Trípoli | Khaleej Surt | (4, 3) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-10 | Darnes | Al-Najma | (2, 1) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-09 | Al-Hilal de Benghazi | Al-Ahli de Trípoli | (1, 1) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-09 | Al-Shat | Al-Swihli | (1, 1) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-08 | Al-Ahli de Benghazi | Al-Nasr de Benghazi | (0, 0) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-08 | Al-Madina de Trípoli | Al-Tahaddi | (0, 1) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-08 | Al-Tersana | Al-Olympique | (2, 1) | Round 6 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-06 | Al-Najma | Al-Wahda de Trípoli | (0, 1) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-05 | Al-Ahli de Trípoli | Khaleej Surt | (3, 1) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-05 | Al-Hilal de Benghazi | Al-Swihli | (1, 1) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-04 | Al-Tahaddi | Darnes | (0, 0) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-03 | Al-Olympique | Al-Ahli de Benghazi | (0, 0) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-11-03 | Al-Tersana | Al-Shat | (2, 0) | Round 5 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-31 | Al-Wahda de Trípoli | Al-Akhdar | (2, 2) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-31 | Darnes | Al-Ahli de Trípoli | (2, 4) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-30 | Al-Ahli de Benghazi | Al-Tahaddi | (2, 1) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-30 | Al-Shat | Al-Hilal de Benghazi | (0, 1) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-30 | Al-Swihli | Al-Madina de Trípoli | (1, 1) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-30 | Khaleej Surt | Al-Olympique | (2, 2) | Round 4 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-25 | Al-Ahli de Trípoli | Al-Madina de Trípoli | (0, 0) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-25 | Al-Najma | Al-Ahli de Benghazi | (0, 1) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-25 | Darnes | Al-Wahda de Trípoli | (1, 1) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-24 | Al-Akhdar | Al-Shat | (4, 0) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-24 | Al-Hilal de Benghazi | Al-Olympique | (0, 0) | Round 3 | 
+2010/11 | SEM PAR NO PACOTE | 2010-10-24 | Al-Tersana | Al-Tahaddi | (4, 0) | Round 3 | 
+2013/14 | DATA | 2014-06-26 | Al-Ittihad de Trípoli | Al-Ahli de Benghazi | (2, 0) |  | pacote 2014-06-27 (RSSSF)
+2013/14 | DATA | 2014-06-21 | Al-Madina de Trípoli | Al-Wahda de Trípoli | (2, 0) |  | pacote 2014-06-19 (RSSSF)
+2013/14 | DATA | 2014-05-02 | Al-Wahda de Trípoli | Al-Shat | (3, 1) | Round 13 | pacote 2014-05-03 (RSSSF)
+2013/14 | DATA | 2014-05-02 | Al-Ahli de Benghazi | Al-Najma | (2, 2) | Round 13 | pacote 2014-05-03 (RSSSF)
+2013/14 | DATA | 2014-05-02 | Al-Olympique | Al-Tahaddi | (1, 1) | Round 13 | pacote 2014-05-03 (RSSSF)
+2013/14 | DATA | 2014-05-02 | Darnes | Al-Ittihad de Trípoli | (1, 6) | Round 13 | pacote 2014-05-03 (RSSSF)
+2013/14 | MANDO INVERTIDO | 2014-04-28 | Al-Madina de Trípoli | Al-Ahli de Trípoli | (0, 5) | Round 12 | pacote 2014-04-28 Al-Ahli de Trípoli 5-0 Al-Madina de Trípoli  RSSSF
+2013/14 | MANDO INVERTIDO | 2014-04-28 | Al-Nasr de Benghazi | Al-Akhdar | (0, 4) | Round 12 | pacote 2014-04-28 Al-Akhdar 4-0 Al-Nasr de Benghazi  RSSSF
+2013/14 | MANDO INVERTIDO | 2014-04-28 | Khaleej Surt | Al-Hilal de Benghazi | (1, 1) | Round 12 | pacote 2014-04-28 Al-Hilal de Benghazi 1-1 Khaleej Surt  RSSSF
+2013/14 | DATA | 2014-04-19 | Al-Akhdar | Al-Madina de Trípoli | (0, 0) | Round 11 | pacote 2014-04-20 (RSSSF)
+2013/14 | DATA | 2013-12-06 | Al-Wahda de Trípoli | Al-Tahaddi | (2, 1) | Round 7 | pacote 2013-12-07 (RSSSF)
+2016 | DATA | 2016-08-14 | Al-Ta'awon | Al-Najma | (2, 2) |  | pacote 2016-08-17 (RSSSF)
+2016 | DATA LONGE (>4 d) | 2016-06-24 | Al-Ahli de Trípoli | Al-Madina de Trípoli | (1, 1) |  | pacote: [('2016-07-03', 'Al-Ahli de Trípoli', '1', '1'), ('2016-11-03', 'Al-Ahli de Trípoli', '1', '0')]
+2016 | DATA | 2016-06-23 | Al-Tahaddi | Al-Ahli de Benghazi | (0, 1) |  | pacote 2016-06-24 (RSSSF)
+2016 | DATA | 2016-06-22 | Al-Najma | Al-Nasr de Benghazi | (0, 0) |  | pacote 2016-06-23 (RSSSF)
+2017/18 | MANDO INVERTIDO | 2018-06-03 | Rafik de Sorman | Al-Tersana | (1, 1) | Round 5 | pacote 2018-06-03 Al-Tersana 1-1 Rafik de Sorman  RSSSF
+2017/18 | DATA | 2018-05-04 | Al-Ittihad de Trípoli | Al-Swihli | (3, 0) | Round 7 | pacote 2018-05-06 (RSSSF)
+2017/18 | DATA | 2018-04-16 | Al-Ta'awon | Al-Qurthabia | (4, 1) | Round 6 | pacote 2018-04-17 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-04-06 | Al-Nasr de Benghazi | Al-Tahaddi | (0, 0) |  | pacote 2019-04-06 Al-Tahaddi 0-0 Al-Nasr de Benghazi  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-04-04 | Al-Olympique | Al-Shat | (2, 0) |  | pacote 2019-04-04 Al-Shat 0-2 Al-Olympique  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-03-13 | Shabab Al-Jabal | Al-Sadaqa | (1, 0) |  | pacote 2019-03-13 Al-Sadaqa 0-1 Shabab Al-Jabal  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-03-12 | Al-Shat | Al-Wahda de Trípoli | (0, 0) |  | pacote 2019-03-12 Al-Wahda de Trípoli 0-0 Al-Shat  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-03-04 | Al-Ta'awon | Ngom Ajdabiya | (1, 0) |  | pacote 2019-03-04 Ngom Ajdabiya 0-1 Al-Ta'awon  RSSSF
+2018/19 | DATA | 2019-02-02 | Khaleej Surt | Ngom Ajdabiya | (0, 0) |  | pacote 2019-02-03 (RSSSF)
+2018/19 | MANDO INVERTIDO | 2019-01-22 | Al-Ittihad de Misrata | Abu Salim | (0, 0) |  | pacote 2019-01-22 Abu Salim 0-0 Al-Ittihad de Misrata  RSSSF
+2018/19 | DATA LONGE (>4 d) | 2019-01-21 | Al-Ahli de Trípoli | Al-Mahalla | (1, 0) |  | pacote: [('2019-02-03', 'Al-Ahli de Trípoli', '1', '0')]
+2018/19 | MANDO INVERTIDO | 2019-01-18 | Al-Swihli | Al-Ittihad de Misrata | (1, 0) |  | pacote 2019-01-18 Al-Ittihad de Misrata 0-1 Al-Swihli  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-01-16 | Ngom Ajdabiya | Al-Anwar | (2, 1) |  | pacote 2019-01-16 Al-Anwar 1-2 Ngom Ajdabiya  RSSSF
+2018/19 | MANDO INVERTIDO | 2019-01-10 | Al-Shat | Al-Mahalla | (0, 0) |  | pacote 2019-01-11 Al-Mahalla 0-0 Al-Shat  RSSSF
+2018/19 | DATA | 2019-01-10 | Al-Shat | Al-Mahalla | (0, 0) |  | pacote 2019-01-11 (RSSSF)
+2021 | MANDO INVERTIDO | 2021-08-06 | Al-Ahli de Trípoli | Al-Ittihad de Trípoli | (0, 1) | Final | pacote 2021-08-06 Al-Ittihad de Trípoli 0-0 Al-Ahli de Trípoli  RSSSF
+2021 | PLACAR | 2021-08-06 | Al-Ahli de Trípoli | Al-Ittihad de Trípoli | (0, 1) | Final | pacote 2021-08-06 Al-Ittihad de Trípoli 0-0 Al-Ahli de Trípoli  RSSSF 6-5 pen
+2021 | PLACAR | 2021-07-23 | Abu Salim | Al-Madina de Trípoli | (1, 3) | Round 21 | pacote 2021-07-23 Abu Salim 2-3 Al-Madina de Trípoli  RSSSF 
+2021/22 | PLACAR | 2022-07-27 | Al-Ahli de Benghazi | Al-Akhdar | (1, 2) | Round 5 | pacote 2022-07-27 Al-Ahli de Benghazi 2-1 Al-Akhdar  RSSSF 
+2021/22 | MANDO INVERTIDO | 2022-07-23 | Al-Ittihad de Trípoli | Al-Ahli de Trípoli | (0, 0) | Round 4 | pacote 2022-07-23 Al-Ahli de Trípoli 0-0 Al-Ittihad de Trípoli  RSSSF
+2021/22 | MANDO INVERTIDO | 2022-07-23 | Al-Olympique | Al-Ahli de Benghazi | (0, 1) | Round 4 | pacote 2022-07-23 Al-Ahli de Benghazi 1-0 Al-Olympique  RSSSF
+2021/22 | MANDO INVERTIDO | 2022-07-20 | Al-Ahli de Benghazi | Al-Ahli de Trípoli | (0, 1) | Round 3 | pacote 2022-07-20 Al-Ahli de Trípoli 1-0 Al-Ahli de Benghazi  RSSSF
+2021/22 | MANDO INVERTIDO | 2022-07-20 | Al-Olympique | Al-Nasr de Benghazi | (1, 0) | Round 3 | pacote 2022-07-20 Al-Nasr de Benghazi 0-1 Al-Olympique  RSSSF
+2021/22 | MANDO INVERTIDO | 2022-07-17 | Al-Akhdar | Al-Ahli de Trípoli | (1, 3) | Round 2 | pacote 2022-07-17 Al-Ahli de Trípoli 3-1 Al-Akhdar  RSSSF
+2021/22 | SEM PAR NO PACOTE | 2022-07-05 | Al-Khums | Al-Dhahra | (1, 1) | Final | 
+2021/22 | MANDO INVERTIDO | 2022-07-05 | Al-Wefaq de Ajdabiya | Shabab Al-Jabal | (1, 1) | Final | pacote 2022-07-05 Shabab Al-Jabal 1-1 Al-Wefaq de Ajdabiya  RSSSF
+2021/22 | SEM PAR NO PACOTE | 2022-07-01 | Al-Dhahra | Al-Khums | (1, 3) | Final | 
+2021/22 | MANDO INVERTIDO | 2022-06-30 | Shabab Al-Jabal | Al-Wefaq de Ajdabiya | (1, 0) | Final | pacote 2022-06-30 Al-Wefaq de Ajdabiya 0-1 Shabab Al-Jabal  RSSSF
+2021/22 | PLACAR | 2022-05-11 | Al-Mahalla | Al-Khums | (2, 0) | Round 16 | pacote 2022-05-11 Al-Mahalla 2-1 Al-Khums  RSSSF 
+2021/22 | DATA | 2022-03-15 | Al-Sadaqa | Al-Tahaddi | (1, 1) | Round 14 | pacote 2022-03-16 (RSSSF)
+2021/22 | MANDO INVERTIDO | 2022-02-18 | Al-Khums | Al-Olympique | (1, 2) | Round 11 | pacote 2022-02-18 Al-Olympique 2-1 Al-Khums  RSSSF
+2021/22 | DATA | 2022-02-17 | Khaleej Surt | Darnes | (4, 3) | Round 11 | pacote 2022-02-18 (RSSSF)
+2022/23 | MANDO INVERTIDO | 2023-07-01 | Abu Salim | Al-Nasr de Benghazi | (0, 2) | Round 2 | pacote 2023-07-01 Al-Nasr de Benghazi 2-0 Abu Salim  RSSSF
+2022/23 | PLACAR | 2023-05-19 | Al-Swihli | Al-Olympique | (2, 0) | Round 15 | pacote 2023-05-19 Al-Swihli 2-1 Al-Olympique  RSSSF also reported 2-0
+2022/23 | PACOTE SEM PLACAR | 2023-02-12 | Al-Mahalla | Al-Madina de Trípoli | (0, 2) | Round 10 | pacote 2023-02-12 n/p neither showed; match declared void RSSSF
+2023/24 | MANDO INVERTIDO | 2024-07-18 | Al-Ahli de Benghazi | Al-Swihli | (2, 1) | Round 4 | pacote 2024-07-18 Al-Swihli 1-2 Al-Ahli de Benghazi  RSSSF
+2023/24 | MANDO INVERTIDO | 2024-07-18 | Al-Hilal de Benghazi | Al-Ahli de Trípoli | (1, 0) | Round 4 | pacote 2024-07-18 Al-Ahli de Trípoli 0-1 Al-Hilal de Benghazi  RSSSF
+2023/24 | MANDO INVERTIDO | 2024-07-14 | Al-Madina de Trípoli | Al-Ahli de Benghazi | (0, 4) | Round 3 | pacote 2024-07-14 Al-Ahli de Benghazi 4-0 Al-Madina de Trípoli  RSSSF
+2023/24 | MANDO INVERTIDO | 2024-07-10 | Al-Madina de Trípoli | Al-Hilal de Benghazi | (0, 0) | Round 2 | pacote 2024-07-10 Al-Hilal de Benghazi 0-0 Al-Madina de Trípoli  RSSSF
+2024/25 | MANDO INVERTIDO | 2025-07-06 | Al-Tersana | Al-Dhahra | (4, 2) | Round 6 | pacote 2025-07-06 Al-Dhahra 2-4 Al-Tersana  RSSSF
+2025/26 | PLACAR | 2026-06-06 | Al-Swihli | Al-Nasr de Benghazi | (2, 1) | Final | pacote 2026-06-06 Al-Swihli 1-1 Al-Nasr de Benghazi  ogol 
+2025/26 | MANDO INVERTIDO | 2026-05-14 | Al-Madina de Trípoli | Al-Ahli de Trípoli | (0, 1) | Round 3 | pacote 2026-05-14 Al-Ahli de Trípoli 0-1 Al-Madina de Trípoli  ogol
+2025/26 | PLACAR | 2026-05-14 | Al-Madina de Trípoli | Al-Ahli de Trípoli | (0, 1) | Round 3 | pacote 2026-05-14 Al-Ahli de Trípoli 0-1 Al-Madina de Trípoli  ogol 
+2025/26 | MANDO INVERTIDO | 2026-05-07 | Al-Ittihad de Trípoli | Al-Ahli de Trípoli | (0, 0) | Round 1 | pacote 2026-05-07 Al-Ahli de Trípoli 0-0 Al-Ittihad de Trípoli  ogol
+2025/26 | MANDO INVERTIDO | 2026-05-06 | Al-Madina de Trípoli | Al-Olympique | (3, 2) | Round 1 | pacote 2026-05-06 Al-Olympique 2-3 Al-Madina de Trípoli  ogol
+2025/26 | DATA LONGE (>4 d) | 2026-04-26 | Al-Ittihad de Gharyan | Al-Ittihad de Trípoli | (0, 2) | Round 18 | pacote: [('2026-02-09', 'Al-Ittihad de Trípoli', '3', '0')]
+2025/26 | DATA LONGE (>4 d) | 2026-04-24 | Al-Hilal de Benghazi | Al-Soukour | (2, 1) | Round 18 | pacote: [('2026-02-07', 'Al-Soukour', '1', '3')]
+2025/26 | DATA LONGE (>4 d) | 2026-04-19 | Al-Soukour | Al-Anwar | (1, 2) | Round 17 | pacote: [('2026-02-02', 'Al-Anwar', '2', '2')]
+2025/26 | DATA | 2026-04-17 | Al-Madina de Trípoli | Al-Malaab Al-Libby | (1, 0) | Round 17 | pacote 2026-04-18 (ogol)
+2025/26 | DATA LONGE (>4 d) | 2026-04-14 | Al-Sadaqa | Al-Soukour | (2, 2) | Round 16 | pacote: [('2026-01-27', 'Al-Soukour', '0', '3')]
+2025/26 | DATA LONGE (>4 d) | 2026-04-09 | Al-Soukour | Al-Ittihad Al-Askari | (1, 1) | Round 15 | pacote: [('2026-01-21', 'Al-Ittihad Al-Askari', '4', '1')]
+2025/26 | DATA | 2026-03-16 | As-Sabah | Abu Salim | (1, 0) |  | pacote 2026-03-15 (ogol)
+2025/26 | DATA | 2026-03-15 | Al-Dhahra | Al-Qadisiyah de Bani Walid | (2, 3) |  | pacote 2026-03-14 (ogol)

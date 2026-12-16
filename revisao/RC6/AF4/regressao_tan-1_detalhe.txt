@@ -1,0 +1,50 @@
+  1999: sem_data: 0 -> 7
+  2001: sem_data: 1 -> 32; autores: 1 -> 0
+  2002: jogos: 148 -> 156; gols: 300 -> 302; sem_data: 1 -> 2
+  2003: jogos: 127 -> 132; sem_data: 0 -> 16; sem_rodada: 75 -> 77
+  2004: sem_data: 5 -> 12; autores: 97 -> 100
+  2005: sem_data: 0 -> 10; autores: 209 -> 212
+  2006: jogos: 161 -> 164; sem_data: 1 -> 4; sem_rodada: 142 -> 145
+  2007: autores: 73 -> 80
+  2007/08: autores: 253 -> 256
+  2008/09: autores: 126 -> 133
+  2009/10: autores: 146 -> 148
+  -- classificação (posição/pontos/jogos/situação) que mudou
+  -- pares com nº de jogos diferente
+    nº jogos do par 2002 ['Bandari', 'CDA Dodoma']: 1 -> 2
+    nº jogos do par 2002 ['Bandari', 'KJ977 Meru Warriors']: 1 -> 2
+    nº jogos do par 2002 ['CDA Dodoma', 'Simba']: 1 -> 2
+    nº jogos do par 2002 ['Coastal Union', 'JKT Tanzania']: 0 -> 1
+    nº jogos do par 2002 ['Coastal Union', 'Msimbazi Rovers']: 1 -> 2
+    nº jogos do par 2002 ['Coastal Union', 'Pallsons']: 0 -> 1
+    nº jogos do par 2002 ['Mji Mpwapwa', 'Reli Morogoro']: 1 -> 2
+    nº jogos do par 2002 ['Moro United', 'Simba']: 1 -> 2
+    nº jogos do par 2003 ['Arusha FC', 'Mtibwa Sugar']: 1 -> 2
+    nº jogos do par 2003 ['KJ977 Meru Warriors', 'Vijana']: 1 -> 2
+    nº jogos do par 2003 ['Kahama United', 'Tanzania Prisons']: 2 -> 3
+    nº jogos do par 2003 ['Maji Maji', 'Mji Mpwapwa']: 1 -> 2
+    nº jogos do par 2003 ['Mmbanga', 'Reli Morogoro']: 1 -> 2
+    nº jogos do par 2006 ['Ashanti United', 'Kahama United']: 0 -> 1
+    nº jogos do par 2006 ['Kagera Sugar', 'Moro United']: 1 -> 2
+    nº jogos do par 2006 ['Kagera Sugar', 'Young Africans']: 2 -> 3
+  -- placar/mando
+    placar/mando 2002 ['Bandari', 'Polisi Morogoro']: [('Bandari', '', '', 'awd'), ('Polisi Morogoro', '', '', 'wo')] -> [('Bandari', '2', '0', 'awd'), ('Polisi Morogoro', '', '', 'wo')]
+  -- jogos com data mudada, por edição
+    1999: 6
+    2001: 16
+    2002: 15
+    2003: 10
+    2004: 3
+  -- varreduras (todas as linhas)
+    jogo repetido: ('2001', '2001-05-04', 'Mtibwa Sugar', 'Nazareth') x2
+    2 jogos no mesmo dia: 2001 2001-05-04 Mtibwa Sugar: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-05-04 Nazareth: Mtibwa Sugar 3-1 Nazareth (Primeira fase 5) | Mtibwa Sugar 3-1 Nazareth (Primeira fase )
+    2 jogos no mesmo dia: 2001 2001-06-16 Arusha FC: Maji Maji 0-2 Arusha FC (Primeira fase ) | Nazareth 2-1 Arusha FC (Primeira fase )
+    2 jogos no mesmo dia: 2002 2002-05-08 Bandari: Simba 1-1 Bandari (Primeira fase 3) | Polisi Morogoro - Bandari (Primeira fase 4)
+    2 jogos no mesmo dia: 2002 2002-05-11 Reli Morogoro: Mji Mpwapwa - Reli Morogoro (Primeira fase 3) | Nazareth 0-3 Reli Morogoro (Primeira fase 5)
+    2 jogos no mesmo dia: 2003 2003-06-25 Young Africans: KJ977 Meru Warriors 0-2 Young Africans (Primeira fase ) | Pallsons 0-3 Young Africans (Primeira fase )
+    2 jogos no mesmo dia: 2005 2005-10-19 Ashanti United: Young Africans 3-1 Ashanti United (Fase única ) | Tanzania Prisons 1-1 Ashanti United (Fase única )
+    excluído/anulado: 2001 24º Kagera Stars J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulad'
+    excluído/anulado: 2004 18º Kariakoo J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Kariakoo foi desclassificado em 5/7; a campanha foi anulada'
+    excluído/anulado: 2004 19º Pallsons J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Pallsons desistiu em 3/6; a campanha foi anulada'
+    excluído/anulado: 2004 20º Reli Kigoma J=0 pts=0 sit='rebaixado' fonte='fora da tabela publicada: resultados anulados' obs='o Reli foi desclassificado em 5/7; a campanha foi anulada'

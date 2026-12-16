@@ -1,0 +1,43 @@
+######## mli-1: edições 57 -> 57; jogos 4554 -> 4568; clubes 52 -> 52
+  1998/99: jogos: 53 -> 55; sem_data: 13 -> 18
+  1999/00: jogos: 98 -> 109; sem_data: 10 -> 11
+  2000/01: sem_data: 8 -> 9
+  2002: sem_data: 0 -> 2
+  2002/03: sem_data: 0 -> 1
+  2009/10: jogos: 181 -> 182; autores: 103 -> 107
+  edições com mudança por campo: {'jogos': 3, 'sem_data': 5, 'autores': 1}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 0 (lista no detalhe)
+  pares com nº de jogos diferente: 14; mando trocado: 0; placar diferente: 0; data diferente: 22
+    nº jogos do par 1998/99 ['AS Mandé', 'Djoliba AC']: 1 -> 2
+    nº jogos do par 1998/99 ['AS Sigui', 'Djoliba AC']: 0 -> 1
+    nº jogos do par 1999/00 ['AS Baoulé', 'AS Commune II']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Baoulé', 'AS Nianan']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Baoulé', 'Etoile Filante']: 0 -> 1
+    nº jogos do par 1999/00 ['AS Commune II', 'Etoile Filante']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Mandé', 'USFAS']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Nianan', 'Centre Salif Keita']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Réal', 'CO Bamako']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Réal', 'Djoliba AC']: 1 -> 2
+    nº jogos do par 1999/00 ['AS Sigui', 'CO Bamako']: 1 -> 2
+    nº jogos do par 1999/00 ['Centre Salif Keita', 'USFAS']: 1 -> 2
+    nº jogos do par 1999/00 ['Djoliba AC', 'Stade Malien']: 1 -> 2
+    nº jogos do par 2009/10 ['AS Korofina', 'AS Police']: 1 -> 2
+  pares com data que existia e sumiu: 7
+    1998/99 ['AS Baoulé', 'Centre Salif Keita']: ['1999-01-03'] -> [] | obs: ['']
+    1998/99 ['AS Commune II', 'Djoliba AC']: ['1999-01-03'] -> [] | obs: ['']
+    1998/99 ['AS Réal', 'Stade Malien']: ['1999-01-03'] -> [] | obs: ['']
+    2000/01 ['Centre Salif Keita', 'Mamahira AC']: ['2000-12-03'] -> [] | obs: ['', '']
+    2002 ['AS Bamako', 'Mamahira AC']: ['2002-03-09', '2002-06-23'] -> ['2002-06-23'] | obs: ['decidido fora de campo; derrota dada aos dois (boicote dos clubes)']
+    2002 ['Djoliba AC', 'Stade Malien']: ['2002-03-09', '2002-06-23'] -> ['2002-06-23'] | obs: ['decidido fora de campo; derrota dada aos dois (boicote dos clubes)']
+    2002/03 ['AS Bamako', 'AS Nianan']: ['2003-02-26', '2003-07-16'] -> ['2003-02-26'] | obs: ['']
+  jogos com data mudada: 27 em 5 edições (lista no detalhe)
+    contagem no pacote de 773deb0b: {'mesmo dia': 6}
+  -- varreduras no pacote atual (mli-1)
+    contagem: {}
+  -- linhas de varredura NOVAS (não estavam em 773deb0b): 0
+    excluído/anulado: 2014/15 13º AS Avenir de Tombouctou J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 14º CO Bamako J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 15º Centre Salif Keita J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '
+    excluído/anulado: 2014/15 16º Djoliba AC J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='desclassificado no meio do campeonato, com todos os jogos anulados ("disqualified and all '

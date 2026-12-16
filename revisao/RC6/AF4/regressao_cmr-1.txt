@@ -1,0 +1,49 @@
+######## cmr-1: edições 66 -> 66; jogos 6804 -> 6805; clubes 86 -> 86
+  2001: jogos: 239 -> 240; gols: 482 -> 485
+  2002: sem_data: 8 -> 9
+  2015: sem_data: 0 -> 1
+  edições com mudança por campo: {'jogos': 1, 'gols': 1, 'sem_data': 2, 'autores': 1}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 4 (lista no detalhe)
+  pares com nº de jogos diferente: 1; mando trocado: 0; placar diferente: 1; data diferente: 8
+    nº jogos do par 2001 ['Girondins Ngaoundéré', 'Olympic Mvolyé']: 1 -> 2
+    placar/mando 2001 ['Coton Sport', 'Kumbo Strikers']: [('Coton Sport', '', '', 'awd'), ('Kumbo Strikers', '0', '0', '')] -> [('Coton Sport', '3', '0', 'awd'), ('Kumbo Strikers', '0', '0', '')]
+  pares com data que existia e sumiu: 2
+    2002 ['Espérance Guider', 'Stade Bandjoun']: ['2002-02-03', '2002-06-16'] -> ['2002-06-16'] | obs: ['']
+    2015 ['Cosmos Bafia', 'YOSA Bamenda']: ['2015-04-26', '2015-08-03', '2015-08-03'] -> ['2015-04-26', '2015-08-03'] | obs: ['replay; jogo repetido (o primeiro foi suspenso)']
+  jogos com data mudada: 7 em 4 edições (lista no detalhe)
+    contagem no pacote de 773deb0b: {'repetido': 2, 'mesmo dia': 26, 'fora da janela': 7}
+  -- varreduras no pacote atual (cmr-1)
+    contagem: {'repetido': 1, 'mesmo dia': 22, 'fora da janela': 7}
+  -- linhas de varredura NOVAS (não estavam em 773deb0b): 0
+    jogo repetido: ('2001', '2001-02-28', 'Unisport du Haut-Nkam', 'Union Douala') x2
+    data fora da janela: 2011/12 2012-10-07 Aigle Royal de la Menoua x Les Astres (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Scorpion Bey x New Star Douala (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Coton Sport x Njalla Quan (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Union Douala x Panthère du Ndé (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Canon Yaoundé x Sable Batié (Fase única)
+    data fora da janela: 2011/12 2012-10-07 Renaissance Ngoumou x Tiko United (Fase única)
+    data fora da janela: 2011/12 2012-10-07 YOSA Bamenda x Unisport du Haut-Nkam (Fase única)
+    2 jogos no mesmo dia: 2000 2000-02-29 Kumbo Strikers: Panthère du Ndé 1-0 Kumbo Strikers (Fase única 11) | Port FC Douala 1-2 Kumbo Strikers (Fase única 11)
+    2 jogos no mesmo dia: 2001 2001-02-28 Union Douala: Unisport du Haut-Nkam - Union Douala (Fase única 4) | Unisport du Haut-Nkam 3-2 Union Douala (Fase única 4)
+    2 jogos no mesmo dia: 2001 2001-02-28 Unisport du Haut-Nkam: Unisport du Haut-Nkam - Union Douala (Fase única 4) | Unisport du Haut-Nkam 3-2 Union Douala (Fase única 4)
+    2 jogos no mesmo dia: 2005 2005-10-06 Fovu Baham: University FC Ngaoundéré 2-2 Fovu Baham (Fase única 29) | Unisport du Haut-Nkam 1-2 Fovu Baham (Fase única 31)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 APEJES Academy: Union Douala 2-1 APEJES Academy (Fase única 8) | APEJES Academy 0-0 Colombe Sportive (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 AS Fortuna: AS Fortuna 0-2 UMS de Loum (Fase única 8) | YOSA Bamenda 0-0 AS Fortuna (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Avion du Nkam: Djiko FC 0-1 Avion du Nkam (Fase única 8) | Avion du Nkam 1-0 Panthère du Ndé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Bamboutos Mbouda: Bamboutos Mbouda 1-2 Tonnerre Yaoundé (Fase única 8) | Bamboutos Mbouda 0-1 Eding Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Canon Yaoundé: Canon Yaoundé 0-1 YOSA Bamenda (Fase única 8) | UMS de Loum 0-1 Canon Yaoundé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Colombe Sportive: Colombe Sportive 1-1 Fovu Baham (Fase única 8) | APEJES Academy 0-0 Colombe Sportive (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Coton Sport: Coton Sport 0-1 Dragon Yaoundé (Fase única 8) | Fovu Baham 0-2 Coton Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Djiko FC: Djiko FC 0-1 Avion du Nkam (Fase única 8) | Tonnerre Yaoundé 0-0 Djiko FC (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Dragon Yaoundé: Coton Sport 0-1 Dragon Yaoundé (Fase única 8) | Dragon Yaoundé 2-3 PWD Bamenda (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Eding Sport: Eding Sport 2-1 PWD Bamenda (Fase única 8) | Bamboutos Mbouda 0-1 Eding Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Fovu Baham: Colombe Sportive 1-1 Fovu Baham (Fase única 8) | Fovu Baham 0-2 Coton Sport (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 PWD Bamenda: Eding Sport 2-1 PWD Bamenda (Fase única 8) | Dragon Yaoundé 2-3 PWD Bamenda (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Panthère du Ndé: Panthère du Ndé 0-0 Stade Renard (Fase única 8) | Avion du Nkam 1-0 Panthère du Ndé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Stade Renard: Panthère du Ndé 0-0 Stade Renard (Fase única 8) | Stade Renard 1-0 Union Douala (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Tonnerre Yaoundé: Bamboutos Mbouda 1-2 Tonnerre Yaoundé (Fase única 8) | Tonnerre Yaoundé 0-0 Djiko FC (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 UMS de Loum: AS Fortuna 0-2 UMS de Loum (Fase única 8) | UMS de Loum 0-1 Canon Yaoundé (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 Union Douala: Union Douala 2-1 APEJES Academy (Fase única 8) | Stade Renard 1-0 Union Douala (Fase única 9)
+    2 jogos no mesmo dia: 2019/20 2019-11-20 YOSA Bamenda: Canon Yaoundé 0-1 YOSA Bamenda (Fase única 8) | YOSA Bamenda 0-0 AS Fortuna (Fase única 9)

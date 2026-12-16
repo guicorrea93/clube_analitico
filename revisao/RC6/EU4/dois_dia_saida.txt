@@ -1,0 +1,81 @@
+## aut-1: 4 -> 4
+## cze-1: 0 -> 0
+## den-1: 11 -> 0
+   saiu: ('1956-08-25', 'KB') ('Frem x KB', 'KB x Esbjerg')
+   saiu: ('1956-09-08', 'Frem') ('B 1909 x Frem', 'Frem x Skovshoved')
+   saiu: ('1956-09-08', 'Skovshoved') ('B 1903 x Skovshoved', 'Frem x Skovshoved')
+   saiu: ('1959-11-08', 'B.93') ('B 1909 x B.93', 'B.93 x Skovshoved')
+   saiu: ('1959-11-08', 'Skovshoved') ('B.93 x Skovshoved', 'Skovshoved x AGF')
+   saiu: ('1969-09-28', 'KB') ('AB x KB', 'KB x B 1913')
+   saiu: ('1970-06-22', 'AB') ('AB x B 1901', 'AB x Brønshøj')
+   saiu: ('1972-08-20', 'Frem') ('Frem x Brønshøj', 'KB x Frem')
+   saiu: ('1973-08-25', 'Frem') ('Frem x AGF', 'Randers Freja x Frem')
+   saiu: ('1979-08-08', 'OB') ('B 1901 x OB', 'OB x Hvidovre')
+   saiu: ('1980-04-10', 'Kastrup') ('Hvidovre x Kastrup', 'Kastrup x Vejle')
+## esp-1: 0 -> 0
+## fra-1: 13 -> 13
+## gdr-1: 2 -> 2
+## ger-1: 3 -> 3
+## gre-1: 0 -> 0
+## ita-1: 18 -> 19
+   novo: ('1922-02-19', 'Ancona') ('Ancona x Vigor Senigallia', 'Folgore Ancona x Ancona')
+## ned-1: 0 -> 0
+## nor-1: 0 -> 0
+## pol-1: 2 -> 2
+## por-1: 1 -> 1
+## sui-1: 76 -> 22
+   saiu: ('1952-12-14', 'Basel') ('Basel x Fribourg', 'Servette x Basel')
+   saiu: ('1952-12-14', 'Bellinzona') ('Bellinzona x Locarno', 'Zürich x Bellinzona')
+   saiu: ('1952-12-14', 'Chiasso') ('Chiasso x Zürich', 'Lausanne-Sport x Chiasso')
+   saiu: ('1952-12-14', 'FC Bern') ('FC Bern x Grenchen', 'Young Boys x FC Bern')
+   saiu: ('1952-12-14', 'Fribourg') ('Basel x Fribourg', 'Fribourg x Young Boys')
+   saiu: ('1952-12-14', 'Grasshopper') ('Grasshopper x Lugano', 'Locarno x Grasshopper')
+   saiu: ('1952-12-14', 'Grenchen') ('FC Bern x Grenchen', 'Grenchen x La Chaux-de-Fonds')
+   saiu: ('1952-12-14', 'La Chaux-de-Fonds') ('Grenchen x La Chaux-de-Fonds', 'La Chaux-de-Fonds x Lausanne-Sport')
+   saiu: ('1952-12-14', 'Lausanne-Sport') ('La Chaux-de-Fonds x Lausanne-Sport', 'Lausanne-Sport x Chiasso')
+   saiu: ('1952-12-14', 'Locarno') ('Bellinzona x Locarno', 'Locarno x Grasshopper')
+   saiu: ('1952-12-14', 'Lugano') ('Grasshopper x Lugano', 'Lugano x Servette')
+   saiu: ('1952-12-14', 'Servette') ('Lugano x Servette', 'Servette x Basel')
+   saiu: ('1952-12-14', 'Young Boys') ('Fribourg x Young Boys', 'Young Boys x FC Bern')
+   saiu: ('1952-12-14', 'Zürich') ('Chiasso x Zürich', 'Zürich x Bellinzona')
+   saiu: ('1953-05-10', 'Basel') ('Basel x Bellinzona', 'Chiasso x Basel')
+   saiu: ('1953-05-10', 'Bellinzona') ('Basel x Bellinzona', 'Bellinzona x Young Boys')
+   saiu: ('1953-05-10', 'Chiasso') ('Chiasso x Basel', 'Lugano x Chiasso')
+   saiu: ('1953-05-10', 'FC Bern') ('FC Bern x Servette', 'Lausanne-Sport x FC Bern')
+   saiu: ('1953-05-10', 'Fribourg') ('Fribourg x Servette', 'Grasshopper x Fribourg')
+   saiu: ('1953-05-10', 'Grasshopper') ('Grasshopper x Fribourg', 'Young Boys x Grasshopper')
+   saiu: ('1953-05-10', 'Grenchen') ('Grenchen x Locarno', 'Zürich x Grenchen')
+   saiu: ('1953-05-10', 'La Chaux-de-Fonds') ('La Chaux-de-Fonds x Lugano', 'Locarno x La Chaux-de-Fonds')
+   saiu: ('1953-05-10', 'Lausanne-Sport') ('Lausanne-Sport x FC Bern', 'Lausanne-Sport x Zürich')
+   saiu: ('1953-05-10', 'Locarno') ('Grenchen x Locarno', 'Locarno x La Chaux-de-Fonds')
+   saiu: ('1953-05-10', 'Lugano') ('La Chaux-de-Fonds x Lugano', 'Lugano x Chiasso')
+   saiu: ('1953-05-10', 'Servette') ('FC Bern x Servette', 'Fribourg x Servette')
+   saiu: ('1953-05-10', 'Young Boys') ('Bellinzona x Young Boys', 'Young Boys x Grasshopper')
+   saiu: ('1953-05-10', 'Zürich') ('Lausanne-Sport x Zürich', 'Zürich x Grenchen')
+   saiu: ('1953-12-27', 'Basel') ('Basel x Fribourg', 'Chiasso x Basel')
+   saiu: ('1953-12-27', 'Bellinzona') ('Bellinzona x Zürich', 'Young Boys x Bellinzona')
+   saiu: ('1953-12-27', 'Biel-Bienne') ('Biel-Bienne x Servette', 'Luzern x Biel-Bienne')
+   saiu: ('1953-12-27', 'Chiasso') ('Chiasso x Basel', 'La Chaux-de-Fonds x Chiasso')
+   saiu: ('1953-12-27', 'FC Bern') ('FC Bern x Grenchen', 'Zürich x FC Bern')
+   saiu: ('1953-12-27', 'Fribourg') ('Basel x Fribourg', 'Fribourg x Luzern')
+   saiu: ('1953-12-27', 'Grenchen') ('FC Bern x Grenchen', 'Grenchen x Lausanne-Sport')
+   saiu: ('1953-12-27', 'La Chaux-de-Fonds') ('La Chaux-de-Fonds x Chiasso', 'Lausanne-Sport x La Chaux-de-Fonds')
+   saiu: ('1953-12-27', 'Lausanne-Sport') ('Grenchen x Lausanne-Sport', 'Lausanne-Sport x La Chaux-de-Fonds')
+   saiu: ('1953-12-27', 'Luzern') ('Fribourg x Luzern', 'Luzern x Biel-Bienne')
+   saiu: ('1953-12-27', 'Servette') ('Biel-Bienne x Servette', 'Servette x Grasshopper')
+   saiu: ('1953-12-27', 'Zürich') ('Bellinzona x Zürich', 'Zürich x FC Bern')
+   saiu: ('1958-11-23', 'Basel') ('Basel x Grasshopper', 'Young Fellows Juventus x Basel')
+   saiu: ('1958-11-23', 'Bellinzona') ('Bellinzona x Lausanne-Sport', 'La Chaux-de-Fonds x Bellinzona')
+   saiu: ('1958-11-23', 'Chiasso') ('Chiasso x Lugano', 'Lausanne-Sport x Chiasso')
+   saiu: ('1958-11-23', 'Grasshopper') ('Basel x Grasshopper', 'Grasshopper x Urania Genève')
+   saiu: ('1958-11-23', 'Grenchen') ('Grenchen x Luzern', 'Lugano x Grenchen')
+   saiu: ('1958-11-23', 'La Chaux-de-Fonds') ('La Chaux-de-Fonds x Bellinzona', 'Young Boys x La Chaux-de-Fonds')
+   saiu: ('1958-11-23', 'Lausanne-Sport') ('Bellinzona x Lausanne-Sport', 'Lausanne-Sport x Chiasso')
+   saiu: ('1958-11-23', 'Lugano') ('Chiasso x Lugano', 'Lugano x Grenchen')
+   saiu: ('1958-11-23', 'Luzern') ('Grenchen x Luzern', 'Luzern x Servette')
+   saiu: ('1958-11-23', 'Servette') ('Luzern x Servette', 'Servette x Zürich')
+   saiu: ('1958-11-23', 'Urania Genève') ('Grasshopper x Urania Genève', 'Urania Genève x Young Boys')
+   saiu: ('1958-11-23', 'Young Boys') ('Urania Genève x Young Boys', 'Young Boys x La Chaux-de-Fonds')
+   saiu: ('1958-11-23', 'Young Fellows Juventus') ('Young Fellows Juventus x Basel', 'Zürich x Young Fellows Juventus')
+   saiu: ('1958-11-23', 'Zürich') ('Servette x Zürich', 'Zürich x Young Fellows Juventus')
+## tur-1: 0 -> 0

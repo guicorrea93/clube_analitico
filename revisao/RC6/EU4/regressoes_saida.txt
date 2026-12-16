@@ -1,0 +1,373 @@
+
+######## aut-1
+arquivos mudados: clubes.csv (81->81 linhas; -4 +4); gols.csv (8349->8349 linhas; -59 +59); cartoes.csv (12751->12751 linhas; -51 +51)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 18673, 'gols': 62589, 'datas_vazias': 1, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 8349}
+  totais agora: {'jogos': 18673, 'gols': 62589, 'datas_vazias': 1, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 8349}
+  jogo a jogo: {}
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 4
+    2 jogos/dia: 1913-11-01 Wiener Sport-Club ['Floridsdorfer ACxWiener Sport-Club', 'Rapid VienaxWiener Sport-Club']
+    2 jogos/dia: 1915-04-11 Rapid Viena ['Rapid VienaxWacker Viena', 'Rapid VienaxRudolfshügel']
+    2 jogos/dia: 1915-04-11 Rudolfshügel ['Wiener ACxRudolfshügel', 'Rapid VienaxRudolfshügel']
+    2 jogos/dia: 1929-04-20 Hertha Viena ['Nicholson VienaxHertha Viena', 'Hertha VienaxWiener Sport-Club']
+
+######## cze-1
+arquivos mudados: partidas.csv (8234->8234 linhas; -486 +486); gols.csv (7121->7247 linhas; -1135 +1261); conferencia.csv (33->33 linhas; -5 +5)
+  1998/99: gols_autor 545->568
+  1999/00: impossivel 4->0; gols_autor 536->566
+  2000/01: impossivel 4->0; gols_autor 580->612
+  2001/02: impossivel 12->0; gols_autor 546->584
+  2003/04: gols_autor 572->575
+  edições com mudança por campo: {'gols_autor': 5, 'impossivel': 3}
+  totais antes: {'jogos': 8234, 'gols': 21097, 'datas_vazias': 0, 'fora_janela': 0, 'impossivel': 20, 'gols_autor': 7121}
+  totais agora: {'jogos': 8234, 'gols': 21097, 'datas_vazias': 0, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 7247}
+  jogo a jogo: {'data': 34, 'observacao': 34}
+    [data] 1998/99 Chmel Blšany x Drnovice: '1999-05-12'->'1999-05-13'
+    [data] 1998/99 Drnovice x Příbram: '1999-05-16'->'1999-05-17'
+    [data] 1998/99 Opava x Chmel Blšany: '1999-05-16'->'1999-05-17'
+    [data] 1998/99 Sigma Olomouc x Slavia Praga: '1999-05-16'->'1999-05-17'
+    [data] 1998/99 Teplice x Opava: '1999-05-12'->'1999-05-13'
+    [data] 1998/99 Teplice x Sparta Praga: '1998-09-27'->'1998-09-25'
+    [data] 1999/00 Bohemians 1905 x Viktoria Žižkov: '2000-03-05'->'2000-03-03'
+    [data] 1999/00 Drnovice x Slavia Praga: '2000-01-82'->'1999-09-26'
+    [data] ... +26
+    [observacao] 1998/99 Chmel Blšany x Drnovice: ''->'data da RSSSF; o ogol dá 1999-05-12'
+    [observacao] 1998/99 Drnovice x Příbram: ''->'data da RSSSF; o ogol dá 1999-05-16'
+    [observacao] 1998/99 Opava x Chmel Blšany: ''->'data da RSSSF; o ogol dá 1999-05-16'
+    [observacao] 1998/99 Sigma Olomouc x Slavia Praga: ''->'data da RSSSF; o ogol dá 1999-05-16'
+    [observacao] 1998/99 Teplice x Opava: ''->'data da RSSSF; o ogol dá 1999-05-12'
+    [observacao] 1998/99 Teplice x Sparta Praga: ''->'data da RSSSF; o ogol dá 1998-09-27'
+    [observacao] 1999/00 Bohemians 1905 x Viktoria Žižkov: ''->'data da RSSSF; o ogol dá 2000-03-05'
+    [observacao] 1999/00 Drnovice x Slavia Praga: 'data da RSSSF; o ogol dá 1999-09-26'->''
+    [observacao] ... +26
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 0
+
+######## den-1
+arquivos mudados: edicoes.csv (112->112 linhas; -8 +8); partidas.csv (14016->14016 linhas; -20 +20); gols.csv (11648->11649 linhas; -16 +17); cartoes.csv (12026->12026 linhas; -2 +2); conferencia.csv (112->112 linhas; -1 +1)
+  1956/57: datas_vazias 1->6
+  1959: datas_vazias 0->3
+  1969: datas_vazias 0->2
+  1970: datas_vazias 0->2
+  1972: datas_vazias 0->2
+  1973: datas_vazias 0->2
+  1979: datas_vazias 0->2
+  1980: datas_vazias 0->2
+  2004/05: gols_autor 536->537
+  edições com mudança por campo: {'datas_vazias': 8, 'gols_autor': 1}
+  totais antes: {'jogos': 14016, 'gols': 42941, 'datas_vazias': 142, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 11648}
+  totais agora: {'jogos': 14016, 'gols': 42941, 'datas_vazias': 162, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 11649}
+  jogo a jogo: {'data': 20, 'observacao': 20, 'fonte': 20}
+    [data] 1956/57 B 1903 x Skovshoved: '1956-09-08'->''
+    [data] 1956/57 B 1909 x Frem: '1956-09-08'->''
+    [data] 1956/57 Frem x KB: '1956-08-25'->''
+    [data] 1956/57 Frem x Skovshoved: '1956-09-08'->''
+    [data] 1956/57 KB x Esbjerg: '1956-08-25'->''
+    [data] 1959 B 1909 x B.93: '1959-11-08'->''
+    [data] 1959 B.93 x Skovshoved: '1959-11-08'->''
+    [data] 1959 Skovshoved x AGF: '1959-11-08'->''
+    [data] ... +12
+    [observacao] 1956/57 B 1903 x Skovshoved: ''->'sem data: o haslund.info dá 1956-09-08, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1956/57 B 1909 x Frem: ''->'sem data: o haslund.info dá 1956-09-08, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1956/57 Frem x KB: ''->'sem data: o haslund.info dá 1956-08-25, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1956/57 Frem x Skovshoved: ''->'sem data: o haslund.info dá 1956-09-08, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1956/57 KB x Esbjerg: ''->'sem data: o haslund.info dá 1956-08-25, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1959 B 1909 x B.93: ''->'sem data: o haslund.info dá 1959-11-08, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1959 B.93 x Skovshoved: ''->'sem data: o haslund.info dá 1959-11-08, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] 1959 Skovshoved x AGF: ''->'sem data: o haslund.info dá 1959-11-08, o mesmo dia de outro jogo de um dos clubes, sem 2ª fonte para saber qual está certa'
+    [observacao] ... +12
+    [fonte] 1956/57 B 1903 x Skovshoved: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1956/57 B 1909 x Frem: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1956/57 Frem x KB: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1956/57 Frem x Skovshoved: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1956/57 KB x Esbjerg: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1959 B 1909 x B.93: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1959 B.93 x Skovshoved: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] 1959 Skovshoved x AGF: 'Wikipédia (matriz) + haslund.info (data)'->'Wikipédia (matriz)'
+    [fonte] ... +12
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 0
+
+######## esp-1
+arquivos mudados: edicoes.csv (95->95 linhas; -95 +95); clubes.csv (63->63 linhas; -6 +6); gols.csv (25072->25072 linhas; -13 +13); cartoes.csv (51662->51662 linhas; -46 +46)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 27716, 'gols': 78392, 'datas_vazias': 0, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 25072}
+  totais agora: {'jogos': 27716, 'gols': 78392, 'datas_vazias': 0, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 25072}
+  jogo a jogo: {}
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 0
+
+######## fra-1
+arquivos mudados: edicoes.csv (88->88 linhas; -1 +1); gols.csv (22613->22613 linhas; -9 +9); cartoes.csv (35434->35434 linhas; -23 +23)
+  1992/93: vice 'PSG'->''
+  edições com mudança por campo: {'vice': 1}
+  totais antes: {'jogos': 30466, 'gols': 84818, 'datas_vazias': 356, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 22612}
+  totais agora: {'jogos': 30466, 'gols': 84818, 'datas_vazias': 356, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 22612}
+  jogo a jogo: {}
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 13
+    2 jogos/dia: 1933-08-01 Cannes ['CannesxFives', 'SO MontpellierxCannes']
+    2 jogos/dia: 1933-08-01 Fives ['CannesxFives', 'NicexFives', 'FivesxAntibes']
+    2 jogos/dia: 1933-08-01 SO Montpellier ['SochauxxSO Montpellier', 'SO MontpellierxCannes']
+    2 jogos/dia: 1935-07-01 Olympique de Marseille ['Olympique de MarseillexAlès', 'Olympique de MarseillexRed Star']
+    2 jogos/dia: 1935-07-01 Valenciennes ['SètexValenciennes', 'Racing ParisxValenciennes']
+    2 jogos/dia: 1935-10-06 Racing Paris ['Racing ParisxSochaux', 'Racing ParisxExcelsior Roubaix']
+    2 jogos/dia: 1935-10-06 Sochaux ['SochauxxRed Star', 'Racing ParisxSochaux']
+    2 jogos/dia: 1935-12-29 Olympique Lillois ['Olympique LilloisxAlès', 'SètexOlympique Lillois']
+    2 jogos/dia: 1935-12-29 Sète ['SochauxxSète', 'SètexOlympique Lillois']
+    2 jogos/dia: 1936-04-19 Fives ['FivesxRed Star', 'Racing ParisxFives']
+    2 jogos/dia: 1936-04-19 Red Star ['FivesxRed Star', 'Olympique LilloisxRed Star']
+    2 jogos/dia: 1963-03-30 FC Nancy (1935) ['FC Nancy (1935)xLens', 'FC Nancy (1935)xRacing Paris']
+    2 jogos/dia: 1978-01-18 Nice ['NicexNancy', 'NicexSaint-Étienne']
+
+######## gdr-1
+arquivos mudados: partidas.csv (8067->8067 linhas; -37 +37); classificacao_rodada.csv (16154->16227 linhas; -59 +132)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 8067, 'gols': 24287, 'datas_vazias': 187, 'fora_janela': 77, 'impossivel': 0, 'gols_autor': 0}
+  totais agora: {'jogos': 8067, 'gols': 24287, 'datas_vazias': 187, 'fora_janela': 77, 'impossivel': 0, 'gols_autor': 0}
+  jogo a jogo: {'rodada': 36}
+    [rodada] 1952/53 Carl Zeiss Jena x Chemie Leipzig: '19'->'20'
+    [rodada] 1952/53 Dynamo Dresden x Stahl Thale: '19'->'20'
+    [rodada] 1952/53 FSV Zwickau x Wismut Gera: '19'->'20'
+    [rodada] 1952/53 Hallescher FC x Lokomotive Stendal: '19'->'20'
+    [rodada] 1952/53 Hansa Rostock x Vorwärts Frankfurt/Oder: '19'->'20'
+    [rodada] 1952/53 Rot-Weiß Erfurt x Einheit Dresden: '19'->'20'
+    [rodada] 1952/53 Rotation Babelsberg x Erzgebirge Aue: '19'->'20'
+    [rodada] 1952/53 Union Berlin x Dessau 05: '19'->'20'
+    [rodada] ... +28
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 2
+    2 jogos/dia: 1951-12-16 Chemie Leipzig ['Chemie LeipzigxFortschritt Meerane', 'Chemie LeipzigxDynamo Dresden']
+    2 jogos/dia: 1951-12-30 Chemie Leipzig ['Rot-Weiß ErfurtxChemie Leipzig', 'Einheit DresdenxChemie Leipzig']
+
+######## ger-1
+arquivos mudados: gols.csv (57523->57523 linhas; -65 +65); cartoes.csv (30251->30251 linhas; -80 +80)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 20303, 'gols': 63752, 'datas_vazias': 413, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 57523}
+  totais agora: {'jogos': 20303, 'gols': 63752, 'datas_vazias': 413, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 57523}
+  jogo a jogo: {}
+  VARREDURA: 2 itens; clube com 2 jogos no mesmo dia: 3
+    jogador estranho (gols.csv): 'Weinkauff 57 Stuttgart 0-1 Schalke (Fischer' Borussia Dortmund
+    jogador estranho (gols.csv): 'Kraus 44( Hamburger 0-1 Bayern (G.Müller' Eintracht Frankfurt
+    2 jogos/dia: 1923-05-27 Greuther Fürth ['Union BerlinxGreuther Fürth', 'Greuther FürthxHamburgo']
+    2 jogos/dia: 1944-05-07 LSV Hamburg ['LSV HamburgxWilhelmshaven 05', 'Wilhelmshaven 05xLSV Hamburg']
+    2 jogos/dia: 1944-05-07 Wilhelmshaven 05 ['LSV HamburgxWilhelmshaven 05', 'Wilhelmshaven 05xLSV Hamburg']
+
+######## gre-1
+arquivos mudados: edicoes.csv (90->90 linhas; -5 +5); classificacao_final.csv (1228->1228 linhas; -8 +8)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 18689, 'gols': 46867, 'datas_vazias': 10095, 'fora_janela': 26, 'impossivel': 0, 'gols_autor': 8900}
+  totais agora: {'jogos': 18689, 'gols': 46867, 'datas_vazias': 10095, 'fora_janela': 26, 'impossivel': 0, 'gols_autor': 8900}
+  jogo a jogo: {}
+  VARREDURA: 7 itens; clube com 2 jogos no mesmo dia: 0
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+    jogador estranho (cartoes.csv): 'Josip Toma¿Evi&#263;' Atromitos
+
+######## ita-1
+arquivos mudados: edicoes.csv (124->124 linhas; -4 +4); partidas.csv (34771->34787 linhas; -895 +911); classificacao_final.csv (2481->2481 linhas; -17 +17); gols.csv (24598->24598 linhas; -4 +4); fases.csv (288->289 linhas; -7 +8); conferencia.csv (124->124 linhas; -4 +4)
+  1902: jogos 5->11; gols 20->41; datas_vazias 0->3
+  1919/20: datas_vazias 14->2
+  1921/22 (CCI): jogos 446->448; gols 1482->1489; datas_vazias 63->8
+  1923/24: jogos 392->398; gols 1145->1154; datas_vazias 30->0
+  1924/25: jogos 383->385; gols 1160->1166
+  2004/05: vice 'Milan'->''
+  edições com mudança por campo: {'jogos': 4, 'gols': 4, 'datas_vazias': 4, 'vice': 1}
+  totais antes: {'jogos': 34771, 'gols': 94399, 'datas_vazias': 138, 'fora_janela': 2, 'impossivel': 0, 'gols_autor': 24598}
+  totais agora: {'jogos': 34787, 'gols': 94442, 'datas_vazias': 44, 'fora_janela': 2, 'impossivel': 0, 'gols_autor': 24598}
+  jogo a jogo: {'novo': 16, 'data': 99, 'fonte': 104, 'observacao': 19, 'gols_visitante': 1, 'resultado_especial': 8}
+    [novo] 1902  Audace Torino 5-2 Ginnastica Torino
+    [novo] 1902 1902-03-16 FC Torinese 2-0 Audace Torino
+    [novo] 1902  FC Torinese 2-0 Ginnastica Torino
+    [novo] 1902 1902-03-02 FC Torinese 1-1 Juventus
+    [novo] 1902 1902-03-09 Juventus 6-0 Audace Torino
+    [novo] 1902  Juventus 2-0 Ginnastica Torino
+    [novo] 1921/22 (CCI)  Macerata 2-3 Helvia Recina
+    [novo] 1921/22 (CCI)  Vigor Senigallia 0-1 Ancona
+    [novo] ... +8
+    [data] 1919/20 Audace Roma x Internazionale Napoli: ''->'1920-05-16'
+    [data] 1919/20 Audace Roma x Livorno: ''->'1920-04-11'
+    [data] 1919/20 Fortitudo x Pisa: ''->'1920-04-25'
+    [data] 1919/20 Fortitudo x Puteolana: ''->'1920-05-09'
+    [data] 1919/20 Internazionale Napoli x Audace Roma: ''->'1920-04-25'
+    [data] 1919/20 Internazionale Napoli x Livorno: ''->'1920-05-09'
+    [data] 1919/20 Livorno x Audace Roma: ''->'1920-05-23'
+    [data] 1919/20 Livorno x Internazionale Napoli: ''->'1920-04-18'
+    [data] ... +91
+    [fonte] 1919/20 Audace Roma x Internazionale Napoli: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Audace Roma x Livorno: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Fortitudo x Pisa: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Fortitudo x Puteolana: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Internazionale Napoli x Audace Roma: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Internazionale Napoli x Livorno: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Livorno x Audace Roma: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] 1919/20 Livorno x Internazionale Napoli: 'Wikipédia it (tabellone, sem data)'->'Wikipédia it'
+    [fonte] ... +96
+    [observacao] 1919/20 Audace Roma x Livorno: ''->'Inizialmente prevista il 2 maggio.'
+    [observacao] 1919/20 Livorno x Audace Roma: ''->'Inizialmente prevista il 2 maggio.'
+    [observacao] 1921/22 (CCI) Ancona x Helvia Recina: ''->'*'
+    [observacao] 1921/22 (CCI) Ancona x Macerata: ''->"Sospesa al 40' del secondo tempo."
+    [observacao] 1921/22 (CCI) Macerata x Ancona: ''->"Sospesa al 40' del secondo tempo."
+    [observacao] 1923/24 Bagnolese Napoli x Napoli: ''->'Bagnolese-Internaples 3-3 del 28 ottobre 1923 fu annullata per errore tecnico e ripetuta il 27 gennaio 1924.'
+    [observacao] 1923/24 Bagnolese Napoli x Salernitana: ''->'resultado dado fora de campo: Rinviato al 3 febbraio, a tavolino.'
+    [observacao] 1923/24 Bagnolese Napoli x Stabiese: ''->'resultado dado fora de campo: Sul campo 1-1, risultato cambiato a tavolino.'
+    [observacao] ... +11
+    [gols_visitante] 1921/22 (CCI) Helvia Recina x Ancona: '2'->'3'
+    [resultado_especial] 1923/24 Bagnolese Napoli x Salernitana: ''->'awd'
+    [resultado_especial] 1923/24 Bagnolese Napoli x Stabiese: ''->'awd'
+    [resultado_especial] 1923/24 Cavese x Stabiese: ''->'awd'
+    [resultado_especial] 1923/24 Salernitana x Bagnolese Napoli: ''->'awd'
+    [resultado_especial] 1923/24 Salernitana x Stabiese: ''->'awd'
+    [resultado_especial] 1923/24 Stabiese x Bagnolese Napoli: ''->'awd'
+    [resultado_especial] 1923/24 Stabiese x Cavese: ''->'awd'
+    [resultado_especial] 1923/24 Stabiese x Salernitana: ''->'awd'
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 19
+    2 jogos/dia: 1898-05-08 Genoa ['Ginnastica TorinoxGenoa', 'Internazionale TorinoxGenoa']
+    2 jogos/dia: 1898-05-08 Internazionale Torino ['Internazionale TorinoxFC Torinese', 'Internazionale TorinoxGenoa']
+    2 jogos/dia: 1919-10-05 GS Bolognese ['GS BolognesexAudace Ferrara', 'GS BolognesexSPAL']
+    2 jogos/dia: 1919-10-05 Sestrese ['Giovani Calciatori GrifonexSestrese', 'Spes GenovaxSestrese']
+    2 jogos/dia: 1919-10-05 Spes Genova ['SampierdarenesexSpes Genova', 'Spes GenovaxSestrese']
+    2 jogos/dia: 1920-11-28 SPAL ['SPALxNazionale Emilia', 'SPALxVirtus Bolognese']
+    2 jogos/dia: 1921-03-06 Bentegodi ['BentegodixPadova', 'PadovaxBentegodi']
+    2 jogos/dia: 1921-03-06 Padova ['BentegodixPadova', 'PadovaxBentegodi']
+    2 jogos/dia: 1922-02-19 Ancona ['Folgore AnconaxAncona', 'AnconaxVigor Senigallia']
+    2 jogos/dia: 1922-04-09 Genoa ['GenoaxTorino', 'GenoaxPadova']
+    2 jogos/dia: 1927-12-11 Bologna ['BolognaxNovara', 'CasalexBologna']
+    2 jogos/dia: 1927-12-11 Casale ['CasalexSampierdarenese', 'CasalexBologna']
+    2 jogos/dia: 1927-12-11 Inter de Milão ['JuventusxInter de Milão', 'Inter de MilãoxRoma']
+    2 jogos/dia: 1927-12-11 Juventus ['JuventusxInter de Milão', 'JuventusxSampierdarenese']
+    2 jogos/dia: 1927-12-11 Livorno ['LivornoxModena', 'Pro PatriaxLivorno']
+
+######## ned-1
+arquivos mudados: edicoes.csv (138->138 linhas; -1 +1)
+  2019/20: vice 'AZ Alkmaar'->''
+  edições com mudança por campo: {'vice': 1}
+  totais antes: {'jogos': 21878, 'gols': 68087, 'datas_vazias': 772, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 23019}
+  totais agora: {'jogos': 21878, 'gols': 68087, 'datas_vazias': 772, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 23019}
+  jogo a jogo: {}
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 0
+
+######## nor-1
+arquivos mudados: partidas.csv (12368->12368 linhas; -1 +1); gols.csv (14832->14836 linhas; -0 +4); conferencia.csv (80->80 linhas; -2 +2)
+  1996: gols 641->638
+  2000: gols_autor 165->169
+  edições com mudança por campo: {'gols': 1, 'gols_autor': 1}
+  totais antes: {'jogos': 12368, 'gols': 38464, 'datas_vazias': 1654, 'fora_janela': 32, 'impossivel': 0, 'gols_autor': 14832}
+  totais agora: {'jogos': 12368, 'gols': 38461, 'datas_vazias': 1654, 'fora_janela': 32, 'impossivel': 0, 'gols_autor': 14836}
+  jogo a jogo: {'gols_visitante': 1}
+    [gols_visitante] 1996 Vålerenga x Kongsvinger: '3'->'0'
+  VARREDURA: 5 itens; clube com 2 jogos no mesmo dia: 0
+    jogador estranho (gols.csv): 'Abdoulaye M\x92Baye' Tromsø
+    jogador estranho (gols.csv): 'Abdoulaye M\x92Baye' Tromsø
+    jogador estranho (gols.csv): 'Abdoulaye M\x92Baye' Tromsø
+    jogador estranho (gols.csv): 'Abdoulaye M\x92Baye' Tromsø
+    jogador estranho (gols.csv): 'Abdoulaye M\x92Baye' Tromsø
+
+######## pol-1
+arquivos mudados: edicoes.csv (98->98 linhas; -27 +27); partidas.csv (19667->19667 linhas; -200 +200); classificacao_final.csv (1434->1434 linhas; -2 +2); conferencia.csv (98->98 linhas; -1 +1); classificacao_rodada.csv (29952->29952 linhas; -12 +12)
+  2002/03: gols 647->649; fora_janela 1->0
+  edições com mudança por campo: {'gols': 1, 'fora_janela': 1}
+  totais antes: {'jogos': 19667, 'gols': 53027, 'datas_vazias': 425, 'fora_janela': 1, 'impossivel': 0, 'gols_autor': 0}
+  totais agora: {'jogos': 19667, 'gols': 53029, 'datas_vazias': 425, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 0}
+  jogo a jogo: {'data': 1, 'gols_mandante': 1, 'publico': 1, 'observacao': 1, 'fonte': 1}
+    [data] 2002/03 Legia Varsóvia x Wisła Płock: '2002-05-11'->'2003-05-11'
+    [gols_mandante] 2002/03 Legia Varsóvia x Wisła Płock: '1'->'3'
+    [publico] 2002/03 Legia Varsóvia x Wisła Płock: ''->'8000'
+    [observacao] 2002/03 Legia Varsóvia x Wisła Płock: ''->'data e placar corrigidos: o ogol dá 1-0 em 2002-05-11 (antes do início da temporada); data e placar do 90minut (3-0 em 11/05/2003), que fecham as tabelas da Wikipédia (Legia 61-29, Wisła Płock 29-38)'
+    [fonte] 2002/03 Legia Varsóvia x Wisła Płock: 'ogol'->'ogol + 90minut'
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 2
+    2 jogos/dia: 1927-10-30 Warszawianka ['WarszawiankaxPogoń Lwów', 'WarszawiankaxTKS Toruń']
+    2 jogos/dia: 1928-10-21 Hasmonea Lwów ['Hasmonea LwówxTuryści Łódź', 'TKS ToruńxHasmonea Lwów']
+
+######## por-1
+arquivos mudados: gols.csv (19532->19532 linhas; -377 +377); cartoes.csv (30915->30915 linhas; -718 +718)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 20978, 'gols': 59542, 'datas_vazias': 0, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 19532}
+  totais agora: {'jogos': 20978, 'gols': 59542, 'datas_vazias': 0, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 19532}
+  jogo a jogo: {}
+  VARREDURA: 3 itens; clube com 2 jogos no mesmo dia: 1
+    jogador estranho (gols.csv): 'Nelson Verissimo 879 Porto 1-0 Maritimo [Jesus Pena' Alverca
+    jogador estranho (cartoes.csv): 'Cristian SuÃ¡rez' Olhanense
+    jogador estranho (cartoes.csv): 'Cristian SuÃ¡rez' Olhanense
+    2 jogos/dia: 1940-02-04 Académico do Porto ['Académico do PortoxSporting', 'PortoxAcadémico do Porto']
+
+######## sui-1
+arquivos mudados: edicoes.csv (127->127 linhas; -8 +8); partidas.csv (21965->21965 linhas; -29 +29); gols.csv (8232->8232 linhas; -3 +3); cartoes.csv (12960->12960 linhas; -24 +24)
+  edições com mudança por campo: {}
+  totais antes: {'jogos': 21965, 'gols': 76273, 'datas_vazias': 12, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 8232}
+  totais agora: {'jogos': 21965, 'gols': 76273, 'datas_vazias': 12, 'fora_janela': 0, 'impossivel': 0, 'gols_autor': 8232}
+  jogo a jogo: {'data': 27, 'observacao': 27}
+    [data] 1952/53 Basel x Bellinzona: '1953-05-10'->'1953-05-16'
+    [data] 1952/53 Basel x Fribourg: '1952-12-14'->'1952-12-21'
+    [data] 1952/53 Fribourg x Servette: '1953-05-10'->'1953-05-16'
+    [data] 1952/53 Grenchen x La Chaux-de-Fonds: '1952-12-14'->'1952-12-21'
+    [data] 1952/53 Lausanne-Sport x Chiasso: '1952-12-14'->'1952-12-21'
+    [data] 1952/53 Lausanne-Sport x FC Bern: '1953-05-10'->'1953-05-16'
+    [data] 1952/53 Locarno x Grasshopper: '1952-12-14'->'1952-12-21'
+    [data] 1952/53 Locarno x La Chaux-de-Fonds: '1953-05-10'->'1953-05-16'
+    [data] ... +19
+    [observacao] 1952/53 Basel x Bellinzona: ''->'data corrigida: o ogol (e o transfermarkt) dá 1953-05-10, o dia da rodada anterior; data do jogo pelo Basler Fussballarchiv (en.wikipedia, temporada do FC Basel)'
+    [observacao] 1952/53 Basel x Fribourg: ''->'data corrigida: o ogol (e o transfermarkt) dá 1952-12-14, o dia da rodada anterior; data do jogo pelo Basler Fussballarchiv (en.wikipedia, temporada do FC Basel)'
+    [observacao] 1952/53 Fribourg x Servette: ''->'data corrigida: o ogol (e o transfermarkt) dá 1953-05-10, o dia da rodada anterior; data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)'
+    [observacao] 1952/53 Grenchen x La Chaux-de-Fonds: ''->'data corrigida: o ogol (e o transfermarkt) dá 1952-12-14, o dia da rodada anterior; data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)'
+    [observacao] 1952/53 Lausanne-Sport x Chiasso: ''->'data corrigida: o ogol (e o transfermarkt) dá 1952-12-14, o dia da rodada anterior; data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)'
+    [observacao] 1952/53 Lausanne-Sport x FC Bern: ''->'data corrigida: o ogol (e o transfermarkt) dá 1953-05-10, o dia da rodada anterior; data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)'
+    [observacao] 1952/53 Locarno x Grasshopper: ''->'data corrigida: o ogol (e o transfermarkt) dá 1952-12-14, o dia da rodada anterior; data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)'
+    [observacao] 1952/53 Locarno x La Chaux-de-Fonds: ''->'data corrigida: o ogol (e o transfermarkt) dá 1953-05-10, o dia da rodada anterior; data provável: a do jogo do Basel na mesma rodada (Basler Fussballarchiv, en.wikipedia)'
+    [observacao] ... +19
+  VARREDURA: 0 itens; clube com 2 jogos no mesmo dia: 22
+    2 jogos/dia: 1901-02-24 FC Neuchâtel ['FC NeuchâtelxLa Chaux-de-Fonds', 'FC NeuchâtelxServette']
+    2 jogos/dia: 1901-02-24 Servette ['FC BernxServette', 'FC NeuchâtelxServette']
+    2 jogos/dia: 1901-03-17 Fire Flies Zürich ['Fire Flies ZürichxOld Boys Basel', 'Fire Flies ZürichxGrasshopper']
+    2 jogos/dia: 1901-03-17 Grasshopper ['Fire Flies ZürichxGrasshopper', 'GrasshopperxFortuna Basel']
+    2 jogos/dia: 1905-04-02 St. Gallen ['Anglo-American ZürichxSt. Gallen', 'ZürichxSt. Gallen']
+    2 jogos/dia: 1914-01-25 Baden ['BadenxAarau', 'BadenxYoung Fellows Juventus']
+    2 jogos/dia: 1914-04-26 Neuchâtel Xamax ['AarauxNeuchâtel Xamax', 'Young BoysxNeuchâtel Xamax']
+    2 jogos/dia: 1914-04-26 Young Boys ['Étoile-SportingxYoung Boys', 'Young BoysxNeuchâtel Xamax']
+    2 jogos/dia: 1919-06-22 Brühl St. Gallen ['Brühl St. GallenxNeumünster Zürich', 'Young Fellows JuventusxBrühl St. Gallen']
+    2 jogos/dia: 1919-11-23 Blue Stars Zürich ['Blue Stars ZürichxGrasshopper', 'GrasshopperxBlue Stars Zürich']
+    2 jogos/dia: 1919-11-23 Grasshopper ['Blue Stars ZürichxGrasshopper', 'GrasshopperxBlue Stars Zürich']
+    2 jogos/dia: 1923-12-09 Blue Stars Zürich ['Blue Stars ZürichxBrühl St. Gallen', 'Brühl St. GallenxBlue Stars Zürich']
+    2 jogos/dia: 1923-12-09 Brühl St. Gallen ['Blue Stars ZürichxBrühl St. Gallen', 'Brühl St. GallenxBlue Stars Zürich']
+    2 jogos/dia: 1929-04-07 Urania Genève ['Lausanne-SportxUrania Genève', 'Urania GenèvexBiel-Bienne']
+    2 jogos/dia: 1955-05-22 Bellinzona ['BellinzonaxFribourg', 'La Chaux-de-FondsxBellinzona']
+
+######## tur-1
+arquivos mudados: partidas.csv (20971->20971 linhas; -1 +1)
+  1927 (Şampiyonası): fora_janela 1->0
+  edições com mudança por campo: {'fora_janela': 1}
+  totais antes: {'jogos': 20971, 'gols': 54295, 'datas_vazias': 721, 'fora_janela': 10, 'impossivel': 0, 'gols_autor': 13890}
+  totais agora: {'jogos': 20971, 'gols': 54295, 'datas_vazias': 721, 'fora_janela': 9, 'impossivel': 0, 'gols_autor': 13890}
+  jogo a jogo: {'data': 1, 'observacao': 1}
+    [data] 1927 (Şampiyonası) Eskişehir Tayyare İdman Yurdu x Giresun Hilalspor: '1924-09-02'->'1927-09-02'
+    [observacao] 1927 (Şampiyonası) Eskişehir Tayyare İdman Yurdu x Giresun Hilalspor: ''->'o artigo da Wikipédia dá 2 September 1924, erro de digitação: o torneio foi de 2 a 10/09/1927 (a 1ª fase começa no mesmo dia)'
+  VARREDURA: 55 itens; clube com 2 jogos no mesmo dia: 0
+    jogador estranho (gols.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (gols.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (gols.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (gols.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (gols.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (gols.csv): 'Muammer Sar&#305;Kaya' İstanbulspor
+    jogador estranho (gols.csv): 'Muammer Sar&#305;Kaya' İstanbulspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): 'Mehmet Göktü&#287; Bakirba&#351;' Göztepe
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' BB Erzurumspor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Ankaragücü
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor
+    jogador estranho (cartoes.csv): '&#304;Brahim Akda&#287;' Kayserispor

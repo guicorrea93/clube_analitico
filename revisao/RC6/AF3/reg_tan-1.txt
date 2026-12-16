@@ -1,0 +1,267 @@
+######## tan-1: edições fd 62 / 773 62 / atual 62; jogos 5929 / 5929 / 5945
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1999: sem_data: 0 -> 0 -> 7; dia2: 8 -> 8 -> 0; anos: {'1999': 236} -> {'1999': 236} -> {'1999': 229}
+  2001: sem_data: 1 -> 1 -> 32; dia2: 29 -> 26 -> 3; autores: 2 -> 1 -> 0; anos: {'2001': 272} -> {'2001': 272} -> {'2001': 241}; [HOJE fora=0 dia2=3]
+  2002: jogos: 148 -> 148 -> 156; gols: 302 -> 300 -> 302; sem_data: 1 -> 1 -> 2; dia2: 1 -> 14 -> 2; autores: 1 -> 0 -> 0; anos: {'2002': 147} -> {'2002': 147} -> {'2002': 154}; [HOJE fora=0 dia2=2]
+  2003: jogos: 127 -> 127 -> 132; sem_data: 2 -> 0 -> 16; dia2: 11 -> 9 -> 1; autores: 4 -> 0 -> 0; anos: {'2003': 125} -> {'2003': 127} -> {'2003': 116}; [HOJE fora=0 dia2=1]
+  2004: sem_data: 5 -> 5 -> 12; dia2: 2 -> 3 -> 0; autores: 98 -> 97 -> 100; anos: {'2004': 160} -> {'2004': 160} -> {'2004': 153}
+  2005: sem_data: 0 -> 0 -> 10; dia2: 7 -> 6 -> 1; autores: 212 -> 209 -> 212; anos: {'2005': 195} -> {'2005': 195} -> {'2005': 185}; [HOJE fora=0 dia2=1]
+  2006: jogos: 161 -> 161 -> 164; sem_data: 0 -> 1 -> 4; autores: 4 -> 2 -> 2; anos: {'2006': 161} -> {'2006': 160} -> {'2006': 160}
+  2007: dia2: 2 -> 0 -> 0; autores: 80 -> 73 -> 80
+  2007/08: autores: 249 -> 253 -> 256
+  2008/09: autores: 128 -> 126 -> 133
+  2009/10: autores: 146 -> 146 -> 148
+  2021/22: dia2: 2 -> 0 -> 0
+  2022/23: dia2: 2 -> 0 -> 0
+  2023/24: dia2: 2 -> 0 -> 0
+  2024/25: dia2: 2 -> 0 -> 0
+  2025/26: dia2: 2 -> 0 -> 0
+  temporadas com mudança, por campo: {'sem_data': 7, 'dia2': 12, 'anos': 7, 'autores': 10, 'jogos': 3, 'gols': 1}
+== jogo a jogo 773deb0b -> atual: {'data': 88, 'obs': 67, 'gols_texto': 37, 'autores_todos_sairam': 2, 'jogo_novo': 16, 'placar': 1, 'autores_mudaram': 15}
+  -- data (88)
+    1999 Maji Maji x Tukuyu Stars r rsssf:tanz99:358: '1999-08-04' -> ''
+    1999 Milambo x Lipuli r rsssf:tanz99:432: '1999-09-18' -> ''
+    1999 Mtibwa Sugar x Arusha FC r rsssf:tanz99:430: '1999-09-18' -> ''
+    1999 Tanzania Prisons x Milambo r rsssf:tanz99:431: '1999-09-18' -> ''
+    1999 Toto Africans x Tukuyu Stars r rsssf:tanz99:433: '1999-09-18' -> ''
+    1999 Tukuyu Stars x Milambo r rsssf:tanz99:360: '1999-08-04' -> ''
+    1999 Young Africans x Kariakoo r rsssf:tanz99:359: '1999-08-04' -> ''
+    2001 Arusha FC x Coastal Union r rsssf:tanz01:471: '2001-07-04' -> ''
+    2001 Arusha FC x KJ44 Karume Rangers r rsssf:tanz01:326: '2001-05-07' -> ''
+    2001 CDA Dodoma x Pamba r9 rsssf:tanz01:212: '2001-03-28' -> ''
+    2001 CDA Dodoma x Tanzania Prisons r10 rsssf:tanz01:238: '2001-04-04' -> ''
+    2001 Coastal Union x KJ977 Meru Warriors r4 rsssf:tanz01:592: '2001-08-16' -> ''
+    2001 KJ44 Karume Rangers x Nazareth r rsssf:tanz01:309: '2001-04-28' -> ''
+    2001 KJ977 Meru Warriors x Bandari r1 rsssf:tanz01:571: '2001-08-04' -> ''
+    2001 KJ977 Meru Warriors x Reli Morogoro r10 rsssf:tanz01:242: '2001-04-04' -> ''
+    2001 Kariakoo x Kagera Stars r10 rsssf:tanz01:243: '2001-04-04' -> ''
+    2001 Maji Maji x Coastal Union r rsssf:tanz01:338: '2001-05-10' -> ''
+    2001 Milambo x Maji Maji r10 rsssf:tanz01:245: '2001-04-04' -> ''
+    2001 Milambo x Nazareth r10 rsssf:tanz01:246: '2001-04-04' -> ''
+    2001 Mji Mpwapwa x Arusha FC r9 rsssf:tanz01:220: '2001-03-25' -> ''
+    2001 Mji Mpwapwa x Bandari r7 rsssf:tanz01:183: '2001-03-17' -> ''
+    2001 Mji Mpwapwa x Maji Maji r rsssf:tanz01:310: '2001-04-28' -> ''
+    2001 Mji Mpwapwa x Nazareth r rsssf:tanz01:340: '2001-05-10' -> ''
+    2001 Mji Mpwapwa x Tukuyu Stars r rsssf:tanz01:339: '2001-05-10' -> ''
+    2001 Moro United x Kahama United r rsssf:tanz01:335: '2001-05-10' -> ''
+    2001 Moro United x Tanzania Prisons r rsssf:tanz01:470: '2001-07-04' -> ''
+    2001 Mtibwa Sugar x Milambo r rsssf:tanz01:308: '2001-04-28' -> ''
+    2001 Nazareth x Bandari r rsssf:tanz01:341: '2001-05-10' -> ''
+    2001 Pamba x KJ977 Meru Warriors r8 rsssf:tanz01:190: '2001-03-22' -> ''
+    2001 Reli Morogoro x Lipuli r10 rsssf:tanz01:239: '2001-04-04' -> ''
+    2001 Reli Morogoro x Pamba r rsssf:tanz01:334: '2001-05-10' -> ''
+    2001 Simba x Toto Africans r rsssf:tanz01:311: '2001-04-28' -> ''
+    2001 Singida United x CDA Dodoma r rsssf:tanz01:336: '2001-05-10' -> ''
+    2001 Singida United x Kariakoo r10 rsssf:tanz01:241: '2001-04-04' -> ''
+    2001 Singida United x Pamba r10 rsssf:tanz01:240: '2001-04-04' -> ''
+    2001 Tanzania Prisons x Singida United r8 rsssf:tanz01:191: '2001-03-22' -> ''
+    2001 Tukuyu Stars x KJ44 Karume Rangers r rsssf:tanz01:312: '2001-04-28' -> ''
+    2001 Young Africans x Kagera Stars r rsssf:tanz01:304: '2001-04-28' -> ''
+    2002 Coastal Union x Tukuyu Stars r3 rsssf:tanz02:120: '2002-05-11' -> '2002-05-04'
+    2002 JKT Tanzania x Pallsons r3 rsssf:tanz02:122: '2002-05-11' -> '2002-05-04'
+    2002 KJ44 Karume Rangers x Singida United r3 rsssf:tanz02:116: '2002-05-11' -> '2002-05-04'
+    2002 KJ977 Meru Warriors x Polisi Morogoro r1 rsssf:tanz02:74: '2002-05-19' -> '2002-04-27'
+    2002 Kahama United x Vijana r3 rsssf:tanz02:117: '2002-05-11' -> '2002-05-04'
+    2002 Kariakoo x Nazareth r3 rsssf:tanz02:113: '2002-05-11' -> '2002-05-04'
+    2002 Mmbanga x Mtibwa Sugar r3 rsssf:tanz02:118: '2002-05-11' -> '2002-05-04'
+    2002 Msimbazi Rovers x Coastal Union r1 rsssf:tanz02:86: '2002-05-19' -> '2002-04-27'
+    2002 Msimbazi Rovers x Moro United r3 rsssf:tanz02:121: '2002-05-11' -> '2002-05-04'
+    2002 Mtibwa Sugar x Kahama United r7 rsssf:tanz02:401: '2002-08-21' -> ''
+    2002 Mtibwa Sugar x Singida United r1 rsssf:tanz02:81: '2002-05-19' -> '2002-04-27'
+    2002 Nazareth x Mji Mpwapwa r1 rsssf:tanz02:77: '2002-05-19' -> '2002-04-27'
+    2002 Pallsons x Moro United r1 rsssf:tanz02:84: '2002-05-19' -> '2002-04-27'
+    2002 Tukuyu Stars x JKT Tanzania r1 rsssf:tanz02:85: '2002-05-19' -> '2002-04-27'
+    2002 Young Africans x Kariakoo r1 rsssf:tanz02:76: '2002-05-19' -> '2002-04-27'
+    2003 Arusha FC x Kahama United r5 rsssf:tanz03:335: '2003-09-13' -> ''
+    2003 Arusha FC x Twiga Sports r rsssf:tanz03:384: '2003-11-02' -> ''
+    2003 Kahama United x Mtibwa Sugar r rsssf:tanz03:378: '2003-11-02' -> ''
+    2003 Kahama United x Reli Morogoro r4 rsssf:tanz03:110: '2003-06-06' -> ''
+    2003 Kahama United x Twiga Sports r rsssf:tanz03:383: '2003-11-02' -> ''
+    2003 Maji Maji x Coastal Union r2 rsssf:tanz03:94: '2003-05-28' -> ''
+    2003 Mji Mpwapwa x Simba r rsssf:tanz03:182: '2003-07-10' -> ''
+    2003 Mtibwa Sugar x Nazareth r2 rsssf:tanz03:91: '2003-05-28' -> ''
+    2003 Mtibwa Sugar x Pallsons r rsssf:tanz03:387: '2003-11-02' -> ''
+    2003 Pallsons x Arusha FC r rsssf:tanz03:388: '2003-11-02' -> ''
+    2003 Pallsons x Tanzania Prisons r rsssf:tanz03:380: '2003-11-02' -> ''
+    2003 Pallsons x Twiga Sports r rsssf:tanz03:385: '2003-11-02' -> ''
+    2003 Tanzania Prisons x Arusha FC r rsssf:tanz03:382: '2003-11-02' -> ''
+    2003 Tanzania Prisons x Kahama United r rsssf:tanz03:379: '2003-11-02' -> ''
+    2003 Twiga Sports x Tanzania Prisons r rsssf:tanz03:381: '2003-11-02' -> ''
+    2004 Bandari x Reli Kigoma r7 rsssf:tanz04:213: '2004-05-12' -> ''
+    2004 Bandari x Transit Camp r5 rsssf:tanz04:172: '2004-05-05' -> ''
+    2004 KJ44 Karume Rangers x Transit Camp r7 rsssf:tanz04:215: '2004-05-12' -> ''
+    2004 Kahama United x Mji Mpwapwa r rsssf:tanz04:397: '2004-07-03' -> ''
+    2004 Transit Camp x Polisi Dodoma r rsssf:tanz04:395: '2004-07-03' -> ''
+    2004 Vijana x Tanzania Prisons r7 rsssf:tanz04:214: '2004-05-12' -> ''
+    2004 Vijana x Transit Camp r rsssf:tanz04:396: '2004-07-03' -> ''
+    2005 Ashanti United x Kagera Sugar r rsssf:tanz05:132: '2005-04-17' -> ''
+    2005 Ashanti United x Kahama United r rsssf:tanz05:136: '2005-04-17' -> ''
+    2005 Ashanti United x Mji Mpwapwa r rsssf:tanz05:133: '2005-04-17' -> ''
+    2005 Ashanti United x Mji Mpwapwa r rsssf:tanz05:446: '2005-09-17' -> ''
+    2005 Kagera Sugar x Kahama United r rsssf:tanz05:137: '2005-04-17' -> ''
+    2005 Kagera Sugar x Kahama United r rsssf:tanz05:303: '2005-07-20' -> ''
+    2005 Kagera Sugar x Maji Maji r rsssf:tanz05:130: '2005-04-17' -> ''
+    2005 Moro United x Kahama United r rsssf:tanz05:131: '2005-04-17' -> ''
+    2005 Tanzania Prisons x Ashanti United r rsssf:tanz05:134: '2005-04-17' -> ''
+    2005 Tanzania Prisons x Kagera Sugar r rsssf:tanz05:135: '2005-04-17' -> ''
+    2006 JKT Tanzania x Transit Camp r rsssf:tanz06:51: '2006-03-01' -> ''
+    2006 Simba x Kahama United r rsssf:tanz06:88: '2006-03-20' -> ''
+    2006 Twiga Sports x Simba r rsssf:tanz06:160: '2006-05-01' -> ''
+  -- obs (67)
+    1999 1999-09-11 Mtibwa Sugar x Simba: "decidido fora de campo; awarded 2-0; abandoned in 38' when 2 Simba" -> "decidido fora de campo; awarded 2-0; abandoned in 38' when 2 Simba players refused to leave after seeing red"
+    1999 1999-08-21 Simba x Pamba: "decidido fora de campo; awarded 2-0; abandoned in 26' after Pamba" -> "decidido fora de campo; awarded 2-0; abandoned in 26' after Pamba disputed a penalty given to Simba"
+    2001 2001-05-05 Bandari x Milambo: 'Milambo dns, awd 2-0' -> 'decidido fora de campo; Milambo dns, awd 2-0'
+    2001 2001-03-10 CDA Dodoma x Kagera Stars: "decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', four; o Kagera Stars foi excluído por nã" -> "decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; o Kagera Stars foi excluído por não comparecer a "
+    2001  CDA Dodoma x Tanzania Prisons: '' -> 'inferred, home/away unknown'
+    2001  Coastal Union x KJ977 Meru Warriors: '' -> 'home/away not known'
+    2001 2001-06-20 Coastal Union x Nazareth: 'Nazareth dns; awd 2-0' -> 'decidido fora de campo; Nazareth dns; awd 2-0'
+    2001  KJ44 Karume Rangers x Nazareth: '' -> 'inferred, home/away unknown'
+    2001  KJ977 Meru Warriors x Reli Morogoro: '' -> 'inferred, home/away unknown'
+    2001  Kariakoo x Kagera Stars: 'decidido fora de campo; jogo anulado; Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não ' -> 'decidido fora de campo; jogo anulado; inferred, home/away unknown; Kagera dns, awarded 2-0 - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos;'
+    2001  Maji Maji x Coastal Union: '' -> 'inferred'
+    2001 2001-05-27 Milambo x Arusha FC: 'also reported 1-4; Toto African claim' -> 'also reported 1-4; Toto African claim match was not played'
+    2001  Milambo x Maji Maji: '' -> 'inferred, home/away unknown'
+    2001  Milambo x Nazareth: '' -> 'inferred, home/away unknown'
+    2001  Mji Mpwapwa x Maji Maji: '' -> 'inferred, home/away unknown'
+    2001  Mji Mpwapwa x Nazareth: '' -> 'inferred'
+    2001  Mji Mpwapwa x Tukuyu Stars: '' -> 'inferred'
+    2001  Moro United x Kahama United: 'or vs CDA' -> 'inferred; or vs CDA'
+    2001 2001-03-10 Moro United x Reli Morogoro: 'jogo anulado (2-1); Kagera players sent off - annulled]' -> 'jogo anulado (2-1)'
+    2001  Mtibwa Sugar x Milambo: '' -> 'inferred, home/away unknown'
+    2001  Nazareth x Bandari: '' -> 'inferred'
+    2001  Reli Morogoro x Lipuli: '' -> 'inferred, home/away unknown'
+    2001  Reli Morogoro x Pamba: '' -> 'inferred'
+    2001  Simba x Toto Africans: '' -> 'inferred, home/away unknown'
+    2001  Singida United x CDA Dodoma: 'or vs KJ82 Rangers' -> 'inferred; or vs KJ82 Rangers'
+    2001  Singida United x Kariakoo: '' -> 'inferred, home/away unknown'
+    2001  Singida United x Pamba: '' -> 'inferred, home/away unknown'
+    2001  Tukuyu Stars x KJ44 Karume Rangers: '' -> 'inferred, home/away unknown'
+    2001  Young Africans x Kagera Stars: 'jogo anulado (5-1); annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos fo' -> 'jogo anulado (5-1); inferred, home/away unknown; annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados'
+    2002 2002-06-15 Bandari x Polisi Morogoro: "abd in 88' due to referee attack by" -> "decidido fora de campo; abd in 88' due to referee attack by Police players, awarded 2-0 to Bandari?"
+    2002 2002-05-11 KJ44 Karume Rangers x Kahama United: "abandoned at 2-1 in 89', apparently" -> "abandoned at 2-1 in 89', apparently score stood?"
+    2002 2002-06-07 KJ977 Meru Warriors x CDA Dodoma: 'W.O.: vitória do KJ977 Meru Warriors (a tabela conta a vitória sem gols); by 1 goal]  [bt' -> 'vitória do KJ977 Meru Warriors sem placar conhecido (a página diz só quem venceu); by 1 goal'
+    2002 2002-04-27 KJ977 Meru Warriors x Polisi Morogoro: 'W.O.: vitória do Polisi Morogoro (a tabela conta a vitória sem gols); by 1 goal]  [lt' -> 'vitória do Polisi Morogoro sem placar conhecido (a página diz só quem venceu); by 1 goal'
+    2002 2002-05-08 Mji Mpwapwa x Kariakoo: 'W.O.: vitória do Mji Mpwapwa (a tabela conta a vitória sem gols); by 1 goal]  [bt' -> 'vitória do Mji Mpwapwa sem placar conhecido (a página diz só quem venceu); by 1 goal'
+    2002 2002-05-08 Polisi Morogoro x Bandari: 'W.O.: vitória do Polisi Morogoro (a tabela conta a vitória sem gols); by 1 goal]  [bt' -> 'vitória do Polisi Morogoro sem placar conhecido (a página diz só quem venceu); by 1 goal'
+    2002 2002-05-11 Simba x Polisi Morogoro: 'W.O.: vitória do Simba (a tabela conta a vitória sem gols); May 25; by 1 goal]  [bt' -> 'vitória do Simba sem placar conhecido (a página diz só quem venceu); May 25; by 1 goal'
+    2003  Arusha FC x Twiga Sports: 'pontos para o Arusha FC (decisão fora de campo); placar em campo 2-0; decidido fora de campo; probably awarded' -> 'pontos para o Arusha FC (decisão fora de campo); placar em campo 2-0; decidido fora de campo; probably awarded 2-0'
+    2003  Pallsons x Twiga Sports: 'pontos para o Pallsons (decisão fora de campo); placar em campo 2-0; decidido fora de campo; probably awarded ' -> 'pontos para o Pallsons (decisão fora de campo); placar em campo 2-0; decidido fora de campo; probably awarded 2-0'
+    2003 2003-07-13 Young Africans x Pallsons: 'Pallsons dns as match moved from Arusha to' -> 'Pallsons dns as match moved from Arusha to Dodoma at short notice, replay Aug 2'
+    2004  Arusha FC x Vijana: '' -> 'inferred'
+    2004  Bandari x Reli Kigoma: 'jogo anulado (2-0); 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada' -> 'jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada'
+    2004  Bandari x Transit Camp: '' -> 'inferred'
+    2004  KJ44 Karume Rangers x Transit Camp: '' -> 'inferred'
+    2004 2004-05-30 Maji Maji x Vijana: "abandoned in 80' at 1-0 due to" -> "abandoned in 80' at 1-0 due to protest Vijana players; result stood?!"
+    2004  Polisi Dodoma x KJ44 Karume Rangers: '' -> 'inferred'
+    2004  Transit Camp x Maji Maji: '' -> 'inferred'
+    2004  Vijana x Tanzania Prisons: '' -> 'inferred'
+    2004  Young Africans x Bandari: '' -> 'inferred'
+    2005  Ashanti United x Kagera Sugar: '' -> 'home/away unclear; Apr/May'
+    2005  Ashanti United x Kahama United: '2-2?' -> 'home/away unclear; Apr/May; 2-2?'
+    2005  Ashanti United x Mji Mpwapwa: '' -> 'home/away unclear; Apr/May'
+    2005  Ashanti United x Mji Mpwapwa: '' -> 'inferred; home/away unclear'
+    2005  Kagera Sugar x Kahama United: '1-0?' -> 'home/away unclear; Apr/May; 1-0?'
+    2005  Kagera Sugar x Kahama United: 'W.O.: vitória do Kagera Sugar (a tabela conta a vitória sem gols); ?]  [bt' -> 'vitória do Kagera Sugar sem placar conhecido (a página diz só quem venceu); ?'
+    2005  Kagera Sugar x Maji Maji: '' -> 'home/away unclear; Apr/May'
+    2005  Moro United x Kahama United: '' -> 'home/away unclear; Apr/May'
+    2005  Tanzania Prisons x Ashanti United: '0-0?' -> 'home/away unclear; Apr/May; 0-0?'
+    2005  Tanzania Prisons x Kagera Sugar: '1-1?' -> 'home/away unclear; Apr/May; 1-1?'
+    2006 2006-03-15 JKT Tanzania x Kahama United: 'W.O.: vitória do JKT Tanzania (a tabela conta a vitória sem gols); inferred]  [bt' -> 'vitória do JKT Tanzania sem placar conhecido (a página diz só quem venceu); inferred'
+    2007 2007-04-21 Simba x Ashanti United: "decidido fora de campo; awarded 0-2; abandoned in 42'" -> "decidido fora de campo; awarded 0-2; abandoned in 42' after crowd trouble"
+    2007/08 2008-01-27 Simba x Coastal Union: 'decidido fora de campo; awarded 0-2; originally 2-1, Nico Nyagawa 26, Musa Hassam 49;           Simba fielded ' -> 'decidido fora de campo; awarded 0-2; originally 2-1, Simba fielded suspended Uhuru Selemani 37]                         players'
+    2008/09 2009-04-11 Polisi Dodoma x Young Africans: "abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 70'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 70' due to rain"
+    2008/09 2009-03-24 Tanzania Prisons x Kagera Sugar: "abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 30' due" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 30' due to waterlogged pitch"
+    2015/16 2016-02-20 JKT Mgambo x Tanzania Prisons: 'suspended player]' -> ''
+    2015/16 2016-02-20 Mbeya City x Azam: 'decidido fora de campo; awarded 3-0; originally 0-3, Azam fielded' -> 'decidido fora de campo; awarded 3-0; originally 0-3, Azam fielded suspended player'
+    2019/20 2020-02-11 Biashara United x Mbao: 'ambulance]' -> ''
+    2019/20 2020-02-11 Ruvu Shooting x Tanzania Prisons: 'decidido fora de campo; awarded 0-3; Ruvu failed to provide' -> 'decidido fora de campo; awarded 0-3; Ruvu failed to provide ambulance'
+  -- gols_texto (37)
+    1999 Pamba x Maji Maji: 'dates unknown' -> ''
+    1999 Young Africans x Mtibwa Sugar: 'dates unknown' -> ''
+    2001 KJ44 Karume Rangers x Coastal Union: 'inferred' -> ''
+    2001 KJ44 Karume Rangers x Toto Africans: 'later' -> ''
+    2001 Kahama United x KJ977 Meru Warriors: 'date unknown' -> ''
+    2001 Kahama United x Lipuli: 'date unknown' -> ''
+    2001 Reli Morogoro x Kagera Stars: 'May ?' -> ''
+    2001 Singida United x Lipuli: 'Jul ?' -> ''
+    2001 Tanzania Prisons x Young Africans: 'date unknown; home/away not known' -> ''
+    2001 Young Africans x Mtibwa Sugar: 'date unknown' -> ''
+    2002 Tanzania Prisons x Reli Morogoro: 'date?' -> ''
+    2003 Polisi Mara x Twiga Sports: 'Jul ?' -> ''
+    2003 Simba x Young Africans: 'dates unknown' -> ''
+    2003 Tanzania Prisons x JKT Tanzania: 'date?' -> ''
+    2003 Twiga Sports x Pallsons: 'date?' -> ''
+    2004 Arusha FC x Reli Kigoma: 'date unknown; inferred' -> ''
+    2004 Maji Maji x Polisi Dodoma: 'dates?' -> ''
+    2004 Maji Maji x Vijana: 'Stephen Mapunda 75]              protest Vijana players; result stood?!' -> ''
+    2004 Mtibwa Sugar x Kahama United: 'date? (Jul 17?)' -> ''
+    2004 Polisi Dodoma x Arusha FC: 'date unknown; inferred' -> ''
+    2004 Twiga Sports x Simba: '?; Mashaka Ayub 15, Boniface Pawasa 88pen' -> ''
+    2005 JKT Tanzania x Twiga Sports: 'Gerald Mwanjela 22, John Mrindoko 76 date?' -> ''
+    2005 Young Africans x Ashanti United: 'Gulla Joshua 2, 28, Deo Lucas 7; Adam Popa 66 inferred results Oct 20-22' -> ''
+    2006 Kagera Sugar x JKT Tanzania: 'date?' -> ''
+    2006 Kagera Sugar x Polisi Dodoma: 'date ?' -> ''
+    2006 Polisi Morogoro x Ashanti United: 'date?' -> ''
+    2007 Mtibwa Sugar x Young Africans: 'Abdallah Juma 37, Salum Sued 90+; Thomas Morris 23, 27pen, Mrisho Ngasa ~90' -> ''
+    2007 Young Africans x Simba: 'Said Maulid 56; Moses Odhiambo 2pen penalties:' -> ''
+    2007/08 Manyema Rangers x Young Africans: 'Bakari Mahadhi 56; Mourice Sunguti 24,     due to waterlogged pitch' -> 'Bakari Mahadhi 56; Mourice Sunguti 24'
+    2007/08 Simba x Coastal Union: '' -> 'Nico Nyagawa 26, Musa Hassam 49;'
+    2007/08 Toto Africans x Ashanti United: '?;  Hadji Dudu 7, 36, Adam Kingwande 39' -> ''
+    2008/09 Azam x Young Africans: '?; Boniface Ambani 11, 15, Castory Mumbala 88' -> ''
+    2008/09 Moro United x Azam: 'Kudra Omar 48, Faustine Lukoo 87; Jamal Mnyate 36, Ibrahim Mwaipopo ~40' -> ''
+    2008/09 Polisi Dodoma x Young Africans: 'Vincent Barnabas 70]                      due to rain' -> 'Vincent Barnabas 70'
+    2008/09 Tanzania Prisons x Kagera Sugar: 'Shaaban Mtupa 5; Haruna Hassan 23]        to waterlogged pitch' -> 'Shaaban Mtupa 5; Haruna Hassan 23'
+    2009/10 Mtibwa Sugar x Young Africans: '?; Nurdin Bakari 55, Mrisho Ngasa 57' -> ''
+    2016/17 Tanzania Prisons x Mbeya City: 'date?' -> ''
+  -- autores_todos_sairam (2)
+    2001 2001-03-25 KJ44 Karume Rangers 0-1 Maji Maji: saíram ['date unknown'] | gols_texto ''
+    2005 2005-09-17 Transit Camp 2-1 Twiga Sports: saíram ['dates unknown', 'inferred', 'home/away unclear'] | gols_texto ''
+  -- jogo_novo (16)
+    2002 2002-05-19 Bandari - CDA Dodoma (emp) rsssf:tanz02:73
+    2002 2002-06-01 CDA Dodoma - Simba (emp) rsssf:tanz02:162
+    2002 2002-05-11 Coastal Union - JKT Tanzania (emp) rsssf:tanz02:157
+    2002 2002-06-01 Coastal Union - Msimbazi Rovers (emp) rsssf:tanz02:174
+    2002 2002-06-01 KJ977 Meru Warriors - Bandari (emp) rsssf:tanz02:164
+    2002 2002-05-11 Mji Mpwapwa - Reli Morogoro (emp) rsssf:tanz02:112
+    2002 2002-05-17 Pallsons - Coastal Union (emp) rsssf:tanz02:140
+    2002 2002-08-26 Simba - Moro United (emp) rsssf:tanz02:403
+    2003  Arusha FC - Mtibwa Sugar (emp) rsssf:tanz03:386
+    2003 2003-06-14 Mji Mpwapwa - Maji Maji (emp) rsssf:tanz03:121
+    2003 2003-05-24 Mmbanga - Reli Morogoro (emp) rsssf:tanz03:70
+    2003 2003-05-28 Tanzania Prisons - Kahama United (emp) rsssf:tanz03:82
+    2003 2003-06-06 Vijana - KJ977 Meru Warriors (emp) rsssf:tanz03:106
+    2006 2006-03-01 Kahama United - Ashanti United (emp) rsssf:tanz06:47
+    2006 2006-06-21 Moro United - Kagera Sugar (emp) rsssf:tanz06:205
+    2006 2006-11-14 Young Africans - Kagera Sugar (emp) rsssf:tanz06:378
+  -- placar (1)
+    2002 2002-06-15 Bandari x Polisi Morogoro: - 'awd' -> 2-0 'awd'
+  -- autores_mudaram (15)
+    2004 2004-05-30 Maji Maji 1-0 Vijana: saíram [] entraram [('Stephen Mapunda', '75')]
+    2004 2004-07-18 Twiga Sports 1-2 Simba: saíram [] entraram [('Boniface Pawasa', '88'), ('Mashaka Ayub', '15')]
+    2005 2005-07-20 JKT Tanzania 2-0 Twiga Sports: saíram [] entraram [('Gerald Mwanjela', '22'), ('John Mrindoko', '76')]
+    2005 2005-10-19 Young Africans 3-1 Ashanti United: saíram [] entraram [('Adam Popa', '66'), ('Deo Lucas', '7'), ('Gulla Joshua', '2'), ('Gulla Joshua', '28')]
+    2007 2007-06-23 Mtibwa Sugar 2-3 Young Africans: saíram [] entraram [('Abdallah Juma', '37'), ('Salum Sued', '90'), ('Mrisho Ngasa', '90'), ('Thomas Morris', '23'), ('Thomas Morris', '27')]
+    2007 2007-07-08 Young Africans 1-1 Simba: saíram [] entraram [('Moses Odhiambo', '2'), ('Said Maulid', '56')]
+    2007/08 2008-04-20 Toto Africans 1-3 Ashanti United: saíram [] entraram [('Adam Kingwande', '39'), ('Hadji Dudu', '36'), ('Hadji Dudu', '7')]
+    2008/09 2008-10-15 Azam 1-3 Young Africans: saíram [] entraram [('Boniface Ambani', '11'), ('Boniface Ambani', '15'), ('Castory Mumbala', '88')]
+    2008/09 2009-01-12 Moro United 2-2 Azam: saíram [] entraram [('Ibrahim Mwaipopo', '40'), ('Jamal Mnyate', '36'), ('Faustine Lukoo', '87'), ('Kudra Omar', '48')]
+    2009/10 2010-02-24 African Lyon 1-1 Simba: saíram [('Musa Hassan "Mgosi', '81')] entraram [('Musa Hassan "Mgosi"', '81')]
+    2009/10 2009-09-19 Mtibwa Sugar 1-2 Young Africans: saíram [] entraram [('Mrisho Ngasa', '57'), ('Nurdin Bakari', '55')]
+    2009/10 2010-01-17 Simba 2-0 Maji Maji: saíram [('Musa Hassan "Mgosi', '39'), ('Musa Hassan "Mgosi', '72')] entraram [('Musa Hassan "Mgosi"', '39'), ('Musa Hassan "Mgosi"', '72')]
+    2009/10 2010-02-09 Simba 2-0 Manyema Rangers: saíram [('Musa Hassan "Mgosi', '71')] entraram [('Musa Hassan "Mgosi"', '71')]
+    2009/10 2010-01-23 Simba 3-1 Tanzania Prisons: saíram [('Musa Hassan "Mgosi', '3'), ('Musa Hassan "Mgosi', '57')] entraram [('Musa Hassan "Mgosi"', '3'), ('Musa Hassan "Mgosi"', '57')]
+    2009/10 2010-01-31 Toto Africans 0-2 Simba: saíram [('Musa Hassan "Mgosi', '50')] entraram [('Musa Hassan "Mgosi"', '50')]
+== autores (linhas do gols.csv): fd 1299 / 773 1282 / atual 1306
+== autores suspeitos de lixo: 773 5 / atual 1 (a mais no atual: 0); aspa sem par: 773 7 / atual 0
+    ATUAL Twiga Sports: 'tba'
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    jogo repetido: ('2001', '2001-05-04', 'Mtibwa Sugar', 'Nazareth') x2
+    2 jogos no mesmo dia: 2001 2001-05-04 Mtibwa Sugar: Mtibwa Sugar 3-1 Nazareth (Primeira fase r5 ) | Mtibwa Sugar 3-1 Nazareth (Primeira fase r )
+    2 jogos no mesmo dia: 2001 2001-05-04 Nazareth: Mtibwa Sugar 3-1 Nazareth (Primeira fase r5 ) | Mtibwa Sugar 3-1 Nazareth (Primeira fase r )
+    2 jogos no mesmo dia: 2001 2001-06-16 Arusha FC: Maji Maji 0-2 Arusha FC (Primeira fase r awd) | Nazareth 2-1 Arusha FC (Primeira fase r )
+    2 jogos no mesmo dia: 2002 2002-05-08 Bandari: Simba 1-1 Bandari (Primeira fase r3 ) | Polisi Morogoro - Bandari (Primeira fase r4 wo)
+    2 jogos no mesmo dia: 2002 2002-05-11 Reli Morogoro: Mji Mpwapwa - Reli Morogoro (Primeira fase r3 emp) | Nazareth 0-3 Reli Morogoro (Primeira fase r5 )
+    2 jogos no mesmo dia: 2003 2003-06-25 Young Africans: KJ977 Meru Warriors 0-2 Young Africans (Primeira fase r ) | Pallsons 0-3 Young Africans (Primeira fase r )
+    2 jogos no mesmo dia: 2005 2005-10-19 Ashanti United: Young Africans 3-1 Ashanti United (Fase única r ) | Tanzania Prisons 1-1 Ashanti United (Fase única r )
+    total clube com 2 jogos no mesmo dia: 7

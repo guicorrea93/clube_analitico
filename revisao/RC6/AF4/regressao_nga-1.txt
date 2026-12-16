@@ -1,0 +1,58 @@
+######## nga-1: edições 55 -> 55; jogos 8905 -> 8906; clubes 82 -> 82
+  1998: jogos: 115 -> 116
+  2001: jogos: 251 -> 249; gols: 488 -> 483; cla: 17 -> 16; sem_data: 0 -> 3; num_clubes: '17' -> '16'
+  2002: jogos: 272 -> 274; gols: 533 -> 535; sem_data: 0 -> 8
+  2004: sem_data: 0 -> 1; autores: 57 -> 62
+  2005: sem_data: 0 -> 1
+  2007/08: sem_data: 0 -> 1
+  edições com mudança por campo: {'jogos': 3, 'gols': 2, 'cla': 1, 'sem_data': 5, 'num_clubes': 1, 'autores': 1}
+  clubes sumidos: []
+  clubes novos: []
+  linhas de classificação que mudaram: 4 (lista no detalhe)
+  pares com nº de jogos diferente: 7; mando trocado: 0; placar diferente: 2; data diferente: 22
+    nº jogos do par 1998 ['Julius Berger', 'NITEL Vasco']: 0 -> 1
+    nº jogos do par 2001 ['Bendel United', 'Jasper United']: 1 -> 0
+    nº jogos do par 2001 ['Bendel United', 'Plateau United']: 1 -> 0
+    nº jogos do par 2001 ['El-Kanemi Warriors', 'Plateau United']: 2 -> 3
+    nº jogos do par 2001 ['Jasper United', 'Plateau United']: 3 -> 2
+    nº jogos do par 2002 ['Jigawa Golden Stars', 'Kano Pillars']: 1 -> 2
+    nº jogos do par 2002 ['Kano Pillars', 'Nigerian Ports Authority']: 1 -> 2
+    placar/mando 2002 ['Enyimba', 'Nigerian Ports Authority']: [('Nigerian Ports Authority', '3', '0', 'awd')] -> [('Nigerian Ports Authority', '1', '1', '')]
+    placar/mando 2002 ['Gombe United', 'Sharks']: [('Sharks', '', '', 'awd')] -> [('Sharks', '3', '0', 'awd')]
+  pares com data que existia e sumiu: 11
+    2001 ['El-Kanemi Warriors', 'Enugu Rangers']: ['2001-05-01', '2001-12-23'] -> ['2001-12-23'] | obs: ['inferred']
+    2001 ['Julius Berger', 'Nigerian Ports Authority']: ['2001-04-18', '2001-12-16'] -> ['2001-12-16'] | obs: ['vitória do Nigerian Ports Authority sem placar conhecido (a página diz só quem venceu)']
+    2002 ['El-Kanemi Warriors', 'Plateau United']: ['2002-07-30'] -> [] | obs: ['vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu); inferred']
+    2002 ['El-Kanemi Warriors', 'Wikki Tourists']: ['2002-03-09', '2002-07-28'] -> ['2002-03-09'] | obs: ['vitória do El-Kanemi Warriors sem placar conhecido (a página diz só quem venceu); inferred']
+    2002 ['Enyimba', 'Julius Berger']: ['2002-03-16', '2002-07-31'] -> ['2002-03-16'] | obs: ['vitória do Enyimba sem placar conhecido (a página diz só quem venceu)']
+    2002 ['Ifeanyi Ubah', 'Julius Berger']: ['2002-03-13', '2002-07-30'] -> ['2002-07-30'] | obs: ['']
+    2002 ['Julius Berger', 'Plateau United']: ['2002-07-03'] -> [] | obs: ['vitória do Julius Berger sem placar conhecido (a página diz só quem venceu)']
+    2002 ['Sharks', 'Wikki Tourists']: ['2002-02-16', '2002-07-14'] -> ['2002-02-16'] | obs: ['vitória do Wikki Tourists sem placar conhecido (a página diz só quem venceu)']
+    2004 ['Julius Berger', 'Kano Pillars']: ['2004-05-01', '2004-06-23'] -> ['2004-05-01'] | obs: ['decidido fora de campo; awarded 0-3']
+    2005 ['Bendel Insurance', 'Dolphin']: ['2005-02-23', '2005-09-28'] -> ['2005-02-23'] | obs: ['']
+    2007/08 ['Kano Pillars', 'Kwara United']: ['2008-01-09', '2008-04-26'] -> ['2008-04-26'] | obs: ['postponed due to death Kwara coach Kafaru Alabi']
+  jogos com data mudada: 16 em 4 edições (lista no detalhe)
+    contagem no pacote de 773deb0b: {'repetido': 2, 'mesmo dia': 19, 'fora da janela': 4}
+  -- varreduras no pacote atual (nga-1)
+    contagem: {'repetido': 1, 'mesmo dia': 14, 'fora da janela': 4}
+  -- linhas de varredura NOVAS (não estavam em 773deb0b): 0
+    jogo repetido: ('1999', '1999-03-17', 'Gombe United', 'Julius Berger') x2
+    excluído/anulado: 2016 20º Giwa J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Giwa FC expulso por não comparecer a três jogos; todos os seus resultados anulados'
+    data fora da janela: 2010/11 2011-10-23 Gombe United x Niger Tornadoes (Fase única)
+    data fora da janela: 2010/11 2011-11-02 Crown x Sharks (Fase única)
+    data fora da janela: 2010/11 2011-11-09 Crown x Plateau United (Fase única)
+    data fora da janela: 2010/11 2011-11-13 Gombe United x Kaduna United (Fase única)
+    2 jogos no mesmo dia: 1998 1998-04-04 Bendel Insurance: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Plateau United 2-1 Bendel Insurance (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-04-04 Enugu Rangers: Bendel Insurance 2-2 Enugu Rangers (Fase única 12) | Enugu Rangers 2-1 El-Kanemi Warriors (Fase única 12)
+    2 jogos no mesmo dia: 1998 1998-05-02 Heartland: Heartland 2-1 Sharks (Fase única 16) | BCC Lions 1-1 Heartland (Fase única 16)
+    2 jogos no mesmo dia: 1999 1999-03-17 Gombe United: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 1999 1999-03-17 Julius Berger: Gombe United - Julius Berger (Primeira fase 14) | Gombe United 1-2 Julius Berger (Primeira fase 14)
+    2 jogos no mesmo dia: 2005 2005-02-13 El-Kanemi Warriors: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Gombe United: Gombe United 2-1 Wikki Tourists (Fase única 1) | Gombe United 1-0 El-Kanemi Warriors (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Ifeanyi Ubah: Ifeanyi Ubah 1-1 Enugu Rangers (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Lobi Stars: Lobi Stars 3-0 El-Kanemi Warriors (Fase única 1) | Ifeanyi Ubah 2-2 Lobi Stars (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Nasarawa United: Shooting Stars 3-1 Nasarawa United (Fase única 1) | Nasarawa United 2-0 Gateway (Fase única 5)
+    2 jogos no mesmo dia: 2005 2005-02-13 Zamfara United: Zamfara United 1-0 Sharks (Fase única 1) | Zamfara United 0-0 Bendel Insurance (Fase única 5)
+    2 jogos no mesmo dia: 2009/10 2010-03-13 Heartland: Heartland 2-0 Warri Wolves (Fase única 22) | Gateway 0-0 Heartland (Fase única 23)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Crown: Dolphin 2-0 Crown (Fase única 29) | Enugu Rangers 2-1 Crown (Fase única 37)
+    2 jogos no mesmo dia: 2010/11 2011-07-31 Dolphin: Dolphin 2-0 Crown (Fase única 29) | ABS 0-1 Dolphin (Fase única 37)

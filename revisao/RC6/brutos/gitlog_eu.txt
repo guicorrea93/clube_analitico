@@ -1,0 +1,172 @@
+=== 887d7250 2026-12-16 Coleta Europa: parecer da revisão de 10/12, parte 3 (ritmo normal)
+- RC5-042 (sem campeão, sem vice), RC5-095 (Calciopoli), BEL1-006 (punições da ficha pela observação da edição).
+- pol-1: RC5-037 (Legia x Wisła Płock pelo 90minut) e RC5-038 (textos); nor-1 RC5-039 (0-0 awd).
+- gdr-1 RC5-043 (cabeçalhos de rodada), ita-1 RC4-007 ({{TA|...}} no calendário: datas e 17 jogos).
+- Nomes: RC5-044 (cp1252, apóstrofos, ponto e espaço na grafia única) e RC5-045 (por-1, ESPN).
+- sui-1 SUI1-004 (datas das rodadas pelo arquivo do Basel); den-1 RC5-036 (datas em dúvida vazias).
+- Ids e abertos no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-europa/documentacao/README.md        |   10 +-
+ coleta/comum-europa/documentacao/aut-1.md         |  138 +-
+ coleta/comum-europa/documentacao/bel-1.md         |    3 +-
+ coleta/comum-europa/documentacao/cro-1.md         |   38 -
+ coleta/comum-europa/documentacao/cyp-1.md         |    2 +-
+ coleta/comum-europa/documentacao/den-1.md         |   36 +-
+ coleta/comum-europa/documentacao/gdr-1.md         |    4 +-
+ coleta/comum-europa/documentacao/gre-1.md         |   18 +-
+ coleta/comum-europa/documentacao/hun-1.md         |   50 -
+ coleta/comum-europa/documentacao/ita-1.md         |   22 +-
+ coleta/comum-europa/documentacao/ned-1.md         |    1 -
+ coleta/comum-europa/documentacao/nor-1.md         |   13 +-
+ coleta/comum-europa/documentacao/pol-1.md         |  126 +-
+ coleta/comum-europa/documentacao/por-1.md         |    1 +
+ coleta/comum-europa/documentacao/sui-1.md         |  170 --
+ coleta/comum-europa/documentacao/tur-1.md         |    7 -
+ coleta/comum-europa/documentar.py                 |   23 +-
+ coleta/comum-europa/nomes_jogadores.py            |   52 +-
+ coleta/den-1/importar.py                          |   17 +
+ coleta/fra-1/importar.py                          |    3 +-
+ coleta/gdr-1/rsssf_gdr.py                         |   12 +-
+ coleta/ita-1/importar.py                          |   12 +-
+ coleta/ita-1/wiki_antigo.py                       |    2 +
+ coleta/ned-1/importar.py                          |    3 +-
+ coleta/nor-1/importar.py                          |   10 +-
+ coleta/pol-1/importar.py                          |   16 +-
+ coleta/sui-1/importar.py                          |   18 +-
+ data/coleta/den-1/pacote/cartoes.csv              |    4 +-
+ data/coleta/den-1/pacote/conferencia.csv          |    2 +-
+ data/coleta/den-1/pacote/edicoes.csv              |   16 +-
+ data/coleta/den-1/pacote/gols.csv                 |   33 +-
+ data/coleta/den-1/pacote/partidas.csv             |   40 +-
+ data/coleta/fra-1/pacote/cartoes.csv              |   46 +-
+ data/coleta/fra-1/pacote/edicoes.csv              |    2 +-
+ data/coleta/fra-1/pacote/gols.csv                 |   18 +-
+ data/coleta/gdr-1/pacote/classificacao_rodada.csv |  191 ++-
+ data/coleta/gdr-1/pacote/partidas.csv             |   74 +-
+ data/coleta/ger-1/pacote/cartoes.csv              |  160 +-
+ data/coleta/ger-1/pacote/gols.csv                 |  130 +-
+ data/coleta/ita-1/pacote/classificacao_final.csv  |   34 +-
+ data/coleta/ita-1/pacote/conferencia.csv          |    8 +-
+ data/coleta/ita-1/pacote/edicoes.csv              |    8 +-
+ data/coleta/ita-1/pacote/fases.csv                |   15 +-
+ data/coleta/ita-1/pacote/gols.csv                 |    8 +-
+ data/coleta/ita-1/pacote/partidas.csv             | 1806 +++++++++++----------
+ data/coleta/ned-1/pacote/edicoes.csv              |    2 +-
+ data/coleta/nor-1/pacote/conferencia.csv          |    4 +-
+ data/coleta/nor-1/pacote/gols.csv                 |    4 +
+ data/coleta/nor-1/pacote/partidas.csv             |    2 +-
+ data/coleta/pol-1/pacote/classificacao_final.csv  |    4 +-
+ data/coleta/pol-1/pacote/classificacao_rodada.csv |   24 +-
+ data/coleta/pol-1/pacote/conferencia.csv          |    2 +-
+ data/coleta/pol-1/pacote/edicoes.csv              |   54 +-
+ data/coleta/pol-1/pacote/partidas.csv             |  400 ++---
+ data/coleta/por-1/pacote/cartoes.csv              | 1436 ++++++++--------
+ data/coleta/por-1/pacote/gols.csv                 |  754 ++++-----
+ data/coleta/sui-1/pacote/cartoes.csv              |   48 +-
+ data/coleta/sui-1/pacote/gols.csv                 |    6 +-
+ data/coleta/sui-1/pacote/partidas.csv             |   58 +-
+ docs/coleta/pedidos-europa.md                     |   52 +
+ 60 files changed, 2974 insertions(+), 3278 deletions(-)
+=== 908f4d62 2026-12-15 Coleta Europa: parecer da revisão de 10/12, parte 2 (hun-1, HUN1-001 a HUN1-022)
+- Fases: 1945/46 e 2000/01 pela tabela da última fase (D-74); grupo de rebaixamento de 2001/02 a 2003/04;
+  fase nacional da era amadora fora dos números da liga (D-72).
+- Rebaixados com o motivo (NAO_REBAIXADOS, 14 casos; D-73); 1943/44 e 1955 pelo magyarfutball.
+- Identidade: VII. Kerületi SC, Zuglói SE e SZEOL (D-71); 1999/00 Gázszer e Szeged LC (D-70).
+- Jogos: clubes trocados na matriz, mando invertido no ogol, datas, placares e rodadas pela 3ª fonte;
+  confrontos de colocação de 1970.
+- Pontos: punições da RSSSF e do magyarfutball, pênaltis de 1988/89, bônus; artilheiros.
+- Regras novas no COMECE-AQUI; ids no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-europa/COMECE-AQUI.md                |   15 +
+ coleta/comum-europa/clubes_hun.py                 |    9 +-
+ coleta/comum-europa/documentacao/README.md        |   17 +-
+ coleta/comum-europa/documentacao/hun-1.md         |  154 +-
+ coleta/comum-europa/documentar.py                 |   30 +-
+ coleta/hun-1/importar.py                          |  459 ++++-
+ data/coleta/hun-1/pacote/artilheiros.csv          |   24 +-
+ data/coleta/hun-1/pacote/classificacao_final.csv  |  404 +++--
+ data/coleta/hun-1/pacote/classificacao_rodada.csv |  358 ++--
+ data/coleta/hun-1/pacote/clubes.csv               |   23 +-
+ data/coleta/hun-1/pacote/conferencia.csv          |  232 +--
+ data/coleta/hun-1/pacote/edicoes.csv              |   42 +-
+ data/coleta/hun-1/pacote/fases.csv                |   13 +-
+ data/coleta/hun-1/pacote/partidas.csv             | 1897 +++++++++++----------
+ data/coleta/hun-1/pacote/tabelas_publicadas.csv   |   34 +-
+ docs/coleta/pedidos-europa.md                     |   79 +
+ 16 files changed, 2184 insertions(+), 1606 deletions(-)
+=== 4a792a2e 2026-12-15 Coleta Europa: recado do agente 1 de 15/12 (SUI1-009, ES-013, AUT1-008)
+- sui-1: os pontos de partida do grupo final (1995/96 a 2002/03) saem das "punições" da observação.
+- esp-1 e aut-1: nomes de época (D-03) como "epoca:" no nomes_fonte do clubes.csv.
+- Relatórios, documentação e seção no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/aut-1/importar.py                  |  20 +++-
+ coleta/comum-europa/documentacao/sui-1.md |  16 +--
+ coleta/esp-1/importar.py                  |  19 ++-
+ coleta/sui-1/importar.py                  |   7 +-
+ data/coleta/aut-1/pacote/cartoes.csv      | 102 ++++++++--------
+ data/coleta/aut-1/pacote/clubes.csv       |   8 +-
+ data/coleta/aut-1/pacote/gols.csv         | 118 +++++++++---------
+ data/coleta/esp-1/pacote/cartoes.csv      |  92 +++++++-------
+ data/coleta/esp-1/pacote/clubes.csv       |  12 +-
+ data/coleta/esp-1/pacote/edicoes.csv      | 192 +++++++++++++++---------------
+ data/coleta/esp-1/pacote/gols.csv         |  26 ++--
+ data/coleta/sui-1/pacote/edicoes.csv      |  16 +--
+ docs/coleta/pedidos-europa.md             |  25 ++++
+ 13 files changed, 358 insertions(+), 295 deletions(-)
+=== 0802fdcb 2026-12-15 Coleta Europa: parecer da revisão de 10/12, parte 1 (RC5-040, RC5-041, RC5-046)
+- RC5-041: data da RSSSF do cze-1 só com o nome do mês e uma data que existe (20 datas impossíveis e 14 falsas).
+- RC5-046: testar_carga.py da Europa trava data de ano 0000, inexistente ou fora da temporada; tur-1 1927 corrigido
+  (erro de digitação da Wikipédia, 1924 -> 1927).
+- RC5-040: ajustes só da RSSSF exigem 2ª fonte (gre-1, tur-1, bel-1); os 8 do gre-1 antigo confirmados na Wikipédia
+  grega como derrotas por W.O., com o motivo na observação.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/bel-1/importar.py                         |   13 +-
+ coleta/comum-europa/documentacao/README.md       |    2 +-
+ coleta/comum-europa/documentacao/cze-1.md        |    6 +-
+ coleta/comum-europa/documentacao/gre-1.md        |   10 +-
+ coleta/comum-europa/testar_carga.py              |   42 +-
+ coleta/cze-1/rsssf_cze.py                        |   31 +-
+ coleta/gre-1/antigo.py                           |   46 +-
+ coleta/gre-1/importar.py                         |   13 +-
+ coleta/tur-1/antigo.py                           |    9 +
+ coleta/tur-1/importar.py                         |   13 +-
+ data/coleta/cze-1/pacote/conferencia.csv         |   10 +-
+ data/coleta/cze-1/pacote/gols.csv                | 2396 ++++++++++++----------
+ data/coleta/cze-1/pacote/partidas.csv            |  972 ++++-----
+ data/coleta/gre-1/pacote/classificacao_final.csv |   16 +-
+ data/coleta/gre-1/pacote/edicoes.csv             |   10 +-
+ data/coleta/tur-1/pacote/partidas.csv            |    2 +-
+ docs/coleta/pedidos-europa.md                    |   23 +
+ 17 files changed, 1946 insertions(+), 1668 deletions(-)
+=== 7d7f3b5f 2026-12-15 Coleta Europa: Campeonato Croata (cro-1), 1992 a 2025/26
+35 edições (os títulos desde a independência, lista da RSSSF; escopo aprovado pelo Guilherme em 09/12/2026), 7.010
+jogos, 41 clubes. Base no ogol em todas as temporadas; tabelas e matrizes da Wikipédia (matrizes "legs=2" lidas com
+wiki_tabela.resultados(pernas=True)); páginas da RSSSF por temporada (jogos com data desde 1997/98) para conferir
+placar, mando e W.O. 32 temporadas fecham com as duas tabelas publicadas; títulos iguais aos da RSSSF.
+1995/96: liga A + 2ª fase inteira, com os dois clubes da liga B que a jogaram. Sem autores dos gols e cartões.
+Recado no fim de docs/coleta/pedidos-europa.md.
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+
+
+ coleta/comum-europa/COMECE-AQUI.md         |  13 +-
+ coleta/comum-europa/clubes_cro.py          | 212 +++++++++++++++++++++++++++++
+ coleta/comum-europa/documentacao/README.md |   9 ++
+ coleta/comum-europa/documentacao/cro-1.md  | 203 +++++++++++++++++++++++++++
+ coleta/comum-europa/documentar.py          |  27 +++-
+ coleta/comum-europa/notas_wiki.py          |  14 ++
+ coleta/comum-europa/wiki_tabela.py         |  12 +-
+ docs/coleta/pedidos-europa.md              |  44 ++++++
+ 8 files changed, 526 insertions(+), 8 deletions(-)

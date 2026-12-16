@@ -119,3 +119,20 @@ RC5-117,CC5-N05,sur-1,baixa,coleta-concacaf
 RC5-118,CC5-N06,sur-1,baixa,coleta-concacaf
 RC5-119,CC5-N07,sur-1,media,coleta-concacaf
 RC5-120,AS2-N01,irn-1,media,coleta-asia
+RC5-121,AF3-N01,gha-1,media,coleta-africa
+RC5-122,AF3-N02,tun-1,baixa,coleta-africa
+RC5-123,AF3-N03,egy-1,baixa,coleta-africa
+RC5-124,AF3-N04,cod-1,baixa,coleta-africa
+RC5-125,AF4-N01,cmr-1,baixa,coleta-africa
+RC5-126,EU3-N01,hun-1,baixa,coleta-europa
+RC5-127,EU3-N02,hun-1,baixa,coleta-europa
+RC5-128,EU3-N03,hun-1,media,coleta-europa
+RC5-129,EU4-N01,cze-1,media,coleta-europa
+RC5-130,EU4-N02,ita-1,media,coleta-europa
+RC5-131,EU4-N03,nor-1; tur-1; gre-1; por-1,baixa,coleta-europa
+RC5-132,EU4-N04,tur-1; ger-1; por-1,baixa,coleta-europa
+RC5-133,SA3-N01,per-1,media,coleta-sulamerica
+RC5-134,SA3-N02,ecu-1,baixa,coleta-sulamerica
+RC5-135,SA4-N01,par-2,baixa,coleta-sulamerica
+RC5-136,SA4-N02,col-2,media,coleta-sulamerica
+RC5-137,SA4-N03,bol-1; ven-1; arg-2; col-2; uru-2,media,coleta-sulamerica

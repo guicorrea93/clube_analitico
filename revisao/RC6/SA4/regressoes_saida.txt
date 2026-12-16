@@ -1,0 +1,1332 @@
+===== bol-1: edições 94 -> 94; jogos 8563 -> 8563; linhas class. 1046 -> 1046; clubes 77 -> 77
+  1963: obs_edição mudou
+  1968: obs_edição mudou
+  1982: obs_cl 0->1; obs_edição mudou
+  1983: obs_cl 0->1; obs_edição mudou
+  1985: obs_edição mudou
+  1991: obs_edição mudou
+  1994: datas_vazias 1->5
+      jogo Final do Apertura - jogo extra: Jorge Wilstermann x Independiente Petrolero (1994-05-22): data 1994-05-22->-
+      jogo Desempate do rebaixamento (contra a 2ª divisão): Ciclón x Always Ready (1994-05-22): data 1994-05-22->-
+      jogo Final do Apertura: Independiente Petrolero x Jorge Wilstermann (1994-05-22): data 1994-05-22->-
+      jogo Final do Apertura: Jorge Wilstermann x Independiente Petrolero (1994-05-22): data 1994-05-22->-
+  1997: obs_edição mudou
+  1998: datas_vazias 0->3
+      jogo Apertura: Jorge Wilstermann x The Strongest (1998-02-29): data 1998-02-29->-
+      jogo Apertura: Guabirá x Blooming (1998-02-29): data 1998-02-29->-
+      jogo Apertura: Bolívar x San José (1998-02-29): data 1998-02-29->-
+  2025: rebaixados +[] -['ABB']
+  classif 2025: ABB: situacao rebaixado->
+  -- varreduras (bol-1) [NOVO = não estava em 773deb0b]:
+   clube com 2 jogos no dia: 1996 1996-06-05 Jorge Wilstermann
+   clube com 2 jogos no dia: 2001 2001-06-24 Mariscal Braun
+   clube com 2 jogos no dia: 2001 2001-06-24 Real Santa Cruz
+   total clube com 2+ jogos no dia: 3
+   data fora da edição: 1950 1951-01-07 Always Ready x Ferroviario de La Paz (Primeira fase)
+   data fora da edição: 1950 1951-01-07 Ingavi x Unión Maestranza (Primeira fase)
+   data fora da edição: 1950 1951-01-14 Northern x The Strongest (Primeira fase)
+   data fora da edição: 1950 1951-01-14 Litoral de La Paz x Bolívar (Primeira fase)
+   data fora da edição: 1950 1951-01-21 Ingavi x Atlético La Paz (Primeira fase)
+   data fora da edição: 1950 1951-01-21 Always Ready x Litoral de La Paz (Primeira fase)
+   data fora da edição: 1950 1951-01-28 Northern x Unión Maestranza (Primeira fase)
+   data fora da edição: 1950 1951-01-28 The Strongest x Bolívar (Primeira fase)
+   data fora da edição: 1950 1951-03-11 Atlético La Paz x Northern (Primeira fase)
+   data fora da edição: 1950 1951-03-11 Ferroviario de La Paz x Litoral de La Paz (Primeira fase)
+   data fora da edição: 1950 1951-03-17 The Strongest x Always Ready (Primeira fase)
+   data fora da edição: 1950 1951-03-17 Bolívar x Unión Maestranza (Primeira fase)
+   data fora da edição: 1950 1951-03-25 Northern x Ingavi (Primeira fase)
+   data fora da edição: 1950 1951-03-25 Ferroviario de La Paz x The Strongest (Primeira fase)
+   data fora da edição: 1950 1951-04-01 Bolívar x Atlético La Paz (Primeira fase)
+   data fora da edição: 1950 1951-04-01 Unión Maestranza x Always Ready (Primeira fase)
+   data fora da edição: 1950 1951-04-15 The Strongest x Litoral de La Paz (Primeira fase)
+   data fora da edição: 1950 1951-04-15 Bolívar x Ingavi (Primeira fase)
+   data fora da edição: 1950 1951-04-22 Always Ready x Atlético La Paz (Primeira fase)
+   data fora da edição: 1950 1951-04-22 Ferroviario de La Paz x Unión Maestranza (Primeira fase)
+   data fora da edição: 1950 1951-04-29 Unión Maestranza x Litoral de La Paz (Primeira fase)
+   data fora da edição: 1950 1951-05-13 Bolívar x Litoral de La Paz (Desempate do título)
+   data fora da edição: 1966 1967-02-16 Bolívar x 31 de Octubre (Fase final)
+   data fora da edição: 1966 1967-02-16 Litoral de Cochabamba x Jorge Wilstermann (Fase final)
+   data fora da edição: 1971 1972-01-02 Oriente Petrolero x Aurora (Fase final)
+   data fora da edição: 1971 1972-01-06 Oriente Petrolero x The Strongest (Fase final)
+   data fora da edição: 1971 1972-01-09 La Bélgica x Oriente Petrolero (Fase final)
+   data fora da edição: 1971 1972-01-16 Chaco Petrolero x Oriente Petrolero (Fase final)
+   data fora da edição: 1971 1972-01-20 Stormers x Oriente Petrolero (Fase final)
+   data fora da edição: 1971 1972-01-30 Oriente Petrolero x Municipal de La Paz (Fase final)
+   data fora da edição: 1976 1977-01-02 Oriente Petrolero x Aurora (Fase final)
+   data fora da edição: 1976 1977-01-02 Bolívar x Guabirá (Fase final)
+   data fora da edição: 1977 1978-01-02 The Strongest x Blooming (Primeira fase)
+   data fora da edição: 1977 1978-01-02 Real Santa Cruz x Municipal de La Paz (Primeira fase)
+   data fora da edição: 1977 1978-01-02 San José x Jorge Wilstermann (Primeira fase)
+   data fora da edição: 1977 1978-01-03 Petrolero de Cochabamba x 20 de Agosto (Primeira fase)
+   data fora da edição: 1977 1978-01-05 The Strongest x San José (Primeira fase)
+   data fora da edição: 1977 1978-01-05 Petrolero de Cochabamba x Real Santa Cruz (Primeira fase)
+   data fora da edição: 1977 1978-01-05 Blooming x Jorge Wilstermann (Primeira fase)
+   data fora da edição: 1977 1978-01-06 20 de Agosto x Municipal de La Paz (Primeira fase)
+   data fora da edição: 1977 1978-01-08 Always Ready x Independiente Unificada (Primeira fase)
+   data fora da edição: 1977 1978-01-08 Bata x Oriente Petrolero (Primeira fase)
+   data fora da edição: 1977 1978-01-08 Guabirá x Aurora (Primeira fase)
+   data fora da edição: 1977 1978-01-08 Stormers x Bolívar (Primeira fase)
+   data fora da edição: 1977 1978-02-26 The Strongest x San José (Desempate da segunda fase)
+   data fora da edição: 1977 1978-03-02 San José x Blooming (Desempate da segunda fase)
+   data fora da edição: 1977 1978-03-05 Blooming x The Strongest (Desempate da segunda fase)
+   data fora da edição: 1977 1978-01-15 The Strongest x Bolívar (Segunda fase)
+   data fora da edição: 1977 1978-01-15 Guabirá x Blooming (Segunda fase)
+   data fora da edição: 1977 1978-01-16 Bata x Petrolero de Cochabamba (Segunda fase)
+   data fora da edição: 1977 1978-01-19 Always Ready x Oriente Petrolero (Segunda fase)
+   data fora da edição: 1977 1978-01-19 Jorge Wilstermann x Bata (Segunda fase)
+   data fora da edição: 1977 1978-01-19 Blooming x San José (Segunda fase)
+   data fora da edição: 1977 1978-01-22 Bolívar x Guabirá (Segunda fase)
+   data fora da edição: 1977 1978-01-22 Petrolero de Cochabamba x Jorge Wilstermann (Segunda fase)
+   data fora da edição: 1977 1978-01-22 Oriente Petrolero x Bata (Segunda fase)
+   data fora da edição: 1977 1978-01-22 San José x The Strongest (Segunda fase)
+   data fora da edição: 1977 1978-01-26 The Strongest x Guabirá (Segunda fase)
+   data fora da edição: 1977 1978-01-26 Bata x Always Ready (Segunda fase)
+   data fora da edição: 1977 1978-01-26 Oriente Petrolero x Petrolero de Cochabamba (Segunda fase)
+   data fora da edição: 1977 1978-01-29 Bolívar x Blooming (Segunda fase)
+   data fora da edição: 1977 1978-01-29 Petrolero de Cochabamba x Always Ready (Segunda fase)
+   data fora da edição: 1977 1978-01-29 San José x Guabirá (Segunda fase)
+   data fora da edição: 1977 1978-01-29 Oriente Petrolero x Jorge Wilstermann (Segunda fase)
+   data fora da edição: 1977 1978-02-01 Bolívar x San José (Segunda fase)
+   data fora da edição: 1977 1978-02-01 Blooming x The Strongest (Segunda fase)
+   data fora da edição: 1977 1978-02-02 Jorge Wilstermann x Always Ready (Segunda fase)
+   data fora da edição: 1977 1978-02-03 Blooming x Guabirá (Segunda fase)
+   data fora da edição: 1977 1978-02-04 Bolívar x The Strongest (Segunda fase)
+   data fora da edição: 1977 1978-02-04 Petrolero de Cochabamba x Bata (Segunda fase)
+   data fora da edição: 1977 1978-02-09 Oriente Petrolero x Always Ready (Segunda fase)
+   data fora da edição: 1977 1978-02-09 The Strongest x San José (Segunda fase)
+   data fora da edição: 1977 1978-02-09 Bata x Jorge Wilstermann (Segunda fase)
+   data fora da edição: 1977 1978-02-12 Guabirá x Bolívar (Segunda fase)
+   data fora da edição: 1977 1978-02-12 Always Ready x Bata (Segunda fase)
+   data fora da edição: 1977 1978-02-12 San José x Blooming (Segunda fase)
+   data fora da edição: 1977 1978-02-13 Jorge Wilstermann x Petrolero de Cochabamba (Segunda fase)
+   data fora da edição: 1977 1978-02-16 Always Ready x Petrolero de Cochabamba (Segunda fase)
+   data fora da edição: 1977 1978-02-16 Bata x Oriente Petrolero (Segunda fase)
+   data fora da edição: 1977 1978-02-16 Blooming x Bolívar (Segunda fase)
+   data fora da edição: 1977 1978-02-19 Always Ready x Jorge Wilstermann (Segunda fase)
+   data fora da edição: 1977 1978-02-19 Petrolero de Cochabamba x Oriente Petrolero (Segunda fase)
+   data fora da edição: 1977 1978-02-19 Guabirá x The Strongest (Segunda fase)
+   data fora da edição: 1977 1978-02-23 The Strongest x Blooming (Segunda fase)
+   data fora da edição: 1977 1978-02-23 Jorge Wilstermann x Oriente Petrolero (Segunda fase)
+   data fora da edição: 1977 1978-02-23 Guabirá x San José (Segunda fase)
+   data fora da edição: 1977 1978-03-09 Bolívar x Oriente Petrolero (Fase final)
+   data fora da edição: 1977 1978-03-09 Jorge Wilstermann x The Strongest (Fase final)
+   data fora da edição: 1977 1978-03-12 The Strongest x Bolívar (Fase final)
+   data fora da edição: 1977 1978-03-12 Oriente Petrolero x Jorge Wilstermann (Fase final)
+   data fora da edição: 1977 1978-03-16 The Strongest x Oriente Petrolero (Fase final)
+   data fora da edição: 1977 1978-03-16 Jorge Wilstermann x Bolívar (Fase final)
+   data fora da edição: 1977 1978-03-19 The Strongest x Jorge Wilstermann (Fase final)
+   data fora da edição: 1977 1978-03-19 Oriente Petrolero x Bolívar (Fase final)
+   data fora da edição: 1977 1978-03-22 Bolívar x The Strongest (Fase final)
+   data fora da edição: 1977 1978-03-22 Jorge Wilstermann x Oriente Petrolero (Fase final)
+   data fora da edição: 1977 1978-03-26 Bolívar x Jorge Wilstermann (Fase final)
+   data fora da edição: 1977 1978-03-26 Oriente Petrolero x The Strongest (Fase final)
+   data fora da edição: 1977 1978-03-29 The Strongest x Oriente Petrolero (Final)
+   data fora da edição: 1978 1979-01-28 Bolívar x Always Ready (Fase final)
+   data fora da edição: 1978 1979-01-28 Jorge Wilstermann x Oriente Petrolero (Fase final)
+   data fora da edição: 1978 1979-02-18 Bolívar x Jorge Wilstermann (Desempate do título)
+   data fora da edição: 1979 1980-03-12 The Strongest x Oriente Petrolero (Fase única)
+   data fora da edição: 1979 1980-03-16 Oriente Petrolero x The Strongest (Fase única)
+   data fora da edição: 1979 1980-03-18 Oriente Petrolero x The Strongest (Fase única)
+   data fora da edição: 1985 1986-03-02 Bolívar x Real Santa Cruz (Final)
+   data fora da edição: 1985 1986-03-09 Real Santa Cruz x Bolívar (Final)
+   data fora da edição: 1985 1986-03-16 Bolívar x Real Santa Cruz (Final)
+   data fora da edição: 1986 1987-03-15 The Strongest x Oriente Petrolero (Fase única)
+   data fora da edição: 1986 1987-03-18 Oriente Petrolero x The Strongest (Fase única)
+   data fora da edição: 1986 1987-03-22 The Strongest x Oriente Petrolero (Fase única)
+   data fora da edição: 1987 1988-05-22 Bolívar x Oriente Petrolero (Final)
+   data fora da edição: 1987 1988-05-29 Oriente Petrolero x Bolívar (Final)
+   data fora da edição: 1987 1988-06-02 Bolívar x Oriente Petrolero (Final)
+   data fora da edição: 1988 1989-01-29 Bolívar x The Strongest (Fase única)
+   data fora da edição: 1989 1990-02-21 Oriente Petrolero x Bolívar (Semifinal)
+   data fora da edição: 1989 1990-02-24 Bolívar x Oriente Petrolero (Semifinal)
+   data fora da edição: 1989 1990-02-28 Bolívar x Oriente Petrolero (Semifinal)
+   data fora da edição: 1989 1990-03-04 The Strongest x Oriente Petrolero (Final)
+   data fora da edição: 1990 1991-01-27 Bolívar x Oriente Petrolero (Final)
+   data fora da edição: 1990 1991-01-30 Oriente Petrolero x Bolívar (Final)
+   data fora da edição: 1990 1991-02-02 Oriente Petrolero x Bolívar (Final)
+   data fora da edição: 1991 1992-01-22 San José x Oriente Petrolero (Desempate do vice)
+   data fora da edição: 1991 1992-01-12 Bolívar x Oriente Petrolero (Final)
+   data fora da edição: 1991 1992-01-16 Oriente Petrolero x Bolívar (Final)
+   data fora da edição: 1991 1992-01-19 Bolívar x Oriente Petrolero (Final)
+   classificação soma Desempate: 1950 Bolívar J=17 (com Desempate 17, sem 16)
+   classificação soma Desempate: 1950 Litoral de La Paz J=17 (com Desempate 17, sem 16)
+   classificação soma Desempate: 1977 The Strongest J=31 (com Desempate 31, sem 29)
+   classificação soma Desempate: 1977 Blooming J=24 (com Desempate 24, sem 22)
+   classificação soma Desempate: 1977 San José J=23 (com Desempate 23, sem 21)
+   classificação soma Desempate: 2000 Jorge Wilstermann J=47 (com Desempate 47, sem 46)
+   classificação soma Desempate: 2000 Oriente Petrolero J=47 (com Desempate 47, sem 46)
+   classificação soma Desempate: 2002 Oriente Petrolero J=47 (com Desempate 47, sem 44)
+   classificação soma Desempate: 2002 The Strongest J=47 (com Desempate 47, sem 44)
+   classificação soma Desempate: 2004 Clausura The Strongest J=27 (com Desempate 27, sem 26)
+   classificação soma Desempate: 2004 Clausura Oriente Petrolero J=27 (com Desempate 27, sem 26)
+   classificação soma Desempate: 2008 Clausura Aurora J=15 (com Desempate 15, sem 14)
+   classificação soma Desempate: 2008 Clausura Blooming J=15 (com Desempate 15, sem 14)
+   classificação soma Desempate: 2011/12 Apertura Oriente Petrolero J=18 (com Desempate 18, sem 16)
+   classificação soma Desempate: 2011/12 Apertura San José J=18 (com Desempate 18, sem 16)
+   classificação soma Desempate: 2018 Apertura Jorge Wilstermann J=21 (com Desempate 21, sem 20)
+   classificação soma Desempate: 2018 Apertura The Strongest J=21 (com Desempate 21, sem 20)
+   classificação soma Desempate: 2018 Apertura San José J=20 (com Desempate 20, sem 18)
+   classificação soma Desempate: 2018 Apertura Bolívar J=20 (com Desempate 20, sem 18)
+   fase de grupos com jogos sem grupo: 1993 Primeira fase: 22 de 30
+   fase de grupos com jogos sem grupo: 1995 Apertura: 24 de 84
+   fase de grupos com jogos sem grupo: 1995 Clausura: 24 de 83
+   fase de grupos com jogos sem grupo: 1996 Apertura: 24 de 84
+   fase de grupos com jogos sem grupo: 1996 Clausura: 12 de 72
+   fase de grupos com jogos sem grupo: 1997 Clausura: 12 de 72
+   fase liga com grupo: 1998 Clausura: 72 de 72
+   fase de grupos com jogos sem grupo: 1999 Clausura: 12 de 72
+   fase de grupos com jogos sem grupo: 2001 Clausura: 12 de 72
+   fase de grupos com jogos sem grupo: 2003 Clausura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2005 Apertura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2006 Clausura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2007 Clausura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2009 Clausura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2010 Apertura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2011/12 Apertura Primeira fase: 12 de 72
+   fase de grupos com jogos sem grupo: 2018 Apertura Primeira fase: 14 de 98
+   fase de grupos com jogos sem grupo: 2022 Apertura Primeira fase: 16 de 128
+   fase de grupos com jogos sem grupo: 2024 Apertura: 16 de 64
+   SAIU clube com 3 jogos no dia: 1994 1994-05-22 Independiente Petrolero
+   SAIU clube com 4 jogos no dia: 1994 1994-05-22 Jorge Wilstermann
+   SAIU jogo repetido: 1994 1994-05-22 Independiente Petrolero x Jorge Wilstermann (3)
+===== ven-1: edições 106 -> 106; jogos 13580 -> 13580; linhas class. 990 -> 990; clubes 108 -> 108
+  1945: datas_vazias 3->10
+      jogo Fase única: Deportivo Vasco x La Salle (1945-02-25): data 1945-02-25->-
+      jogo Fase única: Deportivo Vasco x Deportivo Venezuela (1945-05-06): data 1945-05-06->-
+      jogo Fase única: La Salle x Loyola (1945-07-14): data 1945-07-14->-
+      jogo Fase única: Loyola x Unión SC (1945-01-28): data -->1945-01-28
+      jogo Fase única: Deportivo Vasco x Deportivo Español de Caracas (1945-05-06): data 1945-05-06->-
+      jogo Fase única: Deportivo Español de Caracas x Litoral (1945-02-25): data 1945-02-25->-
+      jogo Fase única: Deportivo Vasco x Dos Caminos (1945-05-06): data 1945-05-06->-
+      jogo Fase única: Deportivo Vasco x Litoral (1945-05-06): data 1945-05-06->-
+      jogo Fase única: La Salle x Deportivo Vasco (1945-07-14): data 1945-07-14->-
+  1946: datas_vazias 5->8
+      jogo Fase única: Deportivo Español de Caracas x Loyola (1946-07-24): data 1946-07-24->-
+      jogo Fase única: Deportivo Vasco x Deportivo Español de Caracas (1946-07-24): data 1946-07-24->-
+      jogo Fase única: Unión SC x Deportivo Español de Caracas (1946-07-24): data 1946-07-24->-
+  1947: datas_vazias 0->3
+      jogo Fase única: La Salle x Unión SC (1947-03-19): data 1947-03-19->-
+      jogo Fase única: La Salle x Litoral (1947-03-08): placar 2-0->9-2, data 1947-03-08->-
+      jogo Fase única: La Salle x Litoral (1947-03-08): placar 9-2->2-0, data 1947-03-19->1947-03-08
+      jogo Fase única: Unión SC x Dos Caminos (1947-03-19): data 1947-03-19->-
+  1966: wo 0->2
+      jogo Fase única: Litoral x Nacional FC (1966-09-11): esp ''->'awd'
+      jogo Fase única: Valencia FC x Aragua FC (1966) (1966-10-05): esp ''->'awd'
+  1967: wo 4->5
+      jogo Fase única: Anzoátegui FC (1967) x Aragua FC (1966) (1967-05-27): esp ''->'awd'
+  1969: vice 'Deportivo Italia'->'Valencia FC'; terceiro 'Valencia FC'->'Deportivo Italia'; obs_cl 0->1
+  1973: wo 1->16
+      jogo Primeira fase: Deportivo Galicia x Aragua FC (1966) (1973-09-15): esp ''->'awd'
+      jogo Primeira fase: Deportivo Galicia x Aragua FC (1966) (1973-11-02): esp ''->'awd'
+      jogo Primeira fase: Anzoátegui FC (1967) x Aragua FC (1966) (1973-11-02): esp ''->'awd'
+      jogo Primeira fase: Deportivo Italia x Aragua FC (1966) (1973-11-02): esp ''->'awd'
+      jogo Primeira fase: Aragua FC (1966) x Valencia FC (1973-10-28): esp ''->'awd'
+      jogo Primeira fase: Deportivo Portugués x Aragua FC (1966) (1973-11-02): esp ''->'awd'
+      jogo Primeira fase: Estudiantes de Mérida x Anzoátegui FC (1967) (1973-12-16): esp ''->'awd'
+      jogo Primeira fase: Portuguesa FC x Aragua FC (1966) (1973-10-03): esp ''->'awd'
+      jogo Primeira fase: Portuguesa FC x Aragua FC (1966) (1973-11-02): esp ''->'awd'
+      jogo Primeira fase: Estudiantes de Mérida x Aragua FC (1966) (1973-10-07): esp ''->'awd'
+      jogo Primeira fase: Estudiantes de Mérida x Aragua FC (1966) (1973-11-02): esp ''->'awd'
+      jogo Primeira fase: Deportivo Galicia x Valencia FC (1973-12-15): esp ''->'awd'
+      ... mais 3 jogos mudados em 1973
+  1974: wo 0->1
+      jogo Fase final: Estudiantes de Mérida x Portuguesa FC (1974-11-17): esp ''->'awd'
+  1978: wo 0->1
+      jogo Primeira fase: Estudiantes de Mérida x Deportivo Portugués (1978-08-02): esp ''->'awd'
+  1979: wo 0->1
+      jogo Primeira fase: Universidad de Los Andes x Lara FC (1979-08-22): esp ''->'awd'
+  1982: wo 0->1
+      jogo Primeira fase: Petroleros del Zulia x Deportivo Portugués (1982-09-05): esp ''->'awd'
+  1985: wo 0->2
+      jogo Primeira fase: Nacional Carabobo x Mineros de Guayana (1985-08-04): esp ''->'awd'
+      jogo Primeira fase: Mineros de Guayana x Nacional Carabobo (1985-09-29): esp ''->'awd'
+  2004/05: rebaixados +[] -['Deportivo ItalMaracaibo']
+  2020: oficial '2 grupos + mata-mata'->'pontos corridos + 2 grupos + mata-mata'; nfases 2->4; fases [1:Apertura(grupos,2) | 2:Final do Apertura(mata_mata)] -> [1:Apertura(liga) | 2:Primeira fase(grupos,2) | 3:Disputa do 3º lugar(mata_mata) | 4:Final(mata_mata)]
+      jogo Primeira fase: GV Maracay x Metropolitanos: 0 -> 1 jogos
+      jogo Apertura: Aragua FC x Caracas FC: 3 -> 1 jogos
+      jogo Apertura: Deportivo Táchira x Zamora FC: 2 -> 1 jogos
+      jogo Primeira fase: Zamora FC x Caracas FC: 0 -> 1 jogos
+      jogo Apertura: Academia Puerto Cabello x Estudiantes de Mérida: 1 -> 0 jogos
+      jogo Primeira fase: Deportivo Táchira x Portuguesa FC: 0 -> 1 jogos
+      jogo Primeira fase: Trujillanos x Deportivo La Guaira: 0 -> 1 jogos
+      jogo Primeira fase: Carabobo FC x Trujillanos: 0 -> 1 jogos
+      jogo Primeira fase: Portuguesa FC x Zamora FC: 0 -> 1 jogos
+      jogo Apertura: Mineros de Guayana x Atlético Venezuela: 2 -> 1 jogos
+      jogo Apertura: Metropolitanos x GV Maracay: 2 -> 1 jogos
+      jogo Primeira fase: Metropolitanos x Zamora FC: 0 -> 1 jogos
+      ... mais 248 jogos mudados em 2020
+  2021: oficial 'pontos corridos + mata-mata'->'3 grupos + pontos corridos + mata-mata'; fases [1:Primeira fase(liga) | 2:Hexagonal B(liga) | 3:Fase final(liga) | 4:Final(mata_mata)] -> [1:Primeira fase(grupos,3) | 2:Hexagonal B(liga) | 3:Fase final(liga) | 4:Final(mata_mata)]
+      jogo Primeira fase: LALA FC x Mineros de Guayana (2021-07-08): grupo ''->'Oriental'
+      jogo Primeira fase: LALA FC x Mineros de Guayana (2021-10-14): grupo ''->'Oriental'
+      jogo Primeira fase: Aragua FC x Yaracuyanos (2021-07-12): grupo ''->'Central'
+      jogo Primeira fase: Aragua FC x Yaracuyanos (2021-10-16): grupo ''->'Central'
+      jogo Primeira fase: Caracas FC x Universidad Central (2021-04-17): grupo ''->'Oriental'
+      jogo Primeira fase: Caracas FC x Universidad Central (2021-07-24): grupo ''->'Oriental'
+      jogo Primeira fase: Zulia FC x Hermanos Colmenárez (2021-07-03): grupo ''->'Occidental'
+      jogo Primeira fase: Zulia FC x Hermanos Colmenárez (2021-10-08): grupo ''->'Occidental'
+      jogo Primeira fase: Carabobo FC x Deportivo La Guaira (2021-06-25): grupo ''->'Central'
+      jogo Primeira fase: Carabobo FC x Deportivo La Guaira (2021-10-02): grupo ''->'Central'
+      jogo Primeira fase: Academia Puerto Cabello x Carabobo FC (2021-07-08): grupo ''->'Central'
+      jogo Primeira fase: Academia Puerto Cabello x Carabobo FC (2021-10-17): grupo ''->'Central'
+      ... mais 240 jogos mudados em 2021
+  2025: oficial 'pontos corridos + mata-mata + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata'->'pontos corridos + 2 grupos + mata-mata + pontos corridos + 2 grupos + mata-mata'; fases [1:Apertura(liga) | 2:Final do Apertura(mata_mata) | 3:Liguillas do Apertura(grupos,2) | 4:Final do Clausura(mata_mata) | 5:Clausura(liga) | 6:Liguillas do Clausura(grupos,2) | 7:Final(mata_mata)] -> [1:Apertura(liga) | 2:Liguillas do Apertura(grupos,2) | 3:Final do Apertura(mata_mata) | 4:Clausura(liga) | 5:Liguillas do Clausura(grupos,2) | 6:Final do Clausura(mata_mata) | 7:Final(mata_mata)]
+  classif 1969: Valencia FC: posicao 3->2, situacao ->vice; Deportivo Italia: posicao 2->3, situacao vice->
+  classif 2004/05: Deportivo ItalMaracaibo: situacao rebaixado->
+  -- varreduras (ven-1) [NOVO = não estava em 773deb0b]:
+   clube com 8 jogos no dia: 1973 1973-11-02 Aragua FC (1966)
+   clube com 2 jogos no dia: 1982 1982-10-24 Deportivo Táchira
+   total clube com 2+ jogos no dia: 2
+   data fora da edição: 1965 1966-01-02 Deportivo Italia x Tiquire Flores (Fase única)
+   data fora da edição: 1965 1966-01-02 Lara FC x Deportivo Galicia (Fase única)
+   data fora da edição: 1965 1966-01-04 La Salle x Unión Deportiva Canarias (Fase única)
+   data fora da edição: 1965 1966-01-06 Deportivo Galicia x La Salle (Fase única)
+   data fora da edição: 1965 1966-01-08 Deportivo Italia x Lara FC (Fase única)
+   data fora da edição: 1965 1966-01-09 Valencia FC x Deportivo Portugués (Fase única)
+   data fora da edição: 1965 1966-01-09 Tiquire Flores x Unión Deportiva Canarias (Fase única)
+   data fora da edição: 1965 1966-01-11 Deportivo Portugués x Lara FC (Fase única)
+   data fora da edição: 1965 1966-01-13 Deportivo Galicia x Unión Deportiva Canarias (Fase única)
+   data fora da edição: 1965 1966-01-15 Tiquire Flores x Deportivo Portugués (Fase única)
+   data fora da edição: 1965 1966-01-16 Lara FC x Valencia FC (Fase única)
+   data fora da edição: 1965 1966-01-16 La Salle x Deportivo Italia (Fase única)
+   data fora da edição: 1965 1966-01-18 Deportivo Galicia x Deportivo Italia (Fase única)
+   data fora da edição: 1965 1966-01-20 Tiquire Flores x Lara FC (Fase única)
+   data fora da edição: 1965 1966-01-21 Deportivo Portugués x Unión Deportiva Canarias (Fase única)
+   data fora da edição: 1965 1966-01-22 Tiquire Flores x Deportivo Galicia (Fase única)
+   data fora da edição: 1965 1966-01-22 Valencia FC x La Salle (Fase única)
+   data fora da edição: 1965 1966-01-25 Deportivo Portugués x Deportivo Italia (Fase única)
+   data fora da edição: 1965 1966-01-28 Deportivo Galicia x Valencia FC (Fase única)
+   data fora da edição: 1965 1966-01-30 La Salle x Tiquire Flores (Fase única)
+   data fora da edição: 1965 1966-01-30 Lara FC x Unión Deportiva Canarias (Fase única)
+   data fora da edição: 1965 1966-01-30 Valencia FC x Deportivo Italia (Fase única)
+   classificação soma Desempate: 1960 Deportivo Portugués J=9 (com Desempate 9, sem 8)
+   classificação soma Desempate: 1960 Deportivo Español de Caracas J=9 (com Desempate 9, sem 8)
+   classificação soma Desempate: 1972 Deportivo Galicia J=41 (com Desempate 41, sem 38)
+   classificação soma Desempate: 1972 Anzoátegui FC (1967) J=40 (com Desempate 40, sem 38)
+   classificação soma Desempate: 1972 Valencia FC J=33 (com Desempate 33, sem 32)
+   classificação soma Desempate: 1973 Valencia FC J=33 (com Desempate 33, sem 32)
+   classificação soma Desempate: 1973 Estudiantes de Mérida J=33 (com Desempate 33, sem 32)
+   fase liga com grupo: 1994/95 Apertura: 61 de 61
+   SAIU clube com 2 jogos no dia: 1945 1945-02-25 Litoral
+   SAIU clube com 2 jogos no dia: 1945 1945-07-14 Deportivo Vasco
+   SAIU clube com 2 jogos no dia: 1945 1945-07-14 La Salle
+   SAIU clube com 2 jogos no dia: 1945 1945-07-14 Loyola
+   SAIU clube com 2 jogos no dia: 1947 1947-03-19 Dos Caminos
+   SAIU clube com 2 jogos no dia: 1947 1947-03-19 La Salle
+   SAIU clube com 2 jogos no dia: 1947 1947-03-19 Litoral
+   SAIU clube com 2 jogos no dia: 1947 1947-03-19 Unión SC
+   SAIU clube com 4 jogos no dia: 1946 1946-07-24 Deportivo Español de Caracas
+   SAIU clube com 5 jogos no dia: 1945 1945-05-06 Deportivo Vasco
+   SAIU fase de grupos com jogos sem grupo: 2020 Apertura: 34 de 184
+===== arg-2: edições 142 -> 142; jogos 38497 -> 38497; linhas class. 2310 -> 2310; clubes 205 -> 205
+  1970: obs_cl 0->1; obs_edição mudou
+  1998/99: datas_vazias 0->2
+      jogo Reducido: 2ª fase: Nueva Chicago x Cipolletti (1999-06-10): data 1999-06-19->1999-06-10
+      jogo Semifinal: Instituto x Arsenal de Sarandí (1999-05-20): data 1999-05-20->-
+      jogo Reducido: semifinal: Chacarita Juniors x Defensa y Justicia (1999-07-10): data 1999-06-19->1999-07-10
+      jogo Reducido: 2ª fase: Olimpo x San Martín de Tucumán (1999-06-10): data 1999-06-19->1999-06-10
+      jogo Reducido: 2ª fase: Juventud Antoniana x El Porvenir (1999-06-17): data 1999-06-19->1999-06-17
+      jogo Reducido: 1ª fase: Banfield x El Porvenir (1999-05-27): data 1999-06-19->1999-05-27
+      jogo Reducido: 1ª fase: All Boys x Deportivo Morón (1999-06-03): data 1999-06-19->1999-06-03
+      jogo Semifinal: Atlético Tucumán x Chacarita Juniors (1999-05-29): data 1999-05-20->1999-05-29
+      jogo Reducido: 1ª fase: Godoy Cruz x Cipolletti (1999-05-27): data 1999-06-19->1999-05-27
+      jogo Reducido: 2ª fase: Quilmes x Atlético Rafaela (1999-06-17): data 1999-06-19->1999-06-17
+      jogo Semifinal: Arsenal de Sarandí x Instituto (1999-05-29): data 1999-05-20->1999-05-29
+      jogo Reducido: quartas de final: Atlético Rafaela x All Boys (1999-06-25): data 1999-06-19->1999-06-25
+      ... mais 42 jogos mudados em 1998/99
+  1999/00: (só jogos)
+      jogo Reducido: 1ª fase: Banfield x Gimnasia de Concepción del Uruguay (2000-06-01): data 2000-06-25->2000-06-01
+      jogo Reducido: 2ª fase: Los Andes x Almagro (2000-06-22): data 2000-06-25->2000-06-22
+      jogo Reducido: 1ª fase: Almagro x Juventud Antoniana (2000-06-08): data 2000-06-25->2000-06-08
+      jogo Reducido: 1ª fase: Arsenal de Sarandí x San Martín de San Juan (2000-06-01): data 2000-06-25->2000-06-01
+      jogo Reducido: 1ª fase: Independiente Rivadavia x Los Andes (2000-06-01): data 2000-06-25->2000-06-01
+      jogo Semifinal: Atlético Rafaela x Quilmes (2000-06-10): data 2000-05-27->2000-06-10
+      jogo Reducido: semifinal: Los Andes x Banfield (2000-07-01): data 2000-06-28->2000-07-01
+      jogo Reducido: 1ª fase: Los Andes x Independiente Rivadavia (2000-06-08): data 2000-06-25->2000-06-08
+      jogo Semifinal: San Martín de Mendoza x Huracán (2000-06-03): data 2000-05-27->2000-06-03
+      jogo Reducido: semifinal: Quilmes x Atlético Rafaela (2000-07-01): data 2000-06-28->2000-07-01
+      jogo Reducido: 1ª fase: Gimnasia de Concepción del Uruguay x Banfield (2000-06-08): data 2000-06-25->2000-06-08
+      jogo Semifinal: Huracán x San Martín de Mendoza (2000-06-10): data 2000-05-27->2000-06-10
+      ... mais 8 jogos mudados em 1999/00
+  2005/06: (só jogos)
+      jogo Reducido: Nueva Chicago x Belgrano (2006-05-23): data 2006-05-20->2006-05-23
+  2006/07: (só jogos)
+      jogo Desempate do rebaixamento: Ben Hur x Instituto (2007-06-05): data 2007-06-25->2007-06-05
+  2007/08: (só jogos)
+      jogo Desempate da promoção (contra a 1ª divisão): Unión x Gimnasia de Jujuy (2008-06-25): data 2008-06-14->2008-06-25
+      jogo Desempate da promoção (contra a 1ª divisão): Gimnasia de Jujuy x Unión (2008-06-29): data 2008-06-14->2008-06-29
+      jogo Desempate da promoção (contra a 1ª divisão): Racing Club x Belgrano (2008-06-29): data 2008-06-14->2008-06-29
+      jogo Desempate da promoção (contra a 1ª divisão): Belgrano x Racing Club (2008-06-25): data 2008-06-14->2008-06-25
+  -- varreduras (arg-2) [NOVO = não estava em 773deb0b]:
+   clube com 4 jogos no dia: 1904 1904-08-14 Barracas Athletic (reservas)
+   clube com 3 jogos no dia: 1904 1904-08-14 Belgrano Athletic (reservas)
+   clube com 3 jogos no dia: 1904 1904-08-14 Estudiantes de Buenos Aires (reservas)
+   clube com 4 jogos no dia: 1904 1904-08-14 Porteño
+   clube com 4 jogos no dia: 1904 1904-08-14 San Martín Athletic
+   clube com 3 jogos no dia: 1904 1904-08-21 Alumni (reservas)
+   clube com 3 jogos no dia: 1904 1904-08-21 Argentino de Quilmes
+   clube com 3 jogos no dia: 1904 1904-08-21 Lomas Juniors
+   clube com 3 jogos no dia: 1904 1904-08-21 San Isidro
+   clube com 2 jogos no dia: 1905 1905-09-08 América (Argentina)
+   clube com 3 jogos no dia: 1905 1905-09-08 Argentino de Quilmes (time B)
+   clube com 2 jogos no dia: 1905 1905-09-08 Belgrano Athletic (reservas)
+   clube com 2 jogos no dia: 1905 1905-09-08 San Isidro
+   clube com 2 jogos no dia: 1905 1905-10-08 Argentino de Quilmes
+   clube com 2 jogos no dia: 1905 1905-10-08 Instituto Americano
+   clube com 2 jogos no dia: 1905 1905-10-08 San Martín Athletic
+   clube com 2 jogos no dia: 1927 1927-12-18 Sportivo Dock Sud
+   clube com 2 jogos no dia: 1930 1930-05-29 Liberal Argentino
+   clube com 2 jogos no dia: 1930 1930-05-29 Palermo
+   clube com 2 jogos no dia: 1930 1930-07-27 San Telmo
+   clube com 2 jogos no dia: 1931 1931-10-04 Gimnasia y Esgrima de Lanús
+   clube com 2 jogos no dia: 1931 1931-12-27 All Boys
+   clube com 2 jogos no dia: 1931 1931-12-27 Alvear
+   clube com 2 jogos no dia: 1931 1931-12-27 Boca Alumni
+   clube com 5 jogos no dia: 1931 1931-12-27 General San Martín
+   clube com 2 jogos no dia: 1931 1931-12-27 Gimnasia y Esgrima de Lanús
+   clube com 2 jogos no dia: 1931 1931-12-27 Gutenberg
+   clube com 2 jogos no dia: 1931 1931-12-27 La Paternal
+   clube com 9 jogos no dia: 1931 1931-12-27 Nacional de Adrogué
+   clube com 2 jogos no dia: 1931 1931-12-27 Progresista
+   NOVO ... mais 34 casos de clube com 2+ jogos no dia
+   total clube com 2+ jogos no dia: 64
+   data fora da edição: 1923 Amateurs 1924-01-13 Liberal Argentino x Liniers (Asociación Amateurs) (Primeira fase)
+   data fora da edição: 1923 Amateurs 1924-01-27 Liberal Argentino x Talleres de Remedios de Escalada (Final)
+   data fora da edição: 1923 Amateurs 1924-02-03 Liberal Argentino x Talleres de Remedios de Escalada (Final)
+   data fora da edição: 1926 Amateurs 1927-01-09 Honor y Patria x San Telmo (Final)
+   data fora da edição: 1926 Amateurs 1927-01-16 Honor y Patria x San Telmo (Final)
+   data fora da edição: 1927 1928-01-08 Boca Alumni x Del Plata (Fase única)
+   data fora da edição: 1927 1928-01-01 El Porvenir x All Boys (Fase única)
+   data fora da edição: 1927 1928-01-08 Nacional de Adrogué x El Porvenir (Fase única)
+   data fora da edição: 1927 1928-01-01 Colegiales x Nueva Chicago (Fase única)
+   data fora da edição: 1927 1928-01-01 Temperley x Boca Alumni (Fase única)
+   data fora da edição: 1927 1928-01-15 El Porvenir x Colegiales (Fase única)
+   data fora da edição: 1927 1928-01-08 Nueva Chicago x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1927 1928-01-01 Del Plata x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-03-03 Sportivo Balcarce x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-03-03 Boca Alumni x Temperley (Fase única)
+   data fora da edição: 1928 1929-03-03 Honor y Patria x All Boys (Fase única)
+   data fora da edição: 1928 1929-03-03 General San Martín x Colegiales (Fase única)
+   data fora da edição: 1928 1929-03-03 Del Plata x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-03-03 Nacional de Adrogué x Sportsman (Fase única)
+   data fora da edição: 1928 1929-03-03 Palermo x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-03-03 Alvear x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-03-03 Progresista x Universal (Fase única)
+   data fora da edição: 1928 1929-03-10 San Telmo x Progresista (Fase única)
+   data fora da edição: 1928 1929-03-10 Universal x Alvear (Fase única)
+   data fora da edição: 1928 1929-03-10 Sportivo Dock Sud x Palermo (Fase única)
+   data fora da edição: 1928 1929-03-10 Nueva Chicago x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-03-10 Sportsman x Del Plata (Fase única)
+   data fora da edição: 1928 1929-03-10 Gutenberg x General San Martín (Fase única)
+   data fora da edição: 1928 1929-03-10 Colegiales x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-03-10 All Boys x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-03-10 Temperley x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-06-09 Nacional de Adrogué x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-06-23 Unión de Caseros x Temperley (Fase única)
+   data fora da edição: 1928 1929-06-23 Sportivo Balcarce x All Boys (Fase única)
+   data fora da edição: 1928 1929-06-23 Boca Alumni x Colegiales (Fase única)
+   data fora da edição: 1928 1929-06-23 Honor y Patria x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-06-23 General San Martín x Sportsman (Fase única)
+   data fora da edição: 1928 1929-06-23 Del Plata x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-06-23 Palermo x Universal (Fase única)
+   data fora da edição: 1928 1929-06-23 Alvear x San Telmo (Fase única)
+   data fora da edição: 1928 1929-05-05 Progresista x Alvear (Fase única)
+   data fora da edição: 1928 1929-05-05 San Telmo x Palermo (Fase única)
+   data fora da edição: 1928 1929-05-05 Universal x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-05-05 Sportivo Dock Sud x Del Plata (Fase única)
+   data fora da edição: 1928 1929-05-05 Nueva Chicago x General San Martín (Fase única)
+   data fora da edição: 1928 1929-05-05 Sportsman x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-05-05 Gutenberg x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-05-05 Colegiales x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-05-05 All Boys x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-07-14 Temperley x All Boys (Fase única)
+   data fora da edição: 1928 1929-07-14 Unión de Caseros x Colegiales (Fase única)
+   data fora da edição: 1928 1929-07-14 Sportivo Balcarce x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-07-14 Boca Alumni x Sportsman (Fase única)
+   data fora da edição: 1928 1929-07-14 Honor y Patria x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-07-14 General San Martín x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-07-14 Del Plata x Universal (Fase única)
+   data fora da edição: 1928 1929-07-14 Nacional de Adrogué x San Telmo (Fase única)
+   data fora da edição: 1928 1929-07-14 Palermo x Progresista (Fase única)
+   data fora da edição: 1928 1929-04-21 Alvear x Palermo (Fase única)
+   data fora da edição: 1928 1929-04-21 Progresista x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-04-21 San Telmo x Del Plata (Fase única)
+   data fora da edição: 1928 1929-04-21 Universal x General San Martín (Fase única)
+   data fora da edição: 1928 1929-04-21 Sportivo Dock Sud x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-04-21 Nueva Chicago x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-04-21 Sportsman x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-04-21 Gutenberg x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-04-21 Colegiales x Temperley (Fase única)
+   data fora da edição: 1928 1929-03-31 Del Plata x Progresista (Fase única)
+   data fora da edição: 1928 1929-03-31 General San Martín x San Telmo (Fase única)
+   data fora da edição: 1928 1929-03-31 Unión de Caseros x Sportsman (Fase única)
+   data fora da edição: 1928 1929-03-31 Sportivo Balcarce x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-06-30 All Boys x Colegiales (Fase única)
+   data fora da edição: 1928 1929-06-30 Boca Alumni x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-06-30 Temperley x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-06-30 Honor y Patria x Universal (Fase única)
+   data fora da edição: 1928 1929-06-30 Nacional de Adrogué x Alvear (Fase única)
+   data fora da edição: 1928 1929-03-24 Palermo x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-03-24 Alvear x Del Plata (Fase única)
+   data fora da edição: 1928 1929-03-24 Progresista x General San Martín (Fase única)
+   data fora da edição: 1928 1929-03-24 San Telmo x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-03-24 Universal x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-03-24 Sportivo Dock Sud x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-03-24 Nueva Chicago x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-03-24 Sportsman x Temperley (Fase única)
+   data fora da edição: 1928 1929-03-24 Gutenberg x All Boys (Fase única)
+   data fora da edição: 1928 1929-04-14 Colegiales x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-04-14 All Boys x Sportsman (Fase única)
+   data fora da edição: 1928 1929-04-14 Temperley x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-04-14 Unión de Caseros x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-04-14 Sportivo Balcarce x Universal (Fase única)
+   data fora da edição: 1928 1929-04-14 Boca Alumni x San Telmo (Fase única)
+   data fora da edição: 1928 1929-04-14 Honor y Patria x Progresista (Fase única)
+   data fora da edição: 1928 1929-04-14 General San Martín x Alvear (Fase única)
+   data fora da edição: 1928 1929-04-14 Del Plata x Palermo (Fase única)
+   data fora da edição: 1928 1929-07-07 Nacional de Adrogué x Del Plata (Fase única)
+   data fora da edição: 1928 1929-07-07 Palermo x General San Martín (Fase única)
+   data fora da edição: 1928 1929-07-07 Alvear x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-07-07 Progresista x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-07-07 San Telmo x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-07-07 Universal x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-07-07 Sportivo Dock Sud x Temperley (Fase única)
+   data fora da edição: 1928 1929-07-07 Nueva Chicago x All Boys (Fase única)
+   data fora da edição: 1928 1929-07-07 Sportsman x Colegiales (Fase única)
+   data fora da edição: 1928 1929-05-12 Gutenberg x Sportsman (Fase única)
+   data fora da edição: 1928 1929-05-12 Colegiales x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-05-12 All Boys x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-05-12 Temperley x Universal (Fase única)
+   data fora da edição: 1928 1929-05-12 Unión de Caseros x San Telmo (Fase única)
+   data fora da edição: 1928 1929-05-12 Sportivo Balcarce x Progresista (Fase única)
+   data fora da edição: 1928 1929-05-12 Boca Alumni x Alvear (Fase única)
+   data fora da edição: 1928 1929-05-12 Honor y Patria x Palermo (Fase única)
+   data fora da edição: 1928 1929-05-12 General San Martín x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-05-19 Del Plata x General San Martín (Fase única)
+   data fora da edição: 1928 1929-05-19 Nacional de Adrogué x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-05-19 Palermo x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-05-19 Alvear x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-05-19 Progresista x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-05-19 San Telmo x Temperley (Fase única)
+   data fora da edição: 1928 1929-05-19 Universal x All Boys (Fase única)
+   data fora da edição: 1928 1929-05-19 Sportivo Dock Sud x Colegiales (Fase única)
+   data fora da edição: 1928 1929-05-19 Nueva Chicago x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-04-28 Sportsman x Nueva Chicago (Fase única)
+   data fora da edição: 1928 1929-04-28 Gutenberg x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-04-28 Colegiales x Universal (Fase única)
+   data fora da edição: 1928 1929-04-28 All Boys x San Telmo (Fase única)
+   data fora da edição: 1928 1929-04-28 Temperley x Progresista (Fase única)
+   data fora da edição: 1928 1929-04-28 Unión de Caseros x Alvear (Fase única)
+   data fora da edição: 1928 1929-04-28 Sportivo Balcarce x Palermo (Fase única)
+   data fora da edição: 1928 1929-04-28 Boca Alumni x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-04-28 Honor y Patria x Del Plata (Fase única)
+   data fora da edição: 1928 1929-04-07 General San Martín x Honor y Patria (Fase única)
+   data fora da edição: 1928 1929-04-07 Del Plata x Boca Alumni (Fase única)
+   data fora da edição: 1928 1929-04-07 Nacional de Adrogué x Sportivo Balcarce (Fase única)
+   data fora da edição: 1928 1929-04-07 Alvear x Temperley (Fase única)
+   data fora da edição: 1928 1929-04-07 Progresista x All Boys (Fase única)
+   data fora da edição: 1928 1929-04-07 San Telmo x Colegiales (Fase única)
+   data fora da edição: 1928 1929-04-07 Universal x Gutenberg (Fase única)
+   data fora da edição: 1928 1929-04-07 Sportivo Dock Sud x Sportsman (Fase única)
+   data fora da edição: 1928 1929-06-30 Palermo x Unión de Caseros (Fase única)
+   data fora da edição: 1928 1929-03-17 Nueva Chicago x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1928 1929-03-17 Sportsman x Universal (Fase única)
+   data fora da edição: 1928 1929-03-17 Gutenberg x San Telmo (Fase única)
+   data fora da edição: 1928 1929-03-17 Colegiales x Progresista (Fase única)
+   data fora da edição: 1928 1929-03-17 All Boys x Alvear (Fase única)
+   data fora da edição: 1928 1929-03-17 Temperley x Palermo (Fase única)
+   data fora da edição: 1928 1929-03-17 Unión de Caseros x Nacional de Adrogué (Fase única)
+   data fora da edição: 1928 1929-03-17 Sportivo Balcarce x Del Plata (Fase única)
+   data fora da edição: 1928 1929-03-17 Boca Alumni x General San Martín (Fase única)
+   data fora da edição: 1929 1930-01-05 General San Martín x Progresista (Fase única)
+   data fora da edição: 1929 1930-01-05 Liberal Argentino x Honor y Patria (Fase única)
+   data fora da edição: 1929 1930-01-05 Boca Alumni x Nueva Chicago (Fase única)
+   data fora da edição: 1929 1930-01-05 Sportivo Acassuso x Sportsman (Fase única)
+   data fora da edição: 1929 1930-01-05 Unión de Caseros x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1929 1930-01-05 Del Plata x Palermo (Fase única)
+   data fora da edição: 1929 1930-01-05 Gutenberg x Sportivo Balcarce (Fase única)
+   data fora da edição: 1929 1930-01-05 Temperley x Alvear (Fase única)
+   data fora da edição: 1929 1930-01-05 Universal x Nacional de Adrogué (Fase única)
+   data fora da edição: 1929 1930-01-05 San Telmo x All Boys (Fase única)
+   data fora da edição: 1929 1930-01-12 Honor y Patria x Sportsman (Fase única)
+   data fora da edição: 1929 1930-01-12 Porteño x Palermo (Fase única)
+   data fora da edição: 1929 1930-01-12 Boca Alumni x Alvear (Fase única)
+   data fora da edição: 1929 1930-01-12 Unión de Caseros x Universal (Fase única)
+   data fora da edição: 1929 1930-01-12 Del Plata x Temperley (Fase única)
+   data fora da edição: 1929 1930-01-12 All Boys x Gutenberg (Fase única)
+   data fora da edição: 1929 1930-01-12 Liberal Argentino x Sportivo Balcarce (Fase única)
+   data fora da edição: 1929 1930-01-12 San Telmo x General San Martín (Fase única)
+   data fora da edição: 1929 1930-01-12 Nacional de Adrogué x Sportivo Acassuso (Fase única)
+   data fora da edição: 1929 1930-01-12 Progresista x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1930 1931-01-03 All Boys x Temperley (Fase final)
+   data fora da edição: 1931 1932-01-09 Boca Alumni x Progresista (Desempate do 2º lugar)
+   data fora da edição: 1931 1932-01-17 All Boys x Progresista (Desempate do 2º lugar)
+   data fora da edição: 1931 1932-01-31 Boca Alumni x All Boys (Desempate do 2º lugar)
+   data fora da edição: 1931 1932-02-07 Progresista x Boca Alumni (Desempate do 2º lugar)
+   data fora da edição: 1931 1932-02-14 All Boys x Progresista (Desempate do 2º lugar)
+   data fora da edição: 1931 1932-02-21 All Boys x Boca Alumni (Desempate do 2º lugar)
+   data fora da edição: 1939 1940-01-21 All Boys x Barracas Central (Desempate do 2º lugar)
+   data fora da edição: 1939 1940-01-07 All Boys x Temperley (Fase final)
+   data fora da edição: 1939 1940-01-07 Defensores de Belgrano x Barracas Central (Fase final)
+   data fora da edição: 1939 1940-01-07 Sportivo Dock Sud x Banfield (Fase final)
+   data fora da edição: 1939 1940-01-14 Defensores de Belgrano x Banfield (Fase final)
+   data fora da edição: 1939 1940-01-14 All Boys x Sportivo Dock Sud (Fase final)
+   data fora da edição: 1939 1940-01-14 Barracas Central x Temperley (Fase final)
+   data fora da edição: 1944 1945-01-06 Colegiales x Unión (Fase única)
+   data fora da edição: 1944 1945-01-06 Nueva Chicago x Quilmes (Fase única)
+   data fora da edição: 1944 1945-01-06 Temperley x Central Córdoba de Rosario (Fase única)
+   data fora da edição: 1944 1945-01-06 Sportivo Acassuso x Argentinos Juniors (Fase única)
+   data fora da edição: 1944 1945-01-06 Defensores de Belgrano x El Porvenir (Fase única)
+   data fora da edição: 1944 1945-01-06 Talleres de Remedios de Escalada x Excursionistas (Fase única)
+   data fora da edição: 1944 1945-01-06 Almagro x Tigre (Fase única)
+   data fora da edição: 1944 1945-01-06 Sportivo Dock Sud x All Boys (Fase única)
+   data fora da edição: 1944 1945-01-13 Argentino de Rosario x Los Andes (Fase única)
+   data fora da edição: 1944 1945-01-13 Tiro Federal x Estudiantes de Buenos Aires (Fase única)
+   data fora da edição: 1945 1946-01-05 Estudiantes de Buenos Aires x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1945 1946-01-05 Central Córdoba de Rosario x Excursionistas (Fase única)
+   data fora da edição: 1945 1946-01-05 Sportivo Acassuso x Tiro Federal (Fase única)
+   data fora da edição: 1945 1946-01-05 Temperley x Talleres de Remedios de Escalada (Fase única)
+   data fora da edição: 1945 1946-01-05 Argentino de Rosario x Tigre (Fase única)
+   data fora da edição: 1945 1946-01-05 Defensores de Belgrano x Unión (Fase única)
+   data fora da edição: 1945 1946-01-05 Barracas Central x All Boys (Fase única)
+   data fora da edição: 1945 1946-01-05 El Porvenir x Almagro (Fase única)
+   data fora da edição: 1945 1946-01-06 Nueva Chicago x Quilmes (Fase única)
+   data fora da edição: 1945 1946-01-06 Banfield x Los Andes (Fase única)
+   data fora da edição: 1946 1947-01-04 Gimnasia La Plata x Temperley (Fase única)
+   data fora da edição: 1946 1947-01-04 Quilmes x Sportivo Acassuso (Fase única)
+   data fora da edição: 1946 1947-01-04 Unión x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1946 1947-01-04 Nueva Chicago x Excursionistas (Fase única)
+   data fora da edição: 1946 1947-01-04 Estudiantes de Buenos Aires x Almagro (Fase única)
+   data fora da edição: 1946 1947-01-04 Banfield x Central Córdoba de Rosario (Fase única)
+   data fora da edição: 1946 1947-01-04 Defensores de Belgrano x Argentinos Juniors (Fase única)
+   data fora da edição: 1946 1947-01-04 El Porvenir x Tiro Federal (Fase única)
+   data fora da edição: 1946 1947-01-04 Los Andes x Argentino de Quilmes (Fase única)
+   data fora da edição: 1946 1947-01-08 Argentino de Rosario x Talleres de Remedios de Escalada (Fase única)
+   data fora da edição: 1946 1947-01-11 Barracas Central x Los Andes (Fase única)
+   data fora da edição: 1946 1947-01-11 Argentino de Quilmes x El Porvenir (Fase única)
+   data fora da edição: 1946 1947-01-11 Tiro Federal x Defensores de Belgrano (Fase única)
+   data fora da edição: 1946 1947-01-11 Argentinos Juniors x Banfield (Fase única)
+   data fora da edição: 1946 1947-01-11 Central Córdoba de Rosario x Estudiantes de Buenos Aires (Fase única)
+   data fora da edição: 1946 1947-01-11 Almagro x Argentino de Rosario (Fase única)
+   data fora da edição: 1946 1947-01-11 Talleres de Remedios de Escalada x Nueva Chicago (Fase única)
+   data fora da edição: 1946 1947-01-11 Excursionistas x Unión (Fase única)
+   data fora da edição: 1946 1947-01-11 Sportivo Dock Sud x Quilmes (Fase única)
+   data fora da edição: 1946 1947-01-11 Sportivo Acassuso x Gimnasia La Plata (Fase única)
+   data fora da edição: 1946 1947-01-18 Temperley x Sportivo Acassuso (Fase única)
+   data fora da edição: 1946 1947-01-18 Gimnasia La Plata x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1946 1947-01-18 Quilmes x Excursionistas (Fase única)
+   data fora da edição: 1946 1947-01-18 Unión x Talleres de Remedios de Escalada (Fase única)
+   data fora da edição: 1946 1947-01-18 Nueva Chicago x Almagro (Fase única)
+   data fora da edição: 1946 1947-01-18 Argentino de Rosario x Central Córdoba de Rosario (Fase única)
+   data fora da edição: 1946 1947-01-18 Estudiantes de Buenos Aires x Argentinos Juniors (Fase única)
+   data fora da edição: 1946 1947-01-18 Banfield x Tiro Federal (Fase única)
+   data fora da edição: 1946 1947-01-18 Defensores de Belgrano x Argentino de Quilmes (Fase única)
+   data fora da edição: 1946 1947-01-18 El Porvenir x Barracas Central (Fase única)
+   data fora da edição: 1946 1947-01-25 Los Andes x El Porvenir (Fase única)
+   data fora da edição: 1946 1947-01-25 Barracas Central x Defensores de Belgrano (Fase única)
+   data fora da edição: 1946 1947-01-25 Argentino de Quilmes x Banfield (Fase única)
+   data fora da edição: 1946 1947-01-25 Tiro Federal x Estudiantes de Buenos Aires (Fase única)
+   data fora da edição: 1946 1947-01-25 Argentinos Juniors x Argentino de Rosario (Fase única)
+   data fora da edição: 1946 1947-01-25 Central Córdoba de Rosario x Nueva Chicago (Fase única)
+   data fora da edição: 1946 1947-01-25 Almagro x Unión (Fase única)
+   data fora da edição: 1946 1947-01-25 Talleres de Remedios de Escalada x Quilmes (Fase única)
+   data fora da edição: 1946 1947-01-25 Excursionistas x Gimnasia La Plata (Fase única)
+   data fora da edição: 1946 1947-01-25 Sportivo Dock Sud x Temperley (Fase única)
+   data fora da edição: 1949 1950-01-07 Unión x All Boys (Fase única)
+   data fora da edição: 1949 1950-01-07 Barracas Central x Argentino de Quilmes (Fase única)
+   data fora da edição: 1949 1950-01-07 Temperley x Excursionistas (Fase única)
+   data fora da edição: 1949 1950-01-07 Talleres de Remedios de Escalada x Almagro (Fase única)
+   data fora da edição: 1949 1950-01-07 Argentino de Rosario x Tiro Federal (Fase única)
+   data fora da edição: 1949 1950-01-07 Colegiales x Central Córdoba de Rosario (Fase única)
+   data fora da edição: 1949 1950-01-07 Estudiantes de Buenos Aires x El Porvenir (Fase única)
+   data fora da edição: 1949 1950-01-07 Defensores de Belgrano x Los Andes (Fase única)
+   data fora da edição: 1949 1950-01-07 Quilmes x Sportivo Dock Sud (Fase única)
+   data fora da edição: 1949 1950-01-07 Argentinos Juniors x Colón (Fase única)
+   data fora da edição: 1966 1967-01-03 San Telmo x Deportivo Italiano (Reducido: 1ª fase)
+   data fora da edição: 1966 1967-01-03 Tigre x Los Andes (Reducido: 1ª fase)
+   data fora da edição: 1966 1967-01-06 Deportivo Italiano x San Telmo (Reducido: 1ª fase)
+   data fora da edição: 1966 1967-01-06 Los Andes x Tigre (Reducido: 1ª fase)
+   data fora da edição: 1966 1967-01-10 All Boys x Nueva Chicago (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-10 Deportivo Morón x Temperley (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-10 San Telmo x Deportivo Español (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-10 Tigre x Almagro (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-13 Nueva Chicago x All Boys (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-13 Temperley x Deportivo Morón (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-13 Deportivo Español x San Telmo (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-13 Almagro x Tigre (Reducido: quartas de final)
+   data fora da edição: 1966 1967-01-20 Deportivo Español x Temperley (Reducido: semifinal)
+   data fora da edição: 1966 1967-01-20 Almagro x Nueva Chicago (Reducido: semifinal)
+   data fora da edição: 1966 1967-01-24 Temperley x Deportivo Español (Reducido: semifinal)
+   data fora da edição: 1966 1967-01-24 Nueva Chicago x Almagro (Reducido: semifinal)
+   data fora da edição: 1966 1967-01-27 Deportivo Español x Nueva Chicago (Reducido: final)
+   data fora da edição: 1966 1967-01-30 Nueva Chicago x Deportivo Español (Reducido: final)
+   classificação soma Desempate: 1905 San Isidro J=10 (com Desempate 10, sem 9)
+   classificação soma Desempate: 1931 Progresista J=22 (com Desempate 22, sem 18)
+   classificação soma Desempate: 1939 All Boys J=38 (com Desempate 38, sem 37)
+   classificação soma Desempate: 1939 Barracas Central J=38 (com Desempate 38, sem 37)
+   classificação soma Desempate: 1957 Argentino de Quilmes J=36 (com Desempate 36, sem 34)
+   classificação soma Desempate: 1957 Excursionistas J=36 (com Desempate 36, sem 34)
+   classificação soma Desempate: 1963 Ferro Carril Oeste J=35 (com Desempate 35, sem 32)
+   classificação soma Desempate: 1963 Sarmiento J=35 (com Desempate 35, sem 32)
+   classificação soma Desempate: 1963 Unión J=35 (com Desempate 35, sem 32)
+   classificação soma Desempate: 1963 San Telmo J=35 (com Desempate 35, sem 32)
+   classificação soma Desempate: 1964 Platense J=37 (com Desempate 37, sem 33)
+   classificação soma Desempate: 1964 All Boys J=37 (com Desempate 37, sem 33)
+   classificação soma Desempate: 1964 Almagro J=37 (com Desempate 37, sem 33)
+   classificação soma Desempate: 1964 Deportivo Español J=37 (com Desempate 37, sem 33)
+   classificação soma Desempate: 1964 Nueva Chicago J=37 (com Desempate 37, sem 33)
+   classificação soma Desempate: 1977 Talleres de Remedios de Escalada J=37 (com Desempate 37, sem 36)
+   classificação soma Desempate: 1977 Almagro J=37 (com Desempate 37, sem 36)
+   classificação soma Desempate: 1978 Villa Dálmine J=35 (com Desempate 35, sem 34)
+   classificação soma Desempate: 1978 Lanús J=35 (com Desempate 35, sem 34)
+   classificação soma Desempate: 1986/87 Central Norte J=44 (com Desempate 44, sem 42)
+   classificação soma Desempate: 1986/87 Chacarita Juniors J=44 (com Desempate 44, sem 42)
+   classificação soma Desempate: 1986/87 Gimnasia de Jujuy J=44 (com Desempate 44, sem 42)
+   classificação soma Desempate: 1990/91 Tigre J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 1990/91 Central Córdoba de Santiago del Estero J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 1996/97 Central Córdoba de Rosario J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 1996/97 Olimpo J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 1996/97 Nueva Chicago J=35 (com Desempate 35, sem 34)
+   classificação soma Desempate: 1996/97 Instituto J=33 (com Desempate 33, sem 32)
+   classificação soma Desempate: 2004/05 San Martín de San Juan J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2004/05 Racing de Córdoba J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2004/05 Chacarita Juniors J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2004/05 Defensores de Belgrano J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2006/07 Instituto J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2006/07 Ben Hur J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2013/14 Independiente J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 2013/14 Huracán J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 2015 Guillermo Brown J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 2015 Gimnasia de Mendoza J=43 (com Desempate 43, sem 42)
+   classificação soma Desempate: 2024 Talleres de Remedios de Escalada J=39 (com Desempate 39, sem 38)
+   classificação soma Desempate: 2024 Atlético Rafaela J=40 (com Desempate 40, sem 38)
+   classificação soma Desempate: 2024 Brown de Adrogué J=39 (com Desempate 39, sem 38)
+   fase liga com grupo: 1982 Fase única: 462 de 462
+   fase liga com grupo: 1983 Fase única: 462 de 462
+   fase liga com grupo: 1984 Fase única: 462 de 462
+   fase liga com grupo: 1985 Fase única: 462 de 462
+   fase de grupos com jogos sem grupo: 1996/97 Primeira fase: 32 de 256
+   fase de grupos com jogos sem grupo: 1997/98 Fase final: 2 de 114
+   fase liga com grupo: 2014 Zona A Fase única: 110 de 110
+   fase liga com grupo: 2014 Zona B Fase única: 110 de 110
+   fase de grupos com jogos sem grupo: 2024 Primeira fase: 38 de 722
+   SAIU ... mais 88 casos de clube com 2+ jogos no dia
+   SAIU jogo repetido: 1998/99 1999-05-20 Arsenal de Sarandí x Instituto (2)
+   SAIU jogo repetido: 1998/99 1999-05-20 Atlético Tucumán x Chacarita Juniors (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Aldosivi x Almirante Brown de Arrecifes (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 All Boys x Almirante Brown de Arrecifes (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 All Boys x Atlético Rafaela (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 All Boys x Deportivo Morón (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 All Boys x Juventud Antoniana (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Almagro x Quilmes (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Arsenal de Sarandí x Defensa y Justicia (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Atlético Rafaela x Gimnasia de Concepción del Uruguay (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Atlético Rafaela x Quilmes (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Atlético Tucumán x Tigre (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Banfield x El Porvenir (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Central Córdoba de Rosario x Defensa y Justicia (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Chacarita Juniors x Defensa y Justicia (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Chacarita Juniors x Tigre (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Cipolletti x Defensa y Justicia (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Cipolletti x Godoy Cruz (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Cipolletti x Nueva Chicago (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Deportivo Español x Nueva Chicago (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 El Porvenir x Juventud Antoniana (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Gimnasia y Tiro x Juventud Antoniana (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Juventud Antoniana x San Martín de Tucumán (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Olimpo x San Martín de Mendoza (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 Olimpo x San Martín de Tucumán (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 San Martín de San Juan x San Martín de Tucumán (2)
+   SAIU jogo repetido: 1998/99 1999-06-19 San Miguel (Argentina) x Tigre (2)
+   SAIU jogo repetido: 1999/00 2000-05-27 Atlético Rafaela x Quilmes (2)
+   SAIU jogo repetido: 1999/00 2000-05-27 Huracán x San Martín de Mendoza (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Almagro x Juventud Antoniana (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Almagro x Los Andes (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Arsenal de Sarandí x Atlético Rafaela (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Arsenal de Sarandí x San Martín de San Juan (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Banfield x Gimnasia de Concepción del Uruguay (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Banfield x San Martín de Mendoza (2)
+   SAIU jogo repetido: 1999/00 2000-06-25 Independiente Rivadavia x Los Andes (2)
+   SAIU jogo repetido: 1999/00 2000-06-28 Atlético Rafaela x Quilmes (2)
+   SAIU jogo repetido: 1999/00 2000-06-28 Banfield x Los Andes (2)
+   SAIU jogo repetido: 2007/08 2008-06-14 Belgrano x Racing Club (2)
+   SAIU jogo repetido: 2007/08 2008-06-14 Gimnasia de Jujuy x Unión (2)
+===== col-2: edições 38 -> 40; jogos 8260 -> 8552; linhas class. 619 -> 651; clubes 89 -> 91
+  clubes novos no cadastro: ['Independiente Valle del Cauca', 'Inter de Palmira']
+  nomes_fonte Atlético FC de Cali: +['wikipedia:Atlético F. C.:2018-2026'] -['wikipedia:Atlético F. C.:2018-2025']
+  nomes_fonte Barranquilla FC: +['wikipedia:Barranquilla F. C.:2014-2026'] -['wikipedia:Barranquilla F. C.:2014-2025']
+  nomes_fonte Boca Juniors de Cali (refundado): +['wikipedia:Boca Juniors de Cali:2021-2026'] -['wikipedia:Boca Juniors de Cali:2021-2025']
+  nomes_fonte Bogotá FC: +['wikipedia:Bogotá F. C.:2014-2026'] -['wikipedia:Bogotá F. C.:2014-2025']
+  nomes_fonte Deportes Quindío: +['wikipedia:Deportes Quindío:2014-2026'] -['wikipedia:Deportes Quindío:2014-2025']
+  nomes_fonte Envigado: +['wikipedia:Envigado F. C.:2010-2026'] -['wikipedia:Envigado F. C.:2010']
+  nomes_fonte Leones FC: +['wikipedia:Itagüí Leones:2017-2026'] -['wikipedia:Itagüí Leones:2017-2025']
+  cadastro Orsomarso: / -> Valle del Cauca/Yumbo
+  nomes_fonte Orsomarso: +['wikipedia:Orsomarso:2016-2026'] -['wikipedia:Orsomarso:2016-2025']
+  nomes_fonte Patriotas Boyacá: +['wikipedia:Patriotas:2003-2026'] -['wikipedia:Patriotas:2003-2025']
+  nomes_fonte Real Cartagena: +['wikipedia:Real Cartagena:1995-2026'] -['wikipedia:Real Cartagena:1995-2025']
+  nomes_fonte Real Cundinamarca: +['wikipedia:Real Cundinamarca:2024-2026'] -['wikipedia:Real Cundinamarca:2024-2025']
+  nomes_fonte Real Santander: +['wikipedia:Real Santander:2011-2026'] -['wikipedia:Real Santander:2011-2025']
+  nomes_fonte Tigres FC: +['wikipedia:Tigres F. C.:2016-2026'] -['wikipedia:Tigres F. C.:2016-2025']
+  nomes_fonte Unión Magdalena: +['wikipedia:Unión Magdalena:2011-2026'] -['wikipedia:Unión Magdalena:2011-2024']
+  2026-I: EDIÇÃO NOVA camp=Envigado vice=Real Cartagena jogos=146 cl=16
+  2026-II: EDIÇÃO NOVA camp=Deportes Quindío vice=Boca Juniors de Cali (refundado) jogos=146 cl=16
+  -- varreduras (col-2) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+   data fora da edição: 2021-II 2022-03-10 Cortuluá x Unión Magdalena (Final)
+   classificação soma Desempate: 2006 Cortuluá J=44 (com Desempate 44, sem 42)
+   classificação soma Desempate: 2019 Boyacá Chicó J=46 (com Desempate 46, sem 44)
+   classificação soma Desempate: 2019 Cortuluá J=46 (com Desempate 46, sem 44)
+   classificação soma Desempate: 2021-I Deportes Quindío J=25 (com Desempate 25, sem 23)
+   classificação soma Desempate: 2021-I Atlético Huila J=23 (com Desempate 23, sem 21)
+   classificação soma Desempate: 2022 Atlético Huila J=42 (com Desempate 42, sem 40)
+   classificação soma Desempate: 2022 Deportes Quindío J=46 (com Desempate 46, sem 44)
+   fase de grupos com jogos sem grupo: 1995/96 Copa Concasa I: 11 de 76
+   fase de grupos com jogos sem grupo: 1995/96 Copa Concasa II: 14 de 97
+   fase liga com grupo: 2006 Torneo I: 162 de 162
+   fase liga com grupo: 2006 Torneo II: 162 de 162
+   fase liga com grupo: 2007 Torneo I: 162 de 162
+   fase liga com grupo: 2007 Torneo II: 162 de 162
+   fase liga com grupo: 2008 Copa Premier I: 162 de 162
+   fase liga com grupo: 2008 Copa Premier II: 162 de 162
+   fase liga com grupo: 2009 Copa Premier I: 162 de 162
+   fase de grupos com jogos sem grupo: 2009 Copa Premier I: Quadrangulares semifinais: 2 de 26
+   fase liga com grupo: 2009 Copa Premier II: 162 de 162
+   fase de grupos com jogos sem grupo: 2009 Copa Premier II: Quadrangulares semifinais: 2 de 26
+===== ecu-2: edições 76 -> 76; jogos 5403 -> 5403; linhas class. 380 -> 380; clubes 88 -> 88
+  cadastro Atlético Vinotinto: / -> Pichincha/Quito
+  1988: obs_cl 0->1; obs_edição mudou
+  -- varreduras (ecu-2) [NOVO = não estava em 773deb0b]:
+   clube com 2 jogos no dia: 2006 2ª etapa 2006-08-20 Deportivo Quevedo
+   total clube com 2+ jogos no dia: 1
+   data fora da edição: 1971 1972-01-30 Green Cross x Juventud Italiana (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-02-06 Juventud Italiana x Green Cross (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-03-05 Juventud Italiana x LDU de Portoviejo (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-03-12 LDU de Portoviejo x Juventud Italiana (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-05-07 Palestino (Equador) x Olmedo (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-05-10 Olmedo x Palestino (Equador) (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-05-10 LDU de Cuenca x Deportivo Cuenca (Desempate da promoção (contra a 1ª divisão))
+   data fora da edição: 1971 1972-05-17 Deportivo Cuenca x LDU de Cuenca (Desempate da promoção (contra a 1ª divisão))
+   fase liga com grupo: 2000 Apertura: 90 de 90
+   fase liga com grupo: 2002 Fase única: 180 de 180
+   fase liga com grupo: 2003 Fase única: 180 de 180
+   fase liga com grupo: 2010 Fase única: 265 de 265
+===== uru-2: edições 119 -> 119; jogos 6108 -> 6108; linhas class. 611 -> 611; clubes 69 -> 69
+  1953: obs_cl 0->1
+  1993: rebaixados +[] -['Cerrito']
+  classif 1993: Cerrito: situacao rebaixado->
+  -- varreduras (uru-2) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+   data fora da edição: 2023 2024-01-15 Rampla Juniors x Uruguay Montevideo (Semifinal)
+   data fora da edição: 2023 2024-01-15 Rentistas x Juventud de Las Piedras (Semifinal)
+   data fora da edição: 2023 2024-01-19 Uruguay Montevideo x Rampla Juniors (Semifinal)
+   data fora da edição: 2023 2024-01-19 Juventud de Las Piedras x Rentistas (Semifinal)
+   data fora da edição: 2023 2024-01-23 Rampla Juniors x Juventud de Las Piedras (Final)
+   data fora da edição: 2023 2024-01-27 Juventud de Las Piedras x Rampla Juniors (Final)
+   classificação soma Desempate: 1943 River Plate de Montevideo J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1943 Cerro J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1943 Progreso J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1943 Fénix J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1943 Colón de Montevideo J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1943 Wilson J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1953 Miramar J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1953 Progreso J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1953 Sud América J=16 (com Desempate 16, sem 14)
+   classificação soma Desempate: 1985 Oriental de La Paz J=19 (com Desempate 19, sem 18)
+   classificação soma Desempate: 1985 Colón de Montevideo J=19 (com Desempate 19, sem 18)
+   classificação soma Desempate: 1986 Villa Teresa J=22 (com Desempate 22, sem 21)
+   classificação soma Desempate: 1986 Oriental de La Paz J=19 (com Desempate 19, sem 18)
+   classificação soma Desempate: 1987 Liverpool de Montevideo J=23 (com Desempate 23, sem 21)
+   classificação soma Desempate: 1987 Fénix J=23 (com Desempate 23, sem 21)
+   classificação soma Desempate: 1987 Cerrito J=20 (com Desempate 20, sem 18)
+   classificação soma Desempate: 1991 Rampla Juniors J=19 (com Desempate 19, sem 18)
+   classificação soma Desempate: 1991 Villa Española J=19 (com Desempate 19, sem 18)
+   classificação soma Desempate: 1994 Sud América J=23 (com Desempate 23, sem 22)
+   classificação soma Desempate: 1994 Racing de Montevideo J=23 (com Desempate 23, sem 22)
+   classificação soma Desempate: 2009/10 Bella Vista J=24 (com Desempate 24, sem 22)
+   classificação soma Desempate: 2009/10 Miramar Misiones J=28 (com Desempate 28, sem 26)
+   classificação soma Desempate: 2012/13 Rentistas J=28 (com Desempate 28, sem 26)
+   classificação soma Desempate: 2012/13 Miramar Misiones J=34 (com Desempate 34, sem 32)
+   classificação soma Desempate: 2012/13 Villa Teresa J=28 (com Desempate 28, sem 26)
+   classificação soma Desempate: 2012/13 Huracán de Paso de la Arena J=28 (com Desempate 28, sem 26)
+   classificação soma Desempate: 2015/16 Rampla Juniors J=23 (com Desempate 23, sem 22)
+   classificação soma Desempate: 2015/16 Miramar Misiones J=21 (com Desempate 21, sem 20)
+   classificação soma Desempate: 2024 Montevideo City Torque J=35 (com Desempate 35, sem 33)
+   classificação soma Desempate: 2024 Uruguay Montevideo J=38 (com Desempate 38, sem 36)
+   fase de grupos com jogos sem grupo: 2015/16 Primeira fase: 2 de 51
+   fase liga com grupo: 2022 Competencia: 30 de 30
+   fase liga com grupo: 2023 Competencia: 43 de 43
+   fase liga com grupo: 2024 Competencia: 42 de 42
+   fase liga com grupo: 2025 Competencia: 42 de 42
+===== par-2: edições 107 -> 108; jogos 4527 -> 4879; linhas class. 377 -> 393; clubes 77 -> 78
+  clubes sumidos do cadastro: ['C.A.L.T.', 'Deportivo Meilicke']
+  clubes novos no cadastro: ['3 de Noviembre', 'Atlético Corrales', 'Paraguarí Atlético Club']
+  nomes_fonte 12 de Junio de Villa Hayes: +['wikipedia:12 de Junio:2024-2026'] -['wikipedia:12 de Junio:2024-2025']
+  nomes_fonte 12 de Octubre: +['lista:12 de Octubre:1997'] -[]
+  cadastro 12 de Octubre de Santo Domingo: / -> Asunción/Asunción
+  nomes_fonte Atlético Colegiales: +['lista:Atlético Colegiales:1982'] -[]
+  nomes_fonte Atlético Tembetary: +['lista:Atlético Tembetary:1959-1995', 'wikipedia:Atlético Tembetary:2024-2026'] -['wikipedia:Atlético Tembetary:2024']
+  nomes_fonte Benjamín Aceval: +['wikipedia:Benjamín Aceval:2026'] -[]
+  nomes_fonte Cerro Corá: +['lista:Cerro Corá:1986-1996'] -[]
+  nomes_fonte Cerro Porteño (reservas): +['lista:Cerro Porteño (B):1917-1920'] -['lista:Cerro Porteño (B):1920']
+  nomes_fonte Club Oriental (Paraguai): +['lista:Oriental:1981'] -[]
+  nomes_fonte Deportivo Capiatá: +['wikipedia:Deportivo Capiatá:2012-2026'] -['wikipedia:Deportivo Capiatá:2012-2025']
+  nomes_fonte Deportivo Santaní: +['wikipedia:Deportivo Santaní (C):2026', 'wikipedia:Deportivo Santaní:2012-2026'] -['wikipedia:Deportivo Santaní:2012-2025']
+  nomes_fonte Encarnación FC: +['wikipedia:Encarnación:2024-2026'] -['wikipedia:Encarnación:2024-2025']
+  nomes_fonte Fernando de la Mora: +['lista:Fernando de la Mora:1930', 'wikipedia:Fernando de la Mora:2012-2026'] -['wikipedia:Fernando de la Mora:2012-2025']
+  nomes_fonte General Caballero: +['lista:Deportivo Meilicke:1923', 'lista:General Caballero (Zeballos Cué):1928-1986', 'lista:General Caballero ZC:1958', 'lista:General Caballero:1964-1978'] -[]
+  nomes_fonte General Caballero JLM: +['wikipedia:General Caballero JLM:2019-2026'] -['wikipedia:General Caballero JLM:2019-2021']
+  nomes_fonte Guaireña: +['wikipedia:Guaireña:2017-2026'] -['wikipedia:Guaireña:2017-2025']
+  nomes_fonte Independiente de Campo Grande: +['wikipedia:Independiente:2014-2026'] -['wikipedia:Independiente:2014-2025']
+  nomes_fonte Nacional de Asunción: +['lista:Nacional:1979-1989'] -[]
+  nomes_fonte Olimpia de Itá: +['lista:Olimpia de Itá:1997'] -[]
+  nomes_fonte Presidente Hayes: +['lista:Presidente Hayes:1911-1991'] -[]
+  nomes_fonte Resistencia: +['lista:Resistencia:1966-1980', 'wikipedia:Resistencia:1998-2026'] -['wikipedia:Resistencia:1998-2025']
+  nomes_fonte River Plate de Asunción: +['lista:River Plate:1913-1987'] -[]
+  nomes_fonte Rubio Ñu: +['lista:Rubio Ñu:1926-1992'] -[]
+  nomes_fonte Silvio Pettirossi: +['lista:Silvio Pettirossi:1969-1996'] -[]
+  nomes_fonte Sol de América: +['lista:Sol de América:1910-1977', 'wikipedia:Sol de América:2023-2026'] -['wikipedia:Sol de América:2023-2025']
+  nomes_fonte Sport Colombia: +['lista:Sport Colombia:1940-1992'] -[]
+  nomes_fonte Sportivo Carapeguá: +['wikipedia:Sportivo Carapeguá:2011-2026'] -['wikipedia:Sportivo Carapeguá:2011-2025']
+  nomes_fonte Sportivo Luqueño: +['lista:Sportivo Luqueño:1924-1968', 'lista:Sportivo Luqueňo:1965-1966'] -[]
+  nomes_fonte Sportivo San Lorenzo: +['lista:San Lorenzo:1949-1987'] -[]
+  nomes_fonte Sportivo Trinidense: +['lista:Sportivo Trinidense:1993'] -[]
+  nomes_fonte Tacuary: +['lista:Tacuary:1985-1995', 'wikipedia:Tacuary:2013-2026'] -['wikipedia:Tacuary:2013-2025']
+  1917: vice ''->'Cerro Porteño (reservas)'; obs_edição mudou
+  1923: campeao 'Deportivo Meilicke'->'General Caballero'; obs_edição mudou
+  1929: campeao 'C.A.L.T.'->'Atlético Corrales'; obs_edição mudou
+  1930: obs_edição mudou
+  1931: obs_edição mudou
+  1937: obs_edição mudou
+  1940: obs_edição mudou
+  1954: obs_edição mudou
+  1967: obs_edição mudou
+  1977: obs_edição mudou
+  1999: terceiro 'Sportivo Iteño'->'Sport Colombia'
+  2000: terceiro 'Club Oriental (Paraguai)'->'Tacuary'; rebaixados +['12 de Octubre de Santo Domingo', 'Sport Barrio Guaraní'] -[]
+  2001: rebaixados +['Atlético Tembetary', 'Cerro Porteño PF', 'Club Oriental (Paraguai)', 'Rubio Ñu'] -[]
+  2002: rebaixados +['Olimpia de Itá'] -[]; fases [1:Apertura(liga) | 2:Clausura(liga) | 3:Semifinal(mata_mata) | 4:Final(mata_mata) | 5:Desempate da promoção (contra a 1ª divisão)(mata_mata) | 6:Desempate do rebaixamento(mata_mata)] -> [1:Apertura(liga) | 2:Clausura(liga) | 3:Semifinal(mata_mata) | 4:Final(mata_mata) | 5:Desempate do rebaixamento(mata_mata) | 6:Desempate da promoção (contra a 1ª divisão)(mata_mata)]
+  2003: terceiro 'Cerro Corá'->'General Caballero'; fases [1:Primeira fase(liga) | 2:Fase final(liga) | 3:Desempate da promoção (contra a 1ª divisão)(mata_mata) | 4:Desempate do rebaixamento(mata_mata)] -> [1:Primeira fase(liga) | 2:Fase final(liga) | 3:Desempate do rebaixamento(mata_mata) | 4:Desempate da promoção (contra a 1ª divisão)(mata_mata)]
+  2008: rebaixados +[] -['Fernando de la Mora']
+  2009: rebaixados +['Benjamín Aceval', 'Silvio Pettirossi'] -[]
+  2011: gols 409->406; wo 4->5; obs_cl 2->0
+      jogo Primeira fase: Cerro Porteño PF x Deportivo Capiatá (2011-08-07): placar 2-1->-, esp ''->'awd'
+      jogo Primeira fase: Atlético Colegiales x Fernando de la Mora (2011-09-18): placar 0-1->1-0
+  2012: gols 618->616; datas_vazias 9->0
+      jogo Fase única: Deportivo Santaní x 29 de Setiembre (2012-09-29): data -->2012-09-29
+      jogo Fase única: Deportivo Capiatá x Fernando de la Mora (2012-09-29): data -->2012-09-29
+      jogo Fase única: 2 de Mayo x General Díaz (2012-09-29): data -->2012-09-29
+      jogo Fase única: Sportivo San Lorenzo x General Caballero (2012-09-29): data -->2012-09-29
+      jogo Fase única: 3 de Febrero x Sportivo Iteño (2012-09-16): data -->2012-09-16
+      jogo Fase única: General Díaz x Paranaense FC (2012-07-20): placar 1-1->0-0
+      jogo Fase única: Resistencia x Sportivo Iteño (2012-09-29): data -->2012-09-29
+      jogo Fase única: Sportivo Trinidense x River Plate de Asunción (2012-09-29): data -->2012-09-29
+      jogo Fase única: 3 de Febrero x Atlético Colegiales (2012-09-29): data -->2012-09-29
+      jogo Fase única: Sport Colombia x Paranaense FC (2012-09-29): data -->2012-09-29
+  2013: terceiro 'Independiente de Campo Grande'->'Sportivo Trinidense'
+  2014: gols 545->543
+      jogo Primeira fase: Sportivo San Lorenzo x Resistencia (2014-09-14): data 2014-08-14->2014-09-14
+      jogo Primeira fase: Sportivo San Lorenzo x Sportivo Trinidense (2014-08-03): placar 2-3->1-2
+      jogo Primeira fase: Sportivo Iteño x Independiente de Campo Grande (2014-09-14): data 2014-08-14->2014-09-14
+      jogo Primeira fase: Sportivo Trinidense x Sport Colombia (2014-09-14): data 2014-08-14->2014-09-14
+      jogo Primeira fase: Cerro Porteño PF x Paranaense FC (2014-09-14): data 2014-08-14->2014-09-14
+  2015: gols 563->561; rebaixados +['12 de Octubre', 'Sportivo Carapeguá', 'Tacuary'] -[]
+      jogo Fase única: Fernando de la Mora x Sport Colombia (2015-09-26): placar 0-4->2-0
+  2016: rebaixados +['Cristóbal Colón de Ñemby'] -[]
+  2017: jogos 72->184; gols 212->483; obs_cl 1->0; rebaixados +['22 de Setiembre de Encarnación', 'Caacupé FBC', 'Olimpia de Itá'] -[]; obs_edição mudou
+      jogo Fase única: Deportivo Caaguazú x Resistencia: 0 -> 1 jogos
+      jogo Fase única: Caacupé FBC x Fernando de la Mora: 0 -> 1 jogos
+      jogo Fase única: Resistencia x Olimpia de Itá: 0 -> 1 jogos
+      jogo Fase única: 3 de Febrero x Martín Ledesma: 0 -> 1 jogos
+      jogo Fase única: Deportivo Santaní x Ovetense: 0 -> 1 jogos
+      jogo Fase única: Fulgencio Yegros x Sportivo Iteño: 0 -> 1 jogos
+      jogo Fase única: Olimpia de Itá x 22 de Setiembre de Encarnación: 0 -> 1 jogos
+      jogo Fase única: Olimpia de Itá x River Plate de Asunción: 0 -> 1 jogos
+      jogo Fase única: Resistencia x Deportivo Santaní: 0 -> 1 jogos
+      jogo Fase única: Guaireña x Fulgencio Yegros: 0 -> 1 jogos
+      jogo Fase única: Ovetense x 3 de Febrero: 0 -> 1 jogos
+      jogo Fase única: Fulgencio Yegros x Olimpia de Itá: 0 -> 1 jogos
+      ... mais 100 jogos mudados em 2017
+  2018: oficial '2 grupos + desempate'->'pontos corridos + desempate'; fases [1:Primeira fase(grupos,2) | 2:Desempate do acesso(mata_mata)] -> [1:Primeira fase(liga) | 2:Desempate do acesso(mata_mata)]
+      jogo Primeira fase: Sportivo Trinidense x Sportivo San Lorenzo (2018-04-15): grupo 'A'->''
+      jogo Primeira fase: Sportivo Trinidense x 2 de Mayo (2018-03-18): grupo 'A'->''
+      jogo Primeira fase: Martín Ledesma x Sportivo Iteño (2018-07-29): grupo 'B'->''
+      jogo Primeira fase: Rubio Ñu x Fernando de la Mora (2018-04-27): grupo 'A'->''
+      jogo Primeira fase: Sportivo San Lorenzo x Liberación (2018-03-23): grupo 'A'->''
+      jogo Primeira fase: Sportivo Iteño x Martín Ledesma (2018-04-21): grupo 'B'->''
+      jogo Primeira fase: Sportivo Trinidense x Fulgencio Yegros (2018-04-27): grupo 'A'->''
+      jogo Primeira fase: Guaireña x Resistencia (2018-09-09): grupo 'A'->''
+      jogo Primeira fase: Fulgencio Yegros x Fernando de la Mora (2018-07-01): grupo 'A'->''
+      jogo Primeira fase: 2 de Mayo x Sportivo Trinidense (2018-06-24): grupo 'A'->''
+      jogo Primeira fase: General Caballero x Sportivo Iteño (2018-08-12): grupo 'B'->''
+      jogo Primeira fase: 2 de Mayo x Liberación (2018-08-12): grupo 'A'->''
+      ... mais 98 jogos mudados em 2018
+  2019: oficial '2 grupos'->'pontos corridos'; rebaixados +['R.I. 3 Corrales'] -[]; fases [1:Fase única(grupos,2)] -> [1:Fase única(liga)]
+      jogo Fase única: Independiente de Campo Grande x 3 de Febrero (2019-06-23): grupo 'A'->''
+      jogo Fase única: 2 de Mayo x Independiente de Campo Grande (2019-05-05): grupo 'A'->''
+      jogo Fase única: Independiente de Campo Grande x Fernando de la Mora (2019-06-29): grupo 'A'->''
+      jogo Fase única: Resistencia x 3 de Febrero (2019-05-26): grupo 'A'->''
+      jogo Fase única: 3 de Febrero x Fernando de la Mora (2019-10-20): grupo 'A'->''
+      jogo Fase única: Guaireña x 12 de Octubre (2019-10-13): grupo 'A'->''
+      jogo Fase única: Atyrá FC x Guaireña (2019-11-17): grupo 'A'->''
+      jogo Fase única: Guaireña x Atyrá FC (2019-08-04): grupo 'A'->''
+      jogo Fase única: 2 de Mayo x Guaireña (2019-05-31): grupo 'A'->''
+      jogo Fase única: General Caballero JLM x Guaireña (2019-06-16): grupo 'A'->''
+      jogo Fase única: Guaireña x Independiente de Campo Grande (2019-07-21): grupo 'A'->''
+      jogo Fase única: Atyrá FC x Rubio Ñu (2019-05-12): grupo 'A'->''
+      ... mais 126 jogos mudados em 2019
+  2021: rebaixados +['Deportivo Capiatá', 'Fulgencio Yegros', 'General Díaz'] -[]
+  2022: rebaixados +['Guaraní de Trinidad', 'River Plate de Asunción', 'Sportivo Iteño'] -[]
+  2023: gols 632->634; rebaixados +['12 de Octubre', '24 de Setiembre de Valle Pucú', 'Atyrá FC'] -[]
+      jogo Fase única: Sol de América x Atyrá FC (2023-08-23): placar 1-0->2-1
+  2024: rebaixados +['3 de Febrero', 'Atlético Colegiales', 'Martín Ledesma'] -[]
+  2025: rebaixados +['Guaraní de Fram', 'Pastoreo', 'River Plate de Asunción'] -[]
+  2026: EDIÇÃO NOVA camp=Deportivo Santaní vice=General Caballero JLM jogos=240 cl=16
+  classif 1999: Sport Colombia: posicao 4->3; Sportivo Iteño: posicao 3->4
+  classif 2000: Tacuary: posicao 6->3; Club Oriental (Paraguai): posicao 3->4; 2 de Mayo: posicao 14->6; Rubio Ñu: posicao 4->7; Atlético Tembetary: posicao 9->8; Nacional de Asunción: posicao 7->9; River Plate de Asunción: posicao 11->10; Presidente Hayes: posicao 8->11 (+4)
+  classif 2001: 3 de Febrero: posicao 6->4; Presidente Hayes: posicao 4->6; Cerro Porteño PF: situacao ->rebaixado; Rubio Ñu: situacao ->rebaixado; Club Oriental (Paraguai): situacao ->rebaixado; Atlético Tembetary: situacao ->rebaixado
+  classif 2002: Universal de Encarnación: posicao 11->9; Olimpia de Itá: posicao 9->10, jogos 28->26, pontos 32->30, situacao ->rebaixado; River Plate de Asunción: posicao 10->11, jogos 28->26, pontos 32->30
+  classif 2003: General Caballero: posicao 4->3; Cerro Corá: posicao 3->4; Universal de Encarnación: posicao 9->7; Cerro Porteño PF: posicao 7->8, jogos 24->22, pontos 28->25; Atlético Colegiales: posicao 8->9, jogos 24->22, pontos 28->25
+  classif 2008: Fernando de la Mora: situacao rebaixado->
+  classif 2009: Benjamín Aceval: situacao ->rebaixado; Silvio Pettirossi: situacao ->rebaixado
+  classif 2011: Cerro Porteño PF: jogos 28->26, pontos 49->45, ajuste_pontos -3->0; Sportivo Carapeguá: jogos 28->26, pontos 46->45; Deportivo Capiatá: ajuste_pontos 3->0; Atlético Colegiales: posicao 9->7, pontos 30->33; Fernando de la Mora: posicao 7->9, pontos 34->31
+  classif 2013: 12 de Octubre: jogos 29->30, pontos 50->51; Sportivo Trinidense: posicao 4->3; Tacuary: posicao 5->4; Sport Colombia: posicao 6->5; Independiente de Campo Grande: posicao 3->6, pontos 50->47; River Plate de Asunción: posicao 15->13, jogos 29->30, pontos 29->33; Sportivo San Lorenzo: posicao 13->14; Martín Ledesma: posicao 14->15
+  classif 2014: Sportivo San Lorenzo: jogos 31->30, pontos 58->57; Deportivo Santaní: jogos 31->30, pontos 58->57
+  classif 2015: Fernando de la Mora: posicao 7->4, pontos 44->47; Deportivo Caaguazú: posicao 4->5; Sportivo Iteño: posicao 5->6; Resistencia: posicao 6->7; Sportivo Trinidense: posicao 13->12; Sport Colombia: posicao 12->13, pontos 32->29; Tacuary: situacao ->rebaixado; Sportivo Carapeguá: situacao ->rebaixado (+1)
+  classif 2016: Ovetense: jogos 31->30, pontos 39->38; Cristóbal Colón de Ñemby: jogos 31->30, pontos 35->34, situacao ->rebaixado
+  classif 2017: Ovetense: ajuste_pontos -3->0; 22 de Setiembre de Encarnación: situacao ->rebaixado; Caacupé FBC: situacao ->rebaixado; Olimpia de Itá: situacao ->rebaixado
+  classif 2018: Sportivo San Lorenzo: jogos 31->30, pontos 52->51; Fernando de la Mora: jogos 31->30, pontos 52->51
+  classif 2019: R.I. 3 Corrales: situacao ->rebaixado
+  classif 2021: Deportivo Capiatá: situacao ->rebaixado; General Díaz: situacao ->rebaixado; Fulgencio Yegros: situacao ->rebaixado
+  classif 2022: Guaraní de Trinidad: situacao ->rebaixado; River Plate de Asunción: situacao ->rebaixado; Sportivo Iteño: situacao ->rebaixado
+  classif 2023: 24 de Setiembre de Valle Pucú: situacao ->rebaixado; Atyrá FC: situacao ->rebaixado; 12 de Octubre: situacao ->rebaixado
+  classif 2024: Martín Ledesma: situacao ->rebaixado; 3 de Febrero: situacao ->rebaixado; Atlético Colegiales: situacao ->rebaixado
+  classif 2025: Pastoreo: situacao ->rebaixado; River Plate de Asunción: situacao ->rebaixado; Guaraní de Fram: situacao ->rebaixado
+  -- varreduras (par-2) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+   SAIU classificação soma Desempate: 2002 Olimpia de Itá J=28 (com Desempate 28, sem 26)
+   SAIU classificação soma Desempate: 2002 River Plate de Asunción J=28 (com Desempate 28, sem 26)
+   SAIU classificação soma Desempate: 2003 Atlético Colegiales J=24 (com Desempate 24, sem 22)
+   SAIU classificação soma Desempate: 2003 Cerro Porteño PF J=24 (com Desempate 24, sem 22)
+   SAIU classificação soma Desempate: 2011 Cerro Porteño PF J=28 (com Desempate 28, sem 26)
+   SAIU classificação soma Desempate: 2011 Sportivo Carapeguá J=28 (com Desempate 28, sem 26)
+   SAIU classificação soma Desempate: 2014 Deportivo Santaní J=31 (com Desempate 31, sem 30)
+   SAIU classificação soma Desempate: 2014 Sportivo San Lorenzo J=31 (com Desempate 31, sem 30)
+   SAIU classificação soma Desempate: 2016 Cristóbal Colón de Ñemby J=31 (com Desempate 31, sem 30)
+   SAIU classificação soma Desempate: 2016 Ovetense J=31 (com Desempate 31, sem 30)
+   SAIU classificação soma Desempate: 2018 Fernando de la Mora J=31 (com Desempate 31, sem 30)
+   SAIU classificação soma Desempate: 2018 Sportivo San Lorenzo J=31 (com Desempate 31, sem 30)
+   SAIU fase de grupos com jogos sem grupo: 2018 Primeira fase: 130 de 240
+   SAIU fase de grupos com jogos sem grupo: 2019 Fase única: 102 de 240
+===== arg-copa: edições 15 -> 15; jogos 952 -> 952; linhas class. 889 -> 889; clubes 174 -> 174
+  2014/15: (só jogos)
+      jogo Trinta-e-dois-avos de final: Colón x Sportivo Acassuso (2015-05-28): data 2015-05-27->2015-05-28
+      jogo Trinta-e-dois-avos de final: Estudiantes x Ramón Santamarina (2015-06-04): data 2015-06-03->2015-06-04
+  -- varreduras (arg-copa) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+===== chi-copa: edições 45 -> 45; jogos 4199 -> 4199; linhas class. 1472 -> 1472; clubes 195 -> 195
+  cadastro Green Cross de Santiago: Metropolitana/Santiago -> Metropolitana de Santiago/Santiago
+  2009: datas_vazias 40->12
+      jogo Primeira fase: Lautaro de Buin x Municipal La Pintana (2009-05-27): data -->2009-05-27
+      jogo Segunda fase: Deportes Santa Cruz x Ñuñoa (2009-06-27): data -->2009-06-27
+      jogo Primeira fase: General Velásquez x Academia Samuel Reyes (2009-05-27): data -->2009-05-27
+      jogo Primeira fase: Universidad Iberoamericana x Ferroviarios (2009-05-28): data -->2009-05-28
+      jogo Terceira fase: Iberia x Deportes Temuco (2009-07-22): data -->2009-07-22
+      jogo Terceira fase: Fernández Vial x Deportes Linares (2009-07-29): data -->2009-07-29
+      jogo Terceira fase: Colchagua x San Antonio Unido (2009-08-02): data -->2009-08-02
+      jogo Primeira fase: Deportes Cerro Navia x Pudahuel Barrancas (2009-05-27): data -->2009-05-27
+      jogo Primeira fase: Deportes Santa Cruz x Enfoque (2009-05-27): data -->2009-05-27
+      jogo Primeira fase: Ñuñoa x Real León (2009-05-27): data -->2009-05-27
+      jogo Terceira fase: Peñalolén x Trasandino (2009-08-02): data -->2009-08-02
+      jogo Segunda fase: Atlético Balmaceda x Trasandino de Socoroma (2009-06-28): data -->2009-06-28
+      ... mais 16 jogos mudados em 2009
+  2010: datas_vazias 12->0
+      jogo Primeira fase preliminar: Lautaro de Buin x Deportes Rengo (2010-04-03): data -->2010-04-03
+      jogo Primeira fase preliminar: Peñalolén x Deportes Cerro Navia (2010-04-03): data -->2010-04-03
+      jogo Segunda fase preliminar: Deportes Rengo x Academia Samuel Reyes (2010-04-18): data -->2010-04-18
+      jogo Primeira fase preliminar: Academia Quilpué x Pudahuel Barrancas (2010-04-04): data -->2010-04-04
+      jogo Segunda fase preliminar: Municipal Hijuelas x Enfoque (2010-04-17): data -->2010-04-17
+      jogo Segunda fase preliminar: Peñalolén x Pudahuel Barrancas (2010-04-17): data -->2010-04-17
+      jogo Segunda fase preliminar: Jugendland x Unión Santa María (2010-04-17): data -->2010-04-17
+      jogo Primeira fase preliminar: Deportes Valdivia x Unión Santa María (2010-04-03): data -->2010-04-03
+      jogo Primeira fase preliminar: General Velásquez x Academia Samuel Reyes (2010-04-03): data -->2010-04-03
+      jogo Primeira fase preliminar: Municipal Hijuelas x Real León (2010-04-03): data -->2010-04-03
+      jogo Primeira fase preliminar: Ferroviarios x Juventud Puente Alto (2010-04-04): data -->2010-04-04
+      jogo Segunda fase preliminar: Provincial Talagante x Juventud Puente Alto (2010-04-18): data -->2010-04-18
+  2011: oficial 'mata-mata'->'fase de grupos e mata-mata'; nfases 8->7; obs_edição mudou; fases [1:Fase preliminar(mata_mata) | 2:Primeira fase preliminar(mata_mata) | 3:Segunda fase preliminar(mata_mata) | 4:Primeira fase(mata_mata) | 5:Segunda fase(mata_mata) | 6:Quartas de final(mata_mata) | 7:Semifinal(mata_mata) | 8:Final(mata_mata)] -> [1:Fase preliminar(mata_mata) | 2:Primeira fase preliminar(mata_mata) | 3:Segunda fase preliminar(mata_mata) | 4:Fase de pontos(liga) | 5:Quartas de final(mata_mata) | 6:Semifinal(mata_mata) | 7:Final(mata_mata)]
+      jogo Primeira fase: Audax Italiano x Palestino: 1 -> 0 jogos
+      jogo Segunda fase: Lota Schwager x Deportes Concepción: 1 -> 0 jogos
+      jogo Fase de pontos: Unión Temuco x Deportivo Quesos Kumey: 0 -> 1 jogos
+      jogo Fase de pontos: Unión San Felipe x Universidad de Chile: 0 -> 1 jogos
+      jogo Primeira fase: Rangers de Talca x Curicó Unido: 1 -> 0 jogos
+      jogo Fase de pontos: Municipal La Pintana x Unión Española: 0 -> 1 jogos
+      jogo Primeira fase: Deportes Copiapó x Coquimbo Unido: 1 -> 0 jogos
+      jogo Primeira fase: Municipal Mejillones x San Marcos de Arica: 1 -> 0 jogos
+      jogo Primeira fase: Deportes Temuco x Unión Temuco: 1 -> 0 jogos
+      jogo Fase de pontos: Deportes Puerto Montt x Huachipato: 0 -> 1 jogos
+      jogo Fase de pontos: Deportivo Quesos Kumey x Deportes Puerto Montt: 0 -> 1 jogos
+      jogo Segunda fase: Ñublense x Naval de Talcahuano: 1 -> 0 jogos
+      ... mais 38 jogos mudados em 2011
+  2012/13: datas_vazias 2->0
+      jogo Primeira fase: Deportes Barnechea x Enfoque (2012-06-27): data -->2012-06-27
+      jogo Oitavas de final: Palestino x Coquimbo Unido (2012-11-07): data -->2012-11-07
+  2014/15: (só jogos)
+      jogo Oitavas de final: San Luis de Quillota x Unión Española (2014-10-07): data 2014-10-08->2014-10-07
+      jogo Oitavas de final: Coquimbo Unido x Deportes Antofagasta (2014-10-09): data 2014-10-08->2014-10-09
+      jogo Oitavas de final: Curicó Unido x Audax Italiano (2014-10-09): data 2014-10-08->2014-10-09
+  2016: (só jogos)
+      jogo Primeira fase: Rangers de Talca x O'Higgins (2016-07-09): data 2016-07-08->2016-07-09
+      jogo Primeira fase: Ñublense x Colo Colo (2016-07-09): data 2016-07-08->2016-07-09
+      jogo Primeira fase: Deportes Copiapó x Cobresal (2016-07-09): data 2016-07-08->2016-07-09
+      jogo Primeira fase: Deportes Puerto Montt x Deportes Temuco (2016-07-09): data 2016-07-08->2016-07-09
+      jogo Primeira fase: Unión La Calera x San Luis de Quillota (2016-07-09): data 2016-07-08->2016-07-09
+  2017: datas_vazias 2->3
+      jogo Primeira fase: Iberia x Deportes Concepción (2017-07-09): data 2017-07-09->-
+  2018: (só jogos)
+      jogo Terceira fase: Cobreloa x San Marcos de Arica (2018-06-23): data 2018-06-22->2018-06-23
+      jogo Terceira fase: Audax Italiano x Unión Española (2018-06-23): data 2018-06-22->2018-06-23
+      jogo Terceira fase: Deportes Copiapó x Huachipato (2018-06-23): data 2018-06-22->2018-06-23
+  2019/20: wo 1->2
+      jogo Segunda fase: Palestino x Santiago Morning (2019-06-05): esp ''->'wo'
+  2021: datas_vazias 1->2
+      jogo Segunda fase: Santiago Wanderers x Deportes Concepción (2021-06-21): data 2021-06-21->-
+      jogo Terceira fase: Deportes Temuco x Huachipato (2021-07-01): data 2021-06-30->2021-07-01
+      jogo Segunda fase: Deportes Barnechea x Palestino (2021-06-22): data 2021-06-21->2021-06-22
+      jogo Terceira fase: Ñublense x O'Higgins (2021-07-01): data 2021-06-30->2021-07-01
+      jogo Segunda fase: Deportes Iquique x Universidad Católica (2021-06-22): data 2021-06-21->2021-06-22
+      jogo Segunda fase: Fernández Vial x Cobresal (2021-06-22): data 2021-06-21->2021-06-22
+      jogo Terceira fase: Deportes La Serena x Colo Colo (2021-07-01): data 2021-06-30->2021-07-01
+      jogo Terceira fase: Universidad de Chile x Fernández Vial (2021-07-01): data 2021-06-30->2021-07-01
+      jogo Segunda fase: Deportes Antofagasta x Coquimbo Unido (2021-06-22): data 2021-06-21->2021-06-22
+  2023: (só jogos)
+      jogo Segunda fase preliminar: Liga Universitaria x Bories (2023-03-08): pên -->2-4
+  classif 2011: Unión Temuco: posicao 10->9; Unión Española: posicao 34->10; Santiago Wanderers: posicao 20->12; Curicó Unido: posicao 30->13; Universidad de Chile: posicao 21->14; Ñublense: posicao 22->15; Municipal Mejillones: posicao 9->16; San Marcos de Arica: posicao 15->17 (+17)
+  -- varreduras (chi-copa) [NOVO = não estava em 773deb0b]:
+   clube com 2 jogos no dia: 1993 1993-03-20 Huachipato
+   clube com 2 jogos no dia: 1993 1993-03-20 Provincial Osorno
+   clube com 2 jogos no dia: 1994 1994-03-19 Rangers de Talca
+   clube com 2 jogos no dia: 1994 1994-03-26 Universidad Católica
+   clube com 2 jogos no dia: 1996 1996-03-10 Deportes Temuco
+   clube com 2 jogos no dia: 1996 1996-11-26 Colo Colo
+   total clube com 2+ jogos no dia: 6
+   fase de grupos com jogos sem grupo: 1992 Fase de grupos: 20 de 160
+   fase de grupos com jogos sem grupo: 1993 Fase de grupos: 18 de 157
+   fase de grupos com jogos sem grupo: 1994 Fase de grupos: 160 de 160
+   fase de grupos com jogos sem grupo: 1996 Fase de grupos: 48 de 48
+   fase liga com grupo: 2024 Primeira fase preliminar: 3 de 3
+===== col-copa: edições 21 -> 21; jogos 2441 -> 2441; linhas class. 654 -> 654; clubes 57 -> 57
+  cadastro Orsomarso: / -> Valle del Cauca/Yumbo
+  1956-57: EDIÇÃO NOVA camp= vice= jogos=0 cl=0
+  2014: gols 504->505; obs_edição mudou
+      jogo Quartas de final: Independiente Santa Fe x Deportes Quindío (2014-10-08): placar 2-1->2-2
+  2020: gols 129->127; obs_edição mudou
+      jogo Oitavas de final: Independiente Santa Fe x América de Cali (2020-11-18): placar 1-1->0-0
+  classif 2014: Independiente Santa Fe: pontos 46->44; Deportes Quindío: pontos 21->22
+  -- varreduras (col-copa) [NOVO = não estava em 773deb0b]:
+   jogo repetido: 2011 2011-07-13 Real Santander x Águilas Doradas (2)
+   clube com 2 jogos no dia: 2011 2011-07-13 Real Santander
+   clube com 2 jogos no dia: 2011 2011-07-13 Águilas Doradas
+   clube com 2 jogos no dia: 2012 2012-06-05 Academia FC
+   clube com 2 jogos no dia: 2012 2012-06-05 Bogotá FC
+   clube com 2 jogos no dia: 2012 2012-06-05 Expreso Rojo
+   clube com 2 jogos no dia: 2012 2012-06-05 Independiente Santa Fe
+   clube com 2 jogos no dia: 2012 2012-06-05 Internacional de Bogotá
+   clube com 2 jogos no dia: 2012 2012-06-05 Millonarios
+   clube com 2 jogos no dia: 2012 2012-06-06 Atlético Huila
+   clube com 2 jogos no dia: 2012 2012-06-06 Deportes Quindío
+   clube com 2 jogos no dia: 2012 2012-06-06 Deportes Tolima
+   clube com 2 jogos no dia: 2012 2012-06-06 Deportivo Pereira
+   clube com 2 jogos no dia: 2012 2012-06-06 Fortaleza CEIF
+   clube com 2 jogos no dia: 2012 2012-06-06 Once Caldas
+   clube com 2 jogos no dia: 2013 2013-04-24 Atlético Huila
+   clube com 2 jogos no dia: 2013 2013-04-24 Deportes Quindío
+   clube com 2 jogos no dia: 2013 2013-04-24 Deportes Tolima
+   clube com 2 jogos no dia: 2013 2013-04-24 Deportivo Pereira
+   clube com 2 jogos no dia: 2013 2013-04-24 Fortaleza CEIF
+   clube com 2 jogos no dia: 2013 2013-04-24 Once Caldas
+   clube com 2 jogos no dia: 2013 2013-04-25 Bogotá FC
+   clube com 2 jogos no dia: 2013 2013-04-25 Expreso Rojo
+   clube com 2 jogos no dia: 2013 2013-04-25 Independiente Santa Fe
+   clube com 2 jogos no dia: 2013 2013-04-25 Internacional de Bogotá
+   clube com 2 jogos no dia: 2013 2013-04-25 Llaneros FC
+   clube com 2 jogos no dia: 2013 2013-04-25 Millonarios
+   clube com 2 jogos no dia: 2014 2014-08-20 Cortuluá
+   clube com 2 jogos no dia: 2014 2014-08-20 Universitario de Popayán
+   total clube com 2+ jogos no dia: 28
+===== ecu-copa: edições 5 -> 5; jogos 274 -> 274; linhas class. 202 -> 202; clubes 110 -> 110
+  cadastro Atlético Vinotinto: / -> Pichincha/Quito
+  -- varreduras (ecu-copa) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+===== par-copa: edições 7 -> 7; jogos 296 -> 296; linhas class. 286 -> 287; clubes 110 -> 110
+  cadastro 12 de Octubre de Santo Domingo: / -> Asunción/Asunción
+  nomes_fonte 3 de Febrero: +[] -['rsssf:3 de Februero FBC:2019']
+  nomes_fonte 3 de Febrero de Asunción: +['rsssf:3 de Februero FBC:2019'] -[]
+  2019: ncl 62->63; clubes+ ['3 de Febrero de Asunción']
+      jogo Primeira fase: 3 de Febrero x Nacional de Asunción: 1 -> 0 jogos
+      jogo Primeira fase: 3 de Febrero de Asunción x Nacional de Asunción: 0 -> 1 jogos
+  classif 2019: 3 de Febrero: posicao 18->17, jogos 3->2; Sportivo San Lorenzo: posicao 17->18; Atlántida: posicao 47->48; Deportivo Caaguazú: posicao 48->49; Fulgencio Yegros: posicao 49->50; Resistencia: posicao 50->51; Sport Valenzolano: posicao 51->52; 1° de Marzo (FDM): posicao 52->53 (+10)
+  -- varreduras (par-copa) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+===== uru-copa: edições 4 -> 4; jogos 221 -> 221; linhas class. 222 -> 222; clubes 100 -> 100
+  -- varreduras (uru-copa) [NOVO = não estava em 773deb0b]:
+   total clube com 2+ jogos no dia: 0
+===== ven-copa: edições 66 -> 66; jogos 1457 -> 1457; linhas class. 802 -> 802; clubes 167 -> 167
+  2007: datas_vazias 30->22
+      jogo Quartas de final: Deportivo Anzoátegui x Monagas SC (2007-10-10): data -->2007-10-10
+      jogo Quartas de final: Guaros de Lara x Unión Atlético Maracaibo (2007-10-10): data -->2007-10-10
+      jogo Quartas de final: Zamora FC x Atlético El Vigía (2007-10-10): data -->2007-10-10
+      jogo Segunda fase: Zamora FC x Llaneros de Guanare (2007-09-12): data -->2007-09-12
+      jogo Segunda fase: Estudiantes de Mérida x Atlético El Vigía (2007-09-12): data -->2007-09-12
+      jogo Quartas de final: Aragua FC x Caracas FC (2007-10-10): data -->2007-10-10
+      jogo Semifinal: Unión Atlético Maracaibo x Atlético El Vigía (2008-03-19): data -->2008-03-19
+      jogo Semifinal: Deportivo Anzoátegui x Aragua FC (2007-11-18): data -->2007-11-18
+  2008: datas_vazias 15->0
+      jogo Terceira fase: Caracas FC x Deportivo Anzoátegui (2008-09-24): data -->2008-09-24
+      jogo Terceira fase: Atlético Varyná x Baralt FC (2008-09-24): data -->2008-09-24
+      jogo Terceira fase: Estudiantes de Mérida x Policía de Lara (2008-09-24): data -->2008-09-24
+      jogo Terceira fase: Deportivo Italia x Minasoro (2008-09-25): data -->2008-09-25
+      jogo Quartas de final: Deportivo Anzoátegui x Atlético Varyná (2008-10-15): data -->2008-10-15
+      jogo Semifinal: Deportivo Anzoátegui x Atlético El Vigía (2008-11-26): data -->2008-11-26
+      jogo Terceira fase: Llaneros de Guanare x Atlético El Vigía (2008-09-24): data -->2008-09-24
+      jogo Semifinal: Unión Atlético San Antonio x Estudiantes de Mérida (2008-10-29): data -->2008-10-29
+      jogo Terceira fase: Real Esppor x Aragua FC (2008-10-01): data -->2008-10-01
+      jogo Segunda fase: Guaros de Lara x Portuguesa FC (2008-09-07): data -->2008-09-07
+      jogo Terceira fase: Carabobo FC x UNEFA FC (2008-09-24): data -->2008-09-24
+      jogo Segunda fase: Carabobo FC x Estrella Roja (2008-09-07): data -->2008-09-07
+      ... mais 3 jogos mudados em 2008
+  2009: datas_vazias 10->2; fora 2->0
+      jogo Oitavas de final: Caracas FC x SD Centro Ítalo (2009-09-24): data -->2009-09-24
+      jogo Oitavas de final: Deportivo Italia x Real Esppor (2009-09-23): data -->2009-09-23
+      jogo Oitavas de final: Deportivo Táchira x Estudiantes de Mérida (2009-09-23): data -->2009-09-23
+      jogo Segunda fase: Yaracuyanos x Carabobo FC (2009-09-09): data -->2009-09-09
+      jogo Oitavas de final: Deportivo Lara x Carabobo FC (2009-09-23): data -->2009-09-23
+      jogo Oitavas de final: Zamora FC x Llaneros de Guanare (2009-09-23): data -->2009-09-23
+      jogo Final: Trujillanos x Caracas FC (2008-04-02): data 2008-04-02->-
+      jogo Oitavas de final: Atlético Venezuela x Deportivo Anzoátegui (2009-09-30): data -->2009-09-30
+      jogo Oitavas de final: Mineros de Guayana x Monagas SC (2009-09-23): data -->2009-09-23
+      jogo Segunda fase: Atlético El Vigía x Trujillanos (2009-09-09): data -->2009-09-09
+      jogo Oitavas de final: Zulia FC x Trujillanos (2009-09-23): data -->2009-09-23
+      jogo Final: Caracas FC x Trujillanos (2008-04-16): data 2008-04-16->-
+  2011: datas_vazias 15->29
+      jogo Primeira fase: Lotería del Táchira x Estudiantes de Mérida (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Llaneros de Guanare x Zulia FC (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Portuguesa FC x Deportivo Lara (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Fundación Cesarger x Deportivo Anzoátegui (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: SC Guaraní (Venezuela) x Aragua FC (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Ureña SC x Atlético El Vigía (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Minasoro x Mineros de Guayana (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Atlético Socopó x Zamora FC (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: UA Aragua x Deportivo Italia (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Angostura FC x Monagas SC (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Atlético Miranda x Real Esppor (2011-08-31): data 2011-08-31->-
+      jogo Primeira fase: Universidad Central x Caracas FC (2011-08-31): data 2011-08-31->-
+      ... mais 2 jogos mudados em 2011
+  2012: datas_vazias 18->32
+      jogo Primeira fase: Trujillanos x Zulia FC (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Llaneros de Guanare x Zamora FC (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Ureña SC x Estudiantes de Mérida (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Deportivo San Antonio x Deportivo Táchira (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Angostura FC x Monagas SC (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Deportivo Metropolitano x Real Esppor (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Universidad Central x Aragua FC (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Tucanes de Amazonas x Deportivo Italia (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Atlético Miranda x Caracas FC (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Arroceros de Calabozo x Atlético Venezuela (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Lotería del Táchira x Atlético El Vigía (2012-08-29): data 2012-08-29->-
+      jogo Primeira fase: Estrella Roja x Deportivo Anzoátegui (2012-08-29): data 2012-08-29->-
+      ... mais 2 jogos mudados em 2012
+  2013: datas_vazias 20->38
+      jogo Segunda fase: Ureña SC x Deportivo Táchira (2013-08-28): data 2013-08-28->-
+      jogo Primeira fase: Universidad Central x Arroceros de Calabozo (2013-08-14): data 2013-08-14->-
+      jogo Segunda fase: Guatire FC x Tucanes de Amazonas (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: Deportivo San Antonio x Atlético El Vigía (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: Portuguesa FC x Deportivo Lara (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: Estudiantes de Caroní x Mineros de Guayana (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: Metropolitanos x Deportivo La Guaira (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: Carabobo FC x Estudiantes de Mérida (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: SC Guaraní (Venezuela) x Aragua FC (2013-08-28): data 2013-08-28->-
+      jogo Segunda fase: Monagas SC x Deportivo Italia (2013-08-28): data 2013-08-28->-
+      jogo Primeira fase: Unión Atlético Falcón x Universidad de Los Andes (2013-08-14): data 2013-08-14->-
+      jogo Segunda fase: Policía de Lara x Llaneros de Guanare (2013-08-28): data 2013-08-28->-
+      ... mais 6 jogos mudados em 2013
+  2014: datas_vazias 23->37
+      jogo Primeira fase: Policía de Lara x Deportivo Lara (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Estudiantes de Caracas SC x Atlético Venezuela (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Metropolitanos x Llaneros de Guanare (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: GV Maracay x Aragua FC (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Universidad Central x Deportivo La Guaira (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Angostura FC x Mineros de Guayana (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Margarita FC x Deportivo Anzoátegui (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Portuguesa FC x Estudiantes de Mérida (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Yaracuyanos x Carabobo FC (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Ureña SC x Deportivo Táchira (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Monagas SC x Deportivo Italia (2014-08-13): data 2014-08-13->-
+      jogo Primeira fase: Atlético El Vigía x Trujillanos (2014-08-13): data 2014-08-13->-
+      ... mais 2 jogos mudados em 2014
+  2015: datas_vazias 21->42
+      jogo Segunda fase: Deportivo JBL Zulia x Estudiantes de Mérida (2015-07-29): data 2015-07-29->-
+      jogo Segunda fase: Estudiantes de Caracas SC x Atlético Venezuela (2015-07-29): data 2015-07-29->-
+      jogo Primeira fase: REDI Colón x Deportivo JBL Zulia (2015-07-08): data 2015-07-08->-
+      jogo Segunda fase: Zamora FC x Atlético Socopó (2015-07-29): data 2015-07-29->-
+      jogo Segunda fase: Arroceros de Calabozo x Tucanes de Amazonas (2015-07-29): data 2015-07-29->-
+      jogo Segunda fase: Unión Atlético Falcón x Zulia FC (2015-07-29): data 2015-07-29->-
+      jogo Segunda fase: Diamantes de Guayana x Mineros de Guayana (2015-07-29): data 2015-07-29->-
+      jogo Primeira fase: Potros de Barinas x Llaneros de Guanare (2015-07-08): data 2015-07-08->-
+      jogo Segunda fase: Portuguesa FC x Deportivo Lara (2015-07-29): data 2015-07-29->-
+      jogo Primeira fase: Universidad Central x Arroceros de Calabozo (2015-07-08): data 2015-07-08->-
+      jogo Segunda fase: Ureña SC x Trujillanos (2015-07-29): data 2015-07-29->-
+      jogo Primeira fase: Angostura FC x Petroleros de Anzoátegui (2015-07-08): data 2015-07-08->-
+      ... mais 9 jogos mudados em 2015
+  2016: datas_vazias 23->46
+      jogo Segunda fase: Universidad Central x Deportivo La Guaira (2016-07-13): data 2016-07-13->-
+      jogo Terceira fase: Monagas SC x Deportivo Anzoátegui (2016-08-24): data 2016-08-10->2016-08-24
+      jogo Segunda fase: Margarita FC x Deportivo Anzoátegui (2016-07-13): data 2016-07-13->-
+      jogo Segunda fase: Atlético Socopó x Zamora FC (2016-07-13): data 2016-07-13->-
+      jogo Segunda fase: Academia Puerto Cabello x Deportivo Lara (2016-07-13): data 2016-07-13->-
+      jogo Segunda fase: Metropolitanos x Aragua FC (2016-07-13): data 2016-07-13->-
+      jogo Primeira fase: Potros de Barinas x Llaneros de Guanare (2016-06-28): data 2016-06-28->-
+      jogo Primeira fase: Arroceros de Calabozo x Atlético Venezuela (2016-06-28): data 2016-06-28->-
+      jogo Primeira fase: Estudiantes de Caracas SC x Deportivo Italia (2016-06-28): data 2016-06-28->-
+      jogo Segunda fase: Portuguesa FC x Llaneros de Guanare (2016-07-13): data 2016-07-13->-
+      jogo Terceira fase: Atlético Venezuela x Mineros de Guayana (2016-08-11): data 2016-08-10->2016-08-11
+      jogo Primeira fase: Real Frontera x Ureña SC (2016-06-28): data 2016-06-28->-
+      ... mais 15 jogos mudados em 2016
+  2017: datas_vazias 60->47; fora 1->0
+      jogo Segunda fase: Deportivo Nueva Esparta x Margarita FC (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Pacairigua x Tucanes de Amazonas (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Yaracuy FC x Yaracuyanos (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Ureña SC x Real Frontera (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: El Vigía FC x Universidad de Los Andes (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: GV Maracay x Estudiantes de Caracas SC (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Minasoro x Angostura FC (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Hermandad Gallega x Petroleros de Anzoátegui (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Internacional Turén x Atlético Guanare (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: LALA FC x Chicó de Guayana (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Deportivo Italia x Universidad Central (2017-05-24): data -->2017-05-24
+      jogo Segunda fase: Independiente La Fría x Titanes FC (2017-05-24): data -->2017-05-24
+      ... mais 3 jogos mudados em 2017
+  2018: datas_vazias 29->0
+      jogo Dezesseis-avos de final: LALA FC x Monagas SC (2018-08-08): data -->2018-08-08
+      jogo Dezesseis-avos de final: Real Frontera x Deportivo Táchira (2018-08-08): data -->2018-08-08
+      jogo Dezesseis-avos de final: Yaracuyanos x Carabobo FC (2018-08-08): data -->2018-08-08
+      jogo Dezesseis-avos de final: Universidad de Los Andes x Zamora FC (2018-08-08): data -->2018-08-08
+      jogo Dezesseis-avos de final: Metropolitanos x Academia Puerto Cabello (2018-08-14): data -->2018-08-14
+      jogo Dezesseis-avos de final: Trujillanos x Deportivo JBL Zulia (2018-08-14): data -->2018-08-14
+      jogo Dezesseis-avos de final: Aragua FC x Libertador FC (2018-08-14): data -->2018-08-14
+      jogo Dezesseis-avos de final: Deportivo Lara x Yaracuy FC (2018-08-14): data -->2018-08-14
+      jogo Dezesseis-avos de final: Atlético Venezuela x Estudiantes de Caracas SC (2018-08-14): data -->2018-08-14
+      jogo Dezesseis-avos de final: Angostura FC x Mineros de Guayana (2018-08-08): data -->2018-08-08
+      jogo Dezesseis-avos de final: Portuguesa FC x Llaneros de Guanare (2018-08-14): data -->2018-08-14
+      jogo Dezesseis-avos de final: Margarita FC x Deportivo Anzoátegui (2018-08-08): data -->2018-08-08
+      ... mais 17 jogos mudados em 2018
+  -- varreduras (ven-copa) [NOVO = não estava em 773deb0b]:
+   jogo repetido: 1948 1948-10-24 La Salle x Pampero (2)
+   clube com 2 jogos no dia: 1948 1948-10-24 La Salle
+   clube com 2 jogos no dia: 1948 1948-10-24 Pampero
+   clube com 2 jogos no dia: 2025 2025-08-20 Deportivo Táchira
+   total clube com 2+ jogos no dia: 3
+   data fora da edição: 1935 1936-01-05 Unión SC x Dos Caminos (Final)
+   data fora da edição: 1935 1936-01-12 Unión SC x Dos Caminos (Final)
+   fase liga com grupo: 1947 Fase de grupos: 6 de 6
+   fase liga com grupo: 1994 Fase de grupos: 61 de 61
+   SAIU data fora da edição: 2009 2008-04-02 Trujillanos x Caracas FC (Final)
+   SAIU data fora da edição: 2009 2008-04-16 Caracas FC x Trujillanos (Final)
+   SAIU data fora da edição: 2017 2015-09-06 Atlético Venezuela x Estudiantes de Caracas SC (Oitavas de final)

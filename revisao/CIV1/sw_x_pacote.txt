@@ -1,0 +1,291 @@
+temporada	casado	placar igual	placar dif	data igual	data dif	sem par	pacote sem data
+2007	105	104	1	96	9	0	0
+2008	107	104	3	103	4	0	0
+2009	106	106	0	106	0	0	0
+2010	103	103	0	103	0	0	0
+2011	0	0	0	0	0	105	0
+2012	0	0	0	0	0	106	0
+2012/13	105	104	1	100	5	0	0
+2013/14	105	105	0	100	5	0	0
+2014/15	106	105	1	103	3	0	0
+2015/16	104	103	1	104	0	0	0
+2016/17	105	105	0	103	2	0	0
+2017/18	105	105	0	97	8	0	0
+2018/19	105	104	1	104	1	0	0
+2019/20	105	105	0	104	1	0	0
+2020/21	94	93	1	94	0	2	0
+2021/22	104	104	0	104	0	0	0
+2022/23	104	104	0	104	0	0	0
+2023/24	106	105	1	106	0	0	0
+2024/25	109	108	1	108	1	0	0
+2025/26	105	105	0	105	0	0	0
+TOTAL {'casado': 1883, 'placar igual': 1872, 'data igual': 1844, 'data diferente': 39, 'placar diferente': 11, 'sem par no pacote': 213}
+
+== placar diferente (temporada, data pacote, mandante, visitante, pacote, esp, soccerway, data sw, fonte_id, obs)
+2007 | 2007-10-18 | SC Gagnoa | ASEC Mimosas | (1, 1) |  | (0, 0) | 2007-10-18 | rsssf:ivo07:292 | 
+2008 | 2008-06-14 | Issia Wazi | Stella Club d'Adjamé | (2, 1) |  | (1, 1) | 2008-11-23 | rsssf:ivo08:243 | 
+2008 | 2008-10-05 | SOA | Réveil Club de Daloa | (4, 0) |  | (0, 0) | 2008-10-05 | rsssf:ivo08:385 | 
+2008 | 2008-11-23 | Stella Club d'Adjamé | Issia Wazi | (1, 1) |  | (1, 2) | 2008-06-14 | rsssf:ivo08:436 | 
+2012/13 | 2013-06-03 | Africa Sports | Séwé Sport | (0, 2) | awd | (0, 3) | 2013-06-03 | rsssf:ivo2013:301 | decidido fora de campo; Africa dns; awarded 0-2 win to Séwé and 0-5 loss to Africa
+2014/15 | 2015-05-23 | Séwé Sport | AS Tanda | None | abd | (0, 0) | 2015-05-23 | rsssf:ivo2015:280 | abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 55' due to heavy rain
+2015/16 | 2016-08-21 | Jeunesse Club d'Abidjan | Stade d'Abidjan | (1, 3) |  | (2, 3) | 2016-08-21 | rsssf:ivo2016:369 | also reported 2-3
+2018/19 | 2019-03-09 | SOA | Africa Sports | (3, 0) | awd | (2, 2) | 2019-03-09 | rsssf:ivo2019:289 | decidido fora de campo; awarded 3-0; originally 2-2, Africa Sports fielded ineligible play
+2020/21 | 2021-05-02 | Africa Sports | ES Bafing | (0, 3) | awd | (0, 0) | 2021-05-02 | rsssf:ivo2021:169 | decidido fora de campo; awarded 0-3; originally 0-0, Africa fielded ineligible player
+2023/24 | 2024-06-01 | SOL FC | AS Indenié | (2, 0) |  | (3, 0) | 2024-06-01 | rsssf:ivo2024:440 | 
+2024/25 | 2024-12-18 | Inova SCA | SOL FC | (1, 2) |  | (0, 0) | 2025-02-16 | rsssf:ivo2025:83 | 
+
+== data diferente (temporada, pacote, sw, dias, m, v, fonte_id)
+2007 | 2007-11-29 | 2007-11-25 | -4 | ES Bingerville | AS Denguélé | rsssf:ivo07:339
+2007 | 2007-11-29 | 2007-11-25 | -4 | Issia Wazi | SC Gagnoa | rsssf:ivo07:343
+2007 | 2007-11-29 | 2007-11-25 | -4 | Lagoké FC | Jeunesse Club d'Abidjan | rsssf:ivo07:344
+2007 | 2007-11-29 | 2007-11-25 | -4 | Sabé Sports | Séwé Sport | rsssf:ivo07:341
+2007 | 2007-11-29 | 2007-11-25 | -4 | SOA | Africa Sports | rsssf:ivo07:338
+2007 | 2007-11-29 | 2007-11-25 | -4 | Stade d'Abidjan | Réveil Club de Daloa | rsssf:ivo07:342
+2007 | 2007-11-29 | 2007-11-25 | -4 | Stella Club d'Adjamé | ASEC Mimosas | rsssf:ivo07:340
+2007 | 2007-10-21 | 2007-10-20 | -1 | ASEC Mimosas | Jeunesse Club d'Abidjan | rsssf:ivo07:303
+2007 | 2007-09-26 | 2007-09-29 | 3 | Issia Wazi | ASEC Mimosas | rsssf:ivo07:247
+2008 | 2008-06-14 | 2008-11-23 | 162 | Issia Wazi | Stella Club d'Adjamé | rsssf:ivo08:243
+2008 | 2008-11-23 | 2008-06-14 | -162 | Stella Club d'Adjamé | Issia Wazi | rsssf:ivo08:436
+2008 | 2008-06-07 | 2008-06-08 | 1 | Stade d'Abidjan | Réveil Club de Daloa | rsssf:ivo08:235
+2008 | 2008-06-08 | 2008-06-07 | -1 | USC Bassam | Africa Sports | rsssf:ivo08:238
+2012/13 | 2013-01-26 | 2013-01-27 | 1 | AS Denguélé | Jeunesse Club d'Abidjan | rsssf:ivo2013:177
+2012/13 | 2013-01-26 | 2013-01-27 | 1 | AS Indenié | AFAD Djékanou | rsssf:ivo2013:178
+2012/13 | 2013-01-26 | 2013-01-27 | 1 | EF Yéo Martial | ASEC Mimosas | rsssf:ivo2013:175
+2012/13 | 2013-01-26 | 2013-01-27 | 1 | ES Bingerville | Séwé Sport | rsssf:ivo2013:174
+2012/13 | 2013-01-26 | 2013-01-27 | 1 | SC Gagnoa | USC Bassam | rsssf:ivo2013:176
+2013/14 | 2014-06-05 | 2014-06-06 | 1 | Jeunesse Club d'Abidjan | CO Bouaflé | rsssf:ivo2014:331
+2013/14 | 2014-04-11 | 2014-04-13 | 2 | Stella Club d'Adjamé | CO Korhogo | rsssf:ivo2014:271
+2013/14 | 2014-04-13 | 2014-04-12 | -1 | Africa Sports | Jeunesse Club d'Abidjan | rsssf:ivo2014:273
+2013/14 | 2014-03-02 | 2014-03-01 | -1 | AS Indenié | CO Bouaflé | rsssf:ivo2014:226
+2013/14 | 2014-03-02 | 2014-03-01 | -1 | CO Korhogo | AS Denguélé | rsssf:ivo2014:227
+2014/15 | 2015-05-30 | 2015-05-31 | 1 | SOA | AS Tanda | rsssf:ivo2015:292
+2014/15 | 2015-04-15 | 2015-04-14 | -1 | Stade d'Abidjan | AFAD Djékanou | rsssf:ivo2015:222
+2014/15 | 2015-03-17 | 2015-03-15 | -2 | SC Gagnoa | Séwé Sport | rsssf:ivo2015:169
+2016/17 | 2017-06-05 | 2017-06-06 | 1 | Jeunesse Club d'Abidjan | SOA | rsssf:ivo2017:347
+2016/17 | 2017-03-30 | 2017-03-29 | -1 | AS Indenié | AS Denguélé | rsssf:ivo2017:246
+2017/18 | 2018-05-29 | 2018-05-27 | -2 | FC Moossou | Stade d'Abidjan | rsssf:ivo2018:353
+2017/18 | 2018-05-07 | 2018-05-05 | -2 | Stade d'Abidjan | USC Bassam | rsssf:ivo2018:338
+2017/18 | 2018-05-10 | 2018-04-12 | -28 | Williamsville AC | USC Bassam | rsssf:ivo2018:305
+2017/18 | 2018-04-11 | 2018-03-12 | -30 | FC San-Pédro | Williamsville AC | rsssf:ivo2018:256
+2017/18 | 2018-04-11 | 2018-03-11 | -31 | ASEC Mimosas | SOA | rsssf:ivo2018:255
+2017/18 | 2018-03-11 | 2018-03-10 | -1 | AFAD Djékanou | AS Indenié | rsssf:ivo2018:251
+2017/18 | 2018-03-04 | 2018-03-03 | -1 | SOA | FC San-Pédro | rsssf:ivo2018:239
+2017/18 | 2018-02-17 | 2018-01-17 | -31 | AS Indenié | SC Gagnoa | rsssf:ivo2018:209
+2018/19 | 2018-12-17 | 2018-12-21 | 4 | Bouaké FC | SC Gagnoa | rsssf:ivo2019:182
+2019/20 | 2020-01-07 | 2020-02-07 | 31 | SOL FC | AS Tanda | rsssf:ivo2020:253
+2024/25 | 2024-12-18 | 2025-02-16 | 60 | Inova SCA | SOL FC | rsssf:ivo2025:83
+
+== no soccerway e sem par no pacote
+2011 | 2011-11-23 | Africa Sports | Stella Club d'Adjamé | (1, 0) | Round 10
+2011 | 2011-11-23 | ASEC Mimosas | AFAD Djékanou | (1, 2) | Round 10
+2011 | 2011-11-23 | SOA | Séwé Sport | (0, 1) | Round 10
+2011 | 2011-11-20 | AFAD Djékanou | Africa Sports | (2, 1) | Round 9
+2011 | 2011-11-20 | Séwé Sport | ASEC Mimosas | (1, 1) | Round 9
+2011 | 2011-11-20 | Stella Club d'Adjamé | SOA | (2, 1) | Round 9
+2011 | 2011-11-17 | ASEC Mimosas | SOA | (1, 1) | Round 8
+2011 | 2011-11-16 | AFAD Djékanou | Stella Club d'Adjamé | (1, 1) | Round 8
+2011 | 2011-11-16 | Séwé Sport | Africa Sports | (0, 2) | Round 8
+2011 | 2011-11-13 | Africa Sports | ASEC Mimosas | (3, 2) | Round 7
+2011 | 2011-11-12 | SOA | AFAD Djékanou | (2, 2) | Round 7
+2011 | 2011-11-12 | Stella Club d'Adjamé | Séwé Sport | (0, 1) | Round 7
+2011 | 2011-11-06 | ASEC Mimosas | Stella Club d'Adjamé | (2, 1) | Round 6
+2011 | 2011-11-06 | Séwé Sport | AFAD Djékanou | (2, 4) | Round 6
+2011 | 2011-11-05 | Africa Sports | SOA | (1, 1) | Round 6
+2011 | 2011-11-03 | AFAD Djékanou | ASEC Mimosas | (1, 3) | Round 5
+2011 | 2011-11-02 | Séwé Sport | SOA | (0, 1) | Round 5
+2011 | 2011-11-02 | Stella Club d'Adjamé | Africa Sports | (0, 0) | Round 5
+2011 | 2011-10-30 | ASEC Mimosas | Séwé Sport | (0, 0) | Round 4
+2011 | 2011-10-29 | Africa Sports | AFAD Djékanou | (0, 0) | Round 4
+2011 | 2011-10-29 | SOA | Stella Club d'Adjamé | (0, 1) | Round 4
+2011 | 2011-10-26 | SOA | ASEC Mimosas | (0, 0) | Round 3
+2011 | 2011-10-23 | Africa Sports | Séwé Sport | (4, 0) | Round 3
+2011 | 2011-10-23 | Stella Club d'Adjamé | AFAD Djékanou | (1, 2) | Round 3
+2011 | 2011-10-20 | AFAD Djékanou | SOA | (0, 1) | Round 2
+2011 | 2011-10-20 | Séwé Sport | Stella Club d'Adjamé | (3, 0) | Round 2
+2011 | 2011-10-19 | ASEC Mimosas | Africa Sports | (1, 2) | Round 2
+2011 | 2011-10-16 | AFAD Djékanou | Séwé Sport | (1, 2) | Round 1
+2011 | 2011-10-16 | Stella Club d'Adjamé | ASEC Mimosas | (2, 0) | Round 1
+2011 | 2011-10-15 | SOA | Africa Sports | (2, 2) | Round 1
+2011 | 2011-10-08 | AFAD Djékanou | ASC Ouragahio | (2, 0) | Round 14
+2011 | 2011-10-08 | Africa Sports | Stella Club d'Adjamé | (0, 2) | Round 14
+2011 | 2011-10-08 | AS Indenié | AS Denguélé | (1, 0) | Round 14
+2011 | 2011-10-08 | Issia Wazi | USC Bassam | (0, 0) | Round 14
+2011 | 2011-10-08 | Séwé Sport | SOA | (1, 1) | Round 14
+2011 | 2011-10-07 | FC Adzopé | ASEC Mimosas | (1, 2) | Round 14
+2011 | 2011-10-02 | Issia Wazi | ASEC Mimosas | (5, 4) | Round 13
+2011 | 2011-10-02 | Jeunesse Club d'Abidjan | Stella Club d'Adjamé | (0, 1) | Round 13
+2011 | 2011-10-02 | Stade d'Abidjan | SOA | (3, 0) | Round 13
+2011 | 2011-10-01 | AFAD Djékanou | AS Denguélé | (1, 0) | Round 13
+2011 | 2011-10-01 | USC Bassam | FC Adzopé | (0, 0) | Round 13
+2011 | 2011-10-01 | ASC Ouragahio | AS Indenié | (1, 2) | Round 13
+2011 | 2011-09-29 | Stade d'Abidjan | ASEC Mimosas | (1, 1) | Round 10
+2011 | 2011-09-25 | ASEC Mimosas | USC Bassam | (2, 1) | Round 12
+2011 | 2011-09-25 | AS Indenié | AFAD Djékanou | (0, 0) | Round 12
+2011 | 2011-09-25 | Séwé Sport | Stade d'Abidjan | (1, 1) | Round 12
+2011 | 2011-09-24 | FC Adzopé | Issia Wazi | (0, 0) | Round 12
+2011 | 2011-09-24 | Africa Sports | Jeunesse Club d'Abidjan | (0, 0) | Round 12
+2011 | 2011-09-24 | AS Denguélé | ASC Ouragahio | (3, 1) | Round 12
+2011 | 2011-09-22 | ASEC Mimosas | Séwé Sport | (1, 0) | Round 9
+2011 | 2011-09-07 | FC Adzopé | SOA | (0, 1) | Round 11
+2011 | 2011-09-04 | AFAD Djékanou | Africa Sports | (0, 1) | Round 11
+2011 | 2011-09-04 | AS Indenié | Stella Club d'Adjamé | (0, 2) | Round 11
+2011 | 2011-09-03 | USC Bassam | Stade d'Abidjan | (0, 0) | Round 11
+2011 | 2011-09-03 | Issia Wazi | Séwé Sport | (0, 3) | Round 11
+2011 | 2011-09-03 | ASC Ouragahio | Jeunesse Club d'Abidjan | (1, 1) | Round 11
+2011 | 2011-09-02 | SOA | ASEC Mimosas | (1, 3) | Round 8
+2011 | 2011-08-28 | Stella Club d'Adjamé | AFAD Djékanou | (1, 0) | Round 10
+2011 | 2011-08-27 | Africa Sports | AS Indenié | (1, 0) | Round 10
+2011 | 2011-08-27 | Jeunesse Club d'Abidjan | AS Denguélé | (0, 0) | Round 10
+2011 | 2011-08-27 | Séwé Sport | FC Adzopé | (2, 1) | Round 10
+2011 | 2011-08-27 | SOA | Issia Wazi | (3, 3) | Round 10
+2011 | 2011-08-21 | ASEC Mimosas | FC Adzopé | (4, 1) | Round 7
+2011 | 2011-08-17 | FC Adzopé | Stade d'Abidjan | (0, 1) | Round 9
+2011 | 2011-08-17 | ASEC Mimosas | Issia Wazi | (3, 1) | Round 6
+2011 | 2011-08-17 | ASC Ouragahio | Stella Club d'Adjamé | (1, 1) | Round 9
+2011 | 2011-08-14 | AS Indenié | Jeunesse Club d'Abidjan | (0, 0) | Round 9
+2011 | 2011-08-13 | AS Denguélé | Africa Sports | (0, 0) | Round 9
+2011 | 2011-08-13 | USC Bassam | SOA | (0, 1) | Round 9
+2011 | 2011-07-31 | Jeunesse Club d'Abidjan | AFAD Djékanou | (1, 2) | Round 8
+2011 | 2011-07-31 | Stade d'Abidjan | Issia Wazi | (1, 2) | Round 8
+2011 | 2011-07-24 | Stella Club d'Adjamé | AS Denguélé | (2, 0) | Round 8
+2011 | 2011-07-23 | Africa Sports | ASC Ouragahio | (1, 1) | Round 8
+2011 | 2011-07-23 | Séwé Sport | USC Bassam | (0, 0) | Round 8
+2011 | 2011-07-16 | USC Bassam | Issia Wazi | (3, 1) | Round 7
+2011 | 2011-07-16 | SOA | Séwé Sport | (1, 1) | Round 7
+2011 | 2011-07-16 | Stella Club d'Adjamé | Africa Sports | (1, 0) | Round 7
+2011 | 2011-07-15 | AS Denguélé | AS Indenié | (0, 1) | Round 7
+2011 | 2011-07-15 | ASC Ouragahio | AFAD Djékanou | (1, 3) | Round 7
+2011 | 2011-07-05 | FC Adzopé | USC Bassam | (0, 1) | Round 6
+2011 | 2011-07-03 | AS Denguélé | AFAD Djékanou | (0, 1) | Round 6
+2011 | 2011-07-03 | AS Indenié | ASC Ouragahio | (1, 0) | Round 6
+2011 | 2011-07-03 | SOA | Stade d'Abidjan | (3, 1) | Round 6
+2011 | 2011-07-03 | Stella Club d'Adjamé | Jeunesse Club d'Abidjan | (1, 0) | Round 6
+2011 | 2011-06-27 | AFAD Djékanou | AS Indenié | (1, 1) | Round 5
+2011 | 2011-06-26 | USC Bassam | ASEC Mimosas | (2, 0) | Round 5
+2011 | 2011-06-26 | Stade d'Abidjan | Séwé Sport | (0, 1) | Round 5
+2011 | 2011-06-25 | Issia Wazi | FC Adzopé | (0, 0) | Round 5
+2011 | 2011-06-25 | Jeunesse Club d'Abidjan | Africa Sports | (0, 2) | Round 5
+2011 | 2011-06-25 | ASC Ouragahio | AS Denguélé | (2, 3) | Round 5
+2011 | 2011-06-22 | ASEC Mimosas | Stade d'Abidjan | (3, 2) | Round 3
+2011 | 2011-06-20 | Jeunesse Club d'Abidjan | ASC Ouragahio | (0, 0) | Round 4
+2011 | 2011-06-20 | Stade d'Abidjan | USC Bassam | (0, 1) | Round 4
+2011 | 2011-06-19 | Africa Sports | AFAD Djékanou | (0, 2) | Round 4
+2011 | 2011-06-19 | Séwé Sport | Issia Wazi | (2, 0) | Round 4
+2011 | 2011-06-19 | SOA | FC Adzopé | (4, 2) | Round 4
+2011 | 2011-06-19 | Stella Club d'Adjamé | AS Indenié | (2, 1) | Round 4
+2011 | 2011-06-12 | FC Adzopé | Séwé Sport | (1, 1) | Round 3
+2011 | 2011-06-11 | AFAD Djékanou | Stella Club d'Adjamé | (1, 1) | Round 3
+2011 | 2011-06-11 | AS Denguélé | Jeunesse Club d'Abidjan | (0, 0) | Round 3
+2011 | 2011-06-11 | AS Indenié | Africa Sports | (0, 1) | Round 3
+2011 | 2011-06-11 | Issia Wazi | SOA | (0, 4) | Round 3
+2011 | 2011-06-05 | Jeunesse Club d'Abidjan | AS Indenié | (0, 1) | Round 2
+2011 | 2011-06-05 | Séwé Sport | ASEC Mimosas | (0, 2) | Round 2
+2011 | 2011-06-05 | Stella Club d'Adjamé | ASC Ouragahio | (2, 2) | Round 2
+2012 | 2012-09-01 | AFAD Djékanou | Jeunesse Club d'Abidjan | (4, 1) | Round 10
+2012 | 2012-09-01 | Séwé Sport | USC Bassam | (1, 1) | Round 10
+2012 | 2012-09-01 | Stella Club d'Adjamé | ASEC Mimosas | (1, 3) | Round 10
+2012 | 2012-08-26 | ASEC Mimosas | Séwé Sport | (1, 1) | Round 9
+2012 | 2012-08-26 | Jeunesse Club d'Abidjan | Stella Club d'Adjamé | (1, 0) | Round 9
+2012 | 2012-08-25 | USC Bassam | AFAD Djékanou | (2, 1) | Round 9
+2012 | 2012-08-23 | Séwé Sport | Stella Club d'Adjamé | (2, 2) | Round 8
+2012 | 2012-08-22 | ASEC Mimosas | AFAD Djékanou | (1, 0) | Round 8
+2012 | 2012-08-22 | USC Bassam | Jeunesse Club d'Abidjan | (2, 0) | Round 8
+2012 | 2012-08-19 | AFAD Djékanou | Séwé Sport | (0, 1) | Round 7
+2012 | 2012-08-19 | Stella Club d'Adjamé | USC Bassam | (2, 2) | Round 7
+2012 | 2012-08-18 | Jeunesse Club d'Abidjan | ASEC Mimosas | (1, 3) | Round 7
+2012 | 2012-08-16 | AFAD Djékanou | Stella Club d'Adjamé | (2, 0) | Round 6
+2012 | 2012-08-15 | ASEC Mimosas | USC Bassam | (1, 1) | Round 6
+2012 | 2012-08-15 | Séwé Sport | Jeunesse Club d'Abidjan | (2, 1) | Round 6
+2012 | 2012-08-09 | ASEC Mimosas | Stella Club d'Adjamé | (0, 0) | Round 5
+2012 | 2012-08-09 | USC Bassam | Séwé Sport | (0, 0) | Round 5
+2012 | 2012-08-08 | Jeunesse Club d'Abidjan | AFAD Djékanou | (0, 0) | Round 5
+2012 | 2012-07-29 | Séwé Sport | ASEC Mimosas | (2, 0) | Round 4
+2012 | 2012-07-28 | AFAD Djékanou | USC Bassam | (2, 0) | Round 4
+2012 | 2012-07-28 | Stella Club d'Adjamé | Jeunesse Club d'Abidjan | (1, 0) | Round 4
+2012 | 2012-07-23 | ASC Ouragahio | AS Indenié | (2, 2) | Round 3
+2012 | 2012-07-23 | SOA | Issia Wazi | (5, 0) | Round 3
+2012 | 2012-07-22 | AFAD Djékanou | ASEC Mimosas | (1, 0) | Round 3
+2012 | 2012-07-22 | Stella Club d'Adjamé | Séwé Sport | (0, 2) | Round 3
+2012 | 2012-07-21 | Jeunesse Club d'Abidjan | USC Bassam | (0, 0) | Round 3
+2012 | 2012-07-19 | Séwé Sport | AFAD Djékanou | (4, 3) | Round 2
+2012 | 2012-07-16 | Issia Wazi | AS Indenié | (1, 1) | Round 2
+2012 | 2012-07-16 | SOA | ASC Ouragahio | (3, 0) | Round 2
+2012 | 2012-07-15 | USC Bassam | Stella Club d'Adjamé | (1, 1) | Round 2
+2012 | 2012-07-14 | ASEC Mimosas | Jeunesse Club d'Abidjan | (1, 0) | Round 2
+2012 | 2012-07-09 | AS Indenié | SOA | (3, 0) | Round 1
+2012 | 2012-07-09 | Issia Wazi | ASC Ouragahio | (3, 0) | Round 1
+2012 | 2012-07-08 | Jeunesse Club d'Abidjan | Séwé Sport | (2, 0) | Round 1
+2012 | 2012-07-08 | Stella Club d'Adjamé | AFAD Djékanou | (2, 3) | Round 1
+2012 | 2012-07-07 | USC Bassam | ASEC Mimosas | (1, 1) | Round 1
+2012 | 2012-06-20 | AS Indenié | USC Bassam | (3, 4) | Round 14
+2012 | 2012-06-17 | Issia Wazi | Africa Sports | (0, 1) | Round 14
+2012 | 2012-06-17 | Séwé Sport | Stella Club d'Adjamé | (0, 2) | Round 14
+2012 | 2012-06-16 | ES Bingerville | AS Denguélé | (1, 0) | Round 14
+2012 | 2012-06-16 | Jeunesse Club d'Abidjan | AFAD Djékanou | (0, 0) | Round 14
+2012 | 2012-06-16 | SOA | ASC Ouragahio | (2, 3) | Round 14
+2012 | 2012-06-10 | EF Yéo Martial | Africa Sports | (0, 3) | Round 13
+2012 | 2012-06-10 | ASC Ouragahio | ES Bingerville | (1, 0) | Round 13
+2012 | 2012-06-10 | Séwé Sport | USC Bassam | (2, 1) | Round 13
+2012 | 2012-06-10 | Stella Club d'Adjamé | AS Indenié | (0, 0) | Round 13
+2012 | 2012-06-09 | ASEC Mimosas | AFAD Djékanou | (1, 0) | Round 13
+2012 | 2012-06-09 | SOA | AS Denguélé | (0, 1) | Round 13
+2012 | 2012-05-31 | ASC Ouragahio | ASEC Mimosas | (0, 0) | Round 11
+2012 | 2012-05-28 | USC Bassam | Stella Club d'Adjamé | (1, 1) | Round 12
+2012 | 2012-05-28 | ES Bingerville | SOA | (2, 1) | Round 12
+2012 | 2012-05-27 | AS Denguélé | ASC Ouragahio | (0, 1) | Round 12
+2012 | 2012-05-27 | AS Indenié | Séwé Sport | (0, 0) | Round 12
+2012 | 2012-05-27 | Issia Wazi | EF Yéo Martial | (2, 1) | Round 12
+2012 | 2012-05-27 | Jeunesse Club d'Abidjan | ASEC Mimosas | (0, 1) | Round 12
+2012 | 2012-05-24 | ASEC Mimosas | AS Denguélé | (2, 0) | Round 10
+2012 | 2012-05-24 | Issia Wazi | AS Indenié | (1, 0) | Round 10
+2012 | 2012-05-20 | AS Indenié | Africa Sports | (1, 0) | Round 11
+2012 | 2012-05-20 | Séwé Sport | Issia Wazi | (2, 1) | Round 11
+2012 | 2012-05-19 | ES Bingerville | AFAD Djékanou | (1, 2) | Round 11
+2012 | 2012-05-19 | SOA | Jeunesse Club d'Abidjan | (2, 4) | Round 11
+2012 | 2012-05-19 | Stella Club d'Adjamé | EF Yéo Martial | (1, 1) | Round 11
+2012 | 2012-05-16 | AFAD Djékanou | SOA | (3, 1) | Round 10
+2012 | 2012-05-14 | EF Yéo Martial | USC Bassam | (3, 1) | Round 10
+2012 | 2012-05-13 | Africa Sports | Séwé Sport | (1, 1) | Round 10
+2012 | 2012-05-13 | Jeunesse Club d'Abidjan | ES Bingerville | (0, 0) | Round 10
+2012 | 2012-05-06 | AS Denguélé | Jeunesse Club d'Abidjan | (1, 1) | Round 9
+2012 | 2012-05-06 | AS Indenié | EF Yéo Martial | (1, 1) | Round 9
+2012 | 2012-05-06 | ES Bingerville | ASEC Mimosas | (0, 0) | Round 9
+2012 | 2012-05-06 | ASC Ouragahio | AFAD Djékanou | (2, 4) | Round 9
+2012 | 2012-05-05 | USC Bassam | Issia Wazi | (2, 1) | Round 9
+2012 | 2012-05-05 | Stella Club d'Adjamé | Africa Sports | (0, 0) | Round 9
+2012 | 2012-05-03 | AFAD Djékanou | AS Denguélé | (1, 0) | Round 8
+2012 | 2012-05-02 | ASEC Mimosas | SOA | (0, 2) | Round 8
+2012 | 2012-04-29 | Africa Sports | USC Bassam | (0, 1) | Round 8
+2012 | 2012-04-29 | Issia Wazi | Stella Club d'Adjamé | (1, 1) | Round 8
+2012 | 2012-04-29 | Jeunesse Club d'Abidjan | ASC Ouragahio | (1, 0) | Round 8
+2012 | 2012-04-27 | EF Yéo Martial | Séwé Sport | (1, 0) | Round 8
+2012 | 2012-04-18 | Africa Sports | AS Indenié | (1, 1) | Round 4
+2012 | 2012-04-16 | AFAD Djékanou | Jeunesse Club d'Abidjan | (2, 1) | Round 7
+2012 | 2012-04-15 | Africa Sports | Issia Wazi | (1, 0) | Round 7
+2012 | 2012-04-15 | AS Denguélé | ES Bingerville | (0, 1) | Round 7
+2012 | 2012-04-15 | ASC Ouragahio | SOA | (1, 1) | Round 7
+2012 | 2012-04-14 | USC Bassam | AS Indenié | (0, 1) | Round 7
+2012 | 2012-04-14 | Stella Club d'Adjamé | Séwé Sport | (0, 2) | Round 7
+2012 | 2012-04-12 | Africa Sports | EF Yéo Martial | (1, 1) | Round 6
+2012 | 2012-04-12 | ES Bingerville | ASC Ouragahio | (3, 0) | Round 6
+2012 | 2012-04-11 | AFAD Djékanou | ASEC Mimosas | (0, 0) | Round 6
+2012 | 2012-04-11 | AS Indenié | Stella Club d'Adjamé | (0, 1) | Round 6
+2012 | 2012-04-11 | USC Bassam | Séwé Sport | (0, 0) | Round 6
+2012 | 2012-04-10 | AS Denguélé | SOA | (3, 2) | Round 6
+2012 | 2012-04-01 | ASEC Mimosas | Jeunesse Club d'Abidjan | (0, 1) | Round 5
+2012 | 2012-04-01 | SOA | ES Bingerville | (1, 0) | Round 5
+2012 | 2012-03-31 | EF Yéo Martial | Issia Wazi | (2, 0) | Round 5
+2012 | 2012-03-31 | ASC Ouragahio | AS Denguélé | (0, 3) | Round 5
+2012 | 2012-03-31 | Séwé Sport | AS Indenié | (1, 0) | Round 5
+2012 | 2012-03-31 | Stella Club d'Adjamé | USC Bassam | (1, 1) | Round 5
+2012 | 2012-03-29 | AFAD Djékanou | ES Bingerville | (4, 0) | Round 4
+2012 | 2012-03-28 | ASEC Mimosas | ASC Ouragahio | (3, 1) | Round 4
+2012 | 2012-03-24 | EF Yéo Martial | Stella Club d'Adjamé | (1, 0) | Round 4
+2012 | 2012-03-24 | Issia Wazi | Séwé Sport | (0, 1) | Round 4
+2012 | 2012-03-24 | Jeunesse Club d'Abidjan | SOA | (1, 1) | Round 4
+2012 | 2012-03-18 | AS Denguélé | ASEC Mimosas | (0, 0) | Round 3
+2012 | 2012-03-18 | AS Indenié | Issia Wazi | (0, 0) | Round 3
+2012 | 2012-03-18 | Séwé Sport | Africa Sports | (1, 1) | Round 3
+2012 | 2012-03-18 | SOA | AFAD Djékanou | (0, 0) | Round 3
+2020/21 | 2021-04-14 | AS Indenié | AFAD Djékanou | (0, 1) | Round 5
+2020/21 | 2021-04-01 | AS Indenié | USC Bassam | (2, 2) | Round 2

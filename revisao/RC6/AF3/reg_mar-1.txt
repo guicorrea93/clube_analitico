@@ -1,0 +1,141 @@
+######## mar-1: edições fd 110 / 773 110 / atual 110; jogos 11736 / 11736 / 11738
+== por temporada: só as que mudam (fd -> 773 -> atual) e as que hoje têm defeito
+  1922/23: sem_data: 3 -> 0 -> 0; vice: 'Racing Club Marocain' -> 'Racing Casablanca' -> 'Racing Casablanca'; anos: {} -> {'1923': 3} -> {'1923': 3}
+  1924/25: sem_data: 1 -> 0 -> 0; anos: {} -> {'1925': 1} -> {'1925': 1}
+  1929/30: dia2: 5 -> 0 -> 0
+  1930/31: sem_data: 6 -> 0 -> 1; dia2: 0 -> 2 -> 0; anos: {} -> {'1931': 6} -> {'1931': 5}
+  1931/32: fora: 6 -> 0 -> 0; anos: {'1931': 2, '1932': 4, '1933': 5} -> {'1931': 3, '1932': 8} -> {'1931': 3, '1932': 8}
+  1932/33: dia2: 8 -> 0 -> 0; anos: {'1932': 18, '1933': 11} -> {'1932': 16, '1933': 13} -> {'1932': 16, '1933': 13}
+  1933/34: jogos: 61 -> 61 -> 63; sem_data: 2 -> 2 -> 5; anos: {'1933': 27, '1934': 32} -> {'1933': 27, '1934': 32} -> {'1933': 27, '1934': 31}
+  1934/35: fora: 31 -> 0 -> 0; anos: {'1934': 23, '1935': 2, '1936': 30} -> {'1934': 24, '1935': 31} -> {'1934': 24, '1935': 31}
+  1935/36: dia2: 4 -> 0 -> 0
+  1936/37: dia2: 2 -> 0 -> 0
+  1937/38: sem_data: 0 -> 4 -> 4; fora: 4 -> 0 -> 0; dia2: 2 -> 0 -> 0; anos: {'1937': 24, '1938': 33} -> {'1937': 24, '1938': 29} -> {'1937': 24, '1938': 29}
+  1938/39: fora: 54 -> 0 -> 0; dia2: 2 -> 0 -> 0; anos: {'1938': 31, '1939': 10, '1940': 49} -> {'1938': 35, '1939': 55} -> {'1938': 35, '1939': 55}
+  1939/40: sem_data: 7 -> 0 -> 1; dia2: 0 -> 2 -> 1; anos: {} -> {'1940': 7} -> {'1940': 6}; [HOJE fora=0 dia2=1]
+  1940/41: dia2: 2 -> 0 -> 0
+  1941/42: dia2: 2 -> 0 -> 0; anos: {'1941': 36, '1942': 55} -> {'1941': 35, '1942': 56} -> {'1941': 35, '1942': 56}
+  1943/44: fora: 18 -> 0 -> 0; dia2: 6 -> 2 -> 2; anos: {'1944': 10, '1945': 15} -> {'1943': 4, '1944': 21} -> {'1943': 4, '1944': 21}; [HOJE fora=0 dia2=2]
+  1944/45: fora: 29 -> 0 -> 0; dia2: 9 -> 0 -> 0; anos: {'1945': 11, '1946': 28} -> {'1944': 3, '1945': 36} -> {'1944': 3, '1945': 36}
+  1945/46: sem_data: 15 -> 0 -> 0; anos: {} -> {'1946': 15} -> {'1946': 15}
+  1946/47: dia2: 2 -> 0 -> 0
+  1947/48: sem_data: 0 -> 0 -> 1; anos: {'1947': 40, '1948': 50} -> {'1947': 40, '1948': 50} -> {'1947': 39, '1948': 50}
+  1972/73: vice: 'FUS Rabat' -> 'MAS Fès' -> 'MAS Fès'; 3o: 'MAS Fès' -> 'Raja Casablanca' -> 'Raja Casablanca'
+  1973/74: vice: 'FUS Rabat' -> 'Raja Casablanca' -> 'Raja Casablanca'; 3o: '' -> 'DH El Jadida' -> 'DH El Jadida'; rebaixados: '' -> 'IZ Khémisset,KAC Kénitra' -> 'IZ Khémisset,KAC Kénitra'; n_cla: 2 -> 16 -> 16
+  1998/99: sem_data: 0 -> 0 -> 2; anos: {'1998': 112, '1999': 128} -> {'1998': 111, '1999': 129} -> {'1998': 109, '1999': 129}
+  1999/00: dia2: 2 -> 0 -> 0; anos: {'1999': 96, '2000': 145} -> {'1999': 93, '2000': 148} -> {'1999': 93, '2000': 148}
+  2002/03: sem_data: 0 -> 0 -> 1; fora: 217 -> 0 -> 0; autores: 1 -> 0 -> 0; anos: {'2002': 15, '2003': 8, '2004': 217} -> {'2002': 68, '2003': 172} -> {'2002': 67, '2003': 172}
+  2003/04: fora: 184 -> 0 -> 0; autores: 16 -> 12 -> 16; anos: {'2003': 47, '2004': 63, '2005': 130} -> {'2003': 117, '2004': 123} -> {'2003': 117, '2004': 123}
+  2005/06: fora: 136 -> 0 -> 0; anos: {'2005': 102, '2006': 3, '2007': 135} -> {'2005': 103, '2006': 137} -> {'2005': 103, '2006': 137}
+  2006/07: fora: 160 -> 0 -> 0; anos: {'2006': 79, '2007': 33, '2008': 128} -> {'2006': 111, '2007': 129} -> {'2006': 111, '2007': 129}
+  2007/08: fora: 200 -> 0 -> 0; anos: {'2007': 39, '2008': 48, '2009': 153} -> {'2007': 94, '2008': 146} -> {'2007': 94, '2008': 146}
+  2008/09: fora: 128 -> 0 -> 0; anos: {'2008': 110, '2009': 8, '2010': 122} -> {'2008': 116, '2009': 124} -> {'2008': 116, '2009': 124}
+  2013/14: fora: 144 -> 0 -> 0; anos: {'2013': 95, '2014': 7, '2015': 138} -> {'2013': 116, '2014': 124} -> {'2013': 116, '2014': 124}
+  2017/18: fora: 184 -> 0 -> 0; anos: {'2017': 55, '2018': 24, '2019': 161} -> {'2017': 117, '2018': 123} -> {'2017': 117, '2018': 123}
+  2018/19: fora: 194 -> 0 -> 0; anos: {'2018': 31, '2019': 40, '2020': 169} -> {'2018': 97, '2019': 143} -> {'2018': 97, '2019': 143}
+  2019/20: fora: 177 -> 0 -> 0; dia2: 0 -> 3 -> 0; anos: {'2019': 63, '2020': 5, '2021': 173} -> {'2019': 140, '2020': 101} -> {'2019': 79, '2020': 162}
+  2021/22: fora: 128 -> 0 -> 0; anos: {'2021': 111, '2022': 9, '2023': 120} -> {'2021': 119, '2022': 121} -> {'2021': 119, '2022': 121}
+  2023/24: fora: 144 -> 0 -> 0; anos: {'2023': 95, '2024': 9, '2025': 136} -> {'2023': 103, '2024': 137} -> {'2023': 103, '2024': 137}
+  temporadas com mudança, por campo: {'sem_data': 10, 'vice': 3, 'anos': 29, 'dia2': 15, 'fora': 18, 'jogos': 1, '3o': 2, 'rebaixados': 1, 'n_cla': 1, 'autores': 2}
+== jogo a jogo 773deb0b -> atual: {'data': 68, 'jogo_novo': 2, 'gols_texto': 5, 'obs': 12, 'autores_mudaram': 1}
+  -- data (68)
+    1930/31 Stade Marocain x US Marocaine r rsssf:maro31:31: '1931-05-24' -> ''
+    1933/34 Roches Noires x US Marocaine r12 rsssf:maro34:90: '1934-04-01' -> ''
+    1939/40 US Marocaine x Roches Noires r rsssf:maro3944:246: '1940-04-21' -> ''
+    1947/48 Olympique Marocain x US Marocaine r7 rsssf:maro48:64: '1947-12-15' -> ''
+    1998/99 CODM Meknès x MAS Fès r13 rsssf:maro99:165: '1998-12-20' -> ''
+    1998/99 Raja Béni Mellal x Raja Casablanca r13 rsssf:maro99:166: '1998-12-20' -> ''
+    2002/03 KAC Kénitra x Wydad Casablanca r3 rsssf:maro03:74: '2002-10-20' -> ''
+    2019/20 CAY Berrechid x DH El Jadida r30 rsssf:maro2020:484: '2019-10-10' -> '2020-10-10'
+    2019/20 CAY Berrechid x FAR Rabat r27 rsssf:maro2020:449: '2019-09-29' -> '2020-09-29'
+    2019/20 CAY Berrechid x OC Khouribga r25 rsssf:maro2020:416: '2019-08-25' -> '2020-08-25'
+    2019/20 DH El Jadida x FUS Rabat r29 rsssf:maro2020:472: '2019-10-06' -> '2020-10-06'
+    2019/20 DH El Jadida x Hassania Agadir r27 rsssf:maro2020:448: '2019-09-29' -> '2020-09-29'
+    2019/20 DH El Jadida x Moghreb Tétouan r25 rsssf:maro2020:418: '2019-08-26' -> '2020-08-26'
+    2019/20 DH El Jadida x Moghreb Tétouan r25 rsssf:maro2020:420: '2019-08-27' -> '2020-08-27'
+    2019/20 FAR Rabat x OC Khouribga r26 rsssf:maro2020:433: '2019-08-29' -> '2020-08-29'
+    2019/20 FAR Rabat x RCA Zemamra r29 rsssf:maro2020:474: '2019-10-07' -> '2020-10-07'
+    2019/20 FAR Rabat x Wydad Casablanca r22 rsssf:maro2020:383: '2019-09-09' -> '2020-09-09'
+    2019/20 FUS Rabat x CAY Berrechid r28 rsssf:maro2020:460: '2019-10-03' -> '2020-10-03'
+    2019/20 FUS Rabat x Olympic Safi r25 rsssf:maro2020:424: '2019-09-21' -> '2020-09-21'
+    2019/20 FUS Rabat x Raja Béni Mellal r21 rsssf:maro2020:369: '2019-09-13' -> '2020-09-13'
+    2019/20 FUS Rabat x Rapide Oued Zem r27 rsssf:maro2020:455: '2019-09-30' -> '2020-09-30'
+    2019/20 FUS Rabat x Wydad Casablanca r30 rsssf:maro2020:489: '2019-10-11' -> '2020-10-11'
+    2019/20 Hassania Agadir x FUS Rabat r26 rsssf:maro2020:440: '2019-09-26' -> '2020-09-26'
+    2019/20 Hassania Agadir x MC Oujda r30 rsssf:maro2020:490: '2019-10-11' -> '2020-10-11'
+    2019/20 Hassania Agadir x Wydad Casablanca r28 rsssf:maro2020:467: '2019-10-04' -> '2020-10-04'
+    2019/20 IR Tanger x FAR Rabat r23 rsssf:maro2020:397: '2019-09-16' -> '2020-09-16'
+    2019/20 IR Tanger x Hassania Agadir r29 rsssf:maro2020:476: '2019-10-07' -> '2020-10-07'
+    2019/20 IR Tanger x Moghreb Tétouan r27 rsssf:maro2020:453: '2019-09-30' -> '2020-09-30'
+    2019/20 IR Tanger x RCA Zemamra r25 rsssf:maro2020:426: '2019-09-23' -> '2020-09-23'
+    2019/20 IR Tanger x RS Berkane r21 rsssf:maro2020:370: '2019-09-13' -> '2020-09-13'
+    2019/20 MC Oujda x Olympic Safi r29 rsssf:maro2020:475: '2019-10-07' -> '2020-10-07'
+    2019/20 MC Oujda x Raja Béni Mellal r25 rsssf:maro2020:421: '2019-08-27' -> '2020-08-27'
+    2019/20 MC Oujda x Raja Casablanca r27 rsssf:maro2020:452: '2019-09-30' -> '2020-09-30'
+    2019/20 Moghreb Tétouan x MC Oujda r28 rsssf:maro2020:465: '2019-10-04' -> '2020-10-04'
+    2019/20 Moghreb Tétouan x OC Khouribga r30 rsssf:maro2020:487: '2019-10-10' -> '2020-10-10'
+    2019/20 Moghreb Tétouan x Wydad Casablanca r26 rsssf:maro2020:444: '2019-09-27' -> '2020-09-27'
+    2019/20 OC Khouribga x IR Tanger r22 rsssf:maro2020:381: '2019-09-08' -> '2020-09-08'
+    2019/20 OC Khouribga x RS Berkane r24 rsssf:maro2020:408: '2019-09-19' -> '2020-09-19'
+    2019/20 OC Khouribga x Raja Béni Mellal r27 rsssf:maro2020:456: '2019-09-30' -> '2020-09-30'
+    2019/20 OC Khouribga x Raja Casablanca r29 rsssf:maro2020:477: '2019-10-07' -> '2020-10-07'
+    2019/20 Olympic Safi x DH El Jadida r26 rsssf:maro2020:436: '2019-08-31' -> '2020-08-31'
+    2019/20 Olympic Safi x IR Tanger r28 rsssf:maro2020:461: '2019-10-03' -> '2020-10-03'
+    2019/20 Olympic Safi x RS Berkane r30 rsssf:maro2020:491: '2019-10-11' -> '2020-10-11'
+    2019/20 RCA Zemamra x MC Oujda r26 rsssf:maro2020:442: '2019-09-27' -> '2020-09-27'
+    2019/20 RCA Zemamra x OC Khouribga r28 rsssf:maro2020:463: '2019-10-03' -> '2020-10-03'
+    2019/20 RCA Zemamra x Raja Béni Mellal r30 rsssf:maro2020:486: '2019-10-10' -> '2020-10-10'
+    2019/20 RCA Zemamra x Wydad Casablanca r24 rsssf:maro2020:411: '2019-09-20' -> '2020-09-20'
+    2019/20 RS Berkane x FAR Rabat r25 rsssf:maro2020:427: '2019-09-23' -> '2020-09-23'
+    2019/20 RS Berkane x Moghreb Tétouan r29 rsssf:maro2020:479: '2019-10-07' -> '2020-10-07'
+    2019/20 RS Berkane x RCA Zemamra r27 rsssf:maro2020:454: '2019-09-30' -> '2020-09-30'
+    2019/20 Raja Béni Mellal x CAY Berrechid r29 rsssf:maro2020:478: '2019-10-07' -> '2020-10-07'
+    2019/20 Raja Béni Mellal x DH El Jadida r22 rsssf:maro2020:380: '2019-09-08' -> '2020-09-08'
+    2019/20 Raja Béni Mellal x FAR Rabat r28 rsssf:maro2020:466: '2019-10-04' -> '2020-10-04'
+    2019/20 Raja Béni Mellal x IR Tanger r24 rsssf:maro2020:410: '2019-09-20' -> '2020-09-20'
+    2019/20 Raja Béni Mellal x RS Berkane r26 rsssf:maro2020:443: '2019-09-27' -> '2020-09-27'
+    2019/20 Raja Casablanca x DH El Jadida r24 rsssf:maro2020:412: '2019-09-20' -> '2020-09-20'
+    2019/20 Raja Casablanca x FAR Rabat r30 rsssf:maro2020:492: '2019-10-11' -> '2020-10-11'
+    2019/20 Raja Casablanca x IR Tanger r26 rsssf:maro2020:438: '2019-09-02' -> '2020-09-02'
+    2019/20 Raja Casablanca x RS Berkane r28 rsssf:maro2020:468: '2019-10-04' -> '2020-10-04'
+    2019/20 Raja Casablanca x Rapide Oued Zem r22 rsssf:maro2020:385: '2019-09-27' -> '2020-09-27'
+    2019/20 Rapide Oued Zem x CAY Berrechid r26 rsssf:maro2020:434: '2019-08-29' -> '2020-08-29'
+    2019/20 Rapide Oued Zem x DH El Jadida r28 rsssf:maro2020:462: '2019-10-03' -> '2020-10-03'
+    2019/20 Rapide Oued Zem x Hassania Agadir r25 rsssf:maro2020:423: '2019-09-21' -> '2020-09-21'
+    2019/20 Rapide Oued Zem x IR Tanger r30 rsssf:maro2020:485: '2019-10-10' -> '2020-10-10'
+    2019/20 Wydad Casablanca x Olympic Safi r27 rsssf:maro2020:451: '2019-09-30' -> '2020-09-30'
+    2019/20 Wydad Casablanca x Raja Béni Mellal r23 rsssf:maro2020:398: '2019-09-16' -> '2020-09-16'
+    2019/20 Wydad Casablanca x Raja Casablanca r25 rsssf:maro2020:429: '2019-09-24' -> '2020-09-24'
+    2019/20 Wydad Casablanca x Rapide Oued Zem r29 rsssf:maro2020:480: '2019-10-07' -> '2020-10-07'
+  -- jogo_novo (2)
+    1933/34  ASPTT Casablanca - Roches Noires (emp) rsssf:maro34:47
+    1933/34  SA Marrakech - Racing Casablanca (emp) rsssf:maro34:48
+  -- gols_texto (5)
+    1933/34 Olympique Marocain x ASPTT Casablanca: 'Apr ?' -> ''
+    1947/48 Wydad Casablanca x Fedala Sport: 'date ?' -> ''
+    1998/99 JS Massira x FUS Rabat: 'played later' -> ''
+    2002/03 IR Tanger x TAS Casablanca: 'later' -> ''
+    2003/04 FAR Rabat x Kawkab Marrakech: "Zerouali 12, Kaddioui 71; Akkad 77, M'barek 90+; KACM's stoppage" -> ''
+  -- obs (12)
+    1944/45 1945-06-03 Racing Casablanca x US Marocaine: 'USM forfeited' -> 'decidido fora de campo; USM forfeited'
+    1946/47 1947-05-04 US Marocaine x US Fès: 'W.O.: vitória do US Marocaine (a tabela conta a vitória sem gols); by 2 goals?]  [bt' -> 'vitória do US Marocaine sem placar conhecido (a página diz só quem venceu); by 2 goals?'
+    2001/02 2002-03-23 FAR Rabat x Raja Béni Mellal: 'decidido fora de campo; awarded 1-0 win to FAR,' -> 'decidido fora de campo; awarded 1-0 win to FAR, Raja BM dns'
+    2003/04 2003-10-26 MAS Fès x IZ Khémisset: 'forfeited due to player strike]' -> ''
+    2003/04 2003-10-26 Raja Casablanca x RS Settat: 'decidido fora de campo; awarded 0-0 win to Raja; RS Settat' -> 'decidido fora de campo; awarded 0-0 win to Raja; RS Settat forfeited due to player strike'
+    2005/06 2006-02-08 Union Touarga x IZ Khémisset: 'decidido fora de campo; awarded 0-2; US Touarga dns;' -> 'decidido fora de campo; awarded 0-2; US Touarga dns; 2 points deducted'
+    2008/09 2008-11-09 JS Massira x DH El Jadida: 'decidido fora de campo; awarded 0-1; JS El Massira' -> 'decidido fora de campo; awarded 0-1; JS El Massira dns and have 2 points deducted'
+    2008/09 2008-11-09 Olympic Safi x Chabab Mohammédia: 'dns and have 2 points deducted]' -> ''
+    2013/14 2013-12-08 Chabab Rif Hoceima x Wydad Casablanca: 'transmission]' -> ''
+    2013/14 2013-12-02 DH El Jadida x Chabab Rif Hoceima: 'decidido fora de campo; awarded 3-0; originally 2-1, CRA' -> 'decidido fora de campo; awarded 3-0; originally 2-1, CRA used 4 foreign players'
+    2013/14 2013-12-08 OC Khouribga x FUS Rabat: 'decidido fora de campo; awarded 0-3; originally 1-1, OCK' -> 'decidido fora de campo; awarded 0-3; originally 1-1, OCK did not provide for television transmission'
+    2013/14 2013-12-08 RS Berkane x Hassania Agadir: 'did not provide for television' -> ''
+  -- autores_mudaram (1)
+    2003/04 2004-06-20 FAR Rabat 2-2 Kawkab Marrakech: saíram [] entraram [('Kaddioui', '71'), ('Zerouali', '12'), ('Akkad', '77'), ("M'barek", '90')]
+== autores (linhas do gols.csv): fd 18 / 773 13 / atual 17
+== autores suspeitos de lixo: 773 0 / atual 0 (a mais no atual: 0); aspa sem par: 773 0 / atual 0
+== gols_texto com cara de nota no atual: 0
+== varreduras no atual
+    2 jogos no mesmo dia: 1939/40 1940-04-14 AS Tanger-Fès: US Marocaine 1-0 AS Tanger-Fès (Quartas de final r ) | AS Tanger-Fès 3-2 ASPTT Rabat (Quartas de final r )
+    2 jogos no mesmo dia: 1943/44 1944-04-23 Olympique Meknès: Olympique Meknès 2-1 US Oujda (Desempate do 2º lugar r ) | US Oujda 0-1 Olympique Meknès (Desempate do 2º lugar r )
+    2 jogos no mesmo dia: 1943/44 1944-04-23 US Oujda: Olympique Meknès 2-1 US Oujda (Desempate do 2º lugar r ) | US Oujda 0-1 Olympique Meknès (Desempate do 2º lugar r )
+    total clube com 2 jogos no mesmo dia: 3

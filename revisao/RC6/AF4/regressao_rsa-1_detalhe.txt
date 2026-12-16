@@ -1,0 +1,18 @@
+  1992: sem_data: 0 -> 9
+  1993: sem_data: 0 -> 23
+  2000/01: sem_data: 0 -> 4
+  2002/03: autores: 460 -> 544
+  2003/04: autores: 437 -> 534
+  2004/05: autores: 483 -> 530
+  -- classificação (posição/pontos/jogos/situação) que mudou
+    1993 Welkom Eagles: situacao: '' -> 'rebaixado'
+  -- pares com nº de jogos diferente
+  -- placar/mando
+  -- jogos com data mudada, por edição
+    2006/07: 4
+  -- varreduras (todas as linhas)
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Jomo Cosmos: Jomo Cosmos 2-1 Mother City (Fase única 14) | Mother City 1-2 Jomo Cosmos (Fase única 31)
+    2 jogos no mesmo dia: 1999/00 2000-04-11 Mother City: Jomo Cosmos 2-1 Mother City (Fase única 14) | Mother City 1-2 Jomo Cosmos (Fase única 31)
+    2 jogos no mesmo dia: 2000/01 2000-10-01 Tembisa Classic: Orlando Pirates 1-2 Tembisa Classic (Fase única 4) | Tembisa Classic 0-0 Jomo Cosmos (Fase única 10)
+    2 jogos no mesmo dia: 2003/04 2004-03-21 Mamelodi Sundowns: Mamelodi Sundowns 0-2 Kaizer Chiefs (Fase única ) | AmaZulu 1-1 Mamelodi Sundowns (Fase única )
+    excluído/anulado: 2024/25 16º Royal AM J=0 pts=0 sit='' fonte='fora da tabela publicada: resultados anulados' obs='Royal AM excluído do campeonato; todos os seus resultados anulados ("excluded; all results'
