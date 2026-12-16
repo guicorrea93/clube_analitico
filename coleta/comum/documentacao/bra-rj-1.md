@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14053; **gols:** 44157; **gols com autor:** 3383 (8%); **cartões:** 0.
+- **Jogos:** 14074; **gols:** 44188; **gols com autor:** 3399 (8%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 29 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2878 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2854 linhas.
 - **No banco (`db/futebol.db`):** sim (129 edições, 14053 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
@@ -22,9 +22,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 231 tabelas fecham com os jogos e 117 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1980, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
-- Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1925, 1933 AMEA, 1934 LCF, 1940, 1944, 2018, 2020, 2025, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 230 tabelas fecham com os jogos e 116 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1907, 1909, 1910, 1912 AFRJ, 1913, 1916, 1917, 1918, 1921, 1922, 1923, 1924 LMDT, 1926, 1928, 1929, 1930, 1931, 1932, 1933 LCF, 1934 AMEA, 1935 FMD, 1935 LCF, 1938, 1941, 1946, 1948, 1953, 1955, 1958, 1959, 1961, 1963, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1979, 1979 Especial, 1981, 1983, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013, 2022, 2024.
+- Temporadas sem tabela para conferir: 1911, 1912 LMSA, 1915, 1925, 1933 AMEA, 1934 LCF, 1940, 1944, 1980, 2018, 2020, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 1910 (28 de 30), 1912 AFRJ (27 de 30), 1912 LMSA (55 de 56), 1924 LMDT (153 de 156), 1931 (112 de 113), 1934 AMEA (39 de 41), 2011 (126 de 132), 2012 (128 de 134).
 
 ## 4. Cobertura de cada campo, por década
@@ -41,13 +41,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 1312 | 100% | 8% | 10% | 0% | 0% | 0% | 8% | 0.0 |
 | 1960s | 1158 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1617 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1483 | 100% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1504 | 100% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1666 | 100% | 2% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1059 | 100% | 60% | 93% | 0% | 0% | 0% | 6% | 0.0 |
 | 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
 | 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13519; ogol: 534.
+**Fonte de cada jogo:** RSSSF Brasil: 13382; ogol: 533; Futebol Nacional: 159.
 
 ## 5. Formato ao longo do tempo
 
@@ -95,7 +95,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1978: 12 clubes
 - 1979: 18 clubes
 - 1979 Especial: 10 clubes
-- 1980: 14 clubes
+- 1980: 18 clubes
 - 1981 a 1986: 12 clubes
 - 1987: 14 clubes
 - 1988 a 1990: 12 clubes
@@ -195,7 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021 a 2025: pontos corridos + mata-mata
 - 2026: pontos corridos + mata-mata + pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 1º Turno (64); 2º Turno (61); Fase única (48); Final (32); Primeira fase (20); 1º Turno - Final (17); 2º Turno - Final (17); 2º Turno - Semifinal (16); Fase final (15); 1º Turno - Semifinal (15); 3º Turno (12); Semifinal (12); Fase preliminar (9); Torneio de rebaixamento (6); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); Série B (3); Repescagem (2); Série B - Desempate do último lugar (1); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
+**Fases que aparecem** (número de temporadas): 1º Turno (64); 2º Turno (61); Fase única (48); Final (32); Primeira fase (20); 1º Turno - Final (17); 2º Turno - Final (17); 2º Turno - Semifinal (16); Fase final (15); 1º Turno - Semifinal (15); 3º Turno (12); Semifinal (12); Fase preliminar (10); Torneio de rebaixamento (6); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); Série B (3); Repescagem (2); Série B - Desempate do último lugar (1); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
 
 **Observações das edições:**
 

@@ -41,7 +41,9 @@ FONTE_RSSSF = "https://rsssfbrasil.com/tablesr/{pagina}"
 
 
 def fonte_rsssf(temporada) -> str:
-    from edicoes import pagina_rsssf
+    from edicoes import FUTEBOL_NACIONAL, pagina_rsssf
+    if str(temporada) in FUTEBOL_NACIONAL:   # D-67: os jogos vêm do Futebol Nacional
+        return futebol_nacional.url(PASTA_DADOS, str(temporada))
     return FONTE_RSSSF.format(pagina=pagina_rsssf(str(temporada)))
 
 
@@ -180,6 +182,8 @@ def _nomes(destino: str, *nomes: str) -> dict[str, str]:
 # tem os jogos). Valor: código do ogol, ou "rs:<nome>" para um clube que o ogol não tem (todas as grafias dele num nome
 # só). Mesmo clube com outro nome na mesma cidade é o mesmo clube (plano de coleta, 2.2).
 NOME_CODIGO: dict[str, str] = {
+    # grafia do Futebol Nacional em 1970 (D-67): o São José de Porto Alegre (a página da RSSSF dá "São José")
+    **_nomes("3463", "Barroso-São José"),
     # o São Paulo de Rio Grande (ficha 3468, "São Paulo-RS"): nos anos sem ogol virava um clube "rs-" com a grafia quebrada da
     # página de 1981 ("SÃO PAULO" em UTF-8 lido como Latin-1; campeão de 1933; BRARS1-001, CL4-009)
     **_nomes("3468", "São Paulo", "SC Sao Paulo", "SC São Paulo"),
@@ -1244,7 +1248,16 @@ def campeoes() -> tuple[dict[str, str], dict[str, str]]:
 
 
 def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict) -> dict:
-    rs, tabelas = rsssf_rs1.ler(ano) if rsssf_rs1.tem_pagina(ano) else ([], [])
+    from edicoes import FASES_FN, FUTEBOL_NACIONAL
+    fn = str(ano) in FUTEBOL_NACIONAL
+    inicio_log = len(log)
+    if fn:   # D-67: os jogos vêm do Futebol Nacional, no formato da RSSSF (sem tabelas)
+        rs, tabelas = futebol_nacional.jogos(PASTA_DADOS, str(ano), FASES_FN.get(str(ano))), []
+        log.append(f"{ano}: jogos do Futebol Nacional ({len(rs)}): {FUTEBOL_NACIONAL[str(ano)]}")
+        for x in futebol_nacional.tirados(PASTA_DADOS, str(ano)):
+            log.append(f"{ano}: jogo cancelado ou anulado fica de fora (Futebol Nacional): {x}")
+    else:
+        rs, tabelas = rsssf_rs1.ler(ano) if rsssf_rs1.tem_pagina(ano) else ([], [])
     fora_total = []   # tirados aqui também saem do ogol (mesmo_jogo_tirado)
     for (a, n), motivo in RSSSF_FORA.items():
         if a == ano:
@@ -1308,8 +1321,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         cod = lambda n: mapa.get(n) or JA_CASADOS.get(clubes_rs1.norm(n))
         TROFEU[str(ano)] = ({frozenset((cod(j.mandante), cod(j.visitante))) for j in tj},
                             {c for j in tj for c in (cod(j.mandante), cod(j.visitante)) if c})
-    partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
-    wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
+    partidas = juntar_ogol(ano, partidas, [] if fn else og, tabs, rs_ok, log)
+    wo_do_ogol(ano, partidas, [] if fn else og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
     for p in partidas:
@@ -1338,7 +1351,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
-    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    if not fn:   # nos anos do Futebol Nacional, não: as linhas do csv são da página da RSSSF (D-67)
+        datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o que ainda ficou sem data (a RSSSF não data e o ogol não tem): a data do Futebol Nacional, pelos clubes e pelo
     # placar; depois do csv, que tem a fonte de cada jogo (BRARS1-005)
     futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
@@ -1372,6 +1386,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
     conf = conferir(ano, partidas, tabs)
+    if fn:   # as mensagens do caminho da RSSSF falam da página; aqui a fonte dos jogos é o Futebol Nacional
+        log[inicio_log:] = [re.sub(r"\b(da|na|pela) RSSSF\b", lambda m: {"da": "do", "na": "no", "pela": "pelo"}[m[1]] + " Futebol Nacional", l)
+                            for l in log[inicio_log:]]
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}
 

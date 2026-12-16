@@ -1,0 +1,4506 @@
+{
+ "jogos_registrados": "499",
+ "jogos_com_resultado": "499",
+ "gols": "1003",
+ "completude": "58.24",
+ "artilheiro": "Jair (Internacional) 24 gols",
+ "observacoes": "Grêmio campeão e Internacional vice-campeão",
+ "jogos": [
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Novo Hamburgo",
+   "code": "0D01EF3DC21BBA42A00CB9AFD6849DF1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "Caxias",
+   "placar": "3-0",
+   "visitante": "Riograndense(SM)",
+   "code": "560B510823B4AB1609BEC96A428D8424",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "5BE48E07F4FBBBEF962192103D0A2EEF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "F074F88500EBDA0004F496B75EB863F1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "F4F670A6717F54E60B1312BF1CE09E98",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "B5A7A054E64E8A58D6A0D6CD88FB3F18",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-07",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "DF2720538C002524D8E869982325F53B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-08",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "A87DCA4AAAEC02AA0D6EF3AD98D8BCCD",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-08",
+   "mandante": "Juventude",
+   "placar": "5-0",
+   "visitante": "SE São Borja",
+   "code": "BD165FC4424F0643B1F94A6F0E93EF9C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-08",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "F8BFF0E0E3E33A112C8A96498FA4F55D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-10",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "5DC9E4B2963F160BF7B34297F16C365C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Estrela",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "16111C5DED190FA8C0613E1D5B68F1EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "F5653F2388F64FB86ACE608B1AE36800",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Cachoeira",
+   "code": "E47EFACCDC2E1F331B850BC7C147EAFA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Avenida",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "B2D0A755AAD3B66EB4A15975A046B0DB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "629008F57AFEA47951CCAD8E16F4D8FF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Guarany(B)",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "B9720A981AC1A5C5F095439388C3B5B1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-11",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "97C58ED5D196401B57347F24F45F4910",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-12",
+   "mandante": "SE São Borja",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "B46EB4C05E0E2ED320E0D54C1AB64368",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-12",
+   "mandante": "Pelotas",
+   "placar": "1-3",
+   "visitante": "Juventude",
+   "code": "EB33F8E4DC98FED19836A0643D7F270B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Internacional(SM)",
+   "code": "C80A48AED8EEB0319DE81B79C7BC1413",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "1FD3D6E7B494BDADC189989F1EA05F2B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "FFE4AC9B9882844F0D39B9F9BCCCF5EF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "BDDF4995325639DBBC96814480FC7BB7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Caxias",
+   "code": "E4F05A826BE571EE6DB809F6E55F4479",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Bagé",
+   "placar": "3-0",
+   "visitante": "Gaúcho",
+   "code": "C0A5835E52796455A8D172F080D3048E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Avenida",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "29F11B2CDA2990AEFEB5F3D6E3D5504C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "Estrela",
+   "code": "BFA5B947AFB42D0D127A3E944641E863",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-14",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "0F5C65FCE038759ECF9F432DEFB2DC02",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-15",
+   "mandante": "Pelotas",
+   "placar": "3-2",
+   "visitante": "Farroupilha",
+   "code": "EB7AFC098FC1A09B5731DFB628A077AC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-17",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "22BA2F7CCD2CBFB80B06B892032926F5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-17",
+   "mandante": "SE São Borja",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "1E44DDDC400E643ACDC8CB9DA99EB37D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-17",
+   "mandante": "São Paulo",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "2EFFC39B9D06DACF53043EA52FCDC735",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Gaúcho",
+   "code": "DC8925A96145B6C618664C9AB7C6AF09",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "Juventude",
+   "placar": "5-0",
+   "visitante": "Avenida",
+   "code": "D274BD529FCDD659F2C448EDCAF089B1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "D8FEB8C1A37B0C0A064347B5B94C863E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "50FAA18A09F878C39C92947445411612",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "195206B875F0B6B6EF3E290E1E70913E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "Cachoeira",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "B252FAC7F2100CCB0BE9E18681EEAB48",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-18",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "866D583467AC55722472473B2872465A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "F121E690ABD14C564FCE1F90029F102C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Estrela",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "EB3F118474A5524FBE0697B554A94857",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Gaúcho",
+   "placar": "3-1",
+   "visitante": "Riograndense(SM)",
+   "code": "8EB0DCA92F99D1BAEBB973DDDACD9AC5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "São Paulo",
+   "placar": "2-0",
+   "visitante": "Bagé",
+   "code": "952A37CB9DDD7BE576D8C8C8DAC15AB6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Avenida",
+   "code": "68483B4380EE62EC7D0560720D0BF6C8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "48DA70AE23C7D081749455A6A61E5E43",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "E3E44D6067FED2CE8870CD693C01018E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-21",
+   "mandante": "Internacional(SM)",
+   "placar": "4-2",
+   "visitante": "Farroupilha",
+   "code": "E72DA9938167860CC0C1C9650C8A5CC0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-22",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "8BE3D23FB7A1E3E882092D1E9E9B28C5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-22",
+   "mandante": "Brasil",
+   "placar": "2-1",
+   "visitante": "Cachoeira",
+   "code": "A242B28762E17D84D00D7D920CDFE92E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "0E2C278EDED876FC93A27679785296A1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "9C2435A501A7F5860A9DBE47BE62E76A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "1769D0C4FF5F24FA4D04A881F4455B12",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "B574C539997033A34F5693CACFD97AC3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Brasil",
+   "code": "16312706A5104C84A34514230DA3A2ED",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Esportivo",
+   "placar": "4-1",
+   "visitante": "Estrela",
+   "code": "3E181A0C58824255F2988A862C610CB9",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "17E455D0DE0C131C4C81399AF9133E5F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Cachoeira",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "8A7D66422B6722654917E791F6A1C101",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "3E960F09F0BD0635380F4E8EFA8AD6C0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-25",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "EBA734CC7F81F67706D83433BE643D3C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "A89F55DE8B559662B76E900B8AD32903",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Novo Hamburgo",
+   "code": "AF4FD5AAA87CE7045BCE80BFBAE1E782",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "502A071A22277D1858BA173EB6A81D6E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "E68FD42D651485A9BECD1BDCF7305CC4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "São Paulo",
+   "placar": "5-0",
+   "visitante": "Cachoeira",
+   "code": "E139D89865CB0DA1924A3E34FAFFC421",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "Farroupilha",
+   "placar": "2-1",
+   "visitante": "Avenida",
+   "code": "F62AD79442C74721E77F7435E746CC6D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "Estrela",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "E6C3E25D00B7656C758A33536E6E7B97",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "9C8566D5D2A141BFF17DA724747F26B4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-28",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "7004C6CDF034DB6EDD381D5874232CEA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-29",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "9D1604D45753F5F7B667D2ED33F0B239",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-03-31",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "4AD8FD8B6263C321FFC1FDF091596DDB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "A90506E4E7FE51867B96F82F3DC94BB4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "9F76F6E2971B9182854A6591F6520BF2",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "B7CEDB14F31331821DFA89A9502DF033",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "7C27CAB4C7786531367CC8094AB5520E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "B1E0AB70775FFAECB65D584CE7B423B4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "AFC21DD543076FDEADE3474DEDB47B1C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Avenida",
+   "placar": "3-0",
+   "visitante": "Cachoeira",
+   "code": "0A5A8454C59EB4355435A46235E8AD31",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "A9C8C0A75E4ED6D5478F04BF02265FF8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "SE São Borja",
+   "code": "8F0F716C18A925881B0E6CC7696A9019",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "5526DA064777B789C09CBCE2EC8D26BC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "665900DD924235EFE81B31D90CBEC089",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Estrela",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "27F54D344BD95FA566D5A3F04C998EA0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "SE São Borja",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "EF175F2C4CB563028B34AA7723BD7C93",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Avenida",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "9E6C246C696858841E4A1506E930041E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Cachoeira",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "CD4158E5AB5FB2516D8C715FFC6F8F4F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "9CDECD27881A0F8C5CED8FBB36DC716B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "0C475AC680337C03C47A23099AC3D7E9",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-01",
+   "mandante": "Grêmio",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "F309584183D12DAA5A4FAD9639C42572",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-07",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "3B724EBFE8520D7FE27EEEC4F0ACC04A",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-07",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "25050E539B16EA6FEBCF831634B833EC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "SE São Borja",
+   "code": "830E696F39C1E56C6901BCD8D23AB443",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "Caxias",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "2D96EF7BDD860056FBEAB03A604280FA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-3",
+   "visitante": "Grêmio",
+   "code": "DC214EC5D97193A552576D57AA2318E7",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "Esportivo",
+   "placar": "4-1",
+   "visitante": "Avenida",
+   "code": "DADF6525D3C87709414DD2F21A051373",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "São Paulo",
+   "placar": "0-2",
+   "visitante": "Novo Hamburgo",
+   "code": "9E558FFA792B0D633DCFABBDDE35CC6C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "F044E2707F0645F524F3B8E4E53DDA10",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "Guarany(B)",
+   "placar": "0-3",
+   "visitante": "Juventude",
+   "code": "493C623FF6E253D1E0CAEB694897B070",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-08",
+   "mandante": "Cachoeira",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "E4ACA4E73C7567EDE153C78479451943",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Internacional",
+   "placar": "6-0",
+   "visitante": "Cachoeira",
+   "code": "0BE80801620E08FEF662956A72F37A00",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "5C251BCCB894870B0C20503862B666FC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "SE São Borja",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "D903E3DC979BBECC9863C3DAD3E3704C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "50418EEF87A862F9951CA23E4750DE03",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Juventude",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "8323A8F89B6F684AE5E7F74C06726C6D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "5C94AC34CC387FECCB783DAC05431084",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Avenida",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "C5D101D8D60AB201B06145DEAF6FE01D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Estrela",
+   "code": "0E661A8A33CA44344A993A23BADA9DFE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-11",
+   "mandante": "Gaúcho",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "A43C3D59AB72833904446495BEAA9107",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-12",
+   "mandante": "14 de Julho(PF)",
+   "placar": "5-0",
+   "visitante": "Bagé",
+   "code": "4A36E9E3C70409A36926506B47726E8F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-14",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "32671A78291424946972E7B55B30E48C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Grêmio",
+   "placar": "6-0",
+   "visitante": "Cachoeira",
+   "code": "C8154A8A16939B4699A08A8197DB579E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "6FF1732B3B5B1D822B48F10544ECFFB8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Esportivo",
+   "placar": "2-1",
+   "visitante": "SE São Borja",
+   "code": "0CBA6C8CCACF7E9DB26A3C6B78AD7699",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "D49645BEFC5B4266766357DBC19674BF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Guarany(B)",
+   "placar": "3-2",
+   "visitante": "Bagé",
+   "code": "98FAE24738D433F3E044AE1640A8EF0E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "81B42CF8DBF18ADC41D25AE87D1B8ECA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "044521D2D4CF42528E00F13C68D1B9F8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-15",
+   "mandante": "Estrela",
+   "placar": "0-1",
+   "visitante": "Caxias",
+   "code": "E00EED3A577ABAED978B096F79310371",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-16",
+   "mandante": "Avenida",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "D608D244144E7B0F6CE7EB8BC5D54D04",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Bagé",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "C9C2EFFEFFC27DDAB761C3840DF76D14",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Farroupilha",
+   "code": "9A9DE3647DE7622BCF3E4AD1293174C4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "SE São Borja",
+   "placar": "2-1",
+   "visitante": "Avenida",
+   "code": "A5378A6B4761CE0DB22DF8AE8652005E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Internacional(SM)",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "8FC25F8EF45E8E0FA98C72C8EF1FD204",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "Guarany(B)",
+   "code": "89C71F59718C4F1F6FC0A1C590338016",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "C4AF359359A89416C47CDC05F5BB6E39",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Estrela",
+   "placar": "1-1",
+   "visitante": "Riograndense(SM)",
+   "code": "E10FF1F5918C63F12199665BB70D00B6",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "São Paulo",
+   "code": "1F4210CF8EEEB1ADE350BFA0079BA5D3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-18",
+   "mandante": "Pelotas",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "2031AB8BD378C87EA86BE9BD1885AB01",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-19",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Juventude",
+   "code": "1A40CE1A5C43D3162CF23A2F05D290E8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-21",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-1",
+   "visitante": "Guarany(B)",
+   "code": "8AB080CADD4EA7E21407FC3AA8E6682D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "B99328447A01B131A408A3BA24DE6827",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "7C8C4BF2B51BDD6B1DD6F6F642DD3CD0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "6EC59B51F07D182AF5D936DE97DC1F4F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Grêmio",
+   "placar": "7-0",
+   "visitante": "Avenida",
+   "code": "0AF49C4B9A4D28B589209D8AD9B1E4EA",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "598382E773C37DAA8B3743BD0F9593DB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "074841453E59F78D6D0548DD0F03EE1B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Cachoeira",
+   "placar": "2-1",
+   "visitante": "Bagé",
+   "code": "47876F3CBA99733FA09EDAFAA4A6C1D8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "1F8AEB67D9DB423BA76082CC78F62E30",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-22",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "F2AE5B0F0B39931463C4007E862481E4",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "A674CFE4E9218D5F6A5A454568C07C6D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Juventude",
+   "placar": "2-0",
+   "visitante": "Cachoeira",
+   "code": "B7BCCE6C7FEB67575D47EBF7BF139274",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "70B3B68089B56AE8D1BC6F7F2989B260",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Farroupilha",
+   "code": "90F9FBF9404CAD650556A84D2096F796",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "C2F94A77ABC99AA8F847724E46F9BB70",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-0",
+   "visitante": "Gaúcho",
+   "code": "91AC3FC9D899552606B5A4FC99AB6892",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-2",
+   "visitante": "São Paulo",
+   "code": "035BE314E3764D75DABC734440A4A713",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "43FC6E4F30E67406DA74585320BAB896",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-25",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "898A1D511D0801169D8179D680D70590",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-26",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Bagé",
+   "code": "9871EBC55A2B4E6D74104046F78D77FF",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-28",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "87B3088AB1715217DB5D512E3AD5DD68",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-28",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Riograndense(SM)",
+   "code": "79F2521F23C5DB83367123C2ED593BF8",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Farroupilha",
+   "placar": "0-6",
+   "visitante": "Internacional",
+   "code": "F8DA349E32B10AFE918CEE67B13D083E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Estrela",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "34450E22E27BB0D8777E8CE0312AD658",
+   "nota": "[Paulo Cézar Caju 60, Éder Aleixo 76]"
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "6F0D760C21D5D7809578E2953FD2DC51",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "31110B8C56C10EA46B5F064F75BD1240",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Gaúcho",
+   "placar": "4-1",
+   "visitante": "Avenida",
+   "code": "50ECEF7B535BB871FB082E9034980078",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D8AE138637ED4A7745865186DE440405",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "São Paulo",
+   "placar": "3-0",
+   "visitante": "Guarany(B)",
+   "code": "3B9CDEF969BE640E0DE00E8E5F138287",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-04-29",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "51F3338CE3B359343AA98733732050B1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-01",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-4",
+   "visitante": "Brasil",
+   "code": "BD826C4BEB7ADAE5CAEC0EB3599E4E55",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-02",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "408CBC75A71B4D3CB876025D904F0831",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-02",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "D2DAF5349EEEE5D2E022A348B8B43D89",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-02",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Internacional(SM)",
+   "code": "B22EEE6BD42E0F43D5C85B0E868598F0",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-02",
+   "mandante": "Farroupilha",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "DF68510E4DCC65B08EC7AFBE705484DB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-02",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Cachoeira",
+   "code": "382C038C5205339AFD78A3F7FF467A5C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-02",
+   "mandante": "Avenida",
+   "placar": "0-1",
+   "visitante": "Estrela",
+   "code": "586A22C08EE723769BFBAC9074F68268",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-03",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Juventude",
+   "code": "40C02916A706C4E2D8A02F9CA0D63F41",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-03",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "44A29931A088973A1D6E0A6EEF43936E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-03",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "3CD1936D090F14864DEC018CE31A14EE",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-04",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "DBE6705329FE180A6F33811B87EAA1BC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "SE São Borja",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "3C452DEC8B8AA93C6B211329BFBCBD97",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "Bagé",
+   "placar": "0-5",
+   "visitante": "Grêmio",
+   "code": "BA21DEF9A7EE9D13CB607739EE38A120",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-2",
+   "visitante": "Esportivo",
+   "code": "BC9C37897B1A01C060634AA2A0C9D100",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-1",
+   "visitante": "Avenida",
+   "code": "1F1DE5360F3FBC934237B8ABE3537156",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "DCECC3DAA28E4C97C92B71339FA4484F",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Estrela",
+   "code": "6039CB6635D095CB59E4AEE25FA43E1C",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "Caxias",
+   "placar": "4-1",
+   "visitante": "Internacional(SM)",
+   "code": "009FA14B1EE0695897DB9D1B5EE367F3",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-06",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "EF3CCD0CD2B20918E99838533656DCC5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-09",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "32DB954F416EBE120F3175A3E73B598D",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-09",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "Internacional",
+   "code": "837CDA3B6E92F2CCEF379438A6B56CAB",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Cachoeira",
+   "code": "4D245728FBE7046D5B8A506606545942",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "Internacional(SM)",
+   "placar": "3-0",
+   "visitante": "Riograndense(SM)",
+   "code": "2B974AA365D902A96E32DF2F4DA6C99B",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "861ED72FDEDBDC7A5416B34E7EC7C872",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-1",
+   "visitante": "SE São Borja",
+   "code": "EFD2E01AF4ECE3214FF1C9BA593BDFE1",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "Avenida",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "BC2D95FCA2650C9BF8FD94089D48CB26",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "Estrela",
+   "placar": "2-2",
+   "visitante": "Juventude",
+   "code": "FD603203603145D0E1019D57FB3C0E57",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-12",
+   "mandante": "Caxias",
+   "placar": "5-0",
+   "visitante": "Pelotas",
+   "code": "2CEB327614E3FA4D316384B0751E6D4E",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-13",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "F6B6831D01A8E0E78B5F18EDE4B608A5",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-13",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Novo Hamburgo",
+   "code": "9C9ADED66C13E1648427D3333D8690CC",
+   "nota": ""
+  },
+  {
+   "fase": "1° Turno",
+   "data": "1979-05-13",
+   "mandante": "Esportivo",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "3206088ED960F937DDBC9C5B0CEC9B10",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-16",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Riograndense(SM)",
+   "code": "9503E1E5BD9187DEC7C3DAE1B865B684",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-16",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "67F75D3AFF301AB6E2E65311725CBE0E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-16",
+   "mandante": "Brasil",
+   "placar": "4-1",
+   "visitante": "Avenida",
+   "code": "5F99BB2AE069208B3A21D11E5A343805",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-16",
+   "mandante": "Farroupilha",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "DFCC7BFC883E59C07B7BE0D29C9E6822",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-16",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "4D5318CDE25DEF77C21F6B37FD943C8B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-19",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-2",
+   "visitante": "Estrela",
+   "code": "FE88787243561B452AB4F93EED3618A5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-19",
+   "mandante": "Avenida",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "676A136F585DA6B39A8E4B47777AF691",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-19",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-4",
+   "visitante": "Caxias",
+   "code": "9A33429D113089BC53F2D53689BA387B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-19",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "47A11FAC2DD46D9F75CC36D363D7EB26",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-20",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "10F2B2E04E61B4720EF32F44B388455E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-20",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "SE São Borja",
+   "code": "7842D9D3D37622B2A172AC03B0B289CC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-20",
+   "mandante": "Cachoeira",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "19D91AB782633FAA290469EBB4D5D7EF",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-20",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "F9AAD4EE171D50525DAFAB7E7FBD1A30",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-20",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "7082972BF8430456D1BE38D4FDE9835F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-20",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "São Paulo",
+   "code": "90A8950D9027EC4C1A5F50FAAFEB9276",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-22",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Estrela",
+   "code": "B1F49B29AE9793CF22A6C8659E365B6F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Juventude",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "6515003F1CCD597F0F505E5CE5DC6844",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "891F3F4583549354C03FEAC6C59E898A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "São Paulo",
+   "placar": "3-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "34FC523C5DF7BEA6FBB6DC660910B877",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-0",
+   "visitante": "SE São Borja",
+   "code": "22D9EDA996F8C4DDF6219863C1D3DFCE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Cachoeira",
+   "placar": "1-2",
+   "visitante": "Caxias",
+   "code": "CDC68A947135A8B08BC3A3DFFA2A0403",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "C165BA4ECFCA8A004BC9E19DE8569034",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Novo Hamburgo",
+   "placar": "3-1",
+   "visitante": "Avenida",
+   "code": "341F529BC0DAD4E44BC18A53B0C0C556",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-23",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "CC01BD3D4657DE76B2F33F6571022661",
+   "nota": "[Gainete 10]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-24",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "3B76C3E18F259F5AF6A679F074C8EB4C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-26",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "9D4B88538AA9F59F120A4F01D1A35CF7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "CDA33DA5482DF179DABDB1CD7F740C21",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-1",
+   "visitante": "Avenida",
+   "code": "103013D25985DDB646E68C057CF0E96E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "Farroupilha",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "524144D568FB34459841E45AA48C6FF7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "9990D6246D1E95AB0879C1AF99E42DD7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "A50244065E968AC97F92326588EE739A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "22CBF9BD51466855CC6CEB12A8E6068A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Cachoeira",
+   "code": "B3B7C76829CA33EE17D41EE7D052915C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-27",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "A533BF21661AD287A447E3B14F2700EE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "FDE3F9B545AD0AB96F5199B873881295",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Internacional",
+   "placar": "4-0",
+   "visitante": "Riograndense(SM)",
+   "code": "4BD5DB93DECC109F4EF62E6BC281F7F2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "8782E1141BF213931BBA3B31B51BAC51",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Gaúcho",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "DABDE386F1F6ABD3646F2465E308C3D7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "1D8B845A64BEEDDB2AC8AC9867C38A70",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Avenida",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "DAE971011F15F18C3732B6E975307CC6",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "SE São Borja",
+   "placar": "2-1",
+   "visitante": "Brasil",
+   "code": "E23924DB9A13C2E49452AB730B4134DE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Guarany(B)",
+   "code": "1C4AF561F463E9AFE898E0EE52CB5361",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "D614D4E874DFDE42376E73E058CC8009",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-05-30",
+   "mandante": "Novo Hamburgo",
+   "placar": "5-2",
+   "visitante": "Cachoeira",
+   "code": "AF1A8368B2272094E5AB607727F992F0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-02",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "CC3B72140E65BF0596F960E9A944015C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-02",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "B2A6A98477B3AC208EFA7281C4925CB2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-02",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "49C491A4A67ECEF750B9F3DE455E9BB0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-02",
+   "mandante": "Internacional(SM)",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "5270D401BD0A8B1CAB1840057BC5B0F7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-03",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "02EAF425CC4A18638696AA35B119D9B3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-03",
+   "mandante": "Cachoeira",
+   "placar": "0-2",
+   "visitante": "Internacional",
+   "code": "2009108527B6633DFF6B2B0DCA8A200E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-03",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Pelotas",
+   "code": "C594EE7BFCCA979D3202ED7A8BD10015",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-03",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "5D61F4D6708A5FC9D1F4D389D5C6B43B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-03",
+   "mandante": "Avenida",
+   "placar": "2-4",
+   "visitante": "SE São Borja",
+   "code": "57F4454E47B4D544E2E1D4BF9D235A46",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-03",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Gaúcho",
+   "code": "A6B19C7F571BA6554E5E8D5096D4526C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Grêmio",
+   "placar": "3-2",
+   "visitante": "Gaúcho",
+   "code": "632086A619E2591A7599FAFC10E909D5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "BF021466618239577608A729F0B8F09D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Caxias",
+   "placar": "3-1",
+   "visitante": "Avenida",
+   "code": "53F85157D0A6979ADA6CE32563F64E39",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Brasil",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "7190F8E480E8B37F43E6CD6D35F973F8",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "77A5AF2625A844D2A475E77C355AB286",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Pelotas",
+   "code": "54B85B3EFDEC210FA97870FA726307E1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "02CF8436A0074ADACCF91A5947DA7E4E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "F031595E0D3D617B83C495B81A07946F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "52381AE97D0D5B39B4422BFF9E3BC151",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-06",
+   "mandante": "Cachoeira",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "12A22FBAF61D27A72217D2F1E7D62B9D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-09",
+   "mandante": "Guarany(B)",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "24592946AA2737A9D444EA46DD6E3518",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "E566A4B6C99280B2E0AFF553A0EB4B7A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "8F5E495AE8C02D810A240CE2503DA834",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Gaúcho",
+   "placar": "1-2",
+   "visitante": "SE São Borja",
+   "code": "BF0A1EC9479BC02A4174CC0D907DEB6B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "1E11C4F62313046DA6FC087A60F84E27",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "E11420BED493F8DE5AC9A8D8B72CDE95",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "867AE9CA2822B43C433ADBA56BBE57D3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Estrela",
+   "placar": "3-0",
+   "visitante": "São Paulo",
+   "code": "729B7AB543667ABE31139D97F4706809",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-10",
+   "mandante": "Avenida",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "C96B372E29356845FF60F6CC87629890",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-13",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "65D5F497FE9B18143B3547C1E808D1EE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-13",
+   "mandante": "São Paulo",
+   "placar": "1-1",
+   "visitante": "Brasil",
+   "code": "A85AFA55D833D6E66D9964E7B3DF79C6",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-13",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "D5F2693C7C272FAB4DEEEFA52C0C4549",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-13",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "D92F8B38FEB5D06B7081433B790AEA49",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-14",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "859799585A20DA05513A4E5E154D72FA",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-14",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Estrela",
+   "code": "DE189F5E056D160E1EDABD17DE00A8A3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-14",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "B9DA23798EA953A46F5A6B6DD19B7696",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-14",
+   "mandante": "Caxias",
+   "placar": "0-1",
+   "visitante": "Gaúcho",
+   "code": "8917543CEF418B8FFF69639A7FFA4A1F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-14",
+   "mandante": "Cachoeira",
+   "placar": "2-0",
+   "visitante": "Avenida",
+   "code": "528CA35890146030B212B64598EEFC53",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-14",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Novo Hamburgo",
+   "code": "A37F326E843284DA29C1BC1D864200C0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-16",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Estrela",
+   "code": "DFBD808AE499464703C5D06A7DAEAC29",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "E8C1491241AFD584288F914569B499AA",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "São Paulo",
+   "placar": "4-0",
+   "visitante": "Riograndense(SM)",
+   "code": "41F5483DE1D895C6AD6C842949F638D1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "B850BEC02AAAAA3CCFA4053AD263B87B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "AE525E8A4F4149F3E80FD8B5FB0474C8",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "0293069971E86223966C0B40EB567AEE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "SE São Borja",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "0EDAEA96512C271D39445FB3E938BFC4",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Avenida",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "0A657D422A3D66FD52166964ECF55E4A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Internacional(SM)",
+   "placar": "4-1",
+   "visitante": "Cachoeira",
+   "code": "8CA723C83FB1C792496341B94806A681",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-17",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "51089B50BE8E3A67061C822CC83975BC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-4",
+   "visitante": "Internacional",
+   "code": "50CC4E1D75D5C5E53EFFB339272ACD20",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Guarany(B)",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "6FCE47AA8C5A15C99266114FCC908419",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Cachoeira",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "C1681908950DF26B415588B68DFB0E51",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Juventude",
+   "placar": "5-0",
+   "visitante": "Riograndense(SM)",
+   "code": "431F9C4A924B66C40D7A151EA43BC433",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "8C080ABE65557676ABABD46ACD263A27",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "D07DE4A9BAC41F2CF285F9252FEB6652",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "SE São Borja",
+   "placar": "0-2",
+   "visitante": "Farroupilha",
+   "code": "01BCC23F763A521CEAAA58B3569F5A79",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Estrela",
+   "placar": "0-1",
+   "visitante": "Internacional(SM)",
+   "code": "606DC6ACBAF2B6492BB62BAFDC212AC9",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-20",
+   "mandante": "Avenida",
+   "placar": "0-2",
+   "visitante": "Gaúcho",
+   "code": "E0EA02C3C0ABC86FB73609355E055674",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-22",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "39239C9991B4D5D715337FDEF85F6795",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-23",
+   "mandante": "Guarany(B)",
+   "placar": "5-0",
+   "visitante": "Avenida",
+   "code": "5D02C6BE8D20CCF050A193253CA87A0D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-23",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "1C4B06DBE9F99EB134473A2B2B945096",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-23",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "FA2CA31933E5DA4D03E22D586FFB0D94",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Caxias",
+   "code": "80D4C0D5D747401CA56FD3E9A8AFCB4E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Juventude",
+   "placar": "0-2",
+   "visitante": "Internacional(SM)",
+   "code": "77728858E3CC0CEF72CE4769789EC05D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Pelotas",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "2CCCF28E4292702C86F81B52120E514D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "ECDB34B06AC82ABCDE6AC419CE10A090",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "São Paulo",
+   "code": "1CC48C0860378A322B6BB3E092DB61B5",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-1",
+   "visitante": "Novo Hamburgo",
+   "code": "FC891F3639280E2590445A4FDABCC0BD",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-24",
+   "mandante": "Cachoeira",
+   "placar": "0-1",
+   "visitante": "SE São Borja",
+   "code": "BD318A67C0568642B29FAC681C692684",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-27",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "9A30FEB2C663B672EAD7A8A68190D131",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-27",
+   "mandante": "SE São Borja",
+   "placar": "0-4",
+   "visitante": "Grêmio",
+   "code": "B761A038146AA64B02463583F37FAB3B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-27",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Farroupilha",
+   "code": "E03337EFA6A26537AE51853E4124DBF1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-27",
+   "mandante": "Avenida",
+   "placar": "0-3",
+   "visitante": "São Paulo",
+   "code": "5121EB185B649207D59BAF7B03F51AF1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-28",
+   "mandante": "14 de Julho(PF)",
+   "placar": "3-1",
+   "visitante": "Cachoeira",
+   "code": "0B86A4CA49D4B046259AFD3C6B363826",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-28",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Riograndense(SM)",
+   "code": "518131B4F20B68172EC1ED29801ACA87",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-28",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "56DCCBBA733467B4FE94342791D71581",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-28",
+   "mandante": "Pelotas",
+   "placar": "3-0",
+   "visitante": "Estrela",
+   "code": "D961340B859BF514BD78DDB2CE8EE13E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-28",
+   "mandante": "Internacional(SM)",
+   "placar": "2-0",
+   "visitante": "Esportivo",
+   "code": "D86EF2A4BB16A1FF745AFF60AA3EE523",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-06-28",
+   "mandante": "Caxias",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "63BD3443D91CEA936AF01E83B1243DED",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "C0EE92EA1E18DB26F5EA6FB61C9FC393",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Grêmio",
+   "placar": "2-1",
+   "visitante": "Pelotas",
+   "code": "EEFA21899C584572730425D1AA5CB973",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Gaúcho",
+   "placar": "0-3",
+   "visitante": "Internacional",
+   "code": "9D57410AEE0AC035C9916A1168339B38",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Avenida",
+   "placar": "3-0",
+   "visitante": "Bagé",
+   "code": "F3988EF60D3B3A33384838D31BD48B30",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Farroupilha",
+   "placar": "2-1",
+   "visitante": "14 de Julho(PF)",
+   "code": "40623171EE8D0F17EAAE671CBA61A9CB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "9D8F7A58733CDD354F272AE03AB0D7EE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "00CE0E24BE69766D7821BFD1D47B3375",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "B1E54D422D124F66A64C1B0648ED96A3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "28E7BA87EA6D70A60A20189EC2A1FC46",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-01",
+   "mandante": "Riograndense(SM)",
+   "placar": "4-0",
+   "visitante": "Cachoeira",
+   "code": "0E68F8BFA514369FE4B3071494CF6D1E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "Farroupilha",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "BBBE4266CBD15C1F95857E418E426B40",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "Juventude",
+   "placar": "3-1",
+   "visitante": "Estrela",
+   "code": "85BC75EE067CA1D76CA2FDC55D19EF0D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "14 de Julho(PF)",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "AF29BCB10D9A5A44F315D028A0E452DC",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Caxias",
+   "code": "DE7B768BC718B6985A74EA09CBEC3B52",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "Cachoeira",
+   "placar": "0-2",
+   "visitante": "Brasil",
+   "code": "A2310DAA9B0A60FBAD81557676EE1B49",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Gaúcho",
+   "code": "A5C315BB2814CC0695953A3C4F66CE90",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-04",
+   "mandante": "Avenida",
+   "placar": "3-2",
+   "visitante": "Esportivo",
+   "code": "8E559A1868EFF88C4BD3690A02108932",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-05",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "03FFD306C72F971473CCAC7A21203731",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-05",
+   "mandante": "Pelotas",
+   "placar": "0-0",
+   "visitante": "Internacional(SM)",
+   "code": "720585EDAFFC952A940E30331FC415BB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-05",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Internacional",
+   "code": "79828FA90F416F1C07F13D7C69BE4A4E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Pelotas",
+   "code": "707A96CAAAD77A96D9D080BBFEE81755",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Cachoeira",
+   "placar": "0-4",
+   "visitante": "São Paulo",
+   "code": "9C1542CFE353C160BB821719D15978D7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "37094CA8A1D9C6A1A1B4292DCDEDB126",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Juventude",
+   "placar": "2-1",
+   "visitante": "SE São Borja",
+   "code": "5E10A2A730CB765CC83CBC76960D8C9C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Internacional",
+   "placar": "2-1",
+   "visitante": "Avenida",
+   "code": "887D8DA2F5416A49FF2F4C2C472C14CA",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "6C8C418538569AD3394153AA7408A75F",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "5D523F79C746652E441DD56394DACE88",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Internacional(SM)",
+   "placar": "4-0",
+   "visitante": "Riograndense(SM)",
+   "code": "9095B9A754FA7F6248C5F8B8F05DAF09",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-08",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "093586DC1564FE38FE1388FA0F388957",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "027B74CD45A643364BAAA25CAB5555ED",
+   "nota": "[Éder (2) 40, 63]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "E6119F60849EB465421051E24BE66445",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Juventude",
+   "code": "9BC7642CCEA92E1FAEDD0F7C9A4097E3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "E69BB78F6F367DC98723EE4D08645E7B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "C4717547EFEA8C37D92D0D5A0B69A8D2",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Estrela",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "9A48022716E9E4928874A15C1171C66B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "BDA2B0F77AE5C53C664FC6CBAC90B044",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Pelotas",
+   "placar": "2-2",
+   "visitante": "14 de Julho(PF)",
+   "code": "B95820110F7FE068C1C189A5BF866A66",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-11",
+   "mandante": "Internacional(SM)",
+   "placar": "2-1",
+   "visitante": "Avenida",
+   "code": "EE3074B52D7639155702D26590DBA7E4",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-14",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "0D068DDF2E67CBABA1B3B79672F20B40",
+   "nota": "[Juazez 46 (contra)]"
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "2FE29A3D8009A81491524C2DEA589DDE",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Bagé",
+   "code": "6C21465694EAC80BCE73FCBBDE46A62B",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Juventude",
+   "placar": "3-0",
+   "visitante": "Guarany(B)",
+   "code": "4E75DEB798A987ABBA5CFB2622B81C0A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Brasil",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "B4A78C191D1D0FCC8B1B4B4F3286D5DD",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-1",
+   "visitante": "São Paulo",
+   "code": "81C656121DF6CDC24BDA4EF5A387B568",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-2",
+   "visitante": "Gaúcho",
+   "code": "DDF9ED49F11A9E5ACFEF03BF795E517D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "0E227C97DF8C77DD906337140D99D642",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-15",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "A16C2242717B3D01833E9C28763347C3",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-0",
+   "visitante": "Grêmio",
+   "code": "4E5C1BA127E128CBC6B3A0A539DAA037",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "7901A907D41B8BFE5994D3C3C93B9ED0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Novo Hamburgo",
+   "code": "D50484757B8EA84442B6AE13FFED3CED",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "Cachoeira",
+   "placar": "1-2",
+   "visitante": "Juventude",
+   "code": "A5D4B204C6D3E79C6FB429844DAAE8F4",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "Pelotas",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "BAD0A5F53C9FD68F54AE282BE2AE9F9D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "Guarany(B)",
+   "placar": "1-0",
+   "visitante": "SE São Borja",
+   "code": "A6D1C019CA4EBE4A4CF1960531437A7C",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Farroupilha",
+   "code": "E847434840B9CEB4E983175D81A11873",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-18",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Riograndense(SM)",
+   "code": "F5AAAE3143F624F2C32CD5C0B0DBACB8",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-19",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "249A13FB1B71B7D87FAB0319A9943BB1",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "278B31998AD78D45FA895B166DD282A0",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Farroupilha",
+   "code": "21A666FFA77090FB805D8076D2F218BD",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "E604364176BF0938A4088AFA7FBF9A3E",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "A323EDBC3E4989CD2966C597B8A9F406",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Estrela",
+   "placar": "1-1",
+   "visitante": "Avenida",
+   "code": "CB683AFCA0626B854AD0C3BE0515B54D",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "EA3CDB8E14C643E726581A8366FF73DB",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-2",
+   "visitante": "Pelotas",
+   "code": "1410907B0D513606E5828BBC9F2544B7",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Guarany(B)",
+   "placar": "3-0",
+   "visitante": "Cachoeira",
+   "code": "BD5A866A7D13E63327BE3850D716E770",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "955427A951EB95CA1891EEC940B84010",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-22",
+   "mandante": "SE São Borja",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "0D87102ADCC000A6DE5816E50E4CF16A",
+   "nota": ""
+  },
+  {
+   "fase": "2° Turno",
+   "data": "1979-07-25",
+   "mandante": "Farroupilha",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "E57D7A9D8E94FDF037347906B46DE73B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-11",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "B7FC340BF360B24466A1F7D4F0404EBD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Farroupilha",
+   "placar": "0-2",
+   "visitante": "Bagé",
+   "code": "AB5D383778B09E3F00ECD79580BF77B3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "3ACD75268631E00BEA7276963DBAAB9E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-12",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "CA97D792329A1C244CFE22F3DDA7A7F0",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-12",
+   "mandante": "Riograndense(SM)",
+   "placar": "1-1",
+   "visitante": "Estrela",
+   "code": "8408B3029A79D11CB51BDABB4CEC70C8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-15",
+   "mandante": "Cachoeira",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "68542E5D38DFD47C28F2090A9345B299",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-15",
+   "mandante": "Gaúcho",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "CA416A34868DF682DDE91141D87345B4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-18",
+   "mandante": "SE São Borja",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "384F0BCE4F14EC0BF69D5F5BEC413874",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-19",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "60D4E2C44DAA7F0B3952B51F19FE145B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-19",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "66ABE4A3F145E894B090BF4B9ED15052",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-19",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "0C2AC356DD57BA524C4BCE22E58257A8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-19",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Estrela",
+   "code": "77B8A3A44E01998960B16D6F6AF3EA4D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-25",
+   "mandante": "Farroupilha",
+   "placar": "1-0",
+   "visitante": "Guarany(B)",
+   "code": "6B36E4D8C5E5CD3296CF2AC7CF688DD5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-25",
+   "mandante": "Cachoeira",
+   "placar": "2-3",
+   "visitante": "Pelotas",
+   "code": "B7312DBED31726171728D9F90D520A54",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-25",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-1",
+   "visitante": "Riograndense(SM)",
+   "code": "5A4198FBEAAC58347A2E38E00F558EB8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-25",
+   "mandante": "Estrela",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "312AB0002D63E4099C7725772EDAD04A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-25",
+   "mandante": "Avenida",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "157EB8FADB04879E1D185067B7C83187",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-08-26",
+   "mandante": "Bagé",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "5D0393B3DD12BF2AC701410EDDE1183F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-01",
+   "mandante": "Internacional(SM)",
+   "placar": "1-2",
+   "visitante": "Farroupilha",
+   "code": "ABAF8A59AA298417100AD809DF30C2E9",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-01",
+   "mandante": "Pelotas",
+   "placar": "0-1",
+   "visitante": "Bagé",
+   "code": "143409A7C6EB7A0B3A64B91CF4B36E00",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-02",
+   "mandante": "Guarany(B)",
+   "placar": "3-0",
+   "visitante": "Cachoeira",
+   "code": "59758D228F4C83C297550A495361B124",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-02",
+   "mandante": "Estrela",
+   "placar": "0-1",
+   "visitante": "SE São Borja",
+   "code": "E475C987298C802B17A557B4D041822C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-02",
+   "mandante": "Gaúcho",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "E01482D48609E7C49DB21A464AA93578",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-02",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-2",
+   "visitante": "Avenida",
+   "code": "62639ECF8126F244A65BFDD40019A01F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-09",
+   "mandante": "Pelotas",
+   "placar": "1-0",
+   "visitante": "Internacional(SM)",
+   "code": "CF34ED8C9781153ECE83C324C8FADD68",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-09",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "Farroupilha",
+   "code": "69AEC1B2916E8FD7EEB8FBAF6016C298",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-09",
+   "mandante": "Bagé",
+   "placar": "1-1",
+   "visitante": "Guarany(B)",
+   "code": "018AFE4E83277A24F1CEAFFA391BEB7D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-09",
+   "mandante": "SE São Borja",
+   "placar": "2-0",
+   "visitante": "Riograndense(SM)",
+   "code": "572BAF550B7E63F35E5DD8EA72344AD7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-09",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-0",
+   "visitante": "Estrela",
+   "code": "8C34B69A2CCFDDF149CF2961A37E0E67",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-09",
+   "mandante": "Avenida",
+   "placar": "1-1",
+   "visitante": "Gaúcho",
+   "code": "FCB08CD26EA20094B9861BC2CA2CC43D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-16",
+   "mandante": "Pelotas",
+   "placar": "2-0",
+   "visitante": "Guarany(B)",
+   "code": "9A60549D91251732EE602532A8B905E4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-16",
+   "mandante": "Bagé",
+   "placar": "0-0",
+   "visitante": "Farroupilha",
+   "code": "F903CB5C3796F991051F8A6568F72C7A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-16",
+   "mandante": "Internacional(SM)",
+   "placar": "1-0",
+   "visitante": "Cachoeira",
+   "code": "174353469FD0B5145C2D9B50CCB8AA94",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-16",
+   "mandante": "Gaúcho",
+   "placar": "1-1",
+   "visitante": "SE São Borja",
+   "code": "E940D925A31D42ED26CD10B4A03CB78A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-16",
+   "mandante": "Avenida",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "5E532559F6A0B05809B23B43EC17A9D6",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-16",
+   "mandante": "Estrela",
+   "placar": "0-0",
+   "visitante": "Riograndense(SM)",
+   "code": "853EDFB80ABF3901038C97A58952BC1C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-22",
+   "mandante": "Riograndense(SM)",
+   "placar": "2-1",
+   "visitante": "Gaúcho",
+   "code": "27F5F00995E2D1ADA19F2548BD02249B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-23",
+   "mandante": "Internacional(SM)",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "BF54835F01FE3E473649C4A30AD6B799",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-23",
+   "mandante": "Farroupilha",
+   "placar": "0-1",
+   "visitante": "Cachoeira",
+   "code": "EDFD2F07E24F85745A9F239E39D9A868",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-23",
+   "mandante": "Guarany(B)",
+   "placar": "0-0",
+   "visitante": "Bagé",
+   "code": "5000454AE6FFF455977935E72DA4A6E5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-23",
+   "mandante": "Estrela",
+   "placar": "1-0",
+   "visitante": "Avenida",
+   "code": "3D4A5AA4558612C0B580ABB96E9DC66A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-23",
+   "mandante": "14 de Julho(PF)",
+   "placar": "1-2",
+   "visitante": "SE São Borja",
+   "code": "D5A8F9E6FFC05F814E5FA40B66C53564",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-29",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "B4A6161886C78835EE500DEA91766169",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-29",
+   "mandante": "SE São Borja",
+   "placar": "3-1",
+   "visitante": "Avenida",
+   "code": "D1838622F382ADAC7DCEF922C7E13B7F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-30",
+   "mandante": "Cachoeira",
+   "placar": "0-3",
+   "visitante": "Guarany(B)",
+   "code": "A6ABD69F0F3F3F4AE59951CCE7860674",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-30",
+   "mandante": "Bagé",
+   "placar": "0-1",
+   "visitante": "Pelotas",
+   "code": "1C23C447E917258C985ACC705082DE47",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-30",
+   "mandante": "Riograndense(SM)",
+   "placar": "3-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "2082DAFC54C7B6516FB4CD73491C42C3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-09-30",
+   "mandante": "Gaúcho",
+   "placar": "2-0",
+   "visitante": "Estrela",
+   "code": "E86C276EA9E34E07B3F7DFC59D0E275B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-06",
+   "mandante": "Internacional(SM)",
+   "placar": "3-1",
+   "visitante": "Bagé",
+   "code": "461C51605522848E460DC3CB13515B31",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-06",
+   "mandante": "SE São Borja",
+   "placar": "1-1",
+   "visitante": "Estrela",
+   "code": "C23A5224A8714F3C2464EA59504B1C85",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-07",
+   "mandante": "Pelotas",
+   "placar": "3-1",
+   "visitante": "Cachoeira",
+   "code": "C50F3B8ECF3D7CB52022762E46AD881D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-07",
+   "mandante": "Guarany(B)",
+   "placar": "0-1",
+   "visitante": "Farroupilha",
+   "code": "BAFDFBED7AD7EA443B6B579871ACF3EA",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-07",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-2",
+   "visitante": "Gaúcho",
+   "code": "952A2F8656F48C90105FDADBDDA92EAF",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-07",
+   "mandante": "Avenida",
+   "placar": "2-1",
+   "visitante": "Riograndense(SM)",
+   "code": "82482AE62FD9CA6B2BC91CF3B75989A1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-10",
+   "mandante": "Gaúcho",
+   "placar": "3-2",
+   "visitante": "Avenida",
+   "code": "B45A56ACC6A3E9ED798062738F1F6056",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-13",
+   "mandante": "Riograndense(SM)",
+   "placar": "0-0",
+   "visitante": "SE São Borja",
+   "code": "D3D2AF794E4FB089A3DDFFF4A378E563",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-13",
+   "mandante": "Farroupilha",
+   "placar": "1-1",
+   "visitante": "Pelotas",
+   "code": "4E77289BD0882EF9DDB651E7366F5601",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-14",
+   "mandante": "Cachoeira",
+   "placar": "1-2",
+   "visitante": "Bagé",
+   "code": "834DAE9EFECC279B771256D7D65DC6C4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-14",
+   "mandante": "Guarany(B)",
+   "placar": "1-1",
+   "visitante": "Internacional(SM)",
+   "code": "CF333697E5B59215089EB727388F6948",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - 1ª Fase",
+   "data": "1979-10-14",
+   "mandante": "Estrela",
+   "placar": "4-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "8C0E9835B463D01E4B67F3A53F544A39",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - Desempate",
+   "data": "1979-10-21",
+   "mandante": "Cachoeira",
+   "placar": "1-0",
+   "visitante": "14 de Julho(PF)",
+   "code": "ECC736EA6EF7D5386731F0EDA1FC86D3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso - Desempate",
+   "data": "1979-10-25",
+   "mandante": "14 de Julho(PF)",
+   "placar": "0-2",
+   "visitante": "Cachoeira",
+   "code": "67917A958B2C8A502BDF7EB027C7AE0A",
+   "nota": ""
+  },
+  {
+   "fase": "Jogo Desempate",
+   "data": "1979-07-25",
+   "mandante": "Juventude",
+   "placar": "1-0",
+   "visitante": "Esportivo",
+   "code": "ED83888FA63A101807EF39CCF0C2D0DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-07-29",
+   "mandante": "Internacional",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "8EF1A3901164FB6CF4A068C7BE071694",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-07-29",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-3",
+   "visitante": "Grêmio",
+   "code": "C24864700B44BC4E12E49F975E069483",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-07-29",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "83F271BCB8DB547C3D8B0ED1F16F7A6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-07-29",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "6F47BCC6419EAEC76964552377A0FADD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-05",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "São Paulo",
+   "code": "A3F01BD8BEC8F76B41C74860987B0074",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-05",
+   "mandante": "Novo Hamburgo",
+   "placar": "2-1",
+   "visitante": "Juventude",
+   "code": "45D9756FAD5BC0F431EA7B8B9C19B6A1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-05",
+   "mandante": "Esportivo",
+   "placar": "1-2",
+   "visitante": "Internacional",
+   "code": "CAD3BCEFB78C750616DA2027ECF56E6E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-05",
+   "mandante": "Brasil",
+   "placar": "2-2",
+   "visitante": "Caxias",
+   "code": "41BED25BF36A7E51765799A26A62EB75",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-08",
+   "mandante": "Internacional",
+   "placar": "5-0",
+   "visitante": "Novo Hamburgo",
+   "code": "D0CD7A1021037044043DC79C8CB7AD07",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-08",
+   "mandante": "Caxias",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "28915BD609D0A65247108DD93B91DA08",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-08",
+   "mandante": "Brasil",
+   "placar": "3-0",
+   "visitante": "Juventude",
+   "code": "A021F077E7C81E8961271F9048BB99B6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-08",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "F517C66606B0AE7616971486A776F209",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-12",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Esportivo",
+   "code": "9BECCA7CB44C75840234DD6D818B57C7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-12",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "7AC887F6D4EF2D8C1978008B78073AC8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-12",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "6005EC396C691EDA80461B4DBA9F0646",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-12",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "BBD05951CE72122DC63C3C92BA14AAB1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-15",
+   "mandante": "Internacional",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "EFB2FBF54D35B6D7463D7C8785CB2597",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-15",
+   "mandante": "Brasil",
+   "placar": "0-2",
+   "visitante": "Grêmio",
+   "code": "7D758C0029E143A0E5C07654410635EB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-15",
+   "mandante": "Juventude",
+   "placar": "1-3",
+   "visitante": "Esportivo",
+   "code": "9A075F62BD67B952F45799D146E00465",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-15",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-2",
+   "visitante": "São Paulo",
+   "code": "B3B77CAD2D8A5977692034135BE7C8F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-19",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "E81D68421B0BA639ED96A1E24DDF8697",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-19",
+   "mandante": "Grêmio",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "60188902D7A102928E52BBF758C64EBF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-19",
+   "mandante": "Caxias",
+   "placar": "1-1",
+   "visitante": "Novo Hamburgo",
+   "code": "11C4B7F0ECD27508D4098D7C716E8B50",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-19",
+   "mandante": "Esportivo",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "696F9B82194ECE82ED8839D2A1550480",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-26",
+   "mandante": "Brasil",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "7EC4A371F48DDEFCB2B00F43B16077BF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-26",
+   "mandante": "Internacional",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "67B877847C0639D4C9D4A2CB3105B1DF",
+   "nota": "[Chico Spina | Jurandir, Baltazar]"
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-26",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "Caxias",
+   "code": "CCAC2A2E55FA23C431157E44E8929AAC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-26",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Novo Hamburgo",
+   "code": "033A165D4377E2522E6EBA0F0232118C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-29",
+   "mandante": "Grêmio",
+   "placar": "2-0",
+   "visitante": "Caxias",
+   "code": "816584781A44E095EC170B7599C9D6D9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-29",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "974E8F6D56B61B1FDA9B3277FC6A6AA6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-29",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Esportivo",
+   "code": "AA854D9AF3BF577B76AD1B06DA7CEDAF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-08-29",
+   "mandante": "Juventude",
+   "placar": "0-0",
+   "visitante": "São Paulo",
+   "code": "3A7D202E759BE74332069D50A2D9CEDC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-02",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Novo Hamburgo",
+   "code": "714763DCFFDD72A6467328F319F8CED3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-02",
+   "mandante": "Brasil",
+   "placar": "0-1",
+   "visitante": "Internacional",
+   "code": "C862BE7B770BA43A1617D2B07DDDE26C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-02",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "3AEC4C8FB69095B9F5B50C804F4ED7F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-02",
+   "mandante": "Esportivo",
+   "placar": "2-0",
+   "visitante": "Juventude",
+   "code": "1939AFCE9F696A3D35E338D1E722E1BD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-06",
+   "mandante": "São Paulo",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "34B06314E982C7B7343B3425E34654EC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-06",
+   "mandante": "Internacional",
+   "placar": "1-1",
+   "visitante": "Esportivo",
+   "code": "A2A1EEDDE1F6898E9DD3783718190FC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-06",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-2",
+   "visitante": "Caxias",
+   "code": "F8ED24AC7EB5E24C266E1504121F3FA6",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-06",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Brasil",
+   "code": "37FF1AEE91F7C8125545271AB017B678",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-09",
+   "mandante": "Grêmio",
+   "placar": "3-0",
+   "visitante": "Brasil",
+   "code": "4FA7B8B16FF8D71067E19068C9ED3767",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-09",
+   "mandante": "Caxias",
+   "placar": "1-0",
+   "visitante": "Internacional",
+   "code": "703D01757580FC03C4BB19BBB08DA21D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-09",
+   "mandante": "São Paulo",
+   "placar": "0-2",
+   "visitante": "Esportivo",
+   "code": "027BEF4E9D2BF62C6F233306534D0117",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-09",
+   "mandante": "Novo Hamburgo",
+   "placar": "1-0",
+   "visitante": "Juventude",
+   "code": "2226F4EBBF46DECF70DF3CF79DAE40C4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-12",
+   "mandante": "Internacional",
+   "placar": "1-0",
+   "visitante": "São Paulo",
+   "code": "DC98AFA1A21C5D92146A477670F667EF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-12",
+   "mandante": "Juventude",
+   "placar": "0-1",
+   "visitante": "Grêmio",
+   "code": "56615A34A45F4B4CCB5FE27C496B0A5A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-12",
+   "mandante": "Esportivo",
+   "placar": "1-0",
+   "visitante": "Caxias",
+   "code": "959DF90CB3BA34BDC1031138B20D8251",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-12",
+   "mandante": "Brasil",
+   "placar": "1-2",
+   "visitante": "Novo Hamburgo",
+   "code": "988C2C2AB0E8A265E974E73A026CCADB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-16",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Brasil",
+   "code": "26BD0712DA39AFDEB949B26F2715955F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-16",
+   "mandante": "São Paulo",
+   "placar": "0-0",
+   "visitante": "Novo Hamburgo",
+   "code": "A2F99A9243B65A68D7ED7D72EB04E915",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-16",
+   "mandante": "Internacional",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "0DE35DBCE6182C3E177841BA145681E4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-16",
+   "mandante": "Esportivo",
+   "placar": "1-1",
+   "visitante": "Grêmio",
+   "code": "9C454F199660B9EE11328D80A8D77D0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-19",
+   "mandante": "Caxias",
+   "placar": "0-0",
+   "visitante": "Juventude",
+   "code": "AB694F02E22BF5EF9F50E831E9638B4A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-19",
+   "mandante": "São Paulo",
+   "placar": "1-0",
+   "visitante": "Brasil",
+   "code": "1AA3CD4F4A795C6446FA63EF3CD49737",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-20",
+   "mandante": "Novo Hamburgo",
+   "placar": "0-0",
+   "visitante": "Esportivo",
+   "code": "26C831F218E55963B9E60D0725BD954B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Final",
+   "data": "1979-09-20",
+   "mandante": "Grêmio",
+   "placar": "1-1",
+   "visitante": "Internacional",
+   "code": "E5C1E502758E89EFF8EE02185FF279E8",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=59D09B13F8644AE180651261764AAB28&lang=pt-br",
+ "temporada_fn": "1979",
+ "campeao_fn": "Grêmio",
+ "vice_fn": "Esportivo",
+ "campeao": "Grêmio"
+}

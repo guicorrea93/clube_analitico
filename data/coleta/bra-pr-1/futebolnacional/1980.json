@@ -1,0 +1,3525 @@
+{
+ "jogos_registrados": "390",
+ "jogos_com_resultado": "390",
+ "gols": "836",
+ "completude": "55.54",
+ "artilheiro": "Éverton (Londrina) 20 gols",
+ "observacoes": "Colorado e Cascavel foram declarados campeões Primeiro critério de desempate era o número de gols a favor, seguido de saldo de gols",
+ "jogos": [
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Paranavaí",
+   "placar": "2-4",
+   "visitante": "Pato Branco",
+   "code": "E89DD7950994B29B98F30F5C221A7643",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Agroceres",
+   "code": "EBB8518AA76EEA7F4D71B77D219E796F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Colorado",
+   "code": "E767EC00E41E2D2B8439E310C0C13621",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Guarapuava",
+   "code": "1468CF8F9D1B18773ABB621101C2B76E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "União(FB)",
+   "code": "143549B4CA38C3A109CCC354EE715F90",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "2C87031010CE960B8CE2743918D386B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "3D44AA2CECC9299F44C53328AD399EF3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "50A3A14C6141710A76DB1710BD043847",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-05",
+   "mandante": "Toledo FC",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "A760AB78B865343C71BE703766B2863E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "1C8B7F00B2B42924B411BEFEFB52E6B5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Pinheiros",
+   "placar": "5-0",
+   "visitante": "Paranavaí",
+   "code": "B36F67CC583C035C855BC1AAD8E5D816",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "União(FB)",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "712E7B8212B439B149235E38F4855045",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "FEB097072C6E3299F085C4728831C2D2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "B31ABBFE0E0767587959763CF68B66CA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "3F8D4E45E664E4966345700284211840",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Guarapuava",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "46AD80F0B53E50DD93DDDE64D1ADCA68",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "50FFAC3588C3AE0E8C358E826B055358",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Agroceres",
+   "placar": "1-1",
+   "visitante": "Toledo FC",
+   "code": "40E948C9AA00D828C8F8FC739FE39F07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-08",
+   "mandante": "Iguaçu",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "155A424448CA2E6DB1B4D2B647296AE0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-14",
+   "mandante": "Colorado",
+   "placar": "5-1",
+   "visitante": "Apucarana AC",
+   "code": "2CD0BDC5BB3429974143D644D3196E0F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Atlético",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "D58C8C19479492EA6EEBAA544B5F751F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "D5866E5D03D89BD626283F67F0ADBB5E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "A402558C7D6C6284B88D07F9677C071B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "1DC3B5A73BBD70F4E1AEDFE8C198259C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Matsubara",
+   "placar": "2-1",
+   "visitante": "Cascavel EC",
+   "code": "8D284A75C6F2F713D2151F5A6EB63528",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "União(FB)",
+   "placar": "3-0",
+   "visitante": "Agroceres",
+   "code": "21C7E1CF8A96FD8DCDFD79D6151D0FB8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Iguaçu",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "64ABBFE3193E9E37FE02698B8EAAA55A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Rio Branco",
+   "placar": "1-2",
+   "visitante": "Toledo FC",
+   "code": "1DB4BE9145580BEB47465C10203DCB78",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-15",
+   "mandante": "Guarapuava",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "5455F4450296894131B15572E08D8728",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Atlético",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "9AC766200C4597C1E8110839D99CCB3F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Toledo FC",
+   "placar": "3-0",
+   "visitante": "Coritiba",
+   "code": "D5F791E9C85B8A932C550494E0D0344B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Agroceres",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "9A5CA7D056065318E6078AB59F92CDCE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Paranavaí",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "D9A95118EFFEFFF0D0AB40D03ED9C1B9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Pato Branco",
+   "placar": "2-1",
+   "visitante": "Guarapuava",
+   "code": "C6788C118B59E73BB9F62F58BE5A6AB8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "União Bandeirante",
+   "code": "71766C10F1AF9468CF32F238F1CC496E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "37D5E23AC9B4243940C50E52298DA3A7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Iguaçu",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "4070DB8FA6264F4C500D30564EC0ECA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Umuarama FC",
+   "placar": "3-2",
+   "visitante": "União(FB)",
+   "code": "7A83F64BC1BC94431EF0CDDFC8D36D1E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-18",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Grêmio Maringá",
+   "code": "FC4B72814361958385980A13CED3EE7F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-21",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "31B2F57D6687B98E62BB49BDB2AED82E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "BDF064467FDC4109EDF77BDDD12CF100",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Londrina",
+   "placar": "0-0",
+   "visitante": "Toledo FC",
+   "code": "C9BFAB081BC64B51717E99552D9E5C7B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Matsubara",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "B95979915C3E2D70CC93C1F2D6DAE98C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Guarapuava",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "5732A93B8AEC8D58F86D91742C3CEBB6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Paranavaí",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "34A6FDCECC83BA6801ED4871420E77D8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "União(FB)",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "656D46E643432AC472DE62D4C87A991D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "E865D0DD2EFC66E8F742489C52A6BAE6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "União Bandeirante",
+   "placar": "3-1",
+   "visitante": "Pato Branco",
+   "code": "2C8EE9A7DA66B1EACD7134750DD7B8D4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-22",
+   "mandante": "Agroceres",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "C4CA9FEE5C80FACA4466C03083160213",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Iguaçu",
+   "code": "77E94E29420E6E97B3039ED295D9F109",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Colorado",
+   "placar": "3-1",
+   "visitante": "União(FB)",
+   "code": "CC742B9A7A4333DCA4E99F461BF08BA4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Toledo FC",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "255241F4567D670E1BEA71DF5C57025B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Operário",
+   "placar": "1-1",
+   "visitante": "Guarapuava",
+   "code": "01D05C92AE924ED765090E7AA26FB5C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Pato Branco",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "CE64D0117D502A24A8B98BC2B41E341E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Grêmio Maringá",
+   "placar": "3-2",
+   "visitante": "Cascavel EC",
+   "code": "3A99F78F83CDE0D3CD6C6AA13A6320BD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-25",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "BB85EDFFE64E4A30CA775BC7C9D82E0A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-26",
+   "mandante": "Londrina",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "D6A6B8F3B497FCA54E674F3DE7BAE9EF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-28",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "1093A998F9C94C1B7CABEC5CBF3CB023",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Pinheiros",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "7BF8F3903BCB79097EB4BC3EBE209FBE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "56EA1070E1350D407A9C9B0144C094A3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "DC2E31DCFA7192DEC7AF6CE7F415A061",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Iguaçu",
+   "placar": "0-0",
+   "visitante": "Guarapuava",
+   "code": "C7E26B43DD0C6F6EB00EF0CD281B2998",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "896AD56CDBC7AE2DBC781B77173269C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "União(FB)",
+   "placar": "1-0",
+   "visitante": "Rio Branco",
+   "code": "45F52FAFAF35A20736A5F98C51350CD5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "União Bandeirante",
+   "placar": "4-3",
+   "visitante": "Londrina",
+   "code": "F82B072CA4E39B3AF38351F2C65D5C38",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Toledo FC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "6426109917466080B1EF7E4307271709",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-06-29",
+   "mandante": "Cascavel EC",
+   "placar": "4-2",
+   "visitante": "Apucarana AC",
+   "code": "8674BD4C49D24A37CBB7108E88299F07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-02",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "União(FB)",
+   "code": "5CF9B73FDA86BACE59792AD290CFF531",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-02",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "82D58B6641244A3BAEB7F4784A483BBF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-02",
+   "mandante": "Agroceres",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "0431F9EC50C60708870D99DB70CB444E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-02",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "447DA8B5E0FDC4E45C1F5A02850B400F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Matsubara",
+   "code": "2957315DBD7FA9D4EC1D9DB4B016C881",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Toledo FC",
+   "placar": "2-0",
+   "visitante": "Operário",
+   "code": "A4119C9464C05F8A153409DF270F8F5B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "015C30E6B12347353FCFE4818329DF8B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Atlético",
+   "placar": "0-1",
+   "visitante": "Guarapuava",
+   "code": "E24EAB7D3FD49FAA0324B79464DF0FD3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Pato Branco",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "DB2E705E0510C52A608A78535B88FDC6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-03",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "BA73BADBF2EE9968AB1B84FCCC3B1730",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "F7AA4D8158834E4AE21D7AA98F7B6931",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Paranavaí",
+   "placar": "0-1",
+   "visitante": "Toledo FC",
+   "code": "E7C5A210958CE415E7CDCE7EF8259A7B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "054018886826C04A676C24841902C699",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Rio Branco",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "5F6FB927C97914B375ADBA57A9DB5780",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Matsubara",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "5D7DB069433D1C6AE5CC0D8C7F382C77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Londrina",
+   "placar": "4-1",
+   "visitante": "Operário",
+   "code": "3ACAF945057C18B4941796DA037A791A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "Guarapuava",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "D653A7E486D6280697B8DEDCB0443102",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-06",
+   "mandante": "União(FB)",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "12600A6133D5841795BB8A21EC90AC20",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Apucarana AC",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "B6C47E6A6358F3A0CCA8404A0BDDDEA5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "União(FB)",
+   "code": "FD42143CF41B6F363E4F3D86B6997734",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Toledo FC",
+   "placar": "3-1",
+   "visitante": "Guarapuava",
+   "code": "F1E6D73064F08894EFC57DD7859AFE27",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "União Bandeirante",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "11C211D2325610E1B6E3D7674BC1DF39",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Agroceres",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "1022699EEF201A49F8637129F93EF412",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "9FE9FEC1739C05F5BD6EB474D3A2BC26",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Coritiba",
+   "code": "CE6267F0FF9D99AD15A67776A1C576E3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "FB7E1455C7823BBF30960BF6F16CF176",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-09",
+   "mandante": "Iguaçu",
+   "placar": "0-2",
+   "visitante": "Umuarama FC",
+   "code": "C6AAC20645D620D7BD956E44A9CECA4D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-10",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "989057AB7433A88E2F5422CE68791F0A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-12",
+   "mandante": "Atlético",
+   "placar": "1-2",
+   "visitante": "Londrina",
+   "code": "2F6FA6734314353021AA526DD348DA2A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "267C81A1E77E9DA044321D40D003AAB9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Colorado",
+   "code": "BD8FE988B2A2E4C0690B9D6D3B5006C9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Toledo FC",
+   "code": "B7E4209B9A14EAB09EE8BC257631BE21",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Agroceres",
+   "code": "D150EF0AB0DEE5F737B18CF4B7A32650",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "União(FB)",
+   "placar": "0-0",
+   "visitante": "Guarapuava",
+   "code": "973DCC4FC637A2870ED52FDB602EA8D1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Grêmio Maringá",
+   "placar": "4-2",
+   "visitante": "Pato Branco",
+   "code": "BD89F2E63522DDDF563C89D855DB2C77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Operário",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "F5A41DDB08AB4FFD46D41EF5AF589E07",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "Apucarana AC",
+   "code": "2909813EC70591B22BD7A77461C10BFE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-13",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "6C04F15C8418C0865DB56F39143A1B7E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-17",
+   "mandante": "Apucarana AC",
+   "placar": "1-2",
+   "visitante": "Agroceres",
+   "code": "E1C693FD8EAB5D5BD1CDE61480B0A7B2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-17",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "322A3E5542E209E0CC8E7F1330E63FC1",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-17",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "A7B220FDC941BD01215EDF947BC308E2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D07CE7E833FED1BB34E64BCF875C7611",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Toledo FC",
+   "code": "ED544559C96A70CB2E7F832FE810F6FD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Agroceres",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "2D0DCD3C52C3E50066D820D77C5BFEB6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Coritiba",
+   "code": "930BF0125A47E4DCB2180FD478523C89",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Iguaçu",
+   "code": "894B71D261A1BA060B65D5E05326C75D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Umuarama FC",
+   "placar": "1-2",
+   "visitante": "Pato Branco",
+   "code": "6D91DB5F4DB4FAB6228DFCE32312E4D3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "União(FB)",
+   "placar": "3-1",
+   "visitante": "Apucarana AC",
+   "code": "4928CAEDC56D23270EC651DF2EA94818",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "EF1B4773E466823A907CC9794D5B6D9C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "União Bandeirante",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "254A10FFAD52A17E13739088A030ED24",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-20",
+   "mandante": "Guarapuava",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "4AE981F8F2E31B3FA838FE973DC87860",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "FAD87E098D662C90E97117E423A39160",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Guarapuava",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "8C989FB3764A515F455CFD7461E79F28",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Cascavel EC",
+   "placar": "4-0",
+   "visitante": "Rio Branco",
+   "code": "D3E79D117F858DA3C3CC9F96DC67B3B5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "209E28273F0552212F48B9BE7F1F14FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "União(FB)",
+   "code": "9102F58D9E8C4DDF63BF0A82816882DD",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "F19CF2F06B70F5B7F9F6EE75558A238D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "F58F49012859290C5224F26D21055885",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Grêmio Maringá",
+   "placar": "6-1",
+   "visitante": "Operário",
+   "code": "72DAC6FAC3398826482B17A935FC1820",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-23",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "A1875D92C934A7FB75D5BABAB5F55783",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-24",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "Paranavaí",
+   "code": "2D921FD1BA16EFF9718E4F6135673DC9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-26",
+   "mandante": "Coritiba",
+   "placar": "5-1",
+   "visitante": "Rio Branco",
+   "code": "D63350B89947D24E9D5B3B7FB512DF7D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "FC41CF271ACD090DC160E67067C830FA",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Toledo FC",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "D91D7C6F4B3AEC62E320797B9551F454",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Guarapuava",
+   "placar": "1-1",
+   "visitante": "Pinheiros",
+   "code": "90BB6758BE798A1E28C16AABD7B828E7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "DC652C25C0AC7CDF49387E61871CC67F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "90877F51BDC3345F589AE70E2B98ADD3",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Agroceres",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "08A2A5A2DE5ABF0DDE2A45869DD555ED",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "13A0DF9DF9F839CA8EDDE0A7400E174A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "8B08C3AB094ADEE312FD6BD88E831F92",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-27",
+   "mandante": "União Bandeirante",
+   "placar": "0-0",
+   "visitante": "União(FB)",
+   "code": "39EB17D54B12A4CC18FD254A43DF8F55",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Rio Branco",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "9427F0A052042EE4EA880EC05A87BF63",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-07-31",
+   "mandante": "Coritiba",
+   "placar": "3-1",
+   "visitante": "Agroceres",
+   "code": "A6E9CD17F2F7AC413DA19345B48F07E4",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-02",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Guarapuava",
+   "code": "7F817FE6EBF4E8D298B372889C5CEBE9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "EC235BF441037D01C0DA41BEDF4E0696",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Pinheiros",
+   "code": "C86AF40A5177C28E59B59B57ABE5FE84",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Atlético",
+   "code": "8EBB1AC062B04CFDE10BC0FB60FCC96D",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Grêmio Maringá",
+   "code": "D1AA2B0F85024C9DE210DDA14050868E",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Matsubara",
+   "placar": "3-1",
+   "visitante": "Operário",
+   "code": "61AA573DE4365D71005410275CD90B5A",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Toledo FC",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "B58E101622388396A596AFB7CE291326",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "União(FB)",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "C942914DFDCB1267DA2AF5CBB6AAFCC0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Agroceres",
+   "placar": "1-2",
+   "visitante": "União Bandeirante",
+   "code": "BD0A200C88A4C4B2E62B591F057B057F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-03",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "D32E0A805DFFDC83DE0B9467AAF2331C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-06",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "2C87FDF11FAD124B2C68DDB4FACDA880",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "7E754FDD331B33BFA3FD5F167C4A2A14",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "19F87D1B4759836A92FAB675F250B334",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "F22E84B82B02B31B217900AF8A5A22D5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Umuarama FC",
+   "placar": "0-2",
+   "visitante": "Londrina",
+   "code": "A0CB34136A38719EC1C06B294B056476",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Operário",
+   "placar": "4-0",
+   "visitante": "Rio Branco",
+   "code": "9E6B2D2AFE355151633F260E44CD68B7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "União(FB)",
+   "placar": "2-0",
+   "visitante": "Toledo FC",
+   "code": "7B0E5D93FE7C93A1802117CD5D6C0926",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Paranavaí",
+   "code": "4F5B6028E42FFCF62014AF977E052E01",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Guarapuava",
+   "placar": "3-0",
+   "visitante": "Agroceres",
+   "code": "CF58782532094A354BB39DF3962C88A6",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-07",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "2EA3DF84B2C8FC92A2F7ED8D0C173013",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-09",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Toledo FC",
+   "code": "069DB72AD402A581A2406CCAA73F7C77",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Colorado",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "A278A04266A4A002A68AEB0D7DAF4694",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Apucarana AC",
+   "placar": "0-3",
+   "visitante": "Atlético",
+   "code": "7F4E6502DE95C24C259C2C5F52F1A4FB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Londrina",
+   "placar": "1-3",
+   "visitante": "Pato Branco",
+   "code": "D772870931E9BAC81A83878BE4524DFF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Umuarama FC",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "262AEEE45C37A927D9801E6267DB675B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Operário",
+   "placar": "3-0",
+   "visitante": "Agroceres",
+   "code": "93E4B96673B1F13BA832F129D4FAE342",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Iguaçu",
+   "placar": "1-4",
+   "visitante": "Cascavel EC",
+   "code": "E9B1E05D85397FF2E937DA9AFBA817D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "União(FB)",
+   "code": "14A7F5B92E03B5C1300CF9FD8693222B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Guarapuava",
+   "code": "FDDF0FDA1FD88D8F3A0F1BBEE8C8E4F2",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-10",
+   "mandante": "Paranavaí",
+   "placar": "0-3",
+   "visitante": "Coritiba",
+   "code": "074BEBF4FA1CBB705DCBB7ADC27857D9",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-13",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Pato Branco",
+   "code": "E5D45D7675A9E296762E745CAAAE60FE",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Atlético",
+   "placar": "1-3",
+   "visitante": "União(FB)",
+   "code": "727774770A28D439F84CFF79A9EA9E0B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Iguaçu",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "D39867B8DD699C27AA486E8A30743F43",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Toledo FC",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "440CDE440E618547F771A62DCA3DBBBF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "7ADBB6BCE0D169A58402F9F0C594C40F",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Cascavel EC",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "3264ECE3CDEB98D42CC4C0A991BA8702",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "União Bandeirante",
+   "code": "884BBB6DBC004ACD672DF328193C9421",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "14BB6DA61297EAF4D93DBC8B79CE58F8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Guarapuava",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "A1DDA76C2ADBC4E4F2814EB3CDF19BA7",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-14",
+   "mandante": "Operário",
+   "placar": "4-0",
+   "visitante": "Umuarama FC",
+   "code": "94E3A58551D2045C775D99015F8C06B8",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-16",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "União(FB)",
+   "code": "E8C6787C27F9F62B73582A714A30AF15",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Operário",
+   "code": "4CC3CDA8CE50B4E44AFF2EEBAA3D1114",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Iguaçu",
+   "placar": "2-4",
+   "visitante": "Atlético",
+   "code": "84C005208D29527BDD089F06D0D06B2B",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Rio Branco",
+   "placar": "0-4",
+   "visitante": "Colorado",
+   "code": "3D21474B0CEE9209D5238449ACE97CBB",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Londrina",
+   "placar": "3-1",
+   "visitante": "Apucarana AC",
+   "code": "1E4C57D40A00FA2818FA40AAC8586ECF",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "0B2900231A1A1699A6C77D244957EB3C",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "Toledo FC",
+   "code": "CEDDF7C396312BACF2B1D7100C846457",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Agroceres",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "A3C255C05EB2049838BCB454983361C0",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "Guarapuava",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "0763786D395A54DF6F67CCD97E737ED5",
+   "nota": ""
+  },
+  {
+   "fase": "1ª Fase",
+   "data": "1980-08-17",
+   "mandante": "União Bandeirante",
+   "placar": "4-1",
+   "visitante": "Umuarama FC",
+   "code": "6B673677F781BE681B947CFDAF15FBF1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Coritiba",
+   "placar": "0-0",
+   "visitante": "União Bandeirante",
+   "code": "5F1726D8879B96FB3821D71D87093AFA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "280110FF95044D4B380360134627FBE3",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Cascavel EC",
+   "placar": "3-1",
+   "visitante": "Grêmio Maringá",
+   "code": "AA08D1B5961F33637FDD6FA00904A7C9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Londrina",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "B5BD0DB3DB38DDE5D0BA877D2A71602A",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-27",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "112B98E5AAF58B4D4A4CE337A2798B42",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-27",
+   "mandante": "Cascavel EC",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "507D31195615C9FEEEF8A79BC11687FF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-28",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Londrina",
+   "code": "540FB1159B7C1CC050F7BC8DC0771F44",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-28",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-1",
+   "visitante": "Toledo FC",
+   "code": "5A10492936CF10AEBA02B13B3C342BAD",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "4DC40CFEBEEE77C3B49824F51951E10B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Toledo FC",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "A02121B6C9397026D0F2C290857EA313",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Londrina",
+   "placar": "5-1",
+   "visitante": "Cascavel EC",
+   "code": "1CE8F887C5F3772E5C689E31C8C2B1A2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-08-31",
+   "mandante": "União Bandeirante",
+   "placar": "1-1",
+   "visitante": "Grêmio Maringá",
+   "code": "012D68730003D59550C65C39FE1315E0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-07",
+   "mandante": "Coritiba",
+   "placar": "2-1",
+   "visitante": "Colorado",
+   "code": "18D6D9E5809F686EBB6DB8D5C0270C7C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-07",
+   "mandante": "Toledo FC",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "5BCFD5246B699C9CFF563176D73E7AF7",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-07",
+   "mandante": "Londrina",
+   "placar": "2-1",
+   "visitante": "Grêmio Maringá",
+   "code": "778DCD4FF30B5827CCFC9E4F5F5E1F56",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-07",
+   "mandante": "União Bandeirante",
+   "placar": "2-1",
+   "visitante": "Pinheiros",
+   "code": "BD2A7F1C5947417ED819546E365DF6F4",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-10",
+   "mandante": "Colorado",
+   "placar": "0-1",
+   "visitante": "Cascavel EC",
+   "code": "07DD01D9BECADEF355C0D93C65EE7AC6",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-10",
+   "mandante": "União Bandeirante",
+   "placar": "2-3",
+   "visitante": "Londrina",
+   "code": "2C7B4C24902BC377B42D3AC38791C457",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-10",
+   "mandante": "Grêmio Maringá",
+   "placar": "2-2",
+   "visitante": "Pinheiros",
+   "code": "3BACD0547005D8E50141BD1A96B6CC39",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-11",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Toledo FC",
+   "code": "294EFA38664AD9EA01220105B488443C",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Pinheiros",
+   "code": "7229AD544BC0298659CEC6B961DC5557",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "União Bandeirante",
+   "code": "ADE397BBAC168FA8DC9D3DCA354F9267",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Londrina",
+   "placar": "1-2",
+   "visitante": "Toledo FC",
+   "code": "3C38C26D711E7FFB342878DA9CD959AA",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-0",
+   "visitante": "Coritiba",
+   "code": "4CDCB1AE01AD953A6CCD32E521AC5928",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-20",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Londrina",
+   "code": "FABFB7043ED809D66FAB3E19C5944816",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Toledo FC",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "1BC59AC97E7300815E4A64E4C8065E81",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Cascavel EC",
+   "code": "BEF0339FEB5844869EBF8BDFD8877594",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "F8C38C97A2FAD5FEA9F1D71E71C6F7FC",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-09-27",
+   "mandante": "Pinheiros",
+   "placar": "3-1",
+   "visitante": "Toledo FC",
+   "code": "6775C8C2586EB7E967E90B36760A84AB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-09-28",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "1A07B29FF26CA8B931B9E22E95CADDB1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-09-28",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Coritiba",
+   "code": "7A0FDC388B5E0097AF40714E59B85587",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-09-28",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "A05A8429B9BA6ABD5C855271988308AB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-01",
+   "mandante": "Coritiba",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "ED6863668A087550AF9801102678F167",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-01",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Grêmio Maringá",
+   "code": "7B8B15615145640F6456BE617A73695B",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-01",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "0594C08932CD697636C81D9B057EC6A8",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-01",
+   "mandante": "União Bandeirante",
+   "placar": "0-1",
+   "visitante": "Colorado",
+   "code": "49A2AD3CECDB2B822B6134A5CE752625",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-05",
+   "mandante": "Colorado",
+   "placar": "0-0",
+   "visitante": "Toledo FC",
+   "code": "C79359E91F53C48148A45AA954C08F6D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-05",
+   "mandante": "Coritiba",
+   "placar": "0-1",
+   "visitante": "Pinheiros",
+   "code": "B8ED72AA6D5B057A0006455F12D2143D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-05",
+   "mandante": "Cascavel EC",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "EACDC67BD6069259148C1420B43BB476",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-05",
+   "mandante": "Grêmio Maringá",
+   "placar": "1-0",
+   "visitante": "União Bandeirante",
+   "code": "CD33DD2C12D5AC316D4BC235FC0A2B8F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-11",
+   "mandante": "Pinheiros",
+   "placar": "2-1",
+   "visitante": "União Bandeirante",
+   "code": "602E01CE11FE2A899D31097E6C506E4F",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-12",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "1D93C31C5D7C78A9C73EEC997AACF5CB",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-12",
+   "mandante": "Cascavel EC",
+   "placar": "1-0",
+   "visitante": "Toledo FC",
+   "code": "C5E25296B9654453F25B3B0C264B2F68",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-12",
+   "mandante": "Grêmio Maringá",
+   "placar": "0-1",
+   "visitante": "Londrina",
+   "code": "9182ADAA3F5DFB9C9D39F1CDF0741F79",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-15",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "União Bandeirante",
+   "code": "1D455AA3F3896B2B9356C31C2A09E7D9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-15",
+   "mandante": "Toledo FC",
+   "placar": "0-1",
+   "visitante": "Coritiba",
+   "code": "60E472C97B4F27CE3FCF7E3D60B6F0EF",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-15",
+   "mandante": "Cascavel EC",
+   "placar": "0-2",
+   "visitante": "Colorado",
+   "code": "8F89BEBD1A2777E774EF34139837A716",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-16",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Grêmio Maringá",
+   "code": "94733190F773243BA8FCBAFFFBDE35A9",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Coritiba",
+   "placar": "3-0",
+   "visitante": "Grêmio Maringá",
+   "code": "D4213CE17605AF9EA2DB937939094DF1",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Pinheiros",
+   "placar": "2-0",
+   "visitante": "Colorado",
+   "code": "1BC98DA3A69319198C6F476E046D2788",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-19",
+   "mandante": "Toledo FC",
+   "placar": "0-0",
+   "visitante": "Londrina",
+   "code": "09C3AE3DC6DDD2063E18561ECB092D88",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-19",
+   "mandante": "União Bandeirante",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "2B7397CD286FE2DCE8799257DB9088F2",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-22",
+   "mandante": "União Bandeirante",
+   "placar": "3-2",
+   "visitante": "Toledo FC",
+   "code": "AC7B6AAEB4F275E13E4C7ED3F0752DB0",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-22",
+   "mandante": "Cascavel EC",
+   "placar": "2-2",
+   "visitante": "Pinheiros",
+   "code": "2A9501AE404C1D71E1E3FCF4BA93041D",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-22",
+   "mandante": "Colorado",
+   "placar": "1-2",
+   "visitante": "Grêmio Maringá",
+   "code": "744FF335B7E2904C5091D1E09CBD1A15",
+   "nota": ""
+  },
+  {
+   "fase": "2ª Fase - 2º Turno",
+   "data": "1980-10-22",
+   "mandante": "Londrina",
+   "placar": "3-0",
+   "visitante": "Coritiba",
+   "code": "ECAE1DD5D34E22A62DA1E080BDF382B7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-24",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Paranavaí",
+   "code": "88910E9637942990522AEF7C89544F67",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-24",
+   "mandante": "Matsubara",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "1024EA85967F6685D326EC3DE54C645E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-24",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "Apucarana AC",
+   "code": "FFEB006D90C9913C123AECA8EAEC8602",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-24",
+   "mandante": "União(FB)",
+   "placar": "2-0",
+   "visitante": "Agroceres",
+   "code": "F91C1128F662A16BACC28AE37BC68F0F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-24",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "7FDF6C1EE92D62EFDE1D54E029A8CA72",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-28",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Atlético",
+   "code": "3A89013D2247D2BE624F8BA97AFE0B8B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-28",
+   "mandante": "Guarapuava",
+   "placar": "1-4",
+   "visitante": "Matsubara",
+   "code": "D680DA3A7C5B38EB11A64C01C85D4A4E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-28",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "União(FB)",
+   "code": "D3C4F53F050A2606DA4FE121DE517D62",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-28",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "4C2D2438C1F39A2E463CB3903D563EF7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-28",
+   "mandante": "Agroceres",
+   "placar": "0-0",
+   "visitante": "Umuarama FC",
+   "code": "956A62AEA7836854966F5689BDD8ABA7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-28",
+   "mandante": "Operário",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "6BEF4AA3278089144B909194C8FB681C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-31",
+   "mandante": "Atlético",
+   "placar": "6-0",
+   "visitante": "Rio Branco",
+   "code": "1EBC6D87BE243EF21A23D4E974640C8F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-31",
+   "mandante": "Matsubara",
+   "placar": "5-0",
+   "visitante": "União(FB)",
+   "code": "6FC54AD90F61C9AA97158ACF148A5A6E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-31",
+   "mandante": "Pato Branco",
+   "placar": "0-1",
+   "visitante": "Guarapuava",
+   "code": "BD535234B6C1E7E585BC4C27638013D4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-31",
+   "mandante": "Agroceres",
+   "placar": "2-1",
+   "visitante": "Paranavaí",
+   "code": "56BF31A02DD7A9E7524CE7681B3B5D39",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-31",
+   "mandante": "Umuarama FC",
+   "placar": "0-0",
+   "visitante": "Iguaçu",
+   "code": "E57FE6F19FB690BE1487411339FA44C3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-08-31",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "20DFC153F3CA27C8F657362E8CAA2B30",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-03",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "C4A8DC39864C8D5155A96FAE0B9C2724",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-03",
+   "mandante": "União(FB)",
+   "placar": "4-1",
+   "visitante": "Umuarama FC",
+   "code": "865D81D7F15743F3D4914365A460DF6A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-03",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Apucarana AC",
+   "code": "0830FF1AE65C8B425D9FC4FE6F7ABE8E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-03",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "7303A1E994DAFAFC1AFC988407BC4408",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-03",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "D6F6E8C74895123C0A61F303B5FC45DD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-03",
+   "mandante": "Iguaçu",
+   "placar": "0-0",
+   "visitante": "Guarapuava",
+   "code": "E0170D32B0AAA86C86C23382BE2F179A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-07",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "852E936D57AE777AECDAC3F559774A4C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-07",
+   "mandante": "Guarapuava",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "2B7165EFCE1F3859A9D53A66CAB4BD36",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-07",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "6ED390C6AA59A746DFD5B59F943CBD73",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-07",
+   "mandante": "Umuarama FC",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "B4EFB030E80CAC062E664258A8BD55B4",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-07",
+   "mandante": "União(FB)",
+   "placar": "0-1",
+   "visitante": "Pato Branco",
+   "code": "8D01FB86F86510576DE6041C35649F3D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-07",
+   "mandante": "Agroceres",
+   "placar": "0-0",
+   "visitante": "Matsubara",
+   "code": "A8A30E8CE9BBD89FB3D5ECF23AEFA775",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-10",
+   "mandante": "Operário",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "8B3F8745A0CFA9191A955284E318AD4F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-10",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "União(FB)",
+   "code": "AE3A8A502D553F12B8B4636FF8F4E229",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-10",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "DFFA6797AAE95FE7D25199F4E7FB3E61",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-10",
+   "mandante": "Iguaçu",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "30BD68B34D0E73ACA05F22393169A40E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-10",
+   "mandante": "Guarapuava",
+   "placar": "3-0",
+   "visitante": "Agroceres",
+   "code": "E0ECFC971A37E9D126F157D345AFA07F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-10",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "9B8460367550A453C7F59017E06EBAF2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-14",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Agroceres",
+   "code": "464B32F9B9B44C3481D1931C3DABF542",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-14",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Iguaçu",
+   "code": "6685AF4FC2C4DA241B74D9798229CB87",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-14",
+   "mandante": "Umuarama FC",
+   "placar": "0-1",
+   "visitante": "Guarapuava",
+   "code": "B6E5535743FE6B826073314C99BEC7BD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-14",
+   "mandante": "Apucarana AC",
+   "placar": "0-0",
+   "visitante": "Rio Branco",
+   "code": "B1B9723B402F32B798827743A2F953FC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-14",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "2278997CCDEF8121BA8BAF9A2894B231",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-14",
+   "mandante": "União(FB)",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "7676C9B705D7C6BFEC1382E4BB7E30B5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-17",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Guarapuava",
+   "code": "D7103CB8F6B349CDE595206D6485F32A",
+   "nota": "[Jogo Adiado de 24/08]"
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-21",
+   "mandante": "Guarapuava",
+   "placar": "1-2",
+   "visitante": "Atlético",
+   "code": "90FB3916D6817FF09E1830A3D07E9D49",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-21",
+   "mandante": "Matsubara",
+   "placar": "5-2",
+   "visitante": "Umuarama FC",
+   "code": "65CD23CDD6AD1539D9821E02C2798AEB",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-21",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "União(FB)",
+   "code": "8D5171815DE7AE1914DC9B4C35CA2FBD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-21",
+   "mandante": "Iguaçu",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "DF045D6C93039EDE19B157B2213B390A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-21",
+   "mandante": "Agroceres",
+   "placar": "1-1",
+   "visitante": "Pato Branco",
+   "code": "47D6071C162C201C23FF38591DD5513C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-24",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Pato Branco",
+   "code": "E453BCA187281F57F9AB22691F130627",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-24",
+   "mandante": "Paranavaí",
+   "placar": "2-1",
+   "visitante": "Guarapuava",
+   "code": "EA12B1101669D88FBEFD56527C2FA0D7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-24",
+   "mandante": "Iguaçu",
+   "placar": "2-1",
+   "visitante": "Agroceres",
+   "code": "AA490833895E982556CE05E7630FF324",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-24",
+   "mandante": "Rio Branco",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "5BB7071EA9931A895B17B7CD0045AAAC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-24",
+   "mandante": "União(FB)",
+   "placar": "1-1",
+   "visitante": "Operário",
+   "code": "D6A1B9F9941159309E00BF0ED384EC5A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-24",
+   "mandante": "Apucarana AC",
+   "placar": "3-0",
+   "visitante": "Umuarama FC",
+   "code": "1873460BC4190624CBFFFB366B94C015",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-28",
+   "mandante": "Umuarama FC",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "F503FE793E7C9DF19D1232965FCC22CF",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-28",
+   "mandante": "Apucarana AC",
+   "placar": "1-1",
+   "visitante": "Matsubara",
+   "code": "C828462C173108FAD40E4E6D8D0C09A7",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-28",
+   "mandante": "Operário",
+   "placar": "3-1",
+   "visitante": "Iguaçu",
+   "code": "D62630FDB41DEE08E272F840A396A4CC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-28",
+   "mandante": "Guarapuava",
+   "placar": "1-0",
+   "visitante": "União(FB)",
+   "code": "753D6AB254BEFA4589C9FC915A2150A1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-28",
+   "mandante": "Agroceres",
+   "placar": "3-0",
+   "visitante": "Rio Branco",
+   "code": "12C89244C83A1156B0C3B8CB76CC3165",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-09-28",
+   "mandante": "Pato Branco",
+   "placar": "2-0",
+   "visitante": "Paranavaí",
+   "code": "5EE742A2AC54F21FB6CCCDE8BCCB7330",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-01",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Paranavaí",
+   "code": "01F2E563D21124B13C867CA67CFFBE07",
+   "nota": "[Jogo adiado de 21/09]"
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-05",
+   "mandante": "União(FB)",
+   "placar": "2-2",
+   "visitante": "Atlético",
+   "code": "FEC0E782040AC7E3D3E874E45FC8527A",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-05",
+   "mandante": "Guarapuava",
+   "placar": "0-1",
+   "visitante": "Operário",
+   "code": "76623B6173026BB1D4FAF82D5665ACEF",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-05",
+   "mandante": "Agroceres",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "DD892360BB0F3FA1CF6E41AE3FA00B42",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-05",
+   "mandante": "Rio Branco",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "98197755DA3FE812CB35AF67E53DEA72",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-05",
+   "mandante": "Paranavaí",
+   "placar": "0-0",
+   "visitante": "Iguaçu",
+   "code": "24B5ED9A84DB963E03C86096E8623762",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-05",
+   "mandante": "Matsubara",
+   "placar": "0-0",
+   "visitante": "Pato Branco",
+   "code": "940257E580782983EC5C509D1BFBC89B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-12",
+   "mandante": "Paranavaí",
+   "placar": "1-1",
+   "visitante": "Atlético",
+   "code": "1B29F951D7F3F46F2E71A880A296F950",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-12",
+   "mandante": "Iguaçu",
+   "placar": "0-1",
+   "visitante": "Matsubara",
+   "code": "46224D0B7A72A3E0830334CC17803FB3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-12",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Pato Branco",
+   "code": "3F663635957CA9FDAC1D9C46478F1C02",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-12",
+   "mandante": "Agroceres",
+   "placar": "1-0",
+   "visitante": "União(FB)",
+   "code": "3716E9BA81B07A6B6826B94D0257F950",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-12",
+   "mandante": "Guarapuava",
+   "placar": "0-2",
+   "visitante": "Rio Branco",
+   "code": "3503BD53DE30C3C3AA8478EBD9E7C3BD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-12",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Umuarama FC",
+   "code": "8B4C60DDD1CD60056D9E5F63DC603443",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-15",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Paranavaí",
+   "code": "F3883E0C9E4CFFDEBDC50611711C8E10",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-15",
+   "mandante": "Umuarama FC",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "9FA94DD6F99775464BAF502B40259020",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-15",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "E3F1D53A74ACD50536CA0934A1C94A29",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-16",
+   "mandante": "Atlético",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "094388A645A2F698C0A455C1D92F38F8",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-16",
+   "mandante": "União(FB)",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "1107A2EC6E455B072C236FC8A4150839",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-19",
+   "mandante": "Rio Branco",
+   "placar": "0-2",
+   "visitante": "Atlético",
+   "code": "FE8940A85286DFEA9E5DCFBF2B919CD5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-19",
+   "mandante": "União(FB)",
+   "placar": "2-3",
+   "visitante": "Matsubara",
+   "code": "5BE80A4D492DD263977D97FD6EC12F13",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-19",
+   "mandante": "Guarapuava",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "22259978646C25779D3CF77CC89413F2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-19",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "8A69234830C75F0EFF038B8EABD3AADE",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-19",
+   "mandante": "Iguaçu",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "79C7A9FAC1ED2A699B76903F6F30EAF1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-19",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Apucarana AC",
+   "code": "FEC1EC838A2B6E603DE2FB28DD5EE9BF",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-22",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Matsubara",
+   "code": "6CDA7A2EA97F0D3115A02C2C650D081E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-22",
+   "mandante": "Agroceres",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "1441FFEC09F7975F7E734F40DBEEA434",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-22",
+   "mandante": "Guarapuava",
+   "placar": "3-0",
+   "visitante": "Iguaçu",
+   "code": "2039C57D9E5AEA9A8669184044623ED3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-22",
+   "mandante": "Umuarama FC",
+   "placar": "3-0",
+   "visitante": "União(FB)",
+   "code": "F6C769F2688453D9C707C0F0B8AA3FB3",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-22",
+   "mandante": "Apucarana AC",
+   "placar": "0-1",
+   "visitante": "Paranavaí",
+   "code": "D5368DFC46EE6D58481F06D31F026099",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-22",
+   "mandante": "Pato Branco",
+   "placar": "5-1",
+   "visitante": "Rio Branco",
+   "code": "904695BA821533CDC3751E4E2232815C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-26",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Atlético",
+   "code": "3655E4837751C00DC460AC4F521EC3DD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-26",
+   "mandante": "Iguaçu",
+   "placar": "2-0",
+   "visitante": "Rio Branco",
+   "code": "097296CBBF0A3416E60936434FA9C472",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-26",
+   "mandante": "Matsubara",
+   "placar": "2-2",
+   "visitante": "Agroceres",
+   "code": "CA762392CDABB122D6C2BB6E9F19895C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-26",
+   "mandante": "Apucarana AC",
+   "placar": "2-2",
+   "visitante": "Guarapuava",
+   "code": "2588A894BB46B6C91099480356A4ADF1",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-26",
+   "mandante": "Pato Branco",
+   "placar": "1-1",
+   "visitante": "União(FB)",
+   "code": "D620F3AFD8AB3727A3B5992D9FEF2EFC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-26",
+   "mandante": "Paranavaí",
+   "placar": "2-1",
+   "visitante": "Umuarama FC",
+   "code": "C2A062D010F5B6C3B0F249B37A54C096",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-29",
+   "mandante": "Pato Branco",
+   "placar": "0-0",
+   "visitante": "Atlético",
+   "code": "9CB8A4515ED6E009AB4DFB7C5C93576F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-29",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "União(FB)",
+   "code": "27442909C6937D6C2229741D9C7CA259",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-29",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Rio Branco",
+   "code": "DD4ADAF32B5C72C70D00FA68E39FBD64",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-29",
+   "mandante": "Agroceres",
+   "placar": "1-2",
+   "visitante": "Iguaçu",
+   "code": "799D12339169B50421893C27B6C2130D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-29",
+   "mandante": "Umuarama FC",
+   "placar": "3-0",
+   "visitante": "Apucarana AC",
+   "code": "DBEB6159E49C94EC8B3510900CAD8419",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-10-29",
+   "mandante": "Guarapuava",
+   "placar": "3-3",
+   "visitante": "Paranavaí",
+   "code": "6EF63314035452B3EA34455AD82FB853",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-05",
+   "mandante": "Atlético",
+   "placar": "4-0",
+   "visitante": "Iguaçu",
+   "code": "DF771C2C5090807A98EACCF5D435C93F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-05",
+   "mandante": "Rio Branco",
+   "placar": "0-0",
+   "visitante": "Operário",
+   "code": "5800D4E46C5958BCBC925A925847A5C2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-05",
+   "mandante": "Matsubara",
+   "placar": "0-1",
+   "visitante": "Paranavaí",
+   "code": "52B686965CBBE4C7DA399DB32798D928",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-05",
+   "mandante": "Agroceres",
+   "placar": "5-2",
+   "visitante": "Guarapuava",
+   "code": "7787DE5BC7CE3952DE4700D47F1D8A21",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-05",
+   "mandante": "União(FB)",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "9A6A1832E52414ABDF6564535D565CA5",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-05",
+   "mandante": "Umuarama FC",
+   "placar": "2-1",
+   "visitante": "Pato Branco",
+   "code": "5EE1C0C6CAD6CEDE9E00AAB62A891814",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-09",
+   "mandante": "Operário",
+   "placar": "1-0",
+   "visitante": "Matsubara",
+   "code": "30E8A45F366D9CF6CCF5B11326266BFD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-09",
+   "mandante": "Pato Branco",
+   "placar": "1-0",
+   "visitante": "Iguaçu",
+   "code": "D6641C18D346D9B606BCC8EE9485DF95",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-09",
+   "mandante": "Guarapuava",
+   "placar": "3-1",
+   "visitante": "Umuarama FC",
+   "code": "EA559BD4F696C623F944927FBF02A365",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-09",
+   "mandante": "Rio Branco",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "B810D2180F65FCB110FC79E24463397C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-09",
+   "mandante": "Paranavaí",
+   "placar": "4-0",
+   "visitante": "União(FB)",
+   "code": "86309772128332D2AA1D74A82F4E8E79",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-09",
+   "mandante": "Atlético",
+   "placar": "0-0",
+   "visitante": "Agroceres",
+   "code": "5E637BE9273CC10ECD957E8F64EF3CDD",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-12",
+   "mandante": "Umuarama FC",
+   "placar": "1-3",
+   "visitante": "Matsubara",
+   "code": "6638E287DA1C6014D6B810CE3E71E55E",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-16",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Operário",
+   "code": "A672BCD6010B6731C693999669C9AFA2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-16",
+   "mandante": "União(FB)",
+   "placar": "2-2",
+   "visitante": "Rio Branco",
+   "code": "28DC55F654B36F06AAADECBB28D13544",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-16",
+   "mandante": "Apucarana AC",
+   "placar": "2-0",
+   "visitante": "Iguaçu",
+   "code": "7DF8247EAAD1BA9519C2E46C914CE88B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-16",
+   "mandante": "Pato Branco",
+   "placar": "2-1",
+   "visitante": "Agroceres",
+   "code": "9B0210640C042FB1FEE10CDDE3358E62",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-16",
+   "mandante": "Atlético",
+   "placar": "4-1",
+   "visitante": "Guarapuava",
+   "code": "94B0692B53DCFD7927F252C396FAAC9C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-19",
+   "mandante": "Matsubara",
+   "placar": "4-0",
+   "visitante": "Guarapuava",
+   "code": "D1DE3FDA59D35DA93F6E51D9E864151F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-23",
+   "mandante": "Atlético",
+   "placar": "2-0",
+   "visitante": "Umuarama FC",
+   "code": "213C1FAE856E531B8E444D8856F5AA9C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-23",
+   "mandante": "Matsubara",
+   "placar": "1-1",
+   "visitante": "Apucarana AC",
+   "code": "46E53348B0ACFBD5BD49E29D5D4C56A2",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-23",
+   "mandante": "Paranavaí",
+   "placar": "1-0",
+   "visitante": "Pato Branco",
+   "code": "C473F17D0EBCCDE97DEE94093FDC088B",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-23",
+   "mandante": "Iguaçu",
+   "placar": "5-1",
+   "visitante": "Operário",
+   "code": "46C5FF8F6BBFE9EB2CC832871F7C8556",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-23",
+   "mandante": "União(FB)",
+   "placar": "5-1",
+   "visitante": "Guarapuava",
+   "code": "A2DB28CDEC94BBEE6F82D57107148EEC",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-23",
+   "mandante": "Rio Branco",
+   "placar": "2-1",
+   "visitante": "Agroceres",
+   "code": "DA9A1475301334D9B56EC235690EA37D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-26",
+   "mandante": "Operário",
+   "placar": "2-0",
+   "visitante": "Guarapuava",
+   "code": "8CFBE905D81CB57EB8564D17B932A39D",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-30",
+   "mandante": "Atlético",
+   "placar": "2-2",
+   "visitante": "União(FB)",
+   "code": "F19CBD8D201050070982B07A78A97C8F",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-30",
+   "mandante": "Apucarana AC",
+   "placar": "1-0",
+   "visitante": "Agroceres",
+   "code": "DF7C5642C9AC407D70DFE8F4AF33AB76",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-30",
+   "mandante": "Umuarama FC",
+   "placar": "1-2",
+   "visitante": "Rio Branco",
+   "code": "51E89698D37388036A3DD04FDF422E81",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-30",
+   "mandante": "Iguaçu",
+   "placar": "2-4",
+   "visitante": "Paranavaí",
+   "code": "FD9CBF91CF120E1CC5FA9154B3F20D2C",
+   "nota": ""
+  },
+  {
+   "fase": "Torneio Descenso",
+   "data": "1980-11-30",
+   "mandante": "Pato Branco",
+   "placar": "4-3",
+   "visitante": "Matsubara",
+   "code": "29202C26A7C54CD03309E918F4331394",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-09",
+   "mandante": "Colorado",
+   "placar": "1-0",
+   "visitante": "Pinheiros",
+   "code": "CEF43AAF0CDBED87175926369952EBC6",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-09",
+   "mandante": "Cascavel EC",
+   "placar": "2-1",
+   "visitante": "Londrina",
+   "code": "5D85E7507FDC1A21E7EF6AA2CFA9FD79",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-12",
+   "mandante": "Londrina",
+   "placar": "1-0",
+   "visitante": "Colorado",
+   "code": "8167BBAA88B57953073AF0BE12E1DF18",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-12",
+   "mandante": "Pinheiros",
+   "placar": "1-0",
+   "visitante": "Cascavel EC",
+   "code": "E0EAF4E533A85D93B32B259D705E44BF",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-16",
+   "mandante": "Cascavel EC",
+   "placar": "3-0",
+   "visitante": "Colorado",
+   "code": "5CF98038B4AF91A9957843FE7CC99F3A",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-16",
+   "mandante": "Pinheiros",
+   "placar": "1-1",
+   "visitante": "Londrina",
+   "code": "31C207A30B67A12FE73083146C2047D2",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-23",
+   "mandante": "Pinheiros",
+   "placar": "0-0",
+   "visitante": "Colorado",
+   "code": "6D407A924ABC638CFC35163256A7A87C",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-23",
+   "mandante": "Londrina",
+   "placar": "1-1",
+   "visitante": "Cascavel EC",
+   "code": "F5F0481C50300636A2306DB78434EB3E",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-26",
+   "mandante": "Colorado",
+   "placar": "3-0",
+   "visitante": "Londrina",
+   "code": "4C9F713777596C0B05C7226D709380D3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-27",
+   "mandante": "Cascavel EC",
+   "placar": "3-2",
+   "visitante": "Pinheiros",
+   "code": "8366AF8EBD4F3EDE633AC5CFA3BA30F3",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-30",
+   "mandante": "Londrina",
+   "placar": "2-0",
+   "visitante": "Pinheiros",
+   "code": "79231544BD4B84A71D5D27106AD4FC78",
+   "nota": ""
+  },
+  {
+   "fase": "3ª Fase - Quadrangular Final",
+   "data": "1980-11-30",
+   "mandante": "Colorado",
+   "placar": "2-0",
+   "visitante": "Cascavel EC",
+   "code": "511C23D8F807055BA34D6816C6BD602B",
+   "nota": "[Jorge Nobre 05] [Colorado precisa vencer por 5 gols de diferença (primeiro critério de desempate eram os gols prós) para conquistar o título. O Cascavel EC teve 2 jogadores expulsos no 1º Tempo e retorna no 2º Tempo com 7 atletas (Neto e Dudu foram vetados para retornar). Quando o goleiro Zico se contunde o jogo é encerrado. O Cascavel é punido pelo TJD, mas o presidente da federação divide o título em 04/12.]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=96A206426510FA78FC809E0C719300E1&lang=pt-br",
+ "temporada_fn": "1980",
+ "campeao_fn": "Cascavel EC Colorado (*) Dividido",
+ "vice_fn": "-",
+ "campeao": "Cascavel EC Colorado (*) Dividido"
+}

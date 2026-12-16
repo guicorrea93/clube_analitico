@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; seção 3, item 1).
+Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -167,7 +167,8 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    `nao_houve_jogo` do `placares_corrigidos.csv` (W.O. de verdade, D-59 A). Ficam abertos, com o motivo no registro:
    BRARJ1-009, BRAMG1-003, BRPA1-008, BRAM1-005 (D-13), SP-003, SP-018, SP-021, A2-024. RC5-100 feito em 16/12
    (registro "RC5-100" no fim de `pedidos.md`; 278 datas pelo Futebol Nacional; sobram 264 casos clube-dia sem 2ª
-   fonte). **Falta:** a D-67 (completar RJ, RS, PR e MG pelo Futebol Nacional, critério da D-60), o CL4-022 (178 clubes
+   fonte). D-67 feita em 16/12 (registro "D-67" no fim de `pedidos.md`: 8 anos de RJ, RS e PR pelo Futebol Nacional,
+   `edicoes.FUTEBOL_NACIONAL`; os regionais do Gaúcho e os torneios à parte do Mineiro ficam). **Falta:** o CL4-022 (178 clubes
    sem cidade e as separações) e o RC5-009 (dois Operários no Paranaense de 1961-1962). **Potiguar (`bra-rn-1`, 15º do
    RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). Próximo
    estadual: o Paraibano (`bra-pb-1`, 16º), só com o ok do Guilherme, com pesquisa e escopo antes.

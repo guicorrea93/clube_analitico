@@ -105,7 +105,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1978 | RSSSF + ogol | 12 | 132 (132) | 339 | 0 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF + ogol | 18 | 255 (255) | 598 | 0 | 2 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 Especial | RSSSF + ogol | 10 | 90 (90) | 265 | 0 | 1 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF + ogol | 14 | 138 (138) | 316 | 0 | 1 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | Futebol Nacional + ogol | 18 | 159 (138) | 347 | 16 | 0 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF + ogol | 12 | 201 (200) | 490 | 0 | 2 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF + ogol | 12 | 136 (136) | 360 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF + ogol | 12 | 137 (136) | 294 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1376,26 +1376,15 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1980
 
-- tabela publicada x jogos — 2º Turno / -: Vasco tabela [9, 7, 1, 1, 19, 9] jogos [10, 7, 2, 1, 20, 10] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: Campo Grande-RJ tabela [9, 5, 1, 3, 8, 7] jogos [9, 4, 2, 3, 8, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Fluminense tabela [9, 2, 4, 3, 15, 15] jogos [10, 2, 5, 3, 16, 16] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: América-RJ tabela [9, 2, 2, 5, 6, 12] jogos [9, 2, 3, 4, 7, 12] — há jogo do clube sem conferência no ogol
-- mando invertido no ogol — RSSSF Bonsucesso 0-2 Fluminense, ogol Fluminense 2-0 Bonsucesso (1980-08-17); fica a RSSSF
-- mando invertido no ogol — RSSSF Goytacaz 1-1 Fluminense, ogol Fluminense 1-1 Goytacaz (1980-09-05); fica a RSSSF
-- mando invertido no ogol — RSSSF Flamengo 1-1 Fluminense, ogol Fluminense 1-1 Flamengo (1980-09-14); fica a RSSSF
-- mando invertido no ogol — RSSSF Volta Redonda 1-1 Fluminense, ogol Fluminense 1-1 Volta Redonda (1980-09-18); fica a RSSSF
-- mando invertido no ogol — RSSSF Fluminense 3-1 AD Niterói, ogol AD Niterói 1-3 Fluminense (1980-09-28); fica a RSSSF
-- mando invertido no ogol — RSSSF Vasco 0-0 Volta Redonda, ogol Volta Redonda 0-0 Vasco (1980-10-01); fica a RSSSF
-- mando invertido no ogol — RSSSF Vasco 1-2 Fluminense, ogol Fluminense 2-1 Vasco (1980-10-05); fica a RSSSF
-- mando invertido no ogol — RSSSF Botafogo 1-1 Flamengo, ogol Flamengo 1-1 Botafogo (1980-10-12); fica a RSSSF
-- mando invertido no ogol — RSSSF Fluminense 4-0 Olaria, ogol Olaria 0-4 Fluminense (1980-10-15); fica a RSSSF
-- mando invertido no ogol — RSSSF Volta Redonda 2-3 Campo Grande-RJ, ogol Campo Grande-RJ 3-2 Volta Redonda (1980-11-02); fica a RSSSF
-- mando invertido no ogol — RSSSF Serrano 2-0 América-RJ, ogol América-RJ 0-2 Serrano (1980-11-02); fica a RSSSF
-- mando invertido no ogol — RSSSF Volta Redonda 2-3 Fluminense, ogol Fluminense 3-2 Volta Redonda (1980-11-09); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: América-RJ x Volta Redonda, ogol 1980-11-13); fica a do ogol
-- mando invertido no ogol — RSSSF América-RJ 0-0 Campo Grande-RJ, ogol Campo Grande-RJ 0-0 América-RJ (1980-09-11); fica a RSSSF
-- mando invertido no ogol — RSSSF Americano-RJ 2-0 Volta Redonda, ogol Volta Redonda 0-2 Americano-RJ (1980-09-11); fica a RSSSF
-- jogo só no ogol, incluído em 2º Turno (Taça Gustavo de Carvalho): Fluminense 1-1 Vasco (1980-10-26)
+- jogos do Futebol Nacional (159): a página do Futebol Nacional tem 138 dos 159 jogos do Futebol Nacional (falta o Turno de Classificação)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Friburguense
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Madureira
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Portuguesa
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): São Cristóvão
+- Friburguense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Friburguense)
+- Madureira — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Madureira)
+- Portuguesa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Portuguesa-RJ)
+- São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão)
 
 ### 1981
 

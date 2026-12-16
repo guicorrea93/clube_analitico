@@ -1,0 +1,321 @@
+{
+ "jogos_registrados": "34",
+ "jogos_com_resultado": "34",
+ "gols": "148",
+ "completude": "59.68",
+ "artilheiro": "Canhoto (ou Francalassi?) (Palestra Itália) 13 gols",
+ "observacoes": "1º Turno, todos contra todos classificando os 4 primeiros para o 2º turno. O campeão foi o clube com mais pontos nos dois turnos. Em caso de empate um jogo extra seria realizado (o que de fato ocorreu). O Atlético surgiu da fusão entre América e Internacional",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1924-04-27",
+   "mandante": "Britannia",
+   "placar": "3-3",
+   "visitante": "Palestra Itália",
+   "code": "EFF45E2B6131E08B91CCB53DB9D8E634",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-05-04",
+   "mandante": "Coritiba",
+   "placar": "7-1",
+   "visitante": "Paraná SC",
+   "code": "72641586D224A70B5DA25AA3647EE6F3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-05-11",
+   "mandante": "Savóia",
+   "placar": "6-0",
+   "visitante": "Universal SC",
+   "code": "2D7439DB14C493A1437FF7D40591E22D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-05-18",
+   "mandante": "Athletico",
+   "placar": "4-1",
+   "visitante": "Campo Alegre EC",
+   "code": "AEADDEA555FB2B7167F27C344AC1F133",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-05-25",
+   "mandante": "Britannia",
+   "placar": "7-2",
+   "visitante": "Universal SC",
+   "code": "972AB0BFC7EF36F50131CE6CC6C4A094",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-06-01",
+   "mandante": "Palestra Itália",
+   "placar": "4-2",
+   "visitante": "Savóia",
+   "code": "F214D46A0B032F960E29A2D2BB900C9D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-06-08",
+   "mandante": "Coritiba",
+   "placar": "6-3",
+   "visitante": "Athletico",
+   "code": "FA911435CC7F6281A25F9EC3573E1346",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-06-15",
+   "mandante": "Paraná SC",
+   "placar": "3-3",
+   "visitante": "Campo Alegre EC",
+   "code": "90A52048D1053B13F97821021E2BCF9A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-06-22",
+   "mandante": "Savóia",
+   "placar": "1-1",
+   "visitante": "Britannia",
+   "code": "631A96DC40E4E3C4A1E589C89A65744C",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-06-29",
+   "mandante": "Palestra Itália",
+   "placar": "7-2",
+   "visitante": "Universal SC",
+   "code": "B2CF7CA9E994C4EEDBF82BB04B6F4521",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-06",
+   "mandante": "Coritiba",
+   "placar": "5-0",
+   "visitante": "Campo Alegre EC",
+   "code": "74F615A4866F425CFF4B9822DC7C1AC1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-20",
+   "mandante": "Athletico",
+   "placar": "5-0",
+   "visitante": "Paraná SC",
+   "code": "BC339D9A62BABA2627C70645BDEBE2DD",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-20",
+   "mandante": "Britannia",
+   "placar": "2-0",
+   "visitante": "Campo Alegre EC",
+   "code": "EAE335174B9A6BC5147A420A1F45DF85",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-27",
+   "mandante": "Universal SC",
+   "placar": "WO-0",
+   "visitante": "Paraná SC",
+   "code": "CE9483760714FDED0AFBFC07D219BD9D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-07-27",
+   "mandante": "Palestra Itália",
+   "placar": "3-1",
+   "visitante": "Athletico",
+   "code": "BE1CF48F39F649304F5F620BFAF7E099",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-17",
+   "mandante": "Palestra Itália",
+   "placar": "4-1",
+   "visitante": "Campo Alegre EC",
+   "code": "CAFB2669FA20D2A56001CDC519C17389",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-24",
+   "mandante": "Athletico",
+   "placar": "2-1",
+   "visitante": "Britannia",
+   "code": "6D5B09035AA021079E2A5354EB4DC5E0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-08-31",
+   "mandante": "Savóia",
+   "placar": "1-0",
+   "visitante": "Paraná SC",
+   "code": "1C6E73A2261CF0F1320A14305A8A68F1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-07",
+   "mandante": "Coritiba",
+   "placar": "1-0",
+   "visitante": "Savóia",
+   "code": "BE4992775ADBBDC4BE2EAB4973255563",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-14",
+   "mandante": "Britannia",
+   "placar": "WO-0",
+   "visitante": "Paraná SC",
+   "code": "7F1B3D978DD9220F7D13FF8A645998A7",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-14",
+   "mandante": "Coritiba",
+   "placar": "7-0",
+   "visitante": "Universal SC",
+   "code": "3EF0D13236232733F4D4311775E5E3CC",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-09-21",
+   "mandante": "Palestra Itália",
+   "placar": "2-2",
+   "visitante": "Coritiba",
+   "code": "2D2EE191089E3990450116DC78A65AD9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-05",
+   "mandante": "Campo Alegre EC",
+   "placar": "4-1",
+   "visitante": "Universal SC",
+   "code": "39AA814443A6B907066D816999CF5FAA",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-12",
+   "mandante": "Athletico",
+   "placar": "1-2",
+   "visitante": "Savóia",
+   "code": "A32E8E9D4606A5216FB8E7A47C1896C8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-19",
+   "mandante": "Coritiba",
+   "placar": "3-4",
+   "visitante": "Britannia",
+   "code": "212650906BE3751A7CDDA61CA99EB728",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-10-26",
+   "mandante": "Palestra Itália",
+   "placar": "WO-0",
+   "visitante": "Paraná SC",
+   "code": "EA69868ADF6313F2DA9A099F4685A9B0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-11-30",
+   "mandante": "Athletico",
+   "placar": "4-2",
+   "visitante": "Universal SC",
+   "code": "0F00CB9A888C2F8756BA4517F9FEAFF5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-12-07",
+   "mandante": "Savóia",
+   "placar": "4-1",
+   "visitante": "Campo Alegre EC",
+   "code": "0FE0A19BC8449E508D01F0DD8EB7341D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-12-21",
+   "mandante": "Palestra Itália",
+   "placar": "4-1",
+   "visitante": "Britannia",
+   "code": "2024C790B02219AF299BC628D1517610",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1924-12-28",
+   "mandante": "Savóia",
+   "placar": "1-0",
+   "visitante": "Coritiba",
+   "code": "72C9E0BD61F2A330E8C6C1055FC142D2",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-01-04",
+   "mandante": "Palestra Itália",
+   "placar": "1-0",
+   "visitante": "Savóia",
+   "code": "C902327BA1971E0633A73584EFB8701F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-01-11",
+   "mandante": "Coritiba",
+   "placar": "4-1",
+   "visitante": "Britannia",
+   "code": "C5EFF955FB74485E0A1DFD55FBCE9A6D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-01-18",
+   "mandante": "Coritiba",
+   "placar": "2-2",
+   "visitante": "Palestra Itália",
+   "code": "50E20A24793FF6898C9FB8FB7081F69F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1925-01-25",
+   "mandante": "Savóia",
+   "placar": "2-1",
+   "visitante": "Britannia",
+   "code": "3D0C41BFDD80CCC2CBE15D0F0363464A",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=C017260C1972B71D66D9625ECD1E029F&lang=pt-br",
+ "temporada_fn": "1924",
+ "campeao_fn": "Palestra Itália",
+ "vice_fn": "Savóia",
+ "campeao": "Palestra Itália"
+}

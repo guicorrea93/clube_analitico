@@ -21,6 +21,21 @@ TEMPORADAS = [t for a in range(1915, 2027) for t in ((str(a), SUPER) if a == 200
 NAO_OFICIAIS = {SUPER: "Supercampeonato Paranaense de 2002, com os clubes da Copa Sul-Minas (que não jogaram o campeonato da FPF); "
                        "o Athletico conta o título, mas a lista oficial da FPF não foi achada (escopo aprovado em 25/11/2026)"}
 
+# edições cujos jogos vêm do Futebol Nacional (D-67, recomendação aceita em 10/12/2026 e o recorte do Guilherme em
+# 16/12: só onde faltam fases do próprio campeonato), no lugar da página da RSSSF: temporada -> motivo. Páginas em
+# data/coleta/bra-pr-1/futebolnacional/ (coleta/comum/futebol_nacional.py)
+FUTEBOL_NACIONAL: dict[str, str] = {
+    "1924": "a página da RSSSF tem 24 dos 31 jogos do Futebol Nacional",
+    "1955": "a página da RSSSF tem 82 dos 130 jogos do Futebol Nacional (faltam o 3º turno e as finais)",
+    "1980": "a página da RSSSF tem 258 dos 390 jogos do Futebol Nacional (falta o Torneio Descenso)",
+    "1996": "a página da RSSSF tem 110 dos 192 jogos do Futebol Nacional",
+}
+# título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
+FASES_FN: dict[str, dict[str, str]] = {
+    "1955": {"1º e 2º Turno": "Primeira fase"},
+    "1980": {"Torneio Descenso": "Torneio de rebaixamento"},
+}
+
 
 def ano_de(temporada: str) -> int:
     return int(temporada[:4])

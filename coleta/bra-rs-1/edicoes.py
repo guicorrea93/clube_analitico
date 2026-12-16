@@ -27,6 +27,21 @@ SEM_JOGOS = {"1918"}
 NAO_OFICIAIS = {"1918": "campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (D-27, decisão do "
                         "Guilherme em 04/12/2026; BRARS1-012)"}
 
+# edições cujos jogos vêm do Futebol Nacional (D-67, recomendação aceita em 10/12/2026 e o recorte do Guilherme em
+# 16/12: só onde faltam fases do próprio campeonato), no lugar da página da RSSSF: temporada -> motivo. Páginas em
+# data/coleta/bra-rs-1/futebolnacional/ (coleta/comum/futebol_nacional.py)
+FUTEBOL_NACIONAL: dict[str, str] = {
+    "1970": "a página da RSSSF tem 190 dos 234 jogos do Futebol Nacional",
+    "1978": "a página da RSSSF tem 245 dos 417 jogos do Futebol Nacional (faltam as etapas da 1ª fase)",
+    "1979": "a página da RSSSF tem 437 dos 499 jogos do Futebol Nacional (falta o Torneio de Descenso)",
+}
+# título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
+FASES_FN: dict[str, dict[str, str]] = {
+    "1978": {"Torneio de Descenso": "Torneio de rebaixamento"},
+    "1979": {"Torneio Descenso - 1ª Fase": "Torneio de rebaixamento", "Torneio Descenso - Desempate": "Torneio de rebaixamento",
+             "Jogo Desempate": "Desempate da vaga"},
+}
+
 
 def ano_de(temporada: str) -> int:
     return int(temporada[:4])

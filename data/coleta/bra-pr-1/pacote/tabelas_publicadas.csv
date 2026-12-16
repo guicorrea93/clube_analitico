@@ -86,22 +86,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1923,2º Turno,,6,Campo Alegre,Campo Alegre,7,2,0,5,8,29,4,https://rsssfbrasil.com/tablesfq/pr1923.htm
 1923,2º Turno,,7,Internacional,Internacional-PR,7,1,0,6,5,13,2,https://rsssfbrasil.com/tablesfq/pr1923.htm
 1923,2º Turno,,8,Universal,Universal-PR,7,1,0,6,9,40,0,https://rsssfbrasil.com/tablesfq/pr1923.htm
-1924,1º Turno,,1,Palestra Itália,Palestra Itália,7,5,2,0,23,11,12,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,2,Coritiba,Coritiba,7,5,1,1,31,10,21,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,3,Britânia,Britânia,7,4,2,1,18,11,7,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,4,Savóia Água Verde,Água Verde,7,4,1,2,16,8,12,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,5,Atlético,Athletico-PR,7,4,0,3,20,15,5,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,6,Campo Alegre,Campo Alegre,7,1,1,5,10,23,13,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,7,Universal,Universal-PR,7,1,0,6,7,35,28,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,1º Turno,,8,Paraná,Paraná SC,7,0,1,6,4,16,12,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,1,Palestra Itália,Palestra Itália,10,7,3,0,30,14,16,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,2,Coritiba,Coritiba,10,6,2,2,37,14,23,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,3,Savóia Água Verde,Água Verde,10,6,1,3,19,10,9,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,4,Britânia,Britânia,10,4,2,4,21,21,0,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,5,Atlético,Athletico-PR,7,4,0,3,20,15,5,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,6,Campo Alegre,Campo Alegre,7,1,1,5,10,23,13,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,7,Universal,Universal-PR,7,1,0,6,7,35,28,https://rsssfbrasil.com/tablesfq/pr1924.htm
-1924,2º Turno,,8,Paraná,Paraná SC,7,0,1,6,4,16,12,https://rsssfbrasil.com/tablesfq/pr1924.htm
 1925,1º Turno,,1,Atlético,Athletico-PR,7,6,1,0,28,8,13,https://rsssfbrasil.com/tablesfq/pr1925.htm
 1925,1º Turno,,2,Coritiba,Coritiba,7,5,1,1,23,13,11,https://rsssfbrasil.com/tablesfq/pr1925.htm
 1925,1º Turno,,3,Savóia Água Verde,Água Verde,7,4,2,1,12,7,10,https://rsssfbrasil.com/tablesfq/pr1925.htm
@@ -1787,54 +1771,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1979,Fase final,,16,Centenário,Centenário,34,7,9,18,20,46,23,https://rsssfbrasil.com/tablesfq/pr1979.htm
 1979,Fase final,,17,Apucarana,Apucarana,34,6,9,19,19,52,21,https://rsssfbrasil.com/tablesfq/pr1979.htm
 1979,Fase final,,18,Rio Branco,Rio Branco-PR,34,3,13,18,14,41,19,https://rsssfbrasil.com/tablesfq/pr1979.htm
-1980,Primeira fase,,1,Grêmio Maringá,Grêmio Maringá,19,11,6,2,29,15,14,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,2,Colorado,Colorado-PR,19,10,6,3,26,13,13,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,3,União Bandeirante,União Bandeirante,19,10,6,3,25,16,9,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,4,Coritiba,Coritiba,19,11,3,5,32,15,17,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,5,Londrina,Londrina,19,10,5,4,29,16,13,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,6,Toledo,Toledo FC,19,9,6,4,21,13,8,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,7,Cascavel,Cascavel,19,9,5,5,28,13,15,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,8,Pinheiros,Pinheiros-PR,19,7,9,3,22,12,10,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,9,Pato Branco,Pato Branco,19,8,6,5,28,22,6,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,10,Atlético,Athletico-PR,19,6,10,3,23,17,6,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,11,União F. Beltrão,União Beltrão,19,8,5,6,23,18,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,12,Matsubara,Matsubara,19,6,9,4,17,13,4,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,13,Guarapuava,Guarapuava,19,5,8,6,14,16,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,14,Operário,Operário-PR,19,6,5,8,25,30,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,15,Umuarama,Umuarama,19,3,7,9,12,26,14,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,16,Iguaçu,Iguaçu,19,4,2,13,10,29,19,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,17,Rio Branco,Rio Branco-PR,19,3,4,12,12,35,23,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,18,Paranavaí,Paranavaí,19,2,6,11,14,32,18,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,19,Agroceres,Agroceres,19,2,5,12,6,24,18,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Primeira fase,,20,Apucarana,Apucarana,19,2,3,14,15,36,21,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,1,Cascavel,Cascavel,7,4,2,1,9,6,3,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,2,Coritiba,Coritiba,7,2,5,0,6,3,3,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,3,Colorado,Colorado-PR,7,3,1,3,4,4,0,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,4,Grêmio Maringá,Grêmio Maringá,7,2,3,2,8,9,1,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,5,Pinheiros,Pinheiros-PR,7,1,5,1,4,4,0,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,6,Londrina,Londrina,7,3,0,4,1,10,9,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,7,Toledo,Toledo FC,7,2,2,3,7,8,1,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,1º Turno,,8,União Bandeirante,União Bandeirante,7,1,2,4,6,11,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,1,Pinheiros,Pinheiros-PR,7,5,1,1,11,6,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,2,Colorado,Colorado-PR,7,4,1,2,8,4,4,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,3,Londrina,Londrina,7,3,3,1,8,5,3,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,4,União Bandeirante,União Bandeirante,7,3,1,3,9,7,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,5,Coritiba,Coritiba,7,3,0,4,6,7,1,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,6,Grêmio Maringá,Grêmio Maringá,7,2,2,3,4,7,3,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,7,Cascavel,Cascavel,7,1,3,3,5,10,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,2º Turno,,8,Toledo,Toledo FC,7,0,3,4,3,8,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,1,Pinheiros,Pinheiros-PR,14,6,6,2,15,10,5,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,2,Colorado,Colorado-PR,14,7,2,5,12,8,0,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,3,Cascavel,Cascavel,14,5,5,4,14,16,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,4,Londrina,Londrina,14,6,3,5,9,15,6,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,5,Coritiba,Coritiba,14,5,5,4,12,10,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,6,Grêmio Maringá,Grêmio Maringá,14,4,5,5,12,16,4,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,7,União Bandeirante,União Bandeirante,14,4,3,7,15,18,3,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,8,Toledo,Toledo FC,14,2,5,7,10,16,6,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,1,Cascavel,Cascavel,6,3,1,2,9,7,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,2,Colorado,Colorado-PR,6,3,1,2,6,4,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,3,Londrina,Londrina,6,2,2,2,6,7,2,https://rsssfbrasil.com/tablesfq/pr1980.htm
-1980,Fase final,,4,Pinheiros,Pinheiros-PR,6,1,2,3,4,7,6,https://rsssfbrasil.com/tablesfq/pr1980.htm
 1981,Primeira fase,,1,Atlético,Athletico-PR,11,5,5,1,17,10,15,https://rsssfbrasil.com/tablesfq/pr1981.htm
 1981,Primeira fase,,2,Londrina,Londrina,11,7,1,3,15,9,15,https://rsssfbrasil.com/tablesfq/pr1981.htm
 1981,Primeira fase,,3,Operário,Operário-PR,11,4,6,1,7,3,14,https://rsssfbrasil.com/tablesfq/pr1981.htm
@@ -2438,78 +2374,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,Segunda fase,,6,Matsubara,Matsubara,7,2,1,4,6,13,7,https://rsssfbrasil.com/tablesfq/pr1995.htm
 1995,Segunda fase,,7,Rio Branco,Rio Branco-PR,7,2,0,5,5,11,6,https://rsssfbrasil.com/tablesfq/pr1995.htm
 1995,Segunda fase,,8,Toledo,Toledo FC,7,0,1,6,2,11,1,https://rsssfbrasil.com/tablesfq/pr1995.htm
-1996,Primeira fase,Chave A,1,Paraná,Paraná,4,2,2,0,4,1,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,2,Londrina,Londrina,4,2,2,0,5,3,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,3,Francisco Beltrão,Francisco Beltrão,4,2,0,2,3,4,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,4,Rio Branco,Rio Branco-PR,4,1,1,2,3,4,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,5,Matsubara,Matsubara,4,0,1,3,3,6,1,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,1,Atlético,Athletico-PR,4,4,0,0,12,1,12,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,2,Coritiba,Coritiba,4,2,1,1,3,2,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,3,Toledo,Toledo FC,4,1,1,2,2,8,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,4,União Bandeirante,União Bandeirante,4,1,0,3,3,6,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,5,Batel,Batel,4,1,0,3,2,5,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,1,Paranavaí,Paranavaí,4,4,0,0,10,3,12,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,2,Maringá Futebol,Maringá FC 1995,4,2,1,1,5,3,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,3,Ponta Grossa,Ponta Grossa,4,1,2,1,4,4,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,4,Maringá,Grêmio Maringá,4,1,0,3,6,6,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,5,Foz de Iguaçu,Foz do Iguaçu,4,0,1,3,2,11,1,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,1,Cascavel,Cascavel,4,2,2,0,9,2,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,2,Coronel Vivida,Coronel Vivida,4,2,0,2,4,8,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,3,Apucarana,Apucarana,4,1,2,1,4,4,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,4,Jandaia,Jandaia,4,1,2,1,4,4,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,5,Arapongas,Arapongas,4,0,2,2,4,7,2,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,1,Londrina,Londrina,5,3,1,1,7,5,10,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,2,Francisco Beltrão,Francisco Beltrão,5,2,1,2,5,7,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,3,Matsubara,Matsubara,5,2,1,2,12,12,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,4,Paraná,Paraná,5,1,2,2,8,5,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave A,5,Rio Branco,Rio Branco-PR,5,1,0,4,3,15,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,1,Coritiba,Coritiba,5,5,0,0,20,4,15,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,2,Atlético,Athletico-PR,5,3,2,0,7,2,11,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,3,União Bandeirante,União Bandeirante,5,2,2,1,7,6,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,4,Batel,Batel,5,1,1,3,6,8,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave B,5,Toledo,Toledo FC,5,0,0,5,4,15,0,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,1,Maringá Futebol,Maringá FC 1995,5,3,2,0,9,2,11,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,2,Maringá,Grêmio Maringá,5,3,2,0,8,5,11,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,3,Ponta Grossa,Ponta Grossa,5,3,0,2,11,8,9,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,4,Paranavaí,Paranavaí,5,1,2,2,6,4,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave C,5,Foz de Iguaçu,Foz do Iguaçu,5,1,1,3,6,10,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,1,Apucarana,Apucarana,5,2,2,1,9,7,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,2,Cascavel,Cascavel,5,2,2,1,6,4,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,3,Jandaia,Jandaia,5,1,3,1,4,4,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,4,Arapongas,Arapongas,5,1,0,4,5,11,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Primeira fase,Chave D,5,Coronel Vivida,Coronel Vivida,5,1,0,4,5,14,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave E,1,Atlético,Athletico-PR,7,5,1,1,18,8,20,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave E,2,Ponta Grossa,Ponta Grossa,7,3,1,3,8,8,10,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave E,3,Apucarana,Apucarana,7,1,2,4,8,14,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave E,4,Jandaia,Jandaia,7,1,2,4,5,14,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave F,1,Coritiba,Coritiba,7,7,0,0,24,7,21,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave F,2,Rio Branco,Rio Branco-PR,7,2,2,3,9,10,8,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave F,3,Londrina,Londrina,7,2,1,4,7,12,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave F,4,Maringá,Grêmio Maringá,7,1,2,4,5,12,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave G,1,União Bandeirante,União Bandeirante,7,6,0,1,10,4,18,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave G,2,Maringá Futebol,Maringá FC 1995,7,2,4,1,12,9,12,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave G,3,Francisco Beltrão,Francisco Beltrão,7,2,1,4,8,8,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave G,4,Batel,Batel,7,0,3,4,5,14,3,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave H,1,Paranavaí,Paranavaí,7,2,4,1,7,6,12,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave H,2,Paraná,Paraná,7,3,2,2,7,5,11,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave H,3,Cascavel,Cascavel,7,2,3,2,5,5,9,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Segunda fase,Chave H,4,Matsubara,Matsubara,7,1,3,3,11,14,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série I,1,Paraná,Paraná,7,6,1,0,17,4,19,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série I,2,Coritiba,Coritiba,7,3,4,0,11,5,15,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série I,3,Ponta Grossa,Ponta Grossa,7,1,3,3,6,8,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série I,4,Maringá Futebol,Maringá FC 1995,7,1,1,5,3,14,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série J,1,Atlético,Athletico-PR,7,4,2,1,14,9,14,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série J,2,União Bandeirante,União Bandeirante,7,2,2,3,10,12,10,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série J,3,Rio Branco,Rio Branco-PR,7,0,5,2,8,13,5,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Terceira fase,Série J,4,Paranavaí,Paranavaí,7,0,4,3,5,9,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,1,Coritiba,Coritiba,3,2,1,0,7,1,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,2,Atlético,Athletico-PR,3,1,2,0,3,2,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,3,Paraná,Paraná,3,1,1,1,5,6,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,4,União Bandeirante,União Bandeirante,3,0,0,3,3,9,0,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,1,Paraná,Paraná,3,2,1,0,6,0,7,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,2,Coritiba,Coritiba,3,2,0,1,6,5,6,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,3,Atlético,Athletico-PR,3,1,1,1,3,2,4,https://rsssfbrasil.com/tablesfq/pr1996.htm
-1996,Fase final,,4,União Bandeirante,União Bandeirante,3,0,0,3,1,9,0,https://rsssfbrasil.com/tablesfq/pr1996.htm
 1997,Primeira fase,Grupo A,1,Atlético,Athletico-PR,11,9,2,0,33,8,29,https://rsssfbrasil.com/tablesfq/pr1997.htm
 1997,Primeira fase,Grupo A,2,Coritiba,Coritiba,11,9,1,1,31,12,28,https://rsssfbrasil.com/tablesfq/pr1997.htm
 1997,Primeira fase,Grupo A,3,Paraná Clube,Paraná,11,8,2,1,32,10,26,https://rsssfbrasil.com/tablesfq/pr1997.htm

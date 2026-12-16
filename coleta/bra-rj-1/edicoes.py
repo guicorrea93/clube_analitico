@@ -25,6 +25,15 @@ LIGAS = {1912: ("AFRJ", "LMSA"), 1924: ("LMDT", "AMEA"), 1933: ("AMEA", "LCF"), 
          1979: ("", "Especial")}
 TEMPORADAS = [f"{a} {l}".strip() for a in range(1906, 2027) for l in LIGAS.get(a, ("",))]
 
+# edições cujos jogos vêm do Futebol Nacional (D-67, recomendação aceita em 10/12/2026 e o recorte do Guilherme em
+# 16/12: só onde faltam fases do próprio campeonato), no lugar da página da RSSSF: temporada -> motivo. Páginas em
+# data/coleta/bra-rj-1/futebolnacional/ (coleta/comum/futebol_nacional.py)
+FUTEBOL_NACIONAL: dict[str, str] = {
+    "1980": "a página da RSSSF tem 138 dos 159 jogos do Futebol Nacional (falta o Turno de Classificação)",
+}
+# título da fase na página do Futebol Nacional -> nome da fase, por temporada (a leitura geral basta aqui)
+FASES_FN: dict[str, dict[str, str]] = {"1980": {"Turno de Classificação": "Fase preliminar"}}
+
 
 def ano_de(temporada: str) -> int:
     return int(temporada[:4])

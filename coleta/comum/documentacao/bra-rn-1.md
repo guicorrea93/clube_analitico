@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 51; **artilheiros:** 85 temporadas com artilheiro (91 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 31 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2043 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (107 edições, 5725 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

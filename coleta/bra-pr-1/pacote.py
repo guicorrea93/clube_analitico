@@ -10,7 +10,7 @@ import sqlite3
 from collections import Counter, defaultdict
 
 import clubes_pr1
-from edicoes import NAO_OFICIAIS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RAIZ, RELATORIO, SLUG
+from edicoes import FUTEBOL_NACIONAL, NAO_OFICIAIS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RAIZ, RELATORIO, SLUG  # noqa: E402
 from importar import CAMPEOES_DIVIDIDOS, VICES_MANUAIS, OBS_EDICAO, ORDEM, SEM_VICE, fonte_rsssf, nome, pontos_vitoria
 from observacao import obs_pt
 from rsssf_pr1 import rsssf
@@ -86,7 +86,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     for ano, e in edicoes.items():
         ps = e["partidas"]
         for n, cid in e["mapa"].items():
-            nomes_fonte[cid][f"rsssf:{n[0] if isinstance(n, tuple) else n}"].append(ano)
+            nomes_fonte[cid][f"{'fn' if str(ano) in FUTEBOL_NACIONAL else 'rsssf'}:{n[0] if isinstance(n, tuple) else n}"].append(ano)   # D-67
         for o in e["og"]:
             for lado in ("mandante", "visitante"):
                 if o.get(f"{lado}_id"):
@@ -181,7 +181,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             vice = ""
         if str(ano) in VICES_MANUAIS and str(ano) not in SEM_VICE:   # vice dado à mão (revisão de 03/12: BRAPR1-001)
             vice = VICES_MANUAIS[str(ano)][0]
-        fontes = " + ".join(x for x, ok in (("RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
+        fontes = " + ".join(x for x, ok in (("Futebol Nacional" if str(ano) in FUTEBOL_NACIONAL else "RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"]) and str(ano) not in FUTEBOL_NACIONAL),
                                                ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e["ajustes"]))) if ok)
         obs = list(OBS_EDICAO.get(str(ano), []))
         # título dividido (D-07): o outro campeão na coluna co_campeao (formato do agente 1, 23/11)
@@ -277,7 +277,7 @@ def normalizar_especial(e: str) -> str:
 
 
 def fonte_curta(f: str) -> str:
-    return "RSSSF Brasil" if "rsssf" in (f or "") else f
+    return "RSSSF Brasil" if "rsssf" in (f or "") else "Futebol Nacional" if "futebolnacional" in (f or "") else f
 
 
 def formato(desenho: list[str]) -> str:
@@ -372,7 +372,7 @@ def relatorio(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         ps = e["partidas"]
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)
         f = e["final"]
-        fontes = "RSSSF" if e["rs"] else ""
+        fontes = ("Futebol Nacional" if str(ano) in FUTEBOL_NACIONAL else "RSSSF") if e["rs"] else ""
         fontes += (" + ogol" if e["og"] else "") + (" + ESPN" if any("espn:" in p.fonte_id for p in ps) else "")
         linhas.append(f"| {ano} | {fontes.strip(' +')} | {len(f)} | {len(ps)} ({len(e['og'])}) | {ng} | {sum(len(p.gols) for p in ps)} | "
                       f"{e['conf']['ok']} / {e['conf']['dif']} | {nome(e['campeao']) if e['campeao'] else '?'} | {f[0]['fonte'] if f else '-'} |")

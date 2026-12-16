@@ -113,10 +113,354 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0307,Bagé,Galeno,,,normal,RSSSF
 1977-0307,Cruzeiro-RS,Guta,,,normal,RSSSF
 1977-0311,Grêmio,André Catimba,,,normal,RSSSF
-1978-0112,Gaúcho,Luis Fernando Paim,,,normal,RSSSF
-1978-0112,Gaúcho,Bebeto,,,normal,RSSSF
-1978-0125,Guarany de Bagé,Badico,,,normal,RSSSF
-1978-0125,Guarany de Bagé,Totonho,,,normal,RSSSF
+1978-0001,Novo Hamburgo,Claudiomiro,87,,normal,RSSSF
+1978-0002,Cruzeiro-RS,Geraldo,55,,normal,RSSSF
+1978-0002,Pelotas,Flávio,85,,normal,RSSSF
+1978-0003,Novo Hamburgo,Fernando Gaúcho,25,,normal,RSSSF
+1978-0003,Novo Hamburgo,Kasper,40,,normal,RSSSF
+1978-0003,Pelotas,Zezinho,45,,normal,RSSSF
+1978-0004,SE São Borja,Geraldo,64,,normal,RSSSF
+1978-0006,Cruzeiro-RS,Geraldo,73,,normal,RSSSF
+1978-0007,Pelotas,Eluzardo,41,,normal,RSSSF
+1978-0007,Pelotas,Oli,83,,normal,RSSSF
+1978-0008,Esportivo-RS,Rubem,31,,normal,RSSSF
+1978-0009,Cruzeiro-RS,Letiere,3,,normal,RSSSF
+1978-0009,Cruzeiro-RS,Levi,15,,normal,RSSSF
+1978-0009,Esportivo-RS,Carlão,89,,normal,RSSSF
+1978-0010,SE São Borja,Moisés,61,,normal,RSSSF
+1978-0010,Novo Hamburgo,Claudiomiro,16,,normal,RSSSF
+1978-0011,Pelotas,Oli,70,,normal,RSSSF
+1978-0012,Esportivo-RS,Eraldo,5,,normal,RSSSF
+1978-0012,Esportivo-RS,Negrinho,89,,normal,RSSSF
+1978-0013,Esportivo-RS,Valnil,54,,normal,RSSSF
+1978-0013,Esportivo-RS,Valdeci,60,,normal,RSSSF
+1978-0014,SE São Borja,Raul,87,,normal,RSSSF
+1978-0014,Bagé,Galeno,60,,normal,RSSSF
+1978-0015,Novo Hamburgo,Fernando Gaúcho,50,,normal,RSSSF
+1978-0015,Cruzeiro-RS,Itamar Silva,7,,normal,RSSSF
+1978-0017,Bagé,Neco,23,,normal,RSSSF
+1978-0017,Novo Hamburgo,Cláudio Gaúcho,65,,normal,RSSSF
+1978-0017,Novo Hamburgo,Loivo,78,,normal,RSSSF
+1978-0018,Pelotas,Jorge Luiz,31,,normal,RSSSF
+1978-0018,Pelotas,Jorge Luiz,53,,normal,RSSSF
+1978-0019,Cruzeiro-RS,Geraldo,8,,normal,RSSSF
+1978-0019,Cruzeiro-RS,Itamar Silva,25,,normal,RSSSF
+1978-0019,Cruzeiro-RS,Itamar Silva,73,,normal,RSSSF
+1978-0020,Novo Hamburgo,Claudiomiro,70,,normal,RSSSF
+1978-0021,Esportivo-RS,José,8,,normal,RSSSF
+1978-0021,Esportivo-RS,Celso Freitas,67,,normal,RSSSF
+1978-0021,Esportivo-RS,Lambari,75,,normal,RSSSF
+1978-0021,Bagé,Renato,82,,normal,RSSSF
+1978-0024,Bagé,Paraná,55,,normal,RSSSF
+1978-0025,Esportivo-RS,Nicola,77,,contra,RSSSF
+1978-0025,Esportivo-RS,Valdeci,84,,normal,RSSSF
+1978-0025,Cruzeiro-RS,Doraci,27,,normal,RSSSF
+1978-0026,Novo Hamburgo,Dirceu,34,,normal,RSSSF
+1978-0026,Novo Hamburgo,Claudiomiro,76,,normal,RSSSF
+1978-0026,SE São Borja,Raul,57,,normal,RSSSF
+1978-0026,SE São Borja,Beto Gaúcho,81,,normal,RSSSF
+1978-0027,Pelotas,Íbis,28,,contra,RSSSF
+1978-0027,Pelotas,Paulo Vieira,29,,normal,RSSSF
+1978-0028,SE São Borja,Betinho,55,,normal,RSSSF
+1978-0028,SE São Borja,Vadinho,88,,normal,RSSSF
+1978-0029,Pelotas,Paulo Vieira,32,,normal,RSSSF
+1978-0029,Esportivo-RS,Valdeci,89,,normal,RSSSF
+1978-0030,Novo Hamburgo,Fernando Gaúcho,43,,normal,RSSSF
+1978-0030,Novo Hamburgo,Cláudio Gaúcho,75,,normal,RSSSF
+1978-0030,Novo Hamburgo,Cláudio Gaúcho,85,,normal,RSSSF
+1978-0031,Inter de Santa Maria,Nei,31,,normal,RSSSF
+1978-0031,Inter de Santa Maria,Braguinha,61,,normal,RSSSF
+1978-0031,Inter de Santa Maria,Braguinha,82,,normal,RSSSF
+1978-0031,AE Santo Ângelo,Dejair,21,,normal,RSSSF
+1978-0031,AE Santo Ângelo,João Carlos,37,,normal,RSSSF
+1978-0032,Santa Cruz-RS,Francisco,7,,normal,RSSSF
+1978-0032,Santa Cruz-RS,Francisco,62,,normal,RSSSF
+1978-0032,Pelotas,Zezinho,15,,normal,RSSSF
+1978-0032,Pelotas,Joaquinzinho,30,,normal,RSSSF
+1978-0033,Pelotas,Joaquinzinho,36,,normal,RSSSF
+1978-0034,AE Santo Ângelo,Dejair,80,,normal,RSSSF
+1978-0034,Santa Cruz-RS,Gérson,9,,normal,RSSSF
+1978-0034,Santa Cruz-RS,Astronauta,82,,normal,RSSSF
+1978-0034,Santa Cruz-RS,Francisco,84,,normal,RSSSF
+1978-0035,Santa Cruz-RS,Remi,60,,normal,RSSSF
+1978-0035,Inter de Santa Maria,Vicente,32,,normal,RSSSF
+1978-0036,Pelotas,Zezinho,47,,normal,RSSSF
+1978-0036,AE Santo Ângelo,Mauro,48,,normal,RSSSF
+1978-0037,Inter de Santa Maria,Mílton,32,,normal,RSSSF
+1978-0037,Inter de Santa Maria,Laerte,63,,normal,RSSSF
+1978-0037,Inter de Santa Maria,Nequinho,81,,normal,RSSSF
+1978-0037,Inter de Santa Maria,Nei,88,,normal,RSSSF
+1978-0038,Santa Cruz-RS,Luiz Fernando,27,,normal,RSSSF
+1978-0038,Santa Cruz-RS,Nelson,40,,normal,RSSSF
+1978-0038,Santa Cruz-RS,Miltinho,50,,normal,RSSSF
+1978-0038,Santa Cruz-RS,Remi,52,,normal,RSSSF
+1978-0038,Santa Cruz-RS,Francisco,63,,normal,RSSSF
+1978-0039,AE Santo Ângelo,João Carlos,21,,normal,RSSSF
+1978-0039,AE Santo Ângelo,Dejair,40,,normal,RSSSF
+1978-0039,Inter de Santa Maria,Nequinho,57,,normal,RSSSF
+1978-0040,Pelotas,Sérgio Santos,11,,normal,RSSSF
+1978-0040,Pelotas,Zezinho,73,,normal,RSSSF
+1978-0041,Santa Cruz-RS,Francisco,75,,normal,RSSSF
+1978-0044,São Paulo-RS,Toquinho,79,,normal,RSSSF
+1978-0044,São Paulo-RS,Toquinho,86,,normal,RSSSF
+1978-0045,Novo Hamburgo,Dirceu,63,,normal,RSSSF
+1978-0045,Novo Hamburgo,Dirceu,85,,normal,RSSSF
+1978-0045,Pelotas,Zezinho,6,,normal,RSSSF
+1978-0045,Pelotas,Zezinho,30,,normal,RSSSF
+1978-0046,Santa Cruz-RS,Francisco,35,,normal,RSSSF
+1978-0047,Santa Cruz-RS,Luiz Fernando,54,,normal,RSSSF
+1978-0047,Novo Hamburgo,Jorge Petry,2,,normal,RSSSF
+1978-0047,Novo Hamburgo,Fernando Gaúcho,24,,normal,RSSSF
+1978-0047,Novo Hamburgo,Birinha,88,,normal,RSSSF
+1978-0048,Pelotas,Oli,25,,normal,RSSSF
+1978-0048,Pelotas,Zezinho,87,,normal,RSSSF
+1978-0050,Cruzeiro-RS,Itamar Silva,66,,normal,RSSSF
+1978-0050,Estrela-RS,Norberto,41,,normal,RSSSF
+1978-0050,Estrela-RS,Norberto,53,,normal,RSSSF
+1978-0050,Estrela-RS,Norberto,65,,normal,RSSSF
+1978-0051,Novo Hamburgo,Fernando Gaúcho,37,,normal,RSSSF
+1978-0051,Cruzeiro-RS,Guta,17,,normal,RSSSF
+1978-0051,Cruzeiro-RS,Letiere,19,,normal,RSSSF
+1978-0051,Cruzeiro-RS,Chico Spina,25,,normal,RSSSF
+1978-0052,Esportivo-RS,Negrinho,75,,normal,RSSSF
+1978-0053,Estrela-RS,Tadeu Xavier,39,,normal,RSSSF
+1978-0053,Estrela-RS,Tadeu Xavier,43,,normal,RSSSF
+1978-0053,Santa Cruz-RS,Silva,65,,contra,RSSSF
+1978-0054,Atlético-RS,Fiorese,25,,normal,RSSSF
+1978-0054,Atlético-RS,Fiorese,75,,normal,RSSSF
+1978-0054,Atlético-RS,Luiz Fernando,55,,normal,RSSSF
+1978-0054,Atlético-RS,Clóvis,70,,normal,RSSSF
+1978-0054,São Paulo-RS,Pinguela,76,,normal,RSSSF
+1978-0055,Santa Cruz-RS,Francisco,77,,normal,RSSSF
+1978-0056,Cruzeiro-RS,Aimoré,61,,normal,RSSSF
+1978-0056,Atlético-RS,Fiorese,2,,normal,RSSSF
+1978-0056,Atlético-RS,João Carlos,30,,normal,RSSSF
+1978-0056,Atlético-RS,Carlos,59,,normal,RSSSF
+1978-0058,Pelotas,Zezinho,20,,normal,RSSSF
+1978-0058,Pelotas,Joaquinzinho,88,,normal,RSSSF
+1978-0058,Estrela-RS,Cuca,69,,normal,RSSSF
+1978-0059,Novo Hamburgo,João Batista,37,,normal,RSSSF
+1978-0059,Novo Hamburgo,Jorge Petry,69,,normal,RSSSF
+1978-0061,Pelotas,Oli,70,,normal,RSSSF
+1978-0062,Esportivo-RS,Valdeci,28,,normal,RSSSF
+1978-0062,Atlético-RS,Clóvis,58,,normal,RSSSF
+1978-0063,Atlético-RS,Fiorese,65,,normal,RSSSF
+1978-0066,Cruzeiro-RS,Vágner,11,,normal,RSSSF
+1978-0066,Cruzeiro-RS,Guta,52,,normal,RSSSF
+1978-0067,Cruzeiro-RS,Chico Spina,18,,normal,RSSSF
+1978-0067,Cruzeiro-RS,Aimoré,87,,normal,RSSSF
+1978-0067,Pelotas,Oli,51,,normal,RSSSF
+1978-0069,Santa Cruz-RS,Jair,75,,normal,RSSSF
+1978-0070,Novo Hamburgo,João Luiz,12,,normal,RSSSF
+1978-0070,Novo Hamburgo,João Luiz,65,,normal,RSSSF
+1978-0070,Esportivo-RS,Valdeci,13,,normal,RSSSF
+1978-0071,São Paulo-RS,Vadi,80,,normal,RSSSF
+1978-0071,Estrela-RS,Alberi,60,,normal,RSSSF
+1978-0072,Cruzeiro-RS,Geraldo,30,,normal,RSSSF
+1978-0072,Cruzeiro-RS,Guta,68,,normal,RSSSF
+1978-0077,Esportivo-RS,Valdeci,9,,normal,RSSSF
+1978-0078,Novo Hamburgo,Fernando Rebello,60,,normal,RSSSF
+1978-0078,Novo Hamburgo,Túlio,62,,normal,RSSSF
+1978-0078,Novo Hamburgo,Aguiar,80,,contra,RSSSF
+1978-0078,Santa Cruz-RS,Gérson,4,,normal,RSSSF
+1978-0080,Novo Hamburgo,Fernando Gaúcho,22,,normal,RSSSF
+1978-0080,Novo Hamburgo,Fernando Gaúcho,29,,normal,RSSSF
+1978-0081,Atlético-RS,Amauri,68,,normal,RSSSF
+1978-0082,Pelotas,Mano,28,,normal,RSSSF
+1978-0082,Pelotas,Jorge Luiz,48,,normal,RSSSF
+1978-0083,Atlético-RS,Amauri,35,,normal,RSSSF
+1978-0084,Estrela-RS,Figueiró,5,,normal,RSSSF
+1978-0084,Estrela-RS,Norberto,61,,normal,RSSSF
+1978-0084,Pelotas,Jorge Luiz,54,,normal,RSSSF
+1978-0085,Esportivo-RS,Valnil,70,,normal,RSSSF
+1978-0085,Esportivo-RS,Valnil,89,,normal,RSSSF
+1978-0085,Esportivo-RS,Adilson,80,,normal,RSSSF
+1978-0085,Santa Cruz-RS,Francisco,34,,normal,RSSSF
+1978-0086,Novo Hamburgo,Kasper,46,,normal,RSSSF
+1978-0087,Esportivo-RS,Valdeci,30,,normal,RSSSF
+1978-0088,Cruzeiro-RS,Chico Spina,2,,normal,RSSSF
+1978-0088,Cruzeiro-RS,Chico Spina,10,,normal,RSSSF
+1978-0088,Cruzeiro-RS,Guta,22,,normal,RSSSF
+1978-0088,Cruzeiro-RS,Guta,80,,normal,RSSSF
+1978-0089,Pelotas,Zezinho,15,,normal,RSSSF
+1978-0089,São Paulo-RS,Ronaldo,88,,normal,RSSSF
+1978-0091,Santa Cruz-RS,Joãozinho Gaúcho,1,,normal,RSSSF
+1978-0091,Santa Cruz-RS,Francisco,37,,normal,RSSSF
+1978-0091,Pelotas,Marquinhos,25,,normal,RSSSF
+1978-0091,Pelotas,Marquinhos,50,,normal,RSSSF
+1978-0091,Pelotas,Jorge Luiz,71,,normal,RSSSF
+1978-0091,Pelotas,Joaquinzinho,90,,normal,RSSSF
+1978-0092,Novo Hamburgo,Fernando Gaúcho,70,,normal,RSSSF
+1978-0092,Novo Hamburgo,Claudiomiro,71,,normal,RSSSF
+1978-0092,Atlético-RS,Fiorese,9,,normal,RSSSF
+1978-0093,São Paulo-RS,Ronaldo,55,,normal,RSSSF
+1978-0093,Cruzeiro-RS,Chico Spina,38,,normal,RSSSF
+1978-0093,Cruzeiro-RS,Itamar Silva,80,,normal,RSSSF
+1978-0094,Esportivo-RS,Valnil,43,,normal,RSSSF
+1978-0094,Esportivo-RS,Lambari,75,,normal,RSSSF
+1978-0095,Pelotas,Nicola,88,,contra,RSSSF
+1978-0095,Cruzeiro-RS,Chico Spina,31,,normal,RSSSF
+1978-0096,Estrela-RS,Tadeu Xavier,85,,normal,RSSSF
+1978-0096,Atlético-RS,Mariano,60,,normal,RSSSF
+1978-0096,Atlético-RS,Carlos,87,,normal,RSSSF
+1978-0097,Esportivo-RS,Valnil,58,,normal,RSSSF
+1978-0097,Esportivo-RS,Rubem,89,,normal,RSSSF
+1978-0098,Santa Cruz-RS,Waldemar,76,,normal,RSSSF
+1978-0098,São Paulo-RS,Flávio Corrêa,84,,normal,RSSSF
+1978-0100,SE São Borja,Manoel,47,,normal,RSSSF
+1978-0100,Novo Hamburgo,Bruno,13,,contra,RSSSF
+1978-0100,Novo Hamburgo,João Batista,67,,normal,RSSSF
+1978-0101,SE São Borja,Raul,80,,normal,RSSSF
+1978-0101,Atlético-RS,Carlos,9,,normal,RSSSF
+1978-0102,Novo Hamburgo,Ademir,52,,normal,RSSSF
+1978-0102,Novo Hamburgo,Fernando Gaúcho,75,,normal,RSSSF
+1978-0104,Atlético-RS,João Carlos,15,,normal,RSSSF
+1978-0104,Atlético-RS,Fiorese,40,,normal,RSSSF
+1978-0104,Atlético-RS,Joubert,44,,normal,RSSSF
+1978-0105,SE São Borja,Jesus,10,,normal,RSSSF
+1978-0105,SE São Borja,Raul,42,,normal,RSSSF
+1978-0105,SE São Borja,Jadir,44,,normal,RSSSF
+1978-0105,SE São Borja,Vadinho,88,,normal,RSSSF
+1978-0109,Inter de Santa Maria,Vicente,10,,normal,RSSSF
+1978-0109,Inter de Santa Maria,Nei,86,,normal,RSSSF
+1978-0109,SE São Borja,Manoel,65,,normal,RSSSF
+1978-0109,SE São Borja,Manoel,84,,normal,RSSSF
+1978-0110,Gaúcho,Tarcisio,65,,normal,RSSSF
+1978-0110,Guarany de Bagé,Pedro César,5,,normal,RSSSF
+1978-0110,Guarany de Bagé,Júnior,26,,normal,RSSSF
+1978-0111,Bagé,Alamir,24,,normal,RSSSF
+1978-0112,14 de Julho-PF,Kita,43,,normal,RSSSF
+1978-0112,14 de Julho-PF,Kita,73,,normal,RSSSF
+1978-0112,14 de Julho-PF,Kita,80,,normal,RSSSF
+1978-0112,Inter de Santa Maria,Vicente,88,,normal,RSSSF
+1978-0114,Gaúcho,Tarcisio,3,,normal,RSSSF
+1978-0114,Gaúcho,Tarcisio,71,,normal,RSSSF
+1978-0114,Gaúcho,Jair,70,,normal,RSSSF
+1978-0114,Gaúcho,Jair,86,,normal,RSSSF
+1978-0116,AE Santo Ângelo,Dejair,44,,normal,RSSSF
+1978-0116,AE Santo Ângelo,Miraglia,46,,normal,RSSSF
+1978-0116,AE Santo Ângelo,João Carlos,84,,normal,RSSSF
+1978-0116,14 de Julho-PF,Rogério,70,,normal,RSSSF
+1978-0117,Bagé,Neco,63,,normal,RSSSF
+1978-0118,SE São Borja,Manoel,15,,normal,RSSSF
+1978-0118,SE São Borja,Raul,51,,normal,RSSSF
+1978-0118,14 de Julho-PF,Moacir,76,,normal,RSSSF
+1978-0119,Gaúcho,Tarcisio,43,,normal,RSSSF
+1978-0119,AE Santo Ângelo,Dejair,4,,normal,RSSSF
+1978-0119,AE Santo Ângelo,Dejair,77,,normal,RSSSF
+1978-0121,Bagé,Galeno,7,,normal,RSSSF
+1978-0123,SE São Borja,Jadir,77,,normal,RSSSF
+1978-0124,Bagé,Neco,31,,normal,RSSSF
+1978-0124,AE Santo Ângelo,Valim,79,,normal,RSSSF
+1978-0125,Gaúcho,Tarcisio,28,,normal,RSSSF
+1978-0125,Gaúcho,Toninho,86,,normal,RSSSF
+1978-0125,Inter de Santa Maria,Mílton,60,,normal,RSSSF
+1978-0127,AE Santo Ângelo,João Carlos,30,,normal,RSSSF
+1978-0127,SE São Borja,Raul,33,,normal,RSSSF
+1978-0128,Gaúcho,Toninho,77,,normal,RSSSF
+1978-0128,14 de Julho-PF,Kita,9,,normal,RSSSF
+1978-0129,Gaúcho,Téio,67,,normal,RSSSF
+1978-0129,Guarany de Bagé,Aírton,40,,normal,RSSSF
+1978-0130,SE São Borja,Raul,43,,normal,RSSSF
+1978-0132,SE São Borja,Geraldo,51,,normal,RSSSF
+1978-0134,Inter de Santa Maria,Roberto,89,,normal,RSSSF
+1978-0134,14 de Julho-PF,Kita,20,,normal,RSSSF
+1978-0135,Gaúcho,Toninho,26,,normal,RSSSF
+1978-0136,14 de Julho-PF,Quico,44,,normal,RSSSF
+1978-0137,Guarany de Bagé,Badico,18,,normal,RSSSF
+1978-0138,Bagé,Aita,70,,normal,RSSSF
+1978-0139,14 de Julho-PF,Quico,15,,normal,RSSSF
+1978-0139,14 de Julho-PF,Ilo,30,,normal,RSSSF
+1978-0139,SE São Borja,Geraldo,6,,normal,RSSSF
+1978-0139,SE São Borja,Raul,70,,normal,RSSSF
+1978-0140,AE Santo Ângelo,Zé Guimarães,60,,normal,RSSSF
+1978-0140,AE Santo Ângelo,Janda,87,,normal,RSSSF
+1978-0141,Inter de Santa Maria,Vicente,85,,normal,RSSSF
+1978-0141,AE Santo Ângelo,Zé Guimarães,55,,normal,RSSSF
+1978-0142,14 de Julho-PF,Sérgio Ronaldo,77,,normal,RSSSF
+1978-0143,Gaúcho,Roberto,12,,normal,RSSSF
+1978-0143,Gaúcho,Mário Tito,84,,normal,RSSSF
+1978-0143,Bagé,Galeno,64,,normal,RSSSF
+1978-0143,Bagé,Mugica,87,,contra,RSSSF
+1978-0144,SE São Borja,Vadinho,6,,normal,RSSSF
+1978-0144,SE São Borja,Máximo,72,,normal,RSSSF
+1978-0146,Inter de Santa Maria,Nei,26,,normal,RSSSF
+1978-0146,Inter de Santa Maria,Vicente,40,,normal,RSSSF
+1978-0146,Inter de Santa Maria,Braguinha,90,3,normal,RSSSF
+1978-0146,Gaúcho,Toninho,77,,normal,RSSSF
+1978-0147,Esportivo-RS,Rubem,10,,normal,RSSSF
+1978-0147,Esportivo-RS,Toninho Fronza,70,,normal,RSSSF
+1978-0147,Estrela-RS,Norberto,62,,normal,RSSSF
+1978-0148,Guarany de Bagé,Ivan Couto,33,,normal,RSSSF
+1978-0149,Estrela-RS,Preguinho,4,,normal,RSSSF
+1978-0149,Estrela-RS,Alberi,75,,normal,RSSSF
+1978-0149,Estrela-RS,Alberi,83,,normal,RSSSF
+1978-0149,Estrela-RS,Alberi,90,,normal,RSSSF
+1978-0149,Guarany de Bagé,Ivan Couto,31,,normal,RSSSF
+1978-0149,Guarany de Bagé,Júnior,61,,normal,RSSSF
+1978-0150,14 de Julho-PF,Chicota,15,,normal,RSSSF
+1978-0150,14 de Julho-PF,Chicota,81,,normal,RSSSF
+1978-0150,Esportivo-RS,Eraldo,36,,normal,RSSSF
+1978-0150,Esportivo-RS,Adilson,50,,normal,RSSSF
+1978-0151,Guarany de Bagé,Cacho Ferreira,22,,normal,RSSSF
+1978-0151,Guarany de Bagé,Roni,43,,normal,RSSSF
+1978-0151,Esportivo-RS,Eraldo,25,,normal,RSSSF
+1978-0151,Esportivo-RS,Eraldo,40,,normal,RSSSF
+1978-0152,Estrela-RS,Édson Gaúcho,6,,contra,RSSSF
+1978-0152,Estrela-RS,Alberi,56,,normal,RSSSF
+1978-0152,14 de Julho-PF,Odir,86,,normal,RSSSF
+1978-0153,Esportivo-RS,Eraldo,80,,normal,RSSSF
+1978-0155,Estrela-RS,Éderson,7,,normal,RSSSF
+1978-0155,Estrela-RS,Norberto,32,,normal,RSSSF
+1978-0155,Esportivo-RS,Edegar,72,,normal,RSSSF
+1978-0156,14 de Julho-PF,Guinga,57,,normal,RSSSF
+1978-0156,Guarany de Bagé,Júnior,51,,normal,RSSSF
+1978-0157,14 de Julho-PF,Rogério,35,,normal,RSSSF
+1978-0157,14 de Julho-PF,Kita,49,,normal,RSSSF
+1978-0157,14 de Julho-PF,Kita,89,,normal,RSSSF
+1978-0157,Estrela-RS,Alberto,10,,normal,RSSSF
+1978-0157,Estrela-RS,Silva,65,,normal,RSSSF
+1978-0158,Esportivo-RS,Dilvar,69,,normal,RSSSF
+1978-0159,Cruzeiro-RS,Levi,34,,normal,RSSSF
+1978-0160,Gaúcho,Téio,85,,normal,RSSSF
+1978-0160,São Paulo-RS,Éder,25,,normal,RSSSF
+1978-0160,São Paulo-RS,Toquinho,30,,normal,RSSSF
+1978-0161,Bagé,Marcos,15,,normal,RSSSF
+1978-0161,São Paulo-RS,Toquinho,60,,normal,RSSSF
+1978-0162,Cruzeiro-RS,Nicola,77,,normal,RSSSF
+1978-0163,Gaúcho,Toninho,54,,normal,RSSSF
+1978-0163,Gaúcho,Tarcisio,85,,normal,RSSSF
+1978-0164,São Paulo-RS,Éder,65,,normal,RSSSF
+1978-0164,Cruzeiro-RS,Vágner,25,,normal,RSSSF
+1978-0164,Cruzeiro-RS,Chico Spina,42,,normal,RSSSF
+1978-0165,São Paulo-RS,Pinguela,32,,normal,RSSSF
+1978-0165,São Paulo-RS,Palito,48,,normal,RSSSF
+1978-0165,São Paulo-RS,Antônio Carlos,90,,normal,RSSSF
+1978-0165,Bagé,Paraná,70,,normal,RSSSF
+1978-0166,Gaúcho,Téio,87,,normal,RSSSF
+1978-0167,Bagé,Galeno,14,,normal,RSSSF
+1978-0167,Bagé,Galeno,59,,normal,RSSSF
+1978-0168,São Paulo-RS,Ronaldo,30,,normal,RSSSF
+1978-0168,São Paulo-RS,Toquinho,40,,normal,RSSSF
+1978-0168,São Paulo-RS,Toquinho,55,,normal,RSSSF
+1978-0168,Gaúcho,Roberto,16,,normal,RSSSF
+1978-0169,Gaúcho,Larry,36,,normal,RSSSF
+1978-0169,Gaúcho,Larry,81,,normal,RSSSF
+1978-0170,Cruzeiro-RS,Geraldo,60,,normal,RSSSF
+1978-0170,São Paulo-RS,Pinguela,15,,normal,RSSSF
+1978-0171,Esportivo-RS,Valdeci,55,,normal,RSSSF
+1978-0171,Esportivo-RS,Adilson,67,,normal,RSSSF
+1978-0171,Esportivo-RS,Espinosa,85,,normal,RSSSF
+1978-0171,Novo Hamburgo,Loivo,23,,normal,RSSSF
+1978-0417,Grêmio,Tarciso,79,,normal,RSSSF
+1978-0417,Internacional,Valdomiro,50,,normal,RSSSF
+1978-0417,Internacional,Valdomiro,86,,normal,RSSSF
+1979-0153,Grêmio,Paulo Cézar Caju,60,,normal,RSSSF
+1979-0153,Grêmio,Éder Aleixo,76,,normal,RSSSF
+1979-0215,Inter de Santa Maria,Gainete,10,,normal,RSSSF
+1979-0344,Grêmio,Éder,40,,normal,RSSSF
+1979-0344,Grêmio,Éder,63,,normal,RSSSF
+1979-0353,Caxias,Juazez,46,,contra,RSSSF
 1982-0159,Grêmio,Tonho,60,,normal,RSSSF
 1982-0161,Novo Hamburgo,Mano,55,,normal,RSSSF
 1982-0161,Novo Hamburgo,Zé Paulo,58,,normal,RSSSF

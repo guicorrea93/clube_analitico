@@ -5,10 +5,10 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 107, de 1918 a 2026; sem nenhum jogo: 1918.
-- **Jogos:** 12591; **gols:** 29799; **gols com autor:** 3843 (13%); **cartões:** 0.
+- **Jogos:** 12869; **gols:** 30348; **gols com autor:** 4187 (14%); **cartões:** 0.
 - **Clubes:** 119; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 20 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2163 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2047 linhas.
 - **No banco (`db/futebol.db`):** sim (107 edições, 12591 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Sul, de 1919 a 2026 (1923 e 1924 não foram disputados). Até 1960 o campeonato era por regiões: os campeões regionais disputavam a fase estadual; a Divisão Especial, com clubes de todo o estado, começou em 1961. 1930 foi organizado pela FAGET.
 
@@ -22,9 +22,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 215 tabelas fecham com os jogos e 135 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
-- Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 2013, 2025, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 199 tabelas fecham com os jogos e 127 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
+- Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1970, 1978, 1979, 2013, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2011 (135 de 136).
 
 ## 4. Cobertura de cada campo, por década
@@ -39,14 +39,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 77 | 86% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
 | 1950s | 104 | 100% | 0% | 0% | 0% | 0% | 0% | 6% | 0.0 |
 | 1960s | 1294 | 98% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 2885 | 99% | 0% | 16% | 0% | 0% | 0% | 1% | 0.0 |
+| 1970s | 3163 | 100% | 0% | 14% | 0% | 0% | 0% | 6% | 0.0 |
 | 1980s | 2141 | 100% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2739 | 100% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1518 | 100% | 9% | 96% | 0% | 0% | 0% | 31% | 0.0 |
 | 2010s | 1140 | 100% | 100% | 78% | 0% | 0% | 0% | 60% | 0.0 |
 | 2020s | 502 | 100% | 100% | 66% | 14% | 1% | 0% | 57% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 12301; ogol: 290.
+**Fonte de cada jogo:** RSSSF Brasil: 11441; Futebol Nacional: 1150; ogol: 278.
 
 ## 5. Formato ao longo do tempo
 
@@ -89,8 +89,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1962: 13 clubes
 - 1963 a 1967: 12 clubes
 - 1968: 19 clubes
-- 1969: 18 clubes
-- 1970: 17 clubes
+- 1969 a 1970: 18 clubes
 - 1971: 26 clubes
 - 1972: 25 clubes
 - 1973: 22 clubes
@@ -98,7 +97,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975: 33 clubes
 - 1976: 32 clubes
 - 1977: 24 clubes
-- 1978 a 1979: 20 clubes
+- 1978: 21 clubes
+- 1979: 20 clubes
 - 1980: 16 clubes
 - 1981 a 1983: 12 clubes
 - 1984 a 1990: 14 clubes
@@ -160,8 +160,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1975: pontos corridos + mata-mata + 5 grupos + pontos corridos + mata-mata
 - 1976: 6 grupos + 2 grupos + mata-mata + pontos corridos + mata-mata
 - 1977: 3 grupos + pontos corridos + 2 grupos + mata-mata
-- 1978: pontos corridos + 2 grupos + pontos corridos
-- 1979 a 1982: pontos corridos
+- 1978: 4 grupos + mata-mata + 2 grupos + mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata
+- 1979: pontos corridos + mata-mata + pontos corridos
+- 1980 a 1982: pontos corridos
 - 1983: pontos corridos + mata-mata
 - 1984 a 1987: pontos corridos
 - 1988: pontos corridos + 2 grupos + pontos corridos
@@ -190,7 +191,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (55); Semifinal (49); 2º Turno (28); 1º Turno (27); Segunda fase (25); Fase final (21); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Torneio de rebaixamento (3); Primeira fase - Final (2); Repescagem (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase (1); Terceira fase - Desempate (1); 3º Turno (1); Desempate do vice (1); Copa ACEG (1); Desempate da vaga (1); Mata-mata (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (56); Semifinal (50); 2º Turno (27); 1º Turno (26); Segunda fase (25); Fase final (22); Fase regional (18); Quartas de final (13); Fase única (7); 1º Turno - Final (6); 1º Turno - Semifinal (6); 2º Turno - Semifinal (6); Fase preliminar (5); Torneio de rebaixamento (5); 1º Turno - Quartas de final (5); 2º Turno - Quartas de final (5); 2º Turno - Final (5); Primeira fase - Final (2); Terceira fase (2); Repescagem (2); Desempate da vaga (2); Disputa do 3º lugar (1); Fase classificatória (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1); 3º Turno (1); Primeira fase - Desempate (1); Desempate do vice (1); Copa ACEG (1); Mata-mata (1).
 
 **Observações das edições:**
 
@@ -292,6 +293,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 ### Nomes da página casados à mão com o clube (todas as temporadas) (`importar.NOME_CODIGO`)
 
+- **Barroso-São José:** 3463
 - **São Paulo:** 3468
 - **SC Sao Paulo:** 3468
 - **SC São Paulo:** 3468

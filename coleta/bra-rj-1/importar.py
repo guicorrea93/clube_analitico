@@ -43,7 +43,9 @@ FONTE_RSSSF = "https://rsssfbrasil.com/tablesr/{pagina}"
 
 
 def fonte_rsssf(temporada) -> str:
-    from edicoes import pagina_rsssf
+    from edicoes import FUTEBOL_NACIONAL, pagina_rsssf
+    if str(temporada) in FUTEBOL_NACIONAL:   # D-67: os jogos vêm do Futebol Nacional
+        return futebol_nacional.url(PASTA_DADOS, str(temporada))
     return FONTE_RSSSF.format(pagina=pagina_rsssf(str(temporada)))
 
 
@@ -1160,7 +1162,16 @@ def campeoes() -> tuple[dict[str, str], dict[str, str]]:
 
 
 def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict) -> dict:
-    rs, tabelas = rsssf_rj1.ler(ano) if rsssf_rj1.tem_pagina(ano) else ([], [])
+    from edicoes import FASES_FN, FUTEBOL_NACIONAL
+    fn = str(ano) in FUTEBOL_NACIONAL
+    inicio_log = len(log)
+    if fn:   # D-67: os jogos vêm do Futebol Nacional, no formato da RSSSF (sem tabelas)
+        rs, tabelas = futebol_nacional.jogos(PASTA_DADOS, str(ano), FASES_FN.get(str(ano))), []
+        log.append(f"{ano}: jogos do Futebol Nacional ({len(rs)}): {FUTEBOL_NACIONAL[str(ano)]}")
+        for x in futebol_nacional.tirados(PASTA_DADOS, str(ano)):
+            log.append(f"{ano}: jogo cancelado ou anulado fica de fora (Futebol Nacional): {x}")
+    else:
+        rs, tabelas = rsssf_rj1.ler(ano) if rsssf_rj1.tem_pagina(ano) else ([], [])
     for (a, n), motivo in RSSSF_FORA.items():
         if a == ano:
             fora = [j for j in rs if n in (j.mandante, j.visitante)]
@@ -1198,8 +1209,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         cod = lambda n: mapa.get(n) or JA_CASADOS.get(clubes_rj1.norm(n))
         TROFEU[str(ano)] = ({frozenset((cod(j.mandante), cod(j.visitante))) for j in tj},
                             {c for j in tj for c in (cod(j.mandante), cod(j.visitante)) if c})
-    partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
-    wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
+    partidas = juntar_ogol(ano, partidas, [] if fn else og, tabs, rs_ok, log)
+    wo_do_ogol(ano, partidas, [] if fn else og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
     futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)   # 1991: jogos que o ogol não tem (BRARJ1-006)
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
@@ -1221,7 +1232,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
-    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    if not fn:   # nos anos do Futebol Nacional, não: as linhas do csv são da página da RSSSF (D-67)
+        datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     fases_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)   # fase de cada jogo pelo FN (2017-2020; BRARJ1-004)
     # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): os W.O. sem gols (D-59 A; BRARJ1-010)
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
@@ -1274,6 +1286,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
     conf = conferir(ano, partidas, tabs)
+    if fn:   # as mensagens do caminho da RSSSF falam da página; aqui a fonte dos jogos é o Futebol Nacional
+        log[inicio_log:] = [re.sub(r"\b(da|na|pela) RSSSF\b", lambda m: {"da": "do", "na": "no", "pela": "pelo"}[m[1]] + " Futebol Nacional", l)
+                            for l in log[inicio_log:]]
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}
 

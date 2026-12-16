@@ -2286,3 +2286,35 @@ Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pel
    - os jogos sem data (1999 13, 2000 6, e poucos em outros anos).
 8. **Próximo campeonato:** o Paraibano (`bra-pb-1`, 16º do RNF), só com o ok do Guilherme. Antes dele, ainda faltam do
    parecer de 11/12 a D-67, o CL4-022 e o RC5-009.
+
+## D-67 (Carioca, Gaúcho e Paranaense pelo Futebol Nacional) — coleta Brasil — 16/12/2026
+
+Para o agente de revisão (reconferir) e o agente 1 (recarregar). Fecha os ids BRARJ1-012, BRARS1-009, BRAPR1-006 e
+BRAMG1-004.
+
+1. **Critério:** pela D-60, o ano com menos de 90% dos jogos do Futebol Nacional (sem os "Cancelado" e os sem placar)
+   viria dele. Isso deu 24 anos. O Guilherme escolheu em 16/12 só os 8 em que faltam fases do próprio campeonato.
+2. **Os 8 anos que vêm do Futebol Nacional** (`edicoes.FUTEBOL_NACIONAL`), jogos antes → agora:
+   - **Carioca 1980:** 138 → 159 (o Turno de Classificação, como "Fase preliminar").
+   - **Gaúcho 1970:** 190 → 234.
+   - **Gaúcho 1978:** 245 → 417 (as etapas da 1ª fase).
+   - **Gaúcho 1979:** 437 → 499 (o Torneio de Descenso, como "Torneio de rebaixamento").
+   - **Paranaense 1924:** 24 → 34.
+   - **Paranaense 1955:** 82 → 130 (o 3º turno, a decisão da vaga e a final).
+   - **Paranaense 1980:** 258 → 390 (o Torneio Descenso).
+   - **Paranaense 1996:** 110 → 192.
+   - Campeão e vice não mudaram em nenhum. Paranaense 1980: o Futebol Nacional dá o título dividido entre Cascavel e
+     Colorado; fica a lista da RSSSF e a Wikipédia (Colorado campeão, Londrina vice), com a nota em VICE_PELA_WIKI.
+3. **Ficam como estão (16 anos):** Gaúcho 1920-1944 e 1960 (o Futebol Nacional conta os campeonatos regionais e das
+   cidades; o escopo do Gaúcho só aceita as decisões de zona); Mineiro 1976 (o Torneio Paralelo) e 2026 (o Troféu
+   Inconfidência), que são torneios à parte. O Mineiro não tem ano no critério dentro do escopo, e nada mudou nele.
+4. **Código:** o caminho do Futebol Nacional do Baiano foi levado ao Carioca, ao Gaúcho e ao Paranaense. Os jogos vêm do
+   `futebolnacional/<ano>.json`, sem o ogol. O `datas_corrigidas.csv` fica de fora nesses anos (as linhas são da página
+   da RSSSF). A fonte da edição é "Futebol Nacional". `FASES_FN` traduz as fases.
+5. **Clubes:** as grafias do Futebol Nacional foram casadas com os clubes que as páginas já têm. No Paranaense: Britannia,
+   Campo Alegre EC, Universal SC, Caramuru EC, Apucarana AC, Umuarama FC, Coronel Vivida EC, Cascavel EC e Athletico (1924). No Gaúcho:
+   Barroso-São José = São José-RS. Sem isso, o "Caramuru EC" de 1955 virava outro clube e levava junto o Caramuru dos
+   anos seguintes (1961 parou no `datas_corrigidas.csv`). Nenhum clube novo.
+6. **Conferência:** os três reimportados, teste de carga OK (RJ 14.074 jogos, RS 12.869, PR 14.504); só os 8 anos mudaram.
+7. **Pedido ao agente 1:** recarregar bra-rj-1, bra-rs-1 e bra-pr-1.
+8. **Próximo:** o CL4-022 e o RC5-009. O Paraibano só depois, com o ok do Guilherme.

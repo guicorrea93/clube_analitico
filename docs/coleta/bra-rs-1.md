@@ -71,7 +71,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1967 | RSSSF | 12 | 132 (0) | 309 | 0 | 0 / 1 | Grêmio | RSSSF (classificação geral publicada) |
 | 1968 | RSSSF | 19 | 175 (0) | 449 | 0 | 0 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 18 | 199 (0) | 486 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1970 | RSSSF | 17 | 190 (0) | 394 | 0 | 0 / 5 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | Futebol Nacional | 18 | 234 (0) | 478 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 26 | 352 (0) | 818 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 25 | 200 (0) | 382 | 0 | 3 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 22 | 322 (0) | 609 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -79,8 +79,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1975 | RSSSF | 33 | 327 (0) | 672 | 4 | 8 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 32 | 324 (0) | 699 | 0 | 6 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF + ogol | 24 | 311 (311) | 611 | 25 | 5 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF + ogol | 20 | 245 (243) | 492 | 4 | 7 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF + ogol | 20 | 437 (437) | 879 | 0 | 9 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | Futebol Nacional + ogol | 21 | 417 (243) | 833 | 342 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | Futebol Nacional + ogol | 20 | 499 (437) | 1003 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF + ogol | 16 | 270 (270) | 513 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF + ogol | 12 | 187 (187) | 371 | 0 | 5 / 5 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF + ogol | 12 | 162 (162) | 326 | 7 | 0 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -842,53 +842,29 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1970
 
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Grêmio tabela [16, 10, 2, 4, 28, 12] jogos [14, 9, 1, 4, 26, 11] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Flamengo-RS tabela [16, 7, 5, 4, 16, 14] jogos [14, 6, 5, 3, 14, 12] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Inter de Santa Maria tabela [16, 7, 4, 5, 18, 16] jogos [13, 5, 3, 5, 15, 15] — a tabela conta 16 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Esportivo-RS tabela [16, 5, 7, 4, 16, 14] jogos [14, 5, 7, 2, 15, 10] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Ypiranga-RS tabela [16, 3, 10, 3, 16, 21] jogos [14, 3, 8, 3, 15, 20] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Juventude tabela [16, 4, 5, 7, 15, 17] jogos [14, 4, 4, 6, 13, 14] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: Gaúcho tabela [16, 5, 2, 9, 15, 24] jogos [14, 4, 1, 9, 12, 22] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE CENTRO: São José-RS tabela [16, 2, 6, 8, 9, 17] jogos [13, 2, 5, 6, 7, 13] — a tabela conta 16 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase preliminar / CHAVE SUL: Internacional tabela [16, 12, 2, 2, 30, 9] jogos [14, 10, 2, 2, 27, 9] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE SUL: Santa Cruz-RS tabela [16, 5, 6, 5, 16, 16] jogos [14, 5, 6, 3, 16, 13] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase preliminar / CHAVE SUL: Aimoré tabela [16, 4, 6, 6, 10, 17] jogos [16, 4, 6, 6, 10, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase preliminar / CHAVE SUL: Guarany de Bagé tabela [16, 3, 6, 7, 12, 24] jogos [16, 2, 7, 7, 12, 24] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Internacional tabela [18, 14, 4, 0, 22, 1] jogos [23, 17, 4, 2, 38, 10] — a tabela conta 18 jogos e as fontes trazem 23
-- tabela publicada x jogos — 2º Turno / -: Grêmio tabela [18, 12, 4, 2, 26, 9] jogos [30, 19, 5, 6, 49, 19] — a tabela conta 18 jogos e as fontes trazem 30
-- tabela publicada x jogos — 2º Turno / -: Flamengo-RS tabela [18, 9, 5, 4, 27, 16] jogos [28, 13, 10, 5, 36, 23] — a tabela conta 18 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Esportivo-RS tabela [18, 9, 5, 4, 23, 15] jogos [28, 13, 11, 4, 34, 20] — a tabela conta 18 jogos e as fontes trazem 28
-- tabela publicada x jogos — 2º Turno / -: Cruzeiro-RS tabela [18, 6, 9, 3, 14, 6] jogos [30, 11, 12, 7, 26, 15] — a tabela conta 18 jogos e as fontes trazem 30
-- tabela publicada x jogos — 2º Turno / -: Novo Hamburgo tabela [18, 6, 5, 7, 15, 18] jogos [32, 13, 11, 8, 39, 31] — a tabela conta 18 jogos e as fontes trazem 32
-- tabela publicada x jogos — 2º Turno / -: Santa Cruz-RS tabela [18, 4, 4, 10, 17, 28] jogos [29, 7, 10, 12, 29, 39] — a tabela conta 18 jogos e as fontes trazem 29
-- tabela publicada x jogos — 2º Turno / -: Inter de Santa Maria tabela [18, 1, 6, 11, 9, 24] jogos [29, 6, 8, 15, 22, 36] — a tabela conta 18 jogos e as fontes trazem 29
-- tabela publicada x jogos — 2º Turno / -: Pelotas tabela [18, 1, 6, 11, 7, 26] jogos [32, 5, 12, 15, 26, 38] — a tabela conta 18 jogos e as fontes trazem 32
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): AIMORÉ
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): BRASIL
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ESPORTIVO
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): FARROUPILHA
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): GAÚCHO
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): GRÊMIO
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): GUARANY
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): INTERNACIONAL
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): JUVENTUDE
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): NOVO HAMBURGO
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): PELOTAS
-- AIMORÉ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
-- BRASIL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
-- ESPORTIVO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Esportivo-RS)
-- FARROUPILHA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
-- GAÚCHO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gaúcho)
-- GRÊMIO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
-- GUARANY — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany de Bagé)
-- INTERNACIONAL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
-- JUVENTUDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
-- NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
-- PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
-- 151 datas corrigidas (datas_corrigidas.csv; ex.: Ypiranga-RS x Gaúcho  -> 1970-02-21, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 18 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 21 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Grêmio 2-0 Inter de Santa Maria
-- campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Grêmio (desempate, jogo extra ou pontos tirados fora de campo)
+- jogos do Futebol Nacional (234): a página do Futebol Nacional tem 190 dos 234 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): 14 de Julho(PF)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Aimoré
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Brasil
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Esportivo
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Farroupilha
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Gaúcho
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Grêmio
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Internacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Juventude
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Pelotas
+- 14 de Julho(PF) — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (14 de Julho-PF)
+- Aimoré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aimoré)
+- Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
+- Esportivo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Esportivo-RS)
+- Farroupilha — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Farroupilha)
+- Gaúcho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gaúcho)
+- Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
+- Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
+- Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
+- Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
+- Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 
 ### 1971
 
@@ -1190,94 +1166,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1978
 
-- tabela publicada x jogos — Segunda fase / -: Grêmio tabela [10, 6, 3, 1, 25, 5] jogos [16, 7, 5, 4, 34, 13] — a tabela conta 10 jogos e as fontes trazem 16
-- tabela publicada x jogos — Segunda fase / -: Juventude tabela [10, 5, 3, 2, 13, 9] jogos [14, 6, 4, 4, 16, 15] — a tabela conta 10 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase final / -: Grêmio tabela [10, 6, 4, 0, 19, 5] jogos [11, 6, 4, 1, 20, 7] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: Internacional tabela [10, 4, 6, 0, 15, 5] jogos [13, 7, 6, 0, 20, 6] — a tabela conta 10 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Esportivo-RS tabela [10, 2, 4, 4, 7, 16] jogos [13, 3, 4, 6, 10, 20] — a tabela conta 10 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Novo Hamburgo tabela [10, 0, 5, 5, 3, 12] jogos [11, 0, 5, 6, 4, 15] — a tabela conta 10 jogos e as fontes trazem 11
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ASSOCIAÇÃO SANTA CRUZ
-- ASSOCIAÇÃO SANTA CRUZ — casado pelo nome com o clube do calendário do ogol deste ano (Santa Cruz-RS)
-- placar diferente no ogol — Esportivo-RS x Novo Hamburgo (1978-11-26): RSSSF 3-1, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Novo Hamburgo x Internacional (1978-11-16): RSSSF 0-1, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — Juventude x Esportivo-RS (1978-09-15): RSSSF 0-1, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Esportivo-RS x Juventude (1978-09-10): RSSSF 0-1, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Esportivo-RS x Internacional (1978-11-19): RSSSF 0-1, ogol 1-1; fica o da RSSSF
-- placar diferente no ogol — Guarany de Bagé x Juventude (1978-10-18): RSSSF 1-2, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — Inter de Santa Maria x Cruzeiro-RS (1978-10-22): RSSSF 2-3, ogol 1-0; fica o da RSSSF
-- placar diferente no ogol — Juventude x Guarany de Bagé (1978-10-01): RSSSF 0-2, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — Cruzeiro-RS x Inter de Santa Maria (1978-10-04): RSSSF 0-1, ogol 3-2; fica o da RSSSF
-- placar diferente no ogol — Grêmio x Juventude (1978-11-19): RSSSF 3-4, ogol 2-0; fica o da RSSSF
-- placar diferente no ogol — Grêmio x Caxias (1978-11-01): RSSSF 5-0, ogol 3-0; fica o da RSSSF
-- mando invertido no ogol — RSSSF Inter de Santa Maria 0-1 Bagé, ogol Bagé 1-0 Inter de Santa Maria (1978-08-02); fica a RSSSF
-- mando invertido no ogol — RSSSF Santa Cruz-RS 0-2 São Paulo-RS, ogol São Paulo-RS 2-0 Santa Cruz-RS (1978-08-09); fica a RSSSF
-- mando invertido no ogol — RSSSF Farroupilha 0-4 Grêmio, ogol Grêmio 4-0 Farroupilha (1978-08-09); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 0-2 Cruzeiro-RS, ogol Cruzeiro-RS 2-0 AE Santo Ângelo (1978-08-09); fica a RSSSF
-- mando invertido no ogol — RSSSF Santa Cruz-RS 1-2 Inter de Santa Maria, ogol Inter de Santa Maria 2-1 Santa Cruz-RS (1978-08-12); fica a RSSSF
-- mando invertido no ogol — RSSSF 14 de Julho-PF 1-3 Juventude, ogol Juventude 3-1 14 de Julho-PF (1978-08-13); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 1-4 Gaúcho, ogol Gaúcho 4-1 AE Santo Ângelo (1978-08-13); fica a RSSSF
-- mando invertido no ogol — RSSSF São Paulo-RS 3-6 Internacional, ogol Internacional 6-3 São Paulo-RS (1978-08-15); fica a RSSSF
-- mando invertido no ogol — RSSSF Cruzeiro-RS 0-1 Esportivo-RS, ogol Esportivo-RS 1-0 Cruzeiro-RS (1978-08-16); fica a RSSSF
-- mando invertido no ogol — RSSSF Novo Hamburgo 0-1 Santa Cruz-RS, ogol Santa Cruz-RS 1-0 Novo Hamburgo (1978-08-20); fica a RSSSF
-- mando invertido no ogol — RSSSF Santa Cruz-RS 0-1 Grêmio, ogol Grêmio 1-0 Santa Cruz-RS (1978-08-23); fica a RSSSF
-- mando invertido no ogol — RSSSF Farroupilha 0-1 Novo Hamburgo, ogol Novo Hamburgo 1-0 Farroupilha (1978-08-23); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 0-2 Brasil de Pelotas, ogol Brasil de Pelotas 2-0 AE Santo Ângelo (1978-08-23); fica a RSSSF
-- mando invertido no ogol — RSSSF Santa Cruz-RS 0-2 Guarany de Bagé, ogol Guarany de Bagé 2-0 Santa Cruz-RS (1978-08-27); fica a RSSSF
-- mando invertido no ogol — RSSSF Inter de Santa Maria 0-1 Internacional, ogol Internacional 1-0 Inter de Santa Maria (1978-08-27); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 0-2 Juventude, ogol Juventude 2-0 AE Santo Ângelo (1978-08-27); fica a RSSSF
-- mando invertido no ogol — RSSSF Estrela-RS 0-3 Grêmio, ogol Grêmio 3-0 Estrela-RS (1978-09-03); fica a RSSSF
-- mando invertido no ogol — RSSSF Esportivo-RS 0-1 Internacional, ogol Internacional 1-0 Esportivo-RS (1978-09-20); fica a RSSSF
-- mando invertido no ogol — RSSSF Santa Cruz-RS 0-1 Caxias, ogol Caxias 1-0 Santa Cruz-RS (1978-09-24); fica a RSSSF
-- mando invertido no ogol — RSSSF Bagé 0-1 Pelotas, ogol Pelotas 1-0 Bagé (1978-09-24); fica a RSSSF
-- mando invertido no ogol — RSSSF Bagé 1-2 Caxias, ogol Caxias 2-1 Bagé (1978-09-27); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 0-1 Internacional, ogol Internacional 1-0 AE Santo Ângelo (1978-10-01); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 0-3 Farroupilha, ogol Farroupilha 3-0 AE Santo Ângelo (1978-10-04); fica a RSSSF
-- mando invertido no ogol — RSSSF Brasil de Pelotas 0-1 Inter de Santa Maria, ogol Inter de Santa Maria 1-0 Brasil de Pelotas (1978-10-11); fica a RSSSF
-- mando invertido no ogol — RSSSF 14 de Julho-PF 1-2 Internacional, ogol Internacional 2-1 14 de Julho-PF (1978-10-11); fica a RSSSF
-- mando invertido no ogol — RSSSF AE Santo Ângelo 0-3 Estrela-RS, ogol Estrela-RS 3-0 AE Santo Ângelo (1978-10-11); fica a RSSSF
-- mando invertido no ogol — RSSSF Esportivo-RS 1-2 Farroupilha, ogol Farroupilha 2-1 Esportivo-RS (1978-10-11); fica a RSSSF
-- mando invertido no ogol — RSSSF Esportivo-RS 0-2 Estrela-RS, ogol Estrela-RS 2-0 Esportivo-RS (1978-10-15); fica a RSSSF
-- mando invertido no ogol — RSSSF Gaúcho 0-1 Grêmio, ogol Grêmio 1-0 Gaúcho (1978-10-22); fica a RSSSF
-- mando invertido no ogol — RSSSF Estrela-RS 0-2 Caxias, ogol Caxias 2-0 Estrela-RS (1978-10-22); fica a RSSSF
-- mando invertido no ogol — RSSSF Santa Cruz-RS 0-1 Pelotas, ogol Pelotas 1-0 Santa Cruz-RS (1978-10-22); fica a RSSSF
-- mando invertido no ogol — RSSSF São Paulo-RS 0-1 Gaúcho, ogol Gaúcho 1-0 São Paulo-RS (1978-10-25); fica a RSSSF
-- mando invertido no ogol — RSSSF Novo Hamburgo 0-1 Cruzeiro-RS, ogol Cruzeiro-RS 1-0 Novo Hamburgo (1978-10-25); fica a RSSSF
-- mando invertido no ogol — RSSSF Esportivo-RS 0-3 Grêmio, ogol Grêmio 3-0 Esportivo-RS (1978-11-12); fica a RSSSF
-- mando invertido no ogol — RSSSF Novo Hamburgo 0-1 Grêmio, ogol Grêmio 1-0 Novo Hamburgo (1978-11-22); fica a RSSSF
-- mando invertido no ogol — RSSSF Juventude 0-2 Internacional, ogol Internacional 2-0 Juventude (1978-11-29); fica a RSSSF
-- mando invertido no ogol — RSSSF Grêmio 1-2 Internacional, ogol Internacional 2-1 Grêmio (1978-12-17); fica a RSSSF
-- jogo só no ogol, incluído em First Round - First Phase: Internacional 1-0 Novo Hamburgo (1978-09-03)
-- jogo só no ogol, incluído em Second Round - First Phase / Group II: Internacional 1-0 Esportivo-RS (1978-10-04)
-- jogo só no ogol, incluído em Second Round - First Phase / Group I: Juventude 4-3 Grêmio (1978-10-25)
-- só na RSSSF (não achado no ogol): Novo Hamburgo 0-0 Internacional (None)
-- só na RSSSF (não achado no ogol): Grêmio 2-0 Juventude (None)
-- só na RSSSF (não achado no ogol): Esportivo-RS 1-1 Internacional (None)
-- só na RSSSF (não achado no ogol): Esportivo-RS 1-0 Novo Hamburgo (None)
-- só na RSSSF (não achado no ogol): Santa Cruz-RS 0-1 Cruzeiro-RS (None)
-- 39 datas corrigidas (datas_corrigidas.csv; ex.: Santa Cruz-RS x São Paulo-RS  -> 1978-08-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 6 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Santa Cruz-RS 0-1 Cruzeiro-RS
-- 3 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- jogos do Futebol Nacional (417): a página do Futebol Nacional tem 245 dos 417 jogos do Futebol Nacional (faltam as etapas da 1ª fase)
 
 ### 1979
 
-- tabela publicada x jogos — 2º Turno / -: Inter de Santa Maria tabela [19, 9, 6, 4, 19, 7] jogos [19, 6, 7, 6, 12, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Esportivo-RS tabela [19, 8, 7, 4, 15, 11] jogos [20, 8, 7, 5, 15, 12] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Juventude tabela [19, 7, 7, 5, 21, 15] jogos [20, 8, 7, 5, 22, 15] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Bagé tabela [19, 3, 7, 9, 4, 12] jogos [19, 3, 8, 8, 4, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Avenida tabela [19, 4, 2, 13, 18, 41] jogos [19, 5, 2, 12, 18, 39] — há jogo do clube sem conferência no ogol
-- jogo só no ogol, incluído em 1. TURNO: 14 de Julho-PF 1-1 Esportivo-RS (1979-03-28)
-- jogo só no ogol, incluído em 2. TURNO: Bagé 0-0 Inter de Santa Maria (1979-05-23)
-- jogo só no ogol, incluído em 2. TURNO: Internacional 0-0 Pelotas (1979-05-27)
-- jogo só no ogol, incluído em 2. TURNO: Guarany de Bagé 0-1 Internacional (1979-06-06)
-- jogo só no ogol, incluído em 2. TURNO: Guarany de Bagé 2-1 Riograndense (1979-06-09)
-- jogo só no ogol, incluído em 2. TURNO: Gaúcho 1-1 Novo Hamburgo (1979-06-17)
-- jogo só no ogol, incluído em 2. TURNO: Inter de Santa Maria 0-1 Cachoeira (1979-06-17)
-- jogo só no ogol, incluído em 2. TURNO: Inter de Santa Maria 0-1 Avenida (1979-07-11)
-- jogo só no ogol, incluído em FASE FINAL: Internacional 1-2 Grêmio (1979-08-26)
-- jogo só no ogol, incluído em FASE FINAL: Novo Hamburgo 1-0 Internacional (1979-08-29)
-- jogo só no ogol, incluído em FASE FINAL: Brasil de Pelotas 0-1 Internacional (1979-09-02)
-- jogo só no ogol, incluído em FASE FINAL: Internacional 0-0 Juventude (1979-09-16)
+- jogos do Futebol Nacional (499): a página do Futebol Nacional tem 437 dos 499 jogos do Futebol Nacional (falta o Torneio de Descenso)
 
 ### 1980
 

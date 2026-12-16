@@ -1,0 +1,1446 @@
+{
+ "jogos_registrados": "159",
+ "jogos_com_resultado": "159",
+ "gols": "349",
+ "completude": "64.61",
+ "artilheiro": "Cláudio Adão (Fluminense) 20 gols Cláudio Adão (Fluminense)",
+ "observacoes": "Fluminense campeão e Vasco vice-campeão. 1º Turno: Taça João Baptista Coelho Netto \"Preguinho\" 2º Turno: Taça Gustavo de Carvalho",
+ "jogos": [
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-17",
+   "mandante": "Portuguesa",
+   "placar": "0-0",
+   "visitante": "Olaria",
+   "code": "53C3108894D762743FEE55F7A80D6D9E",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-17",
+   "mandante": "Volta Redonda",
+   "placar": "2-1",
+   "visitante": "São Cristóvão",
+   "code": "1FA6F2E51091943EBD845BD75012DED5",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-17",
+   "mandante": "Friburguense",
+   "placar": "0-4",
+   "visitante": "Niterói",
+   "code": "50624D3D72D1756C99DD16A7A74BDA5D",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-20",
+   "mandante": "Portuguesa",
+   "placar": "1-1",
+   "visitante": "Volta Redonda",
+   "code": "46E9C28BCC2D6EB7ABC5BEF3C3F5AAFA",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-20",
+   "mandante": "Madureira",
+   "placar": "0-0",
+   "visitante": "São Cristóvão",
+   "code": "5D7E09F1275AD6B5FE491BAE2BC0E4F6",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-20",
+   "mandante": "Olaria",
+   "placar": "0-1",
+   "visitante": "Friburguense",
+   "code": "506869DE6D7D7962799443097E740909",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-24",
+   "mandante": "Olaria",
+   "placar": "1-0",
+   "visitante": "Madureira",
+   "code": "2584A5A8CC8291340BD900592D5A3DF6",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-24",
+   "mandante": "Friburguense",
+   "placar": "3-0",
+   "visitante": "Portuguesa",
+   "code": "3646CEBD8EE50146FB3948A656317224",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-24",
+   "mandante": "Niterói",
+   "placar": "3-3",
+   "visitante": "Volta Redonda",
+   "code": "669A21E38A0C5DF1D1373A6E6F413A8E",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-27",
+   "mandante": "São Cristóvão",
+   "placar": "0-1",
+   "visitante": "Portuguesa",
+   "code": "EE9FEB4A7AE1BB2225D06C55027758EC",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-27",
+   "mandante": "Niterói",
+   "placar": "0-2",
+   "visitante": "Olaria",
+   "code": "C9082197BFA979D79356D35AC90089D3",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-27",
+   "mandante": "Friburguense",
+   "placar": "1-1",
+   "visitante": "Madureira",
+   "code": "4DABD25A15CF85B1B97BA0DB448584DE",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-31",
+   "mandante": "Olaria",
+   "placar": "1-0",
+   "visitante": "São Cristóvão",
+   "code": "85789B4FFD8B3DFFC8850FFCAC2E2152",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-31",
+   "mandante": "Madureira",
+   "placar": "0-0",
+   "visitante": "Niterói",
+   "code": "0E9C9880D36A64385FF05CEB3C60BA7E",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-08-31",
+   "mandante": "Volta Redonda",
+   "placar": "0-0",
+   "visitante": "Friburguense",
+   "code": "1A279915C78AF29350B4207F2CBCF13A",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-09-03",
+   "mandante": "São Cristóvão",
+   "placar": "3-0",
+   "visitante": "Friburguense",
+   "code": "251344E47AE720D3C5209C442D24BBD9",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-09-03",
+   "mandante": "Madureira",
+   "placar": "1-1",
+   "visitante": "Volta Redonda",
+   "code": "079B5CD2B7ECDFA2122637C9BB01CECB",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-09-03",
+   "mandante": "Portuguesa",
+   "placar": "0-1",
+   "visitante": "Niterói",
+   "code": "80157DDDDE52669BF9A90CDE39EEBB07",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-09-07",
+   "mandante": "Olaria",
+   "placar": "1-0",
+   "visitante": "Volta Redonda",
+   "code": "01E2FA1A30D2032DA237323BB2BF0129",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-09-07",
+   "mandante": "Portuguesa",
+   "placar": "0-0",
+   "visitante": "Madureira",
+   "code": "E79FAC1428CFABAA4EBE093FE02691B0",
+   "nota": ""
+  },
+  {
+   "fase": "Turno de Classificação",
+   "data": "1980-09-07",
+   "mandante": "São Cristóvão",
+   "placar": "0-0",
+   "visitante": "Niterói",
+   "code": "3911CCF732FAA505BD00EA7555D9CED6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Bangu",
+   "placar": "0-0",
+   "visitante": "Goytacaz",
+   "code": "6F0B82072ADB9611C485A5627F220002",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Bonsucesso",
+   "code": "DF3199F06FF8E978AF97C78B39757B20",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Serrano",
+   "code": "459655D263BF687B22491162A8BAEB14",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-17",
+   "mandante": "Americano",
+   "placar": "2-0",
+   "visitante": "Campo Grande",
+   "code": "5EC5BEAA3FC5E2689D5762B1520E6EFD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Serrano",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "code": "0D45FF83CB7551D7CA415727D76106C6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Bonsucesso",
+   "code": "C1A41E33034703C39EAD1A36E114AB52",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Campo Grande",
+   "placar": "0-1",
+   "visitante": "Bangu",
+   "code": "35E46542671676C120CFDD41BFA5FAAB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-24",
+   "mandante": "Goytacaz",
+   "placar": "2-2",
+   "visitante": "America",
+   "code": "2FCD6C899AE9094CA0AD33003E0C6435",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Americano",
+   "code": "089ED78ED3C26B17DB21DAE5C8E06AE5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Bonsucesso",
+   "placar": "0-2",
+   "visitante": "Campo Grande",
+   "code": "D4B9A7BA9C78E4DE96C31B8F4186EE6C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Bangu",
+   "placar": "1-2",
+   "visitante": "America",
+   "code": "B224194CDECF43CF3C091BD11A9099C2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-08-31",
+   "mandante": "Fluminense",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "code": "1007E2F5F4E840F0004E20DBC0740DF2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-05",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Goytacaz",
+   "code": "EFDA151FA7D3879EC7ABBA5A2E4C1330",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-06",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Bonsucesso",
+   "code": "6CF83DA4F151BAB94D3D2A5A622B7873",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-07",
+   "mandante": "Bangu",
+   "placar": "3-1",
+   "visitante": "Serrano",
+   "code": "F52C8D1EA4480C6FC8223B4C67A80F4D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-07",
+   "mandante": "Campo Grande",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "9D20F645E6ABD55B2B1413E1D32FC849",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-07",
+   "mandante": "America",
+   "placar": "1-2",
+   "visitante": "Vasco da Gama",
+   "code": "1A9268ED5AAD390A932224915E7B86AE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-10",
+   "mandante": "America",
+   "placar": "0-1",
+   "visitante": "Volta Redonda",
+   "code": "9386DDCCF9869E800B89BEC723FCCE11",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-10",
+   "mandante": "Flamengo",
+   "placar": "7-1",
+   "visitante": "Niterói",
+   "code": "60AF40774AE0FCF0FC06D6989680287F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-10",
+   "mandante": "Americano",
+   "placar": "0-0",
+   "visitante": "Bangu",
+   "code": "DCFC52A402E08A20C9C1FD7B255D8B13",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-10",
+   "mandante": "Campo Grande",
+   "placar": "0-0",
+   "visitante": "Goytacaz",
+   "code": "340ED72AFEFA9E76FDBCD5AB3855A44B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-11",
+   "mandante": "Vasco da Gama",
+   "placar": "3-1",
+   "visitante": "Olaria",
+   "code": "3392F37521F9598E5737744CC93336CB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-13",
+   "mandante": "America",
+   "placar": "0-0",
+   "visitante": "Campo Grande",
+   "code": "A96561848471AD4A274453A01EAED22D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-13",
+   "mandante": "Americano",
+   "placar": "2-0",
+   "visitante": "Volta Redonda",
+   "code": "C1BAA2CBC61A31BAF0DD88E1D6D00F99",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Flamengo",
+   "placar": "1-1",
+   "visitante": "Fluminense",
+   "code": "48E9CE4B68CF8303BF159DA93398478A",
+   "nota": "[Júlio César 27 | Gilberto 73]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Olaria",
+   "placar": "0-1",
+   "visitante": "Niterói",
+   "code": "CA4F5612DBE819ED333DBD8EC7C41776",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Goytacaz",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "10F43D4A6CA91E9510DA3D3B18E4C2C1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Bonsucesso",
+   "placar": "0-1",
+   "visitante": "Bangu",
+   "code": "E081F646AF61CCBA63AD8EEA220A2A9A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-14",
+   "mandante": "Serrano",
+   "placar": "1-3",
+   "visitante": "Vasco da Gama",
+   "code": "83438ECA6FE16D3E0891B838171065F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-17",
+   "mandante": "Bangu",
+   "placar": "2-1",
+   "visitante": "Olaria",
+   "code": "CA33890B02D15C22940D6F00C114FA29",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-17",
+   "mandante": "Flamengo",
+   "placar": "2-2",
+   "visitante": "Americano",
+   "code": "A5154D63933AFEE02A9EAB8ED1FCCBF6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-17",
+   "mandante": "Goytacaz",
+   "placar": "1-1",
+   "visitante": "Niterói",
+   "code": "D2F9BB58AE15457FA2638FA29DAA9925",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-17",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Bonsucesso",
+   "code": "793AA214AA4F14A85D52457660361D23",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-18",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Volta Redonda",
+   "code": "F4EF102E40F04DBB57F5D54106912B2F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Bangu",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "code": "C3E572D424A2825A9B0C5E4F2EB97716",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Olaria",
+   "placar": "1-1",
+   "visitante": "Serrano",
+   "code": "FC93E7A52930B27B3F4C691387C925CE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Campo Grande",
+   "placar": "1-2",
+   "visitante": "Volta Redonda",
+   "code": "737BC88718BBFD37947506C27C54F7DC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Goytacaz",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "A2E8CD944D7BF830E9DB441B4E4C4760",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Bonsucesso",
+   "placar": "2-2",
+   "visitante": "Americano",
+   "code": "EB3048B772E9CF5B744C6051B0BD51C5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Niterói",
+   "placar": "0-1",
+   "visitante": "America",
+   "code": "3CDEA6D881E4BE4D058909C4C745316C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-21",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Vasco da Gama",
+   "code": "66E216663B05851D44E9939A182C1478",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-24",
+   "mandante": "Goytacaz",
+   "placar": "2-3",
+   "visitante": "Americano",
+   "code": "F63730D5DC107CB7D58C7C129B3321EB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-24",
+   "mandante": "Volta Redonda",
+   "placar": "0-1",
+   "visitante": "Flamengo",
+   "code": "E7933DA49E5014BCB5BC081EF2D940CA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-24",
+   "mandante": "Olaria",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "05E5E61F61EFD4EE66461DAA8B7AC4C2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-24",
+   "mandante": "Bonsucesso",
+   "placar": "0-0",
+   "visitante": "America",
+   "code": "F3C90A19A07FBA6B3AD9DDEFA3C03440",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-24",
+   "mandante": "Vasco da Gama",
+   "placar": "2-0",
+   "visitante": "Niterói",
+   "code": "38231217CF3F53CFC0358EFC1B0F9F6D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-27",
+   "mandante": "Olaria",
+   "placar": "0-0",
+   "visitante": "Bonsucesso",
+   "code": "62E7FB2AAD250116B6192E1E421686A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-28",
+   "mandante": "Volta Redonda",
+   "placar": "1-3",
+   "visitante": "Bangu",
+   "code": "19A0BCC3BA60BCD0EF7C6EC1C1A79377",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-28",
+   "mandante": "Fluminense",
+   "placar": "3-1",
+   "visitante": "Niterói",
+   "code": "E55E4E4ACE50D0349BADB781F3E645CF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-28",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "America",
+   "code": "8E8E286E7A22583AAE326D02D30D6BEF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-28",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Americano",
+   "code": "0148E2025797610CA6937518E12C1EEC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-28",
+   "mandante": "Serrano",
+   "placar": "0-1",
+   "visitante": "Goytacaz",
+   "code": "7EB9FF44BA58F0EE34E360F38E4BC44F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-09-28",
+   "mandante": "Vasco da Gama",
+   "placar": "0-0",
+   "visitante": "Campo Grande",
+   "code": "BB179476B84E3172C79C0F965B3D7A28",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-01",
+   "mandante": "Serrano",
+   "placar": "4-0",
+   "visitante": "Bonsucesso",
+   "code": "AD6E29A7365FF83EC9A6688C1B149AF9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-01",
+   "mandante": "Olaria",
+   "placar": "0-2",
+   "visitante": "Flamengo",
+   "code": "FC493CD33CC1DA73F9A8BB61F3E41F3B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-01",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "America",
+   "code": "3B827898B198BBC37B34A54F1FD15079",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-01",
+   "mandante": "Niterói",
+   "placar": "2-2",
+   "visitante": "Americano",
+   "code": "CC6C12F4B29346C78879D109441E8795",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-02",
+   "mandante": "Vasco da Gama",
+   "placar": "0-0",
+   "visitante": "Volta Redonda",
+   "code": "80C5EFDA25174CEC01928DE2B1309492",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-04",
+   "mandante": "Bonsucesso",
+   "placar": "1-0",
+   "visitante": "Niterói",
+   "code": "29641C2680882F2C3F2485F648C7036E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-05",
+   "mandante": "Olaria",
+   "placar": "2-1",
+   "visitante": "Goytacaz",
+   "code": "B823F2F1B3920C151620C9D770AC30D3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-05",
+   "mandante": "Serrano",
+   "placar": "0-0",
+   "visitante": "Campo Grande",
+   "code": "6D1235457075ED2BF5CE2A8CB975A854",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-05",
+   "mandante": "Flamengo",
+   "placar": "0-1",
+   "visitante": "Bangu",
+   "code": "537ACA204BFC39A806F85EF2F2CF3151",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-05",
+   "mandante": "Volta Redonda",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "DAB361759882D39FF6CEDCF332264448",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-05",
+   "mandante": "Americano",
+   "placar": "0-2",
+   "visitante": "America",
+   "code": "69AEDD9F2BD78206D4C417360035070B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-05",
+   "mandante": "Vasco da Gama",
+   "placar": "1-2",
+   "visitante": "Fluminense",
+   "code": "3CE98132EF1D247B803EF880D379E9F7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-08",
+   "mandante": "Serrano",
+   "placar": "2-4",
+   "visitante": "Flamengo",
+   "code": "5381A34F01FA7047DAECD55041EAFE59",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-08",
+   "mandante": "Olaria",
+   "placar": "1-1",
+   "visitante": "America",
+   "code": "9D3FC9CB90B548BBBF34D13EACFEF175",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-08",
+   "mandante": "Volta Redonda",
+   "placar": "0-3",
+   "visitante": "Bonsucesso",
+   "code": "2CAF376079D7C5D5F26579501DAAEAD4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-08",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Niterói",
+   "code": "4E4C7EDEA5E150E62929B96CACE0FF03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-09",
+   "mandante": "Vasco da Gama",
+   "placar": "4-0",
+   "visitante": "Goytacaz",
+   "code": "292F37B44E573FC2E2D7CC6960CB87B3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-11",
+   "mandante": "Fluminense",
+   "placar": "0-1",
+   "visitante": "America",
+   "code": "609FFD67DED00AFAA26F3E6A946DE65D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-12",
+   "mandante": "Olaria",
+   "placar": "1-0",
+   "visitante": "Campo Grande",
+   "code": "EBE38032E09127D378FEB6173C140C00",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-12",
+   "mandante": "Volta Redonda",
+   "placar": "0-2",
+   "visitante": "Serrano",
+   "code": "14C1B1176E78452C3047059F144A6FCA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-12",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "4A95704396822609B61F07B9707E2B1B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-12",
+   "mandante": "Bangu",
+   "placar": "2-1",
+   "visitante": "Niterói",
+   "code": "FBA54820B627EBDC9F34B4F94DA00B24",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-12",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "C578A3D82F43AE13EE724A631D9FEFE1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-15",
+   "mandante": "Serrano",
+   "placar": "2-1",
+   "visitante": "Niterói",
+   "code": "5525AA8E3698A5840D83E204F081D654",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-15",
+   "mandante": "Fluminense",
+   "placar": "4-0",
+   "visitante": "Olaria",
+   "code": "B1DCE224D2C4CBD46B99AE93284BCCC1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-15",
+   "mandante": "Flamengo",
+   "placar": "0-0",
+   "visitante": "Campo Grande",
+   "code": "E8DF654CC9CB25F2461152663CF12900",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-15",
+   "mandante": "Volta Redonda",
+   "placar": "1-0",
+   "visitante": "Goytacaz",
+   "code": "71F5915C07F70443A5491D7CE04E58D8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-16",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Bangu",
+   "code": "693E59A1E7E032FE95F9F6DFE3C05815",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-18",
+   "mandante": "Serrano",
+   "placar": "3-1",
+   "visitante": "America",
+   "code": "4BA0FEC6B4804ABA9FFEAAC5A8B8BA73",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-18",
+   "mandante": "Goytacaz",
+   "placar": "1-0",
+   "visitante": "Bonsucesso",
+   "code": "86BFE2653F9291A4B08A45842B1CAE89",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-19",
+   "mandante": "Volta Redonda",
+   "placar": "1-1",
+   "visitante": "Olaria",
+   "code": "21BFCB7A40B915C8EEC23ACF1651FC0B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-19",
+   "mandante": "Americano",
+   "placar": "0-1",
+   "visitante": "Fluminense",
+   "code": "1940DE11CE0E59DF284598FF4A69B895",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-19",
+   "mandante": "Campo Grande",
+   "placar": "6-0",
+   "visitante": "Niterói",
+   "code": "45190C1B964B2AE76EFEFE7659D0C6A8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-19",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Bangu",
+   "code": "59C7EB635879D47EB547729EF0FD7635",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-19",
+   "mandante": "Vasco da Gama",
+   "placar": "0-0",
+   "visitante": "Flamengo",
+   "code": "0E8FA8441F0F9BFE6DF5A1ACC0180B3E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-22",
+   "mandante": "Volta Redonda",
+   "placar": "1-1",
+   "visitante": "Niterói",
+   "code": "7789D5618DED2C4E7F865D86D7057C59",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-22",
+   "mandante": "Olaria",
+   "placar": "0-1",
+   "visitante": "Americano",
+   "code": "955F349B4FA0D6ED5660D8C3897E1766",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1980-10-22",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Campo Grande",
+   "code": "EA4B81627A2E0EE161720F8DCB21D4E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Jogo Extra",
+   "data": "1980-10-26",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "608EA278A9EF6372B2919DE50BE8F6F7",
+   "nota": "[Pen 4-1]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-26",
+   "mandante": "Serrano",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "code": "86EAFC80BDD972EFF7178637BC78DDA2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-26",
+   "mandante": "Campo Grande",
+   "placar": "1-3",
+   "visitante": "Flamengo",
+   "code": "8D2045CB96B194EBC28F9837F8A3A98F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-26",
+   "mandante": "Bangu",
+   "placar": "3-0",
+   "visitante": "Volta Redonda",
+   "code": "158BFF6F7B2BD9DFD6EDF93950825D3B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-29",
+   "mandante": "America",
+   "placar": "0-1",
+   "visitante": "Bangu",
+   "code": "D6CC60CB8BB844D644A10552164DF5A4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-29",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Campo Grande",
+   "code": "19E89D0067D8E0088181E46FC2DDA3FF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-29",
+   "mandante": "Vasco da Gama",
+   "placar": "3-0",
+   "visitante": "Serrano",
+   "code": "EF4DA3A98F0E4C85C562CB149ACF5D0D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-10-29",
+   "mandante": "Fluminense",
+   "placar": "1-1",
+   "visitante": "Americano",
+   "code": "D2680AA97EDE9AC843F54EB1006E7BBD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-01",
+   "mandante": "Volta Redonda",
+   "placar": "2-3",
+   "visitante": "Campo Grande",
+   "code": "19F22F3AC7AA81044FFAD405480CAEF0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-02",
+   "mandante": "Serrano",
+   "placar": "2-0",
+   "visitante": "America",
+   "code": "3B1B22886B1468C7306C80F06B6AC74B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-02",
+   "mandante": "Bangu",
+   "placar": "1-2",
+   "visitante": "Vasco da Gama",
+   "code": "472074B1A3A2E3F608919CA5B655EF71",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-02",
+   "mandante": "Americano",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "2145F7216ADB51B08DBA50E3DF62D5EF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-02",
+   "mandante": "Fluminense",
+   "placar": "2-2",
+   "visitante": "Flamengo",
+   "code": "117F2480EA8F85AC6C0648159B98E5F1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-05",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Volta Redonda",
+   "code": "7025CA0B8AF85FE630D930D6B4690F71",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-05",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "America",
+   "code": "451B40B5850EE508EAD81962BEC548D2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-05",
+   "mandante": "Vasco da Gama",
+   "placar": "1-0",
+   "visitante": "Campo Grande",
+   "code": "D154D73FDCC722F1BE7170B3A47C68EF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-05",
+   "mandante": "Flamengo",
+   "placar": "2-1",
+   "visitante": "Bangu",
+   "code": "6129835C8951EB1137C4A50A2AE73C11",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-06",
+   "mandante": "Fluminense",
+   "placar": "2-0",
+   "visitante": "Serrano",
+   "code": "2F869D3DD05B3C4F08D7C38D89B40B70",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-08",
+   "mandante": "America",
+   "placar": "1-1",
+   "visitante": "Flamengo",
+   "code": "FC743F48144944861E2E4CF7CD07627A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-09",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Bangu",
+   "code": "329B129D1A70244FE18C9BB86246524F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-09",
+   "mandante": "Campo Grande",
+   "placar": "1-0",
+   "visitante": "Americano",
+   "code": "80BBCB6287268F2F54FF7A0EC34E2215",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-09",
+   "mandante": "Volta Redonda",
+   "placar": "2-3",
+   "visitante": "Fluminense",
+   "code": "0A8BDEE9D65B8B8070880A1EC9C1E87F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-09",
+   "mandante": "Vasco da Gama",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "D6005912F780A58C860E852659FBC749",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-12",
+   "mandante": "Fluminense",
+   "placar": "1-2",
+   "visitante": "Bangu",
+   "code": "3540B3091551C1CB6EAE593C92EB0DDE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-12",
+   "mandante": "Americano",
+   "placar": "1-4",
+   "visitante": "Flamengo",
+   "code": "64828AA1B9D1042CDB94307761AE14D6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-12",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "America",
+   "code": "537D4AB8B64665733863E56711F4171D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-12",
+   "mandante": "Volta Redonda",
+   "placar": "1-3",
+   "visitante": "Vasco da Gama",
+   "code": "27A715CB695128FAD3B57DA089860D56",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-13",
+   "mandante": "Campo Grande",
+   "placar": "1-0",
+   "visitante": "Serrano",
+   "code": "A26E22716ABD0E2E9D3C99B076D43F74",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-15",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Fluminense",
+   "code": "8DB295AE040BFA1754E8754046D1CBD6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-16",
+   "mandante": "Bangu",
+   "placar": "0-1",
+   "visitante": "Americano",
+   "code": "FAA81BC88A4E9095968DD843CB92F33B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-16",
+   "mandante": "Campo Grande",
+   "placar": "1-1",
+   "visitante": "America",
+   "code": "7629F200043ABDAD009C778F40A4F1CB",
+   "nota": "[Jogo encerrado aos 85 quando estava 1-1 por falta de jogadores do América. O TJD deu os pontos para o Campo Grande] [Campo Grande ganhou os pontos da partida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-16",
+   "mandante": "Volta Redonda",
+   "placar": "2-0",
+   "visitante": "Serrano",
+   "code": "0195630929E4A6539EE8010AF6901007",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-16",
+   "mandante": "Flamengo",
+   "placar": "2-0",
+   "visitante": "Vasco da Gama",
+   "code": "8054455C34AE8F89CCB77ECEB377AA9A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-19",
+   "mandante": "Campo Grande",
+   "placar": "1-0",
+   "visitante": "Fluminense",
+   "code": "200F47E9EECF6BF731677B81C4F5DFDF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-19",
+   "mandante": "Bangu",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "A863BEA991BC94B58DCC0119077F9343",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-19",
+   "mandante": "Serrano",
+   "placar": "1-0",
+   "visitante": "Flamengo",
+   "code": "E6DA50B1D78D9D95D4552F15A48134DB",
+   "nota": "[Anapolina]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-19",
+   "mandante": "Vasco da Gama",
+   "placar": "3-1",
+   "visitante": "America",
+   "code": "D289DF5C2A5AC9C72D27DB750239CB78",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-20",
+   "mandante": "Volta Redonda",
+   "placar": "3-1",
+   "visitante": "Americano",
+   "code": "7982FB68E5B8DC6908B70DC04E19AEFA",
+   "nota": "[Adiado do dia 19/11 devido ao mau tempo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-22",
+   "mandante": "Flamengo",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "code": "7F939D67CE6F8DC2CECC0AF7116B1487",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-23",
+   "mandante": "Bangu",
+   "placar": "1-0",
+   "visitante": "Campo Grande",
+   "code": "A2846F4EE80382D4E1C5A4C116874AD6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-23",
+   "mandante": "Volta Redonda",
+   "placar": "0-1",
+   "visitante": "America",
+   "code": "7BDAB72A24314A9BE5E4B78A576C6F84",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-23",
+   "mandante": "Americano",
+   "placar": "1-1",
+   "visitante": "Serrano",
+   "code": "F449B36F5521D2C6667D5691F6AC6131",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-23",
+   "mandante": "Fluminense",
+   "placar": "3-3",
+   "visitante": "Vasco da Gama",
+   "code": "8BB905B1F7B780D137CD704C56C7191F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-26",
+   "mandante": "Vasco da Gama",
+   "placar": "2-1",
+   "visitante": "Americano",
+   "code": "113D92B4676CFAD1838C4A9291E12C90",
+   "nota": "[Roberto Dinamite 15, Guina 90 | Sousa 78]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-26",
+   "mandante": "America",
+   "placar": "2-1",
+   "visitante": "Fluminense",
+   "code": "BF12E3500E4FC606BDDEE417D6EC159D",
+   "nota": "[Luisinho 15, Wallace 26 | Cléber 86]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1980-11-27",
+   "mandante": "Flamengo",
+   "placar": "4-3",
+   "visitante": "Volta Redonda",
+   "code": "E33D14FC58C1565697595F3623BDE721",
+   "nota": "[Nunes (2) 05, 43, Júnior 64, Leandro 78 | Amauri (2) 77, 89, Marreta 90] [Mesmo com o mando de campo, o Flamengo jogou em Volta Redonda. Já não poderia ser mais campeão do 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1980-11-30",
+   "mandante": "Fluminense",
+   "placar": "1-0",
+   "visitante": "Vasco da Gama",
+   "code": "F8D117EC40CC3746BB0F7C94083A4CD0",
+   "nota": "[Edinho 67f]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F789B47ACC68B8A084FDCDDFED4D80A9&lang=pt-br",
+ "temporada_fn": "1980",
+ "campeao_fn": "Fluminense",
+ "vice_fn": "Vasco da Gama",
+ "campeao": "Fluminense"
+}

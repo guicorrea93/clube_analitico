@@ -28,7 +28,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1921 | RSSSF | 8 | 47 (0) | 205 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 8 | 37 (0) | 173 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1923 | RSSSF | 8 | 32 (0) | 158 | 0 | 0 / 3 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1924 | RSSSF | 8 | 24 (0) | 105 | 0 | 0 / 2 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 | Futebol Nacional | 8 | 34 (0) | 148 | 0 | 0 / 0 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1925 | RSSSF | 8 | 36 (0) | 165 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1926 | RSSSF | 7 | 25 (0) | 139 | 0 | 0 / 1 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF | 6 | 23 (0) | 96 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -59,7 +59,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1952 | RSSSF | 10 | 86 (0) | 392 | 0 | 1 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1953 | RSSSF | 10 | 85 (0) | 354 | 0 | 1 / 5 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 107 (0) | 399 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF | 10 | 82 (0) | 325 | 0 | 0 / 0 | Monte Alegre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | Futebol Nacional | 11 | 130 (0) | 518 | 74 | 0 / 0 | Monte Alegre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 13 | 156 (0) | 605 | 0 | 3 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1957 | RSSSF | 11 | 108 (0) | 449 | 0 | 3 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1958 | RSSSF | 11 | 110 (0) | 401 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
@@ -84,7 +84,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1977 | RSSSF | 16 | 205 (0) | 443 | 19 | 4 / 11 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 14 | 123 (0) | 253 | 0 | 6 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 18 | 348 (0) | 706 | 0 | 3 / 14 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 20 | 258 (0) | 545 | 0 | 2 / 3 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | Futebol Nacional | 20 | 390 (0) | 836 | 0 | 0 / 0 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 1 / 4 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 12 | 224 (0) | 378 | 0 | 2 / 9 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -100,7 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1993 | RSSSF | 20 | 281 (0) | 620 | 0 | 7 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 20 | 213 (0) | 505 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 21 | 297 (0) | 734 | 0 | 1 / 2 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 20 | 110 (0) | 283 | 0 | 1 / 15 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | Futebol Nacional | 20 | 192 (0) | 506 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 21 | 236 (0) | 706 | 0 | 4 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 147 (0) | 407 | 0 | 1 / 4 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 85 (0) | 240 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -323,30 +323,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1924
 
-- tabela publicada x jogos — 1º Turno / -: Palestra Itália tabela [7, 5, 2, 0, 23, 11] jogos [7, 5, 2, 0, 23, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Coritiba tabela [7, 5, 1, 1, 31, 10] jogos [9, 5, 2, 2, 30, 13] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Britânia tabela [7, 4, 2, 1, 18, 11] jogos [7, 2, 1, 4, 10, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Água Verde tabela [7, 4, 1, 2, 16, 8] jogos [7, 5, 1, 1, 11, 5] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Athletico-PR tabela [7, 4, 0, 3, 20, 15] jogos [4, 2, 0, 2, 13, 10] — a tabela conta 7 jogos e as fontes trazem 4
-- tabela publicada x jogos — 1º Turno / -: Campo Alegre tabela [7, 1, 1, 5, 10, 23] jogos [7, 1, 1, 5, 9, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Universal-PR tabela [7, 1, 0, 6, 7, 35] jogos [4, 0, 0, 4, 5, 22] — a tabela conta 7 jogos e as fontes trazem 4
-- tabela publicada x jogos — 1º Turno / -: Paraná SC tabela [7, 0, 1, 6, 4, 16] jogos [3, 0, 1, 2, 4, 12] — a tabela conta 7 jogos e as fontes trazem 3
-- tabela publicada x jogos — 2º Turno / -: Palestra Itália tabela [10, 7, 3, 0, 30, 14] jogos [7, 5, 2, 0, 23, 9] — a tabela conta 10 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 6, 2, 2, 37, 14] jogos [9, 5, 2, 2, 30, 13] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 6, 1, 3, 19, 10] jogos [7, 5, 1, 1, 11, 5] — a tabela conta 10 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Britânia tabela [10, 4, 2, 4, 21, 21] jogos [7, 2, 1, 4, 10, 15] — a tabela conta 10 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Athletico-PR tabela [7, 4, 0, 3, 20, 15] jogos [4, 2, 0, 2, 13, 10] — a tabela conta 7 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: Campo Alegre tabela [7, 1, 1, 5, 10, 23] jogos [7, 1, 1, 5, 9, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Universal-PR tabela [7, 1, 0, 6, 7, 35] jogos [4, 0, 0, 4, 5, 22] — a tabela conta 7 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: Paraná SC tabela [7, 0, 1, 6, 4, 16] jogos [3, 0, 1, 2, 4, 12] — a tabela conta 7 jogos e as fontes trazem 3
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Campo Alegre
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Universal
-- Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- Campo Alegre — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Campo Alegre)
+- jogos do Futebol Nacional (34): a página do Futebol Nacional tem 24 dos 31 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Coritiba
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
-- Universal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Universal-PR)
 
 ### 1925
 
@@ -780,32 +759,26 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1955
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caramuru
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
+- jogos do Futebol Nacional (130): a página do Futebol Nacional tem 82 dos 130 jogos do Futebol Nacional (faltam o 3º turno e as finais)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Britânia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Coritiba
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarani
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- Caramuru — clube que o ogol não tem; entra só pela RSSSF
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
-- 41 datas corrigidas (datas_corrigidas.csv; ex.: Água Verde x Caramuru  -> 1955-04-30, Futebol Nacional (jogo sem data na página; BRAPR1-005))
-- 24 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 17 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Coritiba 3-3 Monte Alegre
-- campeão pela lista oficial, Monte Alegre; o 1º pela soma dos jogos da última fase é Coritiba (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia: Ferroviário-PR (Futebol Nacional (Ferroviário) e Wikipédia (Ferroviário); o 2º da tabela é o Coritiba)
+- Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-PR)
 
 ### 1956
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caramuru EC
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarani
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jacarezinho
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- Caramuru EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caramuru)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-PR)
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
@@ -822,7 +795,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
 - Bloco Morgenau — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bloco Morgenau)
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
-- Caramuru — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caramuru)
+- Caramuru — clube que o ogol não tem; entra só pela RSSSF
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Guarani — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarani-PR)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
@@ -2402,41 +2375,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1980
 
-- tabela publicada x jogos — Primeira fase / -: Grêmio Maringá tabela [19, 11, 6, 2, 29, 15] jogos [18, 11, 6, 1, 29, 13] — a tabela conta 19 jogos e as fontes trazem 18
-- tabela publicada x jogos — Primeira fase / -: Operário-PR tabela [19, 6, 5, 8, 25, 30] jogos [19, 6, 5, 8, 25, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Umuarama tabela [19, 3, 7, 9, 12, 26] jogos [19, 3, 7, 9, 11, 26] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Iguaçu tabela [19, 4, 2, 13, 10, 29] jogos [19, 4, 2, 13, 10, 30] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Rio Branco-PR tabela [19, 3, 4, 12, 12, 35] jogos [20, 3, 4, 13, 12, 37] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — Primeira fase / -: Apucarana tabela [19, 2, 3, 14, 15, 36] jogos [19, 2, 3, 14, 16, 36] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Londrina tabela [7, 3, 0, 4, 1, 10] jogos [7, 3, 0, 4, 11, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Pinheiros-PR tabela [14, 6, 6, 2, 15, 10] jogos [39, 14, 17, 8, 41, 29] — a tabela conta 14 jogos e as fontes trazem 39
-- tabela publicada x jogos — Fase final / -: Colorado-PR tabela [14, 7, 2, 5, 12, 8] jogos [39, 20, 9, 10, 44, 25] — a tabela conta 14 jogos e as fontes trazem 39
-- tabela publicada x jogos — Fase final / -: Cascavel tabela [14, 5, 5, 4, 14, 16] jogos [39, 17, 11, 11, 51, 36] — a tabela conta 14 jogos e as fontes trazem 39
-- tabela publicada x jogos — Fase final / -: Londrina tabela [14, 6, 3, 5, 9, 15] jogos [39, 18, 10, 11, 54, 38] — a tabela conta 14 jogos e as fontes trazem 39
-- tabela publicada x jogos — Fase final / -: Coritiba tabela [14, 5, 5, 4, 12, 10] jogos [33, 16, 8, 9, 44, 25] — a tabela conta 14 jogos e as fontes trazem 33
-- tabela publicada x jogos — Fase final / -: Grêmio Maringá tabela [14, 4, 5, 5, 12, 16] jogos [32, 15, 11, 6, 41, 29] — a tabela conta 14 jogos e as fontes trazem 32
-- tabela publicada x jogos — Fase final / -: União Bandeirante tabela [14, 4, 3, 7, 15, 18] jogos [33, 14, 9, 10, 40, 34] — a tabela conta 14 jogos e as fontes trazem 33
-- tabela publicada x jogos — Fase final / -: Toledo FC tabela [14, 2, 5, 7, 10, 16] jogos [33, 11, 11, 11, 31, 29] — a tabela conta 14 jogos e as fontes trazem 33
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Agroceres
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarapuava
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Iguaçu
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Londrina
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paranavaí
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pato Branco
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Umuarama
+- jogos do Futebol Nacional (390): a página do Futebol Nacional tem 258 dos 390 jogos do Futebol Nacional (falta o Torneio Descenso)
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Agroceres
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Coritiba
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guarapuava
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Iguaçu
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Londrina
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paranavaí
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Pato Branco
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio Branco
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Toledo FC
 - Agroceres — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Agroceres)
-- Apucarana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Apucarana)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Guarapuava — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarapuava)
 - Iguaçu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Iguaçu)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
-- Pato Branco — clube que o ogol não tem; entra só pela RSSSF
+- Pato Branco — clube que o ogol não tem; entra só pelo Futebol Nacional
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
-- Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- Toledo FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Toledo)
 - vencedor da final pelos jogos (Cascavel) diferente do campeão oficial (Colorado-PR); fica o oficial
 
 ### 1981
@@ -2958,92 +2915,31 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1996
 
-- tabela publicada x jogos — Primeira fase / Chave A: Londrina tabela [4, 2, 2, 0, 5, 3] jogos [1, 0, 1, 0, 1, 1] — a tabela conta 4 jogos e as fontes trazem 1
-- tabela publicada x jogos — Primeira fase / Chave A: Francisco Beltrão tabela [4, 2, 0, 2, 3, 4] jogos [2, 1, 0, 1, 1, 2] — a tabela conta 4 jogos e as fontes trazem 2
-- tabela publicada x jogos — Primeira fase / Chave A: Rio Branco-PR tabela [4, 1, 1, 2, 3, 4] jogos [2, 0, 1, 1, 0, 1] — a tabela conta 4 jogos e as fontes trazem 2
-- tabela publicada x jogos — Primeira fase / Chave A: Matsubara tabela [4, 0, 1, 3, 3, 6] jogos [1, 0, 0, 1, 0, 1] — a tabela conta 4 jogos e as fontes trazem 1
-- tabela publicada x jogos — Primeira fase / Chave B: Coritiba tabela [4, 2, 1, 1, 3, 2] jogos [3, 1, 1, 1, 1, 2] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — Primeira fase / Chave B: Batel tabela [4, 1, 0, 3, 2, 5] jogos [3, 1, 0, 2, 2, 3] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — Primeira fase / Chave C: Paranavaí tabela [4, 4, 0, 0, 10, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Maringá FC 1995 tabela [4, 2, 1, 1, 5, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Ponta Grossa tabela [4, 1, 2, 1, 4, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Grêmio Maringá tabela [4, 1, 0, 3, 6, 6] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Foz do Iguaçu tabela [4, 0, 1, 3, 2, 11] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave A: Londrina tabela [5, 3, 1, 1, 7, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave A: Francisco Beltrão tabela [5, 2, 1, 2, 5, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave A: Matsubara tabela [5, 2, 1, 2, 12, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave A: Paraná tabela [5, 1, 2, 2, 8, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave A: Rio Branco-PR tabela [5, 1, 0, 4, 3, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave B: Coritiba tabela [5, 5, 0, 0, 20, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave B: Athletico-PR tabela [5, 3, 2, 0, 7, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave B: União Bandeirante tabela [5, 2, 2, 1, 7, 6] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave B: Batel tabela [5, 1, 1, 3, 6, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave B: Toledo FC tabela [5, 0, 0, 5, 4, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Maringá FC 1995 tabela [5, 3, 2, 0, 9, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Grêmio Maringá tabela [5, 3, 2, 0, 8, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Ponta Grossa tabela [5, 3, 0, 2, 11, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Paranavaí tabela [5, 1, 2, 2, 6, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave C: Foz do Iguaçu tabela [5, 1, 1, 3, 6, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave D: Apucarana tabela [5, 2, 2, 1, 9, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave D: Cascavel tabela [5, 2, 2, 1, 6, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave D: Jandaia tabela [5, 1, 3, 1, 4, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave D: Arapongas tabela [5, 1, 0, 4, 5, 11] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Primeira fase / Chave D: Coronel Vivida tabela [5, 1, 0, 4, 5, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave E: Athletico-PR tabela [7, 5, 1, 1, 18, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave E: Ponta Grossa tabela [7, 3, 1, 3, 8, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave E: Apucarana tabela [7, 1, 2, 4, 8, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave E: Jandaia tabela [7, 1, 2, 4, 5, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave F: Coritiba tabela [7, 7, 0, 0, 24, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave F: Rio Branco-PR tabela [7, 2, 2, 3, 9, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave F: Londrina tabela [7, 2, 1, 4, 7, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave F: Grêmio Maringá tabela [7, 1, 2, 4, 5, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave G: União Bandeirante tabela [7, 6, 0, 1, 10, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave G: Maringá FC 1995 tabela [7, 2, 4, 1, 12, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave G: Francisco Beltrão tabela [7, 2, 1, 4, 8, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave G: Batel tabela [7, 0, 3, 4, 5, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase / Chave H: Paranavaí tabela [7, 2, 4, 1, 7, 6] jogos [5, 1, 3, 1, 3, 3] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — Segunda fase / Chave H: Paraná tabela [7, 3, 2, 2, 7, 5] jogos [2, 1, 0, 1, 3, 2] — a tabela conta 7 jogos e as fontes trazem 2
-- tabela publicada x jogos — Segunda fase / Chave H: Matsubara tabela [7, 1, 3, 3, 11, 14] jogos [5, 1, 3, 1, 10, 11] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — Terceira fase / Série I: Paraná tabela [7, 6, 1, 0, 17, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Terceira fase / Série I: Coritiba tabela [7, 3, 4, 0, 11, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Terceira fase / Série I: Ponta Grossa tabela [7, 1, 3, 3, 6, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Terceira fase / Série I: Maringá FC 1995 tabela [7, 1, 1, 5, 3, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Terceira fase / Série J: Athletico-PR tabela [7, 4, 2, 1, 14, 9] jogos [3, 2, 1, 0, 7, 5] — a tabela conta 7 jogos e as fontes trazem 3
-- tabela publicada x jogos — Terceira fase / Série J: União Bandeirante tabela [7, 2, 2, 3, 10, 12] jogos [6, 2, 2, 2, 9, 10] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Terceira fase / Série J: Rio Branco-PR tabela [7, 0, 5, 2, 8, 13] jogos [6, 0, 5, 1, 7, 9] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase final / -: Coritiba tabela [3, 2, 1, 0, 7, 1] jogos [13, 9, 3, 1, 29, 11] — a tabela conta 3 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Athletico-PR tabela [3, 1, 2, 0, 3, 2] jogos [11, 6, 4, 1, 22, 10] — a tabela conta 3 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: Paraná tabela [3, 1, 1, 1, 5, 6] jogos [11, 6, 4, 1, 16, 6] — a tabela conta 3 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: União Bandeirante tabela [3, 0, 0, 3, 3, 9] jogos [17, 7, 4, 6, 21, 22] — a tabela conta 3 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Paraná tabela [3, 2, 1, 0, 6, 0] jogos [11, 6, 4, 1, 16, 6] — a tabela conta 3 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: Coritiba tabela [3, 2, 0, 1, 6, 5] jogos [13, 9, 3, 1, 29, 11] — a tabela conta 3 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Athletico-PR tabela [3, 1, 1, 1, 3, 2] jogos [11, 6, 4, 1, 22, 10] — a tabela conta 3 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: União Bandeirante tabela [3, 0, 0, 3, 1, 9] jogos [17, 7, 4, 6, 21, 22] — a tabela conta 3 jogos e as fontes trazem 17
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Arapongas
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coronel Vivida
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Francisco Beltrão
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jandaia
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Londrina
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paranavaí
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paraná
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ponta Grossa
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
-- Apucarana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Apucarana)
-- Arapongas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Arapongas)
+- jogos do Futebol Nacional (192): a página do Futebol Nacional tem 110 dos 192 jogos do Futebol Nacional
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): AA Arapongas
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Coritiba
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Foz do Iguaçu EC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Francisco Beltrão
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Jandaia
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Londrina
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Maringá FC
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paranavaí
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Paraná
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Ponta Grossa
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Rio Branco
+- nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Toledo EC
+- AA Arapongas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Arapongas)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
-- Coronel Vivida — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coronel Vivida)
+- Foz do Iguaçu EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Foz do Iguaçu)
 - Francisco Beltrão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Francisco Beltrão)
 - Jandaia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jandaia)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
+- Maringá FC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Maringá)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
-- 95 datas corrigidas (datas_corrigidas.csv; ex.: Paraná x Francisco Beltrão  -> 1996-02-04, Futebol Nacional (jogo sem data na página; BRAPR1-005))
-- 15 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- vencedor da final pelos jogos (Coritiba) diferente do campeão oficial (Paraná); fica o oficial
+- Toledo EC — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Toledo)
 
 ### 1997
 
