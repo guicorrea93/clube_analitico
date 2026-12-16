@@ -1,0 +1,114 @@
+{'sw': 2276, 'casados': 2254, 'placar_igual': 2250, 'data_igual': 2213, 'data_longe': 11, 'data_dif': 41, 'mando_inv': 4, 'placar_dif': 3, 'pacote_sem_placar': 1, 'sem_par': 11}
+   2006 {'sw': 112, 'casados': 111, 'placar_igual': 111, 'data_igual': 111}
+   2007 {'sw': 109, 'casados': 109, 'placar_igual': 109, 'data_igual': 99}
+   2008 {'sw': 112, 'casados': 112, 'placar_igual': 112, 'data_igual': 111}
+   2009 {'sw': 112, 'casados': 112, 'placar_igual': 112, 'data_igual': 99}
+   2010 {'sw': 108, 'casados': 108, 'placar_igual': 108, 'data_igual': 103}
+   2011 {'sw': 107, 'casados': 107, 'placar_igual': 107, 'data_igual': 105}
+   2012 {'sw': 112, 'casados': 112, 'placar_igual': 111, 'data_igual': 111}
+   2013 {'sw': 110, 'casados': 110, 'placar_igual': 110, 'data_igual': 110}
+   2014 {'sw': 109, 'casados': 109, 'placar_igual': 109, 'data_igual': 108}
+   2015 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 106}
+   2016 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 102}
+   2017 {'sw': 105, 'casados': 95, 'placar_igual': 94, 'data_igual': 92}
+   2018 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 104}
+   2019/20 {'sw': 109, 'casados': 109, 'placar_igual': 109, 'data_igual': 109}
+   2019 {'sw': 109, 'casados': 109, 'data_igual': 108, 'placar_igual': 107}
+   2020/21 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 106}
+   2021/22 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 106}
+   2022/23 {'sw': 110, 'casados': 110, 'placar_igual': 110, 'data_igual': 110}
+   2023/24 {'sw': 110, 'casados': 110, 'placar_igual': 110, 'data_igual': 110}
+   2024/25 {'sw': 108, 'casados': 108, 'placar_igual': 108, 'data_igual': 108}
+   2025/26 {'sw': 106, 'casados': 95, 'placar_igual': 95, 'data_igual': 95}
+('2006', 'DATA LONGE (>4 d)') 1
+('2007', 'DATA') 10
+('2008', 'DATA') 1
+('2008', 'MANDO INVERTIDO') 1
+('2009', 'DATA') 13
+('2010', 'DATA') 5
+('2011', 'DATA') 2
+('2012', 'DATA') 1
+('2012', 'PLACAR') 1
+('2014', 'DATA') 1
+('2014', 'MANDO INVERTIDO') 1
+('2016', 'DATA') 3
+('2017', 'DATA') 3
+('2017', 'DATA LONGE (>4 d)') 10
+('2017', 'PACOTE SEM PLACAR') 1
+('2018', 'DATA') 1
+('2019', 'DATA') 1
+('2019', 'MANDO INVERTIDO') 1
+('2019', 'PLACAR') 2
+('2020/21', 'MANDO INVERTIDO') 1
+('2025/26', 'SEM PAR NO PACOTE') 11
+2006 | DATA LONGE (>4 d) | 2006-07-20 | Power Dynamos | Red Arrows | (2, 1) |  | pacote: [('2006-03-25', 'Red Arrows', '3', '4'), ('2006-08-20', 'Power Dynamos', '2', '1')]
+2007 | DATA | 2007-10-14 | Nchanga Rangers | National Assembly | (2, 1) |  | pacote 2007-10-13 (RSSSF)
+2007 | DATA | 2007-10-14 | Red Arrows | Nakambala Leopards | (5, 0) |  | pacote 2007-10-13 (RSSSF)
+2007 | DATA | 2007-10-14 | Zamtel | Roan United | (2, 1) |  | pacote 2007-10-13 (RSSSF)
+2007 | DATA | 2007-10-14 | Zanaco | Young Arrows | (3, 2) |  | pacote 2007-10-13 (RSSSF)
+2007 | DATA | 2007-10-06 | Zesco United | Zamtel | (2, 0) |  | pacote 2007-10-07 (RSSSF)
+2007 | DATA | 2007-09-05 | Forest Rangers | City of Lusaka | (0, 0) |  | pacote 2007-09-02 (RSSSF)
+2007 | DATA | 2007-09-05 | National Assembly | Nakambala Leopards | (1, 1) |  | pacote 2007-09-02 (RSSSF)
+2007 | DATA | 2007-09-05 | Nchanga Rangers | Young Arrows | (1, 2) |  | pacote 2007-09-02 (RSSSF)
+2007 | DATA | 2007-09-05 | Red Arrows | Konkola Blades | (0, 0) |  | pacote 2007-09-02 (RSSSF)
+2007 | DATA | 2007-09-05 | Zamtel | Green Buffaloes | (0, 0) |  | pacote 2007-09-02 (RSSSF)
+2008 | MANDO INVERTIDO | 2008-10-25 | Konkola Blades | Power Dynamos | (1, 0) |  | pacote 2008-10-25 Power Dynamos 0-1 Konkola Blades  RSSSF
+2008 | DATA | 2008-09-13 | Lusaka Dynamos | Kabwe Warriors | (0, 1) |  | pacote 2008-09-14 (RSSSF)
+2009 | DATA | 2009-11-15 | Chambishi | Nakambala Leopards | (1, 0) |  | pacote 2009-11-14 (RSSSF)
+2009 | DATA | 2009-11-15 | City of Lusaka | Red Arrows | (0, 1) |  | pacote 2009-11-14 (RSSSF)
+2009 | DATA | 2009-11-15 | Lusaka Dynamos | Konkola Blades | (2, 2) |  | pacote 2009-11-14 (RSSSF)
+2009 | DATA | 2009-11-15 | Young Arrows | Green Buffaloes | (0, 2) |  | pacote 2009-11-14 (RSSSF)
+2009 | DATA | 2009-11-15 | Zesco United | Zanaco | (0, 1) |  | pacote 2009-11-14 (RSSSF)
+2009 | DATA | 2009-10-18 | Chambishi | Red Arrows | (1, 1) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | City of Lusaka | Forest Rangers | (3, 3) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | Kabwe Warriors | Green Buffaloes | (0, 1) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | Lusaka Dynamos | Zamtel | (3, 0) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | Nakambala Leopards | Zanaco | (1, 1) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | Power Dynamos | Konkola Blades | (0, 0) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | Young Arrows | Choma Eagles | (0, 1) |  | pacote 2009-10-17 (RSSSF)
+2009 | DATA | 2009-10-18 | Zesco United | Roan United | (2, 1) |  | pacote 2009-10-17 (RSSSF)
+2010 | DATA | 2010-10-25 | Nchanga Rangers | Green Buffaloes | (1, 2) | Round 29 | pacote 2010-10-23 (RSSSF)
+2010 | DATA | 2010-10-02 | Forest Rangers | Power Dynamos | (1, 1) | Round 24 | pacote 2010-10-03 (RSSSF)
+2010 | DATA | 2010-10-02 | Roan United | Choma Eagles | (1, 0) | Round 24 | pacote 2010-10-03 (RSSSF)
+2010 | DATA | 2010-08-19 | City of Lusaka | Zesco United | (1, 0) | Round 18 | pacote 2010-08-18 (RSSSF)
+2010 | DATA | 2010-08-19 | Red Arrows | Nkwazi | (0, 0) | Round 19 | pacote 2010-08-18 (RSSSF)
+2011 | DATA | 2011-11-05 | Nkwazi | Red Arrows | (1, 3) | Round 29 | pacote 2011-11-06 (RSSSF)
+2011 | DATA | 2011-10-02 | Kabwe Warriors | Lime Hotspurs | (0, 0) | Round 25 | pacote 2011-10-01 (RSSSF)
+2012 | PLACAR | 2012-10-06 | Roan United | Power Dynamos | (3, 0) | Round 26 | pacote 2012-10-06 Roan United 0-3 Power Dynamos awd RSSSF decidido fora de campo; awarded 0-3; abandoned at 1-2 in inj
+2012 | DATA | 2012-08-05 | Zanaco | Red Arrows | (0, 1) | Round 19 | pacote 2012-08-04 (RSSSF)
+2014 | DATA | 2014-09-11 | Roan United | Nkana | (1, 2) | Round 19 | pacote 2014-09-10 (RSSSF)
+2014 | MANDO INVERTIDO | 2014-08-02 | Nakambala Leopards | Green Eagles | (0, 0) | Round 18 | pacote 2014-08-02 Green Eagles 0-0 Nakambala Leopards  RSSSF
+2016 | DATA | 2016-10-02 | Lumwana Radiants | Lusaka Dynamos | (1, 0) | Round 28 | pacote 2016-10-01 (RSSSF)
+2016 | DATA | 2016-09-30 | Nkwazi | Mufulira Blackpool | (0, 0) | Round 28 | pacote 2016-10-01 (RSSSF)
+2016 | DATA | 2016-09-30 | Red Arrows | Lusaka Tigers | (2, 0) | Round 28 | pacote 2016-10-01 (RSSSF)
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Green Buffaloes | Green Eagles | (0, 1) | Round 38 | pacote: [('2017-07-26', 'Green Eagles', '0', '2'), ('', 'Green Buffaloes', '0', '1')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Kabwe Warriors | Power Dynamos | (2, 2) | Round 38 | pacote: [('2017-07-26', 'Power Dynamos', '2', '1'), ('', 'Kabwe Warriors', '2', '2')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Lumwana Radiants | Buildcon | (1, 2) | Round 38 | pacote: [('2017-07-26', 'Buildcon', '0', '2'), ('', 'Lumwana Radiants', '1', '2')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Lusaka Dynamos | NAPSA Stars | (5, 2) | Round 38 | pacote: [('2017-07-26', 'NAPSA Stars', '1', '1'), ('', 'Lusaka Dynamos', '5', '2')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Nchanga Rangers | Nakambala Leopards | (2, 3) | Round 38 | pacote: [('2017-07-26', 'Nakambala Leopards', '1', '0'), ('', 'Nchanga Rangers', '2', '3')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Nkana | Konkola Blades | (4, 0) | Round 38 | pacote: [('2017-07-26', 'Konkola Blades', '0', '1'), ('', 'Nkana', '4', '0')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Zanaco | Forest Rangers | (2, 0) | Round 38 | pacote: [('2017-07-26', 'Forest Rangers', '0', '1'), ('', 'Zanaco', '2', '0')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Zesco United | Mufulira Wanderers | (4, 2) | Round 38 | pacote: [('2017-07-26', 'Mufulira Wanderers', '1', '2'), ('', 'Zesco United', '4', '2')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | City of Lusaka | Red Arrows | (1, 2) | Round 38 | pacote: [('2017-07-26', 'Red Arrows', '3', '0'), ('', 'City of Lusaka', '1', '2')]
+2017 | DATA LONGE (>4 d) | 2017-12-02 | Real Nakonde | Nkwazi | (2, 0) | Round 38 | pacote: [('2017-07-26', 'Nkwazi', '3', '0'), ('', 'Real Nakonde', '2', '0')]
+2017 | DATA | 2017-11-18 | Mufulira Wanderers | Nakambala Leopards | (3, 1) | Round 35 | pacote 2017-11-19 (RSSSF)
+2017 | PACOTE SEM PLACAR | 2017-11-15 | Nakambala Leopards | Green Eagles | (1, 0) | Round 34 | pacote 2017-11-15 abd abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 35' due to storm RSSSF
+2017 | DATA | 2017-11-12 | Lumwana Radiants | Kabwe Warriors | (2, 1) | Round 34 | pacote 2017-11-13 (RSSSF)
+2017 | DATA | 2017-10-28 | Zesco United | City of Lusaka | (4, 1) | Round 26 | pacote 2017-10-29 (RSSSF)
+2018 | DATA | 2018-09-05 | Zesco United | New Monze Swallows | (2, 0) | Round 29 | pacote 2018-09-06 (RSSSF)
+2019 | MANDO INVERTIDO | 2019-06-29 | Green Eagles | Zesco United | (0, 1) | Final | pacote 2019-06-29 Zesco United 0-0 Green Eagles  RSSSF
+2019 | PLACAR | 2019-06-29 | Green Eagles | Zesco United | (0, 1) | Final | pacote 2019-06-29 Zesco United 0-0 Green Eagles  RSSSF 3-1 pen (no extra time)
+2019 | DATA | 2019-04-14 | Lumwana Radiants | Buildcon | (0, 1) | Round 12 | pacote 2019-04-13 (RSSSF)
+2019 | PLACAR | 2019-04-06 | Green Buffaloes | Prison Leopards | (1, 0) | Round 11 | pacote 2019-04-06 Green Buffaloes 3-0 Prison Leopards awd RSSSF decidido fora de campo; awarded 3-0; originally 1-0, Prison 
+2020/21 | MANDO INVERTIDO | 2021-06-27 | Zesco United | Buildcon | (7, 2) | Round 34 | pacote 2021-06-27 Buildcon 2-7 Zesco United  RSSSF
+2025/26 | SEM PAR NO PACOTE | 2026-05-24 | Prison Leopards | Nkwazi | (1, 0) | Round 34 | 
+2025/26 | SEM PAR NO PACOTE | 2026-05-17 | Prison Leopards | Green Buffaloes | (1, 0) | Round 33 | 
+2025/26 | SEM PAR NO PACOTE | 2026-05-13 | Kansanshi Dynamos | Prison Leopards | (1, 0) | Round 32 | 
+2025/26 | SEM PAR NO PACOTE | 2026-05-02 | Prison Leopards | FC MUZA | (0, 2) | Round 31 | 
+2025/26 | SEM PAR NO PACOTE | 2026-04-29 | Zesco United | Prison Leopards | (1, 1) | Round 30 | 
+2025/26 | SEM PAR NO PACOTE | 2026-04-16 | Prison Leopards | Nchanga Rangers | (1, 0) | Round 29 | 
+2025/26 | SEM PAR NO PACOTE | 2026-04-11 | NAPSA Stars | Prison Leopards | (1, 0) | Round 28 | 
+2025/26 | SEM PAR NO PACOTE | 2026-04-01 | Prison Leopards | Mines United | (3, 0) | Round 27 | 
+2025/26 | SEM PAR NO PACOTE | 2026-03-20 | Power Dynamos | Prison Leopards | (1, 1) | Round 26 | 
+2025/26 | SEM PAR NO PACOTE | 2026-03-14 | Prison Leopards | Red Arrows | (0, 0) | Round 25 | 
+2025/26 | SEM PAR NO PACOTE | 2026-03-11 | Mufulira Wanderers | Prison Leopards | (1, 0) | Round 24 | 

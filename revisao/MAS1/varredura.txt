@@ -1,0 +1,141 @@
+mas-1	1982	fase sem jogos	Liga
+mas-1	1982	na classificação sem jogar	Kuala Lumpur City, Penang, Selangor
+mas-1	1983	fase sem jogos	Liga
+mas-1	1983	na classificação sem jogar	ATM, Brunei FA, Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Melaka United, Negeri Sembilan, Penang, Perak, Perlis, Sabah, Sarawak, Selangor, Sri Pahang, Terengganu
+mas-1	1984	fase sem jogos	Liga
+mas-1	1984	na classificação sem jogar	ATM, Brunei FA, Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Melaka United, Negeri Sembilan, Penang, Perak, Perlis, Sabah, Sarawak, Selangor, Sri Pahang, Terengganu
+mas-1	1985	fase sem jogos	Liga
+mas-1	1985	na classificação sem jogar	ATM, Brunei FA, Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Negeri Sembilan, Penang, Perak, Perlis, Sabah, Sarawak, Selangor, Singapore FA, Sri Pahang, Terengganu
+mas-1	1986	fase sem jogos	Liga
+mas-1	1986	na classificação sem jogar	ATM, Brunei FA, Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Melaka United, Negeri Sembilan, Penang, Perak, Perlis, Sarawak, Selangor, Singapore FA, Sri Pahang, Terengganu
+mas-1	1987	fase sem jogos	Liga
+mas-1	1987	na classificação sem jogar	ATM, Brunei FA, Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Melaka United, Negeri Sembilan, Penang, Perak, Perlis, Sabah, Sarawak, Selangor, Singapore FA, Sri Pahang, Terengganu
+mas-1	1988	fase sem jogos	Liga
+mas-1	1988	na classificação sem jogar	Brunei FA, Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Melaka United, Negeri Sembilan, Penang, Perak, Perlis, Royal Malaysian Air Force, Sabah, Sarawak, Selangor, Singapore FA, Sri Pahang, Terengganu
+mas-1	1990	fase sem jogos	Liga
+mas-1	1990	na classificação sem jogar	Johor FA, Kedah Darul Aman, Kuala Lumpur City, Perak, Perlis, Sabah, Sarawak, Selangor, Singapore FA, Sri Pahang
+mas-1	1990	pontos fora de ordem	4º Kuala Lumpur City 26 < 5º Johor FA 27
+mas-1	1991	fase sem jogos	Liga
+mas-1	1991	na classificação sem jogar	Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Perak, Sabah, Selangor, Singapore FA, Sri Pahang, Terengganu
+mas-1	1992	fase sem jogos	Liga
+mas-1	1992	na classificação sem jogar	Johor FA, Kuala Lumpur City, Negeri Sembilan, Perak, Sabah, Sarawak, Selangor, Singapore FA, Sri Pahang, Terengganu
+mas-1	1993	fase sem jogos	Liga
+mas-1	1993	na classificação sem jogar	Johor FA, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Negeri Sembilan, Penang, Perak, Sarawak, Sri Pahang, Terengganu
+mas-1	1995	na classificação sem jogar	Kuala Lumpur City
+mas-1	1995	pontos fora de ordem	4º Kedah Darul Aman 12 < 5º Sabah 13
+mas-1	1995	pontos fora de ordem	12º Kuala Lumpur City 6 < 13º Melaka United 7
+mas-1	1997	mesmo mando repetido na fase	Liga: Brunei FA x Kelantan (2x)
+mas-1	1997	mesmo mando repetido na fase	Liga: Selangor x Perak (2x)
+mas-1	1998	mesmo mando repetido na fase	Liga: Brunei FA x Olympic 2000 (2x)
+mas-1	1998	mesmo mando repetido na fase	Liga: Brunei FA x Negeri Sembilan (2x)
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Sri Pahang: 9*2+5*1+4*0+ = 23, pontos 34
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Penang: 6*2+8*1+4*0+ = 20, pontos 31
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Negeri Sembilan: 7*2+6*1+5*0+ = 20, pontos 29
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Sabah: 6*2+7*1+5*0+ = 19, pontos 29
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Kuala Lumpur City: 7*2+5*1+6*0+ = 19, pontos 28
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Sarawak: 4*2+9*1+5*0+ = 17, pontos 27
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Brunei FA: 8*2+1*1+9*0+ = 17, pontos 25
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Terengganu: 4*2+7*1+7*0+ = 15, pontos 23
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Perak: 6*2+4*1+8*0+ = 16, pontos 23
+mas-1	1999	pontos != V*pv+E*pe+D*pd+ajuste	Kedah Darul Aman: 3*2+8*1+7*0+ = 14, pontos 21
+mas-1	2004	mesmo mando repetido na fase	Liga: Perak x Sri Pahang (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Perlis x Penang (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Kedah Darul Aman x Public Bank (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sabah x Sarawak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sri Pahang x Sabah (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Public Bank x Perak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Penang x Kedah Darul Aman (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sarawak x Perlis (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Perak x Penang (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sri Pahang x Public Bank (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Kedah Darul Aman x Sarawak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sabah x Perlis (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Perak x Perlis (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sri Pahang x Sarawak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Public Bank x Penang (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sabah x Kedah Darul Aman (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Penang x Sabah (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sarawak x Public Bank (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Perlis x Sri Pahang (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Perak x Sabah (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sri Pahang x Kedah Darul Aman (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Public Bank x Perlis (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Penang x Sarawak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Kedah Darul Aman x Perak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Public Bank x Sabah (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Penang x Sri Pahang (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Sarawak x Perak (2x)
+mas-1	2004	mesmo mando repetido na fase	Liga: Perlis x Kedah Darul Aman (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Melaka Telekom x Public Bank (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perak x Perlis (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Selangor MPPJ x Sri Pahang (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sabah x Penang (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Public Bank x Perak (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sri Pahang x Sabah (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perlis x Selangor MPPJ (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Penang x Melaka Telekom (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perak x Melaka Telekom (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Selangor MPPJ x Public Bank (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sabah x Perlis (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sri Pahang x Penang (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Public Bank x Sabah (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Melaka Telekom x Selangor MPPJ (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perlis x Sri Pahang (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Penang x Perak (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Selangor MPPJ x Perak (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sabah x Melaka Telekom (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sri Pahang x Public Bank (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perlis x Penang (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Melaka Telekom x Sri Pahang (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perak x Sabah (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Penang x Selangor MPPJ (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Public Bank x Perlis (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sabah x Selangor MPPJ (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Perlis x Melaka Telekom (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Penang x Public Bank (2x)
+mas-1	2005	mesmo mando repetido na fase	Liga: Sri Pahang x Perak (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Penang x Selangor MPPJ (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Selangor x Perak (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Negeri Sembilan x Sri Pahang (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perlis x Melaka Telekom (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Melaka Telekom x Penang (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Selangor MPPJ x Negeri Sembilan (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Sri Pahang x Selangor (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perak x Perlis (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Selangor x Selangor MPPJ (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Negeri Sembilan x Penang (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perak x Melaka Telekom (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Melaka Telekom x Negeri Sembilan (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Penang x Selangor (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Selangor MPPJ x Perlis (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Sri Pahang x Perak (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perak x Selangor MPPJ (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perlis x Penang (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Selangor x Negeri Sembilan (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Sri Pahang x Melaka Telekom (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Melaka Telekom x Selangor (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Negeri Sembilan x Perlis (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Penang x Perak (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Selangor MPPJ x Sri Pahang (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Melaka Telekom x Selangor MPPJ (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Sri Pahang x Penang (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perak x Negeri Sembilan (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perlis x Selangor (2x)
+mas-1	2005/06	mesmo mando repetido na fase	Liga: Perlis x Sri Pahang (2x)
+mas-1	2011	fase sem jogos	Liga
+mas-1	2011	na classificação sem jogar	Felda United, Harimau Muda A, Johor Darul Ta'zim, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Negeri Sembilan, Perak, Perlis, Sabah, Selangor, Sri Pahang, T-Team, Terengganu
+mas-1	2012	fase sem jogos	Liga
+mas-1	2012	na classificação sem jogar	Felda United, Johor Darul Ta'zim, Kedah Darul Aman, Kelantan, Kuala Lumpur City, Lions XII, Negeri Sembilan, PKNS, Perak, Sabah, Sarawak, Selangor, T-Team, Terengganu
+mas-1	2013	pontos fora de ordem	7º PKNS 28 < 8º Perak 29
+mas-1	1997	autor suspeito	1997-0173 'Abd Rahman'
+mas-1	2003	autor suspeito	2003-0043 'Azmil Azali og'
+mas-1	2003	autor suspeito	2003-0092 'Nazrul Erwan Makmor og'
+mas-1	2003	autor suspeito	2003-0107 'Reithuddin Emran og'
+mas-1	2003	autor suspeito	2003-0127 'Cristiano da Silva og'
+mas-1	2003	autor suspeito	2003-0138 'Shahrul Ezrain Shamsuddin og'
+mas-1	2004	autor suspeito	2004-0053 'Jonathan Bass og'
+mas-1	2004	autor suspeito	2004-0055 'Bobby Chua og'
+mas-1	2004	autor suspeito	2004-0055 'Reithuddin Emran og'
+mas-1	2004	autor suspeito	2004-0060 'V.Thirumurugan og'
+mas-1	2005	autor suspeito	2005-0080 'Chee Wan Hoe og'
+mas-1	2005	autor suspeito	2005-0081 'Leosmar Nascimento og'

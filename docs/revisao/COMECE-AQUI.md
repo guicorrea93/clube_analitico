@@ -19,7 +19,7 @@ Leia antes: `docs/COMECE-AQUI.md` (projeto) e `docs/agente-revisao-COMECE-AQUI.m
 | 5ª (etapa 2) | 10/12 | Mesma reconferência para CONCACAF e África | RC5 (achados novos RC5-055 a 087) |
 | 5ª (etapa 3) | 11/12 | Agente 1 (140 ids) e conferência do banco e do site: pacote x banco x painel, varreduras, telas dos altos | RC5 (achados novos RC5-088 a 106) |
 | 6ª (reconf.) | 15/12 | Consertos do recado de 10/12: CONCACAF e Ásia (as outras quando pedirem) | RC6 (novos seguem RC5-107 a 120) |
-| 6ª (reconf.) | 16/12 | África, Europa e América do Sul; 1ªs revisões da civ-1, cro-1 e dom-1 | RC6 (RC5-121 a 137); CIV1, CRO1, DOM1, LBY1, THA1, SWE1 |
+| 6ª (reconf.) | 16/12 | África, Europa e América do Sul; 1ªs revisões da civ-1, cro-1 e dom-1 | RC6 (RC5-121 a 137); CIV1, CRO1, DOM1, LBY1, THA1, SWE1, MAS1, GUY1, CGO1, ZAM1 |
 | 5ª | 10/12 | Revisão nova: 2ª divisão paraguaia e Húngaro | PAR2, HUN1 |
 
 A 5ª rodada (10/12) reconferiu 445 ids de 5 coletas no pacote (o banco estava incompleto e o site antigo): 333
@@ -97,9 +97,9 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (16/12/2026)
 
-- 1608 achados: 330 abertos (24 altos, 143 médios, 163 baixos), 1125 corrigidos, 153 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 76, Brasil 70, CONCACAF 33, África 54, Europa 48,
-  América do Sul 26, Oceania 5, Ásia 18.
+- 1715 achados: 423 abertos (35 altos, 185 médios, 203 baixos), 1125 corrigidos, 167 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 81, Brasil 70, CONCACAF 46, África 108, Europa 48,
+  América do Sul 26, Oceania 5, Ásia 39.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -141,8 +141,8 @@ Números de 03/12 (4ª rodada):
    em 16/12, com as 1ªs revisões da civ-1, cro-1 e dom-1 (recados em
    `recado-rc6-2026-12-15.md`; roteiro: `revisao/RC5/brief-reconf5.md` com regressão contra `773deb0b`; consolidação:
    `python -I revisao/RC6/consolidar.py <SCRATCH> <dd/mm> <grupos>`). Oceania e Brasil já commitaram parte dos consertos:
-   reconferir quando pedirem. 1ª revisão feita: lby-1, tha-1, swe-1 (16/12). Em 1ª revisão: mas-1. Sem commit ainda: cgo-1. Sem revisão: ven-2. Sem revisão: qat-1, asa-1, tga-1, nca-1, nzl-copa,
-   guy-1 (sem commit). Regra do Guilherme (16/12): liga nova só vai ao site depois da 1ª revisão.
+   reconferir quando pedirem. 1ª revisão feita: lby-1, tha-1, swe-1, mas-1, guy-1, cgo-1, zam-1 (16/12). Em 1ª revisão: pur-1. Sem commit ainda:
+   cub-1, gui-1. Sem revisão: ven-2, bra-rn-1. Sem revisão: qat-1, asa-1, tga-1, nca-1, nzl-copa. Regra do Guilherme (16/12): liga nova só vai ao site depois da 1ª revisão.
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

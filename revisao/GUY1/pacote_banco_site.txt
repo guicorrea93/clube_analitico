@@ -1,0 +1,11 @@
+edições: pacote 22 banco 22 | só no pacote: [] | só no banco: []
+jogos: pacote 1036 banco 1036
+  diferentes (pacote -> banco): 0 0
+  grupos no banco que o pacote não tem: {}
+  diferença além do grupo: 0 []
+classificação: pacote 163 banco 163
+gols com autor: pacote 469 banco 469
+painel local x site: difere EDS
+jogos com grupo falso de tabela: site 387 | painel local 0
+  site, por edição: {'2012/13': 87, '2016/17': 30, '2017/18': 90, '2024': 90, '2025': 90}
+diferenças de edição pacote x banco: 0

@@ -161,6 +161,10 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-90 a D-95 (Tailândia e Suécia):** recomendação: D-90 B (Uthai Thani separado do Royal Thai Air Force; 1997 e 1999
   ficam com o Air Force); D-91 A; D-92 A; D-93 A; D-94 B (1982-1990 só com os jogos da liga, ordem pela D-02); D-95 a A e
   b A.
+- **D-96 a D-108 (Malásia, Guiana, Congo e Zâmbia):** recomendação em todas (A): D-96 juntar ao ATM; D-97 juntar; D-98
+  dimos só onde fecha com a RSSSF, com aviso; D-99 juntar; D-100 "YSM Beacons" = Georgetown, "Beacons (Bartica)", NBIC 1998
+  com o de Bartica e nota; D-101 a guy-1 continua no site; D-102 2005 sem vice, com nota; D-103 juntar; D-104 A nas três;
+  D-105 escopo confirmado e aviso em 2025; D-106 A nas 8 partes; D-107 City of Lusaka; D-108 listas da RSSSF com nota.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -1319,6 +1323,230 @@ não está no site: nada disso está no ar.
   IF Gothia, e a coleta já pôs o "Kalmar IS" de 1919 a 1923 no Kalmar FF). b) A: são duas cidades e os dois jogam a mesma
   rodada de 1905. É um erro de cadastro, mais do que uma escolha.
 - **Ids:** SWE1-010 (a), SWE1-009 (b).
+
+## Decisões novas (16/12/2026, Malásia, Guiana, Congo e Zâmbia)
+
+1ªs revisões do Campeonato Malaio (`mas-1`, f3bef587), Guianense (`guy-1`, e3514d61), Congolês (`cgo-1`, d85d18d2) e
+Zambiano (`zam-1`, 882db7c4). **Todas respondidas em 16/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-96 | Malásia | O "Air Force" de 1988 é o ATM (Forças Armadas)? | A: juntar ao ATM, nome de época "Air Force" (**respondida 16/12: recomendação**) |
+| D-97 | Malásia | Kelantan Darul Naim = Kelantan The Real Warriors (renomeado em 2025)? | A: juntar (**respondida 16/12: recomendação**) |
+| D-98 | Malásia | Aceitar o arquivo malaysiafootball-dimos (blog) para os jogos de 1986 a 1992? | A: só onde fecha com a RSSSF, com aviso (**respondida 16/12: recomendação**) |
+| D-99 | Guiana | Pouderoyen = Seawall United? | A: juntar (**respondida 16/12: recomendação**) |
+| D-100 | Guiana | "YSM Beacons" é o Beacon FC de Georgetown; o de Bartica vira "Beacons (Bartica)"; o NBIC 1998 fica com o de Bartica, com nota? | A (**respondida 16/12: recomendação**) |
+| D-101 | Guiana | A guy-1 continua no site antes dos consertos (não tem alto)? | A: continua (**respondida 16/12: recomendação**) |
+| D-102 | Congo | 2005: os dois finalistas desclassificados; quem é o vice? | A: sem vice, com nota (**respondida 16/12: recomendação**) |
+| D-103 | Congo | AS Kondzo = FC Kondzo? | A: juntar (**respondida 16/12: recomendação**) |
+| D-104 | Congo | a) "Abeilles [Lékana]" 2003 à parte; b) Elecsport de Bouansa x Nkayi separados; c) "Kotoko de Mfoa" 1989 = CS Kahounga | A nas três (**respondida 16/12: recomendação**) |
+| D-105 | Congo | Confirmar o escopo (53 edições) e pôr em 2025 o aviso de torneio não reconhecido | A (**respondida 16/12: recomendação**) |
+| D-106 | Zâmbia | Identidade (8 partes): juntar 6 pares renomeados; separar Ndola FC x Ndola United e Nkwiza x Nkwazi | A em todas (**respondida 16/12: recomendação**) |
+| D-107 | Zâmbia | Vice de 1962: City of Lusaka (não Nchanga Sports)? | A: City of Lusaka (**respondida 16/12: recomendação**) |
+| D-108 | Zâmbia | Artilheiros de 2003 a 2008 pelas listas da RSSSF (somam copa), com nota? | A, com nota (**respondida 16/12: recomendação**) |
+
+Pacote do commit f3bef587 (coleta Ásia). A `mas-1` está no banco local e não está no site: nada disto está no ar.
+
+#### D-96 (MAS1-D1) O "Air Force" de 1988 é o ATM (Armed Forces)?
+- **Hoje:** "Royal Malaysian Air Force" (só 1988, 17º e último, 16 0 4 12 9-40 4) num cadastro à parte do ATM (Armed
+  Forces, 1983-1987 e 2013-2015). A coleta deixou "a confirmar" (o ATM não joga em 1988).
+- **Opções:**
+  - A) juntar ao ATM, com o nome de época "Air Force" em 1988;
+  - B) deixar separado, como hoje.
+- **Prova:** o arquivo dimos dá o 17º de 1988 como "ATM", com os mesmos números
+  (https://malaysiafootball-dimos.blogspot.com/2011/09/piala-malaysia-1988.html). A RSSSF chama de "Air Force" também
+  o time de 1992 que o dimos chama de ATM: na Divisão 2, "Air Force 14 2 6 6 13-25 10" na RSSSF
+  (https://www.rsssf.org/tablesm/malay92.html) e "ATM 14 2 6 6 13-25 10" no dimos
+  (https://malaysiafootball-dimos.blogspot.com/2012/03/liga-semi-pro-1992.html). O dimos dá o ATM em 1989, 1990 e 1991
+  (técnico Bill Asprey em 1991). Na Wikipédia en, o Royal Malaysian Air Force FC é clube filiado do ATM.
+- **Recomendação:** A. É o mesmo lugar na liga (o time das Forças Armadas). Quando a RSSSF diz "Air Force", o dimos diz
+  "ATM", com os mesmos números, em duas temporadas.
+- **Ids:** MAS1-010.
+
+#### D-97 (MAS1-D2) Kelantan Darul Naim = Kelantan The Real Warriors?
+- **Hoje:** dois cadastros. "Kelantan Darul Naim" (Kelantan United em 2023, KDN em 2024/25) e "Kelantan The Real
+  Warriors" (2025/26). A coleta separou os dois.
+- **Opções:**
+  - A) um clube só, com o nome de exibição "Kelantan The Real Warriors" e os nomes de época;
+  - B) como está.
+- **Prova:** o artigo en que a própria coleta baixou (`data/coleta/mas-1/wikipedia/clubes/Kelantan_The_Real_Warriors_F.C..txt`,
+  igual ao `Kelantan_Darul_Naim_F.C..txt`) dá: "founded 2016 as MPKB-BRI UBeS FC, 2017 as Kelantan United FC, 2024 as
+  Kelantan Darul Naim FC, 2025 as Kelantan The Real Warriors FC"
+  (https://en.wikipedia.org/wiki/Kelantan_The_Real_Warriors_F.C.). O transfermarkt usa o mesmo clube (verein 77911) para
+  os três nomes (https://www.transfermarkt.com/kelantan-united/startseite/verein/77911). A RSSSF diz "Kelantan United FC
+  were renamed Kelantan Darul Naim FC" (https://www.rsssf.org/tablesm/malay2025.html).
+- **Recomendação:** A. É troca de nome no mesmo clube (D-29 a 3): um fato, não uma escolha. O Kelantan FC (o antigo
+  Kelantan FA, expulso em 2024) continua à parte.
+- **Ids:** MAS1-009.
+
+#### D-98 (MAS1-D3) Aceitar o arquivo malaysiafootball-dimos (blog) para preencher os jogos de 1986 a 1992?
+- **Hoje:** não há jogos de 1982 a 1988 nem de 1990 a 1993. Em 1989 só há 25 jogos de 72. 1987 e 1991 só têm os pontos.
+- **Opções:**
+  - A) sim, com a fonte escrita e um aviso no `formato`, e só onde os jogos fecham com a tabela da RSSSF (como a D-61 C);
+  - B) não: esperar o arquivo da FAM ou dos jornais.
+- **Prova:** o blog tem resultado, data e estádio de cada jogo e a tabela completa de cada temporada: 1986, 1987 e 1988
+  (Piala Malaysia, fase de liga), 1989 a 1992 (Liga Semi-Pro). Índice:
+  https://malaysiafootball-dimos.blogspot.com/2007/10/malaysia-football-league-league.html ; a Wikipédia en cita o blog
+  como fonte em 1990. Amostra da revisão (`revisao/MAS1/dimos.py`):
+  - os pontos das tabelas do blog batem com a RSSSF em 1987 (17/17), 1988, 1989, 1991 e 1992;
+  - os 72 jogos de 1989 refazem a tabela de 8 dos 9 clubes;
+  - 23 dos 25 jogos de 1989 que o pacote já tem batem em data, mando e placar.
+  - É um blog pessoal: há grafias soltas ("Terenganu", "Brunei D.S") e, em 1990, um jogo listado sem placar.
+- **Recomendação:** A. Seria o único jeito de ter jogos dessas 7 temporadas. A conferência com a RSSSF segura os
+  erros. O que não fechar fica de fora, com nota.
+- **Ids:** MAS1-022, MAS1-019.
+
+#### D-99 (GUY1-D1) Pouderoyen = Seawall United?
+- **Hoje:** dois cadastros: "Pouderoyen" (West Demerara; 1992, 1994/95 e 1998) e "Seawall United" (West Demerara; 2009/10, 2010 e
+  2012, rebaixado em 2012).
+- **Opções:** A) juntar num cadastro só ("Seawall United", com "Pouderoyen" como nome de época até 1998 e a nota da RSSSF na
+  observação); B) deixar separados, como está.
+- **Prova:** a RSSSF diz, na tabela da Super League 2009: "[*] Seawall FC were formerly called Pouderoyen FC"
+  (https://www.rsssf.org/tablesg/guyana2010.html). A RSSSF dá a mesma região (West Demerara) aos dois.
+- **Recomendação:** A. Pela D-29 a (3), uma troca só de nome na mesma cidade é o mesmo clube, e a fonte diz isso com todas as letras.
+- **Ids:** GUY1-001.
+
+#### D-100 (GUY1-D2) Qual é o clube "YSM Beacons" e de quem é o NBIC de 1998?
+- **Hoje:** o clube de Bartica se chama "YSM Beacons" (1992 e 1998) e o de Georgetown, "Beacon FC" (1995/96 e 2000/01).
+- **Opções:** A) o clube de Bartica com um nome próprio ("Beacons (Bartica)"), deixando o "YSM" com o Beacon FC de Georgetown; o
+  "YSM Beacons" do NBIC de 1998 fica no de Bartica (é o que diz a página da Kashif & Shanghai do mesmo ano), com a dúvida na
+  observação; B) a mesma troca de nome, mas o "YSM Beacons" de 1998 vai para o Beacon FC de Georgetown (o "YSM" aponta para ele);
+  C) como está.
+- **Prova:** o Guyana Chronicle, na matéria dos 31 anos do Beacon FC, diz que o clube de Georgetown "In the beginning it was called
+  YSM Beacon, but in 1992 the YSM, meaning Young Socialist Movement, was taken off"
+  (https://guyanachronicle.com/?p=202438, achado pela busca; o site não abre por script). A RSSSF põe "YSM Beacons" na 1ª divisão de
+  Georgetown em 1991 e 1992 (https://www.rsssf.org/tablesg/guyana91.html, https://www.rsssf.org/tablesg/guyana92.html). Em 1992 o
+  Champion of Champions tem "Beacons (Bartica)" (guyana92). Em 1998/99, a página do NBIC diz só "YSM Beacons", e a da Kashif & Shanghai
+  do mesmo ano diz "YSM Beacon (Bartica)" (https://www.rsssf.org/tablesg/guyana99.html). Os dois clubes existem: guyana97 tem
+  "Beacon (Georgetown)" e "Beacon (Bartica)" no mesmo torneio, e a guyana01 tem os dois na lista da fase final.
+- **Recomendação:** A. O nome "YSM" é do clube de Georgetown, e a única fonte que diz a cidade em 1998 diz Bartica. O NBIC convidava
+  os melhores de cada liga regional, e em 1998/99 o campeão de Georgetown era o Santos.
+- **Ids:** GUY1-002.
+
+#### D-101 (GUY1-D3) A guy-1 continua no site antes dos consertos?
+- **Hoje:** o agente 1 publicou a guy-1 em 16/12 (commit da747571), antes da 1ª revisão. Ela não tem alto aberto, mas o site ainda
+  mostra o grupo falso "Final Table" em 390 jogos; o banco e o painel local já estão consertados.
+- **Opções:** A) deixar no site e publicar o painel/dados/guy-1.js regerado na próxima recarga; B) tirar da LIBERADAS até a coleta
+  consertar os médios (GUY1-001 a 007) e eu reconferir.
+- **Prova:** https://clubeanalitico.pages.dev/?c=guy-1#campeonato/jogos/2012%2F13 ("GRUPO FINAL TABLE"); regra de 16/12 em
+  docs/revisao/decisoes-guilherme.md ("Respostas do Guilherme (16/12/2026)").
+- **Recomendação:** A. A regra pede que os altos estejam consertados, e a guy-1 não tem alto. Os médios são de identidade de clube e
+  de texto de fase, e o painel regerado já tira o grupo falso.
+- **Ids:** GUY1-014.
+
+Pacote do commit d85d18d2 (coleta África). A `cgo-1` está no banco local e não está no site: nada disto está no ar.
+
+#### D-102 (CGO1-D1) 2005: quem é o vice, se os dois finalistas foram desclassificados?
+- **Hoje:** vice Saint Michel de Ouenzé (finalista); Diables Noirs (o outro finalista) em 3º; Club 57 em 4º. O código pôs
+  o SMO em 2º pela "fase alcançada", porque a lista não dá vice.
+- **Opções:** A) sem vice (como a lista da RSSSF e a Wikipédia en), com a nota "os dois finalistas foram declarados
+  perdedores depois dos distúrbios na final; título dado ao AS Police, vencedor do jogo do 3º lugar"; B) vice Club 57 (o
+  derrotado do jogo do 3º lugar, que o AS Police venceu); C) manter o SMO.
+- **Prova:** https://www.rsssf.org/tablesk/kong05.html (l.84-92: "AS Police 0-0 Club 57 [4-3 pen]"; "Final SMO abd
+  Diables Noirs"; "NB: both finalists declared losers of the match ... Title awarded to AS Police who had won the third
+  place match"); https://www.rsssf.org/tablesk/kongchamp.html ("2005 AS Police (Brazzaville) [after disqualification of
+  finalists]", sem vice); https://en.wikipedia.org/wiki/Congo_Ligue_1 (2005 só o campeão).
+- **Recomendação:** A. Nenhuma fonte dá um vice; o B é dedução.
+- **Ids:** CGO1-001.
+
+#### D-103 (CGO1-D2) AS Kondzo (2006 a 2012) = FC Kondzo (2013 em diante)?
+- **Hoje:** dois cadastros.
+- **Opções:** A) juntar (FC Kondzo, com "AS Kondzo" como nome de época até 2012); B) separados (hoje).
+- **Prova:** https://www.rsssf.org/tablesk/kong2011.html (l.30 "8.AS Kondzo" na liga e l.86 "CARA 0-0 FC Kondzo" na copa,
+  mesma temporada); https://www.rsssf.org/tablesk/kong2012.html (l.33 "11.AS Kondzo", não "Excluded", e l.99 "CARA 3-2 FC
+  Kondzo"); o único clube novo da 2013 é o FC Kondzo; https://fr.wikipedia.org/wiki/Championnat_du_Congo_de_football_2011
+  e _2009 (a fr chama de "FC Kondzo" o da tabela de 2011/2012 e o promovido de 2009); Soccerway, um só "Kondzo" de 2011 a
+  2025 (https://www.soccerway.com/republic-of-the-congo/ligue-1-2011/results/).
+- **Recomendação:** A (troca só de nome na mesma cidade, D-29 a).
+- **Ids:** CGO1-015.
+
+#### D-104 (CGO1-D3) Identidade de três clubes
+- **a) O "Abeilles" de 2003 (grupo D, "[Lékana]") é o Abeilles de Pointe-Noire?** Hoje: no cadastro do de Pointe-Noire.
+  Opções: A) clube à parte "Abeilles de Lékana"; B) como está.
+  Prova: https://www.rsssf.org/tablesk/kong03.html (l.65 "4.Abeilles ... [Lékana]"); kong02 l.48 "FC Abeilles ... (Pointe
+  Noire)"; https://fr.wikipedia.org/wiki/Championnat_du_Congo_de_football_2003 ("Abeilles Lékana", Département des
+  Plateaux). Recomendação: **A**. Id: CGO1-016.
+- **b) Elecsport de Bouansa (1985 a 1991) = Elecsport de Nkayi (2003, 2005)?** Hoje: separados (decisão da coleta).
+  Opções: A) separados; B) juntar.
+  Prova: kong03 l.41 "[Nkayi]", https://www.rsssf.org/tablesk/kong05.html l.35 "Elec Sport de Nkayi [Bouenza]",
+  https://www.rsssf.org/tablesk/kong84.html l.22 "Elecsport Bouansa"; a fr 2003 liga ao "Elecsport Bouansa" sem fonte.
+  Recomendação: **A** até uma fonte que diga que o clube mudou de cidade. Id: CGO1-017.
+- **c) 1989: o "Kotoko de Mfoa" das rodadas 1 a 4 é o CS Kahounga?** Hoje: Kotoko Mfoa em 4 jogos e fora da tabela;
+  Kahounga na tabela sem jogos. Opções: A) os 4 jogos com o CS Kahounga, com a nota "a página escreve Kotoko de Mfoa";
+  B) como está, com a nota da contradição.
+  Prova: https://www.rsssf.org/tablesk/kong89.html (l.21 "9.Kahounga" na tabela de 12; l.30, 37, 48, 56 "Kotoko de Mfoa"
+  nos jogos; l.76 o Kotoko joga a repescagem de acesso); kong88 l.30 (Kotoko rebaixado em 1988);
+  https://fr.wikipedia.org/wiki/Championnat_du_Congo_de_football_1989 ("Kahounga FC - Promu de D2", sem o Kotoko).
+  Recomendação: **A**. Id: CGO1-018.
+
+#### D-105 (CGO1-D4) Confirmar o escopo (1961 a 2025, 53 edições) e o aviso de 2025
+- **Hoje:** a coleta escreveu "aprovado pelo Guilherme em 16/12" (COMECE-AQUI da coleta e edicoes.py), sem registro em
+  decisoes-guilherme.md: o campeonato nacional desde a independência, como a lista da RSSSF; 1994, 2014 e 2015 sem campeão
+  (abandonados) e 2025 (o "ad hoc tournament" abandonado) também sem campeão; fora o Moyen-Congo (1953 e 1958), o Stanley
+  Pool, os regionais, a copa e as repescagens.
+- **Opções:** A) confirmar, e pôr em 2025 o aviso "torneio organizado pela comissão ad hoc do ministério; não reconhecido
+  pela FECOFOOT, CAF e FIFA" (D-10: entra com aviso, sem título; D-31: sem vice); B) confirmar e tirar 2025 do pacote.
+- **Prova:** https://www.rsssf.org/tablesk/kongchamp.html ("since independence"; "ad hoc tournament 2025 abandoned");
+  https://www.rsssf.org/tablesk/kong2025.html (l.13-15 "not recognised by the national FA, CAF or FIFA");
+  https://fr.wikipedia.org/wiki/Championnat_du_Congo_de_football (palmarès: os mesmos 53 rótulos, "2025 : saison annulée").
+- **Recomendação:** A. Os 53 rótulos e os 49 campeões batem com a fr; o aviso de 2025 é o que falta.
+- **Ids:** CGO1-029.
+
+#### D-106 (ZAM1-D1) Identidade de clubes da Zâmbia (8 partes)
+- **Hoje:** a coleta deixou separados ou juntou estes clubes (coleta/zam-1/clubes_zam.py). Nas partes a, c, d, e, f a
+  própria RSSSF diz que houve troca de nome (D-29 a já manda juntar), e o pedido aqui é só confirmar.
+- **Opções (em cada parte):** A) como a recomendação; B) como está hoje.
+  - a) Broken Hill Warriors (1962-1965) = Kabwe Warriors? Hoje separados. Rec.: **A, juntar**, nome da época até 1965.
+    Prova: https://www.rsssf.org/tablesz/zamb65.html ("3.Broken Hill Warriors [later renamed Kabwe Warriors]");
+    https://en.wikipedia.org/wiki/Kabwe_Warriors_F.C. ("changed their name to Kabwe Warriors in 1966").
+  - b) Bancroft North End (1962-1964) = Konkola Blades (Chililabombwe, a antiga Bancroft)? Hoje separados. Rec.: **A,
+    juntar**. Prova: https://zambianfootball.co.zm/60-years-of-the-zambian-football-league-1962-2022/ ("Bancroft North
+    End (now called Konkola Blades)"); https://www.rsssf.org/tablesz/zamb70.html ("Bancroft Blades" em 1966 e 1970).
+  - c) Profund Warriors (1987-2000) = NAPSA Stars (2012-)? Hoje separados. Rec.: **A, juntar**. Prova:
+    https://www.rsssf.org/tablesz/zamb2012.html ("promoted side Profund Warriors were renamed NAPSA Stars");
+    https://en.wikipedia.org/wiki/NAPSA_Stars_F.C. ("Previously known as Profund Warriors").
+  - d) Prison Leopards (2003-2023/24) = FC Leopards (2025/26)? Hoje separados. Rec.: **A, juntar**. Prova:
+    https://www.rsssf.org/tablesz/zamb2026.html ("[*] Prison Leopards were renamed FC Leopards");
+    https://en.wikipedia.org/wiki/Prison_Leopards_F.C. ; Soccerway 2025-2026 chama o clube de Prison Leopards.
+  - e) Chibuluma Modern Stars (2001) = Kalulushi Modern Stars? Hoje separados, e 2001 tem um 17º fantasma. Rec.: **A,
+    juntar**. Prova: https://www.rsssf.org/tablesz/zamb01.html ("[*] new name for Kalulushi Modern Stars").
+  - f) Lusaka Celtic (2004-2006) = Kafue Celtic (2021/22)? Hoje separados. Rec.: **A, juntar** (mudança de cidade e de
+    nome). Prova: https://www.rsssf.org/tablesz/zamb2010.html ("Lusaka Celtic moved to Kafue and were renamed Kafue Celtic").
+  - g) Ndola FC (1962, clube "só de brancos") ≠ Ndola United? Hoje juntos. Rec.: **A, separar** (os dois estão entre os
+    13 inscritos de 1962). Prova: https://www.rsssf.org/tablesz/zamb62.html ;
+    https://zambianfootball.co.zm/60-years-of-the-zambian-football-league-1962-2022/
+  - h) Nkwiza (Kitwe, 2000) ≠ Nkwazi (Lusaka)? Hoje juntos. Rec.: **A, separar**. Prova:
+    https://www.rsssf.org/tablesz/zamb99.html ("Relegated: ... Nkwazi" e "Promoted: ... Nkhwiza (Kitwe)", no mesmo ano);
+    https://www.rsssf.org/tablesz/zamb00.html ("14.Nkwiza (Kitwe)"); zamb98 (copa: "Nkwiza" enquanto o Nkwazi está na liga).
+- **Recomendação:** A em todas. a, c, d, e, f: a fonte da coleta diz "renamed"/"new name" (D-29 a); b: a imprensa
+  zambiana; g, h: os dois clubes aparecem na mesma temporada.
+- **Ids:** ZAM1-016 (a), ZAM1-017 (b), ZAM1-014 (c), ZAM1-015 (d), ZAM1-013 (e), ZAM1-018 (f), ZAM1-019 (g), ZAM1-020 (h).
+
+#### D-107 (ZAM1-D2) Vice de 1962: Nchanga Sports ou City of Lusaka?
+- **Hoje:** vice Nchanga Sports, pelo "Top of table (Dec 1962)" da página da RSSSF.
+- **Opções:** A) City of Lusaka, com a outra ordem da RSSSF na observação; B) Nchanga Sports (como está).
+- **Prova:** https://www.rsssf.org/tablesz/zamb62.html (lista dos 13 participantes: "City of Lusaka (runners-up)"; "Top of
+  table (Dec 1962): 1.Roan United 2.Nchanga Sports 3.City of Lusaka");
+  https://zambianfootball.co.zm/60-years-of-the-zambian-football-league-1962-2022/ ("they faced second placed City of
+  Lusaka ... Roan were crowned champions after edging out City of Lusaka");
+  https://en.wikipedia.org/wiki/Zambia_Super_League ("finishing ahead of City of Lusaka").
+- **Recomendação:** A. Três afirmações (duas fontes fora da RSSSF e a própria lista da RSSSF) contra uma tabela de
+  dezembro que pode não ser a final.
+- **Ids:** ZAM1-005.
+
+#### D-108 (ZAM1-D3) Artilheiros de 2003 a 2008: listas que somam gols de copa e de seleção
+- **Hoje:** artilheiros pela contagem dos gols com autor (fonte única; contra a D-75, ZAM1-012).
+- **Opções:** A) entram as listas da RSSSF conferidas com a Wikipédia en (2003 Kombe e Lomani 18; 2004 Jimmy Mumba 15;
+  2005 Dube Phiri 28; 2006 Winston Kalengo 28; 2007 Rainford Kalaba 23; 2008 Roger Kola 13), com a nota "inclui gols de
+  copa e de jogos internacionais (RSSSF)"; B) sem artilheiro nesses seis anos (a lista não é só da liga; as duas fontes
+  são a mesma lista).
+- **Prova:** https://www.rsssf.org/tablesz/zamb06.html ("Topscorers (includes goals in cup tournaments, international
+  competitions and for national teams)"; o mesmo em zamb03 a zamb08); https://en.wikipedia.org/wiki/Zambia_Super_League#Top_goalscorers
+  (mesmos nomes e números, sem a ressalva).
+- **Recomendação:** A, com a nota: é o que as duas fontes dizem (D-75) e a nota evita ler como gols só da liga.
+  Nos outros anos (1962, 1972, 1995, 2002, 2013 a 2015, 2018, 2019, 2019/20, 2020/21) as listas são da liga e entram
+  sem decisão pela D-75.
+- **Ids:** ZAM1-012.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
