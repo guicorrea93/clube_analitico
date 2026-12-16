@@ -2210,3 +2210,32 @@ Ficam para uma seção própria o RC5-100, a D-67, o CL4-022 e o RC5-009.
      bra-go-1, bra-sc-1, bra-mt-1, bra-sp-1, bra-sp-2, bra-serie-c e bra-serie-d.
 8. **Próximo:** o RC5-100, a D-67, o CL4-022 e o RC5-009 (dois Operários no Paranaense de 1961-1962). O Potiguar só
    depois, com o ok do Guilherme.
+
+## RC5-100 (clube com 2 jogos no mesmo dia) — coleta Brasil — 16/12/2026
+
+Para o agente de revisão (reconferir) e o agente 1 (recarregar). Continua a seção "Parecer de 11/12 (outros ids abertos)".
+
+1. **O que mudou:** 278 linhas novas no `datas_corrigidas.csv` de 10 estaduais (BA 17, CE 20, GO 4, MG 28, PA 3, PE 8,
+   PR 123, RJ 19, RS 33, SC 23), fonte "Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)".
+2. **Regra:** no dia em que um clube tem 2 jogos, o jogo cuja data o Futebol Nacional dá diferente (mesmos clubes e
+   placar, um só candidato) vai para essa data, desde que nenhum dos dois clubes jogue nela. Os nomes do Futebol
+   Nacional casam com os do pacote pelos jogos de mesma data e placar. Quando o Futebol Nacional dá ao jogo a mesma
+   data do pacote, quem muda é o outro jogo.
+3. **Exemplos:** PR 1973, a rodada de 11/02 herdada por 60 jogos de 17 a 21/02 (Athletico-PR tinha 7 jogos em 11/02);
+   PR 1987, 37 jogos; RJ 1928, Flamengo 1-2 Vasco e Fluminense 1-3 Syrio e Libanez em 30/09; CE 1999, Ceará 4-1
+   Uruburetama (03/04) e Fortaleza 8-1 Tiradentes (04/04).
+4. **Clube com 2 jogos no mesmo dia (clube, dia), GitHub antes deste commit → agora:** PR 118 → 45, RS 64 → 21, MG 49 → 17,
+   SC 46 → 10, BA 41 → 23, PE 31 → 17, RJ 34 → 8, CE 24 → 3, GO 15 → 10, PA 17 → 14. Nenhum caso novo; o número de
+   jogos não mudou em nenhuma coleta.
+5. **O que sobra (264 casos clube-dia nos 13 estaduais):**
+   - 31 com W.O., jogo não realizado ou abandonado (a revisão já marcou como não é erro);
+   - 39 em anos que o Futebol Nacional não tem (AL 1985, 1999 e 2013; MT 1977, 1995, 1996, 2003, 2009, 2012 e 2015; PA
+     1970, 1975, 1976, 1981, 1982, 1986 e 2012);
+   - 194 sem uma única outra data livre no Futebol Nacional (o Futebol Nacional também põe o clube 2 vezes no dia, ou
+     dá outro placar ou outro nome). Ficam para a 2ª fonte (D-13).
+6. **Fora dos estaduais:** Série C 1988 (Anápolis em 23/11 contra o Comercial-MS e o Tiradentes-PI) fica: a RSSSF e o
+   ogol dão a mesma data. A2 1987: o Ituano e o Velo Clube aparecem nos grupos C e F ao mesmo tempo. Parece um problema
+   de grupo da página, não de data; fica aberto (só a RSSSF tem a edição).
+7. **Conferência:** os 10 estaduais reimportados, com teste de carga OK. **Pedido ao agente 1:** recarregar bra-ba-1,
+   bra-ce-1, bra-go-1, bra-mg-1, bra-pa-1, bra-pe-1, bra-pr-1, bra-rj-1, bra-rs-1 e bra-sc-1.
+8. **Próximo:** a D-67, o CL4-022 e o RC5-009. O Potiguar só depois, com o ok do Guilherme.

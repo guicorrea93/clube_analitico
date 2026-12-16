@@ -165,11 +165,11 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    jogo sem data, pelos clubes e pelo placar, depois do `datas_corrigidas.csv`; chamada nos importadores de RJ, RS, PR,
    BA, GO e SC), `observacao.separar_notas` e `observacao.penaltis_nomeados` (Paulista e A2) e a coluna
    `nao_houve_jogo` do `placares_corrigidos.csv` (W.O. de verdade, D-59 A). Ficam abertos, com o motivo no registro:
-   BRARJ1-009, BRAMG1-003, BRPA1-008, BRAM1-005 (D-13), SP-003, SP-018, SP-021, A2-024. **Falta:** o RC5-100 (114
-   linhas de clube com 2 jogos no mesmo dia, lista em `revisao/RC5/T3/`), a D-67 (completar RJ, RS, PR e MG pelo Futebol
-   Nacional, critério da D-60), o CL4-022 (178 clubes sem cidade e as separações) e o RC5-009 (dois Operários no
-   Paranaense de 1961-1962). Depois, o Potiguar (`bra-rn-1`, 15º do RNF), só com o ok do Guilherme, com pesquisa e
-   escopo antes.
+   BRARJ1-009, BRAMG1-003, BRPA1-008, BRAM1-005 (D-13), SP-003, SP-018, SP-021, A2-024. RC5-100 feito em 16/12
+   (registro "RC5-100" no fim de `pedidos.md`; 278 datas pelo Futebol Nacional; sobram 264 casos clube-dia sem 2ª
+   fonte). **Falta:** a D-67 (completar RJ, RS, PR e MG pelo Futebol Nacional, critério da D-60), o CL4-022 (178 clubes
+   sem cidade e as separações) e o RC5-009 (dois Operários no Paranaense de 1961-1962). Depois, o Potiguar (`bra-rn-1`,
+   15º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.
    **Atenção:** o pacote da Série C tira o acesso e o rebaixamento das Séries B e D do banco (`pacote.serie_b_por_ano`).
    Reimporte a Série C só com o banco completo, ou ela perde os "rebaixado" (aconteceu no commit 1d570c32).
    **Escopo do Amazonense, aprovado pelo Guilherme em 02/12:**

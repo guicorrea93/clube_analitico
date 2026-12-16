@@ -608,6 +608,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Marcílio Dias x Blumenau 1963-11-27 -> 1963-12-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vice pela Wikipédia: Almirante Barroso (Futebol Nacional (Almirante Barroso) e Wikipédia (Almirante Barroso); o 2º da tabela é o Caxias-SC)
 
 ### 1964
@@ -986,6 +987,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: América-SC x Caxias-SC 1973-09-30 -> 1973-09-22, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1974
 
@@ -1025,6 +1027,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- 5 datas corrigidas (datas_corrigidas.csv; ex.: América-SC x Avaí 1975-05-28 -> 1975-06-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1976
 
@@ -1509,6 +1512,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Avaí x Brusque 1992-10-29 -> 1992-11-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Brusque); fica o oficial
 - vice pela Wikipédia: Avaí (Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o Criciúma)
@@ -1561,6 +1565,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Tubarão FC x Figueirense 1994-05-22 -> 1994-05-25, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1995
 
@@ -1769,6 +1774,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Lages — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lages)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
+- 6 datas corrigidas (datas_corrigidas.csv; ex.: Joinville x Chapecoense 2000-05-21 -> 2000-05-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2001
 
@@ -1921,6 +1927,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Chapecoense 2-2 Avaí/Kindermann (2002-04-21)
 - só na RSSSF (não achado no ogol): Chapecoense 2-0 Atlético Alto Vale (2002-04-28)
 - só na RSSSF (não achado no ogol): Atlético Alto Vale 2-2 Chapecoense (2002-05-01)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Criciúma x Figueirense 2002-05-22 -> 2002-05-29, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vencedor da final pelos jogos (Chapecoense) diferente do campeão oficial (Figueirense); fica o oficial
 - vice pela Wikipédia: Criciúma (Futebol Nacional (Criciúma) e Wikipédia (Criciúma); o 2º da tabela é o Chapecoense)
 
@@ -2138,6 +2145,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase: Juventus Jaraguá 1-2 Brusque (2022-02-13)
 - jogo só no ogol, incluído em First Phase: Brusque 3-1 Barra-SC (2022-02-20)
 - jogo só no ogol, incluído em QUARTER-FINALS: Figueirense 1-1 Camboriú (2022-03-23)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Barra-SC x Concórdia 2022-01-30 -> 2022-02-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Brusque
 
 ### 2023

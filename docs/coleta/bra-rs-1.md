@@ -1186,7 +1186,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Cruzeiro-RS tabela [9, 0, 5, 4, 3, 12] jogos [41, 9, 18, 14, 30, 49] — a tabela conta 9 jogos e as fontes trazem 41
 - tabela publicada x jogos — Segunda fase / -: Brasil de Pelotas tabela [9, 0, 3, 6, 1, 12] jogos [33, 7, 14, 12, 19, 33] — a tabela conta 9 jogos e as fontes trazem 33
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 157 jogos (ex.: Estrela-RS x Bagé, ogol 1977-04-27); fica a do ogol
-- 156 datas corrigidas (datas_corrigidas.csv; ex.: Estrela-RS x Bagé 1977-04-27 -> 1977-04-20, Futebol Nacional e RSSSF (o ogol dá a semana seguinte; BRARS1-007))
+- 157 datas corrigidas (datas_corrigidas.csv; ex.: Estrela-RS x Bagé 1977-04-27 -> 1977-04-20, Futebol Nacional e RSSSF (o ogol dá a semana seguinte; BRARS1-007))
 
 ### 1978
 
@@ -1289,7 +1289,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Guarany de Bagé x Farroupilha (1980-10-16): RSSSF 1-0, ogol 0-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 97 jogos (ex.: Grêmio x Caxias, ogol 1980-07-20); fica a do ogol
 - mando invertido no ogol — RSSSF Grêmio 0-0 Internacional, ogol Internacional 0-0 Grêmio (1980-11-23); fica a RSSSF
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 1980-11-05, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 5 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 1980-11-05, Futebol Nacional (jogo sem data na página; BRARS1-005))
 
 ### 1981
 
@@ -1659,7 +1659,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Aimoré 1-1 Ypiranga-RS (None)
 - só na RSSSF (não achado no ogol): Pelotas 2-0 Guarany-RS (None)
 - só na RSSSF (não achado no ogol): Caxias 1-1 Juventude (None)
-- 5 datas corrigidas (datas_corrigidas.csv; ex.: Aimoré x Ypiranga-RS  -> 1990-04-15, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 12 datas corrigidas (datas_corrigidas.csv; ex.: Aimoré x Ypiranga-RS  -> 1990-04-15, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Caxias 1-1 Juventude
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
@@ -1671,7 +1671,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Grêmio x Internacional (1991-12-01): RSSSF 2-0, ogol 0-1; fica o da RSSSF
 - jogo só no ogol, incluído em First Phase: Lajeadense 1-3 Grêmio (1991-09-05)
 - só na RSSSF (não achado no ogol): Grêmio 4-2 Lajeadense (None)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Lajeadense  -> 1991-11-13, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Lajeadense  -> 1991-11-13, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - vencedor da final pelos jogos (Grêmio) diferente do campeão oficial (Internacional); fica o oficial
 
@@ -1776,6 +1776,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em SEGUNDO TURNO: Guarani V. Aires 1-1 Internacional (1994-12-05)
 - jogo só no ogol, incluído em SEGUNDO TURNO: São Luiz 0-2 Internacional (1994-12-07)
 - jogo só no ogol, incluído em SEGUNDO TURNO: Internacional 0-1 Juventude (1994-12-16)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio Santanense x Internacional 1994-09-11 -> 1994-12-11, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Juventude (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1995
@@ -2130,7 +2131,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ypiranga-RS 1-0 Internacional (1995-07-19)
 - só na RSSSF (não achado no ogol): Grêmio 3-3 São Luiz (1995-07-19)
 - só na RSSSF (não achado no ogol): São Luiz 1-5 Internacional (1995-07-22)
-- 72 datas corrigidas (datas_corrigidas.csv; ex.: São Luiz x Internacional 1995-07-22 -> 1995-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 79 datas corrigidas (datas_corrigidas.csv; ex.: São Luiz x Internacional 1995-07-22 -> 1995-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 47 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1996
@@ -2310,7 +2311,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): São José-RS 3-2 SE São Borja (None)
 - só na RSSSF (não achado no ogol): GA Guarany 2-2 14 de Julho (None)
 - só na RSSSF (não achado no ogol): Novo Hamburgo 5-2 Palmeirense (None)
-- 41 datas corrigidas (datas_corrigidas.csv; ex.: Passo Fundo x SE São Borja  -> 1997-02-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- 44 datas corrigidas (datas_corrigidas.csv; ex.: Passo Fundo x SE São Borja  -> 1997-02-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 5 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarani V. Aires 3-1 Novo Hamburgo
 
@@ -2385,6 +2386,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — São Luiz x 15 de Novembro (2007-02-26): RSSSF 2-2, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Veranópolis x Santa Cruz-RS (2007-03-25): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Novo Hamburgo x Glória, ogol 2007-03-04); fica a do ogol
+- 8 datas corrigidas (datas_corrigidas.csv; ex.: Canoas x Gaúcho 2007-03-04 -> 2007-03-03, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2008
 

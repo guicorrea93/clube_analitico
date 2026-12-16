@@ -2199,10 +2199,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0025,Independente Tucuruí,Chicão,67,,normal,RSSSF
 2015-0025,Independente Tucuruí,Jaquinha,73,,normal,RSSSF
 2015-0025,São Francisco-PA,Jefferson,21,,normal,RSSSF
-2015-0026,Parauapebas,Magno,30,,normal,RSSSF
-2015-0027,Castanhal,Lineker,24,,normal,RSSSF
-2015-0027,Independente Tucuruí,Wegno,33,,normal,RSSSF
-2015-0027,Independente Tucuruí,Joãozinho,82,,penalti,RSSSF
+2015-0026,Castanhal,Lineker,24,,normal,RSSSF
+2015-0026,Independente Tucuruí,Wegno,33,,normal,RSSSF
+2015-0026,Independente Tucuruí,Joãozinho,82,,penalti,RSSSF
+2015-0027,Parauapebas,Magno,30,,normal,RSSSF
 2015-0028,Remo,Rafael Paty,55,,normal,RSSSF
 2015-0028,Parauapebas,Magno,1,,normal,RSSSF
 2015-0028,Parauapebas,Juninho,42,,normal,RSSSF
@@ -2212,12 +2212,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0029,Castanhal,Bill,65,,normal,RSSSF
 2015-0030,São Francisco-PA,Cadu,22,,normal,RSSSF
 2015-0030,São Francisco-PA,Cadu,66,,normal,RSSSF
-2015-0031,São Francisco-PA,Gerson Cipoal,86,,normal,RSSSF
-2015-0031,Remo,Flávio Caça-Rato,35,,normal,RSSSF
-2015-0032,Remo,Eduardo Ramos,83,,normal,RSSSF
-2015-0033,Parauapebas,Magno,41,,falta,RSSSF
-2015-0033,Parauapebas,Magno,51,,falta,RSSSF
-2015-0033,Parauapebas,Juninho,74,,normal,RSSSF
+2015-0031,Parauapebas,Magno,41,,falta,RSSSF
+2015-0031,Parauapebas,Magno,51,,falta,RSSSF
+2015-0031,Parauapebas,Juninho,74,,normal,RSSSF
+2015-0032,São Francisco-PA,Gerson Cipoal,86,,normal,RSSSF
+2015-0032,Remo,Flávio Caça-Rato,35,,normal,RSSSF
+2015-0033,Remo,Eduardo Ramos,83,,normal,RSSSF
 2015-0034,Cametá,Cassiano,38,,normal,RSSSF
 2015-0035,Paysandu,Leandro Cearense,46,,normal,RSSSF
 2015-0035,Paysandu,Yago Pikachu,55,,normal,RSSSF

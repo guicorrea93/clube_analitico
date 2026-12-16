@@ -585,6 +585,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ceará 0-0 Fortaleza (1961-10-22)
 - só na RSSSF (não achado no ogol): Usina Ceará 1-0 Calouros do Ar (1961-12-17)
 - só na RSSSF (não achado no ogol): Ceará 1-0 Usina Ceará (1962-01-14)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Fortaleza 1961-10-22 -> 1961-06-11, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1962
@@ -1370,6 +1371,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - Uniclinic — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Atlético Cearense)
 - Uruburetama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Uruburetama)
+- 12 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Uruburetama 1999-03-31 -> 1999-04-03, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2000
 
@@ -1404,6 +1406,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Juazeiro-CE tabela [18, 5, 5, 8, 18, 29] jogos [18, 4, 6, 8, 18, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Atlético Cearense x Ceará (2001-06-30): RSSSF 1-6, ogol 1-4; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x Itapajé (2001-07-01): RSSSF 8-0, ogol 5-0; fica o da RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Itapajé 2001-05-27 -> 2001-05-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2002
 
@@ -1472,6 +1475,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Quixadá x Ferroviário-CE (2006-02-22): RSSSF 2-1, ogol 3-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Maranguape x Ferroviário-CE, ogol 2006-01-19); fica a do ogol
 - jogo só no ogol, incluído em SEMIFINALS:: Ceará 4-0 Icasa (2006-03-30)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Maranguape x Ferroviário-CE 2006-01-19 -> 2006-01-25, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2007
 
@@ -1635,6 +1639,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Guarany x Horizonte, ogol 2011-03-31); fica a do ogol
 - jogo só no ogol, incluído em Final: Horizonte 2-2 Guarani de Juazeiro (2011-05-11)
 - jogo só no ogol, incluído em Final: Guarani de Juazeiro 4-0 Horizonte (2011-05-14)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Tiradentes-CE x Itapipoca 2011-04-10 -> 2011-04-06, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol dão 3-1 (BRACE1-005))
 
 ### 2012
@@ -1685,7 +1690,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Ceará 0-1 Atlético Cearense (2018-04-01)
 - jogo só no ogol, incluído em Final: Ceará 2-1 Fortaleza (2018-04-05)
 - jogo só no ogol, incluído em Final: Fortaleza 1-2 Ceará (2018-04-08)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Fortaleza x Ceará 2018-03-04 -> 2018-02-04, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Fortaleza x Ceará 2018-03-04 -> 2018-02-04, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 2019
 

@@ -467,6 +467,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-GO)
 - Nacional — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-GO x Anápolis 1968-06-27 -> 1968-06-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1969
 
@@ -569,6 +570,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itumbiara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itumbiara)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ipiranga-GO x Itumbiara 1972-08-06 -> 1972-08-16, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1973
 

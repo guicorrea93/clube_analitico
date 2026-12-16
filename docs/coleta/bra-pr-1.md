@@ -231,6 +231,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Britânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Britânia)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional-PR)
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Britânia 1918-10-27 -> 1919-01-05, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1919
 
@@ -260,6 +261,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Esperança — clube que o ogol não tem; entra só pela RSSSF
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional-PR)
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Água Verde x Coritiba 1920-12-26 -> 1921-01-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1921
 
@@ -360,6 +362,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Campo Alegre — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Campo Alegre)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Universal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Universal-PR)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Água Verde x Athletico-PR 1925-12-27 -> 1926-01-10, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - campeão pela lista oficial, Athletico-PR; o 1º pela soma dos jogos da última fase é Água Verde (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1926
@@ -1059,7 +1062,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Seleto — clube que o ogol não tem; entra só pela RSSSF
 - Tavorense — clube que o ogol não tem; entra só pela RSSSF
 - União Olímpico — clube que o ogol não tem; entra só pela RSSSF
-- 132 datas corrigidas (datas_corrigidas.csv; ex.: Palestra Itália x Britânia 1961-01-05 -> 1961-05-01, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
+- 133 datas corrigidas (datas_corrigidas.csv; ex.: Palestra Itália x Britânia 1961-01-05 -> 1961-05-01, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1962
 
@@ -1840,6 +1843,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Primavera-PR 1-0 Britânia (None)
 - só na RSSSF (não achado no ogol): Seleto 2-0 Primavera-PR (None)
 - só na RSSSF (não achado no ogol): Seleto 2-1 Britânia (None)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-PR x Grêmio Maringá 1965-08-22 -> 1965-05-16, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Primavera-PR 1-0 Britânia
 
 ### 1966
@@ -2197,7 +2201,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pontagrossense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pontagrossense)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — clube que o ogol não tem; entra só pela RSSSF
-- 62 datas corrigidas (datas_corrigidas.csv; ex.: Iguaçu x Pontagrossense  -> 1973-04-22, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 122 datas corrigidas (datas_corrigidas.csv; ex.: Iguaçu x Pontagrossense  -> 1973-04-22, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 28 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1974
@@ -2267,7 +2271,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
-- 4 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Colorado-PR 1976-03-06 -> 1977-03-06, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
+- 7 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Colorado-PR 1976-03-06 -> 1977-03-06, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 
 ### 1977
 
@@ -2454,7 +2458,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - A. C. Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio Maringá x Londrina 1981-11-02 -> 1981-11-22, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 8 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio Maringá x Londrina 1981-11-02 -> 1981-11-22, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1982
 
@@ -2657,7 +2661,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
-- 86 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Matsubara  -> 1987-02-08, Futebol Nacional (jogo sem data na página; BRAPR1-005))
+- 123 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Matsubara  -> 1987-02-08, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 26 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - campeão pela lista oficial, Pinheiros-PR; o 1º pela soma dos jogos da última fase é Athletico-PR (desempate, jogo extra ou pontos tirados fora de campo)
 
@@ -2675,7 +2679,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
-- 110 datas corrigidas (datas_corrigidas.csv; ex.: Pinheiros-PR x Cascavel 1988-07-03 -> 1988-07-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 111 datas corrigidas (datas_corrigidas.csv; ex.: Pinheiros-PR x Cascavel 1988-07-03 -> 1988-07-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 23 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1989
@@ -3106,6 +3110,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Athletico-PR x Paraná 1998-05-24 -> 1998-05-31, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1999
@@ -3207,6 +3212,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo do ogol tirado junto com o da RSSSF: JMalucelli 1-1 Galo Maringá (2007-01-31)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Cascavel CR x Engenheiro Beltrão, ogol 2007-01-21); fica a do ogol
 - jogo só no ogol, incluído em First Phase: Iguaçu 0-0 Nacional-PR (2007-02-25)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Cascavel CR x Engenheiro Beltrão 2007-01-21 -> 2007-02-21, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2008
 

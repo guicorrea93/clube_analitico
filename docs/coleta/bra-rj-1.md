@@ -167,6 +167,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Fase única / -: Football and Athletic tabela [6, 1, 0, 5, 2, 9] jogos [6, 2, 0, 4, 2, 10] — placar diverge entre RSSSF e ogol em Fluminense x Football and Athletic (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Paysandu-RJ x Fluminense, ogol 1907-06-16); fica a do ogol
 - jogo só no ogol, incluído em Fase única: Botafogo 1-0 Football and Athletic (1907-09-29)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Paysandu-RJ x Fluminense 1907-06-16 -> 1907-06-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - campeão pela lista oficial, Fluminense; o 1º pela soma dos jogos da última fase é Botafogo (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1908
@@ -664,6 +665,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - jogo só no ogol, incluído em 2º Turno: Fluminense 1-0 SC Brasil-RJ (1928-08-12)
 - jogo só no ogol, incluído em 2º Turno: América-RJ 2-2 Botafogo (1928-09-30)
 - jogo só no ogol, incluído em 2º Turno: Vasco 4-0 Villa Isabel (1928-10-07)
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Fluminense x Syrio e Libanez 1928-09-23 -> 1928-09-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0; D-59 A, BRARJ1-010))
 - campeão pela lista oficial, América-RJ; o 1º pela soma dos jogos da última fase é Vasco (desempate, jogo extra ou pontos tirados fora de campo)
 
@@ -1212,7 +1214,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1964
 
-- sem ocorrências
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Olaria x América-RJ 1964-10-04 -> 1964-10-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1965
 
@@ -1265,6 +1267,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - placar diferente no ogol — Olaria x Bonsucesso (1972-04-19): RSSSF 2-0, ogol 0-2; fica o da RSSSF
 - placar diferente no ogol — Bonsucesso x Olaria (1972-08-13): RSSSF 1-0, ogol 0-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Olaria x São Cristóvão, ogol 1972-08-26); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Olaria x São Cristóvão 1972-08-26 -> 1972-08-20, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1973
 
@@ -1330,6 +1333,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Olaria 1-1 Goytacaz (1976-07-04)
 - só na RSSSF (não achado no ogol): Portuguesa-RJ 1-1 América-RJ (1976-08-11)
 - só na RSSSF (não achado no ogol): Madureira 0-1 Bonsucesso (1976-08-11)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vasco x São Cristóvão 1976-04-14 -> 1976-03-14, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1977
 
@@ -1529,6 +1533,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Flamengo 1-3 Vasco, ogol Vasco 3-1 Flamengo (1982-11-20); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 0-2 Botafogo, ogol Botafogo 2-0 Bangu (1982-11-21); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Vasco x Portuguesa-RJ, ogol 1982-08-31); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Vasco 1982-09-29 -> 1982-10-03, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1983
 
@@ -2215,6 +2220,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Saquarema FC 2-2 São Cristóvão (1992-12-13)
 - só na RSSSF (não achado no ogol): Barra Mansa 4-0 Paduano (1992-12-13)
 - só na RSSSF (não achado no ogol): Olympico FC 9-1 AA Cabofriense (1992-12-20)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Volta Redonda x Americano-RJ 1992-09-30 -> 1992-08-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1993
 
@@ -2393,6 +2399,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Friburguense 0-1 Madureira (1993-06-27)
 - só na RSSSF (não achado no ogol): Goytacaz 1-0 Entrerriense (1993-06-27)
 - só na RSSSF (não achado no ogol): Vasco 0-0 Fluminense (1993-06-16)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vasco x América-RJ 1993-05-26 -> 1993-04-26, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1994
@@ -2409,6 +2416,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Fluminense 1-1 Vasco, ogol Vasco 1-1 Fluminense (1994-04-17); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 1-1 Fluminense, ogol Fluminense 1-1 Botafogo (1994-04-22); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Americano-RJ x Olaria, ogol 1994-03-20); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Olaria 1994-03-20 -> 1994-02-20, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vencedor da final pelos jogos (Flamengo) diferente do campeão oficial (Vasco); fica o oficial
 
 ### 1995
@@ -2431,6 +2439,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Itaperuna x Entrerriense, ogol 1995-03-02); fica a do ogol
 - mando invertido no ogol — RSSSF Campo Grande-RJ 1-5 Fluminense, ogol Fluminense 5-1 Campo Grande-RJ (1995-02-23); fica a RSSSF
 - só na RSSSF (não achado no ogol): Entrerriense 3-2 Barra FC (1995-03-23)
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Itaperuna x Entrerriense 1995-03-02 -> 1995-01-29, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1996
 
@@ -2491,7 +2500,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Flamengo 1-0 Vasco (1997-07-02)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Vasco x Flamengo (1997-05-18)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Flamengo x Americano (1997-06-01)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Flamengo 1997-05-14 -> 1997-07-01, RSSSF ("rescheduled to Jul 1; Flamengo didn't play") e Futebol Nacional (01/07); BRARJ1-010)
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Flamengo 1997-05-14 -> 1997-07-01, RSSSF ("rescheduled to Jul 1; Flamengo didn't play") e Futebol Nacional (01/07); BRARJ1-010)
 - 2 placares corrigidos (placares_corrigidos.csv, RSSSF e Futebol Nacional ("rescheduled to Jul 1; Flamengo didn't play"; D-59 A, BRARJ1-010))
 
 ### 1998

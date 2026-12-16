@@ -612,7 +612,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Galícia x Botafogo-BA 1944-04-13 -> 1944-04-18, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Galícia x Botafogo-BA 1944-04-13 -> 1944-04-18, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1944
 
@@ -816,6 +816,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Galícia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Galícia)
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ypiranga-BA x Botafogo-BA 1956-05-05 -> 1956-08-05, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1957
 
@@ -1621,6 +1622,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): São Francisco 1996 2-1 Ypiranga-BA (1997-02-16)
 - só na RSSSF (não achado no ogol): São Francisco 1996 0-1 Bahia (None)
 - só na RSSSF (não achado no ogol): Bahia 5-1 São Francisco 1996 (None)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Jequié x Itabuna-BA 1997-04-21 -> 1997-04-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1998
 
@@ -1663,6 +1665,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Poções tabela [18, 8, 3, 7, 36, 36] jogos [18, 8, 3, 7, 36, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Fluminense-BA tabela [18, 5, 4, 9, 20, 29] jogos [18, 5, 4, 9, 20, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 15 jogos (ex.: Camaçari x Vitória, ogol 2000-04-01); fica a do ogol
+- 12 datas corrigidas (datas_corrigidas.csv; ex.: Vitória x Bahia 2000-04-01 -> 2000-04-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2001
 
@@ -1726,6 +1729,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo A: Atlético-BA tabela [8, 4, 0, 4, 9, 11] jogos [8, 4, 0, 4, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo A: Atlético-BA tabela [8, 4, 0, 4, 9, 11] jogos [8, 4, 0, 4, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Juazeiro x Bahia, ogol 2005-01-26); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Juazeiro x Bahia 2005-01-26 -> 2005-03-26, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Vitória
 
 ### 2006
@@ -1777,6 +1781,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Itabuna-BA x Vitória (2008-02-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Ipitanga x Vitória da Conquista (2008-03-16): RSSSF 1-2, ogol 0-2; fica o da RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Camaçari x Fluminense-BA 2008-03-05 -> 2008-03-08, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2009
 

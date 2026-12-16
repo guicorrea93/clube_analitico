@@ -1467,6 +1467,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Paulistano-PE x Santo Amaro-PE 1986-04-20 -> 1986-04-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
 
 ### 1987
@@ -1635,6 +1636,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Sport x Náutico 1996-04-10 -> 1996-05-05, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sport
 
 ### 1997
@@ -1691,6 +1693,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Sport x Unibol Pernambuco, ogol 2000-03-03); fica a do ogol
 - jogo só no ogol, incluído em Second Stage: Ferroviário Serra Talhada 0-3 Vitória das Tabocas (2000-04-23)
 - só na RSSSF (não achado no ogol): Ferroviário Serra Talhada 0-2 Santa Cruz (2000-04-29)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Porto-PE x Unibol Pernambuco 2000-04-16 -> 2000-04-22, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2001
 
@@ -1713,6 +1716,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2002
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Santa Cruz x Santo Amaro-PE, ogol 2002-06-09); fica a do ogol
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Santa Cruz x Santo Amaro-PE 2002-06-09 -> 2002-05-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2003
 
@@ -1756,6 +1760,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - jogo só no ogol, incluído em Second Stage: Santa Cruz 0-0 1º de Maio de Petrolina (2003-04-18)
 - jogo só no ogol, incluído em Second Stage: 1º de Maio de Petrolina 1-3 Santo Amaro-PE (2003-04-24)
 - jogo só no ogol, incluído em Second Stage: Petrolina 1-1 1º de Maio de Petrolina (2003-05-04)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Central x Santo Amaro-PE 2003-03-30 -> 2003-04-06, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vice pela Wikipédia: Santa Cruz (Futebol Nacional e Wikipédia (Santa Cruz); o 2º da tabela é o Náutico)
 
 ### 2004

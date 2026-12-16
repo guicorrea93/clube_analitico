@@ -1534,6 +1534,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2015
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Castanhal x Parauapebas, ogol 2015-03-17); fica a do ogol
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Castanhal x Independente Tucuruí 2015-03-17 -> 2015-02-19, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2016
 
