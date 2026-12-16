@@ -1,0 +1,16 @@
+{
+ "slug": "chn-1",
+ "nome": "Campeonato Chinês",
+ "nome_curto": "Chinês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CHN",
+ "pais_nome": "China",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Chinês",
+ "menu_painel": "China · 1ª divisão",
+ "do_painel": "do Campeonato Chinês",
+ "o_painel": "o Campeonato Chinês",
+ "observacao": "Jia-A League (1994-2003) e Chinese Super League (2004 em diante); de 1951 a 1993 (amador e semiprofissional) na parte 2"
+}

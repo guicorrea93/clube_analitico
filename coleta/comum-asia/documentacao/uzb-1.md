@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7813 (7806 com placar); **gols:** 22360; **gols com autor:** 10030 (45%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 11 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 8f85e2e7.
 - **Observação da competição:** Oliy Liga (1992-2017) e Super Liga (2018 em diante); desde a independência (o campeonato da república soviética, de 1926 a 1991, não entra)
 
 ## 2. Edições, fontes e regras

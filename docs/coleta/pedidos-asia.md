@@ -573,7 +573,7 @@ abaixo).
    independência). 7.813 jogos, 41 clubes, 10.030 gols com autor, sem cartões. Fontes: RSSSF (`tableso/`, uma página por
    temporada, e as listas de campeões, de trocas de nome e de fundação), ogol "liga-usbequistao" (2009 em diante),
    Wikipédia en (temporadas com tabela e matriz, clubes). Relatório em `docs/coleta/uzb-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** 8f85e2e7 (16/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py uzb-1` -> OK (35 edições, 7.813 jogos, 41 clubes novos). Varreduras: só "clube
    2 jogos no mesmo dia" em 3 casos que estão assim na RSSSF (1995: o Nurafshon 0-3 Neftchi dado com a data de outro jogo
    do Neftchi; 2001: Academia e Neftchi com dois jogos na mesma rodada, um deles adiado), explicados na edição.
@@ -597,3 +597,34 @@ abaixo).
    de 2000); 2018 (as duas fases e a classificação pelos grupos); os jogos dados (a tabela da RSSSF de 1992, 1994 e 1995
    sem os gols deles; o Obod de 2017); 2001 (mandos repetidos e jogos que faltam).
 8. **Próximo:** China (`chn-1`), com o escopo antes (o campeonato nacional desde 1951 ou só desde a Jia-A, 1994).
+
+## Recado de fim de coleta — `chn-1` (parte 1: 1994 a 2026) — 16/12/2026
+
+1. **Feito:** Campeonato Chinês, parte 1 do escopo de 16/12 (opção C, de 1951 a 2026, em duas partes): as 33 temporadas
+   profissionais, de 1994 a 2026 (Jia-A e Super League). 6.891 jogos, 47 clubes, 4.930 gols com autor, sem cartões.
+   Fontes: ogol "china-super-league" (jogos de todas menos 2002 e 2003), RSSSF (`tablesc/`, tabelas e jogos, autores de
+   2001 a 2010), Wikipédia en (lista de campeões, temporadas, clubes). Relatório em `docs/coleta/chn-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py chn-1` -> OK (33 edições, 6.891 jogos, 47 clubes novos). Varreduras: nada.
+4. **Ao agente 1:** carregar `chn-1` (país novo: `CHN`, China, AFC). É a parte 1: a parte 2 (1951 a 1993) vem depois no
+   mesmo pacote (as edições novas entram com a mesma competição). 2003 sem campeão (título cassado). 2020: "Primeira
+   fase" (grupos A e B) e o mata-mata de ida e volta da segunda fase (quartas, semifinais, disputas do 3º ao 15º lugar,
+   final); a classificação de 2020 sai das disputas, com `pontos` vazio. 2021: "Primeira fase" e "Segunda fase" (grupos
+   "Título" e "Rebaixamento"). A temporada de 2021 termina em 2022 (`ano_fim`).
+5. **Decisões:** campeão pela lista da RSSSF; 2003 sem campeão. Do agente, pelos artigos dos clubes e pelo código do
+   clube no ogol (regra D-29 a; motivos no `clubes_chn.py`): os nomes de patrocínio são do mesmo clube; mudança de cidade
+   é o mesmo clube (Beijing Chengfeng = Shanghai International = Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City
+   = Shenyang Ginde = Changsha Ginde = Guangzhou R&F; Chongqing Liangjiang Athletic = Wuhan Qianwei = Chongqing Lifan;
+   Shanghai Shenxin = Nanchang Hengyuan; Yanbian Funde = Jilin Samsung de 1994); separados: Dalian Shide ≠ Dalian
+   Professional (refundado em 2009) ≠ Dalian Yingbo; Guangzhou FC ≠ Guangzhou City ≠ Guangzhou Matsunichi; Qingdao Hainiu
+   ≠ Qingdao FC ≠ Qingdao West Coast; Liaoning Whowin ≠ Liaoning Tieren. Correções com prova em `explicacoes.py`: o
+   "Beijing Hongdeng" do ogol em 2004 é o Beijing Guoan; o mando invertido de 2022; o Wuhan excluído em 2008 (todos os
+   jogos 0-3). **Nada espera o Guilherme.**
+6. **Não deu:** diferenças RSSSF x ogol que nenhuma terceira fonte resolve (2005 e 2007, ida e volta trocadas numa das
+   duas; 1999, um jogo sem data); 2002 com 209 de 210 jogos; autores só de 2001 a 2010. Fonte que resolveria: o site da
+   CSL (csl-china.com) ou o FBref.
+7. **Onde a revisão deve olhar primeiro:** a identidade (as linhagens com mudança de cidade e os três Dalian); 2020 (a
+   classificação pelas disputas) e 2021; 2003 sem campeão; 2008 (o Wuhan); os pares com ida e volta trocadas (2005,
+   2007, 2008, 2023).
+8. **Próximo:** a parte 2 da China (1951 a 1993), sem novo escopo (já aprovado); depois o Iraque (`irq-1`), com o
+   escopo antes.
