@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -250,6 +250,28 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o \"ASI Abengourou Issia-Wazzi\" de "
         "1991 e 1993 entrou como AS Indenié; \"San Pedro\" até 2014 é o Séwé Sport e depois o FC San-Pédro; \"Bouaké\" "
         "até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.",
+    ],
+    "lby-1": [
+        "Edições sem jogos: 1988/89 a 1990/91, 1994/95, 1995/96 e 1997/98 (só o campeão da lista da RSSSF); 1987/88 só "
+        "com as 3 primeiras rodadas (a classificação fica só com o campeão); 1993/94 e 1996/97 só com o jogo do título (a "
+        "classificação é a das tabelas dos grupos); 1998/99 só com a rodada 10 e 2000 só com parte das rodadas (as tabelas "
+        "dão a classificação). Fonte que resolveria: o arquivo da federação líbia (LFF) ou jornais de Trípoli e Benghazi.",
+        "1992/93: os jogos vêm da tabela de confrontos da página (sem datas, 10 células em branco), que não fecha com a "
+        "tabela final em nenhum clube; sem outra fonte, fica a tabela de confrontos.",
+        "2025/26: os jogos vêm do ogol (a RSSSF só tem as tabelas); 5 jogos sem placar no ogol (\"ANU\", \"DA\") e alguns "
+        "placares diferentes da tabela da RSSSF.",
+        "Divergências pequenas sem terceira fonte de jogos (a tabela da Wikipédia en confirma a da RSSSF): 1968/69 "
+        "(Darnes), 1983/84 (Al-Dhahra e Darnes), 2002/03 (Al-Tersana e Al-Dhahra, um gol), 2003/04 (Al-Akhdar, um gol). "
+        "Mando repetido na página em alguns pares (2000, 2003/04, 2008/09, 2017/18, 2021/22): não muda a tabela.",
+        "2005/06: dois clubes da 2ª divisão (Al-Soukour e Al-Harati) jogaram o grupo de acesso e rebaixamento e entram na "
+        "classificação. 2007/08: a repescagem com clubes da 2ª divisão ficou fora. 1978/79: sem campeão (RSSSF); a "
+        "Wikipédia dá o Darnes por votação da LFF (decisão do Guilherme, 16/12).",
+        "Autores dos gols quase só nos jogos do título (as páginas não trazem); cartões, nenhum; artilheiros, nenhum "
+        "conferido. O ogol só tem jogos de 2009/10 e de 2020/21 em diante (conferência e, em 2025/26, a base).",
+        "Identidade a conferir: \"Al-Ahli\" sozinho é o de Trípoli ou o de Benghazi pela tabela do ano (1998/99: "
+        "Benghazi; 2001/02 a 2004/05: Trípoli); Al-Shurta = Ittihad Al-Shurta = Polic; Al-Ittihad Al-Askari = Military "
+        "Union (ogol); Al-Bashaer (1982/83) e Al-Bashayer (2023/24) ficaram separados; Al-Wiffak de Benghazi (1998/99) e "
+        "Al-Wifaq de Sabratha separados; Al-Tahra (2001/02, \"[Tarhurah?]\") e Al-Thahra (2021/22) separados.",
     ],
 }
 

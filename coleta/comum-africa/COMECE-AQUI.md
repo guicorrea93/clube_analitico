@@ -87,8 +87,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 10 | 10 |  | Mali (MLI) | `mli-1` | pronto |
 | 11 | 11 |  | Costa do Marfim (CIV) | `civ-1` | pronto |
 | 12 | 12 |  | Nigéria (NGA) | `nga-1` | pronto |
-| 13 | 13 |  | Líbia (LBY) | `lby-1` | **próximo** |
-| 14 | 14 |  | Congo (CGO) | `cgo-1` |  |
+| 13 | 13 |  | Líbia (LBY) | `lby-1` | pronto |
+| 14 | 14 |  | Congo (CGO) | `cgo-1` | **próximo** |
 | 15 | 15 |  | Zâmbia (ZAM) | `zam-1` |  |
 | 16 | 16 |  | Gana (GHA) | `gha-1` | pronto |
 | 17 | 17 |  | Guiné (GUI) | `gui-1` |  |
@@ -145,7 +145,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cod-1` Campeonato da RD Congo | 63 (1964–2025/26) | 4.451 | 126 | ce3dedc8 (no GitHub) | sim |
 | `sdn-1` Sudanês | 61 (1962–2026) | 4.497 | 53 | c5fe5c56 (no GitHub) | não |
 | `mli-1` Maliano | 56 (1966–2025/26) | 4.554 | 52 | "Coleta Mali (mli-1)..." (02/12; teste OK) | não |
-| `civ-1` Marfinense | 67 (1960–2025/26) | 5.007 | 58 | pronto em 15/12, sem commit (teste de carga OK) | não |
+| `civ-1` Marfinense | 67 (1960–2025/26) | 5.007 | 58 | "Coleta Costa do Marfim (civ-1)..." (15/12; teste OK) | não |
+| `lby-1` Líbio | 54 (1963/64–2025/26) | 5.859 | 76 | pronto em 16/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -177,7 +178,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     (RC5-084, RC5-083 + TAN1-001 + RSA1-009, RC5-077, 076, 078, 082, 086, EGY1-008 e NGA1-003 feitos em 15/12; COD1-009 fechado pelo Guilherme em 16/12 (artilheiros só onde duas fontes se conferem); CMR1-004 espera 3ª fonte; os outros ids, registro no fim de `docs/coleta/pedidos-africa.md`).
 13a. `civ-1` (Costa do Marfim): escopo aprovado pelo Guilherme em 15/12 (1960 a 2025/26, 67 edições, a lista da RSSSF =
     Wikipédia; fora 1956 e 1958, da era colonial). Pacote pronto em 15/12 (teste de carga OK; recado no fim de
-    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `lby-1` (Líbia): escopo antes.
+    `docs/coleta/pedidos-africa.md`); no GitHub (b92c5b59).
+13b. `lby-1` (Líbia): escopo aprovado pelo Guilherme em 16/12 (1963/64 a 2025/26, 54 edições: 51 campeões e 3 não
+    terminadas; 1978/79 sem campeão, com a nota do Darnes por votação da LFF). Pacote pronto em 16/12 (teste de carga
+    OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme. Depois, `cgo-1`
+    (Congo): escopo antes.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -435,6 +440,20 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Líbia (`lby-1`):**
+- **Escopo (pesquisa de 15/12; o Guilherme aprovou em 16/12):** o campeonato nacional de 1963/64 a 2025/26, como a lista
+  da RSSSF (`libchamp.html`, "a national league championship exists since 1963"): 51 campeões e 3 edições não terminadas
+  (1978/79, 2010/11, 2018/19), 54 edições; os anos sem campeonato (1979-82, 2011-13, 2014/15, 2016/17, 2019/20) não são
+  edição. Duas metades, fora 1966/68 (uma edição), 1987, 2000, 2016 e 2021 (a Wikipédia chama 2016 e 2021 de "2015–16" e
+  "2020–21"). Fora: os regionais de antes de 1963, a copa, a supercopa, as divisões de baixo e a liga da base de Wheelus.
+- 1978/79: a RSSSF dá "not finished"; a Wikipédia dá o Darnes "after a vote by the LFF": fica sem campeão, com a nota
+  (decisão do Guilherme, 16/12, como a D-44).
+- Pontos: 2-1-0 até 1985/86 e em 1992/93; "3-2-1 point system" em 1987 e 1991/92; 3-1-0 desde 1993/94.
+- ogol (`liga-libia`, 60 edições, mas jogos só em 2009/10 e de 2020/21 em diante): conferência; a base dos jogos em
+  2025/26 (a RSSSF só tem as tabelas), com `Edicao.ogol_fases` ("1" a "4" grupos, "A"/"B" fase final, "F" final).
+- Wikipédia en: lista "Champions by season" (em marcadores, `wiki_tabelas.campeoes`) e artigos de temporada
+  ("Libyan Premier League 1968-69", "2013–14 Libyan Premier League"; 49 de 54), a terceira fonte das tabelas.
 
 **Costa do Marfim (`civ-1`):**
 - **Escopo (pesquisa de 09/12; o Guilherme aprovou em 15/12):** o campeonato nacional de 1960 a 2025/26 (67 edições),
@@ -696,6 +715,24 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Líbia):**
+- A 1ª divisão começa em "First level" (até 1987), "League Division 1" (2006/07 a 2021/22) ou "Premier League" (2004/05,
+  2005/06, 2022/23 em diante; o índice do topo repete o título); acaba na copa ("Cup", "Cup 2025", "Al-Fateh Cup"), na
+  supercopa, nas outras divisões ("Second level", "League Division 2", "First Division" = a 2ª divisão de 2022/23 em
+  diante) ou na navegação do fim ("1964/65", "1949-62"). A liga da base aérea de Wheelus (1967/68) fica fora.
+- **Cidade entre colchetes na linha da tabela** ("4.Al-Ahli  30 13 12 5 48-31 51  [Tripoli]"): vai para junto do nome; é o
+  que separa o Al-Ahli de Trípoli do de Benghazi. Nos jogos, "Al-Ahli" sozinho vai no `Edicao.nomes`; o ogol escreve
+  "Al-Ahli SC" (Trípoli) e "Al-Ahly SC" (Benghazi) (`clubes_lby.EXATOS`).
+- **Grupos da 2ª fase** ("Final Stage", "Super Division", "Championship Playoff", "Relegation Playoff",
+  "Promotion/Relegation" com "Group 1", "Group A" dentro): o leitor comum voltava à 1ª fase num "Group 1" depois da fase
+  final; aqui o título do grupo ganha "(Final Stage)" e a fase fica. 2024/25: o "Championship Playoff" (6 clubes, com
+  rodadas) é o "Hexagonal final" (uma rodada nova depois de "Desempate..." volta à 1ª fase no leitor comum).
+- Linhas dos campeões regionais ("Western province: Ittihad Tripoli (beat Ahly Tripoli 3-2 in a playoff)") não são jogo
+  (`IGNORAR`). 1991/92: a 3ª coluna é o local (vai para a cidade do jogo).
+- 1992/93: a tabela de confrontos sem cabeçalho de siglas ("Afriqi   xxx 0-0 ..."), lida pelo `matriz_nomes` (a diagonal
+  "xxx" sai do nome).
+- Repescagem com clubes da 2ª divisão (2007/08, "Promotion/Relegation Playoff") fica fora do pacote, como no nga-1.
 
 **RSSSF (Costa do Marfim):**
 - **W.O. com dois placares** (1998 a 2016: "awarded 2-0 to the winners and 0-5 against the losers"): o jogo fica com o

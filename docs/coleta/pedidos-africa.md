@@ -1189,3 +1189,51 @@ Nenhuma divergência com a tabela publicada mudou nas 6 ligas.
 civ-1); as linhas da fr sem fonte citada ficam de fora. **Fica esperando:** CMR1-004 (3ª fonte
 para as datas de cmr 2017/2018 e nga 2008/09: o footballdatabase.eu e o transfermarkt bloqueiam o acesso; a RSSSF bateu
 com a Wikipédia en nos 2 jogos conferidos).
+
+## Recado de fim de coleta — lby-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `lby-1` (Campeonato Líbio), 54 edições de 1963/64 a 2025/26 (51 com campeão e 3 não terminadas:
+   1978/79, 2010/11, 2018/19); 5.859 jogos (5.543 da RSSSF, 316 do ogol em 2025/26; 49 decididos fora de campo, 2 com só
+   o vencedor, 4 abandonados, 80 não jogados ou anulados); 12.958 gols, 3 jogos com autor; 0 cartões; 76 clubes, todos
+   novos; nenhum artilheiro. Fontes: RSSSF (lista de campeões, sem vice; página de cada temporada), ogol (liga-libia:
+   conferência de 2009/10 e de 2020/21 em diante; a base dos jogos de 2025/26), Wikipédia em inglês (lista de campeões e
+   tabela de 49 temporadas, a terceira fonte).
+2. **Commit:** o deste recado (`Coleta Líbia (lby-1): 54 edições, 5.859 jogos`).
+3. **Teste de carga:** `lby-1: 54 edições, 5859 jogos, 76 clubes novos -> OK` (numa cópia do banco).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `lby-1`; **país novo: LBY (Líbia, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: duas metades, fora 1966/68 (uma edição de 1966 a 1968), 1987, 2000, 2016 e 2021 (ano civil);
+   - **pontos**: 2-1-0 até 1985/86 e em 1992/93; 3-2-1 em 1987 e 1991/92; 3-1-0 desde 1993/94;
+   - **6 edições "sem jogos"** (só o campeão: 1988/89, 1989/90, 1990/91, 1994/95, 1995/96, 1997/98), **5 com "jogos
+     incompletos"** (1987/88 só com o campeão na classificação; 1993/94 e 1996/97 só com o jogo do título; 1998/99 só
+     com a rodada 10; 2000 com parte das rodadas) e **3 não terminadas, sem campeão** (1978/79 sem jogos; 2010/11 só com
+     a tabela no abandono; 2018/19 com os jogos até o abandono);
+   - fases novas: "Hexagonal final" em 2024/25 (o playoff do título, 6 clubes, com rodadas, depois dos grupos da fase
+     final; nível acima da fase final).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional desde 1963/64, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); os anos sem
+     campeonato não são edição; fora os regionais de antes de 1963, a copa, a supercopa, as divisões de baixo e a liga da
+     base aérea de Wheelus (1967/68, na mesma página de 1966/68);
+   - 1978/79: sem campeão (RSSSF "not finished"); a Wikipédia dá o Darnes "after a vote by the LFF": fica na observação
+     (decisão do Guilherme, 16/12, como a D-44);
+   - nomes: a transliteração da RSSSF recente, com a cidade quando o nome se repete ("Al-Ahli de Trípoli", "Al-Ahli de
+     Benghazi", "Al-Ittihad de Trípoli", "Al-Ittihad de Misrata"); "Al-Ahli" sozinho pela tabela do ano; Al-Shurta =
+     Ittihad Al-Shurta = Polic; Al-Ittihad Al-Askari = Military Union (ogol);
+   - 2007/08: a repescagem do 13º com três clubes da 2ª divisão fica fora (como o NGA1-002 e o RC5-086); 2005/06: o grupo
+     de acesso e rebaixamento fica (10 clubes da 1ª divisão e 2 da 2ª, que entram na classificação);
+   - 2025/26: os jogos vêm do ogol (a RSSSF só tem as tabelas e a final); 1992/93: os jogos vêm da tabela de confrontos.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos de 1988/89 a 1990/91, 1994/95 a 1997/98 e a maior parte de 1987/88, 1993/94,
+   1996/97, 1998/99 e 2000 (fonte que resolveria: o arquivo da federação líbia ou jornais de Trípoli e Benghazi); o vice
+   (a lista não tem; sai da tabela onde há); os autores dos gols (as páginas quase não trazem); cartões, nenhum.
+7. **Onde a revisão deve olhar primeiro:** 1992/93 (a tabela de confrontos não fecha com a tabela final em nenhum clube);
+   2025/26 (ogol x tabela da RSSSF: 5 jogos sem placar no ogol e alguns placares diferentes); as divergências pequenas
+   de 1968/69, 1983/84, 2002/03 e 2003/04; o mando repetido na página em alguns pares (2000, 2003/04, 2008/09, 2017/18,
+   2021/22); 2005/06 (os dois clubes da 2ª divisão na classificação); a identidade do Al-Bashaer (1982/83) x Al-Bashayer
+   (2023/24), do Al-Wiffak de Benghazi (1998/99) x Al-Wifaq de Sabratha e do Al-Tahra (2001/02) x Al-Thahra (2021/22),
+   que ficaram separados.
+8. **Próxima competição:** `cgo-1` (Congo), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Líbia (LBY).

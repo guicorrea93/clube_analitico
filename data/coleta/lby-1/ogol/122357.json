@@ -1,0 +1,47 @@
+[
+{
+"id": "5966878",
+"data": "2017-11-16",
+"hora": null,
+"mandante": "Al-Ahli SC",
+"visitante": "Al-Tahaddy SC",
+"mandante_id": "al-ahly-tripoli",
+"visitante_id": "32012",
+"gols_mandante": 0,
+"gols_visitante": 2,
+"resultado": "0-2",
+"fase": "SF",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2017-11-16-al-ahli-sc-al-tahaddy-sc/5966878"
+},
+{
+"id": "5966879",
+"data": "2017-11-16",
+"hora": null,
+"mandante": "Al-Ahly SC",
+"visitante": "Al-Ittihad SC",
+"mandante_id": "18687",
+"visitante_id": "8741",
+"gols_mandante": 1,
+"gols_visitante": 2,
+"resultado": "1-2",
+"fase": "SF",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2017-11-16-al-ahly-sc-al-ittihad-sc/5966879"
+},
+{
+"id": "5966880",
+"data": "2017-11-25",
+"hora": null,
+"mandante": "Al-Ittihad SC",
+"visitante": "Al-Tahaddy SC",
+"mandante_id": "8741",
+"visitante_id": "32012",
+"gols_mandante": 1,
+"gols_visitante": 2,
+"resultado": "1-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2017-11-25-al-ittihad-sc-al-tahaddy-sc/5966880"
+}
+]
