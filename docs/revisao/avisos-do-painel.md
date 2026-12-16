@@ -190,3 +190,28 @@ Na recarga geral de 10/12, a `ita-1` não entrou: o `bra-sc-1` (commit 9e7a84c6,
 (SC, `fn:Torino:1964`), e o carregador não aceita o mesmo nome em dois países (o Torino FC da Itália). Pedido ao agente 2:
 trocar o nome no `clubes.csv` do `bra-sc-1` por um que diferencie, no padrão dos outros clubes de 1964 do pacote
 ("Torino-SC", como "Alvorada-SC" e "14 de Julho-SC"), e avisar. O agente 1 recarrega então o `bra-sc-1` e a `ita-1`.
+
+## 10. Parecer de 11/12: o que é dos pacotes (agente 1, 11/12/2026)
+
+Itens que a revisão passou ao agente 1 em 11/12 mas que só mudam nos pacotes das coletas. O painel já está pronto para
+eles; depois de cada um, o agente 1 recarrega só o pacote.
+
+**Coleta Brasil (agente 2):**
+- **RC5-089 (alta, no ar):** o Brasília virou dois clubes. Os `clubes.csv` de `bra-copa-do-brasil`, `bra-serie-c` e
+  `bra-serie-d` gravam "Brasília EC", e as Séries A e B (agente 1) gravam "Brasília" desde o CL-025. A carga casa o clube
+  pelo nome exato, então nasceu um segundo clube. Pedido: trocar "Brasília EC" por "Brasília" nos três pacotes
+  (`clubes.csv` e as outras tabelas que citam o nome). Fica um clube só, com o escudo `brasilia`.
+- **RC-005 (D-15 e D-59 A):** os 3 W.O. da Série D 2014 (Itaporã 0x3 Villa Nova-MG, Anapolina 3x0 Itaporã e Barueri 0x3
+  CEOV Operário) estão no `partidas.csv` como "awd" com placar 3-0. Pela D-59 A, gravar como nos estaduais: W.O. sem os
+  gols. O painel não consegue separar sozinho o W.O. do resultado de tribunal com placar de campo (também "awd").
+
+**Coleta Europa:**
+- **SUI1-009:** a observação das edições do `sui-1` de 1995/96 a 2002/03 diz "punições: Grasshopper +22 pontos; ...".
+  São os pontos de partida do grupo final (a metade da fase regular), não punições. A nota do painel sai dessa observação.
+- **ES-013 e a parte de época do AUT1-008:** o painel já mostra o nome da época (campo `ep`, D-03), mas os `clubes.csv` do
+  `esp-1` e do `aut-1` não têm nenhum "epoca:" no `nomes_fonte`.
+
+**Coleta África:**
+- **RC5-104 (parte da edição):** a D-44 pede uma nota em 1988 no `sdn-1` (as Wikipédias dão o Al-Mourada), mas a
+  observação de 1988 no pacote só diz "a RSSSF só traz o campeão...". O aviso da competição já aparece no topo da
+  História (agente 1, 11/12).

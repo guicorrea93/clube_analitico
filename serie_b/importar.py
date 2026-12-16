@@ -158,6 +158,10 @@ CORRECOES = {
 # mando trocado na fonte (os gols de cada clube estão certos): (ano, mandante, visitante, data) como vêm; achado QA-009
 MANDO_INVERTIDO = {(1992, "Fortaleza", "Ceará", "1992-02-23"),   # Ceará 2-1 Fortaleza (ogol 2178921 e Bola na Área)
                    (1992, "Ceará", "Fortaleza", "1992-03-15")}   # Fortaleza 0-0 Ceará (ogol 2178932 e Bola na Área)
+# clube trocado na fonte: (ano, mandante, visitante, data) como vêm -> (mandante, visitante) certos. 1981: a RSSSF põe
+# "Comercial-MS" no Grupo E, mas os números da tabela do grupo são os do Comercial de Ribeirão Preto, e o ogol dá o mesmo
+# jogo como América-RJ x Comercial (SP); com o nome certo, o jogo repetido sai abaixo. Achado RC5-088
+CLUBE_TROCADO = {(1981, "América-RJ", "Comercial-MS", "1981-02-02"): ("América-RJ", "Comercial-SP")}
 # pontos na tabela da RSSSF que não são punição (erro de soma da página): (ano, clube); achados SB-005 e SB-015
 AJUSTE_FALSO = {(2008, "Juventude"), (2009, "Juventude"),
                 # o Pleno do STJD devolveu os 3 pontos do Brusque em 18/11/2021 (a Wikipédia en mantém a punição); SB-016
@@ -168,7 +172,11 @@ FASE_DE_BAIXO = re.compile(r"relega|rebaix|repescagem|descenso", re.I)
 
 def corrigir(ano: int, partidas: list[Partida], log: list[str]) -> list[Partida]:
     """Aplica CORRECOES e tira o jogo repetido (mesma fase, mandante, visitante e placar: a página o lista duas
-    vezes; fica o de data mais nova). Achado SB-006. Antes, MANDO_INVERTIDO."""
+    vezes; fica o de data mais nova). Achado SB-006. Antes, CLUBE_TROCADO e MANDO_INVERTIDO."""
+    for p in partidas:
+        if (certo := CLUBE_TROCADO.get((ano, p.mandante, p.visitante, p.data))):
+            log.append(f"{ano}: clube trocado {p.mandante} x {p.visitante} -> {certo[0]} x {certo[1]} ({p.data})")
+            p.mandante, p.visitante = certo
     for p in partidas:
         if (ano, p.mandante, p.visitante, p.data) in MANDO_INVERTIDO:
             p.mandante, p.visitante, p.gm, p.gv = p.visitante, p.mandante, p.gv, p.gm
@@ -192,6 +200,8 @@ def corrigir(ano: int, partidas: list[Partida], log: list[str]) -> list[Partida]
         k = (p.fase, p.mandante, p.visitante, p.gm, p.gv)
         if p.gm is not None and k in vistos and (p.fase.lower().startswith("final") or p.data == vistos[k].data):
             log.append(f"{ano}: jogo repetido retirado: {p.fase} {p.mandante} {p.gm}-{p.gv} {p.visitante} ({p.data})")
+            if vistos[k].rodada is None:   # o que fica herda a rodada da outra fonte (RC5-088: rodada 7 da RSSSF)
+                vistos[k].rodada = p.rodada
             continue
         vistos[k] = p
         saida.append(p)

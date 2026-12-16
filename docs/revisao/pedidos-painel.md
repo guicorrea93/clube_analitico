@@ -626,3 +626,68 @@ local; sobem com a próxima recarga):
   cada época diz "conta na região de hoje".
 - **Teste:** `futebol/testar_telas.py` em 16 competições e edições (446 telas, 0 com erro); varredura 144 linhas e
   datas_repetidas 197 (iguais: o banco não mudou).
+
+## Agente 1 (11/12/2026): parecer de 11/12, bloco "CONSERTE PRIMEIRO"
+
+Corrigidos (local; sobem com o "sim" do Guilherme):
+- **RC5-106 (TL-001/CB-014):** a regex `/^grupo\b/i` estava numa string do Python sem `\`: virava o caractere 0x08 no
+  `index.html`. Agora `\b`; nenhum caractere de controle no `index.html`.
+- **RC5-094 (e ES-011, BRPA1-001):** `nota_da_edicao()` parte a observação em ";" só fora de parênteses; dentro de um
+  parêntese sai só o pedaço que cita fonte (e o parêntese, se esvazia). Saem também ids e decisões da revisão
+  (`ID_DA_REVISAO`: D-07, D-57 c, BRAGO1-003, "achado ... da revisão de 03/12") e mais nomes de fonte (Futebol Nacional,
+  Bola na Área, ".com", ".org"). Nas 2.671 observações do banco: 0 notas com parêntese aberto, id da revisão ou fonte.
+  O BRPA1-001 (1971) fica sem nota: a observação só fala das fontes.
+- **RC5-096:** "Vantagem do campeão" só com campeão em 1º (`!e.sc && !e.of`).
+- **RC5-103:** co-campeão que a fonte não pôs na tabela entra em 1º, sem números (Gaúcho 1918: os três no Pódio e na
+  Classificação; o título segue sem contar, D-27).
+- **RC5-104:** a 1ª frase da observação da competição que começa com "Aviso:" vai para o topo da História (sem o id da
+  decisão). A nota de 1988 do `sdn-1` depende do pacote (aviso 10).
+- **RC5-092:** linha com V/E/D e sem gols na fonte (`sgol` no EDS): GP, GC e SG com "—" e fora de Melhor ataque e Melhor
+  defesa.
+- **RC5-088:** `serie_b/importar.py` (`CLUBE_TROCADO`): o "Comercial-MS" do Grupo E de 1981 na RSSSF é o Comercial-SP;
+  com o nome certo, o jogo repetido do ogol sai e o que fica herda a rodada 7. Série B 1981: 198 jogos.
+- **SCO1-006:** título dividido: vice só o oficial (`cov` no EDS, do `edicao.vice_id`); sem ele, o degrau 2 fica vazio e
+  o 1º da tabela depois dos campeões e do vice é o 3º (Escócia 1890/91: Celtic 3º). Também no Pódio por clube (ED).
+- **ARGCOPA-002:** copa sem campeão: a última fase de "Como foi a disputa" diz "não terminou" e os Destaques não dizem
+  "Nº colocado".
+- **EN-009:** sem a 2ª divisão no banco, rebaixado pela fonte (`rb` no EDS, da `situacao`) tem "↓ caiu" e quem chega de
+  fora na 1ª divisão (com a edição anterior no ano anterior) tem "↑ subiu".
+- **IT-011:** quem joga sem contar participação (D-21) fica com "—" na coluna Participação.
+- **CHICOPA-006:** copa não abre a Pontuação histórica nem pelo endereço (`#historia/pontos` vai para a sub-aba padrão).
+- **RC-003:** os recordes de campeão (mais pontos, vantagem, título mais apertado) contam também a edição de fase única tipo
+  liga sem a tabela rodada a rodada (Inglês desde 1888/89).
+- **A2-029:** posição dividida no 3º (A2 1993: 14 clubes): ninguém no degrau 3, no Pódio do Resumo e no Pódio por clube.
+
+Ficam com as coletas (aviso 10 do `avisos-do-painel.md`): RC5-089 (Brasília EC nos 3 pacotes da coleta Brasil), RC-005
+(W.O. da Série D 2014 sem gols, D-59 A), SUI1-009 (texto "punições" no `sui-1`), ES-013 e a época do AUT1-008, e a nota de
+1988 do `sdn-1`.
+
+- **AR-041 (decisão do Guilherme de 15/12):** nome curto da época no seletor do Argentino (`EPOCA_CURTA`): "Primera
+  División" (1935 a 2016/17), "Superliga" (2017/18 a 2019/20) e "Liga Profesional" (2021 a 2024). A era amadora segue
+  "Argentino" (os nomes oficiais são longos); as outras competições não mudam.
+
+Conferido em 15/12 (banco refeito dos pacotes do HEAD, 102 OK; painel de 100 competições): `testar_telas` com as
+competições mexidas e `--leve` em 320 telas, 0 com erro; `notas_cortadas.py` 0; `vantagem_sem_campeao.py` vazio.
+`varredura.py` e `datas_repetidas.py`: só sai o América-RJ x Comercial de 1981 (RC5-088), nada novo. O "Grupo Grupo" da
+varredura olha o nome da chave no banco; na tela o "Grupo " não se repete mais (RC5-106). Conserto do dia: os recordes
+de vantagem pulam o vice sem jogos no banco (Tunisiano, Club Tunisien), que antes quebrava a geração.
+
+Recarga de 16/12 (HEAD a8e11a97): 70 pacotes que mudaram depois das 13:30 de 15/12 (coleta Brasil 33a203ec; CONCACAF
+48550716 e nca-1; Ásia e0afcd3a, qat-1 e a8e11a97; África b92c5b59, civ-1, 1127f788 e dfcdd90f; Europa 4a792a2e, 908f4d62
+e 887d7250; Oceania asa-1 e tga-1; América do Sul), todos "-> OK". Um Brasília só (RC5-089); Pas Hamedan (1970) separado
+do atual (RC5-120); Shahrdari Sari. Liberados no seletor (Guilherme, 15 e 16/12): cro-1, civ-1, asa-1, qat-1, tga-1,
+hun-1 e nca-1; painel com 107 competições; bandeiras novas da Croácia, Costa do Marfim, Catar e Hungria (Samoa Americana,
+Tonga e Nicarágua sem bandeira no acervo). Jogo "emp" (RC5-084, África) aparece como "empate" na aba Jogos.
+`testar_telas` 408 telas, 0 com erro; `varredura.py` igual à de 15/12; `datas_repetidas.py`: saem 10, entram 5, dos quais
+só um é novo, o Mineiro 1940 (Atlético-MG em 29/12/1940, 2 jogos), que veio com a carga da coleta Brasil (33a203ec).
+
+Carregador mais rápido (16/12, `futebol/carregar_pacotes.py`): a procura de clubes sem uso virou um `EXCEPT` só (2 s; antes
+passava de 4 min a cada pacote) e toda coluna que aponta para outra tabela ganhou índice (`INDICES`, criados com
+`IF NOT EXISTS`). Recarga de 70 pacotes em uns 5 minutos; o Italiano sozinho em 7 s. O resultado do banco não muda.
+
+Mais 16/12 (HEAD cc1fde25): dom-1 (da9789de), lby-1 (cc1fde25), nca-1 com a fonte nova, América do Sul (8c2778dd) e
+nzl-copa (e5a7c3af, no banco e fora do seletor) carregados, todos "-> OK". Liberados (Guilherme, 16/12): dom-1 e lby-1;
+painel com 109 competições. Escudos pelo ogol (`baixar_escudos.py --ogol`): 109 novos (dom-1, nca-1, qat-1, asa-1, tga-1,
+hun-1, civ-1, nzl-copa); Libertas Viena deu 404; nenhum do lby-1 (o cache `data/cache/ogol-lby-1` não casou com os
+nomes; a ver). Sem bandeira no acervo: República Dominicana e Líbia. `testar_telas` 264 telas, 0 com erro; varreduras
+iguais às da recarga da manhã.

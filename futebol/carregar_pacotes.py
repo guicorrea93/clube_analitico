@@ -71,17 +71,22 @@ def apagar(b: sqlite3.Connection, cid: int) -> None:
     b.execute(f"DELETE FROM competicao WHERE competicao_id = {cid}")
 
 
-# clube que nada no banco usa (só os nomes em clube_nome): sobra de uma carga anterior (RC4-020)
-ORFAOS = """SELECT clube_id FROM clube c WHERE NOT EXISTS (SELECT 1 FROM partida WHERE c.clube_id IN (mandante_id, visitante_id))
-    AND NOT EXISTS (SELECT 1 FROM classificacao_final x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM classificacao_rodada x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM tabela_publicada x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM artilheiro x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM gol x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM cartao x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM estatistica_partida x WHERE x.clube_id = c.clube_id)
-    AND NOT EXISTS (SELECT 1 FROM edicao x WHERE c.clube_id IN (x.campeao_id, x.vice_id, x.co_campeao_id))
-    AND NOT EXISTS (SELECT 1 FROM edicao_co_campeao x WHERE x.clube_id = c.clube_id)"""
+# clube que nada no banco usa (só os nomes em clube_nome): sobra de uma carga anterior (RC4-020). Um EXCEPT só, em 2 s;
+# o NOT EXISTS por clube varria as tabelas grandes 7 mil vezes a cada pacote (16/12)
+ORFAOS = """SELECT clube_id FROM clube EXCEPT SELECT * FROM (
+    SELECT mandante_id FROM partida UNION SELECT visitante_id FROM partida UNION SELECT clube_id FROM classificacao_final
+    UNION SELECT clube_id FROM classificacao_rodada UNION SELECT clube_id FROM tabela_publicada UNION SELECT clube_id FROM artilheiro
+    UNION SELECT clube_id FROM gol UNION SELECT clube_id FROM cartao UNION SELECT clube_id FROM estatistica_partida
+    UNION SELECT campeao_id FROM edicao UNION SELECT vice_id FROM edicao UNION SELECT co_campeao_id FROM edicao
+    UNION SELECT clube_id FROM edicao_co_campeao)"""
+
+# índice em toda coluna que aponta para outra tabela: com foreign_keys ligado, apagar a carga anterior de um pacote
+# (edições, fases, jogos, clubes) procura os filhos de cada linha; sem índice era uma varredura por linha (16/12)
+INDICES = [("fase", "edicao_id"), ("partida", "fase_id"), ("partida", "visitante_id"), ("gol", "clube_id"), ("cartao", "clube_id"),
+           ("estatistica_partida", "partida_id"), ("estatistica_partida", "clube_id"), ("classificacao_final", "edicao_id"),
+           ("classificacao_final", "clube_id"), ("classificacao_rodada", "edicao_id"), ("classificacao_rodada", "clube_id"),
+           ("tabela_publicada", "edicao_id"), ("tabela_publicada", "clube_id"), ("artilheiro", "edicao_id"), ("artilheiro", "clube_id"),
+           ("edicao_co_campeao", "edicao_id"), ("edicao_co_campeao", "clube_id"), ("clube_nome", "clube_id"), ("clube_nome", "pacote")]
 
 
 def carregar(b: sqlite3.Connection, slug: str) -> None:
@@ -97,6 +102,8 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
             b.execute(f"ALTER TABLE edicao ADD COLUMN {col} INTEGER")
     if "pacote" not in {c[1] for c in b.execute("PRAGMA table_info(clube_nome)")}:   # banco anterior a 04/12 (RC4-020)
         b.execute("ALTER TABLE clube_nome ADD COLUMN pacote TEXT")
+    for tab, col in INDICES:
+        b.execute(f"CREATE INDEX IF NOT EXISTS idx_{tab}_{col} ON {tab}({col})")
     velho = b.execute("SELECT competicao_id FROM competicao WHERE slug = ?", (slug,)).fetchone()
     if velho:
         apagar(b, velho[0])

@@ -9,7 +9,7 @@ em diante, punições de pontos e matriz de resultados).
 | 1971 | RSSSF Brasil + ogol | 23 | 76 | 179 | 28 | 6 | Villa Nova-MG | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1972 | RSSSF Brasil + ogol | 23 | 135 | 303 | 0 | 0 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1980 | RSSSF Brasil + ogol | 64 | 278 | 677 | 56 | 261 | Londrina | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
-| 1981 | RSSSF Brasil + ogol | 48 | 199 | 489 | 0 | 168 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
+| 1981 | RSSSF Brasil + ogol | 48 | 198 | 487 | 0 | 168 | Guarani | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1982 | RSSSF Brasil + ogol + Wikipédia | 48 | 134 | 357 | 0 | 90 | Campo Grande-RJ | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1983 | RSSSF Brasil + ogol + Wikipédia | 48 | 133 | 351 | 0 | 90 | Juventus-SP | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
 | 1984 | RSSSF Brasil + ogol | 32 | 62 | 142 | 10 | 0 | Uberlândia | calculada (fase alcançada, pontos, vitórias, saldo, gols) |
@@ -72,8 +72,10 @@ em diante, punições de pontos e matriz de resultados).
 - 1980: jogo só no ogol, sem fase conhecida (fora): Vila Nova-GO 0-1 Brasília (1980-03-16, D)
 - 1980: jogo só no ogol, sem fase conhecida (fora): Uberaba 0-0 Vila Nova-GO (1980-03-23, D)
 - 1981: jogo só no ogol, incluído em Primeira fase / Grupo E: América-RJ 1-1 Comercial-SP (1981-02-02)
+- 1981: clube trocado América-RJ x Comercial-MS -> América-RJ x Comercial-SP (1981-02-02)
 - 1981: placar corrigido Flamengo-PI None-None -> 2-2 Remo
 - 1981: jogo repetido retirado: Final Guarani 1-1 Anapolina (1981-03-21)
+- 1981: jogo repetido retirado: Primeira fase América-RJ 1-1 Comercial-SP (1981-02-02)
 - 1981: 12 datas revisadas aplicadas (12 na lista)
 - 1982: placar diferente no ogol — América-MG x Uberaba: aqui None-None, ogol 0-1
 - 1982: placar diferente no ogol — Criciúma x Athletico-PR: aqui None-None, ogol 0-1
