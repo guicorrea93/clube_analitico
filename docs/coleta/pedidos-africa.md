@@ -1281,3 +1281,40 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** `zam-1` (Zâmbia), depois da decisão do Guilherme sobre o escopo.
 
 País novo: Congo (CGO).
+
+## Recado de fim de coleta — zam-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `zam-1` (Campeonato Zambiano), 65 edições de 1962 a 2025/26, todas com campeão; 7.523 jogos (todos
+   da RSSSF; 50 decididos fora de campo, 1 W.O., 5 empates sem placar, 16 abandonados, 12 não jogados); 15.418 gols,
+   5.529 jogos com autor; 0 cartões; 72 clubes, todos novos; artilheiros em 20 temporadas (29 linhas, com os empates; contagem
+   dos gols com autor, nas temporadas de 2003 em diante em que quase todos os gols têm autor). Fontes: RSSSF (lista de campeões, sem vice; página de cada
+   temporada, fora 1992 e 1996), Wikipédia em inglês (campeões por clube, 65 de 65 iguais). O ogol não tem a liga.
+2. **Commit:** o deste recado (`Coleta Zâmbia (zam-1): 65 edições, 7.523 jogos`).
+3. **Teste de carga:** `zam-1: 65 edições, 7523 jogos, 72 clubes novos -> OK` (numa cópia do banco de 16/12, que já tem a
+   civ-1, a lby-1 e a cgo-1).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `zam-1`; **país novo: ZAM (Zâmbia, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 1962 a 2019, duas metades de 2019/20 a 2025/26;
+   - **pontos**: 2-1-0 até 1990; 3-1-0 desde 1991;
+   - **21 edições "sem jogos"** (só o campeão, a tabela final ou a ordem dos primeiros: 1969, 1970, 1974, 1977 a 1979, 1983
+     a 1996 e 1998, fora as que têm alguns jogos) e **19 com "jogos incompletos"** (1962 a 1982 com jogos, 1997, 1999,
+     2000, 2001; 1972 com a tabela completa e parte dos jogos).
+5. **Decisões tomadas:**
+   - escopo: o campeonato nacional de 1962 a 2025/26, como a lista da RSSSF (aprovado pelo Guilherme em 16/12); fora a
+     liga da Rodésia e Niassalândia de 1961 (interrompida), os regionais de antes de 1962, 2026/27 (em andamento), a copa,
+     a supercopa e as divisões de baixo;
+   - nomes: a RSSSF recente ("Nkana", "Zesco United", "Power Dynamos"); Nkana = Nkana Red Devils = Rhokana United; Green
+     Buffaloes = Zambia Army (como a lista da RSSSF conta os títulos); o "Dynamos" de 1993 é o Power Dynamos;
+   - 1999: a classificação é a "Last Table Known" (depois da última rodada) e os rebaixados vêm do texto da página;
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** a maior parte dos jogos de 1962 a 1998 (fora 1972) e as páginas de 1992 e 1996 (fonte
+   que resolveria: o Times of Zambia, o Zambia Daily Mail ou o arquivo da FAZ); o vice dos anos sem tabela (a lista não
+   tem); cartões, nenhum.
+7. **Onde a revisão deve olhar primeiro:** 1999 (muitos jogos sem resultado; a classificação é a última tabela conhecida);
+   2000 e 2001 (faltam 2 e 3 jogos; alguns placares não fecham com a tabela); 2006 (o Nkwazi por um gol); o mando repetido
+   de 1972 e 1999, que é da própria página; City of Lusaka x Lusaka City Council (separados).
+8. **Próxima competição:** `gui-1` (Guiné), depois da decisão do Guilherme sobre o escopo.
+
+País novo: Zâmbia (ZAM).

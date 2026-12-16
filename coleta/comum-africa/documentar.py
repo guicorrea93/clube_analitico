@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -287,6 +287,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade a conferir: AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante) separados; Elecsport de Bouansa e de "
         "Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "
         "\"Olympic\" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o \"CARA\" de 2002 é o de Djambala.",
+    ],
+    "zam-1": [
+        "1962 a 1998 (fora 1972): poucos jogos (\"Known results\"), só a tabela final (1979, 1984, 1985, 1987, 1991, "
+        "1993 a 1995) ou só a ordem dos primeiros; 1992 e 1996 sem página (só o campeão). Fonte que resolveria: o Times of "
+        "Zambia e o Zambia Daily Mail, ou o arquivo da FAZ.",
+        "1972, 1999, 2000 e 2001: jogos incompletos (1999 com muitos jogos sem resultado; a classificação é a \"Last Table "
+        "Known\"). 2006: o Nkwazi não fecha com a tabela por um gol.",
+        "Mando repetido na própria página em 1972 e 1999 (a página lista assim; não muda a tabela).",
+        "Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice (sai da "
+        "tabela). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).",
+        "Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of Lusaka e "
+        "Lusaka City Council separados; o \"Dynamos\" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para 1994).",
     ],
 }
 

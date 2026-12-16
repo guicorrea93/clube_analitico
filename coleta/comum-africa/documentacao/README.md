@@ -19,9 +19,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | dfcdd90f | 2 | [cod-1](cod-1.md) |
 | Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | dfcdd90f | 0 | [sdn-1](sdn-1.md) |
 | Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | 1127f788 | 0 | [mli-1](mli-1.md) |
-| Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | não | 1127f788 | 23 | [civ-1](civ-1.md) |
-| Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | não | cc1fde25 | 20 | [lby-1](lby-1.md) |
-| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | não | — | 0 | [cgo-1](cgo-1.md) |
+| Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | sim | 1127f788 | 23 | [civ-1](civ-1.md) |
+| Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | sim | cc1fde25 | 20 | [lby-1](lby-1.md) |
+| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 0 | [cgo-1](cgo-1.md) |
+| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | não | — | 0 | [zam-1](zam-1.md) |
 
 ## Pendências de todas as competições
 
@@ -113,6 +114,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cgo-1:** Cada página traz também a liga de Brazzaville (LIFOBRA), as ligas regionais, a copa e as repescagens: o trecho do campeonato nacional vai com as linhas de cada página (edicoes._TRECHO); conferir quando a RSSSF mudar a página.
 - **cgo-1:** Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros, nenhum conferido. O ogol não tem a liga; a Wikipédia en só tem a lista de campeões.
 - **cgo-1:** Identidade a conferir: AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante) separados; Elecsport de Bouansa e de Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "Olympic" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o "CARA" de 2002 é o de Djambala.
+- **zam-1:** 1962 a 1998 (fora 1972): poucos jogos ("Known results"), só a tabela final (1979, 1984, 1985, 1987, 1991, 1993 a 1995) ou só a ordem dos primeiros; 1992 e 1996 sem página (só o campeão). Fonte que resolveria: o Times of Zambia e o Zambia Daily Mail, ou o arquivo da FAZ.
+- **zam-1:** 1972, 1999, 2000 e 2001: jogos incompletos (1999 com muitos jogos sem resultado; a classificação é a "Last Table Known"). 2006: o Nkwazi não fecha com a tabela por um gol.
+- **zam-1:** Mando repetido na própria página em 1972 e 1999 (a página lista assim; não muda a tabela).
+- **zam-1:** Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice (sai da tabela). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).
+- **zam-1:** Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of Lusaka e Lusaka City Council separados; o "Dynamos" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para 1994).
 
 ## Próximas competições
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3290 (3205 com placar); **gols:** 7187; **gols com autor:** 300 (4%); **cartões:** 0.
 - **Clubes:** 93; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** d85d18d2.
 - **Observação da competição:** Campeonato nacional do Congo (Brazzaville) de 1961 a 2025, como a lista de campeões da RSSSF: 49 campeões e 4 edições sem campeão (1994, 2014 e 2015 abandonados; 2025, um torneio "ad hoc" abandonado); playoff entre os campeões regionais ou liga nacional, conforme o ano. Sem o campeonato do Moyen-Congo (1953 e 1958) e o Stanley Pool, de antes da independência.
 
 ## 2. Edições, fontes e regras

@@ -1,0 +1,16 @@
+{
+ "slug": "zam-1",
+ "nome": "Campeonato Zambiano",
+ "nome_curto": "Zambiano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "ZAM",
+ "pais_nome": "Zâmbia",
+ "regiao": null,
+ "confederacao": "CAF",
+ "rotulo_painel": "Zambiano",
+ "menu_painel": "Zâmbia · 1ª divisão",
+ "do_painel": "do Campeonato Zambiano",
+ "o_painel": "o Campeonato Zambiano",
+ "observacao": "Campeonato nacional da Zâmbia de 1962 a 2025/26, como a lista de campeões da RSSSF (National Football League, Premier League, Super League): ano civil até 2019, duas metades de 2019/20 em diante. Sem a liga da Rodésia e Niassalândia de 1961 e os campeonatos regionais de antes de 1962."
+}
