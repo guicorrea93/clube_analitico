@@ -1,0 +1,534 @@
+[
+{
+"temporada": "1992",
+"difs": [],
+"obs": [
+"título dividido entre Pakhtakor e Neftchi Farg'ona, os dois com 51 pontos (RSSSF: \"Champions\" nos dois; sem jogo extra); o Pakhtakor fica em campeão por ser o 1º da tabela da RSSSF (saldo de gols) e o Neftchi em co-campeão (D-07)",
+"a tabela da RSSSF conta os jogos dados (W.O., \"awarded\") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (10 jogos dados)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 17 clubes"
+},
+{
+"temporada": "1993",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1994",
+"difs": [],
+"obs": [
+"a tabela da RSSSF conta os jogos dados (W.O., \"awarded\") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (1 jogo dado, Orol 3-0 Guliston)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1995",
+"difs": [
+"tabela, Bukhara: RSSSF {'jogos': 30, 'vitorias': 13, 'empates': 1, 'derrotas': 16, 'gols_pro': 39, 'gols_contra': 26}, jogos {'jogos': 30, 'vitorias': 13, 'empates': 1, 'derrotas': 16, 'gols_pro': 39, 'gols_contra': 23}"
+],
+"obs": [
+"a tabela da RSSSF conta os jogos dados (W.O., \"awarded\") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (13 jogos dados, 10 deles contra o Nurafshon; o Nurafshon fica com 3 gols contra a mais na tabela, um jogo dado contado com os gols); o Nurafshon 0-3 Neftchi dado (rodada 29) tem a mesma data do Neftchi 3-1 Politotdel (28/10, rodada 24), como na RSSSF; os jogos com \"[?]\" na página ficam sem data"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1996",
+"difs": [],
+"obs": [
+"a RSSSF não tem 3 jogos (Neftchi x Kosonsoy, MHSK x Neftchi e Andijon x Navbahor)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (jogos incompletos)"
+},
+{
+"temporada": "1997",
+"difs": [
+"tabela RSSSF x Wikipédia, Khorazm: 34 13-3-19 58-77 x 35 13-3-19 58-77",
+"tabela RSSSF x Wikipédia, Atlaschi: 34 6-2-25 37-112 x 33 6-2-25 37-112"
+],
+"obs": [
+"a RSSSF não tem as rodadas 1 a 7 (a página começa na rodada 8) e o ogol não tem os jogos: faltam 63 jogos"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 18 clubes (jogos incompletos)"
+},
+{
+"temporada": "1998",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "1999",
+"difs": [],
+"obs": [
+"a RSSSF não tem o Yangiyer x Metallurg"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes (jogos incompletos)"
+},
+{
+"temporada": "2000",
+"difs": [],
+"obs": [
+"a RSSSF não tem 10 jogos (\"other matches still to be played\" na rodada 32 e \"Zarafshon lt. Traktor\", derrota sem placar)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 20 clubes (jogos incompletos)"
+},
+{
+"temporada": "2001",
+"difs": [],
+"obs": [
+"a RSSSF não tem 11 jogos (adiados, \"ppd\", sem o jogo depois, e \"Traktor ??? Sugdiyona\"); 4 pares têm o mesmo mando duas vezes, e o Academia (rodada 33) e o Neftchi (rodada 34) têm dois jogos cada um na mesma rodada, com a data dela (um deles é jogo adiado); \"Surkhon +:- Semurg\" (vitória dada sem placar) fica 3-0"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 18 clubes (jogos incompletos)"
+},
+{
+"temporada": "2002",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2003",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2004",
+"difs": [],
+"obs": [
+"Bukhara: -3 ponto(s) na tabela (RSSSF; punição ou bônus)",
+"Surkhon Termez: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2005",
+"difs": [
+"tabela, Traktor Tashkent: RSSSF {'jogos': 26, 'vitorias': 13, 'empates': 2, 'derrotas': 11, 'gols_pro': 48, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 13, 'empates': 2, 'derrotas': 11, 'gols_pro': 48, 'gols_contra': 44}",
+"tabela, Navbahor Namangan: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 3, 'derrotas': 11, 'gols_pro': 31, 'gols_contra': 31}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 3, 'derrotas': 11, 'gols_pro': 31, 'gols_contra': 30}",
+"tabela, To'palang Sariosiyo: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 2, 'derrotas': 13, 'gols_pro': 33, 'gols_contra': 45}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 2, 'derrotas': 13, 'gols_pro': 34, 'gols_contra': 45}",
+"tabela, Lokomotiv Tashkent: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 3, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 46}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 3, 'derrotas': 14, 'gols_pro': 39, 'gols_contra': 47}"
+],
+"obs": [
+"a tabela da RSSSF tem 1 gol de diferença para Traktor, Navbahor, To'palang e Lokomotiv em relação aos jogos da própria RSSSF (sem outra fonte com os jogos; fica a lista de jogos)"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2006",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2007",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2008",
+"difs": [
+"tabela RSSSF x Wikipédia, Dinamo Samarqand: 30 12-6-12 40-39 x 30 12-6-12 40-30"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2009",
+"difs": [],
+"obs": [
+"Bunyodkor x Metallurg Bekabad: placar da RSSSF (o ogol dá 3-1)",
+"Shurtan Guzar x Lokomotiv Tashkent: placar da RSSSF (o ogol dá 2-2)",
+"Neftchi Fergana x Navbahor Namangan: placar da RSSSF (o ogol dá 1-0)",
+"Shurtan Guzar x Mash'al Mubarek: placar da RSSSF (o ogol dá 1-1)",
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+239,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2010",
+"difs": [
+"2010-08-26 Lokomotiv Tashkent 0-2 Mash'al Mubarek (Wikipédia 1-0)",
+"2010-08-26 Metallurg Bekabad 3-1 Pakhtakor (Wikipédia 1-1)"
+],
+"obs": [
+"8 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+180,
+2
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2011",
+"difs": [
+"tabela, Bunyodkor: RSSSF {'jogos': 26, 'vitorias': 19, 'empates': 4, 'derrotas': 3, 'gols_pro': 51, 'gols_contra': 14}, jogos {'jogos': 26, 'vitorias': 19, 'empates': 4, 'derrotas': 3, 'gols_pro': 50, 'gols_contra': 14}",
+"tabela, Qizilqum: RSSSF {'jogos': 26, 'vitorias': 6, 'empates': 6, 'derrotas': 14, 'gols_pro': 23, 'gols_contra': 40}, jogos {'jogos': 26, 'vitorias': 6, 'empates': 6, 'derrotas': 14, 'gols_pro': 23, 'gols_contra': 39}"
+],
+"obs": [
+"a tabela da RSSSF dá 1 gol a mais ao Bunyodkor e 1 a menos ao Qizilqum que os jogos do ogol e a matriz de resultados da Wikipédia (Qizilqum 1-3 Bunyodkor e Bunyodkor 3-1 Qizilqum nas duas): ficam os jogos",
+"Metallurg Bekabad x Bunyodkor: placar da Wikipédia (o ogol dá 3-1)",
+"Neftchi Fergana x Dinamo Samarqand: placar da Wikipédia (o ogol dá 0-0)",
+"Andijon x Neftchi Fergana: placar da Wikipédia (o ogol dá 2-1)",
+"Bunyodkor x Metallurg Bekabad: placar da Wikipédia (o ogol dá 1-2)"
+],
+"conf": {
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2012",
+"difs": [
+"2012-11-21 Andijon 4-3 Metallurg Bekabad (Wikipédia 3-3)",
+"tabela, Bukhara: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 25, 'gols_contra': 31}, jogos {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 24, 'gols_contra': 31}",
+"tabela, Andijon: RSSSF {'jogos': 26, 'vitorias': 5, 'empates': 3, 'derrotas': 18, 'gols_pro': 29, 'gols_contra': 53}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 3, 'derrotas': 18, 'gols_pro': 29, 'gols_contra': 52}",
+"tabela RSSSF x Wikipédia, Bukhara: 26 10-5-11 25-31 x 26 10-5-11 24-31",
+"tabela RSSSF x Wikipédia, Metallurg Bekabad: 26 8-4-14 32-47 x 26 8-5-13 32-46",
+"tabela RSSSF x Wikipédia, Andijon: 26 5-3-18 29-53 x 26 4-4-18 28-52"
+],
+"obs": [
+"a tabela da RSSSF dá 1 gol a mais ao Buxoro contra o Andijon que os jogos do ogol e a matriz da Wikipédia (Andijon 1-2 Buxoro e Buxoro 1-0 Andijon nas duas): ficam os jogos"
+],
+"conf": {
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2013",
+"difs": [
+"2013-08-04 Metallurg Bekabad 2-1 Navbahor Namangan (Wikipédia 2-0)",
+"tabela RSSSF x Wikipédia, Metallurg Bekabad: 26 10-3-13 36-45 x 26 10-3-13 36-44",
+"tabela RSSSF x Wikipédia, Navbahor Namangan: 26 7-6-13 30-48 x 26 7-6-13 29-48"
+],
+"obs": [
+"Metallurg Bekabad x Qizilqum: placar da RSSSF (o ogol dá 2-0)",
+"Sogdiana Jizzakh x Dinamo Samarqand: placar da RSSSF (o ogol dá 4-2)"
+],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2014",
+"difs": [
+"tabela RSSSF x Wikipédia, Lokomotiv Tashkent: 26 20-4-2 58-22 x 26 20-4-2 58-21",
+"tabela RSSSF x Wikipédia, Navbahor Namangan: 26 9-3-14 38-41 x 26 9-3-14 38-40",
+"tabela RSSSF x Wikipédia, Bukhara: 26 6-7-13 23-43 x 26 6-7-13 22-42"
+],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2015",
+"difs": [],
+"obs": [
+"9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2016",
+"difs": [
+"tabela RSSSF x Wikipédia, Bunyodkor: 30 18-9-3 46-13 x 30 19-6-5 60-24",
+"tabela RSSSF x Wikipédia, Nasaf: 30 19-6-5 60-24 x 30 18-9-3 46-13",
+"tabela RSSSF x Wikipédia, OKMK: 30 8-2-20 40-57 x 30 8-2-20 40-54"
+],
+"obs": [
+"Shurtan Guzar: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2017",
+"difs": [],
+"obs": [
+"Metallurg Bekabad x Lokomotiv Tashkent (2017-06-30): corrigido: o ogol inverte o mando (Metallurg 1-3 Lokomotiv); a RSSSF (rodada 3) dá Lokomotiv 3-1 Metallurg, e com o mando do ogol o par Metallurg x Lokomotiv jogaria duas vezes em casa e o outro nenhuma",
+"Shurtan Guzar x Nasaf (2017-11-09): corrigido: o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma",
+"7 jogo(s) sem placar no ogol entraram pela RSSSF",
+"Lokomotiv Tashkent x Qizilqum: placar da RSSSF (o ogol dá 5-0)",
+"Dinamo Samarqand x Mash'al Mubarek: placar da RSSSF (o ogol dá 0-1)",
+"Lokomotiv Tashkent x Bunyodkor: placar da RSSSF (o ogol dá 1-0)",
+"2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+233,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2018",
+"difs": [],
+"obs": [
+"primeira fase em turno e returno (12 clubes, 22 rodadas) e segunda fase em dois grupos de 6 (título e rebaixamento), em turno e returno, com os jogos da primeira fase entre os 6 contando na tabela do grupo; a classificação é a das tabelas finais dos grupos (RSSSF)",
+"OKMK x Nasaf: placar da RSSSF (o ogol dá 2-1)",
+"14 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+132,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "primeira fase em pontos corridos (12 clubes) e segunda fase em dois grupos de 6 (título e rebaixamento)"
+},
+{
+"temporada": "2019",
+"difs": [
+"2019-05-10 Sogdiana Jizzakh 2-1 Andijon (Wikipédia 2-2)"
+],
+"obs": [
+"Bunyodkor x Bukhara (2019-04-26): corrigido: o ogol inverte o mando (Bunyodkor 2-2 Buxoro); a RSSSF (rodada 6) dá Buxoro 2-2 Bunyodkor (como a matriz da Wikipédia), e com o mando do ogol o par Bunyodkor x Buxoro jogaria duas vezes em casa e o outro nenhuma",
+"Kokand 1912 x Lokomotiv Tashkent (2019-05-02): corrigido: o ogol inverte o mando (Qo'qon 1912 2-2 Lokomotiv); a RSSSF (rodada 7) dá Lokomotiv 2-2 Qo'qon 1912 (como a matriz da Wikipédia), e com o mando do ogol o par Qo'qon 1912 x Lokomotiv jogaria duas vezes em casa e o outro nenhuma",
+"Kokand 1912 x Nasaf: placar da RSSSF (o ogol dá 0-2)",
+"Pakhtakor x Andijon: placar da RSSSF (o ogol dá 5-0)",
+"Nasaf x Kokand 1912: placar da RSSSF (o ogol dá 1-0)",
+"Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1)",
+"Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0)",
+"4 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2020",
+"difs": [
+"2020-03-12 Mash'al Mubarek 1-1 Qizilqum (Wikipédia 1-2)"
+],
+"obs": [
+"68 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+181,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2021",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2022",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2023",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+182,
+0
+],
+"Wikipédia": [
+182,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2024",
+"difs": [],
+"obs": [
+"1 jogo(s) sem placar no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+181,
+0
+],
+"Wikipédia": [
+157,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 14 clubes"
+},
+{
+"temporada": "2025",
+"difs": [
+"2025-10-17 Mash'al Mubarek 0-3 Khorazm (Wikipédia 1-0)"
+],
+"obs": [
+"3 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+240,
+0
+],
+"Wikipédia": [
+239,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2026",
+"difs": [
+"2026-02-27 Pakhtakor 2-0 Qizilqum (Wikipédia 2-1)",
+"2026-03-01 OKMK 0-1 Bunyodkor (Wikipédia 3-2)",
+"2026-03-10 Pakhtakor 0-2 Navbahor Namangan (Wikipédia 1-2)",
+"2026-04-17 OKMK 3-2 Bukhara (Wikipédia 0-1)"
+],
+"obs": [
+"1 jogo(s) sem placar no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+239,
+0
+],
+"Wikipédia": [
+236,
+4
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+}
+]

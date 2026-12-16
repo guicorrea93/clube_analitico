@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (mas-1 no GitHub, f3bef587; aus-1 pronto, sem commit: espera o ok).
+Última atualização: 16/12/2026 (aus-1 no GitHub, 480d940d; uzb-1 pronto, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -57,7 +57,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | c32d822f (no GitHub) | não |
 | `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 56 | 68fa7a24 (no GitHub) | não |
 | `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | f3bef587 (no GitHub) | não |
-| `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | sem commit (espera o ok) | não |
+| `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | 480d940d (no GitHub) | não |
+| `uzb-1` Uzbeque | 35 (1992–2026) | 7.813 | 41 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -77,11 +78,11 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 3 | Coreia do Sul | 79,237 | `kor-1` | pronto (e04507f), no banco |
 | 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (fedf051f), no GitHub |
 | 5 | Irã | 64,050 | `irn-1` | pronto (8703b7f1), no GitHub |
-| 6 | Catar | 62,552 | `qat-1` | pronto (15/12), **sem commit** |
+| 6 | Catar | 62,552 | `qat-1` | pronto (c32d822f) |
 | 7 | Tailândia | 56,197 | `tha-1` | pronto (68fa7a24) |
 | 8 | Malásia | 45,642 | `mas-1` | pronto (f3bef587) |
-| 9 | Austrália | 46,078 | `aus-1` | pronto (16/12), **sem commit** |
-| 10 | Uzbequistão | 45,349 | `uzb-1` | |
+| 9 | Austrália | 46,078 | `aus-1` | pronto (480d940d) |
+| 10 | Uzbequistão | 45,349 | `uzb-1` | pronto (16/12), **sem commit** |
 | 11 | China | 43,897 | `chn-1` | |
 | 12 | Iraque | 42,846 | `irq-1` | |
 | 13 | Jordânia | 40,880 | `jor-1` | |
@@ -209,7 +210,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      Penang; 2022: "Sarawak FA" é o Sarawak United): `OGOL_CORRIGE`;
    - clubes de Singapura e do Brunei com o país deles (o `CLUBES` do `clubes_mas.py` tem o país; o `paises.csv` tem
      MAS, SGP e BRU); "Johor" é o Johor FA e "Johor FC" o Johor Darul Ta'zim (`clube()`).
-7. **Austrália (`aus-1`): pronta em 16/12**, sem commit (teste de carga OK: 49 edições, 6.121 jogos, 55 clubes).
+7. **Austrália (`aus-1`): pronta em 16/12**, no GitHub (480d940d; teste de carga OK: 49 edições, 6.121 jogos, 55 clubes).
    Escopo na seção 7 (NSL e A-League, 1977 a 2025/26). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em
    `tablesa/` (uma página por temporada, com os nomes de 2 e 4 dígitos misturados; 1986, 1989/90 e 1990/91 das tabelas
    finais `aushist.html`, `HIST` no `ler_rsssf.py`), ogol "liga-australiana" (rótulos deslocados: "1976/77" é 1977; a
@@ -226,6 +227,22 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      "North Queensland Thunder" em 2009/10 e 2010/11 é o Fury): `OGOL_CORRIGE`;
    - os neozelandeses com o país NZL; homônimos com a cidade (Western United de Melbourne, Carlton de Melbourne,
      Western Suburbs de Sydney: o teste de carga recusa o nome repetido).
+8. **Uzbequistão (`uzb-1`): pronto em 16/12**, sem commit (teste de carga OK: 35 edições, 7.813 jogos, 41 clubes).
+   Escopo na seção 7 (Oliy Liga e Super Liga, 1992 a 2026). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF
+   em `tableso/` (`oez92.html` a `oez09.html`, `oez2010.html` em diante; de 2022 em diante em UTF-16; lista de trocas de
+   nome `oez-names.html` e de fundação `oezfound.html`), ogol "liga-usbequistao" (jogos de 2009 em diante; o de 2008 vem
+   com a fase "C"), Wikipédia (temporadas com tabela e matriz, clubes). Modelo: `mas-1`. O que a liga tem de diferente:
+   - placar com dois-pontos em 1997 ("Mandante - Visitante  2:3 (autores)") e em 2022 e 2023 ("Neftchi  1:0
+     Qo'qon-1912"): o `texto()` passa para o formato comum; "[?]" na data (1995) deixa os jogos sem data;
+   - jogos dados: "[awarded]" depois do placar, "X awd Y [awarded 0-3 ...]", "X +:- Y" (2001, sem placar: fica 3-0) e
+     "awarded 0-0 loss to Obod" (2017: sem placar, com o vencedor; a tabela conta só o resultado); em 1992, 1994 e 1995
+     a tabela da RSSSF conta os jogos dados sem os gols (`AWD_SEM_GOLS`);
+   - 2018 em duas fases: "Regular Stage" (fase Liga) e a segunda fase em dois grupos ("Championship Playoff" e
+     "Relegation Playoff" com os jogos da primeira fase entre os 6 na tabela; a "Relegation Playoff" de 2018 não é a
+     repescagem, `FASE_2018`); a classificação é a das tabelas dos grupos;
+   - 1992 com título dividido (Pakhtakor campeão, Neftchi co-campeão, vice vazio; D-07; coluna `co_campeao`);
+   - o ogol inverte o mando de 4 jogos (2017 e 2019, `JOGO_CORRIGE`); os autores e o público da RSSSF entram também nos
+     jogos do ogol com o mesmo placar; o gol contra vem com o clube entre parênteses ("Nizometdinov(Q) 30 og").
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -434,6 +451,14 @@ pacotes não mudaram.
   2025/26), opção A, recomendada pelo agente: 1982 é o ano do troféu da liga e o começo das listas de campeões da RSSSF
   e da Wikipédia. Fora: 1979 a 1981 (a liga era só a fase de classificação da Malaysia Cup, sem campeão) e a Malaysia
   Cup (fase das copas). Singapura (até 1994; Lions XII, 2012-2015) e o Brunei (DPMM) entram com o país deles.
+- 16/12, Uzbequistão: **de 1992 a 2026** (35 temporadas, desde a independência), opção A, recomendada pelo agente. Fora: o
+  campeonato da república soviética (1926 a 1991; os clubes grandes jogavam o da URSS), a copa e a repescagem. 1992 com
+  título dividido (Pakhtakor e Neftchi, 51 pontos): pela D-07, o Pakhtakor (1º da tabela pelo saldo) em campeão e o
+  Neftchi em co-campeão. Identidade do agente (motivos no `clubes_uzb.py`): o "Paxtakor-79" de 1992 é o MHSK; o Kokand
+  (até 2011) e o Kokand 1912 (revivido em 2012) são dois clubes (refundação, D-29 a).
+- 16/12, Austrália: **NSL (1977-2003/04) e A-League (2005/06 em diante)**, 49 temporadas, recomendado pelo agente:
+  campeão = vencedor da Grand Final desde 1984 (antes, o 1º da tabela); o Premier (1º da fase regular) na observação;
+  os clubes da Nova Zelândia com o país NZL.
 - 16/12, Tailândia: **só a liga, de 1996/97 a 2025/26** (29 temporadas: 1996/97 e 1997; 1998 a 2000; 2001/02 a
   2004/05; 2006 a 2019; 2020/21 a 2025/26; sem 2005), opção A, recomendada pelo agente. A Yai Cup / Kor Royal Cup
   (1916-1995), copa semiprofissional em mata-mata que a RSSSF e a Wikipédia listam como "campeões", fica de fora (é

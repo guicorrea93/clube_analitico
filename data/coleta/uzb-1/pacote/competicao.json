@@ -1,0 +1,16 @@
+{
+ "slug": "uzb-1",
+ "nome": "Campeonato Uzbeque",
+ "nome_curto": "Uzbeque",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "UZB",
+ "pais_nome": "Uzbequistão",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Uzbeque",
+ "menu_painel": "Uzbequistão · 1ª divisão",
+ "do_painel": "do Campeonato Uzbeque",
+ "o_painel": "o Campeonato Uzbeque",
+ "observacao": "Oliy Liga (1992-2017) e Super Liga (2018 em diante); desde a independência (o campeonato da república soviética, de 1926 a 1991, não entra)"
+}

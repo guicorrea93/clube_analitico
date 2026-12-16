@@ -543,7 +543,7 @@ abaixo).
    clubes, 280 gols com autor, sem cartões. Fontes: RSSSF (`tablesa/` e as tabelas finais `aushist.html`), ogol
    "liga-australiana" (1977 a 1983 e A-League), Wikipédia en (lista de campeões com o vice, temporadas, clubes).
    Relatório em `docs/coleta/aus-1.md`.
-2. **Commit:** sem commit (espera o ok do Guilherme).
+2. **Commit:** 480d940d (16/12, no GitHub).
 3. **Teste de carga:** `testar_carga.py aus-1` -> OK (49 edições, 6.121 jogos, 55 clubes novos), depois de dar a cidade
    a Carlton e Western Suburbs (o teste recusou: já existem na Nova Zelândia). Varreduras: "na classificação sem jogar"
    nas edições sem a fase regular (esperado), "semifinalista fora do top 4" na A-League (6 clubes na fase final: falso
@@ -566,3 +566,34 @@ abaixo).
    as fases da fase final e a ordem delas; as conferências de 1984 a 1986; o Carlton de 2000/01; os nomes trocados do
    ogol.
 8. **Próximo:** Uzbequistão (`uzb-1`), com o escopo antes.
+
+## Recado de fim de coleta — `uzb-1` — 16/12/2026
+
+1. **Feito:** Campeonato Uzbeque, 35 edições de 1992 a 2026 (escopo de 16/12: Oliy Liga e Super Liga, desde a
+   independência). 7.813 jogos, 41 clubes, 10.030 gols com autor, sem cartões. Fontes: RSSSF (`tableso/`, uma página por
+   temporada, e as listas de campeões, de trocas de nome e de fundação), ogol "liga-usbequistao" (2009 em diante),
+   Wikipédia en (temporadas com tabela e matriz, clubes). Relatório em `docs/coleta/uzb-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py uzb-1` -> OK (35 edições, 7.813 jogos, 41 clubes novos). Varreduras: só "clube
+   2 jogos no mesmo dia" em 3 casos que estão assim na RSSSF (1995: o Nurafshon 0-3 Neftchi dado com a data de outro jogo
+   do Neftchi; 2001: Academia e Neftchi com dois jogos na mesma rodada, um deles adiado), explicados na edição.
+4. **Ao agente 1:** carregar `uzb-1` (país novo: `UZB`, Uzbequistão, AFC). 1992 com título dividido: `co_campeao` em
+   `edicoes.csv` (Neftchi Fergana) e o vice vazio (D-07, como o Paulista de 1973). 2018 com a "Segunda fase" em 2 grupos
+   ("Título" e "Rebaixamento", em pontos corridos); `tabelas_publicadas` tem a da primeira fase e as dos dois grupos. Em
+   2017, 7 jogos do Obod sem placar com `resultado_especial` = `awd` (derrota dada sem gols; o vencedor na observação).
+5. **Decisões:** pela D-07, em 1992 o Pakhtakor (1º da tabela pelo saldo) em campeão. Do agente, pelos artigos dos clubes
+   e pelas listas da RSSSF (regra D-29 a; motivos no `clubes_uzb.py`): trocas de nome (Buxoro = Nurafshon; Andijon =
+   Navro'z; Dinamo Samarqand = Maroqand = Afrosiyob = Samarqand-Dinamo; Dustlik = Politotdel; Khorazm = Dinamo Urganch;
+   Bunyodkor = Quruvchi; OKMK = O.T.M.K. = Olmaliq FK; Surkhon = A.S.K. = "Surxon-2011"); o "Paxtakor-79" de 1992 é o
+   MHSK, não o Pakhtakor; o Kokand (Temiryo'lchi, até 2011) e o Kokand 1912 (revivido em 2012) são dois clubes
+   (refundação). Correções com prova em `explicacoes.py`: 4 jogos com o mando invertido no ogol (2017, 2019) e o "0.2" de
+   2001. **A confirmar** (sem decisão pendente do Guilherme, mas a revisão deve olhar): o Guliston de 2000 (a RSSSF diz
+   que o Yangiyer mudou para Guliston; fica com o Guliston, como o artigo dele); Kimyogar Chirchiq = Chirchiq FK;
+   Kimyogar Olmaliq ≠ OKMK; o Kokand separado do Kokand 1912.
+6. **Não deu:** faltam jogos em 1997 (as rodadas 1 a 7: 64 jogos), 1996 (3), 1999 (1), 2000 (10) e 2001 (11); autores
+   quase só até 2009 e de 2022 em diante (as páginas da RSSSF de 2010 a 2021 não têm). Fonte que resolveria: o site da
+   PFL (pfl.uz), o football.uz ou o FBref.
+7. **Onde a revisão deve olhar primeiro:** a identidade (os dois Kokand, o MHSK = Paxtakor-79, os Kimyogar, o Guliston
+   de 2000); 2018 (as duas fases e a classificação pelos grupos); os jogos dados (a tabela da RSSSF de 1992, 1994 e 1995
+   sem os gols deles; o Obod de 2017); 2001 (mandos repetidos e jogos que faltam).
+8. **Próximo:** China (`chn-1`), com o escopo antes (o campeonato nacional desde 1951 ou só desde a Jia-A, 1994).
