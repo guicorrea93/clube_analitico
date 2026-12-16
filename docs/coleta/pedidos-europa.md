@@ -2356,3 +2356,53 @@ Ficam abertos (fonte ou volume):
   (Fischer", "Kraus 44( Hamburger 0-1 Bayern (G.Müller"): a conferir no leitor.
 
 Pedido ao banco: recarregar ita-1, ned-1, fra-1, pol-1, nor-1, gdr-1, den-1, sui-1, ger-1 e por-1.
+
+## Recado de fim de coleta — swe-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `swe-1`, Campeonato Sueco, de 1896 a 2026: os 126 títulos que a federação (SvFF) reconhece, como a
+   lista da RSSSF (escopo A, aprovado pelo Guilherme em 16/12/2026). A copa Svenska Mästerskapet de 1896 a 1925 (30
+   edições de mata-mata, como as finais alemãs no ger-1), as seis primeiras Allsvenskan (1924/25 a 1929/30) como edições
+   não oficiais (`oficial` = não, com o vencedor e o vice) e a Allsvenskan de 1930/31 a 2026 (96 títulos). Ficam de fora
+   a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 (com a 2ª divisão) e 2027.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Sueco (swe-1), 1896 a 2026").
+3. **Números:** 132 edições, 17.507 jogos (15.546 com data), 54.688 gols, 11.967 com autor, 14.876 cartões, 170 clubes;
+   88 das 102 Allsvenskan fecham com as duas tabelas publicadas (Wikipédia e RSSSF); as outras têm diferença de um gol
+   ou um resultado entre a matriz e as tabelas (anotadas no relatório). Títulos iguais aos da RSSSF, clube a clube
+   (Malmö FF 24, IFK Göteborg 18, IFK Norrköping 13, AIK, Djurgårdens IF e Örgryte IS 12...). Teste de carga "-> OK";
+   varreduras da revisão: só os 3 casos do item 6.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `swe-1` (pacote em `data/coleta/swe-1/pacote/`); país novo: SWE;
+   - edições de três tipos no mesmo pacote: a copa (1896 a 1925, rótulo do ano, fases de mata-mata), a Allsvenskan de
+     outono-primavera ("1924/25" a "1957/58") e a de ano civil ("1959" a "2026");
+   - as seis edições não oficiais (1924/25 a 1929/30) não contam título; a observação começa com "edição não oficial";
+   - 1982 a 1990: o campeão é o vencedor do play-off (fases "Play-off · ..."), em 1º, e o vice em 2º; os outros pela
+     ordem da liga; os jogos do play-off não entram nos números da classificação;
+   - escudos: os do ogol (calendários em `data/cache/ogol-swe-1/`, desde 1939/40).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** a matriz da Wikipédia (en) até 1938/39 (o ogol não tem os jogos antes de 1939/40, rótulo "1940");
+     o ogol desde 1939/40, conferido com a matriz; ESPN (gols e cartões) desde 2008; football-data (conferência) desde
+     2012; a copa pela Wikipédia sueca (modelos {{Resultat}}: data, estádio, público, árbitro e, em 19 jogos, os autores);
+   - (b) **W.O. da copa:** o vencedor é quem joga a fase seguinte (a marca "w.o." da página às vezes fica no clube que
+     desistiu, como em 1912 Jonsereds x Karlstad); na final, o campeão da RSSSF; os dois desistiram = `n/p` (1905 e 1923);
+     clube que passou sem adversário (1923 IK Sleipner) fica sem jogo;
+   - (c) **identidade:** pelos links das duas Wikipédias (os mesmos artigos: "AIK Fotboll" = AIK, "Eskilstuna City FK" = IK
+     City, o "Kalmar IS" da copa = Kalmar FF); o segundo time do Örgryte das finais de 1897 e 1901 é "Örgryte IS 2"; as
+     grafias do mesmo clube na copa juntas (IF Swithiod / Svithiod, Köping IS / Köpings IS, Johanneshof IF / IK);
+   - (d) **1991 e 1992:** a Mästerskapsserien (os 6 primeiros, com a metade dos pontos da 1ª fase) dá o título; os outros
+     4 pela 1ª fase (a Kvalsvenskan fica de fora);
+   - (e) **1933/34:** o Malmö FF, excluído depois de 13 rodadas por pagar os jogadores (resultados apagados), fica em 12º,
+     sem números e sem ajuste, rebaixado;
+   - (f) **2004:** o Örebro SK (8º) rebaixado pela federação (licença negada); **2006:** Hammarby -3 (tumulto);
+   - (g) **datas:** 2000, os dois jogos da 21ª rodada que o ogol punha no dia do Örgryte x Elfsborg adiado ficam com a
+     data da RSSSF; 1905, o IFK Sala x IF Norden de 18/06 anulado e jogado de novo em 09/07 (`n/p` com o placar de campo).
+6. **O que não deu para fazer:**
+   - datas da Allsvenskan antes de 1939/40 (só a matriz) e autores dos gols antes de 2008 (fora 19 jogos da copa);
+   - a varredura marca 3 casos que as fontes dão assim: 1901 AIK com a semifinal e a final (W.O.) em 08/09; 1905 IFK Sala
+     com dois jogos em 09/07 (a Wikipédia sueca, sem outra fonte); 1933/34 o Malmö FF na classificação sem jogos;
+   - 4 jogos com o placar da ESPN diferente (os gols deles ficam sem autor).
+7. **Onde a revisão deve olhar primeiro:** a copa (o vencedor dos W.O. pela fase seguinte, item 5 b), o play-off de 1982
+   a 1990 (a ordem da classificação), 1991 e 1992 (a metade dos pontos), as edições não oficiais e a identidade dos clubes
+   da copa com nomes parecidos (Söderhamns IF, IK e SK; IK, IF e IS Göta; Enighet e GAK Enighet).
+8. **Próxima tarefa:** a Romênia (rank 22; a Escócia, 21, já está pronta), com o escopo para o Guilherme antes.

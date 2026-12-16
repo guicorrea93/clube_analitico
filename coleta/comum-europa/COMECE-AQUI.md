@@ -230,7 +230,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 17 | Áustria | **pronta** `aut-1` (02/12) |
    | 18 | Hungria | **pronta** `hun-1` (09/12) |
    | 19 | Croácia | **pronta** `cro-1` (09/12) |
-   | 20 | Suécia |  |
+   | 20 | Suécia | **pronta** `swe-1` (16/12) |
    | 21 | Escócia | **pronta** `sco-1` |
    | 22 | Romênia |  |
    | 23 | Ucrânia |  |
@@ -326,7 +326,20 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    mando e W.O. quando a matriz concorda); sem ESPN e football-data (sem autores e cartões). 1995/96: liga A + 2ª fase
    inteira (grupo do título e play-off da liga A, com os dois clubes da liga B que a jogaram), liga B fora.
 
-   **Próxima: a Suécia** (rank 20). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Suécia (`swe-1`), escopo aprovado pelo Guilherme em 16/12/2026 (opção A):** os 126 títulos que a federação
+   reconhece (RSSSF tablesz/zwedchamp.html; svenskfotboll.se): a copa Svenska Mästerskapet de 1896 a 1925 (30 títulos,
+   edições de mata-mata, como as finais alemãs no ger-1; jogos pela Wikipédia sueca, "Svenska mästerskapet i fotboll
+   AAAA"), a Allsvenskan de 1924/25 a 1929/30 como edições não oficiais (sem título) e a Allsvenskan de 1930/31 a 2026
+   (96 títulos), com o play-off de 1982 a 1990 e a Mästerskapsserien de 1991 e 1992 como fases. Ficam de fora a Svenska
+   Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 (com a 2ª divisão) e 2027. Fontes: ogol ("liga-sueca", rótulo
+   de um ano: "1940" = 1939/40) desde 1939/40; Wikipédia (en) com tabela e matriz desde 1924/25; ESPN ("swe.1") desde
+   2009; football-data (new/SWE.csv) desde 2012; RSSSF. Pronta em 16/12/2026: 132 edições, 17.507 jogos, 170 clubes,
+   11.967 gols com autor (ESPN desde 2008; a copa, pelas fichas da Wikipédia sueca); 88 temporadas fecham com as duas
+   tabelas; os 126 títulos iguais aos da RSSSF. Leitor da copa em `coleta/swe-1/copa.py` (modelos {{Resultat}}); o
+   importador veio do da hun-1 (`coleta/swe-1/importar.py`, com a copa em `montar_copa`).
+
+   **Próxima: a Romênia** (rank 22; a Escócia, 21, já está pronta). Pesquisar o escopo e mandar a proposta ao
+   Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

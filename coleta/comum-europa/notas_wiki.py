@@ -90,6 +90,13 @@ REGRAS: list[tuple[re.Pattern, callable]] = [
 
 # frases sem regra: a tradução (None = descartada). Chave = a nota como vem da Wikipédia (sem o ponto final).
 MANUAL: dict[str, str | None] = {
+    # Suécia (swe-1)
+    'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
+    'Their thirteen match results are not included in the table of the other teams':
+        'excluído da Allsvenskan depois de 13 rodadas por pagar os jogadores (contra as regras do amadorismo); os 13 jogos '
+        'dele não contam na tabela dos outros clubes',
+    'Hammarby were docked three points for a tumult in their home game against Djurgården on August 28, 2006':
+        '3 pontos a menos pelo tumulto no jogo em casa contra o Djurgården, em 28/08/2006',
     # Áustria (aut-1)
     'According to the competition rules of the Austrian FA, Rapid will always be ranked below any club with equal points '
     'due to the forced suspension of a match by the club':

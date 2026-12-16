@@ -1,0 +1,16 @@
+{
+ "slug": "swe-1",
+ "nome": "Campeonato Sueco",
+ "nome_curto": "Sueco",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "SWE",
+ "pais_nome": "Suécia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Sueco",
+ "menu_painel": "Suécia · 1ª divisão",
+ "do_painel": "do Campeonato Sueco",
+ "o_painel": "o Campeonato Sueco",
+ "observacao": "Os 126 títulos que a federação (SvFF) reconhece: a copa Svenska Mästerskapet de 1896 a 1925 e a Allsvenskan desde 1930/31 (com o play-off do título de 1982 a 1990 e a Mästerskapsserien em 1991 e 1992). As seis primeiras edições da Allsvenskan (1924/25 a 1929/30) não davam o título e entram como não oficiais; não inclui a Svenska Serien (1910 a 1924)."
+}

@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -243,6 +243,14 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os "
         "campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).",
     ],
+    "swe-1": [
+        "Sem datas na Allsvenskan antes de 1939/40 (o ogol não tem os jogos; a Wikipédia e a RSSSF só têm a matriz) e sem "
+        "autores dos gols antes de 2009 (sem a ESPN), fora os das fichas da copa na Wikipédia em sueco.",
+        "Algumas temporadas antigas em que a matriz (a Wikipédia en) não fecha por um gol ou um resultado com as duas tabelas "
+        "(Wikipédia e RSSSF), que concordam entre si: fica a matriz nos jogos e os números publicados na classificação.",
+        "Fora do escopo (decisão do Guilherme, 16/12/2026): a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 "
+        "(com a 2ª divisão) e 2027.",
+    ],
     "cro-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem os "
         "autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.",
@@ -394,6 +402,17 @@ REVISAO: dict[str, list[str]] = {
         "\"não caiu\" com o motivo (14 casos, pelas notas do magyarfutball, da RSSSF e da Wikipédia). Punições que a "
         "Wikipédia não tem: só com a RSSSF e o magyarfutball (1983/84, 1994/95, 1998/99, 1999/00; 1971/72 sem o desconto do "
         "Ferencváros).",
+    ],
+    "swe-1": [
+        "A copa Svenska Mästerskapet (1896 a 1925) pela Wikipédia em sueco (modelos {{Resultat}}): o vencedor do W.O. é quem "
+        "joga a fase seguinte (a marca \"w.o.\" da página às vezes fica no clube que desistiu); na final, o campeão da "
+        "RSSSF; W.O. dos dois lados = não disputado. Classificação como no ger-1 antes da Bundesliga: campeão, vice, depois a "
+        "fase alcançada e a campanha.",
+        "Allsvenskan de 1924/25 a 1929/30: edições não oficiais (oficial = não), com o vencedor e o vice. Play-off do título "
+        "(1982 a 1990): o campeão e o vice em 1º e 2º, depois a ordem da liga; os jogos do play-off ficam fora dos números. "
+        "1991 e 1992: a Mästerskapsserien com a metade dos pontos da 1ª fase.",
+        "Identidade pelos links das duas Wikipédias (os mesmos artigos); \"Örgryte IS 2\" é o segundo time do Örgryte nas "
+        "finais de 1897 e 1901. 1933/34: o Malmö FF, excluído depois de 13 rodadas, sem números.",
     ],
     "cro-1": [
         "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; Varteks = "

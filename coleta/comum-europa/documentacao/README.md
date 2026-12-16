@@ -28,6 +28,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Austríaco | 114 (1911/12–2025/26) | 18673 | 8349 | 12751 | 81 | 239 / 13 | 0 | [aut-1](aut-1.md) |
 | Campeonato Húngaro | 124 (1901–2025/26) | 24015 | 0 | 0 | 114 | 206 / 43 | 0 | [hun-1](hun-1.md) |
 | Campeonato Croata | 35 (1992–2025/26) | 7010 | 0 | 0 | 41 | 78 / 3 | 0 | [cro-1](cro-1.md) |
+| Campeonato Sueco | 132 (1896–2026) | 17507 | 12053 | 14876 | 170 | 188 / 17 | 0 | [swe-1](swe-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -122,6 +123,9 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **cro-1:** 1995/96: as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF; uma delas está errada, sem 3ª fonte (a Wikipédia croata respondeu 429 em 09/12/2026).
 - **cro-1:** Datas: algumas datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol.
 - **cro-1:** Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra (1940/41 a 1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, os play-offs de rebaixamento e 2026/27 (em andamento).
+- **swe-1:** Sem datas na Allsvenskan antes de 1939/40 (o ogol não tem os jogos; a Wikipédia e a RSSSF só têm a matriz) e sem autores dos gols antes de 2009 (sem a ESPN), fora os das fichas da copa na Wikipédia em sueco.
+- **swe-1:** Algumas temporadas antigas em que a matriz (a Wikipédia en) não fecha por um gol ou um resultado com as duas tabelas (Wikipédia e RSSSF), que concordam entre si: fica a matriz nos jogos e os números publicados na classificação.
+- **swe-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 (com a 2ª divisão) e 2027.
 
 ## Com o agente de revisão
 
@@ -175,6 +179,9 @@ Decisões da coleta que a revisão confere.
 - **cro-1:** 1995/96: a 2ª fase da liga A entra inteira (grupo do título e play-off da liga A), com os dois clubes da liga B que a jogaram (Hrvatski Dragovoljac e Suhopolje) só com esses jogos; a liga B fica de fora. Classificação: o grupo do título, depois o play-off; pontos de bônus da fase regular em ajuste_pontos.
 - **cro-1:** Placar ou mando do ogol trocados pelo da RSSSF quando a matriz da Wikipédia concorda com ela e as tabelas não fecham pior (2008/09, 2014/15, 2016/17, 2017/18, 2018/19); W.O. pela RSSSF com o placar dado pela federação (2013/14 Dinamo x Hajduk 3-0, abandonado com 1-0).
 - **cro-1:** 2011/12: o Varaždin, excluído depois de não jogar duas partidas, fica como rebaixado (foi mandado à liga do condado), com os 30 jogos (os 8 que faltavam ficaram 3-0 para os adversários), como a tabela da RSSSF; a da Wikipédia dá a ele só os 24 jogados.
+- **swe-1:** A copa Svenska Mästerskapet (1896 a 1925) pela Wikipédia em sueco (modelos {{Resultat}}): o vencedor do W.O. é quem joga a fase seguinte (a marca "w.o." da página às vezes fica no clube que desistiu); na final, o campeão da RSSSF; W.O. dos dois lados = não disputado. Classificação como no ger-1 antes da Bundesliga: campeão, vice, depois a fase alcançada e a campanha.
+- **swe-1:** Allsvenskan de 1924/25 a 1929/30: edições não oficiais (oficial = não), com o vencedor e o vice. Play-off do título (1982 a 1990): o campeão e o vice em 1º e 2º, depois a ordem da liga; os jogos do play-off ficam fora dos números. 1991 e 1992: a Mästerskapsserien com a metade dos pontos da 1ª fase.
+- **swe-1:** Identidade pelos links das duas Wikipédias (os mesmos artigos); "Örgryte IS 2" é o segundo time do Örgryte nas finais de 1897 e 1901. 1933/34: o Malmö FF, excluído depois de 13 rodadas, sem números.
 
 ## Próximas ligas
 
