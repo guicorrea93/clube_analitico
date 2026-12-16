@@ -1,0 +1,47 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.soccerway.com/azerbaijan/premier-league-2019-2020/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=QAR |team2=NEF |team3=KES |team4=SUM |team5=ZIR |team6=SAB |team7=SEB |team8=GAB
+ 
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL1Q
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_GAB=5 |draw_GAB=4 |loss_GAB=11|gf_GAB=25|ga_GAB=35<!-- Gabala -->
+|win_KES=8 |draw_KES=6 |loss_KES=6 |gf_KES=27|ga_KES=21<!-- Keşla -->
+|win_NEF=10|draw_NEF=7 |loss_NEF=3 |gf_NEF=33|ga_NEF=14<!-- Neftçi Baku -->
+|win_QAR=13|draw_QAR=6 |loss_QAR=1 |gf_QAR=34|ga_QAR=7 <!-- Qarabağ -->
+|win_SAB=5 |draw_SAB=6 |loss_SAB=9 |gf_SAB=19|ga_SAB=27<!-- Sabah -->
+|win_SEB=5 |draw_SEB=5 |loss_SEB=10|gf_SEB=16|ga_SEB=30<!-- Sabail -->
+|win_SUM=6 |draw_SUM=5 |loss_SUM=9 |gf_SUM=24|ga_SUM=32<!-- Sumgayit -->
+|win_ZIR=6 |draw_ZIR=5 |loss_ZIR=9 |gf_ZIR=25|ga_ZIR=37<!-- Zira -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_GAB=[[Gabala FK|Gabala]]
+|name_KES=[[Keşla FK|Keşla]]
+|name_NEF=[[Neftçi PFK|Neftçi Baku]]
+|name_QAR=[[Qarabağ FK|Qarabağ]]
+|name_SAB=[[Sabah FC (Azerbaijan)|Sabah]]
+|name_SEB=[[Sabail FK|Sabail]]
+|name_SUM=[[Sumgayit FK|Sumgayit]]
+|name_ZIR=[[Zira FK|Zira]]
+
+<!--Status-->
+|status_QAR=C
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head goals scored; 5) Head-to-head away goals scored (only if two teams); 6) Goal difference; 7) Goals scored.<ref>{{cite web |url=https://www.soccerway.com/azerbaijan/premier-league-2019-2020/results/ |title=Premyer Liqa|publisher=Soccerway |access-date=7 February 2020}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q={{nowrap|Qualification for the [[2020–21 UEFA Champions League#First qualifying round|Champions League first qualifying round]]}}
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2020–21 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+
+}}<noinclude>
+{{Template reference list}}
+[[Category:Azerbaijan Premier League table templates‎]]
+</noinclude>

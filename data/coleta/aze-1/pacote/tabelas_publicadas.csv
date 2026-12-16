@@ -1,0 +1,996 @@
+temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1992,Primeira fase,Grupo A,1,PFC Neftchi Baku,Neftçi Bakı,24,23,0,1,68,10,46,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,2,Khazar Sumgayit,Xəzər Sumqayıt,24,21,1,2,68,6,43,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,3,İnşaatçı Baku,İnşaatçı Bakı,24,16,4,4,40,16,36,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,4,Kur,Energetik Mingəçevir,24,15,1,8,30,19,31,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,5,Ümid,Ümid Cəlilabad,24,10,3,11,34,45,23,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,6,Nefteqaz,Şahdağ Qusar,24,8,7,9,20,25,23,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,7,FK Masallı,Viləş Masallı,24,10,2,12,24,30,22,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,8,Khazar Lankaran,Xəzər Lənkəran,24,8,5,11,23,34,21,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,9,Avtomobilçi Yevlax,Avtomobilçi Yevlax,24,8,5,11,21,41,21,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,10,Çıraqqala Siyəzən,Çıraqqala Siyəzən,24,8,2,14,18,47,18,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,11,Şirvan Şamaxı,Şirvan Şamaxı,24,8,1,15,22,50,17,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,12,Energetik Əli-Bayramlı,Energetik Əli-Bayramlı,24,4,3,17,18,63,11,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo A,1,FK Neftchi Baku,Neftçi Bakı,24,23,0,1,68,10,46,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,2,Khazar Symgayit,Xəzər Sumqayıt,24,21,1,2,68,6,43,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,3,Inshaatchi Baku,İnşaatçı Bakı,24,16,4,4,40,16,36,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,4,Kur Mingechaur,Energetik Mingəçevir,24,15,1,8,30,19,31,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,5,Umud Dzalilabad,Ümid Cəlilabad,24,10,3,11,34,45,23,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,6,Shakhdag Kusary,Şahdağ Qusar,24,8,7,9,20,25,23,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,7,Vilyash Masall,Viləş Masallı,24,10,2,12,24,30,22,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,8,Khazar Lenkoran,Xəzər Lənkəran,24,8,5,11,23,34,21,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,9,Avtomibilist Vevlakh,Avtomobilçi Yevlax,24,8,5,11,21,41,21,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,10,Chyrakgala Skazan,Çıraqqala Siyəzən,24,8,2,14,18,47,18,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,11,Shirvan Shemakha,Şirvan Şamaxı,24,8,1,15,22,50,17,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo A,12,Energetik Ali-Bairamly,Energetik Əli-Bayramlı,24,4,3,17,18,63,11,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,1,Turan Tovuz,Turan Tovuz,24,18,1,5,40,11,37,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,2,Kapaz,Kəpəz,24,14,6,4,54,18,34,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,3,Karabakh Agdam,Qarabağ,24,13,6,5,50,17,32,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,4,İnşaatçı Sabirabad,İnşaatçı Sabirabad,24,13,4,7,28,18,30,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,5,Taraggi Baku,Azneftyağ Bakı,24,10,5,9,24,20,25,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,6,Kürmük Qakh,Kürmük Qax,24,9,6,9,48,45,24,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,7,Avei Agstafa,Avey Ağstafa,24,11,1,12,30,33,23,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,8,Daşqın Zaqatala,Daşqın Zaqatala,24,10,3,11,33,32,23,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,9,Azeri Baku,Azəri Bakı,24,10,2,12,33,38,22,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,10,Pambygchi Barda,ABN Bərdə,24,9,4,11,26,35,22,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,11,Plastik Salyan,Plastik Salyan,24,10,1,13,32,40,21,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,12,Göyazan Qazax,Göyəzən Qazax,24,7,2,15,27,44,16,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,13,Şirvan Kürdəmir,Şirvan Kürdəmir,24,1,1,22,10,84,3,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Primeira fase,Grupo B,1,Turan Tauz,Turan Tovuz,24,18,1,5,40,11,37,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,2,Kyapaz Gyandzha,Kəpəz,24,14,6,4,54,18,34,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,3,Karabakh Agdam,Qarabağ,24,13,6,5,50,17,32,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,4,Inshaatchi Sabirabad,İnşaatçı Sabirabad,24,13,4,7,28,18,30,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,5,Taraggi Baku,Azneftyağ Bakı,24,10,5,9,24,20,25,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,6,Kurmuk Kakhi,Kürmük Qax,24,9,6,9,48,45,24,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,7,Avei Agstafa,Avey Ağstafa,24,11,1,12,30,33,23,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,8,Dashgyn Zagataly,Daşqın Zaqatala,24,10,3,11,33,32,23,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,9,Azeri Baku,Azəri Bakı,24,10,2,12,33,38,22,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,10,Pambygchi Barda,ABN Bərdə,24,9,4,11,26,35,22,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,11,Plastik Salyany,Plastik Salyan,24,10,1,13,32,40,21,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,12,Goyazan Kazakh,Göyəzən Qazax,24,7,2,15,27,44,16,https://www.rsssf.org/tablesa/azer92.html
+1992,Primeira fase,Grupo B,13,Shirvan Kyurdamir,Şirvan Kürdəmir,24,1,1,22,10,84,3,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,1,Neftchi Baku,Neftçi Bakı,36,30,2,4,104,23,62,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,2,Khazar Sumgayit,Xəzər Sumqayıt,36,27,3,6,100,24,57,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,3,Turan Tovuz,Turan Tovuz,36,26,4,6,62,24,56,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,4,Karabakh Agdam,Qarabağ,36,24,7,5,76,26,55,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,5,Kapaz,Kəpəz,36,23,8,5,98,29,54,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,6,İnşaatçı Baku,İnşaatçı Bakı,36,21,6,9,52,28,48,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,7,Kur,Energetik Mingəçevir,36,19,3,14,50,39,41,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,8,İnşaatçı Sabirabad,İnşaatçı Sabirabad,36,14,6,16,36,42,34,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,9,Taraggi Baku,Azneftyağ Bakı,36,13,6,17,39,49,32,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,10,Kürmük Qakh,Kürmük Qax,36,12,7,17,57,82,31,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,11,Ümid,Ümid Cəlilabad,36,12,5,19,48,78,29,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,12,Nefteqaz,Şahdağ Qusar,36,11,7,18,34,54,29,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo do título,,1,FK Neftchi Baku,Neftçi Bakı,36,30,2,4,104,23,62,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,2,Khazar Sumgayit,Xəzər Sumqayıt,36,27,3,6,100,24,57,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,3,Turan Tauz,Turan Tovuz,36,26,4,6,62,24,56,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,4,Karabakh Agdam,Qarabağ,36,24,7,5,76,26,55,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,5,Kyapaz Gyandzha,Kəpəz,36,23,8,5,98,29,54,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,6,Inshaatchi Baku,İnşaatçı Bakı,36,21,6,9,52,28,48,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,7,Kur Mingechaur,Energetik Mingəçevir,36,19,3,14,50,39,41,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,8,Inshaatchi Sabirabad,İnşaatçı Sabirabad,36,14,6,16,36,42,34,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,9,Taraggi Baku,Azneftyağ Bakı,36,13,6,17,39,49,32,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,10,Kurmuk Kakhi,Kürmük Qax,36,12,7,17,57,82,31,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,11,Umud Dzalilabad,Ümid Cəlilabad,36,12,5,19,48,78,29,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo do título,,12,Shakhdag Kusary,Şahdağ Qusar,36,11,7,18,34,54,29,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,1,Avei Agstafa,Avey Ağstafa,38,20,2,16,49,54,42,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,2,FK Masallı,Viləş Masallı,38,19,4,15,54,41,42,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,3,Khazar Lankaran,Xəzər Lənkəran,38,17,8,13,40,44,42,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,4,Daşqın Zaqatala,Daşqın Zaqatala,38,19,3,16,48,52,41,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,5,Pambygchi Barda,ABN Bərdə,38,17,7,14,42,44,41,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,6,Azeri Baku,Azəri Bakı,38,17,6,15,53,49,40,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,7,Plastik Salyan,Plastik Salyan,38,18,2,18,44,60,38,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,8,Şirvan Şamaxı,Şirvan Şamaxı,38,16,2,20,42,67,34,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,9,Avtomobilçi Yevlax,Avtomobilçi Yevlax,38,13,8,17,33,58,34,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,10,Çıraqqala Siyəzən,Çıraqqala Siyəzən,38,15,2,21,35,68,32,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,11,Göyazan Qazax,Göyəzən Qazax,38,12,2,24,37,70,26,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,12,Energetik Əli-Bayramlı,Energetik Əli-Bayramlı,38,7,3,28,28,91,17,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,13,Şirvan Kürdəmir,Şirvan Kürdəmir,26,3,1,22,10,84,7,https://en.wikipedia.org/wiki/1992_Azerbaijan_Top_League
+1992,Grupo de rebaixamento,,13,Avei Agstafa,Avey Ağstafa,38,20,2,16,49,54,42,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,14,Vilyash Masall,Viləş Masallı,38,19,4,15,54,41,42,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,15,Khazar Lenkoran,Xəzər Lənkəran,38,17,8,13,40,44,42,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,16,Dashgyn Zagataly,Daşqın Zaqatala,38,19,3,16,48,52,41,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,17,Pambygchi Barda,ABN Bərdə,38,17,7,14,42,44,41,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,18,Azeri Baki,Azəri Bakı,38,17,6,15,53,49,40,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,19,Plastik Salyany,Plastik Salyan,38,18,2,18,44,60,38,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,20,Shirvan Shemakha,Şirvan Şamaxı,38,16,2,20,42,67,34,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,21,Avtomobilist Yevlakh,Avtomobilçi Yevlax,38,13,8,17,33,58,34,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,22,Chyrakgala Skazan,Çıraqqala Siyəzən,38,15,2,21,35,68,32,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,23,Goyazan Kazakh,Göyəzən Qazax,38,12,2,24,37,70,26,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,24,Energetik Ali-Bairamly,Energetik Əli-Bayramlı,38,7,3,28,28,91,17,https://www.rsssf.org/tablesa/azer92.html
+1992,Grupo de rebaixamento,,25,Shirvan Kyurdamir,Şirvan Kürdəmir,26,3,1,22,10,84,7,https://www.rsssf.org/tablesa/azer92.html
+1993,Primeira fase,Grupo A,1,Kapaz,Kəpəz,18,13,4,1,48,13,30,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,2,Turan Tovuz,Turan Tovuz,18,12,6,0,34,4,30,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,3,PFC Neftchi Baku,Neftçi Bakı,18,11,5,2,39,11,27,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,4,Khazar Lankaran,Xəzər Lənkəran,18,8,5,5,23,20,21,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,5,Pambygchi Barda,ABN Bərdə,18,7,4,7,17,21,18,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,6,Kur,Energetik Mingəçevir,18,6,6,6,21,25,18,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,7,Nicat Maştağa,ANS Pivani Bakı,18,7,1,10,23,27,15,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,8,Avei Agstafa,Avey Ağstafa,18,3,5,10,11,26,11,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,9,Azneftyag Baku,Azneftyağ Bakı,18,3,2,13,12,33,8,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,10,Ümid,Ümid Cəlilabad,18,0,2,16,8,56,2,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo A,1,Kyapaz Gyandzha,Kəpəz,18,13,4,1,48,13,30,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,2,Turan Tauz,Turan Tovuz,18,12,6,0,34,4,30,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,3,Neftchi Baku,Neftçi Bakı,18,11,5,2,39,11,27,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,4,Khazar Lenkoran,Xəzər Lənkəran,18,8,5,5,23,20,21,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,5,Pambygchi Barda,ABN Bərdə,18,7,4,7,17,21,18,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,6,Kyur Mingechaur,Energetik Mingəçevir,18,6,6,6,21,25,18,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,7,Nidzhat Mashtagi,ANS Pivani Bakı,18,7,1,10,23,27,15,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,8,Avei Akstafa,Avey Ağstafa,18,3,5,10,11,26,11,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,9,Azneftyag Baku,Azneftyağ Bakı,18,3,2,13,12,33,8,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo A,10,Umid Dzhalilabad,Ümid Cəlilabad,18,0,2,16,8,56,2,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,1,Karabakh Agdam,Qarabağ,18,9,7,2,23,11,25,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,2,Khazar Sumgayit,Xəzər Sumqayıt,18,11,2,5,29,15,24,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,3,Daşqın Zaqatala,Daşqın Zaqatala,18,9,3,6,30,22,21,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,4,Azeri Baku,Azəri Bakı,18,9,1,8,23,28,19,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,5,İnşaatçı Baku,İnşaatçı Bakı,18,7,4,7,28,22,18,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,6,FK Masallı,Viləş Masallı,18,7,3,8,21,24,17,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,7,Kürmük Qakh,Kürmük Qax,18,6,5,7,25,26,17,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,8,İnşaatçı Sabirabad,İnşaatçı Sabirabad,18,5,6,7,21,22,16,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,9,Boz Qurd Samukh,Boz Qurd Samux,18,4,6,8,19,30,14,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,10,Nefteqaz,Şahdağ Qusar,18,3,3,12,19,38,9,https://en.wikipedia.org/wiki/1993_Azerbaijan_Top_League
+1993,Primeira fase,Grupo B,1,Karabakh Agdam,Qarabağ,18,9,7,2,23,11,25,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,2,Khazar Sumgait,Xəzər Sumqayıt,18,11,2,5,29,15,24,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,3,Dashgyn Zakataly,Daşqın Zaqatala,18,9,3,6,30,22,21,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,4,Azeri Baku,Azəri Bakı,18,9,1,8,23,28,19,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,5,Inshaatchi Baku,İnşaatçı Bakı,18,7,4,7,28,22,18,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,6,Vilyash Masally,Viləş Masallı,18,7,3,8,21,24,17,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,7,Gyumrik Kakhi,Kürmük Qax,18,6,5,7,25,26,17,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,8,Inshaatchi Sabirabad,İnşaatçı Sabirabad,18,5,6,7,21,22,16,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,9,Boz Gurd Samukh,Boz Qurd Samux,18,4,6,8,19,30,14,https://www.rsssf.org/tablesa/azer93.html
+1993,Primeira fase,Grupo B,10,Shakhdag Kusary,Şahdağ Qusar,18,3,3,12,19,38,9,https://www.rsssf.org/tablesa/azer93.html
+1993/94,Liga,,1,Turan Tovuz,Turan Tovuz,30,23,4,3,74,18,50,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,2,Karabakh Agdam,Qarabağ,30,21,7,2,52,12,49,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,3,Kapaz,Kəpəz,30,20,7,3,74,47,47,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,4,Khazar Sumgayit,Xəzər Sumqayıt,30,13,9,8,44,28,35,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,5,Kur-Nur,Energetik Mingəçevir,30,13,7,10,36,33,33,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,6,FK Masallı,Viləş Masallı,30,15,2,13,28,28,32,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,7,Nicat Maştağa,ANS Pivani Bakı,30,11,9,10,32,29,31,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,8,Neftchi Baku,Neftçi Bakı,30,11,7,12,37,11,29,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,9,Khazar Lenkoran,Xəzər Lənkəran,30,10,9,11,44,33,29,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,10,İnşaatçı Baku,İnşaatçı Bakı,30,9,10,11,25,28,28,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,11,Pambygchi Barda,ABN Bərdə,30,11,5,14,40,27,27,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,12,Khazri Buzovna,Xəzri Buzovna,30,10,7,13,35,34,27,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,13,Nefteqaz,Şahdağ Qusar,30,11,2,17,40,62,24,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,14,Azeri Baku,Azəri Bakı,30,7,7,16,28,53,21,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,15,Kürmük Qakh,Kürmük Qax,30,5,3,22,18,84,13,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,16,Avtomobilçi Yevlax,Avtomobilçi Yevlax,30,2,1,27,13,90,5,https://en.wikipedia.org/wiki/1993–94_Azerbaijan_Top_League
+1993/94,Liga,,1,Turan Tauz,Turan Tovuz,30,23,4,3,74,18,50,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,2,Karabakh Agdam,Qarabağ,30,21,7,2,52,12,49,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,3,Kyapaz Gyandzha,Kəpəz,30,20,7,3,74,25,47,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,4,Khazar Sumgait,Xəzər Sumqayıt,30,13,9,8,44,28,35,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,5,Kyur-Nur Mingechaur,Energetik Mingəçevir,30,13,7,10,36,33,33,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,6,Vilyazh Masally,Viləş Masallı,30,15,2,13,28,28,32,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,7,Baki Fekhlesi Mashtagi,ANS Pivani Bakı,30,11,9,10,32,29,31,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,8,Neftchi Baku,Neftçi Bakı,30,11,7,12,37,11,29,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,9,Khazar Lenkoran,Xəzər Lənkəran,30,10,9,11,44,33,29,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,10,Inshaatchi Baku,İnşaatçı Bakı,30,9,10,11,18,25,28,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,11,Pambygchi Barda,ABN Bərdə,30,11,5,14,32,40,27,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,12,Khazri-Eltazhd Buzavna,Xəzri Buzovna,30,10,7,13,35,34,27,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,13,Shakhdag Kusary,Şahdağ Qusar,30,11,2,17,40,62,24,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,14,Azeri Baku,Azəri Bakı,30,7,7,16,28,53,21,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,15,Kyumruk Kakhi,Kürmük Qax,30,5,3,22,18,84,13,https://www.rsssf.org/tablesa/azer94.html
+1993/94,Liga,,16,Avtomobilchi Yevlakh,Avtomobilçi Yevlax,30,2,1,27,13,90,5,https://www.rsssf.org/tablesa/azer94.html
+1994/95,Liga,,1,Kapaz,Kəpəz,24,19,4,1,71,19,61,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,2,Turan Tovuz,Turan Tovuz,24,19,2,3,48,14,59,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,3,Neftchi Baku,Neftçi Bakı,24,17,4,3,67,15,55,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,4,Karabakh Agdam,Qarabağ,24,13,6,5,42,31,45,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,5,Kur,Energetik Mingəçevir,24,13,2,9,40,24,41,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,6,FK Masallı,Viləş Masallı,24,12,4,8,40,28,40,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,7,Khazri Buzovna,Xəzri Buzovna,24,10,7,7,35,25,37,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,8,Bakı Fahlasi Maştağa,ANS Pivani Bakı,24,8,7,9,36,26,31,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,9,Pambiqci Neftcala,Pambıqçı Neftçala,24,7,5,12,30,52,26,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,10,Pambygchi Barda,ABN Bərdə,24,5,2,17,19,53,17,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,11,İnşaatçı Baku,İnşaatçı Bakı,24,4,3,17,20,50,15,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,12,Khazar Sumgayit,Xəzər Sumqayıt,24,2,2,20,18,81,8,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1994/95,Liga,,13,FK Khazar Lenkoran,Xəzər Lənkəran,24,1,4,19,10,67,7,https://en.wikipedia.org/wiki/1994–95_Azerbaijan_Top_League
+1995/96,Fase regular,,1,Khazri Buzovna,Xəzri Buzovna,20,14,5,1,31,7,47,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,2,Kapaz,Kəpəz,20,13,4,3,74,20,43,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,3,Turan,Turan Tovuz,20,13,2,5,41,24,41,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,4,Qarabağ,Qarabağ,20,12,4,4,38,15,40,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,5,Neftçi Baku,Neftçi Bakı,20,11,6,3,42,17,39,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,6,Kur-Nur,Energetik Mingəçevir,20,7,4,9,35,41,25,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,7,Bakı Fahlasi,ANS Pivani Bakı,20,6,3,11,20,35,21,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,8,FK Masallı,Viləş Masallı,20,6,1,13,22,46,19,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,9,MOIK Baku,MOİK Bakı,20,5,1,14,16,43,16,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,10,Şəmkir,Şəmkir,20,3,4,13,15,39,13,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,11,Pambiqci Neftcala,Pambıqçı Neftçala,20,2,2,16,16,63,8,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Fase regular,,1,Khazri Buzovna,Xəzri Buzovna,20,14,5,1,31,7,47,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,2,Kepez Ganca,Kəpəz,20,13,4,3,74,20,43,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,3,Turan Tovuz,Turan Tovuz,20,13,2,5,41,24,41,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,4,Garabag Agdam,Qarabağ,20,12,4,4,38,15,40,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,5,Neftchi Baku,Neftçi Bakı,20,11,6,3,42,17,39,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,6,Kur-Nur Mingechaur,Energetik Mingəçevir,20,7,4,9,35,41,25,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,7,Baky Fehlesi,ANS Pivani Bakı,20,6,3,11,20,35,21,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,8,Vilyash Masally,Viləş Masallı,20,6,1,13,22,46,19,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,9,OIK Baku,MOİK Bakı,20,5,1,14,16,43,16,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,10,Shamkir,Şəmkir,20,3,4,13,15,39,13,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Fase regular,,11,Pambygchi Neftchala,Pambıqçı Neftçala,20,2,2,16,16,63,8,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo do título,,1,Neftçi Baku,Neftçi Bakı,20,10,6,4,32,20,36,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo do título,,2,Khazri Buzovna,Xəzri Buzovna,20,8,9,3,22,14,33,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo do título,,3,Kapaz,Kəpəz,20,9,5,6,34,21,32,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo do título,,4,Turan,Turan Tovuz,20,9,3,8,26,30,30,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo do título,,5,Qarabağ,Qarabağ,20,4,9,7,25,26,21,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo do título,,6,Kur-Nur,Energetik Mingəçevir,20,1,4,15,12,46,7,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo do título,,1,Kepez Ganca,Kəpəz,10,5,3,2,24,12,18,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo do título,,2,Khazri Buzovna,Xəzri Buzovna,10,4,5,1,12,5,17,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo do título,,3,Neftchi Baku,Neftçi Bakı,10,4,4,2,14,8,16,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo do título,,4,Turan Tovuz,Turan Tovuz,10,4,2,4,15,17,14,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo do título,,5,Garabag Agdam,Qarabağ,10,3,4,3,12,11,13,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo do título,,6,Kur-Nur Mingechaur,Energetik Mingəçevir,10,0,2,8,5,29,2,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo de rebaixamento,,1,Bakı Fahlasi,ANS Pivani Bakı,16,9,2,5,26,18,29,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo de rebaixamento,,2,FK Masallı,Viləş Masallı,16,9,1,6,26,29,28,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo de rebaixamento,,3,Şəmkir,Şəmkir,16,7,4,5,31,18,25,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo de rebaixamento,,4,MOIK Baku,MOİK Bakı,16,6,2,8,14,16,20,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo de rebaixamento,,5,Pambiqci Neftcala,Pambıqçı Neftçala,16,4,1,11,18,34,13,https://en.wikipedia.org/wiki/1995–96_Azerbaijan_Top_League
+1995/96,Grupo de rebaixamento,,7,Vilyash Masally,Viləş Masallı,8,6,0,2,17,10,18,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo de rebaixamento,,8,Baky Fehlesi,ANS Pivani Bakı,8,4,1,3,10,11,13,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo de rebaixamento,,9,Shamkir,Şəmkir,8,3,3,2,11,8,12,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo de rebaixamento,,10,Pambygchi Neftchala,Pambıqçı Neftçala,8,2,1,5,5,9,7,https://www.rsssf.org/tablesa/azer96.html
+1995/96,Grupo de rebaixamento,,11,OIK Baku,MOİK Bakı,8,2,1,5,5,10,7,https://www.rsssf.org/tablesa/azer96.html
+1996/97,Liga,,1,Neftçi Baku,Neftçi Bakı,30,23,5,2,98,20,74,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,2,Qarabağ,Qarabağ,30,23,2,5,61,25,71,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,3,Khazri Buzovna,Xəzri Buzovna,30,20,6,4,59,23,66,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,4,Turan,Turan Tovuz,30,19,7,4,48,13,64,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,5,Kapaz,Kəpəz,30,18,4,8,59,26,58,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,6,Khazar Sumgayit,Xəzər Sumqayıt,30,18,4,8,58,30,58,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,7,Fərid Baku,Fərid Bakı,30,13,8,9,45,31,47,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,8,Pambygchi Barda,ABN Bərdə,30,11,5,14,41,47,38,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,9,MOIK Baku,MOİK Bakı,30,7,6,17,26,50,27,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,10,Şəmkir,Şəmkir,30,8,2,20,30,106,26,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,11,Bakı Fahlasi,ANS Pivani Bakı,30,10,7,13,37,41,37,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,12,FK Masallı,Viləş Masallı,30,9,6,15,38,52,33,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,13,Kur-Nur,Energetik Mingəçevir,30,7,4,19,30,59,25,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,14,Police Academy,FK Bakı,30,5,7,18,23,49,22,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,15,Pambiqci Neftcala,Pambıqçı Neftçala,30,5,6,19,27,68,21,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,16,Azerbaijan U-18,Azerbaijan U-18,30,4,1,25,38,78,13,https://en.wikipedia.org/wiki/1996–97_Azerbaijan_Top_League
+1996/97,Liga,,1,Neftchi Baku,Neftçi Bakı,30,23,5,2,98,20,74,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,2,Garabag Agdam,Qarabağ,30,23,2,5,61,25,71,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,3,Khazri Buzovna,Xəzri Buzovna,30,20,6,4,59,23,66,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,4,Turan Tovuz,Turan Tovuz,30,19,7,4,48,13,64,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,5,Kepez Ganca,Kəpəz,30,18,4,8,59,26,58,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,6,Khazar Sumgait,Xəzər Sumqayıt,30,18,4,8,58,30,58,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,7,Farid Baku,Fərid Bakı,30,13,8,9,45,31,47,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,8,Pambygchi Barda,ABN Bərdə,30,11,5,14,41,47,38,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,9,Baky Fehlesi,ANS Pivani Bakı,30,10,7,13,37,41,37,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,10,Vilyash Masally,Viləş Masallı,30,9,6,15,38,52,33,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,11,OIK Baku,MOİK Bakı,30,7,6,17,26,50,27,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,12,Shamkir,Şəmkir,30,8,2,20,30,106,26,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,13,Kur-Nur Mingechaur,Energetik Mingəçevir,30,7,4,19,30,59,25,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,14,Polis Akademy Baku,FK Bakı,30,5,7,18,23,49,22,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,15,Pambygchi Neftchala,Pambıqçı Neftçala,30,5,6,19,27,68,21,https://www.rsssf.org/tablesa/azer97.html
+1996/97,Liga,,16,U-18 Milli komandasi,Azerbaijan U-18,30,4,1,25,38,78,13,https://www.rsssf.org/tablesa/azer97.html
+1997/98,Liga,,1,Kapaz,Kəpəz,26,22,4,0,67,10,70,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,2,Dinamo Baku,FK Bakı,26,16,6,4,48,20,54,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,3,Shamkir,Şəmkir,26,15,9,2,44,10,54,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,4,Qarabağ Ağdam,Qarabağ,26,14,7,5,43,22,49,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,5,Bakı Fahlasi,ANS Pivani Bakı,26,14,7,5,45,28,49,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,6,Neftchi Baku,Neftçi Bakı,26,13,4,9,43,23,43,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,7,MOIK Baku,MOİK Bakı,26,12,7,7,39,29,43,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,8,Viləş Masallı,Viləş Masallı,26,10,5,11,26,38,35,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,9,Turan Tovuz,Turan Tovuz,26,9,4,13,26,45,31,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,10,Bakili Baku,Bakılı Bakı,26,8,4,14,35,43,28,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,11,Kur Nur,Energetik Mingəçevir,26,8,3,15,26,36,27,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,12,Khazar Sumgayit,Xəzər Sumqayıt,26,4,2,20,15,54,14,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,13,Azerbaijan U-18,Azerbaijan U-18,26,3,0,23,16,60,9,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,14,Qarabağ Bärdä,ABN Bərdə,26,1,2,23,10,65,5,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,15,Khazri Buzovna,Xəzri Buzovna,8,1,0,7,6,25,3,https://en.wikipedia.org/wiki/1997–98_Azerbaijan_Top_League
+1997/98,Liga,,1,Kapaz (Ganja),Kəpəz,26,22,4,0,67,10,70,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,2,Dinamo (Baku),FK Bakı,26,16,6,4,48,20,54,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,3,Shamkir (Shamkir),Şəmkir,26,15,9,2,44,10,54,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,4,Garabagh (Aghdam),Qarabağ,26,14,7,5,43,22,49,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,5,Baki Fahlasi (Baku),ANS Pivani Bakı,26,14,7,5,45,28,49,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,6,Neftchi (Baku),Neftçi Bakı,26,13,4,9,43,23,43,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,7,OIK,MOİK Bakı,26,12,7,7,39,29,43,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,8,Vilash (Masalli),Viləş Masallı,26,10,5,11,26,38,35,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,9,Turan (Tovuz),Turan Tovuz,26,9,4,13,26,45,31,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,10,Bakili (Baku),Bakılı Bakı,26,8,4,14,35,43,28,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,11,Kur Nur (Mingachevir),Energetik Mingəçevir,26,8,3,15,26,36,27,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,12,Sumgayit (Sumgayit),Xəzər Sumqayıt,26,4,2,20,15,54,14,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,13,U18,Azerbaijan U-18,26,3,0,23,16,60,9,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,14,Garabagh (Barda),ABN Bərdə,26,1,2,23,10,65,5,https://www.rsssf.org/tablesa/azer98.html
+1997/98,Liga,,15,Khazri (Buzovna),Xəzri Buzovna,8,1,0,7,6,25,3,https://www.rsssf.org/tablesa/azer98.html
+1998/99,Fase regular,,1,Kapaz,Kəpəz,26,18,4,4,77,17,58,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,2,Qarabağ,Qarabağ,26,17,3,6,45,21,54,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,3,Dinamo Baku,FK Bakı,26,16,4,6,46,20,52,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,4,Neftchi Baku,Neftçi Bakı,26,15,7,4,57,18,52,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,5,Shamkir,Şəmkir,26,16,2,8,42,24,50,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,6,Bakı Fahlasi,ANS Pivani Bakı,26,15,5,6,46,25,50,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,7,Turan Tovuz,Turan Tovuz,26,14,7,5,42,21,49,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,8,Viləş Masallı,Viləş Masallı,26,14,4,8,39,25,46,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,9,Bakili Baku,Bakılı Bakı,26,7,7,12,18,33,28,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,10,MOIK Baku,MOİK Bakı,26,6,8,12,20,29,26,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,11,Khazar Sumgayit,Xəzər Sumqayıt,26,5,1,20,20,70,16,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,12,Shafa Baku,Şəfa Bakı,26,3,5,18,24,54,14,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,13,Shahdag,Şahdağ Qusar,26,2,4,20,20,86,10,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,14,Neftqaz Bakı,Neftqaz Bakı,26,2,3,21,15,68,9,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Fase regular,,1,Kapaz (Ganja),Kəpəz,26,18,4,4,77,17,58,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,2,Garabagh (Aghdam),Qarabağ,26,17,3,6,45,21,54,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,3,Dinamo (Baki),FK Bakı,26,16,4,6,46,20,52,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,4,Neftchi (Baki),Neftçi Bakı,26,15,7,4,57,18,52,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,5,Shamkir (Shamkir),Şəmkir,26,16,2,8,42,24,50,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,6,Baki Fahlasi (Baki),ANS Pivani Bakı,26,15,5,6,46,25,50,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,7,Turan (Tovuz),Turan Tovuz,26,14,7,5,42,21,49,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,8,Vilash (Masalli),Viləş Masallı,26,14,4,8,39,25,46,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,9,Bakili (Baki),Bakılı Bakı,26,7,7,12,18,33,28,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,10,OIK (Baki),MOİK Bakı,26,6,8,12,20,29,26,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,11,Kimyachi (Sumgayit),Xəzər Sumqayıt,26,5,1,20,20,70,16,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,12,Shafa (Baki),Şəfa Bakı,26,3,5,18,24,54,14,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,13,Shahdag (Kusari),Şahdağ Qusar,26,2,4,20,20,86,10,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Fase regular,,14,Neftegaz-GNKAR (Baki),Neftqaz Bakı,26,2,3,21,15,68,9,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo do título,,1,Kapaz,Kəpəz,10,8,1,1,17,7,25,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo do título,,2,Shamkir,Şəmkir,10,5,1,4,10,10,16,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo do título,,3,Neftchi Baku,Neftçi Bakı,10,4,3,3,11,7,15,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo do título,,4,Qarabağ,Qarabağ,10,3,3,4,5,8,12,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo do título,,5,Bakı Fahlasi,ANS Pivani Bakı,10,2,3,5,5,8,9,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo do título,,6,Dinamo Baku,FK Bakı,10,2,1,7,6,14,7,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo do título,,1,Kapaz (Ganja),Kəpəz,10,8,1,1,17,7,25,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo do título,,2,FK Shamkir (Shamkir),Şəmkir,10,5,1,4,10,10,16,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo do título,,3,Neftchi (Baki),Neftçi Bakı,10,4,3,3,11,7,15,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo do título,,5,Garabagh (Aghdam),Qarabağ,10,3,3,4,5,8,12,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo do título,,4,ANS Pivani (Baki),ANS Pivani Bakı,10,2,3,5,5,8,9,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo do título,,6,Dinamo (Baki),FK Bakı,10,2,1,7,6,14,7,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo intermediário,,1,Turan Tovuz,Turan Tovuz,6,4,2,0,17,6,14,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo intermediário,,2,Viləş Masallı,Viləş Masallı,6,2,3,1,16,12,9,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo intermediário,,3,MOIK Baku,MOİK Bakı,6,2,3,1,8,7,9,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo intermediário,,4,Bakili Baku,Bakılı Bakı,6,0,0,6,0,16,0,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo intermediário,,7,Turan Tovuz,Turan Tovuz,6,4,2,0,17,6,14,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo intermediário,,8,Vilash Masalli,Viləş Masallı,6,2,3,1,16,12,9,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo intermediário,,9,OIK Baki,MOİK Bakı,6,2,3,1,8,7,9,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo intermediário,,10,Bakili Baki,Bakılı Bakı,6,0,0,6,0,16,0,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo de rebaixamento,,1,Shafa Baku,Şəfa Bakı,4,3,1,0,12,3,10,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo de rebaixamento,,2,Khazar Sumgayit,Xəzər Sumqayıt,4,1,2,1,9,9,5,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo de rebaixamento,,3,Neftqaz Bakı,Neftqaz Bakı,4,0,1,3,3,12,1,https://en.wikipedia.org/wiki/1998–99_Azerbaijan_Top_League
+1998/99,Grupo de rebaixamento,,11,Shafa Baki,Şəfa Bakı,4,3,1,0,12,3,10,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo de rebaixamento,,12,Kimyachi Sumgayit,Xəzər Sumqayıt,4,1,2,1,9,9,5,https://www.rsssf.org/tablesa/azer99.html
+1998/99,Grupo de rebaixamento,,13,Neftegaz Baki,Neftqaz Bakı,4,0,1,3,3,12,1,https://www.rsssf.org/tablesa/azer99.html
+1999/00,Liga,,1,Shamkir,Şəmkir,22,17,4,1,46,11,55,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,2,Kapaz,Kəpəz,22,14,2,6,46,24,44,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,3,Neftchi Baku,Neftçi Bakı,22,13,4,5,35,17,43,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,4,FK Masallı,Viləş Masallı,22,11,3,8,28,25,36,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,5,Bakı Fahlasi Maştağa,ANS Pivani Bakı,22,10,2,10,24,28,32,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,6,Dinamo Baki,FK Bakı,22,9,4,9,21,17,31,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,7,Shafa Baku,Şəfa Bakı,22,8,3,11,22,32,27,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,8,Karabakh Agdam,Qarabağ,22,5,10,7,21,25,25,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,9,Kimyachi Sumgayit,Xəzər Sumqayıt,22,7,1,14,23,34,22,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,10,Turan Tovuz,Turan Tovuz,22,5,5,12,17,36,20,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,11,Khazar University,Şamaxı,22,5,3,14,19,41,18,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,12,MOIK Baku,MOİK Bakı,22,3,3,16,11,41,12,https://en.wikipedia.org/wiki/1999–2000_Azerbaijan_Top_League
+1999/00,Liga,,1,FK Shamkir,Şəmkir,22,17,4,1,46,11,55,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,2,Kapaz Ganca,Kəpəz,22,14,2,6,46,24,44,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,3,Neftchi Baki,Neftçi Bakı,22,13,4,5,35,17,43,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,4,Vilash Masalli,Viləş Masallı,22,11,3,8,28,25,36,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,5,ANS Pivani Baki,ANS Pivani Bakı,22,10,2,10,24,28,32,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,6,Dinamo Baki,FK Bakı,22,9,4,9,21,17,31,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,7,Shafa Baki,Şəfa Bakı,22,8,3,11,22,32,27,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,8,Garabagh Aghdam,Qarabağ,22,5,10,7,21,25,25,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,9,Kimyachi Sumgayit,Xəzər Sumqayıt,22,7,1,14,23,34,22,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,10,Turan Tovuz,Turan Tovuz,22,5,5,12,17,36,20,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,11,Hazar Universiteti Baki,Şamaxı,22,5,3,14,19,41,18,https://www.rsssf.org/tablesa/azer00.html
+1999/00,Liga,,12,OIK Baki,MOİK Bakı,22,3,3,16,11,41,12,https://www.rsssf.org/tablesa/azer00.html
+2000/01,Liga,,1,Shamkir,Şəmkir,20,16,3,1,60,14,51,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,2,Neftchi Baku,Neftçi Bakı,20,16,3,1,57,11,51,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,3,Vilash Masalli,Viləş Masallı,20,11,5,4,24,11,38,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,4,Shafa Baku,Şəfa Bakı,20,10,1,9,27,26,31,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,5,Turan Tovuz,Turan Tovuz,20,9,3,8,42,28,30,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,6,Dinamo Bakili Baki,FK Bakı,20,9,2,9,30,29,29,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,7,Hazar Universiteti Baki,Şamaxı,20,9,2,9,26,38,29,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,8,FK Gäncä,Kəpəz,20,8,1,11,34,29,25,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,9,Karabakh Agdam,Qarabağ,20,5,4,11,19,34,19,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,10,Araz Nahchivan,Araz-Naxçıvan,20,3,3,14,14,55,12,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,11,Shahdagh Guba,Şahdağ Qusar,20,0,1,19,5,63,1,https://en.wikipedia.org/wiki/2000–01_Azerbaijan_Top_League
+2000/01,Liga,,1,FK Shamkir,Şəmkir,20,16,3,1,60,14,51,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,2,Neftchi Baki,Neftçi Bakı,20,16,3,1,57,11,51,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,3,Vilash Masalli,Viləş Masallı,20,11,5,4,24,11,38,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,4,Shafa Baki,Şəfa Bakı,20,10,1,9,27,26,31,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,5,Turan Tovuz,Turan Tovuz,20,9,3,8,42,28,30,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,6,Dinamo-Bakili Baki,FK Bakı,20,9,2,9,30,29,29,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,7,Hazar Universiteti Baki,Şamaxı,20,9,2,9,26,38,29,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,8,Kapaz Ganca,Kəpəz,20,8,1,11,34,29,25,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,9,Garabagh Aghdam,Qarabağ,20,5,4,11,19,34,19,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,10,Araz Nahchivan,Araz-Naxçıvan,20,3,3,14,14,55,12,https://www.rsssf.org/tablesa/azer01.html
+2000/01,Liga,,11,Shahdagh Guba,Şahdağ Qusar,20,0,1,19,5,63,1,https://www.rsssf.org/tablesa/azer01.html
+2003/04,Liga,,1,Neftçi Baku,Neftçi Bakı,26,22,3,1,66,15,69,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,2,Şəmkir,Şəmkir,26,20,4,2,67,11,64,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,3,Qarabağ,Qarabağ,26,19,3,4,63,17,60,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,4,Khazar Universiteti Baku,Şamaxı,26,15,6,5,43,16,51,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,5,Dinamo Baku,FK Bakı,26,12,5,9,45,32,41,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,6,Shafa Baku,Şəfa Bakı,26,12,3,11,40,23,39,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,7,Bakili Baku,Bakılı Bakı,26,10,4,12,40,46,34,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,8,MOIK Baku,MOİK Bakı,26,7,8,11,25,32,29,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,9,Adliyya Baku,Adliyyə Bakı,26,7,8,11,27,40,29,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,10,Şahdağ,Şahdağ Qusar,26,7,6,13,29,41,27,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,11,Kapaz,Kəpəz,26,6,5,15,22,45,23,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,12,Xəzər Sumqayıt,Xəzər Sumqayıt,26,7,1,18,32,78,22,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,13,Turan,Turan Tovuz,26,4,4,18,15,59,16,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,14,Lokomotiv Imisli,Lokomotiv İmişli,26,4,0,22,17,76,12,https://en.wikipedia.org/wiki/2003–04_Azerbaijan_Top_League
+2003/04,Liga,,1,Neftci Baki,Neftçi Bakı,26,22,3,1,66,15,69,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,2,FK Samkir,Şəmkir,26,20,4,2,67,11,64,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,3,Qarabag-Azarsun Agdam,Qarabağ,26,19,3,4,63,17,60,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,4,Xazar Universiteti Baki,Şamaxı,26,15,6,5,43,16,51,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,5,Dinamo Baki,FK Bakı,26,12,5,9,45,32,41,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,6,Safa Baki,Şəfa Bakı,26,12,3,11,40,23,39,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,7,Bakili Baki,Bakılı Bakı,26,10,4,12,40,46,34,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,8,MOIK Baki,MOİK Bakı,26,7,8,11,25,32,29,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,9,Adliyya Baki,Adliyyə Bakı,26,7,8,11,27,40,29,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,10,Sahdag-Samur Qusar,Şahdağ Qusar,26,7,6,13,29,41,27,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,11,Kapaz Ganca,Kəpəz,26,6,5,15,22,45,23,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,12,Xazar Sumqayit,Xəzər Sumqayıt,26,7,1,18,32,78,22,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,13,Turan Tovuz,Turan Tovuz,26,4,4,18,15,59,16,https://www.rsssf.org/tablesa/azer03a.html
+2003/04,Liga,,14,-.Lokomotiv Imisli,Lokomotiv İmişli,26,4,0,22,17,76,12,https://www.rsssf.org/tablesa/azer03a.html
+2004/05,Liga,,1,Neftçi Baku,Neftçi Bakı,34,24,6,4,52,18,78,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,2,Khazar Lankaran,Xəzər Lənkəran,34,24,6,4,68,15,78,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,3,Karvan,Karvan Yevlax,34,23,7,4,66,18,76,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,4,Turan,Turan Tovuz,34,22,7,5,64,21,73,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,5,Baku,FK Bakı,34,21,10,3,60,14,73,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,6,Qarabağ,Qarabağ,34,22,5,7,61,31,71,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,7,Inter Baku,Şamaxı,34,19,9,6,44,24,66,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,8,FK MKT-Araz,İmişli,34,16,9,9,35,23,57,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,9,Ganja,Kəpəz,34,11,9,14,37,37,42,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,10,Karat Baki,Karat Bakı,34,12,4,18,40,62,40,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,11,Göyəzən,Göyəzən Qazax,34,9,6,19,30,52,33,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,12,Gänclärbirliyi Sumqayit,Gənclərbirliyi Sumqayıt,34,9,6,19,32,58,33,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,13,Şəmkir,Şəmkir,34,9,5,20,34,48,32,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,14,Şahdağ,Şahdağ Qusar,34,8,8,18,29,51,32,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,15,MOIK Baku,MOİK Bakı,34,7,9,18,24,34,30,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,16,Adliyya Baku,Adliyyə Bakı,34,7,4,23,24,66,25,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,17,Bakili,Bakılı Bakı,34,3,5,26,22,71,14,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,18,Shafa Baku,Şəfa Bakı,34,2,1,31,16,95,7,https://en.wikipedia.org/wiki/2004–05_Azerbaijan_Top_League
+2004/05,Liga,,1,Xazar Lankaran,Xəzər Lənkəran,34,24,6,4,68,15,78,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,2,Neftçi Baki,Neftçi Bakı,34,24,6,4,52,18,78,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,3,Karvan Yevlax,Karvan Yevlax,34,23,7,4,66,18,76,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,4,Turan Tovuz,Turan Tovuz,34,22,7,5,64,21,73,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,5,FK Baki,FK Bakı,34,21,10,3,60,14,73,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,6,Qarabag Agdam,Qarabağ,34,22,5,7,61,31,71,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,7,Inter Baki,Şamaxı,34,19,9,6,44,24,66,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,8,MKT Araz Imisli,İmişli,34,16,9,9,35,23,57,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,9,FK Ganca,Kəpəz,34,11,9,14,37,37,42,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,10,Karat Baki,Karat Bakı,34,12,4,18,40,62,40,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,11,Göyazan Qazax,Göyəzən Qazax,34,9,6,19,30,52,33,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,12,Ganclarbirliyi Sumqayit,Gənclərbirliyi Sumqayıt,34,9,6,19,32,58,33,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,13,FK Samkir,Şəmkir,34,9,5,20,34,48,32,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,14,Sahdag-Samur Qusar,Şahdağ Qusar,34,8,8,18,29,51,32,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,15,MOIK Baki,MOİK Bakı,34,7,9,18,24,34,30,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,16,Adliyya Baki,Adliyyə Bakı,34,7,4,23,24,66,25,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,17,Bakili Baki,Bakılı Bakı,34,3,5,26,22,71,14,https://www.rsssf.org/tablesa/azer05.html
+2004/05,Liga,,18,Safa Baki,Şəfa Bakı,34,2,1,31,16,95,7,https://www.rsssf.org/tablesa/azer05.html
+2005/06,Liga,,1,Baku,FK Bakı,26,18,4,4,42,12,58,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,2,Karvan,Karvan Yevlax,26,17,6,3,50,9,57,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,3,Neftçi Baku,Neftçi Bakı,26,15,9,2,51,16,54,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,4,Inter Baku,Şamaxı,26,14,8,4,35,14,50,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,5,Qarabağ,Qarabağ,26,12,4,10,32,32,40,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,6,Turan,Turan Tovuz,26,11,5,10,27,21,38,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,7,Khazar Lankaran,Xəzər Lənkəran,26,9,9,8,27,18,36,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,8,Şahdağ,Şahdağ Qusar,26,10,5,11,26,36,35,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,9,FK MKT-Araz,İmişli,26,9,8,9,31,36,35,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,10,Ganja,Kəpəz,26,7,7,12,35,46,28,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,11,Gänclärbirliyi Sumqayit,Gənclərbirliyi Sumqayıt,26,6,9,11,25,37,27,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,12,Olimpik Baku,Şüvəlan,26,5,8,13,15,27,23,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,13,MOIK Baku,MOİK Bakı,26,2,3,21,13,67,9,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,14,Göyəzən,Göyəzən Qazax,26,0,9,17,14,52,9,https://en.wikipedia.org/wiki/2005–06_Azerbaijan_Top_League
+2005/06,Liga,,1,FK Baki,FK Bakı,26,18,4,4,42,12,58,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,2,Karvan Yevlax,Karvan Yevlax,26,17,6,3,50,9,57,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,3,Neftçi Baki,Neftçi Bakı,26,15,9,2,51,16,54,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,4,Inter Baki,Şamaxı,26,14,8,4,35,14,50,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,5,Qarabag Agdam,Qarabağ,26,12,4,10,32,32,40,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,6,Turan Tovuz,Turan Tovuz,26,11,5,10,27,21,38,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,7,Xäzär Länkäran,Xəzər Lənkəran,26,9,9,8,27,18,36,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,8,Sahdag Qusar,Şahdağ Qusar,26,10,5,11,26,36,35,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,9,MKT-Araz Imisli,İmişli,26,9,8,9,31,36,35,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,10,FK Gäncä,Kəpəz,26,7,7,12,35,46,28,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,11,Gänclärbirliyi Sumqayit,Gənclərbirliyi Sumqayıt,26,6,9,11,25,37,27,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,12,Olimpik Baki,Şüvəlan,26,5,8,13,15,27,23,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,13,MOIK Baki,MOİK Bakı,26,2,3,21,13,67,9,https://www.rsssf.org/tablesa/azer06.html
+2005/06,Liga,,14,Göyäzän Qazax,Göyəzən Qazax,26,0,9,17,14,52,9,https://www.rsssf.org/tablesa/azer06.html
+2006/07,Liga,,1,Khazar Lankaran,Xəzər Lənkəran,24,17,5,2,50,16,56,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,2,Neftçi Baku,Neftçi Bakı,24,17,3,4,47,15,54,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,3,Baku,FK Bakı,24,14,6,4,25,10,48,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,4,Inter Baku,Şamaxı,24,13,6,5,36,12,45,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,5,FK MKT-Araz,İmişli,24,12,5,7,23,18,41,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,6,Olimpik Baku,Şüvəlan,24,11,8,5,28,17,41,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,7,Karvan,Karvan Yevlax,24,10,5,9,36,30,35,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,8,Qarabağ,Qarabağ,24,6,9,9,20,27,27,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,9,Simurq,Simurq Zaqatala,24,6,7,11,27,33,25,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,10,Turan,Turan Tovuz,24,5,5,14,24,38,20,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,11,Gabala,Qəbələ,24,4,4,16,17,47,16,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,12,Gänclärbirliyi Sumqayit,Gənclərbirliyi Sumqayıt,24,3,3,18,16,54,12,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,13,Şahdağ,Şahdağ Qusar,24,1,8,15,15,47,11,https://en.wikipedia.org/wiki/2006–07_Azerbaijan_Top_League
+2006/07,Liga,,1,Xəzər Lənkəran,Xəzər Lənkəran,24,17,5,2,50,16,56,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,2,Neftçi Bakı,Neftçi Bakı,24,17,3,4,47,15,54,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,3,FK Bakı,FK Bakı,24,14,6,4,25,10,48,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,4,İnter Bakı,Şamaxı,24,13,6,5,36,12,45,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,5,MKT-Araz İmişli,İmişli,24,12,5,7,23,18,41,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,6,Olimpik Bakı,Şüvəlan,24,11,8,5,28,17,41,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,7,Karvan Yevlax,Karvan Yevlax,24,10,5,9,36,30,35,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,8,Qarabağ Ağdam,Qarabağ,24,6,9,9,20,27,27,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,9,Simurq Zaqatala,Simurq Zaqatala,24,6,7,11,27,33,25,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,10,Turan Tovuz,Turan Tovuz,24,5,5,14,24,38,20,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,11,Gilan Qəbələ,Qəbələ,24,4,4,16,17,47,16,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,12,Gənclərbirliyi Sumqayıt,Gənclərbirliyi Sumqayıt,24,3,3,18,16,54,12,https://www.rsssf.org/tablesa/azer07.html
+2006/07,Liga,,13,Şahdağ Qusar,Şahdağ Qusar,24,1,8,15,15,47,11,https://www.rsssf.org/tablesa/azer07.html
+2007/08,Liga,,1,Inter Baku,Şamaxı,26,18,4,4,55,18,58,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,2,Olimpik Baku,Şüvəlan,26,17,7,2,29,7,58,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,3,Neftçi Baku,Neftçi Bakı,26,16,7,3,42,18,55,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,4,Khazar Lankaran,Xəzər Lənkəran,26,14,10,2,44,16,52,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,5,Qarabağ,Qarabağ,26,11,8,7,25,16,41,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,6,Gabala,Qəbələ,26,11,3,12,33,36,36,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,7,Simurq,Simurq Zaqatala,26,9,9,8,31,25,36,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,8,Baku,FK Bakı,26,8,11,7,35,26,35,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,9,Standard Baku,Standard Sumqayıt,26,8,8,10,36,26,32,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,10,FK Masallı,Viləş Masallı,26,8,6,12,30,40,30,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,11,Karvan,Karvan Yevlax,26,6,5,15,23,36,23,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,12,Turan,Turan Tovuz,26,4,6,16,21,49,18,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,13,Gänclärbirliyi Sumqayit,Gənclərbirliyi Sumqayıt,26,4,2,20,21,68,14,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,14,ABN Bärdä,ABN Bərdə,26,2,6,18,12,56,12,https://en.wikipedia.org/wiki/2007–08_Azerbaijan_Premier_League
+2007/08,Liga,,1,İnter Bakı,Şamaxı,26,18,4,4,55,18,58,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,2,Olimpik Bakı,Şüvəlan,26,17,7,2,29,7,58,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,3,Neftçi Bakı,Neftçi Bakı,26,16,7,3,42,18,55,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,4,Xəzər Lənkəran,Xəzər Lənkəran,26,14,10,2,44,16,52,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,5,Qarabağ Ağdam,Qarabağ,26,11,8,7,25,16,41,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,6,FK Qəbələ,Qəbələ,26,11,3,12,33,36,36,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,7,Simurq Zaqatala,Simurq Zaqatala,26,9,9,8,31,25,36,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,8,FK Bakı,FK Bakı,26,8,11,7,35,26,35,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,9,Standard Bakı,Standard Sumqayıt,26,8,8,10,36,26,32,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,10,FK Masallı,Viləş Masallı,26,8,6,12,30,40,30,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,11,Karvan Yevlax,Karvan Yevlax,26,6,5,15,23,36,23,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,12,Turan Tovuz,Turan Tovuz,26,4,6,16,21,49,18,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,13,Gənclərbirliyi Sumqayıt,Gənclərbirliyi Sumqayıt,26,4,2,20,21,68,14,https://www.rsssf.org/tablesa/azer08.html
+2007/08,Liga,,14,ABN-Bərdə,ABN Bərdə,26,2,6,18,12,56,12,https://www.rsssf.org/tablesa/azer08.html
+2008/09,Liga,,1,Baku,FK Bakı,26,20,2,4,54,13,62,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,2,Inter Baku,Şamaxı,26,18,7,1,54,16,61,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,3,Simurq,Simurq Zaqatala,26,16,5,5,39,20,53,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,4,Khazar Lankaran,Xəzər Lənkəran,26,15,5,6,49,21,50,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,5,Qarabağ,Qarabağ,26,14,7,5,35,22,49,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,6,Olimpik Baku,Şüvəlan,26,12,8,6,32,18,44,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,7,Standard Baku,Standard Sumqayıt,26,12,3,11,30,31,39,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,8,Neftçi Baku,Neftçi Bakı,26,9,9,8,30,21,36,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,9,Karvan,Karvan Yevlax,26,10,4,12,28,33,34,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,10,Gabala,Qəbələ,26,9,6,11,28,21,33,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,11,Turan,Turan Tovuz,26,5,5,16,19,45,20,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,12,Mughan,Muğan Salyan,26,4,2,20,19,53,14,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,13,Bakili,Bakılı Bakı,26,3,3,20,14,65,12,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,14,MOIK Baku,MOİK Bakı,26,1,2,23,12,64,5,https://en.wikipedia.org/wiki/2008–09_Azerbaijan_Premier_League
+2008/09,Liga,,1,FK Bakı,FK Bakı,26,20,2,4,54,13,62,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,2,İnter Bakı,Şamaxı,26,18,7,1,54,16,61,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,3,Simurq Zaqatala,Simurq Zaqatala,26,16,5,5,39,20,53,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,4,Xəzər Lənkəran,Xəzər Lənkəran,26,15,5,6,49,21,50,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,5,Qarabağ Ağdam,Qarabağ,26,14,7,5,35,22,49,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,6,Olimpik Bakı,Şüvəlan,26,12,8,6,32,18,44,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,7,Standard Bakı,Standard Sumqayıt,26,12,3,11,30,31,39,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,8,Neftçi Bakı,Neftçi Bakı,26,9,9,8,30,21,36,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,9,Karvan Yevlax,Karvan Yevlax,26,10,4,12,28,33,34,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,10,FK Qəbələ,Qəbələ,26,9,6,11,28,21,33,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,11,Turan Tovuz,Turan Tovuz,26,5,5,16,19,45,20,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,12,Muğan Salyan,Muğan Salyan,26,4,2,20,19,53,14,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,13,Bakılı Bakı,Bakılı Bakı,26,3,3,20,14,65,12,https://www.rsssf.org/tablesa/azer09.html
+2008/09,Liga,,14,OMİK Bakı,MOİK Bakı,26,1,2,23,12,64,5,https://www.rsssf.org/tablesa/azer09.html
+2009/10,Fase regular,,1,Inter Baku,Şamaxı,22,15,4,3,36,18,49,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,2,Khazar Lankaran,Xəzər Lənkəran,22,12,8,2,29,11,44,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,3,Qarabağ,Qarabağ,22,11,9,2,21,12,42,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,4,Baku,FK Bakı,22,10,7,5,22,17,37,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,5,Gabala,Qəbələ,22,10,6,6,24,21,36,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,6,Neftçi Baku,Neftçi Bakı,22,9,8,5,20,14,35,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,7,Simurq,Simurq Zaqatala,22,9,7,6,26,21,34,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,8,Olimpik-Shuvalan,Şüvəlan,22,6,7,9,20,23,25,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,9,Turan,Turan Tovuz,22,4,5,13,23,32,17,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,10,Mughan,Muğan Salyan,22,3,7,12,12,27,16,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,11,Standard,Standard Sumqayıt,22,2,5,15,16,34,11,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,12,Karvan,Karvan Yevlax,22,2,5,15,17,36,11,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Fase regular,,1,İnter Bakı,Şamaxı,22,15,4,3,36,18,49,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,2,Xəzər-Lənkəran,Xəzər Lənkəran,22,12,8,2,29,11,44,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,3,Qarabağ Ağdam,Qarabağ,22,11,9,2,21,12,42,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,4,FK Bakı,FK Bakı,22,10,7,5,22,17,37,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,5,FK Qəbələ,Qəbələ,22,10,6,6,24,21,36,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,6,Neftçi Bakı,Neftçi Bakı,22,9,8,5,20,14,35,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,7,Simurq Zaqatala,Simurq Zaqatala,22,9,7,6,26,21,34,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,8,Olimpik-Şuvəlan Bakı,Şüvəlan,22,6,7,9,20,23,25,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,9,Turan Tovuz,Turan Tovuz,22,4,5,13,23,32,17,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,10,Muğan Salyan,Muğan Salyan,22,3,7,12,12,27,16,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,11,Standard Sumqayıt,Standard Sumqayıt,22,2,5,15,16,34,11,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Fase regular,,12,Karvan Yevlax,Karvan Yevlax,22,2,5,15,17,36,11,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo do título,,1,Inter Baku,Şamaxı,20,7,8,5,22,19,29,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo do título,,2,Baku,FK Bakı,20,7,7,6,19,15,28,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo do título,,3,Qarabağ,Qarabağ,20,6,9,5,16,18,27,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo do título,,4,Khazar Lankaran,Xəzər Lənkəran,20,6,9,5,19,14,27,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo do título,,5,Neftçi Baku,Neftçi Bakı,20,4,11,5,11,12,23,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo do título,,6,Gabala,Qəbələ,20,4,8,8,18,27,20,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo do título,,1,İnter Bakı,Şamaxı,10,5,2,3,11,10,17,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo do título,,2,Xəzər-Lənkəran,Xəzər Lənkəran,10,3,6,1,8,4,15,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo do título,,3,Qarabağ Ağdam,Qarabağ,10,3,6,1,6,4,15,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo do título,,4,FK Bakı,FK Bakı,10,3,3,4,8,9,12,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo do título,,5,Neftçi Bakı,Neftçi Bakı,10,2,5,3,6,6,11,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo do título,,6,FK Qəbələ,Qəbələ,10,1,4,5,6,12,7,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo de rebaixamento,,1,Olimpik-Shuvalan,Şüvəlan,20,10,6,4,27,15,36,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo de rebaixamento,,2,Simurq,Simurq Zaqatala,20,8,7,5,21,21,31,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo de rebaixamento,,3,Turan,Turan Tovuz,20,7,8,5,27,22,29,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo de rebaixamento,,4,Mughan,Muğan Salyan,20,7,6,7,17,16,27,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo de rebaixamento,,5,Standard,Standard Sumqayıt,20,7,4,9,26,23,25,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo de rebaixamento,,6,Karvan,Karvan Yevlax,20,2,7,11,14,35,13,https://en.wikipedia.org/wiki/2009–10_Azerbaijan_Premier_League
+2009/10,Grupo de rebaixamento,,7,Simurq Zaqatala,Simurq Zaqatala,10,6,3,1,16,7,21,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo de rebaixamento,,8,Olimpik-Şuvəlan Bakı,Şüvəlan,10,5,3,2,14,10,18,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo de rebaixamento,,9,Turan Tovuz,Turan Tovuz,10,4,4,2,15,11,16,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo de rebaixamento,,10,Muğan Salyan,Muğan Salyan,10,2,4,4,5,7,10,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo de rebaixamento,,11,Standard Sumqayıt,Standard Sumqayıt,10,2,3,5,7,13,9,https://www.rsssf.org/tablesa/azer2010.html
+2009/10,Grupo de rebaixamento,,12,Karvan Yevlax,Karvan Yevlax,10,1,3,6,9,18,6,https://www.rsssf.org/tablesa/azer2010.html
+2010/11,Fase regular,,1,Neftçi Baku,Neftçi Bakı,22,14,6,2,40,9,48,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,2,Khazar Lankaran,Xəzər Lənkəran,22,14,5,3,28,12,47,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,3,Qarabağ,Qarabağ,22,13,3,6,30,14,42,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,4,Inter Baku,Şamaxı,22,12,4,6,24,16,40,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,5,AZAL,Şüvəlan,22,9,9,4,27,16,36,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,6,Baku,FK Bakı,22,9,6,7,28,21,33,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,7,Gabala,Qəbələ,22,8,7,7,19,14,31,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,8,Mughan,Muğan Salyan,22,7,6,9,14,23,27,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,9,Ganja,Kəpəz,22,5,9,8,23,27,24,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,10,Turan,Turan Tovuz,22,3,6,13,17,35,15,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,11,Simurq,Simurq Zaqatala,22,2,6,14,12,34,12,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,12,MOIK Baku,MOİK Bakı,22,1,3,18,6,47,6,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Fase regular,,1,Neftçi Bakı,Neftçi Bakı,22,14,6,2,40,9,48,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,2,Xəzər-Lənkəran,Xəzər Lənkəran,22,14,5,3,28,12,47,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,3,Qarabağ Ağdam,Qarabağ,22,13,3,6,30,14,42,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,4,İnter Bakı,Şamaxı,22,12,4,6,24,16,40,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,5,AZAL PFC Bakı,Şüvəlan,22,9,9,4,27,16,36,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,6,FK Bakı,FK Bakı,22,9,6,7,28,21,33,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,7,FK Qəbələ,Qəbələ,22,8,7,7,19,14,31,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,8,Muğan Salyan,Muğan Salyan,22,7,6,9,14,23,27,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,9,Kəpəz Gəncə,Kəpəz,22,5,9,8,23,27,24,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,10,Turan Tovuz,Turan Tovuz,22,3,6,13,17,35,15,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,11,Simurq Zaqatala,Simurq Zaqatala,22,2,6,14,12,34,12,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Fase regular,,12,MOİK Bakı,MOİK Bakı,22,1,3,18,6,47,6,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo do título,,1,Neftçi Baku,Neftçi Bakı,32,19,10,3,53,17,67,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo do título,,2,Khazar Lankaran,Xəzər Lənkəran,32,16,12,4,38,18,60,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo do título,,3,Qarabağ,Qarabağ,32,17,7,8,41,22,58,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo do título,,4,AZAL,Şüvəlan,32,13,10,9,36,28,49,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo do título,,5,Inter Baku,Şamaxı,32,13,10,9,29,24,49,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo do título,,6,Baku,FK Bakı,32,10,10,12,33,32,40,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo do título,,1,Neftçi Bakı,Neftçi Bakı,32,19,10,3,53,17,67,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo do título,,2,Xəzər-Lənkəran,Xəzər Lənkəran,32,16,12,4,38,18,60,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo do título,,3,Qarabağ Ağdam,Qarabağ,32,17,7,8,41,22,58,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo do título,,4,AZAL PFC Bakı,Şüvəlan,32,13,10,9,36,28,49,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo do título,,5,İnter Bakı,Şamaxı,32,13,10,9,29,24,49,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo do título,,6,FK Bakı,FK Bakı,32,10,10,12,33,32,40,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo de rebaixamento,,1,Gabala,Qəbələ,32,13,12,7,31,18,51,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo de rebaixamento,,2,Mughan,Muğan Salyan,32,13,8,11,29,31,47,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo de rebaixamento,,3,Ganja,Kəpəz,32,8,12,12,33,37,36,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo de rebaixamento,,4,Turan,Turan Tovuz,32,7,6,19,24,47,27,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo de rebaixamento,,5,Simurq,Simurq Zaqatala,32,4,7,21,20,52,19,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo de rebaixamento,,6,MOIK Baku,MOİK Bakı,32,4,6,22,14,55,18,https://en.wikipedia.org/wiki/2010–11_Azerbaijan_Premier_League
+2010/11,Grupo de rebaixamento,,7,FK Qəbələ,Qəbələ,32,13,12,7,31,18,51,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo de rebaixamento,,8,Muğan Salyan,Muğan Salyan,32,13,8,11,29,31,47,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo de rebaixamento,,9,Kəpəz Gəncə,Kəpəz,32,8,12,12,33,37,36,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo de rebaixamento,,10,Turan Tovuz,Turan Tovuz,32,7,6,19,24,47,27,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo de rebaixamento,,11,Simurq Zaqatala,Simurq Zaqatala,32,4,7,21,20,52,19,https://www.rsssf.org/tablesa/azer2011.html
+2010/11,Grupo de rebaixamento,,12,MOİK Bakı,MOİK Bakı,32,4,6,22,14,55,18,https://www.rsssf.org/tablesa/azer2011.html
+2011/12,Fase regular,,1,Neftçi Baku,Neftçi Bakı,22,16,1,5,45,17,49,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,2,Inter Baku,Şamaxı,22,13,6,3,21,10,45,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,3,Khazar Lankaran,Xəzər Lənkəran,22,13,5,4,33,19,44,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,4,Qarabağ,Qarabağ,22,12,5,5,27,14,41,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,5,Baku,FK Bakı,22,10,5,7,27,22,35,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,6,Gabala,Qəbələ,22,10,5,7,27,23,35,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,7,AZAL,Şüvəlan,22,8,5,9,35,35,29,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,8,Ravan Baku,Rəvan Bakı,22,6,7,9,23,29,25,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,9,Kapaz,Kəpəz,22,6,4,12,26,38,22,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,10,Simurq,Simurq Zaqatala,22,5,4,13,18,34,19,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,11,Sumgayit,Sumqayıt,22,4,3,15,16,37,15,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,12,Turan,Turan Tovuz,22,3,2,17,13,33,11,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Fase regular,,1,Neftçi Bakı,Neftçi Bakı,22,16,1,5,45,17,49,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,2,İnter Bakı,Şamaxı,22,13,6,3,21,10,45,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,3,Xəzər-Lənkəran,Xəzər Lənkəran,22,13,5,4,33,19,44,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,4,Qarabağ Ağdam,Qarabağ,22,12,5,5,27,14,41,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,5,FK Bakı,FK Bakı,22,10,5,7,27,22,35,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,6,FK Qəbələ,Qəbələ,22,10,5,7,27,23,35,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,7,AZAL PFC Bakı,Şüvəlan,22,8,5,9,35,35,29,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,8,Rəvan Bakı,Rəvan Bakı,22,6,7,9,23,29,25,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,9,Kəpəz Gəncə,Kəpəz,22,6,4,12,26,38,22,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,10,Simurq Zaqatala,Simurq Zaqatala,22,5,4,13,18,34,19,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,11,FK Sumqayıt,Sumqayıt,22,4,3,15,16,37,15,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Fase regular,,12,Turan Tovuz,Turan Tovuz,22,3,2,17,13,33,11,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo do título,,1,Neftçi Baku,Neftçi Bakı,32,20,3,9,55,30,63,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo do título,,2,Khazar Lankaran,Xəzər Lənkəran,32,17,8,7,44,28,59,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo do título,,3,Inter Baku,Şamaxı,32,16,8,8,29,21,56,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo do título,,4,Qarabağ,Qarabağ,32,15,8,9,37,28,53,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo do título,,5,Gabala,Qəbələ,32,15,7,10,43,32,52,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo do título,,6,Baku,FK Bakı,32,15,5,12,42,37,50,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo do título,,1,Neftçi Bakı,Neftçi Bakı,32,20,3,9,55,30,63,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo do título,,2,Xəzər-Lənkəran,Xəzər Lənkəran,32,17,8,7,44,28,59,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo do título,,3,İnter Bakı,Şamaxı,32,16,8,8,29,21,56,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo do título,,4,Qarabağ Ağdam,Qarabağ,32,15,8,9,37,28,53,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo do título,,5,FK Qəbələ,Qəbələ,32,15,7,10,43,32,52,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo do título,,6,FK Bakı,FK Bakı,32,15,5,12,42,36,50,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo de rebaixamento,,1,AZAL,Şüvəlan,32,12,8,12,44,44,44,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo de rebaixamento,,2,Ravan Baku,Rəvan Bakı,32,10,11,11,39,39,41,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo de rebaixamento,,3,Simurq,Simurq Zaqatala,32,8,10,14,27,41,34,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo de rebaixamento,,4,Kapaz,Kəpəz,32,9,5,18,35,55,32,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo de rebaixamento,,5,Turan,Turan Tovuz,32,6,7,19,26,42,25,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo de rebaixamento,,6,Sumgayit,Sumqayıt,32,6,6,20,27,52,24,https://en.wikipedia.org/wiki/2011–12_Azerbaijan_Premier_League
+2011/12,Grupo de rebaixamento,,7,AZAL PFC Bakı,Şüvəlan,32,12,8,12,44,44,44,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo de rebaixamento,,8,Rəvan Bakı,Rəvan Bakı,32,10,11,11,39,39,41,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo de rebaixamento,,9,Simurq Zaqatala,Simurq Zaqatala,32,8,10,14,27,41,34,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo de rebaixamento,,10,Kəpəz Gəncə,Kəpəz,32,9,5,18,35,55,32,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo de rebaixamento,,11,Turan Tovuz,Turan Tovuz,32,6,7,19,26,42,25,https://www.rsssf.org/tablesa/azer2012.html
+2011/12,Grupo de rebaixamento,,12,FK Sumqayıt,Sumqayıt,32,6,6,20,27,52,24,https://www.rsssf.org/tablesa/azer2012.html
+2012/13,Fase regular,,1,Neftçi Baku,Neftçi Bakı,22,14,2,6,47,24,44,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,2,Inter Baku,Şamaxı,22,11,8,3,24,12,41,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,3,Qarabağ,Qarabağ,22,10,9,3,30,19,39,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,4,Simurq,Simurq Zaqatala,22,9,9,4,25,15,36,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,5,Gabala,Qəbələ,22,9,5,8,26,27,32,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,6,Baku,FK Bakı,22,6,12,4,24,15,30,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,7,AZAL,Şüvəlan,22,7,8,7,32,25,29,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,8,Khazar Lankaran,Xəzər Lənkəran,22,7,7,8,32,27,28,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,9,Turan,Turan Tovuz,22,6,5,11,24,35,23,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,10,Sumgayit,Sumqayıt,22,5,7,10,20,39,22,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,11,Ravan Baku,Rəvan Bakı,22,6,4,12,23,36,22,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,12,Kapaz,Kəpəz,22,2,4,16,12,45,10,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Fase regular,,1,Neftçi Bakı,Neftçi Bakı,22,14,2,6,47,24,44,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,2,İnter Bakı,Şamaxı,22,11,8,3,24,12,41,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,3,Qarabağ Ağdam,Qarabağ,22,10,9,3,30,19,39,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,4,Simurq Zaqatala,Simurq Zaqatala,22,9,9,4,25,15,36,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,5,FK Qəbələ,Qəbələ,22,9,5,8,26,27,32,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,6,FK Bakı,FK Bakı,22,6,12,4,24,15,30,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,7,AZAL PFC Bakı,Şüvəlan,22,7,8,7,32,25,29,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,8,Xəzər-Lənkəran,Xəzər Lənkəran,22,7,7,8,32,27,28,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,9,Turan Tovuz,Turan Tovuz,22,6,5,11,24,35,23,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,10,Rəvan Bakı,Rəvan Bakı,22,6,4,12,23,36,22,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,11,FK Sumqayıt,Sumqayıt,22,5,7,10,20,39,22,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Fase regular,,12,Kəpəz Gəncə,Kəpəz,22,2,4,16,12,45,10,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo do título,,1,Neftçi Baku,Neftçi Bakı,32,19,5,8,59,32,62,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo do título,,2,Qarabağ,Qarabağ,32,16,11,5,43,26,59,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo do título,,3,Inter Baku,Şamaxı,32,16,9,7,38,22,57,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo do título,,4,Simurq,Simurq Zaqatala,32,12,12,8,32,26,48,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo do título,,5,Baku,FK Bakı,32,9,14,9,33,27,41,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo do título,,6,Gabala,Qəbələ,32,10,8,14,32,40,38,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo do título,,1,Neftçi Bakı,Neftçi Bakı,32,19,5,8,59,32,62,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo do título,,2,Qarabağ Ağdam,Qarabağ,32,16,11,5,43,26,59,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo do título,,3,İnter Bakı,Şamaxı,32,16,9,7,38,22,57,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo do título,,4,Simurq Zaqatala,Simurq Zaqatala,32,12,12,8,32,26,48,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo do título,,5,FK Bakı,FK Bakı,32,9,14,9,33,27,41,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo do título,,6,FK Qəbələ,Qəbələ,32,10,8,14,32,40,38,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo de rebaixamento,,1,AZAL,Şüvəlan,32,16,9,7,57,32,57,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo de rebaixamento,,2,Khazar Lankaran,Xəzər Lənkəran,32,10,10,12,40,37,40,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo de rebaixamento,,3,Ravan Baku,Rəvan Bakı,32,12,4,16,46,53,40,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo de rebaixamento,,4,Sumgayit,Sumqayıt,32,9,8,15,31,49,35,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo de rebaixamento,,5,Turan,Turan Tovuz,32,8,6,18,34,59,30,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo de rebaixamento,,6,Kapaz,Kəpəz,32,5,4,23,22,64,19,https://en.wikipedia.org/wiki/2012–13_Azerbaijan_Premier_League
+2012/13,Grupo de rebaixamento,,7,AZAL PFC Bakı,Şüvəlan,32,16,9,7,57,32,57,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo de rebaixamento,,8,Rəvan Bakı,Rəvan Bakı,32,12,4,16,46,54,40,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo de rebaixamento,,9,Xəzər-Lənkəran,Xəzər Lənkəran,32,10,10,12,40,37,40,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo de rebaixamento,,10,FK Sumqayıt,Sumqayıt,32,9,8,15,31,49,35,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo de rebaixamento,,11,Turan Tovuz,Turan Tovuz,32,8,6,18,34,59,30,https://www.rsssf.org/tablesa/azer2013.html
+2012/13,Grupo de rebaixamento,,12,Kəpəz Gəncə,Kəpəz,32,5,4,23,23,64,19,https://www.rsssf.org/tablesa/azer2013.html
+2013/14,Liga,,1,Qarabağ,Qarabağ,36,21,9,6,65,21,72,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,2,Inter Baku,Şamaxı,36,20,7,9,60,37,67,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,3,Gabala,Qəbələ,36,18,7,11,48,36,61,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,4,Neftçi Baku,Neftçi Bakı,36,17,9,10,47,43,60,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,5,Baku,FK Bakı,36,16,9,11,53,43,57,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,6,Khazar Lankaran,Xəzər Lənkəran,36,12,13,11,44,49,49,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,7,Simurq,Simurq Zaqatala,36,11,13,12,35,28,46,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,8,AZAL,Şüvəlan,36,6,13,17,29,49,31,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,9,Sumgayit,Sumqayıt,36,5,10,21,27,61,25,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,10,Ravan Baku,Rəvan Bakı,36,4,10,22,22,66,22,https://en.wikipedia.org/wiki/2013–14_Azerbaijan_Premier_League
+2013/14,Liga,,1,Qarabağ Ağdam,Qarabağ,36,21,9,6,66,21,72,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,2,İnter Bakı,Şamaxı,36,20,7,9,60,37,67,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,3,FK Qəbələ,Qəbələ,36,18,7,11,48,36,61,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,4,Neftçi Bakı,Neftçi Bakı,36,17,9,10,48,42,60,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,5,FK Bakı,FK Bakı,36,16,9,11,53,43,57,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,6,Xəzər-Lənkəran,Xəzər Lənkəran,36,12,13,11,44,49,49,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,7,Simurq Zaqatala,Simurq Zaqatala,36,11,13,12,35,28,46,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,8,AZAL PFC Bakı,Şüvəlan,36,6,13,17,29,49,31,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,9,FK Sumqayıt,Sumqayıt,36,5,10,21,27,61,25,https://www.rsssf.org/tablesa/azer2014.html
+2013/14,Liga,,10,Rəvan Bakı,Rəvan Bakı,36,4,10,22,22,66,22,https://www.rsssf.org/tablesa/azer2014.html
+2014/15,Liga,,1,Qarabağ,Qarabağ,32,20,8,4,51,28,68,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,2,Inter Baku,Şamaxı,32,17,12,3,55,20,63,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,3,Gabala,Qəbələ,32,15,9,8,46,35,54,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,4,Neftchi Baku,Neftçi Bakı,32,13,10,9,38,33,49,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,5,Simurq,Simurq Zaqatala,32,11,6,15,41,39,39,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,6,AZAL,Şüvəlan,32,10,9,13,37,42,39,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,7,Khazar Lankaran,Xəzər Lənkəran,32,8,8,16,35,46,32,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,8,Sumgayit,Sumqayıt,32,7,10,15,32,43,31,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,9,Baku,FK Bakı,32,3,8,21,19,68,17,https://en.wikipedia.org/wiki/2014–15_Azerbaijan_Premier_League
+2014/15,Liga,,1,Qarabağ Ağdam,Qarabağ,32,20,8,4,51,28,68,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,2,İnter Bakı,Şamaxı,32,17,12,3,55,20,63,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,3,FK Qəbələ,Qəbələ,32,15,9,8,46,35,54,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,4,Neftçi Bakı,Neftçi Bakı,32,13,10,9,38,33,49,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,5,Simurq Zaqatala,Simurq Zaqatala,32,11,6,15,41,39,39,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,6,AZAL PFC Bakı,Şüvəlan,32,10,9,13,37,42,39,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,7,Xəzər-Lənkəran,Xəzər Lənkəran,32,8,8,16,35,46,32,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,8,FK Sumqayıt,Sumqayıt,32,7,10,15,32,43,31,https://www.rsssf.org/tablesa/azer2015.html
+2014/15,Liga,,9,FK Bakı,FK Bakı,32,3,8,21,19,68,17,https://www.rsssf.org/tablesa/azer2015.html
+2015/16,Liga,,1,Qarabağ,Qarabağ,36,26,6,4,66,21,84,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,2,Zira,Zirə,36,17,11,8,42,31,62,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,3,Gabala,Qəbələ,36,16,11,9,44,28,59,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,4,Inter Baku,Şamaxı,36,16,11,9,39,28,59,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,5,Kapaz,Kəpəz,36,15,11,10,48,40,56,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,6,Neftçi Baku,Neftçi Bakı,36,13,10,13,41,41,49,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,7,AZAL,Şüvəlan,36,13,7,16,26,38,46,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,8,Sumgayit,Sumqayıt,36,9,12,15,41,49,39,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,9,Ravan Baku,Rəvan Bakı,36,5,9,22,27,63,18,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,10,Khazar Lankaran,Xəzər Lənkəran,36,3,6,27,16,51,15,https://en.wikipedia.org/wiki/2015–16_Azerbaijan_Premier_League
+2015/16,Liga,,1,Qarabağ Ağdam,Qarabağ,36,26,6,4,66,21,84,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,2,Zirə Bakı,Zirə,36,17,11,8,42,31,62,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,3,FK Qəbələ,Qəbələ,36,16,11,9,44,28,59,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,4,İnter Bakı,Şamaxı,36,16,11,9,39,28,59,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,5,Kəpəz Gəncə,Kəpəz,36,15,11,10,48,40,56,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,6,Neftçi Bakı,Neftçi Bakı,36,13,10,13,41,41,49,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,7,AZAL PFC Bakı,Şüvəlan,36,13,7,16,26,38,46,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,8,FK Sumqayıt,Sumqayıt,36,9,12,15,41,49,39,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,9,Rəvan Bakı,Rəvan Bakı,36,5,9,22,27,63,18,https://www.rsssf.org/tablesa/azer2016.html
+2015/16,Liga,,10,Xəzər-Lənkəran,Xəzər Lənkəran,36,3,6,27,16,51,15,https://www.rsssf.org/tablesa/azer2016.html
+2016/17,Liga,,1,Qarabağ,Qarabağ,28,19,5,4,46,14,62,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,2,Gabala,Qəbələ,28,14,10,4,48,21,52,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,3,Inter Baku,Şamaxı,28,11,10,7,39,33,43,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,4,Zira,Zirə,28,10,9,9,29,26,39,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,5,Kapaz,Kəpəz,28,9,9,10,24,27,36,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,6,Sumgayit,Sumqayıt,28,9,8,11,28,35,35,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,7,Neftçi Baku,Neftçi Bakı,28,9,2,17,24,45,29,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,8,AZAL,Şüvəlan,28,1,7,20,13,50,10,https://en.wikipedia.org/wiki/2016–17_Azerbaijan_Premier_League
+2016/17,Liga,,1,Qarabağ Ağdam,Qarabağ,28,19,5,4,46,14,62,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,2,FK Qəbələ,Qəbələ,28,14,10,4,48,21,52,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,3,İnter Bakı,Şamaxı,28,11,10,7,39,33,43,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,4,Zirə Bakı,Zirə,28,10,9,9,29,26,39,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,5,Kəpəz Gəncə,Kəpəz,28,9,9,10,24,27,36,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,6,FK Sumqayıt,Sumqayıt,28,9,8,11,28,35,35,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,7,Neftçi Bakı,Neftçi Bakı,28,9,2,17,24,45,29,https://www.rsssf.org/tablesa/azer2017.html
+2016/17,Liga,,8,AZAL PFC Bakı,Şüvəlan,28,1,7,20,13,50,10,https://www.rsssf.org/tablesa/azer2017.html
+2017/18,Liga,,1,Qarabağ,Qarabağ,28,20,5,3,37,13,65,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,2,Gabala,Qəbələ,28,14,7,7,43,26,49,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,3,Neftçi Baku,Neftçi Bakı,28,14,4,10,39,28,46,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,4,Zira,Zirə,28,12,8,8,36,30,44,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,5,Sumgayit,Sumqayıt,28,11,7,10,34,33,40,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,6,Keşla,Şamaxı,28,8,7,13,29,39,31,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,7,Səbail,Səbail,28,6,5,17,19,39,23,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,8,Kapaz,Kəpəz,28,3,5,20,18,47,14,https://en.wikipedia.org/wiki/2017–18_Azerbaijan_Premier_League
+2017/18,Liga,,1,Qarabağ Ağdam,Qarabağ,28,20,5,3,37,13,65,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,2,FK Qəbələ,Qəbələ,28,14,7,7,43,26,49,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,3,Neftçi Bakı,Neftçi Bakı,28,14,4,10,39,28,46,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,4,Zirə Bakı,Zirə,28,12,8,8,36,30,44,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,5,FK Sumqayıt,Sumqayıt,28,11,7,10,34,33,40,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,6,FK Keşlə,Şamaxı,28,8,7,13,29,39,31,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,7,FK Səbail,Səbail,28,6,5,17,19,39,23,https://www.rsssf.org/tablesa/azer2018.html
+2017/18,Liga,,8,Kəpəz Gəncə,Kəpəz,28,3,5,20,18,47,14,https://www.rsssf.org/tablesa/azer2018.html
+2018/19,Liga,,1,Qarabağ,Qarabağ,28,20,6,2,65,21,66,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,2,Neftçi Baku,Neftçi Bakı,28,17,7,4,52,26,58,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,3,Sabail,Səbail,28,12,5,11,34,37,41,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,4,Gabala,Qəbələ,28,9,9,10,31,33,36,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,5,Zira,Zirə,28,8,7,13,30,40,31,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,6,Sumgayit,Sumqayıt,28,8,5,15,24,42,29,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,7,Sabah,Sabah Bakı,28,7,6,15,20,41,27,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,8,Keşla,Şamaxı,28,6,5,17,29,45,23,https://en.wikipedia.org/wiki/2018–19_Azerbaijan_Premier_League
+2018/19,Liga,,1,Qarabağ Ağdam,Qarabağ,28,20,6,2,65,21,66,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,2,Neftçi Bakı,Neftçi Bakı,28,17,7,4,52,26,58,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,3,FK Səbail,Səbail,28,12,5,11,34,37,41,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,4,FK Qəbələ,Qəbələ,28,9,9,10,31,33,36,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,5,Zirə Bakı,Zirə,28,8,7,13,30,40,31,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,6,FK Sumqayıt,Sumqayıt,28,8,5,15,24,42,29,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,7,Sabah Bakı,Sabah Bakı,28,7,6,15,20,41,27,https://www.rsssf.org/tablesa/azer2019.html
+2018/19,Liga,,8,FK Keşlə,Şamaxı,28,6,5,17,29,45,23,https://www.rsssf.org/tablesa/azer2019.html
+2019/20,Liga,,1,Qarabağ,Qarabağ,20,13,6,1,34,7,45,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,2,Neftçi Baku,Neftçi Bakı,20,10,7,3,33,14,37,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,3,Keşla,Şamaxı,20,8,6,6,27,21,30,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,4,Sumgayit,Sumqayıt,20,6,5,9,24,32,23,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,5,Zira,Zirə,20,6,5,9,25,37,23,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,6,Sabah,Sabah Bakı,20,5,6,9,19,27,21,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,7,Sabail,Səbail,20,5,5,10,16,30,20,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,8,Gabala,Qəbələ,20,5,4,11,25,35,19,https://en.wikipedia.org/wiki/2019–20_Azerbaijan_Premier_League
+2019/20,Liga,,1,Qarabağ Ağdam,Qarabağ,20,13,6,1,34,7,45,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,2,Neftçi Bakı,Neftçi Bakı,20,10,7,3,33,14,37,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,3,FK Keşlə,Şamaxı,20,8,6,6,27,21,30,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,4,FK Sumqayıt,Sumqayıt,20,6,5,9,24,32,23,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,5,Zirə Bakı,Zirə,20,6,5,9,25,37,23,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,6,Sabah Bakı,Sabah Bakı,20,5,6,9,19,27,21,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,7,FK Səbail,Səbail,20,5,5,10,16,30,20,https://www.rsssf.org/tablesa/azer2020.html
+2019/20,Liga,,8,FK Qəbələ,Qəbələ,20,5,4,11,25,35,19,https://www.rsssf.org/tablesa/azer2020.html
+2020/21,Liga,,1,Neftçi Baku,Neftçi Bakı,28,18,5,5,47,25,59,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,2,Qarabağ,Qarabağ,28,16,9,3,64,18,57,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,3,Sumgayit,Sumqayıt,28,10,9,9,30,31,39,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,4,Zira,Zirə,28,8,14,6,28,28,38,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,5,Sabah,Sabah Bakı,28,7,8,13,28,38,29,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,6,Keşla,Şamaxı,28,5,11,12,25,40,26,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,7,Gabala,Qəbələ,28,5,11,12,23,44,26,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,8,Sabail,Səbail,28,5,9,14,21,42,24,https://en.wikipedia.org/wiki/2020–21_Azerbaijan_Premier_League
+2020/21,Liga,,1,Neftçi Bakı,Neftçi Bakı,28,18,5,5,47,25,59,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,2,Qarabağ Ağdam,Qarabağ,28,16,9,3,64,18,57,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,3,FK Sumqayıt,Sumqayıt,28,10,9,9,30,31,39,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,4,Zirə Bakı,Zirə,28,8,14,6,28,28,38,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,5,Sabah Bakı,Sabah Bakı,28,7,8,13,28,38,29,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,6,FK Keşlə,Şamaxı,28,5,11,12,25,40,26,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,7,FK Qəbələ,Qəbələ,28,5,11,12,23,44,26,https://www.rsssf.org/tablesa/azer2021.html
+2020/21,Liga,,8,FK Səbail,Səbail,28,5,9,14,21,42,24,https://www.rsssf.org/tablesa/azer2021.html
+2021/22,Liga,,1,Qarabağ,Qarabağ,28,21,6,1,72,13,69,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,2,Neftçi Baku,Neftçi Bakı,28,15,5,8,42,31,50,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,3,Zira,Zirə,28,13,8,7,33,27,47,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,4,Gabala,Qəbələ,28,12,9,7,38,34,45,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,5,Sabah,Sabah Bakı,28,12,5,11,42,34,41,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,6,Sumgayit,Sumqayıt,28,5,7,16,22,46,22,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,7,Shamakhi,Şamaxı,28,5,7,16,25,49,22,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,8,Sabail,Səbail,28,4,3,21,17,57,15,https://en.wikipedia.org/wiki/2021–22_Azerbaijan_Premier_League
+2021/22,Liga,,1,Qarabağ Ağdam,Qarabağ,28,21,6,1,72,13,69,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,2,Neftçi Bakı,Neftçi Bakı,28,15,5,8,42,31,50,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,3,Zirə Bakı,Zirə,28,13,8,7,33,27,47,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,4,FK Qəbələ,Qəbələ,28,12,9,7,38,34,45,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,5,Sabah Bakı,Sabah Bakı,28,12,5,11,42,34,41,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,6,FK Sumqayıt,Sumqayıt,28,5,7,16,22,46,22,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,7,Şamaxı FK,Şamaxı,28,5,7,16,25,49,22,https://www.rsssf.org/tablesa/azer2022.html
+2021/22,Liga,,8,FK Səbail,Səbail,28,4,3,21,17,57,15,https://www.rsssf.org/tablesa/azer2022.html
+2022/23,Liga,,1,Qarabağ,Qarabağ,36,28,6,2,91,25,90,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,2,Sabah,Sabah Bakı,36,25,6,5,75,24,81,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,3,Neftçi,Neftçi Bakı,36,20,8,8,63,38,68,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,4,Gabala,Qəbələ,36,13,11,12,47,47,50,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,5,Zira,Zirə,36,13,11,12,45,46,50,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,6,Turan Tovuz,Turan Tovuz,36,10,9,17,36,49,39,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,7,Sumgayit,Sumqayıt,36,8,7,21,26,70,31,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,8,Kapaz,Kəpəz,36,6,13,17,34,62,31,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,9,Sabail,Səbail,36,7,8,21,32,62,29,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,10,Shamakhi,Şamaxı,36,4,13,19,26,52,25,https://en.wikipedia.org/wiki/2022–23_Azerbaijan_Premier_League
+2022/23,Liga,,1,Qarabağ Ağdam,Qarabağ,36,28,6,2,91,25,90,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,2,Sabah Bakı,Sabah Bakı,36,25,6,5,75,24,81,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,3,Neftçi Bakı,Neftçi Bakı,36,20,8,8,63,38,68,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,4,FK Qəbələ,Qəbələ,36,13,11,12,47,47,50,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,5,Zirə Bakı,Zirə,36,13,11,12,45,46,50,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,6,Turan Tovuz,Turan Tovuz,36,10,9,17,36,49,39,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,7,FK Sumqayıt,Sumqayıt,36,8,7,21,26,70,31,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,8,Kəpəz Gəncə,Kəpəz,36,6,13,17,34,62,31,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,9,FK Səbail,Səbail,36,7,8,21,32,62,29,https://www.rsssf.org/tablesa/azer2023.html
+2022/23,Liga,,10,Şamaxı FK,Şamaxı,36,4,13,19,26,52,25,https://www.rsssf.org/tablesa/azer2023.html
+2023/24,Liga,,1,Qarabağ,Qarabağ,36,26,5,5,97,37,83,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,2,Zira,Zirə,36,16,10,10,33,22,58,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,3,Sabah,Sabah Bakı,36,17,7,12,50,40,58,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,4,Sumgayit,Sumqayıt,36,15,12,9,37,38,57,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,5,Neftçi,Neftçi Bakı,36,16,8,12,51,40,56,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,6,Turan Tovuz,Turan Tovuz,36,13,9,14,53,53,48,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,7,Sabail,Səbail,36,11,9,16,50,60,42,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,8,Araz-Naxçıvan,Araz-Naxçıvan,36,9,9,18,31,50,36,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,9,Kapaz,Kəpəz,36,9,8,19,39,67,35,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,10,Gabala,Qəbələ,36,7,5,24,30,64,26,https://en.wikipedia.org/wiki/2023–24_Azerbaijan_Premier_League
+2023/24,Liga,,1,Qarabağ Ağdam,Qarabağ,36,26,5,5,97,37,83,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,2,Zirə Bakı,Zirə,36,16,10,10,33,22,58,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,3,Sabah Bakı,Sabah Bakı,36,17,7,12,50,40,58,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,4,FK Sumqayıt,Sumqayıt,36,15,12,9,37,38,57,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,5,Neftçi Bakı,Neftçi Bakı,36,16,8,12,51,40,56,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,6,Turan Tovuz,Turan Tovuz,36,13,9,14,53,53,48,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,7,FK Səbail,Səbail,36,11,9,16,50,60,42,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,8,Araz Naxçıvan,Araz-Naxçıvan,36,9,9,18,31,50,36,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,9,Kəpəz Gəncə,Kəpəz,36,9,8,19,39,67,35,https://www.rsssf.org/tablesa/azer2024.html
+2023/24,Liga,,10,FK Qəbələ,Qəbələ,36,7,5,24,30,64,26,https://www.rsssf.org/tablesa/azer2024.html
+2024/25,Liga,,1,Qarabağ,Qarabağ,36,28,5,3,86,19,89,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,2,Zira,Zirə,36,23,5,8,59,27,74,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,3,Araz-Naxçıvan,Araz-Naxçıvan,36,15,13,8,34,29,58,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,4,Turan Tovuz,Turan Tovuz,36,14,13,9,45,39,55,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,5,Sabah,Sabah Bakı,36,10,18,8,50,46,48,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,6,Neftçi,Neftçi Bakı,36,10,13,13,39,49,43,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,7,Shamakhi,Şamaxı,36,9,9,18,32,46,36,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,8,Sumgayit,Sumqayıt,36,9,6,21,31,53,33,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,9,Kapaz,Kəpəz,36,8,8,20,28,65,32,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,10,Sabail,Səbail,36,4,10,22,28,59,22,https://en.wikipedia.org/wiki/2024–25_Azerbaijan_Premier_League
+2024/25,Liga,,1,Qarabağ Ağdam,Qarabağ,36,28,5,3,86,19,89,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,2,Zirə Bakı,Zirə,36,23,5,8,59,27,74,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,3,Araz Naxçıvan,Araz-Naxçıvan,36,15,13,8,34,29,58,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,4,Turan Tovuz,Turan Tovuz,36,14,13,9,45,39,55,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,5,Sabah Bakı,Sabah Bakı,36,10,18,8,50,46,48,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,6,Neftçi Bakı,Neftçi Bakı,36,10,13,13,39,49,43,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,7,Şamaxı,Şamaxı,36,9,9,18,32,46,36,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,8,FK Sumqayıt,Sumqayıt,36,9,6,21,31,53,33,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,9,Kəpəz Gəncə,Kəpəz,36,8,8,20,28,65,32,https://www.rsssf.org/tablesa/azer2025.html
+2024/25,Liga,,10,FK Səbail,Səbail,36,4,10,22,28,59,22,https://www.rsssf.org/tablesa/azer2025.html
+2025/26,Liga,,1,Sabah,Sabah Bakı,33,24,6,3,75,25,78,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,2,Qarabağ,Qarabağ,33,21,6,6,71,27,69,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,3,Turan Tovuz,Turan Tovuz,33,17,8,8,44,27,59,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,4,Neftçi,Neftçi Bakı,33,16,11,6,57,32,59,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,5,Zira,Zirə,33,13,14,6,43,36,53,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,6,Araz-Naxçıvan,Araz-Naxçıvan,33,13,7,13,44,58,46,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,7,Sumgayit,Sumqayıt,33,12,5,16,45,49,41,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,8,Shamakhi,Şamaxı,33,9,11,13,31,40,38,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,9,Imishli,İmişli,33,7,13,13,23,43,34,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,10,Kapaz,Kəpəz,33,8,3,22,25,61,27,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,11,Gabala,Qəbələ,33,7,6,20,32,49,27,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,12,Karvan,Karvan Yevlax,33,3,6,24,23,66,15,https://en.wikipedia.org/wiki/2025–26_Azerbaijan_Premier_League
+2025/26,Liga,,1,Sabah (Bakı),Sabah Bakı,33,24,6,3,75,25,78,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,2,Qarabağ (Ağdam),Qarabağ,33,21,6,6,71,27,69,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,3,Turan (Tovuz),Turan Tovuz,33,17,8,8,44,27,59,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,4,Neftçi (Bakı),Neftçi Bakı,33,16,11,6,57,32,59,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,5,FC Zirä,Zirə,33,13,14,6,43,36,53,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,6,Araz (Naxçıvan),Araz-Naxçıvan,33,13,7,13,44,58,46,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,7,FC Sumqayıt,Sumqayıt,33,12,5,16,45,49,41,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,8,FC Şamaxı,Şamaxı,33,9,11,13,31,40,38,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,9,FC İmişli,İmişli,33,7,13,13,23,43,34,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,10,Käpäz (Gäncä),Kəpəz,33,8,3,22,25,61,27,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,11,FC Qäbälä,Qəbələ,33,7,6,20,32,49,27,https://www.rsssf.org/tablesa/azer2026.html
+2025/26,Liga,,12,Karvan (Yevlax),Karvan Yevlax,33,3,6,24,23,66,15,https://www.rsssf.org/tablesa/azer2026.html

@@ -1,0 +1,51 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.soccerway.com/azerbaijan/premier-league-2018-2019/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=QAR |team2=NEF |team3=SEB |team4=GAB |team5=ZIR |team6=SUM |team7=SAB |team8=KES
+ 
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result4=EL2Q 
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_QAR=20|draw_QAR=6 |loss_QAR=2 |gf_QAR=65|ga_QAR=21<!-- Qarabağ -->
+|win_GAB=9 |draw_GAB=9 |loss_GAB=10|gf_GAB=31|ga_GAB=33<!-- Gabala -->
+|win_ZIR=8 |draw_ZIR=7 |loss_ZIR=13|gf_ZIR=30|ga_ZIR=40<!-- Zira -->
+|win_SUM=8 |draw_SUM=5 |loss_SUM=15|gf_SUM=24|ga_SUM=42<!-- Sumgayit -->
+|win_NEF=17|draw_NEF=7 |loss_NEF=4 |gf_NEF=52|ga_NEF=26<!-- Neftçi Baku -->
+|win_SEB=12|draw_SEB=5 |loss_SEB=11|gf_SEB=34|ga_SEB=37<!-- Sabail -->
+|win_KES=6 |draw_KES=5 |loss_KES=17|gf_KES=29|ga_KES=45<!-- Keshla -->
+|win_SAB=7 |draw_SAB=6 |loss_SAB=15|gf_SAB=20|ga_SAB=41<!-- Sabah -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_KES=[[Keşla FK|Keşla]]
+|name_NEF=[[Neftçi PFK|Neftçi Baku]]
+|name_QAR=[[Qarabağ FK|Qarabağ]]
+|name_GAB=[[Gabala FK|Gabala]]
+|name_SAB=[[Sabah FK|Sabah]]
+|name_SUM=[[Sumgayit FK|Sumgayit]]
+|name_SEB=[[Sabail FK|Sabail]]
+|name_ZIR=[[Zira FK|Zira]]
+
+<!--Head-to-head-->
+
+<!--Status-->
+|status_QAR=C
+
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head goals scored; 5) Head-to-head away goals scored (only if two teams); 6) Goal difference; 7) Goals scored.<ref>{{cite web |url=http://www.scoresway.com/?sport=soccer&page=season&id=13792&view=rules |title=Premyer Liqa: Season rules |publisher=Scoresway |access-date=1 July 2018}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q={{nowrap|Qualification for the [[2019–20 UEFA Champions League#First qualifying round|Champions League first qualifying round]]}}
+|col_EL1Q=blue2  |text_EL1Q=Qualification for the [[2019–20 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_EL1C=blue2  |text_EL1C=Qualification for the [[2019–20 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_EL2Q=blue1  |text_EL2Q=Qualification for the [[2019–20 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+}}<noinclude>
+{{Template reference list}}
+[[Category:Azerbaijan Premier League table templates‎]]
+</noinclude>

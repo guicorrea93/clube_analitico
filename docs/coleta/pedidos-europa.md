@@ -2530,3 +2530,61 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** a identidade (item 5 c: os Kryvbas, os Metalist e os dois FC Kharkiv), os
    jogos decididos fora de campo (item 5 d) e 2021/22 sem campeão.
 8. **Próxima tarefa:** o Azerbaijão (rank 24), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — aze-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `aze-1`, Campeonato Azerbaijano, de 1992 a 2025/26: a Top League (1992 a 2006/07) e a Premier League
+   (desde 2007/08), as 33 temporadas com campeão (escopo A e identidade 1, aprovados pelo Guilherme em 16/12/2026). Ficam
+   de fora 2001/02 (abandonado, com os resultados anulados), 2002/03 (não houve), os campeonatos da república soviética do
+   Azerbaijão (1928 a 1991, abaixo da liga soviética), as barragens com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Azerbaijano (aze-1), 1992 a 2025/26").
+3. **Números:** 33 edições, 5.937 jogos (3.742 com data), 15.254 gols, 0 com autor, 55 clubes; 69 tabelas conferidas e 30
+   divergentes (20 temporadas fecham inteiras; as da era do ogol, desde 2003/04, fecham com pelo menos uma tabela; de 1992
+   a 2000/01 a matriz da Wikipédia não fecha em vários clubes e ficam os números publicados). 33 campeões iguais aos da
+   RSSSF e da Wikipédia (Qarabağ 12, Neftçi Bakı 9, Kəpəz 3, FK Bakı, Şamaxı/İnter Bakı e Şəmkir 2, Turan Tovuz, Xəzər
+   Lənkəran e Sabah Bakı 1). Teste de carga "-> OK"; varreduras da revisão: só os casos do item 6.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `aze-1` (pacote em `data/coleta/aze-1/pacote/`); país: AZE (a seleção sub-18 do Azerbaijão jogou a liga em
+     1996/97 e 1997/98, como "Azerbaijan U-18");
+   - o Sabah de Bakı entra como "Sabah Bakı" (já existe o Sabah da Malásia);
+   - 1992: "Primeira fase" (grupos A e B), depois "Grupo do título" e "Grupo de rebaixamento" (os números da classificação
+     somam as duas fases); 1993: grupos A e B, "Semifinal" e "Final" em jogo único (com pênaltis); 1998/99: também o
+     "Grupo intermediário" (do 7º ao 10º);
+   - 2014/15: o Araz-Naxçıvan no fim da classificação, sem números (desistiu, resultados anulados; o ogol não tem os jogos
+     dele); 1992: o Nicat Maştağa também no fim, sem números (retirado, só as derrotas por W.O.);
+   - nomes da época (D-03) nas entradas `epoca:` (İnter Bakı e Keşla no Şamaxı, Dinamo Bakı no FK Bakı, AZAL no Şüvəlan,
+     FK Gəncə no Kəpəz, MKT-Araz no İmişli...);
+   - escudos: os do ogol (calendários em `data/cache/ogol-aze-1/`, desde 2003/04).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** o ogol desde 2003/04 (as edições de antes vêm vazias), conferido com a matriz da Wikipédia; de 1992 a
+     2000/01, a matriz, sem datas; sem ESPN e sem football-data (não têm a liga);
+   - (b) **W.O. sem placar** na matriz ("–" com a nota "The match was rated with 2–0 points", 1993/94; os jogos do clube
+     retirado em 1992): o vencedor sai das tabelas publicadas (quem ainda precisa de uma vitória contra quem ainda
+     precisa de uma derrota), com o 3-0 sem os gols; 2 de 1993/94 (Viləş Masallı x İnşaatçı Bakı, ida e volta) não dá
+     para decidir e ficam n/p;
+   - (c) **identidade** (um clube por artigo da Wikipédia, com os redirecionamentos de 16/12/2026): Şamaxı = Xəzər
+     Universiteti, İnter Bakı e Keşla; FK Bakı = Dinamo Bakı e a Academia de Polícia; Kəpəz com o FK Gəncə (2000 a 2011);
+     Şüvəlan = Olimpik e AZAL; İmişli = MKT-Araz; Xəzər Sumqayıt (até 2003/04) separado do Sumqayıt (desde 2011); no ogol, o
+     código "Araz FK" é o MKT-Araz até 2006/07 e o Araz-Naxçıvan desde 2014/15;
+   - (d) **resultados fora de campo:** "ANU", "DA" e "SUSP" no ogol ficam com o placar da matriz; o resultado técnico de
+     2025/26 (İmişli 0-3 Sumqayıt, o 1-0 de campo anulado, RSSSF); 2016/17 Zirə 3-0 Neftçi (2-2 em campo); 2004/05, o jogo
+     extra pelo título (Neftçi 2-1 Xəzər Lənkəran);
+   - (e) **datas do ogol corrigidas pela RSSSF:** Qəbələ x Zirə (2018/19, 13ª rodada) e Qarabağ x Kəpəz (2025/26, 7ª
+     rodada);
+   - (f) **não caiu** (D-18; 11 casos, com o motivo e a fonte): desistências (ABN Bərdə 1995, Xəzri 1998, Şahdağ 1999 e 2001,
+     Şəfa 2005, Masallı 2008, Muğan 2011, Simurq 2015), dissoluções (ANS Pivani 2000, MKT-Araz 2007) e a licença negada do
+     Rəvan (2016); sem rebaixamento em 1995/96 (a liga cresceu) e 2011/12 (nenhum clube da 2ª divisão admitido); 2000/01
+     pela marca da Wikipédia (a seguinte é 2003/04);
+   - (g) **grupos finais:** 1995/96 e 2009/10 levam só o confronto direto da fase regular (RSSSF: "carrying over
+     head-to-head results"); os outros, todos os jogos da fase regular.
+6. **O que não deu para fazer:**
+   - datas de 1992 a 2000/01 (fora a fase final de 1993) e autores dos gols e cartões (a RSSSF tem os autores nas páginas
+     recentes: fonte para depois);
+   - rebaixados sem o motivo nas fontes: Fərid Bakı (1996/97) e Xəzər Sumqayıt (1999/00);
+   - a varredura marca: "Grupo Grupo" em 1992 e 1993 (como no hun-1) e "na classificação sem jogar" o Xəzri Buzovna
+     (1997/98, só a linha da tabela, que a matriz não tem) e o Araz-Naxçıvan (2014/15, item 4).
+7. **Onde a revisão deve olhar primeiro:** os W.O. decididos pelas tabelas (item 5 b), as temporadas da matriz (1992 a
+   2000/01), a identidade (item 5 c) e os "não caiu" (item 5 f).
+8. **Próxima tarefa:** Israel (rank 25), com o escopo para o Guilherme antes.

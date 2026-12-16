@@ -31,6 +31,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Sueco | 132 (1896–2026) | 17507 | 12053 | 14876 | 170 | 188 / 17 | 0 | [swe-1](swe-1.md) |
 | Campeonato Romeno | 108 (1909/10–2025/26) | 21657 | 30 | 0 | 143 | 215 / 11 | 0 | [rou-1](rou-1.md) |
 | Campeonato Ucraniano | 35 (1992–2025/26) | 7944 | 0 | 0 | 50 | 84 / 4 | 0 | [ukr-1](ukr-1.md) |
+| Campeonato Azerbaijano | 33 (1992–2025/26) | 5937 | 0 | 0 | 55 | 69 / 30 | 0 | [aze-1](aze-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -136,6 +137,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **ukr-1:** Sem data os 14 jogos anulados do Arsenal Kyiv em 2013/14 (o ogol não os tem; a Wikipédia só tem a matriz).
 - **ukr-1:** 1999/00 e 2001/02: empates no confronto direto desfeitos pelos gols fora de casa nele (nota da Wikipédia), critério que o cálculo não tem. Tabelas da RSSSF que não fecham (a da Wikipédia fecha): 1993/94 (Zorya), 2008/09 (FC Kharkiv, sem a punição) e 2016/17 (Dnipro x Volyn, interrompido e dado 0-3).
 - **ukr-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): os campeonatos da república soviética da Ucrânia (1921 a 1991), as barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.
+- **aze-1:** Sem datas de 1992 a 2000/01 (o ogol não tem os jogos; só as da fase final de 1993, pelas fichas da Wikipédia) e sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas recentes).
+- **aze-1:** 1992 a 2000/01: a matriz da Wikipédia não fecha com as tabelas em vários clubes (gols e W.O.): ficam os números publicados na classificação. W.O. sem placar ("–") com o vencedor pelas tabelas; em 1993/94, 2 sem decidir (n/p).
+- **aze-1:** Rebaixados sem o motivo nas fontes: Fərid Bakı (1996/97) e Xəzər Sumqayıt (1999/00), que não estão na temporada seguinte.
+- **aze-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): 2001/02 (abandonado, resultados anulados), 2002/03 (não houve), os campeonatos da república soviética do Azerbaijão (1928 a 1991), as barragens e 2026/27.
 
 ## Com o agente de revisão
 
@@ -200,6 +205,10 @@ Decisões da coleta que a revisão confere.
 - **ukr-1:** W.O. e jogos decididos fora de campo: "ANU", "DA" e "WO" no ogol levam o placar da matriz (marca awd); até 2004/05, em 2015/16 (Metalurh Zaporizhzhia desistiu) e em 2019/20 (Karpaty excluído), o 3-0 sem os gols nas tabelas. 2013/14: o Arsenal Kyiv desistiu e os 14 jogos dele ficam anulados (n/p), ele no fim sem números.
 - **ukr-1:** Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: os dois Kryvbas juntos (o artigo hoje é um só), Metalist e Metalist 1925 separados (este hoje se chama FC Kharkiv), o FC Kharkiv de 2005 a 2009 à parte; Dnipro e Dnipro-1 separados.
 - **ukr-1:** Não caiu (D-18): fusões (Metalurh Donetsk 2015, Veres 2018), desistências e exclusões (Metalurh Zaporizhzhia 2016, Karpaty 2020, Dnipro-1 2024, Rukh 2026) e a guerra (Desna e Mariupol, 2022). 1992/93: o rebaixamento foi cancelado.
+- **aze-1:** 1992: dois grupos e os grupos finais (com os números da 1ª fase); o Nicat Maştağa, retirado do grupo A, perde por W.O. os jogos que faltavam e fica no fim, sem números. 1993: dois grupos, semifinais e final (fichas da Wikipédia).
+- **aze-1:** W.O. e jogos decididos fora de campo: "–" na matriz com a nota (vencedor pelas tabelas), "ANU"/"DA"/"SUSP" no ogol (placar da matriz) e o resultado técnico de 2025/26 (İmişli 0-3 Sumqayıt, RSSSF). 2014/15: o Araz-Naxçıvan desistiu, resultados anulados, no fim sem números.
+- **aze-1:** Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Şamaxı = İnter Bakı = Keşla; FK Bakı = Dinamo Bakı; Kəpəz com o FK Gəncə; o código "Araz FK" do ogol é o MKT-Araz (İmişli) até 2006/07.
+- **aze-1:** Não caiu (D-18): 11 desistências e dissoluções, com o motivo; 1995/96 e 2011/12 sem rebaixamento; 2000/01 pela marca da Wikipédia (a seguinte é 2003/04).
 
 ## Próximas ligas
 

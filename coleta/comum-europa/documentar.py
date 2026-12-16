@@ -24,7 +24,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1"]
+LIGAS = ["eng-1", "esp-1", "ita-1", "ger-1", "fra-1", "por-1", "ned-1", "sco-1", "bel-1", "tur-1", "gdr-1", "gre-1", "cze-1", "tch-1", "pol-1", "nor-1", "den-1", "cyp-1", "sui-1", "aut-1", "hun-1", "cro-1", "swe-1", "rou-1", "ukr-1", "aze-1"]
 
 # o que falta em cada liga (manter à mão; a ordem geral está em COMECE-AQUI.md). Rodada de 24/11/2026: nada em aberto na
 # coleta; o que sobrou ou é limite de fonte (LIMITES, fechado) ou está com o agente de revisão (REVISAO)
@@ -263,6 +263,16 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a "
         "1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.",
     ],
+    "aze-1": [
+        "Sem datas de 1992 a 2000/01 (o ogol não tem os jogos; só as da fase final de 1993, pelas fichas da Wikipédia) e sem "
+        "autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas recentes).",
+        "1992 a 2000/01: a matriz da Wikipédia não fecha com as tabelas em vários clubes (gols e W.O.): ficam os números "
+        "publicados na classificação. W.O. sem placar (\"–\") com o vencedor pelas tabelas; em 1993/94, 2 sem decidir (n/p).",
+        "Rebaixados sem o motivo nas fontes: Fərid Bakı (1996/97) e Xəzər Sumqayıt (1999/00), que não estão na temporada "
+        "seguinte.",
+        "Fora do escopo (decisão do Guilherme, 16/12/2026): 2001/02 (abandonado, resultados anulados), 2002/03 (não houve), os "
+        "campeonatos da república soviética do Azerbaijão (1928 a 1991), as barragens e 2026/27.",
+    ],
     "ukr-1": [
         "Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga ucraniana (fonte possível: a ficha de cada "
         "jogo no ogol ou no site da UPL).",
@@ -449,6 +459,17 @@ REVISAO: dict[str, list[str]] = {
         "Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.",
         "W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da "
         "matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).",
+    ],
+    "aze-1": [
+        "1992: dois grupos e os grupos finais (com os números da 1ª fase); o Nicat Maştağa, retirado do grupo A, perde por "
+        "W.O. os jogos que faltavam e fica no fim, sem números. 1993: dois grupos, semifinais e final (fichas da Wikipédia).",
+        "W.O. e jogos decididos fora de campo: \"–\" na matriz com a nota (vencedor pelas tabelas), \"ANU\"/\"DA\"/\"SUSP\" "
+        "no ogol (placar da matriz) e o resultado técnico de 2025/26 (İmişli 0-3 Sumqayıt, RSSSF). 2014/15: o Araz-Naxçıvan "
+        "desistiu, resultados anulados, no fim sem números.",
+        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Şamaxı = İnter Bakı = Keşla; "
+        "FK Bakı = Dinamo Bakı; Kəpəz com o FK Gəncə; o código \"Araz FK\" do ogol é o MKT-Araz (İmişli) até 2006/07.",
+        "Não caiu (D-18): 11 desistências e dissoluções, com o motivo; 1995/96 e 2011/12 sem rebaixamento; 2000/01 pela marca "
+        "da Wikipédia (a seguinte é 2003/04).",
     ],
     "ukr-1": [
         "1992: dois grupos de 10 (matriz da Wikipédia, datas do ogol), final e disputa do 3º lugar em jogo único (RSSSF, "

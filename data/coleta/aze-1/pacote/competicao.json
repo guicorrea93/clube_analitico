@@ -1,0 +1,16 @@
+{
+ "slug": "aze-1",
+ "nome": "Campeonato Azerbaijano",
+ "nome_curto": "Azerbaijano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "AZE",
+ "pais_nome": "Azerbaijão",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Azerbaijano",
+ "menu_painel": "Azerbaijão · 1ª divisão",
+ "do_painel": "do Campeonato Azerbaijano",
+ "o_painel": "o Campeonato Azerbaijano",
+ "observacao": "A liga do Azerbaijão independente: a Top League de 1992 a 2006/07 e a Premier League desde 2007/08. Não inclui 2001/02 (abandonado, com os resultados anulados), 2002/03 (não houve) nem os campeonatos da república soviética do Azerbaijão (1928 a 1991), abaixo da liga soviética."
+}

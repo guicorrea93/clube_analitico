@@ -234,7 +234,7 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    | 21 | Escócia | **pronta** `sco-1` |
    | 22 | Romênia | **pronta** `rou-1` (16/12) |
    | 23 | Ucrânia | **pronta** `ukr-1` (16/12) |
-   | 24 | Azerbaijão |  |
+   | 24 | Azerbaijão | **pronta** `aze-1` (16/12) |
    | 25 | Israel |  |
    | 26 | Eslovênia |  |
    | 27 | Eslováquia |  |
@@ -356,7 +356,16 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    em `clubes_ukr.py` (um clube por artigo, seguindo os redirecionamentos: os dois Kryvbas juntos). O importador veio
    do da rou-1, sem as partes antigas. Recado de fim de coleta no fim de `docs/coleta/pedidos-europa.md`.
 
-   **Próxima: o Azerbaijão** (rank 24). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
+   **Azerbaijão (`aze-1`), pronta em 16/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 33 temporadas
+   com campeão, de 1992 a 2025/26 (sem 2001/02, abandonada e anulada, e 2002/03, que não houve). O ogol
+   ("premyer-liqasi") só tem os jogos desde 2003/04 (`OGOL_DESDE`); de 1992 a 2000/01 a base é a matriz da Wikipédia,
+   sem datas, com os W.O. sem placar ("–" e a nota "rated with 2–0 points") decididos pelas tabelas (`resolver_wo`) e o
+   clube retirado de 1992 (`RETIRADO_WO`). 1993: semifinais e final pelas fichas da Wikipédia. Notas de rodapé com
+   modelos aninhados dentro do placar da matriz saem inteiras (2016/17). Cadastro em `clubes_aze.py` (o código "Araz FK"
+   do ogol muda de clube em 2014). O importador veio do da ukr-1. A RSSSF traz os autores dos gols nas páginas recentes
+   (fonte possível para depois). Recado de fim de coleta no fim de `docs/coleta/pedidos-europa.md`.
+
+   **Próxima: Israel** (rank 25). Pesquisar o escopo e mandar a proposta ao Guilherme antes.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

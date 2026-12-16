@@ -245,6 +245,9 @@ MANUAL: dict[str, str | None] = {
     'February 2015, but the decision was reversed and the FFU reinstated the three points to Zorya Luhansk. (17 June 2015)':
         'perdeu 3 pontos por decisão do comitê disciplinar da FFU (18/02/2015), mas a decisão foi revertida e os pontos '
         'devolvidos (17/06/2015)',
+    # Azerbaijão (aze-1)
+    'Matches won: Kapaz 8, Gabala 7': 'à frente pelo número de vitórias: Kəpəz 8, Qəbələ 7',
+    'Matches won: Turan-Tovuz 17, Neftçi 16': 'à frente pelo número de vitórias: Turan Tovuz 17, Neftçi 16',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

@@ -1,0 +1,51 @@
+<noinclude>'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[http://www.uefa.com/memberassociations/association=aze/domesticleague/standings/index.html UEFA], [https://www.soccerway.com/azerbaijan/premier-league-2017-2018/standings/ Soccerway]
+
+<!--Update team positions here-->
+|team1=QAR |team2=GAB |team3=NEF |team4=ZIR |team5=SUM |team6=KES |team7=SEB |team8=KAP
+ 
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=EL1Q |result3=EL1Q |result6=EL2Q |result8=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_QAR=20|draw_QAR=5 |loss_QAR=3 |gf_QAR=37|ga_QAR=13<!-- Qarabağ -->
+|win_GAB=14|draw_GAB=7 |loss_GAB=7 |gf_GAB=43|ga_GAB=26<!-- Gabala -->
+|win_ZIR=12|draw_ZIR=8 |loss_ZIR=8 |gf_ZIR=36|ga_ZIR=30<!-- Zira -->
+|win_SUM=11|draw_SUM=7 |loss_SUM=10|gf_SUM=34|ga_SUM=33<!-- Sumgayit -->
+|win_NEF=14|draw_NEF=4 |loss_NEF=10|gf_NEF=39|ga_NEF=28<!-- Neftçi Baku -->
+|win_SEB=6 |draw_SEB=5 |loss_SEB=17|gf_SEB=19|ga_SEB=39<!-- Sabail -->
+|win_KES=8 |draw_KES=7 |loss_KES=13|gf_KES=29|ga_KES=39<!-- Keshla -->
+|win_KAP=3 |draw_KAP=5 |loss_KAP=20|gf_KAP=18|ga_KAP=47<!-- Kapaz -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_GAB=[[Gabala FK|Gabala]]
+|name_KAP=[[Kapaz PFK|Kapaz]]
+|name_KES=[[Keşla FK|Keşla]]
+|name_NEF=[[Neftçi PFK|Neftçi Baku]]
+|name_QAR=[[Qarabağ FK|Qarabağ]]
+|name_SEB=[[Sabail FK|Səbail]]
+|name_SUM=[[Sumgayit FK|Sumgayit]]
+|name_ZIR=[[Zira FK|Zira]]
+
+<!--Status-->
+|status_QAR=C
+|status_KAP=R
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head goals scored; 5) Head-to-head away goals scored (only if two teams); 6) Goal difference; 7) Goals scored.<ref>{{cite web |url=http://www.scoresway.com/?sport=soccer&page=season&id=13792&view=rules |title=Premyer Liqa: Season rules |publisher=Scoresway |access-date=16 June 2017}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q={{nowrap|Qualification for the [[2018–19 UEFA Champions League#First qualifying round|Champions League first qualifying round]]}}
+|col_EL2Q=blue1  |text_EL2Q=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_EL1Q=blue1  |text_EL1Q=Qualification for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]]
+|col_REL=red1    |text_REL=Relegation to the [[2018–19 Azerbaijan First Division|Azerbaijan First Division]]
+
+|note_res_EL2Q=[[Keşla FK|Keşla]] qualified for the [[2018–19 UEFA Europa League#First qualifying round|Europa League first qualifying round]] by winning [[2017–18 Azerbaijan Cup]].
+}}<noinclude>
+{{Template reference list}}
+[[Category:Azerbaijan Premier League table templates‎]]
+</noinclude>
