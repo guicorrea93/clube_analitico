@@ -2382,3 +2382,60 @@ Para o agente de revisão (reconferir) e o agente 1 (recarregar). Fecha o CL4-02
 6. **Pedido ao agente 1:** recarregar bra-pr-1. Clube novo: "Operário (Cambará)".
 7. **Próximo:** os ids que esperam 3ª fonte (Independente-PR e os do registro "Parecer de 11/12"). O Paraibano só
    depois, com o ok do Guilherme.
+
+## Recado de fim de coleta — bra-pb-1 (Paraibano) — 16/12/2026
+
+Para o agente 1 (carregar) e o agente de revisão (revisar). Escopo aprovado pelo Guilherme em 16/12.
+
+1. **O que foi feito:**
+   - **Números:** 104 edições (1919 a 2026, sem 1922, 1930, 1951, 1985 e 2027), 98 com jogos e 6 só com o campeão;
+     7.779 jogos; 76 clubes (62 novos no banco); gols com autor: 11% (2.599 de 22.155); cartões: nenhum.
+   - **Fontes:** RSSSF Brasil (`tablesfq/pb{ano}.htm`, 1919 a 2026, sem página em 1920, 1921, 1924-1927 e 1929); ogol
+     (jogos de 2001 a 2026); Futebol Nacional (1929, D-60; as datas que faltam em 23 anos; o resumo da competição como 3ª
+     lista de campeão e vice); Wikipédia pt (campeão e vice, 2ª fonte). Pela D-60, nenhum outro ano fica abaixo de 90%
+     dos jogos do Futebol Nacional.
+   - **Código:** `coleta/bra-pb-1/`, copiado do Potiguar. A tabela de campeões da Wikipédia da Paraíba não tem a coluna
+     da edição (leitura ajustada); os turnos de 2001, 2004 e 2006-2009 ("FIRST STAGE" / "Second Stage") entram em
+     `rsssf_pb1.ANOS_TURNOS`; "Nacional (P)" e "Nacional (C)" de 1984 e 1991 deixam de perder a letra.
+2. **Commit:** no commit deste registro.
+3. **testar_carga:** OK, 104 edições, 7.779 jogos, 62 clubes novos, nenhuma trava (avisos: 4 clubes sem cidade e 2
+   confrontos com dois jogos no mesmo dia, item 7).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `bra-pb-1` (competição nova: nome curto "Paraibano", região PB);
+   - 1975 tem título dividido entre três clubes (`co_campeao` = "Campinense / Botafogo-PB"), sem vice;
+   - 2001 sem vice; 1920, 1921 e 1925 sem vice (só a Wikipédia dá);
+   - os W.O. vêm como "awd" sem gols (D-59 A), 97 jogos.
+5. **Decisões:**
+   - **Escopo (Guilherme, 16/12):** 1922 fica de fora (Torneio Centenário da Independência, vencido pelo Pytaguares: a
+     RSSSF diz que não houve campeonato, e a Wikipédia diz que não há consenso); 1975 dividido entre os três (RSSSF e
+     Futebol Nacional; a página da RSSSF conta a decisão do STJD).
+   - **Campeão:** pelas três listas, que concordam em todos os anos; 2025 e 2026 à mão (a lista da RSSSF vai até 2024).
+   - **Vice:** por duas das três fontes (Wikipédia, Futebol Nacional e a classificação publicada na página):
+     VICE_PELA_WIKI (1935, 1936, 1949, 1989, 1994, 1995, 1996), VICE_PELA_TABELA (1943, 1944, 1950, 1953, 1990) e
+     VICES_MANUAIS (1978 Nacional de Patos, 1981 Campinense, 1991 e 2005 Nacional de Patos, 2011 CSP).
+   - **Identidade dos clubes:**
+     - pela regra do Baiano (ficha do ogol mais nova que os jogos), o América, o Santa Cruz e o Internacional de João
+       Pessoa (1923-1935) são outros clubes que os do ogol (América de Caaporã, 1944; Santa Cruz de Santa Rita, 1939;
+       Internacional de Santa Rita, 1959);
+     - dois Nacionais (Patos 9786 e Cabedelo 73025) e dois Atléticos (Cajazeirense 3130 e o Atlético de Sousa,
+       1975-1977); o América de Esperança (1975-1979) e o Botafogo de Cajazeiras (1974) à parte;
+     - mesmo clube com outra grafia: Pitaguares/Pytaguares, Tibiri/Tibiry, Vasco/Vasco da Gama, Sport/Sport-JP,
+       Borborema/Desp. Borborema, Campinnese = Campinense, Souza = Sousa;
+     - cidades de 35 clubes que só a RSSSF tem, pelo cabeçalho das páginas (`cidades_rsssf.csv`).
+   - **Correções nas páginas:** o 1º jogo do desempate de 1923 (interrompido por briga, refeito em 1924) sai como
+     cancelado; datas de 1973 (2º desempate e final) pelo Futebol Nacional; o clube do artilheiro de 1975-1976 (Atlético
+     de Sousa, Futebol Nacional); 2018: o ogol repetia Desportiva Guarabira x Campinense (0-3 e 0-2), fica o 0-2.
+6. **O que não deu e pendências:**
+   - **1929 (Futebol Nacional):** Vasco x Palmeiras de 21/07 aparece com um 2-2 e dois W.O., um para cada lado; ficou
+     como está (sem 2ª fonte).
+   - **1986:** as datas da página se repetem entre os turnos (o 1º turno parece ter "Apr" no lugar de "Mar", e o 2º
+     começa em 2 de março); sem Futebol Nacional nem ogol nesse ano.
+   - **Sem cidade:** Comerciários, Grêmio-PB, Íbis-PB e Royal-PB.
+   - **2ª divisão, Torneio Início e taças:** na etapa 4.
+7. **Onde a revisão deve olhar primeiro:**
+   - as tabelas que não batem (142, contra 278 que batem), mais em 1982, 1983, 1988 e 1994;
+   - 33 casos de clube com 2 jogos no mesmo dia (1986: 10; 1933 e 1937: os W.O. depois do abandono de clubes, que a
+     página e o Futebol Nacional põem num dia só);
+   - 18 jogos sem data;
+   - 2001: o Treze ganhou os dois turnos, sem vice.
+8. **Próximo campeonato:** o Maranhense (`bra-ma-1`, 17º do RNF), só com o ok do Guilherme, com pesquisa e escopo antes.

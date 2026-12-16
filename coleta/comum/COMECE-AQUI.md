@@ -9,7 +9,7 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; seção 3, item 1).
+Última atualização: 16/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -126,7 +126,7 @@ As 27 posições foram conferidas no PDF.
 | 13 | MT | 9.346 | `bra-mt-1` Mato-Grossense | **pronto** (635ba314, 02/12; no banco) |
 | 14 | AM | 6.688 | `bra-am-1` Amazonense | **pronto** (02/12; falta o agente 1 carregar) |
 | 15 | RN | 6.131 | `bra-rn-1` Potiguar | **pronto** (16/12; falta o agente 1 carregar) |
-| 16 | PB | 5.507 | `bra-pb-1` Paraibano | falta |
+| 16 | PB | 5.507 | `bra-pb-1` Paraibano | **pronto** (16/12; falta o agente 1 carregar) |
 | 17 | MA | 5.451 | `bra-ma-1` Maranhense | falta |
 | 18 | SE | 5.082 | `bra-se-1` Sergipano | falta |
 | 19 | DF | 3.633 | `bra-df-1` Brasiliense | falta |
@@ -174,8 +174,24 @@ seria da etapa 2). Ao fim de cada campeonato, a seção "Recado de fim de coleta
    Futebol Nacional). Parte 2 do CL4-022 e RC5-009 feitos em 16/12 (registro "CL4-022, parte 2, e RC5-009" no
    fim de `pedidos.md`: as separações de 08/12 já estavam resolvidas pela RC5-102 e pela D-60; o Operário de Cambará
    separado do de Ponta Grossa em 1961-1962). **Falta:** o Independente-PR (espera 3ª fonte). **Potiguar (`bra-rn-1`, 15º do
-   RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). Próximo
-   estadual: o Paraibano (`bra-pb-1`, 16º), só com o ok do Guilherme, com pesquisa e escopo antes.
+   RNF) feito em 16/12** (o Guilherme deu o ok e aprovou o escopo; registro "Potiguar" no fim de `pedidos.md`). **Paraibano
+   (`bra-pb-1`, 16º) feito em 16/12** (registro "Paraibano" no fim de `pedidos.md`). Próximo estadual: o Maranhense
+   (`bra-ma-1`, 17º), só com o ok do Guilherme, com pesquisa e escopo antes.
+   **Escopo do Paraibano (`bra-pb-1`, 16º do RNF), aprovado pelo Guilherme em 16/12:**
+   - 1919 a 2026, 104 edições. Ficam de fora 1908-1918 (não oficiais pela RSSSF), 1922 (Torneio Centenário da
+     Independência, vencido pelo Pytaguares: a RSSSF diz que não houve campeonato e a Wikipédia diz que não há consenso;
+     decisão do Guilherme), 1930 (abandonado pela Revolução de 1930), 1951 (não realizado), 1985 (não concluído) e 2027.
+   - Campeão: RSSSF (`tablesfq/pbcamp.htm`), Wikipédia e Futebol Nacional concordam em todos os anos. 1975: título
+     dividido entre Treze, Campinense e Botafogo (RSSSF e Futebol Nacional; a página conta a decisão do STJD; a Wikipédia
+     dá só Botafogo e Treze; decisão do Guilherme). Vice por duas das três fontes (Futebol Nacional, Wikipédia e a
+     tabela da página da RSSSF); 2001 sem vice (sem acordo) e 1975 sem vice (título dividido).
+   - Clubes: o América, o Santa Cruz e o Internacional de João Pessoa dos anos 1920-1930 são outros clubes que os de mesmo
+     nome do ogol (fundados em 1944, 1939 e 1959: regra do Baiano); "Nacional (P)" e "Nacional (C)" de 1984 e 1991 são os
+     dois Nacionais (Patos e Cabedelo); o Atlético de Sousa (1975-1977) e o Botafogo de Cajazeiras (1974) à parte.
+   - Jogos: RSSSF (`tablesfq/pb{ano}.htm`, 1919-2026, sem página em 1920, 1921, 1924-1927 e 1929); ogol de 2001 a 2026;
+     Futebol Nacional em 1929 (25 jogos; nenhum outro ano abaixo de 90% dos jogos dele, D-60) e nas datas que faltam
+     (23 anos com o arquivo do Futebol Nacional). Sem jogos (só pódio): 1920, 1921, 1924, 1925, 1926 e 1927.
+   - Ficam para a etapa 4: a 2ª divisão, o Torneio Início e as taças.
    **Escopo do Potiguar, aprovado pelo Guilherme em 16/12:**
    - 1919 a 2026, 107 edições (a conta da RSSSF Brasil, do Futebol Nacional e da Wikipédia). Ficam de fora 1918 (não
      terminou), 1942 (cancelado pela Segunda Guerra) e 2027 (ainda não jogado).
@@ -676,6 +692,11 @@ herdada do jogo de cima).
   (amistosos)", "Friendly") não é do campeonato: conferir se o leitor para nela (Catarinense: `rsssf_sc1.AMISTOSOS`).
 - **Na pesquisa de um estado novo:** conferir a página da RSSSF que repete outro ano (Alagoano 1984 = 1983, Paraense
   1971 = 1970) e a que traz a 2ª divisão junto (Gaúcho 1986-1987, "Second Level").
+  Paraibano (16/12): a pasta das páginas muda por estado (`tablesfq/` para PB; achar pelo link de `current.htm`); a lista
+  de campeões pode não ligar as páginas dos últimos anos (2025 e 2026 existiam); página baixada vazia (0 bytes) tem de
+  sair; o mesmo nome com a letra da cidade entre parênteses ("Nacional (P)") perde a letra na leitura; turnos com
+  "FIRST STAGE" / "Second Stage" precisam do ano em `rsssf_*.ANOS_TURNOS`; o código da RSSSF criado numa rodada e
+  depois casado com o ogol fica no cadastro comum (tirar à mão as entradas `rs-<coleta>-` sem uso).
 - **Futebol Nacional no lugar da RSSSF (D-60, 09/12):** `coleta/comum/futebol_nacional.py` copia a edição de
   `revisao/BRB/fn_jogos.json` para `data/coleta/<slug>/futebolnacional/<temporada>.json` (`python
   coleta/comum/futebol_nacional.py <slug> <UF> <temporada>...`) e a lê no formato da RSSSF; o importador usa a edição

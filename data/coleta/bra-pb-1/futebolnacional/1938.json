@@ -1,0 +1,435 @@
+{
+ "jogos_registrados": "47",
+ "jogos_com_resultado": "44",
+ "gols": "161",
+ "completude": "58.70",
+ "artilheiro": "Ronal (Botafogo) 11 gols",
+ "observacoes": "Pesquisa: Julio Bovi Diogo e Vítor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1938-04-03",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "9BB03E37FD81FF18D1862751A86DA4BF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-04-10",
+   "mandante": "Pytaguares",
+   "placar": "0-1",
+   "visitante": "Sport",
+   "code": "D47D115827D34D6F0CA3DE4AC5430974",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-04-17",
+   "mandante": "União",
+   "placar": "4-2",
+   "visitante": "Felipeia",
+   "code": "CEC8B7DEB945AD5F6E594C182685C83B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-04-21",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "code": "D4BA533EE0DA385906898B578BC86C8F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-04-24",
+   "mandante": "Auto Esporte",
+   "placar": "2-2",
+   "visitante": "Pytaguares",
+   "code": "36D5F9A2FDBB874DF19A1CFFBC0BEADE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-01",
+   "mandante": "União",
+   "placar": "6-1",
+   "visitante": "Sport",
+   "code": "69809F22B83965343A4A1757689967D9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-08",
+   "mandante": "Felipeia",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "code": "D733F4CB5130E6AE2A88857F402B1EE6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-13",
+   "mandante": "Botafogo",
+   "placar": "6-2",
+   "visitante": "Pytaguares",
+   "code": "BF4E893AB2C68CDDE6848BB6880B2463",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-15",
+   "mandante": "Auto Esporte",
+   "placar": "4-0",
+   "visitante": "Sport",
+   "code": "18765D98B52A3C25286618F2ACFE7408",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-22",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Palmeiras",
+   "code": "880A8544585131AD16476173E25E7F20",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-26",
+   "mandante": "Felipeia",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "0FD085AB55EE84A94A440CAEA2B291BF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-05-29",
+   "mandante": "Pytaguares",
+   "placar": "0-4",
+   "visitante": "União",
+   "code": "827F3E937BAE17B542A664524A7CF6EC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-06-12",
+   "mandante": "Palmeiras",
+   "placar": "3-1",
+   "visitante": "Auto Esporte",
+   "code": "F8B86FB864CA8A6E8CF413D1FCC66EF1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-06-15",
+   "mandante": "Sport",
+   "placar": "1-0",
+   "visitante": "Felipeia",
+   "code": "BF57F125890E1FC995B0B43C334D4E2D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-06-19",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "União",
+   "code": "AE9265E25437B824DA65EF98A8A7BDBB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-06-26",
+   "mandante": "Pytaguares",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "code": "D56B0EEB52BCAE033A165D92B688F32B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-06-28",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Felipeia",
+   "code": "E0628A412CE2AB1495A63E0DB3565D7A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-07-03",
+   "mandante": "Sport",
+   "placar": "1-4",
+   "visitante": "Botafogo",
+   "code": "F9C6827CA2C27415967CD990BE3439AF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-07-10",
+   "mandante": "União",
+   "placar": "2-3",
+   "visitante": "Auto Esporte",
+   "code": "581127B1244418D19DC8E5B7D75A7A44",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-07-13",
+   "mandante": "Felipeia",
+   "placar": "0-1",
+   "visitante": "Pytaguares",
+   "code": "F7C0EB05C66208B9BAD366E01F801FFB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1938-07-17",
+   "mandante": "Palmeiras",
+   "placar": "5-0",
+   "visitante": "Sport",
+   "code": "6C5F878DAE3DDBB97A4DEEB49C1C8EDD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1938-07-24",
+   "mandante": "Palmeiras",
+   "placar": "2-3",
+   "visitante": "Botafogo",
+   "code": "E0A168F036879B22937DC80FF5ED4004",
+   "nota": "[Botafogo conquistou o 1º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-07-31",
+   "mandante": "Auto Esporte",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "341AB278B30B082746A018BC1FF12276",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-08-14",
+   "mandante": "Sport",
+   "placar": "2-0",
+   "visitante": "Pytaguares",
+   "code": "D846501D6BFECE87CFCAA7C4F133F35F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-08-21",
+   "mandante": "Felipeia",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "F23B7745A0B815478E93972184FBD705",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-08-28",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Palmeiras",
+   "code": "9F076E7718BFA23514EA2549B67F00A1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-09-04",
+   "mandante": "Pytaguares",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "09BDCB00C9A52FC3000F093E774BF2D3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-09-18",
+   "mandante": "Sport",
+   "placar": "0-0",
+   "visitante": "União",
+   "code": "A95A35FF16AD610D9C75265AB195959B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-09-25",
+   "mandante": "Palmeiras",
+   "placar": "5-1",
+   "visitante": "Felipeia",
+   "code": "A628897E5D05F21F3AD19D2100535F53",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-10-02",
+   "mandante": "Pytaguares",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "code": "D68ED02E37CF0A461606A4B542DD454F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-10-16",
+   "mandante": "Sport",
+   "placar": "1-7",
+   "visitante": "Auto Esporte",
+   "code": "46DCE2F93675DE5D2671B6FA11AC8E10",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-10-23",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "União",
+   "code": "53462390116686F35AD84168934961DB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-10-30",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Felipeia",
+   "code": "FF5C7D915889DEAE21B6406C7B1B5519",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-11-01",
+   "mandante": "União",
+   "placar": "0-3",
+   "visitante": "Pytaguares",
+   "code": "D949878755DDA0172E4215A4C7B7903C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-11-06",
+   "mandante": "Auto Esporte",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "code": "8AA6E44F9889A24CE5B4D8DBBD3BAADB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-11-13",
+   "mandante": "Felipeia",
+   "placar": "5-2",
+   "visitante": "Sport",
+   "code": "79EF7972C0F74E938EF631C5059C709D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-11-15",
+   "mandante": "União",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "5B576F70E4D6E014BBA3E2FB3666DF81",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-11-20",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Pytaguares",
+   "code": "7206F2B23D4A11EEC7A20B145F3B90B7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-12-18",
+   "mandante": "Botafogo",
+   "placar": "6-2",
+   "visitante": "Sport",
+   "code": "6671E36F9AF5B71A5F6C69DBD0C44AA0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1938-12-25",
+   "mandante": "Sport",
+   "placar": "0-WO",
+   "visitante": "Palmeiras",
+   "code": "7D80DFA152873673B54F706BB2569085",
+   "nota": "[O Sport cedeu os pontos]"
+  },
+  {
+   "fase": "__/__/____ - Jogos cancelados",
+   "data": null,
+   "mandante": "Felipeia",
+   "placar": "-",
+   "visitante": "Auto Esporte",
+   "code": "5C7C24FE7DC6655850A5B1A4C8472E5F",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____ - Jogos cancelados",
+   "data": null,
+   "mandante": "Auto Esporte",
+   "placar": "-",
+   "visitante": "União",
+   "code": "DC8F188FAC8166F87D3D024355584F5D",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____ - Jogos cancelados",
+   "data": null,
+   "mandante": "Pytaguares",
+   "placar": "-",
+   "visitante": "Felipeia",
+   "code": "F4FC74064F12F40C222FF6513CE35EA8",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1939-01-08",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Palmeiras",
+   "code": "FDD298538396610CE2399A15233697E8",
+   "nota": "[Palmeiras conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1939-01-15",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "7C3C1167B8971C08F51743EE98C83709",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1939-01-22",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "code": "E11D34F477DF55B661DA02F4660DFBC1",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1939-01-29",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "code": "04EC7EA4ADAC80C7A64B3EF572770AE1",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=2B5EA31D9C3A69F33018314C33A0B62F&lang=pt-br",
+ "campeao": "Botafogo"
+}

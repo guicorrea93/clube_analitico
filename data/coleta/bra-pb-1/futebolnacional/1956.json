@@ -1,0 +1,291 @@
+{
+ "jogos_registrados": "31",
+ "jogos_com_resultado": "25",
+ "gols": "113",
+ "completude": "57.15",
+ "artilheiro": null,
+ "observacoes": "Fontes: George Henrique de Vasconcelos e Julio Bovi Diogo e Vitor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-03",
+   "mandante": "Oitizeiro",
+   "placar": "4-2",
+   "visitante": "Arsenal",
+   "code": "F79943C57060E477A8C7F55CFA083FE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-09",
+   "mandante": "Auto Esporte",
+   "placar": "8-1",
+   "visitante": "Vasco da Gama",
+   "code": "4344AF8CE6A090D189F0A5041DDC57AA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-10",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Santos",
+   "code": "FA4B369B98E5630D32385CDA124B88D8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-16",
+   "mandante": "Arsenal",
+   "placar": "1-6",
+   "visitante": "Auto Esporte",
+   "code": "C6B9E4F79FAB387BA37EA2D389C5AEE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-17",
+   "mandante": "Vasco da Gama",
+   "placar": "1-3",
+   "visitante": "Santos",
+   "code": "D29A4B0798D82A631D80C039513D0679",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-23",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Oitizeiro",
+   "code": "3DCEB5F2A8F62CB37A9BE52DB7BC897F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-06-24",
+   "mandante": "Santos",
+   "placar": "6-0",
+   "visitante": "Arsenal",
+   "code": "B49B7D50F375305A3A3C8B855DDD280A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-07",
+   "mandante": "Auto Esporte",
+   "placar": "6-1",
+   "visitante": "Santos",
+   "code": "914DE639548F02AE2552C98F9E98A6A9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-08",
+   "mandante": "Oitizeiro",
+   "placar": "3-3",
+   "visitante": "Vasco da Gama",
+   "code": "F54FC6E80D2ABBCAD695828694B46C87",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-14",
+   "mandante": "Arsenal",
+   "placar": "1-5",
+   "visitante": "Botafogo",
+   "code": "EABC4ECF20CC7E7220A00A7E49536E59",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-15",
+   "mandante": "Santos",
+   "placar": "5-2",
+   "visitante": "Oitizeiro",
+   "code": "5FA5AE4FB9451AF3775B99C28A8227A1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-21",
+   "mandante": "Vasco da Gama",
+   "placar": "-",
+   "visitante": "Arsenal",
+   "code": "C3D94546D41D055442AD3DF2554B40E6",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-22",
+   "mandante": "Botafogo",
+   "placar": "1-4",
+   "visitante": "Auto Esporte",
+   "code": "B67AB4148FE9EFBC1A884CC9131F7C4A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-26",
+   "mandante": "Vasco da Gama",
+   "placar": "2-5",
+   "visitante": "Botafogo",
+   "code": "21DABBE7F829466F8744AB7668C70BF7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1956-07-28",
+   "mandante": "Oitizeiro",
+   "placar": "0-5",
+   "visitante": "Auto Esporte",
+   "code": "C151DE94567FDC64E332B66B72E035C2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-08-11",
+   "mandante": "Vasco da Gama",
+   "placar": "0-WO",
+   "visitante": "Auto Esporte",
+   "code": "9FA4DCDB020A248FC51486E725BD3EDC",
+   "nota": "[Cancelado] [Vasco não compareceu mas posteriormente o jogo foi remarcado para 06/01/1957]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-08-19",
+   "mandante": "Vasco da Gama",
+   "placar": "WO-0",
+   "visitante": "Oitizeiro",
+   "code": "B7E941348A007BDB7D83DB5B8C82FC8E",
+   "nota": "[Oitizeiro entregou os pontos]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-08-25",
+   "mandante": "Oitizeiro",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "AA35EDDA2A3EF9E266C7FFFDE160DACA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-08-26",
+   "mandante": "Santos",
+   "placar": "2-3",
+   "visitante": "Auto Esporte",
+   "code": "B83DB09E7FB8057D6EA02F0FC3F71EBE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-09-01",
+   "mandante": "Auto Esporte",
+   "placar": "5-0",
+   "visitante": "Oitizeiro",
+   "code": "9AB6451CB7D5ECD713A269980BBA891B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-09-02",
+   "mandante": "Santos",
+   "placar": "0-4",
+   "visitante": "Botafogo",
+   "code": "4E27F33703CE1C33378E6E9ED9FE46B5",
+   "nota": "[O Botafogo perdeu os pontos do jogo mas recuperou-o posteriormente, desconsiderado o tie-break disputado posteriormente]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-09-08",
+   "mandante": "Oitizeiro",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "1FE85EA5E44312FA8BC524E77F9EEEB8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-09-09",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Vasco da Gama",
+   "code": "DD3A0A7AEBF14E886EBF243A4B6294F4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-09-15",
+   "mandante": "Santos",
+   "placar": "-",
+   "visitante": "Vasco da Gama",
+   "code": "C855DECE1D5397E35C4E63B419828DE9",
+   "nota": "[Dúvida] [Santos venceu a partida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1956-09-16",
+   "mandante": "Auto Esporte",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "26C76E3D1BCFA9137B5170B455110429",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1957-01-06",
+   "mandante": "Vasco da Gama",
+   "placar": "0-WO",
+   "visitante": "Auto Esporte",
+   "code": "342AC72DA222B31800BD6418F556EECA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1957-03-10",
+   "mandante": "Auto Esporte",
+   "placar": "0-0",
+   "visitante": "Santos",
+   "code": "B3E51057E2FA04557AC9281DDC8454E4",
+   "nota": "[Cancelado] [Jogo foi anulado e uma nova partida (posteriormente anulada também) foi disputada]"
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1957-03-17",
+   "mandante": "Santos",
+   "placar": "0-WO",
+   "visitante": "Auto Esporte",
+   "code": "4A82D44F4F8F7707F26A25E613A6B258",
+   "nota": "[Cancelado] [O Santos entregou os pontos da partida]"
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1957-03-24",
+   "mandante": "Auto Esporte",
+   "placar": "WO-0",
+   "visitante": "Botafogo",
+   "code": "6CD52C31163CD8F963595756ACE92895",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Final",
+   "data": "1958-03-02",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Auto Esporte",
+   "code": "F2DCF4C972D9F3E060F3F45A4FB2B34A",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1958-03-09",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "code": "D1977CBF1CB22610341D96D849A24765",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=5436699C41AC218CCB06E08D54CDB52F&lang=pt-br",
+ "campeao": "Auto Esporte"
+}

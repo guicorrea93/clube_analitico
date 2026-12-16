@@ -1,0 +1,714 @@
+{
+ "jogos_registrados": "78",
+ "jogos_com_resultado": "77",
+ "gols": "299",
+ "completude": "58.63",
+ "artilheiro": "Ruiter (Campinense) 16 gols",
+ "observacoes": "Pesquisa: Vítor Dias, Jonatas Rodrigues",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-05",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "União",
+   "code": "34D464EF8DD40E2014A0460CDD0C4747",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-05",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "5 de Agosto",
+   "code": "3C3E59D1CB831D66931D26F5C0815307",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-08",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Auto Esporte",
+   "code": "45857255255346EC3C5B0EBEE55726DE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-11",
+   "mandante": "Treze",
+   "placar": "4-0",
+   "visitante": "5 de Agosto",
+   "code": "E389378839484977539A7E454EAFE714",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-19",
+   "mandante": "Campinense",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "code": "1BA7879CE1B94888A617F5E748A7D0C6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-22",
+   "mandante": "Botafogo",
+   "placar": "6-1",
+   "visitante": "Red Cross",
+   "code": "7288DC5F5AE7BCAF7887C1283C76DE0A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-26",
+   "mandante": "Treze",
+   "placar": "4-0",
+   "visitante": "Santos",
+   "code": "0563B0FE6181E7F1279DE17C96E1E668",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-26",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "União",
+   "code": "B3FAAA023A2FD92587FC1EE5529BB033",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-07-29",
+   "mandante": "Red Cross",
+   "placar": "2-3",
+   "visitante": "5 de Agosto",
+   "code": "7646D15F7147598F4724C0254F6F0A18",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-02",
+   "mandante": "União",
+   "placar": "1-3",
+   "visitante": "Treze",
+   "code": "B524D3FD68EC35B6F2627158617180C8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-02",
+   "mandante": "Guarabira",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "5BFA7D05DBF126D6E4EAD75596428C9F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-05",
+   "mandante": "União",
+   "placar": "2-0",
+   "visitante": "5 de Agosto",
+   "code": "BB2836B71733737049ADC4ECEB10F240",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-09",
+   "mandante": "Red Cross",
+   "placar": "1-2",
+   "visitante": "Guarabira",
+   "code": "D94218B5D73A2390BB0988E5651D1AFD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-12",
+   "mandante": "Santos",
+   "placar": "3-2",
+   "visitante": "Botafogo",
+   "code": "4A152ECAB5A3AFAE66D4CD81CC0F6F53",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-19",
+   "mandante": "Auto Esporte",
+   "placar": "2-2",
+   "visitante": "5 de Agosto",
+   "code": "EDA22C7072C58674A0CB0E7C6102BFE2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-23",
+   "mandante": "5 de Agosto",
+   "placar": "0-5",
+   "visitante": "Guarabira",
+   "code": "762C2DB06E58F282ACB80E1FBC9DB24B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-26",
+   "mandante": "União",
+   "placar": "7-0",
+   "visitante": "Red Cross",
+   "code": "DABBED514AD5CF5AA6389B712A916D34",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-29",
+   "mandante": "Campinense",
+   "placar": "4-1",
+   "visitante": "Red Cross",
+   "code": "3BDEA098C0BC24F79CDB6513A9BFB53C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-30",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Auto Esporte",
+   "code": "341E52BF237F4F48F18391107A6AEB13",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-08-30",
+   "mandante": "Guarabira",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "67CA0204E54DD1595F242754EB3B2A2E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-02",
+   "mandante": "União",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "F294188508783BCBA90114CC2F17EDC0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-03",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Red Cross",
+   "code": "188EE415F81F4D72838339D519E9CB1C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-06",
+   "mandante": "Campinense",
+   "placar": "4-1",
+   "visitante": "5 de Agosto",
+   "code": "39DC257440CB2978EF9DE179008BA0EA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-06",
+   "mandante": "Botafogo",
+   "placar": "1-4",
+   "visitante": "Treze",
+   "code": "3529A119ACADCC699E82B8D12F5DC87F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-09",
+   "mandante": "Santos",
+   "placar": "0-3",
+   "visitante": "5 de Agosto",
+   "code": "220F4BC841F686DEA4D28F566E1E5055",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-11",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Santos",
+   "code": "E06D9E8545CE6A3756856658B9D4E9D6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-20",
+   "mandante": "Campinense",
+   "placar": "4-1",
+   "visitante": "Auto Esporte",
+   "code": "59BD8259150ECB718ACFF9DF29DADBB1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-23",
+   "mandante": "Santos",
+   "placar": "2-0",
+   "visitante": "Red Cross",
+   "code": "C7483B9071E038ABD9C47FBEF4D95F44",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-27",
+   "mandante": "Campinense",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "E80E4BAC174F24A90BC8DFFEFBBD6CB6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-27",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "B4EB8D9928C5990A2A374234A7E4911E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-09-30",
+   "mandante": "Auto Esporte",
+   "placar": "3-2",
+   "visitante": "Red Cross",
+   "code": "CD8F5D19F8BB3B2596905C03F0B7B363",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-10-04",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "11BC248C897969DEB99BF3488868E7E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-10-04",
+   "mandante": "Guarabira",
+   "placar": "6-1",
+   "visitante": "Santos",
+   "code": "82D031AC3D37F375B62A60BB6B8C265F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-10-11",
+   "mandante": "Campinense",
+   "placar": "3-2",
+   "visitante": "Guarabira",
+   "code": "1651A0C78060585CF052FF7C93FE761B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-10-18",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Campinense",
+   "code": "20A59A16E74CE5A326627050E9A6DF9E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1964-10-25",
+   "mandante": "Guarabira",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "45B02D5BA30DE27BC48F25F112E1E29A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1964-10-30",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "A8B8AAC615042B7A33B9122A0CB105B9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1964-11-01",
+   "mandante": "Campinense",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "73B6F30C987544C4C61CA9E0C01404DC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1964-11-05",
+   "mandante": "Treze",
+   "placar": "2-2",
+   "visitante": "Campinense",
+   "code": "6AB147763292AAF00DF23C0E044A62CE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-08",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "C845FE2E93D094CEF3433C8763AA4ED2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-08",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Guarabira",
+   "code": "B6D6129ECB2A7A608A6670FBCB095F90",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-11",
+   "mandante": "5 de Agosto",
+   "placar": "2-4",
+   "visitante": "Botafogo",
+   "code": "0E0E18B13410FE91366F1DD6F2C9CC9D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-13",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "0A0F5F4204F74552B3CBBAB1B3040344",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-15",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "E141099C78698F787841F45A81ADD80F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-15",
+   "mandante": "Treze",
+   "placar": "5-0",
+   "visitante": "5 de Agosto",
+   "code": "155CEB2231713E9F060B73E7C988F43C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-18",
+   "mandante": "Red Cross",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "8716227771A41825EB4FE7A8F91E15B0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-20",
+   "mandante": "5 de Agosto",
+   "placar": "0-2",
+   "visitante": "União",
+   "code": "B7CE45CFBF15225203ACBFC402B6D888",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-22",
+   "mandante": "Guarabira",
+   "placar": "4-1",
+   "visitante": "Red Cross",
+   "code": "8710784FAF88B55C58FAD7568A55672B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-22",
+   "mandante": "Santos",
+   "placar": "1-6",
+   "visitante": "Treze",
+   "code": "C2CB59DB3E1F3A0C09EAA8E38C04BB9F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-25",
+   "mandante": "5 de Agosto",
+   "placar": "1-1",
+   "visitante": "Red Cross",
+   "code": "DCD4780585B122953CCC8368775674AD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-27",
+   "mandante": "União",
+   "placar": "3-0",
+   "visitante": "Auto Esporte",
+   "code": "F20182562AEE509D88851859B5AF977F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-28",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Red Cross",
+   "code": "E5F4198AF6CBE0DAF6E6916A1BE68BB4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-29",
+   "mandante": "Campinense",
+   "placar": "4-0",
+   "visitante": "Santos",
+   "code": "170EBC66482102630D5CE7DF67728948",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-11-29",
+   "mandante": "Auto Esporte",
+   "placar": "1-3",
+   "visitante": "Guarabira",
+   "code": "2E417EEC7DA4CB37550899FFCA4040E2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-02",
+   "mandante": "Red Cross",
+   "placar": "2-9",
+   "visitante": "União",
+   "code": "2E2F38192AB9167FD698F999CABF23DA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-04",
+   "mandante": "5 de Agosto",
+   "placar": "4-2",
+   "visitante": "Auto Esporte",
+   "code": "C4E80189737929DB083E0F569E410CA7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-04",
+   "mandante": "Campinense",
+   "placar": "4-1",
+   "visitante": "Guarabira",
+   "code": "E96C0AD855769220CD24E9C45EE2CC79",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-06",
+   "mandante": "Botafogo",
+   "placar": "5-0",
+   "visitante": "Santos",
+   "code": "90867252E6C5485F7B2F79FB5D9598F2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-06",
+   "mandante": "Treze",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "E48E15B1FEC73461D0BE91BD11AD86DE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-08",
+   "mandante": "Guarabira",
+   "placar": "3-1",
+   "visitante": "5 de Agosto",
+   "code": "705D119EF68C3AD51F0848913C295794",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-08",
+   "mandante": "Auto Esporte",
+   "placar": "1-3",
+   "visitante": "Treze",
+   "code": "51DD91314652DB05FD211E90F4D21D58",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-08",
+   "mandante": "Campinense",
+   "placar": "11-0",
+   "visitante": "Red Cross",
+   "code": "D13D7FD8DCC04A93CB68514113ECA7BD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-11",
+   "mandante": "5 de Agosto",
+   "placar": "-",
+   "visitante": "Santos",
+   "code": "626C1A57AF38DCF9C4F4F621284987CD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-13",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "União",
+   "code": "84649627D011D2A16A15B6693FF9DADB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-13",
+   "mandante": "Campinense",
+   "placar": "8-0",
+   "visitante": "Auto Esporte",
+   "code": "19DD94669218E09793961CDC981D8C26",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-12-16",
+   "mandante": "Santos",
+   "placar": "1-2",
+   "visitante": "União",
+   "code": "06A0546A48DF5AC094963E6F7F6C8C65",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-15",
+   "mandante": "Red Cross",
+   "placar": "0-0",
+   "visitante": "Auto Esporte",
+   "code": "7D30A583DEBDCE84B125B5F4268D1C81",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-16",
+   "mandante": "Campinense",
+   "placar": "4-1",
+   "visitante": "5 de Agosto",
+   "code": "70D5CCDA1F3CCCFF9CE44BE95CEBF375",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-17",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "65A600781F8EAAC688B5276F471494E4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-17",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "Guarabira",
+   "code": "F876A110109F81A162A725FF4ECF2797",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-20",
+   "mandante": "Red Cross",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "01BA035CC1016C88B6EEEB53FC9845DE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-24",
+   "mandante": "Guarabira",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "2A7B00EDCCF1E8F80318F1DB5E4D262A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-28",
+   "mandante": "Auto Esporte",
+   "placar": "2-5",
+   "visitante": "Botafogo",
+   "code": "5AED1482CC2227E253405DE4F3E797F7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-31",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "947109E617B83EB25CD8D69189BA1CFD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-01-31",
+   "mandante": "Santos",
+   "placar": "3-3",
+   "visitante": "Guarabira",
+   "code": "CABB5EBC9AF7E65459EC7DB718D08FF6",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1965-02-03",
+   "mandante": "Campinense",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "1BD8CEF50F9903A53B1C71A6701D99D7",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1965-02-06",
+   "mandante": "Treze",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "BC65DC2F6CA698B820B70F5DF2399A90",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1965-05-08",
+   "mandante": "Campinense",
+   "placar": "2-1",
+   "visitante": "Treze",
+   "code": "5E6BA7C2D79B6397767FBAC66933105B",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1133706C26E6A4E84F7F7347BCE520BE&lang=pt-br",
+ "campeao": "Campinense"
+}

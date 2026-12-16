@@ -1,0 +1,561 @@
+{
+ "jogos_registrados": "61",
+ "jogos_com_resultado": "61",
+ "gols": null,
+ "completude": "55.33",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "Auto Esporte",
+   "placar": "5-0",
+   "visitante": "Santos",
+   "code": "89A264C8209899A582B896293F7B68D7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "Guarabira",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "E5C0063DB0AB4F207EC469541838E963",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-11",
+   "mandante": "Campinense",
+   "placar": "5-0",
+   "visitante": "União",
+   "code": "2070006E72E45BC8D11E511AED747BF3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-15",
+   "mandante": "Auto Esporte",
+   "placar": "5-0",
+   "visitante": "Esporte",
+   "code": "FBBEADC23BDA76D1556A642B231E193F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Esporte",
+   "placar": "0-2",
+   "visitante": "Campinense",
+   "code": "DF97304F52487C4CEBF553EE865D8560",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "ED2F37FBE69AF5E90F1DA577A15855B8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "União",
+   "code": "889A8645ECC0B283965C65AD2A0A87BC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-18",
+   "mandante": "Guarabira",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "78EA9DADCD23718A0928C7B6EE0EEE3B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-21",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Guarabira",
+   "code": "92470CC1762C58EFBC77323E26D80D91",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Treze",
+   "placar": "6-0",
+   "visitante": "Esporte",
+   "code": "F2B9DC7DD1FF44CAB040C32FBD5FF38A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Guarabira",
+   "placar": "4-2",
+   "visitante": "Santos",
+   "code": "B84799C95BB3117118F89A8BA029B959",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-25",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "ED2D822697A5B40E18EDB1785B82DDD5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-04-28",
+   "mandante": "União",
+   "placar": "4-0",
+   "visitante": "Guarabira",
+   "code": "5EC82A0A0E0233C0596E0018E3D899FE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-02",
+   "mandante": "Santos",
+   "placar": "4-3",
+   "visitante": "Campinense",
+   "code": "99497B1125150B99DB0D582FBD8A6E54",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-02",
+   "mandante": "Esporte",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "127FFB7CDBC39B465D331D227FF6EE8A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-02",
+   "mandante": "Treze",
+   "placar": "7-0",
+   "visitante": "Auto Esporte",
+   "code": "2CF2ADA4533CD5EDE96920C00EC71AA7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "Esporte",
+   "placar": "2-1",
+   "visitante": "Guarabira",
+   "code": "571BB82A024A8A1735E65E72D6AD3905",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "Campinense",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "55C1522B70F78E9A9705C7FCDFB486D1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-09",
+   "mandante": "União",
+   "placar": "2-3",
+   "visitante": "Treze",
+   "code": "81FC1F59BBFDE9189774AB0CCBBBD014",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-12",
+   "mandante": "Auto Esporte",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "184EF401D1287D59F234AAFF31BF3F37",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-16",
+   "mandante": "Santos",
+   "placar": "0-3",
+   "visitante": "Esporte",
+   "code": "F7AE08D020700ECF647D2574679D15A7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-19",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Campinense",
+   "code": "28D0FD0A5455D3A6D18C4D9564F89F6C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-23",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Treze",
+   "code": "EE53D6DD3881DAF31EEB558EF7BA8DC3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-23",
+   "mandante": "Campinense",
+   "placar": "4-1",
+   "visitante": "Guarabira",
+   "code": "716E06128AF8C3E4F15F132D781B6DA2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-26",
+   "mandante": "Campinense",
+   "placar": "1-0",
+   "visitante": "Treze",
+   "code": "E20B83EA14D9863CC673CCB0B524A723",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-26",
+   "mandante": "Santos",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "D1CE16C79F4135BAECA277A9D7BB8ADA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-30",
+   "mandante": "Esporte",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "AFB34D0D0491089B6142FDC8B882BCF0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1971-05-30",
+   "mandante": "União",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "2781CECCF5C14BBAEFF21718CFC2107D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-06",
+   "mandante": "Esporte",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "EDCC4443CD04E1462D501621BCC61352",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-06",
+   "mandante": "Botafogo",
+   "placar": "7-1",
+   "visitante": "União",
+   "code": "CF285CB1268134F0CB845A4132918304",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-06",
+   "mandante": "Campinense",
+   "placar": "3-2",
+   "visitante": "Auto Esporte",
+   "code": "7335B3B4BCBADAC66FB42BEA92D6F1A7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-09",
+   "mandante": "União",
+   "placar": "2-0",
+   "visitante": "Esporte",
+   "code": "3F6C5D51E44BBE26C6E18CC1113ABCCE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-13",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "9180AB230DDAAD010D946B871C8886C6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-13",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "35AEB98129A7B891D708637A7281D7EE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-16",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "81D4D16D812D50A5D622A9918B76A1DA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-16",
+   "mandante": "Campinense",
+   "placar": "5-0",
+   "visitante": "Esporte",
+   "code": "930BA19C30AB97A0DB84CAD32B2B055E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-20",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "C52573A9A5D01D9E8488D1F0BA904FEE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-20",
+   "mandante": "Treze",
+   "placar": "1-1",
+   "visitante": "Campinense",
+   "code": "4D02BD02E2D8B3EA9AB63B6F4360549C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-22",
+   "mandante": "Botafogo",
+   "placar": "5-0",
+   "visitante": "Esporte",
+   "code": "8EED6B4F41C81B11308198B9E579A82E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-27",
+   "mandante": "União",
+   "placar": "0-1",
+   "visitante": "Campinense",
+   "code": "AFC1A797F40FA4C3300037068B63CC3F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-27",
+   "mandante": "Treze",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "646E08C48CCA2457605503A697EFCED3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-27",
+   "mandante": "Esporte",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "FCCC292389A933EFCFCEFD38067DCCDC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1971-06-30",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "C8243233859770C862E87C47242186A8",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-04",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "78212FB47ACF6BA217467CFB0A4D0B6C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-04",
+   "mandante": "Esporte",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "44A1050258FF05A06BBE4CD2BE661456",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-04",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "533E8D873B41DBC537B1AE057D922E5C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-07",
+   "mandante": "Treze",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "E8DC085392A3AE5C23642AB3ECDE21D6",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-07",
+   "mandante": "Auto Esporte",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "946782363B55FCAACB0ADA36B5A15D0D",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-10",
+   "mandante": "União",
+   "placar": "1-3",
+   "visitante": "Treze",
+   "code": "5B26283113BAF55243EC1D570A89A6EB",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-11",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "83B45E249CF42D2C85079316D6415E96",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-14",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "União",
+   "code": "6D19FDC21FF24A1359E006246067EE88",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-14",
+   "mandante": "Auto Esporte",
+   "placar": "3-1",
+   "visitante": "Esporte",
+   "code": "36A380784FD95F302AF6980223B89161",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-17",
+   "mandante": "Esporte",
+   "placar": "0-4",
+   "visitante": "Botafogo",
+   "code": "9E6B068ABA2B6EC4869ACC4C4DCD1C0F",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-17",
+   "mandante": "União",
+   "placar": "3-1",
+   "visitante": "Auto Esporte",
+   "code": "546F48202D82848AE332F36BF739AE13",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-18",
+   "mandante": "Campinense",
+   "placar": "1-0",
+   "visitante": "Treze",
+   "code": "3A7AD660000B65A0B5B304C651B23CA7",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-20",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Auto Esporte",
+   "code": "DB1A1FE2633B561237C10B89EE235BE7",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-25",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Treze",
+   "code": "509CE8AE81EC955D07A8A2770328D4DC",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1971-07-25",
+   "mandante": "Esporte",
+   "placar": "2-0",
+   "visitante": "União",
+   "code": "213552FF3FA925C7F4E6C039F101928B",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1971-07-28",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "D1F8A5958384BBC7D1708A8266210FD0",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1971-08-01",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Campinense",
+   "code": "B8477A55ECCFD5F6B158A09A82E6B136",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1971-08-04",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "305CAD77DA61A74C7E0323B995D68D5B",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=DC0BA99BBB350768A023BB98D9CEDC32&lang=pt-br",
+ "campeao": "Campinense"
+}

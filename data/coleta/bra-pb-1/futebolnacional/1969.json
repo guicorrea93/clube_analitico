@@ -1,0 +1,471 @@
+{
+ "jogos_registrados": "51",
+ "jogos_com_resultado": "51",
+ "gols": null,
+ "completude": "58.89",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-09",
+   "mandante": "Treze",
+   "placar": "4-0",
+   "visitante": "Esporte",
+   "code": "4433C91A1A1C2E91E435331CA39679D5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-09",
+   "mandante": "Guarabira",
+   "placar": "2-1",
+   "visitante": "Campinense",
+   "code": "1D691120AA1593C60056107927FC2E0B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-09",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Auto Esporte",
+   "code": "07A5556C5129B37F2C28FED73136EBDF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-12",
+   "mandante": "União",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "3C3835009979D20D1AA32D77E08363A3",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-16",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "0848F6A1AD1FFCF1E2721EAEB0F2448F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-16",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "Esporte",
+   "code": "51725969E34DFA81E0153C7B12A54B3D",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-16",
+   "mandante": "Guarabira",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "591BEF01FE49387C4CFE7239C88DA6BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-19",
+   "mandante": "Auto Esporte",
+   "placar": "3-1",
+   "visitante": "Santos",
+   "code": "4DFB3063FD069B9B07162D2D981AA157",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-23",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "FC0B1C985A2937AA5A3D1023133A802B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-23",
+   "mandante": "Esporte",
+   "placar": "2-2",
+   "visitante": "Guarabira",
+   "code": "A2F61E60FE3858342D46FDDD6118C137",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-23",
+   "mandante": "Treze",
+   "placar": "3-1",
+   "visitante": "Campinense",
+   "code": "E400DDDD7F97A5E8ADA7E5307781A33A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-26",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "União",
+   "code": "28AFFD87F68BB65E7DBFB486B12EDE3E",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-30",
+   "mandante": "Esporte",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "4474C098E9E79E984A9E13CAA4F1D34F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-30",
+   "mandante": "Campinense",
+   "placar": "8-0",
+   "visitante": "Guarabira",
+   "code": "44553DB6CDBE0AE50C14E0BD40501451",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-03-30",
+   "mandante": "Auto Esporte",
+   "placar": "2-5",
+   "visitante": "Botafogo",
+   "code": "B9BC29638B73375BF222911D5768F426",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-02",
+   "mandante": "Santos",
+   "placar": "6-4",
+   "visitante": "União",
+   "code": "B1D3036C101D4A66DE835FFFAE535E1A",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-06",
+   "mandante": "Treze",
+   "placar": "5-0",
+   "visitante": "Guarabira",
+   "code": "FDE468414BE79FE29629BA22B22F0EE5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-06",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "8F22DE76D4F8C815C80A42B44EE8CA13",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-06",
+   "mandante": "Botafogo",
+   "placar": "6-3",
+   "visitante": "União",
+   "code": "F854E62010AC7CBCA41188C284C5B858",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-09",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "35E95CA37D28D6B25636C85B1B560122",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-13",
+   "mandante": "Campinense",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "C460926E2752A642F5B4D2E01A4AB207",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-13",
+   "mandante": "Santos",
+   "placar": "0-3",
+   "visitante": "Botafogo",
+   "code": "92932DE4C7951E112BD92BC99C05DE06",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-13",
+   "mandante": "Guarabira",
+   "placar": "2-0",
+   "visitante": "Esporte",
+   "code": "D298A5D5E786BB69766879F9756447D8",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Classificatória",
+   "data": "1969-04-16",
+   "mandante": "União",
+   "placar": "2-3",
+   "visitante": "Auto Esporte",
+   "code": "E74AC80C7120347ABA727DAFCA1064FA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-04-27",
+   "mandante": "Guarabira",
+   "placar": "0-3",
+   "visitante": "Botafogo",
+   "code": "333EEAF9E0DD8D45B92AA48D1AEC2685",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-04-27",
+   "mandante": "Auto Esporte",
+   "placar": "0-8",
+   "visitante": "Treze",
+   "code": "291845D29D1E2D169F15090BF0FFFADC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-04",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Auto Esporte",
+   "code": "FE9424C74F1B097FC1260407EFEBA2CF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-04",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Guarabira",
+   "code": "A148B87F206DE8612C7A9D33340E760B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-11",
+   "mandante": "Auto Esporte",
+   "placar": "5-5",
+   "visitante": "Guarabira",
+   "code": "F5E09A9E13C31772EE491B5B441AC9BE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-13",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "8BBE1BC32F5E4ABEBD7255A734563E9C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-18",
+   "mandante": "Botafogo",
+   "placar": "6-1",
+   "visitante": "Guarabira",
+   "code": "31DBADFE4E829FD1794F69F63EC3FF50",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-18",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Auto Esporte",
+   "code": "D0AC7F80AF6C6A2D62C7E361369A8812",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-25",
+   "mandante": "Auto Esporte",
+   "placar": "0-7",
+   "visitante": "Botafogo",
+   "code": "B78F5D7FD8359812F2365843263A0A6B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-05-25",
+   "mandante": "Guarabira",
+   "placar": "0-4",
+   "visitante": "Treze",
+   "code": "000F41317415E77F8A15920440A1CE40",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-06-01",
+   "mandante": "Guarabira",
+   "placar": "2-4",
+   "visitante": "Auto Esporte",
+   "code": "A2A952E90B4E416E7594F4F53479326C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1969-06-01",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Treze",
+   "code": "C6ADC687287FAF52BD3D9915B5BE5E67",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-08",
+   "mandante": "Guarabira",
+   "placar": "1-5",
+   "visitante": "Botafogo",
+   "code": "CEBD0104597F5AD2DDEC49B981C62AFF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-08",
+   "mandante": "Auto Esporte",
+   "placar": "1-7",
+   "visitante": "Treze",
+   "code": "EA0F75783618DBA8F1F25D01B2ECDFA4",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-15",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "C6B1F3EA28678334EA4924C8688E1407",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-15",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Auto Esporte",
+   "code": "DC0089AC1E3044ED977208C5B40FA172",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-22",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "FFEB1D096CBC23F1F904BC6414791A79",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-22",
+   "mandante": "Auto Esporte",
+   "placar": "1-3",
+   "visitante": "Guarabira",
+   "code": "905054D76E00F405E9E6C8B341982909",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-29",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Auto Esporte",
+   "code": "E0B9B86B006641F0A44341AF9C91609B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-06-29",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "Guarabira",
+   "code": "9A13C0394CFC2EAF746D7CF88EA09E5C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-07-06",
+   "mandante": "Guarabira",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "9AD85F0A0383F1A55226873B35C480D8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-07-06",
+   "mandante": "Auto Esporte",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "A077DF702DF419786D69971C6E7652AE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-07-13",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Treze",
+   "code": "2BBF1E3985A53989980B4EB3CECDDEA5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1969-07-13",
+   "mandante": "Guarabira",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "DA9E322E1E1B97298465620FE1484FC8",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1969-07-23",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "511F22F06C1177E7EA938F3CE3AE79F0",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1969-07-27",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Treze",
+   "code": "6181C6F50303F2248F3758903E2E54AD",
+   "nota": "[Botafogo campeão]"
+  },
+  {
+   "fase": "Final",
+   "data": "1969-08-03",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Treze",
+   "code": "14FB0E1E2AD52E0E9592E551CC4550E3",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=F8C245A28E770F37F69868B470B9096B&lang=pt-br",
+ "campeao": "Botafogo"
+}

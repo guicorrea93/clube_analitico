@@ -1,0 +1,462 @@
+{
+ "jogos_registrados": "50",
+ "jogos_com_resultado": "32",
+ "gols": "155",
+ "completude": "54.90",
+ "artilheiro": null,
+ "observacoes": "Primeira competição pela Federação Paraibana de Futebol (A FDF foi excluída da CBD) Fonte: Vitor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1947-05-25",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Central Elétrica",
+   "code": "A56D8FD70254896B1724D7AF724B7F08",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-06-01",
+   "mandante": "Auto Esporte",
+   "placar": "2-2",
+   "visitante": "Equador",
+   "code": "F42E6FC0C866FEAD77CCB9D0536D0E69",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-06-08",
+   "mandante": "Ipiranga",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "code": "4D232A7F6E9C714E3420CBE1718E3F35",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-06-15",
+   "mandante": "União",
+   "placar": "4-3",
+   "visitante": "Vasco da Gama",
+   "code": "DCE9C1DA564DB6809C57039594849370",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-06-22",
+   "mandante": "Felipeia",
+   "placar": "3-8",
+   "visitante": "Central Elétrica",
+   "code": "B2B3E812721FF7CE4B73AF5B95F82A1F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-07-06",
+   "mandante": "Equador",
+   "placar": "2-3",
+   "visitante": "Ipiranga",
+   "code": "6C15BD5146DC06EA043395C472DC3251",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-07-13",
+   "mandante": "Botafogo",
+   "placar": "3-2",
+   "visitante": "Vasco da Gama",
+   "code": "2F0D57A1701FE3B0E83B7685794F242E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-07-20",
+   "mandante": "União",
+   "placar": "4-1",
+   "visitante": "Felipeia",
+   "code": "CF82DBFA10A82C96DFB1B719BB7AD51F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-07-27",
+   "mandante": "Central Elétrica",
+   "placar": "3-4",
+   "visitante": "Auto Esporte",
+   "code": "8A6C72CAA075E090B9336C010B8C2C14",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-08-03",
+   "mandante": "Ipiranga",
+   "placar": "2-1",
+   "visitante": "Palmeiras",
+   "code": "ACFD4AA40A7D9CC3F32A2A6D628DED1F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-08-10",
+   "mandante": "Vasco da Gama",
+   "placar": "1-5",
+   "visitante": "Equador",
+   "code": "8F5C4C73742296DEB13673465342203E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-08-15",
+   "mandante": "Palmeiras",
+   "placar": "0-3",
+   "visitante": "Auto Esporte",
+   "code": "D638C2B62F8A511383F749315C4B1392",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-08-17",
+   "mandante": "Felipeia",
+   "placar": "1-9",
+   "visitante": "Botafogo",
+   "code": "407C107B7A95991F2DDF5EAE6D477124",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-08-24",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "4FFA9537AEC72388EF54C565CA3BC875",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-08-31",
+   "mandante": "Ipiranga",
+   "placar": "4-1",
+   "visitante": "Central Elétrica",
+   "code": "47F0A9F17C5A17254B836C1264A1E3E4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-09-06",
+   "mandante": "Palmeiras",
+   "placar": "0-1",
+   "visitante": "Vasco da Gama",
+   "code": "9BC7E8B1D3D51661D66C5F5620370454",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-09-14",
+   "mandante": "Equador",
+   "placar": "2-0",
+   "visitante": "Felipeia",
+   "code": "297CB67812C02AB369BBEBC9A6B35F68",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-09-21",
+   "mandante": "Botafogo",
+   "placar": "6-2",
+   "visitante": "Auto Esporte",
+   "code": "00D04CC1C6A5936E6D6782C815D24C8F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-09-28",
+   "mandante": "Ipiranga",
+   "placar": "4-1",
+   "visitante": "União",
+   "code": "19FF6D8909E153DA97FD644DD0232B56",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-10-05",
+   "mandante": "Central Elétrica",
+   "placar": "5-3",
+   "visitante": "Vasco da Gama",
+   "code": "986793BDB12DF04B71A3F62E17C9243A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-10-19",
+   "mandante": "Felipeia",
+   "placar": "4-1",
+   "visitante": "Palmeiras",
+   "code": "1067B95CBF4FC1DAB7D20575CA1D1CD2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-10-26",
+   "mandante": "Botafogo",
+   "placar": "1-4",
+   "visitante": "Equador",
+   "code": "E03AEF08FED850AB14D2AEAD45F04502",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-11-09",
+   "mandante": "União",
+   "placar": "0-2",
+   "visitante": "Central Elétrica",
+   "code": "7E8D115E100B93DCE99BA207A32B1A07",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-11-22",
+   "mandante": "Vasco da Gama",
+   "placar": "-",
+   "visitante": "Felipeia",
+   "code": "D4B35A5CE880AF0E86F4430ED62434C0",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-11-23",
+   "mandante": "Equador",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "9B2C8892F76A4B250A67C9BC05E2D89B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-11-30",
+   "mandante": "Vasco da Gama",
+   "placar": "-",
+   "visitante": "Auto Esporte",
+   "code": "F54629A48452E334A65BFFD3BE04D0D8",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-12-07",
+   "mandante": "Ipiranga",
+   "placar": "-",
+   "visitante": "Auto Esporte",
+   "code": "B8FA2698EC8C5E653B5AC17B2577025B",
+   "nota": "[Dúvida] [Jogo terminou empatado, Ipiranga conquisotu o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-12-07",
+   "mandante": "Felipeia",
+   "placar": "-",
+   "visitante": "Ipiranga",
+   "code": "C3E785565E888C6005823AF7EA0BC595",
+   "nota": "[Cancelado] [Em 11 de dezembro, noticiou-se que Auto Esporte, Botafogo, Central, Equador e Ipiranga se classificaram para o segundo turno. Não houveram mais jogos pelo primeiro turno.]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-12-14",
+   "mandante": "Botafogo",
+   "placar": "-",
+   "visitante": "Central Elétrica",
+   "code": "DA1EABC2EACFDF9A5DFB4194B41A2109",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-12-21",
+   "mandante": "União",
+   "placar": "-",
+   "visitante": "Palmeiras",
+   "code": "50A08662363CD4DFE09E4EF84CB9F876",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1947-12-28",
+   "mandante": "Vasco da Gama",
+   "placar": "-",
+   "visitante": "Ipiranga",
+   "code": "FBCAC64D8332E0555E9C7FE991825937",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-01-04",
+   "mandante": "Central Elétrica",
+   "placar": "-",
+   "visitante": "Equador",
+   "code": "89D6FFB58EC316C018F8F5120F3B44A7",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-01-11",
+   "mandante": "Auto Esporte",
+   "placar": "-",
+   "visitante": "Felipeia",
+   "code": "65A0A63A5B32808F4FFE8FAEE034B9BF",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-01-18",
+   "mandante": "Botafogo",
+   "placar": "-",
+   "visitante": "União",
+   "code": "08F7CB24B00E809B1C7D83EFA3C7EE5B",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-01-25",
+   "mandante": "Equador",
+   "placar": "-",
+   "visitante": "Palmeiras",
+   "code": "08912A32CF2B30ECC705633D68C34650",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Botafogo",
+   "placar": "-",
+   "visitante": "Palmeiras",
+   "code": "B6271231B8130C7DDA49A63BF99621E3",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-01-18",
+   "mandante": "Central Elétrica",
+   "placar": "1-5",
+   "visitante": "Equador",
+   "code": "F1CBC4DC501F2EA3CD8257697EE88C6F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-01-25",
+   "mandante": "Ipiranga",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "47C95BC0384FF00717A82B6B479A5DF7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-02-01",
+   "mandante": "Auto Esporte",
+   "placar": "-",
+   "visitante": "Central Elétrica",
+   "code": "C88E1372D9437382C67266AB8F9FFE66",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-02-15",
+   "mandante": "Botafogo",
+   "placar": "-",
+   "visitante": "Auto Esporte",
+   "code": "470EC1B4D236E78A26342247FE37A6AC",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-02-22",
+   "mandante": "Central Elétrica",
+   "placar": "1-4",
+   "visitante": "Ipiranga",
+   "code": "2A03518F155B6FA3C5BA63A5AD68252E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-02-22",
+   "mandante": "Auto Esporte",
+   "placar": "-",
+   "visitante": "Equador",
+   "code": "2F08257662FF3626EF2DA23CBA14AC72",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-02-29",
+   "mandante": "Ipiranga",
+   "placar": "-",
+   "visitante": "Auto Esporte",
+   "code": "8D3BF2F9A1E607DE2EBEB19F4510C148",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-02-29",
+   "mandante": "Botafogo",
+   "placar": "-",
+   "visitante": "Central Elétrica",
+   "code": "ECF8B453DBF2E6A33426BF703B35A805",
+   "nota": "[Dúvida] [Botafogo venceu]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-03-07",
+   "mandante": "Equador",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "8996D45DCE9384F5A4FAA54B18572999",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-03-14",
+   "mandante": "Equador",
+   "placar": "1-0",
+   "visitante": "Ipiranga",
+   "code": "5F79EEEF57D719356DA4DE46A682860C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1948-03-21",
+   "mandante": "Equador",
+   "placar": "3-4",
+   "visitante": "Botafogo",
+   "code": "D09AD61D951BB1B580500B5FEAD8186C",
+   "nota": "[Botafogo conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1948-04-04",
+   "mandante": "Botafogo",
+   "placar": "8-1",
+   "visitante": "Ipiranga",
+   "code": "2934D796665EECBEBE422F7DE0CAF901",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1948-04-11",
+   "mandante": "Ipiranga",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "F299854639E199B1030BF06E258370D5",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Final",
+   "data": "1948-04-25",
+   "mandante": "Ipiranga",
+   "placar": "1-5",
+   "visitante": "Botafogo",
+   "code": "E01A58E49B81B06EFB1FCE3B8D31F0D5",
+   "nota": "[Botafogo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=6F69352CD0FFAF07D0F90F3D49CB3F5A&lang=pt-br",
+ "campeao": "Botafogo"
+}

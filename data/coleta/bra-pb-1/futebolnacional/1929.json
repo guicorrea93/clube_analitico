@@ -1,0 +1,237 @@
+{
+ "jogos_registrados": "25",
+ "jogos_com_resultado": "24",
+ "gols": "86",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Julio Bovi Diogo, Vítor Dias",
+ "jogos": [
+  {
+   "fase": "Fase Única",
+   "data": "1929-04-07",
+   "mandante": "Pytaguares",
+   "placar": "4-0",
+   "visitante": "Tibiry",
+   "code": "4520E3087B96CA4A070CB004FC08C8DF",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-04-14",
+   "mandante": "Palmeiras",
+   "placar": "4-0",
+   "visitante": "Vasco da Gama",
+   "code": "C124502BFC075DB26025F70108055061",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-04-21",
+   "mandante": "Cabo Branco",
+   "placar": "4-0",
+   "visitante": "Vasco da Gama",
+   "code": "B8570FB448F50A8678FF598E330429BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-04-28",
+   "mandante": "Vasco da Gama",
+   "placar": "4-2",
+   "visitante": "Pytaguares",
+   "code": "96E96975FFC4F2A74827BD69E47B403F",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-05-01",
+   "mandante": "Tibiry",
+   "placar": "1-1",
+   "visitante": "Pytaguares",
+   "code": "B12C1A8A4450CCA3E511338884B70448",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-05-05",
+   "mandante": "Palmeiras",
+   "placar": "1-1",
+   "visitante": "Cabo Branco",
+   "code": "2B309CE09E8A3D05AFE5641336AA225B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-05-12",
+   "mandante": "Palmeiras",
+   "placar": "2-0",
+   "visitante": "Pytaguares",
+   "code": "C07F59F4A9E27421AA69B5753DDC01BB",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-05-19",
+   "mandante": "Cabo Branco",
+   "placar": "8-0",
+   "visitante": "Vasco da Gama",
+   "code": "6296FFAB693327F56FD3191AE4A5AE63",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-05-26",
+   "mandante": "Palmeiras",
+   "placar": "5-0",
+   "visitante": "Tibiry",
+   "code": "33F880F766E6EAF5917C1B7F0B9D9B33",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-06-02",
+   "mandante": "Pytaguares",
+   "placar": "1-2",
+   "visitante": "Cabo Branco",
+   "code": "09C9328AEBF41772F7D6D87F63F00298",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-06-09",
+   "mandante": "Tibiry",
+   "placar": "1-1",
+   "visitante": "Vasco da Gama",
+   "code": "1EAAAB11DE4B31A52B56FF48A57711FE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-06-16",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Vasco da Gama",
+   "code": "B213D3BADFD483F71E0CCA7F7C55FCFE",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-06-24",
+   "mandante": "Pytaguares",
+   "placar": "1-1",
+   "visitante": "Palmeiras",
+   "code": "D44BBB6733B9D6885CB2A9854F96A856",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-06-30",
+   "mandante": "Cabo Branco",
+   "placar": "6-0",
+   "visitante": "Tibiry",
+   "code": "2FFC8D7214FC54EED6F46648C096EC8B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-07",
+   "mandante": "Cabo Branco",
+   "placar": "2-2",
+   "visitante": "Vasco da Gama",
+   "code": "58F7DA000F0C586EF37C6BFE9F01FB18",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-14",
+   "mandante": "Pytaguares",
+   "placar": "2-2",
+   "visitante": "Vasco da Gama",
+   "code": "EC47931CCDB8E6F4C17FE8AA5AD490D4",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-21",
+   "mandante": "Vasco da Gama",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "code": "8BC3AE4FEE1E66414F7A474224DFBC96",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-21",
+   "mandante": "Vasco da Gama",
+   "placar": "0-WO",
+   "visitante": "Cabo Branco",
+   "code": "35FBB8717335CC8AA786330D75D520F0",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-21",
+   "mandante": "Vasco da Gama",
+   "placar": "0-WO",
+   "visitante": "Palmeiras",
+   "code": "68DC0F607D2036D51E055A0C0050C9F5",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-21",
+   "mandante": "Vasco da Gama",
+   "placar": "WO-0",
+   "visitante": "Palmeiras",
+   "code": "E71B454F05E571FDE6B89C3FC2BA319B",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-07-28",
+   "mandante": "Cabo Branco",
+   "placar": "4-0",
+   "visitante": "Vasco da Gama",
+   "code": "3287B80087581272127D60A36238F798",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-08-04",
+   "mandante": "Pytaguares",
+   "placar": "2-2",
+   "visitante": "Vasco da Gama",
+   "code": "F55CCB3AAC8C083CC5CC2022DA1708B9",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-08-11",
+   "mandante": "Palmeiras",
+   "placar": "5-1",
+   "visitante": "Pytaguares",
+   "code": "8DBF3790AC83E957AD7592E0B1D0B6D1",
+   "nota": ""
+  },
+  {
+   "fase": "Fase Única",
+   "data": "1929-08-18",
+   "mandante": "Cabo Branco",
+   "placar": "5-0",
+   "visitante": "Palmeiras",
+   "code": "9B8C6E7090DE368F2BA165723497D291",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____ - 2º Turno",
+   "data": null,
+   "mandante": "Cabo Branco",
+   "placar": "-",
+   "visitante": "Pytaguares",
+   "code": "51251056EC7D7FFCB08ABC62B4BAD139",
+   "nota": "[Dúvida]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A37F5CC609B43B257A3E79DA8CF7CEC6&lang=pt-br",
+ "campeao": "Cabo Branco"
+}

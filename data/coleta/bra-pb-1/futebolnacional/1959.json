@@ -1,0 +1,489 @@
+{
+ "jogos_registrados": "53",
+ "jogos_com_resultado": "53",
+ "gols": "175",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vitor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1959-06-06",
+   "mandante": "Auto Esporte",
+   "placar": "7-2",
+   "visitante": "Comerciários",
+   "code": "0300E793D21CE1C6CC351F2F00F59EAE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-06-07",
+   "mandante": "Red Cross",
+   "placar": "1-1",
+   "visitante": "Íbis",
+   "code": "CC03FFF5089E69BFB451469EB59A5C8E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-06-13",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "Oitizeiro",
+   "code": "18303ED240E7541538237505A9C03474",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-06-27",
+   "mandante": "Estrela do Mar",
+   "placar": "2-1",
+   "visitante": "Red Cross",
+   "code": "FBB5185428155ECFC30993B08817F455",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-06-28",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Santos",
+   "code": "4580B1094E4C919961064EA808CCF6F1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-04",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Íbis",
+   "code": "D60C64DBF5CAE34A39507D1CECED6E7F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-05",
+   "mandante": "Comerciários",
+   "placar": "2-2",
+   "visitante": "Oitizeiro",
+   "code": "970FD6AFAFB410BDBB96ED35B15D4B50",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-11",
+   "mandante": "Santos",
+   "placar": "2-1",
+   "visitante": "Red Cross",
+   "code": "48E8E201C5DCB730359F5F947D61126D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-12",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Estrela do Mar",
+   "code": "DA37F54735C6AB8FEE170A74546A3509",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-18",
+   "mandante": "Estrela do Mar",
+   "placar": "3-0",
+   "visitante": "Comerciários",
+   "code": "559A4502B4ABC884FBDCEFE5FCEC70A7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-25",
+   "mandante": "Comerciários",
+   "placar": "3-1",
+   "visitante": "Red Cross",
+   "code": "01283F6FED468EB5AB4DCEC6F1BE3BF3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-07-26",
+   "mandante": "Botafogo",
+   "placar": "1-4",
+   "visitante": "Auto Esporte",
+   "code": "DA08E6C544B8614B40AA1A5DBC1B2510",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-01",
+   "mandante": "Íbis",
+   "placar": "0-2",
+   "visitante": "Estrela do Mar",
+   "code": "EA213706B10A0729DF44C5310A2F0734",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-08",
+   "mandante": "Comerciários",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "145B7DF2950A7FB703B4211C0B938EBE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-09",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Estrela do Mar",
+   "code": "3C6C96A54D2E01697FF36D86444A1818",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-15",
+   "mandante": "Oitizeiro",
+   "placar": "0-3",
+   "visitante": "Auto Esporte",
+   "code": "A5E72C71D2C1B866E8D0A6AC105DA536",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-16",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Comerciários",
+   "code": "03133844098EDA4F416747C3A8E4452A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-22",
+   "mandante": "Oitizeiro",
+   "placar": "0-3",
+   "visitante": "Botafogo",
+   "code": "DD47C522CEA19F5D22781F3E3CF8D606",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-29",
+   "mandante": "Red Cross",
+   "placar": "0-3",
+   "visitante": "Botafogo",
+   "code": "EEA876E6F48D14AE4FE8DFEDD219023A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-08-30",
+   "mandante": "Estrela do Mar",
+   "placar": "4-1",
+   "visitante": "Oitizeiro",
+   "code": "130AFE03A6B6FAA18FB506BE9B7C1882",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-09-05",
+   "mandante": "Íbis",
+   "placar": "3-2",
+   "visitante": "Oitizeiro",
+   "code": "94B2DB4814104B2CA7433A664270591E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-10-11",
+   "mandante": "Oitizeiro",
+   "placar": "0-1",
+   "visitante": "Red Cross",
+   "code": "3B5AB6933B248A8E62719E817EE4B814",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-11-08",
+   "mandante": "Santos",
+   "placar": "2-1",
+   "visitante": "Íbis",
+   "code": "56BFF84898C5275753496E1425AA7090",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-12-13",
+   "mandante": "Red Cross",
+   "placar": "2-3",
+   "visitante": "Auto Esporte",
+   "code": "B3EF588DB3BA156196CCFA2890954BCC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-12-20",
+   "mandante": "Estrela do Mar",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "87413AB284286155D0FDC462E3CD4573",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1959-12-27",
+   "mandante": "Santos",
+   "placar": "1-2",
+   "visitante": "Auto Esporte",
+   "code": "773FBAE089F76BE6C714106B68CCCF04",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-01-03",
+   "mandante": "Íbis",
+   "placar": "2-1",
+   "visitante": "Comerciários",
+   "code": "6AA22228ECF1B208FAC6D0EFBD93B272",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1960-10-10",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Íbis",
+   "code": "303CA75DB0C08DFFD272DD3EF9F1A9CB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1960-01-17",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Estrela do Mar",
+   "code": "6962DF19751E8E50FA872441D2DB4D55",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-02-20",
+   "mandante": "Íbis",
+   "placar": "0-5",
+   "visitante": "Auto Esporte",
+   "code": "162D6543A1F3C1F96B9160BE8E7C3ABD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-02-21",
+   "mandante": "Red Cross",
+   "placar": "2-4",
+   "visitante": "Santos",
+   "code": "4B7009D774AE27904E7970FD4F0DC4B0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-05",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "Red Cross",
+   "code": "0BADA4FF0A3BC5B152F6FB0D86600539",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-06",
+   "mandante": "Comerciários",
+   "placar": "2-1",
+   "visitante": "Estrela do Mar",
+   "code": "CF1C69DAA0DB4AE22B573813A5091A13",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-12",
+   "mandante": "Comerciários",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "code": "EAC539674CEE245602FC2E7E05832811",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-13",
+   "mandante": "Santos",
+   "placar": "2-0",
+   "visitante": "Estrela do Mar",
+   "code": "C75C96256F728449EB900DDC3CFCA497",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-19",
+   "mandante": "Red Cross",
+   "placar": "0-2",
+   "visitante": "Estrela do Mar",
+   "code": "61080D865C6443F432237CBC8355B2A9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-20",
+   "mandante": "Íbis",
+   "placar": "2-4",
+   "visitante": "Botafogo",
+   "code": "B88256B08DA37E3CF5C76471F4A67C54",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-26",
+   "mandante": "Santos",
+   "placar": "4-0",
+   "visitante": "Comerciários",
+   "code": "1FD522C9A86C8E4AD4E92E135472393A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-03-27",
+   "mandante": "Estrela do Mar",
+   "placar": "0-3",
+   "visitante": "Auto Esporte",
+   "code": "BF5A10525D28EE8C745DC8CA2B77706B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-02",
+   "mandante": "Íbis",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "975A680FF77DE4A56B02B7AA71CD762E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-03",
+   "mandante": "Red Cross",
+   "placar": "2-2",
+   "visitante": "Comerciários",
+   "code": "59667FF85EEF8FB6A83DE88FFB3A9EDE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-09",
+   "mandante": "Comerciários",
+   "placar": "1-3",
+   "visitante": "Auto Esporte",
+   "code": "302205AA3393D60D94CCD569337F25C3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-10",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "D779FC72C5C14E5A783CE4D18872B6E7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-16",
+   "mandante": "Íbis",
+   "placar": "3-0",
+   "visitante": "Red Cross",
+   "code": "14D86A0A5AF6499611A915506139C97E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-17",
+   "mandante": "Auto Esporte",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "FC9C1290499DEC5A9008859AA001A4E8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-21",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Red Cross",
+   "code": "01ED5BF5C2A1F9B9555770FCF5675C98",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-23",
+   "mandante": "Comerciários",
+   "placar": "5-1",
+   "visitante": "Íbis",
+   "code": "ACF6117B8E76519F1825348F634A69BE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-24",
+   "mandante": "Estrela do Mar",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "E62E6CCF51BF592B474C85543E96E66F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-04-30",
+   "mandante": "Estrela do Mar",
+   "placar": "2-1",
+   "visitante": "Íbis",
+   "code": "10F766A0DB5BE699B4FCCD3944D811ED",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1960-05-01",
+   "mandante": "Auto Esporte",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "589186B46DCBAB4784BFCAA3C4231F67",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1960-05-08",
+   "mandante": "Estrela do Mar",
+   "placar": "3-5",
+   "visitante": "Auto Esporte",
+   "code": "8F2FF371826B8ABB39D88D76A6CD13F3",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1960-05-15",
+   "mandante": "Auto Esporte",
+   "placar": "1-1",
+   "visitante": "Estrela do Mar",
+   "code": "9CE1DCA58FA604AFDBF8B8588327FB56",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1960-05-22",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Estrela do Mar",
+   "code": "0EF9DA5CE40180D3B5193ABA589CE2E2",
+   "nota": "[Pro 0-1]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=1120F42F15923C0D10AD3851A3D48283&lang=pt-br",
+ "campeao": "Estrela do Mar"
+}

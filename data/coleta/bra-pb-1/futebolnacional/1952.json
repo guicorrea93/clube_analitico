@@ -1,0 +1,201 @@
+{
+ "jogos_registrados": "21",
+ "jogos_com_resultado": "19",
+ "gols": "73",
+ "completude": "56.98",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vítor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1952-06-15",
+   "mandante": "Auto Esporte",
+   "placar": "4-0",
+   "visitante": "Paulistano",
+   "code": "1B6F0C9DCAA2F6770D6E903837CA2883",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-06-22",
+   "mandante": "Red Cross",
+   "placar": "1-0",
+   "visitante": "Rio Tinto",
+   "code": "BFF2AF59754B05111F49555112259C2D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-06-29",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Guarabira",
+   "code": "818F8E4AA930952906D4B2BA59699C22",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-07-06",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Rio Tinto",
+   "code": "EB438EB15B940E55603D4ABA75BE87CD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-07-13",
+   "mandante": "Red Cross",
+   "placar": "0-3",
+   "visitante": "Guarabira",
+   "code": "1F36F6F681BC59074AF4BCDFD045462F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-07-20",
+   "mandante": "Paulistano",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "C75A37B33C626A2C03726686B08ABCDF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-07-27",
+   "mandante": "Auto Esporte",
+   "placar": "7-0",
+   "visitante": "Guarabira",
+   "code": "9125D67A5D6149A9F04D05A6A4738FE7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-08-10",
+   "mandante": "Red Cross",
+   "placar": "1-0",
+   "visitante": "Paulistano",
+   "code": "376DF2210CE4966D67F49804A8B1CC14",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-08-17",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "FD86926BCF3B707C39B73173D2D62814",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-08-24",
+   "mandante": "Guarabira",
+   "placar": "4-3",
+   "visitante": "Rio Tinto",
+   "code": "ED81BBE4F6B1E31DD31388293FCA8AB9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-08-31",
+   "mandante": "Red Cross",
+   "placar": "0-2",
+   "visitante": "Auto Esporte",
+   "code": "71384C225A44B668200E80B2F6CE70EB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-09-14",
+   "mandante": "Paulistano",
+   "placar": "5-0",
+   "visitante": "Guarabira",
+   "code": "16E1DC5C3319BFA13D3A9B091A9D0ABA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-09-14",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Red Cross",
+   "code": "71D5CD7453522C99E56830348AA4B6B3",
+   "nota": "[Botafogo conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-09-21",
+   "mandante": "Rio Tinto",
+   "placar": "4-2",
+   "visitante": "Paulistano",
+   "code": "0E1199009EF771BDD2C5A93DFBA915FD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1952-09-28",
+   "mandante": "Botafogo",
+   "placar": "-",
+   "visitante": "Rio Tinto",
+   "code": "6045B6CA7E1D368E79B1FE6306148A07",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1953-02-01",
+   "mandante": "Red Cross",
+   "placar": "3-1",
+   "visitante": "Rio Tinto",
+   "code": "EC89A78677C8F4541BF85B96B035BD33",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1953-02-22",
+   "mandante": "Auto Esporte",
+   "placar": "5-2",
+   "visitante": "Guarabira",
+   "code": "32D3B7FF365E379E3F82B3D4A1C21EB1",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2º Turno - Semifinal",
+   "data": "1953-03-01",
+   "mandante": "Auto Esporte",
+   "placar": "6-3",
+   "visitante": "Guarabira",
+   "code": "B69C2516DD2B8057609495FEDCFC4282",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Final",
+   "data": "1953-03-22",
+   "mandante": "Auto Esporte",
+   "placar": "1-3",
+   "visitante": "Red Cross",
+   "code": "A0B37E2803B60A0F5A2D5DDF51C875FF",
+   "nota": "[Red Cross conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1953-04-02",
+   "mandante": "Red Cross",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "4A74C7C4CB109FACD4034AADB39E5C9F",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1953-04-25",
+   "mandante": "Botafogo",
+   "placar": "5-1",
+   "visitante": "Red Cross",
+   "code": "031F611EDF0C0DFBB3DC77789567707D",
+   "nota": "[Pro 0-1] [Red Cross campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B39181D6D1DEBA634982DD4780A3E8BE&lang=pt-br",
+ "campeao": "Red Cross"
+}

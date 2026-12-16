@@ -1,0 +1,210 @@
+{
+ "jogos_registrados": "22",
+ "jogos_com_resultado": "21",
+ "gols": "105",
+ "completude": "55.59",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vitor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1945-04-22",
+   "mandante": "União",
+   "placar": "2-2",
+   "visitante": "Vasco da Gama",
+   "code": "69606CCFDBF5E27140633DAC3C253AFB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-04-29",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Palmeiras",
+   "code": "90E98D150523558CFBE259997D36439E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-06",
+   "mandante": "Felipeia",
+   "placar": "4-2",
+   "visitante": "União",
+   "code": "DEE9218C1CBC67C8D293EE1A72F588C8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-13",
+   "mandante": "Palmeiras",
+   "placar": "2-1",
+   "visitante": "Vasco da Gama",
+   "code": "C6F1BD063C680467E0468957C9B9630B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-20",
+   "mandante": "Felipeia",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "code": "D65797AF666FB83B2B0FB5646AB405A8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-05-27",
+   "mandante": "União",
+   "placar": "3-3",
+   "visitante": "Palmeiras",
+   "code": "14529AC766D15F320AF24BFC3C89CFC8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-03",
+   "mandante": "Vasco da Gama",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "19D6BA79870F6D233FB1EA5655069736",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-10",
+   "mandante": "Palmeiras",
+   "placar": "1-4",
+   "visitante": "Felipeia",
+   "code": "8AFAFC3B461AC583BA20793A6BE61A23",
+   "nota": "[Felipeia conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-17",
+   "mandante": "Botafogo",
+   "placar": "4-1",
+   "visitante": "União",
+   "code": "614151FB8CA6293B5ADC1EBD9ED0E498",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1945-06-24",
+   "mandante": "Vasco da Gama",
+   "placar": "1-6",
+   "visitante": "Felipeia",
+   "code": "B214315ECC68368A17B466369270711E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-07-08",
+   "mandante": "Vasco da Gama",
+   "placar": "1-5",
+   "visitante": "União",
+   "code": "2905BA84CFB59C74C06AAFC560CF5F4E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-07-15",
+   "mandante": "Palmeiras",
+   "placar": "3-3",
+   "visitante": "Botafogo",
+   "code": "AA05F05963D892C3FD5E0464B3FECA6B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-07-22",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Felipeia",
+   "code": "6E67E0E66406871CBE00FE6298AAC70A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-07-29",
+   "mandante": "Vasco da Gama",
+   "placar": "0-12",
+   "visitante": "Palmeiras",
+   "code": "30F76E120AD315D8A293E3D46E87C015",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-08-12",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Felipeia",
+   "code": "E8E2FDEA0CE2D24A0593533EBBBCF64A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-08-19",
+   "mandante": "Palmeiras",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "45B811D45476A48DE80372788A0A20E8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-08-26",
+   "mandante": "Botafogo",
+   "placar": "8-0",
+   "visitante": "Vasco da Gama",
+   "code": "FB8A0289625AEB432A556FF10222F5F8",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-02",
+   "mandante": "Felipeia",
+   "placar": "-",
+   "visitante": "Palmeiras",
+   "code": "EC58B2BAB38534009C1553E12C9BEF5D",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-09",
+   "mandante": "União",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "F4288E6F2C8E856840F600821238DC24",
+   "nota": "[Botafogo conquistou o 2º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1945-09-16",
+   "mandante": "Felipeia",
+   "placar": "4-1",
+   "visitante": "Vasco da Gama",
+   "code": "766C71E317F6341D0F211CC53A914170",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1945-09-30",
+   "mandante": "Felipeia",
+   "placar": "1-3",
+   "visitante": "Botafogo",
+   "code": "74C8D8C4D0C91A8569599577B6186BBC",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1945-10-07",
+   "mandante": "Botafogo",
+   "placar": "5-1",
+   "visitante": "Felipeia",
+   "code": "C0C0AED79709DD127DBE793AD5D26A5E",
+   "nota": "[Botafogo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=58ACDAA65A49C7173C4195182C851B10&lang=pt-br",
+ "campeao": "Botafogo"
+}

@@ -14,7 +14,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Carioca | 129 (1906–2026) | 14074 | 3399 | 0 | 84 | 230 / 116 | sim (129 edições, 14074 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11518 | 24324 | 0 | 96 | 285 / 196 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12869 | 4187 | 0 | 119 | 199 / 127 | sim (107 edições, 12869 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
-| Campeonato Paranaense | 113 (1915–2026) | 14505 | 2484 | 0 | 144 | 208 / 203 | sim (113 edições, 14504 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
+| Campeonato Paranaense | 113 (1915–2026) | 14505 | 2484 | 0 | 144 | 208 / 203 | sim (113 edições, 14505 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
 | Campeonato Cearense | 112 (1915–2026) | 8596 | 2879 | 0 | 57 | 182 / 94 | sim (112 edições, 8596 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
 | Campeonato Goiano | 83 (1944–2026) | 8745 | 2965 | 0 | 63 | 176 / 96 | sim (83 edições, 8745 jogos) | 5 | [bra-go-1](bra-go-1.md) |
 | Campeonato Catarinense | 102 (1924–2026) | 10324 | 4177 | 0 | 125 | 116 / 80 | sim (102 edições, 10324 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
@@ -25,6 +25,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Mato-Grossense | 88 (1936–2026) | 4019 | 2288 | 0 | 71 | 187 / 74 | sim (88 edições, 4019 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2787 | 0 | 47 | 177 / 66 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
 | Campeonato Potiguar | 107 (1919–2026) | 5725 | 2443 | 0 | 51 | 229 / 131 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
+| Campeonato Paraibano | 104 (1919–2026) | 7779 | 2599 | 0 | 76 | 278 / 142 | não | 5 | [bra-pb-1](bra-pb-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 
@@ -122,6 +123,11 @@ Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 19
 - **bra-rn-1:** Identidade: o Centro Esportivo Natalense é o Atlético Potiguar; três Potiguar (Mossoró, Parnamirim e o Potyguar Seridoense, de Currais Novos); o Santa Cruz de Natal até 1966 e o Força e Luz de 1932-1941 são clubes à parte (as fichas do ogol são de 1965 e 1966); o CAP de 2000-2004 é o Atlético Piranhas. A revisar: o Natal Sport Club (1927) e o Sport Club Natal (1928-1936), separados sem fonte que os junte.
 - **bra-rn-1:** Base do ogol: 2015, 2016, 2018-2023 (páginas da RSSSF incompletas; 2019 é a cópia de um site) e 2025 (sem página). O ogol tem jogos de 2001 em diante.
 - **bra-rn-1:** Tabelas divergentes a explicar (131, contra 229 que batem; mais em 1981, 1987, 1988 e 1994). 45 casos de clube com 2 jogos no mesmo dia. Autores dos gols: 15%. Cartões: só jogo a jogo, pela ficha do ogol.
+- **bra-pb-1:** Escopo de 16/12/2026: 1919 a 2026, 104 edições (fora 1908-1918, não oficiais; 1922, o Torneio Centenário, decisão do Guilherme; 1930, abandonado; 1951, não realizado; 1985, não concluído; e 2027). 6 edições sem jogos (1920, 1921, 1924-1927), só com campeão (importar.PODIO_SEM_JOGOS). 1975: título dividido entre Treze, Campinense e Botafogo, sem vice. 1929 pelo Futebol Nacional (D-60; sem página da RSSSF).
+- **bra-pb-1:** Vice por duas das três fontes (Wikipédia, Futebol Nacional e a classificação da página da RSSSF): VICE_PELA_WIKI, VICE_PELA_TABELA e VICES_MANUAIS. 2001 sem vice (o Treze ganhou os dois turnos; sem acordo entre as fontes).
+- **bra-pb-1:** Identidade: os América, Santa Cruz e Internacional de João Pessoa dos anos 1920-1930 são clubes à parte dos de mesmo nome do ogol (Caaporã, 1944; Santa Rita, 1939 e 1959); dois Nacionais (Patos e Cabedelo) e dois Atléticos (Cajazeiras e Sousa); o Botafogo de Cajazeiras (1974) e o América de Esperança (1975-1979) à parte.
+- **bra-pb-1:** A revisar: 1929 (Futebol Nacional): Vasco x Palmeiras de 21/07 com um 2-2 e dois W.O., um para cada lado; 1986: as datas da página se repetem entre os turnos (sem 2ª fonte); 1933 e 1937: os W.O. depois do abandono de clubes, todos num dia só. 33 casos de clube com 2 jogos no mesmo dia; 18 jogos sem data.
+- **bra-pb-1:** Tabelas divergentes a explicar (142, contra 278 que batem; mais em 1982, 1983, 1988 e 1994). Autores dos gols: 11%. O ogol tem jogos de 2001 em diante. Cartões: só jogo a jogo, pela ficha do ogol.
 
 ## Próximas competições
 

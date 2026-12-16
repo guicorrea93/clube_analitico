@@ -1,0 +1,318 @@
+{
+ "jogos_registrados": "34",
+ "jogos_com_resultado": "25",
+ "gols": "98",
+ "completude": "59.15",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vitor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1948-06-27",
+   "mandante": "Ipiranga",
+   "placar": "3-4",
+   "visitante": "Central Elétrica",
+   "code": "11CE6F6910E22F635DEED856E4F4461A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-07-04",
+   "mandante": "Auto Esporte",
+   "placar": "1-6",
+   "visitante": "Botafogo",
+   "code": "A6B89773DE9E2B3E6EAD4A38FEFD6EA5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-07-11",
+   "mandante": "Equador",
+   "placar": "2-1",
+   "visitante": "19 de Março",
+   "code": "7536AF05BC0EFBDF60DBB2DCFD0931B9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-07-18",
+   "mandante": "Botafogo",
+   "placar": "1-2",
+   "visitante": "Ipiranga",
+   "code": "A48AE20C1D8D0B322AAD6C10A8FE66F6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-07-25",
+   "mandante": "Central Elétrica",
+   "placar": "4-3",
+   "visitante": "Equador",
+   "code": "48EC82086AE779782EED13CC27934166",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-08-01",
+   "mandante": "19 de Março",
+   "placar": "0-6",
+   "visitante": "Auto Esporte",
+   "code": "8AF48F4A49703300ECBDFD00EB77FDEB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-08-08",
+   "mandante": "Ipiranga",
+   "placar": "2-1",
+   "visitante": "Equador",
+   "code": "090290B8DE49DD7ABFDBF0B4B91E72DB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-08-15",
+   "mandante": "Botafogo",
+   "placar": "6-0",
+   "visitante": "19 de Março",
+   "code": "648DEC381934EEB2B44B3D0E55AF6DA7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-08-22",
+   "mandante": "Auto Esporte",
+   "placar": "3-0",
+   "visitante": "Central Elétrica",
+   "code": "2FDEC7819352A40E54DD4CB9F09B224D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-08-29",
+   "mandante": "Ipiranga",
+   "placar": "2-3",
+   "visitante": "19 de Março",
+   "code": "DBC624447008207C37A9E4E4393DDA4B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-09-05",
+   "mandante": "Equador",
+   "placar": "0-4",
+   "visitante": "Auto Esporte",
+   "code": "5456545BD539137D085EF5E2990043BE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-09-12",
+   "mandante": "Central Elétrica",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "508E1C50962D3A9BB9D5571F1B4AD150",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-09-19",
+   "mandante": "Auto Esporte",
+   "placar": "0-0",
+   "visitante": "Ipiranga",
+   "code": "E4621A6339DFE01557BBDB24B327716A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-10-03",
+   "mandante": "19 de Março",
+   "placar": "1-1",
+   "visitante": "Central Elétrica",
+   "code": "C00095073AB96BC3F841D43A3757BAA4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1948-10-10",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Equador",
+   "code": "C6809F23AAD1CFC000399DDC2070A25D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1948-10-17",
+   "mandante": "Auto Esporte",
+   "placar": "4-0",
+   "visitante": "Botafogo",
+   "code": "97813C3688480D680349896B12180E61",
+   "nota": "[Auto Esporte conquistou o 1º Turno]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-11-07",
+   "mandante": "Central Elétrica",
+   "placar": "2-1",
+   "visitante": "Ipiranga",
+   "code": "A23D7BBCB3A508F55B1EA0575AD1752C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-11-21",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "AC767C1221DD59C69BF09F236ECDF59E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-11-28",
+   "mandante": "19 de Março",
+   "placar": "2-1",
+   "visitante": "Equador",
+   "code": "64B0DF91A6A0C926C98C7B4B14F052CA",
+   "nota": "[Cancelado] [Equador desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-12-12",
+   "mandante": "Ipiranga",
+   "placar": "2-4",
+   "visitante": "Botafogo",
+   "code": "833B1A087C85F9A13B4A41D6949C3C8C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-12-19",
+   "mandante": "Equador",
+   "placar": "-",
+   "visitante": "Central Elétrica",
+   "code": "F33FC3ED7718390AFA9946CD48B18D0C",
+   "nota": "[Cancelado] [Equador desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-12-26",
+   "mandante": "Auto Esporte",
+   "placar": "5-1",
+   "visitante": "19 de Março",
+   "code": "FC48C39F8F8C07101F0C52D023F41E3C",
+   "nota": "[Cancelado] [19 de Março desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-12-26",
+   "mandante": "19 de Março",
+   "placar": "-",
+   "visitante": "Botafogo",
+   "code": "470066A182927785BDA98AC4B200C153",
+   "nota": "[Cancelado] [19 de Março desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1948-12-26",
+   "mandante": "Equador",
+   "placar": "-",
+   "visitante": "Ipiranga",
+   "code": "72B071034DF900A8E1E94FCB90DAA57B",
+   "nota": "[Cancelado] [Equador desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-02",
+   "mandante": "19 de Março",
+   "placar": "-",
+   "visitante": "Ipiranga",
+   "code": "6A8A3A571A7724573560A20DF5DBD356",
+   "nota": "[Cancelado] [19 de Março desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-02",
+   "mandante": "Auto Esporte",
+   "placar": "-",
+   "visitante": "Equador",
+   "code": "5EC4FC7241B17130ED68C674C806A9E0",
+   "nota": "[Cancelado] [Equador desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-02",
+   "mandante": "Central Elétrica",
+   "placar": "1-6",
+   "visitante": "Auto Esporte",
+   "code": "15533A04E6C15D3594A770814F2F9A4C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-09",
+   "mandante": "Equador",
+   "placar": "-",
+   "visitante": "Botafogo",
+   "code": "97EE8F03B5F4D3FB42EBD806C890B2B3",
+   "nota": "[Cancelado] [Equador desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-09",
+   "mandante": "Central Elétrica",
+   "placar": "-",
+   "visitante": "19 de Março",
+   "code": "0FA0E9CCC926740EA4078DE55DD33B6A",
+   "nota": "[Cancelado] [19 de Março desistiu da competição]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-09",
+   "mandante": "Botafogo",
+   "placar": "5-2",
+   "visitante": "Central Elétrica",
+   "code": "049520C6BD0C6FD96951FD93A4DB0393",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1949-01-16",
+   "mandante": "Ipiranga",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "F9EADF6E146DBEA74A666FE0B6A4E701",
+   "nota": "[Botafogo conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1948-01-23",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "ADF914F8CD78E783549AA00F57AF4C16",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1948-01-30",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Auto Esporte",
+   "code": "E2D0785A21896D972551C78588607C01",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1948-02-06",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "07F28F3DA7C26CBB010D8E1FC2A7479F",
+   "nota": "[Botafogo campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=D6827437B84DEC6A8B737A081AD4F7FE&lang=pt-br",
+ "campeao": "Botafogo"
+}

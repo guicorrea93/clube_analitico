@@ -1,0 +1,534 @@
+{
+ "jogos_registrados": "58",
+ "jogos_com_resultado": "58",
+ "gols": null,
+ "completude": "59.03",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-19",
+   "mandante": "Auto Esporte",
+   "placar": "3-0",
+   "visitante": "Red Cross",
+   "code": "CD4829F8ECAC55B4E0C7D9F99C147D8A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-19",
+   "mandante": "CE Campinense",
+   "placar": "6-2",
+   "visitante": "União",
+   "code": "1913BE2411610B0FA78AC15B04C80AD8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-22",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "1B5177975377745EE45928048274126E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-24",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Treze",
+   "code": "91FAEA5511F3F33E7079496027DAC54F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-26",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "93AB718C6E9D82878134B3D909F54A7A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-26",
+   "mandante": "Red Cross",
+   "placar": "0-1",
+   "visitante": "CE Campinense",
+   "code": "B4813EFF9274CD174EC535837DE85D4B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-29",
+   "mandante": "Paulistano",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "0FD7378F7F39DA1E948B9E08E685BD6B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-08-30",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "União",
+   "code": "ACF452E010E3C4532B31931F38C71840",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-02",
+   "mandante": "Botafogo",
+   "placar": "1-3",
+   "visitante": "CE Campinense",
+   "code": "B9A042A4F5CECD8A4B9E23366B09349E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-02",
+   "mandante": "Treze",
+   "placar": "7-0",
+   "visitante": "Red Cross",
+   "code": "930BCF94F9D61D101AF8D66C88525250",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-09",
+   "mandante": "Paulistano",
+   "placar": "1-3",
+   "visitante": "Treze",
+   "code": "5B17488425B1E44DE21C1B165A922D52",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-09",
+   "mandante": "Santos",
+   "placar": "0-4",
+   "visitante": "União",
+   "code": "50DCF9C9CE7BDFF64D88BBCE107A7404",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-12",
+   "mandante": "Paulistano",
+   "placar": "2-3",
+   "visitante": "Auto Esporte",
+   "code": "CA697D3095B43D7C2578AA041DC368EB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-13",
+   "mandante": "Red Cross",
+   "placar": "2-9",
+   "visitante": "Botafogo",
+   "code": "BB8C71B641969EC463226684C307960D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-16",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "CE Campinense",
+   "code": "9E83010319D7158DE0898A634C404E55",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-16",
+   "mandante": "Paulistano",
+   "placar": "5-0",
+   "visitante": "Red Cross",
+   "code": "7F453728824F3136217C14621F4CBBAF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-20",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "87C7EEDE7B509C02356E719FF5155CBF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-23",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Santos",
+   "code": "74CFD6E6BFE557C1BF2651B6B8186883",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-23",
+   "mandante": "CE Campinense",
+   "placar": "4-1",
+   "visitante": "Paulistano",
+   "code": "1615B9CCCA454E4A514011229EF486B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-26",
+   "mandante": "Treze",
+   "placar": "3-2",
+   "visitante": "União",
+   "code": "D601A52F7F757080D6AFB1F3C6BAD5CC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-09-30",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "5DC34045045F410D005141D3603EC606",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-04",
+   "mandante": "Red Cross",
+   "placar": "1-2",
+   "visitante": "Santos",
+   "code": "BAE33FFDA554F605D9991B09B1DCE1B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-11",
+   "mandante": "União",
+   "placar": "4-1",
+   "visitante": "Paulistano",
+   "code": "7188AF5BFF52A95B8B3F829597E42CE8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-14",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "901ED8B68F5CF360F8B75D383B9D81DF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-18",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "8F935816625165051BAF2B7D09B331EB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-21",
+   "mandante": "CE Campinense",
+   "placar": "1-1",
+   "visitante": "Treze",
+   "code": "C549F6A0667A46BB7D6C99340EAAD965",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-10-21",
+   "mandante": "União",
+   "placar": "5-1",
+   "visitante": "Red Cross",
+   "code": "7B4032425C48F042C44F186B643BF10C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1962-12-02",
+   "mandante": "CE Campinense",
+   "placar": "3-0",
+   "visitante": "Auto Esporte",
+   "code": "113F5BE4F5B276066FF00D7EB5858DD3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-12-16",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Santos",
+   "code": "32131A128D4125BCD8E64F9FDBF7672C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1962-12-16",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "code": "9FB15701DB336EE3781810159E94A353",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-09",
+   "mandante": "Red Cross",
+   "placar": "1-4",
+   "visitante": "União",
+   "code": "CBC5FD9E8B2D894AF6AB4BB521E6D409",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-13",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "EBE4C39C2784ACD16508ED4B51F0C88E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-13",
+   "mandante": "Paulistano",
+   "placar": "1-2",
+   "visitante": "CE Campinense",
+   "code": "CE728D7D3FA55D661CB4D1303B7AD897",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-16",
+   "mandante": "Botafogo",
+   "placar": "6-1",
+   "visitante": "Red Cross",
+   "code": "4F372A41F9C57CC403A97E5D1577389D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-20",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "code": "C02CF5EC7170CA607A257D3D93E0B2C6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-20",
+   "mandante": "CE Campinense",
+   "placar": "4-1",
+   "visitante": "Santos",
+   "code": "E23A9C37DE36681D7D1404855D67294E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-23",
+   "mandante": "União",
+   "placar": "3-0",
+   "visitante": "Santos",
+   "code": "8392EDE15C39CB0394330179F04DB929",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-27",
+   "mandante": "Paulistano",
+   "placar": "3-1",
+   "visitante": "União",
+   "code": "0E2C30EF07FADFB188D7E1A0355866EA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-27",
+   "mandante": "Red Cross",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "C32D758F82E514EA602A66746465DD6E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-01-30",
+   "mandante": "Red Cross",
+   "placar": "5-2",
+   "visitante": "Auto Esporte",
+   "code": "AEA69335457C8E7CDF919A8FFFB467DE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-03",
+   "mandante": "Treze",
+   "placar": "2-1",
+   "visitante": "Paulistano",
+   "code": "217EB4ACAD3821732522C16383A7AB0A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-03",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "CE Campinense",
+   "code": "CB46211459856E08A1204271A9E112AB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-06",
+   "mandante": "Red Cross",
+   "placar": "1-1",
+   "visitante": "Paulistano",
+   "code": "06507CA9AC501E328B00E7BC53072B88",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-10",
+   "mandante": "União",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "B437B65DBFA6DF1C960EBD17C149AA2E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-10",
+   "mandante": "CE Campinense",
+   "placar": "3-1",
+   "visitante": "Red Cross",
+   "code": "8141365ECD3EB4DB29FC27DFB0ABAC30",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-13",
+   "mandante": "União",
+   "placar": "2-2",
+   "visitante": "Auto Esporte",
+   "code": "E05A7B3F909713BD17FFD8FB211AD84D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-17",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "FE8A5166532697E84378973902E4592D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-17",
+   "mandante": "CE Campinense",
+   "placar": "5-1",
+   "visitante": "Auto Esporte",
+   "code": "C92FD7EC540E394BC7237E8A7B6B1C8C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-02-20",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "Auto Esporte",
+   "code": "BBAC06327B93F8EA5B40CA07A4D39AEC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-03",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "Paulistano",
+   "code": "E11061602FD35C1C690AF3034AF3D357",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-03",
+   "mandante": "CE Campinense",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "5ED499C46DADBECDB84ABB108D423A93",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-06",
+   "mandante": "Santos",
+   "placar": "1-2",
+   "visitante": "Red Cross",
+   "code": "2DB5899239A83688256AEEB72D0E7028",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-10",
+   "mandante": "União",
+   "placar": "0-4",
+   "visitante": "Treze",
+   "code": "937D2C17A428AF987BA26C9314D41631",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-13",
+   "mandante": "Santos",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "AE8F2E545687B69F19CB5365596E78FE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-17",
+   "mandante": "Treze",
+   "placar": "1-2",
+   "visitante": "CE Campinense",
+   "code": "7A1FC7DC6AD6F26E779D6BCAA743EECF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-03-17",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Auto Esporte",
+   "code": "19840E4BBA4C39992A265579F43FF4A1",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1963-04-14",
+   "mandante": "CE Campinense",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "DE68D5EBFD2CB656E5BE036C0C63824A",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1963-04-21",
+   "mandante": "Treze",
+   "placar": "1-2",
+   "visitante": "CE Campinense",
+   "code": "750CCB82E8F000314B7E2D67C07901E0",
+   "nota": "[Souza 25 | Araponga 16, Massangana 84]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=BD7891B19503CA9C9EFE247481D881CE&lang=pt-br",
+ "campeao": "CE Campinense"
+}

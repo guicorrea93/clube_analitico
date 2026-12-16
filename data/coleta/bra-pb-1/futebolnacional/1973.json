@@ -1,0 +1,570 @@
+{
+ "jogos_registrados": "62",
+ "jogos_com_resultado": "61",
+ "gols": "164",
+ "completude": "74.90",
+ "artilheiro": "Vandinho (Treze) 15 gols",
+ "observacoes": "Botafogo não disputou a competição por problemas com a Federação Pesquisa: Gerson Rodrigues, Vitor Dias, Mário Vinicius Fontes: Revista Placar, Diário da Borborema",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "Botafogo",
+   "placar": "0-WO",
+   "visitante": "Santos",
+   "code": "2662FD52E18C93E99C9A6295636BCF29",
+   "nota": "[Cancelado] [Botafogo não compareceu]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "Guarabira",
+   "placar": "0-0",
+   "visitante": "Santa Cruz",
+   "code": "F3F4166672F5B3A34D6FA2211797FF5A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "Campinense",
+   "placar": "5-3",
+   "visitante": "Auto Esporte",
+   "code": "0E451C87898D4C869663653C9CB09B46",
+   "nota": "[Clóvis (3), Edgar, Pedrinho | Dé (2), Martinho]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-04-29",
+   "mandante": "Esporte",
+   "placar": "1-0",
+   "visitante": "Treze",
+   "code": "1012C9D66F824B3D646049878936B26A",
+   "nota": "[Marconi 44]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "Esporte",
+   "code": "80FF775C76E2FAA2AEB2D091B59FFE88",
+   "nota": "[Bariri 73 (contra)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Treze",
+   "placar": "2-1",
+   "visitante": "Guarabira",
+   "code": "05E717F9EC8F2AF3B5A9CB2C98740F99",
+   "nota": "[Zé Pequeno 37p, Vandinho 90 | Batista 44]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-06",
+   "mandante": "Nacional",
+   "placar": "0-2",
+   "visitante": "Campinense",
+   "code": "552BAF9C5D98F0895E69B6E8D1C94F25",
+   "nota": "[Edgar 42, Erasmo 45]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Guarabira",
+   "placar": "1-2",
+   "visitante": "Nacional",
+   "code": "143ED0B6C133EAEBDDFD193CE693D01D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Campinense",
+   "placar": "6-0",
+   "visitante": "Santos",
+   "code": "9E7301193EB743B63CF24AE894014E5C",
+   "nota": "[Pedrinho (3), Agra, Clóvis]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-13",
+   "mandante": "Santa Cruz",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "49CB9575FC5D3687112F7821FA93320A",
+   "nota": "[Edinaldo | Augusto]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Nacional",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "CEC85FB40B3F3518A8E2443023034440",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Campinense",
+   "placar": "3-1",
+   "visitante": "Esporte",
+   "code": "5573726BAAE6ECDA0BD63B4B1E61539C",
+   "nota": "[Caldir 24, Vavá 70, Pedrinho 75 | Dadinha 14]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-20",
+   "mandante": "Santa Cruz",
+   "placar": "1-3",
+   "visitante": "Treze",
+   "code": "54E6BA85D0CF7660E1AB81A1BA6AB687",
+   "nota": "[Orlando 71 | Haroldo 36, Sandoval 59, Vandinho 81]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-26",
+   "mandante": "Santos",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "750095EB4D6F3754E2EEBA2C9AE9C381",
+   "nota": "[Campinense (2) | Zé Carlos]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-05-27",
+   "mandante": "Esporte",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "0C30A44629CD6AC4E3308F0482613FDA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-03",
+   "mandante": "Nacional",
+   "placar": "0-0",
+   "visitante": "Auto Esporte",
+   "code": "E3906A7FCEA3F341F713D48ADF7FB1A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-10",
+   "mandante": "Esporte",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "1C2369B16A5F9FBC4787FD182695065B",
+   "nota": "[Martinho 59 (contra)]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-17",
+   "mandante": "Auto Esporte",
+   "placar": "4-0",
+   "visitante": "Esporte",
+   "code": "D6BA9D9CF0AAD00DCA5F89EA6FA231F2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-17",
+   "mandante": "Santa Cruz",
+   "placar": "2-4",
+   "visitante": "Nacional",
+   "code": "27B0526A74E84D4FC38CF9097ED14748",
+   "nota": "[Geno, Beto | Totinha (2), Grilo, Messias]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-17",
+   "mandante": "Guarabira",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "29537048B99606F69F20C9670B354C84",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-06-22",
+   "mandante": "Santos",
+   "placar": "2-4",
+   "visitante": "Santa Cruz",
+   "code": "F131981B84C083A728C124B528DEAF3C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-01",
+   "mandante": "Auto Esporte",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "D7BBF6BE747FFDE6BE6881CA60AD4149",
+   "nota": "[Augusto 57p]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-01",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "Santa Cruz",
+   "code": "E1B463E2339761F3E460B91CD44F6FD0",
+   "nota": "[Clóvis (2) 16, 28, Erasmo 83]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-01",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Nacional",
+   "code": "22A3500B6EA73EA823F429FB531EDD6C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-04",
+   "mandante": "Treze",
+   "placar": "8-1",
+   "visitante": "Santos",
+   "code": "5AEFF0B631008A1C0C820DA1A41EA1E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-06",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Guarabira",
+   "code": "F3CFEC8908FD040E3526534FA150A9AC",
+   "nota": "[Valnil 12, Pedrinho 28]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-07",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Nacional",
+   "code": "D84899ED1F6B75DC5A22E807C6F8FDEA",
+   "nota": "[Dida 62]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-11",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Auto Esporte",
+   "code": "A9DDCC434A704FA8D9C2E44858F1222C",
+   "nota": "[Vandinho (2) 22, 72]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1973-07-15",
+   "mandante": "Treze",
+   "placar": "0-1",
+   "visitante": "Campinense",
+   "code": "6A8B1B6F194DC0B912D1D07118CDE403",
+   "nota": "[Vavá 56]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Treze",
+   "placar": "8-0",
+   "visitante": "Esporte",
+   "code": "7F622D0BB92D5B585F1E2F5C6277F423",
+   "nota": "[Armando (3) 32, 61, 71, Duda 46, Assis (2) 55, 75, Vandinho 81, Pedro Soares 87]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-22",
+   "mandante": "Auto Esporte",
+   "placar": "4-0",
+   "visitante": "Santos",
+   "code": "2376789B3A0AE5F50A37835FDD558CE2",
+   "nota": "[Miltinho (4) 17, 19, 70, 90]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-28",
+   "mandante": "Guarabira",
+   "placar": "1-8",
+   "visitante": "Treze",
+   "code": "45C273993B15D7353DCAC4BF4970725C",
+   "nota": "[Zito | Assis (4), Vandinho (2), Armando, Mida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Santa Cruz",
+   "code": "3587A65E6625CFC98825CB0A415BD4A3",
+   "nota": "[Beto 20]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Campinense",
+   "placar": "0-0",
+   "visitante": "Nacional",
+   "code": "602A4F642A4BC09A1E19D6970550ED01",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-07-29",
+   "mandante": "Esporte",
+   "placar": "1-1",
+   "visitante": "Santos",
+   "code": "743F4C24DB2277381254183044AD30A9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Nacional",
+   "placar": "1-1",
+   "visitante": "Guarabira",
+   "code": "B341E9E8CBB8989ED279AA60BEB9A67D",
+   "nota": "[Totinha 24 | França 61]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-05",
+   "mandante": "Santos",
+   "placar": "1-3",
+   "visitante": "Campinense",
+   "code": "6236BA9C1526DA68E5315F9293077F55",
+   "nota": "[Irenildo 62 | Erasmo (2) 18, 34, Dão 87]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-12",
+   "mandante": "Guarabira",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "6FA57F5D8F1C21AFDCC75642EF7D26C5",
+   "nota": "[Gimário 32 | Tissô 73]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-12",
+   "mandante": "Santos",
+   "placar": "0-2",
+   "visitante": "Nacional",
+   "code": "8B6149725DF89E501D97730882F1931E",
+   "nota": "[Messeias 35, Pedrinho 57]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-12",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "68C66EEBFAF0DE62155BDDE0301874F2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-15",
+   "mandante": "Treze",
+   "placar": "10-0",
+   "visitante": "Santa Cruz",
+   "code": "F5DB1B782CEB3E30F285C47DA5C3A1E1",
+   "nota": "[Armando (2), Zé Pequeno (2), Chiquinho (2), Gil, Vandinho, Mida, Haroldo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-19",
+   "mandante": "Auto Esporte",
+   "placar": "3-1",
+   "visitante": "Campinense",
+   "code": "80036D419409C855DE93E264BC4BF139",
+   "nota": "[Miltinho 20, Toinho (2) 32, 75 | Deca 81]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-19",
+   "mandante": "Santa Cruz",
+   "placar": "0-0",
+   "visitante": "Esporte",
+   "code": "4562DE27E80A513CBA0217704C3925D6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-19",
+   "mandante": "Treze",
+   "placar": "1-3",
+   "visitante": "Nacional",
+   "code": "DF208EB822F20B252F909822C51D672E",
+   "nota": "[Assis 85 | Tico (2) 53, 87, Grilo 90]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-26",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Santa Cruz",
+   "code": "B26DA2A20677407B30B51149034EA93D",
+   "nota": "[Coco 81]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-26",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "Guarabira",
+   "code": "465281351EEF1348DFFA1D2DD0635C68",
+   "nota": "[Pedrinho (2) 26, 66, Carlinhos 46]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-08-31",
+   "mandante": "Campinense",
+   "placar": "6-0",
+   "visitante": "Santa Cruz",
+   "code": "2E88218A3DB66368AFCBCF3214269255",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-02",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Santos",
+   "code": "0FFB021E88CC492DA7DBFC61022BEE79",
+   "nota": "[Gil (2), Vandinho]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-02",
+   "mandante": "Guarabira",
+   "placar": "3-3",
+   "visitante": "Esporte",
+   "code": "1EDBA740E3164760053AB28DFF1A8AAF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-02",
+   "mandante": "Auto Esporte",
+   "placar": "2-2",
+   "visitante": "Nacional",
+   "code": "F9D1C1BE99516DBC5EC854A548B6895F",
+   "nota": "[Augusto 24p, Massangana 49 | Messeias 34, Diã 79]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-09",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Auto Esporte",
+   "code": "BD55FDDCD8099FF6877B0AE62176584A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-09",
+   "mandante": "Santa Cruz",
+   "placar": "2-0",
+   "visitante": "Guarabira",
+   "code": "C640FBC43D673575852DE044606614D5",
+   "nota": "[Gama (2) 76, 80]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-16",
+   "mandante": "Santa Cruz",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "64341B006F0AEBB9EFB52F062D0B8DD0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-16",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "0A8B08907FEB4516FABD1F90EF7D0B83",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-23",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Esporte",
+   "code": "4801C1BA155B3E5CF863BB6C17B275CE",
+   "nota": "[Bastinho 44]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-23",
+   "mandante": "Santos",
+   "placar": "WO-0",
+   "visitante": "Guarabira",
+   "code": "C1462D373D30AED247F60C1681FB0998",
+   "nota": "[Guarabira não compareceu]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1973-09-23",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "27D8FB17FF8DE730D5DB4616061D049E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1973-09-30",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Nacional",
+   "code": "F92E8089F8407312A6932617EE054BC1",
+   "nota": "[Vandinho 49]"
+  },
+  {
+   "fase": "2º Turno - Desempate",
+   "data": "1973-10-07",
+   "mandante": "Nacional",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "F69FD470040587E73D00C37E776C9AF2",
+   "nota": "[Vandinho 44]"
+  },
+  {
+   "fase": "Final",
+   "data": "1973-10-14",
+   "mandante": "Campinense",
+   "placar": "0-0",
+   "visitante": "Treze",
+   "code": "D98F918534BCB93E99EC74157C28FF58",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1973-10-21",
+   "mandante": "Treze",
+   "placar": "0-1",
+   "visitante": "Campinense",
+   "code": "8B5AA26172677A353BAFEC87BB81E188",
+   "nota": "[Dão 85]"
+  },
+  {
+   "fase": "Final",
+   "data": "1973-10-28",
+   "mandante": "Campinense",
+   "placar": "2-1",
+   "visitante": "Treze",
+   "code": "CCBFFC8E564CD3852DB65E02A22DAC4A",
+   "nota": "[Pedrinho 04, Dinga 74 | Vandinho 70]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=98B33627AF0E21D59A5A97A2E3E3DB8C&lang=pt-br",
+ "campeao": "Campinense"
+}

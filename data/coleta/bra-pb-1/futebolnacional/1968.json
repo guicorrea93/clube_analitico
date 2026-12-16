@@ -1,0 +1,831 @@
+{
+ "jogos_registrados": "91",
+ "jogos_com_resultado": "91",
+ "gols": "297",
+ "completude": "59.38",
+ "artilheiro": "Irênio (Campinense) 20 gols",
+ "observacoes": "Regulamento: - Três turnos: o primeiro e o segundo em jogos de ida, o terceiro em jogos de ida e volta - Os seis primeiros dos dois primeiros turnos se classificam ao terceiro turnos - Os campeões dos turnos se classificam para as finais - Se um time vencer dois turnos e outro vencer o restante, uma partida extra é jogada. - Se o time que venceu somente um turno vencer a partida extra, um playoff de 3 pontos é jogado. Pesquisa: Vítor Dias, Jonatas Rodrigues",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1968-01-28",
+   "mandante": "Esporte",
+   "placar": "4-1",
+   "visitante": "União",
+   "code": "A55B884A565C4D642ED683013452F165",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-01-28",
+   "mandante": "Campinense",
+   "placar": "3-1",
+   "visitante": "Santos",
+   "code": "AA63ACBE78F585835D31522381DD5D15",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-01-28",
+   "mandante": "Botafogo",
+   "placar": "5-0",
+   "visitante": "Guarabira",
+   "code": "F0151599145678C9B9F7A9250214B660",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-01-31",
+   "mandante": "Nacional",
+   "placar": "2-0",
+   "visitante": "Guarabira",
+   "code": "176AF523EF4948E84759B998B9EDA4E9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-01-31",
+   "mandante": "Treze",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "D9DEA746DAD0E3C5309553AAF8F76625",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-04",
+   "mandante": "Santos",
+   "placar": "3-2",
+   "visitante": "Treze",
+   "code": "18DB625D1076A3E046A3F3E7E7DD2CD3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-04",
+   "mandante": "Guarabira",
+   "placar": "0-0",
+   "visitante": "União",
+   "code": "0065AE9686C096844D977A2C5C8ED081",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-04",
+   "mandante": "Campinense",
+   "placar": "0-0",
+   "visitante": "Nacional",
+   "code": "A5629C270BC2CE8672B7A0F5FB1C4D79",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-07",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Esporte",
+   "code": "882CAABB32837E2A05961C7F626894A5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-07",
+   "mandante": "Nacional",
+   "placar": "0-1",
+   "visitante": "Santos",
+   "code": "E6BAFD5277BE10B945665AB5425FF72B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-10",
+   "mandante": "União",
+   "placar": "2-3",
+   "visitante": "Campinense",
+   "code": "E96AB776B77EFDDD03BD5875CD9F413A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-11",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "DAD2EAD8F8587C34648760417E818DE9",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-11",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "3EF7D48D1885D72BD07FC63E86A44354",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-14",
+   "mandante": "Treze",
+   "placar": "7-1",
+   "visitante": "União",
+   "code": "5812C5E995E9B785BBD7D6FB281F609F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-14",
+   "mandante": "Santos",
+   "placar": "0-2",
+   "visitante": "Esporte",
+   "code": "5C63601600DA5BEF5804D0D77874E9FD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-18",
+   "mandante": "União",
+   "placar": "0-0",
+   "visitante": "Nacional",
+   "code": "ECFD68B74620F473D3E03F7BF2072B32",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-18",
+   "mandante": "Campinense",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "1311E23A43A259B3EB87A29CCDD64C16",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-18",
+   "mandante": "Guarabira",
+   "placar": "3-1",
+   "visitante": "Santos",
+   "code": "74FD47E6FA498A17E31992ADBC410892",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-21",
+   "mandante": "Botafogo",
+   "placar": "6-1",
+   "visitante": "União",
+   "code": "9BA83A7684639CBC6E4A49710990F840",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-21",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "03B2CD188D14F702DA8E88864976FE43",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-21",
+   "mandante": "Esporte",
+   "placar": "0-0",
+   "visitante": "Nacional",
+   "code": "F857925C55937D9122CCF84EF097809C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-02-29",
+   "mandante": "Nacional",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "46D6B8C14258CE0DEB5AC37D92D91709",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-03-03",
+   "mandante": "Guarabira",
+   "placar": "0-2",
+   "visitante": "Campinense",
+   "code": "D546E968023809ABD8D4A520E0E6D16B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-03-03",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "C68EE3A13514D46C35539651FF27AA44",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-03-06",
+   "mandante": "Esporte",
+   "placar": "2-1",
+   "visitante": "Campinense",
+   "code": "104A7994A8FABCBD6C3FA8382B9E9D12",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-03-10",
+   "mandante": "Guarabira",
+   "placar": "2-0",
+   "visitante": "Esporte",
+   "code": "1ABBF38235EF58F985FAF2B305C2B082",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-03-10",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "D2279612C359AC42F62B5226424B1A49",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1968-03-10",
+   "mandante": "Santos",
+   "placar": "4-3",
+   "visitante": "União",
+   "code": "6C283A0F5E1ABE9380A602A5ED7C7911",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1968-06-02",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Treze",
+   "code": "778C6213D693201D0EFB9F5DAA96E0C4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1968-06-05",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "96916050667E21C29D5AC5CE415EC8FF",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-24",
+   "mandante": "Santos",
+   "placar": "2-3",
+   "visitante": "Campinense",
+   "code": "55D1E62D9F12213EE222EDFE6200144B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-24",
+   "mandante": "Esporte",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "B2DC8DEB6797E88652E47F0699918A36",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-24",
+   "mandante": "Guarabira",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "5AC491B6356B29B948D450896AF4DE49",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-27",
+   "mandante": "Nacional",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "5EA9EFE1B74336F812CE2EC09B78D641",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-27",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "FC35B021E56083FDCB6F24BBFF6463B3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-27",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "DACEF54F3BC4B396CFF11A08B00070A9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-30",
+   "mandante": "Santos",
+   "placar": "4-2",
+   "visitante": "Nacional",
+   "code": "5C53351F72757D52078B044EF51F060C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-31",
+   "mandante": "Esporte",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "8AC96D12970288CB9D13D266BB46B134",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-03-31",
+   "mandante": "Campinense",
+   "placar": "8-0",
+   "visitante": "União",
+   "code": "96885DD0942C43F721A062ADE370E219",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-03",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Guarabira",
+   "code": "9499D3DD2BBD60D72A2AAC14FE2B4E79",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-03",
+   "mandante": "Nacional",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "3B24F402AC44FA47D0EC1D769DF9CCAD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-07",
+   "mandante": "Campinense",
+   "placar": "3-1",
+   "visitante": "Esporte",
+   "code": "9CD51AF7C1E7530C67AFBF45F5D4E65A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-07",
+   "mandante": "Guarabira",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "5F0E5EB9F5BD0D3A5272035DBB983D53",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-07",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "Nacional",
+   "code": "84D6AC9B30DB89C01D493751CEFBE969",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-10",
+   "mandante": "Campinense",
+   "placar": "7-1",
+   "visitante": "Guarabira",
+   "code": "3B91F01940E33B1FFEB7093D6A6D9043",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-10",
+   "mandante": "União",
+   "placar": "2-5",
+   "visitante": "Treze",
+   "code": "72E773D793367BBD59F1FF8D6C3A743F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-14",
+   "mandante": "Guarabira",
+   "placar": "0-3",
+   "visitante": "Nacional",
+   "code": "BDD5BB6B908C1FEBA05D9C2B2B5512EE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-14",
+   "mandante": "União",
+   "placar": "3-3",
+   "visitante": "Santos",
+   "code": "95FB0B0CACA1DC550D83B211F59BCB36",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-14",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Campinense",
+   "code": "6F96194AF67970302FC4F0366BAF6277",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-17",
+   "mandante": "Santos",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "53F1B5CF957D2BD687BDB64323FD07E3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-21",
+   "mandante": "Esporte",
+   "placar": "7-1",
+   "visitante": "Santos",
+   "code": "B4E9397D7FEE26897295C1B085527D27",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-21",
+   "mandante": "União",
+   "placar": "1-4",
+   "visitante": "Botafogo",
+   "code": "DD732FAA3BD58D974C783CEB51E137FA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-21",
+   "mandante": "Campinense",
+   "placar": "1-1",
+   "visitante": "Treze",
+   "code": "55688ADC81609E86F2BAF35146B5C27C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-24",
+   "mandante": "Treze",
+   "placar": "6-1",
+   "visitante": "Nacional",
+   "code": "A744BAB35FE15F63AC7BBE102F238998",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-24",
+   "mandante": "Esporte",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "C22E351D43967F06E9047475E093D172",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-28",
+   "mandante": "Santos",
+   "placar": "4-3",
+   "visitante": "Guarabira",
+   "code": "FEC307B75E1E5532DDA51CED5A9A197B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-28",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "9BEEB1A870D999A5989CB38D865D468A",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1968-04-28",
+   "mandante": "Nacional",
+   "placar": "4-0",
+   "visitante": "União",
+   "code": "40553DE29DBD4466E9925DEE40DFDDFD",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-09",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "F3C8D9544EDB8F9C50BD7D5C7ECE2020",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-09",
+   "mandante": "Campinense",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "8B007A324B7B85278DC99D108F983417",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-09",
+   "mandante": "Santos",
+   "placar": "1-1",
+   "visitante": "Treze",
+   "code": "A91AF541F7823CAEC471113B10F83E13",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-12",
+   "mandante": "Treze",
+   "placar": "3-1",
+   "visitante": "Esporte",
+   "code": "0528EF84FB74F314143ABF8FA9F76320",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-12",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Campinense",
+   "code": "89A4C91656C9516F52FDECE355C6E5F0",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-12",
+   "mandante": "Nacional",
+   "placar": "1-1",
+   "visitante": "Santos",
+   "code": "6761875082733F75B38DC10BF1401E84",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-16",
+   "mandante": "Esporte",
+   "placar": "0-2",
+   "visitante": "Nacional",
+   "code": "49FEA97D4BD354D416E06498308A39A0",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-16",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "25464435940DBAC08F632222F6389213",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-16",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "C0C0A8964965500087952602A8D04366",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-19",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Treze",
+   "code": "6B297894553977A8E7A6CDA248418202",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-19",
+   "mandante": "Botafogo",
+   "placar": "3-0",
+   "visitante": "Esporte",
+   "code": "BBD04DDAC1A2679B1C04DFACE92F9703",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-19",
+   "mandante": "Campinense",
+   "placar": "4-0",
+   "visitante": "Santos",
+   "code": "E03E2858250F6684D6EB50A4D910487C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-23",
+   "mandante": "Nacional",
+   "placar": "2-1",
+   "visitante": "Campinense",
+   "code": "C969BF650A5526C055CB976A9FA3470D",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-23",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "C7B19CD0730B245053E00A68F27AC56F",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-23",
+   "mandante": "Santos",
+   "placar": "1-2",
+   "visitante": "Esporte",
+   "code": "B8E9F780E0A9911111033B692E647A45",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-26",
+   "mandante": "Esporte",
+   "placar": "1-1",
+   "visitante": "Campinense",
+   "code": "F512AE9C1EDDC1410358FEAF87170AB5",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-26",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "E54F88F204AE87FA504E68C082D92C16",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-26",
+   "mandante": "Treze",
+   "placar": "8-0",
+   "visitante": "Santos",
+   "code": "57811045643DBD0320B52ED0FB2FF67A",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-30",
+   "mandante": "Campinense",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "4FEC397C7669182C1DAD12794615840B",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-30",
+   "mandante": "Esporte",
+   "placar": "0-4",
+   "visitante": "Treze",
+   "code": "34E65B905984B4226A58303AF33C311B",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-06-30",
+   "mandante": "Santos",
+   "placar": "0-1",
+   "visitante": "Nacional",
+   "code": "CA7ADEF7DACC91F721FC890B3B2CCAEA",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-03",
+   "mandante": "Santos",
+   "placar": "0-6",
+   "visitante": "Botafogo",
+   "code": "0D1E249C170FE5618E9D4113D4CFECF0",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-07",
+   "mandante": "Campinense",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "32DF729547EEAC029A69CDDB1442A66E",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-14",
+   "mandante": "Santos",
+   "placar": "1-9",
+   "visitante": "Campinense",
+   "code": "7EBBD1E8F180A7B383F5FA6A2DBDC7DE",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-14",
+   "mandante": "Esporte",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "A250B3AC9B832F53102FAC5FDF97FC8C",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-14",
+   "mandante": "Treze",
+   "placar": "4-1",
+   "visitante": "Nacional",
+   "code": "6A2B72B7BBF8755FB0E018D798617AF3",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-18",
+   "mandante": "Nacional",
+   "placar": "2-2",
+   "visitante": "Esporte",
+   "code": "34EBF699623D96B9BE1B3BED890B0071",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-20",
+   "mandante": "Esporte",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "25767255016E819E53C8A5CFE7DD5CED",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-21",
+   "mandante": "Campinense",
+   "placar": "3-2",
+   "visitante": "Nacional",
+   "code": "B7E07C8C118A0CE77F52B631A04B117D",
+   "nota": ""
+  },
+  {
+   "fase": "3º Turno",
+   "data": "1968-07-21",
+   "mandante": "Botafogo",
+   "placar": "5-2",
+   "visitante": "Treze",
+   "code": "96BA10C2E440DEE76C2CC9904A2AB555",
+   "nota": ""
+  },
+  {
+   "fase": "Jogo Extra",
+   "data": "1968-07-28",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "019470DE8A8DD3029AF24580D0452855",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1968-08-01",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Treze",
+   "code": "370FE2040B9B4CA8EADAF668F128F73E",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1968-08-05",
+   "mandante": "Treze",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "C4D7218C37ECE2500A27545A91DE7BEC",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=3C94AF9DA3B0FF1066773440E8463C80&lang=pt-br",
+ "campeao": "Botafogo"
+}

@@ -229,7 +229,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "13251": {
@@ -690,13 +691,38 @@
    "bra-copa-do-brasil"
   ]
  },
+ "15640": {
+  "clube": "Cruzeiro-PB",
+  "uf": "PB",
+  "cidade": "Itaporanga",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "15641": {
+  "clube": "Desportiva Guarabira",
+  "uf": "PB",
+  "cidade": "Guarabira",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
  "15642": {
   "clube": "Serra Branca-PB",
   "uf": "PB",
   "cidade": "Serra Branca",
   "competicoes": [
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
+  ]
+ },
+ "15643": {
+  "clube": "Queimadense",
+  "uf": "PB",
+  "cidade": "Queimadas",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "15647": {
@@ -1228,13 +1254,22 @@
    "bra-copa-do-brasil"
   ]
  },
+ "21214": {
+  "clube": "Esporte de Patos",
+  "uf": "PB",
+  "cidade": "Patos",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
  "21268": {
   "clube": "Santa Cruz-PB",
   "uf": "PB",
   "cidade": "Santa Rita",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "214025": {
@@ -1259,7 +1294,8 @@
   "uf": "PB",
   "cidade": "Cruz do Espírito Santo",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-pb-1"
   ]
  },
  "214692": {
@@ -1321,6 +1357,14 @@
    "bra-copa-do-brasil",
    "bra-sp-1",
    "bra-sp-2"
+  ]
+ },
+ "21893": {
+  "clube": "CSP",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "219217": {
@@ -1437,6 +1481,14 @@
    "bra-serie-c",
    "bra-copa-do-brasil",
    "bra-pe-1"
+  ]
+ },
+ "22480": {
+  "clube": "Internacional-PB",
+  "uf": "PB",
+  "cidade": "Santa Rita",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "22486": {
@@ -1582,6 +1634,14 @@
   "cidade": "Itaporã",
   "competicoes": [
    "bra-serie-d"
+  ]
+ },
+ "230364": {
+  "clube": "Sport Jacaraú",
+  "uf": "PB",
+  "cidade": "Jacaraú",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "23152": {
@@ -2887,7 +2947,8 @@
   "uf": "PB",
   "cidade": "Caaporã",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pb-1"
   ]
  },
  "3106": {
@@ -3034,7 +3095,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "3131": {
@@ -3053,7 +3115,8 @@
   "cidade": "João Pessoa",
   "competicoes": [
    "bra-serie-c",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "3133": {
@@ -3185,7 +3248,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "3154": {
@@ -3347,7 +3411,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "3172": {
@@ -4682,6 +4747,14 @@
    "bra-sc-1"
   ]
  },
+ "3347": {
+  "clube": "Miramar-PB",
+  "uf": "PB",
+  "cidade": "Cabedelo",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
  "3348": {
   "clube": "Mirassol",
   "uf": "SP",
@@ -5052,6 +5125,14 @@
    "bra-serie-d",
    "bra-al-1",
    "bra-copa-do-brasil"
+  ]
+ },
+ "3392": {
+  "clube": "Perilima",
+  "uf": "PB",
+  "cidade": "Campina Grande",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "3393": {
@@ -5631,7 +5712,8 @@
   "uf": "PB",
   "cidade": "Campina Grande",
   "competicoes": [
-   "bra-serie-d"
+   "bra-serie-d",
+   "bra-pb-1"
   ]
  },
  "3477": {
@@ -5786,7 +5868,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "3500": {
@@ -6874,6 +6957,14 @@
    "bra-copa-do-brasil"
   ]
  },
+ "58463": {
+  "clube": "Flamengo-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
  "58595": {
   "clube": "Nacional-CE",
   "uf": "CE",
@@ -7195,6 +7286,22 @@
    "bra-sp-2"
   ]
  },
+ "71552": {
+  "clube": "Confiança-PB",
+  "uf": "PB",
+  "cidade": "Sapé",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "71582": {
+  "clube": "Picuiense",
+  "uf": "PB",
+  "cidade": "Picuí",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
  "71702": {
   "clube": "Cassimiro de Abreu",
   "uf": "MG",
@@ -7277,6 +7384,22 @@
   "cidade": "Jaboatão dos Guararapes",
   "competicoes": [
    "bra-pe-1"
+  ]
+ },
+ "73023": {
+  "clube": "Vila Branca",
+  "uf": "PB",
+  "cidade": "Solânea",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "73025": {
+  "clube": "Nacional de Cabedelo",
+  "uf": "PB",
+  "cidade": "Cabedelo",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "7402": {
@@ -7868,7 +7991,8 @@
   "uf": "PB",
   "cidade": "Guarabira",
   "competicoes": [
-   "bra-serie-c"
+   "bra-serie-c",
+   "bra-pb-1"
   ]
  },
  "8988": {
@@ -7978,6 +8102,22 @@
   "cidade": "Fortaleza",
   "competicoes": [
    "bra-ce-1"
+  ]
+ },
+ "93216": {
+  "clube": "Pombal EC",
+  "uf": "PB",
+  "cidade": "Pombal",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "93437": {
+  "clube": "Lucena SC",
+  "uf": "PB",
+  "cidade": "Lucena",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "94274": {
@@ -8130,7 +8270,8 @@
   "competicoes": [
    "bra-serie-c",
    "bra-serie-d",
-   "bra-copa-do-brasil"
+   "bra-copa-do-brasil",
+   "bra-pb-1"
   ]
  },
  "98375": {
@@ -10754,6 +10895,382 @@
   "cidade": "Araraquara",
   "competicoes": [
    "bra-sp-2"
+  ]
+ },
+ "rs-pb1-19-de-marco": {
+  "clube": "19 de Março",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-5-de-agosto": {
+  "clube": "5 de Agosto",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-afa": {
+  "clube": "AFA",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-america-esperanca": {
+  "clube": "América (Esperança)",
+  "uf": "PB",
+  "cidade": "Esperança",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-america-joao-pessoa": {
+  "clube": "América (João Pessoa)",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-arsenal": {
+  "clube": "Arsenal-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-astrea": {
+  "clube": "Astréa",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-atalaia": {
+  "clube": "Atalaia",
+  "uf": "PB",
+  "cidade": "Bananeiras",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-atletico-de-sousa": {
+  "clube": "Atlético de Sousa",
+  "uf": "PB",
+  "cidade": "Sousa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-botafogo-cajazeiras": {
+  "clube": "Botafogo (Cajazeiras)",
+  "uf": "PB",
+  "cidade": "Cajazeiras",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-brasil-fc": {
+  "clube": "Brasil FC-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-brasil-sc": {
+  "clube": "Brasil SC",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-cabo-branco": {
+  "clube": "Cabo Branco",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-central": {
+  "clube": "Central-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-comerciarios": {
+  "clube": "Comerciários",
+  "uf": "PB",
+  "cidade": null,
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-conceicao": {
+  "clube": "Conceição",
+  "uf": "PB",
+  "cidade": "Conceição",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-der": {
+  "clube": "DER",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-desportiva-borborema-campina-grande": {
+  "clube": "Desportiva Borborema (Campina Grande)",
+  "uf": "PB",
+  "cidade": "Campina Grande",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-dolaport": {
+  "clube": "Dolaport",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-equador": {
+  "clube": "Equador-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-estrela-do-mar": {
+  "clube": "Estrela do Mar-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-felipeia": {
+  "clube": "Felipeia",
+  "uf": "PB",
+  "cidade": "Santa Rita",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-gremio": {
+  "clube": "Grêmio-PB",
+  "uf": "PB",
+  "cidade": null,
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-ibis": {
+  "clube": "Íbis-PB",
+  "uf": "PB",
+  "cidade": null,
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-industrial": {
+  "clube": "Industrial",
+  "uf": "PB",
+  "cidade": "Santa Rita",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-internacional-joao-pessoa": {
+  "clube": "Internacional (João Pessoa)",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-ipiranga": {
+  "clube": "Ipiranga-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-mil-reis": {
+  "clube": "Mil Réis",
+  "uf": "PB",
+  "cidade": "Itaporanga",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-oitizeiro": {
+  "clube": "Oitizeiro",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-ouro-velho": {
+  "clube": "Ouro Velho",
+  "uf": "PB",
+  "cidade": "Ouro Velho",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-palmeiras": {
+  "clube": "Palmeiras-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-paulistano": {
+  "clube": "Paulistano-PB",
+  "uf": "PB",
+  "cidade": "Campina Grande",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-pitaguares": {
+  "clube": "Pitaguares",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-red-cross": {
+  "clube": "Red Cross",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-rio-tinto": {
+  "clube": "Rio Tinto",
+  "uf": "PB",
+  "cidade": "Rio Tinto",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-royal": {
+  "clube": "Royal-PB",
+  "uf": "PB",
+  "cidade": null,
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-sanhaua": {
+  "clube": "Sanhauá",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-santa-cruz-joao-pessoa": {
+  "clube": "Santa Cruz (João Pessoa)",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-santos": {
+  "clube": "Santos-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-sociedade": {
+  "clube": "Sociedade",
+  "uf": "PB",
+  "cidade": "Sousa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-socremo": {
+  "clube": "Socremo",
+  "uf": "PB",
+  "cidade": "Monteiro",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-sol-levante": {
+  "clube": "Sol Levante",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-sport": {
+  "clube": "Sport-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-tibiri-santa-rita": {
+  "clube": "Tibiri (Santa Rita)",
+  "uf": "PB",
+  "cidade": "Santa Rita",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-uniao": {
+  "clube": "União-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-vasco-da-gama": {
+  "clube": "Vasco da Gama-PB",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
+  ]
+ },
+ "rs-pb1-vencedor": {
+  "clube": "Vencedor",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "competicoes": [
+   "bra-pb-1"
   ]
  },
  "rs-pe1-aa-arruda": {

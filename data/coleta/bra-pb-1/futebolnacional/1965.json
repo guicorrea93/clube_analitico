@@ -1,0 +1,1074 @@
+{
+ "jogos_registrados": "118",
+ "jogos_com_resultado": "104",
+ "gols": "335",
+ "completude": "59.01",
+ "artilheiro": "Icário (Guarabira) 22 gols",
+ "observacoes": "Regulamento: - Campeonato dividido em dois turnos, com jogos de ida e volta dentro de cada turno. - Os vencedores de cada turno disputam a final do campeonato. - Os seis melhores do primeiro turno se classificam para o segundo turno. O Auto Esporte pediu afastamento do campeonato em 07/10/1965. Suas partidas já disputadas foram anuladas e os compromissos subsequentes, cancelados. Pesquisa: Vítor Dias, Jonatas Rodrigues",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1965-05-30",
+   "mandante": "Guarabira",
+   "placar": "4-2",
+   "visitante": "5 de Agosto",
+   "code": "C483C5F36B16525AA9C8C224158400BE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-05-30",
+   "mandante": "União",
+   "placar": "3-1",
+   "visitante": "Nacional",
+   "code": "9E9BCD578A18D901E0F9C067CF6DF558",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-05-30",
+   "mandante": "Esporte",
+   "placar": "7-2",
+   "visitante": "Auto Esporte",
+   "code": "7ADCAB67921CC8E3C0FA6DE67C74E939",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-02",
+   "mandante": "Santos",
+   "placar": "0-4",
+   "visitante": "Botafogo",
+   "code": "B9481C518791B236D3DE1385E43AD9E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-06",
+   "mandante": "Campinense",
+   "placar": "2-1",
+   "visitante": "União",
+   "code": "07EE7BB90863EBEE4DA29260B5E20687",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-06",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Esporte",
+   "code": "341C0AACC81EE5D052FEBEED8C715984",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-06",
+   "mandante": "Nacional",
+   "placar": "5-0",
+   "visitante": "Santos",
+   "code": "24279BF9C011E11A1CDED0890B7AF33B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-09",
+   "mandante": "Auto Esporte",
+   "placar": "3-0",
+   "visitante": "5 de Agosto",
+   "code": "00E8E80C9C817D6D38DF0481B928400A",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-13",
+   "mandante": "Guarabira",
+   "placar": "1-0",
+   "visitante": "Esporte",
+   "code": "77FAC75F1AC8A75E526329F10311C931",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-13",
+   "mandante": "Auto Esporte",
+   "placar": "3-4",
+   "visitante": "Nacional",
+   "code": "38CB5379C0225BD8A5ED2401D9520E1E",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-16",
+   "mandante": "União",
+   "placar": "4-1",
+   "visitante": "Santos",
+   "code": "F9C5E8138FC0E4E23E11821E7B037DD6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-20",
+   "mandante": "Esporte",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "F67865B63CCAD8355C333FF75638ABA7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-20",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "Guarabira",
+   "code": "A48FAECAF6C2BE42C9E8068DCABD185D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-20",
+   "mandante": "5 de Agosto",
+   "placar": "1-6",
+   "visitante": "Treze",
+   "code": "B52F6C4A2D842263E276F015B5657249",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-23",
+   "mandante": "5 de Agosto",
+   "placar": "1-4",
+   "visitante": "Botafogo",
+   "code": "3B72CE1B316D0098B6C66EEF2399E06D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-27",
+   "mandante": "Treze",
+   "placar": "5-0",
+   "visitante": "Auto Esporte",
+   "code": "72A452388FA2D0A79CDA8609F543290E",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-27",
+   "mandante": "Nacional",
+   "placar": "1-3",
+   "visitante": "Guarabira",
+   "code": "C56C1ABA41D19FBAC4C26537521BBEC3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-06-27",
+   "mandante": "Santos",
+   "placar": "2-1",
+   "visitante": "Campinense",
+   "code": "8AC7FA9C8FC8C884A75CA0A1D2C7E56D",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-04",
+   "mandante": "Guarabira",
+   "placar": "5-0",
+   "visitante": "Santos",
+   "code": "82AD8923715AD5062176B80A5ECC281C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-04",
+   "mandante": "Esporte",
+   "placar": "0-4",
+   "visitante": "Treze",
+   "code": "EA27E58ECA88C805A899DB35C1BBA0B6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-04",
+   "mandante": "5 de Agosto",
+   "placar": "1-0",
+   "visitante": "Nacional",
+   "code": "85891E51AD7BFDBB6F47812509F79FC1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-08",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Auto Esporte",
+   "code": "C9CCD48DCD03260CC917EBDBBD3DB0F8",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-11",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Nacional",
+   "code": "99F84D5BB448C72B10DE3AEAF747E3C3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-11",
+   "mandante": "Botafogo",
+   "placar": "5-1",
+   "visitante": "Campinense",
+   "code": "610822A8A9FE3620ABF8070E53B4871F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-14",
+   "mandante": "União",
+   "placar": "6-0",
+   "visitante": "5 de Agosto",
+   "code": "332A3DB64C871DDBE698D34538EDB5AF",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-18",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Guarabira",
+   "code": "0E8E9C9B425925FCDBAC2AA0384880F6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-18",
+   "mandante": "Nacional",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "5C543D3E87B93A2F8FB90158337129E3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-21",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "União",
+   "code": "216FF733EA845FDFAC0E4D87709CD361",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-25",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Botafogo",
+   "code": "4F281300DDFC4E63C76023DB02DF2B4A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-25",
+   "mandante": "Santos",
+   "placar": "3-2",
+   "visitante": "Esporte",
+   "code": "8B3692C8BEFE04719B2AEA97B7F14D80",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-07-28",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "União",
+   "code": "11B123D7256BC996F4503BD9381C4E72",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-01",
+   "mandante": "Auto Esporte",
+   "placar": "2-6",
+   "visitante": "Campinense",
+   "code": "A1B0BFC4C344CA4E71B59862F88FB8A0",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-01",
+   "mandante": "Esporte",
+   "placar": "11-0",
+   "visitante": "5 de Agosto",
+   "code": "DB189D3667D93159F8A11E063DB56535",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-01",
+   "mandante": "Guarabira",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "8CC068E9574F6B427A699CF26E206D60",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-04",
+   "mandante": "Santos",
+   "placar": "2-2",
+   "visitante": "Auto Esporte",
+   "code": "45C6D0BDF420B4970920913BEB89F680",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-08",
+   "mandante": "Guarabira",
+   "placar": "4-0",
+   "visitante": "Auto Esporte",
+   "code": "3A0082DD39D145150BD19B3A4608FB20",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-08",
+   "mandante": "União",
+   "placar": "0-0",
+   "visitante": "Treze",
+   "code": "1EBDF22149F800C22756EC8EDF31026C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-11",
+   "mandante": "5 de Agosto",
+   "placar": "2-2",
+   "visitante": "Santos",
+   "code": "E28C2624B16B934B4D10053C1E29E695",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-15",
+   "mandante": "Botafogo",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "11BBBDD4CF1880D52579D3B32C07217A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-15",
+   "mandante": "Nacional",
+   "placar": "2-2",
+   "visitante": "Esporte",
+   "code": "2C0AF600D2E6DD699604BC8108716353",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-21",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Santos",
+   "code": "2FB650B9D6C3D436426922CC9C1EBC15",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-22",
+   "mandante": "Nacional",
+   "placar": "1-1",
+   "visitante": "Campinense",
+   "code": "0B7E5983FB309BF1B71D364AB36AE2B0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-08-26",
+   "mandante": "Campinense",
+   "placar": "8-0",
+   "visitante": "5 de Agosto",
+   "code": "7511459DAAF32F9DBDB16898F064E175",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-03",
+   "mandante": "Campinense",
+   "placar": "4-3",
+   "visitante": "Esporte",
+   "code": "16B12FF3052FEB780E49D2AF4AE95EA7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-12",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Campinense",
+   "code": "DC98DD3F7BB82ECB354FA6102BFDDE61",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-12",
+   "mandante": "Nacional",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "BE9FCD95252503788F5A6BC9403682B2",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-12",
+   "mandante": "Auto Esporte",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "4223561AD9CCDB8908A9E3F03ED4D779",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-15",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "4F39234B3760F750C1F6AD4525EF91B7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-19",
+   "mandante": "Treze",
+   "placar": "0-1",
+   "visitante": "Guarabira",
+   "code": "359ACA69B6B6F36DCBF1F8895119D794",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-19",
+   "mandante": "Santos",
+   "placar": "0-3",
+   "visitante": "Nacional",
+   "code": "2273E559E8271A2C56DD053C2F4BE774",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-19",
+   "mandante": "Esporte",
+   "placar": "2-4",
+   "visitante": "Botafogo",
+   "code": "1ABC2CCC24F7D55EF546424332D6F79A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-22",
+   "mandante": "5 de Agosto",
+   "placar": "0-5",
+   "visitante": "Campinense",
+   "code": "6C85F9255116737635143AB105EA345A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-26",
+   "mandante": "Esporte",
+   "placar": "1-0",
+   "visitante": "Guarabira",
+   "code": "8C119FB68C1E17579A20B8D2C4200D8E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-26",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "EE72A2E63436888AC6A5F79FD2DB181E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-09-29",
+   "mandante": "5 de Agosto",
+   "placar": "1-1",
+   "visitante": "Auto Esporte",
+   "code": "A2C6773819526B73325D4DAA3F80AD17",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-06",
+   "mandante": "Auto Esporte",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "D36722C1CB54B3472BE62F5EAD6FC2D8",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-10",
+   "mandante": "Santos",
+   "placar": "1-5",
+   "visitante": "Treze",
+   "code": "8B3728B10EB48F7C39E7391F34B05A21",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-13",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "616D16689394CD9B9BEA8ACFD02657A0",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-17",
+   "mandante": "Nacional",
+   "placar": "WO-0",
+   "visitante": "Auto Esporte",
+   "code": "40C44E8C339A11F23F9F9E5E0AB969F3",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-17",
+   "mandante": "Guarabira",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "ADB983C06F86A2B4DFF84978098D0E03",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-17",
+   "mandante": "União",
+   "placar": "4-1",
+   "visitante": "Esporte",
+   "code": "C91F55F51F54E4823990E21D934050C8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-17",
+   "mandante": "Treze",
+   "placar": "7-0",
+   "visitante": "5 de Agosto",
+   "code": "9382E187C88DA3084F805266C8F30BC6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-20",
+   "mandante": "Botafogo",
+   "placar": "4-0",
+   "visitante": "5 de Agosto",
+   "code": "8C9ED0C54139E5A86CEA6FAA0F48E7C5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-24",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "Santos",
+   "code": "3B630479E647AADEEAC3E6DB23BCF912",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-24",
+   "mandante": "Guarabira",
+   "placar": "1-1",
+   "visitante": "Nacional",
+   "code": "8E0FBB1BD92317C7ADCDA67C438895C3",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-27",
+   "mandante": "5 de Agosto",
+   "placar": "3-2",
+   "visitante": "Guarabira",
+   "code": "1AF8D06BC487EE1A32CCCDCB9D3CF782",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-31",
+   "mandante": "Nacional",
+   "placar": "2-1",
+   "visitante": "5 de Agosto",
+   "code": "B2E0AF925F70BF68C1E009E311BCCC45",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-31",
+   "mandante": "Campinense",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "F0BD150505F49C29964FB6122F77D39B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-10-31",
+   "mandante": "Santos",
+   "placar": "2-2",
+   "visitante": "Guarabira",
+   "code": "F8529B2073D08507275765DCCF50D260",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-03",
+   "mandante": "5 de Agosto",
+   "placar": "1-2",
+   "visitante": "União",
+   "code": "B26BE8F6FA6700EC366647443A3BDEA6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-07",
+   "mandante": "Treze",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "BA5C8A6C6CDB1A97AA019556786CF031",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-07",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "DFFD231ED52A06CF99D57BDB039E252C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-07",
+   "mandante": "Esporte",
+   "placar": "4-0",
+   "visitante": "Santos",
+   "code": "08E8B89C957F7B30E63A951CADB56BA1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-14",
+   "mandante": "Esporte",
+   "placar": "2-1",
+   "visitante": "Campinense",
+   "code": "810A2ABD4C64A81EF76E2B6F47214BEC",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-14",
+   "mandante": "Botafogo",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "AD41DC389E43D59F67AA8C9849F57636",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-21",
+   "mandante": "Nacional",
+   "placar": "5-0",
+   "visitante": "Treze",
+   "code": "FB67DFE1FF090EA9D75F3589A96BB8F8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-21",
+   "mandante": "Esporte",
+   "placar": "2-2",
+   "visitante": "5 de Agosto",
+   "code": "C2127351881B2F88D7E419B2E1055124",
+   "nota": "[Esporte comprou o mando de campo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-21",
+   "mandante": "Guarabira",
+   "placar": "2-1",
+   "visitante": "União",
+   "code": "CB62BBE3CD4F4B2054A8E30B18B7BA72",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-23",
+   "mandante": "Santos",
+   "placar": "0-1",
+   "visitante": "5 de Agosto",
+   "code": "BE819D4AF6244CA5A963A4AABADF9BFE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-26",
+   "mandante": "Campinense",
+   "placar": "3-2",
+   "visitante": "União",
+   "code": "FB53320A92086A40C8AD2EAFAE8925BD",
+   "nota": "[Campinense comprou o mando de campo]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-28",
+   "mandante": "Treze",
+   "placar": "2-1",
+   "visitante": "Esporte",
+   "code": "A0511450ADB8EA4564CA80A19BD85469",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-11-28",
+   "mandante": "Guarabira",
+   "placar": "1-4",
+   "visitante": "Botafogo",
+   "code": "DF3CCAAEFF5CEDA9787AB4A34C810D3A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-12-05",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "4E6AB9751D882077741363620B499811",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-12-05",
+   "mandante": "Esporte",
+   "placar": "1-3",
+   "visitante": "Nacional",
+   "code": "9BAC6EE4498D9629D4EBD61640B9AEAD",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1965-12-05",
+   "mandante": "Campinense",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "63282A735D6BF31E08770500E75764E7",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-08",
+   "mandante": "União",
+   "placar": "0-3",
+   "visitante": "Treze",
+   "code": "1377796FD659BE1EFDFBD2BD752037DE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-08",
+   "mandante": "Nacional",
+   "placar": "3-1",
+   "visitante": "Botafogo",
+   "code": "74A8B5399F3D69862D797465F8EA2018",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-08",
+   "mandante": "Campinense",
+   "placar": "3-2",
+   "visitante": "Guarabira",
+   "code": "0FD62245A6B801F43D222CDB2B0B5AF1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-12",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "Campinense",
+   "code": "261CDDD8200076322834A5E43D8402ED",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-12",
+   "mandante": "Treze",
+   "placar": "4-0",
+   "visitante": "Nacional",
+   "code": "9A62FD1B88248D0B2870E76318A4222E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-12",
+   "mandante": "Guarabira",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "BFB610616DB6D74A97CCBDCE069C31DC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-15",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "União",
+   "code": "DA1EE88CE5DDC51CED16AA30A393368B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-15",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Treze",
+   "code": "C7D2BF51FAE08FDBBC7F3E937B8D5EA2",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1965-12-15",
+   "mandante": "Nacional",
+   "placar": "2-3",
+   "visitante": "Guarabira",
+   "code": "D1B7157A7103F1B3B34EC6333141BB69",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-09",
+   "mandante": "Botafogo",
+   "placar": "1-4",
+   "visitante": "Campinense",
+   "code": "BE019BF774A791969E88C2CAFB0E06B0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-09",
+   "mandante": "Guarabira",
+   "placar": "2-3",
+   "visitante": "Treze",
+   "code": "701406A2FA0B5C7C294F457886C7B9EB",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-09",
+   "mandante": "Nacional",
+   "placar": "1-2",
+   "visitante": "União",
+   "code": "4FA0920D44AF05573C560DF54F546874",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-12",
+   "mandante": "Treze",
+   "placar": "5-0",
+   "visitante": "Botafogo",
+   "code": "385CD028F4E8F9A189F456E48C4FF835",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-12",
+   "mandante": "União",
+   "placar": "0-1",
+   "visitante": "Guarabira",
+   "code": "19E9DCC857BB4AE85873B74ABAD0B208",
+   "nota": "[Guarabira perdeu os pontos da partida por utilizar um jogador irregular]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-12",
+   "mandante": "Nacional",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "DA38DEC8FBF5517AF0ACADF33DD7CA6D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-15",
+   "mandante": "Campinense",
+   "placar": "2-1",
+   "visitante": "Guarabira",
+   "code": "51A423496C6F41BB929F3FDAECC4EA42",
+   "nota": "[Campinense comprou o mando de campo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-16",
+   "mandante": "Treze",
+   "placar": "2-2",
+   "visitante": "União",
+   "code": "236DD5FF984957C2A9BC5A1762F6968B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-16",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Nacional",
+   "code": "D41E76E5AE9BD690614F030F3F3402F1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-18",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Nacional",
+   "code": "A59A20C42A9BB289C14F554EF70036C2",
+   "nota": "[Treze comprou o mando de campo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-19",
+   "mandante": "Campinense",
+   "placar": "0-0",
+   "visitante": "União",
+   "code": "687041A35956B6B40809CAB6EDC42F6B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-19",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "Guarabira",
+   "code": "ABD2A76A6F5EBFB6B99F9D3DC095487B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-23",
+   "mandante": "Nacional",
+   "placar": "2-1",
+   "visitante": "Guarabira",
+   "code": "8E42EE65489E2CD5B8EFB6F0155C7D2A",
+   "nota": "[Nacional comprou o mando de campo]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-23",
+   "mandante": "Treze",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "0DD9B598ED7840E48B36633D7A2769ED",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-23",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "Botafogo",
+   "code": "C86C3DDE6ED72597DB1A9BBBC4B4DA73",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-26",
+   "mandante": "União",
+   "placar": "-",
+   "visitante": "Nacional",
+   "code": "8DB860A5E86A1ECCC5BA6DB12A92C917",
+   "nota": "[Dúvida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-26",
+   "mandante": "Treze",
+   "placar": "4-0",
+   "visitante": "Guarabira",
+   "code": "A94913CC2B3697572F496EDC2DF58989",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-27",
+   "mandante": "Campinense",
+   "placar": "3-0",
+   "visitante": "Botafogo",
+   "code": "81732F1D56A10117C11215690F80412E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-30",
+   "mandante": "Campinense",
+   "placar": "2-1",
+   "visitante": "Nacional",
+   "code": "BD1E76F972F7EC21D71F159B415801E9",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-30",
+   "mandante": "Guarabira",
+   "placar": "1-2",
+   "visitante": "União",
+   "code": "BD77125D87436EFC35A3DEF48B891D0D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1966-01-30",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Treze",
+   "code": "CBD46445ADC161B9236CD2834E517103",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1966-02-06",
+   "mandante": "Campinense",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "09169BA19144E3D9511BE8C0DF644985",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1966-02-13",
+   "mandante": "Botafogo",
+   "placar": "0-0",
+   "visitante": "Campinense",
+   "code": "67A8234FBF477C816777B5F577AA26FF",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1966-02-19",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Campinense",
+   "code": "4F273A8C2064FE968A46A5E72622E6F4",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=A8298DCC1EC3F4F4F80881FC7ADD403E&lang=pt-br",
+ "campeao": "Campinense"
+}

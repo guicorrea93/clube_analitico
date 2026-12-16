@@ -1,0 +1,273 @@
+{
+ "jogos_registrados": "29",
+ "jogos_com_resultado": "28",
+ "gols": "149",
+ "completude": "59.60",
+ "artilheiro": null,
+ "observacoes": "Primeira competição pela Federação Desportiva de Football. Pesquisa: Jonatas Rodrigues e Vítor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1941-04-13",
+   "mandante": "Palmeiras",
+   "placar": "4-0",
+   "visitante": "Sport",
+   "code": "21CCF1044DADF92019535F9C83E31A53",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-04-27",
+   "mandante": "Auto Esporte",
+   "placar": "2-6",
+   "visitante": "Botafogo",
+   "code": "B3B6C3D6E53EC4B22BA31D31A50C5507",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-05-04",
+   "mandante": "Felipeia",
+   "placar": "4-3",
+   "visitante": "Treze",
+   "code": "11C0B59F785113C64B33FAF74340268C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-05-11",
+   "mandante": "Sport",
+   "placar": "2-11",
+   "visitante": "Auto Esporte",
+   "code": "23036AE7EFA219D512FC0AE8C2C24060",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-05-18",
+   "mandante": "Botafogo",
+   "placar": "6-0",
+   "visitante": "Palmeiras",
+   "code": "19B531BB51E032AF28CA5C2EA90AE97E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-05-25",
+   "mandante": "Auto Esporte",
+   "placar": "3-4",
+   "visitante": "Felipeia",
+   "code": "4201F477F7231C0FEE377D9558D68D20",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-06-01",
+   "mandante": "Botafogo",
+   "placar": "16-1",
+   "visitante": "Sport",
+   "code": "1D47E8D81AA2E49BE3F338111E14329C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-06-08",
+   "mandante": "Palmeiras",
+   "placar": "WO-0",
+   "visitante": "Treze",
+   "code": "C979B64BEDC329B9E5B3270097D71B4B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-06-15",
+   "mandante": "Felipeia",
+   "placar": "4-2",
+   "visitante": "Botafogo",
+   "code": "44D8EB588B37FF43220402A15A8EA835",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-06-22",
+   "mandante": "Palmeiras",
+   "placar": "WO-0",
+   "visitante": "Auto Esporte",
+   "code": "FD294795A09206D4906494EEB6DA2884",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-06-29",
+   "mandante": "Sport",
+   "placar": "1-9",
+   "visitante": "Felipeia",
+   "code": "7A4AC7CAE961E30CDEB1197DA6FB211C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-07-06",
+   "mandante": "Botafogo",
+   "placar": "WO-0",
+   "visitante": "Treze",
+   "code": "92641B75E67016660220CB1047F96185",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-07-06",
+   "mandante": "Felipeia",
+   "placar": "4-4",
+   "visitante": "Palmeiras",
+   "code": "8C16103EF5159AD9D6498A12F3793A98",
+   "nota": "[Felipeia conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1941-07-13",
+   "mandante": "Auto Esporte",
+   "placar": "WO-0",
+   "visitante": "Treze",
+   "code": "04C6598C10B3780B89A23B3DF1209323",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Sport",
+   "placar": "WO-0",
+   "visitante": "Treze",
+   "code": "31DB8D9F73E5C4AB848E5CD0308E8A6F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-07-27",
+   "mandante": "Sport",
+   "placar": "2-5",
+   "visitante": "Palmeiras",
+   "code": "B8E11065BFB9686DACA3ED2B6012FE4F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-08-10",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Felipeia",
+   "code": "9D7E4C872D73571FDC48EFB1C6D97BC1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-08-10",
+   "mandante": "Auto Esporte",
+   "placar": "WO-0",
+   "visitante": "Botafogo",
+   "code": "6BD3DAEC0C8671E913905FC39ADA482C",
+   "nota": "[Cancelado] [Botafogo não compareceu ao jogo e foi desligado da liga]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-08-17",
+   "mandante": "Auto Esporte",
+   "placar": "WO-0",
+   "visitante": "Sport",
+   "code": "44CAEE7BEB456C4ABA39FA5ADCCCFEA2",
+   "nota": "[Sport recusou-se a jogar em função das chuvas]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-08-24",
+   "mandante": "Sport",
+   "placar": "0-15",
+   "visitante": "Treze",
+   "code": "33CF3F035CD57D413162978365BBBB27",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-08-31",
+   "mandante": "Felipeia",
+   "placar": "7-4",
+   "visitante": "Auto Esporte",
+   "code": "C6139B09E85B5BA89B449B4A3D41465C",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-09-07",
+   "mandante": "Auto Esporte",
+   "placar": "0-WO",
+   "visitante": "Palmeiras",
+   "code": "3E4A300DE809E20478A2D15FE695210E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-09-14",
+   "mandante": "Felipeia",
+   "placar": "7-3",
+   "visitante": "Sport",
+   "code": "021AEDD75D120BC216D5E15A1FABE82B",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-09-14",
+   "mandante": "Treze",
+   "placar": "WO-0",
+   "visitante": "Palmeiras",
+   "code": "06F7102613FEFA8BC6A31E2973CBB1EE",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-09-21",
+   "mandante": "Palmeiras",
+   "placar": "4-1",
+   "visitante": "Felipeia",
+   "code": "F06F698364BB2480C108D13E0457934E",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1941-09-21",
+   "mandante": "Treze",
+   "placar": "WO-0",
+   "visitante": "Auto Esporte",
+   "code": "6B61BD2B9F4CDB040ED11275A2806BFD",
+   "nota": "[Treze conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1941-11-25",
+   "mandante": "Felipeia",
+   "placar": "2-5",
+   "visitante": "Treze",
+   "code": "03EDDE572F4CDC205BE6A7B321BDDD0B",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1941-11-30",
+   "mandante": "Treze",
+   "placar": "0-2",
+   "visitante": "Felipeia",
+   "code": "F5600F5068A8C79A4D67E340DC98737E",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1941-12-14",
+   "mandante": "Treze",
+   "placar": "4-1",
+   "visitante": "Felipeia",
+   "code": "1129C6A099FE4F4FD8720FF5D967C205",
+   "nota": "[Treze campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=FC2A745DF5595999A50E2F8A29288C95&lang=pt-br",
+ "campeao": "Treze"
+}

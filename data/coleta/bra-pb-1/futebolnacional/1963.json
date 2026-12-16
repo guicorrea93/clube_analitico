@@ -1,0 +1,417 @@
+{
+ "jogos_registrados": "45",
+ "jogos_com_resultado": "45",
+ "gols": null,
+ "completude": "58.50",
+ "artilheiro": null,
+ "observacoes": null,
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-01",
+   "mandante": "Santos",
+   "placar": "1-4",
+   "visitante": "União",
+   "code": "4B52128F2CAA2748287771829528522E",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-04",
+   "mandante": "Red Cross",
+   "placar": "1-0",
+   "visitante": "Grêmio",
+   "code": "725F93F81CF3FB63289D4A5F549998B6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-11",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Treze",
+   "code": "F025D447D75347DA6E2FCD50930F1233",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-11",
+   "mandante": "Campinense",
+   "placar": "1-0",
+   "visitante": "Red Cross",
+   "code": "C471E9F6D1BC642E8B20EC30CB23B97C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-15",
+   "mandante": "Treze",
+   "placar": "3-0",
+   "visitante": "Santos",
+   "code": "2315659AF379BF314C21C954736A5B3A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-18",
+   "mandante": "Grêmio",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "B32018C9189BAA117A0DA70A91FB5D99",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-22",
+   "mandante": "União",
+   "placar": "5-5",
+   "visitante": "Treze",
+   "code": "B3EF1824601E61DDE560C954002BD3C7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-09-25",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Campinense",
+   "code": "812154DB20C14DCE7BB30341C6F5FF4F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-02",
+   "mandante": "Santos",
+   "placar": "0-5",
+   "visitante": "Grêmio",
+   "code": "7E4BC5438592CCDB03EE155C423E758F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-06",
+   "mandante": "Red Cross",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "8D075F64A88F9F5BD44D8A02283242A1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-09",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "União",
+   "code": "3236A8CB2BD291898D2B70621E809D58",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-13",
+   "mandante": "Treze",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "39416161522AA216C20594D9B3EC6DEE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-16",
+   "mandante": "União",
+   "placar": "0-2",
+   "visitante": "Campinense",
+   "code": "C0A6DC4EA637DD9FB906EA938B74505F",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-20",
+   "mandante": "Campinense",
+   "placar": "1-1",
+   "visitante": "Treze",
+   "code": "C50F9539ABBA692C306B7BAA296617D4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-20",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "EA69446985BFBBA8347D1CA9436CEECE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-23",
+   "mandante": "Red Cross",
+   "placar": "0-5",
+   "visitante": "União",
+   "code": "B4B78BD7714834B27EE4CA960EED0141",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-27",
+   "mandante": "Grêmio",
+   "placar": "0-1",
+   "visitante": "Campinense",
+   "code": "9AE1363BBFF49D765EB54B5ED72FA2EB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-30",
+   "mandante": "Treze",
+   "placar": "4-1",
+   "visitante": "Red Cross",
+   "code": "82F59A78A25B9E3A31D8DA3E604FC142",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-10-30",
+   "mandante": "União",
+   "placar": "1-1",
+   "visitante": "Botafogo",
+   "code": "811A18136F081F31696A21D978EFC0CE",
+   "nota": "[Com este resultado o Campinense conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-11-03",
+   "mandante": "Campinense",
+   "placar": "7-1",
+   "visitante": "Santos",
+   "code": "90AC3A96942C1E9DD83023DB9E527024",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1963-11-06",
+   "mandante": "Red Cross",
+   "placar": "1-4",
+   "visitante": "Santos",
+   "code": "2AFA349E4772F5021E056FBD306831CD",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-11-24",
+   "mandante": "Santos",
+   "placar": "1-0",
+   "visitante": "Botafogo",
+   "code": "F9377D95F07BBA55BA1FF5C34C747FD5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-11-27",
+   "mandante": "Botafogo",
+   "placar": "2-0",
+   "visitante": "Red Cross",
+   "code": "E56B3EFBF4E95C7EFBF837103DF92F6D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-01",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Santos",
+   "code": "236B6E01345713B7CA7CF4B9714AF4D3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-04",
+   "mandante": "União",
+   "placar": "2-1",
+   "visitante": "Santos",
+   "code": "6C1F8B30B9020E6F941B2F9EF5A7ACDC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-08",
+   "mandante": "União",
+   "placar": "6-3",
+   "visitante": "Red Cross",
+   "code": "64D473DC4A4063147DB5B1F973039E8D",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-11",
+   "mandante": "Santos",
+   "placar": "0-2",
+   "visitante": "Campinense",
+   "code": "44FAB271945A6964E55E1CFF7ED8D7F6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-11",
+   "mandante": "Treze",
+   "placar": "2-1",
+   "visitante": "Botafogo",
+   "code": "06EBC4780C5B5563DF74F64DDA3B0C49",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1963-12-15",
+   "mandante": "Red Cross",
+   "placar": "1-5",
+   "visitante": "Campinense",
+   "code": "7FAB0793C9EAF0DE288970CB81AE99C5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-04",
+   "mandante": "Treze",
+   "placar": "6-0",
+   "visitante": "Santos",
+   "code": "832593522CF166F969F43EACA9A90536",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-05",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Grêmio",
+   "code": "F5199CD1316408C6A1896DF013590FEC",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-08",
+   "mandante": "Santos",
+   "placar": "4-2",
+   "visitante": "Red Cross",
+   "code": "53A18D4500B67720D77BA1DE952C58CA",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-12",
+   "mandante": "Grêmio",
+   "placar": "1-2",
+   "visitante": "Treze",
+   "code": "F03ACAA725053F086557F88481592F14",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-12",
+   "mandante": "Campinense",
+   "placar": "5-0",
+   "visitante": "União",
+   "code": "DA6FB5CF53F8B9F18A1749A0921885E3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-15",
+   "mandante": "Botafogo",
+   "placar": "4-2",
+   "visitante": "Grêmio",
+   "code": "EE3EA826D9C2B56FD805EECB6129A603",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-15",
+   "mandante": "Treze",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "3383A7F07C21A11452A2F376F761E1A0",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-18",
+   "mandante": "Treze",
+   "placar": "7-1",
+   "visitante": "Red Cross",
+   "code": "CF0B571686B553C08BE50601C591E4C3",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-19",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Botafogo",
+   "code": "4ED5E0D878C6B1C05747FD2713E8908F",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-22",
+   "mandante": "União",
+   "placar": "1-2",
+   "visitante": "Grêmio",
+   "code": "66903C128D8395BC1FCA01978D98C659",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-26",
+   "mandante": "Botafogo",
+   "placar": "1-1",
+   "visitante": "União",
+   "code": "C90BED889A2A414A6F37C90223465B40",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-26",
+   "mandante": "Treze",
+   "placar": "1-0",
+   "visitante": "Campinense",
+   "code": "5FCC6AA295093679C0890E07050B60C5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1964-01-29",
+   "mandante": "Grêmio",
+   "placar": "1-0",
+   "visitante": "Red Cross",
+   "code": "A7B05D4B2321F5ECC32FA115313DE96D",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1964-01-30",
+   "mandante": "Treze",
+   "placar": "1-1",
+   "visitante": "Campinense",
+   "code": "18556C8E353FFD265AB93779458DD489",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1964-02-02",
+   "mandante": "Campinense",
+   "placar": "2-0",
+   "visitante": "Treze",
+   "code": "A7CEBA45408228374767ED2406BF73AD",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1964-02-06",
+   "mandante": "Campinense",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "7E85A1CFA862206E035767406382E8F8",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=476311497F1DF99F5B0B824D7EC005DD&lang=pt-br",
+ "campeao": "Campinense"
+}

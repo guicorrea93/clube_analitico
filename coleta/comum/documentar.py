@@ -29,7 +29,7 @@ RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
 COMPETICOES = ["bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "bra-sp-2", "bra-rj-1", "bra-mg-1", "bra-rs-1",
                "bra-pr-1", "bra-ce-1", "bra-go-1", "bra-sc-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "bra-pa-1", "bra-mt-1", "bra-am-1",
-               "bra-rn-1"]
+               "bra-rn-1", "bra-pb-1"]
 
 # o que falta em cada competição (manter à mão; a ordem geral está em COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
@@ -321,6 +321,22 @@ PENDENCIAS: dict[str, list[str]] = {
         "O ogol tem jogos de 2001 em diante.",
         "Tabelas divergentes a explicar (131, contra 229 que batem; mais em 1981, 1987, 1988 e 1994). 45 casos de clube com 2 "
         "jogos no mesmo dia. Autores dos gols: 15%. Cartões: só jogo a jogo, pela ficha do ogol.",
+    ],
+    "bra-pb-1": [
+        "Escopo de 16/12/2026: 1919 a 2026, 104 edições (fora 1908-1918, não oficiais; 1922, o Torneio Centenário, decisão do "
+        "Guilherme; 1930, abandonado; 1951, não realizado; 1985, não concluído; e 2027). 6 edições sem jogos (1920, 1921, "
+        "1924-1927), só com campeão (importar.PODIO_SEM_JOGOS). 1975: título dividido entre Treze, Campinense e Botafogo, sem "
+        "vice. 1929 pelo Futebol Nacional (D-60; sem página da RSSSF).",
+        "Vice por duas das três fontes (Wikipédia, Futebol Nacional e a classificação da página da RSSSF): VICE_PELA_WIKI, "
+        "VICE_PELA_TABELA e VICES_MANUAIS. 2001 sem vice (o Treze ganhou os dois turnos; sem acordo entre as fontes).",
+        "Identidade: os América, Santa Cruz e Internacional de João Pessoa dos anos 1920-1930 são clubes à parte dos de mesmo "
+        "nome do ogol (Caaporã, 1944; Santa Rita, 1939 e 1959); dois Nacionais (Patos e Cabedelo) e dois Atléticos "
+        "(Cajazeiras e Sousa); o Botafogo de Cajazeiras (1974) e o América de Esperança (1975-1979) à parte.",
+        "A revisar: 1929 (Futebol Nacional): Vasco x Palmeiras de 21/07 com um 2-2 e dois W.O., um para cada lado; 1986: as "
+        "datas da página se repetem entre os turnos (sem 2ª fonte); 1933 e 1937: os W.O. depois do abandono de clubes, todos "
+        "num dia só. 33 casos de clube com 2 jogos no mesmo dia; 18 jogos sem data.",
+        "Tabelas divergentes a explicar (142, contra 278 que batem; mais em 1982, 1983, 1988 e 1994). Autores dos gols: 11%. "
+        "O ogol tem jogos de 2001 em diante. Cartões: só jogo a jogo, pela ficha do ogol.",
     ],
 }
 

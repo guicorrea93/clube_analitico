@@ -1,0 +1,255 @@
+{
+ "jogos_registrados": "27",
+ "jogos_com_resultado": "18",
+ "gols": "79",
+ "completude": "57.24",
+ "artilheiro": null,
+ "observacoes": "O Auto Esporte desligou-se da liga após 24/05. O Cabo Branco desistiu da competição após 19/07. O Treze não jogou a final em protesto porque os 2 jogos seriam em João Pessoa. Pesquisa: Vitor Dias",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1942-03-29",
+   "mandante": "Cabo Branco",
+   "placar": "0-3",
+   "visitante": "Treze",
+   "code": "2D3FF830E92F8E0E15DE59BA80BF0AE7",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-04-05",
+   "mandante": "Astréa",
+   "placar": "6-0",
+   "visitante": "Palmeiras",
+   "code": "89D7E2EDF9640473758A27D474D24838",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-04-12",
+   "mandante": "Dolaport",
+   "placar": "3-3",
+   "visitante": "Treze",
+   "code": "23AAFAE5BE8A7BFABBA9BA379F613A80",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-04-21",
+   "mandante": "Cabo Branco",
+   "placar": "6-1",
+   "visitante": "Auto Esporte",
+   "code": "9A2865792CB7B9930B4173CA4E396796",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-04-26",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "Dolaport",
+   "code": "23F4813D13F139FD498976B158782AAA",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-05-03",
+   "mandante": "Astréa",
+   "placar": "2-6",
+   "visitante": "Treze",
+   "code": "1B86F9A31D34137EEEACFC38558264A4",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-05-10",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Palmeiras",
+   "code": "7C7DE51ECFF266A7E0B5CE50621DD9EB",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-05-17",
+   "mandante": "Cabo Branco",
+   "placar": "0-1",
+   "visitante": "Dolaport",
+   "code": "ED31F7A5755881387FC2846BB1D8ABDB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-05-24",
+   "mandante": "Auto Esporte",
+   "placar": "0-4",
+   "visitante": "Astréa",
+   "code": "EC8B6B6E9059339F67BE284CC4F5CE75",
+   "nota": "[Cancelado] [O Auto Esporte desfiliou-se após esta partida]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-05-31",
+   "mandante": "Palmeiras",
+   "placar": "2-3",
+   "visitante": "Treze",
+   "code": "EFD008410722C83B856B6E8B3443EEEB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-06-07",
+   "mandante": "Cabo Branco",
+   "placar": "2-3",
+   "visitante": "Astréa",
+   "code": "0F02B2ABD16BC132814E2D4CF2A2043B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-06-14",
+   "mandante": "Dolaport",
+   "placar": "2-2",
+   "visitante": "Astréa",
+   "code": "2F4D4FC279DF05777270681162CC542A",
+   "nota": "[Treze conquistou o 1º Turno]"
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1942-06-21",
+   "mandante": "Cabo Branco",
+   "placar": "6-2",
+   "visitante": "Palmeiras",
+   "code": "0BF2B932DDD966546F29FCD2B38C7F60",
+   "nota": ""
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Dolaport",
+   "placar": "-",
+   "visitante": "Auto Esporte",
+   "code": "B1220896E76B59BE4F90EB14429558FF",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Auto Esporte",
+   "placar": "-",
+   "visitante": "Treze",
+   "code": "67CB782B3257152C33BAD2ED4F820FEE",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-07-05",
+   "mandante": "Astréa",
+   "placar": "4-2",
+   "visitante": "Treze",
+   "code": "CE0C841FC294F651A35CC4BCEE1E1AC1",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-07-12",
+   "mandante": "Dolaport",
+   "placar": "2-2",
+   "visitante": "Palmeiras",
+   "code": "3E02D495CA1B438F7CC308A5D9BB5782",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-07-19",
+   "mandante": "Cabo Branco",
+   "placar": "0-3",
+   "visitante": "Astréa",
+   "code": "083EB84031303E43C7B469A3BD8E6C0C",
+   "nota": "[Cancelado] [Cabo Branco desistiu da competição após esta partida]"
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-07-26",
+   "mandante": "Palmeiras",
+   "placar": "2-5",
+   "visitante": "Treze",
+   "code": "1FC593D8F2D8058F95495AE3F047D876",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-08-09",
+   "mandante": "Palmeiras",
+   "placar": "1-6",
+   "visitante": "Astréa",
+   "code": "454E46B69DE5BA524FA5BD88758C05F6",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-08-16",
+   "mandante": "Dolaport",
+   "placar": "1-0",
+   "visitante": "Treze",
+   "code": "17354B07EF8D61095A9E4BA4719B5ED5",
+   "nota": ""
+  },
+  {
+   "fase": "2º Turno",
+   "data": "1942-08-23",
+   "mandante": "Astréa",
+   "placar": "3-2",
+   "visitante": "Dolaport",
+   "code": "847EEE55E35DE7C6B97A49BBE2AEA036",
+   "nota": "[Astréa conquistou o 2º Turno]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cabo Branco",
+   "placar": "-",
+   "visitante": "Dolaport",
+   "code": "C74759D62F074D91ADD4F4E2B5E87B99",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cabo Branco",
+   "placar": "-",
+   "visitante": "Palmeiras",
+   "code": "B35C11266B7A7BDE84BF27AB2040DBBD",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "__/__/____",
+   "data": null,
+   "mandante": "Cabo Branco",
+   "placar": "-",
+   "visitante": "Treze",
+   "code": "074A7598DA116B49C07377A6AB379257",
+   "nota": "[Cancelado]"
+  },
+  {
+   "fase": "Final",
+   "data": "1942-09-07",
+   "mandante": "Astréa",
+   "placar": "WO-0",
+   "visitante": "Treze",
+   "code": "175A0406FCF61505BA0C45C2AEDD2825",
+   "nota": "[Astréa campeão]"
+  },
+  {
+   "fase": "Final",
+   "data": "1943-09-06",
+   "mandante": "Astréa",
+   "placar": "WO-0",
+   "visitante": "Treze",
+   "code": "241279AFF95D20CB484E170E243EFF14",
+   "nota": ""
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B6C281018D8DACC5A2F6BE2B294B6849&lang=pt-br",
+ "campeao": "Astréa"
+}

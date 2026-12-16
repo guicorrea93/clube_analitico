@@ -1,0 +1,291 @@
+{
+ "jogos_registrados": "31",
+ "jogos_com_resultado": "31",
+ "gols": "173",
+ "completude": "56.50",
+ "artilheiro": null,
+ "observacoes": "Pesquisa: Vitor Dias e Jonatas Rodrigues",
+ "jogos": [
+  {
+   "fase": "1º Turno",
+   "data": "1940-04-14",
+   "mandante": "Palmeiras",
+   "placar": "1-2",
+   "visitante": "Sport",
+   "code": "057BA9E10C5060B55FF88BF5245B9775",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-04-21",
+   "mandante": "Auto Esporte",
+   "placar": "4-2",
+   "visitante": "Treze",
+   "code": "154C8F15CC3D5991A9958A961BF1B331",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-04-28",
+   "mandante": "Botafogo",
+   "placar": "4-4",
+   "visitante": "Felipeia",
+   "code": "794217D618F7F9928CE95CD16B5D039C",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-05-05",
+   "mandante": "Sport",
+   "placar": "2-5",
+   "visitante": "Auto Esporte",
+   "code": "BB7F32B776E105052C50E70F04E7BAD5",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-05-12",
+   "mandante": "Felipeia",
+   "placar": "2-4",
+   "visitante": "Treze",
+   "code": "771EE7080151E1C72B85577676502B35",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-05-19",
+   "mandante": "Auto Esporte",
+   "placar": "8-2",
+   "visitante": "Palmeiras",
+   "code": "CC0DB9DAC7F1818B114F467FF8809D2B",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-05-26",
+   "mandante": "Botafogo",
+   "placar": "5-1",
+   "visitante": "Sport",
+   "code": "C0879907AB42A4290043087080F1F208",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-06-02",
+   "mandante": "Felipeia",
+   "placar": "0-1",
+   "visitante": "Palmeiras",
+   "code": "32FBCDDDBCEAEFABB1F5BE2FF18C0AAE",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-06-09",
+   "mandante": "Sport",
+   "placar": "1-5",
+   "visitante": "Treze",
+   "code": "4B0B0B245AAEF38086382D28CD814C45",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-06-16",
+   "mandante": "Palmeiras",
+   "placar": "2-2",
+   "visitante": "Botafogo",
+   "code": "7380245D291084A7A84C23DB509207D6",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-06-23",
+   "mandante": "Felipeia",
+   "placar": "0-5",
+   "visitante": "Auto Esporte",
+   "code": "CAB5CC356E9E4C566CC5B56D6C29A638",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-06-30",
+   "mandante": "Palmeiras",
+   "placar": "3-6",
+   "visitante": "Treze",
+   "code": "DD001B111C1AE002C236FB64155DFBAB",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-07-07",
+   "mandante": "Auto Esporte",
+   "placar": "0-1",
+   "visitante": "Botafogo",
+   "code": "3A340BDAE360EECE34D6ED10B2287BC8",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-07-14",
+   "mandante": "Sport",
+   "placar": "2-10",
+   "visitante": "Felipeia",
+   "code": "B83D312A25BB39207BF5839247A220E1",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno",
+   "data": "1940-07-21",
+   "mandante": "Botafogo",
+   "placar": "2-1",
+   "visitante": "Treze",
+   "code": "A5A5CAFD2B72D36FF79E09A40F5CAB8A",
+   "nota": ""
+  },
+  {
+   "fase": "1º Turno - Desempate",
+   "data": "1940-07-28",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Botafogo",
+   "code": "75EE5A0FF7773C7F25196AEC4C7DF1C9",
+   "nota": "[Botafogo conquistou o 1º Turno]"
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-08-11",
+   "mandante": "Felipeia",
+   "placar": "3-4",
+   "visitante": "Botafogo",
+   "code": "0F8D8CE8BBBACF7F6556E0963C311489",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-08-18",
+   "mandante": "Palmeiras",
+   "placar": "4-2",
+   "visitante": "Auto Esporte",
+   "code": "6B0C23C4185E6E4A75D59BDB3DDED48D",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-08-25",
+   "mandante": "Felipeia",
+   "placar": "3-1",
+   "visitante": "Treze",
+   "code": "DF5290CB64E36EE2D12024E200C312DE",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-09-01",
+   "mandante": "Auto Esporte",
+   "placar": "4-2",
+   "visitante": "Felipeia",
+   "code": "E7FE2DE356A391F4850864863677F654",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-09-15",
+   "mandante": "Palmeiras",
+   "placar": "0-5",
+   "visitante": "Treze",
+   "code": "8D8C0005E04FB4479F5B17F6B6335BF6",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-09-22",
+   "mandante": "Palmeiras",
+   "placar": "1-4",
+   "visitante": "Felipeia",
+   "code": "609C080093F1568CBE048DD98F04C937",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-09-29",
+   "mandante": "Botafogo",
+   "placar": "0-1",
+   "visitante": "Treze",
+   "code": "2FCDE1093B23AD7AE80CE748C183D3AF",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-10-06",
+   "mandante": "Botafogo",
+   "placar": "6-1",
+   "visitante": "Palmeiras",
+   "code": "1B47C4694C43F0DAADE4879A32074527",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-10-20",
+   "mandante": "Auto Esporte",
+   "placar": "0-2",
+   "visitante": "Treze",
+   "code": "FEFDE160D18432B28E885064860DC4DE",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno",
+   "data": "1940-10-27",
+   "mandante": "Botafogo",
+   "placar": "4-3",
+   "visitante": "Auto Esporte",
+   "code": "A6F43B2077FC8DCF3E4EDCCFA88A8A89",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno - Desempate",
+   "data": "1940-10-30",
+   "mandante": "Botafogo",
+   "placar": "2-2",
+   "visitante": "Treze",
+   "code": "6DCCA9F9486D5AC11A526D52E726281E",
+   "nota": ""
+  },
+  {
+   "fase": "2ÂºÂ Turno - Desempate",
+   "data": "1940-11-10",
+   "mandante": "Botafogo",
+   "placar": "3-3",
+   "visitante": "Treze",
+   "code": "D8FD410205E31570D35234361D906608",
+   "nota": "[Pro 1-2] [Treze conquistou o 2º Turno]"
+  },
+  {
+   "fase": "Final",
+   "data": "1940-11-15",
+   "mandante": "Botafogo",
+   "placar": "3-1",
+   "visitante": "Treze",
+   "code": "9748EF20DCACA29795B2969BF81DDE23",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1940-11-24",
+   "mandante": "Treze",
+   "placar": "5-3",
+   "visitante": "Botafogo",
+   "code": "9A9BBD3A0186B81C66F2372B72DBADEA",
+   "nota": ""
+  },
+  {
+   "fase": "Final",
+   "data": "1940-12-29",
+   "mandante": "Botafogo",
+   "placar": "3-6",
+   "visitante": "Treze",
+   "code": "7925B088D39252EE8C567A6D30A8CCBA",
+   "nota": "[Treze campeão]"
+  }
+ ],
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=0B408CBACC20502B01F0396766B4C373&lang=pt-br",
+ "campeao": "Treze"
+}
