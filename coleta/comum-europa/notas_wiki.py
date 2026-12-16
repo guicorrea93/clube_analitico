@@ -90,6 +90,59 @@ REGRAS: list[tuple[re.Pattern, callable]] = [
 
 # frases sem regra: a tradução (None = descartada). Chave = a nota como vem da Wikipédia (sem o ponto final).
 MANUAL: dict[str, str | None] = {
+    # Romênia (rou-1)
+    'G 2-0 O; O 1-0 G; O 3-1 B; B 3-0 O; G 2-0 B; B 3-1 G': 'confronto direto: G 2-0 O; O 1-0 G; O 3-1 B; B 3-0 O; G 2-0 B; B 3-1 G',
+    'A 2–0 P; P 1-0 A; A 3–1 R; R 2–1 A; P 4-1 R; R 2–1 P': 'confronto direto: A 2-0 P; P 1-0 A; A 3-1 R; R 2-1 A; P 4-1 R; R 2-1 P',
+    'Rapid București had 1 point deducted for walking off in round 13':
+        '1 ponto a menos por abandonar o campo na 13ª rodada',
+    'OȚE: 8 pts; GLO: 5 pts; POL: 2 pts': 'confronto direto: Oțelul 8 pontos, Gloria 5, Politehnica 2',
+    'Argeș Pitești 0-3 Național București; Național București 0-2 Argeș Pitești':
+        'confronto direto: Argeș Pitești 0-3 Național București; Național București 0-2 Argeș Pitești',
+    'Timișoara were docked 6 points after not respecting a ruling from CAS. However, this decision was revoked by the CAS on '
+    '11 June 2009': '6 pontos a menos por não cumprir uma decisão do CAS; a punição foi anulada pelo CAS em 11/06/2009',
+    'Oțelul Galați were deducted two points because of debts owed to agent Codoban Tătar Ionel':
+        '2 pontos a menos por dívidas com o empresário Codoban Tătar Ionel',
+    'OȚE 0-1 CEA; CEA 2-0 OȚE': 'confronto direto: Oțelul 0-1 Ceahlăul; Ceahlăul 2-0 Oțelul',
+    'BRA: 8 pts; ACS: 4 pts; SĂG: 3 pts': 'confronto direto: Brașov 8 pontos, ACS Poli 4, Săgeata 3',
+    'CFR Cluj were deducted ten points for failing to comply with licensing requirements':
+        '10 pontos a menos por descumprir as regras de licenciamento',
+    'Petrolul Ploiești were deducted six points for failing to comply with licensing requirements':
+        '6 pontos a menos por descumprir as regras de licenciamento',
+    'ACS Poli Timișoara were not relegated because the winners of 2015–16 Liga II, Rapid București, were excluded from Liga '
+    'I after the club went to dissolution':
+        'não caiu: o campeão da Liga II de 2015/16, o Rapid București, foi excluído da Liga I ao ser dissolvido',
+    'CFR Cluj were deducted six points for failing to comply with licensing requirements':
+        '6 pontos a menos por descumprir as regras de licenciamento',
+    'Pandurii Târgu Jiu were deducted six points (three for failing to comply with licensing requirements and three as '
+    'penalty points)': '6 pontos a menos (3 por descumprir as regras de licenciamento e 3 de punição)',
+    'Poli Timișoara were deducted 14 points; eight points for failing to get enough points in the previous season and six '
+    'points for failing to comply with licensing requirements':
+        '14 pontos a menos: 8 por não ter feito pontos suficientes na temporada anterior e 6 por descumprir as regras de '
+        'licenciamento',
+    'Târgu Mureș were deducted nine points for failing to comply with licensing requirements':
+        '9 pontos a menos por descumprir as regras de licenciamento',
+    'Astra is ahead of Viitorul on head-to-head results: Astra–Viitorul 3–1, Viitorul–Astra 1–1':
+        'à frente do Viitorul pelo confronto direto: Astra 3-1 Viitorul, Viitorul 1-1 Astra',
+    'Concordia is ahead of Voluntari on head-to-head results: Voluntari–Concordia 0–1, Concordia–Voluntari 3–1':
+        'à frente do Voluntari pelo confronto direto: Voluntari 0-1 Concordia, Concordia 3-1 Voluntari',
+    'Astra Giurgiu were deducted 3 points due to financial reasons': '3 pontos a menos por razões financeiras',
+    'Points in the regular season: UTA 37, Gaz 33, Viitorul 31':
+        'pontos na fase regular: UTA 37, Gaz Metan 33, Viitorul 31',
+    'Points w/o rounding: Argeș 31.0, Dinamo 30.5': 'pontos sem o arredondamento: Argeș 31,0, Dinamo 30,5',
+    'Gaz Metan Mediaș were deducted 22 points due to financial reasons': '22 pontos a menos por razões financeiras',
+    'Academica were deducted 44 points due to financial reasons. They later dissolved and restarted under a new name called '
+    'HD Clinceni 2022': '44 pontos a menos por razões financeiras; depois o clube foi dissolvido e recomeçou como HD Clinceni 2022',
+    'Gaz Metan Mediaș were deducted 50 points due to financial reasons. They later withdrew and completed under the name of '
+    'ACS Mediaș 2022': '50 pontos a menos por razões financeiras; depois desistiu e terminou a temporada como ACS Mediaș 2022',
+    'Hermannstadt was deposed with 9 points due to financial debts': '9 pontos a menos por dívidas',
+    'Ranked on head-to-head points: Universitatea Craiova (4); Universitatea Cluj (1)':
+        'à frente pelos pontos no confronto direto: Universitatea Craiova 4, Universitatea Cluj 1',
+    'Ranked on head-to-head goal difference: Sepsi (+3); Hermannstadt (-3)':
+        'à frente pelo saldo no confronto direto: Sepsi +3, Hermannstadt -3',
+    'Ranked on head-to-head points: Politehnica Iași (4); Botoșani (1)':
+        'à frente pelos pontos no confronto direto: Politehnica Iași 4, Botoșani 1',
+    'Botoșani is ahead of Csíkszereda Miercurea Ciuc on points from the regular season':
+        'à frente do Csíkszereda Miercurea Ciuc pelos pontos da fase regular',
     # Suécia (swe-1)
     'Malmö FF were excluded from Allsvenskan after thirteen rounds for breaking the amateur rules by paying their players. '
     'Their thirteen match results are not included in the table of the other teams':

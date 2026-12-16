@@ -29,6 +29,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Húngaro | 124 (1901–2025/26) | 24015 | 0 | 0 | 114 | 206 / 43 | 0 | [hun-1](hun-1.md) |
 | Campeonato Croata | 35 (1992–2025/26) | 7010 | 0 | 0 | 41 | 78 / 3 | 0 | [cro-1](cro-1.md) |
 | Campeonato Sueco | 132 (1896–2026) | 17507 | 12053 | 14876 | 170 | 188 / 17 | 0 | [swe-1](swe-1.md) |
+| Campeonato Romeno | 108 (1909/10–2025/26) | 21657 | 30 | 0 | 143 | 215 / 11 | 0 | [rou-1](rou-1.md) |
 
 ## Pendências de todas as ligas
 
@@ -126,6 +127,10 @@ Nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 - **swe-1:** Sem datas na Allsvenskan antes de 1939/40 (o ogol não tem os jogos; a Wikipédia e a RSSSF só têm a matriz) e sem autores dos gols antes de 2009 (sem a ESPN), fora os das fichas da copa na Wikipédia em sueco.
 - **swe-1:** Algumas temporadas antigas em que a matriz (a Wikipédia en) não fecha por um gol ou um resultado com as duas tabelas (Wikipédia e RSSSF), que concordam entre si: fica a matriz nos jogos e os números publicados na classificação.
 - **swe-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 (com a 2ª divisão) e 2027.
+- **rou-1:** Sem os jogos de 1909/10 a 1920/21 (só a tabela final da Wikipédia; a de 1920/21 está incompleta, sem os gols), sem datas de 1932/33 a 1940/41 e de 1954 (só a matriz) e sem autores dos gols e cartões (a ESPN não tem a liga), fora os das fichas da Wikipédia no mata-mata de 1921/22 a 1931/32. No mata-mata, os jogos sem ficha ficam sem data e com o mando pela ordem da RSSSF.
+- **rou-1:** Datas do ogol sem 3ª fonte: dois jogos do mesmo clube no mesmo dia em 1961/62, 1981/82, 1989/90 e as rodadas 29 e 30 de 1994/95 (20/05/1995); cinco datas fora da temporada corrigidas para o mesmo dia e mês no ano dela e uma pelo football-data.
+- **rou-1:** 1920/21: campeão o Unirea Tricolor, pela Wikipédia (a lista da RSSSF dá o Venus, com dúvida); algumas temporadas da matriz (1933/34, 1940/41) não fecham com as tabelas: ficam os números publicados.
+- **rou-1:** Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a 1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.
 
 ## Com o agente de revisão
 
@@ -182,6 +187,10 @@ Decisões da coleta que a revisão confere.
 - **swe-1:** A copa Svenska Mästerskapet (1896 a 1925) pela Wikipédia em sueco (modelos {{Resultat}}): o vencedor do W.O. é quem joga a fase seguinte (a marca "w.o." da página às vezes fica no clube que desistiu); na final, o campeão da RSSSF; W.O. dos dois lados = não disputado. Classificação como no ger-1 antes da Bundesliga: campeão, vice, depois a fase alcançada e a campanha.
 - **swe-1:** Allsvenskan de 1924/25 a 1929/30: edições não oficiais (oficial = não), com o vencedor e o vice. Play-off do título (1982 a 1990): o campeão e o vice em 1º e 2º, depois a ordem da liga; os jogos do play-off ficam fora dos números. 1991 e 1992: a Mästerskapsserien com a metade dos pontos da 1ª fase.
 - **swe-1:** Identidade pelos links das duas Wikipédias (os mesmos artigos); "Örgryte IS 2" é o segundo time do Örgryte nas finais de 1897 e 1901. 1933/34: o Malmö FF, excluído depois de 13 rodadas, sem números.
+- **rou-1:** 1909/10 a 1920/21: só a tabela final da Wikipédia (sem jogos). 1921/22 a 1931/32: o mata-mata nacional pela RSSSF, com data, mando, estádio, árbitro e gols da ficha da Wikipédia quando ela tem o jogo; o vencedor do W.O. é quem joga a fase seguinte (na final, o campeão da RSSSF). Classificação como no ger-1 antes da Bundesliga.
+- **rou-1:** 1932/33, 1933/34 e 1937/38: dois grupos (matriz da Wikipédia) e final de ida e volta (RSSSF, sem data); o campeão e o vice pela final, os outros pela posição no grupo. Desde 2015/16, play-off e play-out com a metade dos pontos da fase regular (em ajuste_pontos).
+- **rou-1:** Identidade 1 (16/12/2026): FCSB = CCA/Steaua; Universitatea Craiova (CS) e FC U Craiova 1948; Farul antigo e FCV Farul (Viitorul); o Dinamo Orașul Stalin e o Dinamo Cluj juntos (Dinamo Brașov); os Politehnica Timișoara de 2002 a 2011 juntos com o FC Politehnica; o ogol de 1997/98 dá o Universitatea Cluj como CFR Cluj; o de 1954 a 1956, o Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.
+- **rou-1:** W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).
 
 ## Próximas ligas
 

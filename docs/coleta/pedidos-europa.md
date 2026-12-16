@@ -2406,3 +2406,67 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    a 1990 (a ordem da classificação), 1991 e 1992 (a metade dos pontos), as edições não oficiais e a identidade dos clubes
    da copa com nomes parecidos (Söderhamns IF, IK e SK; IK, IF e IS Göta; Enighet e GAK Enighet).
 8. **Próxima tarefa:** a Romênia (rank 22; a Escócia, 21, já está pronta), com o escopo para o Guilherme antes.
+
+## Recado de fim de coleta — rou-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **Competição:** `rou-1`, Campeonato Romeno, de 1909/10 a 2025/26: os 108 títulos da lista da RSSSF e da Wikipédia
+   (escopo A e identidade 1, aprovados pelo Guilherme em 16/12/2026). Os torneios de Bucareste e Ploiești de 1909/10 a
+   1920/21 (9 edições, só a tabela final), o campeonato nacional em mata-mata entre os campeões regionais de 1921/22 a
+   1931/32 (11 edições, como as finais alemãs no ger-1) e a Divizia A / Liga I de 1932/33 a 2025/26 (88). Ficam de fora o
+   torneio de guerra de 1942/43, as fases regionais de 1921/22 a 1931/32, os play-offs pela vaga europeia, as barragens
+   com a 2ª divisão e 2026/27.
+2. **Commit:** o deste recado ("Coleta Europa: Campeonato Romeno (rou-1), 1909/10 a 2025/26").
+3. **Números:** 108 edições, 21.657 jogos (20.370 com data), 59.299 gols, 30 com autor, 143 clubes; 79 das 88 edições da
+   liga fecham com as duas tabelas publicadas (Wikipédia e RSSSF); nas outras 9, uma das duas fecha e a outra difere
+   (anotado), menos 1933/34 e 1940/41 (item 5 f). Títulos iguais aos da Wikipédia, clube a clube (FCSB 28, Dinamo
+   București 18, CFR Cluj 8, Venus București 7, UTA Arad e Chinezul Timișoara 6, Universitatea Craiova 5...). Teste de
+   carga "-> OK"; varreduras da revisão: só os casos do item 6.
+4. **Pedidos ao banco e ao painel:**
+   - carregar `rou-1` (pacote em `data/coleta/rou-1/pacote/`); países: ROU e, para os clubes de Cernăuți e Chișinău do
+     mata-mata (Romênia na época), UKR e MDA;
+   - edições de quatro tipos no mesmo pacote: só a tabela (1909/10 a 1920/21, sem partidas: a varredura marca "na
+     classificação sem jogar"), o mata-mata (1921/22 a 1931/32), a liga de outono-primavera e a de ano civil (1950 a 1956);
+   - 1932/33, 1933/34 e 1937/38: fase "Primeira fase" com os grupos "Grupo 1" e "Grupo 2" e a fase "Final" (ida e
+     volta); o campeão e o vice pela final; os jogos da final fora dos números da classificação;
+   - desde 2015/16: play-off ("Grupo do título") e play-out ("Grupo de rebaixamento") com a metade dos pontos da fase
+     regular em `ajuste_pontos`;
+   - nomes da época (D-03) nas entradas `epoca:` do `nomes_fonte` (CCA e Steaua no FCSB, Juventus București no Petrolul,
+     Dinamo Orașul Stalin e Dinamo Cluj no Dinamo Brașov, Viitorul Constanța no FCV Farul...);
+   - escudos: os do ogol (calendários em `data/cache/ogol-rou-1/`, desde 1946/47).
+5. **Decisões tomadas, com o motivo:**
+   - (a) **base:** a matriz da Wikipédia (en) de 1932/33 a 1940/41 e em 1954; o ogol desde 1946/47, conferido com a matriz;
+     football-data desde 2012/13; o mata-mata pela RSSSF (roemhist.html), com data, mando, estádio, árbitro e gols das
+     fichas da Wikipédia quando ela tem o jogo; sem ESPN (a liga não está lá);
+   - (b) **1920/21:** campeão o Unirea Tricolor București, como a Wikipédia e a lista de campeões dela (a pesquisa do
+     Romeo Ionescu: vitória na final sobre o Venus, 3-2); a lista da RSSSF dá o Venus, com dúvida. **Pedir a confirmação
+     do Guilherme;**
+   - (c) **identidade (além do aprovado):** o Dinamo Orașul Stalin e o Dinamo Cluj de 1957/58 são um clube só ("Dinamo
+     Brasov becomes Dinamo Cluj", RSSSF; a Wikipédia liga os dois ao mesmo artigo); os Politehnica Timișoara de 2002 a 2011
+     (AEK, FCU) juntos com o FC Politehnica (a Wikipédia liga as mesmas temporadas ora a um artigo, ora ao outro); FC
+     Vaslui com o "CS Sporting Vaslui" (link de 2007/08 e 2008/09) e FC Gloria Buzău com o SCM Gloria Buzău (os dois
+     artigos para o mesmo time, até na mesma temporada); o Ferar Cluj (1946/47) separado do CFR Cluj, como os links,
+     embora a RSSSF diga que um virou o outro;
+   - (d) **ogol:** de 1954 a 1956, as edições dele têm o ano seguinte ("1955" = 1954) e o Dinamo Orașul Stalin vem com o
+     código do FC Brașov; em 1997/98, o Universitatea Cluj vem como CFR Cluj; um jogo de 13/07/2013 (Rapid x Concordia,
+     fase "POff") fica de fora; cinco datas fora da temporada viram o mesmo dia e mês no ano dela;
+   - (e) **matriz:** 1989/90, as linhas do Petrolul e do Politehnica Timișoara trocadas (fica o ogol, que fecha com as
+     tabelas); 2000/01, um jogo repetido; W.O. (3-0 que as tabelas contam sem gols) e derrota para os dois (1936/37,
+     1940/41) pelas notas da matriz e da RSSSF;
+   - (f) **1933/34 e 1940/41:** a matriz não fecha com as tabelas (que concordam entre si) em 2 clubes cada: ficam os
+     números publicados na classificação;
+   - (g) **não caiu** (14 casos, com o motivo e a fonte): a Segunda Arbitragem de Viena e os times operários proibidos
+     (1939/40), dissolvidos (Carmen 1947, Viitorul 1963, Victoria e Olt depois da Revolução de 1989), fusões e mudanças
+     (Ferar, Ciocanul, Astra 2003), desistências de 2021/22 e a troca de cadastro do Universitatea Craiova em 1991/92
+     (identidade 1).
+6. **O que não deu para fazer:**
+   - jogos de 1909/10 a 1920/21 (só a tabela), datas de 1932/33 a 1940/41 e de 1954, autores dos gols e cartões;
+   - a varredura marca: datas do ogol com dois jogos do mesmo clube no mesmo dia (1961/62, 1981/82, 1989/90 e as rodadas
+     29 e 30 de 1994/95), sem 3ª fonte (o worldfootball pediu pagamento e o romaniansoccer não tem as rodadas); "fase
+     fora de ordem" em 2020/21 e 2022/23 (o play-out começou um dia antes do play-off); "Grupo Grupo" nos anos de dois
+     grupos (como no hun-1).
+7. **Onde a revisão deve olhar primeiro:** 1920/21 (item 5 b), a identidade (item 5 c: Dinamo Brașov, Politehnica
+   Timișoara, Craiova e Farul), o mata-mata (o vencedor dos W.O. pela fase seguinte; mando sem ficha pela ordem da RSSSF)
+   e os anos de dois grupos com final.
+8. **Próxima tarefa:** a Ucrânia (rank 23), com o escopo para o Guilherme antes.

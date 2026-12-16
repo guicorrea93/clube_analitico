@@ -1,0 +1,16 @@
+{
+ "slug": "rou-1",
+ "nome": "Campeonato Romeno",
+ "nome_curto": "Romeno",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "ROU",
+ "pais_nome": "Romênia",
+ "regiao": null,
+ "confederacao": "UEFA",
+ "rotulo_painel": "Romeno",
+ "menu_painel": "Romênia · 1ª divisão",
+ "do_painel": "do Campeonato Romeno",
+ "o_painel": "o Campeonato Romeno",
+ "observacao": "Os 108 títulos da lista da RSSSF e da Wikipédia: os torneios de Bucareste e Ploiești de 1909/10 a 1920/21 (sem 1916-1919, guerra), o campeonato nacional em mata-mata entre os campeões regionais de 1921/22 a 1931/32 e a Divizia A desde 1932/33 (Liga I desde 2006/07; sem 1941/42 a 1945/46, guerra). Não inclui o torneio de guerra de 1942/43."
+}
