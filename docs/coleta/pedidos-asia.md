@@ -422,15 +422,14 @@ mesmo dia (2004/05 e 2018/19; os de 2018/19 são o IRN1-002, a seguir).
   (Saipa x Sepahan 2007/08) fica a 1 dia da RSSSF. Saíram os 5 casos de 2 jogos no mesmo dia de 2018/19. Emirados: 1 data
   nova (Al-Nasr 4-0 Dibba, 03/11/2016).
 - **IRN1-007:** "Sha. Sari" -> "Shahrdari Sari" (شهرداری ساری na tabela da Qods League 1989/90 da Wikipédia fa, com os
-  mesmos números). "Pas Hamedan (anos 1970)" = Pas Hamedan atual (decisão do Guilherme de 15/12, D-29 a): o artigo da
-  Wikipédia fa diz que o clube foi fundado em 1953, e em 2007 ele só recebeu a vaga do Pas Tehran (Pas Tehran ≠ Pas
-  Hamedan continua). A Wikipédia en dá 2007 como fundação: **falta uma terceira fonte**, para a revisão conferir.
+  mesmos números). O Pas Hamedan dos anos 1970 foi juntado ao atual neste commit, com a Wikipédia fa ("fundado em
+  1953") como prova; a junção foi desfeita na seção "Reconferência de 15/12 — RC5-120" abaixo.
 
 Teste de carga OK: `ksa-1` (69 edições, 5.968 jogos), `uae-1` (53, 4.581), `irn-1` (44, 6.754). Varreduras: Irã com só os
 2 casos de 2004/05 (já existiam), Emirados só as edições sem jogos.
 
-**Ao agente 1:** recarregar `ksa-1`, `uae-1` e `irn-1` (clube renomeado: "Sha. Sari" -> "Shahrdari Sari"; "Pas Hamedan (anos 1970)" sai, juntado ao Pas
-Hamedan).
+**Ao agente 1:** recarregar `ksa-1`, `uae-1` e `irn-1` (clube renomeado: "Sha. Sari" -> "Shahrdari Sari"; o Pas Hamedan dos anos 1970: ver RC5-120
+abaixo).
 
 ## Recado de fim de coleta — `qat-1` — 15/12/2026
 
@@ -464,3 +463,15 @@ Hamedan).
    as 4 correções do ogol e os 2 jogos "DA" de 2025/26; o desempate do rebaixamento de 2010/11 (Al-Ahli 11º, Al-Siliya
    12º e rebaixado); as identidades (Al-Khor, Al-Markhiya, Al-Duhail x El Jaish, Al-Oruba).
 8. **Próximo:** Tailândia (`tha-1`), com o escopo antes.
+
+## Reconferência de 15/12 — RC5-120 (IRN1-007, Pas Hamedan) — 16/12/2026
+
+- **RC5-120 / IRN1-007:** junção do Pas Hamedan desfeita, pela decisão do Guilherme de 15/12 registrada em
+  `docs/revisao/decisoes-guilherme.md`: o da fase regional da Local League de 1970/71 e 1971/72 volta a ser outro clube,
+  agora "Pas Hamedan (1970)" (no padrão do "Paykan (1967)"; `POR_ANO` do `clubes_irn.py`), e o Pas Hamedan atual é o de
+  2007 (o "fundado em 1953" da Wikipédia fa é o ano do Pas Tehran). O comentário do `clubes_irn.py`, a pendência do
+  `documentar.py` e o COMECE-AQUI foram corrigidos; a seção de 15/12 acima diz agora que a junção foi desfeita.
+  Teste de carga OK: `irn-1` (44 edições, 6.754 jogos, 108 clubes). O detalhe sem efeito da semifinal de ida de 1996/97
+  da Arábia (autores abreviados da RSSSF, 47' e 61'; a Wikipédia en dá 46' e 60') não foi mexido.
+
+**Ao agente 1:** recarregar `irn-1` (clube novo de novo: "Pas Hamedan (1970)", em 1970/71 e 1971/72).

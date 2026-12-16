@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 44, de 1970/71 a 2025/26; 11 sem jogos.
 - **Jogos:** 6754 (6753 com placar); **gols:** 14957; **gols com autor:** 2287 (15%); **cartões:** 0.
-- **Clubes:** 107; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Clubes:** 108; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
 - **No banco:** sim; **último commit do pacote:** e0afcd3a.
 - **Observação da competição:** Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)
@@ -287,7 +287,7 @@ Identidade dos clubes da liga iraniana: cada grafia de cada fonte (RSSSF, ogol, 
 
 Nome de exibição: o nome atual do clube, na grafia mais comum (Esteghlal, Persepolis, Tractor, Shahr Khodro), com a
 cidade quando a fonte a usa para distinguir (Pas Tehran, Esteghlal Ahvaz, Mes Kerman). Clube antigo homônimo de um
-atual leva o ano de fundação (Paykan (1967)).
+atual leva o ano de fundação ou o da primeira temporada (Paykan (1967), Pas Hamedan (1970)).
 
 Identidade (plano único: na mesma cidade, a troca de nome é o mesmo clube; mudança de cidade, compra de vaga e refundação
 geram outro clube). Decisões do Guilherme (02/12/2026): Taj = Esteghlal; Persepolis = Piroozi; Pas Tehran ≠ Pas Hamedan;
@@ -309,8 +309,10 @@ pelos artigos dos clubes na Wikipédia em inglês (data/coleta/irn-1/wikipedia/c
   Mashhad em 2013: o Mes Sarcheshmeh fica separado;
 - Payam Mashhad = Payam Gach Khorasan (1992-1996) = Payam-Moghavemat = Payam Khorasan (nomes de patrocinador);
 - Fajr Sepasi = Moghavemat Sepasi (2006-2011); Shahin Bushehr = Shahin Pars Jonoubi; Rah Ahan (Tehran) um só;
-- Pas Hamedan: o da Local League de 1971/72 é o atual (decisão do Guilherme de 15/12/2026, D-29 a: o artigo da Wikipédia
-  fa diz que o clube foi fundado em 1953; em 2007 ele só recebeu a vaga do Pas Tehran; a Wikipédia en dá 2007);
+- Pas Hamedan (1970), o da fase regional da Local League de 1970/71 e 1971/72, ≠ Pas Hamedan, formado em 09/06/2007 com
+  o time do Pas Tehran (decisão do Guilherme de 15/12/2026, RC5-120, em docs/revisao/decisoes-guilherme.md: nenhuma
+  fonte liga os dois; o "fundado em 1953" da Wikipédia fa é o ano do Pas Tehran, e o artigo está na categoria "clubes
+  fundados em 2007"; Wikipédia en e Hamshahri de 02/09/2007). A junção de e0afcd3a foi desfeita;
 - Bahman (Karaj, 1994-2000) um só (a RSSSF ora escreve Tehran, ora Karaj); Kheybar Khorramabad (1984) um só;
 - Siah Jamegan: o ogol chama de "Mashhad FC" em 2016/17 e 2017/18;
 - "Aluminium" (RSSSF, sem cidade): o Aluminium Hormozgan em 2012/13 e o Aluminium Arak de 2020/21 em diante.
@@ -334,7 +336,7 @@ sem regra é erro (de propósito).
 - 1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; 1994/95 com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de grupos e mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas Tehran x Tractor de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da época (Keyhan Varzeshi).
 - 2010/11 e 2011/12: a RSSSF não tem os jogos; com as correções do transfermarkt e da Wikipédia en, sobram 2 clubes com 1 gol de diferença em cada temporada (2010/11: Zob Ahan e Naft Tehran, cujos jogos batem nas 3 fontes); 2010/11 Rah Ahan x Shahrdari Tabriz com mando e placar diferentes nas 3 fontes. 1998/99: a tabela oficial não fecha com os resultados (a própria RSSSF avisa).
 - Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com 11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da liga (iranleague.ir), o Varzesh3 ou o FBref.
-- Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si). Pas Hamedan da Local League de 1971/72 = o atual (decisão do Guilherme de 15/12/2026, D-29 a), pela Wikipédia fa (fundado em 1953); a Wikipédia en dá 2007 (quando recebeu a vaga do Pas Tehran): falta uma terceira fonte.
+- Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem entre si).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
 

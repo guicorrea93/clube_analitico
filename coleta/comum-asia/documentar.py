@@ -102,9 +102,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da "
         "liga (iranleague.ir), o Varzesh3 ou o FBref.",
         "Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem "
-        "entre si). Pas Hamedan da Local League de 1971/72 = o atual (decisão do Guilherme de 15/12/2026, D-29 a), pela "
-        "Wikipédia fa (fundado em 1953); a Wikipédia en dá 2007 (quando recebeu a vaga do Pas Tehran): falta uma "
-        "terceira fonte.",
+        "entre si).",
     ],
     "qat-1": [
         "Identidade: o Al-Oruba, campeão não oficial de 1966/67 a 1970/71, fica separado do Qatar SC (decisão do "

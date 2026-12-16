@@ -382,8 +382,8 @@ pacotes não mudaram.
   Qom (mudou de cidade); Esteghlal Ahvaz ≠ Esteghlal Khuzestan; Saipa continua (só mandava jogos em Karaj).
   Do agente (02/12, pelos artigos dos clubes; motivos no `clubes_irn.py`): Paykan (1967) ≠ Paykan (2000); Esteghlal
   Rasht (= Taj Rasht) ≠ Damash Gilan (= Pegah Gilan); Foolad ≠ Jonoob Ahvaz; Shahr Khodro = Padideh ≠ Mes Sarcheshmeh;
-  Pas Hamedan da Local League de 1971/72 = Pas Hamedan atual (decisão do Guilherme de 15/12, D-29 a; Wikipédia fa:
-  fundado em 1953). **A confirmar:** o Paykan de Qazvin (2008-2012) e de Qods (2013 em
+  Pas Hamedan (1970), da fase regional de 1970/71 e 1971/72, ≠ Pas Hamedan atual (2007) (decisão do Guilherme de
+  15/12, RC5-120: nenhuma fonte liga os dois; o "1953" da Wikipédia fa é o ano do Pas Tehran). **A confirmar:** o Paykan de Qazvin (2008-2012) e de Qods (2013 em
   diante) fica um clube só com o de Tehran.
 - 25/11, Emirados Árabes Unidos: **1973/74 a 2025/26** (a federação declarou oficial em 2001 o título do Al-Oroba de
   1973/74, antes "experimental"); 1990/91 (Guerra do Golfo) e 2019/20 (covid) sem campeão; torneios regionais de antes

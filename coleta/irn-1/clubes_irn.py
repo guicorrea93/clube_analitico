@@ -2,7 +2,7 @@
 
 Nome de exibição: o nome atual do clube, na grafia mais comum (Esteghlal, Persepolis, Tractor, Shahr Khodro), com a
 cidade quando a fonte a usa para distinguir (Pas Tehran, Esteghlal Ahvaz, Mes Kerman). Clube antigo homônimo de um
-atual leva o ano de fundação (Paykan (1967)).
+atual leva o ano de fundação ou o da primeira temporada (Paykan (1967), Pas Hamedan (1970)).
 
 Identidade (plano único: na mesma cidade, a troca de nome é o mesmo clube; mudança de cidade, compra de vaga e refundação
 geram outro clube). Decisões do Guilherme (02/12/2026): Taj = Esteghlal; Persepolis = Piroozi; Pas Tehran ≠ Pas Hamedan;
@@ -24,8 +24,10 @@ pelos artigos dos clubes na Wikipédia em inglês (data/coleta/irn-1/wikipedia/c
   Mashhad em 2013: o Mes Sarcheshmeh fica separado;
 - Payam Mashhad = Payam Gach Khorasan (1992-1996) = Payam-Moghavemat = Payam Khorasan (nomes de patrocinador);
 - Fajr Sepasi = Moghavemat Sepasi (2006-2011); Shahin Bushehr = Shahin Pars Jonoubi; Rah Ahan (Tehran) um só;
-- Pas Hamedan: o da Local League de 1971/72 é o atual (decisão do Guilherme de 15/12/2026, D-29 a: o artigo da Wikipédia
-  fa diz que o clube foi fundado em 1953; em 2007 ele só recebeu a vaga do Pas Tehran; a Wikipédia en dá 2007);
+- Pas Hamedan (1970), o da fase regional da Local League de 1970/71 e 1971/72, ≠ Pas Hamedan, formado em 09/06/2007 com
+  o time do Pas Tehran (decisão do Guilherme de 15/12/2026, RC5-120, em docs/revisao/decisoes-guilherme.md: nenhuma
+  fonte liga os dois; o "fundado em 1953" da Wikipédia fa é o ano do Pas Tehran, e o artigo está na categoria "clubes
+  fundados em 2007"; Wikipédia en e Hamshahri de 02/09/2007). A junção de e0afcd3a foi desfeita;
 - Bahman (Karaj, 1994-2000) um só (a RSSSF ora escreve Tehran, ora Karaj); Kheybar Khorramabad (1984) um só;
 - Siah Jamegan: o ogol chama de "Mashhad FC" em 2016/17 e 2017/18;
 - "Aluminium" (RSSSF, sem cidade): o Aluminium Hormozgan em 2012/13 e o Aluminium Arak de 2020/21 em diante.
@@ -143,6 +145,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Chadormalou": ("Ardakan", "Yazd"),
     # oeste e centro
     "Pas Hamedan": ("Hamedan", "Hamedan"),
+    "Pas Hamedan (1970)": ("Hamedan", "Hamedan"),
     "Shirin Faraz": ("Kermanshah", "Kermanshah"),
     "Pas Kermanshah": ("Kermanshah", "Kermanshah"),
     "Taj Sanandaj": ("Sanandaj", "Curdistão"),
@@ -275,6 +278,7 @@ CIDADE_POR_ANO: dict[str, list[tuple[int, int, str]]] = {
 
 # grafia -> (nome até o ano, nome depois); ano = ano em que a temporada termina
 POR_ANO: dict[str, tuple[int, str, str]] = {
+    "Pas Hamedan": (1972, "Pas Hamedan (1970)", "Pas Hamedan"),
     "Paykan": (1971, "Paykan (1967)", "Paykan"),
     "Saba": (2008, "Saba Battery", "Saba Qom"),
     "Aluminium Arak": (2013, "Aluminium Hormozgan", "Aluminium Arak"),   # "Aluminium" curto da RSSSF em 2012/13
