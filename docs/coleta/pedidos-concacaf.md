@@ -1275,3 +1275,41 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    classificação; as quartas de 2001; a ordem das fases de 2015); os 21 que ficam são esperados (edições só com o
    campeão ou sem tabela final; 3º lugar no dia da final).
 8. **Próxima competição:** Antígua e Barbuda (`atg-1`), com o escopo antes.
+
+## Recado de fim de coleta — atg-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Antiguano (`atg-1`), 53 edições: os 52 títulos da lista de campeões da RSSSF
+   (`antigchamp.html`), de 1961 a 2025/26, e o campeonato de 2019/20, abandonado sem campeão. 2.328 jogos, 48 clubes,
+   7.663 gols (1.360 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em
+   `data/cache/ogol-atg-1/`). Campeão batendo com a lista em todas as edições; as tabelas de 2002/03 a 2025/26 fecham com os
+   jogos, menos as explicadas.
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Antiguano (atg-1), 53 edições`).
+3. **Teste de carga:** `atg-1: 53 edições, 2328 jogos, 48 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/atg-1/pacote/`;
+   - **país novo: Antígua e Barbuda (`ATG`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 30 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 27 edições sem jogos (1961 a 1996/97 só o campeão, menos 1974/75 com a tabela; 2011/12 só a tabela) e 4 com parte
+     dos jogos (1997/98, 1998/99, 2000/01, 2001/02); 2 pontos por vitória em 1974/75; 2019/20 sem campeão (a classificação
+     é a tabela da parada); 2022/23 a 2024/25 com fase regular e fase final (grupos que somam a campanha da fase regular).
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 52 títulos e 2019/20; de cada página só a Premier
+   Division (2000/01 sem o "Qualifying Playoff" de acesso; as repescagens de acesso e queda ficam de fora). Fora 1968 ("not
+   awarded", sem dados) e 2026/27 (em andamento). Identidades como a RSSSF: Parham FC = J and J Construction; Pan Am Jets =
+   Arsenal; Liberta FC dos títulos de 1984/85 e 1986/87 separado do Liberta Black Hawks (fundado em 1991); Empire = Realto.
+   Pelas páginas: Goldsmitty = Smitty; Jennings Grenades = Grenades (separado do Jennings United); Potters = Potters Tigers.
+   1974/75: os nomes com patrocinador (Instrade Empire, National Supastars, Seejay Hoppers, Club Caribbee Five Islands)
+   ligados aos clubes. Homônimos com o país: Aston Villa, Police e West Ham (Antígua).
+6. **O que não deu para coletar:** os jogos de 1961 a 1996/97 (e os títulos dos anos "not known"); parte dos jogos de
+   1997/98, 1998/99, 2000/01 e 2001/02; os jogos de 2011/12; os empates sem placar ("drw") de 1999/00 e 2002/03; hora,
+   estádio e cartões. Fonte que resolveria: a ABFA ou o Antigua Sun / Antigua Observer da época.
+7. **Onde a revisão deve olhar primeiro:** o Celtics de 2012/13 (o ogol o chama de "Goldsmitty Celtic", o mesmo do
+   Goldsmitty/Smitty de 2009/10 e 2010/11; a RSSSF não liga os dois, e ficaram separados); o Aston Villa de 2018/19 em
+   diante (o ogol diz "Aston Villa Lions"; ficou separado do Villa Lions, que jogou até 2010/11); o 1974/75 (Rolce Jets e
+   La Valbonne Antejets podem ser o Pan Am Jets; Benjies Freeman's Village pode ser o Freemansville). As divergências
+   explicadas de 1999/00, 2002/03, 2004/05 e 2005/06. Varreduras do revisor (`varredura.py` e `datas_repetidas.py`, numa
+   cópia do banco): 37 achados; 4 viraram consertos (os jogos sem data de 1998/99); os 33 que ficam são esperados (edições
+   só com o campeão ou a tabela; tabelas de 1997/98 e 1998/99 sem todos os clubes; as quatro finais de 1999/00, duas
+   abandonadas; o intervalo de datas "Jan 4-7" de 2001/02).
+8. **Próxima competição:** São Vicente e Granadinas (`vin-1`), com o escopo antes.

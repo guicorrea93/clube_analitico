@@ -25,7 +25,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato São-Cristovense | 50 (1951/52–2025/26) | 23 | 2295 | 906 | 0 | 34 | 17 / 0 | sim | c9c0d3b4 | 0 | [skn-1](skn-1.md) |
 | Campeonato Porto-Riquenho | 88 (1911–2026 Apertura) | 64 | 1197 | 223 | 0 | 80 | 20 / 1 | sim | 2fd710ea | 19 | [pur-1](pur-1.md) |
 | Campeonato Cubano | 107 (1912–2025) | 69 | 3724 | 3459 | 0 | 48 | 26 / 0 | sim | 1c8d53b2 | 20 | [cub-1](cub-1.md) |
-| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 538 | 155 | 0 | 52 | 5 / 0 | não | — | 0 | [lca-1](lca-1.md) |
+| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 538 | 155 | 0 | 52 | 5 / 0 | sim | d131a004 | 0 | [lca-1](lca-1.md) |
+| Campeonato Antiguano | 53 (1961–2025/26) | 27 | 2328 | 1360 | 0 | 48 | 17 / 4 | não | — | 0 | [atg-1](atg-1.md) |
 
 ## Pendências de todas as competições
 
@@ -124,9 +125,13 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **lca-1:** 2000, 2003/04 e 2005/06: empate com gols vale 2 pontos e 0-0 vale 1 (ajuste de pontos). 2020: abandonado, sem campeão.
 - **lca-1:** Identidades: Northern United = Northern United All Stars; Elite Challengers (2005/06) = Challengers; Platinum FC (Vieux Fort North, pela RSSSF; o ogol diz "FC Platinum Babonneau") separado do FC Platinum de 2005/06 (Babonneau).
 - **lca-1:** Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
+- **atg-1:** 1961 a 1996/97 só o campeão (1974/75 só a tabela final); 1997/98, 1998/99, 2000/01 e 2001/02 com parte dos jogos; 2011/12 só a tabela. Fonte que resolveria: a ABFA (Antigua and Barbuda Football Association) ou o Antigua Sun / Antigua Observer da época.
+- **atg-1:** 1999/00, 2002/03, 2004/05 e 2005/06: tabelas que divergem dos jogos (empates sem placar, "drw", fora; gols que a página não fecha), explicadas. 2019/20: abandonado, sem campeão.
+- **atg-1:** Identidades (como a RSSSF): Parham FC = J and J Construction; Pan Am Jets = Arsenal; Liberta FC dos anos 1980 separado do Liberta Black Hawks (1991); Goldsmitty = Smitty (o ogol junta também o Celtics de 2012/13: "Goldsmitty Celtic").
+- **atg-1:** Fora 1968 ("not awarded", sem dados) e 2026/27 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-atg-1/).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Antígua e Barbuda (`atg-1`); depois São Vicente e Granadinas... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é São Vicente e Granadinas (`vin-1`); depois Granada... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

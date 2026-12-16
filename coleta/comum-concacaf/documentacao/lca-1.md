@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 538 (521 com placar); **gols:** 1706; **gols com autor:** 155 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 109 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** sim; **último commit do pacote:** d131a004.
 - **Observação da competição:** 1ª divisão de Santa Lúcia de 1997 a 2023, uma edição por título da lista de campeões da RSSSF (25 títulos; 2014 não houve) e o campeonato de 2020, abandonado sem campeão: Premier League, Gold Division, National Football Championship e SLFA First Division (2015: a President's Cup). Ficam de fora os campeões de 1980 a 1988, que a lista não sabe se eram nacionais, e a Semi-Professional League de 2024 em diante, das seleções dos distritos.
 
 ## 2. Edições, fontes e regras

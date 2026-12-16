@@ -61,6 +61,10 @@ APELIDOS = {
     # lca-1 (16/12/2026): o ogol chama o Platinum FC (campeão de 2018, 2019 e 2021) de "FC Platinum Babonneau"; a RSSSF o põe
     # em Vieux Fort North (a cidade fica a da RSSSF; a revisão confere)
     "lca-1": {"Allez S&CC": "Allez", "Challengers Soufrière": "Challengers", "FC Platinum Babonneau": "Platinum FC"},
+    # atg-1 (16/12/2026): o ogol chama de "Goldsmitty Celtic" o Goldsmitty/Smitty (2009/10, 2010/11) e o Celtics de 2012/13 (a
+    # RSSSF não liga os dois: a revisão confere); "Aston Villa Lions" é o Aston Villa (2018/19 em diante)
+    "atg-1": {"Aston Villa Lions": "Aston Villa", "Bluejay FC": "Blue Jays", "Goldsmitty Celtic": "Smitty",
+              "Pigotts Bullets": "Bullets", "Urlings Golden Stars": "Urlings"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

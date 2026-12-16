@@ -1,0 +1,16 @@
+{
+ "slug": "atg-1",
+ "nome": "Campeonato Antiguano",
+ "nome_curto": "Antiguano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "ATG",
+ "pais_nome": "Antígua e Barbuda",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Antiguano",
+ "menu_painel": "Antígua e Barbuda · 1ª divisão",
+ "do_painel": "do Campeonato Antiguano",
+ "o_painel": "o Campeonato Antiguano",
+ "observacao": "1ª divisão de Antígua e Barbuda (Premier Division) de 1961 a 2025/26, uma edição por título da lista de campeões da RSSSF (52 títulos), e o campeonato de 2019/20, abandonado sem campeão. Até 1996/97 só o campeão (1974/75 com a tabela final); de 1997/98 em diante os jogos das páginas da RSSSF."
+}

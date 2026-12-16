@@ -62,7 +62,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `skn-1` São-Cristovense | 50 (1951/52–2025/26) | 2.295 | 34 | c9c0d3b4 (16/12) | não |
 | `pur-1` Porto-Riquenho | 88 (1911–Apertura 2026, linha oficial) | 1.197 | 80 | 2fd710ea (16/12) | não |
 | `cub-1` Cubano | 107 (1912–2025: clubes até 1977, províncias desde 1978) | 3.724 | 48 | 1c8d53b2 (16/12) | não |
-| `lca-1` Santa-Lucense | 26 (1997–2023, os 25 títulos da lista + 2020 abandonado) | 538 | 52 | sem commit (16/12, espera o ok) | não |
+| `lca-1` Santa-Lucense | 26 (1997–2023, os 25 títulos da lista + 2020 abandonado) | 538 | 52 | d131a004 (16/12) | não |
+| `atg-1` Antiguano | 53 (1961–2025/26, os 52 títulos da lista + 2019/20 abandonado) | 2.328 | 48 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -102,8 +103,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 17 | São Cristóvão e Névis (154) | `skn-1` | no GitHub c9c0d3b4 (16/12) |
 | 18 | Porto Rico (155) | `pur-1` | no GitHub 2fd710ea (16/12) |
 | 19 | Cuba (162) | `cub-1` | no GitHub 1c8d53b2 (16/12) |
-| 20 | Santa Lúcia (163) | `lca-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
-| 21 | Antígua e Barbuda (164) | `atg-1` | |
+| 20 | Santa Lúcia (163) | `lca-1` | no GitHub d131a004 (16/12) |
+| 21 | Antígua e Barbuda (164) | `atg-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 22 | São Vicente e Granadinas (165) | `vin-1` | |
 | 23 | Granada (168) | `grn-1` | |
 | 24 | Bermudas (171) | `ber-1` | |
@@ -154,9 +155,12 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    Campeonato Profesional paralelo de 1948-1956 fora), no GitHub 1c8d53b2 (16/12). Recado de fim de coleta no fim de
    `docs/coleta/pedidos-concacaf.md`.
    **Santa Lúcia (`lca-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 25 títulos da lista da RSSSF, 1997 a 2023,
-   e 2020 abandonado; fora os campeões incertos de 1980-1988 e a Semi-Professional League de 2024 em diante), sem commit.
-   Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Antígua e Barbuda
-   (`atg-1`)**, com o escopo antes.
+   e 2020 abandonado; fora os campeões incertos de 1980-1988 e a Semi-Professional League de 2024 em diante), no GitHub d131a004 (16/12).
+   Recado de fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
+   **Antígua e Barbuda (`atg-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 52 títulos da lista da RSSSF, 1961
+   a 2025/26, e 2019/20 abandonado; fora 1968, sem dados, e 2026/27, em andamento), sem commit. Recado de fim de coleta
+   no fim de `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: São Vicente e Granadinas (`vin-1`)**, com o escopo
+   antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -567,6 +571,12 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
   por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
   Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+- **Antígua e Barbuda (16/12, opção A, escolhida pelo Guilherme):** os 52 títulos da lista da RSSSF (`antigchamp.html`,
+  1961 a 2025/26) e o campeonato de 2019/20, abandonado sem campeão. Até 1996/97 só o campeão (1974/75 com a tabela final da
+  página, 2 pontos por vitória); de 1997/98 em diante a Premier Division de cada página (copas, 2ª e 3ª divisões, ligas
+  regionais e repescagens fora). Fora 1968 ("not awarded", sem dados) e 2026/27 (em andamento). Identidades como a RSSSF:
+  Parham FC = J and J Construction; Pan Am Jets = Arsenal; Liberta FC dos anos 1980 separado do Liberta Black Hawks (fundado
+  em 1991); pelas páginas, Goldsmitty = Smitty. Homônimos com o país: Aston Villa, Police e West Ham (Antígua).
 - **Santa Lúcia (16/12, opção A, escolhida pelo Guilherme):** os 25 títulos da lista da RSSSF (`stluciachamp.html`,
   1997 a 2023; 2014 não houve) e o campeonato de 2020, abandonado sem campeão. De cada página só o campeonato nacional de
   clubes (Premier League, Gold Division, Gold Cup, National Football Championship, SLFA First Division; 2005/06 a "Fruta and

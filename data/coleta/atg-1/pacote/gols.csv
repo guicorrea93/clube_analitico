@@ -1,0 +1,1361 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2003-04-0001,Hoppers,Conrad Whyte,,,normal,RSSSF
+2003-04-0001,Old Road,Craig Smith,,,penalti,RSSSF
+2003-04-0001,Old Road,Craig Smith,,,normal,RSSSF
+2003-04-0002,Parham FC,Ronnie Gustav,,,normal,RSSSF
+2003-04-0002,Parham FC,Ronnie Gustav,,,normal,RSSSF
+2003-04-0003,Empire,Errol Barnes,22,,normal,RSSSF
+2003-04-0004,Bassa,Kerry Parker,,,normal,RSSSF
+2003-04-0004,SAP,Kevin Watts,,,penalti,RSSSF
+2003-04-0006,Parham FC,Schyan Jeffers,81,,penalti,RSSSF
+2003-04-0006,Old Road,Chet Simon,61,,normal,RSSSF
+2003-04-0007,SAP,Peter Byers,22,,normal,RSSSF
+2003-04-0007,SAP,Peter Byers,59,,normal,RSSSF
+2003-04-0007,SAP,Derrick Edwards,33,,normal,RSSSF
+2003-04-0007,English Harbour,Tamoy Christian,18,,normal,RSSSF
+2003-04-0007,English Harbour,Omawalie Lewis,30,,normal,RSSSF
+2003-04-0008,Empire,Casambe Christopher,49,,normal,RSSSF
+2003-04-0008,Empire,Casambe Christopher,60,,normal,RSSSF
+2003-04-0008,Empire,Kenny Morgan,73,,normal,RSSSF
+2003-04-0009,Police (Antígua),Atiba Phillip,18,,normal,RSSSF
+2003-04-0009,Police (Antígua),Atiba Phillip,75,,normal,RSSSF
+2003-04-0009,Police (Antígua),Lenny Quashie,70,,normal,RSSSF
+2003-04-0010,Hoppers,Gayson Gregory,7,,normal,RSSSF
+2003-04-0010,Hoppers,Gayson Gregory,74,,normal,RSSSF
+2003-04-0010,Hoppers,Tamarley Thomas,24,,normal,RSSSF
+2003-04-0010,Hoppers,Tamarley Thomas,69,,normal,RSSSF
+2003-04-0011,SAP,Derrick Edwards,50,,penalti,RSSSF
+2003-04-0011,SAP,Derrick Edwards,63,,normal,RSSSF
+2003-04-0011,SAP,Derrick Edwards,74,,normal,RSSSF
+2003-04-0011,Empire,Byyo Martin,33,,normal,RSSSF
+2003-04-0013,Bassa,Bevis Romeo,29,,normal,RSSSF
+2003-04-0013,Bassa,Cordell Sterling,68,,normal,RSSSF
+2003-04-0013,Bassa,Lennox Julian,70,,normal,RSSSF
+2003-04-0013,Police (Antígua),Jason Modeste,13,,normal,RSSSF
+2003-04-0014,Parham FC,Ronnie Gustav,,,normal,RSSSF
+2003-04-0016,SAP,Derrick Edwards,89,,penalti,RSSSF
+2003-04-0019,English Harbour,Steven Harris,1,,normal,RSSSF
+2003-04-0019,English Harbour,Steven Harris,2,,normal,RSSSF
+2003-04-0019,English Harbour,Steven Harris,36,,normal,RSSSF
+2003-04-0019,English Harbour,Steven Harris,96,,normal,RSSSF
+2003-04-0019,English Harbour,Rodge Phillip,7,,normal,RSSSF
+2003-04-0019,English Harbour,Rodge Phillip,26,,normal,RSSSF
+2003-04-0020,Parham FC,Winston Roberts,10,,normal,RSSSF
+2003-04-0020,Parham FC,Schyan Jeffers,,,penalti,RSSSF
+2003-04-0021,Bassa,Lennox Julian,22,,penalti,RSSSF
+2003-04-0022,Old Road,Terry Browne,46,,normal,RSSSF
+2003-04-0022,English Harbour,Kareem Bedminister,9,,normal,RSSSF
+2003-04-0022,English Harbour,Norris Hope,67,,normal,RSSSF
+2003-04-0023,Parham FC,Winston Roberts,24,,normal,RSSSF
+2003-04-0023,SAP,Peter Byers,14,,normal,RSSSF
+2003-04-0024,Hoppers,Tamarley Thomas,35,,normal,RSSSF
+2003-04-0024,Hoppers,Tamarley Thomas,41,,normal,RSSSF
+2003-04-0024,Hoppers,Tamarley Thomas,77,,normal,RSSSF
+2003-04-0024,Hoppers,Conrad Whyte,8,,normal,RSSSF
+2003-04-0024,Hoppers,Conrad Whyte,50,,normal,RSSSF
+2003-04-0024,Hoppers,Calvin Cornwall,81,,normal,RSSSF
+2003-04-0025,SAP,Peter Byers,,,normal,RSSSF
+2003-04-0025,SAP,Trevor Tonge,,,normal,RSSSF
+2003-04-0026,Empire,Errol Barnes,,,normal,RSSSF
+2003-04-0026,Empire,Kenny Morgan,,,normal,RSSSF
+2003-04-0026,Empire,Casambe Christopher,,,normal,RSSSF
+2003-04-0026,Old Road,Chet Simon,,,normal,RSSSF
+2003-04-0027,Bassa,Jamie Thomas,20,,normal,RSSSF
+2003-04-0028,Parham FC,Steveroy Anthony,8,,contra,RSSSF
+2003-04-0029,Empire,Errie Barnes,16,,normal,RSSSF
+2003-04-0029,Empire,Errie Barnes,44,,normal,RSSSF
+2003-04-0029,Empire,Errie Barnes,73,,normal,RSSSF
+2003-04-0029,Empire,Errie Barnes,81,,normal,RSSSF
+2003-04-0029,Empire,Kenyatta Christian,57,,normal,RSSSF
+2003-04-0029,Empire,Kenyatta Christian,68,,normal,RSSSF
+2003-04-0029,Empire,Kenyatta Christian,76,,normal,RSSSF
+2003-04-0029,English Harbour,Amawarly Lewis,77,,normal,RSSSF
+2003-04-0030,Bassa,Lennox Julian,14,,penalti,RSSSF
+2003-04-0030,Bassa,Kevin Watts,30,,normal,RSSSF
+2003-04-0030,Bassa,Bevis Romeo,62,,normal,RSSSF
+2003-04-0031,Police (Antígua),Randy Harris,64,,normal,RSSSF
+2003-04-0032,Old Road,Terry Browne,48,,normal,RSSSF
+2003-04-0032,Old Road,Mario Anthony,61,,normal,RSSSF
+2003-04-0032,Hoppers,Dave Carr,2,,normal,RSSSF
+2003-04-0032,Hoppers,Conrad Whyte,15,,normal,RSSSF
+2003-04-0032,Hoppers,Tamarley Thomas,20,,normal,RSSSF
+2003-04-0032,Hoppers,Gayson Gregory,71,,normal,RSSSF
+2003-04-0032,Hoppers,Gayson Gregory,88,,normal,RSSSF
+2003-04-0033,Bassa,Angis Anthony,11,,normal,RSSSF
+2003-04-0033,Bassa,Lennox Julian,,,normal,RSSSF
+2003-04-0033,Hoppers,Tamarley Thomas,45,,normal,RSSSF
+2003-04-0034,Empire,Errol Barnes,13,,normal,RSSSF
+2003-04-0034,Empire,Kenyatta Christopher,62,,normal,RSSSF
+2003-04-0034,Empire,Kenyatta Christopher,86,,normal,RSSSF
+2003-04-0034,Police (Antígua),Keita DeCastro,35,,contra,RSSSF
+2003-04-0034,Police (Antígua),Lennie Quashie,44,,penalti,RSSSF
+2003-04-0035,Old Road,Clinton Benjamin,8,,normal,RSSSF
+2003-04-0035,Old Road,Clinton Benjamin,50,,normal,RSSSF
+2003-04-0035,Parham FC,Claud Browne,16,,normal,RSSSF
+2003-04-0035,Parham FC,Winston Roberts,35,,normal,RSSSF
+2003-04-0035,Parham FC,Shyan Jeffers,80,,penalti,RSSSF
+2003-04-0036,English Harbour,Amawarley Lewis,60,,normal,RSSSF
+2003-04-0036,English Harbour,Kerry Skepple,88,,normal,RSSSF
+2003-04-0036,SAP,Peter Byers,44,,normal,RSSSF
+2003-04-0036,SAP,?pen,,,normal,RSSSF
+2003-04-0037,Police (Antígua),Cecil Daley,22,,normal,RSSSF
+2003-04-0037,Old Road,Clinton Benjamin,53,,normal,RSSSF
+2003-04-0037,Old Road,Clinton Benjamin,58,,normal,RSSSF
+2003-04-0037,Old Road,Clinton Benjamin,64,,normal,RSSSF
+2003-04-0037,Old Road,Chet Simon,78,,normal,RSSSF
+2003-04-0037,Old Road,Verton Harris,80,,normal,RSSSF
+2003-04-0038,Empire,Kenyatta Christopher,90,,normal,RSSSF
+2003-04-0040,Bassa,Dwayne Phillip,90,,normal,RSSSF
+2003-04-0040,Parham FC,Ronnie Gustav,60,,normal,RSSSF
+2003-04-0045,Bassa,Ranjae Christian,59,,normal,RSSSF
+2003-04-0046,Hoppers,Gayson Gregory,12,,normal,RSSSF
+2003-04-0046,Hoppers,George Dublin,66,,normal,RSSSF
+2003-04-0046,SAP,Peter Byers,21,,penalti,RSSSF
+2003-04-0046,SAP,Peter Byers,73,,normal,RSSSF
+2003-04-0046,SAP,Derrick Edwards,44,,normal,RSSSF
+2003-04-0046,SAP,Derrick Edwards,76,,normal,RSSSF
+2003-04-0047,English Harbour,Kerry Skepple,43,,normal,RSSSF
+2003-04-0047,English Harbour,Kerry Skepple,87,,normal,RSSSF
+2003-04-0048,Parham FC,Winston Roberts,17,,normal,RSSSF
+2003-04-0048,Parham FC,Alister Lewis,23,,normal,RSSSF
+2003-04-0048,Parham FC,Michael Jackson,75,,normal,RSSSF
+2003-04-0049,Bassa,Lennox Julian,,,normal,RSSSF
+2003-04-0049,Bassa,Bevis Romeo,63,,normal,RSSSF
+2003-04-0049,Empire,Gene Small,,,normal,RSSSF
+2003-04-0051,SAP,Desmond Bleau,27,,normal,RSSSF
+2003-04-0051,SAP,Peter Byers,,,normal,RSSSF
+2003-04-0051,Parham FC,Ronnie Gustav,79,,normal,RSSSF
+2003-04-0052,Hoppers,Jason Modeste,22,,contra,RSSSF
+2003-04-0052,Hoppers,George Dublin,,,normal,RSSSF
+2003-04-0053,Old Road,Alfred Roberts,,,normal,RSSSF
+2003-04-0053,Empire,Justin Periera,,,normal,RSSSF
+2003-04-0053,Empire,Errol Barnes,,,normal,RSSSF
+2003-04-0055,Parham FC,Winston Roberts,,,normal,RSSSF
+2003-04-0055,Hoppers,Kelly Frederick,,,normal,RSSSF
+2003-04-0055,Hoppers,Rolston Phoenix,,,normal,RSSSF
+2004-05-0001,SAP,Peter Byers,45,,normal,RSSSF
+2004-05-0001,SAP,Peter Byers,57,,normal,RSSSF
+2004-05-0001,SAP,Peter Byers,84,,normal,RSSSF
+2004-05-0001,SAP,Peter Byers,90,,normal,RSSSF
+2004-05-0001,SAP,Orlando Peters,62,,normal,RSSSF
+2004-05-0006,Empire,Errol Barnes,33,,normal,RSSSF
+2004-05-0006,Empire,Casambi Christopher,74,,normal,RSSSF
+2004-05-0006,Empire,Andrea Henry,77,,normal,RSSSF
+2004-05-0006,Parham FC,Tarick Prince,42,,normal,RSSSF
+2004-05-0006,Parham FC,Venston Lewis,44,,normal,RSSSF
+2004-05-0006,Parham FC,Schyan Jeffers,90,,normal,RSSSF
+2004-05-0007,Bassa,Dennis Romeo,20,,normal,RSSSF
+2004-05-0008,Empire,Kenny Morgain,31,,normal,RSSSF
+2004-05-0008,Empire,Justin Perrieira,34,,normal,RSSSF
+2004-05-0008,Empire,Morgan Wright,37,,normal,RSSSF
+2004-05-0008,English Harbour,Omawali Lewis,65,,normal,RSSSF
+2004-05-0009,Villa Lions,Garfield Gonsalves,30,,normal,RSSSF
+2004-05-0009,Villa Lions,Rowan Isaac,42,,normal,RSSSF
+2004-05-0010,SAP,Peter Byers,39,,normal,RSSSF
+2004-05-0011,Hoppers,Dave Carr,58,,normal,RSSSF
+2004-05-0012,Villa Lions,Gary Gonsalves 1-0,,,penalti,RSSSF
+2004-05-0012,Villa Lions,Vancito Warner,54,,normal,RSSSF
+2004-05-0012,Villa Lions,Scotland,62,,normal,RSSSF
+2004-05-0012,Villa Lions,Arnold James,,,penalti,RSSSF
+2004-05-0012,Villa Lions,Everton Gonsalves,,,normal,RSSSF
+2004-05-0012,English Harbour,Stevie Smith,30,,normal,RSSSF
+2004-05-0012,English Harbour,Stevie Smith,34,,normal,RSSSF
+2004-05-0012,English Harbour,Quentin Clarke,37,,normal,RSSSF
+2004-05-0013,Hoppers,Ralston Phoenix,5,,penalti,RSSSF
+2004-05-0013,Hoppers,Ralston Phoenix,27,,normal,RSSSF
+2004-05-0013,Hoppers,Tamarly Thomas,81,,normal,RSSSF
+2004-05-0013,Wadadli,Theo Browne,60,,normal,RSSSF
+2004-05-0014,Empire,Albert Barthley,43,,normal,RSSSF
+2004-05-0014,Empire,Albert Barthley,54,,normal,RSSSF
+2004-05-0014,Empire,Kenny Morgan,45,,penalti,RSSSF
+2004-05-0014,Empire,Errol Barnes,90,,normal,RSSSF
+2004-05-0014,SAP,Peter Byers,31,,penalti,RSSSF
+2004-05-0015,Bassa,Randolph Burton,13,,normal,RSSSF
+2004-05-0015,Parham FC,Tarick Prince,22,,normal,RSSSF
+2004-05-0015,Parham FC,Tarick Prince,69,,normal,RSSSF
+2004-05-0015,Parham FC,Tarick Prince,76,,normal,RSSSF
+2004-05-0016,Bassa,Kevin Watts,37,,normal,RSSSF
+2004-05-0016,Bassa,Lennox Julian,64,,normal,RSSSF
+2004-05-0016,Bassa,Lennox Julian,86,,normal,RSSSF
+2004-05-0016,Bassa,Bevis Romeo,68,,normal,RSSSF
+2004-05-0016,Bassa,Dwayne Phillip,88,,normal,RSSSF
+2004-05-0016,English Harbour,Rodge Phillip,57,,normal,RSSSF
+2004-05-0017,Hoppers,Tamarley Thomas,37,,normal,RSSSF
+2004-05-0017,Hoppers,Kelly Frederick,41,,normal,RSSSF
+2004-05-0017,Hoppers,Daniel,44,,normal,RSSSF
+2004-05-0019,English Harbour,Omwalie Lewis,34,,normal,RSSSF
+2004-05-0019,SAP,Tiyo Simon,5,,normal,RSSSF
+2004-05-0019,SAP,Tiyo Simon,79,,normal,RSSSF
+2004-05-0019,SAP,Derrick Edwards,63,,normal,RSSSF
+2004-05-0019,SAP,Derrick Edwards,77,,normal,RSSSF
+2004-05-0019,SAP,Peter Byers,68,,normal,RSSSF
+2004-05-0020,Wadadli,Theo Browne,39,,normal,RSSSF
+2004-05-0020,Wadadli,Theo Browne,78,,normal,RSSSF
+2004-05-0020,Parham FC,Tariq Prince,28,,normal,RSSSF
+2004-05-0021,English Harbour,Lushington Francis,,,normal,RSSSF
+2004-05-0021,Hoppers,Rolston Phoenix,,,normal,RSSSF
+2004-05-0021,Hoppers,Rolston Phoenix,75,,normal,RSSSF
+2004-05-0021,Hoppers,Kelly Frederick,61,,normal,RSSSF
+2004-05-0021,Hoppers,Kelly Frederick,80,,normal,RSSSF
+2004-05-0022,Villa Lions,Rohan Isaac,13,,normal,RSSSF
+2004-05-0022,Villa Lions,Vanceto Warner,48,,normal,RSSSF
+2004-05-0022,Parham FC,Allister Lewis,51,,normal,RSSSF
+2004-05-0022,Parham FC,Adam Buyner,78,,penalti,RSSSF
+2004-05-0023,Bassa,Lennox Julian,15,,normal,RSSSF
+2004-05-0023,Bassa,Kevin Watts,83,,normal,RSSSF
+2004-05-0023,SAP,Tyo Simon,48,,normal,RSSSF
+2004-05-0024,Empire,Errol Barner,,,normal,RSSSF
+2004-05-0024,Empire,Andre Roberts,,,contra,RSSSF
+2004-05-0024,Empire,Shane Brooks,70,,normal,RSSSF
+2004-05-0024,Wadadli,Theo Browne,21,,normal,RSSSF
+2004-05-0024,Wadadli,Cahijah Simon,73,,normal,RSSSF
+2004-05-0025,SAP,Tyo Simon,20,,normal,RSSSF
+2004-05-0025,SAP,Peter Byers,72,,normal,RSSSF
+2004-05-0025,Villa Lions,Michael Roberts,11,,normal,RSSSF
+2004-05-0025,Villa Lions,Garfield Gonsalves,45,,normal,RSSSF
+2004-05-0025,Villa Lions,Garfield Gonsalves,90,,normal,RSSSF
+2004-05-0025,Villa Lions,Vancito Scotland,51,,normal,RSSSF
+2004-05-0025,Villa Lions,Arnold James,71,,normal,RSSSF
+2004-05-0026,Wadadli,Theo Browne,38,,normal,RSSSF
+2004-05-0026,Wadadli,Vivian Richards,50,,normal,RSSSF
+2004-05-0026,English Harbour,Abraham Lewis,6,,normal,RSSSF
+2004-05-0027,Hoppers,Kenyata Christopher,80,,normal,RSSSF
+2004-05-0027,Hoppers,Tamarly Thomas,85,,normal,RSSSF
+2004-05-0027,Parham FC,Michael Jackson,82,,normal,RSSSF
+2004-05-0028,Empire,Albert Barthley,83,,normal,RSSSF
+2004-05-0028,Bassa,Lennox Julian,45,,normal,RSSSF
+2004-05-0028,Bassa,Ranja Christian,69,,normal,RSSSF
+2004-05-0028,Bassa,Ranja Christian,80,,normal,RSSSF
+2004-05-0029,English Harbour,Vernil West,24,,penalti,RSSSF
+2004-05-0029,English Harbour,Jason Simon,54,,normal,RSSSF
+2004-05-0029,English Harbour,Lawrence Franklyn,,,normal,RSSSF
+2004-05-0029,Wadadli,William Lewis,31,,normal,RSSSF
+2004-05-0031,Bassa,Edlorn Garro,51,,penalti,RSSSF
+2004-05-0031,Empire,Kenny Morgan,18,,normal,RSSSF
+2004-05-0032,Parham FC,Adam Byrne,76,,normal,RSSSF
+2004-05-0033,SAP,Tyo Simon,,,normal,RSSSF
+2004-05-0033,SAP,Peter Byers,,,normal,RSSSF
+2004-05-0033,Hoppers,Tamarley Thomas,1,,normal,RSSSF
+2004-05-0033,Hoppers,Kelly Frederick,,,normal,RSSSF
+2004-05-0033,Hoppers,Kelly Frederick,90,,normal,RSSSF
+2004-05-0033,Hoppers,Kenyatta Christopher,92,,normal,RSSSF
+2004-05-0034,Bassa,Deshorn Martin,55,,normal,RSSSF
+2004-05-0035,Villa Lions,Rowan Isaac,52,,normal,RSSSF
+2004-05-0035,Villa Lions,Arnold James,76,,penalti,RSSSF
+2004-05-0035,Empire,Kenny Morgan,38,,normal,RSSSF
+2004-05-0035,Empire,Kenny Morgan,48,,normal,RSSSF
+2004-05-0035,Empire,Errol Barnes,40,,normal,RSSSF
+2004-05-0036,English Harbour,Omarlie Samuel,,,normal,RSSSF
+2004-05-0036,Parham FC,Winston Roberts,,,normal,RSSSF
+2004-05-0037,SAP,Peter Byers,26,,normal,RSSSF
+2004-05-0037,SAP,Peter Byers,62,,normal,RSSSF
+2004-05-0037,SAP,Dalmayn Dunn,67,,normal,RSSSF
+2004-05-0037,SAP,Mickey Josiah,76,,normal,RSSSF
+2004-05-0037,English Harbour,Quentin Clarke,64,,normal,RSSSF
+2004-05-0038,Parham FC,Tariq Prince,2,,normal,RSSSF
+2004-05-0038,Parham FC,Tariq Prince,21,,normal,RSSSF
+2004-05-0038,Parham FC,Tariq Prince,92,,normal,RSSSF
+2004-05-0038,Parham FC,Schyan Jeffers,28,,normal,RSSSF
+2004-05-0038,Parham FC,Winston Roberts,68,,normal,RSSSF
+2004-05-0038,Wadadli,Michael Murray,85,,normal,RSSSF
+2004-05-0038,Wadadli,Kishawn Marsh,93,,normal,RSSSF
+2004-05-0039,Bassa,Kevin Watts,55,,normal,RSSSF
+2004-05-0039,Bassa,Ranjae Christian,59,,normal,RSSSF
+2004-05-0040,Hoppers,Neil Mackenzie,6,,normal,RSSSF
+2004-05-0040,Hoppers,Rolston Phoenix,19,,normal,RSSSF
+2004-05-0040,Hoppers,Craig Parker,87,,normal,RSSSF
+2004-05-0040,Empire,Shane Brooks,3,,normal,RSSSF
+2004-05-0040,Empire,Shane Brooks,16,,normal,RSSSF
+2004-05-0040,Empire,Alex Abraham,15,,normal,RSSSF
+2004-05-0043,English Harbour,Quentin Clarke,80,,penalti,RSSSF
+2004-05-0043,Bassa,Kevin Watts,64,,normal,RSSSF
+2004-05-0044,Parham FC,Alister Lewis,15,,normal,RSSSF
+2004-05-0044,Empire,Kenny Morgan,,,penalti,RSSSF
+2004-05-0045,English Harbour,Abraham Lewis,88,,normal,RSSSF
+2004-05-0045,Villa Lions,Omega Jeffery,56,,normal,RSSSF
+2004-05-0045,Villa Lions,Arnold James,80,,normal,RSSSF
+2004-05-0046,Hoppers,Kelly Fredericks,33,,normal,RSSSF
+2004-05-0047,Empire,Kenny Morgan,28,,normal,RSSSF
+2004-05-0047,Empire,Kenny Morgan,55,,normal,RSSSF
+2004-05-0047,Empire,Albert Barthley,32,,normal,RSSSF
+2004-05-0048,Parham FC,Adam Byrne,59,,penalti,RSSSF
+2004-05-0048,Bassa,Angis Anthony,62,,normal,RSSSF
+2004-05-0050,Wadadli,Veron Edwards,,,normal,RSSSF
+2004-05-0050,Villa Lions,Everton Gonsalves,,,normal,RSSSF
+2004-05-0052,Parham FC,Michael Jackson,76,,normal,RSSSF
+2004-05-0052,SAP,Peter Byers,73,,normal,RSSSF
+2004-05-0052,SAP,Peter Byers,80,,normal,RSSSF
+2004-05-0057,Bassa,Bevis Romeo,27,,normal,RSSSF
+2004-05-0057,Bassa,Jamie Thomas,52,,normal,RSSSF
+2004-05-0057,Bassa,Lennox Julian,63,,normal,RSSSF
+2004-05-0057,English Harbour,St. Clare Harrigan,2,,normal,RSSSF
+2004-05-0057,English Harbour,Quentin Clarke,87,,penalti,RSSSF
+2004-05-0059,Empire,Kenny Morgan,54,,penalti,RSSSF
+2004-05-0059,Wadadli,Theo Browne,79,,normal,RSSSF
+2004-05-0060,Hoppers,Tamarley Thomas,40,,normal,RSSSF
+2004-05-0060,Hoppers,Kelly Fredericks,42,,normal,RSSSF
+2004-05-0061,SAP,Peter Byers,90,,normal,RSSSF
+2004-05-0064,Parham FC,Alister Lewis,13,,normal,RSSSF
+2004-05-0064,Parham FC,Adam Byrne,54,,normal,RSSSF
+2004-05-0064,Empire,Troy Mellanson,56,,normal,RSSSF
+2004-05-0064,Empire,Kerry Skepple,58,,normal,RSSSF
+2004-05-0065,Bassa,Jamie Thomas,,,normal,RSSSF
+2004-05-0065,Bassa,Ashan Martin,,,normal,RSSSF
+2004-05-0065,Hoppers,Tamarley Thomas,,,normal,RSSSF
+2004-05-0065,Hoppers,Kelly Frederick,,,normal,RSSSF
+2004-05-0067,Empire,Casambe Christopher,29,,normal,RSSSF
+2004-05-0067,Empire,Justin Pereira,41,,penalti,RSSSF
+2004-05-0067,Empire,Justin Pereira,47,,normal,RSSSF
+2004-05-0067,English Harbour,Steve Andrew,89,,normal,RSSSF
+2004-05-0069,Villa Lions,Robert Peters,1,,normal,RSSSF
+2004-05-0069,Villa Lions,Rowan Isaac,45,,normal,RSSSF
+2004-05-0069,Villa Lions,Rowan Isaac,49,,normal,RSSSF
+2004-05-0069,Villa Lions,Omega Jeffrey,76,,normal,RSSSF
+2004-05-0069,Villa Lions,Omega Jeffrey,87,,normal,RSSSF
+2004-05-0069,English Harbour,St. Clair Harrigan,,,normal,RSSSF
+2004-05-0070,Hoppers,Larson Robinson,3,,normal,RSSSF
+2004-05-0070,Hoppers,Rolston Pheonix,12,,normal,RSSSF
+2004-05-0070,Hoppers,Tamarley Thomas,29,,normal,RSSSF
+2004-05-0070,Hoppers,Kemon Peters,79,,normal,RSSSF
+2004-05-0070,Wadadli,Veron Edwards,51,,normal,RSSSF
+2004-05-0071,Bassa,Ranje Christian,1,,normal,RSSSF
+2004-05-0071,Bassa,Kevin Watts,23,,normal,RSSSF
+2004-05-0071,Parham FC,Roberts,42,,normal,RSSSF
+2004-05-0071,Parham FC,Roberts,45,,normal,RSSSF
+2004-05-0072,Empire,Pereira,2,,normal,RSSSF
+2004-05-0072,Empire,Pereira,22,,normal,RSSSF
+2004-05-0072,Empire,Pereira,83,,normal,RSSSF
+2004-05-0072,Empire,Brookes,45,,normal,RSSSF
+2004-05-0072,Empire,Brookes,70,,normal,RSSSF
+2004-05-0073,Empire,Shane Brookes,53,,normal,RSSSF
+2004-05-0073,Empire,Shane Brookes,62,,normal,RSSSF
+2004-05-0074,Bassa,Kevin Watts,6,,normal,RSSSF
+2004-05-0074,Bassa,Janie Thomas,28,,normal,RSSSF
+2004-05-0074,Bassa,Janie Thomas,46,,normal,RSSSF
+2004-05-0074,Bassa,Janie Thomas,48,,normal,RSSSF
+2004-05-0074,Bassa,Ranje Christian,44,,normal,RSSSF
+2004-05-0074,Bassa,Randolph Burton,,,normal,RSSSF
+2004-05-0074,SAP,Teran Williams,88,,normal,RSSSF
+2004-05-0076,English Harbour,Rodge Phillip,75,,normal,RSSSF
+2004-05-0076,English Harbour,Steve Andrew,90,,normal,RSSSF
+2004-05-0076,Wadadli,Cliff Browning,36,,normal,RSSSF
+2004-05-0078,English Harbour,Ashden Isaac,31,,normal,RSSSF
+2004-05-0078,English Harbour,Ashden Isaac,69,,normal,RSSSF
+2004-05-0078,English Harbour,Ashden Isaac,78,,normal,RSSSF
+2004-05-0078,English Harbour,Ashden Isaac,90,,normal,RSSSF
+2004-05-0078,SAP,Okeem Challenger,19,,normal,RSSSF
+2004-05-0078,SAP,Pete Byers,26,,normal,RSSSF
+2004-05-0079,Villa Lions,Omega Jeffery,68,,penalti,RSSSF
+2004-05-0079,Hoppers,Terry Roberts,30,,normal,RSSSF
+2004-05-0079,Hoppers,Kemo Peters,66,,normal,RSSSF
+2004-05-0080,Bassa,Edlorn O'Garro,63,,penalti,RSSSF
+2004-05-0080,Bassa,Edlorn O'Garro,90,,penalti,RSSSF
+2004-05-0080,Empire,Justin Perierra,45,,normal,RSSSF
+2004-05-0082,Parham FC,Michael Jackson,26,,normal,RSSSF
+2004-05-0082,Parham FC,Michael Jackson,38,,normal,RSSSF
+2004-05-0082,Parham FC,Adam Byrne,44,,normal,RSSSF
+2004-05-0082,English Harbour,Quentin Clarke,79,,normal,RSSSF
+2004-05-0082,English Harbour,Raj Phillip,80,,normal,RSSSF
+2005-06-0001,Hoppers,Kelly Fredericks,9,,normal,RSSSF
+2005-06-0001,Hoppers,Kelly Fredericks,63,,normal,RSSSF
+2005-06-0001,Hoppers,Kelly Fredericks,72,,normal,RSSSF
+2005-06-0001,Hoppers,Kelly Fredericks,87,,normal,RSSSF
+2005-06-0003,Empire,Kenny Morgan,14,,normal,RSSSF
+2005-06-0003,Empire,Kenny Morgan,41,,normal,RSSSF
+2005-06-0003,Empire,Kenny Morgan,58,,normal,RSSSF
+2005-06-0003,Empire,Kenny Morgan,86,,normal,RSSSF
+2005-06-0003,Empire,Albert Barthley,79,,normal,RSSSF
+2005-06-0004,Wadadli,William Lewis,43,,normal,RSSSF
+2005-06-0004,Wadadli,Mark Wright,85,,normal,RSSSF
+2005-06-0006,Hoppers,Rolston Phoenix,,,normal,RSSSF
+2005-06-0007,Empire,Justin Pereira,28,,normal,RSSSF
+2005-06-0007,Empire,Justin Pereira,56,,normal,RSSSF
+2005-06-0007,Empire,Alex Abraham,53,,normal,RSSSF
+2005-06-0009,Wadadli,Mark Wright,16,,normal,RSSSF
+2005-06-0010,Parham FC,Michael Jackson,76,,normal,RSSSF
+2005-06-0010,Bassa,Schyann Jeffers,45,,normal,RSSSF
+2005-06-0012,Villa Lions,Garfield Gonsalves,87,,normal,RSSSF
+2005-06-0012,Villa Lions,Jermaine Lewis,91,,normal,RSSSF
+2005-06-0012,West Ham (Antígua),Ndegwa Malone,37,,normal,RSSSF
+2005-06-0013,Old Road,Stefan Smith,9,,normal,RSSSF
+2005-06-0013,SAP,Peter Byers,26,,normal,RSSSF
+2005-06-0013,SAP,Peter Byers,41,,normal,RSSSF
+2005-06-0013,SAP,Peter Byers,75,,normal,RSSSF
+2005-06-0013,SAP,Peter Byers,85,,normal,RSSSF
+2005-06-0013,SAP,Michael Murray,72,,normal,RSSSF
+2005-06-0013,SAP,Akeem Challenger,87,,normal,RSSSF
+2005-06-0014,Parham FC,Ronnie Gustave,,,normal,RSSSF
+2005-06-0014,Parham FC,Ronnie Gustave,,,normal,RSSSF
+2005-06-0014,Parham FC,Ronnie Gustave,,,normal,RSSSF
+2005-06-0015,Bassa,Schyan Jeffers,17,,normal,RSSSF
+2005-06-0015,Bassa,Lennoix Julian,36,,normal,RSSSF
+2005-06-0015,Bassa,Jamie Thomas,84,,normal,RSSSF
+2005-06-0017,SAP,Michael Murray,28,,normal,RSSSF
+2005-06-0017,SAP,Okeem Challenger,,,normal,RSSSF
+2005-06-0017,SAP,Peter Byers,,,normal,RSSSF
+2005-06-0017,West Ham (Antígua),N'dgwa Malone,22,,normal,RSSSF
+2005-06-0017,West Ham (Antígua),Kevin Sheppard,,,normal,RSSSF
+2005-06-0018,Old Road,Craig Smith,33,,normal,RSSSF
+2005-06-0018,Old Road,Emil Brown,68,,normal,RSSSF
+2005-06-0018,Old Road,Jeran Shaw,83,,normal,RSSSF
+2005-06-0018,Wadadli,Vivian Richards,17,,normal,RSSSF
+2005-06-0019,Parham FC,Adam Byrne,61,,normal,RSSSF
+2005-06-0020,Wadadli,Markland Wright,9,,normal,RSSSF
+2005-06-0020,Hoppers,David Bernard,13,,normal,RSSSF
+2005-06-0020,Hoppers,Tamarley Thomas,34,,normal,RSSSF
+2005-06-0021,Villa Lions,Nicholas Mckenzie,35,,normal,RSSSF
+2005-06-0021,Villa Lions,Arnold James,76,,normal,RSSSF
+2005-06-0022,West Ham (Antígua),Terrance Buckley,,,normal,RSSSF
+2005-06-0022,West Ham (Antígua),Conclif Wilson,,,normal,RSSSF
+2005-06-0022,Wadadli,Omari Chambers,,,normal,RSSSF
+2005-06-0023,Hoppers,Steveroy Anthony,78,,normal,RSSSF
+2005-06-0023,Hoppers,Ken Pennyfeather,85,,normal,RSSSF
+2005-06-0024,Parham FC,Ronnie Gustav,31,,normal,RSSSF
+2005-06-0026,SAP,Kendrick Donaldson,5,,normal,RSSSF
+2005-06-0027,Bassa,Randolph Burton,,,normal,RSSSF
+2005-06-0027,Bassa,Ranjae Chritian,,,normal,RSSSF
+2005-06-0027,Bassa,Schyan Jeffers,,,normal,RSSSF
+2005-06-0027,West Ham (Antígua),Terrence Buckley,,,normal,RSSSF
+2005-06-0027,West Ham (Antígua),Terrence Buckley,,,normal,RSSSF
+2005-06-0029,Empire,Justin Pereira,24,,normal,RSSSF
+2005-06-0029,Empire,Justin Pereira,52,,normal,RSSSF
+2005-06-0029,Empire,Chad Williams,46,,normal,RSSSF
+2005-06-0029,Empire,Shane Brookes,48,,normal,RSSSF
+2005-06-0029,Wadadli,Ocie Knight,14,,normal,RSSSF
+2005-06-0030,Parham FC,Winston Roberts,29,,normal,RSSSF
+2005-06-0030,Parham FC,Winston Roberts,62,,normal,RSSSF
+2005-06-0030,Old Road,Julian Joseph,48,,normal,RSSSF
+2005-06-0031,Villa Lions,Garfield Gonsalves,4,,normal,RSSSF
+2005-06-0031,SAP,Lloyd Williams,17,,normal,RSSSF
+2005-06-0031,SAP,Peter Byers,32,,normal,RSSSF
+2005-06-0031,SAP,Elroy Shaw,39,,normal,RSSSF
+2005-06-0033,Parham FC,Michael Jackson,64,,normal,RSSSF
+2005-06-0034,Old Road,Clinton Benjamin,71,,normal,RSSSF
+2005-06-0034,Bassa,Randolph Burton,,,normal,RSSSF
+2005-06-0034,Bassa,Randolph Burton,,,normal,RSSSF
+2005-06-0034,Bassa,Randolph Burton,,,normal,RSSSF
+2005-06-0034,Bassa,Jamie Thomas,,,normal,RSSSF
+2005-06-0034,Bassa,Jamie Thomas,,,normal,RSSSF
+2005-06-0036,Empire,Kenny Morgan,38,,normal,RSSSF
+2005-06-0036,Empire,Kenny Morgan,69,,normal,RSSSF
+2005-06-0038,Empire,Patrick Pereira,16,,normal,RSSSF
+2005-06-0038,Empire,Kenny Morgan,75,,normal,RSSSF
+2005-06-0038,Parham FC,Collin Bernard,80,,normal,RSSSF
+2005-06-0039,SAP,Peter Byers,17,,normal,RSSSF
+2005-06-0040,Bassa,Randolph Burton,26,,normal,RSSSF
+2005-06-0040,Bassa,Lennox Julian,27,,normal,RSSSF
+2005-06-0040,Wadadli,William Lewis,42,,normal,RSSSF
+2005-06-0043,SAP,Tyo Simon,74,,normal,RSSSF
+2005-06-0044,Hoppers,Kelly Frederick,25,,normal,RSSSF
+2005-06-0044,Hoppers,Kelly Frederick,46,,normal,RSSSF
+2005-06-0044,Hoppers,Kelly Frederick,59,,normal,RSSSF
+2005-06-0044,Hoppers,Kelly Frederick,74,,normal,RSSSF
+2005-06-0044,Hoppers,Ian Tittle,27,,normal,RSSSF
+2005-06-0044,Hoppers,Errol Barnes,78,,normal,RSSSF
+2005-06-0045,Liberta Black Hawks,Lindale Cochrane,32,,normal,RSSSF
+2005-06-0045,Liberta Black Hawks,Tamoy Christian,78,,normal,RSSSF
+2005-06-0046,Old Road,Jerod Shaw,30,,normal,RSSSF
+2005-06-0046,Old Road,Craig Smith,45,,normal,RSSSF
+2005-06-0046,Old Road,Craig Smith,72,,normal,RSSSF
+2005-06-0046,Old Road,Clinton Benjamin,54,,normal,RSSSF
+2005-06-0050,Wadadli,Markland Wright,30,,normal,RSSSF
+2005-06-0050,SAP,Michael Murray,66,,normal,RSSSF
+2005-06-0050,SAP,Peter Byers,76,,normal,RSSSF
+2005-06-0051,Hoppers,Errol Barnes,13,,normal,RSSSF
+2005-06-0051,Liberta Black Hawks,Wasim Williams,61,,normal,RSSSF
+2005-06-0058,Empire,Shane Brookes,18,,normal,RSSSF
+2005-06-0058,Empire,Shane Brookes,29,,normal,RSSSF
+2005-06-0058,Empire,Albert Barthley,57,,normal,RSSSF
+2005-06-0058,Empire,Albert Barthley,79,,normal,RSSSF
+2005-06-0058,Empire,Kenny Morgan,59,,normal,RSSSF
+2005-06-0058,Empire,Kenny Morgan,77,,normal,RSSSF
+2005-06-0058,West Ham (Antígua),Huge Henry,32,,normal,RSSSF
+2005-06-0058,West Ham (Antígua),N'Degwa Malone,37,,normal,RSSSF
+2005-06-0060,Bassa,Ranje Christian,,,normal,RSSSF
+2005-06-0060,Bassa,Ranje Christian,,,normal,RSSSF
+2005-06-0060,Bassa,Randolph Burton,,,normal,RSSSF
+2005-06-0060,Bassa,Randolph Burton,,,normal,RSSSF
+2005-06-0060,Bassa,Schyan Jeffers,,,normal,RSSSF
+2005-06-0060,Bassa,Bevis Romeo,,,normal,RSSSF
+2005-06-0061,SAP,Elroy Shaw,,,normal,RSSSF
+2005-06-0061,SAP,Lloyd Williams,,,normal,RSSSF
+2005-06-0062,Parham FC,Michael Jackson,78,,normal,RSSSF
+2005-06-0062,Empire,Kenny Morgan,54,,normal,RSSSF
+2005-06-0062,Empire,Justin Pereira,62,,normal,RSSSF
+2005-06-0063,Villa Lions,Arnold James,,,normal,RSSSF
+2005-06-0063,Liberta Black Hawks,Clint Martin,,,normal,RSSSF
+2005-06-0063,Liberta Black Hawks,Tamoy Christian,,,normal,RSSSF
+2005-06-0064,West Ham (Antígua),Jermain Pelle,60,,normal,RSSSF
+2005-06-0064,Hoppers,Tamarley Thomas,22,,normal,RSSSF
+2005-06-0064,Hoppers,Tamarley Thomas,62,,normal,RSSSF
+2005-06-0064,Hoppers,Tamarley Thomas,64,,normal,RSSSF
+2005-06-0064,Hoppers,Tamarley Thomas,78,,normal,RSSSF
+2005-06-0068,Empire,Darren Richards,27,,normal,RSSSF
+2005-06-0068,Empire,Kenny Morgan,67,,normal,RSSSF
+2005-06-0068,Empire,Kenny Morgan,82,,normal,RSSSF
+2005-06-0068,Bassa,Ranje Christian,59,,normal,RSSSF
+2005-06-0069,SAP,Lloyd Williams,6,,normal,RSSSF
+2005-06-0070,SAP,Peter Byers,21,,normal,RSSSF
+2005-06-0070,SAP,Peter Byers,65,,normal,RSSSF
+2005-06-0070,Villa Lions,Robert Peters,4,,normal,RSSSF
+2005-06-0071,Hoppers,Tarmarley Thomas,32,,normal,RSSSF
+2005-06-0071,Hoppers,Ken Pennyfeather,65,,normal,RSSSF
+2005-06-0071,Hoppers,Lawson Robinson,89,,normal,RSSSF
+2005-06-0080,SAP,Peter Byers,83,,normal,RSSSF
+2005-06-0080,Old Road,Clinton Benjamin,50,,normal,RSSSF
+2005-06-0081,Hoppers,Ken Pennyfeather,5,,normal,RSSSF
+2005-06-0081,Hoppers,Ian Tittle,16,,normal,RSSSF
+2005-06-0081,Bassa,Kevin Watts,34,,normal,RSSSF
+2005-06-0081,Bassa,Jamie Thomas,59,,normal,RSSSF
+2005-06-0081,Bassa,Ranjae Christian,89,,normal,RSSSF
+2005-06-0082,Liberta Black Hawks,Ragi Phillip,72,,normal,RSSSF
+2005-06-0084,Wadadli,Theo Browne,64,,normal,RSSSF
+2005-06-0084,Villa Lions,Dwayne Thompson,71,,normal,RSSSF
+2005-06-0085,Liberta Black Hawks,Orville Williams,32,,normal,RSSSF
+2005-06-0085,SAP,Peter Byers,10,,normal,RSSSF
+2005-06-0085,SAP,Tiyu Simon,67,,normal,RSSSF
+2005-06-0085,SAP,Odel Murray,85,,normal,RSSSF
+2005-06-0085,SAP,Kerry Skepple,89,,normal,RSSSF
+2005-06-0086,Hoppers,Craige Parker,20,,normal,RSSSF
+2005-06-0086,Hoppers,Steveroy Anthony,59,,penalti,RSSSF
+2005-06-0086,Empire,Kenny Morgan,55,,penalti,RSSSF
+2005-06-0087,Bassa,Lennox Julian,6,,normal,RSSSF
+2005-06-0087,Bassa,Lennox Julian,63,,normal,RSSSF
+2005-06-0087,Bassa,Edlorne O'Garro,48,,penalti,RSSSF
+2005-06-0088,Villa Lions,Mervyn Higgins,28,,penalti,RSSSF
+2005-06-0088,Villa Lions,Michael Roberts,88,,normal,RSSSF
+2005-06-0088,Bassa,Edlorne O'Garro,83,,penalti,RSSSF
+2005-06-0089,Old Road,Emil Browne,12,,normal,RSSSF
+2005-06-0089,Old Road,Emil Browne,27,,normal,RSSSF
+2005-06-0089,Old Road,Emil Browne,49,,normal,RSSSF
+2005-06-0089,Old Road,Tash Harris,62,,normal,RSSSF
+2005-06-0090,Hoppers,Steveroy Anthony,,,normal,RSSSF
+2005-06-0090,Hoppers,Errol Barnes,,,normal,RSSSF
+2005-06-0091,Empire,Akeem Grant,7,,normal,RSSSF
+2005-06-0091,SAP,Lester Shaw,34,,normal,RSSSF
+2005-06-0091,SAP,Lloyd Williams,48,,normal,RSSSF
+2007-08-0001,Empire,Justin Pereirra,,,normal,RSSSF
+2007-08-0001,Empire,Justin Pereirra,,,normal,RSSSF
+2007-08-0001,Empire,Markland Wright,,,normal,RSSSF
+2007-08-0003,Freemansville,Roy Gregory,4,,normal,RSSSF
+2007-08-0003,Liberta Black Hawks,Shawn Baltimore,11,,normal,RSSSF
+2007-08-0004,SAP,Deshawn Samuel,,,normal,RSSSF
+2007-08-0004,SAP,Odell Murray,,,normal,RSSSF
+2007-08-0004,SAP,Shane Byers,,,normal,RSSSF
+2007-08-0004,Parham FC,Trevor Tonge,,,contra,RSSSF
+2007-08-0004,Parham FC,Seon Sam,,,normal,RSSSF
+2007-08-0004,Parham FC,Seon Sam,,,normal,RSSSF
+2007-08-0005,Bassa,Jamie Thomas,,,normal,RSSSF
+2007-08-0005,Bassa,Jamie Thomas,,,normal,RSSSF
+2007-08-0005,Bassa,Jamie Thomas,,,normal,RSSSF
+2007-08-0005,Bassa,Schyan Jeffers,,,normal,RSSSF
+2007-08-0005,Bassa,Ashton Cyrillyn,,,normal,RSSSF
+2007-08-0005,All Saints United,Marlon Francis,85,,normal,RSSSF
+2007-08-0010,Bassa,Jamie Thomas,,,normal,RSSSF
+2007-08-0010,Bassa,Jamie Thomas,,,normal,RSSSF
+2007-08-0010,Bassa,Randolph Burton,,,normal,RSSSF
+2007-08-0015,Bassa,Randolph Burton,,,normal,RSSSF
+2007-08-0015,Bassa,Randolph Burton,,,normal,RSSSF
+2007-08-0015,Bassa,Ranjae Christian,,,normal,RSSSF
+2007-08-0022,Parham FC,Seon Sam,90,,normal,RSSSF
+2007-08-0025,Bassa,Ranjae Christian,10,,normal,RSSSF
+2007-08-0025,Empire,Kenny Morgan,17,,penalti,RSSSF
+2007-08-0031,Villa Lions,Arnold James,,,normal,RSSSF
+2007-08-0031,Villa Lions,Arnold James,,,normal,RSSSF
+2007-08-0032,SAP,Okeem Challenger,63,,normal,RSSSF
+2007-08-0032,Liberta Black Hawks,Mario Ralph,61,,normal,RSSSF
+2007-08-0035,Bassa,Schyan Jeffers,26,,normal,RSSSF
+2007-08-0035,Bassa,Randolph Burton,50,,normal,RSSSF
+2007-08-0035,Bassa,Randolph Burton,51,,normal,RSSSF
+2007-08-0035,Bassa,Lennox Julian,72,,normal,RSSSF
+2007-08-0035,Bassa,Roger Hurst,91,,normal,RSSSF
+2007-08-0035,Potters Tigers,Erick Browne,70,,normal,RSSSF
+2007-08-0035,Potters Tigers,Erick Browne,85,,normal,RSSSF
+2007-08-0036,All Saints United,Coswell Fisher,51,,normal,RSSSF
+2007-08-0036,Potters Tigers,Ishal Simon,17,,normal,RSSSF
+2007-08-0037,Hoppers,Tamarley Thomas,17,,normal,RSSSF
+2007-08-0037,Empire,Tyu Simon,41,,normal,RSSSF
+2007-08-0037,Empire,Tyu Simon,44,,normal,RSSSF
+2007-08-0037,Empire,Justin Pereirra,89,,normal,RSSSF
+2007-08-0038,SAP,Odell Murray,90,2,normal,RSSSF
+2007-08-0041,Empire,Troy Bowne,,,normal,RSSSF
+2007-08-0042,Hoppers,Tony Thomas,40,,penalti,RSSSF
+2007-08-0042,Hoppers,Errol Barnes,77,,normal,RSSSF
+2007-08-0042,Villa Lions,Dwayne Thomson,29,,normal,RSSSF
+2007-08-0043,Parham FC,Rennie Lloyd,59,,penalti,RSSSF
+2007-08-0043,Potters Tigers,Jermaine Allen,27,,normal,RSSSF
+2007-08-0043,Potters Tigers,Jermaine Allen,43,,normal,RSSSF
+2007-08-0044,All Saints United,Jamaal Lewis,19,,normal,RSSSF
+2007-08-0045,Bassa,Schyan Jeffers,70,,normal,RSSSF
+2007-08-0047,All Saints United,Leon Browne,25,,normal,RSSSF
+2007-08-0047,All Saints United,Conroy Hall,82,,normal,RSSSF
+2007-08-0047,Villa Lions,Michael Roberts,27,,normal,RSSSF
+2007-08-0048,Potters Tigers,Mickey Josiah,18,,normal,RSSSF
+2007-08-0048,SAP,Trevor Tonge,59,,normal,RSSSF
+2007-08-0048,SAP,Lawson Limerick,87,,normal,RSSSF
+2007-08-0049,Empire,Kenny Morgan,,,normal,RSSSF
+2007-08-0049,Empire,Tyio Simon,90,1,normal,RSSSF
+2007-08-0049,Freemansville,Dwayne Smith,47,,normal,RSSSF
+2007-08-0050,Parham FC,Seon Sam,20,,normal,RSSSF
+2007-08-0050,Parham FC,Reon Lloyd,84,,normal,RSSSF
+2007-08-0052,Hoppers,Kelly Fredericks,,,normal,RSSSF
+2007-08-0052,Hoppers,Kelly Fredericks,,,normal,RSSSF
+2007-08-0052,Hoppers,Tamarley Thomas,,,normal,RSSSF
+2007-08-0052,Hoppers,Tavin Crump,,,normal,RSSSF
+2007-08-0052,Hoppers,Rolston Phoenix,,,normal,RSSSF
+2007-08-0053,Bassa,Ranjae Christian,17,,normal,RSSSF
+2007-08-0053,Bassa,Ranjae Christian,31,,normal,RSSSF
+2007-08-0053,Bassa,Jamie Thomas,29,,normal,RSSSF
+2007-08-0053,Bassa,Randolph Burton,,,normal,RSSSF
+2007-08-0053,All Saints United,Dean Thompson,39,,normal,RSSSF
+2007-08-0055,SAP,Okeem Challenger,23,,normal,RSSSF
+2007-08-0055,SAP,Elvis Thomas,50,,normal,RSSSF
+2007-08-0055,Parham FC,Michael Jackson,80,,normal,RSSSF
+2007-08-0055,Parham FC,Conroy Browne,90,1,normal,RSSSF
+2007-08-0063,Hoppers,Kelly Fredericks,49,,normal,RSSSF
+2007-08-0063,Hoppers,Garfield Gonsalves,75,,contra,RSSSF
+2007-08-0063,Villa Lions,Vivian Gonsalves,36,,normal,RSSSF
+2007-08-0064,Freemansville,Craig Simpson,63,,normal,RSSSF
+2007-08-0065,Bassa,Randolph Burton,45,,normal,RSSSF
+2007-08-0065,Bassa,Ranjae Christian,78,,normal,RSSSF
+2007-08-0065,Bassa,Jamie Thomas,81,,normal,RSSSF
+2007-08-0066,All Saints United,Dean Thompson,,,normal,RSSSF
+2007-08-0066,All Saints United,Terrance St. Claire,,,normal,RSSSF
+2007-08-0067,Parham FC,Denzil Watson,,,normal,RSSSF
+2007-08-0067,Parham FC,Denzil Watson,,,normal,RSSSF
+2007-08-0067,Parham FC,Denzil Watson,,,normal,RSSSF
+2007-08-0067,Liberta Black Hawks,Clint Brooks,,,normal,RSSSF
+2007-08-0070,Empire,Tyio Simon,69,,normal,RSSSF
+2007-08-0071,Bassa,Lennox Julian,44,,normal,RSSSF
+2007-08-0071,Bassa,Randolph Burton,61,,normal,RSSSF
+2007-08-0071,Bassa,Ewing Martin,75,,normal,RSSSF
+2007-08-0072,Freemansville,Mark Thomas,79,,normal,RSSSF
+2007-08-0072,Freemansville,Michael Samuel,83,,normal,RSSSF
+2007-08-0072,Villa Lions,Neto Baptiste,74,,contra,RSSSF
+2007-08-0073,SAP,Karanja Mack,,,normal,RSSSF
+2007-08-0073,SAP,Okeem Challenger,,,normal,RSSSF
+2007-08-0073,Liberta Black Hawks,Jamie Watts,,,normal,RSSSF
+2007-08-0076,Villa Lions,Albert Michael,30,,normal,RSSSF
+2007-08-0076,Villa Lions,Biyo Martin,75,,normal,RSSSF
+2007-08-0076,Liberta Black Hawks,Clint Martin,72,,normal,RSSSF
+2007-08-0078,Parham FC,Winston Roberts,5,,normal,RSSSF
+2007-08-0078,Parham FC,Ranae Lloyd,52,,normal,RSSSF
+2007-08-0078,Parham FC,Ranae Lloyd,82,,normal,RSSSF
+2007-08-0078,Parham FC,Ranae Lloyd,86,,normal,RSSSF
+2007-08-0078,All Saints United,Dean Thompson,84,,normal,RSSSF
+2007-08-0080,Bassa,Ranjae Christian,78,,normal,RSSSF
+2007-08-0080,Bassa,Lennox Julian,,,normal,RSSSF
+2007-08-0082,SAP,Elvis Thomas,4,,normal,RSSSF
+2007-08-0082,SAP,Okeem Challenger,14,,normal,RSSSF
+2007-08-0082,SAP,Tim Miller,57,,normal,RSSSF
+2007-08-0082,SAP,Tim Miller,63,,normal,RSSSF
+2007-08-0083,Empire,Ocie Knight,13,,normal,RSSSF
+2007-08-0083,All Saints United,Dean Thompson,29,,normal,RSSSF
+2007-08-0083,All Saints United,Terrance St. Claire,30,,normal,RSSSF
+2007-08-0087,Parham FC,Cohen Whieldon,25,,normal,RSSSF
+2007-08-0087,Parham FC,Winston Roberts,74,,normal,RSSSF
+2007-08-0090,Bassa,Lennox Julian,58,,normal,RSSSF
+2007-08-0090,Bassa,Jamie Thomas,62,,normal,RSSSF
+2007-08-0090,Bassa,Schyan Jeffers,90,,normal,RSSSF
+2007-08-0090,Hoppers,Kelly Fredericks,45,,normal,RSSSF
+2008-09-0001,Parham FC,Winston Roberts,,,normal,RSSSF
+2008-09-0001,Parham FC,Winston Roberts,,,normal,RSSSF
+2008-09-0001,Parham FC,Kenny Morgan,,,normal,RSSSF
+2008-09-0001,Parham FC,Kenny Morgan,,,normal,RSSSF
+2008-09-0001,Parham FC,Albert Barthley,,,normal,RSSSF
+2008-09-0001,Parham FC,Seon Sam,,,normal,RSSSF
+2008-09-0001,Parham FC,Kamalie Benjamin,,,normal,RSSSF
+2008-09-0004,SAP,Odell Murray,41,,normal,RSSSF
+2008-09-0004,SAP,Tyio Simon,90,,normal,RSSSF
+2008-09-0005,Bassa,Ranjae Christian,,,normal,RSSSF
+2008-09-0005,Bassa,Ranjae Christian,45,,normal,RSSSF
+2008-09-0005,Bassa,Dashaun Brown,60,,normal,RSSSF
+2008-09-0006,All Saints United,Roger Hurst,,,normal,RSSSF
+2008-09-0006,All Saints United,Dean Thompson,,,normal,RSSSF
+2008-09-0010,Villa Lions,Mitchell Francis,77,,normal,RSSSF
+2008-09-0010,Parham FC,Claude Hughes,88,,contra,RSSSF
+2008-09-0010,Parham FC,Kamali Benjamin,89,,normal,RSSSF
+2008-09-0011,Old Road,Lenroy Francis,,,normal,RSSSF
+2008-09-0011,Old Road,Julian Joseph,,,normal,RSSSF
+2008-09-0011,Jennings United,Denley Bright,,,normal,RSSSF
+2008-09-0011,Jennings United,Garry Barnes,,,normal,RSSSF
+2008-09-0012,Empire,Kareem Nicholas,73,,normal,RSSSF
+2008-09-0012,Freemansville,Dwayne Smith,51,,normal,RSSSF
+2008-09-0013,Villa Lions,Omega Jeffrey,24,,normal,RSSSF
+2008-09-0013,Hoppers,Eugene Kirwan,89,,normal,RSSSF
+2008-09-0014,Bassa,Schyan Jeffers,48,,normal,RSSSF
+2008-09-0014,All Saints United,Coswell Fisher,45,,normal,RSSSF
+2008-09-0015,SAP,Rackley Thomas,78,,normal,RSSSF
+2008-09-0017,Bassa,Randolph Burton,,,normal,RSSSF
+2008-09-0018,All Saints United,Croswell Fisher,18,,normal,RSSSF
+2008-09-0018,All Saints United,Croswell Fisher,28,,normal,RSSSF
+2008-09-0018,All Saints United,Corny Hall,86,,normal,RSSSF
+2008-09-0018,Freemansville,Roy Gregory,32,,normal,RSSSF
+2008-09-0019,Villa Lions,D.Phillip,,,normal,RSSSF
+2008-09-0019,Villa Lions,Garfield Gonsalves,52,,normal,RSSSF
+2008-09-0019,Empire,K.Martin,,,normal,RSSSF
+2008-09-0022,Parham FC,Albert Barthley,,,normal,RSSSF
+2008-09-0022,Parham FC,Jamie Thomas,,,normal,RSSSF
+2008-09-0023,Villa Lions,Dwayne Smith,,,normal,RSSSF
+2008-09-0023,Villa Lions,Omega Jeffery,,,normal,RSSSF
+2008-09-0023,Villa Lions,Oba Francis,,,normal,RSSSF
+2008-09-0023,Freemansville,Byio Martin,,,normal,RSSSF
+2008-09-0025,Bassa,Ranjae Christian,11,,normal,RSSSF
+2008-09-0025,Bassa,Yafu Lake,13,,normal,RSSSF
+2008-09-0025,Bassa,Yafu Lake,33,,normal,RSSSF
+2008-09-0025,Bassa,Randolph Burton,29,,normal,RSSSF
+2008-09-0025,SAP,Nicholas McKenzie,67,,normal,RSSSF
+2008-09-0027,Freemansville,Roy Gregory,18,,normal,RSSSF
+2008-09-0027,Old Road,Garymore Anthony,11,,normal,RSSSF
+2008-09-0027,Old Road,Stephan Smith,47,,normal,RSSSF
+2008-09-0027,Old Road,Stephan Smith,57,,normal,RSSSF
+2008-09-0027,Old Road,Stephan Smith,77,,normal,RSSSF
+2008-09-0028,SAP,Trevor Tongue,,,normal,RSSSF
+2008-09-0028,SAP,Troy Mellanson,,,normal,RSSSF
+2008-09-0028,SAP,Tyio Simon,,,normal,RSSSF
+2008-09-0029,All Saints United,Conroy Hall,,,normal,RSSSF
+2008-09-0030,Bassa,Ranjae Christian,15,,normal,RSSSF
+2008-09-0030,Hoppers,Tony Thomas,51,,penalti,RSSSF
+2008-09-0030,Hoppers,Steveroy Anthony,85,,normal,RSSSF
+2008-09-0032,Freemansville,Roy Gregory,,,normal,RSSSF
+2008-09-0033,SAP,Okeem Challenger,30,,normal,RSSSF
+2008-09-0033,SAP,Troy Mellanson,58,,normal,RSSSF
+2008-09-0034,Parham FC,Winston Roberts,16,,normal,RSSSF
+2008-09-0035,Hoppers,Kelly Frederick,55,,normal,RSSSF
+2008-09-0035,Hoppers,Rolton Phoenix,70,,normal,RSSSF
+2008-09-0037,Empire,Justin Pereira,,,normal,RSSSF
+2008-09-0037,Empire,Justin Pereira,,,normal,RSSSF
+2008-09-0037,Empire,Troy Browne,,,normal,RSSSF
+2008-09-0038,Hoppers,Tamarley Thomas,54,,normal,RSSSF
+2008-09-0039,SAP,Okeem Challenger,18,,normal,RSSSF
+2008-09-0039,SAP,Nicholas McKenzie,32,,normal,RSSSF
+2008-09-0039,SAP,Troy Mellanson,38,,normal,RSSSF
+2008-09-0039,All Saints United,Angis Anthony,58,,penalti,RSSSF
+2008-09-0039,All Saints United,Terrance St. Clair,66,,normal,RSSSF
+2008-09-0042,SAP,Odell Murray,55,,normal,RSSSF
+2008-09-0042,SAP,Rackley Thomas,78,,normal,RSSSF
+2008-09-0042,SAP,Michael Murray,90,,normal,RSSSF
+2008-09-0044,Bassa,Ranjae Christian,30,,normal,RSSSF
+2008-09-0045,Hoppers,Tony Thomas,40,,normal,RSSSF
+2008-09-0045,Hoppers,Tony Thomas,84,,penalti,RSSSF
+2008-09-0045,Parham FC,Kenny Morgan,34,,normal,RSSSF
+2008-09-0045,Parham FC,Seon Sam,60,,normal,RSSSF
+2008-09-0045,Parham FC,Seon Sam,67,,normal,RSSSF
+2008-09-0046,Bassa,Edlorn Williams,57,,penalti,RSSSF
+2008-09-0046,Bassa,Ranjae Christian,90,,normal,RSSSF
+2008-09-0046,Freemansville,Dwayne Smith,52,,normal,RSSSF
+2008-09-0047,Old Road,Phillip Anthony,32,,normal,RSSSF
+2008-09-0047,Old Road,Phillip Anthony,43,,normal,RSSSF
+2008-09-0047,SAP,Tyu Simon,15,,normal,RSSSF
+2008-09-0047,SAP,Okeem Challenger,29,,normal,RSSSF
+2008-09-0047,SAP,Okeem Challenger,82,,normal,RSSSF
+2008-09-0047,SAP,Rackley Thomas,84,,normal,RSSSF
+2008-09-0047,SAP,Troy Mellanson,90,,normal,RSSSF
+2008-09-0048,Hoppers,Kelly Frederick,18,,normal,RSSSF
+2008-09-0048,Hoppers,Eugene Kirwan,,,normal,RSSSF
+2008-09-0048,Hoppers,Ken Pennyfeather,,,normal,RSSSF
+2008-09-0049,Empire,Adiel Torres,69,,normal,RSSSF
+2008-09-0049,All Saints United,Kerry Skepple,28,,normal,RSSSF
+2008-09-0049,All Saints United,Terrence St. Claire,57,,normal,RSSSF
+2008-09-0049,All Saints United,Kareem Nicholas,90,,normal,RSSSF
+2008-09-0050,Parham FC,Dino Francis,90,,normal,RSSSF
+2008-09-0051,Hoppers,Omarie Daniel,57,,normal,RSSSF
+2008-09-0052,Jennings United,Corry Barnes,90,1,penalti,RSSSF
+2008-09-0052,Freemansville,Roy Gregory,28,,normal,RSSSF
+2008-09-0052,Freemansville,Coy Hunte,90,2,normal,RSSSF
+2008-09-0053,Villa Lions,Garfield Gonsalves,10,,normal,RSSSF
+2008-09-0053,Villa Lions,Omega Jeffery,65,,normal,RSSSF
+2008-09-0053,SAP,Troy Mellanson,60,,normal,RSSSF
+2008-09-0053,SAP,Rackley Thomas,68,,normal,RSSSF
+2008-09-0054,All Saints United,Terrance St. Claire,14,,normal,RSSSF
+2008-09-0054,All Saints United,Angis Anthony,34,,normal,RSSSF
+2008-09-0054,Parham FC,Norman Henderickson,87,,normal,RSSSF
+2008-09-0055,Old Road,Veron Harris,14,,normal,RSSSF
+2008-09-0055,Bassa,Lennox Julian,34,,normal,RSSSF
+2008-09-0055,Bassa,Ranjae Christian,56,,normal,RSSSF
+2008-09-0055,Bassa,Ranjae Christian,72,,normal,RSSSF
+2008-09-0055,Bassa,Ranjae Christian,81,,normal,RSSSF
+2008-09-0055,Bassa,Ranjae Christian,90,,normal,RSSSF
+2008-09-0059,Bassa,Yafu Lake,2,,normal,RSSSF
+2008-09-0059,Bassa,Randolph Burton,12,,normal,RSSSF
+2008-09-0060,Parham FC,Seon Sam,72,,normal,RSSSF
+2008-09-0061,Old Road,Donavan Pratt,,,normal,RSSSF
+2008-09-0061,Hoppers,Ken Pennyfeather,,,normal,RSSSF
+2008-09-0061,Hoppers,Ken Pennyfeather,,,normal,RSSSF
+2008-09-0061,Hoppers,Tamarley Thomas,,,normal,RSSSF
+2008-09-0061,Hoppers,Jarie Jackson,,,normal,RSSSF
+2008-09-0061,Hoppers,Lawson Robinson,,,normal,RSSSF
+2008-09-0061,Hoppers,Eugene Kirwan,,,normal,RSSSF
+2008-09-0062,Villa Lions,Camil Hourani,,,normal,RSSSF
+2008-09-0063,Empire,Ossie Knight,70,,penalti,RSSSF
+2008-09-0063,Parham FC,Quentyn Clarke,52,,normal,RSSSF
+2008-09-0064,All Saints United,Kerry Skepple,12,,normal,RSSSF
+2008-09-0064,All Saints United,Kerry Skepple,54,,normal,RSSSF
+2008-09-0066,SAP,Orlando Peters,19,,normal,RSSSF
+2008-09-0066,SAP,Tyio Simon,70,,normal,RSSSF
+2008-09-0066,Bassa,Schyan Jeffers,5,,normal,RSSSF
+2008-09-0068,Old Road,Donavan Pert,29,,normal,RSSSF
+2008-09-0068,Old Road,Donavan Pert,42,,normal,RSSSF
+2008-09-0068,Old Road,Donavan Pert,53,,normal,RSSSF
+2008-09-0068,Parham FC,Jamie Thomas,34,,normal,RSSSF
+2008-09-0068,Parham FC,Quentyn Clarke,77,,normal,RSSSF
+2008-09-0069,Bassa,Ranjae Christian,26,,normal,RSSSF
+2008-09-0070,Empire,Sydney Samuel Jr,31,,normal,RSSSF
+2008-09-0070,Empire,Reese Anthony,65,,normal,RSSSF
+2008-09-0070,Empire,Omar Henry,90,3,normal,RSSSF
+2008-09-0071,Hoppers,Tamarley Thomas,69,,normal,RSSSF
+2008-09-0072,Hoppers,Kelly Frederick,51,,normal,RSSSF
+2008-09-0072,Villa Lions,Garfield Gonsalves,84,,normal,RSSSF
+2008-09-0073,Jennings United,Hezikiah Weston,,,normal,RSSSF
+2008-09-0073,Old Road,Stefan Smith,,,normal,RSSSF
+2008-09-0073,Old Road,Garrymore Anthony,,,normal,RSSSF
+2008-09-0073,Old Road,Verton Harris,,,normal,RSSSF
+2008-09-0074,All Saints United,Kitson Baine,,,normal,RSSSF
+2008-09-0074,Bassa,Edlorn Williams,,,penalti,RSSSF
+2008-09-0075,Freemansville,Coy Hunte,39,,normal,RSSSF
+2008-09-0075,Empire,Lennie Quashie,57,,normal,RSSSF
+2008-09-0076,SAP,Troy Mellanson,49,,normal,RSSSF
+2008-09-0076,SAP,Karanjah Mach,53,,normal,RSSSF
+2008-09-0076,Parham FC,Quentin Clarke,86,,normal,RSSSF
+2008-09-0077,Freemansville,Roy Gregory,,,penalti,RSSSF
+2008-09-0077,Freemansville,Gavin Hunte,,,normal,RSSSF
+2008-09-0077,SAP,Rackley Thomas,,,normal,RSSSF
+2008-09-0077,SAP,Rackley Thomas,,,normal,RSSSF
+2008-09-0077,SAP,Rackley Thomas,,,normal,RSSSF
+2008-09-0077,SAP,Rackley Thomas,,,normal,RSSSF
+2008-09-0077,SAP,Troy Mellanson,,,normal,RSSSF
+2008-09-0078,Jennings United,Denley Bright,,,normal,RSSSF
+2008-09-0078,Jennings United,Denley Bright,,,normal,RSSSF
+2008-09-0078,Jennings United,Chad Vidal,,,normal,RSSSF
+2008-09-0079,Old Road,Stefan Smith,25,,normal,RSSSF
+2008-09-0079,All Saints United,Anjis Anthony,53,,normal,RSSSF
+2008-09-0080,Empire,Justin Pereira,10,,normal,RSSSF
+2008-09-0080,Bassa,Bevis Romeo,75,,normal,RSSSF
+2008-09-0081,Parham FC,Ali Lewis,10,,normal,RSSSF
+2008-09-0081,Hoppers,Tamarley Thomas,16,,normal,RSSSF
+2008-09-0081,Hoppers,Tamarley Thomas,50,,normal,RSSSF
+2008-09-0081,Hoppers,Tamarley Thomas,77,,normal,RSSSF
+2008-09-0081,Hoppers,Tony Thomas,44,,penalti,RSSSF
+2008-09-0081,Hoppers,Kelly Fredericks,80,,normal,RSSSF
+2008-09-0083,Villa Lions,Omega Jeffrey,,,normal,RSSSF
+2008-09-0083,Villa Lions,Omega Jeffrey,,,normal,RSSSF
+2008-09-0084,Freemansville,Mark Thomas,17,,normal,RSSSF
+2008-09-0084,Hoppers,Tony Thomas,55,,normal,RSSSF
+2008-09-0084,Hoppers,Tamarley Thomas,57,,normal,RSSSF
+2008-09-0084,Hoppers,Tamarley Thomas,89,,normal,RSSSF
+2008-09-0086,Bassa,Ranjae Christian,,,normal,RSSSF
+2008-09-0086,Bassa,Ranjae Christian,,,normal,RSSSF
+2008-09-0087,Old Road,Tash Harris,5,,normal,RSSSF
+2008-09-0087,Old Road,Tash Harris,59,,normal,RSSSF
+2008-09-0087,Old Road,Tash Harris,89,,normal,RSSSF
+2008-09-0087,Old Road,Stephan Smith,25,,normal,RSSSF
+2008-09-0087,Old Road,Stephan Smith,47,,normal,RSSSF
+2008-09-0087,Old Road,Stephan Smith,73,,normal,RSSSF
+2008-09-0087,Old Road,Stephan Smith,75,,normal,RSSSF
+2008-09-0087,Old Road,Stephan Smith,81,,normal,RSSSF
+2008-09-0087,Old Road,Stephan Smith,84,,normal,RSSSF
+2008-09-0087,Old Road,Mario Anthony,65,,normal,RSSSF
+2008-09-0087,Old Road,Mario Anthony,85,,normal,RSSSF
+2008-09-0087,Freemansville,Roy Gregory,21,,normal,RSSSF
+2008-09-0087,Freemansville,Roy Gregory,82,,normal,RSSSF
+2008-09-0087,Freemansville,Dequan Hector,,,normal,RSSSF
+2008-09-0087,Freemansville,Michael Samuel,,,normal,RSSSF
+2008-09-0087,Freemansville,Coy Hunte,,,normal,RSSSF
+2008-09-0090,Hoppers,Tony Thomas,44,,normal,RSSSF
+2008-09-0091,Empire,Everton Henry,84,,normal,RSSSF
+2009-10-0001,SAP,Troy Mellanson,45,,normal,RSSSF
+2009-10-0001,SAP,Troy Mellanson,73,,normal,RSSSF
+2009-10-0001,SAP,Rackley Thomas,47,,normal,RSSSF
+2009-10-0001,Willikies,Jehmid Hector,6,,normal,RSSSF
+2009-10-0003,Hoppers,Kelly Fredericks,18,,normal,RSSSF
+2009-10-0003,Hoppers,Tamarley Thomas,57,,normal,RSSSF
+2009-10-0003,Hoppers,Tamarley Thomas,61,,normal,RSSSF
+2009-10-0003,Potters Tigers,Kenroy Jacobs,2,,normal,RSSSF
+2009-10-0004,Old Road,Mario Anthony,25,,normal,RSSSF
+2009-10-0004,Old Road,Gayson Gregory,31,,normal,RSSSF
+2009-10-0004,Old Road,Gayson Gregory,56,,normal,RSSSF
+2009-10-0004,Old Road,Donavan Pert,45,,normal,RSSSF
+2009-10-0004,Smitty,Kareem Samuel,87,,normal,RSSSF
+2009-10-0005,Bassa,Randolph Burton,48,,normal,RSSSF
+2009-10-0006,All Saints United,Roy Gregory,42,,normal,RSSSF
+2009-10-0006,All Saints United,Omarie Samuel,90,1,normal,RSSSF
+2009-10-0007,Smitty,Cowin Mathurin,90,3,normal,RSSSF
+2009-10-0007,Bassa,Lennox Julian,57,,normal,RSSSF
+2009-10-0007,Bassa,Dave Carr,78,,normal,RSSSF
+2009-10-0007,Bassa,Randolph Burton,86,,normal,RSSSF
+2009-10-0008,Villa Lions,Kerry Skepple,39,,normal,RSSSF
+2009-10-0008,Villa Lions,Kerry Skepple,80,,penalti,RSSSF
+2009-10-0008,Hoppers,Kelly Federicks,5,,normal,RSSSF
+2009-10-0008,Hoppers,Jari Jackson,52,,penalti,RSSSF
+2009-10-0008,Hoppers,Omarie Daniel,85,,normal,RSSSF
+2009-10-0010,Potters Tigers,Kenroy Jacobs,6,,normal,RSSSF
+2009-10-0010,Potters Tigers,Kamar Ranger,57,,normal,RSSSF
+2009-10-0010,Potters Tigers,Lloyd Jeremy,70,,normal,RSSSF
+2009-10-0010,Parham FC,Alister Lewis,42,,normal,RSSSF
+2009-10-0012,Willikies,Winston Roberts,34,,normal,RSSSF
+2009-10-0012,Smitty,Kariean Samuel,72,,normal,RSSSF
+2009-10-0013,Potters Tigers,Lloyd Jeremy,3,,normal,RSSSF
+2009-10-0013,Potters Tigers,Brian Ochoa,60,,penalti,RSSSF
+2009-10-0013,SAP,Karanja Mack,35,,normal,RSSSF
+2009-10-0013,SAP,Akeem Challenger,90,,normal,RSSSF
+2009-10-0014,Old Road,Stephan Smith,,,normal,RSSSF
+2009-10-0014,Old Road,Donavan Pert,45,1,normal,RSSSF
+2009-10-0016,Smitty,Steven Hughes,21,,normal,RSSSF
+2009-10-0016,Smitty,Cowen Mathurin,,,normal,RSSSF
+2009-10-0016,SAP,Garry Barnes,10,,normal,RSSSF
+2009-10-0016,SAP,Rackley Thomas,20,,normal,RSSSF
+2009-10-0016,SAP,Rackley Thomas,72,,normal,RSSSF
+2009-10-0016,SAP,Trevor Tonge,48,,normal,RSSSF
+2009-10-0016,SAP,Okeem Challenger,75,,normal,RSSSF
+2009-10-0017,Villa Lions,Kerry Skepple,10,,normal,RSSSF
+2009-10-0017,Villa Lions,Garfield Gonsalves,37,,normal,RSSSF
+2009-10-0017,Willikies,Winston Roberts,45,,penalti,RSSSF
+2009-10-0017,Willikies,Steffon Roberts,63,,normal,RSSSF
+2009-10-0018,Bassa,Lennox Julian,30,,normal,RSSSF
+2009-10-0018,Bassa,Lennox Julian,73,,normal,RSSSF
+2009-10-0018,Bassa,Schyan Jeffers,37,,normal,RSSSF
+2009-10-0018,Bassa,Randolph Burton,55,,normal,RSSSF
+2009-10-0018,Bassa,Bevis Romeo,67,,normal,RSSSF
+2009-10-0019,All Saints United,William Lewis,59,,penalti,RSSSF
+2009-10-0020,Parham FC,Allister Lewis,44,,normal,RSSSF
+2009-10-0020,Parham FC,Kelvin Ferrance,68,,normal,RSSSF
+2009-10-0020,Parham FC,Kelvin Ferrance,79,,normal,RSSSF
+2009-10-0020,Old Road,Gayson Gregory,15,,normal,RSSSF
+2009-10-0020,Old Road,Gayson Gregory,60,,normal,RSSSF
+2009-10-0020,Old Road,Gayson Gregory,90,,normal,RSSSF
+2009-10-0020,Old Road,Brian Samuel,47,,normal,RSSSF
+2009-10-0021,Potters Tigers,Eric Brown,72,,normal,RSSSF
+2009-10-0021,Villa Lions,Kerry Skepple,18,,normal,RSSSF
+2009-10-0022,All Saints United,Coswell Fisher,,,normal,RSSSF
+2009-10-0022,All Saints United,Marlon Francis,,,normal,RSSSF
+2009-10-0022,Smitty,Everton Henry,,,normal,RSSSF
+2009-10-0023,Willikies,Winston Roberts,18,,normal,RSSSF
+2009-10-0023,Willikies,Marlon Williams,89,,normal,RSSSF
+2009-10-0023,Parham FC,Garry Harriett,82,,normal,RSSSF
+2009-10-0024,Old Road,Teran Williams,49,,normal,RSSSF
+2009-10-0024,Hoppers,Jari Jackson,42,,normal,RSSSF
+2009-10-0025,SAP,Garry Barnes,25,,normal,RSSSF
+2009-10-0025,SAP,Odell Murray,29,,normal,RSSSF
+2009-10-0025,SAP,Okeem Challenger,90,,normal,RSSSF
+2009-10-0025,Bassa,Ranjae Christian,56,,normal,RSSSF
+2009-10-0026,All Saints United,Caswall Fisher,71,,normal,RSSSF
+2009-10-0027,Old Road,Stephan Smith,69,,contra,RSSSF
+2009-10-0027,Old Road,Donavan Peter,75,,normal,RSSSF
+2009-10-0028,Villa Lions,Mervyn Higgins,11,,normal,RSSSF
+2009-10-0028,Villa Lions,Omega Jeffrey,55,,normal,RSSSF
+2009-10-0028,Villa Lions,Kerry Skepple,70,,normal,RSSSF
+2009-10-0028,Villa Lions,Kenny Morgan,77,,normal,RSSSF
+2009-10-0028,SAP,Akeem Challenger,27,,normal,RSSSF
+2009-10-0032,Old Road,Stefan Smith,57,,normal,RSSSF
+2009-10-0033,Bassa,Randolph Burton,19,,normal,RSSSF
+2009-10-0033,Bassa,Randolph Burton,74,,normal,RSSSF
+2009-10-0033,Bassa,Lennox Julian,30,,normal,RSSSF
+2009-10-0033,Bassa,Ranjae Christian,32,,normal,RSSSF
+2009-10-0033,Bassa,Ranjae Christian,36,,normal,RSSSF
+2009-10-0033,Bassa,Sadeev Philip,35,,normal,RSSSF
+2009-10-0033,Parham FC,Jamie Thomas,14,,normal,RSSSF
+2009-10-0034,All Saints United,William Lewis Jr,15,,penalti,RSSSF
+2009-10-0034,All Saints United,Roy Gregory,89,,normal,RSSSF
+2009-10-0034,SAP,Rackley Thomas,62,,normal,RSSSF
+2009-10-0035,Willikies,Kareem Francis,20,,normal,RSSSF
+2009-10-0036,Willikies,Marlon Williams,74,,normal,RSSSF
+2009-10-0037,Parham FC,Jamie Thomas,90,5,normal,RSSSF
+2009-10-0037,SAP,Marvin Murray,90,4,normal,RSSSF
+2009-10-0038,Hoppers,Tamarley Thomas,71,,normal,RSSSF
+2009-10-0038,Hoppers,Omarie Daniel,90,,normal,RSSSF
+2009-10-0039,Villa Lions,Garfield Gonsalves,72,,normal,RSSSF
+2009-10-0039,All Saints United,Roy Gregory,68,,normal,RSSSF
+2009-10-0040,Bassa,Tash Harris,45,,contra,RSSSF
+2009-10-0040,Bassa,Randolph Burton,80,,normal,RSSSF
+2009-10-0041,Bassa,Ranjae Christian,18,,normal,RSSSF
+2009-10-0041,Bassa,Ranjae Christian,45,,normal,RSSSF
+2009-10-0041,Bassa,Randolph Burton,28,,normal,RSSSF
+2009-10-0041,Bassa,Lennox Julian,48,,normal,RSSSF
+2009-10-0042,Old Road,Donavan Pert,17,,normal,RSSSF
+2009-10-0042,Old Road,Brian Samuel,29,,normal,RSSSF
+2009-10-0042,Old Road,Brian Samuel,54,,normal,RSSSF
+2009-10-0043,Smitty,Cowin Mathurin,23,,normal,RSSSF
+2009-10-0043,Villa Lions,Mitchell Francis,27,,normal,RSSSF
+2009-10-0043,Villa Lions,Garry Gonsalves,45,,normal,RSSSF
+2009-10-0043,Villa Lions,Kerry Skepple,79,,normal,RSSSF
+2009-10-0043,Villa Lions,Arnold James,85,,normal,RSSSF
+2009-10-0044,All Saints United,Oral Roberts,,,normal,RSSSF
+2009-10-0044,All Saints United,Oral Roberts,,,normal,RSSSF
+2009-10-0044,All Saints United,Oral Roberts,,,normal,RSSSF
+2009-10-0044,All Saints United,Coswell Fisher,,,normal,RSSSF
+2009-10-0044,Parham FC,Aistair Lewis,,,normal,RSSSF
+2009-10-0044,Parham FC,Jamie Thomas,,,normal,RSSSF
+2009-10-0045,SAP,Rackley Thomas,8,,normal,RSSSF
+2009-10-0045,Hoppers,Tamarley Thomas,14,,normal,RSSSF
+2009-10-0045,Hoppers,Tamarley Thomas,53,,normal,RSSSF
+2009-10-0045,Hoppers,Kelly Frederick,20,,normal,RSSSF
+2009-10-0045,Hoppers,Kelly Frederick,68,,normal,RSSSF
+2009-10-0045,Hoppers,Omarie Daniel,63,,normal,RSSSF
+2009-10-0045,Hoppers,Itamah Warner,83,,normal,RSSSF
+2009-10-0046,Potters Tigers,Lloyd Jeremy,,,normal,RSSSF
+2009-10-0046,Bassa,Randolph Burton,,,normal,RSSSF
+2009-10-0046,Bassa,Lennox Julian,,,normal,RSSSF
+2009-10-0046,Bassa,Sadeev Phillip,,,normal,RSSSF
+2009-10-0047,Smitty,Cowin Mathurin,17,,normal,RSSSF
+2009-10-0047,Smitty,Daren Steven,75,,normal,RSSSF
+2009-10-0049,Parham FC,Tyio Simon,10,,contra,RSSSF
+2009-10-0049,Parham FC,Michley Wall,45,,normal,RSSSF
+2009-10-0049,Parham FC,Jason McCanno,55,,normal,RSSSF
+2009-10-0049,Old Road,Teran Williams,21,,normal,RSSSF
+2009-10-0049,Old Road,Stephan Smith,67,,penalti,RSSSF
+2009-10-0050,Hoppers,Franklyn Samuel,90,,normal,RSSSF
+2009-10-0051,Villa Lions,Mitchell Francis,90,,normal,RSSSF
+2009-10-0051,Potters Tigers,Lloyd Jeremy,62,,normal,RSSSF
+2009-10-0052,Parham FC,Ricky Charles,23,,normal,RSSSF
+2009-10-0052,Parham FC,Mitchly Whaul,54,,normal,RSSSF
+2009-10-0052,Parham FC,Gabrielle,58,,normal,RSSSF
+2009-10-0054,Bassa,Dave Carr,,,normal,RSSSF
+2009-10-0055,Old Road,Donavan Pert,5,,normal,RSSSF
+2009-10-0055,Old Road,Brian Samuel,89,,normal,RSSSF
+2009-10-0056,Hoppers,Kelly Frederick,52,,normal,RSSSF
+2009-10-0056,Willikies,Quentin Clarke,89,,normal,RSSSF
+2009-10-0057,Smitty,Cowin Mathurin,35,,normal,RSSSF
+2009-10-0057,Smitty,Cowin Mathurin,40,,normal,RSSSF
+2009-10-0059,Villa Lions,Michelle Francis,20,,normal,RSSSF
+2009-10-0059,Old Road,Stephan Smith,8,,penalti,RSSSF
+2009-10-0059,Old Road,Gason Gregory,13,,normal,RSSSF
+2009-10-0059,Old Road,Brian Samuel,30,,normal,RSSSF
+2009-10-0060,Bassa,Randolph Burton,63,,normal,RSSSF
+2009-10-0060,Bassa,Ranjae Christian,69,,normal,RSSSF
+2009-10-0061,SAP,Rackley Thomas,8,,normal,RSSSF
+2009-10-0061,SAP,Manlie Simmonds,85,,normal,RSSSF
+2009-10-0061,Hoppers,Calvin Matthew,,,normal,RSSSF
+2009-10-0061,Hoppers,Kelly Fredericks,,,normal,RSSSF
+2009-10-0061,Hoppers,Tamarley Thomas,,,normal,RSSSF
+2009-10-0062,Villa Lions,Gary Gonsalves,78,,normal,RSSSF
+2009-10-0062,Smitty,Corwin Mathurin,35,,normal,RSSSF
+2009-10-0062,Smitty,Daren Stevens,56,,normal,RSSSF
+2009-10-0063,All Saints United,Lawson Robinson,40,,normal,RSSSF
+2009-10-0063,Parham FC,Ian Gray,6,,normal,RSSSF
+2009-10-0063,Parham FC,Michley Wall,10,,normal,RSSSF
+2009-10-0063,Parham FC,Jason Macarno,42,,normal,RSSSF
+2009-10-0064,Bassa,Randolph Burton,5,,normal,RSSSF
+2009-10-0064,Bassa,Randolph Burton,78,,normal,RSSSF
+2009-10-0064,Bassa,Ranjae Christian,39,,normal,RSSSF
+2009-10-0064,Willikies,Tarick Prince,65,,normal,RSSSF
+2009-10-0065,Potters Tigers,Devon Wilson,38,,normal,RSSSF
+2009-10-0065,Old Road,Zaccheus Polius,90,,normal,RSSSF
+2009-10-0066,SAP,Okeem Challenger,80,,penalti,RSSSF
+2009-10-0066,Potters Tigers,Devon Wilson,5,,normal,RSSSF
+2009-10-0067,All Saints United,Lawson Robinson,49,,normal,RSSSF
+2009-10-0067,Old Road,Tennyson Smith,23,,normal,RSSSF
+2009-10-0067,Old Road,Stephan Smith,44,,normal,RSSSF
+2009-10-0067,Old Road,Stephan Smith,54,,normal,RSSSF
+2009-10-0067,Old Road,Gayson Gregory,56,,normal,RSSSF
+2009-10-0067,Old Road,Gayson Gregory,67,,normal,RSSSF
+2009-10-0068,Villa Lions,Michael Roberts,12,,normal,RSSSF
+2009-10-0068,Bassa,Ranjae Christian,42,,normal,RSSSF
+2009-10-0069,Hoppers,Kelly Fredericks,19,,normal,RSSSF
+2009-10-0069,Parham FC,Micheley Wall,29,,normal,RSSSF
+2009-10-0069,Parham FC,Terry Roberts,72,,contra,RSSSF
+2009-10-0070,Smitty,Darren Stevens,2,,normal,RSSSF
+2009-10-0070,Smitty,Cowin Mathurin,10,,normal,RSSSF
+2009-10-0070,Smitty,Cowin Mathurin,38,,normal,RSSSF
+2009-10-0070,Smitty,Denzil Roach,83,,normal,RSSSF
+2009-10-0072,SAP,Okeem Challenger,61,,normal,RSSSF
+2009-10-0072,SAP,Orlando Peter,90,2,normal,RSSSF
+2009-10-0073,Villa Lions,Michael Roberts,10,,normal,RSSSF
+2009-10-0073,Villa Lions,Garry Gonsalves,90,3,normal,RSSSF
+2009-10-0073,Parham FC,Rohan Reid,8,,normal,RSSSF
+2009-10-0073,Parham FC,Ricky Charles,55,,normal,RSSSF
+2009-10-0073,Parham FC,Mitchly Wall,67,,normal,RSSSF
+2009-10-0074,Potters Tigers,Janeck Jansel,58,,normal,RSSSF
+2009-10-0074,Hoppers,Tamarley Thomas,80,,normal,RSSSF
+2009-10-0074,Hoppers,Kelly Frederick,87,,normal,RSSSF
+2009-10-0074,Hoppers,Jari Jackson,90,2,normal,RSSSF
+2009-10-0075,Old Road,Donavan Pert,38,,normal,RSSSF
+2009-10-0075,Old Road,Donavan Pert,58,,normal,RSSSF
+2009-10-0075,Old Road,Tyio Simon,,,normal,RSSSF
+2009-10-0075,Old Road,Gason Gregory,84,,normal,RSSSF
+2009-10-0076,Parham FC,Mitchley Wall,10,,normal,RSSSF
+2009-10-0076,Parham FC,Mitchley Wall,24,,normal,RSSSF
+2009-10-0076,Parham FC,Mitchley Wall,50,,normal,RSSSF
+2009-10-0076,Potters Tigers,Lloyd Jeremy,90,,normal,RSSSF
+2009-10-0077,SAP,Donavan Pert,41,,contra,RSSSF
+2009-10-0077,SAP,Michael Murray,87,,normal,RSSSF
+2009-10-0078,All Saints United,William Lewis,90,4,normal,RSSSF
+2009-10-0079,Smitty,Darren Stevens,54,,normal,RSSSF
+2009-10-0079,Smitty,Cowin Mathurin,70,,normal,RSSSF
+2009-10-0080,Hoppers,Tamarley Thomas,27,,normal,RSSSF
+2009-10-0080,Hoppers,Rolston Phoenix,45,,normal,RSSSF
+2009-10-0080,Hoppers,Kelly Frederick,63,,normal,RSSSF
+2009-10-0080,Villa Lions,Garry Gonsalves,65,,normal,RSSSF
+2009-10-0080,Villa Lions,Kerry Skepple,67,,normal,RSSSF
+2009-10-0081,Smitty,Denfield Roach,,,normal,RSSSF
+2009-10-0081,Hoppers,Kelly Fredericks,11,,normal,RSSSF
+2009-10-0081,Hoppers,Eugene Kirwan,32,,normal,RSSSF
+2009-10-0081,Hoppers,Rolston Phoenix,63,,normal,RSSSF
+2009-10-0082,Willikies,Steffon Roberts,62,,normal,RSSSF
+2009-10-0083,All Saints United,Dia Martin,27,,normal,RSSSF
+2009-10-0083,All Saints United,Gayman Paul,65,,normal,RSSSF
+2009-10-0083,All Saints United,Gayman Paul,74,,normal,RSSSF
+2009-10-0083,All Saints United,Conroy Hall,81,,normal,RSSSF
+2009-10-0083,Villa Lions,Kerry Skepple,60,,normal,RSSSF
+2009-10-0084,SAP,Michael Murray,55,,normal,RSSSF
+2009-10-0084,Parham FC,Jason Marcano,17,,normal,RSSSF
+2009-10-0085,Old Road,Stephan Smith,30,,penalti,RSSSF
+2009-10-0085,Bassa,Ranjae Christian,2,,normal,RSSSF
+2009-10-0086,SAP,Jerrol Jeffers,45,,normal,RSSSF
+2009-10-0086,SAP,Okeem Challenger,47,,normal,RSSSF
+2009-10-0086,Villa Lions,Kerry Skepple,62,,normal,RSSSF
+2009-10-0086,Villa Lions,Michelle Francis,84,,normal,RSSSF
+2009-10-0087,Smitty,Oliver Samuel,41,,normal,RSSSF
+2009-10-0087,Smitty,Oliver Samuel,55,,normal,RSSSF
+2009-10-0087,Smitty,Daren Stevens,73,,normal,RSSSF
+2009-10-0087,Parham FC,Duran Delworth,88,,normal,RSSSF
+2009-10-0088,All Saints United,Gaymon Paul,7,,normal,RSSSF
+2009-10-0088,All Saints United,Gaymon Paul,12,,normal,RSSSF
+2009-10-0088,All Saints United,William Lewis,71,,penalti,RSSSF
+2009-10-0088,Potters Tigers,Lloyd Jeremy,58,,normal,RSSSF
+2009-10-0089,Old Road,Donavan Pert,10,,normal,RSSSF
+2009-10-0089,Old Road,Kevin Richards,70,,normal,RSSSF
+2009-10-0089,Old Road,Kevin Richards,87,,normal,RSSSF
+2009-10-0089,Old Road,Gayson Gregory,86,,normal,RSSSF
+2009-10-0090,Bassa,Randolph Burton,54,,normal,RSSSF
+2009-10-0090,Bassa,Randolph Burton,70,,normal,RSSSF
+2010-11-0001,Empire,Kenny Morgan,17,,normal,RSSSF
+2010-11-0001,Empire,Theo Browne,25,,normal,RSSSF
+2010-11-0001,Empire,Theo Browne,33,,normal,RSSSF
+2010-11-0001,Empire,Theo Browne,55,,normal,RSSSF
+2010-11-0001,Empire,William Lewis Jr,70,,normal,RSSSF
+2010-11-0001,Empire,Omarley Henry,90,,normal,RSSSF
+2010-11-0001,Hoppers,Arnold James,59,,normal,RSSSF
+2010-11-0002,Sea View Farm,Ikah Codrington,10,,normal,RSSSF
+2010-11-0002,All Saints United,Roy Gregory,78,,normal,RSSSF
+2010-11-0003,Parham FC,Kerry Skepple,32,,normal,RSSSF
+2010-11-0003,Parham FC,Kerry Skepple,38,,normal,RSSSF
+2010-11-0003,Parham FC,Kerry Skepple,85,,normal,RSSSF
+2010-11-0003,Parham FC,Jamie Thomas,70,,normal,RSSSF
+2010-11-0003,Parham FC,Akeem Thomas,84,,normal,RSSSF
+2010-11-0003,SAP,Elvis Thomas,16,,normal,RSSSF
+2010-11-0004,Old Road,Stephan Smith,39,,normal,RSSSF
+2010-11-0004,Villa Lions,Jermaine Lewis,29,,penalti,RSSSF
+2010-11-0006,Sea View Farm,Kemoy Alexander,82,,normal,RSSSF
+2010-11-0006,Empire,Theo Browne,5,,normal,RSSSF
+2010-11-0006,Empire,Kenny Morgan,50,,normal,RSSSF
+2010-11-0006,Empire,Kenny Morgan,80,,normal,RSSSF
+2010-11-0007,Villa Lions,Jermaine Lewis,67,,normal,RSSSF
+2010-11-0007,Bassa,Randolph Burton,56,,penalti,RSSSF
+2010-11-0007,Bassa,Randolph Burton,84,,normal,RSSSF
+2010-11-0007,Bassa,Roger Hurst,59,,normal,RSSSF
+2010-11-0008,Smitty,Darren Stevens,40,,normal,RSSSF
+2010-11-0008,Parham FC,Kerry Skepple,26,,normal,RSSSF
+2010-11-0008,Parham FC,Corwin Mathurin,33,,normal,RSSSF
+2010-11-0008,Parham FC,Corwin Mathurin,49,,normal,RSSSF
+2010-11-0008,Parham FC,Jamie Thomas,37,,normal,RSSSF
+2010-11-0008,Parham FC,Ricky Charles,90,,normal,RSSSF
+2010-11-0009,All Saints United,Orlando Peters,18,,normal,RSSSF
+2010-11-0009,All Saints United,Quentin Griffith,87,,normal,RSSSF
+2010-11-0009,SAP,Deshaw Samuel,13,,normal,RSSSF
+2010-11-0009,SAP,Okeem Challenger,55,,normal,RSSSF
+2010-11-0010,Hoppers,Tamarley Thomas,3,,normal,RSSSF
+2010-11-0010,Hoppers,Tony Thomas,69,,normal,RSSSF
+2010-11-0010,Hoppers,Eugene Kirwan,90,,normal,RSSSF
+2010-11-0010,Old Road,Stephan Smith,90,,penalti,RSSSF
+2010-11-0011,Bassa,Roger Hurst,55,,normal,RSSSF
+2010-11-0011,Bassa,Randolph Burton,68,,normal,RSSSF
+2010-11-0011,Sea View Farm,Ika Codrington,76,,normal,RSSSF
+2010-11-0011,Sea View Farm,Ika Codrington,81,,normal,RSSSF
+2010-11-0011,Sea View Farm,Adrian Barron,78,,normal,RSSSF
+2010-11-0012,Empire,Albert Barthley,3,,normal,RSSSF
+2010-11-0012,Empire,Kenny Morgan,56,,normal,RSSSF
+2010-11-0012,Empire,Yafu Lake,,,normal,RSSSF
+2010-11-0012,All Saints United,Conroy Hall,38,,normal,RSSSF
+2010-11-0013,Villa Lions,Michael Roberts,40,,normal,RSSSF
+2010-11-0013,Villa Lions,Tarrick Prince,77,,normal,RSSSF
+2010-11-0013,Villa Lions,Tarrick Prince,80,,normal,RSSSF
+2010-11-0014,SAP,Okeem Challenger,90,,normal,RSSSF
+2010-11-0016,Villa Lions,Kerry Aaron,12,,contra,RSSSF
+2010-11-0016,Villa Lions,Jermaine Lewis,27,,penalti,RSSSF
+2010-11-0016,Villa Lions,Tarick Prince,67,,normal,RSSSF
+2010-11-0018,Hoppers,Arnold Keegan James,62,,penalti,RSSSF
+2010-11-0018,Sea View Farm,Kemoy Alexander,7,,normal,RSSSF
+2010-11-0019,Empire,Kenny Morgan,15,,normal,RSSSF
+2010-11-0019,Parham FC,Kerry Skepple,4,,normal,RSSSF
+2010-11-0019,Parham FC,Kerry Skepple,40,,normal,RSSSF
+2010-11-0019,Parham FC,Kerry Skepple,44,,normal,RSSSF
+2010-11-0019,Parham FC,Ronald Veana,262,,normal,RSSSF
+2010-11-0019,Parham FC,Jamie Thomas,87,,normal,RSSSF
+2010-11-0020,Bassa,Garry Barnes,42,,normal,RSSSF
+2010-11-0020,Bassa,Dave Carr,51,,normal,RSSSF
+2010-11-0020,Bassa,Tavin Crump,84,,normal,RSSSF
+2010-11-0021,Sea View Farm,Dia Martin,27,,normal,RSSSF
+2010-11-0021,Sea View Farm,Angis Anthony,86,,normal,RSSSF
+2010-11-0022,SAP,Odell Murray,45,,normal,RSSSF
+2010-11-0022,Old Road,Stephan Smith,23,,normal,RSSSF
+2010-11-0022,Old Road,Stephan Smith,33,,normal,RSSSF
+2010-11-0022,Old Road,Teran Williams,66,,normal,RSSSF
+2010-11-0023,Empire,Kenny Morgan,16,,normal,RSSSF
+2010-11-0023,Empire,Kenny Morgan,21,,normal,RSSSF
+2010-11-0023,Empire,Justin Francis,61,,normal,RSSSF
+2010-11-0024,All Saints United,Conroy Hall,4,,normal,RSSSF
+2010-11-0024,All Saints United,Orlando Peters,24,,penalti,RSSSF
+2010-11-0025,Bassa,Garry Barnes,,,normal,RSSSF
+2010-11-0025,Bassa,Randolph Burton,,,penalti,RSSSF
+2010-11-0025,Bassa,Roger Hurst,,,normal,RSSSF
+2010-11-0025,Hoppers,Tony Thomas,,,penalti,RSSSF
+2010-11-0025,Hoppers,Kareem Martin,,,normal,RSSSF
+2010-11-0025,Hoppers,George Dublin,,,normal,RSSSF
+2010-11-0026,All Saints United,Oral Roberts,,,normal,RSSSF
+2010-11-0026,All Saints United,Marlon Francis,,,normal,RSSSF
+2010-11-0026,All Saints United,Quentin Griffith,,,normal,RSSSF
+2010-11-0026,All Saints United,Joel Whitney,,,normal,RSSSF
+2010-11-0027,Smitty,Darren Stevens,,,normal,RSSSF
+2010-11-0029,Bassa,Schyan Jeffers,13,,normal,RSSSF
+2010-11-0029,Bassa,Ranjae Christian,44,,normal,RSSSF
+2010-11-0029,Bassa,Ranjae Christian,59,,normal,RSSSF
+2010-11-0030,Parham FC,Peter Byers,71,,normal,RSSSF
+2010-11-0031,SAP,Tesford Simmonds,64,,normal,RSSSF
+2010-11-0031,SAP,Okeem Challenger,66,,normal,RSSSF
+2010-11-0031,Smitty,Sean Sam,83,,normal,RSSSF
+2010-11-0031,Smitty,Damien Stevens,85,,normal,RSSSF
+2010-11-0034,Hoppers,Arnold James,16,,penalti,RSSSF
+2010-11-0035,Old Road,Donovan Pert,1,,normal,RSSSF
+2010-11-0035,Bassa,Ranjae Christian,47,,normal,RSSSF
+2010-11-0035,Bassa,Ranjae Christian,59,,normal,RSSSF
+2010-11-0036,Smitty,Darren Steven,,,normal,RSSSF
+2010-11-0036,Hoppers,Kelly Frederick,,,normal,RSSSF
+2010-11-0036,Hoppers,Kelly Frederick,,,normal,RSSSF
+2010-11-0036,Hoppers,Eugene Kirwan,,,normal,RSSSF
+2010-11-0037,Bassa,Ranja Christian,,,normal,RSSSF
+2010-11-0037,Bassa,Ranja Christian,,,normal,RSSSF
+2010-11-0037,Bassa,Tavin Crump,,,normal,RSSSF
+2010-11-0037,Empire,Yafu Lake,,,normal,RSSSF
+2010-11-0037,Empire,Kenny Morgan,,,normal,RSSSF
+2010-11-0037,Empire,Theo Browne,,,normal,RSSSF
+2010-11-0038,SAP,Rockley Thomas,89,,normal,RSSSF
+2010-11-0038,Sea View Farm,Ikah Codrington,21,,normal,RSSSF
+2010-11-0039,Parham FC,Peter Byers,62,,normal,RSSSF
+2010-11-0039,Parham FC,Ronaldo Veana,70,,normal,RSSSF
+2010-11-0040,Old Road,Jevorn Francis,,,normal,RSSSF
+2010-11-0040,Old Road,Donovan Pert,44,,normal,RSSSF
+2010-11-0040,Old Road,Stefan Smith,66,,normal,RSSSF
+2010-11-0041,Old Road,Stephan Smith,67,,normal,RSSSF
+2010-11-0042,Smitty,Seon Sam,29,,normal,RSSSF
+2010-11-0042,Smitty,Seon Sam,57,,normal,RSSSF
+2010-11-0042,Smitty,Seon Sam,75,,normal,RSSSF
+2010-11-0042,All Saints United,Quinton Griffith,6,,normal,RSSSF
+2010-11-0042,All Saints United,Quinton Griffith,21,,normal,RSSSF
+2010-11-0042,All Saints United,Roy Gregory,90,,normal,RSSSF
+2010-11-0044,Empire,Theo Browne,9,,normal,RSSSF
+2010-11-0044,SAP,Elvis Thomas,29,,normal,RSSSF
+2010-11-0044,SAP,Okeem Challenger,67,,normal,RSSSF
+2010-11-0045,Hoppers,Ken Pennyfeather,65,,normal,RSSSF
+2010-11-0045,Hoppers,Ken Pennyfeather,75,,normal,RSSSF
+2010-11-0045,Villa Lions,Michael Roberts,59,,normal,RSSSF
+2010-11-0046,Empire,Albert Barthley,52,,normal,RSSSF
+2010-11-0046,Empire,Kenny Morgan,59,,normal,RSSSF
+2010-11-0046,Smitty,William Lewis Jr,33,,contra,RSSSF
+2010-11-0047,Bassa,Randolph Burton,90,,penalti,RSSSF
+2010-11-0047,All Saints United,Roy Gregory,28,,normal,RSSSF
+2010-11-0047,All Saints United,Oral Roberts,40,,normal,RSSSF
+2010-11-0047,All Saints United,Quinton Griffith,43,,penalti,RSSSF
+2010-11-0048,Villa Lions,Tarrick Prince,21,,normal,RSSSF
+2010-11-0048,Villa Lions,Tarrick Prince,59,,normal,RSSSF
+2010-11-0048,Villa Lions,Michael Roberts,23,,normal,RSSSF
+2010-11-0049,Hoppers,Omari Daniels,64,,normal,RSSSF
+2010-11-0052,SAP,Okeem Challenger,35,,normal,RSSSF
+2010-11-0052,Bassa,Tavin Crump,78,,normal,RSSSF
+2010-11-0053,Hoppers,Tamarley Thomas,45,,normal,RSSSF
+2010-11-0054,Old Road,Stephan Smith,25,,normal,RSSSF
+2010-11-0054,Sea View Farm,Kemoi Alexander,40,,normal,RSSSF
+2010-11-0055,Parham FC,Kerry Skepple,15,,normal,RSSSF
+2010-11-0055,Parham FC,Jamie Thomas,86,,normal,RSSSF
+2010-11-0055,Parham FC,Peter Byers,88,,normal,RSSSF
+2010-11-0055,Smitty,Nandino McCalmah,43,,normal,RSSSF
+2010-11-0056,Villa Lions,Garfield Gonsalves,36,,normal,RSSSF
+2010-11-0056,Villa Lions,Vivian Gonsalves,56,,normal,RSSSF
+2010-11-0056,Smitty,Seon Sam,65,,normal,RSSSF
+2010-11-0058,SAP,Okeem Challenger,,,normal,RSSSF
+2010-11-0058,SAP,Okeem Challenger,,,normal,RSSSF
+2010-11-0058,SAP,Rockley Thomas,,,normal,RSSSF
+2010-11-0058,All Saints United,Orlando Peters,,,normal,RSSSF
+2010-11-0059,Bassa,Ranjae Christian,40,,normal,RSSSF
+2010-11-0059,Old Road,Terran Williams,75,,normal,RSSSF
+2010-11-0060,Parham FC,Peter Byers,74,,normal,RSSSF
+2010-11-0062,SAP,Lawson Limerick,68,,normal,RSSSF
+2010-11-0062,SAP,Rakeem Williamson,78,,normal,RSSSF
+2010-11-0063,Sea View Farm,Sadeev Philip,43,,normal,RSSSF
+2010-11-0063,Smitty,Denfield Roach,57,,normal,RSSSF
+2010-11-0065,All Saints United,Baines,,,normal,RSSSF
+2010-11-0065,All Saints United,Baines,,,normal,RSSSF
+2010-11-0065,All Saints United,Baines,,,normal,RSSSF
+2010-11-0065,Parham FC,Kerry Skepple,,,normal,RSSSF
+2010-11-0066,Villa Lions,Michael Roberts,15,,normal,RSSSF
+2010-11-0066,Villa Lions,Kenyatta Christopher,71,,normal,RSSSF
+2010-11-0066,All Saints United,Orlando Peters,41,,normal,RSSSF
+2010-11-0066,All Saints United,Conroy Hall,44,,normal,RSSSF
+2010-11-0066,All Saints United,Kitson Bain,63,,normal,RSSSF
+2010-11-0069,Hoppers,Tamarley Thomas,,,normal,RSSSF
+2010-11-0069,Hoppers,Kareem Wilson,,,normal,RSSSF
+2010-11-0069,Hoppers,Kareem Wilson,,,normal,RSSSF
+2010-11-0069,Hoppers,Kelly Frederick,,,normal,RSSSF
+2010-11-0069,Hoppers,Mitchley Waul,,,normal,RSSSF
+2010-11-0069,SAP,Elroy Shaw,,,normal,RSSSF
+2010-11-0069,SAP,Rackley Thomas,,,normal,RSSSF
+2010-11-0070,Old Road,Tash Harris,,,normal,RSSSF
+2010-11-0070,Old Road,Donovan Peart,54,,normal,RSSSF
+2010-11-0070,Old Road,Zacheus Polius,75,,normal,RSSSF
+2010-11-0071,Sea View Farm,Steven Roberts,5,,contra,RSSSF
+2010-11-0071,Sea View Farm,Ikah Codrington,15,,normal,RSSSF
+2010-11-0071,SAP,Elvis Thomas,12,,normal,RSSSF
+2010-11-0074,All Saints United,Kithson Bain,56,,penalti,RSSSF
+2010-11-0074,Old Road,Tash Harris,47,,normal,RSSSF
+2010-11-0074,Old Road,Stephan Smith,61,,normal,RSSSF
+2010-11-0075,Empire,William Lewis Jr,12,,normal,RSSSF
+2010-11-0075,Empire,Yafu Lake,15,,normal,RSSSF
+2010-11-0075,Empire,Yafu Lake,40,,normal,RSSSF
+2010-11-0075,Empire,Kenny Morgan,,,normal,RSSSF
+2010-11-0076,Smitty,Marcel Simon,9,,penalti,RSSSF
+2010-11-0076,Smitty,Marcel Simon,75,,normal,RSSSF
+2010-11-0076,SAP,Okeem Challenger,32,,normal,RSSSF
+2010-11-0076,SAP,Okeem Challenger,70,,normal,RSSSF
+2010-11-0076,SAP,Okeem Challenger,85,,normal,RSSSF
+2010-11-0076,SAP,Okeem Challenger,88,,normal,RSSSF
+2010-11-0076,SAP,Jeroy Jeffrey,84,,normal,RSSSF
+2010-11-0077,Sea View Farm,Adrian Baron,17,,normal,RSSSF
+2010-11-0077,Sea View Farm,Kemoy Alexander,35,,normal,RSSSF
+2010-11-0077,Bassa,Troy Dublin,45,,normal,RSSSF
+2010-11-0077,Bassa,Lennox Julian,78,,normal,RSSSF
+2010-11-0079,All Saints United,Quinton Griffith,78,,normal,RSSSF
+2010-11-0079,All Saints United,Roy Gregory,,,normal,RSSSF
+2010-11-0079,Hoppers,Rolston Phoenix,,,normal,RSSSF
+2010-11-0079,Hoppers,Kelly Frederick,,,normal,RSSSF
+2010-11-0079,Hoppers,George Dublin,74,,normal,RSSSF
+2010-11-0080,Parham FC,Akeem Thomas,43,,normal,RSSSF
+2010-11-0080,Parham FC,Kerry Skepple,45,,normal,RSSSF
+2010-11-0080,Parham FC,Terry Andrew,,,contra,RSSSF
+2010-11-0080,Parham FC,Peter Byers,,,normal,RSSSF
+2010-11-0080,Parham FC,Jaime Thomas,,,normal,RSSSF
+2010-11-0080,Parham FC,Trevauhgn Harriett,90,,normal,RSSSF
+2010-11-0081,Villa Lions,Michael Roberts,61,,normal,RSSSF
+2010-11-0081,Villa Lions,Franklyn Samuel,66,,normal,RSSSF
+2010-11-0082,Parham FC,Ricky Charles,36,,normal,RSSSF
+2010-11-0082,Parham FC,Peter Byers,41,,normal,RSSSF
+2010-11-0082,Parham FC,Kerry Skepple,84,,normal,RSSSF
+2010-11-0082,Parham FC,Kerry Skepple,86,,normal,RSSSF
+2010-11-0082,Parham FC,Cowin Mauthrin,90,,normal,RSSSF
+2010-11-0084,Smitty,Alva Samuel,68,,normal,RSSSF
+2010-11-0084,Old Road,Danny Potter,10,,contra,RSSSF
+2010-11-0084,Old Road,Stephan Smith,45,,normal,RSSSF
+2010-11-0084,Old Road,Stephan Smith,54,,normal,RSSSF
+2010-11-0084,Old Road,Stephan Smith,87,,normal,RSSSF
+2010-11-0084,Old Road,Zacheus Polius,65,,normal,RSSSF
+2010-11-0085,Hoppers,Tamarley Thomas,5,,normal,RSSSF
+2010-11-0085,Hoppers,Rolston Phoenix,78,,normal,RSSSF
+2010-11-0085,Bassa,Tavin Crump,75,,normal,RSSSF
+2010-11-0086,Villa Lions,Jermaine Lewis,43,,normal,RSSSF
+2010-11-0086,Sea View Farm,Kemoi Alexander,55,,normal,RSSSF
+2010-11-0087,All Saints United,Roy Gregory,47,,normal,RSSSF
+2010-11-0087,All Saints United,Danny Potter,50,,contra,RSSSF
+2010-11-0087,All Saints United,Quinton Griffith,54,,normal,RSSSF
+2010-11-0087,All Saints United,Orlando Peters,61,,normal,RSSSF
+2010-11-0087,Smitty,Nandimo McCalomon,58,,penalti,RSSSF
+2010-11-0088,SAP,Okeem Challenger,80,,normal,RSSSF
+2010-11-0089,Hoppers,Tamarley Thomas,40,,normal,RSSSF
+2010-11-0089,Hoppers,Mitchley Waul,81,,normal,RSSSF
