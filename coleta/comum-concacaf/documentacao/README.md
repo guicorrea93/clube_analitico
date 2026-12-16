@@ -21,9 +21,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4857 | 1472 | 0 | 102 | 28 / 3 | sim | 48550716 | 7 | [sur-1](sur-1.md) |
 | Campeonato Nicaraguense | 94 (1933–2026 Clausura) | 46 | 4678 | 3389 | 0 | 48 | 37 / 0 | sim | e3514d61 | 0 | [nca-1](nca-1.md) |
 | Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1623 | 397 | 0 | 45 | 16 / 1 | sim | e3514d61 | 18 | [dom-1](dom-1.md) |
-| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | sim | e3514d61 | 0 | [guy-1](guy-1.md) |
+| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1036 | 469 | 0 | 45 | 11 / 0 | sim | e3514d61 | 13 | [guy-1](guy-1.md) |
 | Campeonato São-Cristovense | 50 (1951/52–2025/26) | 23 | 2295 | 906 | 0 | 34 | 17 / 0 | sim | c9c0d3b4 | 0 | [skn-1](skn-1.md) |
-| Campeonato Porto-Riquenho | 88 (1911–2026 Apertura) | 64 | 1197 | 223 | 0 | 80 | 20 / 1 | não | — | 0 | [pur-1](pur-1.md) |
+| Campeonato Porto-Riquenho | 88 (1911–2026 Apertura) | 64 | 1197 | 223 | 0 | 80 | 20 / 1 | sim | 2fd710ea | 0 | [pur-1](pur-1.md) |
+| Campeonato Cubano | 107 (1912–2025) | 69 | 3724 | 3459 | 0 | 48 | 26 / 0 | não | — | 0 | [cub-1](cub-1.md) |
 
 ## Pendências de todas as competições
 
@@ -113,9 +114,14 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **pur-1:** A Liga Mayor de Fútbol (1997 a 2005, dissidente) fica de fora (escopo A); pode virar competição própria.
 - **pur-1:** Identidades pelas tabelas: Atléticos Fraigcomar = Fraigcomar, separado dos Atléticos de Río Piedras; dois Leones (Ponce e Maunabo); Roosevelt, Guayama e Don Bosco dos títulos antigos = os clubes de mesmo nome de 1998 em diante.
 - **pur-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-pur-1/).
+- **cub-1:** Até 1977 quase só o campeão (os jogos de 1917, 1927, 1930, 1932, 1956 e 1966 a 1970/71); de 1978/79 a 1995 o campeão e o vice da lista (1980 com a página; 1982 só a tabela; 1992 e 1996 só a final). Fonte que resolveria: Granma / Juventud Rebelde da época ou a AFC (Asociación de Fútbol de Cuba).
+- **cub-1:** 1999/00 a 2004/05: as páginas não têm todos os jogos; as tabelas que não fecham ficam fora da conferência.
+- **cub-1:** 1999/00 a 2002/03: empates decididos nos pênaltis com ponto extra (ajuste de pontos). 2 pontos por vitória até 1998.
+- **cub-1:** Identidades: Ciudad de La Habana = La Habana (a capital) e a antiga província de La Habana (até 2010) = Provincia de La Habana, como a RSSSF conta. O Campeonato Cubano Profesional (1948 a 1956) fica de fora.
+- **cub-1:** A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-cub-1/).
 
 ## Próximas competições
 
-- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Cuba (`cub-1`); depois Santa Lúcia... Antes de cada uma, o escopo ao Guilherme.
+- Pelo plano único (`docs/coleta/plano-de-coleta.md`, 25/11/2026): fase 1, a 1ª divisão de todas as federações da CONCACAF pelo ranking FIFA (foto de 25/11, lista no `COMECE-AQUI.md`, seção 3.1). A próxima é Santa Lúcia (`lca-1`); depois Antígua e Barbuda... Antes de cada uma, o escopo ao Guilherme.
 - Depois, a fase 2 (copas nacionais), a fase 3 (2ªs divisões) e a fase 4 (o resto), pelo mesmo ranking.
 - A MLS 2026 entra na `usa-1` depois da final (18/12/2026).

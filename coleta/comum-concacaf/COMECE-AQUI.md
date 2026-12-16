@@ -60,7 +60,8 @@ a partir dos pacotes, do código e dos relatórios). Rode depois de toda importa
 | `dom-1` Dominicano | 48 (Nacional 1970–2000/01, 2005–2006; Liga Mayor 2001/02–2014; LDF 2015–2025/26) | 1.623 | 45 | da9789de (16/12) | não |
 | `guy-1` Guianense | 22 (1977/78–2025: Champions of Champions, Carib League, NBIC, NFL, Elite League) | 1.036 | 45 | 055f5f73 (16/12) | não |
 | `skn-1` São-Cristovense | 50 (1951/52–2025/26) | 2.295 | 34 | c9c0d3b4 (16/12) | não |
-| `pur-1` Porto-Riquenho | 88 (1911–Apertura 2026, linha oficial) | 1.197 | 80 | sem commit (16/12, espera o ok) | não |
+| `pur-1` Porto-Riquenho | 88 (1911–Apertura 2026, linha oficial) | 1.197 | 80 | 2fd710ea (16/12) | não |
+| `cub-1` Cubano | 107 (1912–2025: clubes até 1977, províncias desde 1978) | 3.724 | 48 | sem commit (16/12, espera o ok) | não |
 
 Números depois das correções da revisão de 03/12 (09/12, sem commit; o commit de cada linha é o do pacote original).
 Gols, cartões, conferência e cobertura: `documentacao/README.md` e uma ficha por competição.
@@ -98,8 +99,8 @@ A ordem não muda depois, mesmo que o ranking mude.
 | 15 | República Dominicana (136) | `dom-1` | no GitHub da9789de (16/12) |
 | 16 | Guiana (140) | `guy-1` | no GitHub 055f5f73 (16/12) |
 | 17 | São Cristóvão e Névis (154) | `skn-1` | no GitHub c9c0d3b4 (16/12) |
-| 18 | Porto Rico (155) | `pur-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
-| 19 | Cuba (162) | `cub-1` | |
+| 18 | Porto Rico (155) | `pur-1` | no GitHub 2fd710ea (16/12) |
+| 19 | Cuba (162) | `cub-1` | pronto, sem commit (16/12; espera o ok do Guilherme) |
 | 20 | Santa Lúcia (163) | `lca-1` | |
 | 21 | Antígua e Barbuda (164) | `atg-1` | |
 | 22 | São Vicente e Granadinas (165) | `vin-1` | |
@@ -146,8 +147,11 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    Cristóvão, 1951/52 a 2025/26; Névis fora), no GitHub c9c0d3b4 (16/12); a 2026/27 (`stkitts2027.html`) entra depois da final. Recado de
    fim de coleta no fim de `docs/coleta/pedidos-concacaf.md`.
    **Porto Rico (`pur-1`):** pronta em 16/12 (escopo A aprovado nesse dia: a linha oficial da lista da RSSSF, 1911 ao
-   Apertura 2026, 88 edições; a Liga Mayor dissidente de 1997-2005 fora), sem commit. Recado de fim de coleta no fim de
-   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Cuba (`cub-1`)**, com o escopo antes.
+   Apertura 2026, 88 edições; a Liga Mayor dissidente de 1997-2005 fora), no GitHub 2fd710ea (16/12). Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`.
+   **Cuba (`cub-1`):** pronta em 16/12 (escopo A aprovado nesse dia: os 107 títulos da lista da RSSSF, 1912 a 2025; o
+   Campeonato Profesional paralelo de 1948-1956 fora), sem commit. Recado de fim de coleta no fim de
+   `docs/coleta/pedidos-concacaf.md`. **Próxima pelo ranking: Santa Lúcia (`lca-1`)**, com o escopo antes.
 5. **MLS 2026:** entra na `usa-1` depois da final (18/12/2026).
 6. Ficar de olho em `docs/coleta/pedidos-concacaf.md`: respostas do agente 1 e pedidos da revisão.
 7. **Revisão de 03/12 (pedido do Guilherme, 09/12):** plano `docs/revisao/plano-coleta-concacaf.md` (117 ids; a correção
@@ -550,6 +554,14 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
   oficiais), os títulos só da Zona Central (1931-36, 1939-41, 1944-45; regionais, como a Liga Capitalina da Guatemala, embora
   a tradição às vezes os conte), 1947 (parou depois de duas rodadas) e a Copa Pilsener 1998/99. O Clausura 2023 (cancelado
   depois da tragédia no Cuscatlán) entra sem campeão.
+- **Cuba (16/12, opção A, escolhida pelo Guilherme):** os 107 títulos da lista da RSSSF (`cubachamp.html`): os clubes de
+  1912 a 1977 (quase só o campeão; com jogos 1917, 1927, 1930, 1932, 1956 e 1966 a 1970/71) e as seleções das províncias
+  de 1978/79 a 2025 (até 1995 o campeão e o vice da lista, com as páginas que existem; 2022, 2023 e 2025 com Apertura e
+  Clausura como fases). Fora o Campeonato Cubano Profesional (1948-1956, 2ª coluna da lista). Ciudad de La Habana (até
+  2010) = La Habana (2011 em diante), a capital; a antiga província de La Habana (até 2010) = Provincia de La Habana;
+  Real Iberia inclui o Iberia FBC; La Habana FC (1916) = "La Habana"/"Habana" dos anos 1960 (como a RSSSF conta). 2 pontos
+  por vitória até 1998; 1999/00 a 2002/03 com os pênaltis nos empates (3-2-1-0). Homônimos com o país: Olimpia SC,
+  Deportivo Español, Cerro, Racing e Azucareros (Cuba).
 - **Porto Rico (16/12, opção A, escolhida pelo Guilherme):** a linha oficial da lista da RSSSF (`p-ricochamp.html`), uma
   edição por título: Torneo Nacional Superior de 1911 a 2001/02 (até 1997/98 só o campeão; os resultados de 1911-1949 são de
   status incerto e não entram; 1963 com Apertura e Clausura), Campeonato Nacional de 2005 a 2007 (a LMFN de 2006 e 2007 é o

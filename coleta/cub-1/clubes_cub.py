@@ -1,0 +1,104 @@
+"""Identidade dos clubes (e das seleções das províncias) da 1ª divisão de Cuba: cada grafia -> nome de exibição único no mundo.
+
+Regras (docs/agentes-internacionais-COMECE-AQUI.md, seção 4), decididas em 16/12/2026 com a lista de campeões da RSSSF
+(tablesc/cubachamp.html, em data/coleta/cub-1/rsssf/), a contagem de títulos dela e as tabelas das páginas:
+- até 1977, clubes: Iberia FBC = Iberia Foot Ball Club = Real Iberia (a RSSSF: "Real Iberia [includes Iberia Foot Ball
+  Club]"); CD Hispano-América = Hispano América; CD Centro Gallego = Deportivo Centro Gallego; La Habana FC (1916) = "La Habana"
+  / "Habana" dos anos 1960 (a RSSSF conta juntos: "La Habana (includes La Habana FC) (until 1978)"); Azucareros (Las Villas)
+  = Azucareros (Santa Clara, 2004/05); Industriales (La Habana) dos anos 1960 e 1970 = Industriales (La Habana) de 2004/05 a
+  2009/10 (o mesmo nome, ao lado da seleção da capital);
+- de 1978 em diante, as províncias, com todas as grafias das páginas ("Ciego de Avila", "Ciego de A", "Isla de la Juv",
+  "Sancti Sp", "Pinar Río", "Villa Vlara"...) e a cidade da tabela entre parênteses ("Villa Clara (Zulueta)"); a seleção da
+  capital: Ciudad de La Habana (1978 a 2010) = La Habana (2011 em diante, depois da divisão da antiga província), como a
+  RSSSF conta ("(Ciudad de) La Habana"); a antiga província de La Habana ("La Habana", "Provincia La Habana", "Prov. La
+  Habana", até 2010) é a Provincia de La Habana; Artemisa e Mayabeque (2011 em diante) saíram dela;
+- separados: Granjeros (Camagüey) e Camagüey; Azucareros e Villa Clara; os times das regiões dos anos 1960 (Occidentales,
+  Centrales, Orientales, Oriente, Las Villas, Mineros, Henequeneros, Vegueros) e as províncias de 1978 em diante, menos
+  Pinar del Río, Matanzas e Camagüey, que têm o mesmo nome nas duas épocas;
+- homônimo de clube do banco leva o país: Olimpia SC, Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+
+REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-concacaf"))
+from rsssf_concacaf import chave  # noqa: E402
+
+LH = ("La Habana", "La Habana")
+_N = lambda c, p=None: (c, p if p is not None else c, "CUB")   # noqa: E731
+_P = " (Cuba)"
+CLUBES: dict[str, tuple[str, str, str]] = {
+    # clubes (1912-1977)
+    "Rovers AC": _N(*LH), "CD Hatüey": _N(*LH), "CD Hispano-América": _N(*LH), "La Habana FC": _N(*LH), "Real Iberia": _N(*LH),
+    "Olimpia SC" + _P: _N(*LH), "Fortuna SC": _N(*LH), "Juventud Asturiana": _N(*LH), "Deportivo Español" + _P: _N("Santiago de Cuba"),
+    "CD Centro Gallego": _N(*LH), "Deportivo Puentes Grandes": _N(*LH), "Diablos Rojos (Santiago de Cuba)": _N("Santiago de Cuba"),
+    "Deportivo San Francisco": _N(*LH), "Casino Español": _N(*LH), "Deportivo Mordazo": _N(*LH), "Cerro" + _P: _N(*LH),
+    "Industriales": _N(*LH), "Granjeros": _N("Camagüey"), "Azucareros" + _P: _N("Santa Clara", "Villa Clara"), "Racing" + _P: _N(*LH),
+    "Deportivo Minas": _N(None, None), "Juventud Católica de Placetas": _N("Placetas", "Villa Clara"),
+    # anos 1960 (regiões)
+    "Occidentales": _N(None, None), "Centrales": _N(None, None), "Orientales": _N(None, None), "Oriente": _N(None, None),
+    "Las Villas": _N(None, None), "Mineros": _N(None, None), "Henequeneros": _N("Matanzas", "Matanzas"), "Vegueros": _N("Pinar del Río", "Pinar del Río"),
+    # províncias (1978 em diante; Pinar del Río, Matanzas e Camagüey também nos anos 1960)
+    "La Habana": _N(*LH), "Provincia de La Habana": _N(None, "La Habana"), "Villa Clara": _N("Santa Clara", "Villa Clara"),
+    "Pinar del Río": _N("Pinar del Río", "Pinar del Río"), "Cienfuegos": _N("Cienfuegos", "Cienfuegos"),
+    "Ciego de Ávila": _N("Ciego de Ávila", "Ciego de Ávila"), "Santiago de Cuba": _N("Santiago de Cuba", "Santiago de Cuba"),
+    "Camagüey": _N("Camagüey", "Camagüey"), "Holguín": _N("Holguín", "Holguín"), "Granma": _N("Bayamo", "Granma"),
+    "Guantánamo": _N("Guantánamo", "Guantánamo"), "Las Tunas": _N("Las Tunas", "Las Tunas"), "Matanzas": _N("Matanzas", "Matanzas"),
+    "Sancti Spíritus": _N("Sancti Spíritus", "Sancti Spíritus"), "Isla de la Juventud": _N("Nueva Gerona", "Isla de la Juventud"),
+    "Artemisa": _N("Artemisa", "Artemisa"), "Mayabeque": _N("Güines", "Mayabeque"), "FAR": _N(*LH),
+    "Cabaiguán": _N("Cabaiguán", "Sancti Spíritus"), "Jatibonico": _N("Jatibonico", "Sancti Spíritus"),
+}
+
+REGRAS: list[tuple[str, str, int, int]] = [
+    (r"rovers( ac| athletic club)?", "Rovers AC", 1910, 1930), (r"(cd |sc )?hatuey", "CD Hatüey", 1910, 1930),
+    (r"(cd )?hispano ?america", "CD Hispano-América", 1910, 1960), (r"(la )?habana( fc)?", "La Habana FC", 1910, 1977),
+    (r"(real )?iberia( fbc| foot ball club| fc)?", "Real Iberia", 1910, 1960), (r"olimpia( sc)?", "Olimpia SC" + _P, 1910, 1960),
+    (r"fortuna( sc)?", "Fortuna SC", 1910, 1960), (r"juventud asturiana", "Juventud Asturiana", 1910, 1960),
+    (r"deportivo espanol", "Deportivo Español" + _P, 1910, 1960),
+    (r"(cd |deportivo )?centro gallego", "CD Centro Gallego", 1910, 1960),
+    (r"(deportivo |cd )?puentes grandes", "Deportivo Puentes Grandes", 1910, 1960),
+    (r"diablos rojos", "Diablos Rojos (Santiago de Cuba)", 1940, 1960),
+    (r"deportivo san francisco", "Deportivo San Francisco", 1940, 1960), (r"casino espanol", "Casino Español", 1940, 1960),
+    (r"deportivo mordazo", "Deportivo Mordazo", 1950, 1970), (r"cerro", "Cerro" + _P, 1950, 1970),
+    (r"industriales( la habana)?", "Industriales", 1960, 2100), (r"granjeros", "Granjeros", 1960, 1980),
+    (r"azucareros", "Azucareros" + _P, 1960, 2100), (r"racing", "Racing" + _P, 1910, 1930), (r"deportivo minas", "Deportivo Minas", 1950, 1960),
+    (r"juventud catolica de placetas", "Juventud Católica de Placetas", 1950, 1960),
+    (r"occidentales", "Occidentales", 1960, 1980), (r"centrales", "Centrales", 1960, 1980), (r"orientales", "Orientales", 1960, 1980),
+    (r"oriente", "Oriente", 1960, 1980), (r"las villas", "Las Villas", 1960, 1980), (r"mineros", "Mineros", 1960, 1980),
+    (r"henequeneros", "Henequeneros", 1960, 1980), (r"vegueros", "Vegueros", 1960, 1980),
+    # a capital: Ciudad de La Habana até 2010, La Habana de 2011 em diante
+    (r"ciudad( de)?( la)?( habana| hab| lh)?|cd habana|cuidad habana", "La Habana", 1978, 2010),
+    (r"(prov(incia)?( de)?( la)? ?(habana|lh)?)|la habana|habana", "Provincia de La Habana", 1978, 2010),
+    (r"(ciudad( de)? )?la habana|habana", "La Habana", 2011, 2100),
+    (r"villa (clara|vlara)", "Villa Clara", 1978, 2100), (r"p[i]?nar( del)? r[io]+|pinar rio", "Pinar del Río", 1960, 2100),
+    (r"cienfuegos", "Cienfuegos", 1978, 2100), (r"ciego( de)? ?(a|avila)?|ciego avila", "Ciego de Ávila", 1978, 2100),
+    (r"santiago( de)?( c| cba| cuba)?", "Santiago de Cuba", 1978, 2100), (r"camaguey", "Camagüey", 1960, 2100),
+    (r"holguin", "Holguín", 1978, 2100), (r"granma", "Granma", 1978, 2100), (r"guantanamo", "Guantánamo", 1978, 2100),
+    (r"las tunas", "Las Tunas", 1978, 2100), (r"matanzas", "Matanzas", 1960, 2100),
+    (r"(sancti|santi|s) ?sp(iritus)?", "Sancti Spíritus", 1978, 2100),
+    (r"isla( de)?( la)?( juv(entud)?)?", "Isla de la Juventud", 1978, 2100), (r"artemisa", "Artemisa", 2011, 2100),
+    (r"mayabeque", "Mayabeque", 2011, 2100), (r"f a r|far", "FAR", 1978, 2100), (r"cabaiguan", "Cabaiguán", 1978, 2100),
+    (r"jatibonico", "Jatibonico", 1978, 2100),
+]
+
+_LIXO = re.compile(r"\s*\([^)]*\)?|\[\[|\]\]")   # cidade entre parênteses: "Villa Clara (Zulueta)"
+
+
+def _regra(k: str, ano: int) -> str | None:
+    for rx, exib, a0, a1 in REGRAS:
+        if a0 <= ano <= a1 and re.fullmatch(f"(?:{rx})", k):
+            return exib
+    return None
+
+
+def clube(nome: str, ano: int, cidade: str | None = None) -> str | None:
+    """Nome de exibição do clube para a grafia `nome` numa edição de `ano` (None: não reconhecido)."""
+    # "Diablos Rojos (Santiago de Cuba)", "Casino Español (La Habana)" (1955/56): o nome fica sem a cidade
+    return _regra(chave(_LIXO.sub("", nome.strip())), ano)
+
+
+assert all(e in CLUBES for _, e, _, _ in REGRAS), [e for _, e, _, _ in REGRAS if e not in CLUBES]

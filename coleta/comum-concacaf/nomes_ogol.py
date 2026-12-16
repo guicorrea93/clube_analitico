@@ -57,6 +57,7 @@ APELIDOS = {
               "Univ. O&M Santo Domingo": "Universidad OyM"},
     "guy-1": {"Sunburst Camptown": "Camptown"},   # o nome do patrocinador (Elite League 2026)
     "pur-1": {"Caribe": "Caribe Soccer", "Edusoccer": "DS Edusoccer", "PR Surf": "Puerto Rico Surf SC"},
+    "cub-1": {"CF Granma": "Granma"},
     "tri-1": {"Mapau": "Ma Pau", "Prisons Services FC": "Prison Service", "La Horquetta Sa": "La Horquetta Rangers"},
 }
 

@@ -1199,3 +1199,39 @@ Para o agente 1 (banco e painel) e para o agente de revisão.
    herdavam a de 27/11); o resto esperado (65 edições só com o campeão ou a tabela; 1998/99 com parte dos jogos; 2007 com o
    3º lugar no dia da final).
 8. **Próxima competição:** Cuba (`cub-1`), com o escopo antes.
+
+## Recado de fim de coleta — cub-1 — 16/12/2026
+
+Para o agente 1 (banco e painel) e para o agente de revisão.
+
+1. **O que foi feito:** Campeonato Cubano (`cub-1`), 107 edições, uma por título da lista de campeões da RSSSF
+   (`cubachamp.html`), de 1912 a 2025: os clubes até 1977 e as seleções das províncias de 1978/79 em diante. 3.724 jogos, 48
+   clubes, 8.663 gols (3.459 com autor), sem cartões. Fonte: RSSSF (a ESPN não cobre a liga; o ogol só para os escudos, em
+   `data/cache/ogol-cub-1/`). Campeão batendo com a lista em todas as edições (Villa Clara 14, Real Iberia e Centro Gallego
+   8, La Habana, Juventud Asturiana e Pinar del Río 7, como a contagem da RSSSF); tabelas conferidas com os jogos (as de
+   1999/00 a 2004/05 que não fecham, porque faltam jogos nas páginas, ficam fora da conferência, explicado).
+2. **Commit:** o deste recado (`Coleta CONCACAF: Campeonato Cubano (cub-1), 107 edições`).
+3. **Teste de carga:** `cub-1: 107 edições, 3724 jogos, 48 clubes novos -> OK` (0 clubes fora da classificação).
+4. **Pedidos ao banco e ao painel:**
+   - carregar `data/coleta/cub-1/pacote/`;
+   - **país novo: Cuba (`CUB`)**, em `paises.csv`; **baixar a bandeira** (não há em `painel/bandeiras/`);
+   - escudos: 16 clubes com o nome do ogol no `clubes.csv` (`baixar_escudos.py --ogol`);
+   - 69 edições sem jogos (até 1977 quase só o campeão; de 1978/79 a 1995 o campeão e o vice) e 9 com parte dos jogos; 2
+     pontos por vitória até 1998; 1999/00 a 2002/03 com os empates decididos nos pênaltis e ponto extra (ajuste de pontos,
+     como em Honduras 1974);
+   - de 1978 em diante os "clubes" são as seleções das províncias (como a RSSSF conta).
+5. **Decisões** (16/12, opção A do escopo, escolhida pelo Guilherme): os 107 títulos; fora o Campeonato Cubano Profesional
+   (1948-1956, a 2ª coluna da lista); 1956 = o Torneo Nacional de dezembro de 1955; 2022, 2023 e 2025 com Apertura e
+   Clausura como fases. Identidades: Ciudad de La Habana (até 2010) = La Habana (2011 em diante), a capital, e a antiga
+   província de La Habana (até 2010) = Provincia de La Habana (como a RSSSF conta); Real Iberia inclui o Iberia FBC; La
+   Habana FC (1916) = "La Habana" dos anos 1960 (a RSSSF conta juntos); Industriales (anos 1960-70 e 2004/05-2009/10) é um só.
+   Homônimos com o país: Olimpia SC, Deportivo Español, Cerro, Racing e Azucareros (Cuba).
+6. **O que não deu para coletar:** os jogos de 1912 a 1965 (menos os desempates e finais de 1917, 1927, 1930, 1932 e
+   1956) e de 1978/79 a 1995 (menos 1980, 1992 e 1996); parte da 1ª fase de 1999/00 a 2004/05; artilheiros; hora, estádio e
+   cartões. Fonte que resolveria: Granma / Juventud Rebelde da época ou a AFC.
+7. **Onde a revisão deve olhar primeiro:** La Habana × Provincia de La Habana (a divisão de 2011), 1999/00 a 2004/05
+   (tabelas fora da conferência), 1966 e 1967 (datas no começo do jogo), 1956. Varreduras do revisor (`varredura.py` e
+   `datas_repetidas.py`, numa cópia do banco): 93 achados; 8 viraram consertos (vices de 1927, 1930, 1932 e 1956 pela
+   página; o desempate do 8º lugar de 1980; a liga provincial de 2008/09 fora; o "Play-In" de 2025); o resto é esperado
+   (edições só com o campeão; 3º lugar no dia da final).
+8. **Próxima competição:** Santa Lúcia (`lca-1`), com o escopo antes.

@@ -263,6 +263,22 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-guy-1/).
 - A 2026/27 (guyana2027.html) entra depois da final.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/guy-1.md`):
+
+- GUY1-001 (media) E clubes — 1992; 1994/95; 1998 | 2009/10; 2010; 2012: RSSSF guyana2010, nota da tabela da Super League 2009: "[*] Seawall FC were formerly called Pouderoyen FC". Pela D-29 a (3), troca de nome na mesma região = mesmo clube | SUGESTÃO: um cadastro só ("Seawall United", com "
+- GUY1-002 (media) E clubes — 1992; 1998 (e 1994/95, sem jogos): "YSM Beacon" é o nome antigo do clube de GEORGETOWN: o Guyana Chronicle (aniversário de 31 anos do Beacon FC) conta que "In the beginning it was called YSM Beacon, but in 1992 the YSM, meaning Young Socialist Movement, w
+- GUY1-003 (media) C jogos (decididos fora de campo) — 1995/96: RSSSF guyana96: "Uitvlugt awd Pele [abandoned at 0-2 in 84' due to Uitvlugt / players refusing to play with a new ball; / awarded to Pele]" e "Cougars abd Uitvlugt [abandoned at 1-2 in 89'; Cougars players / walked off; 
+- GUY1-004 (baixa) C jogos (notas) — 2000/01; 2019: RSSSF guyana01: "[abd at 2-1 in 70'; Beacon walked off; / awarded to Beacon due to ineligible / player Topp XX; on appeal awarded loss / to both teams]" (o awd sem gols já é a "derrota para os dois" do plano 2.2: certo; 
+- GUY1-005 (media) B fases / F aba Resumo — 2015/16: RSSSF guyana2015 e Wikipédia en 2015-16: o League Finale é fase de liga ("Regular Stage", tabela de 14 jogos), como o Genesis; a causa é eh_mata() (conferir.py), que toma tudo o que começa por "Final" como mata-mata ("Fi
+- GUY1-006 (media) B fases / F aba Resumo — 1992; 1998; 1994/95; 1995/96: RSSSF guyana92: Champion of Champions 1992 é mata-mata do começo ao fim ("Round 1", quartas com "bye", semifinal, final); guyana99: NBIC 1998/99 "play for the title in two-legged knock-out system" (Round 1 com "First Leg
+- GUY1-007 (media) D artilheiros — 2000/01; 2019 (e 2016/17, 2017/18, 2023, 2024, 2025): Duas fontes se conferem (D-75) em 2000/01: RSSSF guyana01 "Top Scorers: 16 Matthew Pollard (Netrockers)" e Wikipédia en (GFF National Super League, "Best scorers 2000-01 Matthew Pollard Netrockers 16"); e em 2019: RSSSF 
+- GUY1-008 (baixa) B rebaixados — 2010; 2016/17: A Wikipédia en marca como rebaixados: 2010 GFF National Super League ("relegated = Bakewell Topp XX, Liquid Gold"); 2016-17 GFF Elite League (Topp XX e Monedderlust "R"). A RSSSF não marca: na tabela de 2010 não há "Rele
+- GUY1-009 (baixa) B classificação (ajuste) — 2000/01: RSSSF guyana01, tabela final: "11.Paradise FC 22 7 2 13 22-52 22 (?)": a própria página põe dúvida nos 22 pontos (a conta dá 23), sem falar de punição; Victoria Kings e Camptown com "[15 2 5 47?]" (outra campanha possíve
+- GUY1-010 (baixa) B classificação — 1991/92; 1994/95; 1995/96: RSSSF guyana95: semifinais completas (Topp XX 1-0 Thomas United, Western Tigers 3-0 Pele); a D-37 manda pódio só com campeão e vice em tabela parcial, então a classificação curta está certa, mas o painel vai mostrar os c
+- GUY1-011 (baixa) A edições (nome) — 2009/10: RSSSF guyana2010: "Guyana Football Federation Super League 2009" (jogos de agosto a 29/11/2009); Stabroek News 01/12/2009 "Alpha United hammer GDF to take Super League title" (a final de 29/11/2009). O rótulo 2009/10 é o
+- GUY1-012 (baixa) E clubes (cidade) — 2012 a 2025: Den Amstel é uma vila da costa oeste do Demerara, não Pouderoyen; a Wikipédia en (GFF Elite League, "2023 teams") dá "Uitvlugt" como local e a de 2013-14 "Uitvlugt Community Centre Ground" | SUGESTÃO: cidade "Den Amstel"
+- GUY1-013 (baixa) A ficha / relatório — 2012/13; 2013/14: São jogos A MAIS (3 "não jogados" em 2012/13 e o jogo recusado de 2013/14), o mesmo texto do DOM1-015 (documentar.py); o pacote atual é do e3514d61 | SUGESTÃO: "com mais jogos que o esperado" (ou "jogos não disputados in
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/guy-1/`:

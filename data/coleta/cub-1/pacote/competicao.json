@@ -1,0 +1,16 @@
+{
+ "slug": "cub-1",
+ "nome": "Campeonato Cubano",
+ "nome_curto": "Cubano",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "CUB",
+ "pais_nome": "Cuba",
+ "regiao": null,
+ "confederacao": "CONCACAF",
+ "rotulo_painel": "Cubano",
+ "menu_painel": "Cuba · 1ª divisão",
+ "do_painel": "do Campeonato Cubano",
+ "o_painel": "o Campeonato Cubano",
+ "observacao": "Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora."
+}

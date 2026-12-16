@@ -41,6 +41,7 @@ EDICAO_ATUAL = {
     "dom-1": "/edicao/liga-da-republica-dominicana-2026-27/222068",   # 16/12/2026
     "guy-1": "/edicao/elite-league-2026/223288",   # 16/12/2026
     "pur-1": "/edicao/liga-porto-rico-apertura-2026-27/224534",   # 16/12/2026
+    "cub-1": "/edicao/liga-cuba-2025/195861",   # 16/12/2026
     "usa-1": "/edicao/major-league-soccer-2026/210285",   # USA1-015 (10/12/2026; só a MLS: a NASL e a ASL não estão no ogol)
 }
 ULTIMO = 2026   # ano em que termina a última temporada terminada (2025/26; a CPL de 2026)
