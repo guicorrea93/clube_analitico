@@ -706,3 +706,23 @@ iguais às da recarga da manhã.
   Corrêa 2x2 Tiradentes-CE e Fast-AM 2x0 Tiradentes-CE ficam sem data (a data antiga caía no dia de outro jogo do clube
   confirmado por duas fontes). Número de jogos de cada ano igual.
 - Banco refeito inteiro (HEAD 1cc43352) em 2 min 45 s com o carregador novo; `testar_telas` 289 telas, 0 com erro.
+
+## Agente 1 (16/12/2026): parecer de 11/12, bloco "DEPOIS", telas
+
+- **RC5-105:** a inicial do torneio sai sem os parênteses ("1921 F", "1974 1", "1940 Ş"); `inicial()` agora recebe o
+  rótulo de base e devolve o rótulo inteiro.
+- **PN4-011 (os 55 que sobravam):** a inicial só entra quando dois rótulos do ano ficariam iguais; com o mesmo nome (troca
+  de calendário), o código da edição separa: Fall River "1929" e "1929/30", col-2 "2021-I" e "2021-II", cuw-1 "1940" e
+  "1940-42", hai-1 "2020 O" e "2020/21 O". No Pódio e nos selos do Por clube.
+- **RC5-098:** pênaltis também nos jogos das edições de pontos corridos (`fato_partida` com `jogo` e os pênaltis; a chave
+  dos jogos leva o id): nor-1 1987 com 33 jogos e bra-sp-2 2001 com 61 com "pên.".
+- **RC5-099:** observação da linha da Classificação como ⓘ ao lado do clube (`obl` no EDS): só o fato do clube na edição
+  (`FATO_DA_LINHA`: excluído, retirou-se, anulado, punido, pontos a menos, não reeleito...) ou a do clube sem jogos, com a
+  limpeza das notas (sem fonte nem id) e sem as anotações da coleta (`COLETA_NA_LINHA`: "parou em", "campanha na", "soma
+  de", "pacote"...) nem o "Punição de pontos" que o "(-3)" já mostra. 309 linhas em 114 competições; rsa-1 2024/25: Royal
+  AM "excluído do campeonato; todos os seus resultados anulados".
+- Também: magyarfutball na lista de fontes das notas (`FONTE_NA_NOTA`).
+- Carregados (HEAD 2fd710ea): mas-1, cgo-1, skn-1, zam-1, pur-1, bra-rn-1, nzl-copa (parte 3) e as 11 ligas da CONCACAF
+  (grupo falso "Final Table"), todos "-> OK"; países novos MAS, SGP, BRU, CGO, ZAM, PUR; sem bandeira no acervo: Malásia,
+  Congo, Zâmbia, Porto Rico. Escudos pelo ogol: 101 novos. `testar_telas` 393 telas, 0 com erro; varredura igual;
+  datas repetidas: só entram as do bra-rn-1 (liga nova).

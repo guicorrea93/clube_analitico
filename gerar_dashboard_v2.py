@@ -119,7 +119,7 @@ def catalogo(dados: dict) -> list[dict]:
 
 
 # pacotes que o Guilherme liberou para o painel (pacote em andamento fica no banco, mas não aparece no seletor)
-LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "nca-1", "dom-1", "lby-1", "guy-1", "swe-1"}
+LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "nca-1", "dom-1", "lby-1", "guy-1", "swe-1", "mas-1", "cgo-1", "skn-1"}
 
 
 def competicoes_dos_pacotes() -> None:
@@ -261,7 +261,8 @@ def abrir(slug: str) -> sqlite3.Connection:
           FROM f.partida p JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id JOIN f.fase y ON y.fase_id = p.fase_id
           WHERE (NOT d.moderna OR y.nome LIKE 'Desempate%') AND p.gols_mandante IS NOT NULL;
         CREATE TABLE fato_partida AS
-          SELECT d.temporada_id, p.rodada, p.mandante_id, p.visitante_id, p.gols_mandante, p.gols_visitante, p.data
+          SELECT d.temporada_id, p.rodada, p.mandante_id, p.visitante_id, p.gols_mandante, p.gols_visitante, p.data,
+                 p.partida_id AS jogo, p.penaltis_mandante, p.penaltis_visitante   -- pênaltis também em pontos corridos (RC5-098)
           FROM f.partida p JOIN dim_edicao_nacional d ON d.edicao_nacional_id = p.edicao_id JOIN f.fase y ON y.fase_id = p.fase_id
           WHERE d.moderna AND y.nome NOT LIKE 'Desempate%';
         CREATE TABLE fato_classificacao_final_nacional AS
@@ -675,9 +676,13 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                WHERE p.gols_mandante IS NULL ORDER BY p.data, p.partida_id"""):
         k = ordem_fase[fid][1] if fid in ordem_fase else (rod or 1) - 1   # fase (edição antiga ou desempate) ou rodada
         sem_placar[idx[eid]].append([k, nomes[m], nomes[v], esp, obs, str(grupo or "")])
-    for t, r, m, v, gm, gv, data in con.execute(
-            "SELECT temporada_id, rodada, mandante_id, visitante_id, gols_mandante, gols_visitante, data FROM fato_partida WHERE gols_mandante IS NOT NULL"):
-        jogos[ed_do_ano[t]].append(((r, data or ""), r - 1, nomes[m], nomes[v], gm, gv, ""))
+    for t, r, m, v, gm, gv, data, jogo, pm, pv_ in con.execute(
+            "SELECT temporada_id, rodada, mandante_id, visitante_id, gols_mandante, gols_visitante, data, jogo, penaltis_mandante, penaltis_visitante "
+            "FROM fato_partida WHERE gols_mandante IS NOT NULL"):
+        x = ((r, data or "", "", jogo), r - 1, nomes[m], nomes[v], gm, gv, "")   # o id do jogo separa os do mesmo dia (chave dos pênaltis)
+        jogos[ed_do_ano[t]].append(x)
+        if pm is not None and pv_ is not None:   # nor-1 1987, bra-sp-2 2001: o vencedor dos pênaltis ganhava ponto extra (RC5-098)
+            pen[(ed_do_ano[t], x[0])] = f"{pm}-{pv_}"
     # corrida rodada a rodada e faixas da tabela (zona de cada posição na última rodada)
     rodadas = defaultdict(lambda: defaultdict(dict))   # edição -> clube -> rodada -> (posição, pontos)
     zona_final: dict[int, dict[int, str]] = defaultdict(dict)
@@ -711,6 +716,16 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
     # quem subiu, quando a fonte diz (situação acesso/campeão): sem isso, o painel deduz pela divisão do ano seguinte
     subiu = defaultdict(set)
     caiu = defaultdict(set)   # rebaixados pela fonte: "↓ caiu" quando a divisão de baixo não está no banco (EN-009)
+    # observação da linha da classificação (RC5-099): só o fato do clube na edição (excluído, retirou-se, punido...) e a
+    # do clube sem jogos (Royal AM 2024/25); as anotações da coleta ("alcançou: 2ª fase", "soma de todas as fases") não
+    obs_linha = defaultdict(dict)
+    for eid, c, obs, jg in con.execute("SELECT edicao_nacional_id, clube_id, observacao, jogos FROM fato_classificacao_final_nacional "
+                                       "WHERE coalesce(observacao, '') <> ''"):
+        if not (FATO_DA_LINHA.search(obs) or jg == 0):
+            continue
+        partes = [x for x in nota_da_edicao(obs).rstrip(".").split("; ") if x and not COLETA_NA_LINHA.search(x)]
+        if partes and (texto := "; ".join(partes)) not in ("Punição/bônus de pontos", "Punição de pontos"):   # já está no "(-3)"
+            obs_linha[idx[eid]][nomes[c]] = texto[0].upper() + texto[1:] + "."
     tem_acesso = False
     for eid, c, sit in con.execute("SELECT edicao_nacional_id, clube_id, situacao FROM fato_classificacao_final_nacional"):
         tem_acesso |= sit == "acesso"
@@ -837,6 +852,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                      | ({"ep": ep} if ep else {})   # nome da época (D-03)
                      | ({"sgol": sgol} if sgol else {})   # clubes sem os gols na fonte (RC5-092)
                      | ({"rb": sorted(caiu[i])} if caiu[i] else {})   # rebaixados pela fonte (EN-009)
+                     | ({"obl": obs_linha[i]} if obs_linha[i] else {})   # observação da linha da classificação (RC5-099)
                      | ({"po": 1} if da_fonte and pv and tab and all(pontos_pub.get((i, r[0])) is not None for r in tab if r[1] is not None) else {})   # pontos oficiais (BEL1-003)
                      | ({"pun": pun} if (pun := {r[0]: ajuste[(i, r[0])] for r in tab if (i, r[0]) in ajuste}) else {})   # punições (IT-013)
                      | ({"pe": pe} if pe != 1 else {}) | ({"pd": pd} if pd else {})
@@ -1000,8 +1016,13 @@ def cores_auto(clubes: set[str]) -> dict[str, list[str]]:
     return saida
 
 
-FONTE_NA_NOTA = re.compile(r"rsssf|wikip|espn|ogol|transfermarkt|football-data|fbref|p[áa]gina|fonte|lista de campe|bola n@|bola na [áa]rea|futebol nacional|tabela publicada|sqlite|\.com\b|\.org\b", re.I)
+FONTE_NA_NOTA = re.compile(r"rsssf|wikip|espn|ogol|transfermarkt|football-data|fbref|magyarfutball|p[áa]gina|fonte|lista de campe|bola n@|bola na [áa]rea|futebol nacional|tabela publicada|sqlite|\.com\b|\.org\b", re.I)
 # ids e decisões da revisão: D-07, D-57 c, BRAGO1-003, RC5-094, "achado ... da revisão de 03/12"
+# o que, na observação de uma linha da classificação, é fato do clube na edição (RC5-099)
+FATO_DA_LINHA = re.compile(r"exclu[íi]d|retirou|retirad|desist|fundiu|anulad|liquida|punid|puni[çc][ãa]o|pontos a menos|"
+                           r"perdeu \d+ ponto|reeleit|expuls|abandon|desfiliad|suspens|n[ãa]o compareceu|w\.o\.", re.I)
+COLETA_NA_LINHA = re.compile(r"^(parou em|alcançou|campanha n|soma d|tabela somada|os jogos da matriz|fase nacional entre|play-off europeu: pontos|"
+                             r"só na classificação|sem classificação|não há classificação|números d)|pacote", re.I)   # anotação da coleta, não fato
 ID_DA_REVISAO = re.compile(r"\bD-\d+\b|\b[A-Z][A-Z0-9]+-\d{3}\b|\b[Aa]chado\b|revis[ãa]o d[ae] \d")
 
 
@@ -1375,6 +1396,7 @@ span.cp-esc{display:inline-block}
 .cp-jogo .nm{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cp-jogo.vm .m,.cp-jogo.vv .v{color:var(--text);font-weight:900}
 .cp-jogo b.sp{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.02em}.cp-jogo.cinza{opacity:.55}.cp-jogo[data-dica]{cursor:help}
+.cp-tab .obl{cursor:help;color:var(--muted);font-size:12px}
 .cp-jogo b{font-size:16px;font-weight:900;color:var(--champ);font-variant-numeric:tabular-nums;min-width:56px;text-align:center}
 .dl-escolha{flex-wrap:wrap}.dl-escolha select{min-width:0;max-width:calc(50% - 30px)}
 .dl-placar{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:10px 0 2px;font-size:15px}
@@ -1604,10 +1626,16 @@ const anoT = x => x.t || x.ano;
 // o mesmo a partir só do ano de início (cartões que guardam o ano): a temporada da edição daquele ano (ES-014)
 const tDoAno = a => { const e = EDP.find(x => x.ano === a); return e ? anoT(e) : a; };
 // inicial do torneio quando o ano tem mais de uma edição (PN4-011): "2024 A" e "2024 C"; o menor começo que separa os nomes
-const inicial = (lista, i) => { const mesmos = lista.filter(x => x.ano === lista[i].ano); if (mesmos.length < 2) return '';
-  const n = lista[i].comp || '', ns = mesmos.map(x => x.comp || '');
-  for (let k = 1; k <= n.length; k++) if (ns.filter(x => x.slice(0, k) === n.slice(0, k)).length === 1) return ' ' + n.slice(0, k);
-  return n ? ' ' + n : ''; };
+// base(k) é o rótulo sem a inicial; só muda quando outra edição do ano teria o mesmo rótulo. Nome sem os parênteses
+// ("1921 F", não "1921 (F"; RC5-105); com o mesmo nome (troca de calendário, "2021-I" e "2021-II"), o código da edição
+// separa, com o nome do torneio abreviado ("2020/21 O"; PN4-011)
+const inicial = (lista, i, base) => { const b = base(i), mesmos = lista.map((_, k) => k).filter(k => lista[k].ano === lista[i].ano && base(k) === b);
+  if (mesmos.length < 2) return b;
+  const nm = k => (lista[k].comp || '').replace(/[()]/g, '').replace(/\\s+/g, ' ').trim(), n = nm(i), ns = mesmos.map(nm);
+  if (n && ns.filter(x => x === n).length === 1)
+    for (let k = 1; k <= n.length; k++) if (ns.filter(x => x.slice(0, k) === n.slice(0, k)).length === 1) return b + ' ' + n.slice(0, k).trim();
+  const id = EDS[i].id || b, c = lista[i].comp || '';
+  return c && id.includes(c) ? id.replace(c, c.replace(/[()]/g, '').trim().slice(0, 1)) : id; };
 // sem coluna de pontos: mata-mata e edição de várias fases (a soma de todos os jogos não é a pontuação oficial; decisão de 20/11/2026),
 // salvo quando a fonte dá os pontos oficiais de todos (po: play-offs belgas e turcos; BEL1-003): ptsE + ajuste já é o oficial
 const listaE = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1];   // "A, B e C"
@@ -1627,10 +1655,11 @@ function desenhar() {
   const QUEM = { t: (c, e) => c + ' campeão' + (e.co ? ' (dividido com ' + listaE([e.campeao, ...e.co].filter(x => x !== c)) + ')' : '') + '; vice: ' + (e.vice || '—'),
                  v: (c, e) => c + ' vice; campeão: ' + camps(e),
                  r: (c, e) => c + ' 3º lugar; campeão: ' + camps(e) + ', vice: ' + (e.vice || '—') };
-  const bloco = (c, e, tipo) => { const [c1, c2] = cor(c), borda = claro(c1) || !escuro(c1) ? c1 : c2, ini = inicial(ED, ED.indexOf(e));
+  const bloco = (c, e, tipo) => { const [c1, c2] = cor(c), borda = claro(c1) || !escuro(c1) ? c1 : c2,
+      rot = inicial(ED, ED.indexOf(e), k => ED[k].t ? ED[k].t.slice(2) : String(ED[k].ano));   // "2016/17" vira "16/17"
     return '<span class="bloco' + (tipo === 'v' ? ' vice' : tipo === 'r' ? ' terc' : '') + (e.comp ? ' antigo' : '') + '" style="--c1:' + c1 + ';--c2:' + c2 + ';--borda:' + borda + ';--fg:' + (claro(c1) ? '#111' : '#fff') +
       ';--risca:' + (claro(c1) ? 'rgba(0,0,0,.22)' : 'rgba(255,255,255,.22)') + ';animation-delay:' + Math.min(k++ * 3, 600) + 'ms"' +
-      ' data-dica="' + esc('<b>' + anoT(e) + (e.comp ? ' · ' + e.comp : '') + '</b><br>' + QUEM[tipo](c, e) + (e.nota ? '<br>' + e.nota : '')) + '">' + (e.t ? e.t.slice(2) : e.ano) + ini + '</span>'; };   // "2016/17" vira "16/17"
+      ' data-dica="' + esc('<b>' + anoT(e) + (e.comp ? ' · ' + e.comp : '') + '</b><br>' + QUEM[tipo](c, e) + (e.nota ? '<br>' + e.nota : '')) + '">' + rot + '</span>'; };
   const plural = (n, um, varios) => n + '<small>' + (n === 1 ? um : varios) + '</small>';
   const faixa = (c, x, tipo, cls) => x[tipo].length ? '<div class="trilho' + cls + '">' + x[tipo].map(e => bloco(c, e, tipo)).join('') + '</div>' : '';
   document.getElementById('grafico').innerHTML = clubes.map(([c, x]) => { const [c1, c2] = cor(c);
@@ -2271,7 +2300,8 @@ function corridaPosicoes(id, medalhas) {
     const foraCl = t.filter(r => r[1] == null);
     const linhas = (todos ? tp : tp.slice(0, TOP)).map(r => { const [c, pos] = r, sem = (e.sgol || []).includes(c), [J, V, E, D] = r[10] ? Array(4).fill('—') : r.slice(2, 6),
         [GP, GC] = r[10] || sem ? ['—', '—'] : r.slice(6, 8), sg = r[10] || sem ? NaN : GP - GC;
-      return '<tr class="' + (porMed ? (med.has(c) ? 'p' + med.get(c) : '') : pos != null && pos <= 3 ? 'p' + pos : '') + '"><td class="pos">' + (pos == null ? '—' : pos + 'º') + '</td><td class="clube"><a class="cl-link" href="#clube/resumo/' + slugClube(c) + '">' + escudo(c) + esc(nE(c)) + '</a></td>' +
+      return '<tr class="' + (porMed ? (med.has(c) ? 'p' + med.get(c) : '') : pos != null && pos <= 3 ? 'p' + pos : '') + '"><td class="pos">' + (pos == null ? '—' : pos + 'º') + '</td><td class="clube"><a class="cl-link" href="#clube/resumo/' + slugClube(c) + '">' + escudo(c) + esc(nE(c)) + '</a>' +
+        (e.obl && e.obl[c] ? ' <span class="obl" data-dica="' + esc(esc(e.obl[c])) + '">ⓘ</span>' : '') + '</td>' +   // RC5-099
         (semPts(e) ? '' : '<td class="pts">' + pts(r) + (e.pun && e.pun[c] ? ' <small class="pun" title="ajuste nos pontos: punição, bônus ou regra do regulamento (pontos divididos ao meio, por exemplo)">(' + sinal(e.pun[c]) + ')</small>' : '') + '</td>') + '<td>' + J + '</td><td>' + V + '</td><td>' + E + '</td><td>' + D + '</td><td class="gpgc">' + GP + '</td><td class="gpgc">' + GC + '</td>' +
         '<td class="' + (sg < 0 ? 'neg' : '') + '">' + (isNaN(sg) ? '—' : sinal(sg)) + '</td></tr>'; }).join('');
     document.getElementById('cp-tabela').innerHTML = '<div class="cp-rolar"><table class="cp-tab"><thead><tr><th></th><th>Clube</th>' + (semPts(e) ? '' : '<th title="vitória = ' + e.pv + ' pontos">Pts</th>') +
@@ -2559,7 +2589,7 @@ function corridaPosicoes(id, medalhas) {
     traj.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="cl-traj-svg" role="img" aria-label="Posição final em cada edição">' + svg + '</svg>';
     traj.scrollLeft = traj.scrollWidth;   // no celular rola de lado: começa nas edições mais novas
     // pódios: um selo por ano
-    const pods = cs.filter(([i]) => medalha(i, c)).map(([i]) => '<span class="cl-pod ' + medalha(i, c) + '" data-dica="' + esc('<b>' + nomeEd(i) + '</b><br>' + MED[medalha(i, c)]) + '">' + EDS[i].ano + inicial(EDP, i) + '</span>');   // PN4-011
+    const pods = cs.filter(([i]) => medalha(i, c)).map(([i]) => '<span class="cl-pod ' + medalha(i, c) + '" data-dica="' + esc('<b>' + nomeEd(i) + '</b><br>' + MED[medalha(i, c)]) + '">' + inicial(EDP, i, k => String(EDS[k].ano)) + '</span>');   // PN4-011
     document.getElementById('cl-podios').innerHTML = pods.length ? '<div class="cl-pods">' + pods.join('') + '</div>' : '<p class="cp-nota">Nenhum pódio ainda: a melhor colocação foi ' +
       Math.min(...cs.map(x => x[1])) + 'º.</p>';
     // destaques
