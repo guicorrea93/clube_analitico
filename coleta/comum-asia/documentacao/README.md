@@ -10,8 +10,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18559 | 25492 | 26 | 38 / 6 | sim | fd24e348 | 0 | [kor-1](kor-1.md) |
 | Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 7362 | 4801 | 43 | 37 / 6 | sim | e0afcd3a | 0 | [ksa-1](ksa-1.md) |
 | Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 3158 | 0 | 23 | 30 / 1 | sim | e0afcd3a | 0 | [uae-1](uae-1.md) |
-| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | sim | e0afcd3a | 2 | [irn-1](irn-1.md) |
-| Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 1950 | 0 | 20 | 27 / 1 | não | c32d822f | 0 | [qat-1](qat-1.md) |
+| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6754 | 2287 | 0 | 108 | 24 / 4 | sim | a8e11a97 | 2 | [irn-1](irn-1.md) |
+| Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 1950 | 0 | 20 | 27 / 1 | sim | c32d822f | 0 | [qat-1](qat-1.md) |
+| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5866 | 167 | 0 | 56 | 24 / 0 | não | — | 0 | [tha-1](tha-1.md) |
 
 ## Pendências de todas as competições
 
@@ -44,6 +45,10 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **qat-1:** Só o campeão em 26 edições (1963/64 a 1978/79, 1980/81 a 1982/83, 1985/86 a 1990/91, 1992/93, 1994/95): a RSSSF não tem a página da temporada; 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. Sem os jogos também em 1983/84, 1984/85, 1991/92, 1995/96, 1997/98, 2010/11 e 2011/12 (estas duas vêm do ogol) e 1996/97 com 4 rodadas. Fonte que resolveria: o arquivo da federação (qfa.qa) ou o site da liga (qsl.qa).
 - **qat-1:** Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e 1 confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor nos jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). 2010/11: Al-Sadd x Al-Sailiya com a data errada no ogol (2 jogos dos dois clubes no mesmo dia).
 - **qat-1:** Autores dos gols só onde a RSSSF tem (1996/97 em parte e 1999/00 a 2005/06); 2006/07 em diante sem autores nem cartões; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Os artilheiros que a RSSSF publica ("Topscorers") não foram lidos. Fonte que resolveria: o site da liga (qsl.qa) ou o FBref.
+- **tha-1:** Sem os jogos em 1997 (a RSSSF não tem a página e o ogol não tem os jogos; tabela da Wikipédia) e 1998 (só a tabela); jogos incompletos em 1996/97 (43 "known results" e a fase final), 1999 (primeiras rodadas) e 2001/02 (falta um BEC Tero Sasana x Bangkok Bank). Fonte que resolveria: o arquivo da federação (fathailand.org), o Siam Sport ou o thaileague.co.th.
+- **tha-1:** Tabelas que não fecham ou divergem: 1996/97 (a RSSSF repete na linha do Royal Thai Air Force os números do Royal Thai Army e avisa; a Wikipédia dá outros, que também não fecham); 1 gol de diferença entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016; placares que diferem só da matriz da Wikipédia em 2007, 2011, 2014, 2015 e 2025/26 (listados em cada edição).
+- **tha-1:** Identidade a confirmar: Bangkok Metropolitan Administration ≠ Rattana Bundit (o artigo do RBAC junta os dois, mas diz que o Rattana Bundit, "newly formed club", substituiu o BMA em 2001); Sriracha (2009 e 2011) tem dois artigos na Wikipédia (Thawiwatthana-Sriracha e Nakhon Ratchasima United) com a mesma fundação.
+- **tha-1:** Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Fonte que resolveria: o site da liga (thaileague.co.th) ou o FBref.
 
 ## Próximas competições
 

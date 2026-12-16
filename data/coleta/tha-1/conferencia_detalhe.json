@@ -1,0 +1,444 @@
+[
+{
+"temporada": "1996/97",
+"difs": [
+"tabela RSSSF x Wikipédia, Uthai Thani: 34 14-12-8 60-50 x 34 14-12-8 48-35",
+"tabela RSSSF x Wikipédia, Singha-Thamrongthai: 34 1-6-27 26-111 x 34 1-6-27 26-101"
+],
+"obs": [
+"primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known results\") e a tabela (os do bloco \"23/25- 1-97\" ficam com o dia 23; 2 abandonados, sem resultado, ficam de fora)",
+"A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 (mistake with RTAF?)\"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en dá ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), mas também não fecha (836 a 832). Fica a da RSSSF.",
+"classificação: campeão, vice e semifinalistas pela fase final, os demais pela tabela da fase de liga; os números são os da fase de liga"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 18 clubes, e fase final dos 4 primeiros (semifinais e final) (jogos incompletos)"
+},
+{
+"temporada": "1997",
+"difs": [],
+"obs": [
+"temporada de 12 clubes, de abril a outubro de 1997; sem os jogos (a RSSSF não tem página e o ogol não tem os jogos): só a tabela da Wikipédia"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1998",
+"difs": [],
+"obs": [
+"sem os jogos (a RSSSF só tem a tabela)"
+],
+"conf": {},
+"fonte_jogos": "nenhuma",
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+},
+{
+"temporada": "1999",
+"difs": [],
+"obs": [
+"a RSSSF só tem os jogos das primeiras rodadas"
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+},
+{
+"temporada": "2000",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2001/02",
+"difs": [],
+"obs": [
+"A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana): 131 dos 132 jogos."
+],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes (jogos incompletos)"
+},
+{
+"temporada": "2002/03",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2003/04",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2004/05",
+"difs": [
+"tabela RSSSF x Wikipédia, Krung Thai Bank: 18 6-7-5 24-22 x 18 6-7-5 24-24"
+],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 10 clubes"
+},
+{
+"temporada": "2006",
+"difs": [],
+"obs": [],
+"conf": {},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 12 clubes"
+},
+{
+"temporada": "2007",
+"difs": [
+"2007-03-24 Police United 0-3 Thailand Tobacco Monopoly (Wikipédia 0-2)",
+"2007-04-21 Police United 0-0 Chonburi (Wikipédia 0-2)",
+"2007-04-28 Buriram United 0-1 Nakhon Pathom United (Wikipédia 1-0)",
+"2007-11-13 Chonburi 2-0 Police United (Wikipédia 0-0)",
+"2007-10-31 Nakhon Pathom United 0-1 Buriram United (Wikipédia 1-0)"
+],
+"obs": [],
+"conf": {
+"Wikipédia": [
+235,
+5
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2008",
+"difs": [
+"tabela RSSSF x Wikipédia, Bangkok United: 30 9-8-13 27-36 x 30 9-8-13 28-36"
+],
+"obs": [
+"Customs United: -3 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"Wikipédia": [
+240,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2009",
+"difs": [],
+"obs": [
+"Navy x Thailand Tobacco Monopoly: placar da RSSSF (o ogol dá 3-0)",
+"BG Pathum United x Samut Prakan City: placar da RSSSF (o ogol dá 2-0)",
+"Thailand Tobacco Monopoly x Navy: placar da RSSSF (o ogol dá 0-1)",
+"Port x BG Pathum United: placar da RSSSF (o ogol dá 0-0)",
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+240,
+0
+],
+"Wikipédia": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2010",
+"difs": [],
+"obs": [
+"Navy x Esan United: placar da RSSSF (o ogol dá 4-2)",
+"Chonburi x Esan United: placar da RSSSF (o ogol dá 3-0)",
+"Port x Army United: placar da RSSSF (o ogol dá 4-0)",
+"9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+240,
+0
+],
+"Wikipédia": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2011",
+"difs": [
+"2011-06-04 Samut Prakan City 3-3 Army United (Wikipédia 1-0)",
+"2011-08-01 Chiangrai United 3-0 Navy (Wikipédia 3-1)",
+"2011-12-03 Muangthong United 2-0 Police United (Wikipédia 3-1)",
+"2011-12-17 Thailand Tobacco Monopoly 3-2 TOT (Wikipédia 0-1)",
+"2011-12-24 Army United 0-1 Samut Prakan City (Wikipédia 3-3)",
+"2011-12-31 Muangthong United 0-1 Buriram United (Wikipédia 0-0)",
+"2012-01-22 Samut Songkhram 0-1 TOT (Wikipédia 3-1)",
+"tabela RSSSF x Wikipédia, Chonburi: 34 20-9-5 60-30 x 34 20-9-5 58-29",
+"tabela RSSSF x Wikipédia, Port: 34 12-9-13 33-37 x 34 12-9-13 33-38",
+"tabela RSSSF x Wikipédia, Navy: 34 9-6-19 28-52 x 34 9-6-19 28-51",
+"tabela RSSSF x Wikipédia, Sriracha: 34 7-11-16 33-43 x 34 7-11-16 32-43"
+],
+"obs": [
+"Esan United x Navy: placar da Wikipédia (o ogol dá 1-1)",
+"TOT x Esan United: placar da Wikipédia (o ogol dá 2-0)",
+"Chiangrai United x Police Tero: placar da Wikipédia (o ogol dá 1-0)",
+"Thailand Tobacco Monopoly x Port: placar da Wikipédia (o ogol dá 7-0)",
+"Esan United x TOT: placar da Wikipédia (o ogol dá 0-0)",
+"Police United x BG Pathum United: placar da Wikipédia (o ogol dá 0-1)",
+"Army United x Buriram United: placar da Wikipédia (o ogol dá 0-3)"
+],
+"conf": {
+"Wikipédia": [
+299,
+7
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 18 clubes"
+},
+{
+"temporada": "2012",
+"difs": [],
+"obs": [],
+"conf": {
+"Wikipédia": [
+306,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 18 clubes"
+},
+{
+"temporada": "2013",
+"difs": [],
+"obs": [
+"o Esan United foi excluído no meio da temporada e os resultados dele foram anulados (RSSSF): ficam de fora da tabela e dos jogos"
+],
+"conf": {
+"RSSSF": [
+272,
+0
+],
+"Wikipédia": [
+272,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 17 clubes"
+},
+{
+"temporada": "2014",
+"difs": [
+"2014-03-15 Buriram United 2-3 Police Tero (Wikipédia 1-1)",
+"2014-03-15 Sisaket United 1-1 Chainat Hornbill (Wikipédia 2-0)",
+"2014-05-31 Samut Songkhram 2-1 TOT (Wikipédia 1-2)",
+"2014-06-08 Super Power Samut Prakan 0-0 Uthai Thani (Wikipédia 3-2)",
+"2014-06-22 Super Power Samut Prakan 5-3 Army United (Wikipédia 2-0)"
+],
+"obs": [
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)",
+"7 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube)",
+"Muangthong United: -9 ponto(s) na tabela (RSSSF; punição ou bônus)",
+"Port: -9 ponto(s) na tabela (RSSSF; punição ou bônus)"
+],
+"conf": {
+"RSSSF": [
+375,
+0
+],
+"Wikipédia": [
+374,
+5
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 20 clubes"
+},
+{
+"temporada": "2015",
+"difs": [
+"2015-11-14 Port 3-1 Sisaket United (Wikipédia 2-1)"
+],
+"obs": [
+"6 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+306,
+0
+],
+"Wikipédia": [
+305,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 18 clubes"
+},
+{
+"temporada": "2016",
+"difs": [
+"tabela RSSSF x Wikipédia, Navy: 31 7-10-14 24-40 x 31 7-10-14 25-40"
+],
+"obs": [
+"temporada interrompida pela morte do rei Bhumibol (13/10/2016): a federação deu como final a tabela daquele dia, com o Muangthong United campeão (RSSSF); os jogos que faltavam não foram jogados"
+],
+"conf": {
+"Wikipédia": [
+277,
+0
+]
+},
+"fonte_jogos": "RSSSF",
+"formato": "pontos corridos, 18 clubes (interrompida; jogos até a parada)"
+},
+{
+"temporada": "2017",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+305,
+0
+],
+"Wikipédia": [
+306,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 18 clubes"
+},
+{
+"temporada": "2018",
+"difs": [],
+"obs": [
+"1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)"
+],
+"conf": {
+"RSSSF": [
+305,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 18 clubes"
+},
+{
+"temporada": "2019",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2020/21",
+"difs": [],
+"obs": [
+"temporada começada em fevereiro de 2020, parada pela covid de março a setembro e terminada em março de 2021",
+"Suphanburi x Sukhothai (2020-02-15): corrigido: o ogol dá o Suphanburi mandante nos dois jogos do par (15/02/2020 e 28/03/2021); a RSSSF (thai2020) dá Sukhothai 1-0 Suphanburi em 15/02/2020",
+"1 jogo(s) sem placar no ogol entraram pela RSSSF"
+],
+"conf": {
+"RSSSF": [
+239,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2021/22",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+239,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2022/23",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2023/24",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2024/25",
+"difs": [],
+"obs": [],
+"conf": {
+"RSSSF": [
+240,
+0
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+},
+{
+"temporada": "2025/26",
+"difs": [
+"2026-01-25 BG Pathum United 4-0 Uthai Thani (Wikipédia 3-0)"
+],
+"obs": [],
+"conf": {
+"RSSSF": [
+240,
+0
+],
+"Wikipédia": [
+237,
+1
+]
+},
+"fonte_jogos": "ogol",
+"formato": "pontos corridos, 16 clubes"
+}
+]

@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 15/12/2026 (qat-1 pronto; Al-Oruba ≠ Qatar SC, decisão do Guilherme; leitores do Irã e dos Emirados com o \b consertado; próximo: tha-1, escopo antes).
+Última atualização: 16/12/2026 (qat-1 no GitHub, c32d822f; Pas Hamedan (1970) separado, a8e11a97; tha-1 pronto, sem commit: espera o ok).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -54,7 +54,8 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `ksa-1` Saudita | 69 (1957/58–2025/26) | 5.965 | 43 | 204e7d6d (no GitHub) | sim |
 | `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | e0afcd3a (no GitHub) | recarregar (agente 1) |
 | `irn-1` Iraniano | 44 (1970/71–2025/26) | 6.754 | 108 | e0afcd3a (no GitHub) | recarregar (agente 1) |
-| `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | sem commit (espera o ok) | não |
+| `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | c32d822f (no GitHub) | não |
+| `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 56 | sem commit (espera o ok) | não |
 
 **Pasta comum (23/11):** cópia de `coleta/comum-sulamerica/` (ver seção 4). O `rsssf_asia.py` foi atualizado em 25/11 com
 a correção do `rsssf_sul.py` (autores em duas linhas, data no título da fase; plano, seção 2.3) e ainda não foi usado:
@@ -75,7 +76,7 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 | 4 | Emirados Árabes Unidos | 76,831 | `uae-1` | pronto (fedf051f), no GitHub |
 | 5 | Irã | 64,050 | `irn-1` | pronto (8703b7f1), no GitHub |
 | 6 | Catar | 62,552 | `qat-1` | pronto (15/12), **sem commit** |
-| 7 | Tailândia | 56,197 | `tha-1` | |
+| 7 | Tailândia | 56,197 | `tha-1` | pronto (16/12), **sem commit** |
 | 8 | Malásia | 45,642 | `mas-1` | |
 | 9 | Austrália | 46,078 | `aus-1` | (ao chegar: cidade nos australianos que colidem com as Ilhas Salomão, plano 2.2) |
 | 10 | Uzbequistão | 45,349 | `uzb-1` | |
@@ -146,7 +147,7 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      fora de campo (a RSSSF completa; o Tractor x Malavan de 2025/26 entra pelo `AWD` do `explicacoes.py`);
    - a troca de placar ogol -> RSSSF é feita em várias passadas (o erro de um clube se compensa entre dois jogos).
 
-4. **Catar (`qat-1`): pronto em 15/12**, sem commit (teste de carga OK: 62 edições, 3.606 jogos, 20 clubes). Escopo
+4. **Catar (`qat-1`): pronto em 15/12**, no GitHub (c32d822f; teste de carga OK: 62 edições, 3.606 jogos, 20 clubes). Escopo
    na seção 7. Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em `tablesq/` (`qatchamp.html`, campeões,
    com a marca "unofficial"/"official"; páginas `qatNN.html`/`qatNNNN.html` de 1979/80, 1983/84, 1984/85, 1991/92,
    1993/94 e de 1995/96 a 2025/26, com jogos de 1996/97 (4 rodadas), 1998/99 a 2009/10 e 2012/13 a 2024/25), ogol
@@ -166,6 +167,28 @@ posição publicada). Os slugs dos países novos são propostas (códigos FIFA);
      rebaixamento" (2010/11; a varredura acusa "pódio x final", falso positivo);
    - a RSSSF repete o mandante em vários pares (2001/02-2003/04, 2006/07): aviso automático na edição;
    - 2025/26: dois jogos "DA" no ogol entram pelo `AWD` (a tabela da RSSSF e a da Wikipédia fecham com eles).
+5. **Tailândia (`tha-1`): pronta em 16/12**, sem commit (teste de carga OK: 29 edições, 5.866 jogos, 56 clubes). Escopo
+   na seção 7 (só a liga, 1996/97 a 2025/26). Recado no fim de `docs/coleta/pedidos-asia.md`. Fontes: RSSSF em
+   `tablest/` (uma página por temporada, menos 1997), ogol "liga-tailandesa" (jogos de 2009 em diante, menos 2016),
+   Wikipédia (lista de campeões, artigos das 29 temporadas e de 130 clubes, `coleta/tha-1/baixar_wikipedia.py`). A ESPN
+   não tem a liga; o transfermarkt não foi baixado. Arquivos como no Catar, mais o `wiki.py` (tabela e matriz de
+   resultados dos artigos de temporada, módulos "sports table" e "sports results"). O que a liga tem de diferente:
+   - a temporada é a escrita ("1996/97", "1997", "2020/21"), não o ano em que termina (1996/97 e 1997 terminam em 1997):
+     o leitor, as fontes e o importador recebem a temporada; o id do jogo é "199697-0001";
+   - o nome do arquivo da RSSSF não segue o ano (`ARQUIVO` no `ler_rsssf.py`; thai2011 se diz "2011/12" e é 2011); o
+     ano da data sem ano sai da `JANELA` de meses de cada temporada de dois anos (2020/21 à parte: fevereiro e março de
+     2020, parada da covid, setembro a abril de 2021); 1996/97 tem a data na linha "17- 8-96";
+   - o rótulo do ogol nem sempre é a temporada ("2012/13" é 2013, "2017/18" é 2018): a edição sai do ano do primeiro
+     jogo (`edicao_ogol()` no `fontes.py`; o índice `ogol/edicoes.json` vem do `baixar_ogol.py`);
+   - a matriz de resultados da Wikipédia entra como candidata na troca de placar do ogol (2011 e 2012 não têm os jogos na
+     RSSSF: em 2011, 7 placares do ogol trocados pelos da Wikipédia fecham a tabela da RSSSF);
+   - o ogol põe jogos adiados na data de outra rodada (2014): a data da RSSSF entra quando a do ogol dá ao clube dois
+     jogos no dia;
+   - identidade cheia de mudança de cidade, troca de vaga e fusão (seção 5 e `clubes_tha.py`); "Si Sa Ket" é um clube
+     até 2011 e outro depois (`POR_ANO`); `CIDADE_POR_ANO` em Uthai Thani, Buriram United, Samut Prakan City, Thailand
+     Tobacco Monopoly e Esan United;
+   - 1996/97 com a fase final dos 4 primeiros (fases "Semifinais" e "Final"); 2013 sem os jogos anulados do Esan
+     United; 2016 interrompida pela morte do rei.
 
 **Como a Arábia Saudita foi feita (`coleta/ksa-1/`), bom modelo para liga só com RSSSF + ogol + ESPN:**
 
@@ -370,6 +393,11 @@ pacotes não mudaram.
 - 24/11, Coreia: o Guilherme pediu que o agente pesquisasse e decidisse o escopo ("faça uma pesquisa mais a fundo para
   julgar o que é necessário"). Decidido: K League 1983-2025 (sem a semiprofissional), clube por código do portal (os
   Sangmu separados), campeão oficial, divisão em grupos numa fase só, 2026 quando acabar (seção 3).
+- 16/12, Tailândia: **só a liga, de 1996/97 a 2025/26** (29 temporadas: 1996/97 e 1997; 1998 a 2000; 2001/02 a
+  2004/05; 2006 a 2019; 2020/21 a 2025/26; sem 2005), opção A, recomendada pelo agente. A Yai Cup / Kor Royal Cup
+  (1916-1995), copa semiprofissional em mata-mata que a RSSSF e a Wikipédia listam como "campeões", fica de fora (é
+  copa, e a federação conta a liga desde 1996; pode entrar na fase 2, a das copas). 1996/97 com a fase final dos 4
+  primeiros (semifinais e final: Bangkok Bank campeão). 2026/27 só quando acabar.
 - 02/12, Catar: **desde 1963/64**: as 9 temporadas de 1963/64 a 1971/72 (não oficiais pela RSSSF e pela Wikipédia)
   entram com `oficial` = "não" e só o campeão; 1974/75 sem campeonato (sem edição). Al-Duhail = Lekhwiya = Al-Shorta
   (1938; Lekhwiya em 2009, Al-Duhail em 2017 com o El Jaish, que fica separado), como o clube e a Wikipédia contam.

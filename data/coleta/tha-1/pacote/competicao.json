@@ -1,0 +1,16 @@
+{
+ "slug": "tha-1",
+ "nome": "Campeonato Tailandês",
+ "nome_curto": "Tailandês",
+ "tipo": "liga",
+ "nivel": 1,
+ "pais": "THA",
+ "pais_nome": "Tailândia",
+ "regiao": null,
+ "confederacao": "AFC",
+ "rotulo_painel": "Tailandês",
+ "menu_painel": "Tailândia · 1ª divisão",
+ "do_painel": "do Campeonato Tailandês",
+ "o_painel": "o Campeonato Tailandês",
+ "observacao": "Thailand Soccer League (1996/97-1997), Thai Premier League (1998-2000, 2009-2016), Thai League (2001/02-2004/05), Thailand Premier League (2006-2008) e Thai League 1 (2017 em diante)"
+}

@@ -475,3 +475,35 @@ abaixo).
   da Arábia (autores abreviados da RSSSF, 47' e 61'; a Wikipédia en dá 46' e 60') não foi mexido.
 
 **Ao agente 1:** recarregar `irn-1` (clube novo de novo: "Pas Hamedan (1970)", em 1970/71 e 1971/72).
+
+## Recado de fim de coleta — `tha-1` — 16/12/2026
+
+1. **Feito:** Campeonato Tailandês, 29 edições de 1996/97 a 2025/26 (escopo de 16/12: só a liga; a Kor Royal Cup de
+   1916-1995 fica de fora). 5.866 jogos, 56 clubes, 167 gols com autor (poucos jogos da RSSSF), sem cartões. Fontes:
+   RSSSF (`tablest/`), ogol "liga-tailandesa" (2009 em diante, menos 2016), Wikipédia en (lista de campeões, 29
+   artigos de temporada com tabela e matriz de resultados, 130 artigos de clube). Relatório em `docs/coleta/tha-1.md`.
+2. **Commit:** sem commit (espera o ok do Guilherme).
+3. **Teste de carga:** `testar_carga.py tha-1` -> OK (29 edições, 5.866 jogos, 56 clubes novos). Varreduras da revisão
+   no banco de teste: "na classificação sem jogar" em 1997 e 1998 (sem jogos) e nas incompletas (esperado); Port e Navy
+   com 2 jogos em 23/01/1997 (o bloco da RSSSF é "23/25- 1-97", e os jogos ficam com o dia 23).
+4. **Ao agente 1:** carregar `tha-1` (país novo: `THA`, Tailândia, AFC). A temporada é a escrita, com dois formatos
+   ("1996/97" e "1997", "2020/21"): 1996/97 e 1997 terminam no mesmo ano (`ano_inicio` 1996 e 1997, `ano_fim` 1997 nas
+   duas); o id do jogo é "199697-0001". 1996/97 com as fases "Semifinais" e "Final" (os 4 primeiros) depois da "Liga".
+   1997 e 1998 só com a tabela. 2016 interrompida (tabela do dia como final).
+5. **Decisões:** do agente, pelos artigos dos clubes (regra D-29 a; motivos no `clubes_tha.py`): mudança de cidade =
+   mesmo clube (Uthai Thani = Royal Thai Air Force; Buriram United = PEA; Samut Prakan City = Pattaya United; Super
+   Power Samut Prakan = Osotspa; Thailand Tobacco Monopoly nas quatro cidades; Esan United = Sisaket FC); troca de nome
+   (Port = Port Authority; Navy = Royal Thai Navy; Police Tero = BEC Tero Sasana; Bangkok Metropolitan Administration =
+   Stock Exchange of Thailand); vaga tomada = outro clube (Krung Thai Bank ≠ BG Pathum United; BMA ≠ Rattana Bundit);
+   fusão (Sinthana ≠ BBCU; Police United ≠ Police Tero); Sisaket United ≠ Esan United. Correções com prova em
+   `explicacoes.py`: o mando do Sukhothai x Suphanburi de 2020/21 (o ogol dá o Suphanburi mandante nos dois). Onde o
+   ogol discorda da RSSSF ou da Wikipédia, fica o placar que fecha a tabela da RSSSF (2011: 7 placares da Wikipédia).
+   **Nada espera o Guilherme.**
+6. **Não deu:** 1997 e 1998 sem os jogos; 1996/97, 1999 e 2001/02 incompletas; a tabela de 1996/97 não fecha em
+   nenhuma das duas fontes (a RSSSF avisa); diferenças de 1 gol entre a tabela da RSSSF e a da Wikipédia em 2004/05,
+   2008, 2011 e 2016; autores dos gols quase só nos jogos antigos da RSSSF. Fonte que resolveria: o arquivo da federação
+   (fathailand.org), o site da liga (thaileague.co.th), o Siam Sport ou o FBref.
+7. **Onde a revisão deve olhar primeiro:** a identidade dos clubes (sobretudo BMA x Rattana Bundit e o Sriracha, com
+   dois artigos); as datas das temporadas de dois anos (`JANELA` do `ler_rsssf.py`, 2020/21); a troca de placar de
+   2011 pela Wikipédia; as datas de 2014 (jogos adiados); a fase final de 1996/97.
+8. **Próximo:** Malásia (`mas-1`), com o escopo antes.
